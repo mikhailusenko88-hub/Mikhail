@@ -68,3 +68,4 @@
 | 2026-11-27 | 3 | mass_cars №13 | Cobalt | https://youtube.com/shorts/JMUw5Wy958s | public |
 | 2026-11-28 | 1 | mass_cars №14 | Jiguli | https://youtube.com/shorts/RHHKIvUxXd8 | public |
 | 2026-11-28 | 2 | mass_cities №7 | Olmaliq | https://youtube.com/shorts/pKPbOLBj6zo | public |
+| 2026-11-28 | 3 | mass_cars №15 | Nexia | https://youtube.com/shorts/L399KRB8pbI | public |

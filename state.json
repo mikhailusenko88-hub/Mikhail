@@ -1696,6 +1696,16 @@
    "link": "https://youtube.com/shorts/pKPbOLBj6zo",
    "title": "1000 ta shar! Samarqand, Margʻilon, Chirchiq… Qaysi shahar yutadi? Какой город победит? №7 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-28",
+   "slot": 3,
+   "league": "mass_cars",
+   "no": 15,
+   "final": false,
+   "link": "https://youtube.com/shorts/L399KRB8pbI",
+   "title": "1000 ta shar! Nexia, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №15 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1706,26 +1716,26 @@
  ],
  "mass": {
   "cars": {
-   "no": 14,
+   "no": 15,
    "cnt": {
     "Malibu": 6,
-    "Damas": 6,
-    "Onix": 6,
+    "Damas": 7,
+    "Onix": 7,
     "Kia K5": 6,
-    "Gentra": 14,
-    "Nexia": 14,
+    "Gentra": 15,
+    "Nexia": 15,
     "BYD Song": 6,
-    "Cobalt": 14,
+    "Cobalt": 15,
     "Matiz": 6,
     "Lacetti": 6,
     "Equinox": 6,
-    "Labo": 5,
-    "Spark": 5,
-    "Tahoe": 5,
+    "Labo": 6,
+    "Spark": 6,
+    "Tahoe": 6,
     "Jiguli": 6,
     "Captiva": 6,
-    "Chery Tiggo": 6,
-    "Epica": 5,
+    "Chery Tiggo": 7,
+    "Epica": 6,
     "Tracker": 6,
     "Tico": 6
    },
@@ -1911,6 +1921,19 @@
      ],
      "in_cup": 389,
      "link": "https://youtube.com/shorts/RHHKIvUxXd8"
+    },
+    {
+     "no": 15,
+     "date": "2026-11-28",
+     "slot": 3,
+     "winner": "Nexia",
+     "top3": [
+      "Nexia",
+      "Onix",
+      "Spark"
+     ],
+     "in_cup": 375,
+     "link": "https://youtube.com/shorts/L399KRB8pbI"
     }
    ]
   },
