@@ -2,7 +2,7 @@
 # TCP-«пинг» на порты 443 и 22 нашего сервера и, для сравнения, соседа по сети Hoster.kz.
 import json, time, urllib.request, urllib.error, collections, sys
 API = "https://api.globalping.io/v1"
-TARGETS = [("89.126.192.214", 443, "наш сервер :443"), ("89.126.192.214", 22, "наш сервер :22"), ("89.126.192.214", 8443, "наш сервер :8443")]
+TARGETS = [("206.168.213.210", 22, "вход :22"), ("206.168.213.210", 443, "вход :443"), ("103.177.249.102", 22, "выход :22")]  # 28.11.2026: VPN HostUp, вход и выход
 
 def req(url, data=None):
     r = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
@@ -47,7 +47,7 @@ for ip, port, name in TARGETS:
         rows[key][name] = f'ОК {round(st.get("avg") or 0)} мс' if ok else "НЕТ"
     time.sleep(2)
 
-print("\n=== Результат по точкам (регион — сеть: :443 | :22 | :8443)")
+print("\n=== Результат по точкам (регион — сеть: " + " | ".join(t[2] for t in TARGETS) + ")")
 yes = 0
 for key in sorted(rows):
     v = rows[key]

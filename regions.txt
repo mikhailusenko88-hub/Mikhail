@@ -1,9 +1,6 @@
-проверка 2026-11-20 19:43 МСК — перепроверка сетей, откуда сервер открылся
-magic: AS9123 | 12
-magic: AS49505 | 12
-magic: AS50340 | 6
-magic: AS39435 | 5
-magic: AS39264 | 3
-magic: Samara | 4
-magic: Volgograd | 4
-magic: AS200487 | 4
+проверка 2026-11-28 20:30 МСК — дома на еТелеком VPN не работает, с мобильного Т2 работает; открыт ли вход 206.168.213.210 и выход 103.177.249.102 из сетей России
+magic: Saint Petersburg | 20
+magic: Moscow | 14
+magic: Rostelecom | 6
+magic: ER-Telecom | 5
+magic: Selectel | 3
