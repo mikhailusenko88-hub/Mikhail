@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #74 2026-11-28 слот 2: Shorts https://youtube.com/shorts/LOt21_NQhsc (public, без длинного), за 372 с
+ВЫЛОЖЕНО #75 2026-11-28 слот 3: Shorts https://youtube.com/shorts/se0Oxki2hfs (public, без длинного), за 371 с
 
 {
- "title": "24 Countries, 3 Lives ❤️ Pakistan vs Australia vs Romania | Country Marble Survival #61",
- "description": "Flagball Arena · Season 2, Race 61 of 67: 24 countries, 3 stages — the last 7 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤❤, Australia ❤, Austria ❤❤❤, Azerbaijan ❤❤, Bhutan ❤❤, Cameroon ❤❤, Chad ❤❤, Dominica ❤, Dominican Republic ❤, El Salvador ❤❤, Eswatini ❤❤, Gambia ❤, Guyana ❤, Honduras ❤❤, Ireland ❤, Lithuania ❤, Mauritius ❤, Pakistan ❤, Portugal ❤, Qatar ❤❤, Romania ❤❤, Samoa ❤, Trinidad and Tobago ❤, Vanuatu ❤.\n\nCountries still in the game before this race: 80 of 193.\nNext race: Race 62/67. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 74,
+ "title": "Brazil vs Philippines vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #62",
+ "description": "Flagball Arena · Season 2, Race 62 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Armenia ❤, Bahamas ❤, Bahrain ❤❤, Belarus ❤, Brazil ❤, Chile ❤❤, Cuba ❤, Egypt ❤❤, Georgia ❤❤, Grenada ❤, Guinea-Bissau ❤❤, Hungary ❤❤, Jordan ❤, Libya ❤, Moldova ❤, Netherlands ❤❤, Nicaragua ❤, Philippines ❤, Saint Kitts and Nevis ❤❤, San Marino ❤❤, Serbia ❤, Slovakia ❤, Ukraine ❤❤, Zimbabwe ❤.\n\nCountries still in the game before this race: 78 of 193.\nNext race: Race 63/67. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 75,
  "date": "2026-11-28",
- "slot": 2,
+ "slot": 3,
  "season": 2,
  "round": 1,
- "heat": 61,
+ "heat": 62,
  "heats": 67,
- "survive": 17,
+ "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 61/67",
+ "label": "RACE 62/67",
  "n": 24,
  "lives_mode": true,
- "losers": 7,
+ "losers": 8,
  "mega": false,
  "codes": [
-  "gm",
-  "pk",
-  "ie",
-  "td",
-  "ro",
-  "hn",
-  "ad",
-  "sv",
-  "pt",
-  "vu",
-  "do",
-  "tt",
-  "at",
-  "az",
-  "au",
-  "qa",
-  "lt",
-  "gy",
-  "bt",
-  "dm",
-  "ws",
-  "sz",
-  "cm",
-  "mu"
+  "bh",
+  "by",
+  "cl",
+  "ua",
+  "bs",
+  "sm",
+  "rs",
+  "md",
+  "ni",
+  "br",
+  "ge",
+  "ly",
+  "sk",
+  "cu",
+  "jo",
+  "eg",
+  "am",
+  "hu",
+  "zw",
+  "gd",
+  "kn",
+  "gw",
+  "nl",
+  "ph"
  ],
  "spans": [
   [
    7.800000000000001,
-   70.76666666666667,
-   74.36666666666666
+   69.9,
+   73.5
   ],
   [
-   77.96666666666665,
-   146.39999999999998,
-   149.99999999999997
+   77.1,
+   141.06666666666666,
+   144.66666666666666
   ],
   [
-   153.59999999999997,
-   215.96666666666664,
-   219.56666666666663
+   148.26666666666665,
+   209.79999999999998,
+   213.39999999999998
   ]
  ],
- "duration": 244.56666666666666,
+ "duration": 238.4,
  "heats_in_video": 1,
  "races": [
-  74
+  75
  ],
  "featured": [
-  "pk",
-  "au",
-  "ro"
+  "br",
+  "ph",
+  "eg"
  ]
 }
 
 --- журнал ---
-15:00:55 режим publish, гонка #74, 2026-11-28 слот 2, событие workflow_dispatch
-15:00:55 по плану: S2 RACE 61/67
-15:00:55 канал: Flagball Arena
-15:00:55 в этом видео заездов: 1 (раунд 1, осталось в раунде 7)
-гонка #74 2026-11-28 слот 2: S2 RACE 61/67, 24→17, участники: GMB PAK IRL TCD ROU HND AND SLV PRT VUT DOM TTO AUT AZE AUS QAT LTU GUY BTN DMA WSM SWZ CMR MUS
-  этап 1: 24→22, блоков 12 ['glass', 'twin_rings', 'stairs', 'zigzag', 'split', 'comb', 'tunnels', 'pegs', 'trapdoors', 'windmills', 'pendulums', 'drum'], Q-финиш 60.4 c, кадров 1889
-  этап 2: 22→19, блоков 11 ['trapdoors', 'windmills', 'zigzag', 'rotor', 'tunnels', 'comb', 'drum', 'sliders', 'twin_rings', 'stairs', 'ring_gate'], Q-финиш 65.9 c, кадров 2053
-  этап 3: 19→17, блоков 11 ['pendulums', 'split', 'bumpers', 'zigzag', 'stairs', 'sliders', 'comb', 'twin_rings', 'windmills', 'tunnels', 'pegs'], Q-финиш 59.8 c, кадров 1871
-длительность ролика ≈ 4.1 мин
-готово: 7337 кадров за 353 с
-кадров 7337, 4.08 мин, рендер 354 с
-выжили: SWZ PAK DMA QAT GMB WSM AUS HND VUT IRL TTO PRT TCD BTN GUY MUS AZE
-15:06:49 заезд 1/1 готов: 131 МБ, 354 с
-15:06:50 видео готово: 131 МБ, 4.1 мин, 355 с с начала; название: 24 Countries, 3 Lives ❤️ Pakistan vs Australia vs Romania | Country Marble Survival #61
-15:07:06 Shorts готов: 26 с — Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts
-15:07:06 длинное видео в этом слоте: нет (только Shorts)
-15:07:07 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+22:30:37 режим publish, гонка #75, 2026-11-28 слот 3, событие workflow_dispatch
+22:30:37 по плану: S2 RACE 62/67
+22:30:37 канал: Flagball Arena
+22:30:37 в этом видео заездов: 1 (раунд 1, осталось в раунде 6)
+гонка #75 2026-11-28 слот 3: S2 RACE 62/67, 24→16, участники: BHR BLR CHL UKR BHS SMR SRB MDA NIC BRA GEO LBY SVK CUB JOR EGY ARM HUN ZWE GRD KNA GNB NLD PHL
+  этап 1: 24→21, блоков 12 ['pegs', 'glass', 'pushers', 'sliders', 'stairs', 'rotor', 'comb', 'trapdoors', 'pendulums', 'bumpers', 'twin_rings', 'zigzag'], Q-финиш 59.6 c, кадров 1863
+  этап 2: 21→19, блоков 12 ['ring_gate', 'pushers', 'pegs', 'comb', 'windmills', 'tunnels', 'pendulums', 'glass', 'drum', 'zigzag', 'sliders', 'bumpers'], Q-финиш 61.4 c, кадров 1919
+  этап 3: 19→16, блоков 10 ['windmills', 'comb', 'stairs', 'trapdoors', 'ring_gate', 'pushers', 'sliders', 'rotor', 'zigzag', 'pegs'], Q-финиш 59.0 c, кадров 1846
+длительность ролика ≈ 4.0 мин
+готово: 7152 кадров за 351 с
+кадров 7152, 3.97 мин, рендер 352 с
+выжили: GRD EGY SRB NIC CHL CUB MDA KNA BRA NLD JOR LBY SVK PHL BHR BLR
+22:36:29 заезд 1/1 готов: 128 МБ, 353 с
+22:36:30 видео готово: 128 МБ, 4.0 мин, 353 с с начала; название: Brazil vs Philippines vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #62
+22:36:46 Shorts готов: 26 с — 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts
+22:36:46 длинное видео в этом слоте: нет (только Shorts)
+22:36:48 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
