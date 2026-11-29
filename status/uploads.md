@@ -100,3 +100,5 @@
 | shorts | 2026-11-28 | 3 | Brazil vs Philippines vs Egypt | https://youtube.com/shorts/se0Oxki2hfs | public (только Shorts) |
 | shorts | 2026-11-29 | 1 | Vietnam vs Thailand vs Algeria | https://youtube.com/shorts/ZhJevuKih3A | public (только Shorts) |
 | announce | 2026-11-29 | 11:00 | Grand Final (H13) | https://youtube.com/shorts/aklTAf8kfuY | public |
+| 77 | 2026-11-29 | 2 | S2 RACE 64/67 | https://youtu.be/rx32kjXE-vQ | public |
+| shorts | 2026-11-29 | 2 | Philippines vs Egypt vs Iran | https://youtube.com/shorts/qKhKWPdUwug | |

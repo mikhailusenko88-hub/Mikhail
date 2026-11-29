@@ -1,45 +1,97 @@
-ВЫЛОЖЕНО АНОНС 2026-11-29: Shorts https://youtube.com/shorts/aklTAf8kfuY (public), за 58 с
+ВЫЛОЖЕНО #77 2026-11-29 слот 2: https://youtu.be/rx32kjXE-vQ (public) + Shorts https://youtube.com/shorts/qKhKWPdUwug, за 609 с
 
 {
- "title": "Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts",
+ "title": "MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64",
+ "description": "🔥 SUNDAY MEGA TRACK — longer stages, the craziest obstacles of the week.\n\nFlagball Arena · Season 2, Race 64 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Australia ❤, Bahrain ❤❤, Brunei ❤, Chile ❤❤, Czechia ❤, Denmark ❤❤, Egypt ❤❤, Gambia ❤, Grenada ❤, Hungary ❤, Iran ❤, Ireland ❤, Jordan ❤, Latvia ❤, Liechtenstein ❤, Mauritius ❤, Philippines ❤, Portugal ❤, Romania ❤, San Marino ❤, Serbia ❤, Togo ❤, Trinidad and Tobago ❤, Vanuatu ❤.\n\nCountries still in the game before this race: 72 of 193.\nNext race: Race 65/67. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 77,
+ "date": "2026-11-29",
+ "slot": 2,
+ "season": 2,
+ "round": 1,
+ "heat": 64,
+ "heats": 67,
+ "survive": 16,
+ "final": false,
+ "kind": "heat",
+ "label": "RACE 64/67",
+ "n": 24,
+ "lives_mode": true,
+ "losers": 8,
+ "mega": true,
  "codes": [
-  "hn",
+  "pt",
+  "lv",
   "eg",
-  "td",
-  "cl",
-  "sz",
-  "nl",
-  "sc",
-  "nr",
-  "mg",
-  "lu",
-  "kn",
-  "az",
-  "nz",
-  "dk",
-  "mw",
-  "bt",
-  "ye",
-  "qa",
-  "ga",
+  "vu",
   "bh",
-  "at",
-  "mh",
-  "dz",
-  "ws",
+  "cz",
+  "rs",
+  "ir",
+  "mu",
+  "tg",
   "gd",
-  "lk",
-  "to",
-  "de",
-  "bn",
-  "cv",
+  "sm",
+  "tt",
+  "au",
+  "ph",
+  "ie",
+  "hu",
+  "ro",
+  "cl",
+  "li",
+  "gm",
   "jo",
-  "ph"
- ]
+  "bn",
+  "dk"
+ ],
+ "spans": [
+  [
+   7.800000000000001,
+   88.06666666666666,
+   91.66666666666666
+  ],
+  [
+   95.26666666666665,
+   175.86666666666665,
+   179.46666666666664
+  ],
+  [
+   183.06666666666663,
+   267.8666666666666,
+   271.46666666666664
+  ]
+ ],
+ "duration": 296.46666666666664,
+ "heats_in_video": 1,
+ "races": [
+  77
+ ],
+ "featured": [
+  "ph",
+  "eg",
+  "ir"
+ ],
+ "video_id": "rx32kjXE-vQ",
+ "privacy": "public"
 }
 
 --- журнал ---
-11:13:41 режим publish, 2026-11-29: анонс гранд-финала (H13), сезон не двигается
-11:14:36 анонс готов: 16.6 с, 12 МБ — Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts
-11:14:37 канал: Flagball Arena
-11:14:39 анонс на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+14:30:41 режим publish, гонка #77, 2026-11-29 слот 2, событие workflow_dispatch
+14:30:41 по плану: S2 RACE 64/67
+14:30:42 канал: Flagball Arena
+14:30:42 в этом видео заездов: 1 (раунд 1, осталось в раунде 4)
+гонка #77 2026-11-29 слот 2: S2 RACE 64/67, 24→16, участники: PRT LVA EGY VUT BHR CZE SRB IRN MUS TGO GRD SMR TTO AUS PHL IRL HUN ROU CHL LIE GMB JOR BRN DNK
+  этап 1: 24→21, блоков 17 ['pendulums', 'rotor', 'sliders', 'drum', 'pushers', 'glass', 'ring_gate', 'comb', 'split', 'tunnels', 'trapdoors', 'ring_gate', 'split', 'trapdoors', 'sliders', 'comb', 'drum'], Q-финиш 77.7 c, кадров 2408
+  этап 2: 21→19, блоков 19 ['pendulums', 'rotor', 'split', 'pushers', 'sliders', 'trapdoors', 'tunnels', 'comb', 'drum', 'ring_gate', 'glass', 'split', 'ring_gate', 'drum', 'glass', 'pushers', 'rotor', 'tunnels', 'pendulums'], Q-финиш 78.0 c, кадров 2418
+  этап 3: 19→16, блоков 19 ['tunnels', 'ring_gate', 'trapdoors', 'comb', 'pendulums', 'glass', 'sliders', 'drum', 'pushers', 'rotor', 'split', 'drum', 'split', 'pushers', 'ring_gate', 'glass', 'comb', 'pendulums', 'trapdoors'], Q-финиш 82.2 c, кадров 2544
+длительность ролика ≈ 4.9 мин
+готово: 8894 кадров за 575 с
+кадров 8894, 4.94 мин, рендер 579 с
+выжили: HUN PHL GRD EGY LVA IRN TTO BHR DNK SRB IRL VUT TGO BRN LIE JOR
+14:40:21 заезд 1/1 готов: 162 МБ, 579 с
+14:40:21 видео готово: 162 МБ, 4.9 мин, 580 с с начала; название: MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64
+14:40:38 Shorts готов: 26 с — Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts
+14:40:38 длинное видео в этом слоте: да
+14:40:48 обложка: 200 
+14:40:48 в плейлисте
+14:40:49 статус на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
