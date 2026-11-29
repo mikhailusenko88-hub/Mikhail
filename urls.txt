@@ -1,3 +1,2 @@
-# 2026-11-29 12:15 МСК — серия 42 v2 — размер serii.json в ветке mebel 236962
+# 2026-11-29 12:17 МСК — серия 42 v2, повтор — размер serii.json в ветке mebel 236962
 http://89.126.192.214:8080/mebel/s9kbars/serii.json
-http://89.126.192.214:8080/mebel/s9kbars/serii/42/cover.jpg
