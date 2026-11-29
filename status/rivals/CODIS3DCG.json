@@ -2,67 +2,61 @@
  "handle": "CODIS3DCG",
  "page_status": 200,
  "channel_id": "UCcWBFFGSpN2X_-GG_Xczybw",
- "title": "Codis 3DCG",
- "description": "Blender and Cinema 3D Simulations and Satisfying Animations.\n",
- "header": [
-  "6,63 тыс. подписчиков",
-  "36 видео"
- ],
+ "title": null,
+ "description": "",
+ "header": [],
  "alerts": [],
- "images": {
-  "avatar": "https://yt3.googleusercontent.com/Me6ipYGHFd4QAibWDhVTJPQvqi2leazoC1jWmcLgGOsF-XTc29HAt4Lz-dERcrpr16J7154kUQg=s900-c-k-c0x00ffffff-no-rj",
-  "banner": "https://yt3.googleusercontent.com/JwzP1pCzoXvGifz0TUyLswjesAV6ywnf-pqK7vlokJ5J2DyhZ5UftxdPb35Vf_n9RoFpy7V0=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
- },
- "checked": "2026-11-28 06:54 UTC",
+ "images": {},
+ "checked": "2026-11-29 06:54 UTC",
  "shorts_status": 200,
  "shorts": [
   {
    "id": "QQEixlVv0FQ",
    "title": "Which Level of Softness Sounds the Best?",
-   "views": "180 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Which Level of Softness Sounds the Best?, 180 тысяч просмотров\""
+   "views": "195 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Which Level of Softness Sounds the Best?, 195 тысяч просмотров\""
   },
   {
    "id": "vXJQUqjjHMk",
    "title": "Which Halloween Shape and Softness is Your Favorite?",
-   "views": "82 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Which Halloween Shape and Softness is Your Favorite?, 82 тысячи просмотров\""
+   "views": "89 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Which Halloween Shape and Softness is Your Favorite?, 89 тысяч просмотров\""
   },
   {
    "id": "NiziR--pulU",
    "title": "Soft 0% vs Soft 99% Soft Body Simulation",
-   "views": "308 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Soft 0% vs Soft 99% Soft Body Simulation, 308 тысяч просмотров\""
+   "views": "314 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Soft 0% vs Soft 99% Soft Body Simulation, 314 тысяч просмотров\""
   },
   {
    "id": "IQnXYjlds8w",
    "title": "Realistic Chain Armor Simulation 🔗🔥",
-   "views": "4,4 млн просмотров",
-   "a11y": "Воспроизвести короткое видео \"Realistic Chain Armor Simulation 🔗🔥, 4,4 миллиона просмотров\""
+   "views": "4,6 млн просмотров",
+   "a11y": "Воспроизвести короткое видео \"Realistic Chain Armor Simulation 🔗🔥, 4,6 миллиона просмотров\""
   },
   {
    "id": "aedqfQyOs_8",
    "title": "32,000 Cubes in Trasparent Box | Blender Simulation",
-   "views": "132 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"32,000 Cubes in Trasparent Box | Blender Simulation, 132 тысячи просмотров\""
+   "views": "140 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"32,000 Cubes in Trasparent Box | Blender Simulation, 140 тысяч просмотров\""
   },
   {
    "id": "VGa_YfAClFY",
    "title": "What if Your Favorite Softness?",
-   "views": "109 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"What if Your Favorite Softness?, 109 тысяч просмотров\""
+   "views": "115 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"What if Your Favorite Softness?, 115 тысяч просмотров\""
   },
   {
    "id": "7qMvFYaeFYI",
    "title": "Which Object Sounds the Best?",
-   "views": "901 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Which Object Sounds the Best?, 901 тысяча просмотров\""
+   "views": "908 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Which Object Sounds the Best?, 908 тысяч просмотров\""
   },
   {
    "id": "cpy_W53eEgo",
    "title": "Which Weight Sound is the most Satisfying?",
-   "views": "111 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Which Weight Sound is the most Satisfying?, 111 тысяч просмотров\""
+   "views": "112 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Which Weight Sound is the most Satisfying?, 112 тысяч просмотров\""
   },
   {
    "id": "R01JFIKe5Bk",
@@ -73,8 +67,8 @@
   {
    "id": "Fdv2-5kpNoQ",
    "title": "How Thick Do You Like Your Chocolate?",
-   "views": "166 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"How Thick Do You Like Your Chocolate?, 166 тысяч просмотров\""
+   "views": "167 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"How Thick Do You Like Your Chocolate?, 167 тысяч просмотров\""
   },
   {
    "id": "OcUgot48-KE",
@@ -85,26 +79,26 @@
   {
    "id": "4JxTF-P4J1c",
    "title": "Car Wash Brush Physics Simulation",
-   "views": "42 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Car Wash Brush Physics Simulation, 42 тысячи просмотров\""
+   "views": "43 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Car Wash Brush Physics Simulation, 43 тысячи просмотров\""
   },
   {
    "id": "_G2DLE2TmH4",
    "title": "0% vs 100% Sliding Cylinder Soft Body Blender 3D Simulation",
-   "views": "178 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% vs 100% Sliding Cylinder Soft Body Blender 3D Simulation, 178 тысяч просмотров\""
+   "views": "179 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% vs 100% Sliding Cylinder Soft Body Blender 3D Simulation, 179 тысяч просмотров\""
   },
   {
    "id": "ep5F56V3j6k",
    "title": "What is Your Favorite Softness?",
-   "views": "586 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"What is Your Favorite Softness?, 586 тысяч просмотров\""
+   "views": "589 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"What is Your Favorite Softness?, 589 тысяч просмотров\""
   },
   {
    "id": "fDE4DG67gVM",
    "title": "0% → 100% Silver vs Gold Sphere 👀Soft Body Simulation in Blender 3D — Hyper Realistic!",
-   "views": "97 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% → 100% Silver vs Gold Sphere 👀Soft Body Simulation in Blender 3D — Hyper Realistic!, 97 тысяч просмотров\""
+   "views": "98 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% → 100% Silver vs Gold Sphere 👀Soft Body Simulation in Blender 3D — Hyper Realistic!, 98 тысяч просмотров\""
   },
   {
    "id": "iQ-gxNzOnhA",
@@ -121,8 +115,8 @@
   {
    "id": "4YBCjfRhm3g",
    "title": "0% vs 100% Spiral Glass x Sphere Soft Body 3D Simulation in Cinema4d",
-   "views": "62 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% vs 100% Spiral Glass x Sphere Soft Body 3D Simulation in Cinema4d, 62 тысячи просмотров\""
+   "views": "63 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% vs 100% Spiral Glass x Sphere Soft Body 3D Simulation in Cinema4d, 63 тысячи просмотров\""
   },
   {
    "id": "BaavPqAMw3Q",
@@ -139,8 +133,8 @@
   {
    "id": "lD59fnjkMWk",
    "title": "0% vs 100% Bouncing Balls on Ramps x Torus 3D Soft Body Simulation",
-   "views": "58 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% vs 100% Bouncing Balls on Ramps x Torus 3D Soft Body Simulation, 58 тысяч просмотров\""
+   "views": "59 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% vs 100% Bouncing Balls on Ramps x Torus 3D Soft Body Simulation, 59 тысяч просмотров\""
   },
   {
    "id": "ha0d9TB6NK4",
@@ -151,8 +145,8 @@
   {
    "id": "4YOrVPhCNwo",
    "title": "30,000 Cubes in Trasparent Box | Blender Simulation",
-   "views": "802 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"30,000 Cubes in Trasparent Box | Blender Simulation, 802 тысячи просмотров\""
+   "views": "804 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"30,000 Cubes in Trasparent Box | Blender Simulation, 804 тысячи просмотров\""
   },
   {
    "id": "g-RjMiqlCGM",
@@ -163,8 +157,8 @@
   {
    "id": "n1o0bq_0O1s",
    "title": "0% vs 100% Soft-Body Rings Falling l 3D Simulation for Relaxing",
-   "views": "37 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% vs 100% Soft-Body Rings Falling l 3D Simulation for Relaxing, 37 тысяч просмотров\""
+   "views": "38 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% vs 100% Soft-Body Rings Falling l 3D Simulation for Relaxing, 38 тысяч просмотров\""
   },
   {
    "id": "qfWQiWMYJW8",
@@ -175,29 +169,135 @@
   {
    "id": "IiomTubr7bg",
    "title": "Ball Rolls Down Rails and Knocks Down Golden Rings Columns | Blender Simulation",
-   "views": "619 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Ball Rolls Down Rails and Knocks Down Golden Rings Columns | Blender Simulation, 619 тысяч просмотров\""
+   "views": "620 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Ball Rolls Down Rails and Knocks Down Golden Rings Columns | Blender Simulation, 620 тысяч просмотров\""
   },
   {
    "id": "RbCA621cDM8",
    "title": "Soft Body Cutting Blender Simulation",
-   "views": "51 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Soft Body Cutting Blender Simulation, 51 тысяча просмотров\""
+   "views": "52 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Soft Body Cutting Blender Simulation, 52 тысячи просмотров\""
   },
   {
    "id": "vdZ1m2XCzMY",
    "title": "Swinging Cylinder vs 10,000 Magnets",
-   "views": "159 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Swinging Cylinder vs 10,000 Magnets, 159 тысяч просмотров\""
+   "views": "160 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Swinging Cylinder vs 10,000 Magnets, 160 тысяч просмотров\""
   },
   {
    "id": "FXH9lAvJrRc",
    "title": "20,000 Cubes vs 1,000kg Ball Physics Simulation",
-   "views": "41 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"20,000 Cubes vs 1,000kg Ball Physics Simulation, 41 тысяча просмотров\""
+   "views": "42 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"20,000 Cubes vs 1,000kg Ball Physics Simulation, 42 тысячи просмотров\""
   }
  ],
- "rss_status": 503,
- "rss": [],
+ "rss_status": 200,
+ "rss": [
+  {
+   "id": "QQEixlVv0FQ",
+   "published": "2026-11-11T20:00:17+00:00",
+   "title": "Which Level of Softness Sounds the Best?",
+   "views": 195763,
+   "desc": "Sequences of turquoise-colored geometric shapes drop onto a wooden surface, with each shape in the row growing increasingly softer and transforming from rigid glass to liquid jelly, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "vXJQUqjjHMk",
+   "published": "2026-11-09T20:00:15+00:00",
+   "title": "Which Halloween Shape and Softness is Your Favorite?",
+   "views": 89799,
+   "desc": "Sequences of Halloween items—including pumpkins, treats, ghosts, skulls, and candles—drop onto a wooden surface, with each item in the row growing increasingly softer and transforming from rigid to liquid jelly, in this Blender simulation. 🎃\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "ZSwPTQ-sC5s",
+   "published": "2026-11-07T20:00:18+00:00",
+   "title": "【4K】Hypnotic 3D Simulations & Satisfying ASMR Sounds | Showcase 【60fps】",
+   "views": 1754,
+   "desc": "Enjoy 2 minutes of hypnotic 3D simulations and satisfying ASMR sounds in stunning 4K 60fps! \n\nFor the best experience, watch on a big screen with headphones! 🎧\n自宅のテレビなど、なるべく大画面で、ぜひ音も楽しみながらご視聴ください！\n\nThis is a compilation of my short 3DCG animations, re-rendered in 4K 60fps.\nEvery animation is created by me using Blender and Adobe Premiere Pro :)\n\nIf you enjoy my videos, please like, comment, and subscribe!\nFor inquiries, feel free to contact me via SNS or the email listed on my profile.\n\n動画をご視聴いただきありがとうございます！高評価やコメントでの応援は、チャンネル成長の大きな励みになります。❤️\n\n#asmr #asmrsounds #asmrvideo #3danimation #3d #blender #satisfying #satisfyingvideo #satisfyingasmr #satisfyingsound #simulation #oddlysatisfying #oddly"
+  },
+  {
+   "id": "NiziR--pulU",
+   "published": "2026-11-05T20:00:37+00:00",
+   "title": "Soft 0% vs Soft 99% Soft Body Simulation",
+   "views": 314973,
+   "desc": "Ball vs Shredder Soft Body Simulation ASMR in Blender. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "IQnXYjlds8w",
+   "published": "2026-11-03T20:00:37+00:00",
+   "title": "Realistic Chain Armor Simulation 🔗🔥",
+   "views": 4699598,
+   "desc": "Satisfying Chainmail Armor Simulation ASMR in Blender. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "aedqfQyOs_8",
+   "published": "2026-11-01T19:56:31+00:00",
+   "title": "32,000 Cubes in Trasparent Box | Blender Simulation",
+   "views": 140107,
+   "desc": "Blue cubes drop into a transparent box and scatter, multiplying from 8 to 32,768 with each scene, in this 3D simulation. 🧊\n\n#blender3d #satisfying #b3d #cgi #Shorts"
+  },
+  {
+   "id": "VGa_YfAClFY",
+   "published": "2026-10-30T19:42:28+00:00",
+   "title": "What if Your Favorite Softness?",
+   "views": 115389,
+   "desc": "Sequences of red-colored geometric shapes drop onto a dark marble surface, with each shape in the row growing increasingly softer and transforming from rigid glass to liquid jelly, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "t0zcQQR6dWw",
+   "published": "2026-10-05T21:00:30+00:00",
+   "title": "【4K】Satisfying 3D Simulations Showcase 【60fps】",
+   "views": 7882,
+   "desc": "This a compilation of my short videos in 4K 60fps.\nEvery clip here is made by me using Blender and PremierePro :)\n\nThank you for watching my video! Your support through likes and comments means a lot for the channel's growth. ❤️\n\n\n動画をご視聴いただきありがとうございます！高評価やコメントでの応援は、チャンネル成長の大きな励みになります。❤️\n\n#asmr #asmrsounds #asmrvideo #3danimation #3d #blender #satisfying #satisfyingvideo #satisfyingasmr #satisfyingsound #simulation #oddlysatisfying #oddly"
+  },
+  {
+   "id": "7qMvFYaeFYI",
+   "published": "2026-10-03T21:00:13+00:00",
+   "title": "Which Object Sounds the Best?",
+   "views": 908890,
+   "desc": "Sequences of gold-colored geometric shapes drop onto a light marble surface, with each shape in the row growing increasingly softer and transforming from rigid glass to liquid jelly, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "cpy_W53eEgo",
+   "published": "2026-10-01T21:00:21+00:00",
+   "title": "Which Weight Sound is the most Satisfying?",
+   "views": 112071,
+   "desc": "A heavy metal ball rolls down rails and knocks down stacked wooden columns holding colorful pyramids, growing heavier from 1 kg to 100 kg with each scene, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "R01JFIKe5Bk",
+   "published": "2026-09-29T21:00:26+00:00",
+   "title": "Which Shape and Softness Has Your Favorite Sound?",
+   "views": 1254963,
+   "desc": "Sequences of chocolate-colored geometric shapes drop onto a wooden surface, with each shape in the row growing increasingly softer and transforming from rigid glass to liquid jelly, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "Fdv2-5kpNoQ",
+   "published": "2026-09-27T21:51:10+00:00",
+   "title": "How Thick Do You Like Your Chocolate?",
+   "views": 167109,
+   "desc": "Dark chocolate pours over a sponge cake, becoming increasingly thicker and changing texture from a watery syrup to a dense, gooey mass with each scene, in this Blender simulation. 🍫\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "sWPk1VZz4rI",
+   "published": "2026-09-25T21:44:00+00:00",
+   "title": "【4K】High-Quality Satisfying 3DCG Compilation【60fps】",
+   "views": 8507,
+   "desc": "This a compilation of my short videos in 4K 60fps.\nEvery clip here is made by me using Blender and PremierePro :)\n\nThank you for watching my video! Your support through likes and comments means a lot for the channel's growth. ❤️\n\n\n動画をご視聴いただきありがとうございます！高評価やコメントでの応援は、チャンネル成長の大きな励みになります。❤️\n\n#asmr #asmrsounds #asmrvideo #3danimation #3d #blender #satisfying #satisfyingvideo #satisfyingasmr #satisfyingsound #simulation #oddlysatisfying #oddly"
+  },
+  {
+   "id": "OcUgot48-KE",
+   "published": "2026-09-23T21:04:43+00:00",
+   "title": "Which Shape Has Your Favorite Sound?",
+   "views": 1075869,
+   "desc": "Sequences of amber-colored geometric shapes drop onto a dark marble surface, with each shape in the row growing increasingly softer and transforming from rigid glass to liquid jelly, in this Blender simulation. 🔨\n\n#satisfying #satisfyingvideo #satisfyingasmr #asmr #asmrsounds #asmrvideo #blender #blender3d #blenderanimation"
+  },
+  {
+   "id": "4JxTF-P4J1c",
+   "published": "2026-09-20T22:00:12+00:00",
+   "title": "Car Wash Brush Physics Simulation",
+   "views": 43356,
+   "desc": "#satisfyingvideo #satisfying #satisfyingsounds #asmr #asmrvideo #asmrsounds #blenderanimation #blender #blender3d #brush #carwash #pigboo #ピクブー"
+  }
+ ],
  "rss_tries": 1
 }
