@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "64",
- "videos": "69",
+ "subs": "67",
+ "videos": "71",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -16,6 +16,30 @@
  ],
  "last": [
   {
+   "id": "WYEunfcK7QI",
+   "title": "Почему у снежинки лучики?! 🐱 Кот Барсик | 39 серия #shorts",
+   "published": "2026-11-29T06:30:04Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT24S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "3U-NlUBrul4",
+   "title": "❄️ ПОЧЕМУ У СНЕЖИНКИ ЛУЧИКИ?! Секрет снежной звёздочки | Кот Барсик | Новая серия 39",
+   "published": "2026-11-29T00:00:15Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT5M15S",
+   "views": 519,
+   "likes": 2
+  },
+  {
    "id": "rTKjyRowWIE",
    "title": "🐱 КОТ БАРСИК — 5 серий подряд! Компас, шишка, жёлудь, росток и снеговик | Мультики для детей",
    "published": "2026-11-28T13:00:06Z",
@@ -24,7 +48,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28M56S",
-   "views": 0,
+   "views": 232,
    "likes": 0
   },
   {
@@ -60,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT27S",
-   "views": 1,
+   "views": 3,
    "likes": 0
   },
   {
@@ -72,8 +96,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M38S",
-   "views": 152,
-   "likes": 3
+   "views": 904,
+   "likes": 5
   },
   {
    "id": "E7MJ9DqFk40",
@@ -120,32 +144,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M56S",
-   "views": 1264,
+   "views": 1565,
    "likes": 2
-  },
-  {
-   "id": "WYEunfcK7QI",
-   "title": "Почему у снежинки лучики?! 🐱 Кот Барсик | 39 серия #shorts",
-   "published": "2026-11-26T18:16:51Z",
-   "privacy": "private",
-   "publishAt": "2026-11-29T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT24S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "3U-NlUBrul4",
-   "title": "❄️ ПОЧЕМУ У СНЕЖИНКИ ЛУЧИКИ?! Секрет снежной звёздочки | Кот Барсик | Новая серия 39",
-   "published": "2026-11-26T18:15:55Z",
-   "privacy": "private",
-   "publishAt": "2026-11-29T05:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT5M15S",
-   "views": 0,
-   "likes": 0
   },
   {
    "id": "EuvuGeu65bU",
@@ -156,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 7,
+   "views": 11,
    "likes": 1
   },
   {
@@ -168,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M42S",
-   "views": 1713,
+   "views": 1956,
    "likes": 5
   },
   {
@@ -180,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT26S",
-   "views": 13,
+   "views": 16,
    "likes": 1
   },
   {
@@ -192,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT6M6S",
-   "views": 1962,
+   "views": 1977,
    "likes": 4
   },
   {
@@ -204,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 17,
+   "views": 19,
    "likes": 2
   },
   {
@@ -216,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M49S",
-   "views": 2760,
+   "views": 2765,
    "likes": 7
   },
   {
@@ -228,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 49,
+   "views": 50,
    "likes": 1
   },
   {
@@ -240,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M48S",
-   "views": 635,
+   "views": 638,
    "likes": 0
   },
   {
@@ -252,7 +252,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT29M47S",
-   "views": 2130,
+   "views": 2138,
    "likes": 3
   }
  ]
