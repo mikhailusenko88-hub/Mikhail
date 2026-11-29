@@ -1,39 +1,40 @@
 # Flagball Arena  (@FlagballArenaTV)
-Проверено: 2026-11-29 12:41 UTC
+Проверено: 2026-11-29 20:37 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
-- Шапка: 30 подписчиков · 101 видео
+- Шапка: 29 подписчиков · 103 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-11-29 11:41 · 0 просм. · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
-- 2026-11-29 11:41 · 10 просм. · Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts · qKhKWPdUwug
-- 2026-11-29 08:14 · 1107 просм. · Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts · aklTAf8kfuY
-- 2026-11-29 03:39 · 859 просм. · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
-- 2026-11-28 19:37 · 1096 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
-- 2026-11-28 12:07 · 328 просм. · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
-- 2026-11-28 03:38 · 1055 просм. · Race 60/67: 8 of 24 lose a life 😱 Germany vs Pakistan vs Italy #shorts · yOj6mRbBnz0
+- 2026-11-29 19:39 · 13 просм. · Last chance for Brazil 😱 Brazil vs Ukraine vs Netherlands | Country Marble Race #shorts · xPCwdKEIlVY
+- 2026-11-29 11:41 · 61 просм. · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
+- 2026-11-29 11:41 · 1158 просм. · Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts · qKhKWPdUwug
+- 2026-11-29 08:14 · 1131 просм. · Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts · aklTAf8kfuY
+- 2026-11-29 03:39 · 875 просм. · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
+- 2026-11-28 19:37 · 1154 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
+- 2026-11-28 12:07 · 391 просм. · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
+- 2026-11-28 03:38 · 1063 просм. · Race 60/67: 8 of 24 lose a life 😱 Germany vs Pakistan vs Italy #shorts · yOj6mRbBnz0
 - 2026-11-27 19:38 · 32 просм. · Iran on its LAST life ❤️ Egypt vs Iran vs Australia — Who Survives? #shorts · wtC3UKxt1Kk
-- 2026-11-27 11:39 · 641 просм. · Last chance for Mexico 😱 Mexico vs Germany vs Philippines | Country Marble Race #shorts · PUs313igFkU
+- 2026-11-27 11:39 · 688 просм. · Last chance for Mexico 😱 Mexico vs Germany vs Philippines | Country Marble Race #shorts · PUs313igFkU
 - 2026-11-27 03:37 · 107 просм. · Last chance for Italy 😱 Vietnam vs Thailand vs Italy | Country Marble Race #shorts · R80c42VFMUg
 - 2026-11-26 19:38 · 15 просм. · Brazil vs UK vs Egypt 😱 Who Survives? Country Marble Race #shorts · fMINMQRXyuI
-- 2026-11-26 11:37 · 1049 просм. · Mexico on its LAST life ❤️ Mexico vs Germany vs Ukraine — Who Survives? #shorts · Y_YmMMSFvko
-- 2026-11-26 03:42 · 454 просм. · Only 106 countries still alive 🌍 Brazil vs Vietnam vs Italy — who drops out? #shorts · JIvXUmbhnqA
+- 2026-11-26 11:37 · 1052 просм. · Mexico on its LAST life ❤️ Mexico vs Germany vs Ukraine — Who Survives? #shorts · Y_YmMMSFvko
+- 2026-11-26 03:42 · 456 просм. · Only 106 countries still alive 🌍 Brazil vs Vietnam vs Italy — who drops out? #shorts · JIvXUmbhnqA
 - 2026-11-25 19:38 · 212 просм. · Last chance for UK 😱 UK vs Chile vs Guatemala | Country Marble Race #shorts · cGm9VQp4WvM
-- 2026-11-25 11:38 · 1065 просм. · Russia ❤️ vs Philippines ❤️❤️ vs Thailand ❤️❤️ — Who Survives? #shorts · veEHzBR50OE
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
-- 10 просмотров · Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts · qKhKWPdUwug
+- 13 просмотров · Last chance for Brazil 😱 Brazil vs Ukraine vs Netherlands | Country Marble Race #shorts · xPCwdKEIlVY
+- 1,1 тыс. просмотров · Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts · qKhKWPdUwug
 - 1,1 тыс. просмотров · Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts · aklTAf8kfuY
-- 871 просмотр · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
-- 1 тыс. просмотров · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
-- 328 просмотров · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
+- 885 просмотров · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
+- 1,1 тыс. просмотров · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
+- 390 просмотров · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
 - 1 тыс. просмотров · Race 60/67: 8 of 24 lose a life 😱 Germany vs Pakistan vs Italy #shorts · yOj6mRbBnz0
 - 32 просмотра · Iran on its LAST life ❤️ Egypt vs Iran vs Australia — Who Survives? #shorts · wtC3UKxt1Kk
-- 634 просмотра · Last chance for Mexico 😱 Mexico vs Germany vs Philippines | Country Marble Race #shorts · PUs313igFkU
+- 688 просмотров · Last chance for Mexico 😱 Mexico vs Germany vs Philippines | Country Marble Race #shorts · PUs313igFkU
 - 107 просмотров · Last chance for Italy 😱 Vietnam vs Thailand vs Italy | Country Marble Race #shorts · R80c42VFMUg
 - 15 просмотров · Brazil vs UK vs Egypt 😱 Who Survives? Country Marble Race #shorts · fMINMQRXyuI
 - 1 тыс. просмотров · Mexico on its LAST life ❤️ Mexico vs Germany vs Ukraine — Who Survives? #shorts · Y_YmMMSFvko
-- 454 просмотра · Only 106 countries still alive 🌍 Brazil vs Vietnam vs Italy — who drops out? #shorts · JIvXUmbhnqA
+- 456 просмотров · Only 106 countries still alive 🌍 Brazil vs Vietnam vs Italy — who drops out? #shorts · JIvXUmbhnqA
 - 212 просмотров · Last chance for UK 😱 UK vs Chile vs Guatemala | Country Marble Race #shorts · cGm9VQp4WvM
 - 1 тыс. просмотров · Russia ❤️ vs Philippines ❤️❤️ vs Thailand ❤️❤️ — Who Survives? #shorts · veEHzBR50OE
 - 646 просмотров · Sweden on its LAST life ❤️ Algeria vs Portugal vs Sweden — Who Survives? #shorts · yilHRkug2sE
@@ -51,4 +52,3 @@
 - 1,2 тыс. просмотров · Türkiye on its LAST life ❤️ India vs Türkiye vs Spain — Who Survives? #shorts · pr0AjwyzNbE
 - 1,2 тыс. просмотров · Race 38/67: 8 of 24 lose a life 😱 Vietnam vs France vs Korea #shorts · hO0r9li7C4M
 - 932 просмотра · 10 days to the Grand Final ⏳ Bangladesh vs Guatemala vs Cambodia — Who Survives? #shorts · -3EWQRVajaY
-- 993 просмотра · Last chance for Brazil 😱 Brazil vs Russia vs Germany | Country Marble Race #shorts · HE2vZpO_2MU
