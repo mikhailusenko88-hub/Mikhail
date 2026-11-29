@@ -1,3 +1,2 @@
-Проверка: 2026-11-29 09:12 UTC
-200 236582 application/json http://89.126.192.214:8080/mebel/s9kbars/serii.json
-200 246291 image/jpeg http://89.126.192.214:8080/mebel/s9kbars/serii/42/cover.jpg
+Проверка: 2026-11-29 09:14 UTC
+200 236962 application/json http://89.126.192.214:8080/mebel/s9kbars/serii.json
