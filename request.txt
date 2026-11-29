@@ -1,21 +1,2 @@
-# 28.11 07:20 UTC обход: RSS своих каналов снова (07:07 — 503 пять раз) + точные просмотры через info для роликов >1000 и серий Барсика
-rss-retry:12
-@cartoon_friend3
-@Beautiful_shorts-s6u
-@pochemu_tak_fakty
-@bilesin_be_kz
-@FlagballArenaTV
-@kimyutadi_uz
-@LivingLinesTV
-@TheHandwriting_of_Silence
-info:mo1ZnkhjVYI
-info:P6UAa77a-vE
-info:DSKSoIpqPvc
-info:dxSzLbcBfRA
-info:iEd3d9m7PlQ
-info:RxTYbB3I4JY
-info:1tZcFYIjxJk
-info:wcS0IVz_o6A
-info:-MpYDyFQwWM
-info:Y_YmMMSFvko
-info:mjW3yX2cM3Y
+# 29.11 06:55 UTC обход: полный сбор (daily 06:23 не пришёл)
+all
