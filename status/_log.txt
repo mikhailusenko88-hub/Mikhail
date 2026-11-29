@@ -1,9 +1,4 @@
-2026-11-29 08:13 UTC
-200 https://www.youtube.com/@pochemu_tak_fakty
-200 avatar pochemu_tak_fakty
-200 banner pochemu_tak_fakty
-200 https://www.youtube.com/@pochemu_tak_fakty/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
+2026-11-29 12:41 UTC
 200 https://www.youtube.com/@cartoon_friend3
 200 avatar cartoon_friend3
 200 banner cartoon_friend3
@@ -14,3 +9,23 @@
 200 banner FlagballArenaTV
 200 https://www.youtube.com/@FlagballArenaTV/shorts
 200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
+200 https://www.youtube.com/watch?v=3U-NlUBrul4&hl=ru
+200 player WEB 3U-NlUBrul4
+ERR player ANDROID 3U-NlUBrul4 HTTP Error 400: Bad Request
+200 thumb 3U-NlUBrul4/maxresdefault.jpg 203448 B
+200 thumb 3U-NlUBrul4/sddefault.jpg 78663 B
+ERR thumb 3U-NlUBrul4/oar2.jpg HTTP Error 404: Not Found
+200 thumb 3U-NlUBrul4/hqdefault.jpg 22652 B
+200 thumb 3U-NlUBrul4/hq1.jpg 12756 B
+200 thumb 3U-NlUBrul4/hq2.jpg 13692 B
+200 thumb 3U-NlUBrul4/hq3.jpg 11886 B
+200 https://www.youtube.com/watch?v=kLap1CYx4bs&hl=ru
+200 player WEB kLap1CYx4bs
+ERR player ANDROID kLap1CYx4bs HTTP Error 400: Bad Request
+200 thumb kLap1CYx4bs/maxresdefault.jpg 218722 B
+200 thumb kLap1CYx4bs/sddefault.jpg 74461 B
+ERR thumb kLap1CYx4bs/oar2.jpg HTTP Error 404: Not Found
+200 thumb kLap1CYx4bs/hqdefault.jpg 19186 B
+200 thumb kLap1CYx4bs/hq1.jpg 14643 B
+200 thumb kLap1CYx4bs/hq2.jpg 12128 B
+200 thumb kLap1CYx4bs/hq3.jpg 13661 B
