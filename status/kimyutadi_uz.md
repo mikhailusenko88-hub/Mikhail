@@ -1,5 +1,5 @@
 # Kim yutadi?  (@kimyutadi_uz)
-Проверено: 2026-11-29 06:54 UTC
+Проверено: 2026-11-29 07:36 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
 - Шапка: 11 подписчиков · 72 видео
@@ -11,7 +11,7 @@
 - 2026-11-28 06:37 · 664 просм. · 1000 ta shar! Gentra, Nexia, Equinox… Qaysi mashina yutadi? Какая машина победит? №14 #shorts · RHHKIvUxXd8
 - 2026-11-27 14:36 · 125 просм. · 1000 ta shar! Cobalt, Nexia, Onix… Qaysi mashina yutadi? Какая машина победит? №13 #shorts · JMUw5Wy958s
 - 2026-11-27 10:37 · 681 просм. · 1000 ta shar! Toshkent, Termiz, Jizzax… Qaysi shahar yutadi? Какой город победит? №6 #shorts · YGFaT_Ck99Y
-- 2026-11-27 07:19 · 621 просм. · 1000 ta shar! Gentra, Nexia, BYD Song… Qaysi mashina yutadi? Какая машина победит? №12 #shorts · ZBf3N5pqN9I
+- 2026-11-27 07:19 · 678 просм. · 1000 ta shar! Gentra, Nexia, BYD Song… Qaysi mashina yutadi? Какая машина победит? №12 #shorts · ZBf3N5pqN9I
 - 2026-11-26 14:36 · 659 просм. · 1000 ta shar! Nexia, Gentra, Equinox… Qaysi mashina yutadi? Какая машина победит? №11 #shorts · Ki0KPOMteic
 - 2026-11-26 10:37 · 411 просм. · 1000 ta shar! Samarqand, Qarshi, Chirchiq… Qaysi shahar yutadi? Какой город победит? №5 #shorts · 5r3Ae6cv9C4
 - 2026-11-26 06:36 · 754 просм. · 1000 ta shar! Cobalt, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №10 #shorts · B5xutGPfsh8

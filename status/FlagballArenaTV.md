@@ -1,12 +1,12 @@
 # Flagball Arena  (@FlagballArenaTV)
-Проверено: 2026-11-29 06:54 UTC
+Проверено: 2026-11-29 07:36 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 - Шапка: 30 подписчиков · 99 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
 - 2026-11-29 03:39 · 597 просм. · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
-- 2026-11-28 19:37 · 1026 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
+- 2026-11-28 19:37 · 1027 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
 - 2026-11-28 12:07 · 251 просм. · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
 - 2026-11-28 03:38 · 1045 просм. · Race 60/67: 8 of 24 lose a life 😱 Germany vs Pakistan vs Italy #shorts · yOj6mRbBnz0
 - 2026-11-27 19:38 · 31 просм. · Iran on its LAST life ❤️ Egypt vs Iran vs Australia — Who Survives? #shorts · wtC3UKxt1Kk

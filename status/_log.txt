@@ -1,86 +1,41 @@
-2026-11-29 07:10 UTC
+2026-11-29 07:36 UTC
+200 https://www.youtube.com/@TheHandwriting_of_Silence
+200 avatar TheHandwriting_of_Silence
+200 banner TheHandwriting_of_Silence
+200 https://www.youtube.com/@TheHandwriting_of_Silence/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCkt1JJZzMwZRW7ojZzOyswg
+200 https://www.youtube.com/@LivingLinesTV
+200 avatar LivingLinesTV
+200 banner LivingLinesTV
+200 https://www.youtube.com/@LivingLinesTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuufuU5RCswqp9N1HE0NZlw
 200 https://www.youtube.com/@bilesin_be_kz
 200 avatar bilesin_be_kz
 200 banner bilesin_be_kz
 200 https://www.youtube.com/@bilesin_be_kz/shorts
 200 https://www.youtube.com/feeds/videos.xml?channel_id=UCN5T4AgjFCPUOETZpzTKA8g
-200 https://www.youtube.com/watch?v=J8Dzk6oro8E&hl=ru
-200 player WEB J8Dzk6oro8E
-ERR player ANDROID J8Dzk6oro8E HTTP Error 400: Bad Request
-200 thumb J8Dzk6oro8E/maxresdefault.jpg 142146 B
-200 thumb J8Dzk6oro8E/sddefault.jpg 80255 B
-200 thumb J8Dzk6oro8E/oar2.jpg 195399 B
-200 thumb J8Dzk6oro8E/hqdefault.jpg 23653 B
-200 thumb J8Dzk6oro8E/hq1.jpg 23578 B
-200 thumb J8Dzk6oro8E/hq2.jpg 23188 B
-200 thumb J8Dzk6oro8E/hq3.jpg 22901 B
-200 https://www.youtube.com/watch?v=fxBbXe3wMEY&hl=ru
-200 player WEB fxBbXe3wMEY
-ERR player ANDROID fxBbXe3wMEY HTTP Error 400: Bad Request
-200 thumb fxBbXe3wMEY/maxresdefault.jpg 340072 B
-200 thumb fxBbXe3wMEY/sddefault.jpg 165663 B
-200 thumb fxBbXe3wMEY/oar2.jpg 545609 B
-200 thumb fxBbXe3wMEY/hqdefault.jpg 45459 B
-200 thumb fxBbXe3wMEY/hq1.jpg 17911 B
-200 thumb fxBbXe3wMEY/hq2.jpg 40496 B
-200 thumb fxBbXe3wMEY/hq3.jpg 15343 B
-200 https://www.youtube.com/watch?v=uYtwAsuz8qA&hl=ru
-200 player WEB uYtwAsuz8qA
-ERR player ANDROID uYtwAsuz8qA HTTP Error 400: Bad Request
-200 thumb uYtwAsuz8qA/maxresdefault.jpg 87145 B
-200 thumb uYtwAsuz8qA/sddefault.jpg 42095 B
-200 thumb uYtwAsuz8qA/oar2.jpg 169029 B
-200 thumb uYtwAsuz8qA/hqdefault.jpg 12612 B
-200 thumb uYtwAsuz8qA/hq1.jpg 13376 B
-200 thumb uYtwAsuz8qA/hq2.jpg 14173 B
-200 thumb uYtwAsuz8qA/hq3.jpg 12612 B
-200 https://www.youtube.com/watch?v=bj1IeM19BZU&hl=ru
-200 player WEB bj1IeM19BZU
-ERR player ANDROID bj1IeM19BZU HTTP Error 400: Bad Request
-200 thumb bj1IeM19BZU/maxresdefault.jpg 172173 B
-200 thumb bj1IeM19BZU/sddefault.jpg 75757 B
-200 thumb bj1IeM19BZU/oar2.jpg 224319 B
-200 thumb bj1IeM19BZU/hqdefault.jpg 16705 B
-200 thumb bj1IeM19BZU/hq1.jpg 11823 B
-200 thumb bj1IeM19BZU/hq2.jpg 13781 B
-200 thumb bj1IeM19BZU/hq3.jpg 10030 B
-200 https://www.youtube.com/watch?v=NGE0JHaOcIs&hl=ru
-200 player WEB NGE0JHaOcIs
-ERR player ANDROID NGE0JHaOcIs HTTP Error 400: Bad Request
-200 thumb NGE0JHaOcIs/maxresdefault.jpg 209401 B
-200 thumb NGE0JHaOcIs/sddefault.jpg 93166 B
-200 thumb NGE0JHaOcIs/oar2.jpg 426143 B
-200 thumb NGE0JHaOcIs/hqdefault.jpg 17733 B
-200 thumb NGE0JHaOcIs/hq1.jpg 17733 B
-200 thumb NGE0JHaOcIs/hq2.jpg 17733 B
-200 thumb NGE0JHaOcIs/hq3.jpg 17718 B
-200 https://www.youtube.com/watch?v=3U-NlUBrul4&hl=ru
-200 player WEB 3U-NlUBrul4
-ERR player ANDROID 3U-NlUBrul4 HTTP Error 400: Bad Request
-200 thumb 3U-NlUBrul4/maxresdefault.jpg 203448 B
-200 thumb 3U-NlUBrul4/sddefault.jpg 78663 B
-ERR thumb 3U-NlUBrul4/oar2.jpg HTTP Error 404: Not Found
-200 thumb 3U-NlUBrul4/hqdefault.jpg 22652 B
-200 thumb 3U-NlUBrul4/hq1.jpg 12756 B
-200 thumb 3U-NlUBrul4/hq2.jpg 13692 B
-200 thumb 3U-NlUBrul4/hq3.jpg 11886 B
-200 https://www.youtube.com/watch?v=se0Oxki2hfs&hl=ru
-200 player WEB se0Oxki2hfs
-ERR player ANDROID se0Oxki2hfs HTTP Error 400: Bad Request
-200 thumb se0Oxki2hfs/maxresdefault.jpg 70819 B
-200 thumb se0Oxki2hfs/sddefault.jpg 36933 B
-200 thumb se0Oxki2hfs/oar2.jpg 148261 B
-200 thumb se0Oxki2hfs/hqdefault.jpg 11107 B
-200 thumb se0Oxki2hfs/hq1.jpg 16908 B
-200 thumb se0Oxki2hfs/hq2.jpg 11674 B
-200 thumb se0Oxki2hfs/hq3.jpg 12118 B
-200 https://www.youtube.com/watch?v=_uQCCWMiTuY&hl=ru
-200 player WEB _uQCCWMiTuY
-ERR player ANDROID _uQCCWMiTuY HTTP Error 400: Bad Request
-200 thumb _uQCCWMiTuY/maxresdefault.jpg 171542 B
-200 thumb _uQCCWMiTuY/sddefault.jpg 76021 B
-200 thumb _uQCCWMiTuY/oar2.jpg 251735 B
-200 thumb _uQCCWMiTuY/hqdefault.jpg 14524 B
-200 thumb _uQCCWMiTuY/hq1.jpg 11982 B
-200 thumb _uQCCWMiTuY/hq2.jpg 12528 B
-200 thumb _uQCCWMiTuY/hq3.jpg 12277 B
+200 https://www.youtube.com/@pochemu_tak_fakty
+200 avatar pochemu_tak_fakty
+200 banner pochemu_tak_fakty
+200 https://www.youtube.com/@pochemu_tak_fakty/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
+200 https://www.youtube.com/@FlagballArenaTV
+200 avatar FlagballArenaTV
+200 banner FlagballArenaTV
+200 https://www.youtube.com/@FlagballArenaTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
+200 https://www.youtube.com/@kimyutadi_uz
+200 avatar kimyutadi_uz
+200 banner kimyutadi_uz
+200 https://www.youtube.com/@kimyutadi_uz/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC93S31Qkgoz4cFgKBzz-mLA
+200 https://www.youtube.com/@cartoon_friend3
+200 avatar cartoon_friend3
+200 banner cartoon_friend3
+200 https://www.youtube.com/@cartoon_friend3/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
