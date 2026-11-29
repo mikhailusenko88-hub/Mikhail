@@ -48,7 +48,7 @@ async function voiceUnload() { if (vctx) { const c = vctx; vctx = null; vp = nul
 // ---- громкость: приложение сводит звук тихо (около −24 LUFS) — в студии доводим до −15 LUFS (для YouTube), пики срезает ограничитель ----
 function loudness(file) { const r = spawnSync(FFMPEG, ['-hide_banner', '-nostats', '-i', file, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }); const m = [...String(r.stderr).matchAll(/I:\s+(-?[\d.]+) LUFS/g)]; return m.length ? +m[m.length - 1][1] : null; }
 function normalize(src) { try { const TARGET = +opt('lufs', -15), dst = src.replace(/\.wav$/, '_norm.wav'); let I = loudness(src); if (I == null) return src; let gain = TARGET - I; stat.lufs_in = I;
-    for (let k = 0; k < 3; k++) { spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', src, '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.84:attack=5:release=80:level=disabled`, '-ar', '44100', dst]);
+    for (let k = 0; k < 3; k++) { spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-i', src, '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.80:attack=5:release=80:level=disabled`, '-ar', '44100', dst]);
       const J = loudness(dst); if (J == null) return src; stat.lufs_out = J; stat.gain_db = +gain.toFixed(1); if (Math.abs(J - TARGET) < 0.4) break; gain += TARGET - J; }
     log('громкость:', stat.lufs_in, '→', stat.lufs_out, 'LUFS, усиление', stat.gain_db, 'дБ'); return dst; } catch (e) { log('громкость: сбой', String(e.message)); return src; } }
 
