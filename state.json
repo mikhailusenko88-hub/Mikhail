@@ -1716,6 +1716,16 @@
    "link": "https://youtube.com/shorts/eHJeszdPQos",
    "title": "1000 ta shar! Cobalt, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №16 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 2,
+   "league": "mass_cities",
+   "no": 8,
+   "final": false,
+   "link": "https://youtube.com/shorts/joboaEnoPCI",
+   "title": "1000 ta shar! Samarqand, Shahrisabz, Nukus… Qaysi shahar yutadi? Какой город победит? №8 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1961,30 +1971,30 @@
    ]
   },
   "cities": {
-   "no": 7,
+   "no": 8,
    "cnt": {
     "Asaka": 3,
-    "Nukus": 2,
+    "Nukus": 3,
     "Namangan": 3,
-    "Shahrisabz": 2,
+    "Shahrisabz": 3,
     "Angren": 3,
-    "Qoʻqon": 2,
+    "Qoʻqon": 3,
     "Xiva": 3,
     "Fargʻona": 3,
-    "Samarqand": 7,
-    "Toshkent": 7,
-    "Andijon": 3,
+    "Samarqand": 8,
+    "Toshkent": 8,
+    "Andijon": 4,
     "Jizzax": 3,
     "Buxoro": 3,
     "Olmaliq": 3,
     "Guliston": 3,
-    "Chirchiq": 3,
+    "Chirchiq": 4,
     "Qarshi": 3,
     "Termiz": 3,
     "Urganch": 3,
-    "Navoiy": 3,
-    "Zarafshon": 2,
-    "Margʻilon": 3
+    "Navoiy": 4,
+    "Zarafshon": 3,
+    "Margʻilon": 4
    },
    "results": [
     {
@@ -2077,6 +2087,19 @@
      ],
      "in_cup": 361,
      "link": "https://youtube.com/shorts/pKPbOLBj6zo"
+    },
+    {
+     "no": 8,
+     "date": "2026-11-29",
+     "slot": 2,
+     "winner": "Shahrisabz",
+     "top3": [
+      "Shahrisabz",
+      "Navoiy",
+      "Nukus"
+     ],
+     "in_cup": 340,
+     "link": "https://youtube.com/shorts/joboaEnoPCI"
     }
    ]
   }
