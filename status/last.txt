@@ -1,93 +1,45 @@
-ВЫЛОЖЕНО #76 2026-11-29 слот 1: Shorts https://youtube.com/shorts/ZhJevuKih3A (public, без длинного), за 518 с
+ВЫЛОЖЕНО АНОНС 2026-11-29: Shorts https://youtube.com/shorts/aklTAf8kfuY (public), за 58 с
 
 {
- "title": "Vietnam vs Thailand vs Algeria 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #63",
- "description": "🔥 SUNDAY MEGA TRACK — longer stages, the craziest obstacles of the week.\n\nFlagball Arena · Season 2, Race 63 of 67: 24 countries, 3 stages — the last 7 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Algeria ❤, Belize ❤, Brunei ❤, Cambodia ❤❤, Cameroon ❤, Cape Verde ❤❤, Czechia ❤, Denmark ❤❤, Ethiopia ❤❤, Haiti ❤, Liechtenstein ❤, Madagascar ❤❤, Malawi ❤❤, Mali ❤, Marshall Islands ❤❤, Nauru ❤❤, New Zealand ❤❤❤, Seychelles ❤❤, Sri Lanka ❤, Thailand ❤, Togo ❤, Tonga ❤, Vietnam ❤, Yemen ❤❤.\n\nCountries still in the game before this race: 75 of 193.\nNext race: Race 64/67. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 76,
- "date": "2026-11-29",
- "slot": 1,
- "season": 2,
- "round": 1,
- "heat": 63,
- "heats": 67,
- "survive": 17,
- "final": false,
- "kind": "heat",
- "label": "RACE 63/67",
- "n": 24,
- "lives_mode": true,
- "losers": 7,
- "mega": true,
+ "title": "Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts",
  "codes": [
-  "tg",
-  "kh",
-  "nz",
-  "et",
-  "lk",
-  "cv",
-  "th",
-  "cz",
-  "mh",
-  "ml",
-  "mw",
-  "nr",
+  "hn",
+  "eg",
+  "td",
+  "cl",
+  "sz",
+  "nl",
   "sc",
-  "vn",
-  "bz",
-  "ye",
-  "li",
+  "nr",
+  "mg",
+  "lu",
+  "kn",
+  "az",
+  "nz",
   "dk",
-  "bn",
-  "to",
-  "ht",
-  "cm",
+  "mw",
+  "bt",
+  "ye",
+  "qa",
+  "ga",
+  "bh",
+  "at",
+  "mh",
   "dz",
-  "mg"
- ],
- "spans": [
-  [
-   7.800000000000001,
-   88.7,
-   92.3
-  ],
-  [
-   95.89999999999999,
-   176.53333333333333,
-   180.13333333333333
-  ],
-  [
-   183.73333333333332,
-   268.8666666666667,
-   272.4666666666667
-  ]
- ],
- "duration": 297.46666666666664,
- "heats_in_video": 1,
- "races": [
-  76
- ],
- "featured": [
-  "vn",
-  "th",
-  "dz"
+  "ws",
+  "gd",
+  "lk",
+  "to",
+  "de",
+  "bn",
+  "cv",
+  "jo",
+  "ph"
  ]
 }
 
 --- журнал ---
-06:30:32 режим publish, гонка #76, 2026-11-29 слот 1, событие workflow_dispatch
-06:30:32 по плану: S2 RACE 63/67
-06:30:32 канал: Flagball Arena
-06:30:32 в этом видео заездов: 1 (раунд 1, осталось в раунде 5)
-гонка #76 2026-11-29 слот 1: S2 RACE 63/67, 24→17, участники: TGO KHM NZL ETH LKA CPV THA CZE MHL MLI MWI NRU SYC VNM BLZ YEM LIE DNK BRN TON HTI CMR DZA MDG
-  этап 1: 24→22, блоков 17 ['trapdoors', 'pendulums', 'ring_gate', 'tunnels', 'pushers', 'glass', 'split', 'rotor', 'sliders', 'comb', 'drum', 'pushers', 'rotor', 'trapdoors', 'glass', 'sliders', 'tunnels'], Q-финиш 78.3 c, кадров 2427
-  этап 2: 22→19, блоков 16 ['drum', 'sliders', 'tunnels', 'pushers', 'split', 'rotor', 'comb', 'pendulums', 'ring_gate', 'glass', 'trapdoors', 'split', 'sliders', 'trapdoors', 'comb', 'glass'], Q-финиш 78.1 c, кадров 2419
-  этап 3: 19→17, блоков 19 ['tunnels', 'rotor', 'pushers', 'glass', 'ring_gate', 'comb', 'sliders', 'drum', 'pendulums', 'trapdoors', 'split', 'comb', 'glass', 'drum', 'pendulums', 'sliders', 'ring_gate', 'split', 'tunnels'], Q-финиш 82.6 c, кадров 2554
-длительность ролика ≈ 5.0 мин
-готово: 8924 кадров за 495 с
-кадров 8924, 4.96 мин, рендер 497 с
-выжили: TGO DZA SYC CZE HTI TON BRN MDG DNK YEM MHL NRU LIE MLI MWI LKA BLZ
-06:38:49 заезд 1/1 готов: 164 МБ, 498 с
-06:38:50 видео готово: 164 МБ, 5.0 мин, 498 с с начала; название: Vietnam vs Thailand vs Algeria 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #63
-06:39:07 Shorts готов: 26 с — Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts
-06:39:07 длинное видео в этом слоте: нет (только Shorts)
-06:39:09 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
+11:13:41 режим publish, 2026-11-29: анонс гранд-финала (H13), сезон не двигается
+11:14:36 анонс готов: 16.6 с, 12 МБ — Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts
+11:14:37 канал: Flagball Arena
+11:14:39 анонс на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}

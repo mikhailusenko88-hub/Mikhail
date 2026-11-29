@@ -99,3 +99,4 @@
 | shorts | 2026-11-28 | 2 | Pakistan vs Australia vs Romania | https://youtube.com/shorts/LOt21_NQhsc | public (только Shorts) |
 | shorts | 2026-11-28 | 3 | Brazil vs Philippines vs Egypt | https://youtube.com/shorts/se0Oxki2hfs | public (только Shorts) |
 | shorts | 2026-11-29 | 1 | Vietnam vs Thailand vs Algeria | https://youtube.com/shorts/ZhJevuKih3A | public (только Shorts) |
+| announce | 2026-11-29 | 11:00 | Grand Final (H13) | https://youtube.com/shorts/aklTAf8kfuY | public |
