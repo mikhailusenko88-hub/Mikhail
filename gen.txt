@@ -1,102 +1,106 @@
-k41p_000_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, мой фонарик светит ярко-ярко!
-k41r_001_ref | edge:ru-RU-SvetlanaNeural | Сколько звёзд на небе! Раз, два, три, четыре…
-k41f_002_ref | edge:ru-RU-SvetlanaNeural | Рон, их тысяча! До утра не сосчитаешь!
-k41r_003_ref | edge:ru-RU-SvetlanaNeural | Ой! А где звёзды? Ни одной нет!
-k41r_006_ref | edge:ru-RU-SvetlanaNeural | Высоко прыгнул. А до неба не достал.
-k41b_007_ref | edge:ru-RU-SvetlanaNeural | Ночью звёзд много-много. А утром ни одной.
-k41b_008_ref | edge:ru-RU-SvetlanaNeural | Куда же звёзды прячутся днём? Вот это загадка!
-k41f_009_ref | edge:ru-RU-SvetlanaNeural | Может, звёзды ночью упали в снег?
-k41t_010_ref | edge:ru-RU-SvetlanaNeural | Тут только снег. Звёзд нет.
-k41f_011_ref | edge:ru-RU-SvetlanaNeural | Поймал! Ой, это снежинка. Похожа на звёздочку!
-k41r_012_ref | edge:ru-RU-SvetlanaNeural | Я знаю! Они спрятались за горку! Бежим!
-k41r_013_ref | edge:ru-RU-SvetlanaNeural | Горка! Ура! Только за горкой звёзд тоже нет.
-k41f_014_ref | edge:ru-RU-SvetlanaNeural | А может, звёзды улетели на юг? Как птицы!
-k41t_016_ref | edge:ru-RU-SvetlanaNeural | У звёзд нет крыльев, Филя!
-k41b_017_ref | edge:ru-RU-SvetlanaNeural | Может, звёзды боятся с+олнца?
-k41r_018_ref | edge:ru-RU-SvetlanaNeural | А может, звёзды днём спят? Как Топа!
-k41t_024_ref | edge:ru-RU-SvetlanaNeural | Я сплю ночью, Рон. А днём я катаюсь!
-k41t_025_ref | edge:ru-RU-SvetlanaNeural | Ух! Быстро!
-k41r_026_ref | edge:ru-RU-SvetlanaNeural | Звёзды! Выходите! Мы вас ищем!
-k41f_028_ref | edge:ru-RU-SvetlanaNeural | Не отвечают. Нав+ерное, стесняются.
-k41f_029_ref | edge:ru-RU-SvetlanaNeural | Вжух! Вместе быстрее!
-k41r_030_ref | edge:ru-RU-SvetlanaNeural | Внизу звёзд тоже нет. Ни под горкой, ни за горкой.
-k41b_031_ref | edge:ru-RU-SvetlanaNeural | На небе только с+олнце и облака. А звёзд нет. Странно!
-k41p_032_ref | edge:ru-RU-SvetlanaNeural | Мне кажется, звёзды никуда не уходят. Пойдёмте в тепло, подумаем.
-k41b_033_ref | edge:ru-RU-SvetlanaNeural | Чай горячий. Пейте осторожно.
-k41t_034_ref | edge:ru-RU-SvetlanaNeural | Вкусно. И тепло.
-k41f_035_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, моя снежинка!
-k41f_036_ref | edge:ru-RU-SvetlanaNeural | Ой! Снежинка растаяла!
-k41r_037_ref | edge:ru-RU-SvetlanaNeural | Может, звёзды тоже растаяли? Как снежинка!
-k41p_039_ref | edge:ru-RU-SvetlanaNeural | Нет, Рон. Звёзды не из сн+ега.
-k41f_040_ref | edge:ru-RU-SvetlanaNeural | А может, их прогоняет с+олнце? Оно же главное на небе.
-k41b_041_ref | edge:ru-RU-SvetlanaNeural | С+олнце доброе. Оно никого не прогоняет.
-k41r_042_ref | edge:ru-RU-SvetlanaNeural | Я понял! Днём звёзды ходят в садик! Как малыши!
-k41t_049_ref | edge:ru-RU-SvetlanaNeural | А вечером мама забирает их домой?
-k41r_050_ref | edge:ru-RU-SvetlanaNeural | Конечно! На небо!
-k41p_056_ref | edge:ru-RU-SvetlanaNeural | Давайте проверим. Мне нужен мой фонарик.
-k41b_057_ref | edge:ru-RU-SvetlanaNeural | Пик, а зачем нам фонарик?
-k41p_058_ref | edge:ru-RU-SvetlanaNeural | Сейчас увидите. Пойдёмте на улицу!
-k41p_059_ref | edge:ru-RU-SvetlanaNeural | Фонарик горит. Видите свет?
-k41r_060_ref | edge:ru-RU-SvetlanaNeural | Почти не в+идно! Днём фонарик слабый!
-k41f_061_ref | edge:ru-RU-SvetlanaNeural | А ночью он светил ярко-ярко.
-k41t_062_ref | edge:ru-RU-SvetlanaNeural | Может, фонарик устал?
-k41p_063_ref | edge:ru-RU-SvetlanaNeural | Он не устал. Он светит, как ночью.
-k41r_064_ref | edge:ru-RU-SvetlanaNeural | Фонарик, ты тоже спрятался? Как звёзды?
-k41r_070_ref | edge:ru-RU-SvetlanaNeural | А с закрытыми глазами вообще ничего не в+идно!
-k41f_072_ref | edge:ru-RU-SvetlanaNeural | Рон, открой глаз+а!
-k41b_077_ref | edge:ru-RU-SvetlanaNeural | Фонарик тот же. А днём его свет почти не в+идно. Почему?
-k41p_078_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте в комнату. Я нарисую, и всё станет понятно.
-k41p_079_ref | edge:ru-RU-SvetlanaNeural | На картинке с+олнце и звёзды. Звёзды очень-очень далеко. Поэтому их свет слабый.
-k41p_080_ref | edge:ru-RU-SvetlanaNeural | Звёзды никуда не прячутся. Днём они тоже на небе.
-k41r_081_ref | edge:ru-RU-SvetlanaNeural | Прямо сейчас? Над нашим домом?
-k41p_082_ref | edge:ru-RU-SvetlanaNeural | Да! Но днём с+олнце светит очень ярко. Всё небо светлое. И слабый свет звёзд в нём теряется.
-k41f_083_ref | edge:ru-RU-SvetlanaNeural | Как мой фонарик днём!
-k41p_084_ref | edge:ru-RU-SvetlanaNeural | Да, Филя. Так и с фонариком: днём вокруг светлее.
-k41t_085_ref | edge:ru-RU-SvetlanaNeural | А звёзды большие?
-k41p_086_ref | edge:ru-RU-SvetlanaNeural | Огромные! Больше, чем вся Земля. Просто очень далеко.
-k41r_087_ref | edge:ru-RU-SvetlanaNeural | А почему тогда они такие маленькие?
-k41p_088_ref | edge:ru-RU-SvetlanaNeural | Чем дальше, тем меньше. Наш дом с горки кажется маленьким.
-k41r_089_ref | edge:ru-RU-SvetlanaNeural | А вблизи он большой! Значит, звёзды просто далеко!
-k41p_090_ref | edge:ru-RU-SvetlanaNeural | Да! Они не маленькие, а далёкие.
-k41b_091_ref | edge:ru-RU-SvetlanaNeural | А ночью с+олнца нет. Небо тёмное. И звёзды сразу в+идно!
-k41t_092_ref | edge:ru-RU-SvetlanaNeural | А луна? Её и днём в+идно.
-k41p_093_ref | edge:ru-RU-SvetlanaNeural | Луна близко к нам. Она большая и яркая. Поэтому её в+идно и днём.
-k41r_094_ref | edge:ru-RU-SvetlanaNeural | А с+олнце? Оно тоже звезда?
-k41p_095_ref | edge:ru-RU-SvetlanaNeural | Да! С+олнце тоже звезда. Самая близкая к нам.
-k41r_096_ref | edge:ru-RU-SvetlanaNeural | Значит, днём одна звезда на небе всё-таки есть! С+олнце!
-k41b_102_ref | edge:ru-RU-SvetlanaNeural | Давайте проверим ещё раз. Вечером, когда стемнеет.
-k41b_103_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, с+олнце садится. Небо темнеет.
-k41f_104_ref | edge:ru-RU-SvetlanaNeural | Кто первый увидит звезду?
-k41r_105_ref | edge:ru-RU-SvetlanaNeural | Я! Сверху лучше в+идно!
-k41r_106_ref | edge:ru-RU-SvetlanaNeural | Ой. Пока смотрел вверх, уехал вниз!
-k41t_110_ref | edge:ru-RU-SvetlanaNeural | Небо ещё светлое. И звёзд пока нет.
-k41b_111_ref | edge:ru-RU-SvetlanaNeural | С+олнце ещё светит. Подождём, когда совсем стемнеет.
-k41f_113_ref | edge:ru-RU-SvetlanaNeural | Рон, а ты опять будешь считать?
-k41r_114_ref | edge:ru-RU-SvetlanaNeural | Обязательно! В этот раз до тысячи!
-k41r_115_ref | edge:ru-RU-SvetlanaNeural | Теперь фонарик яркий-яркий!
-k41f_116_ref | edge:ru-RU-SvetlanaNeural | Это тот же фонарик! А ночью он ярче!
-k41p_117_ref | edge:ru-RU-SvetlanaNeural | Он светит так же. Просто вокруг темно.
-k41b_118_ref | edge:ru-RU-SvetlanaNeural | И звёзды на месте! Никуда не делись!
-k41r_119_ref | edge:ru-RU-SvetlanaNeural | Раз, два, три… Ой, сбился! Их опять тысяча!
-k41t_124_ref | edge:ru-RU-SvetlanaNeural | Красота! Одна мигает, другая сверкает!
-k41t_125_ref | edge:ru-RU-SvetlanaNeural | Днём на небе с+олнце, а звёзды ждут. А ночью их очередь!
-k41f_126_ref | edge:ru-RU-SvetlanaNeural | Как будто звёзды играют с солнцем в прятки!
-k41p_127_ref | edge:ru-RU-SvetlanaNeural | Почти так. Только они не прячутся. Днём их просто не в+идно.
-k41r_128_ref | edge:ru-RU-SvetlanaNeural | Звёзды, привет! Я знаю, днём вы тоже там!
-k41t_129_ref | edge:ru-RU-SvetlanaNeural | Ночью кататься ещё веселее!
-k41b_131_ref | edge:ru-RU-SvetlanaNeural | Как будто едешь прямо к звёздам!
-k41p_132_ref | edge:ru-RU-SvetlanaNeural | Ура! Я тоже еду!
-k41f_133_ref | edge:ru-RU-SvetlanaNeural | Ночью всё небо в огоньках.
-k41p_134_ref | edge:ru-RU-SvetlanaNeural | А днём они тоже там. Мы теперь знаем.
-k41r_135_ref | edge:ru-RU-SvetlanaNeural | Завтра днём помашу звёздам. Пусть знают, что я их помню!
-k41t_141_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте домой. Холодно!
-k41p_142_ref | edge:ru-RU-SvetlanaNeural | Звёзды никуда не прячутся. Днём их не в+идно, потому что с+олнце светит ярко. А ночью темно, и звёзды в+идно.
-k41r_143_ref | edge:ru-RU-SvetlanaNeural | А я запишу: с+олнце тоже звезда! Самая главная!
-k41f_144_ref | edge:ru-RU-SvetlanaNeural | И фонарик ночью ярче. Хотя светит так же.
-k41b_146_ref | edge:ru-RU-SvetlanaNeural | А Рон сегодня считал звёзды целых два раза!
-k41r_147_ref | edge:ru-RU-SvetlanaNeural | И оба раза сбился.
-k41t_153_ref | edge:ru-RU-SvetlanaNeural | Уж+е ночь. А мы только поужинали.
-k41f_154_ref | edge:ru-RU-SvetlanaNeural | Зимой так рано темнеет! Ещё вечер, а уж+е темно. Почему?
-k41b_155_ref | edge:ru-RU-SvetlanaNeural | Вот это загадка! Завтра узнаем!
-k41p_156_ref | edge:ru-RU-SvetlanaNeural | Т+ише. Топа уж+е спит.
-k41r_157_ref | edge:ru-RU-SvetlanaNeural | Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!
+k42b_000_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите на часы! Ещё рано. А небо уж+е темнеет!
+k42r_001_ref | edge:ru-RU-SvetlanaNeural | Ух! Ещё разочек! Пока светло!
+k42f_002_ref | edge:ru-RU-SvetlanaNeural | Мы же только пообедали! А уж+е вечер!
+k42r_003_ref | edge:ru-RU-SvetlanaNeural | С+олнышко, подожди! Мы ещё не накатались!
+k42r_008_ref | edge:ru-RU-SvetlanaNeural | Не допрыгнул. А с+олнце уж+е совсем низко.
+k42b_009_ref | edge:ru-RU-SvetlanaNeural | Почему зимой так рано темнеет? Вот это загадка!
+k42t_010_ref | edge:ru-RU-SvetlanaNeural | Ой! Внизу уж+е совсем темно!
+k42r_011_ref | edge:ru-RU-SvetlanaNeural | Уж+е ночь! А мы даже не поужинали!
+k42f_012_ref | edge:ru-RU-SvetlanaNeural | Может, с+олнце устало? И легло спать пораньше?
+k42t_014_ref | edge:ru-RU-SvetlanaNeural | Как я после каши!
+k42r_018_ref | edge:ru-RU-SvetlanaNeural | Я знаю! С+олнце замёрзло! И убежало греться!
+k42p_019_ref | edge:ru-RU-SvetlanaNeural | С+олнце не мёрзнет, Рон. Оно горячее-горячее.
+k42t_020_ref | edge:ru-RU-SvetlanaNeural | Тогда, может, часы сломались?
+k42r_021_ref | edge:ru-RU-SvetlanaNeural | Тик-так. Тик-так. Часы идут!
+k42p_022_ref | edge:ru-RU-SvetlanaNeural | Часы не спешат. Это день стал короче.
+k42b_023_ref | edge:ru-RU-SvetlanaNeural | Короче? Как хвостик у Рона?
+k42r_024_ref | edge:ru-RU-SvetlanaNeural | Эй! Мой хвостик не короткий!
+k42p_030_ref | edge:ru-RU-SvetlanaNeural | Давайте завтра след+ить за с+олнцем. С самого утра!
+k42r_031_ref | edge:ru-RU-SvetlanaNeural | Будильник звенит. Уж+е утро?
+k42r_032_ref | edge:ru-RU-SvetlanaNeural | А за окном ещё ночь! Темно!
+k42b_033_ref | edge:ru-RU-SvetlanaNeural | Часы говорят: пора вставать. А с+олнце ещё спит.
+k42t_034_ref | edge:ru-RU-SvetlanaNeural | Тогда и я ещё посплю…
+k42p_038_ref | edge:ru-RU-SvetlanaNeural | Вставайте! Скоро с+олнце выйдет. Б+удем за ним след+ить!
+k42p_039_ref | edge:ru-RU-SvetlanaNeural | Вот и с+олнце! Оно вышло совсем низко.
+k42r_040_ref | edge:ru-RU-SvetlanaNeural | Низко-низко! Почти на земле!
+k42f_041_ref | edge:ru-RU-SvetlanaNeural | А летом оно поднималось высоко-высоко. Над самой головой!
+k42t_042_ref | edge:ru-RU-SvetlanaNeural | Утром с+олнце тут. Запомним!
+k42r_043_ref | edge:ru-RU-SvetlanaNeural | А я буду смотреть прямо на с+олнце! Чтобы не убежало!
+k42b_044_ref | edge:ru-RU-SvetlanaNeural | Нет, Рон! На с+олнце смотреть нельзя. Глазам больно!
+k42r_046_ref | edge:ru-RU-SvetlanaNeural | Тогда я буду слушать с+олнце!
+k42f_053_ref | edge:ru-RU-SvetlanaNeural | С+олнце не тикает, Рон!
+k42r_055_ref | edge:ru-RU-SvetlanaNeural | А я слышу! Это Топа хрустит снегом!
+k42p_061_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте на горку. Днём посмотрим ещё раз.
+k42f_062_ref | edge:ru-RU-SvetlanaNeural | Ура! Вдвоём веселее!
+k42t_063_ref | edge:ru-RU-SvetlanaNeural | Уж+е день. А с+олнце всё равно низко.
+k42p_064_ref | edge:ru-RU-SvetlanaNeural | Днём оно выше всего. Выше уж+е не поднимется.
+k42r_065_ref | edge:ru-RU-SvetlanaNeural | Это самое высокое? Летом оно было высоко-высоко!
+k42r_067_ref | edge:ru-RU-SvetlanaNeural | Даже я прыгаю выше!
+k42b_072_ref | edge:ru-RU-SvetlanaNeural | Значит, зимой с+олнце ходит низко. А летом высоко.
+k42t_073_ref | edge:ru-RU-SvetlanaNeural | И вечером опять спрячется за горку. Рано-рано.
+k42r_074_ref | edge:ru-RU-SvetlanaNeural | Я быстрее с+олнца! Я уж+е внизу!
+k42p_080_ref | edge:ru-RU-SvetlanaNeural | Ух! Ветер в ушах!
+k42p_081_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте греться. Я покажу секрет с фонариком.
+k42b_082_ref | edge:ru-RU-SvetlanaNeural | Чай горячий. Пейте потихоньку.
+k42f_083_ref | edge:ru-RU-SvetlanaNeural | Тёплый! А на +улице мороз.
+k42t_084_ref | edge:ru-RU-SvetlanaNeural | Может, это мороз укорачивает день? Откусывает по кусочку!
+k42r_086_ref | edge:ru-RU-SvetlanaNeural | Как я печенье!
+k42p_091_ref | edge:ru-RU-SvetlanaNeural | Нет, Топа. Мороз тут ни при чём. Всё дело в с+олнце.
+k42r_092_ref | edge:ru-RU-SvetlanaNeural | Может, с+олнце зимой ленится? Встаёт поздно, ложится рано?
+k42b_094_ref | edge:ru-RU-SvetlanaNeural | Совсем как Топа!
+k42t_095_ref | edge:ru-RU-SvetlanaNeural | Я не ленюсь. Я просто люблю поспать.
+k42f_101_ref | edge:ru-RU-SvetlanaNeural | А зимой и мне хочется поспать подольше.
+k42b_102_ref | edge:ru-RU-SvetlanaNeural | Потому что за окном темно. Как будто всё время вечер.
+k42p_103_ref | edge:ru-RU-SvetlanaNeural | Мне нужен фонарик. И Рон.
+k42r_104_ref | edge:ru-RU-SvetlanaNeural | Я? А зачем я?
+k42p_105_ref | edge:ru-RU-SvetlanaNeural | Ты будешь Землёй. Пойдёмте в комнату!
+k42p_106_ref | edge:ru-RU-SvetlanaNeural | Фонарик — это с+олнце. А Рон — наша Земля.
+k42p_107_ref | edge:ru-RU-SvetlanaNeural | Рон, покружись. Земля всё время кружится.
+k42r_108_ref | edge:ru-RU-SvetlanaNeural | Ой! Фонарик то спереди, то сзади!
+k42p_109_ref | edge:ru-RU-SvetlanaNeural | Да! Где фонарик светит — там день. А за спиной — ночь.
+k42b_110_ref | edge:ru-RU-SvetlanaNeural | Значит, день и ночь бывают, потому что Земля кружится!
+k42r_111_ref | edge:ru-RU-SvetlanaNeural | Ой. У меня голова закружилась.
+k42t_115_ref | edge:ru-RU-SvetlanaNeural | А если у нас день, что на другой стороне Земл+и?
+k42p_116_ref | edge:ru-RU-SvetlanaNeural | Там сейчас ночь. Там малыши спят.
+k42r_117_ref | edge:ru-RU-SvetlanaNeural | Тогда говорим тихо. Чтобы их не разбудить!
+k42f_122_ref | edge:ru-RU-SvetlanaNeural | А почему зимой день короткий? Земля кружится быстрее?
+k42p_123_ref | edge:ru-RU-SvetlanaNeural | Нет. Земля кружится так же. Сейчас нарисую.
+k42p_124_ref | edge:ru-RU-SvetlanaNeural | На картинке дорожка с+олнца летом. Длинная и высокая.
+k42p_125_ref | edge:ru-RU-SvetlanaNeural | А это дорожка зимой. Короткая и низкая.
+k42p_126_ref | edge:ru-RU-SvetlanaNeural | Зимой наша сторона Земл+и чуть отвернулась от с+олнца. Поэтому оно ходит низко.
+k42p_127_ref | edge:ru-RU-SvetlanaNeural | Встаёт поздно, проходит маленький кусочек неба — и уж+е садится.
+k42t_128_ref | edge:ru-RU-SvetlanaNeural | Короткая дорожка — короткий день!
+k42p_129_ref | edge:ru-RU-SvetlanaNeural | Да! А летом дорожка длинная. Поэтому летом светло до самой ночи.
+k42r_130_ref | edge:ru-RU-SvetlanaNeural | Значит, с+олнце не ленится! Оно просто зимой ходит короче!
+k42b_131_ref | edge:ru-RU-SvetlanaNeural | А ночь зимой длинная-длинная.
+k42f_132_ref | edge:ru-RU-SvetlanaNeural | Зат+о ночью можно долго смотреть на небо!
+k42b_133_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, ещё рано. А с+олнце уж+е садится.
+k42t_134_ref | edge:ru-RU-SvetlanaNeural | Короткая дорожка кончилась.
+k42r_135_ref | edge:ru-RU-SvetlanaNeural | Подожди, с+олнце! Я тебе помашу!
+k42r_136_ref | edge:ru-RU-SvetlanaNeural | Пока, с+олнышко! До завтра!
+k42f_137_ref | edge:ru-RU-SvetlanaNeural | А завтра день будет ещё короче?
+k42p_138_ref | edge:ru-RU-SvetlanaNeural | Чуть-чуть. В конце декабря будет самая длинная ночь. А после неё дни начнут расти.
+k42r_139_ref | edge:ru-RU-SvetlanaNeural | Дни растут? Как цветы?
+k42p_140_ref | edge:ru-RU-SvetlanaNeural | Да! Каждый день по капельке. А летом снова б+удем гулять до самой ночи!
+k42b_141_ref | edge:ru-RU-SvetlanaNeural | Ура!
+k42t_142_ref | edge:ru-RU-SvetlanaNeural | Ура!
+k42r_143_ref | edge:ru-RU-SvetlanaNeural | Ура!
+k42f_144_ref | edge:ru-RU-SvetlanaNeural | Ура!
+k42p_145_ref | edge:ru-RU-SvetlanaNeural | Ура!
+k42t_146_ref | edge:ru-RU-SvetlanaNeural | Пока катились, стало ещё темнее!
+k42r_148_ref | edge:ru-RU-SvetlanaNeural | Последний разок! Пока не стемнело!
+k42f_149_ref | edge:ru-RU-SvetlanaNeural | Зимой ночь длинная. Но мне не страшно. У Пика фонарик!
+k42t_150_ref | edge:ru-RU-SvetlanaNeural | И снег ночью блестит. Красиво!
+k42b_151_ref | edge:ru-RU-SvetlanaNeural | Длинная ночь — значит, долго можно смотреть на небо.
+k42r_152_ref | edge:ru-RU-SvetlanaNeural | А я буду спать долго-долго! Зимой можно!
+k42r_158_ref | edge:ru-RU-SvetlanaNeural | Ночь длинная. Значит, в этот раз я насчитаю больше!
+k42f_160_ref | edge:ru-RU-SvetlanaNeural | Только не сбейся, Рон!
+k42t_161_ref | edge:ru-RU-SvetlanaNeural | Холодно! Пойдёмте домой.
+k42p_162_ref | edge:ru-RU-SvetlanaNeural | Зимой с+олнце ходит низко и по короткой дорожке. Поэтому темнеет рано.
+k42r_163_ref | edge:ru-RU-SvetlanaNeural | А я запишу: с+олнце не ленится! Оно просто зимой меньше гуляет!
+k42f_166_ref | edge:ru-RU-SvetlanaNeural | А ещё Земля всё время кружится. Как Рон!
+k42r_167_ref | edge:ru-RU-SvetlanaNeural | Только у Земл+и голова не кружится.
+k42t_172_ref | edge:ru-RU-SvetlanaNeural | Ночь длинная. Буду спать долго-долго.
+k42f_173_ref | edge:ru-RU-SvetlanaNeural | А куда зимой прячутся бабочки? Летом их было много. А сейчас ни одной!
+k42b_174_ref | edge:ru-RU-SvetlanaNeural | Вот это загадка! Завтра узнаем!
+k42p_175_ref | edge:ru-RU-SvetlanaNeural | Т+ише. Топа уж+е спит.
