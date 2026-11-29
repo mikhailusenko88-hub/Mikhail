@@ -1,2 +1,2 @@
-# 2026-11-28 — серия 41 (сборка 41b): en es pt hi de fr
-41b en es pt hi de fr
+# 2026-11-29 — серия 42 (сборка 42 «Почему рано темнеет?!»): en es pt hi de fr
+42 en es pt hi de fr
