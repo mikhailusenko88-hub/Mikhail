@@ -69,3 +69,4 @@
 | 2026-11-28 | 1 | mass_cars №14 | Jiguli | https://youtube.com/shorts/RHHKIvUxXd8 | public |
 | 2026-11-28 | 2 | mass_cities №7 | Olmaliq | https://youtube.com/shorts/pKPbOLBj6zo | public |
 | 2026-11-28 | 3 | mass_cars №15 | Nexia | https://youtube.com/shorts/L399KRB8pbI | public |
+| 2026-11-29 | 1 | mass_cars №16 | Gentra | https://youtube.com/shorts/eHJeszdPQos | public |

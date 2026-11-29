@@ -1706,6 +1706,16 @@
    "link": "https://youtube.com/shorts/L399KRB8pbI",
    "title": "1000 ta shar! Nexia, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №15 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-29",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 16,
+   "final": false,
+   "link": "https://youtube.com/shorts/eHJeszdPQos",
+   "title": "1000 ta shar! Cobalt, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №16 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1716,28 +1726,28 @@
  ],
  "mass": {
   "cars": {
-   "no": 15,
+   "no": 16,
    "cnt": {
-    "Malibu": 6,
+    "Malibu": 7,
     "Damas": 7,
     "Onix": 7,
     "Kia K5": 6,
-    "Gentra": 15,
-    "Nexia": 15,
+    "Gentra": 16,
+    "Nexia": 16,
     "BYD Song": 6,
-    "Cobalt": 15,
+    "Cobalt": 16,
     "Matiz": 6,
-    "Lacetti": 6,
+    "Lacetti": 7,
     "Equinox": 6,
-    "Labo": 6,
-    "Spark": 6,
+    "Labo": 7,
+    "Spark": 7,
     "Tahoe": 6,
-    "Jiguli": 6,
+    "Jiguli": 7,
     "Captiva": 6,
     "Chery Tiggo": 7,
-    "Epica": 6,
+    "Epica": 7,
     "Tracker": 6,
-    "Tico": 6
+    "Tico": 7
    },
    "results": [
     {
@@ -1934,6 +1944,19 @@
      ],
      "in_cup": 375,
      "link": "https://youtube.com/shorts/L399KRB8pbI"
+    },
+    {
+     "no": 16,
+     "date": "2026-11-29",
+     "slot": 1,
+     "winner": "Gentra",
+     "top3": [
+      "Gentra",
+      "Tico",
+      "Epica"
+     ],
+     "in_cup": 415,
+     "link": "https://youtube.com/shorts/eHJeszdPQos"
     }
    ]
   },
