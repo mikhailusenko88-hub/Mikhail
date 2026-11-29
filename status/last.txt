@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-11-29 слот 2: mass_cities №8 https://youtube.com/shorts/joboaEnoPCI, за 38 с
+ВЫЛОЖЕНО 2026-11-29 слот 3: mass_cars №17 https://youtube.com/shorts/UsNJg8Gvv_4, за 28 с
 
 {
- "title": "1000 ta shar! Samarqand, Shahrisabz, Nukus… Qaysi shahar yutadi? Какой город победит? №8 #shorts",
- "description": "1000 ta shar — 10 ta shahar. Qaysi shaharning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 городов Узбекистана. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Nukus, Chirchiq, Toshkent, Margʻilon, Navoiy, Qoʻqon, Shahrisabz, Samarqand, Andijon, Zarafshon\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Cobalt, Kia K5, Tracker… Qaysi mashina yutadi? Какая машина победит? №17 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Cobalt, Tahoe, Equinox, Tracker, Gentra, Captiva, Matiz, Nexia, BYD Song, Kia K5\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,29 +13,30 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "qaysi shahar yutadi",
-  "какой город победит",
-  "города узбекистана",
+  "qaysi mashina yutadi",
+  "какая машина победит",
+  "mashina",
+  "chevrolet",
   "1000 marbles",
-  "Nukus",
-  "Chirchiq",
-  "Toshkent",
-  "Margʻilon"
+  "Cobalt",
+  "Tahoe",
+  "Equinox",
+  "Tracker"
  ]
 }
 
 --- журнал (время Ташкента) ---
-15:35:39 режим publish, событие workflow_dispatch
-15:35:40 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-15:35:49 комментарии: роликов просмотрено: 15, комментариев: 0
-15:35:49 «1000 ta shar» (cities) №8: Nukus, Chirchiq, Toshkent, Margʻilon, Navoiy, Qoʻqon, Shahrisabz, Samarqand, Andijon, Zarafshon
-15:35:53 «1000 шарик»: действие 18.1 с, ролик 22.6 с; в кубке 340; победа Shahrisabz 42
-15:35:54 кадр 0 / 678
-15:35:58 кадр 150 / 678
-15:36:02 кадр 300 / 678
-15:36:05 кадр 450 / 678
-15:36:09 кадр 600 / 678
-15:36:14 ролик готов: 23 с, 11 МБ, сборка 34 с; победил Shahrisabz, топ-3: Shahrisabz, Navoiy, Nukus, в кубке 340
-15:36:16 YouTube: https://youtube.com/shorts/joboaEnoPCI
-15:36:17 в плейлисте
-15:36:17 статус: public uploaded
+19:35:26 режим publish, событие workflow_dispatch
+19:35:27 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+19:35:33 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+19:35:33 «1000 ta shar» (cars) №17: Cobalt, Tahoe, Equinox, Tracker, Gentra, Captiva, Matiz, Nexia, BYD Song, Kia K5
+19:35:37 «1000 шарик»: действие 19.8 с, ролик 24.3 с; в кубке 359; победа Nexia 44
+19:35:37 кадр 0 / 729
+19:35:40 кадр 150 / 729
+19:35:43 кадр 300 / 729
+19:35:45 кадр 450 / 729
+19:35:47 кадр 600 / 729
+19:35:52 ролик готов: 24 с, 10 МБ, сборка 25 с; победил Nexia, топ-3: Nexia, Tracker, Matiz, в кубке 359
+19:35:53 YouTube: https://youtube.com/shorts/UsNJg8Gvv_4
+19:35:54 в плейлисте
+19:35:54 статус: public uploaded

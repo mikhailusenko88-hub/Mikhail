@@ -71,3 +71,4 @@
 | 2026-11-28 | 3 | mass_cars №15 | Nexia | https://youtube.com/shorts/L399KRB8pbI | public |
 | 2026-11-29 | 1 | mass_cars №16 | Gentra | https://youtube.com/shorts/eHJeszdPQos | public |
 | 2026-11-29 | 2 | mass_cities №8 | Shahrisabz | https://youtube.com/shorts/joboaEnoPCI | public |
+| 2026-11-29 | 3 | mass_cars №17 | Nexia | https://youtube.com/shorts/UsNJg8Gvv_4 | public |
