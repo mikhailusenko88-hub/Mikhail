@@ -1,2 +1,2 @@
-# старый Shorts 42 снять (новый — от 42b)
-cancel vTlTn6e7JxY
+# Shorts 42b — ср 02.12 10:30 (Shorts в будни 10:30)
+short 42b 42 2026-12-02T10:30 --again
