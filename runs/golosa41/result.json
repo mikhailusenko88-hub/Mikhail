@@ -1,0 +1,76 @@
+{
+ "ok": true,
+ "err": null,
+ "start": {
+  "ok": true,
+  "series": "Кот Барсик",
+  "episode": 97,
+  "title": "Ударения Рона 2",
+  "scenes": 4,
+  "errors": [],
+  "unknownWords": [],
+  "unknownObjects": [],
+  "unknownNames": [],
+  "probe": [
+   "Ронни: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\",\"udar\":1.25}",
+   "Роня: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\",\"udar\":1.5}",
+   "Филя: НЕ ПРИМЕНЁН (нет героя)",
+   "Топа: НЕ ПРИМЕНЁН (нет героя)",
+   "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+   "Пик: НЕ ПРИМЕНЁН (нет героя)"
+  ]
+ },
+ "video": {
+  "name": "Кот Барсик - 97. Ударения Рона 2",
+  "path": "video/Кот Барсик - 97. Ударения Рона 2.mp4",
+  "frames": 6020,
+  "sec": 509,
+  "ok": true,
+  "err": ""
+ },
+ "card": {
+  "status": "built",
+  "dur": 240.78499999999997,
+  "video": "video/Кот Барсик - 97. Ударения Рона 2.mp4",
+  "voiceFb": 0,
+  "made": {
+   "app": "студия",
+   "ver": "732e2a8",
+   "intro": "after",
+   "open": "new",
+   "q": "hq",
+   "at": 58.8,
+   "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+  },
+  "perf": {
+   "r": 10,
+   "e": 65,
+   "b": 8,
+   "w": 1,
+   "n": 6020,
+   "at": 6020,
+   "pipe": true
+  }
+ },
+ "stat": {
+  "tts": 0,
+  "ttsFail": 0,
+  "voice": 37,
+  "voiceFail": 0,
+  "voiceSec": 24,
+  "ttsSec": 0,
+  "frames": 6020,
+  "dialogs": [],
+  "errors": [],
+  "stages": [],
+  "lufs_in": -18.7,
+  "lufs_out": -15.2,
+  "gain_db": 3.7
+ },
+ "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+ "total_sec": 827,
+ "mode": "как в кино",
+ "res": 1080,
+ "fps": 25
+}
