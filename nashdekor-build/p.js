@@ -70,6 +70,17 @@ if (P.list) {
 
 /* ================= страница товара ================= */
 const X = P.item; if (!X) return;
+
+/* Телефон: блок «Цена и заказ» — сразу под выбором цвета, а не в самом низу после характеристик и описания
+   (разбор сайта 30.11.2026: с телефона до цены не доходили). На компьютере — справа, как был. */
+(() => {
+  const buy = document.querySelector(".ptop > aside.buy"), col = document.querySelector(".ptop .colors"), home = buy && buy.parentNode;
+  if (!buy || !col || !window.matchMedia) return;
+  const mq = matchMedia("(max-width: 860px)");
+  const place = () => { if (mq.matches) { if (col.nextElementSibling !== buy) col.after(buy); } else if (buy.parentNode !== home) home.appendChild(buy); };
+  place();
+  if (mq.addEventListener) mq.addEventListener("change", place); else if (mq.addListener) mq.addListener(place);
+})();
 const PAINT = P.paint || [];
 const isWood = X.c === "color";
 let cur = { name: "Белый", hex: WHITE, code: "" };    // выбранный цвет покраски
@@ -168,8 +179,11 @@ function wallCalc(){
   wall.W = Wcm; wall.H = Hcm; wall.open = Math.max(0, +($("wO") || {}).value || 0); wall.reserve = !!($("wR") && $("wR").checked);
   const area = Wcm * Hcm / 10000, net = Math.max(0, area - wall.open);
   if (!Wcm || !Hcm) { wall.pcs = 0; return; }
-  const cols = Math.ceil(Wcm * 10 / (X.s || X.w)), perCol = Math.ceil(Hcm * 10 / X.l);   // s — шаг укладки (луверы: замок 3–4 мм под соседнюю)
-  wall.pcs = Math.ceil(cols * perCol * (area ? net / area : 1) * (wall.reserve ? 1.1 : 1));
+  // целым счётом, как на главной и в боте: в дробях 50 × 1,1 = 55,00000000000001 → лишняя панель (исправлено 30.11.2026)
+  const ceilDiv = (a, b) => { const q = Math.floor(a / b); return q * b < a ? q + 1 : q; };
+  const Wmm = Math.round(Wcm * 10), Hmm = Math.round(Hcm * 10), wallMm = Wmm * Hmm || 1, netMm = Math.max(0, wallMm - Math.round(wall.open * 100) * 10000);
+  const cols = ceilDiv(Wmm, X.s || X.w), perCol = ceilDiv(Hmm, X.l);   // s — шаг укладки (луверы: замок 3–4 мм под соседнюю)
+  wall.pcs = ceilDiv(cols * perCol * netMm * (wall.reserve ? 110 : 100), wallMm * 100);
   wall.area = area; wall.net = net;
 }
 function renderWall(){

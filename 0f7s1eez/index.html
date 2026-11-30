@@ -286,6 +286,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="note" id="rArea"></div>
       <div class="lines" id="rLines"></div>
       <a class="btn" href="#order" style="width:100%">Отправить расчёт</a>
+      <div id="calcMsg" hidden style="margin-top:12px"><p class="note" style="margin:0 0 6px">Или получите этот расчёт в мессенджер — он сохранится в переписке с ботом, и менеджеру его можно отправить прямо оттуда:</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><a class="btn ghost" id="calcMax" href="#" target="_blank" rel="noopener" data-max>В MAX</a><a class="btn ghost" id="calcTg" href="#" target="_blank" rel="noopener" data-tg>В Telegram</a></div></div>
       <p class="note" style="margin:10px 0 0">Покраска и монтаж не входят. Клей и шпаклёвку для швов подберём под панель.</p>
     </div>
   </div>
@@ -541,20 +543,48 @@ function opts(sel, filter, def){
 }
 
 /* Расчёт: колонки по ширине стены, кусков по высоте, минус проёмы, плюс запас */
+/* Целым счётом, как бот (bot/calc.py): в дробях 50 × 1,1 = 55,00000000000001 → считалась лишняя панель (исправлено 30.11.2026) */
+const ceilDiv = (a, b) => { const q = Math.floor(a / b); return q * b < a ? q + 1 : q; };
 function calc(){
   const W = Math.max(0, +$("cW").value || 0), H = Math.max(0, +$("cH").value || 0);
-  const open = Math.max(0, +$("cOpen").value || 0), k = $("cReserve").checked ? 1.1 : 1;
+  const open = Math.max(0, +$("cOpen").value || 0), R = $("cReserve").checked ? 10 : 0;
   const p = byA[$("cPanel").value];
   const area = W * H / 10000, net = Math.max(0, area - open);
   const out = { area, net, rows: [], sum: 0, unknown: false };
   if (!p || !W || !H) return out;
-  const cols = Math.ceil(W * 10 / (p.s || p.w)), perCol = Math.ceil(H * 10 / p.l);   // s — шаг укладки (луверы: 120 мм, замок 3–4 мм под соседнюю → 116)
-  const pcs = Math.ceil(cols * perCol * (area ? net / area : 1) * k);
+  const Wmm = Math.round(W * 10), Hmm = Math.round(H * 10), wall = Wmm * Hmm || 1, netmm = Math.max(0, wall - Math.round(open * 100) * 10000);
+  const cols = ceilDiv(Wmm, p.s || p.w), perCol = ceilDiv(Hmm, p.l);   // s — шаг укладки (луверы: 120 мм, замок 3–4 мм под соседнюю → 116)
+  const pcs = ceilDiv(cols * perCol * netmm * (100 + R), wall * 100);   // сетка × доля стены без окон и дверей × запас
   const add = (x, n) => { out.rows.push({ x, n }); if (x.r) out.sum += n * x.r; else out.unknown = true; };
   add(p, pcs);
-  if ($("cPlinthOn").checked) { const x = byA[$("cPlinth").value]; if (x) add(x, Math.ceil(W * 10 / x.l * k)); }
-  if ($("cCorniceOn").checked) { const x = byA[$("cCornice").value]; if (x) add(x, Math.ceil(W * 10 / x.l * k)); }
+  if ($("cPlinthOn").checked) { const x = byA[$("cPlinth").value]; if (x) add(x, ceilDiv(Wmm * (100 + R), 100 * x.l)); }
+  if ($("cCorniceOn").checked) { const x = byA[$("cCornice").value]; if (x) add(x, ceilDiv(Wmm * (100 + R), 100 * x.l)); }
   return out;
+}
+/* «Получить расчёт в MAX / Telegram» (30.11.2026): бот открывается с меткой site_lw_… и показывает тот же расчёт
+   с кнопкой «Отправить расчёт менеджеру» — без формы. Метка: lw_<панель hex>_<ширина мм>_<высота мм>_<окна и двери дм²>_<запас %>
+   [_<плинтус hex|0>_<карниз hex|0>] — как core.wall_link_payload в боте. Telegram пропускает до 64 знаков. */
+const hexOf = s => Array.from(new TextEncoder().encode(s), b => b.toString(16).padStart(2, "0")).join("");
+function wallPayload(){
+  const p = byA[$("cPanel").value], W = Math.round((+$("cW").value || 0) * 10), H = Math.round((+$("cH").value || 0) * 10);
+  if (!p || W <= 0 || H <= 0 || W > 100000 || H > 20000) return "";
+  const O = Math.min(999999, Math.max(0, Math.round((+$("cOpen").value || 0) * 100)));
+  let s = ["site_lw", hexOf(p.a), W, H, O, $("cReserve").checked ? 10 : 0].join("_");
+  const pl = $("cPlinthOn").checked && byA[$("cPlinth").value] ? $("cPlinth").value : "";
+  const co = $("cCorniceOn").checked && byA[$("cCornice").value] ? $("cCornice").value : "";
+  if (pl || co) { const t = s + "_" + (pl ? hexOf(pl) : "0") + "_" + (co ? hexOf(co) : "0"); if (t.length <= 64) s = t; }
+  return s.length <= 64 ? s : "";
+}
+let inMaxApp = false;
+try { inMaxApp = /WebAppData=/.test(location.hash) || !!sessionStorage.getItem("WebAppData"); } catch (e) {}
+function renderCalcMsg(){
+  const box = $("calcMsg"); if (!box) return;
+  const pl = inMaxApp ? "" : wallPayload();      // внутри MAX свой «Отправить расчёт в MAX» (assets/max.js)
+  box.hidden = !pl || !(SHOP.max || SHOP.telegram);
+  if (box.hidden) return;
+  $("calcMax").hidden = !SHOP.max; $("calcTg").hidden = !SHOP.telegram;
+  if (SHOP.max) $("calcMax").href = SHOP.max + "?start=" + pl;
+  if (SHOP.telegram) $("calcTg").href = SHOP.telegram + "?start=" + pl;
 }
 /* Быстрый выбор панели в расчёте: группы и карточки с фото вместо длинного списка */
 const PG = [["paint", "Под покраску", x => x.c === "panel"], ["s3", "Дерево · 3 рейки", x => series(x) === "s3"],
@@ -593,6 +623,7 @@ function renderCalc(){
     const pack = boxes ? `${boxes} кор.${rest ? " + " + rest + " шт" : ""}` : `${n} шт поштучно`;
     return `<div><span>${x.a} · ${KIND[x.c].toLowerCase()}<br><small class="note">${colorOf(x.a)}</small></span><span class="num">${n} шт<br><small class="note">${pack}${x.r ? " · " + fmt(n * x.r) + " ₽" : ""}</small></span></div>`;
   }).join("");
+  renderCalcMsg();
 }
 function calcText(){
   const r = calc(); if (!r.rows.length) return "";

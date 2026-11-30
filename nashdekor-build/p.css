@@ -186,3 +186,5 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 .sections a[aria-current="page"]{border-bottom:2px solid var(--ink)}
 .sections.stuck{clip-path:inset(0 -100vmax -12px);box-shadow:0 0 0 100vmax var(--bg),0 8px 10px -8px rgba(0,0,0,.18)}
 main h2[id]{scroll-margin-top:130px}
+/* телефон: «Цена и заказ» под выбором цвета (p.js переносит блок, 30.11.2026) */
+@media (max-width:860px){.ptop .colors+.buy{margin-top:18px}}
