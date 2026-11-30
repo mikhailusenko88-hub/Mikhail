@@ -1,2 +1,2 @@
-# закрытые копии 42b (двойники 2s6cvqVQV_w и A6r6Yt8_U0A с таймером)
-delete --dry PMK1caChN9I LFlzU3e54LA
+# удалить закрытые копии 42b
+delete PMK1caChN9I LFlzU3e54LA
