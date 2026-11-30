@@ -1,2 +1,2 @@
-# 2026-11-30 22:10 МСК — Claude: Рон с ритмом и мелодией Барсика (ron_bm), высота поднята до Рона: P 1.19; вариант с udar 1.15; вариант медленнее T 1.0
-golosa51 --eng=udar-eng --voice=multik-voice-ronx --golos=Ронни:girl:speaker=ron_bm:P=1.19:T=1.0:F=1.10:R=1.7:vend=1.7:gap=0.25:qrise=3:laugh=F16,Роня:girl:speaker=ron_bm:P=1.19:T=1.12:F=1.10:R=1.7:vend=1.7:gap=0.25:qrise=3:laugh=F16,Ронька:girl:speaker=ron_bm:P=1.19:T=1.12:udar=1.15:F=1.10:R=1.7:vend=1.7:gap=0.25:qrise=3:laugh=F16
+# 2026-11-30 22:27 МСК — 43d: как 43c, Рон новым голосом (Михаил 30.11 22:14 «ставьте его везде», zametki/2026-11-30-ron-novyj-golos.md), движок mebel-3d; выход чт 03.12 02:00
+43d --shorts
