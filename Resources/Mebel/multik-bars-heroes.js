@@ -474,6 +474,24 @@ async function buildTemplate(name) {
       return l.map(p => { const t = Math.min(1, Math.abs(p[0]) / xm); const v = snap(new THREE.Vector3(p[0] * (1 + o.wx * t), c0[1] + RE2 * (-o.sag * Math.sin(Math.PI * Math.min(1, t * 1.15)) + o.lift * t * t), p[2]), .0004 * sc); return [v.x, v.y, v.z]; }); };
     const SMK = Object.assign({ sag: .28, lift: .62, wx: .45, r: 1.3 }, H6.K.smile || {}), mvar = (d, wx, r) => info.lines.mouth_base.map((l, i) => tube(i === 0 ? l : lip(l, d, wx), .0017 * sc * (r || 1), .0015 * sc * (r || 1), [0.12, 0.04, 0.03], 'mouth'));
     T.mouthSm = info.lines.mouth_base.map((l, i) => tube(i === 0 ? l : smil(l, SMK), .0017 * sc * SMK.r, .0015 * sc * SMK.r, [0.12, 0.04, 0.03], 'mouth')); T.mouthSd = mvar(-.34);
+    // смех для обложки (30.11, Михаил: «лица — смех, не удивление»): под улыбкой «ω» открытый рот «D» — верх по губам улыбки, низ дугой, язык; шерсть внутри рта прячется
+    { const lips = info.lines.mouth_base.slice(1).map(l => smil(l, SMK)).flat().map(V3).sort((a, b) => a.x - b.x);
+      if (lips.length > 3 && lips[0].x < 0 && lips[lips.length - 1].x > 0 && !(H6.K.smehA || []).includes(name)) {   // smehA — у кого рот у края подбородка (Рон): смеётся открытой головой «а»
+        const SQ = Object.assign({ d: .95, tw: .42, th: .4, lift: .8 }, H6.K.smeh || {}), Lc = lips[0], Rc = lips[lips.length - 1], W = Rc.x - Lc.x;
+        const topAt = x => { for (let i = 1; i < lips.length; i++) if (lips[i].x >= x) { const a = lips[i - 1], b = lips[i], t = (x - a.x) / Math.max(1e-6, b.x - a.x); return a.clone().lerp(b, t); } return Rc.clone(); };
+        const yTop = Math.min(...lips.map(p => p.y)), D = (Math.max(Lc.y, Rc.y) - yTop) + RE2 * SQ.d, zc = lips.reduce((a, p) => a + p.z, 0) / lips.length;
+        const onSkin = (q, lift) => { const i = near(q), n = new THREE.Vector3(HN[i * 3], HN[i * 3 + 1], HN[i * 3 + 2]).normalize(), v = new THREE.Vector3(HP[i * 3], HP[i * 3 + 1], HP[i * 3 + 2]);
+          return q.clone().addScaledVector(n, -q.clone().sub(v).dot(n)).addScaledVector(n, lift); };
+        const lift = Lf * SQ.lift + .0006 * sc, NX = 22, NY = 7;
+        const patch = (f, lf) => { const pos = [], idx = []; for (let j = 0; j <= NY; j++) for (let i = 0; i <= NX; i++) { const q = f(i / NX, j / NY); const v = onSkin(q, lf); pos.push(v.x, v.y, v.z); }
+          for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { const a = j * (NX + 1) + i, b = a + 1, c = a + NX + 1, d = c + 1; idx.push(a, c, b, b, c, d); }
+          const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); return g; };
+        const bot = t => { const x = Lc.x + W * t; return new THREE.Vector3(x, Lc.y + (Rc.y - Lc.y) * t - D * Math.pow(Math.sin(Math.PI * t), .75), zc); };
+        const fill = patch((u, v) => { const x = Lc.x + W * u, a = topAt(x), b = bot(u); a.z = b.z = zc; return a.lerp(b, v); }, lift);
+        const cy = yTop - D * .78, tw = W * SQ.tw, th = D * SQ.th;
+        const tongue = patch((u, v) => { const a = (u - .5) * 2, r = v; const x = a * tw * .5 * Math.sqrt(Math.max(0, 1 - .3 * a * a)); return new THREE.Vector3(x * Math.sqrt(r) + (Lc.x + Rc.x) / 2, cy + th * .5 - r * th * (1 - .35 * a * a), zc); }, lift + .0004 * sc);
+        T.mouthL = [item(fill, 0, [0.30, 0.05, 0.06], { name: 'mouthL', group: 'head', part: 1, noOcc: true }), item(tongue, 0, [0.86, 0.36, 0.42], { name: 'mouthL', group: 'head', part: 1, noOcc: true })];
+        T.mouthZ = T.mouthZ || {}; T.mouthZ.smeh = { c: [(Lc.x + Rc.x) / 2, yTop - D * .45, zc], r: [W * .46, D * .5, RE2 * .9] }; } }
     // закрытые глаза: веко цвета шерсти (а не бледный шар) и тёмная линия ресниц — спокойная «‿» и смеющаяся «∩»
     const bs = D.skins.head_blink, bIt = T.items.find(it => it.head === 'blink');
     if (bs && bIt) { const BP = bs.p, nb = bs.nv, eS = info.eyeS || [1, 1, 1], ctr = info.eyes.map(V3), dLs = info.eyes.map((e, ei) => new THREE.Vector3(...(info.eyeDirs ? info.eyeDirs[ei] : [0, 0, 1])).normalize());
@@ -545,20 +563,20 @@ function instance(T, U, baked) {
   }
   const byIt = new Map(I.meshes.filter(m => m.userData.it).map(m => [m.userData.it, m]));
   I.mouthB = T.mouthB.map(it => byIt.get(it)); I.mouthO = T.mouthO.map(it => byIt.get(it)); I.creases = T.creases.map(it => byIt.get(it)); I.lidL = (T.lidL || []).map(it => byIt.get(it));
-  I.mouthSm = (T.mouthSm || []).map(it => byIt.get(it)); I.mouthSd = (T.mouthSd || []).map(it => byIt.get(it)); I.brows = {}; for (const k in (T.brows || {})) I.brows[k] = T.brows[k].map(it => byIt.get(it)); I.lash = {}; for (const k in (T.lash || {})) I.lash[k] = T.lash[k].map(it => byIt.get(it));
+  I.mouthSm = (T.mouthSm || []).map(it => byIt.get(it)); I.mouthL = (T.mouthL || []).map(it => byIt.get(it)); I.mouthSd = (T.mouthSd || []).map(it => byIt.get(it)); I.brows = {}; for (const k in (T.brows || {})) I.brows[k] = T.brows[k].map(it => byIt.get(it)); I.lash = {}; for (const k in (T.lash || {})) I.lash[k] = T.lash[k].map(it => byIt.get(it));
   I.restPose = () => { for (const k of ['head', 'armL', 'armR', 'tail', 'body']) G[k].matrix.identity(); G.legs.forEach(g => g.matrix.identity()); setFace(I, 'base', false, 'neutral', 1); root.updateMatrixWorld(true); partMats(I); };
   I.restPose();
   return I;
 }
 function partMats(I) { const G = I.G, pm = I.fu.uPartM.value; pm[0].copy(G.body.matrixWorld); pm[1].copy(G.head.matrixWorld); pm[2].copy(G.armL.matrixWorld); pm[3].copy(G.armR.matrixWorld); pm[4].copy(G.tail.matrixWorld); pm[5].copy(G.head.matrixWorld);
   I.U.uLegM.value[0].copy(G.legs[0].matrixWorld); I.U.uLegM.value[1].copy(G.legs[1].matrixWorld); }
-const FACE = { joy: ['sm', 'neutral'], smile: ['sm', 'neutral'], happy: ['sm', 'neutral'], love: ['sm', 'neutral'], laugh: ['sm', 'up'], shy: ['sm', 'shy'], sad: ['sd', 'sad'], cry: ['sd', 'sad'], frown: ['b', 'frown'], angry: ['b', 'frown'], surprised: ['b', 'up'], scared: ['sd', 'sad'], sleepy: ['b', 'neutral'] };   // рот (улыбка/грусть) и брови по эмоции — мягко, для детей
+const FACE = { joy: ['sm', 'neutral'], smile: ['sm', 'neutral'], happy: ['sm', 'neutral'], love: ['sm', 'neutral'], laugh: ['sm', 'up'], smeh: ['sm', 'up'], shy: ['sm', 'shy'], sad: ['sd', 'sad'], cry: ['sd', 'sad'], frown: ['b', 'frown'], angry: ['b', 'frown'], surprised: ['b', 'up'], scared: ['sd', 'sad'], sleepy: ['b', 'neutral'] };   // рот (улыбка/грусть) и брови по эмоции — мягко, для детей
 function setFace(I, m, closed, emo, ek) { for (const k in I.heads) I.heads[k].visible = k === (closed ? 'blink' : m); for (const e of I.eyes) { e.e.visible = !closed; e.co.visible = !closed; }
   const fc = FACE[(ek == null || ek > .4) ? emo : 'neutral'] || ['b', 'neutral'], mv = m === 'base' && (!closed || emo === 'joy') ? fc[0] : '';   // joy — глаза «^^» и улыбка «ω» вместе (для обложек)
-  for (const o of I.mouthSm || []) o.visible = mv === 'sm'; for (const o of I.mouthSd || []) o.visible = mv === 'sd'; for (const k in I.brows || {}) for (const o of I.brows[k]) o.visible = k === fc[1];
+  for (const o of I.mouthSm || []) o.visible = mv === 'sm'; const sq = emo === 'smeh' && mv === 'sm' && !closed; for (const o of I.mouthL || []) o.visible = sq; for (const o of I.mouthSd || []) o.visible = mv === 'sd'; for (const k in I.brows || {}) for (const o of I.brows[k]) o.visible = k === fc[1];
   for (const o of I.mouthB) o.visible = !closed && m === 'base' && mv === 'b'; for (const o of I.mouthO) o.visible = !closed && m !== 'base'; for (const o of I.creases) o.visible = closed && !I.lash.calm; for (const o of I.lidL || []) o.visible = !closed; I.fu.uBlink.value = closed ? 1 : 0;
   { const lk = closed ? (/^(laugh|happy|smile|love|joy)$/.test((ek == null || ek > .4) ? emo : '') ? 'up' : 'calm') : ''; for (const k in I.lash || {}) for (const o of I.lash[k]) o.visible = k === lk; }
-  const mz = I.T.mouthZ && !closed && I.T.mouthZ[m]; I.fu.uMouthC.value.set(mz ? mz.c[0] : 0, mz ? mz.c[1] : 0, mz ? mz.c[2] : 0, mz ? 1 : 0); if (mz) I.fu.uMouthR.value.set(mz.r[0], mz.r[1], mz.r[2]); }
+  const mz = I.T.mouthZ && !closed && I.T.mouthZ[sq && I.T.mouthZ.smeh ? 'smeh' : m]; I.fu.uMouthC.value.set(mz ? mz.c[0] : 0, mz ? mz.c[1] : 0, mz ? mz.c[2] : 0, mz ? 1 : 0); if (mz) I.fu.uMouthR.value.set(mz.r[0], mz.r[1], mz.r[2]); }
 const _toB = () => new THREE.Matrix4().set(1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1);
 function eyeMats(I) { const r = I.T.info.re, toB = _toB(); for (const e of I.eyes) { const sc = new THREE.Matrix4().makeScale(1 / r, 1 / r, 1 / r); const M = e.e.material.uniforms.uEyeM.value.multiplyMatrices(sc, e.e.matrixWorld.clone().invert()); if (e.irisInv) M.premultiply(e.irisInv); M.premultiply(toB); } }
 
@@ -685,7 +703,7 @@ H6.frame = function (rig, st, T, L) {
   const br = rig.body ? (rig.body.scale.y - 1) : 0; G.body.matrix.makeScale(1 + br * .5, 1 + br * .3, 1 + br * .5);
   // рот и моргание
   let open = 0; if (rig.mouthPatch && rig.mouthPatch.material.userData.U) open = rig.mouthPatch.material.userData.U.uOpen.value; else if (rig.open) open = rig.open.visible ? Math.min(1, (rig.open.scale.y - 0.25) / 1.1) : 0;
-  const vz = st.vz || {}; let m = 'base'; if (open > .22) m = (vz.o || 0) > (vz.w || 0) * 1.1 ? 'o' : 'a';
+  const vz = st.vz || {}; let m = 'base'; if (open > .22 && !(st.emo === 'smeh' && !(st.talk > .02) && I.T.mouthL)) m = (vz.o || 0) > (vz.w || 0) * 1.1 ? 'o' : 'a';
   const e0 = rig.eyes && rig.eyes[0]; let lid = 1; if (e0 && e0.g) { const sx = e0.g.scale.x || 1, sy = e0.g.scale.y; lid = 1 - Math.min(1, Math.max(0, (1 - sy / sx) / 0.92)); }
   const emo = st.emo || 'neutral'; if (emo === 'sleepy') lid *= .45; if (emo === 'joy') lid = 0;   // joy: смеётся глазами — «^^»
   const ek = st.emoK != null ? st.emoK : 1, et = st.et || 0; setFace(I, m, lid < .25, emo, ek);   /* закрыты только при моргании и сне; прищур от улыбки — глаза открыты */
@@ -724,6 +742,6 @@ function camFrame(I, R, cam) {
   U.uExpo.value = K.expo;
   H6.dbgL = { sun: sun ? [sun.intensity, sun.color.getHexString()] : null, hemi: hemi ? [hemi.intensity, hemi.color.getHexString(), hemi.groundColor.getHexString()] : null, rim: rim ? [rim.visible, rim.intensity] : null, envI: L.envI, fog: f ? [f.near, f.far] : null, sk };
 }
-H6.K = { smile: {}, sun: 1.0, key: 1.0, fill: 1.0, rim: 1.0, rim0: .7, eye: 1.0, sky: 1.0, expo: .62, armRest: { pik: [.45, 0, .5] } };   // armRest: лапки Пика в покое опущены вдоль тела ладошками к себе (а не вперёд и развёрнуты к зрителю)   // сверено по кадрам: Пик серый, кепка Рона не «горит»
+H6.K = { smile: {}, smehA: ['ron'], sun: 1.0, key: 1.0, fill: 1.0, rim: 1.0, rim0: .7, eye: 1.0, sky: 1.0, expo: .62, armRest: { pik: [.45, 0, .5] } };   // armRest: лапки Пика в покое опущены вдоль тела ладошками к себе (а не вперёд и развёрнуты к зрителю)   // сверено по кадрам: Пик серый, кепка Рона не «горит»
 
 })(typeof window !== "undefined" ? window : globalThis);

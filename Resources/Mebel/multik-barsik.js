@@ -4,11 +4,11 @@
 (function (global) {
 'use strict';
 const MKB = global.MKBarsik = { ready: false, error: null, base: 'barsik/', D: null, shellK: 1, shellU: { value: 1 }, desatU: { value: 0.22 }, tintU: { value: null }, trimU: { value: .82 }, softU: { value: .6 }, glossU: { value: 1 }, tailU: { value: 1.1 }, /* tailU — хвост опущен назад дугой, а не стоит «обручем» до плеча (0 — как в данных) */ /* вариант «Б»: подстрижен, гладкий блеск (просьба Михаила 4.11) */ K: { key: 1.4, expo: 0.74 } };   // сверено с кадром Blender: лоб (152,126,84)   // shellU — сила налёта (0 — выключен)
-MKB.BROW = { happy: [.008, .006, .009, .1], smile: [.007, .005, .008, .09], love: [.007, .005, .008, .09], laugh: [.008, .006, .009, .1], surprised: [.008, .028, .008, .22] };   // брови по эмоции (25.11: радость — у переносицы чуть выше, чем у виска: на среднем плане лицо доброе, а не строгое; проба ul/br16), метры модели: [у переносицы, у виска, дуга посередине (вниз — только надбровье); тень века на глазу выше]
-MKB.TILT = { sad: -.24, cry: -.3, shy: -.12, frown: .3, angry: .3, happy: 0, smile: 0, love: 0, laugh: 0, surprised: .1 };   // наклон века: + ниже у переносицы (хмурится), − ниже у виска (грустит)
+MKB.BROW = { happy: [.008, .006, .009, .1], smile: [.007, .005, .008, .09], love: [.007, .005, .008, .09], laugh: [.008, .006, .009, .1], smeh: [.008, .006, .009, .1], surprised: [.008, .028, .008, .22] };   // брови по эмоции (25.11: радость — у переносицы чуть выше, чем у виска: на среднем плане лицо доброе, а не строгое; проба ul/br16), метры модели: [у переносицы, у виска, дуга посередине (вниз — только надбровье); тень века на глазу выше]
+MKB.TILT = { sad: -.24, cry: -.3, shy: -.12, frown: .3, angry: .3, happy: 0, smile: 0, love: 0, laugh: 0, smeh: 0, surprised: .1 };   // наклон века: + ниже у переносицы (хмурится), − ниже у виска (грустит)
 MKB.SMILE_Y = 0.010;   // улыбка: насколько уголки рта выходят вперёд из шерсти (м модели); рот открыт — меньше (24.11, проба ul/br4–5)
 MKB.REST_SMILE = 0.4;   // лицо в покое: лёгкая улыбка (25.11; 0 — как было: рот «人» читается хмурым)
-MKB.LAUGH_LID = 0; MKB.LAUGH_FLIP = false; MKB.LAUGH_LIDC = 1.8; MKB.LIDC = 1.5;   // 25.11: веко светлее (×1,5) — моргает, сонный, сердится — веко в цвет шерсти, а не тёмные «очки»; смеётся — глаза закрыты, веко светлее (×1,8, в цвет шерсти; прежнее — тёмный диск); прищур (LAUGH_LID>0) — сонный вид; «^^» веком снизу (LAUGH_FLIP) — плоский диск, не брать   // смеётся — глаза прищурены, а не закрыты: закрытое веко Барсика — тёмный круг вместо глаза (24.11)
+MKB.SMEH_OPEN = .95; MKB.LAUGH_LID = 0; MKB.LAUGH_FLIP = false; MKB.LAUGH_LIDC = 1.8; MKB.LIDC = 1.5;   // 25.11: веко светлее (×1,5) — моргает, сонный, сердится — веко в цвет шерсти, а не тёмные «очки»; смеётся — глаза закрыты, веко светлее (×1,8, в цвет шерсти; прежнее — тёмный диск); прищур (LAUGH_LID>0) — сонный вид; «^^» веком снизу (LAUGH_FLIP) — плоский диск, не брать   // смеётся — глаза прищурены, а не закрыты: закрытое веко Барсика — тёмный круг вместо глаза (24.11)
 MKB.isBarsik = spec => !!spec && spec.kind === 'cat' && /^\s*барсик(?![а-яё])/i.test(String(spec.name || ''));
 
 // ---------- константы модели (метры, z вверх, мордочка к −y) ----------
@@ -329,9 +329,9 @@ const VS_MOUTH = COMMON + `
 in vec3 position; in vec2 aUV; out vec3 vP; out vec2 vUV;
 void main() { vUV = aUV; vec3 P = toW(poseP(position, 1.0, -1.0, 0.0, 0.0, vec4(0.0, 0.0, aUV.y, 0.0))); vP = P; gl_Position = projectionMatrix * viewMatrix * vec4(P, 1.0); }`;
 const FS_MOUTH = COMMON + `
-in vec3 vP; in vec2 vUV; uniform float uOpen, uSm; out vec4 o;
+in vec3 vP; in vec2 vUV; uniform float uOpen, uSm, uD; out vec4 o;
 void main() {
-  float x = vUV.x, v = vUV.y; float W = 0.62 + 0.38 * uOpen; if (uOpen < 0.03 || abs(x) > W) discard;
+  float x = vUV.x, v = vUV.y; float W = 0.62 + 0.38 * uOpen; if (uOpen < 0.03 || abs(x) > W) discard; if (uD > 0.5 && v > 1.0 - 0.8 * pow(abs(x) / W, 1.6)) discard;
   float edge = 1.0 - smoothstep(W - 0.12, W, abs(x));
   vec3 c = mix(vec3(0.16, 0.035, 0.035), vec3(0.06, 0.01, 0.012), smoothstep(0.0, 0.5, v) * (1.0 - abs(x)));
   float tongue = smoothstep(0.5, 0.75, v) * smoothstep(0.55, 0.3, abs(x)); c = mix(c, vec3(0.8, 0.33, 0.37), tongue * 0.95);
@@ -378,7 +378,7 @@ MKB.attach = function (T, rig) {
   const add = (geo, m, order) => { const o = new THREE.Mesh(geo, m); o.frustumCulled = false; o.castShadow = false; o.receiveShadow = false; o.userData.barsik = true; if (order != null) o.renderOrder = order; bg.add(o); return o; };
   const skin = add(s.skinGeo, mat(U, VS_SKIN, FS_SKIN));
   const fur = add(s.furGeo, mat(U, VS_FUR, FS_FUR));
-  const mouth = add(s.mouthGeo, mat(U, VS_MOUTH, FS_MOUTH, { uOpen: { value: 0 }, uSm: { value: 0 } }, { polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
+  const mouth = add(s.mouthGeo, mat(U, VS_MOUTH, FS_MOUTH, { uOpen: { value: 0 }, uSm: { value: 0 }, uD: { value: 0 } }, { polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
   const eyes = [], lids = [];
   for (let i = 0; i < 2; i++) {
     const eu = { uE: { value: new THREE.Vector3() }, uR: { value: D.RE }, uF: { value: new THREE.Vector3(0, 0, 1) }, uLidN: { value: new THREE.Vector3(0, 1, 0) }, uEyeL: { value: new THREE.Vector3() }, uEyeLC: { value: new THREE.Vector3() }, uSide: { value: i }, uUnd: { value: 0 } };
@@ -431,11 +431,12 @@ MKB.frame = function (rig, st, T, L) {
   const tr = rig.tail ? rig.tail.rotation.y : 0; U.uTailA.value = 0.22 + Math.min(0.35, Math.abs(tr) * 0.8); U.uTailPh.value = T * 2.4;
   // рот: как у обычного героя (реплика, смех, крик)
   let open = 0; if (rig.mouthPatch && rig.mouthPatch.material.userData.U) open = rig.mouthPatch.material.userData.U.uOpen.value; else if (rig.open) open = rig.open.visible ? Math.min(1, (rig.open.scale.y - 0.25) / 1.1) : 0;
-  open = Math.max(0, Math.min(1, open)); B.open = open; B.mouth.material.uniforms.uOpen.value = open; conj(eulerM(0.3 * open, 0, 0, _m4), U.uJawM.value);
+  const sq = st.emo === 'smeh' && !(st.talk > .02); if (sq) open = Math.max(open, MKB.SMEH_OPEN);   // смех для обложки: рот открыт широко, низ дугой «D»
+  open = Math.max(0, Math.min(1, open)); B.open = open; B.mouth.material.uniforms.uOpen.value = open; B.mouth.material.uniforms.uD.value = sq ? 1 : 0; conj(eulerM(0.3 * open, 0, 0, _m4), U.uJawM.value);
   // веки: моргание и настроение — из глаз скелета
   const e0 = rig.eyes && rig.eyes[0]; let lid = 1; if (e0 && e0.g) { const sx = e0.g.scale.x || 1, sy = e0.g.scale.y; const cl = Math.min(1, Math.max(0, (1 - sy / sx) / 0.92)); lid = 1 - cl; }
   const emo = st.emo || 'neutral', ek = st.emoK != null ? st.emoK : 1; if (emo === 'laugh') lid = MKB.LAUGH_FLIP ? MKB.LAUGH_LID : Math.max(lid, MKB.LAUGH_LID); if (emo === 'sleepy') lid *= 0.45; else if (emo === 'angry' || emo === 'cry') lid *= 0.78; else if (emo === 'sad') lid *= 0.88; else if (emo === 'frown') lid *= 0.86; else if (emo === 'shy') lid *= 0.9;
-  { const sm = { smile: 1, happy: 1, love: 1, laugh: 1, shy: .6, sad: -1, cry: -1, scared: -.6, frown: -.3, angry: -.5 }[emo] || (emo === 'neutral' ? MKB.REST_SMILE : 0); U.uSmile.value = sm * ek; B.mouth.material.uniforms.uSm.value = Math.max(0, Math.min(1, sm * ek)); U.uSmY.value = MKB.SMILE_Y * Math.max(0, 1 - 2.5 * open);   // мимика: рот и наклон век (брови у Барсика — край века)
+  { const sm = { smile: 1, happy: 1, love: 1, laugh: 1, smeh: 1, shy: .6, sad: -1, cry: -1, scared: -.6, frown: -.3, angry: -.5 }[emo] || (emo === 'neutral' ? MKB.REST_SMILE : 0); U.uSmile.value = sm * ek; B.mouth.material.uniforms.uSm.value = Math.max(0, Math.min(1, sm * ek)); U.uSmY.value = MKB.SMILE_Y * (emo === 'smeh' ? 1 : Math.max(0, 1 - 2.5 * open));   // мимика: рот и наклон век (брови у Барсика — край века)
     const bw = MKB.BROW[emo], bk = ek * (0.25 + 0.75 * Math.max(0, Math.min(1, lid))); U.uBrow.value.set(bw ? bw[0] * bk : 0, bw ? bw[1] * bk : 0, bw ? bw[2] * bk : 0, 0); B.eyes.forEach(m => m.material.uniforms.uUnd.value = bw ? bw[3] * bk : 0);   /* моргает — брови опускаются, иначе над закрытым веком щель */   // радуется — брови ровно, удивляется — подняты целиком (у модели край века у виска ниже — без этого лицо «озабоченное»)
     const tl = (MKB.TILT[emo] || 0) * ek, fl = emo === 'laugh' && MKB.LAUGH_FLIP ? 1 : 0, lc = emo === 'laugh' ? MKB.LAUGH_LIDC : MKB.LIDC, tk = tl + fl * 10 + lc * 100; if (B._tl !== tk) { B._tl = tk; const LF = B.lidFur.material.uniforms; B.lidN = []; { const kc = lc; B.lids.forEach(l => l.material.uniforms.uLidCol.value.set(...D.LIDCOL.map(v => v * kc))); LF.uLidCol.value.set(...D.LIDCOL.map(v => v * kc)); }
       for (let i = 0; i < 2; i++) { const n0 = new THREE.Vector3(...D.LIDN0[i]), inn = new THREE.Vector3(-Math.sign(D.E0[i][0]) || 1, 0, 0), n1 = fl ? new THREE.Vector3(n0.x, n0.y, -n0.z).normalize() : n0.clone().addScaledVector(inn, tl).normalize(), q = new THREE.Quaternion().setFromUnitVectors(n0, n1);   // смех: веко снизу — глаза дугами «^^»

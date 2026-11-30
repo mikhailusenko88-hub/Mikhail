@@ -4,7 +4,7 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
 const a=process.argv.slice(2);const out=a[0]||'.';const heroes=(a[1]||'barsik').split(',');const W=+(a[2]||1280),H=Math.round(W*9/16);
 const NM={barsik:'Барсик',ron:'Рон',pik:'Пик',fila:'Филя',topa:'Топа'};
 const DESC={barsik:'рыжий полосатый котёнок с синим шарфом, голос мальчика',ron:'серый щенок в белой кепке с красным ошейником, голос мальчика',pik:'маленький серый мышонок с розовым бантиком, голос девочки',fila:'маленький белый зайчонок с голубым шарфом, голос мальчика',topa:'маленький коричневый медвежонок с зелёным шарфом, голос мальчика'};
-const SHOTS=JSON.parse(process.env.SHOTS||'[["ulyb",{"emotion":"happy","do":"nod"},"close",1.2],["ulybm",{"emotion":"happy","do":"nod"},"medium",1.2]]');
+const SHOTS=JSON.parse(process.env.SHOTS||'[["smeh",{"emotion":"smeh"},"close",1.2],["ulyb",{"emotion":"happy","do":"nod"},"close",1.2],["ulybm",{"emotion":"happy","do":"nod"},"medium",1.2]]');   // smeh — смех для обложки (30.11): открытый рот «D», глаза открыты
 (async()=>{const b=await chromium.launch({timeout:180000,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--allow-file-access-from-files']});
 const p=await b.newPage({viewport:{width:W,height:H}});p.on('pageerror',e=>console.log('ERR',e.message));
 await p.goto('file://'+path.join(__dirname,'frame.html')+'?h6list='+heroes.filter(h=>h!=='barsik').concat(['pik']).join(',')+'#hq');await p.waitForFunction(()=>window.ready,null,{timeout:1800000});

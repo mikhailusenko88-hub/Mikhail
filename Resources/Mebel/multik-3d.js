@@ -1147,7 +1147,7 @@ function applyPose(rig, st, T) {
     dyn.t = T; dyn.y = y; dyn.yaw = yaw; }
   if (rig.ears) rig.ears.forEach((e, i) => { const s0 = e.userData.r0 || (e.userData.r0 = e.rotation.clone()); const tw = Math.max(0, Math.sin(T * .9 + sd * 20 + i * 1.7) - .97) * 8; e.rotation.x = s0.x + dyn.ear * .8 - tw * .15; e.rotation.z = s0.z + (i ? -1 : 1) * (dyn.ear * .4 + tw * .2); });
   if (rig.body) { const br = 1 + Math.sin(T * 1.7 + sd * 5) * .012 * (an ? .5 : 1); rig.body.scale.set(1 + (br - 1) * .5, br, 1 + (br - 1) * .8); }
-  if (rig.tail) { rig.tail.rotation.y = Math.sin(T * (rig.kind === 'dog' && (emo === 'happy' || emo === 'laugh') ? 14 : 2.4) + sd * 4) * .3 + dyn.tl; rig.tail.rotation.x = (rig.tail.userData.rx0 != null ? rig.tail.userData.rx0 : (rig.tail.userData.rx0 = rig.tail.rotation.x)) + dyn.ear * .5; }
+  if (rig.tail) { rig.tail.rotation.y = Math.sin(T * (rig.kind === 'dog' && (emo === 'happy' || emo === 'laugh' || emo === 'smeh') ? 14 : 2.4) + sd * 4) * .3 + dyn.tl; rig.tail.rotation.x = (rig.tail.userData.rx0 != null ? rig.tail.userData.rx0 : (rig.tail.userData.rx0 = rig.tail.rotation.x)) + dyn.ear * .5; }
   if (rig.antenna) rig.antenna.material = basic(Math.sin(T * 4) > 0 ? '#ff4d6d' : '#ffd23f');
   if (rig.leds) rig.leds.forEach((l, i) => l.visible = Math.sin(T * 5 + i * 2) > -.3);
   if (rig.wings) rig.wings.forEach((w, i) => w.rotation.z = (i ? 1 : -1) * (.5 + Math.sin(T * (an === 'jump' || wk.on ? 14 : 2)) * .2));
@@ -1159,7 +1159,8 @@ function applyPose(rig, st, T) {
   const speaking = talk > .02 && !!st.vz, laughing = (emo === 'laugh' && !speaking && !an && ek > .5) || an === 'laugh' || (an === 'roll' && emo === 'laugh');
   let closed = pers === 'sleep' || laughing || (an === 'hug' && st._hug && st._hug.k > .6) || an === 'yawn' || (an === 'sneeze' && ap > .3 && ap < .62) || (an === 'roll' && emo === 'laugh');
   let lidOpen = rig.kind === 'cat' || rig.kind === 'dog' ? -0.8 : -0.75, browY = 0, browRot = 0, eyeS = 1, pupS = 1;
-  if (emo === 'sleepy') lidOpen = .15; if (emo === 'surprised') { eyeS = 1.15; pupS = .7; browY = .5; } if (emo === 'scared') { eyeS = 1.1; pupS = .55; browRot = .35; }
+  if (emo === 'sleepy') lidOpen = .15; if (emo === 'smeh') { lidOpen = -.5; browY = .2; }   /* смех для обложки (30.11, Михаил): глаза открыты, чуть прищур от улыбки */
+  if (emo === 'surprised') { eyeS = 1.15; pupS = .7; browY = .5; } if (emo === 'scared') { eyeS = 1.1; pupS = .55; browRot = .35; }
   if (emo === 'angry') { lidOpen = -.25; browRot = -.45; } if (emo === 'sad' || emo === 'cry') { lidOpen = -.3; browRot = .4; }
   rig.eyes.forEach(e => {
     const cl = closed ? 1 : blink; e.g.scale.set(eyeS, eyeS * (1 - cl * .92), eyeS);
@@ -1174,7 +1175,8 @@ function applyPose(rig, st, T) {
   if (an === 'yawn') open = Math.max(open, Math.sin(clamp(at / 1.6, 0, 1) * Math.PI) * 1.1);
   if (an === 'shout') open = Math.max(open, .95); if (an === 'eat') open = Math.max(open, Math.max(0, Math.sin(at * 12)) * .4); if (an === 'sing') open = Math.max(open, .4 + Math.sin(at * 9) * .3);
   if (emo === 'surprised') open = Math.max(open, .4);
-  const smile = ['happy', 'love', 'laugh', 'shy'].includes(emo), sad = ['sad', 'cry', 'scared'].includes(emo);
+  if (emo === 'smeh' && !speaking) open = Math.max(open, .62 * clamp(ek, 0, 1.4));   // смех для обложки: рот открыт ровно, без «хи-хи»-качания
+  const smile = ['happy', 'love', 'laugh', 'shy', 'smeh'].includes(emo), sad = ['sad', 'cry', 'scared'].includes(emo);
   rig.open.visible = open > .06; rig.open.scale.set(1 + (smile ? .2 : 0), .25 + open * 1.1, 1);
   rig.smile.visible = !rig.open.visible && !sad; rig.smile.scale.setScalar((smile ? 1.15 : .75) * (rig.wideMouth ? 2.2 : 1));
   rig.frown.visible = !rig.open.visible && sad;
@@ -1182,7 +1184,7 @@ function applyPose(rig, st, T) {
   if (rig.mouthPatch) { const U = rig.mouthPatch.material.userData.U, vz = st.vz; let o = open, w = .5, r = .12, sm = .3, cz = 0;
     if (speaking && !laughing) { o = Math.max(an === 'shout' ? .95 : 0, talk * (.5 + .7 * vz.o)); w = vz.w; r = vz.r; cz = vz.c * clamp(1 - talk, 0, 1); }
     if (smile) sm = .9; if (sad) sm = -.7; if (emo === 'angry') { sm = -.4; w = Math.max(w, .7); } if (emo === 'surprised') { r = Math.max(r, .85); w = Math.min(w, .35); }
-    if (laughing) { sm = 1; w = .9; r = 0; } if (an === 'yawn') { r = .75; w = .4; } if (an === 'sing') r = Math.max(r, .6); if (an === 'eat') { r = .3; sm = .5; }
+    if (laughing) { sm = 1; w = .9; r = 0; } if (emo === 'smeh' && !speaking) { sm = 1; w = .95; r = 0; } if (an === 'yawn') { r = .75; w = .4; } if (an === 'sing') r = Math.max(r, .6); if (an === 'eat') { r = .3; sm = .5; }
     U.uOpen.value = clamp(o, 0, 1); U.uWide.value = w; U.uRound.value = r; U.uSmile.value = sm; U.uClose.value = cz;
     rig.smile.visible = rig.frown.visible = rig.open.visible = false; }
   if (rig.bars && global.MKBarsik) MKBarsik.frame(rig, st, T, { sun, hemi, rim, fog: scene.fog, envI: scene.environmentIntensity || 0 });
