@@ -1,2 +1,2 @@
-# старые закрытые копии 42 (двойники PMK1caChN9I и LFlzU3e54LA с таймером)
-delete --dry hXkqKvByoe0 vTlTn6e7JxY
+# удалить закрытые копии 42 (двойники PMK1caChN9I и LFlzU3e54LA)
+delete hXkqKvByoe0 vTlTn6e7JxY
