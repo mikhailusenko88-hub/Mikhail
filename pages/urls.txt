@@ -1,5 +1,9 @@
-https://whitelines.pro/
-https://crm.nashdekor.ru/api/outbox/status/fbf6f3fe-5989-47d4-a3b9-0f804b5465db
-https://crm.nashdekor.ru/api/outbox/status/ed81e870-1c9c-4992-8802-8bee6e63b6c4
-https://crm.nashdekor.ru/api/outbox/status/634f4988-2772-4a9e-a374-27e41c5cd570
-https://crm.nashdekor.ru/api/outbox/status/4d0deb8c-180e-44e6-a11a-33dcba8f0fb3
+https://crm.nashdekor.ru/api/outbox/status/696298db-95d5-4da1-a1ac-940efcbe285c
+https://crm.nashdekor.ru/api/outbox/status/af2266c2-3d06-45f4-ab40-c9ea4477d330
+https://crm.nashdekor.ru/api/outbox/status/b2c8a19c-2b02-45fb-8bbb-0ea5ed762e7d
+https://crm.nashdekor.ru/api/outbox/status/b095f078-3366-4c41-8af5-f46685f62c4a
+https://crm.nashdekor.ru/api/outbox/status/697e966c-f012-4c08-9b60-73f9208e42ed
+https://crm.nashdekor.ru/api/outbox/status/6ed31280-138f-42c4-a1fe-9e474bdd06cf
+https://crm.nashdekor.ru/api/outbox/status/aea0ee73-0dcb-464d-932b-e7ca688848b9
+https://crm.nashdekor.ru/api/outbox/status/c4aed33b-c4c2-4ab5-9deb-b1d0424bb3c3
+https://crm.nashdekor.ru/api/outbox/status/45c17464-d81f-43da-b951-5494fedc071a
