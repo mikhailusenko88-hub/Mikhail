@@ -112,9 +112,12 @@ def roof(name, W=1100, H=560):
             d.pieslice((x - 35, y - 35, x + 35, y + 35), 0, 180, fill=hexc('C7323C'), outline=hexc('8E1B24'), width=3)
     # снег сверху (у конька) — верх картинки
     sn = Image.new('RGBA', (W, H), (0, 0, 0, 0)); s = ImageDraw.Draw(sn)
-    s.rectangle((0, 0, W, H * 0.45), fill=hexc('FFFFFF'))
+    s.rectangle((0, 0, W, H * 0.16), fill=hexc('FFFFFF'))
     for x in range(0, W + 90, 90):
-        s.ellipse((x - 70, H * 0.45 - 40, x + 70, H * 0.45 + 40), fill=hexc('FFFFFF'))
+        s.ellipse((x - 60, H * 0.16 - 30, x + 60, H * 0.16 + 30 * random.uniform(0.6, 1.4)), fill=hexc('FFFFFF'))
+    for _ in range(9):
+        x, y = random.uniform(40, W - 40), random.uniform(H * 0.35, H * 0.8); r = random.uniform(30, 55)
+        s.ellipse((x - r * 1.6, y - r * 0.55, x + r * 1.6, y + r * 0.55), fill=hexc('FFFFFF'))
     sn = sn.filter(ImageFilter.GaussianBlur(1.5)); im.alpha_composite(sn)
     # глазурь по нижнему краю
     for x in range(0, W + 40, 40):
