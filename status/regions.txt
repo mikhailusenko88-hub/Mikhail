@@ -1,5 +1,6 @@
-Проверка: 2026-11-28 20:24 МСК
-Проб Globalping всего: 5598, в России: 172
+Проверка: 2026-11-30 20:12 МСК
+Проб Globalping всего: 5639, в России: 176
+  1× Ilanskiy — Rostelecom
   1× Irkutsk — BaikalWestCom
   1× Kazan — Alex Group
   1× Kazan — DLine Media
@@ -8,11 +9,12 @@
   1× Krasnodar — GENERAL IT RUS
   1× Kursk — Kurier
   1× Kursk — Kursktelecom
+  1× Malyy Antibes — Vimpelcom
   1× Mar'ino — TRC FIORD
   4× Moscow — AI DATACENTER
   1× Moscow — ANDREY LEBEDEV
   2× Moscow — ARGOTEL AS RU
-  1× Moscow — Aeza Group
+  3× Moscow — Aeza Group
   2× Moscow — Alex Group
   1× Moscow — Beget
   1× Moscow — Citytelecom
@@ -27,7 +29,7 @@
   4× Moscow — EuroByte
   2× Moscow — FIRST SERVER
   2× Moscow — Garant Park Internet
-  4× Moscow — HOSTKEY
+  5× Moscow — HOSTKEY
   1× Moscow — HUAWEI CLOUDS
   5× Moscow — Hosting technology
   2× Moscow — IHOR HOSTING
@@ -38,7 +40,6 @@
   3× Moscow — Ilia Baikov
   1× Moscow — JOINT-STOCK COMPANY "TELEPORT TELECOM"
   2× Moscow — LIGHT NODE
-  1× Moscow — Lovitel
   1× Moscow — MASTERHOST
   1× Moscow — MT FINANCE
   1× Moscow — Mastertel
@@ -47,14 +48,14 @@
   1× Moscow — Moscow city telephone network
   1× Moscow — NEKOBYTE INTERNATIONAL
   1× Moscow — New Hosting Technologies
-  1× Moscow — OJSC National Cable Networks
+  2× Moscow — OJSC National Cable Networks
   2× Moscow — OKB PROGRESS
   1× Moscow — Packet Loss
   2× Moscow — QWARTA
   1× Moscow — RS-Media
   1× Moscow — Relink
   1× Moscow — RocketCloud.ru
-  3× Moscow — SERV.HOST GROUP
+  4× Moscow — SERV.HOST GROUP
   4× Moscow — Selectel
   1× Moscow — ServTech
   1× Moscow — Smart Ape
@@ -62,16 +63,14 @@
   1× Moscow — Start2
   1× Moscow — Sun Network Company
   2× Moscow — TIME-HOST
-  8× Moscow — Timeweb
+  7× Moscow — Timeweb
   1× Moscow — VDSka hosting
   1× Moscow — VK
-  1× Moscow — Vimpelcom
   1× Moscow — Vpsville
   1× Moscow — WestCall
   4× Moscow — Yandex.Cloud
   1× Moscow — ZTV CORP
   1× Moscow — eServer
-  1× Mytishchi — Information and Communication Technologies
   1× Naberezhnyye Chelny — ER-Telecom Holding
   1× Novokuznetsk — E-Light-Telecom
   1× Novokuznetsk — Regional Digital Telecommunication Company
@@ -84,6 +83,8 @@
   2× Obninsk — EuroByte
   1× Omsk — Osnova Data Net
   1× Orenburg — Goroshko Evgeniy Andreevich
+  1× Orenburg — Stroytechservice
+  1× Otradnyy — Region Svyaz Konsalt
   1× Penza — ER-Telecom Holding
   1× Rostov-on-Don — MTS
   2× Saint Petersburg — Alex Group
@@ -92,64 +93,69 @@
   2× Saint Petersburg — ER-Telecom Holding
   1× Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO
   1× Saint Petersburg — Miran
+  1× Saint Petersburg — New Hosting Technologies
   1× Saint Petersburg — Petersburg Internet Network
-  1× Saint Petersburg — Rostelecom
   1× Saint Petersburg — SPRINTHOST.RU
   4× Saint Petersburg — Selectel
   1× Saint Petersburg — SkyNET
   1× Saint Petersburg — VEESP
   2× Saint Petersburg — VPS
+  1× Sochi — Business Svyaz
   2× Taganrog — Consumer Internet Cooperative PG-19
   2× Tambov — HOSTKEY
   2× Tomsk — Limited Company Information and Consulting Agency
   1× Tula — ER-Telecom Holding
   1× Ufa — New Hosting Technologies
-  1× Ufa — Ufanet
-  1× Ufa — Vimpelcom
   1× Vladivostok — PortTelekom
   1× Yekaterinburg — GalaxyStar
   1× Yekaterinburg — Izet Telecom Ural
   1× Yoshkar-Ola — Rostelecom
   1× Yuzhno-Sakhalinsk — S.SETEVAYA SVYAZ
 Режим по сетям: [{'magic': 'Saint Petersburg', 'limit': 20}, {'magic': 'Moscow', 'limit': 14}, {'magic': 'Rostelecom', 'limit': 6}, {'magic': 'ER-Telecom', 'limit': 5}, {'magic': 'Selectel', 'limit': 3}]
-Городов: 27, запрашиваю до 48 проб
+Городов: 30, запрашиваю до 48 проб
 
 === Результат по точкам (регион — сеть: вход :22 | вход :443 | выход :22)
-Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 32 мс | НЕТ | НЕТ
+Ilanskiy (Eastern Europe) — Rostelecom AS12389: ОК 92 мс | ОК 93 мс | НЕТ
+Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 45 мс | ОК 33 мс | НЕТ
+Moscow (Eastern Europe) — AI DATACENTER AS204997: — | — | НЕТ
+Moscow (Eastern Europe) — AI DATACENTER AS205090: — | ОК 22 мс | —
+Moscow (Eastern Europe) — ARGOTEL AS RU AS208427: ОК 21 мс | ОК 23 мс | —
+Moscow (Eastern Europe) — Aeza Group AS216246: ОК 33 мс | ОК 29 мс | —
 Moscow (Eastern Europe) — Alex Group AS212165: — | — | НЕТ
-Moscow (Eastern Europe) — Datacheap AS16262: — | НЕТ | НЕТ
-Moscow (Eastern Europe) — ER-Telecom Holding AS25446: ОК 24 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — EuroByte AS210079: ОК 39 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Garant Park Internet AS47196: ОК 26 мс | — | НЕТ
-Moscow (Eastern Europe) — HOSTKEY AS50867: ОК 21 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Hosting technology AS48282: ОК 30 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — IHOR HOSTING AS209641: ОК 23 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Ilia Baikov AS41745: ОК 21 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — LIGHT NODE AS154177: ОК 41 мс | НЕТ | —
-Moscow (Eastern Europe) — Mediasoft ekspert AS48347: ОК 24 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — OKB PROGRESS AS39238: ОК 20 мс | НЕТ | —
-Moscow (Eastern Europe) — SERV.HOST GROUP AS207957: ОК 30 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Selectel AS50340: ОК 20 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — TIME-HOST AS212913: ОК 25 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Timeweb AS9123: ОК 34 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 21 мс | НЕТ | НЕТ
-Naberezhnyye Chelny (Eastern Europe) — ER-Telecom Holding AS42116: ОК 38 мс | НЕТ | НЕТ
-Penza (Eastern Europe) — ER-Telecom Holding AS41754: ОК 41 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Alex Group AS212165: ОК 12 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 30 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 12 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: ОК 37 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: ОК 37 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Miran AS41722: ОК 12 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 12 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Rostelecom AS12389: ОК 14 мс | ОК 48 мс | НЕТ
-Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 29 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 35 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — SkyNET AS35807: ОК 13 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — VPS AS200487: ОК 36 мс | НЕТ | НЕТ
-Tula (Eastern Europe) — ER-Telecom Holding AS52207: ОК 25 мс | НЕТ | НЕТ
-Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 41 мс | НЕТ | НЕТ
+Moscow (Eastern Europe) — Cloud.ru AS208677: — | — | НЕТ
+Moscow (Eastern Europe) — ER-Telecom Holding AS25446: ОК 24 мс | ОК 24 мс | НЕТ
+Moscow (Eastern Europe) — EuroByte AS210079: ОК 39 мс | ОК 39 мс | НЕТ
+Moscow (Eastern Europe) — FIRST SERVER AS50113: — | ОК 24 мс | —
+Moscow (Eastern Europe) — Garant Park Internet AS47196: ОК 25 мс | — | НЕТ
+Moscow (Eastern Europe) — HOSTKEY AS50867: ОК 21 мс | ОК 22 мс | НЕТ
+Moscow (Eastern Europe) — Hosting technology AS48282: ОК 21 мс | ОК 43 мс | НЕТ
+Moscow (Eastern Europe) — IOT AS29182: ОК 19 мс | ОК 27 мс | НЕТ
+Moscow (Eastern Europe) — Ilia Baikov AS41745: — | — | НЕТ
+Moscow (Eastern Europe) — LIGHT NODE AS154177: — | ОК 41 мс | —
+Moscow (Eastern Europe) — Mediasoft ekspert AS48347: ОК 23 мс | ОК 23 мс | НЕТ
+Moscow (Eastern Europe) — OJSC National Cable Networks AS42610: ОК 30 мс | — | —
+Moscow (Eastern Europe) — OKB PROGRESS AS39238: ОК 20 мс | — | —
+Moscow (Eastern Europe) — SERV.HOST GROUP AS207957: ОК 21 мс | ОК 23 мс | НЕТ
+Moscow (Eastern Europe) — Selectel AS50340: ОК 19 мс | ОК 28 мс | НЕТ
+Moscow (Eastern Europe) — Timeweb AS9123: ОК 20 мс | ОК 29 мс | НЕТ
+Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 21 мс | ОК 22 мс | НЕТ
+Naberezhnyye Chelny (Eastern Europe) — ER-Telecom Holding AS42116: ОК 42 мс | ОК 66 мс | НЕТ
+Penza (Eastern Europe) — ER-Telecom Holding AS41754: ОК 44 мс | ОК 37 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Alex Group AS212165: ОК 12 мс | ОК 12 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 42 мс | ОК 30 мс | НЕТ
+Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 12 мс | ОК 12 мс | НЕТ
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: ОК 34 мс | ОК 36 мс | НЕТ
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: ОК 37 мс | ОК 36 мс | НЕТ
+Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс | ОК 8 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Miran AS41722: ОК 13 мс | ОК 12 мс | НЕТ
+Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: ОК 35 мс | ОК 27 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 12 мс | ОК 12 мс | НЕТ
+Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 22 мс | ОК 30 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 38 мс | ОК 23 мс | НЕТ
+Saint Petersburg (Eastern Europe) — SkyNET AS35807: ОК 13 мс | ОК 13 мс | НЕТ
+Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс | ОК 13 мс | НЕТ
+Saint Petersburg (Eastern Europe) — VPS AS200487: ОК 35 мс | ОК 36 мс | НЕТ
+Tula (Eastern Europe) — ER-Telecom Holding AS52207: ОК 29 мс | ОК 26 мс | НЕТ
+Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 40 мс | ОК 37 мс | НЕТ
 
-Точек, откуда НАШ сервер открывается: 34 из 36
+Точек, откуда НАШ сервер открывается: 38 из 42
