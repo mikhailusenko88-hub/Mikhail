@@ -150,7 +150,8 @@ def main():
         pk = [r for r in rows if r["name"] == "Пик"]
         hero = S.G["heroes"]["Пик"]
         base_pre = hero.get("pre_all")
-        voices = ["af_heart", "af_sky", "af_nicole", "af_bella", "af_nova", "af_kore", "af_jessica"] if LANG == "en" else []
+        voices = {"en": ["af_heart", "af_sky", "af_nicole", "af_bella", "af_nova", "af_kore", "af_jessica"],
+                  "hi": ["hf_alpha", "hf_beta"], "pt": ["pf_dora"]}.get(LANG, [])   # 30.11: hi и pt — Пик там хуже всех (UTMOS 2,1 и 2,4)
         variants = [("сейчас", None, base_pre)] + [(f"{v} без подъёма", v, None) for v in voices] + [(f"{v} подъём", v, base_pre) for v in voices[1:4]]
         best = {}
         for label, voice, pre in variants:
