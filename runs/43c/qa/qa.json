@@ -1,0 +1,252 @@
+{
+ "ok": true,
+ "notes": [],
+ "file": {
+  "mb": 319.3,
+  "dur": 482.17,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 481.67,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 482,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 176.6
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.3,
+  "lra": 5.2,
+  "peak_db": -0.9,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 98.6,
+  "lines": 105,
+  "by_hero": {
+   "Барсик": 98.2,
+   "Рон": 98.5,
+   "Пик": 99.1,
+   "Топа": 100.0,
+   "Филя": 95.7,
+   "Рассказчик": 100.0
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 227.0,
+   "range_st": 4.8,
+   "hnr": 14.1,
+   "jitter": 2.2,
+   "shimmer": 8.4,
+   "F1": 450.0,
+   "F2": 1981.0,
+   "F3": 3167.0,
+   "bright": -12.5,
+   "air": -15.5,
+   "cog": 629.0,
+   "rate": 4.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.2
+  },
+  "Пик": {
+   "f0": 357.0,
+   "range_st": 7.3,
+   "hnr": 14.9,
+   "jitter": 1.8,
+   "shimmer": 8.3,
+   "F1": 634.0,
+   "F2": 1985.0,
+   "F3": 3046.0,
+   "bright": -15.4,
+   "air": -18.6,
+   "cog": 860.0,
+   "rate": 5.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 99.1
+  },
+  "Рассказчик": {
+   "f0": 171.0,
+   "range_st": 8.0,
+   "hnr": 12.3,
+   "jitter": 2.7,
+   "shimmer": 10.4,
+   "F1": 398.0,
+   "F2": 1825.0,
+   "F3": 3238.0,
+   "bright": -18.5,
+   "air": -15.9,
+   "cog": 531.0,
+   "rate": 3.8,
+   "voiced": 0.6,
+   "n": 1,
+   "age": "взрослый",
+   "pleasant": 4.3,
+   "why": [
+    "дрожит высота"
+   ],
+   "clear_pct": 100.0
+  },
+  "Рон": {
+   "f0": 275.0,
+   "range_st": 11.4,
+   "hnr": 14.4,
+   "jitter": 1.8,
+   "shimmer": 8.0,
+   "F1": 462.0,
+   "F2": 2029.0,
+   "F3": 3593.0,
+   "bright": -16.2,
+   "air": -15.8,
+   "cog": 869.0,
+   "rate": 3.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.5
+  },
+  "Топа": {
+   "f0": 165.0,
+   "range_st": 4.8,
+   "hnr": 10.7,
+   "jitter": 3.1,
+   "shimmer": 11.6,
+   "F1": 403.0,
+   "F2": 2417.0,
+   "F3": 3498.0,
+   "bright": -15.2,
+   "air": -22.4,
+   "cog": 544.0,
+   "rate": 4.0,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 100.0
+  },
+  "Филя": {
+   "f0": 304.0,
+   "range_st": 5.7,
+   "hnr": 15.8,
+   "jitter": 1.6,
+   "shimmer": 7.5,
+   "F1": 536.0,
+   "F2": 2186.0,
+   "F3": 3452.0,
+   "bright": -14.4,
+   "air": -20.9,
+   "cog": 718.0,
+   "rate": 4.1,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 95.7
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 47,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 193,
+  "list": []
+ },
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 3866,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 481.6799820722174,
+   "video": "video/Кот Барсик - 43. Бабочка зимой!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "07c90b4",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 56.1,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 15,
+    "e": 133,
+    "b": 6,
+    "w": 2,
+    "n": 12040,
+    "at": 12040,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 127,
+   "voiceFail": 0,
+   "voiceSec": 78,
+   "ttsSec": 2,
+   "frames": 12612,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24,
+   "lufs_out": -15.3,
+   "gain_db": 9.9
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 43,
+   "title": "Бабочка зимой?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\",\"udar\":1.3}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
