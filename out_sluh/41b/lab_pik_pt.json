@@ -1,0 +1,490 @@
+{
+ "what": "pik",
+ "rows": [
+  {
+   "variant": "сейчас",
+   "mos": 2.38,
+   "sim": 0.76,
+   "clear": 95.0,
+   "shift": 0.1,
+   "lines": [
+    {
+     "mos": 1.97,
+     "sim": 0.759,
+     "clear": 80.0,
+     "heard": "Olha hein, minha lanterna brilha muito.",
+     "end": -6.2,
+     "dur": 2.63,
+     "shift": 0.0,
+     "i": 0
+    },
+    {
+     "mos": 2.52,
+     "sim": 0.783,
+     "clear": 100.0,
+     "heard": "Acho que as estrelas não vão embora. Vamos entrar e pensar.",
+     "end": -7.3,
+     "dur": 4.2,
+     "shift": 0.0,
+     "i": 32
+    },
+    {
+     "mos": 3.03,
+     "sim": 0.696,
+     "clear": 100.0,
+     "heard": "Não, Ron, estrelas não são de neve.",
+     "end": -10.4,
+     "dur": 2.28,
+     "shift": 0.0,
+     "i": 39
+    },
+    {
+     "mos": 2.59,
+     "sim": 0.768,
+     "clear": 100.0,
+     "heard": "Vamos testar. Preciso da minha lanterna.",
+     "end": -7.8,
+     "dur": 2.4,
+     "shift": 0.0,
+     "i": 56
+    },
+    {
+     "mos": 2.49,
+     "sim": 0.656,
+     "clear": 100.0,
+     "heard": "Vocês vão ver, vamos lá fora.",
+     "end": -10.8,
+     "dur": 2.23,
+     "shift": 0.0,
+     "i": 58
+    },
+    {
+     "mos": 2.17,
+     "sim": 0.784,
+     "clear": 100.0,
+     "heard": "A lanterna está acesa, vocês veem a luz.",
+     "end": -5.1,
+     "dur": 2.22,
+     "shift": 1.6,
+     "i": 59
+    },
+    {
+     "mos": 2.19,
+     "sim": 0.72,
+     "clear": 100.0,
+     "heard": "Não cansou, ela brilha igual de noite.",
+     "end": -3.8,
+     "dur": 2.29,
+     "shift": 0.0,
+     "i": 63
+    },
+    {
+     "mos": 2.11,
+     "sim": 0.794,
+     "clear": 100.0,
+     "heard": "Vamos pro quarto. Eu desenho e vocês vão entender.",
+     "end": -5.4,
+     "dur": 3.51,
+     "shift": 0.0,
+     "i": 78
+    },
+    {
+     "mos": 2.24,
+     "sim": 0.784,
+     "clear": 100.0,
+     "heard": "Aqui estão o Sol e as estrelas. As estrelas estão muito, muito longe. Por isso a luz delas é fraca.",
+     "end": -9.8,
+     "dur": 5.48,
+     "shift": 0.0,
+     "i": 79
+    },
+    {
+     "mos": 2.52,
+     "sim": 0.788,
+     "clear": 100.0,
+     "heard": "As estrelas não se escondem, de dia elas também estão no céu.",
+     "end": -7.6,
+     "dur": 3.48,
+     "shift": 0.0,
+     "i": 80
+    },
+    {
+     "mos": 2.46,
+     "sim": 0.791,
+     "clear": 90.5,
+     "heard": "Sim, mais de dia o sol brilha muito forte. O céu tudo fica claro e a luz fraquinha das estrelas some.",
+     "end": -8.5,
+     "dur": 5.52,
+     "shift": 0.0,
+     "i": 82
+    },
+    {
+     "mos": 2.48,
+     "sim": 0.806,
+     "clear": 84.6,
+     "heard": "Se a infíria com a lanterna é igual, de dia tudo é mais claro.",
+     "end": -7.6,
+     "dur": 3.44,
+     "shift": 0.0,
+     "i": 84
+    },
+    {
+     "mos": 2.5,
+     "sim": 0.814,
+     "clear": 100.0,
+     "heard": "Enormes, maiores que a Terra inteira, só estão muito longe.",
+     "end": -5.2,
+     "dur": 3.51,
+     "shift": 0.0,
+     "i": 86
+    },
+    {
+     "mos": 2.73,
+     "sim": 0.802,
+     "clear": 100.0,
+     "heard": "Quanto mais longe e menor, lá do morro a nossa casa parece pequenininha.",
+     "end": -7.8,
+     "dur": 3.88,
+     "shift": 0.0,
+     "i": 88
+    },
+    {
+     "mos": 2.43,
+     "sim": 0.746,
+     "clear": 100.0,
+     "heard": "Sim, elas não são pequenas, estão longe.",
+     "end": -10.3,
+     "dur": 2.26,
+     "shift": 0.0,
+     "i": 90
+    },
+    {
+     "mos": 2.2,
+     "sim": 0.744,
+     "clear": 100.0,
+     "heard": "A lua está perto da gente. Ela é grande e brilhante, por isso aparece de dia.",
+     "end": -6.1,
+     "dur": 4.54,
+     "shift": 0.0,
+     "i": 93
+    },
+    {
+     "mos": 2.57,
+     "sim": 0.778,
+     "clear": 100.0,
+     "heard": "Sim, o Sol também é uma estrela, a mais perto da gente.",
+     "end": -6.3,
+     "dur": 2.91,
+     "shift": 0.0,
+     "i": 95
+    },
+    {
+     "mos": 2.5,
+     "sim": 0.715,
+     "clear": 88.9,
+     "heard": "Ela brilha igual, só que em volta está escura.",
+     "end": -2.6,
+     "dur": 2.61,
+     "shift": 0.0,
+     "i": 117
+    },
+    {
+     "mos": 2.36,
+     "sim": 0.792,
+     "clear": 100.0,
+     "heard": "Quase, mas elas não se escondem. De dia a gente só não vê.",
+     "end": -8.9,
+     "dur": 3.92,
+     "shift": 0.0,
+     "i": 127
+    },
+    {
+     "mos": 1.85,
+     "sim": 0.711,
+     "clear": 75.0,
+     "heard": "Eba, eu também falso.",
+     "end": -6.2,
+     "dur": 1.33,
+     "shift": 0.0,
+     "i": 132
+    },
+    {
+     "mos": 2.36,
+     "sim": 0.723,
+     "clear": 100.0,
+     "heard": "E de dia elas também estão lá. Agora a gente sabe.",
+     "end": -11.9,
+     "dur": 2.84,
+     "shift": 0.0,
+     "i": 134
+    },
+    {
+     "mos": 2.34,
+     "sim": 0.813,
+     "clear": 100.0,
+     "heard": "As estrelas não se escondem. De dia a gente não vê porque o sol brilha muito. De noite é escuro e elas aparecem.",
+     "end": -5.4,
+     "dur": 6.85,
+     "shift": 0.0,
+     "i": 142
+    },
+    {
+     "mos": 2.1,
+     "sim": 0.72,
+     "clear": 66.7,
+     "heard": "Siuko topa já está dormindo.",
+     "end": -9.8,
+     "dur": 2.3,
+     "shift": 0.0,
+     "i": 156
+    }
+   ]
+  },
+  {
+   "variant": "pf_dora без подъёма",
+   "mos": 2.22,
+   "sim": 0.72,
+   "clear": 96.5,
+   "shift": 3.6,
+   "lines": [
+    {
+     "mos": 1.67,
+     "sim": 0.71,
+     "clear": 80.0,
+     "heard": "Olha, hein? Minha lanterna brilha muito.",
+     "end": -8.2,
+     "dur": 2.63,
+     "shift": 3.3,
+     "i": 0
+    },
+    {
+     "mos": 2.32,
+     "sim": 0.681,
+     "clear": 100.0,
+     "heard": "Acho que as estrelas não vão embora. Vamos entrar e pensar.",
+     "end": -6.2,
+     "dur": 4.22,
+     "shift": 5.0,
+     "i": 32
+    },
+    {
+     "mos": 2.73,
+     "sim": 0.757,
+     "clear": 100.0,
+     "heard": "Não, Ron, estrelas não são de neve.",
+     "end": -7.4,
+     "dur": 2.28,
+     "shift": 2.2,
+     "i": 39
+    },
+    {
+     "mos": 2.17,
+     "sim": 0.714,
+     "clear": 100.0,
+     "heard": "Vamos testar. Preciso da minha lanterna.",
+     "end": -4.6,
+     "dur": 2.38,
+     "shift": 3.9,
+     "i": 56
+    },
+    {
+     "mos": 2.47,
+     "sim": 0.6,
+     "clear": 100.0,
+     "heard": "Vocês vão ver. Vamos lá fora.",
+     "end": -8.8,
+     "dur": 2.23,
+     "shift": 3.8,
+     "i": 58
+    },
+    {
+     "mos": 2.29,
+     "sim": 0.736,
+     "clear": 100.0,
+     "heard": "A lanterna está acesa, vocês veem a luz.",
+     "end": -4.8,
+     "dur": 2.21,
+     "shift": 4.9,
+     "i": 59
+    },
+    {
+     "mos": 2.28,
+     "sim": 0.653,
+     "clear": 100.0,
+     "heard": "Não cansou, ela brilha igual de noite.",
+     "end": -3.9,
+     "dur": 2.31,
+     "shift": 1.9,
+     "i": 63
+    },
+    {
+     "mos": 2.16,
+     "sim": 0.747,
+     "clear": 100.0,
+     "heard": "Vamos pro quarto. Eu desenho e vocês vão entender.",
+     "end": -2.9,
+     "dur": 3.55,
+     "shift": 4.0,
+     "i": 78
+    },
+    {
+     "mos": 2.05,
+     "sim": 0.768,
+     "clear": 100.0,
+     "heard": "Aqui estão o Sol e as estrelas. As estrelas estão muito, muito longe, por isso a luz delas é fraca.",
+     "end": -6.1,
+     "dur": 5.48,
+     "shift": 2.6,
+     "i": 79
+    },
+    {
+     "mos": 2.19,
+     "sim": 0.781,
+     "clear": 100.0,
+     "heard": "As estrelas não se escondem, de dia elas também estão no céu.",
+     "end": -5.5,
+     "dur": 3.48,
+     "shift": 5.0,
+     "i": 80
+    },
+    {
+     "mos": 2.04,
+     "sim": 0.737,
+     "clear": 95.2,
+     "heard": "Sim, mais de dia o sol brilha muito forte. O céu todo fica claro e a luz fraquinha das estrelas some.",
+     "end": -7.2,
+     "dur": 5.52,
+     "shift": 3.4,
+     "i": 82
+    },
+    {
+     "mos": 1.77,
+     "sim": 0.667,
+     "clear": 61.5,
+     "heard": "Sem filha com a lanterna é igual, diria tudo a mais claro.",
+     "end": -5.5,
+     "dur": 3.44,
+     "shift": 4.6,
+     "i": 84
+    },
+    {
+     "mos": 2.21,
+     "sim": 0.73,
+     "clear": 100.0,
+     "heard": "Enormes, maiores que a Terra inteira, só estão muito longe.",
+     "end": -7.7,
+     "dur": 3.52,
+     "shift": 3.6,
+     "i": 86
+    },
+    {
+     "mos": 2.2,
+     "sim": 0.78,
+     "clear": 100.0,
+     "heard": "Quanto mais longe, menor. Lá do morro, a nossa casa parece pequenininha.",
+     "end": -4.7,
+     "dur": 3.86,
+     "shift": 3.2,
+     "i": 88
+    },
+    {
+     "mos": 2.48,
+     "sim": 0.727,
+     "clear": 100.0,
+     "heard": "Sim, elas não são pequenas, estão longe.",
+     "end": -8.8,
+     "dur": 2.26,
+     "shift": 2.9,
+     "i": 90
+    },
+    {
+     "mos": 2.22,
+     "sim": 0.695,
+     "clear": 100.0,
+     "heard": "A lua está perto da gente, ela é grande e brilhante, por isso aparece de dia.",
+     "end": -9.0,
+     "dur": 4.56,
+     "shift": 3.9,
+     "i": 93
+    },
+    {
+     "mos": 2.29,
+     "sim": 0.739,
+     "clear": 100.0,
+     "heard": "Sim, o Sol também é uma estrela, a mais perto da gente.",
+     "end": -6.0,
+     "dur": 2.95,
+     "shift": 3.3,
+     "i": 95
+    },
+    {
+     "mos": 2.21,
+     "sim": 0.675,
+     "clear": 100.0,
+     "heard": "Ela brilha igual, só que em volta está escuro.",
+     "end": -4.1,
+     "dur": 2.6,
+     "shift": 3.4,
+     "i": 117
+    },
+    {
+     "mos": 2.38,
+     "sim": 0.724,
+     "clear": 100.0,
+     "heard": "Quase, mas elas não se escondem. De dia a gente só não vê.",
+     "end": -5.2,
+     "dur": 3.96,
+     "shift": 3.7,
+     "i": 127
+    },
+    {
+     "mos": 2.1,
+     "sim": 0.683,
+     "clear": 100.0,
+     "heard": "Eba, eu também vou.",
+     "end": -5.2,
+     "dur": 1.36,
+     "shift": 4.2,
+     "i": 132
+    },
+    {
+     "mos": 2.67,
+     "sim": 0.728,
+     "clear": 100.0,
+     "heard": "E de dia elas também estão lá, agora a gente sabe.",
+     "end": -5.2,
+     "dur": 2.8,
+     "shift": 2.6,
+     "i": 134
+    },
+    {
+     "mos": 2.03,
+     "sim": 0.792,
+     "clear": 100.0,
+     "heard": "As estrelas não se escondem. De dia a gente não vê porque o sol brilha muito. De noite é escuro e elas aparecem.",
+     "end": -5.7,
+     "dur": 6.86,
+     "shift": 3.9,
+     "i": 142
+    },
+    {
+     "mos": 2.24,
+     "sim": 0.734,
+     "clear": 83.3,
+     "heard": "Psyu, o Topa já está dormindo.",
+     "end": -6.3,
+     "dur": 2.38,
+     "shift": 3.3,
+     "i": 156
+    }
+   ]
+  },
+  {
+   "pairs_order": [
+    "сейчас",
+    "pf_dora без подъёма"
+   ]
+  }
+ ],
+ "minutes": 24.5
+}
