@@ -1,2 +1,2 @@
-# закрытые копии 43c (двойники 2nH4E0c2NmI и gz5bMDIbgiA с таймером)
-delete --dry iFLRXPHPzBI ijUIMgrNVWE
+# удалить закрытые копии 43c
+delete iFLRXPHPzBI ijUIMgrNVWE
