@@ -1,2 +1,2 @@
-# 30.11 19:30 — новая обложка «крупно и ярко» (просьба Михаила 30.11): 39
-thumb 3U-NlUBrul4 39 --file=covers/39/cover_k30.jpg --public
+# 30.11 — новая обложка «крупно и ярко»: 36
+thumb P6UAa77a-vE 36 --file=covers/36/cover_k30.jpg --public
