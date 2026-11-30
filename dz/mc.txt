@@ -1,14 +1,2 @@
-# MX ремонтных компаний 27.11
-mx rem-art-group.ru
-mx onprime.ru
-mx remont-spb.ru
-mx rsk-renovatsia.ru
-mx nevskyremont.ru
-mx remelle.ru
-mx arcadesign.ru
-mx lenremont.ru
-mx dsdreams.ru
-mx remont-key.com
-mx eurohouse.spb.ru
-mx bsremont.ru
-mx art-a.ru
+# MX 30.11
+mx utta.ru
