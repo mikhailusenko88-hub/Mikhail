@@ -1,5 +1,3 @@
 # имя | адрес | desktop|mobile | js
-# 30.11.2026 — цена под выбором цвета на телефоне, «Получить расчёт в MAX / Telegram» на главной
-a908m | https://nashdekor.ru/p/a908/?s=301 | mobile | setTimeout(()=>{const b=document.querySelector('aside.buy');console.error('CHECK buy prev='+((b.previousElementSibling||{}).className)+' top='+Math.round(b.getBoundingClientRect().top+scrollY));window.scrollTo(0,520)},300)
-a908d | https://nashdekor.ru/p/a908/?s=302 | desktop | setTimeout(()=>{const b=document.querySelector('aside.buy');console.error('CHECK buy parent='+b.parentNode.className)},300)
-calcm | https://nashdekor.ru/?s=303&panel=A907&w=320&h=270&o=1.5#calc | mobile | setTimeout(()=>{const m=document.getElementById('calcMsg');console.error('CHECK calcMsg hidden='+m.hidden+' tg='+document.getElementById('calcTg').href);m.scrollIntoView({block:'center'})},900)
+# 30.11.2026 — цена под выбором цвета на телефоне (повтор без знака «или» в js)
+a908m | https://nashdekor.ru/p/a908/?s=304 | mobile | setTimeout(()=>{const b=document.querySelector('aside.buy'), p=b.previousElementSibling;console.error('CHECK buy prev='+(p ? p.className : 'нет')+' top='+Math.round(b.getBoundingClientRect().top+scrollY));window.scrollTo(0,520)},300)
