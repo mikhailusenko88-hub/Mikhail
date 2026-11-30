@@ -11,8 +11,8 @@ glow(cv, .5, .45, .22, col=(255, 190, 90), a=230, soft=30)
 put(cv, el, [{"img": thing(el, 'sprout'), "cx": .5, "bottom": .63, "h": .44, "outline": 6, "glow": [255, 240, 150]}])
 snow(cv, 170, seed=35, keep=(.5, .45, .14))
 put(cv, el, [
-    {"img": pick(el, 'Рон', 'udiv', 'rad'), "cx": .16, "bottom": 1.0, "h": .80, "outline": 8},
-    {"img": pick(el, 'Барсик', 'ulyb', 'rad'), "cx": .85, "bottom": 1.0, "h": .78, "outline": 8, "flip": True},
+    {"img": pick(el, 'Рон', 'smeh', 'udiv', 'rad'), "cx": .16, "bottom": 1.0, "h": .88, "outline": 8},
+    {"img": pick(el, 'Барсик', 'smeh', 'ulyb', 'rad'), "cx": .85, "bottom": 1.0, "h": .92, "outline": 8, "flip": True},
 ])
 vignette(cv, .3)
 finish(cv, el, 'СЕРИЯ 35', ['РОСТОК', 'ПОД СНЕГОМ?!'], out)

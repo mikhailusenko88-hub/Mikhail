@@ -15,8 +15,8 @@ for i in range(40):
 cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(2 * S)))
 put(cv, el, [
     {"img": thing(el, 'sled'), "cx": .52, "bottom": .66, "h": .40, "rot": -10, "outline": 7, "glow": [255, 230, 160]},
-    {"img": pick(el, 'Топа', 'udiv', 'ulyb'), "cx": .15, "bottom": 1.0, "h": .80, "outline": 8},
-    {"img": pick(el, 'Рон', 'likuet1', 'ulyb'), "cx": .86, "bottom": .99, "h": .84, "outline": 8, "flip": True},
+    {"img": pick(el, 'Топа', 'smeh', 'udiv', 'ulyb'), "cx": .15, "bottom": 1.0, "h": .80, "outline": 8},
+    {"img": pick(el, 'Рон', 'smeh', 'likuet1', 'ulyb'), "cx": .86, "bottom": 1.0, "h": .88, "outline": 8, "flip": True},
 ])
 vignette(cv, .3)
 finish(cv, el, 'СЕРИЯ 40', ['САНКИ ЕДУТ', 'САМИ?!'], out)

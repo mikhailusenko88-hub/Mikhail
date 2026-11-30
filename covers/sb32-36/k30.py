@@ -12,8 +12,8 @@ put(cv, el, [
     {"img": thing(el, 'pinecone'), "cx": .45, "bottom": .45, "h": .27, "rot": 6, "outline": 6},
     {"img": thing(el, 'sprout'), "cx": .57, "bottom": .46, "h": .27, "outline": 6},
     {"img": thing(el, 'snowman'), "cx": .69, "bottom": .54, "h": .34, "rot": 6, "outline": 6},
-    {"img": pick(el, 'Барсик', 'ulyb', 'rad'), "cx": .14, "bottom": 1.0, "h": .80, "outline": 8},
-    {"img": pick(el, 'Рон', 'likuet1', 'ulyb'), "cx": .87, "bottom": .99, "h": .84, "outline": 8, "flip": True},
+    {"img": pick(el, 'Барсик', 'smeh', 'ulyb', 'rad'), "cx": .14, "bottom": 1.0, "h": .92, "outline": 8},
+    {"img": pick(el, 'Рон', 'smeh', 'likuet1', 'ulyb'), "cx": .87, "bottom": 1.0, "h": .88, "outline": 8, "flip": True},
 ])
 vignette(cv, .25)
 finish(cv, el, '28 МИНУТ', ['5 СЕРИЙ', 'ПОДРЯД!'], out)

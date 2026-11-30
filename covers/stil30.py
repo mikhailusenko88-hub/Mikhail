@@ -89,9 +89,9 @@ def vignette(cv, k=.45):
 def put(cv, el, items):
     for it in items: A.place(cv, it, el)
 
-def finish(cv, el, series, lines, out, maxw=.74):
+def finish(cv, el, series, lines, out, maxw=.74, base=88):
     A.C.logo(cv, .8); A.C.pill(cv, series); A.C.PAD = 30
-    A.C.banner(cv, lines, 'center', maxw=maxw)       # крупно: 1 строка — 112, 2 строки — 100 (сама уменьшится, если не влезает)
+    A.C.banner(cv, lines, 'center', maxw=maxw, base=base)   # крупно: 88 (по умолчанию compose — 100/112; 88 — свиток ниже, рты героев над ним), сама уменьшится, если не влезает
     res = cv.convert('RGB').resize((A.W, A.H), Image.LANCZOS); res = ImageEnhance.Contrast(res).enhance(1.06); res = ImageEnhance.Color(res).enhance(1.08)
     res.save(out, quality=93, optimize=True); res.resize((320, 180), Image.LANCZOS).save(out.replace('.jpg', '_mini.jpg'), quality=88)
     res.resize((168, 94), Image.LANCZOS).save(out.replace('.jpg', '_168.jpg'), quality=90); print(out)
@@ -165,3 +165,15 @@ def ice(cv, fx, fy, frx, fry, seed=5):
     for (x0, y0, w0, h0) in [(-.25, -.3, .32, .1), (.3, .15, .18, .06)]:
         d.ellipse([cx + (x0 - w0) * rx, cy + (y0 - h0) * ry, cx + (x0 + w0) * rx, cy + (y0 + h0) * ry], fill=(255, 255, 255, 140))
     L2 = Image.new('RGBA', (BW, BH)); L2.paste(L, (0, 0), m); cv.alpha_composite(L2)
+
+def stars(cv, n=90, seed=7, y1=.5, big=((.30, .14, 20), (.72, .1, 24), (.86, .32, 15))):
+    """Звёзды на ночном небе: россыпь точек и несколько больших жёлтых звёзд с ореолом."""
+    rnd = random.Random(seed); L = A.layer(); d = ImageDraw.Draw(L)
+    for i in range(n):
+        x = rnd.uniform(0, 1) * BW; y = rnd.uniform(0, y1) * BH; r = S * rnd.choice([1.4, 2, 2.6, 3.2]); d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 250, 220, rnd.randint(150, 255)))
+    cv.alpha_composite(L)
+    def sp(cx, cy, R, r, n=5): return [(cx + (R if i % 2 == 0 else r) * math.cos(-math.pi / 2 + i * math.pi / n), cy + (R if i % 2 == 0 else r) * math.sin(-math.pi / 2 + i * math.pi / n)) for i in range(2 * n)]
+    for (fx, fy, R) in big:
+        cx, cy = BW * fx, BH * fy
+        G = A.layer(); dg = ImageDraw.Draw(G); dg.ellipse([cx - R * 2.6 * S, cy - R * 2.6 * S, cx + R * 2.6 * S, cy + R * 2.6 * S], fill=(255, 236, 150, 140)); cv.alpha_composite(G.filter(ImageFilter.GaussianBlur(R * S)))
+        L = A.layer(); dl = ImageDraw.Draw(L); dl.polygon(sp(cx, cy, R * S, R * S * .45), fill=(255, 226, 100, 255)); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(.8 * S)))

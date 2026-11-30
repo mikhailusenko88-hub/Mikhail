@@ -9,8 +9,8 @@ sun(cv, .62, .16, .08); glow(cv, .5, .5, .22, col=(255, 210, 120), a=110)
 put(cv, el, [{"img": thing(el, 'puddle'), "cx": .5, "bottom": .72, "h": .22, "outline": 5, "glow": [200, 235, 255]}])
 ghost(cv, el, thing(el, 'snowman'), .5, .64, .50)
 put(cv, el, [
-    {"img": pick(el, 'Рон', 'udiv', 'rad'), "cx": .16, "bottom": 1.0, "h": .80, "outline": 8},
-    {"img": pick(el, 'Барсик', 'ulyb', 'rad'), "cx": .85, "bottom": 1.0, "h": .78, "outline": 8, "flip": True},
+    {"img": pick(el, 'Рон', 'smeh', 'udiv', 'rad'), "cx": .16, "bottom": 1.0, "h": .88, "outline": 8},
+    {"img": pick(el, 'Барсик', 'smeh', 'ulyb', 'rad'), "cx": .85, "bottom": 1.0, "h": .92, "outline": 8, "flip": True},
 ])
 vignette(cv, .3)
 finish(cv, el, 'СЕРИЯ 36', ['КУДА УШЁЛ', 'СНЕГОВИК?!'], out)

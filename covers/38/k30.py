@@ -34,8 +34,8 @@ FR = A.layer(); d = ImageDraw.Draw(FR); d.rectangle([X0 - fr, Y0 - fr, X1 + fr, 
 d.line([((X0 + X1) / 2, Y0), ((X0 + X1) / 2, Y1)], fill=(250, 240, 222, 255), width=int(fr * .6)); d.line([(X0, (Y0 + Y1) / 2), (X1, (Y0 + Y1) / 2)], fill=(250, 240, 222, 255), width=int(fr * .6))
 sh = Image.new('RGBA', (BW, BH), (60, 30, 10, 0)); sh.putalpha(FR.split()[3].filter(ImageFilter.GaussianBlur(10 * S)).point(lambda v: v // 3)); cv.alpha_composite(sh, (5 * S, 7 * S)); cv.alpha_composite(FR)
 put(cv, el, [
-    {"img": pick(el, 'Рон', 'udiv', 'rad'), "cx": .15, "bottom": 1.0, "h": .82, "outline": 8},
-    {"img": pick(el, 'Барсик', 'ulyb', 'rad'), "cx": .86, "bottom": 1.0, "h": .80, "outline": 8, "flip": True},
+    {"img": pick(el, 'Рон', 'smeh', 'udiv', 'rad'), "cx": .15, "bottom": 1.0, "h": .88, "outline": 8},
+    {"img": pick(el, 'Барсик', 'smeh', 'ulyb', 'rad'), "cx": .86, "bottom": 1.0, "h": .92, "outline": 8, "flip": True},
 ])
 vignette(cv, .3)
 finish(cv, el, 'СЕРИЯ 38', ['КТО РИСУЕТ', 'НА ОКНЕ?!'], out)
