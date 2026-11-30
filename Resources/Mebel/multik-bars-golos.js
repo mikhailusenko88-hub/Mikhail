@@ -56,6 +56,17 @@
     while (i < N - 1) { if (!L.test(T[i])) { i++; continue; } const a = i; while (i < N - 1 && L.test(T[i])) i++; const b = i; let lv = -1;
       for (let j = b - 1; j >= a; j--) if ('аеёиоуыэюя'.includes(T[j])) { lv = j; break; }
       if (lv > a && 'ая'.includes(T[lv]) && 'шжчщц'.includes(T[lv - 1]) && T[lv - 1] !== '+' && T.slice(a, lv).includes('+')) c.d[lv] = c.d[lv] * k; } };
+  /** udar (паспорт героя, 30.11.2026): своё «ударение» поверх модели. Михаил 30.11: «Рон опять неправильно ставит ударения, Барсик — почти никогда». Замер (проба golosa40,
+   *  анализатор voice-check): у svoy_ron 10–11 ошибок на 65 многосложных слов, у svoy_barsik на тех же фразах — 2; живость R и «+» в тексте не помогают (10 при R 1,0, 10 с «+»):
+   *  строка ритма и мелодии Рона тянет и поднимает первый слог («нАверх», «снЕговик», «чАсы»). Здесь в каждом слове из 2+ слогов ударная гласная (после «+», иначе «ё»)
+   *  длиннее в udar раз и выше на 6·(udar−1) полутона, остальные гласные слова короче в 1+0,6·(udar−1) раз и ниже на 2·(udar−1). */
+  G.udarShape = k => c => { const T = c.toks, N = c.N, P = c.pitch, d = c.d, L = /[а-яё+]/, vo = j => Math.abs(P[j]) > .001; let i = 0;
+    while (i < N) { if (!L.test(T[i] || '')) { i++; continue; } const a = i; while (i < N && (L.test(T[i] || '') || (T[i] === '-' && L.test(T[i + 1] || '')))) i++; const b = i;
+      const vs = []; let sv = -1; for (let j = a; j < b; j++) if (VOW.includes(T[j])) { vs.push(j); if (T[j - 1] === '+') sv = j; }
+      if (sv < 0) for (const j of vs) if (T[j] === 'ё') { sv = j; break; }
+      if (vs.length < 2 || sv < 0) continue;
+      for (const j of vs) { if (j === sv) { d[j] = d[j] * k; if (vo(j)) P[j] = st2p(p2st(P[j], c.coef) + 6 * (k - 1), c.coef); }
+        else { d[j] = Math.max(1, d[j] / (1 + .6 * (k - 1))); if (vo(j)) P[j] = st2p(p2st(P[j], c.coef) - 2 * (k - 1), c.coef); } } } };
   /** qrise (паспорт героя, полутоны): в вопросе без вопросительного слова («А иней вкусный?», «Правда?») голос поднимается на последнем ударном слоге и опускается после —
       как в живой речи. У голоса kseniya такие вопросы звучали утверждением (анализатор 23.11: «нет вопросительного подъёма»). Вопросы «кто/где/почему…» не трогаем — там голос и так верный. */
   const QW = new Set('кто кого кому кем ком что чего чему чем чём где куда откуда когда почему зачем как какой какая какое какие какого каким чей чья чьё чьи сколько отчего'.split(' '));
@@ -258,7 +269,7 @@
     const act = b.actx || (b.emo && b.act !== false && G.ACT[b.emo]) || null, K = b.k == null ? 1 : b.k, mk = x => 1 + ((x == null ? 1 : x) - 1) * K;   // act — игра эмоции (БАРС-актёр); без неё — прежние G.EMO
     const fx = (act && act.fx) || null, e = act ? {} : ((b.emo && G.EMO[b.emo]) || {}), F = (b.F || 1) * (fx ? mk(fx.F) : 1), P = (b.P || 1) * (e.P || 1), T = (b.T || 1) * (act ? mk(act.T) : (e.T || 1)), R = (b.R || 1) * (e.R || 1);
     const s = G.stretch(text); let marked = o.accent === false ? s.text : await MKVoice.marks(s.text, o.lex); marked = G.applyStretch(marked, s.cues); MKVoice.lastText = marked;
-    const shapes = []; if (R !== 1 || e.trem) shapes.push(G.liveShape(R, e.trem)); if (act) shapes.push(G.actShape(act, K)); if (s.cues.length) shapes.push(G.stretchShape(F)); if (b.pause) shapes.push(G.pauseShape(b.pause, F)); if (b.vend) shapes.push(G.vendShape(b.vend)); if (b.qrise) shapes.push(G.qShape(b.qrise));
+    const shapes = []; if (R !== 1 || e.trem) shapes.push(G.liveShape(R, e.trem)); if (act) shapes.push(G.actShape(act, K)); if (s.cues.length) shapes.push(G.stretchShape(F)); if (b.pause) shapes.push(G.pauseShape(b.pause, F)); if (b.vend) shapes.push(G.vendShape(b.vend)); if (b.udar) shapes.push(G.udarShape(b.udar)); if (b.qrise) shapes.push(G.qShape(b.qrise));
     const y = await core(marked, o, { rate: T / F * (o.rate || 1), pitch: P / F * (o.pitch || 1), accent: false, post: !s.cues.length, typeFix: !!b.typeFix, shape: shapes.length ? c => shapes.forEach(f => f(c)) : null });
     return fx ? G.fx(G.resample(y, F), fx, K) : G.resample(y, F); }
   async function sound(name, o, b) { const F = b.F || 1, mk = G.SOUNDS[name]; if (!mk) return new Float32Array(0); const sc = G.score(mk());
