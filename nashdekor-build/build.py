@@ -504,7 +504,8 @@ def product_page(x):
     crumb_items = [("Главная", ROOT), (catc[2], "%scatalog/%s/" % (ROOT, catc[1])), (a, "")]
     custom = c in CUSTOM; kc = CUSTOM.get(c, {})
     maker = (x.get("mk") or kc.get("maker", "")) if custom else "ARTDEC"
-    ld_prod = {"@context": "https://schema.org", "@type": "Product", "name": x["n"], "sku": a, "mpn": a, "brand": {"@type": "Brand", "name": maker or "Наш декор"},
+    # sku без пробелов: Google Merchant listings — «The sku value must not contain any whitespace characters» (GS 1 → GS1, 30.11.2026)
+    ld_prod = {"@context": "https://schema.org", "@type": "Product", "name": x["n"], "sku": a.replace(" ", ""), "mpn": a, "brand": {"@type": "Brand", "name": maker or "Наш декор"},
                "description": x["d"], "url": url,
                "additionalProperty": [{"@type": "PropertyValue", "name": "Ширина", "value": x["w"], "unitText": "мм"}, {"@type": "PropertyValue", "name": "Толщина", "value": x["t"], "unitText": "мм"},
                                       {"@type": "PropertyValue", "name": "Длина", "value": x["l"], "unitText": "мм"}, {"@type": "PropertyValue", "name": "В коробке", "value": x["b"], "unitText": "шт"}]}
