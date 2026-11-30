@@ -1,2 +1,2 @@
-# Shorts 43c снять (новый — от 43e)
-cancel ijUIMgrNVWE
+# Shorts 43e — чт 03.12 10:30
+short 43e 43 2026-12-03T10:30 --again
