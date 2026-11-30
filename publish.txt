@@ -1,2 +1,2 @@
-# 30.11 — новая обложка «крупно и ярко»: 40
-thumb 9WkWQUeXjCk 40 --file=covers/40/cover_k30.jpg --public
+# 30.11 — новая обложка «крупно и ярко»: сборник 32–36 (номер 36 — только для карточки, файл свой)
+thumb rTKjyRowWIE 36 --file=covers/sb32-36/cover_k30.jpg --public
