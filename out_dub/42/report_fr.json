@@ -16,17 +16,14 @@
  "dur": 508.93,
  "lines": 107,
  "done": 107,
- "clear_avg": 89.0,
+ "clear_avg": 90.8,
  "low": [
   19,
-  24,
   41,
   55,
   72,
   80,
-  92,
   94,
-  104,
   109,
   129,
   141,
@@ -41,9 +38,9 @@
   80
  ],
  "over": [],
- "minutes": 36.6,
+ "minutes": 44.9,
  "syl_ru": 4.2,
- "syl": 4.8,
+ "syl": 4.7,
  "len_ratio": 0.9,
  "fast": [
   142,
@@ -59,22 +56,23 @@
    "ru": "Смотри́те на часы! Ещё рано. А небо уже́ темнеет!",
    "text": "Regardez l'horloge ! Il est tôt. Et il fait déjà nuit !",
    "takes": [
-    2.68,
-    2.62
+    2.53,
+    3.15
    ],
-   "mos": 2.68,
-   "heard": "Regardez l'horloge, il est tout et il fait déjà nuit.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 3.15,
+   "heard": "Regardez l'horloge, il est tôt et il fait déjà nuit.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.98,
+   "sec": 2.97,
    "window": 12.89,
    "ru_sec": 4.48,
    "syl_ru": 3.8,
-   "syl": 5.0
+   "syl": 5.1,
+   "pick": "r46420143681"
   },
   {
    "i": 1,
@@ -98,7 +96,8 @@
    "window": 3.34,
    "ru_sec": 3.12,
    "syl_ru": 3.2,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 2,
@@ -122,7 +121,8 @@
    "window": 2.7,
    "ru_sec": 2.48,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 3,
@@ -130,18 +130,20 @@
    "t": 20.015,
    "ru": "Со́лнышко, подожди! Мы ещё не накатались!",
    "text": "Soleil, attends ! On veut encore glisser !",
-   "heard": "Soleil attend, on veut encore glisser.",
-   "clear": 83.3,
+   "mos": 2.75,
+   "heard": "Le soleil, attends, on veut encore glisser.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.27,
+   "sec": 2.62,
    "window": 4.7,
    "ru_sec": 3.53,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.2,
+   "pick": "r46420143681"
   },
   {
    "i": 8,
@@ -165,7 +167,8 @@
    "window": 4.13,
    "ru_sec": 3.91,
    "syl_ru": 3.3,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r46420068608"
   },
   {
    "i": 9,
@@ -189,7 +192,8 @@
    "window": 13.58,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r46420068608"
   },
   {
    "i": 10,
@@ -213,7 +217,8 @@
    "window": 6.68,
    "ru_sec": 2.06,
    "syl_ru": 4.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r46420068608"
   },
   {
    "i": 11,
@@ -237,7 +242,8 @@
    "window": 3.28,
    "ru_sec": 3.06,
    "syl_ru": 3.9,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r46420068608"
   },
   {
    "i": 12,
@@ -262,7 +268,8 @@
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 4.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r46420068608"
   },
   {
    "i": 14,
@@ -282,7 +289,8 @@
    "window": 1.55,
    "ru_sec": 1.33,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r46420068608"
   },
   {
    "i": 18,
@@ -291,22 +299,23 @@
    "ru": "Я знаю! Со́лнце замёрзло! И убежало греться!",
    "text": "Je sais ! Le soleil a froid ! Il est parti se réchauffer !",
    "takes": [
-    3.49,
-    3.29
+    2.81,
+    3.22
    ],
-   "mos": 3.49,
-   "heard": "Je sens le soleil à froid, il est parti se réchauffer.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 3.22,
+   "heard": "Je sais, le soleil a froid, il est parti se réchauffer.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.09,
+   "sec": 3.62,
    "window": 4.3,
    "ru_sec": 4.08,
    "syl_ru": 3.4,
-   "syl": 4.9
+   "syl": 4.1,
+   "pick": "r46420143681"
   },
   {
    "i": 19,
@@ -325,7 +334,8 @@
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 4.8,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r46420068608"
   },
   {
    "i": 20,
@@ -350,7 +360,8 @@
    "window": 4.83,
    "ru_sec": 2.01,
    "syl_ru": 4.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r46420068608"
   },
   {
    "i": 21,
@@ -374,7 +385,8 @@
    "window": 4.04,
    "ru_sec": 3.32,
    "syl_ru": 2.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r46420068608"
   },
   {
    "i": 22,
@@ -398,7 +410,8 @@
    "window": 2.56,
    "ru_sec": 2.34,
    "syl_ru": 5.1,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r46420068608"
   },
   {
    "i": 23,
@@ -423,7 +436,8 @@
    "window": 2.49,
    "ru_sec": 2.27,
    "syl_ru": 4.0,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 24,
@@ -431,18 +445,24 @@
    "t": 85.873,
    "ru": "Эй! Мой хвостик не короткий!",
    "text": "Hé ! Ma queue n'est pas courte !",
-   "heard": "J'ai ma queue n'est pas courte.",
+   "takes": [
+    3.39,
+    3.58
+   ],
+   "mos": 3.58,
+   "heard": "Et ma queue n'est pas courte.",
    "clear": 85.7,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.01,
+   "sec": 1.57,
    "window": 2.81,
    "ru_sec": 2.6,
    "syl_ru": 3.1,
-   "syl": 3.5
+   "syl": 4.4,
+   "pick": "r46420143681"
   },
   {
    "i": 30,
@@ -450,23 +470,20 @@
    "t": 90.756,
    "ru": "Давайте завтра следи́ть за со́лнцем. С самого утра!",
    "text": "Demain, on surveille le soleil. Dès le matin !",
-   "takes": [
-    1.9,
-    1.8
-   ],
-   "mos": 1.9,
-   "heard": "Demain qu'on surveille le soleil dès le matin.",
+   "mos": 2.41,
+   "heard": "Demain, on surveille le soleil dès le matin.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.13,
+   "sec": 3.65,
    "window": 8.41,
    "ru_sec": 2.79,
    "syl_ru": 5.4,
-   "syl": 3.8
+   "syl": 3.3,
+   "pick": "r46420143681"
   },
   {
    "i": 31,
@@ -491,7 +508,8 @@
    "window": 3.12,
    "ru_sec": 2.9,
    "syl_ru": 3.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r46420068608"
   },
   {
    "i": 32,
@@ -511,7 +529,8 @@
    "window": 3.45,
    "ru_sec": 2.73,
    "syl_ru": 3.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 33,
@@ -520,22 +539,23 @@
    "ru": "Часы говорят: пора вставать. А со́лнце ещё спит.",
    "text": "L'horloge dit : debout. Mais le soleil dort encore.",
    "takes": [
-    3.97,
-    3.56
+    3.7,
+    3.45
    ],
-   "mos": 3.97,
-   "heard": "L'ornoche dit debout, mais le soleil dort encore.",
-   "clear": 88.9,
-   "extra": 1,
+   "mos": 3.7,
+   "heard": "L'horloge dit debout, mais le soleil dort encore.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.86,
+   "sec": 2.85,
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 3.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420143681"
   },
   {
    "i": 34,
@@ -559,7 +579,8 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 3.8,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 38,
@@ -583,7 +604,8 @@
    "window": 4.5,
    "ru_sec": 2.88,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 39,
@@ -607,7 +629,8 @@
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 5.7,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r46420068608"
   },
   {
    "i": 40,
@@ -615,19 +638,24 @@
    "t": 121.566,
    "ru": "Низко-низко! Почти на земле!",
    "text": "Tout bas ! Presque par terre !",
-   "mos": 3.21,
-   "heard": "Et tout bas presque par terre.",
+   "takes": [
+    2.81,
+    3.08
+   ],
+   "mos": 3.08,
+   "heard": "Tout bas, presque par terre.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.89,
+   "sec": 1.73,
    "window": 2.88,
    "ru_sec": 2.66,
    "syl_ru": 3.4,
-   "syl": 3.7
+   "syl": 4.1,
+   "pick": "r46420143681"
   },
   {
    "i": 41,
@@ -646,7 +674,8 @@
    "window": 5.96,
    "ru_sec": 4.34,
    "syl_ru": 4.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 42,
@@ -670,7 +699,8 @@
    "window": 2.93,
    "ru_sec": 2.71,
    "syl_ru": 2.9,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 43,
@@ -694,7 +724,8 @@
    "window": 4.53,
    "ru_sec": 4.31,
    "syl_ru": 4.2,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 44,
@@ -718,7 +749,8 @@
    "window": 3.98,
    "ru_sec": 3.75,
    "syl_ru": 3.5,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 46,
@@ -742,7 +774,8 @@
    "window": 4.5,
    "ru_sec": 2.28,
    "syl_ru": 4.0,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r46420068608"
   },
   {
    "i": 53,
@@ -750,10 +783,14 @@
    "t": 150.66,
    "ru": "Со́лнце не тикает, Рон!",
    "text": "Ron, le soleil ne fait pas tic-tac !",
-   "mos": 3.02,
-   "heard": "Ron, le soleil ne fait pas tit-tac.",
-   "clear": 87.5,
-   "extra": 1,
+   "takes": [
+    3.35,
+    3.51
+   ],
+   "mos": 3.51,
+   "heard": "Ron, le soleil ne fait pas tic-tac.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
@@ -762,7 +799,8 @@
    "window": 2.92,
    "ru_sec": 1.8,
    "syl_ru": 3.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420143681"
   },
   {
    "i": 55,
@@ -781,7 +819,8 @@
    "window": 3.38,
    "ru_sec": 3.16,
    "syl_ru": 3.8,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r46420068608"
   },
   {
    "i": 61,
@@ -805,7 +844,8 @@
    "window": 13.0,
    "ru_sec": 2.54,
    "syl_ru": 5.1,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r46420068608"
   },
   {
    "i": 62,
@@ -825,7 +865,8 @@
    "window": 1.76,
    "ru_sec": 1.54,
    "syl_ru": 3.9,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 63,
@@ -834,13 +875,13 @@
    "ru": "Уже́ день. А со́лнце всё равно низко.",
    "text": "Il est midi. Et le soleil est toujours bas.",
    "takes": [
-    3.95,
-    4.09
+    3.65,
+    3.44
    ],
-   "mos": 4.09,
-   "heard": "et il est midi, et le soleil est toujours bas.",
+   "mos": 3.65,
+   "heard": "Il est midi et le soleil est toujours bas.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -849,7 +890,8 @@
    "window": 3.24,
    "ru_sec": 3.02,
    "syl_ru": 3.6,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r46420143681"
   },
   {
    "i": 64,
@@ -873,7 +915,8 @@
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 5.6,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 65,
@@ -897,7 +940,8 @@
    "window": 5.6,
    "ru_sec": 4.48,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 67,
@@ -905,18 +949,24 @@
    "t": 188.043,
    "ru": "Даже я прыгаю выше!",
    "text": "Même moi, je saute plus haut !",
-   "heard": "Même moi je saute plus gros.",
-   "clear": 83.3,
+   "takes": [
+    3.5,
+    4.03
+   ],
+   "mos": 4.03,
+   "heard": "Et même moi je saute plus haut.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.47,
+   "sec": 1.73,
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 4.2,
-   "syl": 5.5
+   "syl": 4.6,
+   "pick": "r46420143681"
   },
   {
    "i": 72,
@@ -935,7 +985,8 @@
    "window": 4.22,
    "ru_sec": 4.0,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r46420068608"
   },
   {
    "i": 73,
@@ -959,7 +1010,8 @@
    "window": 14.65,
    "ru_sec": 3.6,
    "syl_ru": 4.4,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 74,
@@ -983,7 +1035,8 @@
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 3.2,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 80,
@@ -991,18 +1044,19 @@
    "t": 226.87,
    "ru": "Ух! Ветер в ушах!",
    "text": "Ouah, le vent !",
-   "heard": "Ou allugente.",
-   "clear": 0.0,
+   "heard": "Ouah, les gens.",
+   "clear": 33.3,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.37,
-   "over": 0.06,
+   "over": 0.05,
    "sec": 1.23,
    "window": 1.18,
    "ru_sec": 0.96,
    "syl_ru": 5.2,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r46420143681"
   },
   {
    "i": 81,
@@ -1026,7 +1080,8 @@
    "window": 6.38,
    "ru_sec": 2.76,
    "syl_ru": 5.4,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r46420068608"
   },
   {
    "i": 82,
@@ -1050,7 +1105,8 @@
    "window": 5.2,
    "ru_sec": 2.08,
    "syl_ru": 4.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 83,
@@ -1074,7 +1130,8 @@
    "window": 2.52,
    "ru_sec": 1.8,
    "syl_ru": 5.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 84,
@@ -1098,7 +1155,8 @@
    "window": 4.81,
    "ru_sec": 4.59,
    "syl_ru": 4.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r46420068608"
   },
   {
    "i": 86,
@@ -1122,7 +1180,8 @@
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 4.1,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r46420068608"
   },
   {
    "i": 91,
@@ -1146,7 +1205,8 @@
    "window": 3.41,
    "ru_sec": 3.19,
    "syl_ru": 4.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r46420068608"
   },
   {
    "i": 92,
@@ -1154,10 +1214,15 @@
    "t": 255.261,
    "ru": "Может, со́лнце зимой ленится? Встаёт поздно, ложится рано?",
    "text": "Le soleil est paresseux en hiver ? Debout tard, au lit tôt ?",
+   "takes": [
+    2.96,
+    2.71
+   ],
    "qrise": 3.0,
-   "heard": "Le soleil est paresseux en hiver, de boutard au lit tôt.",
-   "clear": 81.8,
-   "extra": 2,
+   "mos": 2.96,
+   "heard": "Le soleil est paresseux en hiver, debout tard au lit tôt.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -1166,7 +1231,8 @@
    "window": 4.95,
    "ru_sec": 4.73,
    "syl_ru": 3.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r46420143681"
   },
   {
    "i": 94,
@@ -1185,7 +1251,8 @@
    "window": 1.37,
    "ru_sec": 1.15,
    "syl_ru": 4.3,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 95,
@@ -1209,7 +1276,8 @@
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 3.1,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r46420068608"
   },
   {
    "i": 101,
@@ -1233,7 +1301,8 @@
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 102,
@@ -1257,7 +1326,8 @@
    "window": 3.23,
    "ru_sec": 3.01,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r46420068608"
   },
   {
    "i": 103,
@@ -1281,7 +1351,8 @@
    "window": 1.88,
    "ru_sec": 1.67,
    "syl_ru": 4.8,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 104,
@@ -1289,18 +1360,20 @@
    "t": 276.811,
    "ru": "Я? А зачем я?",
    "text": "Moi ? Pourquoi moi ?",
-   "heard": "Ils mouaient pourquoi moi?",
-   "clear": 66.7,
-   "extra": 2,
+   "mos": 2.91,
+   "heard": "Dis-moi pourquoi moi.",
+   "clear": 100.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.68,
+   "sec": 1.48,
    "window": 1.98,
    "ru_sec": 1.76,
    "syl_ru": 2.8,
-   "syl": 2.4
+   "syl": 2.7,
+   "pick": "r46420143681"
   },
   {
    "i": 105,
@@ -1324,7 +1397,8 @@
    "window": 5.82,
    "ru_sec": 2.2,
    "syl_ru": 5.0,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r46420068608"
   },
   {
    "i": 106,
@@ -1348,7 +1422,8 @@
    "window": 2.87,
    "ru_sec": 2.65,
    "syl_ru": 4.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r46420068608"
   },
   {
    "i": 107,
@@ -1372,7 +1447,8 @@
    "window": 3.57,
    "ru_sec": 2.55,
    "syl_ru": 4.7,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r46420068608"
   },
   {
    "i": 108,
@@ -1392,7 +1468,8 @@
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 3.6,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r46420068608"
   },
   {
    "i": 109,
@@ -1411,7 +1488,8 @@
    "window": 3.31,
    "ru_sec": 3.09,
    "syl_ru": 4.5,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 110,
@@ -1435,7 +1513,8 @@
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 5.2,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r46420068608"
   },
   {
    "i": 111,
@@ -1459,7 +1538,8 @@
    "window": 3.17,
    "ru_sec": 2.95,
    "syl_ru": 3.7,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 115,
@@ -1484,7 +1564,8 @@
    "window": 3.19,
    "ru_sec": 2.97,
    "syl_ru": 5.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r46420068608"
   },
   {
    "i": 116,
@@ -1508,7 +1589,8 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 4.2,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r46420068608"
   },
   {
    "i": 117,
@@ -1532,7 +1614,8 @@
    "window": 4.02,
    "ru_sec": 3.8,
    "syl_ru": 3.7,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r46420068608"
   },
   {
    "i": 122,
@@ -1557,7 +1640,8 @@
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 4.5,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r46420068608"
   },
   {
    "i": 123,
@@ -1581,7 +1665,8 @@
    "window": 7.23,
    "ru_sec": 2.92,
    "syl_ru": 4.5,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r46420068608"
   },
   {
    "i": 124,
@@ -1605,7 +1690,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 5.3,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 125,
@@ -1629,7 +1715,8 @@
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 5.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r46420068608"
   },
   {
    "i": 126,
@@ -1638,22 +1725,23 @@
    "ru": "Зимой наша сторона Земли́ чуть отвернулась от со́лнца. Поэтому оно ходит низко.",
    "text": "En hiver, notre côté de la Terre se penche un peu loin du soleil. Alors il passe bas.",
    "takes": [
-    1.95,
-    1.83
+    1.98,
+    2.22
    ],
-   "mos": 1.95,
-   "heard": "En Isère, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas.",
-   "clear": 94.4,
-   "extra": 1,
+   "mos": 2.22,
+   "heard": "En hiver, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.05,
-   "over": 0.01,
-   "sec": 4.7,
+   "speed": 0.946,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.58,
    "window": 4.69,
    "ru_sec": 4.47,
    "syl_ru": 5.8,
-   "syl": 5.5
+   "syl": 5.7,
+   "pick": "r46420143681"
   },
   {
    "i": 127,
@@ -1662,22 +1750,23 @@
    "ru": "Встаёт поздно, проходит маленький кусочек неба — и уже́ садится.",
    "text": "Il se lève tard, fait un petit bout de ciel, et se couche déjà.",
    "takes": [
-    2.1,
-    1.9
+    2.4,
+    2.2
    ],
-   "mos": 2.1,
-   "heard": "Il soulève tard, fait un petit bout de ciel et se couche déjà.",
-   "clear": 85.7,
+   "mos": 2.4,
+   "heard": "Il se lève dort, fait un petit bout de ciel et se couche déjà.",
+   "clear": 92.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.0,
+   "speed": 0.884,
+   "tempo": 1.08,
    "over": 0.0,
-   "sec": 3.77,
+   "sec": 3.81,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 5.6,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r46420143681"
   },
   {
    "i": 128,
@@ -1701,7 +1790,8 @@
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 4.1,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r46420068608"
   },
   {
    "i": 129,
@@ -1720,7 +1810,8 @@
    "window": 3.84,
    "ru_sec": 3.62,
    "syl_ru": 5.8,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r46420068608"
   },
   {
    "i": 130,
@@ -1744,7 +1835,8 @@
    "window": 5.24,
    "ru_sec": 5.02,
    "syl_ru": 3.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 131,
@@ -1768,7 +1860,8 @@
    "window": 1.88,
    "ru_sec": 1.66,
    "syl_ru": 4.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 132,
@@ -1792,7 +1885,8 @@
    "window": 5.32,
    "ru_sec": 2.6,
    "syl_ru": 5.0,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 133,
@@ -1816,7 +1910,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 4.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 134,
@@ -1840,7 +1935,8 @@
    "window": 2.01,
    "ru_sec": 1.79,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r46420068608"
   },
   {
    "i": 135,
@@ -1864,7 +1960,8 @@
    "window": 5.08,
    "ru_sec": 3.27,
    "syl_ru": 3.4,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r46420068608"
   },
   {
    "i": 136,
@@ -1888,7 +1985,8 @@
    "window": 3.28,
    "ru_sec": 2.56,
    "syl_ru": 3.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r46420068608"
   },
   {
    "i": 137,
@@ -1913,7 +2011,8 @@
    "window": 2.39,
    "ru_sec": 2.17,
    "syl_ru": 5.1,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r46420068608"
   },
   {
    "i": 138,
@@ -1937,7 +2036,8 @@
    "window": 5.04,
    "ru_sec": 4.83,
    "syl_ru": 4.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420068608"
   },
   {
    "i": 139,
@@ -1962,7 +2062,8 @@
    "window": 2.53,
    "ru_sec": 2.31,
    "syl_ru": 2.6,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r46420068608"
   },
   {
    "i": 140,
@@ -1986,7 +2087,8 @@
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 5.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 141,
@@ -2005,7 +2107,8 @@
    "window": 10.28,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r46420068608"
   },
   {
    "i": 142,
@@ -2024,7 +2127,8 @@
    "window": 10.28,
    "ru_sec": 0.49,
    "syl_ru": 4.0,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r46420068608"
   },
   {
    "i": 143,
@@ -2043,7 +2147,8 @@
    "window": 10.28,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r46420068608"
   },
   {
    "i": 144,
@@ -2062,7 +2167,8 @@
    "window": 10.28,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r46420068608"
   },
   {
    "i": 145,
@@ -2081,7 +2187,8 @@
    "window": 10.28,
    "ru_sec": 0.4,
    "syl_ru": 5.0,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r46420068608"
   },
   {
    "i": 146,
@@ -2105,7 +2212,8 @@
    "window": 14.14,
    "ru_sec": 2.78,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 148,
@@ -2129,7 +2237,8 @@
    "window": 5.13,
    "ru_sec": 2.91,
    "syl_ru": 3.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r46420068608"
   },
   {
    "i": 149,
@@ -2153,7 +2262,8 @@
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 4.8,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r46420068608"
   },
   {
    "i": 150,
@@ -2177,7 +2287,8 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 3.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r46420068608"
   },
   {
    "i": 151,
@@ -2201,7 +2312,8 @@
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 4.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r46420068608"
   },
   {
    "i": 152,
@@ -2225,7 +2337,8 @@
    "window": 3.77,
    "ru_sec": 3.55,
    "syl_ru": 3.7,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 158,
@@ -2249,7 +2362,8 @@
    "window": 5.25,
    "ru_sec": 4.53,
    "syl_ru": 3.1,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r46420068608"
   },
   {
    "i": 160,
@@ -2268,7 +2382,8 @@
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 3.6,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 161,
@@ -2292,7 +2407,8 @@
    "window": 6.69,
    "ru_sec": 1.57,
    "syl_ru": 5.1,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r46420068608"
   },
   {
    "i": 162,
@@ -2301,22 +2417,23 @@
    "ru": "Зимой со́лнце ходит низко и по короткой дорожке. Поэтому темнеет рано.",
    "text": "En hiver, le soleil passe bas, sur un chemin court. Alors il fait nuit tôt.",
    "takes": [
-    2.27,
-    2.05
+    2.14,
+    2.23
    ],
-   "mos": 2.27,
-   "heard": "En Isère, le soleil passe bas sur un chemin court, alors il fait nuit tôt.",
-   "clear": 93.3,
-   "extra": 1,
+   "mos": 2.23,
+   "heard": "En hiver, le soleil passe bas sur un chemin court, alors il fait nuit tôt.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
-   "tempo": 1.01,
+   "tempo": 1.02,
    "over": 0.0,
    "sec": 4.25,
    "window": 4.25,
    "ru_sec": 4.03,
    "syl_ru": 5.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r46420143681"
   },
   {
    "i": 163,
@@ -2325,22 +2442,23 @@
    "ru": "А я запишу: со́лнце не ленится! Оно просто зимой меньше гуляет!",
    "text": "Et moi, j'écris : le soleil n'est pas paresseux ! Il se promène moins en hiver !",
    "takes": [
-    2.96,
-    3.12
+    2.88,
+    2.66
    ],
-   "mos": 3.12,
-   "heard": "Et moi j'écris, le soleil n'est pas paresseux, il se promène-moi en hiver.",
-   "clear": 93.8,
-   "extra": 1,
+   "mos": 2.88,
+   "heard": "Et moi j'écris, le soleil n'est pas paresseux, il se promène moins en hiver.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.39,
+   "sec": 4.37,
    "window": 5.95,
    "ru_sec": 5.72,
    "syl_ru": 3.7,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r46420143681"
   },
   {
    "i": 166,
@@ -2364,7 +2482,8 @@
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.2,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r46420068608"
   },
   {
    "i": 167,
@@ -2388,7 +2507,8 @@
    "window": 2.85,
    "ru_sec": 2.63,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r46420068608"
   },
   {
    "i": 172,
@@ -2412,7 +2532,8 @@
    "window": 4.22,
    "ru_sec": 4.0,
    "syl_ru": 2.5,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 173,
@@ -2436,7 +2557,8 @@
    "window": 5.67,
    "ru_sec": 5.45,
    "syl_ru": 4.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r46420068608"
   },
   {
    "i": 174,
@@ -2460,7 +2582,8 @@
    "window": 3.39,
    "ru_sec": 2.37,
    "syl_ru": 4.2,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r46420068608"
   },
   {
    "i": 175,
@@ -2479,7 +2602,8 @@
    "window": 3.78,
    "ru_sec": 1.96,
    "syl_ru": 3.6,
-   "syl": 2.1
+   "syl": 2.1,
+   "pick": "r46420068608"
   },
   {
    "i": 176,
@@ -2503,10 +2627,11 @@
    "window": 9.97,
    "ru_sec": 8.45,
    "syl_ru": 4.0,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r46420068608"
   }
  ],
- "mos_avg": 3.08,
+ "mos_avg": 3.1,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -2519,5 +2644,9 @@
   122,
   137,
   139
- ]
+ ],
+ "picks": {
+  "r46420143681": 17,
+  "r46420068608": 90
+ }
 }

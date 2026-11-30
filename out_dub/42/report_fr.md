@@ -1,68 +1,68 @@
 # Дубляж 42 → fr
 
-Реплик 107, озвучено 107, понято в среднем 89.0%; плохо понятых 17: [19, 24, 41, 55, 72, 80, 92, 94, 104, 109, 129, 141, 142, 143, 144, 145, 175]; ускорено больше ×1,15: [14, 80]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 36.6 мин.
+Реплик 107, озвучено 107, понято в среднем 90.8%; плохо понятых 14: [19, 41, 55, 72, 80, 94, 109, 129, 141, 142, 143, 144, 145, 175]; ускорено больше ×1,15: [14, 80]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 44.9 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.08. Подъём вопросов +3.0 пт: [12, 20, 23, 31, 92, 115, 122, 137, 139].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.1. Подъём вопросов +3.0 пт: [12, 20, 23, 31, 92, 115, 122, 137, 139].
 
-Темп: по-русски 4.2 слог/с, здесь 4.8 слог/с; реплика длиннее русской в 0.9 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [142, 143, 144, 145].
+Темп: по-русски 4.2 слог/с, здесь 4.7 слог/с; реплика длиннее русской в 0.9 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [142, 143, 144, 145].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
-| 0 | Барсик | Смотри́те на часы! Ещё рано. А небо уже́ темнеет! | Regardez l'horloge ! Il est tôt. Et il fait déjà nuit ! | 90.9 | 1 | 0.9 | 1.0 | 2.98 (4.48) | Regardez l'horloge, il est tout et il fait déjà nuit. |
+| 0 | Барсик | Смотри́те на часы! Ещё рано. А небо уже́ темнеет! | Regardez l'horloge ! Il est tôt. Et il fait déjà nuit ! | 100.0 | 0 | 0.9 | 1.0 | 2.97 (4.48) | Regardez l'horloge, il est tôt et il fait déjà nuit. |
 | 1 | Рон | Ух! Ещё разочек! Пока светло! | Youpi ! Encore une fois ! Tant qu'il fait jour ! | 88.9 | 1 | 0.9 | 1.0 | 2.43 (3.12) | Yuppie, encore une fois, tant qu'il fait jour. |
 | 2 | Филя | Мы же только пообедали! А уже́ вечер! | On vient de déjeuner ! Et c'est déjà le soir ! | 100.0 | 0 | 1.0 | 1.0 | 2.3 (2.48) | On vient de déjeuner et c'est déjà le soir. |
-| 3 | Рон | Со́лнышко, подожди! Мы ещё не накатались! | Soleil, attends ! On veut encore glisser ! | 83.3 | 1 | 0.9 | 1.0 | 2.27 (3.53) | Soleil attend, on veut encore glisser. |
+| 3 | Рон | Со́лнышко, подожди! Мы ещё не накатались! | Soleil, attends ! On veut encore glisser ! | 100.0 | 1 | 0.828 | 1.0 | 2.62 (3.53) | Le soleil, attends, on veut encore glisser. |
 | 8 | Рон | Не допрыгнул. А со́лнце уже́ совсем низко. | Raté. Et le soleil est déjà tout bas. | 100.0 | 1 | 0.9 | 1.0 | 2.16 (3.91) | Un raté et le soleil est déjà tout bas. |
 | 9 | Барсик | Почему зимой так рано темнеет? Вот это загадка! | Pourquoi il fait nuit si tôt en hiver ? Quel mystère ! | 100.0 | 0 | 0.828 | 1.0 | 3.22 (3.21) | Pourquoi il fait nuit si tôt en hiver ? Quel mystère ! |
 | 10 | Топа | Ой! Внизу уже́ совсем темно! | En bas, il fait déjà tout noir ! | 100.0 | 0 | 0.9 | 1.0 | 1.86 (2.06) | En bas, il fait déjà tout noir. |
 | 11 | Рон | Уже́ ночь! А мы даже не поужинали! | Déjà la nuit ! Et on n'a même pas dîné ! | 100.0 | 0 | 0.8 | 1.0 | 2.68 (3.06) | Déjà la nuit et on n'a même pas dîné. |
 | 12 | Филя | Может, со́лнце устало? И легло спать пораньше? | Le soleil est fatigué ? Il s'est couché tôt ? | 88.9 | 1 | 0.9 | 1.0 | 3.1 (3.4) | Le soleil a fatigué, il s'est couché tôt. |
 | 14 | Топа | Как я после каши! | Comme moi après la bouillie ! | 100.0 | 0 | 0.846 | 1.24 | 1.55 (1.33) | Comme moi après la bouillie. |
-| 18 | Рон | Я знаю! Со́лнце замёрзло! И убежало греться! | Je sais ! Le soleil a froid ! Il est parti se réchauffer ! | 90.9 | 1 | 0.9 | 1.0 | 3.09 (4.08) | Je sens le soleil à froid, il est parti se réchauffer. |
+| 18 | Рон | Я знаю! Со́лнце замёрзло! И убежало греться! | Je sais ! Le soleil a froid ! Il est parti se réchauffer ! | 100.0 | 0 | 0.8 | 1.0 | 3.62 (4.08) | Je sais, le soleil a froid, il est parti se réchauffer. |
 | 19 | Пик | Со́лнце не мёрзнет, Рон. Оно горячее-горячее. | Ron, le soleil n'a pas froid. Il est très chaud. | 90.9 | 2 | 0.8 | 1.0 | 2.9 (2.94) | Or où le soleil n'a pas froid, il est très chaud. |
 | 20 | Топа | Тогда, может, часы сломались? | Alors l'horloge est cassée ? | 100.0 | 0 | 0.9 | 1.0 | 1.46 (2.01) | Alors l'horloge est cassée. |
 | 21 | Рон | Тик-так. Тик-так. Часы идут! | Tic-tac. Tic-tac. L'horloge marche ! | 100.0 | 0 | 1.0 | 1.0 | 2.33 (3.32) | Tic tac, tic tac, l'horloge marche. |
 | 22 | Пик | Часы не спешат. Это день стал короче. | L'horloge va bien. C'est le jour qui raccourcit. | 100.0 | 0 | 0.993 | 1.0 | 2.54 (2.34) | L'horloge va bien, c'est le jour qui raccourcit. |
 | 23 | Барсик | Короче? Как хвостик у Рона? | Plus court ? Comme Ron et sa petite queue ? | 87.5 | 1 | 0.92 | 1.0 | 2.13 (2.27) | Plus court, comme Ron est sa petite queue. |
-| 24 | Рон | Эй! Мой хвостик не короткий! | Hé ! Ma queue n'est pas courte ! | 85.7 | 2 | 0.828 | 1.0 | 2.01 (2.6) | J'ai ma queue n'est pas courte. |
-| 30 | Пик | Давайте завтра следи́ть за со́лнцем. С самого утра! | Demain, on surveille le soleil. Dès le matin ! | 100.0 | 1 | 0.88 | 1.0 | 3.13 (2.79) | Demain qu'on surveille le soleil dès le matin. |
+| 24 | Рон | Эй! Мой хвостик не короткий! | Hé ! Ma queue n'est pas courte ! | 85.7 | 1 | 0.9 | 1.0 | 1.57 (2.6) | Et ma queue n'est pas courte. |
+| 30 | Пик | Давайте завтра следи́ть за со́лнцем. С самого утра! | Demain, on surveille le soleil. Dès le matin ! | 100.0 | 0 | 0.8 | 1.0 | 3.65 (2.79) | Demain, on surveille le soleil dès le matin. |
 | 31 | Рон | Будильник звенит. Уже́ утро? | Le réveil sonne. C'est le matin ? | 100.0 | 0 | 0.9 | 1.0 | 2.05 (2.9) | Le réveil sonne, c'est le matin. |
 | 32 | Рон | А за окном ещё ночь! Темно! | Mais dehors, il fait encore nuit ! | 100.0 | 0 | 0.9 | 1.0 | 1.8 (2.73) | Mais dehors, il fait encore nuit. |
-| 33 | Барсик | Часы говорят: пора вставать. А со́лнце ещё спит. | L'horloge dit : debout. Mais le soleil dort encore. | 88.9 | 1 | 0.9 | 1.0 | 2.86 (3.92) | L'ornoche dit debout, mais le soleil dort encore. |
+| 33 | Барсик | Часы говорят: пора вставать. А со́лнце ещё спит. | L'horloge dit : debout. Mais le soleil dort encore. | 100.0 | 0 | 0.9 | 1.0 | 2.85 (3.92) | L'horloge dit debout, mais le soleil dort encore. |
 | 34 | Топа | Тогда и я ещё посплю… | Alors moi aussi, je dors encore… | 100.0 | 0 | 1.0 | 1.0 | 1.87 (2.13) | Alors moi aussi, je dors encore. |
 | 38 | Пик | Вставайте! Скоро со́лнце выйдет. Бу́дем за ним следи́ть! | Debout ! Le soleil va se lever. On va le surveiller ! | 100.0 | 0 | 0.88 | 1.0 | 3.06 (2.88) | Debout, le soleil va se lever, on va le surveiller. |
 | 39 | Пик | Вот и со́лнце! Оно вышло совсем низко. | Voilà le soleil ! Il est tout bas. | 100.0 | 0 | 0.88 | 1.01 | 2.34 (2.1) | Voilà le soleil, il est tout bas. |
-| 40 | Рон | Низко-низко! Почти на земле! | Tout bas ! Presque par terre ! | 100.0 | 1 | 0.8 | 1.0 | 1.89 (2.66) | Et tout bas presque par terre. |
+| 40 | Рон | Низко-низко! Почти на земле! | Tout bas ! Presque par terre ! | 100.0 | 0 | 0.828 | 1.0 | 1.73 (2.66) | Tout bas, presque par terre. |
 | 41 | Филя | А летом оно поднималось высоко-высоко. Над самой головой! | En été, il montait très haut. Au-dessus de nos têtes ! | 81.8 | 2 | 0.9 | 1.0 | 2.84 (4.34) | En été, ils montaient très haut, au-dessus de nos têtes. |
 | 42 | Топа | Утром со́лнце тут. Запомним! | Le matin, le soleil est ici. On s'en souvient ! | 100.0 | 0 | 1.0 | 1.0 | 2.59 (2.71) | Le matin, le soleil est ici, on s'en souvient. |
 | 43 | Рон | А я буду смотреть прямо на со́лнце! Чтобы не убежало! | Moi, je fixe le soleil ! Comme ça, il ne file pas ! | 100.0 | 0 | 0.9 | 1.0 | 2.98 (4.31) | Moi je fixe le soleil, comme ça il ne file pas. |
 | 44 | Барсик | Нет, Рон! На со́лнце смотреть нельзя. Глазам больно! | Non, Ron ! On ne regarde pas le soleil. Ça fait mal aux yeux ! | 92.3 | 0 | 1.0 | 1.0 | 3.29 (3.75) | Non, Ron ne regarde pas le soleil, ça fait mal aux yeux. |
 | 46 | Рон | Тогда я буду слушать со́лнце! | Alors j'écoute le soleil ! | 100.0 | 0 | 0.9 | 1.0 | 1.56 (2.28) | Alors j'écoute le soleil. |
-| 53 | Филя | Со́лнце не тикает, Рон! | Ron, le soleil ne fait pas tic-tac ! | 87.5 | 1 | 1.0 | 1.0 | 1.84 (1.8) | Ron, le soleil ne fait pas tit-tac. |
+| 53 | Филя | Со́лнце не тикает, Рон! | Ron, le soleil ne fait pas tic-tac ! | 100.0 | 0 | 1.0 | 1.0 | 1.84 (1.8) | Ron, le soleil ne fait pas tic-tac. |
 | 55 | Рон | А я слышу! Это Топа хрустит снегом! | J'entends quelque chose ! C'est Topa dans la neige ! | 90.0 | 2 | 1.0 | 1.0 | 2.93 (3.16) | J'entends quelque chose, c'est au pas dans la neige. |
 | 61 | Пик | Пойдёмте на горку. Днём посмотрим ещё раз. | Allons sur la colline. On regarde encore à midi. | 100.0 | 0 | 0.88 | 1.0 | 2.9 (2.54) | Allons sur la colline, on regarde encore à midi. |
 | 62 | Филя | Ура! Вдвоём веселее! | Youpi ! À deux, c'est plus drôle ! | 85.7 | 1 | 0.92 | 1.0 | 1.74 (1.54) | Youpi, ça deux, c'est plus drôle. |
-| 63 | Топа | Уже́ день. А со́лнце всё равно низко. | Il est midi. Et le soleil est toujours bas. | 100.0 | 1 | 0.9 | 1.0 | 2.76 (3.02) | et il est midi, et le soleil est toujours bas. |
+| 63 | Топа | Уже́ день. А со́лнце всё равно низко. | Il est midi. Et le soleil est toujours bas. | 100.0 | 0 | 0.9 | 1.0 | 2.76 (3.02) | Il est midi et le soleil est toujours bas. |
 | 64 | Пик | Днём оно выше всего. Выше уже́ не поднимется. | À midi, il est au plus haut. Il ne montera plus. | 90.9 | 1 | 0.8 | 1.0 | 3.03 (2.85) | À midi, il est au plus haut. Il ne montra plus. |
 | 65 | Рон | Это самое высокое? Летом оно было высоко-высоко! | C'est le plus haut ? En été, il était bien plus haut ! | 100.0 | 0 | 0.9 | 1.0 | 2.52 (4.48) | C'est le plus haut en été, il était bien plus haut. |
-| 67 | Рон | Даже я прыгаю выше! | Même moi, je saute plus haut ! | 83.3 | 1 | 1.0 | 1.0 | 1.47 (1.69) | Même moi je saute plus gros. |
+| 67 | Рон | Даже я прыгаю выше! | Même moi, je saute plus haut ! | 100.0 | 1 | 0.828 | 1.0 | 1.73 (1.69) | Et même moi je saute plus haut. |
 | 72 | Барсик | Значит, зимой со́лнце ходит низко. А летом высоко. | Donc en hiver, le soleil passe bas. Et en été, haut. | 100.0 | 3 | 0.9 | 1.0 | 3.1 (4.0) | C'est donc qu'en hiver, le soleil passe bas et en été haut. |
 | 73 | Топа | И вечером опять спрячется за горку. Рано-рано. | Et ce soir, il se cachera encore. Très tôt. | 88.9 | 1 | 0.9 | 1.0 | 2.62 (3.6) | Et ce soir, il se gâchera encore très tôt. |
 | 74 | Рон | Я быстрее со́лнца! Я уже́ внизу! | Je suis plus rapide que le soleil ! Déjà en bas ! | 100.0 | 0 | 0.9 | 1.0 | 2.82 (3.11) | Je suis plus rapide que le soleil, déjà en bas. |
-| 80 | Пик | Ух! Ветер в ушах! | Ouah, le vent ! | 0.0 | 2 | 0.8 | 1.37 | 1.23 (0.96) | Ou allugente. |
+| 80 | Пик | Ух! Ветер в ушах! | Ouah, le vent ! | 33.3 | 2 | 0.8 | 1.37 | 1.23 (0.96) | Ouah, les gens. |
 | 81 | Пик | Пойдёмте греться. Я покажу секрет с фонариком. | Allons nous réchauffer. Je vais vous montrer un secret avec la lampe. | 91.7 | 1 | 1.074 | 1.0 | 3.29 (2.76) | Allons-nous réchauffer ? Je vais vous montrer un secret avec la lente. |
 | 82 | Барсик | Чай горячий. Пейте потихоньку. | Le thé est chaud. Buvez doucement. | 100.0 | 0 | 0.9 | 1.0 | 1.74 (2.08) | Le thé est chaud, buvez doucement. |
 | 83 | Филя | Тёплый! А на у́лице мороз. | Il est chaud ! Et dehors, il gèle. | 100.0 | 0 | 1.0 | 1.0 | 1.91 (1.8) | Il est chaud et dehors il gèle. |
 | 84 | Топа | Может, это мороз укорачивает день? Откусывает по кусочку! | C'est le froid qui raccourcit le jour ? Il le grignote ! | 100.0 | 0 | 0.9 | 1.0 | 2.99 (4.59) | C'est le froid qui raccourcit le jour, il le grignote. |
 | 86 | Рон | Как я печенье! | Comme moi avec un biscuit ! | 100.0 | 0 | 0.92 | 1.0 | 1.41 (1.21) | Comme moi avec un biscuit. |
 | 91 | Пик | Нет, Топа. Мороз тут ни при чём. Всё дело в со́лнце. | Non, Topa. Le froid n'y est pour rien. C'est le soleil. | 92.3 | 0 | 0.88 | 1.0 | 3.0 (3.19) | Non Topa, le froid n'est pour rien, c'est le soleil. |
-| 92 | Рон | Может, со́лнце зимой ленится? Встаёт поздно, ложится рано? | Le soleil est paresseux en hiver ? Debout tard, au lit tôt ? | 81.8 | 2 | 0.9 | 1.0 | 3.34 (4.73) | Le soleil est paresseux en hiver, de boutard au lit tôt. |
+| 92 | Рон | Может, со́лнце зимой ленится? Встаёт поздно, ложится рано? | Le soleil est paresseux en hiver ? Debout tard, au lit tôt ? | 100.0 | 0 | 0.9 | 1.0 | 3.34 (4.73) | Le soleil est paresseux en hiver, debout tard au lit tôt. |
 | 94 | Барсик | Совсем как Топа! | Comme Topa ! | 50.0 | 2 | 0.9 | 1.0 | 0.95 (1.15) | Comme tout pain. |
 | 95 | Топа | Я не ленюсь. Я просто люблю поспать. | Je ne suis pas paresseux. J'aime juste dormir. | 88.9 | 1 | 0.9 | 1.0 | 2.79 (3.5) | Je ne suis pas taresseux, j'aime juste dormir. |
 | 101 | Филя | А зимой и мне хочется поспать подольше. | En hiver, moi aussi, je veux dormir plus. | 100.0 | 0 | 1.0 | 1.0 | 2.26 (2.61) | En hiver, moi aussi, je veux dormir plus. |
 | 102 | Барсик | Потому что за окном темно. Как будто всё время вечер. | Parce qu'il fait sombre dehors. Comme si c'était toujours le soir. | 100.0 | 0 | 1.0 | 1.0 | 3.24 (3.01) | Parce qu'il fait sombre dehors, comme si c'était toujours le soir. |
 | 103 | Пик | Мне нужен фонарик. И Рон. | J'ai besoin de Ron et de la lampe. | 88.9 | 1 | 0.88 | 1.05 | 1.88 (1.67) | J'ai besoin de rond et de la lampe. |
-| 104 | Рон | Я? А зачем я? | Moi ? Pourquoi moi ? | 66.7 | 2 | 0.846 | 1.0 | 1.68 (1.76) | Ils mouaient pourquoi moi? |
+| 104 | Рон | Я? А зачем я? | Moi ? Pourquoi moi ? | 100.0 | 1 | 0.8 | 1.0 | 1.48 (1.76) | Dis-moi pourquoi moi. |
 | 105 | Пик | Ты будешь Землёй. Пойдёмте в комнату! | Tu seras la Terre. Allons dans la chambre ! | 100.0 | 0 | 0.8 | 1.0 | 3.24 (2.2) | Tu seras la terre. Allons dans la chambre. |
 | 106 | Пик | Фонарик — это со́лнце. А Рон — наша Земля. | La lampe, c'est le soleil. Et Ron, c'est la Terre. | 91.7 | 1 | 0.88 | 1.06 | 2.87 (2.65) | La lampe c'est le soleil et rond c'est la terre. |
 | 107 | Пик | Рон, покружись. Земля всё время кружится. | Ron, tourne. La Terre tourne tout le temps. | 87.5 | 1 | 0.81 | 1.0 | 2.86 (2.55) | Euron tourne, la terre tourne tout le temps. |
@@ -77,8 +77,8 @@
 | 123 | Пик | Нет. Земля кружится так же. Сейчас нарисую. | Non. Elle tourne pareil. Je vais dessiner. | 100.0 | 0 | 0.8 | 1.0 | 3.25 (2.92) | Non, elle tourne pareil. Je vais dessiner. |
 | 124 | Пик | На картинке дорожка со́лнца летом. Длинная и высокая. | Voilà le chemin du soleil en été. Long et haut. | 100.0 | 0 | 0.88 | 1.0 | 3.33 (3.21) | Voilà le chemin du soleil en été, long et haut. |
 | 125 | Пик | А это дорожка зимой. Короткая и низкая. | Et voici le chemin en hiver. Court et bas. | 100.0 | 0 | 0.88 | 1.0 | 2.48 (2.49) | Et voici le chemin en hiver, court et bas. |
-| 126 | Пик | Зимой наша сторона Земли́ чуть отвернулась от со́лнца. Поэтому оно ходит низко. | En hiver, notre côté de la Terre se penche un peu loin du soleil. Alors il passe bas. | 94.4 | 1 | 0.88 | 1.05 | 4.7 (4.47) | En Isère, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas. |
-| 127 | Пик | Встаёт поздно, проходит маленький кусочек неба — и уже́ садится. | Il se lève tard, fait un petit bout de ciel, et se couche déjà. | 85.7 | 1 | 0.88 | 1.0 | 3.77 (3.6) | Il soulève tard, fait un petit bout de ciel et se couche déjà. |
+| 126 | Пик | Зимой наша сторона Земли́ чуть отвернулась от со́лнца. Поэтому оно ходит низко. | En hiver, notre côté de la Terre se penche un peu loin du soleil. Alors il passe bas. | 100.0 | 0 | 0.946 | 1.0 | 4.58 (4.47) | En hiver, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas. |
+| 127 | Пик | Встаёт поздно, проходит маленький кусочек неба — и уже́ садится. | Il se lève tard, fait un petit bout de ciel, et se couche déjà. | 92.9 | 1 | 0.884 | 1.08 | 3.81 (3.6) | Il se lève dort, fait un petit bout de ciel et se couche déjà. |
 | 128 | Топа | Короткая дорожка — короткий день! | Chemin court, jour court ! | 100.0 | 1 | 0.828 | 1.0 | 1.71 (2.44) | Et chemin court, jour court. |
 | 129 | Пик | Да! А летом дорожка длинная. Поэтому летом светло до самой ночи. | Oui ! En été, le chemin est long. Alors il fait jour très tard. | 92.3 | 3 | 0.939 | 1.0 | 3.46 (3.62) | Oui, c'en est-il, le chemin est long, alors il fait jour très tard. |
 | 130 | Рон | Значит, со́лнце не ленится! Оно просто зимой ходит короче! | Donc le soleil n'est pas paresseux ! Il marche moins en hiver ! | 100.0 | 0 | 0.9 | 1.0 | 3.49 (5.02) | Donc le soleil n'est pas paresseux, il marche moins en hiver. |
@@ -106,8 +106,8 @@
 | 158 | Рон | Ночь длинная. Значит, в этот раз я насчитаю больше! | La nuit est longue. Cette fois, je compterai plus ! | 100.0 | 1 | 0.9 | 1.0 | 2.39 (4.53) | La nuit est longue, cette fois je ne compterai plus. |
 | 160 | Филя | Только не сбейся, Рон! | Ron, ne te trompe pas ! | 80.0 | 1 | 0.9 | 1.0 | 1.43 (1.64) | Euron ne te trompe pas. |
 | 161 | Топа | Холодно! Пойдёмте домой. | Il fait froid ! On rentre à la maison. | 100.0 | 0 | 1.205 | 1.0 | 1.62 (1.57) | Il fait froid, on rentre à la maison. |
-| 162 | Пик | Зимой со́лнце ходит низко и по короткой дорожке. Поэтому темнеет рано. | En hiver, le soleil passe bas, sur un chemin court. Alors il fait nuit tôt. | 93.3 | 1 | 0.88 | 1.01 | 4.25 (4.03) | En Isère, le soleil passe bas sur un chemin court, alors il fait nuit tôt. |
-| 163 | Рон | А я запишу: со́лнце не ленится! Оно просто зимой меньше гуляет! | Et moi, j'écris : le soleil n'est pas paresseux ! Il se promène moins en hiver ! | 93.8 | 1 | 0.9 | 1.0 | 4.39 (5.72) | Et moi j'écris, le soleil n'est pas paresseux, il se promène-moi en hiver. |
+| 162 | Пик | Зимой со́лнце ходит низко и по короткой дорожке. Поэтому темнеет рано. | En hiver, le soleil passe bas, sur un chemin court. Alors il fait nuit tôt. | 100.0 | 0 | 0.88 | 1.02 | 4.25 (4.03) | En hiver, le soleil passe bas sur un chemin court, alors il fait nuit tôt. |
+| 163 | Рон | А я запишу: со́лнце не ленится! Оно просто зимой меньше гуляет! | Et moi, j'écris : le soleil n'est pas paresseux ! Il se promène moins en hiver ! | 100.0 | 0 | 0.9 | 1.0 | 4.37 (5.72) | Et moi j'écris, le soleil n'est pas paresseux, il se promène moins en hiver. |
 | 166 | Филя | А ещё Земля всё время кружится. Как Рон! | Comme Ron, la Terre tourne tout le temps ! | 87.5 | 1 | 0.9 | 1.0 | 1.88 (3.1) | Comme rond, la terre tourne tout le temps. |
 | 167 | Рон | Только у Земли́ голова не кружится. | Mais la Terre n'a pas la tête qui tourne. | 100.0 | 0 | 0.9 | 1.0 | 2.06 (2.63) | Mais la Terre n'a pas la tête qui tourne. |
 | 172 | Топа | Ночь длинная. Буду спать долго-долго. | La nuit est longue. Je vais dormir longtemps. | 100.0 | 0 | 0.9 | 1.0 | 2.59 (4.0) | La nuit est longue, je vais dormir longtemps. |
