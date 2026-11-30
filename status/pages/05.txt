@@ -1,8 +1,8 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/4d0deb8c-180e-44e6-a11a-33dcba8f0fb3
+URL: https://crm.nashdekor.ru/api/outbox/status/697e966c-f012-4c08-9b60-73f9208e42ed
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx
-Date: Mon, 30 Nov 2026 06:25:16 GMT
+Date: Mon, 30 Nov 2026 06:28:58 GMT
 Content-Type: application/json
 Content-Length: 67
 Connection: close
@@ -14,6 +14,6 @@ Vary: Cookie
 Strict-Transport-Security: max-age=15552000
 X-Robots-Tag: noindex, nofollow
 
-{"error":"","sent_at":"2026-11-30T09:24:09+03:00","status":"sent"}
+{"error":"","sent_at":"2026-11-30T09:26:10+03:00","status":"sent"}
 
 ССЫЛКИ:
