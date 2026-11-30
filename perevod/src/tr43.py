@@ -279,6 +279,12 @@ T = [
 ("До обеда — это совсем недолго, Рон!",
  "Until lunch isn't long at all, Ron!", "¡Hasta la comida no es nada, Ron!", "Até o almoço é rapidinho, Ron!", "दोपहर के खाने तक तो बहुत कम है, रॉन!", "Bis zum Mittagessen ist gar nicht lange, Ron!", "Jusqu'au déjeuner, ce n'est pas long, Ron !", "حتى الغداء وقت قصير جدا يا رون!"),
 
+("Ух! Бабочки на санках не катаются. А мы катаемся!",
+ "Whoo! Butterflies don't ride sleds. But we do!", "¡Uh! Las mariposas no andan en trineo. ¡Pero nosotros sí!", "Uhu! Borboleta não anda de trenó. Mas a gente anda!", "वाह! तितलियाँ स्लेज पर नहीं फिसलतीं। पर हम फिसलते हैं!", "Huii! Schmetterlinge fahren nicht Schlitten. Aber wir!", "Youpi ! Les papillons ne font pas de luge. Mais nous, oui !", "واو! الفراشات لا تتزلج. لكننا نتزلج!"),
+("Тише, тише! Спи, листик!",
+ "Shh, shh! Sleep, little leaf!", "¡Shh, shh! ¡Duerme, hojita!", "Shh, shh! Dorme, folhinha!", "श्श, श्श! सो जा, पत्ते!", "Pst, pst! Schlaf schön, Blättchen!", "Chut, chut ! Dors, petite feuille !", "هس، هس! نامي يا ورقة!"),
+("А я ей спою песенку!",
+ "And I'll sing her a song!", "¡Y yo le cantaré una canción!", "E eu vou cantar uma musiquinha pra ela!", "और मैं उसे गाना सुनाऊँगा!", "Und ich singe ihr ein Lied!", "Et moi, je lui chanterai une chanson !", "وأنا سأغني لها أغنية!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar']
 
