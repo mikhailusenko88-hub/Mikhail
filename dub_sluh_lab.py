@@ -153,12 +153,17 @@ def main():
         voices = {"en": ["af_heart", "af_sky", "af_nicole", "af_bella", "af_nova", "af_kore", "af_jessica"],
                   "hi": ["hf_alpha", "hf_beta"], "pt": ["pf_dora"]}.get(LANG, [])   # 30.11: hi и pt — Пик там хуже всех (UTMOS 2,1 и 2,4)
         variants = [("сейчас", None, base_pre)] + [(f"{v} без подъёма", v, None) for v in voices] + [(f"{v} подъём", v, base_pre) for v in voices[1:4]]
+        if LANG in ("hi", "pt"):   # 01.12: Chatterbox Multilingual (MIT) — как у немецкого Пика; образец — сам Пик или встроенный голос
+            variants += [("mtl образец Пика", {"engine": "mtl", "lang": LANG, "ref": refs["Пик"], "cfg": 0.3, "exag": 0.5}, None),
+                         ("mtl встроенный подъём", {"engine": "mtl", "lang": LANG, "ref_default": True, "cfg": 0.3, "exag": 0.5}, base_pre)]
         best = {}
         for label, voice, pre in variants:
             agg = []
             for r in pk:
                 spec, _ = spec_for("Пик", r.get("speed") or 1.0)
-                if voice:
+                if isinstance(voice, dict):
+                    spec = dict(voice, speed=spec.get("speed", 1.0))
+                elif voice:
                     spec = dict(spec, voice=voice)
                 try:
                     out, shift = make(r["text"], spec, pre, refs["Пик"], f0s["Пик"])
