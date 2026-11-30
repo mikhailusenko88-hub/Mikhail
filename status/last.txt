@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-11-30 слот 1: mass_cars №18 https://youtube.com/shorts/QfpfhAXaBHM, за 44 с
+ВЫЛОЖЕНО 2026-11-30 слот 2: mass_cities №9 https://youtube.com/shorts/1Idep5_82F0, за 40 с
 
 {
- "title": "1000 ta shar! Nexia, Gentra, BYD Song… Qaysi mashina yutadi? Какая машина победит? №18 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Cobalt, Malibu, Tahoe, Matiz, BYD Song, Lacetti, Gentra, Onix, Tico, Nexia\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Toshkent, Namangan, Urganch… Qaysi shahar yutadi? Какой город победит? №9 #shorts",
+ "description": "1000 ta shar — 10 ta shahar. Qaysi shaharning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 городов Узбекистана. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Jizzax, Namangan, Zarafshon, Urganch, Qoʻqon, Toshkent, Buxoro, Asaka, Olmaliq, Samarqand\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,31 +13,30 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "qaysi mashina yutadi",
-  "какая машина победит",
-  "mashina",
-  "chevrolet",
+  "qaysi shahar yutadi",
+  "какой город победит",
+  "города узбекистана",
   "1000 marbles",
-  "Cobalt",
-  "Malibu",
-  "Tahoe",
-  "Matiz"
+  "Jizzax",
+  "Namangan",
+  "Zarafshon",
+  "Urganch"
  ]
 }
 
 --- журнал (время Ташкента) ---
-11:35:29 режим publish, событие workflow_dispatch
-11:35:30 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-11:35:42 комментарии: роликов просмотрено: 15, комментариев: 0
-11:35:43 «1000 ta shar» (cars) №18: Cobalt, Malibu, Tahoe, Matiz, BYD Song, Lacetti, Gentra, Onix, Tico, Nexia
-11:35:48 «1000 шарик»: действие 21.8 с, ролик 26.3 с; в кубке 373; победа Lacetti 49
-11:35:48 кадр 0 / 789
-11:35:52 кадр 150 / 789
-11:35:56 кадр 300 / 789
-11:35:59 кадр 450 / 789
-11:36:02 кадр 600 / 789
-11:36:08 кадр 750 / 789
-11:36:10 ролик готов: 26 с, 11 МБ, сборка 41 с; победил Lacetti, топ-3: Lacetti, Onix, Nexia, в кубке 373
-11:36:12 YouTube: https://youtube.com/shorts/QfpfhAXaBHM
-11:36:13 в плейлисте
-11:36:13 статус: public uploaded
+15:35:27 режим publish, событие workflow_dispatch
+15:35:27 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+15:35:38 комментарии: роликов просмотрено: 15, комментариев: 0
+15:35:39 «1000 ta shar» (cities) №9: Jizzax, Namangan, Zarafshon, Urganch, Qoʻqon, Toshkent, Buxoro, Asaka, Olmaliq, Samarqand
+15:35:43 «1000 шарик»: действие 21.6 с, ролик 26.2 с; в кубке 415; победа Olmaliq 52
+15:35:44 кадр 0 / 785
+15:35:47 кадр 150 / 785
+15:35:50 кадр 300 / 785
+15:35:53 кадр 450 / 785
+15:35:55 кадр 600 / 785
+15:36:00 кадр 750 / 785
+15:36:02 ролик готов: 26 с, 13 МБ, сборка 35 с; победил Olmaliq, топ-3: Olmaliq, Urganch, Jizzax, в кубке 415
+15:36:04 YouTube: https://youtube.com/shorts/1Idep5_82F0
+15:36:07 в плейлисте
+15:36:07 статус: public uploaded

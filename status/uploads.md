@@ -73,3 +73,4 @@
 | 2026-11-29 | 2 | mass_cities №8 | Shahrisabz | https://youtube.com/shorts/joboaEnoPCI | public |
 | 2026-11-29 | 3 | mass_cars №17 | Nexia | https://youtube.com/shorts/UsNJg8Gvv_4 | public |
 | 2026-11-30 | 1 | mass_cars №18 | Lacetti | https://youtube.com/shorts/QfpfhAXaBHM | public |
+| 2026-11-30 | 2 | mass_cities №9 | Olmaliq | https://youtube.com/shorts/1Idep5_82F0 | public |

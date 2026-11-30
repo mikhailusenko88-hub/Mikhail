@@ -1746,6 +1746,16 @@
    "link": "https://youtube.com/shorts/QfpfhAXaBHM",
    "title": "1000 ta shar! Nexia, Gentra, BYD Song… Qaysi mashina yutadi? Какая машина победит? №18 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 2,
+   "league": "mass_cities",
+   "no": 9,
+   "final": false,
+   "link": "https://youtube.com/shorts/1Idep5_82F0",
+   "title": "1000 ta shar! Toshkent, Namangan, Urganch… Qaysi shahar yutadi? Какой город победит? №9 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2017,29 +2027,29 @@
    ]
   },
   "cities": {
-   "no": 8,
+   "no": 9,
    "cnt": {
-    "Asaka": 3,
+    "Asaka": 4,
     "Nukus": 3,
-    "Namangan": 3,
+    "Namangan": 4,
     "Shahrisabz": 3,
     "Angren": 3,
-    "Qoʻqon": 3,
+    "Qoʻqon": 4,
     "Xiva": 3,
     "Fargʻona": 3,
-    "Samarqand": 8,
-    "Toshkent": 8,
+    "Samarqand": 9,
+    "Toshkent": 9,
     "Andijon": 4,
-    "Jizzax": 3,
-    "Buxoro": 3,
-    "Olmaliq": 3,
+    "Jizzax": 4,
+    "Buxoro": 4,
+    "Olmaliq": 4,
     "Guliston": 3,
     "Chirchiq": 4,
     "Qarshi": 3,
     "Termiz": 3,
-    "Urganch": 3,
+    "Urganch": 4,
     "Navoiy": 4,
-    "Zarafshon": 3,
+    "Zarafshon": 4,
     "Margʻilon": 4
    },
    "results": [
@@ -2146,6 +2156,19 @@
      ],
      "in_cup": 340,
      "link": "https://youtube.com/shorts/joboaEnoPCI"
+    },
+    {
+     "no": 9,
+     "date": "2026-11-30",
+     "slot": 2,
+     "winner": "Olmaliq",
+     "top3": [
+      "Olmaliq",
+      "Urganch",
+      "Jizzax"
+     ],
+     "in_cup": 415,
+     "link": "https://youtube.com/shorts/1Idep5_82F0"
     }
    ]
   }
