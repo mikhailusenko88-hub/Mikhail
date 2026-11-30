@@ -1,0 +1,18 @@
+URL: https://nashdekor.ru/assets/
+КОД: 403
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Mon, 30 Nov 2026 06:17:01 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 146
+Connection: close
+Strict-Transport-Security: max-age=15552000
+X-Content-Type-Options: nosniff
+Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
+Referrer-Policy: strict-origin-when-cross-origin
+
+403 Forbidden 
+ 403 Forbidden
+ nginx
+
+ССЫЛКИ:

@@ -1,19 +1,18 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/cc0744e9-ecc1-4fac-af23-fc713865815a
-КОД: 200
+URL: https://nashdekor.ru/p/
+КОД: 403
 ЗАГОЛОВКИ:
 Server: nginx
-Date: Mon, 30 Nov 2026 06:09:52 GMT
-Content-Type: application/json
-Content-Length: 67
+Date: Mon, 30 Nov 2026 06:16:59 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 146
 Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
 Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+X-Content-Type-Options: nosniff
+Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
+Referrer-Policy: strict-origin-when-cross-origin
 
-{"error":"","sent_at":"2026-11-30T09:09:04+03:00","status":"sent"}
+403 Forbidden 
+ 403 Forbidden
+ nginx
 
 ССЫЛКИ:
