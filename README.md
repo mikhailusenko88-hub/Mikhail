@@ -19,3 +19,10 @@
 Поставить (root):
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh | bash -s -- ВТОРОЙ_IP
 После установки скрипт сам проверяет выход и при неудаче всё откатывает. Дальше: `vpn-exit status`, `vpn-exit remove`.
+
+## vpn-swap — запасной вход на втором адресе (30.11.2026)
+- `vpn-swap.sh` — переключение VPN на второй адрес 103.177.249.102, если вход 206.168.213.210 заблокируют в России. Ключи на устройствах прежние (имя nimble-ibex.duckdns.org), DuckDNS переключается сам за ≤5 мин.
+  Поставить: `ssh root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install'`
+  На сервере: `vpn-swap check` (ничего не меняет) · `vpn-swap on` · `vpn-swap off` · журнал `/var/log/vpn-swap.log`.
+- `swap.txt` — флажок без SSH: первое слово `on`/`off`. Сервер читает раз в 5 минут, действует только при изменении.
+- `watch/vpn_watch.py` + `.github/workflows/vpn-watch.yml` (в ветке main, по расписанию раз в 30 мин) — Globalping из России к порту 22 входа; два провала подряд при живой Европе → `swap.txt = on`. Обратно сам не переключает. Журнал: `status/watch.txt`.
