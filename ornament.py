@@ -190,6 +190,39 @@ if BG == "light":                                # циклорама: пол п
         pg.use_smooth = True
 
 
+if BG == "bokeh":
+    m_floor.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = float(A.get("frough", "0.10"))
+    rng_b = np.random.default_rng(int(A.get("bseed", "3")))
+    bme = bpy.data.meshes.new("bk")
+    bmb = bmesh.new()
+    bmesh.ops.create_uvsphere(bmb, u_segments=12, v_segments=8, radius=1.0)
+    bmb.to_mesh(bme)
+    bmb.free()
+    BCOL = [(1.0, 0.62, 0.25)] * 6 + [(1.0, 0.85, 0.6)] * 3 + [(1.0, 0.25, 0.15), (0.35, 1.0, 0.45), (0.45, 0.6, 1.0)]
+    bmats = []
+    for i, cc in enumerate(BCOL):
+        mb = bpy.data.materials.new(f"bk{i}")
+        mb.use_nodes = True
+        ntb = mb.node_tree
+        ntb.nodes.remove(ntb.nodes["Principled BSDF"])
+        e = ntb.nodes.new("ShaderNodeEmission")
+        e.inputs["Color"].default_value = (*cc, 1)
+        e.inputs["Strength"].default_value = float(A.get("bem", "40"))
+        ntb.links.new(e.outputs[0], ntb.nodes["Material Output"].inputs["Surface"])
+        bmats.append(mb)
+    bme.materials.append(bmats[0])
+    for i in range(int(A.get("nbk", "160"))):
+        o = bpy.data.objects.new(f"bk{i}", bme)
+        sc.collection.objects.link(o)
+        y = rng_b.uniform(1.4, 4.0)
+        o.location = (rng_b.uniform(-0.25, 0.25) * (y + 1.0), y, rng_b.uniform(0.03, 0.12 + 0.32 * (y + 1.0)))
+        o.scale = [rng_b.uniform(0.006, 0.014)] * 3
+        o.material_slots[0].link = "OBJECT"
+        o.material_slots[0].material = bmats[int(rng_b.integers(0, len(bmats)))]
+        o.visible_shadow = False
+        o.visible_diffuse = False
+
+
 def area(name, loc, rot, size, power, color):
     d = bpy.data.lights.new(name, "AREA")
     d.size = size
@@ -267,6 +300,133 @@ NSHARD = 0
 WHOLE = []                                       # (целый шар, его осколки) — подмена в кадре удара
 
 
+LOOKS = {   # рисунок ёлочного шара: основа + узор (цвета линейные, Standard)
+    "sapphire": ({"Base Color": (0.010, 0.040, 0.42, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+                 {"Base Color": (0.92, 0.93, 0.96, 1), "Metallic": 1.0, "Roughness": 0.22}),
+    "rosegold": ({"Base Color": (0.95, 0.50, 0.40, 1), "Metallic": 1.0, "Roughness": 0.13, "Coat Weight": 0.5, "Coat Roughness": 0.04},
+                 {"Base Color": (0.92, 0.90, 0.86, 1), "Metallic": 0.0, "Roughness": 0.45}),
+    "emerald": ({"Base Color": (0.006, 0.20, 0.06, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+                {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
+    "ruby": ({"Base Color": (0.50, 0.004, 0.02, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+             {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
+    "silver": ({"Base Color": (0.85, 0.87, 0.92, 1), "Metallic": 1.0, "Roughness": 0.08},
+               {"Base Color": (0.05, 0.20, 0.75, 1), "Metallic": 0.3, "Roughness": 0.3}),
+    "pink": ({"Base Color": (0.85, 0.06, 0.35, 1), "Metallic": 0.5, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+             {"Base Color": (0.95, 0.93, 0.92, 1), "Metallic": 0.0, "Roughness": 0.4}),
+    "mint": ({"Base Color": (0.10, 0.62, 0.42, 1), "Metallic": 0.4, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+             {"Base Color": (0.95, 0.93, 0.92, 1), "Metallic": 0.0, "Roughness": 0.4}),
+}
+SWP = []                                         # узлы «волны» во всех материалах — значение ставится на каждый кадр
+
+
+def look_material(spec):
+    """spec = 'sapphire:swirl,rosegold:dots' — шар A и шар B; между ними волна по оси X (узел swp: −10 — весь A, +10 — весь B).
+    Узор считается из исходного направления точки на сфере (атрибут odir) — переезжает вместе с осколком."""
+    (ca, pa), (cb, pb_) = [t.split(":") for t in spec.split(",")]
+    m = bpy.data.materials.new("look_" + spec)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.remove(nt.nodes["Principled BSDF"])
+    out = nt.nodes["Material Output"]
+    at = nt.nodes.new("ShaderNodeAttribute")
+    at.attribute_name = "odir"
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(at.outputs["Vector"], sep.inputs[0])
+
+    def math_(op, a, b=None, v=None):
+        n = nt.nodes.new("ShaderNodeMath")
+        n.operation = op
+        for i, x in enumerate((a, b)):
+            if x is None:
+                continue
+            if isinstance(x, (int, float)):
+                n.inputs[i].default_value = x
+            else:
+                nt.links.new(x, n.inputs[i])
+        return n.outputs[0]
+
+    def smooth(x, lo, hi):
+        n = nt.nodes.new("ShaderNodeMapRange")
+        n.interpolation_type = "SMOOTHSTEP"
+        nt.links.new(x, n.inputs["Value"])
+        n.inputs["From Min"].default_value = lo
+        n.inputs["From Max"].default_value = hi
+        return n.outputs["Result"]
+
+    def mask(kind):
+        if kind == "swirl":                       # спиральные полосы: sin(N·долгота + T·высота)
+            ang = math_("ARCTAN2", sep.outputs["Y"], sep.outputs["X"])
+            v = math_("SINE", math_("ADD", math_("MULTIPLY", ang, float(A.get("swn", "6"))), math_("MULTIPLY", sep.outputs["Z"], float(A.get("swt", "5.5")))))
+            return smooth(v, 0.55, 0.68)
+        if kind == "dots":                        # горошек: точки Вороного на сфере
+            vs = nt.nodes.new("ShaderNodeVectorMath")
+            vs.operation = "SCALE"
+            nt.links.new(at.outputs["Vector"], vs.inputs[0])
+            vs.inputs["Scale"].default_value = float(A.get("dots", "4.2"))
+            vo = nt.nodes.new("ShaderNodeTexVoronoi")
+            vo.voronoi_dimensions = "3D"
+            vo.inputs["Randomness"].default_value = 0.55
+            nt.links.new(vs.outputs[0], vo.inputs["Vector"])
+            d = vo.outputs["Distance"]
+            return math_("SUBTRACT", 1.0, smooth(d, 0.17, 0.20))
+        if kind == "bands":                       # широкие пояса по высоте
+            v = math_("ABSOLUTE", math_("SINE", math_("MULTIPLY", sep.outputs["Z"], 7.0)))
+            return smooth(v, 0.82, 0.88)
+        return None
+
+    def side(col, kind):
+        base_kw, pat_kw = LOOKS[col]
+        b = nt.nodes.new("ShaderNodeBsdfPrincipled")
+        for k, v in base_kw.items():
+            b.inputs[k].default_value = v
+        mk = mask(kind)
+        if mk is None:
+            return b.outputs[0]
+        pt = nt.nodes.new("ShaderNodeBsdfPrincipled")
+        for k, v in pat_kw.items():
+            pt.inputs[k].default_value = v
+        mx = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(mk, mx.inputs[0])
+        nt.links.new(b.outputs[0], mx.inputs[1])
+        nt.links.new(pt.outputs[0], mx.inputs[2])
+        return mx.outputs[0]
+
+    sa, sb = side(ca, pa), side(cb, pb_)
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(geo.outputs["Position"], sp.inputs[0])
+    sw = nt.nodes.new("ShaderNodeValue")
+    sw.name = "swp"
+    sw.outputs[0].default_value = -10.0
+    SWP.append(sw)
+    dx = math_("SUBTRACT", sw.outputs[0], sp.outputs["X"])
+    fac = math_("MINIMUM", math_("MAXIMUM", math_("DIVIDE", dx, float(A.get("sww", "0.03"))), 0.0), 1.0)
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(fac, mix.inputs[0])
+    nt.links.new(sa, mix.inputs[1])
+    nt.links.new(sb, mix.inputs[2])
+    # искра на фронте волны
+    g = math_("EXPONENT", math_("MULTIPLY", -1.0, math_("POWER", math_("DIVIDE", dx, float(A.get("swg", "0.012"))), 2.0)))
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (1.0, 0.78, 0.45, 1)
+    nt.links.new(math_("MULTIPLY", g, float(A.get("swe", "6"))), em.inputs["Strength"])
+    add = nt.nodes.new("ShaderNodeAddShader")
+    nt.links.new(mix.outputs[0], add.inputs[0])
+    nt.links.new(em.outputs[0], add.inputs[1])
+    nt.links.new(add.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def set_odir(me, center=(0.0, 0.0, 0.0)):
+    """атрибут odir — направление точки от центра целого шара (в осях объекта до движения)"""
+    co = np.zeros(len(me.vertices) * 3)
+    me.vertices.foreach_get("co", co)
+    v = co.reshape(-1, 3) + np.array(center)
+    v /= np.linalg.norm(v, axis=1, keepdims=True) + 1e-12
+    at = me.attributes.new("odir", "FLOAT_VECTOR", "POINT")
+    at.data.foreach_set("vector", v.ravel().astype(np.float32))
+
+
 def fib_sphere(n, jit):
     k = np.arange(n) + 0.5
     phi = np.arccos(1 - 2 * k / n)
@@ -280,7 +440,7 @@ def make_ornament(cx, col):
     """Сфера → ячейки Вороного по поверхности → осколки (стенка 2 мм), склеенные ломкими связями."""
     global NSHARD
     cz = H0 + ORN_R
-    mat, _ = mat_principled("orn_" + col, **ORN_COL[col])
+    mat = look_material(A["look"]) if "look" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
     bm = bmesh.new()
     bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=48, radius=ORN_R)
     bm.faces.ensure_lookup_table()
@@ -315,6 +475,7 @@ def make_ornament(cx, col):
         me = bpy.data.meshes.new(f"sh_{col}_{pid}")
         me.from_pydata(V.tolist(), [], faces)
         me.update()
+        set_odir(me, tuple(c))
         for pg in me.polygons:
             pg.use_smooth = True
         NR = np.array(verts)
@@ -351,11 +512,12 @@ def make_ornament(cx, col):
         add_rb(cap, "ACTIVE", "CONVEX_HULL", friction=0.5, rest=0.2, mass=0.004)
     dyn.append(cap)
     NSHARD += len(pieces) + 1
-    if ANIM:   # для кадра: до удара — целый гладкий шар (едет вместе с колпачком), осколки появляются в момент удара
+    if True:   # для кадра: до удара — целый гладкий шар (едет вместе с колпачком), осколки появляются в момент удара
         bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=ORN_R, location=(cx, 0, cz))
         wh = bpy.context.active_object
         bpy.ops.object.shade_smooth()
         wh.data.materials.append(mat)
+        set_odir(wh.data)
         wh.parent = cap
         wh.matrix_parent_inverse = cap.matrix_world.inverted()
         WHOLE.append((wh, [pieces[k][0] for k in pieces]))
@@ -414,7 +576,7 @@ balls = []
 NB = []
 for cx, cz in CENTERS:
     n0 = len(balls)
-    m = int(RIN / step)
+    m = int(RIN / step) if A.get("balls", "1") != "0" else -1
     for ix in range(-m, m + 1):
         for iy in range(-m, m + 1):
             for iz in range(-m, m + 1):
@@ -459,9 +621,13 @@ CZ0, CZ1 = float(A.get("cz0", "0.72")), float(A.get("cz1", "0.62"))
 for f, y, z in ((1, CY0, CZ0), (FR_END, CY1, CZ1)):
     cam.location = (float(A.get("cx", "0")), y, z)
     cam.keyframe_insert("location", frame=f)
+cam_d.lens = float(A.get("lens", "50"))
 cam_d.dof.use_dof = True
 cam_d.dof.focus_object = tgt
-cam_d.dof.aperture_fstop = 8
+cam_d.dof.aperture_fstop = float(A.get("fstop", "8"))
+if "fdist" in A:                                 # фокус на заданном расстоянии от камеры (м) вместо цели
+    cam_d.dof.focus_object = None
+    cam_d.dof.focus_distance = float(A["fdist"])
 
 # ---------------------------------------------------------------- симуляция (по кадрам) или готовое движение
 if ANIM:
@@ -470,7 +636,16 @@ if ANIM:
     assert APOS.shape[1] == len(balls), (APOS.shape, len(balls))
     for o in balls:
         o.rotation_mode = "QUATERNION"
-    for f in FRAMES:
+    if "sweep" in A:                             # sweep=K:f — кадр f K раз, волна идёт от sw0 до sw1 (A → B)
+        K_, fS = (int(v) for v in A["sweep"].split(":"))
+        s0, s1 = float(A.get("sw0", "-0.16")), float(A.get("sw1", "0.16"))
+        JOBS = [(fS, s0 + (s1 - s0) * i / (K_ - 1), f"f_{i + 1:04d}.jpg") for i in range(K_)]
+    else:
+        sv = 10.0 if A.get("state", "A") == "B" else -10.0
+        JOBS = [(f, sv, f"f_{f:04d}.jpg") for f in FRAMES]
+    for f, sv, fname in JOBS:
+        for n_ in SWP:
+            n_.outputs[0].default_value = sv
         sc.frame_set(f)
         k = min(f - 1, APOS.shape[0] - 1)
         for i, o in enumerate(balls):
@@ -481,9 +656,9 @@ if ANIM:
             wh.hide_render = cracked
             for o in shs:
                 o.hide_render = not cracked
-        sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
+        sc.render.filepath = os.path.join(OUT, fname)
         bpy.ops.render.render(write_still=True)
-        print(f"кадр {f} нарисован, {time.time() - t0:.0f} с", flush=True)
+        print(f"кадр {f} ({fname}) нарисован, {time.time() - t0:.0f} с", flush=True)
     sys.exit(0)
 
 if A.get("nosim"):
@@ -510,8 +685,15 @@ if A.get("mode") == "sim":
     sys.exit(0)
 
 # ---------------------------------------------------------------- рендер
+for n_ in SWP:
+    n_.outputs[0].default_value = 10.0 if A.get("state", "A") == "B" else -10.0
 for f in FRAMES:
     sc.frame_set(f)
+    for wh, shs in WHOLE:
+        cracked = f >= int(A.get("swap", str(F_IMP)))
+        wh.hide_render = cracked
+        for o in shs:
+            o.hide_render = not cracked
     sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
     bpy.ops.render.render(write_still=True)
     print(f"кадр {f} нарисован, {time.time() - t0:.0f} с", flush=True)
