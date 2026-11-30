@@ -303,7 +303,7 @@ WHOLE = []                                       # (целый шар, его о
 LOOKS = {   # рисунок ёлочного шара: основа + узор (цвета линейные, Standard)
     "sapphire": ({"Base Color": (0.010, 0.040, 0.42, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
                  {"Base Color": (0.92, 0.93, 0.96, 1), "Metallic": 1.0, "Roughness": 0.22}),
-    "rosegold": ({"Base Color": (0.95, 0.50, 0.40, 1), "Metallic": 1.0, "Roughness": 0.13, "Coat Weight": 0.5, "Coat Roughness": 0.04},
+    "rosegold": ({"Base Color": (0.92, 0.42, 0.40, 1), "Metallic": 0.35, "Roughness": 0.16, "Coat Weight": 1.0, "Coat Roughness": 0.03},
                  {"Base Color": (0.92, 0.90, 0.86, 1), "Metallic": 0.0, "Roughness": 0.45}),
     "emerald": ({"Base Color": (0.006, 0.20, 0.06, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
                 {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
@@ -320,7 +320,7 @@ SWP = []                                         # узлы «волны» во 
 
 
 def look_material(spec):
-    """spec = 'sapphire:swirl,rosegold:dots' — шар A и шар B; между ними волна по оси X (узел swp: −10 — весь A, +10 — весь B).
+    """skin=… spec = 'sapphire:swirl,rosegold:dots' — шар A и шар B; между ними волна по оси X (узел swp: −10 — весь A, +10 — весь B).
     Узор считается из исходного направления точки на сфере (атрибут odir) — переезжает вместе с осколком."""
     (ca, pa), (cb, pb_) = [t.split(":") for t in spec.split(",")]
     m = bpy.data.materials.new("look_" + spec)
@@ -366,6 +366,7 @@ def look_material(spec):
             vo = nt.nodes.new("ShaderNodeTexVoronoi")
             vo.voronoi_dimensions = "3D"
             vo.inputs["Randomness"].default_value = 0.55
+            vo.inputs["Scale"].default_value = 1.0        # своя «Scale» у Вороного по умолчанию 5 — горошек выходил мелкой крупой
             nt.links.new(vs.outputs[0], vo.inputs["Vector"])
             d = vo.outputs["Distance"]
             return math_("SUBTRACT", 1.0, smooth(d, 0.17, 0.20))
@@ -440,7 +441,7 @@ def make_ornament(cx, col):
     """Сфера → ячейки Вороного по поверхности → осколки (стенка 2 мм), склеенные ломкими связями."""
     global NSHARD
     cz = H0 + ORN_R
-    mat = look_material(A["look"]) if "look" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
+    mat = look_material(A["skin"]) if "skin" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
     bm = bmesh.new()
     bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=48, radius=ORN_R)
     bm.faces.ensure_lookup_table()
@@ -648,10 +649,10 @@ if "fdist" in A:                                 # фокус на заданн�
     cam_d.dof.focus_distance = float(A["fdist"])
 
 # ---------------------------------------------------------------- симуляция (по кадрам) или готовое движение
-if ANIM:
-    an = np.load(ANIM)
-    APOS, AROT = an["pos"].astype(np.float32), an["rot"].astype(np.float32)
+def render_from(APOS, AROT):
+    """кадры по готовому движению (без физики): объекты ставятся в записанные положения; так можно прятать/показывать осколки"""
     assert APOS.shape[1] == len(balls), (APOS.shape, len(balls))
+    rbw.enabled = False
     for o in balls:
         o.rotation_mode = "QUATERNION"
     if "sweep" in A:                             # sweep=K:f — кадр f K раз, волна идёт от sw0 до sw1 (A → B)
@@ -687,6 +688,11 @@ if ANIM:
         sc.render.filepath = os.path.join(OUT, fname)
         bpy.ops.render.render(write_still=True)
         print(f"кадр {f} ({fname}) нарисован, {time.time() - t0:.0f} с", flush=True)
+
+
+if ANIM:
+    an = np.load(ANIM)
+    render_from(an["pos"].astype(np.float32), an["rot"].astype(np.float32))
     sys.exit(0)
 
 if A.get("nosim"):
@@ -712,16 +718,5 @@ print(f"симуляция готова, {time.time() - t0:.0f} с", flush=True)
 if A.get("mode") == "sim":
     sys.exit(0)
 
-# ---------------------------------------------------------------- рендер
-for n_ in SWP:
-    n_.outputs[0].default_value = 10.0 if A.get("state", "A") == "B" else -10.0
-for f in FRAMES:
-    sc.frame_set(f)
-    for wh, shs in WHOLE:
-        cracked = f >= int(A.get("swap", str(F_IMP)))
-        wh.hide_render = cracked
-        for o in shs:
-            o.hide_render = not cracked
-    sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
-    bpy.ops.render.render(write_still=True)
-    print(f"кадр {f} нарисован, {time.time() - t0:.0f} с", flush=True)
+# ---------------------------------------------------------------- рендер пробы — по только что записанному движению
+render_from(pos, rot.astype(np.float32))
