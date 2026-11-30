@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #79 2026-11-30 слот 1: Shorts https://youtube.com/shorts/nC6qd5229lU (public, без длинного), за 464 с
+ВЫЛОЖЕНО #80 2026-11-30 слот 2: Shorts https://youtube.com/shorts/qi_P-_N4dH0 (public, без длинного), за 470 с
 
 {
- "title": "Germany vs Pakistan vs Italy… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #66",
- "description": "Flagball Arena · Season 2, Race 66 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤, Austria ❤❤, Azerbaijan ❤❤, Bhutan ❤❤, Cape Verde ❤, Croatia ❤, Dominica ❤, El Salvador ❤, Ethiopia ❤, Germany ❤, Haiti ❤, Honduras ❤, Italy ❤, Kuwait ❤, Libya ❤, Luxembourg ❤❤, Nicaragua ❤, Pakistan ❤, Qatar ❤❤, Samoa ❤, Seychelles ❤❤, Slovakia ❤, Togo ❤, Yemen ❤❤.\n\nCountries still in the game before this race: 61 of 193.\nNext race: Race 67/67. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 79,
+ "title": "24 Countries, 3 Lives ❤️ Germany vs Ukraine vs Netherlands | Country Marble Survival #67",
+ "description": "Flagball Arena · Season 2, Race 67 of 67: 24 countries, 3 stages — the last 7 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤, Brunei ❤, Denmark ❤❤, El Salvador ❤, Georgia ❤, Germany ❤, Haiti ❤, Hungary ❤, Ireland ❤, Jordan ❤, Liechtenstein ❤, Madagascar ❤❤, Malawi ❤, Mali ❤, Nauru ❤❤, Netherlands ❤❤, New Zealand ❤❤, Qatar ❤, Saint Kitts and Nevis ❤❤, Serbia ❤, Tanzania ❤, Ukraine ❤, Vanuatu ❤, Yemen ❤❤.\n\nCountries still in the game before this race: 54 of 193.\nNext race: Season 2 · Grand Final. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 80,
  "date": "2026-11-30",
- "slot": 1,
+ "slot": 2,
  "season": 2,
  "round": 1,
- "heat": 66,
+ "heat": 67,
  "heats": 67,
- "survive": 16,
+ "survive": 17,
  "final": false,
  "kind": "heat",
- "label": "RACE 66/67",
+ "label": "RACE 67/67",
  "n": 24,
  "lives_mode": true,
- "losers": 8,
+ "losers": 7,
  "mega": false,
  "codes": [
-  "et",
+  "dk",
   "ht",
-  "sv",
-  "hr",
-  "cv",
-  "bt",
-  "pk",
-  "ad",
-  "kw",
-  "ws",
-  "dm",
-  "ye",
-  "sk",
-  "it",
-  "ni",
-  "qa",
-  "ly",
-  "lu",
-  "sc",
-  "az",
-  "at",
+  "li",
+  "jo",
+  "tz",
+  "bn",
+  "ua",
   "de",
-  "hn",
-  "tg"
+  "mg",
+  "qa",
+  "nz",
+  "mw",
+  "sv",
+  "vu",
+  "nr",
+  "ad",
+  "ge",
+  "ml",
+  "ye",
+  "rs",
+  "nl",
+  "kn",
+  "ie",
+  "hu"
  ],
  "spans": [
   [
    7.800000000000001,
-   71.53333333333333,
-   75.13333333333333
+   70.93333333333334,
+   74.53333333333333
   ],
   [
-   78.73333333333332,
-   146.73333333333332,
-   150.33333333333331
+   78.13333333333333,
+   142.73333333333332,
+   146.33333333333331
   ],
   [
-   153.9333333333333,
-   221.13333333333333,
-   224.73333333333332
+   149.9333333333333,
+   211.0333333333333,
+   214.6333333333333
   ]
  ],
- "duration": 249.73333333333332,
+ "duration": 239.63333333333333,
  "heats_in_video": 1,
  "races": [
-  79
+  80
  ],
  "featured": [
   "de",
-  "pk",
-  "it"
+  "ua",
+  "nl"
  ]
 }
 
 --- журнал ---
-06:30:31 режим publish, гонка #79, 2026-11-30 слот 1, событие workflow_dispatch
-06:30:31 по плану: S2 RACE 66/67
-06:30:31 канал: Flagball Arena
-06:30:31 в этом видео заездов: 1 (раунд 1, осталось в раунде 2)
-гонка #79 2026-11-30 слот 1: S2 RACE 66/67, 24→16, участники: ETH HTI SLV HRV CPV BTN PAK AND KWT WSM DMA YEM SVK ITA NIC QAT LBY LUX SYC AZE AUT DEU HND TGO
-  этап 1: 24→21, блоков 11 ['stairs', 'trapdoors', 'zigzag', 'pendulums', 'pushers', 'bumpers', 'comb', 'drum', 'ring_gate', 'windmills', 'pegs'], Q-финиш 61.2 c, кадров 1912
-  этап 2: 21→19, блоков 12 ['ring_gate', 'split', 'pegs', 'zigzag', 'windmills', 'stairs', 'pendulums', 'twin_rings', 'drum', 'tunnels', 'comb', 'pushers'], Q-финиш 65.4 c, кадров 2040
-  этап 3: 19→16, блоков 12 ['bumpers', 'twin_rings', 'trapdoors', 'zigzag', 'tunnels', 'comb', 'ring_gate', 'split', 'drum', 'rotor', 'pegs', 'pendulums'], Q-финиш 64.7 c, кадров 2016
-длительность ролика ≈ 4.2 мин
-готово: 7492 кадров за 441 с
-кадров 7492, 4.16 мин, рендер 442 с
-выжили: BTN SYC AND DEU TGO SLV LUX YEM ITA HND AUT AZE SVK HRV HTI KWT
-06:37:54 заезд 1/1 готов: 135 МБ, 443 с
-06:37:54 видео готово: 135 МБ, 4.2 мин, 443 с с начала; название: Germany vs Pakistan vs Italy… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #66
-06:38:14 Shorts готов: 26 с — Last chance for Germany 😱 Germany vs Pakistan vs Italy | Country Marble Race #shorts
-06:38:14 длинное видео в этом слоте: нет (только Shorts)
-06:38:15 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
+14:30:36 режим publish, гонка #80, 2026-11-30 слот 2, событие workflow_dispatch
+14:30:36 по плану: S2 RACE 67/67
+14:30:36 канал: Flagball Arena
+14:30:36 в этом видео заездов: 1 (раунд 1, осталось в раунде 1)
+гонка #80 2026-11-30 слот 2: S2 RACE 67/67, 24→17, участники: DNK HTI LIE JOR TZA BRN UKR DEU MDG QAT NZL MWI SLV VUT NRU AND GEO MLI YEM SRB NLD KNA IRL HUN
+  этап 1: 24→22, блоков 11 ['ring_gate', 'trapdoors', 'bumpers', 'stairs', 'twin_rings', 'glass', 'sliders', 'drum', 'comb', 'windmills', 'pushers'], Q-финиш 60.6 c, кадров 1894
+  этап 2: 22→19, блоков 12 ['bumpers', 'windmills', 'ring_gate', 'split', 'drum', 'trapdoors', 'pushers', 'zigzag', 'comb', 'pegs', 'pendulums', 'sliders'], Q-финиш 62.1 c, кадров 1938
+  этап 3: 19→17, блоков 12 ['drum', 'windmills', 'pushers', 'tunnels', 'rotor', 'stairs', 'glass', 'trapdoors', 'pendulums', 'ring_gate', 'twin_rings', 'bumpers'], Q-финиш 58.6 c, кадров 1833
+длительность ролика ≈ 4.0 мин
+готово: 7189 кадров за 448 с
+кадров 7189, 3.99 мин, рендер 449 с
+выжили: VUT YEM MLI UKR QAT NRU MWI LIE SRB NZL DEU BRN KNA TZA SLV DNK HUN
+14:38:05 заезд 1/1 готов: 130 МБ, 449 с
+14:38:06 видео готово: 130 МБ, 4.0 мин, 450 с с начала; название: 24 Countries, 3 Lives ❤️ Germany vs Ukraine vs Netherlands | Country Marble Survival #67
+14:38:23 Shorts готов: 26 с — Germany on its LAST life ❤️ Germany vs Ukraine vs Netherlands — Who Survives? #shorts
+14:38:23 длинное видео в этом слоте: нет (только Shorts)
+14:38:25 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
