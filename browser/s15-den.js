@@ -117,6 +117,11 @@ async function cabinet() {
     L('НЕ ВОШЛИ'); S('# ВХОД: НЕТ — браузер разлогинен (' + href.replace(/^https:\/\/www\.avito\.ru/, '') + '). Контакты, избранное, кошелёк и сроки не видны; места сняты БЕЗ входа — с замерами со входом напрямую не сравнивать. Войти должен Михаил.');
     return false;
   }
+  // 30.11: при скрытой панели числа карточек (просмотры, контакты, избранное, «Осталось N дней», лимит) подгружаются позже названий —
+  // ждать, пока у большинства карточек появится «Лимит контактов» или «Осталось», до 25 с
+  const withNums = () => Object.keys(IDS).filter(id => /Лимит контактов|Осталось \d+ д/.test(((d.querySelector('[data-marker="item-snippet/' + id + '"]') || {}).innerText || ''))).length;
+  const t1 = Date.now(); while (withNums() < 5 && Date.now() - t1 < 25000) await sleep(500);
+  L('числа в карточках кабинета: у', withNums(), 'из 6, ждал', Date.now() - t1, 'мс');
   S('# ВХОД: да');
   S('# КАБИНЕТ (загружен: ' + ok + ') | вкладки: ' + [...d.querySelectorAll('[data-marker*="tab"],[role=tab]')].map(e => (e.innerText || '').trim().replace(/\s+/g, ' ')).filter(x => x && x.length < 40).slice(0, 6).join(' · ') + ' | ' + ((((d.body.innerText || '').match(/Кошел[её]к[^₽]{0,60}₽/) || [''])[0].replace(/\s+/g, ' ')) || 'кошелёк не виден'));
   for (const id of Object.keys(IDS)) {
