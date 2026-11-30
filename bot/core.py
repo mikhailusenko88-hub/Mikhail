@@ -345,6 +345,11 @@ _PHONE_CHARS_RE = re.compile(r"^[\d\s()+\-.]{10,25}$")
 _TG_NICK_RE = re.compile(r"^@?[A-Za-z][A-Za-z0-9_]{3,31}$")
 _EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,190}\.[^@\s]{2,24}$")
 _CALC_LINK_RE = re.compile(r"^(ls|ll)_([0-9a-f]{2,40})_(\d{1,7})(?:_(\d{1,7}))?$")
+# Расчёт стены с главной сайта — кнопки «Получить расчёт в MAX / Telegram» (30.11.2026):
+# lw_<панель hex>_<ширина мм>_<высота мм>_<окна и двери, дм²>_<запас %>[_<плинтус hex|0>_<карниз hex|0>].
+# Telegram пропускает в /start до 64 знаков [A-Za-z0-9_-] — сайт собирает метку так, чтобы уложиться.
+_WALL_LINK_RE = re.compile(
+    r"^lw_([0-9a-f]{2,40})_(\d{1,6})_(\d{1,6})_(\d{1,6})_(\d{1,2})(?:_(0|[0-9a-f]{2,40})_(0|[0-9a-f]{2,40}))?$")
 _CLIENT_REF_RE = re.compile(r"^[КкKk](\d+)$")
 _LEAD_REF_RE = re.compile(r"^[#№]?(\d+)$")
 
@@ -444,6 +449,16 @@ def split_source(payload: str) -> tuple[str, str]:
 def calc_link_payload(prefix: str, article: str, *nums: int) -> str:
     """Расчёт для ссылки «продолжить в другом мессенджере»: ls_<артикул hex>_<ширина>_<высота>."""
     return "_".join([prefix, article.encode().hex(), *(str(n) for n in nums)])
+
+
+def wall_link_payload(article: str, width_mm: int, height_mm: int, open_dm2: int, reserve: int,
+                      plinth: str = "", cornice: str = "") -> str:
+    """Расчёт стены с сайта для /start: lw_<панель hex>_<ширина>_<высота>_<проёмы дм²>_<запас>[_<плинтус>_<карниз>].
+    Так же собирает метку главная сайта (index.html, wallPayload)."""
+    parts = ["lw", article.encode().hex(), str(width_mm), str(height_mm), str(open_dm2), str(reserve)]
+    if plinth or cornice:
+        parts += [plinth.encode().hex() if plinth else "0", cornice.encode().hex() if cornice else "0"]
+    return "_".join(parts)
 
 
 # =========================================================================== ядро
@@ -860,7 +875,7 @@ class Engine:
             await self.cb_calc_article(ev, me)
         elif d == "cn":
             await self.open_calc(ev)
-        elif d.startswith(("ls|", "ll|")):
+        elif d.startswith(("ls|", "ll|", "lw|")):
             await self.cb_send_calc(ev)
         elif d in ("lead|yes", "lead|no"):
             await self.cb_lead_consent(ev, me)
@@ -929,6 +944,16 @@ class Engine:
             return
         catalog = self.store.get()
         if not catalog or not payload:
+            return
+        w = _WALL_LINK_RE.match(payload)
+        if w:
+            try:
+                art, plinth, cornice = (bytes.fromhex(g).decode() if g and g != "0" else ""
+                                        for g in (w.group(1), w.group(6), w.group(7)))
+            except (ValueError, UnicodeDecodeError):
+                return
+            await self._finish_site_wall(uid, art, (int(w.group(2)), int(w.group(3)), int(w.group(4)), int(w.group(5))),
+                                         plinth, cornice)
             return
         m = _CALC_LINK_RE.match(payload)
         if m:
@@ -1296,8 +1321,66 @@ class Engine:
         await self.say(uid, texts.calc_result_linear(product, result),
                        await self.calc_result_kb("ll", product, length_mm))
 
+    # ------------------------------------------------------------------ расчёт стены с сайта (30.11.2026)
+    def _site_wall(self, article: str, nums: tuple[int, int, int, int], plinth: str, cornice: str
+                   ) -> tuple[Product, calc.AreaResult, list[tuple[Product, calc.LinearResult, str]]] | None:
+        """Тот же расчёт, что на главной сайта: панель по сетке × доля стены без окон и дверей + запас; плинтус и карниз —
+        по ширине стены + запас. None — каталога нет, панели нет или числа не годятся (тогда просто приветствие)."""
+        catalog = self.store.get()
+        width_mm, height_mm, open_dm2, reserve = nums
+        if not catalog or not (0 < width_mm <= calc.MAX_WALL_WIDTH_M * 1000 and 0 < height_mm <= calc.MAX_WALL_HEIGHT_M * 1000
+                                and 0 <= reserve <= 30):
+            return None
+        product = catalog.find(article)
+        if not product or not product.is_area:
+            return None
+        try:
+            area = calc.calc_area(width_mm, height_mm, product.lay_width, product.length, product.per_box, product.price,
+                                  reserve, open_mm2=open_dm2 * 10_000)
+            extras: list[tuple[Product, calc.LinearResult, str]] = []
+            for code, label in ((plinth, texts.WALL_PLINTH), (cornice, texts.WALL_CORNICE)):
+                x = catalog.find(code) if code else None
+                if x and not x.is_area:          # нет такого в каталоге — считаем без него, панель важнее
+                    extras.append((x, calc.calc_linear(width_mm, x.length, x.per_box, x.price, reserve), label))
+        except ValueError:
+            return None
+        return product, area, extras
+
+    async def _finish_site_wall(self, uid: int, article: str, nums: tuple[int, int, int, int],
+                                plinth: str, cornice: str) -> None:
+        res = self._site_wall(article, nums, plinth, cornice)
+        if not res:
+            return
+        product, area, extras = res
+        plinth = next((x.article for x, _, lbl in extras if lbl == texts.WALL_PLINTH), "")
+        cornice = next((x.article for x, _, lbl in extras if lbl == texts.WALL_CORNICE), "")
+        self.clear(uid)
+        await self.say(uid, texts.calc_result_wall(product, area, extras),
+                       await self.wall_result_kb(product.article, nums, plinth, cornice))
+
+    async def wall_result_kb(self, article: str, nums: tuple[int, int, int, int], plinth: str, cornice: str) -> Kb:
+        again = [Btn(texts.BTN_CALC_AGAIN, "cn")]
+        if self.collect:
+            data = cb("lw", article, *nums, plinth, cornice)
+            return ikb([Btn(texts.BTN_SEND_CALC, data)] if data else None, again)
+        rows: list[list[Btn] | None] = []
+        max_link = await self.bot_link(CH_MAX)
+        if max_link:
+            rows.append([Btn(texts.BTN_CONTINUE_MAX,
+                             url=f"{max_link}?start={wall_link_payload(article, *nums, plinth, cornice)}")])
+        if self.cfg.site_url:
+            rows.append([Btn(texts.BTN_LEAD_SITE, url=self.site("#order"))])
+        rows.append(again)
+        return ikb(*rows)
+
     def _summary_from_callback(self, data: str) -> str | None:
         parts = data.split("|")
+        if parts[0] == "lw":
+            if len(parts) != 8 or not all(p.isdigit() for p in parts[2:6]):
+                return None
+            res = self._site_wall(parts[1], (int(parts[2]), int(parts[3]), int(parts[4]), int(parts[5])),
+                                  parts[6], parts[7])
+            return texts.calc_summary_wall(*res) if res else None
         catalog = self.store.get()
         if not catalog or len(parts) < 3 or not all(p.isdigit() for p in parts[2:]):
             return None

@@ -178,6 +178,7 @@ class AreaResult:
     rest: int             # остаток поштучно
     price: int            # ₽ за штуку
     total_price: int
+    open_mm2: int = 0     # окна и двери на этой стене, мм² (расчёт с сайта, 30.11.2026); 0 — без вычета
 
     @property
     def reserve_pieces(self) -> int:
@@ -188,6 +189,16 @@ class AreaResult:
         return (Decimal(self.width_mm) * Decimal(self.height_mm) / Decimal(1_000_000)).quantize(
             Decimal("0.01"), rounding=ROUND_HALF_UP
         )
+
+    @property
+    def open_m2(self) -> Decimal:
+        return (Decimal(self.open_mm2) / Decimal(1_000_000)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+    @property
+    def net_m2(self) -> Decimal:
+        """Площадь под панели: стена минус окна и двери."""
+        net = max(0, self.width_mm * self.height_mm - self.open_mm2)
+        return (Decimal(net) / Decimal(1_000_000)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
 
 @dataclass(frozen=True)
@@ -241,21 +252,30 @@ def calc_area(
     per_box: int,
     price: int,
     reserve_percent: int = DEFAULT_RESERVE_PERCENT,
+    open_mm2: int = 0,
 ) -> AreaResult:
-    """Сколько панелей нужно на стену width_mm × height_mm."""
+    """Сколько панелей нужно на стену width_mm × height_mm.
+
+    open_mm2 — окна и двери на этой стене (как в расчёте на сайте): штуки по сетке уменьшаются в долю
+    «площадь без проёмов / площадь стены», потом запас, округление вверх —
+    ceil(сетка × (стена − проёмы) × (100 + запас) / (стена × 100)). Без проёмов — то же, что add_reserve."""
     _check_positive(width_mm=width_mm, height_mm=height_mm,
                     panel_width_mm=panel_width_mm, panel_length_mm=panel_length_mm)
+    if not isinstance(open_mm2, int) or open_mm2 < 0:
+        raise ValueError(f"open_mm2 должно быть целым ≥ 0, а не {open_mm2!r}")
     columns = ceil_div(width_mm, panel_width_mm)
     rows = ceil_div(height_mm, panel_length_mm)
     base = columns * rows
-    pieces = add_reserve(base, reserve_percent)
+    wall = width_mm * height_mm
+    net = max(0, wall - open_mm2)
+    pieces = ceil_div(base * net * (100 + reserve_percent), wall * 100)
     boxes, rest = _split_boxes(pieces, per_box)
     return AreaResult(
         width_mm=width_mm, height_mm=height_mm,
         panel_width_mm=panel_width_mm, panel_length_mm=panel_length_mm,
         columns=columns, rows=rows, base_pieces=base, pieces=pieces,
         reserve_percent=reserve_percent, per_box=per_box, boxes=boxes, rest=rest,
-        price=max(price, 0), total_price=pieces * max(price, 0),
+        price=max(price, 0), total_price=pieces * max(price, 0), open_mm2=min(open_mm2, wall),
     )
 
 

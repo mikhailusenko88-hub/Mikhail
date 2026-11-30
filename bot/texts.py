@@ -425,6 +425,61 @@ def calc_result_linear(p: Product, r: LinearResult) -> str:
     return "\n".join(x for i, x in enumerate(lines) if x or i == len(lines) - 2)
 
 
+# ---------------------------------------------------------------- расчёт стены с сайта (главная → «Получить расчёт в MAX / Telegram»)
+WALL_PLINTH = "Плинтус"
+WALL_CORNICE = "Потолочный плинтус"
+
+
+def calc_result_wall(p: Product, r: AreaResult, extras: list[tuple[Product, LinearResult, str]]) -> str:
+    """Тот же расчёт, что клиент видел на сайте: панель, окна и двери, запас; плинтус и карниз — по ширине стены."""
+    rows = "1 по высоте" if r.rows == 1 else f"{r.rows} по высоте (стена выше панели — со стыком)"
+    wall = f"Стена {meters(r.width_mm)} × {meters(r.height_mm)}{NBSP}м = {area(r.area_m2)}{NBSP}м²"
+    if r.open_mm2:
+        wall += f", окна и двери {area(r.open_m2)}{NBSP}м² → под панели {area(r.net_m2)}{NBSP}м²"
+    lines = [
+        "<b>Ваш расчёт с сайта</b>",
+        wall,
+        f"Запас {r.reserve_percent}% на подрезку" if r.reserve_percent else "Без запаса на подрезку",
+        "",
+        f"<b>{esc(p.article)}</b> — {esc(p.title)}",
+        f"Панель {p.width}×{p.length}{NBSP}мм" + (f" (по стене {p.lay_width}{NBSP}мм)" if p.lay_width != p.width else "")
+        + f", вертикально: {r.columns} в ряд × {rows}",
+        _boxes_line(r.pieces, r.per_box, r.boxes, r.rest),
+        f"Ориентировочно: {r.pieces} × {rub(r.price)} = <b>{rub(r.total_price)}</b>" if r.price else "Цену подтвердит менеджер.",
+        stock_for(p, r.pieces),
+    ]
+    for x, lr, label in extras:
+        lines += [
+            "",
+            f"<b>{esc(label)}: {esc(x.article)}</b> — {esc(x.title)}",
+            f"По ширине стены {meters(lr.length_mm)}{NBSP}м" + (f" + запас {lr.reserve_percent}%" if lr.reserve_percent else "")
+            + f": {lr.pieces}{NBSP}шт по {meters(lr.piece_length_mm)}{NBSP}м"
+            + (f" × {rub(lr.price)} = <b>{rub(lr.total_price)}</b>" if lr.price else ""),
+            stock_for(x, lr.pieces),
+        ]
+    if extras:
+        total = r.total_price + sum(lr.total_price for _, lr, _ in extras)
+        lines += ["", f"<b>Всего ориентировочно: {rub(total)}</b>"]
+    lines += ["", PRICE_NOTE + " Нажмите «Отправить расчёт менеджеру» — он подтвердит наличие, цвет и доставку."]
+    out: list[str] = []
+    for x in lines:                      # без пустых строк от stock_for и без двух пустых подряд
+        if x or (out and out[-1]):
+            out.append(x)
+    return "\n".join(out)
+
+
+def calc_summary_wall(p: Product, r: AreaResult, extras: list[tuple[Product, LinearResult, str]]) -> str:
+    """Коротко для заявки: расчёт стены с сайта."""
+    head = "С сайта: " + calc_summary(p, r)
+    if r.open_mm2:
+        head += f"; окна и двери {area(r.open_m2)} м² вычтены"
+    parts = [head] + [f"{label.lower()} {calc_summary(x, lr)}" for x, lr, label in extras]
+    if extras:
+        total = r.total_price + sum(lr.total_price for _, lr, _ in extras)
+        parts.append("всего ≈ " + f"{total:,}".replace(",", " ") + " ₽")
+    return "; ".join(parts)
+
+
 def calc_summary(p: Product, r: AreaResult | LinearResult) -> str:
     """Коротко для заявки и карточки админу."""
     if isinstance(r, AreaResult):
