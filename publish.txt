@@ -1,2 +1,2 @@
-# обложка 43e — k30, бабочка, смеются
-thumb 2nH4E0c2NmI 43 --file=covers/43/cover_k30.jpg
+# закрытые копии 43c (двойники 2nH4E0c2NmI и gz5bMDIbgiA с таймером)
+delete --dry iFLRXPHPzBI ijUIMgrNVWE
