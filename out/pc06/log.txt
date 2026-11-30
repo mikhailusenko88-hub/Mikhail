@@ -1,0 +1,41 @@
+look не подошёл: bpy_struct: item.attr = val: enum "sapphire:swirl,rosegold:dots" not found in ('None', 'Very High Contrast', 'High Contrast', 'Medium High Contrast', 'Medium Contrast', 'Medium Low Contrast', 'Low Contrast', 'Very Low Contrast')
+осколков и колпачков 81, связей 234
+шариков [0], всего тел 81, сцена 3 с
+кадр 30, 4 с
+кадр 60, 5 с
+симуляция готова, 6 с
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/pc06/f_0013.jpg'
+Time: 00:10.75 (Saving: 00:00.00)
+
+кадр 13 нарисован, 17 с
+Saved: 'out/pc06/f_0015.jpg'
+Time: 00:09.84 (Saving: 00:00.01)
+
+кадр 15 нарисован, 27 с
+Saved: 'out/pc06/f_0017.jpg'
+Time: 00:09.96 (Saving: 00:00.01)
+
+кадр 17 нарисован, 37 с
+Saved: 'out/pc06/f_0020.jpg'
+Time: 00:09.85 (Saving: 00:00.00)
+
+кадр 20 нарисован, 46 с
+Saved: 'out/pc06/f_0025.jpg'
+Time: 00:09.80 (Saving: 00:00.00)
+
+кадр 25 нарисован, 56 с
+Saved: 'out/pc06/f_0035.jpg'
+Time: 00:09.76 (Saving: 00:00.01)
+
+кадр 35 нарисован, 66 с
+Saved: 'out/pc06/f_0050.jpg'
+Time: 00:09.78 (Saving: 00:00.00)
+
+кадр 50 нарисован, 76 с
+Saved: 'out/pc06/f_0080.jpg'
+Time: 00:09.66 (Saving: 00:00.01)
+
+кадр 80 нарисован, 85 с
+
+Blender quit
