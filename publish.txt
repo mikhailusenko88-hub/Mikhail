@@ -1,2 +1,2 @@
-# обложка 42b — k30 со смехом
-thumb PMK1caChN9I 42 --file=covers/42/cover_k30.jpg
+# старые закрытые копии 42 (двойники PMK1caChN9I и LFlzU3e54LA с таймером)
+delete --dry hXkqKvByoe0 vTlTn6e7JxY
