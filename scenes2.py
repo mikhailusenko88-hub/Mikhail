@@ -246,9 +246,11 @@ def scene_sheep():
     bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.05, major_segments=128, minor_segments=16, location=(0, 0, szz))
     rb = bpy.context.active_object; rb.scale = (rx * kz + 0.010, ry * kz + 0.010, 0.13)
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); bpy.ops.object.shade_smooth()
-    rib = satin('neckrib', 'C8202F'); rb.data.materials.append(rib)
+    rib = satin('neckrib', 'B5121F'); rb.data.materials.append(rib)
     broot = bpy.data.objects.new('bowroot', None); link(broot)
-    for o in bow(rib, 1.25): o.parent = broot
+    for o in bow(rib, 1.25):
+        if o.name.startswith('tail'): bpy.data.objects.remove(o, do_unlink=True)
+        else: o.parent = broot
     broot.location = (0.052, -ry * kz - 0.006, szz + 0.004); broot.rotation_euler = (R(-78), R(-16), R(-22))
     # молния у горловины
     bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.06, major_segments=96, minor_segments=12, location=(0, 0, zc + rz * 0.8 + 0.002))
