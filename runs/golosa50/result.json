@@ -1,0 +1,78 @@
+{
+ "ok": true,
+ "err": null,
+ "start": {
+  "ok": true,
+  "series": "Кот Барсик",
+  "episode": 95,
+  "title": "Рон: ритм и мелодия",
+  "scenes": 5,
+  "errors": [],
+  "unknownWords": [],
+  "unknownObjects": [],
+  "unknownNames": [],
+  "probe": [
+   "Ронни: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Роня: {\"speaker\":\"ron_bm\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Ронька: {\"speaker\":\"ron_bd\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Рончик: {\"speaker\":\"ron_bp\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Филя: НЕ ПРИМЕНЁН (нет героя)",
+   "Топа: НЕ ПРИМЕНЁН (нет героя)",
+   "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\",\"udar\":1.3}",
+   "Барсик: НЕ ПРИМЕНЁН (нет героя)",
+   "Пик: НЕ ПРИМЕНЁН (нет героя)"
+  ]
+ },
+ "video": {
+  "name": "Кот Барсик - 95. Рон ритм и мелодия",
+  "path": "video/Кот Барсик - 95. Рон ритм и мелодия.mp4",
+  "frames": 7299,
+  "sec": 569,
+  "ok": true,
+  "err": ""
+ },
+ "card": {
+  "status": "built",
+  "dur": 291.9429999999999,
+  "video": "video/Кот Барсик - 95. Рон ритм и мелодия.mp4",
+  "voiceFb": 0,
+  "made": {
+   "app": "студия",
+   "ver": "07c90b4",
+   "intro": "after",
+   "open": "new",
+   "q": "hq",
+   "at": 58.9,
+   "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+  },
+  "perf": {
+   "r": 9,
+   "e": 60,
+   "b": 7,
+   "w": 1,
+   "n": 7290,
+   "at": 7290,
+   "pipe": true
+  }
+ },
+ "stat": {
+  "tts": 0,
+  "ttsFail": 0,
+  "voice": 86,
+  "voiceFail": 0,
+  "voiceSec": 44,
+  "ttsSec": 0,
+  "frames": 7299,
+  "dialogs": [],
+  "errors": [],
+  "stages": [],
+  "lufs_in": -19,
+  "lufs_out": -15.1,
+  "gain_db": 4
+ },
+ "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+ "total_sec": 1020,
+ "mode": "как в кино",
+ "res": 1080,
+ "fps": 25
+}
