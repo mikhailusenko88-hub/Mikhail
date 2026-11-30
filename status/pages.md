@@ -1,14 +1,5 @@
 # Снятые страницы
 
-- 01 200 https://rutube.ru/api/video/person/82826859/?page=1&limit=4 (30824 симв.)
-- 02 200 https://rutube.ru/api/video/person/82826859/?page=2&limit=4 (32371 симв.)
-- 03 200 https://rutube.ru/api/video/person/82826859/?page=3&limit=4 (13120 симв.)
-- 04 200 https://rutube.ru/api/video/person/82826859/?page=4&limit=4 (37780 симв.)
-- 05 200 https://rutube.ru/api/video/person/82826859/?page=5&limit=4 (63411 симв.)
-- 06 200 https://rutube.ru/api/video/person/82826859/?page=6&limit=4 (46806 симв.)
-- 07 200 https://rutube.ru/api/video/person/82826859/?page=7&limit=4 (42787 симв.)
-- 08 200 https://rutube.ru/api/video/person/82826859/?page=8&limit=4 (40973 симв.)
-- 09 200 https://rutube.ru/api/video/person/82826859/?page=9&limit=4 (15933 симв.)
-- 10 404 https://rutube.ru/api/video/person/82826859/?page=10&limit=4 (135 симв.)
-- 11 404 https://rutube.ru/api/video/person/82826859/?page=11&limit=4 (135 симв.)
-- 12 404 https://rutube.ru/api/video/person/82826859/?page=12&limit=4 (135 симв.)
+- 01 200 https://rutube.ru/api/video/person/82826859/?page=20&limit=1 (16153 симв.)
+- 02 200 https://rutube.ru/api/search/video/?query=%D0%BA%D0%BE%D1%82+%D0%B1%D0%B0%D1%80%D1%81%D0%B8%D0%BA+%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA (109 симв.)
+- 03 200 https://rutube.ru/api/search/video/?query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA%D0%B8+%D0%B4%D0%BB%D1%8F+%D0%B4%D0%B5%D1%82%D0%B5%D0%B9+%D0%BF%D1%80%D0%BE+%D0%BA%D0%BE%D1%82%D0%B0 (109 симв.)
