@@ -1,12 +1,13 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-11-29 20:37 UTC
+Проверено: 2026-11-30 06:54 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
-- Шапка: 241 подписчик · 153 видео
+- Шапка: 241 подписчик · 154 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-11-29 22:40 · 81 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
 - 2026-11-27 16:47 · 1384 просм. · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
-- 2026-11-26 22:33 · 3308 просм. · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
+- 2026-11-26 22:33 · 3387 просм. · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
 - 2026-11-25 17:56 · 3526 просм. · Glass Cat vs Glass Bear — Which Holds More? 🐱🐻 Satisfying 3D Simulation #shorts #asmr · RxTYbB3I4JY
 - 2026-11-24 21:03 · 2075 просм. · 3,294 Balls Into a Glass Bear… and Back 🔄🐻 Satisfying 3D Loop #shorts #asmr · 1tZcFYIjxJk
 - 2026-11-23 18:43 · 2969 просм. · 3,294 Balls Into a Glass Cat — Will It Fill Up? 😳 Satisfying 3D Simulation #shorts #asmr · 2_3HjiQtR8s
@@ -19,9 +20,9 @@
 - 2026-11-16 19:02 · 1682 просм. · Every bounce = +1 ball 🐸 Can they fill the frog? #satisfying #physics #simulation · 7h5ICq0Civ8
 - 2026-11-15 21:20 · 2775 просм. · Can 1 ball fill the 🐱? Wait for 100%… 😳 #satisfying #physics #simulation · 4ejtez9n18c
 - 2026-11-15 17:03 · 3293 просм. · Can 1 ball fill the CAT? 🐱 Wait for 100%… 😳 #shorts · a9xDYsPrIa4
-- 2026-11-15 10:28 · 1631 просм. · What are 1,189 balls drawing? 🤔 Guess before the end! #shorts · p46Y16_FUkM
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- 81 просмотр · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
 - 1,3 тыс. просмотров · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
 - 3,3 тыс. просмотров · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
 - 3,5 тыс. просмотров · Glass Cat vs Glass Bear — Which Holds More? 🐱🐻 Satisfying 3D Simulation #shorts #asmr · RxTYbB3I4JY
@@ -51,4 +52,3 @@
 - 2,7 тыс. просмотров · Every bounce = BIGGER ball… this time it was SO close 😭 #shorts · NxErJ5KTOos
 - 1,3 тыс. просмотров · Every bounce = BIGGER ball… can it still escape 5 rings? 😱 #shorts · GQSZJ4qQ5so
 - 1,5 тыс. просмотров · Can it break out of 5 RINGS? 😱 #shorts · 7YIpYrIIfCA
-- 1,9 тыс. просмотров · Every bounce = +1 ball… how many to break 8 rings? 😱 #shorts · dxhgeNxbpPE

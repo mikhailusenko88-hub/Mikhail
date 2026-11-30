@@ -1,38 +1,38 @@
 # Скан: search-month:satisfying 3d simulation asmr @SE
-Проверено: 2026-11-29 06:54 UTC · HTTP 200 · найдено 32
+Проверено: 2026-11-30 06:54 UTC · HTTP 200 · найдено 38
 Ссылка: https://www.youtube.com/results?search_query=satisfying%203d%20simulation%20asmr&sp=EgIIBA%3D%3D&gl=SE
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | 35429 | 39 ч | 21578 | MORPHIK 3D (@Morphik3d, 11400) | ? | 3D Cloth Simulation – ASMR for the Eyes 👁️🔥 / Satisfying Blender Physics |
-| 2 | 24268 | 19 ч | 30027 | Satisfix3d (@satisfix3d, 6730) | ? | Testing 3 Different Ball Weights! Wait for the Heavy One 🤯 #satisfying #asmr #blender |
-| 3 | 1019 | 8 ч | 3096 | SimuRoll (@SimuRoll, 296) | ? | Oddly Satisfying 460 Cubes • Tokyo Cyberpunk Kinetic Wave ASMR |
-| 4 | 20459 | 55 ч | 8967 | MeCoded Sim (@MeCodedSim, 11) | ? | Every Pinch Splits the Balls by 4… Until the Circle Shatters ⚙️🤯 #satisfying #asmr #physic |
-| 5 | 6333 | 69 ч | 2196 | Zenzi (@Zenzirz, ?) | ? | Weaker every level. 3D sand simulation. #3d #asmr #animation #satisfying #physics #3danima |
-| 6 | 187270 | 19 ч | 233811 | Blendy Craft (@BlendyCraft, 367000) | 9:25 | 9 Minutes of Satisfying 3D Simulations Showcase |
-| 7 | 1741576 | 31 дн | 56682 | Kawaken 3DCG (@Kawaken_3DCG, 566000) | 9:10 | 【4K】Hypnotic 3D Simulations & Satisfying ASMR Sounds【60fps】 |
-| 8 | 604802 | 7 дн | 86400 | Foxsplash 3D (@Foxsplash3D, 44700) | 8:06 | Insanely Satisfying 3D Physics Simulations / Showcase |
-| 9 | 26000 | ? | ? | cartoon3D (@cartoon3D-v6o, ?) | ? | 900 Bowling Balls vs. the Grid 🎳 Satisfying ASMR |
-| 10 | 25000 | ? | ? | Simaholic (@Simaholicfun, ?) | ? | Will The Hourglass Burst? #asmr #satisfying #simulation |
-| 11 | 3100 | ? | ? | marblerium (@marblerium, ?) | ? | This Marble Run Is HYPNOTIC 🤯 / Satisfying 3D Animation  ASMR Simulation |
-| 12 | 1400 | ? | ? | 3d ozzy (@3d-ozzy, ?) | ? | Projectile spring contraption for satisfying DNA demolition #asmr #shorts |
-| 13 | 90 | ? | ? | zineal (@zineal-1, ?) | ? | Satisfying quantum 🌀 #asmr #satisfying #shorts #animation #cgi #3danimation |
-| 14 | 4800 | ? | ? | Blender Asmr (@BlenderAndChill999, ?) | ? | The Steel Ball vs Glass Layers! Satisfying 3D Simulation 💥 |
-| 15 | 35 | ? | ? | Zero Shear  (@ZeroShear-c4k, ?) | ? | What Happens to a Hollow Metal Sphere at 36,000 Feet? 🌊 / 3D Physics ASMR |
-| 16 | 997 | ? | ? | ? (@?, ?) | ? | Glossy Jade & Gold Cubes Tumble Into The Hole 💎✨ / Satisfying ASMR 3D Loop #satisfying #as |
-| 17 | 2300 | ? | ? | ? (@?, ?) | ? | Satisfying physics simulation - 1600 bouncing orbs in perfect sync ✨ #asmr #satisfying #si |
-| 18 | 1400 | ? | ? | ? (@?, ?) | ? | 4,193 Orbs Doubling Until the Reactor Shatters 💥 (432Hz ASMR) #shorts #asmr #satisfying #r |
-| 19 | 74 | ? | ? | ? (@?, ?) | ? | Satisfying Hydraulic Press vs Glass Sphere 🤯 #shorts #3d #satisfying #asmr |
-| 20 | 5500 | ? | ? | ? (@?, ?) | ? | More vs Bigger / Physics Simulation #satisfyingsounds #asmr #blenderanimation #3dsimulatio |
-| 21 | 1031 | 39 ч | 636 | ? (@?, 296) | ? | Oddly Satisfying 20x20 Cubes • Toxic Glow Imploding Inward Ripple ASMR |
-| 22 | 1500 | ? | ? | ? (@?, ?) | ? | Can Cloth Fit Through a 10 CM Hole 🤯 Satisfying Cloth Simulation |
-| 23 | ? | ? | ? | ? (@?, ?) | ? | Will the thin glass bridge survive? 😱🎧 3D Physics ASMR #shorts #satisfying #3danimation |
-| 24 | 1200 | ? | ? | ? (@?, ?) | ? | Iron Bead Ribbon Sweep / 3D ASMR #Shorts |
-| 25 | 4200 | ? | ? | ? (@?, ?) | ? | ✨ Glass Sheet vs Chrome Ball: 1 vs 16,384 Faces (wait for the last one) |
-| 26 | 1100 | ? | ? | ? (@?, ?) | ? | Wait Until the Marble Hits the 3rd Turbo Ring at 0:12… 🤯💥 #satisfying #3d #60fps #asmr |
-| 27 | 1700 | ? | ? | ? (@?, ?) | ? | Glossy Candy Cubes Fall Into An Endless Zoom 🍬✨ / Satisfying ASMR 3D Loop #satisfying #asm |
-| 28 | 1000 | ? | ? | ? (@?, ?) | ? | Satisfying physics simulation - 1627 bouncing orbs in a perfect ring ✨ #asmr #satisfying # |
-| 29 | 286405 | ? | ? | PADLOX (@PADLOX13, ?) | 11:37 | Verity at 1000% Softness?! / The Best 3D Physics Simulations ASMR |
-| 30 | 144 | ? | ? | KINETIC LOOPS (@KINETICLOOPSS, ?) | 8:15 | Hypnotic Satisfying 3D Simulations ASMR |
+| 1 | 10962 | 24 ч | 10962 | KINETIC LOOPS (@KINETICLOOPSS, 5630) | 8:15 | Hypnotic Satisfying 3D Simulations ASMR |
+| 2 | 516003 | 24 ч | 516003 | Blendy Craft (@BlendyCraft, 367000) | 9:25 | 9 Minutes of Satisfying 3D Simulations Showcase |
+| 3 | 2084 | ? | ? | 3D MADNESS (@3DMADNESS-b5k, 598) | 10:02 | 【4K】Hyper satisfying 3D Simulations & Satisfying ASMR Sounds【60fps】 |
+| 4 | 10 | 11 дн | ? | Escalate Lab (@TheEscalateLab, 1460) | 3:37 | Will It Break? 22 Oddly Satisfying 3D Simulations / ASMR, No Music |
+| 5 | 4541 | 15 ч | 7424 | What-If (@What-If-ppop, 41) | ? | Вы не поверите, насколько плавная эта физическая симуляция. Приготовьтесь к ASMR-удовольст |
+| 6 | 37188 | 63 ч | 14074 | MORPHIK 3D (@Morphik3d, 11400) | ? | 3D Cloth Simulation – ASMR for the Eyes 👁️🔥 / Satisfying Blender Physics |
+| 7 | 29953 | 43 ч | 16561 | Satisfix3d (@satisfix3d, ?) | ? | Testing 3 Different Ball Weights! Wait for the Heavy One 🤯 #satisfying #asmr #blender |
+| 8 | 23367 | 25 ч | 22743 | ASMR Physics (@ASMR-Physics-9, 113) | ? | 1 vs 100 — Orange Edition 🍊 #satisfying #blender #3d |
+| 9 | 19000 | ? | ? | Emiliya Does 3D (@EmiliyaDoes3D, ?) | ? | Berry Cubes Fall Into An Endless Zoom 🍒✨ / Satisfying ASMR 3D Loop #satisfying #asmr #3d |
+| 10 | 7506 | ? | ? | VoxelMotion (@VoxelMotion67, ?) | 5:01 | [4K] Hypnotic 3D Simulations & Satisfying ASMR Sounds / 60 FPS |
+| 11 | 562 | ? | ? | Physics Candy (@PhysicsCandy3D, ?) | 8:10 | Satisfying 3D Physics Simulations / 8 Minutes of Pure Destruction ASMR |
+| 12 | 354 | 10 дн | 35 | IOA (@IfeolumideAdewoye, ?) | 1:51 | Hypnotic 3D Simulations & Satisfying ASMR Sounds |
+| 13 | 3800 | ? | ? | Kinetic 3D Studio (@kinetic3d_uk, ?) | ? | Gravity Flips Upside Down Every 3 Seconds! / 3D Physics ASMR Simulation 🔊 🔄⚡ |
+| 14 | 3100 | ? | ? | marblerium (@marblerium, ?) | ? | This Marble Run Is HYPNOTIC 🤯 / Satisfying 3D Animation  ASMR Simulation |
+| 15 | 1400 | ? | ? | 3d ozzy (@3d-ozzy, ?) | ? | Projectile spring contraption for satisfying DNA demolition #asmr #shorts |
+| 16 | 1000 | ? | ? | ? (@?, ?) | ? | Oddly Satisfying 460 Cubes • Tokyo Cyberpunk Kinetic Wave ASMR |
+| 17 | 1000 | ? | ? | ? (@?, ?) | ? | ASMR / One Drop, One Pattern |
+| 18 | 1 | ? | ? | ? (@?, ?) | ? | 🎲 Satisfying 3D Dice Physics Loop ✨ #shorts #asmr #blender |
+| 19 | 5700 | ? | ? | ? (@?, ?) | ? | The Steel Ball vs Glass Layers! Satisfying 3D Simulation 💥 |
+| 20 | 979 | ? | ? | ? (@?, ?) | ? | Cutting a Mint Kinetic Sand Brick… Rainbow Layers! 🌈 3D ASMR #satisfying #asmr |
+| 21 | 5500 | ? | ? | ? (@?, ?) | ? | More vs Bigger / Physics Simulation #satisfyingsounds #asmr #blenderanimation #3dsimulatio |
+| 22 | 1000 | ? | ? | ? (@?, ?) | ? | 5 spinning rings vs one tiny ball 😳🎶 #satisfying #asmr #shorts |
+| 23 | 67 | ? | ? | ? (@?, ?) | ? | Will the thin glass bridge survive? 😱🎧 3D Physics ASMR #shorts #satisfying #3danimation |
+| 24 | ? | ? | ? | ? (@?, ?) | ? | Satisfying physics simulation - nested three point stars dropping all at once #simulation  |
+| 25 | 3000 | ? | ? | ? (@?, ?) | ? | Will 75% Soft Cone Survive ? #blender3d #satisfying #usa |
+| 26 | 85 | ? | ? | ? (@?, ?) | ? | Satisfying Hydraulic Press vs Glass Sphere 🤯 #shorts #3d #satisfying #asmr |
+| 27 | 1289 | 11 ч | 2781 | ? (@?, 1460) | ? | Steel Cone vs Glass: 3cm to 1m #oddlysatisfying #asmr |
+| 28 | 12 | ? | ? | ? (@?, ?) | ? | Popping 300 Balls in a 3D Sphere 😵‍💫 #shorts #satisfying #asmr |
+| 29 | 967 | ? | ? | ? (@?, ?) | ? | Satisfying Crusher Simulation: Will it burst in 20 seconds? 💥 #asmr |
+| 30 | 27000 | ? | ? | ? (@?, ?) | ? | 900 Bowling Balls vs. the Grid 🎳 Satisfying ASMR |
 
-Хэштеги у первых 30: #asmr ×14, #satisfying ×13, #shorts ×6, #3d ×5, #3danimation ×3, #simulation ×3, #physics ×2, #animation ×2, #blender ×1, #cgi ×1, #reels ×1, #3dsimulation ×1, #blenderanimation ×1, #satisfyingsounds ×1, #60fps ×1
+Хэштеги у первых 30: #asmr ×12, #satisfying ×9, #shorts ×6, #blender ×3, #3d ×3, #sh ×1, #3dsimulation ×1, #blenderanimation ×1, #satisfyingsounds ×1, #3danimation ×1, #simulation ×1, #blender3d ×1, #usa ×1, #oddlysatisfying ×1

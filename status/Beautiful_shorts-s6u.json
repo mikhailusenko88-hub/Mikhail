@@ -6,16 +6,22 @@
  "description": "",
  "header": [
   "241 подписчик",
-  "153 видео"
+  "154 видео"
  ],
  "alerts": [],
  "images": {
   "avatar": "https://yt3.googleusercontent.com/3SkKQKzbtqBO-oV1lqFtoaDen4tgg8hlao1TVZcMdY9LUtqppGJBftTFyKYp3H1P5pTekG9tog=s900-c-k-c0x00ffffff-no-rj",
   "banner": "https://yt3.googleusercontent.com/6_IYCMEMtoe0Q__Y2_zj7OKcLMKAO9UGQ8aCjGFh5-3XlnsPQBUApKWlK2iCM9InaG-mlW-rq7A=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
  },
- "checked": "2026-11-29 20:37 UTC",
+ "checked": "2026-11-30 06:54 UTC",
  "shorts_status": 200,
  "shorts": [
+  {
+   "id": "MijiOkvoVKQ",
+   "title": "POV: 31 days until New Year's Eve (sound ON) #shorts",
+   "views": "81 просмотр",
+   "a11y": "Воспроизвести короткое видео \"POV: 31 days until New Year's Eve (sound ON) #shorts, 81 просмотр\""
+  },
   {
    "id": "6TSl7E9VaYQ",
    "title": "Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr",
@@ -297,16 +303,17 @@
    "title": "Perast, Adriatic sea",
    "views": "8 просмотров",
    "a11y": "Воспроизвести короткое видео \"Perast, Adriatic sea, 8 просмотров\""
-  },
-  {
-   "id": "ThCzsN72sks",
-   "title": "Russian Spiderman",
-   "views": "121 просмотр",
-   "a11y": "Воспроизвести короткое видео \"Russian Spiderman, 121 просмотр\""
   }
  ],
  "rss_status": 200,
  "rss": [
+  {
+   "id": "MijiOkvoVKQ",
+   "published": "2026-11-29T22:40:21+00:00",
+   "title": "POV: 31 days until New Year's Eve (sound ON) #shorts",
+   "views": 81,
+   "desc": "The countdown is on. Turn the lights on and feel the December magic.\nSound ON for the full experience."
+  },
   {
    "id": "6TSl7E9VaYQ",
    "published": "2026-11-27T16:47:34+00:00",
@@ -318,7 +325,7 @@
    "id": "iEd3d9m7PlQ",
    "published": "2026-11-26T22:33:23+00:00",
    "title": "Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr",
-   "views": 3308,
+   "views": 3387,
    "desc": "Two glass Christmas ornaments — red and gold — each packed with 925 tiny colorful balls. They drop, shatter, and every ball spills across the floor. 🎄✨\n\nRed or Gold — which one would you pick? Comment below! 👇\n\nReal physics 3D simulation, every sound comes from a real impact.\n\n#christmas #christmasornaments #satisfying #oddlysatisfying #asmr #3d #simulation #shorts"
   },
   {
@@ -404,13 +411,6 @@
    "title": "Can 1 ball fill the CAT? 🐱 Wait for 100%… 😳 #shorts",
    "views": 3293,
    "desc": "1 ball. Every bounce = a new ball. Can they fill every corner of the cat — even the ears? 👀 Wait for 100%… something happens 😳\nWhich animal should we fill next? Comment below! 👇\n\n#satisfying #oddlysatisfying #physics #simulation #asmr #cat #shorts"
-  },
-  {
-   "id": "p46Y16_FUkM",
-   "published": "2026-11-15T10:28:50+00:00",
-   "title": "What are 1,189 balls drawing? 🤔 Guess before the end! #shorts",
-   "views": 1631,
-   "desc": "Every ball has its own spot. They bounce until they find it 👀 At what number did you guess the picture? Comment below 👇\n\n#satisfying #oddlysatisfying #physics #simulation #asmr #shorts"
   }
  ],
  "rss_tries": 1

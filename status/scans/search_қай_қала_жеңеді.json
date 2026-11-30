@@ -2,7 +2,7 @@
  "spec": "search:қай қала жеңеді",
  "url": "https://www.youtube.com/results?search_query=%D2%9B%D0%B0%D0%B9%20%D2%9B%D0%B0%D0%BB%D0%B0%20%D0%B6%D0%B5%D2%A3%D0%B5%D0%B4%D1%96",
  "status": 200,
- "checked": "2026-11-29 06:54 UTC",
+ "checked": "2026-11-30 06:54 UTC",
  "header": "",
  "items": [
   {
@@ -44,25 +44,6 @@
    ]
   },
   {
-   "id": "OzpFhsHuE7w",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №8 #shorts",
-   "views": 843,
-   "views_txt": "843 просмотра",
-   "age": "",
-   "length": "",
-   "channel": "Білесің бе?",
-   "handle": "@bilesin_be_kz",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": 37,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
    "id": "q7XVBQIaXsI",
    "kind": "short",
    "title": "Қай қала жеңеді? Какой город победит? 🏁 №12 #shorts",
@@ -80,6 +61,61 @@
    "tags": [
     "#shorts"
    ]
+  },
+  {
+   "id": "eKmQE1Udpew",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №7 #shorts",
+   "views": 1200,
+   "views_txt": "1,2 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Білесің бе?",
+   "handle": "@bilesin_be_kz",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": 37,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "aFKNU7fgEQw",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏆 Апта финалы · Финал недели #shorts",
+   "views": 116,
+   "views_txt": "116 просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Білесің бе?",
+   "handle": "@bilesin_be_kz",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": 37,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "4q8QRKJFi4M",
+   "kind": "video",
+   "title": "Nursultan Nazirbaev - Қай қала? (премьера песни) 2024",
+   "views": 12343691,
+   "views_txt": "12 343 691 просмотр",
+   "age": "2 г. назад",
+   "length": "2:33",
+   "channel": "Nursultan Nazirbaev",
+   "handle": "channel/UCHq-9AxqV8FDnAyNp29C3ww",
+   "channel_id": "UCHq-9AxqV8FDnAyNp29C3ww",
+   "snippet": "Nursultan Nazirbaev - Қай қала? Music: Азизбек Айтжанов Lyric: Рақымжан Рамазан Prod by: Оразалы Мақсутов Nursultan ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "k8aG0FvOetc",
@@ -101,21 +137,23 @@
    ]
   },
   {
-   "id": "4q8QRKJFi4M",
-   "kind": "video",
-   "title": "Nursultan Nazirbaev - Қай қала? (премьера песни) 2024",
-   "views": null,
-   "views_txt": "",
-   "age": "2 г. назад",
-   "length": "2:33",
-   "channel": "Nursultan Nazirbaev",
-   "handle": "@NursultanNazirbaev",
-   "channel_id": "UCHq-9AxqV8FDnAyNp29C3ww",
+   "id": "mmqU1Vwnnus",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №10 #shorts",
+   "views": 959,
+   "views_txt": "959 просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Білесің бе?",
+   "handle": "@bilesin_be_kz",
+   "channel_id": "",
    "snippet": "",
-   "channel_subs": 111000,
+   "channel_subs": 37,
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts"
+   ]
   },
   {
    "id": "kglKqAr-7t0",
@@ -142,25 +180,6 @@
    "title": "Қай қала жеңеді? Какой город победит? 🏁 №19 #shorts",
    "views": 263,
    "views_txt": "263 просмотра",
-   "age": "",
-   "length": "",
-   "channel": "Білесің бе?",
-   "handle": "@bilesin_be_kz",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": 37,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "tJTxK3oLLN8",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №9 #shorts",
-   "views": 1200,
-   "views_txt": "1,2 тыс. просмотров",
    "age": "",
    "length": "",
    "channel": "Білесің бе?",
@@ -239,11 +258,11 @@
    "tags": []
   },
   {
-   "id": "d1fuf-yOpcs",
+   "id": "je5mS00qzRE",
    "kind": "short",
-   "title": "Қай қала жеңеді? 🏁 Жарыс №1 | Какой город победит? #shorts",
-   "views": 1200,
-   "views_txt": "1,2 тыс. просмотров",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №18 #shorts",
+   "views": 672,
+   "views_txt": "672 просмотра",
    "age": "",
    "length": "",
    "channel": "Білесің бе?",
@@ -279,18 +298,35 @@
    ]
   },
   {
-   "id": "ceLErCbU9Ws",
+   "id": "d1fuf-yOpcs",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №3 #shorts",
-   "views": 1100,
-   "views_txt": "1,1 тыс. просмотров",
+   "title": "Қай қала жеңеді? 🏁 Жарыс №1 | Какой город победит? #shorts",
+   "views": 1200,
+   "views_txt": "1,2 тыс. просмотров",
    "age": "",
    "length": "",
-   "channel": "Білесің бе?",
-   "handle": "@bilesin_be_kz",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": 37,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "byZDsvyqHgM",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №13 #shorts",
+   "views": 1000,
+   "views_txt": "1 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -334,81 +370,37 @@
    ]
   },
   {
-   "id": "NMMhOQvvNAk",
+   "id": "cBcop7XcVng",
    "kind": "short",
-   "title": "1000 шарик! Талғар, Қызылорда, Ақтөбе… Қай қала жеңеді? Какой город победит? №20 #shorts",
-   "views": 1131,
-   "views_txt": "1,1 тыс. просмотров",
+   "title": "Талдықорған, Жезқазған, Қонаев… Қай қала жеңеді? Какой город победит? 🏁 №23 #shorts",
+   "views": 528,
+   "views_txt": "528 просмотров",
    "age": "",
    "length": "",
    "channel": "",
    "handle": "",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-11-26T13:01:49+00:00",
-   "channel_subs": 37,
-   "age_h": 65.87740249527778,
-   "per_day": 412,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#shorts"
    ]
   },
   {
-   "id": "ZoXOHh_Mh0s",
+   "id": "OyKA0eyS4LY",
    "kind": "short",
-   "title": "1000 шарик! Талғар, Ақтөбе, Алматы… Қай қала жеңеді? Какой город победит? №24 #shorts",
-   "views": 885,
-   "views_txt": "885 просмотров",
+   "title": "1000 шарик! Алматы, Ақтөбе, Шымкент… Қай қала жеңеді? Какой город победит? №14 #shorts",
+   "views": 983,
+   "views_txt": "983 просмотра",
    "age": "",
    "length": "",
    "channel": "",
    "handle": "",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-11-28T13:01:56+00:00",
-   "channel_subs": 37,
-   "age_h": 17.875458050833334,
-   "per_day": 1188,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "0DEp1kxQwQo",
-   "kind": "short",
-   "title": "1000 шарик! Астана, Жаркент, Алматы… Қай қала жеңеді? Какой город победит? №19 #shorts",
-   "views": 1012,
-   "views_txt": "1 тыс. просмотров",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-11-26T07:02:22+00:00",
-   "channel_subs": 37,
-   "age_h": 71.8682358286111,
-   "per_day": 337,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "Ji6c3pkTBbk",
-   "kind": "short",
-   "title": "1000 шарик! Алматы, Шымкент, Жаркент… Қай қала жеңеді? Какой город победит? №23 #shorts",
-   "views": 1018,
-   "views_txt": "1 тыс. просмотров",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-11-28T07:02:19+00:00",
-   "channel_subs": 37,
-   "age_h": 23.869069161944445,
-   "per_day": 1023,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#shorts"
    ]
@@ -432,29 +424,11 @@
    ]
   },
   {
-   "id": "bjKsVijtu4A",
+   "id": "BQI1jFjMU8M",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №14 #shorts",
-   "views": 949,
-   "views_txt": "949 просмотров",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "OyKA0eyS4LY",
-   "kind": "short",
-   "title": "1000 шарик! Алматы, Ақтөбе, Шымкент… Қай қала жеңеді? Какой город победит? №14 #shorts",
-   "views": 982,
-   "views_txt": "982 просмотра",
+   "title": "1000 шарик! Атырау, Өскемен, Шымкент… Қай қала жеңеді? Какой город победит? №12 #shorts",
+   "views": 1000,
+   "views_txt": "1 тыс. просмотров",
    "age": "",
    "length": "",
    "channel": "",
@@ -486,9 +460,27 @@
    ]
   },
   {
-   "id": "byZDsvyqHgM",
+   "id": "OzpFhsHuE7w",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №13 #shorts",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №8 #shorts",
+   "views": 843,
+   "views_txt": "843 просмотра",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "afGQSGdsk6o",
+   "kind": "short",
+   "title": "1000 шарик! Шымкент, Семей, Алматы… Қай қала жеңеді? Какой город победит? №16 #shorts",
    "views": 1000,
    "views_txt": "1 тыс. просмотров",
    "age": "",
