@@ -51,7 +51,9 @@ BUDGET = float(os.environ.get("DUB_BUDGET_MIN") or _TK.get("budget_min", 200))
 QRISE = float(os.environ.get("DUB_QRISE") or G.get("qrise", {}).get(LANG, 0) or 0)
 WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|wo|wer|wen|wem|wessen|warum|wieso|weshalb|wie|wann|welche[rsmn]?|woher|wohin)\b",
       "es": r"^(qué|dónde|quién|quiénes|por qué|cómo|cuándo|cuál|cuánto|adónde)\b", "pt": r"^(o que|que|onde|quem|por que|porque|como|quando|qual|quanto)\b",
-      "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel|combien)"}
+      "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel|combien)",
+      # 30.11 (Claude, Михаил: «хинди проверь»): в хинди вопросительное слово стоит где угодно, «क्या» в начале — частица вопроса «да/нет»
+      "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)"}
 
 
 def yesno(text):
@@ -60,7 +62,7 @@ def yesno(text):
     t = text.strip().rstrip("!").rstrip()
     if not t.endswith("?") or LANG not in WH:
         return False
-    last = re.split(r"(?<=[.!?])\s+", t)[-1].lower().strip("¿¡ ")
+    last = re.split(r"(?<=[.!?।])\s+", t)[-1].lower().strip("¿¡ ")
     last = re.sub(r"^(and|but|so|und|aber|y|pero|e|mas|et|mais)\s+", "", last)
     return not re.search(WH[LANG], last)
 if os.environ.get("DUB_SRC"):

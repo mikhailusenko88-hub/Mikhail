@@ -21,7 +21,7 @@ os.makedirs(os.path.join(OUT, "tmp"), exist_ok=True)
 REP = json.load(open(f"out_dub/{NAME}/report_{LANG}.json", encoding="utf-8"))
 WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|wo|wer|wen|wem|wessen|warum|wieso|weshalb|wie|wann|welche[rsmn]?|woher|wohin)\b",
       "es": r"^(¿)?(qué|dónde|quién|quiénes|por qué|cómo|cuándo|cuál|adónde)\b", "pt": r"^(o que|que|onde|quem|por que|porque|como|quando|qual)\b",
-      "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel)", "hi": r"$^", "ar": r"$^"}
+      "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel)", "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)", "ar": r"$^"}
 
 _mos = {}
 
