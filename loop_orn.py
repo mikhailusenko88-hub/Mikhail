@@ -3,7 +3,7 @@ python3 loop_orn.py out.mp4 pos.npz N A=a01,a02,… B=b01,… SW=s01 PA=pa1 PB=p
   A, B   — отрезки кадров 1…N шара A и шара B (рендер state=A / state=B), по порядку;
   SW     — отрезок волны смены цвета A → B на кадре N (sweep=K:N);
   PA, PB — повороты целого шара A и B в кадре 1 (spin=S:deg).
-Порядок: поворот A → A вперёд → волна → B назад (собирается) → поворот B → B вперёд → волна назад → A назад → (снова поворот A).
+Порядок: A вперёд → волна → B назад (собирается) → поворот B → B вперёд → волна назад → A назад → поворот A → (снова A вперёд).
 Звук: удары из pos.npz (sound3d), при сборке — тот же звук задом наперёд, на волне — перебор шкатулки."""
 import os
 import subprocess
@@ -37,8 +37,8 @@ SW = frames_of(KV["SW"], "S")
 PA = frames_of(KV["PA"], "PA")
 PB = frames_of(KV["PB"], "PB")
 assert len(A) == N and len(B) == N, (len(A), len(B), N)
-seq = PA + A + SW + B[::-1] + PB + B + SW[::-1] + A[::-1]
-parts = [("spin", len(PA)), ("fwd", N), ("sweep", len(SW)), ("rev", N), ("spin", len(PB)), ("fwd", N), ("sweep", len(SW)), ("rev", N)]
+seq = A + SW + B[::-1] + PB + B + SW[::-1] + A[::-1] + PA            # начинается с падения — удар уже на 0,5 с
+parts = [("fwd", N), ("sweep", len(SW)), ("rev", N), ("spin", len(PB)), ("fwd", N), ("sweep", len(SW)), ("rev", N), ("spin", len(PA))]
 sd = os.path.join(tmp, "seq")
 os.makedirs(sd)
 for i, p in enumerate(seq):
@@ -87,6 +87,8 @@ for kind, nf in parts:
         put(sfx, t)
     elif kind == "rev":                               # сборка — звук удара задом наперёд, чуть тише
         put(0.7 * sfx[::-1], t)
+    elif kind == "spin":                              # поворот целого шара — тихий звон
+        put(tine(440 * 2 ** ((84 - 69) / 12), 0.05, 1.2), t + 0.05, pan=0.3)
     elif kind == "sweep":                             # волна цвета — восходящий перебор шкатулки
         notes = [72, 76, 79, 84, 88, 91, 96] if k_sw == 0 else [74, 77, 81, 86, 89, 93, 98]
         for j, m in enumerate(notes):
