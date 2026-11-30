@@ -1,2 +1,2 @@
-# Shorts 42b — ср 02.12 10:30 (Shorts в будни 10:30)
-short 42b 42 2026-12-02T10:30 --again
+# обложка 42b — k30 со смехом
+thumb PMK1caChN9I 42 --file=covers/42/cover_k30.jpg
