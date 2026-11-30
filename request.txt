@@ -1,5 +1,2 @@
-# 29.11 12:41 UTC проверка: серия 39 через ~12,5 ч, Flagball день и длинное, лайки 38 и 39
-@cartoon_friend3
-@FlagballArenaTV
-info:3U-NlUBrul4
-info:kLap1CYx4bs
+# 30.11 06:55 UTC полный сбор (daily 06:23 не пришёл)
+all
