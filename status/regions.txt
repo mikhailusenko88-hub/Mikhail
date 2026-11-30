@@ -1,5 +1,5 @@
-Проверка: 2026-11-30 20:43 МСК
-Проб Globalping всего: 5659, в России: 172
+Проверка: 2026-11-30 20:49 МСК
+Проб Globalping всего: 5657, в России: 172
   1× Ilanskiy — Rostelecom
   1× Irkutsk — BaikalWestCom
   1× Kazan — Alex Group
@@ -114,46 +114,83 @@
 Городов: 29, запрашиваю до 48 проб
 
 === Результат по точкам (регион — сеть: вход :22 | вход :443 | выход :22)
-Ilanskiy (Eastern Europe) — Rostelecom AS12389: ОК 95 мс | ОК 93 мс | НЕТ
-Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 31 мс | ОК 28 мс | НЕТ
-Moscow (Eastern Europe) — AI DATACENTER AS204997: — | — | НЕТ
-Moscow (Eastern Europe) — AI DATACENTER AS205090: ОК 21 мс | — | —
-Moscow (Eastern Europe) — ARGOTEL AS RU AS208427: — | ОК 21 мс | НЕТ
-Moscow (Eastern Europe) — Aeza Group AS216246: ОК 33 мс | ОК 31 мс | НЕТ
-Moscow (Eastern Europe) — Alex Group AS212165: — | ОК 19 мс | —
-Moscow (Eastern Europe) — Cloud.ru AS208677: ОК 25 мс | — | —
-Moscow (Eastern Europe) — ER-Telecom Holding AS25446: ОК 24 мс | ОК 25 мс | НЕТ
-Moscow (Eastern Europe) — EuroByte AS210079: — | ОК 39 мс | НЕТ
-Moscow (Eastern Europe) — FIRST SERVER AS50113: ОК 22 мс | ОК 33 мс | —
-Moscow (Eastern Europe) — HOSTKEY AS50867: ОК 21 мс | ОК 22 мс | НЕТ
-Moscow (Eastern Europe) — Hosting technology AS48282: ОК 36 мс | ОК 40 мс | НЕТ
-Moscow (Eastern Europe) — IOT AS29182: ОК 20 мс | — | —
-Moscow (Eastern Europe) — Ilia Baikov AS41745: ОК 22 мс | ОК 27 мс | НЕТ
-Moscow (Eastern Europe) — LIGHT NODE AS154177: — | — | НЕТ
-Moscow (Eastern Europe) — Mediasoft ekspert AS48347: ОК 362 мс | ОК 23 мс | НЕТ
-Moscow (Eastern Europe) — OJSC National Cable Networks AS42610: — | ОК 23 мс | —
-Moscow (Eastern Europe) — QWARTA AS50214: — | — | НЕТ
+Ilanskiy (Eastern Europe) — Rostelecom AS12389: ОК 91 мс | ОК 91 мс | НЕТ
+Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 41 мс | ОК 35 мс | НЕТ
+Moscow (Eastern Europe) — AI DATACENTER AS204997: — | ОК 23 мс | —
+Moscow (Eastern Europe) — AI DATACENTER AS205090: ОК 24 мс | — | НЕТ
+Moscow (Eastern Europe) — Alex Group AS212165: — | ОК 19 мс | НЕТ
+Moscow (Eastern Europe) — Cloud.ru AS208677: ОК 22 мс | ОК 26 мс | —
+Moscow (Eastern Europe) — Datacheap AS16262: ОК 21 мс | — | —
+Moscow (Eastern Europe) — ER-Telecom Holding AS25446: ОК 25 мс | ОК 24 мс | НЕТ
+Moscow (Eastern Europe) — EuroByte AS210079: ОК 40 мс | ОК 39 мс | НЕТ
+Moscow (Eastern Europe) — HOSTKEY AS50867: ОК 21 мс | ОК 21 мс | НЕТ
+Moscow (Eastern Europe) — Hosting technology AS48282: ОК 51 мс | ОК 35 мс | НЕТ
+Moscow (Eastern Europe) — IOT AS29182: — | ОК 20 мс | НЕТ
+Moscow (Eastern Europe) — Ilia Baikov AS41745: ОК 22 мс | ОК 22 мс | НЕТ
+Moscow (Eastern Europe) — LIGHT NODE AS154177: ОК 41 мс | — | —
+Moscow (Eastern Europe) — Mediasoft ekspert AS48347: ОК 359 мс | ОК 23 мс | НЕТ
+Moscow (Eastern Europe) — OJSC National Cable Networks AS42610: ОК 22 мс | — | НЕТ
+Moscow (Eastern Europe) — OKB PROGRESS AS39238: — | — | НЕТ
 Moscow (Eastern Europe) — SERV.HOST GROUP AS207957: ОК 21 мс | ОК 21 мс | НЕТ
-Moscow (Eastern Europe) — Selectel AS50340: ОК 19 мс | ОК 20 мс | НЕТ
-Moscow (Eastern Europe) — TIME-HOST AS212913: ОК 30 мс | — | —
+Moscow (Eastern Europe) — Selectel AS50340: ОК 18 мс | ОК 53 мс | НЕТ
+Moscow (Eastern Europe) — TIME-HOST AS212913: — | ОК 362 мс | —
 Moscow (Eastern Europe) — Timeweb AS9123: ОК 20 мс | ОК 21 мс | НЕТ
-Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 24 мс | ОК 34 мс | НЕТ
-Penza (Eastern Europe) — ER-Telecom Holding AS41754: ОК 41 мс | ОК 46 мс | НЕТ
-Saint Petersburg (Eastern Europe) — Alex Group AS212165: ОК 12 мс | ОК 13 мс | НЕТ
-Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 47 мс | ОК 26 мс | НЕТ
+Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 20 мс | ОК 39 мс | НЕТ
+Penza (Eastern Europe) — ER-Telecom Holding AS41754: ОК 67 мс | ОК 41 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Alex Group AS212165: ОК 12 мс | ОК 12 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 40 мс | ОК 31 мс | НЕТ
 Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 12 мс | ОК 12 мс | НЕТ
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: ОК 35 мс | ОК 36 мс | НЕТ
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: ОК 34 мс | ОК 37 мс | НЕТ
-Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 9 мс | ОК 8 мс | НЕТ
-Saint Petersburg (Eastern Europe) — Miran AS41722: ОК 12 мс | ОК 12 мс | НЕТ
-Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: ОК 21 мс | ОК 27 мс | НЕТ
-Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 12 мс | ОК 13 мс | НЕТ
-Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 21 мс | ОК 45 мс | НЕТ
-Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 17 мс | ОК 23 мс | НЕТ
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: ОК 37 мс | ОК 35 мс | НЕТ
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: ОК 34 мс | ОК 34 мс | НЕТ
+Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс | ОК 8 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Miran AS41722: ОК 13 мс | ОК 13 мс | НЕТ
+Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: ОК 22 мс | ОК 36 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 13 мс | ОК 13 мс | НЕТ
+Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 36 мс | ОК 22 мс | НЕТ
+Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 22 мс | ОК 14 мс | НЕТ
 Saint Petersburg (Eastern Europe) — SkyNET AS35807: ОК 13 мс | ОК 13 мс | НЕТ
 Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс | ОК 12 мс | НЕТ
-Saint Petersburg (Eastern Europe) — VPS AS200487: ОК 36 мс | ОК 35 мс | НЕТ
-Tula (Eastern Europe) — ER-Telecom Holding AS52207: ОК 25 мс | ОК 27 мс | НЕТ
-Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 41 мс | ОК 39 мс | НЕТ
+Saint Petersburg (Eastern Europe) — VPS AS200487: ОК 35 мс | ОК 36 мс | НЕТ
+Tula (Eastern Europe) — ER-Telecom Holding AS52207: ОК 25 мс | ОК 25 мс | НЕТ
+Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 44 мс | ОК 43 мс | НЕТ
 
-Точек, откуда НАШ сервер открывается: 38 из 41
+Точек, откуда НАШ сервер открывается: 38 из 39
+
+=== Данные после соединения (http): вход :22 (SSH) | вход :443 (XRay)
+Ilanskiy — Rostelecom AS12389: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (214 мс) | код 301 (313 мс)
+Kostroma — Rostelecom AS12389: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (151 мс) | код 301 (209 мс)
+Moscow — Aeza Group AS216246: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (170 мс) | —
+Moscow — Alex Group AS212165: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (151 мс) | код 301 (118 мс)
+Moscow — Cloud.ru AS208677: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (156 мс) | код 301 (140 мс)
+Moscow — ER-Telecom Holding AS25446: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (141 мс) | код 301 (158 мс)
+Moscow — EuroByte AS210079: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (179 мс) | код 301 (196 мс)
+Moscow — HOSTKEY AS50867: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (140 мс) | код 301 (133 мс)
+Moscow — Hosting technology AS48282: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (56 мс) | код 301 (232 мс)
+Moscow — IOT AS29182: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (117 мс) | —
+Moscow — Ilia Baikov AS41745: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (162 мс) | —
+Moscow — Mediasoft ekspert AS48347: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (94 мс) | код 301 (122 мс)
+Moscow — OJSC National Cable Networks AS42610: — | код 301 (131 мс)
+Moscow — OKB PROGRESS AS39238: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (156 мс) | код 301 (162 мс)
+Moscow — QWARTA AS50214: — | код 301 (130 мс)
+Moscow — SERV.HOST GROUP AS207957: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (133 мс) | код 301 (133 мс)
+Moscow — Selectel AS50340: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (277 мс) | код 301 (110 мс)
+Moscow — TIME-HOST AS212913: — | код 301 (134 мс)
+Moscow — Timeweb AS9123: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (92 мс) | код 301 (117 мс)
+Moscow — Yandex.Cloud AS200350: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (134 мс) | код 301 (126 мс)
+Penza — ER-Telecom Holding AS41754: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (183 мс) | код 301 (223 мс)
+Saint Petersburg — Alex Group AS212165: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (79 мс) | код 301 (92 мс)
+Saint Petersburg — Citytelecom AS28762: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (132 мс) | код 301 (251 мс)
+Saint Petersburg — EDIS AS57169: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (95 мс) | код 301 (94 мс)
+Saint Petersburg — ER-Telecom Holding AS41733: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (114 мс) | код 301 (185 мс)
+Saint Petersburg — ER-Telecom Holding AS51570: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (123 мс) | код 301 (188 мс)
+Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO AS215730: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (88 мс) | код 301 (77 мс)
+Saint Petersburg — Miran AS41722: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (99 мс) | код 301 (96 мс)
+Saint Petersburg — New Hosting Technologies AS216334: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (194 мс) | код 301 (165 мс)
+Saint Petersburg — Petersburg Internet Network AS216368: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (98 мс) | код 301 (117 мс)
+Saint Petersburg — SPRINTHOST.RU AS35278: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (694 мс) | код 301 (136 мс)
+Saint Petersburg — Selectel AS49505: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (146 мс) | код 301 (141 мс)
+Saint Petersburg — SkyNET AS35807: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (66 мс) | код 301 (103 мс)
+Saint Petersburg — VEESP AS43317: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (94 мс) | код 301 (92 мс)
+Saint Petersburg — VPS AS200487: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (139 мс) | код 301 (198 мс)
+Tula — ER-Telecom Holding AS52207: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (145 мс) | код 301 (152 мс)
+Yoshkar-Ola — Rostelecom AS12389: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (120 мс) | код 301 (220 мс)
