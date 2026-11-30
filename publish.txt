@@ -1,2 +1,2 @@
-# старые закрытые копии 41b (новая 41c gMOUtnaFbMo с таймером)
-delete --dry 86Rsz0cOm4I eUkvsIvS2ho
+# удалить закрытые копии 41b (двойники gMOUtnaFbMo и 7iOil55C5UI с таймером)
+delete 86Rsz0cOm4I eUkvsIvS2ho
