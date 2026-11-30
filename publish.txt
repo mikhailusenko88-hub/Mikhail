@@ -1,2 +1,2 @@
-# Shorts 42b снять (новый — от 42c)
-cancel LFlzU3e54LA
+# Shorts 42c — ср 02.12 10:30
+short 42c 42 2026-12-02T10:30 --again
