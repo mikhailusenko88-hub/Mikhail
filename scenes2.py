@@ -139,7 +139,7 @@ def scene_house():
     root.rotation_euler = (0, 0, 0)
     bauble(-0.235, -0.11, 0.021, 'C7202F'); bauble(0.255, -0.08, 0.018, 'D8B25A'); bauble(-0.17, -0.2, 0.015, '1F4E9C')
     lights(1.1, 0.08)
-    camera((0.0, -0.04, 0.09), 26, -8, 1.0)
+    camera((0.0, -0.04, 0.09), 26, -8, 0.93)
 
 # =============================================================== Подарок: чемоданчик
 def scene_suitcase():
@@ -194,7 +194,7 @@ def ellipsoid(name, rx, ry, rz, loc, mat, seg=48, rings=32):
     bpy.ops.object.shade_smooth(); ob.data.materials.append(mat); return ob
 
 def scene_sheep():
-    world(); backdrop(A.get('bg', 'E7E9EE'))
+    world(); backdrop(A.get('bg', 'EFE3D6'))
     rx, ry, rz = 0.105, 0.09, 0.115
     zc = 0.8 * rz
     fleece_m, fb = principled('fleece', srgb('FBF7F0'), 0.9, **{'Sheen Weight': 0.6, 'Sheen Roughness': 0.5, 'Subsurface Weight': 0.15, 'Subsurface Radius': (0.004, 0.003, 0.003)})
@@ -240,18 +240,16 @@ def scene_sheep():
     legm = plain('leg', 'A98E73', 0.8, **{'Sheen Weight': 0.6})
     for x, y in ((-0.055, -0.065), (0.055, -0.065), (-0.06, 0.05), (0.06, 0.05)):
         ellipsoid('leg', 0.024, 0.028, 0.02, (x, y, 0.016), legm, 24, 16)
-    # шарф
-    szz = zc - 0.006
+    # атласная ленточка на шее и бант
+    szz = zc - 0.004
     kz = math.sqrt(max(0.0, 1 - ((szz - zc) / rz) ** 2))
-    bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.085, major_segments=96, minor_segments=24, location=(0, 0, szz))
-    sc_ = bpy.context.active_object; sc_.scale = (rx * kz + 0.011, ry * kz + 0.011, 0.27); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); bpy.ops.object.shade_smooth()
-    knit, kb = principled('knit', srgb('A8121F'), 0.85, **{'Sheen Weight': 0.15})
-    nt = knit.node_tree; w = nt.nodes.new('ShaderNodeTexWave'); w.inputs['Scale'].default_value = 60; w.bands_direction = 'Z'
-    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.5; nt.links.new(w.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], kb.inputs['Normal'])
-    sc_.data.materials.append(knit)
-    for i, (dx, rot) in enumerate(((0.05, 8), (0.066, -5))):
-        tl = cuboid('tail', 0.018, 0.006, 0.07, (dx, -ry * 0.88 - 0.008, szz - 0.04), knit, bevel=0.002)
-        tl.rotation_euler = (R(-14), R(rot), 0)
+    bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.05, major_segments=128, minor_segments=16, location=(0, 0, szz))
+    rb = bpy.context.active_object; rb.scale = (rx * kz + 0.010, ry * kz + 0.010, 0.13)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); bpy.ops.object.shade_smooth()
+    rib = satin('neckrib', 'C8202F'); rb.data.materials.append(rib)
+    broot = bpy.data.objects.new('bowroot', None); link(broot)
+    for o in bow(rib, 1.25): o.parent = broot
+    broot.location = (0.052, -ry * kz - 0.006, szz + 0.004); broot.rotation_euler = (R(-78), R(-16), R(-22))
     # молния у горловины
     bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.06, major_segments=96, minor_segments=12, location=(0, 0, zc + rz * 0.8 + 0.002))
     zp = bpy.context.active_object; zp.scale = (rx * 0.6, ry * 0.6, 0.12); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); bpy.ops.object.shade_smooth()
@@ -328,7 +326,7 @@ def scene_candy():
     candy(0.0, -0.045, -3, 'pat_blue', 'Артём', 'FFFFFF')
     bauble(-0.25, -0.06, 0.022, 'D8B25A'); bauble(0.25, -0.05, 0.02, 'C7202F')
     lights(1.25, 0.03)
-    camera((0.0, 0.025, 0.035), 42, -6, 1.02)
+    camera((0.0, 0.02, 0.035), 42, -6, 1.0)
 
 {'house': scene_house, 'suitcase': scene_suitcase, 'sheep': scene_sheep, 'candy': scene_candy}[BOX]()
 sc.frame_set(1)

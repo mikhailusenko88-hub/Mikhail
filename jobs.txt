@@ -1,3 +1,4 @@
-t3_house box=house res=640x640 samples=32 noise=0.1 ev=-0.4
-t3_sheep box=sheep res=640x640 samples=32 noise=0.1 ev=-0.45
-t3_candy box=candy res=800x600 samples=32 noise=0.1 ev=-0.4
+t4_sheep box=sheep res=640x640 samples=32 noise=0.1 ev=-0.45
+f2_house box=house res=1600x1600 samples=160 noise=0.03 ev=-0.4
+f2_suitcase box=suitcase res=1600x1600 samples=160 noise=0.03 ev=-0.4
+f2_candy box=candy res=1600x1600 samples=160 noise=0.03 ev=-0.4
