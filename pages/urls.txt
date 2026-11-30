@@ -1,2 +1,7 @@
-https://crm.nashdekor.ru/api/outbox/status/45c17464-d81f-43da-b951-5494fedc071a
-https://crm.nashdekor.ru/api/outbox/status/48d8c31c-b514-41d0-b33e-8e366ae36a16
+https://rutube.ru/api/profile/user/82826859/
+https://rutube.ru/api/video/person/82826859/?page=1&limit=10
+https://rutube.ru/api/video/person/82826859/?page=2&limit=10
+https://rutube.ru/api/video/person/82826859/?page=3&limit=10
+https://rutube.ru/api/video/person/82826859/?page=4&limit=10
+https://rutube.ru/api/video/person/82826859/?page=5&limit=10
+https://rutube.ru/api/video/person/82826859/?page=6&limit=10
