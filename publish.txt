@@ -1,2 +1,2 @@
-# 30.11 — Shorts 41c через час после серии
-short 41c 41 2026-12-01T10:30 --again
+# 30.11 — обложка «крупно, со смехом» новой 41
+thumb gMOUtnaFbMo 41 --file=covers/41/cover_k30.jpg
