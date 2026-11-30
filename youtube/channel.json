@@ -1,20 +1,68 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "67",
- "videos": "71",
+ "subs": "71",
+ "videos": "73",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 46
+   "n": 47
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 56
+   "n": 57
   }
  ],
  "last": [
+  {
+   "id": "DplvBw_v7lQ",
+   "title": "Санки едут сами?! 🐱 Кот Барсик | 40 серия #shorts",
+   "published": "2026-11-30T07:30:17Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT26S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "9WkWQUeXjCk",
+   "title": "🛷 САНКИ ЕДУТ САМИ?! Секрет горки | Кот Барсик | Новая серия 40",
+   "published": "2026-11-30T06:30:12Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M30S",
+   "views": 1,
+   "likes": 1
+  },
+  {
+   "id": "vTlTn6e7JxY",
+   "title": "Почему рано темнеет?! 🐱 Кот Барсик | 42 серия #shorts",
+   "published": "2026-11-29T09:10:38Z",
+   "privacy": "private",
+   "publishAt": "2026-12-02T07:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT26S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "hXkqKvByoe0",
+   "title": "🌙 ПОЧЕМУ РАНО ТЕМНЕЕТ?! Секрет зимнего солнца | Кот Барсик | Новая серия 42",
+   "published": "2026-11-29T09:09:53Z",
+   "privacy": "private",
+   "publishAt": "2026-12-02T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M29S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "WYEunfcK7QI",
    "title": "Почему у снежинки лучики?! 🐱 Кот Барсик | 39 серия #shorts",
@@ -24,7 +72,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT24S",
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   {
@@ -36,8 +84,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M15S",
-   "views": 519,
-   "likes": 2
+   "views": 2127,
+   "likes": 4
   },
   {
    "id": "rTKjyRowWIE",
@@ -48,7 +96,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28M56S",
-   "views": 232,
+   "views": 347,
    "likes": 0
   },
   {
@@ -84,7 +132,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT27S",
-   "views": 3,
+   "views": 2,
    "likes": 0
   },
   {
@@ -96,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M38S",
-   "views": 904,
+   "views": 1440,
    "likes": 5
   },
   {
@@ -108,32 +156,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 4,
+   "views": 13,
    "likes": 1
-  },
-  {
-   "id": "DplvBw_v7lQ",
-   "title": "Санки едут сами?! 🐱 Кот Барсик | 40 серия #shorts",
-   "published": "2026-11-27T11:27:58Z",
-   "privacy": "private",
-   "publishAt": "2026-11-30T07:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT26S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "9WkWQUeXjCk",
-   "title": "🛷 САНКИ ЕДУТ САМИ?! Секрет горки | Кот Барсик | Новая серия 40",
-   "published": "2026-11-27T11:06:10Z",
-   "privacy": "private",
-   "publishAt": "2026-11-30T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M30S",
-   "views": 0,
-   "likes": 0
   },
   {
    "id": "mo1ZnkhjVYI",
@@ -144,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M56S",
-   "views": 1565,
+   "views": 1684,
    "likes": 2
   },
   {
@@ -156,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 11,
+   "views": 17,
    "likes": 1
   },
   {
@@ -168,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M42S",
-   "views": 1956,
+   "views": 1964,
    "likes": 5
   },
   {
@@ -192,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT6M6S",
-   "views": 1977,
+   "views": 1981,
    "likes": 4
   },
   {
@@ -204,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 19,
+   "views": 18,
    "likes": 2
   },
   {
@@ -216,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M49S",
-   "views": 2765,
+   "views": 2772,
    "likes": 7
   },
   {
@@ -228,32 +252,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 50,
-   "likes": 1
-  },
-  {
-   "id": "SCE7JcQNMAM",
-   "title": "🌲 ШИШКА ЗНАЕТ ПОГОДУ?! Лесной секрет | Кот Барсик | Новая серия 33",
-   "published": "2026-11-23T12:30:22Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT5M48S",
-   "views": 638,
-   "likes": 0
-  },
-  {
-   "id": "ko1NB7Hx32Q",
-   "title": "🐱 КОТ БАРСИК — 5 серий подряд! Лодка, зеркало, жёлудь, Луна и лужа | Мультики для детей",
-   "published": "2026-11-22T08:30:39Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT29M47S",
-   "views": 2138,
-   "likes": 3
+   "views": 82,
+   "likes": 2
   }
  ]
 }
