@@ -55,3 +55,33 @@ for key in sorted(rows):
     if a.startswith("ОК") or b.startswith("ОК"): yes += 1
     print(f"{key}: {a} | {b} | {c}")
 print(f"\nТочек, откуда НАШ сервер открывается: {yes} из {len(rows)}")
+
+# 30.11.2026: режим «mode: http» в regions.txt — проверка, идут ли ДАННЫЕ после соединения (а не только рукопожатие TCP).
+# На порт 22 шлём HTTP-запрос: SSH отвечает своим баннером → ошибка разбора («Parse/Expected HTTP») = данные дошли;
+# «Timeout» = соединение открылось, но данные режут (так выглядит «заморозка» TCP у провайдера).
+if any(l.strip().lower().startswith("mode: http") for l in open("regions.txt", encoding="utf-8")):
+    HT = [("206.168.213.210", 22, "HTTP", "вход :22 (SSH)"), ("206.168.213.210", 443, "HTTPS", "вход :443 (XRay)")]
+    hrows = collections.defaultdict(dict)
+    for ip, port, proto, name in HT:
+        try:
+            m = req(API + "/measurements", {"type": "http", "target": ip, "locations": LOC,
+                    "measurementOptions": {"port": port, "protocol": proto, "request": {"method": "GET", "path": "/"}}})
+        except urllib.error.HTTPError as e:
+            print(f"{name}: http не запустился ({e}) {e.read().decode()[:400]}"); continue
+        except Exception as e:
+            print(f"{name}: http не запустился ({e})"); continue
+        for _ in range(40):
+            time.sleep(3)
+            res = req(f'{API}/measurements/{m["id"]}')
+            if res["status"] != "in-progress":
+                break
+        for r in res.get("results", []):
+            p = r["probe"]; key = f'{p.get("city","?")} — {p.get("network","?")} AS{p.get("asn","")}'
+            rr = r["result"]; code = rr.get("statusCode"); raw = (rr.get("rawOutput") or "").replace("\n", " ")[:70]
+            t = (rr.get("timings") or {}).get("total")
+            hrows[key][name] = f"код {code}" if code else (raw or rr.get("status", "?"))
+            if t: hrows[key][name] += f" ({t} мс)"
+        time.sleep(2)
+    print("\n=== Данные после соединения (http): " + " | ".join(h[3] for h in HT))
+    for key in sorted(hrows):
+        print(f"{key}: " + " | ".join(hrows[key].get(h[3], "—") for h in HT))
