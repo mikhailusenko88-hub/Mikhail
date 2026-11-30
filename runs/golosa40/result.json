@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "err": null,
+ "start": {
+  "ok": true,
+  "series": "Кот Барсик",
+  "episode": 98,
+  "title": "Ударения Рона",
+  "scenes": 5,
+  "errors": [],
+  "unknownWords": [],
+  "unknownObjects": [],
+  "unknownNames": [],
+  "probe": [
+   "Ронни: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.3,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Роня: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Ронька: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Филя: НЕ ПРИМЕНЁН (нет героя)",
+   "Топа: НЕ ПРИМЕНЁН (нет героя)",
+   "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+   "Пик: НЕ ПРИМЕНЁН (нет героя)"
+  ]
+ },
+ "video": {
+  "name": "Кот Барсик - 98. Ударения Рона",
+  "path": "video/Кот Барсик - 98. Ударения Рона.mp4",
+  "frames": 7503,
+  "sec": 616,
+  "ok": true,
+  "err": ""
+ },
+ "card": {
+  "status": "built",
+  "dur": 300.09999999999997,
+  "video": "video/Кот Барсик - 98. Ударения Рона.mp4",
+  "voiceFb": 0,
+  "made": {
+   "app": "студия",
+   "ver": "ddcb405",
+   "intro": "after",
+   "open": "new",
+   "q": "hq",
+   "at": 58.8,
+   "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+  },
+  "perf": {
+   "r": 10,
+   "e": 63,
+   "b": 7,
+   "w": 1,
+   "n": 7500,
+   "at": 7500,
+   "pipe": true
+  }
+ },
+ "stat": {
+  "tts": 0,
+  "ttsFail": 0,
+  "voice": 86,
+  "voiceFail": 0,
+  "voiceSec": 50,
+  "ttsSec": 0,
+  "frames": 7503,
+  "dialogs": [],
+  "errors": [],
+  "stages": [],
+  "lufs_in": -19.1,
+  "lufs_out": -15.1,
+  "gain_db": 4.1
+ },
+ "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+ "total_sec": 1113,
+ "mode": "как в кино",
+ "res": 1080,
+ "fps": 25
+}
