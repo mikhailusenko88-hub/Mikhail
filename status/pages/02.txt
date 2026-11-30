@@ -1,7 +1,1143 @@
-URL: https://www.lsr.ru/spb/
-КОД: ошибка: <urlopen error timed out>
+URL: https://mtrl.io/
+КОД: 200
 ЗАГОЛОВКИ:
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+Content-Security-Policy: frame-ancestors 'self'
+Content-Type: text/html; charset=utf-8
+Date: Mon, 30 Nov 2026 05:53:28 GMT
+Link: </_next/static/media/0069d14c43d1997c-s.p.380f-mwhk0aej.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/325b8707bd86f089-s.p.02m2p-env-7db.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Nextjs-Postponed: 1
+X-Nextjs-Stale-Time: 300
+Connection: close
+Transfer-Encoding: chunked
 
-
+mtrl — кураторская платформа локальных брендов для дизайнеров интерьера 
+ Товары Бренды Материалы Магазины Статьи Бизнесу Помощь 
+ Товары Товары 
+ Бренды Бренды 
+ Материалы Материалы 
+ Магазины Магазины 
+ Статьи Статьи 
+ Бизнесу 
+ Помощь Помощь 
+ Все товары Аксессуары Все товары Аксессуары 
+ Аксессуары для ванной 
+ Хранение 
+ Ароматы для дома Все товары Ароматы для дома 
+ Ароматические диффузоры 
+ Ароматические свечи 
+ Подставки для благовоний 
+ Двери и перегородки Все товары Двери и перегородки 
+ Межкомнатные двери 
+ Декор Все товары Декор 
+ Арт-объекты 
+ Вазы 
+ Венки 
+ Гирлянды 
+ Горшки 
+ Декоративные свечи 
+ Декоративные тарелки 
+ Елочные игрушки 
+ Зеркала 
+ Интерьерные игрушки 
+ Панно 
+ Подсвечники 
+ Часы 
+ Дети Все товары Дети 
+ Детская мебель 
+ Детская посуда 
+ Детские зеркала 
+ Детские игрушки 
+ Детские ковры 
+ Детские матрасы 
+ Детские мобили 
+ Детские обои 
+ Детские светильники 
+ Детский декор 
+ Детский текстиль 
+ Игровые коврики 
+ Развивающие тренажёры 
+ Камины и печи Все товары Камины и печи 
+ Облицовка для печей и каминов 
+ Кухня Все товары Кухня 
+ Кухонная мебель 
+ Столешницы для кухни 
+ Мебель Все товары Мебель 
+ Диваны 
+ Кресла 
+ Кровати 
+ Крючки и вешалки 
+ Полки и стеллажи 
+ Системы хранения 
+ Столы 
+ Стулья 
+ Уличная мебель 
+ Ширмы 
+ Обои Все товары Обои 
+ Флизелиновые обои 
+ Отделочные материалы Все товары Отделочные материалы 
+ Акустические материалы 
+ Декоративные панели 
+ Листовые материалы 
+ Стеклоблоки 
+ Плитка Все товары Плитка 
+ Бордюры 
+ Изразцовая плитка 
+ Керамическая плитка 
+ Мозаика 
+ Посуда Все товары Посуда 
+ Бокалы 
+ Боулы 
+ Заварочные чайники 
+ Кружки 
+ Миски 
+ Пашотницы 
+ Пиалы 
+ Подносы 
+ Предметы сервировки 
+ Разделочные доски 
+ Салатники 
+ Сервизы 
+ Стаканы 
+ Тарелки 
+ Чашки 
+ Сантехника Все товары Сантехника 
+ Раковины 
+ Свет Все товары Свет 
+ Напольные светильники 
+ Настенные светильники 
+ Настольные лампы 
+ Ночники 
+ Подвесные светильники 
+ Потолочные светильники 
+ Текстиль Все товары Текстиль 
+ Гобелены 
+ Декоративные подушки 
+ Ковры 
+ Пледы 
+ Покрывала 
+ Постельное белье 
+ Текстиль для ванной 
+ Текстиль для кухни 
+ Фурнитура Все товары Фурнитура 
+ Мебельные ручки 
+ Все бренды Аксессуары Все бренды Аксессуары 
+ Аксессуары для ванной 
+ Аксессуары для животных 
+ Хранение 
+ Ароматы для дома Все бренды Ароматы для дома 
+ Ароматические диффузоры 
+ Ароматические саше 
+ Ароматические свечи 
+ Благовония 
+ Интерьерные спреи 
+ Подставки для благовоний 
+ Благоустройство Все бренды Благоустройство 
+ Детские площадки 
+ Малые архитектурные формы 
+ Площадки для выгула собак 
+ Скейт-парки 
+ Бытовая техника Все бренды Бытовая техника 
+ Кухонная техника 
+ Фильтры для воды 
+ Двери и перегородки Все бренды Двери и перегородки 
+ Входные двери 
+ Межкомнатные двери 
+ Перегородки 
+ Декор Все бренды Декор 
+ Арт-объекты 
+ Вазы 
+ Венки 
+ Гирлянды 
+ Горшки 
+ Декоративные свечи 
+ Декоративные тарелки 
+ Елочные игрушки 
+ Зеркала 
+ Интерьерные игрушки 
+ Мобили 
+ Панно 
+ Подсвечники 
+ Постеры 
+ Часы 
+ Дети Все бренды Дети 
+ Детская мебель 
+ Детская посуда 
+ Детские зеркала 
+ Детские игрушки 
+ Детские ковры 
+ Детские матрасы 
+ Детские мобили 
+ Детские обои 
+ Детские светильники 
+ Детский декор 
+ Детский текстиль 
+ Игровые коврики 
+ Развивающие тренажёры 
+ Инженерия Все бренды Инженерия 
+ Вентиляционные решётки 
+ Радиаторы отопления 
+ Камины и печи Все бренды Камины и печи 
+ Камины 
+ Облицовка для печей и каминов 
+ Печи 
+ Краска Все бренды Краска 
+ Декоративная штукатурка 
+ Краска для дерева 
+ Краска для металла 
+ Краска для стен 
+ Лаки и масла для дерева 
+ Фасадная краска 
+ Кухня Все бренды Кухня 
+ Кухонная мебель 
+ Мойки 
+ Смесители для кухни 
+ Столешницы для кухни 
+ Фасады для кухни 
+ Ландшафт Все бренды Ландшафт 
+ Вазоны 
+ Перголы 
+ Саженцы 
+ Террасная доска 
+ Тротуарная плитка 
+ Мебель Все бренды Мебель 
+ Диваны 
+ Кресла 
+ Кровати 
+ Крючки и вешалки 
+ Офисная мебель 
+ Полки и стеллажи 
+ Системы хранения 
+ Стеновые панели 
+ Стойки 
+ Столы 
+ Стулья 
+ Торговое оборудование 
+ Уличная мебель 
+ Ширмы 
+ Напольные покрытия Все бренды Напольные покрытия 
+ Инженерная доска 
+ Кварцвинил 
+ Кварцевый паркет 
+ Ламинат 
+ Линолеум 
+ Паркет 
+ Паркет ёлочкой 
+ Паркетная доска 
+ Пробковые покрытия 
+ Терраццо 
+ Обои Все бренды Обои 
+ Бумажные обои 
+ Натуральные обои 
+ Текстильные обои 
+ Флизелиновые обои 
+ Фрески 
+ Отделочные материалы Все бренды Отделочные материалы 
+ Акустические материалы 
+ Архитектурный бетон 
+ Бриз-блоки 
+ Декоративные панели 
+ Декоративный кирпич 
+ Искусственный камень 
+ Кварцевый агломерат 
+ Листовые материалы 
+ Натуральный камень 
+ Скрытый плинтус 
+ Стекло 
+ Стеклоблоки 
+ Теневые профили 
+ Плитка Все бренды Плитка 
+ Бордюры 
+ Гипсовая плитка 
+ Изразцовая плитка 
+ Керамическая плитка 
+ Керамогранит 
+ Клинкерная плитка 
+ Метлахская плитка 
+ Мозаика 
+ Плитка из утрамбованной земли 
+ Стеклянная плитка 
+ Цементная плитка 
+ Посуда Все бренды Посуда 
+ Бокалы 
+ Боулы 
+ Заварочные чайники 
+ Кружки 
+ Миски 
+ Пашотницы 
+ Пиалы 
+ Подносы 
+ Предметы сервировки 
+ Разделочные доски 
+ Салатники 
+ Сервизы 
+ Стаканы 
+ Тарелки 
+ Чашки 
+ Розетки и выключатели Все бренды Розетки и выключатели 
+ Выключатели 
+ Диммеры 
+ Розетки 
+ Сантехника Все бренды Сантехника 
+ Биде 
+ Ванны 
+ Душ 
+ Душевые системы 
+ Инсталляции 
+ Мебель для ванной 
+ Писсуары 
+ Полотенцесушители 
+ Раковины 
+ Смесители 
+ Унитазы 
+ Свет Все бренды Свет 
+ Абажуры 
+ Акустические светильники 
+ Встраиваемые светильники 
+ Люстры 
+ Напольные светильники 
+ Настенные светильники 
+ Настольные лампы 
+ Ночники 
+ Подвесные светильники 
+ Подсветка 
+ Потолочные светильники 
+ Светодиодные ленты 
+ Трековые светильники 
+ Уличные светильники 
+ Текстиль Все бренды Текстиль 
+ Гобелены 
+ Декоративные подушки 
+ Ковры 
+ Пледы 
+ Покрывала 
+ Постельное белье 
+ Постельные принадлежности 
+ Текстиль для ванной 
+ Текстиль для кухни 
+ Ткани 
+ Шторы 
+ Фасады Все бренды Фасады 
+ Облицовочный кирпич 
+ Окна 
+ Ставни 
+ Фасадная плитка 
+ Фасадные системы 
+ Фурнитура Все бренды Фурнитура 
+ Мебельные ножки 
+ Мебельные ручки 
+ Фурнитура для дверей 
+ Бренды от А до Я 
+ Все материалы Бумага 
+ Воск Все материалы Воск 
+ Кокосовый воск 
+ Парафин 
+ Пчелиный воск 
+ Соевый воск 
+ Стеарин 
+ Древесные материалы Все материалы Древесные материалы 
+ Древесные плиты 
+ Массив дерева 
+ Фанера 
+ Шпон 
+ Керамика и фарфор Все материалы Керамика и фарфор 
+ Глина 
+ Керамика 
+ Керамическая плитка 
+ Керамогранит 
+ Костяной фарфор 
+ Полуфарфор 
+ Фарфор 
+ Шамот 
+ Кожа Все материалы Кожа 
+ Натуральная кожа 
+ Металлы Все материалы Металлы 
+ Алюминий 
+ Латунь 
+ Медь 
+ Сталь 
+ Минеральные материалы Все материалы Минеральные материалы 
+ Бетон 
+ Гипс 
+ Гранит 
+ Кварцевый агломерат 
+ Кирпич 
+ Микроцемент 
+ Мрамор 
+ Терраццо 
+ Травертин 
+ Полимеры Все материалы Полимеры 
+ Акрил 
+ Искусственный ротанг 
+ Пенополиуретан 
+ Переработанный пластик 
+ Пластик 
+ Пластиковый ламинат 
+ Полистирол 
+ Синтепон 
+ Синтешар 
+ Холлофайбер 
+ PLA-пластик 
+ PVC 
+ Пробка 
+ Ротанг 
+ Стекло и зеркала Все материалы Стекло и зеркала 
+ Зеркало 
+ Стекло 
+ Текстиль Все материалы Текстиль 
+ Алькантара 
+ Бархат 
+ Войлок 
+ Гобелен 
+ Искусственный мех 
+ Канвас 
+ Крапива 
+ Лён 
+ Махровая ткань 
+ Микровелюр 
+ Муслин 
+ Поплин 
+ Ранфорс 
+ Сатин 
+ Синель 
+ Хлопок 
+ Шерсть 
+ Целлюлозное волокно 
+ Все магазины Города
+ Москва 
+ Санкт-Петербург 
+ Екатеринбург 
+ Нижний Новгород 
+ Новосибирск 
+ Показать все Алматы 
+ Барселона 
+ Белгород 
+ Видное 
+ Владивосток 
+ Владикавказ 
+ Вологда 
+ Воронеж 
+ д. Покровское 
+ Дубай 
+ Ереван 
+ Иркутск 
+ Казань 
+ Калининград 
+ Киото 
+ Киров 
+ Коломна 
+ Кострома 
+ Красногорск 
+ Краснодар 
+ Красноярск 
+ Кудрово 
+ Мехико 
+ Минск 
+ Московская область 
+ Мытищи 
+ Наро-Фоминск 
+ Одинцово 
+ Омск 
+ Оренбург 
+ Пенза 
+ Пермь 
+ Пятигорск 
+ Ростов-на-Дону 
+ Самара 
+ Саратов 
+ Сочи 
+ Ставрополь 
+ Тадзими 
+ Ташкент 
+ Тольятти 
+ Томск 
+ Тюмень 
+ Уфа 
+ Химки 
+ Чебоксары 
+ Типы
+ Магазин 
+ Шоурум 
+ Интернет-магазин 
+ Мастерская 
+ Лаборатория 
+ Салон 
+ Винтаж 
+ Галерея 
+ Дизайн-центры 
+ Категории
+ Аксессуары 
+ Ароматы для дома 
+ Благоустройство 
+ Двери и перегородки 
+ Декор 
+ Дети 
+ Инженерия 
+ Камины и печи 
+ Краска 
+ Кухня 
+ Ландшафт 
+ Мебель 
+ Напольные покрытия 
+ Обои 
+ Отделочные материалы 
+ Плитка 
+ Посуда 
+ Розетки и выключатели 
+ Сантехника 
+ Свет 
+ Текстиль 
+ Фасады 
+ Фурнитура 
+ Магазины от А до Я 
+ Где читать и смотреть
+ Телеграм 
+ Ютьюб 
+ Пинтерест 
+ Гугл 
+ Свежее
+ Винтаж 
+ Выставки 
+ Из чего это сделано 
+ Интерьеры 
+ Кто придумал 
+ Подборки 
+ Предметы 
+ Все статьи 
+ Подписка Помогите бренду найтись
+ Будьте выше в поиске и на главной. Получайте заявки в WhatsApp и Telegram.
+ Выбрать тариф 
+ Реклама Покажите бренд в Telegram
+ Пост в канале увидят 13 000+ подписчиков «материал, найдись!».
+ Выбрать формат 
+ Спецпроект Расскажите больше одного поста
+ Соберём серию материалов вокруг запуска, коллекции или производства.
+ Обсудить проект 
+ Работа с каталогом
+ Как добавить товар 
+ Критерии отбора компаний 
+ Как рассказать о бренде через процесс, материалы и производство 
+ Требования к визуальным материалам 
+ Как читать статистику 
+ О проекте «материал, найдись!»
+ Медиа о материалах, локальных брендах, производствах и людях, которые создают предметы и решения для пространств
+ Справочный центр
+ Регистрация и вход 
+ Техническая поддержка 
+ Контакты «материал, найдись!» 
+ Кодекс редакции 
+ Где читать «материал, найдись!» 
+ Кураторская платформа, соединяющая дизайнеров интерьеров с локальными брендами
+ База локальных брендов , товаров , каталог шоурумов и магазинов , медиа «материал, найдись!» о материалах, российских производителей и интерьерном дизайне глазами архитекторов.
+ Популярные товары
+ В каталог товаров Обеденный стол WABI
+ 474 000 ₽
+ Барный стул Гета
+ 48 000 ₽
+ Настольная лампа Infinita
+ 8 000 ₽
+ Крючок H121
+ 3 500 ₽
+ Изразец Птички
+ 6 772 ₽
+ Простыня на резинке У БАБУШКИ
+ 6 300 ₽
+ Наволочка СТАНЦИЯ ОТДЫХ
+ 1 500 ₽
+ Детский стеллаж Миро горизонтальный, 6 ячеек
+ 59 900 ₽
+ Изразец Залив
+ 8 396 ₽
+ Журнальный стол ОКТА квадратный
+ 29 000 ₽
+ Ваза Arbo
+ 10 000 ₽
+ Детский стеллаж Миро, 4 ячейки
+ 41 500 ₽
+ Популярные бренды 
+ ORD Group 
+ Мебельное производство по проектам дизайнеров и архитекторов
+ ENCLOZE 
+ Мебель из нержавеющей стали по проектам дизайнеров
+ EHO Design 
+ Вазы и светильники из пластика, смолы и бетона
+ AWELT 
+ Кухни и мебель из нержавеющей стали
+ HOMERAVE 
+ Мебель из МДФ и массива для офисов и HoReCa
+ MARTI CASA 
+ Кухни и гардеробные системы с полным циклом производства
+ CeramicaDecor 
+ Изразцы и облицовка для каминов и печей ручной работы
+ tioTeo 
+ Дизайнерская мебель из натуральной древесины в стиле japandi и не только
+ ПАЛИ(САД)НИК 
+ Комбинируемое постельное белье с яркими принтами
+ Archwelding 
+ Металлические изделия и интерьерные конструкции
+ ПРОЕКТ 14.9 
+ Мебель из березовой фанеры для интерьеров
+ SIORI 
+ Мебель, вдохновленная концепцией медленного дизайна
+ Ominimalism 
+ Мебель и декор из металла и бетона ручной работы
+ Moonk 
+ Авторский бренд детской мебели
+ Eichel Gallery 
+ Мебель из натурального дерева в стиле mid-century
+ Eclat Ceramic 
+ Плитка и мозаика ручной работы
+ Ansen 
+ Металлическая мебель простых форм в дофаминовых цветах
+ ASHESTEEN 
+ Ручная тонировка зеркала и стекла в объектах и мебели
+ Коллекции 
+ Много-много радости детишкам
+ 51 товар
+ Мебель, из которой не вырастают
+ 6 товаров
+ Двое в одной детской
+ 43 товара
+ Всех к столу
+ 14 товаров
+ Я сам
+ 55 товаров
+ Шалаш, который не надо разбирать
+ 30 товаров
+ Мебель, свет, текстиль и декор от российских брендов 
+ Кураторские подборки российских производителей по категориям — мебель, освещение, текстиль, керамика, отделочные материалы и декор. Каждый бренд проверен редакцией: в каталог попадают только те, кто действительно производит вещи в России и работает с дизайнерами и архитекторами.
+ Производители аксессуаров для дома
+ 66 брендов
+ Производители ароматов для дома
+ 31 бренд
+ Производители дверей и перегородок
+ 28 брендов
+ Производители декора для интерьера
+ 373 бренда
+ Производители товаров для детской
+ 87 брендов
+ Производители краски и декоративной штукатурки
+ 32 бренда
+ Производители кухонь
+ 60 брендов
+ Производители мебели
+ 300 брендов
+ Производители напольных покрытий
+ 17 брендов
+ Производители обоев
+ 22 бренда
+ Производители отделочных материалов
+ 43 бренда
+ Производители плитки
+ 40 брендов
+ Производители посуды
+ 145 брендов
+ Производители розеток и выключателей
+ 12 брендов
+ Производители сантехники и мебели для ванной
+ 39 брендов
+ Производители светильников
+ 136 брендов
+ Производители домашнего текстиля
+ 138 брендов
+ Производители фурнитуры
+ 17 брендов
+ Популярные статьи 
+ Крестецкая строчка в пикселях
+ Студия 5:00 am и фабрика «Крестецкая Строчка» создали стеллаж-светильник «Луч», в котором традиционная вышивка стала частью световой конструкции
+ 14 лет внутри архитектуры Цумтора: новый 3D-фильм Вима Вендерса
+ Съемки шли больше 14 лет, а сам фильм сделан в 3D, чтобы приблизить кино к тому, как архитектура Петера Цумтора ощущается вживую: в движении, через свет, расстояния и материалы.
+ Бар 5 Green Bottles в Казани: мебель для бывшей шахты автомобильного лифта
+ Бар 5 Green Bottles занял недостроенную шахту автомобильного лифта в Казани. Архитектор Ксения Евстафьева сохранила техническую архитектуру пространства, а мебель связала с его стенами и колонной: стойка получила скрытые опоры, диван собрали вместе с конструкцией, а проводку провели внутри столешницы.
+ Чтиво Дом в Провиантских складах: материалы как язык пространства
+ На Зубовском бульваре открылся Чтиво Дом — площадка команды Сергея Минаева с кафе, читальней и кинотеатром. Бюро Halo Works получило в работу объект культурного наследия XIX века, где прежде располагался Центр документального кино.
+ Как Люмарх делает коллекционный свет из металла
+ Люмарх показал на Port Art Fair световые объекты из нержавеющей стали и рассказал о работе с художниками, собственном производстве, фактурах металла и будущей линии домашнего освещения.
+ «Звук дождя придает объекту свою текстуру»: Лиза Любимова о 3D-печати и природных аудиозаписях
+ Лиза Любимова переводит природные аудиозаписи в траектории 3D-печати, а звук дождя, ветра и птиц становится текстурой объектов. Поговорили о проекте «Присутствие здесь», PLA-пластике, меди и материалах, которые продолжают меняться после печати
+ Гибкие формы из бетона: Марина Зайцева о скульптурной лепке
+ Марина Зайцева долго работала с бетоном через литьё, а затем перешла к скульптурной лепке, чтобы создавать более сложную пластику. Поговорили о серии «Гибкость», изменении технологии и о том, как один материал ведёт себя по-разному в зависимости от способа работы с ним
+ Магазины в Москве 
+ Шоурумы дизайнерской мебели, галереи и мультибрендовые магазины интерьера в Москве — от ЦДХ и «Москва» до новых пространств в Хамовниках, Басманном и на Артплее. В подборке — места, где можно увидеть и купить мебель локальных российских и зарубежных брендов вживую.
+ Интерио 22 
+ Artplay · 10 брендов Мебель, освещение и предметы интерьера европейских брендов. Продает товары в категориях: свет, мебель, аксессуары, декор, сантехника . 
+ Petite Friture 101 Copenhagen Market Set Servomuto Mademoiselle Jo Miniforms Pointhouse Nuura Ex.t Forestier Ещё 10 
+ Petite Friture 101 Copenhagen Market Set Servomuto Mademoiselle Jo Miniforms Pointhouse Nuura Ex.t Forestier 
+ Шоурум AWELT в Москве 
+ Москва · 1 бренд Шоурум кухонь и мебели из нержавеющей стали. Продает товары в категориях: кухня, мебель . 
+ AWELT Ещё 1 
+ AWELT 
+ Ceramania 
+ 4 локации · 23 бренда Маркет керамики ручной работы отечественных мастеров. Продает товары в категориях: посуда, декор, плитка, свет, мебель, ароматы для дома . 
+ li pottery ОХ! керамика НАСЛЕДИЛИ Теплота Рук Саша Акопян добрая керамика Александра Маврина utro Luvah KESLER Ceramics & Art Granat home Паллада Таня Макаренко berezhno.ceramics Лукоморье Lumomarkt Element Space хиус Тишь ZORCA ceramica MYATA ceramics Craft Ceramica 2505ceramics Ещё 23 
+ li pottery ОХ! керамика НАСЛЕДИЛИ Теплота Рук Саша Акопян добрая керамика Александра Маврина utro Luvah KESLER Ceramics & Art Granat home Паллада Таня Макаренко berezhno.ceramics Лукоморье Lumomarkt Element Space хиус Тишь ZORCA ceramica MYATA ceramics Craft Ceramica 2505ceramics 
+ SAMPLE 
+ Москва · 15 брендов Онлайн-галерея современного искусства с кураторским отбором. Продает товары в категориях: свет, декор, мебель, текстиль, аксессуары, фурнитура, двери и перегородки . 
+ FRESH.GLASS Supaform 22MM .dpt Facultative Works Anastasiia MIRÁ Primitive Buro ТОЛК Eburet Саша Посох Smelly Tale Solid Water annki studio Аня Андросова Lick my brick Ещё 15 
+ FRESH.GLASS Supaform 22MM .dpt Facultative Works Anastasiia MIRÁ Primitive Buro ТОЛК Eburet Саша Посох Smelly Tale Solid Water annki studio Аня Андросова Lick my brick 
+ Магазины в Санкт-Петербурге 
+ Магазины и шоурумы мебели, света и декора в Петербурге — от Петроградки и центра до пространств на Васильевском и в Адмиралтейском районе. Карта мест, где петербургские дизайнеры и архитекторы выбирают материалы и предметы интерьера.
+ Ceramania 
+ 4 локации · 23 бренда Маркет керамики ручной работы отечественных мастеров. Продает товары в категориях: посуда, декор, плитка, свет, мебель, ароматы для дома . 
+ li pottery ОХ! керамика НАСЛЕДИЛИ Теплота Рук Саша Акопян добрая керамика Александра Маврина utro Luvah KESLER Ceramics & Art Granat home Паллада Таня Макаренко berezhno.ceramics Лукоморье Lumomarkt Element Space хиус Тишь ZORCA ceramica MYATA ceramics Craft Ceramica 2505ceramics Ещё 23 
+ li pottery ОХ! керамика НАСЛЕДИЛИ Теплота Рук Саша Акопян добрая керамика Александра Маврина utro Luvah KESLER Ceramics & Art Granat home Паллада Таня Макаренко berezhno.ceramics Лукоморье Lumomarkt Element Space хиус Тишь ZORCA ceramica MYATA ceramics Craft Ceramica 2505ceramics 
+ Artique в Петербурге 
+ Санкт-Петербург · 14 брендов Шоурум с дизайнерскими обоями, краской, лепниной, премиум-текстилем и декоративной штукатуркой. Продает товары в категориях: декор, обои, плитка, дети, фурнитура, текстиль, краска . 
+ Fun House Store SODA Dedar Hygge Boråstapeter FACTURA Little Greene Elitis Swiss Lake Kvadrat Arte Omexco Jannelli&Volpi Benjamin Moore Ещё 14 
+ Fun House Store SODA Dedar Hygge Boråstapeter FACTURA Little Greene Elitis Swiss Lake Kvadrat Arte Omexco Jannelli&Volpi Benjamin Moore 
+ IRNBY ART ROOM 
+ 2 локации · 11 брендов Концепт-стор современного искусства и дизайн-объектов. Продает товары в категориях: посуда, декор, ароматы для дома, свет, мебель, аксессуары, текстиль . 
+ Povedaii figura A A+V .dpt Russian Aesthetics Part de Creative shimi ДРОП The Kindergarten Seletti PAOLO Ещё 11 
+ Povedaii figura A A+V .dpt Russian Aesthetics Part de Creative shimi ДРОП The Kindergarten Seletti PAOLO 
+ Фонарные бани 
+ Санкт-Петербург · 7 брендов Сувенирный магазин в современной русской эстетике. Продает товары в категориях: посуда, декор, ароматы для дома, текстиль, мебель, дети . 
+ Arsha Studio PREDUBEZHDAI NOL’ Chayka Objects UCLAD KOTOK notem Ещё 7 
+ Arsha Studio PREDUBEZHDAI NOL’ Chayka Objects UCLAD KOTOK notem 
+ Винтажные магазины мебели и предметов интерьера 
+ Винтажные магазины мебели и предметов интерьера: мид-сенчури, советский модернизм, скандинавский и европейский винтаж 60–80-х. Подборка проверенных площадок с аутентичными лотами — кресла, светильники, столы, посуда и декор. Для каждого магазина указаны адрес, контакты и города представительств.
+ Mardekor 
+ Санкт-Петербург · 5 брендов Европейские винтажные стулья и свет XX века. Продает товары в категориях: свет, мебель, аксессуары, текстиль, посуда, декор, дети . 
+ Vitra Hay Artek Fritz Hansen Knoll Ещё 5 
+ Vitra Hay Artek Fritz Hansen Knoll 
+ MIRRA 
+ Москва · 3 бренда Галерея мебели и света 1940–1970-х. Продает товары в категориях: свет, текстиль, декор, мебель, отделочные материалы . 
+ Memphis Milano Cassina Artemide Ещё 3 
+ Memphis Milano Cassina Artemide 
+ OTSEK VINTAGE 
+ Москва · 3 бренда Винтажная мебель и освещение скандинавских мастеров XX века. Продает товары в категориях: свет, текстиль, посуда, декор, мебель, аксессуары, дети . 
+ Artek Georg Jensen Artemide Ещё 3 
+ Artek Georg Jensen Artemide 
+ Магазин Yellow Line в Москве 
+ Москва · 3 бренда Винтажный декор и современное искусство с кофейной зоной. Продает товары в категориях: свет, декор, мебель, аксессуары, посуда . 
+ .dpt Yellow Line Boole Ещё 3 
+ .dpt Yellow Line Boole 
+ Находите лучшие материалы для ваших дизайн-проектов
+ mtrl — профессиональная кураторская платформа с крупнейшей базой российских производителей и локальных брендов . Более 900 тщательно отобранных компаний из 60+ городов России в одном месте: дизайнерская мебель, освещение, текстиль и напольные покрытия для ваших проектов.
+ Всё необходимое для каждого этапа дизайн-проекта
+ Экономьте до 70% времени на поиске материалов благодаря структурированной базе и интуитивной навигации. Находите идеальные решения для любого бюджета и стиля интерьера — от классики до авангарда. Детальные профили брендов с высококачественными фотографиями, техническими спецификациями и примерами реализованных проектов помогут принять взвешенное решение.
+ Актуальные новости и эксклюзивный контент
+ Подписывайтесь на наш Telegram-канал для доступа к эксклюзивным интервью с ведущими архитекторами и дизайнерами, подробным разборам интерьеров и историям успеха локальных брендов. Будьте в курсе всех новинок отечественных производителей отделочных материалов, мебели и декора.
+ Полный путеводитель по шоурумам России
+ Используйте наш интерактивный справочник шоурумов и магазинов с точными адресами, контактами и часами работы. Находите ближайшие точки, где можно лично оценить качество материалов и предметов интерьера перед покупкой. Эксклюзивные обзоры новых интерьерных пространств помогут спланировать эффективный маршрут.
+ Профессиональное сообщество и экспертная поддержка
+ Присоединяйтесь к активному сообществу профессионалов дизайна, обменивайтесь опытом и находите надежных партнеров для своих проектов. mtrl — это не просто каталог, а полноценная экосистема, созданная архитекторами специально для решения повседневных задач дизайнеров и архитекторов.
+ Начните использовать mtrl сегодня и выведите свои дизайн-проекты на новый уровень!
+ Часто задаваемые вопросы
+ Что такое mtrl.io? 
+ mtrl.io — кураторская платформа российских дизайнерских брендов, шоурумов, магазинов и интерьерных материалов. Здесь дизайнеры интерьеров и архитекторы находят локальных производителей мебели, освещения, текстиля и декора в одном месте.
+ Как найти ближайший шоурум или магазин дизайнерской мебели? 
+ В разделе «Магазины» собрано более 300 шоурумов и магазинов по всей России с точными адресами, контактами и часами работы. Можно отфильтровать по городу, типу пространства (шоурум, галерея, дизайн-центр) и категориям брендов.
+ Какие бренды представлены на платформе? 
+ На mtrl.io представлено более 900 российских производителей и локальных брендов из 60+ городов: дизайнерская мебель, освещение, текстиль, керамика, напольные покрытия и интерьерный декор. База регулярно пополняется новыми отобранными брендами.
+ Платформа бесплатная для дизайнеров? 
+ Да. Поиск брендов, товаров, шоурумов и чтение материалов на mtrl.io бесплатны для дизайнеров интерьеров, архитекторов и частных пользователей.
+ Можно ли купить товары напрямую через mtrl.io? 
+ mtrl.io — это каталог-агрегатор: на странице каждого товара указаны бренд и шоурумы, где его можно посмотреть и заказать. Покупка оформляется напрямую у производителя или в шоуруме.
 
 ССЫЛКИ:
+/
+/_next/static/chunks/1jxzqbgmb-beg.css /_next/static/chunks/0ag_2o-481r0i.css
+/_next/static/chunks/1zf21pp864rxh.js
+/apple-icon?9cf116cd3f260bc1
+/brands
+/brands/.dpt-517
+/brands/101-copenhagen-944
+/brands/22mm-807
+/brands/2505ceramics-656
+/brands/a-v-649
+/brands/aleksandra-mavrina-502
+/brands/all
+/brands/anastasiia-mira-678
+/brands/annki-studio-22
+/brands/ansen-28
+/brands/anya-androsova-685
+/brands/archwelding-257
+/brands/arsha-studio-453
+/brands/arte-461
+/brands/artek-313
+/brands/artemide-628
+/brands/ashesteen-965
+/brands/awelt-893
+/brands/benjamin-moore-673
+/brands/berezhno.ceramics-658
+/brands/boole-539
+/brands/borastapeter-981
+/brands/cassina-325
+/brands/category/abazhury-228
+/brands/category/aksessuary-163
+/brands/category/aksessuary-dlya-vannoy-275
+/brands/category/aksessuary-dlya-zhivotnyh-18
+/brands/category/akusticheskie-materialy-320
+/brands/category/akusticheskie-svetilniki-319
+/brands/category/arhitekturnyy-beton-424
+/brands/category/aromaticheskie-diffuzory-291
+/brands/category/aromaticheskie-sashe-348
+/brands/category/aromaticheskie-svechi-345
+/brands/category/aromaty-dlya-doma-192
+/brands/category/art-obekty-188
+/brands/category/bide-88
+/brands/category/blagoustroystvo-16
+/brands/category/blagovoniya-344
+/brands/category/bokaly-231
+/brands/category/bordyury-202
+/brands/category/bouly-156
+/brands/category/briz-bloki-330
+/brands/category/bumazhnye-oboi-360
+/brands/category/bytovaya-tehnika-351
+/brands/category/cementnaya-plitka-273
+/brands/category/chashki-232
+/brands/category/chasy-514
+/brands/category/dekor-24
+/brands/category/dekorativnaya-shtukaturka-293
+/brands/category/dekorativnye-paneli-272
+/brands/category/dekorativnye-podushki-172
+/brands/category/dekorativnye-svechi-349
+/brands/category/dekorativnye-tarelki-491
+/brands/category/dekorativnyy-kirpich-251
+/brands/category/deti-292
+/brands/category/detskaya-mebel-296
+/brands/category/detskaya-posuda-121
+/brands/category/detskie-igrushki-295
+/brands/category/detskie-kovry-454
+/brands/category/detskie-matrasy-451
+/brands/category/detskie-mobili-453
+/brands/category/detskie-oboi-456
+/brands/category/detskie-ploshchadki-378
+/brands/category/detskie-svetilniki-449
+/brands/category/detskie-zerkala-474
+/brands/category/detskiy-dekor-452
+/brands/category/detskiy-tekstil-480
+/brands/category/dimmery-147
+/brands/category/divany-41
+/brands/category/dush-99
+/brands/category/dushevye-sistemy-97
+/brands/category/dveri-i-peregorodki-1
+/brands/category/elochnye-igrushki-181
+/brands/category/fasadnaya-kraska-300
+/brands/category/fasadnaya-plitka-400
+/brands/category/fasadnye-sistemy-426
+/brands/category/fasady-441
+/brands/category/fasady-dlya-kuhni-413
+/brands/category/filtry-dlya-vody-353
+/brands/category/flizelinovye-oboi-358
+/brands/category/freski-253
+/brands/category/furnitura-280
+/brands/category/furnitura-dlya-dverey-2
+/brands/category/gipsovaya-plitka-161
+/brands/category/girlyandy-361
+/brands/category/gobeleny-153
+/brands/category/gorshki-195
+/brands/category/hranenie-325
+/brands/category/igrovye-kovriki-455
+/brands/category/installyacii-109
+/brands/category/interernye-igrushki-199
+/brands/category/interernye-sprei-346
+/brands/category/inzheneriya-11
+/brands/category/inzhenernaya-doska-73
+/brands/category/iskusstvennyy-kamen-327
+/brands/category/izrazcovaya-plitka-399
+/brands/category/kaminy-395
+/brands/category/kaminy-i-pechi-394
+/brands/category/keramicheskaya-plitka-87
+/brands/category/keramogranit-86
+/brands/category/klinkernaya-plitka-328
+/brands/category/kovry-144
+/brands/category/kraska-83
+/brands/category/kraska-dlya-dereva-254
+/brands/category/kraska-dlya-metalla-299
+/brands/category/kraska-dlya-sten-84
+/brands/category/kresla-49
+/brands/category/krovati-51
+/brands/category/kruzhki-191
+/brands/category/kryuchki-i-veshalki-444
+/brands/category/kuhnya-290
+/brands/category/kuhonnaya-mebel-510
+/brands/category/kuhonnaya-tehnika-352
+/brands/category/kvarcevyy-aglomerat-318
+/brands/category/kvarcevyy-parket-315
+/brands/category/kvarcvinil-313
+/brands/category/laki-i-masla-dlya-dereva-297
+/brands/category/laminat-74
+/brands/category/landshaft-375
+/brands/category/linoleum-314
+/brands/category/listovye-materialy-422
+/brands/category/lyustry-143
+/brands/category/malye-arhitekturnye-formy-434
+/brands/category/mebel-22
+/brands/category/mebel-dlya-vannoy-23
+/brands/category/mebelnye-nozhki-515
+/brands/category/mebelnye-ruchki-182
+/brands/category/metlahskaya-plitka-274
+/brands/category/mezhkomnatnye-dveri-3
+/brands/category/miski-102
+/brands/category/mobili-170
+/brands/category/moyki-115
+/brands/category/mozaika-271
+/brands/category/napolnye-pokrytiya-180
+/brands/category/napolnye-svetilniki-222
+/brands/category/nastennye-svetilniki-220
+/brands/category/nastolnye-lampy-221
+/brands/category/naturalnye-oboi-252
+/brands/category/naturalnyy-kamen-85
+/brands/category/nochniki-485
+/brands/category/oblicovka-dlya-pechey-i-kaminov-397
+/brands/category/oblicovochnyy-kirpich-323
+/brands/category/oboi-265
+/brands/category/ofisnaya-mebel-500
+/brands/category/okna-284
+/brands/category/otdelochnye-materialy-71
+/brands/category/panno-189
+/brands/category/parket-76
+/brands/category/parket-yolochkoy-255
+/brands/category/parketnaya-doska-77
+/brands/category/pashotnicy-234
+/brands/category/pechi-396
+/brands/category/peregorodki-278
+/brands/category/pergoly-342
+/brands/category/pialy-114
+/brands/category/pissuary-229
+/brands/category/pledy-171
+/brands/category/plitka-279
+/brands/category/plitka-iz-utrambovannoy-zemli-374
+/brands/category/ploshchadki-dlya-vygula-sobak-432
+/brands/category/podnosy-154
+/brands/category/podstavki-dlya-blagovoniy-303
+/brands/category/podsvechniki-31
+/brands/category/podsvetka-387
+/brands/category/podvesnye-svetilniki-142
+/brands/category/pokryvala-173
+/brands/category/polki-i-stellazhi-368
+/brands/category/polotencesushiteli-65
+/brands/category/postelnoe-bele-38
+/brands/category/postelnye-prinadlezhnosti-366
+/brands/category/postery-184
+/brands/category/posuda-45
+/brands/category/potolochnye-svetilniki-223
+/brands/category/predmety-servirovki-46
+/brands/category/probkovye-pokrytiya-81
+/brands/category/radiatory-otopleniya-63
+/brands/category/rakoviny-116
+/brands/category/razdelochnye-doski-193
+/brands/category/razvivayushchie-trenazhyory-450
+/brands/category/rozetki-148
+/brands/category/rozetki-i-vyklyuchateli-145
+/brands/category/salatniki-179
+/brands/category/santehnika-64
+/brands/category/sazhency-391
+/brands/category/servizy-489
+/brands/category/shirmy-152
+/brands/category/shtory-183
+/brands/category/sistemy-hraneniya-371
+/brands/category/skeyt-parki-377
+/brands/category/skrytyy-plintus-70
+/brands/category/smesiteli-123
+/brands/category/smesiteli-dlya-kuhni-126
+/brands/category/stakany-186
+/brands/category/stavni-427
+/brands/category/steklo-418
+/brands/category/steklobloki-324
+/brands/category/steklyannaya-plitka-381
+/brands/category/stenovye-paneli-416
+/brands/category/stoleshnicy-dlya-kuhni-311
+/brands/category/stoly-55
+/brands/category/stoyki-502
+/brands/category/stulya-137
+/brands/category/svet-141
+/brands/category/svetodiodnye-lenty-389
+/brands/category/tarelki-187
+/brands/category/tekstil-37
+/brands/category/tekstil-dlya-kuhni-50
+/brands/category/tekstil-dlya-vannoy-289
+/brands/category/tekstilnye-oboi-359
+/brands/category/tenevye-profili-383
+/brands/category/terracco-82
+/brands/category/terrasnaya-doska-333
+/brands/category/tkani-155
+/brands/category/torgovoe-oborudovanie-501
+/brands/category/trekovye-svetilniki-388
+/brands/category/trotuarnaya-plitka-437
+/brands/category/ulichnaya-mebel-175
+/brands/category/ulichnye-svetilniki-435
+/brands/category/unitazy-132
+/brands/category/vanny-89
+/brands/category/vazony-440
+/brands/category/vazy-28
+/brands/category/venki-524
+/brands/category/ventilyacionnye-reshyotki-355
+/brands/category/vhodnye-dveri-415
+/brands/category/vstraivaemye-svetilniki-224
+/brands/category/vyklyuchateli-146
+/brands/category/zavarochnye-chayniki-488
+/brands/category/zerkala-26
+/brands/ceramicadecor-499
+/brands/chayka-objects-454
+/brands/craft-ceramica-581
+/brands/dedar-520
+/brands/dobraya-keramika-505
+/brands/drop-342
+/brands/eburet-76
+/brands/eclat-ceramic-49
+/brands/eho-design-954
+/brands/eichel-gallery-54
+/brands/element-space-466
+/brands/elitis-612
+/brands/encloze-963
+/brands/ex.t-947
+/brands/factura-334
+/brands/facultative-works-825
+/brands/figura-a-497
+/brands/forestier-938
+/brands/fresh.glass-86
+/brands/fritz-hansen-326
+/brands/fun-house-store-333
+/brands/georg-jensen-75
+/brands/granat-home-465
+/brands/hay-316
+/brands/hius-393
+/brands/homerave-813
+/brands/hygge-96
+/brands/jannelli-volpi-816
+/brands/kesler-ceramics-art-116
+/brands/knoll-348
+/brands/kotok-111
+/brands/kvadrat-474
+/brands/li-pottery-117
+/brands/lick-my-brick-135
+/brands/little-greene-674
+/brands/lukomore-427
+/brands/lumomarkt-503
+/brands/luvah-582
+/brands/mademoiselle-jo-945
+/brands/market-set-939
+/brands/marti-casa-804
+/brands/memphis-milano-936
+/brands/miniforms-942
+/brands/moonk-155
+/brands/myata-ceramics-504
+/brands/nasledili-290
+/brands/nol-177
+/brands/notem-405
+/brands/nuura-946
+/brands/oh-keramika-585
+/brands/omexco-613
+/brands/ominimalism-186
+/brands/ord-group-975
+/brands/pali-sad-nik-301
+/brands/pallada-584
+/brands/paolo-647
+/brands/part-de-creative-803
+/brands/petite-friture-940
+/brands/pointhouse-941
+/brands/povedaii-631
+/brands/predubezhdai-654
+/brands/primitive-buro-806
+/brands/proekt-14.9-234
+/brands/russian-aesthetics-526
+/brands/sasha-akopyan-583
+/brands/sasha-posoh-670
+/brands/seletti-794
+/brands/servomuto-943
+/brands/shimi-433
+/brands/siori-219
+/brands/smelly-tale-679
+/brands/soda-227
+/brands/solid-water-232
+/brands/supaform-242
+/brands/swiss-lake-372
+/brands/tanya-makarenko-463
+/brands/teplota-ruk-655
+/brands/the-kindergarten-664
+/brands/tioteo-493
+/brands/tish-464
+/brands/tolk-437
+/brands/uclad-263
+/brands/utro-657
+/brands/vitra-317
+/brands/yellow-line-436
+/brands/zorca-ceramica-282
+/centers
+/collections
+/collections/dvoe-v-odnoy-detskoy-42
+/collections/mebel-iz-kotoroy-ne-vyrastayut-43
+/collections/mnogo-mnogo-radosti-detishkam-44
+/collections/shalash-kotoryy-ne-nado-razbirat-39
+/collections/vseh-k-stolu-41
+/collections/ya-sam-40
+/discover
+/discover/bumaga-75
+/discover/cellyuloznoe-volokno-74
+/discover/drevesnye-materialy-1
+/discover/drevesnye-materialy-1/drevesnye-plity-120
+/discover/drevesnye-materialy-1/fanera-2
+/discover/drevesnye-materialy-1/massiv-dereva-3
+/discover/drevesnye-materialy-1/shpon-4
+/discover/keramika-i-farfor-24
+/discover/keramika-i-farfor-24/farfor-16
+/discover/keramika-i-farfor-24/glina-69
+/discover/keramika-i-farfor-24/keramicheskaya-plitka-96
+/discover/keramika-i-farfor-24/keramika-15
+/discover/keramika-i-farfor-24/keramogranit-97
+/discover/keramika-i-farfor-24/kostyanoy-farfor-67
+/discover/keramika-i-farfor-24/polufarfor-68
+/discover/keramika-i-farfor-24/shamot-66
+/discover/kozha-26
+/discover/kozha-26/naturalnaya-kozha-22
+/discover/metally-7
+/discover/metally-7/alyuminiy-9
+/discover/metally-7/latun-10
+/discover/metally-7/med-106
+/discover/metally-7/stal-8
+/discover/mineralnye-materialy-25
+/discover/mineralnye-materialy-25/beton-17
+/discover/mineralnye-materialy-25/gips-70
+/discover/mineralnye-materialy-25/granit-100
+/discover/mineralnye-materialy-25/kirpich-99
+/discover/mineralnye-materialy-25/kvarcevyy-aglomerat-73
+/discover/mineralnye-materialy-25/mikrocement-89
+/discover/mineralnye-materialy-25/mramor-18
+/discover/mineralnye-materialy-25/terracco-72
+/discover/mineralnye-materialy-25/travertin-71
+/discover/polimery-23
+/discover/polimery-23/akril-14
+/discover/polimery-23/hollofayber-64
+/discover/polimery-23/iskusstvennyy-rotang-56
+/discover/polimery-23/penopoliuretan-65
+/discover/polimery-23/pererabotannyy-plastik-61
+/discover/polimery-23/pla-plastik-63
+/discover/polimery-23/plastik-13
+/discover/polimery-23/plastikovyy-laminat-57
+/discover/polimery-23/polistirol-60
+/discover/polimery-23/pvc-62
+/discover/polimery-23/sintepon-59
+/discover/polimery-23/sinteshar-58
+/discover/probka-101
+/discover/rotang-81
+/discover/steklo-i-zerkala-11
+/discover/steklo-i-zerkala-11/steklo-27
+/discover/steklo-i-zerkala-11/zerkalo-12
+/discover/tekstil-19
+/discover/tekstil-19/alkantara-54
+/discover/tekstil-19/barhat-108
+/discover/tekstil-19/gobelen-107
+/discover/tekstil-19/hlopok-20
+/discover/tekstil-19/iskusstvennyy-meh-46
+/discover/tekstil-19/kanvas-48
+/discover/tekstil-19/krapiva-47
+/discover/tekstil-19/lyon-53
+/discover/tekstil-19/mahrovaya-tkan-45
+/discover/tekstil-19/mikrovelyur-88
+/discover/tekstil-19/muslin-50
+/discover/tekstil-19/poplin-51
+/discover/tekstil-19/ranfors-44
+/discover/tekstil-19/satin-52
+/discover/tekstil-19/sherst-21
+/discover/tekstil-19/sinel-49
+/discover/tekstil-19/voylok-55
+/discover/vosk-28
+/discover/vosk-28/kokosovyy-vosk-77

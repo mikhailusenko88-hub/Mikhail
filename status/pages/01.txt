@@ -1,368 +1,172 @@
-URL: https://setlgroup.ru/
+URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
-Content-Type: text/html;charset=utf-8
-Content-Length: 777885
+Server: nginx/1.30.7
+Date: Mon, 30 Nov 2026 05:53:27 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 86310
 Connection: close
-Server: nginx/1.29.8
-Date: Sat, 28 Nov 2026 05:51:53 GMT
-x-powered-by: Nuxt
+Set-Cookie: stel_ssid=c2dd31a508131a27b9_12511582200000489010; expires=Tue, 01 Dec 2026 05:53:27 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
 X-Frame-Options: SAMEORIGIN
-X-Content-Type-Options: nosniff
-Set-Cookie: session-cookie=18ec1f9d8496883d31355314e59e4e023c925627c23082558a0b50696cfc4037426b7b0a3a411a497397e77668d2f346; Max-Age=86400; Path=/; secure
+Strict-Transport-Security: max-age=35768000
 
-Setl Group — Официальный cайт застройщика 
- Собственникам 
- Инвесторам 
- Тендеры 
- Меню 
- Проекты 
- Выбрать квартиру 
- Способы покупки 
- О нас 
- Контакты 
- +7 (812) 335-51-11 
- Сэтл –
- это честно
- Мы не просто строим дома. Мы строим доверие.
- Подробнее 
- ИМПЕРИАЛ КЛАБ Ключи от 8,2 млн. ₽ 
- до 31.01.2027 
- Квартира с отделкой 1,3 млн ₽ первый взнос 
- до 30.11.2026 
- Выбрать объект 
- Все фильтры 
- Фильтры 
- Фильтры 
- На карте 
- Найдено 24 проекта с такими параметрами 
- Сбросить фильтры 
- Выберите
- По популярности ↑ 
- По популярности ↓ 
- По стоимости ↑ 
- По стоимости ↓ 
- По сроку сдачи ↑ 
- По сроку сдачи ↓ 
- Комфорт 
- Сэтл Дворцовый от 6,7 млн ₽ 
- м. пр. Ветеранов 25 мин. 
- Санкт-Петербург, пос. Стрельна
- II кв. 2029 158 квартир 
- Премиум 
- SetlHome 
- Кристалл Холл от 17,3 млн ₽ 
- м. Балтийская 15 мин. 
- Санкт-Петербург, Адмиралтейский район, Санкт-Петербург, Рижский проспект, дом 26, литера Б
- II кв. 2030 61 квартиру 
- Бизнес 
- SetlHome 
- Аристократ от 13,1 млн ₽ 
- м. Горный институт 10 мин. 
- г. Санкт-Петербург, 26 линия ВО, дом 1, корпус 1, лит. А
- II кв. 2029 — IV кв. 2030 94 квартиры 
- Комфорт 
- Есть сданные дома 
- Город звезд от 4,9 млн ₽ 
- м. Обухово 13 мин. 
- Ленинградская область, Всеволожский район, д. Новосаратовка
- Госкомиссия — III кв. 2030 463 квартиры 
- Высокий комфорт 
- Сэтл Лофт от 8,3 млн ₽ 
- м. Звездная 25 мин. 
- г. Санкт-Петербург, ул. Георгия Чернышёва
- IV кв. 2027 75 квартир 
- Смотреть все объекты 
- Акции и скидки
- Показать ещё 
- Стиль жизни Setl
- Инфраструктура, которая создает комфорт и особый стиль жизни Холдинг Setl Group не просто строит дома. Вместе мы создаем счастливую жизнь для своих жильцов, окружая их заботой и комфортом во всех сферах жизни. Занятия спортом, прогулки, игры с детьми и их обучение, знакомство и теплые вечера с соседями – все продумано в проектах Setl Group. Подробнее 
- Стандарты Setl В фокусе стандартов Setl – главные ценности современного человека и представления о комфортной жилой среде. Каждый стандарт разработан совместно с экспертами – психологами, тренерами, дизайнерами, чтобы сделать жизнь в наших ЖК максимально комфортной и вдохновляющей. Школа Setl Школа Setl — концепция современных школ, лицеев и гимназий с насыщенной образовательной программой, дружелюбной средой и уникальным пространством. Концепция реализуется совместно со стратегическим партнером — Санкт-Петербургским политехническим университетом Петра Великого. Сообщество единомышленников Жить комфортно – это значит дружить, общаться, творить и реализовываться. Setl Комьюнити – это сообщество, где можно найти единомышленников, познакомиться с соседями, весело и с пользой провести время или монетизировать свои профессиональные навыки и хобби. 
- Новости
- Новости объектов 
- +2 
- Setl Group открыл проектное финансирование на строительство 5 очереди ЖК «Астра Континенталь» 24.11.2026
- Новости компании 
- Setl Group – надежный застройщик России-2026 20.11.2026
- Новости компании 
- Setl Group стал лауреатом премии «Формула доверия» 19.11.2026
- Новости объектов 
- +2 
- Setl Group строит детскую поликлинику в ЖК «Парадный ансамбль» 23.11.2026
- Новости ESG 
- +1 
- Волонтёры Setl Group помогают маленьким пациентам онкоцентров 17.11.2026
- Больше обновлений на странице новостей 
- Будьте в курсе последних событий Setl Group 
- Все новости 
- Все новости 
- +7 812 335-51-11 info@setlgroup.ru 
- Санкт-Петербург, Ушаковская набережная, д.3 корп.1
- © 2026. «SetlGroup»
- О холдинге 
- Вакансии 
- Покупателям 
- Новости 
- Собственникам 
- Контакты 
- Инвесторам 
- Тендеры 
- Устойчивое развитие 
- Стиль жизни Setl 
- Комфорт-класс 
- Сэтл Дворцовый 
- Город звезд 
- Дворцовый фасад 
- Смотреть все 
- Высокий комфорт-класс 
- Сэтл Лофт 
- Астра Континенталь 
- Сэтл Ривьера 
- Смотреть все 
- Бизнес-класс 
- Аристократ 
- Svetlana Park 
- Притяжение 
- Резиденс (The Residence) 
- Премиум-класс 
- Кристалл Холл 
- Империал Клаб 
- GRAND VIEW 
- Смотреть все 
- Калининград 
- Кроны и Волны 
- Лэйк Сити-4 
- Лэйк Сити-9 
- Смотреть все 
- Комфорт-класс 
- Сэтл Дворцовый 
- Город звезд 
- Дворцовый фасад 
- Парадный ансамбль 
- Универ Сити 
- Зеленый квартал на Пулковских высотах 
- Чистое небо 
- Смотреть все 
- Высокий комфорт-класс 
- Сэтл Лофт 
- Астра Континенталь 
- Сэтл Ривьера 
- Прайм Приморский 
- Панорама парк Сосновка 
- Пульс Премьер 
- Сенат 
- Смотреть все 
- Бизнес-класс 
- Аристократ 
- Svetlana Park 
- Притяжение 
- Резиденс (The Residence) 
- Премиум-класс 
- Кристалл Холл 
- Империал Клаб 
- GRAND VIEW 
- The One 
- Петровский Квартал на воде 
- Стокгольм (STOCKHOLM) 
- Дом на Кирочной 
- Калининград 
- Кроны и Волны 
- Лэйк Сити-4 
- Лэйк Сити-9 
- Консул 
- Лэйк Сити-7 
- Лэйк Сити-10 
- Лэйк Сити-11 
- Смотреть все 
- Реквизиты 
- Информация об охране труда 
- Защита персональных данных 
- Главная 
- Выбрать квартиру 
- Проекты 
- Покупателям 
- Меню
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 62 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ 8 views 16:00 
+ Наш декор — стеновые панели и молдинги 
+ Потолочные плинтусы и уголки 
+Потолочные плинтусы под покраску — от лаконичного A38 20×20 мм до A503 под светодиодную подсветку.
+Уголки A116 и A06 закрывают внешние углы и торцы стеновых панелей.
+ 10 views 16:00 
+ Потолочные плинтусы Уголки 
+ Наш декор — стеновые панели и молдинги 
+ Расчёт стены в 3D — на сайте 
+1. Укажите ширину и высоту стены.
+2. Выберите панель — под покраску или под дерево.
+3. Выберите цвет — стена в 3D перекрасится.
+Сразу видно, сколько нужно штук и коробок и сколько это стоит; можно добавить плинтус и потолочный плинтус. Расчёт уходит вместе с заявкой — менеджер подтвердит наличие и сроки.
+Или напишите нашему боту, например «А907 3,2 на 2,7» — он посчитает прямо в Telegram.
+ 11 views 16:00 
+ Рассчитать стену 
+ Посчитать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Дизайнерам и бригадам 
+• 3D-модели всех 105 профилей в натуральную величину: FBX для 3ds Max и Corona, DAE для SketchUp, OBJ, GLB и сечения DXF для AutoCAD, ArchiCAD и Revit. Пришлём ссылкой.
+• Расчёт по проекту: пришлите развёртку стены — вернём спецификацию по артикулам и смету.
+• Счёт и закрывающие документы для компаний и ИП, по ЭДО или на бумаге.
+Напишите боту «3D-модели» и в какой программе работаете.
+ 16 views 16:00 
+ Написать в Telegram 
+ Для дизайнеров на сайте 
+ Наш декор — стеновые панели и молдинги 
+ Доставка и оплата 
+• По Санкт-Петербургу — 1–2 дня, по Ленобласти — 1–3 дня после оплаты, по тарифу перевозчика. Стоимость называем до оплаты.
+• В Москву и другие города — транспортной компанией, доставку оплачивает получатель.
+• Панели длиной 3 м едут в машине с кузовом от 3 м.
+• Оплата: частным покупателям — через СБП по ссылке, чек на e-mail; компаниям и ИП — по счёту.
+• Возврат — в течение 7 дней, если товар не распилен, не окрашен и не монтировался.
+ 20 views 16:00 
+ Доставка Оплата и возврат 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели, плинтусы и молдинги в Санкт-Петербурге.
+• Реечные панели под покраску — 18 профилей, длина 3 м
+• Панели под дерево — 28 декоров, красить не нужно
+• Напольные плинтусы — 27 профилей, есть с каналом для кабеля и с подсветкой
+• Молдинги — 28 профилей для буазери и обрамления
+• Потолочные плинтусы и уголки 
+ Расчёт стены в 3D : размер стены → панель → цвет, и сразу штуки, коробки и сумма.
+Цены, наличие и заказ — в нашем боте: напишите артикул, например «А907 3,2 на 2,7», и он посчитает.
+Доставка по Санкт-Петербургу и Ленобласти, в другие города — транспортной компанией.
+ 23 views 16:01 
+ Каталог на сайте 
+ Рассчитать стену Написать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели и молдинги pinned a photo
+ 16:01 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Под дерево: «орех тёмный» 3-9 
+Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
+• 120×12×3000 мм — от пола до потолка, без стыков
+• ударопрочная и влагостойкая
+• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ 3-9 — фото, 3D, цена 
+ Примерить на свою стену Все декоры 
+ Наш декор — стеновые панели и молдинги 
+ 2 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус A703 — с каналом для кабеля 
+Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
+• 80×15×2000 мм
+• белый, под покраску в цвет стены
+• ударопрочный и влагостойкий
+На фото — 3D-визуализация.
+ 2 views 09:00 
+ A703 — фото, 3D, цена 
+ Все плинтусы Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 2 views 09:00 
+ Читать статью 
+ Все плинтусы
 
 ССЫЛКИ:
-/
-/_nuxt/0dVukMUh.js
-/_nuxt/3GGPw30n.js
-/_nuxt/41nHLnW3.js
-/_nuxt/6qqCVz_7.js
-/_nuxt/8VCycq5X.js
-/_nuxt/B9q-Fa7x.js
-/_nuxt/BG68GTpY.js
-/_nuxt/BRTx1PBU.js
-/_nuxt/BTdvw9Zg.js
-/_nuxt/BZcAnTYu.js
-/_nuxt/Ba88sknZ.js
-/_nuxt/BfrCzLJp.js
-/_nuxt/Bk2HEuO0.js
-/_nuxt/BnjhyGLM.js
-/_nuxt/BoCjaoja.js
-/_nuxt/C1UbbX8Q.js
-/_nuxt/C2Uepw-g.js
-/_nuxt/C3yTwb6a.js
-/_nuxt/C40OCfI0.js
-/_nuxt/CDmjgaK2.js
-/_nuxt/CFLO_BgF.js
-/_nuxt/CHsiHj1Y.js
-/_nuxt/CIcov6r5.js
-/_nuxt/CQD0OBPV.js
-/_nuxt/CVNS2noL.js
-/_nuxt/C_GeS1kz.js
-/_nuxt/Cavo8x4D.js
-/_nuxt/Cc3hZFK0.js
-/_nuxt/Cd5eTtCz.js
-/_nuxt/CgJVJ5m-.js
-/_nuxt/Cl-ojDXU.js
-/_nuxt/Co1S4J1I.js
-/_nuxt/CoWo9R2p.js
-/_nuxt/Cpj98o6Y.js
-/_nuxt/CqVrwWsQ.js
-/_nuxt/CvEK9gUk.js
-/_nuxt/CwYboQK4.js
-/_nuxt/Cy2db_u8.js
-/_nuxt/D2Ve2iVj.js
-/_nuxt/D3oQhIcN.js
-/_nuxt/D7zECcp-.js
-/_nuxt/DDJW8JJZ.js
-/_nuxt/DHQcH9yI.js
-/_nuxt/DL3wxB49.js
-/_nuxt/DLm-TbLT.js
-/_nuxt/DOy4ytwC.js
-/_nuxt/DQ9FBS4-.js
-/_nuxt/DUbYlb-l.js
-/_nuxt/D_i0mTRn.js
-/_nuxt/DcvfT3Og.js
-/_nuxt/Djsu2t2M.js
-/_nuxt/DmkgnCty.js
-/_nuxt/Dn4W0xlQ.js
-/_nuxt/Dwcg0_5Q.js
-/_nuxt/DzUGNIeN.js
-/_nuxt/Dz_e-2sV.js
-/_nuxt/FoYKsijF.js
-/_nuxt/GSCo82up.js
-/_nuxt/K2W2iEhl.js
-/_nuxt/M-RfmGYs.js
-/_nuxt/MXOnpwlp.js
-/_nuxt/Ozmk57Ji.js
-/_nuxt/SetlActions.DK9XWhIS.css
-/_nuxt/SetlBreadcrumbs.BhbjUX_G.css
-/_nuxt/SetlButton.QLN51aQ9.css
-/_nuxt/SetlCheckboxTags.D5z7K5ek.css
-/_nuxt/SetlCitySelect.DN0Fyg18.css
-/_nuxt/SetlDropdown.TndN2EkZ.css
-/_nuxt/SetlDropdownList.BO_M495A.css
-/_nuxt/SetlEmptyState.BxQLKpWe.css
-/_nuxt/SetlExpander.D0-DyLrE.css
-/_nuxt/SetlGroupChip.DJn8lp6b.css
-/_nuxt/SetlHeroPromotions.oRBeJ8aH.css
-/_nuxt/SetlHint.D7BUWEN5.css
-/_nuxt/SetlLink.BcvnH8ME.css
-/_nuxt/SetlMap.C5t63_q1.css
-/_nuxt/SetlModal.lhoZ2mQQ.css
-/_nuxt/SetlNavigation.G0PnB6Xb.css
-/_nuxt/SetlPageHeader.CwcGjQjP.css
-/_nuxt/SetlPageMenu.CkoSwUPr.css
-/_nuxt/SetlPagination.BE4tiPqh.css
-/_nuxt/SetlPicture.CPX4rjNt.css
-/_nuxt/SetlProjectCard.J03tII5S.css
-/_nuxt/SetlProjectCardAdvantage.DecJiWk_.css
-/_nuxt/SetlProjectCardSlider.XPXd7RXK.css
-/_nuxt/SetlProjectsList.DW1JR1M5.css
-/_nuxt/SetlProjectsMap.BOm83W6V.css
-/_nuxt/SetlProjectsMapPopup.DopGRrLw.css
-/_nuxt/SetlRange.N9ku79p6.css
-/_nuxt/SetlSelect.BkMXTq6v.css
-/_nuxt/SetlSwiper.CWt8Tda2.css
-/_nuxt/SetlTabs.DseasxbA.css
-/_nuxt/SetlTag.DEVyj08X.css
-/_nuxt/SetlTags.DJgSUSZG.css
-/_nuxt/SetlTextContent.Cau_iX19.css
-/_nuxt/SetlTooltip.Tjt_y-39.css
-/_nuxt/Zkv7zc1h.js
-/_nuxt/_AbmI11h.js
-/_nuxt/b_x3Qh4a.js
-/_nuxt/entry.G06tKn28.css
-/_nuxt/fTcuc_yf.js
-/_nuxt/i1vE-57d.js
-/_nuxt/i96TSxcD.js
-/_nuxt/icons.abEI4lB-.svg
-/_nuxt/infra.DHkivKjJ.svg
-/_nuxt/irJ5B7yN.js
-/_nuxt/mRNvoov5.js
-/_nuxt/p5hIKWvw.js
-/_nuxt/rBfMmmpD.js
-/_nuxt/thtRDo1x.js
-/_nuxt/useBuildingFilter.DLq5mvI2.css
-/_nuxt/z_d6bJuc.js
-/about
-/buildings/search/flats/spb
-/contacts
-/customers
-/favorite
-/fonts/Inter/Inter-Medium.woff2
-/fonts/Inter/Inter-Regular.woff2
-/fonts/Inter/Inter-SemiBold.woff2
-/fonts/Montserrat/Montserrat-Medium.woff2
-/fonts/Montserrat/Montserrat-SemiBold.woff2
-/investors
-/lifestyle
-/news
-/news/2967
-/news/2968
-/news/2969
-/news/2970
-/news/95624
-/owners
-/projects/aristokrat
-/projects/artilleriiskaya
-/projects/astra-kontinental
-/projects/chistoe-nebo
-/projects/crystal-hall
-/projects/dom-na-kirochnoi
-/projects/dvortsovyi-fasad
-/projects/gorod-zvezd
-/projects/grand-view
-/projects/green-kvartal
-/projects/imperial-club
-/projects/krony-i-volny
-/projects/lake-city-10
-/projects/lake-city-11
-/projects/lake-city-4
-/projects/lake-city-7
-/projects/lake-city-9
-/projects/panorama-park-u-sosnovki
-/projects/paradnyi-ansambl
-/projects/petrovskii-kvartal
-/projects/praim-primorskii
-/projects/prityazhenie-na-vyborgskoi
-/projects/pulse-premier
-/projects/search/kaliningrad
-/projects/search/spb
-/projects/search/spb/classtype-comfort
-/projects/search/spb/classtype-high_comfort
-/projects/search/spb/classtype-premium
-/projects/senat
-/projects/setl-loft
-/projects/setl-palace
-/projects/setl-rivera
-/projects/stockholm
-/projects/svetlana-park
-/projects/the-one
-/projects/the-residence
-/projects/univer-city
-/sustainability
-/tenders/partnership
-https://job.setlgroup.ru/
-https://lk.pn.ru/auth
-https://setlgroup.ru/
-https://setlgroup.ru/back/documents/ohrana-truda
-https://setlgroup.ru/back/documents/personal-data
-https://setlgroup.ru/back/documents/requisites
-https://setlgroup.ru/lifestyle
-https://t.me/setlgroup
-https://vk.com/setlgroupnews
-mailto:info@setlgroup.ru
-tel:+7 812 33-55-111
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=c2dd31a508131a27b9_12511582200000489010
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=65
+/s/nashdekorspb?before=86
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/?utm_source=tg
+https://nashdekor.ru/catalog/moldingi/?utm_source=tg
+https://nashdekor.ru/catalog/paneli-pod-derevo/
+https://nashdekor.ru/catalog/paneli-pod-derevo/?utm_source=tg
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/catalog/plintusy/?utm_source=tg
+https://nashdekor.ru/catalog/reechnye-paneli/?utm_source=tg
+https://nashdekor.ru/catalog/ugolki/?utm_source=tg
+https://nashdekor.ru/dostavka/?utm_source=tg
+https://nashdekor.ru/oplata/?utm_source=tg
+https://nashdekor.ru/p/3-9/
+https://nashdekor.ru/p/a703/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/65
+https://t.me/nashdekorspb/65?single
+https://t.me/nashdekorspb/66?single
+https://t.me/nashdekorspb/67?single
+https://t.me/nashdekorspb/68?single
+https://t.me/nashdekorspb/69?single
+https://t.me/nashdekorspb/70?single
+https://t.me/nashdekorspb/71
+https://t.me/nashdekorspb/72
+https://t.me/nashdekorspb/73
+https://t.me/nashdekorspb/74
+https://t.me/nashdekorspb/75
+https://t.me/nashdekorspb/76
+https://t.me/nashdekorspb/77
+https://t.me/nashdekorspb/77?single
+https://t.me/nashdekorspb/78?single
+https://t.me/nashdekorspb/79?single
+https://t.me/nashdekorspb/80
+https://t.me/nashdekorspb/81
+https://t.me/nashdekorspb/81?single
+https://t.me/nashdekorspb/82?single
+https://t.me/nashdekorspb/83?single
+https://t.me/nashdekorspb/84
+https://t.me/nashdekorspb/85
