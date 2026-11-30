@@ -1,2 +1,2 @@
-# 30.11 — обложка со смехом: 37
-thumb mo1ZnkhjVYI 37 --file=covers/37/cover_k30.jpg --public
+# 30.11 — обложка со смехом: 38
+thumb kLap1CYx4bs 38 --file=covers/38/cover_k30.jpg --public
