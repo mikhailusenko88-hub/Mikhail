@@ -1,4 +1,5 @@
 # имя | адрес | desktop|mobile | js
-# 18.11.2026 — галерея «в интерьере» серии 2 (17 мм)
-int27 | https://nashdekor.ru/?s=208&panel=2-7#calc | mobile | setTimeout(()=>document.getElementById('calc').scrollIntoView(),800)
-viz27 | https://nashdekor.ru/vizual/?s=209#2-7/cl | mobile | setTimeout(()=>window.scrollTo(0,0),300)
+# 30.11.2026 — цена под выбором цвета на телефоне, «Получить расчёт в MAX / Telegram» на главной
+a908m | https://nashdekor.ru/p/a908/?s=301 | mobile | setTimeout(()=>{const b=document.querySelector('aside.buy');console.error('CHECK buy prev='+((b.previousElementSibling||{}).className)+' top='+Math.round(b.getBoundingClientRect().top+scrollY));window.scrollTo(0,520)},300)
+a908d | https://nashdekor.ru/p/a908/?s=302 | desktop | setTimeout(()=>{const b=document.querySelector('aside.buy');console.error('CHECK buy parent='+b.parentNode.className)},300)
+calcm | https://nashdekor.ru/?s=303&panel=A907&w=320&h=270&o=1.5#calc | mobile | setTimeout(()=>{const m=document.getElementById('calcMsg');console.error('CHECK calcMsg hidden='+m.hidden+' tg='+document.getElementById('calcTg').href);m.scrollIntoView({block:'center'})},900)
