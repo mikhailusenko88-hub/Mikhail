@@ -105,3 +105,5 @@
 | shorts | 2026-11-29 | 3 | Brazil vs Ukraine vs Netherlands | https://youtube.com/shorts/xPCwdKEIlVY | public (только Shorts) |
 | shorts | 2026-11-30 | 1 | Germany vs Pakistan vs Italy | https://youtube.com/shorts/nC6qd5229lU | public (только Shorts) |
 | shorts | 2026-11-30 | 2 | Germany vs Ukraine vs Netherlands | https://youtube.com/shorts/qi_P-_N4dH0 | public (только Shorts) |
+| 81 | 2026-11-30 | 3 | S2 SEASON 2 · GRAND FINAL | https://youtu.be/nyzNyN9CITY | public |
+| shorts | 2026-11-30 | 3 | Germany vs Philippines vs Egypt | https://youtube.com/shorts/v9MK4qHwrSU | |

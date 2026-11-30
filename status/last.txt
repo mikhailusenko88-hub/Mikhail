@@ -1,93 +1,129 @@
-ВЫЛОЖЕНО #80 2026-11-30 слот 2: Shorts https://youtube.com/shorts/qi_P-_N4dH0 (public, без длинного), за 470 с
+ВЫЛОЖЕНО #81 2026-11-30 слот 3: https://youtu.be/nyzNyN9CITY (public) + Shorts https://youtube.com/shorts/v9MK4qHwrSU, за 987 с
 
 {
- "title": "24 Countries, 3 Lives ❤️ Germany vs Ukraine vs Netherlands | Country Marble Survival #67",
- "description": "Flagball Arena · Season 2, Race 67 of 67: 24 countries, 3 stages — the last 7 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤, Brunei ❤, Denmark ❤❤, El Salvador ❤, Georgia ❤, Germany ❤, Haiti ❤, Hungary ❤, Ireland ❤, Jordan ❤, Liechtenstein ❤, Madagascar ❤❤, Malawi ❤, Mali ❤, Nauru ❤❤, Netherlands ❤❤, New Zealand ❤❤, Qatar ❤, Saint Kitts and Nevis ❤❤, Serbia ❤, Tanzania ❤, Ukraine ❤, Vanuatu ❤, Yemen ❤❤.\n\nCountries still in the game before this race: 54 of 193.\nNext race: Season 2 · Grand Final. Grand Final: Nov 30.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Nov 30 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 80,
+ "title": "GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race",
+ "description": "Flagball Arena · Season 2 GRAND FINAL: the last 32 countries of the world in one marble race, 7 stages, only one champion.\n\nThe 32 finalists: Algeria, Austria, Azerbaijan, Bahrain, Bhutan, Brunei, Chad, Chile, Cuba, Denmark, Egypt, Eswatini, Gabon, Germany, Grenada, Honduras, Latvia, Luxembourg, Madagascar, Marshall Islands, Nauru, Netherlands, New Zealand, Philippines, Saint Kitts and Nevis, Seychelles, Sri Lanka, Togo, Tonga, Trinidad and Tobago, Vanuatu, Yemen.\n\nCountries still in the game before this race: 49 of 193.\nNext race: Season 3 · Race 1.\n\nHow it works: all 193 countries race in heats → Round 2 → Semi-finals → Grand Final, then a new season starts. New races every day.\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 81,
  "date": "2026-11-30",
- "slot": 2,
+ "slot": 3,
  "season": 2,
- "round": 1,
- "heat": 67,
- "heats": 67,
- "survive": 17,
- "final": false,
- "kind": "heat",
- "label": "RACE 67/67",
- "n": 24,
+ "round": 4,
+ "heat": 1,
+ "heats": 1,
+ "survive": 1,
+ "final": true,
+ "kind": "final",
+ "label": "SEASON 2 · GRAND FINAL",
+ "n": 32,
  "lives_mode": true,
- "losers": 7,
+ "losers": 31,
  "mega": false,
  "codes": [
-  "dk",
-  "ht",
-  "li",
-  "jo",
-  "tz",
-  "bn",
-  "ua",
-  "de",
-  "mg",
-  "qa",
-  "nz",
-  "mw",
-  "sv",
-  "vu",
+  "eg",
+  "sc",
   "nr",
-  "ad",
-  "ge",
-  "ml",
+  "lu",
+  "td",
+  "bt",
   "ye",
-  "rs",
-  "nl",
+  "nz",
   "kn",
-  "ie",
-  "hu"
+  "az",
+  "ga",
+  "dk",
+  "bh",
+  "mh",
+  "at",
+  "dz",
+  "hn",
+  "gd",
+  "ph",
+  "de",
+  "cl",
+  "lk",
+  "to",
+  "nl",
+  "lv",
+  "tg",
+  "cu",
+  "vu",
+  "sz",
+  "bn",
+  "mg",
+  "tt"
  ],
  "spans": [
   [
    7.800000000000001,
-   70.93333333333334,
-   74.53333333333333
+   74.56666666666666,
+   78.16666666666666
   ],
   [
-   78.13333333333333,
-   142.73333333333332,
-   146.33333333333331
+   81.76666666666665,
+   151.86666666666665,
+   155.46666666666664
   ],
   [
-   149.9333333333333,
-   211.0333333333333,
-   214.6333333333333
+   159.06666666666663,
+   222.19999999999996,
+   225.79999999999995
+  ],
+  [
+   229.39999999999995,
+   292.83333333333326,
+   296.4333333333333
+  ],
+  [
+   300.0333333333333,
+   359.1333333333333,
+   362.73333333333335
+  ],
+  [
+   366.33333333333337,
+   424.6,
+   428.20000000000005
+  ],
+  [
+   431.80000000000007,
+   496.5333333333334,
+   496.5333333333334
   ]
  ],
- "duration": 239.63333333333333,
+ "duration": 521.5333333333333,
  "heats_in_video": 1,
  "races": [
-  80
+  81
  ],
  "featured": [
   "de",
-  "ua",
-  "nl"
- ]
+  "ph",
+  "eg"
+ ],
+ "video_id": "nyzNyN9CITY",
+ "privacy": "public"
 }
 
 --- журнал ---
-14:30:36 режим publish, гонка #80, 2026-11-30 слот 2, событие workflow_dispatch
-14:30:36 по плану: S2 RACE 67/67
-14:30:36 канал: Flagball Arena
-14:30:36 в этом видео заездов: 1 (раунд 1, осталось в раунде 1)
-гонка #80 2026-11-30 слот 2: S2 RACE 67/67, 24→17, участники: DNK HTI LIE JOR TZA BRN UKR DEU MDG QAT NZL MWI SLV VUT NRU AND GEO MLI YEM SRB NLD KNA IRL HUN
-  этап 1: 24→22, блоков 11 ['ring_gate', 'trapdoors', 'bumpers', 'stairs', 'twin_rings', 'glass', 'sliders', 'drum', 'comb', 'windmills', 'pushers'], Q-финиш 60.6 c, кадров 1894
-  этап 2: 22→19, блоков 12 ['bumpers', 'windmills', 'ring_gate', 'split', 'drum', 'trapdoors', 'pushers', 'zigzag', 'comb', 'pegs', 'pendulums', 'sliders'], Q-финиш 62.1 c, кадров 1938
-  этап 3: 19→17, блоков 12 ['drum', 'windmills', 'pushers', 'tunnels', 'rotor', 'stairs', 'glass', 'trapdoors', 'pendulums', 'ring_gate', 'twin_rings', 'bumpers'], Q-финиш 58.6 c, кадров 1833
-длительность ролика ≈ 4.0 мин
-готово: 7189 кадров за 448 с
-кадров 7189, 3.99 мин, рендер 449 с
-выжили: VUT YEM MLI UKR QAT NRU MWI LIE SRB NZL DEU BRN KNA TZA SLV DNK HUN
-14:38:05 заезд 1/1 готов: 130 МБ, 449 с
-14:38:06 видео готово: 130 МБ, 4.0 мин, 450 с с начала; название: 24 Countries, 3 Lives ❤️ Germany vs Ukraine vs Netherlands | Country Marble Survival #67
-14:38:23 Shorts готов: 26 с — Germany on its LAST life ❤️ Germany vs Ukraine vs Netherlands — Who Survives? #shorts
-14:38:23 длинное видео в этом слоте: нет (только Shorts)
-14:38:25 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+22:30:41 режим publish, гонка #81, 2026-11-30 слот 3, событие workflow_dispatch
+22:30:41 по плану: S2 SEASON 2 · GRAND FINAL
+22:30:42 канал: Flagball Arena
+22:30:42 в этом видео заездов: 1 (раунд 4, осталось в раунде 1)
+гонка #81 2026-11-30 слот 3: S2 SEASON 2 · GRAND FINAL, 32→1, участники: EGY SYC NRU LUX TCD BTN YEM NZL KNA AZE GAB DNK BHR MHL AUT DZA HND GRD PHL DEU CHL LKA TON NLD LVA TGO CUB VUT SWZ BRN MDG TTO
+  этап 1: 32→26, блоков 12 ['bumpers', 'tunnels', 'trapdoors', 'zigzag', 'pegs', 'comb', 'glass', 'pendulums', 'sliders', 'pushers', 'stairs', 'split'], Q-финиш 64.2 c, кадров 2003
+  этап 2: 26→20, блоков 13 ['stairs', 'zigzag', 'trapdoors', 'split', 'rotor', 'ring_gate', 'glass', 'windmills', 'comb', 'sliders', 'pegs', 'twin_rings', 'pendulums'], Q-финиш 67.5 c, кадров 2103
+  этап 3: 20→15, блоков 12 ['zigzag', 'pegs', 'glass', 'trapdoors', 'ring_gate', 'tunnels', 'twin_rings', 'comb', 'bumpers', 'split', 'drum', 'windmills'], Q-финиш 60.6 c, кадров 1894
+  этап 4: 15→10, блоков 12 ['drum', 'zigzag', 'split', 'twin_rings', 'pendulums', 'bumpers', 'pushers', 'trapdoors', 'pegs', 'comb', 'glass', 'tunnels'], Q-финиш 60.9 c, кадров 1903
+  этап 5: 10→6, блоков 12 ['stairs', 'comb', 'windmills', 'trapdoors', 'split', 'sliders', 'pushers', 'pendulums', 'bumpers', 'rotor', 'zigzag', 'drum'], Q-финиш 56.5 c, кадров 1773
+  этап 6: 6→3, блоков 11 ['rotor', 'trapdoors', 'stairs', 'bumpers', 'glass', 'split', 'zigzag', 'twin_rings', 'sliders', 'comb', 'pushers'], Q-финиш 55.7 c, кадров 1748
+  этап 7: 3→3, блоков 13 ['windmills', 'tunnels', 'pendulums', 'bumpers', 'zigzag', 'ring_gate', 'twin_rings', 'pegs', 'stairs', 'drum', 'comb', 'sliders', 'glass'], Q-финиш 62.2 c, кадров 1942
+длительность ролика ≈ 8.7 мин
+готово: 15646 кадров за 946 с
+кадров 15646, 8.69 мин, рендер 948 с
+победитель: AUT
+22:46:30 заезд 1/1 готов: 294 МБ, 948 с
+22:46:30 видео готово: 294 МБ, 8.7 мин, 949 с с начала; название: GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race
+22:46:47 Shorts готов: 22 с — Race 1/1: 31 of 32 lose a life 😱 Germany vs Philippines vs Egypt #shorts
+22:46:47 длинное видео в этом слоте: да
+22:47:06 обложка: 200 
+22:47:06 в плейлисте
+22:47:07 статус на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
