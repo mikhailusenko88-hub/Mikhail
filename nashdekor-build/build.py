@@ -11,6 +11,7 @@
 Цены и наличие на страницах при заходе обновляются из CRM (crm.nashdekor.ru/api/catalog), как на главной.
 """
 import json, os, re, sys, html, datetime, shutil, hashlib
+from urllib.parse import quote   # артикул в ссылке ?panel= — «GS 2» → GS%202 (30.11.2026)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(os.path.dirname(HERE), "0f7s1eez")
@@ -410,12 +411,12 @@ def about(x):
     if c == "panel":
         out.append("<p>%s — стеновая реечная панель ARTDEC (декоративные рейки для стен, ламели) из дюрополимера, %s. Длина 3 м закрывает стену до потолка без горизонтального стыка; при большей высоте панели стыкуются по длине. Куда ставят: ТВ-зона, изголовье кровати, прихожая, стена за диваном, перегородки.</p>" % (esc(a), esc(x["d"].split(",")[0])))
         out.append("<p>Панель поставляется белой, под покраску: красится в любой цвет вместе со стеной, стыки между панелями шпаклюются. Монтаж на клей (жидкие гвозди), в среднем один тюбик на 5 панелей.</p>")
-        out.append("<p><b>Сколько нужно:</b> ширина стены ÷ %d мм = число панелей в ряд, плюс запас 10%% на подрезку. Точный расчёт с плинтусом и карнизом — в <a href=\"%s?panel=%s#calc\" style=\"color:var(--ink)\">3D-расчёте стены</a>.</p>" % (x["w"], ROOT, esc(a)))
+        out.append("<p><b>Сколько нужно:</b> ширина стены ÷ %d мм = число панелей в ряд, плюс запас 10%% на подрезку. Точный расчёт с плинтусом и карнизом — в <a href=\"%s?panel=%s#calc\" style=\"color:var(--ink)\">3D-расчёте стены</a>.</p>" % (x["w"], ROOT, esc(quote(a))))
     elif c == "color":
         s = series(x)
         out.append("<p>%s — реечная панель серии %s (%s) с готовым декором «%s» на чёрной основе. Красить не нужно: ламели уже с покрытием, основа между ними матовая чёрная. Размер %s.</p>" % (esc(a), s, WOOD_NAMES.get(s, "ламели"), esc(x["d"].split(",")[0]), dims(x)))
         out.append("<p>Все декоры серии %s одинаковы по размеру и цене — их можно сочетать на одной стене. В коробке %d шт одного декора. Монтаж на клей (жидкие гвозди).</p>" % (s, x["b"]))
-        out.append("<p><b>Сколько нужно:</b> ширина стены ÷ %d мм = число панелей в ряд, плюс запас 10%% на подрезку. Панель шириной %d мм, но край заходит под соседнюю на 3–4 мм (замок) — поэтому считаем по %d мм. Точный расчёт — в <a href=\"%s?panel=%s#calc\" style=\"color:var(--ink)\">расчёте стены</a>.</p>" % (x.get("s", x["w"]), x["w"], x.get("s", x["w"]), ROOT, esc(a)))
+        out.append("<p><b>Сколько нужно:</b> ширина стены ÷ %d мм = число панелей в ряд, плюс запас 10%% на подрезку. Панель шириной %d мм, но край заходит под соседнюю на 3–4 мм (замок) — поэтому считаем по %d мм. Точный расчёт — в <a href=\"%s?panel=%s#calc\" style=\"color:var(--ink)\">расчёте стены</a>.</p>" % (x.get("s", x["w"]), x["w"], x.get("s", x["w"]), ROOT, esc(quote(a))))
         out.append("<p>Готовой торцевой планки к этим панелям нет: открытый край на внешнем углу или в конце композиции закрывают узким молдингом, например <a href=\"%sp/%s/\" style=\"color:var(--ink)\">A611</a>, окрашенным в тон основы или стены. Клея (жидкие гвозди) достаточно, саморезы не нужны.</p>" % (ROOT, slug("A611")))
     elif c == "mold":
         extra = " Сзади — канал под кабель." if "канал" in x["d"] else ""
@@ -541,7 +542,7 @@ def product_page(x):
                   '<div class="wres"><div><div class="eyebrow">На эту стену</div><b class="num" id="wPcs">—</b><small class="note" id="wPack"></small></div>'
                   '<div style="text-align:right"><div class="eyebrow">Предварительно</div><b class="num" id="wSum">—</b><small class="note" id="wArea"></small></div></div>'
                   '<div class="wbtns"><button class="btn" type="button" id="wOrder">Заказать это количество</button>'
-                  '<a class="btn ghost" id="wFull" href="%s?panel=%s#calc">Расчёт с плинтусом и карнизом</a></div></div>' % (ROOT, esc(a)))
+                  '<a class="btn ghost" id="wFull" href="%s?panel=%s#calc">Расчёт с плинтусом и карнизом</a></div></div>' % (ROOT, esc(quote(a))))
 
     # цвет / декор
     if is_wood:
@@ -586,7 +587,7 @@ def product_page(x):
     revs_html = ('<div class="revs"><h2>Отзывы</h2>%s</div>' % "".join(review_html(r, ROOT) for r in revs)) if revs else ""
 
     price_b = ('<b class="num" id="price">%s ₽</b>' % fmt(x["r"])) if x.get("r") else '<b id="price">По запросу</b>'
-    calc_btn = ('<a class="btn ghost" id="toCalc" href="%s?panel=%s#calc">В интерьере и расчёт на стену</a>' % (ROOT, esc(a))) if c in ("panel", "color") else ""
+    calc_btn = ('<a class="btn ghost" id="toCalc" href="%s?panel=%s#calc">В интерьере и расчёт на стену</a>' % (ROOT, esc(quote(a)))) if c in ("panel", "color") else ""
     per = ("за штуку · ≈ <span id=\"pm2\">%s</span> ₽/м² · %d шт в коробке" % (fmt(m2(x)), x["b"])) if m2(x) else "за штуку · %d шт в коробке" % x["b"]
     buy = ('<aside class="buy" aria-label="Цена и заказ"><div class="price">%s<small>%s</small></div><div class="%s" id="stock">%s</div>'
            '<div class="qty"><span class="qlbl">Количество</span><button type="button" id="qMinus" aria-label="Меньше">−</button><input type="number" id="qty" min="1" max="9999" value="1" inputmode="numeric" aria-label="Количество, штук">'

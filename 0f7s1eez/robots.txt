@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /pochta/
+Disallow: /?panel=
 
 Sitemap: https://nashdekor.ru/sitemap.xml
