@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-11-29 слот 3: mass_cars №17 https://youtube.com/shorts/UsNJg8Gvv_4, за 28 с
+ВЫЛОЖЕНО 2026-11-30 слот 1: mass_cars №18 https://youtube.com/shorts/QfpfhAXaBHM, за 44 с
 
 {
- "title": "1000 ta shar! Cobalt, Kia K5, Tracker… Qaysi mashina yutadi? Какая машина победит? №17 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Cobalt, Tahoe, Equinox, Tracker, Gentra, Captiva, Matiz, Nexia, BYD Song, Kia K5\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Nexia, Gentra, BYD Song… Qaysi mashina yutadi? Какая машина победит? №18 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Cobalt, Malibu, Tahoe, Matiz, BYD Song, Lacetti, Gentra, Onix, Tico, Nexia\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -19,24 +19,25 @@
   "chevrolet",
   "1000 marbles",
   "Cobalt",
+  "Malibu",
   "Tahoe",
-  "Equinox",
-  "Tracker"
+  "Matiz"
  ]
 }
 
 --- журнал (время Ташкента) ---
-19:35:26 режим publish, событие workflow_dispatch
-19:35:27 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:33 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-19:35:33 «1000 ta shar» (cars) №17: Cobalt, Tahoe, Equinox, Tracker, Gentra, Captiva, Matiz, Nexia, BYD Song, Kia K5
-19:35:37 «1000 шарик»: действие 19.8 с, ролик 24.3 с; в кубке 359; победа Nexia 44
-19:35:37 кадр 0 / 729
-19:35:40 кадр 150 / 729
-19:35:43 кадр 300 / 729
-19:35:45 кадр 450 / 729
-19:35:47 кадр 600 / 729
-19:35:52 ролик готов: 24 с, 10 МБ, сборка 25 с; победил Nexia, топ-3: Nexia, Tracker, Matiz, в кубке 359
-19:35:53 YouTube: https://youtube.com/shorts/UsNJg8Gvv_4
-19:35:54 в плейлисте
-19:35:54 статус: public uploaded
+11:35:29 режим publish, событие workflow_dispatch
+11:35:30 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:42 комментарии: роликов просмотрено: 15, комментариев: 0
+11:35:43 «1000 ta shar» (cars) №18: Cobalt, Malibu, Tahoe, Matiz, BYD Song, Lacetti, Gentra, Onix, Tico, Nexia
+11:35:48 «1000 шарик»: действие 21.8 с, ролик 26.3 с; в кубке 373; победа Lacetti 49
+11:35:48 кадр 0 / 789
+11:35:52 кадр 150 / 789
+11:35:56 кадр 300 / 789
+11:35:59 кадр 450 / 789
+11:36:02 кадр 600 / 789
+11:36:08 кадр 750 / 789
+11:36:10 ролик готов: 26 с, 11 МБ, сборка 41 с; победил Lacetti, топ-3: Lacetti, Onix, Nexia, в кубке 373
+11:36:12 YouTube: https://youtube.com/shorts/QfpfhAXaBHM
+11:36:13 в плейлисте
+11:36:13 статус: public uploaded

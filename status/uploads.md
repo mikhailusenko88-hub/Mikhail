@@ -72,3 +72,4 @@
 | 2026-11-29 | 1 | mass_cars №16 | Gentra | https://youtube.com/shorts/eHJeszdPQos | public |
 | 2026-11-29 | 2 | mass_cities №8 | Shahrisabz | https://youtube.com/shorts/joboaEnoPCI | public |
 | 2026-11-29 | 3 | mass_cars №17 | Nexia | https://youtube.com/shorts/UsNJg8Gvv_4 | public |
+| 2026-11-30 | 1 | mass_cars №18 | Lacetti | https://youtube.com/shorts/QfpfhAXaBHM | public |

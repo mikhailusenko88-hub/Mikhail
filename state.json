@@ -1736,6 +1736,16 @@
    "link": "https://youtube.com/shorts/UsNJg8Gvv_4",
    "title": "1000 ta shar! Cobalt, Kia K5, Tracker… Qaysi mashina yutadi? Какая машина победит? №17 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 18,
+   "final": false,
+   "link": "https://youtube.com/shorts/QfpfhAXaBHM",
+   "title": "1000 ta shar! Nexia, Gentra, BYD Song… Qaysi mashina yutadi? Какая машина победит? №18 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1746,28 +1756,28 @@
  ],
  "mass": {
   "cars": {
-   "no": 17,
+   "no": 18,
    "cnt": {
-    "Malibu": 7,
+    "Malibu": 8,
     "Damas": 7,
-    "Onix": 7,
+    "Onix": 8,
     "Kia K5": 7,
-    "Gentra": 17,
-    "Nexia": 17,
-    "BYD Song": 7,
-    "Cobalt": 17,
-    "Matiz": 7,
-    "Lacetti": 7,
+    "Gentra": 18,
+    "Nexia": 18,
+    "BYD Song": 8,
+    "Cobalt": 18,
+    "Matiz": 8,
+    "Lacetti": 8,
     "Equinox": 7,
     "Labo": 7,
     "Spark": 7,
-    "Tahoe": 7,
+    "Tahoe": 8,
     "Jiguli": 7,
     "Captiva": 7,
     "Chery Tiggo": 7,
     "Epica": 7,
     "Tracker": 7,
-    "Tico": 7
+    "Tico": 8
    },
    "results": [
     {
@@ -1990,6 +2000,19 @@
      ],
      "in_cup": 359,
      "link": "https://youtube.com/shorts/UsNJg8Gvv_4"
+    },
+    {
+     "no": 18,
+     "date": "2026-11-30",
+     "slot": 1,
+     "winner": "Lacetti",
+     "top3": [
+      "Lacetti",
+      "Onix",
+      "Nexia"
+     ],
+     "in_cup": 373,
+     "link": "https://youtube.com/shorts/QfpfhAXaBHM"
     }
    ]
   },
