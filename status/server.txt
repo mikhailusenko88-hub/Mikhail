@@ -1,9 +1,9 @@
 Сервер: 206.168.213.210
-Проверка: 2026-11-30 17:25 UTC (20:25 МСК) из GitHub (US)
+Проверка: 2026-11-30 17:43 UTC (20:43 МСК) из GitHub (US)
 
-=== Попытка 1 — 20:25:18 МСК
+=== Попытка 1 — 20:43:42 МСК
 --- ping
-3 packets transmitted, 0 received, 100% packet loss, time 2078ms
+3 packets transmitted, 0 received, 100% packet loss, time 2071ms
 
 --- порты TCP
 22 открыт
@@ -13,29 +13,12 @@
 8080 НЕ отвечает
 8443 НЕ отвечает
 --- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://206.168.213.210/ -> 000 за 0.115681s
+--- http://206.168.213.210/ -> 000 за 0.167255s
 --- http://206.168.213.210/ не ответил
---- 8080 страница -> 000 0 байт за 0.122760s
+--- 8080 страница -> 000 0 байт за 0.165322s
 --- 8080 страница не ответила
 
-=== Попытка 2 — 20:25:43 МСК
---- ping
-3 packets transmitted, 0 received, 100% packet loss, time 2049ms
-
---- порты TCP
-22 открыт
-80 НЕ отвечает
-443 открыт
-2222 НЕ отвечает
-8080 НЕ отвечает
-8443 НЕ отвечает
---- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://206.168.213.210/ -> 000 за 0.116712s
---- http://206.168.213.210/ не ответил
---- 8080 страница -> 000 0 байт за 0.123417s
---- 8080 страница не ответила
-
-=== Попытка 3 — 20:26:07 МСК
+=== Попытка 2 — 20:44:07 МСК
 --- ping
 3 packets transmitted, 0 received, 100% packet loss, time 2058ms
 
@@ -47,28 +30,45 @@
 8080 НЕ отвечает
 8443 НЕ отвечает
 --- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://206.168.213.210/ -> 000 за 0.117370s
+--- http://206.168.213.210/ -> 000 за 0.167343s
 --- http://206.168.213.210/ не ответил
---- 8080 страница -> 000 0 байт за 0.122646s
+--- 8080 страница -> 000 0 байт за 0.165314s
+--- 8080 страница не ответила
+
+=== Попытка 3 — 20:44:31 МСК
+--- ping
+3 packets transmitted, 0 received, 100% packet loss, time 2060ms
+
+--- порты TCP
+22 открыт
+80 НЕ отвечает
+443 открыт
+2222 НЕ отвечает
+8080 НЕ отвечает
+8443 НЕ отвечает
+--- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
+--- http://206.168.213.210/ -> 000 за 0.167089s
+--- http://206.168.213.210/ не ответил
+--- 8080 страница -> 000 0 байт за 0.165366s
 --- 8080 страница не ответила
 
 === Все открытые TCP-порты (nmap)
-Host is up (0.13s latency).
+Host is up (0.17s latency).
 22/tcp  open  ssh
 443/tcp open  https
-Nmap done: 1 IP address (1 host up) scanned in 26.66 seconds
+Nmap done: 1 IP address (1 host up) scanned in 35.31 seconds
 
 === UDP (VPN AmneziaWG/WireGuard — open|filtered = норма, closed = порт не слушает)
 Not shown: 50 open|filtered udp ports (no-response)
-Nmap done: 1 IP address (1 host up) scanned in 6.13 seconds
+Nmap done: 1 IP address (1 host up) scanned in 6.12 seconds
 
 === Маршрут (последние шаги)
-19  *
 20  *
 21  *
 22  *
 23  *
-24  206.168.213.210  123.844 ms
+24  *
+25  206.168.213.210  165.134 ms
 
 === С других точек мира, сначала Россия (check-host.net)
 Соседей с открытыми портами: 198
@@ -134,11 +134,71 @@ Nmap done: 1 IP address (1 host up) scanned in 6.13 seconds
 
 ## tcp 206.168.213.210:22
 - RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 32 мс
-- AZ Baku: ОК 70 мс
+- AT Vienna: ОК 31 мс
+- AZ Baku: ОК 69 мс
 - BG Sofia: ОК 41 мс
-- BR Sao Paulo: ОК 210 мс
+- BR Sao Paulo: ОК 212 мс
 - CA Vancouver: ОК 153 мс
+- CH Zurich: ОК 29 мс
+- CH Zurich: ОК 41 мс
+- DE Frankfurt: ОК 23 мс
+- DE Langen: ОК 25 мс
+- DE Nuremberg: ОК 26 мс
+- ES Barcelona: ОК 47 мс
+- ES Madrid: ОК 49 мс
+- FR Paris: ОК 35 мс
+- GB London: ОК 24 мс
+- HK Hong Kong: ОК 201 мс
+- HU Nyiregyhaza: ОК 42 мс
+- ID Jakarta: ОК 181 мс
+- ID Jakarta: ОК 186 мс
+- IL Netanya: ОК 83 мс
+- IL Tel Aviv: ОК 82 мс
+- IN Mumbai: ОК 197 мс
+- IN Rajpura: ОК 171 мс
+- IR Isfahan: ОК 102 мс
+- IR Qom: ОК 85 мс
+- IR Shiraz: ОК 112 мс
+- IR Shiraz: ОК 93 мс
+- IR Tehran: ОК 104 мс
+- IR Tehran: ОК 84 мс
+- IR Tehran: ОК 84 мс
+- IR Tehran: ОК 98 мс
+- IS Reykjavik: ОК 53 мс
+- IT Milan: ОК 32 мс
+- IT Milan: ОК 33 мс
+- JP Tokyo: ОК 269 мс
+- KZ Karaganda: ОК 82 мс
+- MD Chisinau: ОК 57 мс
+- NL Amsterdam: ОК 19 мс
+- NL Meppel: ОК 27 мс
+- PL Warsaw: ОК 30 мс
+- PL Warsaw: ОК 39 мс
+- PT Viana: ОК 56 мс
+- RO Bucharest: ОК 44 мс
+- RS Belgrade: ОК 37 мс
+- SE Stockholm: ОК 1 мс
+- SE Stockholm: ОК 2 мс
+- SG Singapore: ОК 174 мс
+- SI Maribor: ОК 37 мс
+- TR Istanbul: ОК 61 мс
+- TR Istanbul: ОК 63 мс
+- UA Khmelnytskyi: ОК 44 мс
+- UA Kyiv: ОК 48 мс
+- US Atlanta: ОК 117 мс
+- US Dallas: ОК 130 мс
+- US Los Angeles: ОК 149 мс
+- US Miami: ОК 133 мс
+- US New York: ОК 97 мс
+- VN Ho Chi Minh City: ОК 257 мс
+
+## tcp 206.168.213.210:443
+- RU Saint Petersburg: ОК 13 мс
+- AT Vienna: ОК 31 мс
+- AZ Baku: ОК 69 мс
+- BG Sofia: ОК 41 мс
+- BR Sao Paulo: ОК 209 мс
+- CA Vancouver: ОК 152 мс
 - CH Zurich: ОК 29 мс
 - CH Zurich: ОК 41 мс
 - DE Frankfurt: ОК 23 мс
@@ -148,109 +208,49 @@ Nmap done: 1 IP address (1 host up) scanned in 6.13 seconds
 - ES Madrid: ОК 50 мс
 - FR Paris: ОК 27 мс
 - GB London: ОК 24 мс
-- HK Hong Kong: ОК 196 мс
+- HK Hong Kong: ОК 1219 мс
 - HU Nyiregyhaza: ОК 41 мс
-- ID Jakarta: ОК 180 мс
-- ID Jakarta: ОК 189 мс
+- ID Jakarta: ОК 179 мс
+- ID Jakarta: ОК 185 мс
 - IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 77 мс
-- IN Mumbai: ОК 214 мс
-- IN Rajpura: ОК 177 мс
-- IR Isfahan: ОК 101 мс
-- IR Qom: ОК 85 мс
-- IR Shiraz: ОК 117 мс
-- IR Shiraz: ОК 90 мс
-- IR Tehran: ОК 104 мс
-- IR Tehran: ОК 84 мс
-- IR Tehran: ОК 87 мс
-- IR Tehran: ОК 98 мс
-- IS Reykjavik: ОК 54 мс
+- IL Tel Aviv: ОК 82 мс
+- IN Mumbai: ОК 196 мс
+- IN Rajpura: НЕТ (?)
+- IR Isfahan: ОК 100 мс
+- IR Qom: ОК 82 мс
+- IR Shiraz: ОК 109 мс
+- IR Shiraz: ОК 93 мс
+- IR Tehran: ОК 100 мс
+- IR Tehran: ОК 81 мс
+- IR Tehran: ОК 82 мс
+- IR Tehran: ОК 95 мс
+- IS Reykjavik: ОК 53 мс
 - IT Milan: ОК 32 мс
 - IT Milan: ОК 33 мс
 - JP Tokyo: ОК 257 мс
-- KZ Karaganda: ОК 92 мс
+- KZ Karaganda: ОК 103 мс
 - MD Chisinau: ОК 57 мс
 - NL Amsterdam: ОК 18 мс
-- NL Meppel: ОК 30 мс
-- PL Warsaw: ОК 30 мс
+- NL Meppel: ОК 28 мс
+- PL Warsaw: ОК 31 мс
 - PL Warsaw: ОК 39 мс
 - PT Viana: ОК 56 мс
-- RO Bucharest: НЕТ (Connection timed out)
-- RS Belgrade: ОК 38 мс
-- SE Stockholm: ОК 1 мс
-- SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 288 мс
-- SI Maribor: ОК 34 мс
-- TR Istanbul: ОК 63 мс
-- TR Istanbul: ОК 64 мс
-- UA Khmelnytskyi: ОК 44 мс
-- UA Kyiv: ОК 56 мс
-- US Atlanta: ОК 123 мс
-- US Dallas: ОК 131 мс
-- US Los Angeles: ОК 149 мс
-- US Miami: ОК 135 мс
-- US New York: ОК 99 мс
-- VN Ho Chi Minh City: ОК 246 мс
-
-## tcp 206.168.213.210:443
-- RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 32 мс
-- AZ Baku: ОК 70 мс
-- BG Sofia: ОК 41 мс
-- BR Sao Paulo: ОК 209 мс
-- CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 29 мс
-- CH Zurich: ОК 41 мс
-- DE Frankfurt: ОК 29 мс
-- DE Langen: ОК 23 мс
-- DE Nuremberg: ОК 26 мс
-- ES Barcelona: ОК 44 мс
-- ES Madrid: ОК 49 мс
-- FR Paris: ОК 27 мс
-- GB London: ОК 24 мс
-- HK Hong Kong: ОК 1210 мс
-- HU Nyiregyhaza: ОК 40 мс
-- ID Jakarta: ОК 181 мс
-- ID Jakarta: ОК 186 мс
-- IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 77 мс
-- IN Mumbai: ОК 207 мс
-- IN Rajpura: НЕТ (?)
-- IR Isfahan: ОК 113 мс
-- IR Qom: ОК 82 мс
-- IR Shiraz: ОК 112 мс
-- IR Shiraz: ОК 90 мс
-- IR Tehran: ОК 106 мс
-- IR Tehran: ОК 107 мс
-- IR Tehran: ОК 80 мс
-- IR Tehran: ОК 88 мс
-- IS Reykjavik: ОК 55 мс
-- IT Milan: ОК 32 мс
-- IT Milan: ОК 33 мс
-- JP Tokyo: ОК 258 мс
-- KZ Karaganda: ОК 86 мс
-- MD Chisinau: ОК 57 мс
-- NL Amsterdam: ОК 18 мс
-- NL Meppel: ОК 29 мс
-- PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 39 мс
-- PT Viana: ОК 56 мс
-- RO Bucharest: ОК 46 мс
+- RO Bucharest: ОК 44 мс
 - RS Belgrade: ОК 37 мс
 - SE Stockholm: ОК 1 мс
 - SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 185 мс
+- SG Singapore: ОК 188 мс
 - SI Maribor: ОК 34 мс
 - TR Istanbul: ОК 60 мс
 - TR Istanbul: ОК 63 мс
-- UA Khmelnytskyi: ОК 51 мс
-- UA Kyiv: ОК 62 мс
-- US Atlanta: ОК 119 мс
-- US Dallas: ОК 131 мс
+- UA Khmelnytskyi: ОК 60 мс
+- UA Kyiv: ОК 53 мс
+- US Atlanta: ОК 118 мс
+- US Dallas: ОК 130 мс
 - US Los Angeles: ОК 149 мс
-- US Miami: ОК 133 мс
-- US New York: ОК 99 мс
-- VN Ho Chi Minh City: ОК 286 мс
+- US Miami: ОК 130 мс
+- US New York: ОК 98 мс
+- VN Ho Chi Minh City: ОК 248 мс
 
 === Соседи по сети хостера: 206.168.213.2:443, 206.168.213.3:443, 206.168.213.4:443, 206.168.213.6:443
 
@@ -259,298 +259,62 @@ Nmap done: 1 IP address (1 host up) scanned in 6.13 seconds
 - AT Vienna: ОК 31 мс
 - AZ Baku: ОК 69 мс
 - BG Sofia: ОК 41 мс
-- BR Sao Paulo: ОК 211 мс
-- CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 29 мс
-- CH Zurich: ОК 41 мс
-- DE Frankfurt: ОК 23 мс
-- DE Langen: ОК 23 мс
-- DE Nuremberg: ОК 26 мс
-- ES Barcelona: ОК 44 мс
-- ES Madrid: ОК 50 мс
-- FR Paris: ОК 27 мс
-- GB London: ОК 24 мс
-- HK Hong Kong: ОК 200 мс
-- HU Nyiregyhaza: ОК 41 мс
-- ID Jakarta: ОК 180 мс
-- ID Jakarta: ОК 189 мс
-- IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 82 мс
-- IN Mumbai: ОК 197 мс
-- IN Rajpura: ОК 185 мс
-- IR Isfahan: ОК 98 мс
-- IR Qom: ОК 85 мс
-- IR Shiraz: ОК 116 мс
-- IR Shiraz: ОК 95 мс
-- IR Tehran: ОК 103 мс
-- IR Tehran: ОК 1036 мс
-- IR Tehran: ОК 81 мс
-- IR Tehran: ОК 85 мс
-- IS Reykjavik: ОК 53 мс
-- IT Milan: ОК 32 мс
-- IT Milan: ОК 33 мс
-- JP Tokyo: ОК 257 мс
-- KZ Karaganda: ОК 83 мс
-- MD Chisinau: ОК 57 мс
-- NL Amsterdam: ОК 19 мс
-- NL Meppel: ОК 28 мс
-- PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 39 мс
-- PT Viana: ОК 56 мс
-- RO Bucharest: НЕТ (Connection timed out)
-- RS Belgrade: ОК 38 мс
-- SE Stockholm: ОК 1 мс
-- SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 187 мс
-- SI Maribor: ОК 34 мс
-- TR Istanbul: ОК 62 мс
-- TR Istanbul: ОК 65 мс
-- UA Khmelnytskyi: ОК 45 мс
-- UA Kyiv: ОК 56 мс
-- US Atlanta: ОК 117 мс
-- US Dallas: ОК 131 мс
-- US Los Angeles: ОК 149 мс
-- US Miami: ОК 131 мс
-- US New York: ОК 121 мс
-- VN Ho Chi Minh City: ОК 300 мс
-
-## tcp 206.168.213.3:443
-- RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 31 мс
-- AZ Baku: ОК 69 мс
-- BG Sofia: ОК 41 мс
-- BR Sao Paulo: ОК 212 мс
+- BR Sao Paulo: ОК 209 мс
 - CA Vancouver: ОК 152 мс
 - CH Zurich: ОК 29 мс
 - CH Zurich: ОК 34 мс
 - DE Frankfurt: ОК 23 мс
-- DE Langen: ОК 26 мс
+- DE Langen: ОК 23 мс
 - DE Nuremberg: ОК 26 мс
 - ES Barcelona: ОК 47 мс
 - ES Madrid: ОК 49 мс
 - FR Paris: ОК 27 мс
 - GB London: ОК 24 мс
-- HK Hong Kong: ОК 196 мс
-- HU Nyiregyhaza: ОК 41 мс
-- ID Jakarta: ОК 181 мс
-- ID Jakarta: ОК 195 мс
-- IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 76 мс
-- IN Mumbai: ОК 207 мс
-- IN Rajpura: ОК 181 мс
-- IR Isfahan: ОК 101 мс
-- IR Qom: ОК 86 мс
-- IR Shiraz: ОК 110 мс
-- IR Shiraz: ОК 89 мс
-- IR Tehran: ОК 101 мс
-- IR Tehran: ОК 107 мс
-- IR Tehran: ОК 85 мс
-- IR Tehran: ОК 88 мс
-- IS Reykjavik: ОК 53 мс
-- IT Milan: ОК 32 мс
-- IT Milan: ОК 33 мс
-- JP Tokyo: ОК 267 мс
-- KZ Karaganda: ОК 88 мс
-- MD Chisinau: ОК 57 мс
-- NL Amsterdam: ОК 19 мс
-- NL Meppel: ОК 26 мс
-- PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 39 мс
-- PT Viana: ОК 56 мс
-- RO Bucharest: НЕТ (Connection timed out)
-- RS Belgrade: ОК 37 мс
-- SE Stockholm: ОК 1 мс
-- SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 190 мс
-- SI Maribor: ОК 34 мс
-- TR Istanbul: ОК 59 мс
-- TR Istanbul: ОК 64 мс
-- UA Khmelnytskyi: ОК 45 мс
-- UA Kyiv: ОК 52 мс
-- US Atlanta: ОК 119 мс
-- US Dallas: ОК 131 мс
-- US Los Angeles: ОК 149 мс
-- US Miami: ОК 128 мс
-- US New York: ОК 115 мс
-- VN Ho Chi Minh City: ОК 245 мс
-
-## tcp 206.168.213.4:443
-- RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 31 мс
-- AZ Baku: ОК 70 мс
-- BG Sofia: ОК 41 мс
-- BR Sao Paulo: ОК 212 мс
-- CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 29 мс
-- CH Zurich: ОК 42 мс
-- DE Frankfurt: ОК 23 мс
-- DE Langen: ОК 24 мс
-- DE Nuremberg: ОК 26 мс
-- ES Barcelona: ОК 44 мс
-- ES Madrid: ОК 50 мс
-- FR Paris: ОК 30 мс
-- GB London: ОК 24 мс
-- HK Hong Kong: ОК 197 мс
+- HK Hong Kong: ОК 198 мс
 - HU Nyiregyhaza: ОК 41 мс
 - ID Jakarta: ОК 180 мс
-- ID Jakarta: ОК 187 мс
-- IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 82 мс
-- IN Mumbai: ОК 197 мс
-- IN Rajpura: ОК 171 мс
-- IR Isfahan: ОК 100 мс
-- IR Qom: ОК 82 мс
-- IR Shiraz: ОК 119 мс
-- IR Shiraz: ОК 91 мс
+- ID Jakarta: ОК 198 мс
+- IL Netanya: ОК 85 мс
+- IL Tel Aviv: ОК 77 мс
+- IN Mumbai: ОК 205 мс
+- IN Rajpura: ОК 177 мс
+- IR Isfahan: ОК 107 мс
+- IR Qom: ОК 86 мс
+- IR Shiraz: ОК 110 мс
+- IR Shiraz: ОК 95 мс
 - IR Tehran: ОК 101 мс
-- IR Tehran: ОК 82 мс
+- IR Tehran: ОК 83 мс
 - IR Tehran: ОК 84 мс
-- IR Tehran: ОК 99 мс
+- IR Tehran: ОК 94 мс
 - IS Reykjavik: ОК 55 мс
 - IT Milan: ОК 32 мс
 - IT Milan: ОК 33 мс
-- JP Tokyo: ОК 257 мс
-- KZ Karaganda: ОК 88 мс
-- MD Chisinau: ОК 59 мс
-- NL Amsterdam: ОК 18 мс
+- JP Tokyo: ОК 266 мс
+- KZ Karaganda: ОК 82 мс
+- MD Chisinau: ОК 58 мс
+- NL Amsterdam: ОК 19 мс
 - NL Meppel: ОК 29 мс
 - PL Warsaw: ОК 30 мс
 - PL Warsaw: ОК 39 мс
 - PT Viana: ОК 56 мс
 - RO Bucharest: НЕТ (Connection timed out)
 - RS Belgrade: ОК 37 мс
-- SE Stockholm: ОК 0 мс
-- SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 186 мс
-- SI Maribor: ОК 37 мс
-- TR Istanbul: ОК 61 мс
-- TR Istanbul: ОК 62 мс
-- UA Khmelnytskyi: ОК 45 мс
-- UA Kyiv: ОК 51 мс
-- US Atlanta: ОК 119 мс
-- US Dallas: ОК 131 мс
-- US Los Angeles: ОК 149 мс
-- US Miami: ОК 134 мс
-- US New York: ОК 103 мс
-- VN Ho Chi Minh City: ОК 244 мс
-
-## tcp 206.168.213.6:443
-- RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 31 мс
-- AZ Baku: ОК 70 мс
-- BG Sofia: ОК 41 мс
-- BR Sao Paulo: НЕТ (Connection timed out)
-- CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 29 мс
-- CH Zurich: ОК 41 мс
-- DE Frankfurt: ОК 23 мс
-- DE Langen: ОК 22 мс
-- DE Nuremberg: ОК 26 мс
-- ES Barcelona: ОК 47 мс
-- ES Madrid: ОК 49 мс
-- FR Paris: ОК 27 мс
-- GB London: ОК 24 мс
-- HK Hong Kong: ОК 1212 мс
-- HU Nyiregyhaza: ОК 41 мс
-- ID Jakarta: ОК 180 мс
-- ID Jakarta: ОК 187 мс
-- IL Netanya: ОК 84 мс
-- IL Tel Aviv: ОК 83 мс
-- IN Mumbai: ОК 202 мс
-- IN Rajpura: ОК 172 мс
-- IR Isfahan: ОК 100 мс
-- IR Qom: ОК 81 мс
-- IR Shiraz: ОК 115 мс
-- IR Shiraz: ОК 91 мс
-- IR Tehran: ОК 100 мс
-- IR Tehran: ОК 100 мс
-- IR Tehran: ОК 82 мс
-- IR Tehran: ОК 88 мс
-- IS Reykjavik: ОК 54 мс
-- IT Milan: ОК 32 мс
-- IT Milan: ОК 33 мс
-- JP Tokyo: ОК 257 мс
-- KZ Karaganda: ОК 83 мс
-- MD Chisinau: ОК 57 мс
-- NL Amsterdam: ОК 19 мс
-- NL Meppel: ОК 30 мс
-- PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 39 мс
-- PT Viana: ОК 57 мс
-- RO Bucharest: НЕТ (Connection timed out)
-- RS Belgrade: ОК 38 мс
 - SE Stockholm: ОК 1 мс
 - SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 189 мс
-- SI Maribor: ОК 34 мс
+- SG Singapore: ОК 185 мс
+- SI Maribor: ОК 37 мс
 - TR Istanbul: ОК 62 мс
-- TR Istanbul: ОК 64 мс
-- UA Khmelnytskyi: ОК 44 мс
-- UA Kyiv: ОК 62 мс
-- US Atlanta: ОК 118 мс
-- US Dallas: ОК 131 мс
+- TR Istanbul: ОК 62 мс
+- UA Khmelnytskyi: ОК 48 мс
+- UA Kyiv: ОК 61 мс
+- US Atlanta: ОК 123 мс
+- US Dallas: ОК 130 мс
 - US Los Angeles: ОК 149 мс
 - US Miami: ОК 134 мс
-- US New York: ОК 99 мс
+- US New York: ОК 97 мс
 - VN Ho Chi Minh City: ОК 249 мс
 
-## tcp hostup.se:443
-- RU Saint Petersburg: ОК 2065 мс
-- AT Vienna: ОК 39 мс
-- AZ Baku: ОК 51 мс
-- BG Sofia: ОК 89 мс
-- BR Sao Paulo: ОК 9 мс
-- CA Vancouver: ОК 7 мс
-- CH Zurich: ОК 19 мс
-- CH Zurich: ОК 47 мс
-- DE Frankfurt: ОК 11 мс
-- DE Langen: ОК 16 мс
-- DE Nuremberg: ОК 32 мс
-- ES Barcelona: ОК 44 мс
-- ES Madrid: ОК 134 мс
-- FR Paris: ОК 18 мс
-- GB London: ОК 20 мс
-- HK Hong Kong: ОК 8 мс
-- HU Nyiregyhaza: ОК 70 мс
-- ID Jakarta: ОК 262 мс
-- ID Jakarta: ОК 38 мс
-- IL Netanya: ОК 96 мс
-- IL Tel Aviv: ОК 257 мс
-- IN Mumbai: ОК 19 мс
-- IN Rajpura: НЕТ (?)
-- IR Isfahan: ОК 183 мс
-- IR Qom: ОК 172 мс
-- IR Shiraz: ОК 199 мс
-- IR Shiraz: ОК 466 мс
-- IR Tehran: ОК 144 мс
-- IR Tehran: ОК 180 мс
-- IR Tehran: ОК 186 мс
-- IR Tehran: ОК 3158 мс
-- IS Reykjavik: ОК 44 мс
-- IT Milan: ОК 10 мс
-- IT Milan: ОК 17 мс
-- JP Tokyo: ОК 10 мс
-- KZ Karaganda: ОК 129 мс
-- MD Chisinau: ОК 134 мс
-- NL Amsterdam: ОК 34 мс
-- NL Meppel: ОК 17 мс
-- PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 9 мс
-- PT Viana: ОК 99 мс
-- RO Bucharest: ОК 37 мс
-- RS Belgrade: ОК 9 мс
-- SE Stockholm: ОК 3 мс
-- SE Stockholm: ОК 8 мс
-- SG Singapore: ОК 20 мс
-- SI Maribor: ОК 30 мс
-- TR Istanbul: ОК 43 мс
-- TR Istanbul: ОК 80 мс
-- UA Khmelnytskyi: ОК 78 мс
-- UA Kyiv: ОК 62 мс
-- US Atlanta: ОК 59 мс
-- US Dallas: ОК 44 мс
-- US Los Angeles: ОК 25 мс
-- US Miami: ОК 13 мс
-- US New York: ОК 30 мс
-- VN Ho Chi Minh City: ОК 76 мс
-
+## tcp 206.168.213.3:443: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp 206.168.213.4:443: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp 206.168.213.6:443: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp hostup.se:443: check-host не ответил (HTTP Error 429: Too Many Requests)
