@@ -455,6 +455,10 @@ LAYOUT = {
         ('TW20', -0.040, -0.110, -4, 8, 'flat', 2), ('KK', 0.060, -0.122, -3, 8, 'flat', 3)], card=('Алисе', 'С Новым годом!')),
 }
 
+if BOX in ('house', 'suitcase', 'sheep', 'candy'):
+    exec(open('scenes2.py', encoding='utf-8').read())
+    sys.exit(0)
+
 if BOX == 'mini':
     world(); backdrop(A.get('bg', 'F2E2D2'))
     bag(-0.165, 0.02, 8, 'Маша', 'F4B3CC'); bag(0.0, -0.02, 0, 'Артём', 'A9C8F2'); bag(0.165, 0.02, -8, 'Соня', 'F4B3CC')
