@@ -1756,6 +1756,16 @@
    "link": "https://youtube.com/shorts/1Idep5_82F0",
    "title": "1000 ta shar! Toshkent, Namangan, Urganch… Qaysi shahar yutadi? Какой город победит? №9 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-11-30",
+   "slot": 3,
+   "league": "mass_cars",
+   "no": 19,
+   "final": false,
+   "link": "https://youtube.com/shorts/TcI5f7vW1ak",
+   "title": "1000 ta shar! Nexia, Spark, Gentra… Qaysi mashina yutadi? Какая машина победит? №19 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1766,26 +1776,26 @@
  ],
  "mass": {
   "cars": {
-   "no": 18,
+   "no": 19,
    "cnt": {
     "Malibu": 8,
-    "Damas": 7,
+    "Damas": 8,
     "Onix": 8,
-    "Kia K5": 7,
-    "Gentra": 18,
-    "Nexia": 18,
+    "Kia K5": 8,
+    "Gentra": 19,
+    "Nexia": 19,
     "BYD Song": 8,
-    "Cobalt": 18,
+    "Cobalt": 19,
     "Matiz": 8,
     "Lacetti": 8,
-    "Equinox": 7,
-    "Labo": 7,
-    "Spark": 7,
+    "Equinox": 8,
+    "Labo": 8,
+    "Spark": 8,
     "Tahoe": 8,
     "Jiguli": 7,
-    "Captiva": 7,
+    "Captiva": 8,
     "Chery Tiggo": 7,
-    "Epica": 7,
+    "Epica": 8,
     "Tracker": 7,
     "Tico": 8
    },
@@ -2023,6 +2033,19 @@
      ],
      "in_cup": 373,
      "link": "https://youtube.com/shorts/QfpfhAXaBHM"
+    },
+    {
+     "no": 19,
+     "date": "2026-11-30",
+     "slot": 3,
+     "winner": "Gentra",
+     "top3": [
+      "Gentra",
+      "Kia K5",
+      "Damas"
+     ],
+     "in_cup": 347,
+     "link": "https://youtube.com/shorts/TcI5f7vW1ak"
     }
    ]
   },
