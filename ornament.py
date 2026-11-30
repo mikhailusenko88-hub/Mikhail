@@ -307,8 +307,8 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
                  {"Base Color": (0.92, 0.90, 0.86, 1), "Metallic": 0.0, "Roughness": 0.45}),
     "emerald": ({"Base Color": (0.006, 0.20, 0.06, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
                 {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
-    "ruby": ({"Base Color": (0.50, 0.004, 0.02, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
-             {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
+    "ruby": ({"Base Color": (0.55, 0.006, 0.025, 1), "Metallic": 0.55, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+             {"Base Color": (0.93, 0.92, 0.90, 1), "Metallic": 0.0, "Roughness": 0.4}),
     "silver": ({"Base Color": (0.85, 0.87, 0.92, 1), "Metallic": 1.0, "Roughness": 0.08},
                {"Base Color": (0.05, 0.20, 0.75, 1), "Metallic": 0.3, "Roughness": 0.3}),
     "pink": ({"Base Color": (0.85, 0.06, 0.35, 1), "Metallic": 0.5, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
@@ -358,18 +358,23 @@ def look_material(spec):
             ang = math_("ARCTAN2", sep.outputs["Y"], sep.outputs["X"])
             v = math_("SINE", math_("ADD", math_("MULTIPLY", ang, float(A.get("swn", "6"))), math_("MULTIPLY", sep.outputs["Z"], float(A.get("swt", "5.5")))))
             return smooth(v, 0.55, 0.68)
-        if kind == "dots":                        # горошек: точки Вороного на сфере
-            vs = nt.nodes.new("ShaderNodeVectorMath")
-            vs.operation = "SCALE"
-            nt.links.new(at.outputs["Vector"], vs.inputs[0])
-            vs.inputs["Scale"].default_value = float(A.get("dots", "4.2"))
-            vo = nt.nodes.new("ShaderNodeTexVoronoi")
-            vo.voronoi_dimensions = "3D"
-            vo.inputs["Randomness"].default_value = 0.55
-            vo.inputs["Scale"].default_value = 1.0        # своя «Scale» у Вороного по умолчанию 5 — горошек выходил мелкой крупой
-            nt.links.new(vs.outputs[0], vo.inputs["Vector"])
-            d = vo.outputs["Distance"]
-            return math_("SUBTRACT", 1.0, smooth(d, 0.17, 0.20))
+        if kind == "dots":                        # горошек рядами по широте: в каждом ряду точки через равный угол, ряды со сдвигом
+            M = float(A.get("dots", "7"))            # рядов от полюса до полюса
+            Dl = math.pi / M
+            ph = math_("ARCCOSINE", math_("MINIMUM", math_("MAXIMUM", sep.outputs["Z"], -1.0), 1.0))
+            th = math_("ARCTAN2", sep.outputs["Y"], sep.outputs["X"])
+            b = math_("FLOOR", math_("ADD", math_("DIVIDE", ph, Dl), 0.5))
+            phb = math_("MULTIPLY", b, Dl)
+            nb = math_("MAXIMUM", math_("ROUND", math_("DIVIDE", math_("MULTIPLY", math_("SINE", phb), 2 * math.pi), Dl)), 1.0)
+            stp = math_("DIVIDE", 2 * math.pi, nb)
+            off = math_("MULTIPLY", math_("MULTIPLY", math_("MODULO", b, 2.0), 0.5), stp)       # нечётные ряды сдвинуты на полшага
+            th2 = math_("SUBTRACT", th, off)
+            thc = math_("MULTIPLY", math_("FLOOR", math_("ADD", math_("DIVIDE", th2, stp), 0.5)), stp)
+            dth = math_("MULTIPLY", math_("SUBTRACT", th2, thc), math_("SINE", phb))
+            dph = math_("SUBTRACT", ph, phb)
+            d = math_("SQRT", math_("ADD", math_("MULTIPLY", dth, dth), math_("MULTIPLY", dph, dph)))
+            r = Dl * float(A.get("dotr", "0.30"))
+            return math_("SUBTRACT", 1.0, smooth(d, r * 0.9, r))
         if kind == "bands":                       # широкие пояса по высоте
             v = math_("ABSOLUTE", math_("SINE", math_("MULTIPLY", sep.outputs["Z"], 7.0)))
             return smooth(v, 0.82, 0.88)
@@ -658,12 +663,14 @@ def render_from(APOS, AROT):
     if "sweep" in A:                             # sweep=K:f — кадр f K раз, волна идёт от sw0 до sw1 (A → B)
         K_, fS = (int(v) for v in A["sweep"].split(":"))
         s0, s1 = float(A.get("sw0", "-0.16")), float(A.get("sw1", "0.16"))
-        JOBS = [(fS, s0 + (s1 - s0) * i / (K_ - 1), f"f_{i + 1:04d}.jpg") for i in range(K_)]
+        ia, ib = (int(v) for v in A["swr"].split("-")) if "swr" in A else (1, K_)   # swr=a-b — часть волны для этой машины
+        JOBS = [(fS, s0 + (s1 - s0) * i / (K_ - 1), f"f_{i + 1:04d}.jpg") for i in range(ia - 1, ib)]
     elif "spin" in A:                            # spin=S:deg — целый шар в кадре 1 плавно поворачивается на deg (0 → deg, без последнего кадра)
-        S_, deg = A["spin"].split(":")
-        S_ = int(S_)
+        sp_ = A["spin"].split(":")                # spin=S:deg[:a-b] — кадры поворота a…b (с 1) из S, для раздачи по машинам
+        S_, deg = int(sp_[0]), float(sp_[1])
+        ia, ib = (int(v) for v in sp_[2].split("-")) if len(sp_) > 2 else (1, S_)
         sv = 10.0 if A.get("state", "A") == "B" else -10.0
-        JOBS = [(1, sv, f"f_{i + 1:04d}.jpg", math.radians(float(deg)) * (1 - math.cos(math.pi * i / S_)) / 2) for i in range(S_)]
+        JOBS = [(1, sv, f"f_{i + 1:04d}.jpg", math.radians(deg) * (1 - math.cos(math.pi * i / S_)) / 2) for i in range(ia - 1, ib)]
     else:
         sv = 10.0 if A.get("state", "A") == "B" else -10.0
         JOBS = [(f, sv, f"f_{f:04d}.jpg") for f in FRAMES]
