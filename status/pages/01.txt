@@ -1,172 +1,991 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://mtrl.io/posts/kriterii-otbora-kompaniy-58
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Mon, 30 Nov 2026 05:53:27 GMT
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+Content-Security-Policy: frame-ancestors 'self'
 Content-Type: text/html; charset=utf-8
-Content-Length: 86310
-Connection: close
-Set-Cookie: stel_ssid=c2dd31a508131a27b9_12511582200000489010; expires=Tue, 01 Dec 2026 05:53:27 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
+Date: Mon, 30 Nov 2026 05:56:20 GMT
+Link: </_next/static/media/0069d14c43d1997c-s.p.380f-mwhk0aej.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/325b8707bd86f089-s.p.02m2p-env-7db.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+X-Content-Type-Options: nosniff
 X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+X-Nextjs-Postponed: 1
+X-Nextjs-Stale-Time: 300
+Connection: close
+Transfer-Encoding: chunked
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 62 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- 8 views 16:00 
- Наш декор — стеновые панели и молдинги 
- Потолочные плинтусы и уголки 
-Потолочные плинтусы под покраску — от лаконичного A38 20×20 мм до A503 под светодиодную подсветку.
-Уголки A116 и A06 закрывают внешние углы и торцы стеновых панелей.
- 10 views 16:00 
- Потолочные плинтусы Уголки 
- Наш декор — стеновые панели и молдинги 
- Расчёт стены в 3D — на сайте 
-1. Укажите ширину и высоту стены.
-2. Выберите панель — под покраску или под дерево.
-3. Выберите цвет — стена в 3D перекрасится.
-Сразу видно, сколько нужно штук и коробок и сколько это стоит; можно добавить плинтус и потолочный плинтус. Расчёт уходит вместе с заявкой — менеджер подтвердит наличие и сроки.
-Или напишите нашему боту, например «А907 3,2 на 2,7» — он посчитает прямо в Telegram.
- 11 views 16:00 
- Рассчитать стену 
- Посчитать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Дизайнерам и бригадам 
-• 3D-модели всех 105 профилей в натуральную величину: FBX для 3ds Max и Corona, DAE для SketchUp, OBJ, GLB и сечения DXF для AutoCAD, ArchiCAD и Revit. Пришлём ссылкой.
-• Расчёт по проекту: пришлите развёртку стены — вернём спецификацию по артикулам и смету.
-• Счёт и закрывающие документы для компаний и ИП, по ЭДО или на бумаге.
-Напишите боту «3D-модели» и в какой программе работаете.
- 16 views 16:00 
- Написать в Telegram 
- Для дизайнеров на сайте 
- Наш декор — стеновые панели и молдинги 
- Доставка и оплата 
-• По Санкт-Петербургу — 1–2 дня, по Ленобласти — 1–3 дня после оплаты, по тарифу перевозчика. Стоимость называем до оплаты.
-• В Москву и другие города — транспортной компанией, доставку оплачивает получатель.
-• Панели длиной 3 м едут в машине с кузовом от 3 м.
-• Оплата: частным покупателям — через СБП по ссылке, чек на e-mail; компаниям и ИП — по счёту.
-• Возврат — в течение 7 дней, если товар не распилен, не окрашен и не монтировался.
- 20 views 16:00 
- Доставка Оплата и возврат 
- Наш декор — стеновые панели и молдинги 
- Наш декор — стеновые панели, плинтусы и молдинги в Санкт-Петербурге.
-• Реечные панели под покраску — 18 профилей, длина 3 м
-• Панели под дерево — 28 декоров, красить не нужно
-• Напольные плинтусы — 27 профилей, есть с каналом для кабеля и с подсветкой
-• Молдинги — 28 профилей для буазери и обрамления
-• Потолочные плинтусы и уголки 
- Расчёт стены в 3D : размер стены → панель → цвет, и сразу штуки, коробки и сумма.
-Цены, наличие и заказ — в нашем боте: напишите артикул, например «А907 3,2 на 2,7», и он посчитает.
-Доставка по Санкт-Петербургу и Ленобласти, в другие города — транспортной компанией.
- 23 views 16:01 
- Каталог на сайте 
- Рассчитать стену Написать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Наш декор — стеновые панели и молдинги pinned a photo
- 16:01 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Под дерево: «орех тёмный» 3-9 
-Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
-• 120×12×3000 мм — от пола до потолка, без стыков
-• ударопрочная и влагостойкая
-• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
-На фото — 3D-визуализация.
- 3 views 09:00 
- 3-9 — фото, 3D, цена 
- Примерить на свою стену Все декоры 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Плинтус A703 — с каналом для кабеля 
-Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
-• 80×15×2000 мм
-• белый, под покраску в цвет стены
-• ударопрочный и влагостойкий
-На фото — 3D-визуализация.
- 2 views 09:00 
- A703 — фото, 3D, цена 
- Все плинтусы Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Чем клеить плинтус из дюрополимера 
-Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
-В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
-На фото — 3D-визуализация.
- 2 views 09:00 
- Читать статью 
- Все плинтусы
+Критерии отбора компаний 
+ Товары Бренды Материалы Магазины Статьи Бизнесу Помощь 
+ Товары Товары 
+ Бренды Бренды 
+ Материалы Материалы 
+ Магазины Магазины 
+ Статьи Статьи 
+ Бизнесу 
+ Помощь Помощь 
+ Все товары Аксессуары Все товары Аксессуары 
+ Аксессуары для ванной 
+ Хранение 
+ Ароматы для дома Все товары Ароматы для дома 
+ Ароматические диффузоры 
+ Ароматические свечи 
+ Подставки для благовоний 
+ Двери и перегородки Все товары Двери и перегородки 
+ Межкомнатные двери 
+ Декор Все товары Декор 
+ Арт-объекты 
+ Вазы 
+ Венки 
+ Гирлянды 
+ Горшки 
+ Декоративные свечи 
+ Декоративные тарелки 
+ Елочные игрушки 
+ Зеркала 
+ Интерьерные игрушки 
+ Панно 
+ Подсвечники 
+ Часы 
+ Дети Все товары Дети 
+ Детская мебель 
+ Детская посуда 
+ Детские зеркала 
+ Детские игрушки 
+ Детские ковры 
+ Детские матрасы 
+ Детские мобили 
+ Детские обои 
+ Детские светильники 
+ Детский декор 
+ Детский текстиль 
+ Игровые коврики 
+ Развивающие тренажёры 
+ Камины и печи Все товары Камины и печи 
+ Облицовка для печей и каминов 
+ Кухня Все товары Кухня 
+ Кухонная мебель 
+ Столешницы для кухни 
+ Мебель Все товары Мебель 
+ Диваны 
+ Кресла 
+ Кровати 
+ Крючки и вешалки 
+ Полки и стеллажи 
+ Системы хранения 
+ Столы 
+ Стулья 
+ Уличная мебель 
+ Ширмы 
+ Обои Все товары Обои 
+ Флизелиновые обои 
+ Отделочные материалы Все товары Отделочные материалы 
+ Акустические материалы 
+ Декоративные панели 
+ Листовые материалы 
+ Стеклоблоки 
+ Плитка Все товары Плитка 
+ Бордюры 
+ Изразцовая плитка 
+ Керамическая плитка 
+ Мозаика 
+ Посуда Все товары Посуда 
+ Бокалы 
+ Боулы 
+ Заварочные чайники 
+ Кружки 
+ Миски 
+ Пашотницы 
+ Пиалы 
+ Подносы 
+ Предметы сервировки 
+ Разделочные доски 
+ Салатники 
+ Сервизы 
+ Стаканы 
+ Тарелки 
+ Чашки 
+ Сантехника Все товары Сантехника 
+ Раковины 
+ Свет Все товары Свет 
+ Напольные светильники 
+ Настенные светильники 
+ Настольные лампы 
+ Ночники 
+ Подвесные светильники 
+ Потолочные светильники 
+ Текстиль Все товары Текстиль 
+ Гобелены 
+ Декоративные подушки 
+ Ковры 
+ Пледы 
+ Покрывала 
+ Постельное белье 
+ Текстиль для ванной 
+ Текстиль для кухни 
+ Фурнитура Все товары Фурнитура 
+ Мебельные ручки 
+ Все бренды Аксессуары Все бренды Аксессуары 
+ Аксессуары для ванной 
+ Аксессуары для животных 
+ Хранение 
+ Ароматы для дома Все бренды Ароматы для дома 
+ Ароматические диффузоры 
+ Ароматические саше 
+ Ароматические свечи 
+ Благовония 
+ Интерьерные спреи 
+ Подставки для благовоний 
+ Благоустройство Все бренды Благоустройство 
+ Детские площадки 
+ Малые архитектурные формы 
+ Площадки для выгула собак 
+ Скейт-парки 
+ Бытовая техника Все бренды Бытовая техника 
+ Кухонная техника 
+ Фильтры для воды 
+ Двери и перегородки Все бренды Двери и перегородки 
+ Входные двери 
+ Межкомнатные двери 
+ Перегородки 
+ Декор Все бренды Декор 
+ Арт-объекты 
+ Вазы 
+ Венки 
+ Гирлянды 
+ Горшки 
+ Декоративные свечи 
+ Декоративные тарелки 
+ Елочные игрушки 
+ Зеркала 
+ Интерьерные игрушки 
+ Мобили 
+ Панно 
+ Подсвечники 
+ Постеры 
+ Часы 
+ Дети Все бренды Дети 
+ Детская мебель 
+ Детская посуда 
+ Детские зеркала 
+ Детские игрушки 
+ Детские ковры 
+ Детские матрасы 
+ Детские мобили 
+ Детские обои 
+ Детские светильники 
+ Детский декор 
+ Детский текстиль 
+ Игровые коврики 
+ Развивающие тренажёры 
+ Инженерия Все бренды Инженерия 
+ Вентиляционные решётки 
+ Радиаторы отопления 
+ Камины и печи Все бренды Камины и печи 
+ Камины 
+ Облицовка для печей и каминов 
+ Печи 
+ Краска Все бренды Краска 
+ Декоративная штукатурка 
+ Краска для дерева 
+ Краска для металла 
+ Краска для стен 
+ Лаки и масла для дерева 
+ Фасадная краска 
+ Кухня Все бренды Кухня 
+ Кухонная мебель 
+ Мойки 
+ Смесители для кухни 
+ Столешницы для кухни 
+ Фасады для кухни 
+ Ландшафт Все бренды Ландшафт 
+ Вазоны 
+ Перголы 
+ Саженцы 
+ Террасная доска 
+ Тротуарная плитка 
+ Мебель Все бренды Мебель 
+ Диваны 
+ Кресла 
+ Кровати 
+ Крючки и вешалки 
+ Офисная мебель 
+ Полки и стеллажи 
+ Системы хранения 
+ Стеновые панели 
+ Стойки 
+ Столы 
+ Стулья 
+ Торговое оборудование 
+ Уличная мебель 
+ Ширмы 
+ Напольные покрытия Все бренды Напольные покрытия 
+ Инженерная доска 
+ Кварцвинил 
+ Кварцевый паркет 
+ Ламинат 
+ Линолеум 
+ Паркет 
+ Паркет ёлочкой 
+ Паркетная доска 
+ Пробковые покрытия 
+ Терраццо 
+ Обои Все бренды Обои 
+ Бумажные обои 
+ Натуральные обои 
+ Текстильные обои 
+ Флизелиновые обои 
+ Фрески 
+ Отделочные материалы Все бренды Отделочные материалы 
+ Акустические материалы 
+ Архитектурный бетон 
+ Бриз-блоки 
+ Декоративные панели 
+ Декоративный кирпич 
+ Искусственный камень 
+ Кварцевый агломерат 
+ Листовые материалы 
+ Натуральный камень 
+ Скрытый плинтус 
+ Стекло 
+ Стеклоблоки 
+ Теневые профили 
+ Плитка Все бренды Плитка 
+ Бордюры 
+ Гипсовая плитка 
+ Изразцовая плитка 
+ Керамическая плитка 
+ Керамогранит 
+ Клинкерная плитка 
+ Метлахская плитка 
+ Мозаика 
+ Плитка из утрамбованной земли 
+ Стеклянная плитка 
+ Цементная плитка 
+ Посуда Все бренды Посуда 
+ Бокалы 
+ Боулы 
+ Заварочные чайники 
+ Кружки 
+ Миски 
+ Пашотницы 
+ Пиалы 
+ Подносы 
+ Предметы сервировки 
+ Разделочные доски 
+ Салатники 
+ Сервизы 
+ Стаканы 
+ Тарелки 
+ Чашки 
+ Розетки и выключатели Все бренды Розетки и выключатели 
+ Выключатели 
+ Диммеры 
+ Розетки 
+ Сантехника Все бренды Сантехника 
+ Биде 
+ Ванны 
+ Душ 
+ Душевые системы 
+ Инсталляции 
+ Мебель для ванной 
+ Писсуары 
+ Полотенцесушители 
+ Раковины 
+ Смесители 
+ Унитазы 
+ Свет Все бренды Свет 
+ Абажуры 
+ Акустические светильники 
+ Встраиваемые светильники 
+ Люстры 
+ Напольные светильники 
+ Настенные светильники 
+ Настольные лампы 
+ Ночники 
+ Подвесные светильники 
+ Подсветка 
+ Потолочные светильники 
+ Светодиодные ленты 
+ Трековые светильники 
+ Уличные светильники 
+ Текстиль Все бренды Текстиль 
+ Гобелены 
+ Декоративные подушки 
+ Ковры 
+ Пледы 
+ Покрывала 
+ Постельное белье 
+ Постельные принадлежности 
+ Текстиль для ванной 
+ Текстиль для кухни 
+ Ткани 
+ Шторы 
+ Фасады Все бренды Фасады 
+ Облицовочный кирпич 
+ Окна 
+ Ставни 
+ Фасадная плитка 
+ Фасадные системы 
+ Фурнитура Все бренды Фурнитура 
+ Мебельные ножки 
+ Мебельные ручки 
+ Фурнитура для дверей 
+ Бренды от А до Я 
+ Все материалы Бумага 
+ Воск Все материалы Воск 
+ Кокосовый воск 
+ Парафин 
+ Пчелиный воск 
+ Соевый воск 
+ Стеарин 
+ Древесные материалы Все материалы Древесные материалы 
+ Древесные плиты 
+ Массив дерева 
+ Фанера 
+ Шпон 
+ Керамика и фарфор Все материалы Керамика и фарфор 
+ Глина 
+ Керамика 
+ Керамическая плитка 
+ Керамогранит 
+ Костяной фарфор 
+ Полуфарфор 
+ Фарфор 
+ Шамот 
+ Кожа Все материалы Кожа 
+ Натуральная кожа 
+ Металлы Все материалы Металлы 
+ Алюминий 
+ Латунь 
+ Медь 
+ Сталь 
+ Минеральные материалы Все материалы Минеральные материалы 
+ Бетон 
+ Гипс 
+ Гранит 
+ Кварцевый агломерат 
+ Кирпич 
+ Микроцемент 
+ Мрамор 
+ Терраццо 
+ Травертин 
+ Полимеры Все материалы Полимеры 
+ Акрил 
+ Искусственный ротанг 
+ Пенополиуретан 
+ Переработанный пластик 
+ Пластик 
+ Пластиковый ламинат 
+ Полистирол 
+ Синтепон 
+ Синтешар 
+ Холлофайбер 
+ PLA-пластик 
+ PVC 
+ Пробка 
+ Ротанг 
+ Стекло и зеркала Все материалы Стекло и зеркала 
+ Зеркало 
+ Стекло 
+ Текстиль Все материалы Текстиль 
+ Алькантара 
+ Бархат 
+ Войлок 
+ Гобелен 
+ Искусственный мех 
+ Канвас 
+ Крапива 
+ Лён 
+ Махровая ткань 
+ Микровелюр 
+ Муслин 
+ Поплин 
+ Ранфорс 
+ Сатин 
+ Синель 
+ Хлопок 
+ Шерсть 
+ Целлюлозное волокно 
+ Все магазины Города
+ Москва 
+ Санкт-Петербург 
+ Екатеринбург 
+ Нижний Новгород 
+ Новосибирск 
+ Показать все Алматы 
+ Барселона 
+ Белгород 
+ Видное 
+ Владивосток 
+ Владикавказ 
+ Вологда 
+ Воронеж 
+ д. Покровское 
+ Дубай 
+ Ереван 
+ Иркутск 
+ Казань 
+ Калининград 
+ Киото 
+ Киров 
+ Коломна 
+ Кострома 
+ Красногорск 
+ Краснодар 
+ Красноярск 
+ Кудрово 
+ Мехико 
+ Минск 
+ Московская область 
+ Мытищи 
+ Наро-Фоминск 
+ Одинцово 
+ Омск 
+ Оренбург 
+ Пенза 
+ Пермь 
+ Пятигорск 
+ Ростов-на-Дону 
+ Самара 
+ Саратов 
+ Сочи 
+ Ставрополь 
+ Тадзими 
+ Ташкент 
+ Тольятти 
+ Томск 
+ Тюмень 
+ Уфа 
+ Химки 
+ Чебоксары 
+ Типы
+ Магазин 
+ Шоурум 
+ Интернет-магазин 
+ Мастерская 
+ Лаборатория 
+ Салон 
+ Винтаж 
+ Галерея 
+ Дизайн-центры 
+ Категории
+ Аксессуары 
+ Ароматы для дома 
+ Благоустройство 
+ Двери и перегородки 
+ Декор 
+ Дети 
+ Инженерия 
+ Камины и печи 
+ Краска 
+ Кухня 
+ Ландшафт 
+ Мебель 
+ Напольные покрытия 
+ Обои 
+ Отделочные материалы 
+ Плитка 
+ Посуда 
+ Розетки и выключатели 
+ Сантехника 
+ Свет 
+ Текстиль 
+ Фасады 
+ Фурнитура 
+ Магазины от А до Я 
+ Где читать и смотреть
+ Телеграм 
+ Ютьюб 
+ Пинтерест 
+ Гугл 
+ Свежее
+ Винтаж 
+ Выставки 
+ Из чего это сделано 
+ Интерьеры 
+ Кто придумал 
+ Подборки 
+ Предметы 
+ Все статьи 
+ Подписка Помогите бренду найтись
+ Будьте выше в поиске и на главной. Получайте заявки в WhatsApp и Telegram.
+ Выбрать тариф 
+ Реклама Покажите бренд в Telegram
+ Пост в канале увидят 13 000+ подписчиков «материал, найдись!».
+ Выбрать формат 
+ Спецпроект Расскажите больше одного поста
+ Соберём серию материалов вокруг запуска, коллекции или производства.
+ Обсудить проект 
+ Работа с каталогом
+ Как добавить товар 
+ Критерии отбора компаний 
+ Как рассказать о бренде через процесс, материалы и производство 
+ Требования к визуальным материалам 
+ Как читать статистику 
+ О проекте «материал, найдись!»
+ Медиа о материалах, локальных брендах, производствах и людях, которые создают предметы и решения для пространств
+ Справочный центр
+ Регистрация и вход 
+ Техническая поддержка 
+ Контакты «материал, найдись!» 
+ Кодекс редакции 
+ Где читать «материал, найдись!» 
+ Критерии отбора компаний
+ Кого мы добавляем в mtrl, что проверяем при отборе и почему заявка может не пройти модерацию.
+ Содержание ⋅ 23 января 2026 
+ Кого добавляем 
+ Что проверяем 
+ Что помогает при отборе 
+ Почему можем не добавить компанию 
+ Подать заявку 
+ Перед заявкой проверьте, подходит ли компания и есть ли информация, по которой можно быстро понять, что вы делаете, что можно заказать и как с вами связаться. 
+ Кого добавляем 
+ В mtrl размещаются бренды , магазины и шоурумы , мастерские и производства, которые работают с предметами, материалами и решениями для интерьеров, архитектуры и строительства. 
+ Размер компании не важен. Это может быть небольшая мастерская, локальный бренд, магазин, шоурум или производство. 
+ Основные категории можно посмотреть в каталоге: мебель , свет , текстиль , декор , материалы и фурнитура . 
+ Что проверяем 
+ Компания относится к подходящей категории. Направление должно быть представлено в mtrl и быть связано с предметами, материалами или решениями для пространств. 
+ Товары или услуги можно заказать. Подходит серийное производство, изготовление на заказ, кастомизация базовых моделей, работа по размерам, ТЗ или проектной документации. 
+ С компанией можно связаться напрямую. Нужен сайт, соцсети, чат, магазин или шоурум или другой активный канал связи. Если товары доступны только на маркетплейсах и прямого контакта с компанией нет, такой формат не подходит. 
+ Есть актуальная открытая информация. По сайту, соцсетям, описанию и проектам должно быть понятно, чем занимается компания. 
+ Есть подходящие фотографии. По изображениям должно быть понятно, как выглядят товары, материалы, проекты или производство. Перед заявкой проверьте требования к фотографиям . 
+ Что помогает при отборе 
+ Эти пункты не обязательны, но могут помочь при отборе: 
+ собственное производство, мастерская или локальная сборка 
+ работа с материалами и технологиями, которые важно показать через фактуру, свойства или процесс 
+ понятный визуальный язык 
+ опыт работы с дизайнерами, архитекторами, HoReCa или коммерческими проектами 
+ актуальный сайт, живые соцсети и хорошие фотографии 
+ рекомендации дизайнеров, брендов или участников платформы 
+ Почему можем не добавить компанию 
+ Компания может не пройти отбор, если: 
+ категория пока не представлена в mtrl 
+ нет прямого способа связи 
+ невозможно понять, что именно компания производит или продает 
+ товары или услуги нельзя заказать 
+ нет подходящих фотографий 
+ сайт не работает или не дает базовой информации, а других актуальных источников нет 
+ компания продает только копии, реплики или товары без понятного авторства 
+ переданные материалы нарушают права третьих лиц или вводят пользователей в заблуждение 
+ Подать заявку 
+ Если компания подходит под критерии выше и материалы готовы, подайте заявку на добавление в mtrl . 
+ Добавьте свой бизнес на платформу mtrl
+ Сделано в Tally. Воплощай идеи быстро.
+ tally.so
+ Найти и добавить материал, найдись! 
+ Читайте также
+ Как добавить товар
+ Регистрация и вход
+ Требования к визуальным материалам
+ Реклама в Telegram-канале «материал, найдись!»
+ Как читать статистику
+ Спецпроекты
+ Контакты «материал, найдись!»
+ Техническая поддержка
+ Как рассказать о бренде через процесс, материалы и производство
+ Загрузить ещё
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=c2dd31a508131a27b9_12511582200000489010
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=65
-/s/nashdekorspb?before=86
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/?utm_source=tg
-https://nashdekor.ru/catalog/moldingi/?utm_source=tg
-https://nashdekor.ru/catalog/paneli-pod-derevo/
-https://nashdekor.ru/catalog/paneli-pod-derevo/?utm_source=tg
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/catalog/plintusy/?utm_source=tg
-https://nashdekor.ru/catalog/reechnye-paneli/?utm_source=tg
-https://nashdekor.ru/catalog/ugolki/?utm_source=tg
-https://nashdekor.ru/dostavka/?utm_source=tg
-https://nashdekor.ru/oplata/?utm_source=tg
-https://nashdekor.ru/p/3-9/
-https://nashdekor.ru/p/a703/
-https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/65
-https://t.me/nashdekorspb/65?single
-https://t.me/nashdekorspb/66?single
-https://t.me/nashdekorspb/67?single
-https://t.me/nashdekorspb/68?single
-https://t.me/nashdekorspb/69?single
-https://t.me/nashdekorspb/70?single
-https://t.me/nashdekorspb/71
-https://t.me/nashdekorspb/72
-https://t.me/nashdekorspb/73
-https://t.me/nashdekorspb/74
-https://t.me/nashdekorspb/75
-https://t.me/nashdekorspb/76
-https://t.me/nashdekorspb/77
-https://t.me/nashdekorspb/77?single
-https://t.me/nashdekorspb/78?single
-https://t.me/nashdekorspb/79?single
-https://t.me/nashdekorspb/80
-https://t.me/nashdekorspb/81
-https://t.me/nashdekorspb/81?single
-https://t.me/nashdekorspb/82?single
-https://t.me/nashdekorspb/83?single
-https://t.me/nashdekorspb/84
-https://t.me/nashdekorspb/85
+/
+/_next/static/chunks/1jxzqbgmb-beg.css /_next/static/chunks/0ag_2o-481r0i.css /_next/static/chunks/08nz4zacg7jas.css /_next/static/chunks/3jmmf138yhirn.css
+/_next/static/chunks/1zf21pp864rxh.js
+/apple-icon?9cf116cd3f260bc1
+/brands
+/brands/all
+/brands/category/abazhury-228
+/brands/category/aksessuary-163
+/brands/category/aksessuary-dlya-vannoy-275
+/brands/category/aksessuary-dlya-zhivotnyh-18
+/brands/category/akusticheskie-materialy-320
+/brands/category/akusticheskie-svetilniki-319
+/brands/category/arhitekturnyy-beton-424
+/brands/category/aromaticheskie-diffuzory-291
+/brands/category/aromaticheskie-sashe-348
+/brands/category/aromaticheskie-svechi-345
+/brands/category/aromaty-dlya-doma-192
+/brands/category/art-obekty-188
+/brands/category/bide-88
+/brands/category/blagoustroystvo-16
+/brands/category/blagovoniya-344
+/brands/category/bokaly-231
+/brands/category/bordyury-202
+/brands/category/bouly-156
+/brands/category/briz-bloki-330
+/brands/category/bumazhnye-oboi-360
+/brands/category/bytovaya-tehnika-351
+/brands/category/cementnaya-plitka-273
+/brands/category/chashki-232
+/brands/category/chasy-514
+/brands/category/dekor-24
+/brands/category/dekorativnaya-shtukaturka-293
+/brands/category/dekorativnye-paneli-272
+/brands/category/dekorativnye-podushki-172
+/brands/category/dekorativnye-svechi-349
+/brands/category/dekorativnye-tarelki-491
+/brands/category/dekorativnyy-kirpich-251
+/brands/category/deti-292
+/brands/category/detskaya-mebel-296
+/brands/category/detskaya-posuda-121
+/brands/category/detskie-igrushki-295
+/brands/category/detskie-kovry-454
+/brands/category/detskie-matrasy-451
+/brands/category/detskie-mobili-453
+/brands/category/detskie-oboi-456
+/brands/category/detskie-ploshchadki-378
+/brands/category/detskie-svetilniki-449
+/brands/category/detskie-zerkala-474
+/brands/category/detskiy-dekor-452
+/brands/category/detskiy-tekstil-480
+/brands/category/dimmery-147
+/brands/category/divany-41
+/brands/category/dush-99
+/brands/category/dushevye-sistemy-97
+/brands/category/dveri-i-peregorodki-1
+/brands/category/elochnye-igrushki-181
+/brands/category/fasadnaya-kraska-300
+/brands/category/fasadnaya-plitka-400
+/brands/category/fasadnye-sistemy-426
+/brands/category/fasady-441
+/brands/category/fasady-dlya-kuhni-413
+/brands/category/filtry-dlya-vody-353
+/brands/category/flizelinovye-oboi-358
+/brands/category/freski-253
+/brands/category/furnitura-280
+/brands/category/furnitura-dlya-dverey-2
+/brands/category/gipsovaya-plitka-161
+/brands/category/girlyandy-361
+/brands/category/gobeleny-153
+/brands/category/gorshki-195
+/brands/category/hranenie-325
+/brands/category/igrovye-kovriki-455
+/brands/category/installyacii-109
+/brands/category/interernye-igrushki-199
+/brands/category/interernye-sprei-346
+/brands/category/inzheneriya-11
+/brands/category/inzhenernaya-doska-73
+/brands/category/iskusstvennyy-kamen-327
+/brands/category/izrazcovaya-plitka-399
+/brands/category/kaminy-395
+/brands/category/kaminy-i-pechi-394
+/brands/category/keramicheskaya-plitka-87
+/brands/category/keramogranit-86
+/brands/category/klinkernaya-plitka-328
+/brands/category/kovry-144
+/brands/category/kraska-83
+/brands/category/kraska-dlya-dereva-254
+/brands/category/kraska-dlya-metalla-299
+/brands/category/kraska-dlya-sten-84
+/brands/category/kresla-49
+/brands/category/krovati-51
+/brands/category/kruzhki-191
+/brands/category/kryuchki-i-veshalki-444
+/brands/category/kuhnya-290
+/brands/category/kuhonnaya-mebel-510
+/brands/category/kuhonnaya-tehnika-352
+/brands/category/kvarcevyy-aglomerat-318
+/brands/category/kvarcevyy-parket-315
+/brands/category/kvarcvinil-313
+/brands/category/laki-i-masla-dlya-dereva-297
+/brands/category/laminat-74
+/brands/category/landshaft-375
+/brands/category/linoleum-314
+/brands/category/listovye-materialy-422
+/brands/category/lyustry-143
+/brands/category/malye-arhitekturnye-formy-434
+/brands/category/mebel-22
+/brands/category/mebel-dlya-vannoy-23
+/brands/category/mebelnye-nozhki-515
+/brands/category/mebelnye-ruchki-182
+/brands/category/metlahskaya-plitka-274
+/brands/category/mezhkomnatnye-dveri-3
+/brands/category/miski-102
+/brands/category/mobili-170
+/brands/category/moyki-115
+/brands/category/mozaika-271
+/brands/category/napolnye-pokrytiya-180
+/brands/category/napolnye-svetilniki-222
+/brands/category/nastennye-svetilniki-220
+/brands/category/nastolnye-lampy-221
+/brands/category/naturalnye-oboi-252
+/brands/category/naturalnyy-kamen-85
+/brands/category/nochniki-485
+/brands/category/oblicovka-dlya-pechey-i-kaminov-397
+/brands/category/oblicovochnyy-kirpich-323
+/brands/category/oboi-265
+/brands/category/ofisnaya-mebel-500
+/brands/category/okna-284
+/brands/category/otdelochnye-materialy-71
+/brands/category/panno-189
+/brands/category/parket-76
+/brands/category/parket-yolochkoy-255
+/brands/category/parketnaya-doska-77
+/brands/category/pashotnicy-234
+/brands/category/pechi-396
+/brands/category/peregorodki-278
+/brands/category/pergoly-342
+/brands/category/pialy-114
+/brands/category/pissuary-229
+/brands/category/pledy-171
+/brands/category/plitka-279
+/brands/category/plitka-iz-utrambovannoy-zemli-374
+/brands/category/ploshchadki-dlya-vygula-sobak-432
+/brands/category/podnosy-154
+/brands/category/podstavki-dlya-blagovoniy-303
+/brands/category/podsvechniki-31
+/brands/category/podsvetka-387
+/brands/category/podvesnye-svetilniki-142
+/brands/category/pokryvala-173
+/brands/category/polki-i-stellazhi-368
+/brands/category/polotencesushiteli-65
+/brands/category/postelnoe-bele-38
+/brands/category/postelnye-prinadlezhnosti-366
+/brands/category/postery-184
+/brands/category/posuda-45
+/brands/category/potolochnye-svetilniki-223
+/brands/category/predmety-servirovki-46
+/brands/category/probkovye-pokrytiya-81
+/brands/category/radiatory-otopleniya-63
+/brands/category/rakoviny-116
+/brands/category/razdelochnye-doski-193
+/brands/category/razvivayushchie-trenazhyory-450
+/brands/category/rozetki-148
+/brands/category/rozetki-i-vyklyuchateli-145
+/brands/category/salatniki-179
+/brands/category/santehnika-64
+/brands/category/sazhency-391
+/brands/category/servizy-489
+/brands/category/shirmy-152
+/brands/category/shtory-183
+/brands/category/sistemy-hraneniya-371
+/brands/category/skeyt-parki-377
+/brands/category/skrytyy-plintus-70
+/brands/category/smesiteli-123
+/brands/category/smesiteli-dlya-kuhni-126
+/brands/category/stakany-186
+/brands/category/stavni-427
+/brands/category/steklo-418
+/brands/category/steklobloki-324
+/brands/category/steklyannaya-plitka-381
+/brands/category/stenovye-paneli-416
+/brands/category/stoleshnicy-dlya-kuhni-311
+/brands/category/stoly-55
+/brands/category/stoyki-502
+/brands/category/stulya-137
+/brands/category/svet-141
+/brands/category/svetodiodnye-lenty-389
+/brands/category/tarelki-187
+/brands/category/tekstil-37
+/brands/category/tekstil-dlya-kuhni-50
+/brands/category/tekstil-dlya-vannoy-289
+/brands/category/tekstilnye-oboi-359
+/brands/category/tenevye-profili-383
+/brands/category/terracco-82
+/brands/category/terrasnaya-doska-333
+/brands/category/tkani-155
+/brands/category/torgovoe-oborudovanie-501
+/brands/category/trekovye-svetilniki-388
+/brands/category/trotuarnaya-plitka-437
+/brands/category/ulichnaya-mebel-175
+/brands/category/ulichnye-svetilniki-435
+/brands/category/unitazy-132
+/brands/category/vanny-89
+/brands/category/vazony-440
+/brands/category/vazy-28
+/brands/category/venki-524
+/brands/category/ventilyacionnye-reshyotki-355
+/brands/category/vhodnye-dveri-415
+/brands/category/vstraivaemye-svetilniki-224
+/brands/category/vyklyuchateli-146
+/brands/category/zavarochnye-chayniki-488
+/brands/category/zerkala-26
+/centers
+/discover
+/discover/bumaga-75
+/discover/cellyuloznoe-volokno-74
+/discover/drevesnye-materialy-1
+/discover/drevesnye-materialy-1/drevesnye-plity-120
+/discover/drevesnye-materialy-1/fanera-2
+/discover/drevesnye-materialy-1/massiv-dereva-3
+/discover/drevesnye-materialy-1/shpon-4
+/discover/keramika-i-farfor-24
+/discover/keramika-i-farfor-24/farfor-16
+/discover/keramika-i-farfor-24/glina-69
+/discover/keramika-i-farfor-24/keramicheskaya-plitka-96
+/discover/keramika-i-farfor-24/keramika-15
+/discover/keramika-i-farfor-24/keramogranit-97
+/discover/keramika-i-farfor-24/kostyanoy-farfor-67
+/discover/keramika-i-farfor-24/polufarfor-68
+/discover/keramika-i-farfor-24/shamot-66
+/discover/kozha-26
+/discover/kozha-26/naturalnaya-kozha-22
+/discover/metally-7
+/discover/metally-7/alyuminiy-9
+/discover/metally-7/latun-10
+/discover/metally-7/med-106
+/discover/metally-7/stal-8
+/discover/mineralnye-materialy-25
+/discover/mineralnye-materialy-25/beton-17
+/discover/mineralnye-materialy-25/gips-70
+/discover/mineralnye-materialy-25/granit-100
+/discover/mineralnye-materialy-25/kirpich-99
+/discover/mineralnye-materialy-25/kvarcevyy-aglomerat-73
+/discover/mineralnye-materialy-25/mikrocement-89
+/discover/mineralnye-materialy-25/mramor-18
+/discover/mineralnye-materialy-25/terracco-72
+/discover/mineralnye-materialy-25/travertin-71
+/discover/polimery-23
+/discover/polimery-23/akril-14
+/discover/polimery-23/hollofayber-64
+/discover/polimery-23/iskusstvennyy-rotang-56
+/discover/polimery-23/penopoliuretan-65
+/discover/polimery-23/pererabotannyy-plastik-61
+/discover/polimery-23/pla-plastik-63
+/discover/polimery-23/plastik-13
+/discover/polimery-23/plastikovyy-laminat-57
+/discover/polimery-23/polistirol-60
+/discover/polimery-23/pvc-62
+/discover/polimery-23/sintepon-59
+/discover/polimery-23/sinteshar-58
+/discover/probka-101
+/discover/rotang-81
+/discover/steklo-i-zerkala-11
+/discover/steklo-i-zerkala-11/steklo-27
+/discover/steklo-i-zerkala-11/zerkalo-12
+/discover/tekstil-19
+/discover/tekstil-19/alkantara-54
+/discover/tekstil-19/barhat-108
+/discover/tekstil-19/gobelen-107
+/discover/tekstil-19/hlopok-20
+/discover/tekstil-19/iskusstvennyy-meh-46
+/discover/tekstil-19/kanvas-48
+/discover/tekstil-19/krapiva-47
+/discover/tekstil-19/lyon-53
+/discover/tekstil-19/mahrovaya-tkan-45
+/discover/tekstil-19/mikrovelyur-88
+/discover/tekstil-19/muslin-50
+/discover/tekstil-19/poplin-51
+/discover/tekstil-19/ranfors-44
+/discover/tekstil-19/satin-52
+/discover/tekstil-19/sherst-21
+/discover/tekstil-19/sinel-49
+/discover/tekstil-19/voylok-55
+/discover/vosk-28
+/discover/vosk-28/kokosovyy-vosk-77
+/discover/vosk-28/parafin-79
+/discover/vosk-28/pchelinyy-vosk-76
+/discover/vosk-28/soevyy-vosk-78
+/discover/vosk-28/stearin-80
+/icon/192?9a3152ab2d3d7165
+/icon/32?9a3152ab2d3d7165
+/icon/48?9a3152ab2d3d7165
+/icon/512?9a3152ab2d3d7165
+/login
+/manifest.webmanifest
+/posts
+/posts/gde-chitat-material-naydis-38
+/posts/kak-chitat-statistiku-82
+/posts/kak-dobavit-tovar-216
+/posts/kak-rasskazat-o-brende-cherez-process-materialy-i-proizvodstvo-64
+/posts/kodeks-redakcii-175
+/posts/kontakty-material-naydis-189
+/posts/kriterii-otbora-kompaniy-58
+/posts/o-proekte-material-naydis-48
+/posts/registraciya-i-vhod-92
+/posts/reklama-v-telegram-kanale-material-naydis-196
+/posts/specproekty-191
+/posts/tehnicheskaya-podderzhka-217
+/posts/trebovaniya-k-vizualnym-materialam-52
+/pro
+/products
+/products/category/aksessuary-163
+/products/category/aksessuary-dlya-vannoy-275
+/products/category/akusticheskie-materialy-320
+/products/category/aromaticheskie-diffuzory-291
+/products/category/aromaticheskie-svechi-345
+/products/category/aromaty-dlya-doma-192
+/products/category/art-obekty-188
+/products/category/bokaly-231
+/products/category/bordyury-202
+/products/category/bouly-156
+/products/category/chashki-232
+/products/category/chasy-514
+/products/category/dekor-24
+/products/category/dekorativnye-paneli-272
+/products/category/dekorativnye-podushki-172
+/products/category/dekorativnye-svechi-349
+/products/category/dekorativnye-tarelki-491
+/products/category/deti-292
+/products/category/detskaya-mebel-296
+/products/category/detskaya-posuda-121
+/products/category/detskie-igrushki-295
+/products/category/detskie-kovry-454
+/products/category/detskie-matrasy-451
+/products/category/detskie-mobili-453
+/products/category/detskie-oboi-456
+/products/category/detskie-svetilniki-449
+/products/category/detskie-zerkala-474
+/products/category/detskiy-dekor-452
+/products/category/detskiy-tekstil-480
+/products/category/divany-41
+/products/category/dveri-i-peregorodki-1
+/products/category/elochnye-igrushki-181
+/products/category/flizelinovye-oboi-358
+/products/category/furnitura-280
+/products/category/girlyandy-361
+/products/category/gobeleny-153
+/products/category/gorshki-195
+/products/category/hranenie-325
+/products/category/igrovye-kovriki-455
+/products/category/interernye-igrushki-199
+/products/category/izrazcovaya-plitka-399
+/products/category/kaminy-i-pechi-394
+/products/category/keramicheskaya-plitka-87
+/products/category/kovry-144
+/products/category/kresla-49
+/products/category/krovati-51
+/products/category/kruzhki-191
+/products/category/kryuchki-i-veshalki-444
+/products/category/kuhnya-290
+/products/category/kuhonnaya-mebel-510
+/products/category/listovye-materialy-422
+/products/category/mebel-22
+/products/category/mebelnye-ruchki-182
+/products/category/mezhkomnatnye-dveri-3
+/products/category/miski-102
+/products/category/mozaika-271
+/products/category/napolnye-svetilniki-222
+/products/category/nastennye-svetilniki-220
+/products/category/nastolnye-lampy-221
+/products/category/nochniki-485
+/products/category/oblicovka-dlya-pechey-i-kaminov-397
+/products/category/oboi-265
+/products/category/otdelochnye-materialy-71
+/products/category/panno-189
+/products/category/pashotnicy-234
+/products/category/pialy-114
+/products/category/pledy-171
+/products/category/plitka-279
+/products/category/podnosy-154
+/products/category/podstavki-dlya-blagovoniy-303
+/products/category/podsvechniki-31
+/products/category/podvesnye-svetilniki-142
+/products/category/pokryvala-173
+/products/category/polki-i-stellazhi-368
+/products/category/postelnoe-bele-38
+/products/category/posuda-45
+/products/category/potolochnye-svetilniki-223
+/products/category/predmety-servirovki-46
+/products/category/rakoviny-116
+/products/category/razdelochnye-doski-193
+/products/category/razvivayushchie-trenazhyory-450
+/products/category/salatniki-179
+/products/category/santehnika-64
+/products/category/servizy-489
+/products/category/shirmy-152
+/products/category/sistemy-hraneniya-371
+/products/category/stakany-186
+/products/category/steklobloki-324
+/products/category/stoleshnicy-dlya-kuhni-311
