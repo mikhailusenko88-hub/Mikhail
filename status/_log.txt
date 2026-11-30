@@ -1,96 +1,41 @@
-2026-11-30 07:08 UTC
+2026-11-30 08:34 UTC
+200 https://www.youtube.com/@TheHandwriting_of_Silence
+200 avatar TheHandwriting_of_Silence
+200 banner TheHandwriting_of_Silence
+200 https://www.youtube.com/@TheHandwriting_of_Silence/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCkt1JJZzMwZRW7ojZzOyswg
+200 https://www.youtube.com/@LivingLinesTV
+200 avatar LivingLinesTV
+200 banner LivingLinesTV
+200 https://www.youtube.com/@LivingLinesTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuufuU5RCswqp9N1HE0NZlw
 200 https://www.youtube.com/@bilesin_be_kz
 200 avatar bilesin_be_kz
 200 banner bilesin_be_kz
 200 https://www.youtube.com/@bilesin_be_kz/shorts
 200 https://www.youtube.com/feeds/videos.xml?channel_id=UCN5T4AgjFCPUOETZpzTKA8g
-200 https://www.youtube.com/watch?v=s-4RnpuZOEk&hl=ru
-200 player WEB s-4RnpuZOEk
-ERR player ANDROID s-4RnpuZOEk HTTP Error 400: Bad Request
-200 thumb s-4RnpuZOEk/maxresdefault.jpg 33056 B
-200 thumb s-4RnpuZOEk/sddefault.jpg 18747 B
-200 thumb s-4RnpuZOEk/oar2.jpg 129651 B
-200 thumb s-4RnpuZOEk/hqdefault.jpg 6408 B
-200 thumb s-4RnpuZOEk/hq1.jpg 6408 B
-200 thumb s-4RnpuZOEk/hq2.jpg 12747 B
-200 thumb s-4RnpuZOEk/hq3.jpg 7471 B
-200 https://www.youtube.com/watch?v=wnFWTX9_uSk&hl=ru
-200 player WEB wnFWTX9_uSk
-ERR player ANDROID wnFWTX9_uSk HTTP Error 400: Bad Request
-200 thumb wnFWTX9_uSk/maxresdefault.jpg 101416 B
-200 thumb wnFWTX9_uSk/sddefault.jpg 48694 B
-200 thumb wnFWTX9_uSk/oar2.jpg 233651 B
-200 thumb wnFWTX9_uSk/hqdefault.jpg 15492 B
-200 thumb wnFWTX9_uSk/hq1.jpg 16112 B
-200 thumb wnFWTX9_uSk/hq2.jpg 18909 B
-200 thumb wnFWTX9_uSk/hq3.jpg 15492 B
-200 https://www.youtube.com/watch?v=CUd6EYYn_pU&hl=ru
-200 player WEB CUd6EYYn_pU
-ERR player ANDROID CUd6EYYn_pU HTTP Error 400: Bad Request
-200 thumb CUd6EYYn_pU/maxresdefault.jpg 139407 B
-200 thumb CUd6EYYn_pU/sddefault.jpg 70831 B
-200 thumb CUd6EYYn_pU/oar2.jpg 172889 B
-200 thumb CUd6EYYn_pU/hqdefault.jpg 18779 B
-200 thumb CUd6EYYn_pU/hq1.jpg 15991 B
-200 thumb CUd6EYYn_pU/hq2.jpg 13070 B
-200 thumb CUd6EYYn_pU/hq3.jpg 12290 B
-200 https://www.youtube.com/watch?v=uWi7lMX27Cc&hl=ru
-200 player WEB uWi7lMX27Cc
-ERR player ANDROID uWi7lMX27Cc HTTP Error 400: Bad Request
-200 thumb uWi7lMX27Cc/maxresdefault.jpg 137070 B
-200 thumb uWi7lMX27Cc/sddefault.jpg 72107 B
-200 thumb uWi7lMX27Cc/oar2.jpg 228252 B
-200 thumb uWi7lMX27Cc/hqdefault.jpg 17041 B
-200 thumb uWi7lMX27Cc/hq1.jpg 12407 B
-200 thumb uWi7lMX27Cc/hq2.jpg 17041 B
-200 thumb uWi7lMX27Cc/hq3.jpg 14104 B
-200 https://www.youtube.com/watch?v=6oE0CAM-OmU&hl=ru
-200 player WEB 6oE0CAM-OmU
-ERR player ANDROID 6oE0CAM-OmU HTTP Error 400: Bad Request
-200 thumb 6oE0CAM-OmU/maxresdefault.jpg 111337 B
-200 thumb 6oE0CAM-OmU/sddefault.jpg 59452 B
-200 thumb 6oE0CAM-OmU/oar2.jpg 194181 B
-200 thumb 6oE0CAM-OmU/hqdefault.jpg 16993 B
-200 thumb 6oE0CAM-OmU/hq1.jpg 16984 B
-200 thumb 6oE0CAM-OmU/hq2.jpg 16993 B
-200 thumb 6oE0CAM-OmU/hq3.jpg 16984 B
-200 https://www.youtube.com/watch?v=9WkWQUeXjCk&hl=ru
-200 player WEB 9WkWQUeXjCk
-ERR player ANDROID 9WkWQUeXjCk HTTP Error 400: Bad Request
-200 thumb 9WkWQUeXjCk/maxresdefault.jpg 195985 B
-200 thumb 9WkWQUeXjCk/sddefault.jpg 71451 B
-ERR thumb 9WkWQUeXjCk/oar2.jpg HTTP Error 404: Not Found
-200 thumb 9WkWQUeXjCk/hqdefault.jpg 20348 B
-200 thumb 9WkWQUeXjCk/hq1.jpg 11347 B
-200 thumb 9WkWQUeXjCk/hq2.jpg 14244 B
-200 thumb 9WkWQUeXjCk/hq3.jpg 12686 B
-200 https://www.youtube.com/watch?v=MijiOkvoVKQ&hl=ru
-200 player WEB MijiOkvoVKQ
-ERR player ANDROID MijiOkvoVKQ HTTP Error 400: Bad Request
-200 thumb MijiOkvoVKQ/maxresdefault.jpg 143449 B
-200 thumb MijiOkvoVKQ/sddefault.jpg 74588 B
-200 thumb MijiOkvoVKQ/oar2.jpg 220456 B
-200 thumb MijiOkvoVKQ/hqdefault.jpg 20289 B
-200 thumb MijiOkvoVKQ/hq1.jpg 17210 B
-200 thumb MijiOkvoVKQ/hq2.jpg 20289 B
-200 thumb MijiOkvoVKQ/hq3.jpg 18745 B
-200 https://www.youtube.com/watch?v=VJg4Gn8TR0o&hl=ru
-200 player WEB VJg4Gn8TR0o
-ERR player ANDROID VJg4Gn8TR0o HTTP Error 400: Bad Request
-200 thumb VJg4Gn8TR0o/maxresdefault.jpg 141938 B
-200 thumb VJg4Gn8TR0o/sddefault.jpg 63424 B
-200 thumb VJg4Gn8TR0o/oar2.jpg 257045 B
-200 thumb VJg4Gn8TR0o/hqdefault.jpg 12229 B
-200 thumb VJg4Gn8TR0o/hq1.jpg 12234 B
-200 thumb VJg4Gn8TR0o/hq2.jpg 12413 B
-200 thumb VJg4Gn8TR0o/hq3.jpg 12399 B
-200 https://www.youtube.com/watch?v=QfpfhAXaBHM&hl=ru
-200 player WEB QfpfhAXaBHM
-ERR player ANDROID QfpfhAXaBHM HTTP Error 400: Bad Request
-200 thumb QfpfhAXaBHM/maxresdefault.jpg 112074 B
-200 thumb QfpfhAXaBHM/sddefault.jpg 58094 B
-ERR thumb QfpfhAXaBHM/oar2.jpg HTTP Error 404: Not Found
-200 thumb QfpfhAXaBHM/hqdefault.jpg 16448 B
-200 thumb QfpfhAXaBHM/hq1.jpg 18152 B
-200 thumb QfpfhAXaBHM/hq2.jpg 16448 B
-200 thumb QfpfhAXaBHM/hq3.jpg 15360 B
+200 https://www.youtube.com/@pochemu_tak_fakty
+200 avatar pochemu_tak_fakty
+200 banner pochemu_tak_fakty
+200 https://www.youtube.com/@pochemu_tak_fakty/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
+200 https://www.youtube.com/@FlagballArenaTV
+200 avatar FlagballArenaTV
+200 banner FlagballArenaTV
+200 https://www.youtube.com/@FlagballArenaTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
+200 https://www.youtube.com/@kimyutadi_uz
+200 avatar kimyutadi_uz
+200 banner kimyutadi_uz
+200 https://www.youtube.com/@kimyutadi_uz/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC93S31Qkgoz4cFgKBzz-mLA
+200 https://www.youtube.com/@cartoon_friend3
+200 avatar cartoon_friend3
+200 banner cartoon_friend3
+200 https://www.youtube.com/@cartoon_friend3/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
