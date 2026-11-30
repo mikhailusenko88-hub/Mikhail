@@ -114,18 +114,15 @@ def scene_house():
     rr = 0.0035
     for sx, sy, lx, ly in ((W + rr, rr, 0, -D / 2), (W + rr, rr, 0, D / 2), (rr, D + rr, -W / 2, 0), (rr, D + rr, W / 2, 0)):
         cuboid('rim', sx, sy, rr, (lx, ly, H), rim, bevel=0.0015)
-    # начинка
-    top = H - 0.012
-    fill_shred_rect(W - 0.004, D - 0.004, top, shred_mat(SHRED_GREEN), int(A.get('shred', 7000)), mound=0.014)
-    stand('BB', -0.064, 0.040, 0.035, 8, 12)
-    stand('PCHOC', 0.004, 0.046, 0.040, -3, 10)
-    stand('HAR', 0.068, 0.036, 0.032, -9, 12)
-    stand('TW42', -0.072, -0.030, top - 0.035, 10, 4)
-    stand('PMINI', 0.068, -0.026, top - 0.030, -12, 16)
-    stand('KJ', -0.008, -0.034, top - 0.012, 14, 22)
-    lay('TW20', 0.018, -0.050, top + 0.010, -7, 12)
-    fill_shred_rect(W - 0.01, D - 0.01, top + 0.004, shred_mat(SHRED_GREEN), 260, mound=0.004, bottom=top)
-    # крыша-крышка стоит рядом
+    # сладости перед домиком
+    stand('BB', -0.172, 0.004, 0.0, 18, 9)
+    stand('HAR', 0.178, 0.008, 0.0, -18, 9)
+    stand('PCHOC', 0.118, -0.104, 0.0, -24, 13)
+    stand('TW42', -0.100, -0.118, 0.0, 12, 3)
+    stand('KJ', 0.012, -0.132, 0.0, 6, 24)
+    lay('PMINI', 0.052, -0.192, 0.0, 22, 8)
+    lay('TW20', -0.052, -0.196, 0.0, -6, 6)
+    # крыша на домике
     root = bpy.data.objects.new('roof', None); link(root)
     Wr, Dr, Rh = W + 0.014, D + 0.014, 0.075
     rf = uv_mat('h_roof', 'house_roof', 0.25, 0.6); gb = uv_mat('h_gable', 'house_gable', 0.28, 0.6)
@@ -138,11 +135,11 @@ def scene_house():
     ch = cuboid('chim', 0.026, 0.026, 0.05, (Wr * 0.26, Dr * 0.22, 0.045), plain('brick', 'A23A2E', 0.5))
     cap = cuboid('chimcap', 0.034, 0.034, 0.012, (Wr * 0.26, Dr * 0.22, 0.072), plain('snow', 'FFFFFF', 0.6, **{'Subsurface Weight': 0.2}), bevel=0.005)
     for o in parts + [ch, cap]: o.parent = root
-    root.location = (float(A.get('roof_x', 0.19)), float(A.get('roof_y', 0.235)), 0)
-    root.rotation_euler = (0, 0, R(float(A.get('roof_yaw', 60))))
-    bauble(-0.17, -0.07, 0.024, 'C7202F'); bauble(-0.215, 0.0, 0.019, 'D8B25A'); bauble(0.13, -0.12, 0.02, '1F4E9C')
+    root.location = (0, 0, H + 0.002)
+    root.rotation_euler = (0, 0, 0)
+    bauble(-0.205, -0.12, 0.022, 'C7202F'); bauble(0.235, -0.09, 0.019, 'D8B25A'); bauble(-0.16, -0.175, 0.016, '1F4E9C')
     lights(1.1, 0.08)
-    camera((0.06, 0.06, 0.09), 24, -14, 1.05)
+    camera((0.0, -0.03, 0.085), 20, -8, 1.0)
 
 # =============================================================== Подарок: чемоданчик
 def scene_suitcase():
@@ -188,7 +185,7 @@ def scene_suitcase():
     name_card(A.get('n1', 'Артёму'), 'С Новым годом!', loc=(0.072, -D / 2 - 0.004 - 0.03 * math.cos(ct), 0.03 * math.sin(ct) + 0.001), rot=(64, 0, -8))
     bauble(-0.19, -0.06, 0.024, 'D8B25A'); bauble(0.2, -0.09, 0.02, 'C7202F')
     lights(1.15, 0.06)
-    camera((0.005, 0.03, 0.085), 36, -12, 1.05)
+    camera((0.005, 0.02, 0.095), 34, -12, 0.9)
 
 # =============================================================== Барашек: мягкий рюкзак
 def ellipsoid(name, rx, ry, rz, loc, mat, seg=48, rings=32):
@@ -200,9 +197,9 @@ def scene_sheep():
     world(); backdrop(A.get('bg', 'E7E9EE'))
     rx, ry, rz = 0.105, 0.09, 0.115
     zc = 0.8 * rz
-    fleece_m, fb = principled('fleece', srgb('F6F0E6'), 0.85, **{'Sheen Weight': 1.0, 'Sheen Roughness': 0.4, 'Subsurface Weight': 0.15, 'Subsurface Radius': (0.004, 0.003, 0.003)})
-    nt = fleece_m.node_tree; n = nt.nodes.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 300
-    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.4; nt.links.new(n.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], fb.inputs['Normal'])
+    fleece_m, fb = principled('fleece', srgb('F2EADD'), 0.9, **{'Sheen Weight': 0.6, 'Sheen Roughness': 0.5, 'Subsurface Weight': 0.15, 'Subsurface Radius': (0.004, 0.003, 0.003)})
+    nt = fleece_m.node_tree; n = nt.nodes.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 900; n.inputs['Detail'].default_value = 8
+    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.8; nt.links.new(n.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], fb.inputs['Normal'])
     bpy.ops.mesh.primitive_uv_sphere_add(segments=72, ring_count=48, radius=1, location=(0, 0, zc))
     body = bpy.context.active_object; body.name = 'body'
     bm = bmesh.new(); bm.from_mesh(body.data)
@@ -215,13 +212,13 @@ def scene_sheep():
     vg = body.vertex_groups.new(name='dens')
     idx = [v.index for v in body.data.vertices if not (v.co.z > rz * 0.72 or (v.co.y < -ry * 0.55 and abs(v.co.x) < rx * 0.45 and -0.02 < v.co.z < rz * 0.85))]
     vg.add(idx, 1.0, 'REPLACE')
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=0.0105, location=(0, 0, -3))
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=0.0125, location=(0, 0, -3))
     curl = bpy.context.active_object; curl.data.materials.append(fleece_m); bpy.ops.object.shade_smooth()
     body.modifiers.new('ps', 'PARTICLE_SYSTEM')
     ps = body.particle_systems[0]; st = ps.settings
-    st.type = 'EMITTER'; st.count = int(A.get('curls', 3600)); st.frame_start = 0; st.frame_end = 0; st.lifetime = 10000
+    st.type = 'EMITTER'; st.count = int(A.get('curls', 2600)); st.frame_start = 0; st.frame_end = 0; st.lifetime = 10000
     st.emit_from = 'FACE'; st.distribution = 'JIT'; st.use_emit_random = True; st.physics_type = 'NO'
-    st.render_type = 'OBJECT'; st.instance_object = curl; st.particle_size = 1.0; st.size_random = 0.55
+    st.render_type = 'OBJECT'; st.instance_object = curl; st.particle_size = 1.0; st.size_random = 0.6
     st.use_rotations = True; st.rotation_factor_random = 1.0; st.phase_factor_random = 2.0
     ps.vertex_group_density = 'dens'
     body.show_instancer_for_render = True
@@ -231,28 +228,30 @@ def scene_sheep():
     tc = nt.nodes.new('ShaderNodeTexCoord'); sp = nt.nodes.new('ShaderNodeSeparateXYZ'); cb = nt.nodes.new('ShaderNodeCombineXYZ')
     nt.links.new(tc.outputs['Generated'], sp.inputs[0]); nt.links.new(sp.outputs['X'], cb.inputs['X']); nt.links.new(sp.outputs['Z'], cb.inputs['Y'])
     nt.links.new(cb.outputs[0], im.inputs['Vector']); nt.links.new(im.outputs['Color'], ffb.inputs['Base Color'])
-    fz = zc + 0.035
-    ellipsoid('face', 0.062, 0.036, 0.06, (0, -ry + 0.012, fz), face_m)
+    fz = zc + 0.05
+    ellipsoid('face', 0.047, 0.034, 0.058, (0, -ry * 0.93 + 0.012, fz), face_m)
     for i in range(16):
         a = random.uniform(-1, 1); b = random.uniform(-1, 1)
-        o = ellipsoid('lock', 0.013, 0.012, 0.012, (a * 0.038, -ry + 0.016 + abs(a) * 0.01, fz + 0.056 + b * 0.008), fleece_m, 16, 10)
-    ear = plain('ear', 'E3CDB5', 0.8, **{'Sheen Weight': 0.6})
+        o = ellipsoid('lock', 0.013, 0.012, 0.012, (a * 0.034, -ry * 0.93 + 0.018 + abs(a) * 0.01, fz + 0.055 + b * 0.007), fleece_m, 16, 10)
+    ear = plain('ear', 'C9AE91', 0.8, **{'Sheen Weight': 0.6})
     for s in (-1, 1):
-        o = ellipsoid('ear', 0.036, 0.011, 0.017, (s * 0.083, -ry + 0.03, fz + 0.03), ear)
-        o.rotation_euler = (0, R(s * 28), R(-s * 22))
-    legm = plain('leg', 'CDB79F', 0.8, **{'Sheen Weight': 0.6})
+        o = ellipsoid('ear', 0.026, 0.009, 0.013, (s * 0.062, -ry * 0.93 + 0.024, fz + 0.036), ear)
+        o.rotation_euler = (0, R(s * 35), R(-s * 25))
+    legm = plain('leg', 'A98E73', 0.8, **{'Sheen Weight': 0.6})
     for x, y in ((-0.055, -0.065), (0.055, -0.065), (-0.06, 0.05), (0.06, 0.05)):
         ellipsoid('leg', 0.024, 0.028, 0.02, (x, y, 0.016), legm, 24, 16)
     # шарф
-    bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.13, major_segments=96, minor_segments=24, location=(0, 0, zc - 0.034))
-    sc_ = bpy.context.active_object; sc_.scale = (rx * 0.97 + 0.01, ry * 0.97 + 0.01, 0.11); bpy.ops.object.transform_apply(scale=True); bpy.ops.object.shade_smooth()
-    knit, kb = principled('knit', srgb('C8202F'), 0.8, **{'Sheen Weight': 0.5})
+    szz = zc - 0.006
+    kz = math.sqrt(max(0.0, 1 - ((szz - zc) / rz) ** 2))
+    bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.085, major_segments=96, minor_segments=24, location=(0, 0, szz))
+    sc_ = bpy.context.active_object; sc_.scale = (rx * kz + 0.012, ry * kz + 0.012, 0.16); bpy.ops.object.transform_apply(scale=True); bpy.ops.object.shade_smooth()
+    knit, kb = principled('knit', srgb('A8121F'), 0.85, **{'Sheen Weight': 0.15})
     nt = knit.node_tree; w = nt.nodes.new('ShaderNodeTexWave'); w.inputs['Scale'].default_value = 60; w.bands_direction = 'Z'
     bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.5; nt.links.new(w.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], kb.inputs['Normal'])
     sc_.data.materials.append(knit)
-    for i, (dx, rot) in enumerate(((0.045, 10), (0.062, -6))):
-        tl = cuboid('tail', 0.026, 0.007, 0.075, (dx, -ry * 0.86 - 0.006, zc - 0.075), knit, bevel=0.003)
-        tl.rotation_euler = (R(-12), R(rot), 0)
+    for i, (dx, rot) in enumerate(((0.05, 8), (0.066, -5))):
+        tl = cuboid('tail', 0.018, 0.006, 0.07, (dx, -ry * 0.88 - 0.008, szz - 0.04), knit, bevel=0.002)
+        tl.rotation_euler = (R(-14), R(rot), 0)
     # молния у горловины
     bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.06, major_segments=96, minor_segments=12, location=(0, 0, zc + rz * 0.8 + 0.002))
     zp = bpy.context.active_object; zp.scale = (rx * 0.6, ry * 0.6, 0.12); bpy.ops.object.transform_apply(scale=True); bpy.ops.object.shade_smooth()
@@ -266,7 +265,7 @@ def scene_sheep():
     stand('KJ', 0.004, -0.032, zt - 0.02, 0, 18)
     bauble(-0.17, -0.05, 0.024, 'C7202F'); bauble(0.16, -0.08, 0.021, 'D8B25A'); bauble(0.2, 0.0, 0.017, 'C7202F')
     lights(1.1, 0.12)
-    camera((0.0, 0.0, 0.15), 14, -16, 0.88)
+    camera((0.0, 0.0, 0.15), 14, -16, 0.82)
 
 # =============================================================== Мини: коробка-конфета с окошком
 def candy(cx, cy, yaw, pat, name_txt, tie):
@@ -275,7 +274,7 @@ def candy(cx, cy, yaw, pat, name_txt, tie):
     pm = pat_mat('cp_' + pat, pat, 9.0, 0.45, 0.15)
     parts = [cuboid('cb', L, Wy, t, (0, 0, t / 2), pm, bevel=0),
              cuboid('cf', L, t, Hz, (0, -Wy / 2, Hz / 2), pm, bevel=0), cuboid('ck', L, t, Hz, (0, Wy / 2, Hz / 2), pm, bevel=0)]
-    wx, wy = 0.092, 0.046
+    wx, wy = 0.11, 0.054
     parts += [cuboid('t1', L, (Wy - wy) / 2, t, (0, -(Wy + wy) / 4, Hz), pm, bevel=0), cuboid('t2', L, (Wy - wy) / 2, t, (0, (Wy + wy) / 4, Hz), pm, bevel=0),
               cuboid('t3', (L - wx) / 2, wy, t, (-(L + wx) / 4, 0, Hz), pm, bevel=0), cuboid('t4', (L - wx) / 2, wy, t, ((L + wx) / 4, 0, Hz), pm, bevel=0),
               cuboid('win', wx + 0.004, wy + 0.004, 0.0003, (0, 0, Hz - 0.0012), film(), bevel=0)]
@@ -310,9 +309,9 @@ def candy(cx, cy, yaw, pat, name_txt, tie):
         tr = bpy.context.active_object; tr.rotation_euler = (0, R(90), 0); bpy.ops.object.shade_smooth()
         tr.data.materials.append(satin('tie' + tie, tie)); parts.append(tr)
     # начинка
-    shc = fill_shred_rect(L - 0.006, Wy - 0.006, 0.022, shred_mat(['F4EFE6', 'E8C27A', 'FFFFFF', 'F6E7C8', 'D9343F']), 1400, mound=0.006, margin=0.002)
+    shc = fill_shred_rect(L - 0.006, Wy - 0.006, 0.034, shred_mat(['F4EFE6', 'E8C27A', 'FFFFFF', 'F6E7C8', 'D9343F']), 1400, mound=0.006, margin=0.002)
     parts += list(shc.objects)
-    inside = [('CHUPA', 0.0, 0.010, 0.026, 4, 6), ('PMINI', 0.036, 0.004, 0.036, -84, 8), ('FINI', -0.038, 0.004, 0.036, 86, 8), ('KK', -0.004, -0.014, 0.046, 3, 4), ('TW20', 0.006, 0.016, 0.042, -2, 4)]
+    inside = [('CHUPA', 0.0, 0.010, 0.038, 4, 6), ('PMINI', 0.038, 0.004, 0.046, -84, 8), ('FINI', -0.040, 0.004, 0.046, 86, 8), ('KK', -0.004, -0.013, 0.054, 3, 4), ('TW20', 0.006, 0.015, 0.051, -2, 4)]
     for key, x, y, z, yw, tl in inside:
         ob, W_, H_, D_ = product(key, 0.62 if key in ('KK', 'TW20') else 0.7)
         place_flat(ob, x, y, z, yw, tl); parts.append(ob)
@@ -329,7 +328,7 @@ def scene_candy():
     candy(0.0, -0.045, -3, 'pat_blue', 'Артём', 'FFFFFF')
     bauble(-0.25, -0.06, 0.022, 'D8B25A'); bauble(0.25, -0.05, 0.02, 'C7202F')
     lights(1.25, 0.03)
-    camera((0.0, 0.02, 0.03), 34, -6, 1.25)
+    camera((0.0, 0.025, 0.035), 42, -6, 1.02)
 
 {'house': scene_house, 'suitcase': scene_suitcase, 'sheep': scene_sheep, 'candy': scene_candy}[BOX]()
 sc.frame_set(1)

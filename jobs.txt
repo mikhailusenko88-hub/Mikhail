@@ -1,4 +1,4 @@
-t_house box=house res=640x640 samples=32 noise=0.1 ev=-0.4
-t_suitcase box=suitcase res=640x640 samples=32 noise=0.1 ev=-0.4
-t_sheep box=sheep res=640x640 samples=32 noise=0.1 ev=-0.4
-t_candy box=candy res=800x600 samples=32 noise=0.1 ev=-0.4
+t2_house box=house res=640x640 samples=32 noise=0.1 ev=-0.4
+t2_suitcase box=suitcase res=640x640 samples=32 noise=0.1 ev=-0.4
+t2_sheep box=sheep res=640x640 samples=32 noise=0.1 ev=-0.7
+t2_candy box=candy res=800x600 samples=32 noise=0.1 ev=-0.4

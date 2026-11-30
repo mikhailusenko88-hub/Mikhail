@@ -145,9 +145,10 @@ def sheep_face(name, S=600):
         d.ellipse((cx - 34, cy - 40, cx + 34, cy + 40), fill=hexc('2A1E1A'))
         d.ellipse((cx - 12 + 8, cy - 26, cx + 8 + 4, cy - 10), fill=hexc('FFFFFF'))
         d.ellipse((cx - 40 + sx * 12, cy + 52, cx + 24 + sx * 12, cy + 80), fill=hexc('F4A7B9', 160))  # щёчки
-    d.polygon([(S / 2 - 30, S * 0.62), (S / 2 + 30, S * 0.62), (S / 2, S * 0.68)], fill=hexc('8E5A4A'))
-    d.arc((S / 2 - 36, S * 0.64, S / 2, S * 0.74), 20, 160, fill=hexc('5A3A30'), width=6)
-    d.arc((S / 2, S * 0.64, S / 2 + 36, S * 0.74), 20, 160, fill=hexc('5A3A30'), width=6)
+    d.ellipse((S / 2 - 40, S * 0.60, S / 2 + 40, S * 0.67), fill=hexc('B9707A'))
+    d.line((S / 2, S * 0.67, S / 2, S * 0.72), fill=hexc('5A3A30'), width=6)
+    d.arc((S / 2 - 34, S * 0.66, S / 2, S * 0.76), 10, 150, fill=hexc('5A3A30'), width=6)
+    d.arc((S / 2, S * 0.66, S / 2 + 34, S * 0.76), 30, 170, fill=hexc('5A3A30'), width=6)
     im = im.filter(ImageFilter.GaussianBlur(0.8))
     im.save(OUT + name + '.png')
 sheep_face('sheep_face')
