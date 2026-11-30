@@ -12,23 +12,21 @@
  "fit": 0.9992,
  "gain_music": 0.219,
  "gain_voice": 0.59,
- "lufs": -15.3,
+ "lufs": -15.1,
  "dur": 508.93,
  "lines": 107,
  "done": 107,
- "clear_avg": 89.5,
+ "clear_avg": 89.0,
  "low": [
-  10,
   19,
   24,
-  30,
   41,
   55,
+  72,
   80,
-  83,
+  92,
   94,
   104,
-  107,
   109,
   129,
   141,
@@ -36,9 +34,6 @@
   143,
   144,
   145,
-  160,
-  161,
-  166,
   175
  ],
  "stretched": [
@@ -46,13 +41,11 @@
   80
  ],
  "over": [],
- "minutes": 234.3,
+ "minutes": 36.6,
  "syl_ru": 4.2,
  "syl": 4.8,
- "len_ratio": 0.89,
+ "len_ratio": 0.9,
  "fast": [
-  80,
-  141,
   142,
   143,
   144,
@@ -66,10 +59,10 @@
    "ru": "Смотри́те на часы! Ещё рано. А небо уже́ темнеет!",
    "text": "Regardez l'horloge ! Il est tôt. Et il fait déjà nuit !",
    "takes": [
-    2.61,
-    2.74
+    2.68,
+    2.62
    ],
-   "mos": 2.74,
+   "mos": 2.68,
    "heard": "Regardez l'horloge, il est tout et il fait déjà nuit.",
    "clear": 90.9,
    "extra": 1,
@@ -77,11 +70,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.96,
+   "sec": 2.98,
    "window": 12.89,
    "ru_sec": 4.48,
    "syl_ru": 3.8,
-   "syl": 5.1
+   "syl": 5.0
   },
   {
    "i": 1,
@@ -90,18 +83,18 @@
    "ru": "Ух! Ещё разочек! Пока светло!",
    "text": "Youpi ! Encore une fois ! Tant qu'il fait jour !",
    "takes": [
-    3.08,
-    3.3
+    3.48,
+    2.9
    ],
-   "mos": 3.3,
-   "heard": "Youpi encore une fois tant qu'il fait jour.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 3.48,
+   "heard": "Yuppie, encore une fois, tant qu'il fait jour.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.44,
+   "sec": 2.43,
    "window": 3.34,
    "ru_sec": 3.12,
    "syl_ru": 3.2,
@@ -114,10 +107,10 @@
    "ru": "Мы же только пообедали! А уже́ вечер!",
    "text": "On vient de déjeuner ! Et c'est déjà le soir !",
    "takes": [
-    3.38,
-    3.69
+    3.86,
+    3.71
    ],
-   "mos": 3.69,
+   "mos": 3.86,
    "heard": "On vient de déjeuner et c'est déjà le soir.",
    "clear": 100.0,
    "extra": 0,
@@ -125,7 +118,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.29,
+   "sec": 2.3,
    "window": 2.7,
    "ru_sec": 2.48,
    "syl_ru": 5.2,
@@ -144,11 +137,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.33,
+   "sec": 2.27,
    "window": 4.7,
    "ru_sec": 3.53,
    "syl_ru": 4.0,
-   "syl": 4.7
+   "syl": 4.8
   },
   {
    "i": 8,
@@ -157,22 +150,22 @@
    "ru": "Не допрыгнул. А со́лнце уже́ совсем низко.",
    "text": "Raté. Et le soleil est déjà tout bas.",
    "takes": [
-    3.27,
-    2.93
+    2.95,
+    3.58
    ],
-   "mos": 3.27,
-   "heard": "Raté et le soleil est déjà tout bas.",
+   "mos": 3.58,
+   "heard": "Un raté et le soleil est déjà tout bas.",
    "clear": 100.0,
-   "extra": 0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.31,
+   "sec": 2.16,
    "window": 4.13,
    "ru_sec": 3.91,
    "syl_ru": 3.3,
-   "syl": 4.8
+   "syl": 5.1
   },
   {
    "i": 9,
@@ -181,41 +174,46 @@
    "ru": "Почему зимой так рано темнеет? Вот это загадка!",
    "text": "Pourquoi il fait nuit si tôt en hiver ? Quel mystère !",
    "takes": [
-    3.4,
-    3.2
+    2.55,
+    3.64
    ],
-   "mos": 3.4,
+   "mos": 3.64,
    "heard": "Pourquoi il fait nuit si tôt en hiver ? Quel mystère !",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.87,
+   "sec": 3.22,
    "window": 13.58,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 4.5
+   "syl": 4.0
   },
   {
    "i": 10,
    "name": "Топа",
    "t": 45.6,
    "ru": "Ой! Внизу уже́ совсем темно!",
-   "text": "Oh ! En bas, il fait déjà tout noir !",
-   "heard": "Vosamba, il fait déjà tout noir.",
-   "clear": 62.5,
-   "extra": 1,
-   "shift": -2.8,
-   "speed": 0.828,
+   "text": "En bas, il fait déjà tout noir !",
+   "takes": [
+    3.9,
+    3.63
+   ],
+   "mos": 3.9,
+   "heard": "En bas, il fait déjà tout noir.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.16,
+   "sec": 1.86,
    "window": 6.68,
    "ru_sec": 2.06,
    "syl_ru": 4.4,
-   "syl": 4.2
+   "syl": 4.3
   },
   {
    "i": 11,
@@ -224,10 +222,10 @@
    "ru": "Уже́ ночь! А мы даже не поужинали!",
    "text": "Déjà la nuit ! Et on n'a même pas dîné !",
    "takes": [
-    2.83,
-    2.46
+    2.73,
+    2.66
    ],
-   "mos": 2.83,
+   "mos": 2.73,
    "heard": "Déjà la nuit et on n'a même pas dîné.",
    "clear": 100.0,
    "extra": 0,
@@ -248,23 +246,23 @@
    "ru": "Может, со́лнце устало? И легло спать пораньше?",
    "text": "Le soleil est fatigué ? Il s'est couché tôt ?",
    "takes": [
-    3.09,
-    3.24
+    2.83,
+    3.25
    ],
    "qrise": 3.0,
-   "mos": 3.24,
-   "heard": "Le soleil est fatigué, il s'est couché tôt.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 3.25,
+   "heard": "Le soleil a fatigué, il s'est couché tôt.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.52,
+   "sec": 3.1,
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 4.1,
-   "syl": 4.8
+   "syl": 3.9
   },
   {
    "i": 14,
@@ -272,15 +270,15 @@
    "t": 60.385,
    "ru": "Как я после каши!",
    "text": "Comme moi après la bouillie !",
-   "mos": 4.02,
+   "mos": 3.87,
    "heard": "Comme moi après la bouillie.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.846,
    "tempo": 1.24,
-   "over": 0.01,
-   "sec": 1.56,
+   "over": 0.0,
+   "sec": 1.55,
    "window": 1.55,
    "ru_sec": 1.33,
    "syl_ru": 4.5,
@@ -293,10 +291,10 @@
    "ru": "Я знаю! Со́лнце замёрзло! И убежало греться!",
    "text": "Je sais ! Le soleil a froid ! Il est parti se réchauffer !",
    "takes": [
-    3.11,
-    3.06
+    3.49,
+    3.29
    ],
-   "mos": 3.11,
+   "mos": 3.49,
    "heard": "Je sens le soleil à froid, il est parti se réchauffer.",
    "clear": 90.9,
    "extra": 1,
@@ -304,7 +302,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 3.09,
    "window": 4.3,
    "ru_sec": 4.08,
    "syl_ru": 3.4,
@@ -316,14 +314,14 @@
    "t": 68.386,
    "ru": "Со́лнце не мёрзнет, Рон. Оно горячее-горячее.",
    "text": "Ron, le soleil n'a pas froid. Il est très chaud.",
-   "heard": "En rond où le soleil n'a pas froid, il est très chaud.",
+   "heard": "Or où le soleil n'a pas froid, il est très chaud.",
    "clear": 90.9,
-   "extra": 3,
-   "shift": 1.8,
+   "extra": 2,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.88,
+   "sec": 2.9,
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 4.8,
@@ -336,11 +334,11 @@
    "ru": "Тогда, может, часы сломались?",
    "text": "Alors l'horloge est cassée ?",
    "takes": [
-    3.71,
-    3.9
+    3.6,
+    3.56
    ],
    "qrise": 3.0,
-   "mos": 3.9,
+   "mos": 3.6,
    "heard": "Alors l'horloge est cassée.",
    "clear": 100.0,
    "extra": 0,
@@ -348,11 +346,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.43,
+   "sec": 1.46,
    "window": 4.83,
    "ru_sec": 2.01,
    "syl_ru": 4.5,
-   "syl": 5.6
+   "syl": 5.5
   },
   {
    "i": 21,
@@ -361,22 +359,22 @@
    "ru": "Тик-так. Тик-так. Часы идут!",
    "text": "Tic-tac. Tic-tac. L'horloge marche !",
    "takes": [
-    3.35,
-    3.74
+    3.18,
+    3.05
    ],
-   "mos": 3.74,
-   "heard": "Tic-tac, tic-tac, l'horloge marche.",
+   "mos": 3.18,
+   "heard": "Tic tac, tic tac, l'horloge marche.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.24,
+   "sec": 2.33,
    "window": 4.04,
    "ru_sec": 3.32,
    "syl_ru": 2.4,
-   "syl": 4.0
+   "syl": 3.9
   },
   {
    "i": 22,
@@ -385,15 +383,15 @@
    "ru": "Часы не спешат. Это день стал короче.",
    "text": "L'horloge va bien. C'est le jour qui raccourcit.",
    "takes": [
-    1.81,
-    1.89
+    1.63,
+    1.95
    ],
-   "mos": 1.89,
+   "mos": 1.95,
    "heard": "L'horloge va bien, c'est le jour qui raccourcit.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.999,
+   "speed": 0.993,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 2.54,
@@ -409,23 +407,23 @@
    "ru": "Короче? Как хвостик у Рона?",
    "text": "Plus court ? Comme Ron et sa petite queue ?",
    "takes": [
-    3.11,
-    3.4
+    2.75,
+    3.38
    ],
    "qrise": 3.0,
-   "mos": 3.4,
-   "heard": "Plus court, comme ronde et sa petite queue.",
+   "mos": 3.38,
+   "heard": "Plus court, comme Ron est sa petite queue.",
    "clear": 87.5,
    "extra": 1,
-   "shift": -1.7,
-   "speed": 1.0,
+   "shift": -2.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.04,
+   "sec": 2.13,
    "window": 2.49,
    "ru_sec": 2.27,
    "syl_ru": 4.0,
-   "syl": 5.4
+   "syl": 5.2
   },
   {
    "i": 24,
@@ -433,18 +431,18 @@
    "t": 85.873,
    "ru": "Эй! Мой хвостик не короткий!",
    "text": "Hé ! Ma queue n'est pas courte !",
-   "heard": "Il est ma queue n'est pas courte.",
+   "heard": "J'ai ma queue n'est pas courte.",
    "clear": 85.7,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.75,
+   "sec": 2.01,
    "window": 2.81,
    "ru_sec": 2.6,
    "syl_ru": 3.1,
-   "syl": 4.0
+   "syl": 3.5
   },
   {
    "i": 30,
@@ -452,9 +450,14 @@
    "t": 90.756,
    "ru": "Давайте завтра следи́ть за со́лнцем. С самого утра!",
    "text": "Demain, on surveille le soleil. Dès le matin !",
-   "heard": "C'est demain qu'on surveille le soleil dès le matin.",
+   "takes": [
+    1.9,
+    1.8
+   ],
+   "mos": 1.9,
+   "heard": "Demain qu'on surveille le soleil dès le matin.",
    "clear": 100.0,
-   "extra": 3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
@@ -472,11 +475,11 @@
    "ru": "Будильник звенит. Уже́ утро?",
    "text": "Le réveil sonne. C'est le matin ?",
    "takes": [
-    2.74,
-    2.7
+    2.92,
+    2.84
    ],
    "qrise": 3.0,
-   "mos": 2.74,
+   "mos": 2.92,
    "heard": "Le réveil sonne, c'est le matin.",
    "clear": 100.0,
    "extra": 0,
@@ -484,7 +487,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.06,
+   "sec": 2.05,
    "window": 3.12,
    "ru_sec": 2.9,
    "syl_ru": 3.1,
@@ -496,9 +499,10 @@
    "t": 102.446,
    "ru": "А за окном ещё ночь! Темно!",
    "text": "Mais dehors, il fait encore nuit !",
-   "heard": "Mais dehors, il fête encore nuit.",
-   "clear": 83.3,
-   "extra": 1,
+   "mos": 2.81,
+   "heard": "Mais dehors, il fait encore nuit.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -516,18 +520,18 @@
    "ru": "Часы говорят: пора вставать. А со́лнце ещё спит.",
    "text": "L'horloge dit : debout. Mais le soleil dort encore.",
    "takes": [
-    3.75,
-    3.35
+    3.97,
+    3.56
    ],
-   "mos": 3.75,
-   "heard": "L'horloge dit debout, mais le soleil dort encore.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 3.97,
+   "heard": "L'ornoche dit debout, mais le soleil dort encore.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.85,
+   "sec": 2.86,
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 3.8,
@@ -540,10 +544,10 @@
    "ru": "Тогда и я ещё посплю…",
    "text": "Alors moi aussi, je dors encore…",
    "takes": [
-    3.85,
-    3.6
+    3.81,
+    3.82
    ],
-   "mos": 3.85,
+   "mos": 3.82,
    "heard": "Alors moi aussi, je dors encore.",
    "clear": 100.0,
    "extra": 0,
@@ -551,7 +555,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.89,
+   "sec": 1.87,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 3.8,
@@ -564,18 +568,18 @@
    "ru": "Вставайте! Скоро со́лнце выйдет. Бу́дем за ним следи́ть!",
    "text": "Debout ! Le soleil va se lever. On va le surveiller !",
    "takes": [
-    2.09,
-    1.73
+    1.94,
+    1.93
    ],
-   "mos": 2.09,
-   "heard": "Debout, le soleil va se lever. On va le surveiller.",
+   "mos": 1.94,
+   "heard": "Debout, le soleil va se lever, on va le surveiller.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.05,
+   "sec": 3.06,
    "window": 4.5,
    "ru_sec": 2.88,
    "syl_ru": 5.2,
@@ -588,22 +592,22 @@
    "ru": "Вот и со́лнце! Оно вышло совсем низко.",
    "text": "Voilà le soleil ! Il est tout bas.",
    "takes": [
-    1.8,
-    2.24
+    2.03,
+    1.83
    ],
-   "mos": 2.24,
-   "heard": "Volez le soleil, il est tout bas.",
-   "clear": 85.7,
-   "extra": 1,
+   "mos": 2.03,
+   "heard": "Voilà le soleil, il est tout bas.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
-   "tempo": 1.0,
-   "over": 0.01,
-   "sec": 2.33,
+   "tempo": 1.01,
+   "over": 0.02,
+   "sec": 2.34,
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 5.7,
-   "syl": 3.9
+   "syl": 3.8
   },
   {
    "i": 40,
@@ -611,15 +615,15 @@
    "t": 121.566,
    "ru": "Низко-низко! Почти на земле!",
    "text": "Tout bas ! Presque par terre !",
-   "mos": 3.45,
-   "heard": "Du tout bas, presque par terre.",
+   "mos": 3.21,
+   "heard": "Et tout bas presque par terre.",
    "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.88,
+   "sec": 1.89,
    "window": 2.88,
    "ru_sec": 2.66,
    "syl_ru": 3.4,
@@ -651,10 +655,10 @@
    "ru": "Утром со́лнце тут. Запомним!",
    "text": "Le matin, le soleil est ici. On s'en souvient !",
    "takes": [
-    3.97,
-    3.97
+    3.98,
+    3.86
    ],
-   "mos": 3.97,
+   "mos": 3.98,
    "heard": "Le matin, le soleil est ici, on s'en souvient.",
    "clear": 100.0,
    "extra": 0,
@@ -675,10 +679,10 @@
    "ru": "А я буду смотреть прямо на со́лнце! Чтобы не убежало!",
    "text": "Moi, je fixe le soleil ! Comme ça, il ne file pas !",
    "takes": [
-    3.22,
-    3.44
+    3.53,
+    3.39
    ],
-   "mos": 3.44,
+   "mos": 3.53,
    "heard": "Moi je fixe le soleil, comme ça il ne file pas.",
    "clear": 100.0,
    "extra": 0,
@@ -686,11 +690,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.34,
+   "sec": 2.98,
    "window": 4.53,
    "ru_sec": 4.31,
    "syl_ru": 4.2,
-   "syl": 4.5
+   "syl": 5.0
   },
   {
    "i": 44,
@@ -699,18 +703,18 @@
    "ru": "Нет, Рон! На со́лнце смотреть нельзя. Глазам больно!",
    "text": "Non, Ron ! On ne regarde pas le soleil. Ça fait mal aux yeux !",
    "takes": [
-    3.06,
-    3.18
+    3.33,
+    3.25
    ],
-   "mos": 3.18,
-   "heard": "Non rond, on ne regarde pas le soleil, ça fait mal aux yeux.",
+   "mos": 3.33,
+   "heard": "Non, Ron ne regarde pas le soleil, ça fait mal aux yeux.",
    "clear": 92.3,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.3,
+   "sec": 3.29,
    "window": 3.98,
    "ru_sec": 3.75,
    "syl_ru": 3.5,
@@ -723,10 +727,10 @@
    "ru": "Тогда я буду слушать со́лнце!",
    "text": "Alors j'écoute le soleil !",
    "takes": [
-    3.1,
-    3.16
+    2.98,
+    3.1
    ],
-   "mos": 3.16,
+   "mos": 3.1,
    "heard": "Alors j'écoute le soleil.",
    "clear": 100.0,
    "extra": 0,
@@ -734,11 +738,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.55,
+   "sec": 1.56,
    "window": 4.5,
    "ru_sec": 2.28,
    "syl_ru": 4.0,
-   "syl": 5.2
+   "syl": 5.1
   },
   {
    "i": 53,
@@ -746,12 +750,8 @@
    "t": 150.66,
    "ru": "Со́лнце не тикает, Рон!",
    "text": "Ron, le soleil ne fait pas tic-tac !",
-   "takes": [
-    3.13,
-    3.01
-   ],
-   "mos": 3.13,
-   "heard": "Rond le soleil ne fait pas tic-tac.",
+   "mos": 3.02,
+   "heard": "Ron, le soleil ne fait pas tit-tac.",
    "clear": 87.5,
    "extra": 1,
    "shift": 0.0,
@@ -774,14 +774,14 @@
    "clear": 90.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.77,
+   "sec": 2.93,
    "window": 3.38,
    "ru_sec": 3.16,
    "syl_ru": 3.8,
-   "syl": 4.7
+   "syl": 4.4
   },
   {
    "i": 61,
@@ -791,17 +791,17 @@
    "text": "Allons sur la colline. On regarde encore à midi.",
    "takes": [
     1.93,
-    1.92
+    1.81
    ],
    "mos": 1.93,
-   "heard": "Allons sur la colline, on regarde encore midi.",
-   "clear": 88.9,
+   "heard": "Allons sur la colline, on regarde encore à midi.",
+   "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.89,
+   "sec": 2.9,
    "window": 13.0,
    "ru_sec": 2.54,
    "syl_ru": 5.1,
@@ -813,19 +813,19 @@
    "t": 173.135,
    "ru": "Ура! Вдвоём веселее!",
    "text": "Youpi ! À deux, c'est plus drôle !",
-   "mos": 3.54,
-   "heard": "Youpi, ça deux c'est plus drôle.",
+   "mos": 3.93,
+   "heard": "Youpi, ça deux, c'est plus drôle.",
    "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.72,
+   "sec": 1.74,
    "window": 1.76,
    "ru_sec": 1.54,
    "syl_ru": 3.9,
-   "syl": 4.7
+   "syl": 4.6
   },
   {
    "i": 63,
@@ -834,22 +834,22 @@
    "ru": "Уже́ день. А со́лнце всё равно низко.",
    "text": "Il est midi. Et le soleil est toujours bas.",
    "takes": [
-    3.71,
-    3.84
+    3.95,
+    4.09
    ],
-   "mos": 3.84,
-   "heard": "Et il est midi et le soleil est toujours bas.",
+   "mos": 4.09,
+   "heard": "et il est midi, et le soleil est toujours bas.",
    "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.45,
+   "sec": 2.76,
    "window": 3.24,
    "ru_sec": 3.02,
    "syl_ru": 3.6,
-   "syl": 4.9
+   "syl": 4.3
   },
   {
    "i": 64,
@@ -858,10 +858,10 @@
    "ru": "Днём оно выше всего. Выше уже́ не поднимется.",
    "text": "À midi, il est au plus haut. Il ne montera plus.",
    "takes": [
-    2.54,
-    1.98
+    2.13,
+    2.36
    ],
-   "mos": 2.54,
+   "mos": 2.36,
    "heard": "À midi, il est au plus haut. Il ne montra plus.",
    "clear": 90.9,
    "extra": 1,
@@ -869,7 +869,7 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.04,
+   "sec": 3.03,
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 5.6,
@@ -882,22 +882,22 @@
    "ru": "Это самое высокое? Летом оно было высоко-высоко!",
    "text": "C'est le plus haut ? En été, il était bien plus haut !",
    "takes": [
-    2.7,
-    3.11
+    3.04,
+    3.04
    ],
-   "mos": 3.11,
+   "mos": 3.04,
    "heard": "C'est le plus haut en été, il était bien plus haut.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.67,
+   "sec": 2.52,
    "window": 5.6,
    "ru_sec": 4.48,
    "syl_ru": 4.2,
-   "syl": 4.9
+   "syl": 5.2
   },
   {
    "i": 67,
@@ -905,23 +905,18 @@
    "t": 188.043,
    "ru": "Даже я прыгаю выше!",
    "text": "Même moi, je saute plus haut !",
-   "takes": [
-    3.24,
-    3.98
-   ],
-   "mos": 3.98,
-   "heard": "Mais même moi je saute plus haut.",
-   "clear": 100.0,
+   "heard": "Même moi je saute plus gros.",
+   "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.73,
+   "sec": 1.47,
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 4.2,
-   "syl": 4.6
+   "syl": 5.5
   },
   {
    "i": 72,
@@ -929,23 +924,18 @@
    "t": 192.012,
    "ru": "Значит, зимой со́лнце ходит низко. А летом высоко.",
    "text": "Donc en hiver, le soleil passe bas. Et en été, haut.",
-   "takes": [
-    3.85,
-    3.81
-   ],
-   "mos": 3.85,
-   "heard": "Donc en hiver, le soleil passe bas et en été haut.",
+   "heard": "C'est donc qu'en hiver, le soleil passe bas et en été haut.",
    "clear": 100.0,
-   "extra": 0,
+   "extra": 3,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 3.1,
    "window": 4.22,
    "ru_sec": 4.0,
    "syl_ru": 4.0,
-   "syl": 4.9
+   "syl": 4.8
   },
   {
    "i": 73,
@@ -954,10 +944,10 @@
    "ru": "И вечером опять спрячется за горку. Рано-рано.",
    "text": "Et ce soir, il se cachera encore. Très tôt.",
    "takes": [
-    4.04,
-    4.12
+    4.01,
+    4.11
    ],
-   "mos": 4.12,
+   "mos": 4.11,
    "heard": "Et ce soir, il se gâchera encore très tôt.",
    "clear": 88.9,
    "extra": 1,
@@ -965,7 +955,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.63,
+   "sec": 2.62,
    "window": 14.65,
    "ru_sec": 3.6,
    "syl_ru": 4.4,
@@ -978,11 +968,11 @@
    "ru": "Я быстрее со́лнца! Я уже́ внизу!",
    "text": "Je suis plus rapide que le soleil ! Déjà en bas !",
    "takes": [
-    3.46,
-    3.48
+    3.39,
+    3.51
    ],
-   "mos": 3.48,
-   "heard": "Je suis plus rapide que le soleil déjà en bas.",
+   "mos": 3.51,
+   "heard": "Je suis plus rapide que le soleil, déjà en bas.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -1000,19 +990,19 @@
    "name": "Пик",
    "t": 226.87,
    "ru": "Ух! Ветер в ушах!",
-   "text": "Ouah ! Du vent dans les oreilles !",
-   "heard": "Ou un du fond de les oreilles.",
-   "clear": 50.0,
-   "extra": 4,
+   "text": "Ouah, le vent !",
+   "heard": "Ou allugente.",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.26,
-   "tempo": 1.26,
-   "over": 0.0,
-   "sec": 1.18,
+   "speed": 0.8,
+   "tempo": 1.37,
+   "over": 0.06,
+   "sec": 1.23,
    "window": 1.18,
    "ru_sec": 0.96,
    "syl_ru": 5.2,
-   "syl": 6.8
+   "syl": 2.4
   },
   {
    "i": 81,
@@ -1021,22 +1011,22 @@
    "ru": "Пойдёмте греться. Я покажу секрет с фонариком.",
    "text": "Allons nous réchauffer. Je vais vous montrer un secret avec la lampe.",
    "takes": [
-    1.99,
-    2.25
+    2.03,
+    2.11
    ],
-   "mos": 2.25,
-   "heard": "Allons nous réchauffer, je vais vous montrer un secret avec la lente.",
+   "mos": 2.11,
+   "heard": "Allons-nous réchauffer ? Je vais vous montrer un secret avec la lente.",
    "clear": 91.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.179,
+   "speed": 1.074,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.1,
+   "sec": 3.29,
    "window": 6.38,
    "ru_sec": 2.76,
    "syl_ru": 5.4,
-   "syl": 6.1
+   "syl": 5.8
   },
   {
    "i": 82,
@@ -1045,14 +1035,14 @@
    "ru": "Чай горячий. Пейте потихоньку.",
    "text": "Le thé est chaud. Buvez doucement.",
    "takes": [
-    3.41,
-    3.46
+    3.6,
+    3.76
    ],
-   "mos": 3.46,
+   "mos": 3.76,
    "heard": "Le thé est chaud, buvez doucement.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -3.2,
+   "shift": -2.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1067,19 +1057,24 @@
    "name": "Филя",
    "t": 239.861,
    "ru": "Тёплый! А на у́лице мороз.",
-   "text": "C'est chaud ! Et dehors, il gèle.",
-   "heard": "C'est chou d'or, il gèle.",
-   "clear": 57.1,
-   "extra": 3,
+   "text": "Il est chaud ! Et dehors, il gèle.",
+   "takes": [
+    3.6,
+    3.49
+   ],
+   "mos": 3.6,
+   "heard": "Il est chaud et dehors il gèle.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.7,
+   "sec": 1.91,
    "window": 2.52,
    "ru_sec": 1.8,
    "syl_ru": 5.0,
-   "syl": 4.1
+   "syl": 4.2
   },
   {
    "i": 84,
@@ -1088,18 +1083,18 @@
    "ru": "Может, это мороз укорачивает день? Откусывает по кусочку!",
    "text": "C'est le froid qui raccourcit le jour ? Il le grignote !",
    "takes": [
-    3.91,
-    3.53
+    3.6,
+    3.38
    ],
-   "mos": 3.91,
+   "mos": 3.6,
    "heard": "C'est le froid qui raccourcit le jour, il le grignote.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": -1.6,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.98,
+   "sec": 2.99,
    "window": 4.81,
    "ru_sec": 4.59,
    "syl_ru": 4.4,
@@ -1112,10 +1107,10 @@
    "ru": "Как я печенье!",
    "text": "Comme moi avec un biscuit !",
    "takes": [
-    3.53,
-    4.04
+    3.39,
+    3.6
    ],
-   "mos": 4.04,
+   "mos": 3.6,
    "heard": "Comme moi avec un biscuit.",
    "clear": 100.0,
    "extra": 0,
@@ -1123,7 +1118,7 @@
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.4,
+   "sec": 1.41,
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 4.1,
@@ -1136,10 +1131,10 @@
    "ru": "Нет, Топа. Мороз тут ни при чём. Всё дело в со́лнце.",
    "text": "Non, Topa. Le froid n'y est pour rien. C'est le soleil.",
    "takes": [
-    1.9,
-    1.96
+    1.83,
+    1.82
    ],
-   "mos": 1.96,
+   "mos": 1.83,
    "heard": "Non Topa, le froid n'est pour rien, c'est le soleil.",
    "clear": 92.3,
    "extra": 0,
@@ -1160,10 +1155,9 @@
    "ru": "Может, со́лнце зимой ленится? Встаёт поздно, ложится рано?",
    "text": "Le soleil est paresseux en hiver ? Debout tard, au lit tôt ?",
    "qrise": 3.0,
-   "mos": 3.15,
-   "heard": "Le soleil est paresseux en hiver, debout tard au lit tôt.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Le soleil est paresseux en hiver, de boutard au lit tôt.",
+   "clear": 81.8,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -1179,15 +1173,15 @@
    "name": "Барсик",
    "t": 261.368,
    "ru": "Совсем как Топа!",
-   "text": "Topa fait pareil !",
-   "heard": "Tout pas fait pareil.",
-   "clear": 66.7,
+   "text": "Comme Topa !",
+   "heard": "Comme tout pain.",
+   "clear": 50.0,
    "extra": 2,
-   "shift": -1.6,
-   "speed": 1.0,
+   "shift": -2.7,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.18,
+   "sec": 0.95,
    "window": 1.37,
    "ru_sec": 1.15,
    "syl_ru": 4.3,
@@ -1200,10 +1194,10 @@
    "ru": "Я не ленюсь. Я просто люблю поспать.",
    "text": "Je ne suis pas paresseux. J'aime juste dormir.",
    "takes": [
-    3.86,
-    3.84
+    3.16,
+    3.81
    ],
-   "mos": 3.86,
+   "mos": 3.81,
    "heard": "Je ne suis pas taresseux, j'aime juste dormir.",
    "clear": 88.9,
    "extra": 1,
@@ -1224,10 +1218,10 @@
    "ru": "А зимой и мне хочется поспать подольше.",
    "text": "En hiver, moi aussi, je veux dormir plus.",
    "takes": [
-    2.91,
-    2.68
+    3.07,
+    2.96
    ],
-   "mos": 2.91,
+   "mos": 3.07,
    "heard": "En hiver, moi aussi, je veux dormir plus.",
    "clear": 100.0,
    "extra": 0,
@@ -1235,7 +1229,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.23,
+   "sec": 2.26,
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 5.0,
@@ -1248,10 +1242,10 @@
    "ru": "Потому что за окном темно. Как будто всё время вечер.",
    "text": "Parce qu'il fait sombre dehors. Comme si c'était toujours le soir.",
    "takes": [
-    3.71,
-    3.37
+    3.7,
+    3.66
    ],
-   "mos": 3.71,
+   "mos": 3.7,
    "heard": "Parce qu'il fait sombre dehors, comme si c'était toujours le soir.",
    "clear": 100.0,
    "extra": 0,
@@ -1259,7 +1253,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.01,
-   "sec": 3.23,
+   "sec": 3.24,
    "window": 3.23,
    "ru_sec": 3.01,
    "syl_ru": 5.7,
@@ -1272,22 +1266,22 @@
    "ru": "Мне нужен фонарик. И Рон.",
    "text": "J'ai besoin de Ron et de la lampe.",
    "takes": [
-    1.78,
-    2.16
+    1.83,
+    1.93
    ],
-   "mos": 2.16,
-   "heard": "J'ai besoin de ronde et de la lampe.",
+   "mos": 1.93,
+   "heard": "J'ai besoin de rond et de la lampe.",
    "clear": 88.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.089,
-   "tempo": 1.0,
+   "speed": 0.88,
+   "tempo": 1.05,
    "over": 0.0,
-   "sec": 1.66,
+   "sec": 1.88,
    "window": 1.88,
    "ru_sec": 1.67,
    "syl_ru": 4.8,
-   "syl": 6.0
+   "syl": 5.3
   },
   {
    "i": 104,
@@ -1295,18 +1289,18 @@
    "t": 276.811,
    "ru": "Я? А зачем я?",
    "text": "Moi ? Pourquoi moi ?",
-   "heard": "Z-moi, c'est pourquoi moi?",
-   "clear": 100.0,
-   "extra": 3,
+   "heard": "Ils mouaient pourquoi moi?",
+   "clear": 66.7,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.3,
+   "sec": 1.68,
    "window": 1.98,
    "ru_sec": 1.76,
    "syl_ru": 2.8,
-   "syl": 3.1
+   "syl": 2.4
   },
   {
    "i": 105,
@@ -1315,22 +1309,22 @@
    "ru": "Ты будешь Землёй. Пойдёмте в комнату!",
    "text": "Tu seras la Terre. Allons dans la chambre !",
    "takes": [
-    2.21,
-    2.24
+    2.01,
+    2.11
    ],
-   "mos": 2.24,
-   "heard": "Tu sauras la Terre. Allons dans la chambre.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 2.11,
+   "heard": "Tu seras la terre. Allons dans la chambre.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.78,
+   "sec": 3.24,
    "window": 5.82,
    "ru_sec": 2.2,
    "syl_ru": 5.0,
-   "syl": 4.3
+   "syl": 3.7
   },
   {
    "i": 106,
@@ -1339,10 +1333,10 @@
    "ru": "Фонарик — это со́лнце. А Рон — наша Земля.",
    "text": "La lampe, c'est le soleil. Et Ron, c'est la Terre.",
    "takes": [
-    1.85,
-    1.82
+    1.92,
+    1.67
    ],
-   "mos": 1.85,
+   "mos": 1.92,
    "heard": "La lampe c'est le soleil et rond c'est la terre.",
    "clear": 91.7,
    "extra": 1,
@@ -1362,18 +1356,23 @@
    "t": 287.724,
    "ru": "Рон, покружись. Земля всё время кружится.",
    "text": "Ron, tourne. La Terre tourne tout le temps.",
-   "heard": "Le rond tourne, la terre tourne tout le temps.",
+   "takes": [
+    1.56,
+    1.92
+   ],
+   "mos": 1.92,
+   "heard": "Euron tourne, la terre tourne tout le temps.",
    "clear": 87.5,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.61,
+   "sec": 2.86,
    "window": 3.57,
    "ru_sec": 2.55,
    "syl_ru": 4.7,
-   "syl": 4.2
+   "syl": 3.8
   },
   {
    "i": 108,
@@ -1381,11 +1380,7 @@
    "t": 291.374,
    "ru": "Ой! Фонарик то спереди, то сзади!",
    "text": "Oh ! La lampe est devant, puis derrière !",
-   "takes": [
-    3.41,
-    3.2
-   ],
-   "mos": 3.41,
+   "mos": 2.83,
    "heard": "Ose la lampe est devant puis derrière.",
    "clear": 85.7,
    "extra": 1,
@@ -1405,18 +1400,18 @@
    "t": 294.754,
    "ru": "Да! Где фонарик светит — там день. А за спиной — ночь.",
    "text": "Oui ! Là où la lampe éclaire, c'est le jour. Derrière, la nuit.",
-   "heard": "Oui, ce n'est pas où la lampe éclaire, c'est le jour derrière la nuit.",
-   "clear": 92.3,
-   "extra": 4,
+   "heard": "Oui, cela où la lampe est claire, c'est le jour derrière la nuit.",
+   "clear": 84.6,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.973,
+   "speed": 0.912,
    "tempo": 1.0,
-   "over": 0.01,
-   "sec": 3.32,
+   "over": 0.0,
+   "sec": 3.18,
    "window": 3.31,
    "ru_sec": 3.09,
    "syl_ru": 4.5,
-   "syl": 5.1
+   "syl": 5.3
   },
   {
    "i": 110,
@@ -1426,7 +1421,7 @@
    "text": "Donc il y a le jour et la nuit parce que la Terre tourne !",
    "takes": [
     3.7,
-    3.68
+    3.58
    ],
    "mos": 3.7,
    "heard": "Donc il y a le jour et la nuit parce que la terre tourne.",
@@ -1449,10 +1444,10 @@
    "ru": "Ой. У меня голова закружилась.",
    "text": "Oh. J'ai la tête qui tourne.",
    "takes": [
-    2.71,
-    3.28
+    2.72,
+    2.42
    ],
-   "mos": 3.28,
+   "mos": 2.72,
    "heard": "Oh, j'ai la tête qui tourne.",
    "clear": 100.0,
    "extra": 0,
@@ -1473,23 +1468,23 @@
    "ru": "А если у нас день, что на другой стороне Земли́?",
    "text": "S'il fait jour ici, et de l'autre côté de la Terre ?",
    "takes": [
-    3.63,
-    3.63
+    3.68,
+    3.6
    ],
    "qrise": 3.0,
-   "mos": 3.63,
+   "mos": 3.68,
    "heard": "s'il fait jour ici et de l'autre côté de la terre.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -2.9,
+   "shift": -2.4,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.65,
+   "sec": 2.66,
    "window": 3.19,
    "ru_sec": 2.97,
    "syl_ru": 5.0,
-   "syl": 5.7
+   "syl": 5.6
   },
   {
    "i": 116,
@@ -1498,10 +1493,10 @@
    "ru": "Там сейчас ночь. Там малыши спят.",
    "text": "Là-bas, c'est la nuit. Les petits dorment.",
    "takes": [
-    2.16,
-    2.39
+    2.15,
+    2.06
    ],
-   "mos": 2.39,
+   "mos": 2.15,
    "heard": "Là-bas, c'est la nuit. Les petits dorment.",
    "clear": 100.0,
    "extra": 0,
@@ -1509,7 +1504,7 @@
    "speed": 0.88,
    "tempo": 1.13,
    "over": 0.0,
-   "sec": 2.35,
+   "sec": 2.34,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 4.2,
@@ -1522,10 +1517,10 @@
    "ru": "Тогда говорим тихо. Чтобы их не разбудить!",
    "text": "Alors on parle doucement. Pour ne pas les réveiller !",
    "takes": [
-    2.79,
-    2.76
+    2.81,
+    2.84
    ],
-   "mos": 2.79,
+   "mos": 2.84,
    "heard": "Alors on parle doucement pour ne pas les réveiller.",
    "clear": 100.0,
    "extra": 0,
@@ -1533,7 +1528,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.63,
+   "sec": 2.65,
    "window": 4.02,
    "ru_sec": 3.8,
    "syl_ru": 3.7,
@@ -1546,19 +1541,19 @@
    "ru": "А почему зимой день короткий? Земля кружится быстрее?",
    "text": "Et pourquoi le jour est court en hiver ? La Terre tourne plus vite ?",
    "takes": [
-    2.66,
-    2.83
+    2.53,
+    2.58
    ],
    "qrise": 3.0,
-   "mos": 2.83,
-   "heard": "Et pourquoi le jour est court en hiver, la Terre tourne plus vite.",
+   "mos": 2.58,
+   "heard": "Et pourquoi le jour est court en hiver, la terre tourne plus vite.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.32,
+   "sec": 3.33,
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 4.5,
@@ -1571,10 +1566,10 @@
    "ru": "Нет. Земля кружится так же. Сейчас нарисую.",
    "text": "Non. Elle tourne pareil. Je vais dessiner.",
    "takes": [
-    2.27,
-    2.41
+    2.31,
+    2.05
    ],
-   "mos": 2.41,
+   "mos": 2.31,
    "heard": "Non, elle tourne pareil. Je vais dessiner.",
    "clear": 100.0,
    "extra": 0,
@@ -1595,10 +1590,10 @@
    "ru": "На картинке дорожка со́лнца летом. Длинная и высокая.",
    "text": "Voilà le chemin du soleil en été. Long et haut.",
    "takes": [
-    2.4,
-    2.06
+    2.08,
+    2.04
    ],
-   "mos": 2.4,
+   "mos": 2.08,
    "heard": "Voilà le chemin du soleil en été, long et haut.",
    "clear": 100.0,
    "extra": 0,
@@ -1619,10 +1614,10 @@
    "ru": "А это дорожка зимой. Короткая и низкая.",
    "text": "Et voici le chemin en hiver. Court et bas.",
    "takes": [
-    2.18,
-    2.36
+    2.49,
+    2.27
    ],
-   "mos": 2.36,
+   "mos": 2.49,
    "heard": "Et voici le chemin en hiver, court et bas.",
    "clear": 100.0,
    "extra": 0,
@@ -1643,22 +1638,22 @@
    "ru": "Зимой наша сторона Земли́ чуть отвернулась от со́лнца. Поэтому оно ходит низко.",
    "text": "En hiver, notre côté de la Terre se penche un peu loin du soleil. Alors il passe bas.",
    "takes": [
-    2.19,
-    2.21
+    1.95,
+    1.83
    ],
-   "mos": 2.21,
-   "heard": "En hiver, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 1.95,
+   "heard": "En Isère, notre côté de la Terre se penche un peu loin du soleil, alors il passe bas.",
+   "clear": 94.4,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.946,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 4.57,
+   "speed": 0.88,
+   "tempo": 1.05,
+   "over": 0.01,
+   "sec": 4.7,
    "window": 4.69,
    "ru_sec": 4.47,
    "syl_ru": 5.8,
-   "syl": 5.7
+   "syl": 5.5
   },
   {
    "i": 127,
@@ -1667,18 +1662,18 @@
    "ru": "Встаёт поздно, проходит маленький кусочек неба — и уже́ садится.",
    "text": "Il se lève tard, fait un petit bout de ciel, et se couche déjà.",
    "takes": [
-    2.03,
-    2.01
+    2.1,
+    1.9
    ],
-   "mos": 2.03,
-   "heard": "Il se lève tard, fait un petit bout de ciel et se couche déjà.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 2.1,
+   "heard": "Il soulève tard, fait un petit bout de ciel et se couche déjà.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.75,
+   "sec": 3.77,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 5.6,
@@ -1691,22 +1686,22 @@
    "ru": "Короткая дорожка — короткий день!",
    "text": "Chemin court, jour court !",
    "takes": [
-    3.32,
-    3.85
+    4.03,
+    3.59
    ],
-   "mos": 3.85,
+   "mos": 4.03,
    "heard": "Et chemin court, jour court.",
    "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.87,
+   "sec": 1.71,
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 4.1,
-   "syl": 2.7
+   "syl": 2.9
   },
   {
    "i": 129,
@@ -1714,14 +1709,14 @@
    "t": 347.567,
    "ru": "Да! А летом дорожка длинная. Поэтому летом светло до самой ночи.",
    "text": "Oui ! En été, le chemin est long. Alors il fait jour très tard.",
-   "heard": "Oui en est-il, le chemin est long, alors il fait jour très tard.",
+   "heard": "Oui, c'en est-il, le chemin est long, alors il fait jour très tard.",
    "clear": 92.3,
-   "extra": 2,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.937,
+   "speed": 0.939,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.47,
+   "sec": 3.46,
    "window": 3.84,
    "ru_sec": 3.62,
    "syl_ru": 5.8,
@@ -1734,14 +1729,14 @@
    "ru": "Значит, со́лнце не ленится! Оно просто зимой ходит короче!",
    "text": "Donc le soleil n'est pas paresseux ! Il marche moins en hiver !",
    "takes": [
-    2.88,
-    2.81
+    3.12,
+    2.89
    ],
-   "mos": 2.88,
+   "mos": 3.12,
    "heard": "Donc le soleil n'est pas paresseux, il marche moins en hiver.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1758,22 +1753,22 @@
    "ru": "А ночь зимой длинная-длинная.",
    "text": "Et la nuit d'hiver est très, très longue.",
    "takes": [
-    2.97,
-    3.59
+    3.26,
+    3.07
    ],
-   "mos": 3.59,
+   "mos": 3.26,
    "heard": "Et la nuit d'hiver est très très longue.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.139,
+   "speed": 1.129,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.68,
+   "sec": 1.74,
    "window": 1.88,
    "ru_sec": 1.66,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.6
   },
   {
    "i": 132,
@@ -1782,10 +1777,10 @@
    "ru": "Зато́ ночью можно долго смотреть на небо!",
    "text": "Mais la nuit, on peut regarder le ciel longtemps !",
    "takes": [
-    3.03,
-    3.05
+    2.57,
+    3.02
    ],
-   "mos": 3.05,
+   "mos": 3.02,
    "heard": "Mais la nuit, on peut regarder le ciel longtemps.",
    "clear": 100.0,
    "extra": 0,
@@ -1806,22 +1801,22 @@
    "ru": "Смотри́те, ещё рано. А со́лнце уже́ садится.",
    "text": "Regardez, il est tôt. Et le soleil se couche déjà.",
    "takes": [
-    2.98,
-    3.02
+    3.33,
+    2.9
    ],
-   "mos": 3.02,
-   "heard": "Regardez, il est tôt et le soleil se couche déjà.",
+   "mos": 3.33,
+   "heard": "Regardez, il est tôt, et le soleil se couche déjà.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.01,
+   "sec": 3.04,
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 4.1,
-   "syl": 5.0
+   "syl": 4.9
   },
   {
    "i": 134,
@@ -1830,22 +1825,22 @@
    "ru": "Короткая дорожка кончилась.",
    "text": "Le petit chemin est fini.",
    "takes": [
-    3.96,
-    4.02
+    4.29,
+    4.32
    ],
-   "mos": 4.02,
+   "mos": 4.32,
    "heard": "Le petit chemin est fini.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -2.5,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.55,
+   "sec": 1.49,
    "window": 2.01,
    "ru_sec": 1.79,
    "syl_ru": 5.0,
-   "syl": 5.2
+   "syl": 5.4
   },
   {
    "i": 135,
@@ -1853,15 +1848,19 @@
    "t": 370.252,
    "ru": "Подожди, со́лнце! Я тебе помашу!",
    "text": "Attends, soleil ! Je te fais coucou !",
-   "mos": 2.74,
+   "takes": [
+    2.95,
+    2.6
+   ],
+   "mos": 2.95,
    "heard": "Attends soleil, je te fais coucou.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -1.7,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.88,
+   "sec": 1.89,
    "window": 5.08,
    "ru_sec": 3.27,
    "syl_ru": 3.4,
@@ -1874,10 +1873,10 @@
    "ru": "Пока, со́лнышко! До завтра!",
    "text": "Au revoir, soleil ! À demain !",
    "takes": [
-    2.81,
-    3.11
+    2.9,
+    2.73
    ],
-   "mos": 3.11,
+   "mos": 2.9,
    "heard": "Au revoir soleil, à demain.",
    "clear": 100.0,
    "extra": 0,
@@ -1898,11 +1897,11 @@
    "ru": "А завтра день будет ещё короче?",
    "text": "Et demain, le jour sera encore plus court ?",
    "takes": [
-    3.33,
-    3.5
+    2.91,
+    3.07
    ],
    "qrise": 3.0,
-   "mos": 3.5,
+   "mos": 3.07,
    "heard": "Et demain, le jour sera encore plus court.",
    "clear": 100.0,
    "extra": 0,
@@ -1923,10 +1922,10 @@
    "ru": "Чуть-чуть. В конце декабря будет самая длинная ночь. А после неё дни начнут расти.",
    "text": "Un tout petit peu. Fin décembre, c'est la nuit la plus longue. Puis les jours grandissent.",
    "takes": [
-    2.1,
-    1.66
+    2.16,
+    1.98
    ],
-   "mos": 2.1,
+   "mos": 2.16,
    "heard": "Un tout petit peu. Fin décembre, c'est la nuit la plus longue, puis les jours grandissent.",
    "clear": 100.0,
    "extra": 0,
@@ -1934,7 +1933,7 @@
    "speed": 0.966,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.75,
+   "sec": 4.76,
    "window": 5.04,
    "ru_sec": 4.83,
    "syl_ru": 4.8,
@@ -1947,11 +1946,11 @@
    "ru": "Дни растут? Как цветы?",
    "text": "Les jours grandissent ? Comme les fleurs ?",
    "takes": [
-    2.98,
-    2.56
+    2.88,
+    2.68
    ],
    "qrise": 3.0,
-   "mos": 2.98,
+   "mos": 2.88,
    "heard": "Les jours grandissent comme les fleurs.",
    "clear": 100.0,
    "extra": 0,
@@ -1959,7 +1958,7 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.2,
+   "sec": 2.19,
    "window": 2.53,
    "ru_sec": 2.31,
    "syl_ru": 2.6,
@@ -1972,16 +1971,16 @@
    "ru": "Да! Каждый день по капельке. А летом снова бу́дем гулять до самой ночи!",
    "text": "Oui ! Un petit peu chaque jour. Et en été, on jouera dehors jusqu'au soir !",
    "takes": [
-    2.24,
-    2.58
+    2.27,
+    2.33
    ],
-   "mos": 2.58,
+   "mos": 2.33,
    "heard": "Oui, un petit peu chaque jour. Et en été, on jouera dehors jusqu'au soir.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.05,
+   "speed": 0.95,
+   "tempo": 1.01,
    "over": 0.01,
    "sec": 4.02,
    "window": 4.01,
@@ -1994,84 +1993,65 @@
    "name": "Барсик",
    "t": 393.071,
    "ru": "Ура!",
-   "text": "Youpi !",
-   "heard": "Yuppie!",
+   "text": "Hourra !",
+   "heard": "Ouhai.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.11,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.59,
+   "sec": 0.55,
    "window": 10.28,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 3.4
+   "syl": 3.6
   },
   {
    "i": 142,
    "name": "Топа",
    "t": 393.071,
    "ru": "Ура!",
-   "text": "Youpi !",
-   "heard": "Yuppie.",
+   "text": "Hourra !",
+   "heard": "Ouai!",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.373,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.6,
+   "sec": 0.45,
    "window": 10.28,
    "ru_sec": 0.49,
    "syl_ru": 4.0,
-   "syl": 3.3
+   "syl": 4.4
   },
   {
    "i": 143,
    "name": "Рон",
    "t": 393.071,
    "ru": "Ура!",
-   "text": "Youpi !",
-   "heard": "Yuppie!",
+   "text": "Hourra !",
+   "heard": "What?",
    "clear": 0.0,
    "extra": 1,
-   "shift": 0.0,
-   "speed": 1.45,
+   "shift": 1.6,
+   "speed": 1.413,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.6,
+   "sec": 0.52,
    "window": 10.28,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 3.3
+   "syl": 3.9
   },
   {
    "i": 144,
    "name": "Филя",
    "t": 393.071,
    "ru": "Ура!",
-   "text": "Youpi !",
-   "heard": "Yuppie!",
-   "clear": 0.0,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 0.74,
-   "window": 10.28,
-   "ru_sec": 0.47,
-   "syl_ru": 4.3,
-   "syl": 2.7
-  },
-  {
-   "i": 145,
-   "name": "Пик",
-   "t": 393.071,
-   "ru": "Ура!",
-   "text": "Youpi !",
-   "heard": "Yubi.",
+   "text": "Hourra !",
+   "heard": "Ouais.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
@@ -2080,9 +2060,28 @@
    "over": 0.0,
    "sec": 0.57,
    "window": 10.28,
+   "ru_sec": 0.47,
+   "syl_ru": 4.3,
+   "syl": 3.5
+  },
+  {
+   "i": 145,
+   "name": "Пик",
+   "t": 393.071,
+   "ru": "Ура!",
+   "text": "Hourra !",
+   "heard": "Au revoir.",
+   "clear": 0.0,
+   "extra": 2,
+   "shift": -2.8,
+   "speed": 1.45,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.5,
+   "window": 10.28,
    "ru_sec": 0.4,
    "syl_ru": 5.0,
-   "syl": 3.5
+   "syl": 4.0
   },
   {
    "i": 146,
@@ -2090,14 +2089,19 @@
    "t": 403.432,
    "ru": "Пока катились, стало ещё темнее!",
    "text": "Pendant la descente, il fait encore plus noir !",
+   "takes": [
+    3.64,
+    3.54
+   ],
+   "mos": 3.64,
    "heard": "Pendant la descente, il fait encore plus noir.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": -1.7,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.59,
+   "sec": 2.6,
    "window": 14.14,
    "ru_sec": 2.78,
    "syl_ru": 4.0,
@@ -2109,6 +2113,11 @@
    "t": 418.554,
    "ru": "Последний разок! Пока не стемнело!",
    "text": "Une dernière fois ! Avant la nuit !",
+   "takes": [
+    2.84,
+    2.6
+   ],
+   "mos": 2.84,
    "heard": "Une dernière fois avant la nuit.",
    "clear": 100.0,
    "extra": 0,
@@ -2116,7 +2125,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.82,
+   "sec": 1.81,
    "window": 5.13,
    "ru_sec": 2.91,
    "syl_ru": 3.8,
@@ -2128,6 +2137,11 @@
    "t": 423.768,
    "ru": "Зимой ночь длинная. Но мне не страшно. У Пика фонарик!",
    "text": "La nuit d'hiver est longue. Mais je n'ai pas peur. Pik a une lampe !",
+   "takes": [
+    2.96,
+    2.61
+   ],
+   "mos": 2.96,
    "heard": "La nuit d'hiver est longue, mais je n'ai pas peur, pique à une lampe.",
    "clear": 93.8,
    "extra": 1,
@@ -2147,10 +2161,15 @@
    "t": 427.376,
    "ru": "И снег ночью блестит. Красиво!",
    "text": "Et la neige brille la nuit. C'est beau !",
+   "takes": [
+    4.05,
+    3.93
+   ],
+   "mos": 4.05,
    "heard": "Et la neige brille la nuit, c'est beau.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -1.6,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -2166,6 +2185,11 @@
    "t": 430.394,
    "ru": "Длинная ночь — значит, долго можно смотреть на небо.",
    "text": "Une longue nuit, c'est du temps pour regarder le ciel.",
+   "takes": [
+    3.62,
+    3.68
+   ],
+   "mos": 3.68,
    "heard": "Une longue nuit, c'est du temps pour regarder le ciel.",
    "clear": 100.0,
    "extra": 0,
@@ -2173,11 +2197,11 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.72,
+   "sec": 2.7,
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 4.6,
-   "syl": 5.1
+   "syl": 5.2
   },
   {
    "i": 152,
@@ -2185,6 +2209,11 @@
    "t": 433.738,
    "ru": "А я буду спать долго-долго! Зимой можно!",
    "text": "Et moi, je vais dormir très longtemps ! En hiver, on peut !",
+   "takes": [
+    2.42,
+    2.74
+   ],
+   "mos": 2.74,
    "heard": "Et moi, je vais dormir très longtemps en hiver, on peut.",
    "clear": 100.0,
    "extra": 0,
@@ -2192,7 +2221,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.09,
+   "sec": 3.11,
    "window": 3.77,
    "ru_sec": 3.55,
    "syl_ru": 3.7,
@@ -2204,6 +2233,11 @@
    "t": 442.401,
    "ru": "Ночь длинная. Значит, в этот раз я насчитаю больше!",
    "text": "La nuit est longue. Cette fois, je compterai plus !",
+   "takes": [
+    3.36,
+    3.53
+   ],
+   "mos": 3.53,
    "heard": "La nuit est longue, cette fois je ne compterai plus.",
    "clear": 100.0,
    "extra": 1,
@@ -2223,14 +2257,14 @@
    "t": 448.638,
    "ru": "Только не сбейся, Рон!",
    "text": "Ron, ne te trompe pas !",
-   "heard": "Le rond ne te tombe pas.",
-   "clear": 60.0,
-   "extra": 3,
+   "heard": "Euron ne te trompe pas.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.41,
+   "sec": 1.43,
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 3.6,
@@ -2241,19 +2275,24 @@
    "name": "Топа",
    "t": 450.582,
    "ru": "Холодно! Пойдёмте домой.",
-   "text": "Il fait froid ! Rentrons.",
-   "heard": "Il fait froid en trompe.",
-   "clear": 75.0,
-   "extra": 2,
+   "text": "Il fait froid ! On rentre à la maison.",
+   "takes": [
+    3.59,
+    3.82
+   ],
+   "mos": 3.82,
+   "heard": "Il fait froid, on rentre à la maison.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.205,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.39,
+   "sec": 1.62,
    "window": 6.69,
    "ru_sec": 1.57,
    "syl_ru": 5.1,
-   "syl": 3.6
+   "syl": 6.2
   },
   {
    "i": 162,
@@ -2261,6 +2300,11 @@
    "t": 457.355,
    "ru": "Зимой со́лнце ходит низко и по короткой дорожке. Поэтому темнеет рано.",
    "text": "En hiver, le soleil passe bas, sur un chemin court. Alors il fait nuit tôt.",
+   "takes": [
+    2.27,
+    2.05
+   ],
+   "mos": 2.27,
    "heard": "En Isère, le soleil passe bas sur un chemin court, alors il fait nuit tôt.",
    "clear": 93.3,
    "extra": 1,
@@ -2280,14 +2324,19 @@
    "t": 461.688,
    "ru": "А я запишу: со́лнце не ленится! Оно просто зимой меньше гуляет!",
    "text": "Et moi, j'écris : le soleil n'est pas paresseux ! Il se promène moins en hiver !",
-   "heard": "Et moi j'écris, le soleil n'est pas paresseux, il se promène moins en hiver.",
-   "clear": 100.0,
-   "extra": 0,
+   "takes": [
+    2.96,
+    3.12
+   ],
+   "mos": 3.12,
+   "heard": "Et moi j'écris, le soleil n'est pas paresseux, il se promène-moi en hiver.",
+   "clear": 93.8,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.32,
+   "sec": 4.39,
    "window": 5.95,
    "ru_sec": 5.72,
    "syl_ru": 3.7,
@@ -2299,18 +2348,23 @@
    "t": 470.202,
    "ru": "А ещё Земля всё время кружится. Как Рон!",
    "text": "Comme Ron, la Terre tourne tout le temps !",
-   "heard": "Et comme rond, la terre tourne tout le temps.",
+   "takes": [
+    2.84,
+    3.08
+   ],
+   "mos": 3.08,
+   "heard": "Comme rond, la terre tourne tout le temps.",
    "clear": 87.5,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.08,
+   "sec": 1.88,
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.2,
-   "syl": 5.3
+   "syl": 5.9
   },
   {
    "i": 167,
@@ -2318,6 +2372,11 @@
    "t": 473.604,
    "ru": "Только у Земли́ голова не кружится.",
    "text": "Mais la Terre n'a pas la tête qui tourne.",
+   "takes": [
+    3.15,
+    3.23
+   ],
+   "mos": 3.23,
    "heard": "Mais la Terre n'a pas la tête qui tourne.",
    "clear": 100.0,
    "extra": 0,
@@ -2337,6 +2396,11 @@
    "t": 481.004,
    "ru": "Ночь длинная. Буду спать долго-долго.",
    "text": "La nuit est longue. Je vais dormir longtemps.",
+   "takes": [
+    3.67,
+    3.69
+   ],
+   "mos": 3.69,
    "heard": "La nuit est longue, je vais dormir longtemps.",
    "clear": 100.0,
    "extra": 0,
@@ -2344,11 +2408,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.59,
    "window": 4.22,
    "ru_sec": 4.0,
    "syl_ru": 2.5,
-   "syl": 4.3
+   "syl": 4.2
   },
   {
    "i": 173,
@@ -2356,6 +2420,11 @@
    "t": 485.308,
    "ru": "А куда зимой прячутся бабочки? Летом их было много. А сейчас ни одной!",
    "text": "Où se cachent les papillons en hiver ? En été, il y en avait plein. Maintenant, aucun !",
+   "takes": [
+    3.9,
+    2.86
+   ],
+   "mos": 3.9,
    "heard": "Où se cachent les papillons en hiver ? En été, il y en avait plein. Maintenant, aucun.",
    "clear": 100.0,
    "extra": 0,
@@ -2363,7 +2432,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.61,
+   "sec": 4.64,
    "window": 5.67,
    "ru_sec": 5.45,
    "syl_ru": 4.4,
@@ -2375,37 +2444,42 @@
    "t": 491.058,
    "ru": "Вот это загадка! Завтра узнаем!",
    "text": "Quel mystère ! On saura demain !",
+   "takes": [
+    3.25,
+    4.06
+   ],
+   "mos": 4.06,
    "heard": "Quel mystère on saura demain.",
    "clear": 100.0,
    "extra": 0,
-   "shift": -2.2,
-   "speed": 0.9,
+   "shift": 0.0,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.78,
+   "sec": 1.92,
    "window": 3.39,
    "ru_sec": 2.37,
    "syl_ru": 4.2,
-   "syl": 4.5
+   "syl": 4.2
   },
   {
    "i": 175,
    "name": "Пик",
    "t": 494.527,
    "ru": "Ти́ше. Топа уже́ спит.",
-   "text": "Chut. Topa dort déjà.",
-   "heard": "Et je suis topador déjà.",
-   "clear": 25.0,
-   "extra": 4,
-   "shift": 0.0,
+   "text": "Chut ! Topa dort.",
+   "heard": "Je suis tout pas d'or.",
+   "clear": 0.0,
+   "extra": 6,
+   "shift": -2.1,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.63,
+   "sec": 1.86,
    "window": 3.78,
    "ru_sec": 1.96,
    "syl_ru": 3.6,
-   "syl": 3.7
+   "syl": 2.1
   },
   {
    "i": 176,
@@ -2413,21 +2487,26 @@
    "t": 498.384,
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Tu as aimé le dessin animé ? Demande à maman ou à papa de mettre un pouce et de s'abonner à la chaîne. À bientôt dans un nouvel épisode !",
-   "heard": "Si tu as aimé le dessin animé, demande à maman ou à papa de mettre un pouce et de s'abonner à la chaîne. A bientôt dans un nouvel épisode.",
+   "takes": [
+    2.87,
+    2.64
+   ],
+   "mos": 2.87,
+   "heard": "Tu as aimé le dessin animé ? Demande à maman ou à papa de mettre un pouce et de s'abonner à la chaîne. A bientôt dans un nouvel épisode.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 8.95,
+   "sec": 7.63,
    "window": 9.97,
    "ru_sec": 8.45,
    "syl_ru": 4.0,
-   "syl": 5.1
+   "syl": 6.0
   }
  ],
- "mos_avg": 3.11,
+ "mos_avg": 3.08,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
