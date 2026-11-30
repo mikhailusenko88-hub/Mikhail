@@ -103,3 +103,4 @@
 | 77 | 2026-11-29 | 2 | S2 RACE 64/67 | https://youtu.be/rx32kjXE-vQ | public |
 | shorts | 2026-11-29 | 2 | Philippines vs Egypt vs Iran | https://youtube.com/shorts/qKhKWPdUwug | |
 | shorts | 2026-11-29 | 3 | Brazil vs Ukraine vs Netherlands | https://youtube.com/shorts/xPCwdKEIlVY | public (только Shorts) |
+| shorts | 2026-11-30 | 1 | Germany vs Pakistan vs Italy | https://youtube.com/shorts/nC6qd5229lU | public (только Shorts) |
