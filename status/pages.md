@@ -1,4 +1,5 @@
 # Снятые страницы
 
-- 01 200 https://crm.nashdekor.ru/api/outbox/status/45c17464-d81f-43da-b951-5494fedc071a (66 симв.)
-- 02 200 https://crm.nashdekor.ru/api/outbox/status/48d8c31c-b514-41d0-b33e-8e366ae36a16 (66 симв.)
+- 01 200 https://nashdekor.ru/p/gs1/ (6333 симв.)
+- 02 200 https://nashdekor.ru/p/gs2/ (6347 симв.)
+- 03 200 https://nashdekor.ru/p/gs3/ (6321 симв.)
