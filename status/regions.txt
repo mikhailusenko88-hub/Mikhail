@@ -1,5 +1,5 @@
-Проверка: 2026-12-01 01:37 МСК
-Проб Globalping всего: 5657, в России: 176
+Проверка: 2026-12-01 02:01 МСК
+Проб Globalping всего: 5660, в России: 175
   1× Ilanskiy — Rostelecom
   1× Irkutsk — BaikalWestCom
   1× Kazan — Alex Group
@@ -72,7 +72,6 @@
   1× Moscow — ZTV CORP
   1× Moscow — eServer
   1× Mytishchi — Information and Communication Technologies
-  1× Naberezhnyye Chelny — ER-Telecom Holding
   2× Novosibirsk — Adman
   1× Novosibirsk — Alex Group
   3× Novosibirsk — Global Internet Solutions
@@ -112,90 +111,87 @@
   1× Yoshkar-Ola — Rostelecom
   1× Yuzhno-Sakhalinsk — S.SETEVAYA SVYAZ
 Режим по сетям: [{'magic': 'Saint Petersburg', 'limit': 20}, {'magic': 'Moscow', 'limit': 14}, {'magic': 'Rostelecom', 'limit': 6}, {'magic': 'ER-Telecom', 'limit': 5}, {'magic': 'Selectel', 'limit': 3}]
-Городов: 28, запрашиваю до 48 проб
+Городов: 27, запрашиваю до 48 проб
 
 === Результат по точкам (регион — сеть: вход :22 | вход :443 | выход :22)
 Ilanskiy (Eastern Europe) — Rostelecom AS12389: НЕТ | НЕТ | НЕТ
 Kostroma (Eastern Europe) — Rostelecom AS12389: НЕТ | НЕТ | НЕТ
-Moscow (Eastern Europe) — AI DATACENTER AS204997: — | НЕТ | —
-Moscow (Eastern Europe) — AI DATACENTER AS205090: — | — | НЕТ
-Moscow (Eastern Europe) — ARGOTEL AS RU AS208427: ОК 22 мс | — | НЕТ
-Moscow (Eastern Europe) — Alex Group AS212165: — | НЕТ | —
-Moscow (Eastern Europe) — Cloud.ru AS208677: ОК 27 мс | НЕТ | НЕТ
+Moscow (Eastern Europe) — Aeza Group AS216246: — | — | НЕТ
+Moscow (Eastern Europe) — Alex Group AS212165: — | — | НЕТ
+Moscow (Eastern Europe) — Cloud.ru AS208677: ОК 24 мс | НЕТ | ОК 3042 мс
 Moscow (Eastern Europe) — Datacheap AS16262: — | — | НЕТ
 Moscow (Eastern Europe) — ER-Telecom Holding AS25446: НЕТ | НЕТ | НЕТ
 Moscow (Eastern Europe) — EuroByte AS210079: ОК 39 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — FIRST SERVER AS50113: ОК 22 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Garant Park Internet AS47196: НЕТ | — | —
+Moscow (Eastern Europe) — Garant Park Internet AS47196: НЕТ | НЕТ | НЕТ
 Moscow (Eastern Europe) — HOSTKEY AS50867: НЕТ | НЕТ | НЕТ
-Moscow (Eastern Europe) — Hosting technology AS48282: ОК 43 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — IHOR HOSTING AS209641: ОК 22 мс | — | —
-Moscow (Eastern Europe) — IOT AS29182: — | НЕТ | —
+Moscow (Eastern Europe) — Hosting technology AS48282: ОК 36 мс | НЕТ | НЕТ
+Moscow (Eastern Europe) — IHOR HOSTING AS209641: ОК 22 мс | НЕТ | —
+Moscow (Eastern Europe) — IOT AS29182: ОК 20 мс | — | —
+Moscow (Eastern Europe) — LIGHT NODE AS154177: ОК 41 мс | НЕТ | НЕТ
 Moscow (Eastern Europe) — Mediasoft ekspert AS48347: НЕТ | НЕТ | НЕТ
-Moscow (Eastern Europe) — OJSC National Cable Networks AS42610: ОК 20 мс | НЕТ | —
-Moscow (Eastern Europe) — OKB PROGRESS AS39238: — | — | НЕТ
+Moscow (Eastern Europe) — OJSC National Cable Networks AS42610: — | НЕТ | —
+Moscow (Eastern Europe) — OKB PROGRESS AS39238: НЕТ | НЕТ | —
 Moscow (Eastern Europe) — SERV.HOST GROUP AS207957: ОК 21 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Selectel AS50340: ОК 21 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Timeweb AS9123: ОК 20 мс | НЕТ | НЕТ
-Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 22 мс | НЕТ | НЕТ
-Naberezhnyye Chelny (Eastern Europe) — ER-Telecom Holding AS42116: НЕТ | НЕТ | НЕТ
+Moscow (Eastern Europe) — Selectel AS50340: ОК 19 мс | НЕТ | НЕТ
+Moscow (Eastern Europe) — Timeweb AS9123: ОК 21 мс | НЕТ | НЕТ
+Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 22 мс | НЕТ | ОК 3619 мс
 Penza (Eastern Europe) — ER-Telecom Holding AS41754: НЕТ | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Aeza Group AS216246: ОК 30 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — Aeza Group AS216246: ОК 31 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — Alex Group AS212165: НЕТ | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 15 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 15 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 17 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 12 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: НЕТ | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: НЕТ | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — Miran AS41722: НЕТ | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: НЕТ | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 13 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 12 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 23 мс | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 14 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 13 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — SkyNET AS35807: НЕТ | НЕТ | НЕТ
-Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс | НЕТ | НЕТ
+Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 14 мс | НЕТ | НЕТ
 Saint Petersburg (Eastern Europe) — VPS AS200487: НЕТ | НЕТ | НЕТ
 Tula (Eastern Europe) — ER-Telecom Holding AS52207: НЕТ | НЕТ | НЕТ
 Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: НЕТ | НЕТ | НЕТ
 
-Точек, откуда НАШ сервер открывается: 19 из 42
+Точек, откуда НАШ сервер открывается: 18 из 39
 
 === Данные после соединения (http): вход :22 (SSH) | вход :443 (XRay)
-Ilanskiy — Rostelecom AS12389: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Kostroma — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — AI DATACENTER AS204997: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (105 мс) | connect ECONNREFUSED 206.168.213.210:443 (24 мс)
-Moscow — Aeza Group AS216246: — | connect ECONNREFUSED 206.168.213.210:443 (39 мс)
-Moscow — Cloud.ru AS208677: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (107 мс) | connect ECONNREFUSED 206.168.213.210:443 (27 мс)
-Moscow — Datacheap AS16262: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (326 мс) | —
-Moscow — ER-Telecom Holding AS25446: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (14999 мс)
-Moscow — EuroByte AS210079: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (95 мс) | connect ECONNREFUSED 206.168.213.210:443 (39 мс)
-Moscow — FIRST SERVER AS50113: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (106 мс) | —
-Moscow — HOSTKEY AS50867: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — Hosting technology AS48282: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (115 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — LIGHT NODE AS154177: — | connect ECONNREFUSED 206.168.213.210:443 (42 мс)
-Moscow — Mediasoft ekspert AS48347: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — OJSC National Cable Networks AS42610: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (95 мс) | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
-Moscow — QWARTA AS50214: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (110 мс) | connect ECONNREFUSED 206.168.213.210:443 (26 мс)
-Moscow — SERV.HOST GROUP AS207957: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (99 мс) | connect ECONNREFUSED 206.168.213.210:443 (22 мс)
-Moscow — Selectel AS50340: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (92 мс) | connect ECONNREFUSED 206.168.213.210:443 (23 мс)
-Moscow — Timeweb AS9123: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (104 мс) | connect ECONNREFUSED 206.168.213.210:443 (20 мс)
-Moscow — Yandex.Cloud AS200350: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (70 мс) | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
-Naberezhnyye Chelny — ER-Telecom Holding AS42116: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Penza — ER-Telecom Holding AS41754: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — Aeza Group AS216246: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (114 мс) | connect ECONNREFUSED 206.168.213.210:443 (30 мс)
-Saint Petersburg — Alex Group AS212165: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — Citytelecom AS28762: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (85 мс) | connect ECONNREFUSED 206.168.213.210:443 (14 мс)
-Saint Petersburg — EDIS AS57169: Request timed out while waiting for the first response byte. (15001 мс) | connect ECONNREFUSED 206.168.213.210:443 (12 мс)
-Saint Petersburg — ER-Telecom Holding AS41733: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — ER-Telecom Holding AS51570: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO AS215730: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (47 мс) | connect ECONNREFUSED 206.168.213.210:443 (8 мс)
-Saint Petersburg — Miran AS41722: Request timed out while establishing the TCP connection. (15002 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — New Hosting Technologies AS216334: Request timed out while establishing the TCP connection. (15003 мс) | Request timed out while establishing the TCP connection. (15003 мс)
-Saint Petersburg — Petersburg Internet Network AS216368: Request timed out while waiting for the first response byte. (15026 мс) | connect ECONNREFUSED 206.168.213.210:443 (16 мс)
-Saint Petersburg — SPRINTHOST.RU AS35278: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (512 мс) | connect ECONNREFUSED 206.168.213.210:443 (23 мс)
-Saint Petersburg — Selectel AS49505: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (76 мс) | connect ECONNREFUSED 206.168.213.210:443 (13 мс)
-Saint Petersburg — SkyNET AS35807: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — VEESP AS43317: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (74 мс) | connect ECONNREFUSED 206.168.213.210:443 (13 мс)
-Saint Petersburg — VPS AS200487: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Tula — ER-Telecom Holding AS52207: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15011 мс)
-Yoshkar-Ola — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (14999 мс)
+Ilanskiy — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Kostroma — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Moscow — ARGOTEL AS RU AS208427: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (49 мс) | —
+Moscow — Aeza Group AS216246: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (82 мс) | —
+Moscow — Alex Group AS212165: — | connect ECONNREFUSED 206.168.213.210:443 (23 мс)
+Moscow — Cloud.ru AS208677: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (100 мс) | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
+Moscow — Datacheap AS16262: — | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
+Moscow — ER-Telecom Holding AS25446: Request timed out while establishing the TCP connection. (15003 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Moscow — EuroByte AS210079: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (113 мс) | connect ECONNREFUSED 206.168.213.210:443 (39 мс)
+Moscow — FIRST SERVER AS50113: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (49 мс) | connect ECONNREFUSED 206.168.213.210:443 (22 мс)
+Moscow — HOSTKEY AS50867: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — Hosting technology AS48282: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (117 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Moscow — IHOR HOSTING AS209641: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (50 мс) | connect ECONNREFUSED 206.168.213.210:443 (25 мс)
+Moscow — Ilia Baikov AS41745: — | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
+Moscow — LIGHT NODE AS154177: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (106 мс) | —
+Moscow — Mediasoft ekspert AS48347: Request timed out while establishing the TCP connection. (15002 мс) | Request timed out while establishing the TCP connection. (15003 мс)
+Moscow — SERV.HOST GROUP AS207957: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (85 мс) | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
+Moscow — Selectel AS50340: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (92 мс) | connect ECONNREFUSED 206.168.213.210:443 (20 мс)
+Moscow — Timeweb AS9123: Request timed out while waiting for the first response byte. (15000 мс) | connect ECONNREFUSED 206.168.213.210:443 (20 мс)
+Moscow — Yandex.Cloud AS200350: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (99 мс) | connect ECONNREFUSED 206.168.213.210:443 (21 мс)
+Penza — ER-Telecom Holding AS41754: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — Aeza Group AS216246: Request timed out while waiting for the first response byte. (15000 мс) | connect ECONNREFUSED 206.168.213.210:443 (31 мс)
+Saint Petersburg — Alex Group AS212165: Request timed out while establishing the TCP connection. (15002 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — Citytelecom AS28762: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (60 мс) | connect ECONNREFUSED 206.168.213.210:443 (15 мс)
+Saint Petersburg — EDIS AS57169: Request timed out while waiting for the first response byte. (15000 мс) | connect ECONNREFUSED 206.168.213.210:443 (13 мс)
+Saint Petersburg — ER-Telecom Holding AS41733: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — ER-Telecom Holding AS51570: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO AS215730: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (26 мс) | connect ECONNREFUSED 206.168.213.210:443 (8 мс)
+Saint Petersburg — Miran AS41722: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — New Hosting Technologies AS216334: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15002 мс)
+Saint Petersburg — Petersburg Internet Network AS216368: Request timed out while waiting for the first response byte. (15000 мс) | connect ECONNREFUSED 206.168.213.210:443 (14 мс)
+Saint Petersburg — SPRINTHOST.RU AS35278: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — Selectel AS49505: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (61 мс) | connect ECONNREFUSED 206.168.213.210:443 (15 мс)
+Saint Petersburg — SkyNET AS35807: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — VEESP AS43317: Response does not match the HTTP/1.1 protocol (Expected HTTP/) (88 мс) | connect ECONNREFUSED 206.168.213.210:443 (13 мс)
+Saint Petersburg — VPS AS200487: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15000 мс)
+Tula — ER-Telecom Holding AS52207: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+Yoshkar-Ola — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
