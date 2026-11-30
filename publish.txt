@@ -1,2 +1,2 @@
-# Shorts 42c — ср 02.12 10:30
-short 42c 42 2026-12-02T10:30 --again
+# обложка 42c — k30 со смехом
+thumb 2s6cvqVQV_w 42 --file=covers/42/cover_k30.jpg
