@@ -1,2 +1,2 @@
-# Shorts 43e — чт 03.12 10:30
-short 43e 43 2026-12-03T10:30 --again
+# обложка 43e — k30, бабочка, смеются
+thumb 2nH4E0c2NmI 43 --file=covers/43/cover_k30.jpg
