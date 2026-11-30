@@ -1,2 +1,2 @@
-# 2026-11-30 23:35 — серия 42 новым Роном (42c, Михаил 30.11 22:14): en es pt hi de fr; перевод perevod/42c.json (из 42b по тексту)
-42c en es pt hi de fr
+# 2026-12-01 03:00 — серия 43 (сборка 43e, новый Рон): en es pt hi de fr; перевод perevod/43e.json (tr43.py + yt43.py)
+43e en es pt hi de fr
