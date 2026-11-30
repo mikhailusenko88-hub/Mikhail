@@ -526,6 +526,24 @@ def make_ornament(cx, col):
             for _ in range(len(adj) + 3):
                 rng_o.integers(0, 2)
         return cz
+    if A.get("burst"):                           # без шариков внутри некому выбить осколки — короткий толчок наружу от точки у низа шара
+        bpy.ops.object.effector_add(type="FORCE", location=(cx, 0, cz - ORN_R * float(A.get("bz", "0.6"))))
+        fe = bpy.context.active_object
+        fld = fe.field
+        fld.shape = "POINT"
+        fld.falloff_type = "SPHERE"
+        fld.falloff_power = 0.0
+        fld.use_max_distance = True
+        fld.distance_max = ORN_R * 2.5
+        S_b = float(A["burst"])
+        nb_ = int(A.get("bfr", "3"))
+        for f_, v_ in ((1, 0.0), (F_IMP, 0.0), (F_IMP + 1, S_b), (F_IMP + nb_, S_b), (F_IMP + nb_ + 1, 0.0)):
+            fld.strength = v_
+            fld.keyframe_insert("strength", frame=f_)
+        fc_ = fe.animation_data.action.fcurves[0] if fe.animation_data and fe.animation_data.action else None
+        if fc_:
+            for kp in fc_.keyframe_points:
+                kp.interpolation = "CONSTANT"
     top = sorted(pieces, key=lambda k: -pieces[k][1][2])[:3]
     links = list(adj) + [(-1, t) for t in top]
     for a, b in links:
@@ -640,10 +658,17 @@ if ANIM:
         K_, fS = (int(v) for v in A["sweep"].split(":"))
         s0, s1 = float(A.get("sw0", "-0.16")), float(A.get("sw1", "0.16"))
         JOBS = [(fS, s0 + (s1 - s0) * i / (K_ - 1), f"f_{i + 1:04d}.jpg") for i in range(K_)]
+    elif "spin" in A:                            # spin=S:deg — целый шар в кадре 1 плавно поворачивается на deg (0 → deg, без последнего кадра)
+        S_, deg = A["spin"].split(":")
+        S_ = int(S_)
+        sv = 10.0 if A.get("state", "A") == "B" else -10.0
+        JOBS = [(1, sv, f"f_{i + 1:04d}.jpg", math.radians(float(deg)) * (1 - math.cos(math.pi * i / S_)) / 2) for i in range(S_)]
     else:
         sv = 10.0 if A.get("state", "A") == "B" else -10.0
         JOBS = [(f, sv, f"f_{f:04d}.jpg") for f in FRAMES]
-    for f, sv, fname in JOBS:
+    from mathutils import Quaternion
+    for job in JOBS:
+        f, sv, fname = job[:3]
         for n_ in SWP:
             n_.outputs[0].default_value = sv
         sc.frame_set(f)
@@ -651,6 +676,9 @@ if ANIM:
         for i, o in enumerate(balls):
             o.location = APOS[k, i]
             o.rotation_quaternion = AROT[k, i]
+        if len(job) > 3:                         # поворот целого шара вокруг вертикали (колпачок — его родитель)
+            for wh, shs in WHOLE:
+                wh.parent.rotation_quaternion = Quaternion((0, 0, 1), job[3]) @ Quaternion(wh.parent.rotation_quaternion)
         for wh, shs in WHOLE:
             cracked = f >= int(A.get("swap", str(F_IMP)))
             wh.hide_render = cracked
