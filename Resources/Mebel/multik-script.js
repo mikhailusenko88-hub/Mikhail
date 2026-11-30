@@ -193,7 +193,7 @@ S.parse = function (text, lib, opts) {
     ep.scenes.push(sc); lastSpeaker = null; sceneSpeakers = [];
   }
   // ---- мир сцены: всё, что упомянуто в репликах, становится видно в кадре ----
-  const shown = [], unknownObj = new Map(); let theme = null;
+  const shown = [], unknownObj = new Map(), themeHits = {}; let theme = null;
   const themeWord = (d) => { for (const [re, th] of THEMES) if (re.test(d)) return th; return null; };
   const userObj = Object.entries(lex.objects || {});
   function objOf(w) { const u = userObj.find(([k]) => w === k || (k.length > 4 && w.startsWith(k.slice(0, -1)))); if (u) return u[1]; return pick(DECOR, w) || pick(PROPS, w); }
@@ -343,7 +343,7 @@ S.parse = function (text, lib, opts) {
         if (who !== 'Р' && painting && /(картин|нарису|порису|рисова|рисуем|рисую|дорису)/.test(lt) && !/(нарисовано|на рисунке)/.test(lt)) easel();
         if (who !== 'Р' && !step.do && sc.props.some(x => x.type === 'easel' && !x._gone) && /((^|[^а-я])нарису[юе]|(^|[^а-я])рисую|дорису|(^|[^а-я])добавлю|(^|[^а-я])добавим|раскрашу|нарисовал|дорисовал|(^|[^а-я])законч(ил|ила|или)|теперь мне нравится|ещё раз|еще раз)/.test(lt) && !/(\?\s*$|(^|[^а-я])не (буду|хочу|могу))/.test(lt)) step.do = 'paint'; }
       sc.steps.push(step); if (step.do === 'paint' && who !== 'Р') stroke(who); lastSpeaker = who; if (!sceneSpeakers.includes(who)) sceneSpeakers.push(who); if (who !== 'Р') lastSubj = who; nameFromLine(who, cl.text);
-      { const th = themeWord(low(cl.text)); if (th && !theme) theme = th; }
+      { const th = themeWord(low(cl.text)); if (th && !theme && (who === 'Р' || (themeHits[th] = (themeHits[th] || 0) + 1) >= 3)) theme = th; }   // 30.11: в репликах — с 3-го упоминания (шутка «Новый год проспишь» в 43-й включала ёлку и подарки до конца серии)
       stage(cl.text, who);
       if (who === 'Р') { // рассказчик описывает, что делают герои, — они это делают, пока он говорит
         for (const s0 of (cl.text.match(/[^.!?…]+[.!?…]*/g) || [cl.text])) { const s1 = s0.trim(), ls = low(s1);
