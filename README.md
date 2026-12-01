@@ -32,9 +32,37 @@ ssh -t root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhai
 Потом: `kz-kopiya otchet` — что скопировано; `kz-kopiya proverka` — каждый бот собирает пробный ролик без выкладки,
 проверяются входы в YouTube и скачивание с YouTube со шведского адреса.
 
-## Шаг 2. День переноса (готовится по описи после шага 1)
-1. Последняя свежая копия.
-2. В Казахстане убрать расписание (crontab и /etc/cron.d/gh-timer — с копией), чтобы ролики не вышли дважды.
-3. На шведском — то же расписание и службы; убрать ночное копирование.
-4. Проверить первый выход каждого бота.
-Отдельно решить: 3D-страницы мебели и игра — на шведский или на сервер магазина (из России он открывается надёжнее).
+## Шаг 2. День переноса — `perenos/perenos.sh` (команда `kz-perenos`), готов 02.12.2026
+
+Порядок (всё — Termius на iPhone, хост входа шведского сервера, сейчас 82.197.73.170):
+1. Сервер сам ходит в интернет через выход (иначе боты засветят вход VPN — российские сервисы передают адреса):
+   `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on`
+2. Пробные ролики без выкладки (уже через выход): `kz-kopiya proverka`
+3. Посмотреть план, ничего не меняя:
+   `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/perenos/perenos/perenos.sh -o /usr/local/sbin/kz-perenos && chmod 755 /usr/local/sbin/kz-perenos && kz-perenos plan`
+4. Перенос: `kz-perenos vklyuchit`. Откат: `kz-perenos vernut`. Что включено: `kz-perenos status`.
+
+Что делает `vklyuchit`:
+- Казахстан: строки ботов в crontab комментирует (`#perenos# …`, копия `/root/crontab.bak-perenos-<время>`),
+  `/etc/cron.d/gh-timer` убирает в `/root/gh-timer.cron.bak-perenos-<время>`; ждёт, пока доработает начатый бот.
+  mebel-sync и страницы там остаются до конца оплаты (05.12).
+- последняя копия (`kz-kopiya tiho`), потом ночное копирование выключается навсегда (флаг `perenos-vklyuchen`:
+  kz-kopiya после переноса копию не обновляет и пробы не запускает — иначе перезапишет работающих ботов);
+- часовой пояс — как в Казахстане (расписание в те же часы);
+- `web_base_url` в `/root/*/config.json` → `http://nimble-ibex.duckdns.org:8080` (страницы роликов klipy-…);
+- nginx :8080 — настройки из копии (если не проходят `nginx -t` — простой сайт: `/mebel/`, `/shorts/`, `/var/www/html`);
+- службы из копии, которые запускают `/opt/ballio` (игра, без своего сертификата — ws на 8091) и `/opt/repetitor`;
+  multik-tts не включается;
+- crontab на шведском: блок `# >>> perenos … # <<< perenos` (боты, quotes, shorts-cut, mebel-sync/cleanup) и
+  `/etc/cron.d/gh-timer`;
+- проверка и новые адреса.
+
+После переноса — поправить адреса в GitHub (Claude):
+- `pochemu-albina/.github/workflows/voice-farm.yml` — банк фраз Альбины: `http://nimble-ibex.duckdns.org:8080/albina/bank.json`;
+- `games/.github/workflows/arena-shorts.yml` (`SERVER`), `games/build.sh` (`FB_WSS`), `flagball/ci_run.py` (`ARENA_SERVER`) —
+  `ws://nimble-ibex.duckdns.org:8091/ws` (видео Flagball Arena снимают живую арену);
+- проверки: `games-check`, `shorts` (страница s9kbars), `domain-check` (server-ping), `srv-check`.
+- Сборка Flagball Arena на CrazyGames (на проверке) ходит на арену казахстанского сервера — после 05.12 онлайн в ней
+  отвалится; Михаил 01.12: «в шарики никто не играет» — сборки пока не трогаем.
+
+Страницы мебели клиентам — на сервер магазина (`nashdekor.ru/3d/<код>/`, только коды из реестра ветки `mebel`), отдельно.
