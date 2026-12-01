@@ -153,7 +153,7 @@ async function kadr(page, start, plan) {
       const steps = (sh.steps || []).map(s => Object.assign({}, s, s.who ? { who: I(s.who) } : {}, s.to ? { to: I(s.to) } : {}));
       const e2 = Object.assign({}, ep, { scenes: [{ id: 'К1', location: locOf(sh.loc), cast, props, steps, tail: 0 }], titleCard: false, endCard: false, subscribe: false, autoCam: false, main: false, mainSet: false, subtitles: false });
       const tl = MK.compile(e2, lib2, {}); tl.style = '3d'; const sg = tl.segs.find(x => x.kind === 'scene');
-      if (sg && sh.cam) { const cam = Object.assign({ t: 0, cut: true }, sh.cam); if (cam.on) cam.on = I(cam.on); if (cam.ids) cam.ids = cam.ids.map(I); sg.cam = [cam]; }
+      if (sg && sh.cam) { const cam = Object.assign({ t: 0, cut: true }, sh.cam); if (cam.on) cam.on = Array.isArray(cam.on) ? cam.on.map(I) : I(cam.on); if (cam.ids) cam.ids = cam.ids.map(I); sg.cam = [cam]; }
       for (const t of sh.times || [1.2, 1.8]) { const c = document.createElement('canvas'); c.width = W; c.height = H; draw(c, tl, t);
         const d = c.toDataURL('image/jpeg', .93); const nm = `kadr/${sh.name}_${String(t).replace('.', '_')}.jpg`; await Native.call('writeFile', { path: nm, d: d.slice(d.indexOf(',') + 1) }); out.push(nm); await new Promise(r => setTimeout(r, 0)); }
     } catch (e) { errs.push(sh.name + ': ' + (e && e.message)); console.log('студия: кадр', sh.name, e && e.stack); } }
