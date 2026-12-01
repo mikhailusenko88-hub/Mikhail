@@ -1,0 +1,44 @@
+name: hi-src
+on:
+  push:
+    branches: [hi-src]
+    paths: [hi-src-request.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      HF_HUB_DISABLE_SYMLINKS_WARNING: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: hi-src-cache-v1
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" faster-whisper soundfile librosa
+          pip install -q git+https://github.com/huggingface/parler-tts.git
+      - name: Test
+        run: python hi_src_test.py
+      - name: В ветку
+        if: always()
+        run: |
+          git config user.name dub; git config user.email dub@users.noreply.github.com
+          ffmpeg -y -loglevel error -i out/sravnenie.wav -b:a 96k out/sravnenie.mp3 || true
+          rm -f out/*.wav out/sravnenie.wav
+          git add out || true
+          git commit -qm "hi-src: итог [skip ci]" || echo nothing
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
