@@ -1,0 +1,421 @@
+{
+ "summary": {
+  "build": "42c",
+  "lang": "ja",
+  "n": 0,
+  "mos_src": null,
+  "mos_vc": null,
+  "mos_out": null,
+  "by_hero": {},
+  "by_hero_src": {},
+  "clear": null,
+  "q_yesno": 0,
+  "q_bad": [],
+  "q_lost_by_vc": [],
+  "flat": [],
+  "fast": [],
+  "minutes": 0.6
+ },
+ "rows": [
+  {
+   "i": 0,
+   "name": "Барсик",
+   "text": "時計を見て！まだ早いのに、空がもう暗くなってる！",
+   "ru": "Смотри́те на часы! Ещё рано. А небо уже́ темнеет!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 1,
+   "name": "Рон",
+   "text": "わーい！もう一回！明るいうちに！",
+   "ru": "Ух! Ещё разочек! Пока светло!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 93.3,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 2,
+   "name": "Филя",
+   "text": "お昼を食べたばかりなのに！もう夕方！",
+   "ru": "Мы же только пообедали! А уже́ вечер!",
+   "speed": 1.121,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 3,
+   "name": "Рон",
+   "text": "お日さま、待って！まだそりで遊びたいよ！",
+   "ru": "Со́лнышко, подожди! Мы ещё не накатались!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 8,
+   "name": "Рон",
+   "text": "とどかなかった。お日さま、もうすごく低いね。",
+   "ru": "Не допрыгнул. А со́лнце уже́ совсем низко.",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 9,
+   "name": "Барсик",
+   "text": "どうして冬はこんなに早く暗くなるの？これはなぞだね！",
+   "ru": "Почему зимой так рано темнеет? Вот это загадка!",
+   "speed": 1.214,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 10,
+   "name": "Пик",
+   "text": "なぞをとこう！考えを一つずつためそう！",
+   "ru": "Давайте разгадаем! Проверим все догадки по очереди!",
+   "speed": 0.88,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 11,
+   "name": "Филя",
+   "text": "みんなはどう思う？どうしてかな？",
+   "ru": "А вы как думаете, ребята? Почему?",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 12,
+   "name": "Топа",
+   "text": "あっ！下はもう真っ暗だ！",
+   "ru": "Ой! Внизу уже́ совсем темно!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 91.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 13,
+   "name": "Рон",
+   "text": "もう夜だ！まだ晩ごはんも食べてないのに！",
+   "ru": "Уже́ ночь! А мы даже не поужинали!",
+   "speed": 1.131,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 14,
+   "name": "Филя",
+   "text": "お日さま、つかれたのかな？早くねちゃったのかな？",
+   "ru": "Может, со́лнце устало? И легло спать пораньше?",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 16,
+   "name": "Топа",
+   "text": "ぼくがおかゆを食べたあとみたい！",
+   "ru": "Как я после каши!",
+   "speed": 1.45,
+   "kind": "утв",
+   "clear_dub": 80.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 20,
+   "name": "Рон",
+   "text": "わかった！お日さまはさむくて、あったまりに行ったんだ！",
+   "ru": "Я знаю! Со́лнце замёрзло! И убежало греться!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 96.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 21,
+   "name": "Пик",
+   "text": "お日さまはさむくならないよ、ロン。すごくあついんだ。",
+   "ru": "Со́лнце не мёрзнет, Рон. Оно горячее-горячее.",
+   "speed": 0.88,
+   "kind": "утв",
+   "clear_dub": 91.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 22,
+   "name": "Топа",
+   "text": "じゃあ、時計がこわれたのかな？",
+   "ru": "Тогда, может, часы сломались?",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 92.9,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 23,
+   "name": "Рон",
+   "text": "チクタク、チクタク。時計はうごいてる！",
+   "ru": "Тик-так. Тик-так. Часы идут!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 24,
+   "name": "Пик",
+   "text": "時計は進んでないよ。昼が短くなったんだ。",
+   "ru": "Часы не спешат. Это день стал короче.",
+   "speed": 1.11,
+   "kind": "утв",
+   "clear_dub": 95.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 25,
+   "name": "Барсик",
+   "text": "短く？ロンのしっぽみたいに？",
+   "ru": "Короче? Как хвостик у Рона?",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 26,
+   "name": "Рон",
+   "text": "ちょっと！ぼくのしっぽは短くないよ！",
+   "ru": "Эй! Мой хвостик не короткий!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 32,
+   "name": "Пик",
+   "text": "あしたはお日さまを見はろう。朝いちばんから！",
+   "ru": "Давайте завтра следи́ть за со́лнцем. С самого утра!",
+   "speed": 0.81,
+   "kind": "утв",
+   "clear_dub": 91.3,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 33,
+   "name": "Рон",
+   "text": "目ざましが鳴ってる。もう朝？",
+   "ru": "Будильник звенит. Уже́ утро?",
+   "speed": 0.8,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 34,
+   "name": "Рон",
+   "text": "でも外はまだ夜だ！真っ暗！",
+   "ru": "А за окном ещё ночь! Темно!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 35,
+   "name": "Барсик",
+   "text": "時計は起きる時間って言ってる。でもお日さまはまだねてる。",
+   "ru": "Часы говорят: пора вставать. А со́лнце ещё спит.",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 36,
+   "name": "Топа",
+   "text": "じゃあ、ぼくももう少しねよう…",
+   "ru": "Тогда и я ещё посплю…",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 40,
+   "name": "Пик",
+   "text": "起きて！もうすぐお日さまが出るよ。見はろう！",
+   "ru": "Вставайте! Скоро со́лнце выйдет. Бу́дем за ним следи́ть!",
+   "speed": 0.81,
+   "kind": "утв",
+   "clear_dub": 85.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 41,
+   "name": "Пик",
+   "text": "お日さまが出た！すごく低いところから。",
+   "ru": "Вот и со́лнце! Оно вышло совсем низко.",
+   "speed": 1.235,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 42,
+   "name": "Рон",
+   "text": "ひくーい！地面にとどきそう！",
+   "ru": "Низко-низко! Почти на земле!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 43,
+   "name": "Филя",
+   "text": "夏はもっともっと高くのぼったよ。頭の真上まで！",
+   "ru": "А летом оно поднималось высоко-высоко. Над самой головой!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 96.2,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 44,
+   "name": "Топа",
+   "text": "朝のお日さまはここ。おぼえておこう！",
+   "ru": "Утром со́лнце тут. Запомним!",
+   "speed": 1.002,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 45,
+   "name": "Рон",
+   "text": "ぼくはお日さまをじっと見るよ！にげないように！",
+   "ru": "А я буду смотреть прямо на со́лнце! Чтобы не убежало!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 46,
+   "name": "Барсик",
+   "text": "だめ、ロン！お日さまを見ちゃだめ。目がいたくなるよ！",
+   "ru": "Нет, Рон! На со́лнце смотреть нельзя. Глазам больно!",
+   "speed": 0.9,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 48,
+   "name": "Рон",
+   "text": "じゃあ、お日さまの音をきくよ！",
+   "ru": "Тогда я буду слушать со́лнце!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 86.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 55,
+   "name": "Филя",
+   "text": "お日さまはチクタクしないよ、ロン！",
+   "ru": "Со́лнце не тикает, Рон!",
+   "speed": 0.828,
+   "kind": "утв",
+   "clear_dub": 87.5,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 57,
+   "name": "Рон",
+   "text": "でもきこえる！トパが雪をギュッギュッとふんでる！",
+   "ru": "А я слышу! Это Топа хрустит снегом!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 91.3,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 63,
+   "name": "Пик",
+   "text": "丘に行こう。お昼にもう一回見よう。",
+   "ru": "Пойдёмте на горку. Днём посмотрим ещё раз.",
+   "speed": 0.88,
+   "kind": "утв",
+   "clear_dub": 94.7,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 64,
+   "name": "Филя",
+   "text": "やったー！いっしょだと楽しいね！",
+   "ru": "Ура! Вдвоём веселее!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 65,
+   "name": "Топа",
+   "text": "もうお昼。でもお日さまはやっぱり低い。",
+   "ru": "Уже́ день. А со́лнце всё равно низко.",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 66,
+   "name": "Пик",
+   "text": "お昼がいちばん高いんだ。これ以上はのぼらないよ。",
+   "ru": "Днём оно выше всего. Выше уже́ не поднимется.",
+   "speed": 1.203,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 67,
+   "name": "Рон",
+   "text": "これがいちばん高いの？夏はもっと高かったよ！",
+   "ru": "Это самое высокое? Летом оно было высоко-высоко!",
+   "speed": 1.0,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  },
+  {
+   "i": 69,
+   "name": "Рон",
+   "text": "ぼくのジャンプのほうが高いよ！",
+   "ru": "Даже я прыгаю выше!",
+   "speed": 1.304,
+   "kind": "утв",
+   "clear_dub": 100.0,
+   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+  }
+ ]
+}
