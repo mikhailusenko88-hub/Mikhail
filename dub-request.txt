@@ -1,2 +1,2 @@
-# 2026-12-01 03:00 — серия 43 (сборка 43e, новый Рон): en es pt hi de fr; перевод perevod/43e.json (tr43.py + yt43.py)
-43e en es pt hi de fr
+# 2026-12-01 14:50 МСК — серия 44 (сборка 44b): en es pt hi de fr; перевод perevod/44b.json (tr44.py + yt44.py)
+44b en es pt hi de fr
