@@ -1,36 +1,19 @@
-URL: https://www.sostav.ru/blogs/286436/93608
-КОД: 404
+URL: https://crm.nashdekor.ru/api/outbox/status/993e24e7-89b1-41b1-b8ba-3192d56ca267
+КОД: 200
 ЗАГОЛОВКИ:
-Server: 185.71.67.130
-Date: Tue, 01 Dec 2026 06:23:17 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 9908
+Server: nginx
+Date: Tue, 01 Dec 2026 06:25:38 GMT
+Content-Type: application/json
+Content-Length: 67
 Connection: close
-ETag: "26b4-/DbV8j3ts5vT12EKYEuDcP0zqCg"
-Accept-Ranges: none
-Server-Timing: total;dur=54;desc="Nuxt Server Time"
-Vary: Accept-Encoding
+Cache-Control: no-store
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Vary: Cookie
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
 
-Бизнес-блоги - Sostav.ru 
- Блог не существует 
- Запрошенная информация не найдена или не существует
- Если вы считаете что здесь должна быть страница, напишите нам .
- На главную
+{"error":"","sent_at":"2026-12-01T09:23:09+03:00","status":"sent"}
 
 ССЫЛКИ:
-/blogs/
-/blogs/_nuxt/492b76e.modern.js
-/blogs/_nuxt/5e78372.modern.js
-/blogs/_nuxt/79d5775.modern.js
-/blogs/_nuxt/b3af0c4.modern.js
-/blogs/_nuxt/css/4efb3e6.css
-/blogs/_nuxt/css/fa90f28.css
-/blogs/_nuxt/df29984.modern.js
-/blogs/favicon/apple-touch-icon.png
-/blogs/favicon/favicon-16x16.png
-/blogs/favicon/favicon-32x32.png
-/blogs/favicon/safari-pinned-tab.svg
-/blogs/site.webmanifest
-https://www.sostav.ru/blogsWebServices/blog/undefined.xml
-https://www.sostav.ru/blogsWebServices/ya/comments/undefined.xml
-https://www.sostav.ru/blogsWebServices/ya/feeds/undefined.xml
