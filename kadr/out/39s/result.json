@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "kadr": {
+  "ok": true,
+  "n": 8,
+  "out": [
+   "kadr/39s_gruppa_0_5.jpg",
+   "kadr/39s_gruppa_0_8.jpg",
+   "kadr/39s_gruppa_1_1.jpg",
+   "kadr/39s_gruppa_1_4.jpg",
+   "kadr/39s_dvoe_0_5.jpg",
+   "kadr/39s_dvoe_0_8.jpg",
+   "kadr/39s_dvoe_1_1.jpg",
+   "kadr/39s_dvoe_1_4.jpg"
+  ],
+  "errs": []
+ },
+ "start": {
+  "ok": true,
+  "series": "Кот Барсик",
+  "episode": 39,
+  "title": "Почему у снежинки лучики?!",
+  "scenes": 8,
+  "errors": [],
+  "unknownWords": [],
+  "unknownObjects": [],
+  "unknownNames": [],
+  "probe": [
+   "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+   "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+   "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+   "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+  ]
+ },
+ "stat": {
+  "tts": 0,
+  "ttsFail": 0,
+  "voice": 0,
+  "voiceFail": 0,
+  "voiceSec": 0,
+  "ttsSec": 0,
+  "frames": 0,
+  "dialogs": [],
+  "errors": [],
+  "stages": []
+ },
+ "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+ "total_sec": 29
+}
