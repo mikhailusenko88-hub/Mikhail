@@ -1,0 +1,197 @@
+{
+ "shots": [
+  {
+   "name": "39s_gruppa",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.33,
+     "z": -0.3,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.41,
+     "z": -0.45,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.43,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.59,
+     "z": 0,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.67,
+     "z": -0.3,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.4
+    },
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.6
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.5,
+    0.8,
+    1.1,
+    1.4
+   ]
+  },
+  {
+   "name": "39s_dvoe",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.33,
+     "z": -0.3,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.41,
+     "z": -0.45,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.43,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.59,
+     "z": 0,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.67,
+     "z": -0.3,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.4
+    },
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.6
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "two",
+    "on": [
+     "Барсик",
+     "Рон"
+    ]
+   },
+   "times": [
+    0.5,
+    0.8,
+    1.1,
+    1.4
+   ]
+  }
+ ]
+}

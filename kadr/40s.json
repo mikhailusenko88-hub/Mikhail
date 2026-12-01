@@ -1,0 +1,285 @@
+{
+ "shots": [
+  {
+   "name": "40s_gruppa",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.33,
+     "z": -0.35,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.41,
+     "z": -0.5,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.42,
+     "z": -0.1,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.6,
+     "z": -0.1,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.67,
+     "z": -0.35,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.51,
+     "big": 2.3
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.5,
+    0.8,
+    1.1,
+    1.4
+   ]
+  },
+  {
+   "name": "40s_dvoe",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.33,
+     "z": -0.35,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.41,
+     "z": -0.5,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.42,
+     "z": -0.1,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.6,
+     "z": -0.1,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.67,
+     "z": -0.35,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.51,
+     "big": 2.3
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "two",
+    "on": [
+     "Барсик",
+     "Рон"
+    ]
+   },
+   "times": [
+    0.5,
+    0.8,
+    1.1,
+    1.4
+   ]
+  },
+  {
+   "name": "40s_den",
+   "loc": "winter/day",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.33,
+     "z": -0.35,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.41,
+     "z": -0.5,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.42,
+     "z": -0.1,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.6,
+     "z": -0.1,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.67,
+     "z": -0.35,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.51,
+     "big": 2.3
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.5,
+    0.8,
+    1.1
+   ]
+  }
+ ]
+}
