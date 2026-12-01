@@ -3259,9 +3259,11 @@
 | v4_emma | edge:en-US-EmmaMultilingualNeural | 3.8 | 0.967 | 0 (+0) | 3/4 |
 | v5_albina_free | silero_cis:ru_albina | 3.42 | 0.933 | 2 (+0) | 4/4 |
 | v6_dmitry_now | edge:ru-RU-DmitryNeural | 3.52 | 1.0 | 0 (+0) | 3/4 |
+| vadim_v01 | edge:ru-RU-SvetlanaNeural | 3.82 | 0.857 | 1 (+0) | 4/4 |
 | vadim_v03 | edge:ru-RU-SvetlanaNeural | 3.85 | 0.811 | 0 (+0) | 2/2 |
 | vadim_v04 | edge:ru-RU-SvetlanaNeural | 3.64 | 0.955 | 1 (+0) | 3/3 |
 | vadim_v05 | edge:ru-RU-SvetlanaNeural | 3.71 | 0.762 | 3 (+2) | 4/4 |
+| vadim_v06 | edge:ru-RU-SvetlanaNeural | 3.84 | 0.952 | 2 (+0) | 4/5 |
 | x33_000 | Серия 33e, Рон, голос iPhone, «ши|шка» | 1.25 | 0.857 | 0 (+0) | 3/4 |
 | x33_001 | Серия 33e, Рон, голос iPhone, «ши|шка» | 1.24 | 0.889 | 0 (+1) | 0/2 |
 | x33_002 | Серия 33e, Пик, голос iPhone, «ши|шка» | 1.27 | 1.0 | 2 (+0) | 2/2 |
