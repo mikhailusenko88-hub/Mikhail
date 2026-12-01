@@ -9,6 +9,9 @@
 #   • DuckDNS (таймер раз в 5 минут) сам переводит nimble-ibex.duckdns.org на второй адрес;
 #   • на устройствах ключи прежние — выключить и включить VPN.
 #   SSH на старый адрес продолжает работать (если он откуда-то доступен).
+# Отдельный выход в переключённом режиме:  vpn-swap split
+#   • телефоны подключаются ко второму адресу, а сайты видят СТАРЫЙ (заблокированный в России) адрес —
+#     блокировка выходу не мешает, а вход не светится в приложениях. Убрать: vpn-swap unsplit
 # Вернуть как было:  vpn-swap off
 # Посмотреть:        vpn-swap status
 # Проверить, что переключение возможно, НИЧЕГО не меняя:  vpn-swap check
@@ -29,6 +32,8 @@ STATE=/etc/vpn-swap.state      # есть файл со словом on — се
 LOG=/var/log/vpn-swap.log
 FLAG_LAST=/etc/vpn-swap.flag   # последнее прочитанное значение флажка
 T=176; P_ENTRY=1760            # таблица и правило: ответы со старого адреса уходят через старую карту
+SPLIT=/etc/vpn-swap.split      # есть файл — в переключённом режиме VPN выходит в интернет со старого адреса
+MARK=0x176; P_MARK=1761; CH=VPNSX
 
 say(){ echo "$*"; }
 log(){ echo "$(date '+%F %T') $*" >> "$LOG"; tail -n 300 "$LOG" > "$LOG.$$" 2>/dev/null && mv -f "$LOG.$$" "$LOG"; rm -f "$LOG.$$"; }
@@ -47,6 +52,55 @@ set_default(){ # шлюз карта
   ip route add default via "$1" dev "$2" onlink
 }
 
+amn_ports(){ local c; for c in $(docker ps --format '{{.Names}}' 2>/dev/null | grep '^amnezia-'); do docker port "$c" 2>/dev/null | awk '{print $1}'; done | sort -u; }
+jump(){ iptables -t "$1" -C "$2" -j "$3" 2>/dev/null || iptables -t "$1" -I "$2" 1 -j "$3"; }
+split_ok(){ iptables -t mangle -C PREROUTING -j $CH 2>/dev/null && iptables -t nat -C POSTROUTING -j $CH 2>/dev/null && ip rule show | grep -q "fwmark $MARK"; }
+split_up(){ # новые соединения ИЗ контейнеров VPN в интернет -> через старую карту со старым адресом
+  load
+  ip route show table $T | grep -q default || ip route add default via "$ENTRY_GW" dev "$ENTRY_IF" src "$ENTRY_IP" table $T onlink
+  ip rule del pref $P_MARK 2>/dev/null; ip rule add pref $P_MARK fwmark $MARK lookup $T
+  iptables -t mangle -N $CH 2>/dev/null; iptables -t mangle -F $CH
+  iptables -t mangle -A $CH -i lo -j RETURN
+  iptables -t mangle -A $CH -i "$ENTRY_IF" -j RETURN
+  iptables -t mangle -A $CH -i "$XIF" -j RETURN
+  iptables -t mangle -A $CH -m conntrack --ctstate DNAT -j RETURN
+  local pr
+  # ответы устройствам (с портов самих VPN-служб) — всегда через второй адрес, где устройства подключаются
+  for pr in $(amn_ports); do iptables -t mangle -A $CH -p "${pr#*/}" --sport "${pr%/*}" -j RETURN; done
+  iptables -t mangle -A $CH -m addrtype --dst-type LOCAL -j RETURN
+  iptables -t mangle -A $CH -d 0.0.0.0/8,10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16,224.0.0.0/3 -j RETURN
+  iptables -t mangle -A $CH -j MARK --set-mark $MARK
+  jump mangle PREROUTING $CH
+  iptables -t nat -N $CH 2>/dev/null; iptables -t nat -F $CH
+  iptables -t nat -A $CH -o "$ENTRY_IF" -m mark --mark $MARK -j SNAT --to-source "$ENTRY_IP"
+  jump nat POSTROUTING $CH
+}
+split_down(){
+  iptables -t mangle -D PREROUTING -j $CH 2>/dev/null; iptables -t mangle -F $CH 2>/dev/null; iptables -t mangle -X $CH 2>/dev/null
+  iptables -t nat -D POSTROUTING -j $CH 2>/dev/null; iptables -t nat -F $CH 2>/dev/null; iptables -t nat -X $CH 2>/dev/null
+  ip rule del pref $P_MARK 2>/dev/null
+  return 0
+}
+split_cmd(){
+  load
+  is_on || { say "!! Сначала vpn-swap on: отдельный выход через старый адрес бывает только в переключённом режиме."; return 1; }
+  say "== Делаю отдельный выход: телефоны подключаются к $EXIT_IP, а сайты будут видеть $ENTRY_IP"
+  touch "$SPLIT"; split_up; sleep 2
+  local c h; c=$(ct_ip); h=$(trace_ip)
+  say "   VPN выходит с: ${c:-нет ответа}   сервер сам выходит с: ${h:-нет ответа}"
+  if [ "$c" != "$ENTRY_IP" ] || [ "$h" != "$EXIT_IP" ]; then
+    split_down; rm -f "$SPLIT"; log "split: провал (VPN '${c}', сервер '${h}'), откат"
+    say "!! Не получилось — вернул как было: VPN снова выходит с $EXIT_IP. Пришлите этот экран."
+    return 1
+  fi
+  log "split: готово, VPN выходит с $c"
+  say "== Готово. Телефоны подключаются к $EXIT_IP, сайты видят $ENTRY_IP. На телефонах ничего делать не нужно."
+}
+unsplit_cmd(){
+  load; split_down; rm -f "$SPLIT"; log "unsplit"
+  say "== Отдельный выход убран: VPN выходит с $(ct_ip)."
+}
+
 check(){
   load
   local ok=1
@@ -61,6 +115,7 @@ check(){
   say "   DuckDNS: $(tail -n 1 /var/log/duckdns.log 2>/dev/null)"
   say "   флажок на GitHub (swap.txt): $(curl -fsS --max-time 15 "$FLAG_URL" 2>/dev/null | head -1 || echo 'не прочитался'), сервер последний раз видел: $(cat "$FLAG_LAST" 2>/dev/null)"
   say "   маршрут по умолчанию: $(defaults | tr '\n' ' ')"
+  if [ -f "$SPLIT" ]; then split_ok && say "   отдельный выход (split): включён, VPN должен выходить с $ENTRY_IP" || say "!! отдельный выход (split) включён, но правил нет — их поставит таймер или: vpn-swap split"; fi
   [ $ok = 1 ] && say "== Переключение возможно." || say "!! Что-то не так — переключать нельзя, пришлите это сообщение."
   [ $ok = 1 ]
 }
@@ -91,6 +146,7 @@ on(){
   fi
   local d; d=$(/usr/local/bin/duckdns-update 2>/dev/null)
   say "   DuckDNS: $d"
+  [ -f "$SPLIT" ] && { split_up; c=$(ct_ip); say "   отдельный выход: VPN выходит с ${c:-нет ответа}"; }
   log "on: готово, сервер $h, VPN ${c:-?}, DuckDNS $d"
   say "== Готово. Через 1–5 минут имя nimble-ibex.duckdns.org укажет на $EXIT_IP."
   say "   На телефонах и Маке: выключить и включить VPN. Ключи прежние."
@@ -102,6 +158,7 @@ off(){
   [ -z "$quiet" ] && ! is_on && { say "И так обычный режим (вход $ENTRY_IP)."; return 0; }
   [ -z "$quiet" ] && say "== Возвращаю обычный режим: вход $ENTRY_IP, выход $EXIT_IP"
   log "off: начало"
+  split_down; [ -z "$quiet" ] && rm -f "$SPLIT"
   set_default "$ENTRY_GW" "$ENTRY_IF"
   ip rule del pref $P_ENTRY 2>/dev/null; ip route flush table $T 2>/dev/null
   rm -f "$STATE"
@@ -130,7 +187,8 @@ pull(){ # флажок swap.txt на GitHub: действует, только к
     *) : ;;
   esac
   # в режиме «переключено» следить, чтобы маршрут по умолчанию не вернулся на старую карту (DHCP и т.п.)
-  if is_on; then load; defaults | grep -q "dev $XIF" && ! defaults | grep -q "dev $ENTRY_IF" || { log "pull: маршрут сбился, ставлю снова"; set_default "$XGW" "$XIF"; }; fi
+  if is_on; then load; defaults | grep -q "dev $XIF" && ! defaults | grep -q "dev $ENTRY_IF" || { log "pull: маршрут сбился, ставлю снова"; set_default "$XGW" "$XIF"; }
+    [ -f "$SPLIT" ] && ! split_ok && { log "pull: правила отдельного выхода пропали, ставлю снова"; split_up; }; fi
   return 0
 }
 
@@ -180,7 +238,7 @@ UNIT
 uninstall(){
   is_on && off
   systemctl disable --now -q vpn-swap-pull.timer vpn-swap-boot.service 2>/dev/null
-  rm -f /etc/systemd/system/vpn-swap-pull.timer /etc/systemd/system/vpn-swap-pull.service /etc/systemd/system/vpn-swap-boot.service "$SCONF" "$FLAG_LAST" "$BIN"
+  rm -f /etc/systemd/system/vpn-swap-pull.timer /etc/systemd/system/vpn-swap-pull.service /etc/systemd/system/vpn-swap-boot.service "$SCONF" "$FLAG_LAST" "$SPLIT" "$BIN"
   systemctl daemon-reload
   say "vpn-swap убран."
 }
@@ -189,9 +247,11 @@ case "${1:-}" in
   on) on ;;
   off) off ;;
   status|check) check ;;
+  split) split_cmd ;;
+  unsplit) unsplit_cmd ;;
   pull) pull ;;
   boot) boot ;;
   install) install ;;
   uninstall) uninstall ;;
-  *) say "vpn-swap on | off | status | check | install | uninstall"; exit 1 ;;
+  *) say "vpn-swap on | off | split | unsplit | status | check | install | uninstall"; exit 1 ;;
 esac

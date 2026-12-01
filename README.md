@@ -24,5 +24,9 @@
 - `vpn-swap.sh` — переключение VPN на второй адрес 103.177.249.102, если вход 206.168.213.210 заблокируют в России. Ключи на устройствах прежние (имя nimble-ibex.duckdns.org), DuckDNS переключается сам за ≤5 мин.
   Поставить: `ssh root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install'`
   На сервере: `vpn-swap check` (ничего не меняет) · `vpn-swap on` · `vpn-swap off` · журнал `/var/log/vpn-swap.log`.
+- 01.12.2026: вход 206.168.213.210 заблокировали (Дом.ру, Ростелеком, SkyNET, Миран), поставили через Termius + сторонний VPN: `install && vpn-swap on`. Сейчас вход — 103.177.249.102 (открыт из всех российских точек), DuckDNS указывает на него.
+- `vpn-swap split` — в переключённом режиме VPN выходит в интернет со СТАРОГО адреса 206 (блокировка выходу не мешает), устройства подключаются к 103 — вход снова не виден сайтам и приложениям. Проверяет себя и откатывает при неудаче; правила ставятся заново после перезагрузки и таймером. Убрать: `vpn-swap unsplit`.
+  Поставить (Termius к 103.177.249.102): `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install && vpn-swap split`
+- Если позже сменить адрес eth0 (HostUp → Change IP), в /etc/vpn-exit.conf останутся старые ENTRY_IP/ENTRY_GW — перед `vpn-swap off`/`split` обновить настройки.
 - `swap.txt` — флажок без SSH: первое слово `on`/`off`. Сервер читает раз в 5 минут, действует только при изменении.
-- `watch/vpn_watch.py` + `.github/workflows/vpn-watch.yml` (в ветке main, по расписанию раз в 30 мин) — Globalping из России к порту 22 входа; два провала подряд при живой Европе → `swap.txt = on`. Обратно сам не переключает. Журнал: `status/watch.txt`.
+- `watch/vpn_watch.py` — автопроверка блокировки (Globalping) — 30.11.2026 по решению Михаила из расписания убрана (vpn-watch.yml удалён из main): переключаем только вручную.
