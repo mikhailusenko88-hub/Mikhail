@@ -95,8 +95,16 @@ VOW = "aeiouyáéíóúàâêôãõüöäåæøœіыэяюёаеиоу"
 
 
 def syllables(text):
-    """Грубо: группы гласных (для сравнения темпа языков, не для точного счёта)."""
+    """Грубо (для сравнения темпа языков). Деванагари (хинди): самостоятельные гласные + согласные с матрой + ~60 % «голых»
+    согласных (конечная «а» в хинди не читается); арабский — буквы/2. 01.12: раньше хинди давал 0,4 слог/с."""
     import re
+    if re.search(r"[\u0900-\u097F]", text):
+        indep = len(re.findall(r"[\u0905-\u0914]", text))
+        cons = re.findall(r"[\u0915-\u0939\u0958-\u095F]\u093C?(?!\u094D)([\u093E-\u094C])?", text)
+        with_matra = sum(1 for m in cons if m)
+        return max(1, indep + with_matra + round((len(cons) - with_matra) * 0.6))
+    if re.search(r"[\u0600-\u06FF]", text):
+        return max(1, round(len(re.findall(r"[\u0621-\u064A]", text)) / 2))
     return max(1, len(re.findall(f"[{VOW}]+", text.lower())))
 
 
