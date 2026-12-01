@@ -1,1 +1,1 @@
-nimble-ibex.duckdns.org
+flagball-arena.duckdns.org
