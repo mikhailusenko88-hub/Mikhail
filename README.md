@@ -29,6 +29,12 @@
 Обновить и включить (Termius, хост входа):
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on
 
+## vpn-dozor — ежедневная проверка входа из России (02.12.2026)
+Раз в день сервер просит GitHub проверить вход (ветка srv-check, regions-ru с dozor=1, адрес — по имени nimble-ibex,
+порты 22 и 8080). Вход открыт меньше чем из половины российских точек — проверка красная, GitHub шлёт письмо.
+Ничего не переключает. Поставить: `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-dozor.sh | bash -s -- install`;
+`vpn-dozor run` — проверить сейчас, `vpn-dozor status`, `vpn-dozor remove`. Ключ — `/root/.gh_timer_token` (как у будильника роликов).
+
 ## vpn-swap — запасной вход на втором адресе (30.11.2026)
 - `vpn-swap.sh` — переключение VPN на второй адрес 103.177.249.102, если вход 206.168.213.210 заблокируют в России. Ключи на устройствах прежние (имя nimble-ibex.duckdns.org), DuckDNS переключается сам за ≤5 мин.
   Поставить: `ssh root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install'`
