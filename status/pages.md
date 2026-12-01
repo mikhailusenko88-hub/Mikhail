@@ -1,7 +1,6 @@
 # Снятые страницы
 
-- 01 ошибка: <urlopen error timed out> https://bsremont.ru/ (0 симв.)
-- 02 103 https://zoon.ru/spb/building/type/remont_kvartir/ (0 симв.)
-- 03 103 https://zoon.ru/spb/building/type/remont_kvartir/page-2/ (0 симв.)
-- 04 103 https://zoon.ru/spb/building/type/dizajn_intererov/page-5/ (0 симв.)
-- 05 103 https://zoon.ru/spb/building/type/dizajn_intererov/page-6/ (0 симв.)
+- 01 404 https://www.sostav.ru/blogs/286436/80588 (177 симв.)
+- 02 404 https://www.sostav.ru/blogs/286436/93055 (177 симв.)
+- 03 200 https://www.sostav.ru/blogs/290567/98627 (10701 симв.)
+- 04 404 https://www.sostav.ru/blogs/286436/93608 (177 симв.)
