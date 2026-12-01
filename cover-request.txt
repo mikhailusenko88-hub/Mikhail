@@ -1,9 +1,9 @@
-# 2026-11-29 — серия 42 (сборка 42, элементы 42): обложки на 7 языках, en — для сверки картинки с русской
-42 42 v1.py el=42
-en;EPISODE 42;WHY IS IT DARK SO EARLY?
-es;EPISODIO 42;¿POR QUÉ OSCURECE|TAN TEMPRANO?
-pt;EPISÓDIO 42;POR QUE ESCURECE|TÃO CEDO?
-de;FOLGE 42;WARUM WIRD ES|SO FRÜH DUNKEL?
-hi;एपिसोड 42;इतनी जल्दी अँधेरा क्यों?
-fr;ÉPISODE 42;POURQUOI IL FAIT|NUIT SI TÔT ?
-ar;الحلقة 42;لماذا يأتي الظلام مبكرا؟
+# 2026-12-01 — сборник 37–41 (обложка k30: фон и санки 40b, фонарик 41b, смеющиеся герои — covers/sb37-41): 7 языков, en — для сверки картинки с русской
+sb37-41 sb37-41 k30.py el=40b
+en;33 MIN;5 EPISODES|IN A ROW!
+es;33 MIN;¡5 EPISODIOS|SEGUIDOS!
+pt;33 MIN;5 EPISÓDIOS|SEGUIDOS!
+de;33 MIN.;5 FOLGEN|AM STÜCK!
+hi;33 मिनट;लगातार|5 एपिसोड!
+fr;33 MIN;5 ÉPISODES|À LA SUITE !
+ar;33 دقيقة;5 حلقات|متتالية!

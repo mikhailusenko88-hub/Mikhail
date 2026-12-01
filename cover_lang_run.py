@@ -28,7 +28,7 @@ OWN = {"29": [["dub.py", "el/f4_meadow_day.jpg", "el/v_dub.png"], ["strelka.py",
        "28": [["zerkalo.py", "el"]], "30": [["luna.py", "el"]],
        "38": [["=copy", "el/f2_winter_day.jpg", "el/f1_winter_day.jpg"]]}   # 38d/38h: зимний день под номером f2
 import glob, shutil
-for f in glob.glob(f"{W}/covers/{num}/v_*.png"):          # готовые свои элементы рядом с планом (33 — шишки)
+for f in glob.glob(f"{W}/covers/{num}/v_*.png") + glob.glob(f"{W}/covers/{num}/g*_*.png"):   # 01.12: и герои (смеются) — у сборника 37–41          # готовые свои элементы рядом с планом (33 — шишки)
     shutil.copy(f, f"{W}/el/")
 for sc, *args in OWN.get(num, []):
     if sc == "=copy":
