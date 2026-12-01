@@ -1,4 +1,2 @@
-https://xn----btbkpochedmfrl.xn--p1ai/
-https://xn--90ahvmci.xn--p1ai/
-https://ramonton.ru/
-https://remontlab.ru/
+https://crm.nashdekor.ru/api/outbox/status/0871349c-568e-4715-a41c-5e2a6c090827
+https://crm.nashdekor.ru/api/outbox/status/48a1491b-ff99-40c0-ad65-3cb5a3db1ce5

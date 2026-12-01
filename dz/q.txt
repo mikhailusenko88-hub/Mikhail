@@ -1,11 +1,5 @@
 # код|запрос|сайт|приметы
-Д69|Мастерская ремонта ремонт квартир Санкт-Петербург|https://master-remonta.spb.ru|мастерская ремонта,master-remonta
-Д70|ГК Ютта ремонт квартир Санкт-Петербург|https://remont-otdelka.ru|ютта,yutta,remont-otdelka
-Д71|Right ремонт квартир Санкт-Петербург remont-right|https://remont-right.ru|right,remont-right
-Д72|Стык в стык ремонт квартир Санкт-Петербург|https://xn--b1agjmbhbhc.xn--p1ai|стык в стык,стыквстык
-Д73|Quality Home ремонт квартир Санкт-Петербург|https://spbremontstroy.ru|quality home,spbremontstroy
-Д74|ПИК-Ремонт ремонт квартир Санкт-Петербург|https://pik-remont.ru|пик-ремонт,pik-remont
-Д75|Re Room ремонт и дизайн интерьеров Санкт-Петербург|https://reroom-interiors.ru|re room,reroom
-Д76|Lebren ремонт квартир Санкт-Петербург|https://lebren-remont.ru|lebren,лебрен
-Д77|Периметр Ремонта Санкт-Петербург|https://perimetr-remonta.ru|периметр ремонта,perimetr-remonta
-Д78|СтройКоманда ремонт квартир Санкт-Петербург|https://s-komanda.ru|стройкоманда,s-komanda
+R1|Proremont студия дизайна интерьера Санкт-Петербург|https://proremont-piter.ru|proremont
+R2|Северный контур дизайн интерьера Санкт-Петербург|https://rem-piter.ru|северный контур,rem-piter
+R3|Wright Form студия дизайна интерьера Санкт-Петербург|https://wrfrm.com|wright form,wrfrm
+R4|Бульвар Ремонта Санкт-Петербург|https://xn-----6kcbcec0a4collqgbwoh6o.xn--p1ai|бульвар ремонта,bulvar_remonta
