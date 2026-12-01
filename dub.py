@@ -128,6 +128,22 @@ def render_fit(text, spec, ref, f0, pre, target):
     return a, info, spec, r
 
 
+_lidm = []
+
+
+def lid(a):
+    """Уверенность faster-whisper large-v3-turbo, что речь на LANG (0 — решил, что другой язык)."""
+    if not _lidm:
+        m = getattr(D, "_wh", {}).get("fw:large-v3-turbo")   # та же модель, что слушает реплики хинди
+        if m is None:
+            from faster_whisper import WhisperModel
+            m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+        _lidm.append(m)
+    a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+    _, info = _lidm[0].transcribe(a16, beam_size=1)
+    return round(float(info.language_probability) if info.language == LANG else 0.0, 3)
+
+
 def place(track, arr, t, sr=SRM):
     i0 = int(round(t * sr))
     if i0 >= len(track):
@@ -186,7 +202,7 @@ def main():
     # 01.12: «родной» образец героя для языка (geroi.json → natref.<язык>.<герой> = [голос kokoro, форманты F]).
     # Перекраска в русский образец героя даёт акцент (хинди: «это хинди» 0,90 → 0,56). Вместо него — его же первые
     # реплики в переводе, прочитанные родным голосом языка со сдвигом высоты к герою; источник — тот же голос, без pre.
-    NATREF = G.get("natref", {}).get(LANG, {})
+    NATREF = G.get("natref", {}).get(LANG, {}) if MODE != "merge" else {}
     natspec = {}
     for name, (voice, F) in NATREF.items():
         if name not in refs:
@@ -280,6 +296,11 @@ def main():
             if len(good) > 1:
                 row["takes"] = [c.get("mos") for c in good]
         a = best["a"]
+        if LANG in G.get("lid_langs", []):   # 01.12: уверенность распознавателя, что это родной язык (акцент ↓ — уверенность ↓)
+            try:
+                row["lid"] = lid(a)
+            except Exception:
+                traceback.print_exc()
         if QRISE and yesno(text):
             try:
                 a = D.qrise(a, QRISE)
@@ -423,6 +444,11 @@ def main():
     if any("pick" in r for r in ok):
         from collections import Counter
         report["picks"] = dict(Counter(r.get("pick") for r in ok))
+    if any("lid" in r for r in ok):
+        L_ = [r for r in ok if "lid" in r]
+        report["lid_avg"] = round(float(np.mean([r["lid"] for r in L_])), 2)
+        report["lid_by_hero"] = {h: round(float(np.mean([r["lid"] for r in L_ if r["name"] == h])), 2) for h in sorted({r["name"] for r in L_})}
+        report["natref"] = sorted(G.get("natref", {}).get(LANG, {}))
     if any("words" in r for r in ok):
         report["words_avg"] = round(float(np.mean([r.get("words", 0) for r in ok])), 1)
     json.dump(report, open(os.path.join(OUT, f"report_{LT}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -431,6 +457,8 @@ def main():
           f"плохо понятых {len(report['low'])}: {report['low']}; ускорено больше ×1,15: {report['stretched']}; "
           f"вылезли за окно: {report['over']}. Сведение совпало с русским на {fit:.3f}. Громкость {I1} LUFS. {report['minutes']} мин.", "",
           f"Дублей на реплику: {report['takes']}; естественность выбранных (UTMOS): {report['mos_avg']}. Подъём вопросов +{report['qrise']} пт: {report['q_rise']}.", "",
+          *([f"Уверенность распознавателя, что это {LANG} (акцент — ниже; родной голос ≈ 0,9): **{report['lid_avg']}**; по героям {report['lid_by_hero']}; "
+             f"родной образец героя (natref): {report['natref'] or 'нет'}.", ""] if "lid_avg" in report else []),
           f"Темп: по-русски {report['syl_ru']} слог/с, здесь {report['syl']} слог/с; реплика длиннее русской в {report['len_ratio']} раза (медиана). "
           f"Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): {report['fast']}.", "",
           "| № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |",

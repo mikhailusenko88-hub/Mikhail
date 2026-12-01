@@ -85,6 +85,23 @@ def main():
         D.save(np.concatenate(pieces), p)
         refs[name] = p
         f0s[name] = G.get("f0", {}).get(name) or D.measure(np.concatenate(pieces))["f0"]
+    # 01.12: как в dub.py — родной образец героя для языка (geroi.json → natref), если дорожка делалась с ним
+    natspec = {}
+    if REP.get("natref"):
+        for name, (voice, F) in G.get("natref", {}).get(LANG, {}).items():
+            if name not in refs or name not in REP["natref"]:
+                continue
+            spec0 = dict(((G["heroes"].get(name, {}).get("src") or {}).get(LANG)) or G["src"][LANG])
+            spec0.update(voice=voice)
+            mine = [r for r in REP["rows"] if r.get("name") == name and len((r.get("text") or "").split()) >= 3][:4]
+            pcs = []
+            for r in mine:
+                pcs += [D.trim(D.change(D.trim(D.source(r["text"], spec0)), f0=f0s[name], F=F)), D.silence(0.3)]
+            if pcs:
+                p = os.path.join(OUT, "tmp", f"natref_{name}.wav")
+                D.save(np.concatenate(pcs), p)
+                refs[name] = p
+                natspec[name] = spec0
     rows = [r for r in REP["rows"] if r.get("text") and r.get("name") in refs]
     if LIM:
         rows = rows[:LIM]
@@ -96,6 +113,9 @@ def main():
         spec = dict((hero.get("src") or {}).get(LANG) or G["src"][LANG])
         spec["speed"] = r.get("speed") or spec.get("speed", 1.0)
         pre = (hero.get("pre") or {}).get(LANG) or hero.get("pre_all")
+        if name in natspec:
+            spec = dict(natspec[name], speed=spec["speed"])
+            pre = None
         row = {"i": i, "name": name, "text": text, "ru": byi.get(i, {}).get("text"), "speed": spec["speed"], "kind": kind(text),
                "clear_dub": r.get("clear")}
         try:
