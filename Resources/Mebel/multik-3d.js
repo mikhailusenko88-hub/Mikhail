@@ -1156,10 +1156,13 @@ function applyPose(rig, st, T) {
   // лицо
   const talk = clamp(st.talk || 0, 0, 1);
   const bp = 3.1 + (rig.n.seed % 17) / 10, bt = (T + (rig.n.seed % 7)) % bp, dbl = Math.floor((T + (rig.n.seed % 7)) / bp) % 3 === 1; let blink = bt < .14 ? Math.sin(bt / .14 * Math.PI) : dbl && bt > .22 && bt < .36 ? Math.sin((bt - .22) / .14 * Math.PI) : 0;
-  const speaking = talk > .02 && !!st.vz, laughing = (emo === 'laugh' && !speaking && !an && ek > .5) || an === 'laugh' || (an === 'roll' && emo === 'laugh');
+  // 02.12 (Михаил: «как долго глаза закрыты»): при смехе глаза жмурятся только первые MK3D.laughEyes с (0,7), дальше открыты с весёлым прищуром —
+  // раньше после «(смеясь)» и «Все: Ха-ха!» герой стоял с закрытыми глазами 2–3,5 с (за серию 15–36 с у каждого; проверка tools/multik/test/glaza.js)
+  const speaking = talk > .02 && !!st.vz, LE = MK3D.laughEyes != null ? MK3D.laughEyes : .7, laughEmo = emo === 'laugh' && !speaking && !an && ek > .5;
+  const laughing = (laughEmo && (st.et || 0) < LE) || (an === 'laugh' && at < LE) || (an === 'roll' && emo === 'laugh');
   let closed = pers === 'sleep' || laughing || (an === 'hug' && st._hug && st._hug.k > .6) || an === 'yawn' || (an === 'sneeze' && ap > .3 && ap < .62) || (an === 'roll' && emo === 'laugh');
   let lidOpen = rig.kind === 'cat' || rig.kind === 'dog' ? -0.8 : -0.75, browY = 0, browRot = 0, eyeS = 1, pupS = 1;
-  if (emo === 'sleepy') lidOpen = .15; if (emo === 'smeh') { lidOpen = -.5; browY = .2; }   /* смех для обложки (30.11, Михаил): глаза открыты, чуть прищур от улыбки */
+  if (emo === 'sleepy') lidOpen = .15; if (emo === 'smeh' || ((laughEmo || an === 'laugh') && !closed)) { lidOpen = -.5; browY = .2; }   /* смех для обложки (30.11, Михаил): глаза открыты, чуть прищур от улыбки */
   if (emo === 'surprised') { eyeS = 1.15; pupS = .7; browY = .5; } if (emo === 'scared') { eyeS = 1.1; pupS = .55; browRot = .35; }
   if (emo === 'angry') { lidOpen = -.25; browRot = -.45; } if (emo === 'sad' || emo === 'cry') { lidOpen = -.3; browRot = .4; }
   rig.eyes.forEach(e => {
