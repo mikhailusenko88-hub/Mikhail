@@ -4,6 +4,31 @@ import json, time, urllib.request, urllib.error, collections, sys
 API = "https://api.globalping.io/v1"
 TARGETS = [("206.168.213.210", 22, "вход :22"), ("206.168.213.210", 443, "вход :443"), ("103.177.249.102", 22, "выход :22")]  # 28.11.2026: VPN HostUp, вход и выход
 
+# 01.12.2026: строки «scan: CIDR | имя» в regions.txt — найти в сети живой адрес (порт 443/22, проверка из GitHub)
+# и проверить из России его вместо TARGETS: так выбираем сеть для Change IP (не закрыта ли она целиком).
+import socket, ipaddress, concurrent.futures as cf
+def _live(cidr):
+    hosts = [str(h) for h in ipaddress.ip_network(cidr, strict=False).hosts()]
+    def chk(ip):
+        for p in (443, 22):
+            try:
+                socket.create_connection((ip, p), timeout=2).close(); return (ip, p)
+            except Exception: pass
+        return None
+    with cf.ThreadPoolExecutor(128) as ex:
+        found = [r for r in ex.map(chk, hosts) if r]
+    return found
+_scan = [l.split(":", 1)[1].strip() for l in open("regions.txt", encoding="utf-8") if l.startswith("scan:")]
+if _scan:
+    TARGETS = []
+    for s_ in _scan:
+        cidr, label = [x.strip() for x in (s_.split("|", 1) + [s_])[:2]]
+        f_ = _live(cidr)
+        print(f"Сеть {cidr}: живых адресов из GitHub — {len(f_)}" + (f", беру {f_[len(f_)//2][0]}:{f_[len(f_)//2][1]}" if f_ else ""))
+        if f_:
+            ip_, port_ = f_[len(f_)//2]
+            TARGETS.append((ip_, port_, f"{label} {ip_}:{port_}"))
+
 def req(url, data=None):
     r = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
                                headers={"Content-Type": "application/json", "User-Agent": "srv-check"})
@@ -51,10 +76,12 @@ print("\n=== Результат по точкам (регион — сеть: " 
 yes = 0
 for key in sorted(rows):
     v = rows[key]
-    a, b, c = (v.get(t[2], "—") for t in TARGETS)
-    if a.startswith("ОК") or b.startswith("ОК"): yes += 1
-    print(f"{key}: {a} | {b} | {c}")
+    vals = [v.get(t[2], "—") for t in TARGETS]
+    if any(x.startswith("ОК") for x in vals[:2]): yes += 1
+    print(f"{key}: " + " | ".join(vals))
 print(f"\nТочек, откуда НАШ сервер открывается: {yes} из {len(rows)}")
+for t in TARGETS:
+    print(f"  {t[2]}: открыт из {sum(1 for k in rows if rows[k].get(t[2], '').startswith('ОК'))} из {len(rows)}")
 
 # 30.11.2026: режим «mode: http» в regions.txt — проверка, идут ли ДАННЫЕ после соединения (а не только рукопожатие TCP).
 # На порт 22 шлём HTTP-запрос: SSH отвечает своим баннером → ошибка разбора («Parse/Expected HTTP») = данные дошли;
