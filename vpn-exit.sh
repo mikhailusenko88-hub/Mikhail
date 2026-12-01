@@ -6,6 +6,9 @@
 # GitHub, обновления) тоже идут через второй адрес. Вход только принимает подключения (VPN, SSH, сайты на сервере)
 # и нигде не светится. Проверки входа запускаются от группы vhod — им можно через вход. Убрать: vpn-exit srv off
 #
+# Режим pub (vpn-exit pub on ИМЯ, с 02.12.2026): страницы, игра, репетитор (порты 80 8080 8091) открыты на ВЫХОДЕ
+# под отдельным именем DuckDNS, а на входе закрыты — снаружи на входе только VPN и SSH. Убрать: vpn-exit pub off
+#
 # Поставить:   curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh | bash -s -- ВТОРОЙ_IP
 # Потом на сервере:  vpn-exit status   |   vpn-exit remove
 # После установки скрипт сам проверяет, с какого адреса VPN выходит в интернет; если не с второго — всё откатывает.
@@ -17,6 +20,7 @@ UNIT=/etc/systemd/system/vpn-exit.service
 TIMER=/etc/systemd/system/vpn-exit.timer
 T=177; MARK=0x177; P_FROM=1770; P_MARK=1771
 SRV=/etc/vpn-exit.srv; SMARK=0x179; P_SRV=1772; GRP=vhod   # режим «сервер тоже через выход»
+PUB=/etc/vpn-exit.pub   # режим pub: страницы/игра/репетитор открыты на ВЫХОДЕ под своим именем, на входе закрыты
 PRIV=0.0.0.0/8,10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16,224.0.0.0/3
 
 say(){ echo "$*"; }
@@ -90,6 +94,7 @@ up(){
   iptables -N VPNX_IN 2>/dev/null; iptables -F VPNX_IN
   iptables -A VPNX_IN -i "$XIF" -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
   iptables -A VPNX_IN -i "$XIF" -p udp --sport 67 --dport 68 -j RETURN
+  pub_rules
   iptables -A VPNX_IN -i "$XIF" -j DROP
   jump filter INPUT VPNX_IN
   iptables -n -L DOCKER-USER >/dev/null 2>&1 && jump filter DOCKER-USER VPNX_IN
@@ -136,8 +141,54 @@ srv_down(){
   return 0
 }
 
+pub_rules(){ # режим pub: открыть порты сайтов на выходе (в цепочке VPNX_IN до DROP) и закрыть их на входе
+  local p PUB_NAME="" PUB_PORTS=""
+  iptables -D INPUT -j VPNX_ENT 2>/dev/null; iptables -F VPNX_ENT 2>/dev/null; iptables -X VPNX_ENT 2>/dev/null
+  [ -f "$PUB" ] || return 0
+  . "$PUB"
+  for p in $PUB_PORTS; do iptables -A VPNX_IN -i "$XIF" -p tcp --dport "$p" -j RETURN; done
+  iptables -N VPNX_ENT 2>/dev/null; iptables -F VPNX_ENT
+  for p in $PUB_PORTS; do iptables -A VPNX_ENT -i "$ENTRY_IF" -p tcp --dport "$p" -j DROP; done
+  jump filter INPUT VPNX_ENT
+}
+
+pub_cmd(){ # vpn-exit pub on ИМЯ [порты] | off | (без слов — показать)
+  [ -f "$CONF" ] || { say "!! vpn-exit не установлен."; return 1; }
+  . "$CONF"
+  local PUB_NAME="" PUB_PORTS="" name ports p r ip lst
+  case "${1:-}" in
+    on)
+      name=${2:-}; name=${name%.duckdns.org}; ports=${3:-80 8080 8091}
+      [[ "$name" =~ ^[a-z0-9-]+$ ]] || { say "!! Нужно имя DuckDNS: vpn-exit pub on ИМЯ"; return 1; }
+      [[ "$ports" =~ ^[0-9[:space:]]+$ ]] || { say "!! Порты — числа через пробел"; return 1; }
+      for p in $ports; do [ "$p" = 22 ] && { say "!! Порт 22 (SSH) в pub не добавляю — он нужен на входе"; return 1; }; done
+      printf 'PUB_NAME=%s\nPUB_PORTS="%s"\n' "$name" "$ports" > "$PUB"
+      up
+      say "== Сайты сервера (порты $ports) теперь открыты на выходе $EXIT_IP, а на входе $ENTRY_IP закрыты."
+      if [ -f /etc/duckdns.conf ]; then
+        r=$( (. /etc/duckdns.conf; curl -fsS --max-time 25 "https://www.duckdns.org/update?domains=$name&token=$TOKEN&ip=$EXIT_IP") 2>&1 | head -c 60)
+        say "   DuckDNS $name.duckdns.org → $EXIT_IP: ${r:-нет ответа}"
+      else say "   (нет /etc/duckdns.conf — имя $name.duckdns.org направьте на $EXIT_IP вручную)"; fi
+      for p in $ports; do
+        lst=$(ss -ltnpH "( sport = :$p )" 2>/dev/null | grep -o 'users:(("[^"]*"' | head -1 | cut -d'"' -f2)
+        say "   порт $p: ${lst:-никто не слушает}"
+      done
+      ip=$(getent ahostsv4 "$name.duckdns.org" 2>/dev/null | awk 'NR==1{print $1}')
+      say "   имя сейчас указывает на: ${ip:-ещё не видно (DuckDNS обновит за минуту)}"
+      say "   Адреса: http://$name.duckdns.org:8080/…  http://$name.duckdns.org/  ws://$name.duckdns.org:8091/ws" ;;
+    off)
+      rm -f "$PUB"; up
+      say "== Режим pub выключен: сайты сервера снова открыты на входе $ENTRY_IP, на выходе закрыты." ;;
+    "")
+      if [ -f "$PUB" ]; then . "$PUB"; say "pub: on — $PUB_NAME.duckdns.org → выход $EXIT_IP, порты $PUB_PORTS (на входе закрыты)"
+      else say "pub: off (сайты сервера на входе $ENTRY_IP)"; fi ;;
+    *) say "vpn-exit pub on ИМЯ [порты] | pub off | pub"; return 1 ;;
+  esac
+}
+
 down(){
   srv_down
+  iptables -D INPUT -j VPNX_ENT 2>/dev/null; iptables -F VPNX_ENT 2>/dev/null; iptables -X VPNX_ENT 2>/dev/null
   iptables -t mangle -D PREROUTING -j VPNX 2>/dev/null; iptables -t mangle -F VPNX 2>/dev/null; iptables -t mangle -X VPNX 2>/dev/null
   iptables -t nat -D POSTROUTING -j VPNX 2>/dev/null; iptables -t nat -F VPNX 2>/dev/null; iptables -t nat -X VPNX 2>/dev/null
   iptables -D INPUT -j VPNX_IN 2>/dev/null; iptables -D DOCKER-USER -j VPNX_IN 2>/dev/null
@@ -191,6 +242,7 @@ status(){
   say "== Вход (к нему подключаются устройства): $ENTRY_IP на $ENTRY_IF"
   say "== Выход (его видят сайты):               $EXIT_IP на $XIF, шлюз $XGW"
   say "== Сам сервер (боты) выходит через:       $([ -f "$SRV" ] && echo "выход $EXIT_IP (srv on)" || echo "вход $ENTRY_IP (srv off)")"
+  say "== Сайты сервера:                        $(pub_cmd)"
   check && say "== Всё в порядке." || say "!! Выход работает не через второй адрес."
 }
 
@@ -250,6 +302,7 @@ case "${1:-}" in
   down) down ;;
   status) status ;;
   srv) srv_cmd "${2:-}" ;;
-  remove) [ -f "$CONF" ] && . "$CONF"; down; systemctl disable --now -q vpn-exit.timer 2>/dev/null; rm -f "$UNIT" "$TIMER" "$CONF" "$SRV" "$BIN"; systemctl daemon-reload; say "vpn-exit убран: VPN снова выходит через основной адрес." ;;
+  pub) pub_cmd "${2:-}" "${3:-}" "${4:-}" ;;
+  remove) [ -f "$CONF" ] && . "$CONF"; down; systemctl disable --now -q vpn-exit.timer 2>/dev/null; rm -f "$UNIT" "$TIMER" "$CONF" "$SRV" "$PUB" "$BIN"; systemctl daemon-reload; say "vpn-exit убран: VPN снова выходит через основной адрес." ;;
   *) EXIT_IP="${1:-}"; install ;;
 esac

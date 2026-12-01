@@ -29,6 +29,11 @@
 Обновить и включить (Termius, хост входа):
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on
 
+## vpn-exit pub — сайты сервера на выходе, на входе только VPN и SSH (02.12.2026)
+`vpn-exit pub on ИМЯ` (имя DuckDNS того же аккаунта): порты 80, 8080, 8091 (репетитор, страницы, игра) открыты на выходе
+под этим именем и закрыты на входе. Имя DuckDNS сразу направляется на выход. `vpn-exit pub off` — вернуть как было,
+`vpn-exit pub` — показать. Ссылки ботов на новое имя — `kz-perenos imya ИМЯ` (ветка perenos).
+
 ## vpn-rezerv — переезд VPN на другой сервер без новых ключей у семьи (01.12.2026)
 Копия контейнеров Amnezia целиком (ключи сервера, ключи устройств, настройки AmneziaWG, сеть amnezia-dns-net) и имени DuckDNS,
 зашифрована кодом (AES-256, код в /root/vpn-rezerv/kod). Устройства подключаются по имени, поэтому на новом сервере
