@@ -1035,7 +1035,7 @@ MK.compile = function (ep, lib, audio) {
     let PR = [];   // вещи на земле: герой не встаёт прямо на них (зонтик сквозь пса)
     const spaceX = (id, x, fromX, gap) => { gap = gap || GAP; x = clamp(x, .07, .93); const z = C[id] ? C[id].z : 0;
       const free = (xx, zz) => { if (!zz) for (const p of PR) { if (p.holder || !p.vis || p.tb || (p.big || 1) > 1.2) continue; if (Math.abs(p.x - xx) < wOf(id) / 2 + .035 * Math.min(1, p.big || 1)) return false; }
-        for (const o in C) { if (o === id || !C[o].vis) continue; const oz = C[o].z || 0, ww = (wOf(id) + wOf(o)) / 2, need = oz === zz ? Math.max(gap, ww + .025) : Math.max(gap * .5, ww * .85);   /* и сзади тоже: не прятаться целиком за спиной соседа — голова из-за его головы */ if (need && Math.abs(C[o].x - xx) < need - 1e-6) return false; } return true; };
+        for (const o in C) { if (o === id || !C[o].vis) continue; const oz = C[o].z || 0, ww = (wOf(id) + wOf(o)) / 2, need = oz === zz ? Math.max(gap, ww + .025) : Math.max(gap * .5, ww * (MK.STAGE !== false ? 1 : .85));   /* и сзади тоже: не прятаться целиком за спиной соседа — голова из-за его головы */ if (need && Math.abs(C[o].x - xx) < need - 1e-6) return false; } return true; };
       if (free(x, z)) return x; const pref = fromX != null && fromX > x ? 1 : -1;
       for (let k = 1; k < 40; k++) for (const sd of [-pref, pref]) { const xx = x + sd * k * .02; if (xx < .07 || xx > .93) continue; if (free(xx, z)) return xx; }
       if (C[id] && !z) { C[id].z = .6; return spaceX(id, x, fromX, gap); }
@@ -1060,6 +1060,16 @@ MK.compile = function (ep, lib, audio) {
     { const vis = Object.keys(C).filter(id => C[id].vis).sort((a, b) => C[a].x - C[b].x); for (let i = 1; i < vis.length; i++) { const a = C[vis[i - 1]], b = C[vis[i]]; if (a.z === b.z && b.x - a.x < GAP) b.x = a.x + GAP; }
       const over = vis.length ? C[vis[vis.length - 1]].x - .93 : 0; if (over > 0) vis.forEach(id => C[id].x = Math.max(.07, C[id].x - over));
       if (vis.length > 6) vis.forEach((id, i) => { if (i % 2) C[id].z = .6; }); }
+    // 02.12.2026 проба «не в ряд» (Михаил: «если герои будут в разных местах — будет интересней?»): в сцене от 3 героев — две линии по глубине.
+    // Впереди — 2 (при 5+ — 3) героя с наибольшим числом реплик в сцене, остальные — на второй линии (z = MK.STAGE_Z, по умолчанию .9 ≈ 1,35 м дальше)
+    // Передние — равномерно по ширине, задние — в просветы между ними (голова видна). MK.STAGE = false — как было (все на одной линии).
+    if (MK.STAGE !== false) { const vis = Object.keys(C).filter(id => C[id].vis && !C[id].z);
+      if (vis.length >= 3) { const ln = {}; for (const st of sc.steps || []) if (st.say && C[st.who]) ln[st.who] = (ln[st.who] || 0) + 1; for (const id of vis) if (/^барсик$/i.test(((lib.characters[id] || {}).spec || {}).name || '')) ln[id] = (ln[id] || 0) + 3;   /* Барсик — герой сериала: чаще впереди */
+        const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : .9;
+        const F = ord.slice(0, nF).sort((a, b) => C[a].x - C[b].x), B = ord.slice(nF).sort((a, b) => C[a].x - C[b].x);
+        const FX = nF === 3 ? [.27, .5, .73] : [.36, .64], BX = nF === 3 ? [.385, .615, .16, .84] : B.length === 1 ? [.5] : [.5, .2, .8];
+        F.forEach((id, i) => { C[id].x = FX[i]; });
+        const bx = BX.slice(0, B.length).sort((a, b) => a - b); B.forEach((id, i) => { C[id].z = Z2; C[id].x = bx[i]; }); } }
     for (const cs of sc.cast || []) if (C[cs.who]) cs._x = C[cs.who].x, cs._z = C[cs.who].z;
     const props = (sc.props || []).map(p => ({ id: p.id, type: p.type, color: p.color, kind: p.kind || null, phase: p.phase || null, frozen: !!p.frozen, low: !!p.low, main: !!(coldOn && MAIN && p.type === MAIN.type), skyMoon: !!(coldOn && p.type === 'moon' && /^(evening|night)$/.test(lspec.time || 'day') && !/^(room|kitchen|space)$/.test(lspec.type || '')), x: p.x != null ? p.x : .5, x0: p.x != null ? p.x : .5, holder: p.holder && C[p.holder] ? p.holder : null, h0: p.holder && C[p.holder] ? p.holder : null, decor: !!p.decor, big: p.big || 1, vis0: !p.hidden, glow0: !!p.glow, vis: !p.hidden, open0: p.open0 != null ? !!p.open0 : p.type === 'pinecone', _put: !!p._put, onWin: !!p.onWin, ev: [] }));   /* шишка по умолчанию раскрыта (сухая) */
     PR = props;
@@ -1166,7 +1176,7 @@ MK.compile = function (ep, lib, audio) {
           if (d === 'ride') { RIDES.get(C).push({ t0: s0, t1: start + dur, trk }); const rg = MK.ride.geo(who, ch.x, trk), R = MK.ride, tg = s0 + rg.tc + R.SIT; if (step.sfx !== false) { for (let tt = s0 + .1, k = 0; tt < s0 + rg.tc; tt += .3, k++) sfx.push({ t: st0 + tt, n: 'crunch', v: .55 * (k % 2 ? .85 : 1) }); sfx.push({ t: st0 + tg + .1, n: 'whoosh' }); sfx.push({ t: st0 + tg + R.GO * .5, n: 'whoosh', v: .6 }); }   // 25.11.2026: бежит на горку — снег хрустит, съезжает — свист
             { const bt = beats[beats.length - 1]; if (bt && bt.d === 'ride' && bt.who === who) bt.go = tg; }
             ch.ev.push({ t: start + dur, k: 'move', x0: rg.xe, x1: rg.xe, t1: start + dur + .01 }); ch.ev.push({ t: start + dur, k: 'face', v: 1 }); ch.x = rg.xe;   // после катания стоит внизу горки, лицом к друзьям
-            if (MK.ride.CLEAR) { const z0 = ch.z || 0, ok = xx => !Object.keys(C).some(o => o !== who && C[o].vis && (C[o].z || 0) === z0 && Math.abs(C[o].x - xx) < (wOf(who) + wOf(o)) / 2 + .025); let fx = null;   // 28.11.2026 (серия 40): кто съехал по одному, вставал в одну точку R — следующий съезжал в стоящего. Теперь съехал — отходит от горки на свободное место (вправо, к друзьям), место внизу горки свободно для следующего
+            if (MK.ride.CLEAR) { const z0 = ch.z || 0, ok = xx => !Object.keys(C).some(o => o !== who && C[o].vis && Math.abs(C[o].x - xx) < ((C[o].z || 0) === z0 ? (wOf(who) + wOf(o)) / 2 + .025 : (wOf(who) + wOf(o)) / 2 * 1.1));   /* 02.12: и с другой линии — голова не за головой соседа */ let fx = null;   // 28.11.2026 (серия 40): кто съехал по одному, вставал в одну точку R — следующий съезжал в стоящего. Теперь съехал — отходит от горки на свободное место (вправо, к друзьям), место внизу горки свободно для следующего
               for (let xx = rg.xe + MK.ride.CLEAR; xx <= .93 && fx == null; xx += .02) if (ok(xx)) fx = xx;
               if (fx != null) { const wd = Math.abs(fx - rg.xe) / .22, t0 = start + dur + .05; ch.ev.push({ t: t0, k: 'move', x0: rg.xe, x1: fx, t1: t0 + wd }); ch.x = fx; dur += wd + .05; for (let tt = t0 + .05, k = 0; tt < t0 + wd - .05; tt += .3, k++) sfx.push({ t: st0 + tt, n: 'crunch', v: .45 * (k % 2 ? .85 : 1) }); } } }
           if (AUTO_SFX[d] && step.sfx !== false) sfx.push({ t: st0 + s0 + (d === 'fall' ? .3 : d === 'clap' ? 0 : d === 'kick' ? .45 : d === 'throw' ? .45 : .05), n: AUTO_SFX[d], rep: d === 'clap' ? 4 : d === 'stomp' ? 3 : d === 'eat' ? 3 : 1, gap: d === 'stomp' ? .35 : d === 'eat' ? .5 : .22 });

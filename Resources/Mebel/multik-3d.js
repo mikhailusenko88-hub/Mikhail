@@ -3079,7 +3079,7 @@ function lightBase(type, time) { // свет всегда почти белый:
 // трое и больше — не строем на линейке, а полукругом, как компания вокруг дела: середина отступает от зрителя, крайние остаются на месте (никто не вылезает из кадра).
 // Чем больше компания, тем глубже полукруг. Всё плавно: входящий «включается» по мере захода в кадр (вес w), без скачков у остальных.
 function arcOf(S, lib, hugF) { let n = 0, a = 9, b = -9;
-  for (const id in S) { const st = S[id]; if (!st || !st.vis || !lib.characters[id] || (hugF && hugF[id])) continue; const w = clamp(Math.min(st.x + .02, 1.02 - st.x) / .15, 0, 1); if (!(w > 0)) continue;
+  for (const id in S) { const st = S[id]; if (!st || !st.vis || !lib.characters[id] || (hugF && hugF[id]) || (st.z || 0) > .3) continue; const w = clamp(Math.min(st.x + .02, 1.02 - st.x) / .15, 0, 1); if (!(w > 0)) continue;
     n += w; const pen = (1 - w) * .45; a = Math.min(a, st.x + pen); b = Math.max(b, st.x - pen); }
   const kd = MK3D.ARC_DEPTH != null ? MK3D.ARC_DEPTH : 1, k = kd * (n <= 2 ? 0 : n <= 3 ? .55 * (n - 2) : n <= 4 ? .55 + .15 * (n - 3) : n <= 5 ? .7 + .15 * (n - 4) : .85) * clamp((b - a - .2) / .1, 0, 1);   /* трое — 0,55 м, четверо — 0,7, пятеро и больше — 0,85: глубже — середина мельчит */
   return k > 0 ? { mid: (a + b) / 2, half: (b - a) / 2, k } : null; }
@@ -3116,7 +3116,7 @@ function placeSled(m, x, z, yaw, floor, s) { const y = floor ? floor(x, z) : 0, 
 /** Насколько отодвинуть назад большую вещь (ёлку, дерево — big > 1,5): середина компании стоит до 0,85 м в глубине, сам герой ~0,4 м — ветки (полуширина кроны) должны кончаться за ним. */
 function decorBack(m, big) { if (m.userData.rad == null) { const s0 = m.scale.x; m.scale.setScalar(1); m.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(m); m.userData.rad = Math.max(b.max.x - b.min.x, b.max.z - b.min.z) / 2; m.scale.setScalar(s0); }
   return Math.max(1.9, 1.45 + m.userData.rad * big); }
-function arcDz(A, st) { if (!A || !st) return 0; const u = Math.min(1, Math.abs(st.x - A.mid) / A.half); return -A.k * (1 - u * u); }   /* глубина героя на полукруге, м: 0 у крайних, −k в середине */
+function arcDz(A, st) { if (!A || !st || (st.z || 0) > .3) return 0; const u = Math.min(1, Math.abs(st.x - A.mid) / A.half); return -A.k * (1 - u * u); }   /* глубина героя на полукруге, м: 0 у крайних, −k в середине */
 // средний план «по промежуткам»: края кадра ставим между героями — сдвигом вбок и расстоянием камеры (0,8…1,24 от обычного), чтобы сосед был либо целиком в кадре,
 // либо целиком за ним, а не половиной у края. Решение одно на весь план (по его началу, середине и концу), поэтому камера внутри плана не дёргается.
 function mediumFit(c, id, seg, lib, zk, cl) {   /* cl — крупный план (25.11): то же, но камера ближе (6,4 радиуса головы) и сдвиг не больше трети кадра — соседа у края не режем пополам (39-я 0:13: Рон виден на 41 %) */
