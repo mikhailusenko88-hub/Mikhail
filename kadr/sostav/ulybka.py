@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage
 import sys; sys.path.insert(0, '/home/claude/cov/covers')
-import rot
+import rot, rot2
 EXP = {'Топа': .26, 'Филя': .46, 'Рон': .32, 'Пик': .38, 'Барсик': .33}   # где рот по высоте фигуры (доля от макушки)
 def find_mouth(src, who=None):
     """открытый рот «О»: тёмно-красная компактная область; из нескольких — ближняя к обычному месту рта у этого героя"""
@@ -40,7 +40,11 @@ def smile(src, out, wide=1.0, k=None):
     if not m or m['area'] < 30: Image.open(src).save(out); return None
     w = m['x1'] - m['x0'] + 1; h = m['y1'] - m['y0'] + 1; cxm = (m['x0'] + m['x1']) / 2; cym = (m['y0'] + m['y1']) / 2
     sz = max(w * 1.1, h * 1.3, m['H'] * .040) * wide
-    half = sz * 1.05; lx, rx = cxm - half, cxm + half
-    ly = ry = cym - sz * .30; cy = cym - sz * .05; by = cym + sz * .85
-    rot.mouth(src, out, lx, ly, rx, ry, cy, by)
-    return m
+    # ошейник/шарф под ртом: ярко-красное (Рон) — низ рта выше него
+    a = np.asarray(Image.open(src).convert('RGBA')).astype(int); r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    col = (r > 170) & (g < 90) & (b < 90) & (al > 200); xs0, xs1 = int(cxm - sz), int(cxm + sz); cl = None
+    for yy in range(int(m['y0']), min(a.shape[0], int(m['y1'] + sz * 2))):
+        if col[yy, max(0, xs0):xs1].sum() > sz * .5: cl = yy; break
+    ytop = m['y0'] - h * .10
+    rot2.mouth(src, out, cxm, ytop, sz * 1.05, max(h * 1.25, sz * .95), clamp_y=cl)
+    return dict(m, collar=cl)

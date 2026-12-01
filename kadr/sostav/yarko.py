@@ -2,8 +2,8 @@
 # снег белый с голубыми тенями, без тёплой дымки; герои ярче и сочнее. Claude, 02.12.2026
 from stil30 import *
 from PIL import Image, ImageEnhance, ImageDraw, ImageFilter
-def bright_scene(el, key='winter_day', zoom=(0.5, 0.42, 1.0), sky=True, sun=(.80, .10)):
-    cv = A.background({"bg": bgf(el, key), "bg_zoom": list(zoom), "blur": .4, "sat": 1.45, "bri": 1.06, "con": 1.10}, el)
+def bright_scene(el, key='winter_day', zoom=(0.5, 0.42, 1.0), sky=True, sun=(.80, .10), blur=.4):
+    cv = A.background({"bg": bgf(el, key), "bg_zoom": list(zoom), "blur": blur, "sat": 1.45, "bri": 1.06, "con": 1.10}, el)
     if sky:
         L = A.layer(); d = ImageDraw.Draw(L); H0 = int(BH * .40)
         for y in range(0, H0, 3):
@@ -22,3 +22,19 @@ def bright_scene(el, key='winter_day', zoom=(0.5, 0.42, 1.0), sky=True, sun=(.80
 def pop(im, bri=1.10, sat=1.18, con=1.06):
     rgb = im.convert('RGB'); rgb = ImageEnhance.Brightness(rgb).enhance(bri); rgb = ImageEnhance.Color(rgb).enhance(sat); rgb = ImageEnhance.Contrast(rgb).enhance(con)
     return Image.merge('RGBA', (*rgb.split(), im.split()[3]))
+
+def bloom(cv, thr=200, k=.35, r=18):
+    """мягкое свечение светлых мест — «киношный» свет, как на постерах Pixar/Disney"""
+    rgb = cv.convert('RGB'); hi = rgb.point(lambda v: 0 if v < thr else int((v - thr) * 255 / (255 - thr)))
+    g = hi.filter(ImageFilter.GaussianBlur(r * S)); from PIL import ImageChops
+    out = ImageChops.screen(rgb, g.point(lambda v: int(v * k))); cv.paste(out.convert('RGBA'))
+def defringe(im, px=1):
+    """убрать светлую кайму вырезки (ореол вокруг героя)"""
+    a = im.split()[3].filter(ImageFilter.MinFilter(2 * px + 1)); im = im.copy(); im.putalpha(a); return im
+def flurries(cv, n=40, seed=2):
+    """крупные размытые снежинки на переднем плане — глубина кадра"""
+    import random; rnd = random.Random(seed); L = A.layer(); d = ImageDraw.Draw(L)
+    for i in range(n):
+        x = rnd.uniform(0, BW); y = rnd.uniform(0, BH * .62); r = S * rnd.uniform(4, 11)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, rnd.randint(120, 200)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(3 * S)))
