@@ -262,11 +262,15 @@ if SOFT and BG == "bokeh":
     er.inputs["Strength"].default_value = float(A.get("rem", "60"))
     ntr.links.new(er.outputs[0], ntr.nodes["Material Output"].inputs["Surface"])
     rme.materials.append(rmat)
-    for i in range(int(A.get("nrk", "90"))):
+    for i in range(int(A.get("nrk", "140"))):
         o = bpy.data.objects.new(f"rk{i}", rme)
         sc.collection.objects.link(o)
-        o.location = (rng_r.uniform(-1.6, 1.6), rng_r.uniform(-3.2, -1.3), rng_r.uniform(0.15, 1.8))
-        o.scale = [rng_r.uniform(0.008, 0.016)] * 3
+        while True:                              # огоньки и сбоку, и сверху — в выпуклом шаре они разойдутся по всей лицевой стороне; в кадр не попадают
+            x_, y_, z_ = rng_r.uniform(-2.6, 2.6), rng_r.uniform(-2.6, -0.2), rng_r.uniform(0.05, 2.6)
+            if y_ < -0.9 or abs(x_) > 0.7 or z_ > 1.0:
+                break
+        o.location = (x_, y_, z_)
+        o.scale = [rng_r.uniform(0.012, 0.026)] * 3
         o.visible_camera = False
         o.visible_diffuse = False
         o.visible_shadow = False
