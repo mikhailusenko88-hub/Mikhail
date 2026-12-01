@@ -1,106 +1,121 @@
-k42b_000_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите на часы! Ещё рано. А небо уж+е темнеет!
-k42r_001_ref | edge:ru-RU-SvetlanaNeural | Ух! Ещё разочек! Пока светло!
-k42f_002_ref | edge:ru-RU-SvetlanaNeural | Мы же только пообедали! А уж+е вечер!
-k42r_003_ref | edge:ru-RU-SvetlanaNeural | С+олнышко, подожди! Мы ещё не накатались!
-k42r_008_ref | edge:ru-RU-SvetlanaNeural | Не допрыгнул. А с+олнце уж+е совсем низко.
-k42b_009_ref | edge:ru-RU-SvetlanaNeural | Почему зимой так рано темнеет? Вот это загадка!
-k42t_010_ref | edge:ru-RU-SvetlanaNeural | Ой! Внизу уж+е совсем темно!
-k42r_011_ref | edge:ru-RU-SvetlanaNeural | Уж+е ночь! А мы даже не поужинали!
-k42f_012_ref | edge:ru-RU-SvetlanaNeural | Может, с+олнце устало? И легло спать пораньше?
-k42t_014_ref | edge:ru-RU-SvetlanaNeural | Как я после каши!
-k42r_018_ref | edge:ru-RU-SvetlanaNeural | Я знаю! С+олнце замёрзло! И убежало греться!
-k42p_019_ref | edge:ru-RU-SvetlanaNeural | С+олнце не мёрзнет, Рон. Оно горячее-горячее.
-k42t_020_ref | edge:ru-RU-SvetlanaNeural | Тогда, может, часы сломались?
-k42r_021_ref | edge:ru-RU-SvetlanaNeural | Тик-так. Тик-так. Часы идут!
-k42p_022_ref | edge:ru-RU-SvetlanaNeural | Часы не спешат. Это день стал короче.
-k42b_023_ref | edge:ru-RU-SvetlanaNeural | Короче? Как хвостик у Рона?
-k42r_024_ref | edge:ru-RU-SvetlanaNeural | Эй! Мой хвостик не короткий!
-k42p_030_ref | edge:ru-RU-SvetlanaNeural | Давайте завтра след+ить за с+олнцем. С самого утра!
-k42r_031_ref | edge:ru-RU-SvetlanaNeural | Будильник звенит. Уж+е утро?
-k42r_032_ref | edge:ru-RU-SvetlanaNeural | А за окном ещё ночь! Темно!
-k42b_033_ref | edge:ru-RU-SvetlanaNeural | Часы говорят: пора вставать. А с+олнце ещё спит.
-k42t_034_ref | edge:ru-RU-SvetlanaNeural | Тогда и я ещё посплю…
-k42p_038_ref | edge:ru-RU-SvetlanaNeural | Вставайте! Скоро с+олнце выйдет. Б+удем за ним след+ить!
-k42p_039_ref | edge:ru-RU-SvetlanaNeural | Вот и с+олнце! Оно вышло совсем низко.
-k42r_040_ref | edge:ru-RU-SvetlanaNeural | Низко-низко! Почти на земле!
-k42f_041_ref | edge:ru-RU-SvetlanaNeural | А летом оно поднималось высоко-высоко. Над самой головой!
-k42t_042_ref | edge:ru-RU-SvetlanaNeural | Утром с+олнце тут. Запомним!
-k42r_043_ref | edge:ru-RU-SvetlanaNeural | А я буду смотреть прямо на с+олнце! Чтобы не убежало!
-k42b_044_ref | edge:ru-RU-SvetlanaNeural | Нет, Рон! На с+олнце смотреть нельзя. Глазам больно!
-k42r_046_ref | edge:ru-RU-SvetlanaNeural | Тогда я буду слушать с+олнце!
-k42f_053_ref | edge:ru-RU-SvetlanaNeural | С+олнце не тикает, Рон!
-k42r_055_ref | edge:ru-RU-SvetlanaNeural | А я слышу! Это Топа хрустит снегом!
-k42p_061_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте на горку. Днём посмотрим ещё раз.
-k42f_062_ref | edge:ru-RU-SvetlanaNeural | Ура! Вдвоём веселее!
-k42t_063_ref | edge:ru-RU-SvetlanaNeural | Уж+е день. А с+олнце всё равно низко.
-k42p_064_ref | edge:ru-RU-SvetlanaNeural | Днём оно выше всего. Выше уж+е не поднимется.
-k42r_065_ref | edge:ru-RU-SvetlanaNeural | Это самое высокое? Летом оно было высоко-высоко!
-k42r_067_ref | edge:ru-RU-SvetlanaNeural | Даже я прыгаю выше!
-k42b_072_ref | edge:ru-RU-SvetlanaNeural | Значит, зимой с+олнце ходит низко. А летом высоко.
-k42t_073_ref | edge:ru-RU-SvetlanaNeural | И вечером опять спрячется за горку. Рано-рано.
-k42r_074_ref | edge:ru-RU-SvetlanaNeural | Я быстрее с+олнца! Я уж+е внизу!
-k42p_080_ref | edge:ru-RU-SvetlanaNeural | Ух! Ветер в ушах!
-k42p_081_ref | edge:ru-RU-SvetlanaNeural | Пойдёмте греться. Я покажу секрет с фонариком.
-k42b_082_ref | edge:ru-RU-SvetlanaNeural | Чай горячий. Пейте потихоньку.
-k42f_083_ref | edge:ru-RU-SvetlanaNeural | Тёплый! А на +улице мороз.
-k42t_084_ref | edge:ru-RU-SvetlanaNeural | Может, это мороз укорачивает день? Откусывает по кусочку!
-k42r_086_ref | edge:ru-RU-SvetlanaNeural | Как я печенье!
-k42p_091_ref | edge:ru-RU-SvetlanaNeural | Нет, Топа. Мороз тут ни при чём. Всё дело в с+олнце.
-k42r_092_ref | edge:ru-RU-SvetlanaNeural | Может, с+олнце зимой ленится? Встаёт поздно, ложится рано?
-k42b_094_ref | edge:ru-RU-SvetlanaNeural | Совсем как Топа!
-k42t_095_ref | edge:ru-RU-SvetlanaNeural | Я не ленюсь. Я просто люблю поспать.
-k42f_101_ref | edge:ru-RU-SvetlanaNeural | А зимой и мне хочется поспать подольше.
-k42b_102_ref | edge:ru-RU-SvetlanaNeural | Потому что за окном темно. Как будто всё время вечер.
-k42p_103_ref | edge:ru-RU-SvetlanaNeural | Мне нужен фонарик. И Рон.
-k42r_104_ref | edge:ru-RU-SvetlanaNeural | Я? А зачем я?
-k42p_105_ref | edge:ru-RU-SvetlanaNeural | Ты будешь Землёй. Пойдёмте в комнату!
-k42p_106_ref | edge:ru-RU-SvetlanaNeural | Фонарик — это с+олнце. А Рон — наша Земля.
-k42p_107_ref | edge:ru-RU-SvetlanaNeural | Рон, покружись. Земля всё время кружится.
-k42r_108_ref | edge:ru-RU-SvetlanaNeural | Ой! Фонарик то спереди, то сзади!
-k42p_109_ref | edge:ru-RU-SvetlanaNeural | Да! Где фонарик светит — там день. А за спиной — ночь.
-k42b_110_ref | edge:ru-RU-SvetlanaNeural | Значит, день и ночь бывают, потому что Земля кружится!
-k42r_111_ref | edge:ru-RU-SvetlanaNeural | Ой. У меня голова закружилась.
-k42t_115_ref | edge:ru-RU-SvetlanaNeural | А если у нас день, что на другой стороне Земл+и?
-k42p_116_ref | edge:ru-RU-SvetlanaNeural | Там сейчас ночь. Там малыши спят.
-k42r_117_ref | edge:ru-RU-SvetlanaNeural | Тогда говорим тихо. Чтобы их не разбудить!
-k42f_122_ref | edge:ru-RU-SvetlanaNeural | А почему зимой день короткий? Земля кружится быстрее?
-k42p_123_ref | edge:ru-RU-SvetlanaNeural | Нет. Земля кружится так же. Сейчас нарисую.
-k42p_124_ref | edge:ru-RU-SvetlanaNeural | На картинке дорожка с+олнца летом. Длинная и высокая.
-k42p_125_ref | edge:ru-RU-SvetlanaNeural | А это дорожка зимой. Короткая и низкая.
-k42p_126_ref | edge:ru-RU-SvetlanaNeural | Зимой наша сторона Земл+и чуть отвернулась от с+олнца. Поэтому оно ходит низко.
-k42p_127_ref | edge:ru-RU-SvetlanaNeural | Встаёт поздно, проходит маленький кусочек неба — и уж+е садится.
-k42t_128_ref | edge:ru-RU-SvetlanaNeural | Короткая дорожка — короткий день!
-k42p_129_ref | edge:ru-RU-SvetlanaNeural | Да! А летом дорожка длинная. Поэтому летом светло до самой ночи.
-k42r_130_ref | edge:ru-RU-SvetlanaNeural | Значит, с+олнце не ленится! Оно просто зимой ходит короче!
-k42b_131_ref | edge:ru-RU-SvetlanaNeural | А ночь зимой длинная-длинная.
-k42f_132_ref | edge:ru-RU-SvetlanaNeural | Зат+о ночью можно долго смотреть на небо!
-k42b_133_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, ещё рано. А с+олнце уж+е садится.
-k42t_134_ref | edge:ru-RU-SvetlanaNeural | Короткая дорожка кончилась.
-k42r_135_ref | edge:ru-RU-SvetlanaNeural | Подожди, с+олнце! Я тебе помашу!
-k42r_136_ref | edge:ru-RU-SvetlanaNeural | Пока, с+олнышко! До завтра!
-k42f_137_ref | edge:ru-RU-SvetlanaNeural | А завтра день будет ещё короче?
-k42p_138_ref | edge:ru-RU-SvetlanaNeural | Чуть-чуть. В конце декабря будет самая длинная ночь. А после неё дни начнут расти.
-k42r_139_ref | edge:ru-RU-SvetlanaNeural | Дни растут? Как цветы?
-k42p_140_ref | edge:ru-RU-SvetlanaNeural | Да! Каждый день по капельке. А летом снова б+удем гулять до самой ночи!
-k42b_141_ref | edge:ru-RU-SvetlanaNeural | Ура!
-k42t_142_ref | edge:ru-RU-SvetlanaNeural | Ура!
-k42r_143_ref | edge:ru-RU-SvetlanaNeural | Ура!
-k42f_144_ref | edge:ru-RU-SvetlanaNeural | Ура!
-k42p_145_ref | edge:ru-RU-SvetlanaNeural | Ура!
-k42t_146_ref | edge:ru-RU-SvetlanaNeural | Пока катились, стало ещё темнее!
-k42r_148_ref | edge:ru-RU-SvetlanaNeural | Последний разок! Пока не стемнело!
-k42f_149_ref | edge:ru-RU-SvetlanaNeural | Зимой ночь длинная. Но мне не страшно. У Пика фонарик!
-k42t_150_ref | edge:ru-RU-SvetlanaNeural | И снег ночью блестит. Красиво!
-k42b_151_ref | edge:ru-RU-SvetlanaNeural | Длинная ночь — значит, долго можно смотреть на небо.
-k42r_152_ref | edge:ru-RU-SvetlanaNeural | А я буду спать долго-долго! Зимой можно!
-k42r_158_ref | edge:ru-RU-SvetlanaNeural | Ночь длинная. Значит, в этот раз я насчитаю больше!
-k42f_160_ref | edge:ru-RU-SvetlanaNeural | Только не сбейся, Рон!
-k42t_161_ref | edge:ru-RU-SvetlanaNeural | Холодно! Пойдёмте домой.
-k42p_162_ref | edge:ru-RU-SvetlanaNeural | Зимой с+олнце ходит низко и по короткой дорожке. Поэтому темнеет рано.
-k42r_163_ref | edge:ru-RU-SvetlanaNeural | А я запишу: с+олнце не ленится! Оно просто зимой меньше гуляет!
-k42f_166_ref | edge:ru-RU-SvetlanaNeural | А ещё Земля всё время кружится. Как Рон!
-k42r_167_ref | edge:ru-RU-SvetlanaNeural | Только у Земл+и голова не кружится.
-k42t_172_ref | edge:ru-RU-SvetlanaNeural | Ночь длинная. Буду спать долго-долго.
-k42f_173_ref | edge:ru-RU-SvetlanaNeural | А куда зимой прячутся бабочки? Летом их было много. А сейчас ни одной!
-k42b_174_ref | edge:ru-RU-SvetlanaNeural | Вот это загадка! Завтра узнаем!
-k42p_175_ref | edge:ru-RU-SvetlanaNeural | Т+ише. Топа уж+е спит.
+k44t_001_ref | edge:ru-RU-SvetlanaNeural | Ой! Слышите? Снег скрипит!
+k44r_004_ref | edge:ru-RU-SvetlanaNeural | Скрип-скрип! Снег поёт!
+k44f_008_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, вот снежинка! Такая маленькая. А скрипит?
+k44b_009_ref | edge:ru-RU-SvetlanaNeural | Почему снег скрипит? Вот это загадка!
+k44p_010_ref | edge:ru-RU-SvetlanaNeural | Давайте разгадаем! У кого есть догадки?
+k44p_011_ref | edge:ru-RU-SvetlanaNeural | А вы как думаете, ребята? Почему он скрипит?
+k44r_012_ref | edge:ru-RU-SvetlanaNeural | Я знаю! Под снегом кто-то сидит! И пищит!
+k44t_013_ref | edge:ru-RU-SvetlanaNeural | А может, это мои лапы скрипят? Они у меня большие.
+k44f_014_ref | edge:ru-RU-SvetlanaNeural | А может, снежинки ломаются? Хрусь — и скрип!
+k44p_015_ref | edge:ru-RU-SvetlanaNeural | Три догадки! Проверим каждую. Сначала догадку Рона!
+k44r_016_ref | edge:ru-RU-SvetlanaNeural | Копаю-копаю! Эй, кто там пищит? Выходи!
+k44p_018_ref | edge:ru-RU-SvetlanaNeural | Рон, пищать тут умею только я! А я не под снегом!
+k44r_024_ref | edge:ru-RU-SvetlanaNeural | Тут никого нет. Только снег и снег.
+k44b_025_ref | edge:ru-RU-SvetlanaNeural | Одна догадка не подошла. Теперь — лапы Топы!
+k44t_026_ref | edge:ru-RU-SvetlanaNeural | Проверим д+ома! Там сн+ега нет.
+k44t_028_ref | edge:ru-RU-SvetlanaNeural | Топ-топ! Слышите? Лапы не скрипят!
+k44r_031_ref | edge:ru-RU-SvetlanaNeural | И мои не скрипят! Только топают!
+k44f_032_ref | edge:ru-RU-SvetlanaNeural | Пол не скрипит. И лапы не скрипят.
+k44b_033_ref | edge:ru-RU-SvetlanaNeural | Значит, скрипят не лапы. Скрипит снег!
+k44t_034_ref | edge:ru-RU-SvetlanaNeural | Мои лапы просто большие. Но тихие.
+k44f_040_ref | edge:ru-RU-SvetlanaNeural | Ой! Карман мокрый. Она растаяла!
+k44r_041_ref | edge:ru-RU-SvetlanaNeural | Значит, снежинки любят мороз?
+k44p_042_ref | edge:ru-RU-SvetlanaNeural | Любят. И вот что странно. Снег скрипит не всегда.
+k44b_043_ref | edge:ru-RU-SvetlanaNeural | Как это не всегда?
+k44p_044_ref | edge:ru-RU-SvetlanaNeural | Вчера днём было тепло. И снег молчал.
+k44t_045_ref | edge:ru-RU-SvetlanaNeural | Правда! Я топал, а скрипа не было.
+k44p_046_ref | edge:ru-RU-SvetlanaNeural | Завтра обещают оттепель. Проверим, скрипит ли снег в тепло!
+k44r_047_ref | edge:ru-RU-SvetlanaNeural | А я пока потренируюсь топать!
+k44t_056_ref | edge:ru-RU-SvetlanaNeural | Тихо! Снег не скрипит!
+k44r_057_ref | edge:ru-RU-SvetlanaNeural | Совсем тихо. Снег сломался?
+k44f_060_ref | edge:ru-RU-SvetlanaNeural | Снег мокрый. И липкий. Лапы мокрые!
+k44b_061_ref | edge:ru-RU-SvetlanaNeural | Из липкого сн+ега хорошо лепить снеговика!
+k44t_062_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, вот наш снеговик! Сам лепится!
+k44f_063_ref | edge:ru-RU-SvetlanaNeural | Снеговик, а ты скрипишь?
+k44r_065_ref | edge:ru-RU-SvetlanaNeural | Он молчит! Он из тёплого сн+ега!
+k44r_071_ref | edge:ru-RU-SvetlanaNeural | Плюх! Мокро, как в луже!
+k44t_077_ref | edge:ru-RU-SvetlanaNeural | Поймал! Снежок мокрый и тяжёлый!
+k44p_078_ref | edge:ru-RU-SvetlanaNeural | В тепло снег липкий. Снежки крепкие, а снеговик лепится сам.
+k44r_079_ref | edge:ru-RU-SvetlanaNeural | Топа, топни ещё раз! Вдруг заскрипит?
+k44t_081_ref | edge:ru-RU-SvetlanaNeural | Бух! Только бух. Никакого скрипа.
+k44p_082_ref | edge:ru-RU-SvetlanaNeural | Запомним. Тепло — и снег молчит.
+k44b_083_ref | edge:ru-RU-SvetlanaNeural | А вечером мороз. Что будет вечером?
+k44p_084_ref | edge:ru-RU-SvetlanaNeural | Вечером и узнаем. А пока — греться!
+k44f_085_ref | edge:ru-RU-SvetlanaNeural | Лапы мокрые! Скорее пить чай!
+k44b_086_ref | edge:ru-RU-SvetlanaNeural | Чай горячий! Греемся.
+k44t_087_ref | edge:ru-RU-SvetlanaNeural | Ух, тепло. Лапы сохнут.
+k44r_088_ref | edge:ru-RU-SvetlanaNeural | Хрум-хрум! Печенье хрустит!
+k44p_089_ref | edge:ru-RU-SvetlanaNeural | А почему оно хрустит, Рон?
+k44r_090_ref | edge:ru-RU-SvetlanaNeural | Потому что вкусное!
+k44p_095_ref | edge:ru-RU-SvetlanaNeural | Печенье хрустит, когда ломается. Хрусь — и треснуло.
+k44f_096_ref | edge:ru-RU-SvetlanaNeural | Это как моя догадка! Снежинки тоже ломаются!
+k44r_097_ref | edge:ru-RU-SvetlanaNeural | А снег можно съесть? Он тоже хрустит?
+k44p_098_ref | edge:ru-RU-SvetlanaNeural | Нет, Рон! Снег есть нельзя. Он холодный и грязный.
+k44b_099_ref | edge:ru-RU-SvetlanaNeural | Снег — для игры. А печенье — для чая.
+k44r_101_ref | edge:ru-RU-SvetlanaNeural | Тогда я доем печенье!
+k44p_107_ref | edge:ru-RU-SvetlanaNeural | Вечером проверим догадку Фили. Возьмём лупу.
+k44t_110_ref | edge:ru-RU-SvetlanaNeural | Скрипит! Скрип вернулся!
+k44r_112_ref | edge:ru-RU-SvetlanaNeural | Мороз пришёл — и скрип пришёл!
+k44b_113_ref | edge:ru-RU-SvetlanaNeural | Значит, скрип и мороз — друзья?
+k44f_114_ref | edge:ru-RU-SvetlanaNeural | Поймал! Пик, посмотри в лупу!
+k44p_115_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, вот снежинка. У неё тонкие лучики. Как стёклышки.
+k44f_116_ref | edge:ru-RU-SvetlanaNeural | Твёрдые?
+k44p_117_ref | edge:ru-RU-SvetlanaNeural | На морозе снежинки твёрдые и хрупкие. Как печенье.
+k44p_118_ref | edge:ru-RU-SvetlanaNeural | Мы наступаем на снег. А лучики снежинок ломаются. Хрусь!
+k44f_119_ref | edge:ru-RU-SvetlanaNeural | Я угадал! Снежинки ломаются!
+k44p_120_ref | edge:ru-RU-SvetlanaNeural | Угадал! Одна снежинка хрустит совсем тихо. Никто не услышит.
+k44p_121_ref | edge:ru-RU-SvetlanaNeural | Но под лапой их очень-очень много. Тысячи!
+k44b_122_ref | edge:ru-RU-SvetlanaNeural | Тысячи маленьких «хрусь» вместе — это скрип?
+k44p_123_ref | edge:ru-RU-SvetlanaNeural | Да! Вот и выходит: скрип-скрип!
+k44t_125_ref | edge:ru-RU-SvetlanaNeural | Простите, снежинки. Я не нарочно.
+k44f_131_ref | edge:ru-RU-SvetlanaNeural | Я иду тихонько. А снег всё равно скрипит!
+k44p_132_ref | edge:ru-RU-SvetlanaNeural | Даже под лёгкой лапкой снежинки ломаются. Только скрип потише.
+k44b_133_ref | edge:ru-RU-SvetlanaNeural | А почему днём снег молчал?
+k44p_134_ref | edge:ru-RU-SvetlanaNeural | Днём было тепло. Снежинки стали мокрые и мягкие.
+k44p_135_ref | edge:ru-RU-SvetlanaNeural | Мягкие лучики не ломаются. Они слипаются. Поэтому тихо.
+k44f_136_ref | edge:ru-RU-SvetlanaNeural | Поэтому и снеговик лепился!
+k44p_137_ref | edge:ru-RU-SvetlanaNeural | Верно! Липкий снег — для снеговика. Сухой снег — для скрипа.
+k44r_138_ref | edge:ru-RU-SvetlanaNeural | Значит, снег — как печенье! Сухое хрустит, а мокрое нет!
+k44r_144_ref | edge:ru-RU-SvetlanaNeural | Санки тоже скрипят! Вжух — скрип!
+k44f_145_ref | edge:ru-RU-SvetlanaNeural | Под санками снежинки тоже ломаются!
+k44b_146_ref | edge:ru-RU-SvetlanaNeural | А в сильный мороз снег скрипит громче?
+k44p_147_ref | edge:ru-RU-SvetlanaNeural | Громче! Чем сильнее мороз, тем снежинки твёрже. И скрип громче.
+k44p_148_ref | edge:ru-RU-SvetlanaNeural | А в лёгкий мороз скрип тихий.
+k44r_149_ref | edge:ru-RU-SvetlanaNeural | Тогда я буду скрипом+ер! Скажу, какой мороз!
+k44r_151_ref | edge:ru-RU-SvetlanaNeural | Скрип громкий. Мороз сильный! Шарфы надеть!
+k44t_157_ref | edge:ru-RU-SvetlanaNeural | А если тихо, что тогда?
+k44r_158_ref | edge:ru-RU-SvetlanaNeural | Тогда оттепель. И лепим снеговика!
+k44b_159_ref | edge:ru-RU-SvetlanaNeural | Рон, ты наш лучший скрипом+ер!
+k44r_160_ref | edge:ru-RU-SvetlanaNeural | Я стараюсь.
+k44t_161_ref | edge:ru-RU-SvetlanaNeural | А давайте играть! Угадай по скрипу, кто идёт!
+k44b_162_ref | edge:ru-RU-SvetlanaNeural | Чур, я угадываю!
+k44b_163_ref | edge:ru-RU-SvetlanaNeural | Скрип громкий и медленный. Это Топа!
+k44t_164_ref | edge:ru-RU-SvetlanaNeural | Угадал!
+k44b_165_ref | edge:ru-RU-SvetlanaNeural | Тихо-тихо. Почти не слышно. Это Пик! Пик маленький и лёгкий.
+k44p_167_ref | edge:ru-RU-SvetlanaNeural | Угадал!
+k44b_169_ref | edge:ru-RU-SvetlanaNeural | Скрип-скрип-скрип! Быстро и громко! Это Рон!
+k44r_170_ref | edge:ru-RU-SvetlanaNeural | Как ты узнал?
+k44b_171_ref | edge:ru-RU-SvetlanaNeural | Ты всегда бегаешь, Рон!
+k44b_177_ref | edge:ru-RU-SvetlanaNeural | Ух! Скрипучая горка!
+k44f_183_ref | edge:ru-RU-SvetlanaNeural | А птичкам на морозе тоже слышно, как снег скрипит?
+k44p_184_ref | edge:ru-RU-SvetlanaNeural | Конечно. И лисе слышно, и зайцу. Зимой в лесу тихо. Скрип далеко слышно.
+k44f_185_ref | edge:ru-RU-SvetlanaNeural | Ой! Значит, зайцу надо ходить тихо-тихо?
+k44p_186_ref | edge:ru-RU-SvetlanaNeural | Да. Зайцы ходят мягко. У них лапы пушистые.
+k44f_187_ref | edge:ru-RU-SvetlanaNeural | Как у меня!
+k44b_193_ref | edge:ru-RU-SvetlanaNeural | Нарисую снежинку. С тонкими лучиками.
+k44t_194_ref | edge:ru-RU-SvetlanaNeural | Давайте вспомним, что мы узнали.
+k44p_195_ref | edge:ru-RU-SvetlanaNeural | На морозе снежинки твёрдые и хрупкие.
+k44f_196_ref | edge:ru-RU-SvetlanaNeural | Мы наступаем — лучики ломаются. Хрусь!
+k44t_197_ref | edge:ru-RU-SvetlanaNeural | Тысячи хрусь вместе — скрип-скрип!
+k44b_198_ref | edge:ru-RU-SvetlanaNeural | А в оттепель снежинки мокрые. Они не ломаются, а слипаются. И снег молчит.
+k44r_199_ref | edge:ru-RU-SvetlanaNeural | А ещё снег нельзя есть! Даже если хрустит!
+k44p_205_ref | edge:ru-RU-SvetlanaNeural | Ребята, послушайте завтра, как скрипит снег у вас во дворе.
+k44t_206_ref | edge:ru-RU-SvetlanaNeural | А ещё поиграйте в нашу игру. Угадай по скрипу, кто идёт!
+k44f_207_ref | edge:ru-RU-SvetlanaNeural | Скрипит — значит, мороз. Молчит — значит, тепло.
+k44r_208_ref | edge:ru-RU-SvetlanaNeural | И шарф не забудьте!
+k44t_211_ref | edge:ru-RU-SvetlanaNeural | Скрип-скрип! Мороз!
+k44r_212_ref | edge:ru-RU-SvetlanaNeural | Скрип-скрип! Мороз!
+k44r_214_ref | edge:ru-RU-SvetlanaNeural | У нас целый снежный оркестр!
+k44f_217_ref | edge:ru-RU-SvetlanaNeural | Смотр+ите, вот ёлка! Она зелёная. А берёза голая.
+k44t_218_ref | edge:ru-RU-SvetlanaNeural | И правда. Почему ёлка зимой зелёная?
+k44b_219_ref | edge:ru-RU-SvetlanaNeural | Вот это загадка! Завтра узнаем!
