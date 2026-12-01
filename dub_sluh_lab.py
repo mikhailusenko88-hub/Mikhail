@@ -199,6 +199,43 @@ def main():
                     pieces += [nrm(out0), D.silence(0.4), nrm(out1), D.silence(1.0)]
                 D.log(name, r["i"], row["base"]["mos"], "→", row["pre"]["mos"], "сходство", row["base"]["sim"], "→", row["pre"]["sim"])
         mp3(pieces, f"lab_pre_{LANG}")
+    if WHAT == "native":   # 01.12: свои голоса языка без перекраски — звучит ли «роднее» (уверенность распознавателя в языке), естественнее, различимы ли герои
+        from faster_whisper import WhisperModel
+        wm = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+
+        def lid(a):
+            a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+            _, info = wm.transcribe(a16, beam_size=1)
+            return round(float(info.language_probability) if info.language == LANG else 0.0, 3)
+        NV = {"hi": {"Барсик": ("hf_beta", 1.12), "Филя": ("hf_alpha", 1.15), "Пик": ("hf_alpha", 1.2), "Рон": ("hm_psi", 1.1), "Топа": ("hm_omega", 1.0)}}.get(LANG, {})
+        embs = {"base": {}, "native": {}}
+        for name in ("Барсик", "Рон", "Пик", "Филя", "Топа"):
+            if name not in refs or name not in NV:
+                continue
+            sel = [r for r in rows if r["name"] == name and len(r["text"].split()) >= 3][:6]
+            for r in sel:
+                spec, pre = spec_for(name, r.get("speed") or 1.0)
+                base, _ = make(r["text"], spec, pre, refs[name], f0s[name])
+                v, F = NV[name]
+                src = D.trim(D.source(r["text"], dict(spec, engine="kokoro", voice=v)))
+                nat = D.trim(D.change(src, f0=f0s[name], F=F))
+                row = {"i": r["i"], "name": name, "text": r["text"]}
+                for key, a in (("base", base), ("native", nat)):
+                    row[key] = dict(score(a, r["text"], remb[name]), lid=lid(a))
+                    embs[key].setdefault(name, []).append(D.embed(a))
+                row["src_lid"] = lid(src)
+                res.append(row)
+                if sum(1 for x in res if x["name"] == name) <= 2:
+                    pieces += [nrm(base), D.silence(0.4), nrm(nat), D.silence(1.0)]
+                D.log(name, r["i"], "UTMOS", row["base"]["mos"], "→", row["native"]["mos"], "язык", row["base"]["lid"], "→", row["native"]["lid"], "понято", row["base"]["clear"], "→", row["native"]["clear"])
+        # различимость героев: среднее сходство между РАЗНЫМИ героями (ниже — лучше различимы)
+        def cross(E):
+            ks = list(E)
+            m = [float(np.dot(np.mean(E[a], 0), np.mean(E[b], 0)) / (np.linalg.norm(np.mean(E[a], 0)) * np.linalg.norm(np.mean(E[b], 0))))
+                 for i, a in enumerate(ks) for b in ks[i + 1:]]
+            return round(float(np.mean(m)), 3) if m else None
+        res.append({"cross": {"base": cross(embs["base"]), "native": cross(embs["native"])}})
+        mp3(pieces, f"lab_native_{LANG}")
     json.dump({"what": WHAT, "rows": res, "minutes": round((time.time() - t0) / 60, 1)},
               open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # коротко
@@ -210,6 +247,17 @@ def main():
     elif WHAT == "pik":
         M += [f"- {x['variant']}: UTMOS {x['mos']}, сходство с Пиком {x['sim']}, понято {x['clear']}, подгонка высоты {x['shift']} пт" for x in res if "variant" in x]
         M.append(f"\nПары (lab_pik_*.mp3): {res[-1]['pairs_order']}")
+    elif WHAT == "native":
+        R = [r for r in res if "name" in r]
+        for k in ("base", "native"):
+            M.append(f"- {'как сейчас (перекраска)' if k == 'base' else 'свои голоса языка, без перекраски'}: UTMOS {np.mean([r[k]['mos'] for r in R]):.2f}, понято {np.mean([r[k]['clear'] for r in R]):.1f}, уверенность в языке {np.mean([r[k]['lid'] for r in R]):.2f}, сходство с героем {np.mean([r[k]['sim'] for r in R]):.3f}")
+        M.append(f"- источник до перекраски: уверенность в языке {np.mean([r['src_lid'] for r in R]):.2f}")
+        M.append(f"- различимость героев (сходство между разными, ниже — лучше): {res[-1]['cross']}")
+        for name in ("Барсик", "Рон", "Пик", "Филя", "Топа"):
+            Rn = [r for r in R if r["name"] == name]
+            if Rn:
+                M.append(f"  - {name}: UTMOS {np.mean([r['base']['mos'] for r in Rn]):.2f} → {np.mean([r['native']['mos'] for r in Rn]):.2f}, язык {np.mean([r['base']['lid'] for r in Rn]):.2f} → {np.mean([r['native']['lid'] for r in Rn]):.2f}, понято {np.mean([r['base']['clear'] for r in Rn]):.1f} → {np.mean([r['native']['clear'] for r in Rn]):.1f}")
+        M.append("\nПары: как сейчас → свои голоса языка (lab_native_*.mp3)")
     else:
         for name in ("Филя", "Рон"):
             R = [r for r in res if r["name"] == name]
