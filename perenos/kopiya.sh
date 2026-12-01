@@ -414,7 +414,13 @@ proverka() {
   say "Входы в YouTube — только проверка, что вход живой (ничего не выкладываю)"
   for t in $(find /root /opt -maxdepth 3 -name 'yt_token*.json' -not -path '/root/kz-kopiya/*' 2>/dev/null); do
     nashe "$t" || continue
-    PY=python3; [ -x "$(dirname "$t")/.venv/bin/python" ] && PY="$(dirname "$t")/.venv/bin/python"
+    # Python с библиотеками Google — как ищет сам бот (quotes-bot живёт на .venv от kz-bot, см. deploy_quotes.sh)
+    PY=""
+    for c in "$(dirname "$t")/.venv/bin/python" /root/kz-bot/.venv/bin/python /root/*/.venv/bin/python python3; do
+      { [ -x "$c" ] || command -v "$c" >/dev/null; } || continue
+      "$c" -c "import google.oauth2.credentials, google.auth.transport.requests" 2>/dev/null && { PY=$c; break; }
+    done
+    [ -n "$PY" ] || PY=python3
     r=$("$PY" - "$t" <<'PYEOF' 2>&1 | tail -1 | cut -c1-140
 import json, sys
 from google.oauth2.credentials import Credentials
@@ -434,6 +440,13 @@ PYEOF
       echo "   OK — YouTube отдаёт видео на шведский сервер"
     else
       echo "   НЕ КАЧАЕТ: $(grep -m1 -E 'ERROR|error' "$K/proverka-yt.log" | cut -c1-180)"
+      echo "     yt-dlp $(yt-dlp --version 2>/dev/null) ($(command -v yt-dlp)); deno $(deno --version 2>/dev/null | head -1 | awk '{print $2}') ($(command -v deno || echo нет)); node $(node -v 2>/dev/null || echo нет)"
+      if command -v node >/dev/null && timeout 240 yt-dlp --js-runtimes node -q -f "b[height<=360]" --no-playlist -o /tmp/kzk-yt.mp4 \
+           "https://www.youtube.com/watch?v=fa7knKC0dNs" > "$K/proverka-yt-node.log" 2>&1 && [ -s /tmp/kzk-yt.mp4 ]; then
+        echo "     с node вместо deno качает — дело в deno"
+      else
+        echo "     с node тоже нет: $(grep -m1 -E 'ERROR|error' "$K/proverka-yt-node.log" 2>/dev/null | cut -c1-140)"
+      fi
     fi
     rm -f /tmp/kzk-yt.mp4
   fi
