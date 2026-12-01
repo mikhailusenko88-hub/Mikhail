@@ -223,8 +223,14 @@ if BG == "bokeh":
         o.visible_diffuse = False
 
 
+SOFT = A.get("light") == "soft"                 # круглые мягкие софтбоксы вместо квадратных (в глянцевом шаре квадрат виден «кубиком»)
+
+
 def area(name, loc, rot, size, power, color):
     d = bpy.data.lights.new(name, "AREA")
+    if SOFT:
+        d.shape = "DISK"
+        size *= float(A.get("lsz", "1.8"))
     d.size = size
     d.energy = power * LP
     d.color = color
@@ -239,6 +245,45 @@ def area(name, loc, rot, size, power, color):
 area("top", (0.05, -0.45, 1.45), (math.radians(20), 0, 0), 0.7, 150, (1.0, 0.95, 0.88))
 area("rim", (0.7, 0.55, 0.75), (math.radians(-55), math.radians(35), math.radians(140)), 0.45, 140 * float(A.get("rim", "0.25")), (0.55, 0.7, 1.0))   # в светлой студии rim<1: иначе синее пятно на стене
 area("fill", (-0.9, -0.8, 0.5), (math.radians(70), 0, math.radians(-50)), 0.5, 45, (1.0, 0.8, 0.7))
+if SOFT and BG == "bokeh":
+    # в шаре отражается то, что за камерой: тёплая гирлянда (мелкие огоньки) и мягкий тёплый свет комнаты вместо чёрной пустоты
+    rng_r = np.random.default_rng(int(A.get("rseed", "7")))
+    rme = bpy.data.meshes.new("rk")
+    bmr = bmesh.new()
+    bmesh.ops.create_uvsphere(bmr, u_segments=10, v_segments=6, radius=1.0)
+    bmr.to_mesh(rme)
+    bmr.free()
+    rmat = bpy.data.materials.new("rk")
+    rmat.use_nodes = True
+    ntr = rmat.node_tree
+    ntr.nodes.remove(ntr.nodes["Principled BSDF"])
+    er = ntr.nodes.new("ShaderNodeEmission")
+    er.inputs["Color"].default_value = (1.0, 0.7, 0.35, 1)
+    er.inputs["Strength"].default_value = float(A.get("rem", "60"))
+    ntr.links.new(er.outputs[0], ntr.nodes["Material Output"].inputs["Surface"])
+    rme.materials.append(rmat)
+    for i in range(int(A.get("nrk", "90"))):
+        o = bpy.data.objects.new(f"rk{i}", rme)
+        sc.collection.objects.link(o)
+        o.location = (rng_r.uniform(-1.6, 1.6), rng_r.uniform(-3.2, -1.3), rng_r.uniform(0.15, 1.8))
+        o.scale = [rng_r.uniform(0.008, 0.016)] * 3
+        o.visible_camera = False
+        o.visible_diffuse = False
+        o.visible_shadow = False
+    bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, -3.4, 0.9), rotation=(math.radians(90), 0, 0))
+    room = bpy.context.active_object
+    room.scale = (4.0, 1.8, 1.0)
+    rm2 = bpy.data.materials.new("room")
+    rm2.use_nodes = True
+    nt2 = rm2.node_tree
+    nt2.nodes.remove(nt2.nodes["Principled BSDF"])
+    e2 = nt2.nodes.new("ShaderNodeEmission")
+    e2.inputs["Color"].default_value = (1.0, 0.72, 0.45, 1)
+    e2.inputs["Strength"].default_value = float(A.get("room", "0.35"))
+    nt2.links.new(e2.outputs[0], nt2.nodes["Material Output"].inputs["Surface"])
+    room.data.materials.append(rm2)
+    room.visible_camera = False
+    room.visible_shadow = False
 
 # ---------------------------------------------------------------- физика
 bpy.ops.rigidbody.world_add()
