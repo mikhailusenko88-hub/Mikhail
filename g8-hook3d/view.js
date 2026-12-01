@@ -9,7 +9,7 @@
     soloTxt: ['Правая рука: → газ, ← тормоз', 'Левая рука: Пробел или W — крюк (держать)'],
     duoTxt: ['Игрок 1 (справа): → газ, ← тормоз', 'Игрок 2 (слева): W или Пробел — крюк, S — тянуть'],
     one: 'Один палец', hand: 'Газ и крюк', two: 'Вдвоём', touchAuto: 'Газ сам. Держи палец — крюк, отпусти — летишь', keyAuto: 'Газ сам. Пробел или мышь: держи — крюк, отпусти — летишь',
-    legendAuto: 'Пробел или мышь: держи — крюк, отпусти — летишь', hold: 'ДЕРЖИ', rel: 'ОТПУСТИ!', go: 'Нажми — поехали!', keyHint: 'мышь или Пробел', gasW: 'ГАЗ', space: 'Пробел', x2: '×2', noad: 'Реклама сейчас недоступна', series: 'Серия', opens: 'Откроется за', boing: 'Батут!',
+    legendAuto: 'Пробел или мышь: держи — крюк, отпусти — летишь', hold: 'ДЕРЖИ', rel: 'ОТПУСТИ!', go: 'Нажми — поехали!', keyHint: 'мышь или Пробел', gasW: 'ГАЗ', space: 'Пробел', x2: '×2', noad: 'Реклама сейчас недоступна', adRot: 'Лёжа ролик не загрузился. Поверни телефон вертикально — ролик запустится сам', series: 'Серия', opens: 'Откроется за', boing: 'Батут!',
     phone: 'На телефоне: справа газ и тормоз, слева крюк (вся левая половина экрана)',
     legend: '→ газ   ← тормоз   ·   Пробел / W — крюк', start: 'Играть', p1: 'ИГРОК 1', p2: 'ИГРОК 2',
     hook: 'КРЮК', pull: 'ТЯНИ', fell: 'Упал!', crash: 'Авария!', cp: 'Чекпоинт!', star: 'Звезда!',
@@ -23,7 +23,7 @@
     soloTxt: ['Right hand: → gas, ← brake', 'Left hand: hold Space or W to hook'],
     duoTxt: ['Player 1 (right): → gas, ← brake', 'Player 2 (left): W or Space — hook, S — pull'],
     one: 'One finger', hand: 'Gas & hook', two: '2 players', touchAuto: 'Auto gas. Hold to hook, let go to fly', keyAuto: 'Auto gas. Space or mouse: hold to hook, let go to fly',
-    legendAuto: 'Space or mouse: hold to hook, let go to fly', hold: 'HOLD', rel: 'LET GO!', go: 'Tap to go!', keyHint: 'mouse or Space', gasW: 'GAS', space: 'Space', x2: '×2', noad: 'No ad available right now', series: 'World', opens: 'Opens at', boing: 'Boing!',
+    legendAuto: 'Space or mouse: hold to hook, let go to fly', hold: 'HOLD', rel: 'LET GO!', go: 'Tap to go!', keyHint: 'mouse or Space', gasW: 'GAS', space: 'Space', x2: '×2', noad: 'No ad available right now', adRot: "The video didn't load in landscape. Turn your phone upright and it will start by itself", series: 'World', opens: 'Opens at', boing: 'Boing!',
     phone: 'On phones: gas and brake on the right, hook on the left (whole left half)',
     legend: '→ gas   ← brake   ·   Space / W — hook', start: 'Play', p1: 'PLAYER 1', p2: 'PLAYER 2',
     hook: 'HOOK', pull: 'PULL', fell: 'Fell down!', crash: 'Crash!', cp: 'Checkpoint!', star: 'Star!',
@@ -78,7 +78,7 @@
   const pgMsg = (m, d) => { if (!PG.on) return; try { window.bridge.platform.sendMessage(m, d); } catch (e) { /* */ } };
   // Отметки для разбора «где игроки застревают и уходят». Старт и финиш уровня мост записывает сам по сообщениям level_started / level_completed;
   // сюда идёт то, что знает только игра: авария (где и от чего), уход с уровня, итог заезда, покупки. Данные плоские, ничего личного.
-  const BUILD = '14', TM = { t0: 0, deaths: 0, fn: 0, fs: 0, live: false };
+  const BUILD = '15', TM = { t0: 0, deaths: 0, fn: 0, fs: 0, live: false };
   const stepOf = (l) => ({ step_id: 'L' + String(l + 1).padStart(2, '0'), step_index: l + 1 }); // шаг продвижения по образцу Playgama: имя события постоянное, номер уровня — в данных
   const pgEv = (name, data) => { if (!PG.on) return; try { window.bridge.analytics.send(name, data); } catch (e) { /* */ } };
   const runData = (extra) => { const L = S.L, x0 = L.polys[0][0][0] + 320; return Object.assign(stepOf(lvl), { level: lvl + 1, control: duo ? 'duo' : ctl, progress: Math.round(100 * Math.max(0, Math.min(1, (S.truck.x - x0) / (L.fin - x0)))), deaths: TM.deaths, duration_sec: Math.round((performance.now() - TM.t0) / 1000), fps: TM.fs > 0 ? Math.round(TM.fn / TM.fs) : 0, quality: Math.round(gq * 100) / 100 }, extra); };
@@ -92,9 +92,16 @@
     PG.lastInter = pgNow(); PG.pend = { type: 'inter', cb, tm: setTimeout(() => pgDone(false), 45000) }; const pd = PG.pend; setTimeout(() => { if (PG.pend === pd && !pd.seen) pgDone(false); }, 1500);
     try { window.bridge.advertisement.showInterstitial('level_end'); } catch (e) { pgDone(false); }
   }
-  function pgRewarded(place, cb) {
+  const phoneLand = () => { try { const dt = window.bridge && window.bridge.device && window.bridge.device.type, mob = dt ? dt === 'mobile' || dt === 'tablet' : matchMedia('(pointer: coarse)').matches; return mob && innerWidth > innerHeight; } catch (e) { return false; } }; // 02.12, Михаил: на айфоне лёжа ролик не приходит, стоя — идёт
+  let rotWait = null; // ролик не пришёл лёжа: ждём поворота телефона и просим ещё раз — { place, cb, mode, res, t, go }
+  function rotTick() { // зовётся каждый кадр
+    const r = rotWait; if (!r) return; if (r.mode !== mode || r.res !== res || realT - r.t > 120) { rotWait = null; return; } // ушёл с этого экрана — награда уже не к месту
+    if (phoneLand()) { r.go = 0; const sm = H2 < 330; let fs = sm ? 15 : 19; ctx.font = `800 ${fs}px system-ui, sans-serif`; while (fs > 11 && ctx.measureText(T.adRot).width > W - 60) { fs--; ctx.font = `800 ${fs}px system-ui, sans-serif`; } const tw = Math.min(W - 24, ctx.measureText(T.adRot).width + 36), h = fs + 22; ctx.fillStyle = 'rgba(21,101,192,0.95)'; rr(W / 2 - tw / 2, 8, tw, h, h / 2); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(T.adRot, W / 2, 8 + h / 2 + 1, tw - 24); return; }
+    if (!r.go) r.go = performance.now() + 800; else if (performance.now() > r.go) { rotWait = null; pgRewarded(r.place, r.cb, true); } // повернули: даём странице перестроиться и просим ролик снова
+  }
+  function pgRewarded(place, cb, rot) {
     if (!PG.on || !PG.rew || PG.pend) return cb(false);
-    PG.got = false; PG.pend = { type: 'rew', cb, tm: setTimeout(() => pgDone(PG.got), 90000) };
+    PG.got = false; PG.pend = { type: 'rew', cb, place, rot: !!rot, land: phoneLand() ? 1 : 0, t0: performance.now(), tm: setTimeout(() => pgDone(PG.got), 90000) }; if (rot) pgEv('ad_request', { place, result: 'rotated' });
     try { window.bridge.advertisement.showRewarded(place); } catch (e) { pgDone(false); }
   }
   if (window.bridge && (!BOOT || BOOT.ok)) {
@@ -112,7 +119,7 @@
       if (window.GAME_ADS === false) { PG.rew = false; PG.inter = false; }
       try { B.platform.on('pause_state_changed', (p) => { PG.paused = !!p; }); B.platform.on('audio_state_changed', (on) => { PG.mutedP = !on; }); PG.mutedP = B.platform.isAudioEnabled === false; } catch (e) { /* */ }
       B.advertisement.on('interstitial_state_changed', (st) => { if (!PG.pend || PG.pend.type !== 'inter') return; PG.pend.seen = true; if (st === 'opened') PG.ad = true; else if (st === 'closed' || st === 'failed') pgDone(true); });
-      B.advertisement.on('rewarded_state_changed', (st) => { if (!PG.pend || PG.pend.type !== 'rew') return; if (st === 'opened') PG.ad = true; else if (st === 'rewarded') PG.got = true; else if (st === 'closed' || st === 'failed') { PG.lastRew = pgNow(); pgDone(PG.got); } });
+      B.advertisement.on('rewarded_state_changed', (st) => { if (!PG.pend || PG.pend.type !== 'rew') return; const pd = PG.pend; if (st === 'opened') { PG.ad = true; pgEv('ad_request', { place: pd.place, result: 'opened', land: pd.land, wait_ms: Math.round(performance.now() - pd.t0) }); } else if (st === 'rewarded') PG.got = true; else if (st === 'closed' || st === 'failed') { PG.lastRew = pgNow(); if (st === 'failed') { pgEv('ad_request', { place: pd.place, result: 'failed', land: pd.land }); if (!pd.rot && phoneLand()) { PG.pend = null; PG.ad = false; clearTimeout(pd.tm); rotWait = { place: pd.place, cb: pd.cb, mode, res, t: realT, go: 0 }; pgEv('ad_request', { place: pd.place, result: 'rotate' }); return; } } pgDone(PG.got); } });
       // облачное сохранение площадки: берём его, если оно свежее браузерного и игрок ещё не начал заезд
       if (PG.on && !BOOT) B.storage.get('hooktruck_v1').then((v) => { try { const q = typeof v === 'string' ? JSON.parse(v) : v; if (q && Array.isArray(q.stars) && (q.ts || 0) > (save.ts || 0) && mode === 'menu') { adopt(q); duo = !!save.duo; ctl = save.ctl === 'auto' ? 'auto' : 'manual'; ser = H.levels[firstOpen()].ser; applyLook(curLook()); try { localStorage.setItem('hooktruck_v1', JSON.stringify(save)); } catch (e) { /* */ } } } catch (e) { /* */ } firstRun(); }).catch(() => firstRun()); else firstRun();
       setTimeout(firstRun, 3500); // облако молчит — не ждём дольше
@@ -1061,6 +1068,7 @@
       ctx.save(); ctx.translate(bx, by); ctx.scale(pul, pul); ctx.fillStyle = 'rgba(46,125,50,0.92)'; rr(-tw / 2, -fs, tw, fs * 2, fs); ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillText(T.pump, 0, 1); ctx.restore();
     }
     if (!dbg.clean) { if (mode === 'play' || mode === 'win') drawHud(inp); if (mode === 'menu') drawMenu(); else if (mode === 'win') drawWin(); else if (mode === 'garage') drawGarage(); }
+    rotTick();
   }
   window.__hook = { dbg, use3d, pg: PG, ta: TA, get gq() { return gq; }, pf: PF, get tut() { return tut; }, get wait() { return wait; }, get ts() { return ts; }, setCtl: (m) => { duo = m === 'duo'; if (!duo) ctl = m; }, get ctl() { return duo ? 'duo' : ctl; }, garage: openGarage, click: menuClick, get gar() { return gar; }, get btns() { return menuBtns; }, coins: (n) => { save.coins += n; store(); }, get mode() { return mode; }, get lvl() { return lvl; }, save: () => save, start: startGame, get S() { return S; }, keys, input, get buttons() { layout(); return buttons; } };
   applyLook(curLook());
