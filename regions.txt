@@ -1,7 +1,8 @@
-проверка 2026-12-01 11:20 МСК — после vpn-swap on: открыт ли новый вход 103.177.249.102 из России (колонка «выход :22»)
-magic: Saint Petersburg | 20
-magic: Moscow | 14
-magic: Rostelecom | 6
-magic: ER-Telecom | 5
-magic: Selectel | 3
-mode: http
+проверка 2026-12-01 17:55 МСК — мобильные сети: открыт ли вход 103.177.249.102 (колонка «выход :22») у T2, МегаФон, МТС, Билайн
+magic: AS15378 | 4
+magic: Tele2 | 3
+magic: AS31133 | 4
+magic: MegaFon | 3
+magic: AS8359 | 4
+magic: AS3216 | 4
+magic: Saint Petersburg | 12
