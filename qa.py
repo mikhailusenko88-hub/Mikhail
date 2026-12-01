@@ -197,6 +197,14 @@ try:
     if bad: note(f"край кадра режет героя: {len(bad)} средних планов из {kr.get('shots')} ({kr.get('badSec'):.0f} с)")
 except Exception as ex: R['kraj'] = None; note('проверка «край кадра» не выполнена: ' + str(ex))
 
+# закрытые глаза (02.12.2026, Михаил: «как долго глаза закрыты»): тест движка glaza.js — сумма по героям и куски ≥ 1,5 с (не сон); замечание, сборку не бракует
+try:
+    gz = json.load(open(os.path.join(OUT, 'glaza.json'), encoding='utf-8'))
+    lg = [r for r in gz.get('res', []) if r.get('why') != 'сон']
+    R['glaza'] = {'tot': {k: round(v, 1) for k, v in gz.get('tot', {}).items()}, 'son': {k: round(v, 1) for k, v in gz.get('totSleep', {}).items()}, 'long': lg}
+    if lg: note('глаза закрыты дольше 1,5 с: ' + '; '.join(f"{r['n']} {r['t0']:.0f}–{r['t1']:.0f} с ({r['why']})" for r in lg[:8]))
+except Exception as ex: R['glaza'] = None; note('проверка «глаза» не выполнена: ' + str(ex))
+
 # видеокарта отвалилась посреди сборки (23.11.2026, 38c: «Жду видеокарту…» → отмена → перезапуск без WebGL — вся серия плоская 2D, приёмка этого не видела)
 try:
     lg = open(os.path.join(OUT, 'log.txt'), encoding='utf-8').read()
