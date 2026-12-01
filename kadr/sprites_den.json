@@ -1,0 +1,810 @@
+{
+ "sprites": [
+  {
+   "who": "Барсик",
+   "face": "left",
+   "tag": "left_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "left",
+   "tag": "left_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "left",
+   "tag": "left_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "left",
+   "tag": "left_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "right",
+   "tag": "right_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "right",
+   "tag": "right_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "right",
+   "tag": "right_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Барсик",
+   "face": "right",
+   "tag": "right_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "left",
+   "tag": "left_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "left",
+   "tag": "left_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "left",
+   "tag": "left_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "left",
+   "tag": "left_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "right",
+   "tag": "right_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "right",
+   "tag": "right_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "right",
+   "tag": "right_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Рон",
+   "face": "right",
+   "tag": "right_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "left",
+   "tag": "left_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "left",
+   "tag": "left_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "left",
+   "tag": "left_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "left",
+   "tag": "left_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "right",
+   "tag": "right_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "right",
+   "tag": "right_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "right",
+   "tag": "right_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "right",
+   "tag": "right_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "left",
+   "tag": "left_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "left",
+   "tag": "left_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "left",
+   "tag": "left_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "left",
+   "tag": "left_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "right",
+   "tag": "right_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "right",
+   "tag": "right_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "right",
+   "tag": "right_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "right",
+   "tag": "right_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "left",
+   "tag": "left_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "left",
+   "tag": "left_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "left",
+   "tag": "left_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "left",
+   "tag": "left_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "right",
+   "tag": "right_ura",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "right",
+   "tag": "right_cheer",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "right",
+   "tag": "right_point",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "point",
+     "say": "Вот это да!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Топа",
+   "face": "right",
+   "tag": "right_wave",
+   "steps": [
+    {
+     "emotion": "happy",
+     "do": "wave",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "left",
+   "tag": "left_flake",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.6
+    }
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "left",
+   "tag": "left_lupa",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.8
+    }
+   ]
+  },
+  {
+   "who": "Филя",
+   "face": "right",
+   "tag": "right_flake",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.6
+    }
+   ]
+  },
+  {
+   "who": "Пик",
+   "face": "right",
+   "tag": "right_lupa",
+   "steps": [
+    {
+     "emotion": "happy",
+     "say": "Ура-а-а!"
+    }
+   ],
+   "loc": "winter/day",
+   "cam": "medium",
+   "times": [
+    0.55,
+    0.9
+   ],
+   "props": [
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.8
+    }
+   ]
+  }
+ ]
+}
