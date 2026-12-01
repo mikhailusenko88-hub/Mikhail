@@ -1,2 +1,4 @@
-# 2026-11-29 12:17 МСК — серия 42 v2, повтор — размер serii.json в ветке mebel 236962
+# 2026-12-01 15:00 МСК — карточка 44 v2 и сборник 37–41: serii.json в ветке mebel 274628
 http://89.126.192.214:8080/mebel/s9kbars/serii.json
+http://89.126.192.214:8080/mebel/s9kbars/sborniki.json
+http://89.126.192.214:8080/mebel/s9kbars/serii/44/cover.jpg
