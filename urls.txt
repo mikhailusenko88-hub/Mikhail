@@ -2,3 +2,5 @@
 http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii.json
 http://flagball-arena.duckdns.org:8080/mebel/s9kbars/sborniki.json
 http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii/44/cover.jpg
+http://flagball-arena.duckdns.org:8080/albina/bank.json
+http://flagball-arena.duckdns.org:8091/health
