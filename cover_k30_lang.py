@@ -5,7 +5,7 @@ N, EL, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 W = '/home/claude/w/cl/w'
 os.makedirs(W, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 for f in ('afisha.py',): shutil.copy(f'/home/claude/w/studio/{f}', W)
-shutil.copy('/home/claude/w/m3/tools/multik/oblozhka-kadr/compose.py', W)
+shutil.copy('/home/claude/w/m3/tools/multik/oblozhka-kadr/compose.py' if os.path.exists('/home/claude/w/m3/tools/multik/oblozhka-kadr/compose.py') else '/home/claude/w/studio/compose.py', W)
 shutil.copy('/home/claude/w/golos-en/oblozhka_lang.py', W)
 os.makedirs(f'{W}/covers', exist_ok=True); shutil.copy('/home/claude/w/studio/covers/stil30.py', f'{W}/covers/')
 src_dir = 'sb32-36' if N == 'sb' else N
@@ -21,6 +21,7 @@ Q = {
  '41': dict(en='WHERE DO|STARS HIDE?!', es='¿DÓNDE SE ESCONDEN|LAS ESTRELLAS?!', pt='ONDE AS ESTRELAS|SE ESCONDEM?!', de='WO VERSTECKEN SICH|DIE STERNE?!', hi='तारे कहाँ|छिपते हैं?!', fr='OÙ SE CACHENT|LES ÉTOILES ?!', ar='أين تختبئ|النجوم؟!'),
  '42': dict(en='WHY DOES IT GET|DARK SO EARLY?!', es='¿POR QUÉ OSCURECE|TAN TEMPRANO?!', pt='POR QUE ESCURECE|TÃO CEDO?!', de='WARUM WIRD ES|SO FRÜH DUNKEL?!', hi='इतनी जल्दी अँधेरा|क्यों?!', fr='POURQUOI IL FAIT|NUIT SI TÔT ?!', ar='لماذا يأتي الظلام|مبكرا؟!'),
  '43': dict(en='A BUTTERFLY|IN WINTER?!', es='¿UNA MARIPOSA|EN INVIERNO?!', pt='UMA BORBOLETA|NO INVERNO?!', de='EIN SCHMETTERLING|IM WINTER?!', hi='सर्दी में|तितली?!', fr='UN PAPILLON|EN HIVER ?!', ar='فراشة|في الشتاء؟!'),
+ '44': dict(en='WHY DOES|SNOW CREAK?!', es='¿POR QUÉ CRUJE|LA NIEVE?!', pt='POR QUE A NEVE|RANGE?!', de='WARUM KNIRSCHT|DER SCHNEE?!', hi='बर्फ़ क्यों|चरमराती है?!', fr='POURQUOI LA NEIGE|CRISSE ?!', ar='لماذا يطقطق|الثلج؟!'),
  'sb': dict(en='5 EPISODES|IN A ROW!', es='¡5 EPISODIOS|SEGUIDOS!', pt='5 EPISÓDIOS|SEGUIDOS!', de='5 FOLGEN|AM STÜCK!', hi='लगातार|5 एपिसोड!', fr='5 ÉPISODES|À LA SUITE !', ar='5 حلقات|متتالية!'),
 }
 SB_PILL = dict(en='28 MIN', es='28 MIN', pt='28 MIN', de='28 MIN.', hi='28 मिनट', fr='28 MIN', ar='28 دقيقة')

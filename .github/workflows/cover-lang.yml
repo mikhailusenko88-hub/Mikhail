@@ -25,7 +25,7 @@ jobs:
           L=$(grep -v '^#' cover-request.txt | head -1); set -- $L; BUILD=$1; N=$2
           mkdir -p w
           git fetch -q --depth 1 origin studio
-          git archive FETCH_HEAD afisha.py compose.py covers/$N covers/31 | tar -x -C w
+          git archive FETCH_HEAD afisha.py compose.py covers/$N covers/31 covers/stil30.py | tar -x -C w   # stil30.py — для обложек k30 (01.12)
           cp oblozhka_lang.py w/
           EL=$(echo "$L" | grep -o 'el=[^ ]*' | cut -d= -f2); gh release download "studio-${EL:-$BUILD}" -R ${{ github.repository }} -p elementy.zip -D w   # el=<сборка> — элементы из другой сборки (34 — из 33dub)
           ls w w/covers/$N
