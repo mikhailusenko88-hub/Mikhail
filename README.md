@@ -41,6 +41,9 @@ ssh -t root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhai
 3. Посмотреть план, ничего не меняя:
    `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/perenos/perenos/perenos.sh -o /usr/local/sbin/kz-perenos && chmod 755 /usr/local/sbin/kz-perenos && kz-perenos plan`
 4. Перенос: `kz-perenos vklyuchit`. Откат: `kz-perenos vernut`. Что включено: `kz-perenos status`.
+Или всё сразу одной командой, в фоне (01.12 Михаил попросил «одной ссылкой»): `kz-perenos vse` — режим srv,
+пробные ролики (не собрал ролик или мёртв вход YouTube — СТОП, ничего не переносит; YouTube не отдаёт видео для
+нарезки — shorts-cut остаётся в Казахстане), потом перенос. Итог: `kz-perenos itog`.
 
 Что делает `vklyuchit`:
 - Казахстан: строки ботов в crontab комментирует (`#perenos# …`, копия `/root/crontab.bak-perenos-<время>`),

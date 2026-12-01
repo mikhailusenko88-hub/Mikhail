@@ -7,6 +7,11 @@
 #                            на шведском включить ботов, будильник GitHub, страницы, игру, репетитора.
 #   kz-perenos vernut     — откатить: на шведском выключить, в Казахстане вернуть расписание как было.
 #   kz-perenos status     — что сейчас включено на шведском.
+#   kz-perenos vse        — всё подряд одной командой, в фоне (окно можно закрыть):
+#                            1) сервер ходит в интернет через выход (vpn-exit srv on, с самопроверкой);
+#                            2) пробные ролики без выкладки (kz-kopiya proverka) — если бот не собрал ролик
+#                               или вход в YouTube мёртв, ОСТАНАВЛИВАЕТСЯ и ничего не переносит;
+#                            3) перенос (vklyuchit).  Итог потом:  kz-perenos itog
 #
 # Установка (Termius, хост входа шведского сервера):
 #   curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/perenos/perenos/perenos.sh -o /usr/local/sbin/kz-perenos && chmod 755 /usr/local/sbin/kz-perenos && kz-perenos plan
@@ -286,6 +291,49 @@ status() {
   say "   часовой пояс: $(timedatectl show -p Timezone --value 2>/dev/null)"
 }
 
+vse_rabota() { # всё подряд, с остановкой при проблемах (запускается в фоне из vse)
+  echo "Начало: $(date '+%d.%m.%Y %H:%M')"
+  hdr "А. Сервер ходит в интернет через выход (vpn-exit srv on)"
+  local tmp ok=1
+  for f in vpn-exit vpn-swap; do
+    tmp=$(mktemp)
+    if curl -fsSL --max-time 30 "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/$f.sh" -o "$tmp" && head -1 "$tmp" | grep -q '^#!/bin/bash'; then
+      install -m 700 "$tmp" "/usr/local/bin/$f"
+    else say "!! не скачал $f с GitHub"; ok=0; fi
+    rm -f "$tmp"
+  done
+  [ $ok = 1 ] && /usr/local/bin/vpn-exit srv on 2>&1 | tee -a "$LOG"
+  if [ ! -f /etc/vpn-exit.srv ]; then say "!! Режим srv не включился — дальше не иду, ничего не перенесено. Пришлите этот экран Claude."; return 1; fi
+  hdr "Б. Пробные ролики без выкладки (10–40 минут)"
+  KZK_FON=1 /usr/local/sbin/kz-kopiya proverka 2>&1 | tee "$K/vse-proverka.log" | tee -a "$LOG"
+  local bad
+  bad=$(grep -E 'НЕ СОБРАЛОСЬ|yt_token[^:]*\.json: ' "$K/vse-proverka.log" | grep -v 'OK — вход живой')
+  if [ -n "$bad" ]; then
+    hdr "СТОП: проверка не прошла — ничего не переношу, боты работают в Казахстане как раньше"
+    printf '%s\n' "$bad" | cut -c1-200 | sed 's/^/   /' | tee -a "$LOG"
+    say "Пришлите этот экран Claude."; return 1
+  fi
+  if grep -q 'НЕ КАЧАЕТ' "$K/vse-proverka.log"; then
+    BOTS='clips-bot|kz-bot|quotes|albina'
+    say "   (!) со шведского YouTube не отдаёт видео для нарезки «Кота Барсика» — нарезку (shorts-cut) оставляю в Казахстане"
+    say "       до конца оплаты, остальных ботов переношу. Нарезку Claude починит отдельно."
+  fi
+  hdr "В. Перенос"
+  vklyuchit
+}
+
+vse() {
+  if pgrep -f '[k]z-perenos vse-rabota' >/dev/null; then echo "Уже идёт. Смотреть: kz-perenos itog"; return 0; fi
+  : > "$K/vse.log"
+  setsid nohup /usr/local/sbin/kz-perenos vse-rabota > "$K/vse.log" 2>&1 < /dev/null &
+  local pid=$!
+  echo "Идёт в фоне — окно можно закрыть, работа не прервётся (обычно 30–60 минут)."
+  echo "Итог потом:  kz-perenos itog"
+  sleep 2; tail -n +1 -f --pid="$pid" "$K/vse.log"
+}
+
+itog() { tail -n 45 "$K/vse.log" 2>/dev/null || echo "Ещё не запускали: kz-perenos vse"; }
+
 main() {
   [ "$(id -u)" = 0 ] || { echo "Нужен root"; return 1; }
   mkdir -p "$K"; touch "$LOG"
@@ -294,7 +342,10 @@ main() {
     vklyuchit) vklyuchit ;;
     vernut) vernut ;;
     status) status ;;
-    *) echo "kz-perenos plan | vklyuchit | vernut | status"; return 1 ;;
+    vse) vse ;;
+    vse-rabota) vse_rabota ;;
+    itog) itog ;;
+    *) echo "kz-perenos plan | vse | vklyuchit | vernut | status | itog"; return 1 ;;
   esac
 }
 
