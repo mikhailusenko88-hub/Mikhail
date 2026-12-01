@@ -2,7 +2,7 @@
 # Генератор пробной озвучки по gen.txt. Строка: имя | голос | текст для озвучки | эталонный текст (необязательно)
 # Голос: silero:kseniya (aidar, baya, eugene, xenia — модель v5_6_ru) или edge:ru-RU-DmitryNeural
 # В тексте ударение можно ставить «+» перед гласной (зв+ёзды). Для edge «+» превращается в знак ударения.
-import asyncio, hashlib, os, re, subprocess, urllib.request, wave
+import asyncio, hashlib, os, re, subprocess, time, urllib.request, wave
 import numpy as np
 
 os.makedirs("in", exist_ok=True); os.makedirs("models", exist_ok=True)
