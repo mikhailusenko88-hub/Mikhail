@@ -17,15 +17,15 @@ jobs:
         run: sleep 90
       - name: Страница игры
         run: |
-          curl -s -o /dev/null -w "page %{http_code}\n" --max-time 10 http://89.126.192.214:8080/mebel/ip52gz08/online/ || true
+          curl -s -o /dev/null -w "page %{http_code}\n" --max-time 10 http://flagball-arena.duckdns.org:8080/mebel/ip52gz08/online/ || true
       - name: Игровой сервер
         run: |
-          curl -s --max-time 8 http://89.126.192.214:8091/health || echo "server - no answer"
+          curl -s --max-time 8 http://flagball-arena.duckdns.org:8091/health || echo "server - no answer"
       - name: Заход как игрок
         run: |
           cat > t.mjs <<'JS'
           const t0 = Date.now(); let got = { w: 0, s: 0 };
-          const ws = new WebSocket('ws://89.126.192.214:8091/ws');
+          const ws = new WebSocket('ws://flagball-arena.duckdns.org:8091/ws');
           const end = (msg) => { console.log(msg, JSON.stringify(got), (Date.now() - t0) + 'ms'); try { ws.close(); } catch (e) {} process.exit(0); };
           setTimeout(() => end('timeout'), 12000);
           ws.onopen = () => ws.send(JSON.stringify({ t: 'hello', name: 'check', skin: 'TH', room: 'gh-check' }));
