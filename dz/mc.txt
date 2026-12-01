@@ -1,8 +1,3 @@
-# студии из ТОП-10 sostav 2026 (01.12)
-site https://proremont-piter.ru
-site https://xn----btbkpochedmfrl.xn--p1ai
-site https://rem-piter.ru
-site https://xn--90ahvmci.xn--p1ai
-site https://remont-kvartir-spb.ru
-site https://wrfrm.com
-site https://xn-----6kcbcec0a4collqgbwoh6o.xn--p1ai
+# MX 01.12
+mx ramonton.ru
+mx remontlab.ru

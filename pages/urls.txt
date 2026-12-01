@@ -1,8 +1,4 @@
-https://crm.nashdekor.ru/api/outbox/status/42a42d3b-a815-4dcb-bcc6-5f25b329ac71
-https://crm.nashdekor.ru/api/outbox/status/54ea5357-a7d6-45d7-890b-67848be10589
-https://crm.nashdekor.ru/api/outbox/status/5b8274d8-8841-44c1-af91-587978c6f5f6
-https://crm.nashdekor.ru/api/outbox/status/993e24e7-89b1-41b1-b8ba-3192d56ca267
-https://crm.nashdekor.ru/api/outbox/status/73581f58-261e-4ab0-8885-e0edf3d28c8a
-https://crm.nashdekor.ru/api/outbox/
-https://crm.nashdekor.ru/api/outbox/status/7b109551-5178-4498-9be9-863841c5087c
-https://crm.nashdekor.ru/api/outbox/status/4ba2851d-6711-45cc-806d-e042e6015bc7
+https://xn----btbkpochedmfrl.xn--p1ai/
+https://xn--90ahvmci.xn--p1ai/
+https://ramonton.ru/
+https://remontlab.ru/
