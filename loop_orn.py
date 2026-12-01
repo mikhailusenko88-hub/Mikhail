@@ -24,9 +24,13 @@ tmp = tempfile.mkdtemp(prefix="loop_")
 def frames_of(names, tag):
     out = []
     for nm in names.split(","):
+        src = os.path.join("out", nm)
+        if not os.path.exists(os.path.join(src, "seg.mp4")):          # волна и поворот приходят кадрами jpg (без range= машина не склеивает)
+            out += [os.path.abspath(os.path.join(src, f)) for f in sorted(os.listdir(src)) if f.startswith("f_") and f.endswith(".jpg")]
+            continue
         d = os.path.join(tmp, f"{tag}_{nm}")
         os.makedirs(d)
-        subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join("out", nm, "seg.mp4"), os.path.join(d, "%04d.png")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(src, "seg.mp4"), os.path.join(d, "%04d.png")], check=True)
         out += [os.path.join(d, f) for f in sorted(os.listdir(d))]
     return out
 
@@ -41,7 +45,14 @@ seq = A + SW + B[::-1] + PB + B + SW[::-1] + A[::-1] + PA            # начи�
 parts = [("fwd", N), ("sweep", len(SW)), ("rev", N), ("spin", len(PB)), ("fwd", N), ("sweep", len(SW)), ("rev", N), ("spin", len(PA))]
 sd = os.path.join(tmp, "seq")
 os.makedirs(sd)
+conv = {}
 for i, p in enumerate(seq):
+    if p.endswith(".jpg"):
+        if p not in conv:
+            q = os.path.join(tmp, f"j{len(conv):04d}.png")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p, q], check=True)
+            conv[p] = q
+        p = conv[p]
     os.symlink(p, os.path.join(sd, f"{i:05d}.png"))
 vid = os.path.join(tmp, "v.mp4")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(sd, "%05d.png"),
