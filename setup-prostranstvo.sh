@@ -29,6 +29,8 @@ SITE_USER="prostranstvo"        # отдельный пользователь д
 SRC_DIR="/opt/prostranstvo-src" # копия репозитория (git)
 WWW_DIR="/var/www/prostranstvo" # то, что отдаёт nginx
 LIB_DIR="/var/www/prostranstvo-lib"
+PROEKTY_DIR="/var/www/prostranstvo-3d" # проекты мебели для клиентов (02.12.2026): https://ДОМЕН/3d/<код>/
+PROEKTY_URL="/3d"                      # только коды из «Реестра проектов» в README.md ветки mebel
 STATE_DIR="/var/lib/prostranstvo"
 CONF_DIR="/etc/prostranstvo"
 CONF_FILE="$CONF_DIR/prostranstvo.conf"
@@ -333,7 +335,7 @@ step_user_dirs() {
   if ! id -u "$SITE_USER" >/dev/null 2>&1; then
     run useradd --system --user-group --home-dir "$STATE_DIR" --no-create-home --shell /usr/sbin/nologin "$SITE_USER"
   fi
-  install -d -o "$SITE_USER" -g "$SITE_USER" -m 755 "$SRC_DIR" "$WWW_DIR" "$STATE_DIR"
+  install -d -o "$SITE_USER" -g "$SITE_USER" -m 755 "$SRC_DIR" "$WWW_DIR" "$STATE_DIR" "$PROEKTY_DIR"
   install -d -o root -g root -m 755 "$LIB_DIR" "$CONF_DIR" "$(dirname "$LIB_SH")"
   touch "$SYNC_LOG" "$CERT_LOG"
   chown "$SITE_USER:$SITE_USER" "$SYNC_LOG"; chmod 644 "$SYNC_LOG"
@@ -353,6 +355,8 @@ SITE_USER=$(printf '%q' "$SITE_USER")
 SRC_DIR=$(printf '%q' "$SRC_DIR")
 WWW_DIR=$(printf '%q' "$WWW_DIR")
 LIB_DIR=$(printf '%q' "$LIB_DIR")
+PROEKTY_DIR=$(printf '%q' "$PROEKTY_DIR")
+PROEKTY_URL=$(printf '%q' "$PROEKTY_URL")
 STATE_DIR=$(printf '%q' "$STATE_DIR")
 SYNC_LOG=$(printf '%q' "$SYNC_LOG")
 CERT_LOG=$(printf '%q' "$CERT_LOG")
@@ -778,6 +782,27 @@ src="$SRC_DIR/$SITE_SUBDIR"
 out=$(rsync -a --delete --delay-updates --exclude='.git*' --exclude='.keep' \
   --chmod=D755,F644 "$src/" "$WWW_DIR/" 2>&1) || fail "не удалось скопировать сайт в $WWW_DIR (rsync): $out"
 
+# Проекты мебели для клиентов (/3d/<код>/): только коды из «Реестра проектов» README.md ветки.
+# Прочие папки ветки (служебные страницы, игры) сюда не попадают. Ошибка здесь сайт не трогает.
+PROEKTY_DIR=${PROEKTY_DIR:-/var/www/prostranstvo-3d}
+if [[ -d $PROEKTY_DIR && -w $PROEKTY_DIR && -s $SRC_DIR/README.md ]]; then
+  codes=$(sed -n '/^## Реестр проектов/,/^## [^Р]/p' "$SRC_DIR/README.md" |
+    awk -F'|' 'NF > 4 && $2 ~ /[0-9]+\/[0-9]+/ { c = $3; gsub(/[ `]/, "", c); if (c ~ /^[a-z0-9]+$/ && length(c) >= 5 && length(c) <= 10) print c }') || codes=""
+  for c in $codes; do
+    if [[ -s $SRC_DIR/$c/index.html ]]; then
+      if ! out=$(rsync -a --delete --exclude='.git*' --chmod=D755,F644 "$SRC_DIR/$c/" "$PROEKTY_DIR/$c/" 2>&1); then
+        log_to "$SYNC_LOG" ОШИБКА "проект $c не скопирован в $PROEKTY_DIR: $out"
+      fi
+    fi
+  done
+  shopt -s nullglob
+  for d in "$PROEKTY_DIR"/*/; do
+    c=$(basename "$d")
+    if ! grep -qxF -- "$c" <<<"$codes"; then rm -rf -- "${PROEKTY_DIR:?}/$c"; fi
+  done
+  shopt -u nullglob
+fi
+
 prev=$(cat "$STATE_DIR/deployed-commit" 2>/dev/null) || prev=""
 if [[ $commit != "$prev" ]]; then
   when=$(git -C "$SRC_DIR" log -1 --format=%cd --date=format-local:'%d.%m.%Y %H:%M' 2>/dev/null) || when="?"
@@ -906,6 +931,15 @@ location ~ /\.(?!well-known/) {
 location ^~ $LIB_URL_PATH/ {
     alias $LIB_DIR/;
     expires 30d;
+}
+
+# Проекты мебели для клиентов: ${PROEKTY_URL:-/3d}/<код>/ (только коды из реестра ветки mebel)
+location ^~ ${PROEKTY_URL:-/3d}/ {
+    alias ${PROEKTY_DIR:-/var/www/prostranstvo-3d}/;
+    expires 5m;
+    location ~ /\. {
+        return 404;
+    }
 }
 
 # Старый адрес сайта ($OLD_PATH/): страница — переадресация на главную,
