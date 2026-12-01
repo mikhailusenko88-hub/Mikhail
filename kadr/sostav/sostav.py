@@ -1,7 +1,7 @@
 # Обложка «как у 20–26, но нашими героями»: все пятеро у предмета, разные по глубине, смеются и СМОТРЯТ на предмет,
 # без белых «наклеек» — тень на земле, тёплый контровой свет, общий тон сцены. Claude, 01.12.2026.
 import os, sys, math, random
-os.environ.setdefault('OBLOZHKA', '/home/claude/cov/ok'); sys.path.insert(0, '/home/claude/cov/covers'); sys.path.insert(0, '/home/claude/cov')
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, 'covers')); sys.path.insert(0, HERE)   # рядом: afisha.py, compose.py, covers/stil30.py, covers/rot.py (ветка studio)
 from stil30 import *
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
 import gaze, glaza
@@ -9,7 +9,7 @@ FILES = {'Барсик': 'g1_Барсик_smeh.png', 'Рон': 'g2_Рон_smeh.p
 def prep(name, dx, dy=.1, happy=True):
     o = f'/tmp/h_{name}_{dx:+.2f}_{dy:+.2f}_{int(happy)}.png'
     if not os.path.exists(o):
-        gaze.look('/home/claude/cov/smeh/' + FILES[name], o, gaze.EYES[name], dx, dy)
+        gaze.look(os.path.join(HERE, 'smeh', FILES[name]), o, gaze.EYES[name], dx, dy)
         if name == 'Барсик' and happy: glaza.eyes(o, o, [(100, 246, 186, 331), (257, 256, 346, 340)], peak=.40)
     return o
 def hero(cv, name, cx, bottom, h, dx, flip=False, rot=0, tint=(255, 170, 110), tk=.10, rim=(255, 205, 150), rk=.55, shadow=.45, happy=True):

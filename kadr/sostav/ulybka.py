@@ -2,7 +2,7 @@
 import numpy as np
 from PIL import Image
 from scipy import ndimage
-import sys; sys.path.insert(0, '/home/claude/cov/covers')
+import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'covers'))
 import rot, rot2
 EXP = {'Топа': .26, 'Филя': .46, 'Рон': .32, 'Пик': .38, 'Барсик': .33}   # где рот по высоте фигуры (доля от макушки)
 def find_mouth(src, who=None):

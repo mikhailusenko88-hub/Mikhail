@@ -2,7 +2,7 @@
 # ничего друг друга не задевало, ни предметы, чтобы фон был виден». Подбор: каждому герою — своё место (слот), раскладчик
 # двигает и чуть уменьшает героя, пока он не перестанет задевать соседей, вещь, логотип, плашку серии и свиток (лицо — всегда целиком).
 import os, sys, math, random
-os.environ.setdefault('OBLOZHKA', '/home/claude/cov/ok'); sys.path.insert(0, '/home/claude/cov/covers'); sys.path.insert(0, '/home/claude/cov')
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, 'covers')); sys.path.insert(0, HERE)   # рядом: afisha.py, compose.py, covers/stil30.py, covers/rot.py (ветка studio)
 from stil30 import *
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
 import numpy as np
