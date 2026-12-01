@@ -1,0 +1,467 @@
+{
+ "shots": [
+  {
+   "name": "40t_sredn12",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.4,
+     "z": 0.25,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.46,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.52,
+     "z": 0.45,
+     "face": "camera"
+    },
+    {
+     "who": "Топа",
+     "x": 0.56,
+     "z": 0.35,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.61,
+     "z": 0.25,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.5,
+     "big": 2.0
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "medium",
+    "on": "Филя",
+    "zoom": 1.2
+   },
+   "times": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "name": "40t_sredn10",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.4,
+     "z": 0.25,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.46,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.52,
+     "z": 0.45,
+     "face": "camera"
+    },
+    {
+     "who": "Топа",
+     "x": 0.56,
+     "z": 0.35,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.61,
+     "z": 0.25,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.5,
+     "big": 2.0
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "medium",
+    "on": "Филя",
+    "zoom": 1.0
+   },
+   "times": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "name": "40t_gruppa",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.4,
+     "z": 0.25,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.46,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.52,
+     "z": 0.45,
+     "face": "camera"
+    },
+    {
+     "who": "Топа",
+     "x": 0.56,
+     "z": 0.35,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.61,
+     "z": 0.25,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.5,
+     "big": 2.0
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "do": "cheer",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "name": "39t_sredn",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.4,
+     "z": 0.15,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.45,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.51,
+     "z": 0,
+     "face": "camera"
+    },
+    {
+     "who": "Топа",
+     "x": 0.56,
+     "z": 0.3,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.61,
+     "z": 0.15,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.4
+    },
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.6
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "medium",
+    "on": "Филя",
+    "zoom": 1.25
+   },
+   "times": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+   ]
+  },
+  {
+   "name": "39t_gruppa",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.4,
+     "z": 0.15,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.45,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Филя",
+     "x": 0.51,
+     "z": 0,
+     "face": "camera"
+    },
+    {
+     "who": "Топа",
+     "x": 0.56,
+     "z": 0.3,
+     "face": "left"
+    },
+    {
+     "who": "Рон",
+     "x": 0.61,
+     "z": 0.15,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "snowflake",
+     "holder": "Филя",
+     "big": 2.4
+    },
+    {
+     "type": "magnifier",
+     "holder": "Пик",
+     "big": 1.6
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "happy",
+     "say": "Ура-а-а!",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.4,
+    0.7,
+    1.0,
+    1.3
+   ]
+  }
+ ]
+}
