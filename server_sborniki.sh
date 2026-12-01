@@ -6,7 +6,7 @@
 # Проверить, что скачалось:
 #   curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/studio/server_sborniki.sh | bash -s status
 D=/var/www/mebel/s9kbars-sb
-NAMES="27-31 32-36 27-36"
+NAMES="27-31 32-36 27-36 37-41"
 mkdir -p "$D"
 if [ "$1" = "status" ]; then
   ls -la "$D"
