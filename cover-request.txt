@@ -1,9 +1,9 @@
-# 2026-12-01 — сборник 37–41 (обложка k30: фон и санки 40b, фонарик 41b, смеющиеся герои — covers/sb37-41): 7 языков, en — для сверки картинки с русской
-sb37-41 sb37-41 k30.py el=40b
-en;33 MIN;5 EPISODES|IN A ROW!
-es;33 MIN;¡5 EPISODIOS|SEGUIDOS!
-pt;33 MIN;5 EPISÓDIOS|SEGUIDOS!
-de;33 MIN.;5 FOLGEN|AM STÜCK!
-hi;33 मिनट;लगातार|5 एपिसोड!
-fr;33 MIN;5 ÉPISODES|À LA SUITE !
-ar;33 دقيقة;5 حلقات|متتالية!
+# 2026-12-01 — серия 44 (сборка 44b, элементы 44 — те же герои и фон): обложки k30 на 7 языках, en — для сверки картинки с русской
+44b 44 k30.py el=44
+en;EPISODE 44;WHY DOES|SNOW CREAK?!
+es;EPISODIO 44;¿POR QUÉ CRUJE|LA NIEVE?!
+pt;EPISÓDIO 44;POR QUE A NEVE|RANGE?!
+de;FOLGE 44;WARUM KNIRSCHT|DER SCHNEE?!
+hi;एपिसोड 44;बर्फ़ क्यों|चरमराती है?!
+fr;ÉPISODE 44;POURQUOI LA NEIGE|CRISSE ?!
+ar;الحلقة 44;لماذا يطقطق|الثلج؟!
