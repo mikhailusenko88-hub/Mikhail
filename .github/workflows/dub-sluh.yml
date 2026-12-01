@@ -48,8 +48,13 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
           pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts pykakasi --extra-index-url https://download.pytorch.org/whl/cpu
           python -m spacy download en_core_web_sm -q || true
+      - name: Японский (Kokoro ja)
+        if: startsWith(matrix.j.l, 'ja')
+        run: |
+          pip install -q "misaki[ja]" --extra-index-url https://download.pytorch.org/whl/cpu || true
+          for p in cutlet fugashi unidic-lite jaconv mojimoji pyopenjtalk; do pip install -q $p || echo "нет $p"; done
       - name: Файлы сборки
         run: |
           mkdir -p "tmp_dubsrc/$NAME"

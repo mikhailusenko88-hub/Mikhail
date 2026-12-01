@@ -12,13 +12,14 @@ import numpy as np
 
 import dubcore as D
 
-NAME, LANG = sys.argv[1], sys.argv[2]
+NAME, LANGT = sys.argv[1], sys.argv[2]
+LANG = LANGT.split("_")[0]   # 02.12: «ja_p1» — проба с тегом: отчёт report_ja_p1.json, язык ja
 LIM = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 0
 SRM = 44100
 G = json.load(open("geroi.json", encoding="utf-8"))
 OUT = os.path.join("out_sluh", NAME)
 os.makedirs(os.path.join(OUT, "tmp"), exist_ok=True)
-REP = json.load(open(f"out_dub/{NAME}/report_{LANG}.json", encoding="utf-8"))
+REP = json.load(open(f"out_dub/{NAME}/report_{LANGT}.json", encoding="utf-8"))
 WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|wo|wer|wen|wem|wessen|warum|wieso|weshalb|wie|wann|welche[rsmn]?|woher|wohin)\b",
       "es": r"^(¿)?(qué|dónde|quién|quiénes|por qué|cómo|cuándo|cuál|adónde)\b", "pt": r"^(o que|que|onde|quem|por que|porque|como|quando|qual)\b",
       "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel)", "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)", "ar": r"$^"}
@@ -153,9 +154,9 @@ def main():
          "clear": round(float(np.mean([x["clear"] for x in ok])), 1) if ok else None,
          "q_yesno": sum(1 for x in ok if x["kind"] == "вопр-да/нет"), "q_bad": [x["i"] for x in qbad], "q_lost_by_vc": [x["i"] for x in qlost],
          "flat": [x["i"] for x in flat], "fast": [x["i"] for x in fast], "minutes": round((time.time() - t0) / 60, 1)}
-    json.dump({"summary": S, "rows": res}, open(os.path.join(OUT, f"{LANG}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"summary": S, "rows": res}, open(os.path.join(OUT, f"{LANGT}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    M = [f"# Слух дубляжа {NAME} — {LANG}", "",
+    M = [f"# Слух дубляжа {NAME} — {LANGT}", "",
          f"Реплик {S['n']}. Естественность UTMOS (1–5; живой диктор ≈ 4–4,5): родной голос-источник **{S['mos_src']}** → после перекраски **{S['mos_vc']}** → итог **{S['mos_out']}**.",
          f"Разборчивость (large-v3-turbo): {S['clear']} %.", "",
          "По героям (итог / источник): " + ", ".join(f"{h} {S['by_hero'][h]} / {S['by_hero_src'][h]}" for h in S["by_hero"]), "",
@@ -174,7 +175,7 @@ def main():
             continue
         ps, po = x["pitch"]["src"] or {}, x["pitch"]["out"] or {}
         M.append(f"| {x['i']} | {x['name']} | {x['kind']} | {x['text']} | {x['mos']['src']}/{x['mos']['vc']}/{x['mos']['out']} | {ps.get('end')}→{po.get('end')} | {po.get('range')} | {x['sps']} | {x['clear']} |")
-    open(os.path.join(OUT, f"{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
+    open(os.path.join(OUT, f"{LANGT}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
 
     # пары «источник → итог» для худших 8 (по потере при перекраске): слушать глазами и ушами
     pieces = []
@@ -184,7 +185,7 @@ def main():
     if pieces:
         p = os.path.join(OUT, "tmp", "pairs.wav")
         D.save(np.concatenate(pieces), p)
-        D.ff("-i", p, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-codec:a", "libmp3lame", "-q:a", "4", os.path.join(OUT, f"pairs_{LANG}.mp3"))
+        D.ff("-i", p, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-codec:a", "libmp3lame", "-q:a", "4", os.path.join(OUT, f"pairs_{LANGT}.mp3"))
     D.log("готово", S)
 
 
