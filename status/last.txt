@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-11-30 слот 3: mass_cars №19 https://youtube.com/shorts/TcI5f7vW1ak, за 39 с
+ВЫЛОЖЕНО 2026-12-01 слот 1: mass_cars №20 https://youtube.com/shorts/pYzmOUCoHf4, за 32 с
 
 {
- "title": "1000 ta shar! Nexia, Spark, Gentra… Qaysi mashina yutadi? Какая машина победит? №19 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Equinox, Kia K5, Epica, Captiva, Labo, Spark, Nexia, Cobalt, Damas, Gentra\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Cobalt, Nexia, Malibu… Qaysi mashina yutadi? Какая машина победит? №20 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Malibu, Tracker, Jiguli, Epica, Cobalt, Nexia, Gentra, Lacetti, BYD Song, Chery Tiggo\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -18,26 +18,26 @@
   "mashina",
   "chevrolet",
   "1000 marbles",
-  "Equinox",
-  "Kia K5",
-  "Epica",
-  "Captiva"
+  "Malibu",
+  "Tracker",
+  "Jiguli",
+  "Epica"
  ]
 }
 
 --- журнал (время Ташкента) ---
-19:35:36 режим publish, событие workflow_dispatch
-19:35:36 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:48 комментарии: роликов просмотрено: 15, комментариев: 0
-19:35:49 «1000 ta shar» (cars) №19: Equinox, Kia K5, Epica, Captiva, Labo, Spark, Nexia, Cobalt, Damas, Gentra
-19:35:53 «1000 шарик»: действие 21.9 с, ролик 26.4 с; в кубке 347; победа Gentra 42
-19:35:53 кадр 0 / 793
-19:35:57 кадр 150 / 793
-19:36:00 кадр 300 / 793
-19:36:02 кадр 450 / 793
-19:36:05 кадр 600 / 793
-19:36:09 кадр 750 / 793
-19:36:12 ролик готов: 26 с, 11 МБ, сборка 36 с; победил Gentra, топ-3: Gentra, Kia K5, Damas, в кубке 347
-19:36:13 YouTube: https://youtube.com/shorts/TcI5f7vW1ak
-19:36:14 в плейлисте
-19:36:14 статус: public uploaded
+11:36:13 режим publish, событие workflow_dispatch
+11:36:13 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+11:36:20 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+11:36:22 «1000 ta shar» (cars) №20: Malibu, Tracker, Jiguli, Epica, Cobalt, Nexia, Gentra, Lacetti, BYD Song, Chery Tiggo
+11:36:26 «1000 шарик»: действие 20.9 с, ролик 25.4 с; в кубке 341; победа Nexia 41
+11:36:26 кадр 0 / 763
+11:36:29 кадр 150 / 763
+11:36:32 кадр 300 / 763
+11:36:34 кадр 450 / 763
+11:36:37 кадр 600 / 763
+11:36:41 кадр 750 / 763
+11:36:43 ролик готов: 25 с, 11 МБ, сборка 30 с; победил Nexia, топ-3: Nexia, Cobalt, Malibu, в кубке 341
+11:36:44 YouTube: https://youtube.com/shorts/pYzmOUCoHf4
+11:36:45 в плейлисте
+11:36:45 статус: public uploaded
