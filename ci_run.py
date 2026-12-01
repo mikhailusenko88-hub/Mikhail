@@ -27,7 +27,7 @@ LONG_SLOTS = {(6, 2)}                           # (день недели: 0 = п
 ARENA_SLOT = 3      # с 15.11.2026: слот 3 — ролик из игры Flagball Arena (проверка H14), гонки — в слотах 1 и 2
 from season import ARENA_ON   # 15.11.2026: ролики из игры выключены, слот 3 — снова гонка (season.py)
 GAMES_REPO = "https://github.com/mikhailusenko88-hub/Mikhail"
-ARENA_SERVER = "wss://89.126.192.214/ws"
+ARENA_SERVER = "ws://flagball-arena.duckdns.org:8091/ws"
 
 
 def long_due(d, slot, final, req):
