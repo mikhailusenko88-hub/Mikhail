@@ -2,7 +2,14 @@
 # TCP-«пинг» на порты 443 и 22 нашего сервера и, для сравнения, соседа по сети Hoster.kz.
 import json, time, urllib.request, urllib.error, collections, sys
 API = "https://api.globalping.io/v1"
-TARGETS = [("82.197.73.170", 22, "вход :22")]  # 01.12.2026 19:30: новый вход после Change IP (выход 103 снаружи закрыт — не проверяем)
+# 02.12.2026: адрес входа не храним в открытом репозитории — берём по имени DuckDNS в момент проверки.
+# Порт 22 (SSH) и 8080 (страницы на сервере): если ТСПУ закроет только порт 22, по 8080 видно, что адрес жив.
+import socket as _s
+try:
+    _ENTRY = _s.gethostbyname("nimble-ibex.duckdns.org")
+except Exception as _e:
+    print("не узнал адрес входа по имени nimble-ibex.duckdns.org:", _e); sys.exit(1)
+TARGETS = [(_ENTRY, 22, "вход :22"), (_ENTRY, 8080, "вход :8080")]
 
 # 01.12.2026: строки «scan: CIDR | имя» в regions.txt — найти в сети живой адрес (порт 443/22, проверка из GitHub)
 # и проверить из России его вместо TARGETS: так выбираем сеть для Change IP (не закрыта ли она целиком).

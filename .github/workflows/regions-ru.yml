@@ -1,10 +1,16 @@
 name: regions-ru
-# Доступность сервера 89.126.192.214 из разных регионов России (Globalping). Запуск — изменение regions.txt.
+# Доступность входа VPN (имя nimble-ibex) из разных регионов России (Globalping). Запуск — изменение regions.txt
+# или раз в день с сервера (vpn-dozor, input dozor=1): вход закрыт — проверка красная, GitHub пришлёт письмо.
 on:
   push:
     branches: [srv-check]
     paths: ['regions.txt']
   workflow_dispatch:
+    inputs:
+      dozor:
+        description: '1 — ежедневный дозор: если вход VPN закрыт из России, проверка станет красной (письмо Михаилу)'
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -23,3 +29,16 @@ jobs:
           git config user.name "srv-check"; git config user.email "srv-check@users.noreply.github.com"
           git add status; git commit -m "regions status" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin srv-check && git push -q origin HEAD:srv-check && break; sleep 5; done
+      - name: dozor
+        if: ${{ inputs.dozor == '1' }}
+        run: |
+          line=$(grep -m1 'Точек, откуда НАШ сервер открывается' status/regions.txt || true)
+          ok=$(echo "$line" | grep -oE '[0-9]+ из [0-9]+' | awk '{print $1}')
+          all=$(echo "$line" | grep -oE '[0-9]+ из [0-9]+' | awk '{print $3}')
+          echo "дозор: ${line:-нет итога}"
+          if [ -z "$all" ] || [ "$all" -lt 10 ]; then echo "::warning::мало точек Globalping в России (${all:-0}) — вывод не делаю"; exit 0; fi
+          if [ $((ok * 2)) -lt "$all" ]; then
+            echo "::error::Вход VPN, похоже, ЗАКРЫТ из России: открыт только из $ok точек из $all. Нужна смена адреса (Change IP + vpn-swap newentry)."
+            exit 1
+          fi
+          echo "вход открыт из $ok точек из $all — всё в порядке"

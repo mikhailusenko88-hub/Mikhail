@@ -19,6 +19,8 @@ jobs:
       - name: check server
         run: |
           IP=$(head -1 ip.txt 2>/dev/null | tr -d ' \r\n'); [ -z "$IP" ] && IP=89.126.192.214
+          # 02.12.2026: в ip.txt может стоять имя (nimble-ibex.duckdns.org) — адрес узнаём в момент проверки, в репозитории его нет
+          case "$IP" in *[a-z]*) IP=$(getent ahostsv4 "$IP" | awk 'NR==1{print $1}');; esac
           export IP
           NET=$(echo $IP | cut -d. -f1-3).0/24
           mkdir -p status
