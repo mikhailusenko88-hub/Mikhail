@@ -20,6 +20,15 @@
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh | bash -s -- ВТОРОЙ_IP
 После установки скрипт сам проверяет выход и при неудаче всё откатывает. Дальше: `vpn-exit status`, `vpn-exit remove`.
 
+**Сервер тоже через выход** (02.12.2026, перед переносом ботов с казахстанского): `vpn-exit srv on`.
+Новые соединения самого сервера (боты, YouTube, GitHub, обновления) идут через выход 103.177.249.102 —
+вход (сейчас 82.197.73.170) только принимает подключения (VPN, SSH, сайты) и нигде не светится.
+Зачем: российские сервисы передают зарубежные адреса для блокировки (новости 01.12.2026: блокируют за 1–2 дня);
+если бот хоть раз обратится к ним со входа — сгорит вход. IPv6 сервера для своих новых соединений закрыт.
+Проверки входа (vpn-swap, vpn-exit status) идут от группы `vhod` — им через вход можно. Убрать: `vpn-exit srv off`.
+Обновить и включить (Termius, хост входа):
+    curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on
+
 ## vpn-swap — запасной вход на втором адресе (30.11.2026)
 - `vpn-swap.sh` — переключение VPN на второй адрес 103.177.249.102, если вход 206.168.213.210 заблокируют в России. Ключи на устройствах прежние (имя nimble-ibex.duckdns.org), DuckDNS переключается сам за ≤5 мин.
   Поставить: `ssh root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install'`

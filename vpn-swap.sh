@@ -45,7 +45,9 @@ load(){
   for v in EXIT_IP XIF XGW ENTRY_IF ENTRY_GW ENTRY_IP; do [ -n "${!v:-}" ] || { say "!! В настройках нет $v"; exit 1; }; done
 }
 is_on(){ [ "$(cat "$STATE" 2>/dev/null)" = on ]; }
-trace_ip(){ curl -s --max-time 12 "$@" https://1.1.1.1/cdn-cgi/trace 2>/dev/null | awk -F= '/^ip=/{print $2}'; }
+# проверки адреса — от группы vhod: в режиме vpn-exit srv они идут через вход (а не через выход, как боты)
+as_entry(){ if getent group vhod >/dev/null 2>&1 && command -v setpriv >/dev/null; then setpriv --regid vhod --clear-groups "$@"; else "$@"; fi; }
+trace_ip(){ as_entry curl -s --max-time 12 "$@" https://1.1.1.1/cdn-cgi/trace 2>/dev/null | awk -F= '/^ip=/{print $2}'; }
 vpn_ct(){ docker ps --format '{{.Names}}' 2>/dev/null | grep -E '^amnezia-(awg|wireguard)' | head -1; }
 ct_ip(){ local ct pid; ct=$(vpn_ct); [ -n "$ct" ] || return 0; pid=$(docker inspect -f '{{.State.Pid}}' "$ct" 2>/dev/null)
   [ -n "$pid" ] && nsenter -t "$pid" -n curl -s --max-time 12 https://1.1.1.1/cdn-cgi/trace 2>/dev/null | awk -F= '/^ip=/{print $2}'; }
