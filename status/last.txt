@@ -1,7 +1,93 @@
-ТЕСТ ОК: анонс гранд-финала 2026-12-21 собран за 65 с (не выложен)
+ВЫЛОЖЕНО #83 2026-12-01 слот 2: Shorts https://youtube.com/shorts/T8i3GaMX_N4 (public, без длинного), за 356 с
 
-
+{
+ "title": "24 Countries, 3 Lives ❤️ Brazil vs Mexico vs Thailand | Country Marble Survival #2",
+ "description": "Flagball Arena · Season 3, Race 2 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Austria ❤❤❤, Bahrain ❤❤❤, Brazil ❤❤❤, Cambodia ❤❤❤, Comoros ❤❤❤, DR Congo ❤❤❤, Ecuador ❤❤❤, Gabon ❤❤❤, Iran ❤❤❤, Kenya ❤❤❤, Mexico ❤❤❤, Mozambique ❤❤❤, Niger ❤❤❤, Poland ❤❤❤, Saint Lucia ❤❤❤, Serbia ❤❤❤, Solomon Islands ❤❤❤, Sudan ❤❤❤, Syria ❤❤❤, Tajikistan ❤❤❤, Thailand ❤❤❤, United Arab Emirates ❤❤❤, Uruguay ❤❤❤, Yemen ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 3/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 83,
+ "date": "2026-12-01",
+ "slot": 2,
+ "season": 3,
+ "round": 1,
+ "heat": 2,
+ "heats": 67,
+ "survive": 16,
+ "final": false,
+ "kind": "heat",
+ "label": "RACE 2/67",
+ "n": 24,
+ "lives_mode": true,
+ "losers": 8,
+ "mega": false,
+ "codes": [
+  "ke",
+  "br",
+  "sd",
+  "mx",
+  "rs",
+  "pl",
+  "kh",
+  "ir",
+  "sb",
+  "ne",
+  "at",
+  "ec",
+  "km",
+  "th",
+  "cd",
+  "uy",
+  "lc",
+  "bh",
+  "mz",
+  "ae",
+  "ye",
+  "ga",
+  "sy",
+  "tj"
+ ],
+ "spans": [
+  [
+   7.800000000000001,
+   71.96666666666667,
+   75.56666666666666
+  ],
+  [
+   79.16666666666666,
+   141.0,
+   144.6
+  ],
+  [
+   148.2,
+   210.5,
+   214.1
+  ]
+ ],
+ "duration": 239.1,
+ "heats_in_video": 1,
+ "races": [
+  83
+ ],
+ "featured": [
+  "br",
+  "mx",
+  "th"
+ ]
+}
 
 --- журнал ---
-11:57:36 режим test, 2026-12-21: анонс гранд-финала (H13), сезон не двигается
-11:58:39 анонс готов: 16.6 с, 11 МБ — Grand Final in 2 days 🏆 Top 32 right now — is your country in? Marble Race #shorts
+14:30:58 режим publish, гонка #83, 2026-12-01 слот 2, событие workflow_dispatch
+14:30:58 по плану: S3 RACE 2/67
+14:30:59 канал: Flagball Arena
+14:30:59 в этом видео заездов: 1 (раунд 1, осталось в раунде 66)
+гонка #83 2026-12-01 слот 2: S3 RACE 2/67, 24→16, участники: KEN BRA SDN MEX SRB POL KHM IRN SLB NER AUT ECU COM THA COD URY LCA BHR MOZ ARE YEM GAB SYR TJK
+  этап 1: 24→21, блоков 12 ['windmills', 'rotor', 'stairs', 'ring_gate', 'comb', 'zigzag', 'pendulums', 'twin_rings', 'drum', 'sliders', 'tunnels', 'bumpers'], Q-финиш 61.6 c, кадров 1925
+  этап 2: 21→19, блоков 11 ['zigzag', 'comb', 'drum', 'stairs', 'twin_rings', 'pushers', 'ring_gate', 'tunnels', 'sliders', 'rotor', 'bumpers'], Q-финиш 59.3 c, кадров 1855
+  этап 3: 19→16, блоков 11 ['tunnels', 'ring_gate', 'rotor', 'zigzag', 'sliders', 'glass', 'pushers', 'comb', 'pegs', 'pendulums', 'twin_rings'], Q-финиш 59.7 c, кадров 1869
+длительность ролика ≈ 4.0 мин
+готово: 7173 кадров за 339 с
+кадров 7173, 3.98 мин, рендер 340 с
+выжили: BRA KEN MOZ THA AUT SDN COM SRB BHR SYR NER YEM GAB POL SLB MEX
+14:36:39 заезд 1/1 готов: 128 МБ, 341 с
+14:36:39 видео готово: 128 МБ, 4.0 мин, 341 с с начала; название: 24 Countries, 3 Lives ❤️ Brazil vs Mexico vs Thailand | Country Marble Survival #2
+14:36:53 Shorts готов: 26 с — Brazil vs Mexico vs Thailand 😱 Who Survives? Country Marble Race #shorts
+14:36:53 длинное видео в этом слоте: нет (только Shorts)
+14:36:54 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
