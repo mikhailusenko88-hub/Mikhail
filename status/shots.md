@@ -1,3 +1,3 @@
-# Скриншоты сайта — 2026-11-30 12:52 UTC
+# Скриншоты сайта — 2026-12-01 16:12 UTC
 
-- **a908m** mobile https://nashdekor.ru/p/a908/?s=304 — ok; ошибки консоли: ['CHECK buy prev=colors top=793']
+- **vadim38** mobile http://89.126.192.214:8080/mebel/n9fscxho/ — ok; ошибки консоли: ['Failed to load resource: the server responded with a status of 404 (Not Found)']
