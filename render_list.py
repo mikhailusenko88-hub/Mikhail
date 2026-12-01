@@ -6,6 +6,9 @@ python3 render_list.py <день> [слот]  ->  out/<name>.mp4 + out/<name>.tx
 набрал в 3,5 раза больше медианы. У Living Lines — три цитаты по очереди, уходят на первой.
 В плане такие ролики помечены "kind": "list": "header" — заголовок карточки (строки), "quotes" — ключи банка (до 6),
 "scenes" — одна акварель под списком, "music" — оркестровый стиль.
+H54 (01.12.2026, «да» Михаила): "items" вместо "quotes" — советы без авторов, как у соседа «Между строк»
+(«6 привычек, которые меняют жизнь» — 80 тыс. за сутки): [[совет жирным, пояснение], …]; под советом — пояснение
+вместо «— автор».
 """
 import json
 import sys
@@ -38,9 +41,12 @@ def author_short(a):
     return a.split("  ·  ")[0]
 
 
-def layout(items, size):
-    f_q = qc.font(qc.F_RU, size)
-    f_a = qc.font(qc.F_SMALL, max(25, int(size * 0.70)))
+F_BOLD = f"{qc.FONTS}/PT_Serif-Web-Bold.ttf"
+
+
+def layout(items, size, advice=False):
+    f_q = qc.font(F_BOLD if advice else qc.F_RU, size)
+    f_a = qc.font(qc.F_SMALL, max(25, int(size * (0.78 if advice else 0.70))))
     blocks, y = [], LIST_TOP
     for k, (ru, au) in enumerate(items):
         lines = qc.wrap_text(ru, f_q, X_MAX - X_TXT)
@@ -48,16 +54,22 @@ def layout(items, size):
         b = dict(n=k + 1, y=y, lines=lines, f_q=f_q, f_a=f_a, au=au, lh=lh)
         y += lh * len(lines) + int(size * 0.18)
         b["y_auth"] = y
-        y += int(f_a.size * 1.25) + int(size * 0.62)
+        b["au_lines"] = qc.wrap_text(au, f_a, X_MAX - X_TXT) if advice else ["— " + au]
+        b["alh"] = int(f_a.size * 1.25)
+        y += b["alh"] * len(b["au_lines"]) + int(size * 0.62)
         blocks.append(b)
     return blocks, y
 
 
 def card(v, log=print):
-    items = [(flat(QUOTES[q]["ru"]), author_short(QUOTES[q]["author_ru"])) for q in v["quotes"]]
+    advice = bool(v.get("items"))
+    if advice:
+        items = [(a, b) for a, b in v["items"]]
+    else:
+        items = [(flat(QUOTES[q]["ru"]), author_short(QUOTES[q]["author_ru"])) for q in v["quotes"]]
     # шрифт — самый крупный, при котором список влезает до низа зоны текста
     for size in range(48, 33, -1):
-        blocks, y_end = layout(items, size)
+        blocks, y_end = layout(items, size, advice)
         if y_end <= 1250:
             break
     log(f"  шрифт цитат {size}, список до {y_end}")
@@ -96,12 +108,13 @@ def card(v, log=print):
         d.text((X_NUM + 20 - tw / 2, cy - (asc + dsc) / 2 + 2), num, font=f_n, fill=(250, 244, 232, 255))
         for i, s in enumerate(b["lines"]):
             img.alpha_composite(qc.text_sprite(s, b["f_q"], INK), (X_TXT - 10, b["y"] + i * b["lh"]))
-        img.alpha_composite(qc.text_sprite("— " + b["au"], b["f_a"], AUTH), (X_TXT - 10, b["y_auth"]))
+        for i, s in enumerate(b["au_lines"]):
+            img.alpha_composite(qc.text_sprite(s, b["f_a"], AUTH), (X_TXT - 10, b["y_auth"] + i * b["alh"]))
     # вопрос для комментариев (как у zdoroviedushi)
     if v.get("ask"):
         spr = qc.text_sprite(v["ask"], qc.font(qc.F_EN, 40, 600), (110, 84, 62, 255))
         img.alpha_composite(spr, (int((W - spr.size[0]) / 2), y_end - 6))
-    return img.convert("RGB"), sum(len(flat(QUOTES[q]["ru"]).split()) for q in v["quotes"])
+    return img.convert("RGB"), sum(len(f"{a} {b}".split()) if advice else len(a.split()) for a, b in items)
 
 
 def render(v, out_path, log=print):
