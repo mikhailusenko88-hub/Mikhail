@@ -1696,72 +1696,236 @@
 | k42t_172 |  | — | 0.667 | 0 (+0) | 0/2 |
 | k42t_172_ref | edge:ru-RU-SvetlanaNeural | 4.0 | 1.0 | 0 (+0) | 0/2 |
 | k44b_009 |  | — | 0.833 | 0 (+0) | 1/2 |
+| k44b_009_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 1 (+0) | 1/2 |
+| k44b_025 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44b_025_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44b_033 |  | — | 0.667 | 0 (+0) | 1/2 |
+| k44b_033_ref | edge:ru-RU-SvetlanaNeural | — | 0.727 | 1 (+0) | 1/2 |
+| k44b_043 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_043_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
 | k44b_061 |  | — | 1.0 | 0 (+0) | 0/1 |
+| k44b_061_ref | edge:ru-RU-SvetlanaNeural | — | 0.727 | 0 (+0) | 1/1 |
+| k44b_083 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44b_083_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44b_086 |  | — | 0.0 | 1 (+0) | 1/2 |
 | k44b_086_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 0 (+0) | 1/2 |
+| k44b_099 |  | — | 0.769 | 0 (+1) | 2/2 |
 | k44b_099_ref | edge:ru-RU-SvetlanaNeural | — | 0.769 | 0 (+2) | 2/2 |
+| k44b_113 |  | — | 1.0 | 1 (+0) | 0/1 |
+| k44b_113_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 1 (+0) | 0/1 |
+| k44b_122 |  | — | 0.667 | 0 (+0) | 0/1 |
+| k44b_122_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 0 (+0) | 0/1 |
 | k44b_133 |  | — | 1.0 | 0 (+0) | 0/1 |
+| k44b_133_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
 | k44b_146 |  | — | 1.0 | 0 (+1) | 0/1 |
 | k44b_146_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
+| k44b_159 |  | — | 0.8 | 0 (+0) | 1/1 |
+| k44b_159_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 1/1 |
+| k44b_162 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_163 |  | — | 0.833 | 0 (+0) | 1/2 |
 | k44b_163_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 0 (+0) | 2/2 |
+| k44b_165 |  | — | 1.0 | 0 (+0) | 2/4 |
+| k44b_165_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/4 |
 | k44b_169 |  | — | 0.714 | 0 (+0) | 1/3 |
 | k44b_169_ref | edge:ru-RU-SvetlanaNeural | — | 0.714 | 0 (+0) | 2/3 |
+| k44b_171 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_171_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_177 |  | — | 1.0 | 0 (+0) | 1/1 |
 | k44b_177_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_193 |  | — | 0.8 | 1 (+0) | 2/2 |
 | k44b_193_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 1 (+0) | 1/2 |
+| k44b_198 |  | — | 0.64 | 0 (+0) | 3/3 |
 | k44b_198_ref | edge:ru-RU-SvetlanaNeural | — | 0.64 | 1 (+1) | 3/3 |
+| k44b_219 |  | — | 0.8 | 1 (+0) | 1/2 |
+| k44b_219_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 1 (+0) | 2/2 |
 | k44f_008 |  | — | 1.0 | 0 (+0) | 1/3 |
+| k44f_008_ref | edge:ru-RU-SvetlanaNeural | — | 0.615 | 2 (+0) | 0/3 |
+| k44f_014 |  | — | 0.857 | 0 (+0) | 0/2 |
 | k44f_014_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 1 (+0) | 2/2 |
+| k44f_032 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44f_040 |  | — | 0.8 | 0 (+0) | 0/2 |
 | k44f_040_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/2 |
 | k44f_060 |  | — | 0.667 | 0 (+0) | 0/3 |
+| k44f_063 |  | — | 1.0 | 0 (+0) | 0/1 |
+| k44f_063_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/1 |
+| k44f_085 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44f_085_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 0/2 |
+| k44f_096 |  | — | 0.857 | 1 (+0) | 1/2 |
+| k44f_096_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 2 (+0) | 2/2 |
+| k44f_114 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44f_114_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+1) | 1/1 |
+| k44f_116 |  | — | 0.0 | 0 (+0) | 0/1 |
+| k44f_116_ref | edge:ru-RU-SvetlanaNeural | — | 0.0 | 0 (+0) | 0/1 |
+| k44f_119 |  | — | 0.75 | 0 (+1) | 1/2 |
+| k44f_119_ref | edge:ru-RU-SvetlanaNeural | — | 0.444 | 2 (+0) | 0/2 |
+| k44f_131 |  | — | 0.875 | 0 (+1) | 0/2 |
+| k44f_131_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 1 (+0) | 2/2 |
+| k44f_136 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44f_136_ref | edge:ru-RU-SvetlanaNeural | — | 0.5 | 1 (+0) | 1/1 |
+| k44f_145 |  | — | 0.8 | 0 (+0) | 1/1 |
+| k44f_145_ref | edge:ru-RU-SvetlanaNeural | — | 0.6 | 1 (+0) | 1/1 |
+| k44f_183 |  | — | 0.824 | 0 (+0) | 0/1 |
 | k44f_183_ref | edge:ru-RU-SvetlanaNeural | — | 0.824 | 0 (+0) | 0/1 |
+| k44f_185 |  | — | 1.0 | 1 (+0) | 0/1 |
+| k44f_185_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 0/1 |
 | k44f_187 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44f_187_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44f_196 |  | — | 0.6 | 0 (+0) | 1/1 |
+| k44f_196_ref | edge:ru-RU-SvetlanaNeural | — | 0.364 | 0 (+0) | 1/1 |
+| k44f_207 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44f_207_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 2/2 |
+| k44f_217 |  | — | 0.8 | 0 (+0) | 0/3 |
+| k44f_217_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 1 (+0) | 2/3 |
+| k44p_010 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44p_010_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/2 |
 | k44p_011 |  | — | 1.0 | 1 (+0) | 2/2 |
 | k44p_011_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/2 |
+| k44p_015 |  | — | 0.857 | 0 (+0) | 2/3 |
+| k44p_015_ref | edge:ru-RU-SvetlanaNeural | — | 0.857 | 1 (+0) | 2/3 |
+| k44p_018 |  | — | 0.818 | 0 (+0) | 1/2 |
+| k44p_042 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44p_042_ref | edge:ru-RU-SvetlanaNeural | — | 0.889 | 0 (+0) | 2/2 |
 | k44p_044 |  | — | 0.857 | 0 (+0) | 2/2 |
+| k44p_044_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 2/2 |
+| k44p_046 |  | — | 0.824 | 0 (+0) | 2/2 |
+| k44p_046_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 2/2 |
+| k44p_078 |  | — | 0.381 | 0 (+0) | 2/2 |
+| k44p_078_ref | edge:ru-RU-SvetlanaNeural | — | 0.333 | 0 (+0) | 2/2 |
+| k44p_082 |  | — | 0.8 | 0 (+1) | 1/2 |
+| k44p_082_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 1/2 |
+| k44p_084 |  | — | 0.833 | 1 (+1) | 2/2 |
 | k44p_089 |  | — | 0.6 | 0 (+0) | 0/1 |
+| k44p_089_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 0/1 |
 | k44p_095 |  | — | 0.714 | 1 (+0) | 1/2 |
 | k44p_095_ref | edge:ru-RU-SvetlanaNeural | — | 0.714 | 0 (+0) | 1/2 |
+| k44p_098 |  | — | 0.824 | 0 (+0) | 2/2 |
+| k44p_098_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 2/2 |
+| k44p_107 |  | — | 0.833 | 0 (+0) | 0/2 |
+| k44p_107_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44p_115 |  | — | 0.778 | 1 (+0) | 2/3 |
+| k44p_115_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 2 (+0) | 2/3 |
+| k44p_117 |  | — | 1.0 | 1 (+0) | 2/2 |
+| k44p_117_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 1 (+0) | 2/2 |
 | k44p_118 |  | — | 0.588 | 0 (+0) | 2/2 |
+| k44p_118_ref | edge:ru-RU-SvetlanaNeural | — | 0.778 | 1 (+0) | 2/2 |
+| k44p_120 |  | — | 0.889 | 0 (+0) | 2/3 |
+| k44p_120_ref | edge:ru-RU-SvetlanaNeural | — | 0.889 | 0 (+1) | 2/3 |
+| k44p_121 |  | — | 0.857 | 1 (+1) | 2/2 |
+| k44p_121_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44p_123 |  | — | 0.545 | 0 (+0) | 0/1 |
+| k44p_123_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
 | k44p_132 |  | — | 0.667 | 0 (+0) | 2/2 |
+| k44p_132_ref | edge:ru-RU-SvetlanaNeural | — | 0.632 | 1 (+0) | 2/2 |
+| k44p_134 |  | — | 0.75 | 0 (+1) | 2/2 |
+| k44p_134_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 2/2 |
 | k44p_135 |  | — | 0.75 | 0 (+0) | 3/3 |
 | k44p_135_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 0 (+0) | 3/3 |
 | k44p_137 |  | — | 0.706 | 0 (+0) | 1/2 |
+| k44p_137_ref | edge:ru-RU-SvetlanaNeural | — | 0.778 | 1 (+0) | 2/2 |
+| k44p_147 |  | — | 0.952 | 0 (+1) | 2/2 |
+| k44p_147_ref | edge:ru-RU-SvetlanaNeural | — | 0.9 | 2 (+0) | 2/2 |
 | k44p_148 |  | — | 0.0 | 0 (+0) | 1/1 |
+| k44p_148_ref | edge:ru-RU-SvetlanaNeural | — | 0.2 | 0 (+0) | 1/1 |
+| k44p_167 |  | — | 0.0 | 0 (+0) | 0/1 |
 | k44p_167_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
+| k44p_184 |  | — | 0.462 | 2 (+0) | 2/4 |
 | k44p_184_ref | edge:ru-RU-SvetlanaNeural | — | 0.769 | 1 (+0) | 3/4 |
 | k44p_186 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44p_186_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 0 (+1) | 2/2 |
 | k44p_195 |  | — | 1.0 | 1 (+0) | 1/1 |
+| k44p_195_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 1 (+0) | 1/1 |
+| k44p_205 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44p_205_ref | edge:ru-RU-SvetlanaNeural | — | 0.9 | 0 (+0) | 1/1 |
+| k44r_004 |  | — | 0.571 | 0 (+0) | 1/1 |
+| k44r_004_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 0/1 |
+| k44r_012 |  | — | 0.875 | 0 (+0) | 2/2 |
 | k44r_012_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/2 |
+| k44r_016 |  | — | 0.769 | 0 (+0) | 1/3 |
 | k44r_016_ref | edge:ru-RU-SvetlanaNeural | — | 0.615 | 0 (+1) | 2/3 |
+| k44r_024 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_024_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
 | k44r_031 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_031_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_041 |  | — | 0.6 | 0 (+1) | 1/1 |
 | k44r_041_ref | edge:ru-RU-SvetlanaNeural | — | 0.75 | 1 (+0) | 0/1 |
 | k44r_047 |  | — | 1.0 | 0 (+0) | 1/1 |
 | k44r_057 |  | — | 0.75 | 0 (+0) | 2/2 |
+| k44r_057_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/2 |
+| k44r_065 |  | — | 1.0 | 1 (+0) | 2/2 |
 | k44r_065_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 2/2 |
+| k44r_071 |  | — | 0.444 | 0 (+1) | 1/1 |
+| k44r_079 |  | — | 0.833 | 0 (+0) | 2/2 |
+| k44r_079_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 1 (+0) | 1/2 |
+| k44r_088 |  | — | 0.333 | 0 (+0) | 1/1 |
 | k44r_088_ref | edge:ru-RU-SvetlanaNeural | — | 0.333 | 1 (+0) | 1/1 |
 | k44r_090 |  | — | 0.667 | 0 (+0) | 1/1 |
+| k44r_090_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 1 (+0) | 0/1 |
 | k44r_097 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_101 |  | — | 0.75 | 0 (+0) | 1/1 |
 | k44r_112 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_138 |  | — | 0.667 | 0 (+0) | 2/2 |
+| k44r_138_ref | edge:ru-RU-SvetlanaNeural | — | 0.778 | 0 (+0) | 2/2 |
+| k44r_144 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_144_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_149 |  | — | 0.857 | 0 (+0) | 2/2 |
+| k44r_151 |  | — | 0.833 | 0 (+0) | 2/3 |
 | k44r_151_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 1 (+0) | 1/3 |
+| k44r_158 |  | — | 0.462 | 0 (+0) | 1/2 |
+| k44r_158_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 1 (+0) | 1/2 |
 | k44r_160 |  | — | 1.0 | 0 (+0) | 0/0 |
+| k44r_160_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/0 |
 | k44r_170 |  | — | 1.0 | 0 (+0) | 1/1 |
 | k44r_170_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_199 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44r_199_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 2/2 |
 | k44r_208 |  | — | 1.0 | 1 (+0) | 1/1 |
+| k44r_208_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/1 |
+| k44r_212 |  | — | 0.4 | 0 (+1) | 0/0 |
+| k44r_212_ref | edge:ru-RU-SvetlanaNeural | — | 0.4 | 0 (+0) | 0/0 |
+| k44r_214 |  | — | 0.8 | 0 (+0) | 1/1 |
+| k44r_214_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 1/1 |
+| k44t_001 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_001_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 0/2 |
+| k44t_013 |  | — | 0.9 | 0 (+0) | 0/2 |
+| k44t_013_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 1/2 |
+| k44t_026 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44t_026_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+1) | 2/2 |
+| k44t_028 |  | — | 0.8 | 0 (+0) | 0/1 |
 | k44t_028_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 1/2 |
+| k44t_034 |  | — | 0.833 | 0 (+0) | 1/2 |
+| k44t_034_ref | edge:ru-RU-SvetlanaNeural | — | 0.5 | 1 (+0) | 1/2 |
+| k44t_045 |  | — | 1.0 | 0 (+0) | 1/1 |
 | k44t_045_ref | edge:ru-RU-SvetlanaNeural | — | 0.857 | 0 (+0) | 1/1 |
+| k44t_056 |  | — | 1.0 | 0 (+0) | 0/1 |
 | k44t_056_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/1 |
+| k44t_062 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_062_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_077 |  | — | 0.8 | 0 (+0) | 1/1 |
+| k44t_077_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/1 |
+| k44t_081 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_081_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 2/2 |
 | k44t_087 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_087_ref | edge:ru-RU-SvetlanaNeural | — | 0.75 | 0 (+0) | 2/2 |
 | k44t_110 |  | — | 0.667 | 0 (+0) | 0/1 |
+| k44t_110_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+1) | 1/1 |
 | k44t_125 |  | — | 0.545 | 1 (+0) | 2/2 |
 | k44t_125_ref | edge:ru-RU-SvetlanaNeural | — | 0.727 | 1 (+0) | 2/2 |
+| k44t_157 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_157_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_161 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44t_161_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 2/2 |
+| k44t_164 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_164_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
 | k44t_194 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_194_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_197 |  | — | 0.5 | 0 (+0) | 1/1 |
+| k44t_197_ref | edge:ru-RU-SvetlanaNeural | — | 0.5 | 0 (+0) | 1/1 |
+| k44t_206 |  | — | 1.0 | 0 (+0) | 2/2 |
 | k44t_206_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+1) | 2/2 |
+| k44t_211 |  | — | 0.4 | 0 (+0) | 0/0 |
+| k44t_211_ref | edge:ru-RU-SvetlanaNeural | — | 0.4 | 0 (+0) | 0/0 |
 | k44t_218 |  | — | 0.833 | 0 (+0) | 0/2 |
+| k44t_218_ref | edge:ru-RU-SvetlanaNeural | — | 0.5 | 0 (+0) | 1/2 |
 | ks_bad | silero:kseniya | 3.24 | 0.615 | 6 (+1) | 2/2 |
 | ks_homo_bad | silero:kseniya | 3.85 | 1.0 | 2 (+0) | 2/2 |
 | ks_long | silero:kseniya | 3.56 | 1.0 | 0 (+0) | 2/2 |
@@ -3095,6 +3259,9 @@
 | v4_emma | edge:en-US-EmmaMultilingualNeural | 3.8 | 0.967 | 0 (+0) | 3/4 |
 | v5_albina_free | silero_cis:ru_albina | 3.42 | 0.933 | 2 (+0) | 4/4 |
 | v6_dmitry_now | edge:ru-RU-DmitryNeural | 3.52 | 1.0 | 0 (+0) | 3/4 |
+| vadim_v03 | edge:ru-RU-SvetlanaNeural | 3.85 | 0.811 | 0 (+0) | 2/2 |
+| vadim_v04 | edge:ru-RU-SvetlanaNeural | 3.64 | 0.955 | 1 (+0) | 3/3 |
+| vadim_v05 | edge:ru-RU-SvetlanaNeural | 3.71 | 0.762 | 3 (+2) | 4/4 |
 | x33_000 | Серия 33e, Рон, голос iPhone, «ши|шка» | 1.25 | 0.857 | 0 (+0) | 3/4 |
 | x33_001 | Серия 33e, Рон, голос iPhone, «ши|шка» | 1.24 | 0.889 | 0 (+1) | 0/2 |
 | x33_002 | Серия 33e, Пик, голос iPhone, «ши|шка» | 1.27 | 1.0 | 2 (+0) | 2/2 |
