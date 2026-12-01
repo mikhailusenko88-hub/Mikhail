@@ -1,2 +1,2 @@
-# 02.12 00:55 МСК — Михаил: «Ставь» — обложки v5 (все пять 3D-героев, смеются, ярко; скрипты — ветка oblozhka-3d, kadr/sostav) на 40 и 39
-thumb 9WkWQUeXjCk 40 --file=covers/40/cover_v5.jpg --public
+# 02.12 00:45 МСК — Михаил: «Ставь» — обложка v5 на 39 (40 уже стоит)
+thumb 3U-NlUBrul4 39 --file=covers/39/cover_v5.jpg --public
