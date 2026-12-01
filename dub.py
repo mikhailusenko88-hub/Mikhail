@@ -183,6 +183,30 @@ def main():
         f0s[name] = G.get("f0", {}).get(name) or D.measure(ref)["f0"]
     D.log("высота героев", f0s)
 
+    # 01.12: «родной» образец героя для языка (geroi.json → natref.<язык>.<герой> = [голос kokoro, форманты F]).
+    # Перекраска в русский образец героя даёт акцент (хинди: «это хинди» 0,90 → 0,56). Вместо него — его же первые
+    # реплики в переводе, прочитанные родным голосом языка со сдвигом высоты к герою; источник — тот же голос, без pre.
+    NATREF = G.get("natref", {}).get(LANG, {})
+    natspec = {}
+    for name, (voice, F) in NATREF.items():
+        if name not in refs:
+            continue
+        spec0 = dict(((G["heroes"].get(name, {}).get("src") or {}).get(LANG)) or G["src"][LANG])
+        spec0.update(engine=spec0.get("engine", "kokoro"), voice=voice)
+        mine = [ln for ln in L["lines"] if ln["name"] == name and not ln["vocal"] and len((T.get(str(ln["i"])) or "").split()) >= 3][:4]
+        if not mine:
+            continue
+        pcs = []
+        for ln in mine:
+            s2 = D.trim(D.source(T[str(ln["i"])], spec0))
+            pcs += [D.trim(D.change(s2, f0=f0s[name], F=F)), D.silence(0.3)]
+        p = os.path.join(OUT, f"natref_{G['slug'].get(name, name)}.wav")
+        D.save(np.concatenate(pcs), p)
+        refs[name] = p
+        natspec[name] = spec0
+    if natspec:
+        D.log("родные образцы героев:", {k: v["voice"] for k, v in natspec.items()})
+
     # озвучка реплик
     rows, dub = [], {}
     starts = [ln["t"] for ln in L["lines"]]
@@ -205,7 +229,10 @@ def main():
         if hero.get("speed"):
             spec["speed"] = round(spec.get("speed", 1.0) * hero["speed"], 3)
         pre = (hero.get("pre") or {}).get(LANG) or hero.get("pre_all")
-        nxt = min([s for s in starts if s > ln["t"] + 0.05] + [L["dur"]])
+        if name in natspec:            # родной образец: источник — его голос, без подъёма высоты до перекраски
+            spec = dict(natspec[name], speed=spec.get("speed", natspec[name].get("speed", 1.0)))
+            pre = None
+        nxt =min([s for s in starts if s > ln["t"] + 0.05] + [L["dur"]])
         window = max(ln["bdur"], nxt - ln["t"] - 0.08)
         # длина русской реплики (и не дальше следующей); LENK — языку можно чуть длиннее русской, в паузу (хинди 26.11: голос медленный,
         # реплики ускорялись до ×1,45 — речь «торопится»)
