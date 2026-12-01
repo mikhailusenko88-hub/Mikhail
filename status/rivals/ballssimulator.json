@@ -2,67 +2,85 @@
  "handle": "ballssimulator",
  "page_status": 200,
  "channel_id": "UCWBjsYKhCg4vmdzieRFTQCw",
- "title": "Ball Simulator",
+ "title": null,
  "description": "",
- "header": [
-  "737 подписчиков",
-  "71 видео"
- ],
+ "header": [],
  "alerts": [],
- "images": {
-  "avatar": "https://yt3.googleusercontent.com/qDpxhX8DkbJVw2vv_-o1jnoLUC7ec1p9olhiY1l4wGGPU5K8NziAzIGDKNh4xmJDhxL2S2ZR=s900-c-k-c0x00ffffff-no-rj",
-  "banner": "https://yt3.googleusercontent.com/6Q94KnlfTZY8DoC_njM7wElsrcDLlXG2khB8vX1-DJCNtX9Tpjx6_yXxnX5Iqg5dtaHJ0VhyuKc=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
- },
- "checked": "2026-11-30 06:54 UTC",
+ "images": {},
+ "checked": "2026-12-01 06:54 UTC",
  "shorts_status": 200,
  "shorts": [
   {
+   "id": "C9YNI_Hi3oQ",
+   "title": "It starts with 1 ball... wait for the end 💥",
+   "views": "8 просмотров",
+   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 8 просмотров\""
+  },
+  {
+   "id": "BdqPcQn13Bo",
+   "title": "Every hit doubles them. Can the teardrop survive?",
+   "views": "613 просмотров",
+   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the teardrop survive?, 613 просмотров\""
+  },
+  {
+   "id": "Rxaau5Qehkg",
+   "title": "4,651 balls. 1 hexagon. Who wins?",
+   "views": "864 просмотра",
+   "a11y": "Воспроизвести короткое видео \"4,651 balls. 1 hexagon. Who wins?, 864 просмотра\""
+  },
+  {
+   "id": "TGBZBOLvRKs",
+   "title": "Only 1 ball at the start... 👀",
+   "views": "1 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Only 1 ball at the start... 👀, 1 тысяча просмотров\""
+  },
+  {
    "id": "0MS1prHaKb8",
    "title": "A pendulum vs. 1 ball (it doesn't end well)",
-   "views": "9 просмотров",
-   "a11y": "Воспроизвести короткое видео \"A pendulum vs. 1 ball (it doesn't end well), 9 просмотров\""
+   "views": "3,1 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"A pendulum vs. 1 ball (it doesn't end well), 3,1 тысячи просмотров\""
   },
   {
    "id": "fdVcMMP3vWY",
    "title": "Only 1 ball at the start... 👀",
-   "views": "653 просмотра",
-   "a11y": "Воспроизвести короткое видео \"Only 1 ball at the start... 👀, 653 просмотра\""
+   "views": "5,7 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Only 1 ball at the start... 👀, 5,7 тысячи просмотров\""
   },
   {
    "id": "NUFVh8Li8tQ",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": "737 просмотров",
-   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 737 просмотров\""
+   "views": "1,3 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 1,3 тысячи просмотров\""
   },
   {
    "id": "Fi6uVhJoWhA",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": "1,2 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 1,2 тысячи просмотров\""
+   "views": "8,1 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 8,1 тысячи просмотров\""
   },
   {
    "id": "4EQQimE_5aU",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": "19 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 19 тысяч просмотров\""
+   "views": "20 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 20 тысяч просмотров\""
   },
   {
    "id": "V47Zkv7sYlA",
    "title": "Every hit doubles them. Can the hexagon survive?",
-   "views": "4,5 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the hexagon survive?, 4,5 тысячи просмотров\""
+   "views": "5,4 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the hexagon survive?, 5,4 тысячи просмотров\""
   },
   {
    "id": "4x4Conrgp_Q",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": "2,9 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 2,9 тысячи просмотров\""
+   "views": "3,6 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 3,6 тысячи просмотров\""
   },
   {
    "id": "X2F2tgy6NZk",
    "title": "A battering ram vs. 1 ball (it doesn't end well)",
-   "views": "3,5 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"A battering ram vs. 1 ball (it doesn't end well), 3,5 тысячи просмотров\""
+   "views": "4,2 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"A battering ram vs. 1 ball (it doesn't end well), 4,2 тысячи просмотров\""
   },
   {
    "id": "u2Vd-L1qbcI",
@@ -73,44 +91,44 @@
   {
    "id": "XTByQpLiQc0",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": "850 просмотров",
-   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 850 просмотров\""
+   "views": "864 просмотра",
+   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 864 просмотра\""
   },
   {
    "id": "4Nx9BHS3vvk",
    "title": "How many balls until the teardrop breaks?",
-   "views": "48 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"How many balls until the teardrop breaks?, 48 тысяч просмотров\""
+   "views": "51 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"How many balls until the teardrop breaks?, 51 тысяча просмотров\""
   },
   {
    "id": "NIHL1eHwvJc",
    "title": "4,200 balls. 1 triangle. Who wins?",
-   "views": "27 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"4,200 balls. 1 triangle. Who wins?, 27 тысяч просмотров\""
+   "views": "28 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"4,200 balls. 1 triangle. Who wins?, 28 тысяч просмотров\""
   },
   {
    "id": "_acqBtRXPNg",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": "4,5 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 4,5 тысячи просмотров\""
+   "views": "4,6 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"It starts with 1 ball... wait for the end 💥, 4,6 тысячи просмотров\""
   },
   {
    "id": "oju5ivAS1yU",
    "title": "2,841 balls. 1 triangle. Who wins?",
-   "views": "26 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"2,841 balls. 1 triangle. Who wins?, 26 тысяч просмотров\""
+   "views": "27 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"2,841 balls. 1 triangle. Who wins?, 27 тысяч просмотров\""
   },
   {
    "id": "cx0-2MMuG6Q",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": "7,1 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 7,1 тысячи просмотров\""
+   "views": "7,2 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"This gets out of hand fast 😳 (wait for it), 7,2 тысячи просмотров\""
   },
   {
    "id": "g_znBYc7Js4",
    "title": "Every hit doubles them. Can the ring survive?",
-   "views": "16 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the ring survive?, 16 тысяч просмотров\""
+   "views": "17 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the ring survive?, 17 тысяч просмотров\""
   },
   {
    "id": "N4fVsxwHHts",
@@ -127,8 +145,8 @@
   {
    "id": "an47QEaDW4w",
    "title": "Every hit doubles them. Can the hexagon survive?",
-   "views": "6,2 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the hexagon survive?, 6,2 тысячи просмотров\""
+   "views": "6,3 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Every hit doubles them. Can the hexagon survive?, 6,3 тысячи просмотров\""
   },
   {
    "id": "qqm25WBsv6M",
@@ -151,8 +169,8 @@
   {
    "id": "vjz7ZDvydPQ",
    "title": "Will the teardrop hold? 1 ball vs. two side presses 💥",
-   "views": "28 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Will the teardrop hold? 1 ball vs. two side presses 💥, 28 тысяч просмотров\""
+   "views": "29 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Will the teardrop hold? 1 ball vs. two side presses 💥, 29 тысяч просмотров\""
   },
   {
    "id": "AeIgfw3e8Us",
@@ -193,8 +211,8 @@
   {
    "id": "8D8GCLLy8KE",
    "title": "1 ball becomes 9,741. Will it burst?",
-   "views": "122 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"1 ball becomes 9,741. Will it burst?, 122 тысячи просмотров\""
+   "views": "124 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"1 ball becomes 9,741. Will it burst?, 124 тысячи просмотров\""
   },
   {
    "id": "qbKi02omRMQ",
@@ -211,8 +229,8 @@
   {
    "id": "TvWXri4S2nI",
    "title": "Every squeeze splits a ball in two. How long can it last?",
-   "views": "5,6 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Every squeeze splits a ball in two. How long can it last?, 5,6 тысячи просмотров\""
+   "views": "5,7 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Every squeeze splits a ball in two. How long can it last?, 5,7 тысячи просмотров\""
   },
   {
    "id": "OUdu1jadYks",
@@ -277,140 +295,116 @@
   {
    "id": "cYfa4_vWimc",
    "title": "The most satisfying chain reaction 🔊",
-   "views": "361 просмотр",
-   "a11y": "Воспроизвести короткое видео \"The most satisfying chain reaction 🔊, 361 просмотр\""
-  },
-  {
-   "id": "EuAgumUp-pw",
-   "title": "How many balls fit in a hexagon? 🤯",
-   "views": "314 просмотров",
-   "a11y": "Воспроизвести короткое видео \"How many balls fit in a hexagon? 🤯, 314 просмотров\""
-  },
-  {
-   "id": "69d6gSEZqqc",
-   "title": "Can four stamping presses break the triangle? 💥",
-   "views": "273 просмотра",
-   "a11y": "Воспроизвести короткое видео \"Can four stamping presses break the triangle? 💥, 273 просмотра\""
-  },
-  {
-   "id": "tu7bSlSWmpc",
-   "title": "Watch 1 ball turn into 6,951 🤯",
-   "views": "288 просмотров",
-   "a11y": "Воспроизвести короткое видео \"Watch 1 ball turn into 6,951 🤯, 288 просмотров\""
-  },
-  {
-   "id": "8rr4K_m5t0o",
-   "title": "The most satisfying chain reaction 🔊",
-   "views": "7,5 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"The most satisfying chain reaction 🔊, 7,5 тысячи просмотров\""
+   "views": "364 просмотра",
+   "a11y": "Воспроизвести короткое видео \"The most satisfying chain reaction 🔊, 364 просмотра\""
   }
  ],
  "rss_status": 200,
  "rss": [
   {
+   "id": "C9YNI_Hi3oQ",
+   "published": "2026-12-01T06:30:31+00:00",
+   "title": "It starts with 1 ball... wait for the end 💥",
+   "views": 8,
+   "desc": "A capsule, a pair of jaws and a single ball. Every squeeze makes two out of one.\n29 seconds and 5,074 balls later, something has to give. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nWhich mechanism should be next?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #capsule #satisfyingvideo #physicssimulation"
+  },
+  {
+   "id": "BdqPcQn13Bo",
+   "published": "2026-12-01T05:00:32+00:00",
+   "title": "Every hit doubles them. Can the teardrop survive?",
+   "views": 613,
+   "desc": "One ball drops into a teardrop. Every time a flipper slaps a ball, it splits in two.\nBy the time there are 5,700 of them, the teardrop gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nDid you guess when it would break?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #waterdrop #visualasmr #physicssimulation"
+  },
+  {
+   "id": "Rxaau5Qehkg",
+   "published": "2026-12-01T03:30:08+00:00",
+   "title": "4,651 balls. 1 hexagon. Who wins?",
+   "views": 864,
+   "desc": "One ball drops into a hexagon. Every time the compactor comes down on a ball, it splits in two.\n4,651 balls later, the hexagon can't take it any more. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nWhich mechanism should be next?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #hexagon #exponentialgrowth #relaxing"
+  },
+  {
+   "id": "TGBZBOLvRKs",
+   "published": "2026-12-01T02:00:24+00:00",
+   "title": "Only 1 ball at the start... 👀",
+   "views": 1024,
+   "desc": "A hexagon, a battering ram and a single ball. Every squeeze makes two out of one.\n27 seconds and 6,885 balls later, something has to give. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nDid you guess when the hexagon would break?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #hexagon #marblerun #ballsimulation"
+  },
+  {
    "id": "0MS1prHaKb8",
    "published": "2026-11-30T06:30:05+00:00",
    "title": "A pendulum vs. 1 ball (it doesn't end well)",
-   "views": 9,
+   "views": 3169,
    "desc": "This time it's a teardrop, not a ring. Each time the pendulum slams down on a ball, there are two balls.\nBy the time there are 7,709 of them, the teardrop gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nWould a circle have held more? 🤔\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #waterdrop #satisfyingvideo #asmrsounds"
   },
   {
    "id": "fdVcMMP3vWY",
    "published": "2026-11-30T05:00:02+00:00",
    "title": "Only 1 ball at the start... 👀",
-   "views": 653,
+   "views": 5792,
    "desc": "A teardrop, a lifting press and a single ball. Every squeeze makes two out of one.\n36 seconds and 5,937 balls later, something has to give. 💥\n\nSound on 🔊 every plink is a real split.\nHow many did you think it would hold?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #waterdrop #exponentialgrowth #ballsimulation"
   },
   {
    "id": "NUFVh8Li8tQ",
    "published": "2026-11-30T03:30:05+00:00",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": 737,
+   "views": 1345,
    "desc": "A hexagon, a battering ram and a single ball. Every squeeze makes two out of one.\n26 seconds and 5,540 balls later, something has to give. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nWould a circle have held more? 🤔\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #hexagon #marblerun #chainreaction"
   },
   {
    "id": "Fi6uVhJoWhA",
    "published": "2026-11-30T02:00:01+00:00",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": 1283,
+   "views": 8089,
    "desc": "One ball drops into an octagon. Every time the hydraulic press comes down on a ball, it splits in two.\n4,492 balls later, the octagon can't take it any more. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nWhich mechanism should be next?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #octagon #asmrsounds #satisfyingvideo"
   },
   {
    "id": "4EQQimE_5aU",
    "published": "2026-11-29T06:30:38+00:00",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": 19480,
+   "views": 20624,
    "desc": "One ball drops into a hexagon. Every time a flipper slaps a ball, it splits in two.\nBy the time there are 5,526 of them, the hexagon gives up. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nWould a circle have held more? 🤔\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #hexagon #physicssimulation #oddlysatisfyingvideo"
   },
   {
    "id": "V47Zkv7sYlA",
    "published": "2026-11-29T05:00:39+00:00",
    "title": "Every hit doubles them. Can the hexagon survive?",
-   "views": 4509,
+   "views": 5408,
    "desc": "This time it's a hexagon, not a ring. Each time the pendulum slams down on a ball, there are two balls.\nBy the time there are 6,047 of them, the hexagon gives up. 💥\n\nSound on 🔊 every plink is a real split.\nDid you guess when the hexagon would break?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #hexagon #satisfyingvideo #physicssimulation"
   },
   {
    "id": "4x4Conrgp_Q",
    "published": "2026-11-29T03:30:33+00:00",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": 2919,
+   "views": 3699,
    "desc": "It starts with a single ball. Each time the jaws snap shut on a ball, there are two.\nBy the time there are 4,024 of them, the triangle gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nHow many did you think it would hold?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #triangle #satisfyingvideo #chainreaction"
   },
   {
    "id": "X2F2tgy6NZk",
    "published": "2026-11-29T02:00:17+00:00",
    "title": "A battering ram vs. 1 ball (it doesn't end well)",
-   "views": 3561,
+   "views": 4233,
    "desc": "It starts with a single ball. Each time the ram smashes a ball into the wall, there are two.\nBy the time there are 5,160 of them, the ring gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nHow many did you think it would hold?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #chainreaction #oddlysatisfyingvideo"
   },
   {
    "id": "u2Vd-L1qbcI",
    "published": "2026-11-28T07:00:04+00:00",
    "title": "It starts with 1 ball... wait for the end 💥",
-   "views": 12460,
+   "views": 12765,
    "desc": "It starts with a single ball. Each time the compactor comes down on a ball, there are two.\nBy the time there are 2,887 of them, the triangle gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nWhich shape should we fill next? 👇\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #triangle #chainreaction #physicssimulation"
   },
   {
    "id": "XTByQpLiQc0",
    "published": "2026-11-28T05:00:14+00:00",
    "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": 852,
+   "views": 864,
    "desc": "This time it's a teardrop, not a ring. Each time a flipper slaps a ball, there are two balls.\n34 seconds and 6,807 balls later, something has to give. 💥\n\nSound on 🔊 every plink is a real split.\nHow many did you think it would hold?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #waterdrop #chainreaction #relaxing"
   },
   {
    "id": "4Nx9BHS3vvk",
    "published": "2026-11-28T03:00:11+00:00",
    "title": "How many balls until the teardrop breaks?",
-   "views": 48818,
+   "views": 51289,
    "desc": "This time it's a teardrop, not a ring. Each time the hydraulic press comes down on a ball, there are two balls.\n42 seconds and 6,137 balls later, something has to give. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nWhich shape should we fill next? 👇\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #waterdrop #visualasmr #chainreaction"
-  },
-  {
-   "id": "NIHL1eHwvJc",
-   "published": "2026-11-28T01:00:33+00:00",
-   "title": "4,200 balls. 1 triangle. Who wins?",
-   "views": 27610,
-   "desc": "One ball drops into a triangle. Every time the jaws snap shut on a ball, it splits in two.\nBy the time there are 4,200 of them, the triangle gives up. 💥\n\nBest with sound 🔊 it goes from a few plinks to pouring rain.\nDid you guess when the triangle would break?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #triangle #physicssimulation #relaxing"
-  },
-  {
-   "id": "_acqBtRXPNg",
-   "published": "2026-11-27T07:00:10+00:00",
-   "title": "It starts with 1 ball... wait for the end 💥",
-   "views": 4579,
-   "desc": "One ball drops in. Every time the hydraulic press comes down on a ball, it splits in two.\nBy the time there are 5,929 of them, the ring gives up. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nHow many did you think it would hold?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #physicssimulation #satisfyingvideo"
-  },
-  {
-   "id": "oju5ivAS1yU",
-   "published": "2026-11-27T05:00:38+00:00",
-   "title": "2,841 balls. 1 triangle. Who wins?",
-   "views": 26855,
-   "desc": "One ball drops in. Every time the compactor comes down on a ball, it splits in two.\nBy the time there are 2,841 of them, the triangle gives up. 💥\n\nTurn the sound on 🔊 you can hear every single split.\nWhich mechanism should be next?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #triangle #ballsimulation #chainreaction"
-  },
-  {
-   "id": "cx0-2MMuG6Q",
-   "published": "2026-11-27T03:00:06+00:00",
-   "title": "This gets out of hand fast 😳 (wait for it)",
-   "views": 7163,
-   "desc": "A capsule, two side presses and a single ball. Every squeeze makes two out of one.\n31 seconds and 5,230 balls later, something has to give. 💥\n\nSound on 🔊 every plink is a real split.\nDid you guess when the capsule would break?\n\n#shorts #satisfying #oddlysatisfying #physics #simulation #asmr #capsule #physicssimulation #satisfyingvideo"
   }
  ],
  "rss_tries": 1
