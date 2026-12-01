@@ -1,129 +1,93 @@
-ВЫЛОЖЕНО #81 2026-11-30 слот 3: https://youtu.be/nyzNyN9CITY (public) + Shorts https://youtube.com/shorts/v9MK4qHwrSU, за 987 с
+ВЫЛОЖЕНО #82 2026-12-01 слот 1: Shorts https://youtube.com/shorts/KbHWg0Nrpb8 (public, без длинного), за 452 с
 
 {
- "title": "GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race",
- "description": "Flagball Arena · Season 2 GRAND FINAL: the last 32 countries of the world in one marble race, 7 stages, only one champion.\n\nThe 32 finalists: Algeria, Austria, Azerbaijan, Bahrain, Bhutan, Brunei, Chad, Chile, Cuba, Denmark, Egypt, Eswatini, Gabon, Germany, Grenada, Honduras, Latvia, Luxembourg, Madagascar, Marshall Islands, Nauru, Netherlands, New Zealand, Philippines, Saint Kitts and Nevis, Seychelles, Sri Lanka, Togo, Tonga, Trinidad and Tobago, Vanuatu, Yemen.\n\nCountries still in the game before this race: 49 of 193.\nNext race: Season 3 · Race 1.\n\nHow it works: all 193 countries race in heats → Round 2 → Semi-finals → Grand Final, then a new season starts. New races every day.\n\nLast champion: Season 1 — Somalia 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 81,
- "date": "2026-11-30",
- "slot": 3,
- "season": 2,
- "round": 4,
+ "title": "Japan vs Vietnam vs Pakistan… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #1",
+ "description": "Flagball Arena · Season 3, Race 1 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Albania ❤❤❤, Algeria ❤❤❤, Argentina ❤❤❤, Belgium ❤❤❤, Brunei ❤❤❤, Colombia ❤❤❤, Dominica ❤❤❤, Ethiopia ❤❤❤, Fiji ❤❤❤, Guatemala ❤❤❤, Japan ❤❤❤, Madagascar ❤❤❤, Malawi ❤❤❤, Morocco ❤❤❤, Pakistan ❤❤❤, San Marino ❤❤❤, Sao Tome and Principe ❤❤❤, Senegal ❤❤❤, Sierra Leone ❤❤❤, Slovakia ❤❤❤, Sweden ❤❤❤, Switzerland ❤❤❤, Uzbekistan ❤❤❤, Vietnam ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 2/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 82,
+ "date": "2026-12-01",
+ "slot": 1,
+ "season": 3,
+ "round": 1,
  "heat": 1,
- "heats": 1,
- "survive": 1,
- "final": true,
- "kind": "final",
- "label": "SEASON 2 · GRAND FINAL",
- "n": 32,
+ "heats": 67,
+ "survive": 16,
+ "final": false,
+ "kind": "heat",
+ "label": "RACE 1/67",
+ "n": 24,
  "lives_mode": true,
- "losers": 31,
+ "losers": 8,
  "mega": false,
  "codes": [
-  "eg",
-  "sc",
-  "nr",
-  "lu",
-  "td",
-  "bt",
-  "ye",
-  "nz",
-  "kn",
-  "az",
-  "ga",
-  "dk",
-  "bh",
-  "mh",
-  "at",
-  "dz",
-  "hn",
-  "gd",
-  "ph",
-  "de",
-  "cl",
-  "lk",
-  "to",
-  "nl",
-  "lv",
-  "tg",
-  "cu",
-  "vu",
-  "sz",
   "bn",
+  "sk",
+  "vn",
+  "et",
+  "uz",
+  "se",
+  "sl",
+  "dz",
   "mg",
-  "tt"
+  "al",
+  "be",
+  "jp",
+  "mw",
+  "ar",
+  "pk",
+  "dm",
+  "co",
+  "sn",
+  "sm",
+  "st",
+  "ma",
+  "gt",
+  "ch",
+  "fj"
  ],
  "spans": [
   [
    7.800000000000001,
-   74.56666666666666,
-   78.16666666666666
+   72.33333333333333,
+   75.93333333333332
   ],
   [
-   81.76666666666665,
-   151.86666666666665,
-   155.46666666666664
+   79.53333333333332,
+   140.96666666666664,
+   144.56666666666663
   ],
   [
-   159.06666666666663,
-   222.19999999999996,
-   225.79999999999995
-  ],
-  [
-   229.39999999999995,
-   292.83333333333326,
-   296.4333333333333
-  ],
-  [
-   300.0333333333333,
-   359.1333333333333,
-   362.73333333333335
-  ],
-  [
-   366.33333333333337,
-   424.6,
-   428.20000000000005
-  ],
-  [
-   431.80000000000007,
-   496.5333333333334,
-   496.5333333333334
+   148.16666666666663,
+   212.59999999999997,
+   216.19999999999996
   ]
  ],
- "duration": 521.5333333333333,
+ "duration": 241.2,
  "heats_in_video": 1,
  "races": [
-  81
+  82
  ],
  "featured": [
-  "de",
-  "ph",
-  "eg"
- ],
- "video_id": "nyzNyN9CITY",
- "privacy": "public"
+  "jp",
+  "vn",
+  "pk"
+ ]
 }
 
 --- журнал ---
-22:30:41 режим publish, гонка #81, 2026-11-30 слот 3, событие workflow_dispatch
-22:30:41 по плану: S2 SEASON 2 · GRAND FINAL
-22:30:42 канал: Flagball Arena
-22:30:42 в этом видео заездов: 1 (раунд 4, осталось в раунде 1)
-гонка #81 2026-11-30 слот 3: S2 SEASON 2 · GRAND FINAL, 32→1, участники: EGY SYC NRU LUX TCD BTN YEM NZL KNA AZE GAB DNK BHR MHL AUT DZA HND GRD PHL DEU CHL LKA TON NLD LVA TGO CUB VUT SWZ BRN MDG TTO
-  этап 1: 32→26, блоков 12 ['bumpers', 'tunnels', 'trapdoors', 'zigzag', 'pegs', 'comb', 'glass', 'pendulums', 'sliders', 'pushers', 'stairs', 'split'], Q-финиш 64.2 c, кадров 2003
-  этап 2: 26→20, блоков 13 ['stairs', 'zigzag', 'trapdoors', 'split', 'rotor', 'ring_gate', 'glass', 'windmills', 'comb', 'sliders', 'pegs', 'twin_rings', 'pendulums'], Q-финиш 67.5 c, кадров 2103
-  этап 3: 20→15, блоков 12 ['zigzag', 'pegs', 'glass', 'trapdoors', 'ring_gate', 'tunnels', 'twin_rings', 'comb', 'bumpers', 'split', 'drum', 'windmills'], Q-финиш 60.6 c, кадров 1894
-  этап 4: 15→10, блоков 12 ['drum', 'zigzag', 'split', 'twin_rings', 'pendulums', 'bumpers', 'pushers', 'trapdoors', 'pegs', 'comb', 'glass', 'tunnels'], Q-финиш 60.9 c, кадров 1903
-  этап 5: 10→6, блоков 12 ['stairs', 'comb', 'windmills', 'trapdoors', 'split', 'sliders', 'pushers', 'pendulums', 'bumpers', 'rotor', 'zigzag', 'drum'], Q-финиш 56.5 c, кадров 1773
-  этап 6: 6→3, блоков 11 ['rotor', 'trapdoors', 'stairs', 'bumpers', 'glass', 'split', 'zigzag', 'twin_rings', 'sliders', 'comb', 'pushers'], Q-финиш 55.7 c, кадров 1748
-  этап 7: 3→3, блоков 13 ['windmills', 'tunnels', 'pendulums', 'bumpers', 'zigzag', 'ring_gate', 'twin_rings', 'pegs', 'stairs', 'drum', 'comb', 'sliders', 'glass'], Q-финиш 62.2 c, кадров 1942
-длительность ролика ≈ 8.7 мин
-готово: 15646 кадров за 946 с
-кадров 15646, 8.69 мин, рендер 948 с
-победитель: AUT
-22:46:30 заезд 1/1 готов: 294 МБ, 948 с
-22:46:30 видео готово: 294 МБ, 8.7 мин, 949 с с начала; название: GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race
-22:46:47 Shorts готов: 22 с — Race 1/1: 31 of 32 lose a life 😱 Germany vs Philippines vs Egypt #shorts
-22:46:47 длинное видео в этом слоте: да
-22:47:06 обложка: 200 
-22:47:06 в плейлисте
-22:47:07 статус на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
+06:30:34 режим publish, гонка #82, 2026-12-01 слот 1, событие workflow_dispatch
+06:30:34 по плану: S3 RACE 1/67
+06:30:34 канал: Flagball Arena
+06:30:34 в этом видео заездов: 1 (раунд 1, осталось в раунде 67)
+гонка #82 2026-12-01 слот 1: S3 RACE 1/67, 24→16, участники: BRN SVK VNM ETH UZB SWE SLE DZA MDG ALB BEL JPN MWI ARG PAK DMA COL SEN SMR STP MAR GTM CHE FJI
+  этап 1: 24→21, блоков 11 ['split', 'ring_gate', 'stairs', 'pendulums', 'glass', 'bumpers', 'twin_rings', 'zigzag', 'rotor', 'sliders', 'trapdoors'], Q-финиш 62.0 c, кадров 1936
+  этап 2: 21→19, блоков 11 ['drum', 'trapdoors', 'bumpers', 'pendulums', 'pushers', 'sliders', 'twin_rings', 'pegs', 'split', 'ring_gate', 'tunnels'], Q-финиш 58.9 c, кадров 1843
+  этап 3: 19→16, блоков 12 ['bumpers', 'ring_gate', 'pegs', 'split', 'trapdoors', 'glass', 'rotor', 'windmills', 'pushers', 'twin_rings', 'sliders', 'stairs'], Q-финиш 61.9 c, кадров 1933
+длительность ролика ≈ 4.0 мин
+готово: 7236 кадров за 430 с
+кадров 7236, 4.02 мин, рендер 431 с
+выжили: JPN VNM SVK FJI GTM ETH ALB UZB SWE SLE CHE SEN STP BRN SMR DZA
+06:37:46 заезд 1/1 готов: 129 МБ, 432 с
+06:37:46 видео готово: 129 МБ, 4.0 мин, 432 с с начала; название: Japan vs Vietnam vs Pakistan… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #1
+06:38:05 Shorts готов: 26 с — Race 1/67: 8 of 24 lose a life 😱 Japan vs Vietnam vs Pakistan #shorts
+06:38:05 длинное видео в этом слоте: нет (только Shorts)
+06:38:06 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}

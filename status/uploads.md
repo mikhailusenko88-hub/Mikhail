@@ -107,3 +107,4 @@
 | shorts | 2026-11-30 | 2 | Germany vs Ukraine vs Netherlands | https://youtube.com/shorts/qi_P-_N4dH0 | public (только Shorts) |
 | 81 | 2026-11-30 | 3 | S2 SEASON 2 · GRAND FINAL | https://youtu.be/nyzNyN9CITY | public |
 | shorts | 2026-11-30 | 3 | Germany vs Philippines vs Egypt | https://youtube.com/shorts/v9MK4qHwrSU | |
+| shorts | 2026-12-01 | 1 | Japan vs Vietnam vs Pakistan | https://youtube.com/shorts/KbHWg0Nrpb8 | public (только Shorts) |
