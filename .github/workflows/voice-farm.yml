@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Тексты с сервера
         run: |
-          for u in http://89.126.192.214:8080/albina/bank.json http://89.126.192.214/albina/bank.json; do
+          for u in http://nimble-ibex.duckdns.org:8080/albina/bank.json http://89.126.192.214:8080/albina/bank.json http://89.126.192.214/albina/bank.json; do  # 02.12.2026: бот «Почему так?» переезжает на шведский сервер (имя nimble-ibex), казахстанский — запасной до 05.12
             curl -fsS -m 30 -o bank.json "$u" && python3 -c "import json;json.load(open('bank.json'))" && { echo "взял $u"; break; }
             rm -f bank.json
           done
