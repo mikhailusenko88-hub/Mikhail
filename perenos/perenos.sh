@@ -404,6 +404,20 @@ dobavit() { # kz-perenos dobavit shorts-cut — перенести бота, к�
   say "   Пришлите этот экран Claude."
 }
 
+imya() { # kz-perenos imya flagball-arena — ссылки ботов и адреса страниц на публичное имя (сайты на выходе, vpn-exit pub)
+  local n=${1:-}; n=${n%.duckdns.org}
+  [[ "$n" =~ ^[a-z0-9-]+$ ]] || { echo "kz-perenos imya ИМЯ, например: kz-perenos imya flagball-arena"; return 1; }
+  : >> "$LOG"
+  hdr "Ссылки ботов → $n.duckdns.org $(date '+%d.%m.%Y %H:%M')"
+  NAME="$n.duckdns.org"
+  fix_urls
+  say "   Новые адреса:"
+  say "   • страница супруги:   http://$NAME:8080/mebel/s9kbars/"
+  say "   • ролики «Почему так?» для ВК: http://$NAME:8080/klipy-…/ (ссылку бот пишет в журнал)"
+  say "   • репетитор:          http://$NAME/"
+  say "   • игра (видео Flagball): ws://$NAME:8091/ws"
+}
+
 itog() { tail -n 45 "$K/vse.log" 2>/dev/null || echo "Ещё не запускали: kz-perenos vse"; }
 
 main() {
@@ -418,7 +432,8 @@ main() {
     vse-rabota) vse_rabota ;;
     itog) itog ;;
     dobavit) dobavit "${2:-}" ;;
-    *) echo "kz-perenos plan | vse | vklyuchit | vernut | status | itog | dobavit <бот>"; return 1 ;;
+    imya) imya "${2:-}" ;;
+    *) echo "kz-perenos plan | vse | vklyuchit | vernut | status | itog | dobavit <бот> | imya <имя>"; return 1 ;;
   esac
 }
 
