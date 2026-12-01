@@ -13,7 +13,7 @@ def crack(cv, fx, fy, fr):
     d.line(P, fill=(255, 255, 255, 255), width=int(R * .11), joint='curve')
     d.line(P, fill=(25, 55, 140, 255), width=int(R * .05), joint='curve')
     # осколки: маленькие ледяные клинья с белой обводкой
-    for ang, dist, sz, rot in [(-150, 1.22, .20, 20), (-35, 1.28, .17, -30), (155, 1.18, .15, 60), (25, 1.30, .14, 10), (-95, 1.25, .12, 45)]:
+    for ang, dist, sz, rot in [(-150, 1.25, .26, 20), (-35, 1.30, .23, -30), (155, 1.22, .20, 60), (25, 1.32, .19, 10), (-95, 1.28, .17, 45)]:
         a = math.radians(ang); ox, oy = cx + math.cos(a) * R * dist, cy + math.sin(a) * R * dist
         s = R * sz; r0 = math.radians(rot)
         tri = [(0, -1.2), (.55, .7), (-.55, .7)]
