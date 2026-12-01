@@ -55,6 +55,7 @@ jobs:
         run: |
           pip install -q "misaki[ja]" --extra-index-url https://download.pytorch.org/whl/cpu || true
           for p in cutlet fugashi unidic-lite jaconv mojimoji pyopenjtalk; do pip install -q $p || echo "нет $p"; done
+          python -m unidic download >/dev/null 2>&1 || true   # без полного словаря unidic японский G2P падает (mecabrc не найден)
       - name: Файлы сборки
         run: |
           mkdir -p "tmp_dubsrc/$NAME"
