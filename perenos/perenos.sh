@@ -332,6 +332,78 @@ vse() {
   sleep 2; tail -n +1 -f --pid="$pid" "$K/vse.log"
 }
 
+dobavit() { # kz-perenos dobavit shorts-cut — перенести бота, которого при основном переносе оставили в Казахстане
+  local b=${1:-}
+  [[ "$b" =~ ^[a-z0-9_-]+$ ]] || { echo "kz-perenos dobavit <бот>, например: kz-perenos dobavit shorts-cut"; return 1; }
+  : >> "$LOG"
+  hdr "ПЕРЕНОС «$b» $(date '+%d.%m.%Y %H:%M')"
+  mark_on || { say "Основной перенос ещё не сделан — сначала kz-perenos vse. Ничего не менял."; return 1; }
+  command -v rsync >/dev/null || { say "!! на шведском нет rsync — ничего не менял"; return 1; }
+  kz true 2>/dev/null || { say "!! нет связи с Казахстаном — ничего не менял"; return 1; }
+  local cr="$K/crontab-kz-$b-$TS.txt" bak="/root/crontab.bak-perenos-$b-$TS" lines dirs pys d py i n tmpc first
+  kz 'crontab -l' > "$cr" 2>/dev/null || { say "!! не прочитал расписание Казахстана — ничего не менял"; return 1; }
+  lines=$(grep -vE '^[[:space:]]*(#|$)' "$cr" | grep -vE '^[A-Z_]+=' | grep -F -- "$b" | grep -vE "$BAD")
+  [ -n "$lines" ] || { say "   в Казахстане нет включённых строк «$b» — переносить нечего"; return 1; }
+  if crontab -l 2>/dev/null | sed -n '/^# >>> perenos/,/^# <<< perenos/p' | grep -v '^#' | grep -qF -- "$b"; then
+    say "   «$b» уже включён на шведском. Ничего не менял."; return 0
+  fi
+  say "   строки расписания:"; printf '%s\n' "$lines" | cut -c1-160 | sed 's/^/     /' | tee -a "$LOG"
+  dirs=$( { printf '%s\n' "$lines" | grep -oE '/(root|opt)/[A-Za-z0-9._-]+' | grep -F -- "$b"; echo "/root/$b"; echo "/opt/$b"; } | sort -u)
+  pys=$(printf '%s\n' "$lines" | grep -oE '/[^ ;&|]*/bin/python3?' | sort -u)
+  undo() { kz "[ -s $bak ] && crontab $bak && echo ok" 2>/dev/null | grep -q ok && say "   Казахстан: расписание возвращено, «$b» работает там как раньше" || say "!! не вернул расписание Казахстана — пришлите этот экран Claude"; }
+
+  hdr "1. Казахстан: выключаю «$b» (копия расписания — $bak там же)"
+  kz "crontab -l > $bak 2>/dev/null && crontab -l | sed -E '/^[[:space:]]*#/!{/$b/s/^/#perenos# /}' | crontab - && echo ok-crontab" | grep -q ok-crontab \
+    || { say "!! не получилось выключить"; undo; return 1; }
+  if kz "crontab -l" | grep -F -- "$b" | grep -vq '^#'; then say "!! строка «$b» в Казахстане осталась включённой"; undo; return 1; fi
+  say "   выключено"
+  for i in $(seq 1 50); do
+    n=$(kz "pgrep -fc '[${b:0:1}]${b:1}' || true" 2>/dev/null)
+    [ "${n:-0}" = 0 ] && break
+    [ $((i % 4)) = 1 ] && say "   в Казахстане «$b» ещё работает — жду, пока доделает ролик…"
+    sleep 30
+  done
+
+  hdr "2. Свежая папка «$b» из Казахстана (без библиотек Python)"
+  for d in $dirs; do
+    kz "[ -d '$d' ]" 2>/dev/null || continue
+    mkdir -p "$d"
+    if rsync -aHs --numeric-ids --partial -e "ssh ${SO[*]}" --exclude=.venv --exclude=venv --exclude=__pycache__ --exclude=.cache \
+         "root@$KZ:$d/" "$d/" </dev/null >> "$LOG" 2>&1; then say "   $d — обновлено ($(du -sh "$d" 2>/dev/null | cut -f1))"
+    else say "!! не скопировал $d"; undo; return 1; fi
+  done
+  fix_urls
+
+  hdr "3. yt-dlp для «$b»"
+  for py in $pys $(for d in $dirs; do echo "$d/.venv/bin/python" "$d/venv/bin/python"; done); do
+    [ -x "$py" ] && "$py" -c 'import yt_dlp' 2>/dev/null || continue
+    "$py" -m pip install -q -U "yt-dlp[default]" >> "$LOG" 2>&1
+    say "   $py: yt-dlp $("$py" -m yt_dlp --version 2>/dev/null)"
+  done
+  say "   общий yt-dlp: $(yt-dlp --version 2>/dev/null) ($(command -v yt-dlp))"
+
+  hdr "4. Включаю «$b» на шведском"
+  tmpc=$(mktemp)
+  crontab -l 2>/dev/null > "$tmpc.old"
+  if grep -q '^# <<< perenos' "$tmpc.old"; then
+    while IFS= read -r l; do
+      [ "$l" = "# <<< perenos" ] && printf '%s\n' "$lines"
+      printf '%s\n' "$l"
+    done < "$tmpc.old" > "$tmpc"
+  else
+    { cat "$tmpc.old"; echo "# >>> perenos $TS — боты с казахстанского сервера"; cron_env; printf '%s\n' "$lines"; echo "# <<< perenos"; } > "$tmpc"
+  fi
+  first=$(printf '%s\n' "$lines" | head -1)
+  if ! crontab "$tmpc" || ! crontab -l | grep -qxF -- "$first"; then
+    crontab "$tmpc.old" 2>/dev/null; rm -f "$tmpc" "$tmpc.old"; say "!! расписание шведского не записалось"; undo; return 1
+  fi
+  rm -f "$tmpc" "$tmpc.old"
+  say "   включено: $(printf '%s\n' "$lines" | wc -l) строк"
+  say "   в Казахстане включённых строк «$b»: $(kz "crontab -l 2>/dev/null | grep -F -- '$b' | grep -vc '^#'" 2>/dev/null)  (должно быть 0)"
+  hdr "Готово: «$b» теперь на шведском. Журнал бота — там же, где был: $(printf '%s\n' "$lines" | grep -oE '>> *[^ ]+' | head -1 | tr -d '> ')"
+  say "   Пришлите этот экран Claude."
+}
+
 itog() { tail -n 45 "$K/vse.log" 2>/dev/null || echo "Ещё не запускали: kz-perenos vse"; }
 
 main() {
@@ -345,7 +417,8 @@ main() {
     vse) vse ;;
     vse-rabota) vse_rabota ;;
     itog) itog ;;
-    *) echo "kz-perenos plan | vse | vklyuchit | vernut | status | itog"; return 1 ;;
+    dobavit) dobavit "${2:-}" ;;
+    *) echo "kz-perenos plan | vse | vklyuchit | vernut | status | itog | dobavit <бот>"; return 1 ;;
   esac
 }
 
