@@ -12,6 +12,9 @@
 # Отдельный выход в переключённом режиме:  vpn-swap split
 #   • телефоны подключаются ко второму адресу, а сайты видят СТАРЫЙ (заблокированный в России) адрес —
 #     блокировка выходу не мешает, а вход не светится в приложениях. Убрать: vpn-swap unsplit
+# После смены адреса основной карты в HostUp (Change IP):  vpn-swap newentry
+#   • новый адрес основной карты становится ВХОДОМ, второй адрес — снова ВЫХОДОМ (обычный режим vpn-exit),
+#     настройки (ENTRY_IP/ENTRY_GW) переписываются сами; если с нового адреса в интернет не выйти — вход возвращается на второй
 # Вернуть как было:  vpn-swap off
 # Посмотреть:        vpn-swap status
 # Проверить, что переключение возможно, НИЧЕГО не меняя:  vpn-swap check
@@ -99,6 +102,55 @@ split_cmd(){
 unsplit_cmd(){
   load; split_down; rm -f "$SPLIT"; log "unsplit"
   say "== Отдельный выход убран: VPN выходит с $(ct_ip)."
+}
+
+gw_for(){ # карта адрес префикс -> шлюз: аренда DHCP, маршрут в main, иначе первый адрес сети (у HostUp шлюз .1)
+  local ifc=$1 a=$2 p=$3 g="" idx
+  idx=$(cat "/sys/class/net/$ifc/ifindex" 2>/dev/null)
+  [ -n "$idx" ] && g=$(awk -F= '/^ROUTER=/{split($2,r," "); print r[1]; exit}' "/run/systemd/netif/leases/$idx" 2>/dev/null)
+  [ -z "$g" ] && g=$(ip -4 route show table main default dev "$ifc" 2>/dev/null | awk '{print $3; exit}')
+  if [ -z "$g" ] || ! python3 -c 'import ipaddress,sys; sys.exit(0 if ipaddress.ip_address(sys.argv[2]) in ipaddress.ip_interface(sys.argv[1]).network else 1)' "$a/$p" "$g" 2>/dev/null; then
+    g=$(python3 -c 'import ipaddress,sys; print(next(ipaddress.ip_interface(sys.argv[1]).network.hosts()))' "$a/$p")
+  fi
+  echo "$g"
+}
+new_addr(){ # первый адрес на основной карте, кроме старого: "адрес префикс"
+  ip -4 -o addr show dev "$ENTRY_IF" scope global 2>/dev/null | awk -v o="$ENTRY_IP" '{split($4,a,"/"); if (a[1]!=o) {print a[1], a[2]; exit}}'
+}
+newentry(){ # после HostUp «Change IP» у основной карты: новый адрес — вход, второй адрес — снова выход
+  load
+  local old=$ENTRY_IP nip="" npfx="" ngw h c d
+  read -r nip npfx < <(new_addr)
+  if [ -z "$nip" ]; then
+    say "   На $ENTRY_IF пока старый адрес — прошу новый у HostUp (DHCP)…"
+    networkctl renew "$ENTRY_IF" >/dev/null 2>&1 || true
+    sleep 8; read -r nip npfx < <(new_addr)
+  fi
+  if [ -z "$nip" ]; then
+    say "!! На основной карте $ENTRY_IF нового адреса нет (сейчас: $(ip -4 -o addr show dev "$ENTRY_IF" 2>/dev/null | awk '{printf "%s ", $4}'))."
+    say "   Если в HostUp адрес уже сменили: перезагрузите сервер в панели (Restart), подождите 2 минуты и повторите команду."
+    log "newentry: нового адреса на $ENTRY_IF нет"
+    return 1
+  fi
+  ngw=$(gw_for "$ENTRY_IF" "$nip" "${npfx:-24}")
+  say "== Новый адрес основной карты: $nip (шлюз $ngw), был $old"
+  for f in "$XCONF" "$SCONF"; do [ -f "$f" ] && sed -i -e "s|^ENTRY_IP=.*|ENTRY_IP=$nip|" -e "s|^ENTRY_GW=.*|ENTRY_GW=$ngw|" "$f"; done
+  log "newentry: вход $old -> $nip, шлюз $ngw"
+  rm -f "$SPLIT"
+  if is_on; then off quiet; else load; set_default "$ngw" "$ENTRY_IF"; command -v vpn-exit >/dev/null && vpn-exit up; fi
+  load; sleep 3
+  h=$(trace_ip); c=$(ct_ip)
+  say "   сервер выходит с: ${h:-нет ответа}   VPN выходит с: ${c:-нет ответа}"
+  if [ "$h" != "$nip" ]; then
+    say "!! С нового адреса сервер в интернет не вышел — возвращаю вход на $EXIT_IP, как было. Пришлите этот экран."
+    log "newentry: провал (сервер вышел с '${h}'), возвращаю on"
+    on; return 1
+  fi
+  d=$(/usr/local/bin/duckdns-update 2>/dev/null)
+  say "   DuckDNS: $d"
+  log "newentry: готово, вход $nip, VPN выходит с ${c:-?}, DuckDNS $d"
+  say "== Готово. Вход теперь $nip, выход $EXIT_IP. Через 1–5 минут имя nimble-ibex.duckdns.org укажет на $nip."
+  say "   На телефонах и Маке: выключить и включить VPN. Ключи прежние."
 }
 
 check(){
@@ -249,9 +301,10 @@ case "${1:-}" in
   status|check) check ;;
   split) split_cmd ;;
   unsplit) unsplit_cmd ;;
+  newentry) newentry ;;
   pull) pull ;;
   boot) boot ;;
   install) install ;;
   uninstall) uninstall ;;
-  *) say "vpn-swap on | off | split | unsplit | status | check | install | uninstall"; exit 1 ;;
+  *) say "vpn-swap on | off | split | unsplit | newentry | status | check | install | uninstall"; exit 1 ;;
 esac

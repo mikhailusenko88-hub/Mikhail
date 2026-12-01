@@ -27,6 +27,9 @@
 - 01.12.2026: вход 206.168.213.210 заблокировали (Дом.ру, Ростелеком, SkyNET, Миран), поставили через Termius + сторонний VPN: `install && vpn-swap on`. Сейчас вход — 103.177.249.102 (открыт из всех российских точек), DuckDNS указывает на него.
 - `vpn-swap split` — в переключённом режиме VPN выходит в интернет со СТАРОГО адреса 206 (блокировка выходу не мешает), устройства подключаются к 103 — вход снова не виден сайтам и приложениям. Проверяет себя и откатывает при неудаче; правила ставятся заново после перезагрузки и таймером. Убрать: `vpn-swap unsplit`.
   Поставить (Termius к 103.177.249.102): `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install && vpn-swap split`
-- Если позже сменить адрес eth0 (HostUp → Change IP), в /etc/vpn-exit.conf останутся старые ENTRY_IP/ENTRY_GW — перед `vpn-swap off`/`split` обновить настройки.
+- 01.12.2026 вечером: 103 закрыт у T2 на мобильном (9 дней был выходом — видели приложения), дома открыт. План: HostUp → Change IP у eth0 (206, €2) → `vpn-swap newentry`.
+- `vpn-swap newentry` — после Change IP основной карты: берёт её новый адрес и шлюз (аренда DHCP / маршрут / .1 сети), переписывает ENTRY_IP/ENTRY_GW в /etc/vpn-exit.conf и /etc/vpn-swap.conf, возвращает обычный режим (вход — новый адрес, выход — 103), DuckDNS. Нет нового адреса — просит DHCP, потом советует Restart в панели. С нового адреса не вышел в интернет — возвращает вход на 103.
+  Запуск (Termius к 103, из дома): `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-swap newentry`
+- Урок: бывший выход входом не делать — мобильные операторы его закрывают быстрее домашних.
 - `swap.txt` — флажок без SSH: первое слово `on`/`off`. Сервер читает раз в 5 минут, действует только при изменении.
 - `watch/vpn_watch.py` — автопроверка блокировки (Globalping) — 30.11.2026 по решению Михаила из расписания убрана (vpn-watch.yml удалён из main): переключаем только вручную.
