@@ -1695,6 +1695,73 @@
 | k42t_161_ref | edge:ru-RU-SvetlanaNeural | 3.95 | 1.0 | 0 (+1) | 2/2 |
 | k42t_172 |  | — | 0.667 | 0 (+0) | 0/2 |
 | k42t_172_ref | edge:ru-RU-SvetlanaNeural | 4.0 | 1.0 | 0 (+0) | 0/2 |
+| k44b_009 |  | — | 0.833 | 0 (+0) | 1/2 |
+| k44b_061 |  | — | 1.0 | 0 (+0) | 0/1 |
+| k44b_083_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 2/2 |
+| k44b_086_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 0 (+0) | 1/2 |
+| k44b_099_ref | edge:ru-RU-SvetlanaNeural | — | 0.769 | 0 (+2) | 2/2 |
+| k44b_133 |  | — | 1.0 | 0 (+0) | 0/1 |
+| k44b_146 |  | — | 1.0 | 0 (+1) | 0/1 |
+| k44b_146_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
+| k44b_163_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 0 (+0) | 2/2 |
+| k44b_169 |  | — | 0.714 | 0 (+0) | 1/3 |
+| k44b_169_ref | edge:ru-RU-SvetlanaNeural | — | 0.714 | 0 (+0) | 2/3 |
+| k44b_177_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44b_193_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 1 (+0) | 1/2 |
+| k44b_198_ref | edge:ru-RU-SvetlanaNeural | — | 0.64 | 1 (+1) | 3/3 |
+| k44f_008 |  | — | 1.0 | 0 (+0) | 1/3 |
+| k44f_014_ref | edge:ru-RU-SvetlanaNeural | — | 0.667 | 1 (+0) | 2/2 |
+| k44f_040_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/2 |
+| k44f_060 |  | — | 0.667 | 0 (+0) | 0/3 |
+| k44f_183_ref | edge:ru-RU-SvetlanaNeural | — | 0.824 | 0 (+0) | 0/1 |
+| k44f_187 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44f_207_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 2/2 |
+| k44p_010_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/2 |
+| k44p_011 |  | — | 1.0 | 1 (+0) | 2/2 |
+| k44p_011_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/2 |
+| k44p_042_ref | edge:ru-RU-SvetlanaNeural | — | 0.889 | 0 (+0) | 2/2 |
+| k44p_044 |  | — | 0.857 | 0 (+0) | 2/2 |
+| k44p_089 |  | — | 0.6 | 0 (+0) | 0/1 |
+| k44p_095 |  | — | 0.714 | 1 (+0) | 1/2 |
+| k44p_095_ref | edge:ru-RU-SvetlanaNeural | — | 0.714 | 0 (+0) | 1/2 |
+| k44p_118 |  | — | 0.588 | 0 (+0) | 2/2 |
+| k44p_132 |  | — | 0.667 | 0 (+0) | 2/2 |
+| k44p_135 |  | — | 0.75 | 0 (+0) | 3/3 |
+| k44p_135_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 0 (+0) | 3/3 |
+| k44p_137 |  | — | 0.706 | 0 (+0) | 1/2 |
+| k44p_148 |  | — | 0.0 | 0 (+0) | 1/1 |
+| k44p_167_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 0/1 |
+| k44p_184_ref | edge:ru-RU-SvetlanaNeural | — | 0.769 | 1 (+0) | 3/4 |
+| k44p_186 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44p_186_ref | edge:ru-RU-SvetlanaNeural | — | 0.875 | 0 (+1) | 2/2 |
+| k44p_195 |  | — | 1.0 | 1 (+0) | 1/1 |
+| k44r_012_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+0) | 1/2 |
+| k44r_016_ref | edge:ru-RU-SvetlanaNeural | — | 0.615 | 0 (+1) | 2/3 |
+| k44r_031 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_041_ref | edge:ru-RU-SvetlanaNeural | — | 0.75 | 1 (+0) | 0/1 |
+| k44r_047 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_057 |  | — | 0.75 | 0 (+0) | 2/2 |
+| k44r_065_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+1) | 2/2 |
+| k44r_088_ref | edge:ru-RU-SvetlanaNeural | — | 0.333 | 1 (+0) | 1/1 |
+| k44r_090 |  | — | 0.667 | 0 (+0) | 1/1 |
+| k44r_097 |  | — | 1.0 | 0 (+0) | 2/2 |
+| k44r_112 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_151_ref | edge:ru-RU-SvetlanaNeural | — | 0.833 | 1 (+0) | 1/3 |
+| k44r_160 |  | — | 1.0 | 0 (+0) | 0/0 |
+| k44r_170 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_170_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 1/1 |
+| k44r_208 |  | — | 1.0 | 1 (+0) | 1/1 |
+| k44t_026_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+1) | 2/2 |
+| k44t_028_ref | edge:ru-RU-SvetlanaNeural | — | 0.8 | 0 (+0) | 1/2 |
+| k44t_045_ref | edge:ru-RU-SvetlanaNeural | — | 0.857 | 0 (+0) | 1/1 |
+| k44t_056_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 0 (+0) | 0/1 |
+| k44t_087 |  | — | 1.0 | 0 (+0) | 1/2 |
+| k44t_110 |  | — | 0.667 | 0 (+0) | 0/1 |
+| k44t_125 |  | — | 0.545 | 1 (+0) | 2/2 |
+| k44t_125_ref | edge:ru-RU-SvetlanaNeural | — | 0.727 | 1 (+0) | 2/2 |
+| k44t_194 |  | — | 1.0 | 0 (+0) | 1/1 |
+| k44t_206_ref | edge:ru-RU-SvetlanaNeural | — | 1.0 | 1 (+1) | 2/2 |
+| k44t_218 |  | — | 0.833 | 0 (+0) | 0/2 |
 | ks_bad | silero:kseniya | 3.24 | 0.615 | 6 (+1) | 2/2 |
 | ks_homo_bad | silero:kseniya | 3.85 | 1.0 | 2 (+0) | 2/2 |
 | ks_long | silero:kseniya | 3.56 | 1.0 | 0 (+0) | 2/2 |
