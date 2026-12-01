@@ -87,7 +87,7 @@ for t in TARGETS:
 # На порт 22 шлём HTTP-запрос: SSH отвечает своим баннером → ошибка разбора («Parse/Expected HTTP») = данные дошли;
 # «Timeout» = соединение открылось, но данные режут (так выглядит «заморозка» TCP у провайдера).
 if any(l.strip().lower().startswith("mode: http") for l in open("regions.txt", encoding="utf-8")):
-    HT = [("206.168.213.210", 22, "HTTP", "вход :22 (SSH)"), ("206.168.213.210", 443, "HTTPS", "вход :443 (XRay)")]
+    HT = [(TARGETS[0][0], 22, "HTTP", "вход :22 (SSH)")]  # 01.12.2026: вход = первая цель TARGETS
     hrows = collections.defaultdict(dict)
     for ip, port, proto, name in HT:
         try:
