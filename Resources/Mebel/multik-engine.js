@@ -1701,6 +1701,8 @@ const SFX = {
   kick: (ac, o, t) => { tone(ac, o, t, 180, 70, .12, .45); noiseHit(ac, o, t, .06, .25, 'lowpass', 1200); },
   chomp: (ac, o, t) => { noiseHit(ac, o, t, .06, .25, 'bandpass', 900, 1.2); tone(ac, o, t, 260, 160, .06, .12, 'triangle'); },
   rustle: (ac, o, t) => { for (let i = 0; i < 6; i++) noiseHit(ac, o, t + i * .4, .25, .12, 'bandpass', 2500, .8); },
+  // скрип снега на морозе (01.12.2026, серия 44): два шага «скрип-скрип» — в каждом россыпь коротких сухих щелчков (ломаются лучики снежинок) и мягкий хруст
+  creak: (ac, o, t) => { const P = [[0, 2600], [.026, 1900], [.05, 3200], [.078, 2300], [.104, 2900], [.132, 2000], [.158, 3400], [.186, 2500]]; for (const s of [0, .36]) { noiseHit(ac, o, t + s, .2, .1, 'bandpass', 1100, .9); for (const [d, f] of P) noiseHit(ac, o, t + s + d, .03, .3, 'bandpass', f, 2.4); } },
 };
 MK.SFX = Object.keys(SFX); MK._SFX = SFX; MK._MOODS = MOODS;
 
