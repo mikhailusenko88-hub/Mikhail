@@ -93,6 +93,8 @@ class YT:
                         "categoryId": "24", "defaultLanguage": "en"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True},
         }
+        if meta.get("publish_at"):         # таймер YouTube (анонс финала, 01.12.2026): закрыт до этого времени UTC
+            body["status"].update({"privacyStatus": "private", "publishAt": meta["publish_at"]})
         size = os.path.getsize(path)
         r = requests.post(f"{UP}/videos", params={"uploadType": "resumable", "part": "snippet,status"},
                           headers=self.h({"Content-Type": "application/json; charset=UTF-8",

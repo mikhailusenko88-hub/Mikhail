@@ -25,9 +25,10 @@ GREEN = (70, 235, 130)
 WHITE = (255, 255, 255)
 
 
-def overlay(codes, survive, n, out_png, lives=False):
+def overlay(codes, survive, n, out_png, lives=False, final=None):
     """Видна с первого кадра: три шара-флага (те же страны, что в названии) + вопрос. Фон полосы — мягкий градиент,
-    чтобы не закрывать трассу."""
+    чтобы не закрывать трассу. final — номер сезона, если это гранд-финал (01.12.2026: Shorts финала сезона 2
+    вышел как обычная гонка — «WHO SURVIVES? · 31 OF 32 LOSE A LIFE», без слов GRAND FINAL)."""
     import popular
     import render
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -38,16 +39,22 @@ def overlay(codes, survive, n, out_png, lives=False):
     d = ImageDraw.Draw(img)
     feat = popular.featured(codes, 3)
     xs = [210, 540, 870] if len(feat) == 3 else [330, 750]
+    if len(feat) == 1:
+        xs = [540]
     for x, c in zip(xs, feat):
         render.paste_center(img, render.ball_sprite(c, 92, 0.0), x, 125)
         text_center(d, x, 228, race.cname(c).upper(), font(40), WHITE, 5)
     for a, b in zip(xs, xs[1:]):
         text_center(d, (a + b) / 2, 92, "VS", font(56), GOLD, 6)
-    text_center(d, W / 2, 292, "WHO SURVIVES?", font(92), GOLD, 7)
+    text_center(d, W / 2, 292, "GRAND FINAL" if final else "WHO SURVIVES?", font(92), GOLD, 7)
     d.rectangle([0, H - 220, W, H], fill=(0, 0, 0, 120))
-    text_center(d, W / 2, H - 200, f"{n - survive} OF {n} LOSE A LIFE" if lives else f"ONLY {survive} OF {n} SURVIVE",
-                font(54), GREEN, 5)
-    text_center(d, W / 2, H - 120, "FLAGBALL ARENA · new races every day", font(34), WHITE, 4)
+    if final:
+        bottom = "WHO BECOMES CHAMPION?"
+    else:
+        bottom = f"{n - survive} OF {n} LOSE A LIFE" if lives else f"ONLY {survive} OF {n} SURVIVE"
+    text_center(d, W / 2, H - 200, bottom, font(54), GREEN, 5)
+    text_center(d, W / 2, H - 120, f"FLAGBALL ARENA · SEASON {final} FINAL" if final else
+                "FLAGBALL ARENA · new races every day", font(34), WHITE, 4)
     img.save(out_png)
 
 
@@ -68,7 +75,9 @@ def make(part_mp4, part_json, out_mp4, pre=None):
     if dur < 8:
         raise SystemExit("слишком короткий кусок для Shorts")
     ov = out_mp4 + ".png"
-    overlay(meta["codes"], meta["survive"], meta["n"], ov, lives=meta.get("lives_mode", False))
+    fin = final_trio(meta)
+    overlay(fin or meta["codes"], meta["survive"], meta["n"], ov, lives=meta.get("lives_mode", False),
+            final=(meta.get("season") or "?") if fin else None)
     x0 = int(VIEW_W / 2 - CROP_W / 2)
     has_a = bool(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
                                  "-of", "csv=p=0", part_mp4], capture_output=True, text=True).stdout.strip())
@@ -87,7 +96,7 @@ def make(part_mp4, part_json, out_mp4, pre=None):
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-b:v", "6000k", "-pix_fmt", "yuv420p", "-r", "30",
             "-t", f"{dur:.2f}", "-movflags", "+faststart", out_mp4]
     subprocess.run(cmd, check=True)
-    vs = race.vs_line(meta["codes"], 3)
+    vs = race.vs_line(fin or meta["codes"], 3)
     try:
         title = story_title(meta, pre)
     except Exception:  # noqa: BLE001 — название не должно ломать выкладку
@@ -121,9 +130,24 @@ def _hashtag(c):
     return "#" + "".join(ch for ch in race.cname(c) if ch.isalnum())
 
 
+def final_trio(meta):
+    """Гранд-финал: в Shorts идёт последний этап — там три страны из тройки призёров. Показываем их (по популярности,
+    не по месту — без спойлера, кто чемпион). Не финал или нет данных — None."""
+    if not meta.get("final"):
+        return None
+    inv = {v: k for k, v in race.A3.items()}
+    top = [inv[a] for a in (meta.get("ranking") or [])[:3] if a in inv]
+    return popular.featured(top, 3) if len(top) == 3 else None
+
+
 def story_title(meta, pre):
     """Одна из нескольких формул — по сюжету гонки; без спойлеров (кто потеряет жизнь — не пишем)."""
     pre = pre or {}
+    fin = final_trio(meta)
+    if fin or meta.get("final"):
+        vs = " vs ".join(race.cname(x) for x in (fin or popular.featured(meta["codes"], 3)))
+        t = f"GRAND FINAL 🏆 {vs} — who becomes Season {meta.get('season', '')} champion? #shorts"
+        return t if len(t) <= 100 else f"GRAND FINAL 🏆 {vs} — who wins? #shorts"[:100]
     feat = popular.featured(meta["codes"], 3)
     a, b, c = (race.cname(x) for x in (feat + feat[:1] * 3)[:3])
     vs = " vs ".join(race.cname(x) for x in feat)
@@ -151,8 +175,9 @@ def story_title(meta, pre):
     if fd and meta.get("date"):
         try:
             days = (_dt.date.fromisoformat(fd) - _dt.date.fromisoformat(meta["date"])).days
-            if days > 0:
-                opts.append(f"{days} days to the Grand Final ⏳ {vs} — Who Survives? #shorts")
+            if 0 < days <= 3:       # H13 (01.12.2026): близкий отсчёт («2 days») набирал больше гонки, дальний («9/10 days») — меньше
+                opts.append(f"{days} days to the Grand Final ⏳ {vs} — Who Survives? #shorts" if days > 1 else
+                            f"Grand Final TOMORROW ⏳ {vs} — Who Survives? #shorts")
         except ValueError:
             pass
     opts.append(f"{vs} 😱 Who Survives? Country Marble Race #shorts")
@@ -163,14 +188,17 @@ def story_title(meta, pre):
 
 def story_description(meta, pre, full_link=""):
     pre = pre or {}
-    feat = popular.featured(meta["codes"], 3)
+    feat = final_trio(meta) or popular.featured(meta["codes"], 3)
     lives = pre.get("lives") or {}
     lines = []
-    if meta.get("lives_mode"):
+    if meta.get("final"):
+        lines.append(f"🏆 Season {meta.get('season', '')} GRAND FINAL — the {meta['n']} countries with the most lives, "
+                     f"one race, only one champion. This clip: the last stage.")
+    elif meta.get("lives_mode"):
         lines.append(f"{meta['n']} countries, 3 lives each ❤️ — the last {meta['n'] - meta['survive']} lose a life.")
     else:
         lines.append(f"{meta['n']} countries, only {meta['survive']} survive.")
-    if pre.get("heat") and pre.get("heats"):
+    if pre.get("heat") and pre.get("heats") and not meta.get("final"):
         part = f"Season {meta.get('season', '')} · race {pre['heat']} of {pre['heats']}"
         if pre.get("alive"):
             part += f" · {pre['alive']} countries still alive"
@@ -182,7 +210,7 @@ def story_description(meta, pre, full_link=""):
                                                              for x in feat) + ".")
     if pre.get("eliminated"):
         lines.append("Already out: " + ", ".join(race.NAMES[x] for x in pre["eliminated"][-4:]) + ".")
-    if pre.get("final_date"):
+    if pre.get("final_date") and not meta.get("final"):
         try:
             fd = _dt.date.fromisoformat(pre["final_date"])
             lines.append(f"Grand Final: {fd.strftime('%B')} {fd.day} — the 32 countries with the most lives.")

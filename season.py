@@ -166,6 +166,10 @@ def _life_apply(state, plan, ranking, d, slot):
                                    "date": d.isoformat()})
         state["season"] += 1
         start_lives_season(state, state.get("next_life_total", state["life_total"]))
+        # 01.12.2026: дата финала нового сезона (раньше оставалась от прошлого — в описаниях Shorts
+        # сезона 3 стояло «Grand Final: November 30»). Финал — гонка № life_total + 1 после этой.
+        fd, fs = slot_after(d, slot, state["life_total"] + 1)
+        state["final_date"], state["final_slot"] = fd.isoformat(), fs
         return
     for i, c in enumerate(ranking):
         state["raced"][c] = state["raced"].get(c, 0) + 1

@@ -1,5 +1,8 @@
-"""Анонс гранд-финала (H13, «да» Михаила 23.11.2026): 28, 29 и 30.11 в 11:00 МСК — отдельный Shorts,
-сезон не двигается (67 гонок идут своим ходом в слотах 07:00 / 15:00 / 23:00).
+"""Анонс гранд-финала (H13, «да» Михаила 23.11.2026): отдельный Shorts в 11:00 МСК, сезон не двигается.
+Сезон 2: 28, 29 и 30.11 (финал 30.11 23:00). С 01.12.2026 («да» Михаила) — для каждого сезона сам: за 2 дня и за 1 день
+до финала (H13: близкие анонсы набрали больше обычной гонки, дальние — меньше); дата и слот финала —
+из season_state.json (final_date, final_slot). Cron GitHub в окно 10–14 не приходил ни разу из трёх, поэтому
+ci_run выкладывает анонс в любой запуск 06:00–13:59 МСК, а до 10:30 — с таймером YouTube на 11:00 МСК.
 
 Что в ролике: старт гранд-финала с 32 лучшими странами «на сейчас» (по жизням, как season.finalists),
 только начало — без развязки; сверху «GRAND FINAL · MON, NOV 30 · 23:00 MSK», в конце — карточка
@@ -21,10 +24,8 @@ import render
 import season
 from render import font, text_center
 
-ANNOUNCE_DATES = ("2026-11-28", "2026-11-29", "2026-11-30")
-FINAL_DAY = dt.date(2026, 11, 30)
-FINAL_MSK = "23:00 MSK"
-FINAL_UTC = "20:00 UTC"
+FINAL_HOURS = {1: 7, 2: 15, 3: 23}       # слот → час выхода по МСК (как SLOT_HOURS в ci_run)
+ANNOUNCE_AT = 11                         # анонс выходит в 11:00 МСК
 W, H = 1080, 1920
 VIEW_W, SRC_H, CROP_W = 1440, 1080, 608
 GOLD = (255, 214, 64)
@@ -36,23 +37,43 @@ CARD_LEN = 2.6          # карточка с флагами в конце
 PREVIEW = SEG_START + SEG_LEN + CARD_LEN + 0.5
 
 
-def days_left(d):
-    return (FINAL_DAY - d).days
+def final_info(state):
+    """Дата финала, слот, «15:00 MSK», «12:00 UTC» — из season_state."""
+    fd = dt.date.fromisoformat(state.get("final_date") or "2026-11-30")
+    fs = int(state.get("final_slot") or 3)
+    h = FINAL_HOURS.get(fs, 23)
+    return fd, fs, f"{h:02d}:00 MSK", f"{(h - 3) % 24:02d}:00 UTC"
 
 
-def when_line(d):
-    k = days_left(d)
+def announce_dates(state):
+    """За 2 дня и за 1 день до финала текущего сезона."""
+    fd = final_info(state)[0]
+    return tuple((fd - dt.timedelta(days=k)).isoformat() for k in (2, 1))
+
+
+def days_left(d, state):
+    return (final_info(state)[0] - d).days
+
+
+def today_word(state):
+    return "TONIGHT" if final_info(state)[1] == 3 else "TODAY"
+
+
+def when_line(d, state):
+    fd, _fs, msk, _utc = final_info(state)
+    k = days_left(d, state)
     if k <= 0:
-        return f"TONIGHT · {FINAL_MSK}"
+        return f"{today_word(state)} · {msk}"
     if k == 1:
-        return f"TOMORROW · {FINAL_MSK}"
-    return f"MON, NOV 30 · {FINAL_MSK}"
+        return f"TOMORROW · {msk}"
+    return f"{fd:%a}, {fd:%b} {fd.day} · {msk}".upper()
 
 
-def title(d):
-    k = days_left(d)
+def title(d, state):
+    k = days_left(d, state)
+    msk = final_info(state)[2].replace(" MSK", "")
     if k <= 0:
-        t = "GRAND FINAL TONIGHT 23:00 MSK 🏆 32 countries, 1 champion — is yours in? #shorts"
+        t = f"GRAND FINAL {today_word(state)} {msk} MSK 🏆 32 countries, 1 champion — is yours in? #shorts"
     elif k == 1:
         t = "Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts"
     else:
@@ -71,10 +92,11 @@ def description(d, state, codes):
     done = state.get("heat", 0)
     total = state.get("life_total", 0)
     left = max(0, total - done)
-    k = days_left(d)
-    when = "TONIGHT" if k <= 0 else ("TOMORROW" if k == 1 else f"Monday, November 30")
+    fd, _fs, msk, utc = final_info(state)
+    k = days_left(d, state)
+    when = today_word(state) if k <= 0 else ("TOMORROW" if k == 1 else f"{fd:%A}, {fd:%B} {fd.day}")
     lines = [
-        f"🏆 Flagball Arena · Season {state['season']} GRAND FINAL — {when}, {FINAL_MSK} ({FINAL_UTC}).",
+        f"🏆 Flagball Arena · Season {state['season']} GRAND FINAL — {when}, {msk} ({utc}).",
         "The 32 countries with the most lives race 7 stages — only one becomes champion.",
         "",
         f"Top 32 right now (after race {done} of {total}):",
@@ -98,7 +120,7 @@ def description(d, state, codes):
     return "\n".join(lines)
 
 
-def band_png(d, out_png):
+def band_png(d, state, out_png):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     band = Image.new("L", (1, 360))
     for y in range(360):
@@ -106,14 +128,14 @@ def band_png(d, out_png):
     img.paste(Image.new("RGBA", (W, 360), (0, 0, 0, 255)), (0, 0), band.resize((W, 360)))
     dr = ImageDraw.Draw(img)
     text_center(dr, W / 2, 50, "GRAND FINAL", font(118), GOLD, 8)
-    text_center(dr, W / 2, 196, when_line(d), font(60), GREEN, 6)
+    text_center(dr, W / 2, 196, when_line(d, state), font(60), GREEN, 6)
     dr.rectangle([0, H - 230, W, H], fill=(0, 0, 0, 130))
     text_center(dr, W / 2, H - 205, "32 COUNTRIES · 1 CHAMPION", font(56), WHITE, 5)
     text_center(dr, W / 2, H - 120, "FLAGBALL ARENA · top 32 right now", font(36), GOLD, 4)
     img.save(out_png)
 
 
-def card_png(d, codes, out_png):
+def card_png(d, state, codes, out_png):
     """Последние секунды: «TOP 32 RIGHT NOW — IS YOUR COUNTRY IN?», 32 шара-флага сеткой 4×8."""
     img = Image.new("RGBA", (W, H), (8, 8, 20, 255))
     dr = ImageDraw.Draw(img)
@@ -127,7 +149,7 @@ def card_png(d, codes, out_png):
         cx, cy = x0 + k * dx, y0 + r * dy
         render.paste_center(img, render.ball_sprite(c, 50, 0.0), cx, cy)
         text_center(dr, cx, cy + 56, race.cname(c).upper()[:14], font(28), WHITE, 3)
-    text_center(dr, W / 2, H - 230, f"GRAND FINAL · {when_line(d)}", font(52), GREEN, 5)
+    text_center(dr, W / 2, H - 230, f"GRAND FINAL · {when_line(d, state)}", font(52), GREEN, 5)
     text_center(dr, W / 2, H - 150, "FLAGBALL ARENA", font(40), WHITE, 4)
     img.save(out_png)
 
@@ -148,8 +170,8 @@ def make(d, state, out_mp4, work):
         raise SystemExit("race.py (анонс) упал: " + (p.stdout + p.stderr)[-800:])
     band = os.path.join(work, "announce_band.png")
     card = os.path.join(work, "announce_card.png")
-    band_png(d, band)
-    card_png(d, codes, card)
+    band_png(d, state, band)
+    card_png(d, state, codes, card)
     dur = SEG_LEN + CARD_LEN
     x0 = int(VIEW_W / 2 - CROP_W / 2)
     has_a = bool(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
@@ -166,7 +188,7 @@ def make(d, state, out_mp4, work):
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-b:v", "6000k", "-pix_fmt", "yuv420p", "-r", "30",
             "-t", f"{dur:.2f}", "-movflags", "+faststart", out_mp4]
     subprocess.run(cmd, check=True)
-    return {"title": title(d), "description": description(d, state, codes), "duration": dur, "codes": codes}
+    return {"title": title(d, state), "description": description(d, state, codes), "duration": dur, "codes": codes}
 
 
 if __name__ == "__main__":

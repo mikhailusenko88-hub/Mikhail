@@ -195,10 +195,12 @@ def announce_done():
     return out
 
 
-def announce_due(now):
-    """Анонс гранд-финала (H13): 28–30.11.2026, окно 10:00–13:59 МСК, один раз в день."""
+def announce_due(now, state):
+    """Анонс гранд-финала (H13): за 2 дня и за 1 день до финала (announce.announce_dates), один раз в день.
+    Окно 06:00–13:59 МСК: cron GitHub в 10–14 не приходил ни разу из трёх (28–30.11), а будильник с сервера
+    стучит после утреннего слота (~06:55, ~07:20) — тогда анонс уходит на YouTube с таймером на 11:00."""
     import announce
-    return (now.date().isoformat() in announce.ANNOUNCE_DATES and 10 <= now.hour < 14
+    return (now.date().isoformat() in announce.announce_dates(state) and 6 <= now.hour < 14
             and now.date().isoformat() not in announce_done())
 
 
@@ -222,18 +224,26 @@ def announce_run(d, mode, t0, state):
         write_status(f"ТЕСТ ОК: анонс гранд-финала {d} собран за {time.time() - t0:.0f} с (не выложен)")
         return
     import yt as ytmod
+    import announce
     yt = ytmod.YT()
     log("канал:", yt.channel())
-    svid = yt.upload(out, {"title": a["title"], "description": a["description"]})
+    umeta = {"title": a["title"], "description": a["description"]}
+    at = dt.datetime(d.year, d.month, d.day, announce.ANNOUNCE_AT, tzinfo=MSK)
+    if dt.datetime.now(MSK) < at - dt.timedelta(minutes=30):        # рано — ставим таймер YouTube на 11:00 МСК
+        umeta["publish_at"] = at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        log("анонс с таймером:", umeta["publish_at"])
+    svid = yt.upload(out, umeta)
     sst = yt.status(svid)
     log("анонс на YouTube:", sst)
     with open("status/announce_done.txt", "a", encoding="utf-8") as f:
         f.write(f"{d.isoformat()} {svid} {a['duration']:.1f}\n")
+    timer = f", выйдет {at:%H:%M} МСК" if umeta.get("publish_at") else ""
     with open("status/uploads.md", "a", encoding="utf-8") as f:
         f.write(f"| announce | {d} | 11:00 | Grand Final (H13) | https://youtube.com/shorts/{svid} | "
-                f"{sst.get('privacyStatus')} |\n")
-    warn = "" if sst.get("privacyStatus") == "public" else "  ⚠️ НЕ ОТКРЫТ"
-    write_status(f"ВЫЛОЖЕНО АНОНС {d}: Shorts https://youtube.com/shorts/{svid} ({sst.get('privacyStatus')}){warn}, "
+                f"{sst.get('privacyStatus')}{timer} |\n")
+    ok = sst.get("privacyStatus") == "public" or (umeta.get("publish_at") and sst.get("publishAt"))
+    warn = "" if ok else "  ⚠️ НЕ ОТКРЫТ"
+    write_status(f"ВЫЛОЖЕНО АНОНС {d}: Shorts https://youtube.com/shorts/{svid} ({sst.get('privacyStatus')}{timer}){warn}, "
                  f"за {time.time() - t0:.0f} с", json.dumps({"title": a["title"], "codes": a["codes"]},
                                                            ensure_ascii=False, indent=1))
 
@@ -254,7 +264,7 @@ def main():
         return
     if mode == "publish" and req["date"] == "auto" and req["slot"] == "auto":
         due = due_slot(now, state["history"])
-        if due is None and announce_due(now):
+        if due is None and announce_due(now, state):
             announce_run(now.date(), mode, t0, state)
             return
         if due is None:
