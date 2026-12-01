@@ -1,0 +1,277 @@
+{
+ "shots": [
+  {
+   "name": "40_gruppa",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.26,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.4,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Рон",
+     "x": 0.72,
+     "z": 0,
+     "face": "left"
+    },
+    {
+     "who": "Филя",
+     "x": 0.36,
+     "z": 0.6,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.63,
+     "z": 0.6,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.53,
+     "big": 1.5
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "smeh",
+     "do": "cheer",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "smeh",
+     "do": "cheer",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.6,
+    1.0,
+    1.4,
+    1.9
+   ]
+  },
+  {
+   "name": "40_blizko",
+   "loc": "winter/evening",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.3,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.42,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Рон",
+     "x": 0.68,
+     "z": 0,
+     "face": "left"
+    },
+    {
+     "who": "Филя",
+     "x": 0.4,
+     "z": 0.6,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.6,
+     "z": 0.6,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.53,
+     "big": 1.4
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "point",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "smeh",
+     "do": "cheer",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "medium",
+    "on": "Пик",
+    "zoom": 1.3
+   },
+   "times": [
+    0.6,
+    1.0,
+    1.4,
+    1.9
+   ]
+  },
+  {
+   "name": "40_den",
+   "loc": "winter/day",
+   "cast": [
+    {
+     "who": "Барсик",
+     "x": 0.26,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Пик",
+     "x": 0.4,
+     "z": 0,
+     "face": "right"
+    },
+    {
+     "who": "Рон",
+     "x": 0.72,
+     "z": 0,
+     "face": "left"
+    },
+    {
+     "who": "Филя",
+     "x": 0.36,
+     "z": 0.6,
+     "face": "right"
+    },
+    {
+     "who": "Топа",
+     "x": 0.63,
+     "z": 0.6,
+     "face": "left"
+    }
+   ],
+   "props": [
+    {
+     "type": "sled",
+     "x": 0.53,
+     "big": 1.5
+    }
+   ],
+   "steps": [
+    {
+     "who": "Барсик",
+     "emotion": "smeh",
+     "do": "laugh"
+    },
+    {
+     "who": "Пик",
+     "emotion": "smeh",
+     "do": "cheer",
+     "with": true
+    },
+    {
+     "who": "Рон",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Филя",
+     "emotion": "smeh",
+     "do": "laugh",
+     "with": true
+    },
+    {
+     "who": "Топа",
+     "emotion": "smeh",
+     "do": "cheer",
+     "with": true
+    },
+    {
+     "wait": 3
+    }
+   ],
+   "cam": {
+    "mode": "group",
+    "ids": [
+     "Барсик",
+     "Пик",
+     "Рон",
+     "Филя",
+     "Топа"
+    ]
+   },
+   "times": [
+    0.6,
+    1.0,
+    1.4
+   ]
+  }
+ ]
+}

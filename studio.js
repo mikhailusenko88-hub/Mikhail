@@ -134,6 +134,33 @@ async function elements(page, start) {
   }, [start.series, start.episode, 1920, 1080]);
 }
 
+// ---- кадр для обложки (Claude, 01.12.2026): своя сцена «все герои у предмета» одним 3D-кадром, как обложки 20–26 ----
+// --only=kadr --plan=<файл.json>: {"shots":[{"name","loc":"winter/evening"|номер сцены,"cast":[{who,x,z,face}],"props":[{type,x,big,holder,glow}],
+//   "steps":[{who,emotion,do,to,with}],"cam":{mode,on,ids,zoom},"times":[1.2,1.6]}]}  → files/kadr/<name>_<t>.jpg (1920×1080)
+async function kadr(page, start, plan) {
+  return await page.evaluate(async ([se, n, W, H, plan]) => {
+    const P = Lib.data.projects.find(p => p.series === se), E = P.episodes.find(e => e.episode === n), ep = E.script, lib = Lib.data;
+    await Build.wait3d(); await prepHeroes(lib, null);
+    const ids = {}; for (const id in lib.characters) ids[(lib.characters[id].spec || {}).name || id] = id; const I = x => (x && ids[x]) || x;
+    const lib2 = Object.assign({}, lib, { settings: Object.assign({}, lib.settings, { opening: 'new', intro: 'none' }) });
+    const draw = (c0, tl, t) => { const c = c0.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); c.setTransform(W / 1920, 0, 0, H / 1080, 0, 0); MK.render(c, tl, Math.max(0, t - .1)); MK.render(c, tl, t); c.setTransform(1, 0, 0, 1, 0, 0); };
+    const locOf = q => { if (typeof q === 'number') return (ep.scenes[q] || ep.scenes[0]).location; if (typeof q === 'string' && q.includes('/')) { const [ty, tm] = q.split('/');
+        for (const sc of ep.scenes) { const L = (lib.locations[sc.location] || {}).spec || {}; if (L.type === ty && (!tm || L.time === tm)) return sc.location; } } return q || ep.scenes[0].location; };
+    const out = [], errs = [];
+    for (const sh of plan.shots) { try {
+      const cast = (sh.cast || []).map(c => Object.assign({}, c, { who: I(c.who) }));
+      const props = (sh.props || []).map(p => Object.assign({}, p, p.holder ? { holder: I(p.holder) } : {}));
+      const steps = (sh.steps || []).map(s => Object.assign({}, s, s.who ? { who: I(s.who) } : {}, s.to ? { to: I(s.to) } : {}));
+      const e2 = Object.assign({}, ep, { scenes: [{ id: 'К1', location: locOf(sh.loc), cast, props, steps, tail: 0 }], titleCard: false, endCard: false, subscribe: false, autoCam: false, main: false, mainSet: false, subtitles: false });
+      const tl = MK.compile(e2, lib2, {}); tl.style = '3d'; const sg = tl.segs.find(x => x.kind === 'scene');
+      if (sg && sh.cam) { const cam = Object.assign({ t: 0, cut: true }, sh.cam); if (cam.on) cam.on = I(cam.on); if (cam.ids) cam.ids = cam.ids.map(I); sg.cam = [cam]; }
+      for (const t of sh.times || [1.2, 1.8]) { const c = document.createElement('canvas'); c.width = W; c.height = H; draw(c, tl, t);
+        const d = c.toDataURL('image/jpeg', .93); const nm = `kadr/${sh.name}_${String(t).replace('.', '_')}.jpg`; await Native.call('writeFile', { path: nm, d: d.slice(d.indexOf(',') + 1) }); out.push(nm); await new Promise(r => setTimeout(r, 0)); }
+    } catch (e) { errs.push(sh.name + ': ' + (e && e.message)); console.log('студия: кадр', sh.name, e && e.stack); } }
+    return { ok: out.length > 0, n: out.length, out, errs };
+  }, [start.series, start.episode, 1920, 1080, plan]);
+}
+
 (async () => {
   await new Promise(r => srv.listen(0, r)); port = srv.address().port;
   const gpu = SOFT ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'];
@@ -186,6 +213,7 @@ async function elements(page, start) {
     return { ok: true, series: ep.series, episode: ep.episode, title: ep.title, scenes: ep.scenes.length, errors: R.errors, unknownWords: R.unknownWords, unknownObjects: R.unknownObjects, unknownNames: R.unknownNames, probe };
   }, [fs.readFileSync(SCN, 'utf8'), STD ? 'std' : 'hq', RES, FPS, ONLY, GOLOSA, opt('fx', ''), !flag('nodub')]);
   log('серия принята:', start); if (!start.ok) { fs.writeFileSync(path.join(OUT, 'result.json'), JSON.stringify({ ok: false, start, stat }, null, 1)); await browser.close(); process.exit(3); }
+  if (ONLY === 'kadr') { const r = await kadr(page, start, JSON.parse(fs.readFileSync(opt('plan', 'kadr.json'), 'utf8'))); fs.writeFileSync(path.join(OUT, 'result.json'), JSON.stringify({ ok: !!r.ok, kadr: r, start, stat, gl, total_sec: el() }, null, 1)); log('ИТОГ кадр', r); await browser.close(); srv.close(); process.exit(r.ok ? 0 : 1); }
   if (ONLY === 'elements') { const r = await elements(page, start); fs.writeFileSync(path.join(OUT, 'result.json'), JSON.stringify({ ok: !!r.ok, elements: r, start, stat, gl, total_sec: el() }, null, 1)); log('ИТОГ элементы', r); await browser.close(); srv.close(); process.exit(r.ok ? 0 : 1); }
   let last = ''; const tick = setInterval(async () => { try { const t = await page.evaluate(() => Build.txt + ' · ' + document.getElementById('bbS').textContent); if (t !== last) { last = t; log(t.slice(0, 160)); } } catch (e) {} }, 30000);
   let video = null, err = null; try { video = await nextVideo(+opt('limit', 100) * 60000); } catch (e) { err = String(e.message || e); log('СБОЙ:', err); }
