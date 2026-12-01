@@ -28,7 +28,7 @@ jobs:
         env:
           PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright-core
           GAME_URL: http://localhost:8770/index.html
-          SERVER: wss://89.126.192.214/ws
+          SERVER: ws://flagball-arena.duckdns.org:8091/ws
           ROOM: main
           CLIP: '19'
           WIDE: '2.2'
