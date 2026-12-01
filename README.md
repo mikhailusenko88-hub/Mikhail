@@ -61,7 +61,17 @@ ssh -t root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhai
 - `pochemu-albina/.github/workflows/voice-farm.yml` — банк фраз Альбины: `http://nimble-ibex.duckdns.org:8080/albina/bank.json`;
 - `games/.github/workflows/arena-shorts.yml` (`SERVER`), `games/build.sh` (`FB_WSS`), `flagball/ci_run.py` (`ARENA_SERVER`) —
   `ws://nimble-ibex.duckdns.org:8091/ws` (видео Flagball Arena снимают живую арену);
-- проверки: `games-check`, `shorts` (страница s9kbars), `domain-check` (server-ping), `srv-check`.
+- проверки: `games-check`, `shorts` и `shorts-check` (страница s9kbars), `mebel/ballio-check`, `domain-check` (server-ping),
+  `srv-check` (`urls.txt`, `regions_ru.py`).
+- Уже сделано 01.12: `pochemu-albina/voice-farm.yml` и `svoy-golos/svoy-bank.yml` берут банк фраз сначала с nimble-ibex,
+  потом с казахстанского.
+- `studio/server_sborniki.sh` (сборники «Кота Барсика» для Rutube) и `barsik-login.sh` — запускались на казахстанском;
+  после переноса — на шведском (навыки multik-studiya, server-komandy).
+- **Telegram-бот магазина** ходит в Telegram через туннель на казахстанский сервер (`server/bot/tg-tunnel.sh`, ключ
+  `tg-tunnel@nashdekor` в `/root/.ssh/authorized_keys` Казахстана — копия в `/root/kz-kopiya/fs/root/.ssh/`).
+  После 05.12 туннель оборвётся. Перевод на шведский — только с согласия Михаила: строку ключа дописать в
+  `/root/.ssh/authorized_keys` шведского, на сервере магазина
+  `curl -fsSL …/server/bot/tg-tunnel.sh | TG_TUNNEL_HOST=nimble-ibex.duckdns.org bash -s -- on`.
 - Сборка Flagball Arena на CrazyGames (на проверке) ходит на арену казахстанского сервера — после 05.12 онлайн в ней
   отвалится; Михаил 01.12: «в шарики никто не играет» — сборки пока не трогаем.
 
