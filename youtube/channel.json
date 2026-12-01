@@ -1,20 +1,44 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "82",
+ "subs": "83",
  "videos": "75",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 52
+   "n": 53
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 62
+   "n": 63
   }
  ],
  "last": [
+  {
+   "id": "il7FVpnknt4",
+   "title": "Почему снег скрипит?! 🐱 Кот Барсик | 44 серия #shorts",
+   "published": "2026-12-01T11:42:17Z",
+   "privacy": "private",
+   "publishAt": "2026-12-04T07:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT23S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "cROukQDZhDo",
+   "title": "🐾 ПОЧЕМУ СНЕГ СКРИПИТ?! Секрет морозного скрипа | Кот Барсик | Новая серия 44",
+   "published": "2026-12-01T11:41:15Z",
+   "privacy": "private",
+   "publishAt": "2026-12-03T23:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M40S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "7iOil55C5UI",
    "title": "Куда прячутся звёзды?! 🐱 Кот Барсик | 41 серия #shorts",
@@ -24,7 +48,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT23S",
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   {
@@ -60,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M14S",
-   "views": 313,
+   "views": 510,
    "likes": 0
   },
   {
@@ -108,7 +132,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT26S",
-   "views": 3,
+   "views": 2,
    "likes": 0
   },
   {
@@ -120,8 +144,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M30S",
-   "views": 1539,
-   "likes": 3
+   "views": 1633,
+   "likes": 4
   },
   {
    "id": "WYEunfcK7QI",
@@ -144,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M15S",
-   "views": 2191,
+   "views": 2212,
    "likes": 4
   },
   {
@@ -156,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28M56S",
-   "views": 416,
+   "views": 446,
    "likes": 0
   },
   {
@@ -180,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M38S",
-   "views": 1608,
+   "views": 1627,
    "likes": 5
   },
   {
@@ -192,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 24,
+   "views": 32,
    "likes": 2
   },
   {
@@ -204,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M56S",
-   "views": 1688,
+   "views": 1692,
    "likes": 2
   },
   {
@@ -216,8 +240,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 19,
-   "likes": 1
+   "views": 35,
+   "likes": 2
   },
   {
    "id": "P6UAa77a-vE",
@@ -228,32 +252,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M42S",
-   "views": 1977,
+   "views": 1985,
    "likes": 5
-  },
-  {
-   "id": "nCJHU-PLZK8",
-   "title": "Росток под снегом?! 🐱 Кот Барсик | 35 серия #shorts",
-   "published": "2026-11-25T13:30:32Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT26S",
-   "views": 50,
-   "likes": 1
-  },
-  {
-   "id": "DSKSoIpqPvc",
-   "title": "❄️ РОСТОК ПОД СНЕГОМ?! Тёплое одеяло зимы | Кот Барсик | Новая серия 35",
-   "published": "2026-11-25T08:00:28Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT6M6S",
-   "views": 1983,
-   "likes": 4
   }
  ]
 }
