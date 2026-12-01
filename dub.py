@@ -17,7 +17,7 @@ import dubcore as D
 def _words(t):
     # латиница: «averigüemos» = «averiguemos», «adónde» = «a dónde» — это не ошибка голоса, а запись распознавателя
     import re, unicodedata
-    t = t.lower()
+    t = t.lower().replace("ı", "i")   # турецкий: «I».lower() = «i», а распознаватель пишет «ı»
     if all(ord(c) < 0x250 or not c.isalpha() for c in t):
         t = "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
         t = re.sub(r"\ba donde\b", "adonde", t)
@@ -91,7 +91,7 @@ def normalize(src, dst, target=-15.0):
     return I, lufs(dst)
 
 
-VOW = "aeiouyáéíóúàâêôãõüöäåæøœіыэяюёаеиоу"
+VOW = "aeiouyıáéíóúàâêôãõüöäåæøœіыэяюёаеиоу"
 
 
 def syllables(text):
@@ -105,6 +105,9 @@ def syllables(text):
         return max(1, indep + with_matra + round((len(cons) - with_matra) * 0.6))
     if re.search(r"[\u0600-\u06FF]", text):
         return max(1, round(len(re.findall(r"[\u0621-\u064A]", text)) / 2))
+    if re.search(r"[\u3040-\u30ff\u3400-\u9fff]", text):     # японский: моры = каны без маленьких ゃゅょぁぃぅぇぉゎ
+        k = D.kana(text)
+        return max(1, len(re.findall(r"[\u3041-\u3096\u30a1-\u30faー]", k)) - len(re.findall(r"[ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ]", k)))
     return max(1, len(re.findall(f"[{VOW}]+", text.lower())))
 
 
@@ -203,13 +206,14 @@ def main():
     # Перекраска в русский образец героя даёт акцент (хинди: «это хинди» 0,90 → 0,56). Вместо него — его же первые
     # реплики в переводе, прочитанные родным голосом языка со сдвигом высоты к герою; источник — тот же голос, без pre.
     NATREF = G.get("natref", {}).get(LANG, {}) if MODE != "merge" else {}
+    _nw = lambda x: len(x.split()) if " " in x.strip() else len(x) // 4     # японский пишется без пробелов: ~4 знака на слово
     natspec = {}
     for name, (voice, F) in NATREF.items():
         if name not in refs:
             continue
         spec0 = dict(((G["heroes"].get(name, {}).get("src") or {}).get(LANG)) or G["src"][LANG])
         spec0.update(engine=spec0.get("engine", "kokoro"), voice=voice)
-        mine = [ln for ln in L["lines"] if ln["name"] == name and not ln["vocal"] and len((T.get(str(ln["i"])) or "").split()) >= 3][:4]
+        mine = [ln for ln in L["lines"] if ln["name"] == name and not ln["vocal"] and _nw(T.get(str(ln["i"])) or "") >= 3][:4]
         if not mine:
             continue
         pcs = []

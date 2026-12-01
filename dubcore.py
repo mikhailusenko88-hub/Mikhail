@@ -343,10 +343,28 @@ def heard(arr, lang, size="small"):
     return _wh[size].transcribe(p, language=lang, fp16=False)["text"].strip()
 
 
+_kks = []
+
+
+def kana(t):
+    """Японский (02.12.2026): кандзи и катакану — в хирагану (pykakasi), чтобы сравнивать по звукам: распознаватель пишет
+    одни и те же слова то кандзи, то каной. Без pykakasi — как есть."""
+    if not re.search(r"[\u3040-\u30ff\u3400-\u9fff]", t):
+        return t
+    try:
+        if not _kks:
+            from pykakasi import kakasi
+            _kks.append(kakasi())
+        t = "".join(x["hira"] for x in _kks[0].convert(t))
+    except Exception:
+        return t
+    return t.replace("ー", "")
+
+
 def norm_chars(t):
     """Для сравнения по буквам: без знаков препинания и пробелов; деванагари — без нукты, чандрабинду как анусвара."""
     import unicodedata
-    t = unicodedata.normalize("NFC", t.lower())
+    t = kana(unicodedata.normalize("NFC", t.lower()))
     t = t.replace("\u093c", "").replace("\u0901", "\u0902")
     # арабский: без огласовок и растяжки; алиф с хамзой/маддой = алиф, алиф максура = йа, та марбута = ха, хамза на вав/йа = вав/йа
     t = re.sub("[\u064b-\u0652\u0670\u0640]", "", t)
