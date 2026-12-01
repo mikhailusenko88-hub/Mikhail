@@ -1776,6 +1776,16 @@
    "link": "https://youtube.com/shorts/pYzmOUCoHf4",
    "title": "1000 ta shar! Cobalt, Nexia, Malibu… Qaysi mashina yutadi? Какая машина победит? №20 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-01",
+   "slot": 2,
+   "league": "mass_cities",
+   "no": 10,
+   "final": false,
+   "link": "https://youtube.com/shorts/5EeRrXCtDXk",
+   "title": "1000 ta shar! Samarqand, Qarshi, Guliston… Qaysi shahar yutadi? Какой город победит? №10 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2073,26 +2083,26 @@
    ]
   },
   "cities": {
-   "no": 9,
+   "no": 10,
    "cnt": {
     "Asaka": 4,
-    "Nukus": 3,
+    "Nukus": 4,
     "Namangan": 4,
-    "Shahrisabz": 3,
-    "Angren": 3,
+    "Shahrisabz": 4,
+    "Angren": 4,
     "Qoʻqon": 4,
-    "Xiva": 3,
-    "Fargʻona": 3,
-    "Samarqand": 9,
-    "Toshkent": 9,
+    "Xiva": 4,
+    "Fargʻona": 4,
+    "Samarqand": 10,
+    "Toshkent": 10,
     "Andijon": 4,
     "Jizzax": 4,
     "Buxoro": 4,
     "Olmaliq": 4,
-    "Guliston": 3,
+    "Guliston": 4,
     "Chirchiq": 4,
-    "Qarshi": 3,
-    "Termiz": 3,
+    "Qarshi": 4,
+    "Termiz": 4,
     "Urganch": 4,
     "Navoiy": 4,
     "Zarafshon": 4,
@@ -2215,6 +2225,19 @@
      ],
      "in_cup": 415,
      "link": "https://youtube.com/shorts/1Idep5_82F0"
+    },
+    {
+     "no": 10,
+     "date": "2026-12-01",
+     "slot": 2,
+     "winner": "Toshkent",
+     "top3": [
+      "Toshkent",
+      "Guliston",
+      "Nukus"
+     ],
+     "in_cup": 414,
+     "link": "https://youtube.com/shorts/5EeRrXCtDXk"
     }
    ]
   }
