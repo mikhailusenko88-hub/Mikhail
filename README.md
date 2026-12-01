@@ -29,6 +29,17 @@
 Обновить и включить (Termius, хост входа):
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on
 
+## vpn-rezerv — переезд VPN на другой сервер без новых ключей у семьи (01.12.2026)
+Копия контейнеров Amnezia целиком (ключи сервера, ключи устройств, настройки AmneziaWG, сеть amnezia-dns-net) и имени DuckDNS,
+зашифрована кодом (AES-256, код в /root/vpn-rezerv/kod). Устройства подключаются по имени, поэтому на новом сервере
+достаточно поднять ту же копию и перевести имя — семья только выключает и включает VPN.
+- Сделать копию и скачать на iPhone (ссылка для Safari на 20 мин):
+  `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-rezerv.sh -o /usr/local/bin/vpn-rezerv && chmod 700 /usr/local/bin/vpn-rezerv && vpn-rezerv sdelat`
+- На новом сервере (Ubuntu, root): поставить так же, затем `vpn-rezerv priem` (страница загрузки файла с iPhone, 30 мин) и `vpn-rezerv vernut КОД`.
+  Старый сервер жив — можно без iPhone: на старом `vpn-rezerv skachat`, на новом `vpn-rezerv vernut КОД <ссылка>`; потом на старом `vpn-rezerv otdat-imya`.
+- `vpn-rezerv spisok` — копии и код. После добавления нового устройства в Amnezia копию сделать заново.
+- Настройки AmneziaWG не меняет, VPN во время копии не прерывается (`docker commit --pause=false`). Проверено на Docker: контейнеры после возврата совпадают с исходными.
+
 ## vpn-swap — запасной вход на втором адресе (30.11.2026)
 - `vpn-swap.sh` — переключение VPN на второй адрес 103.177.249.102, если вход 206.168.213.210 заблокируют в России. Ключи на устройствах прежние (имя nimble-ibex.duckdns.org), DuckDNS переключается сам за ≤5 мин.
   Поставить: `ssh root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh | bash -s -- install'`
