@@ -1,0 +1,14 @@
+kokoro hf_alpha готово
+kokoro hf_beta готово
+PARLER нет доступа ai4bharat/indic-parler-tts You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/ai4bharat/indic-parler-tts.
+401 Client Error. (Request ID: Root=1-6b0e8cc7-69a55b443a26528e72a6ebd0;e90ca39d-315f-4ce1-b6eb-7d77a88f7ed7)
+
+Cannot access gated repo for url https://huggingface.co/ai4bharat
+PARLER нет доступа ai4bharat/indic-parler-tts-pretrained You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/ai4bharat/indic-parler-tts-pretrained.
+401 Client Error. (Request ID: Root=1-6b0e8cc7-191af9285ac083d15db7a3e6;4495f0e3-f8d6-4fe6-92b6-1e072e409518)
+
+Cannot access gated repo for url https://huggingface.c
+kokoro_hf_alpha 4.35 97.5 0.93
+kokoro_hf_beta 4.29 96.8 0.94
