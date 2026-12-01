@@ -15,8 +15,8 @@ jobs:
       - name: Снять
         run: |
           mkdir -p bank
-          # 02.12.2026: бот «Почему так?» переезжает на шведский сервер (имя nimble-ibex); казахстанский — запасной до 05.12
-          for i in 1 2 3; do for u in http://nimble-ibex.duckdns.org:8080/albina/bank.json http://89.126.192.214:8080/albina/bank.json; do curl -fsS -m 40 -D bank/headers.txt -o bank/bank.json "$u" && python3 -c "import json;json.load(open('bank/bank.json'))" && break 2; done; sleep 10; done
+          # 02.12.2026: бот «Почему так?» переезжает на шведский сервер (имя flagball-arena); казахстанский — запасной до 05.12
+          for i in 1 2 3; do for u in http://flagball-arena.duckdns.org:8080/albina/bank.json http://flagball-arena.duckdns.org:8080/albina/bank.json; do curl -fsS -m 40 -D bank/headers.txt -o bank/bank.json "$u" && python3 -c "import json;json.load(open('bank/bank.json'))" && break 2; done; sleep 10; done
           ls -la bank; head -c 600 bank/bank.json; echo
           python3 - <<'PY'
           import json
