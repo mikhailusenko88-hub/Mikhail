@@ -147,7 +147,19 @@ async function kadr(page, start, plan) {
     const locOf = q => { if (typeof q === 'number') return (ep.scenes[q] || ep.scenes[0]).location; if (typeof q === 'string' && q.includes('/')) { const [ty, tm] = q.split('/');
         for (const sc of ep.scenes) { const L = (lib.locations[sc.location] || {}).spec || {}; if (L.type === ty && (!tm || L.time === tm)) return sc.location; } } return q || ep.scenes[0].location; };
     const out = [], errs = [];
-    for (const sh of plan.shots) { try {
+    // герои по одному (вырезка по двум фонам, как элементы обложки): разные позы и повороты — для сборки обложки без наложений
+    const cvs = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; };
+    const cut = (tl, t) => { const A = cvs(), B = cvs(); try { MK3D._studio = '#000000'; draw(A, tl, t); MK3D._studio = '#bfbfbf'; draw(B, tl, t); } finally { MK3D._studio = null; } return window.MKPoster.matte(A, B); };
+    const small = (c, maxH) => { if (!c) return null; const k = Math.min(1, maxH / c.height); if (k >= 1) return c; const o = document.createElement('canvas'); o.width = Math.round(c.width * k); o.height = Math.round(c.height * k); const x = o.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(c, 0, 0, o.width, o.height); return o; };
+    for (const sp of plan.sprites || []) { try {
+      const id = I(sp.who), loc = locOf(sp.loc), st = (sp.steps || [{ emotion: 'happy', say: 'Ура-а-а!' }]).map((s, i) => Object.assign({ who: id }, s, i ? {} : {})).concat([{ wait: 2 }]);
+      const props = (sp.props || []).map(p => Object.assign({}, p, p.holder ? { holder: I(p.holder) } : {}));
+      const e2 = Object.assign({}, ep, { scenes: [{ id: 'С1', location: loc, cast: [{ who: id, x: .5, face: sp.face || 'camera' }], props, steps: st, tail: 0 }], titleCard: false, endCard: false, subscribe: false, autoCam: false, main: false, mainSet: false, subtitles: false });
+      const tl = MK.compile(e2, lib2, {}); tl.style = '3d'; const sg = tl.segs.find(x => x.kind === 'scene'); if (sg) sg.cam = [{ t: 0, cut: true, mode: sp.cam || 'medium', on: id, zoom: sp.zoom }];
+      for (const t of sp.times || [.9]) { const c = small(cut(tl, t), 760); if (!c) continue; const d = c.toDataURL('image/png'); const nm = `kadr/s_${sp.who}_${sp.tag || 'x'}_${String(t).replace('.', '_')}.png`;
+        await Native.call('writeFile', { path: nm, d: d.slice(d.indexOf(',') + 1) }); out.push(nm); await new Promise(r => setTimeout(r, 0)); }
+    } catch (e) { errs.push('sprite ' + sp.who + ' ' + sp.tag + ': ' + (e && e.message)); console.log('студия: спрайт', e && e.stack); } }
+    for (const sh of plan.shots || []) { try {
       const cast = (sh.cast || []).map(c => Object.assign({}, c, { who: I(c.who) }));
       const props = (sh.props || []).map(p => Object.assign({}, p, p.holder ? { holder: I(p.holder) } : {}));
       const steps = (sh.steps || []).map(s => Object.assign({}, s, s.who ? { who: I(s.who) } : {}, s.to ? { to: I(s.to) } : {}));

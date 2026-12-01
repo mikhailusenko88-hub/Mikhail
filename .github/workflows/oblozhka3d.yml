@@ -36,7 +36,7 @@ jobs:
           mkdir -p kadr/out
           grep -v '^#' kadr-request.txt | while read -r SC PL; do [ -z "$SC" ] && continue
             echo "== $SC $PL"; rm -rf o; node studio.js "scripts/$SC.txt" o --only=kadr --plan="kadr/$PL.json" 2> o_err.txt || echo "кадры $PL — сбой"
-            tail -3 o/log.txt 2>/dev/null; mkdir -p "kadr/out/$PL"; cp o/files/kadr/*.jpg "kadr/out/$PL"/ 2>/dev/null; cp o/log.txt "kadr/out/$PL/log.txt" 2>/dev/null; cp o/result.json "kadr/out/$PL/result.json" 2>/dev/null; tail -20 o_err.txt > "kadr/out/$PL/err.txt" 2>/dev/null
+            tail -3 o/log.txt 2>/dev/null; mkdir -p "kadr/out/$PL"; cp o/files/kadr/*.jpg o/files/kadr/*.png "kadr/out/$PL"/ 2>/dev/null; cp o/log.txt "kadr/out/$PL/log.txt" 2>/dev/null; cp o/result.json "kadr/out/$PL/result.json" 2>/dev/null; tail -20 o_err.txt > "kadr/out/$PL/err.txt" 2>/dev/null
             ls "kadr/out/$PL"; done
       - name: Итог — в ветку
         if: always()
