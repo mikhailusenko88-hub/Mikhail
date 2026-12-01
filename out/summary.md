@@ -3260,6 +3260,9 @@
 | v5_albina_free | silero_cis:ru_albina | 3.42 | 0.933 | 2 (+0) | 4/4 |
 | v6_dmitry_now | edge:ru-RU-DmitryNeural | 3.52 | 1.0 | 0 (+0) | 3/4 |
 | vadim_v01 | edge:ru-RU-SvetlanaNeural | 3.82 | 0.857 | 1 (+0) | 4/4 |
+| vadim_v02 | edge:ru-RU-DmitryNeural | 3.46 | 0.947 | 1 (+0) | 0/3 |
+| vadim_v02a | silero:aidar | 2.72 | 0.947 | 1 (+0) | 3/3 |
+| vadim_v02e | silero:eugene | 2.99 | 0.912 | 0 (+1) | 3/3 |
 | vadim_v03 | edge:ru-RU-SvetlanaNeural | 3.85 | 0.811 | 0 (+0) | 2/2 |
 | vadim_v04 | edge:ru-RU-SvetlanaNeural | 3.64 | 0.955 | 1 (+0) | 3/3 |
 | vadim_v05 | edge:ru-RU-SvetlanaNeural | 3.71 | 0.762 | 3 (+2) | 4/4 |
