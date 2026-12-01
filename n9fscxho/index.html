@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#140b1f">
+<title>Вадим, с днём рождения!</title>
+<meta property="og:title" content="Вадим, с днём рождения! 🎂">
+<meta property="og:description" content="Загадай желание и задуй 38 свечей">
+<meta property="og:image" content="http://89.126.192.214:8080/mebel/n9fscxho/preview.jpg">
+<meta property="og:type" content="website">
+<style>
+  :root { --gold:#ffd36e; --pink:#ff7aa8; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; height:100%; background:#140b1f; color:#fff; overflow:hidden; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none;
+    font-family:-apple-system, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  #c { position:fixed; inset:0; width:100%; height:100%; touch-action:none; display:block; }
+  #top { position:fixed; left:0; right:0; top:max(18px, env(safe-area-inset-top)); text-align:center; pointer-events:none; padding:0 16px; }
+  #top h1 { margin:0; font-size:clamp(26px, 8vw, 44px); font-weight:800; letter-spacing:.5px;
+    background:linear-gradient(180deg,#fff6d8,#ffc95a); -webkit-background-clip:text; background-clip:text; color:transparent;
+    text-shadow:0 0 30px rgba(255,190,80,.25); }
+  #top p { margin:8px 0 0; font-size:clamp(15px,4.4vw,20px); color:#e9dcff; opacity:.9; }
+  #bottom { position:fixed; left:0; right:0; bottom:max(18px, env(safe-area-inset-bottom)); text-align:center; padding:0 16px; }
+  #hint { font-size:clamp(15px,4.2vw,19px); color:#fff; opacity:.92; margin-bottom:12px; transition:opacity .4s; }
+  #count { font-size:14px; color:#cdbbe8; margin-bottom:12px; }
+  .btn { display:inline-block; border:0; border-radius:999px; padding:13px 22px; font-size:17px; font-weight:700; color:#2a1400;
+    background:linear-gradient(180deg,#ffe39a,#ffb83d); box-shadow:0 6px 24px rgba(255,170,40,.35); cursor:pointer; }
+  .btn.ghost { background:rgba(255,255,255,.12); color:#fff; box-shadow:none; font-weight:600; }
+  #mic { display:none; }
+  #card { position:fixed; left:50%; bottom:max(14px, env(safe-area-inset-bottom)); width:min(92vw,460px);
+    transform:translate(-50%, 130%); transition:transform .9s cubic-bezier(.2,.9,.25,1.05);
+    background:rgba(34,18,52,.92); border:1px solid rgba(255,211,110,.35); border-radius:22px; padding:20px 20px 16px;
+    box-shadow:0 20px 60px rgba(0,0,0,.5); max-height:60vh; overflow:auto; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+  #card.show { transform:translate(-50%, 0); }
+  #card h2 { margin:0 0 10px; font-size:24px; color:var(--gold); }
+  #card p { margin:0 0 12px; font-size:17px; line-height:1.45; color:#f3ecff; }
+  #card .sign { text-align:right; color:#ffd9a0; font-style:italic; margin-bottom:14px; }
+  #wish { background:rgba(255,255,255,.07); border-radius:14px; padding:14px; margin:4px 0 12px; min-height:78px; }
+  #wish .n { font-size:13px; color:#cdbbe8; margin-bottom:4px; }
+  #wish .t { font-size:18px; line-height:1.35; font-weight:600; }
+  .row { display:flex; gap:10px; flex-wrap:nowrap; justify-content:center; }
+  .row .btn { padding:12px 16px; font-size:16px; }
+  #toast { position:fixed; left:50%; top:42%; transform:translate(-50%,-50%) scale(.9); background:rgba(20,10,30,.85);
+    border:1px solid rgba(255,211,110,.4); padding:12px 18px; border-radius:16px; font-size:17px; opacity:0; transition:all .35s; pointer-events:none; text-align:center; width:max-content; max-width:86vw; }
+  #toast.on { opacity:1; transform:translate(-50%,-50%) scale(1); }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="top">
+  <h1 id="title">Вадим, тебе 38!</h1>
+  <p id="sub">Загадай желание и задуй свечи 🔊</p>
+</div>
+<div id="bottom">
+  <div id="hint">Проведи пальцем по свечам — сдуй их!</div>
+  <div id="count">Горит свечей: 38</div>
+  <button class="btn" id="mic">🎤 Дуть в микрофон</button>
+</div>
+<div id="toast"></div>
+<div id="card">
+  <h2>С днём рождения, Вадим!</h2>
+  <p>Тридцать восемь — отличный возраст: опыта уже много, а сил ещё больше. Пусть этот год будет щедрым на хорошие новости, тёплые встречи и поводы гордиться собой. Здоровья, удачи и денег — побольше и почаще!</p>
+  <p class="sign">— Михаил</p>
+  <div id="wish"><div class="n">38 пожеланий на 38 лет</div><div class="t">Нажми «Ещё пожелание» 👇</div></div>
+  <div class="row">
+    <button class="btn" id="next">Ещё пожелание</button>
+    <button class="btn ghost" id="again">🕯 Ещё раз</button>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+var cv = document.getElementById('c'), ctx = cv.getContext('2d');
+var W=0, H=0, DPR=1, S=1;
+var N = 38;
+var candles = [], smoke = [], confetti = [], sparks = [];
+var lit = N, state = 'play', trickDone = false, trickIdx = -1;
+var globalWind = 0;
+var $ = function(id){ return document.getElementById(id); };
+
+var WISHES = [
+ "Здоровья — железного, чтобы на всё хватало.",
+ "Денег — столько, чтобы перестать их считать.",
+ "Отпуска у моря — и подольше.",
+ "Высыпаться. Хотя бы иногда.",
+ "Работы интересной, а начальства — понимающего.",
+ "Друзей, которые рядом и в радости, и в переезде.",
+ "Чтобы шашлык всегда получался с первого раза.",
+ "Удачи — нахально много.",
+ "Спокойствия, когда все вокруг суетятся.",
+ "Чтобы планы сбывались раньше срока.",
+ "Дома — тепла, уюта и вкусного ужина.",
+ "Чтобы пробки рассасывались прямо перед тобой.",
+ "Сил на всё задуманное — и ещё немного сверху.",
+ "Времени на любимые дела.",
+ "Чтобы телефон звонил только с хорошими новостями.",
+ "Смеха до слёз — минимум раз в неделю.",
+ "Новых мест на карте и новых впечатлений.",
+ "Чтобы доходы росли быстрее цен.",
+ "Крепкого сна и бодрого утра.",
+ "Чтобы спина никогда не напоминала о возрасте.",
+ "Попутного ветра во всех делах.",
+ "Мудрости на 38, а задора на 20.",
+ "Вкусной еды и хорошей компании к ней.",
+ "Чтобы близкие были здоровы и счастливы.",
+ "Смелости браться за новое.",
+ "Чтобы всё получалось с первой попытки.",
+ "Хорошего настроения даже по понедельникам.",
+ "Встреч, после которых хочется горы свернуть.",
+ "Лёгкой дороги и мягкой посадки.",
+ "Чтобы интернет ловил везде, где нужно.",
+ "Пусть сбудется то, что ты сейчас загадал.",
+ "Чтобы «потом» наступало вовремя.",
+ "Тишины, когда нужна тишина, и праздника, когда хочется праздника.",
+ "Побед — больших и маленьких, но почаще.",
+ "Чтобы в 38 было интереснее, чем в 37.",
+ "Чтобы на все хотелки хватало и денег, и времени.",
+ "Людей рядом, с которыми легко.",
+ "И главное — оставаться собой. Ты отличный!"
+];
+var wishOrder = [], wishPos = 0;
+
+// ---------- sound ----------
+var AC = null, master = null;
+function audio(){
+  if (!AC) {
+    try { AC = new (window.AudioContext || window.webkitAudioContext)(); master = AC.createGain(); master.gain.value = .8; master.connect(AC.destination); } catch(e) { AC = null; }
+  }
+  if (AC && AC.state === 'suspended') { try { AC.resume(); } catch(e){} }
+  return AC;
+}
+function noiseBuf(sec){
+  var b = AC.createBuffer(1, Math.floor(AC.sampleRate*sec), AC.sampleRate), d = b.getChannelData(0);
+  for (var i=0;i<d.length;i++) d[i] = Math.random()*2-1;
+  return b;
+}
+var lastPuff = 0;
+function puff(vol){
+  if (!audio()) return;
+  var t = AC.currentTime; if (t - lastPuff < .05) return; lastPuff = t;
+  var s = AC.createBufferSource(); s.buffer = noiseBuf(.35);
+  var f = AC.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 900; f.Q.value = .7;
+  var g = AC.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.18*vol, t+.03); g.gain.exponentialRampToValueAtTime(.001, t+.32);
+  s.connect(f); f.connect(g); g.connect(master); s.start(t); s.stop(t+.36);
+}
+function pop(t, vol){
+  var s = AC.createBufferSource(); s.buffer = noiseBuf(.12);
+  var f = AC.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = 1500;
+  var g = AC.createGain(); g.gain.setValueAtTime(.35*vol, t); g.gain.exponentialRampToValueAtTime(.001, t+.1);
+  s.connect(f); f.connect(g); g.connect(master); s.start(t); s.stop(t+.12);
+}
+function bell(freq, t, dur, vol){
+  [1, 2.01, 3.98].forEach(function(m, k){
+    var o = AC.createOscillator(); o.type = 'sine'; o.frequency.value = freq*m;
+    var g = AC.createGain(); var v = vol*[1,.35,.12][k];
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t+.008); g.gain.exponentialRampToValueAtTime(.0008, t+dur*[1,.6,.35][k]);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t+dur);
+  });
+}
+function celebrateSound(){
+  if (!audio()) return;
+  var t = AC.currentTime + .05;
+  for (var i=0;i<7;i++) pop(t + i*.07 + Math.random()*.04, .6 + Math.random()*.4);
+  // народная мелодия «Happy Birthday» (общественное достояние) — музыкальная шкатулка
+  var G4=392, A4=440, B4=493.9, C5=523.3, D5=587.3, E5=659.3, F5=698.5, G5=784;
+  var mel = [[G4,.75],[G4,.25],[A4,1],[G4,1],[C5,1],[B4,2],
+             [G4,.75],[G4,.25],[A4,1],[G4,1],[D5,1],[C5,2],
+             [G4,.75],[G4,.25],[G5,1],[E5,1],[C5,1],[B4,1],[A4,2],
+             [F5,.75],[F5,.25],[E5,1],[C5,1],[D5,1],[C5,3]];
+  var beat = .36, tt = t + .6;
+  mel.forEach(function(n){ bell(n[0], tt, Math.max(.9, n[1]*beat*2.2), .16); bell(n[0]/2, tt, .6, .05); tt += n[1]*beat; });
+}
+function relightSound(){
+  if (!audio()) return;
+  var t = AC.currentTime;
+  var o = AC.createOscillator(); o.type='triangle'; o.frequency.setValueAtTime(300,t); o.frequency.exponentialRampToValueAtTime(900,t+.25);
+  var g = AC.createGain(); g.gain.setValueAtTime(.12,t); g.gain.exponentialRampToValueAtTime(.001,t+.3);
+  o.connect(g); g.connect(master); o.start(t); o.stop(t+.32);
+}
+
+// ---------- layout ----------
+var cake = {}, pk = 0, pkT = 0;
+function layout(){
+  DPR = Math.min(window.devicePixelRatio || 1, 2.5);
+  W = window.innerWidth; H = window.innerHeight;
+  cv.width = Math.round(W*DPR); cv.height = Math.round(H*DPR);
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  geom();
+}
+function geom(){
+  var rx0 = Math.min(W*.41, H*.27, 230);
+  var e = pk*pk*(3-2*pk);
+  var rx = rx0*(1 - .36*e);
+  S = rx/180;
+  cake = { cx:W/2, cy:H*(.55 - .32*e), rx:rx, ry:rx*.34, h:rx*.62 };
+  candles.forEach(function(c){
+    c.x = cake.cx + c.px*cake.rx; c.y = cake.cy + c.py*cake.ry;
+    c.h = cake.rx*c.hk; c.w = Math.max(2.5, cake.rx*.042);
+  });
+}
+function makeCandles(){
+  var rings = [[.84,18,0],[.60,12,.13],[.35,6,.4],[.09,2,1.2]];
+  var cols = ['#ff8fb3','#8fd3ff','#ffe08a','#b9a2ff','#8ff0c2','#ffb38a'];
+  var i = 0;
+  candles = [];
+  rings.forEach(function(r){
+    for (var k=0;k<r[1];k++){
+      var a = r[2] + k/r[1]*Math.PI*2;
+      candles.push({ px:r[0]*Math.cos(a), py:r[0]*Math.sin(a), depth:r[0]*Math.sin(a), hk:.20 + .015*((i*7)%3),
+        col: cols[i%cols.length], lit:true, lean:0, vel:0, ph:Math.random()*100, ember:0, scale:1, x:0, y:0, h:0, w:0 });
+      i++;
+    }
+  });
+  candles.sort(function(a,b){ return a.depth-b.depth; });
+}
+makeCandles();
+
+// ---------- drawing ----------
+var bokeh = [];
+for (var i=0;i<26;i++) bokeh.push({x:Math.random(), y:Math.random()*.7, r:10+Math.random()*40, a:.03+Math.random()*.07, hue:[40,320,270,200][i%4], sp:.2+Math.random()*.6});
+
+function drawBackground(t){
+  var g = ctx.createRadialGradient(W/2, H*.6, 10, W/2, H*.6, Math.max(W,H)*.9);
+  g.addColorStop(0, '#3a1f4d'); g.addColorStop(.55, '#1d1030'); g.addColorStop(1, '#0d0716');
+  ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+  // warm glow from candles
+  var k = lit/N;
+  if (k > 0) {
+    var gg = ctx.createRadialGradient(cake.cx, cake.cy - cake.rx*.3, 5, cake.cx, cake.cy - cake.rx*.3, cake.rx*2.6);
+    gg.addColorStop(0, 'rgba(255,170,70,'+(.30*k)+')'); gg.addColorStop(1, 'rgba(255,170,70,0)');
+    ctx.fillStyle = gg; ctx.fillRect(0,0,W,H);
+  }
+  bokeh.forEach(function(b){
+    var x = (b.x*W + Math.sin(t*.0002*b.sp + b.r)*20), y = b.y*H + Math.cos(t*.00025*b.sp + b.r)*14;
+    ctx.fillStyle = 'hsla('+b.hue+',80%,70%,'+b.a+')';
+    ctx.beginPath(); ctx.arc(x,y,b.r,0,7); ctx.fill();
+  });
+}
+
+function drawCake(){
+  var cx=cake.cx, cy=cake.cy, rx=cake.rx, ry=cake.ry, h=cake.h;
+  // plate
+  ctx.fillStyle = 'rgba(0,0,0,.35)';
+  ctx.beginPath(); ctx.ellipse(cx, cy+h+ry*.35, rx*1.24, ry*1.2, 0, 0, 7); ctx.fill();
+  var pg = ctx.createLinearGradient(cx-rx*1.3,0,cx+rx*1.3,0);
+  pg.addColorStop(0,'#cfc6dc'); pg.addColorStop(.5,'#ffffff'); pg.addColorStop(1,'#b9b0c9');
+  ctx.fillStyle = pg; ctx.beginPath(); ctx.ellipse(cx, cy+h+ry*.15, rx*1.18, ry*1.08, 0, 0, 7); ctx.fill();
+  // body
+  var bg = ctx.createLinearGradient(cx-rx,0,cx+rx,0);
+  bg.addColorStop(0,'#7a3b2a'); bg.addColorStop(.35,'#b8644a'); bg.addColorStop(.6,'#c97a5c'); bg.addColorStop(1,'#6a3122');
+  ctx.fillStyle = bg;
+  ctx.beginPath(); ctx.moveTo(cx-rx, cy); ctx.lineTo(cx-rx, cy+h); ctx.ellipse(cx, cy+h, rx, ry, 0, Math.PI, 0, true); ctx.lineTo(cx+rx, cy); ctx.closePath(); ctx.fill();
+  // cream layer stripe
+  ctx.save(); ctx.beginPath(); ctx.moveTo(cx-rx, cy); ctx.lineTo(cx-rx, cy+h); ctx.ellipse(cx, cy+h, rx, ry, 0, Math.PI, 0, true); ctx.lineTo(cx+rx, cy); ctx.closePath(); ctx.clip();
+  ctx.strokeStyle = 'rgba(255,236,214,.85)'; ctx.lineWidth = h*.09;
+  ctx.beginPath(); ctx.ellipse(cx, cy+h*.52, rx, ry, 0, 0, Math.PI); ctx.stroke();
+  ctx.restore();
+  // top icing
+  var tg = ctx.createRadialGradient(cx-rx*.3, cy-ry*.4, 5, cx, cy, rx*1.1);
+  tg.addColorStop(0,'#fff8f2'); tg.addColorStop(.7,'#ffe3ee'); tg.addColorStop(1,'#f4bfd3');
+  ctx.fillStyle = tg; ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, 7); ctx.fill();
+  // drips
+  ctx.fillStyle = '#ffe3ee';
+  for (var i=0;i<16;i++){
+    var a = Math.PI*(i+.5)/16, x = cx - Math.cos(a)*rx*.99, y = cy + Math.sin(a)*ry;
+    var dl = h*(.12 + .22*Math.abs(Math.sin(i*2.7)));
+    var dw = rx*.065;
+    ctx.beginPath(); ctx.moveTo(x-dw, y-2); ctx.lineTo(x-dw, y+dl-dw); ctx.arc(x, y+dl-dw, dw, Math.PI, 0, true); ctx.lineTo(x+dw, y-2); ctx.fill();
+  }
+  ctx.fillStyle = '#ffe3ee'; ctx.beginPath(); ctx.ellipse(cx, cy+ry*.06, rx, ry, 0, 0, Math.PI); ctx.fill();
+  // sprinkles on the side band
+  var cs = ['#ff5d8f','#5dc8ff','#ffd24d','#8affc1','#b48bff'];
+  for (var j=0;j<34;j++){
+    var aa = Math.PI*((j*0.618)%1), sx = cx - Math.cos(aa)*rx*.92, sy = cy + Math.sin(aa)*ry + h*(.3 + .5*((j*0.37)%1));
+    ctx.fillStyle = cs[j%5]; ctx.save(); ctx.translate(sx, sy); ctx.rotate(j); ctx.fillRect(-rx*.025, -rx*.007, rx*.05, rx*.014); ctx.restore();
+  }
+  // "38" on the side
+  ctx.save();
+  ctx.font = '800 '+Math.round(h*.5)+'px -apple-system, Roboto, Arial, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillStyle = 'rgba(255,240,220,.95)'; ctx.shadowColor = 'rgba(0,0,0,.25)'; ctx.shadowBlur = 6;
+  ctx.fillText('38', cx, cy + h*.68 + ry*.1);
+  ctx.restore();
+}
+
+function drawCandle(c, t){
+  var x = c.x, y = c.y, w = c.w, h = c.h*c.scale;
+  // shadow on icing
+  ctx.fillStyle = 'rgba(160,60,100,.18)'; ctx.beginPath(); ctx.ellipse(x+w*.6, y+1, w*1.3, w*.45, 0, 0, 7); ctx.fill();
+  // body with stripes
+  ctx.save(); ctx.beginPath(); ctx.rect(x-w/2, y-h, w, h); ctx.clip();
+  ctx.fillStyle = '#fff'; ctx.fillRect(x-w/2, y-h, w, h);
+  ctx.strokeStyle = c.col; ctx.lineWidth = w*.55;
+  for (var s=-1; s<h/w+2; s+=1.6){ ctx.beginPath(); ctx.moveTo(x-w, y-h + s*w); ctx.lineTo(x+w, y-h + s*w - w*1.1); ctx.stroke(); }
+  var sh = ctx.createLinearGradient(x-w/2,0,x+w/2,0); sh.addColorStop(0,'rgba(0,0,0,.18)'); sh.addColorStop(.45,'rgba(255,255,255,.25)'); sh.addColorStop(1,'rgba(0,0,0,.25)');
+  ctx.fillStyle = sh; ctx.fillRect(x-w/2, y-h, w, h);
+  ctx.restore();
+  // wick
+  var wx = x, wy = y - h;
+  ctx.strokeStyle = '#3a2a20'; ctx.lineWidth = Math.max(1, w*.18);
+  ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(wx + c.lean*.08, wy - w*.9); ctx.stroke();
+  if (!c.lit && c.ember > 0){
+    ctx.fillStyle = 'rgba(255,110,40,'+c.ember+')'; ctx.beginPath(); ctx.arc(wx, wy - w*.85, w*.28, 0, 7); ctx.fill();
+  }
+}
+
+function drawFlame(c, t){
+  if (!c.lit) return;
+  var x = c.x, y = c.y - c.h*c.scale - c.w*.7;
+  var f = 1 + .08*Math.sin(t*.013 + c.ph) + .05*Math.sin(t*.031 + c.ph*2);
+  var fh = c.w*3.4*f, fw = c.w*1.05;
+  var lean = c.lean + Math.sin(t*.004 + c.ph)*1.2;
+  // glow
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  var gr = ctx.createRadialGradient(x+lean*.5, y-fh*.45, 1, x+lean*.5, y-fh*.45, fh*2.2);
+  gr.addColorStop(0,'rgba(255,190,90,.40)'); gr.addColorStop(.4,'rgba(255,140,40,.12)'); gr.addColorStop(1,'rgba(255,120,30,0)');
+  ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(x+lean*.5, y-fh*.45, fh*2.2, 0, 7); ctx.fill();
+  ctx.restore();
+  // flame body (teardrop)
+  var tipx = x + lean, tipy = y - fh;
+  var fg = ctx.createLinearGradient(0, y, 0, tipy);
+  fg.addColorStop(0,'rgba(90,140,255,.9)'); fg.addColorStop(.18,'#fff6d0'); fg.addColorStop(.55,'#ffcf4a'); fg.addColorStop(1,'rgba(255,120,30,.85)');
+  ctx.fillStyle = fg;
+  ctx.beginPath();
+  ctx.moveTo(tipx, tipy);
+  ctx.bezierCurveTo(x + fw*1.1 + lean*.4, y - fh*.45, x + fw, y + fw*.2, x, y + fw*.35);
+  ctx.bezierCurveTo(x - fw, y + fw*.2, x - fw*1.1 + lean*.4, y - fh*.45, tipx, tipy);
+  ctx.fill();
+  // core
+  ctx.fillStyle = 'rgba(255,255,255,.85)';
+  ctx.beginPath(); ctx.ellipse(x + lean*.25, y - fh*.25, fw*.38, fh*.2, 0, 0, 7); ctx.fill();
+}
+
+function drawSmoke(dt){
+  for (var i=smoke.length-1;i>=0;i--){
+    var p = smoke[i]; p.life -= dt; if (p.life <= 0){ smoke.splice(i,1); continue; }
+    p.x += p.vx*dt*.06 + Math.sin(p.life*.006 + p.ph)*.25; p.y -= p.vy*dt*.06; p.r += dt*.012;
+    var a = Math.min(1, p.life/1400)*.22;
+    ctx.fillStyle = 'rgba(210,205,225,'+a+')'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill();
+  }
+}
+function drawConfetti(dt){
+  for (var i=confetti.length-1;i>=0;i--){
+    var p = confetti[i];
+    p.vy += .00045*dt*60; p.vx *= .995; p.x += p.vx*dt*.06; p.y += p.vy*dt*.06; p.rot += p.vr*dt*.06;
+    if (p.y > H + 30) { confetti.splice(i,1); continue; }
+    ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.scale(1, Math.cos(p.rot*1.7));
+    ctx.fillStyle = p.c; ctx.fillRect(-p.s/2, -p.s/4, p.s, p.s/2); ctx.restore();
+  }
+}
+function drawSparks(dt){
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  for (var i=sparks.length-1;i>=0;i--){
+    var p = sparks[i]; p.life -= dt; if (p.life<=0){ sparks.splice(i,1); continue; }
+    p.x += p.vx*dt*.06; p.y += p.vy*dt*.06; p.vy += .02;
+    ctx.fillStyle = 'rgba(255,210,120,'+(p.life/500)+')'; ctx.beginPath(); ctx.arc(p.x,p.y,1.6,0,7); ctx.fill();
+  }
+  ctx.restore();
+}
+
+// ---------- logic ----------
+function flameXY(c){ return [c.x + c.lean, c.y - c.h*c.scale - c.w*2]; }
+function extinguish(c, dirx){
+  if (!c.lit) return;
+  c.lit = false; c.ember = 1; lit--;
+  var fx = c.x, fy = c.y - c.h*c.scale - c.w;
+  if (navigator.vibrate) { try { navigator.vibrate(8); } catch(e){} }
+  for (var k=0;k<7;k++) smoke.push({x:fx, y:fy, vx:(dirx||0)*.6 + (Math.random()-.5)*.5, vy:.5+Math.random()*.6, r:c.w*.5, life:1400+Math.random()*900, ph:Math.random()*9});
+  puff(.6 + Math.random()*.4);
+  updateCount();
+  if (lit === 0) setTimeout(allOut, 650);
+}
+function relight(c){
+  c.lit = true; c.ember = 0; lit++; c.lean = 0;
+  var fx = c.x, fy = c.y - c.h*c.scale - c.w*2;
+  for (var k=0;k<18;k++) sparks.push({x:fx, y:fy, vx:(Math.random()-.5)*3, vy:-Math.random()*3, life:300+Math.random()*300});
+  relightSound(); updateCount();
+}
+function updateCount(){
+  $('count').textContent = lit > 0 ? ('Горит свечей: ' + lit) : 'Все свечи задуты!';
+}
+function toast(msg, ms){
+  var el = $('toast'); el.textContent = msg; el.classList.add('on');
+  clearTimeout(toast._t); toast._t = setTimeout(function(){ el.classList.remove('on'); }, ms||2200);
+}
+function allOut(){
+  if (lit > 0 || state !== 'play') return;
+  if (!trickDone){
+    trickDone = true;
+    var c = candles[Math.floor(candles.length*.65)];
+    setTimeout(function(){ relight(c); toast('Ха! Эта свеча с характером 😄 Дуй ещё!', 2600); }, 500);
+    return;
+  }
+  celebrate();
+}
+function celebrate(){
+  state = 'party'; stopMic();
+  $('title').textContent = 'Ура! 🎉';
+  $('sub').textContent = 'Все 38 свечей задуты — желание принято ✨';
+  pkT = 1;
+  $('bottom').style.display = 'none';
+  burst();
+  setTimeout(burst, 700);
+  celebrateSound();
+  setTimeout(function(){ $('card').classList.add('show'); }, 900);
+}
+function burst(){
+  var cols = ['#ff5d8f','#5dc8ff','#ffd24d','#8affc1','#b48bff','#ffffff','#ff9d4d'];
+  for (var i=0;i<160;i++){
+    var a = -Math.PI/2 + (Math.random()-.5)*2.2, sp = 6 + Math.random()*10;
+    confetti.push({x:W/2 + (Math.random()-.5)*W*.3, y:H*.62, vx:Math.cos(a)*sp*.7, vy:Math.sin(a)*sp, rot:Math.random()*6, vr:(Math.random()-.5)*.3, s:6+Math.random()*7, c:cols[i%cols.length]});
+  }
+}
+function resetAll(){
+  candles.forEach(function(c){ c.lit = true; c.ember = 0; c.lean = 0; });
+  lit = N; state = 'play'; trickDone = false; confetti = []; pkT = 0;
+  $('card').classList.remove('show');
+  $('title').textContent = 'Вадим, тебе 38!';
+  $('sub').textContent = 'Загадай желание и задуй свечи';
+  $('bottom').style.display = '';
+  updateCount();
+}
+
+// swipe = wind
+var last = null;
+function windAt(x0,y0,x1,y1,dtm){
+  var dx = x1-x0, dy = y1-y0, len = Math.hypot(dx,dy); if (len < .5) return;
+  var v = len/Math.max(dtm,8); // px per ms
+  var ux = dx/len;
+  var R = Math.max(22, cake.rx*.13);
+  candles.forEach(function(c){
+    var p = flameXY(c);
+    var t = ((p[0]-x0)*dx + (p[1]-y0)*dy)/(len*len); t = Math.max(0, Math.min(1, t));
+    var qx = x0 + t*dx, qy = y0 + t*dy, d = Math.hypot(p[0]-qx, p[1]-qy);
+    if (d < R*4.5) c.vel += ux*Math.min(v,3)*6*(1 - d/(R*4.5));
+    if (c.lit && d < R && v > .18) extinguish(c, ux);
+  });
+  if (state === 'play') puff(Math.min(1, v));
+}
+function pt(e){ return [e.clientX, e.clientY, performance.now()]; }
+cv.addEventListener('pointerdown', function(e){ audio(); last = pt(e); if (state==='play'){ var p=last; windAt(p[0]-6,p[1],p[0]+6,p[1],10); } });
+cv.addEventListener('pointermove', function(e){ if (!last) return; var p = pt(e); if (state==='play') windAt(last[0], last[1], p[0], p[1], p[2]-last[2]); last = p; });
+window.addEventListener('pointerup', function(){ last = null; });
+window.addEventListener('pointercancel', function(){ last = null; });
+document.addEventListener('touchend', function(){ audio(); }, {passive:true});
+
+// microphone (works only over https)
+var micStream = null, analyser = null, micData = null, ambient = .02, micOn = false, calib = 0;
+var canMic = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.isSecureContext);
+if (canMic){ $('mic').style.display = 'inline-block'; $('hint').textContent = 'Дунь в телефон 🎤 или проведи пальцем по свечам'; }
+$('mic').addEventListener('click', function(){
+  audio();
+  if (micOn){ stopMic(); return; }
+  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false, noiseSuppression:false, autoGainControl:false}}).then(function(st){
+    micStream = st; var src = AC.createMediaStreamSource(st); analyser = AC.createAnalyser(); analyser.fftSize = 1024;
+    src.connect(analyser); micData = new Float32Array(analyser.fftSize); micOn = true; calib = performance.now() + 500; ambient = .015;
+    $('mic').textContent = 'Дуй! 🌬️'; $('hint').textContent = 'Дуй прямо в низ телефона';
+  }).catch(function(){ toast('Микрофон не дали — тогда пальцем по свечам 🙂'); $('mic').style.display='none'; });
+});
+function stopMic(){ if (micStream){ micStream.getTracks().forEach(function(t){ t.stop(); }); } micStream = null; micOn = false; }
+var blowAcc = 0;
+function micStep(dt){
+  if (!micOn || !analyser) return;
+  analyser.getFloatTimeDomainData(micData);
+  var s = 0; for (var i=0;i<micData.length;i++) s += micData[i]*micData[i];
+  var rms = Math.sqrt(s/micData.length);
+  if (performance.now() < calib){ ambient = Math.max(ambient, rms); return; }
+  var thr = Math.max(.06, ambient*3);
+  if (rms > thr){
+    var k = Math.min(3, (rms-thr)/thr + .4);
+    candles.forEach(function(c){ c.vel += (Math.random()*.6+.7)*k*2; });
+    blowAcc += k*dt*.012;
+    while (blowAcc >= 1){
+      blowAcc -= 1;
+      var front = candles.filter(function(c){ return c.lit; }).sort(function(a,b){ return b.depth-a.depth; });
+      if (!front.length) break;
+      extinguish(front[Math.floor(Math.random()*Math.min(4, front.length))], .6);
+    }
+  } else { blowAcc = Math.max(0, blowAcc - dt*.002); }
+}
+
+// buttons
+function shuffle(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+wishOrder = shuffle(WISHES.map(function(_,i){ return i; }));
+$('next').addEventListener('click', function(){
+  audio();
+  var i = wishOrder[wishPos % WISHES.length]; wishPos++;
+  $('wish').innerHTML = '<div class="n">Пожелание ' + (((wishPos-1)%WISHES.length)+1) + ' из 38</div><div class="t"></div>';
+  $('wish').querySelector('.t').textContent = WISHES[i];
+  if (AC){ bell(784, AC.currentTime, .5, .08); bell(1175, AC.currentTime+.08, .6, .06); }
+});
+$('again').addEventListener('click', function(){ audio(); resetAll(); });
+
+// ---------- loop ----------
+var prev = performance.now();
+function frame(t){
+  var dt = Math.min(50, t - prev); prev = t;
+  micStep(dt);
+  if (pk !== pkT){ pk += (pkT > pk ? 1 : -1)*dt/900; pk = Math.max(0, Math.min(1, pk)); }
+  geom();
+  candles.forEach(function(c){
+    c.vel += -c.lean*.02*dt/16; c.vel *= Math.pow(.86, dt/16); c.lean += c.vel*dt/16;
+    c.lean = Math.max(-c.w*4, Math.min(c.w*4, c.lean));
+    if (!c.lit && c.ember > 0) c.ember = Math.max(0, c.ember - dt/1100);
+  });
+  drawBackground(t);
+  drawCake();
+  candles.forEach(function(c){ drawCandle(c, t); });
+  drawSmoke(dt);
+  candles.forEach(function(c){ drawFlame(c, t); });
+  drawSparks(dt);
+  drawConfetti(dt);
+  if (state === 'party' && confetti.length < 60 && Math.random() < .25){
+    var cols = ['#ff5d8f','#5dc8ff','#ffd24d','#8affc1','#b48bff'];
+    confetti.push({x:Math.random()*W, y:-10, vx:(Math.random()-.5)*1.5, vy:1+Math.random()*2, rot:Math.random()*6, vr:(Math.random()-.5)*.2, s:6+Math.random()*6, c:cols[Math.floor(Math.random()*5)]});
+  }
+  requestAnimationFrame(frame);
+}
+window.addEventListener('resize', layout);
+layout(); updateCount();
+requestAnimationFrame(frame);
+// for testing
+window.__bd = { candles:function(){ return candles; }, state:function(){ return state; }, lit:function(){ return lit; } };
+})();
+</script>
+</body>
+</html>
