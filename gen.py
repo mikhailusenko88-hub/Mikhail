@@ -270,7 +270,14 @@ def main():
                 save_wav(out.values[0], f"in/{name}.wav")
             elif eng == "edge":
                 import edge_tts
-                asyncio.run(edge_tts.Communicate(plus_to_acute(text), spk).save(f"in/{name}.mp3"))
+                for att in range(5):   # edge-tts иногда отдаёт пустой ответ — повторить с паузой
+                    try:
+                        asyncio.run(edge_tts.Communicate(plus_to_acute(text), spk).save(f"in/{name}.mp3"))
+                        if os.path.getsize(f"in/{name}.mp3") > 1000:
+                            break
+                    except Exception as e:
+                        print("edge повтор", name, att + 1, repr(e))
+                    time.sleep(4 * (att + 1))
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"in/{name}.mp3", f"in/{name}.wav"], check=True)
                 os.remove(f"in/{name}.mp3")
             else:
