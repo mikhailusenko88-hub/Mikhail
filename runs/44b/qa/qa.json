@@ -1,0 +1,251 @@
+{
+ "ok": true,
+ "notes": [],
+ "file": {
+  "mb": 353.7,
+  "dur": 519.94,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 519.44,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 519,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 158.2
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.3,
+  "lra": 4.9,
+  "peak_db": -1.3,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 98.2,
+  "lines": 124,
+  "by_hero": {
+   "Топа": 99.1,
+   "Рон": 98.8,
+   "Филя": 99.1,
+   "Барсик": 96.9,
+   "Пик": 97.5,
+   "Рассказчик": 100.0
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 230.0,
+   "range_st": 5.6,
+   "hnr": 13.2,
+   "jitter": 2.3,
+   "shimmer": 9.0,
+   "F1": 416.0,
+   "F2": 2124.0,
+   "F3": 3253.0,
+   "bright": -11.1,
+   "air": -12.3,
+   "cog": 683.0,
+   "rate": 4.1,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.9
+  },
+  "Пик": {
+   "f0": 349.0,
+   "range_st": 9.6,
+   "hnr": 12.8,
+   "jitter": 2.0,
+   "shimmer": 8.3,
+   "F1": 587.0,
+   "F2": 2043.0,
+   "F3": 3354.0,
+   "bright": -14.4,
+   "air": -16.8,
+   "cog": 919.0,
+   "rate": 4.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.5
+  },
+  "Рассказчик": {
+   "f0": 170.5,
+   "range_st": 7.8,
+   "hnr": 11.0,
+   "jitter": 2.2,
+   "shimmer": 8.9,
+   "F1": 434.5,
+   "F2": 1793.0,
+   "F3": 3393.0,
+   "bright": -13.7,
+   "air": -16.7,
+   "cog": 714.0,
+   "rate": 3.4,
+   "voiced": 0.5,
+   "n": 2,
+   "age": "взрослый",
+   "pleasant": 4.5,
+   "why": [
+    "немного шумный тембр"
+   ],
+   "clear_pct": 100.0
+  },
+  "Рон": {
+   "f0": 265.0,
+   "range_st": 8.3,
+   "hnr": 12.2,
+   "jitter": 1.9,
+   "shimmer": 7.5,
+   "F1": 476.0,
+   "F2": 2054.0,
+   "F3": 3583.0,
+   "bright": -13.4,
+   "air": -12.8,
+   "cog": 946.0,
+   "rate": 4.0,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.8
+  },
+  "Топа": {
+   "f0": 158.0,
+   "range_st": 4.6,
+   "hnr": 11.8,
+   "jitter": 2.5,
+   "shimmer": 9.2,
+   "F1": 473.0,
+   "F2": 2129.0,
+   "F3": 3363.0,
+   "bright": -14.6,
+   "air": -23.3,
+   "cog": 618.0,
+   "rate": 4.2,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 4.5,
+   "why": [
+    "немного шумный тембр"
+   ],
+   "clear_pct": 99.1
+  },
+  "Филя": {
+   "f0": 299.0,
+   "range_st": 6.3,
+   "hnr": 14.9,
+   "jitter": 1.8,
+   "shimmer": 7.5,
+   "F1": 527.0,
+   "F2": 2088.0,
+   "F3": 3422.0,
+   "bright": -14.2,
+   "air": -20.4,
+   "cog": 733.0,
+   "rate": 3.7,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 99.1
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 50,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 166,
+  "list": []
+ },
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4448,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 519.4417338746496,
+   "video": "video/Кот Барсик - 44. Почему снег скрипит!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "1789e6a",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 64.7,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 9,
+    "e": 127,
+    "b": 4,
+    "w": 1,
+    "n": 12980,
+    "at": 12980,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 4,
+   "ttsFail": 0,
+   "voice": 144,
+   "voiceFail": 0,
+   "voiceSec": 73,
+   "ttsSec": 1,
+   "frames": 13559,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.3,
+   "lufs_out": -15.3,
+   "gain_db": 10.3
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 44,
+   "title": "Почему снег скрипит?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
