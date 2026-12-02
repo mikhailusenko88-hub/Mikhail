@@ -78,6 +78,16 @@
   "must": [
    "cuckoo",
    "nest"
+  ],
+  "not": [
+   "duck",
+   "flamingo",
+   "goose",
+   "stork",
+   "swan",
+   "swans",
+   "water bird",
+   "waterfowl"
   ]
  },
  "Жуткий факт о радоне": {
@@ -325,6 +335,20 @@
    "chocolate",
    "dog",
    "puppy"
+  ],
+  "not": [
+   "bed",
+   "boy",
+   "bread",
+   "girl",
+   "man",
+   "nutella",
+   "people",
+   "person",
+   "robe",
+   "sandwich",
+   "toast",
+   "woman"
   ]
  },
  "Никогда не плыви к тонущему с пустыми руками": {
