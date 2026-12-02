@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Шрифты и Pillow
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-extra fonts-freefont-ttf
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-extra fonts-noto-cjk fonts-noto-cjk-extra fonts-freefont-ttf   # cjk — японский (02.12)
           pip install -q pillow numpy
           python3 -c "from PIL import features; print('raqm', features.check('raqm'))"
           fc-list | grep -i "kufi\|Inter-Black\|InterDisplay-Black\|Inter.*Black" | head -8

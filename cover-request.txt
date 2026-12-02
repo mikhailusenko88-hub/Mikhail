@@ -1,9 +1,4 @@
-# 2026-12-01 — серия 44 (сборка 44b, элементы 44 — те же герои и фон): обложки k30 на 7 языках, en — для сверки картинки с русской
-44b 44 k30.py el=44
-en;EPISODE 44;WHY DOES|SNOW CREAK?!
-es;EPISODIO 44;¿POR QUÉ CRUJE|LA NIEVE?!
-pt;EPISÓDIO 44;POR QUE A NEVE|RANGE?!
-de;FOLGE 44;WARUM KNIRSCHT|DER SCHNEE?!
-hi;एपिसोड 44;बर्फ़ क्यों|चरमराती है?!
-fr;ÉPISODE 44;POURQUOI LA NEIGE|CRISSE ?!
-ar;الحلقة 44;لماذا يطقطق|الثلج؟!
+# 2026-12-02 — серия 43 (сборка 43e, элементы 43e): японская обложка k30 (первая на японском через cover-lang), en — для сверки с выложенной
+43e 43 k30.py el=43e
+en;EPISODE 43;A BUTTERFLY|IN WINTER?!
+ja;第43話;冬に|ちょうちょ？！
