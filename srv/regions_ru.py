@@ -36,6 +36,18 @@ if _scan:
             ip_, port_ = f_[len(f_)//2]
             TARGETS.append((ip_, port_, f"{label} {ip_}:{port_}"))
 
+# 02.12.2026: «target: имя или адрес | порт | подпись» в regions.txt — свои цели вместо входа
+# (например, сайты на выходе flagball-arena:8080). Имя превращаем в адрес в момент проверки.
+_tg = [l.split(":", 1)[1].strip() for l in open("regions.txt", encoding="utf-8") if l.startswith("target:")]
+if _tg:
+    TARGETS = []
+    for s_ in _tg:
+        h_, p_, lab_ = [x.strip() for x in (s_.split("|") + ["", ""])[:3]]
+        try:
+            TARGETS.append((_s.gethostbyname(h_), int(p_), lab_ or f"{h_}:{p_}"))
+        except Exception as e_:
+            print(f"цель {h_}:{p_} пропущена: {e_}")
+
 def req(url, data=None):
     r = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
                                headers={"Content-Type": "application/json", "User-Agent": "srv-check"})
@@ -94,12 +106,22 @@ for t in TARGETS:
 # На порт 22 шлём HTTP-запрос: SSH отвечает своим баннером → ошибка разбора («Parse/Expected HTTP») = данные дошли;
 # «Timeout» = соединение открылось, но данные режут (так выглядит «заморозка» TCP у провайдера).
 if any(l.strip().lower().startswith("mode: http") for l in open("regions.txt", encoding="utf-8")):
-    HT = [(TARGETS[0][0], 22, "HTTP", "вход :22 (SSH)")]  # 01.12.2026: вход = первая цель TARGETS
+    HT = [(TARGETS[0][0], 22, "HTTP", "вход :22 (SSH)", "/")]  # 01.12.2026: вход = первая цель TARGETS
+    # 02.12.2026: «http: имя | порт | путь | подпись» — настоящая страница; «Timeout» при открытом TCP = данные режут
+    _ht = [l.split(":", 1)[1].strip() for l in open("regions.txt", encoding="utf-8") if l.startswith("http:")]
+    if _ht:
+        HT = []
+        for s_ in _ht:
+            h_, p_, path_, lab_ = [x.strip() for x in (s_.split("|") + ["", "", ""])[:4]]
+            try:
+                HT.append((_s.gethostbyname(h_), int(p_), "HTTP", lab_ or f"{h_}:{p_}{path_}", path_ or "/"))
+            except Exception as e_:
+                print(f"http-цель {h_} пропущена: {e_}")
     hrows = collections.defaultdict(dict)
-    for ip, port, proto, name in HT:
+    for ip, port, proto, name, path in HT:
         try:
             m = req(API + "/measurements", {"type": "http", "target": ip, "locations": LOC,
-                    "measurementOptions": {"port": port, "protocol": proto, "request": {"method": "GET", "path": "/"}}})
+                    "measurementOptions": {"port": port, "protocol": proto, "request": {"method": "GET", "path": path}}})
         except urllib.error.HTTPError as e:
             print(f"{name}: http не запустился ({e}) {e.read().decode()[:400]}"); continue
         except Exception as e:
