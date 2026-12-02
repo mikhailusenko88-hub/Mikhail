@@ -3,13 +3,18 @@
 import json, time, urllib.request, urllib.error, collections, sys
 API = "https://api.globalping.io/v1"
 # 02.12.2026: адрес входа не храним в открытом репозитории — берём по имени DuckDNS в момент проверки.
-# Порт 22 (SSH) и 8080 (страницы на сервере): если ТСПУ закроет только порт 22, по 8080 видно, что адрес жив.
+# Порт 22 (SSH) входа; рядом — сайты на выходе :8080: если закрыт только вход, выход это покажет.
 import socket as _s
 try:
     _ENTRY = _s.gethostbyname("nimble-ibex.duckdns.org")
 except Exception as _e:
     print("не узнал адрес входа по имени nimble-ibex.duckdns.org:", _e); sys.exit(1)
-TARGETS = [(_ENTRY, 22, "вход :22"), (_ENTRY, 8080, "вход :8080")]
+TARGETS = [(_ENTRY, 22, "вход :22")]
+# 02.12.2026: на входе 8080 закрыт (vpn-exit pub) — для сравнения берём сайты на выходе (flagball-arena :8080)
+try:
+    TARGETS.append((_s.gethostbyname("flagball-arena.duckdns.org"), 8080, "выход :8080 (сайты)"))
+except Exception:
+    pass
 
 # 01.12.2026: строки «scan: CIDR | имя» в regions.txt — найти в сети живой адрес (порт 443/22, проверка из GitHub)
 # и проверить из России его вместо TARGETS: так выбираем сеть для Change IP (не закрыта ли она целиком).
