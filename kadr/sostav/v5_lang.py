@@ -6,7 +6,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import compose as C
 N, el, out, lang, series, text = sys.argv[1:7]
 S = C.S
-CFG = {'ja': dict(font=('/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc', 0), small='ねこの', big='バルシク')}
+CFG = {'ja': dict(font=('/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc', 0), small='ねこの', big='バルシク'),
+       'tr': dict(font=('/usr/share/fonts/opentype/inter/Inter-Black.otf', 0), small='Kedi', big='Barsik')}   # 02.12: турецкий
 cf = CFG[lang]
 fp, fi = cf['font']
 C.font = lambda px: ImageFont.truetype(fp, int(px), index=fi)
