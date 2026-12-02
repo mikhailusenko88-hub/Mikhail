@@ -1,2 +1,2 @@
-# 02.12 МСК — проба удаления старых 43e/44b (живые двойники 43f Y2dZtLjoXKI и 44c -SxEYxI4XyM с языками)
-delete --dry 2nH4E0c2NmI gz5bMDIbgiA cROukQDZhDo il7FVpnknt4
+# 02.12 МСК — удалить старые 43e/44b и их Shorts (правило Михаила «перезалил — удали старое»)
+delete 2nH4E0c2NmI gz5bMDIbgiA cROukQDZhDo il7FVpnknt4
