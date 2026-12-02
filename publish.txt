@@ -1,2 +1,2 @@
-# 02.12 МСК — Shorts 43e (gz5bMDIbgiA) снять с таймера: перезаливка 43f
-cancel gz5bMDIbgiA
+# 02.12 МСК — Shorts 43f к Y2dZtLjoXKI
+short 43f 43 2026-12-03T10:30 --again
