@@ -19,10 +19,10 @@ from plan_h35 import PLAN
 
 DAYS = range(30, 37)
 # день: (анекдот, акварель под ним, переписка)
-WEEK = {30: ("j_fishing", "sunrise", "c_mama"), 31: ("j_drill", "dunes", "c_wife"),
-        32: ("j_compromise", "lavender", "c_papa"), 33: ("j_camera", "rain_window", "c_babushka"),
-        34: ("j_alarm", "night", "c_boss"), 35: ("j_mother_in_law", "sunrise", "c_friend"),
-        36: ("j_phone", "dunes", "c_daughter")}
+WEEK = {30: ("j_airbag", "sunrise", "c_mama"), 31: ("j_bread", "dunes", "c_wife"),
+        32: ("j_gai", "lavender", "c_papa"), 33: ("j_countries", "rain_window", "c_babushka"),
+        34: ("j_sleep", "night", "c_boss"), 35: ("j_memory", "sunrise", "c_friend"),
+        36: ("j_grandpa", "dunes", "c_daughter")}
 JOKE_MUSIC = ["cozy_clarinet", "orch_lullaby", "orch_lydian"]
 CHAT_MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 J_TAGS = "#анекдот #юмор #смешно #жиза #анекдотдня #шутки #shorts"
