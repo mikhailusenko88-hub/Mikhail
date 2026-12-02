@@ -1,2 +1,2 @@
-# 02.12 МСК — Shorts 44b (il7FVpnknt4) снять с таймера: перезаливка 44c
-cancel il7FVpnknt4
+# 02.12 МСК — Shorts 44c к -SxEYxI4XyM
+short 44c 44 2026-12-04T10:30 --again
