@@ -5,6 +5,7 @@ window.btnIn=(root,re)=>[...root.querySelectorAll('ytcp-button, button')].find(b
 window.getBlob=async function(url){for(let i=0;i<4;i++){try{const r=await fetch(url,{credentials:'omit'}); if(r.ok) return await r.blob();}catch(e){} await sleep(1500);} return null;}
 // Названия и описания на языках (решение Михаила 25.11.2026): к названию — главный запрос страны, к описанию — строка поиска первой и хэштеги языка.
 // 26.11.2026 — добавлены French и Arabic (Михаил: «давай всё внедрять»). В Студии язык общий, без страны.
+// 02.12.2026 — Turkish (42c: лучшее из трёх проходов — понято 95,6 %, «это турецкий» 0,93, за окно 0).
 // 02.12.2026 — Japanese (проба 42c прошла: понято 96 %, «это японский» 0,98). Номер серии — «第N話» (epFmt), вопрос — «？！».
 // trTitle/trDesc переводят любое название/описание в этот вид; job() применяет их сам.
 window.TR_CFG={
@@ -15,6 +16,7 @@ window.TR_CFG={
  Hindi:{brand:null,kw:'Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून',ep:'एपिसोड',line:'Hindi cartoon for kids: Barsik billi wala cartoon — बच्चों का कार्टून हिंदी में, 3 से 7 साल के बच्चों के लिए शैक्षिक कहानी (cartoon hindi kahani).',tags:['#hindicartoon','#cartoonhindi','#billiwalacartoon','#barsik']},
  French:{brand:"Barsik le Chat",kw:"Dessin animé pour enfant",ep:"Épisode",line:"Dessin animé pour enfant en français : Barsik le Chat et ses amis — dessin animé éducatif pour les enfants de 3 à 7 ans.",tags:["#dessinanimé", "#dessinanimépourenfant", "#dessinaniméenfrançais", "#barsik"]},
  Japanese:{brand:"ねこのバルシク",kw:"子供向けアニメ",ep:"第",epFmt:"第N話",line:"子供向けアニメ：ねこのバルシクと仲間たち — 3〜7歳の子どものための知育アニメ（日本語）。",tags:["#子供向けアニメ", "#知育アニメ", "#ねこ", "#barsik"]},
+ Turkish:{brand:"Kedi Barsik",kw:"Çocuklar için çizgi film",ep:"Bölüm",line:"Çocuklar için çizgi film: Kedi Barsik ve arkadaşları — 3-7 yaş çocuklar için eğitici çizgi film (Türkçe).",tags:["#çizgifilm", "#çocukçizgifilm", "#eğiticiçizgifilm", "#barsik"]},
  Arabic:{brand:"القط بارسيك",kw:"كرتون اطفال تعليمي",ep:"الحلقة",line:"كرتون اطفال تعليمي بالعربي: القط بارسيك وأصدقاؤه — كرتون قطط للاطفال الصغار من 3 إلى 7 سنوات.",tags:["#كرتون_اطفال", "#كرتون_تعليمي", "#كرتون_قطط", "#barsik"]}
 };
 window.TR_L=s=>[...s].length;
