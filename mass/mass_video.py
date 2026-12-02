@@ -134,15 +134,25 @@ def pins_layer(sc, geo):
     """Метки городов-участников на карте (поверх шариков): кружок цвета участника и имя."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    for (kk, _, c), g in zip(CITIES, geo or []):
-        if not g:
-            continue
-        x, y = sc.xy(g[1], g[0])
+    f = font(24)
+    pts = [(kk, c, sc.xy(g[1], g[0])) for (kk, _, c), g in zip(CITIES, geo or []) if g]
+    for kk, c, (x, y) in pts:
         d.ellipse([x - 11, y - 11, x + 11, y + 11], fill=c + (255,), outline=(255, 255, 255, 255), width=4)
-        f = font(24)
+    placed = [(x - 13, y - 13, x + 13, y + 13) for _, _, (x, y) in pts]       # подписи не налезают на метки и друг на друга
+    for kk, c, (x, y) in pts:
         tw = d.textlength(kk, font=f)
-        tx = min(max(x - tw / 2, 8), W - 8 - tw)
-        d.text((tx, y - 42), kk, font=f, fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=(0, 0, 0, 235))
+        best = None
+        for dx, dy in ((-tw / 2, -42), (-tw / 2, 14), (16, -14), (-tw - 16, -14), (-tw / 2, -66), (-tw / 2, 38)):
+            tx = min(max(x + dx, 8), W - 8 - tw)
+            r = (tx - 3, y + dy, tx + tw + 3, y + dy + 30)
+            hit = sum(1 for q in placed if r[0] < q[2] and q[0] < r[2] and r[1] < q[3] and q[1] < r[3])
+            if best is None or hit < best[0]:
+                best = (hit, tx, y + dy, r)
+            if hit == 0:
+                break
+        _, tx, ty, r = best
+        placed.append(r)
+        d.text((tx, ty), kk, font=f, fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=(0, 0, 0, 235))
     return im
 
 

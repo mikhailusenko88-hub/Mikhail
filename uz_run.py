@@ -76,7 +76,7 @@ MASS_TXT = {
                         "#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts"),
                "tags": ["1000 ta shar", "1000 шариков", "qaysi shahar yutadi", "какой город победит",
                         "города узбекистана", "1000 marbles"]},
-    "map": {"head": "1000 ta shar Oʻzbekiston xaritasida!", "q": "Qaysi shahar yutadi? Какой город победит?",
+    "map": {"head": "1000 ta shar xaritada!", "q": "Qaysi shahar yutadi? Какой город победит?",
             "desc": ("1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n"
                      "1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\n"
                      "Ishtirokchilar / Участники: {list}\n\n"
