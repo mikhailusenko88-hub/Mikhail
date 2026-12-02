@@ -1,3 +1,4 @@
-# 2026-12-02 12:00 МСК — №4 ударения: ритм (dp) или мелодия (pp) от ru_nash3 при тембре №4; мерка ru_nash3 и ru_n4@low
-bank: stage_bank_n4.json
+# 2026-12-02 12:08 МСК — №4 вариант 3 (ru_n4d: тембр и мелодия №4, ритм ru_nash3) на всех будущих роликах бота против ru_nash3
+bank: http://flagball-arena.duckdns.org:8080/albina/bank.json
+voices: albina:ru_nash3, albina:ru_n4d@low
 prod: 1

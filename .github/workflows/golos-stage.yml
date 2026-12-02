@@ -56,8 +56,18 @@ jobs:
           cp pa/albina_worker.py pa/nash_voices.py pa/voices.json /opt/multik-tts/
       - name: Озвучка (часть ${{ matrix.shard }} из 12)
         run: |
-          BANK=$(grep '^bank:' stage_request.txt | cut -d: -f2 | tr -d ' '); BANK=${BANK:-stage_bank.json}
-          cd pa && ALBINA_NO_GH=1 python farm.py ../$BANK ../part --shard ${{ matrix.shard }}/12 --max-minutes 40
+          BANK=$(grep '^bank:' stage_request.txt | cut -d: -f2- | tr -d ' '); BANK=${BANK:-stage_bank.json}
+          VOICES=$(grep '^voices:' stage_request.txt | cut -d: -f2- | sed 's/^ *//')
+          case "$BANK" in            # 02.12: банк можно взять с сервера бота (тексты будущих роликов), голоса — строкой voices:
+            http*) curl -fsS --retry 3 -m 60 -o /tmp/bank.json "$BANK"; BANK=/tmp/bank.json;;
+            *) BANK=$PWD/$BANK;;
+          esac
+          if [ -n "$VOICES" ]; then
+            VOICES="$VOICES" python3 -c "import json,os;b=json.load(open('$BANK'));b['voices']=[v.strip() for v in os.environ['VOICES'].split(',') if v.strip()];json.dump(b,open('/tmp/bank_v.json','w'),ensure_ascii=False)"
+            BANK=/tmp/bank_v.json
+          fi
+          python3 -c "import json;b=json.load(open('$BANK'));print('сценариев',len(b['scripts']),'голоса',b.get('voices'))"
+          cd pa && ALBINA_NO_GH=1 python farm.py $BANK ../part --shard ${{ matrix.shard }}/12 --max-minutes 40
           ls ../part/v | wc -l
       - name: Звук в ветку golos-stage-voice
         run: |
