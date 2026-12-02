@@ -1,3 +1,2 @@
-# MX 01.12
-mx ramonton.ru
-mx remontlab.ru
+# MX 02.12
+mx prorabofspb.ru
