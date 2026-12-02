@@ -5,10 +5,10 @@ spec = importlib.util.spec_from_file_location('tr', trp); tr = importlib.util.mo
 norm = lambda s: re.sub(r'[^а-яё]', '', s.lower().replace('+', '').replace('́', ''))
 T = {norm(x[0]): x for x in tr.T}
 L = json.loads(zipfile.ZipFile(zp).read('dub/lines.json'))['lines']
-# призыв в конце серии (движок сам добавляет) — перевод из 41b
-P41 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '41b.json'), encoding='utf-8'))
+# призыв в конце серии (движок сам добавляет) — перевод из 42c (8 языков)
+P41 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '42c.json'), encoding='utf-8'))   # 02.12: призыв из 42c — там есть и японский (ja)
 cta_i = [k for k, v in P41['ru'].items() if 'Понравился мультик' in v]
-res = {'_': f'Серия {num} «Бабочка зимой?!» (сборка {build}): перевод реплик по номеру в dub/lines.json (смех и вздохи не переводятся). Имена не переводятся: Barsik, Ron, Pik, Topa, Filya. 7 языков (en es pt hi de fr ar); арабский — короче русского, без огласовок.',
+res = {'_': f'Серия {num} (сборка {build}): перевод реплик по номеру в dub/lines.json (смех и вздохи не переводятся). Имена не переводятся: Barsik, Ron, Pik, Topa, Filya. Языки: ' + ' '.join(tr.LANGS) + '; арабский — короче русского, без огласовок.',
        'ru': {}, 'who': {}}
 for l in tr.LANGS: res[l] = {}
 miss = []
