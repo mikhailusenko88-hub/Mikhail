@@ -227,27 +227,47 @@ function drawSky(){
   g.addColorStop(0, '#050820'); g.addColorStop(.55, '#0d1748'); g.addColorStop(.82, '#26306b'); g.addColorStop(1, '#3a3a72');
   bg.fillStyle = g; bg.fillRect(0, 0, W, H);
   var r = rnd(5);
-  var mh = Math.min(H*.34, W*.62);
-  FAR = ridge(r, GROUND - mh*.30, mh, 5, [[.08,.45,.16],[.26,.78,.15],[.40,.62,.10],[.55,.92,.14],[.66,.70,.09],[.80,.80,.15],[.97,.5,.14],[.33,.25,.05],[.72,.22,.05]]);
-  NEAR = ridge(r, GROUND - mh*.12, mh*.55, 5, [[.05,.6,.18],[.28,.75,.16],[.55,.5,.2],[.86,.7,.17]]);
-  // дальний хребет со снегом
+  var mh = Math.min(H*.24, W*.42);
+  // хребет Алатау: много вершин по всей ширине, разной высоты
+  var pk = [], n = Math.max(7, Math.round(W/55));
+  for (var k=0; k<n; k++) pk.push([(k + .2 + r()*.6)/n, .45 + r()*.55, (.45 + r()*.35)/n]);
+  FAR = ridge(r, GROUND - mh*.35, mh, 4, pk);
+  NEAR = ridge(r, GROUND - mh*.10, mh*.45, 5, [[.06,.6,.10],[.22,.8,.09],[.40,.5,.12],[.62,.7,.10],[.82,.85,.09],[.97,.6,.08]]);
+  var top = GROUND - mh*1.35;
   bg.save();
   bg.beginPath(); bg.moveTo(-20, GROUND); FAR.forEach(function(p){ bg.lineTo(p[0], p[1]); }); bg.lineTo(W+20, GROUND); bg.closePath();
-  var mg = bg.createLinearGradient(0, GROUND - mh, 0, GROUND);
-  mg.addColorStop(0, '#5d6aa3'); mg.addColorStop(.6, '#2b3466'); mg.addColorStop(1, '#1b2150');
+  var mg = bg.createLinearGradient(0, top, 0, GROUND);
+  mg.addColorStop(0, '#56649c'); mg.addColorStop(.45, '#323d76'); mg.addColorStop(1, '#1b2150');
   bg.fillStyle = mg; bg.fill();
   bg.clip();
-  var snowLine = GROUND - mh*.30 - mh*.58;
-  var sg = bg.createLinearGradient(0, snowLine - mh*.08, 0, snowLine + mh*.16);
-  sg.addColorStop(0, 'rgba(232,238,255,.92)'); sg.addColorStop(.5, 'rgba(200,212,250,.55)'); sg.addColorStop(1, 'rgba(200,212,250,0)');
-  bg.fillStyle = sg; bg.fillRect(0, 0, W, snowLine + mh*.16);
+  // снег только на вершинах: рваная линия снега
+  var sY = GROUND - mh*.35 - mh*.52, ph = r()*6, ph2 = r()*6;
+  bg.beginPath(); bg.moveTo(-20, 0); bg.lineTo(W+20, 0);
+  for (var x=W+20; x>=-20; x-=4){
+    var yy = sY + mh*(.06*Math.sin(x*.06 + ph) + .035*Math.sin(x*.17 + ph2) + .02*Math.sin(x*.41));
+    bg.lineTo(x, yy);
+  }
+  bg.closePath();
+  var sg = bg.createLinearGradient(0, top, 0, sY + mh*.1);
+  sg.addColorStop(0, '#f4f7ff'); sg.addColorStop(1, '#c9d3f5');
+  bg.fillStyle = sg; bg.fill();
+  // снежные кулуары вниз по склонам
+  bg.fillStyle = 'rgba(214,224,252,.22)';
+  for (var c=0; c<n*2; c++){
+    var cx = r()*W, cw = 1 + r()*2.5, cl = mh*(.05 + r()*.12);
+    bg.beginPath(); bg.moveTo(cx - cw, sY - 2); bg.lineTo(cx + cw, sY - 2); bg.lineTo(cx + cw*.2, sY + cl); bg.closePath(); bg.fill();
+  }
+  // лунный свет слева на снегу
+  var lg = bg.createLinearGradient(0, 0, W, 0);
+  lg.addColorStop(0, 'rgba(255,255,255,.10)'); lg.addColorStop(1, 'rgba(0,0,30,.12)');
+  bg.fillStyle = lg; bg.fillRect(0, top, W, GROUND - top);
   bg.restore();
-  // ближний хребет
+  // ближние предгорья
   bg.beginPath(); bg.moveTo(-20, GROUND); NEAR.forEach(function(p){ bg.lineTo(p[0], p[1]); }); bg.lineTo(W+20, GROUND); bg.closePath();
-  var ng = bg.createLinearGradient(0, GROUND - mh*.6, 0, GROUND);
+  var ng = bg.createLinearGradient(0, GROUND - mh*.5, 0, GROUND);
   ng.addColorStop(0, '#1e2557'); ng.addColorStop(1, '#121738');
   bg.fillStyle = ng; bg.fill();
-  // дымка над городом
+  // дымка и огни города снизу
   var hz = bg.createLinearGradient(0, GROUND - H*.12, 0, GROUND);
   hz.addColorStop(0, 'rgba(255,170,90,0)'); hz.addColorStop(1, 'rgba(255,170,90,.18)');
   bg.fillStyle = hz; bg.fillRect(0, GROUND - H*.12, W, H*.12);
