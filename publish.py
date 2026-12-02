@@ -173,7 +173,7 @@ def main():
         dry = "--dry" in a
         ids = [x for x in a[1:] if not x.startswith("--")]
         keep = {"DSKSoIpqPvc", "nCJHU-PLZK8", "P6UAa77a-vE", "EuvuGeu65bU", "mo1ZnkhjVYI", "E7MJ9DqFk40", "kLap1CYx4bs", "x_yxFUnwokg",
-                "3U-NlUBrul4", "WYEunfcK7QI", "9WkWQUeXjCk", "DplvBw_v7lQ", "gMOUtnaFbMo", "7iOil55C5UI", "2s6cvqVQV_w", "A6r6Yt8_U0A", "2nH4E0c2NmI", "gz5bMDIbgiA", "rTKjyRowWIE", "NxPBVc1wM3s", "cROukQDZhDo", "il7FVpnknt4", "ko1NB7Hx32Q", "SCE7JcQNMAM", "cjAd-R1eaH0", "dxSzLbcBfRA", "fJ8ZJ2N9cx4"}   # серии 33–41 и сборники, что выходят (при перезаливке — заменить id здесь; 27.11: 37–39 — свои голоса, 40; 28.11: 41; 30.11: 41c вместо 41b, 42c вместо 42/42b, 43e вместо 43c; сборник 37–41; 01.12: 44b)
+                "3U-NlUBrul4", "WYEunfcK7QI", "9WkWQUeXjCk", "DplvBw_v7lQ", "gMOUtnaFbMo", "7iOil55C5UI", "2s6cvqVQV_w", "A6r6Yt8_U0A", "Y2dZtLjoXKI", "KipDUECNzwE", "rTKjyRowWIE", "NxPBVc1wM3s", "-SxEYxI4XyM", "2frUx8xZu24", "ko1NB7Hx32Q", "SCE7JcQNMAM", "cjAd-R1eaH0", "dxSzLbcBfRA", "fJ8ZJ2N9cx4"}   # серии 33–41 и сборники, что выходят (при перезаливке — заменить id здесь; 27.11: 37–39 — свои голоса, 40; 28.11: 41; 30.11: 41c вместо 41b, 42c вместо 42/42b, 43e вместо 43c; сборник 37–41; 01.12: 44b; 02.12: 43f, 44c вместо 43e, 44b)
         vids = yt.last_videos(50)
         res = [f"{v}: {yt.delete_dup(v, vids, keep, dry)}" for v in ids]
         n = sum(1 for x in res if ("можно удалить" if dry else "УДАЛЁН") in x)
