@@ -1,4 +1,4 @@
-Сервер: 82.197.73.170
+Сервер: <сервер>
 Проверка: 2026-12-01 21:59 UTC (00:59 МСК) из GitHub (US)
 
 === Попытка 1 — 00:59:21 МСК
@@ -13,8 +13,8 @@
 8080 НЕ отвечает
 8443 НЕ отвечает
 --- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://82.197.73.170/ -> 000 за 10.002862s
---- http://82.197.73.170/ не ответил
+--- http://<сервер>/ -> 000 за 10.002862s
+--- http://<сервер>/ не ответил
 --- 8080 страница -> 000 0 байт за 20.002975s
 --- 8080 страница не ответила
 
@@ -30,8 +30,8 @@
 8080 НЕ отвечает
 8443 НЕ отвечает
 --- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://82.197.73.170/ -> 000 за 10.002609s
---- http://82.197.73.170/ не ответил
+--- http://<сервер>/ -> 000 за 10.002609s
+--- http://<сервер>/ не ответил
 --- 8080 страница -> 000 0 байт за 20.002982s
 --- 8080 страница не ответила
 
@@ -47,8 +47,8 @@
 8080 НЕ отвечает
 8443 НЕ отвечает
 --- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://82.197.73.170/ -> 000 за 10.002565s
---- http://82.197.73.170/ не ответил
+--- http://<сервер>/ -> 000 за 10.002565s
+--- http://<сервер>/ не ответил
 --- 8080 страница -> 000 0 байт за 20.002051s
 --- 8080 страница не ответила
 
@@ -73,7 +73,7 @@ Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
 
 === С других точек мира, сначала Россия (check-host.net)
 Соседей с открытыми портами: 191
-## ping 82.197.73.170
+## ping <сервер>
 - RU Moscow: НЕТ (0/4)
 - RU Moscow: НЕТ (0/4)
 - RU Saint Petersburg: НЕТ (0/4)
@@ -135,7 +135,7 @@ Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
 - US New York: НЕТ (0/4)
 - VN Ho Chi Minh City: НЕТ (0/4)
 
-## tcp 82.197.73.170:22
+## tcp <сервер>:22
 - RU Moscow: ОК 20 мс
 - RU Moscow: ОК 44 мс
 - RU Saint Petersburg: ОК 13 мс
@@ -197,9 +197,9 @@ Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
 - US New York: ОК 97 мс
 - VN Ho Chi Minh City: ОК 248 мс
 
-=== Соседи по сети хостера: 82.197.73.3:443, 82.197.73.4:22, 82.197.73.5:443, 82.197.73.6:22
+=== Соседи по сети хостера: <сеть>.3:443, <сеть>.4:22, <сеть>.5:443, <сеть>.6:22
 
-## tcp 82.197.73.3:443
+## tcp <сеть>.3:443
 - RU Moscow: ОК 21 мс
 - RU Moscow: ОК 42 мс
 - RU Saint Petersburg: ОК 14 мс
@@ -261,7 +261,7 @@ Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
 - US New York: ОК 97 мс
 - VN Ho Chi Minh City: ОК 255 мс
 
-## tcp 82.197.73.4:22: check-host не ответил (HTTP Error 429: Too Many Requests)
-## tcp 82.197.73.5:443: check-host не ответил (HTTP Error 429: Too Many Requests)
-## tcp 82.197.73.6:22: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp <сеть>.4:22: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp <сеть>.5:443: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp <сеть>.6:22: check-host не ответил (HTTP Error 429: Too Many Requests)
 ## tcp hostup.se:443: check-host не ответил (HTTP Error 429: Too Many Requests)

@@ -50,6 +50,8 @@ jobs:
             echo "Соседей с открытыми портами: $(wc -l < /tmp/neighbors.txt)"
             timeout 420 python3 srv/from_ru.py || echo "check-host не сработал"
           } > status/server.txt 2>&1
+          # адрес сервера в открытый репозиторий и в журнал Actions не пишем (02.12.2026)
+          P3=${IP%.*}; sed -i -e "s/${IP//./\\.}/<сервер>/g" -e "s/${P3//./\\.}\\./<сеть>./g" status/server.txt
           cat status/server.txt
       - name: save
         run: |
