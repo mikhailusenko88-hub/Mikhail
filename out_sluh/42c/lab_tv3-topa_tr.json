@@ -1,0 +1,377 @@
+{
+ "what": "tv3-topa",
+ "name": "Топа",
+ "rows": [
+  {
+   "i": 12,
+   "name": "Топа",
+   "text": "Ay! Aşağısı tamamen karanlık!",
+   "now": {
+    "mos": 3.74,
+    "clear": 50.0,
+    "lid": 0.0,
+    "heard": "Ay, aşarası tamamen karan bak",
+    "sim_ru": 0.124,
+    "f0": 177
+   },
+   "canora": {
+    "mos": 3.47,
+    "clear": 75.0,
+    "lid": 0.998,
+    "heard": "At ayrit. Aşağısı tamamen karanlık.",
+    "sim_ru": -0.021,
+    "f0": 138
+   },
+   "canora_pre": {
+    "mos": 3.43,
+    "clear": 75.0,
+    "lid": 0.997,
+    "heard": "Aşağısı tamamen karanlık.",
+    "sim_ru": 0.028,
+    "f0": 141
+   },
+   "canora_src": {
+    "mos": 3.26,
+    "clear": 75.0,
+    "lid": 0.998,
+    "heard": "Ayrı, aşağısı tamamen karanlık.",
+    "sim_ru": 0.059,
+    "f0": 127
+   },
+   "yazgi_pre": {
+    "mos": 4.07,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Ay, aşağısı tamamen karanlık.",
+    "sim_ru": 0.126,
+    "f0": 126
+   },
+   "yazgi_src": {
+    "mos": 4.11,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Ay, aşağısı tamamen karanlık.",
+    "sim_ru": 0.087,
+    "f0": 117
+   }
+  },
+  {
+   "i": 16,
+   "name": "Топа",
+   "text": "Lapa yiyince ben de öyle oluyorum!",
+   "now": {
+    "mos": 3.03,
+    "clear": 83.3,
+    "lid": 0.848,
+    "heard": "Lapa yiyince ben de öyle oduyorum.",
+    "sim_ru": 0.07,
+    "f0": 144
+   },
+   "canora": {
+    "mos": 3.78,
+    "clear": 83.3,
+    "lid": 0.999,
+    "heard": "Lapa yiyince ben de öyle olurum.",
+    "sim_ru": 0.109,
+    "f0": 136
+   },
+   "canora_pre": {
+    "mos": 3.75,
+    "clear": 83.3,
+    "lid": 0.999,
+    "heard": "Lapa yiyince ben de öyle olurum.",
+    "sim_ru": 0.077,
+    "f0": 139
+   },
+   "canora_src": {
+    "mos": 3.59,
+    "clear": 83.3,
+    "lid": 0.999,
+    "heard": "Lapa yiyince ben de öyle olurum.",
+    "sim_ru": 0.156,
+    "f0": 136
+   },
+   "yazgi_pre": {
+    "mos": 3.66,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Lapa yiyince ben de öyle oluyorum.",
+    "sim_ru": -0.077,
+    "f0": 132
+   },
+   "yazgi_src": {
+    "mos": 3.63,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Lapa yiyince ben de öyle oluyorum.",
+    "sim_ru": -0.124,
+    "f0": 110
+   }
+  },
+  {
+   "i": 22,
+   "name": "Топа",
+   "text": "O zaman belki saat bozuldu?",
+   "now": {
+    "mos": 2.9,
+    "clear": 100.0,
+    "lid": 0.977,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.192,
+    "f0": 140
+   },
+   "canora": {
+    "mos": 4.02,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.116,
+    "f0": 148
+   },
+   "canora_pre": {
+    "mos": 3.83,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.081,
+    "f0": 144
+   },
+   "canora_src": {
+    "mos": 4.04,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.107,
+    "f0": 134
+   },
+   "yazgi_pre": {
+    "mos": 3.75,
+    "clear": 100.0,
+    "lid": 0.0,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.216,
+    "f0": 127
+   },
+   "yazgi_src": {
+    "mos": 3.84,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "O zaman belki saat bozuldu.",
+    "sim_ru": 0.218,
+    "f0": 97
+   }
+  },
+  {
+   "i": 36,
+   "name": "Топа",
+   "text": "O zaman ben de biraz daha uyurum…",
+   "now": {
+    "mos": 3.52,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.165,
+    "f0": 170
+   },
+   "canora": {
+    "mos": 3.89,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.031,
+    "f0": 140
+   },
+   "canora_pre": {
+    "mos": 3.56,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.008,
+    "f0": 140
+   },
+   "canora_src": {
+    "mos": 4.11,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.044,
+    "f0": 134
+   },
+   "yazgi_pre": {
+    "mos": 3.65,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.157,
+    "f0": 126
+   },
+   "yazgi_src": {
+    "mos": 4.01,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "O zaman ben de biraz daha uyurum.",
+    "sim_ru": 0.157,
+    "f0": 103
+   }
+  },
+  {
+   "i": 44,
+   "name": "Топа",
+   "text": "Sabah güneş burada. Unutmayalım!",
+   "now": {
+    "mos": 3.42,
+    "clear": 50.0,
+    "lid": 0.947,
+    "heard": "Tabakken iş burada unutmayalım.",
+    "sim_ru": 0.158,
+    "f0": 129
+   },
+   "canora": {
+    "mos": 3.93,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Sabah güneş burada. Unutmayalım.",
+    "sim_ru": 0.043,
+    "f0": 144
+   },
+   "canora_pre": {
+    "mos": 4.03,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Sabah güneş burada. Unutmayalım.",
+    "sim_ru": 0.101,
+    "f0": 145
+   },
+   "canora_src": {
+    "mos": 4.06,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Sabah güneş burada. Unutmayalım.",
+    "sim_ru": 0.108,
+    "f0": 134
+   },
+   "yazgi_pre": {
+    "mos": 3.87,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Sabah güneş burada. Unutmayalım.",
+    "sim_ru": 0.179,
+    "f0": 136
+   },
+   "yazgi_src": {
+    "mos": 3.82,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Sabah güneş burada. Unutmayalım.",
+    "sim_ru": 0.146,
+    "f0": 105
+   }
+  },
+  {
+   "i": 65,
+   "name": "Топа",
+   "text": "Öğlen oldu. Ama güneş yine de alçakta.",
+   "now": {
+    "mos": 2.42,
+    "clear": 42.9,
+    "lid": 0.48,
+    "heard": "Öğren oldu ama yine daha açacağım.",
+    "sim_ru": 0.038,
+    "f0": 157
+   },
+   "canora": {
+    "mos": 3.79,
+    "clear": 85.7,
+    "lid": 0.999,
+    "heard": "Öğlen oldu. Ama güneş ne de alçakta?",
+    "sim_ru": 0.125,
+    "f0": 152
+   },
+   "canora_pre": {
+    "mos": 3.72,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Öğlen oldu. Ama güneş yine de alçakta.",
+    "sim_ru": 0.153,
+    "f0": 151
+   },
+   "canora_src": {
+    "mos": 3.39,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Öğlen oldu ama güneş yine de alçakta.",
+    "sim_ru": 0.13,
+    "f0": 134
+   },
+   "yazgi_pre": {
+    "mos": 3.56,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Öğlen oldu. Ama güneş yine de alçakta.",
+    "sim_ru": 0.205,
+    "f0": 150
+   },
+   "yazgi_src": {
+    "mos": 3.78,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Öğlen oldu. Ama güneş yine de alçakta.",
+    "sim_ru": 0.04,
+    "f0": 100
+   }
+  },
+  {
+   "i": 75,
+   "name": "Топа",
+   "text": "Akşam yine tepenin arkasına saklanacak. Çok erkenden.",
+   "now": {
+    "mos": 4.19,
+    "clear": 85.7,
+    "lid": 0.999,
+    "heard": "Akşam iğne tepenin arkasına saklanacak. Çok erkenden.",
+    "sim_ru": 0.113,
+    "f0": 132
+   },
+   "canora": {
+    "mos": 4.08,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Akşam yine tepenin arkasına saklanacak. Çok erkenden...",
+    "sim_ru": 0.076,
+    "f0": 144
+   },
+   "canora_pre": {
+    "mos": 3.74,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Akşam yine tepenin arkasına saklanacak. Çok erkenden.",
+    "sim_ru": 0.012,
+    "f0": 144
+   },
+   "canora_src": {
+    "mos": 4.04,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Akşam yine tepenin arkasına saklanacak. Çok erkenden...",
+    "sim_ru": 0.058,
+    "f0": 135
+   },
+   "yazgi_pre": {
+    "mos": 4.09,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Akşam yine tepenin arkasına saklanacak. Çok erkenden.",
+    "sim_ru": 0.105,
+    "f0": 135
+   },
+   "yazgi_src": {
+    "mos": 4.24,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Akşam yine tepenin arkasına saklanacak. Çok erkenden.",
+    "sim_ru": 0.099,
+    "f0": 105
+   }
+  }
+ ]
+}
