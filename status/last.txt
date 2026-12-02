@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #84 2026-12-01 слот 3: Shorts https://youtube.com/shorts/_HozxxzmevY (public, без длинного), за 486 с
+ВЫЛОЖЕНО #85 2026-12-02 слот 1: Shorts https://youtube.com/shorts/XBbYU99LZ0M (public, без длинного), за 404 с
 
 {
- "title": "Saudi Arabia vs Australia vs South Africa ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #3",
- "description": "Flagball Arena · Season 3, Race 3 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤❤❤, Angola ❤❤❤, Antigua and Barbuda ❤❤❤, Australia ❤❤❤, Belarus ❤❤❤, Botswana ❤❤❤, Burundi ❤❤❤, Czechia ❤❤❤, Gambia ❤❤❤, Guyana ❤❤❤, Libya ❤❤❤, Lithuania ❤❤❤, Mauritania ❤❤❤, Micronesia ❤❤❤, Nepal ❤❤❤, Netherlands ❤❤❤, North Korea ❤❤❤, Norway ❤❤❤, Paraguay ❤❤❤, Rwanda ❤❤❤, Saudi Arabia ❤❤❤, South Africa ❤❤❤, Timor-Leste ❤❤❤, Tunisia ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 4/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 84,
- "date": "2026-12-01",
- "slot": 3,
+ "title": "Canada vs Bangladesh vs Venezuela… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #4",
+ "description": "Flagball Arena · Season 3, Race 4 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Armenia ❤❤❤, Bangladesh ❤❤❤, Bolivia ❤❤❤, Canada ❤❤❤, Estonia ❤❤❤, Georgia ❤❤❤, Honduras ❤❤❤, Kiribati ❤❤❤, Kuwait ❤❤❤, Latvia ❤❤❤, Lebanon ❤❤❤, Liberia ❤❤❤, Liechtenstein ❤❤❤, Mali ❤❤❤, Malta ❤❤❤, Monaco ❤❤❤, Nauru ❤❤❤, North Macedonia ❤❤❤, Oman ❤❤❤, Portugal ❤❤❤, Singapore ❤❤❤, Sri Lanka ❤❤❤, Tonga ❤❤❤, Venezuela ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 5/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 85,
+ "date": "2026-12-02",
+ "slot": 1,
  "season": 3,
  "round": 1,
- "heat": 3,
+ "heat": 4,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 3/67",
+ "label": "RACE 4/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "au",
-  "bi",
-  "ly",
-  "mr",
-  "bw",
-  "sa",
-  "nl",
-  "lt",
-  "za",
-  "gy",
-  "ao",
-  "tl",
-  "np",
-  "fm",
-  "ad",
-  "cz",
-  "kp",
-  "by",
-  "tn",
-  "gm",
-  "no",
-  "rw",
-  "py",
-  "ag"
+  "pt",
+  "bd",
+  "ve",
+  "mt",
+  "lr",
+  "am",
+  "lk",
+  "lv",
+  "to",
+  "mc",
+  "li",
+  "om",
+  "ki",
+  "kw",
+  "ee",
+  "ca",
+  "ml",
+  "mk",
+  "nr",
+  "lb",
+  "bo",
+  "ge",
+  "hn",
+  "sg"
  ],
  "spans": [
   [
    7.800000000000001,
-   73.8,
-   77.39999999999999
+   68.96666666666667,
+   72.56666666666666
   ],
   [
-   80.99999999999999,
-   148.56666666666666,
-   152.16666666666666
+   76.16666666666666,
+   143.96666666666664,
+   147.56666666666663
   ],
   [
-   155.76666666666665,
-   217.56666666666666,
-   221.16666666666666
+   151.16666666666663,
+   213.76666666666662,
+   217.36666666666662
   ]
  ],
- "duration": 246.16666666666666,
+ "duration": 242.36666666666667,
  "heats_in_video": 1,
  "races": [
-  84
+  85
  ],
  "featured": [
-  "sa",
-  "au",
-  "za"
+  "ca",
+  "bd",
+  "ve"
  ]
 }
 
 --- журнал ---
-22:33:36 режим publish, гонка #84, 2026-12-01 слот 3, событие workflow_dispatch
-22:33:36 по плану: S3 RACE 3/67
-22:33:37 канал: Flagball Arena
-22:33:37 в этом видео заездов: 1 (раунд 1, осталось в раунде 65)
-гонка #84 2026-12-01 слот 3: S3 RACE 3/67, 24→16, участники: AUS BDI LBY MRT BWA SAU NLD LTU ZAF GUY AGO TLS NPL FSM AND CZE PRK BLR TUN GMB NOR RWA PRY ATG
-  этап 1: 24→21, блоков 12 ['windmills', 'trapdoors', 'ring_gate', 'drum', 'zigzag', 'pegs', 'pushers', 'tunnels', 'sliders', 'twin_rings', 'pendulums', 'split'], Q-финиш 63.5 c, кадров 1980
-  этап 2: 21→19, блоков 13 ['split', 'stairs', 'pegs', 'tunnels', 'pushers', 'twin_rings', 'comb', 'sliders', 'rotor', 'windmills', 'zigzag', 'ring_gate', 'pendulums'], Q-финиш 65.0 c, кадров 2027
-  этап 3: 19→16, блоков 11 ['zigzag', 'drum', 'sliders', 'comb', 'glass', 'pegs', 'ring_gate', 'pushers', 'tunnels', 'twin_rings', 'stairs'], Q-финиш 59.3 c, кадров 1854
-длительность ролика ≈ 4.1 мин
-готово: 7385 кадров за 463 с
-кадров 7385, 4.10 мин, рендер 464 с
-выжили: LBY GMB GUY TLS PRK ZAF CZE FSM NPL NLD NOR BDI AGO ATG BWA LTU
-22:41:21 заезд 1/1 готов: 132 МБ, 465 с
-22:41:22 видео готово: 132 МБ, 4.1 мин, 466 с с начала; название: Saudi Arabia vs Australia vs South Africa ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #3
-22:41:39 Shorts готов: 26 с — Saudi Arabia, Australia or South Africa: who loses the first life? 💔 Marble Race #shorts
-22:41:39 длинное видео в этом слоте: нет (только Shorts)
-22:41:43 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+06:30:36 режим publish, гонка #85, 2026-12-02 слот 1, событие workflow_dispatch
+06:30:36 по плану: S3 RACE 4/67
+06:30:36 канал: Flagball Arena
+06:30:36 в этом видео заездов: 1 (раунд 1, осталось в раунде 64)
+гонка #85 2026-12-02 слот 1: S3 RACE 4/67, 24→16, участники: PRT BGD VEN MLT LBR ARM LKA LVA TON MCO LIE OMN KIR KWT EST CAN MLI MKD NRU LBN BOL GEO HND SGP
+  этап 1: 24→21, блоков 12 ['trapdoors', 'glass', 'rotor', 'windmills', 'drum', 'pendulums', 'zigzag', 'twin_rings', 'tunnels', 'stairs', 'ring_gate', 'split'], Q-финиш 58.6 c, кадров 1835
+  этап 2: 21→19, блоков 11 ['trapdoors', 'stairs', 'split', 'windmills', 'tunnels', 'pendulums', 'twin_rings', 'bumpers', 'zigzag', 'sliders', 'pushers'], Q-финиш 65.2 c, кадров 2034
+  этап 3: 19→16, блоков 11 ['drum', 'twin_rings', 'windmills', 'pendulums', 'split', 'zigzag', 'rotor', 'trapdoors', 'ring_gate', 'pushers', 'tunnels'], Q-финиш 60.1 c, кадров 1878
+длительность ролика ≈ 4.0 мин
+готово: 7271 кадров за 383 с
+кадров 7271, 4.04 мин, рендер 384 с
+выжили: CAN PRT TON VEN LIE BOL MKD MCO KIR EST LVA MLI GEO HND BGD LBN
+06:37:00 заезд 1/1 готов: 130 МБ, 384 с
+06:37:01 видео готово: 130 МБ, 4.0 мин, 385 с с начала; название: Canada vs Bangladesh vs Venezuela… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #4
+06:37:18 Shorts готов: 26 с — Canada ❤️❤️❤️ vs Bangladesh ❤️❤️❤️ vs Venezuela ❤️❤️❤️ — Who Survives? #shorts
+06:37:18 длинное видео в этом слоте: нет (только Shorts)
+06:37:20 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}

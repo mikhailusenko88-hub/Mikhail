@@ -110,3 +110,4 @@
 | shorts | 2026-12-01 | 1 | Japan vs Vietnam vs Pakistan | https://youtube.com/shorts/KbHWg0Nrpb8 | public (только Shorts) |
 | shorts | 2026-12-01 | 2 | Brazil vs Mexico vs Thailand | https://youtube.com/shorts/T8i3GaMX_N4 | public (только Shorts) |
 | shorts | 2026-12-01 | 3 | Saudi Arabia vs Australia vs South Africa | https://youtube.com/shorts/_HozxxzmevY | public (только Shorts) |
+| shorts | 2026-12-02 | 1 | Canada vs Bangladesh vs Venezuela | https://youtube.com/shorts/XBbYU99LZ0M | public (только Shorts) |
