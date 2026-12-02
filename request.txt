@@ -1,8 +1,2 @@
-# 01.12 20:15 МСК — Claude: обложки Барсика после замены (39, 36, 35, 40) и образцы (20, 24, 28)
-info:3U-NlUBrul4
-info:P6UAa77a-vE
-info:DSKSoIpqPvc
-info:9WkWQUeXjCk
-info:Zd2QhucOkRI
-info:387leh86WGU
-info:54Kd2XR7pr8
+# 02.12 09:55 МСК — Claude: полный сбор 02.12 (daily 06:23 ещё не пришёл)
+all
