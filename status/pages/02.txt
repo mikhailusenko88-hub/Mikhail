@@ -1,19 +1,7 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/31537280-709a-4f43-932b-7136b1167f98
-КОД: 200
+URL: https://spb.leroymerlin.ru/product/panel-upravleniya-rubetek-rcp-3-82113527/
+КОД: ошибка: <urlopen error [Errno -5] No address associated with hostname>
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Wed, 02 Dec 2026 06:49:25 GMT
-Content-Type: application/json
-Content-Length: 67
-Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
 
-{"error":"","sent_at":"2026-12-02T09:43:05+03:00","status":"sent"}
+
 
 ССЫЛКИ:
