@@ -589,12 +589,32 @@
    "turkmenistan"
   ],
   "not": [
-   "persian gulf",
    "desert",
-   "mosque",
-   "tehran",
+   "forest",
+   "hiking",
    "isfahan",
-   "shiraz"
+   "man",
+   "mosque",
+   "people",
+   "persian gulf",
+   "person",
+   "shiraz",
+   "tehran",
+   "tent",
+   "woman"
+  ],
+  "also": [
+   "sea",
+   "coast",
+   "shore",
+   "beach",
+   "water",
+   "waterfront",
+   "boulevard",
+   "port",
+   "embankment",
+   "waves",
+   "seaside"
   ]
  },
  "Самая маленькая птица в мире": {
