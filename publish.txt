@@ -1,2 +1,2 @@
-# 02.12 МСК — удалить старые 43e/44b и их Shorts (правило Михаила «перезалил — удали старое»)
-delete 2nH4E0c2NmI gz5bMDIbgiA cROukQDZhDo il7FVpnknt4
+# 02.12 11:45 МСК — обход: stats
+stats
