@@ -1067,7 +1067,8 @@ MK.compile = function (ep, lib, audio) {
       if (vis.length >= 3) { const ln = {}; for (const st of sc.steps || []) if (st.say && C[st.who]) ln[st.who] = (ln[st.who] || 0) + 1; for (const id of vis) if (/^барсик$/i.test(((lib.characters[id] || {}).spec || {}).name || '')) ln[id] = (ln[id] || 0) + 3;   /* Барсик — герой сериала: чаще впереди */
         const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : 1.5;
         const F = ord.slice(0, nF).sort((a, b) => C[a].x - C[b].x), B = ord.slice(nF).sort((a, b) => C[a].x - C[b].x);
-        const FX = nF === 3 ? [.27, .5, .73] : [.36, .64], BX = nF === 3 ? [.385, .615, .16, .84] : B.length === 1 ? [.5] : [.5, .2, .8];
+        // проба 3: задние — по бокам за передней группой («клин»), а не в просветах: из-за перспективы просвет сзади уезжает за голову переднего
+        const FX = nF === 3 ? [.35, .5, .65] : B.length === 1 ? [.38, .62] : [.4, .6], BX = nF === 3 ? [.17, .83, .5] : B.length === 1 ? [.5] : [.22, .78, .5];
         F.forEach((id, i) => { C[id].x = FX[i]; });
         const bx = BX.slice(0, B.length).sort((a, b) => a - b); B.forEach((id, i) => { C[id].z = Z2; C[id].x = bx[i]; }); } }
     for (const cs of sc.cast || []) if (C[cs.who]) cs._x = C[cs.who].x, cs._z = C[cs.who].z;
