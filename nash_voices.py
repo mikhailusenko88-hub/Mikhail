@@ -10,7 +10,9 @@ import json
 
 # места для своих голосов: дикторы-двойники на других языках (ru_-версии остаются как были)
 # подобраны с близким размахом высоты (mean_std_coef 3,62 / 3,74 / 3,29 при наших 3,64 / 3,77 / 3,29) — если поправить его не выйдет
-SLOTS = ["bak_miyau", "kat_vika", "ukr_igor"]
+SLOTS = ["bak_miyau", "kat_vika", "ukr_igor",
+         "mdf_oksana", "hye_zara", "ukr_roman"]
+SPARE = ["erz_alexandr", "chv_ekaterina", "aze_gamat"]   # 02.12.2026: если место из SLOTS занял голос со своим "slot"   # 25.11.2026: ru_svoy1, ru_manera1, ru_manera2 (размах высоты 5,20 / 5,30 / 3,98 при наших 5,14 / 5,14 / 3,93)
 
 
 def _close(a, b, tol=1e-4):
@@ -36,7 +38,12 @@ def apply(model, path, log=print):
     coef = getattr(jm, "mean_std_coef", None)
     names = []
     with torch.no_grad():
-        for slot, (name, v) in zip(SLOTS, V["voices"].items()):
+        fixed = {v["slot"] for v in V["voices"].values() if v.get("slot")}      # 02.12: голос со своим местом (ru_n4 — место, где его мерили)
+        order, spare = iter(SLOTS), iter([s for s in SPARE if s not in fixed])
+        for name, v in V["voices"].items():
+            slot = v.get("slot") or next(order)      # прочие — по-старому, по порядку SLOTS (ru_nash3 остаётся на ukr_igor)
+            if not v.get("slot") and slot in fixed:  # место занято голосом со своим местом — этому запасное
+                slot = next(spare)
             sid = ids[slot]
             for n, t in tables.items():
                 t[sid].copy_(torch.tensor(v["rows"][n], dtype=t.dtype))

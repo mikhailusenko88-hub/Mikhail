@@ -514,9 +514,14 @@ def _synth(text, spk, soft, rate, pitch, wav, style="bot", qpitch=None):
     return r.get("marked") or ""
 
 
-def _to_audio(wav, path):
+VOICE_EQ = {
+ "ru_svoy4": "firequalizer=gain_entry='entry(80,-0.46);entry(89.5,-0.98);entry(100.2,-0.98);entry(112.2,-0.31);entry(125.6,-0.03);entry(140.6,-0);entry(157.3,-0);entry(176.1,-0.9);entry(197.1,-1.96);entry(220.7,-1.03);entry(247,-0.61);entry(276.5,-0.92);entry(309.4,-0.33);entry(346.4,-0);entry(387.7,-0.34);entry(434,-0.62);entry(485.8,-0);entry(543.7,0);entry(608.6,1.68);entry(681.2,1);entry(762.5,0);entry(853.5,0);entry(955.4,0);entry(1069.4,-0);entry(1197,-0);entry(1339.8,0);entry(1499.7,0);entry(1678.6,-0);entry(1879,-0);entry(2103.2,-0);entry(2354.1,-0);entry(2635.1,0.53);entry(2949.5,3.02);entry(3301.5,1.85);entry(3695.4,-0);entry(4136.4,-1.7);entry(4630,-2.62);entry(5182.5,-6.1);entry(5800.9,-3.59);entry(6493.1,0);entry(7268,0);entry(8135.3,-0.96);entry(9106,-0.76);entry(10192.7,0.05);entry(11409,3.2);entry(12770.4,3.59);entry(14294.3,1.76);entry(16000,0)':zero_phase=on,"
+}
+
+
+def _to_audio(wav, path, spk=None):
     """wav -> файл, который ждёт бот (mp3), без лишней тишины в начале и в конце."""
-    af = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
+    af = VOICE_EQ.get(spk, "") + ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
           "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.10,areverse")
     codec = ["-c:a", "libmp3lame", "-q:a", "2"] if path.suffix.lower() == ".mp3" else []
     r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", af, "-ar", "44100", "-ac", "1",
@@ -555,7 +560,7 @@ def say(text, voice, path):
         try:
             t0 = time.time()
             marked = _synth(t, spk, soft, rate, pitch, wav, style, qpitch)
-            _to_audio(wav, path)
+            _to_audio(wav, path, spk)
             _st["last"] = marked or t
             _st["n"] += 1
             if not _st["said"]:

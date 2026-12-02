@@ -313,9 +313,9 @@ def marked_for(text, style=""):
 '''
 
 REPL = [
-    # свои голоса «ничьи» (12.11.2026): ru_nash1/2/3 — смесь мужских дикторов той же модели (nash_voices.py + voices.json рядом)
+    # свои голоса «ничьи» (12.11.2026): ru_nash1/2/3; 02.12.2026 — ru_svoy4 (№4); имя обязательно в SPEAKERS, иначе служба молча берёт ru_albina — смесь мужских дикторов той же модели (nash_voices.py + voices.json рядом)
     ('RATES = {"x-slow", "slow", "medium", "fast", "x-fast"}',
-     'SPEAKERS |= {"ru_nash1", "ru_nash2", "ru_nash3"}\nRATES = {"x-slow", "slow", "medium", "fast", "x-fast"}'),
+     'SPEAKERS |= {"ru_nash1", "ru_nash2", "ru_nash3", "ru_svoy4"}\nRATES = {"x-slow", "slow", "medium", "fast", "x-fast"}'),
     ('        m.to("cpu")\n',
      '        m.to("cpu")\n'
      '        try:\n'
