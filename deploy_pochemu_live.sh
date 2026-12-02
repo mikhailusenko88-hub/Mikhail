@@ -10,6 +10,7 @@
 # С ключом (одна команда: записать ключ и поставить):  K="КЛЮЧ"; RAW=...; curl ... | RAW=$RAW bash -s -- --key "$K" 2>&1
 #   ключ Pixabay (цифры-дефис-буквы, pixabay.com/api/docs после входа) → PIXABAY_API_KEY; любой другой → PEXELS_API_KEY.
 # Вернуть как было:  ... | RAW=$RAW bash -s -- --back 2>&1
+# --hours 15,19 — живые кадры в этих часах МСК (02.12.2026 Михаил: «2 из 3 переведем»); без флага — как было.
 # 02.12.2026: точный подбор кадров — live_media.json (запросы, проверка тегов клипа, темы только со значком);
 #   --restart — начать опыт заново: 7 роликов 15:00 с ближайшего (прежние 4 шли с неточными кадрами).
 #   В конце — какие клипы бот возьмёт для ближайших роликов (теги и ссылки), без сборки и выкладки.
@@ -20,6 +21,8 @@ RAW=${RAW:-https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot}
 TAG=bak-live
 NDAYS=7
 RESTART=0; for a in "$@"; do [ "$a" = "--restart" ] && RESTART=1; done
+HOURS=""; prev=""; for a in "$@"; do [ "$prev" = "--hours" ] && HOURS="$a"; prev="$a"; done   # --hours 15,19 — в какие часы МСК живые кадры
+case "$HOURS" in ""|[0-9]*) ;; *) echo "!! --hours: часы через запятую, например 15,19"; exit 1;; esac
 MARK="# --- живые кадры (H49)"
 
 fail() { echo "!! $1"; echo "НЕ ВСТАЛО — на сервере ничего не изменено"; exit 1; }
@@ -140,7 +143,7 @@ open("make_video.py", "w", encoding="utf-8").write(s)
 print("   код: вставка сделана")
 PY
 "$PY" -m py_compile make_video.py live.py || restore "ошибка в коде после вставки"
-"$PY" - "$NDAYS" "$RESTART" <<'PY' || restore "не получилось поправить config.json"
+"$PY" - "$NDAYS" "$RESTART" "$HOURS" <<'PY' || restore "не получилось поправить config.json"
 import datetime as dt, json, sys
 msk = dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))
 start = msk.date() if (msk.hour, msk.minute) < (14, 40) else msk.date() + dt.timedelta(days=1)
@@ -149,11 +152,14 @@ c = json.load(open("config.json", encoding="utf-8"))
 if c.get("live_until") and sys.argv[2] != "1":   # повторный запуск — срок опыта не сдвигаем (--restart — сдвигаем)
     until = dt.date.fromisoformat(c["live_until"])
     start = until - dt.timedelta(days=int(sys.argv[1]) - 1)
-c["live_hours"] = [15]
+hours = [int(h) for h in sys.argv[3].split(",") if h.strip()] if len(sys.argv) > 3 and sys.argv[3] else (c.get("live_hours") or [15])
+assert hours and all(h in (11, 15, 19) for h in hours), f"часы {hours}: бот выходит в 11, 15 и 19"
+c["live_hours"] = sorted(set(hours))
 c["live_until"] = until.isoformat()
 open("config.json.tmp", "w", encoding="utf-8").write(json.dumps(c, ensure_ascii=False, indent=2) + "\n")
 json.load(open("config.json.tmp", encoding="utf-8"))
-print(f"   живые кадры: слот 15:00 МСК, с {start:%d.%m} по {until:%d.%m} включительно ({sys.argv[1]} роликов)")
+hh = ", ".join(f"{h}:00" for h in c["live_hours"])
+print(f"   живые кадры: {hh} МСК, с {start:%d.%m} по {until:%d.%m} включительно ({int(sys.argv[1]) * len(c['live_hours'])} роликов)")
 PY
 mv config.json.tmp config.json || restore "не записался config.json"
 "$PY" - <<'PY' || restore "проверка на сервере не прошла"
@@ -163,12 +169,12 @@ import live
 cfg = json.load(open("config.json", encoding="utf-8"))
 msk = dt.timezone(dt.timedelta(hours=3))
 d = dt.date.fromisoformat(cfg["live_until"])
-assert live.want(cfg, dt.datetime(d.year, d.month, d.day, 15, 1, tzinfo=msk))
-assert not live.want(cfg, dt.datetime(d.year, d.month, d.day, 11, 1, tzinfo=msk))
-assert not live.want(cfg, dt.datetime(d.year, d.month, d.day, 19, 1, tzinfo=msk))
+hs = cfg["live_hours"]
+for h in (11, 15, 19):
+    assert live.want(cfg, dt.datetime(d.year, d.month, d.day, h, 1, tzinfo=msk)) == (h in hs), h
 assert "живые кадры (H49)" in open("make_video.py", encoding="utf-8").read()
 live.overlay("body", "Минимум 7 см", cfg.get("channel_handle", ""), "/tmp/pochemu_live_t.png")
-print("   проверка: часы 11 и 19 — обычный вид, 15 — живые кадры; подпись рисуется шрифтом сервера")
+print("   проверка: живые кадры в " + ", ".join(f"{h}:00" for h in hs) + ", в остальные часы — значок; подпись рисуется шрифтом сервера")
 PY
 rm -f make_video.py.prevl config.json.prevl
 unlock_bot
@@ -190,5 +196,5 @@ fi
 # ---------- справка: какие клипы бот возьмёт для ближайших роликов 15:00 (на установку не влияет) ----------
 if [ "$RC" = 0 ]; then
   echo "   Какие клипы возьмёт бот (теги клипа — что на нём; ссылка — страница на Pixabay):"
-  timeout 150 "$PY" live.py --preview 7 2>&1 | sed 's/^/   /' || echo "   (просмотр не собрался — на установку это не влияет)"
+  timeout 240 "$PY" live.py --preview 14 2>&1 | sed 's/^/   /' || echo "   (просмотр не собрался — на установку это не влияет)"
 fi
