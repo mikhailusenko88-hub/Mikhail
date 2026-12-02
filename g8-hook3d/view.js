@@ -78,7 +78,7 @@
   const pgMsg = (m, d) => { if (!PG.on) return; try { window.bridge.platform.sendMessage(m, d); } catch (e) { /* */ } };
   // Отметки для разбора «где игроки застревают и уходят». Старт и финиш уровня мост записывает сам по сообщениям level_started / level_completed;
   // сюда идёт то, что знает только игра: авария (где и от чего), уход с уровня, итог заезда, покупки. Данные плоские, ничего личного.
-  const BUILD = '15', TM = { t0: 0, deaths: 0, fn: 0, fs: 0, live: false };
+  const BUILD = '16', TM = { t0: 0, deaths: 0, fn: 0, fs: 0, live: false };
   const stepOf = (l) => ({ step_id: 'L' + String(l + 1).padStart(2, '0'), step_index: l + 1 }); // шаг продвижения по образцу Playgama: имя события постоянное, номер уровня — в данных
   const pgEv = (name, data) => { if (!PG.on) return; try { window.bridge.analytics.send(name, data); } catch (e) { /* */ } };
   const runData = (extra) => { const L = S.L, x0 = L.polys[0][0][0] + 320; return Object.assign(stepOf(lvl), { level: lvl + 1, control: duo ? 'duo' : ctl, progress: Math.round(100 * Math.max(0, Math.min(1, (S.truck.x - x0) / (L.fin - x0)))), deaths: TM.deaths, duration_sec: Math.round((performance.now() - TM.t0) / 1000), fps: TM.fs > 0 ? Math.round(TM.fn / TM.fs) : 0, quality: Math.round(gq * 100) / 100 }, extra); };
@@ -196,7 +196,7 @@
   let ctl = save.ctl === 'auto' ? 'auto' : 'manual', wait = false, ts = 1, tut = null, hookT0 = 0;
   // Самый первый запуск: без меню, сразу уровень 1 в режиме «один палец» (газ сам). По данным песочницы 16% уходили из меню, а 44% начавших не проходили ни одного уровня.
   // Кто уже играл или сам выбрал управление — у тех ничего не меняется. TA — помощь на первом уровне: игра не даёт его провалить.
-  const FR = { done: false, on: false, w: 0 }, TA = { t: 0, auto: false, n: 0, lock: false, early: false, user: false, ri: 0, fall: [], cl: -1, w0: -1 };
+  const FR = { done: false, on: false, w: 0 }, TA = { t: 0, auto: false, n: 0, lock: false, early: false, user: false, ri: 0, lr: -1, fall: [], cl: -1, w0: -1 };
   const isNew = () => !save.stars.some((n) => n > 0) && !(save.tut && (save.tut[0] || save.tut[1])); // ни одного пройденного уровня — в том числе тот, кто заходил и ушёл
   function firstRun() {
     if (FR.done) return; FR.done = true;
@@ -258,7 +258,7 @@
     return isAuto() ? { gas: true, brake: false, hook, pull: false } : { gas, brake, hook, pull: duo && (!!k.KeyS || held('pull')) };
   }
 
-  function startGame(d, li) { if (mode === 'play') runQuit('restart'); TM.t0 = performance.now(); TM.deaths = 0; TM.fn = 0; TM.fs = 0; TM.live = true; TA.t = 0; TA.auto = false; TA.n = 0; TA.lock = false; TA.early = false; TA.user = false; TA.ri = 0; TA.fall = []; TA.cl = -1; TA.w0 = -1; FR.w = 0; pgMsg('gameplay_started'); pgMsg('level_started', { level: (li !== undefined ? li : lvl) + 1 }); duo = d; if (li !== undefined) lvl = li; pgEv('progression_started', Object.assign(stepOf(lvl), { control: duo ? 'duo' : ctl, first_run: FR.on && lvl === 0 && !(save.tut && save.tut[0]) })); ser = H.levels[lvl].ser; S = H.create(lvl, { up: save.up }); mode = 'play'; acc = 0; toasts = []; parts = []; hintShown = {}; wait = isAuto(); ts = 1; tut = null; camX = S.truck.x + 300; camY = S.truck.y; ptrs.clear(); }
+  function startGame(d, li) { if (mode === 'play') runQuit('restart'); TM.t0 = performance.now(); TM.deaths = 0; TM.fn = 0; TM.fs = 0; TM.live = true; TA.t = 0; TA.auto = false; TA.n = 0; TA.lock = false; TA.early = false; TA.user = false; TA.ri = 0; TA.lr = -1; TA.fall = []; TA.cl = -1; TA.w0 = -1; FR.w = 0; pgMsg('gameplay_started'); pgMsg('level_started', { level: (li !== undefined ? li : lvl) + 1 }); duo = d; if (li !== undefined) lvl = li; pgEv('progression_started', Object.assign(stepOf(lvl), { control: duo ? 'duo' : ctl, first_run: FR.on && lvl === 0 && !(save.tut && save.tut[0]) })); ser = H.levels[lvl].ser; S = H.create(lvl, { up: save.up }); mode = 'play'; acc = 0; toasts = []; parts = []; hintShown = {}; wait = isAuto(); ts = 1; tut = null; camX = S.truck.x + 300; camY = S.truck.y; ptrs.clear(); }
   function restart() { startGame(duo, lvl); }
   function finish() {
     const l = H.levels[lvl], got = !!S.L.star.got, fast = S.wonAt <= l.par, n = 1 + (got ? 1 : 0) + (fast ? 1 : 0);
@@ -287,17 +287,17 @@
   }
 
   // ---------- обучение рукой ----------
-  // Пока уровень 1 или 2 не пройден, игра показывает рукой «держи» и «отпусти» (моменты посчитал решатель, levels.js GUIDE).
+  // Пока уровень 1, 2 или 3 не пройден, игра показывает рукой «держи» и «отпусти» (моменты посчитал решатель, levels.js GUIDE).
   // На первом уровне она ещё и ждёт: замирает у ямы, пока не нажмёшь, и в точке отпускания, пока не отпустишь.
   // Возвращает скорость времени (1 — обычная, 0 — пауза); inp.hook гасит, если цепляться ещё рано.
   function tutor(inp) {
     tut = null;
     const G = H.levels[lvl].guide; if (!G || (save.tut && save.tut[lvl]) || S.state !== 'play') return 1; // обучение — пока уровень не пройден с ним хоть раз (у старых сохранений покажется заново)
-    const tr = S.truck; if (S.rope) TA.ri = S.ropeA.i; else if (S.target) TA.ri = S.target.i; // кольцо, с которым игрок сейчас имеет дело
+    const tr = S.truck; if (S.rope) { TA.ri = S.ropeA.i; TA.lr = S.ropeA.i; } else if (S.target) TA.ri = S.target.i; // кольцо, с которым игрок сейчас имеет дело
     // «Прощающий» режим: игра ждёт у края ямы или у стены, цепляет и отпускает за того, кто не успел. Уровень 1 — весь. Уровень 2 (сборка 12) — первая яма
     // и стена (она на уровне 2 встречается впервые) всегда; последняя яма — после двух падений в неё или сразу, если на этом уровне игра уже дважды
     // действовала за игрока. Повод: уровень 1 прощал всё, и кто прошёл его на подсказках, на уровне 2 трижды падал в первую же яму и уходил.
-    const ez = !save.up.eng && !save.up.winch, slow = ez && (lvl === 0 || (lvl === 1 && (TA.ri === 0 || !!(G[TA.ri] && G[TA.ri].climb) || TA.fall[TA.ri] >= 2 || TA.n >= 2)));
+    const ez = !save.up.eng && !save.up.winch, slow = ez && (lvl === 0 || (lvl === 1 && (TA.ri === 0 || !!(G[TA.ri] && G[TA.ri].climb) || TA.fall[TA.ri] >= 2 || TA.n >= 2)) || (lvl === 2 && (TA.fall[TA.ri] >= 1 || TA.n >= 2))); // уровень 3 (сборка 16): рука «держи/отпусти» всем, кто его ещё не прошёл, а после падения в яму игра там ждёт отпускания
     if (slow) { // здесь в первый раз провалить нельзя
       const t = S.target, tg = !S.rope && t && G[t.i];
       if (TA.lock && !S.rope && (S.grounded || (tg && !tg.climb && tr.x > t.x - tg.att - 60 && tr.x <= t.x + 40))) TA.lock = false; // приземлился или подъехал к следующей яме — крюк снова слушается
@@ -358,7 +358,7 @@
     return 1;
   }
   // падение записываем на ближайшую яму с кольцом: после двух падений в одну яму уровня 2 игра начинает на ней помогать
-  function tallyFall() { const G = H.levels[lvl].guide; if (!G) return; let bi = -1, bd = 1e9; S.L.anchors.forEach((a, i) => { const d = Math.abs(a.x - S.truck.x); if (G[i] && !G[i].climb && d < bd) { bd = d; bi = i; } }); if (bi >= 0) TA.fall[bi] = (TA.fall[bi] || 0) + 1; }
+  function tallyFall() { const G = H.levels[lvl].guide, lr = TA.lr; TA.lr = -1; if (!G) return; let bi = -1, bd = 1e9; const x = S.truck.x, ar = lr >= 0 && S.L.anchors[lr], pit = ar && S.L.pits.find((p) => ar.x >= p.x0 - 50 && ar.x <= p.x1 + 50); if (pit && G[lr] && !G[lr].climb && x >= pit.x0 - 100 && x <= pit.x1 + 100) bi = lr; else S.L.anchors.forEach((a, i) => { const d = Math.abs(a.x - x); if (G[i] && !G[i].climb && d < bd) { bd = d; bi = i; } }); if (bi >= 0) TA.fall[bi] = (TA.fall[bi] || 0) + 1; } // упал в яму, над которой висел, — засчитываем кольцу, с которого сорвался (уровень 3: держал второе до верхней точки и упал под третьим)
   // рука-указатель: кончик пальца в точке (x, y); lift — насколько палец поднят над экраном
   function hand(x, y, sc, lift) {
     ctx.save(); ctx.translate(x, y - lift); ctx.scale(sc, sc); ctx.rotate(-0.22);
