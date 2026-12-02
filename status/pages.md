@@ -1,4 +1,5 @@
 # Снятые страницы
 
-- 01 200 https://t.me/s/nashdekorspb (4925 симв.)
-- 02 200 https://daaexpo.ru/ (3329 симв.)
+- 01 200 https://rating.spb.ru/remont_kvartir (9694 симв.)
+- 02 ошибка: <urlopen error timed out> https://spb.remostat.ru/rejting/ (0 симв.)
+- 03 200 https://www.lanskoy.ru/ (2633 симв.)
