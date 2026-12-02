@@ -1,12 +1,10 @@
 {
- "updated": "2026-12-02 11:35:00",
+ "updated": "2026-12-02 11:55:00",
  "voices": [
   "albina:ru_nash3",
-  "albina:ru_n4@fast,low",
   "albina:ru_n4@low",
-  "albina:ru_n4m@low",
-  "albina:ru_n4mx@low",
-  "albina:ru_n4r@low"
+  "albina:ru_n4t06@low",
+  "albina:ru_n4t10@low"
  ],
  "ver": "1",
  "use_ai": false,

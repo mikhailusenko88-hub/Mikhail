@@ -11,10 +11,13 @@ if "VOICE_EQ" in s:
 V = json.load(open(vj, encoding="utf-8"))["voices"]
 eq = {}
 for name, v in V.items():
-    e = v.get("eq")
+    e, tempo = v.get("eq"), v.get("tempo")
+    f = f"atempo={float(tempo):.4f}," if tempo else ""          # 02.12: голос читает спокойнее (rate medium), звук чуть ускоряется
     if e:
         ent = ";".join(f"entry({h:g},{d:g})" for h, d in zip(e["hz"], e["db"]))
-        eq[name] = f"firequalizer=gain_entry='{ent}':zero_phase=on,"
+        f += f"firequalizer=gain_entry='{ent}':zero_phase=on,"
+    if f:
+        eq[name] = f
 a1 = "def _to_audio(wav, path):\n"
 a2 = '    af = ("silenceremove='
 a3 = "            _to_audio(wav, path)\n"
