@@ -1,33 +1,31 @@
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:53:51.995822300 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-/opt/multik-tts/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 30 files:   3%|▎         | 1/30 [00:00<00:03,  8.54it/s]Fetching 30 files:  13%|█▎        | 4/30 [00:00<00:01, 19.02it/s]Fetching 30 files:  23%|██▎       | 7/30 [00:00<00:01, 22.82it/s]Fetching 30 files:  33%|███▎      | 10/30 [00:00<00:00, 21.68it/s]Fetching 30 files:  47%|████▋     | 14/30 [00:00<00:00, 26.29it/s]Fetching 30 files:  67%|██████▋   | 20/30 [00:00<00:00, 35.85it/s]Fetching 30 files:  83%|████████▎ | 25/30 [00:00<00:00, 39.03it/s]Fetching 30 files: 100%|██████████| 30/30 [00:02<00:00,  9.51it/s]Fetching 30 files: 100%|██████████| 30/30 [00:02<00:00, 14.32it/s]
 голос готов
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:54:50.005633230 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 2993.08it/s]
 голос готов
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:55:30.981570502 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 2893.29it/s]
 голос готов
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:56:11.898211095 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 3044.87it/s]
 голос готов
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:56:45.833960969 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 2909.81it/s]
 голос готов
 <torch_package_0>.multi_acc_v3_package.py:180: SyntaxWarning: invalid escape sequence '\^'
   text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
-свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте kat_vika), ru_nash3 (на месте ukr_igor)
-[0;93m2026-11-12 15:57:28.685388776 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+свои голоса подключены: ru_nash1 (на месте bak_miyau), ru_nash2 (на месте erz_alexandr), ru_nash3 (на месте ukr_igor), ru_svoy4 (на месте kat_vika)
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 2978.13it/s]
 голос готов

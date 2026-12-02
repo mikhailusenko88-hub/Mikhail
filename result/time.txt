@@ -1,3 +1,3 @@
-	Percent of CPU this job got: 206%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:04.66
-	Maximum resident set size (kbytes): 2916068
+	Percent of CPU this job got: 240%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:05.89
+	Maximum resident set size (kbytes): 2031024
