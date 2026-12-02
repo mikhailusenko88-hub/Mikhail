@@ -63,10 +63,20 @@
    "lorry"
   ],
   "not": [
-   "toy",
+   "cable car",
+   "cablecar",
    "fire truck",
    "firetruck",
-   "pickup"
+   "gondola",
+   "lego",
+   "pickup",
+   "race",
+   "racing",
+   "railway",
+   "toy",
+   "toy car",
+   "train",
+   "tram"
   ]
  },
  "Жуткий факт о кукушонке": {
@@ -285,14 +295,23 @@
   ],
   "not": [
    "audio",
+   "cable car",
+   "cablecar",
    "drift",
    "earphones",
+   "gondola",
    "headphones",
    "headset",
+   "lego",
    "music",
    "phone",
    "race",
-   "racing"
+   "racing",
+   "railway",
+   "toy",
+   "toy car",
+   "train",
+   "tram"
   ],
   "also": [
    "car",
@@ -425,6 +444,19 @@
    "scraper",
    "car window",
    "ice scraper"
+  ],
+  "not": [
+   "cable car",
+   "cablecar",
+   "gondola",
+   "lego",
+   "race",
+   "racing",
+   "railway",
+   "toy",
+   "toy car",
+   "train",
+   "tram"
   ]
  },
  "Вот почему нельзя трогать лису, которая идёт к людям": {
@@ -770,9 +802,17 @@
    "vehicle"
   ],
   "not": [
-   "toy",
+   "cable car",
+   "cablecar",
+   "gondola",
+   "lego",
    "race",
-   "racing"
+   "racing",
+   "railway",
+   "toy",
+   "toy car",
+   "train",
+   "tram"
   ],
   "also": [
    "winter",
@@ -840,10 +880,21 @@
    "battery"
   ],
   "not": [
-   "phone",
-   "smartphone",
+   "cable car",
+   "cablecar",
    "charging",
-   "laptop"
+   "gondola",
+   "laptop",
+   "lego",
+   "phone",
+   "race",
+   "racing",
+   "railway",
+   "smartphone",
+   "toy",
+   "toy car",
+   "train",
+   "tram"
   ],
   "also": [
    "car",
