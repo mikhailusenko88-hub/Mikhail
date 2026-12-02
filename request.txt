@@ -1,4 +1,6 @@
-# 02.12 13:30 МСК — Claude: живые обложки v5 у 39, 40, 42 (сверка с covers/<N>/cover_v5.jpg)
-info:9WkWQUeXjCk
-info:3U-NlUBrul4
-info:2s6cvqVQV_w
+# 2026-12-02 16:30 МСК — Living Lines: ниша «переписка» и «анекдоты» для новых слотов
+scan:search:смешная переписка
+scan:search:переписка мужа и жены
+scan:search-month:переписка shorts
+scan:search:переписка с мамой
+scan:search-views:анекдот муж жена
