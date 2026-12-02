@@ -1,2 +1,2 @@
-# 02.12 МСК — Shorts 44c к -SxEYxI4XyM
-short 44c 44 2026-12-04T10:30 --again
+# 02.12 МСК — обложка k30 на 44c (контрольная группа)
+thumb -SxEYxI4XyM 44 --file=covers/44/cover_k30.jpg
