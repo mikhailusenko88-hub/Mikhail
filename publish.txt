@@ -1,2 +1,2 @@
-# 02.12 14:55 МСК — обложка v5 — 44
-thumb -SxEYxI4XyM 44 --file=covers/44/cover_v5.jpg
+# 02.12 14:58 МСК — обложка v5 — 45
+thumb UrV5bt9F7wI 45 --file=covers/45/cover_v5.jpg
