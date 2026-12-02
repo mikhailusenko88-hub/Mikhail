@@ -1,24 +1,24 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "83",
- "videos": "75",
+ "subs": "85",
+ "videos": "77",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 53
+   "n": 55
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 63
+   "n": 65
   }
  ],
  "last": [
   {
-   "id": "il7FVpnknt4",
+   "id": "2frUx8xZu24",
    "title": "Почему снег скрипит?! 🐱 Кот Барсик | 44 серия #shorts",
-   "published": "2026-12-01T11:42:17Z",
+   "published": "2026-12-02T07:52:34Z",
    "privacy": "private",
    "publishAt": "2026-12-04T07:30:00Z",
    "kids": true,
@@ -28,15 +28,63 @@
    "likes": 0
   },
   {
-   "id": "cROukQDZhDo",
+   "id": "-SxEYxI4XyM",
    "title": "🐾 ПОЧЕМУ СНЕГ СКРИПИТ?! Секрет морозного скрипа | Кот Барсик | Новая серия 44",
-   "published": "2026-12-01T11:41:15Z",
+   "published": "2026-12-02T07:50:50Z",
    "privacy": "private",
    "publishAt": "2026-12-03T23:00:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT8M40S",
    "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "KipDUECNzwE",
+   "title": "Бабочка зимой?! 🐱 Кот Барсик | 43 серия #shorts",
+   "published": "2026-12-02T07:49:25Z",
+   "privacy": "private",
+   "publishAt": "2026-12-03T07:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT23S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "Y2dZtLjoXKI",
+   "title": "🦋 БАБОЧКА ЗИМОЙ?! Куда прячутся бабочки | Кот Барсик | Новая серия 43",
+   "published": "2026-12-02T07:39:53Z",
+   "privacy": "private",
+   "publishAt": "2026-12-02T23:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M14S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "A6r6Yt8_U0A",
+   "title": "Почему рано темнеет?! 🐱 Кот Барсик | 42 серия #shorts",
+   "published": "2026-12-02T07:30:23Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT26S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "2s6cvqVQV_w",
+   "title": "🌙 ПОЧЕМУ РАНО ТЕМНЕЕТ?! Секрет зимнего солнца | Кот Барсик | Новая серия 42",
+   "published": "2026-12-01T23:00:17Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M15S",
+   "views": 224,
    "likes": 0
   },
   {
@@ -52,30 +100,6 @@
    "likes": 0
   },
   {
-   "id": "gz5bMDIbgiA",
-   "title": "Бабочка зимой?! 🐱 Кот Барсик | 43 серия #shorts",
-   "published": "2026-11-30T23:46:33Z",
-   "privacy": "private",
-   "publishAt": "2026-12-03T07:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT23S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "2nH4E0c2NmI",
-   "title": "🦋 БАБОЧКА ЗИМОЙ?! Куда прячутся бабочки | Кот Барсик | Новая серия 43",
-   "published": "2026-11-30T23:34:32Z",
-   "privacy": "private",
-   "publishAt": "2026-12-02T23:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M14S",
-   "views": 0,
-   "likes": 0
-  },
-  {
    "id": "gMOUtnaFbMo",
    "title": "⭐ КУДА ПРЯЧУТСЯ ЗВЁЗДЫ?! Тайна дневного неба | Кот Барсик | Новая серия 41",
    "published": "2026-11-30T23:00:21Z",
@@ -84,7 +108,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M14S",
-   "views": 510,
+   "views": 518,
    "likes": 0
   },
   {
@@ -96,30 +120,6 @@
    "kids": true,
    "category": "1",
    "dur": "PT33M29S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "A6r6Yt8_U0A",
-   "title": "Почему рано темнеет?! 🐱 Кот Барсик | 42 серия #shorts",
-   "published": "2026-11-30T20:45:14Z",
-   "privacy": "private",
-   "publishAt": "2026-12-02T07:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT26S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "2s6cvqVQV_w",
-   "title": "🌙 ПОЧЕМУ РАНО ТЕМНЕЕТ?! Секрет зимнего солнца | Кот Барсик | Новая серия 42",
-   "published": "2026-11-30T20:43:02Z",
-   "privacy": "private",
-   "publishAt": "2026-12-01T23:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M15S",
    "views": 0,
    "likes": 0
   },
@@ -144,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M30S",
-   "views": 1633,
+   "views": 1706,
    "likes": 4
   },
   {
@@ -156,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT24S",
-   "views": 7,
+   "views": 11,
    "likes": 0
   },
   {
@@ -168,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M15S",
-   "views": 2212,
+   "views": 2238,
    "likes": 4
   },
   {
@@ -180,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28M56S",
-   "views": 446,
+   "views": 455,
    "likes": 0
   },
   {
@@ -192,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT27S",
-   "views": 5,
+   "views": 8,
    "likes": 0
   },
   {
@@ -204,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M38S",
-   "views": 1627,
+   "views": 1633,
    "likes": 5
   },
   {
@@ -216,8 +216,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 32,
-   "likes": 2
+   "views": 210,
+   "likes": 6
   },
   {
    "id": "mo1ZnkhjVYI",
@@ -228,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M56S",
-   "views": 1692,
+   "views": 1694,
    "likes": 2
   },
   {
@@ -240,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT25S",
-   "views": 35,
+   "views": 86,
    "likes": 2
   },
   {
@@ -252,7 +252,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M42S",
-   "views": 1985,
+   "views": 1987,
    "likes": 5
   }
  ]
