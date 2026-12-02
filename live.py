@@ -145,16 +145,31 @@ def _norm(w):
     return w[:-1] if len(w) > 3 and w.endswith("s") else w
 
 
-def tag_ok(tags, must, bad):
-    """Теги Pixabay вида «bear, brown bear, animal» — подходит ли клип к теме."""
+def tag_rank(tags, must, bad):
+    """Где в тегах клипа слово темы: номер тега (0 — первый, главный) или None.
+    Теги Pixabay идут по важности: первые — что снято, дальше — фон и настроение.
+    02.12: «flower blizzard» (лепестки сакуры) и «train, …, snowstorm» (поезд в метель) проходили по слову
+    «blizzard/snowstorm» в хвосте — теперь главное слово должно стоять в первых тегах."""
     import re
-    t = (tags or "").lower()
-    words = {_norm(x) for x in re.findall(r"[a-z]+", t)}
-    def has(w):
-        return (w in t) if (" " in w or not w.isalpha()) else (_norm(w) in words)
-    if bad and any(has(w) for w in bad):
-        return False
-    return not must or any(has(w) for w in must)
+    parts = [p.strip() for p in (tags or "").lower().split(",") if p.strip()]
+    def has(part, w):
+        if " " in w or not w.isalpha():
+            return w in part
+        return _norm(w) in {_norm(x) for x in re.findall(r"[a-z]+", part)}
+    if bad and any(has(p, w) for p in parts for w in bad):
+        return None
+    if not must:
+        return 0
+    for i, p in enumerate(parts):
+        if any(has(p, w) for w in must):
+            return i
+    return None
+
+
+def tag_ok(tags, must, bad, first=3):
+    """Подходит ли клип: слово темы — в первых first тегах, запретных слов нет нигде."""
+    r = tag_rank(tags, must, bad)
+    return r is not None and r < first
 
 
 def _get(url, headers=None, timeout=60):
@@ -210,7 +225,8 @@ def search(query, key, per_page=15, src="pixabay"):
 
 
 def choose(qs, must, bad, rnd, log=print):
-    """Подходящие клипы по порядку: из каждого запроса только те, у кого в тегах есть слово из must.
+    """Подходящие клипы по порядку. Слово темы должно быть в первых трёх тегах клипа
+    (дальше в тегах — фон и настроение: «поезд, …, метель» — это поезд, а не метель).
     Внутри запроса — порядок Pixabay; вертикальные из первых шести — вперёд; запросы чередуются."""
     src, key = provider()
     if not key:
@@ -223,7 +239,7 @@ def choose(qs, must, bad, rnd, log=print):
         rnd.shuffle(head)                              # немного разнообразия между темами, но только среди лучших
         head.sort(key=lambda c: c["h"] < c["w"])       # вертикальные — первыми
         pools.append((q, head + tail))
-        log(f"{src} «{q}»: найдено {len(vids)}, подходят по тегам {len(ok)} (нужно одно из: {', '.join(must) or '—'})")
+        log(f"{src} «{q}»: найдено {len(vids)}, по теме {len(ok)}")
     out, seen, k = [], set(), 0
     while any(p[1] for p in pools):
         q, vids = pools[k % len(pools)]
@@ -490,21 +506,22 @@ def preview(n=7):
         if t.hour not in hours:
             continue
         on = live_on = want(cfg, t.replace(minute=1))
-        print(f"\n{t:%d.%m %H:%M} {s['title']}" + ("" if live_on else "  (после конца опыта — будет значок)"))
+        print(f"{t:%d.%m} {s['title']}" + ("" if live_on else "  (после конца опыта — будет значок)"))
         if media(s).get("live") is False:
             print("   тема без живых кадров — будет значок")
         else:
             qs, (must, bad) = queries(s), rules(s)
             rnd = random.Random(int(hashlib.md5(s["title"].encode()).hexdigest(), 16))
             try:
-                c = choose(qs, must, bad, rnd, log=lambda m: print("   " + m))
+                c = choose(qs, must, bad, rnd, log=lambda m: None)
             except Exception as e:  # noqa: BLE001
                 print(f"   ошибка поиска: {e}")
                 c = []
             if not c:
                 print("   подходящих клипов нет — будет значок")
             for v in c[:4]:
-                print(f"   взял бы {v['id']}: {v.get('tags', '')} — {v.get('page', '')}")
+                t = ", ".join([x.strip() for x in (v.get("tags") or "").split(",")][:4])
+                print(f"   ✓ {v['id'][2:]}: {t}")
         shown += 1
         if shown >= n or not on:
             break
