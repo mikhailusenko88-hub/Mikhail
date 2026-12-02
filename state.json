@@ -1796,6 +1796,16 @@
    "link": "https://youtube.com/shorts/FtCOX1TuEsQ",
    "title": "1000 ta shar! Nexia, Onix, Jiguli… Qaysi mashina yutadi? Какая машина победит? №21 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 22,
+   "final": false,
+   "link": "https://youtube.com/shorts/TWvYd_GgzZM",
+   "title": "1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1806,28 +1816,28 @@
  ],
  "mass": {
   "cars": {
-   "no": 21,
+   "no": 22,
    "cnt": {
     "Malibu": 9,
     "Damas": 9,
     "Onix": 9,
-    "Kia K5": 8,
-    "Gentra": 21,
-    "Nexia": 21,
+    "Kia K5": 9,
+    "Gentra": 22,
+    "Nexia": 22,
     "BYD Song": 9,
-    "Cobalt": 21,
-    "Matiz": 8,
+    "Cobalt": 22,
+    "Matiz": 9,
     "Lacetti": 9,
-    "Equinox": 8,
+    "Equinox": 9,
     "Labo": 9,
-    "Spark": 8,
+    "Spark": 9,
     "Tahoe": 9,
     "Jiguli": 9,
-    "Captiva": 8,
+    "Captiva": 9,
     "Chery Tiggo": 9,
-    "Epica": 9,
+    "Epica": 10,
     "Tracker": 9,
-    "Tico": 8
+    "Tico": 9
    },
    "results": [
     {
@@ -2102,6 +2112,19 @@
      ],
      "in_cup": 372,
      "link": "https://youtube.com/shorts/FtCOX1TuEsQ"
+    },
+    {
+     "no": 22,
+     "date": "2026-12-02",
+     "slot": 1,
+     "winner": "Cobalt",
+     "top3": [
+      "Cobalt",
+      "Kia K5",
+      "Matiz"
+     ],
+     "in_cup": 339,
+     "link": "https://youtube.com/shorts/TWvYd_GgzZM"
     }
    ]
   },
