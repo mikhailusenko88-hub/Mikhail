@@ -10,12 +10,16 @@
 # С ключом (одна команда: записать ключ и поставить):  K="КЛЮЧ"; RAW=...; curl ... | RAW=$RAW bash -s -- --key "$K" 2>&1
 #   ключ Pixabay (цифры-дефис-буквы, pixabay.com/api/docs после входа) → PIXABAY_API_KEY; любой другой → PEXELS_API_KEY.
 # Вернуть как было:  ... | RAW=$RAW bash -s -- --back 2>&1
+# 02.12.2026: точный подбор кадров — live_media.json (запросы, проверка тегов клипа, темы только со значком);
+#   --restart — начать опыт заново: 7 роликов 15:00 с ближайшего (прежние 4 шли с неточными кадрами).
+#   В конце — какие клипы бот возьмёт для ближайших роликов (теги и ссылки), без сборки и выкладки.
 # Безопасно: всё скачивается и проверяется в стороне; прежний make_video.py хранится как make_video.py.bak-live;
 # при любой ошибке возвращает назад и пишет «НЕ ВСТАЛО». Повторный запуск ничего не ломает.
 set -u
 RAW=${RAW:-https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot}
 TAG=bak-live
 NDAYS=7
+RESTART=0; for a in "$@"; do [ "$a" = "--restart" ] && RESTART=1; done
 MARK="# --- живые кадры (H49)"
 
 fail() { echo "!! $1"; echo "НЕ ВСТАЛО — на сервере ничего не изменено"; exit 1; }
@@ -99,6 +103,8 @@ echo "== Скачиваю (бот: $D)"
 curl -fsSL --connect-timeout 10 --max-time 40 "$RAW/live.py" -o "$T/live.py" || fail "не скачался live.py"
 grep -q "^def build_live" "$T/live.py" || fail "скачался не тот live.py"
 "$PY" -m py_compile "$T/live.py" || fail "в скачанном live.py ошибка"
+curl -fsSL --connect-timeout 10 --max-time 40 "$RAW/live_media.json" -o "$T/live_media.json" || fail "не скачался live_media.json"
+"$PY" -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); assert isinstance(d,dict) and len(d)>10; print('   темы с точным подбором кадров:', len(d))" "$T/live_media.json" || fail "live_media.json не того вида"
 
 # ---------- поставить ----------
 lock_bot
@@ -111,6 +117,7 @@ restore() {
   echo "НЕ ВСТАЛО — на сервере всё как было"; exit 1
 }
 cp "$T/live.py" live.py.newl && mv live.py.newl live.py || restore "не записался live.py"
+cp "$T/live_media.json" live_media.json.newl && mv live_media.json.newl live_media.json || restore "не записался live_media.json"
 "$PY" - "$MARK" <<'PY' || restore "не получилось вставить живые кадры в make_video.py"
 import re, sys
 mark = sys.argv[1]
@@ -133,13 +140,13 @@ open("make_video.py", "w", encoding="utf-8").write(s)
 print("   код: вставка сделана")
 PY
 "$PY" -m py_compile make_video.py live.py || restore "ошибка в коде после вставки"
-"$PY" - "$NDAYS" <<'PY' || restore "не получилось поправить config.json"
+"$PY" - "$NDAYS" "$RESTART" <<'PY' || restore "не получилось поправить config.json"
 import datetime as dt, json, sys
 msk = dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))
 start = msk.date() if (msk.hour, msk.minute) < (14, 40) else msk.date() + dt.timedelta(days=1)
 until = start + dt.timedelta(days=int(sys.argv[1]) - 1)
 c = json.load(open("config.json", encoding="utf-8"))
-if c.get("live_until"):                      # повторный запуск — срок опыта не сдвигаем
+if c.get("live_until") and sys.argv[2] != "1":   # повторный запуск — срок опыта не сдвигаем (--restart — сдвигаем)
     until = dt.date.fromisoformat(c["live_until"])
     start = until - dt.timedelta(days=int(sys.argv[1]) - 1)
 c["live_hours"] = [15]
@@ -166,6 +173,8 @@ PY
 rm -f make_video.py.prevl config.json.prevl
 unlock_bot
 echo "== Встало. Бот: $D"
+crontab -l 2>/dev/null | grep -v '^ *#' | grep -q "$D.*run_daily\|run_daily.*$D" \
+  || echo "   ⚠ На ЭТОМ сервере бот «Почему так?» не стоит в расписании — ролики делает другой сервер. Запусти команду там."
 
 # ---------- ключ и клипы ----------
 "$PY" live.py --check 2>&1 | sed 's/^/   /'
@@ -178,27 +187,8 @@ elif [ "$RC" != 0 ]; then
   echo "   ⚠ Ключ есть, но клипы не нашлись или сайт не ответил — ролик в 15:00 выйдет со значком. Пришли этот вывод Клоду."
 fi
 
-# ---------- справка: какие темы выйдут в 15:00 и что искать (на установку не влияет) ----------
-"$PY" - <<'PY' || echo "   (справку собрать не удалось — на установку это не влияет)"
-import datetime as dt, json
-import make_video as M
-import live
-cfg = json.load(open("config.json", encoding="utf-8"))
-st = json.load(open("state.json", encoding="utf-8"))
-msk = dt.timezone(dt.timedelta(hours=3))
-now = dt.datetime.now(msk)
-slots, day = [], now.date()
-while len(slots) < 30:
-    for h in (11, 15, 19):
-        t = dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=msk)
-        if t > now:
-            slots.append(t)
-    day += dt.timedelta(days=1)
-sk = set(st.get("used_titles", [])) | set(st.get("failed_titles", []))
-print("   ближайшие ролики 15:00 (тема → запросы клипов):")
-for k, t in enumerate(slots):
-    s = M.bank_script(list(sk), st.get("n_done", 0) + k, cfg)
-    sk.add(s["title"])
-    if live.want(cfg, t.replace(minute=1)):
-        print(f"     {t:%d.%m} {s['title']} → {', '.join(live.queries(s)) or 'нет слов — будет значок'}")
-PY
+# ---------- справка: какие клипы бот возьмёт для ближайших роликов 15:00 (на установку не влияет) ----------
+if [ "$RC" = 0 ]; then
+  echo "   Какие клипы возьмёт бот (теги клипа — что на нём; ссылка — страница на Pixabay):"
+  timeout 120 "$PY" live.py --preview 3 2>&1 | sed 's/^/   /' || echo "   (просмотр не собрался — на установку это не влияет)"
+fi

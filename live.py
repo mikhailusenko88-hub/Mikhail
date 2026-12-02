@@ -9,6 +9,18 @@
   PEXELS_API_KEY  в .env — Pexels (если ключ когда-нибудь появится; берётся, только когда нет ключа Pixabay).
 Нет ключа, нет клипов или любая ошибка — make_video.build делает обычный вид v2.
 
+Подбор кадров (02.12.2026, по просьбе Михаила «чтобы подбирал лучше»): раньше бот брал первое видео по слову,
+и выходили обезьяна вместо медведя, мясо в кастрюле вместо газа, божья коровка вместо муравья.
+Теперь:
+  live_media.json — для каждой темы точные запросы (q), слова, которые обязаны быть в тегах клипа (must),
+                    слова, которых там быть не должно (not), или "live": false — тема только со значком;
+  у Pixabay у каждого клипа есть теги — клип берётся, только если в них есть слово из must;
+  общие запросы («wild animals», «people walking»…) больше не используются;
+  порядок — как отдаёт Pixabay (самые популярные по запросу), без случайной перетасовки всего списка;
+  не нашлось подходящих клипов — ролик выходит со значком, как раньше;
+  в bot.log пишется, какой клип взят: номер, теги и ссылка на страницу Pixabay.
+Просмотр без сборки:  python3 live.py --preview 7  — какие клипы бот возьмёт для ближайших роликов 15:00.
+
 Проверка ключа на сервере:  python3 live.py --check
 """
 import datetime as dt
@@ -85,17 +97,64 @@ def want(cfg, now=None):
     return now.hour in hours or (nxt.hour in hours and nxt.hour != now.hour)
 
 
+GENERIC = {"wild animals", "people walking", "human body", "food", "science", "insects", "birds", "planet",
+           "night city", "doctor", "plant", "water", "face", "space", "drink", "house", "metal", "people"}
+STOP = {"close", "up", "of", "the", "a", "on", "in", "and", "with", "night", "old", "big", "small", "wild"}
+
+
+def media(script):
+    """Запись темы из live_media.json (точные запросы и проверка тегов); нет файла или темы — {}."""
+    try:
+        m = json.loads((mv.BASE / "live_media.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+    return m.get(script.get("title", ""), {}) if isinstance(m, dict) else {}
+
+
 def queries(script):
-    """Запросы для поиска клипов: stock_en из сценария, если есть, иначе перевод слов поля stock (без повторов)."""
+    """Запросы для поиска клипов: q из live_media.json, иначе stock_en, иначе перевод слов stock (без общих слов)."""
+    m = media(script)
+    if m.get("q"):
+        return [x.strip() for x in m["q"] if x.strip()]
     if script.get("stock_en"):
         q = script["stock_en"]
         return [x.strip() for x in (q if isinstance(q, list) else q.split("|")) if x.strip()]
     out = []
     for w in (script.get("stock") or "").split():
         e = EN.get(w.lower().strip(",."))
-        if e and e not in out:
+        if e and e not in out and e not in GENERIC:
             out.append(e)
     return out
+
+
+def rules(script):
+    """(must, bad): слова, одно из которых обязано быть в тегах клипа, и слова, которых там быть не должно."""
+    m = media(script)
+    must = [w.lower() for w in (m.get("must") or [])]
+    if not must:                                   # без записи — запрос целиком или его главное (последнее) слово
+        for q in queries(script):
+            ws = [w for w in q.lower().split() if w not in STOP]
+            for w in ([q.lower()] if len(ws) > 1 else []) + ws[-1:]:
+                if w not in must:
+                    must.append(w)
+    bad = [w.lower() for w in (m.get("not") or [])]
+    return must, bad
+
+
+def _norm(w):
+    return w[:-1] if len(w) > 3 and w.endswith("s") else w
+
+
+def tag_ok(tags, must, bad):
+    """Теги Pixabay вида «bear, brown bear, animal» — подходит ли клип к теме."""
+    import re
+    t = (tags or "").lower()
+    words = {_norm(x) for x in re.findall(r"[a-z]+", t)}
+    def has(w):
+        return (w in t) if (" " in w or not w.isalpha()) else (_norm(w) in words)
+    if bad and any(has(w) for w in bad):
+        return False
+    return not must or any(has(w) for w in must)
 
 
 def _get(url, headers=None, timeout=60):
@@ -131,9 +190,9 @@ def search(query, key, per_page=15, src="pixabay"):
             f = min(vs, key=lambda f: (abs(f["height"] - (1920 if f["height"] >= f["width"] else 1080)),
                                       f["width"] * f["height"]))
             out.append({"id": f"pb{v.get('id')}", "duration": v.get("duration", 0),
-                        "w": f["width"], "h": f["height"], "link": f["url"]})
-        out.sort(key=lambda c: c["h"] < c["w"])          # вертикальные — первыми
-        return out
+                        "w": f["width"], "h": f["height"], "link": f["url"],
+                        "tags": v.get("tags", ""), "page": v.get("pageURL", "")})
+        return out                                   # порядок Pixabay: самые популярные по запросу — первыми
     url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
         {"query": query, "orientation": "portrait", "size": "medium", "per_page": per_page})
     with _get(url, {"Authorization": key}, 30) as r:
@@ -143,29 +202,30 @@ def search(query, key, per_page=15, src="pixabay"):
                  and f.get("height") and f.get("width") and f["height"] >= f["width"] and 960 <= f["height"] <= 2160]
         if files:
             f = min(files, key=lambda f: abs(f["height"] - 1920))
+            tags = " ".join(t.get("name", "") if isinstance(t, dict) else str(t) for t in (v.get("tags") or []))
             out.append({"id": f"px{v.get('id')}", "duration": v.get("duration", 0),
-                        "w": f["width"], "h": f["height"], "link": f["link"]})
+                        "w": f["width"], "h": f["height"], "link": f["link"],
+                        "tags": tags or (v.get("url") or "").rsplit("/", 2)[-2].replace("-", " "), "page": v.get("url", "")})
     return out
 
 
-def fetch_clips(qs, n, work, rnd, log=print):
-    """До n разных клипов: по очереди из каждого запроса, чтобы соседние сцены отличались."""
+def choose(qs, must, bad, rnd, log=print):
+    """Подходящие клипы по порядку: из каждого запроса только те, у кого в тегах есть слово из must.
+    Внутри запроса — порядок Pixabay; вертикальные из первых шести — вперёд; запросы чередуются."""
     src, key = provider()
     if not key:
         raise RuntimeError("нет ключа PIXABAY_API_KEY (или PEXELS_API_KEY) в .env")
     pools = []
     for q in qs[:4]:
         vids = [v for v in search(q, key, src=src) if v.get("duration", 0) >= 4]
-        top = [v for v in vids if v["h"] >= v["w"]]      # вертикальные — в начале пула, остальные — вперемешку за ними
-        rest = [v for v in vids if v["h"] < v["w"]]
-        rnd.shuffle(top)
-        rnd.shuffle(rest)
-        vids = top + rest
-        if vids:
-            pools.append((q, vids))
-        log(f"{src} «{q}»: {len(vids)} подходящих (вертикальных {len(top)})")
+        ok = [v for v in vids if tag_ok(v.get("tags"), must, bad)]
+        head, tail = ok[:6], ok[6:]
+        rnd.shuffle(head)                              # немного разнообразия между темами, но только среди лучших
+        head.sort(key=lambda c: c["h"] < c["w"])       # вертикальные — первыми
+        pools.append((q, head + tail))
+        log(f"{src} «{q}»: найдено {len(vids)}, подходят по тегам {len(ok)} (нужно одно из: {', '.join(must) or '—'})")
     out, seen, k = [], set(), 0
-    while len(out) < n and any(p[1] for p in pools):
+    while any(p[1] for p in pools):
         q, vids = pools[k % len(pools)]
         k += 1
         if not vids:
@@ -174,6 +234,20 @@ def fetch_clips(qs, n, work, rnd, log=print):
         if v["id"] in seen:
             continue
         seen.add(v["id"])
+        v["q"] = q
+        out.append(v)
+    return out
+
+
+def fetch_clips(qs, n, work, rnd, log=print, must=None, bad=None):
+    """До n разных подходящих клипов. Меньше двух (или один короче 10 с) — ошибка: ролик выйдет со значком."""
+    if must is None:
+        must, bad = [], []
+    cands = choose(qs, must, bad or [], rnd, log)
+    out = []
+    for v in cands:
+        if len(out) >= n:
+            break
         dest = work / f"live{len(out)}.mp4"
         try:
             with _get(v["link"], timeout=120) as r, open(dest, "wb") as o:
@@ -183,9 +257,10 @@ def fetch_clips(qs, n, work, rnd, log=print):
         except Exception as e:  # noqa: BLE001 — один клип не скачался, берём следующий
             log(f"клип не скачался: {e}")
             continue
+        log(f"клип {v['id']} «{v['q']}»: {v.get('tags', '')} — {v.get('page', '')}")
         out.append(dest)
-    if len(out) < 2:
-        raise RuntimeError(f"мало живых клипов ({len(out)}) по запросам {qs}")
+    if len(out) < 2 and not (out and mv.duration(out[0]) >= 10):
+        raise RuntimeError(f"мало подходящих клипов ({len(out)}) по запросам {qs} — будет значок")
     return out
 
 
@@ -251,11 +326,14 @@ def build_live(script, cfg, out_path, work_dir, tts=None, log=print):
     voice = rnd.choice(voices)
     lines = [l for l in script["lines"] if l.strip()][:cfg.get("max_lines", mv.MAX_LINES_V2)]
     total = len(lines) + 1                               # + концовка «А ты это знал?»
+    if media(script).get("live") is False:
+        raise RuntimeError("для этой темы живых кадров нет (live_media.json) — будет значок")
     qs = queries(script)
-    log(f"Живые кадры (H49): запросы {qs}, фраз {len(lines)}, голос {voice}")
+    must, bad = rules(script)
+    log(f"Живые кадры (H49): запросы {qs}, в тегах нужно одно из {must}, нельзя {bad}, фраз {len(lines)}, голос {voice}")
     if not qs:
         raise RuntimeError("у сценария нет слов для поиска клипов")
-    clips = fetch_clips(qs, min(4, total), work, rnd, log)   # клипы до озвучки: нет клипов — сразу обычный вид
+    clips = fetch_clips(qs, min(4, total), work, rnd, log, must, bad)   # клипы до озвучки: нет клипов — сразу обычный вид
 
     rate = cfg.get("voice_rate_v2", "+8%")
     durs, audios = [], []
@@ -381,6 +459,61 @@ def check():
     return 0 if vids else 4
 
 
+def _load_env():
+    env = mv.BASE / ".env"
+    if env.exists():
+        for line in env.read_text(encoding="utf-8").splitlines():
+            for name in ("PIXABAY_API_KEY", "PEXELS_API_KEY"):
+                if line.strip().startswith(name + "=") and not os.environ.get(name):
+                    os.environ[name] = line.split("=", 1)[1].strip().strip('"').strip("'")
+
+
+def preview(n=7):
+    """Какие клипы бот возьмёт для ближайших n роликов с живыми кадрами — без сборки и выкладки."""
+    _load_env()
+    cfg = json.loads((mv.BASE / "config.json").read_text(encoding="utf-8"))
+    st = json.loads((mv.BASE / "state.json").read_text(encoding="utf-8"))
+    hours = cfg.get("live_hours") or [15]
+    now = now_msk()
+    slots, day = [], now.date()
+    while len(slots) < 60:
+        for h in (11, 15, 19):
+            t = dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=MSK)
+            if t > now:
+                slots.append(t)
+        day += dt.timedelta(days=1)
+    sk = set(st.get("used_titles", [])) | set(st.get("failed_titles", []))
+    shown = 0
+    for k, t in enumerate(slots):
+        s = mv.bank_script(list(sk), st.get("n_done", 0) + k, cfg)
+        sk.add(s["title"])
+        if t.hour not in hours:
+            continue
+        on = live_on = want(cfg, t.replace(minute=1))
+        print(f"\n{t:%d.%m %H:%M} {s['title']}" + ("" if live_on else "  (после конца опыта — будет значок)"))
+        if media(s).get("live") is False:
+            print("   тема без живых кадров — будет значок")
+        else:
+            qs, (must, bad) = queries(s), rules(s)
+            rnd = random.Random(int(hashlib.md5(s["title"].encode()).hexdigest(), 16))
+            try:
+                c = choose(qs, must, bad, rnd, log=lambda m: print("   " + m))
+            except Exception as e:  # noqa: BLE001
+                print(f"   ошибка поиска: {e}")
+                c = []
+            if not c:
+                print("   подходящих клипов нет — будет значок")
+            for v in c[:4]:
+                print(f"   взял бы {v['id']}: {v.get('tags', '')} — {v.get('page', '')}")
+        shown += 1
+        if shown >= n or not on:
+            break
+    return 0
+
+
 if __name__ == "__main__":
+    if "--preview" in sys.argv:
+        i = sys.argv.index("--preview")
+        sys.exit(preview(int(sys.argv[i + 1]) if len(sys.argv) > i + 1 and sys.argv[i + 1].isdigit() else 7))
     if "--check" in sys.argv:
         sys.exit(check())

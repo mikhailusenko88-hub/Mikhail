@@ -1,0 +1,848 @@
+{
+ "Жуткий факт о Семипалатинском полигоне": {
+  "q": [
+   "nuclear explosion",
+   "atomic bomb explosion"
+  ],
+  "must": [
+   "nuclear",
+   "atomic"
+  ]
+ },
+ "Жуткий факт о замерзающих": {
+  "q": [
+   "blizzard",
+   "snowstorm",
+   "frozen forest"
+  ],
+  "must": [
+   "blizzard",
+   "snowstorm",
+   "snowfall",
+   "frost",
+   "frozen",
+   "winter"
+  ],
+  "not": [
+   "christmas",
+   "santa",
+   "snowman",
+   "skiing",
+   "ski"
+  ]
+ },
+ "Жуткий факт о светящихся часах": {
+  "q": [
+   "vintage clock",
+   "pocket watch",
+   "clock face"
+  ],
+  "must": [
+   "clock",
+   "watch"
+  ],
+  "not": [
+   "smartwatch",
+   "digital"
+  ]
+ },
+ "Жуткий факт о слепых зонах фуры": {
+  "q": [
+   "truck highway",
+   "semi truck",
+   "lorry"
+  ],
+  "must": [
+   "truck",
+   "lorry"
+  ],
+  "not": [
+   "toy",
+   "fire truck",
+   "firetruck",
+   "pickup"
+  ]
+ },
+ "Жуткий факт о кукушонке": {
+  "q": [
+   "cuckoo",
+   "bird nest eggs",
+   "bird nest chicks"
+  ],
+  "must": [
+   "cuckoo",
+   "nest"
+  ]
+ },
+ "Жуткий факт о радоне": {
+  "q": [
+   "basement",
+   "cellar"
+  ],
+  "must": [
+   "basement",
+   "cellar"
+  ]
+ },
+ "Жуткий факт об испанке": {
+  "q": [
+   "virus",
+   "bacteria microscope"
+  ],
+  "must": [
+   "virus",
+   "bacteria",
+   "microscope"
+  ],
+  "not": [
+   "covid",
+   "coronavirus",
+   "mask"
+  ]
+ },
+ "Жуткий факт о хлебе": {
+  "q": [
+   "rye field",
+   "wheat field",
+   "grain ears"
+  ],
+  "must": [
+   "rye",
+   "wheat",
+   "grain",
+   "cereal"
+  ]
+ },
+ "Жуткий факт о зелёных обоях": {
+  "q": [
+   "green wallpaper",
+   "vintage wallpaper"
+  ],
+  "must": [
+   "wallpaper"
+  ]
+ },
+ "Жуткий факт о лавинах": {
+  "q": [
+   "avalanche",
+   "snow avalanche"
+  ],
+  "must": [
+   "avalanche"
+  ]
+ },
+ "Жуткий факт об изобретателе этилированного бензина": {
+  "q": [
+   "gas station",
+   "refueling car"
+  ],
+  "must": [
+   "gas station",
+   "petrol",
+   "refuel",
+   "refueling",
+   "fuel"
+  ]
+ },
+ "Жуткий факт о плесени на хлебе": {
+  "q": [
+   "moldy bread",
+   "mold",
+   "bread"
+  ],
+  "must": [
+   "mold",
+   "mould",
+   "moldy",
+   "bread"
+  ]
+ },
+ "Жуткий факт об осах-наездниках": {
+  "q": [
+   "caterpillar",
+   "wasp"
+  ],
+  "must": [
+   "caterpillar",
+   "wasp"
+  ]
+ },
+ "Жуткий факт о снотворном для беременных": {
+  "q": [
+   "pills",
+   "medicine tablets"
+  ],
+  "must": [
+   "pill",
+   "tablet",
+   "medicine",
+   "capsule"
+  ]
+ },
+ "Жуткий факт о богомолах": {
+  "q": [
+   "praying mantis",
+   "mantis"
+  ],
+  "must": [
+   "mantis"
+  ]
+ },
+ "Самый жуткий факт о Солнце": {
+  "q": [
+   "solar flare",
+   "sun surface",
+   "sun"
+  ],
+  "must": [
+   "sun",
+   "solar"
+  ]
+ },
+ "Жуткий факт о твоём теле": {
+  "q": [
+   "mirror reflection",
+   "looking in mirror"
+  ],
+  "must": [
+   "mirror",
+   "reflection"
+  ]
+ },
+ "Жуткий факт о космосе: ты видишь прошлое": {
+  "q": [
+   "starry sky",
+   "milky way",
+   "night sky stars"
+  ],
+  "must": [
+   "star",
+   "milky",
+   "galaxy",
+   "night sky",
+   "starry"
+  ]
+ },
+ "Никогда не мажь ожог маслом": {
+  "q": [
+   "faucet running water",
+   "washing hands"
+  ],
+  "must": [
+   "faucet",
+   "tap",
+   "washing"
+  ]
+ },
+ "Никогда не лезь под машину на одном домкрате": {
+  "q": [
+   "car jack",
+   "tire change",
+   "changing tire"
+  ],
+  "must": [
+   "jack",
+   "tire",
+   "tyre",
+   "wheel"
+  ],
+  "not": [
+   "race",
+   "racing",
+   "drift"
+  ]
+ },
+ "Вот почему при кровотечении из носа нельзя запрокидывать голову": {
+  "q": [
+   "nosebleed"
+  ],
+  "must": [
+   "nosebleed"
+  ]
+ },
+ "Вот почему нельзя сразу спускаться в погреб": {
+  "q": [
+   "cellar",
+   "basement stairs",
+   "candle flame"
+  ],
+  "must": [
+   "cellar",
+   "basement",
+   "candle"
+  ]
+ },
+ "Вот почему собаке нельзя шоколад": {
+  "q": [
+   "dark chocolate",
+   "dog chocolate",
+   "dog"
+  ],
+  "must": [
+   "chocolate",
+   "dog",
+   "puppy"
+  ]
+ },
+ "Никогда не плыви к тонущему с пустыми руками": {
+  "q": [
+   "lifebuoy",
+   "lifeguard"
+  ],
+  "must": [
+   "lifebuoy",
+   "lifeguard",
+   "buoy",
+   "rescue"
+  ]
+ },
+ "Вот почему нельзя смотреть на сварку": {
+  "q": [
+   "welding",
+   "welder sparks"
+  ],
+  "must": [
+   "welding",
+   "welder",
+   "weld"
+  ]
+ },
+ "Никогда не ешь из вздутой банки": {
+  "q": [
+   "canned food jars",
+   "home canning",
+   "jars preserves"
+  ],
+  "must": [
+   "jar",
+   "canned",
+   "canning",
+   "preserve"
+  ]
+ },
+ "Вот почему тяжести нельзя поднимать согнувшись": {
+  "q": [
+   "lifting box",
+   "man carrying boxes",
+   "back pain"
+  ],
+  "must": [
+   "lifting",
+   "carrying",
+   "back pain",
+   "moving"
+  ],
+  "not": [
+   "gift",
+   "present",
+   "christmas"
+  ]
+ },
+ "Никогда не лей кипяток на замёрзшее стекло": {
+  "q": [
+   "frozen car windshield",
+   "ice scraper",
+   "frosted car window"
+  ],
+  "must": [
+   "windshield",
+   "windscreen",
+   "scraper",
+   "car window",
+   "frosted"
+  ]
+ },
+ "Вот почему нельзя трогать лису, которая идёт к людям": {
+  "q": [
+   "red fox",
+   "fox"
+  ],
+  "must": [
+   "fox"
+  ]
+ },
+ "Вот почему горящий прибор нельзя тушить водой": {
+  "q": [
+   "fire extinguisher",
+   "electrical fire",
+   "power socket"
+  ],
+  "must": [
+   "extinguisher",
+   "electrical",
+   "socket",
+   "outlet"
+  ]
+ },
+ "Вот почему парацетамол нельзя запивать алкоголем": {
+  "q": [
+   "pills",
+   "medicine tablets"
+  ],
+  "must": [
+   "pill",
+   "tablet",
+   "medicine",
+   "capsule"
+  ],
+  "not": [
+   "beer",
+   "wine",
+   "alcohol",
+   "whiskey",
+   "vodka",
+   "drink"
+  ]
+ },
+ "Никогда не пей на улице из открытой банки": {
+  "q": [
+   "wasp",
+   "wasp close up"
+  ],
+  "must": [
+   "wasp"
+  ]
+ },
+ "Вот почему обмороженное нельзя растирать снегом": {
+  "q": [
+   "cold hands winter",
+   "frost winter"
+  ],
+  "must": [
+   "cold",
+   "frozen",
+   "frost",
+   "winter"
+  ],
+  "not": [
+   "christmas",
+   "santa",
+   "skiing"
+  ]
+ },
+ "Вот почему уши нельзя чистить ватной палочкой": {
+  "q": [
+   "cotton swab",
+   "ear close up"
+  ],
+  "must": [
+   "cotton swab",
+   "swab",
+   "ear"
+  ],
+  "not": [
+   "corn",
+   "wheat",
+   "grain"
+  ]
+ },
+ "Никогда не грей в микроволновке фольгу": {
+  "q": [
+   "microwave oven",
+   "aluminum foil"
+  ],
+  "must": [
+   "microwave",
+   "foil"
+  ]
+ },
+ "Самое большое озеро в мире": {
+  "q": [
+   "caspian sea",
+   "sea shore",
+   "sea waves"
+  ],
+  "must": [
+   "caspian",
+   "sea"
+  ]
+ },
+ "Самая маленькая птица в мире": {
+  "q": [
+   "hummingbird"
+  ],
+  "must": [
+   "hummingbird",
+   "colibri"
+  ]
+ },
+ "Самый долгоживущий человек": {
+  "live": false
+ },
+ "Самая большая подводная лодка": {
+  "q": [
+   "submarine"
+  ],
+  "must": [
+   "submarine"
+  ],
+  "not": [
+   "toy",
+   "lego"
+  ]
+ },
+ "Самый большой гриб на планете": {
+  "q": [
+   "honey mushrooms tree stump",
+   "mushrooms forest"
+  ],
+  "must": [
+   "mushroom",
+   "fungus",
+   "fungi"
+  ]
+ },
+ "Самое сильное землетрясение в истории": {
+  "q": [
+   "earthquake",
+   "tsunami"
+  ],
+  "must": [
+   "earthquake",
+   "tsunami",
+   "seismic"
+  ]
+ },
+ "Самый крупный алмаз в истории": {
+  "q": [
+   "diamond"
+  ],
+  "must": [
+   "diamond"
+  ],
+  "not": [
+   "ring",
+   "wedding",
+   "jewelry"
+  ]
+ },
+ "Самая низкая температура тела, с которой выжили": {
+  "q": [
+   "frozen river",
+   "icy stream",
+   "ice hole"
+  ],
+  "must": [
+   "frozen",
+   "icy",
+   "ice"
+  ],
+  "not": [
+   "skating",
+   "hockey",
+   "drink",
+   "cocktail",
+   "whiskey"
+  ]
+ },
+ "Самая высокая гора — не Эверест": {
+  "q": [
+   "mauna kea",
+   "hawaii volcano",
+   "volcano"
+  ],
+  "must": [
+   "volcano",
+   "mauna",
+   "hawaii"
+  ]
+ },
+ "Самый большой самородок золота": {
+  "q": [
+   "gold nugget",
+   "gold"
+  ],
+  "must": [
+   "gold",
+   "nugget"
+  ],
+  "not": [
+   "jewelry",
+   "necklace",
+   "ring",
+   "coin",
+   "coins"
+  ]
+ },
+ "Самое старое дерево на планете": {
+  "q": [
+   "bristlecone pine",
+   "ancient tree",
+   "old pine tree"
+  ],
+  "must": [
+   "bristlecone",
+   "pine",
+   "tree"
+  ]
+ },
+ "Самое долгоживущее позвоночное": {
+  "q": [
+   "greenland shark",
+   "shark"
+  ],
+  "must": [
+   "shark"
+  ]
+ },
+ "Самый высокий водопад в мире": {
+  "q": [
+   "angel falls",
+   "tall waterfall",
+   "waterfall"
+  ],
+  "must": [
+   "waterfall"
+  ]
+ },
+ "Самый долгий эксперимент без сна": {
+  "q": [
+   "insomnia",
+   "sleepless night"
+  ],
+  "must": [
+   "insomnia",
+   "sleepless",
+   "tired"
+  ]
+ },
+ "Самый большой метеорит на Земле": {
+  "q": [
+   "meteorite",
+   "iron meteorite"
+  ],
+  "must": [
+   "meteorite",
+   "meteor"
+  ]
+ },
+ "Самое глубокое место в океане": {
+  "q": [
+   "deep sea",
+   "deep ocean underwater"
+  ],
+  "must": [
+   "deep",
+   "underwater"
+  ],
+  "not": [
+   "pool",
+   "swimming pool",
+   "aquarium"
+  ]
+ },
+ "Самый высокий человек в истории": {
+  "live": false
+ },
+ "Верблюд хранит воду в горбу?": {
+  "q": [
+   "camel",
+   "camel desert"
+  ],
+  "must": [
+   "camel"
+  ]
+ },
+ "Мотор зимой надо греть полчаса?": {
+  "q": [
+   "car winter snow",
+   "snowy car",
+   "car engine"
+  ],
+  "must": [
+   "car",
+   "engine",
+   "vehicle"
+  ],
+  "not": [
+   "toy",
+   "race",
+   "racing"
+  ]
+ },
+ "Собаки видят мир чёрно-белым?": {
+  "q": [
+   "dog playing",
+   "dog"
+  ],
+  "must": [
+   "dog",
+   "puppy"
+  ]
+ },
+ "Рыба гниёт с головы?": {
+  "q": [
+   "fresh fish market",
+   "fresh fish"
+  ],
+  "must": [
+   "fish"
+  ],
+  "not": [
+   "aquarium",
+   "goldfish",
+   "coral",
+   "underwater",
+   "fishing"
+  ]
+ },
+ "Бег разрушает колени?": {
+  "q": [
+   "running",
+   "jogging",
+   "runner"
+  ],
+  "must": [
+   "running",
+   "jogging",
+   "runner",
+   "jog"
+  ]
+ },
+ "Аккумулятор разряжается на бетоне?": {
+  "q": [
+   "car battery"
+  ],
+  "must": [
+   "battery"
+  ],
+  "not": [
+   "phone",
+   "smartphone",
+   "charging",
+   "laptop"
+  ]
+ },
+ "Волки воют на луну?": {
+  "q": [
+   "wolf howling",
+   "wolf"
+  ],
+  "must": [
+   "wolf",
+   "wolves"
+  ]
+ },
+ "Цветы в спальне забирают кислород?": {
+  "q": [
+   "houseplants",
+   "potted plants"
+  ],
+  "must": [
+   "houseplant",
+   "plant",
+   "pot"
+  ]
+ },
+ "Курица может жить без головы?": {
+  "q": [
+   "rooster",
+   "chicken farm"
+  ],
+  "must": [
+   "rooster",
+   "chicken",
+   "hen"
+  ]
+ },
+ "Столбняк бывает от ржавого гвоздя?": {
+  "q": [
+   "rusty nail",
+   "rusty nails",
+   "rust"
+  ],
+  "must": [
+   "rusty",
+   "nail",
+   "rust"
+  ]
+ },
+ "Мох растёт с северной стороны?": {
+  "q": [
+   "moss tree trunk",
+   "moss forest",
+   "moss"
+  ],
+  "must": [
+   "moss"
+  ]
+ },
+ "Пчела умирает после укуса?": {
+  "q": [
+   "honey bee",
+   "bee flower"
+  ],
+  "must": [
+   "bee",
+   "honeybee"
+  ]
+ },
+ "Нужно пить восемь стаканов воды в день?": {
+  "q": [
+   "glass of water",
+   "pouring water glass",
+   "drinking water"
+  ],
+  "must": [
+   "glass",
+   "drinking"
+  ],
+  "not": [
+   "wine",
+   "beer",
+   "whiskey",
+   "cocktail"
+  ]
+ },
+ "Ёжик носит яблоки на спине?": {
+  "q": [
+   "hedgehog"
+  ],
+  "must": [
+   "hedgehog"
+  ]
+ },
+ "Тараканы переживут ядерную войну?": {
+  "q": [
+   "cockroach"
+  ],
+  "must": [
+   "cockroach",
+   "roach"
+  ]
+ },
+ "Читать при плохом свете вредно?": {
+  "q": [
+   "reading book",
+   "reading by candlelight"
+  ],
+  "must": [
+   "reading",
+   "book"
+  ]
+ },
+ "В Австралии вода в раковине крутится наоборот?": {
+  "q": [
+   "sink drain water",
+   "water swirl",
+   "bathtub drain"
+  ],
+  "must": [
+   "drain",
+   "sink",
+   "swirl",
+   "whirlpool",
+   "vortex"
+  ]
+ },
+ "Кряканье утки не даёт эха?": {
+  "q": [
+   "duck",
+   "mallard duck"
+  ],
+  "must": [
+   "duck",
+   "mallard"
+  ]
+ }
+}
