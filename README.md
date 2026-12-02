@@ -34,7 +34,7 @@ ssh -t root@206.168.213.210 'curl -fsSL https://raw.githubusercontent.com/mikhai
 
 ## Шаг 2. День переноса — `perenos/perenos.sh` (команда `kz-perenos`), готов 02.12.2026
 
-Порядок (всё — Termius на iPhone, хост входа шведского сервера, сейчас 82.197.73.170):
+Порядок (всё — Termius на iPhone, хост входа шведского сервера):
 1. Сервер сам ходит в интернет через выход (иначе боты засветят вход VPN — российские сервисы передают адреса):
    `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on`
 2. Пробные ролики без выкладки (уже через выход): `kz-kopiya proverka`
