@@ -15,6 +15,7 @@ request.txt (ручной запуск — поменять и запушить)
   mode: comments — только прочитать комментарии и добавить просьбы (без ролика)
   extra:  yes — ещё один ролик прямо сейчас, сверх расписания (то же делает кнопка Run workflow на GitHub)
   league: mass_cars | mass_cities — «1000 ta shar» (с 21.11.2026 по расписанию всегда, пока MASS_ON = True)
+          mass_map — «Xarita»: 1000 шариков наполняют карту Узбекистана (H55, слот 2 со 2 по 6.12.2026, MAP_FROM/MAP_UNTIL)
 Отчёт всегда в status/last.txt (логи Actions из облака не видно).
 """
 import datetime as dt
@@ -44,8 +45,16 @@ CLUBS_OFF = True      # H33: слот 3 без клубов, проверка 5 
 # Без таблиц и финалов недели. Проверка H39 — 5 дней: медиана за 24 ч против 82. Откат: MASS_ON = False.
 MASS_ON = True
 MASS_SLOTS = {0: "cars", 1: "cars", 2: "cities", 3: "cars"}
-MASS_BIG = {"cars": ["Cobalt", "Gentra", "Nexia"], "cities": ["Toshkent", "Samarqand"]}   # всегда в заезде
-PLAYLIST.update({"mass_cars": "1000 ta shar · Qaysi mashina yutadi?", "mass_cities": "1000 ta shar · Qaysi shahar yutadi?"})
+# H55 (02.12.2026, Михаил: «всё делай»): «1000 ta shar» с 24.11 приелся — «просмотрено» 37–40% → 24–31%, 1.12 без ленты.
+# 1) В слоте 2 (13:36 МСК) вместо городов — «Xarita»: шарики наполняют стеклянную карту Узбекистана, на карте метки
+#    городов-участников. 5 дней, потом снова города. Проверка 08.12: «просмотрено» ≥ 35% и ≥ 600 за 24 ч (города ~300–400).
+MAP_FROM, MAP_UNTIL = dt.date(2026, 12, 2), dt.date(2026, 12, 6)
+# 2) Машин больше: к 20 основным — весь запас из uz_places.CAR_POOL (Sonata, Camry, Moskvich, Volga, Zeekr…);
+#    из «больших» (Cobalt, Gentra, Nexia) в заезде одна, в названии — новые и редкие, а не всё время одни и те же.
+MASS_BIG = {"cars": ["Cobalt", "Gentra", "Nexia"], "cities": ["Toshkent", "Samarqand"], "map": ["Toshkent", "Samarqand"]}
+MASS_BIG_N = 1
+PLAYLIST.update({"mass_cars": "1000 ta shar · Qaysi mashina yutadi?", "mass_cities": "1000 ta shar · Qaysi shahar yutadi?",
+                 "mass_map": "1000 ta shar · Oʻzbekiston xaritasi"})
 MASS_TXT = {
     "cars": {"q": "Qaysi mashina yutadi? Какая машина победит?",
              "desc": ("1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n"
@@ -67,6 +76,16 @@ MASS_TXT = {
                         "#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts"),
                "tags": ["1000 ta shar", "1000 шариков", "qaysi shahar yutadi", "какой город победит",
                         "города узбекистана", "1000 marbles"]},
+    "map": {"head": "1000 ta shar Oʻzbekiston xaritasida!", "q": "Qaysi shahar yutadi? Какой город победит?",
+            "desc": ("1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n"
+                     "1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\n"
+                     "Ishtirokchilar / Участники: {list}\n\n"
+                     "Sen qaysi shahar muxlisisan? Izohlarda yoz 👇\n"
+                     "За какой город болеешь? Пиши в комментариях 👇\n"
+                     "Shahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n"
+                     "#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts"),
+            "tags": ["1000 ta shar", "1000 шариков", "oʻzbekiston xaritasi", "карта узбекистана", "qaysi shahar yutadi",
+                     "какой город победит", "1000 marbles"]},
 }
 
 
@@ -285,33 +304,48 @@ def run_mass(d, slot, theme, mode, yt, state, t0):
     sys.path.insert(0, str(BASE / "mass"))
     import mass_video
     lg = "mass_" + theme
+    src = "cities" if theme == "map" else theme                  # карта — те же города
     ms = state.setdefault("mass", {}).setdefault(theme, {"no": 0, "cnt": {}})
     no = ms.get("no", 0) + 1
     rnd = random.SystemRandom()
-    ls = league_state(state, theme)
-    by = {e["key"]: e for e in RL.entries(theme, ls.get("extra"))}
-    big = [k for k in MASS_BIG[theme] if k in by]
-    newp = [k for k in ls.get("new_pending", []) if k in by and k not in big][:3]
+    ls = league_state(state, src)
+    pool = list(ls.get("extra") or [])
+    if src == "cars":
+        import uz_places as P
+        pool += [r[0] for r in P.CAR_POOL]
+    by = {e["key"]: e for e in RL.entries(src, pool)}
     cnt = ms.setdefault("cnt", {})
-    rest = [k for k in by if k not in big and k not in newp]
+    big_all = [k for k in MASS_BIG[theme] if k in by]
+    big = sorted(big_all, key=lambda k: (cnt.get(k, 0), rnd.random()))[:MASS_BIG_N]
+    newp = [k for k in ls.get("new_pending", []) if k in by and k not in big][:3]
+    rest = [k for k in by if k not in big and k not in newp and k not in big_all]
+    rest += [k for k in big_all if k not in big]                 # остальные «большие» — как все, по очереди
     rnd.shuffle(rest)
     rest.sort(key=lambda k: cnt.get(k, 0))
+    if src == "cars":         # пополам: основные 20 и запас (иначе новые неделю вытесняли бы привычные машины)
+        main = {r_[0] for r_ in RL.CARS}
+        a_, b_ = [k for k in rest if k in main], [k for k in rest if k not in main]
+        rest = [k for pair in zip(a_, b_) for k in pair] + a_[len(b_):] + b_[len(a_):]
     keys = (big + newp + rest)[:10]
     rnd.shuffle(keys)
     parts = [(by[k]["kk"], by[k]["ru"]) for k in keys]
     WORK.mkdir(parents=True, exist_ok=True)
     out = WORK / f"{d}_{slot}_{lg}{no}.mp4"
     log(f"«1000 ta shar» ({theme}) №{no}: {', '.join(k for k, _ in parts)}")
-    info = mass_video.render(out, seed=rnd.randrange(1, 10 ** 9), cities=parts, no=no, log=log, theme=theme)
+    geo = [(by[k].get("lat"), by[k].get("lon")) for k in keys] if theme == "map" else None
+    info = mass_video.render(out, seed=rnd.randrange(1, 10 ** 9), cities=parts, no=no, log=log, theme=theme, geo=geo)
     size = out.stat().st_size / 1e6
     log(f"ролик готов: {info['duration']:.0f} с, {size:.0f} МБ, сборка {time.time() - t0:.0f} с; "
         f"победил {info['winner']}, топ-3: {', '.join(info['ranking'][:3])}, в кубке {info['in_cup']}")
     T = MASS_TXT[theme]
-    named = [rnd.choice(big)] if big else []                       # в названии: один большой + двое из заезда
-    named += rnd.sample([k for k, _ in parts if k not in named], 3 - len(named))
-    title = f"1000 ta shar! {', '.join(named)}… {T['q']} №{no} #shorts"
+    # в названии: новые по просьбам, потом те, кто реже был в заездах (названия не повторяются из ролика в ролик)
+    named = sorted((k for k, _ in parts), key=lambda k: (k not in newp, cnt.get(k, 0), rnd.random()))[:3]
+    head = T.get("head", "1000 ta shar!")
+    title = f"{head} {', '.join(named)}… {T['q']} №{no} #shorts"
     if len(title) > 100:
-        title = f"1000 ta shar! {T['q']} №{no} #shorts"
+        title = f"{head} {', '.join(named[:2])}… {T['q']} №{no} #shorts"
+    if len(title) > 100:
+        title = f"{head} {T['q']} №{no} #shorts"
     desc = T["desc"].format(list=", ".join(k for k, _ in parts))
     if newp:
         ru = ", ".join(by[k]["ru"] for k in newp)
@@ -455,8 +489,12 @@ def main():
     mass_theme = None
     if req["league"] in ("mass_cars", "mass_cities"):
         mass_theme = req["league"][5:]
+    elif req["league"] == "mass_map":
+        mass_theme = "map"
     elif MASS_ON and req["league"] == "auto":
         mass_theme = MASS_SLOTS.get(slot, "cars")
+        if mass_theme == "cities" and MAP_FROM <= d <= MAP_UNTIL:
+            mass_theme = "map"
     if mass_theme:
         run_mass(d, slot, mass_theme, mode, yt, state, t0)
         return

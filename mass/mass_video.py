@@ -28,6 +28,10 @@ THEMES = {
              "ask1": "Sen qaysi mashina tarafdorisan?", "ask2": "А ты за какую машину? Пиши!"},
     "cities": {"head1": "1000 TA SHAR · QAYSI SHAHAR YUTADI?", "head2": "1000 ШАРИКОВ · КАКОЙ ГОРОД ПОБЕДИТ?",
                "ask1": "Sen qaysi shahar muxlisisan?", "ask2": "А ты за какой город болеешь? Пиши!"},
+    # 02.12.2026: «Xarita» — вместо кубка стеклянная карта Узбекистана, считаются шарики внутри карты
+    "map": {"head1": "1000 TA SHAR · OʻZBEKISTON XARITASI", "head2": "1000 ШАРИКОВ · КАРТА УЗБЕКИСТАНА",
+            "ask1": "Sen qaysi shahar muxlisisan?", "ask2": "А ты за какой город болеешь? Пиши!",
+            "where1": "Xaritada", "where2": "на карте", "box": "XARITA · КАРТА"},
 }
 TXT = dict(THEMES["cars"])
 CITIES = [(k, r, c) for (k, r), c in zip(DEFAULT, PALETTE)]
@@ -77,7 +81,11 @@ def static_layer(sc):
     for x1, y1, x2, y2 in sc.segs():
         dg.line([x1, y1, x2, y2], fill=NEON + (255,), width=14)
     x0, x1, yt, yb = sc.cup
-    dg.rectangle([x0 - 8, yt - 8, x1 + 8, yb + 8], outline=GOLD + (255,), width=16)
+    poly = getattr(sc, "poly", None)
+    if poly:
+        dg.line(poly + poly[:1], fill=GOLD + (255,), width=14, joint="curve")
+    else:
+        dg.rectangle([x0 - 8, yt - 8, x1 + 8, yb + 8], outline=GOLD + (255,), width=16)
     for x, y, r in sc.pegs():
         dg.ellipse([x - r - 6, y - r - 6, x + r + 6, y + r + 6], fill=NEON + (200,))
     img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(9)))
@@ -85,14 +93,21 @@ def static_layer(sc):
     for xa, ya, xb, yb2 in sc.segs():
         d.line([xa, ya, xb, yb2], fill=tuple(min(255, int(v * 0.4 + 160)) for v in NEON), width=5)
     tint = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(tint).rectangle([x0 + 3, yt + 4, x1 - 3, yb - 3], fill=(255, 200, 40, 34))
+    if poly:
+        ImageDraw.Draw(tint).polygon(poly, fill=(255, 200, 40, 40))
+    else:
+        ImageDraw.Draw(tint).rectangle([x0 + 3, yt + 4, x1 - 3, yb - 3], fill=(255, 200, 40, 34))
     img = Image.alpha_composite(img, tint)
     d = ImageDraw.Draw(img)
-    d.rectangle([x0 - 2, yt, x1 + 2, yb + 3], outline=GOLD, width=6)
+    if poly:
+        d.line(poly + poly[:1], fill=GOLD, width=4, joint="curve")
+    else:
+        d.rectangle([x0 - 2, yt, x1 + 2, yb + 3], outline=GOLD, width=6)
     lite = tuple(min(255, int(v * 0.4 + 160)) for v in NEON)
     for x, y, r in sc.pegs():
         d.ellipse([x - r, y - r, x + r, y + r], fill=lite)
-    ctext(d, (x0 + x1) / 2, yb + 14, "KUBOK · КУБОК", 34, GOLD, 4)
+    if not poly:
+        ctext(d, (x0 + x1) / 2, yb + 14, "KUBOK · КУБОК", 34, GOLD, 4)
     ctext(d, W / 2, 14, TXT["head1"], 50, (255, 255, 255), 6)
     ctext(d, W / 2, 74, TXT["head2"], 36, GOLD, 5)
     return img
@@ -115,32 +130,59 @@ def chips(d, counts, leader):
         d.text((x + 38, y + 28), str(counts[i]), font=font(26), fill=GOLD if i == leader else (230, 230, 230))
 
 
-def render(out, seed=1, n=1000, cities=None, no=None, log=print, theme="cars"):
+def pins_layer(sc, geo):
+    """Метки городов-участников на карте (поверх шариков): кружок цвета участника и имя."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for (kk, _, c), g in zip(CITIES, geo or []):
+        if not g:
+            continue
+        x, y = sc.xy(g[1], g[0])
+        d.ellipse([x - 11, y - 11, x + 11, y + 11], fill=c + (255,), outline=(255, 255, 255, 255), width=4)
+        f = font(24)
+        tw = d.textlength(kk, font=f)
+        tx = min(max(x - tw / 2, 8), W - 8 - tw)
+        d.text((tx, y - 42), kk, font=f, fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=(0, 0, 0, 235))
+    return im
+
+
+def render(out, seed=1, n=1000, cities=None, no=None, log=print, theme="cars", geo=None):
     """cities — список (uz, ru) из 10 участников (цвета по PALETTE), theme — cars | cities (надписи).
     Подбирает вариант трассы, где всё досыпается за 16–27 с."""
     global CITIES
     TXT.clear()
     TXT.update(THEMES[theme])
     CITIES = [(k, r, c) for (k, r), c in zip(cities or DEFAULT, PALETTE)]
+    is_map = theme == "map"
     for tr in range(8):
         s2 = seed + tr * 7919
         rnd = random.Random(s2)
-        sc = L.Scene(rnd)
+        sc = L.MapScene(rnd) if is_map else L.Scene(rnd)
         colors = [i % len(CITIES) for i in range(n)]
         rnd.shuffle(colors)
         colors = np.array(colors)
         pos, hits = sim_run.run(sc, n=n, T=30.0, seed=s2)
         x0, x1, yt, yb = sc.cup
         al = pos[:, :, 0] > -500
-        incup = al & (pos[:, :, 0] > x0) & (pos[:, :, 0] < x1) & (pos[:, :, 1] > yt - 4) & (pos[:, :, 1] < yb)
+        if is_map:
+            mimg = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(mimg).polygon(sc.poly, fill=1)
+            M = np.array(mimg, bool)
+            xi = np.clip(pos[:, :, 0], 0, W - 1).astype(np.int32)
+            yi = np.clip(pos[:, :, 1], 0, H - 1).astype(np.int32)
+            incup = al & M[yi, xi]
+            hop_t = (al & (pos[:, :, 1] < sc.sieve_y)).sum(1)
+        else:
+            incup = al & (pos[:, :, 0] > x0) & (pos[:, :, 0] < x1) & (pos[:, :, 1] > yt - 4) & (pos[:, :, 1] < yb)
+            hop_t = (al & (pos[:, :, 1] < 690)).sum(1)
         cnt_t = incup.sum(1)
-        hop_t = (al & (pos[:, :, 1] < 690)).sum(1)
         end = None
         for f in range(60, len(pos)):
             if hop_t[f] <= 30 and cnt_t[f] == cnt_t[f - 60]:
                 end = f
                 break
-        if end is None or not (16 * FPS <= end <= 27 * FPS) or cnt_t[end] < 150:
+        lo_t = 13 if is_map else 16
+        if end is None or not (lo_t * FPS <= end <= 27 * FPS) or cnt_t[end] < 150:
             log(f"трасса {tr}: не подошла (конец {None if end is None else round(end / FPS, 1)} с, в кубке {cnt_t[-1]})")
             continue
         fin = sorted(((colors == i) & incup[min(len(pos) - 1, end + 15)]).sum() for i in range(len(CITIES)))
@@ -158,6 +200,7 @@ def render(out, seed=1, n=1000, cities=None, no=None, log=print, theme="cars"):
     log(f"«1000 шарик»: действие {end / FPS:.1f} с, ролик {total_f / FPS:.1f} с; в кубке {sum(final)}; победа {CITIES[win][0]} {final[win]}")
 
     base = static_layer(sc)
+    pins = pins_layer(sc, geo) if is_map else None
     sprites = [ball_sprite(c, L.R) for _, _, c in CITIES]
     so = int(L.R + 2)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -177,6 +220,8 @@ def render(out, seed=1, n=1000, cities=None, no=None, log=print, theme="cars"):
         p = pos[fi]
         for i in np.nonzero(al[fi])[0]:
             img.alpha_composite(sprites[colors[i]], (int(p[i, 0]) - so, int(p[i, 1]) - so))
+        if pins is not None:
+            img.alpha_composite(pins)
         counts = [int(((colors == k) & incup[fi]).sum()) for k in range(len(CITIES))]
         leader = int(np.argmax(counts))
         d = ImageDraw.Draw(img)
@@ -190,7 +235,8 @@ def render(out, seed=1, n=1000, cities=None, no=None, log=print, theme="cars"):
             ctext(d, W / 2, 520, "GʻOLIB · ПОБЕДИТЕЛЬ", 52, GOLD, 6)
             d.ellipse([W / 2 - 70, 610, W / 2 + 70, 750], fill=c, outline=(255, 255, 255), width=6)
             ctext(d, W / 2, 770, kk.upper(), 96, (255, 255, 255), 8)
-            ctext(d, W / 2, 890, f"Kubokda {final[win]} ta shar · в кубке {final[win]}", 40, GOLD, 5)
+            w1, w2 = (TXT["where1"], TXT["where2"]) if is_map else ("Kubokda", "в кубке")
+            ctext(d, W / 2, 890, f"{w1} {final[win]} ta shar · {w2} {final[win]}", 40, GOLD, 5)
             top = sorted(range(len(CITIES)), key=lambda i: -final[i])[:5]
             for j, i in enumerate(top):
                 yy = 990 + j * 62
