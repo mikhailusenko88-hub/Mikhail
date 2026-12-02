@@ -1,0 +1,307 @@
+URL: https://www.oboykin.ru/dizajneram/
+КОД: 404
+ЗАГОЛОВКИ:
+Server: nginx/1.28.0
+Date: Wed, 02 Dec 2026 06:28:20 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+X-Powered-By: PHP/7.4.33
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=07c4deaf572fdc91e375bcae0749af26; expires=Wed, 09-Dec-2026 06:28:20 GMT; Max-Age=604800; path=/; HttpOnly
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+Ошибка. Страница не найдена. 
+ Ваш город ?
+ Санкт-Петербург 
+ Москва 
+ Ставрополь 
+ Изобильный 
+ Кингисепп 
+ Нижний Новгород 
+ нет
+ да
+ Сохранить
+ Подпишитесь на «Обойкин»
+ Будьте в курсе новостей, новинок и акций.
+ Telegram
+ Вконтакте
+ Max 
+ Магазины Адреса магазинов Фотогалерея 
+ Покупателю Как купить и оплатить Как вернуть товар Дисконтная программа Подарочные сертификаты Скидки от партнеров Обойкин Доставка по городу Бесплатная доставка по России Обойкин сервис Запись к консультанту Что-то пошло не так Обратная связь Правовая информация 
+ Дизайнерам Партнёрам Предложить товар Предложить аренду Юридическим лицам Франшиза Обойкин 
+ События Новости Статьи Мероприятия Акции 
+ Справочник Справочная информация Условные обозначения Бренды Сертификаты Калькулятор 
+ О компании Отзывы Информация о компании Реквизиты 
+ Вакансии 
+ Интернет-магазин 
+ +7 (800) 551-47-60 
+ info@oboykin.ru 
+ 0 
+ Интернет-магазин 
+ Каталог товаров
+ Назад
+ Обои
+ Лепной декор
+ Краска
+ Фотообои
+ Фрески
+ Декор
+ Текстиль
+ Напольные покрытия
+ Клей
+ Инструмент
+ Личный кабинет
+ +7 (800) 551-47-60 
+ info@oboykin.ru 
+ Магазины 
+ Адреса магазинов 
+ Фотогалерея 
+ Покупателю 
+ Как купить и оплатить 
+ Как вернуть товар 
+ Дисконтная программа 
+ Подарочные сертификаты 
+ Скидки от партнеров Обойкин 
+ Доставка по городу 
+ Бесплатная доставка по России 
+ Обойкин сервис 
+ Запись к консультанту 
+ Что-то пошло не так 
+ Обратная связь 
+ Правовая информация 
+ Дизайнерам 
+ Партнёрам 
+ Предложить товар 
+ Предложить аренду 
+ Юридическим лицам 
+ Франшиза Обойкин 
+ События 
+ Новости 
+ Статьи 
+ Мероприятия 
+ Акции 
+ Справочник 
+ Справочная информация 
+ Условные обозначения 
+ Бренды 
+ Сертификаты 
+ Калькулятор 
+ О компании 
+ Отзывы 
+ Информация о компании 
+ Реквизиты 
+ Вакансии 
+ Присоединяйтесь!
+ Обои Лепной
+декор Краска Фотообои Фрески Декор Текстиль Напольные покрытия Клей Инструмент 
+ Главная 
+ Ошибка 404 
+ Страница не найдена
+ Что-то пошло не так. Попробуйте поискать страницу снова.
+ Каталог 
+ Начните просмотр товаров в нашем каталоге
+ Покупателю 
+ Уточните информацию по способам оплаты и доставке.
+ О компании 
+ Познакомьтесь с нашей компанией по-ближе
+ Акции 
+ Показать еще 
+ Наши магазины на карте
+ Используя этот сайт, Вы соглашаетесь с политикой обработки персональных данных и подтверждаете использование файлов cookies и иных методов, средств и инструментов интернет статистики и настройки. Это помогает нам улучшать сайт для Вас!
+ принять
+ Каталог
+ Обои 
+ Лепной декор 
+ Краска 
+ Фотообои 
+ Фрески 
+ Декор 
+ Текстиль 
+ Напольные покрытия 
+ Клей 
+ Инструмент 
+ Покупателю
+ Акции 
+ Как купить 
+ Дисконтная программа 
+ Подарочные сертификаты 
+ Скидки от партнеров Обойкин 
+ Доставка по городу 
+ Обойкин сервис 
+ Запись к консультанту 
+ Возврат 
+ Справочник 
+ Бренды 
+ Компания
+ О компании 
+ Магазины 
+ Новости 
+ Вакансии 
+ Юридическим лицам 
+ Франшиза Обойкин 
+ Присоединяйтесь!
+ © 2013 — 2026 Сеть магазинов «Обойкин» 
+ Политика конфиденциальности Публичная оферта 
+ Онлайн
+ Чат в мессенджере с фотографиями артикулов
+ мессенджер MAX
+ мессенджер Telegram
+ Офлайн
+ Запись на индивидуальную очную встречу в магазине с консультантом
+ скоро 
+ Уточните все интересующие Вас вопросы по товару, подберите варианты очно в магазине или онлайн
+
+ССЫЛКИ:
+/
+//mc.yandex.ru
+//ssl.google-analytics.com
+//www.google-analytics.com
+//www.googletagmanager.com
+/about/
+/about/buynow/
+/about/consultation/
+/about/delivery/
+/about/designers/
+/about/discount/
+/about/docs/
+/about/docs/oferta/
+/about/docs/privacy-policy/
+/about/dont-panic/
+/about/dostavka-regions/
+/about/feedback/
+/about/franshiza/
+/about/oboykin-business/
+/about/partners/
+/about/podarochnyij-sertifikat/
+/about/predlozhit-tovar/
+/about/rent/
+/about/return/
+/about/reviews/
+/about/services/
+/about/vakansii/
+/actions/
+/actions/sankt-peterburg/
+/assets/cache_image/common/apple-icon_114x114_28d.jpg
+/assets/cache_image/common/apple-icon_120x120_5e8.jpg
+/assets/cache_image/common/apple-icon_144x144_623.jpg
+/assets/cache_image/common/apple-icon_152x152_e00.jpg
+/assets/cache_image/common/apple-icon_57x57_b9d.jpg
+/assets/cache_image/common/apple-icon_60x60_ebd.jpg
+/assets/cache_image/common/apple-icon_72x72_67a.jpg
+/assets/cache_image/common/apple-icon_76x76_1ab.jpg
+/assets/components/minishop2/css/web/default.css?v=8124027e82
+/assets/components/minishop2/css/web/lib/jquery.jgrowl.min.css
+/assets/components/tickets/css/web/default.css
+/brands/
+/brands/sertifikatyi/
+/catalog/
+/catalog/decor/
+/catalog/fotooboi/
+/catalog/freski/
+/catalog/instrument/
+/catalog/klej/
+/catalog/kraska/
+/catalog/lepnoj-dekor/
+/catalog/napolnyie-pokryitiya/
+/catalog/oboi/
+/catalog/tekstil/
+/contacts/
+/contacts/sankt-peterburg/
+/events/
+/gallery/
+/images/favicon.png
+/news/
+/posts/
+/reference/
+/reference/symbols/
+/reference/wallpaper/calc/
+/stylesheets/adaptive-common.css?20261016
+/stylesheets/adaptive.css?v=20260714
+/stylesheets/libs/jquery.fancybox.css
+/stylesheets/libs/owl.carousel.min.css
+/tools/favorite
+actions/15-na-dekorativnyie-paneli-hi-wood/
+actions/skidka-na-artikulyi-iz-kollekczii-impressive-new/
+actions/skidka-na-artikulyi-iz-kollekczii-muse-ultra/
+actions/skidka-v-chest-otkryitiya-magazina-obojkin-v-nizhnem-novgorode/
+assets/images/common/apple-icon.jpg
+contacts/izobilnyij/victoria-stenova-izobilnyij/
+contacts/kingisepp/obojkin-xit-kingisepp/
+contacts/moskva/loymina-expostroy/
+contacts/moskva/obojkin-ashan-altufevo/
+contacts/moskva/obojkin-ashan-myitishhi/
+contacts/moskva/obojkin-mozaika/
+contacts/moskva/obojkin-trk-mari/
+contacts/moskva/victoria-stenova-altufevo/
+contacts/moskva/victoria-stenova-million-melochej/
+contacts/moskva/victoria-stenova-tvoj-dom-myitishhi/
+contacts/nizhniy-novgorod/obojkin-nizhnij-novgorod/
+contacts/orac-naxim/
+contacts/sankt-peterburg/laparet-kolpino/
+contacts/sankt-peterburg/master-klass-czentr-loymina/
+contacts/sankt-peterburg/obojkin-bolshevikov/
+contacts/sankt-peterburg/obojkin-ladozhskaya/
+contacts/sankt-peterburg/obojkin-oka/
+contacts/sankt-peterburg/obojkin-petergofskoe/
+contacts/sankt-peterburg/obojkin-pulkovo/
+contacts/sankt-peterburg/obojkin-rustaveli/
+contacts/sankt-peterburg/obojkin-villa/
+contacts/sankt-peterburg/oboykin-baykonurskaya/
+contacts/sankt-peterburg/oboykin-grand-kanon/
+contacts/sankt-peterburg/oboykin-rio/
+contacts/sankt-peterburg/okrasheno/
+contacts/sankt-peterburg/remontir/
+contacts/sankt-peterburg/victoria-stenova-bolshevikov/
+contacts/sankt-peterburg/victoria-stenova-pulkovo/
+contacts/sankt-peterburg/victoria-stenova-rio/
+contacts/sankt-peterburg/victoria-stenova-villa/
+contacts/stavropol/mir-oboev-kulakova/
+contacts/stavropol/victoria-stenova-mixajlovsk/
+contacts/stavropol/victoria-stenova-staromarevskoe/
+http://cabinet.oboykin.ru/
+https://max.ru/oboykinru
+https://max.ru/u/f9LHodD0cOLffmtOAzUOnq-P9NiiLM24Kxnx6BUoSslk8m8RYaltrpshSpo
+https://ok.ru/oboykinru
+https://telegram.me/+79006316331
+https://telegram.me/oboykin
+https://vk.com/oboykinru
+https://www.oboykin.ru/404/
+https://www.oboykin.ru/dizajneram/
+https://www.oboykin.ru/dizajneram/?page=2
+https://www.pinterest.ru/oboykinru/
+https://www.tiktok.com/@oboykinru
+https://www.youtube.com/c/Oboykinruspb
+mailto:altufevo@oboykin.ru
+mailto:baikonur@oboykin.ru
+mailto:bolshevikov.zakaz@oboykin.ru
+mailto:canyon@oboykin.ru
+mailto:hoffnn@oboykin.ru
+mailto:info@oboykin.ru
+mailto:izobilny@vstenova.ru
+mailto:kingisepp@oboykin.ru
+mailto:kolpino@oboykin.ru
+mailto:ladoga@oboykin.ru
+mailto:loymina.nahim@oboykin.ru
+mailto:mari@oboykin.ru
+mailto:mikhaylovsk@vstenova.ru
+mailto:millionmelochei@oboykin.ru
+mailto:miroboev528528@mail.ru
+mailto:mozaika@oboykin.ru
+mailto:mytishchi@oboykin.ru
+mailto:okrasheno.pulkovo@oboykin.ru
+mailto:orac.nahim@oracboutique.ru
+mailto:peterhofskoye@oboykin.ru
+mailto:pulkovo@oboykin.ru
+mailto:remontir.pulkovo@oboykin.ru
+mailto:rio@oboykin.ru
+mailto:rustaveli@oboykin.ru
+mailto:s.vyjigin@oboykin.ru
+mailto:spb@stenova.ru
+mailto:stavropol@vstenova.ru
+mailto:stenova.altufevo@oboykin.ru
+mailto:stenova.mytishchi@oboykin.ru
+mailto:villa@oboykin.ru
+tel:+78005514760
