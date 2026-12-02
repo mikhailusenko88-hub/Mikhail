@@ -56,6 +56,12 @@ jobs:
           pip install -q "misaki[ja]" --extra-index-url https://download.pytorch.org/whl/cpu || true
           for p in cutlet fugashi unidic-lite jaconv mojimoji pyopenjtalk; do pip install -q $p || echo "нет $p"; done
           python -m unidic download >/dev/null 2>&1 || true   # без полного словаря unidic японский G2P падает (mecabrc не найден)
+      - name: Турецкий (Canora, Yazgı)
+        if: startsWith(matrix.j.l, 'tr')
+        run: |
+          # 02.12: свободные турецкие голоса — Canora Turkish (Kokoro, Apache-2.0; фонемы через espeak-ng) и Yazgı-TTS-1 (Apache-2.0)
+          pip install -q "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl" --extra-index-url https://download.pytorch.org/whl/cpu || echo "Yazgı не встал"
+          python -c "import torch, kokoro; print('torch', torch.__version__)"
       - name: Файлы сборки
         run: |
           mkdir -p "tmp_dubsrc/$NAME"

@@ -156,6 +156,49 @@ def kokoro(text, lang, voice, speed=1.0):
     return np.concatenate(parts) if parts else silence(0.1)
 
 
+_canora = {}
+
+
+def canora(text, voice="elif", speed=1.0):
+    """02.12: Canora Turkish (empiriolabsai/canora-turkish) — турецкий на основе Kokoro, Apache-2.0 (веса и код, коммерция
+    разрешена), голоса elif (жен.) и emre (муж.) — придуманные, не чьи-то записи. Фонемы — g2p_tr.py из репозитория (espeak-ng)."""
+    import importlib, sys
+    from pathlib import Path
+    from huggingface_hub import hf_hub_download
+    from kokoro import KModel
+    R = "empiriolabsai/canora-turkish"
+    if "m" not in _canora:
+        sys.path.insert(0, str(Path(hf_hub_download(R, "g2p_tr.py")).parent))
+        _canora["g2p"] = importlib.import_module("g2p_tr").TurkishG2P()
+        _canora["m"] = KModel(repo_id=R, config=hf_hub_download(R, "config.json"), model=hf_hub_download(R, "canora-turkish.pth")).eval()
+    if voice not in _canora:
+        _canora[voice] = torch.load(hf_hub_download(R, f"voices/{voice}.pt"), weights_only=True)
+    parts = []
+    for sent in [x for x in re.split(r"(?<=[.!?…])\s+", text.strip()) if x.strip()]:
+        ph, _ = _canora["g2p"](sent)
+        ph = (ph or "")[:500]
+        if not ph:
+            continue
+        with torch.no_grad():
+            a = _canora["m"](ph, _canora[voice][len(ph) - 1], speed)
+        parts += [to_np(a), silence(0.12)]
+    return np.concatenate(parts[:-1]) if parts else silence(0.1)
+
+
+_yazgi = {}
+
+
+def yazgi(text, voice="female-04", speed=1.0):
+    """02.12: Yazgı-TTS-1 (erkamk/yazgi-tts-1) — турецкий, Apache-2.0 (код и веса); обучен на синтетике Alania (CC BY 4.0).
+    Скорости в модели нет — темп меняем после (tempo)."""
+    if "t" not in _yazgi:
+        from yazgi_tts import YazgiTTS, RATE
+        _yazgi["t"], _yazgi["sr"] = YazgiTTS(), RATE
+    a = np.asarray(_yazgi["t"].say(text, voice=voice), dtype=np.float32).reshape(-1)
+    a = resample(a, _yazgi["sr"])
+    return tempo(a, speed) if abs(speed - 1.0) > 0.01 else a
+
+
 def piper(text, model, speed=1.0):
     """model — путь в rhasspy/piper-voices без расширения, например de/de_DE/thorsten/high/de_DE-thorsten-high."""
     from huggingface_hub import hf_hub_download
@@ -183,6 +226,10 @@ def source(text, spec):
         return kokoro(text, spec["lang"], spec["voice"], spec.get("speed", 1.0))
     if spec["engine"] == "piper":
         return piper(text, spec["model"], spec.get("speed", 1.0))
+    if spec["engine"] == "canora":
+        return canora(text, spec.get("voice", "elif"), spec.get("speed", 1.0))
+    if spec["engine"] == "yazgi":
+        return yazgi(text, spec.get("voice", "female-04"), spec.get("speed", 1.0))
     if spec["engine"] == "mtl":
         # Chatterbox Multilingual с образцом родного голоса (например, сделанным Piper) — родное произношение, звук 24 кГц
         return mtl(text, spec["lang"], spec_ref(spec), spec.get("speed", 1.0), spec.get("cfg", 0.5), spec.get("exag", 0.5))

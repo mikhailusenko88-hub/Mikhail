@@ -1,5 +1,6 @@
-# 02.12.2026 17:30 — турецкий, 2-й круг: высота героя ДО перекраски; основа Piper fettah (CC0); Chatterbox по образцу fettah
-42c tr tv2-ron
-42c tr tv2-pik
-42c tr tv2-bars
-42c tr tv2-filya
+# 02.12.2026 17:45 — турецкий, 3-й круг: новые свободные турецкие голоса (Canora Turkish, Yazgı-TTS-1, оба Apache-2.0) + перекраска в героев
+42c tr tv3-ron
+42c tr tv3-pik
+42c tr tv3-bars
+42c tr tv3-filya
+42c tr tv3-topa

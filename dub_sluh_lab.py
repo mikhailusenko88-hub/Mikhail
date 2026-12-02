@@ -4,7 +4,7 @@
 #   pre — Филя и Рон теряют 0,2–0,4 на подгонке высоты после перекраски: поднимать высоту источника ДО перекраски.
 #   python dub_sluh_lab.py <сборка> <язык> <q|pik|pre>
 # Меряет: UTMOS итога, узнаваемость героя (ECAPA с образцом), разборчивость, мелодию конца. Пары «было → стало» — mp3.
-import json, os, sys, time
+import json, traceback, os, sys, time
 
 import numpy as np
 from parselmouth.praat import call
@@ -247,6 +247,76 @@ def tv2(REP, refs, f0s, rows):
     open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
 
 
+def tv3(REP, refs, f0s, rows):
+    """02.12 (3-й круг, Михаил: «поищи, которые турецкие хорошо работают, и их перекрасить»): новые свободные турецкие голоса.
+    now — как сейчас (Chatterbox, встроенный голос); canora — Canora Turkish (Apache-2.0) elif/emre + свой родной образец;
+    canora_pre — то же, но высота героя до перекраски; yazgi_pre — Yazgı-TTS-1 (Apache-2.0) female-04/male-02, высота до перекраски."""
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+
+    def lid(a):
+        a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+        _, info = wm.transcribe(a16, beam_size=1)
+        return round(float(info.language_probability) if info.language == LANG else 0.0, 3)
+    name = TVH[WHAT.split("-", 1)[1]]
+    thr = S.G.get("pitch_thr", {}).get(LANG, 1.5)
+    nat = S.G.get("natref", {}).get(LANG, {}).get(name)
+    F = nat[1] if nat else 1.0
+    male = name == "Топа"
+    SP = {"now": dict(S.G["src"][LANG]), "canora": {"engine": "canora", "voice": "emre" if male else "elif"},
+          "yazgi": {"engine": "yazgi", "voice": "male-02" if male else "female-04"}}
+    if (S.G["heroes"].get(name, {}).get("src") or {}).get(LANG):
+        SP["now"] = dict(S.G["heroes"][name]["src"][LANG])
+    texts = [r["text"] for r in REP["rows"] if r.get("name") == name and len((r.get("text") or "").split()) >= 3][:4]
+    NR = {}
+    for k, sp in SP.items():   # родной образец героя этим голосом (как в dub.py): его реплики со сдвигом к высоте героя
+        try:
+            pcs = []
+            for t in texts:
+                pcs += [D.trim(D.change(D.trim(D.source(t, sp)), f0=f0s[name], F=F)), D.silence(0.3)]
+            NR[k] = os.path.join(OUT, "tmp", f"natref_{k}_{name}.wav")
+            D.save(np.concatenate(pcs), NR[k])
+        except Exception:
+            D.log("нет голоса", k, traceback.format_exc()[-300:])
+    sel = [r for r in rows if r["name"] == name and len(r["text"].split()) >= 2][:7]
+    embr = D.embed(D.load(refs[name]))
+    res, pieces = [], []
+    for r in sel:
+        sp = r.get("speed") or 1.0
+        V = {}
+        for k in ("now", "canora", "yazgi"):
+            if k not in NR:
+                continue
+            s0 = D.trim(D.source(r["text"], dict(SP[k], speed=sp)))
+            if k in ("now", "canora"):
+                V[k], _ = D.match_pitch(D.trim(D.vc(s0, NR[k])), f0s[name], thr)
+            if k in ("canora", "yazgi"):
+                V[k + "_pre"], _ = D.match_pitch(D.trim(D.vc(D.trim(D.change(s0, f0=f0s[name])), NR[k])), f0s[name], thr)
+            if k != "now":
+                V[k + "_src"] = s0
+        row = {"i": r["i"], "name": name, "text": r["text"]}
+        for k, a in V.items():
+            a = D.trim(a)
+            h = D.heard(a, LANG, "fw:large-v3-turbo")
+            row[k] = {"mos": S.utmos(a), "clear": D.clear_pct(r["text"], h)[0], "lid": lid(a), "heard": h,
+                      "sim_ru": round(float(np.dot(D.embed(a), embr)), 3), "f0": round(D.measure(a)["f0"] or 0)}
+        res.append(row)
+        if len(res) <= 3:
+            pieces += sum([[nrm(D.trim(V[k])), D.silence(0.4)] for k in V if not k.endswith("_src")], []) + [D.silence(0.7)]
+        D.log(name, r["i"], {k: row[k]["mos"] for k in V}, "понято", {k: row[k]["clear"] for k in V})
+    mp3(pieces, f"lab_{WHAT}_{LANG}")
+    K = [k for k in ("now", "canora", "canora_pre", "yazgi_pre", "canora_src", "yazgi_src") if res and k in res[0]]
+    LB = {"now": "как сейчас (Chatterbox)", "canora": "Canora + перекраска", "canora_pre": "Canora, высота до перекраски",
+          "yazgi_pre": "Yazgı, высота до перекраски", "canora_src": "Canora сам по себе (до перекраски)", "yazgi_src": "Yazgı сам по себе (до перекраски)"}
+    M = [f"# Проба «{WHAT}» — {NAME} {LANG}, {name}, реплик {len(res)}, высота героя {round(f0s[name])} Гц", ""]
+    for k in K:
+        M.append(f"- {LB[k]}: UTMOS {np.mean([r[k]['mos'] for r in res]):.2f}, понято {np.mean([r[k]['clear'] for r in res]):.1f}, язык {np.mean([r[k]['lid'] for r in res]):.2f}, "
+                 f"сходство с героем {np.mean([r[k]['sim_ru'] for r in res]):.3f}, высота {np.mean([r[k]['f0'] for r in res]):.0f} Гц")
+    M.append(f"\nПары (lab_{WHAT}_{LANG}.mp3, первые 3 реплики): " + " → ".join(LB[k] for k in K if not k.endswith("_src")))
+    json.dump({"what": WHAT, "name": name, "rows": res}, open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
+
+
 def main():
     t0 = time.time()
     REP, refs, f0s = setup()
@@ -256,6 +326,8 @@ def main():
         return tv(REP, refs, f0s, rows)
     if WHAT.startswith("tv2-"):
         return tv2(REP, refs, f0s, rows)
+    if WHAT.startswith("tv3-"):
+        return tv3(REP, refs, f0s, rows)
     res, pieces = [], []
     if WHAT == "q":
         qs = [r for r in rows if S.kind(r["text"]) == "вопр-да/нет"]
