@@ -43,11 +43,11 @@ def main():
     if not isinstance(items, list) or not all(isinstance(i, dict) and i.get("code") and i.get("name") for i in items):
         sys.exit("нужен список карточек с code и name")
     marks = json.load(open(o.marks, encoding="utf-8")) if o.marks else {}
-    if not items and not marks:
-        sys.exit("нечего отправлять: нет ни карточек, ни отметок")
+    if not items and not marks and not o.settings:
+        sys.exit("нечего отправлять: нет ни карточек, ни отметок, ни настроек")
     n = len(marks.get("replies") or []) + len(marks.get("marks") or [])
     p = {"id": str(uuid.uuid4()), "kind": "dz",
-         "title": o.title or (f"База дизайнеров: {len(items)} карточек" if items else f"Отметки Claude: {n}"),
+         "title": o.title or (f"База дизайнеров: {len(items)} карточек" if items else (f"Отметки Claude: {n}" if n else "Настройки базы дизайнеров")),
          "items": items, "settings": json.load(open(o.settings, encoding="utf-8")) if o.settings else {},
          "replies": marks.get("replies") or [], "marks": marks.get("marks") or []}
     os.makedirs(os.path.join(HERE, "dz"), exist_ok=True)
