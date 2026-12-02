@@ -1,0 +1,377 @@
+{
+ "what": "tv3-ron",
+ "name": "Рон",
+ "rows": [
+  {
+   "i": 1,
+   "name": "Рон",
+   "text": "Vay! Bir kez daha! Hava kararmadan!",
+   "now": {
+    "mos": 2.59,
+    "clear": 50.0,
+    "lid": 0.0,
+    "heard": "Why? Because daha hava kararmadan.",
+    "sim_ru": 0.177,
+    "f0": 235
+   },
+   "canora": {
+    "mos": 3.98,
+    "clear": 100.0,
+    "lid": 0.95,
+    "heard": "Vay! Bir kez daha hava kararmadan...",
+    "sim_ru": 0.195,
+    "f0": 261
+   },
+   "canora_pre": {
+    "mos": 3.88,
+    "clear": 83.3,
+    "lid": 0.981,
+    "heard": "Vay! Bir kez daha hava kırarmadan...",
+    "sim_ru": 0.172,
+    "f0": 267
+   },
+   "canora_src": {
+    "mos": 3.61,
+    "clear": 83.3,
+    "lid": 0.996,
+    "heard": "Vay! Bir kez daha hava kırarmadan...",
+    "sim_ru": 0.266,
+    "f0": 237
+   },
+   "yazgi_pre": {
+    "mos": 2.88,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Vay bir kez daha hava kararmadan.",
+    "sim_ru": 0.195,
+    "f0": 272
+   },
+   "yazgi_src": {
+    "mos": 4.24,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Vay, bir kez daha, hava kararmadan.",
+    "sim_ru": 0.186,
+    "f0": 183
+   }
+  },
+  {
+   "i": 3,
+   "name": "Рон",
+   "text": "Güneş, bekle! Daha kaymaya doyamadık!",
+   "now": {
+    "mos": 2.95,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş bekle daha kaymaya doyamadık.",
+    "sim_ru": 0.096,
+    "f0": 240
+   },
+   "canora": {
+    "mos": 3.66,
+    "clear": 100.0,
+    "lid": 0.992,
+    "heard": "Güneş bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.168,
+    "f0": 255
+   },
+   "canora_pre": {
+    "mos": 4.12,
+    "clear": 100.0,
+    "lid": 0.997,
+    "heard": "Güneş bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.119,
+    "f0": 277
+   },
+   "canora_src": {
+    "mos": 4.28,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Güneş bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.261,
+    "f0": 231
+   },
+   "yazgi_pre": {
+    "mos": 3.54,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş, bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.17,
+    "f0": 270
+   },
+   "yazgi_src": {
+    "mos": 4.31,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş, bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.065,
+    "f0": 194
+   }
+  },
+  {
+   "i": 8,
+   "name": "Рон",
+   "text": "Yetişemedim. Güneş de iyice alçaldı.",
+   "now": {
+    "mos": 1.79,
+    "clear": 40.0,
+    "lid": 0.99,
+    "heard": "Yetişemedim ve Nesli iyice avuç aldı.",
+    "sim_ru": 0.133,
+    "f0": 266
+   },
+   "canora": {
+    "mos": 4.23,
+    "clear": 100.0,
+    "lid": 0.985,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.179,
+    "f0": 253
+   },
+   "canora_pre": {
+    "mos": 4.21,
+    "clear": 100.0,
+    "lid": 0.954,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.189,
+    "f0": 262
+   },
+   "canora_src": {
+    "mos": 4.3,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.354,
+    "f0": 234
+   },
+   "yazgi_pre": {
+    "mos": 3.91,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.158,
+    "f0": 267
+   },
+   "yazgi_src": {
+    "mos": 4.36,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.146,
+    "f0": 201
+   }
+  },
+  {
+   "i": 13,
+   "name": "Рон",
+   "text": "Gece oldu bile! Daha akşam yemeği bile yemedik!",
+   "now": {
+    "mos": 2.74,
+    "clear": 87.5,
+    "lid": 0.975,
+    "heard": "Geç oldu bile. Daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.153,
+    "f0": 252
+   },
+   "canora": {
+    "mos": 3.81,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Gece oldu bile, daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.202,
+    "f0": 256
+   },
+   "canora_pre": {
+    "mos": 3.75,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Gece oldu bile, daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.277,
+    "f0": 267
+   },
+   "canora_src": {
+    "mos": 4.2,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Gece oldu bile, daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.369,
+    "f0": 237
+   },
+   "yazgi_pre": {
+    "mos": 3.33,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Gece oldu bile. Daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.194,
+    "f0": 265
+   },
+   "yazgi_src": {
+    "mos": 4.05,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Gece oldu bile, daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.145,
+    "f0": 215
+   }
+  },
+  {
+   "i": 20,
+   "name": "Рон",
+   "text": "Biliyorum! Güneş üşüdü! Isınmaya kaçtı!",
+   "now": {
+    "mos": 2.95,
+    "clear": 60.0,
+    "lid": 0.897,
+    "heard": "Biciyorum, güneş üşüdü. İstınmaya kaçtı.",
+    "sim_ru": 0.207,
+    "f0": 233
+   },
+   "canora": {
+    "mos": 3.25,
+    "clear": 60.0,
+    "lid": 0.997,
+    "heard": "Biliyorum, güneş ışıdı, ısınmaya kaçtı.",
+    "sim_ru": 0.239,
+    "f0": 255
+   },
+   "canora_pre": {
+    "mos": 3.83,
+    "clear": 60.0,
+    "lid": 0.998,
+    "heard": "Biliyorum, güneş ışıdı, ısınmaya kaçtı.",
+    "sim_ru": 0.275,
+    "f0": 269
+   },
+   "canora_src": {
+    "mos": 3.89,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "Biliyorum, güneş üşüdü, ısınmaya kaçtı.",
+    "sim_ru": 0.393,
+    "f0": 235
+   },
+   "yazgi_pre": {
+    "mos": 3.64,
+    "clear": 80.0,
+    "lid": 0.999,
+    "heard": "Biliyorum güneş üşüdü da ısınmaya kaçtı.",
+    "sim_ru": 0.207,
+    "f0": 278
+   },
+   "yazgi_src": {
+    "mos": 4.27,
+    "clear": 80.0,
+    "lid": 0.999,
+    "heard": "Biliyorum, güneş üşüdü, ısınmaya kaçtı.",
+    "sim_ru": 0.161,
+    "f0": 214
+   }
+  },
+  {
+   "i": 23,
+   "name": "Рон",
+   "text": "Tik tak. Tik tak. Saat çalışıyor!",
+   "now": {
+    "mos": 2.9,
+    "clear": 0.0,
+    "lid": 0.805,
+    "heard": "Tic-tac, tic-tac, sağa çalışıyos.",
+    "sim_ru": 0.137,
+    "f0": 229
+   },
+   "canora": {
+    "mos": 2.99,
+    "clear": 33.3,
+    "lid": 0.986,
+    "heard": "Tiktak, saat çalışıyor.",
+    "sim_ru": 0.171,
+    "f0": 222
+   },
+   "canora_pre": {
+    "mos": 2.59,
+    "clear": 33.3,
+    "lid": 0.997,
+    "heard": "Tiktak, tiktak, saat çalışıyor.",
+    "sim_ru": 0.241,
+    "f0": 248
+   },
+   "canora_src": {
+    "mos": 2.95,
+    "clear": 33.3,
+    "lid": 0.996,
+    "heard": "Tiktak. Tiktak. Saat çalışıyor.",
+    "sim_ru": 0.258,
+    "f0": 182
+   },
+   "yazgi_pre": {
+    "mos": 4.05,
+    "clear": 33.3,
+    "lid": 0.999,
+    "heard": "Tiktak, tiktak. Saat çalışıyor.",
+    "sim_ru": 0.113,
+    "f0": 276
+   },
+   "yazgi_src": {
+    "mos": 4.43,
+    "clear": 33.3,
+    "lid": 0.999,
+    "heard": "Tiktak, tiktak. Saat çalışıyor.",
+    "sim_ru": 0.027,
+    "f0": 190
+   }
+  },
+  {
+   "i": 26,
+   "name": "Рон",
+   "text": "Hey! Benim kuyruğum kısa değil!",
+   "now": {
+    "mos": 2.99,
+    "clear": 100.0,
+    "lid": 0.987,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.173,
+    "f0": 220
+   },
+   "canora": {
+    "mos": 3.88,
+    "clear": 80.0,
+    "lid": 0.425,
+    "heard": "Benim kuyruğum kısa değil.",
+    "sim_ru": 0.269,
+    "f0": 254
+   },
+   "canora_pre": {
+    "mos": 3.49,
+    "clear": 60.0,
+    "lid": 0.0,
+    "heard": "Ok, benim kuyruğum kısa değin.",
+    "sim_ru": 0.266,
+    "f0": 268
+   },
+   "canora_src": {
+    "mos": 3.4,
+    "clear": 80.0,
+    "lid": 0.953,
+    "heard": "Benim kuyruğum kısa değil.",
+    "sim_ru": 0.359,
+    "f0": 232
+   },
+   "yazgi_pre": {
+    "mos": 3.58,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.19,
+    "f0": 264
+   },
+   "yazgi_src": {
+    "mos": 4.22,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.138,
+    "f0": 216
+   }
+  }
+ ]
+}
