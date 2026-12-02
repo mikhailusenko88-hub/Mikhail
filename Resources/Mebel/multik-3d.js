@@ -1316,7 +1316,7 @@ function cheeseT() { return ctex('cheese', 256, 128, (g) => { g.fillStyle = '#ff
 function stoneT() { return ctex('stone', 256, 256, (g) => { g.fillStyle = '#b8b2a8'; g.fillRect(0, 0, 256, 256); g.strokeStyle = 'rgba(80,70,60,.45)'; g.lineWidth = 3; for (let y = 0; y < 256; y += 32) { g.beginPath(); g.moveTo(0, y); g.lineTo(256, y); g.stroke(); for (let x = ((y / 32) % 2) * 32; x < 256; x += 64) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 32); g.stroke(); } } const r = rng(6); for (let i = 0; i < 300; i++) { g.fillStyle = 'rgba(' + (r() < .5 ? '255,255,255' : '60,50,40') + ',.08)'; g.fillRect(r() * 256, r() * 256, 4, 4); } }, [2, 2]); }
 function fabricT(a, b) { return ctex('fab' + a + b, 128, 128, (g) => { g.fillStyle = a; g.fillRect(0, 0, 128, 128); g.fillStyle = b; for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 16, 128); }); }
 function propMesh(p) {
-  const key = p.id + p.type + (p.color || '') + (p.phase || '') + (p.low ? 'L' : '') + (p.skyMoon ? 'S' : '') + (p.main ? 'M' : '') + (p.frozen ? 'F' : ''); if (propCache[key]) return propCache[key];
+  const key = p.id + p.type + (p.color || '') + (p.phase || '') + (p.low ? 'L' : '') + (p.skyMoon ? 'S' : '') + (p.main ? 'M' : '') + (p.frozen ? 'F' : '') + (p.bare ? 'B' : ''); if (propCache[key]) return propCache[key];
   const g = new THREE.Group(), t = p.type, cl = p.color;
   const A = (geo, mat, par, ol) => mesh(geo, mat, ol == null ? .04 : ol, par || g); // деталь
   const P = (c, k, map) => pmat(c, k, map);
@@ -1528,9 +1528,10 @@ function propMesh(p) {
       for (let i = 1; i < 16; i++) { const q = cv.getPoint(i / 16); const c1 = ['#ffd23f', '#ff4d6d', '#3d8fe0', '#5fbf4a', '#ff8a1f'][i % 5]; const bl = A(lathe([[0, 0], [.02, .01], [.026, .035], [.018, .055], [0, .06]], 12), P(c1, 'glow'), g, 0); bl.position.copy(q); bl.position.y -= .07; const cp = A(G.cyl(.01, .01, .015, 8), P('#555', 'metal'), g, 0); cp.position.copy(q); cp.position.y -= .012; }
       for (const sx of [-1.55, 1.55]) A(G.cyl(.03, .035, 2, 10), P(null, 'wood', barkTex()), g, .02).position.set(sx, 1, 0); g.userData.bulbs = true; break; }
     case 'tree': { const kd = p.kind || 'leafy', conif = kd === 'fir' || kd === 'xmas';
-      if (MK3D.hq) { treeHQ(g, 0, 0, .55, conif ? 'fir' : kd, cl || (conif ? '#2f8f4e' : null)); if (kd === 'xmas') { const st = A(ext(starShape(.12, .05), .03, .01), P('#ffd23f', 'glow'), g, 0); st.position.y = 2.25 * .55 + .25; } break; }
+      if (MK3D.hq) { treeHQ(g, 0, 0, .55, conif ? 'fir' : kd, cl || (conif ? '#2f8f4e' : null), p.bare && !conif ? 'bare' : undefined); if (kd === 'xmas') { const st = A(ext(starShape(.12, .05), .03, .01), P('#ffd23f', 'glow'), g, 0); st.position.y = 2.25 * .55 + .25; } break; }
       const tr = A(G.cyl(.08, .12, .6, 10), toon(kd === 'birch' ? '#f2efe6' : '#7a4e30')); tr.position.y = .3;
       if (conif) for (let i = 0; i < 3; i++) { const c2 = A(G.cone(.5 - i * .12, .6, 14), toon(cl || '#2f8f4e')); c2.position.y = .7 + i * .35; }
+      else if (p.bare) for (const [a, b] of [[-.22, .85], [.24, .9], [0, 1.0]]) { const c2 = A(G.cyl(.012, .02, .45, 6), toon('#5a4636')); c2.position.set(a * .5, b, 0); c2.rotation.z = -a * 2.2; }
       else for (const [a, b, R0] of [[0, .95, .42], [-.25, .8, .3], [.27, .82, .3]]) { const c2 = A(G.sph(R0, 18, 14), toon(cl || (kd === 'birch' ? '#8cc65a' : '#4e9a4a'))); c2.position.set(a, b, 0); } break; }
     case 'easel': { const wd = P('#b07a4a', 'wood'), lg = (x0, z0, x1, z1) => { const cv = new THREE.LineCurve3(new THREE.Vector3(x0, 0, z0), new THREE.Vector3(x1, .92, z1)); A(new THREE.TubeGeometry(cv, 2, .014, 6), wd, g, .01); };
       lg(-.22, .1, -.06, -.02); lg(.22, .1, .06, -.02); lg(0, -.32, 0, -.06);
@@ -1862,6 +1863,14 @@ function birchTex() { if (envC.birch) return envC.birch; const r = rng(23); cons
     for (let i = 0; i < 170; i++) { const y = r() * 512, x = r() * 128, w = 6 + r() * 30, h = 1.4 + r() * 3.6; g.fillStyle = r() < .78 ? 'rgba(32,28,24,' + (.55 + r() * .4) + ')' : 'rgba(130,118,100,.5)'; g.beginPath(); g.ellipse(x, y, w / 2, h / 2, (r() - .5) * .12, 0, 7); g.fill(); }
     const gr = g.createLinearGradient(0, 420, 0, 512); gr.addColorStop(0, 'rgba(46,38,30,0)'); gr.addColorStop(1, 'rgba(46,38,30,.85)'); g.fillStyle = gr; g.fillRect(0, 420, 128, 92); });
   t.wrapS = THREE.RepeatWrapping; t.repeat.set(2, 1); return (envC.birch = t); }
+// 02.12.2026: зимой лиственное дерево голое — веточки и снег на них (берёза, дуб, яблоня); ёлка зимой зелёная
+function bareTwigs(t, r, mat, y0, y1, n, len) { const snowM = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .9 });
+  for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2 + r() * .6, k = i / Math.max(1, n - 1), yb = y0 + (y1 - y0) * (.15 + .85 * ((i * 7) % n) / n), L = len * (.75 + r() * .4) * (1 - .4 * (yb - y0) / (y1 - y0 + 1e-6));
+    const dx = Math.cos(a), dz = Math.sin(a) * .7, p0 = new THREE.Vector3(0, yb, 0), p1 = new THREE.Vector3(dx * L * .42, yb + L * .3, dz * L * .42), p2 = new THREE.Vector3(dx * L * .85, yb + L * .75, dz * L * .85);
+    const cv = new THREE.CatmullRomCurve3([p0, p1, p2]); const br = new THREE.Mesh(new THREE.TubeGeometry(cv, 8, .026 * len, 6), mat); br.castShadow = true; t.add(br);
+    for (let j = 0; j < 2; j++) { const s0 = cv.getPoint(.45 + j * .3), aa = a + (j ? .8 : -.8), q = new THREE.Vector3(s0.x + Math.cos(aa) * L * .32, s0.y + L * .32, s0.z + Math.sin(aa) * .7 * L * .32);
+      const tw = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([s0, s0.clone().lerp(q, .5).add(new THREE.Vector3(0, .02 * len, 0)), q]), 5, .011 * len, 5), mat); t.add(tw); }
+    for (const u of [.35, .7]) { const sp = cv.getPoint(u); const sn = new THREE.Mesh(G.sph(.045 * len, 8, 6), snowM); sn.scale.set(1.5, .42, 1.1); sn.position.set(sp.x, sp.y + .028 * len, sp.z); t.add(sn); } } }
 function treeHQ(g, x, z, s, kind, cl, snow) {
   const t = new THREE.Group(); t.position.set(x, 0, z); t.scale.setScalar(s); g.add(t); const r = rng(global.MK.hash32(x.toFixed(2) + ',' + z.toFixed(2)));
   const bark = new THREE.MeshStandardMaterial({ color: 0xffffff, map: barkTex(), roughness: .95, metalness: 0 });
@@ -1881,8 +1890,10 @@ function treeHQ(g, x, z, s, kind, cl, snow) {
     // крона берёзы — не шар, а лёгкие отдельные облачка листвы вдоль верха ствола, на тонких тёмных ветках, с просветами
     const CL = [[-.42, 1.95, .12, .34], [.44, 2.15, -.08, .36], [-.3, 2.5, -.2, .38], [.36, 2.75, .18, .37], [-.38, 3.0, .14, .32], [.2, 3.25, -.16, .33], [0, 3.55, 0, .3], [.5, 2.45, .3, .28], [-.55, 2.3, -.25, .27]];
     for (const [a, b, c] of CL) { const cv = new THREE.CatmullRomCurve3([new THREE.Vector3(0, b - .35, 0), new THREE.Vector3(a * .5, b - .1, c * .5), new THREE.Vector3(a * .9, b - .02, c * .9)]); const br = new THREE.Mesh(new THREE.TubeGeometry(cv, 6, .018, 5), tw); br.castShadow = true; t.add(br); }
+    if (snow === 'bare') { bareTwigs(t, r, tw, 1.5, 3.2, 10, 1.0); return t; }
     for (const [a, b, c, R] of CL) crownD(t, a, b, c, R, bc, r, 430, .085);
     return t; }
+  if (snow === 'bare') { bareTwigs(t, r, bark, 1.1, 1.9, 9, 1.25); return t; }
   const cols = cl ? [cl] : ['#4e9a4a', '#5aa850', '#3f8a3e', '#6ab45a'];
   for (const [a, b, c, R] of [[0, 2.2, 0, .95], [-.55, 1.9, .2, .7], [.55, 1.95, -.1, .75], [.1, 2.75, 0, .62]]) crown(t, a, b, c, R, cols, r);
   if (kind === 'apple') { const n = 26, im = new THREE.InstancedMesh(G.sph(1, 12, 10), new THREE.MeshStandardMaterial({ color: '#d8283a', roughness: .35 }), n);
