@@ -1,2 +1,2 @@
-# 02.12 10:58 МСК — 43e (2nH4E0c2NmI) снять с таймера: вместо неё 43f Y2dZtLjoXKI
-cancel 2nH4E0c2NmI
+# 02.12 МСК — Shorts 43e (gz5bMDIbgiA) снять с таймера: перезаливка 43f
+cancel gz5bMDIbgiA
