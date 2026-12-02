@@ -51,6 +51,47 @@ elif N == '42':
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.29, bottom=.64, h=.42, dx=.05, dy=.05, minh=.8, rot=3),
              dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.71, bottom=.64, h=.42, dx=.05, dy=.05, minh=.8, rot=-3)]
     order = ['Филя', 'Топа', 'OBJ', 'Пик', 'Барсик', 'Рон']; SPX = (.5, .40)
+elif N in ('43', '44', '45'):   # 02.12.2026 (менеджер, Михаил: «как у 42-й, у 43-й, 44-й и у всех последующих»): предмет загадки нарисован (risunki.py, как у k30)
+    import risunki
+    if N == '43':
+        SER, LINES, MW, BASE = 'СЕРИЯ 43', ['БАБОЧКА', 'ЗИМОЙ?!'], .50, 100
+        cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sun=(.80, .07), blur=2.2)
+        FX, FY = .50, .30; glow(cv, FX, FY, .26, col=(255, 236, 190), a=210)
+        obj = A.layer(); risunki.butterfly(obj, FX, FY, .17, tilt=-10)
+    elif N == '44':
+        SER, LINES, MW, BASE = 'СЕРИЯ 44', ['ПОЧЕМУ СНЕГ', 'СКРИПИТ?!'], .56, 96
+        cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.50, 0.34, 1.25), sky=False, sun=None, blur=2.2)
+        COLS = [(14, 22, 84), (34, 46, 140), (80, 84, 196), (160, 140, 226), (236, 196, 220)]   # морозный вечер: синее-сиреневое небо, у горизонта розовое
+        L = A.layer(); d = ImageDraw.Draw(L); H0 = int(BH * .52)
+        for y in range(0, H0, 3):
+            k = y / H0; a = int(235 * (1 - max(0, (k - .75) / .25) ** 1.2)); d.rectangle([0, y, BW, y + 3], fill=grad(COLS, k) + (a,))
+        L = L.filter(ImageFilter.GaussianBlur(8 * S)); from PIL import ImageChops
+        lum = cv.convert('L').point(lambda q: 0 if q < 150 else min(255, (q - 150) * 4)).filter(ImageFilter.GaussianBlur(2 * S))
+        L.putalpha(ImageChops.multiply(L.split()[3], lum)); cv.alpha_composite(L)
+        L = A.layer(); d = ImageDraw.Draw(L)
+        for y in range(0, H0, 3): d.rectangle([0, y, BW, y + 3], fill=grad(COLS, y / H0) + (70,))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+        import random; rnd = random.Random(44); L = A.layer(); d = ImageDraw.Draw(L)
+        for i in range(70):
+            x, y = rnd.uniform(.25, .75) * BW, rnd.uniform(.01, .25) * BH; r = S * rnd.uniform(1.4, 3.4)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 252, 240, rnd.randint(150, 255)))
+        cv.alpha_composite(L)
+        FX, FY = .50, .31; glow(cv, FX, FY, .30, col=(190, 220, 255), a=220)
+        obj = A.layer(); risunki.arcs(obj, FX, FY, .15); flake(obj, FX, FY, .15); risunki.crack(obj, FX, FY, .15)
+    else:
+        SER, LINES, MW, BASE = 'СЕРИЯ 45', ['ПОЧЕМУ ЁЛКА', 'ЗИМОЙ ЗЕЛЁНАЯ?!'], .62, 90
+        cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sun=(.18, .07), blur=2.2)
+        FX, FY = .53, .34; glow(cv, FX, .36, .30, col=(255, 240, 200), a=190)
+        obj = A.layer()   # ёлка и голая берёза — 3D из движка (MK3D.propSheet 'tree:fir', 'tree:birch+bare', камера пониже) → vesch/
+        for nm, h, x, b in (('v_tree_birch_bare.png', .60, .375, .67), ('v_tree_fir.png', .60, .555, .67)):
+            im = yarko.pop(Image.open(os.path.join(HERE, 'vesch', nm)).convert('RGBA'), bri=1.07, sat=1.18); hh = int(BH * h); im = im.resize((int(im.width * hh / im.height), hh), Image.LANCZOS)
+            obj.alpha_composite(im, (int(BW * x - im.width / 2), int(BH * b - im.height)))
+    items = [dict(name='Барсик', im=B, cx=.895, bottom=1.02, h=.80, dx=.04, dy=.06, minh=.82, rot=-2, ff=.55),
+             dict(name='Рон', im=spr('Рон', 'right_cheer_0_9' if N != '45' else 'right_point_0_9'), cx=.10, bottom=1.02, h=.64, dx=.04, dy=.10, minh=.8, rot=2),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.27 if N == '45' else .30, bottom=.68, h=.42, dx=.05, dy=.04, minh=.8, rot=3),
+             dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.73 if N == '45' else .70, bottom=.68, h=.42, dx=.05, dy=.04, minh=.8, rot=-3),
+             dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.50, bottom=.69, h=.22, dx=.03, dy=.02, minh=.85)]
+    order = ['Филя', 'Топа', 'OBJ', 'Пик', 'Барсик', 'Рон'] if N == '45' else ['Филя', 'Топа', 'Пик', 'OBJ', 'Барсик', 'Рон']; SPX = (FX, FY)
 else:
     SER, LINES, MW, BASE = 'СЕРИЯ 39', ['ПОЧЕМУ У СНЕЖИНКИ', 'ЛУЧИКИ?!'], .62, 90
     cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sun=(.20, .06), blur=2.2)
