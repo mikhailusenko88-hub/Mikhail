@@ -1,0 +1,405 @@
+{
+ "what": "tv-pik",
+ "name": "Пик",
+ "rows": [
+  {
+   "i": 10,
+   "name": "Пик",
+   "text": "Hadi çözelim! Bütün tahminleri tek tek deneyelim!",
+   "shift_now": 2.5,
+   "src_mos": 3.79,
+   "now": {
+    "mos": 2.23,
+    "clear": 71.4,
+    "lid": 0.997,
+    "heard": "Hadi çözerim. Bütün tahminleri tek tek deneyirim.",
+    "sim_ru": 0.179,
+    "sim_nat": 0.714,
+    "f0": 364,
+    "dur": 2.73
+   },
+   "nopitch": {
+    "mos": 2.8,
+    "clear": 71.4,
+    "lid": 0.998,
+    "heard": "Hadi çözerim. Bütün tahminleri tek tek deneyirim.",
+    "sim_ru": 0.12,
+    "sim_nat": 0.743,
+    "f0": 306,
+    "dur": 2.73
+   },
+   "clone": {
+    "mos": 2.35,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hadi çözelim. Bütün tahminleri tek tek deneyelim.",
+    "sim_ru": 0.068,
+    "sim_nat": 0.755,
+    "f0": 368,
+    "dur": 3.72
+   },
+   "clone_nv": {
+    "mos": 2.22,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hadi çözelim. Bütün tahminleri tek tek deneyelim.",
+    "sim_ru": 0.179,
+    "sim_nat": 0.756,
+    "f0": 356,
+    "dur": 3.73
+   },
+   "calm": {
+    "mos": 2.52,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hadi çözelim. Bütün tahminleri tek tek deneyelim.",
+    "sim_ru": 0.153,
+    "sim_nat": 0.7,
+    "f0": 339,
+    "dur": 2.73
+   }
+  },
+  {
+   "i": 21,
+   "name": "Пик",
+   "text": "Güneş üşümez Ron. O çok ama çok sıcak.",
+   "shift_now": 1.6,
+   "src_mos": 3.08,
+   "now": {
+    "mos": 2.83,
+    "clear": 87.5,
+    "lid": 0.978,
+    "heard": "Güneş üşümez, brown. O çok ama çok sıcak.",
+    "sim_ru": 0.187,
+    "sim_nat": 0.686,
+    "f0": 351,
+    "dur": 3.38
+   },
+   "nopitch": {
+    "mos": 3.01,
+    "clear": 87.5,
+    "lid": 0.988,
+    "heard": "Güneş üşümez, bron. O çok ama çok sıcak.",
+    "sim_ru": 0.159,
+    "sim_nat": 0.662,
+    "f0": 322,
+    "dur": 3.38
+   },
+   "clone": {
+    "mos": 2.66,
+    "clear": 75.0,
+    "lid": 0.983,
+    "heard": "Güneş yuşmaz, rond. O çok ama çok sıcak.",
+    "sim_ru": 0.135,
+    "sim_nat": 0.668,
+    "f0": 339,
+    "dur": 2.99
+   },
+   "clone_nv": {
+    "mos": 2.1,
+    "clear": 87.5,
+    "lid": 0.994,
+    "heard": "Güneş üşümez, rond. O çok ama çok sıcak.",
+    "sim_ru": 0.156,
+    "sim_nat": 0.601,
+    "f0": 348,
+    "dur": 2.99
+   },
+   "calm": {
+    "mos": 2.62,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Güneş üşümez, Ron. O çok ama çok sıcak.",
+    "sim_ru": 0.23,
+    "sim_nat": 0.647,
+    "f0": 351,
+    "dur": 3.66
+   }
+  },
+  {
+   "i": 24,
+   "name": "Пик",
+   "text": "Saat ileri gitmiyor. Gün kısaldı.",
+   "shift_now": 0.0,
+   "src_mos": 3.8,
+   "now": {
+    "mos": 3.2,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saat ileri gitmiyor. Gün kısaldı.",
+    "sim_ru": 0.112,
+    "sim_nat": 0.759,
+    "f0": 332,
+    "dur": 2.99
+   },
+   "nopitch": {
+    "mos": 3.2,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saat ileri gitmiyor. Gün kısaldı.",
+    "sim_ru": 0.112,
+    "sim_nat": 0.759,
+    "f0": 332,
+    "dur": 2.99
+   },
+   "clone": {
+    "mos": 2.95,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saat ileri gitmiyor. Gün kısaldı.",
+    "sim_ru": 0.168,
+    "sim_nat": 0.702,
+    "f0": 357,
+    "dur": 2.76
+   },
+   "clone_nv": {
+    "mos": 2.67,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saat ileri gitmiyor. Gün kısaldı.",
+    "sim_ru": 0.14,
+    "sim_nat": 0.644,
+    "f0": 353,
+    "dur": 2.76
+   },
+   "calm": {
+    "mos": 2.53,
+    "clear": 80.0,
+    "lid": 0.999,
+    "heard": "Saat ileri geçmiyor. Gün kısaldı.",
+    "sim_ru": 0.236,
+    "sim_nat": 0.63,
+    "f0": 353,
+    "dur": 2.7
+   }
+  },
+  {
+   "i": 32,
+   "name": "Пик",
+   "text": "Yarın güneşi izleyelim. Hem de sabah erkenden!",
+   "shift_now": 2.7,
+   "src_mos": 2.87,
+   "now": {
+    "mos": 2.42,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yarın güneşi izleyelim. Hem de sabah erkenden.",
+    "sim_ru": 0.21,
+    "sim_nat": 0.603,
+    "f0": 354,
+    "dur": 3.4
+   },
+   "nopitch": {
+    "mos": 2.84,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yarın güneşi izleyelim. Hem de sabah erkenden.",
+    "sim_ru": 0.079,
+    "sim_nat": 0.656,
+    "f0": 302,
+    "dur": 3.4
+   },
+   "clone": {
+    "mos": 2.14,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yarın güneşi izleyelim. Hem de sabah erkenden.",
+    "sim_ru": 0.174,
+    "sim_nat": 0.765,
+    "f0": 345,
+    "dur": 3.03
+   },
+   "clone_nv": {
+    "mos": 2.21,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yarın güneşi izleyelim. Hem de sabah erkenden.",
+    "sim_ru": 0.189,
+    "sim_nat": 0.694,
+    "f0": 352,
+    "dur": 3.36
+   },
+   "calm": {
+    "mos": 2.62,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yarın güneşi izleyelim hem de sabah erkenden.",
+    "sim_ru": 0.169,
+    "sim_nat": 0.67,
+    "f0": 344,
+    "dur": 3.05
+   }
+  },
+  {
+   "i": 40,
+   "name": "Пик",
+   "text": "Kalkın! Güneş birazdan doğacak. Onu izleyeceğiz!",
+   "shift_now": 2.1,
+   "src_mos": 2.71,
+   "now": {
+    "mos": 2.04,
+    "clear": 100.0,
+    "lid": 0.997,
+    "heard": "Kalkın. Güneş birazdan doğacak. Onu izleyeceğiz.",
+    "sim_ru": 0.226,
+    "sim_nat": 0.669,
+    "f0": 352,
+    "dur": 6.06
+   },
+   "nopitch": {
+    "mos": 2.3,
+    "clear": 100.0,
+    "lid": 0.996,
+    "heard": "Kalkın. Güneş birazdan doğacak. Onu izleyeceğiz.",
+    "sim_ru": 0.135,
+    "sim_nat": 0.685,
+    "f0": 313,
+    "dur": 6.06
+   },
+   "clone": {
+    "mos": 2.44,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kalkın. Güneş birazdan doğacak. Onu izleyeceğiz.",
+    "sim_ru": 0.176,
+    "sim_nat": 0.605,
+    "f0": 345,
+    "dur": 3.45
+   },
+   "clone_nv": {
+    "mos": 2.07,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kalkın güneş birazdan doğacak onu izleyeceğiz.",
+    "sim_ru": 0.208,
+    "sim_nat": 0.501,
+    "f0": 366,
+    "dur": 3.46
+   },
+   "calm": {
+    "mos": 3.02,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Kalkın. Güneş birazdan doğacak. Onu izleyeceğiz.",
+    "sim_ru": 0.14,
+    "sim_nat": 0.672,
+    "f0": 328,
+    "dur": 5.79
+   }
+  },
+  {
+   "i": 41,
+   "name": "Пик",
+   "text": "İşte güneş! Çok alçakta.",
+   "shift_now": -3.1,
+   "src_mos": 3.24,
+   "now": {
+    "mos": 2.08,
+    "clear": 100.0,
+    "lid": 0.995,
+    "heard": "İşte güneş. Çok alçakta.",
+    "sim_ru": 0.331,
+    "sim_nat": 0.476,
+    "f0": 353,
+    "dur": 2.07
+   },
+   "nopitch": {
+    "mos": 2.2,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "İşte Güneş. Çok alçakta.",
+    "sim_ru": 0.286,
+    "sim_nat": 0.456,
+    "f0": 422,
+    "dur": 2.07
+   },
+   "clone": {
+    "mos": 2.17,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "İşte Güneş çok alçakta.",
+    "sim_ru": 0.289,
+    "sim_nat": 0.497,
+    "f0": 350,
+    "dur": 2.31
+   },
+   "clone_nv": {
+    "mos": 2.42,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "İşte güneş çok alçakta.",
+    "sim_ru": 0.28,
+    "sim_nat": 0.401,
+    "f0": 355,
+    "dur": 2.33
+   },
+   "calm": {
+    "mos": 1.98,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "İşte Güneş çok alçaktan.",
+    "sim_ru": 0.234,
+    "sim_nat": 0.534,
+    "f0": 352,
+    "dur": 3.98
+   }
+  },
+  {
+   "i": 63,
+   "name": "Пик",
+   "text": "Tepeye gidelim. Öğlen yine bakarız.",
+   "shift_now": 0.0,
+   "src_mos": 1.79,
+   "now": {
+    "mos": 2.4,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "Tepeye giderim. Öğlen yine bakarız.",
+    "sim_ru": 0.151,
+    "sim_nat": 0.611,
+    "f0": 354,
+    "dur": 6.15
+   },
+   "nopitch": {
+    "mos": 2.4,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "Tepeye giderim. Öğlen yine bakarız.",
+    "sim_ru": 0.151,
+    "sim_nat": 0.611,
+    "f0": 354,
+    "dur": 6.15
+   },
+   "clone": {
+    "mos": 1.51,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Tepeye gidelim. Öğlen yine bakarız.",
+    "sim_ru": 0.154,
+    "sim_nat": 0.572,
+    "f0": 354,
+    "dur": 6.4
+   },
+   "clone_nv": {
+    "mos": 1.41,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Tepeye gidelim. Öğlen yine bakarız.",
+    "sim_ru": 0.125,
+    "sim_nat": 0.509,
+    "f0": 374,
+    "dur": 6.38
+   },
+   "calm": {
+    "mos": 2.13,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Tepeye gidelim. Öğlen yine bakarız.",
+    "sim_ru": 0.16,
+    "sim_nat": 0.537,
+    "f0": 352,
+    "dur": 6.28
+   }
+  }
+ ]
+}
