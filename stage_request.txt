@@ -1,4 +1,4 @@
-# 2026-12-02 12:08 МСК — №4 вариант 3 (ru_n4d: тембр и мелодия №4, ритм ru_nash3) на всех будущих роликах бота против ru_nash3
+# 2026-12-02 12:32 МСК — вариант 3 (ru_n4d) на всех будущих роликах: без эквалайзера и с тоном medium (меньше «проглоченных» окончаний?)
 bank: http://flagball-arena.duckdns.org:8080/albina/bank.json
-voices: albina:ru_nash3, albina:ru_n4d@low
+voices: albina:ru_n4d@low, albina:ru_n4dx@low, albina:ru_n4d
 prod: 1
