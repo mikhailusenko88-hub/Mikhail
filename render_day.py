@@ -33,7 +33,8 @@ if __name__ == "__main__":
         if out.exists():
             print("уже есть", out)
             continue
-        print(f"== {v['name']} {v['date']} {v['time']} | {v['quotes']} | {v['scenes']} | {v['music']}", flush=True)
+        what = v.get("quotes") or v.get("joke") or v.get("chat")
+        print(f"== {v['name']} {v['date']} {v['time']} | {v.get('kind', 'три мысли')} | {what} | {v.get('scenes')} | {v['music']}", flush=True)
         if v.get("kind") == "list":          # H35: карточка-список «5 мыслей» (render_list.py)
             import render_list
             render_list.render(v, str(out))

@@ -36,6 +36,7 @@ jobs:
       - name: Рендер дня
         run: |
           D=$(printf "%02d" ${{ matrix.day }})
+          set -o pipefail      # 02.12: ошибка рендера не должна тонуть в grep
           python3 render_day.py ${{ matrix.day }} 2>&1 | grep -v "^кадр" 
           ls -la out
           for f in out/*.mp4; do
