@@ -48,8 +48,13 @@
    "watch"
   ],
   "not": [
-   "smartwatch",
-   "digital"
+   "christmas",
+   "digital",
+   "hourglass",
+   "meditation",
+   "sand clock",
+   "sandglass",
+   "smartwatch"
   ]
  },
  "Жуткий факт о слепых зонах фуры": {
@@ -600,8 +605,12 @@
    "submarine"
   ],
   "not": [
+   "aquarium",
+   "fish",
+   "jellyfish",
+   "lego",
    "toy",
-   "lego"
+   "yellow submarine"
   ]
  },
  "Самый большой гриб на планете": {
