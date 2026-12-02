@@ -141,11 +141,16 @@ def rules(script):
     return must, bad
 
 
+def also_words(script):
+    """Второе условие темы: одно из этих слов должно быть в тегах где угодно (мотор зимой — и машина, и зима)."""
+    return [w.lower() for w in (media(script).get("also") or [])]
+
+
 def _norm(w):
     return w[:-1] if len(w) > 3 and w.endswith("s") else w
 
 
-def tag_rank(tags, must, bad):
+def tag_rank(tags, must, bad, also=None):
     """Где в тегах клипа слово темы: номер тега (0 — первый, главный) или None.
     Теги Pixabay идут по важности: первые — что снято, дальше — фон и настроение.
     02.12: «flower blizzard» (лепестки сакуры) и «train, …, snowstorm» (поезд в метель) проходили по слову
@@ -158,6 +163,8 @@ def tag_rank(tags, must, bad):
         return _norm(w) in {_norm(x) for x in re.findall(r"[a-z]+", part)}
     if bad and any(has(p, w) for p in parts for w in bad):
         return None
+    if also and not any(has(p, w) for p in parts for w in also):
+        return None
     if not must:
         return 0
     for i, p in enumerate(parts):
@@ -166,9 +173,9 @@ def tag_rank(tags, must, bad):
     return None
 
 
-def tag_ok(tags, must, bad, first=3):
-    """Подходит ли клип: слово темы — в первых first тегах, запретных слов нет нигде."""
-    r = tag_rank(tags, must, bad)
+def tag_ok(tags, must, bad, first=3, also=None):
+    """Подходит ли клип: слово темы — в первых first тегах, слово из also — где угодно, запретных нет нигде."""
+    r = tag_rank(tags, must, bad, also)
     return r is not None and r < first
 
 
@@ -224,7 +231,7 @@ def search(query, key, per_page=15, src="pixabay"):
     return out
 
 
-def choose(qs, must, bad, rnd, log=print):
+def choose(qs, must, bad, rnd, log=print, also=None):
     """Подходящие клипы по порядку. Слово темы должно быть в первых трёх тегах клипа
     (дальше в тегах — фон и настроение: «поезд, …, метель» — это поезд, а не метель).
     Внутри запроса — порядок Pixabay; вертикальные из первых шести — вперёд; запросы чередуются."""
@@ -234,7 +241,7 @@ def choose(qs, must, bad, rnd, log=print):
     pools = []
     for q in qs[:4]:
         vids = [v for v in search(q, key, src=src) if v.get("duration", 0) >= 4]
-        ok = [v for v in vids if tag_ok(v.get("tags"), must, bad)]
+        ok = [v for v in vids if tag_ok(v.get("tags"), must, bad, also=also)]
         head, tail = ok[:6], ok[6:]
         rnd.shuffle(head)                              # немного разнообразия между темами, но только среди лучших
         head.sort(key=lambda c: c["h"] < c["w"])       # вертикальные — первыми
@@ -255,11 +262,11 @@ def choose(qs, must, bad, rnd, log=print):
     return out
 
 
-def fetch_clips(qs, n, work, rnd, log=print, must=None, bad=None):
+def fetch_clips(qs, n, work, rnd, log=print, must=None, bad=None, also=None):
     """До n разных подходящих клипов. Меньше двух (или один короче 10 с) — ошибка: ролик выйдет со значком."""
     if must is None:
         must, bad = [], []
-    cands = choose(qs, must, bad or [], rnd, log)
+    cands = choose(qs, must, bad or [], rnd, log, also)
     out = []
     for v in cands:
         if len(out) >= n:
@@ -346,10 +353,11 @@ def build_live(script, cfg, out_path, work_dir, tts=None, log=print):
         raise RuntimeError("для этой темы живых кадров нет (live_media.json) — будет значок")
     qs = queries(script)
     must, bad = rules(script)
-    log(f"Живые кадры (H49): запросы {qs}, в тегах нужно одно из {must}, нельзя {bad}, фраз {len(lines)}, голос {voice}")
+    also = also_words(script)
+    log(f"Живые кадры (H49): запросы {qs}, в тегах нужно одно из {must}" + (f" и одно из {also}" if also else "") + f", нельзя {bad}, фраз {len(lines)}, голос {voice}")
     if not qs:
         raise RuntimeError("у сценария нет слов для поиска клипов")
-    clips = fetch_clips(qs, min(4, total), work, rnd, log, must, bad)   # клипы до озвучки: нет клипов — сразу обычный вид
+    clips = fetch_clips(qs, min(4, total), work, rnd, log, must, bad, also)   # клипы до озвучки: нет клипов — сразу обычный вид
 
     rate = cfg.get("voice_rate_v2", "+8%")
     durs, audios = [], []
@@ -513,7 +521,7 @@ def preview(n=7):
             qs, (must, bad) = queries(s), rules(s)
             rnd = random.Random(int(hashlib.md5(s["title"].encode()).hexdigest(), 16))
             try:
-                c = choose(qs, must, bad, rnd, log=lambda m: None)
+                c = choose(qs, must, bad, rnd, log=lambda m: None, also=also_words(s))
             except Exception as e:  # noqa: BLE001
                 print(f"   ошибка поиска: {e}")
                 c = []

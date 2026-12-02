@@ -24,11 +24,17 @@
    "winter"
   ],
   "not": [
+   "blossom",
+   "cherry",
    "christmas",
+   "flower",
+   "flowers",
+   "petal",
+   "plum",
    "santa",
-   "snowman",
+   "ski",
    "skiing",
-   "ski"
+   "snowman"
   ]
  },
  "Жуткий факт о светящихся часах": {
@@ -120,7 +126,8 @@
   ],
   "must": [
    "wallpaper"
-  ]
+  ],
+  "live": false
  },
  "Жуткий факт о лавинах": {
   "q": [
@@ -153,8 +160,7 @@
   "must": [
    "mold",
    "mould",
-   "moldy",
-   "bread"
+   "moldy"
   ]
  },
  "Жуткий факт об осах-наездниках": {
@@ -177,6 +183,14 @@
    "tablet",
    "medicine",
    "capsule"
+  ],
+  "not": [
+   "computer",
+   "device",
+   "ipad",
+   "screen",
+   "smartphone",
+   "touchscreen"
   ]
  },
  "Жуткий факт о богомолах": {
@@ -221,6 +235,12 @@
    "galaxy",
    "night sky",
    "starry"
+  ],
+  "not": [
+   "christmas",
+   "decoration",
+   "ornament",
+   "tree"
   ]
  },
  "Никогда не мажь ожог маслом": {
@@ -232,6 +252,11 @@
    "faucet",
    "tap",
    "washing"
+  ],
+  "not": [
+   "beer",
+   "dance",
+   "dancing"
   ]
  },
  "Никогда не лезь под машину на одном домкрате": {
@@ -241,15 +266,33 @@
    "changing tire"
   ],
   "must": [
+   "car jack",
    "jack",
    "tire",
    "tyre",
-   "wheel"
+   "wheel",
+   "tire service"
   ],
   "not": [
+   "audio",
+   "drift",
+   "earphones",
+   "headphones",
+   "headset",
+   "music",
+   "phone",
    "race",
-   "racing",
-   "drift"
+   "racing"
+  ],
+  "also": [
+   "car",
+   "auto",
+   "automotive",
+   "vehicle",
+   "tire",
+   "tyre",
+   "mechanic",
+   "garage"
   ]
  },
  "Вот почему при кровотечении из носа нельзя запрокидывать голову": {
@@ -293,7 +336,8 @@
    "lifebuoy",
    "lifeguard",
    "buoy",
-   "rescue"
+   "life ring",
+   "life buoy"
   ]
  },
  "Вот почему нельзя смотреть на сварку": {
@@ -333,9 +377,16 @@
    "moving"
   ],
   "not": [
+   "barbell",
+   "christmas",
+   "dumbbell",
+   "fitness",
    "gift",
+   "gym",
    "present",
-   "christmas"
+   "weightlifting",
+   "weights",
+   "workout"
   ]
  },
  "Никогда не лей кипяток на замёрзшее стекло": {
@@ -349,7 +400,7 @@
    "windscreen",
    "scraper",
    "car window",
-   "frosted"
+   "ice scraper"
   ]
  },
  "Вот почему нельзя трогать лису, которая идёт к людям": {
@@ -386,12 +437,18 @@
    "capsule"
   ],
   "not": [
-   "beer",
-   "wine",
    "alcohol",
-   "whiskey",
+   "beer",
+   "computer",
+   "device",
+   "drink",
+   "ipad",
+   "screen",
+   "smartphone",
+   "touchscreen",
    "vodka",
-   "drink"
+   "whiskey",
+   "wine"
   ]
  },
  "Никогда не пей на улице из открытой банки": {
@@ -409,13 +466,23 @@
    "frost winter"
   ],
   "must": [
-   "cold",
-   "frozen",
    "frost",
-   "winter"
+   "frozen",
+   "frostbite",
+   "cold hands"
   ],
   "not": [
+   "beer",
+   "blossom",
+   "cherry",
    "christmas",
+   "cocktail",
+   "drink",
+   "flower",
+   "flowers",
+   "ice cream",
+   "petal",
+   "plum",
    "santa",
    "skiing"
   ]
@@ -511,9 +578,15 @@
    "diamond"
   ],
   "not": [
+   "abstract",
+   "animation",
+   "background",
+   "jewelry",
+   "loop",
+   "pattern",
    "ring",
-   "wedding",
-   "jewelry"
+   "shape",
+   "wedding"
   ]
  },
  "Самая низкая температура тела, с которой выжили": {
@@ -528,10 +601,18 @@
    "ice"
   ],
   "not": [
-   "skating",
-   "hockey",
-   "drink",
+   "blossom",
+   "cherry",
+   "christmas",
    "cocktail",
+   "drink",
+   "flower",
+   "flowers",
+   "hockey",
+   "petal",
+   "plum",
+   "santa",
+   "skating",
    "whiskey"
   ]
  },
@@ -557,11 +638,16 @@
    "nugget"
   ],
   "not": [
+   "glitter",
+   "particles",
+   "abstract",
+   "background",
+   "bokeh",
+   "christmas",
    "jewelry",
-   "necklace",
    "ring",
-   "coin",
-   "coins"
+   "necklace",
+   "loop"
   ]
  },
  "Самое старое дерево на планете": {
@@ -574,6 +660,11 @@
    "bristlecone",
    "pine",
    "tree"
+  ],
+  "not": [
+   "christmas",
+   "decoration",
+   "ornament"
   ]
  },
  "Самое долгоживущее позвоночное": {
@@ -658,6 +749,15 @@
    "toy",
    "race",
    "racing"
+  ],
+  "also": [
+   "winter",
+   "snow",
+   "snowy",
+   "frost",
+   "frozen",
+   "cold",
+   "ice"
   ]
  },
  "Собаки видят мир чёрно-белым?": {
@@ -693,10 +793,19 @@
    "runner"
   ],
   "must": [
-   "running",
    "jogging",
    "runner",
-   "jog"
+   "jog",
+   "running",
+   "marathon"
+  ],
+  "not": [
+   "faucet",
+   "river",
+   "stream",
+   "tap",
+   "water",
+   "waterfall"
   ]
  },
  "Аккумулятор разряжается на бетоне?": {
@@ -711,6 +820,13 @@
    "smartphone",
    "charging",
    "laptop"
+  ],
+  "also": [
+   "car",
+   "automotive",
+   "vehicle",
+   "engine",
+   "auto"
   ]
  },
  "Волки воют на луну?": {
@@ -730,8 +846,19 @@
   ],
   "must": [
    "houseplant",
+   "houseplants",
+   "potted plant",
+   "potted plants",
    "plant",
-   "pot"
+   "plants"
+  ],
+  "not": [
+   "factory",
+   "industrial",
+   "power plant",
+   "cooking",
+   "kitchen",
+   "food"
   ]
  },
  "Курица может жить без головы?": {
@@ -743,6 +870,15 @@
    "rooster",
    "chicken",
    "hen"
+  ],
+  "not": [
+   "cooking",
+   "dish",
+   "food",
+   "fried",
+   "grill",
+   "meat",
+   "roast"
   ]
  },
  "Столбняк бывает от ржавого гвоздя?": {
@@ -755,6 +891,13 @@
    "rusty",
    "nail",
    "rust"
+  ],
+  "not": [
+   "beauty",
+   "fingernail",
+   "manicure",
+   "nail polish",
+   "nails art"
   ]
  },
  "Мох растёт с северной стороны?": {
@@ -830,9 +973,16 @@
   "must": [
    "drain",
    "sink",
-   "swirl",
-   "whirlpool",
-   "vortex"
+   "bathtub",
+   "plughole"
+  ],
+  "not": [
+   "abstract",
+   "animation",
+   "background",
+   "galaxy",
+   "space",
+   "tunnel"
   ]
  },
  "Кряканье утки не даёт эха?": {
@@ -843,6 +993,10 @@
   "must": [
    "duck",
    "mallard"
+  ],
+  "not": [
+   "rubber",
+   "toy"
   ]
  }
 }
