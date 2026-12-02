@@ -37,7 +37,10 @@ def apply(model, path, log=print):
     coef = getattr(jm, "mean_std_coef", None)
     names = []
     with torch.no_grad():
-        for slot, (name, v) in zip(SLOTS, V["voices"].items()):
+        fixed = {v["slot"] for v in V["voices"].values() if v.get("slot")}      # 02.12: голос со своим местом (ru_n4 — место, где его мерили)
+        free = iter([s for s in SLOTS if s not in fixed])
+        for name, v in V["voices"].items():
+            slot = v.get("slot") or next(free)
             sid = ids[slot]
             for n, t in tables.items():
                 t[sid].copy_(torch.tensor(v["rows"][n], dtype=t.dtype))
