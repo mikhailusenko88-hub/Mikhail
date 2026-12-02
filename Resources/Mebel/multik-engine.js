@@ -1002,7 +1002,7 @@ function directScene(beats, C, inits, manual, opt) { opt = opt || {};
 MK.INTRO_MODES = { after: 'после завязки', overlay: 'плашкой поверх действия', start: 'в начале (как было)', none: 'без заставки' };
 /** Главный предмет серии: строка «ГЛАВНОЕ: радуга» или первое существительное названия, которое движок умеет показать. */
 MK.mainOf = function (ep, lib) { if (!ep || ep.main === false) return null; const S2 = global.MKScript;
-  if (ep.main) return { type: ep.main, big: ep.mainBig || (S2 && S2.bigOf ? S2.bigOf(ep.main) : 1) };
+  if (ep.main) return { type: ep.main, kind: ep.mainKind || null, big: ep.mainBig || (S2 && S2.bigOf ? S2.bigOf(ep.main) : 1) };
   return S2 && S2.mainOf && ep.title ? S2.mainOf(ep.title, lib && lib.lexicon) : null; };
 /** «Начало серии»: new — холодный старт первой сцены (входы до первой реплики — уже на местах, первый план поближе, речь не позже 1 с, главный предмет в кадре);
  *  old — как было. Переключатель — если на старом сценарии новое начало выглядит странно. */
@@ -1011,6 +1011,9 @@ MK.introCfg = function (lib, ep) { if (ep && ep.titleCard === false) return { mo
 // луна и радуга — только снаружи, луна — вечером и ночью (или в космосе): заранее «мелькнуть» в комнате или днём им нельзя
 const skyOk = (type, L) => !(type === 'moon' || type === 'rainbow') || (!/^(room|kitchen)$/.test(L.type || '') && (type !== 'moon' || /^(evening|night)$/.test(L.time || 'day') || L.type === 'space'));
 const INTRO_DUR = 3, INTRO_MIN = 12, INTRO_MAX = 75, OVERLAY_T = [2, 6.2];
+/** 02.12.2026 (Михаил: «напоминание подписаться и лайк — на заставку, где герои прыгают, и быстрее для детей»): на заставке после первой сцены лапка жмёт «лайк» и колокольчик
+ *  (без слов и без голоса, ~2 с, со щелчками). [лайк, подписка] — секунды от начала заставки; null — как было. */
+MK.INTRO_SUB = [.8, 1.85];
 /** Собирает эпизод: audio — {key:{dur, env:Float32Array(50/с)}} */
 MK.compile = function (ep, lib, audio) {
   audio = audio || {};
@@ -1022,7 +1025,7 @@ MK.compile = function (ep, lib, audio) {
   const evts = [];   // события серии (вещь появилась/исчезла, большое действие, вход, звук, погода) — для проверки «Начало серии»
     for (const [si, sc] of (ep.scenes || []).entries()) {
     // «после завязки»: заставка 3 с на первой склейке между сценами после ~12 с действия (первая сцена идёт с нуля)
-    if (intro === 'after' && titleAt == null && si > 0 && t >= INTRO_MIN) { if (t <= INTRO_MAX) { segs.push({ kind: 'title', t0: t, t1: t + INTRO_DUR, mid: true }); music.push({ t0: t, t1: t + INTRO_DUR, mood: 'happy' }); sfx.push({ t: t + .25, n: 'sparkle' }); titleAt = t; t += INTRO_DUR; } else intro = 'overlay'; }
+    if (intro === 'after' && titleAt == null && si > 0 && t >= INTRO_MIN) { if (t <= INTRO_MAX) { const sb0 = MK.subCfg(lib, ep), tq = sb0 && sb0.badge && MK.INTRO_SUB ? MK.INTRO_SUB : null; segs.push(Object.assign({ kind: 'title', t0: t, t1: t + INTRO_DUR, mid: true }, tq ? { likeTap: tq[0], tap: tq[1] } : {})); music.push({ t0: t, t1: t + INTRO_DUR, mood: 'happy' }); sfx.push({ t: t + .25, n: 'sparkle' }); if (tq) { sfx.push({ t: t + tq[0], n: 'pop' }); sfx.push({ t: t + tq[1], n: 'pop' }); } titleAt = t; t += INTRO_DUR; } else intro = 'overlay'; }
     const cold = coldOn && si === 0;
     const lid = typeof sc.location === 'string' ? sc.location : sc.location.id;
     const lspec = Object.assign({}, (lib.locations[lid] || {}).spec || {}, typeof sc.location === 'object' ? sc.location : {}, sc.time ? { time: sc.time } : {}, sc.weather ? { weather: sc.weather } : {});
@@ -1493,6 +1496,9 @@ MK._sub = { button: subButton, paw: subPaw, like: likeButton };   // та же �
 function drawSub(ctx, tl, seg, t, T, use3d) {
   WORDLESS = MK.wordless(tl); const PX = WORDLESS ? 62 : 120;   /* куда жмёт лапка: на узкой кнопке ближе к середине */
   ctx.save();
+  if (seg.kind === 'title' && seg.mid && seg.tap != null) { const k = t, D = seg.t1 - seg.t0, a = Math.min(ease((k - .1) / .35), ease((D - k - .05) / .3)), bounce = 1 + Math.sin(clamp((k - .1) / .35, 0, 1) * Math.PI) * .12;   // 02.12.2026: быстрый призыв на заставке
+    if (a > 0) { const cy = H * (use3d ? .875 : .5), sc = 1.12 * a * bounce, cx = W / 2 + 70, lx = W / 2 - 250; likeButton(ctx, lx, cy, sc, k, seg.likeTap); subPawAt(ctx, lx + 20, cy + 18, 1.05, k, seg.likeTap); subButton(ctx, cx, cy, sc, k, seg.tap); subPawAt(ctx, cx + PX, cy + 18, 1.05, k, seg.tap); }
+    ctx.restore(); return; }
   if (seg.kind === 'end') { if (seg.tap != null) { const k = t, a = ease((k - .5) / .45), bounce = 1 + Math.sin(clamp((k - .5) / .45, 0, 1) * Math.PI) * .12; if (a > 0) {
       const cy = H * (use3d ? .875 : .5), sc = 1.12 * a * bounce, cx = W / 2 + (seg.likeTap != null ? 70 : 0), lx = W / 2 - 250;   /* в 3D — на сцене под ногами героев, на плоской заставке — между надписью и героями */ if (seg.likeTap != null) { likeButton(ctx, lx, cy, sc, k, seg.likeTap); subPawAt(ctx, lx + 20, cy + 18, 1.05, k, seg.likeTap); } subButton(ctx, cx, cy, sc, k, seg.tap); subPawAt(ctx, cx + PX, cy + 18, 1.05, k, seg.tap); } }
     ctx.restore(); return; }

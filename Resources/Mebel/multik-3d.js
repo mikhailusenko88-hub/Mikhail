@@ -1316,7 +1316,7 @@ function cheeseT() { return ctex('cheese', 256, 128, (g) => { g.fillStyle = '#ff
 function stoneT() { return ctex('stone', 256, 256, (g) => { g.fillStyle = '#b8b2a8'; g.fillRect(0, 0, 256, 256); g.strokeStyle = 'rgba(80,70,60,.45)'; g.lineWidth = 3; for (let y = 0; y < 256; y += 32) { g.beginPath(); g.moveTo(0, y); g.lineTo(256, y); g.stroke(); for (let x = ((y / 32) % 2) * 32; x < 256; x += 64) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 32); g.stroke(); } } const r = rng(6); for (let i = 0; i < 300; i++) { g.fillStyle = 'rgba(' + (r() < .5 ? '255,255,255' : '60,50,40') + ',.08)'; g.fillRect(r() * 256, r() * 256, 4, 4); } }, [2, 2]); }
 function fabricT(a, b) { return ctex('fab' + a + b, 128, 128, (g) => { g.fillStyle = a; g.fillRect(0, 0, 128, 128); g.fillStyle = b; for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 16, 128); }); }
 function propMesh(p) {
-  const key = p.id + p.type + (p.color || '') + (p.phase || '') + (p.low ? 'L' : '') + (p.skyMoon ? 'S' : '') + (p.main ? 'M' : '') + (p.frozen ? 'F' : '') + (p.bare ? 'B' : ''); if (propCache[key]) return propCache[key];
+  const key = p.id + p.type + (p.color || '') + (p.phase || '') + (p.low ? 'L' : '') + (p.skyMoon ? 'S' : '') + (p.main ? 'M' : '') + (p.frozen ? 'F' : '') + (p.bare ? 'B' : '') + (p.kind || ''); if (propCache[key]) return propCache[key];
   const g = new THREE.Group(), t = p.type, cl = p.color;
   const A = (geo, mat, par, ol) => mesh(geo, mat, ol == null ? .04 : ol, par || g); // деталь
   const P = (c, k, map) => pmat(c, k, map);
@@ -3414,7 +3414,7 @@ function drawCard3D(ctx, tl, seg, t, T) { MK3D._T = t + 1000;
     const sp = global.MK._cardTalk ? global.MK._cardTalk(tl, seg, id, t) : null, said = seg.say && seg.say.who === id;   // говорит «Понравился мультик?…» — стоит и говорит, потом машет
     applyPose(rig, { x: 0, face: 0, emo: 'happy', act: sp ? null : { n: i % 2 || said ? 'wave' : 'jump', p: ((t * .7 + i * .3) % 1), t: t + i }, walk: {}, talk: sp ? sp.talk : 0, vz: sp ? sp.vz : null, persist: 'none' }, T); });
   if (title && global.MK.wordless && global.MK.wordless(tl)) { const mo = global.MK.mainOf(tl.ep, tl.lib); if (mo) {   // заставка без слов (23.11.2026): над героями — главная вещь серии, она и говорит, о чём серия
-      const pm = propMesh({ id: 'cardMain', type: mo.type }); ensureIn(pm); pm.visible = true;
+      const pm = propMesh(Object.assign({ id: 'cardMain', type: mo.type }, mo.kind ? { kind: mo.kind } : {})); ensureIn(pm); pm.visible = true;
       if (!pm.userData._cardS) { pm.position.set(0, 0, 0); pm.scale.setScalar(1); pm.rotation.set(0, 0, 0); pm.updateMatrixWorld(true); const bb = new THREE.Box3().setFromObject(pm), sz = bb.getSize(new THREE.Vector3()), mx = Math.max(sz.x, sz.y, sz.z) || 1;
         const flat = sz.y < .3 * Math.max(sz.x, sz.z); pm.userData._cardS = { s: (flat ? 1.7 : 1.2) / mx, flat, cy: (bb.min.y + bb.max.y) / 2, y0: bb.min.y }; }
       const cs = pm.userData._cardS, q = clamp((t - .2) / .6, 0, 1), s = cs.s * ease(q) * (1 + Math.sin(q * Math.PI) * .12);
