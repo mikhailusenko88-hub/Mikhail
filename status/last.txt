@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #86 2026-12-02 слот 2: Shorts https://youtube.com/shorts/Y9tZLYSeVV4 (public, без длинного), за 443 с
+ВЫЛОЖЕНО #87 2026-12-02 слот 3: Shorts https://youtube.com/shorts/iMWG9IiNMw4 (public, без длинного), за 390 с
 
 {
- "title": "24 Countries, 3 Lives ❤️ Germany vs Korea vs Kazakhstan | Country Marble Survival #5",
- "description": "Flagball Arena · Season 3, Race 5 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Afghanistan ❤❤❤, Azerbaijan ❤❤❤, Bulgaria ❤❤❤, Burkina Faso ❤❤❤, Cape Verde ❤❤❤, Congo ❤❤❤, Djibouti ❤❤❤, Equatorial Guinea ❤❤❤, Germany ❤❤❤, Iceland ❤❤❤, Ireland ❤❤❤, Jamaica ❤❤❤, Jordan ❤❤❤, Kazakhstan ❤❤❤, Marshall Islands ❤❤❤, Montenegro ❤❤❤, Myanmar ❤❤❤, Namibia ❤❤❤, Nicaragua ❤❤❤, Panama ❤❤❤, Papua New Guinea ❤❤❤, Samoa ❤❤❤, Seychelles ❤❤❤, South Korea ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 6/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 86,
+ "title": "Türkiye vs France vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #6",
+ "description": "Flagball Arena · Season 3, Race 6 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Belize ❤❤❤, Cameroon ❤❤❤, Chad ❤❤❤, Costa Rica ❤❤❤, Croatia ❤❤❤, Dominican Republic ❤❤❤, Egypt ❤❤❤, Eritrea ❤❤❤, France ❤❤❤, Ghana ❤❤❤, Greece ❤❤❤, Grenada ❤❤❤, Iraq ❤❤❤, Italy ❤❤❤, Maldives ❤❤❤, Peru ❤❤❤, Slovenia ❤❤❤, Spain ❤❤❤, Suriname ❤❤❤, Togo ❤❤❤, Trinidad and Tobago ❤❤❤, Türkiye ❤❤❤, Ukraine ❤❤❤, Zambia ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 7/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 87,
  "date": "2026-12-02",
- "slot": 2,
+ "slot": 3,
  "season": 3,
  "round": 1,
- "heat": 5,
+ "heat": 6,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 5/67",
+ "label": "RACE 6/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "gq",
-  "jo",
-  "me",
-  "bf",
-  "na",
-  "pa",
-  "ws",
-  "kr",
-  "af",
-  "jm",
-  "dj",
-  "kz",
-  "ni",
-  "bg",
-  "is",
-  "pg",
-  "sc",
-  "de",
-  "cv",
-  "mh",
-  "mm",
-  "cg",
-  "ie",
-  "az"
+  "pe",
+  "ua",
+  "gh",
+  "td",
+  "gd",
+  "si",
+  "tg",
+  "eg",
+  "tr",
+  "iq",
+  "cr",
+  "bz",
+  "do",
+  "sr",
+  "er",
+  "it",
+  "mv",
+  "fr",
+  "zm",
+  "es",
+  "cm",
+  "tt",
+  "hr",
+  "gr"
  ],
  "spans": [
   [
    7.800000000000001,
-   70.2,
-   73.8
+   75.36666666666666,
+   78.96666666666665
   ],
   [
-   77.39999999999999,
-   141.29999999999998,
-   144.89999999999998
+   82.56666666666665,
+   146.23333333333332,
+   149.83333333333331
   ],
   [
-   148.49999999999997,
-   214.5333333333333,
-   218.1333333333333
+   153.4333333333333,
+   219.4333333333333,
+   223.0333333333333
   ]
  ],
- "duration": 243.13333333333333,
+ "duration": 248.03333333333333,
  "heats_in_video": 1,
  "races": [
-  86
+  87
  ],
  "featured": [
-  "de",
-  "kr",
-  "kz"
+  "tr",
+  "fr",
+  "eg"
  ]
 }
 
 --- журнал ---
-14:46:39 режим publish, гонка #86, 2026-12-02 слот 2, событие workflow_dispatch
-14:46:39 по плану: S3 RACE 5/67
-14:46:39 канал: Flagball Arena
-14:46:39 в этом видео заездов: 1 (раунд 1, осталось в раунде 63)
-гонка #86 2026-12-02 слот 2: S3 RACE 5/67, 24→16, участники: GNQ JOR MNE BFA NAM PAN WSM KOR AFG JAM DJI KAZ NIC BGR ISL PNG SYC DEU CPV MHL MMR COG IRL AZE
-  этап 1: 24→21, блоков 12 ['drum', 'pegs', 'split', 'ring_gate', 'pushers', 'pendulums', 'windmills', 'rotor', 'sliders', 'trapdoors', 'stairs', 'zigzag'], Q-финиш 59.8 c, кадров 1872
-  этап 2: 21→19, блоков 12 ['stairs', 'twin_rings', 'sliders', 'pendulums', 'glass', 'comb', 'windmills', 'zigzag', 'pushers', 'rotor', 'bumpers', 'drum'], Q-финиш 61.3 c, кадров 1917
-  этап 3: 19→16, блоков 11 ['rotor', 'drum', 'windmills', 'twin_rings', 'zigzag', 'pushers', 'glass', 'ring_gate', 'sliders', 'stairs', 'bumpers'], Q-финиш 63.5 c, кадров 1981
+22:31:15 режим publish, гонка #87, 2026-12-02 слот 3, событие workflow_dispatch
+22:31:15 по плану: S3 RACE 6/67
+22:31:15 канал: Flagball Arena
+22:31:15 в этом видео заездов: 1 (раунд 1, осталось в раунде 62)
+гонка #87 2026-12-02 слот 3: S3 RACE 6/67, 24→16, участники: PER UKR GHA TCD GRD SVN TGO EGY TUR IRQ CRI BLZ DOM SUR ERI ITA MDV FRA ZMB ESP CMR TTO HRV GRC
+  этап 1: 24→21, блоков 14 ['tunnels', 'comb', 'pendulums', 'bumpers', 'trapdoors', 'twin_rings', 'glass', 'zigzag', 'pegs', 'stairs', 'pushers', 'windmills', 'drum', 'split'], Q-финиш 65.0 c, кадров 2027
+  этап 2: 21→19, блоков 12 ['trapdoors', 'sliders', 'stairs', 'windmills', 'twin_rings', 'pushers', 'ring_gate', 'rotor', 'pendulums', 'glass', 'drum', 'tunnels'], Q-финиш 61.1 c, кадров 1910
+  этап 3: 19→16, блоков 12 ['pendulums', 'ring_gate', 'pushers', 'trapdoors', 'sliders', 'windmills', 'pegs', 'twin_rings', 'glass', 'zigzag', 'comb', 'drum'], Q-финиш 63.4 c, кадров 1980
 длительность ролика ≈ 4.1 мин
-готово: 7294 кадров за 419 с
-кадров 7294, 4.05 мин, рендер 421 с
-выжили: MMR ISL CPV MHL NAM BFA AZE IRL COG SYC AFG KAZ KOR BGR JOR NIC
-14:53:40 заезд 1/1 готов: 130 МБ, 422 с
-14:53:41 видео готово: 130 МБ, 4.1 мин, 422 с с начала; название: 24 Countries, 3 Lives ❤️ Germany vs Korea vs Kazakhstan | Country Marble Survival #5
-14:54:00 Shorts готов: 26 с — Race 5/67: 8 of 24 lose a life 😱 Germany vs Korea vs Kazakhstan #shorts
-14:54:00 длинное видео в этом слоте: нет (только Shorts)
-14:54:02 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+готово: 7441 кадров за 371 с
+кадров 7441, 4.13 мин, рендер 372 с
+выжили: CMR GRC SVN EGY MDV ITA GRD TCD UKR SUR ZMB GHA TUR PER DOM CRI
+22:37:28 заезд 1/1 готов: 135 МБ, 373 с
+22:37:28 видео готово: 135 МБ, 4.1 мин, 373 с с начала; название: Türkiye vs France vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #6
+22:37:42 Shorts готов: 26 с — Türkiye vs France vs Egypt 😱 Who Survives? Country Marble Race #shorts
+22:37:42 длинное видео в этом слоте: нет (только Shorts)
+22:37:45 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}

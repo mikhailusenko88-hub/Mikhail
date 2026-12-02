@@ -112,3 +112,4 @@
 | shorts | 2026-12-01 | 3 | Saudi Arabia vs Australia vs South Africa | https://youtube.com/shorts/_HozxxzmevY | public (только Shorts) |
 | shorts | 2026-12-02 | 1 | Canada vs Bangladesh vs Venezuela | https://youtube.com/shorts/XBbYU99LZ0M | public (только Shorts) |
 | shorts | 2026-12-02 | 2 | Germany vs Korea vs Kazakhstan | https://youtube.com/shorts/Y9tZLYSeVV4 | public (только Shorts) |
+| shorts | 2026-12-02 | 3 | Türkiye vs France vs Egypt | https://youtube.com/shorts/iMWG9IiNMw4 | public (только Shorts) |
