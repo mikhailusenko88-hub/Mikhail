@@ -1,0 +1,126 @@
+URL: https://daaexpo.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: ddos-guard
+Connection: close
+Set-Cookie: __ddg8_=Eo42iHtF1TgBhD1e; Domain=.daaexpo.ru; Path=/; Expires=Wed, 02-Dec-2026 06:14:13 GMT
+Set-Cookie: __ddg10_=1796190853; Domain=.daaexpo.ru; Path=/; Expires=Wed, 02-Dec-2026 06:14:13 GMT
+Set-Cookie: __ddg9_=3.42.157.129; Domain=.daaexpo.ru; Path=/; Expires=Wed, 02-Dec-2026 06:14:13 GMT
+Set-Cookie: __ddg1_=5hN7sKCzfcZoG5xzEClt; Domain=.daaexpo.ru; HttpOnly; Path=/; Expires=Thu, 02-Dec-2027 05:54:13 GMT
+date: Wed, 02 Dec 2026 05:54:14 GMT
+content-type: text/html; charset=UTF-8
+last-modified: Tue, 19 May 2026 07:28:51 GMT
+etag: W/"41689-65226a173e0f3-gzip"
+x-frame-options: SAMEORIGIN
+x-host: daaexpo.ru
+x-tilda-server: 10
+x-tilda-imprint: 25a01d6a-9c86-4a88-972c-0d978192b2e7
+Transfer-Encoding: chunked
+
+Аренда площадок для мероприятий в СПб — DAA EXPO 
+О нас
+Наши пространства
+ Цех 
+ Башня 
+ Залы 
+Афиша
+Галерея
+Как нас найти
+ Мы на карте 
+ Парковка 
++79819930777
+О нас
+Цех
+Башня
+Афиша
+Карта
+Парковка
+Галерея
+ Идеальная площадка
+для проведения мероприятий
+в Санкт-Петербурге
+ DAA EXPO
+ Масштабная универсальная площадка
+для проведения мероприятий разного
+формата: от камерных событий до крупных выставок и фестивалей
+ Получить презентацию 
+ Пространства DAA EXPO
+ Выбирайте различные залы и пространства для мероприятий в Санкт-Петербурге - историческая Башня, масштабный Цех, просторные залы для проведения конференций, событий и мероприятий
+ Визитная карточка DAA EXPO. Масштаб пространства позволяет проводить массовые события различного формата. Идеальное пространство для зонирования и застройки.
+ ЦЕХ
+ Забронировать
+ Подробнее
+ Уникальное пространство с богатым историческим прошлым, высота потолка в котором достигает 48 метров. Отреставрирована и адаптирована для проведения ивентов : возможна масштабная застройка на 800 человек, так и камерные мероприятия до 100.
+ БАШНЯ
+ Забронировать 
+ Подробнее 
+ В комплексе располагается пространство, состоящее из 6 залов (площадью 403, 375, 315, 155, 155 и 70 м²). Преимущество малых залов в том, что они располагаются в непосредственной близости от входа со стороны набережной реки Охта. Пространства в стиле лофт легко модифицируются под банкетный зал, пресс-центр, дискуссионный клуб и выставочный зал.
+ ЗАЛЫ
+ Забронировать 
+ Подробнее 
+ Схема DAA EXPO
+ Войти на территорию комплекса DAA EXPO можно со стороны двора, через Башню или со стороны реки Охта
+ Афиша мероприятий
+ Календарь наших мероприятий на ближайшие месяцы. Выставки, презентации, конференции и другие события в творческих пространствах DAA EXPO
+ DAA EXPO в деталях
+ Смотрите видео о жизни площадки и наших мероприятиях 
+ Клиенты DAA EXPO
+ Наши клиенты — организации и компании, которые уже проводили свои мероприятия на площадках выставочного комплекса DAA EXPO.
+ Как нас найти
+ Выставочный комплекс DAA EXPO находится на Красногвардейской площади, 3, на берегу реки Охта
+ Остались вопросы
+ Чтобы написать нам, заполните форму и мы свяжемся с вами
+ [{"lid":"1713110492638","ls":"10","loff":"","li_parent_id":"","li_type":"nm","li_ph":"\u0412\u0430\u0448\u0435 \u0438\u043c\u044f","li_title":"\u0418\u043c\u044f","li_req":"y","li_inputinrow":"y","li_nm":"Name"},{"lid":"1713110492639","ls":"20","loff":"","li_parent_id":"","li_type":"ph","li_ph":"+7 123 456 78 90","li_title":"\u041d\u043e\u043c\u0435\u0440","li_req":"y","li_nm":"Phone"},{"lid":"1713110565650","ls":"30","loff":"","li_parent_id":"","li_type":"in","li_ph":"\u0412\u043e\u043f\u0440\u043e\u0441","li_title":"\u0412\u0430\u0448 \u0432\u043e\u043f\u0440\u043e\u0441","li_req":"y","li_nm":"\u0412\u0430\u0448 \u0432\u043e\u043f\u0440\u043e\u0441"},{"lid":"1773830108137","ls":"40","loff":"","li_parent_id":"","li_type":"em","li_ph":"\u0412\u0430\u0448 email","li_title":"\u041f\u043e\u0447\u0442\u0430","li_req":"y","li_nm":"Email"}] 
+ Продолжая использовать Сайт, Вы подтверждаете свое согласие с настоящей Политикой и изложенными в ней условиями. 
+ Ок 
+ Красногвардейская пл., 3 
+© DAA Expo 2026
+event@tandem-estate.com
+ О нас 
+ Цех 
+ Башня 
+ Залы 
+ Карта 
+ Парковка 
+ Афиша 
+ Галерея фотографий 
+ Политика обработки персональных данных 
+ На главную
+
+ССЫЛКИ:
+/
+/about
+/afisha
+/bashnya
+/gallery
+/map
+/parking
+/privacy
+/tsekh
+/zal
+https://daaexpo.ru/
+https://daaexpo.ru/bashnya
+https://daaexpo.ru/prostranstva-dlya-eventov
+https://daaexpo.ru/zal
+https://disk.yandex.ru/i/jtGblJgJwcDAnQ
+https://static.tildacdn.com
+https://static.tildacdn.com/css/tilda-animation-2.0.min.css
+https://static.tildacdn.com/css/tilda-cards-1.0.min.css
+https://static.tildacdn.com/css/tilda-feed-1.1.min.css
+https://static.tildacdn.com/css/tilda-forms-1.0.min.css
+https://static.tildacdn.com/css/tilda-grid-3.0.min.css
+https://static.tildacdn.com/css/tilda-menu-widgeticons-1.0.min.css
+https://static.tildacdn.com/css/tilda-menusub-1.0.min.css
+https://static.tildacdn.com/css/tilda-popup-1.1.min.css
+https://static.tildacdn.com/css/tilda-slds-1.4.min.css
+https://static.tildacdn.com/tild3961-3865-4631-a133-646266343232/favicon.svg
+https://static.tildacdn.com/ws/project9186903/tilda-blocks-page47045757.min.css?t=1779175731
+https://t.me/DD_DAA
+https://t.me/EventDAA
+https://t.me/EventDAAEXPO
+https://wa.me/79214202218
+https://ws.tildacdn.com
+https://yandex.ru/maps/2/saint-petersburg/?ll=30.409520%2C59.941567&amp;mode=routes&amp;rtext=~59.941567%2C30.409520&amp;rtt=auto&amp;ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D169813808028&amp;z=14.19
+tel:+78126779177
+tel:+79819930777
+tel:+7 (812) 677-91-77
