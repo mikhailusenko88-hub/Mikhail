@@ -1065,10 +1065,10 @@ MK.compile = function (ep, lib, audio) {
     // Передние — равномерно по ширине, задние — в просветы между ними (голова видна). MK.STAGE = false — как было (все на одной линии).
     if (MK.STAGE !== false) { const vis = Object.keys(C).filter(id => C[id].vis && !C[id].z);
       if (vis.length >= 3) { const ln = {}; for (const st of sc.steps || []) if (st.say && C[st.who]) ln[st.who] = (ln[st.who] || 0) + 1; for (const id of vis) if (/^барсик$/i.test(((lib.characters[id] || {}).spec || {}).name || '')) ln[id] = (ln[id] || 0) + 3;   /* Барсик — герой сериала: чаще впереди */
-        const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : 1.5;
+        const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : 1.0;
         const F = ord.slice(0, nF).sort((a, b) => C[a].x - C[b].x), B = ord.slice(nF).sort((a, b) => C[a].x - C[b].x);
         // проба 3: задние — по бокам за передней группой («клин»), а не в просветах: из-за перспективы просвет сзади уезжает за голову переднего
-        const FX = nF === 3 ? [.35, .5, .65] : B.length === 1 ? [.38, .62] : [.4, .6], BX = nF === 3 ? [.17, .83, .5] : B.length === 1 ? [.5] : [.22, .78, .5];
+        const FX = nF === 3 ? [.38, .5, .62] : B.length === 1 ? [.4, .6] : [.42, .58], BX = nF === 3 ? [.16, .84, .5] : B.length === 1 ? [.5] : [.2, .8, .5];
         F.forEach((id, i) => { C[id].x = FX[i]; });
         const bx = BX.slice(0, B.length).sort((a, b) => a - b); B.forEach((id, i) => { C[id].z = Z2; C[id].x = bx[i]; }); } }
     for (const cs of sc.cast || []) if (C[cs.who]) cs._x = C[cs.who].x, cs._z = C[cs.who].z;
