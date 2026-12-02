@@ -1,7 +1,5 @@
 # имя | адрес | desktop|mobile | js
 # 30.11.2026 — цена под выбором цвета на телефоне (повтор без знака «или» в js)
 a908m | https://nashdekor.ru/p/a908/?s=304 | mobile | setTimeout(()=>{const b=document.querySelector('aside.buy'), p=b.previousElementSibling;console.error('CHECK buy prev='+(p ? p.className : 'нет')+' top='+Math.round(b.getBoundingClientRect().top+scrollY));window.scrollTo(0,520)},300)
-# 02.12.2026 — где живут страницы после переезда с казахстанского сервера
-dd_https_vadim | https://flagball-arena.duckdns.org/mebel/n9fscxho/ | mobile
-dd_http_vadim | http://flagball-arena.duckdns.org/mebel/n9fscxho/ | mobile
-dd_http8080_vadim | http://flagball-arena.duckdns.org:8080/mebel/n9fscxho/ | mobile
+# 02.12.2026 — проверка страницы-поздравления Ермеку на новом сервере
+ermek39 | http://flagball-arena.duckdns.org:8080/mebel/nctk96yz/ | mobile
