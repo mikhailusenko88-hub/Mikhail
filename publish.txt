@@ -1,2 +1,2 @@
-# 02.12 МСК — обложка k30 на 44c (контрольная группа)
-thumb -SxEYxI4XyM 44 --file=covers/44/cover_k30.jpg
+# 02.12 МСК — проба удаления старых 43e/44b (живые двойники 43f Y2dZtLjoXKI и 44c -SxEYxI4XyM с языками)
+delete --dry 2nH4E0c2NmI gz5bMDIbgiA cROukQDZhDo il7FVpnknt4
