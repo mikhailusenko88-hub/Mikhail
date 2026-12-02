@@ -1,2 +1,2 @@
-# 02.12 МСК — Shorts 43f к Y2dZtLjoXKI
-short 43f 43 2026-12-03T10:30 --again
+# 02.12 МСК — обложка k30 на 43f (контрольная группа)
+thumb Y2dZtLjoXKI 43 --file=covers/43/cover_k30.jpg
