@@ -1,11 +1,11 @@
 # Kim yutadi?  (@kimyutadi_uz)
-Проверено: 2026-12-02 06:54 UTC
+Проверено: 2026-12-02 07:10 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
 - Шапка: 11 подписчиков · 81 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-02 06:36 · 2 просм. · 1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts · TWvYd_GgzZM
+- 2026-12-02 06:36 · 5 просм. · 1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts · TWvYd_GgzZM
 - 2026-12-01 14:40 · 2 просм. · 1000 ta shar! Nexia, Onix, Jiguli… Qaysi mashina yutadi? Какая машина победит? №21 #shorts · FtCOX1TuEsQ
 - 2026-12-01 10:36 · 36 просм. · 1000 ta shar! Samarqand, Qarshi, Guliston… Qaysi shahar yutadi? Какой город победит? №10 #shorts · 5EeRrXCtDXk
 - 2026-12-01 06:37 · 15 просм. · 1000 ta shar! Cobalt, Nexia, Malibu… Qaysi mashina yutadi? Какая машина победит? №20 #shorts · pYzmOUCoHf4
@@ -22,7 +22,7 @@
 - 2026-11-27 10:37 · 734 просм. · 1000 ta shar! Toshkent, Termiz, Jizzax… Qaysi shahar yutadi? Какой город победит? №6 #shorts · YGFaT_Ck99Y
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
-- 2 просмотра · 1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts · TWvYd_GgzZM
+- 5 просмотров · 1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts · TWvYd_GgzZM
 - 2 просмотра · 1000 ta shar! Nexia, Onix, Jiguli… Qaysi mashina yutadi? Какая машина победит? №21 #shorts · FtCOX1TuEsQ
 - 37 просмотров · 1000 ta shar! Samarqand, Qarshi, Guliston… Qaysi shahar yutadi? Какой город победит? №10 #shorts · 5EeRrXCtDXk
 - 15 просмотров · 1000 ta shar! Cobalt, Nexia, Malibu… Qaysi mashina yutadi? Какая машина победит? №20 #shorts · pYzmOUCoHf4

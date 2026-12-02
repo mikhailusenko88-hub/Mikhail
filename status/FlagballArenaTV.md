@@ -1,5 +1,5 @@
 # Flagball Arena  (@FlagballArenaTV)
-Проверено: 2026-12-02 06:54 UTC
+Проверено: 2026-12-02 07:10 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 - Шапка: 31 подписчик · 111 видео
@@ -10,15 +10,15 @@
 - 2026-12-01 11:37 · 188 просм. · Brazil vs Mexico vs Thailand 😱 Who Survives? Country Marble Race #shorts · T8i3GaMX_N4
 - 2026-12-01 03:38 · 1 просм. · Race 1/67: 8 of 24 lose a life 😱 Japan vs Vietnam vs Pakistan #shorts · KbHWg0Nrpb8
 - 2026-11-30 19:47 · 21 просм. · GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race · nyzNyN9CITY
-- 2026-11-30 19:47 · 908 просм. · Race 1/1: 31 of 32 lose a life 😱 Germany vs Philippines vs Egypt #shorts · v9MK4qHwrSU
+- 2026-11-30 19:47 · 910 просм. · Race 1/1: 31 of 32 lose a life 😱 Germany vs Philippines vs Egypt #shorts · v9MK4qHwrSU
 - 2026-11-30 11:38 · 904 просм. · Germany on its LAST life ❤️ Germany vs Ukraine vs Netherlands — Who Survives? #shorts · qi_P-_N4dH0
 - 2026-11-30 03:38 · 216 просм. · Last chance for Germany 😱 Germany vs Pakistan vs Italy | Country Marble Race #shorts · nC6qd5229lU
-- 2026-11-29 19:39 · 982 просм. · Last chance for Brazil 😱 Brazil vs Ukraine vs Netherlands | Country Marble Race #shorts · xPCwdKEIlVY
+- 2026-11-29 19:39 · 983 просм. · Last chance for Brazil 😱 Brazil vs Ukraine vs Netherlands | Country Marble Race #shorts · xPCwdKEIlVY
 - 2026-11-29 11:41 · 65 просм. · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
 - 2026-11-29 11:41 · 1281 просм. · Only 72 countries still alive 🌍 Philippines vs Egypt vs Iran — who drops out? #shorts · qKhKWPdUwug
 - 2026-11-29 08:14 · 1174 просм. · Grand Final TOMORROW 🏆 32 countries, 1 champion — is your country in? #shorts · aklTAf8kfuY
 - 2026-11-29 03:39 · 1070 просм. · Vietnam on its LAST life ❤️ Vietnam vs Thailand vs Algeria — Who Survives? #shorts · ZhJevuKih3A
-- 2026-11-28 19:37 · 1284 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
+- 2026-11-28 19:37 · 1288 просм. · 2 days to the Grand Final ⏳ Brazil vs Philippines vs Egypt — Who Survives? #shorts · se0Oxki2hfs
 - 2026-11-28 12:07 · 463 просм. · Last chance for Pakistan 😱 Pakistan vs Australia vs Romania | Country Marble Race #shorts · LOt21_NQhsc
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
