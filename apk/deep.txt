@@ -1,0 +1,2016 @@
+== sdk
+targetSdkVersion:'36'
+  uses-implied-feature: name='android.hardware.bluetooth' reason='requested android.permission.BLUETOOTH permission, and targetSdkVersion > 4'
+== jadx
+java files: 14719
+== files with rubetek string literals or Build.* checks (app code only)
+com/domonap/data/network/utils/DeviceIdInterceptor.java
+com/domonap/data/repository/DeviceParamsRepositoryImpl.java
+com/domonap/common/base/Constants.java
+com/domonap/common/android/utils/SystemBarsUtilsKt.java
+com/domonap/sdk/user/domain/usecase/UpdateUserProfileUseCaseImpl.java
+com/domonap/sdk/domain/model/enums/DeviceType.java
+com/domonap/sdk/domain/model/enums/DomHeadersType.java
+com/domonap/sdk/domain/repository/DeviceParamsRepository.java
+com/domonap/sdk/domain/usecase/UpdateUserProfileUseCase.java
+com/domonap/sdk/domain/usecase/UpdateUserDeviceTokenUseCase.java
+com/domonap/sdk/auth/domain/usecase/UpdateUserDeviceTokenUseCaseImpl.java
+com/domonap/feature/update/domain/repository/RubetekUpdateRepository.java
+com/domonap/feature/update/data/remote/RubetekUpdateAPI.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$2.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$writeStreamWithResume$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$downloadWithLoopFallback$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$runCatchingWithTimeout$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$defineByteOffset$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$requestAsStream$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$getFileSize$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$writeStreamWithResume$2$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$runCatchingWithTimeout$2$1.java
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$startDownload$1.java
+com/domonap/feature/update/presentation/utils/WakeLockManager.java
+com/domonap/feature/update/presentation/utils/WakeLockManager$wakeRubetekScreen$1.java
+com/domonap/feature/update/presentation/service/CheckUpdateWorker.java
+com/domonap/feature/update/presentation/service/DownloadUpdateService.java
+com/domonap/featuredoors/DoorsListViewModel.java
+com/domonap/featuredoors/DoorsListScreenKt.java
+com/domonap/authorization/AuthorizationFlowKt.java
+com/domonap/authorization/AuthorizationDestinations.java
+com/domonap/authorization/rubetek/RubetekScreenComposablesKt.java
+com/domonap/authorization/rubetek/RubetekLoginScreenGeneralizationKt.java
+com/domonap/authorization/rubetek/RubetekScreenComposablesKt$RubetekLoginScreen$2$1.java
+com/domonap/authorization/rubetek/PanelConfirmationViewModel$confirmAuthorization$1.java
+com/domonap/authorization/rubetek/PanelConfirmationViewModel.java
+com/domonap/authorization/rubetek/RubetekLoginScreenGeneralizationKt$RubetekLoginScreenGeneralization$$inlined$CollectUiEffect$1.java
+== every rubetek/RCP string literal with context
+com/domonap/data/network/utils/DeviceIdInterceptor.java:19:@Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u001
+com/domonap/data/repository/DeviceParamsRepositoryImpl.java:24:@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\
+com/domonap/data/repository/DeviceParamsRepositoryImpl.java:29:    private static final String RUBETEK_PANEL_KEY = "Rubetek";
+com/domonap/common/base/Constants.java:9:@Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\b\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\t\n\u0002\b\u0003\n\
+com/domonap/common/android/utils/SystemBarsUtilsKt.java:23:@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\
+com/domonap/sdk/user/domain/usecase/UpdateUserProfileUseCaseImpl.java:14:@Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u000
+com/domonap/sdk/domain/model/enums/DeviceType.java:9:@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\
+com/domonap/sdk/domain/model/enums/DeviceType.java:16:    public static final DeviceType RUBETEK_PANEL = new DeviceType("RUBETEK_PANEL", 2);
+com/domonap/sdk/domain/model/enums/DomHeadersType.java:9:@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u00
+com/domonap/sdk/domain/model/enums/DomHeadersType.java:14:    public static final DomHeadersType Rubetek = new DomHeadersType("Rubetek", 0);
+com/domonap/sdk/domain/repository/DeviceParamsRepository.java:7:@Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\
+com/domonap/sdk/domain/usecase/UpdateUserProfileUseCase.java:11:@Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u
+com/domonap/sdk/domain/usecase/UpdateUserDeviceTokenUseCase.java:8:@Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\bf\u0018\u00002\u00
+com/domonap/sdk/auth/domain/usecase/UpdateUserDeviceTokenUseCaseImpl.java:13:@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\
+com/domonap/feature/update/domain/repository/RubetekUpdateRepository.java:9:@Metadata(d1 = {"\u00008\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\t
+com/domonap/feature/update/data/remote/RubetekUpdateAPI.java:16:@Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt", l = {
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$2.java:15:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$2", f = "RubetekUp
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$writeStreamWithResume$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt",
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$downloadWithLoopFallback$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.k
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$runCatchingWithTimeout$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt"
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$defineByteOffset$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt", l = 
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$requestAsStream$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt", l = {
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$1.java:15:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$fetchUpdateInfo$info$1", f = "RubetekUp
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$getFileSize$1.java:9:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt", l = {Fact
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$writeStreamWithResume$2$1.java:17:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$writeStreamWithResume$2$1", f = "Rub
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl.java:57:@Metadata(d1 = {"\u0000\u009c\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u00
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl.java:99:    public static final String TAG = "RubetekUpdate";
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl.java:112:    @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl.java:144:                @e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$special$$inlined$map$1$2", f = "RubetekUpdate
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$runCatchingWithTimeout$2$1.java:18:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$runCatchingWithTimeout$2$1", f = "R
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$runCatchingWithTimeout$2$1.java:25:    @e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl$runCatchingWithTimeout$2$1$1", 
+com/domonap/feature/update/data/repository/RubetekUpdateRepositoryImpl$startDownload$1.java:8:@e(c = "com.domonap.feature.update.data.repository.RubetekUpdateRepositoryImpl", f = "RubetekUpdateRepositoryImpl.kt", l = {91
+com/domonap/feature/update/presentation/utils/WakeLockManager.java:18:@Metadata(d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b
+com/domonap/feature/update/presentation/utils/WakeLockManager$wakeRubetekScreen$1.java:17:@e(c = "com.domonap.feature.update.presentation.utils.WakeLockManager$wakeRubetekScreen$1", f = "WakeLockManager.kt", l = {41}, m 
+com/domonap/feature/update/presentation/service/CheckUpdateWorker.java:32:@Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u00
+com/domonap/feature/update/presentation/service/DownloadUpdateService.java:43:@Metadata(d1 = {"\u0000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u00
+com/domonap/featuredoors/DoorsListViewModel.java:27:@Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\
+com/domonap/featuredoors/DoorsListScreenKt.java:54:@Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0
+com/domonap/authorization/AuthorizationFlowKt.java:51:@Metadata(d1 = {"\u0000n\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n
+com/domonap/authorization/AuthorizationDestinations.java:5:@Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0
+com/domonap/authorization/AuthorizationDestinations.java:126:    @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\
+com/domonap/authorization/AuthorizationDestinations.java:133:            super("RubetekLogin", null, 0 == true ? 1 : 0);
+com/domonap/authorization/AuthorizationDestinations.java:145:            return "RubetekLoginScreen";
+com/domonap/authorization/rubetek/RubetekScreenComposablesKt.java:37:@Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\u001a3\u0
+com/domonap/authorization/rubetek/RubetekLoginScreenGeneralizationKt.java:36:@Metadata(d1 = {"\u00002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\
+com/domonap/authorization/rubetek/RubetekScreenComposablesKt$RubetekLoginScreen$2$1.java:15:@e(c = "com.domonap.authorization.rubetek.RubetekScreenComposablesKt$RubetekLoginScreen$2$1", f = "RubetekScreenComposables.kt",
+com/domonap/authorization/rubetek/PanelConfirmationViewModel$confirmAuthorization$1.java:20:@e(c = "com.domonap.authorization.rubetek.PanelConfirmationViewModel$confirmAuthorization$1", f = "PanelConfirmationViewModel.kt
+com/domonap/authorization/rubetek/PanelConfirmationViewModel.java:18:@Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\
+com/domonap/authorization/rubetek/RubetekLoginScreenGeneralizationKt$RubetekLoginScreenGeneralization$$inlined$CollectUiEffect$1.java:26:@e(c = "com.domonap.authorization.rubetek.RubetekLoginScreenGeneralizationKt$Rubete
+com/domonap/authorization/rubetek/RubetekLoginScreenGeneralizationKt$RubetekLoginScreenGeneralization$$inlined$CollectUiEffect$1.java:39:    @e(c = "com.domonap.authorization.rubetek.RubetekLoginScreenGeneralizationKt$Ru
+com/domonap/authorization/AuthorizationActivity.java:41:@Metadata(d1 = {"\u0000x\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002
+com/domonap/app/ui/keys/tabs/KeysViewModel.java:17:@Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u001
+com/domonap/app/ui/main/MainActivity.java:93:@Metadata(d1 = {"\u0000²\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0
+com/domonap/app/ui/notifications/NotificationViewModel.java:12:@Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\
+com/domonap/app/services/push/signalR/SignalRService.java:48:@Metadata(d1 = {"\u0000Ò\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\
+com/domonap/app/services/push/signalR/SignalRService.java:438:            Logger.INSTANCE.logErrorMessage("RUBETEK", "RECEIVED SIGNALR PUSH for RUBETEK");
+com/domonap/app/services/push/signalR/SignalRService$onRubetekUpdateReceive$1.java:17:@e(c = "com.domonap.app.services.push.signalR.SignalRService$onRubetekUpdateReceive$1", f = "SignalRService.kt", l = {}, m = "invokeSu
+com/domonap/app/services/floating/RubetekOverlayButtonService$onCreate$2.java:14:@e(c = "com.domonap.app.services.floating.RubetekOverlayButtonService$onCreate$2", f = "RubetekOverlayButtonService.kt", l = {}, m = "invok
+com/domonap/app/services/floating/RubetekOverlayButtonService.java:33:@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u00
+com/domonap/app/services/floating/RubetekOverlayButtonService.java:36:    private static final String PACKAGE_RUBETEK = "com.rubetek.client.system.launcher";
+com/domonap/app/services/floating/RubetekOverlayButtonService.java:50:    @Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\
+== Build.* usage in app code
+com/domonap/data/repository/DeviceParamsRepositoryImplKt.java:13:        String[] strArr = {Build.MANUFACTURER, Build.BRAND};
+com/domonap/data/repository/DeviceParamsRepositoryImpl.java:77:            String h10 = GsonSafeMapper.INSTANCE.getGson().h(new DeviceInfoModel(System.getProperty(OS_VERSION_PROPERTY), Build.VERSION.RELEASE, Build.DEVICE
+com/domonap/data/repository/DeviceParamsRepositoryImpl.java:127:        return p.S(RUBETEK_PANEL_KEY, new String[]{Build.MANUFACTURER, Build.BRAND}) ? DeviceType.RUBETEK_PANEL : this.activityProvider.getApplication().get
+
+########## isRubetekDevice
+---- ./com/domonap/featuredoors/DoorsListViewModel.java
+package com.domonap.featuredoors;
+
+import android.content.res.Configuration;
+import androidx.compose.runtime.y2;
+import androidx.datastore.preferences.protobuf.e1;
+import androidx.lifecycle.i1;
+import androidx.lifecycle.o1;
+import androidx.lifecycle.s0;
+import com.domonap.common.base.Constants;
+import com.domonap.core.di.provider.MainUiComponents;
+import com.domonap.data.network.DomonapDataSource;
+import com.domonap.domain.models.keys.DoorKeyData;
+import com.domonap.featuredoors.DoorsScreenState;
+import com.domonap.sdk.domain.model.enums.DeviceType;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.domonap.sdk.domain.repository.LocalDataRepo;
+import java.util.List;
+import kotlin.Metadata;
+import pm.d1;
+import pm.z;
+import sm.g1;
+import sm.o0;
+import sm.v0;
+import sm.w0;
+import sm.z0;
+
+@Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0
+/* loaded from: classes.dex */
+public final class DoorsListViewModel extends o1 {
+    public static final int $stable = 8;
+    private final o0 _viewState;
+    private final DomonapDataSource dataSource;
+    private final DeviceParamsRepository deviceParams;
+    private final s0 hasNewNotifications;
+    private final s0 hasResidentOrAdminDoors;
+    private final boolean isRubetekDevice;
+    private d1 loadDoorsJob;
+    private d1 loadNewNotificationsCountJob;
+    private d1 loadNewsJob;
+    private final LocalDataRepo localData;
+    private d1 openRelayByKeyIdJob;
+    private d1 setArticleReadJob;
+    private d1 setKeyWeightJob;
+    private d1 toggleFavoriteJob;
+    private final MainUiComponents uiController;
+    private final g1 viewState;
+
+    @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[DeviceType.values().length];
+            try {
+                iArr[DeviceType.SMARTPHONE.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[DeviceType.TABLET.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[DeviceType.RUBETEK_PANEL.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    public DoorsListViewModel(DomonapDataSource dataSource, LocalDataRepo localData, MainUiComponents uiController, DeviceParamsRepository deviceParams) {
+        kotlin.jvm.internal.l.f(dataSource, "dataSource");
+        kotlin.jvm.internal.l.f(localData, "localData");
+        kotlin.jvm.internal.l.f(uiController, "uiController");
+        kotlin.jvm.internal.l.f(deviceParams, "deviceParams");
+        this.dataSource = dataSource;
+        this.localData = localData;
+        this.uiController = uiController;
+        this.deviceParams = deviceParams;
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+        v0 b10 = w0.b(3, 0, null, 6);
+        this._viewState = b10;
+        this.viewState = w0.v(b10, i1.j(this), z0.a(1), DoorsScreenState.Starting.INSTANCE);
+        Boolean bool = Boolean.FALSE;
+        this.hasNewNotifications = new s0(bool);
+        this.hasResidentOrAdminDoors = new s0(bool);
+    }
+
+---- ./com/domonap/featuredoors/DoorsListScreenKt.java
+import androidx.compose.runtime.z2;
+import androidx.datastore.preferences.protobuf.e1;
+import androidx.lifecycle.f0;
+import androidx.lifecycle.w;
+import com.domonap.common.android.Constants;
+import com.domonap.common.android.compose.theme.ThemeKt;
+import com.domonap.common.android.utils.ToastUtilsKt;
+import com.domonap.domain.from_app_module.domain.entity.ArticleModel;
+import com.domonap.domain.models.keys.DoorKeyData;
+import com.domonap.featuredoors.DoorsScreenState;
+import com.domonap.ui.bar.ActionMode;
+import com.domonap.ui.bar.AppCollapsingTopBarKt;
+import com.domonap.ui.bar.AppToolbarScrollBehavior;
+import com.domonap.ui.bar.AppToolbarScrollBehaviorKt;
+import com.domonap.ui.bar.CollapsingTitle;
+import com.domonap.ui.bar.ToolBarState;
+import com.domonap.ui.bar.ToolBarStateKt;
+import com.domonap.ui.view.AppErrorSnackBarHostKt;
+import com.domonap.ui.view.AvatarWithNotificationsViewKt;
+import com.domonap.ui.view.ComposeViewKt;
+import h4.q0;
+import j4.z;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.UUID;
+import k4.o0;
+import kotlin.Metadata;
+import org.linphone.mediastream.Factory;
+import org.threeten.bp.OffsetDateTime;
+import q3.d0;
+import r2.a5;
+import r2.j4;
+import r2.t0;
+import r2.v0;
+import r2.y3;
+import t1.f1;
+import t1.q1;
+import t1.r;
+import w1.y;
+
+@Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000
+/* loaded from: classes.dex */
+public final class DoorsListScreenKt {
+
+    @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[w.values().length];
+            try {
+                iArr[w.ON_START.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[w.ON_RESUME.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    /* renamed from: DoorsListScreen-oOL1zTw, reason: not valid java name */
+    public static final void m251DoorsListScreenoOL1zTw(final y2 viewState, final rj.a loadDoors, final rj.a loadNewNotificationsCount, final rj.a loadNews, final rj.a goSettings, final y2 getAvatarSt
+        int i13;
+        int i14;
+        int i15;
+        float f6;
+        rj.k kVar;
+        int i16;
+        v vVar;
+        kotlin.jvm.internal.l.f(viewState, "viewState");
+        kotlin.jvm.internal.l.f(loadDoors, "loadDoors");
+        kotlin.jvm.internal.l.f(loadNewNotificationsCount, "loadNewNotificationsCount");
+        kotlin.jvm.internal.l.f(loadNews, "loadNews");
+        kotlin.jvm.internal.l.f(goSettings, "goSettings");
+        kotlin.jvm.internal.l.f(getAvatarState, "getAvatarState");
+        kotlin.jvm.internal.l.f(getHasNewNotificationsState, "getHasNewNotificationsState");
+        kotlin.jvm.internal.l.f(goArticleDetail, "goArticleDetail");
+        kotlin.jvm.internal.l.f(goNews, "goNews");
+        kotlin.jvm.internal.l.f(setArticleRead, "setArticleRead");
+        kotlin.jvm.internal.l.f(computeStoriesSize, "computeStoriesSize");
+        kotlin.jvm.internal.l.f(setKeyWeight, "setKeyWeight");
+        kotlin.jvm.internal.l.f(goToKeyDetail, "goToKeyDetail");
+        kotlin.jvm.internal.l.f(openRelayByKeyId, "openRelayByKeyId");
+        kotlin.jvm.internal.l.f(toggleFavorite, "toggleFavorite");
+        kotlin.jvm.internal.l.f(goKeys, "goKeys");
+        kotlin.jvm.internal.l.f(hasResidentOrAdminDoorsState, "hasResidentOrAdminDoorsState");
+        kotlin.jvm.internal.l.f(goKeyActivation, "goKeyActivation");
+        kotlin.jvm.internal.l.f(goSendInvitation, "goSendInvitation");
+        v vVar2 = (v) pVar;
+        vVar2.a0(-1881648477);
+        if ((i10 & 6) == 0) {
+            i13 = i10 | (vVar2.f(viewState) ? 4 : 2);
+        } else {
+            i13 = i10;
+        }
+        if ((i10 & 48) == 0) {
+            i13 |= vVar2.h(loadDoors) ? 32 : 16;
+        }
+        int i17 = i10 & 384;
+---- ./com/domonap/app/ui/keys/tabs/KeysViewModel.java
+package com.domonap.app.ui.keys.tabs;
+
+import androidx.lifecycle.i1;
+import androidx.lifecycle.n0;
+import androidx.lifecycle.o1;
+import androidx.lifecycle.s0;
+import com.domonap.common.base.Constants;
+import com.domonap.data.datasource.repositories.KeyRepository;
+import com.domonap.domain.enums.KeysType;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import pm.d1;
+import pm.z;
+import sm.i;
+
+@Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u
+/* loaded from: classes.dex */
+public final class KeysViewModel extends o1 {
+    public static final int $stable = 8;
+    private d1 changeKeyNameJob;
+    private s0 currentKeysType;
+    private n0 hasActiveKeys;
+    private n0 hasFavoritKeys;
+    private n0 hasPendingKeys;
+    private final n0 hasResidentOrAdminKeys;
+    private final n0 hasSentKeys;
+    private final boolean isRubetekDevice;
+    private boolean isSearching;
+    private i keysResult;
+    private String lastQuery;
+    private final KeyRepository repository;
+
+    public KeysViewModel(KeyRepository repository, DeviceParamsRepository deviceParams) {
+        l.f(repository, "repository");
+        l.f(deviceParams, "deviceParams");
+        this.repository = repository;
+        this.currentKeysType = new s0(KeysType.Active);
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+        this.hasSentKeys = repository.hasSentKeys();
+        this.hasResidentOrAdminKeys = repository.hasResidentOrAdminKeys();
+        this.hasFavoritKeys = repository.hasFavoritKeys();
+        this.hasActiveKeys = repository.hasActiveKeys();
+        this.hasPendingKeys = repository.hasPendingKeys();
+    }
+
+    public final void changeKeyName(String keyId, String newName) {
+        l.f(keyId, "keyId");
+        l.f(newName, "newName");
+        d1 d1Var = this.changeKeyNameJob;
+        if (d1Var == null || !d1Var.a()) {
+            this.changeKeyNameJob = z.y(i1.j(this), null, null, new KeysViewModel$changeKeyName$1(this, keyId, newName, null), 3);
+        }
+    }
+
+    public final d1 getChangeKeyNameJob() {
+        return this.changeKeyNameJob;
+    }
+
+    public final s0 getCurrentKeysType() {
+        return this.currentKeysType;
+    }
+
+    public final n0 getHasActiveKeys() {
+        return this.hasActiveKeys;
+    }
+
+    public final n0 getHasFavoritKeys() {
+        return this.hasFavoritKeys;
+    }
+
+    public final n0 getHasPendingKeys() {
+        return this.hasPendingKeys;
+    }
+
+    public final n0 getHasResidentOrAdminKeys() {
+        return this.hasResidentOrAdminKeys;
+---- ./com/domonap/app/ui/notifications/NotificationViewModel.java
+package com.domonap.app.ui.notifications;
+
+import androidx.lifecycle.i1;
+import androidx.lifecycle.o1;
+import com.domonap.data.datasource.repositories.NotificationRepository;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import na.x;
+import sm.i;
+
+@Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u
+/* loaded from: classes.dex */
+public final class NotificationViewModel extends o1 {
+    public static final int $stable = 8;
+    private final boolean isRubetekDevice;
+    private final NotificationRepository noticeRepo;
+
+    public NotificationViewModel(NotificationRepository noticeRepo, DeviceParamsRepository deviceParams) {
+        l.f(noticeRepo, "noticeRepo");
+        l.f(deviceParams, "deviceParams");
+        this.noticeRepo = noticeRepo;
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+    }
+
+    public final void deleteAllNotification() {
+        this.noticeRepo.deleteAllNotification();
+    }
+
+    public final void deleteNotification(String id2) {
+        l.f(id2, "id");
+        this.noticeRepo.deleteNotification(id2);
+    }
+
+    public final i getNotifications(String search) {
+        return x.b(this.noticeRepo.getNotifications(search), i1.j(this));
+    }
+
+    /* renamed from: isRubetekDevice, reason: from getter */
+    public final boolean getIsRubetekDevice() {
+        return this.isRubetekDevice;
+    }
+
+    public final void markAllAsReadNotification() {
+        this.noticeRepo.markAllAsReadNotification();
+    }
+
+    public final void markAsReadNotification(String id2) {
+        l.f(id2, "id");
+        this.noticeRepo.markAsReadNotification(id2);
+    }
+}
+
+########## isAlmostRubetekDeviceType
+---- ./com/domonap/data/repository/DeviceParamsRepositoryImpl.java
+package com.domonap.data.repository;
+
+import android.os.Build;
+import androidx.datastore.preferences.protobuf.e1;
+import com.domonap.common.android.provider.ContextProvider;
+import com.domonap.domain.models.DeviceInfoModel;
+import com.domonap.sdk.domain.model.enums.BaseUrlVariant;
+import com.domonap.sdk.domain.model.enums.DeviceType;
+import com.domonap.sdk.domain.repository.DeviceCoreServicesRepository;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.domonap.sdk.domain.repository.DeviceUniquesRepository;
+import com.domonap.sdk.domain.usecase.BaseUrlUseCase;
+import com.domonap.sdk.domain.usecase.GetBuildConfig;
+import com.domonap.sdk.network.common.GsonSafeMapper;
+import com.domonap.sdk.network.common.Logger;
+import ej.p;
+import kotlin.Metadata;
+import kotlin.Result;
+import kotlin.jvm.internal.l;
+import sm.i1;
+import sm.p0;
+import sm.w0;
+
+@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u
+/* loaded from: classes.dex */
+public final class DeviceParamsRepositoryImpl implements DeviceParamsRepository {
+    private static final int MIN_TABLET_DP = 600;
+    private static final String OS_VERSION_PROPERTY = "os.version";
+    private static final String RUBETEK_PANEL_KEY = "Rubetek";
+    private final ContextProvider activityProvider;
+    private final GetBuildConfig buildConfig;
+    private final p0 deviceInfoString;
+    private final DeviceUniquesRepository deviceUniques;
+    private final BaseUrlUseCase getBaseUrlUseCase;
+    private final DeviceCoreServicesRepository pushCores;
+
+    @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[DeviceType.values().length];
+            try {
+                iArr[DeviceType.SMARTPHONE.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[DeviceType.TABLET.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[DeviceType.RUBETEK_PANEL.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    public DeviceParamsRepositoryImpl(ContextProvider activityProvider, GetBuildConfig buildConfig, BaseUrlUseCase getBaseUrlUseCase, DeviceCoreServicesRepository pushCores, DeviceUniquesRepository de
+        l.f(activityProvider, "activityProvider");
+        l.f(buildConfig, "buildConfig");
+        l.f(getBaseUrlUseCase, "getBaseUrlUseCase");
+        l.f(pushCores, "pushCores");
+        l.f(deviceUniques, "deviceUniques");
+        this.activityProvider = activityProvider;
+        this.buildConfig = buildConfig;
+        this.getBaseUrlUseCase = getBaseUrlUseCase;
+        this.pushCores = pushCores;
+        this.deviceUniques = deviceUniques;
+        this.deviceInfoString = w0.c(null);
+    }
+
+    private final String buildDeviceInfoString() {
+        Object m323constructorimpl;
+        GsonSafeMapper gsonSafeMapper = GsonSafeMapper.INSTANCE;
+        try {
+            String h10 = GsonSafeMapper.INSTANCE.getGson().h(new DeviceInfoModel(System.getProperty(OS_VERSION_PROPERTY), Build.VERSION.RELEASE, Build.DEVICE, Build.MODEL, Build.PRODUCT, Build.BRAND, 
+            if (h10 == null) {
+                h10 = "";
+            }
+            m323constructorimpl = Result.m323constructorimpl(h10);
+        } catch (Throwable th2) {
+            m323constructorimpl = Result.m323constructorimpl(com.bumptech.glide.f.o(th2));
+        }
+---- ./com/domonap/common/android/utils/SystemBarsUtilsKt.java
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:7:0x0018, code lost:
+    
+        r2 = r2.getWindowInsetsController();
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static final void hideSystemBarsStatic(j0 j0Var) {
+        Window window;
+        View decorView;
+        Window window2;
+        WindowInsetsController windowInsetsController;
+        l.f(j0Var, "<this>");
+        if (isRubetek()) {
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= 30) {
+            View dialogView = j0Var.getDialogView();
+            if (dialogView == null || windowInsetsController == null) {
+                return;
+            }
+            windowInsetsController.setSystemBarsBehavior(2);
+            windowInsetsController.hide(519);
+            return;
+        }
+        FragmentActivity activity = j0Var.getActivity();
+        if (activity != null && (window2 = activity.getWindow()) != null) {
+            window2.addFlags(Factory.DEVICE_USE_ANDROID_CAMCORDER);
+        }
+        FragmentActivity activity2 = j0Var.getActivity();
+        if (activity2 == null || (window = activity2.getWindow()) == null || (decorView = window.getDecorView()) == null) {
+            return;
+        }
+        decorView.setSystemUiVisibility(4871);
+    }
+
+    private static final boolean isRubetek() {
+        return isRubetek$lambda$0(i0.f.D(DeviceParamsRepository.class)).isAlmostRubetekDeviceType();
+    }
+
+    private static final DeviceParamsRepository isRubetek$lambda$0(dj.g gVar) {
+        return (DeviceParamsRepository) gVar.getValue();
+    }
+
+    public static final void showSystemBarsStatic(j0 j0Var) {
+        Window window;
+        View decorView;
+        Window window2;
+        l.f(j0Var, "<this>");
+        if (isRubetek()) {
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= 30) {
+            View dialogView = j0Var.getDialogView();
+            WindowInsetsController windowInsetsController = dialogView != null ? dialogView.getWindowInsetsController() : null;
+            if (windowInsetsController != null) {
+                windowInsetsController.show(519);
+            }
+        } else {
+            FragmentActivity activity = j0Var.getActivity();
+            if (activity != null && (window2 = activity.getWindow()) != null) {
+                window2.clearFlags(Factory.DEVICE_USE_ANDROID_CAMCORDER);
+            }
+            FragmentActivity activity2 = j0Var.getActivity();
+            if (activity2 != null && (window = activity2.getWindow()) != null && (decorView = window.getDecorView()) != null) {
+                decorView.setSystemUiVisibility(0);
+            }
+        }
+        FragmentActivity activity3 = j0Var.getActivity();
+        if (activity3 != null) {
+            updateSystemBarsForTheme(activity3);
+        }
+    }
+
+    public static final void updateSystemBarsForTheme(Activity activity) {
+        l.f(activity, "<this>");
+        boolean isNightMode = ContextExtKt.isNightMode(activity);
+        int color = MaterialColors.getColor(activity, R.attr.colorSurface, 0);
+        int color2 = MaterialColors.getColor(activity, R.attr.colorSurface, 0);
+        activity.getWindow().setStatusBarColor(color);
+        activity.getWindow().setNavigationBarColor(color2);
+        Window window = activity.getWindow();
+        a0.a aVar = new a0.a(activity.getWindow().getDecorView());
+        int i10 = Build.VERSION.SDK_INT;
+        o0 x2Var = i10 >= 35 ? new x2(window, aVar) : i10 >= 30 ? new w2(window, aVar) : i10 >= 26 ? new v2(window, aVar) : new u2(window, aVar);
+        boolean z5 = !isNightMode;
+        x2Var.I(z5);
+        x2Var.H(z5);
+    }
+}
+---- ./com/domonap/sdk/domain/repository/DeviceParamsRepository.java
+package com.domonap.sdk.domain.repository;
+
+import com.domonap.sdk.domain.model.enums.DeviceType;
+import dj.a;
+import kotlin.Metadata;
+
+@Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\bf\u0018\u00002\u0
+/* loaded from: classes.dex */
+public interface DeviceParamsRepository {
+    int getDefScreenOrientation();
+
+    String getDeviceInfoString();
+
+    DeviceType getDeviceType();
+
+    @a
+    boolean isAlmostRubetekDeviceType();
+}
+---- ./com/domonap/sdk/network/ui/SleepTimerActivity.java
+        if (view2 != null) {
+            view2.setOnTouchListener(new View.OnTouchListener() { // from class: com.domonap.sdk.network.ui.a
+                @Override // android.view.View.OnTouchListener
+                public final boolean onTouch(View view3, MotionEvent motionEvent) {
+                    boolean onCreate$lambda$0$1;
+                    onCreate$lambda$0$1 = SleepTimerActivity.onCreate$lambda$0$1(SleepTimerActivity.this, view3, motionEvent);
+                    return onCreate$lambda$0$1;
+                }
+            });
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final boolean onCreate$lambda$0$1(SleepTimerActivity sleepTimerActivity, View view, MotionEvent motionEvent) {
+        SleepTimerApplication.Companion companion = SleepTimerApplication.INSTANCE;
+        Application application = sleepTimerActivity.getApplication();
+        l.e(application, "getApplication(...)");
+        companion.notifyUserActivity(application);
+        return view.isFocusable();
+    }
+
+    private final void setScreenBrightness(float brightness) {
+        WindowManager.LayoutParams attributes = getWindow().getAttributes();
+        attributes.screenBrightness = brightness;
+        getWindow().setAttributes(attributes);
+    }
+
+    @Override // android.app.Activity, android.view.Window.Callback
+    public boolean dispatchTouchEvent(MotionEvent ev) {
+        SleepTimerApplication.Companion companion = SleepTimerApplication.INSTANCE;
+        Application application = getApplication();
+        l.e(application, "getApplication(...)");
+        companion.notifyUserActivity(application);
+        return super.dispatchTouchEvent(ev);
+    }
+
+    @Override // androidx.fragment.app.FragmentActivity, androidx.activity.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        this.initialBrightness = getWindow().getAttributes().screenBrightness;
+        if (getDeviceParams().isAlmostRubetekDeviceType()) {
+            getWindow().getDecorView().post(new p(14, this));
+        }
+    }
+
+    @Override // androidx.appcompat.app.AppCompatActivity, androidx.fragment.app.FragmentActivity, android.app.Activity
+    public void onDestroy() {
+        super.onDestroy();
+        turnOffScreen();
+        this.blackOverlay = null;
+    }
+
+    public final w turnOffScreen() {
+        View view = this.blackOverlay;
+        if (view == null) {
+            return null;
+        }
+        setScreenBrightness(0.0f);
+        if (view.getVisibility() != 0) {
+            view.setVisibility(0);
+            view.setClickable(true);
+            view.setFocusable(true);
+        }
+        return w.f10916a;
+    }
+
+    public final w turnOnScreen() {
+        View view = this.blackOverlay;
+        if (view == null) {
+            return null;
+        }
+        setScreenBrightness(this.initialBrightness);
+        if (view.getVisibility() == 0) {
+            view.setVisibility(8);
+            view.setClickable(false);
+            view.setFocusable(false);
+        }
+        return w.f10916a;
+    }
+}
+---- ./com/domonap/sdk/network/ui/IdleScreenManager.java
+import kotlin.jvm.internal.l;
+import na.h2;
+import pm.d1;
+import pm.k0;
+import pm.v1;
+import pm.x;
+import pm.z;
+import sm.i;
+import sm.o0;
+import sm.w0;
+import um.n;
+import wm.e;
+
+@Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u00
+/* loaded from: classes.dex */
+public final class IdleScreenManager {
+    public static final long DEF_SLEEP_DELAY_MILLIS = 900000;
+    private final DeviceParamsRepository deviceParams;
+    private final long idleTimeoutMillis;
+    private final x scope;
+    private final SleepTimerApplication sleepTimer;
+    private final o0 userActivityFlow;
+
+    public IdleScreenManager(SleepTimerApplication sleepTimer, DeviceParamsRepository deviceParams, long j10) {
+        l.f(sleepTimer, "sleepTimer");
+        l.f(deviceParams, "deviceParams");
+        this.sleepTimer = sleepTimer;
+        this.deviceParams = deviceParams;
+        this.idleTimeoutMillis = j10;
+        v1 e10 = z.e();
+        e eVar = k0.f27430a;
+        this.scope = z.c(f.P(e10, n.f33621a));
+        this.userActivityFlow = w0.b(0, 1, null, 5);
+    }
+
+    public final d1 notifyUserActivity() {
+        return z.y(this.scope, null, null, new IdleScreenManager$notifyUserActivity$1(this, null), 3);
+    }
+
+    public final void start() {
+        if (this.deviceParams.isAlmostRubetekDeviceType()) {
+            androidx.room.n nVar = new androidx.room.n(new h2(new IdleScreenManager$start$1(null), this.userActivityFlow), new IdleScreenManager$start$2(this, null), 5);
+            long j10 = this.idleTimeoutMillis;
+            i iVar = nVar;
+            if (j10 < 0) {
+                throw new IllegalArgumentException("Debounce timeout should not be negative");
+            }
+            if (j10 != 0) {
+                iVar = new fc.f(6, new sm.n(new b(j10, 3), nVar, null));
+            }
+            w0.s(new androidx.room.n(iVar, new IdleScreenManager$start$3(this, null), 5), this.scope);
+        }
+    }
+
+    public final void stop() {
+        z.i(this.scope, null);
+    }
+
+    public /* synthetic */ IdleScreenManager(SleepTimerApplication sleepTimerApplication, DeviceParamsRepository deviceParamsRepository, long j10, int i10, kotlin.jvm.internal.f fVar) {
+        this(sleepTimerApplication, deviceParamsRepository, (i10 & 4) != 0 ? DEF_SLEEP_DELAY_MILLIS : j10);
+    }
+}
+---- ./com/domonap/feature/permissions/PermissionsViewModel.java
+import pm.z;
+import sm.b1;
+import sm.g1;
+import sm.i;
+import sm.i1;
+import sm.j;
+import sm.o0;
+import sm.p0;
+import sm.q0;
+import sm.s0;
+import sm.v0;
+import sm.w0;
+import sm.z0;
+
+@Metadata(d1 = {"\u0000~\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u
+/* loaded from: classes.dex */
+public final class PermissionsViewModel extends o1 {
+    public static final int $stable = 8;
+    private final o0 _viewEffect;
+    private final p0 _viewState;
+    private final CheckPermissionsUseCase checkSelfPermissionsUC;
+    private boolean initialNavBarVisible;
+    private final boolean isAllPermissionRequired;
+    private d1 navigateJob;
+    private final OnPermissionsResponseUseCase onPermissionsStateUC;
+    private final i repoEffect;
+    private final MainUiComponents uiController;
+    private final s0 viewEffect;
+    private final g1 viewState;
+
+    public PermissionsViewModel(GetPermissionsStateUseCase getPermissionsStateUC, CheckPermissionsUseCase checkSelfPermissionsUC, OnPermissionsResponseUseCase onPermissionsStateUC, MainUiComponents ui
+        l.f(getPermissionsStateUC, "getPermissionsStateUC");
+        l.f(checkSelfPermissionsUC, "checkSelfPermissionsUC");
+        l.f(onPermissionsStateUC, "onPermissionsStateUC");
+        l.f(uiController, "uiController");
+        l.f(deviceParams, "deviceParams");
+        this.checkSelfPermissionsUC = checkSelfPermissionsUC;
+        this.onPermissionsStateUC = onPermissionsStateUC;
+        this.uiController = uiController;
+        this.initialNavBarVisible = ((ViewState) uiController.getViewState().getValue()).isBottomBarVisible();
+        this.isAllPermissionRequired = deviceParams.isAlmostRubetekDeviceType();
+        i1 c10 = w0.c(PermissionsUiStateKt.getInitialState());
+        this._viewState = c10;
+        final g1 state = getPermissionsStateUC.state();
+        final i iVar = new i() { // from class: com.domonap.feature.permissions.PermissionsViewModel$special$$inlined$map$1
+
+            @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+            /* renamed from: com.domonap.feature.permissions.PermissionsViewModel$special$$inlined$map$1$2, reason: invalid class name */
+            public static final class AnonymousClass2<T> implements j {
+                final /* synthetic */ j $this_unsafeFlow;
+
+                @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+                @jj.e(c = "com.domonap.feature.permissions.PermissionsViewModel$special$$inlined$map$1$2", f = "PermissionsViewModel.kt", l = {50}, m = "emit", v = 1)
+                /* renamed from: com.domonap.feature.permissions.PermissionsViewModel$special$$inlined$map$1$2$1, reason: invalid class name */
+                public static final class AnonymousClass1 extends jj.c {
+                    int I$0;
+                    Object L$0;
+                    Object L$1;
+                    Object L$2;
+                    Object L$3;
+                    int label;
+                    /* synthetic */ Object result;
+
+                    public AnonymousClass1(hj.c cVar) {
+                        super(cVar);
+                    }
+
+                    @Override // jj.a
+                    public final Object invokeSuspend(Object obj) {
+                        this.result = obj;
+                        this.label |= Integer.MIN_VALUE;
+                        return AnonymousClass2.this.emit(null, this);
+                    }
+                }
+
+                public AnonymousClass2(j jVar) {
+                    this.$this_unsafeFlow = jVar;
+                }
+
+                /* JADX WARN: Removed duplicated region for block: B:15:0x0037  */
+                /* JADX WARN: Removed duplicated region for block: B:8:0x0021  */
+                @Override // sm.j
+                /*
+                    Code decompiled incorrectly, please refer to instructions dump.
+                */
+                public final Object emit(Object obj, hj.c cVar) {
+                    AnonymousClass1 anonymousClass1;
+                    int i10;
+                    if (cVar instanceof AnonymousClass1) {
+                        anonymousClass1 = (AnonymousClass1) cVar;
+                        int i11 = anonymousClass1.label;
+                        if ((i11 & Integer.MIN_VALUE) != 0) {
+                            anonymousClass1.label = i11 - Integer.MIN_VALUE;
+                            Object obj2 = anonymousClass1.result;
+                            ij.a aVar = ij.a.f15993a;
+                            i10 = anonymousClass1.label;
+                            if (i10 != 0) {
+                                com.bumptech.glide.f.X(obj2);
+                                j jVar = this.$this_unsafeFlow;
+                                LinkedHashMap linkedHashMap = new LinkedHashMap();
+                                for (Map.Entry entry : ((Map) obj).entrySet()) {
+
+########## getDeviceManufacturer
+---- ./org/webrtc/voiceengine/BuildInfo.java
+package org.webrtc.voiceengine;
+
+import android.os.Build;
+
+/* loaded from: classes2.dex */
+public final class BuildInfo {
+    public static String getAndroidBuildId() {
+        return Build.ID;
+    }
+
+    public static String getBrand() {
+        return Build.BRAND;
+    }
+
+    public static String getBuildRelease() {
+        return Build.VERSION.RELEASE;
+    }
+
+    public static String getBuildType() {
+        return Build.TYPE;
+    }
+
+    public static String getDevice() {
+        return Build.DEVICE;
+    }
+
+    public static String getDeviceManufacturer() {
+        return Build.MANUFACTURER;
+    }
+
+    public static String getDeviceModel() {
+        return Build.MODEL;
+    }
+
+    public static String getProduct() {
+        return Build.PRODUCT;
+    }
+
+    public static int getSdkVersion() {
+        return Build.VERSION.SDK_INT;
+    }
+}
+
+########## isRubetek
+---- ./com/domonap/data/network/utils/DeviceIdInterceptor.java
+package com.domonap.data.network.utils;
+
+import com.domonap.common.base.Constants;
+import com.domonap.sdk.domain.model.enums.DomHeadersType;
+import com.domonap.sdk.domain.repository.DeviceCoreServicesRepository;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.domonap.sdk.domain.repository.DeviceUniquesRepository;
+import com.domonap.sdk.domain.usecase.DomPlatformTypeUseCase;
+import en.g0;
+import en.h0;
+import en.n0;
+import en.y;
+import en.z;
+import java.io.IOException;
+import jn.g;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+
+@Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u
+/* loaded from: classes.dex */
+public final class DeviceIdInterceptor implements z {
+    private static final String HEADER_CLIENT = "dom-app";
+    private static final String HEADER_CLIENT_RUBETEK_VALUE = "panel;";
+    private static final String HEADER_CLIENT_VALUE = "mobile;";
+    private static final String HEADER_DEVICE_INFO = "device-info";
+    private static final String HEADER_INSTANCE_ID = "instanceId";
+    private static final String HEADER_PLATFORM = "dom-platform";
+    private static final String HEADER_PLATFORM_RUBETEK_VALUE = "panel;";
+    private final DeviceCoreServicesRepository deviceCoresRepo;
+    private final DeviceUniquesRepository deviceIdsRepo;
+    private final DeviceParamsRepository deviceParams;
+    private final DomPlatformTypeUseCase domPlatformTypeUseCase;
+
+    public DeviceIdInterceptor(DeviceUniquesRepository deviceIdsRepo, DeviceCoreServicesRepository deviceCoresRepo, DeviceParamsRepository deviceParams, DomPlatformTypeUseCase domPlatformTypeUseCase) 
+        l.f(deviceIdsRepo, "deviceIdsRepo");
+        l.f(deviceCoresRepo, "deviceCoresRepo");
+        l.f(deviceParams, "deviceParams");
+        l.f(domPlatformTypeUseCase, "domPlatformTypeUseCase");
+        this.deviceIdsRepo = deviceIdsRepo;
+        this.deviceCoresRepo = deviceCoresRepo;
+        this.deviceParams = deviceParams;
+        this.domPlatformTypeUseCase = domPlatformTypeUseCase;
+    }
+
+    private final String getInstanceId() {
+        return this.deviceIdsRepo.getDeviceId();
+    }
+
+    private final String getPlatform() {
+        return this.deviceCoresRepo.getLastPushService().name();
+    }
+
+    private final boolean isRubetekRequest(h0 h0Var) {
+        return h0Var.f12409a.f12541f.contains("ConfirmAuthorizationCode") || (this.domPlatformTypeUseCase.get() == DomHeadersType.Rubetek);
+    }
+
+    private final g0 regularDomHeaders(g0 g0Var) {
+        g0Var.c(HEADER_CLIENT, HEADER_CLIENT_VALUE);
+        g0Var.c(HEADER_PLATFORM, getPlatform() + Constants.SEMICOLON);
+        return g0Var;
+    }
+
+    private final g0 rubetekDomHeaders(g0 g0Var) {
+        g0Var.c(HEADER_PLATFORM, "panel;");
+        g0Var.c(HEADER_CLIENT, "panel;");
+        return g0Var;
+    }
+
+    @Override // en.z
+    public n0 intercept(y chain) throws IOException {
+        l.f(chain, "chain");
+        g gVar = (g) chain;
+        h0 h0Var = (h0) gVar.f21292i;
+        g0 b10 = h0Var.b();
+        g0 rubetekDomHeaders = isRubetekRequest(h0Var) ? rubetekDomHeaders(b10) : regularDomHeaders(b10);
+        rubetekDomHeaders.c(HEADER_INSTANCE_ID, getInstanceId());
+        rubetekDomHeaders.c(HEADER_DEVICE_INFO, this.deviceParams.getDeviceInfoString());
+        return gVar.f(new h0(rubetekDomHeaders));
+    }
+---- ./com/domonap/common/android/utils/SystemBarsUtilsKt.java
+package com.domonap.common.android.utils;
+
+import android.app.Activity;
+import android.os.Build;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowInsetsController;
+import androidx.core.view.u2;
+import androidx.core.view.v2;
+import androidx.core.view.w2;
+import androidx.core.view.x2;
+import androidx.fragment.app.FragmentActivity;
+import androidx.fragment.app.j0;
+import androidx.room.o0;
+import com.domonap.common.android.extensions.ContextExtKt;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.google.android.material.R;
+import com.google.android.material.color.MaterialColors;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import org.linphone.mediastream.Factory;
+
+@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\u001a\u0011
+/* loaded from: classes.dex */
+public final class SystemBarsUtilsKt {
+    public static final void disableSystemBarsForRubetek(Activity activity) {
+        l.f(activity, "<this>");
+        if (isRubetek()) {
+            a.a.P(activity.getWindow(), false);
+            Window window = activity.getWindow();
+            a0.a aVar = new a0.a(activity.getWindow().getDecorView());
+            int i10 = Build.VERSION.SDK_INT;
+            o0 x2Var = i10 >= 35 ? new x2(window, aVar) : i10 >= 30 ? new w2(window, aVar) : i10 >= 26 ? new v2(window, aVar) : new u2(window, aVar);
+            x2Var.M();
+            x2Var.z(519);
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:7:0x0018, code lost:
+    
+        r2 = r2.getWindowInsetsController();
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static final void hideSystemBarsStatic(j0 j0Var) {
+        Window window;
+        View decorView;
+        Window window2;
+        WindowInsetsController windowInsetsController;
+        l.f(j0Var, "<this>");
+        if (isRubetek()) {
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= 30) {
+            View dialogView = j0Var.getDialogView();
+            if (dialogView == null || windowInsetsController == null) {
+                return;
+            }
+            windowInsetsController.setSystemBarsBehavior(2);
+            windowInsetsController.hide(519);
+            return;
+        }
+        FragmentActivity activity = j0Var.getActivity();
+        if (activity != null && (window2 = activity.getWindow()) != null) {
+            window2.addFlags(Factory.DEVICE_USE_ANDROID_CAMCORDER);
+        }
+        FragmentActivity activity2 = j0Var.getActivity();
+        if (activity2 == null || (window = activity2.getWindow()) == null || (decorView = window.getDecorView()) == null) {
+            return;
+        }
+        decorView.setSystemUiVisibility(4871);
+    }
+
+    private static final boolean isRubetek() {
+        return isRubetek$lambda$0(i0.f.D(DeviceParamsRepository.class)).isAlmostRubetekDeviceType();
+    }
+
+    private static final DeviceParamsRepository isRubetek$lambda$0(dj.g gVar) {
+        return (DeviceParamsRepository) gVar.getValue();
+    }
+
+    public static final void showSystemBarsStatic(j0 j0Var) {
+---- ./com/domonap/featuredoors/DoorsListViewModel.java
+package com.domonap.featuredoors;
+
+import android.content.res.Configuration;
+import androidx.compose.runtime.y2;
+import androidx.datastore.preferences.protobuf.e1;
+import androidx.lifecycle.i1;
+import androidx.lifecycle.o1;
+import androidx.lifecycle.s0;
+import com.domonap.common.base.Constants;
+import com.domonap.core.di.provider.MainUiComponents;
+import com.domonap.data.network.DomonapDataSource;
+import com.domonap.domain.models.keys.DoorKeyData;
+import com.domonap.featuredoors.DoorsScreenState;
+import com.domonap.sdk.domain.model.enums.DeviceType;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.domonap.sdk.domain.repository.LocalDataRepo;
+import java.util.List;
+import kotlin.Metadata;
+import pm.d1;
+import pm.z;
+import sm.g1;
+import sm.o0;
+import sm.v0;
+import sm.w0;
+import sm.z0;
+
+@Metadata(d1 = {"\u0000\u0082\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0
+/* loaded from: classes.dex */
+public final class DoorsListViewModel extends o1 {
+    public static final int $stable = 8;
+    private final o0 _viewState;
+    private final DomonapDataSource dataSource;
+    private final DeviceParamsRepository deviceParams;
+    private final s0 hasNewNotifications;
+    private final s0 hasResidentOrAdminDoors;
+    private final boolean isRubetekDevice;
+    private d1 loadDoorsJob;
+    private d1 loadNewNotificationsCountJob;
+    private d1 loadNewsJob;
+    private final LocalDataRepo localData;
+    private d1 openRelayByKeyIdJob;
+    private d1 setArticleReadJob;
+    private d1 setKeyWeightJob;
+    private d1 toggleFavoriteJob;
+    private final MainUiComponents uiController;
+    private final g1 viewState;
+
+    @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[DeviceType.values().length];
+            try {
+                iArr[DeviceType.SMARTPHONE.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[DeviceType.TABLET.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[DeviceType.RUBETEK_PANEL.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    public DoorsListViewModel(DomonapDataSource dataSource, LocalDataRepo localData, MainUiComponents uiController, DeviceParamsRepository deviceParams) {
+        kotlin.jvm.internal.l.f(dataSource, "dataSource");
+        kotlin.jvm.internal.l.f(localData, "localData");
+        kotlin.jvm.internal.l.f(uiController, "uiController");
+        kotlin.jvm.internal.l.f(deviceParams, "deviceParams");
+        this.dataSource = dataSource;
+        this.localData = localData;
+        this.uiController = uiController;
+        this.deviceParams = deviceParams;
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+        v0 b10 = w0.b(3, 0, null, 6);
+        this._viewState = b10;
+        this.viewState = w0.v(b10, i1.j(this), z0.a(1), DoorsScreenState.Starting.INSTANCE);
+        Boolean bool = Boolean.FALSE;
+        this.hasNewNotifications = new s0(bool);
+        this.hasResidentOrAdminDoors = new s0(bool);
+    }
+
+---- ./com/domonap/featuredoors/DoorsListScreenKt.java
+import androidx.compose.runtime.z2;
+import androidx.datastore.preferences.protobuf.e1;
+import androidx.lifecycle.f0;
+import androidx.lifecycle.w;
+import com.domonap.common.android.Constants;
+import com.domonap.common.android.compose.theme.ThemeKt;
+import com.domonap.common.android.utils.ToastUtilsKt;
+import com.domonap.domain.from_app_module.domain.entity.ArticleModel;
+import com.domonap.domain.models.keys.DoorKeyData;
+import com.domonap.featuredoors.DoorsScreenState;
+import com.domonap.ui.bar.ActionMode;
+import com.domonap.ui.bar.AppCollapsingTopBarKt;
+import com.domonap.ui.bar.AppToolbarScrollBehavior;
+import com.domonap.ui.bar.AppToolbarScrollBehaviorKt;
+import com.domonap.ui.bar.CollapsingTitle;
+import com.domonap.ui.bar.ToolBarState;
+import com.domonap.ui.bar.ToolBarStateKt;
+import com.domonap.ui.view.AppErrorSnackBarHostKt;
+import com.domonap.ui.view.AvatarWithNotificationsViewKt;
+import com.domonap.ui.view.ComposeViewKt;
+import h4.q0;
+import j4.z;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.UUID;
+import k4.o0;
+import kotlin.Metadata;
+import org.linphone.mediastream.Factory;
+import org.threeten.bp.OffsetDateTime;
+import q3.d0;
+import r2.a5;
+import r2.j4;
+import r2.t0;
+import r2.v0;
+import r2.y3;
+import t1.f1;
+import t1.q1;
+import t1.r;
+import w1.y;
+
+@Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000
+/* loaded from: classes.dex */
+public final class DoorsListScreenKt {
+
+    @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[w.values().length];
+            try {
+                iArr[w.ON_START.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[w.ON_RESUME.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    /* renamed from: DoorsListScreen-oOL1zTw, reason: not valid java name */
+    public static final void m251DoorsListScreenoOL1zTw(final y2 viewState, final rj.a loadDoors, final rj.a loadNewNotificationsCount, final rj.a loadNews, final rj.a goSettings, final y2 getAvatarSt
+        int i13;
+        int i14;
+        int i15;
+        float f6;
+        rj.k kVar;
+        int i16;
+        v vVar;
+        kotlin.jvm.internal.l.f(viewState, "viewState");
+        kotlin.jvm.internal.l.f(loadDoors, "loadDoors");
+        kotlin.jvm.internal.l.f(loadNewNotificationsCount, "loadNewNotificationsCount");
+        kotlin.jvm.internal.l.f(loadNews, "loadNews");
+        kotlin.jvm.internal.l.f(goSettings, "goSettings");
+        kotlin.jvm.internal.l.f(getAvatarState, "getAvatarState");
+        kotlin.jvm.internal.l.f(getHasNewNotificationsState, "getHasNewNotificationsState");
+        kotlin.jvm.internal.l.f(goArticleDetail, "goArticleDetail");
+        kotlin.jvm.internal.l.f(goNews, "goNews");
+        kotlin.jvm.internal.l.f(setArticleRead, "setArticleRead");
+        kotlin.jvm.internal.l.f(computeStoriesSize, "computeStoriesSize");
+        kotlin.jvm.internal.l.f(setKeyWeight, "setKeyWeight");
+        kotlin.jvm.internal.l.f(goToKeyDetail, "goToKeyDetail");
+        kotlin.jvm.internal.l.f(openRelayByKeyId, "openRelayByKeyId");
+        kotlin.jvm.internal.l.f(toggleFavorite, "toggleFavorite");
+        kotlin.jvm.internal.l.f(goKeys, "goKeys");
+        kotlin.jvm.internal.l.f(hasResidentOrAdminDoorsState, "hasResidentOrAdminDoorsState");
+        kotlin.jvm.internal.l.f(goKeyActivation, "goKeyActivation");
+        kotlin.jvm.internal.l.f(goSendInvitation, "goSendInvitation");
+        v vVar2 = (v) pVar;
+        vVar2.a0(-1881648477);
+        if ((i10 & 6) == 0) {
+            i13 = i10 | (vVar2.f(viewState) ? 4 : 2);
+        } else {
+            i13 = i10;
+        }
+        if ((i10 & 48) == 0) {
+            i13 |= vVar2.h(loadDoors) ? 32 : 16;
+        }
+        int i17 = i10 & 384;
+---- ./com/domonap/app/ui/keys/tabs/KeysViewModel.java
+package com.domonap.app.ui.keys.tabs;
+
+import androidx.lifecycle.i1;
+import androidx.lifecycle.n0;
+import androidx.lifecycle.o1;
+import androidx.lifecycle.s0;
+import com.domonap.common.base.Constants;
+import com.domonap.data.datasource.repositories.KeyRepository;
+import com.domonap.domain.enums.KeysType;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import pm.d1;
+import pm.z;
+import sm.i;
+
+@Metadata(d1 = {"\u0000Z\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u
+/* loaded from: classes.dex */
+public final class KeysViewModel extends o1 {
+    public static final int $stable = 8;
+    private d1 changeKeyNameJob;
+    private s0 currentKeysType;
+    private n0 hasActiveKeys;
+    private n0 hasFavoritKeys;
+    private n0 hasPendingKeys;
+    private final n0 hasResidentOrAdminKeys;
+    private final n0 hasSentKeys;
+    private final boolean isRubetekDevice;
+    private boolean isSearching;
+    private i keysResult;
+    private String lastQuery;
+    private final KeyRepository repository;
+
+    public KeysViewModel(KeyRepository repository, DeviceParamsRepository deviceParams) {
+        l.f(repository, "repository");
+        l.f(deviceParams, "deviceParams");
+        this.repository = repository;
+        this.currentKeysType = new s0(KeysType.Active);
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+        this.hasSentKeys = repository.hasSentKeys();
+        this.hasResidentOrAdminKeys = repository.hasResidentOrAdminKeys();
+        this.hasFavoritKeys = repository.hasFavoritKeys();
+        this.hasActiveKeys = repository.hasActiveKeys();
+        this.hasPendingKeys = repository.hasPendingKeys();
+    }
+
+    public final void changeKeyName(String keyId, String newName) {
+        l.f(keyId, "keyId");
+        l.f(newName, "newName");
+        d1 d1Var = this.changeKeyNameJob;
+        if (d1Var == null || !d1Var.a()) {
+            this.changeKeyNameJob = z.y(i1.j(this), null, null, new KeysViewModel$changeKeyName$1(this, keyId, newName, null), 3);
+        }
+    }
+
+    public final d1 getChangeKeyNameJob() {
+        return this.changeKeyNameJob;
+    }
+
+    public final s0 getCurrentKeysType() {
+        return this.currentKeysType;
+    }
+
+    public final n0 getHasActiveKeys() {
+        return this.hasActiveKeys;
+    }
+
+    public final n0 getHasFavoritKeys() {
+        return this.hasFavoritKeys;
+    }
+
+    public final n0 getHasPendingKeys() {
+        return this.hasPendingKeys;
+    }
+
+    public final n0 getHasResidentOrAdminKeys() {
+        return this.hasResidentOrAdminKeys;
+---- ./com/domonap/app/ui/notifications/NotificationViewModel.java
+package com.domonap.app.ui.notifications;
+
+import androidx.lifecycle.i1;
+import androidx.lifecycle.o1;
+import com.domonap.data.datasource.repositories.NotificationRepository;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import na.x;
+import sm.i;
+
+@Metadata(d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u
+/* loaded from: classes.dex */
+public final class NotificationViewModel extends o1 {
+    public static final int $stable = 8;
+    private final boolean isRubetekDevice;
+    private final NotificationRepository noticeRepo;
+
+    public NotificationViewModel(NotificationRepository noticeRepo, DeviceParamsRepository deviceParams) {
+        l.f(noticeRepo, "noticeRepo");
+        l.f(deviceParams, "deviceParams");
+        this.noticeRepo = noticeRepo;
+        this.isRubetekDevice = deviceParams.isAlmostRubetekDeviceType();
+    }
+
+    public final void deleteAllNotification() {
+        this.noticeRepo.deleteAllNotification();
+    }
+
+    public final void deleteNotification(String id2) {
+        l.f(id2, "id");
+        this.noticeRepo.deleteNotification(id2);
+    }
+
+    public final i getNotifications(String search) {
+        return x.b(this.noticeRepo.getNotifications(search), i1.j(this));
+    }
+
+    /* renamed from: isRubetekDevice, reason: from getter */
+    public final boolean getIsRubetekDevice() {
+        return this.isRubetekDevice;
+    }
+
+    public final void markAllAsReadNotification() {
+        this.noticeRepo.markAllAsReadNotification();
+    }
+
+    public final void markAsReadNotification(String id2) {
+        l.f(id2, "id");
+        this.noticeRepo.markAsReadNotification(id2);
+    }
+}
+
+########## PACKAGE_RUBETEK
+---- ./com/domonap/app/services/floating/RubetekOverlayButtonService.java
+package com.domonap.app.services.floating;
+
+import android.annotation.SuppressLint;
+import android.app.Application;
+import android.app.Service;
+import android.content.ComponentCallbacks;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.res.Resources;
+import android.os.Build;
+import android.os.IBinder;
+import android.provider.Settings;
+import android.view.View;
+import android.view.WindowManager;
+import android.widget.ImageView;
+import androidx.room.n;
+import com.bumptech.glide.e;
+import com.domonap.common.resources.R;
+import com.domonap.sdk.domain.usecase.AppGlobalScopes;
+import com.domonap.sdk.domain.usecase.GetBuildConfig;
+import dj.g;
+import dj.h;
+import kotlin.Metadata;
+import kotlin.jvm.internal.f;
+import kotlin.jvm.internal.l;
+import kotlin.jvm.internal.y;
+import ro.c;
+import sm.i1;
+import sm.w0;
+import xj.j0;
+import xo.a;
+
+@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002
+/* loaded from: classes.dex */
+public final class RubetekOverlayButtonService extends Service {
+    private static final String PACKAGE_RUBETEK = "com.rubetek.client.system.launcher";
+
+    /* renamed from: appScopes$delegate, reason: from kotlin metadata */
+    private final g appScopes;
+
+    /* renamed from: buildConfig$delegate, reason: from kotlin metadata */
+    private final g buildConfig;
+    private ImageView overlayFab;
+    private WindowManager windowManager;
+
+    /* renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    public static final int $stable = 8;
+
+    @Metadata(d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\b\u0086\u0003\
+    public static final class Companion {
+        public /* synthetic */ Companion(f fVar) {
+            this();
+        }
+
+        public final void startForegroundService(Application app) {
+            l.f(app, "app");
+            Intent intent = new Intent(app, (Class<?>) RubetekOverlayButtonService.class);
+            if (Build.VERSION.SDK_INT >= 26) {
+                j0.L(app, intent);
+            } else {
+                app.startService(intent);
+            }
+        }
+
+        private Companion() {
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public RubetekOverlayButtonService() {
+        h hVar = h.f10895a;
+        final a aVar = null;
+        final Object[] objArr = 0 == true ? 1 : 0;
+        this.appScopes = e.H(hVar, new rj.a() { // from class: com.domonap.app.services.floating.RubetekOverlayButtonService$special$$inlined$inject$default$1
+            /* JADX WARN: Type inference failed for: r0v2, types: [com.domonap.sdk.domain.usecase.AppGlobalScopes, java.lang.Object] */
+            @Override // rj.a
+            public final AppGlobalScopes invoke() {
+                ComponentCallbacks componentCallbacks = this;
+                return c.y(componentCallbacks).a(y.f22403a.b(AppGlobalScopes.class), aVar, objArr);
+            }
+        });
+        final Object[] objArr2 = 0 == true ? 1 : 0;
+        final Object[] objArr3 = 0 == true ? 1 : 0;
+        this.buildConfig = e.H(hVar, new rj.a() { // from class: com.domonap.app.services.floating.RubetekOverlayButtonService$special$$inlined$inject$default$2
+            /* JADX WARN: Type inference failed for: r0v2, types: [com.domonap.sdk.domain.usecase.GetBuildConfig, java.lang.Object] */
+            @Override // rj.a
+            public final GetBuildConfig invoke() {
+                ComponentCallbacks componentCallbacks = this;
+                return c.y(componentCallbacks).a(y.f22403a.b(GetBuildConfig.class), objArr2, objArr3);
+            }
+        });
+    }
+
+    private final void attachOverlayFab(View view) {
+        Object systemService = getSystemService("window");
+
+########## disableSystemBarsForRubetek
+---- ./com/domonap/common/android/utils/SystemBarsUtilsKt.java
+package com.domonap.common.android.utils;
+
+import android.app.Activity;
+import android.os.Build;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowInsetsController;
+import androidx.core.view.u2;
+import androidx.core.view.v2;
+import androidx.core.view.w2;
+import androidx.core.view.x2;
+import androidx.fragment.app.FragmentActivity;
+import androidx.fragment.app.j0;
+import androidx.room.o0;
+import com.domonap.common.android.extensions.ContextExtKt;
+import com.domonap.sdk.domain.repository.DeviceParamsRepository;
+import com.google.android.material.R;
+import com.google.android.material.color.MaterialColors;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import org.linphone.mediastream.Factory;
+
+@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\u001a\u0011
+/* loaded from: classes.dex */
+public final class SystemBarsUtilsKt {
+    public static final void disableSystemBarsForRubetek(Activity activity) {
+        l.f(activity, "<this>");
+        if (isRubetek()) {
+            a.a.P(activity.getWindow(), false);
+            Window window = activity.getWindow();
+            a0.a aVar = new a0.a(activity.getWindow().getDecorView());
+            int i10 = Build.VERSION.SDK_INT;
+            o0 x2Var = i10 >= 35 ? new x2(window, aVar) : i10 >= 30 ? new w2(window, aVar) : i10 >= 26 ? new v2(window, aVar) : new u2(window, aVar);
+            x2Var.M();
+            x2Var.z(519);
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:7:0x0018, code lost:
+    
+        r2 = r2.getWindowInsetsController();
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static final void hideSystemBarsStatic(j0 j0Var) {
+        Window window;
+        View decorView;
+        Window window2;
+        WindowInsetsController windowInsetsController;
+        l.f(j0Var, "<this>");
+        if (isRubetek()) {
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= 30) {
+            View dialogView = j0Var.getDialogView();
+            if (dialogView == null || windowInsetsController == null) {
+                return;
+            }
+            windowInsetsController.setSystemBarsBehavior(2);
+            windowInsetsController.hide(519);
+            return;
+        }
+        FragmentActivity activity = j0Var.getActivity();
+        if (activity != null && (window2 = activity.getWindow()) != null) {
+            window2.addFlags(Factory.DEVICE_USE_ANDROID_CAMCORDER);
+        }
+        FragmentActivity activity2 = j0Var.getActivity();
+        if (activity2 == null || (window = activity2.getWindow()) == null || (decorView = window.getDecorView()) == null) {
+            return;
+        }
+        decorView.setSystemUiVisibility(4871);
+    }
+
+    private static final boolean isRubetek() {
+        return isRubetek$lambda$0(i0.f.D(DeviceParamsRepository.class)).isAlmostRubetekDeviceType();
+    }
+
+    private static final DeviceParamsRepository isRubetek$lambda$0(dj.g gVar) {
+        return (DeviceParamsRepository) gVar.getValue();
+    }
+
+    public static final void showSystemBarsStatic(j0 j0Var) {
+---- ./com/domonap/authorization/AuthorizationActivity.java
+    public static final w onCreate$lambda$0$0$11$0(b1 b1Var, AppBarState appBarState) {
+        b1Var.setValue(appBarState);
+        return w.f10916a;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final w onCreate$lambda$0$0$13$0(AuthorizationActivity authorizationActivity, d0 d0Var) {
+        authorizationActivity.processLogout(d0Var);
+        return w.f10916a;
+    }
+
+    private static final long onCreate$lambda$0$0$4(b1 b1Var) {
+        return ((u) b1Var.getValue()).f27672a;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void onCreate$lambda$0$0$5(b1 b1Var, long j10) {
+        b1Var.setValue(new u(j10));
+    }
+
+    private static final long onCreate$lambda$0$0$7(b1 b1Var) {
+        return ((u) b1Var.getValue()).f27672a;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void onCreate$lambda$0$0$8(b1 b1Var, long j10) {
+        b1Var.setValue(new u(j10));
+    }
+
+    private final void processLogout(d0 navHostController) {
+        d1 d1Var = this.logoutJob;
+        if (d1Var == null || !d1Var.a()) {
+            this.logoutJob = z.y(i1.h(this), null, null, new AuthorizationActivity$processLogout$1(this, navHostController, null), 3);
+        }
+    }
+
+    @Override // com.domonap.sdk.network.ui.SleepTimerActivity, androidx.fragment.app.FragmentActivity, androidx.activity.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity
+    public void onCreate(Bundle savedInstanceState) {
+        n.a(this);
+        super.onCreate(savedInstanceState);
+        SystemBarsUtilsKt.disableSystemBarsForRubetek(this);
+        e.e.a(this, new c3.e(new a(this, 1), true, 2092101690));
+    }
+
+    @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
+    public void onResume() {
+        super.onResume();
+        if (androidx.appcompat.app.u.b().b()) {
+            androidx.appcompat.app.u.j(Constants.INSTANCE.getAPP_LOCALE_LIST());
+        }
+    }
+}
+---- ./com/domonap/app/ui/main/MainActivity.java
+            {
+                l.f(mainActivity$onSupportNavigateUp$$inlined$AppBarConfiguration$default$1, "function");
+                this.function = mainActivity$onSupportNavigateUp$$inlined$AppBarConfiguration$default$1;
+            }
+
+            public final boolean equals(Object obj) {
+                if (obj instanceof MainActivity$inlined$sam$i$androidx_navigation_ui_AppBarConfiguration_OnNavigateUpListener$0) {
+                    return l.a(getFunctionDelegate(), ((kotlin.jvm.internal.g) obj).getFunctionDelegate());
+                }
+                return false;
+            }
+
+            @Override // kotlin.jvm.internal.g
+            public final dj.c getFunctionDelegate() {
+                return this.function;
+            }
+
+            public final int hashCode() {
+                return getFunctionDelegate().hashCode();
+            }
+
+            public final boolean onNavigateUp() {
+                return ((Boolean) this.function.invoke()).booleanValue();
+            }
+        };
+        ea.p findMainNavController = MainActivityKt.findMainNavController(this);
+        if (findMainNavController == null) {
+            return false;
+        }
+        findMainNavController.f11530b.g();
+        if (findMainNavController.d()) {
+            return true;
+        }
+        return r02.onNavigateUp();
+    }
+
+    @Override // android.app.Activity, android.view.Window.Callback
+    public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (hasFocus) {
+            SystemBarsUtilsKt.disableSystemBarsForRubetek(this);
+        }
+    }
+}
+
+########## enter_rubetek_confirm_code
+---- ./com/domonap/common/resources/R.java
+        public static int call_outgoing_title = 0x7f140171;
+        public static int call_received_label = 0x7f140172;
+        public static int call_reject_video_label = 0x7f140173;
+        public static int call_rejected_label = 0x7f140174;
+        public static int call_to_apartment_label = 0x7f140175;
+        public static int call_was_answered_by = 0x7f140176;
+        public static int calls = 0x7f14017b;
+        public static int camera_category_entrance = 0x7f14017f;
+        public static int camera_category_house = 0x7f140180;
+        public static int camera_category_none = 0x7f140181;
+        public static int camera_category_parking = 0x7f140182;
+        public static int camera_open_error = 0x7f140184;
+        public static int camera_or_storage_permissions_required = 0x7f140185;
+        public static int camera_permissions_required = 0x7f140187;
+        public static int cancel = 0x7f14018d;
+        public static int chat_with_support = 0x7f1401ad;
+        public static int choose_action_label = 0x7f1401b3;
+        public static int chosen_access = 0x7f1401b6;
+        public static int clear = 0x7f1401ba;
+        public static int confirm = 0x7f1401dc;
+        public static int confirm_code_notice = 0x7f1401dd;
+        public static int confirm_code_resend_button = 0x7f1401de;
+        public static int correct_phone_number_needed = 0x7f1401fa;
+        public static int create_guest_pass_button = 0x7f140200;
+        public static int create_profile_title = 0x7f140201;
+        public static int data_loading_error = 0x7f14020d;
+        public static int delete = 0x7f140212;
+        public static int delete_button = 0x7f140214;
+        public static int delete_property = 0x7f140216;
+        public static int delete_user_from_property_alert = 0x7f140217;
+        public static int delete_user_property_key_alert = 0x7f140218;
+        public static int display = 0x7f140230;
+        public static int domonap = 0x7f140239;
+        public static int door_open_error = 0x7f14023e;
+        public static int door_opened = 0x7f14023f;
+        public static int door_title = 0x7f140240;
+        public static int email_hint = 0x7f140254;
+        public static int email_invalid_format_error = 0x7f140255;
+        public static int email_missing = 0x7f140256;
+        public static int email_taken_error = 0x7f140257;
+        public static int enter_rubetek_confirm_code = 0x7f140263;
+        public static int error = 0x7f140269;
+        public static int evaluation_send_text = 0x7f14027a;
+        public static int faulty_request_no_internet = 0x7f1402bd;
+        public static int firstname_hint = 0x7f1402c5;
+        public static int firstname_missing = 0x7f1402c6;
+        public static int go_to_settings = 0x7f1402e1;
+        public static int guest_pass = 0x7f1402f6;
+        public static int hms_init_error_boby = 0x7f140300;
+        public static int hms_init_error_header = 0x7f140301;
+        public static int icn_camera_view_camera_shutter_content_description = 0x7f140315;
+        public static int icn_camera_view_switch_camera_content_description = 0x7f140316;
+        public static int icn_camera_view_view_gallery_content_description = 0x7f140317;
+        public static int image_cropp_error = 0x7f140319;
+
+        /* renamed from: intercom_кeys, reason: contains not printable characters */
+        public static int f17intercom_eys = 0x7f140323;
+        public static int job_already_running = 0x7f140346;
+        public static int keys_no_favourites_notice = 0x7f140379;
+        public static int last_seen_not_available_label = 0x7f14038a;
+        public static int lastname_hint = 0x7f14038d;
+        public static int lastname_missing = 0x7f14038e;
+        public static int limited_access = 0x7f14039a;
+        public static int lodgers = 0x7f1403a0;
+        public static int login_button = 0x7f1403a1;
+        public static int login_or_register_button = 0x7f1403a2;
+        public static int middlename_hint = 0x7f14043d;
+        public static int missed = 0x7f14043e;
+        public static int need_update_text_description = 0x7f1404a5;
+        public static int next = 0x7f1404b5;
+        public static int next_button = 0x7f1404b6;
+        public static int no_internet_connection_label = 0x7f1404be;
+        public static int no_keys_in_widget_notice = 0x7f1404bf;
+        public static int no_more_resend_sms_notice = 0x7f1404c0;
+        public static int notification = 0x7f1404d0;
+        public static int notification_status_none = 0x7f1404d4;
+        public static int notification_status_read = 0x7f1404d5;
+        public static int notification_status_unread = 0x7f1404d6;
+        public static int number_not_found = 0x7f1404d9;
+
+        /* renamed from: ok, reason: collision with root package name */
+        public static int f8476ok = 0x7f1404da;
+        public static int open_avatar_photo = 0x7f1404de;
+        public static int open_video = 0x7f1404e1;
+        public static int parking_place = 0x7f1404ef;
+        public static int phonenumber_missing = 0x7f140508;
+        public static int phonenumber_not_registered_error = 0x7f140509;
+        public static int phonenumber_taken_error_text = 0x7f14050a;
+        public static int pick_image_camera = 0x7f14050b;
+        public static int pick_image_gallery = 0x7f14050d;
+        public static int push_delivery = 0x7f14051a;
+        public static int read_contacts_permissions_required = 0x7f14051f;
+        public static int real_estate = 0x7f140520;
+        public static int registration_title = 0x7f140524;
+        public static int residential_complex = 0x7f14052b;
+        public static int return_ticket_to_work = 0x7f14052f;
+        public static int save_button = 0x7f14054e;
+        public static int saved_button = 0x7f14054f;
+        public static int send_guest_pass = 0x7f14055d;
+        public static int send_invitation = 0x7f14055e;
+        public static int send_invitation_button = 0x7f14055f;
+---- ./com/domonap/authorization/welcome/WelcomeScreenComposablesKt.java
+            vVar3.p(true);
+            float f4 = 16;
+            q u10 = c.u(x.a(f0Var), f4, 0.0f, 2);
+            w a10 = u.a(h.f31624e, gVar, vVar3, 6);
+            int hashCode3 = Long.hashCode(vVar3.T);
+            l1 l11 = vVar3.l();
+            q c12 = j3.a.c(vVar3, u10);
+            vVar3.c0();
+            if (vVar3.S) {
+                vVar3.k(zVar);
+            } else {
+                vVar3.m0();
+            }
+            j.K(vVar3, a10, eVar2);
+            j.K(vVar3, l11, eVar3);
+            if (vVar3.S || !l.a(vVar3.L(), Integer.valueOf(hashCode3))) {
+                pk.a.m(hashCode3, vVar3, hashCode3, eVar);
+            }
+            j.K(vVar3, c12, eVar5);
+            if (z10) {
+                vVar3.Y(-1647402052);
+                r42 = 0;
+                nVar = nVar2;
+                z13 = true;
+                AppPrimaryButtonsKt.AppPrimaryButton(null, a0.e.H(vVar3, R.string.login_button), z5, null, onLoginClicked, vVar3, ((i12 << 6) & 896) | (i12 & 57344), 9);
+                vVar2 = vVar3;
+            } else {
+                r42 = 0;
+                v vVar4 = vVar3;
+                nVar = nVar2;
+                z13 = true;
+                vVar4.Y(-1649875232);
+                vVar2 = vVar4;
+            }
+            vVar2.p(r42);
+            if (z11) {
+                vVar2.Y(-1647140505);
+                if (!z10) {
+                    f4 = (float) r42;
+                }
+                AppPrimaryButtonsKt.AppPrimaryButtonWhite(c.w(nVar, 0.0f, f4, 0.0f, 0.0f, 13), a0.e.H(vVar2, R.string.enter_rubetek_confirm_code), z5, onCodeLoginClicked, vVar2, ((i12 << 6) & 896) | (
+            } else {
+                vVar2.Y(-1649875232);
+            }
+            vVar2.p(r42);
+            if (z12) {
+                vVar2.Y(-1646776689);
+                AppPrimaryButtonsKt.AppPrimaryButtonGray(c.w(nVar, 0.0f, 40, 0.0f, 0.0f, 13), a0.e.H(vVar2, R.string.QA_settings), false, onQaClicked, vVar2, ((i12 >> 9) & 7168) | 6, 4);
+            } else {
+                vVar2.Y(-1649875232);
+            }
+            vVar2.p(r42);
+            vVar2.p(z13);
+            vVar2.p(z13);
+            vVar = vVar2;
+        } else {
+            v vVar5 = vVar3;
+            vVar5.R();
+            vVar = vVar5;
+        }
+        p1 r10 = vVar.r();
+        if (r10 != null) {
+            r10.f2702d = new rj.n() { // from class: af.a
+                @Override // rj.n
+                public final Object invoke(Object obj, Object obj2) {
+                    dj.w WelcomeScreen$lambda$1;
+                    int intValue = ((Integer) obj2).intValue();
+                    WelcomeScreen$lambda$1 = WelcomeScreenComposablesKt.WelcomeScreen$lambda$1(z5, z10, z11, z12, onLoginClicked, onCodeLoginClicked, onQaClicked, i10, (p) obj, intValue);
+                    return WelcomeScreen$lambda$1;
+                }
+            };
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final dj.w WelcomeScreen$lambda$1(boolean z5, boolean z10, boolean z11, boolean z12, a aVar, a aVar2, a aVar3, int i10, p pVar, int i11) {
+        WelcomeScreen(z5, z10, z11, z12, aVar, aVar2, aVar3, pVar, j.N(i10 | 1));
+        return dj.w.f10916a;
+    }
+
+    public static final void WelcomeScreenPreview(p pVar, int i10) {
+        v vVar = (v) pVar;
+        vVar.a0(-1158639330);
+        if (vVar.O(i10 & 1, i10 != 0)) {
+            ThemeKt.AppTheme(false, false, ComposableSingletons$WelcomeScreenComposablesKt.INSTANCE.m130getLambda$916422635$authorization_release(), vVar, 384, 3);
+        } else {
+            vVar.R();
+        }
+        p1 r10 = vVar.r();
+        if (r10 != null) {
+            r10.f2702d = new b(i10, 0);
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final dj.w WelcomeScreenPreview$lambda$0(int i10, p pVar, int i11) {
+        WelcomeScreenPreview(pVar, j.N(i10 | 1));
+        return dj.w.f10916a;
+    }
+}
+---- ./com/domonap/app/R.java
+        /* JADX INFO: Added by JADX */
+        public static final int efab_label_illegal_optional_properties = 0x7f14024b;
+
+        /* JADX INFO: Added by JADX */
+        public static final int efab_layout_illegal_optional_properties = 0x7f14024c;
+
+        /* JADX INFO: Added by JADX */
+        public static final int efab_layout_multiple_efabs = 0x7f14024d;
+
+        /* JADX INFO: Added by JADX */
+        public static final int efab_layout_must_be_child_of_expandablefab_layout = 0x7f14024e;
+
+        /* JADX INFO: Added by JADX */
+        public static final int efab_overlay_illegal_optional_properties = 0x7f14024f;
+
+        /* JADX INFO: Added by JADX */
+        public static final int egypt = 0x7f140250;
+
+        /* JADX INFO: Added by JADX */
+        public static final int egypt_hint = 0x7f140251;
+
+        /* JADX INFO: Added by JADX */
+        public static final int el_salvador = 0x7f140252;
+
+        /* JADX INFO: Added by JADX */
+        public static final int el_salvador_hint = 0x7f140253;
+
+        /* JADX INFO: Added by JADX */
+        public static final int email_hint = 0x7f140254;
+
+        /* JADX INFO: Added by JADX */
+        public static final int email_invalid_format_error = 0x7f140255;
+
+        /* JADX INFO: Added by JADX */
+        public static final int email_missing = 0x7f140256;
+
+        /* JADX INFO: Added by JADX */
+        public static final int email_taken_error = 0x7f140257;
+
+        /* JADX INFO: Added by JADX */
+        public static final int enter_rubetek_confirm_code = 0x7f140263;
+
+        /* JADX INFO: Added by JADX */
+        public static final int equatorial_guinea = 0x7f140265;
+
+        /* JADX INFO: Added by JADX */
+        public static final int equatorial_guinea_hint = 0x7f140266;
+
+        /* JADX INFO: Added by JADX */
+        public static final int eritrea = 0x7f140267;
+
+        /* JADX INFO: Added by JADX */
+        public static final int eritrea_hint = 0x7f140268;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error = 0x7f140269;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_a11y_label = 0x7f14026a;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_http = 0x7f14026b;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_icon = 0x7f14026c;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_icon_content_description = 0x7f14026d;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_no_connection_server = 0x7f140270;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_server_again = 0x7f140271;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_smth_get_wrong = 0x7f140272;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_unknown = 0x7f140273;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_user_initialization = 0x7f140274;
+
+        /* JADX INFO: Added by JADX */
+        public static final int error_while_mapping = 0x7f140275;
+
+        /* JADX INFO: Added by JADX */
+        public static final int estonia = 0x7f140276;
+
+        /* JADX INFO: Added by JADX */
+        public static final int estonia_hint = 0x7f140277;
+
+        /* JADX INFO: Added by JADX */
+        public static final int ethiopia = 0x7f140278;
+
+        /* JADX INFO: Added by JADX */
+        public static final int ethiopia_hint = 0x7f140279;
+
+        /* JADX INFO: Added by JADX */
+        public static final int evaluation_send_text = 0x7f14027a;
+
+########## files that call Build.MANUFACTURER together with rubetek
+---- com/domonap/data/repository/DeviceParamsRepositoryImpl.java
+24:@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\
+29:    private static final String RUBETEK_PANEL_KEY = "Rubetek";
+77:            String h10 = GsonSafeMapper.INSTANCE.getGson().h(new DeviceInfoModel(System.getProperty(OS_VERSION_PROPERTY), Build.VERSION.RELEASE, Build.DEVICE, Build.MODEL, Build.PRODUCT, Build.BRAN
+127:        return p.S(RUBETEK_PANEL_KEY, new String[]{Build.MANUFACTURER, Build.BRAND}) ? DeviceType.RUBETEK_PANEL : this.activityProvider.getApplication().getResources().getConfiguration().smallestS
+132:    public boolean isAlmostRubetekDeviceType() {
+133:        return (getDeviceType() == DeviceType.RUBETEK_PANEL) || ((getDeviceType() == DeviceType.TABLET && (this.buildConfig.isDebug() || (this.getBaseUrlUseCase.get() == BaseUrlVariant.DEV))) && (
+
+########## battery checks in app code
+== done
