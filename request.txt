@@ -1,13 +1,4 @@
-# 02.12 10:12 МСК — Claude: Білесің бе? 10:00, Барсик 42, Kim; кадры соседей (ёлочные шары PixelPhysics, гонка шариков, факты, мультик, цитаты) и наших
-@bilesin_be_kz
-@cartoon_friend3
-@kimyutadi_uz
-@FlagballArenaTV
-info:wnFWTX9_uSk
-info:a4gMZeYPykU
-info:QyhvlWZWc-M
-info:NG8HUGAn6xc
-info:RvZKyA8Sxjg
-info:zJB3hH4onr8
+# 02.12 13:30 МСК — Claude: живые обложки v5 у 39, 40, 42 (сверка с covers/<N>/cover_v5.jpg)
+info:9WkWQUeXjCk
+info:3U-NlUBrul4
 info:2s6cvqVQV_w
-info:XBbYU99LZ0M
