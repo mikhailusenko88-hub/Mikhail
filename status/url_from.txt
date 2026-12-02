@@ -1,0 +1,191 @@
+Проверка: 2026-12-02 09:28 UTC (12:28 МСК)
+
+## http://flagball-arena.duckdns.org:8080/mebel/nctk96yz/
+- RU Moscow: НЕТ (Connection timed out)
+- RU Moscow: ОК 200 за 0.5 с
+- RU Saint Petersburg: НЕТ (Connection timed out)
+- KZ Karaganda: ОК 200 за 0.4 с
+- AT Vienna: ОК 200 за 0.3 с
+- AZ Baku: ОК 200 за 0.4 с
+- BG Sofia: ОК 200 за 0.3 с
+- BR Osasco: ОК 200 за 0.7 с
+- BR Sao Paulo: ОК 200 за 0.6 с
+- CA Vancouver: ОК 200 за 0.5 с
+- CH Zurich: ОК 200 за 0.3 с
+- CH Zurich: ОК 200 за 0.3 с
+- DE Frankfurt: ОК 200 за 0.2 с
+- DE Langen: ОК 200 за 0.2 с
+- DE Nuremberg: ОК 200 за 0.2 с
+- ES Barcelona: ОК 200 за 0.3 с
+- ES Madrid: ОК 200 за 0.3 с
+- FR Paris: ОК 200 за 0.2 с
+- GB London: ОК 200 за 0.2 с
+- HK Hong Kong: ОК 200 за 0.8 с
+- HU Nyiregyhaza: ОК 200 за 0.3 с
+- ID Jakarta: ОК 200 за 0.8 с
+- ID Jakarta: ОК 200 за 0.9 с
+- IL Netanya: ОК 200 за 0.4 с
+- IL Tel Aviv: ОК 200 за 0.4 с
+- IN Mumbai: ОК 200 за 0.9 с
+- IN Rajpura: ОК 200 за 0.9 с
+- IR Isfahan: НЕТ (Forbidden)
+- IR Qom: НЕТ (Connection timed out)
+- IR Shiraz: НЕТ (Connection timed out)
+- IR Shiraz: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IS Reykjavik: ОК 200 за 0.4 с
+- IT Milan: ОК 200 за 0.3 с
+- IT Milan: ОК 200 за 0.3 с
+- JP Tokyo: ОК 200 за 0.7 с
+- MD Chisinau: ОК 200 за 0.4 с
+- NL Amsterdam: ОК 200 за 0.2 с
+- NL Meppel: ОК 200 за 0.2 с
+- PL Warsaw: ОК 200 за 0.3 с
+- PL Warsaw: ОК 200 за 0.3 с
+- PT Viana: ОК 200 за 0.6 с
+- RO Bucharest: НЕТ (Connection timed out)
+- RS Belgrade: ОК 200 за 0.3 с
+- SE Stockholm: ОК 200 за 0.1 с
+- SE Stockholm: ОК 200 за 0.1 с
+- SG Singapore: ОК 200 за 0.8 с
+- SI Maribor: ОК 200 за 0.3 с
+- TR Istanbul: ОК 200 за 0.3 с
+- TR Istanbul: ОК 200 за 0.4 с
+- UA Khmelnytskyi: ОК 200 за 0.3 с
+- UA Kyiv: ОК 200 за 0.3 с
+- US Atlanta: ОК 200 за 0.4 с
+- US Dallas: ОК 200 за 0.4 с
+- US Los Angeles: ОК 200 за 0.5 с
+- US Miami: ОК 200 за 0.5 с
+- US New York: ОК 200 за 0.3 с
+- VN Ho Chi Minh City: ОК 200 за 0.9 с
+
+## http://flagball-arena.duckdns.org:8080/mebel/n9fscxho/
+- RU Moscow: НЕТ (Connection timed out)
+- RU Moscow: ОК 200 за 0.2 с
+- RU Saint Petersburg: НЕТ (Connection timed out)
+- KZ Karaganda: ОК 200 за 0.4 с
+- AT Vienna: ОК 200 за 0.2 с
+- AZ Baku: ОК 200 за 0.2 с
+- BG Sofia: ОК 200 за 0.2 с
+- BR Osasco: ОК 200 за 0.6 с
+- BR Sao Paulo: ОК 200 за 0.4 с
+- CA Vancouver: ОК 200 за 0.5 с
+- CH Zurich: ОК 200 за 0.1 с
+- CH Zurich: ОК 200 за 0.3 с
+- DE Frankfurt: ОК 200 за 0.2 с
+- DE Langen: ОК 200 за 0.1 с
+- DE Nuremberg: ОК 200 за 0.1 с
+- ES Barcelona: ОК 200 за 0.2 с
+- ES Madrid: ОК 200 за 0.2 с
+- FR Paris: ОК 200 за 0.1 с
+- GB London: ОК 200 за 0.2 с
+- HK Hong Kong: ОК 200 за 0.8 с
+- HU Nyiregyhaza: ОК 200 за 0.2 с
+- ID Jakarta: ОК 200 за 0.4 с
+- ID Jakarta: ОК 200 за 0.6 с
+- IL Netanya: ОК 200 за 0.3 с
+- IL Tel Aviv: ОК 200 за 0.3 с
+- IN Mumbai: ОК 200 за 0.6 с
+- IN Rajpura: ОК 200 за 0.5 с
+- IR Isfahan: НЕТ (Forbidden)
+- IR Qom: НЕТ (Connection timed out)
+- IR Shiraz: НЕТ (Connection timed out)
+- IR Shiraz: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IR Tehran: НЕТ (Connection timed out)
+- IS Reykjavik: ОК 200 за 0.3 с
+- IT Milan: ОК 200 за 0.2 с
+- IT Milan: ОК 200 за 0.2 с
+- JP Tokyo: ОК 200 за 0.5 с
+- MD Chisinau: ОК 200 за 0.2 с
+- NL Amsterdam: ОК 200 за 0.1 с
+- NL Meppel: ОК 200 за 0.2 с
+- PL Warsaw: ОК 200 за 0.2 с
+- PL Warsaw: ОК 200 за 0.2 с
+- PT Viana: ОК 200 за 0.2 с
+- RO Bucharest: НЕТ (Connection timed out)
+- RS Belgrade: ОК 200 за 0.2 с
+- SE Stockholm: ОК 200 за 0.0 с
+- SE Stockholm: ОК 200 за 0.0 с
+- SG Singapore: ОК 200 за 0.5 с
+- SI Maribor: ОК 200 за 0.2 с
+- TR Istanbul: ОК 200 за 0.2 с
+- TR Istanbul: ОК 200 за 0.2 с
+- UA Khmelnytskyi: ОК 200 за 0.2 с
+- UA Kyiv: ОК 200 за 0.2 с
+- US Atlanta: ОК 200 за 0.4 с
+- US Dallas: ОК 200 за 0.4 с
+- US Los Angeles: ОК 200 за 0.5 с
+- US Miami: ОК 200 за 0.4 с
+- US New York: ОК 200 за 0.3 с
+- VN Ho Chi Minh City: ОК 200 за 0.5 с
+
+## http://<адрес>:8080/mebel/n9fscxho/
+- RU Moscow: ОК 200 за 0.1 с
+- RU Moscow: ОК 200 за 0.1 с
+- RU Saint Petersburg: ОК 200 за 0.2 с
+- KZ Karaganda: ОК 200 за 0.0 с
+- AT Vienna: ОК 200 за 0.2 с
+- AZ Baku: ОК 200 за 0.2 с
+- BG Sofia: ОК 200 за 0.2 с
+- BR Osasco: ОК 200 за 0.5 с
+- BR Sao Paulo: ОК 200 за 0.5 с
+- CA Vancouver: ОК 200 за 0.5 с
+- CH Zurich: ОК 200 за 0.2 с
+- CH Zurich: ОК 200 за 0.2 с
+- DE Frankfurt: ОК 200 за 0.2 с
+- DE Langen: ОК 200 за 0.2 с
+- DE Nuremberg: ОК 200 за 0.2 с
+- ES Barcelona: ОК 200 за 0.2 с
+- ES Madrid: ОК 200 за 0.2 с
+- FR Paris: ОК 200 за 0.2 с
+- GB London: ОК 200 за 0.2 с
+- HK Hong Kong: ОК 200 за 3.4 с
+- HU Nyiregyhaza: ОК 200 за 0.2 с
+- ID Jakarta: ОК 200 за 0.7 с
+- ID Jakarta: ОК 200 за 2.3 с
+- IL Netanya: ОК 200 за 0.3 с
+- IL Tel Aviv: ОК 200 за 0.3 с
+- IN Mumbai: ОК 200 за 0.6 с
+- IN Rajpura: ОК 200 за 0.5 с
+- IR Isfahan: ОК 200 за 0.2 с
+- IR Qom: ОК 200 за 0.3 с
+- IR Shiraz: ОК 200 за 0.2 с
+- IR Shiraz: ОК 200 за 0.3 с
+- IR Tehran: ОК 200 за 0.2 с
+- IR Tehran: ОК 200 за 0.2 с
+- IR Tehran: ОК 200 за 0.3 с
+- IR Tehran: ОК 200 за 0.3 с
+- IS Reykjavik: ОК 200 за 0.3 с
+- IT Milan: ОК 200 за 0.2 с
+- IT Milan: ОК 200 за 0.2 с
+- JP Tokyo: ОК 200 за 0.6 с
+- MD Chisinau: ОК 200 за 0.2 с
+- NL Amsterdam: ОК 200 за 0.2 с
+- NL Meppel: ОК 200 за 0.2 с
+- PL Warsaw: ОК 200 за 0.2 с
+- PL Warsaw: ОК 200 за 0.2 с
+- PT Viana: ОК 200 за 0.2 с
+- RO Bucharest: НЕТ (Connection timed out)
+- RS Belgrade: ОК 200 за 0.2 с
+- SE Stockholm: ОК 200 за 0.2 с
+- SE Stockholm: ОК 200 за 0.2 с
+- SG Singapore: ОК 200 за 0.6 с
+- SI Maribor: ОК 200 за 0.2 с
+- TR Istanbul: ОК 200 за 0.2 с
+- TR Istanbul: ОК 200 за 0.2 с
+- UA Khmelnytskyi: ОК 200 за 0.2 с
+- UA Kyiv: ОК 200 за 0.3 с
+- US Atlanta: ОК 200 за 1.7 с
+- US Dallas: ОК 200 за 0.4 с
+- US Los Angeles: ОК 200 за 0.5 с
+- US Miami: ОК 200 за 0.4 с
+- US New York: ОК 200 за 0.4 с
+- VN Ho Chi Minh City: ОК 200 за 0.5 с
+
