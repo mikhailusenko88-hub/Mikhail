@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-02 слот 2: mass_map №1 https://youtube.com/shorts/EMuN4EoSZUw, за 73 с
+ВЫЛОЖЕНО 2026-12-02 слот 3: mass_cars №23 https://youtube.com/shorts/CRHa3o_RPrs, за 41 с
 
 {
- "title": "1000 ta shar xaritada! Andijon, Zarafshon… Qaysi shahar yutadi? Какой город победит? №1 #shorts",
- "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Fargʻona, Buxoro, Namangan, Olmaliq, Navoiy, Chirchiq, Toshkent, Zarafshon, Termiz, Andijon\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Mercedes, BYD Chazor, Isuzu… Qaysi mashina yutadi? Какая машина победит? №23 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Jiguli, Gentra, Isuzu, Zeekr, BYD Chazor, Onix, Damas, Labo, Mercedes, Captiva\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,38 +13,32 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "oʻzbekiston xaritasi",
-  "карта узбекистана",
-  "qaysi shahar yutadi",
-  "какой город победит",
+  "qaysi mashina yutadi",
+  "какая машина победит",
+  "mashina",
+  "chevrolet",
   "1000 marbles",
-  "Fargʻona",
-  "Buxoro",
-  "Namangan",
-  "Olmaliq"
+  "Jiguli",
+  "Gentra",
+  "Isuzu",
+  "Zeekr"
  ]
 }
 
 --- журнал (время Ташкента) ---
-15:35:49 режим publish, событие workflow_dispatch
-15:35:50 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-15:36:02 комментарии: роликов просмотрено: 15, комментариев: 0
-15:36:04 «1000 ta shar» (map) №1: Fargʻona, Buxoro, Namangan, Olmaliq, Navoiy, Chirchiq, Toshkent, Zarafshon, Termiz, Andijon
-15:36:41 «1000 шарик»: действие 13.9 с, ролик 18.5 с; в кубке 549; победа Olmaliq 60
-15:36:42 кадр 0 / 554
-15:36:45 кадр 150 / 554
-15:36:49 кадр 300 / 554
-15:36:53 кадр 450 / 554
-15:36:59 ролик готов: 18 с, 11 МБ, сборка 70 с; победил Olmaliq, топ-3: Olmaliq, Navoiy, Toshkent, в кубке 549
-15:37:01 YouTube: https://youtube.com/shorts/EMuN4EoSZUw
-15:37:02 плейлист: 409 {
-  "error": {
-    "code": 409,
-    "message": "The operation was aborted.",
-    "errors": [
-      {
-        "domain": "youtube.CoreErrorDomain",
-        "reason": "SERVICE_UNAVAILABLE"
-      }
-    ],
-15:37:02 статус: public uploaded
+19:35:28 режим publish, событие workflow_dispatch
+19:35:29 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+19:35:29 плейлист для mass_map №1: в плейлисте
+19:35:39 комментарии: роликов просмотрено: 15, комментариев: 0
+19:35:40 «1000 ta shar» (cars) №23: Jiguli, Gentra, Isuzu, Zeekr, BYD Chazor, Onix, Damas, Labo, Mercedes, Captiva
+19:35:45 «1000 шарик»: действие 20.6 с, ролик 25.2 с; в кубке 389; победа Captiva 47
+19:35:46 кадр 0 / 755
+19:35:50 кадр 150 / 755
+19:35:53 кадр 300 / 755
+19:35:57 кадр 450 / 755
+19:36:00 кадр 600 / 755
+19:36:06 кадр 750 / 755
+19:36:07 ролик готов: 25 с, 11 МБ, сборка 39 с; победил Captiva, топ-3: Captiva, Zeekr, Damas, в кубке 389
+19:36:09 YouTube: https://youtube.com/shorts/CRHa3o_RPrs
+19:36:10 в плейлисте
+19:36:10 статус: public uploaded

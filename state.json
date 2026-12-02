@@ -1815,7 +1815,17 @@
    "final": false,
    "link": "https://youtube.com/shorts/EMuN4EoSZUw",
    "title": "1000 ta shar xaritada! Andijon, Zarafshon… Qaysi shahar yutadi? Какой город победит? №1 #shorts",
-   "pl": false
+   "pl": true
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 3,
+   "league": "mass_cars",
+   "no": 23,
+   "final": false,
+   "link": "https://youtube.com/shorts/CRHa3o_RPrs",
+   "title": "1000 ta shar! Mercedes, BYD Chazor, Isuzu… Qaysi mashina yutadi? Какая машина победит? №23 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1826,28 +1836,32 @@
  ],
  "mass": {
   "cars": {
-   "no": 22,
+   "no": 23,
    "cnt": {
     "Malibu": 9,
-    "Damas": 9,
-    "Onix": 9,
+    "Damas": 10,
+    "Onix": 10,
     "Kia K5": 9,
-    "Gentra": 22,
+    "Gentra": 23,
     "Nexia": 22,
     "BYD Song": 9,
     "Cobalt": 22,
     "Matiz": 9,
     "Lacetti": 9,
     "Equinox": 9,
-    "Labo": 9,
+    "Labo": 10,
     "Spark": 9,
     "Tahoe": 9,
-    "Jiguli": 9,
-    "Captiva": 9,
+    "Jiguli": 10,
+    "Captiva": 10,
     "Chery Tiggo": 9,
     "Epica": 10,
     "Tracker": 9,
-    "Tico": 9
+    "Tico": 9,
+    "Isuzu": 1,
+    "Zeekr": 1,
+    "BYD Chazor": 1,
+    "Mercedes": 1
    },
    "results": [
     {
@@ -2135,6 +2149,19 @@
      ],
      "in_cup": 339,
      "link": "https://youtube.com/shorts/TWvYd_GgzZM"
+    },
+    {
+     "no": 23,
+     "date": "2026-12-02",
+     "slot": 3,
+     "winner": "Captiva",
+     "top3": [
+      "Captiva",
+      "Zeekr",
+      "Damas"
+     ],
+     "in_cup": 389,
+     "link": "https://youtube.com/shorts/CRHa3o_RPrs"
     }
    ]
   },
