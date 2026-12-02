@@ -1,6 +1,2 @@
-# 2026-12-01 15:00 МСК — карточка 44 v2 и сборник 37–41: serii.json в ветке mebel 274628
-http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii.json
-http://flagball-arena.duckdns.org:8080/mebel/s9kbars/sborniki.json
-http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii/44/cover.jpg
-http://flagball-arena.duckdns.org:8080/albina/bank.json
-http://flagball-arena.duckdns.org:8091/health
+# 2026-12-02 20:10 МСК — подсказка Rutube на странице s9kbars: index.html в ветке mebel 26015 байт
+http://flagball-arena.duckdns.org:8080/mebel/s9kbars/index.html
