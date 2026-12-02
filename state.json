@@ -1806,6 +1806,16 @@
    "link": "https://youtube.com/shorts/TWvYd_GgzZM",
    "title": "1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 2,
+   "league": "mass_map",
+   "no": 1,
+   "final": false,
+   "link": "https://youtube.com/shorts/EMuN4EoSZUw",
+   "title": "1000 ta shar xaritada! Andijon, Zarafshon… Qaysi shahar yutadi? Какой город победит? №1 #shorts",
+   "pl": false
   }
  ],
  "seen_comments": [
@@ -2284,6 +2294,36 @@
      ],
      "in_cup": 414,
      "link": "https://youtube.com/shorts/5EeRrXCtDXk"
+    }
+   ]
+  },
+  "map": {
+   "no": 1,
+   "cnt": {
+    "Fargʻona": 1,
+    "Buxoro": 1,
+    "Namangan": 1,
+    "Olmaliq": 1,
+    "Navoiy": 1,
+    "Chirchiq": 1,
+    "Toshkent": 1,
+    "Zarafshon": 1,
+    "Termiz": 1,
+    "Andijon": 1
+   },
+   "results": [
+    {
+     "no": 1,
+     "date": "2026-12-02",
+     "slot": 2,
+     "winner": "Olmaliq",
+     "top3": [
+      "Olmaliq",
+      "Navoiy",
+      "Toshkent"
+     ],
+     "in_cup": 549,
+     "link": "https://youtube.com/shorts/EMuN4EoSZUw"
     }
    ]
   }

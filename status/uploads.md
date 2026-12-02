@@ -79,3 +79,4 @@
 | 2026-12-01 | 2 | mass_cities №10 | Toshkent | https://youtube.com/shorts/5EeRrXCtDXk | public |
 | 2026-12-01 | 3 | mass_cars №21 | Damas | https://youtube.com/shorts/FtCOX1TuEsQ | public |
 | 2026-12-02 | 1 | mass_cars №22 | Cobalt | https://youtube.com/shorts/TWvYd_GgzZM | public |
+| 2026-12-02 | 2 | mass_map №1 | Olmaliq | https://youtube.com/shorts/EMuN4EoSZUw | public |

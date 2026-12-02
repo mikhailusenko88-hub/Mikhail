@@ -1,8 +1,8 @@
-ТЕСТ ОК: mass_map №1 собран за 49 с, 12 МБ, 20 с (не выложен)
+ВЫЛОЖЕНО 2026-12-02 слот 2: mass_map №1 https://youtube.com/shorts/EMuN4EoSZUw, за 73 с
 
 {
- "title": "1000 ta shar Oʻzbekiston xaritasida! Qaysi shahar yutadi? Какой город победит? №1 #shorts",
- "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Buxoro, Navoiy, Urganch, Termiz, Guliston, Namangan, Toshkent, Qoʻqon, Andijon, Nukus\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar xaritada! Andijon, Zarafshon… Qaysi shahar yutadi? Какой город победит? №1 #shorts",
+ "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Fargʻona, Buxoro, Namangan, Olmaliq, Navoiy, Chirchiq, Toshkent, Zarafshon, Termiz, Andijon\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -18,20 +18,33 @@
   "qaysi shahar yutadi",
   "какой город победит",
   "1000 marbles",
+  "Fargʻona",
   "Buxoro",
-  "Navoiy",
-  "Urganch",
-  "Termiz"
+  "Namangan",
+  "Olmaliq"
  ]
 }
 
 --- журнал (время Ташкента) ---
-13:09:39 режим test, событие push
-13:09:41 «1000 ta shar» (map) №1: Buxoro, Navoiy, Urganch, Termiz, Guliston, Namangan, Toshkent, Qoʻqon, Andijon, Nukus
-13:10:13 «1000 шарик»: действие 15.5 с, ролик 20.0 с; в кубке 579; победа Toshkent 67
-13:10:14 кадр 0 / 601
-13:10:16 кадр 150 / 601
-13:10:19 кадр 300 / 601
-13:10:21 кадр 450 / 601
-13:10:27 кадр 600 / 601
-13:10:27 ролик готов: 20 с, 12 МБ, сборка 48 с; победил Toshkent, топ-3: Toshkent, Termiz, Nukus, в кубке 579
+15:35:49 режим publish, событие workflow_dispatch
+15:35:50 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+15:36:02 комментарии: роликов просмотрено: 15, комментариев: 0
+15:36:04 «1000 ta shar» (map) №1: Fargʻona, Buxoro, Namangan, Olmaliq, Navoiy, Chirchiq, Toshkent, Zarafshon, Termiz, Andijon
+15:36:41 «1000 шарик»: действие 13.9 с, ролик 18.5 с; в кубке 549; победа Olmaliq 60
+15:36:42 кадр 0 / 554
+15:36:45 кадр 150 / 554
+15:36:49 кадр 300 / 554
+15:36:53 кадр 450 / 554
+15:36:59 ролик готов: 18 с, 11 МБ, сборка 70 с; победил Olmaliq, топ-3: Olmaliq, Navoiy, Toshkent, в кубке 549
+15:37:01 YouTube: https://youtube.com/shorts/EMuN4EoSZUw
+15:37:02 плейлист: 409 {
+  "error": {
+    "code": 409,
+    "message": "The operation was aborted.",
+    "errors": [
+      {
+        "domain": "youtube.CoreErrorDomain",
+        "reason": "SERVICE_UNAVAILABLE"
+      }
+    ],
+15:37:02 статус: public uploaded
