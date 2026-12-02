@@ -37,6 +37,9 @@ if __name__ == "__main__":
         if v.get("kind") == "list":          # H35: карточка-список «5 мыслей» (render_list.py)
             import render_list
             render_list.render(v, str(out))
+        elif v.get("kind") in ("joke", "chat"):   # H56: «анекдот дня» и «переписка» (render_fun.py)
+            import render_fun
+            render_fun.render(v, str(out))
         else:
             qc.render_multi(build(v), str(out))
         (OUT / f"{v['name']}.txt").write_text(v["title"] + "\n\n" + v["description"] + "\n", encoding="utf-8")
