@@ -41,9 +41,9 @@
   #wish .n { font-size:13px; color:#b9c3ee; margin-bottom:4px; }
   #wish .t { font-size:18px; line-height:1.35; font-weight:600; }
   .row { display:flex; gap:10px; justify-content:center; }
-  #toast { position:fixed; left:50%; top:30%; transform:translate(-50%,-50%) scale(.9); background:rgba(8,10,30,.85);
-    border:1px solid rgba(255,211,110,.4); padding:12px 18px; border-radius:16px; font-size:17px; opacity:0; transition:all .35s; pointer-events:none; text-align:center; width:max-content; max-width:86vw; }
-  #toast.on { opacity:1; transform:translate(-50%,-50%) scale(1); }
+  #toast { position:fixed; left:50%; bottom:calc(max(16px, env(safe-area-inset-bottom)) + 62px); transform:translate(-50%, 8px); background:rgba(8,10,30,.55);
+    border:1px solid rgba(255,211,110,.3); padding:7px 14px; border-radius:999px; font-size:14px; opacity:0; transition:all .35s; pointer-events:none; text-align:center; width:max-content; max-width:90vw; }
+  #toast.on { opacity:1; transform:translate(-50%, 0); }
 </style>
 </head>
 <body>
@@ -251,12 +251,6 @@ function drawSky(){
   var sg = bg.createLinearGradient(0, top, 0, sY + mh*.1);
   sg.addColorStop(0, '#f4f7ff'); sg.addColorStop(1, '#c9d3f5');
   bg.fillStyle = sg; bg.fill();
-  // снежные кулуары вниз по склонам
-  bg.fillStyle = 'rgba(214,224,252,.22)';
-  for (var c=0; c<n*2; c++){
-    var cx = r()*W, cw = 1 + r()*2.5, cl = mh*(.05 + r()*.12);
-    bg.beginPath(); bg.moveTo(cx - cw, sY - 2); bg.lineTo(cx + cw, sY - 2); bg.lineTo(cx + cw*.2, sY + cl); bg.closePath(); bg.fill();
-  }
   // лунный свет слева на снегу
   var lg = bg.createLinearGradient(0, 0, W, 0);
   lg.addColorStop(0, 'rgba(255,255,255,.10)'); lg.addColorStop(1, 'rgba(0,0,30,.12)');
@@ -371,6 +365,9 @@ function explode(x, y, kind, pal, scale){
       var rx = cx*Math.cos(rot) - cy*Math.sin(rot), ry = cx*Math.sin(rot) + cy*Math.cos(rot);
       v = 3.6*big*60; add(x, y, rx*v, ry*v, pal[0], 1.5, .975, 1); }
     for (i=0;i<30;i++){ a = Math.random()*6.283; v = Math.random()*1.2*big*60; add(x, y, Math.cos(a)*v, Math.sin(a)*v, pal[1], 1.2, .97, 1); }
+  } else if (kind === 'name'){
+    for (i=0;i<50;i++){ a = Math.random()*6.283; v = (1.5 + Math.random()*1.5)*big*60; add(x, y, Math.cos(a)*v, Math.sin(a)*v, pal[1], 1.1, .97, 1); }
+    nameBurst(x, y, .62, pal);
   } else if (kind === 'heart'){
     n = 90;
     for (i=0;i<n;i++){ var t = i/n*6.283;
@@ -386,8 +383,9 @@ function add(x, y, vx, vy, c, life, drag, grav, trail){
 }
 
 // ---------- финал: имя из искр ----------
-function nameTargets(text){
-  var c = document.createElement('canvas'); var w = Math.min(W*.92, 700), fs = Math.min(w/3.4, H*.16);
+function nameTargets(text, k){
+  k = k || 1;
+  var c = document.createElement('canvas'); var w = Math.min(W*.92, 700)*k, fs = Math.min(w/3.4, H*.16*k);
   c.width = Math.ceil(w); c.height = Math.ceil(fs*1.3);
   var x = c.getContext('2d');
   x.fillStyle = '#fff'; x.font = '900 ' + Math.round(fs) + 'px -apple-system, Roboto, Arial, sans-serif';
@@ -399,6 +397,17 @@ function nameTargets(text){
     if (d[(yy*c.width + xx)*4 + 3] > 128) pts.push([xx - c.width/2, yy - c.height/2]);
   }
   return pts;
+}
+var NAMECOL = [['rgba(255,214,110,','rgba(255,250,230,'],['rgba(120,210,255,','rgba(230,248,255,'],['rgba(255,120,170,','rgba(255,230,240,'],['rgba(150,255,190,','rgba(235,255,240,']];
+function nameBurst(x, y, k, pal){
+  var pts = nameTargets('ЕРМЕК', k);
+  var half = 0; pts.forEach(function(p){ half = Math.max(half, Math.abs(p[0])); });
+  var cx = Math.max(half + 12, Math.min(W - half - 12, x)), cy = Math.max(H*.16, Math.min(GROUND - H*.3, y));
+  var col = NAMECOL[Math.floor(Math.random()*NAMECOL.length)];
+  pts.forEach(function(p){
+    letters.push({ x:x, y:y, tx:cx + p[0], ty:cy + p[1], vx:(Math.random()-.5)*500, vy:(Math.random()-.5)*500,
+                   life:3.4 + Math.random()*.5, hold:1.5, hue:Math.random(), col:col });
+  });
 }
 function finale(){
   state = 'finale';
@@ -414,7 +423,7 @@ function writeName(){
   explode(cx, cy, 'peony', PAL[6], 1.4);
   var pts = nameTargets('ЕРМЕК');
   letters = pts.map(function(p){
-    return { x:cx, y:cy, tx:cx + p[0], ty:cy + p[1], vx:(Math.random()-.5)*600, vy:(Math.random()-.5)*600, life:6.5 + Math.random()*.8, hue:Math.random() };
+    return { x:cx, y:cy, tx:cx + p[0], ty:cy + p[1], vx:(Math.random()-.5)*600, vy:(Math.random()-.5)*600, life:6.5 + Math.random()*.8, hold:1.6, hue:Math.random(), col:NAMECOL[0] };
   });
   $('title').textContent = 'С днём рождения!';
   $('sub').textContent = 'Небо Алматы — для тебя ✨';
@@ -428,7 +437,8 @@ var hold = null, holdPos = null;
 function fire(x, y){
   audio();
   if (state === 'finale') return;
-  launch(x, y);
+  var nk = (state === 'play' && (launched + 1) % 10 === 0) ? 'name' : undefined;
+  launch(x, y, nk);
   if (state === 'play'){
     launched++;
     $('count').textContent = 'Залпов: ' + launched + ' из ' + GOAL;
@@ -472,7 +482,7 @@ $('again').addEventListener('click', function(){
 });
 
 // ---------- кадр ----------
-var prev = performance.now(), tt = 0;
+var prev = performance.now(), tt = 0, lures = 0;
 function frame(now){
   var dt = Math.min(.05, (now - prev)/1000); prev = now; tt += dt;
   // слой эффектов со следами
@@ -521,14 +531,14 @@ function frame(now){
   for (var l=letters.length-1; l>=0; l--){
     var L = letters[l]; L.life -= dt;
     if (L.life <= 0){ letters.splice(l,1); continue; }
-    if (L.life > 1.6){
+    if (L.life > L.hold){
       var kx = (L.tx - L.x), ky = (L.ty - L.y);
       L.vx += kx*28*dt; L.vy += ky*28*dt; L.vx *= Math.pow(.86, dt*60); L.vy *= Math.pow(.86, dt*60);
     } else { L.vy += G*.5*dt; L.vx *= .98; }
     L.x += L.vx*dt; L.y += L.vy*dt;
     var tw = .65 + .35*Math.sin(tt*12 + L.hue*30);
     var cA = Math.min(1, L.life/1.2);
-    fx.fillStyle = (L.hue < .5 ? 'rgba(255,214,110,' : 'rgba(255,250,230,') + (tw*cA) + ')';
+    fx.fillStyle = (L.hue < .5 ? L.col[0] : L.col[1]) + (tw*cA) + ')';
     fx.fillRect(L.x - 1.6, L.y - 1.6, 3.2, 3.2);
   }
   fx.globalCompositeOperation = 'source-over';
@@ -541,7 +551,7 @@ function frame(now){
     fg.beginPath(); fg.arc(tl[0], tl[1], k === 0 ? 2.6 : 2, 0, 7); fg.fill();
   }
   fg.restore();
-  if (state === 'play' && launched === 0 && Math.floor(tt) % 4 === 0 && tt - Math.floor(tt) < dt && tt > 1.5) launch(W*(.3 + Math.random()*.4), H*.3); // приманка
+  if (state === 'play' && launched === 0 && Math.floor(tt) % 4 === 0 && tt - Math.floor(tt) < dt && tt > 1.5){ launch(W*(.3 + Math.random()*.4), H*.3, lures++ === 0 ? 'name' : undefined); } // приманка
   requestAnimationFrame(frame);
 }
 function hexA(h, a){
