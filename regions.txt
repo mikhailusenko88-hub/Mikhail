@@ -1,10 +1,7 @@
-проверка 2026-12-02 15:30 МСК — сайты на выходе (страница супруги :8080, репетитор :80) из домашних сетей России; вход :22 для сравнения
-magic: Saint Petersburg | 15
-magic: Moscow | 10
+проверка 2026-12-01 19:35 МСК — новый вход после Change IP: открыт ли из России
+magic: Saint Petersburg | 20
+magic: Moscow | 14
 magic: Rostelecom | 6
 magic: ER-Telecom | 5
-target: flagball-arena.duckdns.org | 8080 | выход :8080
-target: flagball-arena.duckdns.org | 80 | выход :80
-target: nimble-ibex.duckdns.org | 22 | вход :22
+magic: Selectel | 3
 mode: http
-http: flagball-arena.duckdns.org | 8080 | /mebel/s9kbars-v/feed.json | лента 98 КБ
