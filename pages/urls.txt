@@ -1,1 +1,1 @@
-http://flagball-arena.duckdns.org:8080/mebel/s9kbars-v/feed.json
+https://crm.nashdekor.ru/api/outbox/status/1378ca99-02ec-4458-ab4e-b731ffed07e9
