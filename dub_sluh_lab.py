@@ -180,6 +180,73 @@ def tv(REP, refs, f0s, rows):
     open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
 
 
+def tv2(REP, refs, f0s, rows):
+    """02.12 (2-й круг): высоту героя ставим ДО перекраски (основа → сдвиг к высоте героя → перекраска), а не после.
+    Варианты: now — как сейчас (pitch_thr языка); pre — основа сдвинута к высоте героя до перекраски; fettah — основа Piper
+    tr_TR-fettah (набор CC0) со сдвигом к герою; mtlf — Chatterbox по образцу голоса fettah (родной турецкий тембр) + сдвиг."""
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+
+    def lid(a):
+        a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+        _, info = wm.transcribe(a16, beam_size=1)
+        return round(float(info.language_probability) if info.language == LANG else 0.0, 3)
+    name = TVH[WHAT.split("-", 1)[1]]
+    base = dict(S.G["src"][LANG])
+    thr = S.G.get("pitch_thr", {}).get(LANG, 1.5)
+    nat = S.G.get("natref", {}).get(LANG, {}).get(name)
+    sel = [r for r in rows if r["name"] == name and len(r["text"].split()) >= 2][:7]
+    ref_ru = refs[name]
+    natp = None
+    if nat:
+        pcs = []
+        for r in [r for r in REP["rows"] if r.get("name") == name and len((r.get("text") or "").split()) >= 3][:4]:
+            pcs += [D.trim(D.change(D.trim(D.source(r["text"], dict(base, voice=nat[0]))), f0=f0s[name], F=nat[1])), D.silence(0.3)]
+        natp = os.path.join(OUT, "tmp", f"natref_{name}.wav")
+        D.save(np.concatenate(pcs), natp)
+    vref = natp or ref_ru
+    F = nat[1] if nat else 1.0
+    FET = "tr/tr_TR/fettah/medium/tr_TR-fettah-medium"
+    embr, embn = D.embed(D.load(ref_ru)), D.embed(D.load(vref))
+    res, pieces = [], []
+    for r in sel:
+        sp = r.get("speed") or 1.0
+        spec, pre = spec_for(name, sp)
+        V = {}
+        s0 = D.trim(D.source(r["text"], spec))
+        V["now"], sh = D.match_pitch(D.trim(D.vc(s0, vref)), f0s[name], thr)
+        sp0 = D.trim(D.change(s0, f0=f0s[name]))
+        V["pre"], _ = D.match_pitch(D.trim(D.vc(sp0, vref)), f0s[name], thr)
+        sf = D.trim(D.source(r["text"], {"engine": "piper", "model": FET, "speed": sp}))
+        V["fettah"], _ = D.match_pitch(D.trim(D.vc(D.trim(D.change(sf, f0=f0s[name], F=1.1)), vref)), f0s[name], thr)
+        sm = D.trim(D.source(r["text"], {"engine": "mtl", "lang": LANG, "ref_piper": FET, "ref_text": "Bugün hava çok güzel. Çocuklar dışarıda karda oynuyor ve neşeyle gülüyor.", "speed": sp, "cfg": 0.5, "exag": 0.5}))
+        V["mtlf"], _ = D.match_pitch(D.trim(D.vc(D.trim(D.change(sm, f0=f0s[name])), vref)), f0s[name], thr)
+        row = {"i": r["i"], "name": name, "text": r["text"], "shift_now": sh, "src_mos": S.utmos(s0)}
+        for k, a in V.items():
+            a = D.trim(a)
+            e = D.embed(a)
+            h = D.heard(a, LANG, "fw:large-v3-turbo")
+            row[k] = {"mos": S.utmos(a), "clear": D.clear_pct(r["text"], h)[0], "lid": lid(a), "heard": h,
+                      "sim_ru": round(float(np.dot(e, embr)), 3), "sim_nat": round(float(np.dot(e, embn)), 3),
+                      "f0": round(D.measure(a)["f0"] or 0), "dur": round(len(a) / D.SR, 2)}
+        res.append(row)
+        if len(res) <= 3:
+            pieces += sum([[nrm(D.trim(a)), D.silence(0.4)] for a in V.values()], []) + [D.silence(0.7)]
+        D.log(name, r["i"], {k: row[k]["mos"] for k in V}, "понято", {k: row[k]["clear"] for k in V})
+    mp3(pieces, f"lab_{WHAT}_{LANG}")
+    K = ["now", "pre", "fettah", "mtlf"]
+    LB = {"now": f"как сейчас (подгонка после перекраски от {thr} пт)", "pre": "высота героя до перекраски",
+          "fettah": "основа Piper fettah + высота до перекраски", "mtlf": "Chatterbox по образцу fettah + высота до перекраски"}
+    M = [f"# Проба «{WHAT}» — {NAME} {LANG}, {name}, реплик {len(res)}", "",
+         f"Основа (как сейчас): UTMOS {np.mean([r['src_mos'] for r in res]):.2f}; высота героя {round(f0s[name])} Гц", ""]
+    for k in K:
+        M.append(f"- {LB[k]}: UTMOS {np.mean([r[k]['mos'] for r in res]):.2f}, понято {np.mean([r[k]['clear'] for r in res]):.1f}, язык {np.mean([r[k]['lid'] for r in res]):.2f}, "
+                 f"сходство с героем (рус.) {np.mean([r[k]['sim_ru'] for r in res]):.3f}, с образцом {np.mean([r[k]['sim_nat'] for r in res]):.3f}, высота {np.mean([r[k]['f0'] for r in res]):.0f} Гц")
+    M.append(f"\nПары (lab_{WHAT}_{LANG}.mp3, первые 3 реплики): " + " → ".join(LB[k] for k in K))
+    json.dump({"what": WHAT, "name": name, "rows": res}, open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
+
+
 def main():
     t0 = time.time()
     REP, refs, f0s = setup()
@@ -187,6 +254,8 @@ def main():
     rows = [r for r in REP["rows"] if r.get("text") and r.get("name") in refs]
     if WHAT.startswith("tv-"):
         return tv(REP, refs, f0s, rows)
+    if WHAT.startswith("tv2-"):
+        return tv2(REP, refs, f0s, rows)
     res, pieces = [], []
     if WHAT == "q":
         qs = [r for r in rows if S.kind(r["text"]) == "вопр-да/нет"]
