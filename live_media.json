@@ -577,12 +577,24 @@
  "Самое большое озеро в мире": {
   "q": [
    "caspian sea",
-   "sea shore",
-   "sea waves"
+   "caspian"
   ],
   "must": [
    "caspian",
-   "sea"
+   "iran",
+   "baku",
+   "azerbaijan",
+   "aktau",
+   "dagestan",
+   "turkmenistan"
+  ],
+  "not": [
+   "persian gulf",
+   "desert",
+   "mosque",
+   "tehran",
+   "isfahan",
+   "shiraz"
   ]
  },
  "Самая маленькая птица в мире": {
