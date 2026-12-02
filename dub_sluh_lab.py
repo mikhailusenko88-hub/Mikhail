@@ -43,7 +43,12 @@ def qrise(arr, st=4.0, tail=0.35):
 
 
 def setup():
-    REP = json.load(open(f"out_dub/{NAME}/report_{LANG}.json", encoding="utf-8"))
+    rp = f"out_dub/{NAME}/report_{LANG}.json"
+    if not os.path.exists(rp):   # 02.12: язык ещё в пробе (турецкий) — основного отчёта нет, берём «лучшее из проходов»
+        import glob
+        c = sorted(glob.glob(f"out_dub/{NAME}/report_{LANG}_best*.json")) or sorted(glob.glob(f"out_dub/{NAME}/report_{LANG}_*.json"))
+        rp = c[-1]
+    REP = json.load(open(rp, encoding="utf-8"))
     src_dir = os.path.join("tmp_dubsrc", NAME)
     if not os.path.isdir(os.path.join(src_dir, "dub")):
         import zipfile
@@ -102,11 +107,86 @@ def nrm(a):
     return a * 0.9 / max(1e-4, float(np.abs(a).max()))
 
 
+TVH = {"pik": "Пик", "ron": "Рон", "bars": "Барсик", "filya": "Филя", "topa": "Топа"}
+
+
+def tv(REP, refs, f0s, rows):
+    """02.12: свои настройки голоса для языка (турецкий — естественность теряется сильнее всех). Один герой — одна задача.
+    Варианты: now — как сейчас (основа встроенным голосом → перекраска в родной образец → подгонка высоты);
+    nopitch — то же без подгонки высоты после перекраски; clone — основа сразу клонирует родной образец героя (audio_prompt);
+    clone_nv — клон без перекраски (только подгонка высоты); calm — как сейчас, но спокойнее (cfg 0,3, exag 0,35)."""
+    from faster_whisper import WhisperModel
+    wm = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+
+    def lid(a):
+        a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+        _, info = wm.transcribe(a16, beam_size=1)
+        return round(float(info.language_probability) if info.language == LANG else 0.0, 3)
+    name = TVH[WHAT.split("-", 1)[1]]
+    base = dict(S.G["src"][LANG])
+    nat = S.G.get("natref", {}).get(LANG, {}).get(name)
+    sel = [r for r in rows if r["name"] == name and len(r["text"].split()) >= 2][:7]
+    ref_ru = refs[name]
+    # родной образец героя, как в dub.py: первые реплики (от 3 слов) основой языка со сдвигом к высоте героя
+    natp = None
+    if nat:
+        pcs = []
+        for r in [r for r in REP["rows"] if r.get("name") == name and len((r.get("text") or "").split()) >= 3][:4]:
+            pcs += [D.trim(D.change(D.trim(D.source(r["text"], dict(base, voice=nat[0]))), f0=f0s[name], F=nat[1])), D.silence(0.3)]
+        natp = os.path.join(OUT, "tmp", f"natref_{name}.wav")
+        D.save(np.concatenate(pcs), natp)
+    vref = natp or ref_ru
+    embr = D.embed(D.load(ref_ru))
+    embn = D.embed(D.load(vref))
+    res, pieces = [], []
+    for r in sel:
+        sp = r.get("speed") or 1.0
+        spec, pre = spec_for(name, sp)
+        V = {}
+        s0 = D.trim(D.source(r["text"], spec))
+        if pre and not natp:
+            s0 = D.trim(D.change(s0, f0=pre.get("f0", 0), F=pre.get("F", 1.0), rng=pre.get("range", 1.0)))
+        raw = D.trim(D.vc(s0, vref))
+        V["now"], sh = D.match_pitch(raw, f0s[name], 1.5)
+        V["nopitch"] = raw
+        sc = D.trim(D.source(r["text"], dict(spec, ref_default=False, ref=vref)))
+        V["clone"], _ = D.match_pitch(D.trim(D.vc(sc, vref)), f0s[name], 1.5)
+        V["clone_nv"], _ = D.match_pitch(sc, f0s[name], 1.5)
+        s2 = D.trim(D.source(r["text"], dict(spec, cfg=0.3, exag=0.35)))
+        V["calm"], _ = D.match_pitch(D.trim(D.vc(s2, vref)), f0s[name], 1.5)
+        row = {"i": r["i"], "name": name, "text": r["text"], "shift_now": sh, "src_mos": S.utmos(s0)}
+        for k, a in V.items():
+            a = D.trim(a)
+            e = D.embed(a)
+            h = D.heard(a, LANG, "fw:large-v3-turbo")
+            row[k] = {"mos": S.utmos(a), "clear": D.clear_pct(r["text"], h)[0], "lid": lid(a), "heard": h,
+                      "sim_ru": round(float(np.dot(e, embr)), 3), "sim_nat": round(float(np.dot(e, embn)), 3),
+                      "f0": round(D.measure(a)["f0"] or 0), "dur": round(len(a) / D.SR, 2)}
+        res.append(row)
+        if len(res) <= 3:
+            pieces += sum([[nrm(D.trim(a)), D.silence(0.4)] for a in V.values()], []) + [D.silence(0.7)]
+        D.log(name, r["i"], {k: row[k]["mos"] for k in V}, "понято", {k: row[k]["clear"] for k in V})
+    mp3(pieces, f"lab_{WHAT}_{LANG}")
+    K = ["now", "nopitch", "clone", "clone_nv", "calm"]
+    LB = {"now": "как сейчас", "nopitch": "без подгонки высоты", "clone": "основа клонирует образец героя + перекраска",
+          "clone_nv": "клон без перекраски", "calm": "спокойнее (cfg 0,3, exag 0,35)"}
+    M = [f"# Проба «{WHAT}» — {NAME} {LANG}, {name}, реплик {len(res)}", "",
+         f"Основа до перекраски (как сейчас): UTMOS {np.mean([r['src_mos'] for r in res]):.2f}; высота героя {round(f0s[name])} Гц; подгонка высоты сейчас в среднем {np.mean([abs(r['shift_now']) for r in res]):.1f} пт", ""]
+    for k in K:
+        M.append(f"- {LB[k]}: UTMOS {np.mean([r[k]['mos'] for r in res]):.2f}, понято {np.mean([r[k]['clear'] for r in res]):.1f}, язык {np.mean([r[k]['lid'] for r in res]):.2f}, "
+                 f"сходство с героем (рус.) {np.mean([r[k]['sim_ru'] for r in res]):.3f}, с образцом {np.mean([r[k]['sim_nat'] for r in res]):.3f}, высота {np.mean([r[k]['f0'] for r in res]):.0f} Гц")
+    M.append(f"\nПары (lab_{WHAT}_{LANG}.mp3, первые 3 реплики): " + " → ".join(LB[k] for k in K))
+    json.dump({"what": WHAT, "name": name, "rows": res}, open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(OUT, f"lab_{WHAT}_{LANG}.md"), "w", encoding="utf-8").write("\n".join(M) + "\n")
+
+
 def main():
     t0 = time.time()
     REP, refs, f0s = setup()
     remb = {n: D.embed(D.load(p)) for n, p in refs.items()}
     rows = [r for r in REP["rows"] if r.get("text") and r.get("name") in refs]
+    if WHAT.startswith("tv-"):
+        return tv(REP, refs, f0s, rows)
     res, pieces = [], []
     if WHAT == "q":
         qs = [r for r in rows if S.kind(r["text"]) == "вопр-да/нет"]

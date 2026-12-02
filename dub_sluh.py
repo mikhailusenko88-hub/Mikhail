@@ -19,7 +19,11 @@ SRM = 44100
 G = json.load(open("geroi.json", encoding="utf-8"))
 OUT = os.path.join("out_sluh", NAME)
 os.makedirs(os.path.join(OUT, "tmp"), exist_ok=True)
-REP = json.load(open(f"out_dub/{NAME}/report_{LANGT}.json", encoding="utf-8"))
+_RP = f"out_dub/{NAME}/report_{LANGT}.json"
+if not os.path.exists(_RP):   # 02.12: при запуске из dub_sluh_lab.py для языка в пробе (турецкий) основного отчёта нет — лучшее из проходов
+    import glob as _g
+    _RP = (sorted(_g.glob(f"out_dub/{NAME}/report_{LANG}_best*.json")) or sorted(_g.glob(f"out_dub/{NAME}/report_{LANG}_*.json")) or [_RP])[-1]
+REP = json.load(open(_RP, encoding="utf-8"))
 WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|wo|wer|wen|wem|wessen|warum|wieso|weshalb|wie|wann|welche[rsmn]?|woher|wohin)\b",
       "es": r"^(¿)?(qué|dónde|quién|quiénes|por qué|cómo|cuándo|cuál|adónde)\b", "pt": r"^(o que|que|onde|quem|por que|porque|como|quando|qual)\b",
       "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel)", "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)", "ar": r"$^"}
