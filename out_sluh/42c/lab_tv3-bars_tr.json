@@ -1,0 +1,377 @@
+{
+ "what": "tv3-bars",
+ "name": "Барсик",
+ "rows": [
+  {
+   "i": 0,
+   "name": "Барсик",
+   "text": "Saate bakın! Daha erken. Ama gökyüzü kararıyor!",
+   "now": {
+    "mos": 3.44,
+    "clear": 85.7,
+    "lid": 0.997,
+    "heard": "Sade bakın daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.134,
+    "f0": 227
+   },
+   "canora": {
+    "mos": 3.61,
+    "clear": 100.0,
+    "lid": 0.993,
+    "heard": "Saate bakın, daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.062,
+    "f0": 227
+   },
+   "canora_pre": {
+    "mos": 3.15,
+    "clear": 100.0,
+    "lid": 0.992,
+    "heard": "Saate bakın, daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.037,
+    "f0": 232
+   },
+   "canora_src": {
+    "mos": 3.95,
+    "clear": 100.0,
+    "lid": 0.992,
+    "heard": "Saate bakın, daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.127,
+    "f0": 233
+   },
+   "yazgi_pre": {
+    "mos": 4.16,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saate bakın daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.116,
+    "f0": 235
+   },
+   "yazgi_src": {
+    "mos": 4.28,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Saate bakın, daha erken ama gökyüzü kararıyor.",
+    "sim_ru": 0.023,
+    "f0": 184
+   }
+  },
+  {
+   "i": 9,
+   "name": "Барсик",
+   "text": "Kış neden erken kararıyor? İşte bilmece!",
+   "now": {
+    "mos": 3.1,
+    "clear": 85.7,
+    "lid": 0.998,
+    "heard": "Kış neden erken kar ağrıyor? İşte bilmece.",
+    "sim_ru": 0.074,
+    "f0": 198
+   },
+   "canora": {
+    "mos": 3.41,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Kış neden erken kararıyor? İşte bilmece",
+    "sim_ru": 0.067,
+    "f0": 233
+   },
+   "canora_pre": {
+    "mos": 3.56,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Kış neden erken kararıyor? İşte bilmece",
+    "sim_ru": 0.051,
+    "f0": 224
+   },
+   "canora_src": {
+    "mos": 4.32,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kış neden erken kararıyor? İşte bilmece.",
+    "sim_ru": 0.172,
+    "f0": 242
+   },
+   "yazgi_pre": {
+    "mos": 3.53,
+    "clear": 85.7,
+    "lid": 0.999,
+    "heard": "Kış neden erken kararıyor? İşte bir mece.",
+    "sim_ru": 0.155,
+    "f0": 229
+   },
+   "yazgi_src": {
+    "mos": 4.29,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kış neden erken kararıyor? İşte bilmece.",
+    "sim_ru": 0.107,
+    "f0": 179
+   }
+  },
+  {
+   "i": 25,
+   "name": "Барсик",
+   "text": "Kısaldı mı? Ron'un kuyruğu gibi mi?",
+   "now": {
+    "mos": 3.0,
+    "clear": 100.0,
+    "lid": 0.992,
+    "heard": "Kısaldı mı? Ron'un kuyruğu gibi mi?",
+    "sim_ru": 0.155,
+    "f0": 207
+   },
+   "canora": {
+    "mos": 3.75,
+    "clear": 71.4,
+    "lid": 0.761,
+    "heard": "Kısaldı mı? Ronun kuyruğu gibi mi?",
+    "sim_ru": -0.005,
+    "f0": 236
+   },
+   "canora_pre": {
+    "mos": 3.72,
+    "clear": 71.4,
+    "lid": 0.814,
+    "heard": "Kısaldı mı? Ronun kuyruğu gibi mi?",
+    "sim_ru": 0.007,
+    "f0": 235
+   },
+   "canora_src": {
+    "mos": 4.07,
+    "clear": 71.4,
+    "lid": 0.991,
+    "heard": "Kısaldı mı? Ronun kuyruğu gibi mi?",
+    "sim_ru": 0.146,
+    "f0": 244
+   },
+   "yazgi_pre": {
+    "mos": 3.31,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kısaldı mı? Ron'un kuyruğu gibi mi?",
+    "sim_ru": 0.156,
+    "f0": 254
+   },
+   "yazgi_src": {
+    "mos": 4.21,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Kısaldı mı? Ron'un kuyruğu gibi mi?",
+    "sim_ru": 0.063,
+    "f0": 220
+   }
+  },
+  {
+   "i": 35,
+   "name": "Барсик",
+   "text": "Saat kalkma vakti diyor. Ama güneş hâlâ uyuyor.",
+   "now": {
+    "mos": 2.57,
+    "clear": 87.5,
+    "lid": 0.998,
+    "heard": "Saat kalkma vakti diyor ama güneş hala uyuyor.",
+    "sim_ru": 0.149,
+    "f0": 199
+   },
+   "canora": {
+    "mos": 3.78,
+    "clear": 87.5,
+    "lid": 0.995,
+    "heard": "Saat kalkma vakti diyor. Ama güneş hala uyuyor.",
+    "sim_ru": 0.027,
+    "f0": 235
+   },
+   "canora_pre": {
+    "mos": 3.56,
+    "clear": 87.5,
+    "lid": 0.992,
+    "heard": "Saat kalkma vakti diyor. Ama güneş hala uyuyor.",
+    "sim_ru": 0.017,
+    "f0": 227
+   },
+   "canora_src": {
+    "mos": 4.34,
+    "clear": 87.5,
+    "lid": 0.998,
+    "heard": "Saat kalkma vakti diyor. Ama güneş hala uyuyor.",
+    "sim_ru": 0.113,
+    "f0": 238
+   },
+   "yazgi_pre": {
+    "mos": 4.08,
+    "clear": 87.5,
+    "lid": 0.999,
+    "heard": "Saat kalkma vakti diyor ama güneş hala uyuyor.",
+    "sim_ru": 0.194,
+    "f0": 242
+   },
+   "yazgi_src": {
+    "mos": 3.6,
+    "clear": 87.5,
+    "lid": 0.999,
+    "heard": "Saat kalkma vakti diyor. Ama güneş hala uyuyor.",
+    "sim_ru": 0.076,
+    "f0": 191
+   }
+  },
+  {
+   "i": 46,
+   "name": "Барсик",
+   "text": "Hayır Ron! Güneşe bakılmaz. Gözler acır!",
+   "now": {
+    "mos": 3.57,
+    "clear": 100.0,
+    "lid": 0.986,
+    "heard": "Hayır Ron. Güneşe bakılmaz. Gözler acır.",
+    "sim_ru": 0.103,
+    "f0": 243
+   },
+   "canora": {
+    "mos": 3.11,
+    "clear": 83.3,
+    "lid": 0.995,
+    "heard": "Hayır Ron, güneşe bakılmaz, gözler açır.",
+    "sim_ru": 0.036,
+    "f0": 225
+   },
+   "canora_pre": {
+    "mos": 3.47,
+    "clear": 83.3,
+    "lid": 0.991,
+    "heard": "Hayır Ron Güneşe bakılmaz Gözler açır",
+    "sim_ru": 0.07,
+    "f0": 224
+   },
+   "canora_src": {
+    "mos": 3.86,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Hayır Ron, güneşe bakılmaz, gözler acır.",
+    "sim_ru": 0.176,
+    "f0": 233
+   },
+   "yazgi_pre": {
+    "mos": 4.14,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hayır Ron, güneşe bakılmaz. Gözler acır.",
+    "sim_ru": 0.122,
+    "f0": 249
+   },
+   "yazgi_src": {
+    "mos": 4.36,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Hayır Ron, güneşe bakılmaz. Gözler acır.",
+    "sim_ru": -0.049,
+    "f0": 187
+   }
+  },
+  {
+   "i": 74,
+   "name": "Барсик",
+   "text": "Demek ki kışın güneş alçaktan gider. Yazın da yüksekten.",
+   "now": {
+    "mos": 4.07,
+    "clear": 77.8,
+    "lid": 0.999,
+    "heard": "Demek ki kışın güneş alçaktan gider. Yazında yüksekten. Yazında yüksekten.",
+    "sim_ru": 0.114,
+    "f0": 226
+   },
+   "canora": {
+    "mos": 4.13,
+    "clear": 100.0,
+    "lid": 0.99,
+    "heard": "Demek ki kışın güneş alçaktan gider, yazın da yüksekten",
+    "sim_ru": 0.057,
+    "f0": 236
+   },
+   "canora_pre": {
+    "mos": 3.86,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Demek ki kışın güneş alçaktan gider. Yazın da yüksekten.",
+    "sim_ru": 0.072,
+    "f0": 226
+   },
+   "canora_src": {
+    "mos": 4.45,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Demek ki kışın güneş alçaktan gider. Yazın da yüksekten.",
+    "sim_ru": 0.189,
+    "f0": 237
+   },
+   "yazgi_pre": {
+    "mos": 4.25,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Demek ki kışın güneş alçaktan gider, yazın da yüksekten.",
+    "sim_ru": 0.207,
+    "f0": 244
+   },
+   "yazgi_src": {
+    "mos": 4.34,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Demek ki kışın güneş alçaktan gider, yazın da yüksekten.",
+    "sim_ru": 0.127,
+    "f0": 195
+   }
+  },
+  {
+   "i": 84,
+   "name": "Барсик",
+   "text": "Çay sıcak. Yavaş yavaş için.",
+   "now": {
+    "mos": 3.49,
+    "clear": 100.0,
+    "lid": 0.956,
+    "heard": "Çay sıcak. Yavaş yavaş için.",
+    "sim_ru": 0.158,
+    "f0": 203
+   },
+   "canora": {
+    "mos": 3.04,
+    "clear": 80.0,
+    "lid": 0.931,
+    "heard": "Çay sıcak Yavaş yavaş geçin",
+    "sim_ru": 0.076,
+    "f0": 229
+   },
+   "canora_pre": {
+    "mos": 3.37,
+    "clear": 100.0,
+    "lid": 0.965,
+    "heard": "Çay sıcak Yavaş yavaş için",
+    "sim_ru": 0.096,
+    "f0": 222
+   },
+   "canora_src": {
+    "mos": 3.89,
+    "clear": 100.0,
+    "lid": 0.99,
+    "heard": "çay sıcak yavaş yavaş için",
+    "sim_ru": 0.14,
+    "f0": 227
+   },
+   "yazgi_pre": {
+    "mos": 4.41,
+    "clear": 80.0,
+    "lid": 0.999,
+    "heard": "Çay sıcak. Yavaş yavaş içim.",
+    "sim_ru": 0.168,
+    "f0": 239
+   },
+   "yazgi_src": {
+    "mos": 4.42,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Çay sıcak. Yavaş yavaş için.",
+    "sim_ru": -0.007,
+    "f0": 181
+   }
+  }
+ ]
+}
