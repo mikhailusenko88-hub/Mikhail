@@ -2,19 +2,37 @@
  "summary": {
   "build": "42c",
   "lang": "ja",
-  "n": 0,
-  "mos_src": null,
-  "mos_vc": null,
-  "mos_out": null,
-  "by_hero": {},
-  "by_hero_src": {},
-  "clear": null,
+  "n": 40,
+  "mos_src": 3.44,
+  "mos_vc": 3.16,
+  "mos_out": 3.08,
+  "by_hero": {
+   "Барсик": 3.31,
+   "Пик": 2.18,
+   "Рон": 3.33,
+   "Топа": 3.47,
+   "Филя": 3.09
+  },
+  "by_hero_src": {
+   "Барсик": 3.78,
+   "Пик": 2.55,
+   "Рон": 3.68,
+   "Топа": 3.41,
+   "Филя": 3.79
+  },
+  "clear": 95.6,
   "q_yesno": 0,
   "q_bad": [],
   "q_lost_by_vc": [],
   "flat": [],
-  "fast": [],
-  "minutes": 0.6
+  "fast": [
+   9,
+   16,
+   41,
+   66,
+   69
+  ],
+  "minutes": 26.0
  },
  "rows": [
   {
@@ -25,7 +43,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.86,
+    "vc": 3.59,
+    "out": 3.15
+   },
+   "pitch": {
+    "src": {
+     "range": 7.4,
+     "end": -0.4,
+     "dur": 3.62
+    },
+    "out": {
+     "range": 7.0,
+     "end": -0.1,
+     "dur": 3.62
+    }
+   },
+   "heard": "時計を見て、まだ早いのに空がもう暗くなってる。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 1,
@@ -35,7 +72,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 93.3,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.98,
+    "vc": 3.4,
+    "out": 3.4
+   },
+   "pitch": {
+    "src": {
+     "range": 8.5,
+     "end": -7.4,
+     "dur": 2.04
+    },
+    "out": {
+     "range": 8.1,
+     "end": -6.6,
+     "dur": 2.06
+    }
+   },
+   "heard": "わーいもう一回明るいうちに",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 2,
@@ -45,7 +101,26 @@
    "speed": 1.121,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.62,
+    "vc": 3.18,
+    "out": 3.18
+   },
+   "pitch": {
+    "src": {
+     "range": 8.0,
+     "end": -5.1,
+     "dur": 2.59
+    },
+    "out": {
+     "range": 9.7,
+     "end": -6.9,
+     "dur": 2.62
+    }
+   },
+   "heard": "お昼を食べたばかりなのに、もう夕方。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 3,
@@ -55,7 +130,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.02,
+    "vc": 3.89,
+    "out": 3.89
+   },
+   "pitch": {
+    "src": {
+     "range": 8.2,
+     "end": -5.8,
+     "dur": 2.73
+    },
+    "out": {
+     "range": 9.2,
+     "end": -7.6,
+     "dur": 2.73
+    }
+   },
+   "heard": "お日様待って、マダソリで遊びたいよ。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 8,
@@ -65,7 +159,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.75,
+    "vc": 3.71,
+    "out": 3.71
+   },
+   "pitch": {
+    "src": {
+     "range": 8.7,
+     "end": -4.7,
+     "dur": 2.61
+    },
+    "out": {
+     "range": 8.8,
+     "end": -6.9,
+     "dur": 2.62
+    }
+   },
+   "heard": "届かなかったお日様もすごく低いね。",
+   "clear": 95.2,
+   "sps": 0.0
   },
   {
    "i": 9,
@@ -75,7 +188,26 @@
    "speed": 1.214,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.04,
+    "vc": 3.31,
+    "out": 2.7
+   },
+   "pitch": {
+    "src": {
+     "range": 8.2,
+     "end": -4.8,
+     "dur": 3.48
+    },
+    "out": {
+     "range": 8.2,
+     "end": -7.4,
+     "dur": 3.48
+    }
+   },
+   "heard": "どうして冬はこんなに早く暗くなるの?これは謎だね。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 10,
@@ -85,7 +217,26 @@
    "speed": 0.88,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.13,
+    "vc": 2.29,
+    "out": 2.29
+   },
+   "pitch": {
+    "src": {
+     "range": 8.0,
+     "end": -6.3,
+     "dur": 3.03
+    },
+    "out": {
+     "range": 8.6,
+     "end": -5.7,
+     "dur": 3.03
+    }
+   },
+   "heard": "謎を解こう、考えを一つずつためそう。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 11,
@@ -95,7 +246,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.95,
+    "vc": 2.9,
+    "out": 2.9
+   },
+   "pitch": {
+    "src": {
+     "range": 8.1,
+     "end": -5.6,
+     "dur": 1.95
+    },
+    "out": {
+     "range": 8.7,
+     "end": -6.5,
+     "dur": 1.94
+    }
+   },
+   "heard": "みんなはどう思う、どうしてかな。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 12,
@@ -105,7 +275,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 91.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.18,
+    "vc": 3.48,
+    "out": 3.48
+   },
+   "pitch": {
+    "src": {
+     "range": 8.7,
+     "end": -6.3,
+     "dur": 1.54
+    },
+    "out": {
+     "range": 8.6,
+     "end": -7.1,
+     "dur": 1.49
+    }
+   },
+   "heard": "左下はもう真っ暗だ。",
+   "clear": 83.3,
+   "sps": 0.0
   },
   {
    "i": 13,
@@ -115,7 +304,26 @@
    "speed": 1.131,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.72,
+    "vc": 3.41,
+    "out": 3.41
+   },
+   "pitch": {
+    "src": {
+     "range": 6.7,
+     "end": -5.7,
+     "dur": 2.73
+    },
+    "out": {
+     "range": 7.0,
+     "end": -7.0,
+     "dur": 2.74
+    }
+   },
+   "heard": "もう夜だ。まだ晩御飯も食べてないのに。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 14,
@@ -125,7 +333,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.92,
+    "vc": 3.3,
+    "out": 3.3
+   },
+   "pitch": {
+    "src": {
+     "range": 9.0,
+     "end": -4.8,
+     "dur": 3.33
+    },
+    "out": {
+     "range": 10.0,
+     "end": -5.6,
+     "dur": 3.34
+    }
+   },
+   "heard": "お日様疲れたのかな、早く寝ちゃったのかな。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 16,
@@ -135,7 +362,26 @@
    "speed": 1.45,
    "kind": "утв",
    "clear_dub": 80.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.57,
+    "vc": 3.17,
+    "out": 2.89
+   },
+   "pitch": {
+    "src": {
+     "range": 8.9,
+     "end": -3.8,
+     "dur": 1.22
+    },
+    "out": {
+     "range": 9.6,
+     "end": -6.8,
+     "dur": 1.2
+    }
+   },
+   "heard": "国語会歌えた後みたい。",
+   "clear": 46.7,
+   "sps": 0.0
   },
   {
    "i": 20,
@@ -145,7 +391,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 96.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.19,
+    "vc": 3.28,
+    "out": 3.28
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -7.4,
+     "dur": 2.99
+    },
+    "out": {
+     "range": 8.9,
+     "end": -8.5,
+     "dur": 2.98
+    }
+   },
+   "heard": "分かったお日様は寒くて温まりに行ったんだ。",
+   "clear": 96.0,
+   "sps": 0.0
   },
   {
    "i": 21,
@@ -155,7 +420,26 @@
    "speed": 0.88,
    "kind": "утв",
    "clear_dub": 91.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.54,
+    "vc": 1.78,
+    "out": 1.78
+   },
+   "pitch": {
+    "src": {
+     "range": 8.2,
+     "end": -5.6,
+     "dur": 3.09
+    },
+    "out": {
+     "range": 9.3,
+     "end": -7.2,
+     "dur": 3.12
+    }
+   },
+   "heard": "王妃様は寒くならないよのんすごく熱いんだ。",
+   "clear": 87.5,
+   "sps": 0.0
   },
   {
    "i": 22,
@@ -165,7 +449,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 92.9,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.68,
+    "vc": 3.65,
+    "out": 3.4
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -5.9,
+     "dur": 1.72
+    },
+    "out": {
+     "range": 10.5,
+     "end": -7.3,
+     "dur": 1.71
+    }
+   },
+   "heard": "じゃあ時計が壊れたのかな",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 23,
@@ -175,7 +478,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.43,
+    "vc": 3.51,
+    "out": 3.51
+   },
+   "pitch": {
+    "src": {
+     "range": 9.1,
+     "end": -2.9,
+     "dur": 2.05
+    },
+    "out": {
+     "range": 9.3,
+     "end": -4.1,
+     "dur": 2.04
+    }
+   },
+   "heard": "ちぐたくちぐたく時計は動いてる",
+   "clear": 88.2,
+   "sps": 0.0
   },
   {
    "i": 24,
@@ -185,7 +507,26 @@
    "speed": 1.11,
    "kind": "утв",
    "clear_dub": 95.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.64,
+    "vc": 2.38,
+    "out": 2.38
+   },
+   "pitch": {
+    "src": {
+     "range": 9.4,
+     "end": 0.2,
+     "dur": 2.71
+    },
+    "out": {
+     "range": 9.6,
+     "end": -5.8,
+     "dur": 2.74
+    }
+   },
+   "heard": "時計は進んでない夜昼が短くなったんだ",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 25,
@@ -195,7 +536,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.89,
+    "vc": 3.94,
+    "out": 3.94
+   },
+   "pitch": {
+    "src": {
+     "range": 8.8,
+     "end": -6.5,
+     "dur": 1.78
+    },
+    "out": {
+     "range": 6.6,
+     "end": -4.0,
+     "dur": 1.77
+    }
+   },
+   "heard": "短くロンの尻尾みたいに",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 26,
@@ -205,7 +565,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.37,
+    "vc": 3.31,
+    "out": 3.31
+   },
+   "pitch": {
+    "src": {
+     "range": 9.3,
+     "end": -6.5,
+     "dur": 2.24
+    },
+    "out": {
+     "range": 9.9,
+     "end": -6.2,
+     "dur": 2.25
+    }
+   },
+   "heard": "ちょっと僕のしっぽは短くないよ。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 32,
@@ -215,7 +594,26 @@
    "speed": 0.81,
    "kind": "утв",
    "clear_dub": 91.3,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.37,
+    "vc": 2.23,
+    "out": 2.23
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -5.0,
+     "dur": 3.18
+    },
+    "out": {
+     "range": 9.9,
+     "end": -7.2,
+     "dur": 3.19
+    }
+   },
+   "heard": "明日はお日様を見張るお朝一番から。",
+   "clear": 82.6,
+   "sps": 0.0
   },
   {
    "i": 33,
@@ -225,7 +623,26 @@
    "speed": 0.8,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.07,
+    "vc": 3.99,
+    "out": 3.99
+   },
+   "pitch": {
+    "src": {
+     "range": 8.1,
+     "end": -1.5,
+     "dur": 2.2
+    },
+    "out": {
+     "range": 8.2,
+     "end": -1.7,
+     "dur": 2.22
+    }
+   },
+   "heard": "いめざましがなってるもう朝。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 34,
@@ -235,7 +652,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.04,
+    "vc": 3.1,
+    "out": 3.1
+   },
+   "pitch": {
+    "src": {
+     "range": 8.0,
+     "end": 2.4,
+     "dur": 2.15
+    },
+    "out": {
+     "range": 8.7,
+     "end": 0.4,
+     "dur": 2.17
+    }
+   },
+   "heard": "でも外はまだ夜だ、真っ暗。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 35,
@@ -245,7 +681,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.45,
+    "vc": 3.17,
+    "out": 2.88
+   },
+   "pitch": {
+    "src": {
+     "range": 8.8,
+     "end": -6.6,
+     "dur": 3.48
+    },
+    "out": {
+     "range": 7.7,
+     "end": -6.7,
+     "dur": 3.45
+    }
+   },
+   "heard": "時計は起きる時間って言ってるでも日様はまだ寝てる。",
+   "clear": 96.6,
+   "sps": 0.0
   },
   {
    "i": 36,
@@ -255,7 +710,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.66,
+    "vc": 3.75,
+    "out": 3.54
+   },
+   "pitch": {
+    "src": {
+     "range": 8.6,
+     "end": -5.6,
+     "dur": 1.65
+    },
+    "out": {
+     "range": 8.6,
+     "end": -7.1,
+     "dur": 1.62
+    }
+   },
+   "heard": "じゃあ僕ももう少し寝よう。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 40,
@@ -265,7 +739,26 @@
    "speed": 0.81,
    "kind": "утв",
    "clear_dub": 85.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.63,
+    "vc": 2.16,
+    "out": 2.16
+   },
+   "pitch": {
+    "src": {
+     "range": 7.7,
+     "end": -1.8,
+     "dur": 3.32
+    },
+    "out": {
+     "range": 9.5,
+     "end": -3.0,
+     "dur": 3.33
+    }
+   },
+   "heard": "おきて、もうすぐお日様が出るよみはろう。",
+   "clear": 90.5,
+   "sps": 0.0
   },
   {
    "i": 41,
@@ -275,7 +768,26 @@
    "speed": 1.235,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.54,
+    "vc": 2.22,
+    "out": 2.22
+   },
+   "pitch": {
+    "src": {
+     "range": 8.0,
+     "end": -6.3,
+     "dur": 2.15
+    },
+    "out": {
+     "range": 10.2,
+     "end": -8.2,
+     "dur": 2.16
+    }
+   },
+   "heard": "お日様が出たすごく低いところから",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 42,
@@ -285,7 +797,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.53,
+    "vc": 3.27,
+    "out": 3.27
+   },
+   "pitch": {
+    "src": {
+     "range": 8.7,
+     "end": -2.5,
+     "dur": 1.77
+    },
+    "out": {
+     "range": 8.0,
+     "end": -4.8,
+     "dur": 1.8
+    }
+   },
+   "heard": "低い地面に届きそう。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 43,
@@ -295,7 +826,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 96.2,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.1,
+    "vc": 2.67,
+    "out": 2.67
+   },
+   "pitch": {
+    "src": {
+     "range": 8.6,
+     "end": -0.2,
+     "dur": 3.52
+    },
+    "out": {
+     "range": 7.2,
+     "end": -0.2,
+     "dur": 3.54
+    }
+   },
+   "heard": "夏はもっともっと高く登った湯頭の真上まで。",
+   "clear": 96.2,
+   "sps": 0.0
   },
   {
    "i": 44,
@@ -305,7 +855,26 @@
    "speed": 1.002,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.52,
+    "vc": 3.96,
+    "out": 3.6
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -6.7,
+     "dur": 2.13
+    },
+    "out": {
+     "range": 8.5,
+     "end": -9.1,
+     "dur": 2.1
+    }
+   },
+   "heard": "朝のお日様はここを覚えておこう。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 45,
@@ -315,7 +884,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.53,
+    "vc": 3.1,
+    "out": 3.1
+   },
+   "pitch": {
+    "src": {
+     "range": 8.9,
+     "end": -6.8,
+     "dur": 3.19
+    },
+    "out": {
+     "range": 8.9,
+     "end": -8.4,
+     "dur": 3.18
+    }
+   },
+   "heard": "僕はお日様をじっと見るよ。逃げないように。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 46,
@@ -325,7 +913,26 @@
    "speed": 0.9,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.68,
+    "vc": 3.89,
+    "out": 3.89
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": 0.8,
+     "dur": 3.0
+    },
+    "out": {
+     "range": 7.3,
+     "end": 0.8,
+     "dur": 2.99
+    }
+   },
+   "heard": "ダメロン、お日様を見ちゃダメ目が痛くなるよ。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 48,
@@ -335,7 +942,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 86.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.41,
+    "vc": 2.84,
+    "out": 2.84
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -6.7,
+     "dur": 1.63
+    },
+    "out": {
+     "range": 8.2,
+     "end": -5.8,
+     "dur": 1.62
+    }
+   },
+   "heard": "じゃあお日様の音を聞くよ。",
+   "clear": 86.7,
+   "sps": 0.0
   },
   {
    "i": 55,
@@ -345,7 +971,26 @@
    "speed": 0.828,
    "kind": "утв",
    "clear_dub": 87.5,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.04,
+    "vc": 3.1,
+    "out": 3.1
+   },
+   "pitch": {
+    "src": {
+     "range": 7.7,
+     "end": -4.1,
+     "dur": 2.22
+    },
+    "out": {
+     "range": 8.4,
+     "end": -4.4,
+     "dur": 2.2
+    }
+   },
+   "heard": "王妃様はチクタクしない世論。",
+   "clear": 87.5,
+   "sps": 0.0
   },
   {
    "i": 57,
@@ -355,7 +1000,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 91.3,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.75,
+    "vc": 3.31,
+    "out": 3.31
+   },
+   "pitch": {
+    "src": {
+     "range": 7.7,
+     "end": -6.4,
+     "dur": 3.12
+    },
+    "out": {
+     "range": 8.4,
+     "end": -7.1,
+     "dur": 3.13
+    }
+   },
+   "heard": "でも聞こえる。鳥羽座雪をギュッギュッと踏んでる。",
+   "clear": 91.3,
+   "sps": 0.0
   },
   {
    "i": 63,
@@ -365,7 +1029,26 @@
    "speed": 0.88,
    "kind": "утв",
    "clear_dub": 94.7,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.58,
+    "vc": 2.2,
+    "out": 2.2
+   },
+   "pitch": {
+    "src": {
+     "range": 8.4,
+     "end": -3.9,
+     "dur": 2.37
+    },
+    "out": {
+     "range": 9.5,
+     "end": -4.4,
+     "dur": 2.39
+    }
+   },
+   "heard": "他に行こうお昼にもう一回見よう。",
+   "clear": 94.7,
+   "sps": 0.0
   },
   {
    "i": 64,
@@ -375,7 +1058,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 4.12,
+    "vc": 3.38,
+    "out": 3.38
+   },
+   "pitch": {
+    "src": {
+     "range": 9.0,
+     "end": -4.7,
+     "dur": 1.73
+    },
+    "out": {
+     "range": 8.3,
+     "end": -5.0,
+     "dur": 1.74
+    }
+   },
+   "heard": "やったー一緒だと楽しいね。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 65,
@@ -385,7 +1087,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.86,
+    "vc": 3.92,
+    "out": 3.92
+   },
+   "pitch": {
+    "src": {
+     "range": 8.7,
+     "end": 1.6,
+     "dur": 2.28
+    },
+    "out": {
+     "range": 9.9,
+     "end": 0.9,
+     "dur": 2.28
+    }
+   },
+   "heard": "もうお昼でもお日様はやっぱり低い",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 66,
@@ -395,7 +1116,26 @@
    "speed": 1.203,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 2.0,
+    "vc": 2.19,
+    "out": 2.19
+   },
+   "pitch": {
+    "src": {
+     "range": 8.5,
+     "end": 0.8,
+     "dur": 2.61
+    },
+    "out": {
+     "range": 9.1,
+     "end": 1.4,
+     "dur": 2.61
+    }
+   },
+   "heard": "お昼が一番高いんだ。これ以上は登らないよ。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 67,
@@ -405,7 +1145,26 @@
    "speed": 1.0,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.64,
+    "vc": 2.96,
+    "out": 2.96
+   },
+   "pitch": {
+    "src": {
+     "range": 8.6,
+     "end": -6.1,
+     "dur": 3.42
+    },
+    "out": {
+     "range": 8.9,
+     "end": -7.8,
+     "dur": 3.42
+    }
+   },
+   "heard": "これが一番高いの、夏はもっと高かったよ。",
+   "clear": 100.0,
+   "sps": 0.0
   },
   {
    "i": 69,
@@ -415,7 +1174,26 @@
    "speed": 1.304,
    "kind": "утв",
    "clear_dub": 100.0,
-   "error": "'-C', b'-r', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc', b'-d', b'/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir']\nparam.cpp(69) [ifs] no such file or directory: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/unidic/dicdir/mecabrc\n----------------------------------------------------------\n\n"
+   "mos": {
+    "src": 3.75,
+    "vc": 3.34,
+    "out": 2.86
+   },
+   "pitch": {
+    "src": {
+     "range": 8.9,
+     "end": -4.3,
+     "dur": 1.51
+    },
+    "out": {
+     "range": 9.8,
+     "end": -4.9,
+     "dur": 1.54
+    }
+   },
+   "heard": "僕のジャンプの方が高いよ。",
+   "clear": 100.0,
+   "sps": 0.0
   }
  ]
 }
