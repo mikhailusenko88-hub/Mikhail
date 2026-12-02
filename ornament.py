@@ -355,7 +355,7 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
     "rosegold": ({"Base Color": (0.92, 0.42, 0.40, 1), "Metallic": 0.35, "Roughness": 0.16, "Coat Weight": 1.0, "Coat Roughness": 0.03},
                  {"Base Color": (0.92, 0.90, 0.86, 1), "Metallic": 0.0, "Roughness": 0.45}),
     "emerald": ({"Base Color": (0.008, 0.26, 0.07, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
-                {"Base Color": (1.0, 0.72, 0.30, 1), "Metallic": 1.0, "Roughness": 0.2}),
+                {"Base Color": (1.0, 0.68, 0.18, 1), "Metallic": 0.6, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.03}),
     "gold": ({"Base Color": (0.80, 0.42, 0.05, 1), "Metallic": 0.7, "Roughness": 0.20, "Coat Weight": 0.7, "Coat Roughness": 0.03},
              {"Base Color": (0.60, 0.008, 0.03, 1), "Metallic": 0.3, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02}),
     "ruby": ({"Base Color": (0.55, 0.006, 0.025, 1), "Metallic": 0.55, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
