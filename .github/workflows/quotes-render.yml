@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        day: [30, 31, 32, 33, 34, 35, 36]
+        day: [29, 30, 31, 32, 33, 34, 35, 36]
     steps:
       - uses: actions/checkout@v4
       - name: ffmpeg и библиотеки
