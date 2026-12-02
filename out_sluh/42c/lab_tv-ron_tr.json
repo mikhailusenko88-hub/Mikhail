@@ -1,0 +1,405 @@
+{
+ "what": "tv-ron",
+ "name": "Рон",
+ "rows": [
+  {
+   "i": 1,
+   "name": "Рон",
+   "text": "Vay! Bir kez daha! Hava kararmadan!",
+   "shift_now": 5.9,
+   "src_mos": 3.29,
+   "now": {
+    "mos": 2.08,
+    "clear": 100.0,
+    "lid": 0.0,
+    "heard": "Vay, bir kez daha hava kararmadan.",
+    "sim_ru": 0.122,
+    "sim_nat": 0.675,
+    "f0": 272,
+    "dur": 2.92
+   },
+   "nopitch": {
+    "mos": 3.2,
+    "clear": 83.3,
+    "lid": 0.624,
+    "heard": "Bay, bir kez daha hava kararmadan.",
+    "sim_ru": 0.136,
+    "sim_nat": 0.684,
+    "f0": 190,
+    "dur": 2.92
+   },
+   "clone": {
+    "mos": 2.12,
+    "clear": 100.0,
+    "lid": 0.95,
+    "heard": "Vay! Bir kez daha hava kararmadan demiştim.",
+    "sim_ru": 0.092,
+    "sim_nat": 0.593,
+    "f0": 280,
+    "dur": 3.24
+   },
+   "clone_nv": {
+    "mos": 1.86,
+    "clear": 100.0,
+    "lid": 0.977,
+    "heard": "Vay! Bir kez daha! Hava kararmadan!",
+    "sim_ru": 0.088,
+    "sim_nat": 0.549,
+    "f0": 287,
+    "dur": 3.27
+   },
+   "calm": {
+    "mos": 3.26,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Vay bir kez daha hava kararmadan.",
+    "sim_ru": 0.168,
+    "sim_nat": 0.632,
+    "f0": 262,
+    "dur": 3.34
+   }
+  },
+  {
+   "i": 3,
+   "name": "Рон",
+   "text": "Güneş, bekle! Daha kaymaya doyamadık!",
+   "shift_now": 0.0,
+   "src_mos": 3.39,
+   "now": {
+    "mos": 3.38,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş, bekle. Daha kaymaya doyamadık.",
+    "sim_ru": 0.059,
+    "sim_nat": 0.69,
+    "f0": 259,
+    "dur": 3.7
+   },
+   "nopitch": {
+    "mos": 3.38,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş, bekle. Daha kaymaya doyamadık.",
+    "sim_ru": 0.059,
+    "sim_nat": 0.69,
+    "f0": 259,
+    "dur": 3.7
+   },
+   "clone": {
+    "mos": 2.46,
+    "clear": 80.0,
+    "lid": 0.999,
+    "heard": "Güneş bekle, dağ kaymaya doyamadık.",
+    "sim_ru": 0.115,
+    "sim_nat": 0.653,
+    "f0": 270,
+    "dur": 3.44
+   },
+   "clone_nv": {
+    "mos": 2.93,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş bekle, daha kaymaya doyamadık.",
+    "sim_ru": 0.142,
+    "sim_nat": 0.6,
+    "f0": 259,
+    "dur": 3.44
+   },
+   "calm": {
+    "mos": 3.12,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Güneş bekle. Daha kaymaya doyamadık.",
+    "sim_ru": 0.089,
+    "sim_nat": 0.711,
+    "f0": 256,
+    "dur": 4.4
+   }
+  },
+  {
+   "i": 8,
+   "name": "Рон",
+   "text": "Yetişemedim. Güneş de iyice alçaldı.",
+   "shift_now": 2.8,
+   "src_mos": 3.86,
+   "now": {
+    "mos": 2.93,
+    "clear": 80.0,
+    "lid": 0.992,
+    "heard": "Yetişemedim. Hüneş de iyice alçaldı.",
+    "sim_ru": 0.116,
+    "sim_nat": 0.705,
+    "f0": 276,
+    "dur": 3.25
+   },
+   "nopitch": {
+    "mos": 3.56,
+    "clear": 60.0,
+    "lid": 0.998,
+    "heard": "Yetişemedim. Hüneş de iyice ağ çaldı.",
+    "sim_ru": 0.14,
+    "sim_nat": 0.724,
+    "f0": 227,
+    "dur": 3.25
+   },
+   "clone": {
+    "mos": 3.11,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.119,
+    "sim_nat": 0.687,
+    "f0": 267,
+    "dur": 3.2
+   },
+   "clone_nv": {
+    "mos": 2.98,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.096,
+    "sim_nat": 0.664,
+    "f0": 269,
+    "dur": 3.19
+   },
+   "calm": {
+    "mos": 2.59,
+    "clear": 100.0,
+    "lid": 0.995,
+    "heard": "Yetişemedim. Güneş de iyice alçaldı.",
+    "sim_ru": 0.071,
+    "sim_nat": 0.721,
+    "f0": 267,
+    "dur": 3.28
+   }
+  },
+  {
+   "i": 13,
+   "name": "Рон",
+   "text": "Gece oldu bile! Daha akşam yemeği bile yemedik!",
+   "shift_now": 0.0,
+   "src_mos": 2.99,
+   "now": {
+    "mos": 3.12,
+    "clear": 62.5,
+    "lid": 0.98,
+    "heard": "Keçi oldu bir de. Daha akşam yemeği bir de yemedik.",
+    "sim_ru": 0.152,
+    "sim_nat": 0.705,
+    "f0": 271,
+    "dur": 3.0
+   },
+   "nopitch": {
+    "mos": 3.12,
+    "clear": 62.5,
+    "lid": 0.98,
+    "heard": "Keçi oldu bir de. Daha akşam yemeği bir de yemedik.",
+    "sim_ru": 0.152,
+    "sim_nat": 0.705,
+    "f0": 271,
+    "dur": 3.0
+   },
+   "clone": {
+    "mos": 2.66,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Gece oldu bile. Daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.15,
+    "sim_nat": 0.65,
+    "f0": 264,
+    "dur": 2.21
+   },
+   "clone_nv": {
+    "mos": 2.94,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Gece oldu bile. Daha akşam yemeği bile yemedik.",
+    "sim_ru": 0.126,
+    "sim_nat": 0.674,
+    "f0": 254,
+    "dur": 2.85
+   },
+   "calm": {
+    "mos": 2.79,
+    "clear": 87.5,
+    "lid": 0.996,
+    "heard": "Keçi oldu bile. Daha akşam yemeği bile yemedik. Demin.",
+    "sim_ru": 0.191,
+    "sim_nat": 0.677,
+    "f0": 248,
+    "dur": 3.28
+   }
+  },
+  {
+   "i": 20,
+   "name": "Рон",
+   "text": "Biliyorum! Güneş üşüdü! Isınmaya kaçtı!",
+   "shift_now": 0.0,
+   "src_mos": 3.03,
+   "now": {
+    "mos": 2.77,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "Biliyorum. Güneş üşüdü. İsinmaya kaçtı.",
+    "sim_ru": 0.156,
+    "sim_nat": 0.663,
+    "f0": 263,
+    "dur": 5.42
+   },
+   "nopitch": {
+    "mos": 2.77,
+    "clear": 80.0,
+    "lid": 0.998,
+    "heard": "Biliyorum. Güneş üşüdü. İsinmaya kaçtı.",
+    "sim_ru": 0.156,
+    "sim_nat": 0.663,
+    "f0": 263,
+    "dur": 5.42
+   },
+   "clone": {
+    "mos": 2.93,
+    "clear": 80.0,
+    "lid": 0.997,
+    "heard": "Biliyorum güneş üşüdü, isinmaya kaçtı.",
+    "sim_ru": 0.155,
+    "sim_nat": 0.594,
+    "f0": 269,
+    "dur": 6.92
+   },
+   "clone_nv": {
+    "mos": 2.99,
+    "clear": 80.0,
+    "lid": 0.996,
+    "heard": "Biliyorum güneş üşüdü, ısınmaya kaçtı.",
+    "sim_ru": 0.14,
+    "sim_nat": 0.583,
+    "f0": 258,
+    "dur": 6.92
+   },
+   "calm": {
+    "mos": 2.7,
+    "clear": 100.0,
+    "lid": 0.997,
+    "heard": "Biliyorum. Güneş üşüdü, isınmaya kaçtı.",
+    "sim_ru": 0.125,
+    "sim_nat": 0.644,
+    "f0": 268,
+    "dur": 6.07
+   }
+  },
+  {
+   "i": 23,
+   "name": "Рон",
+   "text": "Tik tak. Tik tak. Saat çalışıyor!",
+   "shift_now": 0.0,
+   "src_mos": 3.68,
+   "now": {
+    "mos": 3.22,
+    "clear": 33.3,
+    "lid": 0.998,
+    "heard": "Tiktak. Tiktak saat çalışıyor.",
+    "sim_ru": 0.12,
+    "sim_nat": 0.645,
+    "f0": 281,
+    "dur": 2.88
+   },
+   "nopitch": {
+    "mos": 3.22,
+    "clear": 33.3,
+    "lid": 0.998,
+    "heard": "Tiktak. Tiktak saat çalışıyor.",
+    "sim_ru": 0.12,
+    "sim_nat": 0.645,
+    "f0": 281,
+    "dur": 2.88
+   },
+   "clone": {
+    "mos": 3.62,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Tik tak tik tak saat çalışıyor.",
+    "sim_ru": 0.102,
+    "sim_nat": 0.598,
+    "f0": 264,
+    "dur": 3.6
+   },
+   "clone_nv": {
+    "mos": 2.86,
+    "clear": 100.0,
+    "lid": 0.997,
+    "heard": "Tik tak, tik tak. Saat çalışıyor.",
+    "sim_ru": 0.165,
+    "sim_nat": 0.508,
+    "f0": 269,
+    "dur": 3.58
+   },
+   "calm": {
+    "mos": 3.69,
+    "clear": 33.3,
+    "lid": 0.995,
+    "heard": "Tiktak, tiktak, saat çalışıyor.",
+    "sim_ru": 0.077,
+    "sim_nat": 0.646,
+    "f0": 279,
+    "dur": 2.98
+   }
+  },
+  {
+   "i": 26,
+   "name": "Рон",
+   "text": "Hey! Benim kuyruğum kısa değil!",
+   "shift_now": 0.0,
+   "src_mos": 3.16,
+   "now": {
+    "mos": 3.24,
+    "clear": 80.0,
+    "lid": 0.997,
+    "heard": "Ey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.229,
+    "sim_nat": 0.58,
+    "f0": 283,
+    "dur": 2.44
+   },
+   "nopitch": {
+    "mos": 3.24,
+    "clear": 80.0,
+    "lid": 0.997,
+    "heard": "Ey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.229,
+    "sim_nat": 0.58,
+    "f0": 283,
+    "dur": 2.44
+   },
+   "clone": {
+    "mos": 2.4,
+    "clear": 100.0,
+    "lid": 0.996,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.093,
+    "sim_nat": 0.575,
+    "f0": 260,
+    "dur": 4.16
+   },
+   "clone_nv": {
+    "mos": 2.39,
+    "clear": 100.0,
+    "lid": 0.996,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.124,
+    "sim_nat": 0.513,
+    "f0": 275,
+    "dur": 4.13
+   },
+   "calm": {
+    "mos": 2.86,
+    "clear": 100.0,
+    "lid": 0.996,
+    "heard": "Hey, benim kuyruğum kısa değil.",
+    "sim_ru": 0.111,
+    "sim_nat": 0.565,
+    "f0": 258,
+    "dur": 2.16
+   }
+  }
+ ]
+}
