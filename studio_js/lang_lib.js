@@ -4,7 +4,8 @@ window.vis=()=>[...document.querySelectorAll('tp-yt-paper-dialog')].filter(d=>d.
 window.btnIn=(root,re)=>[...root.querySelectorAll('ytcp-button, button')].find(b=>b.getClientRects().length && re.test(b.innerText.trim()));
 window.getBlob=async function(url){for(let i=0;i<4;i++){try{const r=await fetch(url,{credentials:'omit'}); if(r.ok) return await r.blob();}catch(e){} await sleep(1500);} return null;}
 // Названия и описания на языках (решение Михаила 25.11.2026): к названию — главный запрос страны, к описанию — строка поиска первой и хэштеги языка.
-// 26.11.2026 — добавлены French и Arabic (Михаил: «давай всё внедрять»). В Studio язык общий, без страны.
+// 26.11.2026 — добавлены French и Arabic (Михаил: «давай всё внедрять»). В Студии язык общий, без страны.
+// 02.12.2026 — Japanese (проба 42c прошла: понято 96 %, «это японский» 0,98). Номер серии — «第N話» (epFmt), вопрос — «？！».
 // trTitle/trDesc переводят любое название/описание в этот вид; job() применяет их сам.
 window.TR_CFG={
  English:{brand:'Barsik the Cat',kw:'Cartoon for Kids',ep:'Episode',line:'Cat cartoon for kids: Barsik the Cat and friends — educational cartoons for kids and toddlers, in English.',tags:['#cartoonforkids','#catcartoon','#kidscartoon','#barsik']},
@@ -13,6 +14,7 @@ window.TR_CFG={
  German:{brand:'Barsik der Kater',kw:'Zeichentrick für Kinder',ep:'Folge',line:'Zeichentrickfilm für Kinder auf Deutsch: Barsik der Kater und seine Freunde — lehrreicher Zeichentrick für Kinder von 3 bis 7 Jahren.',tags:['#zeichentrick','#kinderfilme','#zeichentrickfürkinder','#barsik']},
  Hindi:{brand:null,kw:'Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून',ep:'एपिसोड',line:'Hindi cartoon for kids: Barsik billi wala cartoon — बच्चों का कार्टून हिंदी में, 3 से 7 साल के बच्चों के लिए शैक्षिक कहानी (cartoon hindi kahani).',tags:['#hindicartoon','#cartoonhindi','#billiwalacartoon','#barsik']},
  French:{brand:"Barsik le Chat",kw:"Dessin animé pour enfant",ep:"Épisode",line:"Dessin animé pour enfant en français : Barsik le Chat et ses amis — dessin animé éducatif pour les enfants de 3 à 7 ans.",tags:["#dessinanimé", "#dessinanimépourenfant", "#dessinaniméenfrançais", "#barsik"]},
+ Japanese:{brand:"ねこのバルシク",kw:"子供向けアニメ",ep:"第",epFmt:"第N話",line:"子供向けアニメ：ねこのバルシクと仲間たち — 3〜7歳の子どものための知育アニメ（日本語）。",tags:["#子供向けアニメ", "#知育アニメ", "#ねこ", "#barsik"]},
  Arabic:{brand:"القط بارسيك",kw:"كرتون اطفال تعليمي",ep:"الحلقة",line:"كرتون اطفال تعليمي بالعربي: القط بارسيك وأصدقاؤه — كرتون قطط للاطفال الصغار من 3 إلى 7 سنوات.",tags:["#كرتون_اطفال", "#كرتون_تعليمي", "#كرتون_قطط", "#barsik"]}
 };
 window.TR_L=s=>[...s].length;
@@ -26,10 +28,10 @@ window.trTitle=function(lang,t){
     base=base.slice(0,base.indexOf('!')+1)||base; n=base+' | '+c.kw; return window.TR_L(n)<=100?n:base;
   }
   const num=(t.match(/(\d+)\s*$/)||[])[1];
-  let i=t.indexOf('?!'); let hook=i>=0?t.slice(0,i+2):t.split(' | ')[0];
+  let i=t.indexOf('?!'); if(i<0){ i=t.indexOf('？！'); } let hook=i>=0?t.slice(0,i+2):t.split(' | ')[0];
   hook=hook.trim();
   const parts=[hook]; if(c.brand) parts.push(c.brand); parts.push(c.kw);
-  let n=parts.join(' | ')+(num?' | '+c.ep+' '+num:'');
+  let n=parts.join(' | ')+(num?' | '+(c.epFmt?c.epFmt.replace('N',num):c.ep+' '+num):'');
   if(window.TR_L(n)>100) n=parts.join(' | ');
   if(window.TR_L(n)>100) n=[hook,c.kw].join(' | ');
   return n;

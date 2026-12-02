@@ -2,7 +2,7 @@
 import json, subprocess, sys
 ep, build, pv, cb, vid, out = sys.argv[1:7]
 langs = (sys.argv[7] if len(sys.argv) > 7 else 'en es pt hi de fr ar').split()
-NM = dict(en='English', es='Spanish', pt='Portuguese', hi='Hindi', de='German', fr='French', ar='Arabic')
+NM = dict(en='English', es='Spanish', pt='Portuguese', hi='Hindi', de='German', fr='French', ar='Arabic', ja='Japanese', tr='Turkish')
 R = 'mikhailusenko88-hub/Mikhail'
 def sha(path):
     try:
