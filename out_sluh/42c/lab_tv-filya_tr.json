@@ -1,0 +1,405 @@
+{
+ "what": "tv-filya",
+ "name": "Филя",
+ "rows": [
+  {
+   "i": 2,
+   "name": "Филя",
+   "text": "Daha yeni öğle yemeği yedik! Şimdiden akşam oldu!",
+   "shift_now": 0.0,
+   "src_mos": 3.21,
+   "now": {
+    "mos": 2.5,
+    "clear": 87.5,
+    "lid": 0.959,
+    "heard": "Aha yeni öğle yemeği yedik. Şimdiden akşam oldu.",
+    "sim_ru": 0.764,
+    "sim_nat": 0.764,
+    "f0": 283,
+    "dur": 3.35
+   },
+   "nopitch": {
+    "mos": 2.5,
+    "clear": 87.5,
+    "lid": 0.959,
+    "heard": "Aha yeni öğle yemeği yedik. Şimdiden akşam oldu.",
+    "sim_ru": 0.764,
+    "sim_nat": 0.764,
+    "f0": 283,
+    "dur": 3.35
+   },
+   "clone": {
+    "mos": 3.09,
+    "clear": 75.0,
+    "lid": 0.998,
+    "heard": "Daha yeni öğleğimi yedik. Şimdiden akşam oldu.",
+    "sim_ru": 0.791,
+    "sim_nat": 0.791,
+    "f0": 292,
+    "dur": 3.08
+   },
+   "clone_nv": {
+    "mos": 2.75,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Daha yeni öğle yemeği yedik. Şimdiden akşam oldu.",
+    "sim_ru": 0.793,
+    "sim_nat": 0.793,
+    "f0": 306,
+    "dur": 3.06
+   },
+   "calm": {
+    "mos": 3.01,
+    "clear": 100.0,
+    "lid": 0.996,
+    "heard": "Daha yeni öğle yemeği yedik. Şimdiden akşam oldu.",
+    "sim_ru": 0.798,
+    "sim_nat": 0.798,
+    "f0": 297,
+    "dur": 3.28
+   }
+  },
+  {
+   "i": 11,
+   "name": "Филя",
+   "text": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+   "shift_now": 0.0,
+   "src_mos": 3.87,
+   "now": {
+    "mos": 3.57,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+    "sim_ru": 0.804,
+    "sim_nat": 0.804,
+    "f0": 284,
+    "dur": 3.2
+   },
+   "nopitch": {
+    "mos": 3.57,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+    "sim_ru": 0.804,
+    "sim_nat": 0.804,
+    "f0": 284,
+    "dur": 3.2
+   },
+   "clone": {
+    "mos": 3.98,
+    "clear": 100.0,
+    "lid": 0.0,
+    "heard": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+    "sim_ru": 0.815,
+    "sim_nat": 0.815,
+    "f0": 283,
+    "dur": 3.06
+   },
+   "clone_nv": {
+    "mos": 3.24,
+    "clear": 100.0,
+    "lid": 0.991,
+    "heard": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+    "sim_ru": 0.773,
+    "sim_nat": 0.773,
+    "f0": 306,
+    "dur": 3.06
+   },
+   "calm": {
+    "mos": 3.77,
+    "clear": 100.0,
+    "lid": 0.852,
+    "heard": "Siz ne düşünüyorsunuz çocuklar? Neden?",
+    "sim_ru": 0.806,
+    "sim_nat": 0.806,
+    "f0": 283,
+    "dur": 2.98
+   }
+  },
+  {
+   "i": 14,
+   "name": "Филя",
+   "text": "Belki güneş yoruldu? Erkenden uyumaya mı gitti?",
+   "shift_now": 0.0,
+   "src_mos": 3.64,
+   "now": {
+    "mos": 3.53,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Belki güneş yoruldu. Erkenden uyumaya mı gitti?",
+    "sim_ru": 0.824,
+    "sim_nat": 0.824,
+    "f0": 283,
+    "dur": 3.61
+   },
+   "nopitch": {
+    "mos": 3.53,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Belki güneş yoruldu. Erkenden uyumaya mı gitti?",
+    "sim_ru": 0.824,
+    "sim_nat": 0.824,
+    "f0": 283,
+    "dur": 3.61
+   },
+   "clone": {
+    "mos": 3.53,
+    "clear": 42.9,
+    "lid": 0.0,
+    "heard": "Ve zilgineş yoruldu. Ay kendin uyumaya mı gitsi?",
+    "sim_ru": 0.861,
+    "sim_nat": 0.861,
+    "f0": 290,
+    "dur": 3.46
+   },
+   "clone_nv": {
+    "mos": 4.17,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Belki güneş yoruldu. Erkenden uyumaya mı gitti?",
+    "sim_ru": 0.854,
+    "sim_nat": 0.854,
+    "f0": 307,
+    "dur": 3.49
+   },
+   "calm": {
+    "mos": 3.85,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Belki güneş yoruldu, erkenden uyumaya mı gitti?",
+    "sim_ru": 0.841,
+    "sim_nat": 0.841,
+    "f0": 293,
+    "dur": 3.76
+   }
+  },
+  {
+   "i": 43,
+   "name": "Филя",
+   "text": "Yazın çok ama çok yükselirdi. Tam başımızın üstüne!",
+   "shift_now": 0.0,
+   "src_mos": 3.29,
+   "now": {
+    "mos": 3.01,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yazın çok ama çok yükselirdi. Tam başımızın üstüne.",
+    "sim_ru": 0.807,
+    "sim_nat": 0.807,
+    "f0": 296,
+    "dur": 4.87
+   },
+   "nopitch": {
+    "mos": 3.01,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yazın çok ama çok yükselirdi. Tam başımızın üstüne.",
+    "sim_ru": 0.807,
+    "sim_nat": 0.807,
+    "f0": 296,
+    "dur": 4.87
+   },
+   "clone": {
+    "mos": 3.68,
+    "clear": 87.5,
+    "lid": 0.999,
+    "heard": "Yazın çok ama çok yükselirdi. Tam başımızın üstüme.",
+    "sim_ru": 0.803,
+    "sim_nat": 0.803,
+    "f0": 314,
+    "dur": 4.92
+   },
+   "clone_nv": {
+    "mos": 3.78,
+    "clear": 87.5,
+    "lid": 0.999,
+    "heard": "Yazın çok ama çok yükselirdi. Tam başımızın üstüme.",
+    "sim_ru": 0.812,
+    "sim_nat": 0.812,
+    "f0": 285,
+    "dur": 4.92
+   },
+   "calm": {
+    "mos": 3.92,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yazın çok ama çok yükselirdi. Tam başımızın üstüne.",
+    "sim_ru": 0.816,
+    "sim_nat": 0.816,
+    "f0": 306,
+    "dur": 5.32
+   }
+  },
+  {
+   "i": 55,
+   "name": "Филя",
+   "text": "Güneşin sesi yok Ron!",
+   "shift_now": 2.8,
+   "src_mos": 4.03,
+   "now": {
+    "mos": 3.08,
+    "clear": 100.0,
+    "lid": 0.237,
+    "heard": "Güneşin sesi yok RON",
+    "sim_ru": 0.725,
+    "sim_nat": 0.725,
+    "f0": 303,
+    "dur": 2.56
+   },
+   "nopitch": {
+    "mos": 3.34,
+    "clear": 100.0,
+    "lid": 0.992,
+    "heard": "Güneşin sesi yok Ron.",
+    "sim_ru": 0.745,
+    "sim_nat": 0.745,
+    "f0": 259,
+    "dur": 2.56
+   },
+   "clone": {
+    "mos": 3.83,
+    "clear": 75.0,
+    "lid": 0.995,
+    "heard": "Güneşin sesi yok krom.",
+    "sim_ru": 0.777,
+    "sim_nat": 0.777,
+    "f0": 303,
+    "dur": 2.08
+   },
+   "clone_nv": {
+    "mos": 3.92,
+    "clear": 75.0,
+    "lid": 0.995,
+    "heard": "Güneşin sesi yok rom.",
+    "sim_ru": 0.763,
+    "sim_nat": 0.763,
+    "f0": 300,
+    "dur": 2.07
+   },
+   "calm": {
+    "mos": 3.56,
+    "clear": 0.0,
+    "lid": 0.636,
+    "heard": "Gönüşün sesiye okrum.",
+    "sim_ru": 0.783,
+    "sim_nat": 0.783,
+    "f0": 288,
+    "dur": 2.76
+   }
+  },
+  {
+   "i": 64,
+   "name": "Филя",
+   "text": "Yaşasın! Birlikte daha eğlenceli!",
+   "shift_now": 2.4,
+   "src_mos": 2.82,
+   "now": {
+    "mos": 2.44,
+    "clear": 75.0,
+    "lid": 0.995,
+    "heard": "Yaşasın. Birinlikle daha eğlenceli.",
+    "sim_ru": 0.746,
+    "sim_nat": 0.746,
+    "f0": 305,
+    "dur": 2.3
+   },
+   "nopitch": {
+    "mos": 3.08,
+    "clear": 100.0,
+    "lid": 0.739,
+    "heard": "Yaşasın. Birlikte daha eğlenceli.",
+    "sim_ru": 0.749,
+    "sim_nat": 0.749,
+    "f0": 265,
+    "dur": 2.3
+   },
+   "clone": {
+    "mos": 3.02,
+    "clear": 100.0,
+    "lid": 0.267,
+    "heard": "Yaşasın. Birlikte daha eğlenceli.",
+    "sim_ru": 0.761,
+    "sim_nat": 0.761,
+    "f0": 292,
+    "dur": 1.8
+   },
+   "clone_nv": {
+    "mos": 3.1,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yaşasın. Birlikte daha eğlenceli.",
+    "sim_ru": 0.71,
+    "sim_nat": 0.71,
+    "f0": 287,
+    "dur": 2.21
+   },
+   "calm": {
+    "mos": 2.99,
+    "clear": 100.0,
+    "lid": 0.999,
+    "heard": "Yaşasın. Birlikte daha eğlenceli.",
+    "sim_ru": 0.732,
+    "sim_nat": 0.732,
+    "f0": 284,
+    "dur": 2.2
+   }
+  },
+  {
+   "i": 85,
+   "name": "Филя",
+   "text": "Sıcacık! Dışarıda ise ayaz var.",
+   "shift_now": 0.0,
+   "src_mos": 3.18,
+   "now": {
+    "mos": 3.29,
+    "clear": 80.0,
+    "lid": 0.992,
+    "heard": "Sıçıcık dışarıda ise ayaz var.",
+    "sim_ru": 0.693,
+    "sim_nat": 0.693,
+    "f0": 291,
+    "dur": 1.62
+   },
+   "nopitch": {
+    "mos": 3.29,
+    "clear": 80.0,
+    "lid": 0.992,
+    "heard": "Sıçıcık dışarıda ise ayaz var.",
+    "sim_ru": 0.693,
+    "sim_nat": 0.693,
+    "f0": 291,
+    "dur": 1.62
+   },
+   "clone": {
+    "mos": 3.31,
+    "clear": 100.0,
+    "lid": 0.997,
+    "heard": "Sıcacık. Dışarıda ise ayaz var.",
+    "sim_ru": 0.714,
+    "sim_nat": 0.714,
+    "f0": 287,
+    "dur": 1.7
+   },
+   "clone_nv": {
+    "mos": 2.97,
+    "clear": 100.0,
+    "lid": 0.998,
+    "heard": "Sıcacık. Dışarıda ise ayaz var.",
+    "sim_ru": 0.689,
+    "sim_nat": 0.689,
+    "f0": 302,
+    "dur": 2.14
+   },
+   "calm": {
+    "mos": 3.36,
+    "clear": 0.0,
+    "lid": 0.0,
+    "heard": "Suciudzuk, tu się rödejse, a jazlar.",
+    "sim_ru": 0.697,
+    "sim_nat": 0.697,
+    "f0": 305,
+    "dur": 2.02
+   }
+  }
+ ]
+}
