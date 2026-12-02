@@ -1,5 +1,5 @@
-Проверка: 2026-12-01 19:31 МСК
-Проб Globalping всего: 5618, в России: 172
+Проверка: 2026-12-02 16:09 МСК
+Проб Globalping всего: 5608, в России: 173
   1× Ilanskiy — Rostelecom
   1× Irkutsk — BaikalWestCom
   1× Kazan — Alex Group
@@ -19,7 +19,7 @@
   1× Moscow — Beget
   1× Moscow — Citytelecom
   1× Moscow — Cloud assets
-  1× Moscow — Cloud.ru
+  4× Moscow — Cloud.ru
   2× Moscow — Datacheap
   1× Moscow — Denis Aleksandrovich Iakovlev
   1× Moscow — Digital Network
@@ -37,7 +37,7 @@
   3× Moscow — IOT
   1× Moscow — IQHost
   1× Moscow — ITSOFT
-  3× Moscow — Ilia Baikov
+  2× Moscow — Ilia Baikov
   1× Moscow — JOINT-STOCK COMPANY "TELEPORT TELECOM"
   2× Moscow — LIGHT NODE
   1× Moscow — MASTERHOST
@@ -55,12 +55,12 @@
   1× Moscow — RS-Media
   1× Moscow — Relink
   1× Moscow — RocketCloud.ru
+  1× Moscow — SBCLOUD
   3× Moscow — SERV.HOST GROUP
   4× Moscow — Selectel
   1× Moscow — ServTech
   1× Moscow — Smart Ape
   1× Moscow — SpaceWeb
-  1× Moscow — Start2
   1× Moscow — Sun Network Company
   2× Moscow — TIME-HOST
   8× Moscow — Timeweb
@@ -82,7 +82,6 @@
   2× Obninsk — EuroByte
   1× Omsk — Osnova Data Net
   1× Orenburg — Goroshko Evgeniy Andreevich
-  1× Otradnyy — Region Svyaz Konsalt
   1× Penza — ER-Telecom Holding
   1× Rostov-on-Don — MTS
   1× Saint Petersburg — Aeza Group
@@ -110,89 +109,83 @@
   1× Yekaterinburg — Izet Telecom Ural
   1× Yoshkar-Ola — Rostelecom
   1× Yuzhno-Sakhalinsk — S.SETEVAYA SVYAZ
-Режим по сетям: [{'magic': 'Saint Petersburg', 'limit': 20}, {'magic': 'Moscow', 'limit': 14}, {'magic': 'Rostelecom', 'limit': 6}, {'magic': 'ER-Telecom', 'limit': 5}, {'magic': 'Selectel', 'limit': 3}]
-Городов: 29, запрашиваю до 48 проб
+Режим по сетям: [{'magic': 'Saint Petersburg', 'limit': 15}, {'magic': 'Moscow', 'limit': 10}, {'magic': 'Rostelecom', 'limit': 6}, {'magic': 'ER-Telecom', 'limit': 5}]
+Городов: 28, запрашиваю до 36 проб
 
-=== Результат по точкам (регион — сеть: вход :22)
-Ilanskiy (Eastern Europe) — Rostelecom AS12389: ОК 90 мс
-Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 39 мс
-Moscow (Eastern Europe) — AI DATACENTER AS204997: ОК 28 мс
-Moscow (Eastern Europe) — AI DATACENTER AS205090: ОК 21 мс
-Moscow (Eastern Europe) — ARGOTEL AS RU AS208427: ОК 23 мс
-Moscow (Eastern Europe) — ER-Telecom Holding AS25446: ОК 25 мс
-Moscow (Eastern Europe) — EuroByte AS210079: ОК 42 мс
-Moscow (Eastern Europe) — FIRST SERVER AS50113: ОК 37 мс
-Moscow (Eastern Europe) — HOSTKEY AS50867: ОК 23 мс
-Moscow (Eastern Europe) — Hosting technology AS48282: ОК 37 мс
-Moscow (Eastern Europe) — Ilia Baikov AS41745: ОК 32 мс
-Moscow (Eastern Europe) — LIGHT NODE AS154177: ОК 47 мс
-Moscow (Eastern Europe) — Mediasoft ekspert AS48347: ОК 24 мс
-Moscow (Eastern Europe) — Selectel AS50340: ОК 20 мс
-Moscow (Eastern Europe) — TIME-HOST AS212913: ОК 26 мс
-Moscow (Eastern Europe) — Timeweb AS9123: ОК 27 мс
-Moscow (Eastern Europe) — Yandex.Cloud AS200350: ОК 22 мс
-Naberezhnyye Chelny (Eastern Europe) — ER-Telecom Holding AS42116: ОК 40 мс
-Penza (Eastern Europe) — ER-Telecom Holding AS41754: ОК 58 мс
-Saint Petersburg (Eastern Europe) — Aeza Group AS216246: ОК 48 мс
-Saint Petersburg (Eastern Europe) — Alex Group AS212165: ОК 12 мс
-Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 52 мс
-Saint Petersburg (Eastern Europe) — EDIS AS57169: ОК 13 мс
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: ОК 40 мс
-Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: ОК 35 мс
-Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс
-Saint Petersburg (Eastern Europe) — Miran AS41722: ОК 12 мс
-Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: ОК 28 мс
-Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: ОК 12 мс
-Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: ОК 19 мс
-Saint Petersburg (Eastern Europe) — Selectel AS49505: ОК 17 мс
-Saint Petersburg (Eastern Europe) — SkyNET AS35807: ОК 13 мс
-Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс
-Saint Petersburg (Eastern Europe) — VPS AS200487: ОК 39 мс
-Tula (Eastern Europe) — ER-Telecom Holding AS52207: ОК 34 мс
-Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 40 мс
+=== Результат по точкам (регион — сеть: выход :8080 | выход :80 | вход :22)
+Ilanskiy (Eastern Europe) — Rostelecom AS12389: НЕТ | ОК 93 мс | ОК 90 мс
+Kostroma (Eastern Europe) — Rostelecom AS12389: ОК 41 мс | ОК 43 мс | ОК 44 мс
+Moscow (Eastern Europe) — AI DATACENTER AS205090: — | ОК 25 мс | —
+Moscow (Eastern Europe) — ARGOTEL AS RU AS208427: ОК 29 мс | — | —
+Moscow (Eastern Europe) — Aeza Group AS216246: — | — | ОК 29 мс
+Moscow (Eastern Europe) — Alex Group AS212165: НЕТ | — | —
+Moscow (Eastern Europe) — Cloud.ru AS208677: ОК 24 мс | ОК 25 мс | —
+Moscow (Eastern Europe) — Datacheap AS16262: — | — | ОК 21 мс
+Moscow (Eastern Europe) — ER-Telecom Holding AS25446: НЕТ | НЕТ | ОК 24 мс
+Moscow (Eastern Europe) — EuroByte AS210079: ОК 39 мс | НЕТ | ОК 40 мс
+Moscow (Eastern Europe) — HOSTKEY AS50867: НЕТ | ОК 21 мс | ОК 20 мс
+Moscow (Eastern Europe) — Hosting technology AS48282: НЕТ | НЕТ | ОК 45 мс
+Moscow (Eastern Europe) — IOT AS29182: — | — | ОК 21 мс
+Moscow (Eastern Europe) — Ilia Baikov AS41745: — | ОК 22 мс | —
+Moscow (Eastern Europe) — Mediasoft ekspert AS48347: НЕТ | НЕТ | ОК 24 мс
+Moscow (Eastern Europe) — Selectel AS50340: ОК 20 мс | ОК 21 мс | ОК 21 мс
+Moscow (Eastern Europe) — Timeweb AS9123: НЕТ | НЕТ | ОК 27 мс
+Moscow (Eastern Europe) — Yandex.Cloud AS200350: НЕТ | НЕТ | ОК 20 мс
+Naberezhnyye Chelny (Eastern Europe) — ER-Telecom Holding AS42116: НЕТ | ОК 38 мс | ОК 38 мс
+Penza (Eastern Europe) — ER-Telecom Holding AS41754: НЕТ | НЕТ | ОК 43 мс
+Saint Petersburg (Eastern Europe) — Aeza Group AS216246: НЕТ | НЕТ | ОК 32 мс
+Saint Petersburg (Eastern Europe) — Alex Group AS212165: НЕТ | НЕТ | ОК 12 мс
+Saint Petersburg (Eastern Europe) — Citytelecom AS28762: ОК 35 мс | НЕТ | ОК 32 мс
+Saint Petersburg (Eastern Europe) — EDIS AS57169: НЕТ | НЕТ | ОК 12 мс
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS41733: НЕТ | НЕТ | ОК 37 мс
+Saint Petersburg (Eastern Europe) — ER-Telecom Holding AS51570: НЕТ | НЕТ | ОК 35 мс
+Saint Petersburg (Eastern Europe) — H2NEXUS CLOUD SERVICES - FZCO AS215730: ОК 8 мс | ОК 9 мс | ОК 9 мс
+Saint Petersburg (Eastern Europe) — Miran AS41722: НЕТ | НЕТ | ОК 12 мс
+Saint Petersburg (Eastern Europe) — New Hosting Technologies AS216334: ОК 17 мс | НЕТ | ОК 27 мс
+Saint Petersburg (Eastern Europe) — Petersburg Internet Network AS216368: НЕТ | НЕТ | ОК 13 мс
+Saint Petersburg (Eastern Europe) — SPRINTHOST.RU AS35278: НЕТ | НЕТ | ОК 25 мс
+Saint Petersburg (Eastern Europe) — Selectel AS49505: НЕТ | НЕТ | ОК 25 мс
+Saint Petersburg (Eastern Europe) — SkyNET AS35807: НЕТ | НЕТ | ОК 13 мс
+Saint Petersburg (Eastern Europe) — VEESP AS43317: ОК 12 мс | ОК 12 мс | ОК 15 мс
+Saint Petersburg (Eastern Europe) — VPS AS200487: НЕТ | НЕТ | ОК 35 мс
+Tula (Eastern Europe) — ER-Telecom Holding AS52207: НЕТ | НЕТ | ОК 25 мс
+Yoshkar-Ola (Eastern Europe) — Rostelecom AS12389: ОК 36 мс | ОК 34 мс | ОК 37 мс
 
-Точек, откуда НАШ сервер открывается: 36 из 36
-  вход :22: открыт из 36 из 36
+Точек, откуда НАШ сервер открывается: 15 из 37
+  выход :8080: открыт из 10 из 37
+  выход :80: открыт из 11 из 37
+  вход :22: открыт из 32 из 37
 
-=== Данные после соединения (http): вход :22 (SSH) | вход :443 (XRay)
-Ilanskiy — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Kostroma — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — AI DATACENTER AS204997: — | Request timed out while establishing the TCP connection. (15002 мс)
-Moscow — ARGOTEL AS RU AS208427: — | Request timed out while establishing the TCP connection. (15001 мс)
-Moscow — Aeza Group AS216246: — | Request timed out while establishing the TCP connection. (15001 мс)
-Moscow — ER-Telecom Holding AS25446: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15002 мс)
-Moscow — EuroByte AS210079: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (14999 мс)
-Moscow — FIRST SERVER AS50113: Request timed out while establishing the TCP connection. (15003 мс) | Request timed out while establishing the TCP connection. (15002 мс)
-Moscow — HOSTKEY AS50867: Request timed out while establishing the TCP connection. (15002 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — Hosting technology AS48282: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — IHOR HOSTING AS209641: — | Request timed out while establishing the TCP connection. (14999 мс)
-Moscow — IOT AS29182: Request timed out while establishing the TCP connection. (15002 мс) | —
-Moscow — Ilia Baikov AS41745: Request timed out while establishing the TCP connection. (15000 мс) | —
-Moscow — LIGHT NODE AS154177: Request timed out while establishing the TCP connection. (15001 мс) | —
-Moscow — Mediasoft ekspert AS48347: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Moscow — OJSC National Cable Networks AS42610: Request timed out while establishing the TCP connection. (15004 мс) | —
-Moscow — OKB PROGRESS AS39238: Request timed out while establishing the TCP connection. (15001 мс) | —
-Moscow — QWARTA AS50214: — | Request timed out while establishing the TCP connection. (15017 мс)
-Moscow — Selectel AS50340: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — TIME-HOST AS212913: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — Timeweb AS9123: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Moscow — Yandex.Cloud AS200350: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (14999 мс)
-Naberezhnyye Chelny — ER-Telecom Holding AS42116: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Penza — ER-Telecom Holding AS41754: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — Aeza Group AS216246: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15002 мс)
-Saint Petersburg — Alex Group AS212165: Request timed out while establishing the TCP connection. (15003 мс) | Request timed out while establishing the TCP connection. (14998 мс)
-Saint Petersburg — Citytelecom AS28762: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — EDIS AS57169: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — ER-Telecom Holding AS41733: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — ER-Telecom Holding AS51570: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO AS215730: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — Miran AS41722: Request timed out while establishing the TCP connection. (15003 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — New Hosting Technologies AS216334: Request timed out while establishing the TCP connection. (14999 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — Petersburg Internet Network AS216368: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (14998 мс)
-Saint Petersburg — SPRINTHOST.RU AS35278: Request timed out while establishing the TCP connection. (14998 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — Selectel AS49505: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (14999 мс)
-Saint Petersburg — SkyNET AS35807: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Saint Petersburg — VEESP AS43317: Request timed out while establishing the TCP connection. (14973 мс) | Request timed out while establishing the TCP connection. (15001 мс)
-Saint Petersburg — VPS AS200487: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (14999 мс)
-Tula — ER-Telecom Holding AS52207: Request timed out while establishing the TCP connection. (15000 мс) | Request timed out while establishing the TCP connection. (15000 мс)
-Yoshkar-Ola — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15001 мс) | Request timed out while establishing the TCP connection. (15001 мс)
+=== Данные после соединения (http): лента 98 КБ
+Ilanskiy — Rostelecom AS12389: Request timed out while establishing the TCP connection. (14999 мс)
+Kostroma — Rostelecom AS12389: код 200 (209 мс)
+Moscow — AI DATACENTER AS205090: Request timed out while establishing the TCP connection. (15003 мс)
+Moscow — Cloud.ru AS208677: Request timed out while establishing the TCP connection. (15002 мс)
+Moscow — ER-Telecom Holding AS25446: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — EuroByte AS210079: Request timed out while establishing the TCP connection. (15001 мс)
+Moscow — HOSTKEY AS50867: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — Hosting technology AS48282: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — Mediasoft ekspert AS48347: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — OJSC National Cable Networks AS42610: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — Selectel AS50340: код 200 (120 мс)
+Moscow — Timeweb AS9123: Request timed out while establishing the TCP connection. (15000 мс)
+Moscow — Yandex.Cloud AS200350: Request timed out while establishing the TCP connection. (15000 мс)
+Naberezhnyye Chelny — ER-Telecom Holding AS42116: Request timed out while establishing the TCP connection. (15000 мс)
+Penza — ER-Telecom Holding AS41754: Request timed out while establishing the TCP connection. (14999 мс)
+Saint Petersburg — Aeza Group AS216246: Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — Alex Group AS212165: Request timed out while establishing the TCP connection. (15002 мс)
+Saint Petersburg — Citytelecom AS28762: Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — EDIS AS57169: Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — ER-Telecom Holding AS41733: Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — ER-Telecom Holding AS51570: Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — H2NEXUS CLOUD SERVICES - FZCO AS215730: код 200 (53 мс)
+Saint Petersburg — Miran AS41722: Request timed out while establishing the TCP connection. (15002 мс)
+Saint Petersburg — New Hosting Technologies AS216334: Request timed out while establishing the TCP connection. (15003 мс)
+Saint Petersburg — Petersburg Internet Network AS216368: Request timed out while establishing the TCP connection. (15001 мс)
+Saint Petersburg — SPRINTHOST.RU AS35278: Request timed out while establishing the TCP connection. (15003 мс)
+Saint Petersburg — Selectel AS49505: Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — SkyNET AS35807: Request timed out while establishing the TCP connection. (15000 мс)
+Saint Petersburg — VEESP AS43317: код 200 (60 мс)
+Saint Petersburg — VPS AS200487: Request timed out while establishing the TCP connection. (15000 мс)
+Tula — ER-Telecom Holding AS52207: Request timed out while establishing the TCP connection. (15000 мс)
+Yoshkar-Ola — Rostelecom AS12389: Request timed out while establishing the TCP connection. (15000 мс)
