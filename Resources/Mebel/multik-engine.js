@@ -1061,11 +1061,11 @@ MK.compile = function (ep, lib, audio) {
       const over = vis.length ? C[vis[vis.length - 1]].x - .93 : 0; if (over > 0) vis.forEach(id => C[id].x = Math.max(.07, C[id].x - over));
       if (vis.length > 6) vis.forEach((id, i) => { if (i % 2) C[id].z = .6; }); }
     // 02.12.2026 проба «не в ряд» (Михаил: «если герои будут в разных местах — будет интересней?»): в сцене от 3 героев — две линии по глубине.
-    // Впереди — 2 (при 5+ — 3) героя с наибольшим числом реплик в сцене, остальные — на второй линии (z = MK.STAGE_Z, по умолчанию .9 ≈ 1,35 м дальше)
+    // Впереди — 2 (при 5+ — 3) героя с наибольшим числом реплик в сцене, остальные — на второй линии (z = MK.STAGE_Z, по умолчанию 1.5 ≈ 2,3 м дальше)
     // Передние — равномерно по ширине, задние — в просветы между ними (голова видна). MK.STAGE = false — как было (все на одной линии).
     if (MK.STAGE !== false) { const vis = Object.keys(C).filter(id => C[id].vis && !C[id].z);
       if (vis.length >= 3) { const ln = {}; for (const st of sc.steps || []) if (st.say && C[st.who]) ln[st.who] = (ln[st.who] || 0) + 1; for (const id of vis) if (/^барсик$/i.test(((lib.characters[id] || {}).spec || {}).name || '')) ln[id] = (ln[id] || 0) + 3;   /* Барсик — герой сериала: чаще впереди */
-        const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : .9;
+        const ord = vis.slice().sort((a, b) => (ln[b] || 0) - (ln[a] || 0) || C[a].x - C[b].x), nF = vis.length >= 5 ? 3 : 2, Z2 = MK.STAGE_Z != null ? MK.STAGE_Z : 1.5;
         const F = ord.slice(0, nF).sort((a, b) => C[a].x - C[b].x), B = ord.slice(nF).sort((a, b) => C[a].x - C[b].x);
         const FX = nF === 3 ? [.27, .5, .73] : [.36, .64], BX = nF === 3 ? [.385, .615, .16, .84] : B.length === 1 ? [.5] : [.5, .2, .8];
         F.forEach((id, i) => { C[id].x = FX[i]; });
@@ -1272,6 +1272,15 @@ MK.compile = function (ep, lib, audio) {
           let back = null; for (let i = cam.length - 1; i >= 1; i--) { const c = cam[i]; if (c.auto && !c.shake && c.t > t0 - .25 && c.t < t1 + .4) { if (!back || c.t > back.t) back = c; cam.splice(i, 1); } }
           if (!back) back = cam.filter(c => !c.shake && c.t <= t0).pop() || cam[0]; const ret = Object.assign({}, back, { t: t1, cut: true, auto: true }); delete ret.cold;
           cam.push(Object.assign({ t: t0, mode: 'prop', on: w.on || null, prop: w.other ? (props.find(p => p.id === w.pid) || {}).type : MAIN.type, cut: true, auto: true }, w.pid ? { pid: w.pid } : {}, w.lens ? { lens: true } : {}), ret); cam.sort((a, b) => a.t - b.t); lastPropCam = t + t0; { const sp = w.pid ? props.find(p => p.id === w.pid) : props.find(p => p.type === MAIN.type && (!w.on || MK.propAt(p, t1 - .1).holder === w.on)); if (sp) lastPropOpen = MK.propAt(sp, t1 - .1).openK > .5; } } } }
+    // 02.12 проба 2 «у задних своё дело»: герой второй линии, пока молчит и стоит, раз в 3–5 с тихо что-то делает (без звука) — кадр живой, когда говорят другие
+    if (MK.STAGE !== false && MK.BUSY !== false) { const out = /^(winter|forest|meadow|yard|beach|playground|street)$/.test(lspec.type || '');
+      const L = out ? ['lookaround', 'stretch', 'listen', 'jump', 'scratch', 'nod'] : ['listen', 'nod', 'lookaround', 'scratch', 'stretch'];
+      let q = si * 3;
+      for (const id in C) { const ch = C[id]; if (!(ch.z > .3) || !ch.vis || ch.ev.some(e => e.k === 'vis' || e.k === 'persist' || (e.k === 'act' && e.n === 'ride'))) continue;
+        const busy = ch.ev.filter(e => e.t1 != null && (e.k === 'act' || e.k === 'say' || e.k === 'move')).map(e => [e.t - .7, e.t1 + .7]);
+        let tt = 1.2 + (q % 3) * .8; const D = 1.7;
+        while (tt + D < sdur - 1.5) { if (busy.some(b => tt < b[1] && tt + D > b[0])) { tt += .4; continue; } ch.ev.push({ t: tt, k: 'act', n: L[q++ % L.length], t1: tt + D, bg: true }); tt += D + 3 + (q % 3); }
+        ch.ev.sort((a, b) => a.t - b.t); } }
     segs.push({ kind: 'scene', t0: t, t1: t + sdur, sc, loc: buildLocation(lspec), lspec, lkey: canon(lspec), C, props, cam, idx: si, theme: sc.theme || ep.theme || null, cold: cold || undefined, mainAt: mainAt != null ? t + mainAt : undefined });
     music.push({ t0: t, t1: t + sdur, mood: sc.music || ep.music || 'happy' });
     t += sdur;
