@@ -92,6 +92,7 @@ const blocked = d => { try { const t = (d.title || '') + ' ' + ((d.body && d.bod
 const idOf = c => (c.getAttribute('data-item-id') || c.id || '').replace(/\D/g, '');
 const itemLinks = d => [...d.querySelectorAll('a[href]')].filter(a => /_\d{9,11}(\?|$)/.test(a.getAttribute('href') || ''));
 const sellers = {};
+let a910card = '';   // 2.12: опыт «A910 в наличии» — что видно в карточке выдачи (есть ли пометка о наличии)
 async function pages() {   // просмотры со страниц объявлений: видны и без входа; заодно — что объявление живо и какой у него заголовок
   S('# СТРАНИЦЫ ОБЪЯВЛЕНИЙ (заголовок | просмотры всего | сегодня | дата)');
   for (const id of Object.keys(IDS)) {
@@ -186,6 +187,8 @@ async function serp(q, wide, p, retry) {
     }
     return { t, pr, promo, sale };
   });
+  const c910 = cards.find(c => IDS[idOf(c)] === 'A910');
+  if (c910 && !a910card) a910card = q + ': ' + (c910.innerText || '').replace(/\s+/g, ' ').slice(0, 260);
   const cnt = ((d.querySelector('[data-marker="page-title/count"]') || {}).innerText || '').trim();
   S((wide ? '## ' : '- ') + q + ' | всего ' + cnt + ' | НАШИ: ' + (ours.join(', ') || 'нет на 1-й стр.') + ' | продвинуто в десятке: ' + top.slice(0, 10).filter(x => x.promo).length + ' | со скидкой в десятке: ' + top.slice(0, 10).filter(x => x.sale).length +
     (wide ? '\n   ' + top.slice(0, 6).map((x, i) => (i + 1) + ') ' + x.t.slice(0, 44) + ' ' + x.pr + (x.promo ? ' П' : '') + (x.sale ? ' С' : '')).join(' ; ') : ''));
@@ -244,6 +247,7 @@ async function profile(href, s) {
       if (fresh.length) S('\n# ПРОФИЛИ НОВЫХ СОСЕДЕЙ');
       for (const s of fresh) { if (!(await profile(s.h, s))) break; await pause(); }
     }
+    S('\n# КАРТОЧКА A910 В ВЫДАЧЕ: ' + (a910card || 'на первых страницах не встретилась'));
     document.getElementById('nd_fr')?.remove();
     L('ВСЁ');
   } catch (e) { L('ОШИБКА', String(e && e.stack || e).slice(0, 300)); }
