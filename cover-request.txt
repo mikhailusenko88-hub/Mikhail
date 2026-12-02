@@ -1,4 +1,10 @@
-# 2026-12-02 — серия 43: японская обложка k30 на элементах 43b (как выложенные «k30, смех»), en — для сверки с выложенной
-43e 43 k30.py el=43b
-en;EPISODE 43;A BUTTERFLY|IN WINTER?!
-ja;第43話;冬に|ちょうちょ？！
+# 2026-12-02 — сборник 42–44 (ср 09.12, 3 серии; обложка k30: фон 44c, будильник 42c и смеющиеся герои — covers/sb42-44): 8 языков, en — для сверки
+sb42-44 sb42-44 k30.py el=44c
+en;25 MIN;3 EPISODES|IN A ROW!
+es;25 MIN;¡3 EPISODIOS|SEGUIDOS!
+pt;25 MIN;3 EPISÓDIOS|SEGUIDOS!
+de;25 MIN.;3 FOLGEN|AM STÜCK!
+hi;25 मिनट;लगातार|3 एपिसोड!
+fr;25 MIN;3 ÉPISODES|À LA SUITE !
+ar;25 دقيقة;3 حلقات|متتالية!
+ja;25分;3話|つづけて！
