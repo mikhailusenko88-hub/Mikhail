@@ -6,8 +6,8 @@ import json, sys
 
 src, vj = sys.argv[1], sys.argv[2]
 s = open(src, encoding="utf-8").read()
-if "VOICE_EQ" in s:
-    print("эквалайзер уже вписан"); sys.exit(0)
+import re
+old = re.search(r"VOICE_EQ = \{.*?\n\}\n", s, re.S)    # 02.12: уже вписан — пересобрать из voices.json (раньше молча пропускал)
 V = json.load(open(vj, encoding="utf-8"))["voices"]
 eq = {}
 for name, v in V.items():
@@ -18,6 +18,10 @@ for name, v in V.items():
         f += f"firequalizer=gain_entry='{ent}':zero_phase=on,"
     if f:
         eq[name] = f
+if old:
+    s = s[:old.start()] + "VOICE_EQ = " + json.dumps(eq, ensure_ascii=False, indent=1) + "\n" + s[old.end():]
+    open(src, "w", encoding="utf-8").write(s)
+    print("эквалайзер пересобран:", ", ".join(eq) or "нет голосов с eq"); sys.exit(0)
 a1 = "def _to_audio(wav, path):\n"
 a2 = '    af = ("silenceremove='
 a3 = "            _to_audio(wav, path)\n"
