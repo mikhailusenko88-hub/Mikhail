@@ -66,6 +66,9 @@ for n in os.listdir(OUT):
 for n in os.listdir(TMP): os.remove(os.path.join(TMP, n))
 
 # ---------- список серий ----------
+# 02.12.2026: у серий на YouTube есть переводы названий (дубляж), и сервер за границей получал АНГЛИЙСКИЕ названия.
+# По ним номер серии не читался, серии путались (ролики «6 серия» 01–02.12 нарезаны из 33 и 34 серий). Просим русские.
+YT_LANG = ['--extractor-args', 'youtube:lang=ru', '--extractor-args', 'youtubetab:lang=ru', '--add-header', 'Accept-Language:ru-RU,ru;q=0.9']
 def flat(url, extra=()):
     r = run(['yt-dlp', '--js-runtimes', 'deno', '--flat-playlist', '-J', '--playlist-end', '80', *extra, url], timeout=300)
     try: return json.loads(r.stdout).get('entries') or []
@@ -73,6 +76,7 @@ def flat(url, extra=()):
 def ep_num(title):
     t = title or ''
     m = re.search(r'(\d+)\s*[-]?\s*сери', t, re.I) or re.search(r'сери[яи]\s*[№#:]?\s*(\d+)', t, re.I)
+    m = m or re.search(r'\bepisode\s*[№#:]?\s*(\d+)', t, re.I)   # 02.12.2026: запас, если YouTube отдал английское название
     return int(m.group(1)) if m else None
 STOP = set('кот барсик мультик мультфильм для детей серия серии новая часть и в на с о the a'.split())
 def toks(t):
@@ -90,12 +94,14 @@ def same(t1, t2):
     return j >= 0.3
 
 episodes = []
-for e in flat(YT_CHANNEL):
+for e in flat(YT_CHANNEL, YT_LANG):
     t = e.get('title') or ''; d = e.get('duration') or 0
     if not e.get('id') or (d and d < 70): continue
     if 'все серии' in t.lower() or 'сборник' in t.lower(): continue
     episodes.append({'id': e['id'], 'title': t, 'url': 'https://www.youtube.com/watch?v=' + e['id'], 'src': 'youtube', 'num': ep_num(t), 'rutube': None, 'rtitle': None, 'dur': d})
 P('youtube серий:', len(episodes))
+_lat = [e['title'] for e in episodes if not re.search('[а-яё]', e['title'], re.I)]
+if episodes and len(_lat) * 2 > len(episodes): P('!! названия YouTube не на русском:', _lat[:3], '— номера беру из «Episode N», надписи в ролике — без названия')
 rt = []
 for e in flat(RUTUBE_CHANNEL):
     t = e.get('title') or ''; d = e.get('duration') or 0
@@ -112,7 +118,13 @@ for r_ in rt:
     if r_.get('dur'):
         near = [e for e in free if e.get('dur') and abs(e['dur'] - r_['dur']) <= 2]
         if len(near) == 1: m = near[0]
-        elif near: m = next((e for e in near if same(e['title'], r_['title'])), None) or min(near, key=lambda e: abs((e['num'] or 0) - (r_['num'] or 0)))
+        elif near:
+            # несколько видео той же длины: по названию, иначе по близкому номеру (на YouTube ранние серии сдвинуты на 1–2);
+            # 02.12.2026: «первое попавшееся» больше не берём — лучше резать с Rutube, чем подписать чужую серию
+            m = next((e for e in near if same(e['title'], r_['title'])), None)
+            if not m and r_['num'] is not None:
+                kn = [e for e in near if e['num'] is not None and abs(e['num'] - r_['num']) <= 2]
+                if kn: m = min(kn, key=lambda e: abs(e['num'] - r_['num']))
     if not m: m = next((e for e in free if same(e['title'], r_['title'])), None)
     if m: m['rutube'] = r_['url']; m['rtitle'] = r_['title']; m['rnum'] = r_['num']
     else: episodes.append(r_)
@@ -120,6 +132,33 @@ for e in episodes:
     if e.get('rnum'): e['num'] = e['rnum']
 
 if not episodes: P('серий нет'); sys.exit(0)
+
+# ---------- сверка ленты (02.12.2026) ----------
+# Ролик из YouTube-видео X, а подпись другой серии: номер в русском названии X отличается больше чем на 2
+# и название не похоже. Такие ролики (надпись вшита в картинку) убираем, а их отрезки — из учёта, чтобы серия
+# нарезалась заново правильно. Запуск только сверки: shorts-cut fix
+def _hook_of(it): return (it.get('title') or '').split(' 🐱')[0]
+_by_id = {e['id']: e for e in episodes if e['src'] == 'youtube'}
+_bad = []
+for it in feed['items']:
+    e = _by_id.get(it.get('ep'))
+    if not e or not it.get('yt_url') or it.get('ep_num') is None: continue
+    n_yt = ep_num(e['title'])
+    if n_yt is not None and abs(n_yt - it['ep_num']) > 2 and not same(e.get('rtitle') or e['title'], _hook_of(it)):
+        _bad.append((it, e, n_yt))
+for it, e, n_yt in _bad:
+    P('!! ролик', it['file'], 'подписан', it['ep_num'], 'серия, а нарезан из', n_yt, 'серии (' + e['title'][:50] + ') — убираю')
+    for n in (it['file'], it['file'][:-4] + '.jpg'):
+        if os.path.exists(os.path.join(OUT, n)): os.remove(os.path.join(OUT, n))
+    st_ = state['episodes'].get(it['ep'])
+    if st_: st_['segments'] = [s_ for s_ in st_['segments'] if list(s_) != [it.get('start'), it.get('end')]]
+    state['made'] = [m_ for m_ in state['made'] if m_.get('file') != it['file']]
+if _bad:
+    _gone = {it['file'] for it, _, _ in _bad}
+    feed['items'] = [it for it in feed['items'] if it['file'] not in _gone]
+    json.dump(feed, open(feed_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); save_state()
+P('сверка ленты: убрано', len(_bad))
+if len(sys.argv) > 1 and sys.argv[1] == 'fix': sys.exit(0)
 
 def key(ep): return ep['id']
 def used(ep): return state['episodes'].get(key(ep), {}).get('segments', [])
@@ -147,7 +186,7 @@ for ep in order:
     if os.path.exists(mp4): os.remove(mp4)
     P('серия:', ep['num'], ep['title'][:70])
     if ep['src'] == 'youtube':
-        run(['nice', '-n', '10', 'yt-dlp', '--js-runtimes', 'deno', '-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', mp4, '--no-playlist', ep['url']], timeout=1800)
+        run(['nice', '-n', '10', 'yt-dlp', '--js-runtimes', 'deno', *YT_LANG, '-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', mp4, '--no-playlist', ep['url']], timeout=1800)
     if not os.path.exists(mp4) and ep.get('rutube'):
         run(['yt-dlp', '-f', 'bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', mp4, ep['rutube']], timeout=1800)
     if os.path.exists(mp4) and os.path.getsize(mp4) > 1_000_000: cand = ep; break
@@ -206,6 +245,7 @@ def clean_title(t):
     t = re.sub(r'\s+', ' ', t).strip(' .-—–|,')
     return t or 'Кот Барсик'
 hook = clean_title(cand.get('rtitle') or cand['title'])
+if not re.search('[а-яё]', hook, re.I): hook = 'Смотри, что было!'   # 02.12.2026: надпись в ролике — только по-русски
 num = cand.get('rnum') or cand['num']
 HOOKS = ['Что тут происходит?!', 'Ну и дела!', 'Вот это поворот!', 'Кто бы мог подумать!', 'Смотри, что было дальше!', 'Самый смешной момент!', 'Ты только посмотри!', 'Вот это да!']
 TAGS = '#КотБарсик #МультикиДляДетей #Shorts #Мультфильмы #ДетскиеМультфильмы #МультикиПроЖивотных #ДобрыеМультики #МультикДляМалышей #КотенокБарсик'
