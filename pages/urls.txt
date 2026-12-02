@@ -1,6 +1,1 @@
-https://www.oboykin.ru/about/predlozhit-tovar/
-https://www.oboykin.ru/actions/15-na-dekorativnyie-paneli-hi-wood/
-https://piterra.ru/company/fordealers/
-https://www.spbsnab.com/lepnina/stenovye-paneli/
-https://www.oboykin.ru/about/partners/
-https://piterra.ru/catalog/lepnina/
+https://crm.nashdekor.ru/api/outbox/status/66b3d55a-a153-4c30-a77f-bd231ace347c
