@@ -18,6 +18,8 @@ def _words(t):
     # латиница: «averigüemos» = «averiguemos», «adónde» = «a dónde» — это не ошибка голоса, а запись распознавателя
     import re, unicodedata
     t = t.lower().replace("ı", "i")   # турецкий: «I».lower() = «i», а распознаватель пишет «ı»
+    if globals().get("LANG") == "tr":   # «Dünya'nın» = «dünyanın»: апостроф перед окончанием распознаватель не пишет
+        t = re.sub(r"[’'`]", "", t)
     if all(ord(c) < 0x250 or not c.isalpha() for c in t):
         t = "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c))
         t = re.sub(r"\ba donde\b", "adonde", t)
