@@ -2,31 +2,31 @@
  "handle": "Zenzirz",
  "page_status": 200,
  "channel_id": "UCq7dHGqI1ECOL6PWtsx3qyQ",
- "title": "Zenzi",
+ "title": null,
  "description": "",
- "header": [
-  "599 подписчиков",
-  "57 видео"
- ],
+ "header": [],
  "alerts": [],
- "images": {
-  "avatar": "https://yt3.googleusercontent.com/68j-FXNtN4YUG55PBqdG6rYRxbd7PrZhVrDkpCvb3dASq-BF3ftfwpsKRl5eej1qGVAMHexsuA=s900-c-k-c0x00ffffff-no-rj",
-  "banner": "https://yt3.googleusercontent.com/TAc7Ka8gVswQ6WChlSZNsw9bpx8-OVVQ08Fga0yptLRV67Sz8TmqpDEjkaa6Bec6Q1JYEPkXHQ=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
- },
- "checked": "2026-12-01 06:54 UTC",
+ "images": {},
+ "checked": "2026-12-02 06:54 UTC",
  "shorts_status": 200,
  "shorts": [
   {
+   "id": "HLHiF6YTi-k",
+   "title": "Heavier every level. Watch the glass break. #3d #asmr #simulation  #animation #physics #relaxing",
+   "views": "6,9 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Heavier every level. Watch the glass break. #3d #asmr #simulation  #animation #physics #relaxing, 6,9 тысячи просмотров\""
+  },
+  {
    "id": "4uwtxppaczc",
    "title": "Slicing jelly with a press.3D simulation.#3dsimulation #satisfying #jelly  #asmr #3d #animation",
-   "views": "19 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Slicing jelly with a press.3D simulation.#3dsimulation #satisfying #jelly  #asmr #3d #animation, 19 тысяч просмотров\""
+   "views": "21 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Slicing jelly with a press.3D simulation.#3dsimulation #satisfying #jelly  #asmr #3d #animation, 21 тысяча просмотров\""
   },
   {
    "id": "34aitweHeTM",
    "title": "Weaker every level. 3D sand simulation. #3d #asmr #animation #satisfying #physics #3danimation",
-   "views": "7 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Weaker every level. 3D sand simulation. #3d #asmr #animation #satisfying #physics #3danimation, 7 тысяч просмотров\""
+   "views": "7,1 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Weaker every level. 3D sand simulation. #3d #asmr #animation #satisfying #physics #3danimation, 7,1 тысячи просмотров\""
   },
   {
    "id": "ttav4a2e-8E",
@@ -49,8 +49,8 @@
   {
    "id": "dUc9O6-e900",
    "title": "8 cubes vs 30,000 cubes. 3D simulation. #3d #asmr #animation #cubes #simulation #rigidbody",
-   "views": "2,4 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"8 cubes vs 30,000 cubes. 3D simulation. #3d #asmr #animation #cubes #simulation #rigidbody, 2,4 тысячи просмотров\""
+   "views": "2,5 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"8 cubes vs 30,000 cubes. 3D simulation. #3d #asmr #animation #cubes #simulation #rigidbody, 2,5 тысячи просмотров\""
   },
   {
    "id": "dsd7_-6mvxs",
@@ -61,8 +61,8 @@
   {
    "id": "D-xTjFDUlkw",
    "title": "Noodle simulation. Level after level 🍜 #3d #asmr #simulation  #animation #physics",
-   "views": "53 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Noodle simulation. Level after level 🍜 #3d #asmr #simulation  #animation #physics, 53 тысячи просмотров\""
+   "views": "55 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Noodle simulation. Level after level 🍜 #3d #asmr #simulation  #animation #physics, 55 тысяч просмотров\""
   },
   {
    "id": "INT2wMEUjYk",
@@ -85,8 +85,8 @@
   {
    "id": "CQ1PX6JR16A",
    "title": "Satisfying jelly cube simulation. #animation #3d #asmr #relaxing #3dsimulation #satisfying #jelly",
-   "views": "4,9 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Satisfying jelly cube simulation. #animation #3d #asmr #relaxing #3dsimulation #satisfying #jelly, 4,9 тысячи просмотров\""
+   "views": "5 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Satisfying jelly cube simulation. #animation #3d #asmr #relaxing #3dsimulation #satisfying #jelly, 5 тысяч просмотров\""
   },
   {
    "id": "H-g6wnl9ODg",
@@ -103,8 +103,8 @@
   {
    "id": "zu8nr0-szHs",
    "title": "Making noodles in 3D 🍜 So satisfying to watch. #3D #satisfying #noodles #animation  #asmr #physics",
-   "views": "2,6 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Making noodles in 3D 🍜 So satisfying to watch. #3D #satisfying #noodles #animation  #asmr #physics, 2,6 тысячи просмотров\""
+   "views": "2,7 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Making noodles in 3D 🍜 So satisfying to watch. #3D #satisfying #noodles #animation  #asmr #physics, 2,7 тысячи просмотров\""
   },
   {
    "id": "lpkaviGchrI",
@@ -121,8 +121,8 @@
   {
    "id": "UGpa-jsK0ok",
    "title": "Sticky caramel 3D simulation 🍬 #Shorts #3d #Caramel #Satisfying #asmr",
-   "views": "2,7 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Sticky caramel 3D simulation 🍬 #Shorts #3d #Caramel #Satisfying #asmr, 2,7 тысячи просмотров\""
+   "views": "2,8 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Sticky caramel 3D simulation 🍬 #Shorts #3d #Caramel #Satisfying #asmr, 2,8 тысячи просмотров\""
   },
   {
    "id": "Voi1EGeghbU",
@@ -169,8 +169,8 @@
   {
    "id": "whSelIDTAYQ",
    "title": "Noodle simulation. Which one did you like the most? #3d #asmr #noodles",
-   "views": "1,4 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Noodle simulation. Which one did you like the most? #3d #asmr #noodles, 1,4 тысячи просмотров\""
+   "views": "1,5 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Noodle simulation. Which one did you like the most? #3d #asmr #noodles, 1,5 тысячи просмотров\""
   },
   {
    "id": "Fh327erd39M",
@@ -217,8 +217,8 @@
   {
    "id": "CoMJdEQzzgI",
    "title": "3 gold spheres up to 48. #3d #asmr #soft  #3danimation",
-   "views": "2,2 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"3 gold spheres up to 48. #3d #asmr #soft  #3danimation, 2,2 тысячи просмотров\""
+   "views": "2,3 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"3 gold spheres up to 48. #3d #asmr #soft  #3danimation, 2,3 тысячи просмотров\""
   },
   {
    "id": "dZYrPlklbxU",
@@ -253,8 +253,8 @@
   {
    "id": "9ZHMVSR6QO4",
    "title": "0% Soft vs 200% Soft x Water. #3d #asmr",
-   "views": "996 просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% Soft vs 200% Soft x Water. #3d #asmr, 996 просмотров\""
+   "views": "1 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"0% Soft vs 200% Soft x Water. #3d #asmr, 1 тысяча просмотров\""
   },
   {
    "id": "GladDPjacKg",
@@ -265,14 +265,14 @@
   {
    "id": "kBWOEZogzmA",
    "title": "8 metal blocks versus 4096 metal blocks. #3d #asmr #physics #magnet",
-   "views": "2,7 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"8 metal blocks versus 4096 metal blocks. #3d #asmr #physics #magnet, 2,7 тысячи просмотров\""
+   "views": "2,8 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"8 metal blocks versus 4096 metal blocks. #3d #asmr #physics #magnet, 2,8 тысячи просмотров\""
   },
   {
    "id": "YKHt3Det5w4",
    "title": "1% Soft vs 100% #3d #asmr #physics #3danimation #3dasmr #soft",
-   "views": "592 просмотра",
-   "a11y": "Воспроизвести короткое видео \"1% Soft vs 100% #3d #asmr #physics #3danimation #3dasmr #soft, 592 просмотра\""
+   "views": "601 просмотр",
+   "a11y": "Воспроизвести короткое видео \"1% Soft vs 100% #3d #asmr #physics #3danimation #3dasmr #soft, 601 просмотр\""
   },
   {
    "id": "avFj74o_aiw",
@@ -289,127 +289,121 @@
   {
    "id": "TIxOYGWn1gA",
    "title": "1 kg vs 1000 kg. Which one of them did you like the most? #3danimation #3d #asmr #3dasmr  #physics",
-   "views": "328 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"1 kg vs 1000 kg. Which one of them did you like the most? #3danimation #3d #asmr #3dasmr  #physics, 328 тысяч просмотров\""
+   "views": "329 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"1 kg vs 1000 kg. Which one of them did you like the most? #3danimation #3d #asmr #3dasmr  #physics, 329 тысяч просмотров\""
   },
   {
    "id": "EjH3oKnhR70",
    "title": "0% Soft vs 100% Soft ? #3danimation #3d #asmr #soft #3dasmr  #physics",
    "views": "1,7 тыс. просмотров",
    "a11y": "Воспроизвести короткое видео \"0% Soft vs 100% Soft ? #3danimation #3d #asmr #soft #3dasmr  #physics, 1,7 тысячи просмотров\""
-  },
-  {
-   "id": "Tzkmo8vO4PA",
-   "title": "0% Soft vs 100% Soft. Which one did you like the most? #3danimation #3d #asmr #soft  #physics",
-   "views": "1,8 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"0% Soft vs 100% Soft. Which one did you like the most? #3danimation #3d #asmr #soft  #physics, 1,8 тысячи просмотров\""
   }
  ],
  "rss_status": 200,
  "rss": [
   {
+   "id": "HLHiF6YTi-k",
+   "published": "2026-12-01T10:00:30+00:00",
+   "title": "Heavier every level. Watch the glass break. #3d #asmr #simulation  #animation #physics #relaxing",
+   "views": 6959,
+   "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
+  },
+  {
    "id": "Aqn0GNmtxM4",
    "published": "2026-11-28T10:27:24+00:00",
    "title": "Level 1 vs Final Level: 3D Simulations.",
-   "views": 2618,
+   "views": 3104,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR#3dsimulation #satisfying #blender #compilation #oddlysatisfying #minecraft"
   },
   {
    "id": "4uwtxppaczc",
    "published": "2026-11-27T09:41:28+00:00",
    "title": "Slicing jelly with a press.3D simulation.#3dsimulation #satisfying #jelly  #asmr #3d #animation",
-   "views": 19355,
+   "views": 21629,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "34aitweHeTM",
    "published": "2026-11-26T09:43:28+00:00",
    "title": "Weaker every level. 3D sand simulation. #3d #asmr #animation #satisfying #physics #3danimation",
-   "views": 7059,
+   "views": 7143,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "ttav4a2e-8E",
    "published": "2026-11-24T09:45:34+00:00",
    "title": "Tiny brush vs giant brush. 3D simulation. #3d #satisfying #asmr #physics #animation #3danimation",
-   "views": 12594,
+   "views": 12713,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "b0gMBsRZi38",
    "published": "2026-11-23T09:53:29+00:00",
    "title": "More faces = more realistic paper. 3D simulation #3d #asmr  #physics #animation",
-   "views": 24485,
+   "views": 24561,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "o_gzNG3adM0",
    "published": "2026-11-22T09:57:35+00:00",
    "title": "Squeezing through the star. 3D simulation.  #3d #asmr #physics #animation #soft",
-   "views": 11223,
+   "views": 11277,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "dUc9O6-e900",
    "published": "2026-11-21T10:51:30+00:00",
    "title": "8 cubes vs 30,000 cubes. 3D simulation. #3d #asmr #animation #cubes #simulation #rigidbody",
-   "views": 2498,
+   "views": 2542,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR #simulation #rigidbody"
   },
   {
    "id": "dsd7_-6mvxs",
    "published": "2026-11-20T13:49:18+00:00",
    "title": "How do different materials fall? 3D simulation. #3d #asmr #animation #physics #grass  #3danimation",
-   "views": 3230,
+   "views": 3253,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR #grass"
   },
   {
    "id": "D-xTjFDUlkw",
    "published": "2026-11-19T10:57:25+00:00",
    "title": "Noodle simulation. Level after level 🍜 #3d #asmr #simulation  #animation #physics",
-   "views": 53450,
+   "views": 55561,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "INT2wMEUjYk",
    "published": "2026-11-18T10:34:32+00:00",
    "title": "Who survives the spike? 3D simulation. #3danimation #satisfying #relaxing",
-   "views": 22173,
+   "views": 22266,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "KTdXgOqwTd8",
    "published": "2026-11-17T12:22:11+00:00",
    "title": "Dropping weights from 1 to 1,000 kg on cubes. 3D simulation.#asmr #physics #rigidbody #simulation",
-   "views": 7067,
+   "views": 7100,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   },
   {
    "id": "V4WTR6bxu-Y",
    "published": "2026-11-16T10:07:54+00:00",
    "title": "Crushing simulation: a transparent cylinder at different softness levels. #3d #asmr #animation #soft",
-   "views": 4458,
+   "views": 4486,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content!  #3danimation #3D #satisfying #physics #marblerun #ASMR #soft"
   },
   {
    "id": "CQ1PX6JR16A",
    "published": "2026-11-15T10:00:39+00:00",
    "title": "Satisfying jelly cube simulation. #animation #3d #asmr #relaxing #3dsimulation #satisfying #jelly",
-   "views": 4986,
+   "views": 5021,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR #3dsimulation #satisfying #jelly #shorts #physics #oddlysatisfying"
   },
   {
    "id": "H-g6wnl9ODg",
    "published": "2026-11-13T15:15:35+00:00",
    "title": "Planet gravity on water. #blender #satisfying  #3d #asmr  #physics #3danimation",
-   "views": 3043,
-   "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
-  },
-  {
-   "id": "AUJSNvuvop8",
-   "published": "2026-11-12T13:15:01+00:00",
-   "title": "Grass simulation: 1 to 100,000 🌿 #blender #satisfying  #3d #animation #asmr #relaxing #physics",
-   "views": 1845,
+   "views": 3085,
    "desc": "Welcome to my channel! Exciting 3D simulations await you here. 🔔 Subscribe to see more 3D content! #3danimation #3D #satisfying #physics #marblerun #ASMR"
   }
  ],

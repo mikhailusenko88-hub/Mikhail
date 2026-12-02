@@ -1,11 +1,11 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-02 02:48 UTC
+Проверено: 2026-12-02 06:54 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
 - Шапка: 243 подписчика · 155 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-01 19:53 · 989 просм. · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
+- 2026-12-01 19:53 · 1110 просм. · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
 - 2026-11-29 22:40 · 152 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
 - 2026-11-27 16:47 · 1388 просм. · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
 - 2026-11-26 22:33 · 3494 просм. · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
@@ -22,7 +22,7 @@
 - 2026-11-15 21:20 · 2777 просм. · Can 1 ball fill the 🐱? Wait for 100%… 😳 #satisfying #physics #simulation · 4ejtez9n18c
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
-- 989 просмотров · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
+- 1 тыс. просмотров · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
 - 152 просмотра · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
 - 1,3 тыс. просмотров · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
 - 3,4 тыс. просмотров · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ

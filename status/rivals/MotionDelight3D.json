@@ -5,142 +5,172 @@
  "title": "MotionDelight 3D",
  "description": "Откройте для себя, как приятно наблюдать за движением в 3D.\n\nПосмотрите, как привычные инструменты и механизмы работают изнутри.\nУгадайте, чем закончатся забавные задачки по физике.\nПосмотрите, как па",
  "header": [
-  "8,6 тыс. подписчиков",
-  "71 видео"
+  "8,85 тыс. подписчиков",
+  "76 видео"
  ],
  "alerts": [],
  "images": {
   "avatar": "https://yt3.googleusercontent.com/FsTFN7spa0J17XpkGe1UxH-wIYJ8cBWisO9L6vUmLtIhVrJp9PXwFdw_VdrqqxbsKcgEIjWDe9g=s900-c-k-c0x00ffffff-no-rj",
   "banner": "https://yt3.googleusercontent.com/CnBv14-evey1JzXNx5zLjzJdIA0qqcp2qXvujx3PZPhODDYzvakeF8IOUu4nzlXBH8cxBwTQ=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
  },
- "checked": "2026-12-01 06:54 UTC",
+ "checked": "2026-12-02 06:54 UTC",
  "shorts_status": 200,
  "shorts": [
   {
+   "id": "WSBmL51uzEI",
+   "title": "Выдержат ли 4 яйца падение с 38 м? Слоу-мо 4 механизмов (3D CGI)",
+   "views": "729 просмотров",
+   "a11y": "Воспроизвести короткое видео \"Выдержат ли 4 яйца падение с 38 м? Слоу-мо 4 механизмов (3D CGI), 729 просмотров\""
+  },
+  {
+   "id": "pjmLYDmUQ0s",
+   "title": "Температуры плавления металлов — от галлия до вольфрама",
+   "views": "821 просмотр",
+   "a11y": "Воспроизвести короткое видео \"Температуры плавления металлов — от галлия до вольфрама, 821 просмотр\""
+  },
+  {
+   "id": "avFJX4Xglr4",
+   "title": "Белый свет в хрустальном шаре: каустика двойной радуги | 2D-симуляция оптики",
+   "views": "1,2 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Белый свет в хрустальном шаре: каустика двойной радуги | 2D-симуляция оптики, 1,2 тысячи просмотров\""
+  },
+  {
+   "id": "rlD2EKQsUPQ",
+   "title": "Переохлаждённая вода мгновенно замерзает и растёт в ледяную башню",
+   "views": "2,9 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Переохлаждённая вода мгновенно замерзает и растёт в ледяную башню, 2,9 тысячи просмотров\""
+  },
+  {
+   "id": "Z86X8Zk8mUE",
+   "title": "Бесконечная радужная спираль макарон | Приятный 3D-луп и тон Шепарда",
+   "views": "2,2 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Бесконечная радужная спираль макарон | Приятный 3D-луп и тон Шепарда, 2,2 тысячи просмотров\""
+  },
+  {
    "id": "LCWDLv__Hc4",
    "title": "5-ярусный карточный домик строится сам: следите за одной чёрно-золотой картой",
-   "views": "535 просмотров",
-   "a11y": "Воспроизвести короткое видео \"5-ярусный карточный домик строится сам: следите за одной чёрно-золотой картой, 535 просмотров\""
+   "views": "5,6 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"5-ярусный карточный домик строится сам: следите за одной чёрно-золотой картой, 5,6 тысячи просмотров\""
   },
   {
    "id": "2iH6mLTJMzA",
    "title": "6 вилок мира ищут свою розетку — защитные шторки UK Type G 3D",
-   "views": "34 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"6 вилок мира ищут свою розетку — защитные шторки UK Type G 3D, 34 тысячи просмотров\""
+   "views": "174 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"6 вилок мира ищут свою розетку — защитные шторки UK Type G 3D, 174 тысячи просмотров\""
   },
   {
    "id": "1j10bBuYhhg",
    "title": "Синтезатор внутри синтезатора | Бесконечное приближение",
-   "views": "35 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Синтезатор внутри синтезатора | Бесконечное приближение, 35 тысяч просмотров\""
+   "views": "427 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Синтезатор внутри синтезатора | Бесконечное приближение, 427 тысяч просмотров\""
   },
   {
    "id": "X_b6qrVzqpw",
    "title": "Изгибаем зеркало в реальном времени с 1 000 лучей света (Бесшовный цикл) | 2D-оптика",
-   "views": "1,1 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Изгибаем зеркало в реальном времени с 1 000 лучей света (Бесшовный цикл) | 2D-оптика, 1,1 тысячи просмотров\""
+   "views": "1,7 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Изгибаем зеркало в реальном времени с 1 000 лучей света (Бесшовный цикл) | 2D-оптика, 1,7 тысячи просмотров\""
   },
   {
    "id": "Yc-P98Dgqj0",
    "title": "Сможет ли стальной шар разбить 140 стеклянных пластин?",
-   "views": "5,2 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Сможет ли стальной шар разбить 140 стеклянных пластин?, 5,2 тысячи просмотров\""
+   "views": "8 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Сможет ли стальной шар разбить 140 стеклянных пластин?, 8 тысяч просмотров\""
   },
   {
    "id": "3bvjSE5R980",
    "title": "Зонт на цепи против штормового ветра 55 м/с (3D-цикл)",
-   "views": "6,9 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Зонт на цепи против штормового ветра 55 м/с (3D-цикл), 6,9 тысячи просмотров\""
+   "views": "33 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Зонт на цепи против штормового ветра 55 м/с (3D-цикл), 33 тысячи просмотров\""
   },
   {
    "id": "xAe0dlxWipo",
    "title": "Корабль в бутылке: как он в неё поместится?",
-   "views": "1,3 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Корабль в бутылке: как он в неё поместится?, 1,3 тысячи просмотров\""
+   "views": "1,8 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Корабль в бутылке: как он в неё поместится?, 1,8 тысячи просмотров\""
   },
   {
    "id": "xCgERsWPDD4",
    "title": "Литьё бронзовой вилки в песок при 3 температурах заливки",
-   "views": "9,3 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Литьё бронзовой вилки в песок при 3 температурах заливки, 9,3 тысячи просмотров\""
+   "views": "11 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Литьё бронзовой вилки в песок при 3 температурах заливки, 11 тысяч просмотров\""
   },
   {
    "id": "GmVt_QVJmfg",
    "title": "Шесть колец и один груз. Какое звено порвётся первым?",
-   "views": "2,6 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Шесть колец и один груз. Какое звено порвётся первым?, 2,6 тысячи просмотров\""
+   "views": "3,3 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Шесть колец и один груз. Какое звено порвётся первым?, 3,3 тысячи просмотров\""
   },
   {
    "id": "fPe5JUjDdx0",
    "title": "Вращающийся болт и 3 гайки: искры синего упора, посадка заподлицо и раскрытие плиты",
-   "views": "5,9 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Вращающийся болт и 3 гайки: искры синего упора, посадка заподлицо и раскрытие плиты, 5,9 тысячи просмотров\""
+   "views": "9,3 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Вращающийся болт и 3 гайки: искры синего упора, посадка заподлицо и раскрытие плиты, 9,3 тысячи просмотров\""
   },
   {
    "id": "SH7DbzJg4kM",
    "title": "В экране ретроприставки собирается ещё одна портативная консоль",
-   "views": "60 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"В экране ретроприставки собирается ещё одна портативная консоль, 60 тысяч просмотров\""
+   "views": "62 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"В экране ретроприставки собирается ещё одна портативная консоль, 62 тысячи просмотров\""
   },
   {
    "id": "YkTDvZPRs0Q",
    "title": "Лук против катаны — от 4 до 128 разрезов",
-   "views": "10 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Лук против катаны — от 4 до 128 разрезов, 10 тысяч просмотров\""
+   "views": "11 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Лук против катаны — от 4 до 128 разрезов, 11 тысяч просмотров\""
   },
   {
    "id": "xV3Z9BVJkbY",
    "title": "10 000 воланов всегда приземляются пробкой вниз | Залипательная 3D-анимация в цикле",
-   "views": "37 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"10 000 воланов всегда приземляются пробкой вниз | Залипательная 3D-анимация в цикле, 37 тысяч просмотров\""
+   "views": "38 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"10 000 воланов всегда приземляются пробкой вниз | Залипательная 3D-анимация в цикле, 38 тысяч просмотров\""
   },
   {
    "id": "J6QjiJ-Riik",
    "title": "Бабочка, которая собирает себя сама 🦋",
-   "views": "2,8 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Бабочка, которая собирает себя сама 🦋, 2,8 тысячи просмотров\""
+   "views": "3,2 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Бабочка, которая собирает себя сама 🦋, 3,2 тысячи просмотров\""
   },
   {
    "id": "f0ttBvGNjqI",
    "title": "Стальной шарик против радужного стекла — 435 ударов до разрушения последнего слоя",
-   "views": "41 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Стальной шарик против радужного стекла — 435 ударов до разрушения последнего слоя, 41 тысяча просмотров\""
+   "views": "42 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Стальной шарик против радужного стекла — 435 ударов до разрушения последнего слоя, 42 тысячи просмотров\""
   },
   {
    "id": "biyMzfi4LOU",
    "title": "Мишень для дартса собирается в бесконечном цикле",
-   "views": "6 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Мишень для дартса собирается в бесконечном цикле, 6 тысяч просмотров\""
+   "views": "6,6 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Мишень для дартса собирается в бесконечном цикле, 6,6 тысячи просмотров\""
   },
   {
    "id": "HANspmDUfIE",
    "title": "Разбой в бильярде из 4 материалов: желе, вольфрам, магниты и стекло [4K-петля]",
-   "views": "13 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Разбой в бильярде из 4 материалов: желе, вольфрам, магниты и стекло [4K-петля], 13 тысяч просмотров\""
+   "views": "14 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Разбой в бильярде из 4 материалов: желе, вольфрам, магниты и стекло [4K-петля], 14 тысяч просмотров\""
   },
   {
    "id": "2_pPrLdexxw",
    "title": "Выдержит ли бумага 50 кг? Бумажные соты против мрамора",
-   "views": "4,8 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Выдержит ли бумага 50 кг? Бумажные соты против мрамора, 4,8 тысячи просмотров\""
+   "views": "5,4 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Выдержит ли бумага 50 кг? Бумажные соты против мрамора, 5,4 тысячи просмотров\""
   },
   {
    "id": "pHPtTQaWjBo",
    "title": "Бесконечный зум внутрь калькулятора | 2 + 3 = 5",
-   "views": "48 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Бесконечный зум внутрь калькулятора | 2 + 3 = 5, 48 тысяч просмотров\""
+   "views": "49 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Бесконечный зум внутрь калькулятора | 2 + 3 = 5, 49 тысяч просмотров\""
   },
   {
    "id": "kd1vPs8DoZE",
    "title": "Лопается шарик с водой: пять слоёв и большой всплеск",
-   "views": "26 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Лопается шарик с водой: пять слоёв и большой всплеск, 26 тысяч просмотров\""
+   "views": "27 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Лопается шарик с водой: пять слоёв и большой всплеск, 27 тысяч просмотров\""
   },
   {
    "id": "fTXpbrmAFLE",
    "title": "Кнопки YouTube сливаются — от серебряной к красной бриллиантовой",
-   "views": "7,1 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Кнопки YouTube сливаются — от серебряной к красной бриллиантовой, 7,1 тысячи просмотров\""
+   "views": "7,6 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Кнопки YouTube сливаются — от серебряной к красной бриллиантовой, 7,6 тысячи просмотров\""
   },
   {
    "id": "NaKl-rqrP9I",
@@ -157,14 +187,14 @@
   {
    "id": "KOI_5akvWcI",
    "title": "Сколько раз нужно сложить лист бумаги, чтобы достать до Луны?",
-   "views": "24 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Сколько раз нужно сложить лист бумаги, чтобы достать до Луны?, 24 тысячи просмотров\""
+   "views": "25 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Сколько раз нужно сложить лист бумаги, чтобы достать до Луны?, 25 тысяч просмотров\""
   },
   {
    "id": "K2Q22PDNRGY",
    "title": "Двенадцать клиновидных кирпичей замыкают круг",
-   "views": "75 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Двенадцать клиновидных кирпичей замыкают круг, 75 тысяч просмотров\""
+   "views": "76 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Двенадцать клиновидных кирпичей замыкают круг, 76 тысяч просмотров\""
   },
   {
    "id": "lRPIDAqkd7g",
@@ -187,8 +217,8 @@
   {
    "id": "pVN5BuslMMk",
    "title": "Что, если блоки в стиле Minecraft станут настоящими при ударе?",
-   "views": "16 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Что, если блоки в стиле Minecraft станут настоящими при ударе?, 16 тысяч просмотров\""
+   "views": "17 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Что, если блоки в стиле Minecraft станут настоящими при ударе?, 17 тысяч просмотров\""
   },
   {
    "id": "3wqk0AADq38",
@@ -217,8 +247,8 @@
   {
    "id": "tFJWTcmEQUs",
    "title": "Воздушный шарик и 1 000 игл — что, если одна длиннее?",
-   "views": "945 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Воздушный шарик и 1 000 игл — что, если одна длиннее?, 945 тысяч просмотров\""
+   "views": "996 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Воздушный шарик и 1 000 игл — что, если одна длиннее?, 996 тысяч просмотров\""
   },
   {
    "id": "JTrPDuw9Rp8",
@@ -229,8 +259,8 @@
   {
    "id": "yZHdo2i1MwM",
    "title": "Шарик на 61 игле — сколько игл можно убрать, прежде чем он лопнет?",
-   "views": "74 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Шарик на 61 игле — сколько игл можно убрать, прежде чем он лопнет?, 74 тысячи просмотров\""
+   "views": "78 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Шарик на 61 игле — сколько игл можно убрать, прежде чем он лопнет?, 78 тысяч просмотров\""
   },
   {
    "id": "QozIUoqvbFQ",
@@ -253,14 +283,14 @@
   {
    "id": "YM9p-Oa6q5U",
    "title": "От 1 до 28 000 шариков | Стеклянная сфера разлетается в 3D",
-   "views": "18 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"От 1 до 28 000 шариков | Стеклянная сфера разлетается в 3D, 18 тысяч просмотров\""
+   "views": "19 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"От 1 до 28 000 шариков | Стеклянная сфера разлетается в 3D, 19 тысяч просмотров\""
   },
   {
    "id": "TPGK1YkNZVQ",
    "title": "Могут ли 1024 стеклянных шарика встретиться в одной точке?",
-   "views": "9,8 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Могут ли 1024 стеклянных шарика встретиться в одной точке?, 9,8 тысячи просмотров\""
+   "views": "9,9 тыс. просмотров",
+   "a11y": "Воспроизвести короткое видео \"Могут ли 1024 стеклянных шарика встретиться в одной точке?, 9,9 тысячи просмотров\""
   },
   {
    "id": "noWvACsO30U",
@@ -273,144 +303,114 @@
    "title": "Треугольные столы образуют звезду | Бесконечный зум",
    "views": "61 тыс. просмотров",
    "a11y": "Воспроизвести короткое видео \"Треугольные столы образуют звезду | Бесконечный зум, 61 тысяча просмотров\""
-  },
-  {
-   "id": "UP703NsrDu0",
-   "title": "80 кубиков сахара и одна пустая клетка | 3D-цикл с приближением",
-   "views": "2,9 млн просмотров",
-   "a11y": "Воспроизвести короткое видео \"80 кубиков сахара и одна пустая клетка | 3D-цикл с приближением, 2,9 миллиона просмотров\""
-  },
-  {
-   "id": "_hl-wS5qn4w",
-   "title": "Ретро-кейкапы цифрового блока встают на место | Бесконечный зум",
-   "views": "38 млн просмотров",
-   "a11y": "Воспроизвести короткое видео \"Ретро-кейкапы цифрового блока встают на место | Бесконечный зум, 38 миллионов просмотров\""
-  },
-  {
-   "id": "ggSGQK6PY_4",
-   "title": "Металлическая ткань падает на Землю: от 4 до 4 096 граней (3D-симуляция ткани)",
-   "views": "36 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Металлическая ткань падает на Землю: от 4 до 4 096 граней (3D-симуляция ткани), 36 тысяч просмотров\""
-  },
-  {
-   "id": "Hg3b2V6Cj6o",
-   "title": "Jingle Bells, сыгранная шариком на рождественской стене | Ксилофон, маримба, вибрафон, кроталес",
-   "views": "35 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"Jingle Bells, сыгранная шариком на рождественской стене | Ксилофон, маримба, вибрафон, кроталес, 35 тысяч просмотров\""
-  },
-  {
-   "id": "hkqUtmg44HE",
-   "title": "8 блоков точно встают на место | Бесконечный зум в стиле Minecraft",
-   "views": "19 тыс. просмотров",
-   "a11y": "Воспроизвести короткое видео \"8 блоков точно встают на место | Бесконечный зум в стиле Minecraft, 19 тысяч просмотров\""
   }
  ],
  "rss_status": 200,
  "rss": [
   {
+   "id": "WSBmL51uzEI",
+   "published": "2026-12-02T05:00:23+00:00",
+   "title": "Can 4 Eggs Survive a 38 m Drop? 4 Mechanisms Slow-Mo (CGI)",
+   "views": 729,
+   "desc": "One 38 m drop, four shock-absorbing mechanisms (coil spring, vented air bellows, folded crush core, and elastic sling), and a four-way slow-motion replay comparing every landing side by side. Watch the related 1:48 full-length video for all eight drops up to 100 m and the 1–100 m survival results.\n\nSimulation & audio note:\n- 3D CG physics simulation by MotionDelight 3D (Blender Cycles). Not real-world footage.\n- One-axis impact model (80 g moving mass, 60 g egg, 220 N assumed shell load limit, 350 mm travel limit); fracture and liquid are animated in 3D CG.\n- Procedurally synthesized stereo sound effects synced to motion. No AI-generated images, video, or human voice.\n\nAssets & credits:\n- 3D Environment, PBR Textures & Props (CC0 1.0): Poly Haven (kloofendal_43d_clear, brushed_concrete, asphalt_02, brick_wall_001, corrugated_iron_02, painted_metal_shutter, concrete_slab_wall_02, bark_brown_01, grass_ground, concrete_road_barrier, barrel_03, Barrel_02, industrial_storage_cart, hand_truck, wooden_crate_01 — https://polyhaven.com/) and ambientCG (Metal014, Metal019, Metal009, Concrete014 — https://ambientcg.com/).\n- HUD Typography: Open Sans (Apache License 2.0, Google Corporation — https://www.apache.org/licenses/LICENSE-2.0).\n- Sound: Procedural stereo sound effects synthesized specifically for this 3D simulation (no human voice, no music, no AI-generated audio)."
+  },
+  {
+   "id": "pjmLYDmUQ0s",
+   "published": "2026-12-01T21:00:38+00:00",
+   "title": "Metal Melting Points from Gallium to Tungsten",
+   "views": 820,
+   "desc": "This 3D animation compares the melting points of six metals, from gallium (29.8°C) to tungsten (3,422°C). Gallium, bismuth, aluminum, gold, iron and tungsten each start at 20°C on screen. Watch the first gallium drop land and the final tungsten drop glow as the two blue flames fade.\n\nThe heating times and torch behavior, including the tungsten shot, are fictionalized.\n\nWater-on-metal recordings were used for the sound of the drops landing.\n\nAudio credits (CC0)\n“Gas Loop 2” — HunteR4708 — https://freesound.org/people/HunteR4708/sounds/256511/\n“Gas Flame” — PotatokingXII — https://freesound.org/people/PotatokingXII/sounds/352869/\n“Water dripping on metal.wav” — deleted_user_2104797 — https://freesound.org/people/deleted_user_2104797/sounds/166324/\n“stopwatch beep.wav” — vestibule-door — https://freesound.org/people/vestibule-door/sounds/668985/\n“Soft Room Tone” — callmethefoo — https://freesound.org/people/callmethefoo/sounds/744447/"
+  },
+  {
+   "id": "avFJX4Xglr4",
+   "published": "2026-12-01T17:00:03+00:00",
+   "title": "White Light Into a Crystal Sphere: Double Rainbow Caustic | 2D Optics Simulation",
+   "views": 1237,
+   "desc": "Pure neutral white parallel light rays (30, 100, then 1,000 rays) enter a transparent crystal sphere and split into a full spectrum. Inside the sphere, internal reflections form a glowing rainbow heart caustic, a diamond-like prismatic flame erupts below, and concentric double-rainbow wings expand above.\n\nThis 24 s Short (1080×1920) is a 2D geometric-optics simulation, not real footage. Physics computed: Snell's-law refraction, internal reflections, and Descartes primary and secondary rainbow angles across 15 spectral wavelengths. Artistic choices: an exaggerated high-dispersion index range (n = 1.24 red to 1.76 violet) to separate the rainbow clearly, 30/100/1,000 ray steps, and continuous wavefront motion.\n\nAudio: real recordings only—public-domain classical orchestra plus CC0 stand-in Foley (trimmed, pitch-shifted, mixed). No narration, no human voice, and no AI-generated images, video, music, or human voice.\n\nCredits:\nBGM: Antonio Vivaldi — Spring, RV 269: I. Allegro (Recording: The Modena Chamber Orchestra) — https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring,_RV_269_-_I._Allegro.ogg (Public Domain Mark 1.0)\nSFX (CC0 1.0):\nNightflame — Latch Clicks 2 — https://freesound.org/people/Nightflame/sounds/397595/\nVersilian Studios (VCSL) — Concert Harp (E5) — https://github.com/sgossner/VCSL\nJoseph SARDIN (BigSoundBank) — Glass ball, bounce #1 (2240) — https://bigsoundbank.com/glass-ball-bounce-1-s2240.html\n\n#Shorts #Optics #RainbowPhysics #Caustics"
+  },
+  {
+   "id": "rlD2EKQsUPQ",
+   "published": "2026-12-01T13:00:20+00:00",
+   "title": "Supercooled Water Freezing Instantly Into an Ice Tower",
+   "views": 2980,
+   "desc": "Watch clear supercooled liquid water pour from a chilled glass carafe onto a single seed ice cube and freeze instantly on contact. The seed crystal triggers rapid nucleation, building a vertical crystalline ice stalagmite upward as water keeps pouring, seen in both wide and close-up macro views until the freestanding ice tower remains.\n\nThis is a visual physics demonstration generated with Google Flow (not real filmed lab footage). There is no human voice or narration; the sound combines CC0 real-world substitute foley recordings with subtle music generated with Google Flow Music.\n\nCredits & Disclosure:\n- Visuals: Generated with Google Flow.\n- Music: Generated with Google Flow Music — C24_Coins_ResolvingChord (https://www.flowmusic.app/song/58077668-dfb9-4f1e-bf98-fe40e82c8bff)\n- Sound effects (CC0 real-world substitute foley recordings):\n  • \"liquid in growler swirl 2\" by FOSSarts (CC0 1.0): https://freesound.org/people/FOSSarts/sounds/740321/\n  • \"Eau temperee dans mug #1 / Pitcher pour\" by Joseph SARDIN (CC0 1.0): https://lasonotheque.org/eau-tempere-dans-mug-1-s3313.html\n  • \"Drops of water #1\" by Joseph SARDIN (CC0 1.0): https://bigsoundbank.com/drops-of-water-1-s1384.html\n  • \"ice_cracking_01.flac\" by wwstudioswastaken (CC0 1.0): https://freesound.org/people/wwstudioswastaken/sounds/624163/\n  • \"Breaking ice on frozen pond\" by snds_good (CC0 1.0): https://freesound.org/people/snds_good/sounds/554856/\n  • \"Pouring Rice on the Floor\" by bassimat (CC0 1.0): https://freesound.org/people/bassimat/sounds/838989/\n  • \"room tone small space quiet.flac\" by kyles (CC0 1.0): https://freesound.org/people/kyles/sounds/637808/"
+  },
+  {
+   "id": "Z86X8Zk8mUE",
+   "published": "2026-12-01T09:00:01+00:00",
+   "title": "Infinite Rainbow Macaron Spiral | Satisfying 3D Loop & Shepard Tone",
+   "views": 2211,
+   "desc": "Satisfying 3D loop animation of rainbow French macarons emerging outward in a continuous logarithmic spiral. Seen from an elevated angle on a warm matte greige studio backdrop, tiny macarons appear at the center vortex and glide smoothly outward at constant speed, growing in scale while shifting seamlessly across the full color spectrum. Each macaron features satin-matte almond shells with fine speckled texture, a delicate ruffled pied (foot), and uniform ivory buttercream filling.\n\nOver 7.2 seconds at 60 fps (432 frames), the spiral advances by 24 macarons and completes a full 360-degree rainbow hue rotation before looping seamlessly back to the start.\n\nSound: a 12-semitone endlessly rising Shepard tone arranged in four ascending three-note triplets, with crisp silent rests between groups and across the loop seam. Each note layers edited real acoustic recordings of marimba and glockenspiel with AI-generated electronic single notes from Google Flow Music. No narration.\n\nStaged CG animation rendered in Blender (Cycles); the macaron geometry, procedural materials, and studio floor are created in 3D and lit with a CC0 studio HDRI. AI image generation was used only for early look-reference images, which are not in the video. Electronic melodic tones are AI-generated with Google Flow Music; there are no AI-generated images, video, or human voice in this video.\n\nEnvironment lighting (CC0 1.0):\n\"Photo Studio 01\" HDRI by Poly Haven\nhttps://polyhaven.com/a/photo_studio_01\n\nAcoustic instrument samples (real recordings, edited; CC0 1.0):\nMarimba (F3, C4, G4, B4, F5) & Glockenspiel (C5, G5) — Versilian Community Sample Library (VCSL) by Versilian Studios LLC\nhttps://github.com/sgossner/VCSL\n\nElectronic melodic tones (AI-generated with Google Flow Music, cut into single notes and arranged for this animation):\nhttps://www.flowmusic.app/song/3f37cf2c-ac82-4d20-96a3-2343928d66c6\nhttps://www.flowmusic.app/song/7534c4c5-8d09-4cd4-8ac6-dd8714e465f3\n\n#Macarons #Satisfying #3DAnimation #Shorts"
+  },
+  {
    "id": "LCWDLv__Hc4",
    "published": "2026-12-01T05:00:09+00:00",
    "title": "5-Tier Card Tower Builds Itself: Watch the One Black-Gold Card",
-   "views": 535,
+   "views": 5645,
    "desc": "In this 8.5-second one-take 3D seamless loop, 40 custom geometric-patterned playing cards rise from a dark green wool felt tabletop to build a 5-tier house of cards—39 deep crimson cards and a single black-and-gold card bearing a 5-tier 15-triangle emblem. Once the lone black-and-gold card arches onto the peak, the left crimson card slips to the paper brink and slowly recovers—only for the black-and-gold card to creep past the right edge and trigger a full rigid-body collapse across all 5 tiers before all 40 cards sweep back into the starting fan.\n\nProduction & audio note:\n- 3D animation rendered in Blender (Cycles): procedural motion drives the rising build and reverse-flow reset, while a rigid-body physics simulation drives the full-tower collapse (not real-world camera footage).\n- No AI-generated images, video, music/audio, or human voice.\n- Sound is edited from 15 real-world CC0 1.0 recordings: 11 direct playing-card recordings, 3 substitute paper/cloth foley recordings, and 1 quiet studio room-tone recording.\n\nReal-world recorded audio credits (CC0 1.0, 15 recordings):\n- cardDrop2.wav — deathpie (CC0 1.0): https://freesound.org/people/deathpie/sounds/19244/\n- Playing card riffle.mp3 — SomeoneCool15 (CC0 1.0): https://freesound.org/people/SomeoneCool15/sounds/423768/\n- Riffle Card Shuffle — Kodack (CC0 1.0): https://freesound.org/people/Kodack/sounds/256508/\n- shuffle05 — SilverDubloons (CC0 1.0): https://freesound.org/people/SilverDubloons/sounds/817574/\n- shuffling poker cards — itinerantmonk108 (CC0 1.0): https://freesound.org/people/itinerantmonk108/sounds/733113/\n- Shuffling cards (riffle) 03.WAV — VKProduktion (CC0 1.0): https://freesound.org/people/VKProduktion/sounds/217503/\n- CARD SHUFFLE.mp3 — escobarrb26 (CC0 1.0): https://freesound.org/people/escobarrb26/sounds/538525/\n- Playing cards - Shuffling deck & deal — Vrymaa (CC0 1.0): https://freesound.org/people/Vrymaa/sounds/734631/\n- Playing Card Deal Variation 1 — el_boss (CC0 1.0): https://freesound.org/people/el_boss/sounds/571577/\n- card flick.wav — filmfan87 (CC0 1.0): https://freesound.org/people/filmfan87/sounds/108394/\n- Flicking a playing card — PhenixTheCat (CC0 1.0): https://freesound.org/people/PhenixTheCat/sounds/841390/\n- paper - folding 01.wav (substitute foley) — Anthousai (CC0 1.0): https://freesound.org/people/Anthousai/sounds/398896/\n- Paper Flap (substitute foley) — amholma (CC0 1.0): https://freesound.org/people/amholma/sounds/344356/\n- Jacket/Cloth Rustle 6 (substitute foley) — brandondelehoy (CC0 1.0): https://freesound.org/people/brandondelehoy/sounds/494794/\n- room tone small space quiet.flac — kyles (CC0 1.0): https://freesound.org/people/kyles/sounds/637808/\n\nShared 3D asset credits (CC0 1.0, 3 assets):\n- Fabric 034 (table felt PBR) — ambientCG (CC0 1.0): https://ambientcg.com/a/Fabric034\n- Paper 001 (card edge PBR) — ambientCG (CC0 1.0): https://ambientcg.com/a/Paper001\n- Ferndale Studio 03 (HDRI lighting) — Dimitrios Savva & Greg Zaal, Poly Haven (CC0 1.0): https://polyhaven.com/a/ferndale_studio_03"
   },
   {
    "id": "2iH6mLTJMzA",
    "published": "2026-12-01T01:00:32+00:00",
    "title": "World Power Plugs Find Their Socket — UK Type G Shutter 3D",
-   "views": 34624,
+   "views": 174114,
    "desc": "Six world wall sockets line up on one panel: US/Japan Type B, European Schuko Type F, Brazil Type N, Denmark smiley Type K, India 3-round-pin Type D, and UK Type G with internal safety shutters.\nA flat-blade Type B plug bounces off Type F before clicking home, then a blue-cord Type C Europlug glides into F, N, and K—only to get blocked by UK Type G's closed white shutters until the UK plug's longer top earth pin opens them and all six green LEDs light up in a seamless loop.\n\nNotes:\n- Created as a 3D animation in Blender (Cycles) for visual demonstration only; not electrical wiring advice or a substitute for safety standard testing.\n- No human voice or narration. Sound effects are edited from real CC0 1.0 recordings (including real plug/switch sounds and substitute foley).\n- No AI-generated video, music, or human voice is used.\n\nCredits (CC0 1.0):\nAudio (real recordings & edited substitute foley):\n- Pixel_Stick \"Inserted the plug into the socket\" (CC0 1.0) https://freesound.org/people/Pixel_Stick/sounds/878417/\n- Joao_Janz \"Power Cord Plug 1_2\" (CC0 1.0) https://freesound.org/people/Joao_Janz/sounds/477621/\n- Joseph SARDIN (BigSoundBank) \"Electric circuit breaker\" (CC0 1.0) https://bigsoundbank.com/electric-circuit-breaker-s1092.html\n- Joseph SARDIN (BigSoundBank) \"Electric switch\" (CC0 1.0) https://bigsoundbank.com/electric-switch-s0026.html\n- Joseph SARDIN (BigSoundBank) \"Switch on a power strip\" (CC0 1.0) https://bigsoundbank.com/switch-on-a-power-strip-s0027.html\n- VCSL contributors \"Woodblock wood_click2_mp\" (CC0 1.0, substitute foley) https://github.com/sgossner/VCSL\n- Joseph SARDIN (BigSoundBank) \"Climbing carabiner #2\" (CC0 1.0, substitute foley) https://bigsoundbank.com/sound-s1238.html\n- Joseph SARDIN (BigSoundBank) \"Car door #4\" (CC0 1.0, substitute foley) https://bigsoundbank.com/car-door-4-s1526.html\n- Joseph SARDIN (BigSoundBank) \"Pneumatic cylinder small #3\" (CC0 1.0, substitute foley) https://bigsoundbank.com/sound-s1493.html\n- Joseph SARDIN (BigSoundBank) \"Whoosh #5\" (CC0 1.0, substitute foley) https://bigsoundbank.com/whoosh-5-s1797.html\n- Joseph SARDIN (BigSoundBank) \"Small ratchet\" (CC0 1.0, substitute foley) https://bigsoundbank.com/small-ratchet-s0794.html\nEnvironment HDRI:\n- Sergej Majboroda \"Studio Small 09\" (Poly Haven, CC0 1.0) https://polyhaven.com/a/studio_small_09"
   },
   {
    "id": "1j10bBuYhhg",
    "published": "2026-11-30T21:00:28+00:00",
    "title": "A Synthesizer Inside a Synthesizer | Infinite Zoom",
-   "views": 35786,
+   "views": 427983,
    "desc": "Four colored pads, five knobs and two faders fall into place before the silver master dial settles onto its shaft. This 3D animation zooms into the smaller synth panel in the middle, where the assembly starts again.\n\nHDRI · Brown Photostudio 01 — Poly Haven (CC0)\nhttps://polyhaven.com/a/brown_photostudio_01\n\nRecorded sounds · Freesound (CC0)\nModular Screwdriver Manipulation — loganzsound\nhttps://freesound.org/people/loganzsound/sounds/871537/\nMetallic clunk.wav — michael_grinnell\nhttps://freesound.org/people/michael_grinnell/sounds/512475/\nMetallic Clink 2.wav — HenKonen\nhttps://freesound.org/people/HenKonen/sounds/682153/\nOpening & closing a plastic storage box — randbsoundbites\nhttps://freesound.org/people/randbsoundbites/sounds/792303/\nrubber button on electric device — ShJafari\nhttps://freesound.org/people/ShJafari/sounds/747199/\nSwitch flip — IanStarGem\nhttps://freesound.org/people/IanStarGem/sounds/278205/\n\nElectronic tones generated with Google Flow Music\nhttps://www.flowmusic.app/song/05a68438-a1ba-456d-a38f-7df7f0021feb"
   },
   {
    "id": "X_b6qrVzqpw",
    "published": "2026-11-30T17:00:23+00:00",
    "title": "Bending a Mirror Live With 1,000 Light Rays (Seamless Loop) | 2D Optics Simulation",
-   "views": 1136,
+   "views": 1792,
    "desc": "Three precision actuators continuously bend a flexible mirror while up to 1,000 parallel light rays reflect off it in a seamless 24 s loop. Watch the beam reshape live from a flat mirror (30 rays) to a pinpoint parabolic focus, a semicircular caustic spire, and twin 3-wave lotus caustics before returning smoothly to flat.\n\nThis 24 s Short (1080×1920) is a 2D geometric-optics simulation, not real footage. Physics computed: exact specular reflection off a C² natural cubic-spline mirror curve, multi-bounce caustic envelopes, and moving focal points. Artistic choices: continuous ray-count ramping (30 to 1,000 and back), color-coded beams, actuator motion choreography, and the seamless loop join.\n\nAudio: real recordings only—public-domain classical guitar plus CC0 stand-in Foley (trimmed, pitch-shifted, mixed into a seamless loop). No narration, no human voice, and no AI-generated images, video, music, or human voice.\n\nCredits:\nBGM: Johann Sebastian Bach — Partita No. 3, BWV 1006: I. Preludio, guitar version (Recording: Gordon Rowland) — https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_partita_no._3_in_e_major,_bwv_1006_-_1._preludio.ogg (Public Domain Mark 1.0)\nSFX (CC0 1.0):\nNightflame — Latch Clicks 2 — https://freesound.org/people/Nightflame/sounds/397595/\nJoseph SARDIN (BigSoundBank) — Metal ball, bounce #1 (2242) — https://bigsoundbank.com/metal-ball-bounce-1-s2242.html\n\n#Shorts #Optics #Caustics #SeamlessLoop"
   },
   {
    "id": "zuIc_qUSD2c",
    "published": "2026-11-30T15:22:16+00:00",
    "title": "Which Egg Survives a 100 m Drop? 4 Mechanisms Tested (CGI)",
-   "views": 26,
+   "views": 48,
    "desc": "Four eggs drop from 1 m up to 100 m on four shock-absorbing mechanisms: a coil spring (SPRING), a vented air bellows (AIR), a folded crush core (CRUSH), and an elastic sling (SLING). Pick one before they fall.\n\nEach of the eight heights (1, 5, 20, 38, 44, 50, 72, and 100 m) plays at 1x normal speed with a side Tower Cam, followed by a four-way slow-motion replay comparing how each mechanism absorbs impact. The closing table summarizes calculated egg survival from 1 to 100 m in 1 m steps.\n\nChapters:\n00:00 Four eggs and the first three drops (1 m, 5 m, 20 m)\n00:26 38 m drop\n00:40 The sling · 44 m\n00:50 50 m drop\n01:04 The core · 72 m\n01:20 100 m drop and 1–100 m results\n\nSimulation & audio note:\n- 3D CG physics simulation by MotionDelight 3D (Blender Cycles). Not real-world hardware footage.\n- One-axis vertical impact model (80 g moving mass, 60 g egg, 220 N assumed shell load limit, 350 mm travel limit). Shell fracture and liquid are animated in 3D CG.\n- Procedurally synthesized stereo sound effects synced to motion. No AI-generated images, video, or human voice.\n\nAssets & credits:\n- 3D Environment, PBR Textures & Props (CC0 1.0): Poly Haven (kloofendal_43d_clear, brushed_concrete, asphalt_02, brick_wall_001, corrugated_iron_02, painted_metal_shutter, concrete_slab_wall_02, bark_brown_01, grass_ground, concrete_road_barrier, barrel_03, Barrel_02, industrial_storage_cart, hand_truck, wooden_crate_01 — https://polyhaven.com/) and ambientCG (Metal014, Metal019, Metal009, Concrete014 — https://ambientcg.com/).\n- HUD Typography: Open Sans (Apache License 2.0, Google Corporation — https://www.apache.org/licenses/LICENSE-2.0).\n- Sound: Procedural stereo sound effects synthesized specifically for this 3D simulation (no human voice, no music, no AI-generated audio)."
   },
   {
    "id": "Yc-P98Dgqj0",
    "published": "2026-11-30T09:00:20+00:00",
    "title": "Can a Steel Ball Break 140 Glass Panes?",
-   "views": 5213,
+   "views": 8052,
    "desc": "A steel ball takes on a spiral of 140 glass panes at five launch speeds. Which run reaches the center? A 3D animation with recorded glass-breaking sounds.\n\nGlass Break — unfa (CC0 1.0)\nhttps://freesound.org/people/unfa/sounds/221528/\n\nGlass panel shattering — LukaCafuka (CC0 1.0)\nhttps://freesound.org/people/LukaCafuka/sounds/758207/\n\nGlass.ogg — Craig Smith; edit by egomassive (CC0 1.0)\nhttps://freesound.org/people/egomassive/sounds/536763/\n\nGlass Hit FF221 — martinimeniscus (CC0 1.0)\nhttps://freesound.org/people/martinimeniscus/sounds/164462/\n\nbreaking glass — hifijohn (CC0 1.0)\nhttps://freesound.org/people/hifijohn/sounds/341070/"
   },
   {
    "id": "3bvjSE5R980",
    "published": "2026-11-30T07:29:20+00:00",
    "title": "Chained Umbrella vs 55 m/s Storm Wind (3D Loop)",
-   "views": 6907,
+   "views": 33606,
    "desc": "A chained red patio umbrella on a 60 kg concrete base faces storm wind rising from 15 m/s to 56 m/s. It inverts, snaps a steel rib, lifts off wet asphalt until the steel chain jerks taut at 43 m/s, and rips free of its fabric at 55 m/s.\n\nWithout its canopy catching the wind, the umbrella drops under gravity and lands upright, standing still as a bare frame while torn red cloth sweeps past to close the loop.\n\nNotes: This is a 3D animation created in Blender (Cycles), not a real wind-tunnel test. There is no human voice or narration—only edited real-world CC0 1.0 recordings (including substitute foley). No AI-generated video, music, or human voice is used.\n\nCredits (CC0 1.0 audio & 3D assets):\n- Joseph SARDIN (BigSoundBank) \"Strong wind and trees #3\" CC0: https://bigsoundbank.com/strong-wind-and-trees-3-s1452.html\n- Joseph SARDIN (BigSoundBank) \"Rain and storm #2\" CC0: https://bigsoundbank.com/rain-and-storm-2-s0740.html\n- Joseph SARDIN (BigSoundBank) \"Falling sheet steel bar #1\" CC0: https://bigsoundbank.com/falling-sheet-steel-bar-1-s1771.html\n- Joseph SARDIN (BigSoundBank) \"Splash, small #3\" CC0: https://bigsoundbank.com/splash-small-3-s1531.html\n- Joseph SARDIN (BigSoundBank) \"Whoosh #5\" CC0: https://bigsoundbank.com/whoosh-5-s1797.html\n- Joseph SARDIN (BigSoundBank) \"Whoosh #6\" CC0: https://bigsoundbank.com/sound-s1799.html\n- SJM62 \"Storm drain water\" CC0: https://freesound.org/people/SJM62/sounds/83349/\n- TRP \"230823 Thunder, dry distant rolling\" CC0: https://freesound.org/people/TRP/sounds/717890/\n- Nox_Sound \"Foley_Clothes_Jacket_Whoosh_Sequence_Stereo.wav\" CC0: https://freesound.org/people/Nox_Sound/sounds/495390/\n- brandondelehoy \"Jacket/Cloth Rustle 6\" CC0: https://freesound.org/people/brandondelehoy/sounds/494794/\n- modusmogulus \"Whip crack\" CC0: https://freesound.org/people/modusmogulus/sounds/841380/\n- wwstudioswastaken \"ice_cracking_01.flac\" CC0: https://freesound.org/people/wwstudioswastaken/sounds/624163/\n- PostProdDog \"Concrete drag\" CC0: https://freesound.org/people/PostProdDog/sounds/578488/\n- Emanuele_Correani \"Bicycle Sound Take 1.wav\" CC0: https://freesound.org/people/Emanuele_Correani/sounds/566875/\n- michael_grinnell \"Metallic clunk.wav\" CC0: https://freesound.org/people/michael_grinnell/sounds/512475/\n- mm4wood \"Metal Latch\" CC0: https://freesound.org/people/mm4wood/sounds/760626/\n- Janijs \"Clothes seam tear\" CC0: https://freesound.org/people/Janijs/sounds/686710/\n- Fr0gf1r3 \"Ripping Seams\" CC0: https://freesound.org/people/Fr0gf1r3/sounds/716489/\n- vestibule-door \"heavy thumps on stone.wav\" CC0: https://freesound.org/people/vestibule-door/sounds/669719/\n- RutgerMuller \"Manhole cover\" CC0: https://freesound.org/people/RutgerMuller/sounds/365411/\n- rsellick \"Metal weight drag\" CC0: https://freesound.org/people/rsellick/sounds/545544/\n- ambientCG \"Asphalt 003\" CC0: https://ambientcg.com/a/Asphalt003\n- ambientCG \"Concrete 002\" CC0: https://ambientcg.com/a/Concrete002\n- ambientCG \"Day Sky HDRI 068 A\" CC0: https://ambientcg.com/a/DaySkyHDRI068A"
   },
   {
    "id": "xAe0dlxWipo",
    "published": "2026-11-30T07:28:52+00:00",
    "title": "Ship in a Bottle: How Will It Fit?",
-   "views": 1306,
+   "views": 1859,
    "desc": "A wooden sailing ship is wider than the bottle’s neck. Watch it slip inside in three pieces as a tiny sea turns into a storm. An original 3D animated loop by MotionDelight 3D with recorded sound effects.\n\nAsset credits (CC0)\nJoseph SARDIN — https://bigsoundbank.com/rain-and-storm-2-s0740.html https://bigsoundbank.com/sea-waves-s0698.html https://bigsoundbank.com/strong-wind-and-trees-3-s1452.html https://bigsoundbank.com/sliding-rope-5-s1822.html https://lasonotheque.org/eau-tempere-dans-mug-1-s3313.html https://bigsoundbank.com/drops-of-water-1-s1384.html https://bigsoundbank.com/splash-small-3-s1531.html https://bigsoundbank.com/whoosh-6-s1799.html\nDenisChardonnet — https://bigsoundbank.com/creaking-closet-door-s0305.html\nVersilian Community Sample Library — https://github.com/sgossner/VCSL\nkyles — https://freesound.org/people/kyles/sounds/637808/\nNox_Sound — https://freesound.org/people/Nox_Sound/sounds/495390/\nSamsterBirdies — https://freesound.org/people/SamsterBirdies/sounds/745291/\nFr0gf1r3 — https://freesound.org/people/Fr0gf1r3/sounds/716489/\nPoly Haven — https://polyhaven.com/a/oak_wood_planks https://polyhaven.com/a/cherry_veneer https://polyhaven.com/a/rough_linen https://polyhaven.com/a/studio_small_09 https://polyhaven.com/a/approaching_storm\nambientCG — https://ambientcg.com/view?id=Rope001\n\n#ShipInABottle #3DAnimation"
   },
   {
    "id": "xCgERsWPDD4",
    "published": "2026-11-30T07:27:58+00:00",
    "title": "Sand Casting a Bronze Fork at 3 Pouring Temperatures",
-   "views": 9399,
+   "views": 11373,
    "desc": "Watch molten silicon bronze poured into a two-part green-sand mold for a four-tined fork at three pouring temperatures. A cold dull-red pour freezes and clogs the sprue, leaving an empty cavity. A warmer orange pour reaches the shoulder but stalls halfway up the thin tines (misrun). A superheated yellow-white pour reaches every tine tip, igniting gas flames from all four top vents before cooling into a solid golden-bronze fork held in a leather foundry glove.\n\nVisuals are AI-generated with Google Flow (Veo 3.1) from a 3D layout and keyframe illustrations with stylized timing. There is no human voice. Audio combines edited CC0 1.0 real-world substitute foley recordings with single-note electronic accents cut from AI-generated Google Flow Music tracks.\n\nSound sources (CC0 1.0 real recordings, edited as substitute foley):\n- \"Hot metal in water.wav\" by jokallset (Freesound, CC0 1.0) https://freesound.org/people/jokallset/sounds/395864/\n- \"PressureCooker_Bubbles.wav\" by eduardogon (Freesound, CC0 1.0) https://freesound.org/people/eduardogon/sounds/383369/\n- \"steam.WAV\" by JustineOu (Freesound, CC0 1.0) https://freesound.org/people/JustineOu/sounds/672248/\n- \"gas vuur dakwerken gasbrander luchtballon.wav\" by NickPeeters (Freesound, CC0 1.0) https://freesound.org/people/NickPeeters/sounds/243763/\n- \"Small Metal Drop on Portable Grill Surface\" by loganzsound (Freesound, CC0 1.0) https://freesound.org/people/loganzsound/sounds/872962/\n- \"Gas Loop 2\" by HunteR4708 (Freesound, CC0 1.0) https://freesound.org/people/HunteR4708/sounds/256511/\n- \"Gas Flame\" by PotatokingXII (Freesound, CC0 1.0) https://freesound.org/people/PotatokingXII/sounds/352869/\n- \"Metal ball, bounce #1\" by Joseph SARDIN (BigSoundBank, CC0 1.0) https://bigsoundbank.com/metal-ball-bounce-1-s2242.html\n- \"Wood block clacking.wav\" by 200221-WeanBekker (Freesound, CC0 1.0) https://freesound.org/people/200221-WeanBekker/sounds/543705/\n- \"Sliding rope #6\" by Joseph SARDIN (BigSoundBank, CC0 1.0) https://bigsoundbank.com/sliding-rope-6-s1823.html\n- \"Glass - Set and place\" by Vrymaa (Freesound, CC0 1.0) https://freesound.org/people/Vrymaa/sounds/797582/\n\nAI visuals: Google Flow (Veo 3.1) from a 3D layout and keyframe illustrations.\nElectronic tones (AI-generated with Google Flow Music, cut into single notes and placed on the motion):\nhttps://www.flowmusic.app/song/f7a5b3d4-44c6-4889-8118-15da4cd6909c\nhttps://www.flowmusic.app/song/c6657229-3829-44d7-9540-b156d0083606"
   },
   {
    "id": "GmVt_QVJmfg",
    "published": "2026-11-30T05:00:17+00:00",
    "title": "Six Rings, One Weight. Which Breaks First?",
-   "views": 2617,
+   "views": 3312,
    "desc": "An onion ring, wood, rubber, glass, steel and a cable tie share one load. As the weight increases, each link gives way differently. An original 3D animation with recorded foley. The marked weights are illustrative.\n\nMotionDelight 3D\n\nRecorded sound effects (CC0)\nBroken twigs #1 · Joseph SARDIN · https://bigsoundbank.com/brindilles-cassees-1-s1299.html\nEating potato chips #1 · Joseph SARDIN · https://bigsoundbank.com/eating-potato-chips-1-s1430.html\nRubber Band Snap.wav · baidonovan · https://freesound.org/people/baidonovan/sounds/187354/\nMetallic clunk.wav · michael_grinnell · https://freesound.org/people/michael_grinnell/sounds/512475/\nSmall ratchet · Joseph SARDIN · https://bigsoundbank.com/small-ratchet-s0794.html\nMetallic Clink 2.wav · HenKonen · https://freesound.org/people/HenKonen/sounds/682153/\nGlass_place (Freesound 830455): a glass set down on a surface · Ixwolf · https://freesound.org/people/Ixwolf/sounds/830455/\nBroken Glass of Champagne (BigSoundBank 1591): a champagne glass exploding on a hard floor · Joseph SARDIN · https://bigsoundbank.com/broken-glass-of-champagne-s1591.html\nMetal grinding #3 · Joseph SARDIN (BigSoundBank) · https://bigsoundbank.com/metal-grinding-3-s1043.html\n\nTextures & lighting (CC0)\nTeak Veneer · Poly Haven · https://polyhaven.com/a/teak_veneer\nStudio Small 03 · Poly Haven · https://polyhaven.com/a/studio_small_03"
-  },
-  {
-   "id": "fPe5JUjDdx0",
-   "published": "2026-11-30T01:00:35+00:00",
-   "title": "Spinning Bolt vs 3 Nut Gates: Sparks, Flush Lock & Split Plate Drop",
-   "views": 5952,
-   "desc": "A spinning double-start trapezoidal bolt drops through three precision nut gates in a 7.2-second seamless loop: an iridescent hex nut, a wing nut arrested by a blue anvil stopper in a burst of sparks before threading down, and a brass square nut over a dark square slot in a brushed silver steel plate. After a near-miss corner dip, the brass nut seats 0.0 mm flush—then the split steel plate slides open so the entire stack drops through while rear mechanical feeders reload the next cycle.\n\nProduction & audio note:\n- 3D mechanical animation created in Blender (Cycles) with programmed kinematics and choreographed timing (not a real-world hardware recording).\n- No AI-generated images, video, or human voice.\n- Mechanical impacts and threading effects are edited from 16 real-world CC0 1.0 recordings (mostly substitute metal foley).\n\nAI-generated electronic sound (Google Flow Music — cut into single notes and synced to motion, not human performance):\n- https://www.flowmusic.app/song/3f37cf2c-ac82-4d20-96a3-2343928d66c6\n\nReal-world recorded SFX credits (CC0 1.0, edited substitute foley):\n- Metallic Clink 2.wav — HenKonen (CC0 1.0): https://freesound.org/people/HenKonen/sounds/682153/\n- Fall 2 sheet steel bars #1 — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/sound-s1776.html\n- screwing and unscrewing brass — nettimato (CC0 1.0): https://freesound.org/people/nettimato/sounds/353245/\n- Metal Flask Twisting Open and Closed.wav — ross_sinc (CC0 1.0): https://freesound.org/people/ross_sinc/sounds/444790/\n- Metal Grinding; Light — amholma (CC0 1.0): https://freesound.org/people/amholma/sounds/344352/\n- Climbing carabiner #2 — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/sound-s1238.html\n- Closing a steel padlock shackle (Take B) — ani_music (CC0 1.0): https://freesound.org/people/ani_music/sounds/632486/\n- Closing a steel padlock shackle (Take A) — ani_music (CC0 1.0): https://freesound.org/people/ani_music/sounds/632487/\n- Metallic clunk.wav — michael_grinnell (CC0 1.0): https://freesound.org/people/michael_grinnell/sounds/512475/\n- Small ratchet — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/small-ratchet-s0794.html\n- Ratchet - Stahlwille - Tighten 4 — ldezem (CC0 1.0): https://freesound.org/people/ldezem/sounds/386205/\n- Clockwork motor — robindouglasjohnson (CC0 1.0): https://freesound.org/people/robindouglasjohnson/sounds/698991/\n- Metal ball, bounce #1 — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/metal-ball-bounce-1-s2242.html\n- Glockenspiel, medium mallet, C5 (VCSL) — Versilian Community Sample Library (CC0 1.0): https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Idiophones/Struck%20Idiophones/Glockenspiel/glock_medium_C5_01.wav\n- Whoosh #5 — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/whoosh-5-s1797.html\n- Whoosh #9 — Joseph SARDIN (BigSoundBank) (CC0 1.0): https://bigsoundbank.com/whoosh-9-s1802.html"
-  },
-  {
-   "id": "SH7DbzJg4kM",
-   "published": "2026-11-29T17:00:39+00:00",
-   "title": "A Retro Handheld Builds Itself Inside Its Own Screen",
-   "views": 60890,
-   "desc": "Four colored buttons drop into place. When the black screen bezel snaps in, the red light comes on and the camera turns 90° to dive through the wide screen and into the next handheld in this 3D loop.\n\nHDRI · Brown Photostudio 01 — Poly Haven (CC0)\nhttps://polyhaven.com/a/brown_photostudio_01\n\nRecorded sounds · Freesound (CC0)\nLatch Clicks 2 — Nightflame\nhttps://freesound.org/people/Nightflame/sounds/397595/\ngamepad quickly pressing buttons 1 — FOSSarts\nhttps://freesound.org/people/FOSSarts/sounds/740413/\nhit - soft impact - dropped water bottle.wav — chonkdonk\nhttps://freesound.org/people/chonkdonk/sounds/619817/\nOpening & closing a plastic storage box — randbsoundbites\nhttps://freesound.org/people/randbsoundbites/sounds/792303/\nrubber button on electric device — ShJafari\nhttps://freesound.org/people/ShJafari/sounds/747199/\n\nElectronic tones generated with Google Flow Music\nhttps://www.flowmusic.app/song/05a68438-a1ba-456d-a38f-7df7f0021feb"
-  },
-  {
-   "id": "YkTDvZPRs0Q",
-   "published": "2026-11-29T13:00:12+00:00",
-   "title": "Onion vs. Katana — 4 to 128 Cuts",
-   "views": 10022,
-   "desc": "Watch a Japanese katana go from four cuts to a fine onion mince in this 4K Blender animation, with real onion chopping sounds. The later rounds add horizontal cuts before the onion falls into a fine mince.\n\nYellow Onion — Kuutti Siitonen / Poly Haven (CC0) https://polyhaven.com/a/yellow_onion\nWooden Cutting Board — Kuutti Siitonen / Poly Haven (CC0) https://polyhaven.com/a/wooden_cutting_board\nChopping Onions — MarleneAyni / Freesound (CC0) https://freesound.org/people/MarleneAyni/sounds/569389/"
-  },
-  {
-   "id": "xV3Z9BVJkbY",
-   "published": "2026-11-29T09:00:21+00:00",
-   "title": "All 10,000 Shuttlecocks Land Cork-Down | Satisfying 3D Animation Loop",
-   "views": 37684,
-   "desc": "10,000 badminton shuttlecocks tumble down, flip cork-first and drop into a grid of 625 holes, 16 stacked in each. A satisfying 3D animation loop, 8 seconds long.\n\nThe swarm falls and the corks flip down, the big one in front seats first (1.2 s), a diagonal wave builds the towers as the camera rises, one shuttlecock is bumped sideways by a neighbouring tower (3.55 s) and the last one seats on top (5.0 s). After a silent beat the floor bounces and everything flies back up, so it loops.\n\nA 3D animation made in Blender and rendered with Cycles at 1080×1920. The flip follows a flight calculation using measured shuttlecock values (terminal speed about 6.8 m/s, air force centred behind the centre of mass). Which hole each one enters, how the towers stack and the sideways bump are staged for the show. Holes 27 mm wide, 10 cm apart; towers 34 cm tall.\n\nNo music, no narration, no human voice, no generated or synthesized sound. Every sound is a CC0 recording, and only the racket-on-shuttlecock hit is a recording of a shuttlecock. Wind sounds are sped up or slowed.\n\nMost of the other sounds are sound effects made from recordings of other things: paper and a playing card for the feather swish, a suction cup, a wooden door, a ball in a hole and the shuttlecock hit for the cork pop, paper, cloth and a bird-wing effect for the flutter, a rubber mallet and a bass drum for the floor boom, a large spring.\n\nCredits (all CC0 1.0):\nSound recordings (cut, filtered, pitch-shifted, level-adjusted):\nBigSoundBank (bigsoundbank.com), Joseph SARDIN: Badminton: racket shuttlecock (0537), Flight Bird #1 (2891), Large spring (0206), Suction cup on plastic (1261), Closet door (0787), Whoosh #5 (1797), Whoosh #6 (1799), Whoosh #9 (1802)\nFreesound (freesound.org): \"Ball in hole.wav\" by NeatoEnt (458136); \"folding quickly\" by kindofjo (851276); \"Paper folding01\" by Anthousai (398896); \"Card Drop 2\" by deathpie (19244); \"Paper flap\" by amholma (344356); \"Foley_Whoosh_Clothes.wav\" by Nox_Sound (495390); \"Rubber mallet, claw hammer, concrete floor.wav\" by This_Is_A_Hoax (354111)\nVCSL, Versilian Community Sample Library (https://github.com/sgossner/VCSL): \"Bass Drum 1 BDrumNew_hit_v3_rr2_Sum\" by sgossner\nTextures and lighting: ambientCG (ambientcg.com): Cork 002, Plastic 010, Fabric 001. Poly Haven (polyhaven.com): Studio Small 09 HDRI by Sergej Majboroda.\nAll shapes were modelled by the maker.\n\n#Shorts #3DAnimation #SatisfyingLoop #Badminton #Shuttlecock"
-  },
-  {
-   "id": "J6QjiJ-Riik",
-   "published": "2026-11-29T01:00:12+00:00",
-   "title": "The Butterfly That Builds Itself 🦋",
-   "views": 2817,
-   "desc": "A clockwork swallowtail comes together, one enamel piece at a time. Original 3D animation and sound design for MotionDelight3D."
   }
  ],
  "rss_tries": 1
