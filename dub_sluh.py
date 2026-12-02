@@ -129,7 +129,7 @@ def main():
                 s = D.change(s, f0=pre.get("f0", 0), F=pre.get("F", 1.0), rng=pre.get("range", 1.0))
             s = D.trim(s)
             raw = D.trim(D.vc(s, refs[name]))
-            out, shift = D.match_pitch(raw, f0s[name], 1.5)
+            out, shift = D.match_pitch(raw, f0s[name], G.get("pitch_thr", {}).get(LANG, 1.5))
             out = D.trim(out)
             row["mos"] = {"src": utmos(s), "vc": utmos(raw), "out": utmos(out)}
             row["pitch"] = {"src": pitch(s), "out": pitch(out)}

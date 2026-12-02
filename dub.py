@@ -122,11 +122,12 @@ def with_speed(spec, k):
 def render_fit(text, spec, ref, f0, pre, target):
     """Озвучить так, чтобы длина была близка к русской реплике: второй проход с темпом источника,
     а не растяжкой готового звука — речь остаётся естественной на любом языке."""
-    a, info = D.render(text, spec, ref, f0, pre=pre)
+    thr = G.get("pitch_thr", {}).get(LANG, 1.5)   # 02.12: турецкий — подгонка высоты после перекраски только при большом расхождении
+    a, info = D.render(text, spec, ref, f0, pre=pre, thr=thr)
     r = len(a) / D.SR / max(0.3, target)
     if r > 1.08 or r < 0.85:
         sp2 = with_speed(spec, r if r > 1 else max(r, 0.9))
-        a2, info2 = D.render(text, sp2, ref, f0, pre=pre)
+        a2, info2 = D.render(text, sp2, ref, f0, pre=pre, thr=thr)
         r2 = len(a2) / D.SR / max(0.3, target)
         if abs(np.log(r2)) < abs(np.log(r)):
             return a2, info2, sp2, r2
