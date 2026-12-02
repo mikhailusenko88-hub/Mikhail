@@ -9,7 +9,7 @@ import afisha as A
 import compose as C
 S = C.S
 LOGO = {"hi": ("बारसिक", "बिल्ला"), "en": ("Barsik", "the Cat"), "es": ("Barsik", "el Gato"), "pt": ("Barsik", "o Gato"), "de": ("Barsik", "der Kater"),
-        "fr": ("Barsik", "le Chat"), "ar": ("بارسيك", "القط"), "ja": ("バルシク", "ねこの")}
+        "fr": ("Barsik", "le Chat"), "ar": ("بارسيك", "القط"), "ja": ("バルシク", "ねこの"), "tr": ("Barsik", "Kedi")}
 
 
 def make_logo(big, small, rtl=False, small_first=False):
@@ -65,7 +65,7 @@ if lang == 'ja':   # японский: у Inter нет каны и иерогл�
     JA = [f for pat in ('NotoSansCJK-Black.ttc', 'NotoSansCJK-Bold.ttc', 'NotoSansCJKjp-Black.otf') for f in glob.glob('/usr/share/fonts/**/' + pat, recursive=True)][0]
     print('японский шрифт:', JA)
     C.font = lambda px: ImageFont.truetype(JA, int(px), index=0) if JA.endswith('.ttc') else ImageFont.truetype(JA, int(px))
-C.logo = make_logo(*LOGO[lang], rtl=(lang == 'ar'), small_first=(lang == 'ja'))
+C.logo = make_logo(*LOGO[lang], rtl=(lang == 'ar'), small_first=(lang in ('ja', 'tr')))   # «ねこの / バルシク», «Kedi / Barsik» — мелкое слово сверху
 _pill, _banner = C.pill, C.banner
 C.pill = lambda img, t: _pill(img, series)
 K = 1.3 if lang == 'hi' else 1.0   # буквы деванагари ниже латиницы — свиток крупнее
