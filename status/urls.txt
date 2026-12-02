@@ -1,6 +1,2 @@
-Проверка: 2026-12-01 21:59 UTC
-200 274628 application/json http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii.json
-200 7984 application/json http://flagball-arena.duckdns.org:8080/mebel/s9kbars/sborniki.json
-200 315025 image/jpeg http://flagball-arena.duckdns.org:8080/mebel/s9kbars/serii/44/cover.jpg
-200 37422 application/json http://flagball-arena.duckdns.org:8080/albina/bank.json
-200 54 application/json; charset=utf-8 http://flagball-arena.duckdns.org:8091/health
+Проверка: 2026-12-02 17:04 UTC
+200 26015 text/html http://flagball-arena.duckdns.org:8080/mebel/s9kbars/index.html
