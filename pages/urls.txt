@@ -1,1 +1,2 @@
-https://crm.nashdekor.ru/api/outbox/status/66b3d55a-a153-4c30-a77f-bd231ace347c
+https://crm.nashdekor.ru/api/outbox/status/25ec2b6e-6cc9-4a87-a263-99f48cd957a6
+https://crm.nashdekor.ru/api/outbox/status/31537280-709a-4f43-932b-7136b1167f98
