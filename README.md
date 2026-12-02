@@ -22,17 +22,19 @@
 
 **Сервер тоже через выход** (02.12.2026, перед переносом ботов с казахстанского): `vpn-exit srv on`.
 Новые соединения самого сервера (боты, YouTube, GitHub, обновления) идут через выход 103.177.249.102 —
-вход (сейчас 82.197.73.170) только принимает подключения (VPN, SSH, сайты) и нигде не светится.
+вход только принимает подключения (VPN, SSH, сайты) и нигде не светится.
 Зачем: российские сервисы передают зарубежные адреса для блокировки (новости 01.12.2026: блокируют за 1–2 дня);
 если бот хоть раз обратится к ним со входа — сгорит вход. IPv6 сервера для своих новых соединений закрыт.
 Проверки входа (vpn-swap, vpn-exit status) идут от группы `vhod` — им через вход можно. Убрать: `vpn-exit srv off`.
 Обновить и включить (Termius, хост входа):
     curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-exit.sh -o /usr/local/bin/vpn-exit && chmod 700 /usr/local/bin/vpn-exit && curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/vpn-swap.sh -o /usr/local/bin/vpn-swap && chmod 700 /usr/local/bin/vpn-swap && vpn-exit srv on
 
-## vpn-exit pub — сайты сервера на выходе, на входе только VPN и SSH (02.12.2026)
-`vpn-exit pub on ИМЯ` (имя DuckDNS того же аккаунта): порты 80, 8080, 8091 (репетитор, страницы, игра) открыты на выходе
-под этим именем и закрыты на входе. Имя DuckDNS сразу направляется на выход. `vpn-exit pub off` — вернуть как было,
-`vpn-exit pub` — показать. Ссылки ботов на новое имя — `kz-perenos imya ИМЯ` (ветка perenos).
+## obnovit-noch — ночное обновление безопасности с перезагрузкой (02.12.2026)
+Ставит обновления Ubuntu в пределах той же версии (не do-release-upgrade), перезагружает сервер и после загрузки
+проверяет VPN (контейнер Amnezia, правила vpn-exit, `vpn-exit status`). Перед обновлением ждёт, пока доработают
+боты, и делает `vpn-rezerv sdelat`. Если обновление не встало — не перезагружает.
+- Назначить на ближайшие 03:30 по Москве: `curl -fsSL https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/dns/obnovit-noch.sh | bash -s -- plan`
+- Утром: `obnovit-noch itog`; отменить: `obnovit-noch otmena`. Журнал `/root/obnovit-noch.log`, вывод apt — `/root/obnovit-noch-apt.log`.
 
 ## vpn-rezerv — переезд VPN на другой сервер без новых ключей у семьи (01.12.2026)
 Копия контейнеров Amnezia целиком (ключи сервера, ключи устройств, настройки AmneziaWG, сеть amnezia-dns-net) и имени DuckDNS,
