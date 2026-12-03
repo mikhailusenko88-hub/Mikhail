@@ -1,0 +1,112 @@
+name: risovka
+# Перерисовка 3D-обложки в рисованный 2D-стиль (Claude, 04.12.2026; Михаил: «в 2D… уровня Дисней или ещё лучше»).
+# FLUX.1 [schnell] (Apache-2.0 — можно с монетизацией) через stable-diffusion.cpp на процессоре, img2img:
+# композиция, цвета и герои берутся с нашей 3D-обложки без надписей (v6.py, V6_NOTEXT=1), стиль — из подсказки.
+# Запуск — risovka/request.txt: строки «<имя из risovka/in> <сила 0..1> [<сила> …] [seed=N] [steps=N]».
+# Итог — risovka/out/<имя>_<сила>_<seed>.png в этой ветке; подсказки — risovka/prompts.json.
+on:
+  push:
+    branches: [oblozhka-3d]
+    paths: [risovka/request.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: risovka-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      rows: ${{ steps.p.outputs.rows }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json
+          rows = [l.split() for l in open('risovka/request.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
+          print('rows=' + json.dumps([' '.join(r) for r in rows]))
+          PY
+  draw:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        row: ${{ fromJSON(needs.plan.outputs.rows) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: stable-diffusion.cpp
+        run: |
+          set -x
+          API=https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest
+          curl -sL -H "Authorization: Bearer ${{ github.token }}" $API -o rel.json
+          python3 -c "import json;[print(a['name']) for a in json.load(open('rel.json')).get('assets',[])]" | head -40
+          URL=$(python3 - <<'PY'
+          import json
+          a = json.load(open('rel.json')).get('assets', [])
+          lin = [x for x in a if 'linux' in x['name'].lower() and ('x86_64' in x['name'] or 'x64' in x['name']) and x['name'].endswith('.zip')]
+          pref = [x for x in lin if 'avx2' in x['name'].lower()] or [x for x in lin if not any(k in x['name'].lower() for k in ('cuda', 'vulkan', 'rocm', 'sycl', 'avx512'))] or lin
+          print(pref[0]['browser_download_url'] if pref else '')
+          PY
+          )
+          mkdir -p sdbin
+          if [ -n "$URL" ]; then curl -sL "$URL" -o sd.zip && unzip -q -o sd.zip -d sdbin; fi
+          SD=$(find sdbin -type f \( -name sd -o -name sd-cli \) | head -1)
+          if [ -z "$SD" ] || ! LD_LIBRARY_PATH=$(dirname "$SD") "$SD" --help >/dev/null 2>&1; then
+            sudo apt-get install -y -qq cmake >/dev/null
+            git clone -q --recursive --depth 1 https://github.com/leejet/stable-diffusion.cpp sdsrc
+            cmake -S sdsrc -B sdb -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON >/dev/null
+            cmake --build sdb -j4 >/dev/null
+            SD=$(find sdb -type f \( -name sd -o -name sd-cli \) -perm -u+x | head -1)
+          fi
+          SD=$(realpath "$SD"); echo "SD=$SD" >> $GITHUB_ENV; echo "LD_LIBRARY_PATH=$(dirname $SD)" >> $GITHUB_ENV
+          LD_LIBRARY_PATH=$(dirname $SD) $SD --help > sdhelp.txt 2>&1 || true; head -80 sdhelp.txt
+      - name: FLUX.1 schnell (GGUF)
+        run: |
+          mkdir -p m
+          R=second-state/FLUX.1-schnell-GGUF
+          curl -sL https://huggingface.co/api/models/$R -o hf.json
+          python3 - <<'PY' > files.txt
+          import json
+          s = [x['rfilename'] for x in json.load(open('hf.json'))['siblings']]
+          print('\n'.join(s), file=open('all.txt', 'w'))
+          def pick(cands):
+              for c in cands:
+                  for f in s:
+                      if f.lower() == c.lower(): return f
+              return ''
+          print('flux', pick(['flux1-schnell-Q4_0.gguf', 'flux1-schnell-Q4_K_S.gguf', 'flux1-schnell-q4_0.gguf', 'flux1-schnell-Q5_0.gguf', 'flux1-schnell-Q8_0.gguf']))
+          print('t5', pick(['t5xxl-Q8_0.gguf', 't5xxl_q8_0.gguf', 't5xxl-Q4_0.gguf', 't5xxl_fp16.safetensors']))
+          print('clip', pick(['clip_l.safetensors', 'clip_l-Q8_0.gguf']))
+          print('vae', pick(['ae.safetensors', 'ae-f16.gguf', 'ae.sft']))
+          PY
+          cat all.txt; cat files.txt
+          while read k f; do [ -n "$f" ] || { echo "нет файла $k"; exit 1; }; curl -sL --retry 3 -o m/$k.${f##*.} "https://huggingface.co/$R/resolve/main/$f"; done < files.txt
+          ls -la m; free -g
+      - name: Перерисовка (${{ matrix.row }})
+        run: |
+          set -- ${{ matrix.row }}
+          NAME=$1; shift
+          SEED=1; STEPS=8; S=""
+          for a in "$@"; do case $a in seed=*) SEED=${a#seed=};; steps=*) STEPS=${a#steps=};; *) S="$S $a";; esac; done
+          PROMPT=$(python3 -c "import json;print(json.load(open('risovka/prompts.json'))['$NAME'])")
+          MODE=""; grep -q "img2img" sdhelp.txt && MODE="-M img2img"
+          python3 -c "from PIL import Image; Image.open('risovka/in/$NAME.jpg').convert('RGB').resize((1024,576)).save('in.png')"
+          mkdir -p risovka/out
+          for st in $S; do
+            T0=$(date +%s)
+            $SD $MODE --diffusion-model $(ls m/flux.*) --vae $(ls m/vae.*) --clip_l $(ls m/clip.*) --t5xxl $(ls m/t5.*) \
+              -p "$PROMPT" --cfg-scale 1.0 --sampling-method euler --steps $STEPS -W 1024 -H 576 \
+              -i in.png --strength $st --seed $SEED -t 4 -o risovka/out/${NAME}_${st}_${SEED}.png 2>&1 | tail -15
+            echo "сила $st: $(( $(date +%s) - T0 )) с"
+          done
+          ls -la risovka/out
+      - name: В ветку
+        run: |
+          git config user.name risovka && git config user.email risovka@users.noreply.github.com
+          git add risovka/out/*.png
+          git commit -qm "risovka: ${{ matrix.row }} [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin oblozhka-3d && git push -q origin HEAD:oblozhka-3d && break; sleep 7; done
