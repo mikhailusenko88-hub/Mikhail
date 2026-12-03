@@ -1,19 +1,751 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/9e31472b-a3fb-4be2-8aa9-4a174efddd6b
+URL: https://www.fontanka.ru/2026/07/31/76547047/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Thu, 03 Dec 2026 06:24:50 GMT
-Content-Type: application/json
-Content-Length: 67
+Server: ddos-guard
 Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Set-Cookie: __ddg8_=rgy4pdhwqBDOdh3C; Domain=.fontanka.ru; Path=/; Expires=Thu, 03-Dec-2026 06:46:27 GMT
+Set-Cookie: __ddg10_=1796279187; Domain=.fontanka.ru; Path=/; Expires=Thu, 03-Dec-2026 06:46:27 GMT
+Set-Cookie: __ddg9_=20.169.65.227; Domain=.fontanka.ru; Path=/; Expires=Thu, 03-Dec-2026 06:46:27 GMT
+Set-Cookie: __ddg1_=YuQwEuZvl4kJUxLjgoTT; Domain=.fontanka.ru; HttpOnly; Path=/; Expires=Fri, 03-Dec-2027 06:26:27 GMT
+Date: Thu, 03 Dec 2026 06:26:28 GMT
+Content-Type: text/html
+Content-Length: 681430
+x-envoy-upstream-service-time: 406
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: ngs_uid=wxPcFWsRC5SitUBFEMUaAg==; expires=Sun, 30-Nov-36 06:26:28 GMT; path=/
+P3P: CP="NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM"
 
-{"error":"","sent_at":"2026-12-03T09:24:09+03:00","status":"sent"}
+Ремонт квартир в СПб — рейтинг компаний по ремонту квартир 2026-2027 - 31 июля 2026 | ФОНТАНКА.ру 
+ Признание и Влияние 
+ Клуб «Ресторатор» 
+ (от)Личный Питер 
+ Серебряное ожерелье 
+ Lemon Guide 
+ Фонтанка ГО 
+ Фонтанка SUP 
+ ЗСД Фонтанка Фест 
+ Петербургский завтрак 
+ Афиша Plus 
+ Доктор Питер — Премия 
+ Телепрограмма 
+ Игры 
+ Промокоды 
+ Сейчас +2°C 
+ Сейчас в Санкт-Петербурге
+ +2° пасмурно, дождь
+ ощущается как -1
+ 3 м/c,
+ южн.
+ 759мм 87% 
+ Подробнее 
+ 5 Пробки USD 83,04 
+ EUR 90,57 
+ Как переписали правила поступления в вузы
+ В Петербурге стартовали продажи Lada Azimut
+ Набиуллина и итоги года
+ Петербург ищет дизайнеров
+ Два сценария водной реформы
+ По каким законам живем с декабря
+ Ты не один
+ Рейтинги «Фонтанки»
+ Все СПБ 
+ 24 часа 
+ 09:17 Похожа на ОРВИ, грозит менингитом: в России резко выросла заболеваемость гемофильной инфекцией
+ 09:05 Снова «шестёрка». Зима загрузила дороги Петербурга
+ 09:03 «Доктор Питер» и «Фонтанка» приглашают на круглый стол «Дело в гормонах: почему одни проблемы со здоровьем тянут за собой другие»
+ 08:54 Петербурженка, которую убили и расчленили на улице Ушинского, работала с детьми
+ 08:42 Под ударом промзона, железная дорога, сбито 918 БПЛА. Что известно о ночных атаках
+ 08:28 Признаны погибшими почти 4 тысячи человек после наводнения в Непале
+ 08:14 Расчленил мать и сделал селфи с головой. Петербуржца подозревают в жестоком убийстве
+ 08:02 Исповедь выжившего: «Я переступил черту, за которой осталась вся моя прежняя жизнь»
+ 07:49 В сторону Москвы направлялись 520 БПЛА, на подлёте сбито 66
+ 07:45 Как банки и страховщики придумали вклад, который не вклад, и заработали триллион
+ 07:28 Ракета-носитель «Союз-2.1б» отправилась в космос в интересах Минобороны
+ 07:16 В Ростовской области из-за падения БПЛА встали электрички, повреждены газовая труба и ж/д станция
+ 06:58 Кабина фуры в крови. Подробности и фото смертельного ДТП на «Коле»
+ 06:42 Журналист Первого канала задержан в США
+ 06:29 «В результате продолжительного налета»: в Нижнекамске повреждена промзона
+ 06:16 Осадки, утром и днем местами сильные. Что готовит нам погода
+ 05:45 Вы активно путешествуете или вынужденно сидите дома? Сложный тест по географии
+ 02:56 В прокат выходит созданный вручную мультфильм «Ведьмин лес»: от создателей «Коралины» и «Легенды о самурае»
+ 02:41 Мэттью Макконахи и Курт Расселл вступают в смертный бой за пчел и пасеку в криминальной комедии «Гнев улья»
+ 02:18 В кино — триллер Юрия Быкова об альпинистах, столкнувшихся со стихией и собственными страхами
+ 02:03 На больших экранах покажут спортивную драму о семье Мазерати с Аль Пачино и Энтони Хопкинсом
+ 00:35 Восьмая победа подряд. «Ленинградка» обыграла «Динамо» перед петербургским дерби
+ 00:22 ДТП с двумя фурами перекрыло «Колу». Погиб водитель, пострадал ребенок
+ 02/12 Bloomberg: Apple столкнулась с нехваткой запчастей для ремонта iPhone Duo
+ 02/12 «Информация не соответствует действительности»: Минцифры — об отключении телефонов от связи из-за запуска базы IMEI
+ 02/12 «При виде твоего пуховика я плачу»: врач предупредила об аллергии на зимние куртки
+ 02/12 Национальный совет кинокритиков США объявил лауреатов 2026 года. Среди победителей — «Минотавр»
+ 02/12 Гендиректор Twitch Дэн Клэнси уходит в отставку. Он станет стримером
+ 02/12 Стало известно, когда должен вступить в силу запрет для россиян на покупку недвижимости в Эстонии
+ 02/12 Млечный Путь таким еще не видели. Астрономы составили самую подробную карту нашей галактики
+ 02/12 Огурцы дорожают двузначными темпами, и ими интересуется ФАС. Что происходит с ценами на продукты в России
+ 02/12 Куда поехать на новогодние каникулы: 9 маршрутов со сказочной российской зимой
+ 02/12 Взяли реванш за прошлый сезон. Волейбольный «Зенит» победил чемпиона страны
+ 02/12 В Красном Селе из-под дороги забили «ключи»
+ 02/12 Косово высылает российского дипломата. Его объявили персоной нон грата
+ 02/12 Телефоны поделят на разрешенные и запрещенные. Правительство утвердило правила работы базы IMEI
+ 02/12 Москву атаковали беспилотники. Закрыты три аэропорта столицы
+ 02/12 На этот раз челюсть с зубами. Владельцы квартиры на Васильевском продолжают находить кости под полом
+ 02/12 Парикмахер Иванова назвала модные стрижки 2027 года, они подойдут даже для тонких волос
+ 02/12 Больше двухсот дронов ВСУ атаковали днем территорию РФ. Без погибших не обошлось
+ 02/12 Наш проект: Твой дизайн — в историю. Конкурс для креативных петербуржцев
+ 02/12 На КАД перекроют съезды на Выборгское шоссе
+ 02/12 12-летний клон Майкла Джексона развернул к себе все кресла на «Голос. Дети» и стал звездой соцсетей
+ 02/12 Старая сеть, сложные работы, копали вручную. Намыву обещают вот-вот вернуть тепло
+ 02/12 Собянин: ВСМ соединит Москву и Петербург в 45-миллионный мегаполис
+ 02/12 Смольный обновил тарифы на эвакуацию машин и штрафстоянки
+ 02/12 Албания отреагировала на заявление МИД РФ о ее причастности к удару по российским судам в Бенгази
+ 02/12 В Петербурге доцента приговорили за донаты. В пользу государства конфисковано 3 тысячи рублей
+ 02/12 В Смольном оценили перспективы запуска сервиса по поиску мест на кладбище в Петербурге
+ 02/12 Староневский и Гончарная перекрыты, у площади Восстания — транспортный коллапс
+ 02/12 «Взрослые дяди и тети ущемились»: почему фанаты «Гарри Поттера» травят детей-актеров из нового сериала
+ 02/12 Ученые предложили простой тест, который помогает заподозрить «двойную» деменцию
+ 02/12 «Вечная память русскому воину Вадиму Сагалаеву». В Петербурге похоронили бывшего главу муниципалитета «Дачное»
+ 02/12 Госорганы смогут заплатить «Ростелекому» за пользование облаком сразу на два года вперед. Что это значит
+ 02/12 AI-AINA: штрафы за парковку, салюты в Новый год и новый альбом «ДДТ»
+ 02/12 Почти полгода тушат пожар в Сланцах. Для него даже подобрали новое слово
+ 02/12 МВД: президент «Синергии» не является фигурантом дела о хищении при исполнении госконтрактов
+ 02/12 «Они где-то на другой планете». Российская пловчиха рассказала, почему пока не удается догнать американок
+ 02/12 От кристаллов до перьев: 10 микротрендов зимы-2027, которые нельзя упустить
+ 02/12 Зима пришла с пробками. На дорогах Петербурга — плотнее обычного
+ 02/12 Путин разрешил «ЛУКОЙЛу» выкупить акции КТК-Р у LUKOIL International
+ 02/12 Поступить в вуз без экзаменов смогут только победители олимпиад. Призерам остались баллы
+ 02/12 Цена преступления выросла. Путин увеличил штрафы по экономическим статьям
+ 02/12 В Петербурге больше недели ищут пропавшего военного историка Латкина
+ 02/12 Дело о взятке экс-главы Лужского района дошло до приговора
+ 02/12 Кишечная инфекция ударила по мозгу 12-летней девочки, вызвав редкое осложнение
+ 02/12 По рублю за неделю. Что происходит с ценами на бензин в Петербурге
+ 02/12 Наш проект: В Петербурге обсудили будущее заводских музеев
+ 02/12 Эти специалисты рискуют остаться без работы в 2027 году: кого ждут массовые сокращения
+ 02/12 Одного забора мало. Латвия готовит новые укрепления на границе с Россией
+ Все новости 
+ Недвижимость Общество Мультимедийная статья Фонтанка pro Рейтинг компаний по ремонту квартир в Санкт-Петербурге в 2026–2027 годах 
+ Рейтинг компаний по ремонту квартир в Санкт-Петербурге в 2026–2027 годах
+ Выбрали топ-3 подрядчиков, на которых стоит обратить внимание 
+ 31 июля 2026, 11:50 34 270 
+ Источник: Lacheev , iStock.com
+ Чтобы получить качественный результат и сберечь нервные клетки, важно найти грамотную и слаженную команду профессионалов. Разбираемся, как распознать ремонтников своей мечты, и представляем топ-3 компаний, чей подход к делу заслуживает уважения и радует заказчиков. 
+ Шаг первый: оцениваем репутацию
+ Когда в планах ремонт квартир, отзывы — самый популярный источник информации о подрядчиках. Прежде всего, откликов должно быть много, а их каталог у стабильного игрока непрерывный и такой же длинный, как его история.
+ Бывает ли, что даже лучшие компании по ремонту квартир сталкиваются с критикой? Разумеется. И тут важно обратить внимание на реакцию. Если дают официальный ответ и подробный разбор ситуации — это плюс. Удаляют отзыв или вину перекладывают на клиента — стоит насторожиться.
+ Важная составляющая репутации — стаж . К примеру, в топ компаний по ремонту квартир, представленный ниже, вошли только фирмы, работающие в Петербурге не меньше 15 лет. Это доказывает устойчивость. Глобальные форс-мажоры вроде пандемии или очередных санкций не мешают им успешно работать, выдавать качественный результат и отвечать за него.
+ «Формальность», которая на самом деле имеет значение, — официальный сайт . Серьезные подрядчики, делающие ремонт квартир в Санкт-Петербурге, обязательно заводят в интернете визитную карточку, а заодно и витрину. Только мессенджеров и соцсетей недостаточно.
+ На сайте можно найти страницы услуг с их подробным описанием, расценки, документы, реквизиты, блог с полезными советами и еще один источник информации о компании — портфолио .
+ Если специализация подрядчика — ремонт квартир под ключ, он показывает реальные фото и видео готовых объектов, а не условные рендеры. Чем больше подробностей, тем лучше: пожелания заказчиков, расположение, нюансы планировки и интерьер в деталях — развернутое представление примера подтверждает его подлинность.
+ У бизнеса, существующего в реальности, а не только в сети, есть постоянный офис в собственности или долгосрочной аренде. Если компания по ремонту квартир назначает вам встречу в коворкинге или кафе — это повод задуматься.
+ Источник: Drazen Zigic , iStock.com 
+ Шаг второй: выясняем важные условия
+ Когда вы выбрали потенциальных подрядчиков по перечисленным критериям, при личном общении стоит задать несколько ключевых вопросов. Они позволят спрогнозировать качество работы и покажут, умеет ли фирма укладываться в бюджет.
+ Кто входит в штат?
+ Многие организации нанимают в бригаду временных людей «по объявлению». Лидеры рынка работают иначе, что подтверждает рейтинг компаний по ремонту квартир, представленный ниже. У них есть постоянные сотрудники, и за их навыки, дисциплину и результаты отвечает наниматель.
+ Бригаду составляют из узкопрофильных специалистов с подтвержденной квалификацией. Плиточник кладет плитку, электрик занимается проводкой, сантехник — трубами. У мастеров есть профильное обучение, допуски и разряды. Отдельный сотрудник отвечает за контроль качества при приемке работ: на мастера или прораба эту обязанность не возлагают, чтобы внутренний технадзор оставался независимым.
+ Существенный нюанс: дизайнер сотрудничает на постоянной основе.. Он действует вместе со всей командой и готовит полный комплект рабочей документации: обмеры, планировки, чертежи электрики и сантехники, ведомости и техзадание для смежников. Такой специалист помогает подобрать материалы под бюджет и ведет проект до самой сдачи.
+ Фиксируется ли стоимость ремонта?
+ После утверждения дизайн-проекта специалист компании составляет смету, в которой учитываются все материалы и работы. Финальная сумма в договоре не меняется в процессе ремонта. Дополнительные вложения возможны, но только после письменного согласования с заказчиком.
+ Есть ли график работ по ремонту?
+ Надежные подрядчики составляют детальный план ремонта и связанных с ним процессов. В него включают все этапы — от демонтажа до отделки. Проставляют даты закупки и поставки материалов. Обязательно указывают точки контроля, когда производится промежуточная приемка работ. Соблюдение графика — главный показатель ответственности.
+ Доступны ли закупочные преференции?
+ У опытных игроков на рынке ремонта обычно наработана база проверенных поставщиков, готовых предоставить постоянному партнеру скидки на сантехнику, плитку, кухонные гарнитуры и т. д. В итоге заказчик получает возможность оптимизировать бюджет ремонта и использовать оригинальные материалы вместо аналогов.
+ Шаг третий: изучаем рейтинг компаний
+ И, наконец, представляем топ-3 подрядчиков, с которых можно начать подбор вашей идеальной бригады. Есть немалая вероятность, что дальше этого списка вам ходить не придется.
+ EuroHouse
+ Источник: предоставлено пресс-службой ООО «ЕВРОХАУС ГРУПП»
+ Источник: предоставлено пресс-службой ООО «ЕВРОХАУС ГРУПП»
+ Компания EuroHouse специализируется на капитальном и дизайнерском ремонте квартир под ключ. Основана в 2009 году. Подходит для клиентов, которым нужен готовый результат с минимальным участием.
+ Источник: предоставлено пресс-службой ООО «ЕВРОХАУС ГРУПП»
+ Контактная информация: 
+ Официальный сайт: remont-key.com 
+Телефон: +7(812)389-55-99 
+ Главное о компании: 
+ гарантия 7 лет и до 12 лет на электромонтажные и сантехнические работы;
+ наличие допусков и сертификатов СРО;
+ узкоспециализированные мастера с подтвержденной квалификацией и дизайнеры в штате;
+ выполнение работ без предоплаты;
+ фиксированная стоимость ремонта, прописанная в договоре, без дополнительных вложений в процессе;
+ скидки в магазинах строительных материалов, плитки, кухонь;
+ соблюдение графика выполнения работ и поставки материалов;
+ отдельная команда для каждого заказа: дизайнер, прораб, мастера, отдел сметного планирования и снабжения, отделочники и т. д.
+ прозрачная история: клиенты размещают отзывы о компании с 2009 года.
+ Scandy Group
+ Scandy Group предлагает качественный ремонт квартир под ключ любой сложности. Опыт работы в сфере отделки и строительного бизнеса — 14 лет.
+ Источник: Scandy Group
+ Источник: Scandy Group
+ Контактная информация: 
+ Официальный сайт: scandy.group 
+Телефон: +7(812)389-53-15 
+ Главное о компании: 
+ специалисты работают в Scandy Group на постоянной основе;
+ взаимодействие с заказчиками — строго по договору;
+ поставка качественных материалов от партнеров без нарушения сроков ремонта;
+ гарантия 7 лет.
+ Предоставляются фото- и видеоотчеты с объекта о ходе всех работ.
+ Lab Remont
+ Источник: Lab Remont
+ Источник: Lab Remont
+ Lab Remont специализируется на оказании полного комплекса услуг — от разработки дизайн-проекта до его реализации и финальной уборки.
+ Контактная информация: 
+ Официальный сайт: remontkvartirspburg.ru 
+Телефон: +7(800)101-73-33 
+ Главное о компании: 
+ дизайн-проект и ремонт под ключ «в одном окне»;
+ стоимость каждого этапа известна до начала работ;
+ детальная смета просчитывается под конкретный дизайн-проект.
+ Шаг четвертый: внимательно читаем документы
+ Итак, дело дошло до подписания договора с подрядчиком — поздравляем! Чтобы будущий ремонт прошел без неприятных сюрпризов, пробегитесь по нашему чек-листу и проверьте, все ли учтено в соглашении.
+ Перечень работ . Он должен быть полным и подробным — никаких общих фраз. Четко прописывается, что именно делает подрядчик: штукатурка стен с указанием толщины слоя, возведение перегородок и т. д.
+ Цена ремонта . В договоре фиксируют итоговую сумму и график платежей. Нужно избегать фраз, разрешающих корректировать стоимость.
+ Сроки . Обязательно указывают две конкретные даты: старта работ и финальной сдачи объекта.
+ Ответственность . Уверенный в себе подрядчик готов внести в договор пени за просрочку по его вине.
+ Гарантийные обязательства . Распространяются и на материалы, и на качество работ. Причем сроки бывают разными: например, на отделку — 3 года, а на инженерные коммуникации — 6 лет. Гарантия также может фиксироваться в отдельном документе, но это обязательно делают в официальной письменной форме.
+ Все совпало и вопросов нет? Тогда в добрый путь — и пусть отремонтированная под ключ квартира в Петербурге радует вас потом много лет. 
+ Реклама. ООО «ЕВРОХАУС ГРУПП» , ИНН 7810958676 
+ ПО ТЕМЕ
+ Увидели опечатку? Выделите фрагмент и нажмите Ctrl+Enter 
+ 1
+ «Давно простила»: как Степаненко отпустила Петросяна и выскочила за миллионера в 73 года
+ 2
+ Тростиночка Надежда Ангарская похвасталась результатами похудения — фото до и после
+ 3
+ «Это настоящая роскошь»: Лиза Боярская рассказала о самом дорогом подарке от Максима Матвеева
+ 4
+ «Чертовски хороша!»: все обалдели от того, как выглядит Агата Дранга после третьих родов, — фото
+ 5
+ «Мерзкое поведение»: в Сети проехались по Селивановым и Малафеевым — что те натворили на «Ставке на любовь»
+ Присоединиться
+ Самые яркие фото и видео дня — в наших группах в социальных сетях
+ ВКонтакте Телеграм Дзен 
+ Новости СМИ2 
+ Новости компаний
+ Ленстройтрест» открывает «Школу ответственного собаковода» «Ленстройтрест» объявляет о запуске нового социального проекта — «Школы ответственного собаковода». Занятия будут проводиться в ЖИВИ Клубе в квартале «Окла». 
+ 2 декабря, 18:12 
+ Новости компаний
+ От Петра до наших дней. Как отмечали новоселье в Петербурге Почему в новый дом старались заселиться к Новому году, зачем первой запускали кошку и как празднуют новоселье сегодня. 
+ 2 декабря, 18:00 
+ Новости компаний
+ ГК «ЕДИНО» объявила декабрьские скидки* на квартиры в ЖК «ЛесАРТ» Со 2 по 31 декабря 2026 года ГК «ЕДИНО» предоставляет скидки от 15% до 17% на квартиры в построенном жилом комплексе «ЛесАРТ» в Новоселье. Особые условия** будут действовать 5 декабря: в рамках клиентского дня скидка на квартиры во всех пяти корпусах проекта составит до 20%. 
+ 2 декабря, 17:28 
+ ТОП 5
+ 1 Есть погибшие, повреждены суда, школы и детсад. Что известно о ночных атаках БПЛА 17 291 
+ 2 В Петербурге упал «Дом.ру» 15 543 
+ 101 
+ 3 В Латвии решили, что делать с российской границей 15 320 
+ 107 
+ 4 Телефоны поделят на разрешенные и запрещенные. Правительство утвердило правила работы базы IMEI 15 297 
+ 184 
+ 5 «Вечная память русскому воину Вадиму Сагалаеву». В Петербурге похоронили бывшего главу муниципалитета «Дачное» 13 585 
+ Промокоды 
+ Скидка 20% от 4 000 ₽, 30% от 7 000 ₽ и 40% от 12 000 ₽ на первый и все повторные заказы по промокоду ЗИМА
+ До 15 декабря, 2026
+ Скидка 5% на шины Китайский брендов
+ До 31 января, 2027
+ Скидка 3 000 ₽ от 7 000 ₽ на первый и все повторные заказы по промокоду ПРАЗДНИК
+ До 12 декабря, 2026
+ Все промокоды 
+ Новости компаний 
+ Ленстройтрест» открывает «Школу ответственного собаковода» «Ленстройтрест» объявляет о запуске нового социального проекта — «Школы ответственного собаковода». Занятия будут проводиться в ЖИВИ Клубе в квартале «Окла». 
+ 2 декабря, 18:12 
+ От Петра до наших дней. Как отмечали новоселье в Петербурге Почему в новый дом старались заселиться к Новому году, зачем первой запускали кошку и как празднуют новоселье сегодня. 
+ 2 декабря, 18:00 
+ ГК «ЕДИНО» объявила декабрьские скидки* на квартиры в ЖК «ЛесАРТ» Со 2 по 31 декабря 2026 года ГК «ЕДИНО» предоставляет скидки от 15% до 17% на квартиры в построенном жилом комплексе «ЛесАРТ» в Новоселье. Особые условия** будут действовать 5 декабря: в рамках клиентского дня скидка на квартиры во всех пяти корпусах проекта составит до 20%. 
+ 2 декабря, 17:28 
+ Спецпредложение декабря: кладовая за 30 000 руб.* для жителей «Австралии» Группа компаний «КВС» объявляет о невероятном предложении для тех, кто мечтает об уютной квартире в «ЮгТауне». При покупке двух- или трёхкомнатной квартиры во втором этапе квартала «Австралия» в декабре вы получаете кладовую за 30 000 ₽. 
+ 2 декабря, 14:25 
+ КидБург: 15 лет большой игры, в которой рождается будущее 1 декабря один из любимых детских проектов — интерактивный город профессий КидБург — отпраздновал свой 15-летний юбилей. 
+ 2 декабря, 12:09 
+ Как бизнес-школа ИМИСП проводит занятия и встречи для участников со всей России От корпоративного обучения до ректорских совещаний: как цифровые технологии помогают бизнес-школе 
+ 2 декабря, 10:53 
+ На Царскосельских холмах введены в эксплуатацию сразу два жилых комплекса Специализированный застройщик «Терминал-Ресурс» получил разрешения на ввод в эксплуатацию «Образцовых кварталов 16 и 17». 
+ 1 декабря, 18:00 
+ Сбер вернёт часть стоимости поездок в метро Санкт-Петербурга за оплату улыбкой С 1 декабря 2026 года пассажиры метро и автобусного маршрута № 24 в Санкт-Петербурге смогут получать до 65% от стоимости проезда при оплате по биометрии. 
+ 1 декабря, 17:26 
+ ГК «Лидер Групп» открыла продажи квартир в доме делюкс-класса на улице Шпалерной Проект включает 152 коллекционные резиденции, часть из которых — с видом на Смольный собор. Первую линию квартала формируют реконструируемые исторические здания Аракчеевских казарм начала XIX века. 
+ 1 декабря, 16:56 
+ «Дороже денег»: Сбер представит главные продуктовые новинки на ежегодной конференции 4 декабря в 10:00 по московскому времени Сбер проведёт ежегодную продуктовую конференцию «Сделано в Сбере». Компания подведёт итоги года и представит новые продукты и сервисы и пользовательские сценарии. 
+ 1 декабря, 15:01 
+ Луну обнаружили на Миллионной улице Золотой месяц и звезды появились на фасаде старинного дома на Миллионной улице, 8. Они выполнены в стиле новогодних картонажных игрушек конца XIX века и позволяют почувствовать атмосферу праздничного Петербурга — такого, каким он был 130 лет назад. 
+ 1 декабря, 14:02 
+ Кофе с доставкой без лишних хлопот: как Sibaristica ускорила обработку заказов на 30% Автоматизация помогает производителю кофе расширять продажи и работать с партнерами 
+ 1 декабря, 10:31 
+ Новости компаний
+ Ленстройтрест» открывает «Школу ответственного собаковода» «Ленстройтрест» объявляет о запуске нового социального проекта — «Школы ответственного собаковода». Занятия будут проводиться в ЖИВИ Клубе в квартале «Окла». 
+ 2 декабря, 18:12 
+ Новости компаний
+ От Петра до наших дней. Как отмечали новоселье в Петербурге Почему в новый дом старались заселиться к Новому году, зачем первой запускали кошку и как празднуют новоселье сегодня. 
+ 2 декабря, 18:00 
+ Новости компаний
+ ГК «ЕДИНО» объявила декабрьские скидки* на квартиры в ЖК «ЛесАРТ» Со 2 по 31 декабря 2026 года ГК «ЕДИНО» предоставляет скидки от 15% до 17% на квартиры в построенном жилом комплексе «ЛесАРТ» в Новоселье. Особые условия** будут действовать 5 декабря: в рамках клиентского дня скидка на квартиры во всех пяти корпусах проекта составит до 20%. 
+ 2 декабря, 17:28 
+ ТОП 5
+ 1 Есть погибшие, повреждены суда, школы и детсад. Что известно о ночных атаках БПЛА 17 291 
+ 2 В Петербурге упал «Дом.ру» 15 543 
+ 101 
+ 3 В Латвии решили, что делать с российской границей 15 320 
+ 107 
+ 4 Телефоны поделят на разрешенные и запрещенные. Правительство утвердило правила работы базы IMEI 15 297 
+ 184 
+ 5 «Вечная память русскому воину Вадиму Сагалаеву». В Петербурге похоронили бывшего главу муниципалитета «Дачное» 13 585 
+ Промокоды 
+ Скидка 20% от 4 000 ₽, 30% от 7 000 ₽ и 40% от 12 000 ₽ на первый и все повторные заказы по промокоду ЗИМА
+ До 15 декабря, 2026
+ Скидка 5% на шины Китайский брендов
+ До 31 января, 2027
+ Скидка 3 000 ₽ от 7 000 ₽ на первый и все повторные заказы по промокоду ПРАЗДНИК
+ До 12 декабря, 2026
+ Все промокоды 
+ Сообщить новость 
+ Рубрики 
+ О сайте 
+ Контакты 
+ Техподдержка 
+ Реклама 
+ Наши мероприятия 
+ О компании 
+ Наши вакансии 
+ Статистика канала в MAX 
+ Все города сети 
+ Проекты 
+ Сообщить новость 
+ О компании О сайте 
+ Контакты 
+ Техподдержка 
+ Реклама 
+ Наши мероприятия 
+ О компании 
+ Наши вакансии 
+ Статистика канала в MAX 
+ Рубрики Авто 
+ Афиша+ 
+ Бизнес 
+ Бизнес-трибуна 
+ Видео 
+ Викторины «Фонтанки» 
+ Власть 
+ Гиды 
+ Город 
+ Доброе дело 
+ Еда 
+ ЖКХ 
+ Недвижимость 
+ Образ жизни 
+ Общество 
+ Особое мнение 
+ Подкасты 
+ Проиcшествия 
+ Спорт 
+ Строительство 
+ Технологии 
+ Туризм 
+ Финансы 
+ Финляндия 
+ Фонтанка SUP 
+ Фото 
+ Проекты Фонтанка Pro 
+ Фонтанка SUP 
+ (От)Личный Петербург 
+ Фонтанка Го 
+ Городская премия «Фонтанка.ру — Признание и Влияние» 
+ Lemon Guide 
+ ЗСД Фонтанка Фест 
+ Петербургский завтрак 
+ Городская премия «Доктор Питер — частная медицина» 
+ Наша коллекция 
+ Книги «Фонтанки» 
+ Fontanka.digital 
+ Дом Радио 
+ Кронштадт: Главное 
+ Круглые столы 
+ Высота Петербурга 
+ Все проекты 
+ Мобильное приложение Google Play App Store App Gallery RuStore 
+ Мы в соцсетях 
+ Архангельск 
+ Барнаул 
+ Владивосток 
+ Волгоград 
+ Воронеж 
+ Екатеринбург 
+ Иркутск 
+ Казань 
+ Краснодар 
+ Красноярск 
+ Кузбасс 
+ Курган 
+ Москва 
+ Мурманск 
+ Нижний Новгород 
+ Новосибирск 
+ Омск 
+ Оренбург 
+ Пермь 
+ Ростов-на-Дону 
+ Рязань 
+ Самара 
+ Санкт-Петербург 
+ Сочи 
+ Тольятти 
+ Тула 
+ Тюмень 
+ Уфа 
+ ХМАО — Югра 
+ Челябинск 
+ Чита 
+ Якутск 
+ Ярославль 
+ Великий Новгород 
+ Вологда 
+ Ижевск 
+ Киров 
+ Липецк 
+ Магнитогорск 
+ Салехард 
+ Саратов 
+ Ставрополь 
+ Стерлитамак 
+ Тамбов 
+ Томск 
+ Ульяновск 
+ Контактные данные для Роскомнадзора и государственных органов 
+ «Фонтанка» — петербургское сетевое издание, где можно найти не только новости Петербурга, но и последние новости дня, и все важное и интересное, что происходит в России и в мире. Здесь вы отыщете наиболее значимые происшествия, новости Санкт-Петербурга, последние новости бизнеса, а также события в обществе, культуре, искусстве. Политика и власть, бизнес и недвижимость, дороги и автомобили, финансы и работа, город и развлечения — вот только некоторые из тем, которые освещает ведущее петербургское сетевое общественно-политическое издание. Санкт-Петербург читает «Фонтанку»! Наша аудитория — лидеры бизнеса и политики, чиновники, десятки тысяч горожан.
+ Пользовательское соглашение Политика обработки персональных данных Правила использования материалов сайта Политика использования cookies Рекомендательные системы Деятельность в сфере ИТ Руководство пользователя Наши награды Пользовательское соглашение сервиса «Подписка без баннерной рекламы» 
+ © 2000-2026 Фонтанка.Ру 
+ Регистрационный номер Роскомнадзора ЭЛ № ФС 77-66333 от 14.07.2016
+ © ООО «Интернет Технологии» 
+ Информация о возрастных ограничениях в отношении информационной продукции, подлежащая распространению на основании норм Федерального закона «О защите детей от информации, причиняющей вред их здоровью и развитию». 
+ Некоторые материалы настоящего раздела могут содержать информацию, запрещенную для детей.
 
 ССЫЛКИ:
+/
+//cdn.hsmedia.ru
+//mc.yandex.ru
+//mc.yandex.ru/metrika/tag.js
+//px.hsmedia.ru
+//www.tns-counter.ru
+//yandex.ru
+/24hours/
+/24hours/?content=news
+/auto/
+/bt/
+/business/
+/charity/
+/exchange/
+/family/
+/finances/
+/fontanka_fi/
+/food/
+/format/guidebook/
+/format/podcasts/
+/incidents/
+/kupony/
+/mention/
+/politic/
+/pressrelease/
+/realty/
+/society/
+/spb/
+/sport/
+/stroy/
+/tech/
+/text/tags/test/
+/theme/dom_radio/
+/theme/fontanka_books/
+/theme/main_kronshtadt/
+/theme/sup/
+/theme/video_news/
+/theme/vysota_peterburga/
+/turizm/
+/zhkh/
+http://www.liveinternet.ru/click;hsdigital/rn/smi/178
+https://advert.fontanka.ru/
+https://appgallery.huawei.ru/app/C107443733
+https://apps.rustore.ru/app/ru.fontanka.client
+https://award.doctorpiter.ru/
+https://award.fontanka.ru/
+https://calendar.fontanka.ru/
+https://cdn.hsmedia.ru
+https://cdn.hsmedia.ru/scrooge-client/hsm-creative-manager.853.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockDisclaimers-D-nZwmuA.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockDisclaimers-DhRiOh5R.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockSideBySideTwoPhotos-BUngpRqN.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockSideBySideTwoPhotos-DIRxZKba.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockText-Cl9wJbIE.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockText-w1vil_ls.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockVideo-C0iPnsx9.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBlockVideo-C9QrQMEB.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBottom-CiwDIII8.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleBottom-igIYoIoR.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleHeaderDateAndStats-BopOSxVq.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleHeaderDateAndStats-C7W8ZFVC.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleNoticeAdvertising-B7XopEiq.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleNoticeAdvertising-gPqTcq17.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticlePage-C9m5suDs.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticlePageCP-B8IJvm7G.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleSubHeaderDesktop-72ZWpZgL.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ArticleSubHeaderDesktop-CHRUDoXA.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BaseBlock-QehLoiT_.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BaseLink-Do7Xy85h.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BlockNewsFeed-SeuIrCJx.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BlockReadMoreLazy-Bp5aNIwl.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BlockReadMoreLazy-DDykVLqv.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BlockRecentTabloids-9vFNmOWx.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/BlockRecentTabloids-B8ELfg1A.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/CookiesPopup-BfKEw9IY.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/CookiesPopup-DZSAf7Af.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Image-DTGS7PL-.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/InfinityFeedRsya-CxmzcIqX.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Label-D4hQWSDf.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Label-DFvkyfxb.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Layout-Rv-QS82V.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/LazyBlock-BYDVDa35.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/LazyBlockEditorialOffice-CC_8lIg9.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/LazyBlockEditorialOffice-DfSQ8MNj.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/LazyBlockTopNews-Dl4ctdlK.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/LazyBlockTopNews-URQ6elX8.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Link-C-I-13WX.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Link-DohXOV3X.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/PageFooter-2QKMdwU2.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/PageFooter-DqWfc6qV.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/PageFooter.analytics-KPzFRNhL.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/PartnersBlock-BBRSUiIe.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/PartnersBlock-D66arIMR.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Quotic-BqOXjbOF.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Quotic-DKLQUYrs.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/RecommendationRsya-DxsMvov3.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Scrollable-DNoi-FcO.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/SimpleImage-CNN2VZ5y.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/SimpleImage-DtlydSzt.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Slider-DZP86Ucf.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Slider-a9QBuxOq.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/SliderButton-uqnW8FPR.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Smi2-BfBKqA5S.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Smi24-leQho-v5.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/Sparrow-w-RWJDm3.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ViqeoFlyrollAdv-Cc0sQWLV.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/ViqeoFlyrollAdv-KS-xf6j6.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/YandexRecommendations-MVSvPeEO.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/advMark-C4uFuygV.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/announcementInfo-B74kP9C_.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/announcementInfo-CHXdgywO.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articleContent-BIj5RykN.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articleContent-DI2ARBla.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articleLayout-CtAcqJa0.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articleLeftColumn-BV2gcY94.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articleRightColumn-2ybjSusC.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/articlesLeftColumnAdv-4NLsXS-f.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/blockCompanyNews-BGoNeGqy.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/blockCompanyNews-BIbWXtQB.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/blockInformer-ITZQ7Kjr.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/blockSocial-C3dmHpNv.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/blockSocial-CMvRoazI.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/companyNewsItem-DG4s0Hw5.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/companyNewsItem-DxyPocrO.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/desktopFullscreenBanner-Bn0j8Jol.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/gridArticle-3-utBEXq.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/imageCaption-BJHfTJvD.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/imageCaption-dxfIPQkU.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/index-DhLPoUNm.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/plotsLine-DoV22M7I.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/popover-B0a702PD.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/popover-DxkMPKfN.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/projectLogo-BCbDYAx8.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/promocodeBlock-9w2FU8nT.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/promocodeBlock-ktE5FIe-.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/rightColumnCreative-CDzy_NI8.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/rightColumnCreative-DxJbpJQT.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/scrollAnalytics-B6S_0NAY.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/scrollAnalytics-Bu4JatAK.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sharing-B8ua5GtS.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sharing-BBqgow_g.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sharing-CE4uIIqk.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sharingList-BSVvKADl.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sharingList-CA_UNMYh.css
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/sidebarAdv-2hSVeNfD.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/stickyAdv-Dwlc8IvC.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/assets/topAdv-DNWb9Ovt.js
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto-slab/roboto-slab-v13-latin_cyrillic-700.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto-slab/roboto-slab-v13-latin_cyrillic-regular.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-300.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-500.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-700.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-700italic.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-italic.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/fonts/roboto/roboto-v27-latin_cyrillic-regular.woff2
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/projects-assets/fontanka/favicons/apple-favicon-180.png
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/projects-assets/fontanka/favicons/favicon.ico
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/projects-assets/fontanka/favicons/favicon.svg
+https://cdn.hsmedia.ru/ump-webapp-public/dist/client/projects-assets/fontanka/favicons/manifest.v2.json
+https://cdn.viqeo.tv/js/vq_starter.js
+https://doctorpiter.ru/novosti/kishechnaya-infekciya-udarila-po-mozgu-12-letnei-devochki-vyzvav-redkoe-oslozhnenie-id76805437/
+https://doctorpiter.ru/obraz-zhizni/kuda-poekhat-na-novogodnie-kanikuly-9-marshrutov-so-skazochnoi-rossiiskoi-zimoi-id76805555/
+https://doctorpiter.ru/obraz-zhizni/parikmakher-ivanova-nazvala-modnye-strizhki-2027-goda-oni-podoidut-dazhe-dlya-tonkikh-volos-id76805366/
+https://doctorpiter.ru/zdorove/ispoved-vyzhivshego-ya-perestupil-chertu-za-kotoroi-ostalas-vsya-moya-prezhnyaya-zhizn-id76789584/
+https://doctorpiter.ru/zdorove/pokhozha-na-orvi-grozit-meningitom-v-rossii-rezko-vyrosla-zabolevaemost-gemofilnoi-infekciei-id76803005/
+https://doctorpiter.ru/zdorove/pri-vide-tvoego-pukhovika-ya-plachu-vrach-predupredila-ob-allergii-na-zimnie-kurtki-id76805104/
+https://doctorpiter.ru/zdorove/prostoi-test-pomogaet-zapodozrit-dvoinuyu-demenciyu-vyyasnili-uchenye-iz-londona-id76805313/
+https://dzen.ru/fontanka.ru?from=news_share
+https://events.fontanka.ru/
+https://events.fontanka.ru/ks
+https://fontanka.ru/rss-feeds/rss.xml
+https://fontankago.ru/
+https://fontankasup.ru/
+https://games.woman.ru/
+https://guide-spb.fontanka.ru/award/
+https://itunes.apple.com/ru/app/%5Cu0444%5Cu043e%5Cu043d%5Cu0442%5Cu0430%5Cu043d%5Cu043a%5Cu0430/id1263907987
+https://lemonguide.ru/
+https://max.ru/fontanka
+https://maxdash.ru/channel/fontanka
+https://mediakit.iportal.ru/our-team/
+https://play.google.com/store/apps/details?id=ru.fontanka.client
+https://remont-key.com/
+https://remontkvartirspburg.ru/
+https://scandy.group/
+https://shkulevholding.ru/
+https://shkulevholding.ru/structure/portals/
+https://shkulevholding.ru/structure/portals/career/
+https://silverway.fontanka.ru/
+https://smi2.ru/
+https://spbzavtrak.ru/
+https://support.shkulevholding.ru/
+https://t.me/fontankaspb?from=news_share
+https://t.me/fontankaspb?utm_campaign=fontanka&amp;utm_medium=messenger&amp;utm_source=telegram
+https://tv.starhit.ru/sankt-peterburg
+https://vk.com/fontanka?from=news_share
+https://vk.com/fontanka?utm_campaign=fontanka&amp;utm_medium=social&amp;utm_source=vk
+https://www.fontanka.ru/2026/07/31/76547047/?erid=2SDnjdyR8Us
+https://www.fontanka.ru/2026/10/19/76710234/
+https://www.fontanka.ru/2026/11/12/76761147/
+https://www.fontanka.ru/2026/11/26/76792501/
+https://www.fontanka.ru/2026/11/27/76795284/
+https://www.fontanka.ru/2026/11/30/76801019/
+https://www.fontanka.ru/2026/11/30/76801120/
+https://www.fontanka.ru/2026/11/30/76801212/
+https://www.fontanka.ru/2026/11/30/76801290/
+https://www.fontanka.ru/2026/11/30/76801829/
+https://www.fontanka.ru/2026/12/01/76789485/
+https://www.fontanka.ru/2026/12/01/76801216/
+https://www.fontanka.ru/2026/12/01/76802070/
+https://www.fontanka.ru/2026/12/01/76802938/
+https://www.fontanka.ru/2026/12/01/76803333/
+https://www.fontanka.ru/2026/12/01/76803335/
+https://www.fontanka.ru/2026/12/01/76803360/
+https://www.fontanka.ru/2026/12/01/76803463/
+https://www.fontanka.ru/2026/12/01/76803905/
+https://www.fontanka.ru/2026/12/01/76804192/
+https://www.fontanka.ru/2026/12/01/76804203/
+https://www.fontanka.ru/2026/12/01/76804240/
+https://www.fontanka.ru/2026/12/02/76791197/
+https://www.fontanka.ru/2026/12/02/76803538/
+https://www.fontanka.ru/2026/12/02/76803551/
+https://www.fontanka.ru/2026/12/02/76803911/
+https://www.fontanka.ru/2026/12/02/76805026/
+https://www.fontanka.ru/2026/12/02/76805238/
+https://www.fontanka.ru/2026/12/02/76805238/comments/
+https://www.fontanka.ru/2026/12/02/76805380/
+https://www.fontanka.ru/2026/12/02/76805380/comments/
+https://www.fontanka.ru/2026/12/02/76805438/
+https://www.fontanka.ru/2026/12/02/76805767/
+https://www.fontanka.ru/2026/12/02/76806434/
+https://www.fontanka.ru/2026/12/02/76806435/
+https://www.fontanka.ru/2026/12/02/76806437/
+https://www.fontanka.ru/2026/12/02/76806448/
+https://www.fontanka.ru/2026/12/02/76806453/
+https://www.fontanka.ru/2026/12/02/76806509/
+https://www.fontanka.ru/2026/12/02/76806528/
+https://www.fontanka.ru/2026/12/02/76806590/
+https://www.fontanka.ru/2026/12/02/76806594/
+https://www.fontanka.ru/2026/12/02/76806599/
+https://www.fontanka.ru/2026/12/02/76806602/
+https://www.fontanka.ru/2026/12/02/76806611/
+https://www.fontanka.ru/2026/12/02/76806635/
+https://www.fontanka.ru/2026/12/02/76806665/
+https://www.fontanka.ru/2026/12/02/76806722/
+https://www.fontanka.ru/2026/12/02/76806736/
+https://www.fontanka.ru/2026/12/02/76806739/
+https://www.fontanka.ru/2026/12/02/76806740/
+https://www.fontanka.ru/2026/12/02/76806741/
+https://www.fontanka.ru/2026/12/02/76806747/
+https://www.fontanka.ru/2026/12/02/76806748/
+https://www.fontanka.ru/2026/12/02/76806959/
+https://www.fontanka.ru/2026/12/02/76806973/
+https://www.fontanka.ru/2026/12/02/76806980/
+https://www.fontanka.ru/2026/12/02/76806986/
+https://www.fontanka.ru/2026/12/02/76806989/
+https://www.fontanka.ru/2026/12/02/76807029/
+https://www.fontanka.ru/2026/12/02/76807033/
+https://www.fontanka.ru/2026/12/02/76807034/
+https://www.fontanka.ru/2026/12/02/76807036/
+https://www.fontanka.ru/2026/12/02/76807037/
+https://www.fontanka.ru/2026/12/02/76807040/
+https://www.fontanka.ru/2026/12/02/76807045/
+https://www.fontanka.ru/2026/12/02/76807045/comments/
+https://www.fontanka.ru/2026/12/02/76807052/
+https://www.fontanka.ru/2026/12/02/76807055/
+https://www.fontanka.ru/2026/12/02/76807060/
+https://www.fontanka.ru/2026/12/02/76807061/
+https://www.fontanka.ru/2026/12/02/76807072/
+https://www.fontanka.ru/2026/12/02/76807075/
+https://www.fontanka.ru/2026/12/02/76807080/
+https://www.fontanka.ru/2026/12/02/76807082/
+https://www.fontanka.ru/2026/12/02/76807084/
+https://www.fontanka.ru/2026/12/03/76805145/
+https://www.fontanka.ru/2026/12/03/76806439/
+https://www.fontanka.ru/2026/12/03/76807128/
+https://www.fontanka.ru/2026/12/03/76807156/
+https://www.fontanka.ru/2026/12/03/76807214/
+https://www.fontanka.ru/2026/12/03/76807217/
+https://www.fontanka.ru/2026/12/03/76807236/
+https://www.fontanka.ru/2026/12/03/76807243/
+https://www.fontanka.ru/2026/12/03/76807295/
+https://www.fontanka.ru/2026/12/03/76807351/
+https://www.fontanka.ru/2026/12/03/76807370/
+https://www.fontanka.ru/2026/12/03/76807400/
+https://www.fontanka.ru/2026/12/03/76807401/
+https://www.fontanka.ru/2026/12/03/76807439/
+https://www.fontanka.ru/2026/12/03/76807455/
+https://www.fontanka.ru/2026/12/03/76807457/
+https://www.fontanka.ru/__site/about/
+https://www.fontanka.ru/__site/contacts/
+https://www.fontanka.ru/best/
+https://www.fontanka.ru/cookie-policy-soglasie/
+https://www.fontanka.ru/deyatelnost-v-sfere-it/
+https://www.fontanka.ru/dokumentaciya-soderzhashaya-informaciyu-neobkhodimuyu-dlya-ekspluatacii-po/
+https://www.fontanka.ru/format/fproject/
+https://www.fontanka.ru/fproject/
+https://www.fontanka.ru/html-to-img/og/dMe5pwgaa0UW32CbQUuyEA/article-id7179091-16x9.jpg?1785487726
+https://www.fontanka.ru/ispolzovanie-materialov/
+https://www.fontanka.ru/kupony/
+https://www.fontanka.ru/longreads/76759014/
+https://www.fontanka.ru/longreads/76759014/?erid=2SDnjcG2eSx
+https://www.fontanka.ru/longreads/76799737/
+https://www.fontanka.ru/maps-traffic/
+https://www.fontanka.ru/nagrady-redakcii/
+https://www.fontanka.ru/politika-ao-azhur-media-v-otnoshenii-obrabotki-personalnykh-dannykh/
+https://www.fontanka.ru/polzovatelskoe-soglashenie-servisa-podpiska-bez-bannernoi-reklamy/
+https://www.fontanka.ru/polzovatelskoe-soglashenie/
+https://www.fontanka.ru/primenenie-rekomendatelnykh-tekhnologii/
+https://www.fontanka.ru/projects/
+https://www.fontanka.ru/realty/
+https://www.fontanka.ru/society/
+https://www.fontanka.ru/theme/cool_piter/
+https://www.fontanka.ru/theme/food/
+https://www.fontanka.ru/theme/kubok-fontanki-po-igre-go/
+https://www.fontanka.ru/theme/multimediastatya/
+https://www.fontanka.ru/theme/rating/
+https://www.fontanka.ru/theme/ratings/
+https://www.fontanka.ru/theme/ty-ne-odin/
+https://www.fontanka.ru/video/
+https://www.fontanka.ru/weather.html
+https://www.fontanka.ru/witness/
+https://www.fontanka.ru/zsd_fest/
+https://www.istockphoto.com/ru/portfolio/DrazenZigic?mediatype=photography
+https://www.istockphoto.com/ru/portfolio/Lacheev?mediatype=photography
+https://www.remont-key.com?erid=2SDnjdyR8Us
+https://www.youtube.com/user/fontankaRU?utm_campaign=fontanka&amp;utm_medium=social&amp;utm_source=youtube
+https://yandex.ru/ads/system/context.js
+https://yandex.ru/ads/system/header-bidding.js
+https://zen.yandex.ru/fontanka.ru?utm_campaign=fontanka&amp;utm_medium=social&amp;utm_source=dzen
+https://zsdfest.ru/
+tel: +7 (812) 389-53-15
+tel:+78001017333
+tel:+78123895599
