@@ -90,8 +90,8 @@ jobs:
         run: |
           set -- ${{ matrix.row }}
           NAME=$1; shift
-          SEED=1; STEPS=8; S=""
-          for a in "$@"; do case $a in seed=*) SEED=${a#seed=};; steps=*) STEPS=${a#steps=};; *) S="$S $a";; esac; done
+          SEED=1; STEPS=8; WW=1024; HH=576; S=""
+          for a in "$@"; do case $a in seed=*) SEED=${a#seed=};; steps=*) STEPS=${a#steps=};; w=*) WW=${a#w=};; h=*) HH=${a#h=};; *) S="$S $a";; esac; done
           PROMPT=$(python3 -c "import json;print(json.load(open('risovka/prompts.json'))['$NAME'])")
           MODE=""; grep -q "img2img" sdhelp.txt && MODE="-M img2img"
           cp risovka/in/$NAME.jpg in.jpg   # уже 1024×576
@@ -99,9 +99,13 @@ jobs:
           for st in $S; do
             T0=$(date +%s)
             $SD $MODE --diffusion-model $(ls m/flux.*) --vae $(ls m/vae.*) --clip_l $(ls m/clip.*) --t5xxl $(ls m/t5.*) \
-              -p "$PROMPT" --cfg-scale 1.0 --sampling-method euler --steps $STEPS -W 1024 -H 576 \
+              -p "$PROMPT" --cfg-scale 1.0 --sampling-method euler --steps $STEPS -W $WW -H $HH \
               -i in.jpg --strength $st --seed $SEED -t 4 -o risovka/out/${NAME}_${st}_${SEED}.png 2>&1 | tail -15
-            echo "сила $st: $(( $(date +%s) - T0 )) с"
+            echo "сила $st: $(( $(date +%s) - T0 )) с" | tee -a risovka/out/${NAME}_time.txt
+            # сразу в ветку — чтобы готовое было видно, не дожидаясь остальных
+            git config user.name risovka && git config user.email risovka@users.noreply.github.com
+            git add risovka/out/${NAME}_${st}_${SEED}.png risovka/out/${NAME}_time.txt 2>/dev/null && git commit -qm "risovka: $NAME $st [skip ci]" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin oblozhka-3d && git push -q origin HEAD:oblozhka-3d && break; sleep 7; done || true
           done
           ls -la risovka/out
       - name: В ветку
