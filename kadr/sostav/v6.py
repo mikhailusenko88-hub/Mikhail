@@ -107,6 +107,17 @@ elif N == '42':   # «один крупно»: вечерняя комната, 
     items = [dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.78, bottom=1.04, h=.94, dx=.04, dy=.04, minh=.86, rot=-3, ff=.5),
              dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.55, bottom=.95, h=.30, dx=.04, dy=.04, minh=.85)]
     order = ['OBJ', 'Пик', 'Рон']; SPX = (FX, FY - .12); snow = False; rim = (255, 190, 120); rk = .55
+elif N in ('46', '46b'):   # «один крупно»: морозное розовое утро, Рон крупно справа выдыхает огромное облако пара («Я дракон!»), Филя слева с маленьким облачком
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 46', ['ПОЧЕМУ ИЗО РТА', 'ИДЁТ ПАР?!'], .54, 96, 'left'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.35), sky=False, sun=None, blur=2.6)
+    sky(cv, [(64, 104, 200), (120, 140, 226), (226, 150, 190), (255, 176, 150), (255, 216, 170)], h0=.56, a0=240)
+    glow(cv, .30, .08, .26, col=(255, 214, 160), a=150)
+    obj = A.layer()
+    BIG, SMALL = ('Филя', 'Рон') if N == '46' else ('Рон', 'Филя')   # 46b — запасная: Рон крупно («Я дракон!»), Филя слева
+    MOUTH = {'Филя': (.35, .457, 335 / 760), 'Рон': (.395, .275, 362 / 542)}   # рот на спрайте «left_cheer»: доля ширины, доля высоты сверху; ширина/высота
+    items = [dict(name=BIG, im=spr(BIG, 'left_cheer_0_9'), cx=.79, bottom=1.05, h=.95 if BIG == 'Филя' else .92, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
+             dict(name=SMALL, im=spr(SMALL, 'right_cheer_0_9'), cx=.13, bottom=.88, h=.50 if SMALL == 'Рон' else .52, dx=.04, dy=.04, minh=.85, rot=2)]
+    order = [SMALL, BIG]; SPX = (.40, .32)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -119,6 +130,26 @@ if snow: yarko.flurries(cv, n=26)
 for k in order:
     if k == 'OBJ': cv.alpha_composite(obj); sostav.sparkle(cv, SPX[0], SPX[1], .2, n=9, seed=5)
     else: draw_hero(cv, R[k], rim=rim, rk=rk, shadow=.30)
+if N in ('46', '46b'):   # облака пара рисуем после героев: из открытого рта, вбок, растут и светлеют (как «пых» в серии)
+    def puff(cv, x, y, r, k=1.0):
+        L = A.layer(); d = ImageDraw.Draw(L)
+        C = [(0, 0, 1), (-.62, .18, .68), (.6, .2, .7), (-.25, -.42, .72), (.3, -.4, .66), (-.95, -.12, .5), (.95, -.05, .5)]
+        for (u, v, q) in C: rr = r * q * BH + 5 * S; d.ellipse([x * BW + u * r * BH - rr, y * BH + v * r * BH - rr, x * BW + u * r * BH + rr, y * BH + v * r * BH + rr], fill=(112, 146, 200, int(215 * k)))
+        L = L.filter(ImageFilter.GaussianBlur(2 * S)); cv.alpha_composite(L)
+        L = A.layer(); d = ImageDraw.Draw(L)
+        for (u, v, q) in C: rr = r * q * BH; d.ellipse([x * BW + u * r * BH - rr, y * BH + v * r * BH - rr, x * BW + u * r * BH + rr, y * BH + v * r * BH + rr], fill=(250, 252, 255, int(250 * k)))
+        L = L.filter(ImageFilter.GaussianBlur(1.2 * S)); cv.alpha_composite(L)
+        L = A.layer(); d = ImageDraw.Draw(L)   # голубая тень снизу
+        for (u, v, q) in C: rr = r * q * BH * .8; d.ellipse([x * BW + u * r * BH - rr, y * BH + (v + q * .45) * r * BH - rr * .55, x * BW + u * r * BH + rr, y * BH + (v + q * .45) * r * BH + rr * .55], fill=(196, 214, 240, int(120 * k)))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(5 * S)))
+    def mouth(nm, mirror):
+        r = R[nm]; ux, uy, ar = MOUTH[nm]; wf = r['h'] * ar * (BH / BW); ux = 1 - ux if mirror else ux
+        return r['cx'] + (ux - .5) * wf, r['bottom'] - (1 - uy) * r['h']
+    mx, my = mouth(BIG, False); mx -= .012
+    for (dx, dy, r) in ((-.035, .0, .032), (-.09, -.014, .055), (-.18, -.035, .088), (-.31, -.06, .125)): puff(cv, mx + dx, my + dy, r)
+    sostav.sparkle(cv, mx - .28, my - .14, .16, n=7, seed=46)
+    fx, fy = mouth(SMALL, True); fx += .008
+    for (dx, dy, r) in ((.025, .0, .022), (.065, -.012, .036)): puff(cv, fx + dx, fy + dy, r, .95)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
