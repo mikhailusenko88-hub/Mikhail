@@ -39,6 +39,7 @@ T1, T2 = 4, 3         # дублей в первом и втором заход�
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 CHK_PY = os.environ.get("QWEN_CHK_PY", sys.executable)   # питон с проверкой (отдельное окружение)
 SIM_MIN = 0.62
+PIN = HERE / "pin"     # закреплённые дубли: pin/<ключ>.mp3 + pin.json {ключ: что это}; ферма их не трогает, выкладка ставит как есть
 
 
 def md5(p):
@@ -92,6 +93,9 @@ def plan(voice_dir, bank_path, out_path):
         v = vd / "v" / f"{k}.mp3"
         if not v.exists() or k not in index:
             nobase += 1
+            continue
+        if (PIN / f"{k}.mp3").exists():
+            done += 1
             continue
         e = qj.get(k)
         if e and e.get("ver") == QVER and e.get("v_md5") == md5(v):
@@ -148,7 +152,7 @@ def judge(r, b, sim):
     d, db = r.get("dur") or 0, b.get("dur") or 0
     if db and (d > 1.6 * db + 0.4 or d < 0.6 * db):
         return f"длина {d:.1f} с против {db:.1f} с"
-    if sim is not None and sim < SIM_MIN:
+    if sim is not None and sim < SIM_MIN and d >= 2.0:      # на коротких (меньше 2 с) мерка сходства врёт: «А ты это знал?» 0,4–0,6
         return f"не похож на образец ({sim:.2f})"
     return None
 
@@ -377,14 +381,29 @@ def publish(voice_dir, parts):
                         index[k].pop("eng", None)
                 e["v_md5"] = md5(v)
                 qj[k] = e
+    # закреплённые дубли (подобраны вручную и одобрены на слух)
+    pins = rj(HERE / "pin.json", {})
+    for f in sorted(PIN.glob("*.mp3")):
+        k, v = f.stem, vd / "v" / f"{f.stem}.mp3"
+        if not v.exists():
+            continue
+        if md5(v) != md5(f):
+            e = qj.get(k) or {}
+            if not (e.get("use") in ("q", "pin") and (vd / "b" / f"{k}.mp3").exists() and e.get("v_md5") == md5(v)):
+                shutil.copyfile(v, vd / "b" / f"{k}.mp3")       # в v/ сейчас нынешний голос — сберечь
+            shutil.copyfile(f, v)
+            put += 1
+        qj[k] = {"ver": QVER, "use": "pin", "made": time.strftime("%F"), "note": pins.get(k, ""), "v_md5": md5(v)}
+        if k in index:
+            index[k]["eng"] = "qwen"
     # убрать записи о фразах, которых больше нет, и лишние исходники
     qj = {k: e for k, e in qj.items() if (vd / "v" / f"{k}.mp3").exists()}
     for f in (vd / "b").glob("*.mp3"):
-        if qj.get(f.stem, {}).get("use") != "q":
+        if qj.get(f.stem, {}).get("use") not in ("q", "pin"):
             f.unlink()
     wj(vd / "qwen.json", qj)
     wj(vd / "index.json", index)
-    nq = sum(1 for e in qj.values() if e.get("use") == "q")
+    nq = sum(1 for e in qj.values() if e.get("use") in ("q", "pin"))
     rep = [f"## Живой голос (Qwen) — {time.strftime('%Y-%m-%d %H:%M')} UTC",
            f"- в этот раз: Qwen {put}, оставлен нынешний голос {kept}, отложено {skip}",
            f"- всего по основному голосу: Qwen {nq}, нынешний {len(qj) - nq}",

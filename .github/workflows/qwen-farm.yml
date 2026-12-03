@@ -136,8 +136,15 @@ jobs:
           echo "выложено в $B"
       - name: Отчёт
         if: always()
+        timeout-minutes: 5
         run: |
-          mkdir -p result && cp voice/report.md result/qwen.md 2>/dev/null || true
+          [ -f voice/report.md ] || exit 0
+          cp voice/report.md /tmp/qwen.md
           git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
-          git add result/qwen.md 2>/dev/null && git commit -qm "qwen farm report" || echo nothing
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin pochemu-albina && git reset -q --hard origin/pochemu-albina
+            mkdir -p result && cp /tmp/qwen.md result/qwen.md
+            git add result/qwen.md && git commit -qm "qwen farm report" || break
+            git push -q origin HEAD:pochemu-albina && break
+            sleep 5
+          done
