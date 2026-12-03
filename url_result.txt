@@ -1,4 +1,1 @@
-http://89.126.192.214:8080/mebel/bz4aaoig/ -> 200 26164 text/html
-<title>БАРС-озвучка — пробы</title>
-91
-http://89.126.192.214:8080/mebel/bz4aaoig/a-whisper-soft.mp3 -> 200 47692 audio/mpeg
+http://flagball-arena.duckdns.org:8080/albina/bank.json -> 200 34675 application/json
