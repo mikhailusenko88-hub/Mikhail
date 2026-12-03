@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        eng: [qwen17s1, qwen17s2, qwen17s3, qwen17p]
+        eng: [qwen17s1, qwen17s2, qwen17s3, qwen17s4, qwen17s5, qwen17s6]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -25,9 +25,13 @@ jobs:
           python-version: '3.12'
       - name: Звук нынешнего голоса (ветка golos-stage-voice)
         run: |
+          # строка «set=<файл> tag=<приставка>» в ru_probe_request.txt — другой набор фраз; итоги — под приставкой
+          SET=$(grep -oP '^set=\K\S+' ru_probe_request.txt || echo ru_probe_set.json)
+          TAG=$(grep -oP 'tag=\K\S+' ru_probe_request.txt || true)
+          echo "PROBE_SET=$SET" >> $GITHUB_ENV; echo "TAG=$TAG" >> $GITHUB_ENV
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
           git clone -q --depth 1 --filter=blob:none --sparse --branch golos-stage-voice https://github.com/${{ github.repository }} sv
-          python3 -c "import json;S=json.load(open('ru_probe_set.json'));print('\n'.join('v/'+x['key']+'.mp3' for x in S['set']+S['ref']))" > /tmp/files.txt
+          python3 -c "import json;S=json.load(open('$SET'));print('\n'.join('v/'+x['key']+'.mp3' for x in S['set']+S['ref']))" > /tmp/files.txt
           cd sv && git sparse-checkout set --no-cone $(cat /tmp/files.txt) && ls v | wc -l
       - name: Движок ${{ matrix.eng }}
         run: |
@@ -41,7 +45,7 @@ jobs:
       - name: Проверка (что слышно, ударения, естественность, похожесть на образец)
         run: |
           pip install -q transformers phonemizer praat-parselmouth ruaccent matplotlib faster-whisper speechbrain
-          mkdir -p ru_probe_out && python stage_check.py out_${{ matrix.eng }} ru_probe_out/${{ matrix.eng }}.json
+          mkdir -p ru_probe_out && python stage_check.py out_${{ matrix.eng }} ru_probe_out/${TAG}${{ matrix.eng }}.json
           mkdir -p out_${{ matrix.eng }}/vref && cp out_${{ matrix.eng }}/ref.wav /tmp/ref.wav
           python3 - <<'EOF'
           import json, glob, os, subprocess, numpy as np, torch
@@ -52,12 +56,12 @@ jobs:
               x = torch.from_numpy(np.frombuffer(raw, np.float32).copy()).unsqueeze(0)
               with torch.no_grad(): e = m.encode_batch(x).squeeze().numpy()
               return e / np.linalg.norm(e)
-          eng = "${{ matrix.eng }}"; R = emb("/tmp/ref.wav")
-          J = json.load(open(f"ru_probe_out/{eng}.json"))
+          eng = "${{ matrix.eng }}"; R = emb("/tmp/ref.wav"); res = f"ru_probe_out/{os.environ.get('TAG','')}{eng}.json"
+          J = json.load(open(res))
           for p in glob.glob(f"out_{eng}/v/*.mp3"):
               k = os.path.basename(p)[:-4]
               if k in J: J[k]["sim_ref"] = round(float(emb(p) @ R), 3)
-          json.dump(J, open(f"ru_probe_out/{eng}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+          json.dump(J, open(res, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
           EOF
       - name: Звук в ветку golos-ruprobe-voice, цифры — в ru_probe_out/
         if: always()
@@ -65,11 +69,11 @@ jobs:
           git config --global user.name golos
           git config --global user.email golos@users.noreply.github.com
           URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
-          E=${{ matrix.eng }}
+          E=${TAG}${{ matrix.eng }}; M=${{ matrix.eng }}
           for i in 1 2 3 4 5 6; do
             rm -rf /tmp/gv
             git clone -q --depth 1 --branch golos-ruprobe-voice --single-branch "$URL" /tmp/gv 2>/dev/null || { mkdir -p /tmp/gv && git -C /tmp/gv init -q -b golos-ruprobe-voice; }
-            mkdir -p /tmp/gv/$E && cp -r out_$E/v /tmp/gv/$E/ && cp out_$E/index.json out_$E/ref.wav /tmp/gv/$E/ 2>/dev/null || true
+            mkdir -p /tmp/gv/$E && cp -r out_$M/v /tmp/gv/$E/ && cp out_$M/index.json out_$M/ref.wav /tmp/gv/$E/ 2>/dev/null || true
             git -C /tmp/gv add -A && git -C /tmp/gv commit -qm "проба $E" || break
             git -C /tmp/gv push -q "$URL" HEAD:golos-ruprobe-voice && break
             sleep $((RANDOM % 15 + 5))

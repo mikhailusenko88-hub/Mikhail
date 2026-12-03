@@ -7,7 +7,7 @@
 import sys, os, json, subprocess, time, traceback
 import numpy as np, soundfile as sf
 eng, src, out = sys.argv[1], sys.argv[2], sys.argv[3]
-S = json.load(open("ru_probe_set.json", encoding="utf-8"))
+S = json.load(open(os.environ.get("PROBE_SET") or "ru_probe_set.json", encoding="utf-8"))   # ru_probe_fix.json — проба ударений в трудных словах
 os.makedirs(f"{out}/v", exist_ok=True)
 
 def mp3_to_wav(p, w, sr=24000):
@@ -68,9 +68,9 @@ if eng.startswith("qwen"):
             if seed is not None:
                 torch.manual_seed(seed * 1000 + len(idx)); import random as _r; _r.seed(seed)
             try:
-                wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt, **gk)
+                wavs, sr = m.generate_voice_clone(text=it.get("say") or (accented(it["t"], it["m"]) if acc else it["t"]), language="Russian", voice_clone_prompt=prompt, **gk)
             except TypeError:
-                wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt)
+                wavs, sr = m.generate_voice_clone(text=it.get("say") or (accented(it["t"], it["m"]) if acc else it["t"]), language="Russian", voice_clone_prompt=prompt)
             save(wavs[0], sr, it["key"])
         except Exception:
             traceback.print_exc()
