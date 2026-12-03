@@ -1,2 +1,2 @@
-# 03.12.2026 15:20 МСК — Qwen: в образец добавлена эта же фраза нынешним голосом (верные ударения), 3 дубля
-set=ru_probe_ctx.json tag=ctx_ eng=qwen17cs1,qwen17cs2,qwen17cs3
+# 03.12.2026 15:30 МСК — второй заход для 4 фраз роликов: образец с этой же фразой нынешним голосом, 4 дубля
+set=ru_probe_vidctx.json tag=vidc_ eng=qwen17cs1,qwen17cs2,qwen17cs3,qwen17cs4
