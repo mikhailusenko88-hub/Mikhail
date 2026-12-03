@@ -375,6 +375,11 @@ MAC = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHT
 
 
 class TestVisits(Base):
+    def setUp(self) -> None:
+        super().setUp()
+        # здесь проверяется прежний счётчик (без времени на экране): правило «меньше секунды на сайте» не применяем
+        self.app.extensions["visits"].deep_since = "2099-12-31"
+
     def hit(self, events, ua=IPHONE, ip="203.0.113.7", origin="https://nashdekor.ru", client=None, **extra):
         body = {"e": events, "r": extra.pop("r", ""), "u": extra.pop("u", ""), "m": extra.pop("m", 1)}
         h = {"User-Agent": ua, "Content-Type": "text/plain;charset=UTF-8"}
@@ -3156,6 +3161,7 @@ class TestVisitsDeep(Base):
         self.assertEqual((ux["/p/a912/"]["landing"], ux["/p/a912/"]["bounce"]), (1, 1))
         self.assertEqual(ux["/"]["exit"], 0)
         self.hit([["view", "/catalog/moldingi/"]], ip="198.51.100.30")         # без подробного счётчика: «сразу ушёл» не знаем
+        self.app.extensions["visits"].deep_since = "2099-12-31"                 # (запись «как до 24.11» — не робот)
         ux = {p["path"]: p for p in self.app.extensions["visits"].report(crm_app.today(), 7)["ux"]["pages"]}
         self.assertEqual((ux["/catalog/moldingi/"]["landing"], ux["/catalog/moldingi/"]["bounce"]), (1, 0))
         self.assertEqual(ux["/p/a912/"]["median_sec"], 67)                      # (130 + 4) / 2
@@ -3180,11 +3186,12 @@ class TestVisitsDeep(Base):
         self.hit([["view", "/"], ["item", "A912", "use"]], r="forum.example", ip="198.51.100.3")  # живой человек с форума
         tg = IPHONE.replace("Safari/604.1", "Safari/604.1 Telegram-iOS/11.5")
         self.hit([["view", "/"]], ua=tg, ip="198.51.100.4")
+        self.hit([["time", "", "6"]], ua=tg, ip="198.51.100.4", body={"p": "/"})
         rep = self.app.extensions["visits"].report(crm_app.today(), 7)
         self.assertEqual(rep["visitors"], 2)
         self.assertEqual(dict(rep["sources"]), {"forum.example": 1, "Прямой заход · из приложения Telegram": 1})
         self.assertEqual({(s, w) for s, w, n in rep["filtered"]}, {("aimanhunt.online", "спам-ссылка"),
-                                                                    ("weird-site.example", "похоже на робота")})
+                                                                    ("weird-site.example", "меньше секунды на сайте")})
         self.assertEqual(dict(rep["funnel"])["Зашли на сайт"], 2)
         self.assertEqual(rep["by_day"][0]["visitors"], 2)
         self.login()
@@ -3198,6 +3205,27 @@ class TestVisitsDeep(Base):
         t = self.c.get("/site?d=7").get_data(as_text=True)
         self.assertIn("Отсеяно: роботы и спам", t)
         self.assertIn("weird-site.example", t)
+
+    def test_less_than_second_is_robot(self) -> None:
+        """03.12.2026: за ночь 19 «прямых заходов» из США, Бразилии, Вьетнама… — одна страница, 0 с, без прокрутки."""
+        self.hit([["view", "/"]], ip="198.51.100.61", ua=MAC, m=0)                                   # только просмотр
+        self.hit([["view", "/privacy.html"]], ip="198.51.100.62", ua=MAC, m=0)
+        self.hit([["view", "/"]], ip="198.51.100.63", ua=MAC, m=0)
+        self.hit([["load", "", "1609"]], ip="198.51.100.63", ua=MAC, m=0, body={"p": "/"})           # загрузилась, 0 с
+        self.hit([["view", "/"]], ip="198.51.100.64")                                                  # человек: 3 с
+        self.hit([["time", "", "3"], ["scroll", "", "25"]], ip="198.51.100.64", body={"p": "/"})
+        self.hit([["view", "/"], ["item", "A912", "ask"]], ip="198.51.100.65")                       # нажал — человек
+        self.hit([["view", "/"], ["view", "/p/a912/"]], ip="198.51.100.66")                           # две страницы — человек
+        self.hit([["view", "/"]], ip="198.51.100.67", ua="Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) Chrome/131 Mobile "
+                 "Safari/537.36 (compatible; Google-InspectionTool/1.0;)")                            # проверка Google — не пишется
+        rep = self.app.extensions["visits"].report(crm_app.today(), 7)
+        self.assertEqual(rep["visitors"], 3)
+        self.assertEqual(rep["filtered"], [("Прямой заход", "меньше секунды на сайте", 3)])
+        self.assertEqual(rep["by_day"][0]["visitors"], 3)
+        self.assertEqual(self.store.c().execute("SELECT COUNT(DISTINCT vid) FROM visits").fetchone()[0], 6)  # данные не удалены
+        v = self.app.extensions["visits"]
+        v.deep_since = "2099-12-31"                                                                    # до 24.11 правила нет
+        self.assertEqual(v.report(crm_app.today(), 7)["visitors"], 6)
 
     def test_city_and_campaign(self) -> None:
         from geo import label
@@ -3214,6 +3242,7 @@ class TestVisitsDeep(Base):
         geo.city = lambda ip: "Санкт-Петербург" if ip.endswith(".7") else ""
         self.hit([["view", "/"]], u="dz", body={"c": "Studio-Loft"})
         self.hit([["view", "/"]], ip="198.51.100.8", body={"c": "<bad>"})
+        self.app.extensions["visits"].deep_since = "2099-12-31"                 # тут проверяем город и метку, не отсев
         rows = self.rows()
         self.assertEqual((rows[0]["city"], rows[0]["camp"]), ("Санкт-Петербург", "studio-loft"))
         self.assertEqual((rows[1]["city"], rows[1]["camp"]), ("", ""))

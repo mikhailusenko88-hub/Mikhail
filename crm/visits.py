@@ -73,7 +73,8 @@ APPS = [(re.compile(r"Telegram", re.I), "Telegram"), (re.compile(r"VKAndroidApp|
         (re.compile(r"YaApp|YaSearchBrowser|YandexSearch"), "Яндекс"), (re.compile(r"OneMe|MAX/\d"), "MAX"),
         (re.compile(r"OdnoklassnikiApp|OKApp", re.I), "Одноклассники"), (re.compile(r"MailRuApp|MRMail"), "Почта Mail.ru"),
         (re.compile(r"Viber"), "Viber")]
-DEFAULT_SPAM = ("aimanhunt.online",)   # реферальный спам: подставляют свой адрес в «откуда пришли» (22.11.2026)
+DEFAULT_SPAM = ("aimanhunt.online",)
+DEEP_SINCE = "2026-11-24"   # с этого дня у всех посетителей есть время на экране (assets/an.js выложен 23.11 ночью)   # реферальный спам: подставляют свой адрес в «откуда пришли» (22.11.2026)
 _BLK_RE = re.compile(r"[a-z0-9_-]{1,24}")
 _DESC_RE = re.compile(r"[0-9A-Za-zА-Яа-яЁё _.#:/«»,()+-]{1,60}")
 _CAMP_RE = re.compile(r"[0-9a-zа-яё_.-]{1,40}")
@@ -111,6 +112,7 @@ INTERNAL = "внутри сайта"
 DIRECT = "Прямой заход"
 
 BOT_RE = re.compile(r"bot/|bot\)|bot;|crawl|spider|slurp|headless|lighthouse|pagespeed|python|curl/|wget|"
+                    r"google-inspectiontool|googleother|google-read-aloud|adsbot|mediapartners|storebot|google-extended|"
                     r"httpclient|okhttp|go-http|java/|scrapy|puppeteer|playwright|phantomjs|facebookexternalhit|"
                     r"telegrambot|whatsapp|vkshare|preview", re.I)
 _KEY_RE = re.compile(r"[A-Za-z0-9_./-]{0,40}")
@@ -281,6 +283,7 @@ class Visits:
     def __init__(self, store: Any, shop_domain: str = "") -> None:
         self.store = store
         self.shop_domain = (shop_domain or "").lower()
+        self.deep_since = DEEP_SINCE   # с какого дня «меньше секунды на сайте» считается роботом (тесты старой логики сдвигают)
         c = store.c()
         for stmt in [s.strip() for s in SCHEMA.split(";") if s.strip()]:
             if stmt.startswith("--"):
@@ -591,12 +594,17 @@ class Visits:
         src = w["src"] or DIRECT
         if src in spam:
             return "спам-ссылка"
-        unknown_site = src not in KNOWN_SOURCES and not src.startswith("Метка: ")
-        if not unknown_site:
-            return ""
         engaged = bool(w["did"] & ENGAGED)
         longest = max([x["sec"] for x in w["seq"]] or [0])
         deepest = max([x["scroll"] for x in w["seq"]] or [0])
+        # откуда угодно (и «прямой заход»): одна страница, на экране меньше секунды, без прокрутки и нажатий —
+        # человек так не заходит (03.12.2026: 19 таких за ночь из США, Бразилии, Вьетнама, Марокко…). Время на экране
+        # считается с 24.11.2026 (подробный счётчик) — старые записи не трогаем.
+        if w["day"] >= self.deep_since and not engaged and w["views"] <= 1 and longest < 1 and deepest < 25:
+            return "меньше секунды на сайте"
+        unknown_site = src not in KNOWN_SOURCES and not src.startswith("Метка: ")
+        if not unknown_site:
+            return ""
         if not engaged and w["views"] <= 1 and longest < 5 and deepest < 50:
             return "похоже на робота"
         return ""

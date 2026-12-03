@@ -155,7 +155,7 @@
 {% for h in spam %}<form class="row" method="post" action="{{ url_for('site_spam') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="d" value="{{ d }}"><input type="hidden" name="host" value="{{ h }}"><span class="grow mono">{{ h }}</span><button class="btn-s" name="on" value="0">Снова считать</button></form>{% endfor %}
 <form class="row" method="post" action="{{ url_for('site_spam') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="d" value="{{ d }}"><input name="host" placeholder="адрес сайта, например spam.example" class="grow"><button class="btn-s" name="on" value="1">Не считать</button></form>
 </details>{% endif %}
-<p class="d site-note">Спам-ссылки — сайты, которые подставляют свой адрес в «откуда пришли», чтобы вы из любопытства зашли к ним (например, aimanhunt.online — копия сервиса продажи номеров для СМС). «Похоже на робота» — пришёл с незнакомого сайта, открыл одну страницу меньше чем на 5 секунд и ничего не нажимал. Отсеянные не попадают ни в одну цифру выше.</p>
+<p class="d site-note">Спам-ссылки — сайты, которые подставляют свой адрес в «откуда пришли», чтобы вы из любопытства зашли к ним (например, aimanhunt.online — копия сервиса продажи номеров для СМС). «Меньше секунды на сайте» — откуда угодно, одна страница была на экране меньше секунды, без прокрутки и нажатий (так заходят роботы: сканеры, сборщики, проверки сайтов из дата-центров). «Похоже на робота» — пришёл с незнакомого сайта, открыл одну страницу меньше чем на 5 секунд и ничего не нажимал. Отсеянные не попадают ни в одну цифру выше.</p>
 
 {% if g.user['role'] == 'admin' %}
 <h2 id="switches">Выключатели</h2>
