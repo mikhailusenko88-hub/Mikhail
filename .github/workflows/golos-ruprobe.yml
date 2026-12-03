@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        eng: [qwen17a, qwen06a]
+        eng: [qwen17s1, qwen17s2, qwen17s3, qwen17p]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:

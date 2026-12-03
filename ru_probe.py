@@ -54,14 +54,23 @@ def accented(t, m):
 if eng.startswith("qwen"):
     import torch
     from qwen_tts import Qwen3TTSModel
-    name = {"qwen06": "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "qwen17": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[eng.rstrip("a")]
-    acc = eng.endswith("a")   # qwen17a — с ударениями знаком над гласной
+    import re as _re
+    base_eng = _re.match(r"qwen(06|17)", eng).group(0)
+    name = {"qwen06": "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "qwen17": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[base_eng]
+    acc = eng.endswith("a")   # qwen17a — с ударениями знаком над гласной (03.12: ломает, не брать)
+    seed = int(_re.search(r"s(\d+)", eng[len(base_eng):]).group(1)) if _re.search(r"s(\d+)", eng[len(base_eng):]) else None   # qwen17s2 — свой дубль
+    gk = {"top_p": 0.7} if "p" in eng[len(base_eng):] else {}   # qwen17p — осторожнее выбор (top_p 0.7)
     torch.set_num_threads(os.cpu_count() or 4)
     m = Qwen3TTSModel.from_pretrained(name, device_map="cpu", dtype=torch.float32)
     prompt = m.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_text)
     for it in S["set"]:
         try:
-            wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt)
+            if seed is not None:
+                torch.manual_seed(seed * 1000 + len(idx)); import random as _r; _r.seed(seed)
+            try:
+                wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt, **gk)
+            except TypeError:
+                wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt)
             save(wavs[0], sr, it["key"])
         except Exception:
             traceback.print_exc()
