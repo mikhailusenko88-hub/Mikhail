@@ -1846,6 +1846,16 @@
    "link": "https://youtube.com/shorts/wc_kJopFs3k",
    "title": "1000 ta shar xaritada! Angren, Nukus, Guliston… Qaysi shahar yutadi? Какой город победит? №2 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 3,
+   "league": "mass_cars",
+   "no": 25,
+   "final": false,
+   "link": "https://youtube.com/shorts/_NHye7XzoYI",
+   "title": "1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1856,28 +1866,28 @@
  ],
  "mass": {
   "cars": {
-   "no": 24,
+   "no": 25,
    "cnt": {
-    "Malibu": 9,
+    "Malibu": 10,
     "Damas": 10,
     "Onix": 10,
     "Kia K5": 10,
     "Gentra": 23,
     "Nexia": 23,
     "BYD Song": 10,
-    "Cobalt": 22,
-    "Matiz": 9,
+    "Cobalt": 23,
+    "Matiz": 10,
     "Lacetti": 10,
     "Equinox": 10,
     "Labo": 10,
     "Spark": 10,
-    "Tahoe": 9,
+    "Tahoe": 10,
     "Jiguli": 10,
     "Captiva": 10,
-    "Chery Tiggo": 9,
+    "Chery Tiggo": 10,
     "Epica": 10,
     "Tracker": 9,
-    "Tico": 9,
+    "Tico": 10,
     "Isuzu": 1,
     "Zeekr": 1,
     "BYD Chazor": 1,
@@ -1885,7 +1895,11 @@
     "Moskvich": 1,
     "Hyundai Sonata": 1,
     "Niva": 1,
-    "Haval Jolion": 1
+    "Haval Jolion": 1,
+    "Li Auto": 1,
+    "Lada Vesta": 1,
+    "Trax": 1,
+    "BMW": 1
    },
    "results": [
     {
@@ -2199,6 +2213,19 @@
      ],
      "in_cup": 366,
      "link": "https://youtube.com/shorts/qXIeyplj4dI"
+    },
+    {
+     "no": 25,
+     "date": "2026-12-03",
+     "slot": 3,
+     "winner": "Matiz",
+     "top3": [
+      "Matiz",
+      "Cobalt",
+      "BMW"
+     ],
+     "in_cup": 411,
+     "link": "https://youtube.com/shorts/_NHye7XzoYI"
     }
    ]
   },
