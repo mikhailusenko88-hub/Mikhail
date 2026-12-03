@@ -1,0 +1,128 @@
+# Обложки v6 «Кота Барсика» (03.12.2026): стиль v5 (наши 3D-герои, ярко, смеются, без наложений), но КАЖДАЯ серия — своя схема.
+# Михаил 03.12: «одну обложку сделали… все теперь одинаково… посмотри, как там было, ещё разные тоже. В таком же стиле».
+# У 20–28 каждая обложка — своё место серии и своя расстановка: кто крупно, где вещь, где свиток. У v5 одна схема на все.
+# Схемы (сменять от серии к серии, не повторять две подряд):
+#   «находка»  — место серии (комната/кухня/двор), вещь у края кадра, 2–3 героя тянутся к ней, свиток со стороны вещи;
+#   «двое»     — два героя крупно (по пояс), вещь между или в руках, остальных нет, свиток с краю;
+#   «у вещи»   — вещь огромная (дерево, сундук, санки) с одной стороны, группа героев с другой, свиток посередине.
+#   python3 v6.py <серия> <папка элементов> <выход.jpg>
+from sostav2 import *
+import yarko, sostav, ulybka, risunki
+N, el, out = sys.argv[1], sys.argv[2], sys.argv[3]
+SP = os.path.join(HERE, 'spr', '')
+def spr(name, tag, flip=False):
+    src = SP + f's_{name}_{tag}.png'; o = f'/tmp/v6_{name}_{tag}.png'
+    if not os.path.exists(o): ulybka.smile(src, o)
+    im = yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.08, sat=1.22, con=1.08))
+    return im.transpose(Image.FLIP_LEFT_RIGHT) if flip else im
+def barsik(flip=False):   # Барсик v5: смеётся, радостные брови, смотрит влево; flip — вправо
+    im = yarko.defringe(yarko.pop(sprite(os.path.join(HERE, 'geroi', 'barsik_v5.png'), tk=0), bri=1.06, sat=1.15, con=1.08), 2)
+    return im.transpose(Image.FLIP_LEFT_RIGHT) if flip else im
+grow = lambda b, e=.012: (max(0, b[0] - e), max(0, b[1] - e), min(1, b[2] + e), min(1, b[3] + e))
+def zones(SER, LINES, MW, BASE, where):
+    cv = Image.new('RGBA', (BW, BH), (0, 0, 0, 0)); A.C.logo(cv, .8); lg = np.asarray(cv.split()[3]) > 20
+    cv2 = Image.new('RGBA', (BW, BH), (0, 0, 0, 0)); A.C.pill(cv2, SER); pl = np.asarray(cv2.split()[3]) > 20
+    cv3 = Image.new('RGBA', (BW, BH), (0, 0, 0, 0)); A.C.PAD = 30; A.C.banner(cv3, LINES, where, maxw=MW, base=BASE); bn = np.asarray(cv3.split()[3]) > 20
+    def box(m):
+        ys, xs = np.nonzero(m); return (xs.min() / BW, ys.min() / BH, (xs.max() + 1) / BW, (ys.max() + 1) / BH)
+    return box(lg), box(pl), box(bn)
+def sky(cv, cols, h0=.52, a0=235, stars=0, seed=1):
+    L = A.layer(); d = ImageDraw.Draw(L); H0 = int(BH * h0)
+    for y in range(0, H0, 3):
+        k = y / H0; d.rectangle([0, y, BW, y + 3], fill=grad(cols, k) + (int(a0 * (1 - max(0, (k - .75) / .25) ** 1.2)),))
+    L = L.filter(ImageFilter.GaussianBlur(8 * S))
+    lum = cv.convert('L').point(lambda q: 0 if q < 150 else min(255, (q - 150) * 4)).filter(ImageFilter.GaussianBlur(2 * S))
+    L.putalpha(ImageChops.multiply(L.split()[3], lum)); cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, H0, 3): d.rectangle([0, y, BW, y + 3], fill=grad(cols, y / H0) + (70,))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    if stars:
+        rnd = random.Random(seed); L = A.layer(); d = ImageDraw.Draw(L)
+        for i in range(stars):
+            x, y = rnd.uniform(.05, .95) * BW, rnd.uniform(.01, .25) * BH; r = S * rnd.uniform(1.4, 3.4)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 252, 240, rnd.randint(150, 255)))
+        cv.alpha_composite(L)
+def paste_h(obj, path, h, x, b, rot=0, **pop):
+    im = yarko.pop(Image.open(path).convert('RGBA'), **(pop or dict(bri=1.07, sat=1.18))); im = im.crop(im.getbbox())
+    hh = int(BH * h); im = im.resize((int(im.width * hh / im.height), hh), Image.LANCZOS)
+    if rot: im = im.rotate(rot, expand=True, resample=Image.BICUBIC)
+    obj.alpha_composite(im, (int(BW * x - im.width / 2), int(BH * b - im.height)))
+
+snow = True; rim = (255, 214, 150); rk = .45
+if N == '43':   # «находка»: тёплая комната днём, бабочка на окне справа, Барсик слева тянется к ней, Филя и Пик рядом
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 43', ['БАБОЧКА', 'ЗИМОЙ?!'], .40, 104, 'right'
+    cv = yarko.bright_scene(el, 'room_day', zoom=(0.42, 0.30, 1.50), sky=False, sun=None, blur=1.6)
+    FX, FY = .70, .30; glow(cv, FX, FY, .30, col=(255, 236, 190), a=230); glow(cv, FX, FY, .14, col=(255, 250, 225), a=220)
+    obj = A.layer(); risunki.butterfly(obj, FX, FY, .19, tilt=10)
+    items = [dict(name='Барсик', im=barsik(flip=True), cx=.20, bottom=1.03, h=.86, dx=.04, dy=.05, minh=.84, rot=2, ff=.55),
+             dict(name='Филя', im=spr('Филя', 'right_point_0_9'), cx=.47, bottom=.98, h=.50, dx=.06, dy=.05, minh=.8, rot=-2),
+             dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=.90, bottom=.66, h=.30, dx=.04, dy=.04, minh=.85)]
+    order = ['OBJ', 'Пик', 'Филя', 'Барсик']; SPX = (FX, FY); snow = False; rim = (255, 226, 170)
+elif N == '44':   # «двое»: морозный сиреневый вечер, огромная снежинка под лупой слева, Пик с лупой, Топа крупно справа
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 44', ['ПОЧЕМУ СНЕГ', 'СКРИПИТ?!'], .44, 100, 'left'
+    cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.62, 0.36, 1.45), sky=False, sun=None, blur=2.4)
+    sky(cv, [(30, 18, 96), (70, 40, 150), (150, 80, 190), (240, 130, 170), (255, 196, 170)], stars=80, seed=44)
+    FX, FY, FR = .35, .42, .20; glow(cv, FX, FY, .36, col=(200, 225, 255), a=235); glow(cv, FX, FY, .20, col=(240, 248, 255), a=200)
+    obj = A.layer(); risunki.arcs(obj, FX, FY, FR); flake(obj, FX, FY, FR); risunki.crack(obj, FX, FY, FR)
+    items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.84, bottom=1.04, h=.90, dx=.04, dy=.04, minh=.86, rot=-2, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'left_lupa_0_9'), cx=.56, bottom=.90, h=.46, dx=.05, dy=.05, minh=.82, rot=3)]
+    order = ['OBJ', 'Пик', 'Топа']; SPX = (FX, FY); rim = (255, 170, 200); rk = .55
+elif N == '45':   # «у вещи»: солнечный лес, огромная зелёная ёлка слева и голая берёза, группа справа показывает на ёлку
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 45', ['ПОЧЕМУ ЁЛКА', 'ЗИМОЙ ЗЕЛЁНАЯ?!'], .62, 92, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.40, 0.28, 1.25), sun=(.62, .07), blur=2.6)
+    glow(cv, .27, .40, .34, col=(255, 244, 200), a=200)
+    obj = A.layer()
+    paste_h(obj, os.path.join(HERE, 'vesch', 'v_tree_birch_bare.png'), .70, .50, .72)
+    paste_h(obj, os.path.join(HERE, 'vesch', 'v_tree_fir.png'), 1.02, .24, .86)
+    items = [dict(name='Барсик', im=barsik(), cx=.64, bottom=1.03, h=.82, dx=.04, dy=.05, minh=.84, rot=-2, ff=.55),
+             dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=.90, bottom=.88, h=.56, dx=.04, dy=.05, minh=.82, rot=-3),
+             dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=.44, bottom=.68, h=.24, dx=.04, dy=.04, minh=.85)]
+    order = ['OBJ', 'Пик', 'Рон', 'Барсик']; SPX = (.24, .30)
+elif N == '39':   # «один крупно»: голубое небо, Филя крупно со снежинкой на лапе, огромная снежинка справа
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 39', ['ПОЧЕМУ У СНЕЖИНКИ', 'ЛУЧИКИ?!'], .72, 92, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.26, 1.35), sun=(.18, .07), blur=2.6)
+    FX, FY, FR = .72, .33, .22; glow(cv, FX, FY, .34, col=(255, 250, 228), a=235)
+    obj = A.layer(); flake(obj, FX, FY, FR)
+    for (x, y, r) in ((.55, .14, .05), (.93, .55, .045), (.47, .52, .035)): flake(obj, x, y, r)
+    items = [dict(name='Филя', im=spr('Филя', 'right_flake_0_9'), cx=.30, bottom=1.05, h=.94, dx=.05, dy=.04, minh=.86, rot=2, ff=.5),
+             dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.90, bottom=.80, h=.46, dx=.04, dy=.05, minh=.82, rot=-3)]
+    order = ['OBJ', 'Топа', 'Филя']; SPX = (FX, FY)
+elif N == '40':   # «движение»: зимний день, пустые санки сами мчатся с горки (полосы скорости), Рон крупно бежит и показывает, Филя и Пик удивлены на горке
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 40', ['САНКИ ЕДУТ', 'САМИ?!'], .44, 100, 'right'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.45, 0.32, 1.35), sun=(.86, .08), blur=2.4)
+    glow(cv, .55, .52, .30, col=(255, 240, 200), a=190)
+    obj = A.layer(); d = ImageDraw.Draw(obj)
+    for i, (y, l) in enumerate(((.40, .20), (.47, .26), (.54, .22), (.61, .17))):   # полосы скорости за санками
+        x1 = .43 - i * .01; d.rounded_rectangle([BW * (x1 - l), BH * y - 7 * S, BW * x1, BH * y + 7 * S], 7 * S, fill=(255, 255, 255, 200))
+    obj = obj.filter(ImageFilter.GaussianBlur(2 * S)); paste_h(obj, os.path.join(el, 'v_sled_GLAVNOE.png'), .42, .60, .78, rot=-12)
+    items = [dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.17, bottom=1.04, h=.84, dx=.04, dy=.04, minh=.84, rot=4),
+             dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.84, bottom=.58, h=.36, dx=.04, dy=.04, minh=.82),
+             dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=.93, bottom=.60, h=.22, dx=.03, dy=.04, minh=.85)]
+    order = ['Филя', 'Пик', 'OBJ', 'Рон']; SPX = (.62, .48)
+elif N == '42':   # «один крупно»: вечерняя комната, за окном тьма, огромный будильник слева, Рон крупно справа удивлённо показывает
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 42', ['ПОЧЕМУ РАНО', 'ТЕМНЕЕТ?!'], .44, 100, 'left'
+    cv = yarko.bright_scene(el, 'room_night', zoom=(0.52, 0.30, 1.45), sky=False, sun=None, blur=1.8)
+    FX, FY = .33, .40; glow(cv, FX, FY, .34, col=(255, 190, 110), a=235); glow(cv, FX, FY, .18, col=(255, 236, 170), a=230)
+    obj = A.layer(); paste_h(obj, os.path.join(el, 'v_clock_GLAVNOE.png'), .52, FX, .66, rot=8, bri=1.08, sat=1.18)
+    items = [dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.78, bottom=1.04, h=.94, dx=.04, dy=.04, minh=.86, rot=-3, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.55, bottom=.95, h=.30, dx=.04, dy=.04, minh=.85)]
+    order = ['OBJ', 'Пик', 'Рон']; SPX = (FX, FY - .12); snow = False; rim = (255, 190, 120); rk = .55
+else:
+    sys.exit('нет схемы для серии ' + N)
+import random
+lg, pl, bn = zones(SER, LINES, MW, BASE, WHERE)
+forbid_face = zone_mask([grow(lg), grow(pl), grow(bn)]); forbid_body = zone_mask([grow(lg, 0), grow(pl, 0)])
+om = np.asarray(obj.split()[3].resize((GW, GH))) > 40
+res = solve(items, forbid_face, forbid_body, om); R = {r['name']: r for r in res}
+for r in res: print(r['name'], 'cx %.3f bottom %.3f h %.3f наложение %.3f лицо закрыто %.3f' % (r['cx'], r['bottom'], r['h'], r['overlap'], r['face_hidden']))
+if snow: yarko.flurries(cv, n=26)
+for k in order:
+    if k == 'OBJ': cv.alpha_composite(obj); sostav.sparkle(cv, SPX[0], SPX[1], .2, n=9, seed=5)
+    else: draw_hero(cv, R[k], rim=rim, rk=rk, shadow=.30)
+vignette(cv, .10)
+from PIL import ImageEnhance as IE
+_r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
+A.C.logo(cv, .8); A.C.pill(cv, SER); A.C.PAD = 30; A.C.banner(cv, LINES, WHERE, maxw=MW, base=BASE)
+res = cv.convert('RGB').resize((A.W, A.H), Image.LANCZOS); res = IE.Contrast(res).enhance(1.06); res = IE.Color(res).enhance(1.08)
+res.save(out, quality=93, optimize=True); res.resize((320, 180), Image.LANCZOS).save(out.replace('.jpg', '_mini.jpg'), quality=88)
+res.resize((168, 94), Image.LANCZOS).save(out.replace('.jpg', '_168.jpg'), quality=90); print(out)
