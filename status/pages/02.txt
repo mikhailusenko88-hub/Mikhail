@@ -1,86 +1,36 @@
-URL: https://nashdekor.ru/stati/
+URL: https://max.ru/id470331302505_biz
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Thu, 03 Dec 2026 06:59:34 GMT
+Server: kittenx
+Date: Thu, 03 Dec 2026 07:03:39 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 19089
-Last-Modified: Thu, 03 Dec 2026 06:58:02 GMT
+Content-Length: 29195
 Connection: close
 Vary: Accept-Encoding
-ETag: "6b1112fa-4a91"
-Expires: Thu, 01 Jan 1970 00:00:01 GMT
-Cache-Control: no-cache
-Strict-Transport-Security: max-age=15552000
-X-Content-Type-Options: nosniff
-Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
-Referrer-Policy: strict-origin-when-cross-origin
-Accept-Ranges: bytes
+Vary: Accept-Encoding
+etag: "81125k"
+link: <./_app/immutable/assets/0.9JB6QHOA.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/TechLandingButton.Dr--mBck.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/2.ChnDz0HO.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/8.D9B4HlxB.css>; rel="preload"; as="style"; nopush, <./_app/immutable/entry/start.Pd6YWkzf.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CyUAOAlP.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DR7I_LvJ.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/5n0K6iJJ.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DdQeYc57.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/D0iwhpLH.js>; rel="modulepreload"; nopush, <./_app/immutable/entry/app.DPmEmkp0.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/PPVm8Dsz.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DsnmJJEf.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CyW4ndQS.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CRs47EFS.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BoQrTr2l.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/C_6_LVaS.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/0.DAg68twj.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BhdLFtmy.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/Eyj1p50w.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/2.D23p_Efp.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/Bv3D6Ci5.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BXCJLiVg.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BQdRCpZ9.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/C_bNp1w0.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CJs1kZJZ.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BISuz8ay.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/jc0umckB.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/8.Y9aGqduM.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/7o7NEJzb.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/C3N3U4Z7.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BaryGbeF.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DuKLRT7v.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BfFI67zY.js>; rel="modulepreload"; nopush
+x-sveltekit-page: true
+Referrer-Policy: origin
 
-Статьи о плинтусах, молдингах и стеновых панелях — как выбрать и смонтировать | Наш декор Стеновые панели Плинтусы Расчёт стены Статьи Доставка Корзина 0 Заказать 
- Главная Статьи Статьи: как выбрать, смонтировать и покрасить
- Короткие практические разборы про плинтусы, молдинги, потолочные плинтусы и стеновые панели из дюрополимера: как резать углы, чем клеить, как считать и красить.
- Как отрезать угол потолочного плинтуса: внутренний и внешний Как режут потолочный плинтус в углу: внутренний и внешний угол под 45° в стусле, разметка без стусла, стык и шпаклёвка. Пошагово, с схемой. 
- Чем клеить и как установить плинтус из дюрополимера Клей для плинтуса из дюрополимера: какой подходит, какой нельзя. Монтаж напольного плинтуса на клей пошагово: подготовка стены, углы, стыки, шпаклёвка, покраска. 
- Монтаж стеновых панелей своими руками Как крепить стеновые реечные панели из дюрополимера: подготовка стены, клей, разметка первой панели, подрезка по высоте, углы и уголки, стыки, покраска. Пошаговая установка. 
- Как покрасить плинтус и стеновые панели из дюрополимера Покраска плинтуса и реечных панелей под покраску: какая краска подходит, нужна ли грунтовка, валик или краскопульт, сколько слоёв, когда красить — до или после монтажа. 
- Дюрополимер — что это за материал Дюрополимер — это ударопрочный полистирол. Из чего он состоит, какие свойства: прочность, влагостойкость, вес, как режется, клеится и красится. Для чего подходит. 
- Молдинги на стене в интерьере: идеи, размеры, правила Молдинги для стен в интерьере: рамки, панно, горизонтальное деление, подсветка. Какие размеры рамок делать, какую ширину молдинга выбрать, как разметить и чем клеить. 
- Рейки на стену в интерьере: где использовать и как выбрать Декоративные рейки на стену: ТВ-зона, изголовье, прихожая, перегородка. Какой профиль реечной панели выбрать, под покраску или под дерево, как рассчитать и смонтировать. 
- Как выбрать потолочный плинтус: размер, натяжной потолок, подсветка Какой потолочный плинтус выбрать: узкий или широкий под высоту потолка, белый или в цвет стен, как ставить с натяжным потолком и сколько штук брать. 
- Как сделать угол напольного плинтуса: внутренний и внешний, в стусле и без Как запилить внутренний и внешний угол напольного плинтуса под 45°: стусло, разметка по месту, углы не 90°, заделка стыка. Схема и советы для плинтуса из дюрополимера. 
- Плинтус с подсветкой: как сделать парящий потолок и подсветку пола Как сделать подсветку плинтусом: парящий потолок с потолочным плинтусом и мягкий свет вдоль пола с напольным. Какая лента, где блок питания, порядок монтажа. 
- Как выбрать напольный плинтус: высота, толщина, цвет и сколько брать Какой напольный плинтус выбрать: высота под потолок и комнату, толщина под наличник, белый или в цвет стен, с подсветкой — и сколько штук брать. 
- Заявка
- Ответим с ценой, наличием и сроком в рабочее время. Быстрее всего — написать в чат (кнопка «Чат» внизу справа) или заказать обратный звонок — перезвоним сами.
- Оставьте номер — перезвоним в рабочее время, расскажем про наличие, цену и доставку. Укажите в комментарии, когда удобно принять звонок.
- Менеджер подтвердит наличие и стоимость доставки и пришлёт ссылку на оплату картой или через СБП — оплата до отгрузки, электронный чек придёт на e-mail. Компаниям и ИП — счёт. Самовывоз со склада в СПб — бесплатно. Об оплате и возврате 
- Имя Телефон или мессенджер 
- E-mail — пришлём расчёт письмом (необязательно) Получение Доставка по адресу Самовывоз со склада, СПб 
- Кто вы Делаю ремонт у себя Дизайнер Ремонтная бригада Компания, объект Комментарий Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных и условиями продажи 
- Отправить заявку 
- Наш декор · Санкт-Петербург · Мы на Авито · Канал в MAX · Канал в Telegram ИП Усенко Юлия Валерьевна · ОГРНИП 326784700412203 · ИНН 470331302505 · info@nashdekor.ru Стеновые панели Реечные панели Под дерево и бетон Плинтусы Плинтус с подсветкой Потолочный плинтус Молдинги Уголки Статьи Доставка в Москву и по России Оплата и возврат Оферта Политика конфиденциальности Согласие на обработку данных
+Наш декор — стеновые панели и молдинги в мессенджере MAX 
+ Наш декор — стеновые панели и молдинги 
+ @id470331302505_biz 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. Санкт-Петербург и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru. Цены, наличие и заказ — в боте «Наш декор»: max.ru/id470331302505_bot 
+ Перейти в канал Открыть в браузере 
+ Если у вас установлено приложение, 
+вы можете сразу перейти в канал
 
 ССЫЛКИ:
-../
-../../consent.html
-../../oferta.html
-../../oplata/
-../../privacy.html
-../apple-touch-icon.png
-../assets/brand.css?v=202612030957
-../assets/fonts/inter-400.woff
-../assets/p.css?v=202612030957
-../catalog/karnizy/
-../catalog/moldingi/
-../catalog/paneli-pod-derevo/
-../catalog/plintus-s-podsvetkoy/
-../catalog/plintusy/
-../catalog/reechnye-paneli/
-../catalog/stenovye-paneli/
-../catalog/ugolki/
-../consent.html
-../dostavka/
-../favicon.ico
-../icon.svg
-../korzina/
-../oferta.html
-../oplata/
-../privacy.html
-../stati/
-../stati/duropolimer-chto-eto/
-../stati/kak-kleit-plintus-iz-duropolimera/
-../stati/kak-otrezat-ugol-potolochnogo-plintusa/
-../stati/kak-pokrasit-plintus-i-paneli/
-../stati/kak-sdelat-podsvetku-plintusom/
-../stati/kak-sdelat-ugol-napolnogo-plintusa/
-../stati/kak-vybrat-napolnyj-plintus/
-../stati/kak-vybrat-potolochnyj-plintus/
-../stati/moldingi-na-stene-v-interere/
-../stati/montazh-stenovyh-panelej/
-../stati/rejki-na-stenu-v-interere/
-https://max.ru/id470331302505_biz
-https://nashdekor.ru/stati/
-https://t.me/nashdekorspb
-https://www.avito.ru/brands/41c3cda03dbcc4779122153b28a75b36
-mailto:info@nashdekor.ru
+./_app/immutable/assets/0.9JB6QHOA.css
+./_app/immutable/assets/2.ChnDz0HO.css
+./_app/immutable/assets/8.D9B4HlxB.css
+./_app/immutable/assets/TechLandingButton.Dr--mBck.css
+/apple-touch-icon.png
+/favicon.ico
+/favicon.svg
+/manifest.json
+android-app://ru.oneme.app/https/play.google.com/store/apps/details?id=ru.oneme.app
+https://max.ru
+https://web.max.ru/id470331302505_biz
+max://max.ru/id470331302505_biz
