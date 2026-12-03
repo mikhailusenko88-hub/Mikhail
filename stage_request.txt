@@ -1,4 +1,4 @@
-# 2026-12-02 12:32 МСК — вариант 3 (ru_n4d) на всех будущих роликах: без эквалайзера и с тоном medium (меньше «проглоченных» окончаний?)
+# 2026-12-03 10:45 МСК — Claude: нынешний вариант 3 медленнее (окончания, слипание слов): низкий тон и медленно, обычный тон и медленно
 bank: http://flagball-arena.duckdns.org:8080/albina/bank.json
-voices: albina:ru_n4d@low, albina:ru_n4dx@low, albina:ru_n4d
+voices: albina:ru_n4d@low,slow, albina:ru_n4d@slow
 prod: 1
