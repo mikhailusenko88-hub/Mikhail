@@ -113,3 +113,4 @@
 | shorts | 2026-12-02 | 1 | Canada vs Bangladesh vs Venezuela | https://youtube.com/shorts/XBbYU99LZ0M | public (только Shorts) |
 | shorts | 2026-12-02 | 2 | Germany vs Korea vs Kazakhstan | https://youtube.com/shorts/Y9tZLYSeVV4 | public (только Shorts) |
 | shorts | 2026-12-02 | 3 | Türkiye vs France vs Egypt | https://youtube.com/shorts/iMWG9IiNMw4 | public (только Shorts) |
+| shorts | 2026-12-03 | 1 | India vs UK vs Philippines | https://youtube.com/shorts/7_b4ALZbuGo | public (только Shorts) |

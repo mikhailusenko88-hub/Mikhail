@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #87 2026-12-02 слот 3: Shorts https://youtube.com/shorts/iMWG9IiNMw4 (public, без длинного), за 390 с
+ВЫЛОЖЕНО #88 2026-12-03 слот 1: Shorts https://youtube.com/shorts/7_b4ALZbuGo (public, без длинного), за 482 с
 
 {
- "title": "Türkiye vs France vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #6",
- "description": "Flagball Arena · Season 3, Race 6 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Belize ❤❤❤, Cameroon ❤❤❤, Chad ❤❤❤, Costa Rica ❤❤❤, Croatia ❤❤❤, Dominican Republic ❤❤❤, Egypt ❤❤❤, Eritrea ❤❤❤, France ❤❤❤, Ghana ❤❤❤, Greece ❤❤❤, Grenada ❤❤❤, Iraq ❤❤❤, Italy ❤❤❤, Maldives ❤❤❤, Peru ❤❤❤, Slovenia ❤❤❤, Spain ❤❤❤, Suriname ❤❤❤, Togo ❤❤❤, Trinidad and Tobago ❤❤❤, Türkiye ❤❤❤, Ukraine ❤❤❤, Zambia ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 7/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 87,
- "date": "2026-12-02",
- "slot": 3,
+ "title": "India vs UK vs Philippines… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #7",
+ "description": "Flagball Arena · Season 3, Race 7 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Bahamas ❤❤❤, Barbados ❤❤❤, Benin ❤❤❤, Bosnia and Herzegovina ❤❤❤, Central African Republic ❤❤❤, Cyprus ❤❤❤, Denmark ❤❤❤, El Salvador ❤❤❤, Finland ❤❤❤, Guinea ❤❤❤, Hungary ❤❤❤, India ❤❤❤, Israel ❤❤❤, Laos ❤❤❤, Moldova ❤❤❤, Mongolia ❤❤❤, New Zealand ❤❤❤, Philippines ❤❤❤, Somalia ❤❤❤, Tanzania ❤❤❤, Turkmenistan ❤❤❤, Tuvalu ❤❤❤, United Kingdom ❤❤❤, Zimbabwe ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 8/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 88,
+ "date": "2026-12-03",
+ "slot": 1,
  "season": 3,
  "round": 1,
- "heat": 6,
+ "heat": 7,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 6/67",
+ "label": "RACE 7/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "pe",
-  "ua",
-  "gh",
-  "td",
-  "gd",
-  "si",
-  "tg",
-  "eg",
-  "tr",
-  "iq",
-  "cr",
-  "bz",
-  "do",
-  "sr",
-  "er",
-  "it",
-  "mv",
-  "fr",
-  "zm",
-  "es",
-  "cm",
-  "tt",
-  "hr",
-  "gr"
+  "ba",
+  "hu",
+  "tm",
+  "in",
+  "gb",
+  "cy",
+  "zw",
+  "tv",
+  "so",
+  "mn",
+  "dk",
+  "bj",
+  "ph",
+  "bb",
+  "sv",
+  "gn",
+  "la",
+  "il",
+  "md",
+  "nz",
+  "cf",
+  "bs",
+  "tz",
+  "fi"
  ],
  "spans": [
   [
    7.800000000000001,
-   75.36666666666666,
-   78.96666666666665
+   74.63333333333333,
+   78.23333333333332
   ],
   [
-   82.56666666666665,
-   146.23333333333332,
-   149.83333333333331
+   81.83333333333331,
+   150.29999999999998,
+   153.89999999999998
   ],
   [
-   153.4333333333333,
-   219.4333333333333,
-   223.0333333333333
+   157.49999999999997,
+   223.56666666666663,
+   227.16666666666663
   ]
  ],
- "duration": 248.03333333333333,
+ "duration": 252.16666666666666,
  "heats_in_video": 1,
  "races": [
-  87
+  88
  ],
  "featured": [
-  "tr",
-  "fr",
-  "eg"
+  "in",
+  "gb",
+  "ph"
  ]
 }
 
 --- журнал ---
-22:31:15 режим publish, гонка #87, 2026-12-02 слот 3, событие workflow_dispatch
-22:31:15 по плану: S3 RACE 6/67
-22:31:15 канал: Flagball Arena
-22:31:15 в этом видео заездов: 1 (раунд 1, осталось в раунде 62)
-гонка #87 2026-12-02 слот 3: S3 RACE 6/67, 24→16, участники: PER UKR GHA TCD GRD SVN TGO EGY TUR IRQ CRI BLZ DOM SUR ERI ITA MDV FRA ZMB ESP CMR TTO HRV GRC
-  этап 1: 24→21, блоков 14 ['tunnels', 'comb', 'pendulums', 'bumpers', 'trapdoors', 'twin_rings', 'glass', 'zigzag', 'pegs', 'stairs', 'pushers', 'windmills', 'drum', 'split'], Q-финиш 65.0 c, кадров 2027
-  этап 2: 21→19, блоков 12 ['trapdoors', 'sliders', 'stairs', 'windmills', 'twin_rings', 'pushers', 'ring_gate', 'rotor', 'pendulums', 'glass', 'drum', 'tunnels'], Q-финиш 61.1 c, кадров 1910
-  этап 3: 19→16, блоков 12 ['pendulums', 'ring_gate', 'pushers', 'trapdoors', 'sliders', 'windmills', 'pegs', 'twin_rings', 'glass', 'zigzag', 'comb', 'drum'], Q-финиш 63.4 c, кадров 1980
-длительность ролика ≈ 4.1 мин
-готово: 7441 кадров за 371 с
-кадров 7441, 4.13 мин, рендер 372 с
-выжили: CMR GRC SVN EGY MDV ITA GRD TCD UKR SUR ZMB GHA TUR PER DOM CRI
-22:37:28 заезд 1/1 готов: 135 МБ, 373 с
-22:37:28 видео готово: 135 МБ, 4.1 мин, 373 с с начала; название: Türkiye vs France vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #6
-22:37:42 Shorts готов: 26 с — Türkiye vs France vs Egypt 😱 Who Survives? Country Marble Race #shorts
-22:37:42 длинное видео в этом слоте: нет (только Shorts)
-22:37:45 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
+06:30:32 режим publish, гонка #88, 2026-12-03 слот 1, событие workflow_dispatch
+06:30:32 по плану: S3 RACE 7/67
+06:30:32 канал: Flagball Arena
+06:30:32 в этом видео заездов: 1 (раунд 1, осталось в раунде 61)
+гонка #88 2026-12-03 слот 1: S3 RACE 7/67, 24→16, участники: BIH HUN TKM IND GBR CYP ZWE TUV SOM MNG DNK BEN PHL BRB SLV GIN LAO ISR MDA NZL CAF BHS TZA FIN
+  этап 1: 24→21, блоков 12 ['bumpers', 'drum', 'comb', 'pegs', 'pushers', 'ring_gate', 'zigzag', 'tunnels', 'twin_rings', 'pendulums', 'trapdoors', 'windmills'], Q-финиш 64.3 c, кадров 2005
+  этап 2: 21→19, блоков 12 ['sliders', 'stairs', 'glass', 'split', 'twin_rings', 'trapdoors', 'zigzag', 'ring_gate', 'pegs', 'bumpers', 'pushers', 'comb'], Q-финиш 65.9 c, кадров 2054
+  этап 3: 19→16, блоков 13 ['glass', 'drum', 'zigzag', 'trapdoors', 'bumpers', 'rotor', 'twin_rings', 'sliders', 'comb', 'split', 'windmills', 'ring_gate', 'tunnels'], Q-финиш 63.5 c, кадров 1982
+длительность ролика ≈ 4.2 мин
+готово: 7565 кадров за 457 с
+кадров 7565, 4.20 мин, рендер 459 с
+выжили: LAO FIN ZWE BEN TZA TUV PHL BIH CAF CYP BHS DNK MNG TKM BRB ISR
+06:38:11 заезд 1/1 готов: 136 МБ, 459 с
+06:38:12 видео готово: 136 МБ, 4.2 мин, 460 с с начала; название: India vs UK vs Philippines… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #7
+06:38:32 Shorts готов: 26 с — India, UK or Philippines: who loses the first life? 💔 Marble Race #shorts
+06:38:32 длинное видео в этом слоте: нет (только Shorts)
+06:38:34 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
