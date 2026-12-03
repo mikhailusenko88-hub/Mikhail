@@ -1,2 +1,2 @@
-# 03.12.2026 15:40 МСК — второй заход ещё для 4 фраз (Михаил: «сосны» неправильно — проверка ударения строже)
-set=ru_probe_vidctx2.json tag=vidc2_ eng=qwen17cs1,qwen17cs2,qwen17cs3,qwen17cs4
+# 03.12.2026 17:25 МСК — «счищай…скребком»: подсказка Qwen — другая фраза со «скребком» нынешним голосом, 4 дубля
+set=ru_probe_skr.json tag=skr_ eng=qwen17cs1,qwen17cs2,qwen17cs3,qwen17cs4

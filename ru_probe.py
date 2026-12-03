@@ -67,10 +67,11 @@ if eng.startswith("qwen"):
     for it in S["set"]:
         try:
             if ctx:
-                w = f"/tmp/ctx_{it['key']}.wav"; mp3_to_wav(f"{src}/v/{it['key']}.mp3", w)
+                ck = it.get("ctx_key") or it["key"]     # 03.12: подсказка — другая фраза нынешним голосом (с трудным словом)
+                w = f"/tmp/ctx_{ck}.wav"; mp3_to_wav(f"{src}/v/{ck}.mp3", w)
                 a0, _ = sf.read(ref); a1, _ = sf.read(w)
                 sf.write("/tmp/ctx.wav", np.concatenate([a0, np.zeros(int(.3 * 24000)), a1]), 24000)
-                prompt = m.create_voice_clone_prompt(ref_audio="/tmp/ctx.wav", ref_text=ref_text + " " + it["t"])
+                prompt = m.create_voice_clone_prompt(ref_audio="/tmp/ctx.wav", ref_text=ref_text + " " + (it.get("ctx_t") or it["t"]))
             if seed is not None:
                 torch.manual_seed(seed * 1000 + len(idx)); import random as _r; _r.seed(seed)
             try:

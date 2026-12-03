@@ -43,7 +43,7 @@ jobs:
           echo "PROBE_SET=$SET" >> $GITHUB_ENV; echo "TAG=$TAG" >> $GITHUB_ENV
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
           git clone -q --depth 1 --filter=blob:none --sparse --branch golos-stage-voice https://github.com/${{ github.repository }} sv
-          python3 -c "import json;S=json.load(open('$SET'));print('\n'.join('v/'+x['key']+'.mp3' for x in S['set']+S['ref']))" > /tmp/files.txt
+          python3 -c "import json;S=json.load(open('$SET'));print('\n'.join('v/'+k+'.mp3' for x in S['set']+S['ref'] for k in [x['key']]+([x['ctx_key']] if x.get('ctx_key') else [])))" > /tmp/files.txt
           cd sv && git sparse-checkout set --no-cone $(cat /tmp/files.txt) && ls v | wc -l
       - name: Движок ${{ matrix.eng }}
         run: |
