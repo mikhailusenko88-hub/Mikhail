@@ -1202,12 +1202,13 @@ function applyPose(rig, st, T) {
 function glyphTex(txt, color, stroke) { const k = txt + color; if (texCache[k]) return texCache[k]; const t = canvasTex(128, 128, (g) => { g.font = '900 96px -apple-system, "DejaVu Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; if (stroke) { g.lineWidth = 12; g.strokeStyle = stroke; g.strokeText(txt, 64, 70); } g.fillStyle = color; g.fillText(txt, 64, 70); }); texCache[k] = t; return t; }
 function bubbleTex(txt) { const k = 'b:' + txt; if (texCache[k]) return texCache[k]; const t = canvasTex(512, 256, (g) => { g.fillStyle = '#fff'; g.strokeStyle = '#2b1d16'; g.lineWidth = 10; g.beginPath(); g.ellipse(256, 110, 240, 95, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.ellipse(120, 215, 24, 18, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#2b1d16'; g.font = '800 64px -apple-system, "DejaVu Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt.slice(0, 14), 256, 112); }); texCache[k] = t; return t; }
 const spritePool = []; let spriteUsed = 0;
-function sprite(tex, x, y, z, s, op) { let sp = spritePool[spriteUsed]; if (!sp) { sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, depthWrite: false })); spritePool.push(sp); scene.add(sp); } spriteUsed++; sp.material.map = tex; sp.material.opacity = op == null ? 1 : op; sp.material.needsUpdate = true; sp.position.set(x, y, z); sp.scale.set(s * (tex.image.width / tex.image.height), s, 1); sp.visible = true; return sp; }
+function sprite(tex, x, y, z, s, op) { let sp = spritePool[spriteUsed]; if (!sp) { sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, depthWrite: false })); spritePool.push(sp); scene.add(sp); } spriteUsed++; sp.material.map = tex; sp.material.opacity = op == null ? 1 : op; sp.material.fog = true; sp.material.toneMapped = true; sp.material.needsUpdate = true; sp.position.set(x, y, z); sp.scale.set(s * (tex.image.width / tex.image.height), s, 1); sp.visible = true; return sp; }
 function puffTex() { const k = 'puff'; if (texCache[k]) return texCache[k];   // 03.12.2026: облачко пара — мультяшное (белое, снизу голубоватое, с мягким голубым краем, видно и на снегу)
   const t = canvasTex(128, 128, (g) => { const C = [[64, 72, 30], [38, 78, 20], [90, 78, 20], [52, 52, 21], [78, 54, 19]]; g.filter = 'blur(1.5px)';
     g.fillStyle = 'rgba(118,150,198,.85)'; for (const [x, y, r] of C) { g.beginPath(); g.arc(x, y, r + 3.5, 0, Math.PI * 2); g.fill(); }
     const gr = g.createLinearGradient(0, 30, 0, 104); gr.addColorStop(0, '#ffffff'); gr.addColorStop(.55, '#f2f6fc'); gr.addColorStop(1, '#bfd1ea'); g.fillStyle = gr;
     for (const [x, y, r] of C) { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill(); } }); texCache[k] = t; return t; }
+function clearSprite(sp) { sp.material.fog = false; sp.material.toneMapped = false; return sp; }   // 03.12.2026: облачко пара — без тумана сцены и без тонмаппинга (в «как в кино» зимний туман делал его невидимым)
 function haloTex(c) { const k = 'halo' + c; if (texCache[k]) return texCache[k]; const t = canvasTex(128, 128, (g) => { const gr = g.createRadialGradient(64, 64, 4, 64, 64, 62); gr.addColorStop(0, c); gr.addColorStop(.35, c + 'aa'); gr.addColorStop(1, c + '00'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); }); texCache[k] = t; return t; }
 const themeCache = {}; let curTheme = null;
 function showTheme(seg, T) {
@@ -1246,8 +1247,8 @@ function fxFor(rig, st, T) {
     const fw = new THREE.Vector3(); rig.head.getWorldDirection(fw); fw.y = 0; if (fw.lengthSq() < 1e-4) fw.set(0, 0, 1); fw.normalize();
     if (Math.abs(fw.x) < .45) { fw.x += (st.face < 0 ? -1 : 1) * .9; fw.normalize(); }   // лицом к зрителю — облачко уходит в сторону, лицо не закрывает
     const p = st.act.p || 0, k0 = clamp((p - .1) / .75, 0, 1), mx = hp.x + fw.x * .34 * s, my = hp.y - .22 * s, mz = hp.z + fw.z * .34 * s + .08 * s;
-    for (let i = 0; i < 4; i++) { const q = clamp(k0 * 1.3 - i * .1, 0, 1); if (q <= 0) continue; const d = (.12 + q * 1.25) * s, wob = Math.sin(i * 2.1 + T * 2.3) * .05 * s, sz = (.1 + q * .52) * s * (1 - i * .1);
-      sprite(puffTex(), mx + fw.x * (d + sz * .45) + fw.z * wob, my + q * q * .28 * s + i * .02 * s, mz + fw.z * (d + sz * .45) - fw.x * wob + i * .01, sz, .95 * Math.sin(Math.min(1, q * 1.08) * Math.PI) * (1 - i * .14)); } }
+    for (let i = 0; i < 4; i++) { const q = clamp(k0 * 1.3 - i * .1, 0, 1); if (q <= 0) continue; const d = (.12 + q * 1.25) * s, wob = Math.sin(i * 2.1 + T * 2.3) * .05 * s, sz = (.12 + Math.min(1, q * 1.5) * .62) * s * (1 - i * .1);
+      clearSprite(sprite(puffTex(), mx + fw.x * (d + sz * .45) + fw.z * wob, my + q * q * .28 * s + i * .02 * s, mz + fw.z * (d + sz * .45) - fw.x * wob + i * .01, sz, .97 * Math.min(1, q * 4) * (1 - Math.pow(q, 2.2)) * (1 - i * .12))); } }
   if (an === 'sneeze' && st.act.p > .5 && st.act.p < .85) sprite(glyphTex('✺', '#cfe8ff'), hp.x + .3 * s, hp.y - .1, hp.z + .4, .25 * s, 1 - (st.act.p - .5) / .35);
 }
 
@@ -3397,7 +3398,7 @@ MK3D.draw = function (ctx, tl, seg, t, T) {
       if (!m.userData.alwaysGlow) for (let i = 0; i < 3; i++) { const q = (T * .5 + i / 3) % 1; sprite(glyphTex('✦', '#fff4b0'), m.position.x + Math.sin(i * 2.3 + T) * gs * .45, m.position.y + gy * m.scale.x + (q - .3) * gs * .7, m.position.z + .2, .12 * Math.max(1, m.scale.x * .5), Math.sin(q * Math.PI) * gl); } }
     if (p._fx === 'appear' && fa < 1.1) for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2, r = .2 + fa * 1.1 * Math.max(1, big * .6); sprite(glyphTex('★', '#ffd23f', '#ffffff'), m.position.x + Math.cos(a) * r, m.position.y + .3 * big + Math.sin(a) * r, m.position.z + .3, .16, 1 - fa / 1.1); }
     if (p.type === 'teapot' && m.visible && !MK3D._studio) { const ks = m.scale.x || 1;   // 03.12.2026 (серия 46): горячий чайник — над носиком облачко пара (у самого носика пар невидимый, выше — белый)
-      for (let i = 0; i < 5; i++) { const q = (T * .5 + i / 5) % 1; sprite(puffTex(), m.position.x + (.2 + q * .22 + Math.sin(T * 1.7 + i * 2.4) * .05) * ks, m.position.y + (.3 + q * .8) * ks, m.position.z + .06, (.1 + q * .38) * ks, .85 * Math.sin(Math.min(1, q * 1.2) * Math.PI) * (q > .06 ? 1 : 0)); } }
+      for (let i = 0; i < 5; i++) { const q = (T * .5 + i / 5) % 1; clearSprite(sprite(puffTex(), m.position.x + (.2 + q * .26 + Math.sin(T * 1.7 + i * 2.4) * .05) * ks, m.position.y + (.3 + q * .9) * ks, m.position.z + .06, (.14 + q * .55) * ks, .9 * Math.sin(Math.min(1, q * 1.2) * Math.PI) * (q > .06 ? 1 : 0))); } }
     if (p._fx === 'vanish' && fa < 1.1) poof(p, fa, m);
   }
   function poof(p, fa, m) { if (fa > 1.1 || p._fx !== 'vanish') return; const onT = !m && p.tb0 && L.type === 'kitchen'; const x = m ? m.position.x : onT ? clamp(X(p._x), 3.35, 4.45) : X(p._x), y = m ? m.position.y + .25 * (p.big || 1) : onT ? 1.05 : .3, z = m ? m.position.z + .3 : onT ? -.7 : .4;
