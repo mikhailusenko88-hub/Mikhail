@@ -1,0 +1,19 @@
+URL: https://crm.nashdekor.ru/api/outbox/status/08a106b8-b121-4627-8000-aff85177d662
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Thu, 03 Dec 2026 06:24:51 GMT
+Content-Type: application/json
+Content-Length: 67
+Connection: close
+Cache-Control: no-store
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Vary: Cookie
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
+
+{"error":"","sent_at":"2026-12-03T09:24:12+03:00","status":"sent"}
+
+ССЫЛКИ:

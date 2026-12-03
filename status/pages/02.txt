@@ -1,33 +1,19 @@
-URL: http://flagball-arena.duckdns.org/
+URL: https://crm.nashdekor.ru/api/outbox/status/c94c688b-bd15-4495-a39b-3f5baf439867
 КОД: 200
 ЗАГОЛОВКИ:
-content-type: text/html; charset=utf-8
-cache-control: no-cache
-content-length: 41084
-Date: Thu, 03 Dec 2026 05:11:22 GMT
+Server: nginx
+Date: Thu, 03 Dec 2026 06:24:48 GMT
+Content-Type: application/json
+Content-Length: 67
 Connection: close
+Cache-Control: no-store
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Vary: Cookie
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
 
-Домашний репетитор 
- Домашний репетитор 
- Математика, физика, химия и другие предметы за 7 класс. Напиши задачу или сфотографируй её. Сначала будет объяснение по шагам, ответ — в конце. Любой кусок можно послушать.
- Новая задача
- Определи сам 
- Математика 
- Алгебра 
- Геометрия 
- Физика 
- Химия 
- Другое 
- Страницы PDF для просмотра: 
- Объяснить 
- Фото или PDF
- Остановить 
- Можно вставить картинку из буфера (Ctrl+V). Если в файле много задач — напиши номер, или выбери из списка.
- Думаю… 
- Семейный код: 
- Сохранить 
- Недавние
+{"error":"","sent_at":"2026-12-03T09:24:04+03:00","status":"sent"}
 
 ССЫЛКИ:
-https://fonts.googleapis.com
-https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap
