@@ -1,2 +1,2 @@
-# 02.12 14:58 МСК — обложка v5 — 45
-thumb UrV5bt9F7wI 45 --file=covers/45/cover_v5.jpg
+# 03.12 08:20 МСК — обложка v6 (своя схема у каждой серии; Михаил 08:17 «Ставь») — 43
+thumb Y2dZtLjoXKI 43 --file=covers/43/cover_v6.jpg --force
