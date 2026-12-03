@@ -32,21 +32,41 @@ if eng == "base":
     import shutil
     for it in S["set"]:
         shutil.copy(f"{src}/v/{it['key']}.mp3", f"{out}/v/{it['key']}.mp3")
-elif eng.startswith("qwen"):
+VOW = "аеёиоуыэюяАЕЁИОУЫЭЮЯ"
+def accented(t, m):
+    """ударение из разметки бота («+» перед ударной гласной) — знаком над гласной обычного текста: «зал+ив» → «зали́в»"""
+    tw, mw = t.split(" "), m.split(" ")
+    if len(tw) != len(mw):
+        return t
+    out = []
+    for a, b in zip(tw, mw):
+        if "+" in b and "ё" not in a.lower() and sum(c in VOW for c in a) >= 2:
+            n = sum(c in VOW for c in b[:b.index("+")].replace("+", ""))
+            k = -1
+            for i, c in enumerate(a):
+                if c in VOW:
+                    k += 1
+                    if k == n:
+                        a = a[:i + 1] + "\u0301" + a[i + 1:]
+                        break
+        out.append(a)
+    return " ".join(out)
+if eng.startswith("qwen"):
     import torch
     from qwen_tts import Qwen3TTSModel
-    name = {"qwen06": "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "qwen17": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[eng]
+    name = {"qwen06": "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "qwen17": "Qwen/Qwen3-TTS-12Hz-1.7B-Base"}[eng.rstrip("a")]
+    acc = eng.endswith("a")   # qwen17a — с ударениями знаком над гласной
     torch.set_num_threads(os.cpu_count() or 4)
     m = Qwen3TTSModel.from_pretrained(name, device_map="cpu", dtype=torch.float32)
     prompt = m.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_text)
     for it in S["set"]:
         try:
-            wavs, sr = m.generate_voice_clone(text=it["t"], language="Russian", voice_clone_prompt=prompt)
+            wavs, sr = m.generate_voice_clone(text=accented(it["t"], it["m"]) if acc else it["t"], language="Russian", voice_clone_prompt=prompt)
             save(wavs[0], sr, it["key"])
         except Exception:
             traceback.print_exc()
         print(eng, it["key"], round(time.time() - t0), "с", flush=True)
-elif eng == "cbx":
+if eng == "cbx":
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS as M
     m = M.from_pretrained(device="cpu")
     for it in S["set"]:
