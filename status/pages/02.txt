@@ -1,0 +1,27 @@
+URL: https://aliexpress.ru/wholesale?SearchText=%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%2056%20%D1%81%D0%BC
+КОД: 302
+ЗАГОЛОВКИ:
+Date: Thu, 03 Dec 2026 22:02:10 GMT
+Content-Type: application/json
+Content-Length: 50
+Connection: close
+Server: Tengine
+Set-Cookie: ali_apache_id=33.22.67.224.1796335330921.244672.7; path=/; domain=.aliexpress.com; expires=Wed, 30-Nov-2084 01:01:01 GMT
+Access-Control-Allow-Credentials: true
+Content-Security-Policy: frame-ancestors 'self' https://aliexpress.ru https://*.aliexpress.ru https://hleb.aeportals.ru https://metrika.yandex.ru
+Location: https://aliexpress.ru/wholesale?SearchText=%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%2056%20%D1%81%D0%BC
+Set-Cookie: aer_ec=zZzfvl9ZK0cjdmLrEcSZTxw3CiUxB/r8Thy60CSULRxiZXoJlaZ0EhnmsT8Ga5DLQ85dNq4NovrDRqtF8WZQaapPp119uSmMZWDqV6dhJO4=; Path=/; Domain=aliexpress.ru; Max-Age=315360000; Expires=Sun, 30 Nov 2036 22:02:10 GMT; Secure; HttpOnly; SameSite=None
+Vary: Origin
+X-Aer-Trace-Id: 877b71187f3015ee38f94b1f52b86802
+X-Application-Context: mixer-api:prod
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+EagleEye-TraceId: 211643e017963353309145645eb2cc
+X-Request-Id: 9bcb37514f98f70966778abaccfc86ef
+X-Aer-Trace-id: 877b71187f3015ee38f94b1f52b86802
+EagleEye-TraceId: 211643e017963353309145645eb2cc
+Strict-Transport-Security: max-age=31536000
+Timing-Allow-Origin: *
+
+{"data":{"code":"OK","message":"Result is empty"}}
+
+ССЫЛКИ:
