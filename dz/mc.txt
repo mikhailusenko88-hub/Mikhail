@@ -1,16 +1,7 @@
-# ремонт СПб — рейтинги sostav/fontanka 03.12
-site https://brigada88.ru
-site https://center-remonta-spb.ru
-site https://centrdizain.ru
-site https://esterium.pro
-site https://meralit.ru
-site https://really-remont.ru
-site https://spb.remontexpress.ru
-site https://remont.spb.ru
-site https://remontkvartirspburg.ru
-site https://scandy.group
-site https://sk-citi.ru
-site https://spb-ehitus.ru
-site https://spb.studia-remontov.ru
-site https://tetrapilon.ru
-site https://xn----itbblsggkdird.xn--p1ai
+# MX 03.12
+mx esterium.com
+mx meralit.ru
+mx really-remont.ru
+mx remont.spb.ru
+mx studia-remontov.ru
+mx tetrapilon.ru
