@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: golos-ruprobe
+  group: golos-ruprobe-${{ github.run_id }}   # 03.12: пробы не отменяют друг друга
   cancel-in-progress: true
 jobs:
   probe:
