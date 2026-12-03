@@ -15,7 +15,7 @@
  "dur": 498.7,
  "lines": 114,
  "done": 114,
- "clear_avg": 94.3,
+ "clear_avg": 94.5,
  "low": [
   0,
   5,
@@ -37,18 +37,14 @@
   76,
   78,
   81,
-  108,
   143,
   145,
   159,
   161,
   183
  ],
- "over": [
-  108,
-  159
- ],
- "minutes": 65.7,
+ "over": [],
+ "minutes": 65.6,
  "syl_ru": 4.6,
  "syl": 3.8,
  "len_ratio": 1.08,
@@ -103,7 +99,6 @@
   99,
   101,
   107,
-  108,
   109,
   117,
   118,
@@ -1816,21 +1811,26 @@
    "name": "Топа",
    "t": 294.367,
    "ru": "Ух! Лапам тепло! Дыхание гре́ет!",
-   "text": "Oh! Patilerim ısındı! Nefes ısıtıyor!",
-   "lid": 0.997,
-   "heard": "Of. Patilerim ısındı. Nefes ısıtıyor.",
-   "clear": 80.0,
-   "extra": 1,
+   "text": "Patilerim çok ısındı!",
+   "takes": [
+    4.07,
+    4.19
+   ],
+   "lid": 0.999,
+   "mos": 4.19,
+   "heard": "Patilerim çok ısındı.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.38,
-   "over": 0.16,
-   "sec": 2.53,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.96,
    "window": 2.37,
    "ru_sec": 2.15,
    "syl_ru": 4.6,
-   "syl": 5.1,
-   "pick": "r47106380026"
+   "syl": 4.1,
+   "pick": "r47143680751"
   },
   {
    "i": 109,
@@ -2368,22 +2368,26 @@
    "name": "Филя",
    "t": 401.779,
    "ru": "Не ви́дно! Летом тепло!",
-   "text": "Görünmez! Yazın hava sıcak!",
-   "lid": 0.948,
-   "mos": 3.85,
-   "heard": "Görünmez. Yazın hava sıcak.",
+   "text": "Görünmez! Yazın sıcak!",
+   "takes": [
+    3.55,
+    3.9
+   ],
+   "lid": 0.947,
+   "mos": 3.9,
+   "heard": "Görünmez. Yazın sıcak.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.45,
-   "over": 0.21,
-   "sec": 2.0,
+   "tempo": 1.29,
+   "over": 0.0,
+   "sec": 1.78,
    "window": 1.78,
    "ru_sec": 1.56,
    "syl_ru": 4.5,
-   "syl": 4.5,
-   "pick": "r47106380026"
+   "syl": 3.9,
+   "pick": "r47138678106"
   },
   {
    "i": 160,
@@ -2945,13 +2949,15 @@
    "pick": "r47086239161"
   }
  ],
- "mos_avg": 3.67,
+ "mos_avg": 3.68,
  "takes": 2,
  "qrise": 0.0,
  "q_rise": [],
  "picks": {
   "r47086239161": 94,
-  "r47106380026": 20
+  "r47106380026": 18,
+  "r47143680751": 1,
+  "r47138678106": 1
  },
  "lid_avg": 0.95,
  "lid_by_hero": {
