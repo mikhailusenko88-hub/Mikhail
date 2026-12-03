@@ -1,0 +1,412 @@
+#!/usr/bin/env python3
+"""Живой голос для «Почему так?» (03.12.2026, Михаил по пробе 6 роликов: «хорошо уже… эту озвучку применяй»).
+
+Qwen3-TTS 1.7B Base (Apache-2.0) копирует тембр нынешнего голоса (свой №4) по образцу qwen/ref.wav и читает
+живее (естественность по UTMOS 3,9 против 3,3), но иногда путает ударения («сосны́», «скре́пком»). Поэтому каждая фраза
+основного голоса бота проходит так:
+  1) 4 дубля Qwen;
+  2) ни один не годен — 3 дубля, где перед фразой Qwen слышит ЕЁ ЖЕ нынешним голосом (так он повторяет верные ударения);
+  3) годного нет — остаётся нынешний голос.
+Годен дубль, если распознаватель понял его не хуже нынешнего голоса (нет новых промахов и лишних слов), нет ни
+одного расхождения ударения сверх нынешнего (даже неуверенного: 03.12 неуверенное «сосны́» Михаил услышал), длина
+разумная, голос похож на образец. Из годных — самый естественный (UTMOS).
+Ферма Silero (farm.py) делает фразу нынешним голосом; годный дубль Qwen кладётся под тот же ключ (бот ничего не
+меняет, по-прежнему скачивает v/<ключ>.mp3), нынешний — в b/<ключ>.mp3, решения — в qwen.json.
+Знак ударения и заглавная гласная Qwen не помогают (03.12: «со́сны» → «союзные»), в текст их не ставить.
+
+  python qwen/qwen_farm.py plan <папка озвучки> <bank.json> <plan.json>
+  python qwen/qwen_farm.py gen <plan.json> <i/n> <папка озвучки> <выход> [--max-minutes M]
+  python qwen/qwen_farm.py publish <папка озвучки> <часть1> <часть2> …
+"""
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import traceback
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+os.environ["ALBINA_NO_GH"] = "1"
+import albina  # noqa: E402
+
+QVER = "1"            # поменять — все фразы пройдут заново
+T1, T2 = 4, 3         # дублей в первом и втором заходе
+MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+CHK_PY = os.environ.get("QWEN_CHK_PY", sys.executable)   # питон с проверкой (отдельное окружение)
+SIM_MIN = 0.62
+
+
+def md5(p):
+    return hashlib.md5(Path(p).read_bytes()).hexdigest()
+
+
+def rj(p, default):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def wj(p, d):
+    Path(p).parent.mkdir(parents=True, exist_ok=True)
+    Path(p).write_text(json.dumps(d, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+def qtext(line):
+    """Текст для Qwen: числа словами, без кавычек; правки ударений Silero («+», «с+амаму») — не нужны."""
+    t = str(line or "")
+    for a, b in (("«", ""), ("»", ""), ("„", ""), ("“", ""), ("”", ""), ("…", "..."), ("\u00a0", " ")):
+        t = t.replace(a, b)
+    t = albina.numbers(t)
+    t = albina.fix_letters(t).replace("+", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def main_keys(bank):
+    """Ключи основного голоса бота в порядке банка (ближайшие ролики первыми) — как в farm.needed."""
+    voice = (bank.get("voices") or ["albina"])[0]
+    out = {}
+    st = bank.get("selftest") or albina.SELFTEST_TEXT
+    for line in [st] + list(bank.get("extra") or []) + ["А ты это знал?"]:
+        out.setdefault(albina.cache_key(line, voice), line)
+    for s in bank.get("scripts", []):
+        for line in s.get("lines", []):
+            out.setdefault(albina.cache_key(line, voice), line)
+    return voice, out
+
+
+# ---------------- план ----------------
+
+def plan(voice_dir, bank_path, out_path):
+    vd = Path(voice_dir)
+    bank = rj(bank_path, {})
+    voice, keys = main_keys(bank)
+    qj, index = rj(vd / "qwen.json", {}), rj(vd / "index.json", {})
+    todo, done, nobase = [], 0, 0
+    for k, line in keys.items():
+        v = vd / "v" / f"{k}.mp3"
+        if not v.exists() or k not in index:
+            nobase += 1
+            continue
+        e = qj.get(k)
+        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v):
+            done += 1
+            continue
+        todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v)})
+    lim = int(os.environ.get("QWEN_LIMIT") or 0)          # проба: только первые N фраз
+    if lim:
+        todo = todo[:lim]
+    wj(out_path, {"voice": voice, "made": time.strftime("%F %T"), "todo": todo})
+    print(f"голос {voice}: фраз {len(keys)}, уже прошли Qwen {done}, ждут {len(todo)}, нет нынешней озвучки {nobase}")
+    return todo
+
+
+# ---------------- проверка ----------------
+
+def norm(s):
+    s = s.lower().replace("ё", "е")
+    return re.sub(r"[^а-яa-z0-9 ]+", " ", s).split()
+
+
+NUM = r"^(од|дв|тр|чет|пят|шест|сем|вос|дев|дес|сто|тыс|милл|двад|трид|сор|девян|сот|ста|перв|втор)"
+
+
+def miss(r):
+    t, h = norm(r["t"]), norm(r.get("heard") or "")
+    m = [w for w in t if w not in set(h)]
+    if any(c.isdigit() for c in " ".join(h)):        # распознаватель пишет числа цифрами
+        m = [w for w in m if not re.match(NUM, w)]
+    return set(m)
+
+
+def extra(r):
+    t = set(norm(r["t"]))
+    return {w for w in norm(r.get("heard") or "") if w not in t and not any(c.isdigit() for c in w)}
+
+
+def smis(r):
+    """Любое расхождение ударения, даже неуверенное."""
+    return {w[0] for w in r.get("words") or [] if isinstance(w, list) and len(w) > 3
+            and w[1] is not None and w[2] is not None and w[1] != w[2]}
+
+
+def judge(r, b, sim):
+    if not r or r.get("heard") is None:
+        return "нет проверки"
+    b = b if b and b.get("heard") is not None else {"t": r["t"], "heard": r["t"], "words": []}
+    worse = (miss(r) - miss(b)) | (extra(r) - extra(b))
+    if worse:
+        return "понято хуже: " + ", ".join(sorted(worse))
+    st = smis(r) - smis(b)
+    if st:
+        return "ударение: " + ", ".join(sorted(st))
+    d, db = r.get("dur") or 0, b.get("dur") or 0
+    if db and (d > 1.6 * db + 0.4 or d < 0.6 * db):
+        return f"длина {d:.1f} с против {db:.1f} с"
+    if sim is not None and sim < SIM_MIN:
+        return f"не похож на образец ({sim:.2f})"
+    return None
+
+
+def check(folder, items):
+    """items: {имя: {t, m}}, звук — folder/v/<имя>.mp3. Возвращает {имя: результат проверки}."""
+    wj(Path(folder) / "index.json", items)
+    out = Path(folder) / "check.json"
+    work = Path(folder) / "work"
+    work.mkdir(exist_ok=True)
+    r = subprocess.run([CHK_PY, str(HERE / "stage_check.py"), str(Path(folder).resolve()), str(out.resolve())],
+                       cwd=work, capture_output=True, text=True)
+    if r.returncode:
+        print(r.stdout[-1500:], r.stderr[-3000:])
+    res = rj(out, {})
+    sims = sim_ref(folder, list(items))
+    for k, s in sims.items():
+        if k in res:
+            res[k]["sim_ref"] = s
+    return res
+
+
+def sim_ref(folder, names):
+    code = r"""
+import json, sys, subprocess, numpy as np, torch
+from speechbrain.inference.speaker import EncoderClassifier
+m = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
+def emb(p):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    x = torch.from_numpy(np.frombuffer(raw, np.float32).copy()).unsqueeze(0)
+    with torch.no_grad(): e = m.encode_batch(x).squeeze().numpy()
+    return e / np.linalg.norm(e)
+ref, folder, names = sys.argv[1], sys.argv[2], json.loads(sys.argv[3])
+R = emb(ref); out = {}
+for n in names:
+    try: out[n] = round(float(emb(f"{folder}/v/{n}.mp3") @ R), 3)
+    except Exception: pass
+print("SIM" + json.dumps(out))
+"""
+    r = subprocess.run([CHK_PY, "-c", code, str(HERE / "ref.wav"), str(folder), json.dumps(names)],
+                       capture_output=True, text=True)
+    for line in r.stdout.splitlines():
+        if line.startswith("SIM"):
+            return json.loads(line[3:])
+    print("сходство не посчиталось:", r.stderr[-800:])
+    return {}
+
+
+# ---------------- звук ----------------
+
+def ff(*a):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
+
+
+TRIM = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.10,areverse")
+
+
+def lufs(p):
+    r = subprocess.run(["ffmpeg", "-nostats", "-i", str(p), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    return float(m[-1]) if m else None
+
+
+def final_mp3(wav, base_mp3, out_mp3):
+    """Как у farm (_to_audio): без тишины по краям, 44,1 кГц моно mp3; громкость — как у нынешней фразы."""
+    tmp = Path(out_mp3).with_suffix(".t.wav")
+    ff("-i", str(wav), "-af", TRIM, "-ar", "44100", "-ac", "1", str(tmp))
+    lb, lq = lufs(base_mp3), lufs(tmp)
+    g = (lb - lq) if lb is not None and lq is not None else 0.0
+    ff("-i", str(tmp), "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", "-ar", "44100", "-ac", "1",
+       "-c:a", "libmp3lame", "-q:a", "2", str(out_mp3))
+    tmp.unlink()
+
+
+# ---------------- озвучка ----------------
+
+def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
+    import numpy as np
+    import soundfile as sf
+    import torch
+    from qwen_tts import Qwen3TTSModel
+
+    t0 = time.time()
+    P = rj(plan_path, {})
+    i, n = (int(x) for x in shard.split("/"))
+    items = [x for x in P.get("todo", []) if int(x["key"][:8], 16) % n == i]
+    out = Path(out_dir).resolve()
+    (out / "q").mkdir(parents=True, exist_ok=True)
+    vd = Path(voice_dir)
+    items = [x for x in items if (vd / "v" / f"{x['key']}.mp3").exists() and md5(vd / "v" / f"{x['key']}.mp3") == x["base_md5"]]
+    print(f"часть {i}/{n}: фраз {len(items)}", flush=True)
+    if not items:
+        wj(out / "sel.json", {})
+        return
+    ref_text = rj(HERE / "ref.json", {})["text"]
+    torch.set_num_threads(os.cpu_count() or 4)
+    m = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
+    prompt0 = m.create_voice_clone_prompt(ref_audio=str(HERE / "ref.wav"), ref_text=ref_text)
+    a_ref, sr_ref = sf.read(str(HERE / "ref.wav"))
+    print(f"модель за {time.time() - t0:.0f} с", flush=True)
+
+    def say(text, prompt, seed, path):
+        torch.manual_seed(seed)
+        np.random.seed(seed % (2 ** 32))
+        wavs, sr = m.generate_voice_clone(text=text, language="Russian", voice_clone_prompt=prompt)
+        sf.write(str(path), np.asarray(wavs[0], dtype=np.float32), sr)
+
+    def to_chk(wav, mp3):
+        ff("-i", str(wav), "-af", TRIM + ",loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-ac", "1",
+           "-c:a", "libmp3lame", "-q:a", "2", str(mp3))
+
+    def run_pass(tag, todo, ntakes, prompt_of):
+        """Дубли для списка фраз → проверка → {ключ: [(имя, результат)]}"""
+        d = out / f"chk_{tag}"
+        (d / "v").mkdir(parents=True, exist_ok=True)
+        (out / "raw").mkdir(exist_ok=True)
+        idx = {}
+        for x in todo:
+            k = x["key"]
+            if max_minutes and time.time() - t0 > max_minutes * 60:
+                print("! время вышло — остальное в следующий раз", flush=True)
+                break
+            shutil.copyfile(vd / "v" / f"{k}.mp3", d / "v" / f"{k}__base.mp3")
+            idx[f"{k}__base"] = {"t": x["q"], "m": x["m"]}
+            pr = prompt_of(x)
+            for j in range(ntakes):
+                name = f"{k}__{tag}{j}"
+                seed = int(k[:8], 16) % 100000 * 10 + j + (500 if tag == "c" else 0)
+                try:
+                    say(x["q"], pr, seed, out / "raw" / f"{name}.wav")
+                    to_chk(out / "raw" / f"{name}.wav", d / "v" / f"{name}.mp3")
+                    idx[name] = {"t": x["q"], "m": x["m"]}
+                except Exception:
+                    traceback.print_exc()
+            print(f"  {tag} {k} {time.time() - t0:.0f} с", flush=True)
+        res = check(d, idx) if idx else {}
+        return res
+
+    def decide(todo, res, tag, ntakes, dec):
+        left = []
+        for x in todo:
+            k = x["key"]
+            b = res.get(f"{k}__base")
+            if b is None and f"{k}__base" not in res and not any(f"{k}__{tag}{j}" in res for j in range(ntakes)):
+                continue                                   # не дошли (время)
+            good, why = [], []
+            for j in range(ntakes):
+                r = res.get(f"{k}__{tag}{j}")
+                w = judge(r, b, (r or {}).get("sim_ref"))
+                if w is None:
+                    good.append((r.get("utmos") or 0, j, r))
+                else:
+                    why.append(f"{tag}{j}: {w}")
+            dec[k] = {"base_md5": x["base_md5"], "base_heard": (b or {}).get("heard"), "base_utmos": (b or {}).get("utmos"),
+                      "why": dec.get(k, {}).get("why", []) + why}
+            if good:
+                good.sort(key=lambda g: -g[0])
+                u, j, r = good[0]
+                dec[k].update({"use": "q", "pass": 1 if tag == "a" else 2, "take": f"{tag}{j}", "utmos": u,
+                               "sim": r.get("sim_ref"), "heard": r.get("heard")})
+            else:
+                dec[k]["use"] = "base"
+                left.append(x)
+        return left
+
+    dec = {}
+    res1 = run_pass("a", items, T1, lambda x: prompt0)
+    left = decide(items, res1, "a", T1, dec)
+    print(f"первый заход: годных {sum(1 for v in dec.values() if v['use'] == 'q')} из {len(dec)}", flush=True)
+
+    def ctx_prompt(x):
+        w = out / "raw" / f"{x['key']}__basectx.wav"
+        ff("-i", str(vd / "v" / f"{x['key']}.mp3"), "-ac", "1", "-ar", str(sr_ref), str(w))
+        a1, _ = sf.read(str(w))
+        sf.write(str(out / "raw" / "ctx.wav"), np.concatenate([a_ref, np.zeros(int(.3 * sr_ref)), a1]), sr_ref)
+        return m.create_voice_clone_prompt(ref_audio=str(out / "raw" / "ctx.wav"), ref_text=ref_text + " " + x["q"])
+
+    if left:
+        res2 = run_pass("c", left, T2, ctx_prompt)
+        decide(left, res2, "c", T2, dec)
+    for k, v in dec.items():
+        if v.get("use") == "q":
+            final_mp3(out / "raw" / f"{k}__{v['take']}.wav", vd / "v" / f"{k}.mp3", out / "q" / f"{k}.mp3")
+    wj(out / "sel.json", dec)
+    nq = sum(1 for v in dec.values() if v.get("use") == "q")
+    print(f"часть {i}/{n}: Qwen {nq}, нынешний голос {len(dec) - nq}, не дошли {len(items) - len(dec)}, {time.time() - t0:.0f} с")
+    shutil.rmtree(out / "raw", ignore_errors=True)
+
+
+# ---------------- выкладка ----------------
+
+def publish(voice_dir, parts):
+    vd = Path(voice_dir)
+    qj = rj(vd / "qwen.json", {})
+    index = rj(vd / "index.json", {})
+    (vd / "b").mkdir(exist_ok=True)
+    put = kept = skip = 0
+    for part in parts:
+        for sp in Path(part).glob("**/sel.json"):
+            sel = rj(sp, {})
+            for k, d in sel.items():
+                v = vd / "v" / f"{k}.mp3"
+                if not v.exists() or md5(v) != d.get("base_md5"):
+                    skip += 1                      # нынешнюю фразу за это время переозвучили — пройдёт в следующий раз
+                    continue
+                e = {"ver": QVER, "use": d.get("use"), "made": time.strftime("%F"),
+                     **{f: d.get(f) for f in ("pass", "take", "utmos", "sim", "heard", "base_heard", "base_utmos")}}
+                if d.get("why"):
+                    e["why"] = d["why"][:8]
+                if d.get("use") == "q":
+                    q = sp.parent / "q" / f"{k}.mp3"
+                    if not q.exists() or q.stat().st_size < 2000:
+                        skip += 1
+                        continue
+                    shutil.copyfile(v, vd / "b" / f"{k}.mp3")
+                    shutil.copyfile(q, v)
+                    e["b_md5"] = d["base_md5"]
+                    if k in index:
+                        index[k]["eng"] = "qwen"
+                    put += 1
+                else:
+                    kept += 1
+                    if k in index:
+                        index[k].pop("eng", None)
+                e["v_md5"] = md5(v)
+                qj[k] = e
+    # убрать записи о фразах, которых больше нет, и лишние исходники
+    qj = {k: e for k, e in qj.items() if (vd / "v" / f"{k}.mp3").exists()}
+    for f in (vd / "b").glob("*.mp3"):
+        if qj.get(f.stem, {}).get("use") != "q":
+            f.unlink()
+    wj(vd / "qwen.json", qj)
+    wj(vd / "index.json", index)
+    nq = sum(1 for e in qj.values() if e.get("use") == "q")
+    rep = [f"## Живой голос (Qwen) — {time.strftime('%Y-%m-%d %H:%M')} UTC",
+           f"- в этот раз: Qwen {put}, оставлен нынешний голос {kept}, отложено {skip}",
+           f"- всего по основному голосу: Qwen {nq}, нынешний {len(qj) - nq}",
+           "", "### Оставлены нынешним голосом (почему)"]
+    for k, e in qj.items():
+        if e.get("use") == "base":
+            rep.append(f"- {e.get('base_heard') or k}: " + "; ".join((e.get('why') or [])[:3]))
+    old = (vd / "report.md").read_text(encoding="utf-8") if (vd / "report.md").exists() else ""
+    old = old.split("\n## Живой голос (Qwen)")[0].rstrip("\n")
+    (vd / "report.md").write_text(old + "\n\n" + "\n".join(rep) + "\n", encoding="utf-8")
+    print("\n".join(rep[:4]))
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a and a[0] == "plan":
+        plan(a[1], a[2], a[3])
+    elif a and a[0] == "gen":
+        mm = float(a[a.index("--max-minutes") + 1]) if "--max-minutes" in a else 0
+        gen(a[1], a[2], a[3], a[4], mm)
+    elif a and a[0] == "publish":
+        publish(a[1], a[2:])
+    else:
+        print(__doc__)
+        sys.exit(2)

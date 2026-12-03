@@ -1,0 +1,142 @@
+name: pochemu-qwen-farm
+# Живой голос «Почему так?» (03.12.2026, Михаил: «эту озвучку применяй»): фразы основного голоса бота, уже озвученные
+# фермой Silero (ветка pochemu-albina-voice), переозвучиваются Qwen3-TTS по образцу того же голоса — дубли, проверка,
+# второй заход; годный дубль встаёт под тот же ключ, нынешний — в b/. Подробно — qwen/qwen_farm.py.
+# Запуск: изменение request-qwen.txt (строка «shards=N» — число частей) или сам после фермы Silero.
+on:
+  workflow_call:          # сама после фермы Silero (voice-farm.yml, задание qwen)
+  workflow_dispatch:
+  push:
+    branches: [pochemu-albina]
+    paths: ['request-qwen.txt']
+permissions:
+  contents: write
+concurrency:
+  group: pochemu-qwen-farm
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      n: ${{ steps.p.outputs.n }}
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Тексты с сервера (+ extra_bank.json)
+        run: |
+          for u in http://flagball-arena.duckdns.org:8080/albina/bank.json http://89.126.192.214/albina/bank.json; do
+            curl -fsS -m 30 --retry 3 -o bank.json "$u" && python3 -c "import json;json.load(open('bank.json'))" && { echo "взял $u"; break; }
+            rm -f bank.json
+          done
+          [ -s bank.json ] || { echo "Не получил тексты с сервера"; exit 1; }
+          python3 - <<'PY'
+          import json
+          b = json.load(open('bank.json', encoding='utf-8'))
+          try:
+              extra = json.load(open('extra_bank.json', encoding='utf-8'))
+          except FileNotFoundError:
+              extra = []
+          have = {s.get('title') for s in b.get('scripts', [])}
+          b.setdefault('scripts', []).extend({'title': s['title'], 'lines': s['lines']} for s in extra
+                                             if isinstance(s, dict) and s.get('lines') and s.get('title') not in have)
+          json.dump(b, open('bank.json', 'w', encoding='utf-8'), ensure_ascii=False)
+          print('сценариев:', len(b['scripts']), '| основной голос:', (b.get('voices') or ['albina'])[0])
+          PY
+      - name: План
+        id: p
+        run: |
+          mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
+          export QWEN_LIMIT=$(grep -oP '^limit=\K\d+' request-qwen.txt 2>/dev/null || true)   # проба: первые N фраз
+          python qwen/qwen_farm.py plan voice bank.json plan.json
+          N=$(python3 -c "import json;print(len(json.load(open('plan.json'))['todo']))")
+          K=$(grep -oP '^shards=\K\d+' request-qwen.txt 2>/dev/null || true)
+          [ -n "$K" ] || K=$(( (N + 19) / 20 )); [ "$K" -gt 18 ] && K=18; [ "$K" -lt 1 ] && K=1
+          echo "n=$N" >> $GITHUB_OUTPUT
+          echo "shards=$(python3 -c "import json;print(json.dumps(list(range($K))))")" >> $GITHUB_OUTPUT
+          echo "K=$K" > k.txt; echo "фраз $N, частей $K"
+      - uses: actions/upload-artifact@v4
+        with: {name: qplan, path: 'plan.json', retention-days: 3}
+      - uses: actions/upload-artifact@v4
+        with: {name: qk, path: 'k.txt', retention-days: 3}
+  gen:
+    needs: plan
+    if: needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/pip, key: pochemu-qwen-pip-v1}
+      - uses: actions/download-artifact@v4
+        with: {name: qplan}
+      - uses: actions/download-artifact@v4
+        with: {name: qk}
+      - name: Озвучка нынешним голосом (ветка pochemu-albina-voice)
+        run: |
+          mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
+          ls voice/v | wc -l
+      - name: Qwen и проверка (отдельные окружения)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile numpy
+          pip install -q qwen-tts || pip install -q git+https://github.com/QwenLM/Qwen3-TTS.git
+          python -m venv /opt/chk
+          /opt/chk/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /opt/chk/bin/pip install -q numpy soundfile transformers phonemizer praat-parselmouth ruaccent matplotlib faster-whisper speechbrain
+      - name: Озвучка (часть ${{ matrix.shard }})
+        env:
+          QWEN_CHK_PY: /opt/chk/bin/python
+        run: |
+          . ./k.txt
+          python qwen/qwen_farm.py gen plan.json ${{ matrix.shard }}/$K voice part --max-minutes 270
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'qpart-${{ matrix.shard }}', path: 'part/sel.json', retention-days: 3, if-no-files-found: ignore}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'qaudio-${{ matrix.shard }}', path: 'part/q', retention-days: 3, if-no-files-found: ignore}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'qcheck-${{ matrix.shard }}', path: 'part/chk_*/check.json', retention-days: 7, if-no-files-found: ignore}
+  publish:
+    needs: [plan, gen]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'qpart-*', path: parts}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'qaudio-*', path: audio}
+      - name: Выложить в ветку pochemu-albina-voice
+        run: |
+          # части: parts/qpart-N/sel.json + audio/qaudio-N/*.mp3 → part/N/{sel.json,q/}
+          for d in parts/qpart-*; do n=${d##*-}; mkdir -p part/$n/q; cp $d/sel.json part/$n/; cp audio/qaudio-$n/*.mp3 part/$n/q/ 2>/dev/null || true; done
+          mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
+          python qwen/qwen_farm.py publish voice part/*
+          cd voice && rm -rf .git && git init -q -b pochemu-albina-voice
+          git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
+          printf '# Готовая озвучка «Почему так?»\nДелается автоматически из ветки pochemu-albina (farm.py — нынешний голос, qwen/qwen_farm.py — живой голос Qwen). Руками не менять.\nv/ — то, что берёт бот; b/ — нынешний голос там, где встал Qwen; qwen.json — решения по каждой фразе.\n' > README.md
+          git add -A && git commit -qm "Озвучка: живой голос $(date -u '+%F %T')"
+          # «dry» в request-qwen.txt — проба: в отдельную ветку, бот её не видит
+          B=pochemu-albina-voice; grep -qi '^dry' ../request-qwen.txt && B=pochemu-qwen-test
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:$B
+          echo "выложено в $B"
+      - name: Отчёт
+        if: always()
+        run: |
+          mkdir -p result && cp voice/report.md result/qwen.md 2>/dev/null || true
+          git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
+          git add result/qwen.md 2>/dev/null && git commit -qm "qwen farm report" || echo nothing
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

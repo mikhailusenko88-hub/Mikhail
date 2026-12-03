@@ -101,6 +101,22 @@ jobs:
           if grep -qi force request-farm.txt; then echo "force — озвучиваю всё заново"; ls prev | wc -l; exit 0; fi
           if git fetch -q --depth 1 origin pochemu-albina-voice 2>/dev/null; then git --work-tree=prev checkout FETCH_HEAD -- . 2>/dev/null || true; git reset -q; fi
           ls prev/v 2>/dev/null | wc -l
+      - name: "Переозвучить заново отдельные фразы (строки «redo: фраза» в request-farm.txt — например, после правки albina_fix.json)"
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, '.'); os.environ['ALBINA_NO_GH'] = '1'
+          import albina
+          b = json.load(open('bank.json', encoding='utf-8'))
+          redo = [l.split(':', 1)[1].strip() for l in open('request-farm.txt', encoding='utf-8') if l.lower().startswith('redo:')]
+          n = 0
+          for t in redo:
+              for v in b.get('voices') or ['albina']:
+                  f = f"prev/v/{albina.cache_key(t, v)}.mp3"
+                  if os.path.exists(f):
+                      os.remove(f); n += 1
+          print('заново:', len(redo), 'фраз,', n, 'файлов')
+          PY
       - name: Озвучка (часть ${{ matrix.shard }} из 6)
         run: ALBINA_NO_GH=1 python farm.py bank.json part --prev prev --shard ${{ matrix.shard }}/6 --max-minutes 95
       - uses: actions/upload-artifact@v4
@@ -136,3 +152,8 @@ jobs:
           git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
           git add result/farm.md 2>/dev/null && git commit -qm "albina farm report" || echo nothing
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+  qwen:
+    # 03.12.2026: после нынешнего голоса — живой голос Qwen для основного голоса бота (qwen-farm.yml)
+    needs: publish
+    if: needs.publish.result == 'success'
+    uses: ./.github/workflows/qwen-farm.yml
