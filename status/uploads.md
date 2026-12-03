@@ -81,3 +81,4 @@
 | 2026-12-02 | 1 | mass_cars №22 | Cobalt | https://youtube.com/shorts/TWvYd_GgzZM | public |
 | 2026-12-02 | 2 | mass_map №1 | Olmaliq | https://youtube.com/shorts/EMuN4EoSZUw | public |
 | 2026-12-02 | 3 | mass_cars №23 | Captiva | https://youtube.com/shorts/CRHa3o_RPrs | public |
+| 2026-12-03 | 1 | mass_cars №24 | Equinox | https://youtube.com/shorts/qXIeyplj4dI | public |

@@ -1826,6 +1826,16 @@
    "link": "https://youtube.com/shorts/CRHa3o_RPrs",
    "title": "1000 ta shar! Mercedes, BYD Chazor, Isuzu… Qaysi mashina yutadi? Какая машина победит? №23 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 24,
+   "final": false,
+   "link": "https://youtube.com/shorts/qXIeyplj4dI",
+   "title": "1000 ta shar! Niva, Hyundai Sonata… Qaysi mashina yutadi? Какая машина победит? №24 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1836,21 +1846,21 @@
  ],
  "mass": {
   "cars": {
-   "no": 23,
+   "no": 24,
    "cnt": {
     "Malibu": 9,
     "Damas": 10,
     "Onix": 10,
-    "Kia K5": 9,
+    "Kia K5": 10,
     "Gentra": 23,
-    "Nexia": 22,
-    "BYD Song": 9,
+    "Nexia": 23,
+    "BYD Song": 10,
     "Cobalt": 22,
     "Matiz": 9,
-    "Lacetti": 9,
-    "Equinox": 9,
+    "Lacetti": 10,
+    "Equinox": 10,
     "Labo": 10,
-    "Spark": 9,
+    "Spark": 10,
     "Tahoe": 9,
     "Jiguli": 10,
     "Captiva": 10,
@@ -1861,7 +1871,11 @@
     "Isuzu": 1,
     "Zeekr": 1,
     "BYD Chazor": 1,
-    "Mercedes": 1
+    "Mercedes": 1,
+    "Moskvich": 1,
+    "Hyundai Sonata": 1,
+    "Niva": 1,
+    "Haval Jolion": 1
    },
    "results": [
     {
@@ -2162,6 +2176,19 @@
      ],
      "in_cup": 389,
      "link": "https://youtube.com/shorts/CRHa3o_RPrs"
+    },
+    {
+     "no": 24,
+     "date": "2026-12-03",
+     "slot": 1,
+     "winner": "Equinox",
+     "top3": [
+      "Equinox",
+      "Nexia",
+      "Moskvich"
+     ],
+     "in_cup": 366,
+     "link": "https://youtube.com/shorts/qXIeyplj4dI"
     }
    ]
   },
