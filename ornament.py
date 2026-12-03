@@ -362,9 +362,9 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
              {"Base Color": (0.93, 0.92, 0.90, 1), "Metallic": 0.0, "Roughness": 0.4}),
     "silver": ({"Base Color": (0.85, 0.87, 0.92, 1), "Metallic": 1.0, "Roughness": 0.08},
                {"Base Color": (0.05, 0.20, 0.75, 1), "Metallic": 0.3, "Roughness": 0.3}),
-    "pink": ({"Base Color": (0.85, 0.06, 0.35, 1), "Metallic": 0.5, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+    "pink": ({"Base Color": (0.95, 0.32, 0.52, 1), "Metallic": 0.3, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
              {"Base Color": (0.95, 0.93, 0.92, 1), "Metallic": 0.0, "Roughness": 0.4}),
-    "mint": ({"Base Color": (0.10, 0.62, 0.42, 1), "Metallic": 0.4, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+    "mint": ({"Base Color": (0.16, 0.68, 0.50, 1), "Metallic": 0.3, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
              {"Base Color": (0.95, 0.93, 0.92, 1), "Metallic": 0.0, "Roughness": 0.4}),
 }
 SWP = []                                         # узлы «волны» во всех материалах — значение ставится на каждый кадр
