@@ -75,9 +75,16 @@ def flat(url, extra=()):
     except Exception: return []
 def ep_num(title):
     t = title or ''
-    m = re.search(r'(\d+)\s*[-]?\s*сери', t, re.I) or re.search(r'сери[яи]\s*[№#:]?\s*(\d+)', t, re.I)
+    m = re.search(r'(\d+)\s*[-]?\s*сери(?!й)', t, re.I) or re.search(r'сери[яи]\s*[№#:]?\s*(\d+)', t, re.I)
     m = m or re.search(r'\bepisode\s*[№#:]?\s*(\d+)', t, re.I)   # 02.12.2026: запас, если YouTube отдал английское название
     return int(m.group(1)) if m else None
+# 03.12.2026: сборник «5 серий подряд!…» (25+ мин) читался как «5 серия» — ролики 02.12 подписаны чужой серией.
+# Сборники не режем: по словам в названии и по длине (серия ~5 мин, сборник 20+).
+def sbornik(t, d):
+    tl = (t or '').lower()
+    return ('все серии' in tl or 'сборник' in tl or 'подряд' in tl or bool(re.search(r'\d+\s*серий\b', tl))
+            or bool(d and d > 1200))
+SBORNIK = {}
 STOP = set('кот барсик мультик мультфильм для детей серия серии новая часть и в на с о the a'.split())
 def toks(t):
     t = re.sub(r'[\U0001F000-\U0001FFFF☀-➿⬀-⯿️]', ' ', (t or '').lower())
@@ -97,7 +104,7 @@ episodes = []
 for e in flat(YT_CHANNEL, YT_LANG):
     t = e.get('title') or ''; d = e.get('duration') or 0
     if not e.get('id') or (d and d < 70): continue
-    if 'все серии' in t.lower() or 'сборник' in t.lower(): continue
+    if sbornik(t, d): SBORNIK[e['id']] = t; continue
     episodes.append({'id': e['id'], 'title': t, 'url': 'https://www.youtube.com/watch?v=' + e['id'], 'src': 'youtube', 'num': ep_num(t), 'rutube': None, 'rtitle': None, 'dur': d})
 P('youtube серий:', len(episodes))
 _lat = [e['title'] for e in episodes if not re.search('[а-яё]', e['title'], re.I)]
@@ -106,7 +113,7 @@ rt = []
 for e in flat(RUTUBE_CHANNEL):
     t = e.get('title') or ''; d = e.get('duration') or 0
     if not e.get('id') or (d and d < 70): continue
-    if 'все серии' in t.lower() or 'сборник' in t.lower(): continue
+    if sbornik(t, d): continue
     rt.append({'id': e['id'], 'title': t, 'url': f"https://rutube.ru/video/{e['id']}/", 'src': 'rutube', 'num': ep_num(t), 'rutube': f"https://rutube.ru/video/{e['id']}/", 'rtitle': t, 'dur': d})
 P('rutube серий:', len(rt))
 # одна и та же серия на YouTube и Rutube: сначала по длительности (совпадает до 1–2 сек), потом по названию.
@@ -141,13 +148,15 @@ def _hook_of(it): return (it.get('title') or '').split(' 🐱')[0]
 _by_id = {e['id']: e for e in episodes if e['src'] == 'youtube'}
 _bad = []
 for it in feed['items']:
+    if it.get('ep') in SBORNIK and it.get('yt_url'):
+        _bad.append((it, {'title': SBORNIK[it['ep']]}, 'сборника')); continue
     e = _by_id.get(it.get('ep'))
     if not e or not it.get('yt_url') or it.get('ep_num') is None: continue
     n_yt = ep_num(e['title'])
     if n_yt is not None and abs(n_yt - it['ep_num']) > 2 and not same(e.get('rtitle') or e['title'], _hook_of(it)):
         _bad.append((it, e, n_yt))
 for it, e, n_yt in _bad:
-    P('!! ролик', it['file'], 'подписан', it['ep_num'], 'серия, а нарезан из', n_yt, 'серии (' + e['title'][:50] + ') — убираю')
+    P('!! ролик', it['file'], 'подписан', it['ep_num'], 'серия, а нарезан из', f'{n_yt} серии' if isinstance(n_yt, int) else n_yt, '(' + e['title'][:50] + ') — убираю')
     for n in (it['file'], it['file'][:-4] + '.jpg'):
         if os.path.exists(os.path.join(OUT, n)): os.remove(os.path.join(OUT, n))
     st_ = state['episodes'].get(it['ep'])
