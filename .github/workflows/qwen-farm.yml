@@ -86,7 +86,7 @@ jobs:
       - name: Qwen и проверка (отдельные окружения)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu   # 03.12: иначе qwen-tts тянет torchaudio под CUDA
           pip install -q soundfile numpy
           pip install -q qwen-tts || pip install -q git+https://github.com/QwenLM/Qwen3-TTS.git
           python -m venv /opt/chk
@@ -122,6 +122,7 @@ jobs:
       - name: Выложить в ветку pochemu-albina-voice
         run: |
           # части: parts/qpart-N/sel.json + audio/qaudio-N/*.mp3 → part/N/{sel.json,q/}
+          ls -d parts/qpart-* >/dev/null 2>&1 || { echo "частей нет — нечего выкладывать"; exit 0; }
           for d in parts/qpart-*; do n=${d##*-}; mkdir -p part/$n/q; cp $d/sel.json part/$n/; cp audio/qaudio-$n/*.mp3 part/$n/q/ 2>/dev/null || true; done
           mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
           python qwen/qwen_farm.py publish voice part/*
