@@ -98,10 +98,13 @@ def plan(voice_dir, bank_path, out_path):
             done += 1
             continue
         e = qj.get(k)
-        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v):
+        lost_q = e and e.get("use") == "q" and (e.get("base_heard") or "").rstrip().endswith("?") \
+            and not (e.get("heard") or "").rstrip().endswith("?")      # решено до правила о вопросе — пройти заново
+        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v) and not lost_q:
             done += 1
             continue
-        todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v)})
+        todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v),
+                     "base_file": "b" if lost_q and (vd / "b" / f"{k}.mp3").exists() else "v"})
     lim = int(os.environ.get("QWEN_LIMIT") or 0)          # проба: только первые N фраз
     if lim:
         todo = todo[:lim]
@@ -149,6 +152,8 @@ def judge(r, b, sim):
     st = smis(r) - smis(b)
     if st:
         return "ударение: " + ", ".join(sorted(st))
+    if (b.get("heard") or "").rstrip().endswith("?") and not (r.get("heard") or "").rstrip().endswith("?"):
+        return "нет вопроса в голосе"                       # 03.12: «А ты это знал?» вышло утверждением
     d, db = r.get("dur") or 0, b.get("dur") or 0
     if db and (d > 1.6 * db + 0.4 or d < 0.6 * db):
         return f"длина {d:.1f} с против {db:.1f} с"
@@ -246,6 +251,9 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
     vd = Path(voice_dir)
     items = [x for x in items if (vd / "v" / f"{x['key']}.mp3").exists() and md5(vd / "v" / f"{x['key']}.mp3") == x["base_md5"]]
     print(f"часть {i}/{n}: фраз {len(items)}", flush=True)
+
+    def bfile(x):                       # нынешний голос: обычно v/, а если фразу проходят заново после Qwen — b/
+        return vd / x.get("base_file", "v") / f"{x['key']}.mp3"
     if not items:
         wj(out / "sel.json", {})
         return
@@ -277,7 +285,7 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
             if max_minutes and time.time() - t0 > max_minutes * 60:
                 print("! время вышло — остальное в следующий раз", flush=True)
                 break
-            shutil.copyfile(vd / "v" / f"{k}.mp3", d / "v" / f"{k}__base.mp3")
+            shutil.copyfile(bfile(x), d / "v" / f"{k}__base.mp3")
             idx[f"{k}__base"] = {"t": x["q"], "m": x["m"]}
             pr = prompt_of(x)
             for j in range(ntakes):
@@ -308,7 +316,7 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
                     good.append((r.get("utmos") or 0, j, r))
                 else:
                     why.append(f"{tag}{j}: {w}")
-            dec[k] = {"base_md5": x["base_md5"], "base_heard": (b or {}).get("heard"), "base_utmos": (b or {}).get("utmos"),
+            dec[k] = {"base_md5": x["base_md5"], "base_file": x.get("base_file", "v"), "base_heard": (b or {}).get("heard"), "base_utmos": (b or {}).get("utmos"),
                       "why": dec.get(k, {}).get("why", []) + why}
             if good:
                 good.sort(key=lambda g: -g[0])
@@ -327,7 +335,7 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
 
     def ctx_prompt(x):
         w = out / "raw" / f"{x['key']}__basectx.wav"
-        ff("-i", str(vd / "v" / f"{x['key']}.mp3"), "-ac", "1", "-ar", str(sr_ref), str(w))
+        ff("-i", str(bfile(x)), "-ac", "1", "-ar", str(sr_ref), str(w))
         a1, _ = sf.read(str(w))
         sf.write(str(out / "raw" / "ctx.wav"), np.concatenate([a_ref, np.zeros(int(.3 * sr_ref)), a1]), sr_ref)
         return m.create_voice_clone_prompt(ref_audio=str(out / "raw" / "ctx.wav"), ref_text=ref_text + " " + x["q"])
@@ -337,7 +345,7 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
         decide(left, res2, "c", T2, dec)
     for k, v in dec.items():
         if v.get("use") == "q":
-            final_mp3(out / "raw" / f"{k}__{v['take']}.wav", vd / "v" / f"{k}.mp3", out / "q" / f"{k}.mp3")
+            final_mp3(out / "raw" / f"{k}__{v['take']}.wav", bfile(next(x for x in items if x["key"] == k)), out / "q" / f"{k}.mp3")
     wj(out / "sel.json", dec)
     nq = sum(1 for v in dec.values() if v.get("use") == "q")
     print(f"часть {i}/{n}: Qwen {nq}, нынешний голос {len(dec) - nq}, не дошли {len(items) - len(dec)}, {time.time() - t0:.0f} с")
@@ -364,19 +372,23 @@ def publish(voice_dir, parts):
                      **{f: d.get(f) for f in ("pass", "take", "utmos", "sim", "heard", "base_heard", "base_utmos")}}
                 if d.get("why"):
                     e["why"] = d["why"][:8]
+                inb = d.get("base_file") == "b" and (vd / "b" / f"{k}.mp3").exists()   # нынешний голос уже в b/
                 if d.get("use") == "q":
                     q = sp.parent / "q" / f"{k}.mp3"
                     if not q.exists() or q.stat().st_size < 2000:
                         skip += 1
                         continue
-                    shutil.copyfile(v, vd / "b" / f"{k}.mp3")
+                    if not inb:
+                        shutil.copyfile(v, vd / "b" / f"{k}.mp3")
                     shutil.copyfile(q, v)
-                    e["b_md5"] = d["base_md5"]
+                    e["b_md5"] = md5(vd / "b" / f"{k}.mp3")
                     if k in index:
                         index[k]["eng"] = "qwen"
                     put += 1
                 else:
                     kept += 1
+                    if inb:
+                        shutil.copyfile(vd / "b" / f"{k}.mp3", v)            # вернуть нынешний голос
                     if k in index:
                         index[k].pop("eng", None)
                 e["v_md5"] = md5(v)
