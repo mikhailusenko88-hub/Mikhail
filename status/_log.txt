@@ -1,77 +1,41 @@
-2026-12-02 14:12 UTC
-200 https://www.youtube.com/results?search_query=%D1%81%D0%BC%D0%B5%D1%88%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0
-200 https://www.youtube.com/@uviwworldminecraft
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCxSXPuVyr0OSjjuGcsHUSkQ
-200 https://www.youtube.com/@humoramba
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCIJItrfRJkwMitRWuYrvvPA
-200 https://www.youtube.com/@MALSSSmals
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCmbyYadvz5ucZLPr7SvCcPA
-200 https://www.youtube.com/@%D0%A7%D0%B0%D1%82%D0%B8%D0%BA_19
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCXaPG0XCnmAq-TrZhx0Zs-Q
-200 https://www.youtube.com/@%D0%9F%D0%B8%D1%86%D1%86%D0%B04%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5%D0%A1%D1%8B%D0%BD%D0%B0
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC1tYYbB2QiOMhSfRBa0VPNg
-200 https://www.youtube.com/@%D0%A4%D1%83%D1%84%D1%83%D0%BD%D0%B4%D0%B8%D0%B9
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCMe5w500k7AFj78tOfvMjjA
-200 https://www.youtube.com/@chayku_pod_chayok
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCVquE_2vWHO8NZGTTuf9p6A
-200 https://www.youtube.com/@elenaraytman
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCBqUi9mvN_jex4hlpgDP4Ow
-200 https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D0%BC%D1%83%D0%B6%D0%B0%20%D0%B8%20%D0%B6%D0%B5%D0%BD%D1%8B
-200 https://www.youtube.com/@mirperepiska_official
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCh6gCeSLE6_osGresD3JiuA
-200 https://www.youtube.com/@XIXIPEREPISKI
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC96Ttb0isRSOo4WTlK3996Q
-200 https://www.youtube.com/@DozaSmeh
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCU2ErVsmczg8KRzaBrZOiZg
-200 https://www.youtube.com/@tvoya.gossip_girl
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC7FHVdaq5j6zEgZok_J34tA
-200 https://www.youtube.com/@tokparty
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCKliBY0uJBj1ZEEzj5flxdQ
-200 https://www.youtube.com/@MadamhanaJan
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCtD6FqGWMOQ6uTHNS8JHpkw
-200 https://www.youtube.com/@DrMoro1
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJ8fpPz9NKVrfF9r8UzqKrQ
-200 https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20shorts&sp=EgIIBA%3D%3D
-ERR oembed SGHDdpNRM3o HTTP Error 401: Unauthorized
-200 https://www.youtube.com/@lichkagorit
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCbiUQSBlx72jpbS_wBWItaw
-200 https://www.youtube.com/@premialochka
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJaFKxz7CdutkJb1wPmHW8g
-200 https://www.youtube.com/@barbitalik
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCDjOrIoqgn4-WCDgE4bo22g
-200 https://www.youtube.com/@perepiska_mem
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC_nNjDVhiqP_ZR7Xidu2SuA
-200 https://www.youtube.com/@%D0%9A%D0%B0%D0%B9%D1%84%D0%B0%D1%80%D0%B8%D0%BA%D0%BA%D0%B5%D0%B1%D0%B0-%D0%B94%D1%8B
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC9o7wQ6NAet4ux4SksxNHnA
-200 https://www.youtube.com/@perepiska.dnya4
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC18CmE_gk0GGMYvEtSfagjA
-200 https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D0%BC%D0%B0%D0%BC%D0%BE%D0%B9
-200 https://www.youtube.com/@Uncle-b7x
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCGgFfeIoadZPJRbtHoErF2g
-200 https://www.youtube.com/@%D0%9B%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B8
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCt7quu85bVaUW7ZzatrorxQ
-200 https://www.youtube.com/@perepiski_rozi
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJh2HG8Ufd93HOC0U00NzFQ
-200 https://www.youtube.com/@Playing703
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCBNXdp5yoUgL04f_GZcMtmg
-200 https://www.youtube.com/@papkasteam
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UClLK2TcDSXUlTr7n7C5-qIw
-200 https://www.youtube.com/@mama.perepiska
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCOlKfqxzaC-3HLu1o3SbDPA
-200 https://www.youtube.com/@%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%D0%BA%D0%B0%D1%82%D0%B8%D0%B8%D0%B3%D0%B0%D1%87%D0%B0
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCrsDbRO8fc6iVH_G37aWubw
-200 https://www.youtube.com/@Lizusha_A54321
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCmKEj1kXqbZRZAZaNwn1z_A
-200 https://www.youtube.com/results?search_query=%D0%B0%D0%BD%D0%B5%D0%BA%D0%B4%D0%BE%D1%82%20%D0%BC%D1%83%D0%B6%20%D0%B6%D0%B5%D0%BD%D0%B0&sp=CAM%3D
-200 https://www.youtube.com/@%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%BE%D0%B2-%D0%B47%D0%B1
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCt5l8OMdHZ1yOkhkFHZVOeg
-200 https://www.youtube.com/@tnt4ru
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCrkrnnWWPgS6Ws7dQWkVPLg
-200 https://www.youtube.com/@eugeneender
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCpnEtok455xkYnxWxbwjH6A
-200 https://www.youtube.com/@garik_anekdoti
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC8_U0juXJMPvWm3k6QmK3zA
-200 https://www.youtube.com/@anekdotyotadoya
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCwgXH0dz8d8SiYeMLg9WtIw
-200 https://www.youtube.com/@DenysJoke
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCIBQF-PyFztsqvYIfsgXIOg
+2026-12-03 07:37 UTC
+200 https://www.youtube.com/@TheHandwriting_of_Silence
+200 avatar TheHandwriting_of_Silence
+200 banner TheHandwriting_of_Silence
+200 https://www.youtube.com/@TheHandwriting_of_Silence/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCkt1JJZzMwZRW7ojZzOyswg
+200 https://www.youtube.com/@LivingLinesTV
+200 avatar LivingLinesTV
+200 banner LivingLinesTV
+200 https://www.youtube.com/@LivingLinesTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuufuU5RCswqp9N1HE0NZlw
+200 https://www.youtube.com/@bilesin_be_kz
+200 avatar bilesin_be_kz
+200 banner bilesin_be_kz
+200 https://www.youtube.com/@bilesin_be_kz/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCN5T4AgjFCPUOETZpzTKA8g
+200 https://www.youtube.com/@pochemu_tak_fakty
+200 avatar pochemu_tak_fakty
+200 banner pochemu_tak_fakty
+200 https://www.youtube.com/@pochemu_tak_fakty/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
+200 https://www.youtube.com/@FlagballArenaTV
+200 avatar FlagballArenaTV
+200 banner FlagballArenaTV
+200 https://www.youtube.com/@FlagballArenaTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
+200 https://www.youtube.com/@kimyutadi_uz
+200 avatar kimyutadi_uz
+200 banner kimyutadi_uz
+200 https://www.youtube.com/@kimyutadi_uz/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC93S31Qkgoz4cFgKBzz-mLA
+200 https://www.youtube.com/@cartoon_friend3
+200 avatar cartoon_friend3
+200 banner cartoon_friend3
+200 https://www.youtube.com/@cartoon_friend3/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
