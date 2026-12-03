@@ -94,13 +94,13 @@ jobs:
           for a in "$@"; do case $a in seed=*) SEED=${a#seed=};; steps=*) STEPS=${a#steps=};; *) S="$S $a";; esac; done
           PROMPT=$(python3 -c "import json;print(json.load(open('risovka/prompts.json'))['$NAME'])")
           MODE=""; grep -q "img2img" sdhelp.txt && MODE="-M img2img"
-          python3 -c "from PIL import Image; Image.open('risovka/in/$NAME.jpg').convert('RGB').resize((1024,576)).save('in.png')"
+          cp risovka/in/$NAME.jpg in.jpg   # уже 1024×576
           mkdir -p risovka/out
           for st in $S; do
             T0=$(date +%s)
             $SD $MODE --diffusion-model $(ls m/flux.*) --vae $(ls m/vae.*) --clip_l $(ls m/clip.*) --t5xxl $(ls m/t5.*) \
               -p "$PROMPT" --cfg-scale 1.0 --sampling-method euler --steps $STEPS -W 1024 -H 576 \
-              -i in.png --strength $st --seed $SEED -t 4 -o risovka/out/${NAME}_${st}_${SEED}.png 2>&1 | tail -15
+              -i in.jpg --strength $st --seed $SEED -t 4 -o risovka/out/${NAME}_${st}_${SEED}.png 2>&1 | tail -15
             echo "сила $st: $(( $(date +%s) - T0 )) с"
           done
           ls -la risovka/out
