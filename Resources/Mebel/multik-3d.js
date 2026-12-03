@@ -1075,6 +1075,7 @@ function applyPose(rig, st, T) {
       else { const k = Math.sin(clamp(ap, 0, 1) * Math.PI); L_.x = R_.x = -1.35; L_.z = R_.z = .55 - k * .7; pitch = .12; }
       break; }
     case 'scratch': R_.z = 2.5; R_.x = -.6 + Math.sin(at * 14) * .12; head.z = .2; break;
+    case 'puff': { const k = Math.sin(clamp(ap, 0, 1) * Math.PI); head.x = -.16 * k; lift = .01 * k; break; }   // выдох: мордочка чуть вверх
     case 'yawn': case 'stretch': L_.z = R_.z = 2.8 + Math.sin(at * 2) * .08; head.x = -.3; lift = .02; break;
     case 'sneeze': head.x = ap < .45 ? -.3 * ap / .45 : ap < .62 ? .45 : 0; pitch = ap > .45 && ap < .62 ? .2 : 0; break;
     case 'eat': R_.x = -2.1 + Math.max(0, Math.sin(at * 6)) * .3; R_.z = -.35; break;
@@ -1202,6 +1203,11 @@ function glyphTex(txt, color, stroke) { const k = txt + color; if (texCache[k]) 
 function bubbleTex(txt) { const k = 'b:' + txt; if (texCache[k]) return texCache[k]; const t = canvasTex(512, 256, (g) => { g.fillStyle = '#fff'; g.strokeStyle = '#2b1d16'; g.lineWidth = 10; g.beginPath(); g.ellipse(256, 110, 240, 95, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.ellipse(120, 215, 24, 18, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#2b1d16'; g.font = '800 64px -apple-system, "DejaVu Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt.slice(0, 14), 256, 112); }); texCache[k] = t; return t; }
 const spritePool = []; let spriteUsed = 0;
 function sprite(tex, x, y, z, s, op) { let sp = spritePool[spriteUsed]; if (!sp) { sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, depthWrite: false })); spritePool.push(sp); scene.add(sp); } spriteUsed++; sp.material.map = tex; sp.material.opacity = op == null ? 1 : op; sp.material.needsUpdate = true; sp.position.set(x, y, z); sp.scale.set(s * (tex.image.width / tex.image.height), s, 1); sp.visible = true; return sp; }
+function puffTex() { const k = 'puff'; if (texCache[k]) return texCache[k];   // 03.12.2026: облачко пара — мультяшное (белое, снизу голубоватое, с мягким голубым краем, видно и на снегу)
+  const t = canvasTex(128, 128, (g) => { const C = [[64, 72, 30], [38, 78, 20], [90, 78, 20], [52, 52, 21], [78, 54, 19]]; g.filter = 'blur(1.5px)';
+    g.fillStyle = 'rgba(118,150,198,.85)'; for (const [x, y, r] of C) { g.beginPath(); g.arc(x, y, r + 3.5, 0, Math.PI * 2); g.fill(); }
+    const gr = g.createLinearGradient(0, 30, 0, 104); gr.addColorStop(0, '#ffffff'); gr.addColorStop(.55, '#f2f6fc'); gr.addColorStop(1, '#bfd1ea'); g.fillStyle = gr;
+    for (const [x, y, r] of C) { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill(); } }); texCache[k] = t; return t; }
 function haloTex(c) { const k = 'halo' + c; if (texCache[k]) return texCache[k]; const t = canvasTex(128, 128, (g) => { const gr = g.createRadialGradient(64, 64, 4, 64, 64, 62); gr.addColorStop(0, c); gr.addColorStop(.35, c + 'aa'); gr.addColorStop(1, c + '00'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); }); texCache[k] = t; return t; }
 const themeCache = {}; let curTheme = null;
 function showTheme(seg, T) {
@@ -1236,6 +1242,12 @@ function fxFor(rig, st, T) {
   if (an === 'sing') for (let i = 0; i < 3; i++) { const p = (T * .6 + i / 3) % 1; sprite(glyphTex(i % 2 ? '♫' : '♪', ['#ff6fa8', '#3d8fe0', '#ffd23f'][i]), hp.x + .3 + p * .3, hp.y + .2 + p * .7, hp.z, .22 * s, Math.sin(p * Math.PI)); }
   if (an === 'think') { const [bx, by] = fitAbove(hp, s, .65, .65, .55 * s); sprite(bubbleTex(st.thinkText || '?'), bx, by, hp.z, .55 * s, ease(at / .3)); }
   if (emo === 'cry') for (const sd of [-1, 1]) { const p = (T * 1.6 + (sd > 0 ? .5 : 0)) % 1; sprite(glyphTex('💧', '#7fc8ff'), hp.x + sd * .12 * s, hp.y - .05 - p * .3, hp.z + .3 * s, .08 * s, 1 - p); }
+  if (an === 'puff' && MK3D._coldAir) {   // 03.12.2026 (серия 46): на морозе выдох виден — облачко пара изо рта вперёд (вбок, если герой лицом к нам), растёт, поднимается и тает
+    const fw = new THREE.Vector3(); rig.head.getWorldDirection(fw); fw.y = 0; if (fw.lengthSq() < 1e-4) fw.set(0, 0, 1); fw.normalize();
+    if (Math.abs(fw.x) < .45) { fw.x += (st.face < 0 ? -1 : 1) * .9; fw.normalize(); }   // лицом к зрителю — облачко уходит в сторону, лицо не закрывает
+    const p = st.act.p || 0, k0 = clamp((p - .1) / .75, 0, 1), mx = hp.x + fw.x * .34 * s, my = hp.y - .22 * s, mz = hp.z + fw.z * .34 * s + .08 * s;
+    for (let i = 0; i < 4; i++) { const q = clamp(k0 * 1.3 - i * .1, 0, 1); if (q <= 0) continue; const d = (.12 + q * 1.25) * s, wob = Math.sin(i * 2.1 + T * 2.3) * .05 * s, sz = (.1 + q * .52) * s * (1 - i * .1);
+      sprite(puffTex(), mx + fw.x * (d + sz * .45) + fw.z * wob, my + q * q * .28 * s + i * .02 * s, mz + fw.z * (d + sz * .45) - fw.x * wob + i * .01, sz, .95 * Math.sin(Math.min(1, q * 1.08) * Math.PI) * (1 - i * .14)); } }
   if (an === 'sneeze' && st.act.p > .5 && st.act.p < .85) sprite(glyphTex('✺', '#cfe8ff'), hp.x + .3 * s, hp.y - .1, hp.z + .4, .25 * s, 1 - (st.act.p - .5) / .35);
 }
 
@@ -3311,6 +3323,7 @@ MK3D.draw = function (ctx, tl, seg, t, T) {
       const s0 = g.userData.sky0, M = { zen: 'uZen', mid: 'uMid', hor: 'uHor', sunC: 'uSunC', cloudL: 'uCloudL', cloudD: 'uCloudD', cloud: 'uCloud', haze: 'uHaze', sunR: 'uSunR', moon: 'uMoon', stars: 'uStars' };
       for (const kk in M) { const n = M[kk]; if (!(n in s0)) continue; if (b[kk] == null) { if (s0[n] && s0[n].isColor) u[n].value.copy(s0[n]); else u[n].value = s0[n]; continue; } if (s0[n] && s0[n].isColor) u[n].value.copy(s0[n]).lerp(col(b[kk]), k); else u[n].value = s0[n] + (b[kk] - s0[n]) * k; }
       if (CF && CF.fog) { CF._fog0 = CF._fog0 || CF.fog.color.clone(); CF.fog.color.copy(CF._fog0).lerp(col(b.fog), k); } } }
+  MK3D._coldAir = L.type === 'winter' || (L.weather === 'snow' && !['room', 'kitchen', 'space'].includes(L.type));   // 03.12.2026: на морозе выдох виден (fxFor → puff)
   const S = global.MK._sceneState(tl, seg, t, T);
   // обнимаются: подходят вплотную по настоящей ширине (щека к щеке, но не друг в друге), лицом к зрителю и чуть друг к другу
   const hugF = {};
@@ -3383,6 +3396,8 @@ MK3D.draw = function (ctx, tl, seg, t, T) {
       sprite(haloTex(m.userData.glowC || '#ffe27a'), m.position.x, m.position.y + gy * m.scale.x, m.position.z + .12, gs * pulse * (.5 + gl * .5), (p._holder ? .95 : .8) * gl);
       if (!m.userData.alwaysGlow) for (let i = 0; i < 3; i++) { const q = (T * .5 + i / 3) % 1; sprite(glyphTex('✦', '#fff4b0'), m.position.x + Math.sin(i * 2.3 + T) * gs * .45, m.position.y + gy * m.scale.x + (q - .3) * gs * .7, m.position.z + .2, .12 * Math.max(1, m.scale.x * .5), Math.sin(q * Math.PI) * gl); } }
     if (p._fx === 'appear' && fa < 1.1) for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2, r = .2 + fa * 1.1 * Math.max(1, big * .6); sprite(glyphTex('★', '#ffd23f', '#ffffff'), m.position.x + Math.cos(a) * r, m.position.y + .3 * big + Math.sin(a) * r, m.position.z + .3, .16, 1 - fa / 1.1); }
+    if (p.type === 'teapot' && m.visible && !MK3D._studio) { const ks = m.scale.x || 1;   // 03.12.2026 (серия 46): горячий чайник — над носиком облачко пара (у самого носика пар невидимый, выше — белый)
+      for (let i = 0; i < 5; i++) { const q = (T * .5 + i / 5) % 1; sprite(puffTex(), m.position.x + (.2 + q * .22 + Math.sin(T * 1.7 + i * 2.4) * .05) * ks, m.position.y + (.3 + q * .8) * ks, m.position.z + .06, (.1 + q * .38) * ks, .85 * Math.sin(Math.min(1, q * 1.2) * Math.PI) * (q > .06 ? 1 : 0)); } }
     if (p._fx === 'vanish' && fa < 1.1) poof(p, fa, m);
   }
   function poof(p, fa, m) { if (fa > 1.1 || p._fx !== 'vanish') return; const onT = !m && p.tb0 && L.type === 'kitchen'; const x = m ? m.position.x : onT ? clamp(X(p._x), 3.35, 4.45) : X(p._x), y = m ? m.position.y + .25 * (p.big || 1) : onT ? 1.05 : .3, z = m ? m.position.z + .3 : onT ? -.7 : .4;

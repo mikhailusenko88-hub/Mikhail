@@ -633,7 +633,7 @@ function drawWeather(ctx, L, T) {
 // ---------- сборка таймлайна ----------
 const DUR = { water: 2.6, jump: .9, wave: 1.6, dance: 3, spin: .8, nod: .9, shake: 1, clap: 1.6, point: 1.4, think: 2.2, laugh: 1.8, scared: 1.4, fall: 1.0, sit: .6, stand: .6, sleep: .8, wake: .8, take: .6, give: 1.1, drop: .5, turn: .25, look: .25, bow: 1.0, cry: 2, surprise: .8,
   roll: 2.8, somersault: 1.1, lie: .6, hug: 1.8, scratch: 1.6, yawn: 2.0, stretch: 1.8, sneeze: 1.3, eat: 2.2, stomp: 1.3, crouch: .5, hide: .5, sing: 2.6, kick: 1.0, throw: 1.1, shout: 1.4,
-  read: 2.4, peer: 2.2, dig: 2.6, knock: 1.4, push: 1.8, pull: 1.8, drink: 1.8, paint: 2.4, write: 2.4, play: 2.8, sniff: 1.6, listen: 2.0, cheer: 1.8, lookaround: 2.4, shrug: 1.2, ride: 7.4 };   /* 25.11.2026: ride — забирается на горку с санками, садится, съезжает и встаёт (multik-3d.js → rideOf) */
+  read: 2.4, peer: 2.2, dig: 2.6, knock: 1.4, push: 1.8, pull: 1.8, drink: 1.8, paint: 2.4, write: 2.4, play: 2.8, sniff: 1.6, listen: 2.0, cheer: 1.8, lookaround: 2.4, shrug: 1.2, ride: 7.4, puff: 1.9 };   /* 03.12.2026: puff — выдох; на морозе изо рта облачко пара (multik-3d.js → fxFor) */   /* 25.11.2026: ride — забирается на горку с санками, садится, съезжает и встаёт (multik-3d.js → rideOf) */
 /** 25.11.2026: зимняя горка (место winter, variant 'hill') и катание на санках (действие ride). Метры сцены (x −5…5 — сцена героев, z — к зрителю).
     Горка слева позади компании: вершина T, низ склона B. У каждого героя своя дорожка (сдвиг вбок), его санки ждут наверху, после катания остаются внизу слева (R). */
 const HILL = { T: [-6.0, -6.4], B: [-4.9, -1.6], h: 2.0 }, RIDES = new WeakMap();   /* RIDES: сцена (её C) → кто когда по какой дорожке едет */
@@ -919,7 +919,7 @@ MK.validate = function (ep, lib) {
 const FOOD = new Set(['cake', 'pie', 'cup', 'milk', 'cookie', 'apple', 'pear', 'banana', 'cheese', 'candy', 'honey', 'icecream', 'lollipop', 'watermelon', 'carrot', 'fish', 'egg', 'basket', 'sandwich', 'pizza', 'strawberry', 'grapes', 'cherry', 'jar', 'teapot', 'plate', 'pot', 'bowl']);
 const FLOAT_IN = new Set(['pinecone', 'boat', 'leaf', 'feather', 'acorn', 'snowball']);   // 21.11.2026: кладут на стол, где миска с водой, — плавает в миске; 22.11: снежок — лежит в пустой миске (серия 36: снег в тепле становится водой)
 const TABLE_X = { kitchen: .855 };
-const NEAR_ACT = new Set(['read', 'peer', 'write', 'paint', 'play', 'drink', 'sniff']), KEY_PROP = new Set(['map', 'letter', 'compass', 'key', 'book', 'magnifier', 'crown', 'gift', 'mirror', 'jar', 'feather', 'flower', 'acorn', 'butterfly']);
+const NEAR_ACT = new Set(['read', 'peer', 'write', 'paint', 'play', 'drink', 'sniff', 'puff']), KEY_PROP = new Set(['map', 'letter', 'compass', 'key', 'book', 'magnifier', 'crown', 'gift', 'mirror', 'jar', 'feather', 'flower', 'acorn', 'butterfly']);
 const BIGACT = new Set(['fall', 'jump', 'dance', 'spin', 'somersault', 'roll', 'run', 'crawl', 'sneak', 'stomp', 'hug', 'give', 'kick', 'throw', 'take', 'drop']);
 /** Режиссёр: по репликам и действиям выбирает планы — общий при входе, группа, «восьмёрка» двоих, средний и крупный на говорящего.
  *  Говорящий всегда в кадре, планы сменяются склейкой, а не плаванием камеры. Ручные «КАМЕРА:» держатся до конца следующей реплики. */
