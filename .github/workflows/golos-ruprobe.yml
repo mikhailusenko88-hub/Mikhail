@@ -1,0 +1,84 @@
+name: golos-ruprobe
+# Проба живых голосов для «Почему так?»: нынешний свой №4 против Qwen3-TTS и Chatterbox Multilingual,
+# которые копируют его тембр по образцу. Запуск — изменение ru_probe_request.txt в ветке golos.
+on:
+  push:
+    branches: [golos]
+    paths: [ru_probe_request.txt]
+permissions:
+  contents: write
+concurrency:
+  group: golos-ruprobe
+  cancel-in-progress: true
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        eng: [base, qwen06, qwen17, cbx]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Звук нынешнего голоса (ветка golos-stage-voice)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
+          git clone -q --depth 1 --filter=blob:none --sparse --branch golos-stage-voice https://github.com/${{ github.repository }} sv
+          python3 -c "import json;S=json.load(open('ru_probe_set.json'));print('\n'.join('v/'+x['key']+'.mp3' for x in S['set']+S['ref']))" > /tmp/files.txt
+          cd sv && git sparse-checkout set --no-cone $(cat /tmp/files.txt) && ls v | wc -l
+      - name: Движок ${{ matrix.eng }}
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile numpy
+          case "${{ matrix.eng }}" in
+            qwen*) pip install -q qwen-tts || pip install -q git+https://github.com/QwenLM/Qwen3-TTS.git ;;
+            cbx) pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu ;;
+          esac
+          python ru_probe.py ${{ matrix.eng }} sv out_${{ matrix.eng }}
+      - name: Проверка (что слышно, ударения, естественность, похожесть на образец)
+        run: |
+          pip install -q transformers phonemizer praat-parselmouth ruaccent matplotlib faster-whisper speechbrain
+          mkdir -p ru_probe_out && python stage_check.py out_${{ matrix.eng }} ru_probe_out/${{ matrix.eng }}.json
+          mkdir -p out_${{ matrix.eng }}/vref && cp out_${{ matrix.eng }}/ref.wav /tmp/ref.wav
+          python3 - <<'EOF'
+          import json, glob, os, subprocess, numpy as np, torch
+          from speechbrain.inference.speaker import EncoderClassifier
+          m = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
+          def emb(p):
+              raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+              x = torch.from_numpy(np.frombuffer(raw, np.float32).copy()).unsqueeze(0)
+              with torch.no_grad(): e = m.encode_batch(x).squeeze().numpy()
+              return e / np.linalg.norm(e)
+          eng = "${{ matrix.eng }}"; R = emb("/tmp/ref.wav")
+          J = json.load(open(f"ru_probe_out/{eng}.json"))
+          for p in glob.glob(f"out_{eng}/v/*.mp3"):
+              k = os.path.basename(p)[:-4]
+              if k in J: J[k]["sim_ref"] = round(float(emb(p) @ R), 3)
+          json.dump(J, open(f"ru_probe_out/{eng}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+          EOF
+      - name: Звук в ветку golos-ruprobe-voice, цифры — в ru_probe_out/
+        if: always()
+        run: |
+          git config --global user.name golos
+          git config --global user.email golos@users.noreply.github.com
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          E=${{ matrix.eng }}
+          for i in 1 2 3 4 5 6; do
+            rm -rf /tmp/gv
+            git clone -q --depth 1 --branch golos-ruprobe-voice --single-branch "$URL" /tmp/gv 2>/dev/null || { mkdir -p /tmp/gv && git -C /tmp/gv init -q -b golos-ruprobe-voice; }
+            mkdir -p /tmp/gv/$E && cp -r out_$E/v /tmp/gv/$E/ && cp out_$E/index.json out_$E/ref.wav /tmp/gv/$E/ 2>/dev/null || true
+            git -C /tmp/gv add -A && git -C /tmp/gv commit -qm "проба $E" || break
+            git -C /tmp/gv push -q "$URL" HEAD:golos-ruprobe-voice && break
+            sleep $((RANDOM % 15 + 5))
+          done
+          mkdir -p /tmp/res && cp ru_probe_out/$E.json /tmp/res/ 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin golos && git reset -q --hard origin/golos
+            mkdir -p ru_probe_out && cp /tmp/res/*.json ru_probe_out/ 2>/dev/null || true
+            git add ru_probe_out && git commit -qm "проба живых голосов: $E" || break
+            git push -q origin HEAD:golos && break
+            sleep $((RANDOM % 15 + 5))
+          done
