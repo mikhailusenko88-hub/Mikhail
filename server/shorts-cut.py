@@ -170,7 +170,14 @@ P('сверка ленты: убрано', len(_bad))
 if len(sys.argv) > 1 and sys.argv[1] == 'fix': sys.exit(0)
 
 def key(ep): return ep['id']
-def used(ep): return state['episodes'].get(key(ep), {}).get('segments', [])
+def _rt_id(ep):
+    m = re.search(r'rutube\.ru/video/([0-9A-Za-z_-]+)', ep.get('rutube') or '')
+    return m.group(1) if m else None
+def used(ep):
+    seg = list(state['episodes'].get(key(ep), {}).get('segments', []))
+    r = _rt_id(ep)   # 03.12.2026: серия могла раньше резаться с Rutube (под его id) — те отрезки тоже заняты, иначе повтор
+    if r and r != key(ep): seg += state['episodes'].get(r, {}).get('segments', [])
+    return seg
 order = []
 if cfg['episode']:
     order = [e for e in episodes if cfg['episode'] in e['id'] or cfg['episode'].lower() in e['title'].lower() or (cfg['episode'].isdigit() and e['num'] == int(cfg['episode']))]
