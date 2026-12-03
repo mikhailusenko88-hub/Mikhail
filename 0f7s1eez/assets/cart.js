@@ -262,6 +262,11 @@ function hitOrder(){
   if (!ON_SITE || !navigator.sendBeacon || navigator.doNotTrack === "1" || navigator.globalPrivacyControl) return;
   try { navigator.sendBeacon(HIT_API, new Blob([JSON.stringify({ e: [["lead", "cart", "buy"]], r: "", u: "", m: matchMedia("(pointer: coarse)").matches ? 1 : 0 })], { type: "text/plain" })); } catch (e) {}
 }
+function chanLine(){   // 03.12.2026 (Михаил: «чтобы подписчики начали набираться»): после заказа — ссылки на канал «Наш декор» из подвала страницы
+  const a = [...document.querySelectorAll("a[data-channel], a[data-tgchannel]")].map(x => `<a href="${esc(x.href)}" target="_blank" rel="noopener" style="color:inherit">${x.hasAttribute("data-tgchannel") ? "Telegram" : "MAX"}</a>`);
+  return a.length ? `<p>Пока собираем заказ — новинки и поступления в нашем канале: ${a.join(" · ")}.</p>` : "";
+}
+
 function msgLinks(){
   const mx = box.dataset.max, tg = box.dataset.tg;
   return [mx && `<a href="${esc(mx)}?start=site" target="_blank" rel="noopener" data-max>MAX</a>`, tg && `<a href="${esc(tg)}?start=site" target="_blank" rel="noopener" data-tg>Telegram</a>`].filter(Boolean).join(" или ") || "чат на сайте";
@@ -293,7 +298,7 @@ function initForm(){
       hitOrder();
       const no = typeof id === "number" || /^\d+$/.test(String(id)) ? ` №${id}` : "";
       done.innerHTML = `<div class="stack" style="gap:12px"><div class="ok" role="status"><b id="kThanks"></b>Менеджер проверит наличие, уточнит дату и время доставки и пришлёт ссылку на оплату картой или через СБП${lead.email ? " (копию — на " + esc(lead.email) + ")" : ""} в рабочее время. Оплата до отгрузки, чек придёт на e-mail; компаниям и ИП — счёт.`
-        + `<p>Свяжемся с вами:<br><span id="kTo" style="white-space:nowrap;font-weight:600"></span></p><p>Если в номере ошибка — напишите нам в ${msgLinks()}.</p>`
+        + `<p>Свяжемся с вами:<br><span id="kTo" style="white-space:nowrap;font-weight:600"></span></p><p>Если в номере ошибка — напишите нам в ${msgLinks()}.</p>${chanLine()}`
         + `<p style="font-size:14px">Вернуть неподошедший товар можно в течение 7 дней после получения, если он не распилен, не окрашен и не монтировался; товар с браком — по закону. <a href="${esc(cartUrl().replace(/korzina\/?$/, "oplata/#vozvrat"))}" style="color:inherit">Условия возврата</a></p></div></div>`;   // условия возврата — только после заказа (19.11.2026)
       $("kThanks").textContent = `Спасибо, ${name}! Заказ${no} принят. `; $("kTo").textContent = contact;
       f.reset(); f.hidden = true; box.dataset.done = "1"; save([]);
