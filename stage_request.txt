@@ -1,4 +1,4 @@
-# 2026-12-03 10:45 МСК — Claude: нынешний вариант 3 медленнее (окончания, слипание слов): низкий тон и медленно, обычный тон и медленно
-bank: http://flagball-arena.duckdns.org:8080/albina/bank.json
-voices: albina:ru_n4d@low,slow, albina:ru_n4d@slow
+# 2026-12-03 16:00 МСК — Claude: «счищай» (Михаил: «счищает, чуть-чуть бы поправил») — варианты записи для нынешнего голоса
+bank: stage_bank_sch.json
+voices: albina:ru_n4d@low
 prod: 1
