@@ -1,2 +1,1 @@
-https://nashdekor.ru/assets/cart.js
-https://nashdekor.ru/korzina/
+http://flagball-arena.duckdns.org:8080/mebel/s9kbars-v/feed.json
