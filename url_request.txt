@@ -1,3 +1,2 @@
-# проверка страницы после выбора шёпота
-http://89.126.192.214:8080/mebel/bz4aaoig/
-http://89.126.192.214:8080/mebel/bz4aaoig/a-whisper-soft.mp3
+# 03.12.2026 15:05 МСК — банк роликов «Почему так?» (тексты) для пробы Qwen целыми роликами
+http://flagball-arena.duckdns.org:8080/albina/bank.json

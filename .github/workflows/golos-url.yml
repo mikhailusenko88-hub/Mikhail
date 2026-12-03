@@ -20,9 +20,10 @@ jobs:
               case "$r" in 200*) break;; esac; sleep 20
             done
             echo "$u -> $r" >> url_result.txt
+            case "$u" in *.json) mkdir -p url_body && cp /tmp/body "url_body/$(basename "$u")";; esac   # 03.12: банк роликов «Почему так?» для пробы Qwen
             case "$u" in */) grep -o '<title>[^<]*</title>' /tmp/body >> url_result.txt || true; grep -c 'data-src' /tmp/body >> url_result.txt || true;; esac
           done
           cat url_result.txt
           git config user.name golos && git config user.email golos@users.noreply.github.com
-          git add url_result.txt && git commit -qm "golos-url: результат" || true
+          git add url_result.txt && { [ -d url_body ] && git add url_body || true; } && git commit -qm "golos-url: результат" || true
           for i in 1 2 3; do git pull --rebase -q origin golos && git push -q origin HEAD:golos && break; sleep 5; done
