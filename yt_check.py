@@ -322,6 +322,9 @@ def main():
     for l in lines:   # «rss-retry:0» в request.txt — не ждать RSS (быстрая проверка); «rss-retry:N» — минут от старта (≤ 12)
         if l.startswith("rss-retry:"):
             os.environ["RSS_RETRY_MIN"] = l.split(":", 1)[1].strip() or "0"
+    # детские каналы (kids.txt, «Время выкладки» Барсика): строка «kids», полный обход и вечерний запуск
+    kids = "kids" in lines or (daily and (full or now_dt.hour in (17, 18, 19)))
+    lines = [l for l in lines if l != "kids"]
     handles = [l.lstrip("@") for l in lines
                if l and not l.startswith("#") and not l.startswith(("video:", "info:", "scan:", "rss-retry:"))]
     videos = [l.split(":", 1)[1].strip() for l in lines if l.startswith("video:")]
@@ -385,6 +388,13 @@ def main():
         except Exception as e:  # noqa: BLE001
             LOG.append(f"ERR scan {sc} {e}")
         time.sleep(1)
+
+    if kids:
+        try:
+            import kids_rss
+            kids_rss.run(get, LOG, now_dt)
+        except Exception as e:  # noqa: BLE001
+            LOG.append(f"ERR kids {e}")
 
     if videos:
         md = [f"# Проверка отдельных роликов", f"Проверено: {now}", ""]
