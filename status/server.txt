@@ -1,9 +1,9 @@
 Сервер: <сервер>
-Проверка: 2026-12-01 21:59 UTC (00:59 МСК) из GitHub (US)
+Проверка: 2026-12-03 05:01 UTC (08:01 МСК) из GitHub (US)
 
-=== Попытка 1 — 00:59:21 МСК
+=== Попытка 1 — 08:01:36 МСК
 --- ping
-3 packets transmitted, 0 received, 100% packet loss, time 2026ms
+3 packets transmitted, 0 received, 100% packet loss, time 2029ms
 
 --- порты TCP
 22 открыт
@@ -12,15 +12,15 @@
 2222 НЕ отвечает
 8080 НЕ отвечает
 8443 НЕ отвечает
---- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://<сервер>/ -> 000 за 10.002862s
+--- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+--- http://<сервер>/ -> 000 за 10.003019s
 --- http://<сервер>/ не ответил
---- 8080 страница -> 000 0 байт за 20.002975s
+--- 8080 страница -> 000 0 байт за 20.002972s
 --- 8080 страница не ответила
 
-=== Попытка 2 — 01:00:27 МСК
+=== Попытка 2 — 08:02:42 МСК
 --- ping
-3 packets transmitted, 0 received, 100% packet loss, time 2028ms
+3 packets transmitted, 0 received, 100% packet loss, time 2086ms
 
 --- порты TCP
 22 открыт
@@ -29,15 +29,15 @@
 2222 НЕ отвечает
 8080 НЕ отвечает
 8443 НЕ отвечает
---- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://<сервер>/ -> 000 за 10.002609s
+--- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+--- http://<сервер>/ -> 000 за 10.002086s
 --- http://<сервер>/ не ответил
---- 8080 страница -> 000 0 байт за 20.002982s
+--- 8080 страница -> 000 0 байт за 20.002540s
 --- 8080 страница не ответила
 
-=== Попытка 3 — 01:01:32 МСК
+=== Попытка 3 — 08:03:48 МСК
 --- ping
-3 packets transmitted, 0 received, 100% packet loss, time 2036ms
+3 packets transmitted, 0 received, 100% packet loss, time 2024ms
 
 --- порты TCP
 22 открыт
@@ -46,22 +46,22 @@
 2222 НЕ отвечает
 8080 НЕ отвечает
 8443 НЕ отвечает
---- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19
---- http://<сервер>/ -> 000 за 10.002565s
+--- SSH баннер: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.20
+--- http://<сервер>/ -> 000 за 10.002255s
 --- http://<сервер>/ не ответил
---- 8080 страница -> 000 0 байт за 20.002051s
+--- 8080 страница -> 000 0 байт за 20.002841s
 --- 8080 страница не ответила
 
 === Все открытые TCP-порты (nmap)
-Host is up (0.14s latency).
+Host is up (0.17s latency).
 Not shown: 65531 closed tcp ports (reset), 3 filtered tcp ports (no-response)
 Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
 22/tcp open  ssh
-Nmap done: 1 IP address (1 host up) scanned in 41.56 seconds
+Nmap done: 1 IP address (1 host up) scanned in 48.59 seconds
 
 === UDP (VPN AmneziaWG/WireGuard — open|filtered = норма, closed = порт не слушает)
 Not shown: 50 open|filtered udp ports (no-response)
-Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
+Nmap done: 1 IP address (1 host up) scanned in 6.12 seconds
 
 === Маршрут (последние шаги)
 20  *
@@ -69,199 +69,264 @@ Nmap done: 1 IP address (1 host up) scanned in 6.09 seconds
 22  *
 23  *
 24  *
-25  *
+25  <сервер>  173.711 ms
 
 === С других точек мира, сначала Россия (check-host.net)
-Соседей с открытыми портами: 191
+Соседей с открытыми портами: 193
 ## ping <сервер>
-- RU Moscow: НЕТ (0/4)
-- RU Moscow: НЕТ (0/4)
-- RU Saint Petersburg: НЕТ (0/4)
-- AT Vienna: НЕТ (0/4)
-- AZ Baku: НЕТ (0/4)
-- BG Sofia: НЕТ (0/4)
-- BR Osasco: НЕТ (0/4)
-- BR Sao Paulo: НЕТ (0/4)
-- CA Vancouver: НЕТ (0/4)
-- CH Zurich: НЕТ (0/0)
-- CH Zurich: НЕТ (0/4)
-- DE Frankfurt: НЕТ (0/4)
-- DE Langen: НЕТ (0/4)
-- DE Nuremberg: НЕТ (0/4)
-- ES Barcelona: НЕТ (0/4)
-- ES Madrid: НЕТ (0/4)
-- FR Paris: НЕТ (0/4)
-- GB London: НЕТ (0/4)
-- HK Hong Kong: НЕТ (0/4)
-- HU Nyiregyhaza: НЕТ (0/4)
-- ID Jakarta: НЕТ (0/4)
-- ID Jakarta: НЕТ (0/4)
-- IL Netanya: НЕТ (0/4)
-- IL Tel Aviv: НЕТ (0/4)
-- IN Mumbai: НЕТ (0/4)
-- IR Isfahan: НЕТ (0/4)
-- IR Qom: НЕТ (0/4)
-- IR Shiraz: НЕТ (0/4)
-- IR Shiraz: НЕТ (0/4)
-- IR Tehran: НЕТ (0/4)
-- IR Tehran: НЕТ (0/4)
-- IR Tehran: НЕТ (0/4)
-- IR Tehran: НЕТ (0/4)
-- IS Reykjavik: НЕТ (0/4)
-- IT Milan: НЕТ (0/4)
-- IT Milan: НЕТ (0/4)
-- JP Tokyo: НЕТ (0/4)
-- KZ Karaganda: НЕТ (0/4)
-- MD Chisinau: НЕТ (0/4)
-- NL Amsterdam: НЕТ (0/4)
-- NL Meppel: НЕТ (0/4)
-- PL Warsaw: НЕТ (0/4)
-- PL Warsaw: НЕТ (0/4)
-- PT Viana: НЕТ (0/4)
-- RO Bucharest: НЕТ (0/4)
-- RS Belgrade: НЕТ (0/4)
-- SE Stockholm: НЕТ (0/4)
-- SE Stockholm: НЕТ (0/4)
-- SG Singapore: НЕТ (0/4)
-- SI Maribor: НЕТ (0/4)
-- TR Istanbul: НЕТ (0/4)
-- TR Istanbul: НЕТ (0/4)
-- UA Khmelnytskyi: НЕТ (0/4)
-- UA Kyiv: НЕТ (0/4)
-- US Atlanta: НЕТ (0/4)
-- US Dallas: НЕТ (0/4)
-- US Los Angeles: НЕТ (0/4)
-- US Miami: НЕТ (0/4)
-- US New York: НЕТ (0/4)
-- VN Ho Chi Minh City: НЕТ (0/4)
+- RU Moscow: ОК 4/4, 19 мс
+- RU Moscow: ОК 4/4, 41 мс
+- RU Saint Petersburg: ОК 4/4, 12 мс
+- AT Vienna: ОК 4/4, 31 мс
+- AZ Baku: ОК 4/4, 67 мс
+- BG Sofia: ОК 4/4, 40 мс
+- BR Osasco: ОК 4/4, 199 мс
+- BR Sao Paulo: ОК 4/4, 205 мс
+- CA Vancouver: ОК 4/4, 152 мс
+- CH Zurich: ОК 4/4, 28 мс
+- CH Zurich: ОК 4/4, 41 мс
+- DE Frankfurt: ОК 4/4, 23 мс
+- DE Langen: ОК 4/4, 23 мс
+- DE Nuremberg: ОК 4/4, 26 мс
+- ES Barcelona: ОК 4/4, 47 мс
+- ES Madrid: ОК 4/4, 48 мс
+- FR Paris: ОК 4/4, 27 мс
+- GB London: ОК 4/4, 24 мс
+- HK Hong Kong: ОК 4/4, 199 мс
+- HU Nyiregyhaza: ОК 4/4, 40 мс
+- ID Jakarta: ОК 4/4, 181 мс
+- ID Jakarta: ОК 4/4, 190 мс
+- IL Netanya: ОК 4/4, 83 мс
+- IL Tel Aviv: ОК 4/4, 82 мс
+- IN Mumbai: ОК 4/4, 199 мс
+- IN Rajpura: ОК 4/4, 174 мс
+- IR Isfahan: ОК 4/4, 105 мс
+- IR Qom: ОК 4/4, 83 мс
+- IR Shiraz: ОК 4/4, 111 мс
+- IR Shiraz: ОК 4/4, 92 мс
+- IR Tehran: ОК 4/4, 104 мс
+- IR Tehran: ОК 4/4, 105 мс
+- IR Tehran: ОК 4/4, 82 мс
+- IR Tehran: ОК 4/4, 97 мс
+- IS Reykjavik: ОК 4/4, 53 мс
+- IT Milan: ОК 4/4, 31 мс
+- IT Milan: ОК 4/4, 32 мс
+- JP Tokyo: ОК 4/4, 267 мс
+- KZ Karaganda: ОК 4/4, 86 мс
+- MD Chisinau: ОК 4/4, 56 мс
+- NL Amsterdam: ОК 4/4, 18 мс
+- NL Meppel: ОК 4/4, 27 мс
+- PL Warsaw: ОК 4/4, 30 мс
+- PL Warsaw: ОК 4/4, 39 мс
+- PT Viana: ОК 4/4, 56 мс
+- RO Bucharest: ОК 4/4, 44 мс
+- RS Belgrade: ОК 4/4, 37 мс
+- SE Stockholm: ОК 4/4, 0 мс
+- SE Stockholm: ОК 4/4, 1 мс
+- SG Singapore: ОК 4/4, 174 мс
+- SI Maribor: ОК 4/4, 33 мс
+- TR Istanbul: ОК 4/4, 60 мс
+- TR Istanbul: ОК 4/4, 63 мс
+- UA Khmelnytskyi: ОК 4/4, 43 мс
+- UA Kyiv: ОК 4/4, 46 мс
+- US Atlanta: ОК 4/4, 120 мс
+- US Dallas: ОК 4/4, 131 мс
+- US Los Angeles: ОК 4/4, 149 мс
+- US Miami: ОК 4/4, 134 мс
+- US New York: ОК 4/4, 102 мс
+- VN Ho Chi Minh City: ОК 4/4, 250 мс
 
 ## tcp <сервер>:22
-- RU Moscow: ОК 20 мс
-- RU Moscow: ОК 44 мс
+- RU Moscow: ОК 21 мс
+- RU Moscow: ОК 42 мс
 - RU Saint Petersburg: ОК 13 мс
-- AT Vienna: ОК 31 мс
-- AZ Baku: ОК 68 мс
+- AT Vienna: ОК 33 мс
+- AZ Baku: ОК 69 мс
 - BG Sofia: ОК 41 мс
-- BR Osasco: ОК 190 мс
-- BR Sao Paulo: ОК 214 мс
+- BR Osasco: ОК 196 мс
+- BR Sao Paulo: ОК 203 мс
 - CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 70 мс
-- CH Zurich: ОК 98 мс
-- DE Frankfurt: ОК 25 мс
-- DE Langen: ОК 26 мс
-- DE Nuremberg: ОК 66 мс
-- ES Barcelona: ОК 85 мс
-- ES Madrid: ОК 50 мс
-- FR Paris: ОК 62 мс
-- GB London: ОК 27 мс
-- HK Hong Kong: ОК 197 мс
-- HU Nyiregyhaza: ОК 76 мс
-- ID Jakarta: ОК 191 мс
-- ID Jakarta: ОК 251 мс
+- CH Zurich: ОК 29 мс
+- CH Zurich: ОК 41 мс
+- DE Frankfurt: ОК 24 мс
+- DE Langen: ОК 25 мс
+- DE Nuremberg: ОК 26 мс
+- ES Barcelona: ОК 44 мс
+- ES Madrid: ОК 49 мс
+- FR Paris: ОК 27 мс
+- GB London: ОК 24 мс
+- HK Hong Kong: ОК 196 мс
+- HU Nyiregyhaza: ОК 42 мс
+- ID Jakarta: ОК 181 мс
+- ID Jakarta: ОК 189 мс
 - IL Netanya: ОК 84 мс
-- IL Tel Aviv: ОК 81 мс
-- IN Mumbai: ОК 208 мс
-- IR Isfahan: ОК 106 мс
+- IL Tel Aviv: ОК 77 мс
+- IN Mumbai: ОК 204 мс
+- IN Rajpura: ОК 185 мс
+- IR Isfahan: ОК 99 мс
 - IR Qom: ОК 85 мс
-- IR Shiraz: ОК 114 мс
-- IR Shiraz: ОК 91 мс
-- IR Tehran: ОК 78 мс
-- IR Tehran: ОК 85 мс
-- IR Tehran: ОК 97 мс
-- IR Tehran: ОК 97 мс
-- IS Reykjavik: ОК 92 мс
+- IR Shiraz: ОК 111 мс
+- IR Shiraz: ОК 95 мс
+- IR Tehran: ОК 104 мс
+- IR Tehran: ОК 133 мс
+- IR Tehran: ОК 81 мс
+- IR Tehran: ОК 86 мс
+- IS Reykjavik: ОК 53 мс
+- IT Milan: ОК 32 мс
 - IT Milan: ОК 33 мс
-- IT Milan: ОК 66 мс
-- JP Tokyo: ОК 256 мс
-- KZ Karaganda: ОК 88 мс
-- MD Chisinau: ОК 59 мс
-- NL Amsterdam: ОК 43 мс
+- JP Tokyo: ОК 267 мс
+- KZ Karaganda: ОК 90 мс
+- MD Chisinau: ОК 58 мс
+- NL Amsterdam: ОК 19 мс
 - NL Meppel: ОК 27 мс
 - PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 80 мс
+- PL Warsaw: ОК 39 мс
 - PT Viana: ОК 56 мс
 - RO Bucharest: НЕТ (Connection timed out)
-- RS Belgrade: ОК 38 мс
+- RS Belgrade: ОК 37 мс
 - SE Stockholm: ОК 1 мс
 - SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 175 мс
-- SI Maribor: ОК 34 мс
-- TR Istanbul: ОК 103 мс
-- TR Istanbul: ОК 99 мс
-- UA Khmelnytskyi: ОК 91 мс
-- UA Kyiv: ОК 47 мс
-- US Atlanta: ОК 121 мс
-- US Dallas: ОК 128 мс
+- SG Singapore: ОК 190 мс
+- SI Maribor: ОК 37 мс
+- TR Istanbul: ОК 60 мс
+- TR Istanbul: ОК 64 мс
+- UA Khmelnytskyi: ОК 49 мс
+- UA Kyiv: ОК 45 мс
+- US Atlanta: ОК 119 мс
+- US Dallas: ОК 132 мс
 - US Los Angeles: ОК 149 мс
-- US Miami: ОК 162 мс
-- US New York: ОК 97 мс
-- VN Ho Chi Minh City: ОК 248 мс
+- US Miami: ОК 128 мс
+- US New York: ОК 104 мс
+- VN Ho Chi Minh City: ОК 257 мс
 
 === Соседи по сети хостера: <сеть>.3:443, <сеть>.4:22, <сеть>.5:443, <сеть>.6:22
 
 ## tcp <сеть>.3:443
-- RU Moscow: ОК 21 мс
-- RU Moscow: ОК 42 мс
-- RU Saint Petersburg: ОК 14 мс
-- AT Vienna: ОК 33 мс
-- AZ Baku: ОК 69 мс
+- RU Moscow: ОК 20 мс
+- RU Moscow: ОК 41 мс
+- RU Saint Petersburg: ОК 13 мс
+- AT Vienna: ОК 31 мс
+- AZ Baku: ОК 70 мс
 - BG Sofia: ОК 41 мс
-- BR Osasco: ОК 189 мс
-- BR Sao Paulo: ОК 212 мс
+- BR Osasco: ОК 190 мс
+- BR Sao Paulo: ОК 205 мс
 - CA Vancouver: ОК 152 мс
-- CH Zurich: ОК 68 мс
-- CH Zurich: ОК 98 мс
-- DE Frankfurt: ОК 24 мс
-- DE Langen: ОК 25 мс
-- DE Nuremberg: ОК 65 мс
-- ES Barcelona: ОК 81 мс
+- CH Zurich: ОК 29 мс
+- CH Zurich: ОК 41 мс
+- DE Frankfurt: ОК 25 мс
+- DE Langen: ОК 26 мс
+- DE Nuremberg: ОК 26 мс
+- ES Barcelona: ОК 44 мс
 - ES Madrid: ОК 49 мс
-- FR Paris: ОК 65 мс
+- FR Paris: ОК 27 мс
 - GB London: ОК 24 мс
-- HK Hong Kong: ОК 2245 мс
-- HU Nyiregyhaza: ОК 82 мс
-- ID Jakarta: ОК 192 мс
-- ID Jakarta: ОК 252 мс
-- IL Netanya: ОК 83 мс
-- IL Tel Aviv: ОК 83 мс
-- IN Mumbai: ОК 205 мс
-- IR Isfahan: ОК 100 мс
-- IR Qom: ОК 112 мс
-- IR Shiraz: ОК 142 мс
-- IR Shiraz: ОК 95 мс
-- IR Tehran: ОК 103 мс
-- IR Tehran: ОК 83 мс
-- IR Tehran: ОК 85 мс
-- IR Tehran: ОК 95 мс
-- IS Reykjavik: ОК 94 мс
+- HK Hong Kong: ОК 200 мс
+- HU Nyiregyhaza: ОК 41 мс
+- ID Jakarta: ОК 181 мс
+- ID Jakarta: ОК 189 мс
+- IL Netanya: ОК 87 мс
+- IL Tel Aviv: ОК 77 мс
+- IN Mumbai: ОК 202 мс
+- IN Rajpura: ОК 182 мс
+- IR Isfahan: ОК 102 мс
+- IR Qom: ОК 85 мс
+- IR Shiraz: ОК 115 мс
+- IR Shiraz: ОК 118 мс
+- IR Tehran: ОК 101 мс
+- IR Tehran: ОК 104 мс
+- IR Tehran: ОК 82 мс
+- IR Tehran: ОК 84 мс
+- IS Reykjavik: ОК 54 мс
+- IT Milan: ОК 32 мс
 - IT Milan: ОК 33 мс
-- IT Milan: ОК 71 мс
-- JP Tokyo: ОК 267 мс
-- KZ Karaganda: ОК 98 мс
-- MD Chisinau: ОК 63 мс
-- NL Amsterdam: ОК 57 мс
-- NL Meppel: ОК 28 мс
+- JP Tokyo: ОК 268 мс
+- KZ Karaganda: ОК 102 мс
+- MD Chisinau: ОК 57 мс
+- NL Amsterdam: ОК 18 мс
+- NL Meppel: ОК 29 мс
 - PL Warsaw: ОК 30 мс
-- PL Warsaw: ОК 70 мс
+- PL Warsaw: ОК 39 мс
 - PT Viana: ОК 56 мс
-- RO Bucharest: ОК 46 мс
-- RS Belgrade: ОК 37 мс
-- SE Stockholm: ОК 0 мс
+- RO Bucharest: ОК 44 мс
+- RS Belgrade: ОК 39 мс
+- SE Stockholm: ОК 1 мс
 - SE Stockholm: ОК 2 мс
-- SG Singapore: ОК 222 мс
-- SI Maribor: ОК 34 мс
-- TR Istanbul: ОК 103 мс
-- TR Istanbul: ОК 92 мс
-- UA Khmelnytskyi: ОК 85 мс
-- UA Kyiv: ОК 48 мс
-- US Atlanta: ОК 119 мс
-- US Dallas: ОК 128 мс
-- US Los Angeles: ОК 149 мс
-- US Miami: ОК 169 мс
+- SG Singapore: ОК 180 мс
+- SI Maribor: ОК 37 мс
+- TR Istanbul: ОК 59 мс
+- TR Istanbul: ОК 64 мс
+- UA Khmelnytskyi: ОК 48 мс
+- UA Kyiv: ОК 45 мс
+- US Atlanta: ОК 123 мс
+- US Dallas: ОК 131 мс
+- US Los Angeles: ОК 155 мс
+- US Miami: ОК 129 мс
 - US New York: ОК 97 мс
-- VN Ho Chi Minh City: ОК 255 мс
+- VN Ho Chi Minh City: ОК 264 мс
 
 ## tcp <сеть>.4:22: check-host не ответил (HTTP Error 429: Too Many Requests)
 ## tcp <сеть>.5:443: check-host не ответил (HTTP Error 429: Too Many Requests)
 ## tcp <сеть>.6:22: check-host не ответил (HTTP Error 429: Too Many Requests)
-## tcp hostup.se:443: check-host не ответил (HTTP Error 429: Too Many Requests)
+## tcp hostup.se:443
+- RU Moscow: ОК 11 мс
+- RU Moscow: ОК 36 мс
+- RU Saint Petersburg: ОК 84 мс
+- AT Vienna: ОК 5 мс
+- AZ Baku: ОК 73 мс
+- BG Sofia: ОК 87 мс
+- BR Osasco: ОК 7 мс
+- BR Sao Paulo: ОК 7 мс
+- CA Vancouver: ОК 5 мс
+- CH Zurich: ОК 21 мс
+- CH Zurich: ОК 26 мс
+- DE Frankfurt: ОК 12 мс
+- DE Langen: ОК 96 мс
+- DE Nuremberg: ОК 12 мс
+- ES Barcelona: ОК 12 мс
+- ES Madrid: ОК 7 мс
+- FR Paris: ОК 21 мс
+- GB London: ОК 11 мс
+- HK Hong Kong: ОК 2009 мс
+- HU Nyiregyhaza: ОК 32 мс
+- ID Jakarta: ОК 37 мс
+- ID Jakarta: ОК 37 мс
+- IL Netanya: ОК 98 мс
+- IL Tel Aviv: ОК 97 мс
+- IN Mumbai: ОК 19 мс
+- IN Rajpura: ОК 32 мс
+- IR Isfahan: ОК 168 мс
+- IR Qom: ОК 166 мс
+- IR Shiraz: ОК 180 мс
+- IR Shiraz: ОК 212 мс
+- IR Tehran: ОК 152 мс
+- IR Tehran: ОК 160 мс
+- IR Tehran: ОК 176 мс
+- IR Tehran: ОК 179 мс
+- IS Reykjavik: ОК 62 мс
+- IT Milan: ОК 7 мс
+- IT Milan: ОК 9 мс
+- JP Tokyo: ОК 8 мс
+- KZ Karaganda: ОК 89 мс
+- MD Chisinau: ОК 41 мс
+- NL Amsterdam: ОК 46 мс
+- NL Meppel: ОК 11 мс
+- PL Warsaw: ОК 5 мс
+- PL Warsaw: ОК 7 мс
+- PT Viana: ОК 38 мс
+- RO Bucharest: ОК 6 мс
+- RS Belgrade: ОК 7 мс
+- SE Stockholm: ОК 3 мс
+- SE Stockholm: ОК 5 мс
+- SG Singapore: ОК 19 мс
+- SI Maribor: ОК 70 мс
+- TR Istanbul: ОК 37 мс
+- TR Istanbul: ОК 92 мс
+- UA Khmelnytskyi: ОК 35 мс
+- UA Kyiv: ОК 43 мс
+- US Atlanta: ОК 21 мс
+- US Dallas: ОК 32 мс
+- US Los Angeles: ОК 13 мс
+- US Miami: ОК 6 мс
+- US New York: ОК 34 мс
+- VN Ho Chi Minh City: ОК 84 мс
+
