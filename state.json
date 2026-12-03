@@ -1836,6 +1836,16 @@
    "link": "https://youtube.com/shorts/qXIeyplj4dI",
    "title": "1000 ta shar! Niva, Hyundai Sonata… Qaysi mashina yutadi? Какая машина победит? №24 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 2,
+   "league": "mass_map",
+   "no": 2,
+   "final": false,
+   "link": "https://youtube.com/shorts/wc_kJopFs3k",
+   "title": "1000 ta shar xaritada! Angren, Nukus, Guliston… Qaysi shahar yutadi? Какой город победит? №2 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2352,7 +2362,7 @@
    ]
   },
   "map": {
-   "no": 1,
+   "no": 2,
    "cnt": {
     "Fargʻona": 1,
     "Buxoro": 1,
@@ -2363,7 +2373,17 @@
     "Toshkent": 1,
     "Zarafshon": 1,
     "Termiz": 1,
-    "Andijon": 1
+    "Andijon": 1,
+    "Jizzax": 1,
+    "Shahrisabz": 1,
+    "Qoʻqon": 1,
+    "Guliston": 1,
+    "Samarqand": 1,
+    "Asaka": 1,
+    "Angren": 1,
+    "Urganch": 1,
+    "Xiva": 1,
+    "Nukus": 1
    },
    "results": [
     {
@@ -2378,6 +2398,19 @@
      ],
      "in_cup": 549,
      "link": "https://youtube.com/shorts/EMuN4EoSZUw"
+    },
+    {
+     "no": 2,
+     "date": "2026-12-03",
+     "slot": 2,
+     "winner": "Nukus",
+     "top3": [
+      "Nukus",
+      "Xiva",
+      "Qoʻqon"
+     ],
+     "in_cup": 521,
+     "link": "https://youtube.com/shorts/wc_kJopFs3k"
     }
    ]
   }

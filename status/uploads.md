@@ -82,3 +82,4 @@
 | 2026-12-02 | 2 | mass_map №1 | Olmaliq | https://youtube.com/shorts/EMuN4EoSZUw | public |
 | 2026-12-02 | 3 | mass_cars №23 | Captiva | https://youtube.com/shorts/CRHa3o_RPrs | public |
 | 2026-12-03 | 1 | mass_cars №24 | Equinox | https://youtube.com/shorts/qXIeyplj4dI | public |
+| 2026-12-03 | 2 | mass_map №2 | Nukus | https://youtube.com/shorts/wc_kJopFs3k | public |
