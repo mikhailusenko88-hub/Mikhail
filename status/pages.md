@@ -1,8 +1,10 @@
 # Снятые страницы
 
-- 01 200 https://www.sostav.ru/blogs/286041/75950 (20599 симв.)
-- 02 200 https://www.sostav.ru/blogs/286041/75606 (38927 симв.)
-- 03 404 https://www.sostav.ru/blogs/286436/86360 (177 симв.)
-- 04 404 https://www.sostav.ru/blogs/286436/99188 (177 симв.)
-- 05 200 https://www.fontanka.ru/2026/07/31/76547047/ (25425 симв.)
-- 06 200 https://www.sostav.ru/blogs/286041/73897 (20778 симв.)
+- 01 200 https://esterium.pro/ (15108 симв.)
+- 02 200 https://meralit.ru/ (6914 симв.)
+- 03 200 https://really-remont.ru/ (7687 симв.)
+- 04 200 https://remont.spb.ru/ (32793 симв.)
+- 05 200 https://scandy.group/ (5867 симв.)
+- 06 200 https://spb-ehitus.ru/ (23823 симв.)
+- 07 200 https://spb.studia-remontov.ru/ (35077 симв.)
+- 08 200 https://tetrapilon.ru/ (9574 симв.)
