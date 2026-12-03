@@ -184,9 +184,9 @@ def main():
         return finish([("ТАЙМЕР ПЕРЕНЕСЁН" if ok else "ТАЙМЕР НЕ ПЕРЕНЕСЁН") + f": https://youtu.be/{a[1]} — выйдет {human}" if ok else f"ТАЙМЕР НЕ ПЕРЕНЕСЁН: https://youtu.be/{a[1]}", msg])
     if mode == "thumb":                                        # новая обложка ещё не вышедшему ролику: thumb <id ролика> <серия> (Михаил 19.11: надпись меньше)
         vid, num = a[1], a[2]
-        LOCK = {"3U-NlUBrul4": "39", "9WkWQUeXjCk": "40", "2s6cvqVQV_w": "42", "Y2dZtLjoXKI": "43", "-SxEYxI4XyM": "44", "UrV5bt9F7wI": "45"}   # обложки v5 (Михаил 02.12 «Ставь»), опыт CTR до 08.12
+        LOCK = {"3U-NlUBrul4": "39", "9WkWQUeXjCk": "40", "2s6cvqVQV_w": "42", "Y2dZtLjoXKI": "43", "-SxEYxI4XyM": "44", "UrV5bt9F7wI": "45"}   # обложки v6 — у каждой серии своя схема (Михаил 03.12 08:17 «Ставь и делай новые варианты»)
         if vid in LOCK and "--force" not in a:
-            return finish([f"ОБЛОЖКА НЕ ЗАМЕНЕНА: у серии {LOCK[vid]} стоит обложка v5 (Михаил 02.12 «Ставь», опыт CTR до 08.12) — zametki/2026-12-02-oblozhki-v5.md; менять только с --force после «да» Михаила"])
+            return finish([f"ОБЛОЖКА НЕ ЗАМЕНЕНА: у серии {LOCK[vid]} стоит обложка v6 (Михаил 03.12 «Ставь») — zametki/2026-12-03-oblozhki-v6.md; менять только с --force после «да» Михаила"])
         it, st = card(num), yt.status(vid)
         if not st:
             return finish([f"ОБЛОЖКА НЕ ЗАМЕНЕНА: ролика {vid} нет на канале"])
