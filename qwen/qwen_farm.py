@@ -387,6 +387,8 @@ def publish(voice_dir, parts):
         k, v = f.stem, vd / "v" / f"{f.stem}.mp3"
         if not v.exists():
             continue
+        if md5(v) == md5(f) and (qj.get(k) or {}).get("use") == "pin":
+            continue                                           # уже стоит
         if md5(v) != md5(f):
             e = qj.get(k) or {}
             if not (e.get("use") in ("q", "pin") and (vd / "b" / f"{k}.mp3").exists() and e.get("v_md5") == md5(v)):
@@ -403,6 +405,8 @@ def publish(voice_dir, parts):
             f.unlink()
     wj(vd / "qwen.json", qj)
     wj(vd / "index.json", index)
+    if not (put or kept or skip):
+        (vd / ".unchanged").write_text("1")                   # нечего выкладывать
     nq = sum(1 for e in qj.values() if e.get("use") in ("q", "pin"))
     rep = [f"## Живой голос (Qwen) — {time.strftime('%Y-%m-%d %H:%M')} UTC",
            f"- в этот раз: Qwen {put}, оставлен нынешний голос {kept}, отложено {skip}",
