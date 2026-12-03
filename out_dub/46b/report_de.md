@@ -1,6 +1,6 @@
 # Дубляж 46b → de
 
-Реплик 114, озвучено 114, понято в среднем 91.7%; плохо понятых 15: [8, 10, 24, 35, 39, 48, 54, 61, 78, 108, 110, 124, 131, 172, 189]; ускорено больше ×1,15: [23, 24, 57, 79]; вылезли за окно: [79]. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 66.1 мин.
+Реплик 114, озвучено 114, понято в среднем 91.6%; плохо понятых 15: [8, 10, 24, 35, 39, 48, 54, 61, 78, 108, 110, 124, 131, 172, 189]; ускорено больше ×1,15: [23, 24, 57]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 66.1 мин.
 
 Дублей на реплику: 2; естественность выбранных (UTMOS): 3.39. Подъём вопросов +3.0 пт: [17, 21, 47, 54, 56, 74, 82, 138, 140, 142, 144, 150, 156, 158, 160, 166].
 
@@ -62,7 +62,7 @@
 | 76 | Барсик | Я понял! Дыхание тёплое и мокрое. В нём невидимый пар! | Ich hab's! Der Atem ist warm und feucht. Darin ist unsichtbarer Dampf! | 92.3 | 1 | 1.116 | 1.03 | 3.73 (3.5) | Ich hat's. Der Atem ist warm und feucht. Darin ist unsichtbarer Dampf. |
 | 77 | Барсик | А на морозе пар остывает. И становится маленьким облачком! | Und im Frost kühlt der Dampf ab. Und wird ein kleines Wölkchen! | 91.7 | 1 | 0.9 | 1.0 | 3.43 (4.08) | Und im Frost kühlt der Dampf ab und wird ein kleines Wäldchen. |
 | 78 | Пик | Точно, Барсик! Вот почему зимой изо рта идёт пар. | Genau, Barsik! Darum kommt im Winter Dampf aus dem Mund. | 70.0 | 2 | 1.45 | 1.0 | 2.72 (2.76) | Genau, Barsack. Darum kommt Himmlinger Dampf aus dem Mund. |
-| 79 | Пик | А летом и до́ма воздух тёплый. Пар не остывает. И его не ви́дно. | Im Sommer und zu Hause ist die Luft warm. Der Dampf kühlt nicht ab. Man sieht ihn nicht. | 100.0 | 0 | 1.193 | 1.43 | 4.46 (3.83) | Im Sommer und zu Hause ist die Luft warm. Der Dampf kühlt nicht ab. Man sieht ihn nicht. |
+| 79 | Пик | А летом и до́ма воздух тёплый. Пар не остывает. И его не ви́дно. | Im Sommer und drinnen ist es warm. Der Dampf bleibt unsichtbar. | 90.9 | 1 | 1.103 | 1.0 | 3.57 (3.83) | Im Sommer und Trünen ist es warm. Der Dampf bleibt unsichtbar. |
 | 80 | Филя | Значит, я тоже почти угадал! Оно остывает! | Dann hab ich auch fast richtig geraten! Er kühlt ab! | 100.0 | 0 | 0.92 | 1.0 | 2.83 (3.05) | Dann hab ich auch fast richtig geraten. Er kühlt ab. |
 | 81 | Пик | Почти, Филя! Не замерзает, а остывает. | Fast, Filya! Er friert nicht, er kühlt ab. | 87.5 | 1 | 1.19 | 1.08 | 2.59 (2.36) | Fast, Filia. Er friert nicht, er kühlt ab. |
 | 82 | Рон | А моя печка? Я совсем не угадал? | Und mein Ofen? Hab ich gar nicht richtig geraten? | 88.9 | 1 | 1.0 | 1.0 | 2.42 (2.58) | Und mein Ofen? Hab ich gar nicht richtig gehalten? |
