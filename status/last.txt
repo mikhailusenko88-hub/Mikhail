@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #89 2026-12-03 слот 2: Shorts https://youtube.com/shorts/iENDsq3Rw7I (public, без длинного), за 433 с
+ВЫЛОЖЕНО #90 2026-12-03 слот 3: Shorts https://youtube.com/shorts/JVHjPbHLS-E (public, без длинного), за 447 с
 
 {
- "title": "24 Countries, 3 Lives ❤️ USA vs Indonesia vs Russia | Country Marble Survival #8",
- "description": "Flagball Arena · Season 3, Race 8 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Bhutan ❤❤❤, Chile ❤❤❤, China ❤❤❤, Cuba ❤❤❤, Eswatini ❤❤❤, Guinea-Bissau ❤❤❤, Haiti ❤❤❤, Indonesia ❤❤❤, Ivory Coast ❤❤❤, Kyrgyzstan ❤❤❤, Lesotho ❤❤❤, Luxembourg ❤❤❤, Malaysia ❤❤❤, Mauritius ❤❤❤, Nigeria ❤❤❤, Palau ❤❤❤, Qatar ❤❤❤, Romania ❤❤❤, Russia ❤❤❤, Saint Kitts and Nevis ❤❤❤, Saint Vincent and the Grenadines ❤❤❤, South Sudan ❤❤❤, USA ❤❤❤, Uganda ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 9/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 89,
+ "title": "Türkiye vs Pakistan vs Chile ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #9",
+ "description": "Flagball Arena · Season 3, Race 9 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Belize ❤❤, Botswana ❤❤❤, Chile ❤❤, Equatorial Guinea ❤❤, Estonia ❤❤❤, Gabon ❤❤❤, Guinea ❤❤, Honduras ❤❤❤, Iceland ❤❤❤, Jordan ❤❤❤, Laos ❤❤❤, Lebanon ❤❤❤, Micronesia ❤❤❤, Pakistan ❤❤, Romania ❤❤, Saint Lucia ❤❤, San Marino ❤❤❤, Sierra Leone ❤❤❤, Solomon Islands ❤❤❤, Sri Lanka ❤❤, Sudan ❤❤❤, Tajikistan ❤❤, Türkiye ❤❤❤, Vanuatu ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 10/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 90,
  "date": "2026-12-03",
- "slot": 2,
+ "slot": 3,
  "season": 3,
  "round": 1,
- "heat": 8,
+ "heat": 9,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 8/67",
+ "label": "RACE 9/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "my",
-  "mu",
-  "ls",
-  "lu",
-  "kn",
-  "ru",
-  "vc",
-  "ng",
-  "us",
-  "bt",
-  "cn",
-  "ci",
-  "pw",
-  "ug",
-  "sz",
-  "qa",
-  "ht",
+  "vu",
+  "bw",
+  "sm",
+  "ga",
   "cl",
-  "ss",
-  "cu",
-  "gw",
-  "kg",
+  "sb",
+  "is",
+  "lk",
+  "bz",
+  "sd",
+  "sl",
+  "gn",
+  "tr",
+  "tj",
+  "lc",
+  "lb",
   "ro",
-  "id"
+  "hn",
+  "la",
+  "pk",
+  "gq",
+  "fm",
+  "jo",
+  "ee"
  ],
  "spans": [
   [
    7.800000000000001,
-   69.83333333333333,
-   73.43333333333332
+   72.89999999999999,
+   76.49999999999999
   ],
   [
-   77.03333333333332,
-   138.86666666666665,
-   142.46666666666664
+   80.09999999999998,
+   142.29999999999998,
+   145.89999999999998
   ],
   [
-   146.06666666666663,
-   209.59999999999997,
-   213.19999999999996
+   149.49999999999997,
+   213.2,
+   216.79999999999998
   ]
  ],
- "duration": 238.2,
+ "duration": 241.8,
  "heats_in_video": 1,
  "races": [
-  89
+  90
  ],
  "featured": [
-  "us",
-  "id",
-  "ru"
+  "tr",
+  "pk",
+  "cl"
  ]
 }
 
 --- журнал ---
-14:45:39 режим publish, гонка #89, 2026-12-03 слот 2, событие workflow_dispatch
-14:45:39 по плану: S3 RACE 8/67
-14:45:40 канал: Flagball Arena
-14:45:40 в этом видео заездов: 1 (раунд 1, осталось в раунде 60)
-гонка #89 2026-12-03 слот 2: S3 RACE 8/67, 24→16, участники: MYS MUS LSO LUX KNA RUS VCT NGA USA BTN CHN CIV PLW UGA SWZ QAT HTI CHL SSD CUB GNB KGZ ROU IDN
-  этап 1: 24→21, блоков 11 ['stairs', 'twin_rings', 'ring_gate', 'tunnels', 'glass', 'bumpers', 'pendulums', 'pushers', 'zigzag', 'trapdoors', 'comb'], Q-финиш 59.5 c, кадров 1861
-  этап 2: 21→19, блоков 11 ['rotor', 'glass', 'tunnels', 'trapdoors', 'stairs', 'sliders', 'ring_gate', 'pegs', 'split', 'pushers', 'twin_rings'], Q-финиш 59.3 c, кадров 1855
-  этап 3: 19→16, блоков 12 ['comb', 'stairs', 'rotor', 'trapdoors', 'zigzag', 'windmills', 'tunnels', 'twin_rings', 'drum', 'glass', 'pushers', 'split'], Q-финиш 61.0 c, кадров 1906
+22:30:45 режим publish, гонка #90, 2026-12-03 слот 3, событие workflow_dispatch
+22:30:45 по плану: S3 RACE 9/67
+22:30:46 канал: Flagball Arena
+22:30:46 в этом видео заездов: 1 (раунд 1, осталось в раунде 59)
+гонка #90 2026-12-03 слот 3: S3 RACE 9/67, 24→16, участники: VUT BWA SMR GAB CHL SLB ISL LKA BLZ SDN SLE GIN TUR TJK LCA LBN ROU HND LAO PAK GNQ FSM JOR EST
+  этап 1: 24→21, блоков 11 ['pushers', 'ring_gate', 'sliders', 'split', 'twin_rings', 'stairs', 'bumpers', 'pegs', 'zigzag', 'tunnels', 'drum'], Q-финиш 62.5 c, кадров 1953
+  этап 2: 21→19, блоков 12 ['glass', 'twin_rings', 'trapdoors', 'zigzag', 'sliders', 'drum', 'split', 'tunnels', 'windmills', 'pegs', 'pendulums', 'rotor'], Q-финиш 59.6 c, кадров 1866
+  этап 3: 19→16, блоков 13 ['windmills', 'comb', 'zigzag', 'sliders', 'ring_gate', 'pegs', 'glass', 'stairs', 'pushers', 'drum', 'tunnels', 'twin_rings', 'rotor'], Q-финиш 61.1 c, кадров 1911
 длительность ролика ≈ 4.0 мин
-готово: 7146 кадров за 411 с
-кадров 7146, 3.97 мин, рендер 412 с
-выжили: UGA IDN KNA HTI MUS LSO LUX QAT VCT KGZ GNB USA BTN NGA RUS CHN
-14:52:31 заезд 1/1 готов: 127 МБ, 412 с
-14:52:32 видео готово: 127 МБ, 4.0 мин, 413 с с начала; название: 24 Countries, 3 Lives ❤️ USA vs Indonesia vs Russia | Country Marble Survival #8
-14:52:51 Shorts готов: 26 с — USA ❤️❤️❤️ vs Indonesia ❤️❤️❤️ vs Russia ❤️❤️❤️ — Who Survives? #shorts
-14:52:51 длинное видео в этом слоте: нет (только Shorts)
-14:52:53 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+готово: 7254 кадров за 423 с
+кадров 7254, 4.03 мин, рендер 424 с
+выжили: LCA GAB BLZ TJK GNQ SLB GIN PAK FSM SDN BWA VUT SLE CHL HND ROU
+22:37:50 заезд 1/1 готов: 130 МБ, 425 с
+22:37:51 видео готово: 130 МБ, 4.0 мин, 426 с с начала; название: Türkiye vs Pakistan vs Chile ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #9
+22:38:10 Shorts готов: 26 с — Türkiye ❤️❤️❤️ vs Pakistan ❤️❤️ vs Chile ❤️❤️ — Who Survives? #shorts
+22:38:10 длинное видео в этом слоте: нет (только Shorts)
+22:38:12 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
