@@ -1,20 +1,80 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "85",
- "videos": "77",
+ "subs": "90",
+ "videos": "79",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 55
+   "n": 56
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 65
+   "n": 66
   }
  ],
  "last": [
+  {
+   "id": "KipDUECNzwE",
+   "title": "Бабочка зимой?! 🐱 Кот Барсик | 43 серия #shorts",
+   "published": "2026-12-03T07:30:04Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT23S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "Y2dZtLjoXKI",
+   "title": "🦋 БАБОЧКА ЗИМОЙ?! Куда прячутся бабочки | Кот Барсик | Новая серия 43",
+   "published": "2026-12-03T06:30:04Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M14S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "bxwS6Egy_CA",
+   "title": "Почему ёлка зимой зелёная?! 🐱 Кот Барсик | 45 серия #shorts",
+   "published": "2026-12-02T10:56:39Z",
+   "privacy": "private",
+   "publishAt": "2026-12-05T07:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT22S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "UrV5bt9F7wI",
+   "title": "🌲 ПОЧЕМУ ЁЛКА ЗИМОЙ ЗЕЛЁНАЯ?! Секрет колючей шубки | Кот Барсик | Новая серия 45",
+   "published": "2026-12-02T10:55:47Z",
+   "privacy": "private",
+   "publishAt": "2026-12-05T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M9S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "7qrfLsifEBc",
+   "title": "🐱 КОТ БАРСИК — 3 серии подряд! Будильник, бабочка и скрипучий снег | Мультики для детей",
+   "published": "2026-12-02T09:45:04Z",
+   "privacy": "private",
+   "publishAt": "2026-12-09T08:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT25M8S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "2frUx8xZu24",
    "title": "Почему снег скрипит?! 🐱 Кот Барсик | 44 серия #shorts",
@@ -32,34 +92,10 @@
    "title": "🐾 ПОЧЕМУ СНЕГ СКРИПИТ?! Секрет морозного скрипа | Кот Барсик | Новая серия 44",
    "published": "2026-12-02T07:50:50Z",
    "privacy": "private",
-   "publishAt": "2026-12-03T23:00:00Z",
+   "publishAt": "2026-12-04T06:30:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT8M40S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "KipDUECNzwE",
-   "title": "Бабочка зимой?! 🐱 Кот Барсик | 43 серия #shorts",
-   "published": "2026-12-02T07:49:25Z",
-   "privacy": "private",
-   "publishAt": "2026-12-03T07:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT23S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "Y2dZtLjoXKI",
-   "title": "🦋 БАБОЧКА ЗИМОЙ?! Куда прячутся бабочки | Кот Барсик | Новая серия 43",
-   "published": "2026-12-02T07:39:53Z",
-   "privacy": "private",
-   "publishAt": "2026-12-02T23:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M14S",
    "views": 0,
    "likes": 0
   },
@@ -72,7 +108,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT26S",
-   "views": 0,
+   "views": 1,
    "likes": 0
   },
   {
@@ -84,8 +120,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M15S",
-   "views": 224,
-   "likes": 0
+   "views": 684,
+   "likes": 2
   },
   {
    "id": "7iOil55C5UI",
@@ -96,8 +132,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT23S",
-   "views": 2,
-   "likes": 0
+   "views": 17,
+   "likes": 1
   },
   {
    "id": "gMOUtnaFbMo",
@@ -108,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M14S",
-   "views": 518,
+   "views": 592,
    "likes": 0
   },
   {
@@ -132,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT26S",
-   "views": 2,
+   "views": 4,
    "likes": 0
   },
   {
@@ -144,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M30S",
-   "views": 1706,
+   "views": 1800,
    "likes": 4
   },
   {
@@ -156,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT24S",
-   "views": 11,
+   "views": 13,
    "likes": 0
   },
   {
@@ -168,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M15S",
-   "views": 2238,
+   "views": 2249,
    "likes": 4
   },
   {
@@ -180,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT28M56S",
-   "views": 455,
+   "views": 476,
    "likes": 0
   },
   {
@@ -192,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT27S",
-   "views": 8,
+   "views": 15,
    "likes": 0
   },
   {
@@ -204,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT5M38S",
-   "views": 1633,
+   "views": 1646,
    "likes": 5
   },
   {
@@ -216,44 +252,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT28S",
-   "views": 210,
-   "likes": 6
-  },
-  {
-   "id": "mo1ZnkhjVYI",
-   "title": "🧊 ЛУЖА СТАЛА ЛЬДОМ?! Секрет мороза | Кот Барсик | Новая серия 37",
-   "published": "2026-11-27T06:30:31Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT5M56S",
-   "views": 1694,
-   "likes": 2
-  },
-  {
-   "id": "EuvuGeu65bU",
-   "title": "Куда ушёл снеговик?! 🐱 Кот Барсик | 36 серия #shorts",
-   "published": "2026-11-26T13:30:36Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT25S",
-   "views": 86,
-   "likes": 2
-  },
-  {
-   "id": "P6UAa77a-vE",
-   "title": "⛄ КУДА УШЁЛ СНЕГОВИК?! Тайна оттепели | Кот Барсик | Новая серия 36",
-   "published": "2026-11-26T06:30:35Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT5M42S",
-   "views": 1987,
-   "likes": 5
+   "views": 666,
+   "likes": 13
   }
  ]
 }
