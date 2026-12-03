@@ -11,11 +11,23 @@ concurrency:
   group: golos-ruprobe-${{ github.run_id }}   # 03.12: пробы не отменяют друг друга
   cancel-in-progress: true
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      eng: ${{ steps.e.outputs.eng }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: e
+        run: |
+          # строка «eng=qwen17cs1,qwen17cs2» в ru_probe_request.txt — свои движки; без неё шесть дублей Qwen 1.7B
+          E=$(grep -oP 'eng=\K\S+' ru_probe_request.txt || echo qwen17s1,qwen17s2,qwen17s3,qwen17s4,qwen17s5,qwen17s6)
+          echo "eng=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1].split(',')))" "$E")" >> $GITHUB_OUTPUT
   probe:
+    needs: plan
     strategy:
       fail-fast: false
       matrix:
-        eng: [qwen17s1, qwen17s2, qwen17s3, qwen17s4, qwen17s5, qwen17s6]
+        eng: ${{ fromJSON(needs.plan.outputs.eng) }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
