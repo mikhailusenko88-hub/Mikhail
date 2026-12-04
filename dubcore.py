@@ -156,6 +156,28 @@ def kokoro(text, lang, voice, speed=1.0):
     return np.concatenate(parts) if parts else silence(0.1)
 
 
+def kokoro_ipa(text, lang, voice, speed=1.0, g2p="tl"):
+    """04.12: язык без своего свободного голоса (индонезийский, тагальский) — Kokoro (Apache-2.0) голосом другого языка
+    читает не текст, а звуки (МФА) по нашим правилам tl_g2p.py (g2p_id — индонезийский, g2p — тагальский)."""
+    import tl_g2p
+    from kokoro import KPipeline
+    if lang not in _kp:
+        _kp[lang] = KPipeline(lang_code=lang)
+    p = _kp[lang]
+    ps = (tl_g2p.g2p_id if g2p == "id" else tl_g2p.g2p)(text)
+    vocab = getattr(getattr(p, "model", None), "vocab", None)
+    if vocab:
+        ps = "".join(c for c in ps if c in vocab or c == " ")
+    parts = []
+    for r in p.generate_from_tokens(tokens=ps, voice=voice, speed=speed):
+        a = getattr(r, "audio", None)
+        if a is None and isinstance(r, tuple):
+            a = r[2]
+        if a is not None:
+            parts.append(to_np(a))
+    return np.concatenate(parts) if parts else silence(0.1)
+
+
 _canora = {}
 
 
@@ -222,6 +244,11 @@ def piper(text, model, speed=1.0):
 
 
 def source(text, spec):
+    if spec.get("plain"):      # 04.12: снять знаки ударения/качества гласных (é) для голосов, читающих текст
+        import tl_g2p
+        text = tl_g2p.plain(text)
+    if spec["engine"] == "kokoro_ipa":
+        return kokoro_ipa(text, spec["lang"], spec["voice"], spec.get("speed", 1.0), spec.get("g2p", "tl"))
     if spec["engine"] == "kokoro":
         return kokoro(text, spec["lang"], spec["voice"], spec.get("speed", 1.0))
     if spec["engine"] == "piper":

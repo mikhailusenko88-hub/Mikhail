@@ -55,7 +55,9 @@ WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|
       "es": r"^(qué|dónde|quién|quiénes|por qué|cómo|cuándo|cuál|cuánto|adónde)\b", "pt": r"^(o que|que|onde|quem|por que|porque|como|quando|qual|quanto)\b",
       "fr": r"^(qu[e']|quoi|où|qui|pourquoi|comment|quand|quel|combien)",
       # 30.11 (Claude, Михаил: «хинди проверь»): в хинди вопросительное слово стоит где угодно, «क्या» в начале — частица вопроса «да/нет»
-      "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)"}
+      "hi": r"(कहाँ|कहां|कौन|क्यों|कैसे|कैसा|कैसी|कब|कितन|किस|किधर|[\u0900-\u097F]\s+क्या)",
+      # 04.12: индонезийский — «apa» в начале бывает и частицей вопроса «да/нет», её не считаем вопросительным словом
+      "id": r"(siapa|kenapa|mengapa|bagaimana|di ?mana|ke ?mana|dari ?mana|kapan|berapa|yang ?mana)\b"}
 
 
 def yesno(text):
@@ -265,13 +267,21 @@ def main():
         for attempt in range(3 + n_takes - 1):
             try:
                 tgt = target if not failed else min(window, target * 1.3)   # после неразборчивой попытки — можно чуть длиннее (в паузу)
-                a, info, used, ratio = render_fit(text, spec, refs[name], f0s[name], pre, tgt)
+                sp = spec
+                if spec.get("alts"):   # 04.12 (индонезийский): попытки по очереди разными голосами-основами — остаётся лучший на герое
+                    alt = spec["alts"][attempt % len(spec["alts"])]
+                    sp = {k: v for k, v in spec.items() if k != "alts"}
+                    if alt.get("engine") and alt["engine"] != sp.get("engine"):
+                        sp = {"speed": sp.get("speed", 1.0)}
+                    sp.update(alt)
+                a, info, used, ratio = render_fit(text, sp, refs[name], f0s[name], pre, tgt)
+                used = dict(used, src=sp.get("engine", "") + ":" + str(sp.get("voice") or sp.get("lang", "")))
                 heard = D.heard(a, LANG, G.get("whisper_lang", {}).get(LANG, G.get("whisper", "small")))
                 clear, extra = D.clear_pct(text, heard)
                 if LANG in G.get("by_chars", []):       # хинди: написание слов «плавает» — считаем по буквам
                     clear, extra = D.char_pct(text, heard), 0
                 cand = {"a": a, "heard": heard, "clear": clear, "extra": extra, "shift": info["shift_st"],
-                        "speed": used.get("speed", 1.0), "ratio": round(ratio, 2), "tk": D.LAST.get("tk")}
+                        "speed": used.get("speed", 1.0), "ratio": round(ratio, 2), "tk": D.LAST.get("tk"), "src": used.get("src")}
                 if LANG in G.get("by_chars", []):       # и по словам (без огласовок, алиф = алиф) — строже, для сравнения проб
                     cand["words"] = D.clear_pct(" ".join(D.norm_chars(w) for w in text.split()),
                                                 " ".join(D.norm_chars(w) for w in heard.split()))[0]
@@ -326,6 +336,8 @@ def main():
         dub[i] = a
         if best.get("words") is not None:
             row["words"] = best["words"]
+        if best.get("src"):
+            row["src"] = best["src"]
         if best.get("tk"):
             row["tk"] = best["tk"]
         if best.get("mos") is not None:
