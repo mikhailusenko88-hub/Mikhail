@@ -1,3 +1,4 @@
 # имя | адрес | desktop|mobile | js
-# 30.11.2026 — цена под выбором цвета на телефоне (повтор без знака «или» в js)
-a908m | https://nashdekor.ru/p/a908/?s=304 | mobile | setTimeout(()=>{const b=document.querySelector('aside.buy'), p=b.previousElementSibling;console.error('CHECK buy prev='+(p ? p.className : 'нет')+' top='+Math.round(b.getBoundingClientRect().top+scrollY));window.scrollTo(0,520)},300)
+# 04.12.2026 — проверка 3D прачечной 100/5 на шведском сервере
+prachka-d | http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ | desktop | console.error('CHECK title='+document.title+' canvas='+!!document.querySelector('canvas')+' THREE='+(typeof THREE))
+prachka-m | http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ | mobile
