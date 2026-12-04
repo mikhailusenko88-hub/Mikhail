@@ -1,4 +1,7 @@
 # Снятые страницы
 
-- 01 302 https://aliexpress.ru/wholesale?SearchText=%D0%B1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%204%20%D1%88%D1%82 (50 симв.)
-- 02 302 https://aliexpress.ru/wholesale?SearchText=%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%2056%20%D1%81%D0%BC (50 симв.)
+- 01 200 https://t.me/s/nashdekorspb (5254 симв.)
+- 02 404 https://reviews.yandex.ru/shop/nashdekor.ru (6427 симв.)
+- 03 200 https://t.me/s/pressfeed (7853 симв.)
+- 04 200 https://pressfeed.ru/ (8189 симв.)
+- 05 200 https://www.sostav.ru/blogs/policy/blog (15925 симв.)

@@ -1,27 +1,191 @@
-URL: https://aliexpress.ru/wholesale?SearchText=%D0%B1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%204%20%D1%88%D1%82
-КОД: 302
+URL: https://t.me/s/nashdekorspb
+КОД: 200
 ЗАГОЛОВКИ:
-Date: Thu, 03 Dec 2026 22:02:04 GMT
-Content-Type: application/json
-Content-Length: 50
+Server: nginx/1.30.7
+Date: Fri, 04 Dec 2026 05:54:05 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 93798
 Connection: close
-Server: Tengine
-Set-Cookie: ali_apache_id=33.22.117.206.1796335324481.244978.2; path=/; domain=.aliexpress.com; expires=Wed, 30-Nov-2084 01:01:01 GMT
-Access-Control-Allow-Credentials: true
-Content-Security-Policy: frame-ancestors 'self' https://aliexpress.ru https://*.aliexpress.ru https://hleb.aeportals.ru https://metrika.yandex.ru
-Location: https://aliexpress.ru/wholesale?SearchText=%D0%B1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%8F%D1%89%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5%204%20%D1%88%D1%82
-Set-Cookie: aer_ec=1NyXrF+yAtLMUQWR2PY1NBXQ7h4mPciuen+OH3glEGijtmjsfBeI8FfgQ1f5HPTvUrdz2DQVOGNZLCthRGTinmWwDyIhbDvBAHaNRFibWT8=; Path=/; Domain=aliexpress.ru; Max-Age=315360000; Expires=Sun, 30 Nov 2036 22:02:04 GMT; Secure; HttpOnly; SameSite=None
-Vary: Origin
-X-Aer-Trace-Id: a16b50be375f6e78ce2fe42a94716740
-X-Application-Context: mixer-api:prod
-Strict-Transport-Security: max-age=31536000; includeSubDomains
-EagleEye-TraceId: 211675ce17963353244777879e360a
-X-Request-Id: b8310f7b8b592d34c183766d60bc3721
-X-Aer-Trace-id: a16b50be375f6e78ce2fe42a94716740
-EagleEye-TraceId: 211675ce17963353244777879e360a
-Strict-Transport-Security: max-age=31536000
-Timing-Allow-Origin: *
+Set-Cookie: stel_ssid=efe42712c66bc9599d_14736046984005560650; expires=Sat, 05 Dec 2026 05:54:05 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-{"data":{"code":"OK","message":"Result is empty"}}
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 66 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ Потолочные плинтусы и уголки 
+Потолочные плинтусы под покраску — от лаконичного A38 20×20 мм до A503 под светодиодную подсветку.
+Уголки A116 и A06 закрывают внешние углы и торцы стеновых панелей.
+ 10 views 16:00 
+ Потолочные плинтусы Уголки 
+ Наш декор — стеновые панели и молдинги 
+ Расчёт стены в 3D — на сайте 
+1. Укажите ширину и высоту стены.
+2. Выберите панель — под покраску или под дерево.
+3. Выберите цвет — стена в 3D перекрасится.
+Сразу видно, сколько нужно штук и коробок и сколько это стоит; можно добавить плинтус и потолочный плинтус. Расчёт уходит вместе с заявкой — менеджер подтвердит наличие и сроки.
+Или напишите нашему боту, например «А907 3,2 на 2,7» — он посчитает прямо в Telegram.
+ 11 views 16:00 
+ Рассчитать стену 
+ Посчитать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Дизайнерам и бригадам 
+• 3D-модели всех 105 профилей в натуральную величину: FBX для 3ds Max и Corona, DAE для SketchUp, OBJ, GLB и сечения DXF для AutoCAD, ArchiCAD и Revit. Пришлём ссылкой.
+• Расчёт по проекту: пришлите развёртку стены — вернём спецификацию по артикулам и смету.
+• Счёт и закрывающие документы для компаний и ИП, по ЭДО или на бумаге.
+Напишите боту «3D-модели» и в какой программе работаете.
+ 16 views 16:00 
+ Написать в Telegram 
+ Для дизайнеров на сайте 
+ Наш декор — стеновые панели и молдинги 
+ Доставка и оплата 
+• По Санкт-Петербургу — 1–2 дня, по Ленобласти — 1–3 дня после оплаты, по тарифу перевозчика. Стоимость называем до оплаты.
+• В Москву и другие города — транспортной компанией, доставку оплачивает получатель.
+• Панели длиной 3 м едут в машине с кузовом от 3 м.
+• Оплата: частным покупателям — через СБП по ссылке, чек на e-mail; компаниям и ИП — по счёту.
+• Возврат — в течение 7 дней, если товар не распилен, не окрашен и не монтировался.
+ 20 views 16:00 
+ Доставка Оплата и возврат 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели, плинтусы и молдинги в Санкт-Петербурге.
+• Реечные панели под покраску — 18 профилей, длина 3 м
+• Панели под дерево — 28 декоров, красить не нужно
+• Напольные плинтусы — 27 профилей, есть с каналом для кабеля и с подсветкой
+• Молдинги — 28 профилей для буазери и обрамления
+• Потолочные плинтусы и уголки 
+ Расчёт стены в 3D : размер стены → панель → цвет, и сразу штуки, коробки и сумма.
+Цены, наличие и заказ — в нашем боте: напишите артикул, например «А907 3,2 на 2,7», и он посчитает.
+Доставка по Санкт-Петербургу и Ленобласти, в другие города — транспортной компанией.
+ 23 views 16:01 
+ Каталог на сайте 
+ Рассчитать стену Написать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели и молдинги pinned a photo
+ 16:01 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Под дерево: «орех тёмный» 3-9 
+Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
+• 120×12×3000 мм — от пола до потолка, без стыков
+• ударопрочная и влагостойкая
+• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ 3-9 — фото, 3D, цена 
+ Примерить на свою стену Все декоры 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус A703 — с каналом для кабеля 
+Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
+• 80×15×2000 мм
+• белый, под покраску в цвет стены
+• ударопрочный и влагостойкий
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ A703 — фото, 3D, цена 
+ Все плинтусы Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ Читать статью 
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ Читать статью 
+ Посчитать панели на стену
 
 ССЫЛКИ:
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=efe42712c66bc9599d_14736046984005560650
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=71
+/s/nashdekorspb?before=91
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/?utm_source=tg
+https://nashdekor.ru/catalog/moldingi/?utm_source=tg
+https://nashdekor.ru/catalog/paneli-pod-derevo/
+https://nashdekor.ru/catalog/paneli-pod-derevo/?utm_source=tg
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/catalog/plintusy/?utm_source=tg
+https://nashdekor.ru/catalog/reechnye-paneli/?utm_source=tg
+https://nashdekor.ru/catalog/ugolki/?utm_source=tg
+https://nashdekor.ru/dostavka/?utm_source=tg
+https://nashdekor.ru/oplata/?utm_source=tg
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/3-9/
+https://nashdekor.ru/p/a703/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/71
+https://t.me/nashdekorspb/72
+https://t.me/nashdekorspb/73
+https://t.me/nashdekorspb/74
+https://t.me/nashdekorspb/75
+https://t.me/nashdekorspb/76
+https://t.me/nashdekorspb/77
+https://t.me/nashdekorspb/77?single
+https://t.me/nashdekorspb/78?single
+https://t.me/nashdekorspb/79?single
+https://t.me/nashdekorspb/80
+https://t.me/nashdekorspb/81
+https://t.me/nashdekorspb/81?single
+https://t.me/nashdekorspb/82?single
+https://t.me/nashdekorspb/83?single
+https://t.me/nashdekorspb/84
+https://t.me/nashdekorspb/85
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
