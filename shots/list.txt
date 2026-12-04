@@ -1,4 +1,1 @@
 # имя | адрес | desktop|mobile | js
-# 04.12.2026 — проверка 3D прачечной 100/5 на шведском сервере
-prachka-d | http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ | desktop | console.error('CHECK title='+document.title+' canvas='+!!document.querySelector('canvas')+' THREE='+(typeof THREE))
-prachka-m | http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ | mobile
