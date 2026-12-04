@@ -18,7 +18,6 @@ MAP = [("ng", "ŋ"), ("ch", "ʧ"), ("ts", "ʧ"), ("sh", "ʃ"), ("ll", "lj"), ("�
        ("b", "b"), ("c", "k"), ("d", "d"), ("f", "f"), ("g", "ɡ"), ("h", "h"), ("j", "ʤ"), ("k", "k"), ("l", "l"),
        ("m", "m"), ("n", "n"), ("p", "p"), ("q", "k"), ("r", "ɾ"), ("s", "s"), ("t", "t"), ("v", "b"), ("w", "w"),
        ("x", "ks"), ("y", "j"), ("z", "s")]
-CLUSTER2 = {"p", "b", "t", "d", "k", "ɡ", "f"}   # «tr», «pl», «bl»… — вторая согласная тянется к ударному слогу
 
 
 def plain(text):
@@ -73,17 +72,9 @@ def word(w):
     if stressed is None and lw not in UNSTRESSED:
         stressed = vi[-2] if len(vi) >= 2 else vi[0]
     if stressed is not None:
-        prev_v = max([k for k in vi if k < stressed], default=-1)
-        cons = list(range(prev_v + 1, stressed))
-        if prev_v < 0:
-            on = cons[0] if cons else stressed
-        elif len(cons) >= 2 and ph[cons[-1]] in ("ɾ", "l") and ph[cons[-2]] in CLUSTER2:
-            on = cons[-2]
-        elif cons:
-            on = cons[-1]
-        else:
-            on = stressed
-        ph.insert(on, "ˈ")
+        # знак ударения — прямо перед ударной гласной, как у Kokoro («kˈOkəɹO», испанский espeak «tˈapa»);
+        # проба t1 (знак перед согласной) — голос вставлял лишнее «е»: «Etap», «hulat», «su bukane»
+        ph.insert(stressed, "ˈ")
     out = "".join(ph)
     if glottal_end and out[-1:] in VOW:
         out += "ʔ"

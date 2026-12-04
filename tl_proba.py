@@ -173,8 +173,18 @@ def main():
     except Exception:
         traceback.print_exc()
         best = []
+    NAT = CFG.get("natref") or {}
     for vk in best:
         rows, pieces = [], []
+        vrefs = dict(refs)
+        if NAT:   # «родной» образец героя (как у хинди 01.12): его же реплики этим голосом, высота и форманты к герою
+            for who, F in NAT.items():
+                mine = [srcs[vk][i] for i, w, _ in CFG["lines"] if w == who and i in srcs[vk]][:4]
+                if who in f0s and mine:
+                    pcs = [x for a in mine for x in (D.trim(D.change(a, f0=f0s[who], F=F)), D.silence(0.3))]
+                    p = os.path.join(OUT, f"natref_{vk}_{G['slug'].get(who, who)}.wav")
+                    D.save(np.concatenate(pcs), p)
+                    vrefs[who] = p
         for i, who, text in CFG["lines"]:
             if i not in srcs[vk]:
                 continue
@@ -182,9 +192,9 @@ def main():
             try:
                 s = srcs[vk][i]
                 hero = G["heroes"].get(who, {})
-                if hero.get("pre_all"):
+                if hero.get("pre_all") and vrefs[who] == refs[who]:
                     s = D.change(s, f0=hero["pre_all"].get("f0", 0), F=hero["pre_all"].get("F", 1.0))
-                raw = D.vc(s, refs[who])
+                raw = D.vc(s, vrefs[who])
                 a, shift = D.match_pitch(raw, f0s[who], 1.5)
                 a = D.trim(a)
                 pieces.append(a)

@@ -1,29 +1,127 @@
 {
-  "_": "04.12.2026: проба тагальского (филиппинского) на 16 репликах серии 44 (сборка 44b). Перевод Claude; знаки ударения — для чтения по нашим правилам (tl_g2p.py), распознаватель сверяется с текстом без них.",
-  "build": "44b",
-  "lines": [
-    ["1", "Топа", "Uy! Naririníg ba ninyó? Lumalangitngít ang niyébe!"],
-    ["4", "Рон", "Krik-krik! Kumakantá ang niyébe!"],
-    ["8", "Филя", "Tingnán ninyó, isáng butil ng niyébe! Ang liít-liít! Lumalangitngít ba itó?"],
-    ["9", "Барсик", "Bakít lumalangitngít ang niyébe? Iyán ang palaisipan!"],
-    ["10", "Пик", "Alamín natin! Sinó ang may hulà?"],
-    ["11", "Пик", "Anó sa tingín ninyó, mga batà? Bakít itó lumalangitngít?"],
-    ["12", "Рон", "Alam ko! May nakaupô sa ilalim ng niyébe! At sumisiyáp!"],
-    ["13", "Топа", "O baká ang mga paá ko ang lumalangitngít? Malalakí silá."],
-    ["14", "Филя", "O baká nababalì ang mga butil ng niyébe? Tik, at lumalangitngít!"],
-    ["15", "Пик", "Tatlóng hulà! Subukan natin isá-isá. Una, ang hulà ni Ron!"],
-    ["16", "Рон", "Hukay, hukay! Hoy, sinó ang sumisiyáp diyán? Lumabás ka!"],
-    ["18", "Пик", "Ron, akó lang ang sumisiyáp dito! At walâ akó sa ilalim ng niyébe!"],
-    ["24", "Рон", "Waláng tao. Niyébe lang, at niyébe pa."],
-    ["25", "Барсик", "Isáng hulà, talò na. Ngayón, ang mga paá ni Topa!"],
-    ["26", "Топа", "Subukan natin sa bahay! Waláng niyébe doón."],
-    ["28", "Топа", "Tap, tap! Naririníg ba ninyó? Hindî lumalangitngít ang mga paá ko!"]
+ "_": "04.12.2026: проба тагальского (филиппинского) на 16 репликах серии 44 (сборка 44b). Перевод Claude; знаки ударения — для чтения по нашим правилам (tl_g2p.py), распознаватель сверяется с текстом без них.",
+ "build": "44b",
+ "lines": [
+  [
+   "1",
+   "Топа",
+   "Uy! Naririníg ba ninyó? Lumalangitngít ang niyébe!"
   ],
-  "variants": {
-    "es_ipa": {"engine": "kokoro_ipa", "lang": "e", "voice": "ef_dora", "male": "em_alex"},
-    "it_ipa": {"engine": "kokoro_ipa", "lang": "i", "voice": "if_sara", "male": "im_nicola"},
-    "es_txt": {"engine": "kokoro", "lang": "e", "voice": "ef_dora", "male": "em_alex"},
-    "ms_mtl": {"engine": "mtl", "lang": "ms", "ref_default": true, "cfg": 0.5, "exag": 0.5},
-    "kontrol_edge": {"engine": "edge", "voice": "fil-PH-BlessicaNeural", "male": "fil-PH-AngeloNeural", "_": "только мерка — голос Microsoft несвободный, в ролики не идёт"}
+  [
+   "4",
+   "Рон",
+   "Krik-krik! Kumakantá ang niyébe!"
+  ],
+  [
+   "8",
+   "Филя",
+   "Tingnán ninyó, isáng butil ng niyébe! Ang liít-liít! Lumalangitngít ba itó?"
+  ],
+  [
+   "9",
+   "Барсик",
+   "Bakít lumalangitngít ang niyébe? Iyán ang palaisipan!"
+  ],
+  [
+   "10",
+   "Пик",
+   "Alamín natin! Sinó ang may hulà?"
+  ],
+  [
+   "11",
+   "Пик",
+   "Anó sa tingín ninyó, mga batà? Bakít itó lumalangitngít?"
+  ],
+  [
+   "12",
+   "Рон",
+   "Alam ko! May nakaupô sa ilalim ng niyébe! At sumisiyáp!"
+  ],
+  [
+   "13",
+   "Топа",
+   "O baká ang mga paá ko ang lumalangitngít? Malalakí silá."
+  ],
+  [
+   "14",
+   "Филя",
+   "O baká nababalì ang mga butil ng niyébe? Tik, at lumalangitngít!"
+  ],
+  [
+   "15",
+   "Пик",
+   "Tatlóng hulà! Subukan natin isá-isá. Una, ang hulà ni Ron!"
+  ],
+  [
+   "16",
+   "Рон",
+   "Hukay, hukay! Hoy, sinó ang sumisiyáp diyán? Lumabás ka!"
+  ],
+  [
+   "18",
+   "Пик",
+   "Ron, akó lang ang sumisiyáp dito! At walâ akó sa ilalim ng niyébe!"
+  ],
+  [
+   "24",
+   "Рон",
+   "Waláng tao. Niyébe lang, at niyébe pa."
+  ],
+  [
+   "25",
+   "Барсик",
+   "Isáng hulà, talò na. Ngayón, ang mga paá ni Topa!"
+  ],
+  [
+   "26",
+   "Топа",
+   "Subukan natin sa bahay! Waláng niyébe doón."
+  ],
+  [
+   "28",
+   "Топа",
+   "Tap, tap! Naririníg ba ninyó? Hindî lumalangitngít ang mga paá ko!"
+  ]
+ ],
+ "variants": {
+  "es_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "e",
+   "voice": "ef_dora",
+   "male": "em_alex"
+  },
+  "it_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "i",
+   "voice": "if_sara",
+   "male": "im_nicola"
+  },
+  "es_txt": {
+   "engine": "kokoro",
+   "lang": "e",
+   "voice": "ef_dora",
+   "male": "em_alex"
+  },
+  "ms_mtl": {
+   "engine": "mtl",
+   "lang": "ms",
+   "ref_default": true,
+   "cfg": 0.5,
+   "exag": 0.5
+  },
+  "kontrol_edge": {
+   "engine": "edge",
+   "voice": "fil-PH-BlessicaNeural",
+   "male": "fil-PH-AngeloNeural",
+   "_": "только мерка — голос Microsoft несвободный, в ролики не идёт"
   }
+ },
+ "natref": {
+  "Барсик": 1.08,
+  "Рон": 0.97,
+  "Пик": 1.25,
+  "Топа": 1.0,
+  "Филя": 1.0
+ },
+ "_natref": "t2: образец героя для перекраски — его реплики тем же тагальским голосом со сдвигом высоты к герою (F — форманты), как natref у хинди"
 }
