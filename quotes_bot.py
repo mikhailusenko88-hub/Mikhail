@@ -1,4 +1,5 @@
-"""Бот «Живые строки»: выкладывает готовые ролики-цитаты по плану в 09:00, 14:00 и 19:00 МСК.
+"""Бот «Живые строки»: выкладывает готовые ролики-цитаты по плану в 09:00, 14:00 и 19:00 МСК
+(05–10.12.2026 — ещё и в 11:30: вторая переписка, H57).
 
   quotes tick    — запускает cron каждые 10 минут (сам решает, пора ли)
   quotes status  — что выложено и что дальше
@@ -20,6 +21,12 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 MSK = dt.timezone(dt.timedelta(hours=3))
 SLOTS = ["09:00", "14:00", "19:00"]
+SLOTS4 = ["09:00", "11:30", "14:00", "19:00"]   # H57: вторая переписка в 11:30
+SLOTS4_FROM, SLOTS4_UNTIL = dt.date(2026, 12, 5), dt.date(2026, 12, 10)
+
+
+def slots_for(day):
+    return SLOTS4 if SLOTS4_FROM <= day <= SLOTS4_UNTIL else SLOTS
 LATE_OK = dt.timedelta(hours=3)          # слот считается «своим» ещё 3 часа
 RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail"
 STATE = BASE / "state.json"
@@ -89,13 +96,23 @@ def ensure_file(v):
 
 
 def due_slot(now, st):
-    for s in reversed(SLOTS):
+    for s in reversed(slots_for(now.date())):
         h, m = map(int, s.split(":"))
         t = now.replace(hour=h, minute=m, second=0, microsecond=0)
         key = f"{t:%Y-%m-%d} {s}"
         if t <= now and now - t < LATE_OK and key not in st["slots_done"]:
             return key
     return None
+
+
+def earlier_slots(key):
+    """Слоты того же дня раньше выложенного — считать пройденными, чтобы пропущенный не догонял пачкой (H57)."""
+    try:
+        day, hm = key.split()[:2]
+        d = dt.date.fromisoformat(day)
+    except ValueError:
+        return []
+    return [f"{day} {s}" for s in slots_for(d) if s < hm]
 
 
 def upload(v, path, cfg):
@@ -126,7 +143,7 @@ def post(st, cfg, key):
         return False
     path = ensure_file(v)
     link = upload(v, path, cfg)
-    st["slots_done"] = (st["slots_done"] + [key])[-200:]
+    st["slots_done"] = (st["slots_done"] + [key] + earlier_slots(key))[-200:]
     st["posted"].append({"n": v["n"], "name": v["name"], "slot": key, "link": link})
     st["next"] = v["n"] + 1
     save_state(st)
@@ -175,7 +192,7 @@ def status():
         now = dt.datetime.now(MSK)
         nxt = None
         for d in range(0, 3):
-            for s in SLOTS:
+            for s in slots_for((now + dt.timedelta(days=d)).date()):
                 h, m = map(int, s.split(":"))
                 t = (now + dt.timedelta(days=d)).replace(hour=h, minute=m, second=0, microsecond=0)
                 if t + LATE_OK > now and f"{t:%Y-%m-%d} {s}" not in st["slots_done"]:

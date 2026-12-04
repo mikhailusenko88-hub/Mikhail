@@ -298,6 +298,8 @@ def render_chat(v, out_path, log=print):
     f_time = qc.font(F_SANS, 30)
     rnd = random.Random(v["seed"])
     hh, mm = rnd.choice([18, 19, 20, 21]), rnd.randrange(0, 50)
+    if c.get("at"):                      # H57: время в чате важно для шутки (родительский чат в 23:15)
+        hh, mm = c["at"]
     bubs, y = [], 0
     for k, (side, text) in enumerate(c["msgs"]):
         stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
