@@ -1,10 +1,4 @@
-# 2026-12-02 — серия 45: обложки k30 на 8 языках (ёлка-наклейка и голая берёза рисуются в covers/45/k30.py; смеющиеся Барсик и Рон — covers/45/g*.png), en — для сверки
-45 45 k30.py el=45
-en;EPISODE 45;WHY IS THE FIR|GREEN IN WINTER?!
-es;EPISODIO 45;¿POR QUÉ EL ABETO|SIGUE VERDE?!
-pt;EPISÓDIO 45;POR QUE O PINHEIRO|FICA VERDE?!
-de;FOLGE 45;WARUM IST DIE TANNE|IM WINTER GRÜN?!
-hi;एपिसोड 45;सर्दी में देवदार|हरा क्यों?!
-fr;ÉPISODE 45;POURQUOI LE SAPIN|RESTE VERT ?!
-ar;الحلقة 45;لماذا الصنوبرة|خضراء شتاء؟!
-ja;第45話;モミの木は|冬もみどり？！
+# 2026-12-04 — сборник 42–44: обложка k30 на турецком (en — для сверки с выложенной)
+sb42-44 sb42-44 k30.py el=42c
+en;25 MINUTES;3 EPISODES|IN A ROW!
+tr;25 DAKİKA;3 BÖLÜM|ARKA ARKAYA!
