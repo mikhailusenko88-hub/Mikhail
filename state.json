@@ -1856,6 +1856,16 @@
    "link": "https://youtube.com/shorts/_NHye7XzoYI",
    "title": "1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 26,
+   "final": false,
+   "link": "https://youtube.com/shorts/bnygB1tZjFw",
+   "title": "1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1866,27 +1876,27 @@
  ],
  "mass": {
   "cars": {
-   "no": 25,
+   "no": 26,
    "cnt": {
     "Malibu": 10,
     "Damas": 10,
     "Onix": 10,
-    "Kia K5": 10,
+    "Kia K5": 11,
     "Gentra": 23,
     "Nexia": 23,
     "BYD Song": 10,
-    "Cobalt": 23,
-    "Matiz": 10,
+    "Cobalt": 24,
+    "Matiz": 11,
     "Lacetti": 10,
     "Equinox": 10,
     "Labo": 10,
     "Spark": 10,
-    "Tahoe": 10,
+    "Tahoe": 11,
     "Jiguli": 10,
     "Captiva": 10,
     "Chery Tiggo": 10,
-    "Epica": 10,
-    "Tracker": 9,
+    "Epica": 11,
+    "Tracker": 10,
     "Tico": 10,
     "Isuzu": 1,
     "Zeekr": 1,
@@ -1899,7 +1909,11 @@
     "Li Auto": 1,
     "Lada Vesta": 1,
     "Trax": 1,
-    "BMW": 1
+    "BMW": 1,
+    "Tesla": 1,
+    "Orlando": 1,
+    "Monza": 1,
+    "Kia Seltos": 1
    },
    "results": [
     {
@@ -2226,6 +2240,19 @@
      ],
      "in_cup": 411,
      "link": "https://youtube.com/shorts/_NHye7XzoYI"
+    },
+    {
+     "no": 26,
+     "date": "2026-12-04",
+     "slot": 1,
+     "winner": "Epica",
+     "top3": [
+      "Epica",
+      "Tesla",
+      "Monza"
+     ],
+     "in_cup": 390,
+     "link": "https://youtube.com/shorts/bnygB1tZjFw"
     }
    ]
   },

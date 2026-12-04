@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-03 слот 3: mass_cars №25 https://youtube.com/shorts/_NHye7XzoYI, за 42 с
+ВЫЛОЖЕНО 2026-12-04 слот 1: mass_cars №26 https://youtube.com/shorts/bnygB1tZjFw, за 45 с
 
 {
- "title": "1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Li Auto, Lada Vesta, Malibu, Trax, Matiz, Cobalt, BMW, Tico, Chery Tiggo, Tahoe\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Tesla, Orlando, Kia K5, Monza, Matiz, Cobalt, Tracker, Epica, Kia Seltos, Tahoe\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -18,25 +18,25 @@
   "mashina",
   "chevrolet",
   "1000 marbles",
-  "Li Auto",
-  "Lada Vesta",
-  "Malibu",
-  "Trax"
+  "Tesla",
+  "Orlando",
+  "Kia K5",
+  "Monza"
  ]
 }
 
 --- журнал (время Ташкента) ---
-19:49:42 режим publish, событие workflow_dispatch
-19:49:42 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-19:49:54 комментарии: роликов просмотрено: 15, комментариев: 0
-19:49:54 «1000 ta shar» (cars) №25: Li Auto, Lada Vesta, Malibu, Trax, Matiz, Cobalt, BMW, Tico, Chery Tiggo, Tahoe
-19:50:00 «1000 шарик»: действие 20.2 с, ролик 24.8 с; в кубке 411; победа Matiz 48
-19:50:00 кадр 0 / 743
-19:50:04 кадр 150 / 743
-19:50:08 кадр 300 / 743
-19:50:11 кадр 450 / 743
-19:50:14 кадр 600 / 743
-19:50:22 ролик готов: 25 с, 12 МБ, сборка 40 с; победил Matiz, топ-3: Matiz, Cobalt, BMW, в кубке 411
-19:50:23 YouTube: https://youtube.com/shorts/_NHye7XzoYI
-19:50:24 в плейлисте
-19:50:24 статус: public uploaded
+11:35:30 режим publish, событие workflow_dispatch
+11:35:30 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:44 комментарии: роликов просмотрено: 15, комментариев: 0
+11:35:44 «1000 ta shar» (cars) №26: Tesla, Orlando, Kia K5, Monza, Matiz, Cobalt, Tracker, Epica, Kia Seltos, Tahoe
+11:35:49 «1000 шарик»: действие 19.4 с, ролик 24.0 с; в кубке 390; победа Epica 44
+11:35:50 кадр 0 / 719
+11:35:54 кадр 150 / 719
+11:35:58 кадр 300 / 719
+11:36:01 кадр 450 / 719
+11:36:05 кадр 600 / 719
+11:36:11 ролик готов: 24 с, 11 МБ, сборка 41 с; победил Epica, топ-3: Epica, Tesla, Monza, в кубке 390
+11:36:13 YouTube: https://youtube.com/shorts/bnygB1tZjFw
+11:36:15 в плейлисте
+11:36:15 статус: public uploaded
