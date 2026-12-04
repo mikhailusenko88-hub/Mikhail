@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Проект 100/5</title>
+<title>Проект 100/5 — прачечная</title>
 <style>
 /* Layout: 3D на весь экран, панель свёрнута внизу и не закрывает модель */
 :root{
@@ -33,6 +33,10 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 .sw input[type=color]{width:32px;height:24px;border:1px solid var(--line);border-radius:6px;padding:0;background:transparent}
 .sw input[type=text]{font:12px var(--f-ui);padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--fg);width:150px}
 .muted{color:var(--muted)}
+.calc{width:100%;border-collapse:collapse;font-size:12.5px}.calc th{text-align:left;color:var(--muted);font-weight:500;border-bottom:1px solid var(--line);padding:3px 4px}
+.calc td{border-bottom:1px dotted var(--line);padding:3px 4px;font-variant-numeric:tabular-nums}.calc td:last-child{text-align:right;white-space:nowrap;font-family:var(--f-num)}
+.calc input,.calcTot input{width:70px;font:12px var(--f-num);padding:3px 5px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--fg)}
+.calcTot{gap:16px;font-size:13px;margin-top:6px}#calc{overflow-x:auto}
 </style>
 
 </head>
@@ -46,21 +50,29 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <div><span>А тумба под раковину, 2 двери, без полки</span><b>675 × 820 × 580</b></div>
       <div><span>Цоколь А, серый</span><b>100</b></div>
       <div><span>Б ниша робота, внутри</span><b>390 × 920</b></div>
-      <div><span>Б дверь вкладная, снизу проезд 130</span><b>386 × 788</b></div>
+      <div><span>А двери вкладные, без ручек (Gola)</span><b>2 × 318 × 765</b></div>
+      <div><span>Б дверь вкладная, без ручки, снизу проезд 130</span><b>386 × 753</b></div>
+      <div><span>Г Gola 8007 (C, два закругления, Италия), чёрный шлиф., под столешницей, крепления SU136.DS59 на бобышках</span><b>1081 × 72,7 × 26</b></div>
+      <div><span>Г щель под столешницей (верх дверей)</span><b>37 (883 от пола)</b></div>
+      <div><span>Г утоплен за двери на 20; двери заходят на профиль</span><b>на 36</b></div>
+      <div><span>Вырез боковин А и Б под Г (высота × глубина)</span><b>73 × 46</b></div>
       <div><span>Мойка Gerhans K35050, врезная</span><b>500 × 500, чаша 220</b></div>
       <div><span>Смеситель: высокий поворотный, выдвижная лейка</span><b>чёрный</b></div>
       <div><span>С столешница</span><b>1081 × 600 × 38</b></div>
       <div><span>Верх столешницы от пола</span><b>958</b></div>
       <div><span>К фартук, плитка 600×1200</span><b>958 – 1558</b></div>
       <div><span>П1 полка, гл. 250</span><b>низ 1400</b></div>
+      <div><span>Л1 подсветка только на П1: Макмарт 2206 врезной, золото шлиф. (HW.012.2206.3000.PR.GOLD.BR), рассеиватель FR.D3 клип, 22×6, паз по живому профилю, 20 от краёв</span><b>1041</b></div>
+      <div><span>П2 — без подсветки</span><b>—</b></div>
       <div><span>П2 полка на плитке, гл. 250</span><b>низ 1558</b></div>
       <div><span>В1 / В2 / В3, гл. 400, полка внутри</span><b>675 / 406 / 700</b></div>
-      <div><span>Верхние: низ / высота / верх</span><b>1800 / 800 / 2600</b></div>
-      <div><span>Зазор сушилка М1 — верхние</span><b>≈ 100</b></div>
-      <div><span>СД сушилка COBBE S, в низу В3</span><b>668 × 55 × 560</b></div>
-      <div><span>СД вар. 1 без фасада: бока вниз / до М1</span><b>60 / ≈ 40</b></div>
-      <div><span>СД вар. 2 фасад / до М1</span><b>664 × 76 / ≈ 20</b></div>
-      <div><span>В3 над колонной, глубже</span><b>700 × 800 × 580</b></div>
+      <div><span>В1, В2: низ / высота / верх</span><b>1800 / 800 / 2600</b></div>
+      <div><span>Зазор верх М1 — низ брючницы СД</span><b>40</b></div>
+      <div><span>СД брючница-сушилка БЭЛЛЬ 700 графит (МДМ BE70TRGR), 7 вешал, до 20 кг, без доводчика</span><b>B 656–710, тут 668</b></div>
+      <div><span>СД высота / выдвижение (примерно, замерить)</span><b>≈ 100 / замерить</b></div>
+      <div><span>СД боковины В3 ниже дна / до М1</span><b>100 / 40</b></div>
+      <div><span>СД без фасада — тянуть за переднюю планку брючницы</span><b>—</b></div>
+      <div><span>В3 над колонной, глубже и короче (низ 1840, верх 2600)</span><b>700 × 760 × 580</b></div>
       <div><span>М2 стиралка + М1 сушилка</span><b>595, h ≈ 1700</b></div>
       <div><span>Рс розетка → М1 (от пола / от лев.)</span><b>1114 / 891</b></div>
       <div><span>Р2 розетка → робот (верх / от пр.)</span><b>760 / 440</b></div>
@@ -75,7 +87,6 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
     <button id="bM" aria-pressed="true">Машины</button>
     <button id="bD" aria-pressed="true">Размеры</button>
     <button id="bO" aria-pressed="false">Открыть двери</button>
-    <button id="bV">Сушилка: с фасадом</button>
     <button id="bR" aria-pressed="false">Сушилку выдвинуть</button>
     <button id="bF">Спереди</button>
     <button id="b3">3D</button>
@@ -92,6 +103,7 @@ const UP_Y=1800, UP_H=800, R3D=580, UP_D=400, PL=100, BD=580, CTD=600;
 const x2=W-GAP-MW;               // начало колонны (1081)
 const ROB=390, BS=16, AW=x2-ROB-BS; // А = 675
 const S=0.001;
+const GOLA_H=73, GOLA_D=26, GOLA_GAP=37, GY=UNDER-GOLA_H, DOOR_Y1=UNDER-GOLA_GAP+2, GOLA_Z=BD-20-GOLA_D; // профиль утоплен за двери (18 + 2), щель над дверью 37 // Г — профиль Gola C (двусторонний) под столешницей
 
 const canvas=document.getElementById('c');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
@@ -136,8 +148,8 @@ function door(x,y,w,h,zf,handleTop,hinge){
   const g=new THREE.Group(); g.position.set((hinge==='L'?x:x+w)*S,0,zf*S); fronts.add(g);
   const dx=hinge==='L'?0:-w;
   box(w,h,18,dx,y,-18,frontMat,g);
-  const hw=Math.min(220,w-80);
-  box(hw,12,22,dx+(w-hw)/2,handleTop?y+h-60:y+40,0,blackMat,g);
+  if(handleTop!==null){const hw=Math.min(220,w-80);
+  box(hw,12,22,dx+(w-hw)/2,handleTop?y+h-60:y+40,0,blackMat,g);}
   doors.push({g,dir:hinge==='L'?-1:1});
 }
 // проём x0..x1, y0..y1, n дверей, зазоры 2 мм по контуру и 3 мм между
@@ -148,25 +160,36 @@ function inset(x0,x1,y0,y1,zf,n,handleTop,hinge1){
 }
 
 // А — тумба под раковину (корпус серый, торцы видны)
-box(16,UNDER-PL,BD,0,PL,0,bodyMat); box(16,UNDER-PL,BD,AW-16,PL,0,bodyMat);
+// боковина с вырезом спереди под профиль Г
+function sideG(x,y0,t){box(t,GY-y0,BD,x,y0,0,bodyMat);box(t,GOLA_H,GOLA_Z,x,GY,0,bodyMat)}
+sideG(0,PL,16); sideG(AW-16,PL,16);
 box(AW-32,16,BD,16,PL,0,bodyMat); // без задней стенки: сзади выводы воды и канализации
 box(AW,PL,16,0,0,BD-60,bodyMat); // цоколь серый, утоплен на 60
-inset(16,AW-16,PL+16,UNDER,BD,2,true);
+inset(16,AW-16,PL+16,DOOR_Y1,BD,2,null);
 label('А',AW/2,UNDER-250,CTD+40,true,codes);
 label(`${AW}×${UNDER-PL}×${BD} + цоколь ${PL}`,AW/2,PL+180,CTD+40,false,dims);
 
 // Б — ниша робота: бок у стиралки, задняя царга, вкладная дверь, снизу проезд 130
-box(BS,UNDER,BD,x2-BS,0,0,bodyMat);
+sideG(x2-BS,0,BS);
 box(ROB,100,16,AW,UNDER-100,0,bodyMat);
-inset(AW,x2-BS,128,UNDER,BD,1,true,'R');
+inset(AW,x2-BS,128,DOOR_Y1,BD,1,null,'R');
 label('Б',AW+ROB/2,UNDER-250,CTD+40,true,codes);
-label(`ниша ${ROB}×${UNDER}, дверь ${ROB-4}×${UNDER-132}`,AW+ROB/2,420,CTD+60,false,dims);
+label(`ниша ${ROB}×${UNDER}, дверь ${ROB-4}×${DOOR_Y1-132}`,AW+ROB/2,420,CTD+60,false,dims);
 label('проезд 130',AW+ROB/2,180,CTD+40,false,dims);
 label('проезд 130',AW+ROB/2,180,CTD+40,false,dims);
 // станция робота
 box(330,450,420,AW+30,0,60,M(0xf4f4f4)); box(330,40,450,AW+30,0,60+0,M(0xe8e8e8));
 const robo=new THREE.Mesh(new THREE.CylinderGeometry(0.175,0.175,0.09,40),M(0xfafafa));
 robo.position.set((AW+ROB/2)*S,0.06,0.5); scene.add(robo);
+
+// Г — профиль Gola двусторонний (C), чёрный, под столешницей по А и Б
+const gola=new THREE.Group(); scene.add(gola);
+box(x2,GOLA_H,2,0,GY,GOLA_Z,blackMat,gola);
+box(x2,2,GOLA_D,0,GY,GOLA_Z,blackMat,gola);
+box(x2,2,GOLA_D,0,UNDER-2,GOLA_Z,blackMat,gola);
+label(`щель ${GOLA_GAP}`,AW+ROB/2,UNDER-15,BD+40,false,dims);
+label('Г',AW-70,GY+36,BD+40,true,codes);
+label(`Г: Gola C ${x2}×${GOLA_H}×${GOLA_D}, чёрный`,x2/2,GY-45,BD+60,false,dims);
 
 // С — столешница
 box(x2,CT,CTD,0,UNDER,0,ctMat);
@@ -198,8 +221,16 @@ label('смеситель с лейкой',AW/2,TOPY+470,SKZ+200,false,dims);
 box(x2,TILE,10,0,TOPY,0,tileMat);
 label('К',x2-80,TOPY+300,40,true,codes);
 // П1, П2 — полки с подсветкой
-function shelf(y,code){box(x2,SH_T,SH_D-10,0,y,10,frontMat);box(x2-40,4,10,20,y-4,SH_D-50,ledMat);label(code,x2-90,y+60,SH_D+20,true,codes)}
-shelf(SH1,'П1'); box(x2,SH_T,10,0,SH2,0,frontMat); shelf(SH2,'П2');
+const aluMat=new THREE.MeshLambertMaterial({color:0xc9a55c}); // золото (анодировка)
+const LED_B=22; // Макмарт 2206: 22×6 (замер на месте 22–23)
+function shelf(y,code,emb){box(x2,SH_T,SH_D-10,0,y,10,frontMat);
+  if(emb){ // Л1 — врезной профиль подсветки (Макмарт) в паз снизу полки, заподлицо
+    box(x2-40,1.5,LED_B,20,y-1,200,aluMat,scene); box(x2-44,2,14,22,y-1.5,204,ledMat,scene);
+    label('Л1',140,y-70,SH_D+20,true,codes);
+    label(`Л1 профиль 2206 золото ${x2-40}, паз ${LED_B}×6`,x2/2,y-60,SH_D+30,false,dims);
+  }
+  label(code,x2-90,y+60,SH_D+20,true,codes)}
+shelf(SH1,'П1',true); box(x2,SH_T,10,0,SH2,0,frontMat); shelf(SH2,'П2');
 
 // Розетки
 box(160,86,12,SOCK_X-80,SOCK_H-43,10,M(0x2a2a2a)); label('Рс → М1',SOCK_X,SOCK_H-110,60,false,codes);
@@ -219,41 +250,39 @@ machine(0,'М2'); machine(MH,'М1');
 
 
 
-// В1–В3 — верхние модули, вкладные двери, полка внутри
-function upper(x,w,n,code,hinge,dep=UP_D){
-  box(16,UP_H,dep,x,UP_Y,0,bodyMat); box(16,UP_H,dep,x+w-16,UP_Y,0,bodyMat);
-  box(w-32,16,dep,x+16,UP_Y,0,bodyMat); box(w-32,16,dep,x+16,UP_Y+UP_H-16,0,bodyMat);
-  box(w-32,UP_H-32,4,x+16,UP_Y+16,0,bodyMat);
-  box(w-32,16,dep-40,x+16,UP_Y+UP_H/2-8,0,bodyMat); // полка
-  inset(x+16,x+w-16,UP_Y+16,UP_Y+UP_H-16,dep,n,false,hinge);
-  label(code,x+w/2,UP_Y+UP_H/2+110,dep+40,true,codes);
-  label(`${w}×${UP_H}×${dep}`,x+w/2,UP_Y+UP_H/2-90,dep+40,false,dims);
+// В1–В3 — верхние модули, вкладные двери, полка внутри. y0/hh — низ и высота (В3 короче: под ним брючница и зазор до М1)
+function upper(x,w,n,code,hinge,dep=UP_D,y0=UP_Y,hh=UP_H){
+  box(16,hh,dep,x,y0,0,bodyMat); box(16,hh,dep,x+w-16,y0,0,bodyMat);
+  box(w-32,16,dep,x+16,y0,0,bodyMat); box(w-32,16,dep,x+16,y0+hh-16,0,bodyMat);
+  box(w-32,hh-32,4,x+16,y0+16,0,bodyMat);
+  box(w-32,16,dep-40,x+16,y0+hh/2-8,0,bodyMat); // полка
+  inset(x+16,x+w-16,y0+16,y0+hh-16,dep,n,false,hinge);
+  label(code,x+w/2,y0+hh/2+110,dep+40,true,codes);
+  label(`${w}×${hh}×${dep}`,x+w/2,y0+hh/2-90,dep+40,false,dims);
 }
-upper(0,AW,2,'В1'); upper(AW,ROB+BS,1,'В2','R'); upper(x2,W-x2,2,'В3',null,R3D);
+// СД под В3: высота брючницы BR_H (примерно, уточнить замером), зазор до верха сушильной М1 — GAP_M. Верх В3 остаётся на 2600.
+const BR_H=100, GAP_M=40, B3_Y=2*MH+GAP_M+BR_H, B3_H=UP_Y+UP_H-B3_Y;
+upper(0,AW,2,'В1'); upper(AW,ROB+BS,1,'В2','R'); upper(x2,W-x2,2,'В3',null,R3D,B3_Y,B3_H);
 
-// СД — выдвижная сушилка COBBE под дном В3. Вариант 1: без фасада (бока вниз на 60). Вариант 2: с фасадом (бока вниз на 80)
-const RW=W-x2-32, RH=55, RX=x2+16, RY=UP_Y-RH-3, RD=560, ROUT=500, SV1=60, SV2=80;
-let rackVar=2, rackOut=false;
-const sides1=new THREE.Group(), sides2=new THREE.Group(); scene.add(sides1,sides2);
-box(16,SV1,R3D,x2,UP_Y-SV1,0,bodyMat,sides1); box(16,SV1,R3D,W-16,UP_Y-SV1,0,bodyMat,sides1);
-box(16,SV2,R3D,x2,UP_Y-SV2,0,bodyMat,sides2); box(16,SV2,R3D,W-16,UP_Y-SV2,0,bodyMat,sides2);
-box(RW,RH,RD,RX,RY,10,M(0x55595d)); // корпус сушилки, серый
+// СД — выдвижная брючница БЭЛЛЬ 700 графит (МДМ BE70TRGR, PULSE), до 20 кг, под дном В3, как сушилка. Без фасада. Внутри 668 (B 656–710).
+const RW=W-x2-32, RX=x2+16, BR_D=542, ROUT=BR_D, BZ=R3D-20-BR_D;
+let rackOut=false;
+box(16,BR_H,R3D,x2,B3_Y-BR_H,0,bodyMat); box(16,BR_H,R3D,W-16,B3_Y-BR_H,0,bodyMat); // боковины В3 вниз под брючницу
+const gr=M(0x55595d), grL=M(0x6c7176);
+box(12,35,BR_D,RX,B3_Y-BR_H+8,BZ,gr); box(12,35,BR_D,RX+RW-12,B3_Y-BR_H+8,BZ,gr); // направляющие на боковинах
 const rack=new THREE.Group(); scene.add(rack);
-const plank=box(RW-10,RH-6,14,RX+5,RY+3,RD-4,M(0x55595d),rack); // лицевая планка
+box(RW-24,32,22,RX+12,B3_Y-46,R3D-42,gr,rack); // передняя телескопическая планка (за неё и тянуть)
+box(8,BR_H-24,8,RX+14,B3_Y-BR_H+14,R3D-46,gr,rack); box(8,BR_H-24,8,RX+RW-22,B3_Y-BR_H+14,R3D-46,gr,rack); // боковые стойки
+box(10,8,BR_D-30,RX+14,B3_Y-BR_H+30,BZ+10,gr,rack); box(10,8,BR_D-30,RX+RW-24,B3_Y-BR_H+30,BZ+10,gr,rack); // тяги к направляющим
+box(RW-40,10,10,RX+20,B3_Y-26,BZ+10,gr,rack); box(RW-40,8,8,RX+20,B3_Y-26,BZ+BR_D/2,gr,rack); // задняя и средняя перекладины
 const rods=new THREE.Group(); rack.add(rods);
-for(let i=0;i<7;i++){const r=new THREE.Mesh(new THREE.CylinderGeometry(0.004,0.004,ROUT*S,8),M(0x6c7176));
-  r.rotation.x=Math.PI/2; r.position.set((RX+40+i*(RW-80)/6)*S,(RY+RH/2)*S,(RD-ROUT/2)*S); rods.add(r);}
-const rFront=new THREE.Group(); rack.add(rFront); // маленький фасад, вкладной между боками
-box(RW-4,SV2-4,18,RX+2,UP_Y-SV2+2,R3D-18,frontMat,rFront);
-box(220,12,22,RX+RW/2-110,UP_Y-SV2+30,R3D,blackMat,rFront);
-label('СД',RX+RW/2,UP_Y-SV2-70,R3D+40,true,codes);
-const l1=label(`СД без фасада: ${RW}×${RH}×${RD}, до М1 ≈ ${UP_Y-SV1-2*MH}`,RX+RW/2,UP_Y-SV2-180,R3D+40,false,dims);
-const l2=label(`СД фасад ${RW-4}×${SV2-4}, до М1 ≈ ${UP_Y-SV2-2*MH}`,RX+RW/2,UP_Y-SV2-180,R3D+40,false,dims);
+const NR=7; for(let i=0;i<NR;i++){const L=BR_D-90; const r=new THREE.Mesh(new THREE.CylinderGeometry(0.005,0.005,L*S,8),grL);
+  r.rotation.x=Math.PI/2; r.position.set((RX+45+i*(RW-90)/(NR-1))*S,(B3_Y-20)*S,(BZ+10+L/2)*S); rods.add(r);}
+label('СД',RX+RW/2,B3_Y-BR_H-70,R3D+40,true,codes);
+label(`СД брючница БЭЛЛЬ 700, без фасада: ${RW} внутри, h ≈ ${BR_H}, до М1 ${GAP_M}`,RX+RW/2,B3_Y-BR_H-180,R3D+40,false,dims);
 function applyRack(){
-  rack.position.z=rackOut?ROUT*S:0; rods.visible=rackOut;
-  const v2=rackVar===2; sides1.visible=!v2; sides2.visible=v2; rFront.visible=v2; plank.visible=!v2; l1.visible=!v2; l2.visible=v2;
+  rack.position.z=rackOut?ROUT*S:0;
   const b=document.getElementById('bR'); b.setAttribute('aria-pressed',rackOut); b.textContent=rackOut?'Сушилку задвинуть':'Сушилку выдвинуть';
-  document.getElementById('bV').textContent=v2?'Сушилка: с фасадом':'Сушилка: без фасада';
 }
 function setRack(o){rackOut=o;applyRack()}
 
@@ -274,8 +303,8 @@ function loadDims(){
   dimLine([vx,TOPY,SH_D],[vx,SH2,SH_D],'фартук 600',vx,TOPY+180,SH_D);
   dimLine([vx,0,UP_D+20],[vx,UP_Y,UP_D+20],`${UP_Y}`,vx,UP_Y-120,UP_D+20);
   dimLine([vx,UP_Y,UP_D+20],[vx,UP_Y+UP_H,UP_D+20],`${UP_H}`,vx,UP_Y+UP_H/2,UP_D+20);
-  dimLine([x2+MW+30,2*MH,fz],[x2+MW+30,UP_Y,fz],`зазор ${UP_Y-2*MH}`,x2+MW-60,2*MH+50,fz);
-  dimLine([vx-60,0,UP_D+20],[vx-60,UP_Y+UP_H,UP_D+20],'2400',vx-60,UP_Y+UP_H+60,UP_D+20);
+  dimLine([x2+MW+30,2*MH,fz],[x2+MW+30,B3_Y-BR_H,fz],`зазор ${GAP_M}`,x2+MW-60,2*MH+50,fz);
+  dimLine([vx-60,0,UP_D+20],[vx-60,UP_Y+UP_H,UP_D+20],`${UP_Y+UP_H}`,vx-60,UP_Y+UP_H+60,UP_D+20);
   dimLine([0,UP_Y+UP_H+40,UP_D],[AW,UP_Y+UP_H+40,UP_D],'675',AW/2,UP_Y+UP_H+90,UP_D);
   dimLine([AW,UP_Y+UP_H+40,UP_D],[x2,UP_Y+UP_H+40,UP_D],'406',AW+203,UP_Y+UP_H+90,UP_D);
   dimLine([x2,UP_Y+UP_H+40,UP_D],[W,UP_Y+UP_H+40,UP_D],'700',x2+350,UP_Y+UP_H+90,UP_D);
@@ -294,7 +323,6 @@ view3D();
 function toggle(id,grp,also){const b=document.getElementById(id);b.onclick=()=>{grp.visible=!grp.visible;b.setAttribute('aria-pressed',grp.visible)}}
 toggle('bF2',fronts); toggle('bM',machines); toggle('bD',dims);
 document.getElementById('bR').onclick=()=>setRack(!rackOut);
-document.getElementById('bV').onclick=()=>{rackVar=rackVar===2?1:2;applyRack()};
 applyRack();
 let doorsOpen=false;
 document.getElementById('bO').onclick=e=>{doorsOpen=!doorsOpen;e.target.setAttribute('aria-pressed',doorsOpen);e.target.textContent=doorsOpen?'Закрыть двери':'Открыть двери';
