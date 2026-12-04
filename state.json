@@ -1876,6 +1876,16 @@
    "link": "https://youtube.com/shorts/nWpR_Iiu-Bc",
    "title": "1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 3,
+   "league": "mass_cars",
+   "no": 27,
+   "final": false,
+   "link": "https://youtube.com/shorts/p5zKIyteRq0",
+   "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1886,25 +1896,25 @@
  ],
  "mass": {
   "cars": {
-   "no": 26,
+   "no": 27,
    "cnt": {
     "Malibu": 10,
-    "Damas": 10,
+    "Damas": 11,
     "Onix": 10,
     "Kia K5": 11,
     "Gentra": 23,
-    "Nexia": 23,
-    "BYD Song": 10,
+    "Nexia": 24,
+    "BYD Song": 11,
     "Cobalt": 24,
     "Matiz": 11,
     "Lacetti": 10,
-    "Equinox": 10,
+    "Equinox": 11,
     "Labo": 10,
     "Spark": 10,
     "Tahoe": 11,
     "Jiguli": 10,
-    "Captiva": 10,
-    "Chery Tiggo": 10,
+    "Captiva": 11,
+    "Chery Tiggo": 11,
     "Epica": 11,
     "Tracker": 10,
     "Tico": 10,
@@ -1923,7 +1933,11 @@
     "Tesla": 1,
     "Orlando": 1,
     "Monza": 1,
-    "Kia Seltos": 1
+    "Kia Seltos": 1,
+    "Volga": 1,
+    "Kia Sonet": 1,
+    "Hyundai Elantra": 1,
+    "Toyota Camry": 1
    },
    "results": [
     {
@@ -2263,6 +2277,19 @@
      ],
      "in_cup": 390,
      "link": "https://youtube.com/shorts/bnygB1tZjFw"
+    },
+    {
+     "no": 27,
+     "date": "2026-12-04",
+     "slot": 3,
+     "winner": "Volga",
+     "top3": [
+      "Volga",
+      "Nexia",
+      "BYD Song"
+     ],
+     "in_cup": 358,
+     "link": "https://youtube.com/shorts/p5zKIyteRq0"
     }
    ]
   },

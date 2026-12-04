@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-04 слот 2: mass_map №3 https://youtube.com/shorts/nWpR_Iiu-Bc, за 80 с
+ВЫЛОЖЕНО 2026-12-04 слот 3: mass_cars №27 https://youtube.com/shorts/p5zKIyteRq0, за 51 с
 
 {
- "title": "1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts",
- "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Qoʻqon, Navoiy, Asaka, Urganch, Qarshi, Nukus, Olmaliq, Toshkent, Margʻilon, Chirchiq\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Volga, Kia Sonet, BYD Song, Chery Tiggo, Captiva, Nexia, Damas, Hyundai Elantra, Toyota Camry, Equinox\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,30 +13,32 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "oʻzbekiston xaritasi",
-  "карта узбекистана",
-  "qaysi shahar yutadi",
-  "какой город победит",
+  "qaysi mashina yutadi",
+  "какая машина победит",
+  "mashina",
+  "chevrolet",
   "1000 marbles",
-  "Qoʻqon",
-  "Navoiy",
-  "Asaka",
-  "Urganch"
+  "Volga",
+  "Kia Sonet",
+  "BYD Song",
+  "Chery Tiggo"
  ]
 }
 
 --- журнал (время Ташкента) ---
-15:35:30 режим publish, событие workflow_dispatch
-15:35:30 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-15:35:41 комментарии: роликов просмотрено: 15, комментариев: 0
-15:35:42 «1000 ta shar» (map) №3: Qoʻqon, Navoiy, Asaka, Urganch, Qarshi, Nukus, Olmaliq, Toshkent, Margʻilon, Chirchiq
-15:36:25 «1000 шарик»: действие 16.7 с, ролик 21.2 с; в кубке 542; победа Navoiy 60
-15:36:25 кадр 0 / 636
-15:36:29 кадр 150 / 636
-15:36:34 кадр 300 / 636
-15:36:38 кадр 450 / 636
-15:36:44 кадр 600 / 636
-15:36:47 ролик готов: 21 с, 12 МБ, сборка 78 с; победил Navoiy, топ-3: Navoiy, Nukus, Margʻilon, в кубке 542
-15:36:49 YouTube: https://youtube.com/shorts/nWpR_Iiu-Bc
-15:36:50 в плейлисте
-15:36:50 статус: public uploaded
+19:35:34 режим publish, событие workflow_dispatch
+19:35:34 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+19:35:46 комментарии: роликов просмотрено: 15, комментариев: 0
+19:35:47 «1000 ta shar» (cars) №27: Volga, Kia Sonet, BYD Song, Chery Tiggo, Captiva, Nexia, Damas, Hyundai Elantra, Toyota Camry, Equinox
+19:35:52 трасса 0: ничья за первое место — другая
+19:35:57 «1000 шарик»: действие 24.3 с, ролик 28.8 с; в кубке 358; победа Volga 44
+19:35:57 кадр 0 / 865
+19:36:01 кадр 150 / 865
+19:36:05 кадр 300 / 865
+19:36:08 кадр 450 / 865
+19:36:12 кадр 600 / 865
+19:36:15 кадр 750 / 865
+19:36:22 ролик готов: 29 с, 11 МБ, сборка 48 с; победил Volga, топ-3: Volga, Nexia, BYD Song, в кубке 358
+19:36:24 YouTube: https://youtube.com/shorts/p5zKIyteRq0
+19:36:25 в плейлисте
+19:36:25 статус: public uploaded
