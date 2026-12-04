@@ -1,0 +1,355 @@
+{
+ "tag": "i2",
+ "build": "44b",
+ "lang": "id",
+ "sum": {
+  "pct": 91.0,
+  "tl": 0.56,
+  "tl_top": 9,
+  "ms_top": 4,
+  "n": 16,
+  "utmos": 2.75,
+  "cpct": 97.7
+ },
+ "rows": [
+  {
+   "heard": "Hei kalian dengar saljunya por the reeds.",
+   "pct": 80.0,
+   "extra": 3,
+   "lang": "en",
+   "tl": 0.004,
+   "ms": 0.001,
+   "utmos": 4.06,
+   "sec": 2.24,
+   "cpct": 80.0,
+   "i": "1",
+   "who": "Топа",
+   "text": "Hei! Kalian dengar? Saljunya berderit!",
+   "pick": "pt_ipa#1",
+   "tried": [
+    "es_ipa#1: 60.0/93.5 ca",
+    "it_ipa#1: 40.0/85.2 ur",
+    "pt_ipa#1: 80.0/80.0 en",
+    "ms_mtl3#1: 60.0/78.7 ms",
+    "ms_mtl3#2: 40.0/88.5 id",
+    "ms_mtl3#3: 40.0/86.7 id"
+   ]
+  },
+  {
+   "heard": "Krek-krek, saljunya bernanyi.",
+   "pct": 75.0,
+   "extra": 1,
+   "lang": "id",
+   "tl": 0.778,
+   "ms": 0.168,
+   "utmos": 2.35,
+   "sec": 3.72,
+   "cpct": 98.0,
+   "i": "4",
+   "who": "Рон",
+   "text": "Krek-krek! Saljunya bernyanyi!",
+   "pick": "ms_mtl3#2",
+   "tried": [
+    "es_ipa#1: 75.0/91.7 sl",
+    "it_ipa#1: 50.0/88.0 it",
+    "pt_ipa#1: 50.0/85.7 sq",
+    "ms_mtl3#1: 50.0/83.3 en",
+    "ms_mtl3#2: 75.0/98.0 id",
+    "ms_mtl3#3: 0.0/57.7 en"
+   ]
+  },
+  {
+   "heard": "Lihat kepingan salju, kecil sekali, apa dia juga berderit.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.898,
+   "ms": 0.1,
+   "utmos": 2.53,
+   "sec": 3.63,
+   "cpct": 100.0,
+   "i": "8",
+   "who": "Филя",
+   "text": "Lihat, kepingan salju! Kecil sekali! Apa dia juga berderit?",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "Kenapa salju berderet? Itu teka tekinya.",
+   "pct": 83.3,
+   "extra": 1,
+   "lang": "ms",
+   "tl": 0.042,
+   "ms": 0.909,
+   "utmos": 2.06,
+   "sec": 3.4,
+   "cpct": 97.0,
+   "i": "9",
+   "who": "Барсик",
+   "text": "Kenapa salju berderit? Itu teka-tekinya!",
+   "pick": "ms_mtl3#2",
+   "tried": [
+    "es_ipa#1: 33.3/97.0 sq",
+    "it_ipa#1: 83.3/97.0 eu",
+    "pt_ipa#1: 33.3/95.5 sq",
+    "ms_mtl3#1: 50.0/84.1 ms",
+    "ms_mtl3#2: 83.3/97.0 ms",
+    "ms_mtl3#3: 50.0/87.5 ms"
+   ]
+  },
+  {
+   "heard": "Ayo kita cari tahu siapa punya tebakan.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.988,
+   "ms": 0.005,
+   "utmos": 2.26,
+   "sec": 2.56,
+   "cpct": 100.0,
+   "i": "10",
+   "who": "Пик",
+   "text": "Ayo kita cari tahu! Siapa punya tebakan?",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "Menurut kalian, anak-anak kenapa salju berderit?",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.971,
+   "ms": 0.026,
+   "utmos": 2.33,
+   "sec": 3.12,
+   "cpct": 100.0,
+   "i": "11",
+   "who": "Пик",
+   "text": "Menurut kalian, anak-anak, kenapa salju berderit?",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "Aku tahu, ada yang duduk di bawah salju dan mencicit.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.992,
+   "ms": 0.007,
+   "utmos": 2.02,
+   "sec": 3.38,
+   "cpct": 100.0,
+   "i": "12",
+   "who": "Рон",
+   "text": "Aku tahu! Ada yang duduk di bawah salju! Dan mencicit!",
+   "pick": "ms_mtl3#1",
+   "tried": [
+    "es_ipa#1: 70.0/91.6 ar",
+    "it_ipa#1: 90.0/97.7 ar",
+    "pt_ipa#1: 90.0/97.7 sw",
+    "ms_mtl3#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "atau kakiku yang berderit kakiku besar.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "ms",
+   "tl": 0.23,
+   "ms": 0.765,
+   "utmos": 3.73,
+   "sec": 2.44,
+   "cpct": 100.0,
+   "i": "13",
+   "who": "Топа",
+   "text": "Atau kakiku yang berderit? Kakiku besar.",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 ms"
+   ]
+  },
+  {
+   "heard": "atau kepingan saljunya patah tik lalu berderit.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "la",
+   "tl": 0.0,
+   "ms": 0.0,
+   "utmos": 3.4,
+   "sec": 2.95,
+   "cpct": 100.0,
+   "i": "14",
+   "who": "Филя",
+   "text": "Atau kepingan saljunya patah? Tik, lalu berderit!",
+   "pick": "it_ipa#1",
+   "tried": [
+    "es_ipa#1: 71.4/95.0 sq",
+    "it_ipa#1: 100.0/100.0 la",
+    "pt_ipa#1: 71.4/92.7 pt",
+    "ms_mtl3#1: 57.1/87.5 ms",
+    "ms_mtl3#2: 85.7/95.1 ms",
+    "ms_mtl3#3: 57.1/84.2 ms"
+   ]
+  },
+  {
+   "heard": "3 tebakan, kita coba satu per satu. Pertama, tebakan Ron.",
+   "pct": 90.0,
+   "extra": 1,
+   "lang": "ms",
+   "tl": 0.093,
+   "ms": 0.903,
+   "utmos": 2.33,
+   "sec": 3.63,
+   "cpct": 94.5,
+   "i": "15",
+   "who": "Пик",
+   "text": "Tiga tebakan! Kita coba satu per satu. Pertama, tebakan Ron!",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 90.0/94.5 ms",
+    "it_ipa#1: 80.0/97.8 it",
+    "pt_ipa#1: 70.0/94.5 ms",
+    "ms_mtl3#1: 70.0/97.9 ms",
+    "ms_mtl3#2: 60.0/92.5 ms",
+    "ms_mtl3#3: 40.0/89.8 ms"
+   ]
+  },
+  {
+   "heard": "Gali-gali, hai, siapa yang mencicit di situ keluar?",
+   "pct": 88.9,
+   "extra": 1,
+   "lang": "id",
+   "tl": 0.403,
+   "ms": 0.05,
+   "utmos": 3.77,
+   "sec": 2.98,
+   "cpct": 97.5,
+   "i": "16",
+   "who": "Рон",
+   "text": "Gali, gali! Hei, siapa yang mencicit di situ? Keluar!",
+   "pick": "it_ipa#1",
+   "tried": [
+    "es_ipa#1: 77.8/95.0 id",
+    "it_ipa#1: 88.9/97.5 id",
+    "pt_ipa#1: 77.8/96.2 id",
+    "ms_mtl3#1: 77.8/95.0 ms",
+    "ms_mtl3#2: 77.8/92.5 ms",
+    "ms_mtl3#3: 33.3/83.5 id"
+   ]
+  },
+  {
+   "heard": "Ron cuma aku yang mencicit di sini dan aku tidak di bawah salju.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.969,
+   "ms": 0.029,
+   "utmos": 2.45,
+   "sec": 3.8,
+   "cpct": 100.0,
+   "i": "18",
+   "who": "Пик",
+   "text": "Ron, cuma aku yang mencicit di sini! Dan aku tidak di bawah salju!",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "Tidak ada siapa-siapa, cuma salju dan salju.",
+   "pct": 100.0,
+   "extra": 0,
+   "lang": "id",
+   "tl": 0.984,
+   "ms": 0.012,
+   "utmos": 1.88,
+   "sec": 2.44,
+   "cpct": 100.0,
+   "i": "24",
+   "who": "Рон",
+   "text": "Tidak ada siapa-siapa. Cuma salju dan salju.",
+   "pick": "ms_mtl3#1",
+   "tried": [
+    "es_ipa#1: 100.0/100.0 eu",
+    "it_ipa#1: 87.5/98.6 la",
+    "pt_ipa#1: 100.0/100.0 en",
+    "ms_mtl3#1: 100.0/100.0 id"
+   ]
+  },
+  {
+   "heard": "Satu tebakan gagal. Sekarang, kaki topak.",
+   "pct": 83.3,
+   "extra": 1,
+   "lang": "ms",
+   "tl": 0.367,
+   "ms": 0.618,
+   "utmos": 1.78,
+   "sec": 3.16,
+   "cpct": 98.5,
+   "i": "25",
+   "who": "Барсик",
+   "text": "Satu tebakan gagal. Sekarang, kaki Topa!",
+   "pick": "ms_mtl3#2",
+   "tried": [
+    "es_ipa#1: 50.0/95.2 sw",
+    "it_ipa#1: 66.7/92.3 sw",
+    "pt_ipa#1: 16.7/84.4 sw",
+    "ms_mtl3#1: 66.7/90.9 ms",
+    "ms_mtl3#2: 83.3/98.5 ms",
+    "ms_mtl3#3: 0.0/16.4 ja"
+   ]
+  },
+  {
+   "heard": "Kita coba di rumah. Di sana tidak ada selju.",
+   "pct": 88.9,
+   "extra": 1,
+   "lang": "id",
+   "tl": 0.994,
+   "ms": 0.001,
+   "utmos": 3.66,
+   "sec": 3.48,
+   "cpct": 97.1,
+   "i": "26",
+   "who": "Топа",
+   "text": "Kita coba di rumah! Di sana tidak ada salju.",
+   "pick": "ms_mtl3#3",
+   "tried": [
+    "es_ipa#1: 66.7/98.6 es",
+    "it_ipa#1: 44.4/100.0 it",
+    "pt_ipa#1: 44.4/95.7 en",
+    "ms_mtl3#1: 88.9/88.6 ms",
+    "ms_mtl3#2: 77.8/94.3 ms",
+    "ms_mtl3#3: 88.9/97.1 id"
+   ]
+  },
+  {
+   "heard": "Tap-tap dengar kaki kutidak berderit.",
+   "pct": 66.7,
+   "extra": 2,
+   "lang": "eu",
+   "tl": 0.248,
+   "ms": 0.034,
+   "utmos": 3.34,
+   "sec": 2.32,
+   "cpct": 100.0,
+   "i": "28",
+   "who": "Топа",
+   "text": "Tap, tap! Dengar? Kakiku tidak berderit!",
+   "pick": "es_ipa#1",
+   "tried": [
+    "es_ipa#1: 66.7/100.0 eu",
+    "it_ipa#1: 33.3/91.8 sl",
+    "pt_ipa#1: 33.3/78.8 es",
+    "ms_mtl3#1: 66.7/93.5 ms",
+    "ms_mtl3#2: 16.7/71.6 id",
+    "ms_mtl3#3: 33.3/80.0 ms"
+   ]
+  }
+ ]
+}
