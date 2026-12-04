@@ -1344,14 +1344,16 @@ MK.viseme = function (text, k, d) { const q = visSeq(text); if (!q.length || !q.
   let pv = null, nv = null, pd = 9, nd = 9; for (let j = i; j >= 0 && !pv; j--) if (q[j].v) { pv = q[j]; pd = pos - (q[j].a + q[j].w * .5); } for (let j = i; j < q.length && !nv; j++) if (q[j].v) { nv = q[j]; nd = (q[j].a + q[j].w * .5) - pos; }
   const A = pv || nv, B = nv || pv; if (!A) return { w: .5, r: .2, o: .6, c: 0 }; const f = A === B ? 0 : clamp(pd / Math.max(.01, pd + nd), 0, 1), sm = f * f * (3 - 2 * f);
   const u = q[i]; return { w: lerp(A.v[0], B.v[0], sm), r: lerp(A.v[1], B.v[1], sm), o: lerp(A.v[2], B.v[2], sm), c: u.c || 0 }; };
-function autoStand(ev) {   // присел на корточки → через ~4 с (или перед тем, как пойти) встаёт; «прячется» — сидит, пока не скажут
+MK.FALL_UP = 3.0;   // 04.12.2026: упал — полежал ~2 с и сам встал (через столько секунд от начала падения); 0 — лежит до «X встаёт.», как было (43f: Рон пролежал всю первую сцену, ~40 с)
+function autoStand(ev) {   // присел на корточки → через ~4 с (или перед тем, как пойти) встаёт; упал → через MK.FALL_UP встаёт; «прячется» — сидит, пока не скажут
   ev.sort((a, b) => a.t - b.t);
-  for (let i = 0; i < ev.length; i++) { const e = ev[i]; if (e.k !== 'persist' || e.v !== 'crouch') continue;
-    let up = e.t + 4; const nextP = ev.find((x, j) => j > i && x.k === 'persist'); const mv = ev.find((x, j) => j > i && x.k === 'move' && x.t > e.t);
+  for (let i = 0; i < ev.length; i++) { const e = ev[i]; if (e.k !== 'persist' || !(e.v === 'crouch' || (e.v === 'fallen' && MK.FALL_UP > 0))) continue;
+    const fl = e.v === 'fallen', sd = fl ? .6 : .45;
+    let up = e.t + (fl ? MK.FALL_UP : 4); const nextP = ev.find((x, j) => j > i && x.k === 'persist'); const mv = ev.find((x, j) => j > i && x.k === 'move' && x.t > e.t);
     if (mv && mv.t - .5 < up) up = Math.max(e.t + .8, mv.t - .5);
     for (const a of ev) if (a.k === 'act' && a.t <= up && a.t1 > up && a.n !== 'stand') up = a.t1;   // не посреди действия
     if (nextP && nextP.t <= up + .5) continue;
-    ev.push({ t: up, k: 'act', n: 'stand', t1: up + .45 }, { t: up + .45, k: 'persist', v: 'none' }); ev.sort((a, b) => a.t - b.t); }
+    ev.push({ t: up, k: 'act', n: 'stand', t1: up + sd }, { t: up + sd, k: 'persist', v: 'none' }); ev.sort((a, b) => a.t - b.t); }
 }
 MK.evalChar = (...a) => evalChar(...a);   // для проверок
 function evalChar(init, ev, t, audio, T) {
