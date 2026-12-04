@@ -643,6 +643,9 @@ MK.ride = { RUN: 3.2, SIT: .7, GO: 2.5, STOP: .45, UP: .75, CLEAR: .12,   /* CLE
     const T0 = [HILL.T[0] + nx * off, HILL.T[1] + nz * off], B0 = [HILL.B[0] + nx * off, HILL.B[1] + nz * off], R = [B0[0] + ux * .6 - .35, 0], rx = (x - .5) * 10, G = [rx, -1.9];
     const climb = Math.hypot(G[0] - rx, G[1]) + Math.hypot(T0[0] - G[0], T0[1] - G[1]); return { L, ux, uz, T0, B0, R, G, climb, tc: climb / MK.ride.RUN, xe: (R[0] + .55) / 10 + .5 }; },
   dur(id, x, trk) { const g = MK.ride.geo(id, x, trk), r = MK.ride; return g.tc + r.SIT + r.GO + r.STOP + r.UP; } };
+// 04.12.2026 (Михаил: «с горки скатывают санки, на санки внутрь заехали»): кто ехал по одному, ехал по одной дорожке и съезжал в санки, лежащие внизу. Теперь у каждого героя своя дорожка картинки (lane): свои санки наверху, свой спуск, свои санки внизу.
+// Время катания (trk, MK.ride.dur) — как раньше, поэтому реплики и дубляж не сдвигаются; меняется только картинка.
+MK.ride.LANES = [0, .8, -.8, 1.6, -1.6]; MK.ride.lane = id => MK.ride.LANES[(parseInt(String(id).replace(/\D/g, ''), 10) || 0) % 5];
 const MOVES = { walk: .2, run: .42, enter: .2, exit: .2, crawl: .1, sneak: .11 };
 /** Возгласы голосом персонажа при действиях */
 const VOCAL = { cheer: 'Ура-а!', knock: 'Тук-тук!', sniff: 'Хм-м…', shrug: 'Хм.', laugh: 'Ха-ха-ха-ха!', scared: 'Ой-ой!', surprise: 'Ого!', fall: 'Ай!', sneeze: 'Апчхи!', cry: 'Уа-а-а!', yawn: 'А-а-а-ах.', sing: 'Ля-ля-ля-ля!', somersault: 'Хоп!', stomp: 'Хм!' };
@@ -1064,7 +1067,7 @@ MK.compile = function (ep, lib, audio) {
       const over = vis.length ? C[vis[vis.length - 1]].x - .93 : 0; if (over > 0) vis.forEach(id => C[id].x = Math.max(.07, C[id].x - over));
       if (vis.length > 6) vis.forEach((id, i) => { if (i % 2) C[id].z = .6; }); }
     for (const cs of sc.cast || []) if (C[cs.who]) cs._x = C[cs.who].x, cs._z = C[cs.who].z;
-    const props = (sc.props || []).map(p => ({ id: p.id, type: p.type, color: p.color, kind: p.kind || null, phase: p.phase || null, frozen: !!p.frozen, bare: !!p.bare, low: !!p.low, main: !!(coldOn && MAIN && p.type === MAIN.type), skyMoon: !!(coldOn && p.type === 'moon' && /^(evening|night)$/.test(lspec.time || 'day') && !/^(room|kitchen|space)$/.test(lspec.type || '')), x: p.x != null ? p.x : .5, x0: p.x != null ? p.x : .5, holder: p.holder && C[p.holder] ? p.holder : null, h0: p.holder && C[p.holder] ? p.holder : null, decor: !!p.decor, big: p.big || 1, vis0: !p.hidden, glow0: !!p.glow, vis: !p.hidden, open0: p.open0 != null ? !!p.open0 : p.type === 'pinecone', _put: !!p._put, onWin: !!p.onWin, ev: [] }));   /* шишка по умолчанию раскрыта (сухая) */
+    const props = (sc.props || []).map(p => ({ id: p.id, type: p.type, color: p.color, kind: p.kind || null, pic: p.pic || null, phase: p.phase || null, frozen: !!p.frozen, bare: !!p.bare, low: !!p.low, main: !!(coldOn && MAIN && p.type === MAIN.type), skyMoon: !!(coldOn && p.type === 'moon' && /^(evening|night)$/.test(lspec.time || 'day') && !/^(room|kitchen|space)$/.test(lspec.type || '')), x: p.x != null ? p.x : .5, x0: p.x != null ? p.x : .5, holder: p.holder && C[p.holder] ? p.holder : null, h0: p.holder && C[p.holder] ? p.holder : null, decor: !!p.decor, big: p.big || 1, vis0: !p.hidden, glow0: !!p.glow, vis: !p.hidden, open0: p.open0 != null ? !!p.open0 : p.type === 'pinecone', _put: !!p._put, onWin: !!p.onWin, ev: [] }));   /* шишка по умолчанию раскрыта (сухая) */
     PR = props;
     const TB = TABLE_X[lspec.type]; if (TB != null) { let k = 0; const bowl0 = props.some(q => q.type === 'bowl' && !q.holder); for (const p of props) if (!p.holder && (FOOD.has(p.type) || (bowl0 && FLOAT_IN.has(p.type) && p._put)) && !(p.big > 1)) { p.x = p.x0 = TB + (k++ % 3) * .025; p.tb0 = p.tb = true; } }
     const beats = [];
@@ -1161,17 +1164,18 @@ MK.compile = function (ep, lib, audio) {
           if (['sit', 'sleep', 'fall', 'lie', 'crouch', 'hide'].includes(d)) ch.ev.push({ t: s0, k: 'persist', v: d === 'fall' ? 'fallen' : d });
           if (d === 'stand' || d === 'wake') { ch.ev.push({ t: start, k: 'act', n: 'stand', t1: start + dur }); ch.ev.push({ t: start + dur, k: 'persist', v: 'none' }); }
           else if (d === 'turn' || d === 'look') ch.ev.push({ t: start, k: 'face', v: faceVal(step.to || step.face || 'camera', ch, C) });
-          else if (!['sit', 'sleep', 'fall', 'lie', 'crouch', 'hide'].includes(d) || d === 'fall') ch.ev.push({ t: s0, k: 'act', n: d, t1: start + dur, text: step.text, to: step.to, trk: trk != null ? trk : undefined });
+          else if (!['sit', 'sleep', 'fall', 'lie', 'crouch', 'hide'].includes(d) || d === 'fall') ch.ev.push({ t: s0, k: 'act', n: d, t1: start + dur, text: step.text, to: step.to, trk: trk != null ? trk : undefined, lane: d === 'ride' ? MK.ride.lane(who) : undefined });
           if (d === 'hug' && step.to && C[step.to]) { C[step.to].ev.push({ t: s0, k: 'act', n: 'hug', t1: start + dur, to: who }); C[step.to].ev.push({ t: s0, k: 'face', v: C[step.to].x >= ch.x ? -1 : 1 }); ch.ev.push({ t: s0, k: 'face', v: C[step.to].x >= ch.x ? 1 : -1 }); }
           beats.push({ t: s0, t1: start + dur, k: 'act', who, d, to: step.to, ptype: step.prop ? (props.find(p => p.id === step.prop) || {}).type : undefined, near: NEAR_ACT.has(d) || (d === 'take' && (KEY_PROP.has((props.find(p => p.id === step.prop) || {}).type) || !!(coldOn && MAIN && (props.find(p => p.id === step.prop) || {}).type === MAIN.type))) });   // берёт главный предмет — средний план на него if (BIGACT.has(d)) evts.push({ t: st0 + s0, k: 'act', d, who });
           if (d === 'play' && step.sfx !== false) { const ins = (props.find(p => p.holder === who) || {}).type; const sn = ins === 'bell' ? 'bell' : ins === 'drum' ? 'drum' : null;   // звонит в колокольчик, стучит в барабан — их и слышно
             if (sn) sfx.push({ t: st0 + s0 + .25, n: sn, rep: sn === 'drum' ? 6 : 3, gap: sn === 'drum' ? .32 : .6 }); }
           if (d === 'ride') { RIDES.get(C).push({ t0: s0, t1: start + dur, trk }); const rg = MK.ride.geo(who, ch.x, trk), R = MK.ride, tg = s0 + rg.tc + R.SIT; if (step.sfx !== false) { for (let tt = s0 + .1, k = 0; tt < s0 + rg.tc; tt += .3, k++) sfx.push({ t: st0 + tt, n: 'crunch', v: .55 * (k % 2 ? .85 : 1) }); sfx.push({ t: st0 + tg + .1, n: 'whoosh' }); sfx.push({ t: st0 + tg + R.GO * .5, n: 'whoosh', v: .6 }); }   // 25.11.2026: бежит на горку — снег хрустит, съезжает — свист
             { const bt = beats[beats.length - 1]; if (bt && bt.d === 'ride' && bt.who === who) bt.go = tg; }
-            ch.ev.push({ t: start + dur, k: 'move', x0: rg.xe, x1: rg.xe, t1: start + dur + .01 }); ch.ev.push({ t: start + dur, k: 'face', v: 1 }); ch.x = rg.xe;   // после катания стоит внизу горки, лицом к друзьям
+            const xv = MK.ride.geo(who, ch.x, MK.ride.lane(who)).xe;   /* 04.12.2026: внизу своей дорожки (картинка), для времени — rg.xe как раньше */
+            ch.ev.push({ t: start + dur, k: 'move', x0: xv, x1: xv, t1: start + dur + .01 }); ch.ev.push({ t: start + dur, k: 'face', v: 1 }); ch.x = rg.xe;   // после катания стоит внизу горки, лицом к друзьям
             if (MK.ride.CLEAR) { const z0 = ch.z || 0, ok = xx => !Object.keys(C).some(o => o !== who && C[o].vis && (C[o].z || 0) === z0 && Math.abs(C[o].x - xx) < (wOf(who) + wOf(o)) / 2 + .025); let fx = null;   // 28.11.2026 (серия 40): кто съехал по одному, вставал в одну точку R — следующий съезжал в стоящего. Теперь съехал — отходит от горки на свободное место (вправо, к друзьям), место внизу горки свободно для следующего
               for (let xx = rg.xe + MK.ride.CLEAR; xx <= .93 && fx == null; xx += .02) if (ok(xx)) fx = xx;
-              if (fx != null) { const wd = Math.abs(fx - rg.xe) / .22, t0 = start + dur + .05; ch.ev.push({ t: t0, k: 'move', x0: rg.xe, x1: fx, t1: t0 + wd }); ch.x = fx; dur += wd + .05; for (let tt = t0 + .05, k = 0; tt < t0 + wd - .05; tt += .3, k++) sfx.push({ t: st0 + tt, n: 'crunch', v: .45 * (k % 2 ? .85 : 1) }); } } }
+              if (fx != null) { const wd = Math.abs(fx - rg.xe) / .22, t0 = start + dur + .05; ch.ev.push({ t: t0, k: 'move', x0: xv, x1: fx, t1: t0 + wd }); ch.x = fx; dur += wd + .05; for (let tt = t0 + .05, k = 0; tt < t0 + wd - .05; tt += .3, k++) sfx.push({ t: st0 + tt, n: 'crunch', v: .45 * (k % 2 ? .85 : 1) }); } } if (!MK.ride.CLEAR || xv !== ch.x) { if (ch.x === rg.xe && Math.abs(xv - rg.xe) > 1e-6) ch.ev.push({ t: start + dur + .02, k: 'move', x0: xv, x1: rg.xe, t1: start + dur + .6 }); } }
           if (AUTO_SFX[d] && step.sfx !== false) sfx.push({ t: st0 + s0 + (d === 'fall' ? .3 : d === 'clap' ? 0 : d === 'kick' ? .45 : d === 'throw' ? .45 : .05), n: AUTO_SFX[d], rep: d === 'clap' ? 4 : d === 'stomp' ? 3 : d === 'eat' ? 3 : 1, gap: d === 'stomp' ? .35 : d === 'eat' ? .5 : .22 });
           if (d === 'kick' || d === 'throw') { const p = d === 'throw' ? props.find(p => p.holder === who) : (props.find(p => p.id === step.prop) || props.filter(free).sort((a, b) => Math.abs(a.x - ch.x) - Math.abs(b.x - ch.x))[0]);
             if (p) { const fromX = d === 'throw' ? ch.x : p.x; const to = step.to && C[step.to] ? C[step.to].x : clamp(ch.x + (ch.face >= 0 ? 1 : -1) * (d === 'kick' ? .45 : .35), .05, .95);
@@ -1357,7 +1361,7 @@ function autoStand(ev) {   // присел на корточки → через 
 }
 MK.evalChar = (...a) => evalChar(...a);   // для проверок
 function evalChar(init, ev, t, audio, T) {
-  let rode = false, rodeTrk, x = init.x0, face = init.face0, faceFrom = init.face0, faceT = -9, emo = 'neutral', emoT = -9, emoT1 = Infinity, vis = init.vis0, persist = 'none', prev = 'none', pT = 0, act = null, walk = { on: false }, talk = 0, thinkText = null, vz = null;
+  let rode = false, rodeTrk, rodeLane, x = init.x0, face = init.face0, faceFrom = init.face0, faceT = -9, emo = 'neutral', emoT = -9, emoT1 = Infinity, vis = init.vis0, persist = 'none', prev = 'none', pT = 0, act = null, walk = { on: false }, talk = 0, thinkText = null, vz = null;
   for (const e of ev) {
     if (e.t > t) break;
     switch (e.k) {
@@ -1366,13 +1370,13 @@ function evalChar(init, ev, t, audio, T) {
       case 'emo': emo = e.v; emoT = e.t; emoT1 = e.t1 != null ? e.t1 : Infinity; break;
       case 'vis': vis = e.v; break;
       case 'persist': prev = persist; persist = e.v; pT = e.t; break;
-      case 'act': if (t < e.t1) act = { n: e.n, p: (t - e.t) / (e.t1 - e.t), t: t - e.t, to: e.to, trk: e.trk }, thinkText = e.text; else if (e.n === 'ride') { rode = true; rodeTrk = e.trk; } break;
+      case 'act': if (t < e.t1) act = { n: e.n, p: (t - e.t) / (e.t1 - e.t), t: t - e.t, to: e.to, trk: e.trk, lane: e.lane }, thinkText = e.text; else if (e.n === 'ride') { rode = true; rodeTrk = e.trk; rodeLane = e.lane; } break;
       case 'say': if (t < e.t1) { const a = audio[e.key]; if (a && a.env) { const i = Math.floor((t - e.t) * 50); talk = clamp((a.env[i] || 0) * 3.2, 0, 1); } else { const k = t - e.t; talk = (Math.sin(k * 21) * .5 + .5) * (Math.sin(k * 5.3) * .3 + .7) * (k > e.t1 - e.t - .15 ? 0 : 1); } vz = e.vocal ? null : MK.viseme(e.text || '', t - e.t, e.t1 - e.t); } break;
     }
   }
   const fk = ease((t - faceT) / .22); const fv = lerp(faceFrom, face, fk);
   let emoK = 1; if (t > emoT1 && emo !== 'sleepy') { emoK = clamp(1 - (t - emoT1) / .8, 0, 1); if (emoK <= 0) { emo = 'neutral'; emoK = 1; } }
-  return { x, face: fv, emo, emoK, et: t - emoT, vis, persist, prev, pt: t - pT, act, walk, talk, thinkText, vz, rode, rodeTrk };
+  return { x, face: fv, emo, emoK, et: t - emoT, vis, persist, prev, pt: t - pT, act, walk, talk, thinkText, vz, rode, rodeTrk, rodeLane };
 }
 
 function camTarget(c, seg, t, S) {
@@ -1635,7 +1639,7 @@ MK._sceneState = function (tl, seg, t, T) {
     const cd = seg.C[id], cs = (seg.sc.cast || []).find(c => c.who === id) || {};
     const init = { x0: cs._x != null ? cs._x : cs.x != null ? cs.x : .5, face0: cs.face === 'left' ? -1 : cs.face === 'camera' ? 0 : 1, vis0: !cs.hidden };
     if (!cd._sorted) { cd.ev.sort((a, b) => a.t - b.t); cd._sorted = true; }
-    S[id] = evalChar(init, cd.ev, t, tl.audio, T); S[id].z = cd.z || 0; { const nr = cd.ev.find(e => e.k === 'act' && e.n === 'ride' && e.t > t); if (nr) { S[id].willRide = true; S[id].willTrk = nr.trk; } }
+    S[id] = evalChar(init, cd.ev, t, tl.audio, T); S[id].z = cd.z || 0; { const nr = cd.ev.find(e => e.k === 'act' && e.n === 'ride' && e.t > t); if (nr) { S[id].willRide = true; S[id].willTrk = nr.trk; S[id].willLane = nr.lane; } }
   }
   avoidWalkers(S, seg);
   for (const p of seg.props) { const ps = MK.propAt(p, t); p._holder = ps.holder; p._x = ps.x; p._air = ps.air; p._vis = ps.vis; p._glow = ps.glowK; p._fx = ps.fx; p._fxAge = ps.fxAge; p._tb = ps.tb; p._open = ps.openK; p._paint = ps.paintK; }

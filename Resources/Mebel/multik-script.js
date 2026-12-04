@@ -4,6 +4,21 @@
 (function (global) {
 const S = {};
 const low = s => String(s || '').toLowerCase().replace(/ё/g, 'е');
+// 04.12.2026 (Михаил: «стоит мольберт… в каждой серии одно и то же… не соответствует тому, что он рисует»): тема рисунка по реплике после «рисует» / «нарисую …»
+function picOf(t) { t = String(t || '').toLowerCase().replace(/ё/g, 'е');
+  if (/снежинк/.test(t)) return 'snowflake';
+  if (/(елк|елоч|сосн)/.test(t) && /берез/.test(t)) return 'firbirch';
+  if (/(льдинк|(^|[^а-я])лед([^а-я]|$)|(^|[^а-я])льд(а|ом|у)?([^а-я]|$))/.test(t)) return /(вод|пленк)/.test(t) ? 'icewater' : 'ice';
+  if (/(елк|елоч)/.test(t)) return 'fir';
+  if (/снегов/.test(t)) return 'snowman';
+  if (/бабоч/.test(t)) return 'butterfly';
+  if (/(будильник|(^|[^а-я])часы)/.test(t)) return 'clock';
+  if (/радуг/.test(t)) return 'rainbow';
+  if (/(звезд|(^|[^а-я])ночь|ночн)/.test(t)) return 'stars';
+  if (/(мороз|зим|снег)/.test(t) && /(облач|(^|[^а-я])пар)/.test(t)) return 'breath';
+  if (/(облак|облач)/.test(t)) return 'cloud';
+  if (/(мороз|зим|снег|сугроб|горк)/.test(t)) return 'winter';
+  return null; }
 const has = (t, re) => re.test(t);
 
 /** 25.11.2026: «съехал с горки на санках», «катаются на санках», «скатился с горки» — действие ride (забирается на горку и съезжает) */
@@ -341,7 +356,8 @@ S.parse = function (text, lib, opts) {
         backIn(who); autoCam(who); }
       { const lt = low(cl.text), painting = sc.props.some(x => (x.type === 'easel' || x.type === 'paints') && !x._gone) || /(краск|кисточк|кисть|мольберт)/.test(lt);
         if (who !== 'Р' && painting && /(картин|нарису|порису|рисова|рисуем|рисую|дорису)/.test(lt) && !/(нарисовано|на рисунке)/.test(lt)) easel();
-        if (who !== 'Р' && !step.do && sc.props.some(x => x.type === 'easel' && !x._gone) && /((^|[^а-я])нарису[юе]|(^|[^а-я])рисую|дорису|(^|[^а-я])добавлю|(^|[^а-я])добавим|раскрашу|нарисовал|дорисовал|(^|[^а-я])законч(ил|ила|или)|теперь мне нравится|ещё раз|еще раз)/.test(lt) && !/(\?\s*$|(^|[^а-я])не (буду|хочу|могу))/.test(lt)) step.do = 'paint'; }
+        if (who !== 'Р' && !step.do && sc.props.some(x => x.type === 'easel' && !x._gone) && /((^|[^а-я])нарису[юе]|(^|[^а-я])рисую|дорису|(^|[^а-я])добавлю|(^|[^а-я])добавим|раскрашу|нарисовал|дорисовал|(^|[^а-я])законч(ил|ила|или)|теперь мне нравится|ещё раз|еще раз)/.test(lt) && !/(\?\s*$|(^|[^а-я])не (буду|хочу|могу))/.test(lt)) step.do = 'paint'; 
+        { const ez = sc.props.find(x => x.type === 'easel' && !x._gone); if (ez && !ez.pic && who !== 'Р') { const pc = picOf(lt); if (pc) ez.pic = pc; } } }   // 04.12.2026: что рисуют — то и на холсте (Михаил: «рисует одно, а на картине всегда одно и то же»)
       sc.steps.push(step); if (step.do === 'paint' && who !== 'Р') stroke(who); lastSpeaker = who; if (!sceneSpeakers.includes(who)) sceneSpeakers.push(who); if (who !== 'Р') lastSubj = who; nameFromLine(who, cl.text);
       { const th = themeWord(low(cl.text)); if (th && !theme && (who === 'Р' || (themeHits[th] = (themeHits[th] || 0) + 1) >= 3)) theme = th; }   // 30.11: в репликах — с 3-го упоминания (шутка «Новый год проспишь» в 43-й включала ёлку и подарки до конца серии)
       stage(cl.text, who);
@@ -551,7 +567,8 @@ S.parse = function (text, lib, opts) {
     const usedC = new Set(), usedL = new Set(); e.scenes.forEach(s => { usedL.add(s.location); s.cast.forEach(c => usedC.add(c.who)); s.steps.forEach(st => st.who && usedC.add(st.who)); });
     e.characters = [...usedC].filter(id => newChars[id]).map(id => newChars[id]);
     e.locations = [...usedL].filter(id => newLocs[id]).map(id => newLocs[id]);
-    if (e.locations.some(l => l.type === 'winter')) for (const l of e.locations) if (l.type === 'room' || l.type === 'kitchen') l.snowOut = true;   // 22.11.2026: в зимней серии за окном комнаты и кухни — снег, а не зелёные холмы
+    if (e.locations.some(l => l.type === 'winter')) for (const l of e.locations) if (l.type === 'room' || l.type === 'kitchen') l.snowOut = true;
+    { const win = e.locations.some(l => l.type === 'winter'); for (const s2 of e.scenes) for (const p2 of s2.props || []) if (p2.type === 'easel' && !p2.pic) p2.pic = win ? 'winter' : 'meadow'; }   // 04.12.2026: не назвали, что рисуют, — зимой зимний пейзаж, а не летний луг   // 22.11.2026: в зимней серии за окном комнаты и кухни — снег, а не зелёные холмы
     for (const s of e.scenes) { const t = s.steps.filter(st => st.say).map(st => String(st.say).toLowerCase()).join(' '); if (/(^|[^а-яё])(лёд|лед|льд[а-яё]*|ледян[а-яё]*|замёрзл[а-яё]*|замерзл[а-яё]*|обледен[а-яё]*)/.test(t) && !/не\s+(замёрзл|замерзл)/.test(t)) for (const p of s.props || []) if (p.type === 'puddle' || p.type === 'bowl') p.frozen = true; }   // 22.11.2026 (серия 37): в сцене говорят «лёд», «замёрзла» — лужа и вода в миске замёрзшие
     { const rl = new Set(e.scenes.filter(x => x.steps.some(st => st.do === 'ride')).map(x => x.location)); for (const l of e.locations) if (rl.has(l.id) && l.type === 'winter' && !l.variant) l.variant = 'hill'; }   // 25.11.2026: съезжают на санках — в этом месте горка
     for (const x of e.scenes) if (x.steps.some(st => st.do === 'ride') && x.props) { const ids = new Set(x.props.filter(q => q.type === 'sled').map(q => q.id)); if (ids.size) { x.props = x.props.filter(q => !ids.has(q.id)); x.steps = x.steps.filter(st => !(st.prop && ids.has(st.prop))); if (!x.props.length) delete x.props; } }   // катаются — у каждого свои санки (multik-3d.js), «санки едут сами» не ставит ещё одни
