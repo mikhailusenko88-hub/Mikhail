@@ -245,5 +245,80 @@ def main():
     D.log("готово", OUT)
 
 
+def cpct(text, hyp):
+    """Понято по буквам (без пробелов и знаков) — слияние слов («kakikutidak») не считается ошибкой."""
+    import difflib
+    a, b = "".join(_words(tl_g2p.plain(text))), "".join(_words(hyp or ""))
+    return round(100 * difflib.SequenceMatcher(None, a, b).ratio(), 1) if a else 0.0
+
+
+def main_pick():
+    """Режим «лучшее на героях»: на каждую реплику — несколько кандидатов (голоса и дубли), каждый перекрашивается
+    в героя по его «родному» образцу этого голоса, остаётся самый понятный (потом — больше уверенность в языке)."""
+    t0 = time.time()
+    refs, f0s = hero_refs()
+    NAT = CFG.get("natref") or {}
+    cands = {i: [] for i, _, _ in CFG["lines"]}     # i -> [(вариант, дубль, звук)]
+    for vk, spec in VAR.items():
+        D.log("источник", vk)
+        for i, who, text in CFG["lines"]:
+            for t in range(int(spec.get("takes", 1))):
+                try:
+                    cands[i].append((vk, t, D.trim(source(text, spec, who))))
+                except Exception:
+                    traceback.print_exc()
+    # «родной» образец героя для каждого голоса: его реплики первым дублем со сдвигом высоты к герою
+    nref = {}
+    for vk in VAR:
+        for who, F in NAT.items():
+            mine = [a for i, w, _ in CFG["lines"] if w == who for (v, t, a) in cands[i] if v == vk and t == 0][:4]
+            if who in f0s and mine:
+                pcs = [x for a in mine for x in (D.trim(D.change(a, f0=f0s[who], F=F)), D.silence(0.3))]
+                p = os.path.join(OUT, f"natref_{vk}_{G['slug'].get(who, who)}.wav")
+                D.save(np.concatenate(pcs), p)
+                nref[(vk, who)] = p
+    rows, pieces, order = [], [], CFG.get("order") or list(VAR)
+    for i, who, text in CFG["lines"]:
+        tried, best = [], None
+        cl = sorted(cands[i], key=lambda c: (order.index(c[0]) if c[0] in order else 99, c[1]))
+        for vk, t, s in cl:
+            try:
+                ref = nref.get((vk, who), refs[who])
+                raw = D.vc(s, ref)
+                a, shift = D.match_pitch(raw, f0s[who], 1.5)
+                a = D.trim(a)
+                r = check(a, text)
+                r["cpct"] = cpct(text, r["heard"])
+                key = (r["pct"], r["cpct"], r["tl"] + r["ms"], r.get("utmos") or 0)
+                tried.append(f"{vk}#{t + 1}: {r['pct']}/{r['cpct']} {r['lang']}")
+                D.log("герой", i, who, vk, t + 1, r["pct"], r["cpct"], r["lang"], r["tl"], r["ms"], "|", r["heard"])
+                if best is None or key > best[0]:
+                    best = (key, vk, t, a, r)
+                if r["pct"] >= 100 and r["tl"] + r["ms"] >= 0.75:
+                    break
+            except Exception:
+                traceback.print_exc()
+        if best is None:
+            continue
+        _, vk, t, a, r = best
+        pieces.append(a)
+        rows.append(dict(r, i=i, who=who, text=tl_g2p.plain(text), pick=f"{vk}#{t + 1}", tried=tried))
+    mp3(pieces, os.path.join(OUT, "luchshee_geroi.mp3"))
+    sm = summary(rows)
+    sm["cpct"] = round(float(np.mean([r["cpct"] for r in rows])), 1) if rows else None
+    rep = {"tag": TAG, "build": CFG["build"], "lang": LANG, "sum": sm, "rows": rows}
+    json.dump(rep, open(os.path.join(OUT, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    md = [f"# Язык {LANG} — проба {TAG}: лучшее на героях (сборка {CFG['build']}, {len(rows)} реплик)", "",
+          f"Понято по словам {sm.get('pct')} %, по буквам {sm.get('cpct')} %; «это {LANG}» {sm.get('tl')}; "
+          f"назвал {LANG} — {sm.get('tl_top')}, малайским — {sm.get('ms_top')} из {sm.get('n')}; UTMOS {sm.get('utmos')}.", "",
+          "Выбрано: " + ", ".join(f"{k} — {sum(r['pick'].startswith(k + '#') for r in rows)}" for k in VAR), ""]
+    for r in rows:
+        md.append(f"- {r['i']} {r['who']} — {r['pick']}: {r['pct']} % (буквы {r['cpct']}) · {r['lang']} {r['tl']} (ms {r['ms']}) · {r.get('utmos')}  \n"
+                  f"  текст: {r['text']}  \n  услышал: {r['heard']}  \n  пробовал: {'; '.join(r['tried'])}")
+    md += ["", f"Время: {round((time.time() - t0) / 60, 1)} мин."]
+    open(os.path.join(OUT, "report.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+    D.log("готово", OUT)
+
+
 if __name__ == "__main__":
-    main()
+    main_pick() if CFG.get("pick") == "geroi" else main()

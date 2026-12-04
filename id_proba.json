@@ -1,29 +1,134 @@
 {
-  "_": "04.12.2026: проба индонезийского на 16 репликах серии 44 (сборка 44b). Михаил 21:14: «делай индонезийский». Перевод Claude; «é» — открытое e (без знака e = ə).",
-  "build": "44b",
-  "lang": "id",
-  "lines": [
-    ["1", "Топа", "Héi! Kalian dengar? Saljunya berderit!"],
-    ["4", "Рон", "Krék-krék! Saljunya bernyanyi!"],
-    ["8", "Филя", "Lihat, kepingan salju! Kecil sekali! Apa dia juga berderit?"],
-    ["9", "Барсик", "Kenapa salju berderit? Itu teka-tekinya!"],
-    ["10", "Пик", "Ayo kita cari tahu! Siapa punya tebakan?"],
-    ["11", "Пик", "Menurut kalian, anak-anak, kenapa salju berderit?"],
-    ["12", "Рон", "Aku tahu! Ada yang duduk di bawah salju! Dan mencicit!"],
-    ["13", "Топа", "Atau kakiku yang berderit? Kakiku besar."],
-    ["14", "Филя", "Atau kepingan saljunya patah? Tik, lalu berderit!"],
-    ["15", "Пик", "Tiga tebakan! Kita coba satu per satu. Pertama, tebakan Ron!"],
-    ["16", "Рон", "Gali, gali! Héi, siapa yang mencicit di situ? Keluar!"],
-    ["18", "Пик", "Ron, cuma aku yang mencicit di sini! Dan aku tidak di bawah salju!"],
-    ["24", "Рон", "Tidak ada siapa-siapa. Cuma salju dan salju."],
-    ["25", "Барсик", "Satu tebakan gagal. Sekarang, kaki Topa!"],
-    ["26", "Топа", "Kita coba di rumah! Di sana tidak ada salju."],
-    ["28", "Топа", "Tap, tap! Dengar? Kakiku tidak berderit!"]
+ "_": "04.12.2026: проба индонезийского на 16 репликах серии 44 (сборка 44b). Михаил 21:14: «делай индонезийский». Перевод Claude; «é» — открытое e (без знака e = ə).",
+ "build": "44b",
+ "lang": "id",
+ "lines": [
+  [
+   "1",
+   "Топа",
+   "Héi! Kalian dengar? Saljunya berderit!"
   ],
-  "variants": {
-    "ms_mtl3": {"engine": "mtl", "lang": "ms", "ref_default": true, "cfg": 0.5, "exag": 0.5, "takes": 3, "_": "Chatterbox Multilingual (MIT) малайским, до 3 дублей на реплику"},
-    "es_ipa": {"engine": "kokoro_ipa", "lang": "e", "voice": "ef_dora", "male": "em_alex", "_": "Kokoro (Apache-2.0) испанским голосом по нашим индонезийским правилам"},
-    "kontrol_edge": {"engine": "edge", "voice": "id-ID-GadisNeural", "male": "id-ID-ArdiNeural", "_": "только мерка — голос Microsoft несвободный, в ролики не идёт"}
+  [
+   "4",
+   "Рон",
+   "Krék-krék! Saljunya bernyanyi!"
+  ],
+  [
+   "8",
+   "Филя",
+   "Lihat, kepingan salju! Kecil sekali! Apa dia juga berderit?"
+  ],
+  [
+   "9",
+   "Барсик",
+   "Kenapa salju berderit? Itu teka-tekinya!"
+  ],
+  [
+   "10",
+   "Пик",
+   "Ayo kita cari tahu! Siapa punya tebakan?"
+  ],
+  [
+   "11",
+   "Пик",
+   "Menurut kalian, anak-anak, kenapa salju berderit?"
+  ],
+  [
+   "12",
+   "Рон",
+   "Aku tahu! Ada yang duduk di bawah salju! Dan mencicit!"
+  ],
+  [
+   "13",
+   "Топа",
+   "Atau kakiku yang berderit? Kakiku besar."
+  ],
+  [
+   "14",
+   "Филя",
+   "Atau kepingan saljunya patah? Tik, lalu berderit!"
+  ],
+  [
+   "15",
+   "Пик",
+   "Tiga tebakan! Kita coba satu per satu. Pertama, tebakan Ron!"
+  ],
+  [
+   "16",
+   "Рон",
+   "Gali, gali! Héi, siapa yang mencicit di situ? Keluar!"
+  ],
+  [
+   "18",
+   "Пик",
+   "Ron, cuma aku yang mencicit di sini! Dan aku tidak di bawah salju!"
+  ],
+  [
+   "24",
+   "Рон",
+   "Tidak ada siapa-siapa. Cuma salju dan salju."
+  ],
+  [
+   "25",
+   "Барсик",
+   "Satu tebakan gagal. Sekarang, kaki Topa!"
+  ],
+  [
+   "26",
+   "Топа",
+   "Kita coba di rumah! Di sana tidak ada salju."
+  ],
+  [
+   "28",
+   "Топа",
+   "Tap, tap! Dengar? Kakiku tidak berderit!"
+  ]
+ ],
+ "variants": {
+  "es_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "e",
+   "voice": "ef_dora",
+   "male": "em_alex",
+   "_": "Kokoro (Apache-2.0) испанским голосом по нашим индонезийским правилам"
   },
-  "natref": {"Барсик": 1.08, "Рон": 0.97, "Пик": 1.25, "Топа": 1.0, "Филя": 1.0}
+  "it_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "i",
+   "voice": "if_sara",
+   "male": "im_nicola",
+   "_": "Kokoro итальянским голосом по нашим правилам"
+  },
+  "pt_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "p",
+   "voice": "pf_dora",
+   "male": "pm_alex",
+   "_": "Kokoro португальским голосом по нашим правилам"
+  },
+  "ms_mtl3": {
+   "engine": "mtl",
+   "lang": "ms",
+   "ref_default": true,
+   "cfg": 0.5,
+   "exag": 0.5,
+   "takes": 3,
+   "_": "Chatterbox Multilingual (MIT) малайским, до 3 дублей на реплику"
+  }
+ },
+ "natref": {
+  "Барсик": 1.08,
+  "Рон": 0.97,
+  "Пик": 1.25,
+  "Топа": 1.0,
+  "Филя": 1.0
+ },
+ "pick": "geroi",
+ "_pick": "i2: на каждую реплику — кандидаты es_ipa, it_ipa, pt_ipa и до 3 дублей ms_mtl3; каждый перекрашивается в героя по его «родному» образцу этого голоса, остаётся самый понятный",
+ "order": [
+  "es_ipa",
+  "it_ipa",
+  "pt_ipa",
+  "ms_mtl3"
+ ]
 }
