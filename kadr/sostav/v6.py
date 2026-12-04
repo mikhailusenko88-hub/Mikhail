@@ -8,6 +8,8 @@
 #   python3 v6.py <серия> <папка элементов> <выход.jpg>
 from sostav2 import *
 import yarko, sostav, ulybka, risunki
+from PIL import ImageEnhance
+import math, random
 N, el, out = sys.argv[1], sys.argv[2], sys.argv[3]
 SP = os.path.join(HERE, 'spr', '')
 def spr(name, tag, flip=False):
@@ -118,6 +120,62 @@ elif N in ('46', '46b'):   # «один крупно»: морозное роз�
     items = [dict(name=BIG, im=spr(BIG, 'left_cheer_0_9'), cx=.79, bottom=1.05, h=.95 if BIG == 'Филя' else .92, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
              dict(name=SMALL, im=spr(SMALL, 'right_cheer_0_9'), cx=.13, bottom=.88, h=.50 if SMALL == 'Рон' else .52, dx=.04, dy=.04, minh=.85, rot=2)]
     order = [SMALL, BIG]; SPX = (.40, .32)
+elif N in ('47', '47b'):   # «двое»: синее солнечное небо, между героями — прозрачный кубик льда (сквозь него видно небо) и белый-белый снежок; Пик слева, Рон крупно справа
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 47', ['ПОЧЕМУ СНЕГ', 'БЕЛЫЙ?!'], .46, 104, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.32, 1.30), sky=False, sun=None, blur=2.4)
+    sky(cv, [(18, 62, 178), (30, 96, 214), (62, 136, 236), (110, 172, 246), (170, 206, 252)], h0=.64, a0=255)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу подкрасить голубым — не белое на белом
+    for y in range(int(BH * .5), BH, 3): t = (y - BH * .5) / (BH * .5); d.rectangle([0, y, BW, y + 3], fill=(120, 170, 235, int(90 * t)))
+    cv.alpha_composite(L)
+    glow(cv, .63, .05, .20, col=(255, 236, 170), a=190)
+    IX, IY, IR = .38, .36, .15; SX, SY, SR = .62, .43, .13
+    glow(cv, IX, IY, .28, col=(190, 230, 255), a=200); glow(cv, SX, SY, .22, col=(255, 248, 230), a=170)
+    obj = A.layer(); R = IR * BH; rnd = random.Random(47)
+    def P(u, v): return (IX * BW + u * R, IY * BH + v * R)
+    F = [P(-1, -.55), P(.55, -.75), P(.62, 1.0), P(-.95, 1.05)]          # передняя грань (чуть повёрнута)
+    T = [P(-1, -.55), P(-.45, -1.15), P(1.05, -1.3), P(.55, -.75)]      # верх
+    Sd = [P(.55, -.75), P(1.05, -1.3), P(1.1, .5), P(.62, 1.0)]         # бок
+    sh = A.layer(); ImageDraw.Draw(sh).polygon([(x + 12 * S, y + 20 * S) for (x, y) in F + [P(1.1, .5)]], fill=(10, 40, 110, 140)); obj.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14 * S)))
+    out_ = A.layer(); od = ImageDraw.Draw(out_)
+    for poly in (F, T, Sd): od.polygon(poly, fill=(255, 255, 255, 255))
+    obj.alpha_composite(out_.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(1.2 * S)))
+    edge = A.layer(); ed = ImageDraw.Draw(edge)
+    for poly in (F, T, Sd): ed.polygon(poly, fill=(30, 110, 200, 255))
+    obj.alpha_composite(edge.filter(ImageFilter.MaxFilter(5)))
+    base = cv.copy()
+    for poly, sh_, tint_, k, br in ((F, (-16, -8), (120, 210, 255), .28, 1.18), (T, (-6, 10), (210, 245, 255), .45, 1.30), (Sd, (10, -4), (60, 150, 230), .45, .92)):
+        m = Image.new('L', (BW, BH), 0); ImageDraw.Draw(m).polygon(poly, fill=255)
+        bh = base.transform(cv.size, Image.AFFINE, (1, 0, sh_[0] * S, 0, 1, sh_[1] * S)).filter(ImageFilter.GaussianBlur(1.4 * S)).convert('RGBA')
+        bh = Image.blend(bh, Image.new('RGBA', cv.size, tint_ + (255,)), k); bh = ImageEnhance.Brightness(bh).enhance(br); bh = ImageEnhance.Color(bh).enhance(1.3)
+        bh.putalpha(m); obj.alpha_composite(bh)
+    L = A.layer(); d = ImageDraw.Draw(L)   # блики и пузырьки внутри льда
+    d.line([P(-.85, -.35), P(-.25, -.48)], fill=(255, 255, 255, 235), width=int(9 * S)); d.line([P(-.82, -.12), P(-.62, -.16)], fill=(255, 255, 255, 190), width=int(6 * S))
+    d.line([P(-.2, .9), P(.45, .82)], fill=(255, 255, 255, 150), width=int(5 * S)); d.line([P(.72, -.6), P(.95, -.95)], fill=(255, 255, 255, 200), width=int(5 * S))
+    for i in range(9):
+        u, v, r = rnd.uniform(-.7, .4), rnd.uniform(-.3, .85), S * rnd.uniform(2, 4.5); x, y = P(u, v); d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 255, 255, 170), width=max(1, int(S)))
+    obj.alpha_composite(L)
+    # снежок: шар, сверху-слева белый, снизу-справа голубая тень, бугристый край, искорки
+    sx, sy, sr = SX * BW, SY * BH, SR * BH
+    L = A.layer(); d = ImageDraw.Draw(L); d.ellipse([sx - sr + 10 * S, sy - sr * .9 + 18 * S, sx + sr + 10 * S, sy + sr + 18 * S], fill=(10, 40, 110, 130)); obj.alpha_composite(L.filter(ImageFilter.GaussianBlur(14 * S)))
+    m = Image.new('L', (BW, BH), 0); md = ImageDraw.Draw(m); md.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=255)
+    for i in range(46):
+        a = i / 46 * 2 * math.pi; r = sr * rnd.uniform(.10, .16); x, y = sx + math.cos(a) * sr * .95, sy + math.sin(a) * sr * .95; md.ellipse([x - r, y - r, x + r, y + r], fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(1.0 * S))
+    ring = A.layer(); ring.paste(Image.new('RGBA', (BW, BH), (255, 255, 255, 255)), (0, 0), m.filter(ImageFilter.MaxFilter(13))); obj.alpha_composite(ring)
+    ring = A.layer(); ring.paste(Image.new('RGBA', (BW, BH), (40, 110, 200, 255)), (0, 0), m.filter(ImageFilter.MaxFilter(5))); obj.alpha_composite(ring)
+    g = Image.new('RGBA', (BW, BH)); gd = ImageDraw.Draw(g)
+    for k in range(40, -1, -1):
+        t = k / 40; rr = sr * 1.25 * t; cx_, cy_ = sx - sr * .35 * (1 - t), sy - sr * .40 * (1 - t)
+        c = (int(255 - 95 * t ** 1.6), int(255 - 60 * t ** 1.6), int(255 - 12 * t ** 1.6), 255)
+        gd.ellipse([cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr], fill=c)
+    g.putalpha(m); obj.alpha_composite(g)
+    d = ImageDraw.Draw(obj)
+    for i in range(60):
+        a = rnd.uniform(0, 2 * math.pi); q = math.sqrt(rnd.uniform(0, .8)); r = S * rnd.uniform(1.2, 3.2)
+        x, y = sx + math.cos(a) * sr * q, sy + math.sin(a) * sr * q; d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 255) if rnd.random() < .6 else (200, 225, 255, 255))
+    items = [dict(name='Рон', im=spr('Рон', 'left_ura_0_9', flip=True), cx=.85, bottom=1.04, h=.90, dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'right_point_0_9'), cx=.15, bottom=1.02, h=.70, dx=.04, dy=.04, minh=.85, rot=2)]
+    order = ['OBJ', 'Пик', 'Рон']; SPX = (IX - .03, IY - .06); rim = (255, 226, 176); rk = .45
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
