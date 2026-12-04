@@ -1,5 +1,5 @@
 name: tl-proba
-# Проба тагальского (филиппинского) дубляжа, 04.12.2026. Запуск — строка в tl-request.txt: «<тег> [вариант …]».
+# Проба нового языка дубляжа (тагальский, индонезийский), 04.12.2026. Запуск — строка в tl-request.txt: «<тег> [cfg=<файл>.json] [вариант …]».
 # Варианты и реплики — tl_proba.json; правила чтения — tl_g2p.py. Итог — out_tl/<тег>/ (report.md, mp3).
 on:
   push:
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   proba:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 210
     env:
       HF_HUB_DISABLE_SYMLINKS_WARNING: '1'
       TOKENIZERS_PARALLELISM: 'false'
@@ -40,7 +40,9 @@ jobs:
           python tl_g2p.py
       - name: Реплики героев (dub.zip сборки)
         run: |
-          B=$(python3 -c "import json;print(json.load(open('tl_proba.json'))['build'])")
+          L=$(grep -v '^#' tl-request.txt | head -1)
+          C=$(echo "$L" | tr ' ' '\n' | grep '^cfg=' | cut -d= -f2); C=${C:-tl_proba.json}
+          B=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['build'])" "$C")
           mkdir -p "tmp_dubsrc/$B"
           gh release download "studio-$B" -R ${{ github.repository }} -p dub.zip -D "tmp_dubsrc/$B" || gh release download "dubsrc-$B" -R ${{ github.repository }} -p dub.zip -D "tmp_dubsrc/$B"
       - name: Проба

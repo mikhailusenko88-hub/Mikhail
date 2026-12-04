@@ -98,3 +98,52 @@ if __name__ == "__main__":
     for t in sys.argv[1:] or ["Uy! Naririníg ba ninyó? Lumalangitngít ang niyébe!", "Ron, akó lang ang sumisiyáp dito! At walâ akó sa ilalim ng niyébe!",
                               "Ano sa tingín ninyó, mga batà? Bakít ito lumalangitngít?", "Barsik, Topa, Filya, Pik, trabaho, tingnán, palaisipan"]:
         print(t, "\n  →", g2p(t), "\n  ", plain(t))
+
+
+# ---------------- Индонезийский (04.12.2026, проба «Барсик по-индонезийски») ----------------
+# Свободного индонезийского голоса нет (Wikidepia/indonesian-tts — «DO NOT USE FOR COMMERCIAL PURPOSES»).
+# Письмо почти фонетическое: ng → ŋ, ny → ɲ, sy → ʃ, kh → x, c → ʧ, j → ʤ, y → j, r → ɾ;
+# «e» по умолчанию — краткое ə (pepet), «é» — открытое e; ai/au/oi в конце слова — дифтонги.
+# Ударение — на предпоследний слог; если там ə — на последний. Служебные слова — без ударения.
+ID_UNSTRESSED = {"di", "ke", "dari", "yang", "dan", "itu", "ya", "kan", "si", "sang", "pun", "lah", "kah", "per", "tak"}
+ID_MAP = [("ng", "ŋ"), ("ny", "ɲ"), ("sy", "ʃ"), ("kh", "x"),
+          ("a", "a"), ("é", "e"), ("è", "e"), ("e", "ə"), ("i", "i"), ("o", "o"), ("u", "u"),
+          ("b", "b"), ("c", "ʧ"), ("d", "d"), ("f", "f"), ("g", "ɡ"), ("h", "h"), ("j", "ʤ"), ("k", "k"), ("l", "l"),
+          ("m", "m"), ("n", "n"), ("p", "p"), ("q", "k"), ("r", "ɾ"), ("s", "s"), ("t", "t"), ("v", "f"), ("w", "w"),
+          ("x", "ks"), ("y", "j"), ("z", "z")]
+ID_VOW = "aeəiou"
+
+
+def word_id(w):
+    s = unicodedata.normalize("NFC", w.lower())
+    ph = []
+    i = 0
+    while i < len(s):
+        for g, p in ID_MAP:
+            if s.startswith(g, i):
+                ph += re.findall(r"[ʧʤ]|.", p)
+                i += len(g)
+                break
+        else:
+            i += 1
+    # дифтонги в конце слова: «pakai», «pulau», «amboi»
+    if len(ph) >= 2 and ph[-1] in ("i", "u") and ph[-2] in ("a", "o", "e"):
+        ph[-1] = "j" if ph[-1] == "i" else "w"
+    vi = [k for k, c in enumerate(ph) if c in ID_VOW]
+    if vi and s not in ID_UNSTRESSED:
+        st = vi[-2] if len(vi) >= 2 else vi[0]
+        if len(vi) >= 2 and ph[st] == "ə":
+            st = vi[-1]
+        ph.insert(st, "ˈ")
+    return "".join(ph)
+
+
+def g2p_id(text):
+    out = []
+    for tok in re.findall(r"[^\W\d_]+|[.,!?;:…]", unicodedata.normalize("NFC", text.replace("’", "'"))):
+        if re.match(r"[.,!?;:…]", tok):
+            if out:
+                out[-1] += tok
+            continue
+        out.append(word_id(tok))
+    return " ".join(out)

@@ -14,9 +14,13 @@ import numpy as np
 import dubcore as D
 import tl_g2p
 
-TAG = sys.argv[1] if len(sys.argv) > 1 else "t1"
-CFG = json.load(open("tl_proba.json", encoding="utf-8"))
-VAR = {k: v for k, v in CFG["variants"].items() if len(sys.argv) <= 2 or k in sys.argv[2:]}
+ARGS = [a for a in sys.argv[1:] if not a.startswith("cfg=")]
+CFGF = next((a[4:] for a in sys.argv[1:] if a.startswith("cfg=")), "tl_proba.json")
+TAG = ARGS[0] if ARGS else "t1"
+CFG = json.load(open(CFGF, encoding="utf-8"))
+LANG = CFG.get("lang", "tl")                      # язык для распознавателя: tl, id
+G2P = tl_g2p.g2p_id if LANG == "id" else tl_g2p.g2p
+VAR = {k: v for k, v in CFG["variants"].items() if len(ARGS) <= 1 or k in ARGS[1:]}
 OUT = os.path.join("out_tl", TAG)
 os.makedirs(OUT, exist_ok=True)
 G = json.load(open("geroi.json", encoding="utf-8"))
@@ -38,7 +42,7 @@ def kokoro_ipa(text, lang, voice, speed=1.0):
     if lang not in _kp:
         _kp[lang] = KPipeline(lang_code=lang)
     p = _kp[lang]
-    ps = tl_g2p.g2p(text)
+    ps = G2P(text)
     vocab = getattr(getattr(p, "model", None), "vocab", None)
     if vocab:
         miss = sorted({c for c in ps if c not in vocab and c != " "})
@@ -61,6 +65,7 @@ def source(text, spec, who):
         spec["voice"] = spec["male"]
     if spec["engine"] == "kokoro_ipa":
         return kokoro_ipa(text, spec["lang"], spec["voice"], spec.get("speed", 1.0))
+    spec.pop("takes", None)
     return D.source(tl_g2p.plain(text), spec)
 
 
@@ -68,7 +73,7 @@ _lidm = []
 
 
 def lid(a):
-    """(язык, который услышал распознаватель; уверенность, что это тагальский)."""
+    """(язык, который услышал распознаватель; уверенность, что это наш язык; что это малайский)."""
     if not _lidm:
         m = D._wh.get("fw:large-v3-turbo")
         if m is None:
@@ -78,20 +83,20 @@ def lid(a):
     a16 = D.resample(a, D.SR, 16000).astype(np.float32)
     _, info = _lidm[0].transcribe(a16, beam_size=1)
     probs = dict(getattr(info, "all_language_probs", None) or [(info.language, info.language_probability)])
-    return info.language, round(float(probs.get("tl", 0.0)), 3)
+    return info.language, round(float(probs.get(LANG, 0.0)), 3), round(float(probs.get("ms", 0.0)), 3)
 
 
 def check(a, text):
     ref = tl_g2p.plain(text)
-    hyp = D.heard(a, "tl", "fw:large-v3-turbo")
+    hyp = D.heard(a, LANG, "fw:large-v3-turbo")
     pct, extra = D.clear_pct(ref, hyp)
-    lang, ptl = lid(a)
+    lang, ptl, pms = lid(a)
     try:
         mos = D.utmos(a)
     except Exception:
         traceback.print_exc()
         mos = None
-    return {"heard": hyp, "pct": pct, "extra": extra, "lang": lang, "tl": ptl, "utmos": mos, "sec": round(len(a) / D.SR, 2)}
+    return {"heard": hyp, "pct": pct, "extra": extra, "lang": lang, "tl": ptl, "ms": pms, "utmos": mos, "sec": round(len(a) / D.SR, 2)}
 
 
 def mp3(pieces, path):
@@ -109,7 +114,7 @@ def summary(rows):
     mos = [r["utmos"] for r in ok if r.get("utmos") is not None]
     return {"pct": round(float(np.mean([r["pct"] for r in ok])), 1),
             "tl": round(float(np.mean([r["tl"] for r in ok])), 3),
-            "tl_top": sum(r["lang"] == "tl" for r in ok), "n": len(ok),
+            "tl_top": sum(r["lang"] == LANG for r in ok), "ms_top": sum(r["lang"] == "ms" for r in ok), "n": len(ok),
             "utmos": round(float(np.mean(mos)), 2) if mos else None}
 
 
@@ -148,12 +153,21 @@ def main():
         for i, who, text in CFG["lines"]:
             row = {"i": i, "who": who, "text": tl_g2p.plain(text)}
             if spec["engine"] == "kokoro_ipa":
-                row["ipa"] = tl_g2p.g2p(text)
+                row["ipa"] = G2P(text)
             try:
-                a = D.trim(source(text, spec, who))
+                best = None   # несколько дублей (Chatterbox случаен) — лучший по «понято», потом по «это наш язык»
+                for t in range(int(spec.get("takes", 1))):
+                    a = D.trim(source(text, spec, who))
+                    r = check(a, text)
+                    D.log("  дубль", t + 1, r["pct"], r["lang"], r["tl"])
+                    if best is None or (r["pct"], r["tl"]) > (best[1]["pct"], best[1]["tl"]):
+                        best = (a, r)
+                    if r["pct"] >= 100 and r["tl"] >= 0.75:
+                        break
+                a, r = best
                 srcs[vk][i] = a
                 pieces.append(a)
-                row.update(check(a, text))
+                row.update(r)
             except Exception as e:
                 traceback.print_exc()
                 row["error"] = str(e)[:200]
@@ -210,21 +224,21 @@ def main():
         json.dump(rep, open(os.path.join(OUT, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     # отчёт
-    md = [f"# Тагальский — проба {TAG} (сборка {CFG['build']}, {len(CFG['lines'])} реплик)", "",
-          "Понято — слова, которые распознаватель (faster-whisper large-v3-turbo, тагальский) услышал как в тексте. "
-          "«Это тагальский» — его уверенность в языке без подсказки (0–1) и сколько реплик он сам назвал тагальскими. "
-          "UTMOS — естественность (живой диктор ≈ 4–4,5). kontrol_edge — голос Microsoft, только мерка.", "",
-          "| вариант | понято, % | это тагальский | назвал тагальским | UTMOS |", "|---|---|---|---|---|"]
+    md = [f"# Язык {LANG} — проба {TAG} (сборка {CFG['build']}, {len(CFG['lines'])} реплик)", "",
+          f"Понято — слова, которые распознаватель (faster-whisper large-v3-turbo, язык {LANG}) услышал как в тексте. "
+          f"«Это {LANG}» — его уверенность в языке без подсказки (0–1) и сколько реплик он сам назвал этим языком "
+          "(и сколько — малайским). UTMOS — естественность (живой диктор ≈ 4–4,5). kontrol_edge — голос Microsoft, только мерка.", "",
+          f"| вариант | понято, % | это {LANG} | назвал {LANG} / ms | UTMOS |", "|---|---|---|---|---|"]
     for title, block in (("", rep["variants"]), (" → герои", rep["geroi"])):
         for vk, v in block.items():
             s = v["sum"]
             if s:
-                md.append(f"| {vk}{title} | {s['pct']} | {s['tl']} | {s['tl_top']} из {s['n']} | {s['utmos']} |")
+                md.append(f"| {vk}{title} | {s['pct']} | {s['tl']} | {s['tl_top']} / {s.get('ms_top', 0)} из {s['n']} | {s['utmos']} |")
     for title, block in (("Источник", rep["variants"]), ("Герои", rep["geroi"])):
         for vk, v in block.items():
             md += ["", f"## {title}: {vk}", ""]
             for r in v["rows"]:
-                md.append(f"- {r['i']} {r['who']} — {r.get('pct')} % · {r.get('lang')} {r.get('tl')} · {r.get('utmos')}  \n"
+                md.append(f"- {r['i']} {r['who']} — {r.get('pct')} % · {r.get('lang')} {r.get('tl')} (ms {r.get('ms')}) · {r.get('utmos')}  \n"
                           f"  текст: {r['text']}  \n  услышал: {r.get('heard') or r.get('error')}")
     md += ["", f"Время: {round((time.time() - t0) / 60, 1)} мин."]
     open(os.path.join(OUT, "report.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
