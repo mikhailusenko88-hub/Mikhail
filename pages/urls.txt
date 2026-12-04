@@ -1,5 +1,1 @@
-https://t.me/s/nashdekorspb
-https://reviews.yandex.ru/shop/nashdekor.ru
-https://t.me/s/pressfeed
-https://pressfeed.ru/
-https://www.sostav.ru/blogs/policy/blog
+https://crm.nashdekor.ru/api/catalog?t=0312
