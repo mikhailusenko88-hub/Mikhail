@@ -5,20 +5,15 @@
 const S = {};
 const low = s => String(s || '').toLowerCase().replace(/ё/g, 'е');
 // 04.12.2026 (Михаил: «стоит мольберт… в каждой серии одно и то же… не соответствует тому, что он рисует»): тема рисунка по реплике после «рисует» / «нарисую …»
-function picOf(t) { t = String(t || '').toLowerCase().replace(/ё/g, 'е');
-  if (/снежинк/.test(t)) return 'snowflake';
-  if (/(елк|елоч|сосн)/.test(t) && /берез/.test(t)) return 'firbirch';
-  if (/(льдинк|(^|[^а-я])лед([^а-я]|$)|(^|[^а-я])льд(а|ом|у)?([^а-я]|$))/.test(t)) return /(вод|пленк)/.test(t) ? 'icewater' : 'ice';
-  if (/(елк|елоч)/.test(t)) return 'fir';
-  if (/снегов/.test(t)) return 'snowman';
-  if (/бабоч/.test(t)) return 'butterfly';
-  if (/(будильник|(^|[^а-я])часы)/.test(t)) return 'clock';
-  if (/радуг/.test(t)) return 'rainbow';
-  if (/(звезд|(^|[^а-я])ночь|ночн)/.test(t)) return 'stars';
-  if (/(мороз|зим|снег)/.test(t) && /(облач|(^|[^а-я])пар)/.test(t)) return 'breath';
-  if (/(облак|облач)/.test(t)) return 'cloud';
-  if (/(мороз|зим|снег|сугроб|горк)/.test(t)) return 'winter';
-  return null; }
+function picOf(t) { t = String(t || '').toLowerCase().replace(/ё/g, 'е');   // главное — то, что названо первым («нарисую льдинку и снежинки вокруг» — льдинка)
+  const P = [['snowflake', /снежинк/], ['ice', /(льдинк|(^|[^а-я])лед([^а-я]|$)|(^|[^а-я])льд(а|ом|у)?([^а-я]|$))/], ['fir', /(елк|елоч|сосн)/], ['birch', /берез/], ['snowman', /снегов/], ['butterfly', /бабоч/],
+    ['clock', /(будильник|(^|[^а-я])часы)/], ['rainbow', /радуг/], ['stars', /(звезд|(^|[^а-я])ночь|ночн)/], ['cloud', /(облак|облач)/], ['winter', /(мороз|зим|снег|сугроб|горк)/]];
+  let best = null, bi = 1e9; for (const [k, re] of P) { const m = t.match(re); if (m && m.index < bi) { bi = m.index; best = k; } }
+  if (!best) return null;
+  if (best === 'fir' || best === 'birch') return /берез/.test(t) ? 'firbirch' : 'fir';
+  if (best === 'ice') return /(вод|пленк)/.test(t) ? 'icewater' : 'ice';
+  if ((best === 'winter' || best === 'cloud') && /(мороз|зим|снег)/.test(t) && /(облач|(^|[^а-я])пар)/.test(t)) return 'breath';
+  return best; }
 const has = (t, re) => re.test(t);
 
 /** 25.11.2026: «съехал с горки на санках», «катаются на санках», «скатился с горки» — действие ride (забирается на горку и съезжает) */
