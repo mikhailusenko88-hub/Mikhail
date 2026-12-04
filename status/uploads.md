@@ -85,3 +85,4 @@
 | 2026-12-03 | 2 | mass_map №2 | Nukus | https://youtube.com/shorts/wc_kJopFs3k | public |
 | 2026-12-03 | 3 | mass_cars №25 | Matiz | https://youtube.com/shorts/_NHye7XzoYI | public |
 | 2026-12-04 | 1 | mass_cars №26 | Epica | https://youtube.com/shorts/bnygB1tZjFw | public |
+| 2026-12-04 | 2 | mass_map №3 | Navoiy | https://youtube.com/shorts/nWpR_Iiu-Bc | public |

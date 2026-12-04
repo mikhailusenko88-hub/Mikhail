@@ -1866,6 +1866,16 @@
    "link": "https://youtube.com/shorts/bnygB1tZjFw",
    "title": "1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 2,
+   "league": "mass_map",
+   "no": 3,
+   "final": false,
+   "link": "https://youtube.com/shorts/nWpR_Iiu-Bc",
+   "title": "1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2416,28 +2426,30 @@
    ]
   },
   "map": {
-   "no": 2,
+   "no": 3,
    "cnt": {
     "Fargʻona": 1,
     "Buxoro": 1,
     "Namangan": 1,
-    "Olmaliq": 1,
-    "Navoiy": 1,
-    "Chirchiq": 1,
-    "Toshkent": 1,
+    "Olmaliq": 2,
+    "Navoiy": 2,
+    "Chirchiq": 2,
+    "Toshkent": 2,
     "Zarafshon": 1,
     "Termiz": 1,
     "Andijon": 1,
     "Jizzax": 1,
     "Shahrisabz": 1,
-    "Qoʻqon": 1,
+    "Qoʻqon": 2,
     "Guliston": 1,
     "Samarqand": 1,
-    "Asaka": 1,
+    "Asaka": 2,
     "Angren": 1,
-    "Urganch": 1,
+    "Urganch": 2,
     "Xiva": 1,
-    "Nukus": 1
+    "Nukus": 2,
+    "Qarshi": 1,
+    "Margʻilon": 1
    },
    "results": [
     {
@@ -2465,6 +2477,19 @@
      ],
      "in_cup": 521,
      "link": "https://youtube.com/shorts/wc_kJopFs3k"
+    },
+    {
+     "no": 3,
+     "date": "2026-12-04",
+     "slot": 2,
+     "winner": "Navoiy",
+     "top3": [
+      "Navoiy",
+      "Nukus",
+      "Margʻilon"
+     ],
+     "in_cup": 542,
+     "link": "https://youtube.com/shorts/nWpR_Iiu-Bc"
     }
    ]
   }
