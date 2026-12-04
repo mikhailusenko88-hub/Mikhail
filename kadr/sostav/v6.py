@@ -177,7 +177,7 @@ elif N in ('47', '47b'):   # «двое»: синее солнечное неб�
              dict(name='Пик', im=spr('Пик', 'right_point_0_9'), cx=.15, bottom=1.02, h=.70, dx=.04, dy=.04, minh=.85, rot=2)]
     order = ['OBJ', 'Пик', 'Рон']; SPX = (IX - .03, IY - .06); rim = (255, 226, 176); rk = .45
 elif N in ('48', '48b'):   # «движение»: солнечный зимний день, Рон крупно едет-падает по замёрзшей луже (полосы скорости), Филя на снегу справа смеётся
-    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 48', ['ПОЧЕМУ ЛЁД', 'СКОЛЬЗКИЙ?!'], .46, 102, 'right'
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 48', ['ПОЧЕМУ ЛЁД', 'СКОЛЬЗКИЙ?!'], float(os.environ.get('V6_MW', .46)), 102, 'right'
     cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sky=False, sun=None, blur=2.4)
     sky(cv, [(18, 62, 178), (30, 96, 214), (62, 136, 236), (110, 172, 246), (170, 206, 252)], h0=.60, a0=255)
     L = A.layer(); d = ImageDraw.Draw(L)
