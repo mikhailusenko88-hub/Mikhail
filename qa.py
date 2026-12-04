@@ -205,6 +205,13 @@ try:
     if lg: note('глаза закрыты дольше 1,5 с: ' + '; '.join(f"{r['n']} {r['t0']:.0f}–{r['t1']:.0f} с ({r['why']})" for r in lg[:8]))
 except Exception as ex: R['glaza'] = None; note('проверка «глаза» не выполнена: ' + str(ex))
 
+# упал и лежит (04.12.2026, Михаил: «Рон падает и лежит… с ним постоянно проблемы»; 43f — Рон пролежал всю первую сцену): тест движка lezhit.js — лежит дольше 5 с (не сон) — брак
+try:
+    lz = json.load(open(os.path.join(OUT, 'lezhit.json'), encoding='utf-8'))
+    R['lezhit'] = lz.get('long', [])
+    if R['lezhit']: R['ok'] = False; note('герой лежит дольше 5 с: ' + '; '.join(f"сцена {r['sc'] + 1}: {r['n']} с {r['t0']:.0f} с — {r['sec']:.0f} с" for r in R['lezhit'][:8]))
+except Exception as ex: R['lezhit'] = None; note('проверка «лежит» не выполнена: ' + str(ex))
+
 # видеокарта отвалилась посреди сборки (23.11.2026, 38c: «Жду видеокарту…» → отмена → перезапуск без WebGL — вся серия плоская 2D, приёмка этого не видела)
 try:
     lg = open(os.path.join(OUT, 'log.txt'), encoding='utf-8').read()
