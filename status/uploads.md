@@ -117,3 +117,4 @@
 | shorts | 2026-12-03 | 2 | USA vs Indonesia vs Russia | https://youtube.com/shorts/iENDsq3Rw7I | public (только Shorts) |
 | shorts | 2026-12-03 | 3 | Türkiye vs Pakistan vs Chile | https://youtube.com/shorts/JVHjPbHLS-E | public (только Shorts) |
 | shorts | 2026-12-04 | 1 | USA vs Germany vs France | https://youtube.com/shorts/awMcOzXr-YM | public (только Shorts) |
+| shorts | 2026-12-04 | 2 | Indonesia vs Philippines vs Colombia | https://youtube.com/shorts/xE9sw_5Mn4Q | public (только Shorts) |

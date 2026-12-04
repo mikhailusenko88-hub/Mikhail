@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #91 2026-12-04 слот 1: Shorts https://youtube.com/shorts/awMcOzXr-YM (public, без длинного), за 428 с
+ВЫЛОЖЕНО #92 2026-12-04 слот 2: Shorts https://youtube.com/shorts/xE9sw_5Mn4Q (public, без длинного), за 268 с
 
 {
- "title": "USA vs Germany vs France… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #10",
- "description": "Flagball Arena · Season 3, Race 10 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Algeria ❤❤❤, Argentina ❤❤, Austria ❤❤❤, Azerbaijan ❤❤❤, Barbados ❤❤❤, Benin ❤❤❤, Bosnia and Herzegovina ❤❤❤, Brunei ❤❤❤, DR Congo ❤❤, Eritrea ❤❤, France ❤❤, Germany ❤❤, Grenada ❤❤❤, Iraq ❤❤, Kenya ❤❤❤, Kuwait ❤❤, Lesotho ❤❤❤, Montenegro ❤❤, Mozambique ❤❤❤, Saudi Arabia ❤❤, Togo ❤❤, Turkmenistan ❤❤❤, USA ❤❤❤, Vanuatu ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 11/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 91,
+ "title": "24 Countries, 3 Lives ❤️ Indonesia vs Philippines vs Colombia | Country Marble Survival #11",
+ "description": "Flagball Arena · Season 3, Race 11 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Angola ❤❤❤, China ❤❤❤, Colombia ❤❤, Cyprus ❤❤❤, Guatemala ❤❤❤, Hungary ❤❤, Indonesia ❤❤❤, Liberia ❤❤, Luxembourg ❤❤❤, Malawi ❤❤, Monaco ❤❤❤, Nigeria ❤❤❤, North Korea ❤❤❤, Panama ❤❤, Papua New Guinea ❤❤, Philippines ❤❤❤, Qatar ❤❤❤, Saint Kitts and Nevis ❤❤❤, Saint Vincent and the Grenadines ❤❤❤, Sao Tome and Principe ❤❤❤, Somalia ❤❤, Sweden ❤❤❤, Yemen ❤❤❤, Zambia ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 12/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 92,
  "date": "2026-12-04",
- "slot": 1,
+ "slot": 2,
  "season": 3,
  "round": 1,
- "heat": 10,
+ "heat": 11,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 10/67",
+ "label": "RACE 11/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "de",
-  "tg",
-  "vu",
-  "mz",
-  "cd",
-  "ar",
-  "bb",
-  "tm",
-  "at",
-  "sa",
-  "ke",
-  "us",
-  "az",
-  "ba",
-  "ls",
-  "gd",
-  "fr",
-  "dz",
-  "iq",
-  "kw",
-  "bn",
-  "bj",
-  "er",
-  "me"
+  "ye",
+  "mc",
+  "id",
+  "vc",
+  "cn",
+  "se",
+  "lu",
+  "zm",
+  "cy",
+  "st",
+  "co",
+  "ph",
+  "ao",
+  "so",
+  "qa",
+  "ng",
+  "hu",
+  "mw",
+  "kn",
+  "gt",
+  "lr",
+  "pa",
+  "kp",
+  "pg"
  ],
  "spans": [
   [
    7.800000000000001,
-   70.33333333333333,
-   73.93333333333332
+   75.16666666666666,
+   78.76666666666665
   ],
   [
-   77.53333333333332,
-   141.36666666666665,
-   144.96666666666664
+   82.36666666666665,
+   146.96666666666664,
+   150.56666666666663
   ],
   [
-   148.56666666666663,
-   210.39999999999998,
-   213.99999999999997
+   154.16666666666663,
+   220.09999999999997,
+   223.69999999999996
   ]
  ],
- "duration": 239.0,
+ "duration": 248.7,
  "heats_in_video": 1,
  "races": [
-  91
+  92
  ],
  "featured": [
-  "us",
-  "de",
-  "fr"
+  "id",
+  "ph",
+  "co"
  ]
 }
 
 --- журнал ---
-06:30:30 режим publish, гонка #91, 2026-12-04 слот 1, событие workflow_dispatch
-06:30:30 по плану: S3 RACE 10/67
-06:30:30 канал: Flagball Arena
-06:30:30 в этом видео заездов: 1 (раунд 1, осталось в раунде 58)
-гонка #91 2026-12-04 слот 1: S3 RACE 10/67, 24→16, участники: DEU TGO VUT MOZ COD ARG BRB TKM AUT SAU KEN USA AZE BIH LSO GRD FRA DZA IRQ KWT BRN BEN ERI MNE
-  этап 1: 24→21, блоков 12 ['zigzag', 'trapdoors', 'pegs', 'drum', 'tunnels', 'stairs', 'rotor', 'windmills', 'pendulums', 'split', 'ring_gate', 'pushers'], Q-финиш 60.0 c, кадров 1876
-  этап 2: 21→19, блоков 12 ['pushers', 'drum', 'stairs', 'pegs', 'split', 'pendulums', 'zigzag', 'glass', 'sliders', 'twin_rings', 'tunnels', 'trapdoors'], Q-финиш 61.3 c, кадров 1915
-  этап 3: 19→16, блоков 13 ['tunnels', 'drum', 'bumpers', 'pushers', 'split', 'ring_gate', 'rotor', 'trapdoors', 'pendulums', 'pegs', 'comb', 'stairs', 'twin_rings'], Q-финиш 59.3 c, кадров 1855
-длительность ролика ≈ 4.0 мин
-готово: 7170 кадров за 404 с
-кадров 7170, 3.98 мин, рендер 407 с
-выжили: IRQ TGO FRA USA BRB SAU ERI TKM MNE AZE BIH ARG KWT KEN BEN COD
-06:37:17 заезд 1/1 готов: 129 МБ, 407 с
-06:37:18 видео готово: 129 МБ, 4.0 мин, 408 с с начала; название: USA vs Germany vs France… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #10
-06:37:36 Shorts готов: 26 с — Race 10/67: 8 of 24 lose a life 😱 USA vs Germany vs France #shorts
-06:37:36 длинное видео в этом слоте: нет (только Shorts)
-06:37:38 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+14:46:46 режим publish, гонка #92, 2026-12-04 слот 2, событие workflow_dispatch
+14:46:46 по плану: S3 RACE 11/67
+14:46:46 канал: Flagball Arena
+14:46:46 в этом видео заездов: 1 (раунд 1, осталось в раунде 57)
+гонка #92 2026-12-04 слот 2: S3 RACE 11/67, 24→16, участники: YEM MCO IDN VCT CHN SWE LUX ZMB CYP STP COL PHL AGO SOM QAT NGA HUN MWI KNA GTM LBR PAN PRK PNG
+  этап 1: 24→21, блоков 11 ['pushers', 'glass', 'zigzag', 'pendulums', 'sliders', 'trapdoors', 'windmills', 'stairs', 'ring_gate', 'drum', 'split'], Q-финиш 64.8 c, кадров 2021
+  этап 2: 21→19, блоков 12 ['pushers', 'tunnels', 'bumpers', 'pendulums', 'zigzag', 'split', 'sliders', 'stairs', 'pegs', 'trapdoors', 'drum', 'twin_rings'], Q-финиш 62.0 c, кадров 1938
+  этап 3: 19→16, блоков 12 ['pushers', 'pendulums', 'stairs', 'split', 'drum', 'twin_rings', 'zigzag', 'rotor', 'sliders', 'ring_gate', 'tunnels', 'bumpers'], Q-финиш 63.4 c, кадров 1978
+длительность ролика ≈ 4.1 мин
+готово: 7461 кадров за 252 с
+кадров 7461, 4.14 мин, рендер 253 с
+выжили: QAT STP KNA LBR SWE YEM PHL COL IDN PAN LUX PRK CYP NGA MCO CHN
+14:51:00 заезд 1/1 готов: 134 МБ, 253 с
+14:51:00 видео готово: 134 МБ, 4.1 мин, 254 с с начала; название: 24 Countries, 3 Lives ❤️ Indonesia vs Philippines vs Colombia | Country Marble Survival #11
+14:51:12 Shorts готов: 26 с — Indonesia vs Philippines vs Colombia 😱 Who Survives? Country Marble Race #shorts
+14:51:12 длинное видео в этом слоте: нет (только Shorts)
+14:51:14 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
