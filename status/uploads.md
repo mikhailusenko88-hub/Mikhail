@@ -118,3 +118,4 @@
 | shorts | 2026-12-03 | 3 | Türkiye vs Pakistan vs Chile | https://youtube.com/shorts/JVHjPbHLS-E | public (только Shorts) |
 | shorts | 2026-12-04 | 1 | USA vs Germany vs France | https://youtube.com/shorts/awMcOzXr-YM | public (только Shorts) |
 | shorts | 2026-12-04 | 2 | Indonesia vs Philippines vs Colombia | https://youtube.com/shorts/xE9sw_5Mn4Q | public (только Shorts) |
+| shorts | 2026-12-04 | 3 | UK vs Vietnam vs Egypt | https://youtube.com/shorts/kRVTWXiREDE | public (только Shorts) |
