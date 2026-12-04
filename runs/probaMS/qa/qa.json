@@ -1,0 +1,242 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя"
+ ],
+ "file": {
+  "mb": 54.9,
+  "dur": 69.76,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 69.26,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 2,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 69,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 187.4
+ },
+ "kadry": 7,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 5.7,
+  "peak_db": -0.8,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 92.7,
+  "lines": 10,
+  "by_hero": {
+   "Барсик": 94.1,
+   "Рон": 100.0,
+   "Топа": 83.3,
+   "Филя": 66.7,
+   "Пик": 100.0
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 241.5,
+   "range_st": 6.1,
+   "hnr": 13.9,
+   "jitter": 2.0,
+   "shimmer": 8.8,
+   "F1": 498.0,
+   "F2": 1943.0,
+   "F3": 3292.0,
+   "bright": -17.6,
+   "air": -17.4,
+   "cog": 614.0,
+   "rate": 5.2,
+   "voiced": 0.6,
+   "n": 4,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 94.1
+  },
+  "Пик": {
+   "f0": 358.0,
+   "range_st": 8.3,
+   "hnr": 13.1,
+   "jitter": 2.0,
+   "shimmer": 8.1,
+   "F1": 676.5,
+   "F2": 1858.5,
+   "F3": 3231.0,
+   "bright": -15.2,
+   "air": -18.2,
+   "cog": 987.0,
+   "rate": 4.7,
+   "voiced": 0.5,
+   "n": 2,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 100.0
+  },
+  "Рон": {
+   "f0": 312.0,
+   "range_st": 10.1,
+   "hnr": 13.9,
+   "jitter": 1.8,
+   "shimmer": 7.8,
+   "F1": 695.0,
+   "F2": 1876.0,
+   "F3": 3567.0,
+   "bright": -19.5,
+   "air": -30.2,
+   "cog": 655.0,
+   "rate": 4.3,
+   "voiced": 0.7,
+   "n": 1,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 100.0
+  },
+  "Топа": {
+   "f0": 167.0,
+   "range_st": 4.0,
+   "hnr": 8.7,
+   "jitter": 2.9,
+   "shimmer": 9.3,
+   "F1": 403.0,
+   "F2": 2503.0,
+   "F3": 3463.0,
+   "bright": -14.9,
+   "air": -16.5,
+   "cog": 771.0,
+   "rate": 4.0,
+   "voiced": 0.5,
+   "n": 1,
+   "age": "взрослый",
+   "pleasant": 3.3,
+   "why": [
+    "шумный, сиплый тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 83.3
+  },
+  "Филя": {
+   "f0": 315.0,
+   "range_st": 5.7,
+   "hnr": 15.0,
+   "jitter": 1.6,
+   "shimmer": 7.9,
+   "F1": 557.0,
+   "F2": 1885.0,
+   "F3": 3340.0,
+   "bright": -13.4,
+   "air": -23.7,
+   "cog": 785.0,
+   "rate": 4.7,
+   "voiced": 0.7,
+   "n": 1,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 66.7
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   0.2
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 4,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 11,
+  "list": []
+ },
+ "glaza": {
+  "tot": {},
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 331,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 69.26027871659304,
+   "video": "video/Кот Барсик - 99. Проба мольберта и санок.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "0f15f1b",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 38.8,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 22,
+    "e": 120,
+    "b": 7,
+    "w": 2,
+    "n": 1730,
+    "at": 1730,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 0,
+   "ttsFail": 0,
+   "voice": 10,
+   "voiceFail": 0,
+   "voiceSec": 10,
+   "ttsSec": 0,
+   "frames": 1732,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -22.1,
+   "lufs_out": -15.2,
+   "gain_db": 8.9
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 99,
+   "title": "Проба мольберта и санок",
+   "scenes": 2,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
