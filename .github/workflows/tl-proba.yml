@@ -1,0 +1,57 @@
+name: tl-proba
+# Проба тагальского (филиппинского) дубляжа, 04.12.2026. Запуск — строка в tl-request.txt: «<тег> [вариант …]».
+# Варианты и реплики — tl_proba.json; правила чтения — tl_g2p.py. Итог — out_tl/<тег>/ (report.md, mp3).
+on:
+  push:
+    branches: [golos-en]
+    paths: ['tl-request.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tl-proba-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      HF_HUB_DISABLE_SYMLINKS_WARNING: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+            ~/.cache/whisper
+          key: golos-lab-cache-v1
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m spacy download en_core_web_sm -q || true
+          python tl_g2p.py
+      - name: Реплики героев (dub.zip сборки)
+        run: |
+          B=$(python3 -c "import json;print(json.load(open('tl_proba.json'))['build'])")
+          mkdir -p "tmp_dubsrc/$B"
+          gh release download "studio-$B" -R ${{ github.repository }} -p dub.zip -D "tmp_dubsrc/$B" || gh release download "dubsrc-$B" -R ${{ github.repository }} -p dub.zip -D "tmp_dubsrc/$B"
+      - name: Проба
+        run: |
+          L=$(grep -v '^#' tl-request.txt | head -1)
+          echo "TAG=$(echo $L | cut -d' ' -f1)" >> $GITHUB_ENV
+          python tl_proba.py $L
+      - name: Итог — в ветку
+        if: always()
+        run: |
+          git config user.name dub; git config user.email dub@users.noreply.github.com
+          git add -f out_tl/$TAG/report.md out_tl/$TAG/report.json out_tl/$TAG/*.mp3 2>/dev/null || true
+          git commit -qm "tl-proba $TAG" || echo nothing
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 10 + 3)); done

@@ -1,0 +1,225 @@
+# Проба тагальского (филиппинского) дубляжа, 04.12.2026 (Михаил: «не можешь сам сделать из наших по-тагальски?»).
+#   python tl_proba.py <тег> [вариант …]
+# Свободного тагальского голоса нет, поэтому тагальский текст читают свободные голоса других языков:
+#   es_ipa / it_ipa — Kokoro (Apache-2.0) испанским/итальянским голосом по нашим тагальским правилам (tl_g2p.py),
+#   es_txt — Kokoro как испанский текст, ms_mtl — Chatterbox Multilingual (MIT) как малайский,
+#   kontrol_edge — голос Microsoft fil-PH, ТОЛЬКО мерка (несвободный), в ролики не идёт.
+# Мерки: понято слов (faster-whisper large-v3-turbo, тагальский), «это тагальский» (уверенность распознавателя в языке),
+# естественность UTMOS. Два лучших свободных варианта перекрашиваются в голоса наших героев (образцы — их русские реплики
+# из dub.zip сборки) и меряются снова. Итог: out_tl/<тег>/report.md, report.json, <вариант>.mp3, <вариант>_geroi.mp3.
+import json, os, re, sys, time, traceback, unicodedata, zipfile
+
+import numpy as np
+
+import dubcore as D
+import tl_g2p
+
+TAG = sys.argv[1] if len(sys.argv) > 1 else "t1"
+CFG = json.load(open("tl_proba.json", encoding="utf-8"))
+VAR = {k: v for k, v in CFG["variants"].items() if len(sys.argv) <= 2 or k in sys.argv[2:]}
+OUT = os.path.join("out_tl", TAG)
+os.makedirs(OUT, exist_ok=True)
+G = json.load(open("geroi.json", encoding="utf-8"))
+MALE = {"Топа"}
+
+
+def _words(t):
+    t = "".join(c for c in unicodedata.normalize("NFKD", t.lower()) if not unicodedata.combining(c))
+    return re.findall(r"\w+", t)
+
+
+D.words = _words
+
+_kp = {}
+
+
+def kokoro_ipa(text, lang, voice, speed=1.0):
+    from kokoro import KPipeline
+    if lang not in _kp:
+        _kp[lang] = KPipeline(lang_code=lang)
+    p = _kp[lang]
+    ps = tl_g2p.g2p(text)
+    vocab = getattr(getattr(p, "model", None), "vocab", None)
+    if vocab:
+        miss = sorted({c for c in ps if c not in vocab and c != " "})
+        if miss:
+            D.log("нет в словаре Kokoro:", miss, "→ убираю")
+            ps = "".join(c for c in ps if c in vocab or c == " ")
+    parts = []
+    for r in p.generate_from_tokens(tokens=ps, voice=voice, speed=speed):
+        a = getattr(r, "audio", None)
+        if a is None and isinstance(r, tuple):
+            a = r[2]
+        if a is not None:
+            parts.append(D.to_np(a))
+    return np.concatenate(parts) if parts else D.silence(0.1)
+
+
+def source(text, spec, who):
+    spec = dict(spec)
+    if who in MALE and spec.get("male"):
+        spec["voice"] = spec["male"]
+    if spec["engine"] == "kokoro_ipa":
+        return kokoro_ipa(text, spec["lang"], spec["voice"], spec.get("speed", 1.0))
+    return D.source(tl_g2p.plain(text), spec)
+
+
+_lidm = []
+
+
+def lid(a):
+    """(язык, который услышал распознаватель; уверенность, что это тагальский)."""
+    if not _lidm:
+        m = D._wh.get("fw:large-v3-turbo")
+        if m is None:
+            from faster_whisper import WhisperModel
+            m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+        _lidm.append(m)
+    a16 = D.resample(a, D.SR, 16000).astype(np.float32)
+    _, info = _lidm[0].transcribe(a16, beam_size=1)
+    probs = dict(getattr(info, "all_language_probs", None) or [(info.language, info.language_probability)])
+    return info.language, round(float(probs.get("tl", 0.0)), 3)
+
+
+def check(a, text):
+    ref = tl_g2p.plain(text)
+    hyp = D.heard(a, "tl", "fw:large-v3-turbo")
+    pct, extra = D.clear_pct(ref, hyp)
+    lang, ptl = lid(a)
+    try:
+        mos = D.utmos(a)
+    except Exception:
+        traceback.print_exc()
+        mos = None
+    return {"heard": hyp, "pct": pct, "extra": extra, "lang": lang, "tl": ptl, "utmos": mos, "sec": round(len(a) / D.SR, 2)}
+
+
+def mp3(pieces, path):
+    wav = path[:-4] + ".wav"
+    gap = D.silence(0.6)
+    D.save(np.concatenate([x for p in pieces for x in (p, gap)]), wav)
+    D.ff("-i", wav, "-ac", "1", "-b:a", "96k", path)
+    os.remove(wav)
+
+
+def summary(rows):
+    ok = [r for r in rows if "pct" in r]
+    if not ok:
+        return {}
+    mos = [r["utmos"] for r in ok if r.get("utmos") is not None]
+    return {"pct": round(float(np.mean([r["pct"] for r in ok])), 1),
+            "tl": round(float(np.mean([r["tl"] for r in ok])), 3),
+            "tl_top": sum(r["lang"] == "tl" for r in ok), "n": len(ok),
+            "utmos": round(float(np.mean(mos)), 2) if mos else None}
+
+
+def hero_refs():
+    """Образцы героев — их русские реплики из dub.zip сборки (как в dub.py), ~12 с."""
+    name = CFG["build"]
+    src_dir = os.path.join("tmp_dubsrc", name)
+    if not os.path.isdir(os.path.join(src_dir, "dub")):
+        zipfile.ZipFile(os.path.join(src_dir, "dub.zip")).extractall(src_dir)
+    dd = os.path.join(src_dir, "dub")
+    L = json.load(open(os.path.join(dd, "lines.json"), encoding="utf-8"))
+    refs, f0s = {}, {}
+    for who in sorted({w for _, w, _ in CFG["lines"]}):
+        mine = sorted([ln for ln in L["lines"] if ln["name"] == who and not ln["vocal"]], key=lambda x: -x["bdur"])
+        pieces, tot = [], 0.0
+        for ln in mine:
+            if tot > 12:
+                break
+            a = D.trim(D.load(os.path.join(dd, "lines", f"{ln['i']:03d}.wav")))
+            pieces += [a, D.silence(0.3)]
+            tot += len(a) / D.SR
+        p = os.path.join(OUT, f"ref_{G['slug'].get(who, who)}.wav")
+        D.save(np.concatenate(pieces), p)
+        refs[who] = p
+        f0s[who] = G.get("f0", {}).get(who) or D.measure(np.concatenate(pieces))["f0"]
+    return refs, f0s
+
+
+def main():
+    t0 = time.time()
+    rep = {"tag": TAG, "build": CFG["build"], "variants": {}, "geroi": {}}
+    srcs = {}
+    for vk, spec in VAR.items():
+        rows, pieces, srcs[vk] = [], [], {}
+        D.log("вариант", vk)
+        for i, who, text in CFG["lines"]:
+            row = {"i": i, "who": who, "text": tl_g2p.plain(text)}
+            if spec["engine"] == "kokoro_ipa":
+                row["ipa"] = tl_g2p.g2p(text)
+            try:
+                a = D.trim(source(text, spec, who))
+                srcs[vk][i] = a
+                pieces.append(a)
+                row.update(check(a, text))
+            except Exception as e:
+                traceback.print_exc()
+                row["error"] = str(e)[:200]
+            D.log(vk, i, row.get("pct"), row.get("lang"), row.get("tl"), row.get("utmos"), "|", row.get("heard"))
+            rows.append(row)
+        if pieces:
+            mp3(pieces, os.path.join(OUT, f"{vk}.mp3"))
+        rep["variants"][vk] = {"sum": summary(rows), "rows": rows}
+        json.dump(rep, open(os.path.join(OUT, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # перекраска двух лучших свободных вариантов в наших героев
+    free = [k for k in rep["variants"] if not k.startswith("kontrol") and rep["variants"][k]["sum"]]
+    best = sorted(free, key=lambda k: -rep["variants"][k]["sum"]["pct"])[:2]
+    try:
+        refs, f0s = hero_refs()
+        D.log("высота героев", f0s)
+    except Exception:
+        traceback.print_exc()
+        best = []
+    for vk in best:
+        rows, pieces = [], []
+        for i, who, text in CFG["lines"]:
+            if i not in srcs[vk]:
+                continue
+            row = {"i": i, "who": who, "text": tl_g2p.plain(text)}
+            try:
+                s = srcs[vk][i]
+                hero = G["heroes"].get(who, {})
+                if hero.get("pre_all"):
+                    s = D.change(s, f0=hero["pre_all"].get("f0", 0), F=hero["pre_all"].get("F", 1.0))
+                raw = D.vc(s, refs[who])
+                a, shift = D.match_pitch(raw, f0s[who], 1.5)
+                a = D.trim(a)
+                pieces.append(a)
+                row.update(check(a, text), shift=shift)
+            except Exception as e:
+                traceback.print_exc()
+                row["error"] = str(e)[:200]
+            D.log("герои", vk, i, who, row.get("pct"), row.get("tl"), row.get("utmos"), "|", row.get("heard"))
+            rows.append(row)
+        if pieces:
+            mp3(pieces, os.path.join(OUT, f"{vk}_geroi.mp3"))
+        rep["geroi"][vk] = {"sum": summary(rows), "rows": rows}
+        json.dump(rep, open(os.path.join(OUT, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # отчёт
+    md = [f"# Тагальский — проба {TAG} (сборка {CFG['build']}, {len(CFG['lines'])} реплик)", "",
+          "Понято — слова, которые распознаватель (faster-whisper large-v3-turbo, тагальский) услышал как в тексте. "
+          "«Это тагальский» — его уверенность в языке без подсказки (0–1) и сколько реплик он сам назвал тагальскими. "
+          "UTMOS — естественность (живой диктор ≈ 4–4,5). kontrol_edge — голос Microsoft, только мерка.", "",
+          "| вариант | понято, % | это тагальский | назвал тагальским | UTMOS |", "|---|---|---|---|---|"]
+    for title, block in (("", rep["variants"]), (" → герои", rep["geroi"])):
+        for vk, v in block.items():
+            s = v["sum"]
+            if s:
+                md.append(f"| {vk}{title} | {s['pct']} | {s['tl']} | {s['tl_top']} из {s['n']} | {s['utmos']} |")
+    for title, block in (("Источник", rep["variants"]), ("Герои", rep["geroi"])):
+        for vk, v in block.items():
+            md += ["", f"## {title}: {vk}", ""]
+            for r in v["rows"]:
+                md.append(f"- {r['i']} {r['who']} — {r.get('pct')} % · {r.get('lang')} {r.get('tl')} · {r.get('utmos')}  \n"
+                          f"  текст: {r['text']}  \n  услышал: {r.get('heard') or r.get('error')}")
+    md += ["", f"Время: {round((time.time() - t0) / 60, 1)} мин."]
+    open(os.path.join(OUT, "report.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+    D.log("готово", OUT)
+
+
+if __name__ == "__main__":
+    main()
