@@ -1,7 +1,8 @@
-# MX 03.12
-mx esterium.com
-mx meralit.ru
-mx really-remont.ru
-mx remont.spb.ru
-mx studia-remontov.ru
-mx tetrapilon.ru
+# ремонт СПб — tenchat топ-9, 04.12
+site https://homeremont-spb.ru
+site https://planetaremonta24.ru
+site https://rem.city
+site https://remvega.ru
+site https://stily-remont.ru
+site https://stroikaspb.com
+site https://xn--90aipxlf.group
