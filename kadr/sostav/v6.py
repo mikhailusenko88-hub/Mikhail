@@ -176,6 +176,23 @@ elif N in ('47', '47b'):   # «двое»: синее солнечное неб�
     items = [dict(name='Рон', im=spr('Рон', 'left_ura_0_9', flip=True), cx=.85, bottom=1.04, h=.90, dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
              dict(name='Пик', im=spr('Пик', 'right_point_0_9'), cx=.15, bottom=1.02, h=.70, dx=.04, dy=.04, minh=.85, rot=2)]
     order = ['OBJ', 'Пик', 'Рон']; SPX = (IX - .03, IY - .06); rim = (255, 226, 176); rk = .45
+elif N in ('48', '48b'):   # «движение»: солнечный зимний день, Рон крупно едет-падает по замёрзшей луже (полосы скорости), Филя на снегу справа смеётся
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 48', ['ПОЧЕМУ ЛЁД', 'СКОЛЬЗКИЙ?!'], .46, 102, 'right'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sky=False, sun=None, blur=2.4)
+    sky(cv, [(18, 62, 178), (30, 96, 214), (62, 136, 236), (110, 172, 246), (170, 206, 252)], h0=.60, a0=255)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * .5), BH, 3): t = (y - BH * .5) / (BH * .5); d.rectangle([0, y, BW, y + 3], fill=(120, 170, 235, int(90 * t)))
+    cv.alpha_composite(L)
+    sun(cv, .80, .10, .05); glow(cv, .80, .10, .20, col=(255, 236, 170), a=170)
+    ice(cv, .40, .80, .36, .15, seed=48)
+    glow(cv, .40, .78, .26, col=(210, 236, 255), a=150)
+    obj = A.layer(); d = ImageDraw.Draw(obj)
+    for i, (y, l) in enumerate(((.38, .16), (.46, .22), (.54, .20), (.62, .15))):   # полосы скорости слева от Рона: он едет вправо
+        x1 = .20 - i * .012; d.rounded_rectangle([BW * (x1 - l), BH * y - 7 * S, BW * x1, BH * y + 7 * S], 7 * S, fill=(255, 255, 255, 210))
+    obj = obj.filter(ImageFilter.GaussianBlur(2 * S))
+    items = [dict(name='Рон', im=spr('Рон', 'left_ura_0_9', flip=True), cx=.40, bottom=.90, h=.80, dx=.05, dy=.04, minh=.86, rot=-16, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.86, bottom=.60, h=.42, dx=.04, dy=.04, minh=.84, rot=-2)]
+    order = ['OBJ', 'Филя', 'Рон']; SPX = (.52, .74); rim = (255, 226, 176); rk = .45
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
