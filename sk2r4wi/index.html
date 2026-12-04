@@ -80,6 +80,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <div><span>М2 стиралка + М1 сушилка</span><b>595, h ≈ 1700</b></div>
       <div><span>Рс розетка → М1 (от пола / от лев.)</span><b>1114 / 891</b></div>
       <div><span>Р2 розетка → робот (верх / от пр.)</span><b>760 / 440</b></div>
+      <div><span>Вода М2 (стиральная), в зазоре 105 справа: от пр. стены / высота</span><b>50 / 460</b></div>
+      <div><span>Слив М2 (канализация), в зазоре 105 справа: от пр. стены / высота</span><b>50 / 250</b></div>
     </div>
   </div>
   
@@ -220,6 +222,9 @@ label('мойка 500×500, чаша 220',AW/2,TOPY+120,SKZ+500,false,dims);
 // Выводы на стене под мойкой: горячая 280, холодная 350 от левой стены, высота 565; канализация 400 / 450, Ø50
 function pipe(x,y,r,len,col){const m=new THREE.Mesh(new THREE.CylinderGeometry(r*S,r*S,len*S,20),M(col));m.rotation.x=Math.PI/2;m.position.set(x*S,y*S,len/2*S);scene.add(m)}
 pipe(280,565,12,60,0xd23b3b); pipe(350,565,12,60,0x2f55c8); pipe(400,450,30,70,0x9ea2a6);
+// Выводы стиральной М2 — в зазоре 105 между колонной и правой стеной, 50 от правой стены: вода h 460, слив h 250
+pipe(W-50,460,12,60,0x2f55c8); pipe(W-50,250,25,70,0x9ea2a6);
+label('вода М2, h 460',W-50,540,90,false,dims); label('слив М2, h 250',W-50,170,100,false,dims);
 label('гор. 280 / хол. 350, h 565',315,640,90,false,dims);
 label('канализация 400, h 450',400,380,100,false,dims);
 // Смеситель Gerhans K14026B: высокий излив, поворотный, с выдвижной лейкой (чёрный)
