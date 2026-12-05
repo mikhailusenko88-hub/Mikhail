@@ -753,6 +753,9 @@ def render_from(APOS, AROT):
     """кадры по готовому движению (без физики): объекты ставятся в записанные положения; так можно прятать/показывать осколки"""
     assert APOS.shape[1] == len(balls), (APOS.shape, len(balls))
     rbw.enabled = False
+    for o in balls:                              # ключи стоянки (seq) иначе при рендере вернули бы шары на место поверх записанного движения
+        if o.animation_data:
+            o.animation_data_clear()
     for o in balls:
         o.rotation_mode = "QUATERNION"
     if "sweep" in A:                             # sweep=K:f — кадр f K раз, волна идёт от sw0 до sw1 (A → B)
