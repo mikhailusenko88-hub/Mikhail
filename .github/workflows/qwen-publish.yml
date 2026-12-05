@@ -1,0 +1,58 @@
+name: pochemu-qwen-publish
+# Выложить готовые части фермы Qwen из уже прошедшего запуска (если упала только выкладка).
+# Запуск: request-qpub.txt со строкой «run=<номер запуска pochemu-qwen-farm>» (части живут 3 дня).
+on:
+  push:
+    branches: [pochemu-albina]
+    paths: ['request-qpub.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pochemu-qwen-farm
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - id: r
+        run: echo "run=$(grep -oP '^run=\K\d+' request-qpub.txt)" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'qpart-*', path: parts, run-id: '${{ steps.r.outputs.run }}', github-token: '${{ github.token }}'}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'qaudio-*', path: audio, run-id: '${{ steps.r.outputs.run }}', github-token: '${{ github.token }}'}
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Выложить в ветку pochemu-albina-voice
+        run: |
+          # части: parts/qpart-N/sel.json + audio/qaudio-N/*.mp3 → part/N/{sel.json,q/}
+          mkdir -p part
+          for d in parts/qpart-*; do [ -d "$d" ] || continue; n=${d##*-}; mkdir -p part/$n/q; cp $d/sel.json part/$n/; cp audio/qaudio-$n/*.mp3 part/$n/q/ 2>/dev/null || true; done
+          mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
+          python qwen/qwen_farm.py publish voice $(ls -d part/* 2>/dev/null)
+          [ -f voice/.unchanged ] && { echo "ничего нового — не выкладываю"; exit 0; }
+          cd voice && rm -rf .git && git init -q -b pochemu-albina-voice
+          git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
+          printf '# Готовая озвучка «Почему так?»\nДелается автоматически из ветки pochemu-albina (farm.py — нынешний голос, qwen/qwen_farm.py — живой голос Qwen). Руками не менять.\nv/ — то, что берёт бот; b/ — нынешний голос там, где встал Qwen; qwen.json — решения по каждой фразе.\n' > README.md
+          git add -A && git commit -qm "Озвучка: живой голос $(date -u '+%F %T')"
+          # «dry» в request-qwen.txt — проба: в отдельную ветку, бот её не видит
+          B=pochemu-albina-voice; grep -qi '^dry' ../request-qwen.txt && B=pochemu-qwen-test
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:$B
+          echo "выложено в $B"
+      - name: Отчёт
+        if: always()
+        timeout-minutes: 5
+        run: |
+          [ -f voice/report.md ] && [ ! -f voice/.unchanged ] || exit 0
+          cp voice/report.md /tmp/qwen.md
+          git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
+          for i in 1 2 3 4 5; do
+            git fetch -q origin pochemu-albina && git reset -q --hard origin/pochemu-albina
+            mkdir -p result && cp /tmp/qwen.md result/qwen.md
+            git add result/qwen.md && git commit -qm "qwen farm report" || break
+            git push -q origin HEAD:pochemu-albina && break
+            sleep 5
+          done

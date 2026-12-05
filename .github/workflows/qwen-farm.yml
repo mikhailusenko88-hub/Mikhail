@@ -119,6 +119,8 @@ jobs:
         with: {pattern: 'qpart-*', path: parts}
       - uses: actions/download-artifact@v4
         with: {pattern: 'qaudio-*', path: audio}
+      - name: ffmpeg (05.12 — выравнивание громкости фраз при выкладке)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Выложить в ветку pochemu-albina-voice
         run: |
           # части: parts/qpart-N/sel.json + audio/qaudio-N/*.mp3 → part/N/{sel.json,q/}
