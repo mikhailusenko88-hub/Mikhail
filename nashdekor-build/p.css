@@ -168,14 +168,14 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 .article figcaption{font-size:13px;color:var(--mute,#6b7280);margin-top:6px}
 .article .scheme{background:#fff;border:1px solid var(--line,#e4e1da);border-radius:14px;padding:12px}
 .article .scheme svg{width:100%;height:auto;display:block}
-.more-art{margin-top:34px;padding:18px 20px;background:#fff;border:1px solid var(--line,#e4e1da);border-radius:14px}
+.more-art{margin-top:34px;padding:18px 20px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px}
 .more-art h2{font-size:17px;margin:0 0 8px}
 .more-art ul{margin:0;padding-left:20px}
 .more-art li{font-size:16px}
 
 .buy .fine.ship{margin-top:4px}
 .buy .fine.ship a{color:var(--ink)}
-.shipline{margin:26px 0 0;padding:12px 14px;border-left:3px solid var(--accent,#1d5e57);background:#fff;font-size:15px;line-height:1.5}
+.shipline{margin:26px 0 0;padding:12px 14px;border-left:3px solid var(--accent,#1d5e57);background:var(--paper,#fff);font-size:15px;line-height:1.5}
 .shipline a{color:var(--ink)}
 
 /* строка разделов на страницах разделов «едет» за прокруткой под шапкой, в одну строку с прокруткой вбок */
