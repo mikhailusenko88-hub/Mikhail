@@ -598,14 +598,15 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0):
         wh.matrix_parent_inverse = cap.matrix_world.inverted()
         WHOLE.append((wh, [pieces[k][0] for k in pieces], fimp, fr, [cap, loop]))
     if fr is not None and not ANIM:              # до отпуска шар стоит «на парковке» далеко за сценой (кинематический), за кадр до отпуска — на месте
-        park = Vector((3.0 + 0.6 * k_, 6.0, 0.0))
+        park = Vector((0.0, 0.0, 1.5 + 0.3 * k_))      # стоянка прямо над своим местом: при переезде на место шар ничего не задевает
         for o in [pieces[k][0] for k in pieces] + [cap]:
             home = Vector(o.location)
             o.location = home + park
             o.keyframe_insert("location", frame=1)
-            o.keyframe_insert("location", frame=max(1, fr - 5))
-            o.location = home                        # на место — за 4 кадра до отпуска: последние шаги «анимированного» тела без движения,
-            o.keyframe_insert("location", frame=max(2, fr - 4))   # иначе Blender отдаёт ему скорость прыжка со стоянки (улетал на 3,6 м за кадр)
+            o.keyframe_insert("location", frame=max(1, fr - 3))
+            o.location = home                        # на место — за 2 кадра до отпуска: последний шаг «анимированного» тела без движения,
+            o.keyframe_insert("location", frame=max(2, fr - 2))   # иначе Blender отдаёт ему скорость прыжка со стоянки (улетал на 3,6 м за кадр);
+            # раньше нельзя: прошлый шар ещё падает прямо под этим местом (между ударами 18 кадров, падение 20) — задевал и сбивал его
             for fc in o.animation_data.action.fcurves:
                 for kp in fc.keyframe_points:
                     kp.interpolation = "CONSTANT"
