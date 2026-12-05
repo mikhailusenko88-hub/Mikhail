@@ -193,6 +193,28 @@ elif N in ('48', '48b'):   # «движение»: солнечный зимни
     items = [dict(name='Рон', im=spr('Рон', 'left_ura_0_9', flip=True), cx=.40, bottom=.90, h=.80, dx=.05, dy=.04, minh=.86, rot=-16, ff=.5),
              dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.86, bottom=.60, h=.42, dx=.04, dy=.04, minh=.84, rot=-2)]
     order = ['OBJ', 'Филя', 'Рон']; SPX = (.52, .74); rim = (255, 226, 176); rk = .45
+elif N == '49':   # «у вещи»: синий зимний вечер, луна и звёзды (время спать), огромный бочонок мёда справа в тёплом сиянии, Топа крупно слева смеётся, Рон с будильником
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 49', ['ПОЧЕМУ МЕДВЕДИ', 'СПЯТ ВСЮ ЗИМУ?!'], float(os.environ.get('V6_MW', .56)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.50, 0.34, 1.35), sky=False, sun=None, blur=2.6)
+    sky(cv, [(12, 22, 92), (26, 48, 150), (60, 82, 190), (150, 120, 210), (255, 178, 160)], h0=.62, a0=255, stars=90, seed=49)
+    MX, MY, MR = .60, .14, .075   # месяц: жёлтый круг минус сдвинутый круг цвета неба
+    glow(cv, MX, MY, .22, col=(255, 236, 170), a=160)
+    L = A.layer(); d = ImageDraw.Draw(L); r = MR * BH; d.ellipse([MX * BW - r, MY * BH - r, MX * BW + r, MY * BH + r], fill=(255, 232, 140, 255))
+    m = Image.new('L', (BW, BH), 0); md = ImageDraw.Draw(m); r2 = r * .92; md.ellipse([MX * BW - r2 + r * .55, MY * BH - r2 - r * .22, MX * BW + r2 + r * .55, MY * BH + r2 - r * .22], fill=255)
+    L.putalpha(ImageChops.subtract(L.split()[3], m)); cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — тёплый от сияния, не белое на белом
+    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(90, 110, 200, int(80 * t)))
+    cv.alpha_composite(L)
+    HX, HY = .63, .52; glow(cv, HX, HY, .34, col=(255, 150, 70), a=190)
+    HON = os.path.join(el, 'v_honey_GLAVNOE.png') if os.path.exists(os.path.join(el, 'v_honey_GLAVNOE.png')) else os.path.join(el, 'v_honey.png')
+    obj = A.layer(); paste_h(obj, HON, .46, HX, .73, rot=-6, bri=1.04, sat=1.30)
+    items = [dict(name='Топа', im=spr('Топа', 'right_cheer_0_9'), cx=.24, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.88, rot=3, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.90, bottom=.80, h=.44, dx=.04, dy=.04, minh=.84, rot=-2)]
+    order = ['OBJ', 'Рон', 'Топа']; SPX = (HX, HY - .14); rim = (255, 200, 140); rk = .55
+    if os.environ.get('V6_ALT'):   # запасная схема: вместо Рона — звенящий будильник справа (догадка Рона «нет будильника»)
+        CX, CY = .86, .42; glow(cv, CX, CY, .20, col=(255, 210, 170), a=150)
+        risunki.arcs(obj, CX, CY - .02, .13); paste_h(obj, os.path.join(el, 'v_clock.png'), .36, CX, .60, rot=10, bri=1.06, sat=1.2)
+        items = items[:1]; order = ['OBJ', 'Топа']
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
