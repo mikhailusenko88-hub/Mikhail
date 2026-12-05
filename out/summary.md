@@ -1940,6 +1940,9 @@
 | k44t_211_ref | edge:ru-RU-SvetlanaNeural | — | 0.4 | 0 (+0) | 0/0 |
 | k44t_218 |  | — | 0.833 | 0 (+0) | 0/2 |
 | k44t_218_ref | edge:ru-RU-SvetlanaNeural | — | 0.5 | 0 (+0) | 1/2 |
+| krasili_c0 | Qwen с образцом фразы нынешним голосом (ctx), 05.12 | 3.73 | 1.0 | 0 (+0) | 1/1 |
+| krasili_c3 | Qwen с образцом фразы нынешним голосом (ctx), 05.12 | 3.61 | 0.75 | 0 (+0) | 1/1 |
+| krasili_c7 | Qwen с образцом фразы нынешним голосом (ctx), 05.12 | 3.76 | 0.4 | 0 (+0) | 1/1 |
 | ks_bad | silero:kseniya | 3.24 | 0.615 | 6 (+1) | 2/2 |
 | ks_homo_bad | silero:kseniya | 3.85 | 1.0 | 2 (+0) | 2/2 |
 | ks_long | silero:kseniya | 3.56 | 1.0 | 0 (+0) | 2/2 |
