@@ -73,9 +73,14 @@ def yesno(text):
     last = re.sub(r"^(and|but|so|und|aber|y|pero|e|mas|et|mais)\s+", "", last)
     return not re.search(WH[LANG], last)
 if os.environ.get("DUB_SRC"):
-    G["src"][LANG] = dict(SRC_PRESET.get(os.environ["DUB_SRC"]) or json.loads(os.environ["DUB_SRC"]))
+    _k = os.environ["DUB_SRC"].strip()
+    # 06.12.2026: src=<ключ> — набор из geroi.json → src.<ключ> (пробы ночного улучшения языков, например src=id_pt4)
+    G["src"][LANG] = dict(SRC_PRESET.get(_k) or (G["src"].get(_k) if not _k.startswith("{") else None) or json.loads(_k))
     for _h in G["heroes"].values():
         (_h.get("src") or {}).pop(LANG, None)
+# 06.12.2026: набор голоса может нести свой порог подгонки высоты после перекраски (как pitch_thr.<язык>) — для проб без правки основного
+if "pitch_thr" in G["src"].get(LANG, {}):
+    G.setdefault("pitch_thr", {})[LANG] = float(G["src"][LANG]["pitch_thr"])
 
 
 def lufs(path):
