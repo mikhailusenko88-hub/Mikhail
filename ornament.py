@@ -326,6 +326,20 @@ COLS = A.get("cols", "red,gold").split(",")
 BRK = A.get("brk", "auto") == "auto"            # auto — раскол по сценарию в момент удара; off — только ломкие связи (thr)
 BRK_SPREAD = int(A.get("spread", "3"))          # за сколько кадров трещина пробегает от низа до верха
 F_IMP = 1 + int(math.sqrt(2 * float(A.get("h0", "0.45")) / 9.81) * 30 / float(A.get("ts", "0.6")))   # кадр касания пола
+SEQ = A.get("seq") == "1"                        # шары по одному в ритм мелодии (Jingle Bells): каждый удар — нота
+if SEQ:
+    H0 = float(A.get("hd", "0.34"))              # высота падения (низ шара над полом)
+    _ff = math.sqrt(2 * H0 / 9.81) * 30 / float(A.get("ts", "0.4"))   # кадров падения
+    _bpm = float(A.get("bpm", "100"))
+    _beats = [float(v) for v in A.get("beats", "0,1,2,4,5,6,8,9,10,11.5,12").split(",")]
+    _f0 = int(A.get("fimp0", "21"))
+    SEQ_FIMP = [int(round(_f0 + b * 60 / _bpm * 30)) for b in _beats]
+    SEQ_FR = [max(2, int(round(fi - _ff))) for fi in SEQ_FIMP]
+    _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
+    SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
+    _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
+    SEQ_XY = [(0.0, 0.0)] + [(float(_rj.uniform(-1, 1)) * float(A.get("jx", "0.025")), float(_rj.uniform(-1, 1)) * float(A.get("jy", "0.02"))) for _ in range(len(_beats) - 1)]
+    print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, flush=True)
 SHRINK = float(A.get("shrink", "0.998"))         # осколки чуть сжаты к своему центру (0,985 — видна сетка трещин)
 ORN_COL = {
     "red": {"Base Color": (0.62, 0.012, 0.02, 1), "Metallic": 0.55, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.03},
@@ -493,11 +507,16 @@ def fib_sphere(n, jit):
     return p / np.linalg.norm(p, axis=1, keepdims=True)
 
 
-def make_ornament(cx, col):
-    """Сфера → ячейки Вороного по поверхности → осколки (стенка 2 мм), склеенные ломкими связями."""
+def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0):
+    """Сфера → ячейки Вороного по поверхности → осколки (стенка 2 мм), склеенные ломкими связями.
+    fimp — кадр удара (свой у каждого шара в режиме seq), fr — кадр, когда шар отпускают (до него он «припаркован» вне сцены)."""
     global NSHARD
+    fimp = F_IMP if fimp is None else fimp
     cz = H0 + ORN_R
-    mat = look_material(A["skin"]) if "skin" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
+    if look:
+        mat = look_material(look + "," + look)
+    else:
+        mat = look_material(A["skin"]) if "skin" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
     bm = bmesh.new()
     bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=48, radius=ORN_R)
     bm.faces.ensure_lookup_table()
@@ -543,7 +562,7 @@ def make_ornament(cx, col):
             print("нормали:", ex, flush=True)
         o = bpy.data.objects.new(f"sh_{col}_{pid}", me)
         sc.collection.objects.link(o)
-        o.location = (cx + c[0], c[1], cz + c[2])
+        o.location = (cx + c[0], cyo + c[1], cz + c[2])
         sol = o.modifiers.new("sol", "SOLIDIFY")
         sol.thickness = 0.002
         sol.offset = -1.0
@@ -556,11 +575,11 @@ def make_ornament(cx, col):
         dyn.append(o)
     bm.free()
     # колпачок с петелькой — приклеен к трём верхним осколкам
-    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.017, depth=0.022, location=(cx, 0, cz + ORN_R + 0.006))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.017, depth=0.022, location=(cx, cyo, cz + ORN_R + 0.006))
     cap = bpy.context.active_object
     bpy.ops.object.shade_smooth()
     cap.data.materials.append(m_cap)
-    bpy.ops.mesh.primitive_torus_add(major_radius=0.008, minor_radius=0.0018, location=(cx, 0, cz + ORN_R + 0.022), rotation=(math.radians(90), 0, 0))
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.008, minor_radius=0.0018, location=(cx, cyo, cz + ORN_R + 0.022), rotation=(math.radians(90), 0, 0))
     loop = bpy.context.active_object
     loop.data.materials.append(m_cap)
     loop.parent = cap
@@ -570,31 +589,49 @@ def make_ornament(cx, col):
     dyn.append(cap)
     NSHARD += len(pieces) + 1
     if True:   # для кадра: до удара — целый гладкий шар (едет вместе с колпачком), осколки появляются в момент удара
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=ORN_R, location=(cx, 0, cz))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=ORN_R, location=(cx, cyo, cz))
         wh = bpy.context.active_object
         bpy.ops.object.shade_smooth()
         wh.data.materials.append(mat)
         set_odir(wh.data)
         wh.parent = cap
         wh.matrix_parent_inverse = cap.matrix_world.inverted()
-        WHOLE.append((wh, [pieces[k][0] for k in pieces]))
+        WHOLE.append((wh, [pieces[k][0] for k in pieces], fimp, fr, [cap, loop]))
+    if fr is not None and not ANIM:              # до отпуска шар стоит «на парковке» далеко за сценой (кинематический), за кадр до отпуска — на месте
+        park = Vector((3.0 + 0.6 * k_, 6.0, 0.0))
+        for o in [pieces[k][0] for k in pieces] + [cap]:
+            home = Vector(o.location)
+            o.location = home + park
+            o.keyframe_insert("location", frame=1)
+            o.keyframe_insert("location", frame=max(1, fr - 2))
+            o.location = home
+            o.keyframe_insert("location", frame=max(2, fr - 1))
+            for fc in o.animation_data.action.fcurves:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "CONSTANT"
+            o.rigid_body.kinematic = True
+            o.rigid_body.keyframe_insert("kinematic", frame=1)
+            o.rigid_body.keyframe_insert("kinematic", frame=max(1, fr - 1))
+            o.rigid_body.kinematic = False
+            o.rigid_body.keyframe_insert("kinematic", frame=fr)
     if ANIM:
         if BRK:                                      # те же вызовы генератора, что при расчёте физики: иначе осколки второго шара выйдут другими
             for _ in range(len(adj) + 3):
                 rng_o.integers(0, 2)
         return cz
     if A.get("burst"):                           # без шариков внутри некому выбить осколки — короткий толчок наружу от точки у низа шара
-        bpy.ops.object.effector_add(type="FORCE", location=(cx, 0, cz - ORN_R * float(A.get("bz", "0.6"))))
+        zc_ = ORN_R + float(A.get("h0", "0.08")) if SEQ else cz   # как в светлых роликах: точка толчка на h0 выше центра шара в момент удара
+        bpy.ops.object.effector_add(type="FORCE", location=(cx, cyo, zc_ - ORN_R * float(A.get("bz", "0.6"))))
         fe = bpy.context.active_object
         fld = fe.field
         fld.shape = "POINT"
         fld.falloff_type = "SPHERE"
         fld.falloff_power = 0.0
         fld.use_max_distance = True
-        fld.distance_max = ORN_R * 2.5
+        fld.distance_max = ORN_R * float(A.get("brad", "2.5"))
         S_b = float(A["burst"])
         nb_ = int(A.get("bfr", "3"))
-        for f_, v_ in ((1, 0.0), (F_IMP, 0.0), (F_IMP + 1, S_b), (F_IMP + nb_, S_b), (F_IMP + nb_ + 1, 0.0)):
+        for f_, v_ in ((1, 0.0), (fimp, 0.0), (fimp + 1, S_b), (fimp + nb_, S_b), (fimp + nb_ + 1, 0.0)):
             fld.strength = v_
             fld.keyframe_insert("strength", frame=f_)
         fc_ = fe.animation_data.action.fcurves[0] if fe.animation_data and fe.animation_data.action else None
@@ -621,7 +658,7 @@ def make_ornament(cx, col):
         k.disable_collisions = True
         if BRK:                                      # раскол по сценарию: связи выключаются в момент удара, снизу вверх (трещина бежит от пола)
             zrel = (e.location.z - (cz - ORN_R)) / (2 * ORN_R)          # 0 — низ шара, 1 — верх
-            fb = F_IMP + int(round(zrel * BRK_SPREAD)) + int(rng_o.integers(0, 2))
+            fb = fimp + int(round(zrel * BRK_SPREAD)) + int(rng_o.integers(0, 2))
             k.enabled = True
             k.keyframe_insert("enabled", frame=max(1, fb - 1))
             k.enabled = False
@@ -630,9 +667,15 @@ def make_ornament(cx, col):
 
 
 CENTERS = []
-for i, col in enumerate(COLS):
-    cx = (i - (len(COLS) - 1) / 2) * 2 * OXO
-    CENTERS.append((cx, make_ornament(cx, col)))
+if SEQ:
+    for i in range(len(SEQ_FIMP)):
+        cx, cyo = SEQ_XY[i]
+        fr_i = SEQ_FR[i] if SEQ_FR[i] > 3 else None      # первый шар падает с самого начала (в первом кадре уже летит)
+        CENTERS.append((cx, make_ornament(cx, "red", fimp=SEQ_FIMP[i], look=SEQ_SKIN[i], fr=fr_i, cyo=cyo, k_=i)))
+else:
+    for i, col in enumerate(COLS):
+        cx = (i - (len(COLS) - 1) / 2) * 2 * OXO
+        CENTERS.append((cx, make_ornament(cx, col)))
 print(f"осколков и колпачков {NSHARD}, связей {len([o for o in sc.objects if o.name.startswith('con')])}", flush=True)
 
 # шарики внутри: сеткой с дрожанием
@@ -736,13 +779,16 @@ def render_from(APOS, AROT):
             o.location = APOS[k, i]
             o.rotation_quaternion = AROT[k, i]
         if len(job) > 3:                         # поворот целого шара вокруг вертикали (колпачок — его родитель)
-            for wh, shs in WHOLE:
+            for wh, shs, *_ in WHOLE:
                 wh.parent.rotation_quaternion = Quaternion((0, 0, 1), job[3]) @ Quaternion(wh.parent.rotation_quaternion)
-        for wh, shs in WHOLE:
-            cracked = f >= int(A.get("swap", str(F_IMP)))
-            wh.hide_render = cracked
+        for wh, shs, fimp_, fr_, extra in WHOLE:
+            cracked = f >= (int(A["swap"]) if "swap" in A else fimp_)
+            waiting = fr_ is not None and f < fr_ - 1
+            wh.hide_render = cracked or waiting
             for o in shs:
-                o.hide_render = not cracked
+                o.hide_render = (not cracked) or waiting
+            for o in extra:
+                o.hide_render = waiting
         sc.render.filepath = os.path.join(OUT, fname)
         bpy.ops.render.render(write_still=True)
         print(f"кадр {f} ({fname}) нарисован, {time.time() - t0:.0f} с", flush=True)
