@@ -49,6 +49,9 @@ LENK = float(os.environ.get("DUB_LENK") or G.get("len_k_lang", {}).get(LANG, 1.0
 _TK = G.get("takes", {})
 TAKES = int(os.environ.get("DUB_TAKES") or _TK.get(LANG, _TK.get("default", 1)))
 BUDGET = float(os.environ.get("DUB_BUDGET_MIN") or _TK.get("budget_min", 200))
+# 05.12.2026 (Михаил: «ускоряйтесь»): если разборчивый дубль уже звучит естественно (UTMOS ≥ порога) — остальные дубли не делать.
+# Медленные голоса (Chatterbox-индонезийский на процессоре — ~1 мин на дубль) так экономят до двух третей времени.
+GOOD_MOS = float(os.environ.get("DUB_GOOD_MOS") or G.get("good_mos", {}).get(LANG, 0) or 0)
 # 27.11.2026 (Михаил: «да, не много»): вопрос «да/нет» — подъём в конце на QRISE полутонов (в этих языках такой вопрос идёт вверх)
 QRISE = float(os.environ.get("DUB_QRISE") or G.get("qrise", {}).get(LANG, 0) or 0)
 WH = {"en": r"^(what|where|who|whom|whose|why|how|when|which)\b", "de": r"^(was|wo|wer|wen|wem|wessen|warum|wieso|weshalb|wie|wann|welche[rsmn]?|woher|wohin)\b",
@@ -295,7 +298,7 @@ def main():
                             traceback.print_exc()
                             cand["mos"] = 0.0
                     good.append(cand)
-                    if len(good) >= n_takes:
+                    if len(good) >= n_takes or (GOOD_MOS and cand.get("mos", 0.0) >= GOOD_MOS and extra == 0 and clear >= 95):
                         break
                     continue                          # следующий дубль — с теми же настройками
                 failed += 1
