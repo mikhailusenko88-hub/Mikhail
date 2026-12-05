@@ -33,18 +33,15 @@
  "dur": 519.94,
  "lines": 124,
  "done": 124,
- "clear_avg": 83.5,
+ "clear_avg": 89.1,
  "low": [
   4,
-  18,
   28,
   31,
   39,
   55,
-  56,
   59,
   62,
-  70,
   77,
   80,
   85,
@@ -56,21 +53,14 @@
   106,
   109,
   115,
-  121,
   137,
   143,
-  144,
   147,
   150,
-  158,
-  161,
-  163,
   166,
-  168,
   176,
   197,
   211,
-  213,
   218
  ],
  "stretched": [
@@ -79,20 +69,19 @@
   83,
   97,
   137,
-  147,
-  158,
   186
  ],
  "over": [
   137
  ],
- "minutes": 85.6,
+ "minutes": 90.2,
  "syl_ru": 4.3,
- "syl": 4.9,
- "len_ratio": 1.05,
+ "syl": 5.0,
+ "len_ratio": 1.06,
  "fast": [
   83,
-  158,
+  115,
+  147,
   186
  ],
  "rows": [
@@ -116,7 +105,8 @@
    "window": 2.77,
    "ru_sec": 2.5,
    "syl_ru": 2.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47420944131"
   },
   {
    "i": 4,
@@ -137,7 +127,8 @@
    "window": 3.23,
    "ru_sec": 2.06,
    "syl_ru": 1.9,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r47420944131"
   },
   {
    "i": 8,
@@ -165,7 +156,8 @@
    "window": 3.95,
    "ru_sec": 3.73,
    "syl_ru": 4.0,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 9,
@@ -186,7 +178,8 @@
    "window": 2.97,
    "ru_sec": 2.75,
    "syl_ru": 4.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47420944131"
   },
   {
    "i": 10,
@@ -212,7 +205,8 @@
    "window": 2.25,
    "ru_sec": 2.03,
    "syl_ru": 6.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47420944131"
   },
   {
    "i": 11,
@@ -221,25 +215,26 @@
    "ru": "А вы как думаете, ребята? Почему он скрипит?",
    "text": "Menurut kalian, anak-anak? Kenapa salju berderit?",
    "takes": [
-    2.34,
-    2.9,
-    2.31
+    2.15,
+    2.15,
+    2.63
    ],
-   "lid": 0.0,
-   "src": "kokoro_ipa:if_sara",
-   "mos": 2.9,
-   "heard": "Menurut kalian anak-anak, kenapa salju berdarit?",
-   "clear": 85.7,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.183,
-   "tempo": 1.0,
+   "lid": 0.776,
+   "src": "kokoro_ipa:ef_dora",
+   "mos": 2.63,
+   "heard": "Menurut kalian, anak-anak kenapa Salju berderit?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.9,
+   "speed": 1.007,
+   "tempo": 1.1,
    "over": 0.0,
-   "sec": 2.75,
+   "sec": 2.91,
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 5.6,
-   "syl": 6.2
+   "syl": 5.8,
+   "pick": "r47437563064"
   },
   {
    "i": 12,
@@ -265,7 +260,8 @@
    "window": 3.69,
    "ru_sec": 3.46,
    "syl_ru": 3.5,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47420944131"
   },
   {
    "i": 13,
@@ -292,7 +288,8 @@
    "window": 4.19,
    "ru_sec": 3.97,
    "syl_ru": 4.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47420944131"
   },
   {
    "i": 14,
@@ -319,7 +316,8 @@
    "window": 3.7,
    "ru_sec": 3.48,
    "syl_ru": 3.4,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47420944131"
   },
   {
    "i": 15,
@@ -345,7 +343,8 @@
    "window": 6.98,
    "ru_sec": 3.06,
    "syl_ru": 5.6,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 16,
@@ -354,46 +353,53 @@
    "ru": "Копаю-копаю! Эй, кто там пищит? Выходи!",
    "text": "Gali, gali! Héi, siapa yang mencicit? Keluar!",
    "takes": [
-    0.0,
-    0.0,
-    0.0
+    3.11,
+    3.23,
+    2.5
    ],
-   "lid": 0.928,
-   "src": "kokoro_ipa:ef_dora",
-   "mos": 0.0,
-   "heard": "Gali-gali, hey, siapa yang mencicit keluar?",
-   "clear": 85.7,
-   "extra": 1,
+   "lid": 0.0,
+   "src": "kokoro_ipa:if_sara",
+   "mos": 3.23,
+   "heard": "Gali-gali, hei, siapa yang mencicit keluar?",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.68,
    "window": 3.76,
    "ru_sec": 3.54,
    "syl_ru": 3.4,
-   "syl": 5.0
+   "syl": 4.9,
+   "pick": "r47437563064"
   },
   {
    "i": 18,
    "name": "Пик",
    "t": 49.826,
    "ru": "Рон, пищать тут умею только я! А я не под снегом!",
-   "text": "Ron, cuma aku yang bisa mencicit! Dan aku tidak di bawah salju!",
-   "lid": 0.985,
+   "text": "Ron, yang mencicit cuma aku! Dan aku tidak di bawah salju!",
+   "takes": [
+    2.42,
+    2.25
+   ],
+   "lid": 0.929,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Runcuma aku yang bisa mencicit dan aku tidak dibawa salju.",
-   "clear": 66.7,
-   "extra": 2,
-   "shift": 3.5,
-   "speed": 1.215,
+   "mos": 2.42,
+   "heard": "Ron yang mencicit cuma aku dan aku tidak di bawah salju.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.0,
+   "speed": 1.077,
    "tempo": 1.12,
-   "over": 0.01,
-   "sec": 3.01,
+   "over": 0.0,
+   "sec": 3.0,
    "window": 3.0,
    "ru_sec": 2.78,
    "syl_ru": 5.4,
-   "syl": 7.0
+   "syl": 6.3,
+   "pick": "r47437563064"
   },
   {
    "i": 24,
@@ -420,7 +426,8 @@
    "window": 3.43,
    "ru_sec": 2.71,
    "syl_ru": 3.7,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47420944131"
   },
   {
    "i": 25,
@@ -446,7 +453,8 @@
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47420944131"
   },
   {
    "i": 26,
@@ -468,7 +476,8 @@
    "window": 6.5,
    "ru_sec": 1.83,
    "syl_ru": 4.9,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 28,
@@ -476,20 +485,21 @@
    "t": 69.648,
    "ru": "Топ-топ! Слышите? Лапы не скрипят!",
    "text": "Duk, duk! Dengar? Kakiku tidak berderit!",
-   "lid": 0.698,
-   "src": "mtl:ms",
-   "heard": "Tuk, tuk, dengar, kakiku tidak berderet.",
-   "clear": 50.0,
-   "extra": 3,
-   "shift": 0.0,
-   "speed": 1.196,
+   "lid": 0.0,
+   "src": "kokoro_ipa:im_nicola",
+   "heard": "Duk duk dengar kekikuti dak berderit.",
+   "clear": 66.7,
+   "extra": 2,
+   "shift": 3.8,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.74,
+   "sec": 2.78,
    "window": 3.17,
    "ru_sec": 2.9,
    "syl_ru": 3.4,
-   "syl": 4.4
+   "syl": 4.3,
+   "pick": "r47437563064"
   },
   {
    "i": 31,
@@ -498,19 +508,20 @@
    "ru": "И мои не скрипят! Только топают!",
    "text": "Kakiku juga tidak berderit! Cuma menghentak!",
    "lid": 0.0,
-   "src": "mtl:ms",
-   "heard": "Kaki ku juga tidak berderik. Cuma mahantar.",
+   "src": "kokoro_ipa:if_sara",
+   "heard": "Kekiku juga tidak berderit ciumaman hentak.",
    "clear": 50.0,
-   "extra": 4,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.32,
+   "sec": 3.31,
    "window": 3.33,
    "ru_sec": 2.21,
    "syl_ru": 4.1,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47437563064"
   },
   {
    "i": 32,
@@ -531,7 +542,8 @@
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 3.8,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 33,
@@ -553,7 +565,8 @@
    "window": 2.89,
    "ru_sec": 2.67,
    "syl_ru": 3.8,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r47420944131"
   },
   {
    "i": 34,
@@ -580,7 +593,8 @@
    "window": 3.8,
    "ru_sec": 3.58,
    "syl_ru": 2.8,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47420944131"
   },
   {
    "i": 39,
@@ -601,7 +615,8 @@
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 3.6,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47420944131"
   },
   {
    "i": 40,
@@ -628,7 +643,8 @@
    "window": 2.08,
    "ru_sec": 1.86,
    "syl_ru": 4.8,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 41,
@@ -655,7 +671,8 @@
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 4.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47420944131"
   },
   {
    "i": 42,
@@ -682,7 +699,8 @@
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47420944131"
   },
   {
    "i": 43,
@@ -709,7 +727,8 @@
    "window": 2.63,
    "ru_sec": 2.41,
    "syl_ru": 4.6,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47420944131"
   },
   {
    "i": 44,
@@ -736,7 +755,8 @@
    "window": 2.81,
    "ru_sec": 2.59,
    "syl_ru": 4.3,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47420944131"
   },
   {
    "i": 45,
@@ -763,7 +783,8 @@
    "window": 3.73,
    "ru_sec": 3.51,
    "syl_ru": 4.8,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 46,
@@ -789,7 +810,8 @@
    "window": 2.03,
    "ru_sec": 1.76,
    "syl_ru": 5.7,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47420944131"
   },
   {
    "i": 53,
@@ -816,7 +838,8 @@
    "window": 5.16,
    "ru_sec": 4.89,
    "syl_ru": 3.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47420944131"
   },
   {
    "i": 55,
@@ -837,7 +860,8 @@
    "window": 2.69,
    "ru_sec": 1.57,
    "syl_ru": 3.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47420944131"
   },
   {
    "i": 56,
@@ -845,21 +869,27 @@
    "t": 128.12,
    "ru": "Совсем тихо. Снег сломался?",
    "text": "Sepi sekali. Saljunya rusak?",
-   "lid": 0.0,
+   "takes": [
+    3.49,
+    2.66
+   ],
+   "lid": 0.557,
    "qrise": 3.0,
-   "src": "kokoro_ipa:if_sara",
-   "heard": "Sepi sekali saljunja rusak.",
-   "clear": 75.0,
-   "extra": 1,
+   "src": "kokoro_ipa:ef_dora",
+   "mos": 3.49,
+   "heard": "Sepi sekali saljunya rusak.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.61,
+   "sec": 2.03,
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 3.2,
-   "syl": 3.8
+   "syl": 4.9,
+   "pick": "r47437563064"
   },
   {
    "i": 59,
@@ -880,7 +910,8 @@
    "window": 3.58,
    "ru_sec": 3.36,
    "syl_ru": 3.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47420944131"
   },
   {
    "i": 60,
@@ -907,7 +938,8 @@
    "window": 3.07,
    "ru_sec": 2.35,
    "syl_ru": 6.4,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 61,
@@ -929,7 +961,8 @@
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 62,
@@ -951,7 +984,8 @@
    "window": 2.01,
    "ru_sec": 1.79,
    "syl_ru": 3.9,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47420944131"
   },
   {
    "i": 64,
@@ -978,28 +1012,30 @@
    "window": 2.59,
    "ru_sec": 2.37,
    "syl_ru": 4.2,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r47420944131"
   },
   {
    "i": 70,
    "name": "Рон",
    "t": 152.261,
    "ru": "Плюх! Мокро, как в луже!",
-   "text": "Byur! Basah, seperti genangan!",
-   "lid": 0.0,
+   "text": "Byur! Basah sekali, seperti kolam!",
+   "lid": 0.753,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Biul basah seperti kenangan.",
-   "clear": 50.0,
-   "extra": 2,
-   "shift": 2.2,
-   "speed": 0.9,
+   "heard": "Pure basah sekali seperti kolam.",
+   "clear": 80.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.89,
+   "sec": 2.17,
    "window": 2.2,
    "ru_sec": 1.98,
    "syl_ru": 3.0,
-   "syl": 4.8
+   "syl": 5.1,
+   "pick": "r47437563064"
   },
   {
    "i": 76,
@@ -1021,7 +1057,8 @@
    "window": 3.04,
    "ru_sec": 2.32,
    "syl_ru": 4.3,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47420944131"
   },
   {
    "i": 77,
@@ -1042,7 +1079,8 @@
    "window": 3.87,
    "ru_sec": 3.65,
    "syl_ru": 4.7,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r47420944131"
   },
   {
    "i": 78,
@@ -1063,28 +1101,30 @@
    "window": 3.1,
    "ru_sec": 2.83,
    "syl_ru": 3.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47420944131"
   },
   {
    "i": 80,
    "name": "Топа",
    "t": 170.69,
    "ru": "Бух! Только бух. Никакого скрипа.",
-   "text": "Buk! Cuma buk. Tidak ada derit.",
+   "text": "Buk! Cuma bunyi buk. Tidak ada derit.",
    "lid": 0.0,
    "src": "kokoro_ipa:em_alex",
-   "heard": "Buk ciuma buk ketidak adadaric.",
-   "clear": 33.3,
+   "heard": "Buk, ciuma buny buk, tidak adaderit.",
+   "clear": 42.9,
    "extra": 3,
-   "shift": 2.4,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.23,
+   "sec": 2.48,
    "window": 3.1,
    "ru_sec": 2.88,
    "syl_ru": 3.5,
-   "syl": 4.5
+   "syl": 4.8,
+   "pick": "r47437563064"
   },
   {
    "i": 81,
@@ -1110,7 +1150,8 @@
    "window": 2.34,
    "ru_sec": 2.12,
    "syl_ru": 4.2,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47420944131"
   },
   {
    "i": 82,
@@ -1138,7 +1179,8 @@
    "window": 2.67,
    "ru_sec": 2.45,
    "syl_ru": 4.9,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 83,
@@ -1165,7 +1207,8 @@
    "window": 2.58,
    "ru_sec": 2.36,
    "syl_ru": 4.7,
-   "syl": 7.0
+   "syl": 7.0,
+   "pick": "r47420944131"
   },
   {
    "i": 84,
@@ -1187,7 +1230,8 @@
    "window": 5.83,
    "ru_sec": 2.21,
    "syl_ru": 3.6,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47420944131"
   },
   {
    "i": 85,
@@ -1208,7 +1252,8 @@
    "window": 4.89,
    "ru_sec": 1.77,
    "syl_ru": 3.4,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r47420944131"
   },
   {
    "i": 86,
@@ -1229,7 +1274,8 @@
    "window": 6.09,
    "ru_sec": 2.57,
    "syl_ru": 2.7,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47420944131"
   },
   {
    "i": 87,
@@ -1250,49 +1296,52 @@
    "window": 2.36,
    "ru_sec": 2.14,
    "syl_ru": 3.3,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r47420944131"
   },
   {
    "i": 88,
    "name": "Пик",
    "t": 201.185,
    "ru": "А почему оно хрустит, Рон?",
-   "text": "Kenapa bunyinya kriuk, Ron?",
-   "lid": 0.877,
+   "text": "Ron, kenapa bunyinya kriuk?",
+   "lid": 0.873,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Kenapa buzinya kriukron?",
-   "clear": 25.0,
+   "heard": "Ron, kenapa bunjing ya kriuk?",
+   "clear": 75.0,
    "extra": 2,
-   "shift": 2.8,
-   "speed": 0.967,
-   "tempo": 1.0,
+   "shift": 3.5,
+   "speed": 0.88,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 1.84,
+   "sec": 1.9,
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.2,
+   "pick": "r47437563064"
   },
   {
    "i": 89,
    "name": "Рон",
    "t": 203.166,
    "ru": "Потому что вкусное!",
-   "text": "Karena enak!",
+   "text": "Karena rasanya enak!",
    "lid": 0.0,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Karnaanak.",
-   "clear": 0.0,
+   "heard": "Karanel rasanya enak.",
+   "clear": 66.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.15,
+   "sec": 1.38,
    "window": 1.53,
    "ru_sec": 1.31,
    "syl_ru": 4.6,
-   "syl": 4.3
+   "syl": 5.8,
+   "pick": "r47437563064"
   },
   {
    "i": 94,
@@ -1313,7 +1362,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.7,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r47420944131"
   },
   {
    "i": 95,
@@ -1339,7 +1389,8 @@
    "window": 3.39,
    "ru_sec": 3.17,
    "syl_ru": 4.7,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 96,
@@ -1349,19 +1400,21 @@
    "text": "Boléh makan salju? Dia juga kriuk?",
    "lid": 0.0,
    "qrise": 3.0,
-   "src": "kokoro_ipa:if_sara",
-   "heard": "Boleh makan salju dia juga krijuk.",
-   "clear": 83.3,
-   "extra": 1,
+   "src": "kokoro_ipa:ef_dora",
+   "mos": 3.43,
+   "heard": "Boleh makan salju dia juga kriuk.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.7,
+   "sec": 2.39,
    "window": 3.06,
    "ru_sec": 2.84,
    "syl_ru": 3.5,
-   "syl": 3.7
+   "syl": 4.2,
+   "pick": "r47437563064"
   },
   {
    "i": 97,
@@ -1388,7 +1441,8 @@
    "window": 3.24,
    "ru_sec": 3.02,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47420944131"
   },
   {
    "i": 98,
@@ -1410,7 +1464,8 @@
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 2.9,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r47420944131"
   },
   {
    "i": 100,
@@ -1436,7 +1491,8 @@
    "window": 4.5,
    "ru_sec": 1.4,
    "syl_ru": 5.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47420944131"
   },
   {
    "i": 106,
@@ -1457,7 +1513,8 @@
    "window": 4.96,
    "ru_sec": 2.74,
    "syl_ru": 5.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47420944131"
   },
   {
    "i": 107,
@@ -1479,7 +1536,8 @@
    "window": 2.19,
    "ru_sec": 1.92,
    "syl_ru": 3.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 109,
@@ -1500,7 +1558,8 @@
    "window": 1.92,
    "ru_sec": 1.65,
    "syl_ru": 3.6,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47420944131"
   },
   {
    "i": 111,
@@ -1521,7 +1580,8 @@
    "window": 2.28,
    "ru_sec": 2.06,
    "syl_ru": 3.9,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47420944131"
   },
   {
    "i": 112,
@@ -1544,7 +1604,8 @@
    "window": 2.96,
    "ru_sec": 2.15,
    "syl_ru": 3.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 113,
@@ -1566,7 +1627,8 @@
    "window": 5.06,
    "ru_sec": 2.04,
    "syl_ru": 3.9,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r47420944131"
   },
   {
    "i": 114,
@@ -1593,29 +1655,31 @@
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 4.6,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 115,
    "name": "Филя",
    "t": 258.064,
    "ru": "Твёрдые?",
-   "text": "Keras?",
+   "text": "Apa ujungnya keras?",
    "lid": 0.0,
    "qrise": 3.0,
-   "src": "mtl:ms",
-   "heard": "kuras",
-   "clear": 0.0,
+   "src": "kokoro_ipa:if_sara",
+   "heard": "Apojunya keras.",
+   "clear": 33.3,
    "extra": 1,
-   "shift": 3.0,
-   "speed": 0.8,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 0.75,
+   "shift": 0.0,
+   "speed": 1.358,
+   "tempo": 1.04,
+   "over": 0.02,
+   "sec": 1.02,
    "window": 1.0,
    "ru_sec": 0.78,
    "syl_ru": 2.6,
-   "syl": 2.7
+   "syl": 6.9,
+   "pick": "r47437563064"
   },
   {
    "i": 116,
@@ -1642,7 +1706,8 @@
    "window": 3.8,
    "ru_sec": 3.08,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47420944131"
   },
   {
    "i": 117,
@@ -1651,25 +1716,26 @@
    "ru": "Мы наступаем на снег. А лучики снежинок ломаются. Хрусь!",
    "text": "Kita injak saljunya. Ujung kepingan salju patah. Krak!",
    "takes": [
-    2.55,
-    2.69,
-    2.53
+    2.52,
+    2.57,
+    2.69
    ],
-   "lid": 0.595,
+   "lid": 0.381,
    "src": "kokoro_ipa:ef_dora",
    "mos": 2.69,
-   "heard": "Kita injak saljunya, ujung kepingan salju patah kerak.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 3.3,
-   "speed": 0.8,
-   "tempo": 1.07,
+   "heard": "Kita injak saljunya, ujung kepingan salju patah, krak.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.6,
+   "speed": 0.81,
+   "tempo": 1.03,
    "over": 0.01,
    "sec": 3.86,
    "window": 3.85,
    "ru_sec": 3.63,
    "syl_ru": 4.7,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47437563064"
   },
   {
    "i": 118,
@@ -1691,7 +1757,8 @@
    "window": 2.37,
    "ru_sec": 2.15,
    "syl_ru": 4.6,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 119,
@@ -1718,7 +1785,8 @@
    "window": 3.85,
    "ru_sec": 3.63,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 120,
@@ -1745,7 +1813,8 @@
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 5.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 121,
@@ -1755,19 +1824,20 @@
    "text": "Ribuan krak kecil bersama, itu deritnya?",
    "lid": 0.0,
    "qrise": 3.0,
-   "src": "kokoro_ipa:ef_dora",
-   "heard": "Bibuang krak kecil bersama itu daritnya.",
-   "clear": 66.7,
-   "extra": 2,
+   "src": "kokoro_ipa:if_sara",
+   "heard": "Teribuang krak kecil bersama itu deritnya.",
+   "clear": 83.3,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.62,
+   "sec": 2.69,
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 4.8,
+   "pick": "r47437563064"
   },
   {
    "i": 122,
@@ -1789,7 +1859,8 @@
    "window": 2.16,
    "ru_sec": 1.89,
    "syl_ru": 4.2,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r47420944131"
   },
   {
    "i": 124,
@@ -1815,7 +1886,8 @@
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 3.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47420944131"
   },
   {
    "i": 130,
@@ -1842,7 +1914,8 @@
    "window": 3.48,
    "ru_sec": 3.26,
    "syl_ru": 4.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47420944131"
   },
   {
    "i": 131,
@@ -1869,7 +1942,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 132,
@@ -1895,7 +1969,8 @@
    "window": 1.86,
    "ru_sec": 1.65,
    "syl_ru": 4.9,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r47420944131"
   },
   {
    "i": 133,
@@ -1922,7 +1997,8 @@
    "window": 3.23,
    "ru_sec": 3.01,
    "syl_ru": 5.0,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 134,
@@ -1949,7 +2025,8 @@
    "window": 3.98,
    "ru_sec": 3.76,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 135,
@@ -1958,19 +2035,21 @@
    "ru": "Поэтому и снеговик лепился!",
    "text": "Makanya bonéka salju jadi sendiri!",
    "lid": 0.0,
-   "src": "kokoro_ipa:ef_dora",
-   "heard": "Makanya boneka salju jadis sendiri.",
-   "clear": 80.0,
-   "extra": 1,
+   "src": "kokoro_ipa:if_sara",
+   "mos": 3.65,
+   "heard": "Makanya boneka salju jadi sendiri.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
-   "tempo": 1.0,
+   "speed": 0.828,
+   "tempo": 1.13,
    "over": 0.0,
-   "sec": 2.32,
+   "sec": 2.89,
    "window": 2.9,
    "ru_sec": 2.17,
    "syl_ru": 4.6,
-   "syl": 5.6
+   "syl": 4.5,
+   "pick": "r47437563064"
   },
   {
    "i": 136,
@@ -1997,7 +2076,8 @@
    "window": 3.84,
    "ru_sec": 3.62,
    "syl_ru": 4.4,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 137,
@@ -2018,28 +2098,30 @@
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 3.7,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r47420944131"
   },
   {
    "i": 143,
    "name": "Рон",
    "t": 334.367,
    "ru": "Санки тоже скрипят! Вжух — скрип!",
-   "text": "Kereta luncur juga berderit! Wus, krék!",
+   "text": "Kereta luncur juga berderit! Krék-krék!",
    "lid": 0.0,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "karena luntur juga berdarit wuz krek.",
-   "clear": 33.3,
-   "extra": 4,
-   "shift": 0.0,
+   "heard": "Kerta luncur juga berdarit krek krek.",
+   "clear": 66.7,
+   "extra": 2,
+   "shift": 2.2,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.46,
+   "sec": 2.43,
    "window": 12.6,
    "ru_sec": 2.61,
    "syl_ru": 3.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47437563064"
   },
   {
    "i": 144,
@@ -2047,20 +2129,26 @@
    "t": 347.05,
    "ru": "Под санками снежинки тоже ломаются!",
    "text": "Di bawah kereta luncur, kepingan salju juga patah!",
-   "lid": 0.605,
+   "takes": [
+    3.0,
+    2.27
+   ],
+   "lid": 0.662,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Di bawah kertal luncur ke pinggan salju juga patah.",
-   "clear": 75.0,
-   "extra": 3,
+   "mos": 3.0,
+   "heard": "Di bawah kertal luncur, kepingan salju juga patah.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
-   "tempo": 1.05,
-   "over": 0.02,
-   "sec": 2.84,
+   "tempo": 1.04,
+   "over": 0.0,
+   "sec": 2.82,
    "window": 2.82,
    "ru_sec": 2.6,
    "syl_ru": 4.6,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47437563064"
   },
   {
    "i": 145,
@@ -2082,7 +2170,8 @@
    "window": 2.5,
    "ru_sec": 2.29,
    "syl_ru": 4.4,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47420944131"
   },
   {
    "i": 146,
@@ -2108,28 +2197,30 @@
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 4.5,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47420944131"
   },
   {
    "i": 147,
    "name": "Пик",
    "t": 356.621,
    "ru": "А в лёгкий мороз скрип тихий.",
-   "text": "Kalau dingin sedikit, deritnya pelan.",
-   "lid": 0.994,
-   "src": "kokoro_ipa:ef_dora",
-   "heard": "Kalau dingin sedikit dari capelan.",
-   "clear": 60.0,
-   "extra": 2,
-   "shift": 4.0,
-   "speed": 1.174,
-   "tempo": 1.18,
-   "over": 0.01,
-   "sec": 1.81,
+   "text": "Kalau dingin sedikit, deritnya juga pelan.",
+   "lid": 0.0,
+   "src": "kokoro_ipa:if_sara",
+   "heard": "Keloding sedikit, deritnya juga pelan.",
+   "clear": 66.7,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.35,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.62,
    "window": 1.8,
    "ru_sec": 1.58,
    "syl_ru": 5.1,
-   "syl": 6.6
+   "syl": 8.6,
+   "pick": "r47437563064"
   },
   {
    "i": 148,
@@ -2155,7 +2246,8 @@
    "window": 3.29,
    "ru_sec": 3.02,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47420944131"
   },
   {
    "i": 150,
@@ -2176,7 +2268,8 @@
    "window": 3.77,
    "ru_sec": 3.55,
    "syl_ru": 3.1,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47420944131"
   },
   {
    "i": 156,
@@ -2202,7 +2295,8 @@
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 4.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47420944131"
   },
   {
    "i": 157,
@@ -2229,28 +2323,35 @@
    "window": 2.85,
    "ru_sec": 2.63,
    "syl_ru": 4.6,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 158,
    "name": "Барсик",
    "t": 374.016,
    "ru": "Рон, ты наш лучший скрипоме́р!",
-   "text": "Ron, kamu pengukur derit terbaik!",
-   "lid": 0.0,
-   "src": "mtl:ms",
-   "heard": "Ron, kamu pengikut diri terbaik.",
-   "clear": 60.0,
-   "extra": 2,
+   "text": "Ron, kamu ahli derit nomor satu!",
+   "takes": [
+    3.44,
+    3.25
+   ],
+   "lid": 0.663,
+   "src": "kokoro_ipa:ef_dora",
+   "mos": 3.44,
+   "heard": "Ron, kamu ahli derit nomor satu.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.279,
-   "tempo": 1.21,
-   "over": 0.0,
-   "sec": 1.99,
+   "speed": 1.0,
+   "tempo": 1.05,
+   "over": 0.01,
+   "sec": 2.0,
    "window": 1.99,
    "ru_sec": 1.77,
    "syl_ru": 4.5,
-   "syl": 5.0
+   "syl": 5.5,
+   "pick": "r47437563064"
   },
   {
    "i": 159,
@@ -2277,7 +2378,8 @@
    "window": 1.19,
    "ru_sec": 0.97,
    "syl_ru": 3.1,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47420944131"
   },
   {
    "i": 160,
@@ -2303,28 +2405,36 @@
    "window": 3.57,
    "ru_sec": 3.35,
    "syl_ru": 4.5,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47420944131"
   },
   {
    "i": 161,
    "name": "Барсик",
    "t": 381.01,
    "ru": "Чур, я угадываю!",
-   "text": "Aku yang tebak!",
-   "lid": 0.0,
+   "text": "Biar aku yang menebak!",
+   "takes": [
+    4.06,
+    3.97,
+    3.47
+   ],
+   "lid": 0.646,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Aku yang terbaik.",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 4.06,
+   "heard": "Biar aku yang menebak.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.26,
+   "sec": 1.66,
    "window": 3.55,
    "ru_sec": 1.65,
    "syl_ru": 3.6,
-   "syl": 4.0
+   "syl": 4.2,
+   "pick": "r47437563064"
   },
   {
    "i": 162,
@@ -2346,28 +2456,31 @@
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47420944131"
   },
   {
    "i": 163,
    "name": "Топа",
    "t": 387.451,
    "ru": "Угадал!",
-   "text": "Benar!",
+   "text": "Betul!",
    "lid": 0.0,
-   "src": "kokoro_ipa:em_alex",
-   "heard": "Benarit.",
-   "clear": 0.0,
-   "extra": 1,
-   "shift": 2.0,
-   "speed": 1.0,
+   "src": "mtl:ms",
+   "mos": 1.9,
+   "heard": "Betul",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.7,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.68,
+   "sec": 0.88,
    "window": 1.45,
    "ru_sec": 0.73,
    "syl_ru": 4.1,
-   "syl": 2.9
+   "syl": 2.3,
+   "pick": "r47437563064"
   },
   {
    "i": 164,
@@ -2389,7 +2502,8 @@
    "window": 4.88,
    "ru_sec": 4.66,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47420944131"
   },
   {
    "i": 166,
@@ -2410,7 +2524,8 @@
    "window": 1.13,
    "ru_sec": 0.61,
    "syl_ru": 4.9,
-   "syl": 2.2
+   "syl": 2.2,
+   "pick": "r47420944131"
   },
   {
    "i": 168,
@@ -2420,18 +2535,20 @@
    "text": "Krék-krék-krék! Cepat dan keras! Itu Ron!",
    "lid": 0.0,
    "src": "kokoro_ipa:if_sara",
-   "heard": "Krek, krek, krek, cepat dankeras, itu ron.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.5,
+   "heard": "Krek, krek, krek, cepat dan keras, itu ron.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.95,
+   "sec": 3.49,
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 3.3,
-   "syl": 3.7
+   "syl": 3.2,
+   "pick": "r47437563064"
   },
   {
    "i": 169,
@@ -2458,7 +2575,8 @@
    "window": 1.16,
    "ru_sec": 0.94,
    "syl_ru": 4.3,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47420944131"
   },
   {
    "i": 170,
@@ -2480,28 +2598,30 @@
    "window": 1.79,
    "ru_sec": 1.57,
    "syl_ru": 3.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47420944131"
   },
   {
    "i": 176,
    "name": "Барсик",
    "t": 418.093,
    "ru": "Ух! Скрипучая горка!",
-   "text": "Wiii! Bukit yang berderit!",
+   "text": "Asyik! Bukitnya berderit!",
    "lid": 0.0,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Waii, bokit yang berdarit.",
-   "clear": 25.0,
-   "extra": 3,
-   "shift": 0.0,
+   "heard": "Ashek bukitnya berderit.",
+   "clear": 66.7,
+   "extra": 1,
+   "shift": 2.1,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.63,
+   "sec": 1.59,
    "window": 1.84,
    "ru_sec": 1.62,
    "syl_ru": 3.7,
-   "syl": 4.3
+   "syl": 5.0,
+   "pick": "r47437563064"
   },
   {
    "i": 182,
@@ -2510,26 +2630,26 @@
    "ru": "А птичкам на морозе тоже слышно, как снег скрипит?",
    "text": "Burung kecil juga dengar salju berderit saat dingin?",
    "takes": [
-    3.21,
-    2.44,
-    2.74
+    3.04,
+    2.94
    ],
    "lid": 0.0,
    "qrise": 3.0,
    "src": "kokoro_ipa:ef_dora",
-   "mos": 3.21,
-   "heard": "Purun kecil juga dengar salju berderit saat dingin.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 3.04,
+   "heard": "Burung kecil juga dengar salju berderit saat dingin.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.06,
+   "sec": 3.23,
    "window": 3.5,
    "ru_sec": 3.28,
    "syl_ru": 4.6,
-   "syl": 5.2
+   "syl": 4.9,
+   "pick": "r47437563064"
   },
   {
    "i": 183,
@@ -2551,7 +2671,8 @@
    "window": 5.18,
    "ru_sec": 4.96,
    "syl_ru": 4.6,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47420944131"
   },
   {
    "i": 184,
@@ -2560,25 +2681,26 @@
    "ru": "Ой! Значит, зайцу надо ходить тихо-тихо?",
    "text": "Aduh! Jadi kelinci harus jalan pelan-pelan?",
    "takes": [
-    2.88,
-    3.1
+    2.48,
+    3.11
    ],
-   "lid": 0.934,
+   "lid": 0.0,
    "qrise": 3.0,
-   "src": "mtl:ms",
-   "mos": 3.1,
-   "heard": "Aduh, jadi kelinci harus dalam pelan-pelan.",
-   "clear": 85.7,
-   "extra": 1,
+   "src": "kokoro_ipa:ef_dora",
+   "mos": 3.11,
+   "heard": "Aduh jadi kelinci harus jalan pelan-pelan.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
-   "tempo": 1.09,
+   "speed": 0.846,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.16,
+   "sec": 2.9,
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 4.4,
-   "syl": 4.7
+   "syl": 5.2,
+   "pick": "r47437563064"
   },
   {
    "i": 185,
@@ -2599,7 +2721,8 @@
    "window": 3.34,
    "ru_sec": 3.12,
    "syl_ru": 4.5,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47420944131"
   },
   {
    "i": 186,
@@ -2621,7 +2744,8 @@
    "window": 0.98,
    "ru_sec": 0.76,
    "syl_ru": 5.3,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47420944131"
   },
   {
    "i": 192,
@@ -2648,7 +2772,8 @@
    "window": 2.9,
    "ru_sec": 2.68,
    "syl_ru": 4.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 193,
@@ -2674,7 +2799,8 @@
    "window": 2.42,
    "ru_sec": 2.2,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47420944131"
   },
   {
    "i": 194,
@@ -2701,7 +2827,8 @@
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47420944131"
   },
   {
    "i": 195,
@@ -2722,7 +2849,8 @@
    "window": 3.48,
    "ru_sec": 3.26,
    "syl_ru": 3.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47420944131"
   },
   {
    "i": 196,
@@ -2743,7 +2871,8 @@
    "window": 2.79,
    "ru_sec": 2.58,
    "syl_ru": 3.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47420944131"
   },
   {
    "i": 197,
@@ -2764,7 +2893,8 @@
    "window": 5.96,
    "ru_sec": 5.74,
    "syl_ru": 4.0,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47420944131"
   },
   {
    "i": 198,
@@ -2786,7 +2916,8 @@
    "window": 3.24,
    "ru_sec": 3.02,
    "syl_ru": 4.3,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47420944131"
   },
   {
    "i": 204,
@@ -2813,7 +2944,8 @@
    "window": 3.59,
    "ru_sec": 3.37,
    "syl_ru": 5.3,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 205,
@@ -2839,7 +2971,8 @@
    "window": 5.0,
    "ru_sec": 4.78,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47420944131"
   },
   {
    "i": 206,
@@ -2861,7 +2994,8 @@
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 3.2,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47420944131"
   },
   {
    "i": 207,
@@ -2883,7 +3017,8 @@
    "window": 2.99,
    "ru_sec": 1.32,
    "syl_ru": 4.5,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47420944131"
   },
   {
    "i": 210,
@@ -2905,7 +3040,8 @@
    "window": 1.99,
    "ru_sec": 1.39,
    "syl_ru": 2.9,
-   "syl": 2.0
+   "syl": 2.0,
+   "pick": "r47420944131"
   },
   {
    "i": 211,
@@ -2926,7 +3062,8 @@
    "window": 1.99,
    "ru_sec": 1.77,
    "syl_ru": 2.3,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r47420944131"
   },
   {
    "i": 213,
@@ -2934,20 +3071,26 @@
    "t": 492.65,
    "ru": "У нас целый снежный оркестр!",
    "text": "Kita punya orkéstra salju!",
+   "takes": [
+    3.04,
+    2.63
+   ],
    "lid": 0.0,
    "src": "kokoro_ipa:ef_dora",
-   "heard": "Kita punya Orquestra Salju.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.04,
+   "heard": "Kita punya, Orkestra Salju.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
-   "tempo": 1.02,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.95,
+   "sec": 1.84,
    "window": 1.95,
    "ru_sec": 1.73,
    "syl_ru": 4.6,
-   "syl": 4.6
+   "syl": 4.9,
+   "pick": "r47437563064"
   },
   {
    "i": 216,
@@ -2974,7 +3117,8 @@
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 4.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 217,
@@ -3001,7 +3145,8 @@
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 4.2,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47420944131"
   },
   {
    "i": 218,
@@ -3022,7 +3167,8 @@
    "window": 4.19,
    "ru_sec": 2.37,
    "syl_ru": 4.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47420944131"
   },
   {
    "i": 219,
@@ -3048,10 +3194,11 @@
    "window": 8.25,
    "ru_sec": 6.73,
    "syl_ru": 5.1,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47420944131"
   }
  ],
- "mos_avg": 3.21,
+ "mos_avg": 3.2,
  "takes": 3,
  "qrise": 3.0,
  "q_rise": [
@@ -3070,14 +3217,18 @@
   182,
   184
  ],
+ "picks": {
+  "r47420944131": 98,
+  "r47437563064": 26
+ },
  "lid_avg": 0.27,
  "lid_by_hero": {
-  "Барсик": 0.2,
-  "Пик": 0.49,
+  "Барсик": 0.26,
+  "Пик": 0.47,
   "Рассказчик": 0.0,
-  "Рон": 0.26,
-  "Топа": 0.24,
-  "Филя": 0.1
+  "Рон": 0.28,
+  "Топа": 0.21,
+  "Филя": 0.06
  },
  "natref": [
   "Барсик",
