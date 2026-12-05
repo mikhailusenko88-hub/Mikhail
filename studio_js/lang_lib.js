@@ -6,7 +6,7 @@ window.getBlob=async function(url){for(let i=0;i<4;i++){try{const r=await fetch(
 // Названия и описания на языках (решение Михаила 25.11.2026): к названию — главный запрос страны, к описанию — строка поиска первой и хэштеги языка.
 // 26.11.2026 — добавлены French и Arabic (Михаил: «давай всё внедрять»). В Студии язык общий, без страны.
 // 02.12.2026 — Turkish (42c: лучшее из трёх проходов — понято 95,6 %, «это турецкий» 0,93, за окно 0).
-// 04.12.2026 — Indonesian (проба: свободного голоса нет — испанский/итальянский Kokoro по нашим правилам + Chatterbox малайским).
+// 05.12.2026 — Indonesian: голос — grandhigh/Chatterbox-TTS-Indonesian (Apache-2.0, данные incl. FLEURS CC BY 4.0) → в описании строка credit.
 // 02.12.2026 — Japanese (проба 42c прошла: понято 96 %, «это японский» 0,98). Номер серии — «第N話» (epFmt), вопрос — «？！».
 // trTitle/trDesc переводят любое название/описание в этот вид; job() применяет их сам.
 window.TR_CFG={
@@ -18,7 +18,7 @@ window.TR_CFG={
  French:{brand:"Barsik le Chat",kw:"Dessin animé pour enfant",ep:"Épisode",line:"Dessin animé pour enfant en français : Barsik le Chat et ses amis — dessin animé éducatif pour les enfants de 3 à 7 ans.",tags:["#dessinanimé", "#dessinanimépourenfant", "#dessinaniméenfrançais", "#barsik"]},
  Japanese:{brand:"ねこのバルシク",kw:"子供向けアニメ",ep:"第",epFmt:"第N話",line:"子供向けアニメ：ねこのバルシクと仲間たち — 3〜7歳の子どものための知育アニメ（日本語）。",tags:["#子供向けアニメ", "#知育アニメ", "#ねこ", "#barsik"]},
  Turkish:{brand:"Kedi Barsik",kw:"Çocuklar için çizgi film",ep:"Bölüm",line:"Çocuklar için çizgi film: Kedi Barsik ve arkadaşları — 3-7 yaş çocuklar için eğitici çizgi film (Türkçe).",tags:["#çizgifilm", "#çocukçizgifilm", "#eğiticiçizgifilm", "#barsik"]},
- Indonesian:{brand:"Kucing Barsik",kw:"Kartun Anak",ep:"Episode",line:"Kartun anak bahasa Indonesia: Kucing Barsik dan teman-teman — kartun edukasi untuk anak 3–7 tahun.",tags:["#kartunanak", "#kartunedukasi", "#kartunkucing", "#barsik"]},
+ Indonesian:{brand:"Kucing Barsik",kw:"Kartun Anak",ep:"Episode",line:"Kartun anak bahasa Indonesia: Kucing Barsik dan teman-teman — kartun edukasi untuk anak 3–7 tahun.",tags:["#kartunanak", "#kartunedukasi", "#kartunkucing", "#barsik"],credit:"Suara bahasa Indonesia: Chatterbox-TTS-Indonesian (Apache-2.0); data suara termasuk FLEURS (Google, CC BY 4.0)."},
  Arabic:{brand:"القط بارسيك",kw:"كرتون اطفال تعليمي",ep:"الحلقة",line:"كرتون اطفال تعليمي بالعربي: القط بارسيك وأصدقاؤه — كرتون قطط للاطفال الصغار من 3 إلى 7 سنوات.",tags:["#كرتون_اطفال", "#كرتون_تعليمي", "#كرتون_قطط", "#barsik"]}
 };
 window.TR_L=s=>[...s].length;
@@ -46,7 +46,7 @@ window.trDesc=function(lang,d){
   let lines=d.split('\n'); let old=[];
   if(lines.length && /^\s*#/.test(lines[lines.length-1])){ old=lines.pop().trim().split(/\s+/).filter(x=>x.startsWith('#')); while(lines.length && !lines[lines.length-1].trim()) lines.pop(); }
   const seen=new Set(); const tags=[...c.tags,...old].filter(x=>{const k=x.toLowerCase(); if(seen.has(k))return false; seen.add(k); return true;}).slice(0,8);
-  return c.line+'\n\n'+lines.join('\n').trim()+'\n\n'+tags.join(' ');
+  return c.line+'\n\n'+lines.join('\n').trim()+(c.credit?'\n\n'+c.credit:'')+'\n\n'+tags.join(' ');
 }
 window.openLang=async function(lang){
   // 26–27.11: окно языка после обычной навигации открывается дольше 2,5 с («нет окна») — ждать до 10 с; уже открытое не трогать.
