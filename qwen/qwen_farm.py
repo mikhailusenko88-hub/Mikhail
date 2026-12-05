@@ -35,6 +35,8 @@ os.environ["ALBINA_NO_GH"] = "1"
 import albina  # noqa: E402
 
 QVER = "1"            # поменять — все фразы пройдут заново
+CHK = "2"             # 05.12: вторая проверка (по готовому файлу) и исправленное сравнение чисел — все фразы пройдут её один раз
+TARGET_LUFS = -17.5   # 05.12: одна громкость для всех фраз (короткие «Жуткий факт о …» были на 3–5 дБ тише длинных)
 T1, T2 = 4, 3         # дублей в первом и втором заходе
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 CHK_PY = os.environ.get("QWEN_CHK_PY", sys.executable)   # питон с проверкой (отдельное окружение)
@@ -100,8 +102,15 @@ def plan(voice_dir, bank_path, out_path):
         e = qj.get(k)
         lost_q = e and e.get("use") == "q" and (e.get("base_heard") or "").rstrip().endswith("?") \
             and not (e.get("heard") or "").rstrip().endswith("?")      # решено до правила о вопросе — пройти заново
-        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v) and not lost_q:
+        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v) and not lost_q and e.get("chk") == CHK:
             done += 1
+            continue
+        if e and e.get("ver") == QVER and e.get("v_md5") == md5(v) and not lost_q and e.get("use") == "q" \
+                and (vd / "b" / f"{k}.mp3").exists():
+            # 05.12: «красили» прошло проверку черновика, а в готовом файле ударение не там (Михаил: «неправильно») —
+            # готовый файл проверяется ещё раз; не прошёл — фраза озвучивается заново
+            todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v),
+                         "base_file": "b", "recheck": True})
             continue
         todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v),
                      "base_file": "b" if lost_q and (vd / "b" / f"{k}.mp3").exists() else "v"})
@@ -117,6 +126,7 @@ def plan(voice_dir, bank_path, out_path):
 
 def norm(s):
     s = s.lower().replace("ё", "е")
+    s = re.sub(r"(\d)\s*-\s*[а-я]{1,3}\b", r"\1", s)     # 05.12: «20-х» → «20» (было «20» и «х», и «х» шла лишним словом)
     return re.sub(r"[^а-яa-z0-9 ]+", " ", s).split()
 
 
@@ -224,14 +234,29 @@ def lufs(p):
 
 
 def final_mp3(wav, base_mp3, out_mp3):
-    """Как у farm (_to_audio): без тишины по краям, 44,1 кГц моно mp3; громкость — как у нынешней фразы."""
+    """Как у farm (_to_audio): без тишины по краям, 44,1 кГц моно mp3; громкость — одна для всех фраз (TARGET_LUFS).
+    До 05.12 громкость копировалась с нынешней фразы, и короткие фразы выходили на 3–5 дБ тише."""
     tmp = Path(out_mp3).with_suffix(".t.wav")
     ff("-i", str(wav), "-af", TRIM, "-ar", "44100", "-ac", "1", str(tmp))
-    lb, lq = lufs(base_mp3), lufs(tmp)
-    g = (lb - lq) if lb is not None and lq is not None else 0.0
+    lq = lufs(tmp)
+    g = (TARGET_LUFS - lq) if lq is not None else 0.0
     ff("-i", str(tmp), "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", "-ar", "44100", "-ac", "1",
        "-c:a", "libmp3lame", "-q:a", "2", str(out_mp3))
     tmp.unlink()
+
+
+def level(src, dst):
+    """Готовый mp3 → та же фраза с громкостью TARGET_LUFS (если отличается больше чем на 0,5 дБ). True — файл изменён."""
+    lv = lufs(src)
+    if lv is None or abs(TARGET_LUFS - lv) <= 0.5:
+        if Path(src) != Path(dst):
+            shutil.copyfile(src, dst)
+        return False
+    tmp = Path(dst).with_suffix(".lv.mp3")
+    ff("-i", str(src), "-af", f"volume={TARGET_LUFS - lv:.2f}dB,alimiter=limit=0.89:level=false", "-ar", "44100", "-ac", "1",
+       "-c:a", "libmp3lame", "-q:a", "2", str(tmp))
+    shutil.move(str(tmp), str(dst))
+    return True
 
 
 # ---------------- озвучка ----------------
@@ -322,15 +347,47 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
                 good.sort(key=lambda g: -g[0])
                 u, j, r = good[0]
                 dec[k].update({"use": "q", "pass": 1 if tag == "a" else 2, "take": f"{tag}{j}", "utmos": u,
-                               "sim": r.get("sim_ref"), "heard": r.get("heard")})
+                               "sim": r.get("sim_ref"), "heard": r.get("heard"),
+                               "cands": [f"{tag}{jj}" for (_, jj, _) in good]})
             else:
                 dec[k]["use"] = "base"
                 left.append(x)
         return left
 
     dec = {}
-    res1 = run_pass("a", items, T1, lambda x: prompt0)
-    left = decide(items, res1, "a", T1, dec)
+    # 05.12: фраза уже живым голосом, но готовый файл ещё не проверен (CHK) — проверить; не прошёл — озвучить заново
+    rech = [x for x in items if x.get("recheck")]
+    gen_items = [x for x in items if not x.get("recheck")]
+    if rech:
+        d = out / "chk_r"
+        (d / "v").mkdir(parents=True, exist_ok=True)
+        idx = {}
+        for x in rech:
+            k = x["key"]
+            if max_minutes and time.time() - t0 > max_minutes * 60 * 0.3:
+                break
+            shutil.copyfile(bfile(x), d / "v" / f"{k}__base.mp3")
+            shutil.copyfile(vd / "v" / f"{k}.mp3", d / "v" / f"{k}__cur.mp3")
+            idx[f"{k}__base"] = idx[f"{k}__cur"] = {"t": x["q"], "m": x["m"]}
+        res = check(d, idx) if idx else {}
+        for x in rech:
+            k = x["key"]
+            b, r = res.get(f"{k}__base"), res.get(f"{k}__cur")
+            if f"{k}__cur" not in idx:
+                continue                                   # не дошли (время)
+            w = judge(r, b, (r or {}).get("sim_ref"))
+            if w is None:
+                dec[k] = {"base_md5": x["base_md5"], "base_file": "b", "use": "q", "pass": 0, "take": "keep",
+                          "utmos": (r or {}).get("utmos"), "sim": (r or {}).get("sim_ref"), "heard": (r or {}).get("heard"),
+                          "base_heard": (b or {}).get("heard"), "base_utmos": (b or {}).get("utmos"), "why": []}
+                level(vd / "v" / f"{k}.mp3", out / "q" / f"{k}.mp3")
+            else:
+                gen_items.append({kk: vv for kk, vv in x.items() if kk != "recheck"})
+                dec[k] = {"why": [f"готовый файл: {w}"]}
+        print(f"проверка готовых: годны {sum(1 for v in dec.values() if v.get('take') == 'keep')} из {len(rech)}", flush=True)
+    items = gen_items + [x for x in rech if x["key"] in dec and dec[x["key"]].get("take") == "keep"]
+    res1 = run_pass("a", gen_items, T1, lambda x: prompt0)
+    left = decide(gen_items, res1, "a", T1, dec)
     print(f"первый заход: годных {sum(1 for v in dec.values() if v['use'] == 'q')} из {len(dec)}", flush=True)
 
     def ctx_prompt(x):
@@ -343,9 +400,43 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
     if left:
         res2 = run_pass("c", left, T2, ctx_prompt)
         decide(left, res2, "c", T2, dec)
-    for k, v in dec.items():
-        if v.get("use") == "q":
-            final_mp3(out / "raw" / f"{k}__{v['take']}.wav", bfile(next(x for x in items if x["key"] == k)), out / "q" / f"{k}.mp3")
+    # 05.12: вторая проверка — по ГОТОВОМУ файлу (тот, что уйдёт боту). «красили» в черновике прошло, в готовом — ударение
+    # не там. Не прошёл — следующий годный дубль; годных не осталось — нынешний голос.
+    by_key = {x["key"]: x for x in items}
+    pending = {k: list(v.get("cands") or [v["take"]]) for k, v in dec.items() if v.get("use") == "q" and v.get("take") != "keep"}
+    rnd = 0
+    while pending and rnd < 3:
+        d = out / f"chk_f{rnd}"
+        (d / "v").mkdir(parents=True, exist_ok=True)
+        idx, cur = {}, {}
+        for k, cands in pending.items():
+            x = by_key[k]
+            take = cands[0]
+            final_mp3(out / "raw" / f"{k}__{take}.wav", bfile(x), d / "v" / f"{k}__fin.mp3")
+            shutil.copyfile(bfile(x), d / "v" / f"{k}__base.mp3")
+            idx[f"{k}__fin"] = idx[f"{k}__base"] = {"t": x["q"], "m": x["m"]}
+            cur[k] = take
+        res = check(d, idx)
+        nxt = {}
+        for k, take in cur.items():
+            r, b = res.get(f"{k}__fin"), res.get(f"{k}__base")
+            w = judge(r, b, (r or {}).get("sim_ref"))
+            if w is None:
+                shutil.copyfile(d / "v" / f"{k}__fin.mp3", out / "q" / f"{k}.mp3")
+                dec[k].update({"take": take, "utmos": (r or {}).get("utmos", dec[k].get("utmos")),
+                               "sim": (r or {}).get("sim_ref"), "heard": (r or {}).get("heard")})
+            else:
+                dec[k]["why"] = dec[k].get("why", []) + [f"{take} готовый: {w}"]
+                if pending[k][1:]:
+                    nxt[k] = pending[k][1:]
+                else:
+                    dec[k]["use"] = "base"
+        pending, rnd = nxt, rnd + 1
+    for k in pending:
+        dec[k]["use"] = "base"
+    dec = {k: v for k, v in dec.items() if v.get("use")}      # не дошли до озвучки (время) — в следующий раз
+    for v in dec.values():
+        v.pop("cands", None)
     wj(out / "sel.json", dec)
     nq = sum(1 for v in dec.values() if v.get("use") == "q")
     print(f"часть {i}/{n}: Qwen {nq}, нынешний голос {len(dec) - nq}, не дошли {len(items) - len(dec)}, {time.time() - t0:.0f} с")
@@ -368,7 +459,7 @@ def publish(voice_dir, parts):
                 if not v.exists() or md5(v) != d.get("base_md5"):
                     skip += 1                      # нынешнюю фразу за это время переозвучили — пройдёт в следующий раз
                     continue
-                e = {"ver": QVER, "use": d.get("use"), "made": time.strftime("%F"),
+                e = {"ver": QVER, "chk": CHK, "use": d.get("use"), "made": time.strftime("%F"),
                      **{f: d.get(f) for f in ("pass", "take", "utmos", "sim", "heard", "base_heard", "base_utmos")}}
                 if d.get("why"):
                     e["why"] = d["why"][:8]
@@ -389,6 +480,7 @@ def publish(voice_dir, parts):
                     kept += 1
                     if inb:
                         shutil.copyfile(vd / "b" / f"{k}.mp3", v)            # вернуть нынешний голос
+                    level(v, v)                                              # 05.12: одна громкость для всех фраз
                     if k in index:
                         index[k].pop("eng", None)
                 e["v_md5"] = md5(v)
