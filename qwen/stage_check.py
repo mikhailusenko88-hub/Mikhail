@@ -31,7 +31,10 @@ for i, (key, v) in enumerate(idx.items()):
         o["t"] = v["t"]; o["m"] = v["m"]
         o["words"] = [[w["w"], w.get("exp"), w.get("det"), (round(float(w["margin"]), 2) if w.get("margin") is not None else None), w.get("ph"),
                        (round(w["t0"], 2) if w.get("t0") is not None else None), (round(w["t1"], 2) if w.get("t1") is not None else None), w.get("map_ok")] for w in r.get("words", [])]
-        o["vowels"] = [[x["w"], x["k"], round(float(x["c"]), 3), x.get("L", "")] for x in r.get("vowels", [])]
+        r2 = lambda v: round(float(v), 3) if isinstance(v, (int, float)) else v
+        # 05.12: + время, высота (F, dF), громкость (I), длина (D) каждой гласной — сравнивать мелодию слова с нынешним голосом
+        o["vowels"] = [[x["w"], x["k"], round(float(x["c"]), 3), x.get("L", ""), r2(x.get("t0")), r2(x.get("t1")),
+                        r2(x.get("F")), r2(x.get("I")), r2(x.get("D")), r2(x.get("dF"))] for x in r.get("vowels", [])]
         out[key] = o
     except Exception:
         out[key] = {"t": v["t"], "m": v["m"], "err": traceback.format_exc()[-400:]}
