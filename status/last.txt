@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-05 слот 1: mass_cars №28 https://youtube.com/shorts/njGq5Wy6Lzw, за 43 с
+ВЫЛОЖЕНО 2026-12-05 слот 2: mass_map №4 https://youtube.com/shorts/bJ_o-UEpyfU, за 68 с
 
 {
- "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Gentra, Spark, Chery Arrizo, BMW, Onix, Orlando, Li Auto, Malibu, Labo, Tico\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar xaritada! Margʻilon, Termiz… Qaysi shahar yutadi? Какой город победит? №4 #shorts",
+ "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Samarqand, Shahrisabz, Namangan, Guliston, Margʻilon, Termiz, Qarshi, Buxoro, Jizzax, Fargʻona\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,32 +13,30 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "qaysi mashina yutadi",
-  "какая машина победит",
-  "mashina",
-  "chevrolet",
+  "oʻzbekiston xaritasi",
+  "карта узбекистана",
+  "qaysi shahar yutadi",
+  "какой город победит",
   "1000 marbles",
-  "Gentra",
-  "Spark",
-  "Chery Arrizo",
-  "BMW"
+  "Samarqand",
+  "Shahrisabz",
+  "Namangan",
+  "Guliston"
  ]
 }
 
 --- журнал (время Ташкента) ---
-11:35:35 режим publish, событие workflow_dispatch
-11:35:36 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-11:35:47 комментарии: роликов просмотрено: 15, комментариев: 0
-11:35:48 «1000 ta shar» (cars) №28: Gentra, Spark, Chery Arrizo, BMW, Onix, Orlando, Li Auto, Malibu, Labo, Tico
-11:35:53 трасса 0: не подошла (конец 15.4 с, в кубке 409)
-11:35:57 «1000 шарик»: действие 21.7 с, ролик 26.3 с; в кубке 358; победа Orlando 45
-11:35:57 кадр 0 / 788
-11:36:00 кадр 150 / 788
-11:36:03 кадр 300 / 788
-11:36:06 кадр 450 / 788
-11:36:08 кадр 600 / 788
-11:36:13 кадр 750 / 788
-11:36:15 ролик готов: 26 с, 11 МБ, сборка 40 с; победил Orlando, топ-3: Orlando, Labo, Tico, в кубке 358
-11:36:17 YouTube: https://youtube.com/shorts/njGq5Wy6Lzw
-11:36:18 в плейлисте
-11:36:18 статус: public uploaded
+15:39:12 режим publish, событие workflow_dispatch
+15:39:12 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+15:39:18 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+15:39:20 «1000 ta shar» (map) №4: Samarqand, Shahrisabz, Namangan, Guliston, Margʻilon, Termiz, Qarshi, Buxoro, Jizzax, Fargʻona
+15:39:59 «1000 шарик»: действие 16.6 с, ролик 21.1 с; в кубке 558; победа Termiz 64
+15:39:59 кадр 0 / 634
+15:40:02 кадр 150 / 634
+15:40:06 кадр 300 / 634
+15:40:09 кадр 450 / 634
+15:40:14 кадр 600 / 634
+15:40:16 ролик готов: 21 с, 12 МБ, сборка 65 с; победил Termiz, топ-3: Termiz, Samarqand, Jizzax, в кубке 558
+15:40:18 YouTube: https://youtube.com/shorts/bJ_o-UEpyfU
+15:40:19 в плейлисте
+15:40:19 статус: public uploaded

@@ -1896,6 +1896,16 @@
    "link": "https://youtube.com/shorts/njGq5Wy6Lzw",
    "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 2,
+   "league": "mass_map",
+   "no": 4,
+   "final": false,
+   "link": "https://youtube.com/shorts/bJ_o-UEpyfU",
+   "title": "1000 ta shar xaritada! Margʻilon, Termiz… Qaysi shahar yutadi? Какой город победит? №4 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2477,30 +2487,30 @@
    ]
   },
   "map": {
-   "no": 3,
+   "no": 4,
    "cnt": {
-    "Fargʻona": 1,
-    "Buxoro": 1,
-    "Namangan": 1,
+    "Fargʻona": 2,
+    "Buxoro": 2,
+    "Namangan": 2,
     "Olmaliq": 2,
     "Navoiy": 2,
     "Chirchiq": 2,
     "Toshkent": 2,
     "Zarafshon": 1,
-    "Termiz": 1,
+    "Termiz": 2,
     "Andijon": 1,
-    "Jizzax": 1,
-    "Shahrisabz": 1,
+    "Jizzax": 2,
+    "Shahrisabz": 2,
     "Qoʻqon": 2,
-    "Guliston": 1,
-    "Samarqand": 1,
+    "Guliston": 2,
+    "Samarqand": 2,
     "Asaka": 2,
     "Angren": 1,
     "Urganch": 2,
     "Xiva": 1,
     "Nukus": 2,
-    "Qarshi": 1,
-    "Margʻilon": 1
+    "Qarshi": 2,
+    "Margʻilon": 2
    },
    "results": [
     {
@@ -2541,6 +2551,19 @@
      ],
      "in_cup": 542,
      "link": "https://youtube.com/shorts/nWpR_Iiu-Bc"
+    },
+    {
+     "no": 4,
+     "date": "2026-12-05",
+     "slot": 2,
+     "winner": "Termiz",
+     "top3": [
+      "Termiz",
+      "Samarqand",
+      "Jizzax"
+     ],
+     "in_cup": 558,
+     "link": "https://youtube.com/shorts/bJ_o-UEpyfU"
     }
    ]
   }
