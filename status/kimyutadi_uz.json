@@ -4,38 +4,47 @@
  "channel_id": "UC93S31Qkgoz4cFgKBzz-mLA",
  "title": "Kim yutadi?",
  "description": "Kim yutadi? — har kuni sharchalar poygasi! 🏁\nOʻzbekiston shaharlari va mashinalari bitta poygada: Toshkent, Samarqand, Buxoro, Namangan, Andijon… Cobalt, Gentra, Nexia, Damas, Malibu…\nHar hafta — fina",
- "header": [],
+ "header": [
+  "13 подписчиков",
+  "90 видео"
+ ],
  "alerts": [],
  "images": {
   "avatar": "https://yt3.googleusercontent.com/j2tLoAL4x5fvNzHWi3KRNvl0jHgW8CocxBppBuFeYpVPjFXmEHurGEgfg1xMvHE05hqjBWTUeQ=s900-c-k-c0x00ffffff-no-rj",
   "banner": "https://yt3.googleusercontent.com/nH-KKjx0Hz9KqmmObOPHEiXyPjsRBGS_56QhfHcc7LUzHxdMjAku4YzvOUYTN6bIZOIuHomPLA=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
  },
- "checked": "2026-12-04 20:56 UTC",
+ "checked": "2026-12-05 07:56 UTC",
  "shorts_status": 200,
  "shorts": [
   {
+   "id": "njGq5Wy6Lzw",
+   "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
+   "views": "369 просмотров",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts, 369 просмотров\""
+  },
+  {
    "id": "p5zKIyteRq0",
    "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
-   "views": "4 просмотра",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts, 4 просмотра\""
+   "views": "7 просмотров",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts, 7 просмотров\""
   },
   {
    "id": "nWpR_Iiu-Bc",
    "title": "1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts",
-   "views": "866 просмотров",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts, 866 просмотров\""
+   "views": "996 просмотров",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts, 996 просмотров\""
   },
   {
    "id": "bnygB1tZjFw",
    "title": "1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts",
-   "views": "0 просмотров",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts, 0 просмотров\""
+   "views": "2 просмотра",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Kia Seltos, Monza, Tesla… Qaysi mashina yutadi? Какая машина победит? №26 #shorts, 2 просмотра\""
   },
   {
    "id": "_NHye7XzoYI",
    "title": "1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts",
-   "views": "930 просмотров",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts, 930 просмотров\""
+   "views": "932 просмотра",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts, 932 просмотра\""
   },
   {
    "id": "wc_kJopFs3k",
@@ -112,8 +121,8 @@
   {
    "id": "joboaEnoPCI",
    "title": "1000 ta shar! Samarqand, Shahrisabz, Nukus… Qaysi shahar yutadi? Какой город победит? №8 #shorts",
-   "views": "433 просмотра",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Samarqand, Shahrisabz, Nukus… Qaysi shahar yutadi? Какой город победит? №8 #shorts, 433 просмотра\""
+   "views": "434 просмотра",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Samarqand, Shahrisabz, Nukus… Qaysi shahar yutadi? Какой город победит? №8 #shorts, 434 просмотра\""
   },
   {
    "id": "eHJeszdPQos",
@@ -124,14 +133,14 @@
   {
    "id": "L399KRB8pbI",
    "title": "1000 ta shar! Nexia, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №15 #shorts",
-   "views": "245 просмотров",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Nexia, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №15 #shorts, 245 просмотров\""
+   "views": "246 просмотров",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Nexia, Labo, Gentra… Qaysi mashina yutadi? Какая машина победит? №15 #shorts, 246 просмотров\""
   },
   {
    "id": "pKPbOLBj6zo",
    "title": "1000 ta shar! Samarqand, Margʻilon, Chirchiq… Qaysi shahar yutadi? Какой город победит? №7 #shorts",
-   "views": "316 просмотров",
-   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Samarqand, Margʻilon, Chirchiq… Qaysi shahar yutadi? Какой город победит? №7 #shorts, 316 просмотров\""
+   "views": "321 просмотр",
+   "a11y": "Воспроизвести короткое видео \"1000 ta shar! Samarqand, Margʻilon, Chirchiq… Qaysi shahar yutadi? Какой город победит? №7 #shorts, 321 просмотр\""
   },
   {
    "id": "RHHKIvUxXd8",
@@ -294,28 +303,29 @@
    "title": "Qaysi mashina yutadi? Какая машина победит? 🚗 №19 #shorts",
    "views": "502 просмотра",
    "a11y": "Воспроизвести короткое видео \"Qaysi mashina yutadi? Какая машина победит? 🚗 №19 #shorts, 502 просмотра\""
-  },
-  {
-   "id": "g2K5gcUFJGg",
-   "title": "Qaysi shahar yutadi? Какой город победит? 🏁 №12 #shorts",
-   "views": "1 просмотр",
-   "a11y": "Воспроизвести короткое видео \"Qaysi shahar yutadi? Какой город победит? 🏁 №12 #shorts, 1 просмотр\""
   }
  ],
  "rss_status": 200,
  "rss": [
   {
+   "id": "njGq5Wy6Lzw",
+   "published": "2026-12-05T06:36:39+00:00",
+   "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
+   "views": 369,
+   "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Gentra, Spark, Chery Arrizo, BMW, Onix, Orlando, Li Auto, Malibu, Labo, Tico\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
+  },
+  {
    "id": "p5zKIyteRq0",
    "published": "2026-12-04T14:36:43+00:00",
    "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
-   "views": 1,
+   "views": 7,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Volga, Kia Sonet, BYD Song, Chery Tiggo, Captiva, Nexia, Damas, Hyundai Elantra, Toyota Camry, Equinox\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "nWpR_Iiu-Bc",
    "published": "2026-12-04T10:37:02+00:00",
    "title": "1000 ta shar xaritada! Qarshi, Margʻilon… Qaysi shahar yutadi? Какой город победит? №3 #shorts",
-   "views": 866,
+   "views": 1038,
    "desc": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Qoʻqon, Navoiy, Asaka, Urganch, Qarshi, Nukus, Olmaliq, Toshkent, Margʻilon, Chirchiq\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts"
   },
   {
@@ -329,42 +339,42 @@
    "id": "_NHye7XzoYI",
    "published": "2026-12-03T14:50:39+00:00",
    "title": "1000 ta shar! BMW, Lada Vesta, Li Auto… Qaysi mashina yutadi? Какая машина победит? №25 #shorts",
-   "views": 929,
+   "views": 932,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Li Auto, Lada Vesta, Malibu, Trax, Matiz, Cobalt, BMW, Tico, Chery Tiggo, Tahoe\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "wc_kJopFs3k",
    "published": "2026-12-03T10:48:03+00:00",
    "title": "1000 ta shar xaritada! Angren, Nukus, Guliston… Qaysi shahar yutadi? Какой город победит? №2 #shorts",
-   "views": 1040,
+   "views": 1018,
    "desc": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Jizzax, Shahrisabz, Qoʻqon, Guliston, Samarqand, Asaka, Angren, Urganch, Xiva, Nukus\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "qXIeyplj4dI",
    "published": "2026-12-03T06:36:46+00:00",
    "title": "1000 ta shar! Niva, Hyundai Sonata… Qaysi mashina yutadi? Какая машина победит? №24 #shorts",
-   "views": 1006,
+   "views": 1008,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Nexia, Equinox, BYD Song, Lacetti, Kia K5, Moskvich, Hyundai Sonata, Spark, Niva, Haval Jolion\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "CRHa3o_RPrs",
    "published": "2026-12-02T14:36:32+00:00",
    "title": "1000 ta shar! Mercedes, BYD Chazor, Isuzu… Qaysi mashina yutadi? Какая машина победит? №23 #shorts",
-   "views": 1083,
+   "views": 1089,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Jiguli, Gentra, Isuzu, Zeekr, BYD Chazor, Onix, Damas, Labo, Mercedes, Captiva\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "EMuN4EoSZUw",
    "published": "2026-12-02T10:37:20+00:00",
    "title": "1000 ta shar xaritada! Andijon, Zarafshon… Qaysi shahar yutadi? Какой город победит? №1 #shorts",
-   "views": 2289,
+   "views": 2351,
    "desc": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Fargʻona, Buxoro, Namangan, Olmaliq, Navoiy, Chirchiq, Toshkent, Zarafshon, Termiz, Andijon\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts"
   },
   {
    "id": "TWvYd_GgzZM",
    "published": "2026-12-02T06:36:34+00:00",
    "title": "1000 ta shar! Nexia, Spark, Captiva… Qaysi mashina yutadi? Какая машина победит? №22 #shorts",
-   "views": 1040,
+   "views": 1045,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Kia K5, Matiz, Tico, Equinox, Epica, Gentra, Nexia, Cobalt, Captiva, Spark\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
@@ -378,7 +388,7 @@
    "id": "5EeRrXCtDXk",
    "published": "2026-12-01T10:36:42+00:00",
    "title": "1000 ta shar! Samarqand, Qarshi, Guliston… Qaysi shahar yutadi? Какой город победит? №10 #shorts",
-   "views": 202,
+   "views": 203,
    "desc": "1000 ta shar — 10 ta shahar. Qaysi shaharning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 городов Узбекистана. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Guliston, Qarshi, Fargʻona, Nukus, Xiva, Angren, Toshkent, Samarqand, Termiz, Shahrisabz\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts"
   },
   {
@@ -392,7 +402,7 @@
    "id": "TcI5f7vW1ak",
    "published": "2026-11-30T14:36:53+00:00",
    "title": "1000 ta shar! Nexia, Spark, Gentra… Qaysi mashina yutadi? Какая машина победит? №19 #shorts",
-   "views": 223,
+   "views": 224,
    "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Equinox, Kia K5, Epica, Captiva, Labo, Spark, Nexia, Cobalt, Damas, Gentra\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   },
   {
@@ -401,13 +411,6 @@
    "title": "1000 ta shar! Toshkent, Namangan, Urganch… Qaysi shahar yutadi? Какой город победит? №9 #shorts",
    "views": 905,
    "desc": "1000 ta shar — 10 ta shahar. Qaysi shaharning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 городов Узбекистана. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Jizzax, Namangan, Zarafshon, Urganch, Qoʻqon, Toshkent, Buxoro, Asaka, Olmaliq, Samarqand\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #toshkent #samarqand #1000tashar #гонкашариков #shorts"
-  },
-  {
-   "id": "QfpfhAXaBHM",
-   "published": "2026-11-30T06:36:39+00:00",
-   "title": "1000 ta shar! Nexia, Gentra, BYD Song… Qaysi mashina yutadi? Какая машина победит? №18 #shorts",
-   "views": 341,
-   "desc": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Cobalt, Malibu, Tahoe, Matiz, BYD Song, Lacetti, Gentra, Onix, Tico, Nexia\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts"
   }
  ],
  "rss_tries": 1
