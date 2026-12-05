@@ -1886,6 +1886,16 @@
    "link": "https://youtube.com/shorts/p5zKIyteRq0",
    "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 28,
+   "final": false,
+   "link": "https://youtube.com/shorts/njGq5Wy6Lzw",
+   "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1896,28 +1906,28 @@
  ],
  "mass": {
   "cars": {
-   "no": 27,
+   "no": 28,
    "cnt": {
-    "Malibu": 10,
+    "Malibu": 11,
     "Damas": 11,
-    "Onix": 10,
+    "Onix": 11,
     "Kia K5": 11,
-    "Gentra": 23,
+    "Gentra": 24,
     "Nexia": 24,
     "BYD Song": 11,
     "Cobalt": 24,
     "Matiz": 11,
     "Lacetti": 10,
     "Equinox": 11,
-    "Labo": 10,
-    "Spark": 10,
+    "Labo": 11,
+    "Spark": 11,
     "Tahoe": 11,
     "Jiguli": 10,
     "Captiva": 11,
     "Chery Tiggo": 11,
     "Epica": 11,
     "Tracker": 10,
-    "Tico": 10,
+    "Tico": 11,
     "Isuzu": 1,
     "Zeekr": 1,
     "BYD Chazor": 1,
@@ -1926,18 +1936,19 @@
     "Hyundai Sonata": 1,
     "Niva": 1,
     "Haval Jolion": 1,
-    "Li Auto": 1,
+    "Li Auto": 2,
     "Lada Vesta": 1,
     "Trax": 1,
-    "BMW": 1,
+    "BMW": 2,
     "Tesla": 1,
-    "Orlando": 1,
+    "Orlando": 2,
     "Monza": 1,
     "Kia Seltos": 1,
     "Volga": 1,
     "Kia Sonet": 1,
     "Hyundai Elantra": 1,
-    "Toyota Camry": 1
+    "Toyota Camry": 1,
+    "Chery Arrizo": 1
    },
    "results": [
     {
@@ -2290,6 +2301,19 @@
      ],
      "in_cup": 358,
      "link": "https://youtube.com/shorts/p5zKIyteRq0"
+    },
+    {
+     "no": 28,
+     "date": "2026-12-05",
+     "slot": 1,
+     "winner": "Orlando",
+     "top3": [
+      "Orlando",
+      "Labo",
+      "Tico"
+     ],
+     "in_cup": 358,
+     "link": "https://youtube.com/shorts/njGq5Wy6Lzw"
     }
    ]
   },

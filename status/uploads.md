@@ -87,3 +87,4 @@
 | 2026-12-04 | 1 | mass_cars №26 | Epica | https://youtube.com/shorts/bnygB1tZjFw | public |
 | 2026-12-04 | 2 | mass_map №3 | Navoiy | https://youtube.com/shorts/nWpR_Iiu-Bc | public |
 | 2026-12-04 | 3 | mass_cars №27 | Volga | https://youtube.com/shorts/p5zKIyteRq0 | public |
+| 2026-12-05 | 1 | mass_cars №28 | Orlando | https://youtube.com/shorts/njGq5Wy6Lzw | public |

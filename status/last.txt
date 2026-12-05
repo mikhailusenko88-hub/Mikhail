@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-04 слот 3: mass_cars №27 https://youtube.com/shorts/p5zKIyteRq0, за 51 с
+ВЫЛОЖЕНО 2026-12-05 слот 1: mass_cars №28 https://youtube.com/shorts/njGq5Wy6Lzw, за 43 с
 
 {
- "title": "1000 ta shar! Volga, Toyota Camry… Qaysi mashina yutadi? Какая машина победит? №27 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Volga, Kia Sonet, BYD Song, Chery Tiggo, Captiva, Nexia, Damas, Hyundai Elantra, Toyota Camry, Equinox\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar! Chery Arrizo, Orlando… Qaysi mashina yutadi? Какая машина победит? №28 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Gentra, Spark, Chery Arrizo, BMW, Onix, Orlando, Li Auto, Malibu, Labo, Tico\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -18,27 +18,27 @@
   "mashina",
   "chevrolet",
   "1000 marbles",
-  "Volga",
-  "Kia Sonet",
-  "BYD Song",
-  "Chery Tiggo"
+  "Gentra",
+  "Spark",
+  "Chery Arrizo",
+  "BMW"
  ]
 }
 
 --- журнал (время Ташкента) ---
-19:35:34 режим publish, событие workflow_dispatch
-19:35:34 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:46 комментарии: роликов просмотрено: 15, комментариев: 0
-19:35:47 «1000 ta shar» (cars) №27: Volga, Kia Sonet, BYD Song, Chery Tiggo, Captiva, Nexia, Damas, Hyundai Elantra, Toyota Camry, Equinox
-19:35:52 трасса 0: ничья за первое место — другая
-19:35:57 «1000 шарик»: действие 24.3 с, ролик 28.8 с; в кубке 358; победа Volga 44
-19:35:57 кадр 0 / 865
-19:36:01 кадр 150 / 865
-19:36:05 кадр 300 / 865
-19:36:08 кадр 450 / 865
-19:36:12 кадр 600 / 865
-19:36:15 кадр 750 / 865
-19:36:22 ролик готов: 29 с, 11 МБ, сборка 48 с; победил Volga, топ-3: Volga, Nexia, BYD Song, в кубке 358
-19:36:24 YouTube: https://youtube.com/shorts/p5zKIyteRq0
-19:36:25 в плейлисте
-19:36:25 статус: public uploaded
+11:35:35 режим publish, событие workflow_dispatch
+11:35:36 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:47 комментарии: роликов просмотрено: 15, комментариев: 0
+11:35:48 «1000 ta shar» (cars) №28: Gentra, Spark, Chery Arrizo, BMW, Onix, Orlando, Li Auto, Malibu, Labo, Tico
+11:35:53 трасса 0: не подошла (конец 15.4 с, в кубке 409)
+11:35:57 «1000 шарик»: действие 21.7 с, ролик 26.3 с; в кубке 358; победа Orlando 45
+11:35:57 кадр 0 / 788
+11:36:00 кадр 150 / 788
+11:36:03 кадр 300 / 788
+11:36:06 кадр 450 / 788
+11:36:08 кадр 600 / 788
+11:36:13 кадр 750 / 788
+11:36:15 ролик готов: 26 с, 11 МБ, сборка 40 с; победил Orlando, топ-3: Orlando, Labo, Tico, в кубке 358
+11:36:17 YouTube: https://youtube.com/shorts/njGq5Wy6Lzw
+11:36:18 в плейлисте
+11:36:18 статус: public uploaded
