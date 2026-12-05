@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #93 2026-12-04 слот 3: Shorts https://youtube.com/shorts/kRVTWXiREDE (public, без длинного), за 352 с
+ВЫЛОЖЕНО #94 2026-12-05 слот 1: Shorts https://youtube.com/shorts/R5_6noYcaBg (public, без длинного), за 365 с
 
 {
- "title": "UK vs Vietnam vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #12",
- "description": "Flagball Arena · Season 3, Race 12 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Armenia ❤❤, Belarus ❤❤, Comoros ❤❤❤, Croatia ❤❤, Djibouti ❤❤, Dominica ❤❤, Dominican Republic ❤❤❤, Egypt ❤❤❤, Guyana ❤❤❤, Israel ❤❤❤, Italy ❤❤❤, Latvia ❤❤❤, Lithuania ❤❤❤, Malaysia ❤❤, Maldives ❤❤❤, Myanmar ❤❤❤, Seychelles ❤❤❤, Slovenia ❤❤❤, South Africa ❤❤❤, Switzerland ❤❤❤, United Kingdom ❤❤, Venezuela ❤❤❤, Vietnam ❤❤❤, Zimbabwe ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 13/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 93,
- "date": "2026-12-04",
- "slot": 3,
+ "title": "Poland vs Bangladesh vs Iran… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #13",
+ "description": "Flagball Arena · Season 3, Race 13 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Albania ❤❤❤, Bangladesh ❤❤❤, Bolivia ❤❤❤, Cambodia ❤❤, Central African Republic ❤❤❤, Costa Rica ❤❤❤, Fiji ❤❤❤, Georgia ❤❤❤, Guinea-Bissau ❤❤❤, Iran ❤❤, Ivory Coast ❤❤, Libya ❤❤❤, Malta ❤❤, Moldova ❤❤, Namibia ❤❤❤, Nauru ❤❤, New Zealand ❤❤, Nicaragua ❤❤❤, Poland ❤❤❤, Portugal ❤❤❤, Syria ❤❤❤, Timor-Leste ❤❤❤, Tunisia ❤❤, Uruguay ❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 14/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 94,
+ "date": "2026-12-05",
+ "slot": 1,
  "season": 3,
  "round": 1,
- "heat": 12,
+ "heat": 13,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 12/67",
+ "label": "RACE 13/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
  "mega": false,
  "codes": [
-  "zw",
-  "lt",
-  "gb",
-  "km",
-  "ve",
-  "lv",
-  "mm",
-  "my",
-  "si",
-  "ch",
-  "sc",
-  "il",
-  "za",
-  "eg",
-  "do",
-  "gy",
-  "am",
-  "by",
-  "dj",
-  "dm",
-  "it",
-  "vn",
-  "mv",
-  "hr"
+  "cr",
+  "nr",
+  "al",
+  "sy",
+  "na",
+  "ly",
+  "kh",
+  "ge",
+  "ci",
+  "cf",
+  "ni",
+  "bd",
+  "nz",
+  "fj",
+  "bo",
+  "md",
+  "ir",
+  "tl",
+  "mt",
+  "pt",
+  "pl",
+  "uy",
+  "gw",
+  "tn"
  ],
  "spans": [
   [
    7.800000000000001,
-   72.86666666666666,
-   76.46666666666665
+   73.7,
+   77.3
   ],
   [
-   80.06666666666665,
-   145.06666666666666,
-   148.66666666666666
+   80.89999999999999,
+   146.43333333333334,
+   150.03333333333333
   ],
   [
-   152.26666666666665,
-   215.9333333333333,
-   219.5333333333333
+   153.63333333333333,
+   218.23333333333332,
+   221.83333333333331
   ]
  ],
- "duration": 244.53333333333333,
+ "duration": 246.83333333333334,
  "heats_in_video": 1,
  "races": [
-  93
+  94
  ],
  "featured": [
-  "gb",
-  "vn",
-  "eg"
+  "pl",
+  "bd",
+  "ir"
  ]
 }
 
 --- журнал ---
-22:31:42 режим publish, гонка #93, 2026-12-04 слот 3, событие workflow_dispatch
-22:31:42 по плану: S3 RACE 12/67
-22:31:43 канал: Flagball Arena
-22:31:43 в этом видео заездов: 1 (раунд 1, осталось в раунде 56)
-гонка #93 2026-12-04 слот 3: S3 RACE 12/67, 24→16, участники: ZWE LTU GBR COM VEN LVA MMR MYS SVN CHE SYC ISR ZAF EGY DOM GUY ARM BLR DJI DMA ITA VNM MDV HRV
-  этап 1: 24→21, блоков 12 ['sliders', 'windmills', 'twin_rings', 'drum', 'zigzag', 'tunnels', 'pushers', 'bumpers', 'pendulums', 'ring_gate', 'split', 'stairs'], Q-финиш 62.5 c, кадров 1952
-  этап 2: 21→19, блоков 12 ['bumpers', 'ring_gate', 'sliders', 'drum', 'comb', 'tunnels', 'pegs', 'pendulums', 'rotor', 'trapdoors', 'stairs', 'zigzag'], Q-финиш 62.4 c, кадров 1950
-  этап 3: 19→16, блоков 11 ['pushers', 'trapdoors', 'tunnels', 'bumpers', 'zigzag', 'split', 'twin_rings', 'drum', 'pendulums', 'sliders', 'pegs'], Q-финиш 61.1 c, кадров 1910
+06:31:00 режим publish, гонка #94, 2026-12-05 слот 1, событие workflow_dispatch
+06:31:00 по плану: S3 RACE 13/67
+06:31:00 канал: Flagball Arena
+06:31:00 в этом видео заездов: 1 (раунд 1, осталось в раунде 55)
+гонка #94 2026-12-05 слот 1: S3 RACE 13/67, 24→16, участники: CRI NRU ALB SYR NAM LBY KHM GEO CIV CAF NIC BGD NZL FJI BOL MDA IRN TLS MLT PRT POL URY GNB TUN
+  этап 1: 24→21, блоков 13 ['split', 'rotor', 'sliders', 'comb', 'stairs', 'pendulums', 'drum', 'zigzag', 'twin_rings', 'bumpers', 'tunnels', 'windmills', 'glass'], Q-финиш 63.4 c, кадров 1977
+  этап 2: 21→19, блоков 11 ['comb', 'zigzag', 'sliders', 'split', 'trapdoors', 'ring_gate', 'pendulums', 'drum', 'twin_rings', 'rotor', 'pegs'], Q-финиш 63.0 c, кадров 1966
+  этап 3: 19→16, блоков 12 ['twin_rings', 'pushers', 'split', 'rotor', 'ring_gate', 'zigzag', 'pegs', 'tunnels', 'trapdoors', 'windmills', 'comb', 'glass'], Q-финиш 62.1 c, кадров 1938
 длительность ролика ≈ 4.1 мин
-готово: 7336 кадров за 335 с
-кадров 7336, 4.08 мин, рендер 336 с
-выжили: COM ZWE LVA MYS MMR DOM LTU MDV GUY DJI VNM CHE ISR ARM VEN DMA
-22:37:19 заезд 1/1 готов: 132 МБ, 337 с
-22:37:20 видео готово: 132 МБ, 4.1 мин, 337 с с начала; название: UK vs Vietnam vs Egypt ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #12
-22:37:32 Shorts готов: 26 с — UK ❤️❤️ vs Vietnam ❤️❤️❤️ vs Egypt ❤️❤️❤️ — Who Survives? #shorts
-22:37:32 длинное видео в этом слоте: нет (только Shorts)
-22:37:35 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'madeForKids': False, 'selfDeclaredMadeForKids': False}
+готово: 7405 кадров за 347 с
+кадров 7405, 4.11 мин, рендер 348 с
+выжили: URY NZL GNB TLS TUN MDA MLT NIC LBY CIV FJI NAM NRU POL ALB PRT
+06:36:49 заезд 1/1 готов: 134 МБ, 349 с
+06:36:49 видео готово: 134 МБ, 4.1 мин, 349 с с начала; название: Poland vs Bangladesh vs Iran… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #13
+06:37:02 Shorts готов: 26 с — Race 13/67: 8 of 24 lose a life 😱 Poland vs Bangladesh vs Iran #shorts
+06:37:02 длинное видео в этом слоте: нет (только Shorts)
+06:37:05 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
