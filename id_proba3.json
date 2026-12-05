@@ -1,0 +1,118 @@
+{
+ "_": "05.12.2026 i3: найден свободный индонезийский голос — grandhigh/Chatterbox-TTS-Indonesian (Apache-2.0; данные: Espeak-ID-5K MIT, FLEURS CC BY 4.0, ind_famal Apache-2.0). Сравнение с прежними способами на тех же 16 репликах 44-й.",
+ "build": "44b",
+ "lang": "id",
+ "lines": [
+  [
+   "1",
+   "Топа",
+   "Héi! Kalian dengar? Saljunya berderit!"
+  ],
+  [
+   "4",
+   "Рон",
+   "Krék-krék! Saljunya bernyanyi!"
+  ],
+  [
+   "8",
+   "Филя",
+   "Lihat, kepingan salju! Kecil sekali! Apa dia juga berderit?"
+  ],
+  [
+   "9",
+   "Барсик",
+   "Kenapa salju berderit? Itu teka-tekinya!"
+  ],
+  [
+   "10",
+   "Пик",
+   "Ayo kita cari tahu! Siapa punya tebakan?"
+  ],
+  [
+   "11",
+   "Пик",
+   "Menurut kalian, anak-anak, kenapa salju berderit?"
+  ],
+  [
+   "12",
+   "Рон",
+   "Aku tahu! Ada yang duduk di bawah salju! Dan mencicit!"
+  ],
+  [
+   "13",
+   "Топа",
+   "Atau kakiku yang berderit? Kakiku besar."
+  ],
+  [
+   "14",
+   "Филя",
+   "Atau kepingan saljunya patah? Tik, lalu berderit!"
+  ],
+  [
+   "15",
+   "Пик",
+   "Tiga tebakan! Kita coba satu per satu. Pertama, tebakan Ron!"
+  ],
+  [
+   "16",
+   "Рон",
+   "Gali, gali! Héi, siapa yang mencicit di situ? Keluar!"
+  ],
+  [
+   "18",
+   "Пик",
+   "Ron, cuma aku yang mencicit di sini! Dan aku tidak di bawah salju!"
+  ],
+  [
+   "24",
+   "Рон",
+   "Tidak ada siapa-siapa. Cuma salju dan salju."
+  ],
+  [
+   "25",
+   "Барсик",
+   "Satu tebakan gagal. Sekarang, kaki Topa!"
+  ],
+  [
+   "26",
+   "Топа",
+   "Kita coba di rumah! Di sana tidak ada salju."
+  ],
+  [
+   "28",
+   "Топа",
+   "Tap, tap! Dengar? Kakiku tidak berderit!"
+  ]
+ ],
+ "variants": {
+  "cbx_id3": {
+   "engine": "cbx_id",
+   "plain": true,
+   "cfg": 0.5,
+   "exag": 0.5,
+   "takes": 3,
+   "_": "Chatterbox-TTS-Indonesian, образец — его пример example1.wav, до 3 дублей"
+  },
+  "es_ipa": {
+   "engine": "kokoro_ipa",
+   "lang": "e",
+   "voice": "ef_dora",
+   "male": "em_alex",
+   "g2p": "id",
+   "_": "для сравнения (i1/i2)"
+  },
+  "kontrol_edge": {
+   "engine": "edge",
+   "voice": "id-ID-GadisNeural",
+   "male": "id-ID-ArdiNeural",
+   "_": "только мерка"
+  }
+ },
+ "natref": {
+  "Барсик": 1.08,
+  "Рон": 0.97,
+  "Пик": 1.25,
+  "Топа": 1.0,
+  "Филя": 1.0
+ }
+}

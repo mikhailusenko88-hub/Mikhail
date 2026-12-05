@@ -247,6 +247,8 @@ def source(text, spec):
     if spec.get("plain"):      # 04.12: снять знаки ударения/качества гласных (é) для голосов, читающих текст
         import tl_g2p
         text = tl_g2p.plain(text)
+    if spec["engine"] == "cbx_id":
+        return cbx_id(text, spec.get("ref"), spec.get("speed", 1.0), spec.get("cfg", 0.5), spec.get("exag", 0.5))
     if spec["engine"] == "kokoro_ipa":
         return kokoro_ipa(text, spec["lang"], spec["voice"], spec.get("speed", 1.0), spec.get("g2p", "tl"))
     if spec["engine"] == "kokoro":
@@ -351,6 +353,37 @@ def mtl(text, lang, ref, speed=1.0, cfg=0.5, exag=0.5):
         kw["audio_prompt_path"] = ref
     w = call_kw(_mtl.generate, **kw)
     a = resample(to_np(w), _mtl.sr)
+    return tempo(a, speed) if abs(speed - 1.0) > 0.01 else a
+
+
+# ---------- Chatterbox по-индонезийски (05.12.2026) ----------
+# grandhigh/Chatterbox-TTS-Indonesian — Apache-2.0; дообучен на SuaraGabungan-ID: Espeak-ID-5K (MIT), FLEURS (Google, CC BY 4.0),
+# ind_famal (Apache-2.0). Это английский ChatterboxTTS, у которого заменена часть T3 (t3_cfg.safetensors).
+# В описании ролика — строка указания: «Indonesian voice: Chatterbox-TTS-Indonesian (Apache-2.0); data incl. FLEURS (Google, CC BY 4.0)».
+_cbxid = None
+CBXID_REF = None
+
+
+def cbx_id(text, ref=None, speed=1.0, cfg=0.5, exag=0.5, temp=0.8):
+    global _cbxid, CBXID_REF
+    from chatterbox.tts import ChatterboxTTS
+    if _cbxid is None:
+        from huggingface_hub import hf_hub_download
+        from safetensors.torch import load_file
+        _cbxid = call_kw(ChatterboxTTS.from_pretrained, device="cpu")
+        sd = load_file(hf_hub_download("grandhigh/Chatterbox-TTS-Indonesian", "t3_cfg.safetensors"), device="cpu")
+        res = _cbxid.t3.load_state_dict(sd, strict=False)
+        log("Chatterbox-ID загружен; нет ключей", len(res.missing_keys), "лишних", len(res.unexpected_keys))
+        try:   # образец голоса — пример самой модели (её собственный индонезийский голос)
+            CBXID_REF = hf_hub_download("grandhigh/Chatterbox-TTS-Indonesian", "example1.wav")
+        except Exception:
+            traceback.print_exc()
+    kw = dict(text=text, exaggeration=exag, cfg_weight=cfg, temperature=temp)
+    r = ref or CBXID_REF
+    if r:
+        kw["audio_prompt_path"] = r
+    w = call_kw(_cbxid.generate, **kw)
+    a = resample(to_np(w), _cbxid.sr)
     return tempo(a, speed) if abs(speed - 1.0) > 0.01 else a
 
 

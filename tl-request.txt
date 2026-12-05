@@ -1,2 +1,2 @@
-# 04.12.2026 23:05 — индонезийский i2: лучшее на героях
-i2 cfg=id_proba.json
+# 05.12.2026 11:05 — индонезийский i3: Chatterbox-TTS-Indonesian
+i3 cfg=id_proba3.json
