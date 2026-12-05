@@ -83,6 +83,24 @@
    "exag": 0.5
   },
   "id": {
+   "engine": "cbx_id",
+   "plain": true,
+   "cfg": 0.5,
+   "exag": 0.5,
+   "alts": [
+    {},
+    {},
+    {},
+    {
+     "engine": "kokoro_ipa",
+     "lang": "e",
+     "voice": "ef_dora",
+     "g2p": "id"
+    }
+   ],
+   "_": "05.12.2026: свободный индонезийский голос grandhigh/Chatterbox-TTS-Indonesian (Apache-2.0; данные Espeak-ID-5K MIT, FLEURS CC BY 4.0, ind_famal Apache-2.0); образец — его example1.wav. Проба i3 (16 реплик 44-й): источник понято 96,3 %, «это индонезийский» 0,996, UTMOS 3,96; на героях 87,3 % (буквы 97,2), «это id» 0,89. Попытки 1–3 — он, 4-я — запасной испанский Kokoro по нашим правилам. Прежний способ (04.12) — src.id_ipa"
+  },
+  "id_ipa": {
    "engine": "kokoro_ipa",
    "lang": "e",
    "voice": "ef_dora",
@@ -101,8 +119,7 @@
      "exag": 0.5,
      "plain": true
     }
-   ],
-   "_": "04.12.2026 (Михаил «делай индонезийский», «да» на всю серию): свободного индонезийского голоса нет — попытки по очереди: Kokoro испанским голосом по нашим правилам чтения (tl_g2p.g2p_id), Kokoro итальянским, Chatterbox Multilingual малайским; из разборчивых на герое — самый естественный. Проба i2: понято 91 %, по буквам 97,7 %"
+   ]
   }
  },
  "len_k_lang": {
@@ -137,27 +154,6 @@
     "tr": {
      "engine": "canora",
      "voice": "emre"
-    },
-    "id": {
-     "engine": "kokoro_ipa",
-     "lang": "e",
-     "voice": "em_alex",
-     "g2p": "id",
-     "alts": [
-      {},
-      {
-       "lang": "i",
-       "voice": "im_nicola"
-      },
-      {
-       "engine": "mtl",
-       "lang": "ms",
-       "ref_default": true,
-       "cfg": 0.5,
-       "exag": 0.5,
-       "plain": true
-      }
-     ]
     }
    }
   },
@@ -342,23 +338,23 @@
   },
   "id": {
    "Барсик": [
-    "ef_dora",
+    "cbx",
     1.08
    ],
    "Рон": [
-    "ef_dora",
+    "cbx",
     0.97
    ],
    "Пик": [
-    "ef_dora",
+    "cbx",
     1.25
    ],
    "Филя": [
-    "ef_dora",
+    "cbx",
     1.0
    ],
    "Топа": [
-    "em_alex",
+    "cbx",
     1.0
    ]
   }
