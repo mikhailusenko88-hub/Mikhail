@@ -1,3 +1,7 @@
-# 2026-12-03 21:40 МСК — время выкладки: первый сбор детских каналов (kids.txt)
-kids
-@cartoon_friend3
+# 2026-12-05 15:35 МСК — как пишут детские мультики в Индонезии (для индонезийских названий и описаний Барсика)
+scan:search:kartun anak @ID
+scan:search-views:kartun anak @ID
+scan:search:kartun kucing @ID
+scan:search:film kartun anak bahasa indonesia @ID
+scan:search:kartun edukasi anak @ID
+scan:hashtag:kartunanak @ID
