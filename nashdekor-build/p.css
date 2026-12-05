@@ -188,3 +188,7 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 main h2[id]{scroll-margin-top:130px}
 /* телефон: «Цена и заказ» под выбором цвета (p.js переносит блок, 30.11.2026) */
 @media (max-width:860px){.ptop .colors+.buy{margin-top:18px}}
+/* конец статьи: канал и «переслать» (05.12.2026) */
+.art-chan{margin-top:30px;padding:16px 20px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px}
+.art-chan p{margin:0;font-size:16px;line-height:1.5}
+.art-chan p+p{margin-top:8px}

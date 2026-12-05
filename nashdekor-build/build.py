@@ -791,6 +791,20 @@ def fill_article(body):
         ROOT, esc(m.group(1)), esc(m.group(2) or "фото"), ("<figcaption>%s</figcaption>" % esc(m.group(2))) if m.group(2) else ""), body)
     return body
 
+# Конец статьи: канал и «переслать тому, кто делает ремонт» (05.12.2026; Михаил 03.12 — работать на рост подписчиков канала, «да» 05.12).
+# Ссылки «поделиться» — по документации: Telegram https://t.me/share/url?url={url}&text={text} (оба значения URL-encoded,
+# core.telegram.org/widgets/share), ВКонтакте https://vk.com/share.php?url= (dev.vk.ru/widgets/share). Клики по каналу считает p.js (data-channel, data-tgchannel).
+def art_share(a):
+    u = quote(art_url(a), safe=""); t = quote(a["title"], safe="")
+    chan = " · ".join(x for x in (
+        ('<a href="%s" target="_blank" rel="noopener" data-tgchannel>Telegram</a>' % esc(SHOP["tgchannel"])) if SHOP.get("tgchannel") else "",
+        ('<a href="%s" target="_blank" rel="noopener" data-channel>MAX</a>' % esc(SHOP["channel"])) if SHOP.get("channel") else "") if x)
+    return ('<aside class="art-chan">' +
+            (('<p><b>Новые статьи и подборки — 2–3 раза в неделю в нашем канале:</b> %s</p>' % chan) if chan else "") +
+            '<p>Пригодилось? Перешлите тому, кто делает ремонт: '
+            '<a href="https://t.me/share/url?url=%s&amp;text=%s" target="_blank" rel="noopener">в Telegram</a> · '
+            '<a href="https://vk.com/share.php?url=%s" target="_blank" rel="noopener">во ВКонтакте</a></p></aside>' % (u, t, u))
+
 def article_page(a, others):
     url = art_url(a); first_img = re.search(r"\{img:([^|}]+)", a["body"]); ph = photo(first_img.group(1)) if first_img else ""
     first_pic = re.search(r"\{pic:([^|}]+)", a["body"])
@@ -807,7 +821,7 @@ def article_page(a, others):
     body = (header(ROOT) + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<article class="article"><h1>%s</h1><p class="lead">%s</p><p class="meta">Наш декор · %s</p>%s'
             '<p class="shipline">Отправляем в Москву и любой регион транспортной компанией — <a href="%sdostavka/">как устроена доставка</a>. Самовывоз в Санкт-Петербурге бесплатно.</p>'
-            '<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]), fill_article(a["body"]), ROOT, more) +
+            '%s<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]), fill_article(a["body"]), ROOT, art_share(a), more) +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(a["title"] + " | Наш декор", a["description"], url, og_img, extra, ROOT) + body
