@@ -1,19 +1,56 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/f261da47-07a5-4f80-8d6b-e49b4b94f576
+URL: https://legenda-comfort.ru/
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx
-Date: Fri, 04 Dec 2026 06:34:39 GMT
-Content-Type: application/json
-Content-Length: 67
+Date: Sat, 05 Dec 2026 05:54:14 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
 Connection: close
-Cache-Control: no-store
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Cache-Control: no-cache, must-revalidate
 X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Content-Language: ru
+X-Frame-Options: SAMEORIGIN
+Permissions-Policy: interest-cohort=()
+Link: </front>; rel="canonical",</node/56>; rel="shortlink"
+Strict-Transport-Security: max-age=63072000
+X-Content-Type-Options: nosniff
 
-{"error":"","sent_at":"2026-12-04T09:34:04+03:00","status":"sent"}
+Управляющая компания «ЛЕГЕНДА КОМФОРТ» | «УК «ЛЕГЕНДА КОМФОРТ» 
+ Платные услуги 
+ Оплата 
+ Личный кабинет 
+ О компании 
+ Объекты 
+ Платные услуги 
+ Гарантийные случаи 
+ Оплата 
+ Личный кабинет 
+ LEGENDA
+ Управляющая компания
+«ЛЕГЕНДА КОМФОРТ»
+ Объекты Личный кабинет 
+ Контактная информация
+ 8 (800) 777-77-04 
+ info@legenda-comfort.ru 
+ legenda_comfort
 
 ССЫЛКИ:
+/front
+/node/56
+/objects
+/sites/default/files/favicon.ico
+/sites/default/files/favicon/apple-touch-icon.png
+/sites/default/files/favicon/favicon.svg
+/sites/default/files/manifest.webmanifest
+https://legenda-dom.ru/
+https://lk.legenda-comfort.ru/
+https://t.me/legenda_comfort
+https://www.legenda-comfort.ru/about-us
+https://www.legenda-comfort.ru/objects
+https://www.legenda-comfort.ru/pay
+https://www.legenda-comfort.ru/services
+https://www.legenda-comfort.ru/sites/default/files/favicon-512.png
+https://www.legenda-comfort.ru/warranty
+mailto:info@legenda-comfort.ru
+tel:8007777704
