@@ -1,2 +1,7 @@
-# 03.12.2026 15:05 МСК — банк роликов «Почему так?» (тексты) для пробы Qwen целыми роликами
-http://flagball-arena.duckdns.org:8080/albina/bank.json
+# 2026-12-05 15:45 — подсказки поиска YouTube в Индонезии (как ищут мультики)
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=kartun&f=s_kartun.json
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=kartun%20anak&f=s_kartun20anak.json
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=kartun%20kucing&f=s_kartun20kucing.json
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=film%20kartun&f=s_film20kartun.json
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=kartun%20anak%20bahasa&f=s_kartun20anak20bahasa.json
+https://suggestqueries-clients6.youtube.com/complete/search?client=firefox&ds=yt&gl=id&hl=id&q=cerita%20anak&f=s_cerita20anak.json
