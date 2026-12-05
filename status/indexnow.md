@@ -1,3 +1,24 @@
+# IndexNow — 2026-12-05 07:51 UTC, коммит 5c76f22
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (11) из 19 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/stati/duropolimer-chto-eto/
+  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+  https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
+  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
+  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
+  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
+  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
+  https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+  https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-04 13:37 UTC, коммит 029d436
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (64) из 68 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -446,32 +467,6 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 133 изменённых файлов; без изменений по сути (только ?v=): 126
   https://nashdekor.ru/oferta.html
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-11-19 11:27 UTC, коммит 47001f0
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (130) из 133 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/
-  https://nashdekor.ru/catalog/karnizy/
-  https://nashdekor.ru/catalog/moldingi/
-  https://nashdekor.ru/catalog/paneli-pod-derevo/
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/catalog/ugolki/
-  https://nashdekor.ru/consent.html
-  https://nashdekor.ru/dostavka/
-  https://nashdekor.ru/korzina/
-  https://nashdekor.ru/oferta.html
-  https://nashdekor.ru/oplata/
-  https://nashdekor.ru/p/2-10/
-  … и ещё 115
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
