@@ -1,42 +1,19 @@
-ВЫЛОЖЕНО 2026-12-05 слот 2: mass_map №4 https://youtube.com/shorts/bJ_o-UEpyfU, за 68 с
+ТЕСТ ОК: переписка №1 uz_oyi готова (не выложена)
 
 {
- "title": "1000 ta shar xaritada! Margʻilon, Termiz… Qaysi shahar yutadi? Какой город победит? №4 #shorts",
- "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Samarqand, Shahrisabz, Namangan, Guliston, Margʻilon, Termiz, Qarshi, Buxoro, Jizzax, Fargʻona\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "Oyijon: «Sen qachon uylanasan?» 😂 Yozishma · Переписка с мамой #shorts",
+ "description": "Oyijon bilan yozishma 🙂\n\n— Bolam, yaxshimisan?\n— Yaxshi, oyi. Oʻzingiz-chi?\n— Men ham yaxshi. Qoʻshnining oʻgʻli uylandi\n— Tabriklayman 🙂\n— Sen qachon?\n— Oyi, men hali 25 yoshdaman\n— Dadang 25 yoshida ikki farzandli edi 👀\n\nПереписка (перевод):\n— Сынок, как ты?\n— Хорошо, мам. А вы?\n— Тоже хорошо. Соседский сын женился\n— Поздравляю\n— А ты когда?\n— Мам, мне всего 25\n— Твой папа в 25 уже двоих детей имел 👀\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n\n#yozishma #ozbekiston #uzbekistan #kulgili #prikol #переписка #shorts",
  "tags": [
-  "oʻzbekiston",
+  "yozishma",
+  "ozbekcha",
+  "kulgili",
+  "prikol",
+  "переписка",
   "uzbekistan",
-  "узбекистан",
-  "poyga",
-  "sharchalar poygasi",
-  "гонка шариков",
-  "marble race",
-  "1000 ta shar",
-  "1000 шариков",
-  "oʻzbekiston xaritasi",
-  "карта узбекистана",
-  "qaysi shahar yutadi",
-  "какой город победит",
-  "1000 marbles",
-  "Samarqand",
-  "Shahrisabz",
-  "Namangan",
-  "Guliston"
+  "shorts"
  ]
 }
 
 --- журнал (время Ташкента) ---
-15:39:12 режим publish, событие workflow_dispatch
-15:39:12 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-15:39:18 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-15:39:20 «1000 ta shar» (map) №4: Samarqand, Shahrisabz, Namangan, Guliston, Margʻilon, Termiz, Qarshi, Buxoro, Jizzax, Fargʻona
-15:39:59 «1000 шарик»: действие 16.6 с, ролик 21.1 с; в кубке 558; победа Termiz 64
-15:39:59 кадр 0 / 634
-15:40:02 кадр 150 / 634
-15:40:06 кадр 300 / 634
-15:40:09 кадр 450 / 634
-15:40:14 кадр 600 / 634
-15:40:16 ролик готов: 21 с, 12 МБ, сборка 65 с; победил Termiz, топ-3: Termiz, Samarqand, Jizzax, в кубке 558
-15:40:18 YouTube: https://youtube.com/shorts/bJ_o-UEpyfU
-15:40:19 в плейлисте
-15:40:19 статус: public uploaded
+16:16:05 режим test, событие push
+16:16:05 переписка №1: uz_oyi (chat/uz_oyi.mp4, 4.9 МБ)
