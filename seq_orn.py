@@ -81,7 +81,8 @@ d["pos"] = pos.astype(np.float16)
 pos_c = os.path.join(tmp, "pos_c.npz")
 np.savez_compressed(pos_c, **d)
 sfx_p = os.path.join(tmp, "sfx.wav")
-subprocess.run(["python3", os.path.join(HERE, "sound3d.py"), pos_c, sfx_p, f"{(S + 0.01) / FPS:.4f}", f"{T_FWD:.4f}"], check=True)
+subprocess.run(["python3", os.path.join(HERE, "sound3d.py"), pos_c, sfx_p, f"{(S + 0.01) / FPS:.4f}", f"{T_FWD:.4f}"], check=True,
+               env=dict(os.environ, GTS="1", TH=KV.get("th", "0.2")))
 
 
 def read(p):
@@ -145,8 +146,11 @@ for k, fi in enumerate(FIMP):
 
 # ---------------------------------------------------------------- шкатулка вперёд: нота точно на удар
 mus_p = os.path.join(tmp, "mus.wav")
-st = (FIMP[0] - S) / FPS
-land = (FIMP[-1] - S) / FPS
+BEATS = [float(v) for v in KV.get("beats", "0,1,2,4,5,6,8,9,10,11.5,12").split(",")]
+k_, b_ = np.polyfit(BEATS, FIMP, 1)                             # ровная сетка нот, ближайшая ко всем касаниям (шары падают на кучу — касание раньше)
+print("ноты против касаний, кадры:", [round(b_ + k_ * bt - fi, 2) for bt, fi in zip(BEATS, FIMP)])
+st = (b_ - S) / FPS
+land = (b_ + 12 * k_ - S) / FPS
 subprocess.run(["python3", os.path.join(HERE, "music_xmas.py"), mus_p, f"{T_REW0 + 0.9:.3f}", f"{land:.4f}", f"{st:.4f}"], check=True)
 mf = read(mus_p)
 MUS[:min(n, len(mf))] += mf[:n]
