@@ -287,6 +287,40 @@ def fetch_clips(qs, n, work, rnd, log=print, must=None, bad=None, also=None):
     return out
 
 
+
+def has_clips(script, log=print):
+    """Есть ли для темы подходящие клипы (2 и больше или один от 10 с) — только поиск, без скачивания."""
+    if media(script).get("live") is False:
+        return False
+    qs = queries(script)
+    if not qs:
+        return False
+    must, bad = rules(script)
+    c = choose(qs, must, bad, random.Random(0), log=lambda m: None, also=also_words(script))
+    return len(c) >= 2 or (len(c) == 1 and c[0].get("duration", 0) >= 10)
+
+
+def live_first(fresh, fmt, cfg, log=print, max_check=6):
+    """H49b (05.12.2026, Михаил: «2 из 3 с картинками»): в часы живых кадров первой ставим тему, для которой
+    кадры есть. Тема без кадров не пропадает — выйдет в ближайший слот со значком (11:00).
+    Любая ошибка (нет ключа, сайт не ответил) — порядок прежний."""
+    if not want(cfg) or os.environ.get("LIVE_FIRST_OFF") == "1":
+        return fresh
+    cands = [s for s in fresh if fmt is None or s.get("format") == fmt][:max_check]
+    for k, s in enumerate(cands):
+        try:
+            ok = has_clips(s)
+        except Exception as e:  # noqa: BLE001
+            log(f"живые кадры: проверка темы не вышла ({e}) — порядок прежний")
+            return fresh
+        if ok:
+            if k:
+                log(f"живые кадры: «{cands[0].get('title')}» без подходящих кадров — беру «{s.get('title')}», "
+                    "та выйдет со значком в 11:00")
+            return [s] + [x for x in fresh if x is not s]
+    log(f"живые кадры: у ближайших {len(cands)} тем кадров нет — будет значок")
+    return fresh
+
 # ---------- подписи ----------
 
 def _text_block(d, text, size, cx, cy, fill, max_w, stroke=7, gap=22):
@@ -495,6 +529,7 @@ def _load_env():
 def preview(n=7):
     """Какие клипы бот возьмёт для ближайших n роликов с живыми кадрами — без сборки и выкладки."""
     _load_env()
+    os.environ["LIVE_FIRST_OFF"] = "1"        # в просмотре — порядок банка как есть (без сотни запросов к Pixabay)
     cfg = json.loads((mv.BASE / "config.json").read_text(encoding="utf-8"))
     st = json.loads((mv.BASE / "state.json").read_text(encoding="utf-8"))
     hours = cfg.get("live_hours") or [15]
@@ -526,7 +561,7 @@ def preview(n=7):
                 print(f"   ошибка поиска: {e}")
                 c = []
             if not c:
-                print("   подходящих клипов нет — будет значок")
+                print("   подходящих клипов нет — бот возьмёт другую тему с кадрами (H49b), эта уйдёт в 11:00")
             for v in c[:4]:
                 t = ", ".join([x.strip() for x in (v.get("tags") or "").split(",")][:4])
                 print(f"   ✓ {v['id'][2:]}: {t}")

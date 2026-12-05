@@ -11,6 +11,7 @@
 #   ключ Pixabay (цифры-дефис-буквы, pixabay.com/api/docs после входа) → PIXABAY_API_KEY; любой другой → PEXELS_API_KEY.
 # Вернуть как было:  ... | RAW=$RAW bash -s -- --back 2>&1
 # --hours 15,19 — живые кадры в этих часах МСК (02.12.2026 Михаил: «2 из 3 переведем»); без флага — как было.
+# 05.12.2026 (H49b): в часы живых кадров бот сам берёт тему, для которой кадры есть; тема без кадров уходит в 11:00 (значок).
 # 02.12.2026: точный подбор кадров — live_media.json (запросы, проверка тегов клипа, темы только со значком);
 #   --restart — начать опыт заново: 7 роликов 15:00 с ближайшего (прежние 4 шли с неточными кадрами).
 #   В конце — какие клипы бот возьмёт для ближайших роликов (теги и ссылки), без сборки и выкладки.
@@ -141,6 +142,29 @@ ins = (f"    {mark}: в часы live_hours — фон из настоящих �
 s = s[:m[0].end()] + ins + s[m[0].end():]
 open("make_video.py", "w", encoding="utf-8").write(s)
 print("   код: вставка сделана")
+PY
+"$PY" - <<'PY' || restore "не получилось вставить выбор темы для живых кадров в make_video.py"
+# H49b (05.12.2026): в часы живых кадров бот берёт тему, для которой кадры есть; тема без кадров — в 11:00 со значком
+import re, sys
+mark = "# --- живые кадры (H49b)"
+s = open("make_video.py", encoding="utf-8").read()
+if mark in s:
+    print("   выбор темы: вставка уже есть")
+    sys.exit(0)
+m = list(re.finditer(r"^    if formats:\n        want = formats\[n_done % len\(formats\)\]\n", s, re.M))
+if len(m) != 1 or "def bank_script" not in s[:m[0].start()]:
+    print("   ⚠ выбор темы: не нашёл места в bank_script — живые кадры будут как раньше (без подбора темы)")
+    sys.exit(0)
+ins = (f"    {mark}: в часы живых кадров — тема, для которой кадры есть ---\n"
+       "    if (cfg or {}).get(\"live_hours\"):\n"
+       "        try:\n"
+       "            import live as _live\n"
+       "            fresh = _live.live_first(fresh, formats[n_done % len(formats)] if formats else None, cfg)\n"
+       "        except Exception as _e:  # noqa: BLE001\n"
+       "            print(f\"живые кадры: выбор темы не вышел ({_e})\")\n")
+s = s[:m[0].start()] + ins + s[m[0].start():]
+open("make_video.py", "w", encoding="utf-8").write(s)
+print("   выбор темы: вставка сделана (в 15:00 и 19:00 — тема, для которой есть кадры)")
 PY
 "$PY" -m py_compile make_video.py live.py || restore "ошибка в коде после вставки"
 "$PY" - "$NDAYS" "$RESTART" "$HOURS" <<'PY' || restore "не получилось поправить config.json"
