@@ -208,7 +208,7 @@ elif N == '49':   # «у вещи»: синий зимний вечер, лун�
     HX, HY = .63, .52; glow(cv, HX, HY, .34, col=(255, 150, 70), a=190)
     HON = os.path.join(el, 'v_honey_GLAVNOE.png') if os.path.exists(os.path.join(el, 'v_honey_GLAVNOE.png')) else os.path.join(el, 'v_honey.png')
     obj = A.layer(); paste_h(obj, HON, .46, HX, .73, rot=-6, bri=1.04, sat=1.30)
-    items = [dict(name='Топа', im=spr('Топа', 'right_cheer_0_9'), cx=.24, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.88, rot=3, ff=.5),
+    items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.24, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.88, rot=3, ff=.5),
              dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.90, bottom=.80, h=.44, dx=.04, dy=.04, minh=.84, rot=-2)]
     order = ['OBJ', 'Рон', 'Топа']; SPX = (HX, HY - .14); rim = (255, 200, 140); rk = .55
     if os.environ.get('V6_ALT'):   # запасная схема: вместо Рона — звенящий будильник справа (догадка Рона «нет будильника»)
