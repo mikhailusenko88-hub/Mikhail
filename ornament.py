@@ -603,9 +603,9 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0):
             home = Vector(o.location)
             o.location = home + park
             o.keyframe_insert("location", frame=1)
-            o.keyframe_insert("location", frame=max(1, fr - 2))
-            o.location = home
-            o.keyframe_insert("location", frame=max(2, fr - 1))
+            o.keyframe_insert("location", frame=max(1, fr - 5))
+            o.location = home                        # на место — за 4 кадра до отпуска: последние шаги «анимированного» тела без движения,
+            o.keyframe_insert("location", frame=max(2, fr - 4))   # иначе Blender отдаёт ему скорость прыжка со стоянки (улетал на 3,6 м за кадр)
             for fc in o.animation_data.action.fcurves:
                 for kp in fc.keyframe_points:
                     kp.interpolation = "CONSTANT"
