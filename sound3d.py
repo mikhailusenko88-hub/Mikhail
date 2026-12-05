@@ -41,10 +41,13 @@ L = np.zeros(n); R = np.zeros(n)
 
 vel = np.diff(pos, axis=0) * FPS                      # скорость между кадрами
 dv = np.diff(vel, axis=0)                             # изменение скорости
-dv[..., 2] += 9.81 / FPS                              # убрать вклад тяжести
+# убрать вклад тяжести; GTS=1 — с учётом замедления (ts из pos.npz): у замедленного ролика тяжесть за кадр в ts² раз меньше,
+# иначе лежащие осколки давали «удар» 0,33 м/с почти на пороге и куча из сотен осколков непрерывно трещала
+_ts = float(d["ts"]) if (os.environ.get("GTS") == "1" and "ts" in d.files) else 1.0
+dv[..., 2] += 9.81 * _ts * _ts / FPS
 J = np.linalg.norm(dv, axis=2)                        # «удар» в кадре f+1
 P = pos[2:]                                           # где был шар в момент удара
-TH = 0.35                                             # порог удара, м/с
+TH = float(os.environ.get("TH", "0.35"))              # порог удара, м/с
 
 
 def modal(freqs, amps, taus, vel, dur=0.12):
