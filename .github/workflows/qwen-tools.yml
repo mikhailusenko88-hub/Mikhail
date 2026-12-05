@@ -1,0 +1,76 @@
+name: pochemu-qwen-tools
+# Инструменты живого голоса (qwen/qwen_tools.py): «scan» — баллы ударных слогов всех фраз живого голоса против нынешнего,
+# «proba» — дубли одной фразы разными способами (qwen/proba.json) на выбор Михаилу. Итог — ветка pochemu-qwen-tools.
+# Запуск: request-qtools.txt — «mode=scan shards=10» или «mode=proba».
+on:
+  push:
+    branches: [pochemu-albina]
+    paths: ['request-qtools.txt']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.p.outputs.mode }}
+      shards: ${{ steps.p.outputs.shards }}
+      tag: ${{ steps.p.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          M=$(grep -oP '^mode=\K\w+' request-qtools.txt); K=$(grep -oP 'shards=\K\d+' request-qtools.txt || echo 1)
+          [ "$M" = proba ] && K=1
+          echo "mode=$M" >> $GITHUB_OUTPUT
+          echo "shards=$(python3 -c "import json;print(json.dumps(list(range($K))))")" >> $GITHUB_OUTPUT
+          echo "tag=$(date -u +%m%d-%H%M)-$M" >> $GITHUB_OUTPUT
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/pip, key: pochemu-qwen-pip-v1}
+      - name: Окружение
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng sox >/dev/null
+          if [ "${{ needs.plan.outputs.mode }}" = proba ]; then
+            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            pip install -q soundfile numpy
+            pip install -q qwen-tts || pip install -q git+https://github.com/QwenLM/Qwen3-TTS.git
+          fi
+          python -m venv /opt/chk
+          /opt/chk/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /opt/chk/bin/pip install -q numpy soundfile transformers phonemizer praat-parselmouth ruaccent matplotlib faster-whisper speechbrain
+      - name: Озвучка (ветка pochemu-albina-voice)
+        run: mkdir voice && git fetch -q --depth 1 origin pochemu-albina-voice && git --work-tree=voice checkout FETCH_HEAD -- . && git reset -q
+      - name: Работа
+        env:
+          QWEN_CHK_PY: /opt/chk/bin/python
+        run: |
+          mkdir -p res
+          if [ "${{ needs.plan.outputs.mode }}" = scan ]; then
+            python qwen/qwen_tools.py scan voice ${{ matrix.shard }}/${{ strategy.job-total }} res/scan_${{ matrix.shard }}.json
+          else
+            python qwen/qwen_tools.py proba qwen/proba.json voice res/proba
+            rm -rf res/proba/work res/scan_* 2>/dev/null || true
+          fi
+      - name: В ветку pochemu-qwen-tools
+        run: |
+          T=${{ needs.plan.outputs.tag }}
+          mkdir -p /tmp/out/$T && cp -r res/* /tmp/out/$T/ && find /tmp/out -name work -type d -prune -exec rm -rf {} +
+          cd /tmp/out && git init -q -b pochemu-qwen-tools && git config user.name albina-farm && git config user.email albina-farm@users.noreply.github.com
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin pochemu-qwen-tools 2>/dev/null && git reset -q FETCH_HEAD 2>/dev/null || true
+            git add "$T" && git commit -qm "qwen tools $T ${{ matrix.shard }}" || true
+            git push -q origin HEAD:pochemu-qwen-tools && break
+            sleep $((RANDOM % 10 + 3))
+          done
