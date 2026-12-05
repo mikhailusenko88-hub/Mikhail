@@ -2,7 +2,7 @@
 /* Грязь, вид сбоку — рисование и управление, версия 2. Мир рисует объёмный вид Hook Truck (r3d.js); здесь — гараж-конструктор, свой грузовик
    (каждая деталь видна), живая грязь (колея остаётся), вода с вешками, указатели, брызги и дым, кнопки. Правая рука — газ и назад, левая — остальное. */
 (function () {
-  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '6.14';
+  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '6.15';
   const cv = document.getElementById('c'), ctx = cv.getContext('2d'), glc = document.getElementById('gl');
   // языки: русский и английский здесь, ещё восемь — в i18n.js (es, pt, tr, de, fr, it, pl, id); чего нет в переводе — берётся из английского
   const TX = { ru: {
@@ -645,7 +645,7 @@
     else if (id === 'lg-' || id === 'lg+') { nlogs = Math.min(capNow(), Math.max(minOf(sel), nlogs + (id === 'lg+' ? 1 : -1))); newSim(); sfx('click', 0.7); }
     else if (id === 'lg=') { nlogs = capNow(); newSim(); sfx('click', 0.8, 1.15); }
     else if (id === 'tow') tow(false);
-    else if (id === 'nextc') { const c0 = M.CONTRACTS[cur], nb = M.CONTRACTS.findIndex((q, j) => q.big && unlocked(j) && !(save.stars[q.id] > 0)), nx = !c0.big && M.CONTRACTS[cur + 1] && !M.CONTRACTS[cur + 1].big ? cur + 1 : nb; toMenu(); if (nx >= 0 && M.CONTRACTS[nx] && unlocked(nx)) { sel = nx; reg = Math.max(0, M.REGIONS.findIndex((r) => nx >= r.from && nx < r.from + r.n)); nlogs = defLoad(nx); newSim(); } sfx('click'); } // сразу карточка следующего заказа: меню и гараж новичку не нужны
+    else if (id === 'nextc' && M.CONTRACTS[cur]) { const c0 = M.CONTRACTS[cur], nb = M.CONTRACTS.findIndex((q, j) => q.big && unlocked(j) && !(save.stars[q.id] > 0)), nx = !c0.big && M.CONTRACTS[cur + 1] && !M.CONTRACTS[cur + 1].big ? cur + 1 : nb; toMenu(); if (nx >= 0 && M.CONTRACTS[nx] && unlocked(nx)) { sel = nx; reg = Math.max(0, M.REGIONS.findIndex((r) => nx >= r.from && nx < r.from + r.n)); nlogs = defLoad(nx); newSim(); } sfx('click'); } // сразу карточка следующего заказа: меню и гараж новичку не нужны; второе нажатие двойного щелчка приходит уже из меню (cur = -1) — его пропускаем (27.11: ошибка «reading 'big'»)
     else if (id === 'rescue') { if (mode === 'play') { if (S.state === 'dead') S.respawn(); else S.rescue(); } } else if (id === 'retry') { if (S.state === 'dead') S.respawn(); } else if (id === 'mute') muted = !muted;
     else if (id[0] === 'p') { const [, k, v] = id.split(':'); setPart(k, +v); } else if (id.slice(0, 4) === 'tab:') { tab = +id.slice(4); sfx('click', 0.7); } else if (TOG.includes(id)) flip(id); else return false;
     return true;
