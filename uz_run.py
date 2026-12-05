@@ -47,14 +47,19 @@ MASS_ON = True
 MASS_SLOTS = {0: "cars", 1: "cars", 2: "cities", 3: "cars"}
 # H55 (02.12.2026, Михаил: «всё делай»): «1000 ta shar» с 24.11 приелся — «просмотрено» 37–40% → 24–31%, 1.12 без ленты.
 # 1) В слоте 2 (13:36 МСК) вместо городов — «Xarita»: шарики наполняют стеклянную карту Узбекистана, на карте метки
-#    городов-участников. 5 дней, потом снова города. Проверка 08.12: «просмотрено» ≥ 35% и ≥ 600 за 24 ч (города ~300–400).
+#    городов-участников. 5 дней, потом снова города. Цель к 08.12: досмотр выше трети и больше 600 за сутки (города ~300–400 по RSS).
 MAP_FROM, MAP_UNTIL = dt.date(2026, 12, 2), dt.date(2026, 12, 6)
 # 2) Машин больше: к 20 основным — весь запас из uz_places.CAR_POOL (Sonata, Camry, Moskvich, Volga, Zeekr…);
 #    из «больших» (Cobalt, Gentra, Nexia) в заезде одна, в названии — новые и редкие, а не всё время одни и те же.
+# H58 (05.12.2026, Михаил: «давай попробуем… туда какую-нибудь переписку на узбекском добавить»): в слоте 3
+#    (20:00 Ташкента ≈ 18:00 МСК) с 05 по 10.12 — переписка на узбекском вместо машин (самый слабый вид канала).
+#    Ролики собраны заранее: chat/*.mp4, очередь chat/queue.json (uz_chats.py). Кончились — слот снова машины.
+#    Проверка 11.12: просмотры и «просмотрено» переписок против машин и «Xarita». Откат: CHAT_UNTIL = CHAT_FROM - 1 день.
+CHAT_FROM, CHAT_UNTIL, CHAT_SLOT = dt.date(2026, 12, 5), dt.date(2026, 12, 10), 3
 MASS_BIG = {"cars": ["Cobalt", "Gentra", "Nexia"], "cities": ["Toshkent", "Samarqand"], "map": ["Toshkent", "Samarqand"]}
 MASS_BIG_N = 1
 PLAYLIST.update({"mass_cars": "1000 ta shar · Qaysi mashina yutadi?", "mass_cities": "1000 ta shar · Qaysi shahar yutadi?",
-                 "mass_map": "1000 ta shar · Oʻzbekiston xaritasi"})
+                 "mass_map": "1000 ta shar · Oʻzbekiston xaritasi", "chat": "Yozishmalar · Переписки"})
 MASS_TXT = {
     "cars": {"q": "Qaysi mashina yutadi? Какая машина победит?",
              "desc": ("1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n"
@@ -389,6 +394,43 @@ def run_mass(d, slot, theme, mode, yt, state, t0):
                  json.dumps(meta, ensure_ascii=False, indent=1))
 
 
+def next_chat(state):
+    """Следующая готовая переписка из chat/queue.json (ещё не выложенная); нет — None."""
+    try:
+        q = json.loads(Path("chat/queue.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    done = set(state.get("chat_done", []))
+    return next((c for c in q if c["key"] not in done and Path(c["file"]).exists()), None)
+
+
+def run_chat(d, slot, c, mode, yt, state, t0):
+    """H58: готовый ролик-переписка на узбекском — выложить в слот."""
+    meta = {"title": c["title"], "description": c["description"], "tags": c["tags"]}
+    no = len(state.get("chat_done", [])) + 1
+    log(f"переписка №{no}: {c['key']} ({c['file']}, {Path(c['file']).stat().st_size / 1e6:.1f} МБ)")
+    if mode != "publish":
+        write_status(f"ТЕСТ ОК: переписка №{no} {c['key']} готова (не выложена)", json.dumps(meta, ensure_ascii=False, indent=1))
+        return
+    vid = yt.upload(c["file"], meta)
+    link = f"https://youtube.com/shorts/{vid}"
+    log("YouTube:", link)
+    pl = yt.to_playlist(vid, PLAYLIST["chat"])
+    log(pl)
+    st = yt.status(vid)
+    log("статус:", st.get("privacyStatus"), st.get("uploadStatus"))
+    state.setdefault("chat_done", []).append(c["key"])
+    state.setdefault("history", []).append({"date": d.isoformat(), "slot": slot, "league": "chat", "no": no,
+                                            "final": False, "link": link, "title": c["title"], "pl": pl == "в плейлисте"})
+    state["history"] = state["history"][-500:]
+    Path("state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    with open("status/uploads.md", "a", encoding="utf-8") as f:
+        f.write(f"| {d} | {slot} | chat №{no} | {c['key']} | {link} | {st.get('privacyStatus')} |\n")
+    warn = "" if st.get("privacyStatus") == "public" else "  ⚠️ НЕ ОТКРЫТ"
+    write_status(f"ВЫЛОЖЕНО {d} слот {slot}: переписка №{no} {c['key']} {link}{warn}, за {time.time() - t0:.0f} с",
+                 json.dumps(meta, ensure_ascii=False, indent=1))
+
+
 def main():
     t0 = time.time()
     req = read_request()
@@ -485,6 +527,14 @@ def main():
             take_requests(state, yt, log)
         except Exception as e:  # noqa: BLE001 — просьбы из комментариев не должны мешать выкладке
             log(f"просьбы из комментариев: ошибка {type(e).__name__}: {str(e)[:150]}")
+
+    if req["league"] == "chat" or (MASS_ON and req["league"] == "auto" and slot == CHAT_SLOT
+                                   and CHAT_FROM <= d <= CHAT_UNTIL):
+        c = next_chat(state)
+        if c:
+            run_chat(d, slot, c, mode, yt, state, t0)
+            return
+        log("готовых переписок нет — слот как обычно")
 
     mass_theme = None
     if req["league"] in ("mass_cars", "mass_cities"):

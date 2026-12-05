@@ -1,6 +1,6 @@
-# 2026-12-02 11:10 МСК — ТЕСТ «Xarita» (1000 ta shar в карту Узбекистана) на GitHub, не выкладывать
+# 2026-12-05 14:40 МСК — ТЕСТ H58: переписка на узбекском (chat/queue.json), не выкладывать
 mode: test    # test | publish | login | check | comments | probe
-league: mass_map     # auto | cities | cars | clubs | mass_cars | mass_cities | mass_map
+league: chat     # auto | cities | cars | clubs | mass_cars | mass_cities | mass_map | chat
 final: auto
 date: auto
 slot: auto
