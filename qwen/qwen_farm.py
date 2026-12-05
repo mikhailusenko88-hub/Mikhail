@@ -35,7 +35,11 @@ os.environ["ALBINA_NO_GH"] = "1"
 import albina  # noqa: E402
 
 QVER = "1"            # поменять — все фразы пройдут заново
-CHK = "2"             # 05.12: вторая проверка (по готовому файлу) и исправленное сравнение чисел — все фразы пройдут её один раз
+CHK = "3"             # 05.12: вторая проверка (по готовому файлу) и исправленное сравнение чисел — все фразы пройдут её один раз
+                      # 05.12 23:20 (CHK 3): + «перевес ударного слога» против нынешнего голоса (STRESS_DROP)
+STRESS_DROP = 2.5     # 05.12: ударный слог у дубля выделен слабее, чем у нынешнего, на 2,5+ балла — для уха ударение не там.
+                      # Михаил на слух: «красили» (перевес 3,33 → 0,09), «колокол» (4,46 → 1,63), «обувь» (3,82 → 0,76) — плохо;
+                      # «светящихся» (3,45 → 3,29), «правила» (3,27 → 2,53), «изменил» (1,54 → 0,77), «охраны», «жуткий» — хорошо
 TARGET_LUFS = -17.5   # 05.12: одна громкость для всех фраз (короткие «Жуткий факт о …» были на 3–5 дБ тише длинных)
 T1, T2 = 4, 3         # дублей в первом и втором заходе
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
@@ -152,6 +156,19 @@ def smis(r):
             and w[1] is not None and w[2] is not None and w[1] != w[2]}
 
 
+def weak(r, b):
+    """05.12: слова, где у дубля ударный слог выделен намного слабее, чем у нынешнего голоса (там ударение верное)."""
+    bw = {(i, w[0]): w for i, w in enumerate(b.get("words") or []) if isinstance(w, list) and len(w) > 3}
+    out = set()
+    for i, w in enumerate(r.get("words") or []):
+        if not (isinstance(w, list) and len(w) > 3) or w[1] is None or w[2] is None or w[1] != w[2] or w[3] is None:
+            continue
+        x = bw.get((i, w[0]))
+        if x and x[1] is not None and x[2] == x[1] and x[3] is not None and x[3] - w[3] >= STRESS_DROP:
+            out.add(w[0])
+    return out
+
+
 def judge(r, b, sim):
     if not r or r.get("heard") is None:
         return "нет проверки"
@@ -162,6 +179,9 @@ def judge(r, b, sim):
     st = smis(r) - smis(b)
     if st:
         return "ударение: " + ", ".join(sorted(st))
+    wk = weak(r, b)
+    if wk:
+        return "ударение слабое: " + ", ".join(sorted(wk))
     if (b.get("heard") or "").rstrip().endswith("?") and not (r.get("heard") or "").rstrip().endswith("?"):
         return "нет вопроса в голосе"                       # 03.12: «А ты это знал?» вышло утверждением
     d, db = r.get("dur") or 0, b.get("dur") or 0

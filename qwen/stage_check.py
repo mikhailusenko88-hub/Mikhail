@@ -30,7 +30,7 @@ for i, (key, v) in enumerate(idx.items()):
         o = {f: r.get(f) for f in ("dur", "heard", "match", "diff", "utmos", "f0_range", "f0_median_hz", "rate", "stress_errors", "stress_maybe", "intonation", "pauses")}
         o["t"] = v["t"]; o["m"] = v["m"]
         o["words"] = [[w["w"], w.get("exp"), w.get("det"), (round(float(w["margin"]), 2) if w.get("margin") is not None else None), w.get("ph"),
-                       (round(w["t0"], 2) if w.get("t0") is not None else None), (round(w["t1"], 2) if w.get("t1") is not None else None), w.get("map_ok")] for w in r.get("words", [])]
+                       (round(w["t0"], 2) if w.get("t0") is not None else None), (round(w["t1"], 2) if w.get("t1") is not None else None), w.get("map_ok"), w.get("ps")] for w in r.get("words", [])]
         r2 = lambda v: round(float(v), 3) if isinstance(v, (int, float)) else v
         # 05.12: + время, высота (F, dF), громкость (I), длина (D) каждой гласной — сравнивать мелодию слова с нынешним голосом
         o["vowels"] = [[x["w"], x["k"], round(float(x["c"]), 3), x.get("L", ""), r2(x.get("t0")), r2(x.get("t1")),

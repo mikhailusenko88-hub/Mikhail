@@ -177,6 +177,8 @@ def align(audio, words):
     for j, (sp, (wi, vk)) in enumerate(zip(spans, meta)):
         words[wi].setdefault("t0", sp.start / fps)
         words[wi]["t1"] = sp.end / fps
+        # 05.12: насколько звук похож на нужную фонему (средняя вероятность по кадру) — «буквы чуть другие» (Михаил: «циферблаты»)
+        words[wi].setdefault("ps", []).append([("V" if vk is not None else cols[tgt[j]]), round(float(sp.score), 3)])
         if vk is None:
             continue
         f0, f1 = max(0, sp.start - 1), min(T, max(sp.end, sp.start + 1) + 1)
@@ -437,7 +439,7 @@ def analyze(name, apath, tpath):
         tw = [w for w in words if "t0" in w]
         sp = tw[-1]["t1"] - tw[0]["t0"] - sum(max(0, b["t0"] - a["t1"]) for a, b in zip(tw, tw[1:]) if b["t0"] - a["t1"] > 0.15)
         rep["rate"] = round(len(vowels) / sp, 1) if sp > 0 else None
-    rep["words"] = [{k: w.get(k) for k in ("w", "exp", "det", "margin", "auto", "map_ok", "ph", "S", "t0", "t1")} for w in words]
+    rep["words"] = [{k: w.get(k) for k in ("w", "exp", "det", "margin", "auto", "map_ok", "ph", "S", "t0", "t1", "ps")} for w in words]
     rep["vowels"] = [{k: (round(v[k], 3) if isinstance(v[k], float) else v[k]) for k in v} for v in vowels]
     try:
         plot(name, audio, words, vowels, P, f"{OUT}/{name}.png")
