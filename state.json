@@ -1906,6 +1906,16 @@
    "link": "https://youtube.com/shorts/bJ_o-UEpyfU",
    "title": "1000 ta shar xaritada! Margʻilon, Termiz… Qaysi shahar yutadi? Какой город победит? №4 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 3,
+   "league": "chat",
+   "no": 1,
+   "final": false,
+   "link": "https://youtube.com/shorts/Y7VnCxDIKwM",
+   "title": "Oyijon: «Sen qachon uylanasan?» 😂 Yozishma · Переписка с мамой #shorts",
+   "pl": false
   }
  ],
  "seen_comments": [
@@ -2567,5 +2577,8 @@
     }
    ]
   }
- }
+ },
+ "chat_done": [
+  "uz_oyi"
+ ]
 }

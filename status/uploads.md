@@ -89,3 +89,4 @@
 | 2026-12-04 | 3 | mass_cars №27 | Volga | https://youtube.com/shorts/p5zKIyteRq0 | public |
 | 2026-12-05 | 1 | mass_cars №28 | Orlando | https://youtube.com/shorts/njGq5Wy6Lzw | public |
 | 2026-12-05 | 2 | mass_map №4 | Termiz | https://youtube.com/shorts/bJ_o-UEpyfU | public |
+| 2026-12-05 | 3 | chat №1 | uz_oyi | https://youtube.com/shorts/Y7VnCxDIKwM | public |

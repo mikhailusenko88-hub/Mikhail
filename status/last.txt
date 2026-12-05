@@ -1,4 +1,4 @@
-ТЕСТ ОК: переписка №1 uz_oyi готова (не выложена)
+ВЫЛОЖЕНО 2026-12-05 слот 3: переписка №1 uz_oyi https://youtube.com/shorts/Y7VnCxDIKwM, за 12 с
 
 {
  "title": "Oyijon: «Sen qachon uylanasan?» 😂 Yozishma · Переписка с мамой #shorts",
@@ -15,5 +15,19 @@
 }
 
 --- журнал (время Ташкента) ---
-16:16:05 режим test, событие push
-16:16:05 переписка №1: uz_oyi (chat/uz_oyi.mp4, 4.9 МБ)
+19:56:49 режим publish, событие workflow_dispatch
+19:56:49 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+19:56:55 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+19:56:55 переписка №1: uz_oyi (chat/uz_oyi.mp4, 4.9 МБ)
+19:56:59 YouTube: https://youtube.com/shorts/Y7VnCxDIKwM
+19:57:00 плейлист: 409 {
+  "error": {
+    "code": 409,
+    "message": "The operation was aborted.",
+    "errors": [
+      {
+        "domain": "youtube.CoreErrorDomain",
+        "reason": "SERVICE_UNAVAILABLE"
+      }
+    ],
+19:57:00 статус: public uploaded
