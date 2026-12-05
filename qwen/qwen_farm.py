@@ -89,6 +89,15 @@ def main_keys(bank):
 
 # ---------------- план ----------------
 
+def noqwen_word(text):
+    """06.12: слово из списка qwen/noqwen.json (живой голос говорит его неверно в любом виде) — или None."""
+    words = re.findall(r"[а-яё]+", (text or "").lower())
+    for stem in rj(HERE / "noqwen.json", {}):
+        if not stem.startswith("_") and any(w.startswith(stem) and len(w) <= len(stem) + 3 for w in words):   # формы слова, не «колокольчик»
+            return stem
+    return None
+
+
 def plan(voice_dir, bank_path, out_path):
     vd = Path(voice_dir)
     bank = rj(bank_path, {})
@@ -104,6 +113,15 @@ def plan(voice_dir, bank_path, out_path):
             done += 1
             continue
         e = qj.get(k)
+        nq = noqwen_word(index[k].get("t") or line)
+        if nq:
+            if not (e and e.get("use") == "base" and e.get("v_md5") == md5(v)):
+                todo.append({"key": k, "line": line, "q": qtext(line), "m": index[k].get("m") or line, "base_md5": md5(v),
+                             "base_file": "b" if (vd / "b" / f"{k}.mp3").exists() and e and e.get("use") == "q" else "v",
+                             "noqwen": nq})
+            else:
+                done += 1
+            continue
         lost_q = e and e.get("use") == "q" and (e.get("base_heard") or "").rstrip().endswith("?") \
             and not (e.get("heard") or "").rstrip().endswith("?")      # решено до правила о вопросе — пройти заново
         if e and e.get("ver") == QVER and e.get("v_md5") == md5(v) and not lost_q and e.get("chk") == CHK:
@@ -376,8 +394,13 @@ def gen(plan_path, shard, voice_dir, out_dir, max_minutes=0):
 
     dec = {}
     # 05.12: фраза уже живым голосом, но готовый файл ещё не проверен (CHK) — проверить; не прошёл — озвучить заново
+    for x in items:
+        if x.get("noqwen"):                       # 06.12: слово из списка — сразу нынешний голос
+            dec[x["key"]] = {"base_md5": x["base_md5"], "base_file": x["base_file"], "use": "base", "pass": 0,
+                             "why": [f"слово из списка noqwen: {x['noqwen']}"]}
+    items = [x for x in items if not x.get("noqwen")] + [x for x in items if x.get("noqwen")]
     rech = [x for x in items if x.get("recheck")]
-    gen_items = [x for x in items if not x.get("recheck")]
+    gen_items = [x for x in items if not x.get("recheck") and not x.get("noqwen")]
     if rech:
         d = out / "chk_r"
         (d / "v").mkdir(parents=True, exist_ok=True)
