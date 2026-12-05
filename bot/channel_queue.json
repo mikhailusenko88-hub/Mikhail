@@ -106,6 +106,12 @@
    "images": ["c_a503.jpg", "c_a11-80.jpg"],
    "buttons": [[{"text": "Читать статью", "url": "https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/"}],
                [{"text": "Плинтус с подсветкой", "url": "https://nashdekor.ru/catalog/plintus-s-podsvetkoy/"}]]
+  },
+  {"id": "q16-otdelka", "at": "2026-12-29 12:00", "approved": true,
+   "text": "<b>Отделка от застройщика есть — а стена скучная</b>\n\nПеределывать ремонт не нужно — хватит одной стены. Рейки за телевизором прячут провода и вытягивают комнату вверх, полоса реек за кроватью заменяет изголовье, рамки из молдингов делают гладкую стену «архитектурной».\n\nОдно правило для реек: их клеят на голую, чистую, загрунтованную стену — если там обои, на этом участке их снимают. Запас — 10 %.\n\nНа фото — 3D-визуализация.",
+   "images": ["q/otd_tv1_3-9.jpg", "q/otd_bed1_a910.jpg", "q/otd_sofa2_3-7.jpg"],
+   "buttons": [[{"text": "Рейки в интерьере — идеи", "url": "https://nashdekor.ru/stati/rejki-na-stenu-v-interere/"}],
+               [{"text": "Примерить на свою стену", "url": "https://nashdekor.ru/#calc"}, {"text": "Молдинги на стене", "url": "https://nashdekor.ru/stati/moldingi-na-stene-v-interere/"}]]
   }
  ]
 }
