@@ -1,7 +1,5 @@
-# 2026-12-05 15:35 МСК — как пишут детские мультики в Индонезии (для индонезийских названий и описаний Барсика)
+# 2026-12-05 15:46 МСК — повтор сканов Индонезии (HTTP 302)
 scan:search:kartun anak @ID
-scan:search-views:kartun anak @ID
 scan:search:kartun kucing @ID
-scan:search:film kartun anak bahasa indonesia @ID
+scan:search:kartun anak bahasa indonesia @ID
 scan:search:kartun edukasi anak @ID
-scan:hashtag:kartunanak @ID
