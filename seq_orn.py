@@ -2,7 +2,7 @@
 python3 seq_orn.py out.mp4 pos.npz F0 seg1,seg2,… S END fimp1,fimp2,… [hold=8] [speed=2.6] [db=1]
   F0   — номер кадра, с которого начинается первый отрезок (отрезки идут подряд: seg.mp4 или f_*.jpg);
   S    — первый кадр ролика (первый шар уже летит), END — последний кадр «вперёд»;
-  fimp — кадры ударов (как печатает ornament.py: «удары (кадры)»).
+  fimp — кадры касания (дробные, из pos.npz: центр шара опустился на радиус).
 Порядок: S…END вперёд → пауза hold кадров → обратно END…S (сначала медленно, в середине быстро, к концу снова медленно) → снова S.
 Звук: удары из pos.npz (sound3d) + шкатулка Jingle Bells (music_xmas, нота точно на удар);
 на обратном ходе — тот же звон осколков задом наперёд и сжатый по скорости, перед сборкой каждого шара — нота задом наперёд."""
@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUTF, POS, F0 = sys.argv[1], sys.argv[2], int(sys.argv[3])
 SEGS = sys.argv[4].split(",")
 S, END = int(sys.argv[5]), int(sys.argv[6])
-FIMP = [int(v) for v in sys.argv[7].split(",")]
+FIMP = [float(v) for v in sys.argv[7].split(",")]               # кадры касания (дробные — по pos.npz)
 KV = dict(a.split("=", 1) for a in sys.argv[8:])
 HOLD = int(KV.get("hold", "8"))
 SPEED = float(KV.get("speed", "2.6"))
@@ -130,7 +130,7 @@ def tine(m, vel, ring=0.9):
 
 MEL = [76, 76, 76, 76, 76, 76, 76, 79, 72, 74, 76]              # E E E | E E E | E G C D | E
 for k, fi in enumerate(FIMP):
-    t_imp = (fi - 0.25 - S) / FPS                               # касание пола — за четверть кадра до кадра удара
+    t_imp = (fi - S) / FPS
     if t_imp < 0:
         continue
     tr, v = t_rew(fi)
@@ -145,8 +145,8 @@ for k, fi in enumerate(FIMP):
 
 # ---------------------------------------------------------------- шкатулка вперёд: нота точно на удар
 mus_p = os.path.join(tmp, "mus.wav")
-st = (FIMP[0] - 0.25 - S) / FPS
-land = (FIMP[-1] - 0.25 - S) / FPS
+st = (FIMP[0] - S) / FPS
+land = (FIMP[-1] - S) / FPS
 subprocess.run(["python3", os.path.join(HERE, "music_xmas.py"), mus_p, f"{T_REW0 + 0.9:.3f}", f"{land:.4f}", f"{st:.4f}"], check=True)
 mf = read(mus_p)
 MUS[:min(n, len(mf))] += mf[:n]
