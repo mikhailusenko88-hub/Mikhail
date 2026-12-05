@@ -1,41 +1,36 @@
-2026-12-05 07:56 UTC
-200 https://www.youtube.com/@TheHandwriting_of_Silence
-200 avatar TheHandwriting_of_Silence
-200 banner TheHandwriting_of_Silence
-200 https://www.youtube.com/@TheHandwriting_of_Silence/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCkt1JJZzMwZRW7ojZzOyswg
-200 https://www.youtube.com/@LivingLinesTV
-200 avatar LivingLinesTV
-200 banner LivingLinesTV
-200 https://www.youtube.com/@LivingLinesTV/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuufuU5RCswqp9N1HE0NZlw
-200 https://www.youtube.com/@bilesin_be_kz
-200 avatar bilesin_be_kz
-200 banner bilesin_be_kz
-200 https://www.youtube.com/@bilesin_be_kz/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCN5T4AgjFCPUOETZpzTKA8g
-200 https://www.youtube.com/@pochemu_tak_fakty
-200 avatar pochemu_tak_fakty
-200 banner pochemu_tak_fakty
-200 https://www.youtube.com/@pochemu_tak_fakty/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
-200 https://www.youtube.com/@Beautiful_shorts-s6u
-200 avatar Beautiful_shorts-s6u
-200 banner Beautiful_shorts-s6u
-200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-200 https://www.youtube.com/@FlagballArenaTV
-200 avatar FlagballArenaTV
-200 banner FlagballArenaTV
-200 https://www.youtube.com/@FlagballArenaTV/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
-200 https://www.youtube.com/@kimyutadi_uz
-200 avatar kimyutadi_uz
-200 banner kimyutadi_uz
-200 https://www.youtube.com/@kimyutadi_uz/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC93S31Qkgoz4cFgKBzz-mLA
-200 https://www.youtube.com/@cartoon_friend3
-200 avatar cartoon_friend3
-200 banner cartoon_friend3
-200 https://www.youtube.com/@cartoon_friend3/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
+2026-12-05 12:34 UTC
+302 https://www.youtube.com/results?search_query=kartun%20anak&gl=ID
+302 https://www.youtube.com/results?search_query=kartun%20anak&sp=CAM%3D&gl=ID
+302 https://www.youtube.com/results?search_query=kartun%20kucing&gl=ID
+200 https://www.youtube.com/results?search_query=film%20kartun%20anak%20bahasa%20indonesia&gl=ID
+200 https://www.youtube.com/@FairyTalesIndonesian
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuqVbW5jOM5S0KNiONu6fkA
+200 https://www.youtube.com/@LittleAngelIndonesia
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdrHrQf0o0TO8YDntXJ4VIQ
+200 https://www.youtube.com/@MashaBearINDONESIA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCNHOXLWFpOzW4_eqDWo7GjA
+200 https://www.youtube.com/@LeoSiPenjagaAlam
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCiuu1WKCPw8VPasHoRE3NZA
+200 https://www.youtube.com/@AntiksIndonesia
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC18RYtWLzO5AL9hHAiQsa0g
+200 https://www.youtube.com/@WildBrainAnak-Anak
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAS3I07eze-CfJnkDDOErkg
+404 https://www.youtube.com/@pororosipenguinkecil
+302 https://www.youtube.com/results?search_query=kartun%20edukasi%20anak&gl=ID
+200 https://www.youtube.com/hashtag/kartunanak/shorts?gl=ID
+200 https://www.youtube.com/@Gplstorychannel
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCLKhsT_aKvIL-jjIO5Cxx3A
+200 https://www.youtube.com/@%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%8A%E0%B8%B1%E0%B8%A2-%E0%B8%8B2%E0%B8%A3
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCa4dMsKl6xj4EIieOJzc4pA
+200 https://www.youtube.com/@funzone-j2x
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCavTvpFsjYk8hmFXTQkQInQ
+200 https://www.youtube.com/@mimomello_1
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCtCAlO6GSU528mcVLirexvg
+200 https://www.youtube.com/@Sakuragoofy
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCt9WlXdiz-M6vD0BJro5VHg
+200 https://www.youtube.com/@MainBarengMobil
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC3SV7rCWRZW4bH7Ka0Mnj8A
+200 https://www.youtube.com/@kartunkaaba
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCThvvqDbt6oqic-yDXb2OCw
+200 https://www.youtube.com/@upinipindewata
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC2UPmp2oKRYEoNar5ILH1mA
