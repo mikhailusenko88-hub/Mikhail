@@ -16,45 +16,36 @@
  "dur": 485.81,
  "lines": 118,
  "done": 118,
- "clear_avg": 84.9,
+ "clear_avg": 91.5,
  "low": [
-  5,
   6,
   8,
-  13,
-  44,
-  45,
+  43,
   59,
-  62,
-  72,
-  83,
+  82,
   87,
   94,
   97,
   98,
+  99,
   102,
-  103,
   111,
-  122,
-  125,
+  113,
   141,
   147,
-  148,
-  155,
   157,
-  158,
-  159,
-  160,
   168,
-  176,
+  173,
   178,
   187,
-  199,
-  200
+  200,
+  207
  ],
- "stretched": [],
+ "stretched": [
+  72
+ ],
  "over": [],
- "minutes": 221.2,
+ "minutes": 72.1,
  "syl_ru": 4.4,
  "syl": 5.0,
  "len_ratio": 0.92,
@@ -66,23 +57,21 @@
    "t": 0.25,
    "ru": "Смотри́те, вот лужа! Она замёрзла! Сейчас прокачусь!",
    "text": "Olhem a poça! Congelou! Vou deslizar nela!",
-   "takes": [
-    3.08,
-    3.91
-   ],
-   "mos": 3.91,
+   "src": "kokoro:pf_dora",
+   "mos": 3.42,
    "heard": "Olhem a poça, congelou, vou deslizar nela.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.76,
+   "sec": 2.99,
    "window": 5.18,
    "ru_sec": 4.01,
    "syl_ru": 4.0,
-   "syl": 5.1
+   "syl": 4.7,
+   "pick": "r47495298567"
   },
   {
    "i": 2,
@@ -90,18 +79,20 @@
    "t": 6.463,
    "ru": "Ой! Бух! Лёд меня уронил!",
    "text": "Ai! Pum! O gelo me derrubou!",
+   "src": "kokoro:pf_dora",
    "heard": "Ai, pão, o gelo me derrubou.",
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.79,
+   "sec": 1.93,
    "window": 2.86,
    "ru_sec": 2.64,
    "syl_ru": 3.0,
-   "syl": 5.0
+   "syl": 4.7,
+   "pick": "r47495274826"
   },
   {
    "i": 4,
@@ -109,61 +100,63 @@
    "t": 11.969,
    "ru": "А по снегу я бегу — и не падаю!",
    "text": "Na neve eu corro e não caio!",
-   "takes": [
-    3.51,
-    3.97
-   ],
-   "mos": 3.97,
-   "heard": "Na neve eu couro e não caio.",
-   "clear": 85.7,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.14,
+   "heard": "Na neve eu corro e não caio.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.2,
+   "sec": 2.04,
    "window": 3.33,
    "ru_sec": 2.46,
    "syl_ru": 4.5,
-   "syl": 4.1
+   "syl": 4.4,
+   "pick": "r47495298567"
   },
   {
    "i": 5,
    "name": "Филя",
    "t": 15.377,
    "ru": "Скрип-скрип! Совсем не скользко!",
-   "text": "Crec-crec! Não escorrego!",
-   "heard": "Creque creque, não escorrego.",
-   "clear": 50.0,
-   "extra": 2,
+   "text": "A neve range! Não escorrega nada!",
+   "src": "kokoro:pf_dora",
+   "heard": "A Neve Hange não escorrega nada.",
+   "clear": 83.3,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.67,
+   "sec": 2.02,
    "window": 2.23,
    "ru_sec": 2.01,
    "syl_ru": 3.5,
-   "syl": 4.2
+   "syl": 6.0,
+   "pick": "r47495274826"
   },
   {
    "i": 6,
    "name": "Барсик",
    "t": 17.689,
    "ru": "По льду — бух. По снегу — скрип. Почему лёд скользкий, а снег нет? Вот это загадка!",
-   "text": "Gelo, pum! Neve, crec! Por que o gelo escorrega e a neve não? Que mistério!",
-   "heard": "Gelo pão neve crack, porque o gelo escorrega e a neve não, que mistério.",
-   "clear": 73.3,
+   "text": "No gelo eu caio, na neve não! Por que o gelo escorrega e a neve não? Que mistério!",
+   "src": "kokoro:pf_dora",
+   "heard": "No gelo eu caio na nevinhão, porque o gelo escorrega e a nevinhão, que mistério.",
+   "clear": 66.7,
    "extra": 3,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.58,
+   "sec": 4.78,
    "window": 6.47,
    "ru_sec": 6.25,
    "syl_ru": 3.5,
-   "syl": 5.2
+   "syl": 5.7,
+   "pick": "r47495274826"
   },
   {
    "i": 7,
@@ -172,23 +165,25 @@
    "ru": "А вы как думаете, ребята? Почему?",
    "text": "O que vocês acham? Por quê?",
    "takes": [
-    3.12,
-    2.74
+    3.0,
+    2.92
    ],
    "qrise": 3.0,
-   "mos": 3.12,
-   "heard": "O que vocês acham por quê?",
+   "src": "kokoro:pf_dora",
+   "mos": 3.0,
+   "heard": "O que vocês acham por que?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 2.15,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.8
+   "syl": 3.7,
+   "pick": "r47495274826"
   },
   {
    "i": 8,
@@ -196,37 +191,41 @@
    "t": 26.672,
    "ru": "Я знаю! Лёд ночью мажут маслом! Как блинчик!",
    "text": "Já sei! Passam manteiga no gelo! Que nem panqueca!",
-   "heard": "Já sei, passa uma manteiga no gelo que nem panqueca.",
+   "src": "kokoro:pf_dora",
+   "heard": "Já sei, passo uma manteiga no gelo que nem panqueca.",
    "clear": 88.9,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.22,
+   "sec": 2.91,
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 3.4,
-   "syl": 4.7
+   "syl": 5.2,
+   "pick": "r47495274826"
   },
   {
    "i": 13,
    "name": "Топа",
    "t": 32.464,
    "ru": "А может, лёд гладкий, как стекло? Вот лапы и едут!",
-   "text": "Ou é liso como vidro? Aí a pata escorrega!",
-   "heard": "ou eliso como vidro, aí a pata escorrega.",
-   "clear": 77.8,
+   "text": "Ou o gelo é liso como vidro? Aí a pata escorrega!",
+   "src": "kokoro:pm_alex",
+   "heard": "ou o gelo eliso como vidro, aí a pata escorrega.",
+   "clear": 81.8,
    "extra": 1,
-   "shift": 1.8,
-   "speed": 0.9,
+   "shift": 1.7,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.73,
+   "sec": 3.72,
    "window": 4.81,
    "ru_sec": 4.59,
    "syl_ru": 3.3,
-   "syl": 5.9
+   "syl": 5.1,
+   "pick": "r47495274826"
   },
   {
    "i": 14,
@@ -235,23 +234,25 @@
    "ru": "А может, лёд такой холодный, что лапы сами убегают?",
    "text": "Ou o gelo é tão frio que as patas fogem sozinhas?",
    "takes": [
-    3.38,
-    2.99
+    3.12,
+    3.67
    ],
    "qrise": 3.0,
-   "mos": 3.38,
-   "heard": "Ou o gelo é tão frio que as patas fogem sozinhas.",
+   "src": "kokoro:pf_dora",
+   "mos": 3.67,
+   "heard": "ou o gelo é tão frio que as patas fogem sozinhas.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 3.33,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 4.7,
-   "syl": 5.2
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 15,
@@ -260,14 +261,15 @@
    "ru": "Три догадки! Проверим каждую. Сначала масло Рона!",
    "text": "Três palpites! Vamos testar. Primeiro a manteiga do Ron!",
    "takes": [
-    2.76,
-    2.69
+    2.56,
+    2.52
    ],
-   "mos": 2.76,
-   "heard": "Três palpites vamos testar primeiro a manteiga do Home.",
+   "src": "kokoro:pf_dora",
+   "mos": 2.56,
+   "heard": "Três palpites vamos testar. Primeiro a manteiga do Home.",
    "clear": 88.9,
    "extra": 1,
-   "shift": 1.8,
+   "shift": 2.1,
    "speed": 0.88,
    "tempo": 1.06,
    "over": 0.0,
@@ -275,7 +277,8 @@
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47495274826"
   },
   {
    "i": 16,
@@ -284,22 +287,24 @@
    "ru": "Я поймаю повара! С маслёнкой!",
    "text": "Pego o chef! Com manteiga e tudo!",
    "takes": [
-    3.95,
-    4.14
+    3.84,
+    3.89
    ],
-   "mos": 4.14,
-   "heard": "Pego o Chef com manteiga e tudo.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 0.0,
-   "speed": 0.846,
+   "src": "kokoro:pf_dora",
+   "mos": 3.89,
+   "heard": "Pego o chefe com manteiga e tudo.",
+   "clear": 85.7,
+   "extra": 1,
+   "shift": 1.5,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.19,
+   "sec": 1.97,
    "window": 2.53,
    "ru_sec": 2.31,
    "syl_ru": 3.9,
-   "syl": 5.0
+   "syl": 5.6,
+   "pick": "r47495274826"
   },
   {
    "i": 22,
@@ -308,10 +313,11 @@
    "ru": "Масла нет. Только лёд. А сверху он мокрый!",
    "text": "Sem manteiga. Só gelo. Molhado em cima!",
    "takes": [
-    2.33,
-    2.39
+    2.05,
+    2.5
    ],
-   "mos": 2.39,
+   "src": "kokoro:pf_dora",
+   "mos": 2.5,
    "heard": "sem manteiga, só gelo molhado em cima.",
    "clear": 100.0,
    "extra": 0,
@@ -319,11 +325,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.12,
+   "sec": 2.81,
    "window": 3.17,
    "ru_sec": 2.8,
    "syl_ru": 4.3,
-   "syl": 4.2
+   "syl": 4.6,
+   "pick": "r47495274826"
   },
   {
    "i": 24,
@@ -332,10 +339,11 @@
    "ru": "И пахнет морозом. Масло так не пахнет!",
    "text": "Tem cheiro de frio. Manteiga não!",
    "takes": [
-    4.21,
-    3.58
+    4.0,
+    3.95
    ],
-   "mos": 4.21,
+   "src": "kokoro:pf_dora",
+   "mos": 4.0,
    "heard": "Tem cheiro de frio, manteiga não.",
    "clear": 100.0,
    "extra": 0,
@@ -343,11 +351,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.22,
+   "sec": 2.06,
    "window": 2.98,
    "ru_sec": 2.76,
    "syl_ru": 4.4,
-   "syl": 4.1
+   "syl": 4.4,
+   "pick": "r47495274826"
   },
   {
    "i": 30,
@@ -356,10 +365,11 @@
    "ru": "Масла нет. А скользко! Значит, дело не в масле.",
    "text": "Sem manteiga, e escorrega! Não é isso.",
    "takes": [
-    4.12,
-    3.86
+    3.94,
+    3.5
    ],
-   "mos": 4.12,
+   "src": "kokoro:pf_dora",
+   "mos": 3.94,
    "heard": "Sem manteiga e escorrega não é isso.",
    "clear": 100.0,
    "extra": 0,
@@ -367,11 +377,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.38,
+   "sec": 2.39,
    "window": 4.37,
    "ru_sec": 4.15,
    "syl_ru": 3.1,
-   "syl": 5.5
+   "syl": 5.4,
+   "pick": "r47495274826"
   },
   {
    "i": 31,
@@ -379,6 +390,7 @@
    "t": 66.59,
    "ru": "Эх! Повар опять убежал!",
    "text": "Ah! O chef fugiu de novo!",
+   "src": "kokoro:pf_dora",
    "heard": "Ah, o chefe fugiu de novo.",
    "clear": 83.3,
    "extra": 1,
@@ -386,11 +398,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.85,
+   "sec": 1.95,
    "window": 2.55,
    "ru_sec": 2.33,
    "syl_ru": 3.4,
-   "syl": 4.3
+   "syl": 4.1,
+   "pick": "r47495274826"
   },
   {
    "i": 37,
@@ -398,20 +411,26 @@
    "t": 71.238,
    "ru": "А моя догадка? Гладкое стекло?",
    "text": "E meu palpite? O vidro liso?",
+   "takes": [
+    4.16,
+    4.21
+   ],
    "qrise": 3.0,
-   "mos": 4.08,
-   "heard": "e meu palpite o vidro liso.",
+   "src": "kokoro:pm_alex",
+   "mos": 4.21,
+   "heard": "E meu palpite, o vidro liso.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.98,
+   "sec": 2.12,
    "window": 2.98,
    "ru_sec": 2.77,
    "syl_ru": 3.3,
-   "syl": 5.1
+   "syl": 4.7,
+   "pick": "r47495298567"
   },
   {
    "i": 38,
@@ -420,22 +439,24 @@
    "ru": "Проверим! До́ма есть гладкие вещи. Бежим!",
    "text": "Vamos ver! Em casa tem coisas lisas. Corram!",
    "takes": [
-    3.28,
-    3.08
+    3.03,
+    3.2
    ],
-   "mos": 3.28,
-   "heard": "Vamos ver em casa tem coisas lisas, cóhão.",
-   "clear": 87.5,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.2,
+   "heard": "Vamos ver em casa tem coisas lisas, corram!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.74,
+   "sec": 2.75,
    "window": 4.18,
    "ru_sec": 2.56,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47495274826"
   },
   {
    "i": 39,
@@ -444,22 +465,24 @@
    "ru": "Смотри́те, вот тарелка! Она гладкая, как лёд.",
    "text": "Olhem o prato! É liso como gelo.",
    "takes": [
-    3.24,
-    4.13
+    3.74,
+    3.54
    ],
-   "mos": 4.13,
-   "heard": "Olhe o prato, é liso como gelo.",
-   "clear": 85.7,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.74,
+   "heard": "Olhem o prato, é liso como gelo.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.26,
+   "sec": 2.08,
    "window": 4.01,
    "ru_sec": 3.19,
    "syl_ru": 4.1,
-   "syl": 5.3
+   "syl": 5.8,
+   "pick": "r47495274826"
   },
   {
    "i": 40,
@@ -468,22 +491,24 @@
    "ru": "Можно, я потрогаю? Гладкая! Но лапа не едет!",
    "text": "Posso tocar? Lisinho! Mas a pata não escorrega!",
    "takes": [
-    4.07,
-    3.99
+    3.92,
+    3.92
    ],
-   "mos": 4.07,
-   "heard": "Posso tocar lisinho, mas a pata não escorrega.",
+   "src": "kokoro:pm_alex",
+   "mos": 3.92,
+   "heard": "Posso tocar, lisinho, mas a pata não escorrega.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.92,
+   "sec": 2.91,
    "window": 3.98,
    "ru_sec": 3.76,
    "syl_ru": 3.7,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 41,
@@ -492,11 +517,12 @@
    "ru": "Тарелка гладкая, но сухая. И совсем не скользкая.",
    "text": "O prato é liso, mas seco. Nem escorrega.",
    "takes": [
-    2.85,
-    2.57
+    2.31,
+    2.6
    ],
-   "mos": 2.85,
-   "heard": "O prato é liso, mas seco nem escorrega.",
+   "src": "kokoro:pf_dora",
+   "mos": 2.6,
+   "heard": "O prato é liso, mas seco, nem escorrega.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -507,7 +533,8 @@
    "window": 3.31,
    "ru_sec": 3.09,
    "syl_ru": 4.5,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 42,
@@ -516,23 +543,25 @@
    "ru": "Значит, гладкость тут ни при чём?",
    "text": "Então não é por ser liso?",
    "takes": [
-    3.17,
-    3.2
+    3.0,
+    2.73
    ],
    "qrise": 3.0,
-   "mos": 3.2,
+   "src": "kokoro:pf_dora",
+   "mos": 3.0,
    "heard": "Então não é por ser liso.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": 2.2,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.83,
+   "sec": 1.87,
    "window": 2.4,
    "ru_sec": 2.18,
    "syl_ru": 3.7,
-   "syl": 4.4
+   "syl": 4.3,
+   "pick": "r47495274826"
   },
   {
    "i": 43,
@@ -540,9 +569,10 @@
    "t": 92.577,
    "ru": "Подождите. Сейчас капнем на неё водички.",
    "text": "Esperem. Vamos pingar uma aguinha.",
-   "heard": "Esperem, vamos pingar uma guinha.",
-   "clear": 80.0,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "heard": "Despera, vamos pingar uma guinha.",
+   "clear": 60.0,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
@@ -551,45 +581,55 @@
    "window": 5.17,
    "ru_sec": 2.45,
    "syl_ru": 5.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47495298567"
   },
   {
    "i": 44,
    "name": "Барсик",
    "t": 97.829,
    "ru": "Ой! Чуть-чуть пролил! Тарелка мокрая!",
-   "text": "Ops! Derramei! O prato molhou!",
-   "heard": "Ops de ramém, o prato molhou.",
-   "clear": 80.0,
-   "extra": 2,
+   "text": "Ops! Caiu água! O prato molhou!",
+   "takes": [
+    3.62,
+    3.35
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.62,
+   "heard": "Ops, caiu água, o prato molhou.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.05,
+   "sec": 2.11,
    "window": 3.54,
    "ru_sec": 2.82,
    "syl_ru": 3.5,
-   "syl": 4.4
+   "syl": 4.3,
+   "pick": "r47495274826"
   },
   {
    "i": 45,
    "name": "Топа",
    "t": 101.45,
    "ru": "Ой! Теперь лапа едет! Вжик!",
-   "text": "Opa! Escorregou! Zuum!",
-   "heard": "Torpor, fundragoza.",
-   "clear": 0.0,
-   "extra": 2,
+   "text": "Opa! Agora a pata escorrega!",
+   "src": "kokoro:pm_alex",
+   "heard": "Opa, agora a parte escorrega.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.85,
+   "sec": 1.74,
    "window": 2.17,
    "ru_sec": 1.95,
    "syl_ru": 4.1,
-   "syl": 3.8
+   "syl": 6.9,
+   "pick": "r47495274826"
   },
   {
    "i": 50,
@@ -597,19 +637,21 @@
    "t": 105.682,
    "ru": "Видите? Мокрая тарелка скользкая. А сухая — нет.",
    "text": "Viram? Prato molhado escorrega. O seco, não.",
-   "mos": 2.17,
-   "heard": "viram o prato molhado escorrega o seco não.",
+   "src": "kokoro:pf_dora",
+   "mos": 2.45,
+   "heard": "Viram prato molhado e escorrega o seco não.",
    "clear": 100.0,
    "extra": 1,
-   "shift": 1.8,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.06,
+   "sec": 3.07,
    "window": 3.49,
    "ru_sec": 3.27,
    "syl_ru": 4.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 51,
@@ -617,12 +659,9 @@
    "t": 109.251,
    "ru": "Значит, скользко от воды́?",
    "text": "Então é a água?",
-   "takes": [
-    3.52,
-    3.51
-   ],
    "qrise": 3.0,
-   "mos": 3.52,
+   "src": "kokoro:pf_dora",
+   "mos": 3.74,
    "heard": "Então é a água.",
    "clear": 100.0,
    "extra": 0,
@@ -634,7 +673,8 @@
    "window": 1.77,
    "ru_sec": 1.55,
    "syl_ru": 4.5,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47495274826"
   },
   {
    "i": 52,
@@ -643,22 +683,24 @@
    "ru": "Запомним это. Это подсказка!",
    "text": "Guardem isso. É uma pista!",
    "takes": [
-    2.48,
-    2.99
+    2.96,
+    2.6
    ],
-   "mos": 2.99,
-   "heard": "Guardem isso, é uma pista!",
+   "src": "kokoro:pf_dora",
+   "mos": 2.96,
+   "heard": "Guardem isso é uma pista!",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.87,
+   "sec": 1.86,
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 5.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 53,
@@ -667,10 +709,11 @@
    "ru": "А в ванной пол мокрый — тоже скользко! Я там один раз как поехал!",
    "text": "O chão molhado do banheiro também! Um dia eu saí deslizando!",
    "takes": [
-    2.95,
-    3.8
+    3.27,
+    2.9
    ],
-   "mos": 3.8,
+   "src": "kokoro:pf_dora",
+   "mos": 3.27,
    "heard": "O chão molhado do banheiro também, um dia eu saí deslizando.",
    "clear": 100.0,
    "extra": 0,
@@ -678,11 +721,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.03,
+   "sec": 3.78,
    "window": 4.54,
    "ru_sec": 4.32,
    "syl_ru": 4.2,
-   "syl": 4.7
+   "syl": 5.0,
+   "pick": "r47495298567"
   },
   {
    "i": 59,
@@ -690,18 +734,20 @@
    "t": 119.982,
    "ru": "Поэтому в ванной кладут коврик. Чтобы лапы не ехали.",
    "text": "Por isso tem tapetinho no banheiro. Pra pata não escorregar.",
-   "heard": "Por isso tem tapetinho no banheiro para a pata não escorregar.",
+   "src": "kokoro:pf_dora",
+   "heard": "Por isso, tem tapetinho no banheiro para a pata não escorregar.",
    "clear": 90.0,
    "extra": 2,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.25,
+   "sec": 3.23,
    "window": 3.36,
    "ru_sec": 3.14,
    "syl_ru": 5.4,
-   "syl": 6.1
+   "syl": 6.2,
+   "pick": "r47495274826"
   },
   {
    "i": 60,
@@ -710,10 +756,11 @@
    "ru": "А на кухне пол сухой. Сейчас проверю!",
    "text": "E o chão da cozinha está seco. Vou testar!",
    "takes": [
-    3.75,
-    3.68
+    3.76,
+    3.85
    ],
-   "mos": 3.75,
+   "src": "kokoro:pf_dora",
+   "mos": 3.85,
    "heard": "E o chão da cozinha está seco. Vou testar.",
    "clear": 100.0,
    "extra": 0,
@@ -721,30 +768,38 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.71,
+   "sec": 2.51,
    "window": 3.06,
    "ru_sec": 2.79,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.6,
+   "pick": "r47495274826"
   },
   {
    "i": 62,
    "name": "Рон",
    "t": 127.809,
    "ru": "Топ-топ! Не падаю! Сухой пол — хороший пол!",
-   "text": "Tum, tum! Não caio! Chão seco é chão bom!",
-   "heard": "Tum, tum, não caiu, chá seque chão bom.",
-   "clear": 55.6,
-   "extra": 3,
+   "text": "Não caio! Chão seco é muito bom!",
+   "takes": [
+    4.14,
+    4.17
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 4.17,
+   "heard": "Não caiu, chão seco é muito bom.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.62,
+   "sec": 2.03,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 3.3,
-   "syl": 3.8
+   "syl": 4.4,
+   "pick": "r47495274826"
   },
   {
    "i": 68,
@@ -752,19 +807,26 @@
    "t": 133.687,
    "ru": "А моя догадка? Холодный лёд?",
    "text": "E meu palpite? O gelo frio?",
+   "takes": [
+    3.63,
+    3.88
+   ],
    "qrise": 3.0,
-   "heard": "Tem meu palpite, o gelo frio.",
-   "clear": 83.3,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.88,
+   "heard": "E meu palpite, o gelo frio.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.04,
+   "sec": 2.12,
    "window": 2.49,
    "ru_sec": 2.27,
    "syl_ru": 4.0,
-   "syl": 4.4
+   "syl": 4.2,
+   "pick": "r47495298567"
   },
   {
    "i": 69,
@@ -773,22 +835,24 @@
    "ru": "Сейчас проверим. Посмотрите на миску. Там лёд с улицы.",
    "text": "Já vamos ver. Olhem a tigela. Tem gelo lá de fora.",
    "takes": [
-    2.63,
-    2.63
+    2.82,
+    2.48
    ],
-   "mos": 2.63,
-   "heard": "Já vamos ver. Olhem a tigela, tem gelo lá de fora.",
+   "src": "kokoro:pf_dora",
+   "mos": 2.82,
+   "heard": "Já vamos ver, olhem a tigela, tem gelo lá de fora.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.54,
+   "sec": 3.55,
    "window": 4.12,
    "ru_sec": 3.3,
    "syl_ru": 5.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 70,
@@ -797,10 +861,11 @@
    "ru": "Потрогайте лёд. Какой он сверху?",
    "text": "Toquem o gelo. Como está?",
    "takes": [
-    2.89,
-    2.41
+    2.53,
+    3.18
    ],
-   "mos": 2.89,
+   "src": "kokoro:pf_dora",
+   "mos": 3.18,
    "heard": "Toquem o gelo, como está?",
    "clear": 100.0,
    "extra": 0,
@@ -808,11 +873,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.98,
+   "sec": 2.0,
    "window": 2.23,
    "ru_sec": 2.01,
    "syl_ru": 5.0,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 71,
@@ -820,37 +886,46 @@
    "t": 142.769,
    "ru": "Холодный! И мокрый! Лапа мокрая!",
    "text": "Frio! E molhado! Minha pata molhou!",
+   "src": "kokoro:pf_dora",
    "heard": "frio e molhado, minha pata molhiosa.",
    "clear": 83.3,
    "extra": 1,
-   "shift": 0.0,
+   "shift": 2.1,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.13,
+   "sec": 2.14,
    "window": 2.55,
    "ru_sec": 2.33,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.1,
+   "pick": "r47495274826"
   },
   {
    "i": 72,
    "name": "Рон",
    "t": 145.4,
    "ru": "Лёд плачет!",
-   "text": "O gelo chora!",
-   "heard": "O gêno chora.",
-   "clear": 66.7,
-   "extra": 1,
-   "shift": -3.3,
-   "speed": 0.92,
-   "tempo": 1.01,
+   "text": "O gelo está chorando!",
+   "takes": [
+    3.72,
+    3.15
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.72,
+   "heard": "O gelo está chorando.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.211,
+   "tempo": 1.16,
    "over": 0.0,
    "sec": 1.09,
    "window": 1.1,
    "ru_sec": 0.88,
    "syl_ru": 3.4,
-   "syl": 4.6
+   "syl": 7.4,
+   "pick": "r47495274826"
   },
   {
    "i": 78,
@@ -859,22 +934,24 @@
    "ru": "Не плачет. Это тоненькая-тоненькая водичка сверху.",
    "text": "Não chora. É uma aguinha bem fininha em cima.",
    "takes": [
-    2.21,
-    2.64
+    2.3,
+    2.33
    ],
-   "mos": 2.64,
-   "heard": "Não chora, é uma aguinha bem fininha em cima.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 0.0,
+   "src": "kokoro:pf_dora",
+   "mos": 2.33,
+   "heard": "Não chora, é uma guinha bem fininha em cima.",
+   "clear": 88.9,
+   "extra": 1,
+   "shift": 1.6,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.31,
+   "sec": 3.04,
    "window": 3.82,
    "ru_sec": 2.92,
    "syl_ru": 5.5,
-   "syl": 4.8
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 79,
@@ -883,23 +960,25 @@
    "ru": "Водичка? На холодном льду?",
    "text": "Aguinha? No gelo frio?",
    "takes": [
-    3.65,
-    3.51
+    3.8,
+    3.88
    ],
    "qrise": 3.0,
-   "mos": 3.65,
-   "heard": "Aguinha no gelo frio.",
+   "src": "kokoro:pf_dora",
+   "mos": 3.88,
+   "heard": "Aguinha no gelo frio",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.83,
+   "sec": 1.8,
    "window": 2.34,
    "ru_sec": 2.12,
    "syl_ru": 3.8,
-   "syl": 3.8
+   "syl": 3.9,
+   "pick": "r47495274826"
   },
   {
    "i": 80,
@@ -908,10 +987,11 @@
    "ru": "Да! У льда сверху всегда есть тоненькая плёнка воды́. Даже на морозе.",
    "text": "Sim! O gelo sempre tem uma camadinha de água. Até no frio.",
    "takes": [
-    2.76,
-    2.72
+    2.71,
+    2.69
    ],
-   "mos": 2.76,
+   "src": "kokoro:pf_dora",
+   "mos": 2.71,
    "heard": "Sim, o gelo sempre tem uma camadinha de água, até no frio.",
    "clear": 100.0,
    "extra": 0,
@@ -919,11 +999,12 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.49,
+   "sec": 3.47,
    "window": 3.9,
    "ru_sec": 3.68,
    "syl_ru": 5.7,
-   "syl": 5.7
+   "syl": 5.8,
+   "pick": "r47495274826"
   },
   {
    "i": 81,
@@ -932,11 +1013,12 @@
    "ru": "А если наступить на лёд?",
    "text": "E se pisar no gelo?",
    "takes": [
-    3.99,
-    3.89
+    3.96,
+    3.65
    ],
    "qrise": 3.0,
-   "mos": 3.99,
+   "src": "kokoro:pf_dora",
+   "mos": 3.96,
    "heard": "e se pisar no gelo.",
    "clear": 100.0,
    "extra": 0,
@@ -944,11 +1026,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.25,
+   "sec": 1.26,
    "window": 1.62,
    "ru_sec": 1.4,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47495274826"
   },
   {
    "i": 82,
@@ -956,19 +1039,20 @@
    "t": 160.588,
    "ru": "Тогда под лапой воды́ ещё больше. Лапа давит и трётся, и лёд чуть-чуть тает.",
    "text": "Embaixo da pata tem mais água. A pata aperta, e o gelo derrete um pouco.",
-   "mos": 2.32,
-   "heard": "Embaixo da pata tem mais água, a pata aperta e o gelo derrete um pouco.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 2.2,
+   "src": "kokoro:pf_dora",
+   "heard": "Em baixo da pata tem mais água, a pata aperta e o gelo derrete um pouco.",
+   "clear": 93.3,
+   "extra": 2,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.49,
+   "sec": 4.5,
    "window": 4.82,
    "ru_sec": 4.59,
    "syl_ru": 5.0,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47495274826"
   },
   {
    "i": 83,
@@ -976,19 +1060,26 @@
    "t": 165.483,
    "ru": "Ого! Значит, мы бегаем по воде?",
    "text": "Uau! Então a gente corre na água?",
+   "takes": [
+    4.04,
+    3.54
+   ],
    "qrise": 3.0,
-   "heard": "O al, então, a gente corre na água.",
+   "src": "kokoro:pm_alex",
+   "mos": 4.04,
+   "heard": "Pual, então, a gente corre na água.",
    "clear": 85.7,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.27,
+   "sec": 2.22,
    "window": 2.48,
    "ru_sec": 2.27,
    "syl_ru": 4.4,
-   "syl": 4.8
+   "syl": 5.0,
+   "pick": "r47495274826"
   },
   {
    "i": 84,
@@ -997,22 +1088,24 @@
    "ru": "По самой тоненькой! Её даже не ви́дно. Пойдёмте в комнату. Я нарисую!",
    "text": "Numa camadinha fininha! Nem dá pra ver. Vamos pra sala. Vou desenhar!",
    "takes": [
-    2.14,
-    2.12
+    2.29,
+    2.2
    ],
-   "mos": 2.14,
-   "heard": "Numa camadinha feminha, nem dá pra ver, vamos pra sala, vou desenhar.",
-   "clear": 91.7,
-   "extra": 1,
-   "shift": 2.7,
-   "speed": 0.88,
+   "src": "kokoro:pf_dora",
+   "mos": 2.29,
+   "heard": "Numa camadinha fininha, nem dá pra ver, vamos pra sala, vou desenhar.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.11,
+   "sec": 4.53,
    "window": 8.74,
    "ru_sec": 4.12,
    "syl_ru": 5.3,
-   "syl": 5.4
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 85,
@@ -1021,10 +1114,11 @@
    "ru": "Вот лёд. А сверху — тонкая плёнка воды́. Тоньше волоска!",
    "text": "Gelo, e em cima, a camadinha. Mais fina que cabelo!",
    "takes": [
-    2.47,
-    2.71
+    2.31,
+    2.47
    ],
-   "mos": 2.71,
+   "src": "kokoro:pf_dora",
+   "mos": 2.47,
    "heard": "Gelo e em cima a camadinha, mais fina que cabelo.",
    "clear": 100.0,
    "extra": 0,
@@ -1032,11 +1126,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.55,
+   "sec": 3.56,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 4.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47495274826"
   },
   {
    "i": 86,
@@ -1045,41 +1140,45 @@
    "ru": "Лапа встаёт на плёнку. И едет, как по мокрой тарелке.",
    "text": "A pata pisa e escorrega, como no prato molhado.",
    "takes": [
-    2.52,
-    2.07
+    2.66,
+    2.69
    ],
-   "mos": 2.52,
-   "heard": "A pata pisa e escorrega como no prato molhado.",
-   "clear": 100.0,
-   "extra": 0,
+   "src": "kokoro:pf_dora",
+   "mos": 2.69,
+   "heard": "A pata pisa e escorrega como no plato molhado.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.81,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.3,
+   "sec": 2.89,
    "window": 3.37,
    "ru_sec": 3.15,
    "syl_ru": 5.1,
-   "syl": 5.4
+   "syl": 6.2,
+   "pick": "r47495274826"
   },
   {
    "i": 87,
    "name": "Рон",
    "t": 184.215,
    "ru": "Вжик! И бух!",
-   "text": "Zuum! E pum!",
-   "heard": "Zolom e Pong",
+   "text": "Desliza e cai!",
+   "src": "kokoro:pf_dora",
+   "heard": "Desliza Ikai.",
    "clear": 33.3,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.23,
+   "sec": 1.22,
    "window": 1.58,
    "ru_sec": 1.36,
    "syl_ru": 2.2,
-   "syl": 2.4
+   "syl": 4.1,
+   "pick": "r47495274826"
   },
   {
    "i": 90,
@@ -1087,23 +1186,21 @@
    "t": 187.871,
    "ru": "Вот почему лёд скользкий. Его делает скользким водичка сверху.",
    "text": "Por isso o gelo escorrega: é a aguinha em cima.",
-   "takes": [
-    2.56,
-    2.68
-   ],
-   "mos": 2.68,
-   "heard": "Por isso o gelo escorrega a aguinha em cima.",
-   "clear": 90.0,
+   "src": "kokoro:pf_dora",
+   "mos": 2.94,
+   "heard": "Por isso, o gelo escorrega e a aguinha em cima.",
+   "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.13,
+   "sec": 3.15,
    "window": 3.76,
    "ru_sec": 3.54,
    "syl_ru": 5.1,
-   "syl": 5.8
+   "syl": 5.7,
+   "pick": "r47495298567"
   },
   {
    "i": 91,
@@ -1112,10 +1209,11 @@
    "ru": "Я понял! Сухое не скользит. А мокрое скользит!",
    "text": "Entendi! Seco não escorrega, molhado sim!",
    "takes": [
-    4.19,
-    4.24
+    4.18,
+    4.19
    ],
-   "mos": 4.24,
+   "src": "kokoro:pf_dora",
+   "mos": 4.19,
    "heard": "Entendi, seco não escorrega molhado sim.",
    "clear": 100.0,
    "extra": 0,
@@ -1127,7 +1225,8 @@
    "window": 3.94,
    "ru_sec": 3.72,
    "syl_ru": 3.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 92,
@@ -1135,10 +1234,11 @@
    "t": 195.735,
    "ru": "А снег? Снег ведь тоже лёд. Почему по нему не скользко?",
    "text": "E a neve? Também é gelo. Por que não escorrega?",
+   "src": "kokoro:pm_alex",
    "heard": "E a neve também é gelo, porque não escorrega.",
    "clear": 80.0,
    "extra": 1,
-   "shift": 0.0,
+   "shift": 2.3,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1146,7 +1246,8 @@
    "window": 4.74,
    "ru_sec": 4.52,
    "syl_ru": 3.5,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47495274826"
   },
   {
    "i": 93,
@@ -1155,10 +1256,11 @@
    "ru": "Снег — это много снежинок. У каждой лучики. Как маленькие крючочки.",
    "text": "A neve são muitos flocos. Cada um tem pontinhas. Como ganchinhos.",
    "takes": [
-    2.43,
-    2.62
+    2.65,
+    2.55
    ],
-   "mos": 2.62,
+   "src": "kokoro:pf_dora",
+   "mos": 2.65,
    "heard": "A neve são muitos flocos, cada um tem pontinhas como ganchinhos.",
    "clear": 100.0,
    "extra": 0,
@@ -1166,11 +1268,12 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.07,
+   "sec": 4.08,
    "window": 4.37,
    "ru_sec": 4.15,
    "syl_ru": 5.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 94,
@@ -1178,18 +1281,20 @@
    "t": 205.011,
    "ru": "Лучики цепляются за лапы. И не дают им ехать. Скрип-скрип!",
    "text": "As pontinhas prendem as patas. Não deixam escorregar. Crec-crec!",
-   "heard": "As pontinhas prendem as patas, não deixam escorregar, creque, creque.",
+   "src": "kokoro:pf_dora",
+   "heard": "As pontinhas prendem as patas, não deixam escorregar, creque creque.",
    "clear": 80.0,
    "extra": 2,
-   "shift": 2.3,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.99,
+   "sec": 3.98,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 95,
@@ -1198,22 +1303,24 @@
    "ru": "Поэтому по снегу я не падаю!",
    "text": "Por isso eu não caio na neve!",
    "takes": [
-    3.17,
-    3.47
+    3.05,
+    2.59
    ],
-   "mos": 3.47,
+   "src": "kokoro:pf_dora",
+   "mos": 3.05,
    "heard": "Por isso eu não caiu na neve.",
    "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.84,
+   "sec": 1.99,
    "window": 2.2,
    "ru_sec": 1.98,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 96,
@@ -1222,22 +1329,24 @@
    "ru": "Верно, Филя! А по гладкому льду цепляться не за что.",
    "text": "Isso, Filya! No gelo liso não tem onde se prender.",
    "takes": [
-    2.47,
-    2.68
+    2.05,
+    2.5
    ],
-   "mos": 2.68,
+   "src": "kokoro:pf_dora",
+   "mos": 2.5,
    "heard": "Isso filha, no gelo liso não tem onde se prender.",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.938,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.89,
+   "speed": 0.88,
+   "tempo": 1.02,
+   "over": 0.01,
+   "sec": 2.92,
    "window": 2.92,
    "ru_sec": 2.7,
    "syl_ru": 5.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 97,
@@ -1245,6 +1354,7 @@
    "t": 214.371,
    "ru": "Значит, Топа почти угадал! Гладкий лёд скользкий. Но только с водичкой.",
    "text": "Topa quase acertou! Gelo liso escorrega, só com aguinha.",
+   "src": "kokoro:pf_dora",
    "heard": "Topa quase acertou, gelo liso escorrega só com a guinha.",
    "clear": 88.9,
    "extra": 2,
@@ -1252,11 +1362,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.52,
+   "sec": 3.5,
    "window": 4.82,
    "ru_sec": 4.6,
    "syl_ru": 4.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47495274826"
   },
   {
    "i": 98,
@@ -1264,18 +1375,20 @@
    "t": 219.268,
    "ru": "Ура! Почти угадал!",
    "text": "Oba! Quase acertei!",
-   "heard": "Oba quase a seftei.",
+   "src": "kokoro:pm_alex",
+   "heard": "Oba quase acertez.",
    "clear": 66.7,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.36,
+   "sec": 1.43,
    "window": 1.58,
    "ru_sec": 1.36,
    "syl_ru": 5.1,
-   "syl": 5.1
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 99,
@@ -1284,18 +1397,20 @@
    "ru": "А я? Холодный лёд?",
    "text": "E eu? O gelo frio?",
    "qrise": 3.0,
-   "heard": "e é o gelo frio.",
-   "clear": 80.0,
+   "src": "kokoro:pf_dora",
+   "heard": "Diel, o gelo frio.",
+   "clear": 60.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.56,
+   "sec": 1.73,
    "window": 1.96,
    "ru_sec": 1.74,
    "syl_ru": 3.4,
-   "syl": 3.8
+   "syl": 3.5,
+   "pick": "r47495298567"
   },
   {
    "i": 100,
@@ -1304,22 +1419,24 @@
    "ru": "Ты тоже немножко угадал. В сильный мороз лёд скользит меньше.",
    "text": "Você também, um pouquinho. No frio forte, escorrega menos.",
    "takes": [
-    2.05,
-    2.65
+    2.71,
+    2.59
    ],
-   "mos": 2.65,
+   "src": "kokoro:pf_dora",
+   "mos": 2.71,
    "heard": "Você também um pouquinho no frio forte escorrega menos.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.04,
-   "over": 0.0,
-   "sec": 3.63,
+   "over": 0.01,
+   "sec": 3.65,
    "window": 3.64,
    "ru_sec": 3.41,
    "syl_ru": 5.3,
-   "syl": 5.0
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 101,
@@ -1327,23 +1444,21 @@
    "t": 226.686,
    "ru": "Водички сверху совсем мало. Поэтому на сильном морозе лёд даже скрипит.",
    "text": "Em cima tem pouquinha água. Por isso, no frio forte, o gelo até range.",
-   "takes": [
-    2.61,
-    2.65
-   ],
-   "mos": 2.65,
-   "heard": "Em cima tem pouquinha água, por isso no frio forte o geno até range.",
-   "clear": 92.9,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 0.877,
+   "src": "kokoro:pf_dora",
+   "mos": 2.3,
+   "heard": "Em cima tem pouquinha água, por isso no frio forte o gelo até range.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.6,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.28,
+   "sec": 4.26,
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 5.7,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47495298567"
   },
   {
    "i": 102,
@@ -1351,38 +1466,43 @@
    "t": 231.039,
    "ru": "Ого! Холодный лёд — не такой скользкий!",
    "text": "Uau! Gelo bem frio escorrega menos!",
+   "src": "kokoro:pf_dora",
    "heard": "O áudio gelo bem frio escorrega menos.",
    "clear": 83.3,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.4,
+   "sec": 2.48,
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 4.4,
-   "syl": 4.6
+   "syl": 4.4,
+   "pick": "r47495274826"
   },
   {
    "i": 103,
    "name": "Рон",
    "t": 233.827,
    "ru": "А моё масло? Я не угадал?",
-   "text": "E a minha manteiga? Eu errei?",
+   "text": "E a manteiga, então? Errei?",
    "qrise": 3.0,
-   "heard": "Dia minha montanha eu errei",
-   "clear": 50.0,
-   "extra": 2,
-   "shift": 2.1,
-   "speed": 0.9,
+   "src": "kokoro:pf_dora",
+   "mos": 3.02,
+   "heard": "E a manteiga então errei.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.89,
+   "sec": 1.91,
    "window": 2.47,
    "ru_sec": 2.25,
    "syl_ru": 4.0,
-   "syl": 5.3
+   "syl": 4.7,
+   "pick": "r47495274826"
   },
   {
    "i": 104,
@@ -1391,22 +1511,24 @@
    "ru": "Ты тоже немножко угадал, Рон. Вода на льду — как масло на сковородке!",
    "text": "Um pouquinho também, Ron! Água no gelo é como manteiga na frigideira!",
    "takes": [
-    1.87,
-    2.0
+    1.86,
+    2.17
    ],
-   "mos": 2.0,
-   "heard": "Um pouquinho também, com água no gelo é como manteiga na frigideira.",
+   "src": "kokoro:pf_dora",
+   "mos": 2.17,
+   "heard": "Um pouquinho também, Hong. Água no gelo é como manteiga na frigideira.",
    "clear": 91.7,
    "extra": 1,
-   "shift": 2.5,
-   "speed": 0.81,
-   "tempo": 1.0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.05,
    "over": 0.0,
-   "sec": 4.26,
+   "sec": 4.3,
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 5.4,
-   "syl": 5.4
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 105,
@@ -1415,10 +1537,11 @@
    "ru": "Я так и знал! Вода — это масло для льда!",
    "text": "Sabia! Água é a manteiga do gelo!",
    "takes": [
-    3.42,
-    2.76
+    3.32,
+    3.61
    ],
-   "mos": 3.42,
+   "src": "kokoro:pf_dora",
+   "mos": 3.61,
    "heard": "Sabia, água é manteiga do gelo.",
    "clear": 85.7,
    "extra": 0,
@@ -1426,11 +1549,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.35,
+   "sec": 2.15,
    "window": 2.98,
    "ru_sec": 2.76,
    "syl_ru": 4.3,
-   "syl": 5.1
+   "syl": 5.6,
+   "pick": "r47495274826"
   },
   {
    "i": 111,
@@ -1438,6 +1562,7 @@
    "t": 245.825,
    "ru": "А почему на коньках по льду едут быстро-быстро?",
    "text": "E por que os patins correm tão rápido?",
+   "src": "kokoro:pm_alex",
    "heard": "e porque os patins correm tão rápido.",
    "clear": 75.0,
    "extra": 1,
@@ -1449,7 +1574,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47495274826"
   },
   {
    "i": 112,
@@ -1458,22 +1584,24 @@
    "ru": "У конька лезвие узкое-узкое. Оно сильно давит на лёд.",
    "text": "O patim tem uma lâmina fininha. Ela aperta forte o gelo.",
    "takes": [
-    2.23,
+    2.16,
     2.3
    ],
+   "src": "kokoro:pf_dora",
    "mos": 2.3,
    "heard": "O patim tem uma lâmina fininha, ela aperta forte o gelo.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.7,
+   "shift": 1.9,
    "speed": 0.88,
    "tempo": 1.05,
-   "over": 0.01,
-   "sec": 3.44,
+   "over": 0.0,
+   "sec": 3.43,
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 5.3,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r47495274826"
   },
   {
    "i": 113,
@@ -1481,19 +1609,20 @@
    "t": 252.433,
    "ru": "Под лезвием лёд чуть-чуть тает. Водички становится больше. Поэтому конёк так легко едет!",
    "text": "Embaixo da lâmina o gelo derrete um pouco. Tem mais aguinha. Por isso desliza!",
-   "mos": 2.43,
-   "heard": "Embaixo da lâmina o gelo derrete um pouco. Tem mais aguinha, por isso desliza.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 2.0,
+   "src": "kokoro:pf_dora",
+   "heard": "Em baixo da lâmina o gelo derrete um pouco. Tem mais aguinha, por isso desliza.",
+   "clear": 92.9,
+   "extra": 2,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.67,
+   "sec": 4.63,
    "window": 5.37,
    "ru_sec": 5.15,
    "syl_ru": 5.1,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47495274826"
   },
   {
    "i": 114,
@@ -1502,22 +1631,24 @@
    "ru": "Хочу коньки! Я буду кружиться, как снежинка!",
    "text": "Quero patins! Vou girar que nem floco de neve!",
    "takes": [
-    3.64,
-    4.14
+    3.71,
+    3.72
    ],
-   "mos": 4.14,
-   "heard": "Quero patinhos, vou girar que nem floco de neve.",
-   "clear": 88.9,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.72,
+   "heard": "Quero patins, vou girar que nem floco de neve.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.91,
+   "sec": 2.83,
    "window": 4.13,
    "ru_sec": 3.11,
    "syl_ru": 4.5,
-   "syl": 4.8
+   "syl": 4.9,
+   "pick": "r47495298567"
   },
   {
    "i": 120,
@@ -1525,11 +1656,8 @@
    "t": 264.075,
    "ru": "Только на коньках катаются на катке. И вместе со взрослыми!",
    "text": "Mas só se patina no rinque. E com um adulto!",
-   "takes": [
-    3.91,
-    4.13
-   ],
-   "mos": 4.13,
+   "src": "kokoro:pf_dora",
+   "mos": 3.93,
    "heard": "Mas só se patina no rinque e com o adulto.",
    "clear": 90.0,
    "extra": 1,
@@ -1537,11 +1665,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.98,
+   "sec": 2.83,
    "window": 4.79,
    "ru_sec": 4.07,
    "syl_ru": 4.4,
-   "syl": 5.0
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 121,
@@ -1550,10 +1679,11 @@
    "ru": "А как ходить по льду и не падать? Давайте узнаем!",
    "text": "E como andar no gelo sem cair? Vamos descobrir!",
    "takes": [
-    3.27,
-    3.17
+    3.58,
+    3.4
    ],
-   "mos": 3.27,
+   "src": "kokoro:pf_dora",
+   "mos": 3.58,
    "heard": "E como andar no gelo sem cair, vamos descobrir.",
    "clear": 100.0,
    "extra": 0,
@@ -1561,30 +1691,38 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.77,
+   "sec": 2.79,
    "window": 4.62,
    "ru_sec": 3.0,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47495274826"
   },
   {
    "i": 122,
    "name": "Пик",
    "t": 273.65,
    "ru": "Смотри́те, вот лужа. Там скользко. Как же ходить?",
-   "text": "Olhem a poça. Escorrega. Como andar?",
-   "heard": "Dole minha pulse escorrega comandar.",
-   "clear": 16.7,
-   "extra": 4,
+   "text": "Olhem, uma poça escorregadia! Como a gente anda?",
+   "takes": [
+    2.41,
+    2.26
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 2.41,
+   "heard": "Olhem uma poça escorregadia, como a gente anda.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.63,
+   "sec": 2.97,
    "window": 3.28,
    "ru_sec": 3.06,
    "syl_ru": 4.2,
-   "syl": 4.9
+   "syl": 6.1,
+   "pick": "r47495274826"
   },
   {
    "i": 123,
@@ -1592,9 +1730,11 @@
    "t": 277.012,
    "ru": "Маленькими шажками. Медленно-медленно. Как пингвин!",
    "text": "Com passinhos. Devagarinho. Como um pinguim!",
-   "heard": "com passinhos devagarinho como um pingouin.",
-   "clear": 83.3,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 4.09,
+   "heard": "com passinhos devagarinho como um pinguim.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
@@ -1603,7 +1743,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 4.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47495274826"
   },
   {
    "i": 124,
@@ -1611,38 +1752,46 @@
    "t": 280.902,
    "ru": "Я пингвин! Топ-топ!",
    "text": "Sou pinguim! Pé ante pé!",
-   "mos": 3.73,
-   "heard": "Sou Pinguim, pé-ante-pé.",
-   "clear": 100.0,
-   "extra": 0,
+   "src": "kokoro:pf_dora",
+   "heard": "Sou Pinguim, pé onde pé.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.6,
+   "sec": 1.75,
    "window": 2.34,
    "ru_sec": 1.82,
    "syl_ru": 2.7,
-   "syl": 4.4
+   "syl": 4.0,
+   "pick": "r47495274826"
   },
   {
    "i": 125,
    "name": "Рон",
    "t": 283.325,
    "ru": "Маленькими шажками… Не падаю! Я пингвин!",
-   "text": "Passinhos… Não caio! Sou pinguim!",
-   "heard": "Pacinhos não caiu só pinguine.",
-   "clear": 20.0,
-   "extra": 4,
+   "text": "Passo pequeno… Não caio! Eu sou um pinguim!",
+   "takes": [
+    4.0,
+    3.91
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 4.0,
+   "heard": "Passo pequeno não caiu, eu sou um pinguim.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.14,
+   "sec": 2.84,
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 3.7,
-   "syl": 3.7
+   "syl": 4.2,
+   "pick": "r47495274826"
   },
   {
    "i": 129,
@@ -1651,14 +1800,15 @@
    "ru": "А ещё можно посыпать лёд песком. Тогда лапы не едут.",
    "text": "Dá pra jogar areia no gelo. Aí a pata não escorrega.",
    "takes": [
-    3.89,
-    4.21
+    3.73,
+    3.74
    ],
-   "mos": 4.21,
+   "src": "kokoro:pm_alex",
+   "mos": 3.74,
    "heard": "Dá pra jogar areia no gelo, aí a pata não escorrega.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": 1.8,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1666,7 +1816,8 @@
    "window": 4.34,
    "ru_sec": 4.12,
    "syl_ru": 4.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47495298567"
   },
   {
    "i": 130,
@@ -1674,10 +1825,7 @@
    "t": 293.499,
    "ru": "Да! Песок — тоже как крючочки. Как снежинки.",
    "text": "Sim! A areia prende, como os flocos.",
-   "takes": [
-    2.97,
-    3.06
-   ],
+   "src": "kokoro:pf_dora",
    "mos": 3.06,
    "heard": "Sim, a areia aprende como os flocos.",
    "clear": 85.7,
@@ -1686,11 +1834,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.57,
+   "sec": 2.58,
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 4.8,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47495298567"
   },
   {
    "i": 131,
@@ -1699,22 +1848,24 @@
    "ru": "А зайцы зимой бегают по снегу быстро-быстро. И не падают!",
    "text": "E as lebres correm rapidinho na neve. E não caem!",
    "takes": [
-    3.29,
-    3.66
+    3.27,
+    3.27
    ],
-   "mos": 3.66,
-   "heard": "E as leves correm rapidinho na neve e não caem.",
-   "clear": 90.0,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 3.27,
+   "heard": "E as lebres correm rapidinho na neve e não caem.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.0,
+   "sec": 2.9,
    "window": 4.49,
    "ru_sec": 4.27,
    "syl_ru": 4.2,
-   "syl": 5.3
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 132,
@@ -1723,22 +1874,24 @@
    "ru": "У зайцев на лапах густая шерсть. Как тёплые тапочки. По снегу бегать удобно.",
    "text": "As lebres têm pelo grosso nas patas. Como pantufas. Correm fácil.",
    "takes": [
-    2.95,
-    2.57
+    2.63,
+    2.32
    ],
-   "mos": 2.95,
-   "heard": "As lebes têm pelo grosso nas patas, como pantufas correm fácil.",
-   "clear": 90.9,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "mos": 2.63,
+   "heard": "As lebres têm pelo grosso nas patas, como pantufas correm fácil.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.5,
+   "sec": 4.47,
    "window": 4.85,
    "ru_sec": 4.63,
    "syl_ru": 5.0,
-   "syl": 4.4
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 133,
@@ -1747,10 +1900,11 @@
    "ru": "Значит, у меня зимние тапочки!",
    "text": "Então eu tenho pantufas de inverno!",
    "takes": [
-    3.46,
-    3.46
+    3.58,
+    3.63
    ],
-   "mos": 3.46,
+   "src": "kokoro:pf_dora",
+   "mos": 3.63,
    "heard": "Então, eu tenho pantufas de inverno.",
    "clear": 100.0,
    "extra": 0,
@@ -1758,11 +1912,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.21,
+   "sec": 2.18,
    "window": 2.45,
    "ru_sec": 2.23,
    "syl_ru": 4.5,
-   "syl": 5.4
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 139,
@@ -1771,22 +1926,24 @@
    "ru": "А санки по льду едут ещё быстрее! Им скользко — и хорошо!",
    "text": "No gelo, o trenó vai mais rápido! Adora escorregar!",
    "takes": [
-    3.7,
-    3.43
+    3.64,
+    3.49
    ],
-   "mos": 3.7,
-   "heard": "No gelo, o trono vai mais rápido, adora escorregar.",
+   "src": "kokoro:pf_dora",
+   "mos": 3.64,
+   "heard": "No gelo, o trenão vai mais rápido, adora escorregar.",
    "clear": 88.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.51,
+   "sec": 3.84,
    "window": 4.28,
    "ru_sec": 4.06,
    "syl_ru": 4.4,
-   "syl": 5.1
+   "syl": 4.7,
+   "pick": "r47495274826"
   },
   {
    "i": 140,
@@ -1795,41 +1952,45 @@
    "ru": "Верно! Санкам скользко — это радость! Кто первый с горки?",
    "text": "Isso! Escorregar é alegria! Quem desce primeiro?",
    "takes": [
-    3.7,
-    4.05
+    3.83,
+    3.77
    ],
-   "mos": 4.05,
-   "heard": "Isso escorregar a alegria quem desce primeiro.",
-   "clear": 85.7,
+   "src": "kokoro:pf_dora",
+   "mos": 3.83,
+   "heard": "Isso escorregar é a alegria quem desce primeiro.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.15,
+   "sec": 2.87,
    "window": 12.4,
    "ru_sec": 3.86,
    "syl_ru": 3.9,
-   "syl": 5.1
+   "syl": 5.6,
+   "pick": "r47495298567"
   },
   {
    "i": 141,
    "name": "Рон",
    "t": 327.415,
    "ru": "Ура-а! Вжик! Как по маслу!",
-   "text": "Ebaaa! Zuum! Que nem manteiga!",
-   "heard": "É barrazo um que nem manteiga.",
-   "clear": 60.0,
+   "text": "Ebaa! Desliza que nem manteiga!",
+   "src": "kokoro:pf_dora",
+   "heard": "É báu a desliza que nem manteiga.",
+   "clear": 80.0,
    "extra": 3,
-   "shift": 1.5,
-   "speed": 0.9,
+   "shift": 0.0,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.84,
+   "sec": 2.27,
    "window": 2.76,
    "ru_sec": 2.54,
    "syl_ru": 3.2,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47495298567"
   },
   {
    "i": 147,
@@ -1837,37 +1998,46 @@
    "t": 343.522,
    "ru": "Ух! Быстро-быстро!",
    "text": "Uau! Que rápido!",
+   "src": "kokoro:pm_alex",
    "heard": "Uau, que rápidos!",
    "clear": 66.7,
    "extra": 1,
-   "shift": -1.6,
+   "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.37,
+   "sec": 1.36,
    "window": 1.48,
    "ru_sec": 1.26,
    "syl_ru": 4.0,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47495274826"
   },
   {
    "i": 148,
    "name": "Филя",
    "t": 345.086,
    "ru": "Санки скользят! А мы смеёмся!",
-   "text": "Trenó escorrega, a gente ri!",
-   "heard": "Trânais Correga, a gente ri.",
-   "clear": 60.0,
-   "extra": 2,
-   "shift": 1.7,
-   "speed": 0.92,
-   "tempo": 1.0,
+   "text": "O trenó desliza e a gente ri!",
+   "takes": [
+    3.28,
+    3.56
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.56,
+   "heard": "O treno desliza e a gente ri.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.846,
+   "tempo": 1.04,
    "over": 0.0,
-   "sec": 2.15,
+   "sec": 2.29,
    "window": 2.28,
    "ru_sec": 2.06,
    "syl_ru": 3.9,
-   "syl": 4.7
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 154,
@@ -1876,13 +2046,14 @@
    "ru": "А теперь игра! Скользко или не скользко? Я спрашиваю, вы отвечаете!",
    "text": "Agora, um jogo! Escorrega ou não? Eu pergunto, vocês respondem!",
    "takes": [
-    3.53,
-    3.13
+    4.14,
+    3.94
    ],
-   "mos": 3.53,
-   "heard": "Agora é um jogo escorrega ou não? Eu pergunto vocês respondem.",
+   "src": "kokoro:pf_dora",
+   "mos": 4.14,
+   "heard": "Agora um jogo escorrega ou não? Eu pergunto vocês respondem.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -1891,27 +2062,30 @@
    "window": 5.75,
    "ru_sec": 5.53,
    "syl_ru": 3.8,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47495274826"
   },
   {
    "i": 155,
    "name": "Барсик",
    "t": 355.264,
    "ru": "Лёд на луже?",
-   "text": "O gelo da poça?",
+   "text": "E o gelo da poça?",
    "qrise": 3.0,
-   "heard": "O Geno da Poça.",
-   "clear": 75.0,
+   "src": "kokoro:pf_dora",
+   "heard": "e o gênero da poça.",
+   "clear": 80.0,
    "extra": 1,
-   "shift": 0.0,
-   "speed": 1.154,
-   "tempo": 1.0,
-   "over": 0.0,
+   "shift": -3.0,
+   "speed": 1.157,
+   "tempo": 1.08,
+   "over": 0.01,
    "sec": 1.1,
    "window": 1.1,
    "ru_sec": 0.88,
    "syl_ru": 4.6,
-   "syl": 5.5
+   "syl": 6.3,
+   "pick": "r47495274826"
   },
   {
    "i": 156,
@@ -1919,97 +2093,126 @@
    "t": 356.442,
    "ru": "Скользко!",
    "text": "Escorrega, sim!",
-   "mos": 4.16,
-   "heard": "Escorrega sim.",
+   "takes": [
+    4.05,
+    4.11
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 4.11,
+   "heard": "Escorrega sim!",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.102,
-   "tempo": 1.04,
+   "speed": 1.119,
+   "tempo": 1.05,
    "over": 0.0,
-   "sec": 1.02,
+   "sec": 1.01,
    "window": 1.02,
    "ru_sec": 0.8,
    "syl_ru": 2.5,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 157,
    "name": "Барсик",
    "t": 357.542,
    "ru": "Пушистый снег?",
-   "text": "Neve fofinha?",
+   "text": "E a neve fofa?",
    "qrise": 3.0,
-   "heard": "Neve for Finia.",
-   "clear": 50.0,
-   "extra": 2,
+   "src": "kokoro:pf_dora",
+   "heard": "E a neve forfa.",
+   "clear": 75.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.92,
-   "tempo": 1.0,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 1.18,
+   "sec": 1.29,
    "window": 1.29,
    "ru_sec": 1.07,
    "syl_ru": 3.7,
-   "syl": 4.2
+   "syl": 4.7,
+   "pick": "r47495298567"
   },
   {
    "i": 158,
    "name": "Топа",
    "t": 358.91,
    "ru": "Не скользко! Скрип-скрип!",
-   "text": "Não escorrega! Crec-crec!",
-   "heard": "Não escorrega, crack, crack.",
-   "clear": 50.0,
-   "extra": 2,
+   "text": "Não escorrega! Ela range!",
+   "takes": [
+    4.22,
+    4.28
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 4.28,
+   "heard": "Não escorrega ela, Range.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.65,
+   "sec": 1.77,
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 3.0,
-   "syl": 4.3
+   "syl": 5.1,
+   "pick": "r47495298567"
   },
   {
    "i": 159,
    "name": "Барсик",
    "t": 360.85,
    "ru": "Мокрая тарелка?",
-   "text": "Prato molhado?",
+   "text": "E o prato molhado?",
+   "takes": [
+    3.74,
+    3.79
+   ],
    "qrise": 3.0,
-   "heard": "Pratos molhados.",
-   "clear": 0.0,
-   "extra": 2,
-   "shift": -1.9,
-   "speed": 1.0,
+   "src": "kokoro:pf_dora",
+   "mos": 3.79,
+   "heard": "e o Prato Molhado.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.223,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.08,
+   "sec": 1.16,
    "window": 1.33,
    "ru_sec": 1.11,
    "syl_ru": 4.5,
-   "syl": 4.6
+   "syl": 6.0,
+   "pick": "r47495274826"
   },
   {
    "i": 160,
    "name": "Рон",
    "t": 362.262,
    "ru": "Скользко! Вжик!",
-   "text": "Escorrega! Zuum!",
-   "heard": "Escorrega Zoom.",
-   "clear": 50.0,
-   "extra": 1,
-   "shift": 0.0,
+   "text": "Escorrega muito!",
+   "takes": [
+    3.57,
+    3.81
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.81,
+   "heard": "Escorrega muito!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.9,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.27,
+   "sec": 1.33,
    "window": 1.73,
    "ru_sec": 1.51,
    "syl_ru": 2.0,
-   "syl": 3.9
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 166,
@@ -2018,23 +2221,25 @@
    "ru": "Сухая тарелка?",
    "text": "Prato seco?",
    "takes": [
-    3.81,
-    4.25
+    3.43,
+    3.75
    ],
    "qrise": 3.0,
-   "mos": 4.25,
+   "src": "kokoro:pf_dora",
+   "mos": 3.75,
    "heard": "Prato seco.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.17,
+   "sec": 1.21,
    "window": 1.37,
    "ru_sec": 1.16,
    "syl_ru": 4.3,
-   "syl": 3.4
+   "syl": 3.3,
+   "pick": "r47495298567"
   },
   {
    "i": 167,
@@ -2043,22 +2248,24 @@
    "ru": "Не скользко!",
    "text": "Não escorrega!",
    "takes": [
-    3.93,
-    3.29
+    3.27,
+    3.34
    ],
-   "mos": 3.93,
+   "src": "kokoro:pf_dora",
+   "mos": 3.34,
    "heard": "Não escorrega.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
-   "speed": 1.14,
+   "shift": 2.2,
+   "speed": 1.108,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 1.03,
    "window": 1.17,
    "ru_sec": 0.95,
    "syl_ru": 3.2,
-   "syl": 4.8
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 168,
@@ -2067,18 +2274,20 @@
    "ru": "Лёд, посыпанный песком?",
    "text": "Gelo com areia?",
    "qrise": 3.0,
-   "heard": "Gelo com areias.",
+   "src": "kokoro:pf_dora",
+   "heard": "Gelo com madeias.",
    "clear": 66.7,
    "extra": 1,
-   "shift": -1.6,
+   "shift": -2.1,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.26,
+   "sec": 1.27,
    "window": 1.77,
    "ru_sec": 1.55,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 3.9,
+   "pick": "r47495274826"
   },
   {
    "i": 169,
@@ -2086,18 +2295,25 @@
    "t": 370.637,
    "ru": "Не скользко! Песок цепляется!",
    "text": "Não escorrega! A areia segura!",
-   "heard": "Não escorrega a ideia segura.",
-   "clear": 80.0,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.0,
+   "takes": [
+    4.16,
+    4.19
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 4.19,
+   "heard": "Não escorrega a Areia Segura.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.6,
+   "speed": 0.936,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.11,
+   "sec": 1.99,
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 4.1,
-   "syl": 5.2
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 170,
@@ -2106,10 +2322,11 @@
    "ru": "Все́ угадали! Молодцы!",
    "text": "Acertaram tudo! Muito bem!",
    "takes": [
-    3.83,
-    3.53
+    3.91,
+    3.8
    ],
-   "mos": 3.83,
+   "src": "kokoro:pf_dora",
+   "mos": 3.91,
    "heard": "Acertaram tudo muito bem.",
    "clear": 100.0,
    "extra": 0,
@@ -2121,7 +2338,8 @@
    "window": 6.31,
    "ru_sec": 1.69,
    "syl_ru": 4.7,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 171,
@@ -2130,10 +2348,11 @@
    "ru": "Нарисую лёд. И тоненькую водичку сверху.",
    "text": "Desenho o gelo. E a camadinha de água.",
    "takes": [
-    4.31,
-    4.3
+    4.32,
+    4.27
    ],
-   "mos": 4.31,
+   "src": "kokoro:pf_dora",
+   "mos": 4.32,
    "heard": "Desenhe o gelo e a camadinha de água.",
    "clear": 87.5,
    "extra": 1,
@@ -2141,11 +2360,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.4,
+   "sec": 2.31,
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 3.7,
-   "syl": 6.2
+   "syl": 6.5,
+   "pick": "r47495274826"
   },
   {
    "i": 172,
@@ -2154,10 +2374,11 @@
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Vamos lembrar o que aprendemos.",
    "takes": [
-    4.04,
-    3.86
+    3.81,
+    3.78
    ],
-   "mos": 4.04,
+   "src": "kokoro:pm_alex",
+   "mos": 3.81,
    "heard": "Vamos lembrar o que aprendemos.",
    "clear": 100.0,
    "extra": 0,
@@ -2169,7 +2390,8 @@
    "window": 2.42,
    "ru_sec": 2.2,
    "syl_ru": 4.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47495274826"
   },
   {
    "i": 173,
@@ -2177,9 +2399,9 @@
    "t": 385.583,
    "ru": "У льда сверху есть тоненькая плёнка воды́. Её не ви́дно.",
    "text": "O gelo tem uma camadinha de água. Ninguém vê.",
-   "mos": 2.35,
-   "heard": "Por gelo tem uma camadinha de água, ninguém vê.",
-   "clear": 88.9,
+   "src": "kokoro:pf_dora",
+   "heard": "Pugilo tem uma camadinha de água, ninguém vê.",
+   "clear": 77.8,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.81,
@@ -2189,7 +2411,8 @@
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 5.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 174,
@@ -2198,10 +2421,11 @@
    "ru": "Лапа едет по водичке. Как по мокрой тарелке. Поэтому скользко.",
    "text": "A pata desliza na aguinha, como no prato molhado!",
    "takes": [
-    3.65,
-    2.88
+    3.24,
+    3.54
    ],
-   "mos": 3.65,
+   "src": "kokoro:pf_dora",
+   "mos": 3.54,
    "heard": "A pata desliza na guinha como no prato molhado.",
    "clear": 88.9,
    "extra": 1,
@@ -2209,11 +2433,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.12,
+   "sec": 3.02,
    "window": 5.08,
    "ru_sec": 4.86,
    "syl_ru": 4.1,
-   "syl": 5.8
+   "syl": 6.0,
+   "pick": "r47495274826"
   },
   {
    "i": 175,
@@ -2222,22 +2447,24 @@
    "ru": "А у снежинок лучики. Они цепляются за лапы. Поэтому по снегу не скользко.",
    "text": "E os flocos têm pontinhas. Elas se prendem nas patas. Por isso a neve não escorrega.",
    "takes": [
-    4.34,
-    4.29
+    4.11,
+    4.32
    ],
-   "mos": 4.34,
-   "heard": "e os flocos têm pontinhas, elas se prendem nas patas, por isso a neve não escorrega.",
+   "src": "kokoro:pm_alex",
+   "mos": 4.32,
+   "heard": "e os flocos tem pontinhas, elas se prendem nas patas, por isso a neve não escorrega.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.12,
+   "sec": 5.1,
    "window": 6.05,
    "ru_sec": 5.83,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 176,
@@ -2245,9 +2472,11 @@
    "t": 400.368,
    "ru": "А на сильном морозе водички меньше. И лёд скользит меньше.",
    "text": "No frio forte, menos aguinha. O gelo escorrega menos.",
-   "heard": "No frio forte menos a guinha, o gelo escorrega menos.",
-   "clear": 88.9,
-   "extra": 2,
+   "src": "kokoro:pf_dora",
+   "mos": 3.86,
+   "heard": "No frio forte e menos aguinha, o gelo escorrega menos.",
+   "clear": 100.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -2256,7 +2485,8 @@
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 4.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 177,
@@ -2265,10 +2495,11 @@
    "ru": "А под коньком водички больше. Поэтому коньки едут быстро.",
    "text": "E embaixo do patim tem mais aguinha. Por isso correm.",
    "takes": [
-    2.76,
-    2.33
+    2.77,
+    2.57
    ],
-   "mos": 2.76,
+   "src": "kokoro:pf_dora",
+   "mos": 2.77,
    "heard": "E embaixo do patim tem mais aguinha, por isso correm.",
    "clear": 100.0,
    "extra": 0,
@@ -2276,11 +2507,12 @@
    "speed": 0.8,
    "tempo": 1.01,
    "over": 0.03,
-   "sec": 3.56,
+   "sec": 3.55,
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 5.4,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 178,
@@ -2288,6 +2520,7 @@
    "t": 408.379,
    "ru": "И никакого масла! Только водичка!",
    "text": "E nada de manteiga! Só aguinha!",
+   "src": "kokoro:pf_dora",
    "heard": "E nada de manteiga, só a guinha.",
    "clear": 83.3,
    "extra": 2,
@@ -2295,11 +2528,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.07,
+   "sec": 2.25,
    "window": 2.67,
    "ru_sec": 2.45,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 184,
@@ -2307,15 +2541,12 @@
    "t": 413.61,
    "ru": "Ребята, на льду ходите маленькими шажками. Как пингвин!",
    "text": "Crianças, no gelo andem com passinhos. Como pinguim!",
-   "takes": [
-    2.47,
-    2.52
-   ],
+   "src": "kokoro:pf_dora",
    "mos": 2.52,
    "heard": "Crianças no gelo andem com pacinhos, como pinguim.",
    "clear": 87.5,
    "extra": 1,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
@@ -2323,7 +2554,8 @@
    "window": 3.58,
    "ru_sec": 3.37,
    "syl_ru": 5.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47495274826"
   },
   {
    "i": 185,
@@ -2331,18 +2563,25 @@
    "t": 417.275,
    "ru": "И держите маму или папу за руку.",
    "text": "E segurem a mão da mamãe ou do papai.",
+   "takes": [
+    3.9,
+    3.95
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 3.95,
    "heard": "e segurem a mão da mamãe ou do papai.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": 1.7,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.48,
+   "sec": 2.6,
    "window": 2.62,
    "ru_sec": 2.4,
    "syl_ru": 5.4,
-   "syl": 5.2
+   "syl": 5.0,
+   "pick": "r47495274826"
   },
   {
    "i": 186,
@@ -2350,6 +2589,12 @@
    "t": 419.973,
    "ru": "А на лёд на речке не выходите. Он может треснуть!",
    "text": "E não pisem no gelo do rio. Ele pode rachar!",
+   "takes": [
+    3.62,
+    3.59
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.62,
    "heard": "e não pizem no gelo do rio, ele pode rachar.",
    "clear": 90.0,
    "extra": 1,
@@ -2357,11 +2602,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.19,
+   "sec": 2.81,
    "window": 3.65,
    "ru_sec": 3.43,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 187,
@@ -2369,6 +2615,7 @@
    "t": 423.701,
    "ru": "А с горки катайтесь на санках! Им скользко — и весело!",
    "text": "Desçam o morro de trenó! É divertido!",
+   "src": "kokoro:pf_dora",
    "heard": "Desce um morro de trenó é divertido.",
    "clear": 71.4,
    "extra": 2,
@@ -2376,11 +2623,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.37,
+   "sec": 2.38,
    "window": 5.32,
    "ru_sec": 3.56,
    "syl_ru": 4.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 189,
@@ -2388,6 +2636,12 @@
    "t": 431.417,
    "ru": "Ой… Что-то я спать хочу. Прямо до весны бы поспал.",
    "text": "Ai… Tô com sono. Dormiria até a primavera.",
+   "takes": [
+    4.2,
+    4.11
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 4.2,
    "heard": "Aí tô com sono, dormiria até a primavera.",
    "clear": 100.0,
    "extra": 0,
@@ -2399,7 +2653,8 @@
    "window": 4.97,
    "ru_sec": 4.75,
    "syl_ru": 3.2,
-   "syl": 5.6
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 190,
@@ -2407,6 +2662,7 @@
    "t": 436.464,
    "ru": "До весны? Это же целая зима!",
    "text": "Até a primavera? O inverno todo!",
+   "src": "kokoro:pf_dora",
    "heard": "Até a primavera, o inverno todos.",
    "clear": 83.3,
    "extra": 1,
@@ -2418,7 +2674,8 @@
    "window": 2.83,
    "ru_sec": 2.46,
    "syl_ru": 4.1,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r47495274826"
   },
   {
    "i": 192,
@@ -2426,6 +2683,12 @@
    "t": 441.679,
    "ru": "А мой дедушка спит всю зи́му. В берлоге.",
    "text": "Meu vô dorme o inverno todo. Na toca.",
+   "takes": [
+    3.5,
+    3.65
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 3.65,
    "heard": "Meu vô dorme o inverno todo na toca.",
    "clear": 100.0,
    "extra": 0,
@@ -2433,11 +2696,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.62,
+   "sec": 2.64,
    "window": 3.25,
    "ru_sec": 3.03,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 4.9,
+   "pick": "r47495274826"
   },
   {
    "i": 193,
@@ -2446,18 +2710,20 @@
    "ru": "Всю зи́му? И не просыпается?",
    "text": "O inverno todo? E não acorda?",
    "qrise": 3.0,
+   "src": "kokoro:pf_dora",
    "heard": "O inverno todo e não acordas.",
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.18,
+   "sec": 2.0,
    "window": 2.54,
    "ru_sec": 2.32,
    "syl_ru": 3.9,
-   "syl": 5.1
+   "syl": 5.5,
+   "pick": "r47495274826"
   },
   {
    "i": 194,
@@ -2465,18 +2731,25 @@
    "t": 447.634,
    "ru": "Топа, не засыпай! Мы ещё снеговика не слепили!",
    "text": "Topa, não dorme! Falta o boneco de neve!",
-   "heard": "Topa, não dorme, falta o boneco de neve.",
-   "clear": 100.0,
-   "extra": 0,
+   "takes": [
+    3.3,
+    3.33
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 3.33,
+   "heard": "Topa, não dorme, falta o boneco de neves.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.46,
+   "sec": 3.08,
    "window": 3.55,
    "ru_sec": 3.33,
    "syl_ru": 5.1,
-   "syl": 5.7
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 195,
@@ -2484,56 +2757,67 @@
    "t": 451.265,
    "ru": "Я только чуть-чуть… Одним глазом…",
    "text": "Só um pouquinho… Um olho só…",
-   "heard": "Só um pouquinho, um ódio só.",
-   "clear": 83.3,
-   "extra": 1,
+   "takes": [
+    3.87,
+    3.68
+   ],
+   "src": "kokoro:pm_alex",
+   "mos": 3.87,
+   "heard": "Só um pouquinho, um olho só.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.77,
+   "sec": 2.01,
    "window": 4.1,
    "ru_sec": 3.88,
    "syl_ru": 2.3,
-   "syl": 5.1
+   "syl": 4.5,
+   "pick": "r47495274826"
   },
   {
    "i": 199,
    "name": "Рон",
    "t": 458.26,
    "ru": "Он уснул! Прямо стоя!",
-   "text": "Ele dormiu! Em pé!",
-   "heard": "Tele-dormiu em pés.",
-   "clear": 50.0,
-   "extra": 2,
+   "text": "Olha, ele dormiu de pé!",
+   "src": "kokoro:pf_dora",
+   "heard": "Olha ele dormiu de pés.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.33,
+   "sec": 1.68,
    "window": 2.22,
    "ru_sec": 2.0,
    "syl_ru": 3.0,
-   "syl": 4.5
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 200,
    "name": "Филя",
    "t": 460.564,
    "ru": "Ти́ше! Пусть поспит.",
-   "text": "Psiu, silêncio! Deixa dormir.",
-   "heard": "Seu silêncio deixa dormir.",
+   "text": "Silêncio! Deixa ele dormir.",
+   "src": "kokoro:pf_dora",
+   "heard": "Silêncio, deixe ele dormir.",
    "clear": 75.0,
    "extra": 1,
-   "shift": 1.7,
-   "speed": 1.2,
+   "shift": 0.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.56,
+   "sec": 1.7,
    "window": 1.75,
    "ru_sec": 1.52,
    "syl_ru": 3.3,
-   "syl": 5.1
+   "syl": 5.3,
+   "pick": "r47495274826"
   },
   {
    "i": 201,
@@ -2541,18 +2825,25 @@
    "t": 462.39,
    "ru": "Медвежата зимой спят много-много. Так у медведей заведено.",
    "text": "Os ursinhos dormem muito no inverno. Ursos são assim.",
-   "heard": "Os orcinhos dormem muito no inverno, ursos são assim.",
-   "clear": 88.9,
+   "takes": [
+    2.3,
+    2.41
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 2.41,
+   "heard": "com os ursinhos dormem muito no inverno, ursos são assim.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.0,
+   "speed": 0.8,
+   "tempo": 1.06,
    "over": 0.0,
-   "sec": 3.53,
+   "sec": 3.58,
    "window": 3.58,
    "ru_sec": 3.36,
    "syl_ru": 6.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47495274826"
   },
   {
    "i": 202,
@@ -2560,7 +2851,13 @@
    "t": 466.048,
    "ru": "А как они узнают, что пришла зима? У них будильник?",
    "text": "E como sabem que o inverno chegou? Têm despertador?",
+   "takes": [
+    3.64,
+    3.58
+   ],
    "qrise": 3.0,
+   "src": "kokoro:pf_dora",
+   "mos": 3.64,
    "heard": "E como sabem que o inverno chegou, tem despertador.",
    "clear": 100.0,
    "extra": 0,
@@ -2568,11 +2865,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.79,
+   "sec": 2.81,
    "window": 3.5,
    "ru_sec": 3.28,
    "syl_ru": 4.9,
-   "syl": 6.1
+   "syl": 6.0,
+   "pick": "r47495274826"
   },
   {
    "i": 207,
@@ -2580,18 +2878,20 @@
    "t": 471.638,
    "ru": "Почему медве́ди спят всю зи́му? Вот это загадка! Завтра узнаем!",
    "text": "Por que os ursos dormem o inverno todo? Que mistério! Amanhã a gente vê!",
-   "heard": "Porque os ursos dormem o inverno todo, que mistério, amanhã a gente vê.",
-   "clear": 85.7,
-   "extra": 1,
+   "src": "kokoro:pf_dora",
+   "heard": "Porque os ursos dormem no inverno todo, que mistério, amanhã a gente vê.",
+   "clear": 78.6,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.7,
+   "sec": 4.06,
    "window": 6.29,
    "ru_sec": 4.47,
    "syl_ru": 4.5,
-   "syl": 5.1
+   "syl": 5.9,
+   "pick": "r47495274826"
   },
   {
    "i": 208,
@@ -2599,21 +2899,28 @@
    "t": 478.006,
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Gostou do desenho? Peça pra mamãe ou papai curtir e se inscrever no canal. Até o próximo episódio!",
-   "heard": "Gostou do desenho? Peça pra mamãe, o papai curtir e se inscrever no canal. Até o próximo episódio!",
+   "takes": [
+    2.03,
+    2.34
+   ],
+   "src": "kokoro:pf_dora",
+   "mos": 2.34,
+   "heard": "Gostou do desenho? Peça pra mamãe, rou papai, curtir e se inscrever no canal. Até o próximo episódio!",
    "clear": 94.4,
    "extra": 1,
    "shift": 2.2,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.14,
+   "sec": 6.16,
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47495274826"
   }
  ],
- "mos_avg": 3.33,
+ "mos_avg": 3.39,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -2635,5 +2942,9 @@
   168,
   193,
   202
- ]
+ ],
+ "picks": {
+  "r47495298567": 17,
+  "r47495274826": 101
+ }
 }
