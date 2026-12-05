@@ -334,12 +334,14 @@ if SEQ:
     _beats = [float(v) for v in A.get("beats", "0,1,2,4,5,6,8,9,10,11.5,12").split(",")]
     _f0 = int(A.get("fimp0", "21"))
     SEQ_FIMP = [int(round(_f0 + b * 60 / _bpm * 30)) for b in _beats]
-    SEQ_FR = [max(2, int(round(fi - _ff))) for fi in SEQ_FIMP]
+    # шар после короткой ноты (восьмая «the» → «way») падает с большей высоты: иначе встаёт на место, пока прошлый ещё прямо под ним
+    SEQ_H = [float(A.get("hd2", "0.6")) if i and _beats[i] - _beats[i - 1] < 1 else H0 for i in range(len(_beats))]
+    SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
     _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
     SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
     _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
     SEQ_XY = [(0.0, 0.0)] + [(float(_rj.uniform(-1, 1)) * float(A.get("jx", "0.025")), float(_rj.uniform(-1, 1)) * float(A.get("jy", "0.02"))) for _ in range(len(_beats) - 1)]
-    print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, flush=True)
+    print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, "высоты:", SEQ_H, flush=True)
 SHRINK = float(A.get("shrink", "0.998"))         # осколки чуть сжаты к своему центру (0,985 — видна сетка трещин)
 ORN_COL = {
     "red": {"Base Color": (0.62, 0.012, 0.02, 1), "Metallic": 0.55, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.03},
@@ -357,6 +359,7 @@ bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
 slab.hide_render = True
 slab.display_type = "WIRE"
 add_rb(slab, "PASSIVE", "BOX", friction=0.6, rest=0.25)
+slab.rigid_body.collision_collections = [i in (0, 1) for i in range(20)]      # пол — для всех: и осколков (слой 1), и колпачков (слой 2)
 rng_o = np.random.default_rng(SEED)
 dyn = []                                         # всё, что движется: осколки, колпачки, шарики (порядок = столбцы pos.npz)
 NSHARD = 0
@@ -507,12 +510,12 @@ def fib_sphere(n, jit):
     return p / np.linalg.norm(p, axis=1, keepdims=True)
 
 
-def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0):
+def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None):
     """Сфера → ячейки Вороного по поверхности → осколки (стенка 2 мм), склеенные ломкими связями.
     fimp — кадр удара (свой у каждого шара в режиме seq), fr — кадр, когда шар отпускают (до него он «припаркован» вне сцены)."""
     global NSHARD
     fimp = F_IMP if fimp is None else fimp
-    cz = H0 + ORN_R
+    cz = (H0 if h is None else h) + ORN_R
     if look:
         mat = look_material(look + "," + look)
     else:
@@ -585,7 +588,9 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0):
     loop.parent = cap
     loop.matrix_parent_inverse = cap.matrix_world.inverted()
     if not ANIM:
-        add_rb(cap, "ACTIVE", "CONVEX_HULL", friction=0.5, rest=0.2, mass=0.004)
+        add_rb(cap, "ACTIVE", "CONVEX_HULL", friction=0.5, rest=0.2, mass=float(A.get("capm", "0.004")))
+        if SEQ:                                  # колпачок не сталкивается с осколками (только с полом): иначе задевал соседние осколки,
+            cap.rigid_body.collision_collections = [i == 1 for i in range(20)]   # слабые связи (thr) рвались и он слетал ещё в полёте
     dyn.append(cap)
     NSHARD += len(pieces) + 1
     if True:   # для кадра: до удара — целый гладкий шар (едет вместе с колпачком), осколки появляются в момент удара
@@ -672,7 +677,7 @@ if SEQ:
     for i in range(len(SEQ_FIMP)):
         cx, cyo = SEQ_XY[i]
         fr_i = SEQ_FR[i] if SEQ_FR[i] > 3 else None      # первый шар падает с самого начала (в первом кадре уже летит)
-        CENTERS.append((cx, make_ornament(cx, "red", fimp=SEQ_FIMP[i], look=SEQ_SKIN[i], fr=fr_i, cyo=cyo, k_=i)))
+        CENTERS.append((cx, make_ornament(cx, "red", fimp=SEQ_FIMP[i], look=SEQ_SKIN[i], fr=fr_i, cyo=cyo, k_=i, h=SEQ_H[i])))
 else:
     for i, col in enumerate(COLS):
         cx = (i - (len(COLS) - 1) / 2) * 2 * OXO
