@@ -1,2 +1,2 @@
-# 06.12 — снять таймер со старого Shorts 48 (перезалит с призывом: qahBPVmIIy8)
-cancel SsEszuDl3UU
+# 06.12 — проба удаления старого Shorts 48
+delete --dry SsEszuDl3UU
