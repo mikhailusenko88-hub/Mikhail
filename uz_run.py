@@ -56,6 +56,11 @@ MAP_FROM, MAP_UNTIL = dt.date(2026, 12, 2), dt.date(2026, 12, 6)
 #    Ролики собраны заранее: chat/*.mp4, очередь chat/queue.json (uz_chats.py). Кончились — слот снова машины.
 #    Проверка 11.12: просмотры и «просмотрено» переписок против машин и «Xarita». Откат: CHAT_UNTIL = CHAT_FROM - 1 день.
 CHAT_FROM, CHAT_UNTIL, CHAT_SLOT = dt.date(2026, 12, 5), dt.date(2026, 12, 10), 3
+# H60 (06.12.2026, Михаил: «Oila chati», «3 переписки в день»): первая узбекская переписка «Oyijon» — 4,7K за сутки
+#    (лучший ролик канала, досматривают заметно лучше гонок; гонки — около 1K). Канал переименован в «Oila chati», с 07.12 все три
+#    слота — переписки из chat/queue.json, гонок нет. Переписки кончились — слот пропускается (статус «НУЖНЫ ПЕРЕПИСКИ»),
+#    гонки не выходят. Проверка 13.12: медиана переписок за 48 ч и досмотр. Откат: CHAT_ALL_FROM = None.
+CHAT_ALL_FROM = dt.date(2026, 12, 7)
 MASS_BIG = {"cars": ["Cobalt", "Gentra", "Nexia"], "cities": ["Toshkent", "Samarqand"], "map": ["Toshkent", "Samarqand"]}
 MASS_BIG_N = 1
 PLAYLIST.update({"mass_cars": "1000 ta shar · Qaysi mashina yutadi?", "mass_cities": "1000 ta shar · Qaysi shahar yutadi?",
@@ -528,11 +533,16 @@ def main():
         except Exception as e:  # noqa: BLE001 — просьбы из комментариев не должны мешать выкладке
             log(f"просьбы из комментариев: ошибка {type(e).__name__}: {str(e)[:150]}")
 
-    if req["league"] == "chat" or (MASS_ON and req["league"] == "auto" and slot == CHAT_SLOT
-                                   and CHAT_FROM <= d <= CHAT_UNTIL):
+    chat_all = CHAT_ALL_FROM is not None and d >= CHAT_ALL_FROM and req["league"] == "auto"
+    if req["league"] == "chat" or chat_all or (MASS_ON and req["league"] == "auto" and slot == CHAT_SLOT
+                                               and CHAT_FROM <= d <= CHAT_UNTIL):
         c = next_chat(state)
         if c:
             run_chat(d, slot, c, mode, yt, state, t0)
+            return
+        if chat_all:
+            log("готовых переписок нет — слот пропускаю (гонки на «Oila chati» не выходят)")
+            write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — очередь chat/queue.json пуста")
             return
         log("готовых переписок нет — слот как обычно")
 

@@ -9,7 +9,7 @@ import ytkey
 
 API = "https://www.googleapis.com/youtube/v3"
 UP = "https://www.googleapis.com/upload/youtube/v3"
-CHANNEL_MUST = "yutadi"            # защита: выкладываем только на «Kim yutadi?»
+CHANNEL_MUST = ("yutadi", "oila chati")   # защита: выкладываем только на «Kim yutadi?» (с 06.12.2026 — «Oila chati»)
 
 
 def token(cid, sec, rt):
@@ -66,7 +66,7 @@ def channel_title(access):
 
 def wrong_channel(c, expect_id=None):
     """Почему этот канал не наш (или None, если наш)."""
-    if CHANNEL_MUST not in c["title"].lower():
+    if not any(m in c["title"].lower() for m in CHANNEL_MUST):
         return f"вход сделан не в тот канал: «{c['title']}»"
     if c["handle"] in OTHER:
         return f"это другой канал ({c['handle']}), хоть и называется «{c['title']}»"
