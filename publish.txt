@@ -1,2 +1,2 @@
-# 06.12 — проба удаления старого Shorts 47
-delete --dry mo3RpUsQENk
+# 06.12 — удалить старый Shorts 47 (закрыт, без таймера, без просмотров; двойник VO5buMhtC_s с призывом)
+delete mo3RpUsQENk
