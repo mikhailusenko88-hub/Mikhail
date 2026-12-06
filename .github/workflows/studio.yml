@@ -73,7 +73,8 @@ jobs:
           perl -e 'alarm 300; exec @ARGV' node eng/tools/multik/test/lezhit.js "scripts/${{ steps.req.outputs.name }}.txt" --json > out/lezhit.json 2> out/lezhit_err.txt || true   # упал и лежит (04.12)
           python qa.py out "$FF" 2> out/qa_err.txt || true
           V="$(ls -S out/video/*.mp4 2>/dev/null | head -1)"; SH="$(ls out/video/*Shorts*.mp4 2>/dev/null | head -1)"
-          if [ -n "$SH" ]; then cp "$SH" "ep-${{ steps.req.outputs.name }}-shorts.mp4"; fi
+          # 06.12.2026 (Михаил): в конце Shorts — призыв «лайк + подписаться» (заставка ~6 с, голос призыва из конца серии); без заставки — ep-…-shorts-raw.mp4
+          if [ -n "$SH" ]; then cp "$SH" "ep-${{ steps.req.outputs.name }}-shorts-raw.mp4"; python shorts_cta.py "$SH" "$V" out/files/speech.json "ep-${{ steps.req.outputs.name }}-shorts.mp4" --ff="$FF" || cp "$SH" "ep-${{ steps.req.outputs.name }}-shorts.mp4"; fi
           if [ -n "$V" ]; then cp "$V" "ep-${{ steps.req.outputs.name }}.mp4"; "$FF" -y -loglevel error -i "$V" -vf scale=960:540 -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 96k -movflags +faststart "ep-${{ steps.req.outputs.name }}-540.mp4"; ls -la ep-*.mp4; fi
       - name: Файлы — в релиз
         env:
