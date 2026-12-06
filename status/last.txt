@@ -1,10 +1,14 @@
-ВЫЛОЖЕНО 2026-12-06 слот 3: переписка №2 uz_xotin https://youtube.com/shorts/16Wxrb6FwUA, за 17 с
+ТЕСТ ОК: переписка №3 uz_oyi_seul готова (не выложена)
 
 {
- "title": "Xotinim: «Non olib kel» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Xotinim bilan yozishma 🙂\n\n— Uyga kelayotganda non olib kel\n— Xoʻp\n— Yana pomidor, kartoshka, piyoz\n— Xoʻp\n— Goʻsht, guruch, sabzi ham\n— Bugun osh qilamizmi? 😍\n— Yoʻq, mehmonlar keladi\n— Qanaqa mehmonlar?\n— Onam, opam va ularning bolalari 🙂\n— Unda nonni koʻproq olaman 😅\n\nПереписка (перевод):\n— По дороге домой купи хлеба\n— Хорошо\n— И помидоры, картошку, лук\n— Хорошо\n— Мясо, рис и морковь тоже\n— Сегодня плов делаем?\n— Нет, гости придут\n— Какие гости?\n— Мама, сестра и их дети\n— Тогда хлеба возьму побольше 😅\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n\n#yozishma #ozbekiston #uzbekistan #kulgili #prikol #переписка #shorts",
+ "title": "Oyijon: «Uyga kel, osh qildim» 😂 Yozishma · Переписка с мамой #shorts",
+ "description": "Oyijon bilan yozishma 🙂\n\n— Bolam, ovqatlandingmi?\n— Ha, oyi\n— Nima yeding?\n— Ramen 🙂\n— Bu ovqat emas\n— Uyga kel, osh qilib qoʻydim 😍\n— Oyi, men Seulda ishlayman 😅\n— Samolyotda 7 soat. Osh sovib ulgurmaydi 🙂\n\nПереписка (перевод):\n— Сынок, ты поел?\n— Да, мам\n— Что ел?\n— Рамен 🙂\n— Это не еда\n— Приезжай домой, я плов сделала 😍\n— Мам, я в Сеуле работаю 😅\n— Самолётом 7 часов. Плов остыть не успеет 🙂\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\nObuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
+  "yozishmalar",
   "yozishma",
+  "kulgu",
+  "hazil",
+  "oila",
   "ozbekcha",
   "kulgili",
   "prikol",
@@ -15,10 +19,7 @@
 }
 
 --- журнал (время Ташкента) ---
-20:21:57 режим publish, событие workflow_dispatch
-20:21:57 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-20:22:11 комментарии: роликов просмотрено: 15, комментариев: 0
-20:22:11 переписка №2: uz_xotin (chat/uz_xotin.mp4, 8.2 МБ)
-20:22:13 YouTube: https://youtube.com/shorts/16Wxrb6FwUA
-20:22:14 в плейлисте
-20:22:14 статус: public uploaded
+23:27:30 режим test, событие push
+23:27:32   переписка uz_oyi_seul: 8 сообщений, ролик 20.7 с
+23:27:56 переписка uz_oyi_seul отрендерена за 26 с
+23:27:56 переписка №3: uz_oyi_seul (chat/uz_oyi_seul.mp4, 5.0 МБ)
