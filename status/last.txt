@@ -1,93 +1,93 @@
-ВЫЛОЖЕНО #96 2026-12-05 слот 3: Shorts https://youtube.com/shorts/YD-9zaZ4w7Q (public, без длинного), за 269 с
+ВЫЛОЖЕНО #97 2026-12-06 слот 1: Shorts https://youtube.com/shorts/K9pq-d4mt2M (public, без длинного), за 535 с
 
 {
- "title": "Mexico vs Russia vs Spain ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #15",
- "description": "Flagball Arena · Season 3, Race 15 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Andorra ❤❤, Australia ❤❤, Bahrain ❤❤❤, Belgium ❤❤, Bhutan ❤❤❤, Bulgaria ❤❤❤, Burkina Faso ❤❤❤, Burundi ❤❤❤, Chad ❤❤❤, El Salvador ❤❤, Finland ❤❤❤, Gambia ❤❤❤, Kiribati ❤❤❤, Madagascar ❤❤, Mexico ❤❤❤, Oman ❤❤, Paraguay ❤❤, Russia ❤❤❤, Slovakia ❤❤❤, Spain ❤❤, Tanzania ❤❤❤, Trinidad and Tobago ❤❤, Tuvalu ❤❤❤, Uzbekistan ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 16/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
- "race_no": 96,
- "date": "2026-12-05",
- "slot": 3,
+ "title": "MEGA TRACK 🔥 Brazil vs Ukraine vs Peru… 8 of 24 Lose a Life | Country Marble Race #16",
+ "description": "🔥 SUNDAY MEGA TRACK — longer stages, the craziest obstacles of the week.\n\nFlagball Arena · Season 3, Race 16 of 67: 24 countries, 3 stages — the last 8 lose a life ❤️. No lives left = out of the season.\n\nCountries in this race (lives before the race): Bahamas ❤❤❤, Brazil ❤❤❤, Cape Verde ❤❤❤, Congo ❤❤❤, Cuba ❤❤, Denmark ❤❤❤, Ecuador ❤❤, Ethiopia ❤❤❤, Greece ❤❤❤, Haiti ❤❤❤, Kazakhstan ❤❤❤, Liechtenstein ❤❤❤, Mali ❤❤❤, Mauritius ❤❤❤, Mongolia ❤❤❤, Nepal ❤❤❤, Niger ❤❤❤, Palau ❤❤, Peru ❤❤❤, Rwanda ❤❤, Senegal ❤❤❤, South Sudan ❤❤, Tonga ❤❤❤, Ukraine ❤❤❤.\n\nCountries still in the game before this race: 193 of 193.\nNext race: Race 17/67. Grand Final: Dec 23.\n\nHow it works: every country has 3 lives ❤️❤️❤️. Each race the slowest lose one. On Dec 23 the top 32 countries race the Grand Final. 3 races every day — find your country!\n\nLast champion: Season 1 — Somalia 🏆, Season 2 — Austria 🏆\n\nLike 👍 if your country survived and write in the comments who you're cheering for!\n\n#marblerace #countryballs #marblerun #survival #elimination #countries",
+ "race_no": 97,
+ "date": "2026-12-06",
+ "slot": 1,
  "season": 3,
  "round": 1,
- "heat": 15,
+ "heat": 16,
  "heats": 67,
  "survive": 16,
  "final": false,
  "kind": "heat",
- "label": "RACE 15/67",
+ "label": "RACE 16/67",
  "n": 24,
  "lives_mode": true,
  "losers": 8,
- "mega": false,
+ "mega": true,
  "codes": [
-  "mx",
-  "td",
-  "bf",
-  "om",
-  "py",
-  "bg",
-  "fi",
-  "bh",
-  "bt",
-  "ad",
-  "sv",
-  "ru",
-  "mg",
-  "au",
-  "tz",
-  "es",
-  "sk",
-  "ki",
-  "bi",
-  "uz",
-  "be",
-  "tt",
-  "gm",
-  "tv"
+  "et",
+  "ml",
+  "mn",
+  "cv",
+  "rw",
+  "br",
+  "ss",
+  "pw",
+  "li",
+  "to",
+  "bs",
+  "kz",
+  "ua",
+  "cu",
+  "dk",
+  "ht",
+  "sn",
+  "gr",
+  "mu",
+  "np",
+  "ec",
+  "cg",
+  "pe",
+  "ne"
  ],
  "spans": [
   [
    7.800000000000001,
-   72.56666666666666,
-   76.16666666666666
+   94.2,
+   97.8
   ],
   [
-   79.76666666666665,
-   141.83333333333331,
-   145.4333333333333
+   101.39999999999999,
+   181.3,
+   184.9
   ],
   [
-   149.0333333333333,
-   217.26666666666665,
-   220.86666666666665
+   188.5,
+   273.76666666666665,
+   277.3666666666667
   ]
  ],
- "duration": 245.86666666666667,
+ "duration": 302.3666666666667,
  "heats_in_video": 1,
  "races": [
-  96
+  97
  ],
  "featured": [
-  "mx",
-  "ru",
-  "es"
+  "br",
+  "ua",
+  "pe"
  ]
 }
 
 --- журнал ---
-22:27:54 режим publish, гонка #96, 2026-12-05 слот 3, событие schedule
-22:27:54 по плану: S3 RACE 15/67
-22:27:55 канал: Flagball Arena
-22:27:55 в этом видео заездов: 1 (раунд 1, осталось в раунде 53)
-гонка #96 2026-12-05 слот 3: S3 RACE 15/67, 24→16, участники: MEX TCD BFA OMN PRY BGR FIN BHR BTN AND SLV RUS MDG AUS TZA ESP SVK KIR BDI UZB BEL TTO GMB TUV
-  этап 1: 24→21, блоков 12 ['ring_gate', 'zigzag', 'pushers', 'pegs', 'windmills', 'drum', 'stairs', 'pendulums', 'glass', 'comb', 'sliders', 'trapdoors'], Q-финиш 62.2 c, кадров 1943
-  этап 2: 21→19, блоков 12 ['pushers', 'drum', 'tunnels', 'comb', 'glass', 'ring_gate', 'stairs', 'bumpers', 'zigzag', 'pegs', 'trapdoors', 'rotor'], Q-финиш 59.5 c, кадров 1862
-  этап 3: 19→16, блоков 12 ['tunnels', 'pendulums', 'windmills', 'sliders', 'comb', 'pushers', 'twin_rings', 'rotor', 'zigzag', 'stairs', 'pegs', 'ring_gate'], Q-финиш 65.7 c, кадров 2047
-длительность ролика ≈ 4.1 мин
-готово: 7376 кадров за 253 с
-кадров 7376, 4.10 мин, рендер 254 с
-выжили: TTO FIN BTN ESP PRY OMN AUS TZA BDI GMB BEL SLV BFA BGR SVK UZB
-22:32:09 заезд 1/1 готов: 133 МБ, 254 с
-22:32:09 видео готово: 133 МБ, 4.1 мин, 255 с с начала; название: Mexico vs Russia vs Spain ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #15
-22:32:22 Shorts готов: 26 с — Mexico ❤️❤️❤️ vs Russia ❤️❤️❤️ vs Spain ❤️❤️ — Who Survives? #shorts
-22:32:22 длинное видео в этом слоте: нет (только Shorts)
-22:32:24 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}
+06:30:33 режим publish, гонка #97, 2026-12-06 слот 1, событие workflow_dispatch
+06:30:33 по плану: S3 RACE 16/67
+06:30:33 канал: Flagball Arena
+06:30:33 в этом видео заездов: 1 (раунд 1, осталось в раунде 52)
+гонка #97 2026-12-06 слот 1: S3 RACE 16/67, 24→16, участники: ETH MLI MNG CPV RWA BRA SSD PLW LIE TON BHS KAZ UKR CUB DNK HTI SEN GRC MUS NPL ECU COG PER NER
+  этап 1: 24→21, блоков 19 ['trapdoors', 'ring_gate', 'tunnels', 'split', 'pushers', 'comb', 'sliders', 'pendulums', 'rotor', 'glass', 'drum', 'comb', 'glass', 'trapdoors', 'pushers', 'split', 'sliders', 'ring_gate', 'tunnels'], Q-финиш 83.9 c, кадров 2592
+  этап 2: 21→19, блоков 15 ['glass', 'rotor', 'ring_gate', 'tunnels', 'drum', 'split', 'pushers', 'sliders', 'comb', 'pendulums', 'trapdoors', 'pushers', 'trapdoors', 'rotor', 'sliders'], Q-финиш 77.3 c, кадров 2397
+  этап 3: 19→16, блоков 19 ['pendulums', 'comb', 'ring_gate', 'drum', 'glass', 'rotor', 'tunnels', 'pushers', 'sliders', 'trapdoors', 'split', 'sliders', 'glass', 'trapdoors', 'comb', 'rotor', 'split', 'drum', 'pushers'], Q-финиш 82.7 c, кадров 2558
+длительность ролика ≈ 5.0 мин
+готово: 9071 кадров за 512 с
+кадров 9071, 5.04 мин, рендер 517 с
+выжили: CPV COG PLW DNK MLI LIE NER SSD UKR ECU PER NPL SEN ETH BRA BHS
+06:39:10 заезд 1/1 готов: 165 МБ, 517 с
+06:39:10 видео готово: 165 МБ, 5.0 мин, 518 с с начала; название: MEGA TRACK 🔥 Brazil vs Ukraine vs Peru… 8 of 24 Lose a Life | Country Marble Race #16
+06:39:26 Shorts готов: 26 с — SUNDAY MEGA TRACK 🔥 Brazil vs Ukraine vs Peru — who loses a life? #shorts
+06:39:26 длинное видео в этом слоте: нет (только Shorts)
+06:39:28 Shorts на YouTube: {'uploadStatus': 'uploaded', 'privacyStatus': 'public', 'license': 'youtube', 'embeddable': True, 'publicStatsViewable': True, 'selfDeclaredMadeForKids': False}

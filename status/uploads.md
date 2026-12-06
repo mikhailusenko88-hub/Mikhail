@@ -122,3 +122,4 @@
 | shorts | 2026-12-05 | 1 | Poland vs Bangladesh vs Iran | https://youtube.com/shorts/R5_6noYcaBg | public (только Shorts) |
 | shorts | 2026-12-05 | 2 | India vs Japan vs Thailand | https://youtube.com/shorts/DfuPyk-Rrmg | public (только Shorts) |
 | shorts | 2026-12-05 | 3 | Mexico vs Russia vs Spain | https://youtube.com/shorts/YD-9zaZ4w7Q | public (только Shorts) |
+| shorts | 2026-12-06 | 1 | Brazil vs Ukraine vs Peru | https://youtube.com/shorts/K9pq-d4mt2M | public (только Shorts) |
