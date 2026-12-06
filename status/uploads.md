@@ -123,3 +123,5 @@
 | shorts | 2026-12-05 | 2 | India vs Japan vs Thailand | https://youtube.com/shorts/DfuPyk-Rrmg | public (только Shorts) |
 | shorts | 2026-12-05 | 3 | Mexico vs Russia vs Spain | https://youtube.com/shorts/YD-9zaZ4w7Q | public (только Shorts) |
 | shorts | 2026-12-06 | 1 | Brazil vs Ukraine vs Peru | https://youtube.com/shorts/K9pq-d4mt2M | public (только Shorts) |
+| 98 | 2026-12-06 | 2 | S3 RACE 17/67 | https://youtu.be/LnX0UVPeMAo | public |
+| shorts | 2026-12-06 | 2 | Brazil vs Indonesia vs Mexico | https://youtube.com/shorts/wngQyA1xdc4 | |
