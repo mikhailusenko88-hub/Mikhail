@@ -1921,6 +1921,23 @@ function drawPictureOf(g, W, H, k, pic) { const r = rng(91), layer = (a, b, fn) 
       g.fillStyle = '#c89a6a'; g.beginPath(); g.ellipse(x - 3, y + 7, 10, 7, 0, 0, 7); g.fill(); g.fillStyle = '#2a1a10'; g.beginPath(); g.ellipse(x - 3, y + 4, 3.5, 2.5, 0, 0, 7); g.fill();
       g.strokeStyle = '#2a1a10'; g.lineWidth = 2.2; g.lineCap = 'round'; for (const sx of [-10, 6]) { g.beginPath(); g.arc(x + sx, y - 6, 4.5, .15 * Math.PI, .85 * Math.PI); g.stroke(); } });
     layer(.85, 1.001, () => { g.strokeStyle = '#4f97d8'; g.lineWidth = 2.5; for (const [dx, dy, rr] of [[30, -28, 5], [44, -46, 7], [62, -68, 9]]) { g.beginPath(); g.arc(W * .43 + dx, H * .75 + dy, rr, 0, 7); g.stroke(); } dots(18, .5); }); return; }
+  if (pic === 'hare') {   // 06.12.2026: заяц летом серый на траве, зимой белый на снегу — его почти не видно (серия 50 «Почему Филю не видно на снегу?!»)
+    const hare = (x, y, s, body, line, tips) => { g.save(); g.lineWidth = 2; g.strokeStyle = line; g.fillStyle = body;
+      for (const [dx, a] of [[-9, -.18], [9, .14]]) { g.save(); g.translate(x + dx * s, y - 52 * s); g.rotate(a); g.beginPath(); g.ellipse(0, -22 * s, 8 * s, 26 * s, 0, 0, 7); g.fill(); if (line) g.stroke();
+        if (tips) { g.fillStyle = tips; g.beginPath(); g.ellipse(0, -42 * s, 5.5 * s, 7 * s, 0, 0, 7); g.fill(); } g.restore(); g.fillStyle = body; }
+      g.beginPath(); g.ellipse(x + 4 * s, y, 34 * s, 26 * s, 0, 0, 7); g.fill(); if (line) g.stroke();
+      g.beginPath(); g.ellipse(x + 36 * s, y + 4 * s, 9 * s, 8 * s, 0, 0, 7); g.fill(); if (line) g.stroke();
+      g.beginPath(); g.ellipse(x - 12 * s, y - 36 * s, 21 * s, 18 * s, 0, 0, 7); g.fill(); if (line) g.stroke();
+      g.fillStyle = '#1e1a18'; g.beginPath(); g.ellipse(x - 19 * s, y - 39 * s, 3.4 * s, 4 * s, 0, 0, 7); g.fill(); g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(x - 20 * s, y - 40.5 * s, 1.2 * s, 1.4 * s, 0, 0, 7); g.fill();
+      g.fillStyle = '#d9707e'; g.beginPath(); g.ellipse(x - 31 * s, y - 32 * s, 3.2 * s, 2.6 * s, 0, 0, 7); g.fill(); g.restore(); };
+    layer(0, .28, () => { g.save(); g.beginPath(); g.rect(0, 0, W / 2, H); g.clip(); for (let i = 0; i < 40; i++) blob(r() * W * .5, r() * H * .55, 26 + r() * 24, 10 + r() * 8, ['#9fd3f5', '#b4ddf7'][i % 2], .6);
+      for (let i = 0; i < 55; i++) blob(r() * W * .5, H * .55 + r() * H * .45, 28 + r() * 24, 10 + r() * 10, ['#6fbf4a', '#82c95a', '#5aac3e'][i % 3], .65); sunAt(W * .1, H * .14, 13); g.restore(); });
+    layer(.25, .5, () => { hare(W * .27, H * .74, 1.35, '#9a8068', '#5e4a3a', null); });
+    layer(.48, .74, () => { g.save(); g.beginPath(); g.rect(W / 2, 0, W / 2, H); g.clip(); for (let i = 0; i < 40; i++) blob(W * .5 + r() * W * .5, r() * H * .55, 26 + r() * 24, 10 + r() * 8, ['#c9def2', '#d8e8f6'][i % 2], .7);
+      for (let i = 0; i < 55; i++) blob(W * .5 + r() * W * .5, H * .55 + r() * H * .45, 28 + r() * 24, 10 + r() * 10, ['#ffffff', '#f3f8fd', '#eaf3fc'][i % 3], .9); g.restore();
+      g.strokeStyle = '#c4553f'; g.lineWidth = 4; g.beginPath(); g.moveTo(W * .5, H * .04); g.lineTo(W * .5, H * .96); g.stroke(); });
+    layer(.7, 1.001, () => { hare(W * .77, H * .74, 1.35, '#fbfdff', 'rgba(170,195,220,.55)', '#2a2420'); for (let i = 0; i < 12; i++) blob(W * .52 + r() * W * .46, r() * H * .5, 2.5, 2.5, '#ffffff', 1); });
+    return; }
   layer(0, 1.001, () => { winterBg(); }); }
 function birchTex() { if (envC.birch) return envC.birch; const r = rng(23); const t = canvasTex(128, 512, (g) => { g.fillStyle = '#f1eee6'; g.fillRect(0, 0, 128, 512);
     for (let i = 0; i < 26; i++) { g.fillStyle = 'rgba(200,194,182,.35)'; g.fillRect(0, r() * 512, 128, 1 + r() * 2); }
