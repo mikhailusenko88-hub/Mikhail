@@ -1,2 +1,2 @@
-# 06.12 — Shorts 48 с призывом в конце (перезалив; старый SsEszuDl3UU)
-short 48b 48 2026-12-08T16:30 --again
+# 06.12 — снять таймер со старого Shorts 48 (перезалит с призывом: qahBPVmIIy8)
+cancel SsEszuDl3UU
