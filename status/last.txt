@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-06 слот 1: mass_cars №29 https://youtube.com/shorts/dDyo6O4I2zc, за 36 с
+ВЫЛОЖЕНО 2026-12-06 слот 2: mass_map №5 https://youtube.com/shorts/PYIcIn6-kzs, за 58 с
 
 {
- "title": "1000 ta shar! Qaysi mashina yutadi? Какая машина победит? №29 #shorts",
- "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Mercedes, Epica, Tico, Chery Arrizo, Hyundai Sonata, Cobalt, Tracker, Jiguli, Lacetti, Hyundai Elantra\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
+ "title": "1000 ta shar xaritada! Zarafshon, Angren… Qaysi shahar yutadi? Какой город победит? №5 #shorts",
+ "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Zarafshon, Xiva, Andijon, Angren, Namangan, Shahrisabz, Qoʻqon, Samarqand, Chirchiq, Qarshi\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
  "tags": [
   "oʻzbekiston",
   "uzbekistan",
@@ -13,32 +13,29 @@
   "marble race",
   "1000 ta shar",
   "1000 шариков",
-  "qaysi mashina yutadi",
-  "какая машина победит",
-  "mashina",
-  "chevrolet",
+  "oʻzbekiston xaritasi",
+  "карта узбекистана",
+  "qaysi shahar yutadi",
+  "какой город победит",
   "1000 marbles",
-  "Mercedes",
-  "Epica",
-  "Tico",
-  "Chery Arrizo"
+  "Zarafshon",
+  "Xiva",
+  "Andijon",
+  "Angren"
  ]
 }
 
 --- журнал (время Ташкента) ---
-11:35:23 режим publish, событие workflow_dispatch
-11:35:23 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-11:35:24 плейлист для chat №1: в плейлисте
-11:35:36 комментарии: роликов просмотрено: 15, комментариев: 0
-11:35:37 «1000 ta shar» (cars) №29: Mercedes, Epica, Tico, Chery Arrizo, Hyundai Sonata, Cobalt, Tracker, Jiguli, Lacetti, Hyundai Elantra
-11:35:40 трасса 0: не подошла (конец 28.9 с, в кубке 358)
-11:35:43 «1000 шарик»: действие 19.6 с, ролик 24.1 с; в кубке 378; победа Tracker 42
-11:35:43 кадр 0 / 723
-11:35:46 кадр 150 / 723
-11:35:48 кадр 300 / 723
-11:35:50 кадр 450 / 723
-11:35:52 кадр 600 / 723
-11:35:56 ролик готов: 24 с, 11 МБ, сборка 33 с; победил Tracker, топ-3: Tracker, Tico, Hyundai Sonata, в кубке 378
-11:35:58 YouTube: https://youtube.com/shorts/dDyo6O4I2zc
-11:35:58 в плейлисте
-11:35:59 статус: public uploaded
+16:15:28 режим publish, событие workflow_dispatch
+16:15:28 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+16:15:39 комментарии: роликов просмотрено: 15, комментариев: 0
+16:15:40 «1000 ta shar» (map) №5: Zarafshon, Xiva, Andijon, Angren, Namangan, Shahrisabz, Qoʻqon, Samarqand, Chirchiq, Qarshi
+16:16:10 «1000 шарик»: действие 15.2 с, ролик 19.7 с; в кубке 566; победа Andijon 66
+16:16:10 кадр 0 / 592
+16:16:12 кадр 150 / 592
+16:16:15 кадр 300 / 592
+16:16:17 кадр 450 / 592
+16:16:22 ролик готов: 20 с, 12 МБ, сборка 55 с; победил Andijon, топ-3: Andijon, Samarqand, Shahrisabz, в кубке 566
+16:16:25 YouTube: https://youtube.com/shorts/PYIcIn6-kzs
+16:16:26 в плейлисте
+16:16:26 статус: public uploaded
