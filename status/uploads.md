@@ -90,3 +90,4 @@
 | 2026-12-05 | 1 | mass_cars №28 | Orlando | https://youtube.com/shorts/njGq5Wy6Lzw | public |
 | 2026-12-05 | 2 | mass_map №4 | Termiz | https://youtube.com/shorts/bJ_o-UEpyfU | public |
 | 2026-12-05 | 3 | chat №1 | uz_oyi | https://youtube.com/shorts/Y7VnCxDIKwM | public |
+| 2026-12-06 | 1 | mass_cars №29 | Tracker | https://youtube.com/shorts/dDyo6O4I2zc | public |

@@ -1,33 +1,44 @@
-ВЫЛОЖЕНО 2026-12-05 слот 3: переписка №1 uz_oyi https://youtube.com/shorts/Y7VnCxDIKwM, за 12 с
+ВЫЛОЖЕНО 2026-12-06 слот 1: mass_cars №29 https://youtube.com/shorts/dDyo6O4I2zc, за 36 с
 
 {
- "title": "Oyijon: «Sen qachon uylanasan?» 😂 Yozishma · Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Bolam, yaxshimisan?\n— Yaxshi, oyi. Oʻzingiz-chi?\n— Men ham yaxshi. Qoʻshnining oʻgʻli uylandi\n— Tabriklayman 🙂\n— Sen qachon?\n— Oyi, men hali 25 yoshdaman\n— Dadang 25 yoshida ikki farzandli edi 👀\n\nПереписка (перевод):\n— Сынок, как ты?\n— Хорошо, мам. А вы?\n— Тоже хорошо. Соседский сын женился\n— Поздравляю\n— А ты когда?\n— Мам, мне всего 25\n— Твой папа в 25 уже двоих детей имел 👀\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n\n#yozishma #ozbekiston #uzbekistan #kulgili #prikol #переписка #shorts",
+ "title": "1000 ta shar! Qaysi mashina yutadi? Какая машина победит? №29 #shorts",
+ "description": "1000 ta shar — 10 ta mashina. Qaysi mashinaning sharlari kubokka koʻproq tushadi?\n1000 шариков — 10 машин. Чьих шариков в кубке окажется больше?\n\nIshtirokchilar / Участники: Mercedes, Epica, Tico, Chery Arrizo, Hyundai Sonata, Cobalt, Tracker, Jiguli, Lacetti, Hyundai Elantra\n\nSen qaysi mashina tarafdorisan? Izohlarda yoz 👇\nА ты за какую машину? Пиши в комментариях 👇\nMashinang yoʻqmi? Yoz — qoʻshamiz! · Нет твоей машины? Напиши — добавим!\n\n#uzbekistan #ozbekiston #mashina #cobalt #gentra #1000tashar #гонкашариков #shorts",
  "tags": [
-  "yozishma",
-  "ozbekcha",
-  "kulgili",
-  "prikol",
-  "переписка",
+  "oʻzbekiston",
   "uzbekistan",
-  "shorts"
+  "узбекистан",
+  "poyga",
+  "sharchalar poygasi",
+  "гонка шариков",
+  "marble race",
+  "1000 ta shar",
+  "1000 шариков",
+  "qaysi mashina yutadi",
+  "какая машина победит",
+  "mashina",
+  "chevrolet",
+  "1000 marbles",
+  "Mercedes",
+  "Epica",
+  "Tico",
+  "Chery Arrizo"
  ]
 }
 
 --- журнал (время Ташкента) ---
-19:56:49 режим publish, событие workflow_dispatch
-19:56:49 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-19:56:55 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-19:56:55 переписка №1: uz_oyi (chat/uz_oyi.mp4, 4.9 МБ)
-19:56:59 YouTube: https://youtube.com/shorts/Y7VnCxDIKwM
-19:57:00 плейлист: 409 {
-  "error": {
-    "code": 409,
-    "message": "The operation was aborted.",
-    "errors": [
-      {
-        "domain": "youtube.CoreErrorDomain",
-        "reason": "SERVICE_UNAVAILABLE"
-      }
-    ],
-19:57:00 статус: public uploaded
+11:35:23 режим publish, событие workflow_dispatch
+11:35:23 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:24 плейлист для chat №1: в плейлисте
+11:35:36 комментарии: роликов просмотрено: 15, комментариев: 0
+11:35:37 «1000 ta shar» (cars) №29: Mercedes, Epica, Tico, Chery Arrizo, Hyundai Sonata, Cobalt, Tracker, Jiguli, Lacetti, Hyundai Elantra
+11:35:40 трасса 0: не подошла (конец 28.9 с, в кубке 358)
+11:35:43 «1000 шарик»: действие 19.6 с, ролик 24.1 с; в кубке 378; победа Tracker 42
+11:35:43 кадр 0 / 723
+11:35:46 кадр 150 / 723
+11:35:48 кадр 300 / 723
+11:35:50 кадр 450 / 723
+11:35:52 кадр 600 / 723
+11:35:56 ролик готов: 24 с, 11 МБ, сборка 33 с; победил Tracker, топ-3: Tracker, Tico, Hyundai Sonata, в кубке 378
+11:35:58 YouTube: https://youtube.com/shorts/dDyo6O4I2zc
+11:35:58 в плейлисте
+11:35:59 статус: public uploaded

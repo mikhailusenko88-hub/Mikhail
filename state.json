@@ -1915,7 +1915,17 @@
    "final": false,
    "link": "https://youtube.com/shorts/Y7VnCxDIKwM",
    "title": "Oyijon: «Sen qachon uylanasan?» 😂 Yozishma · Переписка с мамой #shorts",
-   "pl": false
+   "pl": true
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 1,
+   "league": "mass_cars",
+   "no": 29,
+   "final": false,
+   "link": "https://youtube.com/shorts/dDyo6O4I2zc",
+   "title": "1000 ta shar! Qaysi mashina yutadi? Какая машина победит? №29 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -1926,7 +1936,7 @@
  ],
  "mass": {
   "cars": {
-   "no": 28,
+   "no": 29,
    "cnt": {
     "Malibu": 11,
     "Damas": 11,
@@ -1935,25 +1945,25 @@
     "Gentra": 24,
     "Nexia": 24,
     "BYD Song": 11,
-    "Cobalt": 24,
+    "Cobalt": 25,
     "Matiz": 11,
-    "Lacetti": 10,
+    "Lacetti": 11,
     "Equinox": 11,
     "Labo": 11,
     "Spark": 11,
     "Tahoe": 11,
-    "Jiguli": 10,
+    "Jiguli": 11,
     "Captiva": 11,
     "Chery Tiggo": 11,
-    "Epica": 11,
-    "Tracker": 10,
-    "Tico": 11,
+    "Epica": 12,
+    "Tracker": 11,
+    "Tico": 12,
     "Isuzu": 1,
     "Zeekr": 1,
     "BYD Chazor": 1,
-    "Mercedes": 1,
+    "Mercedes": 2,
     "Moskvich": 1,
-    "Hyundai Sonata": 1,
+    "Hyundai Sonata": 2,
     "Niva": 1,
     "Haval Jolion": 1,
     "Li Auto": 2,
@@ -1966,9 +1976,9 @@
     "Kia Seltos": 1,
     "Volga": 1,
     "Kia Sonet": 1,
-    "Hyundai Elantra": 1,
+    "Hyundai Elantra": 2,
     "Toyota Camry": 1,
-    "Chery Arrizo": 1
+    "Chery Arrizo": 2
    },
    "results": [
     {
@@ -2334,6 +2344,19 @@
      ],
      "in_cup": 358,
      "link": "https://youtube.com/shorts/njGq5Wy6Lzw"
+    },
+    {
+     "no": 29,
+     "date": "2026-12-06",
+     "slot": 1,
+     "winner": "Tracker",
+     "top3": [
+      "Tracker",
+      "Tico",
+      "Hyundai Sonata"
+     ],
+     "in_cup": 378,
+     "link": "https://youtube.com/shorts/dDyo6O4I2zc"
     }
    ]
   },
