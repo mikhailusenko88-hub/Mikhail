@@ -67,19 +67,19 @@ bn.alpha_composite(layer)
 # безопасная зона 1546x423 по центру
 sx0, sy0 = (W - 1546)//2, (H - 423)//2
 d = ImageDraw.Draw(bn)
-ft = qc.font(rf.F_SANS_B, 170)
-d.text((sx0 + 10, sy0 + 30), "Oila chati", font=ft, fill=(35, 110, 120, 255))
+ft = qc.font(rf.F_SANS_B, 150)
+d.text((sx0 + 20, sy0 + 75), "Oila chati", font=ft, fill=(35, 110, 120, 255))
 fs = qc.font(rf.F_SANS_M, 50)
-d.text((sx0 + 16, sy0 + 230), "Kulgili oilaviy yozishmalar", font=fs, fill=(60, 60, 60, 255))
+d.text((sx0 + 26, sy0 + 255), "Kulgili oilaviy yozishmalar", font=fs, fill=(60, 60, 60, 255))
 fs2 = qc.font(rf.F_SANS, 42)
-d.text((sx0 + 16, sy0 + 300), "Смешные семейные переписки", font=fs2, fill=(110, 95, 80, 255))
+d.text((sx0 + 26, sy0 + 320), "Смешные семейные переписки", font=fs2, fill=(110, 95, 80, 255))
 # три пузыря справа
 b1 = bub("Bolam, ovqatlandingmi?", "them", 50)
 b2 = bub("Ha, oyi :smile:", "me", 50)
 b3 = bub("Uyga kel, osh qildim :love:", "them", 50)
-x_r = sx0 + 1546 - 10
-bn.alpha_composite(b1, (x_r - 690, sy0 + 40))
-bn.alpha_composite(b2, (x_r - b2.size[0] + 10, sy0 + 40 + b1.size[1] - 10))
-bn.alpha_composite(b3, (x_r - 690, sy0 + 40 + b1.size[1] + b2.size[1] - 20))
+x_r = sx0 + 1546 - 40
+bn.alpha_composite(b1, (x_r - 690, sy0 + 55))
+bn.alpha_composite(b2, (x_r - b2.size[0] + 10, sy0 + 55 + b1.size[1] - 10))
+bn.alpha_composite(b3, (x_r - 690, sy0 + 55 + b1.size[1] + b2.size[1] - 20))
 bn.convert("RGB").save("/tmp/brand/banner.jpg", quality=90)
 print(b1.size, b2.size, b3.size)
