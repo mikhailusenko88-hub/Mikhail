@@ -1,0 +1,104 @@
+"""«Білесің бе?» — переписки на казахском (H61, 06.12.2026, Михаил: «давай, так и сделаем… может и все 3 сразу поменяем»).
+
+На «Kim yutadi?» (теперь «Oila chati») первая узбекская переписка стала лучшим роликом канала; на казахском YouTube
+коротких текстовых переписок почти нет (сканы @KZ 06.12). С 07.12 все три слота «Білесің бе?» — переписки.
+
+Тексты — kz_chat_bank.py (в ветке) → kz_chats.json. Бот перед каждым роликом подтягивает свежий kz_chats.json из ветки
+kz-bot (только данные, не код), так банк можно пополнять без команды на сервере. Ролик рисует рендер переписок
+Living Lines (ветка quotes, render_fun.render_chat) — его копия лежит в папке quotes-lite (ставит deploy_kz_chat.sh).
+Рендер идёт отдельным процессом, чтобы модули quotes не смешались с модулями бота.
+
+    python3 kz_chats.py render <ключ> <out.mp4>   — собрать один ролик
+    python3 kz_chats.py next                      — какой ролик следующий (по state.json)
+"""
+import json
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+BANK = BASE / "kz_chats.json"
+RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot/kz_chats.json"
+QUOTES = BASE / "quotes-lite"
+UI = {"mark": "БІЛЕСІҢ БЕ?  ·  ЖАЗЫСУЛАР", "online": "желіде", "typing": "жазып жатыр…",
+      "ask": "Өзіңді таныдың ба? Пікірге жаз"}
+MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
+TAGS = "#жазысу #әзіл #отбасы #қазақша #қазақстан #казахстан #переписка #shorts"
+EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
+       ":photo:": "📷", ":angry:": "😠", ":think:": "🤔", ":pray:": "🙏", ":cake:": "🎂", ":tree:": "🌲",
+       ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}
+
+
+def refresh(log=print):
+    """Свежий банк из ветки (только JSON). Нет сети или ответ битый — остаётся прежний."""
+    try:
+        with urllib.request.urlopen(RAW, timeout=20) as r:
+            data = r.read()
+        b = json.loads(data.decode("utf-8"))
+        assert b.get("order") and b.get("chats") and all(k in b["chats"] for k in b["order"])
+        if not BANK.exists() or BANK.read_bytes() != data:
+            BANK.write_bytes(data)
+            log(f"переписки: банк обновлён из ветки — {len(b['order'])} шт.")
+    except Exception as e:  # noqa: BLE001
+        log(f"переписки: свежий банк не скачался ({type(e).__name__}) — беру прежний")
+
+
+def load():
+    return json.loads(BANK.read_text(encoding="utf-8"))
+
+
+def next_key(state, bank=None):
+    bank = bank or load()
+    done = set(state.get("chat_done", []))
+    return next((k for k in bank["order"] if k not in done), None)
+
+
+def _plain(t):
+    for k, e in EMO.items():
+        t = t.replace(k, e)
+    return t
+
+
+def meta(key, bank=None):
+    c = (bank or load())["chats"][key]
+    if c.get("names"):
+        kk = "\n".join((f"{m[2]}: " if len(m) > 2 else "Мен: ") + _plain(m[1]) for m in c["msgs"])
+        head = f"{c['who']} 🙂"
+    else:
+        kk = "\n".join("— " + _plain(m[1]) for m in c["msgs"])
+        head = f"{c['who']} — жазысу 🙂"
+    desc = (f"{head}\n\n{kk}\n\nПереписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
+            "Өзіңді таныдың ба? Пікірге жаз 👇 · Узнал себя? Пиши в комментариях 👇\n"
+            "Жазыл — күн сайын жаңа жазысу · Подпишись — новые переписки каждый день\n\n" + TAGS)
+    tags = ["жазысу", "қазақша әзіл", "әзіл", "отбасы", "қазақша", "переписка", "смешная переписка",
+            "казахстан", "қазақстан"]
+    return {"title": c["title"], "description": desc, "tags": tags}
+
+
+def render(key, out, log=print):
+    bank = load()
+    c = bank["chats"][key]
+    k = bank["order"].index(key) if key in bank["order"] else 0
+    q = QUOTES.resolve()
+    out = Path(out).resolve()
+    sys.path.insert(0, str(q))
+    os.chdir(q)
+    import render_fun
+    c = dict(c)
+    c["msgs"] = [tuple(m) for m in c["msgs"]]
+    v = dict(chat=key, chat_data=c, seed=7100 + k, music=MUSIC[k % len(MUSIC)], **UI)
+    return render_fun.render_chat(v, str(out), log)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 4 and sys.argv[1] == "render":
+        render(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "next":
+        st = json.loads((BASE / "state.json").read_text(encoding="utf-8")) if (BASE / "state.json").exists() else {}
+        b = load()
+        k = next_key(st, b)
+        left = len([x for x in b["order"] if x not in set(st.get("chat_done", []))])
+        print(f"следующая: {k} — {b['chats'][k]['title'] if k else 'переписки кончились'}; осталось {left}")
+    else:
+        print(__doc__)

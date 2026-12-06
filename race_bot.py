@@ -5,6 +5,7 @@
             её города и аулы; в воскресенье в 12:00 — финал области; с 10.11.2026 вместо первой гонки городов
     15:00 — тема дня по очереди (config "theme_leagues"): мүшел → регионы по номерам → имена
     18:00 — гонка городов
+С 07.12.2026 слот "chat" — переписка на казахском (H61, kz_chats.py, run_chat ниже); не собралась — «1000 шарик».
 С 16.11.2026 слот "mass" — «1000 шарик: қай қала жеңеді?» (папка mass/, run_mass ниже):
             1000 шариков 10 городов сыплются в кубок, чьих больше — победил; каждый день свои города и трасса.
             Если не собрался — вместо него выходит гонка городов.
@@ -464,13 +465,69 @@ def run_mass(BASE, cfg, log, notify, state, state_f, test, no_youtube):
     return 0 if (link or not want_yt) else 1
 
 
+def run_chat(BASE, cfg, log, notify, state, state_f, test, no_youtube):
+    """H61 (06.12.2026): переписка на казахском — текст из kz_chats.json, ролик рендерится отдельным процессом
+    (kz_chats.py render). Переписки кончились или ролик не собрался — выходит «1000 шарик» (слот не пропадает)."""
+    import subprocess
+    import kz_chats
+    kz_chats.refresh(log)
+    bank = kz_chats.load()
+    key = kz_chats.next_key(state, bank)
+    if not key:
+        log("Переписки кончились — вместо них «1000 шарик»")
+        notify("Переписки на казахском кончились — вышел «1000 шарик». Нужны новые в kz_chat_bank.py")
+        return run_mass(BASE, cfg, log, notify, state, state_f, test, no_youtube)
+    no = len(state.get("chat_done", [])) + 1
+    m = kz_chats.meta(key, bank)
+    out_dir = BASE / "out"
+    out_dir.mkdir(exist_ok=True)
+    out = out_dir / f"{dt.datetime.now():%Y-%m-%d_%H%M%S}_chat_{key}.mp4"
+    log(f"Переписка №{no}: {key} — {m['title']}")
+    t0 = time.time()
+    r = subprocess.run([sys.executable, str(BASE / "kz_chats.py"), "render", key, str(out)], cwd=str(BASE),
+                       capture_output=True, text=True, timeout=1200)
+    if r.returncode != 0 or not out.exists() or out.stat().st_size < 200_000:
+        raise RuntimeError(f"переписка {key} не собралась: {(r.stderr or r.stdout)[-400:]}")
+    log(f"Переписка №{no} собрана за {time.time() - t0:.0f} с ({out.stat().st_size / 1e6:.1f} МБ)")
+    out.with_suffix(".txt").write_text(m["title"] + "\n\n" + m["description"], encoding="utf-8")
+    if test:
+        log(f"Тестовый режим: ничего не выкладываю. Ролик: {out}")
+        return 0
+    link = None
+    want_yt = cfg.get("post_to_youtube") and (BASE / "yt_token.json").exists() and not no_youtube
+    if want_yt:
+        try:
+            import yt_upload
+            link = yt_upload.upload(out, m["title"], m["description"], m["tags"], cfg)
+            log(f"YouTube: {link}")
+        except Exception as e:
+            log(f"YouTube: ошибка {e}")
+            notify(f"Переписка №{no} собрана, но не выложена: {e}")
+    if link or not want_yt:
+        state.setdefault("chat_done", []).append(key)
+        state["n_done"] = state.get("n_done", 0) + 1
+        state.setdefault("history", []).append({"date": f"{dt.date.today()}", "title": m["title"],
+                                                "links": [link] if link else ["вручную"]})
+        state["history"] = state["history"][-200:]
+        state_f.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0 if (link or not want_yt) else 1
+
+
 def run(BASE, cfg, log, notify, test=False, no_youtube=False):
     state_f = BASE / "state.json"
     state = json.loads(state_f.read_text(encoding="utf-8")) if state_f.exists() else \
         {"used_titles": [], "n_done": 0, "history": []}
     league, is_theme, last_slot = pick_league(cfg, state, sys.argv)
     try:
-        if league == "mass":
+        if league == "chat":
+            try:
+                rc = run_chat(BASE, cfg, log, notify, state, state_f, test, no_youtube)
+            except Exception as e:
+                log(f"Переписка не вышла: {e}\n{traceback.format_exc()}")
+                notify(f"Переписка не собралась ({str(e)[:200]}) — вместо неё «1000 шарик»")
+                league = "mass"
+                rc = run_mass(BASE, cfg, log, notify, state, state_f, test, no_youtube)
+        elif league == "mass":
             rc = run_mass(BASE, cfg, log, notify, state, state_f, test, no_youtube)
         else:
             rc = run_league(BASE, cfg, log, notify, state, state_f, league, is_theme, test, no_youtube, last_slot)
