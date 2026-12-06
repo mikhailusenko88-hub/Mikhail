@@ -1,6 +1,61 @@
-{"mode": "inspect", "submit": false,
+{
+ "mode": "submit",
+ "submit": true,
  "image": "https://nashdekor.ru/img/max/avatar.png",
  "targets": [
-  {"url": "https://max-catalog.com/add/", "fill": [], "categories": []},
-  {"url": "https://vsepromax.com/add/", "fill": [], "categories": []}
- ]}
+  {
+   "url": "https://max-catalog.com/add/",
+   "fill": [
+    [
+     "#resource_link",
+     "https://max.ru/id470331302505_biz"
+    ],
+    [
+     "#resource_title",
+     "Наш декор — стеновые панели и молдинги"
+    ],
+    [
+     "#resource_short_desc",
+     "Стеновые реечные панели, плинтусы и молдинги в Санкт-Петербурге: идеи для стен, монтаж и покраска своими руками, примерка стены в 3D."
+    ],
+    [
+     "#resource_description",
+     "Канал магазина «Наш декор» из Санкт-Петербурга. Реечные панели под покраску и под дерево длиной 3 м, напольные и потолочные плинтусы, молдинги из дюрополимера (ударопрочного полистирола). В канале — идеи для стены за телевизором, у кровати и в прихожей, как клеить и красить, как посчитать материал на стену. Примерка стены в 3D — nashdekor.ru, цены и заказ — в боте «Наш декор»."
+    ],
+    [
+     "#contact_email",
+     "info@nashdekor.ru"
+    ]
+   ],
+   "categories": [
+    "interer-i-stroitelstvo",
+    "dizayn"
+   ]
+  },
+  {
+   "url": "https://vsepromax.com/add/",
+   "fill": [
+    [
+     "#resource_link",
+     "https://max.ru/id470331302505_biz"
+    ],
+    [
+     "#resource_title",
+     "Наш декор — стеновые панели и молдинги"
+    ],
+    [
+     "#resource_description",
+     "Канал магазина «Наш декор» из Санкт-Петербурга. Реечные панели под покраску и под дерево длиной 3 м, напольные и потолочные плинтусы, молдинги из дюрополимера (ударопрочного полистирола). В канале — идеи для стены за телевизором, у кровати и в прихожей, как клеить и красить, как посчитать материал на стену. Примерка стены в 3D — nashdekor.ru, цены и заказ — в боте «Наш декор»."
+    ],
+    [
+     "#contact_email",
+     "info@nashdekor.ru"
+    ]
+   ],
+   "categories": [
+    "interer-i-stroitelstvo",
+    "diy-i-remont"
+   ]
+  }
+ ]
+}
