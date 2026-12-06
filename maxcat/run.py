@@ -56,7 +56,12 @@ with sync_playwright() as p:
             try: pg.locator(sel).first.fill(val); L("заполнено", sel, len(val))
             except Exception as e: L("НЕ заполнено", sel, e)
         for cat in t["categories"]:
-            try: pg.locator('input[name="resource_categories[]"][value="%s"]' % cat).check(force=True); L("категория", cat)
+            try:
+                inp = pg.locator('input[name="resource_categories[]"][value="%s"]' % cat)
+                lab = pg.locator('label:has(input[name="resource_categories[]"][value="%s"])' % cat)
+                if lab.count(): lab.first.click()
+                else: inp.evaluate("e => { e.checked = true; e.dispatchEvent(new Event('change', {bubbles: true})); }")
+                L("категория", cat, "отмечена:", inp.is_checked())
             except Exception as e: L("категория НЕ выбрана", cat, e)
         try: pg.locator("input[name=agreement]").check(force=True); L("согласие отмечено")
         except Exception as e: L("согласие: ошибка", e)
@@ -68,6 +73,7 @@ with sync_playwright() as p:
             body = pg.evaluate("() => document.body.innerText")
             m = [ln for ln in body.splitlines() if re.search(r"(спасиб|заявк|модерац|ошибк|обязател|принят|отправлен)", ln, re.I)]
             L("ответ страницы:", " | ".join(m[:12]))
+            open(f"{out}/{site}_result.txt", "w", encoding="utf-8").write(body)
         L("POST-запросы:", "; ".join(resp_log[-8:]) or "нет")
         ctx.close()
     br.close()
