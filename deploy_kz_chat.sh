@@ -9,6 +9,8 @@
 #   RAW=https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/<коммит>; curl -fsSL --max-time 40 $RAW/deploy_kz_chat.sh | RAW=$RAW bash 2>&1
 # Вернуть прежнее расписание:  ... | RAW=$RAW bash -s -- --back 2>&1
 set -u
+# ВАЖНО: скрипт идёт через «curl | bash» — всё, что читает stdin (ffmpeg внутри рендера), запускать с < /dev/null,
+# иначе оно съедает кусок самого скрипта (06.12.2026: «bash: line 78: -f: command not found»).
 RAW=${RAW:-https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot}
 D=${D:-/root/kz-bot}
 fail() { echo "!! $1"; echo "НЕ ВСТАЛО — расписание не менял"; exit 1; }
@@ -69,7 +71,7 @@ cp -p race_bot.py race_bot.py.bak-chat
 cp "$T/race_bot.py" race_bot.py && cp "$T/kz_chats.py" kz_chats.py && cp "$T/kz_chats.json" kz_chats.json
 K=$("$PY" -c "import json; print(json.load(open('kz_chats.json',encoding='utf-8'))['order'][0])")
 rm -f /tmp/kz_chat_test.mp4
-if ! timeout 600 "$PY" kz_chats.py render "$K" /tmp/kz_chat_test.mp4 > /tmp/kz_chat_test.log 2>&1 \
+if ! timeout 600 "$PY" kz_chats.py render "$K" /tmp/kz_chat_test.mp4 < /dev/null > /tmp/kz_chat_test.log 2>&1 \
    || [ "$(stat -c %s /tmp/kz_chat_test.mp4 2>/dev/null || echo 0)" -lt 200000 ]; then
   tail -5 /tmp/kz_chat_test.log
   cp -p race_bot.py.bak-chat race_bot.py
