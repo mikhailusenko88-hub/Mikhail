@@ -1,2 +1,2 @@
-# 06.12 — проба удаления старого Shorts 50
-delete --dry XfRj34e8NcI
+# 06.12 — удалить старый Shorts 50 (двойник Z-M5UMYkOd4 с призывом)
+delete XfRj34e8NcI
