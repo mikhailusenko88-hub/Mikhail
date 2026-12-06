@@ -1,6 +1,4 @@
-https://max-catalog.com/add/
-https://vsepromax.com/add/
-https://max-catalog.com/channels/interer-i-stroitelstvo/
-https://vsepromax.com/channels/interer-i-stroitelstvo/
-https://maksinfo.ru/catalog?search=%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8
-https://maksinfo.ru/catalog?search=%D0%BC%D0%BE%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3%D0%B8
+https://crm.nashdekor.ru/api/outbox/status/0c497b75-765c-42d8-a5e0-dcf00edbda0d
+https://crm.nashdekor.ru/api/outbox/status/f261da47-07a5-4f80-8d6b-e49b4b94f576
+https://crm.nashdekor.ru/api/outbox/status/b8a3760e-be1e-40db-ad51-79951c5f2282
+https://crm.nashdekor.ru/api/outbox/status/90ec38d6-239d-48c7-8eef-356242a630b3
