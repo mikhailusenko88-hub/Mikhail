@@ -1,0 +1,34 @@
+name: shorts-cta
+# 06.12.2026 (Михаил: «чтобы в конце Shorts был призыв подписаться и поставить лайк»): к Shorts уже собранной серии приклеить
+# заставку-призыв (shorts_cta.py) и заменить в релизе studio-<сборка> файл ep-<сборка>-shorts.mp4 (прежний — ep-<сборка>-shorts-raw.mp4).
+# Запуск — строка в cta-request.txt: «<сборка> [<сборка> …]». Новые сборки студии делают это сами (studio.yml, шаг «Приёмка»).
+on:
+  push:
+    branches: [studio]
+    paths: ['cta-request.txt']
+permissions:
+  contents: write
+jobs:
+  cta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Инструменты
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip -q install pillow
+      - name: Призыв в конце Shorts
+        run: |
+          for B in $(grep -v '^#' cta-request.txt | head -1); do
+            echo "== $B"; T="studio-$B"; mkdir -p "w/$B"; cd "w/$B"
+            if gh release download "$T" -R ${{ github.repository }} -p "ep-$B-shorts-raw.mp4" 2>/dev/null; then echo "есть raw — беру его"; else gh release download "$T" -R ${{ github.repository }} -p "ep-$B-shorts.mp4" && mv "ep-$B-shorts.mp4" "ep-$B-shorts-raw.mp4"; fi
+            gh release download "$T" -R ${{ github.repository }} -p "ep-$B.mp4"
+            cd ../..
+            S="runs/$B/speech.json"; [ -f "$S" ] || { gh api "repos/${{ github.repository }}/contents/runs/$B/speech.json?ref=studio-m" -H "Accept: application/vnd.github.raw" > "w/$B/speech.json" && S="w/$B/speech.json"; }
+            python shorts_cta.py "w/$B/ep-$B-shorts-raw.mp4" "w/$B/ep-$B.mp4" "$S" "w/$B/ep-$B-shorts.mp4" --ff=ffmpeg
+            gh release upload "$T" -R ${{ github.repository }} --clobber "w/$B/ep-$B-shorts-raw.mp4" "w/$B/ep-$B-shorts.mp4"
+            ls -la "w/$B"
+          done
