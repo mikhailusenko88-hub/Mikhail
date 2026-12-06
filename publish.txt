@@ -1,2 +1,2 @@
-# 06.12 — проба удаления старого Shorts 48
-delete --dry SsEszuDl3UU
+# 06.12 — удалить старый Shorts 48 (двойник qahBPVmIIy8 с призывом)
+delete SsEszuDl3UU
