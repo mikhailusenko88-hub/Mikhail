@@ -1,0 +1,32 @@
+name: max-catalog
+# Добавить канал «Наш декор» в бесплатные каталоги каналов MAX (max-catalog.com, vsepromax.com).
+# Задание — maxcat/job.json (ветка domain-check): mode "inspect" — только снять форму, "submit" — заполнить и отправить.
+# Результат — status/maxcat/*.txt и *.png. Отправка — только с «да» Михаила (06.12: «Для макса делай»).
+on:
+  push:
+    branches: [domain-check]
+    paths: ['maxcat/job.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: max-catalog
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Playwright
+        run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - name: Каталоги
+        run: python maxcat/run.py
+      - name: Сохранить
+        if: always()
+        run: |
+          git config user.name max-catalog; git config user.email max-catalog@users.noreply.github.com
+          git add status; git commit -q -m "max-catalog $(date -u +%F_%H:%M)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin domain-check && git push -q origin HEAD:domain-check && break; sleep 5; done
