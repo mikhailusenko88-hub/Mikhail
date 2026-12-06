@@ -1,66 +1,39 @@
-2026-12-06 19:15 UTC
-200 https://www.youtube.com/results?search_query=funny%20texts%20shorts&sp=EgIIBA%3D%3D&gl=US
-200 https://www.youtube.com/results?search_query=mom%20texts%20funny&sp=EgIIBA%3D%3D&gl=US
-ERR oembed IDSXB7IPN_M HTTP Error 401: Unauthorized
-200 https://www.youtube.com/@SimplySimulatedd
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCZbt0rZluSvi2w8Up78HZHg
-200 https://www.youtube.com/@TextsFromMom
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCjI2jKHrq-1iNrfbZdurcoQ
-200 https://www.youtube.com/@EggsistentialFun
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUVXJUdRQm74SJcxLMsUr4g
-200 https://www.youtube.com/@Seventhby
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCg4o93s_tChag2btvus26bQ
-200 https://www.youtube.com/@clucktaleshub
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCA65A3m9UoG9gDa_zBu7bCw
-200 https://www.youtube.com/@LOLtextopia
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCGqF7xg9cmqvyO1hZEB9Aug
-200 https://www.youtube.com/@dosivofamily
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCHA56PiYYZcjxeDAZZU5XnQ
-200 https://www.youtube.com/@MomAndDadTexts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAtrrnhcCpRZsW2-HslDKmA
-200 https://www.youtube.com/results?search_query=funny%20text%20messages%20shorts&sp=CAM%3D&gl=US
-200 https://www.youtube.com/@ChuffReacts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC5_Tvq1v_JlYaZI3VcBTlsQ
-200 https://www.youtube.com/@Caldruki
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuJQ1_EIWlN2AEQBCTqwaVg
-200 https://www.youtube.com/results?search_query=texting%20story%20shorts&sp=EgIIBA%3D%3D&gl=US
-200 https://www.youtube.com/@blue_lock-m6g
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCa4WuEE1TP_twww-A9enc1A
-200 https://www.youtube.com/hashtag/funnytexts/shorts
-200 https://www.youtube.com/@ChatChaos-d2m
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC4ydnG5artVdOmSKAb-Zcog
-200 https://www.youtube.com/@FikoBloxUz
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCFJRT2yR_xWisYyTc98rCsA
-200 https://www.youtube.com/@ZaydenVexley
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdYK64kJnhj9yajT8UGCZmg
-200 https://www.youtube.com/results?search_query=family%20group%20chat%20funny&sp=EgIIBA%3D%3D&gl=US
-200 https://www.youtube.com/@ChatHistories
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCmomaNVCMiz3APsK6X50BKA
-200 https://www.youtube.com/@JawDropReel
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC4za2N88YOdKZD8gsA7fq9g
-200 https://www.youtube.com/@unpaidinternenergy-z5y
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCOGNunQ8Hx-RZ1nvkslVj9Q
-200 https://www.youtube.com/@PureChaos-m8
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCaAPCf_9fNhHc91Ilbe2_Ww
-200 https://www.youtube.com/@DadIs_Typing
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UClpjpVWqKrJEryJALDyP0vw
-200 https://www.youtube.com/@oopstext
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC8dXS3Y4RpBY1B-pWAMZFeg
-200 https://www.youtube.com/@TaliSparkyoutube
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCzEbvMUxzHIYYDJii8kaQqw
-200 https://www.youtube.com/@OurFamilyChat
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCnHYkphVfgs5khuspumSR_A
-200 https://www.youtube.com/results?search_query=funny%20text%20messages&sp=EgIIBA%3D%3D&gl=ID
-200 https://www.youtube.com/@KevinFoundWiFi
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCbW3bYkgl8KuZp75oybfAew
-200 https://www.youtube.com/@LuciaTyping
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCjOwuRuPv3QR8KoXqCS9tKg
-200 https://www.youtube.com/@Anonyyymuss
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCSr4CtvMGJglCYGrxYJw2mw
-200 https://www.youtube.com/@TextOrTwist
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCv898_E8AoMWpGuSHX6tSDQ
-200 https://www.youtube.com/@angel56899
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCivSYAf2BNEgXvdrNWEV51g
-200 https://www.youtube.com/results?search_query=funny%20texts&sp=EgIIBA%3D%3D&gl=PH
-200 https://www.youtube.com/@wizzie_69
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCbvJxOFfmsnzW6iKjTLVvSQ
+2026-12-06 20:37 UTC
+200 https://www.youtube.com/@TheHandwriting_of_Silence
+200 avatar TheHandwriting_of_Silence
+200 banner TheHandwriting_of_Silence
+200 https://www.youtube.com/@TheHandwriting_of_Silence/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCkt1JJZzMwZRW7ojZzOyswg
+200 https://www.youtube.com/@LivingLinesTV
+200 avatar LivingLinesTV
+200 banner LivingLinesTV
+200 https://www.youtube.com/@LivingLinesTV/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuufuU5RCswqp9N1HE0NZlw
+200 https://www.youtube.com/@bilesin_be_kz
+200 avatar bilesin_be_kz
+200 banner bilesin_be_kz
+200 https://www.youtube.com/@bilesin_be_kz/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCN5T4AgjFCPUOETZpzTKA8g
+200 https://www.youtube.com/@pochemu_tak_fakty
+200 avatar pochemu_tak_fakty
+200 banner pochemu_tak_fakty
+200 https://www.youtube.com/@pochemu_tak_fakty/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdDvKqtKU40VG7juESwXRRQ
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
+200 https://www.youtube.com/@plottwistchats
+200 avatar plottwistchats
+200 banner plottwistchats
+200 https://www.youtube.com/@plottwistchats/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUKgRxWtL1kPWr9hdfL8qQw
+200 https://www.youtube.com/@oilachati
+200 avatar oilachati
+200 banner oilachati
+200 https://www.youtube.com/@oilachati/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC93S31Qkgoz4cFgKBzz-mLA
+200 https://www.youtube.com/@cartoon_friend3
+200 https://www.youtube.com/@cartoon_friend3/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
