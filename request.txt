@@ -1,5 +1,9 @@
-# 2026-12-06 21:30 МСК — свободны ли названия для узбекского канала
-scan:search:oila chati @UZ
-scan:search:kulgili yozishmalar @UZ
-scan:search:oilaviy yozishmalar @UZ
-scan:search:yozishmalar @UZ
+# 2026-12-06 21:45 МСК — казахская ниша: переписки на казахском, семейный юмор
+scan:search:жазысу shorts @KZ
+scan:search:хат алмасу @KZ
+scan:search:қазақша переписка @KZ
+scan:search-month:қазақша чат әзіл @KZ
+scan:search:ене келін әзіл @KZ
+scan:search-views:қазақша әзіл shorts @KZ
+scan:hashtag:әзіл
+scan:search:смешная переписка казахстан @KZ
