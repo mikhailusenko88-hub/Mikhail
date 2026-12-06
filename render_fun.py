@@ -52,8 +52,8 @@ def paper(scene=None, seed=1, box=None):
     return Image.fromarray((np.clip(canvas * qc.FACT, 0, 1) * 255).astype(np.uint8)).convert("RGBA")
 
 
-def mark(img, y=150):
-    spr = qc.text_sprite("ЖИВЫЕ СТРОКИ  ·  LIVING LINES", qc.font(qc.F_MARK, 28, 600), (128, 110, 96, 255), spacing=5)
+def mark(img, y=150, text=None):
+    spr = qc.text_sprite(text or "ЖИВЫЕ СТРОКИ  ·  LIVING LINES", qc.font(qc.F_MARK, 28, 600), (128, 110, 96, 255), spacing=5)
     img.alpha_composite(spr, (int((W - spr.size[0]) / 2), y))
 
 
@@ -229,15 +229,20 @@ BG = (236, 229, 216)                  # фон чата — тёплая бум�
 ME_COL, THEM_COL = (252, 236, 200), (255, 255, 255)
 
 
-def bubble(text, side, fnt, f_time, stamp):
+def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170)):
+    """name — подпись отправителя в групповом чате (Oila chati, 06.12.2026)."""
     lines = wrap_runs(text, fnt, BUB_MAX - 56)
     lh = int(fnt.size * 1.28)
     tw = max(w for _, w in lines)
+    f_name = qc.font(F_SANS_B, 38) if name else None
+    name_h = 48 if name else 0
+    if name:
+        tw = max(tw, f_name.getlength(name))
     time_w = f_time.getlength(stamp) + (34 if side == "me" else 0)
     last_w = lines[-1][1]
     extra_line = last_w + time_w + 18 > BUB_MAX - 56
     bw = int(max(tw, (last_w + time_w + 18) if not extra_line else tw, time_w) + 56)
-    bh = int(lh * len(lines) + 34 + (30 if extra_line else 0))
+    bh = int(lh * len(lines) + 34 + (30 if extra_line else 0)) + name_h
     img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=34, fill=(0, 0, 0, 38))
@@ -250,8 +255,10 @@ def bubble(text, side, fnt, f_time, stamp):
         d.polygon([(15 + bw - 30, 15 + bh - 26), (15 + bw + 12, 15 + bh + 2), (15 + bw - 4, 15 + bh - 6)], fill=col + (255,))
     else:
         d.polygon([(45, 15 + bh - 26), (15 - 12, 15 + bh + 2), (19, 15 + bh - 6)], fill=col + (255,))
+    if name:
+        d.text((15 + 28, 15 + 12), name, font=f_name, fill=tuple(name_col) + (255,))
     for i, (toks, _) in enumerate(lines):
-        draw_runs(img, (15 + 28, 15 + 14 + i * lh), toks, fnt, (30, 30, 30, 255))
+        draw_runs(img, (15 + 28, 15 + 14 + name_h + i * lh), toks, fnt, (30, 30, 30, 255))
     tx = 15 + bw - 24 - time_w
     ty = 15 + bh - 40
     d.text((tx, ty), stamp, font=f_time, fill=(140, 140, 140, 255))
@@ -273,7 +280,7 @@ def typing_bubble(phase):
     return img
 
 
-def chat_header(c, status):
+def chat_header(c, status, online="в сети"):
     img = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 170], fill=(250, 246, 238, 245))
@@ -288,12 +295,12 @@ def chat_header(c, status):
     d.text((cx - tw / 2, cy - (asc + dsc) / 2 + 2), c["avatar"], font=fa, fill=(255, 255, 255, 255))
     d.text((250, 34), c["who"], font=qc.font(F_SANS_B, 50), fill=(35, 35, 35, 255))
     d.text((252, 98), status, font=qc.font(F_SANS, 34),
-           fill=(80, 150, 90, 255) if status != "в сети" else (130, 130, 130, 255))
+           fill=(80, 150, 90, 255) if status != online else (130, 130, 130, 255))
     return img
 
 
 def render_chat(v, out_path, log=print):
-    c = CHATS[v["chat"]]
+    c = v.get("chat_data") or CHATS[v["chat"]]          # chat_data — переписка не из fun_bank (Kim yutadi?, 05.12.2026)
     fnt = qc.font(F_SANS, 58)
     f_time = qc.font(F_SANS, 30)
     rnd = random.Random(v["seed"])
@@ -301,13 +308,17 @@ def render_chat(v, out_path, log=print):
     if c.get("at"):                      # H57: время в чате важно для шутки (родительский чат в 23:15)
         hh, mm = c["at"]
     bubs, y = [], 0
-    for k, (side, text) in enumerate(c["msgs"]):
+    names = c.get("names", {})          # групповой чат: {"Dadam": (r, g, b), ...}
+    for k, m in enumerate(c["msgs"]):
+        side, text = m[0], m[1]
+        who = m[2] if len(m) > 2 and side == "them" else None
         stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
-        im = bubble(text, side, fnt, f_time, stamp)
+        im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)))
         x = CHAT_X1 - im.size[0] + 15 if side == "me" else CHAT_X0 - 15
-        same = k > 0 and c["msgs"][k - 1][0] == side
+        prev = c["msgs"][k - 1] if k else None
+        same = k > 0 and prev[0] == side and (len(prev) > 2 and prev[2]) == (len(m) > 2 and m[2])
         y += 8 if same else 26
-        bubs.append(dict(img=im, x=x, y=y, side=side, chars=len(TOK.sub("", text))))
+        bubs.append(dict(img=im, x=x, y=y, side=side, chars=len(TOK.sub("", text)), who=who))
         y += im.size[1] - 30
     # расписание
     t, events = 0.6, []
@@ -327,9 +338,11 @@ def render_chat(v, out_path, log=print):
     # лёгкая «бумага» канала по фону
     pap = paper(None, v["seed"])
     base = Image.blend(base, pap, 0.35)
-    mark(base, 92)
-    hdr_online = chat_header(c, "в сети")
-    hdr_typing = chat_header(c, "печатает…")
+    mark(base, 92, v.get("mark"))
+    online = c.get("status") or v.get("online", "в сети")
+    hdr_online = chat_header(c, online, online)
+    hdr_typing = chat_header(c, v.get("typing", "печатает…"), online)
+    hdr_who = {w: chat_header(c, f"{w} {v.get('typing', 'печатает…')}", online) for w in names}
     f_ask = qc.font(F_SANS_M, 40)
     ask = qc.text_sprite(v.get("ask", "Узнал себя? Напиши в комментариях"), f_ask, (110, 84, 62, 255))
     writer = fv.Writer(out_path, fps=FPS)
@@ -368,7 +381,10 @@ def render_chat(v, out_path, log=print):
         mask = Image.new("L", (W, H), 255)
         ImageDraw.Draw(mask).rectangle([0, 0, W, AREA_TOP - 30], fill=0)
         img.paste(layer, (0, 0), Image.composite(layer.getchannel("A"), Image.new("L", (W, H), 0), mask))
-        img.alpha_composite(hdr_typing if typing else hdr_online, (0, AREA_TOP - 205))
+        hdr = hdr_online
+        if typing:
+            hdr = hdr_who.get(typing.get("who"), hdr_typing)
+        img.alpha_composite(hdr, (0, AREA_TOP - 205))
         k = ease((tt - t_end) / 0.4)
         if k > 0:
             a = ask.copy()
