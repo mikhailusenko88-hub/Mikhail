@@ -1936,6 +1936,16 @@
    "link": "https://youtube.com/shorts/PYIcIn6-kzs",
    "title": "1000 ta shar xaritada! Zarafshon, Angren… Qaysi shahar yutadi? Какой город победит? №5 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 3,
+   "league": "chat",
+   "no": 2,
+   "final": false,
+   "link": "https://youtube.com/shorts/16Wxrb6FwUA",
+   "title": "Xotinim: «Non olib kel» 😂 Yozishma · Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2625,6 +2635,7 @@
   }
  },
  "chat_done": [
-  "uz_oyi"
+  "uz_oyi",
+  "uz_xotin"
  ]
 }

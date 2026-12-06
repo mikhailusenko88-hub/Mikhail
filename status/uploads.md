@@ -92,3 +92,4 @@
 | 2026-12-05 | 3 | chat №1 | uz_oyi | https://youtube.com/shorts/Y7VnCxDIKwM | public |
 | 2026-12-06 | 1 | mass_cars №29 | Tracker | https://youtube.com/shorts/dDyo6O4I2zc | public |
 | 2026-12-06 | 2 | mass_map №5 | Andijon | https://youtube.com/shorts/PYIcIn6-kzs | public |
+| 2026-12-06 | 3 | chat №2 | uz_xotin | https://youtube.com/shorts/16Wxrb6FwUA | public |

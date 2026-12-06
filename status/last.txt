@@ -1,41 +1,24 @@
-ВЫЛОЖЕНО 2026-12-06 слот 2: mass_map №5 https://youtube.com/shorts/PYIcIn6-kzs, за 58 с
+ВЫЛОЖЕНО 2026-12-06 слот 3: переписка №2 uz_xotin https://youtube.com/shorts/16Wxrb6FwUA, за 17 с
 
 {
- "title": "1000 ta shar xaritada! Zarafshon, Angren… Qaysi shahar yutadi? Какой город победит? №5 #shorts",
- "description": "1000 ta shar Oʻzbekiston xaritasiga tushadi — 10 ta shahar. Qaysi shaharning sharlari xaritada koʻproq?\n1000 шариков падают в карту Узбекистана — 10 городов. Чьих шариков на карте окажется больше?\n\nIshtirokchilar / Участники: Zarafshon, Xiva, Andijon, Angren, Namangan, Shahrisabz, Qoʻqon, Samarqand, Chirchiq, Qarshi\n\nSen qaysi shahar muxlisisan? Izohlarda yoz 👇\nЗа какой город болеешь? Пиши в комментариях 👇\nShahring yoʻqmi? Yoz — qoʻshamiz! · Нет твоего города? Напиши — добавим!\n\n#uzbekistan #ozbekiston #xarita #toshkent #samarqand #1000tashar #гонкашариков #shorts",
+ "title": "Xotinim: «Non olib kel» 😂 Yozishma · Переписка с женой #shorts",
+ "description": "Xotinim bilan yozishma 🙂\n\n— Uyga kelayotganda non olib kel\n— Xoʻp\n— Yana pomidor, kartoshka, piyoz\n— Xoʻp\n— Goʻsht, guruch, sabzi ham\n— Bugun osh qilamizmi? 😍\n— Yoʻq, mehmonlar keladi\n— Qanaqa mehmonlar?\n— Onam, opam va ularning bolalari 🙂\n— Unda nonni koʻproq olaman 😅\n\nПереписка (перевод):\n— По дороге домой купи хлеба\n— Хорошо\n— И помидоры, картошку, лук\n— Хорошо\n— Мясо, рис и морковь тоже\n— Сегодня плов делаем?\n— Нет, гости придут\n— Какие гости?\n— Мама, сестра и их дети\n— Тогда хлеба возьму побольше 😅\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n\n#yozishma #ozbekiston #uzbekistan #kulgili #prikol #переписка #shorts",
  "tags": [
-  "oʻzbekiston",
+  "yozishma",
+  "ozbekcha",
+  "kulgili",
+  "prikol",
+  "переписка",
   "uzbekistan",
-  "узбекистан",
-  "poyga",
-  "sharchalar poygasi",
-  "гонка шариков",
-  "marble race",
-  "1000 ta shar",
-  "1000 шариков",
-  "oʻzbekiston xaritasi",
-  "карта узбекистана",
-  "qaysi shahar yutadi",
-  "какой город победит",
-  "1000 marbles",
-  "Zarafshon",
-  "Xiva",
-  "Andijon",
-  "Angren"
+  "shorts"
  ]
 }
 
 --- журнал (время Ташкента) ---
-16:15:28 режим publish, событие workflow_dispatch
-16:15:28 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
-16:15:39 комментарии: роликов просмотрено: 15, комментариев: 0
-16:15:40 «1000 ta shar» (map) №5: Zarafshon, Xiva, Andijon, Angren, Namangan, Shahrisabz, Qoʻqon, Samarqand, Chirchiq, Qarshi
-16:16:10 «1000 шарик»: действие 15.2 с, ролик 19.7 с; в кубке 566; победа Andijon 66
-16:16:10 кадр 0 / 592
-16:16:12 кадр 150 / 592
-16:16:15 кадр 300 / 592
-16:16:17 кадр 450 / 592
-16:16:22 ролик готов: 20 с, 12 МБ, сборка 55 с; победил Andijon, топ-3: Andijon, Samarqand, Shahrisabz, в кубке 566
-16:16:25 YouTube: https://youtube.com/shorts/PYIcIn6-kzs
-16:16:26 в плейлисте
-16:16:26 статус: public uploaded
+20:21:57 режим publish, событие workflow_dispatch
+20:21:57 канал: Kim yutadi? @kimyutadi_uz (UC93S31Qkgoz4cFgKBzz-mLA)
+20:22:11 комментарии: роликов просмотрено: 15, комментариев: 0
+20:22:11 переписка №2: uz_xotin (chat/uz_xotin.mp4, 8.2 МБ)
+20:22:13 YouTube: https://youtube.com/shorts/16Wxrb6FwUA
+20:22:14 в плейлисте
+20:22:14 статус: public uploaded
