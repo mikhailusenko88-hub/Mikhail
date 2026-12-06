@@ -14,7 +14,7 @@ API = "https://www.googleapis.com/youtube/v3"
 UP = "https://www.googleapis.com/upload/youtube/v3"
 TAGS = ["marble race", "country marble race", "countryballs", "marble run", "elimination", "survival",
         "flags", "satisfying", "marble league", "who wins"]
-CHANNEL_MUST = "flagball"          # защита: выкладываем только на Flagball Arena
+CHANNEL_MUST = ("flagball", "text")   # защита: выкладываем только на Flagball Arena (или её новое имя с «text»)
 PLAYLIST = "daily races"
 
 
@@ -83,14 +83,14 @@ class YT:
         if not items:
             raise SystemExit("под этим входом нет канала")
         title = items[0]["snippet"]["title"]
-        if CHANNEL_MUST not in title.lower():
+        if not any(m in title.lower() for m in CHANNEL_MUST):
             raise SystemExit(f"вход сделан не в тот канал: «{title}» — выкладку отменил")
         return title
 
     def upload(self, path, meta):
         body = {
-            "snippet": {"title": meta["title"][:100], "description": meta["description"][:4900], "tags": TAGS,
-                        "categoryId": "24", "defaultLanguage": "en"},
+            "snippet": {"title": meta["title"][:100], "description": meta["description"][:4900],
+                        "tags": meta.get("tags") or TAGS, "categoryId": meta.get("category", "24"), "defaultLanguage": "en"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True},
         }
         if meta.get("publish_at"):         # таймер YouTube (анонс финала, 01.12.2026): закрыт до этого времени UTC

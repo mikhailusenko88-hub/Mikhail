@@ -28,6 +28,13 @@ LONG_SLOTS = {(6, 2)}                           # (день недели: 0 = п
 # (за всё время ни один выше 1,3K по счётчику, подписчиков почти нет). Пауза: по расписанию ничего не
 # выкладывается, в status/last.txt — «ПАУЗА». Тест (mode: test в request.txt) работает. Снять: PAUSED = False.
 PAUSED = True
+# H62 (06.12.2026, Михаил: «попробуй туда какие-нибудь сюжетные интересные заложить, которые их цепляют»):
+#   вместо гонок — английские переписки-истории с поворотом (en_chat_bank.py), 2 в день: слоты 2 (~15:00 МСК =
+#   07:00 Нью-Йорка, 20:00 Джакарты) и 3 (~23:00 МСК = 15:00 Нью-Йорка). Слот 1 — ничего. Ролик рендерится здесь же
+#   (en_chats.render_one, ветка quotes). Учёт — chat_state.json. Проверка 21.12: медиана за 48 ч против гонок (~1K).
+#   Откат: CHAT_ON = False (тогда снова действует PAUSED).
+CHAT_ON = True
+CHAT_SLOTS = (2, 3)
 ARENA_SLOT = 3      # с 15.11.2026: слот 3 — ролик из игры Flagball Arena (проверка H14), гонки — в слотах 1 и 2
 from season import ARENA_ON   # 15.11.2026: ролики из игры выключены, слот 3 — снова гонка (season.py)
 GAMES_REPO = "https://github.com/mikhailusenko88-hub/Mikhail"
@@ -90,6 +97,70 @@ def auto_slot(now):
     if h < 19:
         return now.date(), 2
     return now.date(), 3
+
+
+def chat_due(now, hist):
+    """Самый ранний слот переписки, время которого наступило, а ролика ещё нет (GitHub иногда пропускает запуск)."""
+    done = {(h.get("date"), h.get("slot")) for h in hist}
+    cands = []
+    if now.hour < 5:
+        cands.append((now.date() - dt.timedelta(days=1), 3))
+    for s in CHAT_SLOTS:
+        start = dt.datetime(now.year, now.month, now.day, SLOT_HOURS[s], tzinfo=MSK) - dt.timedelta(minutes=45)
+        if now >= start:
+            cands.append((now.date(), s))
+    for d, s in cands:
+        if d >= dt.date(2026, 12, 7) and (d.isoformat(), s) not in done:
+            return d, s
+    return None
+
+
+def chat_run(now, req, mode, t0):
+    """H62: английская переписка-история — рендер и выкладка."""
+    import en_chats
+    cs = json.load(open("chat_state.json", encoding="utf-8")) if os.path.exists("chat_state.json") \
+        else {"done": [], "history": []}
+    d, slot = auto_slot(now)
+    if mode == "publish":
+        due = chat_due(now, cs["history"])
+        if due is None:
+            log("переписки: все слоты на это время уже выложены (или сейчас слот без переписки)")
+            write_status(f"ПРОПУСК {now:%Y-%m-%d %H:%M} МСК: переписки по расписанию уже выложены "
+                         f"(слоты {', '.join(map(str, CHAT_SLOTS))})")
+            return
+        d, slot = due
+        if not os.environ.get("FLAGBALL_YT", "").strip():
+            write_status(f"ЖДУ ВХОД: нет секрета FLAGBALL_YT (переписка {d} слот {slot} пропущена)")
+            return
+    key = next((k for k in en_chats.ORDER if k not in cs["done"]), None)
+    if not key:
+        write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — в en_chat_bank.py кончились новые")
+        return
+    m = en_chats.meta(key)
+    no = len(cs["done"]) + 1
+    os.makedirs(WORK, exist_ok=True)
+    out = os.path.join(WORK, f"chat_{key}.mp4")
+    log(f"переписка №{no}: {key} — {m['title']}")
+    tr = time.time()
+    en_chats.render_one(key, out, log=log)
+    log(f"собрана за {time.time() - tr:.0f} с, {os.path.getsize(out) / 1e6:.1f} МБ")
+    if mode != "publish":
+        write_status(f"ТЕСТ ОК: переписка №{no} {key} собрана (не выложена)", m["title"] + "\n\n" + m["description"])
+        return
+    import yt as ytmod
+    yt = ytmod.YT()
+    log("канал:", yt.channel())
+    vid = yt.upload(out, m)
+    st = yt.status(vid)
+    link = f"https://youtube.com/shorts/{vid}"
+    cs["done"].append(key)
+    cs["history"].append({"date": d.isoformat(), "slot": slot, "key": key, "link": link,
+                          "at": f"{dt.datetime.now(MSK):%Y-%m-%d %H:%M}"})
+    cs["history"] = cs["history"][-500:]
+    json.dump(cs, open("chat_state.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    warn = "" if st.get("privacyStatus") == "public" else "  ⚠️ НЕ ОТКРЫТ"
+    write_status(f"ВЫЛОЖЕНО переписка №{no} {d} слот {slot}: {link} ({st.get('privacyStatus')}){warn}, "
+                 f"за {time.time() - t0:.0f} с", m["title"])
 
 
 def write_status(head, extra=""):
@@ -263,6 +334,9 @@ def main():
     if req["slot"] != "auto":
         slot = int(req["slot"])
     state = json.load(open("season_state.json"))
+    if CHAT_ON and mode in ("publish", "test") and (req.get("race") or "").lower() not in ("yes", "да", "1"):
+        chat_run(now, req, mode, t0)
+        return
     if PAUSED and mode == "publish":
         log("Flagball на паузе (06.12.2026, решение Михаила) — ничего не выкладываю")
         write_status(f"ПАУЗА {now:%Y-%m-%d %H:%M} МСК: канал на паузе по решению Михаила (06.12.2026), "

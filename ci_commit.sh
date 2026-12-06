@@ -2,7 +2,7 @@
 # Сохранить сезон и отчёт обратно в ветку flagball (ролики не храним).
 git config user.name "flagball-bot"
 git config user.email "flagball-bot@users.noreply.github.com"
-for f in season_state.json races status; do [ -e "$f" ] && git add -A "$f"; done
+for f in season_state.json chat_state.json races status; do [ -e "$f" ] && git add -A "$f"; done
 git diff --cached --quiet && exit 0
 git commit -qm "$(head -1 status/last.txt | cut -c1-120)"
 for i in 1 2 3 4 5; do
