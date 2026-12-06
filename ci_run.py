@@ -110,7 +110,10 @@ def chat_due(now, hist):
         if now >= start:
             cands.append((now.date(), s))
     for d, s in cands:
-        if d >= dt.date(2026, 12, 6) and (d.isoformat(), s) not in done:
+        first = dt.date(2026, 12, 6)          # первый день — только одна переписка (вечерний слот)
+        if d == first and (s != 3 or any(h.get("date") == first.isoformat() for h in hist)):
+            continue
+        if d >= first and (d.isoformat(), s) not in done:
             return d, s
     return None
 
