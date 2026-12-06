@@ -485,7 +485,7 @@ def run_chat(BASE, cfg, log, notify, state, state_f, test, no_youtube):
     log(f"Переписка №{no}: {key} — {m['title']}")
     t0 = time.time()
     r = subprocess.run([sys.executable, str(BASE / "kz_chats.py"), "render", key, str(out)], cwd=str(BASE),
-                       capture_output=True, text=True, timeout=1200)
+                       stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=1200)
     if r.returncode != 0 or not out.exists() or out.stat().st_size < 200_000:
         raise RuntimeError(f"переписка {key} не собралась: {(r.stderr or r.stdout)[-400:]}")
     log(f"Переписка №{no} собрана за {time.time() - t0:.0f} с ({out.stat().st_size / 1e6:.1f} МБ)")
