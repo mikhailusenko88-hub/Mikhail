@@ -1,0 +1,45 @@
+{
+ "spec": "search-views:funny text messages shorts @US",
+ "url": "https://www.youtube.com/results?search_query=funny%20text%20messages%20shorts&sp=CAM%3D&gl=US",
+ "status": 200,
+ "checked": "2026-12-06 19:15 UTC",
+ "header": "",
+ "items": [
+  {
+   "id": "EdN7_7po_OY",
+   "kind": "video",
+   "title": "Самые смешные детские текстовые сообщения 😂",
+   "views": 4607245,
+   "views_txt": "4 607 245 просмотров",
+   "age": "2 г. назад",
+   "length": "10:08",
+   "channel": "Chuff Reacts",
+   "handle": "@ChuffReacts",
+   "channel_id": "UC5_Tvq1v_JlYaZI3VcBTlsQ",
+   "snippet": "Что вас рассмешило больше всего?\n\nСамые смешные детские текстовые сообщения\n\nПосмотрите мои другие каналы:\nChuffsters ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "9ZE350vjqj8",
+   "kind": "video",
+   "title": "CaldrukiShots #1 - Random Screenshots Out of Context 😭🙏 | Hi (sorry for bad english)",
+   "views": 4602765,
+   "views_txt": "4 602 765 просмотров",
+   "age": "1 г. назад",
+   "length": "10:40",
+   "channel": "Caldruki",
+   "handle": "@Caldruki",
+   "channel_id": "UCuJQ1_EIWlN2AEQBCTqwaVg",
+   "snippet": "This video is a compilation of my original shorts. It's made for people who prefer watching longer videos or enjoy viewing content ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "spec": "search-month:funny texts @PH",
+ "url": "https://www.youtube.com/results?search_query=funny%20texts&sp=EgIIBA%3D%3D&gl=PH",
+ "status": 200,
+ "checked": "2026-12-06 19:15 UTC",
+ "header": "",
+ "items": [
+  {
+   "id": "cDAupYPuxk4",
+   "kind": "short",
+   "title": "Texts that went wrong Part 2😭 | #texts #screenshot #outofcontext",
+   "views": 26577,
+   "views_txt": "26 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Kevin Found WiFi",
+   "handle": "@KevinFoundWiFi",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-11-29T21:00:34+00:00",
+   "channel_subs": null,
+   "age_h": 166.25676890111112,
+   "per_day": 3836,
+   "tags": [
+    "#outofcontext",
+    "#screenshot",
+    "#texts"
+   ]
+  },
+  {
+   "id": "ldc1rzGIigc",
+   "kind": "short",
+   "title": "Easiest $600 of My Life 😂 #shorts #funny",
+   "views": 4936,
+   "views_txt": "4,9 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Lucia Typing",
+   "handle": "@LuciaTyping",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-04T00:00:16+00:00",
+   "channel_subs": null,
+   "age_h": 67.26176890111111,
+   "per_day": 1761,
+   "tags": [
+    "#funny",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "9vnPD8JfCQ4",
+   "kind": "short",
+   "title": "He’s going to disown me 😭 #cantina #aiprank #textingprank #funny",
+   "views": 27116,
+   "views_txt": "27 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Blew ",
+   "handle": "@Anonyyymuss",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-03T12:56:12+00:00",
+   "channel_subs": null,
+   "age_h": 78.32954667888889,
+   "per_day": 8308,
+   "tags": [
+    "#aiprank",
+    "#cantina",
+    "#funny",
+    "#textingprank"
+   ]
+  },
+  {
+   "id": "EH5EmuVKUro",
+   "kind": "short",
+   "title": "Scammer texted the wrong grandma 💀",
+   "views": 11909,
+   "views_txt": "11 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "Text or Twist",
+   "handle": "@TextOrTwist",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-02T20:16:00+00:00",
+   "channel_subs": null,
+   "age_h": 94.99954667888889,
+   "per_day": 3008,
+   "tags": []
+  },
+  {
+   "id": "WHEHToyARPI",
+   "kind": "short",
+   "title": "Stupid memes out of context 😂 #slideshow #outofcontext #funny #memes #humor #shorts",
+   "views": 127968,
+   "views_txt": "127 тыс. просмотров",
+   "age": "",
+   "length": "",
+   "channel": "𝒲𝒾𝓏𝒶𝓇𝒹",
+   "handle": "@wizzie_69",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-11-22T17:56:16+00:00",
+   "channel_subs": 87500,
+   "age_h": 337.3284355677778,
+   "per_day": 9104,
+   "tags": [
+    "#funny",
+    "#humor",
+    "#memes",
+    "#outofcontext",
+    "#shorts",
+    "#slideshow"
+   ]
+  }
+ ]
+}
