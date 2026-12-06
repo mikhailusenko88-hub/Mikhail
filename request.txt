@@ -1,9 +1,9 @@
-# 2026-12-06 21:45 МСК — казахская ниша: переписки на казахском, семейный юмор
-scan:search:жазысу shorts @KZ
-scan:search:хат алмасу @KZ
-scan:search:қазақша переписка @KZ
-scan:search-month:қазақша чат әзіл @KZ
-scan:search:ене келін әзіл @KZ
-scan:search-views:қазақша әзіл shorts @KZ
-scan:hashtag:әзіл
-scan:search:смешная переписка казахстан @KZ
+# 2026-12-06 22:20 МСК — английские переписки (texting) — идёт ли ниша
+scan:search-month:funny texts shorts @US
+scan:search-month:mom texts funny @US
+scan:search-views:funny text messages shorts @US
+scan:search-month:texting story shorts @US
+scan:hashtag:funnytexts
+scan:search-month:family group chat funny @US
+scan:search-month:funny text messages @ID
+scan:search-month:funny texts @PH
