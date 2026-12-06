@@ -53,12 +53,12 @@ MAP_FROM, MAP_UNTIL = dt.date(2026, 12, 2), dt.date(2026, 12, 6)
 #    из «больших» (Cobalt, Gentra, Nexia) в заезде одна, в названии — новые и редкие, а не всё время одни и те же.
 # H58 (05.12.2026, Михаил: «давай попробуем… туда какую-нибудь переписку на узбекском добавить»): в слоте 3
 #    (20:00 Ташкента ≈ 18:00 МСК) с 05 по 10.12 — переписка на узбекском вместо машин (самый слабый вид канала).
-#    Ролики собраны заранее: chat/*.mp4, очередь chat/queue.json (uz_chats.py). Кончились — слот снова машины.
+#    Ролики собираются при выкладке (uz_chats.render_one), очередь — uz_chats.ORDER. Кончились — слот снова машины.
 #    Проверка 11.12: просмотры и «просмотрено» переписок против машин и «Xarita». Откат: CHAT_UNTIL = CHAT_FROM - 1 день.
 CHAT_FROM, CHAT_UNTIL, CHAT_SLOT = dt.date(2026, 12, 5), dt.date(2026, 12, 10), 3
 # H60 (06.12.2026, Михаил: «Oila chati», «3 переписки в день»): первая узбекская переписка «Oyijon» — 4,7K за сутки
 #    (лучший ролик канала, досматривают заметно лучше гонок; гонки — около 1K). Канал переименован в «Oila chati», с 07.12 все три
-#    слота — переписки из chat/queue.json, гонок нет. Переписки кончились — слот пропускается (статус «НУЖНЫ ПЕРЕПИСКИ»),
+#    слота — переписки из uz_chat_bank.py, гонок нет. Переписки кончились — слот пропускается (статус «НУЖНЫ ПЕРЕПИСКИ»),
 #    гонки не выходят. Проверка 13.12: медиана переписок за 48 ч и досмотр. Откат: CHAT_ALL_FROM = None.
 CHAT_ALL_FROM = dt.date(2026, 12, 7)
 MASS_BIG = {"cars": ["Cobalt", "Gentra", "Nexia"], "cities": ["Toshkent", "Samarqand"], "map": ["Toshkent", "Samarqand"]}
@@ -400,19 +400,21 @@ def run_mass(d, slot, theme, mode, yt, state, t0):
 
 
 def next_chat(state):
-    """Следующая готовая переписка из chat/queue.json (ещё не выложенная); нет — None."""
-    try:
-        q = json.loads(Path("chat/queue.json").read_text(encoding="utf-8"))
-    except Exception:  # noqa: BLE001
-        return None
+    """Следующая переписка из банка (uz_chats.ORDER), ещё не выложенная; кончились — None."""
+    import uz_chats
     done = set(state.get("chat_done", []))
-    return next((c for c in q if c["key"] not in done and Path(c["file"]).exists()), None)
+    return next((c for c in uz_chats.queue() if c["key"] not in done), None)
 
 
 def run_chat(d, slot, c, mode, yt, state, t0):
     """H58: готовый ролик-переписка на узбекском — выложить в слот."""
     meta = {"title": c["title"], "description": c["description"], "tags": c["tags"]}
     no = len(state.get("chat_done", [])) + 1
+    if not Path(c["file"]).exists():          # H60: ролик рендерится при выкладке (ветка quotes, render_fun)
+        import uz_chats
+        tr = time.time()
+        uz_chats.render_one(c["key"], c["file"], log=log)
+        log(f"переписка {c['key']} отрендерена за {time.time() - tr:.0f} с")
     log(f"переписка №{no}: {c['key']} ({c['file']}, {Path(c['file']).stat().st_size / 1e6:.1f} МБ)")
     if mode != "publish":
         write_status(f"ТЕСТ ОК: переписка №{no} {c['key']} готова (не выложена)", json.dumps(meta, ensure_ascii=False, indent=1))
@@ -542,7 +544,7 @@ def main():
             return
         if chat_all:
             log("готовых переписок нет — слот пропускаю (гонки на «Oila chati» не выходят)")
-            write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — очередь chat/queue.json пуста")
+            write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — в uz_chat_bank.py кончились новые")
             return
         log("готовых переписок нет — слот как обычно")
 

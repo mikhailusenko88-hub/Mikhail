@@ -1,21 +1,25 @@
-"""«Kim yutadi?» — переписки на узбекском (05.12.2026, Михаил: «туда какую-нибудь переписку на узбекском добавить»).
-На Living Lines переписки — лучшие ролики канала; здесь пробуем тот же вид для узбекской аудитории.
-Слот 3 (20:00 Ташкента ≈ 18:00 МСК) с 05 по 10.12 вместо «1000 ta shar» с машинами (самый слабый вид канала);
-кончились готовые ролики — слот снова машины (uz_run.run_chat).
+"""«Oila chati» (бывший «Kim yutadi?») — переписки на узбекском.
+H58 (05.12.2026): первая переписка в слоте 3. H60 (06.12.2026, Михаил: «Oila chati», «3 переписки в день»,
+«на месяц хотя бы»): канал переименован, все три слота — переписки; банк — uz_chat_bank.py (по 3 в день).
 
-Ролики собираются заранее рендером переписок Living Lines (ветка quotes, render_fun.render_chat с chat_data)
-и лежат в chat/<ключ>.mp4. Сборка всех: python3 uz_chats.py <путь к ветке quotes>
+Ролики рендерятся прямо при выкладке (render_one): рендер переписок Living Lines (ветка quotes, render_fun.render_chat
+с chat_data) — ветка quotes берётся частично (только .py, fonts/, brand/emoji/) в /tmp/quotes. Готовые ролики в ветке не
+храним (5–8 МБ каждый). Собрать все локально: python3 uz_chats.py <путь к ветке quotes> [ключ…]
 """
 import json
+import subprocess
 import sys
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
-UI = {"mark": "KIM YUTADI?  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
-      "ask": "Oʻzingni tanidingmi? Izohlarda yoz"}
-TAGS = "#yozishma #ozbekiston #uzbekistan #kulgili #prikol #переписка #shorts"
+import uz_chat_bank as bank
 
-CHATS = {
+BASE = Path(__file__).resolve().parent
+UI = {"mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
+      "ask": "Oʻzingni tanidingmi? Izohlarda yoz"}
+TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"
+REPO = "https://github.com/mikhailusenko88-hub/mikhail"
+
+OLD = {
     "uz_oyi": dict(
         who="Oyijon", avatar="O", color=(214, 120, 120),
         msgs=[("them", "Bolam, yaxshimisan?"), ("me", "Yaxshi, oyi. Oʻzingiz-chi?"),
@@ -63,43 +67,72 @@ CHATS = {
             "— Маленькая свадьба, 800 человек", "— 800 — это маленькая?", "— На свадьбе брата было 1500 😂",
             "— Тогда приду за два дня и займу место 😅"]),
 }
-ORDER = ["uz_oyi", "uz_xotin", "uz_qaynona", "uz_dada", "uz_toy"]
-MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7", "cozy_clarinet", "orch_lullaby"]
+CHATS = dict(OLD)
+CHATS.update(bank.CHATS)
+ORDER = ["uz_oyi", "uz_xotin"] + bank.ORDER          # первые две вышли 05–06.12 под «Kim yutadi?»
+MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 
 
 def _plain(t):
     for k, e in {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️",
-                 ":rofl:": "🤣", ":photo:": "📷"}.items():
+                 ":rofl:": "🤣", ":photo:": "📷", ":angry:": "😠", ":think:": "🤔", ":pray:": "🙏",
+                 ":cake:": "🎂", ":tree:": "🌲", ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}.items():
         t = t.replace(k, e)
     return t
 
 
 def meta(key):
     c = CHATS[key]
-    uz = "\n".join(("— " if side == "them" else "— ") + _plain(t) for side, t in c["msgs"])
-    desc = (f"{c['who']} bilan yozishma 🙂\n\n{uz}\n\n"
+    if c.get("names"):
+        uz = "\n".join((f"{m[2]}: " if len(m) > 2 else "Men: ") + _plain(m[1]) for m in c["msgs"])
+        head = f"{c['who']} 🙂"
+    else:
+        uz = "\n".join("— " + _plain(m[1]) for m in c["msgs"])
+        head = f"{c['who']} bilan yozishma 🙂"
+    desc = (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
-            "Oʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n\n" + TAGS)
-    tags = ["yozishma", "ozbekcha", "kulgili", "prikol", "переписка", "uzbekistan", "shorts"]
+            "Oʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n"
+            "Obuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n" + TAGS)
+    tags = ["yozishmalar", "yozishma", "kulgu", "hazil", "oila", "ozbekcha", "kulgili", "prikol", "переписка",
+            "uzbekistan", "shorts"]
     return {"title": (c["title"] + " #shorts")[:100], "description": desc, "tags": tags}
 
 
-def build(quotes_dir):
-    sys.path.insert(0, str(quotes_dir))
+def ensure_quotes(dest="/tmp/quotes"):
+    """Ветка quotes частично: рендер переписок, шрифты, эмодзи."""
+    d = Path(dest)
+    if not (d / "render_fun.py").exists():
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", "-b", "quotes",
+                        "--single-branch", REPO, str(d)], check=True)
+        subprocess.run(["git", "-C", str(d), "sparse-checkout", "set", "--no-cone", "/*.py", "/fonts/",
+                        "/brand/emoji/"], check=True)
+    return d
+
+
+def render_one(key, dest, quotes_dir=None, log=print):
     import os
-    os.chdir(quotes_dir)
-    import render_fun
-    out = BASE / "chat"
-    out.mkdir(exist_ok=True)
-    for k, key in enumerate(ORDER):
-        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k], **UI)
-        dest = out / f"{key}.mp4"
-        render_fun.render_chat(v, str(dest))
-        print(key, dest.stat().st_size // 1000, "КБ")
-    (BASE / "chat" / "queue.json").write_text(json.dumps([{"key": k, "file": f"chat/{k}.mp4", **meta(k)}
-                                                         for k in ORDER], ensure_ascii=False, indent=1),
-                                              encoding="utf-8")
+    q = Path(quotes_dir or ensure_quotes()).resolve()
+    dest = Path(dest).resolve()
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if str(q) not in sys.path:
+        sys.path.insert(0, str(q))
+    cwd = os.getcwd()
+    os.chdir(q)
+    try:
+        import render_fun
+        k = ORDER.index(key) if key in ORDER else 0
+        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], **UI)
+        return render_fun.render_chat(v, str(dest), log)
+    finally:
+        os.chdir(cwd)
+
+
+def queue():
+    return [{"key": k, "file": f"chat/{k}.mp4", **meta(k)} for k in ORDER]
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]).resolve())
+    qd = Path(sys.argv[1]).resolve()
+    keys = sys.argv[2:] or ORDER
+    for key in keys:
+        render_one(key, BASE / "chat" / f"{key}.mp4", qd)
