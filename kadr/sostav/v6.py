@@ -215,6 +215,19 @@ elif N == '49':   # «у вещи»: синий зимний вечер, лун�
         CX, CY = .86, .42; glow(cv, CX, CY, .20, col=(255, 210, 170), a=150)
         risunki.arcs(obj, CX, CY - .02, .13); paste_h(obj, os.path.join(el, 'v_clock.png'), .36, CX, .60, rot=10, bri=1.06, sat=1.2)
         items = items[:1]; order = ['OBJ', 'Топа']
+elif N == '50':   # «двое»: яркое синее зимнее небо, морковка в тёплом сиянии посередине (её видно, а Филю на снегу — нет), Филя крупно слева смеётся, Рон справа показывает на него
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 50', ['ПОЧЕМУ ФИЛЮ', 'НЕ ВИДНО НА СНЕГУ?!'], float(os.environ.get('V6_MW', .60)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.45, 0.30, 1.35), sun=(.80, .07), blur=2.6)
+    sky(cv, [(28, 92, 210), (52, 132, 236), (100, 176, 250), (176, 218, 255)], h0=.56, a0=245)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(96, 140, 226, int(90 * t)))
+    cv.alpha_composite(L)
+    CX, CY = .56, .40; glow(cv, CX, CY, .26, col=(255, 226, 140), a=150); glow(cv, CX, CY, .13, col=(255, 248, 215), a=200)
+    CAR = os.path.join(el, 'v_carrot_GLAVNOE.png') if os.path.exists(os.path.join(el, 'v_carrot_GLAVNOE.png')) else os.path.join(el, 'v_carrot.png')
+    obj = A.layer(); paste_h(obj, CAR, .36, CX, .58, rot=-18, bri=1.05, sat=1.35)
+    items = [dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.23, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.87, bottom=.84, h=.52, dx=.04, dy=.04, minh=.84, rot=-2)]
+    order = ['OBJ', 'Рон', 'Филя']; SPX = (CX, CY - .06); rim = (255, 214, 160); rk = .55
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
