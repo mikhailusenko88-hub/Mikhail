@@ -1,6 +1,6 @@
 {
- "mode": "submit",
- "submit": true,
+ "mode": "inspect",
+ "submit": false,
  "image": "https://nashdekor.ru/img/max/avatar.png",
  "targets": [
   {
@@ -32,5 +32,6 @@
     "dizayn"
    ]
   }
- ]
+ ],
+ "_": "06.12: канал отправлен в vsepromax.com (ответ «Спасибо!») и max-catalog.com (дважды, ответа на странице нет). Не перезапускать с submit без нового «да» Михаила — будут дубли."
 }
