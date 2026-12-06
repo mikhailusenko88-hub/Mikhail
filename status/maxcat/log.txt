@@ -1,1 +1,68 @@
-картинка: 2477 байт\n==== https://max-catalog.com/add/\nполей: 367\n==== https://vsepromax.com/add/\nполей: 365\n
+картинка: 2477 байт
+==== https://max-catalog.com/add/
+cookie: отклонено
+тип: канал
+картинка загружена
+заполнено #resource_link 33
+заполнено #resource_title 38
+заполнено #resource_short_desc 133
+заполнено #resource_description 379
+заполнено #contact_email 17
+категория НЕ выбрана interer-i-stroitelstvo Locator.check: Element is not visible
+Call log:
+  - waiting for locator("input[name=\"resource_categories[]\"][value=\"interer-i-stroitelstvo\"]")
+    - locator resolved to <input type="checkbox" name="resource_categories[]" value="interer-i-stroitelstvo"/>
+  - attempting click action
+    - scrolling into view if needed
+
+категория НЕ выбрана dizayn Locator.check: Element is not visible
+Call log:
+  - waiting for locator("input[name=\"resource_categories[]\"][value=\"dizayn\"]")
+    - locator resolved to <input value="dizayn" type="checkbox" name="resource_categories[]"/>
+  - attempting click action
+    - scrolling into view if needed
+
+согласие отмечено
+отправлено, жду ответ
+ответ страницы: (необязательно) | Мы сообщим вам о результате модерации | Отправляя заявку, вы соглашаетесь с тем, что администрация сайта оставляет за собой право отклонить размещение без объяснения причин, а также отредактировать название, описание и категорию ресурса по своему усмотрению. | Отправить на модерацию | Модерация до 24 часов
+POST-запросы: POST 200 https://mc.yandex.com/watch/105794728/1?page-url=form%3A%2F%2Fmax-catalog.com%2F%3Fi%3Dadd-resource-form%26p%3DFAA1A%25C2%2589&page-ref=https%3A%2F%2Fmax-catalog.com%2Fadd%2F&charset=utf-8&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A159.0.8154.6%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22159.0.8154.6%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.6%22%0Achm%0A%3F0%0Achp%0ALinux&hidv2=7262410736055091577&hittoken=1796571098_a1ba74ea095939018ed6182d293bb4f7e3414d52157654b771aec45e7442f575&browser-info=ar%3A1%3Avf%3Adddrt18gjyll9elpqh7ilrr3dhowrf%3Afu%3A3%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2732%3Acn%3A1%3Adp%3A1%3Als%3A773530607702%3Ahid%3A92717984%3Az%3A0%3Ai%3A20261206153139%3Aet%3A1796571100%3Aetms%3A1796571099593%3Ac%3A1%3Arn%3A475040294%3Arqn%3A2%3Au%3A1796571098508758170%3Aw%3A1280x900%3As%3A1280x900x24%3Ask%3A1%3Ads%3A%2C%2C%2C%2C%2C%2C%2C%2C%2C3300%2C3300%2C0%2C%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Aeu%3A2%3Ans%3A1796571094844%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1796571100%3At%3A%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%2C%20%D1%87%D0%B0%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%20MAX&t=clc(3-723-639)rqnt(2)aw(1)nvt(0)rcm(1)ecs(0)cdl(na)eco(413728)cac(0)cae(0)csu(0)prs(2)wds(2-1-0-0-1)fid(110)ti(0)&force-urlencoded=1&site-info=%7B%22__ym%22%3A%7B%22ite%22%3A1%7D%7D ; POST 200 https://max-catalog.com/add/ <!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Preload critical local resources -->
+    <link rel="preload" href="https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/i
+==== https://vsepromax.com/add/
+cookie: отклонено
+тип: канал
+картинка загружена
+заполнено #resource_link 33
+заполнено #resource_title 38
+заполнено #resource_description 379
+заполнено #contact_email 17
+категория НЕ выбрана interer-i-stroitelstvo Locator.check: Element is not visible
+Call log:
+  - waiting for locator("input[name=\"resource_categories[]\"][value=\"interer-i-stroitelstvo\"]")
+    - locator resolved to <input type="checkbox" name="resource_categories[]" value="interer-i-stroitelstvo"/>
+  - attempting click action
+    - scrolling into view if needed
+
+категория НЕ выбрана diy-i-remont Locator.check: Element is not visible
+Call log:
+  - waiting for locator("input[name=\"resource_categories[]\"][value=\"diy-i-remont\"]")
+    - locator resolved to <input type="checkbox" value="diy-i-remont" name="resource_categories[]"/>
+  - attempting click action
+    - scrolling into view if needed
+
+согласие отмечено
+отправлено, жду ответ
+ответ страницы: Спасибо! Ваш ресурс отправлен на модерацию. Обычно это занимает до 24 часов. | Модерация до 24 часов
+POST-запросы: POST 200 https://mc.yandex.com/watch/108168828/1?page-url=form%3A%2F%2Fvsepromax.com%2F%3Fi%3Dadd-resource-form%26p%3DFAA1A%25C2%2589&page-ref=https%3A%2F%2Fvsepromax.com%2Fadd%2F&charset=utf-8&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22159%22%2C%22Not%2FA)Brand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22159%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A159.0.8154.6%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22159.0.8154.6%22%2C%22Not%2FA)Brand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22159.0.8154.6%22%0Achm%0A%3F0%0Achp%0ALinux&hidv2=7262413705427812633&hittoken=1796571109_f1d8922d4c406a19e4de9473e40cb11956cc79a13d5c7046b337568fa4f51dc2&browser-info=ar%3A1%3Avf%3Adddrt18gjyll9elpqh7ilrr3dhowrf%3Afu%3A3%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2732%3Acn%3A1%3Adp%3A1%3Als%3A130880557249%3Ahid%3A265801257%3Az%3A0%3Ai%3A20261206153151%3Aet%3A1796571111%3Aetms%3A1796571111372%3Ac%3A1%3Arn%3A243314440%3Arqn%3A2%3Au%3A1796571109864821213%3Aw%3A1280x900%3As%3A1280x900x24%3Ask%3A1%3Ads%3A%2C%2C%2C%2C%2C%2C%2C%2C%2C3056%2C3056%2C0%2C%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Aeu%3A2%3Ans%3A1796571106440%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1796571111%3At%3A%D0%A0%D0%B0%D0%B7%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%2C%20%D1%87%D0%B0%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%B1%D0%BE%D1%82%D0%B0%20%E2%80%94%20%D0%92%D1%81%D1%91%20%D0%BF%D1%80%D0%BE%20MAX&t=clc(3-728-642)rqnt(2)rfs(1)ufs(1)aw(1)nvt(0)rcm(1)ecs(0)cdl(na)eco(413988)cac(0)cae(0)csu(0)prs(2)wds(2-1-0-0-1)fid(100)ti(0)&force-urlencoded=1&site-info=%7B%22__ym%22%3A%7B%22ite%22%3A1%7D%7D ; POST 200 https://vsepromax.com/add/ <!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/css/compone
