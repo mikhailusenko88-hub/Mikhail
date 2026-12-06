@@ -24,6 +24,10 @@ HEATS_PER_VIDEO = {1: 2, 2: 3, 3: 2, 4: 1}     # заездов в одном в
 # С 15.11.2026 длинное видео — раз в неделю (воскресенье, вечерний слот = мега-трасса) и в гранд-финал.
 # В остальные слоты на канал идёт только Shorts: длинные набирали 13–180 просмотров, Shorts — сотни и тысячи.
 LONG_SLOTS = {(6, 2)}                           # (день недели: 0 = понедельник … 6 = воскресенье, слот)
+# 06.12.2026 Михаил: «ставим пока на паузу, как будет идея — придумаем». Shorts-гонки упёрлись в ~1K на ролик
+# (за всё время ни один выше 1,3K по счётчику, подписчиков почти нет). Пауза: по расписанию ничего не
+# выкладывается, в status/last.txt — «ПАУЗА». Тест (mode: test в request.txt) работает. Снять: PAUSED = False.
+PAUSED = True
 ARENA_SLOT = 3      # с 15.11.2026: слот 3 — ролик из игры Flagball Arena (проверка H14), гонки — в слотах 1 и 2
 from season import ARENA_ON   # 15.11.2026: ролики из игры выключены, слот 3 — снова гонка (season.py)
 GAMES_REPO = "https://github.com/mikhailusenko88-hub/Mikhail"
@@ -259,6 +263,11 @@ def main():
     if req["slot"] != "auto":
         slot = int(req["slot"])
     state = json.load(open("season_state.json"))
+    if PAUSED and mode == "publish":
+        log("Flagball на паузе (06.12.2026, решение Михаила) — ничего не выкладываю")
+        write_status(f"ПАУЗА {now:%Y-%m-%d %H:%M} МСК: канал на паузе по решению Михаила (06.12.2026), "
+                     f"ничего не выкладываю. Снять — PAUSED = False в ci_run.py")
+        return
     if (req.get("announce") or "").lower() in ("yes", "да", "1"):     # ручной анонс: mode test|publish, date
         announce_run(d, mode, t0, state)
         return
