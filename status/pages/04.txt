@@ -1,0 +1,36 @@
+URL: https://max.ru/id470331302505_biz
+КОД: 200
+ЗАГОЛОВКИ:
+Server: kittenx
+Date: Sun, 06 Dec 2026 05:55:11 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 28605
+Connection: close
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+etag: "bjr0k0"
+link: <./_app/immutable/assets/0.9JB6QHOA.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/TechLandingButton.Dr--mBck.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/2.ChnDz0HO.css>; rel="preload"; as="style"; nopush, <./_app/immutable/assets/8.CWHreuRM.css>; rel="preload"; as="style"; nopush, <./_app/immutable/entry/start.z7HvzR1K.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CTsGBWsA.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BA8HYv9E.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BDvYVGiz.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CA8EF8xh.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/D0iwhpLH.js>; rel="modulepreload"; nopush, <./_app/immutable/entry/app.Dd4rpTLX.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BDBacUwf.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/E-vkuI0X.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/JAB2AB-n.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CHZML9xq.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BiIfMYEB.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BPwHrEF-.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/0.CxhHz4Ib.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BBe7wMr9.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DzctY8FH.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/2.BQ-FUVRf.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/DakKOl8o.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/D2vfuDIS.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BVFa6gsr.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/B0rw3H6x.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BFnDHbUV.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CZEcOAPb.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/Bn1M4BF-.js>; rel="modulepreload"; nopush, <./_app/immutable/nodes/8.ZBpW4PKp.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/4qGgUGeY.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BlSEkMVn.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/FTrEQSTA.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/BzaV1bbg.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/B2pMKe7m.js>; rel="modulepreload"; nopush, <./_app/immutable/chunks/CBxBkrmR.js>; rel="modulepreload"; nopush
+x-sveltekit-page: true
+Referrer-Policy: origin
+
+Наш декор — стеновые панели и молдинги в мессенджере MAX 
+ Наш декор — стеновые панели и молдинги 
+ @id470331302505_biz 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. Санкт-Петербург и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru. Цены, наличие и заказ — в боте «Наш декор»: max.ru/id470331302505_bot 
+ Перейти в канал Открыть в браузере 
+ Если у вас установлено приложение, 
+вы можете сразу перейти в канал
+
+ССЫЛКИ:
+./_app/immutable/assets/0.9JB6QHOA.css
+./_app/immutable/assets/2.ChnDz0HO.css
+./_app/immutable/assets/8.CWHreuRM.css
+./_app/immutable/assets/TechLandingButton.Dr--mBck.css
+/apple-touch-icon.png
+/favicon.ico
+/favicon.svg
+/manifest.json
+android-app://ru.oneme.app/https/play.google.com/store/apps/details?id=ru.oneme.app
+https://max.ru
+https://web.max.ru/id470331302505_biz
+max://max.ru/id470331302505_biz

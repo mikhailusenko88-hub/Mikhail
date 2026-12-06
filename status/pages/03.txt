@@ -1,0 +1,261 @@
+URL: https://maksinfo.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Sun, 06 Dec 2026 05:55:10 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 262860
+Connection: close
+Vary: Accept-Encoding
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; frame-src 'self' https://mc.yandex.ru https://metrika.yandex.ru; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://yoomoney.ru https://*.unitpay.ru https://*.yookassa.ru https://yookassa.ru
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-nextjs-cache: STALE
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+Cache-Control: s-maxage=300, stale-while-revalidate=31535700
+ETag: "vm93f7wzgs52c5"
+
+Каталог каналов MAX (Макс) — поиск каналов и добавление бесплатно 
+ Перейти к основному содержанию 
+ MAKS INFO Главная Каталог VIP каналы Блог Биржа Обратная связь Войти Разместить канал 
+ Разместить Разместить канал 
+ Каталог каналов
+мессенджера MAX 
+ Отборные каналы с ежедневной статистикой и аналитикой. Находите каналы по интересам, подбирайте площадки для рекламы, развивайте свой канал.
+ Поиск канала 
+ Найти канал Найти 
+ Популярно: Нейросети 
+ IT 
+ Бизнес 
+ Крипта 
+ Спорт 
+ Новости 
+ Игры 
+ Музыка 
+ Юмор 
+ VIP-каналы
+ Все 
+ Фильмы 🎥 4.4K 
+ Чемодан Выгод | Ваш семейный турагент 14 
+ ДЫШИ 30 
+ Anna EnglishMe| Английский 129 
+ Дело Скляренко 613 
+ MAX • Анонсы 3.7M 
+ Мир сегодня с Юрием Подолякой 1.5M 
+ Central TikTok 1.5M 
+ Россия 365. Новости 1.3M 
+ Россия 365. Новости 1.3M 
+ РИА Новости 1.3M 
+ НОВОСТИ Прямой Эфир 1.3M 
+ Кремль. Новости 1.2M 
+ Mash 1.1M 
+ OZON 836.1K 
+ Standoff 2 824.2K 
+ Главные Новости 805K 
+ Главные Новости | Россия 763.3K 
+ СОЛОВЬЁВ 760.9K 
+ Госуслуги 705.4K 
+ ЧП Россия | 112 666.4K 
+ Фильмы 🎥 
+ Чемодан Выгод | Ваш семейный турагент 
+ ДЫШИ 
+ Anna EnglishMe| Английский 
+ Дело Скляренко 
+ MAX • Анонсы 
+ Мир сегодня с Юрием Подолякой 
+ Central TikTok 
+ Россия 365. Новости 
+ Стать VIP-каналом 
+ Рекомендуемые 
+ Каналы, на которые стоит подписаться
+ Смотреть все 
+ Чемодан Выгод | Ваш семейный турагент 14 
+ Топ роста за неделю
+ органический рост, места не продаются 
+ Standoff 2 Игры + 41 960 за неделю 824 246 подписчиков 
+ РИА Новости Новости и СМИ + 5 327 за неделю 1 304 988 подписчиков 
+ Мир сегодня с Юрием Подолякой Блоги + 1 991 за неделю 1 478 151 подписчиков 
+ Стикеры Другое + 1 747 за неделю 16 090 подписчиков 
+ Пила 18+ Другое + 1 587 за неделю 95 845 подписчиков MAX 
+ channel_todes_theater Бизнес и стартапы + 1 127 за неделю 2 006 подписчиков 
+ Весь рейтинг каналов MAX по подписчикам → Категории · 51 направлений 
+ Найдите канал по теме
+ Все 51 категории 
+ Бизнес и стартапы 
+ Благотворительность 
+ Блоги 
+ Букмекерство 
+ Видео и фильмы 
+ Военные корреспонденты 
+ Дизайн 
+ Для взрослых 
+ Другое 
+ Новые в каталоге
+ Дело в клёве | Рыбалка и кемпинг Спорт 25 подписчиков 
+ Факты Познавательное 13 подписчиков 
+ НАТАЛЬЯ ВЫХОДЦЕВА 🎁 ФАБЕРЛИК & AVON Мода и красота 9 подписчиков 
+ Вообще не новость Блоги 21 подписчиков 
+ В Тюмени Новости и СМИ 350 подписчиков MAX 
+ Пиар Hub| Продвижка и бесплатно Бизнес и стартапы 4 подписчиков 
+ Смотреть весь каталог 
+ Ваш канал уже в каталоге?
+ Найдите его и подтвердите владение — или добавьте канал бесплатно. Подтверждённые владельцы управляют карточкой, видят статистику и публикуют прайс на рекламу.
+ Найти свой канал Продвижение канала → 
+ Подбираете каналы для рекламы в MAX?
+ Фильтры по тематике, охвату, ERR и приросту. Прайс и контакты — прямо на карточках верифицированных каналов, сделка напрямую с владельцем.
+ Подобрать площадки 
+ Частые вопросы о каталоге MAX
+ Что такое каталог каналов MAX? Это база каналов мессенджера MAX со статистикой по каждому: подписчики, прирост, вовлечённость и ИИ-разбор аудитории. Данные обновляются ежедневно, поэтому цифры в карточках отражают реальное состояние канала, а не момент добавления. Каталог помогает читателям находить интересные каналы, а рекламодателям — подходящие площадки.
+ Как добавить свой канал в каталог? Перейдите на страницу «Разместить канал», укажите ссылку на канал в MAX и заполните короткую форму. После проверки канал появится в каталоге со своей карточкой и статистикой. Владелец может подтвердить права на канал и управлять карточкой из личного кабинета.
+ Бесплатно ли размещение в каталоге? Да: бесплатное размещение — это карточка, число подписчиков и место в каталоге, без оплаты. Платное размещение (990 ₽ навсегда) добавляет ежедневную полную статистику и право на галочку после подключения бота. Продвижение и VIP — для дополнительной видимости, на попадание в каталог они не влияют.
+ Что дают VIP-статус и продвижение? Продвигаемые каналы поднимаются выше в каталоге и попадают в блок рекомендаций на главной, а VIP-каналы дополнительно выделяются золотой рамкой и участвуют в VIP-витрине. Это ускоряет набор подписчиков и делает канал заметнее для рекламодателей. Обе опции оформляются на страницах «Продвижение» и «VIP».
+ Как считается ERR и вовлечённость? ERR (engagement rate by reach) — это отношение реакций и пересылок к охвату публикаций, в процентах. Чем выше ERR, тем живее аудитория: подписчики действительно читают и реагируют, а не числятся в списке. Мы считаем метрику по свежим данным канала и показываем её в каждой карточке.
+ Как выбрать канал для рекламы? Начните с категории, близкой вашему продукту, затем сравните каналы по размеру аудитории, приросту и ERR — фильтры каталога позволяют сделать это за минуту. Обращайте внимание на ИИ-разбор в карточке: он подсказывает, какой аудитории будет интересен канал. У каналов с опубликованным прайсом условия размещения видны прямо на странице.
+ Каталог каналов MAX: находите лучшие площадки и развивайте собственную
+ Каталог каналов MAX
+ maksinfo.ru — каталог каналов мессенджера MAX с ежедневным обновлением данных: подписчики, прирост, вовлечённость. Неактивные площадки скрываются автоматически, новые проходят автомодерацию — в выдаче только живые каналы.
+ Ищите по названию и тематике в полном каталоге или начните с популярных разделов — новости, технологии, бизнес. Владельцам закрытых каналов карточка в каталоге даёт видимость в Яндексе и Google, которой нет у самого канала — как это работает → 
+ Реклама в каналах MAX: как подобрать площадку
+ Отберите кандидатов фильтрами по тематике, размеру аудитории, ERR и приросту, включите «только верифицированные» и «указан прайс» — и получите список каналов, готовых к размещению, с ценами и контактами прямо на карточках.
+ Сделка проходит напрямую с владельцем канала — без посредников и комиссий. Начните с подборки площадок с прайсом .
+ Аналитика и статистика каналов
+ По каждому каналу каталог ведёт ежедневную историю подписчиков и строит график роста за 7, 30 и 90 дней. Детектор накруток помечает подозрительную динамику, а «Топ роста недели» показывает каналы с честным органическим ростом.
+ Владельцы со знаком верификации получают углублённую статистику — охваты постов и ERR — в личном кабинете. Подключить аналитику для своего канала → 
+ Свежие статьи
+ Все статьи → Безопасность Спам и боты в канале MAX: как защитить аудиторию 
+ Инструкции Как выбрать канал в MAX: 12 проверок перед подпиской 
+ Обзоры Лучшие каналы MAX по теме «Блоги»: подборка 2026 
+ MAKS INFO 
+ Каталог каналов MAX
+ Скачать мессенджер MAX 
+ Каталог
+ Каталог каналов 
+ Топ каналов MAX 
+ Каналы по городам 
+ Категории 
+ VIP каналы 
+ Блог 
+ Калькуляторы 
+ Услуги
+ Все услуги размещения 
+ Разместить канал 
+ VIP-блок на главной 
+ Рекомендуемые каналы 
+ Живые подписчики 
+ Информация
+ FAQ / Справка 
+ Правила площадки 
+ Публичная оферта 
+ Политика конфид. 
+ Написать нам 
+ Категории
+ Новости и СМИ 
+ Блоги 
+ Образование 
+ Политика 
+ Еда и кулинария 
+ Продажи 
+ Мода и красота 
+ Юмор и развлечения 
+ © 2026 MAKSINFO . Все права защищены.
+ SSL PROTECTED Настройки cookie 
+ Главная Каталог Поиск Биржа Кабинет
+
+ССЫЛКИ:
+/
+/_next/static/chunks/1ih9z_l56apxx.js
+/_next/static/chunks/1vsvrsfgxby-d.css
+/_next/static/chunks/37tyxjdb6_xpr.css
+/_next/static/media/GolosText_full-s.p.3op90ieq9t6oi.woff2
+/_next/static/media/Unbounded_display-s.p.214ocxoryqfni.woff2
+/account/login
+/apple-icon.png?apple-icon.2iuc_lyjdl0zd.png
+/blog
+/blog/kak-vybrat-kanal-v-max-dvenadcat-proverok-pered-podpiskoj
+/blog/luchshie-kanaly-max-blogi
+/blog/spam-i-boty-v-kanale-max-kak-navesti-poryadok
+/calculators
+/catalog
+/catalog?search=%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81
+/catalog?search=%D0%98%D0%B3%D1%80%D1%8B
+/catalog?search=%D0%9A%D1%80%D0%B8%D0%BF%D1%82%D0%B0
+/catalog?search=%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0
+/catalog?search=%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8
+/catalog?search=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8
+/catalog?search=%D0%A1%D0%BF%D0%BE%D1%80%D1%82
+/catalog?search=%D0%AE%D0%BC%D0%BE%D1%80
+/catalog?search=IT
+/catalog?verified=1&amp;has_price=1
+/categories
+/category/biznes-i-startapy
+/category/blagotvoritelnost
+/category/blogi
+/category/bukmekerstvo
+/category/dizayn
+/category/dlya-vzroslyh
+/category/drugoe
+/category/eda-i-kulinariya
+/category/moda-i-krasota
+/category/novosti-i-smi
+/category/obrazovanie
+/category/politika
+/category/prodazhi
+/category/video-i-filmy
+/category/voennye-korrespondenty
+/category/yumor-i-razvlecheniya
+/channel/anna-englishme-angliyskiy
+/channel/channel-todes-theater
+/channel/channel_a4team
+/channel/channel_delovkleve
+/channel/channel_fakty_max
+/channel/channel_kinoseans
+/channel/channel_notnew
+/channel/channel_vtymen
+/channel/chemodan-vygod-vash-semeynyy-turagent
+/channel/chp-rossiya-112-3
+/channel/delo-sklyarenko
+/channel/glavnye-novosti
+/channel/glavnye-novosti-rossiya
+/channel/gosuslugi
+/channel/mash
+/channel/max_news
+/channel/natalya-vyhodtseva-faberlik-avon
+/channel/news_kremlin
+/channel/novosti-2
+/channel/ozon
+/channel/piar-hub-prodvizhka-i-besplatno
+/channel/ria
+/channel/rossiya-365-novosti
+/channel/rossiya-365-novosti-2
+/channel/se13771365_biz
+/channel/solovev
+/channel/standoff2
+/channel/stickery_s
+/channel/tiktok_centrale
+/channel/yurasumy
+/contact
+/exchange
+/faq
+/goroda
+/icon.png?icon.2t87w_f5ztp2m.png
+/icon.svg?icon.03hsi4fkb_aaj.svg
+/manifest.webmanifest
+/out/max
+/place
+/place/carousel
+/place/listing
+/place/subscribers
+/place/vip
+/privacy
+/rules
+/terms
+/top
+/vip
+https://maksinfo.ru
+https://mc.yandex.ru
+https://vk.com/maksinfo_ru
