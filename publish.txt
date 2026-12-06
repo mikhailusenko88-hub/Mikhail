@@ -1,2 +1,2 @@
-# 06.12 — удалить старый Shorts 48 (двойник qahBPVmIIy8 с призывом)
-delete SsEszuDl3UU
+# 06.12 — Shorts 49 с призывом в конце (перезалив; старый XViJz1yFny8)
+short 49b 49 2026-12-09T16:30 --again
