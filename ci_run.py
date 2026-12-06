@@ -110,7 +110,7 @@ def chat_due(now, hist):
         if now >= start:
             cands.append((now.date(), s))
     for d, s in cands:
-        if d >= dt.date(2026, 12, 7) and (d.isoformat(), s) not in done:
+        if d >= dt.date(2026, 12, 6) and (d.isoformat(), s) not in done:
             return d, s
     return None
 
