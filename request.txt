@@ -1,9 +1,5 @@
-# 2026-12-06 21:15 МСК — узбекская ниша: переписки, юмор, названия каналов
-scan:search:yozishma shorts @UZ
-scan:search:kelin qaynona @UZ
-scan:search-views:latifa @UZ
-scan:search-month:kulgili videolar @UZ
-scan:hashtag:hazil
-scan:hashtag:kulgu
-scan:search-month:oyijon @UZ
-scan:search:er xotin hazil @UZ
+# 2026-12-06 21:30 МСК — свободны ли названия для узбекского канала
+scan:search:oila chati @UZ
+scan:search:kulgili yozishmalar @UZ
+scan:search:oilaviy yozishmalar @UZ
+scan:search:yozishmalar @UZ
