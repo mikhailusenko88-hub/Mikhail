@@ -501,6 +501,40 @@ def set_odir(me, center=(0.0, 0.0, 0.0)):
     at.data.foreach_set("vector", v.ravel().astype(np.float32))
 
 
+BELL = A.get("shape") == "bell"                  # стеклянный колокольчик вместо шара (юбка открыта снизу)
+BELL_H = 2 * ORN_R * float(A.get("bh", "1.1"))   # высота колокольчика без колпачка
+BELL_ZC = 0.42 * BELL_H                          # «центр» внутри колокольчика над краем юбки: из него каждая точка стенки видна один раз
+
+
+def bell_r(t):
+    """радиус колокольчика на высоте t (0 — край юбки, 1 — макушка): расширение к краю, ровная талия, купол"""
+    r = ORN_R * (0.49 + 0.09 * (1 - t) + 0.40 * math.exp(-(t / 0.2) ** 2) + 0.025 * max(0.0, 1 - t / 0.035))
+    if t > 0.72:
+        r *= math.sqrt(max(0.0, 1.0 - ((t - 0.72) / 0.28) ** 2))
+    return r
+
+
+def bell_bmesh(nu, nt):
+    """оболочка колокольчика (начало координат — BELL_ZC над краем), нормали наружу, низ открыт"""
+    bm = bmesh.new()
+    ts = 0.5 - 0.5 * np.cos(np.linspace(0.0, math.pi, nt))       # кольца гуще у края и у макушки
+    rings = []
+    for t in ts[:-1]:
+        r, z = bell_r(t), t * BELL_H - BELL_ZC
+        rings.append([bm.verts.new((r * math.cos(2 * math.pi * k / nu), r * math.sin(2 * math.pi * k / nu), z)) for k in range(nu)])
+    apex = bm.verts.new((0.0, 0.0, BELL_H - BELL_ZC))
+    for a, b in zip(rings[:-1], rings[1:]):
+        for k in range(nu):
+            k2 = (k + 1) % nu
+            bm.faces.new((a[k], a[k2], b[k2], b[k]))
+    for k in range(nu):
+        bm.faces.new((rings[-1][k], rings[-1][(k + 1) % nu], apex))
+    bm.verts.index_update()
+    bm.faces.index_update()
+    bm.normal_update()
+    return bm
+
+
 def fib_sphere(n, jit):
     k = np.arange(n) + 0.5
     phi = np.arccos(1 - 2 * k / n)
@@ -515,14 +549,19 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
     fimp — кадр удара (свой у каждого шара в режиме seq), fr — кадр, когда шар отпускают (до него он «припаркован» вне сцены)."""
     global NSHARD
     fimp = F_IMP if fimp is None else fimp
-    cz = (H0 if h is None else h) + ORN_R
+    cz = (H0 if h is None else h) + (BELL_ZC if BELL else ORN_R)
+    TOPO = (BELL_H - BELL_ZC) if BELL else ORN_R      # от центра до макушки (там колпачок)
     if look:
         mat = look_material(look + "," + look)
     else:
         mat = look_material(A["skin"]) if "skin" in A else mat_principled("orn_" + col, **ORN_COL[col])[0]
-    bm = bmesh.new()
-    bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=48, radius=ORN_R)
+    if BELL:
+        bm = bell_bmesh(96, 48)
+    else:
+        bm = bmesh.new()
+        bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=48, radius=ORN_R)
     bm.faces.ensure_lookup_table()
+    VN = np.array([tuple(v.normal) for v in bm.verts])            # гладкие нормали целой оболочки (у колокольчика — не радиус)
     seeds = fib_sphere(NSH, 0.12)
     fc = np.array([tuple(f.calc_center_median()) for f in bm.faces])
     lab = np.argmax((fc / np.linalg.norm(fc, axis=1, keepdims=True)) @ seeds.T, axis=1)
@@ -538,7 +577,7 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         fidx = np.where(lab == pid)[0]
         if not len(fidx):
             continue
-        verts, faces, vmap = [], [], {}
+        verts, faces, vmap, vids = [], [], {}, []
         for fi in fidx:
             f = bm.faces[int(fi)]
             ids = []
@@ -546,6 +585,7 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
                 if v.index not in vmap:
                     vmap[v.index] = len(verts)
                     verts.append(tuple(v.co))
+                    vids.append(v.index)
                 ids.append(vmap[v.index])
             faces.append(ids)
         V = np.array(verts)
@@ -557,8 +597,8 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         set_odir(me, tuple(c))
         for pg in me.polygons:
             pg.use_smooth = True
-        NR = np.array(verts)
-        NR /= np.linalg.norm(NR, axis=1, keepdims=True)              # нормали как у целой сферы — швов между осколками не видно
+        NR = VN[vids] if BELL else np.array(verts)
+        NR = NR / np.linalg.norm(NR, axis=1, keepdims=True)          # нормали как у целой оболочки — швов между осколками не видно
         try:
             me.normals_split_custom_set_from_vertices([tuple(v) for v in NR])
         except Exception as ex:
@@ -578,11 +618,11 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         dyn.append(o)
     bm.free()
     # колпачок с петелькой — приклеен к трём верхним осколкам
-    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.017, depth=0.022, location=(cx, cyo, cz + ORN_R + 0.006))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.017, depth=0.022, location=(cx, cyo, cz + TOPO + 0.006))
     cap = bpy.context.active_object
     bpy.ops.object.shade_smooth()
     cap.data.materials.append(m_cap)
-    bpy.ops.mesh.primitive_torus_add(major_radius=0.008, minor_radius=0.0018, location=(cx, cyo, cz + ORN_R + 0.022), rotation=(math.radians(90), 0, 0))
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.008, minor_radius=0.0018, location=(cx, cyo, cz + TOPO + 0.022), rotation=(math.radians(90), 0, 0))
     loop = bpy.context.active_object
     loop.data.materials.append(m_cap)
     loop.parent = cap
@@ -594,9 +634,24 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
     dyn.append(cap)
     NSHARD += len(pieces) + 1
     if True:   # для кадра: до удара — целый гладкий шар (едет вместе с колпачком), осколки появляются в момент удара
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=ORN_R, location=(cx, cyo, cz))
-        wh = bpy.context.active_object
-        bpy.ops.object.shade_smooth()
+        if BELL:
+            bmw = bell_bmesh(160, 80)
+            mew = bpy.data.meshes.new("bell_whole")
+            bmw.to_mesh(mew)
+            bmw.free()
+            wh = bpy.data.objects.new("bell_whole", mew)
+            sc.collection.objects.link(wh)
+            wh.location = (cx, cyo, cz)
+            for pg in mew.polygons:
+                pg.use_smooth = True
+            sw_ = wh.modifiers.new("sol", "SOLIDIFY")     # открытая юбка: видно толщину стекла на краю
+            sw_.thickness = 0.002
+            sw_.offset = -1.0
+            bpy.context.view_layer.update()
+        else:
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=ORN_R, location=(cx, cyo, cz))
+            wh = bpy.context.active_object
+            bpy.ops.object.shade_smooth()
         wh.data.materials.append(mat)
         set_odir(wh.data)
         wh.parent = cap
@@ -626,7 +681,7 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
                 rng_o.integers(0, 2)
         return cz
     if A.get("burst"):                           # без шариков внутри некому выбить осколки — короткий толчок наружу от точки у низа шара
-        zc_ = ORN_R + float(A.get("h0", "0.08")) if SEQ else cz   # как в светлых роликах: точка толчка на h0 выше центра шара в момент удара
+        zc_ = (BELL_ZC if BELL else ORN_R) + float(A.get("h0", "0.08")) if SEQ else cz   # как в светлых роликах: точка толчка на h0 выше центра шара в момент удара
         bpy.ops.object.effector_add(type="FORCE", location=(cx, cyo, zc_ - ORN_R * float(A.get("bz", "0.6"))))
         fe = bpy.context.active_object
         fld = fe.field
