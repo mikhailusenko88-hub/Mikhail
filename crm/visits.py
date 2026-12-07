@@ -94,7 +94,25 @@ ARTICLE_TITLES = {"duropolimer-chto-eto": "Дюрополимер — что э�
                   "moldingi-na-stene-v-interere": "Молдинги на стене в интерьере",
                   "montazh-stenovyh-panelej": "Монтаж стеновых панелей",
                   "rejki-na-stenu-v-interere": "Рейки на стену в интерьере"}
-ITEM_ACTS = {"use": "В расчёт", "ask": "Узнать", "decor": "Выбрали декор", "paint": "Выбрали цвет", "order": "Заказать"}
+ITEM_ACTS = {"use": "В расчёт", "ask": "Узнать", "decor": "Выбрали декор", "paint": "Выбрали цвет", "order": "Заказать",
+             # 07.12.2026: «В корзину» сайт слал и раньше (p.js, item … cart), но CRM её отбрасывала; «ship» — посчитали доставку ПЭК на товаре
+             "cart": "В корзину", "ship": "Считали доставку"}
+# Свои и соседи: прямые заходы отсюда правилом «из-за рубежа» не отсеиваем (названия стран — как в geo.COUNTRY_RU)
+NEAR_COUNTRIES = {"Россия", "Казахстан", "Беларусь", "Узбекистан", "Киргизия", "Армения", "Азербайджан", "Таджикистан"}
+
+
+def far_abroad(city: str) -> bool:
+    """«Boardman, США» / «США» → True; «Москва», «Kazan’», «Алматы, Казахстан», «» → False (город России пишется без страны)."""
+    city = (city or "").strip()
+    if not city:
+        return False
+    if ", " in city:
+        return city.rsplit(", ", 1)[1] not in NEAR_COUNTRIES
+    try:
+        from geo import COUNTRY_RU
+    except Exception:   # noqa: BLE001 — без geo страну одним словом не узнаём
+        return False
+    return city in set(COUNTRY_RU.values()) - NEAR_COUNTRIES
 # карусель «панель в интерьере» на главной (с 18.11.2026): кадр = сцена × панель; что делали с кадром
 IV_SCENES = {"tvd": "ТВ-зона — крупно", "tv": "ТВ-зона — вся стена", "tv1": "ТВ-зона — полоса за экраном",
              "tv2": "ТВ-зона — две полосы", "tvc": "ТВ-зона — полоса с переходом на потолок",
@@ -581,6 +599,7 @@ class Visits:
                 w["did"].add("iv:" + (r["act"] or "go"))
             elif k == "item":
                 w["acts"].append(f"{ITEM_ACTS.get(r['act'], r['act'])} {r['key']}")
+                w["did"].add("item:" + (r["act"] or ""))
             elif k == "calcpanel":
                 w["acts"].append(f"в расчёте {r['key']}")
             elif k == "photo":
@@ -602,6 +621,11 @@ class Visits:
         # считается с 24.11.2026 (подробный счётчик) — старые записи не трогаем.
         if w["day"] >= self.deep_since and not engaged and w["views"] <= 1 and longest < 1 and deepest < 25:
             return "меньше секунды на сайте"
+        # прямой заход из дальнего зарубежья: одна страница, меньше 10 с, только первый экран, ничего по-настоящему не нажимал —
+        # дата-центры (разбор 07.12.2026: несколько секунд только на первом экране или «нажатие по странице» без времени на экране). «Нажал — ничего не произошло», «блок на экране» и «3D» (до 07.12 сайт слал её сам) здесь не в счёт.
+        if (src == DIRECT and w["day"] >= self.deep_since and far_abroad(w.get("city", "")) and w["views"] <= 1
+                and longest < 10 and deepest < 25 and not (w["did"] & (ENGAGED - {"dead", "blk", "3d"}))):
+            return "из-за рубежа: одна страница, меньше 10 с"
         unknown_site = src not in KNOWN_SOURCES and not src.startswith("Метка: ")
         if not unknown_site:
             return ""
@@ -738,6 +762,7 @@ class Visits:
             ("Считали стену", count(lambda w: w["did"] & {"calc", "calcpanel"})),
             ("Смотрели панели в интерьере (главная)", count(lambda w: w["did"] & {"iv", "3d:home"})),
             ("Крутили 3D на странице товара", count(lambda w: "3d:p" in w["did"])),
+            ("Положили в корзину", count(lambda w: "item:cart" in w["did"])),
             ("Начали заполнять заявку", count(lambda w: "form" in w["did"])),
             ("Отправили заявку", count(lambda w: "lead" in w["did"])),
         ]
@@ -748,7 +773,8 @@ class Visits:
             p = cat.get(a)
             item_rows.append({"article": a, "name": (p.name.replace(a, "").strip(" ·,—-") if p else ""), "visitors": len(it["who"]),
                               "opened": len(it.get("opened") or ()),
-                              "use": it["use"], "ask": it["ask"] + it.get("order", 0), "color": it["decor"] + it["paint"], "calc": it["calc"]})
+                              "use": it["use"], "ask": it["ask"] + it.get("order", 0), "color": it["decor"] + it["paint"], "calc": it["calc"],
+                              "cart": it.get("cart", 0), "ship": it.get("ship", 0)})
         item_rows.sort(key=lambda x: (-x["visitors"], -(x["use"] + x["ask"] + x["color"] + x["calc"]), x["article"]))
         ux = self._ux(visitors, cat)
         feed = sorted((self._feed_item(w) for w in visitors), key=lambda x: (x["day"], x["first"]), reverse=True)

@@ -3227,6 +3227,42 @@ class TestVisitsDeep(Base):
         v.deep_since = "2099-12-31"                                                                    # до 24.11 правила нет
         self.assertEqual(v.report(crm_app.today(), 7)["visitors"], 6)
 
+    def test_far_abroad_short_direct_is_robot(self) -> None:
+        """07.12.2026: прямые заходы из дата-центров — одна главная, несколько секунд на первом экране или «нажатие по странице»."""
+        from visits import far_abroad
+        self.assertTrue(far_abroad("Ashburn, США") and far_abroad("США"))
+        self.assertFalse(far_abroad("Москва") or far_abroad("Kazan’") or far_abroad("Алматы, Казахстан") or far_abroad("") or far_abroad("Россия"))
+        cities = {"198.51.100.71": "Ashburn, США", "198.51.100.72": "Des Moines, США", "198.51.100.73": "Москва",
+                  "198.51.100.74": "Seattle, США", "198.51.100.75": "Алматы, Казахстан", "198.51.100.76": "Франкфурт-на-Майне, Германия",
+                  "198.51.100.77": "San Diego, США"}
+        self.app.extensions["geo"].city = lambda ip: cities.get(ip, "")
+        def visit(ip, ev, **kw):
+            self.hit([["view", "/"]], ip=ip, ua=MAC, m=0, **kw)
+            self.hit(ev, ip=ip, ua=MAC, m=0, body={"p": "/"})
+        visit("198.51.100.71", [["time", "", "6"], ["blk", "top", "6"]])                            # робот: первый экран 6 с
+        visit("198.51.100.72", [["load", "", "7000"], ["dead", "other:body"]])                       # робот: 0 с, «нажатие» по странице
+        visit("198.51.100.73", [["time", "", "6"], ["blk", "top", "6"]])                            # Москва — человек
+        visit("198.51.100.74", [["time", "", "40"], ["scroll", "", "75"]])                          # США, но читал 40 с — человек
+        visit("198.51.100.75", [["time", "", "6"]])                                                  # соседи — не трогаем
+        visit("198.51.100.76", [["time", "", "5"], ["item", "A912", "ask"]])                         # нажал «Узнать» — человек
+        visit("198.51.100.77", [["time", "", "6"]], r="google.com")                                  # из Google — не прямой заход
+        rep = self.app.extensions["visits"].report(crm_app.today(), 7)
+        self.assertEqual(rep["visitors"], 5)
+        self.assertEqual(rep["filtered"], [("Прямой заход", "из-за рубежа: одна страница, меньше 10 с", 2)])
+
+    def test_cart_and_ship_counted(self) -> None:
+        """07.12.2026: «В корзину» (сайт слал и раньше — CRM отбрасывала) и «посчитали доставку» на странице товара."""
+        self.hit([["view", "/p/a912/"], ["item", "A912", "cart"], ["item", "A912", "ship"], ["item", "A912", "zzz"]], body={"p": "/p/a912/"})
+        self.hit([["time", "", "40"]], body={"p": "/p/a912/"})
+        got = [(x["kind"], x["key"], x["act"]) for x in self.rows() if x["kind"] == "item"]
+        self.assertEqual(got, [("item", "A912", "cart"), ("item", "A912", "ship")])
+        rep = self.app.extensions["visits"].report(crm_app.today(), 7)
+        self.assertEqual(dict(rep["funnel"])["Положили в корзину"], 1)
+        it = next(x for x in rep["items"] if x["article"] == "A912")
+        self.assertEqual((it["cart"], it["ship"]), (1, 1))
+        self.assertIn("В корзину A912", rep["feed"][0]["acts"])
+        self.assertIn("Считали доставку A912", rep["feed"][0]["acts"])
+
     def test_city_and_campaign(self) -> None:
         from geo import label
         self.assertEqual(label({"city": {"names": {"en": "Saint Petersburg"}}, "country": {"iso_code": "RU", "names": {"en": "Russia"}}}),
