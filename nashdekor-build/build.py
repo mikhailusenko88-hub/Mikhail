@@ -592,17 +592,26 @@ def product_page(x):
     revs_html = ('<div class="revs"><h2>Отзывы</h2>%s</div>' % "".join(review_html(r, ROOT) for r in revs)) if revs else ""
 
     price_b = ('<b class="num" id="price">%s ₽</b>' % fmt(x["r"])) if x.get("r") else '<b id="price">По запросу</b>'
-    calc_btn = ('<a class="btn ghost" id="toCalc" href="%s?panel=%s#calc">В интерьере и расчёт на стену</a>' % (ROOT, esc(quote(a)))) if c in ("panel", "color") else ""
+    # «Сколько нужно на стену» прямо у цены (разбор сайта 07.12.2026, Михаил: «делай»): блок цены видят почти все, кто открыл товар,
+    # а вкладку «3D · моя стена» и ссылку на расчёт на главной — почти никто. Считает p.js тем же счётом, что «Моя стена»,
+    # и ставит штуки в «Количество»; «Расчёт в MAX / Telegram» — та же ссылка в бота (site_lw_…), что под расчётом на главной.
+    calc_btn = ('<a class="bwfull" id="toCalc" href="%s?panel=%s#calc">С плинтусом и карнизом, в интерьере — полный расчёт</a>' % (ROOT, esc(quote(a)))) if c in ("panel", "color") else ""
+    bwall = ('<div class="bwall" id="bWall"><div class="eyebrow">Сколько нужно на стену</div>'
+             '<div class="bwf"><label>Ширина стены, см<input type="number" id="bW" min="10" max="10000" step="1" inputmode="numeric" placeholder="320"></label>'
+             '<label>Высота, см<input type="number" id="bH" min="10" max="2000" step="1" inputmode="numeric" placeholder="270"></label></div>'
+             '<p class="bwr" id="bWr" aria-live="polite"></p>'
+             '<div class="bwm" id="bWm" hidden><a class="btn sm ghost" id="bMax" href="#" target="_blank" rel="noopener" data-max>Расчёт в MAX</a>'
+             '<a class="btn sm ghost" id="bTg" href="#" target="_blank" rel="noopener" data-tg>Расчёт в Telegram</a></div>%s</div>' % calc_btn) if calc_btn else ""
     per = ("за штуку · ≈ <span id=\"pm2\">%s</span> ₽/м² · %d шт в коробке" % (fmt(m2(x)), x["b"])) if m2(x) else "за штуку · %d шт в коробке" % x["b"]
-    buy = ('<aside class="buy" aria-label="Цена и заказ"><div class="price">%s<small>%s</small></div><div class="%s" id="stock">%s</div>'
+    buy = ('<aside class="buy" aria-label="Цена и заказ"><div class="price">%s<small>%s</small></div><div class="%s" id="stock">%s</div>%s'
            '<div class="qty"><span class="qlbl">Количество</span><button type="button" id="qMinus" aria-label="Меньше">−</button><input type="number" id="qty" min="1" max="9999" value="1" inputmode="numeric" aria-label="Количество, штук">'
            '<span class="unit">шт</span><button type="button" id="qPlus" aria-label="Больше">+</button></div>'
            '<button type="button" class="btn sm ghost qbox" id="qBox">Взять коробкой — %d шт</button>'
            '<div class="total"><div><small>Итого, предварительно</small><b class="num" id="tSum">—</b></div><small id="tPack"></small></div>'
-           '<div class="btns"><button class="btn wide" type="button" id="toCart">В корзину</button><button class="btn ghost" type="button" id="toBuy">Купить сразу</button><button class="btn ghost" type="button" id="toOrder">Запросить расчёт</button></div><p class="ndk-note" data-cart-note="%s" hidden></p>%s'
+           '<div class="btns"><button class="btn wide" type="button" id="toCart">В корзину</button><button class="btn ghost" type="button" id="toBuy">Купить сразу</button><button class="btn ghost" type="button" id="toOrder">Запросить расчёт</button></div><p class="ndk-note" data-cart-note="%s" hidden></p>'
            '<p class="fine">Цена без НДС. Точную стоимость, наличие и доставку подтвердим в ответ на заявку.</p>'
            '<p class="fine ship"><a href="%sdostavka/">Отправляем в Москву и любой регион транспортной компанией</a> · самовывоз в СПб бесплатно</p>'
-           '<div data-ship="item" data-a="%s" hidden></div></aside>' % (price_b, per, stock_cls(a), stock_txt(a), x["b"], esc(a), calc_btn, ROOT, esc(a)))
+           '<div data-ship="item" data-a="%s" hidden></div></aside>' % (price_b, per, stock_cls(a), stock_txt(a), bwall, x["b"], esc(a), ROOT, esc(a)))
 
     with_it = buy_with(x)
     rel = [y for y in CAT if y["c"] == c and y["a"] != a]
@@ -805,6 +814,30 @@ def art_share(a):
             '<a href="https://t.me/share/url?url=%s&amp;text=%s" target="_blank" rel="noopener">в Telegram</a> · '
             '<a href="https://vk.com/share.php?url=%s" target="_blank" rel="noopener">во ВКонтакте</a></p></aside>' % (u, t, u))
 
+# Конец статьи: товары из статьи карточками с ценой + «Посчитать мою стену» + «Спросить в MAX / Telegram» (разбор сайта 07.12.2026,
+# Михаил: «делай»): статьи дочитывают до конца и уходят — по ссылкам на товары в тексте не переходят, форму в самом низу
+# почти не смотрят. Товары — по порядку упоминания в статье ({p:…}, {img:…}), свой список — ключ "buy" в articles.py;
+# меньше трёх — добавляем ART_BUY_FILL. Нажатия «MAX» / «Telegram» считает p.js (data-max, data-tg), в бота — с меткой site, как остальные кнопки сайта.
+ART_BUY_FILL = ("A907", "A704", "A172")   # панель, напольный плинтус, потолочный — по одному из главных разделов
+def art_buy(a):
+    arts = [s for s in a.get("buy", []) if by_art(s)]
+    for m in re.finditer(r"\{(?:p|img):([^|}]+)\}?", a["body"]):
+        if by_art(m.group(1)) and m.group(1) not in arts: arts.append(m.group(1))
+    for s in ART_BUY_FILL:
+        if len(arts) >= 3: break
+        if by_art(s) and s not in arts: arts.append(s)
+    items = [by_art(s) for s in arts[:3]]
+    if not items: return ""
+    panel = next((x for x in items if x["c"] in ("panel", "color")), None)
+    btns = ""
+    if panel: btns += '<a class="btn" href="%s?panel=%s#calc">Посчитать мою стену</a>' % (ROOT, esc(quote(panel["a"])))
+    if SHOP.get("max"): btns += '<a class="btn ghost" href="%s?start=site" target="_blank" rel="noopener" data-max>Спросить в MAX</a>' % esc(SHOP["max"])
+    if SHOP.get("telegram"): btns += '<a class="btn ghost" href="%s?start=site" target="_blank" rel="noopener" data-tg>Спросить в Telegram</a>' % esc(SHOP["telegram"])
+    return ('<aside class="art-buy"><h2>Товары из статьи</h2><div class="grid">%s</div>'
+            '<p class="art-buy-q">%sСколько брать, чем клеить, как довезти в ваш город — спросите в мессенджере, ответим в рабочее время.</p>'
+            '<div class="art-buy-b">%s</div></aside>' % ("".join(card(x, ROOT) for x in items),
+                                                         "Сколько нужно на вашу стену — посчитает расчёт с 3D. " if panel else "", btns))
+
 def article_page(a, others):
     url = art_url(a); first_img = re.search(r"\{img:([^|}]+)", a["body"]); ph = photo(first_img.group(1)) if first_img else ""
     first_pic = re.search(r"\{pic:([^|}]+)", a["body"])
@@ -821,7 +854,7 @@ def article_page(a, others):
     body = (header(ROOT) + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<article class="article"><h1>%s</h1><p class="lead">%s</p><p class="meta">Наш декор · %s</p>%s'
             '<p class="shipline">Отправляем в Москву и любой регион транспортной компанией — <a href="%sdostavka/">как устроена доставка</a>. Самовывоз в Санкт-Петербурге бесплатно.</p>'
-            '%s<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]), fill_article(a["body"]), ROOT, art_share(a), more) +
+            '%s%s<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]), fill_article(a["body"]), ROOT, art_buy(a), art_share(a), more) +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(a["title"] + " | Наш декор", a["description"], url, og_img, extra, ROOT) + body

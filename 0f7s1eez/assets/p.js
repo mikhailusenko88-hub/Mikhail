@@ -13,9 +13,19 @@ const WHITE = "#F6F4EF";
 const HIT_API = "https://crm.nashdekor.ru/api/hit";
 const hitOn = ON_SITE && !!navigator.sendBeacon && navigator.doNotTrack !== "1" && !navigator.globalPrivacyControl;
 const hitQ = [], hitSeen = new Set(); let hitT = 0;
+/* Отправлять, только когда страницу правда показали (07.12.2026): браузер может загрузить страницу заранее — пока человек
+   набирает адрес (предзагрузка, document.prerendering) или скрытой вкладкой. Такие заходы давали «пустую главную» без времени
+   на экране перед настоящей страницей. Отметки копятся и уходят, как только страница стала видна; не показали — не уходят. */
+let hitReady = false;
+function hitWhenSeen(f){
+  const ok = () => !document.prerendering && document.visibilityState !== "hidden";
+  if (ok()) { f(); return; }
+  const go = () => { if (!ok()) return; document.removeEventListener("visibilitychange", go); document.removeEventListener("prerenderingchange", go); f(); };
+  document.addEventListener("visibilitychange", go); document.addEventListener("prerenderingchange", go);
+}
 function hitSend(){
   clearTimeout(hitT);
-  if (!hitOn || !hitQ.length) return;
+  if (!hitOn || !hitReady || !hitQ.length) return;
   let r = ""; try { r = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
   const body = { e: hitQ.splice(0, 40), r, u: (new URLSearchParams(location.search).get("utm_source") || (() => { try { return sessionStorage.getItem("WebAppData") ? "max" : ""; } catch (e) { return ""; } })()).slice(0, 30),
     m: matchMedia("(pointer: coarse)").matches ? 1 : 0, c: (new URLSearchParams(location.search).get("utm_campaign") || "").slice(0, 40),
@@ -30,9 +40,10 @@ function hit(kind, key = "", act = ""){
   clearTimeout(hitT); hitT = setTimeout(hitSend, 4000);
 }
 if (hitOn) {
-  hit("view", location.pathname); hitSend();
+  hit("view", location.pathname);
+  hitWhenSeen(() => { hitReady = true; hitSend(); });
   /* подробный счётчик (время, прокрутка, блоки, нажатия) — отдельным файлом: его сбой не трогает страницу (23.11.2026) */
-  try { const an = document.createElement("script"); an.src = ROOT + "assets/an.js?v=1"; an.defer = true; document.head.appendChild(an); } catch (e) {}
+  try { const an = document.createElement("script"); an.src = ROOT + "assets/an.js?v=2"; an.defer = true; document.head.appendChild(an); } catch (e) {}
   addEventListener("pagehide", hitSend);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") hitSend(); });
   /* клики «написать в бота», каналы, Авито — как на главной (17.11.2026) */
@@ -174,16 +185,20 @@ let nPan = 1;                                   // панелей рядом (п
 const fragLen = () => Math.min(X.l, 600);   // фрагмент 60 см — рельеф виден крупно; вся панель — в «моей стене»
 /* «Моя стена»: размеры клиента → сколько панелей (как в расчёте на главной: колонки по ширине, куски по высоте, минус проёмы, плюс запас) */
 const wall = { W: 320, H: 270, open: 0, reserve: true, pcs: 0, used: false };
+/* штук на стену Wcm × Hcm см, проёмы openM2 м², запас 10 % — целым счётом, как на главной и в боте:
+   в дробях 50 × 1,1 = 55,00000000000001 → лишняя панель (исправлено 30.11.2026) */
+function wallPcs(Wcm, Hcm, openM2, reserve){
+  if (!Wcm || !Hcm) return 0;
+  const ceilDiv = (a, b) => { const q = Math.floor(a / b); return q * b < a ? q + 1 : q; };
+  const Wmm = Math.round(Wcm * 10), Hmm = Math.round(Hcm * 10), wallMm = Wmm * Hmm || 1, netMm = Math.max(0, wallMm - Math.round(openM2 * 100) * 10000);
+  const cols = ceilDiv(Wmm, X.s || X.w), perCol = ceilDiv(Hmm, X.l);   // s — шаг укладки (луверы: замок 3–4 мм под соседнюю)
+  return ceilDiv(cols * perCol * netMm * (reserve ? 110 : 100), wallMm * 100);
+}
 function wallCalc(){
   const Wcm = Math.max(0, +($("wW") || {}).value || 0), Hcm = Math.max(0, +($("wH") || {}).value || 0);
   wall.W = Wcm; wall.H = Hcm; wall.open = Math.max(0, +($("wO") || {}).value || 0); wall.reserve = !!($("wR") && $("wR").checked);
   const area = Wcm * Hcm / 10000, net = Math.max(0, area - wall.open);
-  if (!Wcm || !Hcm) { wall.pcs = 0; return; }
-  // целым счётом, как на главной и в боте: в дробях 50 × 1,1 = 55,00000000000001 → лишняя панель (исправлено 30.11.2026)
-  const ceilDiv = (a, b) => { const q = Math.floor(a / b); return q * b < a ? q + 1 : q; };
-  const Wmm = Math.round(Wcm * 10), Hmm = Math.round(Hcm * 10), wallMm = Wmm * Hmm || 1, netMm = Math.max(0, wallMm - Math.round(wall.open * 100) * 10000);
-  const cols = ceilDiv(Wmm, X.s || X.w), perCol = ceilDiv(Hmm, X.l);   // s — шаг укладки (луверы: замок 3–4 мм под соседнюю)
-  wall.pcs = ceilDiv(cols * perCol * netMm * (wall.reserve ? 110 : 100), wallMm * 100);
+  wall.pcs = wallPcs(Wcm, Hcm, wall.open, wall.reserve);
   wall.area = area; wall.net = net;
 }
 function renderWall(){
@@ -196,8 +211,56 @@ function renderWall(){
   $("wArea").textContent = n ? `стена ${wall.area.toLocaleString("ru-RU", { maximumFractionDigits: 2 })} м², под отделку ${wall.net.toLocaleString("ru-RU", { maximumFractionDigits: 2 })} м²` : "";
   if (n) { qty = n; wall.used = true; renderQty(); }
   updateLinks();
+  renderBuyWall();
 }
-let view = has3d && !(isWood && P.photo) ? "frag" : "photo";   // под дерево — сначала фото, 3D по кнопке
+/* ---------- «Сколько нужно на стену» у цены (07.12.2026): блок цены видят почти все, вкладку «3D · моя стена» — никто.
+   Те же поля, что в «Моей стене» (ширина и высота синхронны; окна, двери и запас — оттуда), тот же счёт; штуки — в «Количество». ---------- */
+const BW = $("bW"), BH = $("bH");
+let inMaxApp = false;
+try { inMaxApp = /WebAppData=/.test(location.hash) || !!sessionStorage.getItem("WebAppData"); } catch (e) {}
+const hexOf = s => Array.from(new TextEncoder().encode(s), b => b.toString(16).padStart(2, "0")).join("");
+/* метка бота site_lw_<панель hex>_<ширина мм>_<высота мм>_<окна и двери дм²>_<запас %> — как wallPayload() на главной
+   и core.wall_link_payload в боте; Telegram пропускает до 64 знаков */
+function wallPayload(){
+  const W = Math.round(wall.W * 10), H = Math.round(wall.H * 10);
+  if (!(W > 0 && H > 0) || W > 100000 || H > 20000) return "";
+  const O = Math.min(999999, Math.max(0, Math.round(wall.open * 100)));
+  const s = ["site_lw", hexOf(X.a), W, H, O, wall.reserve ? 10 : 0].join("_");
+  return s.length <= 64 ? s : "";
+}
+const mtr = cm => (cm / 100).toLocaleString("ru-RU", { maximumFractionDigits: 2 });
+function renderBuyWall(){
+  const r = $("bWr"); if (!r || !BW) return;
+  if (wall.used && wall.pcs && document.activeElement !== BW && document.activeElement !== BH) { BW.value = wall.W; BH.value = wall.H; }   // считали во вкладке «Моя стена»
+  const Wcm = +BW.value || 0, Hcm = +BH.value || 0, m = $("bWm");
+  if (!(Wcm >= 10 && Hcm >= 10)) {
+    const n = wallPcs(320, 270, 0, true), s = n * price();
+    r.innerHTML = `Например, стена 3,2 × 2,7 м — <b>${n} шт</b>${s ? `, ≈ ${fmt(s)} ₽` : ""} с запасом 10 %. Впишите свои размеры — посчитаем и поставим в количество.`;
+    m.hidden = true; return;
+  }
+  const n = wall.pcs, s = n * price(), boxes = Math.floor(n / X.b), rest = n % X.b;
+  const pack = boxes ? `${boxes} кор.${rest ? " + " + rest + " шт" : ""}` : "поштучно";
+  r.innerHTML = `На стену ${mtr(Wcm)} × ${mtr(Hcm)} м${wall.open ? ` без ${wall.open.toLocaleString("ru-RU")} м² окон и дверей` : ""} — <b>${n} шт</b> (${pack})`
+    + `${s ? `, ≈ <b>${fmt(s)} ₽</b>` : ""}${wall.reserve ? ", с запасом 10 % на подрезку" : ""}. Поставили в количество ниже.`;
+  const pl = inMaxApp ? "" : wallPayload();      // внутри мини-приложения MAX — свой «Отправить расчёт в MAX» (assets/max.js)
+  m.hidden = !pl || !(SHOP.max || SHOP.telegram);
+  if (m.hidden) return;
+  $("bMax").hidden = !SHOP.max; $("bTg").hidden = !SHOP.telegram;
+  if (SHOP.max) $("bMax").href = SHOP.max + "?start=" + pl;
+  if (SHOP.telegram) $("bTg").href = SHOP.telegram + "?start=" + pl;
+}
+function buyWallInput(){
+  const Wcm = +BW.value || 0, Hcm = +BH.value || 0;
+  if (!(Wcm >= 10 && Hcm >= 10)) { renderBuyWall(); return; }       // пока не вписаны обе стороны — пример, количество не трогаем
+  if ($("wW")) $("wW").value = BW.value;
+  if ($("wH")) $("wH").value = BH.value;
+  renderWall();
+  if (view === "wall") W3.rebuild();
+  hit("calc", X.a);
+  if ($("qty")) $("qty").dispatchEvent(new Event("input"));           // корзина: прежний расчёт доставки — «посчитайте ещё раз»
+}
+if (BW && BH) [BW, BH].forEach(el => el.addEventListener("input", buyWallInput));
+let view =has3d && !(isWood && P.photo) ? "frag" : "photo";   // под дерево — сначала фото, 3D по кнопке
 const W3 = (() => {
   let R, S, cam, ctl, grp, mat, ready = false, inited = false, tex = null, backM = null;
   /* Фон за изделием (11.11.2026): светлое изделие — на тёмной стене «Антрацит», как на фото каталога; тёмное — на светлой («Дымка»).
@@ -369,7 +432,9 @@ const W3 = (() => {
 })();
 
 /* ---------- вкладки: фрагмент / вся панель / фото ---------- */
-function setView(v){
+/* user — вкладку нажал человек. «Крутил 3D» считаем только по его действию (07.12.2026): раньше отметка уходила сама при
+   открытии страницы, и «крутили 3D» выходили все, кто открыл товар (даже те, кто сразу закрыл страницу). */
+function setView(v, user){
   view = v;
   document.querySelectorAll("[data-v]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === v)));
   const pv = $("pview"); pv.classList.toggle("is3d", v !== "photo");
@@ -380,14 +445,14 @@ function setView(v){
   if ($("wallBox")) $("wallBox").hidden = v !== "wall";
   const nc = document.querySelector(".ncount"); if (nc) nc.hidden = v !== "frag";
   if (v === "wall") renderWall();
-  if (v === "photo") paintPhoto(); else { W3.init(); W3.rebuild(); hit("3d", X.a, v); }
+  if (v === "photo") paintPhoto(); else { W3.init(); W3.rebuild(); if (user) hit("3d", X.a, v); }
 }
 ["wW", "wH", "wO", "wR"].forEach(id => { if ($(id)) $(id).addEventListener("input", () => { renderWall(); W3.rebuild(); hit("calc", X.a); }); });
 if ($("wOrder")) $("wOrder").addEventListener("click", () => { renderWall(); hit("item", X.a, "order"); $("order").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); setTimeout(() => $("lName").focus({ preventScroll: true }), 400); });
-document.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => setView(b.dataset.v)));
+document.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => setView(b.dataset.v, true)));
 function setN(n){ nPan = Math.max(1, Math.min(6, n)); if ($("nVal")) $("nVal").textContent = nPan; if (view !== "photo") W3.rebuild(); hit("3d", X.a, "n" + nPan); }
 if ($("nMinus")) $("nMinus").addEventListener("click", () => setN(nPan - 1));
-if ($("nPlus")) $("nPlus").addEventListener("click", () => { if (view === "photo") setView("frag"); setN(nPan + 1); });
+if ($("nPlus")) $("nPlus").addEventListener("click", () => { if (view === "photo") setView("frag", true); setN(nPan + 1); });
 
 /* ---------- количество и сумма ---------- */
 function price(){ return X.r || 0; }
@@ -501,16 +566,18 @@ if (location.hash === "#buy" || location.hash === "#call") setMode(location.hash
 if ($("toCalc")) $("toCalc").addEventListener("click", () => hit("item", X.a, "use"));
 $("leadForm").addEventListener("focusin", () => hit("form", X.a));
 if ($("c3")) $("c3").addEventListener("pointerdown", () => hit("3d", X.a, "rotate"), { passive: true });
+/* расчёт доставки ПЭК под кнопками (рисует assets/cart.js, если включён в CRM): считаем, что им пользовались (07.12.2026) */
+document.addEventListener("submit", e => { if (e.target.closest && e.target.closest('[data-ship="item"]')) hit("item", X.a, "ship"); }, true);
 
 /* ---------- запуск ---------- */
-renderDots(); renderQty(); updateLinks(); setView(view);
+renderDots(); renderQty(); updateLinks(); setView(view); renderBuyWall();
 loadCatalog().then(items => {
   const k = items && items[X.a]; if (!k) return;
   if (k.p > 0) X.r = k.p;
   const q = Math.max(0, k.q | 0);
   $("price").textContent = X.r ? fmt(X.r) + " ₽" : "По запросу";
   const st = $("stock"); st.textContent = stockText(q); st.classList.toggle("ok", q > 0);
-  renderQty(); if (view === "wall") renderWall();
+  renderQty(); if (view === "wall") renderWall(); else renderBuyWall();
 });
 })();
 

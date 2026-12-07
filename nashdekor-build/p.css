@@ -192,3 +192,27 @@ main h2[id]{scroll-margin-top:130px}
 .art-chan{margin-top:30px;padding:16px 20px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px}
 .art-chan p{margin:0;font-size:16px;line-height:1.5}
 .art-chan p+p{margin-top:8px}
+/* «Сколько нужно на стену» прямо у цены товара (07.12.2026) */
+.bwall{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:8px}
+.bwall .bwf{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bwall label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.bwall input{width:100%;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px;font-size:16px;color:var(--ink)}
+.bwall .bwr{margin:0;font-size:14px;line-height:1.45}
+.bwall .bwr b{white-space:nowrap}
+.bwall .bwm{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bwall .bwm[hidden]{display:none}
+.buy .bwall .bwm .btn{width:100%;padding-left:6px;padding-right:6px}
+.bwall .bwfull{font-size:13px;color:var(--ink)}
+/* с расчётом стены блок цены выше экрана ноутбука (1280×800): липкий блок прокручивается сам, чтобы низ (доставка) был доступен */
+@media (min-width:861px){.buy{max-height:calc(100vh - 92px);overflow-y:auto;scrollbar-width:thin}}
+/* «Товары из статьи» в конце статьи (07.12.2026) */
+.art-buy{margin-top:30px;padding:18px 20px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px}
+.article .art-buy h2{font-size:19px;margin:0 0 12px}
+.art-buy .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.article .art-buy .art-buy-q{font-size:16px;line-height:1.5;margin:14px 0 10px}
+.art-buy-b{display:flex;flex-wrap:wrap;gap:8px}
+.art-buy-b .btn{flex:1 1 180px}
+.article .art-buy .btn{color:var(--accent-ink);text-decoration:none}
+.article .art-buy .btn.ghost{color:var(--ink)}
+.art-buy .card .in .d{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+@media (max-width:600px){.art-buy{padding:14px}.art-buy .grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.art-buy .grid .card{scroll-snap-align:start}}

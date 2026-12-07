@@ -16,9 +16,14 @@ try {
   const ART = (P.item && P.item.a) || "";
   const clean = s => String(s || "").replace(/[^0-9A-Za-zА-Яа-яЁё _.#:\/«»,()+-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
   const q = []; let qT = 0;
+  /* шлём, только когда страницу правда показали (07.12.2026): при предзагрузке браузером (document.prerendering) или
+     скрытой вкладкой отметки копятся и уходят, когда страница стала видна; не показали — не уходят (как просмотр в p.js) */
+  let ready = false;
+  const shown = () => !document.prerendering && document.visibilityState !== "hidden";
+  function whenShown(){ if (!shown()) return; ready = true; document.removeEventListener("visibilitychange", whenShown); document.removeEventListener("prerenderingchange", whenShown); send(); }
   function send(){
     clearTimeout(qT);
-    if (!q.length) return;
+    if (!ready || !q.length) return;
     let r = ""; try { r = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
     let u = qs.get("utm_source") || ""; try { if (!u && sessionStorage.getItem("WebAppData")) u = "max"; } catch (e) {}
     const body = { e: q.splice(0, 40), p: PAGE, r, u: u.slice(0, 30), c: (qs.get("utm_campaign") || "").slice(0, 40),
@@ -133,5 +138,7 @@ try {
     errs++; pushOnce(["err", clean(e.message).slice(0, 60) || "ошибка"]);
   });
   setTimeout(depth, 1500);
+  if (shown()) ready = true;
+  else { document.addEventListener("visibilitychange", whenShown); document.addEventListener("prerenderingchange", whenShown); }
 } catch (e) { /* счётчик не должен ломать страницу */ }
 })();
