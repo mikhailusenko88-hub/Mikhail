@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-07 слот 2: переписка №4 uz_guruh_tort https://youtube.com/shorts/wfzNAMPRWmw, за 42 с
+ВЫЛОЖЕНО 2026-12-07 слот 3: переписка №5 uz_xotin_kun https://youtube.com/shorts/AodNBrnIcHQ, за 55 с
 
 {
- "title": "Oila guruhi: «Tortni kim yedi?» 😂 Yozishma · Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nOyim: Muzlatgichdagi tortni kim yedi? 😠\nAkam: Men emas\nSinglim: Men ham emas\nMen: Men kun boʻyi ishdaman\nDadam: Mushuk yegandir 🤔\nOyim: Bizda mushuk yoʻq\nDadam: Endi bor 😅\n\nПереписка (перевод):\nМама: — Кто съел торт из холодильника? 😠\nБрат: — Не я\nСестрёнка: — И не я\nЯ: — Я весь день на работе\nПапа: — Наверное, кошка 🤔\nМама: — У нас нет кошки\nПапа: — Теперь есть 😅\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\nObuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Bugun qanaqa kun?» 😂 Yozishma · Переписка с женой #shorts",
+ "description": "Xotinim bilan yozishma 🙂\n\n— Bugun qanaqa kun, bilasizmi?\n— Shanba 🙂\n— Yana?\n— Dam olish kuni\n— Yaxshilab oʻylab koʻring 😠\n— Tugʻilgan kuning! Gul olib boryapman 😍\n— Tugʻilgan kunim martda\n— Unda… toʻyimiz kuni? 😅\n— Bugun oyimning tugʻilgan kuni 😠\n— Gulni oyingga olib boraman 😅\n\nПереписка (перевод):\n— Знаешь, какой сегодня день?\n— Суббота 🙂\n— А ещё?\n— Выходной\n— Подумай хорошенько 😠\n— Твой день рождения! Везу цветы 😍\n— Мой день рождения в марте\n— Тогда… годовщина свадьбы? 😅\n— Сегодня день рождения моей мамы 😠\n— Цветы отвезу твоей маме 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:02:55 режим publish, событие workflow_dispatch
-16:02:55 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:03:07 комментарии: роликов просмотрено: 15, комментариев: 2
-16:03:07 комментариев новых: 1, просьб: 0
-16:03:10   переписка uz_guruh_tort: 7 сообщений, ролик 17.6 с
-16:03:34 переписка uz_guruh_tort отрендерена за 27 с
-16:03:34 переписка №4: uz_guruh_tort (chat/uz_guruh_tort.mp4, 5.1 МБ)
-16:03:36 YouTube: https://youtube.com/shorts/wfzNAMPRWmw
-16:03:37 в плейлисте
-16:03:37 статус: public uploaded
+19:37:46 режим publish, событие workflow_dispatch
+19:37:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:38:06 комментарии: роликов просмотрено: 15, комментариев: 3
+19:38:06 комментариев новых: 1, просьб: 0
+19:38:09   переписка uz_xotin_kun: 10 сообщений, ролик 25.3 с
+19:38:38 переписка uz_xotin_kun отрендерена за 33 с
+19:38:38 переписка №5: uz_xotin_kun (chat/uz_xotin_kun.mp4, 7.5 МБ)
+19:38:40 YouTube: https://youtube.com/shorts/AodNBrnIcHQ
+19:38:41 в плейлисте
+19:38:41 статус: public uploaded
