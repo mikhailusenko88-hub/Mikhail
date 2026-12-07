@@ -1,7 +1,8 @@
 {
  "done": [
   "en_wrong_number",
-  "en_mom_house"
+  "en_mom_house",
+  "en_grandma_scam"
  ],
  "history": [
   {
@@ -17,6 +18,13 @@
    "key": "en_mom_house",
    "link": "https://youtube.com/shorts/PhDX1rgzqQA",
    "at": "2026-12-07 15:06"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 3,
+   "key": "en_grandma_scam",
+   "link": "https://youtube.com/shorts/RXS_EJK5ESM",
+   "at": "2026-12-07 22:34"
   }
  ]
 }
