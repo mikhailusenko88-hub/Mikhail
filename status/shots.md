@@ -1,4 +1,8 @@
-# Скриншоты сайта — 2026-12-04 06:28 UTC
+# Скриншоты сайта — 2026-12-07 08:28 UTC
 
-- **prachka-d** desktop http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ — ok; ошибки консоли: ['CHECK title=Проект 100/5 — прачечная canvas=true THREE=object', 'Failed to load resource: the server responded with a status of 404 (Not Found)']
-- **prachka-m** mobile http://flagball-arena.duckdns.org:8080/mebel/sk2r4wi/ — ok
+- **a910-buy-phone** mobile https://nashdekor.ru/p/a910/ — ok
+- **a910-pc** desktop https://nashdekor.ru/p/a910/ — ok
+- **a910-ship-pc** desktop https://nashdekor.ru/p/a910/ — ok
+- **montazh-art-buy-phone** mobile https://nashdekor.ru/stati/montazh-stenovyh-panelej/ — ok
+- **montazh-art-buy-pc** desktop https://nashdekor.ru/stati/montazh-stenovyh-panelej/ — ok
+- **glavnaya-phone** mobile https://nashdekor.ru/ — ok
