@@ -1,2 +1,4 @@
-https://vsepromax.com/?s=%D0%9C%D0%93%D0%A1%D0%A3
-https://max-catalog.com/?s=%D0%9C%D0%93%D0%A1%D0%A3
+https://crm.nashdekor.ru/api/outbox/status/0c497b75-765c-42d8-a5e0-dcf00edbda0d
+https://crm.nashdekor.ru/api/outbox/status/f261da47-07a5-4f80-8d6b-e49b4b94f576
+https://crm.nashdekor.ru/api/outbox/status/b8a3760e-be1e-40db-ad51-79951c5f2282
+https://crm.nashdekor.ru/api/outbox/status/90ec38d6-239d-48c7-8eef-356242a630b3
