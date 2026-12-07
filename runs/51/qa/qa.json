@@ -1,0 +1,250 @@
+{
+ "ok": true,
+ "notes": [],
+ "file": {
+  "mb": 312.0,
+  "dur": 459.61,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 459.11,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 459,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 129.6
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 2.7,
+  "peak_db": -0.9,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 98.1,
+  "lines": 107,
+  "by_hero": {
+   "Рон": 97.9,
+   "Барсик": 98.6,
+   "Пик": 98.5,
+   "Топа": 97.9,
+   "Филя": 96.2
+  },
+  "worst": [
+   {
+    "t": 365.731,
+    "name": "Барсик",
+    "text": "Блестящее зеркальце?",
+    "ok": 1,
+    "n": 2,
+    "miss": [
+     "блестящее"
+    ],
+    "heard": "ха блистящая зеркальца отдает"
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 221.0,
+   "range_st": 5.0,
+   "hnr": 12.7,
+   "jitter": 2.3,
+   "shimmer": 8.5,
+   "F1": 481.0,
+   "F2": 2172.0,
+   "F3": 3236.0,
+   "bright": -10.7,
+   "air": -14.0,
+   "cog": 651.0,
+   "rate": 5.3,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Пик": {
+   "f0": 357.0,
+   "range_st": 8.0,
+   "hnr": 13.9,
+   "jitter": 1.8,
+   "shimmer": 8.3,
+   "F1": 661.0,
+   "F2": 2021.0,
+   "F3": 3158.0,
+   "bright": -14.5,
+   "air": -20.8,
+   "cog": 860.0,
+   "rate": 5.8,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.5
+  },
+  "Рон": {
+   "f0": 253.0,
+   "range_st": 8.8,
+   "hnr": 13.1,
+   "jitter": 2.1,
+   "shimmer": 8.4,
+   "F1": 431.0,
+   "F2": 2277.0,
+   "F3": 3550.0,
+   "bright": -12.4,
+   "air": -12.9,
+   "cog": 913.0,
+   "rate": 4.1,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.9
+  },
+  "Топа": {
+   "f0": 158.0,
+   "range_st": 4.2,
+   "hnr": 12.0,
+   "jitter": 2.5,
+   "shimmer": 10.1,
+   "F1": 479.0,
+   "F2": 1905.0,
+   "F3": 3338.0,
+   "bright": -16.3,
+   "air": -23.3,
+   "cog": 590.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.9
+  },
+  "Филя": {
+   "f0": 295.0,
+   "range_st": 5.3,
+   "hnr": 15.2,
+   "jitter": 1.7,
+   "shimmer": 7.2,
+   "F1": 515.0,
+   "F2": 2104.0,
+   "F3": 3372.0,
+   "bright": -13.4,
+   "air": -18.4,
+   "cog": 844.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.2
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 43,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 150,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 9.1,
+   "Барсик": 8.4,
+   "Рон": 9.8,
+   "Филя": 10.5,
+   "Пик": 8.4
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 3346,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 459.11368398268394,
+   "video": "video/Кот Барсик - 51. Почему ночью на снегу светло!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "99d4610",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 39.7,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 8,
+    "e": 127,
+    "b": 4,
+    "w": 1,
+    "n": 11470,
+    "at": 11470,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 126,
+   "voiceFail": 0,
+   "voiceSec": 64,
+   "ttsSec": 1,
+   "frames": 12111,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -23.7,
+   "lufs_out": -15.2,
+   "gain_db": 9.4
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 51,
+   "title": "Почему ночью на снегу светло?!",
+   "scenes": 7,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
