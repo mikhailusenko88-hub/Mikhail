@@ -16,22 +16,22 @@
  "dur": 489.82,
  "lines": 116,
  "done": 116,
- "clear_avg": 96.6,
+ "clear_avg": 95.8,
  "low": [
   88,
-  122,
+  91,
+  123,
+  124,
   185
  ],
- "stretched": [
-  157
- ],
+ "stretched": [],
  "over": [],
- "minutes": 103.9,
+ "minutes": 38.2,
  "syl_ru": 4.6,
  "syl": 4.6,
- "len_ratio": 0.99,
+ "len_ratio": 0.98,
  "fast": [
-  124
+  123
  ],
  "rows": [
   {
@@ -44,7 +44,7 @@
    "heard": "Haray Snow, here I go.",
    "clear": 80.0,
    "extra": 1,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -61,11 +61,11 @@
    "ru": "Ой! Обо что я споткнулся? Тут только снег!",
    "text": "Oh! What did I trip over? There's only snow here!",
    "takes": [
-    0.0,
-    0.0
+    4.34,
+    4.17
    ],
    "src": "kokoro:af_heart",
-   "mos": 0.0,
+   "mos": 4.34,
    "heard": "Oh, what did I trip over? There's only snow here.",
    "clear": 100.0,
    "extra": 0,
@@ -73,11 +73,11 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.01,
+   "sec": 3.02,
    "window": 3.59,
    "ru_sec": 3.37,
    "syl_ru": 3.6,
-   "syl": 4.7
+   "syl": 4.6
   },
   {
    "i": 4,
@@ -86,23 +86,23 @@
    "ru": "Это я, Филя! Ты споткнулся об меня!",
    "text": "It's me, Filya! You tripped over me!",
    "takes": [
-    0.0,
-    4.34
+    4.32,
+    4.32
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.34,
+   "mos": 4.32,
    "heard": "It's me, Phillyia. You tripped over me.",
    "clear": 87.5,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.99,
+   "sec": 2.2,
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 4.6
   },
   {
    "i": 7,
@@ -111,19 +111,19 @@
    "ru": "Филя? Я тебя совсем не видел! Вижу только морковку!",
    "text": "Filya? I didn't see you at all! I only see a carrot!",
    "takes": [
-    4.31,
-    4.21
+    4.35,
+    4.42
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.31,
+   "mos": 4.42,
    "heard": "Philia, I didn't see you at all. I only see a carrot.",
    "clear": 92.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.13,
+   "sec": 3.1,
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 4.2,
@@ -136,11 +136,11 @@
    "ru": "Почему Филю на снегу не ви́дно? Вот это загадка!",
    "text": "Why can't we see Filya on the snow? What a mystery!",
    "takes": [
-    4.38,
-    4.46
+    4.47,
+    4.45
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.47,
    "heard": "Why can't we see Philly on the snow? What a mystery!",
    "clear": 91.7,
    "extra": 1,
@@ -148,7 +148,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.63,
+   "sec": 2.64,
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 5.5,
@@ -161,19 +161,19 @@
    "ru": "А вы как думаете, ребята? Почему?",
    "text": "What do you think, kids? Why?",
    "takes": [
-    2.91,
-    2.87
+    3.28,
+    3.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 2.91,
+   "mos": 3.4,
    "heard": "What do you think, kids? Why?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.22,
+   "sec": 2.21,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
@@ -186,11 +186,11 @@
    "ru": "Я знаю! Филя — волшебник! Он умеет становиться невидимкой!",
    "text": "I know! Filya is a wizard! He can turn invisible!",
    "takes": [
-    3.99,
-    4.46
+    4.48,
+    4.45
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.48,
    "heard": "I know Philia is a wizard. He can turn invisible.",
    "clear": 90.0,
    "extra": 1,
@@ -198,7 +198,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.24,
+   "sec": 3.25,
    "window": 4.61,
    "ru_sec": 4.39,
    "syl_ru": 4.1,
@@ -211,19 +211,19 @@
    "ru": "А может, Филя прячется? Зарывается в снег, как в одеяло!",
    "text": "Or maybe Filya hides? He digs into the snow, like under a blanket!",
    "takes": [
-    4.48,
-    4.5
+    4.46,
+    4.46
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.5,
-   "heard": "or maybe Philia hides. He digs into the snow like under a blanket.",
+   "mos": 4.46,
+   "heard": "or maybe philia hides. He digs into the snow like under a blanket.",
    "clear": 92.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.26,
+   "sec": 4.28,
    "window": 4.9,
    "ru_sec": 4.68,
    "syl_ru": 3.6,
@@ -237,7 +237,7 @@
    "text": "Or maybe the snow is so bright that it blinds us?",
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.43,
    "heard": "Or maybe the snow is so bright that it blinds us.",
    "clear": 100.0,
    "extra": 0,
@@ -245,7 +245,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.37,
+   "sec": 2.36,
    "window": 2.96,
    "ru_sec": 2.75,
    "syl_ru": 4.7,
@@ -258,11 +258,11 @@
    "ru": "Три догадки! Проверим каждую. Сначала невидимка. Пойдёмте до́мой!",
    "text": "Three guesses! Let's check each one. First: is he invisible? Let's go home!",
    "takes": [
-    3.62,
-    3.52
+    3.97,
+    3.69
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.62,
+   "mos": 3.97,
    "heard": "Three guesses, let's check each one. First, is he invisible? Let's go home.",
    "clear": 100.0,
    "extra": 0,
@@ -270,7 +270,7 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.74,
+   "sec": 4.73,
    "window": 8.59,
    "ru_sec": 3.97,
    "syl_ru": 5.3,
@@ -283,8 +283,8 @@
    "ru": "Ой! Вот Филя! Я его вижу!",
    "text": "Oh! There's Filya! I can see him!",
    "takes": [
-    4.29,
-    3.61
+    4.0,
+    4.29
    ],
    "src": "kokoro:af_heart",
    "mos": 4.29,
@@ -295,11 +295,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.75,
+   "sec": 1.85,
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 3.4,
-   "syl": 5.1
+   "syl": 4.9
   },
   {
    "i": 15,
@@ -308,19 +308,19 @@
    "ru": "И я вижу! Белый зайчик на коричневом полу!",
    "text": "I see him too! A white bunny on a brown floor!",
    "src": "kokoro:af_heart",
-   "mos": 4.48,
-   "heard": "I see him too, a white bunny on a brown floor.",
+   "mos": 4.45,
+   "heard": "I see him too. A white bunny on a brown floor.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
-   "tempo": 1.07,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.01,
+   "sec": 2.77,
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.7
   },
   {
    "i": 16,
@@ -333,7 +333,7 @@
    "clear": 81.8,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.108,
+   "speed": 1.109,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 2.79,
@@ -349,11 +349,11 @@
    "ru": "Эх! А я хотел, чтобы он был волшебником!",
    "text": "Aww! I wanted him to be a wizard!",
    "takes": [
-    4.34,
-    4.3
+    4.36,
+    4.32
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.34,
+   "mos": 4.36,
    "heard": "Ah, I wanted him to be a wizard.",
    "clear": 87.5,
    "extra": 1,
@@ -374,23 +374,23 @@
    "ru": "Я не волшебник! Я просто зайчик!",
    "text": "I'm not a wizard! I'm just a bunny!",
    "takes": [
-    3.95,
-    4.14
+    4.29,
+    4.27
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.14,
+   "mos": 4.29,
    "heard": "I'm not a wizard, I'm just a bunny.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
-   "tempo": 1.01,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.44,
+   "sec": 1.94,
    "window": 2.44,
    "ru_sec": 2.22,
    "syl_ru": 4.5,
-   "syl": 4.1
+   "syl": 5.2
   },
   {
    "i": 23,
@@ -399,7 +399,7 @@
    "ru": "Теперь моя догадка. Филя зарывается в снег!",
    "text": "Now my guess. Filya digs into the snow!",
    "takes": [
-    4.12,
+    4.46,
     4.46
    ],
    "src": "kokoro:af_heart",
@@ -411,7 +411,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.61,
+   "sec": 2.62,
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 3.8,
@@ -424,11 +424,11 @@
    "ru": "Проверим! Идём на улицу. Топа, ты тоже спрячься. Как Филя!",
    "text": "Let's check! Let's go outside. Topa, you hide too. Like Filya!",
    "takes": [
-    3.15,
-    3.14
+    3.01,
+    3.41
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.15,
+   "mos": 3.41,
    "heard": "Let's check, let's go outside. Topa, you hide too, like Philia.",
    "clear": 92.3,
    "extra": 1,
@@ -436,7 +436,7 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.96,
+   "sec": 3.95,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.0,
@@ -449,11 +449,11 @@
    "ru": "Я умею прятаться! Вот увидите!",
    "text": "I'm good at hiding! You'll see!",
    "takes": [
-    4.24,
-    4.31
+    4.31,
+    4.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.31,
+   "mos": 4.4,
    "heard": "I'm good at hiding, you'll see.",
    "clear": 100.0,
    "extra": 0,
@@ -474,8 +474,8 @@
    "ru": "Я спрятался! Меня не ви́дно!",
    "text": "I'm hiding! You can't see me!",
    "takes": [
-    4.37,
-    4.34
+    4.31,
+    4.37
    ],
    "src": "kokoro:af_heart",
    "mos": 4.37,
@@ -486,11 +486,11 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.69,
+   "sec": 1.68,
    "window": 1.92,
    "ru_sec": 1.7,
    "syl_ru": 5.3,
-   "syl": 4.1
+   "syl": 4.2
   },
   {
    "i": 28,
@@ -506,7 +506,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.05,
+   "sec": 3.06,
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 4.1,
@@ -519,11 +519,11 @@
    "ru": "А Филя в снег не зарывается. Он сидит сверху.",
    "text": "But Filya doesn't dig into the snow. He sits on top.",
    "takes": [
-    2.92,
-    3.18
+    3.21,
+    3.76
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.18,
+   "mos": 3.76,
    "heard": "But Philia doesn't dig into the snow. He sits on top.",
    "clear": 91.7,
    "extra": 1,
@@ -544,15 +544,15 @@
    "ru": "Опять пропал! Сидит прямо тут, а его не ви́дно!",
    "text": "He's gone again! He's sitting right here, but we can't see him!",
    "takes": [
-    4.4,
-    4.37
+    4.39,
+    4.38
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.4,
+   "mos": 4.39,
    "heard": "He's gone again. He's sitting right here, but we can't see him.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -569,16 +569,16 @@
    "ru": "Значит, Филя не прячется под снегом. Его и сверху не ви́дно.",
    "text": "So Filya doesn't hide under the snow. You can't see him even on top.",
    "takes": [
-    2.97,
-    3.36
+    3.43,
+    3.51
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.36,
-   "heard": "Sophilia doesn't hide under the snow. You can't see him even on top.",
-   "clear": 87.5,
+   "mos": 3.51,
+   "heard": "So Philia doesn't hide under the snow. You can't see him even on top.",
+   "clear": 93.8,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.962,
+   "speed": 0.97,
    "tempo": 1.02,
    "over": 0.0,
    "sec": 3.74,
@@ -615,23 +615,23 @@
    "ru": "Проверим. Рон, встань на снег рядом с Филей.",
    "text": "Let's check. Ron, stand on the snow next to Filya.",
    "takes": [
-    2.36,
-    2.64
+    3.39,
+    3.35
    ],
    "src": "kokoro:af_heart",
-   "mos": 2.64,
+   "mos": 3.39,
    "heard": "Let's check. Ron, stand on the snow next to Philia.",
    "clear": 90.9,
    "extra": 1,
-   "shift": 1.7,
-   "speed": 0.88,
-   "tempo": 1.06,
-   "over": 0.01,
-   "sec": 3.12,
+   "shift": 0.0,
+   "speed": 0.981,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.06,
    "window": 3.1,
    "ru_sec": 2.58,
    "syl_ru": 4.3,
-   "syl": 3.5
+   "syl": 3.6
   },
   {
    "i": 36,
@@ -640,12 +640,12 @@
    "ru": "Вот я! Меня ви́дно?",
    "text": "Here I am! Can you see me?",
    "takes": [
-    4.29,
-    4.32
+    4.34,
+    4.2
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.32,
+   "mos": 4.34,
    "heard": "Here I am, can you see me?",
    "clear": 100.0,
    "extra": 0,
@@ -653,11 +653,11 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.53,
+   "sec": 1.52,
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 3.6,
-   "syl": 5.2
+   "syl": 5.3
   },
   {
    "i": 37,
@@ -666,8 +666,8 @@
    "ru": "Ви́дно! Серый щенок, белая кепка и красный ошейник!",
    "text": "Yes, we can! A gray puppy, a white cap, and a red collar!",
    "takes": [
-    4.46,
-    4.49
+    4.49,
+    4.47
    ],
    "src": "kokoro:af_heart",
    "mos": 4.49,
@@ -691,11 +691,11 @@
    "ru": "Снег такой же яркий. А Рона ви́дно! И Топу ви́дно. И меня ви́дно!",
    "text": "The snow is just as bright. But we can see Ron! And Topa. And me!",
    "takes": [
-    3.88,
-    2.95
+    3.38,
+    3.38
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.88,
+   "mos": 3.38,
    "heard": "The snow is just as bright, but we can see Ron and Topa and me.",
    "clear": 100.0,
    "extra": 0,
@@ -716,19 +716,19 @@
    "ru": "Значит, дело не в ярком снеге.",
    "text": "So it's not the bright snow.",
    "takes": [
-    3.99,
-    3.7
+    3.47,
+    3.28
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.99,
+   "mos": 3.47,
    "heard": "So it's not the bright snow.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
-   "tempo": 1.1,
-   "over": 0.0,
-   "sec": 2.0,
+   "tempo": 1.13,
+   "over": 0.01,
+   "sec": 2.01,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
@@ -740,8 +740,12 @@
    "t": 113.669,
    "ru": "А я тоже хочу быть невидимкой! Покатаюсь в снегу и стану белым!",
    "text": "I want to be invisible too! I'll roll in the snow and turn white!",
+   "takes": [
+    4.39,
+    4.3
+   ],
    "src": "kokoro:af_heart",
-   "mos": 4.43,
+   "mos": 4.39,
    "heard": "I want to be invisible too. I'll roll in the snow and turn white.",
    "clear": 100.0,
    "extra": 0,
@@ -749,7 +753,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.58,
+   "sec": 3.59,
    "window": 7.2,
    "ru_sec": 4.17,
    "syl_ru": 5.0,
@@ -762,20 +766,20 @@
    "ru": "Теперь я белый! Меня не ви́дно?",
    "text": "Now I'm white! Can you see me?",
    "takes": [
-    4.2,
-    3.26
+    3.76,
+    3.79
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.2,
+   "mos": 3.79,
    "heard": "Now I'm white, can you see me?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
-   "speed": 0.9,
+   "shift": 0.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.13,
+   "sec": 2.12,
    "window": 2.42,
    "ru_sec": 2.2,
    "syl_ru": 4.5,
@@ -788,11 +792,11 @@
    "ru": "Ви́дно, Рон! Кепку ви́дно! И ошейник красный!",
    "text": "I see you, Ron! I see your cap! And your red collar!",
    "takes": [
-    3.73,
-    4.42
+    4.36,
+    4.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.4,
    "heard": "I see you Ron, I see your cap, and your red collar.",
    "clear": 100.0,
    "extra": 0,
@@ -800,7 +804,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.84,
+   "sec": 2.82,
    "window": 3.4,
    "ru_sec": 3.18,
    "syl_ru": 4.1,
@@ -813,11 +817,11 @@
    "ru": "Я понял! Филя белый, и снег белый! Поэтому его не ви́дно!",
    "text": "I get it! Filya is white, and the snow is white! That's why we can't see him!",
    "takes": [
-    4.45,
-    4.22
+    4.47,
+    4.31
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.45,
+   "mos": 4.47,
    "heard": "I get it, Philia is white and the snow is white. That's why we can't see him.",
    "clear": 94.7,
    "extra": 1,
@@ -838,19 +842,19 @@
    "ru": "Верно, Барсик! Белое на белом не ви́дно. Это называется маскировка.",
    "text": "Right, Barsik! White on white is hard to see. It's called camouflage.",
    "takes": [
-    3.52,
-    3.25
+    3.33,
+    3.56
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.52,
-   "heard": "Right, Barcic. White on white is hard to see. It's called camouflage.",
+   "mos": 3.56,
+   "heard": "Right, Berserk, white on white is hard to see. It's called camouflage.",
    "clear": 92.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.06,
-   "over": 0.02,
-   "sec": 4.02,
+   "speed": 0.924,
+   "tempo": 1.02,
+   "over": 0.0,
+   "sec": 4.0,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.8,
@@ -862,21 +866,17 @@
    "t": 138.475,
    "ru": "Маскировка? Как маска на празднике?",
    "text": "Camouflage? Like a mask at a party?",
-   "takes": [
-    4.34,
-    4.25
-   ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.34,
-   "heard": "Camouflage like a mask at a party.",
+   "mos": 4.43,
+   "heard": "camouflage like a mask at a party.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.44,
+   "sec": 2.45,
    "window": 2.82,
    "ru_sec": 2.6,
    "syl_ru": 4.2,
@@ -889,11 +889,11 @@
    "ru": "Почти! Маскировка — это когда прячешься цветом. Ты такого же цвета, как всё вокруг.",
    "text": "Almost! Camouflage is hiding with your color. You're the same color as everything around you.",
    "takes": [
-    3.18,
-    3.54
+    3.93,
+    3.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.54,
+   "mos": 3.93,
    "heard": "Almost, camouflage is hiding with your color. You're the same color as everything around you.",
    "clear": 100.0,
    "extra": 0,
@@ -901,7 +901,7 @@
    "speed": 1.035,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.9,
+   "sec": 4.89,
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.4,
@@ -914,11 +914,11 @@
    "ru": "Значит, я прячусь цветом! Как ниндзя!",
    "text": "So I hide with my color! Like a ninja!",
    "takes": [
-    4.41,
-    4.25
+    4.26,
+    4.42
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.41,
+   "mos": 4.42,
    "heard": "So I hide with my color, like a ninja.",
    "clear": 100.0,
    "extra": 0,
@@ -939,24 +939,24 @@
    "ru": "А Филя всегда белый? И летом тоже?",
    "text": "Is Filya always white? In summer too?",
    "takes": [
-    4.48,
-    4.49
+    4.5,
+    4.48
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.49,
+   "mos": 4.5,
    "heard": "Is Philia always white in summer too?",
    "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
-   "tempo": 1.09,
+   "speed": 0.828,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.2,
+   "sec": 2.73,
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 4.0,
-   "syl": 3.4
+   "syl": 4.0
   },
   {
    "i": 60,
@@ -965,11 +965,11 @@
    "ru": "А вот и нет! Пойдёмте, я нарисую.",
    "text": "Not at all! Come on, I'll draw it.",
    "takes": [
-    3.35,
-    2.8
+    3.12,
+    3.41
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.35,
+   "mos": 3.41,
    "heard": "Not at all. Come on, I'll dry it.",
    "clear": 88.9,
    "extra": 1,
@@ -990,16 +990,16 @@
    "ru": "Смотри́те! Каждая шерстинка у Фили белая. А внутри шерстинки воздух. Поэтому шубка ещё и тёплая!",
    "text": "Look! Every hair on Filya is white. And inside each hair there's air. That's why his fur coat is warm too!",
    "takes": [
-    3.55,
-    3.9
+    3.72,
+    3.96
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.9,
+   "mos": 3.96,
    "heard": "Look, every hair on Philia is white, and inside each hair there's air. That's why his fur coat is warm too.",
    "clear": 95.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.984,
+   "speed": 0.985,
    "tempo": 1.02,
    "over": 0.01,
    "sec": 6.12,
@@ -1015,19 +1015,19 @@
    "ru": "Моя шубка и прячет, и гре́ет!",
    "text": "My fur coat hides me and keeps me warm!",
    "takes": [
-    4.17,
-    4.3
+    4.4,
+    4.39
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.3,
+   "mos": 4.4,
    "heard": "My fur coat hides me and keeps me warm.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.1,
+   "sec": 2.09,
    "window": 2.48,
    "ru_sec": 2.25,
    "syl_ru": 4.0,
@@ -1040,7 +1040,7 @@
    "ru": "А моя шубка только гре́ет. И то не очень!",
    "text": "My fur only keeps me warm. And not very well!",
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.43,
    "heard": "My fur only keeps me warm and not very well.",
    "clear": 100.0,
    "extra": 0,
@@ -1048,7 +1048,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.8,
+   "sec": 2.81,
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 4.5,
@@ -1061,11 +1061,11 @@
    "ru": "Нарисую зайчика летом и зимой.",
    "text": "I'll draw a bunny in summer and in winter.",
    "takes": [
-    3.0,
-    3.08
+    2.66,
+    3.22
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.08,
+   "mos": 3.22,
    "heard": "I'll draw a bunny in summer and in winter.",
    "clear": 100.0,
    "extra": 0,
@@ -1073,11 +1073,11 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.43,
+   "sec": 2.42,
    "window": 3.46,
    "ru_sec": 1.88,
    "syl_ru": 5.8,
-   "syl": 4.9
+   "syl": 5.0
   },
   {
    "i": 68,
@@ -1085,16 +1085,20 @@
    "t": 182.647,
    "ru": "Вот летом. Заяц серый, как земля и сухая травка. Летом его тоже трудно заметить!",
    "text": "Here's summer. The hare is gray, like the ground and dry grass. In summer he's hard to spot too!",
+   "takes": [
+    3.64,
+    3.67
+   ],
    "src": "kokoro:af_heart",
-   "mos": 3.42,
+   "mos": 3.67,
    "heard": "Here's Summer. The hair is gray, like the ground and dry grass. In Summer, he's hard to spot too.",
    "clear": 95.2,
    "extra": 1,
-   "shift": 1.6,
-   "speed": 1.076,
-   "tempo": 1.01,
-   "over": 0.0,
-   "sec": 5.3,
+   "shift": 0.0,
+   "speed": 1.001,
+   "tempo": 1.05,
+   "over": 0.01,
+   "sec": 5.31,
    "window": 5.3,
    "ru_sec": 5.08,
    "syl_ru": 4.9,
@@ -1107,17 +1111,17 @@
    "ru": "А осенью у зайца растёт новая шубка. Белая-белая! Тёплая и пушистая.",
    "text": "And in autumn, the hare grows a new fur coat. Very, very white! Warm and fluffy.",
    "takes": [
-    2.75,
-    3.14
+    3.26,
+    2.72
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.14,
-   "heard": "And in autumn, the hair grows a new fur coat. Very, very white, warm, and fluffy.",
+   "mos": 3.26,
+   "heard": "And in autumn, the hair grows a new fur coat. Very, very white, warm and fluffy.",
    "clear": 93.8,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.013,
-   "tempo": 1.03,
+   "speed": 1.012,
+   "tempo": 1.04,
    "over": 0.0,
    "sec": 4.43,
    "window": 4.43,
@@ -1133,7 +1137,7 @@
    "text": "So I have two fur coats? A summer one and a winter one?",
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.45,
    "heard": "So I have two fur coats, a summer one and a winter one.",
    "clear": 100.0,
    "extra": 0,
@@ -1154,16 +1158,16 @@
    "ru": "Да! Весной белая шерсть выпадает, и растёт серая. А осенью снова белая.",
    "text": "Yes! In spring the white fur falls out, and gray fur grows. And in autumn, white again.",
    "takes": [
-    3.18,
-    3.61
+    3.8,
+    3.19
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.61,
+   "mos": 3.8,
    "heard": "Yes, in spring the white fur falls out and gray fur grows, and in autumn white again.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.183,
+   "speed": 1.182,
    "tempo": 1.07,
    "over": 0.0,
    "sec": 4.43,
@@ -1178,24 +1182,20 @@
    "t": 200.837,
    "ru": "Как у меня! Летом кепка, а зимой… тоже кепка!",
    "text": "Like me! In summer, a cap, and in winter… also a cap!",
-   "takes": [
-    4.27,
-    4.5
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.5,
+   "mos": 4.46,
    "heard": "Like me, in summer a cap and in winter also a cap.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.91,
+   "sec": 3.6,
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 3.9,
-   "syl": 4.1
+   "syl": 4.4
   },
   {
    "i": 76,
@@ -1204,15 +1204,15 @@
    "ru": "А зачем зайчику прятаться?",
    "text": "But why does a bunny need to hide?",
    "takes": [
-    4.12,
-    4.2
+    4.37,
+    4.35
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.2,
+   "mos": 4.37,
    "heard": "But why does a bunny need to hide?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -1229,19 +1229,19 @@
    "ru": "В лесу живёт хитрая лиса. Она хочет поймать зайчика. А ещё волк и сова.",
    "text": "A sly fox lives in the forest. She wants to catch the bunny. And a wolf and an owl too.",
    "takes": [
-    2.85,
-    2.57
+    3.06,
+    3.18
    ],
    "src": "kokoro:af_heart",
-   "mos": 2.85,
+   "mos": 3.18,
    "heard": "A sly fox lies in the forest. She wants to catch the bunny, and a wolf and an owl too.",
    "clear": 95.0,
    "extra": 1,
-   "shift": 1.8,
-   "speed": 1.111,
-   "tempo": 1.06,
-   "over": 0.0,
-   "sec": 4.72,
+   "shift": 0.0,
+   "speed": 1.112,
+   "tempo": 1.05,
+   "over": 0.01,
+   "sec": 4.73,
    "window": 4.72,
    "ru_sec": 4.5,
    "syl_ru": 5.3,
@@ -1253,20 +1253,24 @@
    "t": 213.758,
    "ru": "Ой! Лиса!",
    "text": "Oh no! A fox!",
+   "takes": [
+    4.21,
+    4.28
+   ],
    "src": "kokoro:af_heart",
-   "mos": 4.21,
+   "mos": 4.28,
    "heard": "Oh no, a fox.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 1.188,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.32,
+   "sec": 0.99,
    "window": 1.32,
    "ru_sec": 0.73,
    "syl_ru": 4.1,
-   "syl": 3.0
+   "syl": 4.1
   },
   {
    "i": 79,
@@ -1275,19 +1279,19 @@
    "ru": "Не бойся, Топа. Лиса бежит по снегу и смотрит туда-сюда. А белого зайчика не замечает! И бежит мимо.",
    "text": "Don't be scared, Topa. The fox runs over the snow and looks here and there. But she doesn't notice the white bunny! And runs right past.",
    "takes": [
-    3.65,
-    3.43
+    3.48,
+    3.56
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.65,
+   "mos": 3.56,
    "heard": "Don't be scared, Topa. The fox runs over the snow and looks here and there, but she doesn't notice the white bunny and runs right past.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.216,
+   "speed": 1.217,
    "tempo": 1.06,
-   "over": 0.0,
-   "sec": 6.44,
+   "over": 0.01,
+   "sec": 6.45,
    "window": 6.44,
    "ru_sec": 6.22,
    "syl_ru": 5.6,
@@ -1300,15 +1304,15 @@
    "ru": "Ура! Белая шубка меня спасает!",
    "text": "Hooray! My white fur coat saves me!",
    "takes": [
-    4.24,
-    4.32
+    4.36,
+    4.38
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.32,
+   "mos": 4.38,
    "heard": "Hooray! My white fur coat saves me!",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -1325,11 +1329,11 @@
    "ru": "А давайте проверим! Я буду лисой! А Филя пусть прячется!",
    "text": "Let's test it! I'll be the fox! And Filya hides!",
    "takes": [
-    4.49,
+    4.47,
     4.45
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.49,
+   "mos": 4.47,
    "heard": "Let's test it, I'll be the fox, and Philia hides.",
    "clear": 91.7,
    "extra": 1,
@@ -1349,12 +1353,8 @@
    "t": 232.975,
    "ru": "Р-р-р! Я хитрая лиса! Где тут зайчик?",
    "text": "Grrr! I'm a sly fox! Where's the bunny?",
-   "takes": [
-    4.34,
-    4.39
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.39,
+   "mos": 4.44,
    "heard": "GRRR, I'm a Sly Fox. Where's the bunny?",
    "clear": 100.0,
    "extra": 0,
@@ -1375,18 +1375,18 @@
    "ru": "Снег… Снег… Сугроб… Нет зайчика!",
    "text": "Snow… Snow… A snowdrift… No bunny!",
    "src": "kokoro:af_heart",
-   "heard": "Snow Snow a Snow Drift, no bunny.",
+   "heard": "Snow Snow a Snow Drift, No Bunny",
    "clear": 83.3,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.14,
+   "sec": 2.13,
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 2.1,
-   "syl": 3.7
+   "syl": 3.8
   },
   {
    "i": 91,
@@ -1394,20 +1394,15 @@
    "t": 245.599,
    "ru": "А я буду совой! Угу-угу! Сова смотрит сверху. Ей всё ви́дно!",
    "text": "And I'll be the owl! Hoo-hoo! The owl looks from above. She sees everything!",
-   "takes": [
-    4.27,
-    4.3
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.3,
-   "heard": "And I'll be the owl, hoo-hoo, the owl looks from above. She sees everything.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "And I'll be the owl, who-who, the owl looks from above. She sees everything.",
+   "clear": 87.5,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.29,
+   "sec": 4.3,
    "window": 7.52,
    "ru_sec": 4.9,
    "syl_ru": 4.1,
@@ -1421,7 +1416,7 @@
    "text": "Hoo… From above it's only snow too. No bunny!",
    "takes": [
     4.45,
-    4.45
+    4.44
    ],
    "src": "kokoro:af_heart",
    "mos": 4.45,
@@ -1432,7 +1427,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.89,
+   "sec": 2.91,
    "window": 4.97,
    "ru_sec": 4.75,
    "syl_ru": 2.7,
@@ -1445,12 +1440,12 @@
    "ru": "Видите? Филя сидит тихо-тихо и не шевелится. Поэтому его не ви́дно.",
    "text": "See? Filya sits very, very still and doesn't move. That's why we can't see him.",
    "takes": [
-    4.23,
+    3.95,
     3.88
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.23,
-   "heard": "See, Philia sits very, very still and doesn't move. That's why we can't see him.",
+   "mos": 3.95,
+   "heard": "See, Philly sits very, very still and doesn't move. That's why we can't see him.",
    "clear": 94.4,
    "extra": 1,
    "shift": 0.0,
@@ -1470,11 +1465,11 @@
    "ru": "Ага! Что-то прыгнуло! Вижу зайчика!",
    "text": "Aha! Something jumped! I see the bunny!",
    "takes": [
-    4.3,
-    3.55
+    4.15,
+    4.24
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.3,
+   "mos": 4.24,
    "heard": "Aha, something jumped. I see the bunny.",
    "clear": 100.0,
    "extra": 0,
@@ -1482,11 +1477,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.32,
+   "sec": 2.33,
    "window": 3.27,
    "ru_sec": 3.05,
    "syl_ru": 3.9,
-   "syl": 5.2
+   "syl": 5.1
   },
   {
    "i": 97,
@@ -1495,16 +1490,16 @@
    "ru": "Вот! Пока заяц сидит тихо, его не ви́дно. А когда прыгает, ви́дно.",
    "text": "See! While the hare sits still, you can't see him. But when he jumps, you can.",
    "takes": [
-    3.2,
-    3.71
+    3.3,
+    3.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.71,
+   "mos": 3.4,
    "heard": "See, while the hair sits still, you can't see him. But when he jumps, you can.",
    "clear": 94.1,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.044,
+   "speed": 1.045,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 4.0,
@@ -1520,7 +1515,7 @@
    "ru": "А ещё на снегу остаются следы. По следам можно найти зайчика.",
    "text": "And tracks stay in the snow. You can find the bunny by its tracks.",
    "src": "kokoro:af_heart",
-   "mos": 4.49,
+   "mos": 4.48,
    "heard": "And tracks stay in the snow. You can find the bunny by its tracks.",
    "clear": 100.0,
    "extra": 0,
@@ -1541,15 +1536,15 @@
    "ru": "А я хитрый! Я петляю. Прыгаю туда, пото́м сюда. И путаю следы!",
    "text": "But I'm sly! I zigzag. I hop this way, then that way. And I mix up my tracks!",
    "takes": [
-    3.73,
-    3.55
+    4.41,
+    4.41
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.73,
+   "mos": 4.41,
    "heard": "But I'm Sly, I zigzag, I hop this way then that way, and I mix up my tracks.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -1567,15 +1562,15 @@
    "text": "Zigzags? Like a tangled-up string?",
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.49,
    "heard": "zigzags like a tangled up string.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.3,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.27,
+   "sec": 2.28,
    "window": 2.96,
    "ru_sec": 2.74,
    "syl_ru": 4.0,
@@ -1588,19 +1583,19 @@
    "ru": "Да! Настоящие зайцы так и делают. Лиса идёт по следу и запутывается.",
    "text": "Yes! Real hares do that. The fox follows the tracks and gets all mixed up.",
    "takes": [
-    3.93,
-    4.09
+    3.33,
+    3.49
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.09,
+   "mos": 3.49,
    "heard": "Yes, real hairs do that. The fox follows the tracks and gets all mixed up.",
    "clear": 93.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.961,
+   "speed": 0.959,
    "tempo": 1.0,
-   "over": 0.02,
-   "sec": 4.37,
+   "over": 0.0,
+   "sec": 4.35,
    "window": 4.35,
    "ru_sec": 4.13,
    "syl_ru": 5.6,
@@ -1613,8 +1608,8 @@
    "ru": "А я ещё вижу голубой шарф! Зайчик в шарфе!",
    "text": "And I can see a blue scarf too! A bunny in a scarf!",
    "takes": [
-    4.48,
-    4.46
+    4.45,
+    4.48
    ],
    "src": "kokoro:af_heart",
    "mos": 4.48,
@@ -1638,11 +1633,11 @@
    "ru": "Это мой шарф! Настоящие зайцы ходят без шарфа!",
    "text": "That's my scarf! Real hares don't wear scarves!",
    "takes": [
-    4.46,
-    4.44
+    4.39,
+    4.37
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.39,
    "heard": "That's my scarf. Real hairs don't wear scarves.",
    "clear": 90.0,
    "extra": 1,
@@ -1663,11 +1658,11 @@
    "ru": "Ребята, а вы бы нашли зайчика на снегу? Смотри́те внимательно!",
    "text": "Kids, could you find the bunny on the snow? Look carefully!",
    "takes": [
-    3.12,
-    3.44
+    2.93,
+    3.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.44,
+   "mos": 3.4,
    "heard": "Kids, could you find the bunny on the snow? Look carefully.",
    "clear": 100.0,
    "extra": 0,
@@ -1689,7 +1684,7 @@
    "text": "Who else turns white in winter? Only bunnies?",
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.48,
+   "mos": 4.45,
    "heard": "Who else turns white in winter? Only bunnies.",
    "clear": 100.0,
    "extra": 0,
@@ -1697,11 +1692,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.16,
+   "sec": 2.71,
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.2,
-   "syl": 4.1
+   "syl": 4.8
   },
   {
    "i": 118,
@@ -1710,12 +1705,12 @@
    "ru": "Нет! Белая куропатка. Это такая птичка. Летом она пёстрая, а зимой белая-белая.",
    "text": "No! The ptarmigan. It's a little bird. In summer it's speckled, and in winter it's snow-white.",
    "takes": [
-    3.33,
-    4.02
+    3.58,
+    3.93
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.02,
-   "heard": "No, the Tarmigan, it's a little bird. In summer it's speckled, and in winter it's snow white.",
+   "mos": 3.93,
+   "heard": "No, the tarmigan, it's a little bird. In summer it's speckled, and in winter it's snow white.",
    "clear": 95.0,
    "extra": 1,
    "shift": 0.0,
@@ -1734,9 +1729,13 @@
    "t": 318.102,
    "ru": "А ещё песец. Это северная лисичка. Зимой у неё белая шубка.",
    "text": "And the arctic fox. It's a little fox from the north. In winter, it has a white fur coat.",
+   "takes": [
+    4.21,
+    4.38
+   ],
    "src": "kokoro:af_heart",
-   "mos": 4.42,
-   "heard": "and the Arctic Fox. It's a little fox from the north. In winter, it has a white fur coat.",
+   "mos": 4.38,
+   "heard": "And the Arctic Fox. It's a little fox from the north. In winter, it has a white fur coat.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -1756,19 +1755,19 @@
    "ru": "И горностай! Маленький и быстрый. Зимой он белый, а кончик хвоста чёрный!",
    "text": "And the stoat! Small and fast. In winter it's white, but the tip of its tail is black!",
    "takes": [
-    3.83,
-    3.21
+    3.01,
+    2.99
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.83,
-   "heard": "and the stote small and fast. In winter it's white, but the tip of its tail is black.",
+   "mos": 3.01,
+   "heard": "and the stout small and fast. In winter it's white, but the tip of its tail is black.",
    "clear": 94.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.011,
-   "tempo": 1.06,
-   "over": 0.01,
-   "sec": 4.56,
+   "speed": 1.107,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.52,
    "window": 4.54,
    "ru_sec": 4.33,
    "syl_ru": 5.1,
@@ -1781,15 +1780,15 @@
    "ru": "Чёрный кончик? Зачем?",
    "text": "A black tip? What for?",
    "takes": [
-    4.37,
-    4.16
+    4.29,
+    4.47
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.37,
+   "mos": 4.47,
    "heard": "A black tip what for?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.5,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1805,19 +1804,24 @@
    "t": 329.702,
    "ru": "Чтобы обмануть того, кто ловит. Он смотрит на чёрный кончик, а горностай уже́ убежал!",
    "text": "To trick whoever's chasing it. He looks at the black tip, and the stoat is already gone!",
+   "takes": [
+    3.39,
+    3.8
+   ],
    "src": "kokoro:af_heart",
-   "heard": "to trick whoever is chasing it. He looks at the black tip and the stout is already gone.",
-   "clear": 88.9,
-   "extra": 2,
+   "mos": 3.8,
+   "heard": "to trick whoever's chasing it. He looks at the black tip and the stote is already gone.",
+   "clear": 94.4,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.892,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.99,
+   "sec": 4.91,
    "window": 5.2,
    "ru_sec": 4.98,
    "syl_ru": 5.4,
-   "syl": 4.4
+   "syl": 4.5
   },
   {
    "i": 123,
@@ -1825,24 +1829,19 @@
    "t": 334.979,
    "ru": "Ух ты!",
    "text": "Wow, so clever!",
-   "takes": [
-    3.66,
-    4.19
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.19,
-   "heard": "Wow, so clever!",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Why so clever?",
+   "clear": 66.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.202,
-   "tempo": 1.07,
+   "speed": 1.45,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.89,
+   "sec": 0.72,
    "window": 0.89,
    "ru_sec": 0.67,
    "syl_ru": 3.0,
-   "syl": 4.5
+   "syl": 5.5
   },
   {
    "i": 124,
@@ -1850,24 +1849,19 @@
    "t": 334.979,
    "ru": "Ух ты!",
    "text": "Wow, so clever!",
-   "takes": [
-    4.06,
-    4.07
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.07,
-   "heard": "Wow, so clever!",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Was so clever.",
+   "clear": 66.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.266,
-   "tempo": 1.0,
+   "speed": 1.148,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 0.84,
+   "sec": 0.89,
    "window": 0.89,
    "ru_sec": 0.62,
    "syl_ru": 3.2,
-   "syl": 4.8
+   "syl": 4.5
   },
   {
    "i": 125,
@@ -1875,12 +1869,8 @@
    "t": 335.944,
    "ru": "А белочка зимой тоже меняет шубку! Летом она рыжая, а зимой серенькая.",
    "text": "A squirrel changes its coat in winter too! In summer it's red, and in winter it's grayish.",
-   "takes": [
-    4.26,
-    4.16
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.26,
+   "mos": 4.43,
    "heard": "A squirrel changes its coat in winter too. In summer it's red, and in winter it's grayish.",
    "clear": 100.0,
    "extra": 0,
@@ -1901,11 +1891,11 @@
    "ru": "Верно, Филя! Белочка зимой немножко серая. А зайчик зимой совсем белый.",
    "text": "Right, Filya! In winter a squirrel is a little gray. But a bunny is all white.",
    "takes": [
-    2.57,
-    3.27
+    3.01,
+    3.68
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.27,
+   "mos": 3.68,
    "heard": "Right, Philia? In winter a squirrel is a little gray, but a bunny is all white.",
    "clear": 93.8,
    "extra": 1,
@@ -1925,10 +1915,6 @@
    "t": 345.677,
    "ru": "А мой дядя — белый медве́дь! Он белый всегда! И зимой, и летом!",
    "text": "And my uncle is a polar bear! He's always white! In winter and in summer!",
-   "takes": [
-    4.15,
-    4.49
-   ],
    "src": "kokoro:af_heart",
    "mos": 4.49,
    "heard": "And my uncle is a polar bear. He's always white, in winter and in summer.",
@@ -1951,19 +1937,19 @@
    "ru": "Верно! Белый медве́дь живёт далеко на севере. Там снег и лёд почти круглый год. Поэтому ему́ не надо менять шубку.",
    "text": "Right! The polar bear lives far up north. There's snow and ice almost all year. So he doesn't need to change his coat.",
    "takes": [
-    3.37,
-    3.59
+    3.52,
+    4.15
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.59,
+   "mos": 4.15,
    "heard": "Right, the polar bear lives far up north. There's snow and ice almost all year, so he doesn't need to change his coat.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.962,
+   "speed": 0.961,
    "tempo": 1.03,
-   "over": 0.01,
-   "sec": 6.6,
+   "over": 0.0,
+   "sec": 6.59,
    "window": 6.59,
    "ru_sec": 6.37,
    "syl_ru": 5.7,
@@ -1975,24 +1961,20 @@
    "t": 357.158,
    "ru": "А Топа коричневый. Значит, Топе в снегу прятаться трудно!",
    "text": "But Topa is brown. So it's hard for Topa to hide in the snow!",
-   "takes": [
-    4.19,
-    4.41
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.41,
+   "mos": 4.47,
    "heard": "But Topa is brown, so it's hard for Topa to hide in the snow.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 3.67,
+   "speed": 0.828,
+   "tempo": 1.07,
+   "over": 0.01,
+   "sec": 4.31,
    "window": 4.3,
    "ru_sec": 4.08,
    "syl_ru": 4.4,
-   "syl": 4.6
+   "syl": 3.9
   },
   {
    "i": 130,
@@ -2001,11 +1983,11 @@
    "ru": "А мне и не надо! Я зимой сплю в берлоге!",
    "text": "I don't need to! In winter I sleep in my den!",
    "takes": [
-    4.19,
-    4.44
+    4.32,
+    4.38
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.44,
+   "mos": 4.38,
    "heard": "I don't need to in winter I sleep in my den.",
    "clear": 100.0,
    "extra": 0,
@@ -2026,11 +2008,11 @@
    "ru": "А я хочу, как Филя! Зимой белым, а летом серым!",
    "text": "I want to be like Filya! White in winter, gray in summer!",
    "takes": [
-    4.51,
+    4.5,
     4.34
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.51,
+   "mos": 4.5,
    "heard": "I want to be like Philia, white in winter, gray in summer.",
    "clear": 91.7,
    "extra": 1,
@@ -2050,16 +2032,20 @@
    "t": 371.135,
    "ru": "Рон, ты и так серый! Летом ты уже́ в маскировке!",
    "text": "Ron, you're already gray! In summer, you're already camouflaged!",
+   "takes": [
+    4.35,
+    4.24
+   ],
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.35,
    "heard": "Ron, you're already gray. In summer, you're already camouflaged.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.135,
+   "speed": 1.138,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.12,
+   "sec": 3.11,
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 4.9,
@@ -2072,19 +2058,19 @@
    "ru": "Ура! Значит, я наполовину заяц!",
    "text": "Hooray! So I'm half a bunny!",
    "takes": [
-    4.08,
-    3.61
+    3.6,
+    4.29
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.08,
+   "mos": 4.29,
    "heard": "Hurray! So I'm half a bunny.",
    "clear": 85.7,
    "extra": 1,
-   "shift": 2.1,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.63,
+   "sec": 1.64,
    "window": 2.76,
    "ru_sec": 2.54,
    "syl_ru": 4.3,
@@ -2096,12 +2082,8 @@
    "t": 380.771,
    "ru": "А теперь игра! Ви́дно на снегу или не ви́дно? Я спрашиваю, вы отвечаете!",
    "text": "Now a game! Can you see it on the snow or not? I ask, you answer!",
-   "takes": [
-    4.33,
-    4.47
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.47,
+   "mos": 4.46,
    "heard": "Now a game, can you see it on the snow or not? I ask you answer.",
    "clear": 100.0,
    "extra": 0,
@@ -2109,7 +2091,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.97,
+   "sec": 3.96,
    "window": 5.75,
    "ru_sec": 5.53,
    "syl_ru": 4.3,
@@ -2122,24 +2104,24 @@
    "ru": "Белый зайчик?",
    "text": "A white bunny?",
    "takes": [
-    4.09,
-    4.06
+    4.17,
+    4.04
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.09,
+   "mos": 4.17,
    "heard": "A white bunny.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.88,
+   "sec": 0.93,
    "window": 1.25,
    "ru_sec": 1.03,
    "syl_ru": 3.9,
-   "syl": 5.7
+   "syl": 5.4
   },
   {
    "i": 147,
@@ -2148,8 +2130,8 @@
    "ru": "Не ви́дно!",
    "text": "Can't see it!",
    "takes": [
-    4.34,
-    4.35
+    4.35,
+    4.33
    ],
    "src": "kokoro:af_heart",
    "mos": 4.35,
@@ -2160,7 +2142,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.78,
+   "sec": 0.79,
    "window": 1.02,
    "ru_sec": 0.8,
    "syl_ru": 3.8,
@@ -2173,23 +2155,23 @@
    "ru": "Не ви́дно!",
    "text": "Can't see it!",
    "takes": [
-    3.11,
-    3.0
+    3.2,
+    3.09
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.11,
+   "mos": 3.2,
    "heard": "Can't see it.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.078,
+   "speed": 1.103,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.71,
+   "sec": 0.73,
    "window": 1.02,
    "ru_sec": 0.62,
    "syl_ru": 4.8,
-   "syl": 4.2
+   "syl": 4.1
   },
   {
    "i": 149,
@@ -2198,8 +2180,8 @@
    "ru": "Рыжий котик?",
    "text": "A ginger kitty?",
    "takes": [
-    4.36,
-    4.38
+    4.38,
+    4.3
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
@@ -2224,11 +2206,11 @@
    "ru": "Ви́дно! Ты рыжий, как морковка!",
    "text": "We see you! You're orange, like a carrot!",
    "takes": [
-    4.36,
-    4.39
+    4.31,
+    4.13
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.39,
+   "mos": 4.31,
    "heard": "We see you, you're orange like a carrot.",
    "clear": 100.0,
    "extra": 0,
@@ -2236,7 +2218,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.07,
+   "sec": 2.06,
    "window": 2.37,
    "ru_sec": 2.15,
    "syl_ru": 4.2,
@@ -2249,8 +2231,8 @@
    "ru": "Белая куропатка?",
    "text": "A white ptarmigan?",
    "takes": [
-    4.38,
-    4.4
+    4.4,
+    4.35
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
@@ -2262,7 +2244,7 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.06,
+   "sec": 1.05,
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 5.0,
@@ -2275,23 +2257,23 @@
    "ru": "Не ви́дно! Она белая, как снег!",
    "text": "Can't see it! It's white as snow!",
    "takes": [
-    3.63,
-    3.28
+    3.4,
+    3.19
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.63,
+   "mos": 3.4,
    "heard": "Can't see it, it's white as snow.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
-   "tempo": 1.19,
-   "over": 0.01,
-   "sec": 2.01,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.92,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 4.0
+   "syl": 4.2
   },
   {
    "i": 158,
@@ -2300,12 +2282,12 @@
    "ru": "Коричневый медвежонок?",
    "text": "A brown bear cub?",
    "takes": [
-    4.18,
-    4.31
+    4.36,
+    4.2
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.31,
+   "mos": 4.36,
    "heard": "A brown bear cub.",
    "clear": 100.0,
    "extra": 0,
@@ -2313,11 +2295,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.19,
+   "sec": 1.2,
    "window": 1.64,
    "ru_sec": 1.42,
    "syl_ru": 5.6,
-   "syl": 3.4
+   "syl": 3.3
   },
   {
    "i": 160,
@@ -2326,14 +2308,14 @@
    "ru": "Ви́дно! Топа на снегу, как шоколадка!",
    "text": "We see him! Topa's like chocolate on the snow!",
    "src": "kokoro:af_heart",
-   "heard": "We see him, topos like chocolate on the snow.",
+   "heard": "We see him, Tobas like chocolate on the snow.",
    "clear": 80.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.93,
+   "sec": 2.94,
    "window": 2.98,
    "ru_sec": 2.75,
    "syl_ru": 4.4,
@@ -2346,24 +2328,24 @@
    "ru": "Белый песец?",
    "text": "A white arctic fox?",
    "takes": [
-    4.32,
-    4.4
+    4.38,
+    4.36
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.4,
+   "mos": 4.38,
    "heard": "A white Arctic fox.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.106,
-   "tempo": 1.1,
-   "over": 0.01,
+   "speed": 1.069,
+   "tempo": 1.11,
+   "over": 0.02,
    "sec": 1.19,
    "window": 1.17,
    "ru_sec": 0.95,
    "syl_ru": 4.2,
-   "syl": 5.1
+   "syl": 5.0
   },
   {
    "i": 167,
@@ -2371,8 +2353,12 @@
    "t": 408.171,
    "ru": "Не ви́дно! Он же белый!",
    "text": "Can't see it! It's white!",
+   "takes": [
+    4.38,
+    4.39
+   ],
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.39,
    "heard": "Can't see it, it's white.",
    "clear": 100.0,
    "extra": 0,
@@ -2380,7 +2366,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.37,
+   "sec": 1.36,
    "window": 1.78,
    "ru_sec": 1.56,
    "syl_ru": 4.5,
@@ -2393,8 +2379,8 @@
    "ru": "Зелёная лягушка?",
    "text": "A green frog?",
    "takes": [
-    4.39,
-    4.41
+    4.41,
+    4.4
    ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
@@ -2406,11 +2392,11 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.02,
+   "sec": 1.09,
    "window": 1.48,
    "ru_sec": 1.26,
    "syl_ru": 4.8,
-   "syl": 2.9
+   "syl": 2.8
   },
   {
    "i": 169,
@@ -2419,19 +2405,19 @@
    "ru": "Зимой лягушка спит под водой. Её на снегу вообще нет!",
    "text": "In winter, the frog sleeps under the water. It's not on the snow at all!",
    "takes": [
-    4.31,
-    4.15
+    3.65,
+    4.21
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.31,
+   "mos": 4.21,
    "heard": "In winter, the frog sleeps under the water. It's not on the snow at all.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.06,
+   "speed": 1.059,
    "tempo": 1.08,
-   "over": 0.0,
-   "sec": 3.44,
+   "over": 0.01,
+   "sec": 3.46,
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 5.0,
@@ -2443,21 +2429,16 @@
    "t": 417.129,
    "ru": "А Рон в кепке?",
    "text": "And Ron in his cap?",
-   "takes": [
-    4.16,
-    4.36
-   ],
    "qrise": 3.0,
    "src": "kokoro:af_heart",
-   "mos": 4.36,
-   "heard": "and Ron in his cap.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "and run in his cap.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.128,
+   "speed": 1.182,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.1,
+   "sec": 1.08,
    "window": 1.24,
    "ru_sec": 1.02,
    "syl_ru": 3.9,
@@ -2469,16 +2450,12 @@
    "t": 418.452,
    "ru": "Ви́дно! Я самый заметный!",
    "text": "You can see me! I stand out the most!",
-   "takes": [
-    4.41,
-    4.34
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.41,
+   "mos": 4.47,
    "heard": "You can see me, I stand out the most.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -2495,19 +2472,19 @@
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Let's remember what we learned.",
    "takes": [
-    2.98,
-    3.03
+    3.64,
+    3.4
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.03,
+   "mos": 3.64,
    "heard": "Let's remember what we learned.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.3,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.84,
+   "sec": 1.86,
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
@@ -2519,20 +2496,16 @@
    "t": 426.17,
    "ru": "Зимой зайчика не ви́дно на снегу. Потому что он белый, и снег тоже белый.",
    "text": "In winter, you can't see a bunny on the snow. Because he's white, and the snow is white too.",
-   "takes": [
-    4.31,
-    4.34
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.34,
-   "heard": "In winter you can't see a bunny on the snow because he's white and the snow is white too.",
+   "mos": 4.44,
+   "heard": "In winter, you can't see a bunny on the snow, because he's white and the snow is white too.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.9,
+   "sec": 4.89,
    "window": 5.48,
    "ru_sec": 5.26,
    "syl_ru": 4.6,
@@ -2545,7 +2518,7 @@
    "ru": "Это маскировка. Зайчик прячется цветом.",
    "text": "That's camouflage. The bunny hides with its color.",
    "src": "kokoro:af_heart",
-   "mos": 4.49,
+   "mos": 4.47,
    "heard": "That's camouflage. The bunny hides with its color.",
    "clear": 100.0,
    "extra": 0,
@@ -2566,14 +2539,14 @@
    "ru": "Летом у зайца серая шубка, а осенью вырастает белая.",
    "text": "In summer the hare has a gray coat, and in autumn a white one grows.",
    "src": "kokoro:af_heart",
-   "heard": "In summary, the hair has a gray coat, and in autumn, a white one grows.",
+   "heard": "In summer the hair has a grey coat and in autumn a white one grows.",
    "clear": 86.7,
    "extra": 2,
-   "shift": 1.5,
-   "speed": 1.171,
-   "tempo": 1.01,
-   "over": 0.02,
-   "sec": 3.46,
+   "shift": 0.0,
+   "speed": 1.046,
+   "tempo": 1.08,
+   "over": 0.0,
+   "sec": 3.43,
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 5.6,
@@ -2585,24 +2558,20 @@
    "t": 438.317,
    "ru": "А ещё надо сидеть тихо-тихо! И петлять, чтобы запутать следы!",
    "text": "And you have to sit very, very still! And zigzag to mix up the tracks!",
-   "takes": [
-    4.39,
-    4.45
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.45,
-   "heard": "and you have to sit very, very still, and zigzag to mix up the tracks.",
+   "mos": 4.47,
+   "heard": "And you have to sit very, very still and zigzag to mix up the tracks.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.099,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.84,
+   "sec": 4.03,
    "window": 4.24,
    "ru_sec": 4.02,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 4.7
   },
   {
    "i": 187,
@@ -2611,11 +2580,11 @@
    "ru": "А в каждой белой шерстинке воздух. Поэтому шубка тёплая!",
    "text": "And there's air in every white hair. That's why the fur coat is warm!",
    "takes": [
-    4.41,
-    4.42
+    4.39,
+    4.39
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.42,
+   "mos": 4.39,
    "heard": "And there's air in every white hair. That's why the fur coat is warm.",
    "clear": 100.0,
    "extra": 0,
@@ -2623,11 +2592,11 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.2,
+   "sec": 3.75,
    "window": 4.38,
    "ru_sec": 4.16,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.8
   },
   {
    "i": 188,
@@ -2636,7 +2605,7 @@
    "ru": "А белый медве́дь белый всегда. И зимой, и летом!",
    "text": "And a polar bear is always white. In winter and in summer!",
    "src": "kokoro:af_heart",
-   "mos": 4.45,
+   "mos": 4.46,
    "heard": "and a polar bear is always white, in winter and in summer.",
    "clear": 100.0,
    "extra": 0,
@@ -2644,7 +2613,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.55,
+   "sec": 3.56,
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 3.6,
@@ -2656,12 +2625,8 @@
    "t": 451.502,
    "ru": "Ребята, а вы зимой, наоборот, не прячьтесь! Надевайте яркую куртку или шапку.",
    "text": "Kids, in winter, do the opposite: don't hide! Wear a bright jacket or hat.",
-   "takes": [
-    4.24,
-    4.36
-   ],
    "src": "kokoro:af_heart",
-   "mos": 4.36,
+   "mos": 4.43,
    "heard": "Kids in winter do the opposite. Don't hide. Wear a bright jacket or hat.",
    "clear": 100.0,
    "extra": 0,
@@ -2682,11 +2647,11 @@
    "ru": "Тогда маме и папе вас хорошо ви́дно на у́лице.",
    "text": "Then mom and dad can see you well outside.",
    "takes": [
-    2.57,
-    3.24
+    2.73,
+    2.7
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.24,
+   "mos": 2.73,
    "heard": "Then mom and dad can see you well outside.",
    "clear": 100.0,
    "extra": 0,
@@ -2694,7 +2659,7 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.47,
+   "sec": 2.46,
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 6.8,
@@ -2706,24 +2671,20 @@
    "t": 459.613,
    "ru": "И на дороге вас тоже хорошо ви́дно!",
    "text": "And you're easy to see on the road too!",
-   "takes": [
-    4.39,
-    4.44
-   ],
    "src": "kokoro:af_heart",
    "mos": 4.44,
-   "heard": "And you're easy to see on the road too.",
+   "heard": "and you're easy to see on the road too.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.16,
+   "sec": 1.88,
    "window": 2.57,
    "ru_sec": 2.35,
    "syl_ru": 5.5,
-   "syl": 5.1
+   "syl": 5.9
   },
   {
    "i": 192,
@@ -2732,23 +2693,23 @@
    "ru": "А я ещё раз скажу: я самый заметный!",
    "text": "And I'll say it again: I stand out the most!",
    "takes": [
-    4.36,
-    4.34
+    4.07,
+    4.46
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.36,
+   "mos": 4.46,
    "heard": "And I'll say it again, I stand out the most.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.34,
+   "sec": 2.4,
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 4.8,
-   "syl": 4.7
+   "syl": 4.6
   },
   {
    "i": 198,
@@ -2757,11 +2718,11 @@
    "ru": "Смотри́те! Уже́ ночь. А на снегу всё ви́дно!",
    "text": "Look! It's night now. But on the snow, we can see everything!",
    "takes": [
-    4.37,
-    4.35
+    4.41,
+    4.37
    ],
    "src": "kokoro:af_heart",
-   "mos": 4.37,
+   "mos": 4.41,
    "heard": "Look, it's night now, but on the snow we can see everything.",
    "clear": 100.0,
    "extra": 0,
@@ -2782,7 +2743,7 @@
    "ru": "И правда! Небо тёмное, а снег светлый!",
    "text": "It's true! The sky is dark, but the snow is bright!",
    "src": "kokoro:af_heart",
-   "mos": 4.46,
+   "mos": 4.45,
    "heard": "It's true, the sky is dark, but the snow is bright.",
    "clear": 100.0,
    "extra": 0,
@@ -2790,7 +2751,7 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.88,
+   "sec": 2.86,
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 3.8,
@@ -2802,10 +2763,6 @@
    "t": 475.704,
    "ru": "Почему ночью на снегу светло? Вот это загадка! Завтра узнаем!",
    "text": "Why is it bright on the snow at night? What a mystery! We'll find out tomorrow!",
-   "takes": [
-    4.27,
-    4.45
-   ],
    "src": "kokoro:af_heart",
    "mos": 4.45,
    "heard": "Why is it bright on the snow at night? What a mystery we'll find out tomorrow.",
@@ -2828,15 +2785,15 @@
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Did you like the cartoon? Ask mom or dad to like it and subscribe to the channel. See you in the next episode!",
    "takes": [
-    3.14,
-    3.1
+    3.13,
+    3.57
    ],
    "src": "kokoro:af_heart",
-   "mos": 3.14,
+   "mos": 3.57,
    "heard": "Did you like the cartoon? Ask mom or dad to like it and subscribe to the channel. See you in the next episode.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
@@ -2847,7 +2804,7 @@
    "syl": 4.6
   }
  ],
- "mos_avg": 4.11,
+ "mos_avg": 4.14,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
