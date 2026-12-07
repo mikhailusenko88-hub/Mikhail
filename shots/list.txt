@@ -1,1 +1,7 @@
 # имя | адрес | desktop|mobile | js
+a910-buy-phone | https://nashdekor.ru/p/a910/ | mobile | (()=>{const w=document.getElementById('bW'),h=document.getElementById('bH');w.value='360';h.value='270';w.dispatchEvent(new Event('input'));h.dispatchEvent(new Event('input'));const b=document.getElementById('bWall');scrollTo(0,b.getBoundingClientRect().top+scrollY-120);})()
+a910-pc | https://nashdekor.ru/p/a910/ | desktop
+a910-ship-pc | https://nashdekor.ru/p/a910/ | desktop | (()=>{const a=document.querySelector('aside.buy');a.scrollTop=a.scrollHeight;})()
+montazh-art-buy-phone | https://nashdekor.ru/stati/montazh-stenovyh-panelej/ | mobile | (()=>{const b=document.querySelector('.art-buy');scrollTo(0,b.getBoundingClientRect().top+scrollY-80);})()
+montazh-art-buy-pc | https://nashdekor.ru/stati/montazh-stenovyh-panelej/ | desktop | (()=>{const b=document.querySelector('.art-buy');scrollTo(0,b.getBoundingClientRect().top+scrollY-80);})()
+glavnaya-phone | https://nashdekor.ru/ | mobile
