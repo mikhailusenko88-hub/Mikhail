@@ -123,12 +123,14 @@ elif N in ('46', '46b'):   # «один крупно»: морозное роз�
 elif N in ('47', '47b'):   # «двое»: синее солнечное небо, между героями — прозрачный кубик льда (сквозь него видно небо) и белый-белый снежок; Пик слева, Рон крупно справа
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 47', ['ПОЧЕМУ СНЕГ', 'БЕЛЫЙ?!'], .46, 104, 'center'
     cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.32, 1.30), sky=False, sun=None, blur=2.4)
-    sky(cv, [(18, 62, 178), (30, 96, 214), (62, 136, 236), (110, 172, 246), (170, 206, 252)], h0=.64, a0=255)
+    if os.environ.get('V6_ALL') == '1': sky(cv, [(40, 120, 226), (64, 152, 240), (104, 186, 250), (156, 214, 255), (214, 238, 255)], h0=.64, a0=255)   # 47 «все пятеро»: светлое дневное небо
+    else: sky(cv, [(18, 62, 178), (30, 96, 214), (62, 136, 236), (110, 172, 246), (170, 206, 252)], h0=.64, a0=255)
     L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу подкрасить голубым — не белое на белом
     for y in range(int(BH * .5), BH, 3): t = (y - BH * .5) / (BH * .5); d.rectangle([0, y, BW, y + 3], fill=(120, 170, 235, int(90 * t)))
     cv.alpha_composite(L)
     glow(cv, .63, .05, .20, col=(255, 236, 170), a=190)
-    IX, IY, IR = .38, .36, .15; SX, SY, SR = .62, .43, .13
+    ALL = os.environ.get('V6_ALL') == '1'   # 07.12: вариант «все пятеро смеются» (стиль v5) — проба на «мёртвой» 47-й, Михаил: «может, ей обложку поменяю?»
+    IX, IY, IR = (.40, .30, .115) if ALL else (.38, .36, .15); SX, SY, SR = (.61, .34, .10) if ALL else (.62, .43, .13)
     glow(cv, IX, IY, .28, col=(190, 230, 255), a=200); glow(cv, SX, SY, .22, col=(255, 248, 230), a=170)
     obj = A.layer(); R = IR * BH; rnd = random.Random(47)
     def P(u, v): return (IX * BW + u * R, IY * BH + v * R)
@@ -176,6 +178,13 @@ elif N in ('47', '47b'):   # «двое»: синее солнечное неб�
     items = [dict(name='Рон', im=spr('Рон', 'left_ura_0_9', flip=True), cx=.85, bottom=1.04, h=.90, dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
              dict(name='Пик', im=spr('Пик', 'right_point_0_9'), cx=.15, bottom=1.02, h=.70, dx=.04, dy=.04, minh=.85, rot=2)]
     order = ['OBJ', 'Пик', 'Рон']; SPX = (IX - .03, IY - .06); rim = (255, 226, 176); rk = .45
+    if ALL:   # как v5: Барсик крупно справа, Рон слева, Филя и Топа дальше по бокам от вещей, Пик маленький между ними
+        items = [dict(name='Барсик', im=barsik(), cx=.895, bottom=1.02, h=.80, dx=.04, dy=.06, minh=.82, rot=-2, ff=.55),
+                 dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.10, bottom=1.02, h=.64, dx=.04, dy=.10, minh=.8, rot=2),
+                 dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.27, bottom=.68, h=.42, dx=.05, dy=.04, minh=.8, rot=3),
+                 dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.74, bottom=.68, h=.42, dx=.05, dy=.04, minh=.8, rot=-3),
+                 dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.50, bottom=.69, h=.22, dx=.03, dy=.02, minh=.85)]
+        order = ['Филя', 'Топа', 'OBJ', 'Пик', 'Барсик', 'Рон']; rim = (255, 214, 150)
 elif N in ('48', '48b'):   # «движение»: солнечный зимний день, Рон крупно едет-падает по замёрзшей луже (полосы скорости), Филя на снегу справа смеётся
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 48', ['ПОЧЕМУ ЛЁД', 'СКОЛЬЗКИЙ?!'], float(os.environ.get('V6_MW', .46)), 102, 'right'
     cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.30, 1.30), sky=False, sun=None, blur=2.4)
