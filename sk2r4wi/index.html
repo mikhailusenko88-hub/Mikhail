@@ -64,11 +64,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <div><span>Смеситель: высокий поворотный, выдвижная лейка</span><b>чёрный</b></div>
       <div><span>С столешница — своя, есть в наличии (толщину проверить)</span><b>1081 × 600 × 38</b></div>
       <div><span>Верх столешницы от пола</span><b>958</b></div>
-      <div><span>К фартук, плитка 600×1200</span><b>958 – 1558</b></div>
-      <div><span>П1 полка, гл. 250</span><b>низ 1400</b></div>
-      <div><span>Л1 подсветка только на П1: Макмарт 2206 врезной, золото шлиф. (HW.012.2206.3000.PR.GOLD.BR), рассеиватель FR.D3 клип, 22×6, паз по живому профилю, 20 от краёв</span><b>1041</b></div>
-      <div><span>П2 — без подсветки</span><b>—</b></div>
-      <div><span>П2 полка на плитке, гл. 250</span><b>низ 1558</b></div>
+      <div><span>К фартук, плитка подрезана под полку П1; на левой стене та же высота</span><b>958 – 1404</b></div>
+      <div><span>П1 полка 36 (2 × МДФ 18), гл. 150 от стены, между боковинами</span><b>1049 × 150 × 36, низ 1404</b></div>
+      <div><span>П1 внутри: от полки до низа В1/В2</span><b>360</b></div>
+      <div><span>П1 боковины ЛДСП 16 вплотную к стене, крепятся к низу В1, В2 и к стене</span><b>150 × 396</b></div>
+      <div><span>Л1 подсветка только на П1: Макмарт 2206 врезной, золото шлиф. (HW.012.2206.3000.PR.GOLD.BR), рассеиватель FR.D3 клип, 22×6, паз по живому профилю, 20 от краёв</span><b>1009</b></div>
       <div><span>В1 / В2 / В3, гл. 400, полка внутри</span><b>675 / 406 / 700</b></div>
       <div><span>В1, В2: низ / высота / верх</span><b>1800 / 800 / 2600</b></div>
       <div><span>Зазор верх М1 — низ брючницы СД</span><b>40</b></div>
@@ -104,7 +104,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <script>
 // Все размеры в мм. x — от левой стены, y — от пола, z — от задней стены к нам
 const W=1781, D=606, H=2904, MW=595, MD=595, MH=850, GAP=105, SOCK_H=1114, SOCK_X=891;
-const UNDER=920, CT=38, TOPY=UNDER+CT, TILE=600, SH_T=18, SH_D=250, SH1=1400, SH2=TOPY+TILE;
+const UNDER=920, CT=38, TOPY=UNDER+CT, SH_T=36, SH_D=150, SH1=1404, SH_IN=360, TILE=SH1-TOPY; // одна полка П1: внутри до шкафов 360, плитка подрезана под полку
 const UP_Y=1800, UP_H=800, R3D=580, UP_D=400, PL=100, BD=580, CTD=600;
 const x2=W-GAP-MW;               // начало колонны (1081)
 const ROB=390, BS=16, AW=x2-ROB-BS; // А = 675
@@ -235,22 +235,22 @@ const lev=cyl(0.006,0.09,tx+0.05,ty+0.2,tz); lev.rotation.z=Math.PI/2.4;
 const arc=new THREE.CatmullRomCurve3([[0,0.32,0],[0,0.39,0.05],[0,0.40,0.13],[0,0.36,0.2],[0,0.31,0.215]].map(p=>new THREE.Vector3(tx+p[0],ty+p[1],tz+p[2])));
 scene.add(new THREE.Mesh(new THREE.TubeGeometry(arc,30,0.014,12),blackMat));
 cyl(0.021,0.08,tx,ty+0.27,tz+0.215); // выдвижная лейка
-label('смеситель с лейкой',AW/2,TOPY+470,SKZ+200,false,dims);
+label('смеситель с лейкой',AW/2,TOPY+250,SKZ+200,false,dims);
 
-// К — фартук из керамогранита (1 ряд 600)
-box(x2,TILE,10,0,TOPY,0,tileMat);
+// К — фартук из керамогранита, подрезан под полку П1 (958–1404); на левой стене та же высота
+box(x2,TILE,10,0,TOPY,0,tileMat); box(10,TILE,CTD-10,0,TOPY,10,tileMat);
 label('К',x2-80,TOPY+300,40,true,codes);
-// П1, П2 — полки с подсветкой
+// П1 — одна полка 36 (2 × МДФ 18) между двумя боковинами ЛДСП 16, подвешенными к низу В1/В2 и к стене; внутри до шкафов 360
 const aluMat=new THREE.MeshLambertMaterial({color:0xc9a55c}); // золото (анодировка)
 const LED_B=22; // Макмарт 2206: 22×6 (замер на месте 22–23)
-function shelf(y,code,emb){box(x2,SH_T,SH_D-10,0,y,10,frontMat);
-  if(emb){ // Л1 — врезной профиль подсветки (Макмарт) в паз снизу полки, заподлицо
-    box(x2-40,1.5,LED_B,20,y-1,200,aluMat,scene); box(x2-44,2,14,22,y-1.5,204,ledMat,scene);
-    label('Л1',140,y-70,SH_D+20,true,codes);
-    label(`Л1 профиль 2206 золото ${x2-40}, паз ${LED_B}×6`,x2/2,y-60,SH_D+30,false,dims);
-  }
-  label(code,x2-90,y+60,SH_D+20,true,codes)}
-shelf(SH1,'П1',true); box(x2,SH_T,10,0,SH2,0,frontMat); shelf(SH2,'П2');
+const PB_H=UP_Y-SH1;
+box(16,PB_H,SH_D,0,SH1,0,bodyMat); box(16,PB_H,SH_D,x2-16,SH1,0,bodyMat);
+box(x2-32,SH_T,SH_D,16,SH1,0,frontMat);
+// Л1 — врезной профиль подсветки в паз снизу П1, по 20 от боковин, центр в 39 от переднего края
+box(x2-72,1.5,LED_B,36,SH1-1,SH_D-39-LED_B/2,aluMat,scene); box(x2-76,2,14,38,SH1-1.5,SH_D-39-7,ledMat,scene);
+label('Л1',140,SH1-70,SH_D+20,true,codes);
+label(`Л1 профиль 2206 золото ${x2-72}, паз ${LED_B}×6`,x2/2,SH1-60,SH_D+30,false,dims);
+label('П1',x2/2,SH1+SH_T+90,SH_D+20,true,codes);
 
 // Розетки
 box(160,86,12,SOCK_X-80,SOCK_H-43,10,M(0x2a2a2a)); label('Рс → М1',SOCK_X,SOCK_H-110,60,false,codes);
@@ -320,7 +320,7 @@ function loadDims(){
   dimLine([W-GAP,30,fz],[W,30,fz],'105',W-GAP/2,60,fz);
   dimLine([vx,0,fz],[vx,UNDER,fz],'920',vx,UNDER/2,fz);
   dimLine([vx,UNDER,fz],[vx,TOPY,fz],'38',vx-60,TOPY-10,fz);
-  dimLine([vx,TOPY,SH_D],[vx,SH2,SH_D],'фартук 600',vx,TOPY+180,SH_D);
+  dimLine([vx,TOPY,SH_D],[vx,SH1,SH_D],`фартук ${TILE}`,vx,TOPY+180,SH_D);
   dimLine([vx,0,UP_D+20],[vx,UP_Y,UP_D+20],`${UP_Y}`,vx,UP_Y-120,UP_D+20);
   dimLine([vx,UP_Y,UP_D+20],[vx,UP_Y+UP_H,UP_D+20],`${UP_H}`,vx,UP_Y+UP_H/2,UP_D+20);
   dimLine([x2+MW+30,2*MH,fz],[x2+MW+30,B3_Y-BR_H,fz],`зазор ${GAP_M}`,x2+MW-60,2*MH+50,fz);
@@ -329,9 +329,10 @@ function loadDims(){
   dimLine([AW,UP_Y+UP_H+40,UP_D],[x2,UP_Y+UP_H+40,UP_D],'406',AW+203,UP_Y+UP_H+90,UP_D);
   dimLine([x2,UP_Y+UP_H+40,UP_D],[W,UP_Y+UP_H+40,UP_D],'700',x2+350,UP_Y+UP_H+90,UP_D);
   dimLine([W+30,UP_Y,0],[W+30,UP_Y,UP_D],'гл. 400',W+60,UP_Y+60,UP_D/2);
-  dimLine([20,SH2+SH_T,0],[20,SH2+SH_T,SH_D],'250',90,SH2+90,SH_D/2);
-  label('1400',x2-260,SH1-50,SH_D,false,dims);
-  label(`П1, П2: ${x2}×${SH_D}×${SH_T}`,x2/2,SH1+60,SH_D+20,false,dims);
+  dimLine([40,SH1+SH_T,0],[40,SH1+SH_T,SH_D],`${SH_D}`,110,SH1+SH_T+50,SH_D/2);
+  dimLine([x2-60,SH1+SH_T,SH_D],[x2-60,UP_Y,SH_D],`внутри ${SH_IN}`,x2-170,SH1+SH_T+200,SH_D);
+  label(`низ ${SH1}`,x2-260,SH1-50,SH_D,false,dims);
+  label(`П1: ${x2-32}×${SH_D}×${SH_T}, боковины ${SH_D}×${PB_H}`,x2/2,SH1+SH_T+240,SH_D+20,false,dims);
   label(`С: ${x2}×${CTD}×${CT}`,x2/2,TOPY+40,CTD+40,false,dims);
 }
 document.fonts.ready.then(loadDims);
