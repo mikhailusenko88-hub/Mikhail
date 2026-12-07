@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-07 08:26 UTC, коммит 37501e4
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (58) из 143 изменённых файлов; без изменений по сути (только ?v=): 73
+  https://nashdekor.ru/
+  https://nashdekor.ru/p/2-10/
+  https://nashdekor.ru/p/2-11/
+  https://nashdekor.ru/p/2-12/
+  https://nashdekor.ru/p/2-13/
+  https://nashdekor.ru/p/2-14/
+  https://nashdekor.ru/p/2-3/
+  https://nashdekor.ru/p/2-4/
+  https://nashdekor.ru/p/2-5/
+  https://nashdekor.ru/p/2-7/
+  https://nashdekor.ru/p/2-8/
+  https://nashdekor.ru/p/2-9/
+  https://nashdekor.ru/p/3-11/
+  https://nashdekor.ru/p/3-12/
+  https://nashdekor.ru/p/3-15/
+  … и ещё 43
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-05 09:08 UTC, коммит fec9925
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 129 изменённых файлов; без изменений по сути (только ?v=): 127
@@ -447,18 +473,6 @@
 ---
 
 # IndexNow — 2026-11-19 11:48 UTC, коммит 4f679b9
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (2) из 130 изменённых файлов; без изменений по сути (только ?v=): 125
-  https://nashdekor.ru/oferta.html
-  https://nashdekor.ru/oplata/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-11-19 11:43 UTC, коммит a49f874
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (2) из 130 изменённых файлов; без изменений по сути (только ?v=): 125
   https://nashdekor.ru/oferta.html
