@@ -1,0 +1,238 @@
+{
+ "ok": true,
+ "notes": [],
+ "file": {
+  "mb": 332.9,
+  "dur": 483.87,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 483.37,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 483,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 129.6
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 2.7,
+  "peak_db": -0.6,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.6,
+  "lines": 112,
+  "by_hero": {
+   "Рон": 96.1,
+   "Барсик": 98.6,
+   "Пик": 97.6,
+   "Топа": 99.0,
+   "Филя": 97.4
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 221.0,
+   "range_st": 5.0,
+   "hnr": 12.7,
+   "jitter": 2.3,
+   "shimmer": 8.5,
+   "F1": 481.0,
+   "F2": 2172.0,
+   "F3": 3236.0,
+   "bright": -10.7,
+   "air": -14.0,
+   "cog": 651.0,
+   "rate": 5.3,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Пик": {
+   "f0": 357.0,
+   "range_st": 8.0,
+   "hnr": 13.9,
+   "jitter": 1.8,
+   "shimmer": 8.3,
+   "F1": 661.0,
+   "F2": 2021.0,
+   "F3": 3158.0,
+   "bright": -14.5,
+   "air": -20.8,
+   "cog": 860.0,
+   "rate": 5.8,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.6
+  },
+  "Рон": {
+   "f0": 253.0,
+   "range_st": 8.8,
+   "hnr": 13.1,
+   "jitter": 2.1,
+   "shimmer": 8.4,
+   "F1": 431.0,
+   "F2": 2277.0,
+   "F3": 3550.0,
+   "bright": -12.4,
+   "air": -12.9,
+   "cog": 913.0,
+   "rate": 4.1,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.1
+  },
+  "Топа": {
+   "f0": 158.0,
+   "range_st": 4.2,
+   "hnr": 12.0,
+   "jitter": 2.5,
+   "shimmer": 10.1,
+   "F1": 479.0,
+   "F2": 1905.0,
+   "F3": 3338.0,
+   "bright": -16.3,
+   "air": -23.3,
+   "cog": 590.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 99.0
+  },
+  "Филя": {
+   "f0": 295.0,
+   "range_st": 6.5,
+   "hnr": 15.2,
+   "jitter": 1.7,
+   "shimmer": 7.2,
+   "F1": 515.0,
+   "F2": 2115.0,
+   "F3": 3341.0,
+   "bright": -13.4,
+   "air": -19.7,
+   "cog": 757.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.4
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 47,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 172,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 10.5,
+   "Барсик": 9.8,
+   "Рон": 11.9,
+   "Филя": 12.6,
+   "Пик": 10.5
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 3864,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 483.37368398268393,
+   "video": "video/Кот Барсик - 51. Почему ночью на снегу светло!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "f3e16d6",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 39.1,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 9,
+    "e": 128,
+    "b": 4,
+    "w": 1,
+    "n": 12080,
+    "at": 12080,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 4,
+   "ttsFail": 0,
+   "voice": 131,
+   "voiceFail": 0,
+   "voiceSec": 88,
+   "ttsSec": 2,
+   "frames": 12703,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -23.8,
+   "lufs_out": -15.2,
+   "gain_db": 9.5
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 51,
+   "title": "Почему ночью на снегу светло?!",
+   "scenes": 7,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
