@@ -1,298 +1,167 @@
-URL: https://max-catalog.com/add/
+URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Sun, 06 Dec 2026 05:56:40 GMT
-Content-Type: text/html; charset=UTF-8
-Transfer-Encoding: chunked
+Server: nginx/1.30.7
+Date: Mon, 07 Dec 2026 05:54:39 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 84479
 Connection: close
-X-Cache-Handler: cache-enabler-engine
-X-WP-Cache: BYPASS
+Set-Cookie: stel_ssid=020ac355172644592a_14010168337937553534; expires=Tue, 08 Dec 2026 05:54:39 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-Добавить канал, чат или бота в каталог MAX 
- M 
- Каналы 17.4K 
- Чаты 565 
- Боты 277 
- Стикеры 17 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- 0 
- Добавить 
- M 
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- Избранное 
- Добавить в каталог 
- На главную 
- Добавить в каталог
- Поделитесь своим каналом, чатом, ботом или стикерами с тысячами пользователей MAX
- 1 
- Что добавляем? 
- Канал
- Публичный канал с контентом
- Чат
- Группа для общения
- Бот
- Автоматизация и сервисы
- 2 
- Основная информация 
- Изображение 
- Нажмите или перетащите изображение 
- От 200×200 px, квадратное • JPG, PNG, WebP • до 2 МБ 
- Ссылка * 
- Полная ссылка на ваш ресурс в мессенджере MAX
- Название * 
- Подписчики 
- Категории (0/3) 
- gorodskie 
- interier-i-stroitelstvo 
- kaliningrad 
- krasnodar 
- krasota-i-zdorove 
- nauka 
- razvlecheniya 
- Telegram 
- travel 
- Авто 
- Бизнес и стартапы 
- Блоги 
- Видео и фильмы 
- Дизайн 
- Другое 
- Еда и кулинария 
- Здоровье и Фитнес 
- Игры 
- Инстаграм 
- Интерьер и строительство 
- Искусство 
- Картинки и фото 
- Карьера 
- Книги 
- Криптовалюты 
- Курсы и гайды 
- Лингвистика 
- Маркетинг, PR, реклама 
- Медицина 
- Мода и красота 
- Музыка 
- Новости и СМИ 
- Образование 
- Познавательное 
- Политика 
- Право 
- Природа 
- Продажи 
- Психология 
- Путешествия 
- Религия 
- Рукоделие 
- Семья и дети 
- Софт и приложения 
- Спорт 
- Технологии 
- Транспорт 
- Цитаты 
- Шок-контент 
- Эзотерика 
- Экономика 
- Юмор и развлечения 
- ‍ Красота и здоровье 
- drugoe 
- IT 
- marketing-pr-reklama 
- prodazhi 
- razvlecheniya 
- transport 
- yumor-i-razvlecheniya 
- Авто 
- Адыгея 
- Альметьевск 
- Аниме 
- Белореченск 
- Бизнес 
- Бугульма 
- Вербилки 
- Владивосток 
- Владикавказ 
- Владимир 
- Волгоград 
- Воронеж 
- Городские 
- Дальний Восток 
- Екатеринбург 
- Зеленодольск 
- Игры 
- Иркутск 
- Ишимбай 
- Йошкар-Ола 
- Казань 
- Калининград 
- Камчатка 
- Кино и сериалы 
- Ковров 
- Краснодар 
- Краснокаменск 
- Красноярск 
- Криптовалюта 
- Крым 
- Кузбасс 
- Кукмор 
- Лениногорск 
- Майкоп 
- Мариуполь 
- Маркетплейсы 
- Москва 
- Музыка 
- Муром 
- Набережные Челны 
- Наука 
- Нижнекамск 
- Нижний Новгород 
- Новосибирск 
- Новости 
- Образование 
- Общение 
- Общество 
- Омск 
- Пермь 
- Полярный 
- Псков 
- Работа 
- Ростов-на-Дону 
- Салават 
- Самара 
- Санкт-Петербург 
- Саратов 
- Симферополь 
- Снежногорск 
- Сочи 
- Спорт 
- Стерлитамак 
- Сургут 
- Тверь 
- Томск 
- Ульяновск 
- Уфа 
- Хобби 
- Чебоксары 
- Челябинск 
- Чистополь 
- Юмор 
- Ясиноватая 
- biznes-i-startapy 
- ezoterika 
- muzyka 
- obschenie 
- poznavatelnoe 
- pravo 
- priroda 
- prodazhi 
- psihologiya 
- soft-i-prilozheniya 
- tehnologii 
- video-i-filmy 
- Аутентификация 
- Банкинг 
- Государственные услуги 
- Здоровье и благополучие 
- Игры 
- ИИ Ассистенты 
- Инструменты для бизнеса 
- Инструменты для разработчиков 
- Модерация чатов 
- Образование 
- Опросы и розыгрыши 
- Поддержка 
- Путешествия 
- Развлечения 
- Родительство 
- Социальные сети 
- Стикеры и кастомизация 
- Чат-бот 
- Категории пока не созданы
- Краткое описание 
- Выводится под названием в каталоге. 0/200 
- Подробное описание (необязательно) 
- Отображается на странице ресурса. Чем подробнее описание, тем больше пользователей заинтересуются и перейдут в ваш канал.
- 3 
- Ваши контакты 
- Email для уведомлений 
- Мы сообщим вам о результате модерации
- Я соглашаюсь с правилами размещения и политикой конфиденциальности 
- Отправляя заявку, вы соглашаетесь с тем, что администрация сайта оставляет за собой право отклонить размещение без объяснения причин, а также отредактировать название, описание и категорию ресурса по своему усмотрению.
- Отправить на модерацию 
- Быстро
- Модерация до 24 часов
- Аудитория
- Тысячи посетителей в день
- Рост
- Увеличьте свою аудиторию
- Бесплатно
- Без скрытых платежей
- M 
- Самый полный каталог каналов, чатов, ботов и стикеров для мессенджера MAX. Находите интересный контент и добавляйте свои ресурсы. 
- Каталог
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- ТОП каналов 
- Категории
- Новости и СМИ 
- Образование 
- Политика 
- Семья и дети 
- Блоги 
- Другое 
- Информация
- О проекте 
- Добавить ресурс 
- Контакты 
- Политика конфиденциальности 
- Условия использования 
- © 2026 MAX-Catalog.com. Все права защищены. 
- Данный сайт не является официальным сайтом мессенджера MAX и никак не связан с max.ru. Все товарные знаки принадлежат их законным владельцам.
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 69 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели, плинтусы и молдинги в Санкт-Петербурге.
+• Реечные панели под покраску — 18 профилей, длина 3 м
+• Панели под дерево — 28 декоров, красить не нужно
+• Напольные плинтусы — 27 профилей, есть с каналом для кабеля и с подсветкой
+• Молдинги — 28 профилей для буазери и обрамления
+• Потолочные плинтусы и уголки 
+ Расчёт стены в 3D : размер стены → панель → цвет, и сразу штуки, коробки и сумма.
+Цены, наличие и заказ — в нашем боте: напишите артикул, например «А907 3,2 на 2,7», и он посчитает.
+Доставка по Санкт-Петербургу и Ленобласти, в другие города — транспортной компанией.
+ 24 views 16:01 
+ Каталог на сайте 
+ Рассчитать стену Написать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели и молдинги pinned a photo
+ 16:01 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Под дерево: «орех тёмный» 3-9 
+Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
+• 120×12×3000 мм — от пола до потолка, без стыков
+• ударопрочная и влагостойкая
+• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ 3-9 — фото, 3D, цена 
+ Примерить на свою стену Все декоры 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус A703 — с каналом для кабеля 
+Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
+• 80×15×2000 мм
+• белый, под покраску в цвет стены
+• ударопрочный и влагостойкий
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ A703 — фото, 3D, цена 
+ Все плинтусы Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ Читать статью 
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 2 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Молдинги на стене 
+Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
+В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
+ 2 views 09:00 
+ Читать статью 
+ Все молдинги
 
 ССЫЛКИ:
-https://max-catalog.com/
-https://max-catalog.com/about/
-https://max-catalog.com/add/
-https://max-catalog.com/bots/
-https://max-catalog.com/channels/
-https://max-catalog.com/channels/blogi/
-https://max-catalog.com/channels/drugoe/
-https://max-catalog.com/channels/novosti-i-smi/
-https://max-catalog.com/channels/obrazovanie/
-https://max-catalog.com/channels/politika/
-https://max-catalog.com/channels/semya-i-deti/
-https://max-catalog.com/chats/
-https://max-catalog.com/contacts/
-https://max-catalog.com/download/
-https://max-catalog.com/download/android/
-https://max-catalog.com/download/ios/
-https://max-catalog.com/download/linux/
-https://max-catalog.com/download/macos/
-https://max-catalog.com/download/windows/
-https://max-catalog.com/favorites/
-https://max-catalog.com/privacy/
-https://max-catalog.com/stickers/
-https://max-catalog.com/terms/
-https://max-catalog.com/top/
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/css/components.css
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/inter-v20-cyrillic_latin-regular.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/unbounded-v12-cyrillic_latin-600.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/js/main.js
-https://max-catalog.com/wp-content/themes/max-catalog-theme/favicon.svg
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=020ac355172644592a_14010168337937553534
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=75
+/s/nashdekorspb?before=95
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/?utm_source=tg
+https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/moldingi/?utm_source=tg
+https://nashdekor.ru/catalog/paneli-pod-derevo/
+https://nashdekor.ru/catalog/paneli-pod-derevo/?utm_source=tg
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/catalog/plintusy/?utm_source=tg
+https://nashdekor.ru/catalog/reechnye-paneli/?utm_source=tg
+https://nashdekor.ru/catalog/ugolki/?utm_source=tg
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/3-9/
+https://nashdekor.ru/p/a703/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/75
+https://t.me/nashdekorspb/76
+https://t.me/nashdekorspb/77
+https://t.me/nashdekorspb/77?single
+https://t.me/nashdekorspb/78?single
+https://t.me/nashdekorspb/79?single
+https://t.me/nashdekorspb/80
+https://t.me/nashdekorspb/81
+https://t.me/nashdekorspb/81?single
+https://t.me/nashdekorspb/82?single
+https://t.me/nashdekorspb/83?single
+https://t.me/nashdekorspb/84
+https://t.me/nashdekorspb/85
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
+https://t.me/nashdekorspb/91
+https://t.me/nashdekorspb/91?single
+https://t.me/nashdekorspb/92?single
+https://t.me/nashdekorspb/93?single
+https://t.me/nashdekorspb/94

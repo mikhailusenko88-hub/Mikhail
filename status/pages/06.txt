@@ -1,174 +1,39 @@
-URL: https://maksinfo.ru/catalog?search=%D0%BC%D0%BE%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3%D0%B8
+URL: https://2gis.ru/addOrg
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Sun, 06 Dec 2026 05:56:50 GMT
-Content-Type: text/html; charset=utf-8
-Transfer-Encoding: chunked
+Server: ddos-guard
 Connection: close
+Set-Cookie: __ddg8_=8rxRre1FxnzNNVxV; Domain=.2gis.ru; Path=/; Expires=Mon, 07-Dec-2026 06:14:48 GMT
+Set-Cookie: __ddg10_=1796622888; Domain=.2gis.ru; Path=/; Expires=Mon, 07-Dec-2026 06:14:48 GMT
+Set-Cookie: __ddg9_=20.112.239.218; Domain=.2gis.ru; Path=/; Expires=Mon, 07-Dec-2026 06:14:48 GMT
+Set-Cookie: __ddg1_=kZDxNjTub9bl9gADT0vl; Domain=.2gis.ru; HttpOnly; Path=/; Expires=Tue, 07-Dec-2027 05:54:48 GMT
+Date: Mon, 07 Dec 2026 05:54:48 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 13133
 Vary: Accept-Encoding
-Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
-Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; frame-src 'self' https://mc.yandex.ru https://metrika.yandex.ru; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://yoomoney.ru https://*.unitpay.ru https://*.yookassa.ru https://yookassa.ru
-X-Frame-Options: DENY
+Set-Cookie: _2gis_webapi_session=099c55d1-a7c3-4199-977e-eec63415533b; Domain=.2gis.ru; Path=/
+Vary: User-Agent
+Vary: Accept-Language
+Content-Security-Policy: frame-ancestors 'none'; upgrade-insecure-requests
+Content-Security-Policy-Report-Only: script-src 'nonce-ZtMWPDP7NNdAHDW4zwadOA==' 'strict-dynamic' 'unsafe-eval' 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; report-uri /_/csp-report
+Cache-Control: no-transform, no-store, no-cache, must-revalidate, max-age=0
+Pragma: no-cache
 X-Content-Type-Options: nosniff
-Referrer-Policy: strict-origin-when-cross-origin
-Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
-Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
-Link: </_next/static/media/GolosText_full-s.p.3op90ieq9t6oi.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/Unbounded_display-s.p.214ocxoryqfni.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/chunks/37tyxjdb6_xpr.css>; rel=preload; as="style", </_next/static/chunks/1vsvrsfgxby-d.css>; rel=preload; as="style"
-Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
-X-MI-Cache: BYPASS
+ETag: W/"334d-VYZlDFUnOcHTVGYjpuh9Olgmd7Y"
+Strict-Transport-Security: max-age=15768000
+X-Request-Id: b5e43faf726eac1c8969777dea162067
+X-Webfront: 8bb1d554-11505
 
-Поиск каналов MAX (Макс) — каталог каналов по темам 
- Перейти к основному содержанию 
- MAKS INFO Главная Каталог VIP каналы Блог Биржа Обратная связь Войти Разместить канал 
- Разместить Разместить канал 
- Главная 
- Каталог каналов 
- Поиск каналов MAX: найдите именно тот контент, который вам нужен
- Фильтры 1 
- Сбросить 
- Категория
- Все категории Новости и СМИ Блоги Образование Продажи Другое Еда и кулинария 
- Показать все категории 
- Подписчики
- Любые 1K — 10K 10K — 100K 100K — 1M Более 1M 
- Вовлечённость ERR
- Любой ERR Высокий ERR Премиум ERR 
- Динамика за 30 дней
- Любой рост Растущие Стабильные 
- Дополнительно
- Только верифицированные С ИИ-анализом Активны последние 30 дней Указан прайс на рекламу 
- Сбросить все фильтры 
- Фильтры 1 
- Сбросить 
- Категория
- Все категории Новости и СМИ Блоги Образование Продажи Другое Еда и кулинария 
- Показать все категории 
- Подписчики
- Любые 1K — 10K 10K — 100K 100K — 1M Более 1M 
- Вовлечённость ERR
- Любой ERR Высокий ERR Премиум ERR 
- Динамика за 30 дней
- Любой рост Растущие Стабильные 
- Дополнительно
- Только верифицированные С ИИ-анализом Активны последние 30 дней Указан прайс на рекламу 
- Сбросить все фильтры 
- Ничего не найдено 
- Каталог 
- Все каналы MAX
- Результаты по фильтрам
- Фильтры 1 
- Сортировка: По дате добавления 
- Ничего не найдено
- По запросу «молдинги» ничего не найдено. Проверьте написание или попробуйте другую тему.
- Сбросить фильтры 
- Как работает поиск по каталогу
- Поисковая система maksinfo.ru создана для того, чтобы вы находили нужный канал в мессенджере MAX без лишних усилий. Введите ключевое слово, выберите тематику или укажите диапазон подписчиков — система мгновенно покажет подходящие варианты. Никакой перегрузки информацией: только релевантные результаты.
- Алгоритм учитывает активность канала, качество публикаций и вовлечённость аудитории. Первыми в выдаче появляются не просто крупные, а действительно живые и интересные площадки. Каждый результат снабжён краткой аннотацией, статистикой и ссылкой для подписки.
- Закрытые каналы MAX в поиске — только через каталог
- Когда вы ищете канал по интересам, до закрытых сообществ МАКС обычно не добраться: их содержимое скрыто от Яндекса и Google, а во встроенном поиске приложения они не показываются. Десятки сильных закрытых каналов остаются для искателя невидимыми — будто их нет.
- Каталог снимает это ограничение: карточки каналов на maksinfo.ru индексируются поисковиками, поэтому здесь вы находите в том числе закрытые площадки, которых нет нигде в открытом поиске. Владельцам же каталог даёт вход из органики, которого иначе нет — как разместить закрытый канал .
- Категории для быстрого старта
- Если вы не знаете, с чего начать, воспользуйтесь готовыми тематическими подборками. Каталог каналов МАКС охватывает все основные ниши:
- Популярные категории
- Бизнес и стартапы — инвестиции, предпринимательство, личные финансы
- Технологии — разработка, гаджеты, кибербезопасность, искусственный интеллект
- Новости и СМИ — федеральные и региональные СМИ, аналитика
- Образование — курсы, наука-поп, языки, профессиональное развитие
- Юмор и развлечения — мемы, юмор, кино, музыка, игры
- Здоровье и фитнес — спорт, медицина, здоровое питание
- Мода и красота — стиль, тренды, уход за собой
- Маркетинг, PR, реклама — продвижение, контент, кейсы из практики
- Советы для эффективного поиска
- Чтобы результаты были максимально точными, используйте несколько фильтров одновременно. Например, выберите тематику «Бизнес», укажите аудиторию от 10 000 подписчиков — и получите актуальный список крупных деловых каналов МАКС.
- Зачем искать каналы через каталог, а не напрямую
- Все каналы проверены на активность и актуальность
- Подробная статистика: подписчики, охваты, частота публикаций
- Быстрая связь с владельцем через карточку канала
- Здесь есть закрытые каналы MAX, которых нет ни в поиске приложения, ни в Яндексе и Google
- Как выбирать каналы
- Все статьи → Обзоры Поиск площадок для рекламы в MAX: биржа, каталог и аналитика 
- Обзоры Где рекламодателю быстрее и надёжнее купить рекламу в канале MAX – maxofficial.ru, maksinf 
- Обзоры Поиск новостных каналов в MAX: как выбрать и где их найти 
- MAKS INFO 
- Каталог каналов MAX
- Скачать мессенджер MAX 
- Каталог
- Каталог каналов 
- Топ каналов MAX 
- Каналы по городам 
- Категории 
- VIP каналы 
- Блог 
- Калькуляторы 
- Услуги
- Все услуги размещения 
- Разместить канал 
- VIP-блок на главной 
- Рекомендуемые каналы 
- Живые подписчики 
- Информация
- FAQ / Справка 
- Правила площадки 
- Публичная оферта 
- Политика конфид. 
- Написать нам 
- Категории
- Новости и СМИ 
- Блоги 
- Образование 
- Политика 
- Еда и кулинария 
- Продажи 
- Мода и красота 
- Юмор и развлечения 
- © 2026 MAKSINFO . Все права защищены.
- SSL PROTECTED Настройки cookie 
- Главная Каталог Поиск Биржа Кабинет
+2ГИС 
+ Ваш браузер устарел и в нём могут встречаться неожиданности. Рекомендуем его обновить
+ Яндекс Браузер Google Chrome Opera 
+ Но если не хотите, мы не настаиваем :)
+ Перейти на сайт
 
 ССЫЛКИ:
-/
-/_next/static/chunks/1ih9z_l56apxx.js
-/_next/static/chunks/1vsvrsfgxby-d.css
-/_next/static/chunks/37tyxjdb6_xpr.css
-/account/login
-/apple-icon.png?apple-icon.2iuc_lyjdl0zd.png
-/blog
-/blog/gde-reklamodatelyu-bystree-i-nadezhnee-kupit-reklamu-v-kanale-max-maxo
-/blog/katalog-birzha-ili-servis-s-ii-analitikoy-tri-ploshhadki-dlya-kanala-max
-/blog/poisk-novostnyh-kanalov-v-max-kak-vybrat-i-gde-ih
-/calculators
-/catalog
-/categories
-/category/biznes-i-startapy
-/category/blogi
-/category/eda-i-kulinariya
-/category/marketing-pr-reklama
-/category/moda-i-krasota
-/category/novosti-i-smi
-/category/obrazovanie
-/category/politika
-/category/prodazhi
-/category/tehnologii
-/category/yumor-i-razvlecheniya
-/category/zdorove-i-fitnes
-/contact
-/exchange
-/faq
-/goroda
-/icon.png?icon.2t87w_f5ztp2m.png
-/icon.svg?icon.03hsi4fkb_aaj.svg
-/manifest.webmanifest
-/out/max
-/place
-/place/carousel
-/place/listing
-/place/subscribers
-/place/vip
-/privacy
-/rules
-/terms
-/top
-/vip
-https://mc.yandex.ru
-https://vk.com/maksinfo_ru
+//mc.yandex.ru
+https://2gis.ru/addOrg
+https://browser.yandex.ru/
+https://d-assets.2gis.ru/favicon.png
+https://www.google.com/chrome/
+https://www.opera.com/

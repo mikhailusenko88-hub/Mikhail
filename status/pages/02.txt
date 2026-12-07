@@ -1,15 +1,15 @@
-URL: https://vsepromax.com/add/
+URL: https://vsepromax.com/channels/interer-i-stroitelstvo/
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx
-Date: Sun, 06 Dec 2026 05:56:42 GMT
+Date: Mon, 07 Dec 2026 05:54:40 GMT
 Content-Type: text/html; charset=UTF-8
 Transfer-Encoding: chunked
 Connection: close
 Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
 X-WP-Cache: MISS
 
-Разместить канал, чат или бота — Всё про MAX 
+Интерьер и строительство — Каналы MAX для подписки 
  M 
  Каналы 15.9K 
  Чаты 410 
@@ -36,211 +36,283 @@ X-WP-Cache: MISS
  MAX для Linux 
  Избранное 
  Добавить в каталог 
- На главную 
- Добавить в каталог
- Поделитесь своим каналом, чатом, ботом или стикерами с тысячами пользователей MAX
- 1 
- Что добавляем? 
- Канал
- Публичный канал с контентом
- Чат
- Группа для общения
- Бот
- Автоматизация и сервисы
- 2 
- Основная информация 
- Изображение 
- Нажмите или перетащите изображение 
- 400×400 px • JPG, PNG, WebP • до 2 МБ 
- Ссылка * 
- Полная ссылка на ваш ресурс в мессенджере MAX
- Название * 
- Подписчики 
- Категории (максимум 3) 
- Выбрано: 0 из 3 
- DIY и ремонт 
- gorodskie 
- moskva 
- Telegram 
- Авиация и космос 
- Авто 
- Авторские каналы 
- Аниме 
- Бизнес и стартапы 
- Блоги 
- Бухгалтерия и налоги 
- Взрослый контент 18+ 
- Видео и фильмы 
- Военное и оборона 
- Дизайн 
- Другое 
- Еда и кулинария 
- Животные и питомцы 
- Заработок и фриланс 
- Здоровье и Фитнес 
- Игры 
- Инстаграм 
+ Главная 
+ Каналы 
  Интерьер и строительство 
- Искусство 
- История 
- Картинки и фото 
- Карьера 
- Кино и сериалы 
- Книги 
- Криптовалюты 
- Курсы и гайды 
- Лингвистика 
- Маркетинг, PR, реклама 
- Маркетплейсы и покупки 
- Медицина 
- Мемы 
- Мода и красота 
- Музыка 
- Наука 
- Недвижимость 
- Нейросети и ИИ 
- Новости и СМИ 
- Образование 
- Охота и рыбалка 
- Подкасты 
- Познавательное 
- Политика 
- Право 
- Природа 
- Продажи 
- Психология 
- Путешествия 
- Региональное 
- Религия 
- Рецепты 
- Рукоделие 
- Садоводство и дача 
- Саморазвитие и мотивация 
- Семья и дети 
- Скидки и промокоды 
- Софт и приложения 
- Спорт 
- Технологии 
- Транспорт 
- Финансы и инвестиции 
- Цитаты 
- Шок-контент 
- Эзотерика 
- Экономика 
- Юмор и развлечения 
- ‍ Красота и здоровье 
- IT 
- Авто 
- Адыгея 
- Альметьевск 
- Аниме 
- Белореченск 
- Бизнес 
- Бугульма 
- Вербилки 
- Владивосток 
- Владикавказ 
- Владимир 
- Волгоград 
- Воронеж 
- Городские 
- Дальний Восток 
- Екатеринбург 
- Зеленодольск 
- Игры 
- Иркутск 
- Ишимбай 
- Йошкар-Ола 
- Казань 
- Калининград 
- Камчатка 
- Кино и сериалы 
- Ковров 
- Краснодар 
- Краснокаменск 
- Красноярск 
- Криптовалюта 
- Крым 
- Кузбасс 
- Кукмор 
- Лениногорск 
- Майкоп 
- Мариуполь 
- Маркетплейсы 
- Москва 
- Музыка 
- Муром 
- Набережные Челны 
- Наука 
- Нижнекамск 
- Нижний Новгород 
- Новосибирск 
- Новости 
- Образование 
- Общение 
- Общество 
- Омск 
- Пермь 
- Полярный 
- Псков 
- Работа 
- Ростов-на-Дону 
- Салават 
- Самара 
- Санкт-Петербург 
- Саратов 
- Симферополь 
- Снежногорск 
- Сочи 
- Спорт 
- Стерлитамак 
- Сургут 
- Тверь 
- Томск 
- Ульяновск 
- Уфа 
- Хобби 
- Чебоксары 
- Челябинск 
- Чистополь 
- Юмор 
- Ясиноватая 
- Аутентификация 
- Банкинг 
- Государственные услуги 
- Здоровье и благополучие 
- Игры 
- ИИ Ассистенты 
- Инструменты для бизнеса 
- Инструменты для разработчиков 
- Модерация чатов 
- Образование 
- Опросы и розыгрыши 
- Поддержка 
- Путешествия 
- Развлечения 
- Родительство 
- Социальные сети 
- Стикеры и кастомизация 
- Чат-бот 
- Категории пока не созданы
- Описание 
- Краткое описание поможет пользователям найти ваш ресурс
+ Интерьер и строительство в MAX
+ 231 канал 
+ Все каналы 
+ Региональное 10545 
+ Новости и СМИ 7681 
+ Образование 6586 
+ Политика 3523 
+ Семья и дети 3488 
+ Экономика 1316 
+ Авторские каналы 1243 
+ Блоги 1146 
+ Саморазвитие и мотивация 754 
+ Искусство 739 
+ Карьера 676 
+ Здоровье и Фитнес 639 
+ Бизнес и стартапы 638 
+ Право 597 
+ Познавательное 545 
+ Путешествия 529 
+ Технологии 513 
+ Видео и фильмы 512 
+ Еда и кулинария 510 
+ Спорт 466 
+ Психология 382 
+ Картинки и фото 366 
+ Медицина 365 
+ Юмор и развлечения 364 
+ Рецепты 343 
+ Природа 308 
+ Мода и красота 298 
+ Дизайн 291 
+ История 286 
+ Рукоделие 263 
+ Курсы и гайды 260 
+ Интерьер и строительство 231 
+ Авто 229 
+ Музыка 222 
+ Маркетплейсы и покупки 219 
+ Финансы и инвестиции 216 
+ Транспорт 198 
+ Садоводство и дача 174 
+ Военное и оборона 155 
+ Кино и сериалы 142 
+ Скидки и промокоды 138 
+ Животные и питомцы 138 
+ Недвижимость 135 
+ DIY и ремонт 128 
+ Книги 116 
+ Наука 112 
+ Мемы 99 
+ Религия 97 
+ Маркетинг, PR, реклама 90 
+ Эзотерика 82 
+ Шок-контент 79 
+ Нейросети и ИИ 68 
+ Цитаты 67 
+ Охота и рыбалка 66 
+ Игры 59 
+ Авиация и космос 51 
+ Заработок и фриланс 50 
+ Софт и приложения 43 
+ Бухгалтерия и налоги 42 
+ Лингвистика 40 
+ Продажи 28 
+ Аниме 23 
+ Подкасты 18 
+ Криптовалюты 12 
+ Взрослый контент 18+ 9 
+ Другое 8 
+ Инстаграм 5 
+ Telegram 3 
+ gorodskie 1 
+ moskva 0 
+ Показать ещё 62 
+ Свернуть 
+ Сортировка: 
+ Больше подписчиков 
+ Меньше подписчиков 
+ По приросту 
+ Сначала новые 
+ Сначала старые 
+ Размер: 
+ Любой 
+ 🌱 Начинающие (до 1K) 
+ 📢 Маленькие (1K-10K) 
+ 🚀 Средние (10K-100K) 
+ ⭐ Большие (100K-500K) 
+ 👑 Гиганты (500K+) 
+ Официальные 
+ Бюджетный стол 
+ @interero_remont_dizain 
+ DIY и ремонт 
+ Бюджетный ремонт и дизайн интерьера: советы по отделке, меблировке и декору квартиры экономно. Идеи для красивого дома без… 
+ 62.3K 
+ 641 
+ публикация 
+ Дачный рай 
+ @remont_decor_interero 
+ DIY и ремонт 
+ Идеи для дачи, сада и загородного дома. Советы по озеленению, благоустройству участка, выращиванию растений и созданию уютного пространства… 
+ 46.2K 
+ 583 
+ публикации 
+ Моя квартира 
+ @mykvrt 
+ Дизайн 
+ Дизайн интерьера, ремонт квартиры, обустройство жилья. Идеи оформления, советы по планировке и декору для вашего дома. 
+ 43.2K 
+ 867 
+ публикаций 
+ Как ухаживать за цветами дома 
+ @club225842739 
+ Интерьер и строительство 
+ Уход за комнатными цветами: советы по поливу, освещению, удобрению и размножению растений. Практические рекомендации для начинающих и опытных… 
+ 32.3K 
+ 816 
+ публикаций 
+ Семейный Уют: Жизнь Домашней Хозяйки 
+ @family_home_wife 
+ Блоги 
+ Советы домашней хозяйки: уют в доме, организация быта, семейный комфорт. Идеи для дома, хозяйства и семейной жизни 
+ 29.1K 
+ 58 
+ публикаций 
+ Катя Spottykit | о жизни и растениях 
+ @spottykit 
+ Блоги 
+ Катя Spottykit рассказывает о жизни, уходе за растениями, выращивании цветов и озеленении дома. Советы по садоводству и растениеводству. 
+ 28.9K 
+ 224 
+ публикации 
+ Моя дача. Огород и цветы | Строительство, баня, дом, садоводство, дизайн, растения, гортензия, фиалка, рассада, теплица, земля, компост, председатель, дети, бабушка, дедушка, пенсионеры, чат, телефон 
+ @dacha_i_cveti 
+ Интерьер и строительство 
+ Садоводство, огородничество, выращивание цветов и овощей. Советы по строительству дома, бани, теплицы. Дизайн участка и уход за растениями… 
+ 27.5K 
+ 554 
+ публикации 
+ ДАЧА САД ОГОРОД ПОЛЕЗНЫЕ СОВЕТЫ ЛАЙФХАКИ ИДЕИ БЛАГОУСТРОЙСТВО СВОИМИ РУКАМИ ЛАНДШАФТНЫЙ ДИЗАЙН СТРОИТЕЛЬСТВО ДАЧНЫЙ УЧАСТОК 6 СОТОК ГРЯДКИ ТЕПЛИЦА ОЗЕЛЕНЕНИЕ БАНЯ ЦВЕТОВОДСТВО ДОМАШНИЕ РАСТЕНИЯ ЦВЕТЫ 
+ @sdnyomrozhdeniya 
+ DIY и ремонт 
+ Дача, сад и огород: советы по выращиванию, ландшафтному дизайну, благоустройству участка, теплицам, цветоводству и озеленению своими руками 
+ 26.2K 
+ 704 
+ публикации 
+ Цветочница | Комнатные Растения Цветы Дача 
+ @vjazanye_sumki 
+ Дизайн 
+ Комнатные растения, цветы, уход за цветами, садоводство, дача. Советы по выращиванию и уходу за растениями в доме и… 
+ 24.3K 
+ 955 
+ публикаций 
+ Дизайн и Ремонт Квартира Интерьер Проект Стиль Перепланировка Смета Визуализация 3D-проект Студия дизайна Бригада Материалы Современный Недорогой Элитный Эстетика Функциональность 
+ @kvartira_interero_stroitelstvo 
+ DIY и ремонт 
+ Дизайн интерьера квартир: проекты, 3D-визуализация, ремонт, материалы, смета. Современный, недорогой и элитный стиль. Студия дизайна и бригада. 
+ 22.5K 
+ 233 
+ публикации 
+ НИУ МГСУ — Главный строительный 
+ @id7716103391_biz 
+ Интерьер и строительство 
+ НИУ МГСУ — официальный канал Московского государственного строительного университета. Новости, события, достижения в строительстве и архитектуре. 
+ 19.7K 
+ 386 
+ публикаций 
+ Мама Жена Хозяйка | Женский журнал 
+ @zenzurn 
+ Еда и кулинария 
+ Женский журнал о домашнем хозяйстве, кулинарии, моде, красоте и семейной жизни. Советы для мам, жён и хозяек по… 
+ 15.9K 
+ 1.9K 
+ публикаций 
+ Irina_andreeva_sad 
+ @irina_andreeva_sad 
+ Интерьер и строительство 
+ Садоводство и дача: советы по выращиванию растений, уход за садом, ландшафтный дизайн, огородничество и цветоводство 
+ 15.7K 
+ 256 
+ публикаций 
+ Мастер 
+ @mactercmog 
+ DIY и ремонт 
+ Канал о мастерстве, ремонте и DIY проектах. Советы по обслуживанию, самостоятельному ремонту и созданию вещей своими руками для… 
+ 12.6K 
+ 627 
+ публикаций 
+ Уют по крупицам 
+ @dom_krasota_ksu 
+ Дизайн 
+ Дизайн интерьера, уют дома, декор и обустройство. Идеи для создания комфортного пространства, советы по оформлению жилья 
+ 11.7K 
+ 622 
+ публикации 
+ Бюджетный стол 
+ DIY и ремонт
+ 62.3K
+ подписчиков
+ Подробнее 
+ Дачный рай 
+ DIY и ремонт
+ 46.2K
+ подписчиков
+ Подробнее 
+ Моя квартира 
+ Дизайн
+ 43.2K
+ подписчиков
+ Подробнее 
+ Как ухаживать за цветами дома 
+ Интерьер и строительство
+ 32.3K
+ подписчиков
+ Подробнее 
+ Семейный Уют: Жизнь Домашней Хозяйки 
+ Блоги
+ 29.1K
+ подписчиков
+ Подробнее 
+ Катя Spottykit | о жизни и растениях 
+ Блоги
+ 28.9K
+ подписчиков
+ Подробнее 
+ Моя дача. Огород и цветы | Строительство, баня, дом, садоводство, дизайн, растения, гортензия, фиалка, рассада, теплица, земля, компост, председатель, дети, бабушка, дедушка, пенсионеры, чат, телефон 
+ Интерьер и строительство
+ 27.5K
+ подписчиков
+ Подробнее 
+ ДАЧА САД ОГОРОД ПОЛЕЗНЫЕ СОВЕТЫ ЛАЙФХАКИ ИДЕИ БЛАГОУСТРОЙСТВО СВОИМИ РУКАМИ ЛАНДШАФТНЫЙ ДИЗАЙН СТРОИТЕЛЬСТВО ДАЧНЫЙ УЧАСТОК 6 СОТОК ГРЯДКИ ТЕПЛИЦА ОЗЕЛЕНЕНИЕ БАНЯ ЦВЕТОВОДСТВО ДОМАШНИЕ РАСТЕНИЯ ЦВЕТЫ 
+ DIY и ремонт
+ 26.2K
+ подписчиков
+ Подробнее 
+ Цветочница | Комнатные Растения Цветы Дача 
+ Дизайн
+ 24.3K
+ подписчиков
+ Подробнее 
+ Дизайн и Ремонт Квартира Интерьер Проект Стиль Перепланировка Смета Визуализация 3D-проект Студия дизайна Бригада Материалы Современный Недорогой Элитный Эстетика Функциональность 
+ DIY и ремонт
+ 22.5K
+ подписчиков
+ Подробнее 
+ НИУ МГСУ — Главный строительный 
+ Интерьер и строительство
+ 19.7K
+ подписчиков
+ Подробнее 
+ Мама Жена Хозяйка | Женский журнал 
+ Еда и кулинария
+ 15.9K
+ подписчиков
+ Подробнее 
+ Irina_andreeva_sad 
+ Интерьер и строительство
+ 15.7K
+ подписчиков
+ Подробнее 
+ Мастер 
+ DIY и ремонт
+ 12.6K
+ подписчиков
+ Подробнее 
+ Уют по крупицам 
+ Дизайн
+ 11.7K
+ подписчиков
+ Подробнее 
+ 1 
+ 2 
  3 
- Ваши контакты 
- Email для уведомлений 
- Мы сообщим вам о результате модерации
- Я соглашаюсь с правилами размещения и политикой конфиденциальности 
- Отправляя заявку, вы соглашаетесь с тем, что администрация сайта оставляет за собой право отклонить размещение без объяснения причин, а также отредактировать название, описание и категорию ресурса по своему усмотрению.
- Отправить на модерацию 
- Быстро
- Модерация до 24 часов
- Аудитория
- Тысячи посетителей в день
- Рост
- Увеличьте свою аудиторию
- Бесплатно
- Без скрытых платежей
+ ... 
+ 16 
  M 
  Всё про MAX — справочник каналов, чатов, ботов и стикеров мессенджера MAX. Открывайте новый контент и делитесь своими проектами. 
  Каталог
@@ -270,13 +342,95 @@ https://vsepromax.com/
 https://vsepromax.com/about/
 https://vsepromax.com/add/
 https://vsepromax.com/bots/
+https://vsepromax.com/channel/byudzhetnyy-stol/
+https://vsepromax.com/channel/dacha-sad-ogorod-poleznye-sovety-layfhaki-idei-blagoustroystvo-svoimi-rukami-landshaftnyy-dizayn-stroitelstvo-dachnyy-uchastok-6-sotok-gryadki-teplitsa-ozelenenie-banya-tsvetovodstvo-domashnie-rasteni/
+https://vsepromax.com/channel/dachnyy-ray/
+https://vsepromax.com/channel/dizayn-i-remont-kvartira-interer-proekt-stil-pereplanirovka-smeta-vizualizatsiya-3d-proekt-studiya-dizayna-brigada-materialy-sovremennyy-nedorogoy-elitnyy-estetika-funktsionalnost/
+https://vsepromax.com/channel/irina_andreeva_sad/
+https://vsepromax.com/channel/kak-uhazhivat-za-tsvetami-doma/
+https://vsepromax.com/channel/katya-spottykit-o-zhizni-i-rasteniyah/
+https://vsepromax.com/channel/mama-zhena-hozyayka-zhenskiy-zhurnal/
+https://vsepromax.com/channel/master/
+https://vsepromax.com/channel/moya-dacha-ogorod-i-tsvety-stroitelstvo-banya-dom-sadovodstvo-dizayn-rasteniya-gortenziya-fialka-rassada-teplitsa-zemlya-kompost-predsedatel-deti-babushka-dedushka-pensionery-chat-telefon/
+https://vsepromax.com/channel/moya-kvartira/
+https://vsepromax.com/channel/niu-mgsu-glavnyy-stroitelnyy/
+https://vsepromax.com/channel/semeynyy-uyut-zhizn-domashney-hozyayki/
+https://vsepromax.com/channel/tsvetochnitsa-komnatnye-rasteniya-tsvety-dacha/
+https://vsepromax.com/channel/uyut-po-krupitsam/
 https://vsepromax.com/channels/
+https://vsepromax.com/channels/anime/
+https://vsepromax.com/channels/aviatsiya-i-kosmos/
+https://vsepromax.com/channels/avto/
+https://vsepromax.com/channels/avtorskie-kanaly/
+https://vsepromax.com/channels/biznes-i-startapy/
+https://vsepromax.com/channels/blogi/
+https://vsepromax.com/channels/buhgalteriya-i-nalogi/
+https://vsepromax.com/channels/diy-i-remont/
+https://vsepromax.com/channels/dizayn/
+https://vsepromax.com/channels/drugoe/
+https://vsepromax.com/channels/eda-i-kulinariya/
 https://vsepromax.com/channels/ekonomika/
+https://vsepromax.com/channels/ezoterika/
+https://vsepromax.com/channels/finansy-i-investitsii/
+https://vsepromax.com/channels/gorodskie/
+https://vsepromax.com/channels/igry/
+https://vsepromax.com/channels/instagram/
+https://vsepromax.com/channels/interer-i-stroitelstvo/
+https://vsepromax.com/channels/interer-i-stroitelstvo/page/16/
+https://vsepromax.com/channels/interer-i-stroitelstvo/page/2/
+https://vsepromax.com/channels/interer-i-stroitelstvo/page/3/
+https://vsepromax.com/channels/iskusstvo/
+https://vsepromax.com/channels/istoriya/
+https://vsepromax.com/channels/karera/
+https://vsepromax.com/channels/kartinki-i-foto/
+https://vsepromax.com/channels/kino-i-serialy/
+https://vsepromax.com/channels/knigi/
+https://vsepromax.com/channels/kriptovalyuty/
+https://vsepromax.com/channels/kursy-i-gaydy/
+https://vsepromax.com/channels/lingvistika/
+https://vsepromax.com/channels/marketing-pr-reklama/
+https://vsepromax.com/channels/marketpleysy-i-pokupki/
+https://vsepromax.com/channels/meditsina/
+https://vsepromax.com/channels/memy/
+https://vsepromax.com/channels/moda-i-krasota/
+https://vsepromax.com/channels/moskva/
+https://vsepromax.com/channels/muzyka/
+https://vsepromax.com/channels/nauka/
+https://vsepromax.com/channels/nedvizhimost/
+https://vsepromax.com/channels/neyroseti-i-ii/
 https://vsepromax.com/channels/novosti-i-smi/
 https://vsepromax.com/channels/obrazovanie/
+https://vsepromax.com/channels/ohota-i-rybalka/
+https://vsepromax.com/channels/podkasty/
 https://vsepromax.com/channels/politika/
+https://vsepromax.com/channels/poznavatelnoe/
+https://vsepromax.com/channels/pravo/
+https://vsepromax.com/channels/priroda/
+https://vsepromax.com/channels/prodazhi/
+https://vsepromax.com/channels/psihologiya/
+https://vsepromax.com/channels/puteshestviya/
 https://vsepromax.com/channels/regionalnoe/
+https://vsepromax.com/channels/religiya/
+https://vsepromax.com/channels/retsepty/
+https://vsepromax.com/channels/rukodelie/
+https://vsepromax.com/channels/sadovodstvo-i-dacha/
+https://vsepromax.com/channels/samorazvitie-i-motivatsiya/
 https://vsepromax.com/channels/semya-i-deti/
+https://vsepromax.com/channels/shok-kontent/
+https://vsepromax.com/channels/skidki-i-promokody/
+https://vsepromax.com/channels/soft-i-prilozheniya/
+https://vsepromax.com/channels/sport/
+https://vsepromax.com/channels/tehnologii/
+https://vsepromax.com/channels/telegram/
+https://vsepromax.com/channels/transport/
+https://vsepromax.com/channels/tsitaty/
+https://vsepromax.com/channels/video-i-filmy/
+https://vsepromax.com/channels/voennoe-i-oborona/
+https://vsepromax.com/channels/vzroslyy-kontent-18/
+https://vsepromax.com/channels/yumor-i-razvlecheniya/
+https://vsepromax.com/channels/zarabotok-i-frilans/
+https://vsepromax.com/channels/zdorove-i-fitnes/
+https://vsepromax.com/channels/zhivotnye-i-pitomtsy/
 https://vsepromax.com/chats/
 https://vsepromax.com/contacts/
 https://vsepromax.com/download/
