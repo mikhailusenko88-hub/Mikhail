@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-07 слот 1: переписка №3 uz_oyi_seul https://youtube.com/shorts/TK4_DNl_iys, за 46 с
+ВЫЛОЖЕНО 2026-12-07 слот 2: переписка №4 uz_guruh_tort https://youtube.com/shorts/wfzNAMPRWmw, за 42 с
 
 {
- "title": "Oyijon: «Uyga kel, osh qildim» 😂 Yozishma · Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Bolam, ovqatlandingmi?\n— Ha, oyi\n— Nima yeding?\n— Ramen 🙂\n— Bu ovqat emas\n— Uyga kel, osh qilib qoʻydim 😍\n— Oyi, men Seulda ishlayman 😅\n— Samolyotda 7 soat. Osh sovib ulgurmaydi 🙂\n\nПереписка (перевод):\n— Сынок, ты поел?\n— Да, мам\n— Что ел?\n— Рамен 🙂\n— Это не еда\n— Приезжай домой, я плов сделала 😍\n— Мам, я в Сеуле работаю 😅\n— Самолётом 7 часов. Плов остыть не успеет 🙂\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\nObuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhi: «Tortni kim yedi?» 😂 Yozishma · Семейный чат #shorts",
+ "description": "Oila guruhi 🙂\n\nOyim: Muzlatgichdagi tortni kim yedi? 😠\nAkam: Men emas\nSinglim: Men ham emas\nMen: Men kun boʻyi ishdaman\nDadam: Mushuk yegandir 🤔\nOyim: Bizda mushuk yoʻq\nDadam: Endi bor 😅\n\nПереписка (перевод):\nМама: — Кто съел торт из холодильника? 😠\nБрат: — Не я\nСестрёнка: — И не я\nЯ: — Я весь день на работе\nПапа: — Наверное, кошка 🤔\nМама: — У нас нет кошки\nПапа: — Теперь есть 😅\n\nOʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\nObuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-11:35:31 режим publish, событие workflow_dispatch
-11:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-11:35:44 комментарии: роликов просмотрено: 15, комментариев: 1
-11:35:44 комментариев новых: 1, просьб: 0
-11:35:47   переписка uz_oyi_seul: 8 сообщений, ролик 20.7 с
-11:36:15 переписка uz_oyi_seul отрендерена за 31 с
-11:36:15 переписка №3: uz_oyi_seul (chat/uz_oyi_seul.mp4, 5.0 МБ)
-11:36:17 YouTube: https://youtube.com/shorts/TK4_DNl_iys
-11:36:18 в плейлисте
-11:36:18 статус: public uploaded
+16:02:55 режим publish, событие workflow_dispatch
+16:02:55 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:03:07 комментарии: роликов просмотрено: 15, комментариев: 2
+16:03:07 комментариев новых: 1, просьб: 0
+16:03:10   переписка uz_guruh_tort: 7 сообщений, ролик 17.6 с
+16:03:34 переписка uz_guruh_tort отрендерена за 27 с
+16:03:34 переписка №4: uz_guruh_tort (chat/uz_guruh_tort.mp4, 5.1 МБ)
+16:03:36 YouTube: https://youtube.com/shorts/wfzNAMPRWmw
+16:03:37 в плейлисте
+16:03:37 статус: public uploaded
