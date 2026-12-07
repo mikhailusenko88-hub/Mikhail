@@ -1946,13 +1946,24 @@
    "link": "https://youtube.com/shorts/16Wxrb6FwUA",
    "title": "Xotinim: «Non olib kel» 😂 Yozishma · Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 1,
+   "league": "chat",
+   "no": 3,
+   "final": false,
+   "link": "https://youtube.com/shorts/TK4_DNl_iys",
+   "title": "Oyijon: «Uyga kel, osh qildim» 😂 Yozishma · Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
   "UgwixsBTAlCJfIcyTtB4AaABAg",
   "UgyIG1kkFYVTcXMKhcZ4AaABAg",
   "Ugzd-vs69BoVu_HR_Xd4AaABAg",
-  "UgxjR9BPQ2NcmWwWWRl4AaABAg"
+  "UgxjR9BPQ2NcmWwWWRl4AaABAg",
+  "UgxZgPrwztxaosWEtFR4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2636,6 +2647,7 @@
  },
  "chat_done": [
   "uz_oyi",
-  "uz_xotin"
+  "uz_xotin",
+  "uz_oyi_seul"
  ]
 }

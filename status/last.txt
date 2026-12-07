@@ -1,4 +1,4 @@
-ТЕСТ ОК: переписка №3 uz_oyi_seul готова (не выложена)
+ВЫЛОЖЕНО 2026-12-07 слот 1: переписка №3 uz_oyi_seul https://youtube.com/shorts/TK4_DNl_iys, за 46 с
 
 {
  "title": "Oyijon: «Uyga kel, osh qildim» 😂 Yozishma · Переписка с мамой #shorts",
@@ -19,7 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-23:27:30 режим test, событие push
-23:27:32   переписка uz_oyi_seul: 8 сообщений, ролик 20.7 с
-23:27:56 переписка uz_oyi_seul отрендерена за 26 с
-23:27:56 переписка №3: uz_oyi_seul (chat/uz_oyi_seul.mp4, 5.0 МБ)
+11:35:31 режим publish, событие workflow_dispatch
+11:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:44 комментарии: роликов просмотрено: 15, комментариев: 1
+11:35:44 комментариев новых: 1, просьб: 0
+11:35:47   переписка uz_oyi_seul: 8 сообщений, ролик 20.7 с
+11:36:15 переписка uz_oyi_seul отрендерена за 31 с
+11:36:15 переписка №3: uz_oyi_seul (chat/uz_oyi_seul.mp4, 5.0 МБ)
+11:36:17 YouTube: https://youtube.com/shorts/TK4_DNl_iys
+11:36:18 в плейлисте
+11:36:18 статус: public uploaded
