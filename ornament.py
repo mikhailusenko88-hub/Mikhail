@@ -335,12 +335,19 @@ if SEQ:
     _f0 = int(A.get("fimp0", "21"))
     SEQ_FIMP = [int(round(_f0 + b * 60 / _bpm * 30)) for b in _beats]
     # шар после короткой ноты (восьмая «the» → «way») падает с большей высоты: иначе встаёт на место, пока прошлый ещё прямо под ним
-    SEQ_H = [float(A.get("hd2", "0.6")) if i and _beats[i] - _beats[i - 1] < 1 else H0 for i in range(len(_beats))]
+    # colxy=x0,y0,x1,y1,… — шары по очереди падают в несколько «колонок» (быстрые ноты): соседняя нота — в соседнюю колонку,
+    # тогда выше поднимать только тот шар, у которого прошлый в ЕГО колонке упал меньше hdgap долей назад
+    _cxy = [float(v) for v in A["colxy"].split(",")] if "colxy" in A else None
+    _nc = len(_cxy) // 2 if _cxy else 1
+    _hg = float(A.get("hdgap", "1"))
+    SEQ_H = [float(A.get("hd2", "0.6")) if i >= _nc and _beats[i] - _beats[i - _nc] < _hg else H0 for i in range(len(_beats))]
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
     _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
     SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
     _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
     SEQ_XY = [(0.0, 0.0)] + [(float(_rj.uniform(-1, 1)) * float(A.get("jx", "0.025")), float(_rj.uniform(-1, 1)) * float(A.get("jy", "0.02"))) for _ in range(len(_beats) - 1)]
+    if _cxy:
+        SEQ_XY = [(_cxy[2 * (i % _nc)] + (dx if i else 0.0), _cxy[2 * (i % _nc) + 1] + (dy if i else 0.0)) for i, (dx, dy) in enumerate(SEQ_XY)]
     print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, "высоты:", SEQ_H, flush=True)
 SHRINK = float(A.get("shrink", "0.998"))         # осколки чуть сжаты к своему центру (0,985 — видна сетка трещин)
 ORN_COL = {

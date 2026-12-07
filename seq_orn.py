@@ -129,7 +129,7 @@ def tine(m, vel, ring=0.9):
     return vel * np.stack([s, s], 1)
 
 
-MEL = [76, 76, 76, 76, 76, 76, 76, 79, 72, 74, 76]              # E E E | E E E | E G C D | E
+MEL = [int(v) for v in KV.get("mel", "76,76,76,76,76,76,76,79,72,74,76").split(",")]   # по умолчанию E E E | E E E | E G C. D | E
 for k, fi in enumerate(FIMP):
     t_imp = (fi - S) / FPS
     if t_imp < 0:
@@ -150,8 +150,8 @@ BEATS = [float(v) for v in KV.get("beats", "0,1,2,4,5,6,8,9,10,11.5,12").split("
 k_, b_ = np.polyfit(BEATS, FIMP, 1)                             # ровная сетка нот, ближайшая ко всем касаниям (шары падают на кучу — касание раньше)
 print("ноты против касаний, кадры:", [round(b_ + k_ * bt - fi, 2) for bt, fi in zip(BEATS, FIMP)])
 st = (b_ - S) / FPS
-land = (b_ + 12 * k_ - S) / FPS
-subprocess.run(["python3", os.path.join(HERE, "music_xmas.py"), mus_p, f"{T_REW0 + 0.9:.3f}", f"{land:.4f}", f"{st:.4f}"], check=True)
+land = (b_ + BEATS[-1] * k_ - S) / FPS
+subprocess.run(["python3", os.path.join(HERE, KV.get("music", "music_xmas.py")), mus_p, f"{T_REW0 + 0.9:.3f}", f"{land:.4f}", f"{st:.4f}"], check=True)
 mf = read(mus_p)
 MUS[:min(n, len(mf))] += mf[:n]
 # лёгкий зал на обратном ходе (вперёд зал уже есть у шкатулки)
