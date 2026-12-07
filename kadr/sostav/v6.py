@@ -228,6 +228,28 @@ elif N == '50':   # «двое»: яркое синее зимнее небо, �
     items = [dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.23, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.87, bottom=.84, h=.52, dx=.04, dy=.04, minh=.84, rot=-2)]
     order = ['OBJ', 'Рон', 'Филя']; SPX = (CX, CY - .06); rim = (255, 214, 160); rk = .55
+elif N == '51':   # «находка»: синяя зимняя ночь, большая луна, снег светится серебром; Филя крупно слева смеётся (белый — его видно и ночью), Рон справа у горящего фонарика показывает на светлый снег
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 51', ['ПОЧЕМУ НОЧЬЮ', 'НА СНЕГУ СВЕТЛО?!'], float(os.environ.get('V6_MW', .58)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_night', zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.4)
+    sky(cv, [(6, 12, 58), (14, 28, 100), (28, 54, 150), (60, 92, 196), (120, 150, 232)], h0=.58, a0=255, stars=120, seed=51)
+    MX, MY, MR = float(os.environ.get('V6_MX', .50)), .17, .095   # полная луна
+    glow(cv, MX, MY, .34, col=(200, 220, 255), a=150); glow(cv, MX, MY, .16, col=(250, 248, 225), a=210)
+    L = A.layer(); d = ImageDraw.Draw(L); r = MR * BH; d.ellipse([MX * BW - r, MY * BH - r, MX * BW + r, MY * BH + r], fill=(255, 246, 205, 255))
+    for (u, v, q) in ((-.3, -.2, .22), (.28, .12, .16), (-.05, .38, .12)): rr = q * r; d.ellipse([MX * BW + u * r - rr, MY * BH + v * r - rr, MX * BW + u * r + rr, MY * BH + v * r + rr], fill=(238, 228, 192, 255))
+    cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег светится от луны: серебристо-голубой, ярче к низу
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(205, 226, 255, int(60 + 70 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    glow(cv, .50, .80, .42, col=(226, 240, 255), a=130)
+    LX, LY = .70, .56; glow(cv, LX, LY, .20, col=(255, 210, 130), a=210); glow(cv, LX, LY, .09, col=(255, 246, 210), a=220)
+    LAN = next((os.path.join(el, f) for f in ('v_lantern_GLAVNOE.png', 'v_lantern.png', 'v_magnifier.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, LAN, .30, LX, .70, rot=-8, bri=1.12, sat=1.25)
+    G = A.layer(); d = ImageDraw.Draw(G)   # фонарик горит: тёплый свет в стекле поверх вещи
+    for (rr, a) in ((.075, 70), (.05, 120), (.03, 190), (.016, 240)): d.ellipse([(LX - rr * .8) * BW, (.565 - rr) * BH, (LX + rr * .8) * BW, (.565 + rr) * BH], fill=(255, 226, 150, a))
+    obj.alpha_composite(G.filter(ImageFilter.GaussianBlur(6 * S)))
+    items = [dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.22, bottom=1.05, h=.90, dx=.04, dy=.03, minh=.86, rot=2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.86, bottom=.88, h=.54, dx=.04, dy=.04, minh=.84, rot=-2)]
+    order = ['OBJ', 'Рон', 'Филя']; SPX = (MX, MY); rim = (214, 230, 255); rk = .6
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
