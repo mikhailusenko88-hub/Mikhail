@@ -221,6 +221,11 @@ def main():
     NATREF = G.get("natref", {}).get(LANG, {}) if MODE != "merge" else {}
     _nw = lambda x: len(x.split()) if " " in x.strip() else len(x) // 4     # японский пишется без пробелов: ~4 знака на слово
     natspec = {}
+    # 08.12.2026 (ночная проба id): набор голоса может нести natref_prompt — героев, у которых родной образец читает
+    # Chatterbox-индонезийский с образцом-подсказкой, заранее сдвинутым Praat к высоте и формантам героя (один сдвиг, дальше голос
+    # пересинтезирует нейросеть), а не сдвигом Praat готовых фраз. У id Рон, Филя и Пик по высоте в 2–3 раза дальше от голоса
+    # модели, чем Барсик и Топа, и звучат на 0,5–1 UTMOS хуже. Сами реплики — как раньше, с обычным образцом модели.
+    NPROMPT = set(G["src"].get(LANG, {}).get("natref_prompt") or [])
     for name, (voice, F) in NATREF.items():
         if name not in refs:
             continue
@@ -229,12 +234,23 @@ def main():
         mine = [ln for ln in L["lines"] if ln["name"] == name and not ln["vocal"] and _nw(T.get(str(ln["i"])) or "") >= 3][:4]
         if not mine:
             continue
+        nspec = spec0
+        if name in NPROMPT and spec0.get("engine") == "cbx_id":
+            from huggingface_hub import hf_hub_download
+            pr = D.change(D.load(hf_hub_download("grandhigh/Chatterbox-TTS-Indonesian", "example1.wav")), f0=f0s[name], F=F)
+            pp = os.path.join(OUT, f"natprompt_{G['slug'].get(name, name)}.wav")
+            D.save(pr, pp)
+            nspec = dict(spec0, ref=pp)
+            D.log(f"родной образец {name}: подсказка модели сдвинута к {f0s[name]} Гц (F {F}), вышло {D.measure(pr)['f0']} Гц")
         pcs = []
         for ln in mine:
-            s2 = D.trim(D.source(T[str(ln["i"])], spec0))
-            pcs += [D.trim(D.change(s2, f0=f0s[name], F=F)), D.silence(0.3)]
+            s2 = D.trim(D.source(T[str(ln["i"])], nspec))
+            s2 = D.change(s2, f0=f0s[name], F=F) if nspec is spec0 else D.match_pitch(s2, f0s[name], 1.5)[0]
+            pcs += [D.trim(s2), D.silence(0.3)]
         p = os.path.join(OUT, f"natref_{G['slug'].get(name, name)}.wav")
         D.save(np.concatenate(pcs), p)
+        if nspec is not spec0:
+            D.log(f"родной образец {name} (через подсказку): {D.measure(np.concatenate(pcs))['f0']} Гц")
         refs[name] = p
         natspec[name] = spec0
     if natspec:
