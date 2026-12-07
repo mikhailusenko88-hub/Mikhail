@@ -1,0 +1,124 @@
+# Дубляж 51b → id
+
+Реплик 112, озвучено 112, понято в среднем 91.0%; плохо понятых 16: [4, 11, 12, 58, 69, 71, 81, 83, 85, 146, 153, 156, 157, 165, 166, 175]; ускорено больше ×1,15: [113, 165]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 119.3 мин.
+
+Дублей на реплику: 3; естественность выбранных (UTMOS): 3.23. Подъём вопросов +3.0 пт: [4, 11, 71, 92, 127, 143, 146, 153, 154, 155, 157, 165].
+
+Уверенность распознавателя, что это id (акцент — ниже; родной голос ≈ 0,9): **0.87**; по героям {'Барсик': 0.7, 'Пик': 0.94, 'Рон': 0.88, 'Топа': 0.96, 'Филя': 0.85}; родной образец героя (natref): ['Барсик', 'Пик', 'Рон', 'Топа', 'Филя'].
+
+Темп: по-русски 4.7 слог/с, здесь 4.8 слог/с; реплика длиннее русской в 1.05 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [141, 156].
+
+| № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | Рон | Ой! Ночь, темно! Где мой фонарик? | Aduh, gelap! Mana sénterku? | 75.0 | 1 | 0.9 | 1.0 | 2.72 (2.92) | Aduh, kelap! Mana senterku? |
+| 5 | Барсик | Рон, фонарик не нужен! Смотри вокруг! | Ron, tak perlu sénter! Lihat sekeliling! | 83.3 | 1 | 1.07 | 1.06 | 2.69 (2.46) | Ron tak perlu center. Lihat sekeliling. |
+| 6 | Рон | Ой! Небо тёмное, а снег светлый! Я вижу Топу и Филю! | Eh! Langit gelap, tapi salju terang! Aku lihat Topa dan Filya! | 90.9 | 1 | 1.0 | 1.0 | 3.97 (4.45) | Eh, langit gelap, tapi salju terang, aku lihat Topa dan Filia. |
+| 7 | Барсик | Почему ночью на снегу светло? Вот это загадка! | Kenapa salju terang saat malam? Ini teka-teki! | 100.0 | 0 | 0.9 | 1.09 | 3.33 (3.11) | Kenapa salju terang saat malam? Ini teka teki. |
+| 8 | Пик | А вы как думаете, ребята? Почему? | Menurut kalian, teman-teman? Kenapa? | 100.0 | 0 | 1.198 | 1.12 | 2.36 (2.13) | Menurut kalian, teman-teman, kenapa? |
+| 9 | Рон | Я знаю! Снег сам светится, как мой фонарик! | Aku tahu! Salju bersinar, seperti sénterku! | 100.0 | 0 | 0.92 | 1.02 | 3.4 (3.17) | Aku tahu salju bersinar seperti senterku. |
+| 10 | Топа | А может, это луна? Смотри́те, луна! Большая, как лампа! | Atau mungkin bulan? Lihat, bulan! Besar seperti lampu! | 100.0 | 0 | 1.0 | 1.0 | 3.59 (4.83) | Atau mungkin bulan, lihat bulan besar seperti lampu. |
+| 11 | Филя | А может, снег — как зеркальце? | Atau salju seperti cermin? | 75.0 | 1 | 1.0 | 1.0 | 1.92 (2.03) | Atau salju seperti Termin, |
+| 12 | Пик | Три догадки! Проверим каждую. Сначала Рона. Филя, возьми снежок. Пойдёмте до́мой! | Tiga tebakan! Pertama punya Ron. Filya, ambil bola salju. Ayo pulang! | 81.8 | 2 | 0.8 | 1.0 | 6.47 (5.19) | Tiga dibakan, pertama punya Ron, Vilia ambil bola salju, ayo pulang. |
+| 13 | Пик | Если снег сам светится, то и до́ма снежок будет сиять. Филя, покажи! | Kalau salju bersinar sendiri, di rumah juga bersinar. Filya, tunjukkan! | 90.0 | 1 | 0.911 | 1.0 | 4.46 (4.34) | Kalau salju bersinar sendiri, di rumah juga bersinar. Filia tunjukkan. |
+| 14 | Филя | Вот он! Белый, холодный. А не сияет! | Ini dia! Putih, dingin. Tapi tak bersinar! | 100.0 | 0 | 0.828 | 1.0 | 2.95 (3.1) | Ini dia putih dingin tapi tak bersinar. |
+| 15 | Пик | Внутри снежка — маленькие льдинки. Ни одной лампочки! | Di dalamnya es kecil-kecil. Tak ada lampu! | 100.0 | 0 | 0.88 | 1.0 | 3.09 (3.26) | di dalamnya es kecil-kecil tak ada lampu |
+| 16 | Рон | Ни одной? А у моего фонарика внутри лампочка и батарейка! | Tak ada? Di sénterku ada lampu dan baterai! | 100.0 | 0 | 0.9 | 1.0 | 3.45 (3.96) | Tak ada, di senterku ada lampu dan baterai. |
+| 17 | Филя | Ой! Снежок растаял! В лапах одна водичка! | Aduh! Meleleh! Cuma air di tanganku! | 100.0 | 0 | 0.9 | 1.1 | 3.18 (2.97) | Aduh, meleleh cuma air di tanganku. |
+| 21 | Пик | Значит, снег сам не светится. Он просто белый. Снег — это замёрзшая вода. | Jadi salju tak bersinar sendiri. Cuma putih. Salju itu air beku. | 90.9 | 1 | 0.88 | 1.01 | 4.83 (4.58) | Jadi salju tak tersinap sendiri, cuma putih, salju itu air beku. |
+| 22 | Барсик | А белый он, потому что в нём много-много льдинок. Помните? Мы это уже́ узнали! | Putihnya karena ada banyak sekali es kecil. Ingat? Kita sudah belajar! | 100.0 | 0 | 0.828 | 1.0 | 4.78 (4.92) | Putihnya karena ada banyak sekali es kecil. Ingat, kita sudah belajar. |
+| 23 | Пик | Да! А белое отлично отдаёт свет. Сейчас увидите! | Ya! Warna putih pandai memantulkan cahaya. Lihat saja! | 100.0 | 0 | 1.187 | 1.0 | 3.07 (2.95) | Ya, warna putih pandai memantulkan cahaya. Lihat saja. |
+| 24 | Рон | Эх! А я хотел снежный фонарик! | Yah! Aku mau sénter salju! | 100.0 | 0 | 0.846 | 1.0 | 2.2 (2.22) | Yah, aku mau senter salju. |
+| 29 | Топа | Теперь моя догадка. Это луна светит! Как большая лампа на небе! | Sekarang tebakanku. Bulan yang bersinar! Seperti lampu besar di langit! | 100.0 | 0 | 1.0 | 1.0 | 4.62 (4.75) | Sekarang tebakanku, bulan yang bersinar seperti lampu besar di langit. |
+| 30 | Пик | Луна нам помогает. Но сама луна не горит, как лампа. На луну светит со́лнце. | Bulan membantu. Tapi bulan tak menyala seperti lampu. Matahari menyinarinya. | 90.0 | 1 | 1.072 | 1.01 | 4.84 (4.58) | Bulan membantu, tapi bulan tak menyala seperti lambu, matahari menyinarinya. |
+| 31 | Барсик | Со́лнце? Ночью? Оно же спит! | Matahari? Malam? Kan tidur! | 100.0 | 0 | 0.828 | 1.0 | 2.11 (2.89) | Matahari malam kan tidur. |
+| 32 | Пик | Со́лнце не спит. Оно светит с другой стороны Зе́мли. Там сейчас день! | Matahari tak tidur. Di sisi lain Bumi, sekarang siang! | 100.0 | 0 | 0.88 | 1.0 | 4.28 (4.05) | Matahari tak tidur, di sisi lain bumi sekarang siang. |
+| 33 | Пик | А луна, как большое зеркальце, ловит солнечный свет и отдаёт нам. | Bulan seperti cermin besar, memantulkan cahaya matahari ke kita. | 88.9 | 1 | 0.986 | 1.01 | 4.0 (3.76) | Bulan seperti cermin besar memandulkan cahaya matahari ke kita. |
+| 34 | Топа | Значит, луна — это зеркальце на небе! | Jadi bulan itu cermin di langit! | 100.0 | 0 | 0.9 | 1.0 | 2.35 (2.74) | Jadi bulan itu cermin di langit. |
+| 35 | Филя | Ой! Это же моя догадка! Зеркальце! | Eh! Itu tebakanku! Cermin! | 100.0 | 0 | 0.92 | 1.0 | 2.38 (2.26) | Eh, itu tebakanku, Cermin. |
+| 36 | Пик | Да, Филя! Проверим, как работает зеркальце. Рон, включай фонарик. | Ya, Filya! Kita coba cara kerja cermin. Ron, nyalakan sénter. | 90.0 | 1 | 0.8 | 1.0 | 5.85 (4.03) | Ya, Filia, kita coba cara kerja cermin. Ron, nyalakan senter. |
+| 37 | Пик | Рон светит на зеркальце, а свет отскакивает на стенку. Вот светлое пятнышко! | Ron menyinari cermin, cahayanya memantul ke dinding. Ini titik terang! | 90.0 | 1 | 1.037 | 1.0 | 4.6 (4.46) | Ron menyinari cermin, cahayanya memantu ke dinding, ini titik terang. |
+| 38 | Рон | Ух ты! Солнечный зайчик! Только фонарный! | Wah! Kelinci matahari! Tapi dari sénter! | 100.0 | 0 | 0.9 | 1.0 | 2.89 (3.39) | Wah, kelinci matahari, tapi dari senter? |
+| 45 | Филя | Это не я! Это световой зайчик! | Bukan aku! Itu kelinci cahaya! | 100.0 | 0 | 1.0 | 1.0 | 2.43 (2.04) | Bukan aku, itu kelinci cahaya. |
+| 46 | Рон | Сейчас я его поймаю! Ой! Он убежал на потолок! | Aku tangkap! Eh! Dia lari ke langit-langit! | 87.5 | 1 | 0.9 | 1.0 | 3.32 (3.62) | Aku bangkap. Eh, dia lari ke langit-langit. |
+| 48 | Пик | Его не поймать, Рон! Это просто свет. Он прыгает туда, куда смотрит зеркальце. | Tak bisa ditangkap, Ron! Itu cuma cahaya. Dia lompat ke mana cermin menghadap. | 84.6 | 1 | 1.145 | 1.03 | 4.7 (4.46) | Tak bisa ditangkap, Ron, itu cuma cahaya. Dia lompat kemana cermin menghadap. |
+| 50 | Филя | Вот и хорошо! А то я тоже зайчик. Не надо меня ловить! | Bagus! Aku juga kelinci. Jangan tangkap aku! | 100.0 | 0 | 0.9 | 1.08 | 3.79 (3.57) | Bagus. Aku juga kelinci. Jangan tangkap aku. |
+| 56 | Пик | Вот так и луна. Со́лнце светит на луну, а луна отдаёт свет на Землю. | Begitu juga bulan. Matahari menyinarinya, bulan memantulkan ke Bumi. | 100.0 | 0 | 0.88 | 1.02 | 4.76 (4.02) | Begitu juga bulan, matahari menyinarinya, bulan memantulkan ke bumi. |
+| 57 | Барсик | Но зеркальце блестящее. А снег не блестит, как зеркало. | Tapi cermin mengkilap. Salju tidak mengkilap. | 83.3 | 1 | 0.846 | 1.0 | 3.55 (4.28) | Tapi cermin mengkilap, saju tidak mengkilap. |
+| 58 | Пик | Верно! Снег — это много-много маленьких льдинок. Каждая льдинка — как крошечное зеркальце. | Betul! Salju itu banyak sekali es kecil. Setiap es kecil seperti cermin mungil. | 84.6 | 2 | 0.984 | 1.0 | 5.09 (4.96) | Betul, saju itu banyak sekali es kecil, setiap es kecil seperti termen mungil. |
+| 59 | Пик | Свет падает на снег, отскакивает от льдинок и летит нам в глаза́. Поэтому снег светлый. | Cahaya jatuh ke salju, memantul dari es, lalu masuk ke mata kita. Makanya salju terang. | 93.3 | 1 | 1.053 | 1.09 | 5.21 (4.98) | Kehayaan jatuh ke salju, memantul dari es, lalu masuk ke mata kita. Makanya salju terang. |
+| 60 | Барсик | А почему тогда земля летом ночью тёмная? | Lalu kenapa tanah gelap di malam musim panas? | 100.0 | 0 | 0.92 | 1.11 | 2.66 (2.44) | Lalu kenapa tanah gelap di malam musim panas? |
+| 61 | Пик | Тёмная земля и травка свет прячут. А белый снег отдаёт почти весь свет назад. | Tanah gelap dan rumput menyimpan cahaya. Salju putih memantulkan hampir semua. | 90.9 | 1 | 1.062 | 1.0 | 4.6 (4.49) | Tanah lap dan rumput menyimpan cahaya, salju putih memantulkan hampir semua. |
+| 62 | Рон | Давайте проверим на у́лице! Кто ночью светлее — Филя или Топа? | Ayo coba di luar! Siapa lebih terang malam-malam, Filya atau Topa? | 91.7 | 1 | 0.9 | 1.0 | 4.37 (4.16) | Ayo coba di luar, siapa lebih terang malam-malam, filia atau topa? |
+| 63 | Топа | Смотри́те, луна! Она светит на всех нас! | Lihat, bulan menyinari kita semua! | 80.0 | 1 | 0.9 | 1.0 | 2.33 (2.96) | Lihat bulan menyenari kita semua. |
+| 64 | Рон | Ой! Филю ви́дно лучше! Он светлый, как снег! А Топа тёмный! | Eh! Filya lebih kelihatan, terang seperti salju! Topa gelap! | 88.9 | 1 | 0.846 | 1.0 | 4.39 (4.87) | Eh, filia lebih kelihatan terang seperti salju, topa gelap. |
+| 65 | Топа | Я не тёмный! Я шоколадный! | Aku tak gelap! Aku cokelat susu! | 83.3 | 1 | 1.116 | 1.08 | 1.96 (1.74) | Aku tak gelap, aku koplat susu. |
+| 69 | Пик | Луна светит и на Филю, и на Топу одинаково. Белая шубка Фили отдаёт свет. А коричневая шубка Топы прячет его. | Bulan menyinari Filya dan Topa sama rata. Bulu putih Filya memantulkan cahaya. Bulu cokelat Topa menyimpannya. | 81.2 | 3 | 1.006 | 1.03 | 6.95 (6.72) | Bulan menyinari Filia dan Topa sama rata. Bulu putih Filia memantulkan cahaya. Bulu coklat Topa menyimpannya. |
+| 70 | Филя | Значит, я как снег! Я отдаю свет! | Aku seperti salju! Memantulkan cahaya! | 100.0 | 0 | 1.032 | 1.0 | 2.45 (2.31) | Aku seperti Salju memantulkan cahaya. |
+| 71 | Барсик | А моя рыжая шубка? | Kalau buluku yang oranyé? | 75.0 | 1 | 0.846 | 1.07 | 1.62 (1.39) | Kalau puluhku yang oranye, |
+| 72 | Пик | Рыжая — посерединке. Немножко отдаёт, немножко прячет. | Oranyé itu di tengah. Sedikit memantulkan, sedikit menyimpan. | 87.5 | 1 | 1.131 | 1.0 | 3.24 (3.4) | Orangnya itu di tengah sedikit memantulkan, sedikit menyimpan. |
+| 73 | Рон | А моя белая кепка! Её ночью ви́дно лучше всего! | Topi putihku! Malam-malam paling kelihatan! | 83.3 | 1 | 0.9 | 1.0 | 3.16 (3.35) | Topi putisku, malam-malam paling kelihatan. |
+| 75 | Барсик | Рон, твоя кепка — как маленький сугроб на голове! | Ron, topimu seperti tumpukan salju kecil di kepala! | 87.5 | 1 | 1.091 | 1.05 | 3.02 (2.8) | Ron, topimu seperti tumpukan saucu kecil di kepala. |
+| 81 | Рон | А теперь мой опыт! Мой фонарик светит на сугроб! | Percobaanku! Sénterku menyinari tumpukan salju! | 60.0 | 3 | 1.0 | 1.03 | 3.34 (3.12) | Perkobaanku, sender ku menyinari tumpukan salju. |
+| 82 | Рон | Ого! Весь сугроб стал светлый! И вокруг светло! | Wah! Tumpukannya terang! Sekitarnya juga! | 100.0 | 0 | 0.828 | 1.0 | 2.63 (3.81) | Wah, tumpukannya terang sekitarnya juga. |
+| 83 | Рон | А теперь свечу на Топу. Ой! Только маленькое пятнышко на шубке! | Sekarang ke Topa. Eh! Cuma titik kecil di bulunya! | 77.8 | 1 | 0.9 | 1.0 | 4.48 (4.53) | Sekarang ketoba, eh, cuma titik kecil di bulunya. |
+| 85 | Топа | Не свети мне в нос! Щекотно! | Jangan ke hidungku! Geli! | 75.0 | 1 | 1.084 | 1.0 | 1.85 (1.71) | Jangan ke hidungku, gelai. |
+| 91 | Пик | Вот видите! Снег отдаёт свет во все́ стороны. А тёмная шубка его прячет. | Lihat! Salju memantulkan cahaya ke semua arah. Bulu gelap menyimpannya. | 90.0 | 1 | 1.113 | 1.02 | 4.82 (4.08) | Lihat, Saojiu memantulkan cahaya ke semua arah, bulu gelap menyimpannya. |
+| 92 | Топа | А если луна спрячется за тучку? Будет совсем темно? | Kalau bulan sembunyi di balik awan? Jadi gelap sekali? | 100.0 | 0 | 1.0 | 1.0 | 3.61 (3.85) | Kalau bulan sembunyi di balik awan, jadi gelap sekali. |
+| 93 | Топа | Сейчас проверю! Закрою луну лапой! | Aku coba! Kututup bulan pakai tangan! | 100.0 | 0 | 1.0 | 1.07 | 2.51 (2.29) | Aku coba, kututup bulan pakai tangan. |
+| 95 | Рон | Топа, ты не луну закрыл, а глаза́! | Topa, itu matamu, bukan bulan! | 100.0 | 0 | 1.0 | 1.01 | 2.53 (2.3) | Topa, itu matamu, bukan bulan. |
+| 101 | Пик | Нет! Ещё светят окошки в домиках. И фонари на у́лице. | Tidak! Jendela rumah juga bersinar. Dan lampu jalan. | 87.5 | 1 | 1.032 | 1.1 | 3.35 (3.13) | Tidak, cendela rumah juga bersinar dan lampu jalan. |
+| 102 | Пик | Смотри́те! В домике горят о́кна. Свет падает на снег, и вокруг светло. | Lihat! Jendela rumah menyala. Cahayanya jatuh ke salju, sekitarnya terang. | 100.0 | 0 | 1.011 | 1.08 | 4.2 (3.97) | Lihat jendela rumah menyala. Cahayanya jatuh ke salju sekitarnya terang. |
+| 103 | Рон | Значит, снег собирает весь свет! Даже самый маленький! | Jadi salju mengumpulkan semua cahaya! Yang kecil juga! | 100.0 | 0 | 1.0 | 1.0 | 3.56 (3.68) | Jadi salju mengumpulkan semua cahaya yang kecil juga. |
+| 104 | Пик | Да! Летом ночью на траве темно. А зимой снег отдаёт свет, и ночь светлее. | Ya! Musim panas, malam di rumput gelap. Musim dingin, salju bikin malam terang. | 84.6 | 1 | 1.227 | 1.0 | 4.29 (4.21) | Ya, musim panas, malam dirumput gelap, musim dingin, salju bikin malam terang. |
+| 105 | Барсик | А я, котик, ночью вижу лучше всех! Я же кот! | Aku kucing, malam-malam aku paling jelas melihat! | 100.0 | 0 | 0.828 | 1.0 | 3.42 (3.48) | Aku kucing malam malam aku paling jelas melihat. |
+| 106 | Пик | Верно! Кошачьи глазки ловят даже самый маленький свет. Поэтому кошки ночью хорошо видят. | Betul! Mata kucing menangkap cahaya yang paling kecil. Makanya kucing bisa melihat di malam hari. | 100.0 | 0 | 1.026 | 1.13 | 5.12 (4.89) | Betul, mata kucing menangkap cahaya yang paling kecil, makanya kucing bisa melihat di malam hari. |
+| 107 | Рон | А я щенок! Я ночью не смотрю, я нюхаю! Нюх-нюх! | Aku anak anjing! Malam-malam aku mengendus! Endus-endus! | 100.0 | 0 | 1.0 | 1.0 | 4.1 (4.12) | Aku anak anjing. Malam-malam aku mengendus, endus-endus. |
+| 113 | Филя | А у меня большие уши! Я ночью слушаю! | Telingaku besar! Malam-malam aku mendengar! | 100.0 | 0 | 0.846 | 1.26 | 2.85 (2.64) | Telingaku besar. Malam-malam aku mendengar. |
+| 114 | Пик | Пойдёмте до́мой. Я нарисую, как свет путешествует. | Ayo pulang. Aku gambar perjalanan cahaya. | 100.0 | 0 | 0.8 | 1.0 | 4.26 (3.09) | Ayo pulang. Aku gambar perjalanan cahaya. |
+| 115 | Пик | Нарисую ночь. Луну, звёзды и снег. | Aku gambar malam. Bulan, bintang, dan salju. | 100.0 | 0 | 0.984 | 1.1 | 2.71 (2.48) | Aku gambar malam, bulan bintang dan salju. |
+| 116 | Пик | Сначала со́лнце светит на луну. Луна отдаёт свет на снег. | Matahari menyinari bulan. Bulan memantulkan cahaya ke salju. | 87.5 | 1 | 0.88 | 1.13 | 3.6 (3.37) | Matahari menyinari bulan, bulan memunturkan cahaya ke salju. |
+| 117 | Пик | Снег отдаёт свет нам в глаза́. Вот и светло! | Salju memantulkannya ke mata kita. Terang! | 83.3 | 1 | 1.113 | 1.0 | 2.94 (2.72) | Salju memantukannya ke mata kita terang. |
+| 118 | Филя | Свет как мячик! Прыгает от со́лнца на луну, а пото́м на снег! | Cahaya seperti bola! Lompat dari matahari ke bulan, lalu ke salju! | 100.0 | 0 | 0.92 | 1.01 | 4.31 (4.09) | Cahaya seperti bola lompat dari matahari ke bulan lalu ke salju. |
+| 119 | Рон | Я тоже так умею! Прыг-скок! | Aku juga bisa! Lompat, lompat! | 100.0 | 0 | 0.828 | 1.0 | 2.51 (2.25) | Aku juga bisa lompat lompat. |
+| 123 | Топа | А почему в городе ночью небо светлое? Даже облака ви́дно! | Kenapa di kota langit malam terang? Awan pun kelihatan! | 88.9 | 1 | 0.9 | 1.0 | 3.73 (4.17) | Kenapa di kota langit malam teran, awan pun kelihatan. |
+| 124 | Пик | В городе много фонарей и окон. Свет летит вверх, а облака отдают его вниз, на снег. | Di kota banyak lampu jalan dan jendela. Cahaya naik, lalu awan memantulkannya ke salju. | 100.0 | 0 | 1.136 | 1.0 | 4.95 (5.05) | Di kota banyak lampu jalan dan jendela, cahaya naik, lalu awan memantulkannya ke salju. |
+| 125 | Пик | А снег снова отдаёт его вверх, облакам. Свет прыгает туда-сюда, как мячик. | Salju memantulkannya lagi ke awan. Cahaya melompat ke sana-sini, seperti bola. | 100.0 | 0 | 0.97 | 1.02 | 4.89 (4.67) | Salju memantulkannya lagi ke awan, cahaya melompat ke sana sini seperti bola. |
+| 126 | Барсик | Поэтому зимой в городе ночью совсем светло! Даже небо розовое! | Makanya di kota malam musim dingin terang sekali! Langitnya pun merah muda! | 100.0 | 0 | 1.0 | 1.12 | 4.01 (3.79) | Makanya di kota malam musim dingin terang sekali, langitnya pun merah muda. |
+| 127 | Филя | А в лесу, где нет фонарей? | Kalau di hutan tanpa lampu? | 100.0 | 0 | 0.9 | 1.0 | 2.04 (1.88) | Kalau di hutan tanpa lampu? |
+| 128 | Пик | В лесу темнее. Но если на небе полная луна, на снегу ви́дно даже те́ни! | Di hutan lebih gelap. Tapi kalau bulan purnama, di salju bayangan pun kelihatan! | 100.0 | 0 | 1.142 | 1.02 | 4.42 (4.21) | Di hutan lebih gelap, tapi kalau bulan purnama, di salju bayangan pun kelihatan. |
+| 129 | Рон | Ночная тень? Хочу посмотреть на свою ночную тень! | Bayangan malam? Aku mau lihat bayangan malamku! | 85.7 | 1 | 0.828 | 1.0 | 3.12 (3.41) | Bayangan malam? Aku mau lisat bayangan malamku. |
+| 135 | Пик | А ещё далеко на севере зимой бывает полярная ночь. Со́лнце много дней не встаёт. | Dan jauh di utara, saat musim dingin ada malam kutub. Matahari tak terbit berhari-hari. | 100.0 | 0 | 1.234 | 1.0 | 4.2 (4.48) | Dan jauh di utara, saat musim dingin ada malam kutub, matahari tak terbit berhari-hari. |
+| 136 | Топа | Много дней ночь? А как же там гулять? | Malam terus? Lalu main bagaimana? | 100.0 | 0 | 0.9 | 1.0 | 2.82 (3.07) | Malam terus, lalu main bagaimana? |
+| 137 | Пик | Там помогают снег и луна. Снег отдаёт свет, и можно гулять даже без со́лнца. | Di sana salju dan bulan membantu. Salju memantulkan cahaya, jadi bisa main tanpa matahari. | 92.9 | 1 | 1.244 | 1.1 | 4.74 (4.51) | Di sana salju dan bulan membantu. Salju memandulkan cahaya, jadi bisa main tanpa matahari. |
+| 138 | Филя | Хорошо, что снег белый! Он как ночной фонарик! | Untung salju putih! Seperti sénter malam! | 83.3 | 1 | 0.9 | 1.0 | 2.92 (2.95) | Entung salju putih seperti senter malam. |
+| 139 | Рон | Вот моя тень! Ночью! На снегу! | Bayanganku! Malam-malam, di salju! | 80.0 | 1 | 0.9 | 1.0 | 2.65 (2.75) | Bayangku malam-malam di salju. |
+| 141 | Филя | И моя! Длинные уши! | Punyaku juga! Telinga panjang! | 100.0 | 0 | 1.45 | 1.0 | 1.54 (1.5) | Punyaku juga telinga panjang. |
+| 142 | Барсик | А теперь игра! Отдаёт свет или прячет? Я спрашиваю, вы отвечаете! | Ayo main! Memantulkan cahaya atau menyimpan? Aku bertanya, kalian menjawab! | 90.0 | 1 | 0.92 | 1.0 | 5.43 (5.56) | Ayo main, membantukan cahaya atau menyimpan, aku bertanya, kalian menjawab. |
+| 143 | Барсик | Белый снег? | Salju putih? | 100.0 | 0 | 1.0 | 1.0 | 1.09 (0.87) | Salju putih? |
+| 144 | Филя | Отдаёт свет! | Jadi terang! | 100.0 | 0 | 0.9 | 1.0 | 0.95 (1.11) | Jadi terang. |
+| 145 | Пик | Отдаёт свет! | Jadi terang! | 100.0 | 0 | 0.8 | 1.06 | 1.34 (0.84) | Jadi terang. |
+| 146 | Барсик | Тёмная земля? | Tanah gelap? | 50.0 | 1 | 0.846 | 1.0 | 1.22 (1.0) | Tanakh gelap. |
+| 147 | Топа | Прячет свет! Как я! | Gelap! Seperti aku! | 100.0 | 0 | 1.179 | 1.04 | 1.5 (1.28) | Gelap seperti aku. |
+| 153 | Барсик | Блестящее зеркальце? | Cermin mengkilap? | 50.0 | 1 | 0.9 | 1.0 | 1.58 (1.47) | Charmin mengkilap |
+| 154 | Рон | Отдаёт свет! Помните солнечного зайчика? | Memantulkan cahaya! Ingat kelinci matahari? | 100.0 | 0 | 1.092 | 1.0 | 2.66 (2.91) | Memantulkan cahaya, ingat kelinci matahari. |
+| 155 | Барсик | Пушистый белый Филя? | Filya yang putih dan berbulu? | 80.0 | 1 | 1.0 | 1.0 | 1.61 (1.42) | File yang putih dan berbulu. |
+| 156 | Филя | Отдаю! Я как снег! | Terang! Seperti salju! | 66.7 | 1 | 1.363 | 1.0 | 1.2 (1.32) | Tarang, seperti salju. |
+| 157 | Барсик | Шоколадный Топа? | Topa cokelat susu? | 33.3 | 2 | 1.0 | 1.0 | 1.19 (1.19) | Tapa koklat susu? |
+| 159 | Топа | Немножко прячу! Я вкусный, но тёмный! | Sedikit menyimpan! Aku énak, tapi gelap! | 100.0 | 0 | 1.0 | 1.0 | 2.97 (2.79) | Sedikit menyimpan. Aku enak, tapi gelap. |
+| 165 | Барсик | А кепка Рона? | Kalau topi Ron? | 33.3 | 2 | 0.92 | 1.23 | 1.26 (1.02) | Kalah topi ran? |
+| 166 | Рон | Отдаёт! Моя кепка самая светлая! | Memantulkan! Topiku paling terang! | 75.0 | 1 | 0.9 | 1.0 | 2.51 (2.64) | Memantukan, topiku paling terang. |
+| 172 | Пик | Давайте вспомним, что мы узнали. | Ayo ingat apa yang kita pelajari. | 100.0 | 0 | 1.208 | 1.03 | 1.92 (1.68) | Ayo ingat apa yang kita pelajari. |
+| 173 | Рон | Снег сам не светится. Внутри снежка нет лампочки, только льдинки. | Salju tak bersinar sendiri. Di dalamnya tak ada lampu, cuma es kecil. | 100.0 | 0 | 0.92 | 1.07 | 4.6 (4.38) | Salju tak bersinar sendiri, di dalamnya tak ada lampu, cuma es kecil. |
+| 174 | Топа | Луна сама не горит. На неё светит со́лнце, а луна отдаёт свет нам. | Bulan tak menyala sendiri. Matahari menyinarinya, bulan memantulkan ke kita. | 90.0 | 1 | 0.846 | 1.0 | 5.38 (5.19) | Bulan tak menyala sendiri. Matahari mejinarinya bulan memantulkan ke kita. |
+| 175 | Филя | Каждая льдинка в снегу — как маленькое зеркальце. | Setiap es kecil di salju seperti cermin kecil. | 62.5 | 2 | 0.9 | 1.0 | 3.47 (3.25) | Setiap es kecil disarju seperti charmin kecil. |
+| 176 | Пик | Белый снег отдаёт почти весь свет. А тёмная земля свет прячет. | Salju putih memantulkan hampir semua cahaya. Tanah gelap menyimpannya. | 88.9 | 1 | 1.118 | 1.0 | 3.87 (3.63) | Salju putih memantulkan hampir semua cahaya. Tanah gelap menimpannya. |
+| 177 | Барсик | Поэтому зимой ночью на снегу светло. А в городе ещё и облака помогают. | Makanya di malam musim dingin salju terang. Di kota, awan juga membantu. | 100.0 | 0 | 0.9 | 1.0 | 4.71 (4.87) | Makanya di malam musim dingin salju terang, di kota awan juga membantu. |
+| 178 | Рон | А кошки ночью видят лучше всех! А я лучше всех нюхаю! | Kucing jago melihat di malam hari! Aku jago mengendus! | 88.9 | 1 | 1.0 | 1.0 | 3.41 (3.62) | Kucing jago melihat di malam hari. Aku jago mengandus. |
+| 179 | Филя | А на севере снег — как ночной фонарик. Даже без со́лнца! | Di utara, salju itu sénter malam. Walau tanpa matahari! | 100.0 | 0 | 1.0 | 1.0 | 4.15 (4.15) | Di utara, salju itu senter malam, walau tanpa matahari. |
+| 180 | Барсик | Ребята, зимой рано темнеет. Попросите маму пришить на куртку светоотражатель. | Teman-teman, musim dingin cepat gelap. Minta ibu menjahit réfléktor di jakét. | 100.0 | 0 | 0.92 | 1.05 | 4.91 (4.69) | Teman-teman, musim dingin cepat gelap. Minta ibu menjahit reflektor di jaket. |
+| 181 | Пик | Фары светят на светоотражатель, и он сверкает, как снег. Тогда вас хорошо ви́дно на дороге! | Lampu mobil menyinari réfléktor, dan dia berkilau seperti salju. Kalian jadi kelihatan di jalan! | 92.9 | 1 | 1.169 | 1.04 | 5.4 (5.17) | Lampu mobil menyenari reflektor dan dia berkilau seperti salju. Kalian jadi kelihatan di jalan. |
+| 182 | Рон | А я буду сверкать кепкой! | Aku berkilau pakai topi! | 100.0 | 0 | 1.0 | 1.0 | 1.81 (1.59) | Aku berkilau pakai topi. |
+| 188 | Рон | Ой! Снежок не лепится! Рассыпается, как песок! | Aduh! Bola salju tak mau jadi! Buyar seperti pasir! | 88.9 | 1 | 1.0 | 1.0 | 3.42 (3.74) | Aduh, pola salju tak mau jadi, buyar seperti pasir. |
+| 189 | Филя | А вчера лепился! Мы снеговика лепили! | Tapi kemarin bisa! Kita bikin bonéka salju! | 100.0 | 0 | 1.0 | 1.0 | 2.73 (2.55) | Tapi kemarin bisa, kita bikin boneka salju. |
+| 190 | Барсик | Почему снежок не лепится? Вот это загадка! Завтра узнаем! | Kenapa bola salju tak mau jadi? Ini teka-teki! Bésok kita cari tahu! | 100.0 | 0 | 1.0 | 1.0 | 4.69 (4.21) | Kenapa bola salju tak mau jadi? Ini teka teki, besok kita cari tahu. |
+| 191 | Пик | Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии! | Suka kartunnya? Minta ayah atau ibu klik suka dan berlangganan. Sampai jumpa di episode baru! | 93.3 | 1 | 0.88 | 1.0 | 7.2 (5.71) | Suka kartunya? Minta ayah atau ibu klik suka dan berlangganan. Sampai jumpa di episode baru. |
