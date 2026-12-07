@@ -1,7 +1,1 @@
-https://ininteriorstudio.ru
-https://krasnov.design
-https://karpovaburo.ru
-https://iamdes.ru
-https://i-icon.com
-https://dizajn-interera-spb.ru
-https://crm.nashdekor.ru/api/outbox/status/c5be7290-09e3-41a8-91ac-cabd1f17063e
+https://crm.nashdekor.ru/api/outbox/status/e965e07d-9463-4c9e-8211-50765fdf4034
