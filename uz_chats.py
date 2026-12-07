@@ -15,7 +15,7 @@ import uz_chat_bank as bank
 
 BASE = Path(__file__).resolve().parent
 UI = {"mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
-      "ask": "Oʻzingni tanidingmi? Izohlarda yoz"}
+      "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing"}
 TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
 
@@ -91,8 +91,8 @@ def meta(key):
         head = f"{c['who']} bilan yozishma 🙂"
     desc = (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
-            "Oʻzingni tanidingmi? Izohlarda yoz 👇 · Узнал себя? Пиши в комментариях 👇\n"
-            "Obuna boʻl — har kuni yangi yozishmalar · Подпишись — новые переписки каждый день\n\n" + TAGS)
+            "Oʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\n"
+            "Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n" + TAGS)
     tags = ["yozishmalar", "yozishma", "kulgu", "hazil", "oila", "ozbekcha", "kulgili", "prikol", "переписка",
             "uzbekistan", "shorts"]
     return {"title": (c["title"] + " #shorts")[:100], "description": desc, "tags": tags}

@@ -92,11 +92,11 @@ chat("uz_guruh_tort", "Oila guruhi", "O", "guruh", "Oila guruhi: «Tortni kim ye
 """)
 
 chat("uz_xotin_kun", "Xotinim", "X", "xotin", "Xotinim: «Bugun qanaqa kun?» 😂 Yozishma · Переписка с женой", """
-< Bugun qanaqa kun, bilasanmi?
+< Bugun qanaqa kun, bilasizmi?
 > Shanba :smile:
 < Yana?
 > Dam olish kuni
-< Yaxshilab o'ylab ko'r :angry:
+< Yaxshilab o'ylab ko'ring :angry:
 > Tug'ilgan kuning! Gul olib boryapman :love:
 < Tug'ilgan kunim martda
 > Unda… to'yimiz kuni? :sweat:
@@ -152,11 +152,11 @@ chat("uz_buvi_ok", "Buvijon", "B", "buvi", "Buvijon: «Ok nima degani?» 😂 Yo
 chat("uz_xotin_hafta", "Xotinim", "X", "xotin", "Xotinim: «Oyim bir haftaga keladilar» 😂 Yozishma · Переписка с женой", """
 < Oyim bir haftaga keladilar :smile:
 > Bir hafta?! :eyes:
-< Ha. Nima, xursand emasmisan?
+< Ha. Nima, xursand emasmisiz?
 > Juda xursandman :smile:
 > Aytgancha, meni bir haftaga komandirovkaga yuborishyapti :sweat:
-< Komandirovkang bekor bo'ldi
-< Oyim boshlig'ingga qo'ng'iroq qildilar :smile:
+< Komandirovkangiz bekor bo'ldi
+< Oyim boshlig'ingizga qo'ng'iroq qildilar :smile:
 """, """
 — Мама приезжает на неделю 🙂
 — На неделю?! 👀
@@ -316,7 +316,7 @@ chat("uz_guruh_xabar", "Oila guruhi", "O", "guruh", "Oila guruhi: «Bu xabarni 1
 """)
 
 chat("uz_kuyov", "Qaynonam", "Q", "qaynona", "Qaynonam: «Ozgina ish bor» 😂 Yozishma · Зять и тёща", """
-< Kuyov bola, shanba kuni bizga kel
+< Kuyov bola, shanba kuni bizga keling
 > Xo'p, oyijon
 < Ozgina ish bor :smile:
 > Qanaqa ish?
@@ -391,9 +391,9 @@ chat("uz_oyi_rasm", "Oyijon", "O", "oyi", "Oyijon: «Rasmini yuboraymi?» 😂 Y
 — Хорошая девушка, да? В субботу придёт в гости 🙂
 """)
 
-chat("uz_xotin_muzlatgich", "Xotinim", "X", "xotin", "Xotinim: «Muzlatgichga qara» 😂 Yozishma · Переписка с женой", """
+chat("uz_xotin_muzlatgich", "Xotinim", "X", "xotin", "Xotinim: «Muzlatgichga qarang» 😂 Yozishma · Переписка с женой", """
 > Uyda ovqat bormi?
-< Muzlatgichga qara
+< Muzlatgichga qarang
 > Faqat sabzi bilan tuxum bor
 < Mana, ovqat :smile:
 > Sabzi bilan tuxum ovqatmi?
@@ -500,7 +500,7 @@ chat("uz_boshliq", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Ertaga dam olish
 chat("uz_xotin_dieta", "Xotinim", "X", "xotin", "Xotinim: «Bugundan dietadaman» 😂 Yozishma · Переписка с женой", """
 < Bugundan boshlab dietadaman
 > Barakalla :smile:
-< Uyga kelayotganda somsa olib kel :love:
+< Uyga kelayotganda somsa olib keling :love:
 > Dieta-chi?
 < Dieta ertalab edi :smile:
 > 5 ta olaymi?
@@ -615,7 +615,7 @@ chat("uz_oyi_moskva", "Oyijon", "O", "oyi", "Oyijon: «Paypog'ingni ikkita kiy»
 """)
 
 chat("uz_xotin_parol", "Xotinim", "X", "xotin", "Xotinim: «Parol nima?» 😂 Yozishma · Переписка с женой", """
-< Telefoningning paroli nima?
+< Telefoningizning paroli nima?
 > Sening tug'ilgan kuning :love:
 < Ochilmayapti :angry:
 > …
@@ -784,12 +784,12 @@ chat("uz_aka_qarz", "Ukam", "U", "aka", "Ukam: «Aka, ozgina qarz berib turing»
 — Значит, на свадьбу тоже я деньги дам 😅
 """)
 
-chat("uz_xotin_dostlar", "Xotinim", "X", "xotin", "Xotinim: «Mehmonlar keladi, uyni yig'ishtir» 😂 Yozishma · Переписка с женой", """
+chat("uz_xotin_dostlar", "Xotinim", "X", "xotin", "Xotinim: «Mehmonlar keladi, uyni yig'ishtiring» 😂 Yozishma · Переписка с женой", """
 < 1 soatdan keyin mehmonlar keladi
 > Xo'p
-< Uyni yig'ishtir, idishlarni yuv, gilamni changyutgichla
+< Uyni yig'ishtiring, idishlarni yuving, gilamni changyutgichlang
 > Mehmonlar kim?
-< Sening o'rtoqlaring :smile:
+< Sizning o'rtoqlaringiz :smile:
 > Unda ular kelmasin :sweat:
 """, """
 — Через час придут гости
@@ -874,8 +874,8 @@ chat("uz_sevgi_tanla", "Sevgilim", "S", "sevgi", "Sevgilim: «Sen tanla» 😂 Y
 — Я же сказала: выбирай ты! 😠
 """)
 
-chat("uz_xotin_vazifa", "Xotinim", "X", "xotin", "Xotinim: «Bolalarga uy vazifasini qilib ber» 😂 Yozishma · Переписка с женой", """
-< O'g'lingning uy vazifasini qilib ber
+chat("uz_xotin_vazifa", "Xotinim", "X", "xotin", "Xotinim: «Bolalarga uy vazifasini qilib bering» 😂 Yozishma · Переписка с женой", """
+< O'g'lingizning uy vazifasini qilib bering
 > Qaysi fan?
 < Matematika, 5-sinf
 > Oson :smile:
@@ -975,12 +975,12 @@ chat("uz_opa_koylak", "Opam", "O", "opa", "Opam: «Ko'ylagingni olsam bo'ladimi?
 """)
 
 chat("uz_xotin_qozon", "Xotinim", "X", "xotin", "Xotinim: «Bu sovg'ami?!» 😂 Yozishma · Переписка с женой", """
-< Tug'ilgan kunimga nima sovg'a qilasan?
+< Tug'ilgan kunimga nima sovg'a qilasiz?
 > Sirligicha qolsin :smile:
 < :photo:
 < Qozon?! :angry:
 > Osh qilishni yaxshi ko'rasan-ku :love:
-< Mayli. Endi oshni sen qilasan :angry:
+< Mayli. Endi oshni siz qilasiz :angry:
 """, """
 — Что подаришь мне на день рождения?
 — Пусть будет сюрприз 🙂
@@ -1176,11 +1176,11 @@ chat("uz_kelin_belgi", "Qaynonam", "Q", "qaynona", "Qaynonam: «Nega meni belgil
 """)
 
 chat("uz_xotin_ok", "Xotinim", "X", "xotin", "Xotinim: «Ok?!» 😂 Yozishma · Переписка с женой", """
-< Seni sevaman :heart:
+< Sizni sevaman :heart:
 > Ok
 < Ok?! :angry:
 > Men ham seni sevaman :love: :love:
-< Kech qolding
+< Kech qoldingiz
 > Gul olib kelaymi?
 < Gul va tort :cake:
 """, """
@@ -1269,12 +1269,12 @@ chat("uz_qaynona_3kun", "Qaynonam", "Q", "qaynona", "Qaynonam: «Qaysi kuni kela
 — Вы же издалека, устанете 🙂
 """)
 
-chat("uz_xotin_olivye", "Xotinim", "X", "xotin", "Xotinim: «5 kilo kartoshka ol» 😂 Yozishma · Переписка с женой", """
-< Olivye uchun 5 kilo kartoshka ol
+chat("uz_xotin_olivye", "Xotinim", "X", "xotin", "Xotinim: «5 kilo kartoshka oling» 😂 Yozishma · Переписка с женой", """
+< Olivye uchun 5 kilo kartoshka oling
 > 5 kilo?! :eyes:
 < Mehmonlar ko'p keladi
 > Qancha mehmon?
-< Sening qarindoshlaring :smile:
+< Sizning qarindoshlaringiz :smile:
 > Unda 10 kilo olaman :sweat:
 """, """
 — Купи 5 кило картошки для оливье
@@ -1441,13 +1441,13 @@ chat("uz_taksi_2", "Taksi", "T", "taksi", "Taksi: «2 daqiqada yetib boraman» �
 
 chat("uz_xotin_idish", "Xotinim", "X", "xotin", "Xotinim: «Bugun idishni kim yuvadi?» 😂 Yozishma · Переписка с женой", """
 > Bugun idishni kim yuvadi?
-< Sen :smile:
+< Siz :smile:
 > Kecha ham men yuvdim
 < Kecha men ovqat qildim
 > Bugun-chi?
-< Bugun ham men qilaman. Sen yuvasan :smile:
+< Bugun ham men qilaman. Siz yuvasiz :smile:
 > Bu adolatdan emas :sweat:
-< Unda ertaga ovqatni sen qilasan :smile:
+< Unda ertaga ovqatni siz qilasiz :smile:
 > Idishni yuvdim :ok:
 """, """
 — Кто сегодня моет посуду?
@@ -1461,12 +1461,12 @@ chat("uz_xotin_idish", "Xotinim", "X", "xotin", "Xotinim: «Bugun idishni kim yu
 — Посуду помыл 👌
 """)
 
-chat("uz_kuyov_osh", "Qaynonam", "Q", "qaynona", "Qaynonam: «Osh senga, kuyov bola» 😂 Yozishma · Зять и тёща", """
-< Kuyov bola, shanba kuni mehmonlar keladi. Osh senga :smile:
+chat("uz_kuyov_osh", "Qaynonam", "Q", "qaynona", "Qaynonam: «Osh sizga, kuyov bola» 😂 Yozishma · Зять и тёща", """
+< Kuyov bola, shanba kuni mehmonlar keladi. Osh sizga :smile:
 > Xo'p, oyijon. Necha kishi?
 < Ozgina. 50 kishi
 > 50?! :eyes:
-< Qozon katta, sen ham katta yigitsan :smile:
+< Qozon katta, siz ham katta yigitsiz :smile:
 """, """
 — Зятёк, в субботу гости придут. Плов на тебе 🙂
 — Хорошо, мама. Сколько человек?
@@ -1527,11 +1527,11 @@ chat("uz_dost_variant", "Do'stim", "D", "dost", "Do'stim: «Javoblarni yubor» �
 — А у меня вариант Б 😅
 """)
 
-chat("uz_xotin_kuyov", "Xotinim", "X", "xotin", "Xotinim: «Oyim seni maqtadilar» 😂 Yozishma · Переписка с женой", """
-< Oyim aytdilar: sen yaxshi kuyov ekansan :smile:
+chat("uz_xotin_kuyov", "Xotinim", "X", "xotin", "Xotinim: «Oyim sizni maqtadilar» 😂 Yozishma · Переписка с женой", """
+< Oyim aytdilar: siz yaxshi kuyov ekansiz :smile:
 > Rostdanmi? :love:
 < Ha
-< Shuning uchun shanba kuni ularga yordamga borasan :smile:
+< Shuning uchun shanba kuni ularga yordamga borasiz :smile:
 > Bilardim :sweat:
 """, """
 — Мама сказала, что ты хороший зять 🙂
