@@ -1,8 +1,5 @@
-# студии дизайна СПб — tenchat топ-10 (4044333), 07.12; prorabof — вернулось письмо
-site https://ininteriorstudio.ru
-site https://krasnov.design
+# MX и повтор не открывшихся, 07.12
+mx krasnov.design
+mx iamdes.ru
 site https://karpovaburo.ru
-site https://iamdes.ru
-site https://i-icon.com
 site https://dizajn-interera-spb.ru
-site https://prorabof.ru
