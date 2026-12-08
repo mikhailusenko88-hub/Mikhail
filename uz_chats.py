@@ -14,7 +14,7 @@ from pathlib import Path
 import uz_chat_bank as bank
 
 BASE = Path(__file__).resolve().parent
-THEMES = ["paper"]   # 5 видов: ["paper", "night", "light", "mint", "ornament"] (render_fun.THEMES) — включить после ответа Михаила
+THEMES = ["paper", "night", "light", "mint", "ornament"]   # render_fun.THEMES; Михаил 08.12: «все, кроме картинок»
 UI = {"labels": {"call": "Javobsiz qoʻngʻiroq", "deleted": "Bu xabar oʻchirildi"}, "mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
       "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing"}
 TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"

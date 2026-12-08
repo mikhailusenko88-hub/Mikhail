@@ -2186,12 +2186,18 @@ chat("uz_aka_mashina", "Akam", "A", "aka", "Akam: «Mashinamni kim urdi?» 😂 
 """)
 
 ORDER += [
-    "uz_oyi_ovozli", "uz_xotin_restoran", "uz_dada_kundalik", "uz_buvi_ob_havo",
-    "uz_kelin_qongiroq", "uz_dost_ochirdi", "uz_guruh_bobo_ovoz", "uz_xotin_chek",
-    "uz_taksi_probka", "uz_oyi_batareya", "uz_dada_qadam", "uz_xotin_oylik",
-    "uz_uka_stiker", "uz_qoshni_wifi", "uz_boshliq_shanba", "uz_guruh_qor",
+    "uz_oyi_ovozli",
+    "uz_kelin_qongiroq", "uz_dost_ochirdi", "uz_guruh_bobo_ovoz",
+    "uz_qoshni_wifi", "uz_boshliq_shanba", "uz_guruh_qor",
     "uz_xotin_ochirdi", "uz_oyi_telefon", "uz_kuyov_mashina", "uz_buvi_stiker",
     "uz_dost_kino", "uz_singil_akajon", "uz_xotin_ovoz", "uz_dada_ochirdi",
     "uz_kelin_mastava", "uz_guruh_dada_sovga", "uz_taksi_darvoza", "uz_buvi_zanjir",
     "uz_xotin_layk", "uz_aka_mashina",
 ]
+
+# Михаил 08.12.2026: «картинки пока не будем добавлять… оставим на потом как идею». Переписки с [photo:] лежат
+# в банке, но в очередь не идут; включить — дописать их в ORDER (картинки — brand/photos/uz_* ветки quotes).
+PHOTO_LATER = ["uz_xotin_restoran", "uz_dada_kundalik", "uz_buvi_ob_havo", "uz_xotin_chek", "uz_taksi_probka",
+               "uz_oyi_batareya", "uz_dada_qadam", "uz_xotin_oylik", "uz_uka_stiker"]
+assert not set(PHOTO_LATER) & set(ORDER) and all(k in CHATS for k in PHOTO_LATER)
+assert not [k for k in ORDER if k in CHATS and any(str(m[1]).startswith("[photo") for m in CHATS[k]["msgs"])], "картинка в очереди"
