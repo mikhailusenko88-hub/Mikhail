@@ -326,7 +326,8 @@ COLS = A.get("cols", "red,gold").split(",")
 BRK = A.get("brk", "auto") == "auto"            # auto — раскол по сценарию в момент удара; off — только ломкие связи (thr)
 BRK_SPREAD = int(A.get("spread", "3"))          # за сколько кадров трещина пробегает от низа до верха
 F_IMP = 1 + int(math.sqrt(2 * float(A.get("h0", "0.45")) / 9.81) * 30 / float(A.get("ts", "0.6")))   # кадр касания пола
-SEQ = A.get("seq") == "1"                        # шары по одному в ритм мелодии (Jingle Bells): каждый удар — нота
+SEQ = A.get("seq") == "1"
+TREE = False                        # шары по одному в ритм мелодии (Jingle Bells): каждый удар — нота
 if SEQ:
     H0 = float(A.get("hd", "0.34"))              # высота падения (низ шара над полом)
     _ff = math.sqrt(2 * H0 / 9.81) * 30 / float(A.get("ts", "0.4"))   # кадров падения
@@ -342,6 +343,14 @@ if SEQ:
     _hg = float(A.get("hdgap", "1"))
     SEQ_H = [float(A.get("hd2", "0.6")) if i >= _nc and _beats[i] - _beats[i - _nc] < _hg else H0 for i in range(len(_beats))]
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
+
+    _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
+    SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
+    _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
+    SEQ_XY = [(0.0, 0.0)] + [(float(_rj.uniform(-1, 1)) * float(A.get("jx", "0.025")), float(_rj.uniform(-1, 1)) * float(A.get("jy", "0.02"))) for _ in range(len(_beats) - 1)]
+    if _cxy:
+        SEQ_XY = [(_cxy[2 * (i % _nc)] + (dx if i else 0.0), _cxy[2 * (i % _nc) + 1] + (dy if i else 0.0)) for i, (dx, dy) in enumerate(SEQ_XY)]
+    print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, "высоты:", SEQ_H, flush=True)
 TREE = SEQ and A.get("tree") == "1"              # ёлка из шаров: висят по кольцам конуса, падают снизу вверх, по кругу
 if TREE:
     _rc = [int(v) for v in A.get("rings", "8,7,5,4,2").split(",")]
@@ -360,13 +369,6 @@ if TREE:
     SEQ_H = [z - ORN_R for x, y, z in TREE_P]
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
     print("ёлка: отпуск", SEQ_FR, flush=True)
-    _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
-    SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
-    _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
-    SEQ_XY = [(0.0, 0.0)] + [(float(_rj.uniform(-1, 1)) * float(A.get("jx", "0.025")), float(_rj.uniform(-1, 1)) * float(A.get("jy", "0.02"))) for _ in range(len(_beats) - 1)]
-    if _cxy:
-        SEQ_XY = [(_cxy[2 * (i % _nc)] + (dx if i else 0.0), _cxy[2 * (i % _nc) + 1] + (dy if i else 0.0)) for i, (dx, dy) in enumerate(SEQ_XY)]
-    print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, "высоты:", SEQ_H, flush=True)
 SHRINK = float(A.get("shrink", "0.998"))         # осколки чуть сжаты к своему центру (0,985 — видна сетка трещин)
 ORN_COL = {
     "red": {"Base Color": (0.62, 0.012, 0.02, 1), "Metallic": 0.55, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.03},
