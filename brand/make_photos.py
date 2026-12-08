@@ -1,6 +1,6 @@
 """Картинки для переписок «[photo:имя]» — нарисованные «скриншоты» (баланс карты, дневник, погода, чек…).
 08.12.2026: разнообразие роликов. Людей и чужих логотипов нет. Запуск: python3 brand/make_photos.py
-Кладёт PNG в brand/photos/: uz_* — на узбекском (сум), kz_* — на казахском (тенге).
+Кладёт PNG в brand/photos/: uz_* — на узбекском (сум), kz_* — на казахском (тенге), en_* — на английском ($).
 Михаил 08.12: на «Oila chati» картинки пока не ставим (идея на потом), пробуем на «Білесің бе?»."""
 from pathlib import Path
 
@@ -35,6 +35,19 @@ KZ = dict(card="Негізгі карта", bal="Баланс", btn=["Толты
           today="Бүгін", steps="қадам", goal="Мақсат: 10 000",
           bal0="0 ₸", bal0_note="Соңғы төлем: Мейрамхана — 45 000 ₸",
           salary="450 000 ₸", salary_note="Жалақы түсті")
+
+EN = dict(card="Checking", bal="Available balance", btn=["Deposit", "Transfer", "Pay"],
+          diary="Report Card", subj=["English", "Science", "Math", "History"], grades=["A", "B", "F", "A"],
+          city="New York", snow="Heavy snow", temp="12°F",
+          days=[("Mon", "10°"), ("Tue", "7°"), ("Wed", "3°"), ("Thu", "14°"), ("Fri", "20°")],
+          shop="GROCERY", check="Sales receipt", total="TOTAL:",
+          items=[("Potatoes 10 lb", "6.99"), ("Carrots 3 lb", "4.49"), ("Steak 2 lb", "31.98"),
+                 ("Rice 5 lb", "8.99"), ("Onions 2 lb", "2.99"), ("Bread x2", "7.98"), ("Cake", "38.00")],
+          sum_total="$101.42", trip="Trip completed",
+          trip_rows=[("Distance", "62 mi"), ("Time", "1 h 40 min"), ("Fare", "$148.50")],
+          today="Today", steps="steps", goal="Goal: 10,000",
+          bal0="$0.00", bal0_note="Last payment: Steakhouse — $450.00",
+          salary="$4,250.00", salary_note="Direct deposit received")
 
 
 def f(size, w="Regular"):
@@ -97,7 +110,8 @@ def kundalik(L, name):
     im, d = card(560)
     d.rectangle([0, 0, W, 90], fill=(46, 140, 90))
     d.text((32, 24), L["diary"], font=f(38, "SemiBold"), fill=(255, 255, 255))
-    grades = [("5", (46, 140, 90)), ("4", (46, 140, 90)), ("2", (215, 50, 50)), ("5", (46, 140, 90))]
+    ok, bad = (46, 140, 90), (215, 50, 50)
+    grades = [(g, bad if g in ("2", "F") else ok) for g in L.get("grades", ["5", "4", "2", "5"])]
     for i, (s, (g, c)) in enumerate(zip(L["subj"], grades)):
         y = 120 + i * 104
         d.line([(32, y + 92), (W - 32, y + 92)], fill=(225, 228, 232), width=2)
@@ -187,4 +201,5 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     make(UZ, "uz")
     make(KZ, "kz")
+    make(EN, "en")
     print(sorted(p.name for p in OUT.iterdir()))
