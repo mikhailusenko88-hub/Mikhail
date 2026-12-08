@@ -1986,6 +1986,16 @@
    "link": "https://youtube.com/shorts/Amk_x5Fb9uw",
    "title": "Qaynonam: «Ertaga ozgina mehmon» 😂 Yozishma · Переписка со свекровью #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 2,
+   "league": "chat",
+   "no": 7,
+   "final": false,
+   "link": "https://youtube.com/shorts/RRPs9gBD3v8",
+   "title": "Taksi: «Oq Cobalt, yetib keldim» 😂 Yozishma · Переписка с таксистом #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2002,7 +2012,13 @@
   "UgwVry8kVEL3Ul3m5ON4AaABAg",
   "UgzWX5C42gsBX3JRYEp4AaABAg",
   "Ugwo7bhdrnGTrvmTe194AaABAg",
-  "Ugz3lcaYhZh81sVNt8N4AaABAg"
+  "Ugz3lcaYhZh81sVNt8N4AaABAg",
+  "UgwneDiOr-p8KpvEoDl4AaABAg",
+  "UgyetvjxW3FNz5UIfvt4AaABAg",
+  "Ugw3aDILe0nMls8qhOV4AaABAg",
+  "UgzJOzJuGuKx-xm2wq54AaABAg",
+  "Ugzf8PXIR7ZrArthxoZ4AaABAg",
+  "UgyAwgf2mV_Ar7leYGN4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2690,6 +2706,7 @@
   "uz_oyi_seul",
   "uz_guruh_tort",
   "uz_xotin_kun",
-  "uz_qaynona"
+  "uz_qaynona",
+  "uz_taksi"
  ]
 }

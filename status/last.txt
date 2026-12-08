@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-08 слот 1: переписка №6 uz_qaynona https://youtube.com/shorts/Amk_x5Fb9uw, за 46 с
+ВЫЛОЖЕНО 2026-12-08 слот 2: переписка №7 uz_taksi https://youtube.com/shorts/RRPs9gBD3v8, за 44 с
 
 {
- "title": "Qaynonam: «Ertaga ozgina mehmon» 😂 Yozishma · Переписка со свекровью #shorts",
- "description": "Qaynonam bilan yozishma 🙂\n\n— Kelinjon, ertaga mehmonlar keladi\n— Xoʻp, oyijon. Necha kishi?\n— Ozgina, 30 kishi\n— 30?! 👀\n— Faqat yaqinlar ❤️\n— Uzoqlari-chi?\n— Ular toʻyga keladi 🙂\n\nПереписка (перевод):\n— Невестушка, завтра гости придут\n— Хорошо, мама. Сколько человек?\n— Немного, 30 человек\n— 30?!\n— Только самые близкие ❤️\n— А дальние?\n— Те придут на свадьбу 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Taksi: «Oq Cobalt, yetib keldim» 😂 Yozishma · Переписка с таксистом #shorts",
+ "description": "Taksi bilan yozishma 🙂\n\n— Yetib keldim\n— Qayerdasiz? Koʻrmayapman\n— Oq Cobalt\n— Bu yerda 10 ta oq Cobalt turibdi 😅\n— Men qoʻl silkityapman\n— Hammasi qoʻl silkityapti 🤣\n\nПереписка (перевод):\n— Я подъехал\n— Где вы? Не вижу\n— Белый Cobalt\n— Тут стоят 10 белых Cobalt 😅\n— Я машу рукой\n— Все машут рукой 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-11:35:32 режим publish, событие workflow_dispatch
-11:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-11:35:47 комментарии: роликов просмотрено: 15, комментариев: 10
-11:35:47 комментариев новых: 7, просьб: 0
-11:35:50   переписка uz_qaynona: 7 сообщений, ролик 17.8 с
-11:36:15 переписка uz_qaynona отрендерена за 29 с
-11:36:15 переписка №6: uz_qaynona (chat/uz_qaynona.mp4, 3.7 МБ)
-11:36:17 YouTube: https://youtube.com/shorts/Amk_x5Fb9uw
-11:36:18 в плейлисте
-11:36:18 статус: public uploaded
+15:46:00 режим publish, событие workflow_dispatch
+15:46:00 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+15:46:16 комментарии: роликов просмотрено: 15, комментариев: 16
+15:46:16 комментариев новых: 6, просьб: 0
+15:46:20   переписка uz_taksi: 6 сообщений, ролик 15.7 с
+15:46:41 переписка uz_taksi отрендерена за 25 с
+15:46:41 переписка №7: uz_taksi (chat/uz_taksi.mp4, 1.0 МБ)
+15:46:43 YouTube: https://youtube.com/shorts/RRPs9gBD3v8
+15:46:44 в плейлисте
+15:46:44 статус: public uploaded
