@@ -24,7 +24,7 @@ from pathlib import Path
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SLOTS = {1: (12, 30), 2: (18, 0), 3: (22, 0)}         # часы и минуты по Индии (IST)
 LEAD_MIN = 40                                          # запуск не раньше чем за 40 мин до слота
-START = dt.date(2026, 12, 9)                           # до этой даты — не выкладываем
+START = dt.date(2026, 12, 8)                           # Михаил 8.12: выложить уже сегодня, в вечерний пик Индии
 PLAYLIST = "Ghar Ki Chat 😂 Family WhatsApp Chats"
 BRANCH = "hi-chat"
 LOG = []
@@ -79,7 +79,7 @@ def due_slot(now, history):
     если запуск ушёл за полночь."""
     done = {(h.get("date"), h.get("slot")) for h in history}
     cands = []
-    if now.hour < 4:
+    if now.hour < 1:                       # вечерний слот вчера — только до часа ночи (дальше пик Индии кончился)
         cands.append((now.date() - dt.timedelta(days=1), 3))
     for s in sorted(SLOTS):
         if now >= slot_time(now.date(), s) - dt.timedelta(minutes=LEAD_MIN):
@@ -182,7 +182,12 @@ def main():
     log(f"режим {mode}, событие {os.environ.get('EVENT')}")
     if mode == "login":
         then = req.get("then", "none")
-        if not login() or then not in ("publish", "test", "check"):
+        import ytkey
+        if ytkey.credentials():                 # вход уже сделан (второй запуск в очереди) — сразу дальше
+            log("вход в канал уже сделан — пропускаю")
+        elif not login():
+            return
+        if then not in ("publish", "test", "check"):
             return
         mode = req["mode"] = then
     if mode == "check":

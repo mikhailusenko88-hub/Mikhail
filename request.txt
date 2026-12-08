@@ -1,3 +1,3 @@
-# 2026-12-08 20:15 МСК — вход в канал Ghar Ki Chat (код в status/login.txt), потом пробная сборка без выкладки
+# 2026-12-08 20:40 МСК — вход в канал Ghar Ki Chat (код в status/login.txt), сразу после входа — первая переписка (вечерний пик Индии)
 mode: login
-then: test
+then: publish
