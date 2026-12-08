@@ -1,24 +1,24 @@
-URL: https://peterburg2.ru/comp/dizaynery_interera
+URL: https://peterburg2.ru/comp/8-k-1-237829.html
 КОД: 200
 ЗАГОЛОВКИ:
 Server: ddos-guard
 Connection: close
-Set-Cookie: __ddg8_=enxiDWTmshpocavt; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:41:08 GMT
-Set-Cookie: __ddg10_=1796710868; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:41:08 GMT
-Set-Cookie: __ddg9_=74.249.62.144; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:41:08 GMT
+Set-Cookie: __ddg8_=lkGJo987rW9fGjK6; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:42:34 GMT
+Set-Cookie: __ddg10_=1796710954; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:42:34 GMT
+Set-Cookie: __ddg9_=3.41.210.134; Domain=.peterburg2.ru; Path=/; Expires=Tue, 08-Dec-2026 06:42:34 GMT
 Content-Security-Policy: upgrade-insecure-requests;
-Set-Cookie: __ddg1_=l18e6HDgCGmjJZS2ewgz; Domain=.peterburg2.ru; HttpOnly; Path=/; Expires=Wed, 08-Dec-2027 06:21:08 GMT
-Date: Tue, 08 Dec 2026 06:21:08 GMT
+Set-Cookie: __ddg1_=urcgIfgP6wBmSiGcm7iF; Domain=.peterburg2.ru; HttpOnly; Path=/; Expires=Wed, 08-Dec-2027 06:22:34 GMT
+Date: Tue, 08 Dec 2026 06:22:34 GMT
 Content-Type: text/html; charset=utf-8
 Vary: Accept-Encoding
-Set-Cookie: pd4=u35mn9s2q1l0vt0srsfj4veg27; expires=Tue, 15-Dec-2026 06:21:08 GMT; Max-Age=604800; path=/; domain=peterburg2.ru
+Set-Cookie: pd4=10vhiuj03g0erthhrehnlab9n2; expires=Tue, 15-Dec-2026 06:22:34 GMT; Max-Age=604800; path=/; domain=peterburg2.ru
 Expires: Thu, 19 Nov 1981 08:52:00 GMT
 Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
 Pragma: no-cache
 Set-Cookie: _mobile_detect=computer; path=/
 Transfer-Encoding: chunked
 
-Дизайнеры интерьера компании категории Проектирование / Строительство / Ремонт 
+8 к 1: дизайн-студия. Набережная реки Мойки, 81 Дизайнеры интерьера 
  Декабрь 
  2026 
  Пн
@@ -470,123 +470,79 @@ Transfer-Encoding: chunked
  Забыли пароль? 
  Еще нет аккаунта? 
  Зарегистрироваться 
- Концерт группы "Radio Tapok" 
- Концерт "Орган при свечах" 
+ Концерт "Новый год в Хогвартсе" 
  Выставка "Фотография. Изобретая цвет" 
- Международный зимний фестиваль "Площадь Искусств" 
+ Праздничная программа "От Вивальди до Jingle Bells" 
+ Концерт "Орган при свечах" 
  Гид Петербург2 
  / Компании 
+ / Дизайнеры интерьера 
+ 8 к 1 
+ дизайн-студия 
+ (812) 930-47-95 
+ Россия 
+ Санкт-Петербург 
+ Набережная реки Мойки, 81 
+ 8 к 1
+ Адрес:
+ Набережная реки Мойки, 81
+ Телефон:
+ показать телефон 
+ Раздел:
  Дизайнеры интерьера 
- Все компании 
- Выберите район 
- Адмиралтейский 
- Василеостровский 
- Выборгский 
- Калининский 
- Кировский 
- Красногвардейский 
- Красносельский 
- Московский 
- Невский 
- Петроградский 
- Петродворцовый 
- Приморский 
- Фрунзенский 
- Центральный 
- Выберите станцию метро 
- Автово 
+ Ближайшие станции метро:
  Адмиралтейская 
- Академическая 
- Александра Невского площадь 
- Балтийская 
- Большевиков проспект 
- Василеостровская 
- Ветеранов проспект 
- Владимирская 
- Волковская 
- Восстания площадь 
- Выборгская 
- Горьковская 
- Гостиный двор 
- Гражданский проспект 
- Звенигородская 
- Кировский завод 
- Комендантский проспект 
- Крестовский остров 
- Купчино 
- Ладожская 
- Ленинский проспект 
- Лесная 
- Лиговский проспект 
- Международная 
- Московская 
- Московские ворота 
- Мужества площадь 
- Нарвская 
- Невский проспект 
- Новочеркасская 
- Обводный канал 
- Обухово 
- Озерки 
- Парк Победы 
- Парнас 
- Петроградская 
- Пионерская 
- Приморская 
- Просвещения проспект 
- Пушкинская 
- Садовая 
- Спортивная 
- Старая деревня 
- Технологический институт 
- Удельная 
- Черная речка 
- Чернышевская 
- Чкаловская 
- Электросила 
- 8 к 1 дизайн-студия, Набережная реки Мойки, 81, Показать телефон 
- Мастерские Андрея Петрова ООО ремонтно-дизайнерская компания, Васи Алексеева, 21Б, Показать телефон 
- Ди студия дизайна, Московская (Пушкин), 35 лит А, Показать телефон 
- Мегаполис-Дизайн проектно-ремонтная компания, Спасский пер, 2, Показать телефон 
- Петербургский Интерьер дизайн-студия, Люботинский проспект, 5, Показать телефон 
- ЯРО дизайн-студия, Набережная Обводного канала, 60, Показать телефон 
- Архитектурно-художественная мастерская Титова ООО, 9-я линия В.О., 32, Показать телефон 
- СертЭлит-Арт дизайн-студия, 24-я линия В.О., 25а к2 лит А, Показать телефон 
- ПРАКСИС мастерская интерьера, Кропоткина, 1, Показать телефон 
- Asvstudio дизайн-студия интерьера, Тучков пер, 11, Показать телефон 
- Практика ООО проектная фирма, 26-я линия В.О., 9а, Показать телефон 
- ЛИНИЯ дизайн-студия, Петроградская Набережная, 36 лит А, Показать телефон 
- Алсима ООО проектная компания, Гражданский проспект, 113 к3, Показать телефон 
- М4 архитектурная студия, Моисеенко, 22, Показать телефон 
- Стиль дизайн-студия, Профессора Попова, 43, Показать телефон 
- Алгоритм 7 ООО архитектурно-дизайнерское бюро, Октябрьская Набережная, 6, Показать телефон 
- РеСТ ООО ремонтно-проектная компания, Берёзовая (Павловск), 25, Показать телефон 
- Арт Деко студия архитектуры и дизайна профессора Горюнова, Красноармейская 2-я, 13, Показать телефон 
- Лаборатория Дизайна ООО, Новолитовская, 15а, Показать телефон 
- Aggadesign архитектурно-дизайнерская студия, Будапештская, 97 к2 лит А, Показать телефон 
- Фундамент группа компаний, Красноармейская 1-я, 15, Показать телефон 
- Инжиком-Проект проектно-дизайнерская компания, Стахановцев, 14 к1, Показать телефон 
- Пятый Океан дизайн-студия, Фабричная (Петергоф), 1, Показать телефон 
- Ремосфера ремонтно-дизайнерская компания, Малая Морская, 19, Показать телефон 
- Евростиль студия ремонта и дизайна, Красноармейская 1-я, 8-10, Показать телефон 
- Form-AT дизайн-студия, 26-я линия В.О., 5 к4, Показать телефон 
- UraGranada дизайн-студия, Кронверкский проспект, 75, Показать телефон 
- Art Spice дизайн-студия, Набережная реки Мойки, 31, Показать телефон 
- Арт-Интерьеры дизайн-студия, Шпалерная, 54, Показать телефон 
- Privilege проектно-дизайнерская фирма, Невский проспект, 1, Показать телефон 
- RHIZOME GROUP дизайн-студия, Гражданская, 20-22, Показать телефон 
- New Interior бюро архитектуры и дизайна, Набережная реки Мойки, 35, Показать телефон 
- Зодчие ЗАО архитектурно-строительная компания, Гороховая, 25, Показать телефон 
- INterno дизайн-студия, ул. Миллионная, д.4/1
-, Показать телефон 
- Мика бюро дизайна, Малый проспект П.С., 2, Показать телефон 
- Vesterias-group проектно-дизайнерская компания, Серпуховская, 10, Показать телефон 
- Вест Проект дизайн-студия, Большая Разночинная, 7, Показать телефон 
- Гармония дизайн-бюро, Композиторов, 4, Показать телефон 
- Art Land дизайн-студия, 22-я линия В.О., 3 к1, Показать телефон 
- Milagro студия дизайна, Профессора Попова, 23, Показать телефон 
- 1 2 3 4 5 
-Показано с 1 по 40 
+ Район:
+ Адмиралтейский 
+ Все объекты категории Дизайнеры интерьера 
+ Фото добавлено пользователем сайта. В контактных данных, карте или адресе есть неточность? Расскажите нам об этом 
+ Вы владелец? Нажмите , чтобы поправить информацию 
+ Адрес 8 к 1 на карте: Набережная реки Мойки, 81 
+ Карта 
+ Панорама улицы 
+ Выберите тип маршрута и кликните на карте для указания места отправления
+ Как добраться
+ Авто 
+ Общ. траспорт 
+ Пешком 
+ Проложить маршрут 
+ От текущего местоположения 
+ От точки на карте 
+ Маршрут 
+ дизайн-студия
+ Комментарии пользователей 
+ Оставить отзыв
+ Комментарии от
+ зарегистрированных 
+пользователей
+отображаются сразу.
+ Войти через 
+ Спасибо за ваш комментарий.
+ Он будет опубликован сразу же после проверки модератором.
+ Написать еще комментарий 
+ Ваше имя
+ Дизайнеры интерьера рядом
+ Privilege ~ 435 метра 
+ проектно-дизайнерская фирма, Невский проспект, 1 
+ Opus Magnum ~ 436 метров 
+ студия дизайна и ремонта, Спасский пер, 2 
+ Mary-Exclusive ~ 914 метров 
+ студия интерьера, Галерная, 19 
+ New Interior ~ 967 метров 
+ бюро архитектуры и дизайна, Набережная реки Мойки, 35 
+ Art Spice ~ 1.0 км 
+ дизайн-студия, Набережная реки Мойки, 31 
+ Prestige Deco ~ 1.2 км 
+ ООО проектно-ремонтная компания, Набережная канала Грибоедова, 3 
+ Loka-ok ~ 1.2 км 
+ дизайн-студия, Конюшенная площадь, 2 
+ INterno ~ 1.4 км 
+ дизайн-студия
+, ул. Миллионная, д.4/1
+ Asvstudio ~ 1.9 км 
+ дизайн-студия интерьера, Тучков пер, 11 
+ NOVA-строй ~ 2.7 км 
+ проектно-ремонтная компания, Рижский проспект, 23 
  Читайте по теме:
  -->
  Почему старые квартиры реже требовали постоянной уборки
@@ -744,12 +700,12 @@ Transfer-Encoding: chunked
  Найти на карте 
  Поиск по сайту 
  -->
+ Магия, криминал и звёздный каст: режиссёр Андрей Туманов рассказал о создании «Тайного города»
+ Интервью с Анной Ратниковой — о секретах молодости, здоровье после 60 и работе с Прохором Шаляпиным в шоу «Хочу жить вечно»
  «Человеку нужен человек»: актёр Александр Мартынов — о будущем кино в эпоху искусственного интеллекта
  Маргарита Дьяченкова — о мистике, любви в «Нерожденной» и Петербурге, который её завораживает
- Последний шанс увидеть Шишкина: афиша Петербурга на 7–8 ноября
- Интервью с Анной Ратниковой — о секретах молодости, здоровье после 60 и работе с Прохором Шаляпиным в шоу «Хочу жить вечно»
- Магия, криминал и звёздный каст: режиссёр Андрей Туманов рассказал о создании «Тайного города»
  Куда сходить с ребёнком 7–8 лет: 10 меств Петербурге, где будет интересно и детям, и взрослым
+ Последний шанс увидеть Шишкина: афиша Петербурга на 7–8 ноября
  Хочешь получать все
 самое интересное
 каждый четверг?
@@ -779,7 +735,6 @@ Transfer-Encoding: chunked
 ' + window.location.href + '
 /
 //peterburg2.ru/about.html
-//peterburg2.ru/comp/dizaynery_interera?p=2
 //peterburg2.ru/disclaimer.html
 //peterburg2.ru/personaldata.html
 //vk.com/peterburg2
@@ -788,115 +743,34 @@ Transfer-Encoding: chunked
 /apple-touch-icon.png
 /articles/
 /comp/
-/comp/8-k-1-237829.html
-/comp/aggadesign-237667.html
-/comp/algoritm-7-237677.html
-/comp/alsima-237822.html
-/comp/arhitekturnohudozhestvennaya-masterskaya-titova-237688.html
-/comp/art-deko-237781.html
-/comp/art-land-237702.html
 /comp/art-spice-237772.html
-/comp/artinterery-237814.html
-/comp/asvstudio-237668.html
-/comp/di-237729.html
+/comp/art_spice.html?section_alias=dizaynery_interera
+/comp/artur-237742.html
+/comp/asvstudio.html?section_alias=dizaynery_interera
 /comp/dizaynery_interera
-/comp/dizaynery_interera/rayon/1/
-/comp/dizaynery_interera/rayon/13/
-/comp/dizaynery_interera/rayon/14/
-/comp/dizaynery_interera/rayon/16/
-/comp/dizaynery_interera/rayon/17/
-/comp/dizaynery_interera/rayon/18/
-/comp/dizaynery_interera/rayon/19/
-/comp/dizaynery_interera/rayon/2/
 /comp/dizaynery_interera/rayon/20/
-/comp/dizaynery_interera/rayon/4/
-/comp/dizaynery_interera/rayon/5/
-/comp/dizaynery_interera/rayon/6/
-/comp/dizaynery_interera/rayon/8/
-/comp/dizaynery_interera/rayon/9/
-/comp/dizaynery_interera/underground/154/
-/comp/dizaynery_interera/underground/155/
-/comp/dizaynery_interera/underground/156/
-/comp/dizaynery_interera/underground/157/
-/comp/dizaynery_interera/underground/158/
-/comp/dizaynery_interera/underground/159/
-/comp/dizaynery_interera/underground/160/
-/comp/dizaynery_interera/underground/161/
-/comp/dizaynery_interera/underground/162/
-/comp/dizaynery_interera/underground/163/
-/comp/dizaynery_interera/underground/164/
-/comp/dizaynery_interera/underground/165/
-/comp/dizaynery_interera/underground/166/
-/comp/dizaynery_interera/underground/172/
-/comp/dizaynery_interera/underground/173/
-/comp/dizaynery_interera/underground/174/
-/comp/dizaynery_interera/underground/175/
-/comp/dizaynery_interera/underground/176/
-/comp/dizaynery_interera/underground/178/
-/comp/dizaynery_interera/underground/179/
-/comp/dizaynery_interera/underground/180/
-/comp/dizaynery_interera/underground/183/
-/comp/dizaynery_interera/underground/184/
-/comp/dizaynery_interera/underground/185/
-/comp/dizaynery_interera/underground/186/
-/comp/dizaynery_interera/underground/187/
-/comp/dizaynery_interera/underground/188/
-/comp/dizaynery_interera/underground/189/
-/comp/dizaynery_interera/underground/190/
-/comp/dizaynery_interera/underground/191/
-/comp/dizaynery_interera/underground/192/
-/comp/dizaynery_interera/underground/193/
-/comp/dizaynery_interera/underground/195/
-/comp/dizaynery_interera/underground/197/
-/comp/dizaynery_interera/underground/198/
-/comp/dizaynery_interera/underground/200/
-/comp/dizaynery_interera/underground/202/
-/comp/dizaynery_interera/underground/203/
-/comp/dizaynery_interera/underground/204/
-/comp/dizaynery_interera/underground/205/
-/comp/dizaynery_interera/underground/207/
-/comp/dizaynery_interera/underground/208/
-/comp/dizaynery_interera/underground/209/
-/comp/dizaynery_interera/underground/210/
-/comp/dizaynery_interera/underground/211/
-/comp/dizaynery_interera/underground/214/
-/comp/dizaynery_interera/underground/215/
-/comp/dizaynery_interera/underground/244/
-/comp/dizaynery_interera/underground/245/
 /comp/dizaynery_interera/underground/246/
-/comp/dizaynery_interera?p=2
-/comp/dizaynery_interera?p=3
-/comp/dizaynery_interera?p=4
-/comp/dizaynery_interera?p=5
-/comp/evrostil-237782.html
-/comp/format-237724.html
-/comp/fundament-237721.html
-/comp/garmoniya-237764.html
-/comp/interno-237725.html
-/comp/inzhikomproekt-237692.html
-/comp/laboratoriya-dizayna-237731.html
-/comp/liniya-237732.html
-/comp/m4-237689.html
-/comp/masterskie-andreya-petrova-237810.html
+/comp/fenshuy-centr-olesi-runovoy-237758.html
+/comp/format-a5-fontanka-237709.html
+/comp/interno.html?section_alias=dizaynery_interera
+/comp/kub-237784.html
+/comp/lokaok.html?section_alias=dizaynery_interera
+/comp/maryexclusive.html?section_alias=dizaynery_interera
 /comp/megapolisdizayn-237700.html
-/comp/mika-237805.html
-/comp/milagro-237738.html
 /comp/new-interior-237652.html
-/comp/peterburgskiy-interer-237755.html
-/comp/praksis-237733.html
-/comp/praktika-237823.html
+/comp/new_interior.html?section_alias=dizaynery_interera
+/comp/novastroy.html?section_alias=dizaynery_interera
+/comp/opus-magnum-237672.html
+/comp/opus_magnum.html?section_alias=dizaynery_interera
+/comp/pocherk-dizaynera-237681.html
+/comp/prestige_deco.html?section_alias=dizaynery_interera
 /comp/privilege-237685.html
-/comp/pyatyy-okean-237706.html
+/comp/privilege.html?section_alias=dizaynery_interera
 /comp/remosfera-237674.html
-/comp/rest-237824.html
 /comp/rhizome-group-237713.html
-/comp/sertelitart-237675.html
-/comp/stil-237757.html
-/comp/uragranada-237802.html
-/comp/vest-proekt-237744.html
-/comp/vesteriasgroup-237698.html
-/comp/yaro-237734.html
+/comp/znakomye-stroiteli-237716.html
 /comp/zodchie-237749.html
+/complaint/add
 /css/adaptive_fixes_14014.css?v=2
 /css/alex/common.css?v=2
 /css/alex/cookiePopup-style.css?v=2
@@ -908,6 +782,7 @@ Transfer-Encoding: chunked
 /css/patch2.css
 /css/print.css
 /css/style.css?x=2.2
+/css/voting.css
 /deti/
 /eatplaces/
 /events/2026/12/07/
@@ -966,7 +841,9 @@ Transfer-Encoding: chunked
 /favicon-32x32.png
 /favicon.svg
 /free/
+/js/colorbox/colorbox.css
 /js/tiny_box/style.css
+/js/tipsy/tipsy.css
 /kino/
 /map/
 /mostspb.html
@@ -1005,6 +882,7 @@ Transfer-Encoding: chunked
 /restplaces/172/
 /restplaces/380/
 /restplaces/386/
+/routing/routing.css
 /s/
 /search
 /site.webmanifest
@@ -1018,16 +896,16 @@ Transfer-Encoding: chunked
 /travel/eng/
 /vendor/sfJqueryReloadedPlugin/css/blitzer/jquery-ui-1.9.2.custom.css
 /vendor/sfJqueryReloadedPlugin/css/form.styler.css
-http://peterburg2.ru/events/mezhdunarodnyy-zimniy-festival-ploshhad-iskusstv-266194.html
 https://dzen.ru/peterburg2
 https://peterburg2.ru/articles/intervyu-s-annoy-ratnikovoy-o-sekretah-molodosti-zdorove-posle-60-i-rabote-s-prohorom-shalyapinym-v-260013.html
 https://peterburg2.ru/articles/kino-na-poroge-peremen-aleksandr-martynov-o-neyrosetyah-i-sudbe-aktyorskoy-professii-258945.html
 https://peterburg2.ru/articles/peterburg-zavorazhivaet-margarita-dyachenkova-ob-ermitazhe-ulice-rubinshteyna-i-puteshestvii-v-256866.html
 https://peterburg2.ru/articles/rezhissyor-andrey-tumanov-pro-serial-taynyy-gorod-aktyory-roskoshny-za-eto-ya-ruchayus-260636.html
 https://peterburg2.ru/articles/top10-kuda-shodit-s-pervoklassnikom-26508.html
-https://peterburg2.ru/comp/dizaynery_interera
+https://peterburg2.ru/comp/8-k-1-237829.html
+https://peterburg2.ru/events/novyy-god-v-hogvartse-imperial-holl-283320.html
 https://peterburg2.ru/events/organ-pri-svechah-210490.html
-https://peterburg2.ru/events/radio-tapok-281795.html
+https://peterburg2.ru/events/prazdnichnaya-programma-ot-vivaldi-do-jingle-bells-v-rotonde-doma-gollandskoy-cerkvi-290221.html
 https://peterburg2.ru/events/vystavka-fotografiya-izobretaya-cvet-286875.html
 https://peterburg2.ru/go/b/c/1/b/342
 https://peterburg2.ru/news/peterburg-ne-dast-skuchat-pyat-yarkih-sobytiy-blizhayshih-vyhodnyh-257582.html
