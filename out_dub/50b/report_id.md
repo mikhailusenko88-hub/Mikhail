@@ -1,12 +1,12 @@
 # Дубляж 50b → id
 
-Реплик 116, озвучено 116, понято в среднем 87.2%; плохо понятых 22: [0, 7, 10, 24, 80, 91, 99, 100, 108, 110, 126, 127, 129, 130, 146, 148, 149, 151, 156, 158, 167, 168]; ускорено больше ×1,15: [38, 80, 167]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 121.1 мин.
+Реплик 116, озвучено 116, понято в среднем 89.5%; плохо понятых 20: [0, 7, 10, 24, 80, 91, 99, 100, 108, 110, 126, 127, 129, 146, 148, 149, 151, 156, 158, 167]; ускорено больше ×1,15: [38, 80, 167]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 121.1 мин.
 
-Дублей на реплику: 3; естественность выбранных (UTMOS): 3.39. Подъём вопросов +3.0 пт: [12, 36, 41, 51, 59, 70, 87, 100, 117, 121, 146, 149, 156, 158, 166, 168, 175].
+Дублей на реплику: 3; естественность выбранных (UTMOS): 3.4. Подъём вопросов +3.0 пт: [12, 36, 41, 51, 59, 70, 87, 100, 117, 121, 146, 149, 156, 158, 166, 168, 175].
 
-Уверенность распознавателя, что это id (акцент — ниже; родной голос ≈ 0,9): **0.83**; по героям {'Барсик': 0.74, 'Пик': 0.88, 'Рон': 0.83, 'Топа': 0.83, 'Филя': 0.83}; родной образец героя (natref): ['Барсик', 'Пик', 'Рон', 'Топа', 'Филя'].
+Уверенность распознавателя, что это id (акцент — ниже; родной голос ≈ 0,9): **0.83**; по героям {'Барсик': 0.76, 'Пик': 0.88, 'Рон': 0.83, 'Топа': 0.82, 'Филя': 0.83}; родной образец героя (natref): ['Барсик', 'Пик', 'Рон', 'Топа', 'Филя'].
 
-Темп: по-русски 4.6 слог/с, здесь 4.9 слог/с; реплика длиннее русской в 1.04 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [128, 147, 148, 157, 166].
+Темп: по-русски 4.6 слог/с, здесь 4.9 слог/с; реплика длиннее русской в 1.04 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [128, 146, 147, 148, 157, 166].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -54,7 +54,7 @@
 | 63 | Рон | А моя шубка только гре́ет. И то не очень! | Buluku cuma bikin hangat. Itu pun sedikit! | 85.7 | 1 | 0.828 | 1.0 | 3.03 (2.87) | Buruku cuma bikin hangat, itu pun sedikit. |
 | 67 | Пик | Нарисую зайчика летом и зимой. | Aku gambar kelinci musim panas dan dingin. | 100.0 | 0 | 1.117 | 1.0 | 2.44 (1.88) | Aku gambar kelinci musim panas dan dingin. |
 | 68 | Пик | Вот летом. Заяц серый, как земля и сухая травка. Летом его тоже трудно заметить! | Ini musim panas. Kelinci abu-abu, seperti tanah dan rumput kering. Susah dilihat! | 100.0 | 0 | 1.009 | 1.1 | 5.31 (5.08) | Ini musim panas, kelinci abu-abu seperti tanah dan rumput kering, susah dilihat. |
-| 69 | Пик | А осенью у зайца растёт новая шубка. Белая-белая! Тёплая и пушистая. | Saat musim gugur, bulu baru kelinci tumbuh. Putih sekali! Hangat dan lembut. | 91.7 | 1 | 1.031 | 1.0 | 4.42 (4.21) | Saat musim gugur, bulu baru kelingci tumbuh, putih sekali hangat dan lembut. |
+| 69 | Пик | А осенью у зайца растёт новая шубка. Белая-белая! Тёплая и пушистая. | Saat musim gugur, bulu baru kelinci tumbuh. Putih sekali! Hangat dan lembut. | 100.0 | 0 | 1.092 | 1.12 | 4.43 (4.21) | Saat musim gugur, bulu baru kelinci tumbuh, putih sekali, hangat dan lembut. |
 | 70 | Филя | Значит, у меня две шубки? Летняя и зимняя? | Jadi buluku ada dua? Musim panas dan dingin? | 87.5 | 1 | 0.846 | 1.0 | 3.24 (3.48) | Jadi puluhku ada dua, musim panas dan dingin. |
 | 71 | Пик | Да! Весной белая шерсть выпадает, и растёт серая. А осенью снова белая. | Ya! Di musim semi bulu putih rontok, tumbuh yang abu-abu. Musim gugur putih lagi. | 86.7 | 1 | 1.077 | 1.0 | 4.43 (4.21) | Jadi musim semi bulu putih rontok tumbuh yang abu-abu, musim gugur putih lagi. |
 | 72 | Рон | Как у меня! Летом кепка, а зимой… тоже кепка! | Seperti aku! Panas pakai topi, dingin… juga topi! | 100.0 | 0 | 0.9 | 1.0 | 3.74 (3.87) | Seperti aku, panas pakai topi, dingin juga topi. |
@@ -72,7 +72,7 @@
 | 96 | Рон | Ага! Что-то прыгнуло! Вижу зайчика! | Aha! Ada yang melompat! Itu kelinci! | 100.0 | 0 | 0.9 | 1.0 | 2.84 (3.05) | Aha, ada yang melompat, itu kelinci. |
 | 97 | Пик | Вот! Пока заяц сидит тихо, его не ви́дно. А когда прыгает, ви́дно. | Nah! Kalau kelinci diam, tak kelihatan. Kalau melompat, kelihatan. | 88.9 | 1 | 0.995 | 1.0 | 3.88 (3.94) | Nah, kalau gerinci diam, tak kelihatan, kalau melompat kelihatan. |
 | 98 | Барсик | А ещё на снегу остаются следы. По следам можно найти зайчика. | Di salju juga ada jejak. Dari jejaknya, kelinci bisa ditemukan. | 100.0 | 0 | 1.0 | 1.0 | 3.95 (3.8) | Di salju juga ada jejak. Dari jejaknya, kelinci bisa ditemukan. |
-| 99 | Филя | А я хитрый! Я петляю. Прыгаю туда, пото́м сюда. И путаю следы! | Aku cerdik! Aku lari zig-zag, ke sana, lalu ke sini. Jejakku kusut! | 46.2 | 4 | 1.0 | 1.0 | 5.12 (5.22) | Aku ceritik, aku lari ziksat, kesama lalu kesini. Jejakku kusut. |
+| 99 | Филя | А я хитрый! Я петляю. Прыгаю туда, пото́м сюда. И путаю следы! | Aku pintar! Aku lari zig-zag, ke sana dan ke sini. Jejakku jadi kusut! | 78.6 | 3 | 1.0 | 1.0 | 5.29 (5.22) | Aku pintar. Aku lari ziksa ke sana dan ke sini. Sejak ku jadi kusut. |
 | 100 | Рон | Петляет? Как запутанная верёвочка? | Zig-zag? Seperti tali yang kusut? | 66.7 | 2 | 0.8 | 1.0 | 2.45 (2.74) | Zik-zak seperti tali yang kusut. |
 | 106 | Пик | Да! Настоящие зайцы так и делают. Лиса идёт по следу и запутывается. | Ya! Kelinci sungguhan memang begitu. Rubah ikut jejak, lalu bingung. | 90.0 | 1 | 0.893 | 1.05 | 4.35 (4.13) | Dia kelinci sungguhan memang begitu, rubah ikut jejak lalu bingung. |
 | 108 | Рон | А я ещё вижу голубой шарф! Зайчик в шарфе! | Aku juga lihat syal biru! Kelinci pakai syal! | 75.0 | 2 | 1.0 | 1.0 | 3.16 (3.11) | Aku juga lihat sial biru kelinci pakai sialan. |
@@ -91,23 +91,23 @@
 | 127 | Топа | А мой дядя — белый медве́дь! Он белый всегда! И зимой, и летом! | Pamanku beruang kutub! Dia selalu putih, musim apa pun! | 77.8 | 1 | 0.828 | 1.0 | 4.31 (4.51) | Pamanku beruang kutub, dia selalu putih musim apapun. |
 | 128 | Пик | Верно! Белый медве́дь живёт далеко на севере. Там снег и лёд почти круглый год. Поэтому ему́ не надо менять шубку. | Betul! Beruang kutub tinggal jauh di utara. Di sana hampir sepanjang tahun ada salju dan es. Jadi dia tak perlu ganti bulu. | 100.0 | 0 | 1.251 | 1.0 | 5.99 (6.37) | Betul, beruang kutub tinggal jauh di utara. Di sana hampir sepanjang tahun ada salju dan es, jadi dia tak perlu ganti bulu. |
 | 129 | Филя | А Топа коричневый. Значит, Топе в снегу прятаться трудно! | Tapi Topa cokelat. Jadi Topa susah sembunyi di salju! | 77.8 | 2 | 0.92 | 1.0 | 4.16 (4.08) | Tapi topa koplat jadi topa susah sembunyi di Saoju. |
-| 130 | Топа | А мне и не надо! Я зимой сплю в берлоге! | Tak perlu! Musim dingin aku tidur di sarang! | 87.5 | 2 | 0.92 | 1.08 | 2.66 (2.44) | Tak pal lo, musim dingin aku tidur di sarang. |
+| 130 | Топа | А мне и не надо! Я зимой сплю в берлоге! | Tak perlu! Musim dingin aku tidur di sarang! | 87.5 | 1 | 1.0 | 1.0 | 2.56 (2.44) | Tak perlu, mesin dingin aku tidur di sarang. |
 | 136 | Рон | А я хочу, как Филя! Зимой белым, а летом серым! | Aku mau seperti Filya! Dingin putih, panas abu-abu! | 88.9 | 1 | 1.0 | 1.0 | 3.68 (3.67) | Aku mau seperti Filia, dingin putih, panas abu-abu. |
 | 138 | Барсик | Рон, ты и так серый! Летом ты уже́ в маскировке! | Ron, kamu kan abu-abu! Musim panas, sudah kamuflase! | 100.0 | 0 | 1.0 | 1.05 | 3.31 (3.08) | Ron, kamu kan abu-abu. Musim panas sudah kamuflase. |
 | 139 | Рон | Ура! Значит, я наполовину заяц! | Horé! Jadi aku setengah kelinci! | 80.0 | 1 | 1.0 | 1.0 | 2.53 (2.54) | Whore. Jadi aku setengah kelinci. |
 | 145 | Барсик | А теперь игра! Ви́дно на снегу или не ви́дно? Я спрашиваю, вы отвечаете! | Ayo main! Kelihatan di salju atau tidak? Aku bertanya, kalian menjawab! | 100.0 | 0 | 1.0 | 1.0 | 4.93 (5.53) | Ayo main, kelihatan di salju atau tidak aku bertanya, kalian menjawab. |
-| 146 | Барсик | Белый зайчик? | Kelinci putih? | 0.0 | 2 | 0.9 | 1.0 | 1.23 (1.03) | Kalian cipote. |
+| 146 | Барсик | Белый зайчик? | Kalau kelinci putih? | 66.7 | 1 | 1.32 | 1.0 | 0.9 (1.03) | Kalau kurinci putih. |
 | 147 | Топа | Не ви́дно! | Tak kelihatan! | 100.0 | 0 | 1.301 | 1.0 | 0.97 (0.8) | Tak kelihatan. |
 | 148 | Пик | Не ви́дно! | Tak kelihatan! | 0.0 | 1 | 1.448 | 1.0 | 0.88 (0.62) | Coklihatan! |
 | 149 | Барсик | Рыжий котик? | Kucing oranyé? | 50.0 | 1 | 1.0 | 1.0 | 1.16 (0.96) | Kucing orangnya. |
-| 151 | Филя | Ви́дно! Ты рыжий, как морковка! | Kelihatan! Oranyé, kayak wortel! | 50.0 | 2 | 0.978 | 1.03 | 2.38 (2.15) | Kelihatan oranya kayak wartela. |
-| 156 | Барсик | Белая куропатка? | Si puyuh salju? | 0.0 | 3 | 0.828 | 1.15 | 1.43 (1.21) | Tipu US Audio? |
+| 151 | Филя | Ви́дно! Ты рыжий, как морковка! | Kelihatan! Oranyé, kayak wortel! | 75.0 | 1 | 0.92 | 1.06 | 2.38 (2.15) | Kelihatan, kornya kayak wortel. |
+| 156 | Барсик | Белая куропатка? | Burung puyuh putih? | 33.3 | 2 | 0.92 | 1.0 | 1.36 (1.21) | Kurung puyuh poteh. |
 | 157 | Пик | Не ви́дно! Она белая, как снег! | Tak kelihatan! Putih seperti salju! | 100.0 | 0 | 1.302 | 1.11 | 2.0 (1.78) | Tak kelihatan putih seperti salju. |
 | 158 | Барсик | Коричневый медвежонок? | Beruang cokelat? | 50.0 | 1 | 0.9 | 1.0 | 1.52 (1.42) | Beruang coklat. |
 | 160 | Рон | Ви́дно! Топа на снегу, как шоколадка! | Kelihatan! Topa di salju seperti cokelat! | 83.3 | 1 | 1.012 | 1.04 | 2.98 (2.75) | Kelihatan, topa di salju seperti koklat. |
 | 166 | Барсик | Белый песец? | Rubah kutub putih? | 100.0 | 0 | 1.317 | 1.0 | 0.95 (0.95) | Rubah kutub putih. |
 | 167 | Топа | Не ви́дно! Он же белый! | Tak kelihatan, kan putih! | 75.0 | 1 | 1.0 | 1.33 | 1.83 (1.56) | Untuk kelihatan, kan putih? |
-| 168 | Барсик | Зелёная лягушка? | Katak hijau? | 0.0 | 1 | 0.828 | 1.0 | 1.34 (1.26) | Katakijau. |
+| 168 | Барсик | Зелёная лягушка? | Kalau katak hijau? | 100.0 | 0 | 0.846 | 1.04 | 1.47 (1.26) | Kalau katak hijau. |
 | 169 | Пик | Зимой лягушка спит под водой. Её на снегу вообще нет! | Musim dingin katak tidur di bawah air. Tak ada di salju! | 100.0 | 0 | 0.974 | 1.04 | 3.46 (3.23) | Musim dingin katak tidur di bawah air, tak ada di salju. |
 | 175 | Барсик | А Рон в кепке? | Kalau Ron bertopi? | 100.0 | 0 | 0.975 | 1.07 | 1.25 (1.02) | Kalau RON bertopi, |
 | 176 | Рон | Ви́дно! Я самый заметный! | Aku paling kelihatan! | 100.0 | 0 | 0.9 | 1.0 | 1.45 (2.03) | Aku paling kelihatan. |
