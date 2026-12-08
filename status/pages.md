@@ -1,7 +1,8 @@
 # Снятые страницы
 
-- 01 200 https://crm.nashdekor.ru/api/outbox/status/bbc9d9fe-0226-4df0-8ad2-b7617bcc7693 (66 симв.)
-- 02 200 https://crm.nashdekor.ru/api/outbox/status/0d2072ce-8a86-467e-a4fb-765b0e080f1f (66 симв.)
-- 03 200 https://crm.nashdekor.ru/api/outbox/status/0d5bb5c2-f834-423b-b1bd-e7bc2b6b219d (66 симв.)
-- 04 200 https://crm.nashdekor.ru/api/outbox/status/79e012d1-5246-4adf-9b66-006e07577925 (66 симв.)
-- 05 200 https://crm.nashdekor.ru/api/outbox/status/f786bbc6-d89e-4ea5-ae32-b393d5b24beb (66 симв.)
+- 01 200 https://t.me/s/nashdekorspb (3781 симв.)
+- 02 200 https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1299 симв.)
+- 03 200 https://max-catalog.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1265 симв.)
+- 04 200 https://secrets.tbank.ru/biznes-s-nulya/stroimaterialy-dlya-remonta-na-marketplejsah/ (1448611 симв.)
+- 05 200 https://secrets.tbank.ru/online-torgovlya/gde-prodavat-krome-marketplejsov/ (33960 симв.)
+- 06 200 https://secrets.tbank.ru/novosti/ozon-b2b-diy/ (9268 симв.)

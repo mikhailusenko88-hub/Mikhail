@@ -1,19 +1,167 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/bbc9d9fe-0226-4df0-8ad2-b7617bcc7693
+URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Mon, 07 Dec 2026 06:32:14 GMT
-Content-Type: application/json
-Content-Length: 67
+Server: nginx/1.30.7
+Date: Tue, 08 Dec 2026 05:54:58 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 84477
 Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Set-Cookie: stel_ssid=47c219d451ca6653f9_5230100174624412491; expires=Wed, 09 Dec 2026 05:54:58 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-{"error":"","sent_at":"2026-12-07T09:32:04+03:00","status":"sent"}
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 69 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели, плинтусы и молдинги в Санкт-Петербурге.
+• Реечные панели под покраску — 18 профилей, длина 3 м
+• Панели под дерево — 28 декоров, красить не нужно
+• Напольные плинтусы — 27 профилей, есть с каналом для кабеля и с подсветкой
+• Молдинги — 28 профилей для буазери и обрамления
+• Потолочные плинтусы и уголки 
+ Расчёт стены в 3D : размер стены → панель → цвет, и сразу штуки, коробки и сумма.
+Цены, наличие и заказ — в нашем боте: напишите артикул, например «А907 3,2 на 2,7», и он посчитает.
+Доставка по Санкт-Петербургу и Ленобласти, в другие города — транспортной компанией.
+ 24 views 16:01 
+ Каталог на сайте 
+ Рассчитать стену Написать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Наш декор — стеновые панели и молдинги pinned a photo
+ 16:01 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Под дерево: «орех тёмный» 3-9 
+Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
+• 120×12×3000 мм — от пола до потолка, без стыков
+• ударопрочная и влагостойкая
+• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ 3-9 — фото, 3D, цена 
+ Примерить на свою стену Все декоры 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус A703 — с каналом для кабеля 
+Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
+• 80×15×2000 мм
+• белый, под покраску в цвет стены
+• ударопрочный и влагостойкий
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ A703 — фото, 3D, цена 
+ Все плинтусы Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ Читать статью 
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 4 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 5 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Молдинги на стене 
+Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
+В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
+ 3 views 09:00 
+ Читать статью 
+ Все молдинги
 
 ССЫЛКИ:
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=47c219d451ca6653f9_5230100174624412491
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=75
+/s/nashdekorspb?before=95
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/?utm_source=tg
+https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/moldingi/?utm_source=tg
+https://nashdekor.ru/catalog/paneli-pod-derevo/
+https://nashdekor.ru/catalog/paneli-pod-derevo/?utm_source=tg
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/catalog/plintusy/?utm_source=tg
+https://nashdekor.ru/catalog/reechnye-paneli/?utm_source=tg
+https://nashdekor.ru/catalog/ugolki/?utm_source=tg
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/3-9/
+https://nashdekor.ru/p/a703/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/75
+https://t.me/nashdekorspb/76
+https://t.me/nashdekorspb/77
+https://t.me/nashdekorspb/77?single
+https://t.me/nashdekorspb/78?single
+https://t.me/nashdekorspb/79?single
+https://t.me/nashdekorspb/80
+https://t.me/nashdekorspb/81
+https://t.me/nashdekorspb/81?single
+https://t.me/nashdekorspb/82?single
+https://t.me/nashdekorspb/83?single
+https://t.me/nashdekorspb/84
+https://t.me/nashdekorspb/85
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
+https://t.me/nashdekorspb/91
+https://t.me/nashdekorspb/91?single
+https://t.me/nashdekorspb/92?single
+https://t.me/nashdekorspb/93?single
+https://t.me/nashdekorspb/94
