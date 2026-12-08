@@ -1386,10 +1386,430 @@ chat("hi_republic_speech", "Papa", "P", "dad", "26 January ki speech 😂 | Fami
 """)
 
 
+# ───────── партия 4 (08.12.2026): 45 обычных + 2 к праздникам ─────────
+
+chat("hi_mummy_biscuit", "Mummy", "M", "mom", "Mehmaan aaye… biscuit gaayab 😂 | Family WhatsApp Chat", """
+< Mehmaan aa rahe hain. Plate wale biscuit mat khana
+> Kaunse?
+< Jo plate mein rakhe hain
+< Plate khaali kyun hai? :angry:
+> Mehmaan ne kha liye :sweat:
+< Mehmaan abhi gate pe hain :eyes:
+""")
+
+chat("hi_papa_parking", "Papa", "P", "dad", "Papa ko car nahi mil rahi 😂 | Family WhatsApp Chat", """
+< Beta, car kahan park ki thi?
+> Mall ke basement mein
+< Kaunsa floor?
+> Yaad nahi
+< 1 ghante se dhoondh raha hoon :angry:
+> Papa, aap kaunse mall mein ho?
+< …Dusre wale mein :sweat:
+""")
+
+chat("hi_saas_list", "Mummy ji", "M", "saas", "Saas: «Bazaar se bas 2 cheez laana» 😂 | Family WhatsApp Chat", """
+< Bahu, bazaar ja rahi ho?
+> Haan mummy ji
+< Bas 2 cheez laana
+> Batayiye
+< [voice 3:40]
+> Mummy ji, 2 cheez ke liye 3 minute? :sweat:
+< Ek cheez ki 30 baatein hain :smile:
+""")
+
+chat("hi_mummy_pattern", "Mummy", "M", "mom", "Mummy phone ka pattern bhool gayi 😂 | Family WhatsApp Chat", """
+< Beta, phone ka pattern bhool gayi
+> Kya pattern tha mummy?
+< "M" banaya tha. Mummy ka M
+> Toh?
+< Ulta pakad ke "W" bana rahi thi :sweat:
+""")
+
+chat("hi_group_bathroom", "Sharma Parivar", "S", "group", "Bathroom mein 45 minute ka concert 😂 | Family Group Chat", """
+<Didi> Bathroom mein kaun hai? :angry:
+<Bhaiya> Main
+<Didi> 45 minute se?
+<Bhaiya> Gaana ga raha tha :smile:
+<Mummy> Geyser ka bill tum bharoge :angry:
+<Papa> Aur concert ka ticket bhi :smile:
+""")
+
+chat("hi_papa_bday", "Papa", "P", "dad", "Papa ko beta ka birthday yaad hai? 😳 | Family WhatsApp Chat", """
+< Beta, aaj kya hai?
+> Mera birthday papa :love:
+< Pata hai. Check kar raha tha tumhe yaad hai ya nahi :smile:
+< Happy birthday beta :cake:
+> Papa, mummy ne yaad dilaya na? :eyes:
+< Haan :sweat:
+""")
+
+chat("hi_dadi_album", "Dadi", "D", "gma", "Dadi ki shaadi ki photo… Dada ji kahan? 😂 | Family Chat", """
+< Beta, ye meri shaadi ki photo hai :love:
+> Wah dadi! Dada ji kahan hain?
+< Wo photo kheench rahe the :smile:
+> Ek bhi photo mein nahi?
+< Camera unhe chalana aata tha, mujhe nahi :sweat:
+""")
+
+chat("hi_mummy_licence", "Mummy", "M", "mom", "Driving test pass… kitni baar mein? 😂 | Family WhatsApp Chat", """
+> Mummy, driving test pass ho gaya :love:
+< Sach?? :love:
+> Haan
+< Kitni baar mein?
+> Teesri baar :sweat:
+< Papa 5 baar mein hue the. Tum unse acche ho :smile:
+""")
+
+chat("hi_biwi_ac", "Biwi", "B", "wife", "AC 18 pe… biwi kambal mein 🥶 | Husband Wife WhatsApp Chat", """
+< AC ka remote kahan hai?
+> Mere paas
+< 18 pe kyun kiya?
+> Garmi hai
+< Main kambal mein bhi kaanp rahi hoon :angry:
+> Theek hai, 19 kar deta hoon :smile:
+""")
+
+chat("hi_papa_dp", "Papa", "P", "dad", "Papa ne meme ko DP bana diya 😂 | Family WhatsApp Chat", """
+< Beta, meri DP pe sab hans kyun rahe hain?
+> Papa, kaunsi lagayi?
+< Jo tumne bheji thi, "cool" wali
+> Papa, wo meme tha :sweat:
+< Bua ne likha "Bhaiya bahut cute" :love:
+> Rehne do papa :smile:
+""")
+
+chat("hi_mummy_remote", "Mummy", "M", "mom", "TV ka remote kahan gaya? 😂 | Family WhatsApp Chat", """
+< Remote kahan hai?
+> Sofa pe dekho
+< Nahi hai
+> Takiye ke neeche?
+< Nahi
+< …Mil gaya. Tumhare papa jeb mein leke office chale gaye :angry:
+""")
+
+chat("hi_didi_lehenga", "Didi", "D", "sis", "Didi ka 1.5 lakh ka lehenga 😳 | Family WhatsApp Chat", """
+< Lehenga ka price dekh :love:
+> Kitna?
+< 1.5 lakh
+> Didi!!
+< Ek hi baar pehnungi :love:
+> 1.5 lakh mein ek baar?
+< Haan. Par photo mein hamesha :smile:
+""")
+
+chat("hi_chachi_pinky", "Chachi", "C", "aunt", "Chachi: «Pinky ke 98% aaye» 😂 | Family WhatsApp Chat", """
+< Beta, Pinky ke 98% aaye :smile:
+> Badhai chachi
+< Tumhare?
+> 82
+< Koi baat nahi beta
+< Pinky tuition leti hai, tum bhi le lo :smile:
+> Chachi, Pinky ko tuition main hi padhata hoon :smile:
+""")
+
+chat("hi_papa_iloveyou", "Papa", "P", "dad", "Papa ne Mummy ko «I love you» bheja 😂 | Family WhatsApp Chat", """
+< Beta, angrezi mein "I love you" kaise likhte hain?
+> Papa, aise hi: I love you
+< Bhej diya tumhari mummy ko :love:
+> Kya jawab aaya?
+< "Kitne paise chahiye?" :sweat:
+""")
+
+chat("hi_mummy_wifiname", "Mummy", "M", "mom", "Padosi ke wifi ka naam «Sharma ji ka beta» 😂 | Family Chat", """
+< Beta, padosi ke wifi ka naam "Sharma ji ka beta" hai
+> Achha
+< Humara bhi kuch rakho
+> Kya rakhun?
+< "Sharma ji ke bete se behtar" :smile:
+""")
+
+chat("hi_biwi_biryani", "Biwi", "B", "wife", "Biwi ne YouTube se biryani banayi 😂 | Husband Wife WhatsApp Chat", """
+< Aaj YouTube se biryani banayi :love:
+> Wah! Kaisi bani?
+< Video wale ki acchi bani thi
+> Aur tumhari?
+< Order kar do :sweat:
+""")
+
+chat("hi_group_maths", "Sharma Parivar", "S", "group", "2+2×2 kitna hota hai? Poora ghar confuse 😂 | Family Group Chat", """
+<Chotu> 2+2×2 kitna hota hai?
+<Papa> 8
+<Mummy> 6
+<Dadi> 4
+<Bhaiya> 6
+<Chotu> Teacher ne bola tha ghar walon se poochna. Ab kya likhun? :sweat:
+<Didi> Kal school mat jaana :smile:
+""")
+
+chat("hi_mummy_lastseen", "Mummy", "M", "mom", "Mummy: «Raat ko kitne baje soye?» 😳 | Family WhatsApp Chat", """
+< Beta, raat ko kitne baje soye?
+> 11 baje mummy
+< Last seen 3:40 tha
+> Wo phone khud jaag raha tha :sweat:
+< Kal se phone mere kamre mein soyega :angry:
+""")
+
+chat("hi_saas_golgappe", "Mummy ji", "M", "saas", "Saas: «Diet ghar pe, golgappe bahar» 😂 | Family WhatsApp Chat", """
+< Bahu, golgappe khaane chalein?
+> Mummy ji, aapki diet?
+< Diet ghar pe hai, golgappe bahar :smile:
+> Papa ji ko batayein?
+< Unhe bhi le chalte hain. Wo bhi diet pe hain :rofl:
+""")
+
+chat("hi_papa_newcar", "Papa", "P", "dad", "Papa ne Sharma ji jaisi car le li 😂 | Family WhatsApp Chat", """
+< Beta, nayi car le li :love:
+> Wah papa! Kaunsi?
+< Wahi jo Sharma ji ki hai
+> Wahi kyun?
+< Ab wo "meri car" bol ke dikhawa nahi kar payega :smile:
+""")
+
+chat("hi_nani_kheer", "Nani", "N", "gma", "Nani ki kheer ki recipe 😂 | Family WhatsApp Chat", """
+> Nani, kheer ki recipe batao
+< Doodh, chawal, cheeni
+> Kitna kitna?
+< Andaaze se :smile:
+> Andaaza kitna?
+< Jitna pyaar ho, utna :heart:
+> Nani, gram mein batao na :sweat:
+""")
+
+chat("hi_bhai_scratch", "Bhaiya", "B", "bro", "Bhaiya ki bike pe scratch 😳 | Family WhatsApp Chat", """
+< Meri bike pe scratch kisne kiya?
+> Pata nahi bhaiya
+< CCTV mein tu dikh raha hai :eyes:
+> Wo… bike ne mujhe giraya :sweat:
+< Bike ne?? :angry:
+""")
+
+chat("hi_mummy_kittyphoto", "Mummy", "M", "mom", "Mummy ki kitty party aur ghar ki photo 😂 | Family WhatsApp Chat", """
+< Aaj ghar pe kitty party hai
+> Toh?
+< Ghar saaf rakhna. Photo khichegi
+> Kiski?
+< Ghar ki. Tum frame se bahar rehna :smile:
+""")
+
+chat("hi_biwi_cart", "Biwi", "B", "wife", "Biwi: «Cart mein bas 2 cheez hain» 😳 | Husband Wife WhatsApp Chat", """
+< Cart mein bas 2 cheez daali hain
+> Theek hai, order kar do
+< Total dekho
+> 48,000??
+< Do hi cheez hain. Fridge aur washing machine :smile:
+""")
+
+chat("hi_papa_retire", "Papa", "P", "dad", "Papa retire hue… 47 kaam mile 😂 | Family WhatsApp Chat", """
+< Beta, retire hone ke baad kya karun?
+> Aaram papa :love:
+< 3 din se aaram kar raha hoon
+> Toh?
+< Tumhari mummy ne kaam ki list di. 47 kaam :sweat:
+""")
+
+chat("hi_dadi_insta", "Dadi", "D", "gma", "Dadi ko Instagram pe aana hai 😂 | Family WhatsApp Chat", """
+< Beta, Instagram pe meri ID banao
+> Kyun dadi?
+< Pinky ki dadi ki ID hai. 5000 followers
+> Wo kya post karti hain?
+< Achaar banana
+> Aur aap?
+< Main unse accha achaar banati hoon :angry:
+""")
+
+chat("hi_mummy_bhabhi", "Mummy", "M", "mom", "Mummy ka message galat group mein ❤️ | Family WhatsApp Chat", """
+< [deleted]
+> Mummy, kya delete kiya?
+< Galti se kitty wala message chala gaya
+> Kya likha tha?
+< "Meri bahu bahut acchi hai" :smile:
+> Mummy, ye family group tha. Bhabhi ne padh liya :love:
+< Accha hua :smile:
+""")
+
+chat("hi_papa_atm", "Papa", "P", "dad", "ATM ne Papa ka card kha liya 😳 | Family WhatsApp Chat", """
+< Beta, ATM ne card kha liya
+> PIN galat daala?
+< Teen baar
+> Kaunsa daala?
+< Tumhari mummy ka birthday
+> PIN toh aapka birthday hai :sweat:
+< Unhe mat batana :sweat:
+""")
+
+chat("hi_saas_rajma", "Mummy ji", "M", "saas", "Saas vs Bahu: rajma competition 😂 | Family WhatsApp Chat", """
+< Bahu, aaj tum aur main dono rajma banayenge
+> Kyun mummy ji?
+< Dekhte hain beta kiska pasand karta hai :smile:
+< …
+< Beta ne bola dono "theek" hain :angry:
+> Mummy ji, ab hum dono usse ek hafte khichdi khilayenge :rofl:
+""")
+
+chat("hi_group_chhutti", "Sharma Parivar", "S", "group", "Chhuttiyon mein kahan chalein? 😂 | Family Group Chat", """
+<Papa> Is baar chhuttiyon mein kahan chalein?
+<Mummy> Nani ke ghar
+<Didi> Manali
+<Bhaiya> Goa
+<Chotu> Ghar pe. Wifi ke saath :smile:
+<Papa> Chotu ka plan sabse sasta hai :love:
+""")
+
+chat("hi_mummy_cooker", "Mummy", "M", "mom", "Cooker ki siti gin lena… 😂 | Family WhatsApp Chat", """
+< Beta, cooker ki siti gin lena
+> Kitni?
+< 3
+> Ok
+< Kitni hui?
+> Pata nahi, headphone laga tha :sweat:
+< Daal ab chhat pe hai :angry:
+""")
+
+chat("hi_bhai_kdrama", "Bhaiya", "B", "bro", "Papa ne Bhaiya ka Netflix dekh liya 😂 | Family WhatsApp Chat", """
+< Netflix ka password kisne badla?
+> Maine. Papa tumhara account use kar rahe the
+> Unhone "Continue watching" dekh liya :eyes:
+< Kya dekha?
+> Tumhara K-drama :smile:
+< Papa ko mat batana. Ab wo mere saath dekhte hain :love:
+""")
+
+chat("hi_papa_sale", "Papa", "P", "dad", "Mall mein Mummy kho gayi 😂 | Family WhatsApp Chat", """
+< Beta, mall mein tumhari mummy kho gayi
+> Phone karo
+< Kiya. Busy hai
+> Last kahan dekha?
+< "Sale 70% off" ke paas :sweat:
+> Wahi milengi :smile:
+""")
+
+chat("hi_mummy_sweater", "Mummy", "M", "mom", "Mummy: «Sweater pehna?» 😂 | Family WhatsApp Chat", """
+< Beta, sweater pehna?
+> Mummy, Mumbai mein 30 degree hai
+< Phir bhi
+> Mummy!!
+< Hawa lag jaayegi :angry:
+""")
+
+chat("hi_biwi_photo", "Biwi", "B", "wife", "Biwi: «Meri photo kheencho» 😂 | Husband Wife WhatsApp Chat", """
+< Meri photo kheencho
+> Kheench di
+< Ye kaisi hai?
+> Sundar :love:
+< 50 aur kheencho. Ek bhi acchi nahi :angry:
+""")
+
+chat("hi_papa_tamatar", "Papa", "P", "dad", "Papa ka 2000 ka tamatar 😂 | Family WhatsApp Chat", """
+< Beta, tamatar ka paudha lagaya tha :love:
+> Wah papa!
+< 3 mahine mein 2 tamatar aaye
+> Kitna kharcha hua?
+< 4000 :sweat:
+> 2000 ka ek tamatar?
+< Ghar ka hai. Sabse mehenga, sabse meetha :love:
+""")
+
+chat("hi_mummy_mol", "Mummy", "M", "mom", "Mummy ne sabziwale se 10 rupaye bachaye 😂 | Family WhatsApp Chat", """
+< Sabziwale se 10 rupaye kam karwaye :love:
+> Wah mummy
+< Auto se gayi thi
+> Auto kitne ka?
+< 100 :smile:
+""")
+
+chat("hi_saas_awaaz", "Mummy ji", "M", "saas", "Saas bagal ke kamre se call karti hai 😂 | Family WhatsApp Chat", """
+< [call]
+< Bahu, phone uthao
+> Mummy ji, main kitchen mein hoon. Aap bagal ke kamre mein
+< Pata hai
+< Awaaz dene se gala dukhta hai :smile:
+""")
+
+chat("hi_group_surprise", "Sharma Parivar", "S", "group", "Papa ka surprise birthday plan 😂 | Family Group Chat", """
+<Mummy> Kal Papa ka birthday. Surprise :cake:
+<Didi> Main cake laungi
+<Bhaiya> Main balloon
+<Chotu> Main papa ko bata dunga :smile:
+<Mummy> Chotu!! :angry:
+<Papa> Main bhi isi group mein hoon :rofl:
+""")
+
+chat("hi_mummy_icecream", "Mummy", "M", "mom", "«Mummy, ice cream kha lun?» 😂 | Family WhatsApp Chat", """
+> Mummy, ice cream kha lun?
+< Thand hai
+> Kamre mein heater hai :smile:
+< Toh heater ke saamne kha lo :smile:
+""")
+
+chat("hi_bhabhi_maggi", "Bhabhi", "B", "wife", "Bhabhi: «Aaj khana devar ji banayenge» 😂 | Family WhatsApp Chat", """
+< Devar ji, aaj khana aap banaoge :smile:
+> Kyun bhabhi?
+< Aapke bhaiya bol rahe the aap bahut accha banate ho
+> Maine kab banaya?
+< Pichle saal Maggi. Wo ab tak tareef karte hain :rofl:
+""")
+
+chat("hi_mummy_coaching", "Mummy", "M", "mom", "Coaching ki fees aur Physics ke 3 number 😂 | Family Chat", """
+> Mummy, coaching ki fees chahiye
+< Kitni?
+> 15,000
+< Pichle mahine kya padha?
+> Physics
+< Physics mein 3 number aaye :eyes:
+> Isliye aur coaching chahiye :sweat:
+""")
+
+chat("hi_biwi_movie", "Biwi", "B", "wife", "Biwi: «Tum hi movie chuno» 😂 | Husband Wife WhatsApp Chat", """
+< Movie chalein? :love:
+> Haan! Action?
+< Romantic
+> Comedy?
+< Romantic
+> Tum hi chun lo :smile:
+< Maine pehle hi book kar di. Romantic :smile:
+""")
+
+chat("hi_nani_khurrate", "Nani", "N", "gma", "Nani: «TV ki awaaz kam karo» 😂 | Family WhatsApp Chat", """
+< Beta, TV ki awaaz kam karo
+> Nani, TV toh band hai
+< Toh ye awaaz kiski hai?
+> Nana ji khurrate le rahe hain :smile:
+""")
+
+chat("hi_papa_dietcoke", "Papa", "P", "dad", "Papa ka diet coke aur 2 samose 😂 | Family WhatsApp Chat", """
+< Doctor ne meetha band kiya
+> Achha hai papa
+< Isliye diet coke li
+> Achha
+< Aur saath mein 2 samose :smile:
+> Papa!!
+< Diet coke se balance ho gaya :smile:
+""")
+
+chat("hi_valentine_papa", "Papa", "P", "dad", "Papa ka Valentine's Day gift 😂 | Family WhatsApp Chat", """
+< Beta, aaj Valentine's Day hai?
+> Haan papa
+< Tumhari mummy ko kya doon?
+> Phool :love:
+< Pichli baar diye the. Boli "itne mein sabzi aa jaati" :sweat:
+> Toh sabzi de do :smile:
+< Gobhi le jaata hoon. Phool jaisi hai :love:
+""")
+
+chat("hi_womensday", "Sharma Parivar", "S", "group", "Women's Day pe Mummy ko shak ho gaya 😂 | Family Group Chat", """
+<Papa> Aaj Women's Day hai. Aaj Mummy aaram karengi :love:
+<Bhaiya> Haan!
+<Didi> Khana main banaungi
+<Chotu> Bartan main
+<Mummy> Itna pyaar? Kya toda hai? :eyes:
+<Chotu> Kuch nahi… bas TV ka remote :sweat:
+""")
+
+
 # к праздникам: ключ → дата. Очередь — 3 в день с 09.12.2026 (hi_run.START), поэтому место = 3·(день от 09.12) + 1.
 SEASON = {"hi_xmas_dadi": "2026-12-25", "hi_ny_resolution": "2026-12-31", "hi_ny_mummy": "2026-12-31",
           "hi_ny_papa": "2027-01-01", "hi_lohri": "2027-01-13", "hi_patang": "2027-01-14",
-          "hi_republic_speech": "2027-01-26"}
+          "hi_republic_speech": "2027-01-26", "hi_valentine_papa": "2027-02-14", "hi_womensday": "2027-03-08"}
 
 
 def _order():
