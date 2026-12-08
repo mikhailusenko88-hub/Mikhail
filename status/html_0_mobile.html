@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="ru"><head>
+	
+	<!-- Meta -->
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+	<!-- Title -->
+	<title>Услуги</title>
+
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
+	<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+	<link rel="shortcut icon" href="/favicon/favicon.ico">
+	<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+	<link rel="manifest" href="/favicon/site.webmanifest">
+
+	<!-- Метаданные страницы -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Подключение UIkit -->
+	<link href="https://cdn.jsdelivr.net/npm/uikit@3.21.6/dist/css/uikit.min.css" rel="stylesheet">
+
+	<!-- Подключение JS UIkit -->
+	<script async="" src="https://mc.yandex.ru/metrika/tag.js?id=110089949"></script><script src="https://cdn.jsdelivr.net/npm/uikit@3.21.6/dist/js/uikit.min.js"></script>
+
+	<!-- Шрифты -->
+	<link href="/site/templates/fonts/montserrat/stylesheet.css" rel="stylesheet">
+	<link href="/site/templates/fonts/georgia/stylesheet.css" rel="stylesheet">
+
+	<!-- Пользовательские стили и скрипты -->
+	<link href="/site/templates/css/main.css?v=1788357478" rel="stylesheet">
+	<script src="/site/templates/js/main.js?v=1785841081"></script>
+
+</head>
+<body>
+	<!-- Шапка сайта -->
+	<nav class="uk-section uk-section-secondary uk-section-xsmall uk-navbar-container uk-navbar-transparent uk-light">
+		<div class="uk-container uk-navbar" uk-navbar="">
+			<!-- Левая часть: логотип -->
+			<div class="uk-navbar-left">
+				<a class="uk-navbar-item uk-logo" href="/">
+					<img src="/site/templates/images/logo-short.svg" alt="Furniria" class="uk-hidden@m" style="height: 60px;">
+					<img src="/site/templates/images/logo-white.svg" alt="Furniria" class="uk-visible@m" style="height: 40px;">
+				</a>
+
+				<!-- Кнопка открытия меню -->
+				<span class="uk-hidden@m">
+					<a class="uk-link-reset" href="#mobile-menu" uk-toggle="" aria-label="Открыть меню" role="button">
+						меню
+					</a>
+				</span>
+			</div>
+
+			<!-- Центральная часть: основное меню -->
+			<div class="uk-navbar-center uk-visible@m">
+				<ul class="uk-navbar-nav">
+					<li>
+						<a href="/" class="">
+							Главная
+						</a>
+					</li>
+											<li>
+							<a href="/production/" class="">
+								Производство							</a>
+						</li>
+											<li>
+							<a href="/services/" class="uk-active">
+								Услуги							</a>
+						</li>
+											<li>
+							<a href="/portfolio/" class="">
+								Портфолио							</a>
+						</li>
+											<li>
+							<a href="/contacts/" class="">
+								Контакты							</a>
+						</li>
+									</ul>
+			</div>
+
+			<!-- Правая часть -->
+			<div class="uk-navbar-right">
+				<ul class="uk-navbar-nav">
+					<li class="fr-complexion">
+						<a href="/complexion/" class="">
+							Рассчитать						</a>
+					</li>
+				</ul>
+			</div>
+			
+		</div>
+	</nav>
+
+	<!-- Подключение мобильного меню -->
+	<!-- Мобильное меню (UIkit Off-canvas) -->
+<div id="mobile-menu" uk-offcanvas="overlay: true; mode: none" style="z-index: 2000;" class="uk-offcanvas">
+	<div class="uk-offcanvas-bar uk-flex uk-flex-column uk-width-1-1 uk-padding" role="dialog" aria-modal="true">
+		<!-- Шапка меню: логотип и кнопка закрытия -->
+		<div class="uk-flex uk-flex-between uk-flex-middle uk-margin-medium-bottom">
+			<a class="uk-logo" href="/">
+				<img src="/site/templates/images/logo-white.svg" alt="Furniria" style="width: 60vw;">
+			</a>
+			<button class="uk-offcanvas-close uk-icon uk-close" type="button" uk-close="" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14"><line fill="none" stroke="#000" stroke-width="1.1" x1="1" y1="1" x2="13" y2="13"></line><line fill="none" stroke="#000" stroke-width="1.1" x1="13" y1="1" x2="1" y2="13"></line></svg></button>
+		</div>
+
+		<!-- Навигация по разделам -->
+		<ul class="uk-nav uk-nav-default">
+			<li class="">
+				<a href="/">Главная</a>
+			</li>
+							<li class="">
+					<a href="/production/">Производство</a>
+				</li>
+							<li class="uk-active">
+					<a href="/services/">Услуги</a>
+				</li>
+							<li class="">
+					<a href="/portfolio/">Портфолио</a>
+				</li>
+							<li class="">
+					<a href="/contacts/">Контакты</a>
+				</li>
+							<li class="">
+					<a href="/complexion/">Рассчитать</a>
+				</li>
+					</ul>
+
+		<!-- Контактный блок внизу меню -->
+		<div class="uk-margin-auto-top uk-margin-medium-top">
+			<!-- Кнопки быстрых мессенджеров -->
+			<div class="uk-grid uk-grid-small uk-flex-middle uk-margin uk-grid-stack" uk-grid="">
+				<div>
+					<a href="https://wa.me/79112002233" class="uk-button uk-button-default uk-border-pill uk-flex uk-flex-middle" style="padding-right: 10px;">
+						написать в <img src="/site/templates/images/icon-whatsapp-gray.svg" alt="WhatsApp" style="margin-left: 10px; width: 24px; height: 24px;">
+					</a>
+				</div>
+				<div>
+					<a href="https://t.me/Artyom_Zh" class="uk-button uk-button-default uk-border-pill uk-flex uk-flex-middle" style="padding-right: 10px;">
+						написать в <img src="/site/templates/images/icon-telegram-gray.svg" alt="Telegram" style="margin-left: 10px; width: 24px; height: 24px;">
+					</a>
+				</div>
+			</div>
+
+			<!-- Основные контакты -->
+			<p class="uk-margin-small">
+				<a class="uk-link-text" href="tel:+7-911-200-22-33">+7-911-200-22-33</a>
+			</p>
+			<p class="uk-margin-remove">
+				<a class="uk-link-text" href="mailto:info@slab.su">info@slab.su</a>
+			</p>
+
+			<!-- Социальные сети -->
+			<div class="uk-width-auto uk-flex uk-flex-middle uk-margin">
+				<div class="uk-grid-small uk-grid uk-grid-stack" uk-grid="">
+					<div>
+						<a href="https://t.me/Artyom_Zh"><img src="/site/templates/images/icon-telegram-round.svg" alt="Telegram" style="width: 48px; height: 48px;"></a>
+					</div>
+					<div>
+						<a href="https://vk.com/furniria"><img src="/site/templates/images/icon-vk-round.svg" alt="VK" style="width: 48px; height: 48px;"></a>
+					</div>
+					<div>
+						<a href="https://www.instagram.com/furniria"><img src="/site/templates/images/icon-instagram-round.svg" alt="Instagram" style="width: 48px; height: 48px;"></a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Город -->
+			<p class="uk-margin-small uk-margin-remove-bottom">Санкт-Петербург</p>
+		</div>
+	</div>
+</div>
+<!-- Секция этапов работы -->
+<section class="uk-section uk-section-default uk-overflow-hidden">
+	<div class="uk-container">
+		<!-- Слоган раздела -->
+		<h2 class="uk-text-center uk-margin-large-bottom uk-width-1-2@l uk-margin-auto">
+			Мы&nbsp;полностью сопровождаем проект <br> от&nbsp;первой встречи <i>до&nbsp;финальной реализации</i>		</h2>
+
+		<!-- Верхняя часть: два блока с этапами и иллюстрациями -->
+		<div class="uk-grid-large uk-child-width-1-2@m uk-grid uk-grid-stack" uk-grid="">
+
+			<!-- Правая колонка -->
+			<div class="uk-flex uk-flex-column uk-first-column">
+      
+				<!-- Этап 1: обсуждение проекта -->
+				<div class="uk-flex uk-flex-middle">
+					<div class="uk-width-1-2@l uk-padding-large uk-padding-remove-horizontal">
+            <div class="uk-grid" uk-grid="">
+          
+              <div class="uk-width-auto uk-first-column">
+                <p class="uk-heading-large">
+                  1
+                </p>
+              </div>
+            
+              <div class="uk-width-expand">
+                <h2 class="fr-title">
+                  Внимание к&nbsp;задаче                </h2>
+                <p class="uk-text-small uk-margin-remove-bottom">
+                  Изучаем дизайн-проект, техническую документацию и&nbsp;особенности пространства.                </p>
+              </div>
+          
+            </div>
+					</div>
+				</div>
+
+				<!-- Иллюстрация: чертеж проекта -->
+				<div class="uk-flex">
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1024/img_0026.800x0.png" alt="" uk-cover="">
+					</div>
+				</div>
+        
+			</div>
+			
+			<!-- Левая колонка -->
+			<div class="uk-flex uk-flex-column uk-flex-first@m uk-grid-margin uk-first-column">
+      
+				<!-- Этап 2: проектирование -->
+				<div class="uk-flex uk-flex-right uk-flex-middle">
+          <div class="uk-width-2-3@l uk-padding-large uk-padding-remove-horizontal">
+            <div class="uk-grid" uk-grid="">
+          
+              <div class="uk-width-auto uk-first-column">
+                <p class="uk-heading-large">
+                  2
+                </p>
+              </div>
+            
+              <div class="uk-width-expand">
+                <h2 class="fr-title">
+                  Точность в&nbsp;деталях                </h2>
+                <p class="uk-text-small uk-margin-remove-bottom">
+                  Передаём проект в&nbsp;производство без&nbsp;потери замысла. Проверяем чертежи, размеры, материалы, фурнитуру. Согласовываем каждую деталь, чтобы дизайн-проект стал точным техническим решением.                </p>
+              </div>
+          
+            </div>
+          </div>
+				</div>
+        
+				<!-- Иллюстрация: скетч / 3D -->
+				<div class="uk-flex uk-flex-first@m">
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1023/img_0062.800x0.png" alt="" uk-cover="">
+					</div>
+				</div>
+        
+			</div>
+
+
+		</div>
+	</div>
+
+	<div class="uk-container uk-container-large">
+		<!-- Нижняя часть: третий этап + иллюстрация -->
+		<div class="uk-grid uk-grid-stack" uk-grid="">
+    
+			<!-- Этап 3: реализация -->
+			<div class="uk-width-1-3@m uk-flex uk-flex-middle uk-first-column">
+        <div class="uk-padding-large uk-padding-remove-horizontal uk-grid" uk-grid="">
+      
+          <div class="uk-width-auto uk-first-column">
+            <p class="uk-heading-large">
+              3
+            </p>
+          </div>
+        
+          <div class="uk-width-expand">
+            <h2 class="fr-title">
+              Реализация            </h2>
+            <p class="uk-text-small uk-margin-remove-bottom">
+              Изготавливаем. Доставляем. Монтируем. Собственное производство позволяет контролировать процесс на&nbsp;каждом этапе - от&nbsp;материала до&nbsp;готового изделия в&nbsp;интерьере            </p>
+          </div>
+      
+        </div>
+      </div>
+
+			<!-- Иллюстрация результата реализации -->
+			<div class="uk-width-2-3@m uk-flex uk-flex-first@m uk-grid-margin uk-first-column">
+				<div class="uk-cover-container uk-background-muted">
+					<canvas width="1200" height="900"></canvas>
+					<img src="/site/assets/files/1025/uka_2343-2.1200x0.jpg" alt="" uk-cover="">
+				</div>
+			</div>
+      
+		</div>
+
+		<!-- Лид-абзац под этапами -->
+		<div class="uk-text-center uk-margin-xlarge-top uk-text-lead uk-margin-auto uk-width-1-2" data-lead-br-markup="1">
+			<p class="align_center">Наша команда поможет выбрать готовую мебель или&nbsp;разработать <em>индивидуальные </em>решения.</p>
+<p class="align_center">Мы&nbsp;также подбираем современную технику и&nbsp;аудио инсталляции. Сотрудничая с&nbsp;кураторами галерей, мы&nbsp;предложим произведения искусства, которые идеально впишутся в&nbsp;ваш интерьер.</p>		</div>
+
+		</div>
+		<div class="uk-container uk-container-xlarge">
+
+		<!-- Карточки услуг -->
+		<div class="uk-grid uk-grid-large uk-child-width-1-5@m uk-margin-xlarge-top uk-margin-large-bottom uk-grid-stack" uk-grid="" uk-height-match="target: &gt; div &gt; h5">
+							<div class="uk-first-column">
+					<h5 class="uk-text-center -uk-text-uppercase uk-text-bold fr-clamp-2">
+						Подбираем цвета <br>
+и&nbsp;образцы					</h5>
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1048/uka_2393.800x0.jpg" alt="" uk-cover="">
+					</div>
+					<p class="fr-text-4 uk-margin-remove-bottom uk-text-small">
+						Осуществляем выкраску  и&nbsp;подготавливаем образцы, включая сложные эффекты.					</p>
+				</div>
+							<div class="uk-grid-margin uk-first-column">
+					<h5 class="uk-text-center -uk-text-uppercase uk-text-bold fr-clamp-2">
+						Выполняем <br>
+такелажные работы					</h5>
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1049/uka_2343.800x0.jpg" alt="" uk-cover="">
+					</div>
+					<p class="fr-text-4 uk-margin-remove-bottom uk-text-small">
+						Проводим такелажные работы, обеспечивая безопасную и&nbsp;аккуратную транспортировку и&nbsp;установку всех элементов.					</p>
+				</div>
+							<div class="uk-grid-margin uk-first-column">
+					<h5 class="uk-text-center -uk-text-uppercase uk-text-bold fr-clamp-2">
+						Изготавливаем <br>
+и&nbsp;подбираем материалы					</h5>
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1050/uka_2424.800x0.jpg" alt="" uk-cover="">
+					</div>
+					<p class="fr-text-4 uk-margin-remove-bottom uk-text-small">
+						Закрываем весь комплекс  по&nbsp;производству и&nbsp;работаем  с&nbsp;различными материалами: дерево, массив, шпон, стекло, металл, пластик					</p>
+				</div>
+							<div class="uk-grid-margin uk-first-column">
+					<h5 class="uk-text-center -uk-text-uppercase uk-text-bold fr-clamp-2">
+						Подбираем <br>
+фурнитуру					</h5>
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1051/snimok_ekrana_2026-04-24_v_17_13_37.800x0.png" alt="" uk-cover="">
+					</div>
+					<p class="fr-text-4 uk-margin-remove-bottom uk-text-small">
+						Подбираем фурнитуру любого типа, включая санкционную, обеспечиваем функциональность  и&nbsp;эстетическую привлекательность ваших проектов.					</p>
+				</div>
+							<div class="uk-grid-margin uk-first-column">
+					<h5 class="uk-text-center -uk-text-uppercase uk-text-bold fr-clamp-2">
+						Помогаем подобрать <br>
+комплектацию					</h5>
+					<div class="uk-cover-container uk-background-muted">
+						<canvas width="800" height="600"></canvas>
+						<img src="/site/assets/files/1052/snimok_ekrana_2026-04-24_v_17_29_44.800x0.png" alt="" uk-cover="">
+					</div>
+					<p class="fr-text-4 uk-margin-remove-bottom uk-text-small">
+						Помогаем подобрать комплектацию: готовой мебели, техники, аудио инсталляции, предметов искусства					</p>
+				</div>
+					</div>
+	</div>
+</section><!-- Подвал сайта -->
+<footer class="uk-section-secondary uk-section-small">
+	<div class="uk-container">
+		<!-- Верхняя строка: логотип и навигация -->
+		<div class="uk-grid uk-flex-bottom uk-flex-center uk-margin-medium uk-grid-stack" uk-grid="">
+			<div class="uk-width-auto@m uk-flex uk-flex-center uk-first-column">
+				<div>
+					<img src="/site/templates/images/logo-gray.svg" alt="Furniria" style="height: 40px;">
+				</div>
+			</div>
+
+			<div class="uk-width-auto@m uk-grid-margin uk-first-column">
+				<ul class="uk-subnav uk-margin-remove uk-flex-center" uk-margin="">
+					<li class="uk-first-column">
+						<a href="/" class=" uk-text-capitalize">
+							Главная
+						</a>
+					</li>
+											<li>
+							<a href="/production/" class="uk-text-capitalize ">
+								Производство							</a>
+						</li>
+											<li>
+							<a href="/services/" class="uk-text-capitalize uk-active">
+								Услуги							</a>
+						</li>
+											<li class="uk-margin-small-top uk-first-column">
+							<a href="/portfolio/" class="uk-text-capitalize ">
+								Портфолио							</a>
+						</li>
+											<li class="uk-margin-small-top">
+							<a href="/contacts/" class="uk-text-capitalize ">
+								Контакты							</a>
+						</li>
+											<li class="uk-margin-small-top">
+							<a href="/complexion/" class="uk-text-capitalize ">
+								Рассчитать							</a>
+						</li>
+									</ul>
+			</div>
+		</div>
+
+		<hr class="footer-hr" style="border-color: var(--gray-medium);">
+
+		<!-- Средняя строка: мессенджеры, контакты и соцсети -->
+		<div class="uk-grid uk-flex uk-flex-middle uk-flex-center uk-grid-medium uk-margin uk-flex-column uk-flex-row@m uk-grid-stack" uk-grid="">
+
+			<!-- Кнопки мессенджеров -->
+			<div class="uk-width-auto uk-flex uk-flex-middle uk-first-column">
+				<div class="uk-grid uk-grid-small uk-flex-middle uk-flex-center" uk-grid="">
+					<div class="uk-first-column">
+						<a target="_blank" href="https://wa.me/79112002233" class="uk-button uk-button-default uk-border-pill uk-flex uk-flex-middle" style="padding-right: 10px;">
+							написать в <img src="/site/templates/images/icon-whatsapp-gray.svg" alt="WhatsApp" style="margin-left: 10px; width: 24px; height: 24px;">
+						</a>
+					</div>
+					<div>
+						<a target="_blank" href="https://t.me/Artyom_Zh" class="uk-button uk-button-default uk-border-pill uk-flex uk-flex-middle" style="padding-right: 10px;">
+							написать в <img src="/site/templates/images/icon-telegram-gray.svg" alt="Telegram" style="margin-left: 10px; width: 24px; height: 24px;">
+						</a>
+					</div>
+					<div class="uk-grid-margin uk-first-column">
+						<a target="_blank" href="https://max.ru/furniria" class="uk-button uk-button-default uk-border-pill uk-flex uk-flex-middle" style="padding-right: 10px;">
+							написать в <img src="/site/templates/images/icon-max-gray.svg" alt="WhatsApp" style="margin-left: 10px; width: 24px; height: 24px;">
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Контактные данные -->
+			<div class="uk-width-expand@m uk-text-center uk-grid-margin uk-first-column">
+				<div class="uk-grid-small uk-flex-center uk-grid" uk-grid="">
+					<div class="uk-first-column">
+						<a class="uk-link-reset" href="tel:+7-911-200-22-33">+7-911-200-22-33</a>
+					</div>
+					<div>
+						<a class="uk-link-reset" href="mailto:info@slab.su">info@slab.su</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Разделитель между контактами и соцсетями -->
+			<div class="uk-width-auto uk-grid-margin uk-first-column">
+				<div class="uk-visible@m" style="width: 1px; height: 48px; background: var(--gray-medium);"></div>
+			</div>
+
+			<!-- Иконки соцсетей -->
+			<div class="uk-width-auto uk-flex uk-flex-middle uk-flex-center uk-grid-margin uk-first-column">
+				<div class="uk-grid-small uk-grid" uk-grid="">
+					<div class="uk-first-column">
+						<a target="_blank" href="https://t.me/Artyom_Zh"><img src="/site/templates/images/icon-telegram-round.svg" alt="Telegram" style="width: 48px; height: 48px;"></a>
+					</div>
+					<div>
+						<a target="_blank" href="https://vk.com/furniria"><img src="/site/templates/images/icon-vk-round.svg" alt="VK" style="width: 48px; height: 48px;"></a>
+					</div>
+					<div>
+						<a target="_blank" href="https://www.instagram.com/furniria"><img src="/site/templates/images/icon-instagram-round.svg" alt="Instagram" style="width: 48px; height: 48px;"></a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<hr class="footer-hr" style="border-color: var(--gray-medium);">
+
+		<!-- Нижняя строка: город -->
+		<div class="uk-text-center">
+			Санкт-Петербург		</div>
+	</div>
+</footer>
+
+<!-- to-top button -->
+<a href="#" class="uk-position-fixed uk-position-medium uk-position-bottom-right uk-link-reset" uk-scroll="" style="z-index: 1000;">
+	<img src="/site/templates/images/to-top.svg" alt="To Top" style="width: 50px; height: 50px;">
+</a>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110089949', 'ym');
+
+    ym(110089949, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/110089949" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+</body></html>
