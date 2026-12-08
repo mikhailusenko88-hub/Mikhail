@@ -34,7 +34,12 @@ os.chdir(BASE)
 TASH = dt.timezone(dt.timedelta(hours=5))
 WORK = Path("/tmp/uz")
 LOG = []
-SLOTS = {1: ("cities", 12), 2: ("cars", 16), 3: ("clubs", 20)}
+SLOTS = {1: ("cities", 12), 2: ("cars", 16), 3: ("clubs", 20), 4: ("cars", 8)}
+# 08.12.2026 (Михаил: «4 ролика… каждый по времени разбить», «Да, давай»): утренний слот 4 — 08:00 Ташкента
+# (запуск 07:35 = 02:35 UTC ≈ 05:35 МСК). Пик зрителей канала по часам 7–8.12 — 06:00–13:00 Ташкента, второй — 20–23.
+# Номер 4, а не сдвиг нумерации: в state.json слоты 1–3 уже записаны по старым часам. Действует с MORNING_FROM,
+# чтобы в день включения догонялка не выложила утренний слот днём. Откат: MORNING_FROM = None.
+MORNING_FROM = dt.date(2026, 12, 9)
 LAST_SLOT = {"cities": 1, "cars": 2, "clubs": 3}           # в воскресенье в этот слот — финал недели
 PLAYLIST = {"cities": "Qaysi shahar yutadi? · Гонка городов", "cars": "Qaysi mashina yutadi? · Гонка машин",
             "clubs": "Qaysi jamoa yutadi? · Гонка клубов"}
@@ -161,7 +166,9 @@ def due_slot(now, history):
     cands = []
     if now.hour < 5:                                        # вечерний слот вчера (запуск ушёл за полночь)
         cands.append((now.date() - dt.timedelta(days=1), 3))
-    for s, (_, hr) in sorted(SLOTS.items()):
+    for s, (_, hr) in sorted(SLOTS.items(), key=lambda kv: kv[1][1]):      # по времени суток: 4 (08:00) раньше 1 (12:00)
+        if s == 4 and (MORNING_FROM is None or now.date() < MORNING_FROM):
+            continue
         start = dt.datetime(now.year, now.month, now.day, hr, tzinfo=TASH) - dt.timedelta(minutes=40)
         if now >= start:
             cands.append((now.date(), s))
@@ -175,6 +182,8 @@ def auto_slot(now):
     h = now.hour
     if h < 5:
         return now.date() - dt.timedelta(days=1), 3
+    if h < 10 and MORNING_FROM is not None and now.date() >= MORNING_FROM:
+        return now.date(), 4
     if h < 14:
         return now.date(), 1
     if h < 18:
