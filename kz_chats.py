@@ -13,6 +13,7 @@ Living Lines (ветка quotes, render_fun.render_chat) — его копия �
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -22,7 +23,8 @@ BANK = BASE / "kz_chats.json"
 RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot/kz_chats.json"
 QUOTES = BASE / "quotes-lite"
 UI = {"mark": "БІЛЕСІҢ БЕ?  ·  ЖАЗЫСУЛАР", "online": "желіде", "typing": "жазып жатыр…",
-      "ask": "Өзіңді таныдың ба? Пікірге жаз"}
+      "ask": "Өзіңді таныдың ба? Пікірге жаз",
+      "labels": {"call": "Қабылданбаған қоңырау", "deleted": "Бұл хабарлама жойылды"}}
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 TAGS = "#жазысу #әзіл #отбасы #қазақша #қазақстан #казахстан #переписка #shorts"
 EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
@@ -36,7 +38,7 @@ def refresh(log=print):
         with urllib.request.urlopen(RAW, timeout=20) as r:
             data = r.read()
         b = json.loads(data.decode("utf-8"))
-        assert b.get("order") and b.get("chats") and all(k in b["chats"] for k in b["order"])
+        assert b.get("order") and b.get("chats") and all(k in b["chats"] for k in b["order"] + b.get("order2", []))
         if not BANK.exists() or BANK.read_bytes() != data:
             BANK.write_bytes(data)
             log(f"переписки: банк обновлён из ветки — {len(b['order'])} шт.")
@@ -48,13 +50,36 @@ def load():
     return json.loads(BANK.read_text(encoding="utf-8"))
 
 
+def photos_ok():
+    """Рендер на сервере умеет картинки «[photo:…]» (08.12.2026): в quotes-lite есть brand/photos и новый render_fun."""
+    try:
+        return (QUOTES / "brand" / "photos").is_dir() and "PHOTOS" in (QUOTES / "render_fun.py").read_text("utf-8")
+    except OSError:
+        return False
+
+
+def order_of(bank):
+    """order2 — очередь с картинками (с 09.12 средний слот дня); если рендер их не умеет — прежняя order."""
+    return bank.get("order2") if bank.get("order2") and photos_ok() else bank["order"]
+
+
 def next_key(state, bank=None):
     bank = bank or load()
     done = set(state.get("chat_done", []))
-    return next((k for k in bank["order"] if k not in done), None)
+    return next((k for k in order_of(bank) if k not in done), None)
+
+
+SPEC = re.compile(r"^\[(voice|call|deleted|sticker|photo)(?:[: ]\s*([^\]]*))?\]$")
+SPEC_TXT = {"voice": "🎤 Дауыстық хабарлама {}", "call": "📞 Қабылданбаған қоңырау",
+            "deleted": "🚫 Бұл хабарлама жойылды", "photo": "📷 Сурет", "sticker": "{}"}
+STICK = {"laugh": "😂", "think": "🤔", "love": "😍", "cry": "😢", "angry": "😠", "ok": "👌", "heart": "❤️"}
 
 
 def _plain(t):
+    m = SPEC.match(t.strip())
+    if m:                     # картинка, стикер, голосовое — в описании словами, не «[photo:kz_chek]»
+        a = (m.group(2) or "").strip()
+        return SPEC_TXT[m.group(1)].format(STICK.get(a, "😂") if m.group(1) == "sticker" else a).strip()
     for k, e in EMO.items():
         t = t.replace(k, e)
     return t
@@ -79,7 +104,8 @@ def meta(key, bank=None):
 def render(key, out, log=print):
     bank = load()
     c = bank["chats"][key]
-    k = bank["order"].index(key) if key in bank["order"] else 0
+    o = order_of(bank)
+    k = o.index(key) if key in o else 0
     q = QUOTES.resolve()
     out = Path(out).resolve()
     sys.path.insert(0, str(q))
@@ -98,7 +124,8 @@ if __name__ == "__main__":
         st = json.loads((BASE / "state.json").read_text(encoding="utf-8")) if (BASE / "state.json").exists() else {}
         b = load()
         k = next_key(st, b)
-        left = len([x for x in b["order"] if x not in set(st.get("chat_done", []))])
-        print(f"следующая: {k} — {b['chats'][k]['title'] if k else 'переписки кончились'}; осталось {left}")
+        left = len([x for x in order_of(b) if x not in set(st.get("chat_done", []))])
+        print(f"следующая: {k} — {b['chats'][k]['title'] if k else 'переписки кончились'}; осталось {left}"
+              f" (картинки: {'да' if photos_ok() and b.get('order2') else 'нет'})")
     else:
         print(__doc__)

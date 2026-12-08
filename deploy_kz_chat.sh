@@ -3,6 +3,9 @@
 #   с 07.12 все три слота (12:00, 15:00, 18:00 Астаны = 10:00, 13:00, 16:00 МСК) — переписки на казахском.
 #   Тексты — kz_chats.json (бот сам подтягивает свежий из ветки перед каждым роликом), ролик рисует рендер переписок
 #   Living Lines (копия в папке quotes-lite). Не собралась переписка или кончились — выходит «1000 шарик».
+# 08.12.2026 (Михаил: «картинки попробуем на казахском канале»): рендер с картинками «[photo:kz_…]» — в quotes-lite
+#   добавлена папка brand/photos, kz_chats.py берёт очередь order2 (с 09.12 средний слот дня — переписка с картинкой).
+#   Пробный ролик — первая переписка с картинкой. Тот же запуск обновляет и прежнюю установку.
 # Ставит: race_bot.py (слот "chat"), kz_chats.py, kz_chats.json, папку quotes-lite, scipy; пробует собрать один ролик
 #   (без выкладки) и только потом меняет расписание. Прежнее расписание хранится в config.json → race_slots_before_chat.
 # Запуск на сервере (Termius):
@@ -46,7 +49,7 @@ for f in race_bot.py kz_chats.py kz_chats.json; do
 done
 "$PY" -m py_compile "$T/race_bot.py" "$T/kz_chats.py" || fail "код не проверился"
 grep -q "def run_chat" "$T/race_bot.py" || fail "в race_bot.py нет переписок — не тот коммит"
-"$PY" -c "import json,sys; b=json.load(open(sys.argv[1],encoding='utf-8')); print('   переписок в банке:', len(b['order']))" "$T/kz_chats.json" \
+"$PY" -c "import json,sys; b=json.load(open(sys.argv[1],encoding='utf-8')); print('   переписок в банке:', len(b['order']), '+ с картинками:', len(b.get('order2', b['order'])) - len(b['order']))" "$T/kz_chats.json" \
   || fail "kz_chats.json битый"
 
 echo "== 2/5 Библиотеки (scipy, numpy)"
@@ -62,14 +65,21 @@ command -v git >/dev/null || fail "нет git"
 rm -rf quotes-lite.new
 git clone -q --depth 1 --filter=blob:none --sparse -b quotes --single-branch \
     https://github.com/mikhailusenko88-hub/mikhail quotes-lite.new || fail "ветка quotes не скачалась"
-git -C quotes-lite.new sparse-checkout set --no-cone '/*.py' '/fonts/' '/brand/emoji/' || fail "sparse-checkout"
+git -C quotes-lite.new sparse-checkout set --no-cone '/*.py' '/fonts/' '/brand/emoji/' '/brand/photos/' || fail "sparse-checkout"
 grep -q "names = c.get" quotes-lite.new/render_fun.py || fail "в render_fun.py нет группового чата — старая ветка quotes"
+grep -q "PHOTOS" quotes-lite.new/render_fun.py && [ -f quotes-lite.new/brand/photos/kz_chek.png ] \
+  || fail "в ветке quotes нет картинок для переписок"
+echo "   картинок: $(ls quotes-lite.new/brand/photos | grep -c '^kz_')"
 rm -rf quotes-lite.old; [ -d quotes-lite ] && mv quotes-lite quotes-lite.old; mv quotes-lite.new quotes-lite; rm -rf quotes-lite.old
 
 echo "== 4/5 Ставлю код и пробую собрать один ролик (без выкладки, ~1 мин)"
 cp -p race_bot.py race_bot.py.bak-chat
 cp "$T/race_bot.py" race_bot.py && cp "$T/kz_chats.py" kz_chats.py && cp "$T/kz_chats.json" kz_chats.json
-K=$("$PY" -c "import json; print(json.load(open('kz_chats.json',encoding='utf-8'))['order'][0])")
+K=$("$PY" -c "
+import json; b=json.load(open('kz_chats.json',encoding='utf-8'))
+o=b.get('order2') or b['order']
+print(next((k for k in o if any(m[1].startswith('[photo') for m in b['chats'][k]['msgs'])), o[0]))")
+echo "   пробная переписка: $K"
 rm -f /tmp/kz_chat_test.mp4
 if ! timeout 600 "$PY" kz_chats.py render "$K" /tmp/kz_chat_test.mp4 < /dev/null > /tmp/kz_chat_test.log 2>&1 \
    || [ "$(stat -c %s /tmp/kz_chat_test.mp4 2>/dev/null || echo 0)" -lt 200000 ]; then
