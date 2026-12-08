@@ -343,6 +343,156 @@ chat("en_dad_signature", "Dad", "D", "dad", "Dad signs every text… then drops 
 < She already invited one for you. Love, Dad :sweat:
 """)
 
+
+# ───────── 08.12.2026: голосовые, пропущенные, удалённые, стикеры, картинки ─────────
+# Михаил: «американский давай попробуем». [voice 0:42], [call], [deleted], [sticker:laugh], [photo:en_…]
+# (картинки — brand/photos ветки quotes, brand/make_photos.py; людей и чужих логотипов нет).
+# В очереди через одну со старыми (см. NEW_0812 внизу) — чтобы сравнить с обычными в те же дни.
+
+chat("en_mom_calls", "Mom", "M", "mom", "Mom called me 4 times… for THIS 😳", """
+< [call]
+< [call]
+< [call]
+< [call]
+> MOM?? What happened?? Are you ok??
+< Yes
+< How do I send a heart?
+> You just type it
+< :heart:
+< Oh. Ok. Bye :heart:
+""")
+
+chat("en_gf_deleted", "Emma", "E", "bff", "She deleted the message… but I saw the notification 👀", """
+< [deleted]
+> I saw the notification
+< What notification?
+> "Don't tell him about Saturday"
+< Oh. Wrong chat :sweat:
+> What's on Saturday?
+< Nothing!!
+> My mom just texted me "act surprised on Saturday" :eyes:
+< YOUR MOM IS IN THE GROUP CHAT?? :angry:
+""")
+
+chat("en_dad_voice", "Dad", "D", "dad", "Dad sent a 4-minute voice message… I should've listened 😳", """
+< [voice 4:37]
+> Dad, I'm at work. Can you just text it?
+< Ok
+< I'm outside your office
+> Why??
+< It's in the voice message :angry:
+> Ok I listened
+> WHY DID YOU BRING A GOAT?? :eyes:
+< It was in the voice message :angry:
+""")
+
+chat("en_wife_card", "Wife", "W", "wife", "He used our joint card… then she checked the balance 😳", """
+< How was dinner with the guys? :smile:
+> Amazing. Best steak of my life :love:
+< Which card did you use?
+> The joint one
+< [photo:en_balans_0]
+< Hope the steak was worth it :angry:
+> Payday is in 5 days :sweat:
+< Great. You're cooking for 5 days :smile:
+""")
+
+chat("en_report_card", "Mom", "M", "mom", "I told Mom the school system had a glitch… 😳", """
+< Your report card came :smile:
+> Mom, the school system has a glitch
+< What glitch?
+> My math grade should be an A
+< [photo:en_kundalik_2]
+< I called your teacher. No glitch :angry:
+> Then I'm sleeping at Kevin's tonight :sweat:
+< Kevin's mom is sitting next to me :smile:
+""")
+
+chat("en_grandma_snow", "Grandma", "G", "gma", "Grandma offered to pay me to stay home… then she asked how much 😂", """
+< [photo:en_ob_havo]
+< Don't go to work today sweetie. Stay home
+> Grandma, I'll lose a day's pay :sweat:
+< I'll pay you :heart:
+> Really? :love:
+< How much do you make a day?
+> $180
+< Wear a warm coat sweetie :smile:
+""")
+
+chat("en_wife_receipt", "Wife", "W", "wife", "She went grocery shopping… then sent me the receipt 😳", """
+< Back from the store :smile:
+> What did you get?
+< [photo:en_chek]
+> $101?? :eyes:
+< I got you a cake too :love:
+> A $38 cake??
+< You love chocolate :smile:
+> You put me on a diet last week
+< Exactly. I'll eat it :smile:
+""")
+
+chat("en_ride_receipt", "Driver", "D", "drv", "The driver said $40… then sent the receipt 😳", """
+> Hi, how much from downtown to the airport?
+< About $40
+> Deal
+< [photo:en_taksi_narx]
+> $148?? 62 MILES?? :eyes:
+< There was traffic. I took a shortcut :smile:
+> Through Canada?? :angry:
+""")
+
+chat("en_mom_battery", "Mom", "M", "mom", "Mom texted: \"If my phone dies, don't panic\" 😅", """
+< Where are you?
+> On my way, Mom
+< [photo:en_batareya]
+< If my phone dies, don't panic
+> Put it on the charger then
+< You took the charger :angry:
+> …I'll bring it back :sweat:
+""")
+
+chat("en_dad_steps", "Dad", "D", "dad", "The doctor told Dad: 10,000 steps a day… 😂", """
+< [photo:en_qadam]
+< 312 steps today :smile:
+> Dad, the doctor said 10,000 a day
+< I'll do the rest tomorrow
+> Tomorrow you'd need 19,688 :eyes:
+< Then the day after :sweat:
+""")
+
+chat("en_payday", "Wife", "W", "wife", "PAYDAY! Then my wife made a list 😂", """
+> [photo:en_balans_oylik]
+> PAYDAY! :money:
+< YAY! :love:
+< A new coat for me, shoes for the kids, a gift for my mom…
+> Wait. I haven't bought anything for myself
+< I'll get you… a coffee :smile:
+""")
+
+chat("en_group_pizza", "Family", "F", "group", "Who ate the last slice? Dad deleted his answer 👀", """
+<Mom> Who ate the last slice of pizza? :angry:
+<Bro> Not me
+<Sis> Not me
+<Dad> [deleted]
+<Sis> Dad deleted "it was delicious" :eyes:
+<Dad> That was about something else
+<Mom> [voice 0:52]
+<Dad> Ok fine. It was me :sweat:
+""")
+
+chat("en_gf_stickers", "Emma", "E", "bff", "My girlfriend only answers in stickers… 😳", """
+> Are you mad at me?
+< [sticker:ok]
+> That's a yes
+< [sticker:think]
+> Is it because I forgot our anniversary?
+< [sticker:angry]
+> It's tomorrow, right?
+< It was YESTERDAY
+> [call]
+< Don't call. Bring flowers :love:
+""")
+
 ORDER = [
     # 07.12
     "en_wrong_number", "en_mom_house",
@@ -375,3 +525,24 @@ ORDER = [
     # 21.12
     "en_bro_haircut", "en_gf_nothing",
 ]
+
+# 08.12.2026: новые истории — через одну со старыми, по схеме «новая, старая, старая, новая…»: новая выходит
+# то в 15:00, то в 23:00 МСК. Уже выложенные (первые 3) не трогаем.
+NEW_0812 = ["en_dad_voice", "en_gf_deleted", "en_wife_card", "en_report_card", "en_mom_calls", "en_group_pizza",
+            "en_grandma_snow", "en_ride_receipt", "en_gf_stickers", "en_wife_receipt", "en_mom_battery",
+            "en_dad_steps", "en_payday"]
+
+
+def _mix(order, new, done=3):
+    out, old, new = list(order[:done]), list(order[done:]), list(new)
+    i = 0
+    while old or new:
+        take_new = i % 4 in (0, 3)
+        src = new if (take_new and new) or not old else old
+        out.append(src.pop(0))
+        i += 1
+    return out
+
+
+ORDER = _mix(ORDER, NEW_0812)
+assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь"

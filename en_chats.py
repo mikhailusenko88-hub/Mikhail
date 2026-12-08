@@ -1,9 +1,10 @@
 """Flagball Arena → английские переписки-истории (H62, 06.12.2026). Тексты — en_chat_bank.py.
 Ролик рендерится при выкладке рендером переписок Living Lines (ветка quotes, render_fun.render_chat) — ветка quotes
-берётся частично (*.py, fonts/, brand/emoji/) в /tmp/quotes. Ролики в ветке не храним.
+берётся частично (*.py, fonts/, brand/emoji/, brand/photos/) в /tmp/quotes. Ролики в ветке не храним.
 Собрать локально: python3 en_chats.py <путь к quotes> [ключ…]
 """
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -12,7 +13,11 @@ import en_chat_bank as bank
 
 BASE = Path(__file__).resolve().parent
 UI = {"mark": "TEXT STORIES", "online": "online", "typing": "typing…",
-      "ask": "Saw that coming? Tell us in the comments"}
+      "ask": "Saw that coming? Tell us in the comments",
+      "labels": {"call": "Missed call", "deleted": "This message was deleted"}}
+# 08.12.2026 (Михаил: «американский давай попробуем»): 5 оформлений по кругу (render_fun.THEMES) — чтобы ролики
+# не были однотипными; в историях — голосовые, пропущенные, удалённые, стикеры и картинки [photo:en_…].
+THEMES = ["paper", "night", "light", "mint", "ornament"]
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 TAGS = ["text story", "funny texts", "texting story", "family group chat", "plot twist", "mom texts",
         "funny text messages", "texts", "chat story", "shorts"]
@@ -24,7 +29,18 @@ EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅",
        ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}
 
 
+SPEC = re.compile(r"^\[(voice|call|deleted|sticker|photo)(?:[: ]\s*([^\]]*))?\]$")
+SPEC_TXT = {"voice": "🎤 Voice message {}", "call": "📞 Missed call", "deleted": "🚫 This message was deleted",
+            "photo": "📷 Photo", "sticker": "{}"}
+STICK = {"laugh": "😂", "think": "🤔", "love": "😍", "angry": "😠", "ok": "👌", "heart": "❤️", "eyes": "👀",
+         "sweat": "😅", "smile": "🙂", "rofl": "🤣", "pray": "🙏"}
+
+
 def _plain(t):
+    m = SPEC.match(t.strip())
+    if m:                     # голосовое, звонок, картинка — в описании словами, не «[voice 0:42]»
+        a = (m.group(2) or "").strip()
+        return SPEC_TXT[m.group(1)].format(STICK.get(a, "😂") if m.group(1) == "sticker" else a).strip()
     for k, e in EMO.items():
         t = t.replace(k, e)
     return t
@@ -47,7 +63,7 @@ def ensure_quotes(dest="/tmp/quotes"):
         subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", "-b", "quotes",
                         "--single-branch", REPO, str(d)], check=True, stdin=subprocess.DEVNULL)
         subprocess.run(["git", "-C", str(d), "sparse-checkout", "set", "--no-cone", "/*.py", "/fonts/",
-                        "/brand/emoji/"], check=True, stdin=subprocess.DEVNULL)
+                        "/brand/emoji/", "/brand/photos/"], check=True, stdin=subprocess.DEVNULL)
     return d
 
 
@@ -62,7 +78,8 @@ def render_one(key, dest, quotes_dir=None, log=print):
     try:
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
-        v = dict(chat=key, chat_data=CHATS[key], seed=5100 + k, music=MUSIC[k % len(MUSIC)], **UI)
+        th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
+        v = dict(chat=key, chat_data=CHATS[key], seed=5100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **UI)
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
