@@ -14,7 +14,7 @@ import time
 import bmesh
 import bpy
 import numpy as np
-from mathutils import Vector
+from mathutils import Vector, Matrix
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 A = dict(a.split("=", 1) for a in argv if "=" in a)
@@ -342,6 +342,24 @@ if SEQ:
     _hg = float(A.get("hdgap", "1"))
     SEQ_H = [float(A.get("hd2", "0.6")) if i >= _nc and _beats[i] - _beats[i - _nc] < _hg else H0 for i in range(len(_beats))]
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
+TREE = SEQ and A.get("tree") == "1"              # ёлка из шаров: висят по кольцам конуса, падают снизу вверх, по кругу
+if TREE:
+    _rc = [int(v) for v in A.get("rings", "8,7,5,4,2").split(",")]
+    _r0, _r1 = float(A.get("tr0", "0.24")), float(A.get("tr1", "0.055"))
+    _z0, _z1 = float(A.get("tz0", "0.17")), float(A.get("tz1", "0.69"))
+    _of = [float(v) for v in A.get("toff", "0,25,0,45,90").split(",")]
+    TREE_P = []
+    for k, n in enumerate(_rc):
+        u = k / (len(_rc) - 1)
+        r, z = _r0 + (_r1 - _r0) * u, _z0 + (_z1 - _z0) * u
+        for j in range(n):
+            a = math.radians(-90 + _of[k]) + 2 * math.pi * j / n
+            TREE_P.append((r * math.cos(a), r * math.sin(a), z))
+    assert len(TREE_P) == len(SEQ_FIMP), (len(TREE_P), len(SEQ_FIMP))
+    SEQ_XY = [(x, y) for x, y, z in TREE_P]
+    SEQ_H = [z - ORN_R for x, y, z in TREE_P]
+    SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
+    print("ёлка: отпуск", SEQ_FR, flush=True)
     _sk = A.get("skins", "ruby:swirl;emerald:dots;gold:swirl;sapphire:dots;ruby:dots;emerald:swirl;gold:dots;sapphire:swirl;silver:dots;ruby:swirl;emerald:dots").split(";")
     SEQ_SKIN = [_sk[i % len(_sk)] for i in range(len(_beats))]
     _rj = np.random.default_rng(int(A.get("jseed", "4")))   # куда падает каждый шар: рядом с прошлым, но не точь-в-точь
@@ -663,8 +681,15 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         set_odir(wh.data)
         wh.parent = cap
         wh.matrix_parent_inverse = cap.matrix_world.inverted()
-        WHOLE.append((wh, [pieces[k][0] for k in pieces], fimp, fr, [cap, loop]))
-    if fr is not None and not ANIM:              # до отпуска шар стоит «на парковке» далеко за сценой (кинематический), за кадр до отпуска — на месте
+        WHOLE.append((wh, [pieces[k][0] for k in pieces], fimp, None if TREE else fr, [cap, loop]))
+    if fr is not None and not ANIM and TREE:         # ёлка: шар висит на месте (кинематический) до кадра отпуска
+        for o in [pieces[k][0] for k in pieces] + [cap]:
+            o.rigid_body.kinematic = True
+            o.rigid_body.keyframe_insert("kinematic", frame=1)
+            o.rigid_body.keyframe_insert("kinematic", frame=max(1, fr - 1))
+            o.rigid_body.kinematic = False
+            o.rigid_body.keyframe_insert("kinematic", frame=fr)
+    elif fr is not None and not ANIM:              # до отпуска шар стоит «на парковке» далеко за сценой (кинематический), за кадр до отпуска — на месте
         park = Vector((0.0, 0.0, 1.5 + 0.3 * k_))      # стоянка прямо над своим местом: при переезде на место шар ничего не задевает
         for o in [pieces[k][0] for k in pieces] + [cap]:
             home = Vector(o.location)
@@ -711,14 +736,21 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
     for a, b in links:
         oa = cap if a == -1 else pieces[a][0]
         ob = pieces[b][0]
-        e = bpy.data.objects.new("con", None)
-        sc.collection.objects.link(e)
+        global CON_T
+        if CON_T is None:                            # первая связь — оператором (он же заводит коллекцию связей мира)
+            e = bpy.data.objects.new("con", None)
+            sc.collection.objects.link(e)
+            bpy.context.view_layer.objects.active = e
+            for s_ in bpy.context.selected_objects:
+                s_.select_set(False)
+            e.select_set(True)
+            bpy.ops.rigidbody.constraint_add(type="FIXED")
+            CON_T = e
+        else:                                        # остальные — копии (оператор на тысячах связей шёл час: каждый вызов пересчитывает сцену)
+            e = CON_T.copy()
+            sc.collection.objects.link(e)
+            rbw.constraints.objects.link(e)
         e.location = (Vector(oa.location) + Vector(ob.location)) / 2
-        bpy.context.view_layer.objects.active = e
-        for s_ in bpy.context.selected_objects:
-            s_.select_set(False)
-        e.select_set(True)
-        bpy.ops.rigidbody.constraint_add(type="FIXED")
         k = e.rigid_body_constraint
         k.object1, k.object2 = oa, ob
         k.use_breaking = True
@@ -734,6 +766,7 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
     return cz
 
 
+CON_T = None
 CENTERS = []
 if SEQ:
     for i in range(len(SEQ_FIMP)):
@@ -745,6 +778,66 @@ else:
         cx = (i - (len(COLS) - 1) / 2) * 2 * OXO
         CENTERS.append((cx, make_ornament(cx, col)))
 print(f"осколков и колпачков {NSHARD}, связей {len([o for o in sc.objects if o.name.startswith('con')])}", flush=True)
+
+if TREE:                                         # звезда на макушке и гирлянда-спираль снаружи шаров (без физики)
+    def emis_mat(name, col, strength, metal=None):
+        m = bpy.data.materials.new(name)
+        m.use_nodes = True
+        nt = m.node_tree
+        bsdf = nt.nodes["Principled BSDF"]
+        if metal:
+            bsdf.inputs["Base Color"].default_value = (*metal, 1)
+            bsdf.inputs["Metallic"].default_value = 1.0
+            bsdf.inputs["Roughness"].default_value = 0.18
+        else:
+            bsdf.inputs["Base Color"].default_value = (*col, 1)
+        bsdf.inputs["Emission Color"].default_value = (*col, 1)
+        bsdf.inputs["Emission Strength"].default_value = strength
+        return m, bsdf
+    # звезда: 5 лучей, гранёная (передняя и задняя «пирамидки»)
+    zs = _z1 + ORN_R + float(A.get("sgap", "0.075"))
+    Ro, Ri, T = float(A.get("so", "0.075")), float(A.get("si", "0.032")), 0.022
+    bms = bmesh.new()
+    ring = []
+    for q in range(10):
+        a = math.pi / 2 + q * math.pi / 5
+        rr = Ro if q % 2 == 0 else Ri
+        ring.append(bms.verts.new((rr * math.cos(a), 0.0, rr * math.sin(a))))
+    cf, cb = bms.verts.new((0, -T, 0)), bms.verts.new((0, T, 0))
+    for q in range(10):
+        bms.faces.new((cf, ring[(q + 1) % 10], ring[q]))
+        bms.faces.new((cb, ring[q], ring[(q + 1) % 10]))
+    bms.normal_update()
+    mst = bpy.data.meshes.new("star")
+    bms.to_mesh(mst)
+    bms.free()
+    star = bpy.data.objects.new("star", mst)
+    sc.collection.objects.link(star)
+    star.location = (0, 0, zs)
+    sm, sb = emis_mat("star_gold", (1.0, 0.72, 0.25), float(A.get("sglow0", "0.6")), metal=(1.0, 0.70, 0.22))
+    mst.materials.append(sm)
+    lastf = SEQ_FIMP[-1]
+    for f_, v_ in ((1, float(A.get("sglow0", "0.6"))), (lastf, float(A.get("sglow0", "0.6"))), (lastf + 12, float(A.get("sglow1", "6")))):
+        sb.inputs["Emission Strength"].default_value = v_
+        sb.inputs["Emission Strength"].keyframe_insert("default_value", frame=f_)
+    # гирлянда: тёплые огоньки по спирали снаружи конуса шаров (+6 см), чтобы падающие шары их не задевали
+    NB = int(A.get("nbeads", "130"))
+    bmb = bmesh.new()
+    gz0, gz1 = 0.10, _z1 + 0.02
+    for q in range(NB):
+        u = q / (NB - 1)
+        z = gz0 + (gz1 - gz0) * u
+        rr = _r0 + (_r1 - _r0) * (z - _z0) / (_z1 - _z0) + float(A.get("bout", "0.06"))
+        a = -math.pi / 2 + 2 * math.pi * float(A.get("turns", "4.5")) * u
+        bmesh.ops.create_icosphere(bmb, subdivisions=2, radius=0.0055,
+                                   matrix=Matrix.Translation((rr * math.cos(a), rr * math.sin(a), z)))
+    mbd = bpy.data.meshes.new("beads")
+    bmb.to_mesh(mbd)
+    bmb.free()
+    beads = bpy.data.objects.new("beads", mbd)
+    sc.collection.objects.link(beads)
+    bm_, _ = emis_mat("beads_warm", (1.0, 0.62, 0.28), float(A.get("bglow", "18")))
+    mbd.materials.append(bm_)
 
 # шарики внутри: сеткой с дрожанием
 BR = float(A.get("r", "0.006"))
