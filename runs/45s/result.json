@@ -23,7 +23,7 @@
   "name": "Кот Барсик - 45. Почему ёлка зимой зелёная!",
   "path": "video/Кот Барсик - 45. Почему ёлка зимой зелёная!.mp4",
   "frames": 13711,
-  "sec": 1860,
+  "sec": 1855,
   "ok": true,
   "err": ""
  },
@@ -42,7 +42,7 @@
    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
   },
   "perf": {
-   "r": 8,
+   "r": 9,
    "e": 122,
    "b": 4,
    "w": 1,
@@ -56,9 +56,9 @@
   "ttsFail": 0,
   "voice": 142,
   "voiceFail": 0,
-  "voiceSec": 65,
-  "ttsSec": 1,
-  "frames": 14273,
+  "voiceSec": 82,
+  "ttsSec": 2,
+  "frames": 14141,
   "dialogs": [],
   "errors": [],
   "stages": [],
@@ -67,7 +67,7 @@
   "gain_db": 10
  },
  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
- "total_sec": 4239,
+ "total_sec": 4408,
  "mode": "как в кино",
  "res": 1080,
  "fps": 25
