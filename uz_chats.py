@@ -7,6 +7,7 @@ H58 (05.12.2026): первая переписка в слоте 3. H60 (06.12.20
 храним (5–8 МБ каждый). Собрать все локально: python3 uz_chats.py <путь к ветке quotes> [ключ…]
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -74,7 +75,16 @@ ORDER = ["uz_oyi", "uz_xotin"] + bank.ORDER          # первые две вы�
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 
 
+SPEC_TXT = {"voice": "🎤 Ovozli xabar {}", "call": "📞 Javobsiz qoʻngʻiroq", "deleted": "🚫 Bu xabar oʻchirildi",
+            "photo": "📷 Rasm", "sticker": "{}"}
+STICK = {"laugh": "😂", "think": "🤔", "love": "😍", "cry": "😢", "angry": "😠", "ok": "👌", "heart": "❤️"}
+
+
 def _plain(t):
+    m = re.match(r"^\[(voice|call|deleted|sticker|photo)(?:[: ]\s*([^\]]*))?\]$", t.strip())
+    if m:                                    # 08.12: голосовое/звонок/удалённое — в описании словами, не «[voice 0:42]»
+        a = (m.group(2) or "").strip()
+        return SPEC_TXT[m.group(1)].format(STICK.get(a, "😂") if m.group(1) == "sticker" else a).strip()
     for k, e in {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️",
                  ":rofl:": "🤣", ":photo:": "📷", ":angry:": "😠", ":think:": "🤔", ":pray:": "🙏",
                  ":cake:": "🎂", ":tree:": "🌲", ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}.items():
