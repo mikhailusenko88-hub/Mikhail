@@ -357,11 +357,13 @@ PHOTOS = HERE / "brand" / "photos"
 LABELS = {"call": "Пропущенный звонок", "deleted": "Сообщение удалено"}
 
 
-def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
+def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None, name=None, name_col=(60, 120, 170)):
     """08.12.2026 — разнообразие переписок: голосовое [voice 0:42], пропущенный звонок [call],
     удалённое [deleted], стикер [sticker:laugh]. Подписи — на языке канала (labels)."""
     th = th or THEMES["paper"]
     lab = dict(LABELS, **(labels or {}))
+    nh = 48 if name else 0                      # групповой чат: имя отправителя над содержимым
+    f_name = qc.font(F_SANS_B, 38)
     txt = (th["me_txt"] if side == "me" else th["them_txt"]) + (255,)
     tcol = (th["me_time"] if side == "me" else th["time"]) + (255,)
     if kind == "photo":            # [photo:имя] — картинка из brand/photos (предметы, еда, «скриншоты»; без людей)
@@ -373,7 +375,7 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
         pw = 600
         ph = ph.resize((pw, max(1, int(pw * ph.size[1] / ph.size[0]))), Image.LANCZOS)
         ph = ph.crop((0, 0, pw, min(ph.size[1], 760)))
-        bw, bh = pw + 16, ph.size[1] + 16
+        bw, bh = pw + 16, ph.size[1] + 16 + nh
         img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
         sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
         ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=30, fill=(0, 0, 0, 45))
@@ -383,8 +385,10 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
         m = Image.new("L", ph.size, 0)
         ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] - 1], radius=24, fill=255)
         ph.putalpha(m)
-        img.alpha_composite(ph, (23, 23))
+        img.alpha_composite(ph, (23, 23 + nh))
         d = ImageDraw.Draw(img)
+        if name:
+            d.text((15 + 22, 15 + 8), name, font=f_name, fill=tuple(name_col) + (255,))
         tw = int(f_time.getlength(stamp)) + 26
         x0, y0 = 15 + bw - 14 - tw, 15 + bh - 56
         d.rounded_rectangle([x0, y0, x0 + tw, y0 + 42], radius=20, fill=(0, 0, 0, 110))
@@ -395,19 +399,23 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
         sz = 250
         e = e.resize((sz, int(sz * e.size[1] / e.size[0])), Image.LANCZOS)
         tw = int(f_time.getlength(stamp)) + 28
-        img = Image.new("RGBA", (sz + 30, e.size[1] + 70), (0, 0, 0, 0))
-        img.alpha_composite(e, (15, 15))
+        img = Image.new("RGBA", (max(sz + 30, int(f_name.getlength(name or "")) + 30), e.size[1] + 70 + nh), (0, 0, 0, 0))
+        img.alpha_composite(e, (15, 15 + nh))
         d = ImageDraw.Draw(img)
+        if name:
+            d.text((15, 10), name, font=f_name, fill=tuple(name_col) + (255,))
         x0 = sz + 15 - tw if side == "me" else 15
-        d.rounded_rectangle([x0, e.size[1] + 20, x0 + tw, e.size[1] + 62], radius=20, fill=(0, 0, 0, 90))
-        d.text((x0 + 14, e.size[1] + 24), stamp, font=f_time, fill=(255, 255, 255, 255))
+        d.rounded_rectangle([x0, e.size[1] + 20 + nh, x0 + tw, e.size[1] + 62 + nh], radius=20, fill=(0, 0, 0, 90))
+        d.text((x0 + 14, e.size[1] + 24 + nh), stamp, font=f_time, fill=(255, 255, 255, 255))
         return img
     fl = qc.font(F_SANS, 46)
     if kind == "voice":
-        bw, bh = 600, 132
+        bw, bh = 600, 132 + nh
     else:
         label = lab["call" if kind == "call" else "deleted"]
-        bw, bh = int(110 + fl.getlength(label) + 40 + f_time.getlength(stamp) + 30), 112
+        bw, bh = int(110 + fl.getlength(label) + 40 + f_time.getlength(stamp) + 30), 112 + nh
+    if name:
+        bw = max(bw, int(f_name.getlength(name)) + 60)
     img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=34, fill=(0, 0, 0, 38))
@@ -419,7 +427,9 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
         d.polygon([(15 + bw - 30, 15 + bh - 26), (15 + bw + 12, 15 + bh + 2), (15 + bw - 4, 15 + bh - 6)], fill=col + (255,))
     else:
         d.polygon([(45, 15 + bh - 26), (15 - 12, 15 + bh + 2), (19, 15 + bh - 6)], fill=col + (255,))
-    cy = 15 + bh // 2
+    cy = 15 + nh + (bh - nh) // 2
+    if name:
+        d.text((15 + 28, 15 + 12), name, font=f_name, fill=tuple(name_col) + (255,))
     if kind == "voice":
         cx, r = 15 + 70, 40
         d.ellipse([cx - r, cy - r - 8, cx + r, cy + r - 8], fill=txt)
@@ -497,7 +507,8 @@ def render_chat(v, out_path, log=print):
         stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
         sp = SPECIAL.match(text.strip())
         if sp:
-            im = special_bubble(sp.group(1), sp.group(2), side, f_time, stamp, th, v.get("labels"))
+            im = special_bubble(sp.group(1), sp.group(2), side, f_time, stamp, th, v.get("labels"),
+                                who, names.get(who, (60, 120, 170)))
         else:
             im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)), th)
         x = CHAT_X1 - im.size[0] + 15 if side == "me" else CHAT_X0 - 15
