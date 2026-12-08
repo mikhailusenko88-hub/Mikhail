@@ -1,6 +1,5 @@
 # черновики (быстрая дорожка, .github/workflows/draft.yml): имя  аргументы для scene.py
-# неоновая комната, чистовые кадры для «Нашего декора» (20.11.2026): белые A910 в неоне
-nf1_tv1w scene=use decor=A910 neon=1 wbk=0 sun_el=4 sun_az=40 sun=0 neonk=400 skyk=0.08 paint=EFEEEA res=1500x1000 samples=150 noise=0.04 use=tv1 reexp=0.12
-nf2_tv2w scene=use decor=A910 neon=1 wbk=0 sun_el=4 sun_az=40 sun=0 neonk=400 skyk=0.08 paint=EFEEEA res=1500x1000 samples=150 noise=0.04 use=tv2 reexp=0.12
-nf3_closew scene=use decor=A910 neon=1 wbk=0 sun_el=4 sun_az=40 sun=0 neonk=400 skyk=0.08 paint=EFEEEA res=1500x1000 samples=150 noise=0.04 use=tv2 reexp=0.14 campos=1.95,3.85,1.30 camto=0.74,5.17,1.15 lens=35
-nf4_sofa2w scene=use decor=A910 neon=1 wbk=0 sun_el=4 sun_az=40 sun=0 neonk=400 skyk=0.08 paint=EFEEEA res=1500x1000 samples=150 noise=0.04 use=sofa2 reexp=0.12
+# ТВ-зона точечно (08.12.2026): по ширине экрана, полоса сбоку, три узкие полосы — проверка сцены перед чистовыми для 28 декоров
+d_tvw_3-7 scene=use use=tvw decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=900x600 ev=-0.9 calfile=cal_photo.json samples=48 noise=0.08
+d_tvs_3-7 scene=use use=tvs decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=900x600 ev=-0.9 calfile=cal_photo.json samples=48 noise=0.08
+d_tvm_3-7 scene=use use=tvm decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=900x600 ev=-0.9 calfile=cal_photo.json samples=48 noise=0.08
