@@ -833,7 +833,7 @@ def tv_page():
         s = slug(hero["a"])
         if not int_shot(sc, s): continue
         n = tv_count(sum(widths), hero)   # запас 10 % на всю раскладку, а не на каждую полосу
-        wtxt = " + ".join(("%.1f" % w).replace(".", ",") + " м" for w in widths)
+        wtxt = " + ".join(("%.2f" % w).rstrip("0").rstrip(".").replace(".", ",") + " м" for w in widths)   # 1,45 и 1,65, а не 1,4 и 1,6
         cells.append('<figure><a href="%sp/%s/">%s</a><figcaption><b>%s</b> · %s<br>%s<br><b>≈ %d панелей · %s ₽</b> <span class="note">(с запасом 10 %%)</span></figcaption></figure>' % (
             ROOT, s, int_img(sc, s, alt(hero, " — " + name.lower()), ROOT, sizes="(max-width: 860px) 100vw, 360px"), esc(name), wtxt, esc(text), n, fmt(n * r)))
     schemes = ('<section class="tvsec"><h2>Варианты раскладки и цена</h2><p class="note">На примере декора %s «%s». Все декоры под дерево и бетон стоят одинаково — %s ₽ за панель 120 мм × 3 м, '
