@@ -22,7 +22,7 @@ BASE = Path(__file__).resolve().parent
 MSK = dt.timezone(dt.timedelta(hours=3))
 SLOTS = ["09:00", "14:00", "19:00"]
 SLOTS4 = ["09:00", "11:30", "14:00", "19:00"]   # H57: вторая переписка в 11:30
-SLOTS4_FROM, SLOTS4_UNTIL = dt.date(2026, 12, 5), dt.date(2026, 12, 10)
+SLOTS4_FROM, SLOTS4_UNTIL = dt.date(2026, 12, 5), dt.date(2027, 1, 9)   # H58: 4 слота до 09.01.2027
 
 
 def slots_for(day):
