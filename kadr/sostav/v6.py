@@ -259,6 +259,31 @@ elif N == '51':   # «находка»: синяя зимняя ночь, бол
     items = [dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.22, bottom=1.05, h=.90, dx=.04, dy=.03, minh=.86, rot=2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.86, bottom=.88, h=.54, dx=.04, dy=.04, minh=.84, rot=-2)]
     order = ['OBJ', 'Рон', 'Филя']; SPX = (MX, MY); rim = (214, 230, 255); rk = .6
+elif N in ('52', '52b'):   # «один крупно»: морозное розово-золотое утро, огромный снежок посередине рассыпается, как мука (крошки сыплются вниз), Барсик крупно справа смеётся, Топа слева маленький удивлён-радуется
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 52', ['ПОЧЕМУ СНЕЖОК', 'НЕ ЛЕПИТСЯ?!'], float(os.environ.get('V6_MW', .58)), 96, 'center'
+    KEY = next((k for k in ('winter_morning', 'winter_day') if any(k in f for f in os.listdir(el))), 'winter_day')
+    cv = yarko.bright_scene(el, KEY, zoom=(0.50, 0.32, 1.32), sky=False, sun=None, blur=2.6)
+    sky(cv, [(40, 70, 190), (96, 110, 220), (214, 140, 200), (255, 176, 150), (255, 214, 170)], h0=.60, a0=255)
+    sun(cv, .20, .12, .05); glow(cv, .20, .12, .24, col=(255, 224, 170), a=170)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — тёплый розово-голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(120, 140, 230, int(85 * t)))
+    cv.alpha_composite(L)
+    SX, SY, SH = .45, .50, .40   # снежок: центр, низ, высота (доля кадра)
+    glow(cv, SX, SY - .16, .30, col=(255, 236, 200), a=150)
+    SNB = next((os.path.join(el, f) for f in ('v_snowball_GLAVNOE.png', 'v_snowball.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, SNB, SH, SX, SY, rot=-8, bri=1.02, sat=1.05)
+    rnd = random.Random(52); D = A.layer(); dd = ImageDraw.Draw(D)   # крошки: сыплются из-под снежка вниз и в стороны, как мука
+    for i in range(260):
+        t = rnd.random() ** .8; x = SX + rnd.gauss(0, .05 + .07 * t); y = SY - .04 + t * .40
+        r = S * rnd.uniform(2.2, 6.5) * (1.2 - .5 * t)
+        dd.ellipse([x * BW - r, y * BH - r, x * BW + r, y * BH + r], fill=(150, 170, 230, 200))
+        dd.ellipse([x * BW - r * .8, y * BH - r * .9, x * BW + r * .8, y * BH + r * .7], fill=(255, 255, 255, 245))
+    obj.alpha_composite(D.filter(ImageFilter.GaussianBlur(.6 * S)))
+    for (u, v, q, a) in ((-.11, .58, .07, 25), (.10, .63, .055, -30), (-.03, .72, .045, 60), (.15, .80, .04, 10)):   # кусочки
+        paste_h(obj, SNB, q, SX + u, v, rot=a, bri=1.0, sat=1.0)
+    items = [dict(name='Барсик', im=barsik(), cx=.80, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
+             dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.13, bottom=.86, h=.46, dx=.04, dy=.04, minh=.84, rot=3)]
+    order = ['OBJ', 'Топа', 'Барсик']; SPX = (SX, SY - .2); rim = (255, 214, 176); rk = .55
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
