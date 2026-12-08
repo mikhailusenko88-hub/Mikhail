@@ -5,7 +5,7 @@
 Запись: chat(key, who, avatar, color, title, msgs)
   msgs — «< текст» — собеседник, «> текст» — «я», «<Имя> текст» — групповой чат.
   эмодзи — :smile: :eyes: :love: :sweat: :heart: :rofl: :photo: :angry: :think: :pray: :cake: :tree: :money: :ok: :laugh:
-Очередь — ORDER (2 в день с 07.12.2026; с 09.12 — 14:00 и 00:30 МСК, ci_run.CHAT_HOURS). Новые — в конец.
+Очередь — ORDER (с 09.12.2026 — 3 в день: 04:30, 14:00 и 00:30 МСК, ci_run.CHAT_HOURS). Праздничные — SEASON_0912.
 """
 import re
 
@@ -814,6 +814,242 @@ chat("en_wife_asleep", "Wife", "W", "wife", "'Are you asleep?' 💀", """
 """)
 
 
+# 08.12.2026 23:59 (Михаил: «Может по 3 надо было?» — три истории в день): ещё 25 историй.
+
+chat("en_mom_story", "Mom", "M", "mom", "Too sick for Sunday dinner… Mom checked my story 💀", """
+< I saw your post :heart:
+> Which one?
+< The one where you're "too sick" for Sunday dinner
+> Mom, I really am sick
+< Then who's at the concert in your story? :eyes:
+> That's an old video
+< It says LIVE :angry:
+""")
+
+chat("en_dad_netflix", "Dad", "D", "dad", "Dad asked for the Netflix password… whose account is it? 😳", """
+< What's the Netflix password?
+> Why? You have your own account
+< I canceled mine in 2023
+> So whose account are you using??
+< Yours :smile:
+< But I changed the password and now I forgot it :sweat:
+""")
+
+chat("en_wife_gym", "Wife", "W", "wife", "'I'm at the gym' — my location said otherwise 💀", """
+< Where are you?
+> At the gym :ok:
+< Send a selfie
+> Camera is broken
+< Funny. Your location says Burger King :eyes:
+> The gym is INSIDE Burger King :sweat:
+""")
+
+chat("en_wifi_name", "Neighbor", "N", "nb", "My neighbor asked about my WiFi name 💀", """
+< Hi neighbor! Is "FBI Surveillance Van 3" your WiFi?
+> Haha yes
+< Could you change it?
+> Why?
+< My husband hasn't left the house in two weeks :angry:
+""")
+
+chat("en_grandma_caps", "Family Group", "F", "group", "Grandma found caps lock… then she sent everyone money 😂", """
+<Grandma> WHY IS EVERYONE YELLING IN THE FAMILY CHAT
+> Grandma, that's you. Caps lock is on
+<Grandma> OH
+<Grandma> i'm so sorry. i thought everyone was mad at me
+<Grandma> That's why I sent everyone $50 :money:
+<Bro> GRANDMA PLEASE KEEP YELLING
+""")
+
+chat("en_babysitter", "Mom", "M", "mom", "Date night… the babysitter dropped a bomb 😳", """
+< How are the kids?
+> All asleep! :ok:
+< Great. Did they eat?
+> Yes, pizza
+< Wonderful. Who are you?
+> The babysitter?
+< We didn't hire a babysitter :eyes:
+> …Your son hired me. With your card :sweat:
+""")
+
+chat("en_job_ny", "Dad", "D", "dad", "I got a job in New York… Dad did the math 💀", """
+> Dad, I got a job offer in New York!
+< Proud of you! What's the salary?
+> $95k
+< And the rent?
+> $4,000 a month
+< So you got a job offer to be poor in New York :think:
+""")
+
+chat("en_first_date", "Mom", "M", "mom", "Mom asked about my first date… she knew too much 😳", """
+< How's the date going?
+> Great! She's really nice :love:
+< Is she wearing a green dress?
+> …How do you know?
+< Look to your left. Table by the window :smile:
+< It's our anniversary. Dad says hi :heart:
+""")
+
+chat("en_teacher_homework", "Ms. Lopez", "L", "boss", "My son sold homework answers… even the teacher bought 💀", """
+< Hi, this is Ms. Lopez, Tyler's teacher
+> Hi! Is everything ok?
+< Tyler is selling homework answers to the class. $2 each
+> Oh no. I'm so sorry. I'll talk to him
+< Please do
+< I bought the math ones to check. They were all wrong
+< I want my $2 back :angry:
+""")
+
+chat("en_screenshot_mom", "Mom", "M", "mom", "I sent Mom a screenshot of her own message 💀", """
+> [deleted]
+< I saw it
+> Saw what?
+< The screenshot of my message. With "she's doing it again 🙄"
+> Mom, it's not what it looks like
+< It's exactly what it looks like. Your sister sent it to me too :angry:
+""")
+
+chat("en_dad_review", "Dad", "D", "dad", "Dad left a 1-star review on my restaurant 😂", """
+< Saw your new restaurant online! :heart:
+> Thanks Dad! Did you leave a review?
+< Yes
+> Dad, why 1 star??
+< The waiter didn't give me a family discount
+> Dad, the waiter was ME :sweat:
+< Exactly :angry:
+""")
+
+chat("en_snoring", "Wife", "W", "wife", "'I don't snore' — she had proof 😂", """
+< You snore SO loud
+> I don't snore
+< I recorded it
+< [voice 0:47]
+> That's the dog
+< The dog is at your mother's this week :eyes:
+""")
+
+chat("en_gf_dad", "Emma", "E", "bff", "Meeting her dad… he already knew me 😳", """
+< My parents want to meet you Saturday :love:
+> I'm nervous. What should I bring?
+< Dad likes fishing
+> Got it
+< And he's a police officer
+> Ok…
+< He says hi. And that you ran a red light on Tuesday :eyes:
+""")
+
+chat("en_kid_calculator", "Son", "S", "kid", "My son found the best calculator 😂", """
+< Dad, what's 7 x 8?
+> 56
+< Thanks
+< And 9 x 6?
+> 54. Why aren't you using a calculator?
+< I am. You're the calculator :smile:
+""")
+
+chat("en_fries", "Driver", "D", "drv", "Food delivery: where did my fries go? 💀", """
+< Your order is here!
+> Thanks! Why is the bag open?
+< Long drive
+> Where are my fries?
+< Long drive :sweat:
+""")
+
+chat("en_landlord_max", "Landlord", "L", "land", "'No dogs here!' — landlord checked Instagram 😂", """
+< Do you have a dog? Neighbors hear barking
+> No dogs here!
+< Then who is "Max" on your Instagram?
+> My roommate
+< Your roommate has four legs and a tail? :eyes:
+> He's very hairy :sweat:
+""")
+
+chat("en_sis_dress", "Sis", "S", "sis", "My sister 'borrowed' my dress… name tag says otherwise 💀", """
+< Did you take my red dress?
+> No
+< It's in your story
+> That's a similar dress
+< It has my name tag inside. Mom sewed it in 2009 :angry:
+""")
+
+chat("en_grandpa_car", "Grandpa", "G", "gpa", "Grandpa is selling his old car… then the offer came 😳", """
+< I'm selling my old car online. How much should I ask?
+> Grandpa, it's from 1987
+< It's a classic!
+> Ask $500
+< Someone offered $15,000 :money:
+> …Grandpa, don't sell it to anyone. I'm coming over :eyes:
+""")
+
+chat("en_paint_color", "Husband", "H", "dad", "He painted the bedroom my 'favorite color' 💀", """
+< I painted the bedroom! Surprise :love:
+> What color?
+< Your favorite. Blue
+> My favorite is green
+< Since when??
+> Since we met. 11 years ago :angry:
+""")
+
+chat("en_raise", "Boss", "B", "boss", "Asked my coworker how to get a raise… sent it to the boss 💀", """
+> Kevin, how do I ask the boss for a raise without sounding desperate?
+< Start by not texting the boss by accident :smile:
+> …Oh no
+< Monday, 9 AM. Bring your speech :ok:
+""")
+
+chat("en_casserole", "Family", "F", "group", "Sent it to the family chat… Aunt Karen is IN the family chat 💀", """
+> Can't believe Aunt Karen brought that casserole AGAIN :sweat:
+<Mom> …
+<Aunt Karen> I'm in this group, sweetie
+> That was autocorrect
+<Aunt Karen> Autocorrect wrote "AGAIN"? :angry:
+<Dad> I liked the casserole
+<Mom> You threw it in the trash
+""")
+
+chat("en_doorbell", "Mom", "M", "mom", "'I'm in bed, Mom' — the doorbell camera disagreed 😳", """
+< Are you home?
+> Yes Mom, in bed
+< Ok
+< Then why did the doorbell camera just show you leaving? :eyes:
+> Getting milk
+< At 2 AM? With Jake?
+> [call]
+< Don't call. Come home :angry:
+""")
+
+chat("en_ex_netflix", "Unknown number", "?", "unk", "My ex texted 'I miss you'… then the real reason 💀", """
+< Hey. I miss you
+> Who is this?
+< Wow. It's Ryan. We dated for 2 years
+> Sorry, I deleted your number
+< That's fair
+< Can you log out of my Netflix? My new girlfriend keeps seeing your shows :sweat:
+""")
+
+chat("en_parking_ticket", "Dad", "D", "dad", "Dad got a parking ticket… with a photo 😳", """
+< Did you take my car yesterday?
+> No, Dad
+< I got a parking ticket at the mall
+> Weird
+< There's a photo. You're in it. Holding 6 shopping bags :eyes:
+> That's a lookalike
+< Wearing my jacket :angry:
+""")
+
+chat("en_gym_6am", "Squad", "S", "group", "Gym at 6 AM — who's in? Plot twist 😂", at=(5, 52), msgs="""
+<Mike> Gym at 6 AM, who's in?
+<Kevin> Me
+<Sarah> Me
+> Me!
+<Mike> I'm here. Where is everyone?
+<Kevin> Sleeping
+<Sarah> Sleeping
+> Sleeping :sweat:
+<Mike> Me too. I just wanted to see who would lie :smile:
+""")
+
+
 ORDER = [
     # 07.12
     "en_wrong_number", "en_mom_house",
@@ -867,16 +1103,41 @@ def _mix(order, new, done=3):
 
 ORDER = _mix(ORDER, NEW_0812)
 
-# 08.12.2026: праздничные истории — на свои места в очереди (место 0 — 06.12 вечер; дальше по 2 в день с 07.12)
-SEASON_0912 = {12: "en_snow_day", 16: "en_ugly_sweater", 20: "en_elf_shelf", 24: "en_secret_santa",
-               26: "en_xmas_santa", 28: "en_lights_neighbor", 30: "en_family_photo", 32: "en_dad_lights",
-               34: "en_airport", 36: "en_xmas_gift", 38: "en_cookies_santa", 40: "en_return_gift", 42: "en_regift",
-               44: "en_fruitcake", 50: "en_nye", 52: "en_resolution", 54: "en_boss_ny", 56: "en_wife_diet"}
+# 08.12.2026: праздничные истории — на свои даты. С 09.12 — 3 в день (ci_run.CHAT_HOURS): слот 1 — 04:30 МСК
+# (20:30 Нью-Йорка НАКАНУНЕ), слот 2 — 14:00 МСК (06:00 Нью-Йорка), слот 3 — 00:30 МСК следующей ночи
+# (16:30 Нью-Йорка того же дня). Место в очереди: 5 (уже выложены 06–08.12) + 3·(дней с 09.12) + (слот − 1).
+SEASON_0912 = {"en_snow_day": ("2026-12-11", 3), "en_ugly_sweater": ("2026-12-13", 3),
+               "en_elf_shelf": ("2026-12-15", 3), "en_secret_santa": ("2026-12-17", 3),
+               "en_lights_neighbor": ("2026-12-19", 1), "en_xmas_santa": ("2026-12-20", 3),
+               "en_family_photo": ("2026-12-21", 3), "en_dad_lights": ("2026-12-22", 3),
+               "en_airport": ("2026-12-23", 3), "en_xmas_gift": ("2026-12-24", 2),
+               "en_cookies_santa": ("2026-12-25", 2), "en_return_gift": ("2026-12-26", 3),
+               "en_regift": ("2026-12-27", 3), "en_fruitcake": ("2026-12-28", 3),
+               "en_nye": ("2027-01-01", 1), "en_resolution": ("2027-01-01", 3),
+               "en_boss_ny": ("2027-01-02", 3), "en_wife_diet": ("2027-01-04", 3)}
 NEW_0912 = ["en_mom_typo", "en_dad_venmo", "en_teacher_mom", "en_dog_love", "en_landlord_heat", "en_grandpa_emoji",
             "en_mom_print", "en_sis_wedding", "en_dad_wifi", "en_lost_dog", "en_grandma_cookies", "en_kid_spelling",
             "en_husband_dinner", "en_roommate", "en_interview", "en_dad_car", "en_wife_asleep"]
-for _pos, _k in sorted(SEASON_0912.items()):
-    ORDER.insert(_pos, _k)
-ORDER += NEW_0912
+NEW_0912B = ["en_babysitter", "en_mom_story", "en_dad_review", "en_casserole", "en_wife_gym", "en_first_date",
+             "en_teacher_homework", "en_grandma_caps", "en_dad_netflix", "en_snoring", "en_gf_dad", "en_raise",
+             "en_screenshot_mom", "en_kid_calculator", "en_wifi_name", "en_doorbell", "en_job_ny", "en_landlord_max",
+             "en_gym_6am", "en_sis_dress", "en_grandpa_car", "en_fries", "en_ex_netflix", "en_paint_color",
+             "en_parking_ticket"]
+
+
+def _place(order):
+    """Вставить праздничные на их места: по возрастанию места, чтобы каждое встало на свой итоговый номер."""
+    import datetime as _dt
+    out = list(order)
+    pos = sorted((5 + 3 * (_dt.date.fromisoformat(d) - _dt.date(2026, 12, 9)).days + s - 1, k)
+                 for k, (d, s) in SEASON_0912.items())
+    for p, k in pos:
+        assert p <= len(out), (k, p, len(out))
+        out.insert(p, k)
+    return out
+
+
+# после выложенных 5 — новые истории вперемешку со старыми (новая, старая, старая, новая…), праздничные — на даты
+ORDER = _place(_mix(ORDER, NEW_0912B, done=5) + NEW_0912)
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь"
 assert set(CHATS) == set(ORDER), "история не в очереди: " + ", ".join(sorted(set(CHATS) - set(ORDER)))

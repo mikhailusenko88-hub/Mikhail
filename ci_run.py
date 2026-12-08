@@ -34,13 +34,17 @@ PAUSED = True
 #   (en_chats.render_one, ветка quotes). Учёт — chat_state.json. Проверка 21.12: медиана за 48 ч против гонок (~1K).
 #   Откат: CHAT_ON = False (тогда снова действует PAUSED).
 CHAT_ON = True
-CHAT_SLOTS = (2, 3)
 # Часы выхода переписок по Москве (правило Михаила 08.12.2026: время — по местному времени аудитории, по её всплескам).
 # Studio «Когда ваши зрители на YouTube» (28 дней) по МСК: всплески 15–17 (вечер Джакарты 19–21) и 02–05
 # (вечер США 18–21 по Нью-Йорку); с 06.12 США — треть просмотров, Индонезия вторая. Выход — за 1–1,5 ч до всплеска:
 #   слот 2 — 14:00 МСК (18:00 Джакарты), слот 3 — 00:30 МСК следующей ночи (16:30 Нью-Йорка).
 # Число > 24 — после полуночи; ролик считается за вечер прошлого дня (как запуск «ушёл за полночь»).
-CHAT_HOURS = {2: 14.0, 3: 24.5}
+# 08.12 23:59 Михаил: «Может по 3 надо было?» — третий: слот 1 — 04:30 МСК (20:30 Нью-Йорка, пик вечера США;
+#   08:30 Джакарты). Промежутки 4 / 9,5 / 10,5 ч. Выкладывается только последний наступивший слот и не раньше
+#   чем через 2,5 ч после прошлой истории (пропущенный запуск не догоняется пачкой).
+CHAT_SLOTS = (1, 2, 3)
+CHAT_HOURS = {1: 4.5, 2: 14.0, 3: 24.5}
+CHAT_GAP = dt.timedelta(minutes=150)
 ARENA_SLOT = 3      # с 15.11.2026: слот 3 — ролик из игры Flagball Arena (проверка H14), гонки — в слотах 1 и 2
 from season import ARENA_ON   # 15.11.2026: ролики из игры выключены, слот 3 — снова гонка (season.py)
 GAMES_REPO = "https://github.com/mikhailusenko88-hub/Mikhail"
@@ -106,7 +110,8 @@ def auto_slot(now):
 
 
 def chat_due(now, hist):
-    """Самый ранний слот переписки, время которого наступило, а ролика ещё нет (GitHub иногда пропускает запуск)."""
+    """Последний наступивший слот переписки, если его ролика ещё нет. Пропущенные раньше не догоняем пачкой
+    (две истории подряд хуже одной); ближе CHAT_GAP к прошлой истории — не выкладываем."""
     done = {(h.get("date"), h.get("slot")) for h in hist}
     cands = []
     if now.hour < 5:
@@ -116,13 +121,18 @@ def chat_due(now, hist):
                  - dt.timedelta(minutes=45))
         if now >= start:
             cands.append((now.date(), s))
-    for d, s in cands:
-        first = dt.date(2026, 12, 6)          # первый день — только одна переписка (вечерний слот)
-        if d == first and (s != 3 or any(h.get("date") == first.isoformat() for h in hist)):
-            continue
-        if d >= first and (d.isoformat(), s) not in done:
-            return d, s
-    return None
+    if not cands:
+        return None
+    d, s = max(cands, key=lambda c: (c[0], c[1]))
+    if d < dt.date(2026, 12, 6) or (d.isoformat(), s) in done:
+        return None
+    last = max((h.get("at", "") for h in hist), default="")
+    if last:
+        t = dt.datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=MSK)
+        if now - t < CHAT_GAP:
+            log(f"переписки: прошлая вышла в {last} — меньше {CHAT_GAP} назад, жду")
+            return None
+    return d, s
 
 
 def chat_run(now, req, mode, t0):
