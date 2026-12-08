@@ -284,6 +284,38 @@ elif N in ('52', '52b'):   # «один крупно»: морозное роз�
     items = [dict(name='Барсик', im=barsik(), cx=.80, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
              dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.13, bottom=.86, h=.46, dx=.04, dy=.04, minh=.84, rot=3)]
     order = ['OBJ', 'Топа', 'Барсик']; SPX = (SX, SY - .2); rim = (255, 214, 176); rk = .55
+elif N in ('53', '53b'):   # «у вещи»: морозный голубой день у пруда, огромная миска с водой слева — сверху лёд (как в серии на кухне), Филя крупно справа смеётся, Рон показывает на миску
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 53', ['КАК РЫБКИ ЗИМУЮТ', 'ПОДО ЛЬДОМ?!'], float(os.environ.get('V6_MW', .60)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.40, 1.22), sky=False, sun=None, blur=2.2)
+    sky(cv, [(44, 116, 226), (84, 162, 246), (146, 204, 255), (206, 232, 255)], h0=.50, a0=235)
+    sun(cv, .60, .10, .055); glow(cv, .60, .10, .26, col=(255, 244, 200), a=190)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(110, 160, 236, int(70 * t)))
+    cv.alpha_composite(L)
+    BX, BY, BHH = .31, .66, .40
+    glow(cv, BX, BY - .16, .30, col=(220, 240, 255), a=170)
+    BOWL = next((os.path.join(el, f) for f in ('v_bowl_GLAVNOE.png', 'v_bowl.png') if os.path.exists(os.path.join(el, f))))
+    im = Image.open(BOWL).convert('RGBA'); im = im.crop(im.getbbox())
+    a = np.asarray(im).astype(np.int32); R_, G_, B_, A_ = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    water = (A_ > 200) & (B_ > 200) & (B_ - R_ > 45) & (G_ > 170)   # светло-голубая вода в миске
+    ys, xs = np.nonzero(water); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+    ice = np.zeros(a.shape, np.uint8)
+    for y in range(a.shape[0]):
+        t = (y - y0) / max(1, y1 - y0); ice[y, :, :3] = (int(232 - 40 * t), int(246 - 24 * t), 255)
+    ice[..., 3] = (water * 255).astype(np.uint8)
+    I = Image.fromarray(ice, 'RGBA'); d2 = ImageDraw.Draw(I); rnd = random.Random(53)
+    for k in range(7):   # трещинки и иней — как лёд в миске у движка
+        x, y = rnd.uniform(x0 + .2 * (x1 - x0), x1 - .2 * (x1 - x0)), rnd.uniform(y0 + .25 * (y1 - y0), y1 - .25 * (y1 - y0))
+        pts = [(x, y)]
+        for s in range(4): x += rnd.uniform(-.09, .09) * (x1 - x0); y += rnd.uniform(-.12, .12) * (y1 - y0); pts.append((x, y))
+        d2.line(pts, fill=(255, 255, 255, 235), width=max(2, int((x1 - x0) * .006)))
+    I.putalpha(ImageChops.multiply(I.split()[3], Image.fromarray((water * 255).astype(np.uint8))))
+    im = Image.alpha_composite(im, I)
+    hh = int(BH * BHH); im = im.resize((int(im.width * hh / im.height), hh), Image.LANCZOS); im = yarko.pop(im, bri=1.05, sat=1.15)
+    obj = A.layer(); obj.alpha_composite(im, (int(BW * BX - im.width / 2), int(BH * BY - im.height)))
+    items = [dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.80, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.60, bottom=.86, h=.50, dx=.04, dy=.04, minh=.84, rot=-2)]
+    order = ['OBJ', 'Рон', 'Филя']; SPX = (BX, BY - .30); rim = (214, 232, 255); rk = .55
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
