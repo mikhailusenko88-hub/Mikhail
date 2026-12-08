@@ -749,7 +749,8 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         else:                                        # остальные — копии (оператор на тысячах связей шёл час: каждый вызов пересчитывает сцену)
             e = CON_T.copy()
             sc.collection.objects.link(e)
-            rbw.constraints.objects.link(e)
+            if e.name not in rbw.constraints.objects:    # копия со связью сама попадает в коллекцию связей мира
+                rbw.constraints.objects.link(e)
         e.location = (Vector(oa.location) + Vector(ob.location)) / 2
         k = e.rigid_body_constraint
         k.object1, k.object2 = oa, ob
