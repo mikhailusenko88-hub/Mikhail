@@ -1997,6 +1997,7 @@ def scene_use():
     # tvm — три узкие полосы по 0,35 м (3 панели) с промежутками 0,2 м, вместе — по ширине экрана
     secs = {'tv1': [(1.2, 3.1)], 'tvc': [(1.2, 3.1)], 'tv2': [(0.38, 1.10), (3.20, 3.92)], 'sofa1': [(1.0, 3.4)], 'sofa2': [(0.50, 1.22), (3.18, 3.90)],
             'tvw': [(1.425, 2.875)], 'tvs': [(2.45, 3.45)], 'tvm': [(1.425, 1.775), (1.975, 2.325), (2.525, 2.875)],
+            'tvn': [(1.325, 2.975)],                      # tvn — чуть-чуть шире экрана: +10 см с каждой стороны, 1,65 м (Михаил 08.12)
             'bed1': [(1.2, 3.2)]}.get(use, [(0.0, W)])
     ztop = 1.2 if use == 'half' else H                    # half — панели до середины стены, сверху планка
     for a, b in secs:
@@ -2023,7 +2024,7 @@ def scene_use():
     if neon:                                               # вечер: небо за окном тусклое (skyk — доля силы неба)
         world.node_tree.nodes['Background'].inputs['Strength'].default_value = float(A.get('skyk', 0.08))
     cal = camera((2.55, 0.75, 1.22), (2.15, D, 1.02), lens=30, fstop=5.6, focus=4.3)
-    if use in ('tv', 'tv1', 'tv2', 'cl', 'tvc', 'tvw', 'tvs', 'tvm'):
+    if use in ('tv', 'tv1', 'tv2', 'cl', 'tvc', 'tvw', 'tvs', 'tvm', 'tvn'):
         yc = yw - 0.21
         top = credenza(1.2, 3.1, yw, color=cabcol)
         ms = mat_simple('tv_screen', (0.012, 0.012, 0.014, 1), rough=1.0, **{'Specular IOR Level': 0.0})
