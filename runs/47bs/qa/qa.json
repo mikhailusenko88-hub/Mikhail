@@ -1,0 +1,297 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рассказчик и Топа"
+ ],
+ "file": {
+  "mb": 363.9,
+  "dur": 510.62,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 510.12,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 510,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 181.9
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.3,
+  "lra": 3.9,
+  "peak_db": -1.3,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.1,
+  "lines": 127,
+  "by_hero": {
+   "Пик": 97.4,
+   "Филя": 96.2,
+   "Рон": 97.2,
+   "Топа": 95.9,
+   "Барсик": 98.5,
+   "Рассказчик": 100.0
+  },
+  "worst": [
+   {
+    "t": 186.484,
+    "name": "Топа",
+    "text": "Ого! Иней растаял! Тут круглое окошко!",
+    "ok": 3,
+    "n": 6,
+    "miss": [
+     "ого",
+     "иней",
+     "круглое"
+    ],
+    "heard": "а во и не растаял тут круглая окошка а в"
+   },
+   {
+    "t": 356.755,
+    "name": "Рон",
+    "text": "Белое! Пф-ф-ф!",
+    "ok": 1,
+    "n": 2,
+    "miss": [
+     "пф"
+    ],
+    "heard": "белое",
+    "second": true
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 220.0,
+   "range_st": 5.1,
+   "hnr": 13.5,
+   "jitter": 2.0,
+   "shimmer": 9.0,
+   "F1": 460.0,
+   "F2": 2107.0,
+   "F3": 3237.0,
+   "bright": -10.7,
+   "air": -13.7,
+   "cog": 701.0,
+   "rate": 4.8,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.5
+  },
+  "Пик": {
+   "f0": 362.0,
+   "range_st": 8.2,
+   "hnr": 14.2,
+   "jitter": 1.7,
+   "shimmer": 8.9,
+   "F1": 677.0,
+   "F2": 1956.0,
+   "F3": 3135.0,
+   "bright": -14.8,
+   "air": -22.1,
+   "cog": 907.0,
+   "rate": 5.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.4
+  },
+  "Рассказчик": {
+   "f0": 166.0,
+   "range_st": 5.7,
+   "hnr": 9.3,
+   "jitter": 2.2,
+   "shimmer": 10.0,
+   "F1": 510.0,
+   "F2": 1761.0,
+   "F3": 3028.0,
+   "bright": -13.8,
+   "air": -14.0,
+   "cog": 783.0,
+   "rate": 3.6,
+   "voiced": 0.5,
+   "n": 1,
+   "age": "взрослый",
+   "pleasant": 4.5,
+   "why": [
+    "немного шумный тембр"
+   ],
+   "clear_pct": 100.0
+  },
+  "Рон": {
+   "f0": 248.0,
+   "range_st": 8.8,
+   "hnr": 12.0,
+   "jitter": 2.2,
+   "shimmer": 8.3,
+   "F1": 460.0,
+   "F2": 2129.0,
+   "F3": 3516.0,
+   "bright": -12.4,
+   "air": -12.7,
+   "cog": 961.0,
+   "rate": 3.8,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.2
+  },
+  "Топа": {
+   "f0": 159.0,
+   "range_st": 5.2,
+   "hnr": 12.3,
+   "jitter": 2.6,
+   "shimmer": 10.3,
+   "F1": 492.0,
+   "F2": 1875.0,
+   "F3": 3340.0,
+   "bright": -18.8,
+   "air": -27.7,
+   "cog": 519.0,
+   "rate": 4.0,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 4.3,
+   "why": [
+    "дрожит высота"
+   ],
+   "clear_pct": 95.9
+  },
+  "Филя": {
+   "f0": 293.0,
+   "range_st": 5.8,
+   "hnr": 16.2,
+   "jitter": 1.7,
+   "shimmer": 7.9,
+   "F1": 494.0,
+   "F2": 2051.0,
+   "F3": 3418.0,
+   "bright": -15.1,
+   "air": -20.6,
+   "cog": 694.0,
+   "rate": 4.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.2
+  }
+ },
+ "voices_close": [
+  [
+   "Рассказчик",
+   "Топа",
+   0.7
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 61,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 210,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 11.9,
+   "Пик": 8.4,
+   "Филя": 11.9,
+   "Рон": 12.6,
+   "Барсик": 9.8
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4626,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 510.1200103118068,
+   "video": "video/Кот Барсик - 47. Почему снег белый!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "7648b13",
+    "intro": "overlay",
+    "open": "new",
+    "q": "hq",
+    "at": null,
+    "text": "заставка: плашкой поверх действия · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 9,
+    "e": 125,
+    "b": 4,
+    "w": 1,
+    "n": 12750,
+    "at": 12750,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 143,
+   "voiceFail": 0,
+   "voiceSec": 79,
+   "ttsSec": 1,
+   "frames": 13283,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -23.9,
+   "lufs_out": -15.3,
+   "gain_db": 9.8
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 47,
+   "title": "Почему снег белый?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
