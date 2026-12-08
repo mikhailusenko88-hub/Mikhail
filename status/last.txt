@@ -1,0 +1,41 @@
+ВЫЛОЖЕНО 2026-12-08 слот 3: переписка №1 hi_mummy_maggi https://youtube.com/shorts/ATL2zJ24mpg, за 434 с
+
+{
+ "title": "Mummy: «Maggi khana nahi hai» 😂 | Family WhatsApp Chat #shorts",
+ "description": "Mummy: «Maggi khana nahi hai» 😂 | Family WhatsApp Chat\n\nMummy: Beta, khana khaya?\nMain: Haan mummy\nMummy: Kya khaya?\nMain: Maggi 🙂\nMummy: Ye khana nahi hai\nMummy: Sharma ji ke bete ki shaadi ho gayi\nMain: Mummy, Maggi aur shaadi ka kya connection?\nMummy: Biwi hoti toh Maggi nahi khaata 👀\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "tags": [
+  "funny whatsapp chat",
+  "whatsapp chat story",
+  "family chat",
+  "mummy chat",
+  "saas bahu",
+  "hindi comedy",
+  "desi family",
+  "indian mom",
+  "family group chat",
+  "hinglish",
+  "chat story",
+  "shorts"
+ ],
+ "category": "23"
+}
+
+--- журнал (время Индии) ---
+23:19:17 режим login, событие push
+23:19:17 код CJZ-QSR-FXYP, действует 30 мин
+23:25:58 вход сделан: «Ghar Ki Chat» @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw), роликов 0
+23:26:00 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+23:26:04   переписка hi_mummy_maggi: 8 сообщений, ролик 21.4 с
+23:26:27 переписка №1 hi_mummy_maggi отрендерена за 26 с (4.8 МБ)
+23:26:29 YouTube: https://youtube.com/shorts/ATL2zJ24mpg
+23:26:30 плейлист: 409 {
+  "error": {
+    "code": 409,
+    "message": "The operation was aborted.",
+    "errors": [
+      {
+        "domain": "youtube.CoreErrorDomain",
+        "reason": "SERVICE_UNAVAILABLE"
+      }
+    ],
+23:26:30 статус: public uploaded
