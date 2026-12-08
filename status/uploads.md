@@ -96,3 +96,4 @@
 | 2026-12-07 | 1 | chat №3 | uz_oyi_seul | https://youtube.com/shorts/TK4_DNl_iys | public |
 | 2026-12-07 | 2 | chat №4 | uz_guruh_tort | https://youtube.com/shorts/wfzNAMPRWmw | public |
 | 2026-12-07 | 3 | chat №5 | uz_xotin_kun | https://youtube.com/shorts/AodNBrnIcHQ | public |
+| 2026-12-08 | 1 | chat №6 | uz_qaynona | https://youtube.com/shorts/Amk_x5Fb9uw | public |
