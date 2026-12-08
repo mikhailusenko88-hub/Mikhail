@@ -52,8 +52,8 @@ def paper(scene=None, seed=1, box=None):
     return Image.fromarray((np.clip(canvas * qc.FACT, 0, 1) * 255).astype(np.uint8)).convert("RGBA")
 
 
-def mark(img, y=150, text=None):
-    spr = qc.text_sprite(text or "ЖИВЫЕ СТРОКИ  ·  LIVING LINES", qc.font(qc.F_MARK, 28, 600), (128, 110, 96, 255), spacing=5)
+def mark(img, y=150, text=None, col=(128, 110, 96, 255)):
+    spr = qc.text_sprite(text or "ЖИВЫЕ СТРОКИ  ·  LIVING LINES", qc.font(qc.F_MARK, 28, 600), col, spacing=5)
     img.alpha_composite(spr, (int((W - spr.size[0]) / 2), y))
 
 
@@ -228,9 +228,92 @@ BUB_MAX = 760
 BG = (236, 229, 216)                  # фон чата — тёплая бумага
 ME_COL, THEM_COL = (252, 236, 200), (255, 255, 255)
 
+# Оформления переписок (08.12.2026, Михаил: «якобы разное оформление, фон, цвет», чтобы канал не выглядел шаблонным).
+# Без логотипов и названий настоящих мессенджеров. «paper» — как было, по умолчанию у всех каналов.
+THEMES = {
+    "paper": dict(bg=BG, paper=0.35, pattern=None, me=ME_COL, them=THEM_COL, me_txt=(30, 30, 30), them_txt=(30, 30, 30),
+                  time=(140, 140, 140), me_time=(140, 140, 140), tick=(80, 150, 210), hdr=(250, 246, 238, 245),
+                  hdr_line=(205, 195, 180), name=(35, 35, 35), status=(130, 130, 130), typing_col=(80, 150, 90),
+                  back=ACCENT, mark=(128, 110, 96), ask=(110, 84, 62), dots=150),
+    "night": dict(bg=(22, 26, 36), paper=0.0, pattern="stars", pat_col=(255, 255, 255, 22), me=(98, 78, 200),
+                  them=(46, 52, 68), me_txt=(255, 255, 255), them_txt=(236, 238, 245), time=(160, 166, 184),
+                  me_time=(205, 198, 245), tick=(170, 215, 255), hdr=(30, 34, 46, 250), hdr_line=(52, 58, 76),
+                  name=(240, 242, 248), status=(150, 156, 175), typing_col=(130, 200, 150), back=(150, 140, 230),
+                  mark=(140, 146, 170), ask=(200, 195, 240), dots=200),
+    "light": dict(bg=(255, 255, 255), paper=0.0, pattern=None, me=(10, 122, 245), them=(233, 233, 237),
+                  me_txt=(255, 255, 255), them_txt=(20, 20, 22), time=(140, 140, 146), me_time=(205, 228, 255),
+                  tick=(230, 242, 255), hdr=(247, 247, 249, 252), hdr_line=(218, 218, 222), name=(20, 20, 22),
+                  status=(140, 140, 146), typing_col=(10, 122, 245), back=(10, 122, 245), mark=(150, 150, 158),
+                  ask=(10, 100, 210), dots=170),
+    "mint": dict(bg=(220, 232, 224), paper=0.0, pattern="doodles", pat_col=(60, 110, 80, 26), me=(212, 246, 196),
+                 them=(255, 255, 255), me_txt=(25, 35, 28), them_txt=(25, 35, 28), time=(130, 145, 135),
+                 me_time=(110, 140, 110), tick=(60, 160, 210), hdr=(32, 118, 92, 252), hdr_line=(26, 96, 75),
+                 name=(255, 255, 255), status=(205, 235, 222), typing_col=(215, 255, 225), back=(255, 255, 255),
+                 mark=(70, 110, 88), ask=(32, 110, 86), dots=150),
+    "ornament": dict(bg=(214, 232, 238), paper=0.0, pattern="girih", pat_col=(25, 95, 140, 34), me=(250, 234, 194),
+                     them=(255, 255, 255), me_txt=(40, 32, 24), them_txt=(30, 32, 40), time=(140, 140, 140),
+                     me_time=(150, 130, 100), tick=(25, 120, 190), hdr=(20, 72, 120, 252), hdr_line=(14, 56, 96),
+                     name=(255, 255, 255), status=(190, 215, 240), typing_col=(250, 220, 150), back=(250, 220, 150),
+                     mark=(30, 90, 130), ask=(20, 80, 130), dots=150),
+}
 
-def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170)):
+
+def theme(v):
+    return THEMES.get((v or {}).get("theme") or "paper", THEMES["paper"])
+
+
+def chat_bg(th, seed):
+    """Фон переписки по теме: цвет + узор (звёзды, каракули, восьмиконечные звёзды-гирих)."""
+    base = Image.new("RGBA", (W, H), th["bg"] + (255,))
+    if th["paper"]:
+        base = Image.blend(base, paper(None, seed), th["paper"])
+    pat = th.get("pattern")
+    if not pat:
+        return base
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    col = th["pat_col"]
+    rnd = random.Random(seed * 7 + 3)
+    if pat == "stars":
+        for _ in range(260):
+            x, y, r = rnd.uniform(0, W), rnd.uniform(0, H), rnd.choice([1.5, 2, 2.5, 3.5])
+            d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+    elif pat == "doodles":
+        step = 150
+        for gy in range(-step, H + step, step):
+            for gx in range(-step, W + step, step):
+                x, y = gx + (gy // step % 2) * step / 2 + rnd.uniform(-20, 20), gy + rnd.uniform(-20, 20)
+                k = rnd.randrange(4)
+                if k == 0:      # сердечко
+                    d.ellipse([x - 16, y - 12, x, y + 4], outline=col, width=4)
+                    d.ellipse([x, y - 12, x + 16, y + 4], outline=col, width=4)
+                    d.line([(x - 15, y), (x, y + 18), (x + 15, y)], fill=col, width=4)
+                elif k == 1:    # кружок
+                    d.ellipse([x - 14, y - 14, x + 14, y + 14], outline=col, width=4)
+                elif k == 2:    # листик
+                    d.arc([x - 20, y - 10, x + 20, y + 30], 200, 340, fill=col, width=4)
+                    d.arc([x - 20, y - 30, x + 20, y + 10], 20, 160, fill=col, width=4)
+                else:           # звёздочка
+                    for a in range(0, 180, 45):
+                        dx, dy = 15 * math.cos(math.radians(a)), 15 * math.sin(math.radians(a))
+                        d.line([(x - dx, y - dy), (x + dx, y + dy)], fill=col, width=4)
+    elif pat == "girih":       # восьмиконечные звёзды — мотив узбекских изразцов
+        step = 180
+        for gy in range(0, H + step, step):
+            for gx in range(0, W + step, step):
+                for (cx, cy, R) in ((gx, gy, 62), (gx + step / 2, gy + step / 2, 30)):
+                    for rot in (0, 45):
+                        pts = [(cx + R * math.cos(math.radians(rot + a)), cy + R * math.sin(math.radians(rot + a)))
+                               for a in range(0, 360, 90)]
+                        d.polygon(pts, outline=col, width=4)
+                    d.ellipse([cx - R * 0.32, cy - R * 0.32, cx + R * 0.32, cy + R * 0.32], outline=col, width=3)
+    base.alpha_composite(lay)
+    return base
+
+
+def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), th=None):
     """name — подпись отправителя в групповом чате (Oila chati, 06.12.2026)."""
+    th = th or THEMES["paper"]
     lines = wrap_runs(text, fnt, BUB_MAX - 56)
     lh = int(fnt.size * 1.28)
     tw = max(w for _, w in lines)
@@ -248,7 +331,7 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170)):
     ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=34, fill=(0, 0, 0, 38))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
     d = ImageDraw.Draw(img)
-    col = ME_COL if side == "me" else THEM_COL
+    col = th["me"] if side == "me" else th["them"]
     d.rounded_rectangle([15, 15, 15 + bw, 15 + bh], radius=34, fill=col + (255,))
     # хвостик
     if side == "me":
@@ -258,44 +341,46 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170)):
     if name:
         d.text((15 + 28, 15 + 12), name, font=f_name, fill=tuple(name_col) + (255,))
     for i, (toks, _) in enumerate(lines):
-        draw_runs(img, (15 + 28, 15 + 14 + name_h + i * lh), toks, fnt, (30, 30, 30, 255))
+        draw_runs(img, (15 + 28, 15 + 14 + name_h + i * lh), toks, fnt, (th["me_txt"] if side == "me" else th["them_txt"]) + (255,))
     tx = 15 + bw - 24 - time_w
     ty = 15 + bh - 40
-    d.text((tx, ty), stamp, font=f_time, fill=(140, 140, 140, 255))
+    d.text((tx, ty), stamp, font=f_time, fill=(th["me_time"] if side == "me" else th["time"]) + (255,))
     if side == "me":   # две галочки «прочитано»
         cx = tx + f_time.getlength(stamp) + 8
         for k in (0, 10):
-            d.line([(cx + k, ty + 18), (cx + k + 6, ty + 25), (cx + k + 17, ty + 10)], fill=(80, 150, 210, 255), width=3)
+            d.line([(cx + k, ty + 18), (cx + k + 6, ty + 25), (cx + k + 17, ty + 10)], fill=th["tick"] + (255,), width=3)
     return img
 
 
-def typing_bubble(phase):
+def typing_bubble(phase, th=None):
+    th = th or THEMES["paper"]
     img = Image.new("RGBA", (190, 120), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle([15, 15, 175, 105], radius=38, fill=THEM_COL + (255,))
+    d.rounded_rectangle([15, 15, 175, 105], radius=38, fill=th["them"] + (255,))
     for k in range(3):
         a = 0.5 + 0.5 * math.sin(phase * 2 * math.pi - k * 0.9)
-        c = int(150 + 80 * (1 - a))
+        c = int(th["dots"] + 80 * (1 - a)) if th["dots"] < 175 else int(th["dots"] - 90 * (1 - a))
         d.ellipse([55 + k * 34 - 10, 60 - 10 - 7 * a, 55 + k * 34 + 10, 60 + 10 - 7 * a], fill=(c, c, c, 255))
     return img
 
 
-def chat_header(c, status, online="в сети"):
+def chat_header(c, status, online="в сети", th=None):
+    th = th or THEMES["paper"]
     img = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 170], fill=(250, 246, 238, 245))
-    d.line([(0, 169), (W, 169)], fill=(205, 195, 180, 255), width=2)
-    d.line([(70, 85), (92, 62)], fill=ACCENT + (255,), width=6)       # «назад»
-    d.line([(70, 85), (92, 108)], fill=ACCENT + (255,), width=6)
+    d.rectangle([0, 0, W, 170], fill=th["hdr"])
+    d.line([(0, 169), (W, 169)], fill=th["hdr_line"] + (255,), width=2)
+    d.line([(70, 85), (92, 62)], fill=th["back"] + (255,), width=6)       # «назад»
+    d.line([(70, 85), (92, 108)], fill=th["back"] + (255,), width=6)
     cx, cy, r = 175, 85, 52
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=tuple(c["color"]) + (255,))
     fa = qc.font(F_SANS_B, 52)
     tw = fa.getlength(c["avatar"])
     asc, dsc = fa.getmetrics()
     d.text((cx - tw / 2, cy - (asc + dsc) / 2 + 2), c["avatar"], font=fa, fill=(255, 255, 255, 255))
-    d.text((250, 34), c["who"], font=qc.font(F_SANS_B, 50), fill=(35, 35, 35, 255))
+    d.text((250, 34), c["who"], font=qc.font(F_SANS_B, 50), fill=th["name"] + (255,))
     d.text((252, 98), status, font=qc.font(F_SANS, 34),
-           fill=(80, 150, 90, 255) if status != online else (130, 130, 130, 255))
+           fill=(th["typing_col"] if status != online else th["status"]) + (255,))
     return img
 
 
@@ -304,6 +389,7 @@ def render_chat(v, out_path, log=print):
     fnt = qc.font(F_SANS, 58)
     f_time = qc.font(F_SANS, 30)
     rnd = random.Random(v["seed"])
+    th = theme(v)
     hh, mm = rnd.choice([18, 19, 20, 21]), rnd.randrange(0, 50)
     if c.get("at"):                      # H57: время в чате важно для шутки (родительский чат в 23:15)
         hh, mm = c["at"]
@@ -313,7 +399,7 @@ def render_chat(v, out_path, log=print):
         side, text = m[0], m[1]
         who = m[2] if len(m) > 2 and side == "them" else None
         stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
-        im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)))
+        im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)), th)
         x = CHAT_X1 - im.size[0] + 15 if side == "me" else CHAT_X0 - 15
         prev = c["msgs"][k - 1] if k else None
         same = k > 0 and prev[0] == side and (len(prev) > 2 and prev[2]) == (len(m) > 2 and m[2])
@@ -334,17 +420,14 @@ def render_chat(v, out_path, log=print):
     t_end = t + 0.6
     total = float(min(34.0, t_end + 2.6))
     log(f"  переписка {v['chat']}: {len(bubs)} сообщений, ролик {total:.1f} с")
-    base = Image.new("RGBA", (W, H), BG + (255,))
-    # лёгкая «бумага» канала по фону
-    pap = paper(None, v["seed"])
-    base = Image.blend(base, pap, 0.35)
-    mark(base, 92, v.get("mark"))
+    base = chat_bg(th, v["seed"])           # фон по теме («paper» — как было: бумага поверх BG)
+    mark(base, 92, v.get("mark"), th["mark"] + (255,))
     online = c.get("status") or v.get("online", "в сети")
-    hdr_online = chat_header(c, online, online)
-    hdr_typing = chat_header(c, v.get("typing", "печатает…"), online)
-    hdr_who = {w: chat_header(c, f"{w} {v.get('typing', 'печатает…')}", online) for w in names}
+    hdr_online = chat_header(c, online, online, th)
+    hdr_typing = chat_header(c, v.get("typing", "печатает…"), online, th)
+    hdr_who = {w: chat_header(c, f"{w} {v.get('typing', 'печатает…')}", online, th) for w in names}
     f_ask = qc.font(F_SANS_M, 40)
-    ask = qc.text_sprite(v.get("ask", "Узнал себя? Напиши в комментариях"), f_ask, (110, 84, 62, 255))
+    ask = qc.text_sprite(v.get("ask", "Узнал себя? Напиши в комментариях"), f_ask, th["ask"] + (255,))
     writer = fv.Writer(out_path, fps=FPS)
     area_h = AREA_BOT - AREA_TOP
     for i in range(int(total * FPS)):
@@ -375,7 +458,7 @@ def render_chat(v, out_path, log=print):
                 continue
             layer.alpha_composite(im, (int(ox), int(oy)))
         if typing:
-            tb = typing_bubble((tt - typing["typing"][0]) * 1.6)
+            tb = typing_bubble((tt - typing["typing"][0]) * 1.6, th)
             layer.alpha_composite(tb, (CHAT_X0 - 15, int(AREA_TOP + typing["y"] - scroll)))
         # сообщения уходят под шапку
         mask = Image.new("L", (W, H), 255)
