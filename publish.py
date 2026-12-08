@@ -106,7 +106,8 @@ def short(yt, a, rel, num, it, body_when, last, pe):
     full.sort(key=lambda v: not (v["privacy"] == "public" or v.get("publishAt")))   # 23.11: при пересборке (38e) старый ролик без таймера — Shorts ведёт на тот, что выйдет
     if not full:
         return finish([f"SHORTS НЕ ЗАГРУЖАЛ: полной серии {num} на канале ещё нет — сначала plan {rel} {num} <время>"])
-    body = Y.short_body(short_name(it), num, full[0]["id"], pe["id"] if pe else None, body_when[0])
+    nm = next((x.split("=", 1)[1].replace("_", " ") for x in a if x.startswith("--name=")), None) or short_name(it)   # в publish.txt пробелы в названии — через «_»   # 08.12: второй Shorts к серии — своё название (опыт по образцу Shorts 37)
+    body = Y.short_body(nm, num, full[0]["id"], pe["id"] if pe else None, body_when[0])
     same = [v for v in last if v["title"].strip() == body["snippet"]["title"].strip()]
     if same and "--again" not in a:
         return finish([f"SHORTS НЕ ЗАГРУЖАЛ: такой уже есть ({same[0]['privacy']}, https://youtu.be/{same[0]['id']}). Повтор — только с --again"])
