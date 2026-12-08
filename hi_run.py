@@ -193,6 +193,14 @@ def main():
         if then not in ("publish", "test", "check"):
             return
         mode = req["mode"] = then
+    if mode == "branding":                       # описание, ключевые слова, баннер (branding.py)
+        import branding
+        import yt as ytmod
+        y_ = ytmod.YT()
+        log("канал:", y_.channel())
+        res = branding.apply(y_, log=log)
+        write_status("ОФОРМЛЕНИЕ КАНАЛА: " + res, ytmod.channel_report(y_.tok), name="channel.txt")
+        return
     if mode == "check":
         import yt as ytmod
         y_ = ytmod.YT()
