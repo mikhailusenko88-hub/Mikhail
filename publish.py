@@ -236,6 +236,19 @@ def main():
         same = [v for v in last if v["title"].strip() == sb["title"].strip()]
         if same and "--again" not in a:
             return finish([f"НЕ ЗАГРУЖАЛ: сборник с таким названием уже есть ({same[0]['privacy']}, https://youtu.be/{same[0]['id']})"])
+        # 08.12.2026 (разбор «почему нет показов», Михаил «🤝»): серии, лежавшие в уже загруженном сборнике к своему выходу (41, 43, 47, 48),
+        # не получали обычной пробы YouTube. Сборник — только когда все его серии вышли не меньше 48 ч назад; обойти — флаг --early.
+        early = []
+        for it in sb["items"]:
+            pj = f"{OUT}/{it['rel']}.json"
+            eid = json.load(open(pj, encoding="utf-8")).get("id") if os.path.exists(pj) else None
+            ev = next((v for v in last if v["id"] == eid), None)
+            pub = ev.get("published") if ev and ev.get("privacy") == "public" else None
+            age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))).total_seconds() / 3600 if pub else -1
+            if age < 48:
+                early.append(f"{it['num']} ({'ещё не вышла' if age < 0 else f'{age:.0f} ч'})")
+        if early and "--early" not in a:
+            return finish([f"НЕ ЗАГРУЖАЛ: сборник {name} — серии вышли меньше 48 ч назад: {', '.join(early)}. Правило 08.12: сначала серия получает свою пробу, сборник — через 2 суток после последней серии"])
         if subprocess.run("command -v ffmpeg", shell=True).returncode:
             subprocess.run("sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null", shell=True, check=True)
         os.makedirs("tmp", exist_ok=True)
