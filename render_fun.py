@@ -352,7 +352,8 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), t
     return img
 
 
-SPECIAL = re.compile(r"^\[(voice|call|deleted|sticker)(?:[: ]\s*([^\]]*))?\]$")
+SPECIAL = re.compile(r"^\[(voice|call|deleted|sticker|photo)(?:[: ]\s*([^\]]*))?\]$")
+PHOTOS = HERE / "brand" / "photos"
 LABELS = {"call": "Пропущенный звонок", "deleted": "Сообщение удалено"}
 
 
@@ -363,6 +364,32 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
     lab = dict(LABELS, **(labels or {}))
     txt = (th["me_txt"] if side == "me" else th["them_txt"]) + (255,)
     tcol = (th["me_time"] if side == "me" else th["time"]) + (255,)
+    if kind == "photo":            # [photo:имя] — картинка из brand/photos (предметы, еда, «скриншоты»; без людей)
+        name = (arg or "").strip()
+        src = next((PHOTOS / f"{name}{ext}" for ext in (".jpg", ".png") if (PHOTOS / f"{name}{ext}").exists()), None)
+        if src is None:
+            return bubble(":photo:", side, qc.font(F_SANS, 58), f_time, stamp, th=th)
+        ph = Image.open(src).convert("RGBA")
+        pw = 600
+        ph = ph.resize((pw, max(1, int(pw * ph.size[1] / ph.size[0]))), Image.LANCZOS)
+        ph = ph.crop((0, 0, pw, min(ph.size[1], 760)))
+        bw, bh = pw + 16, ph.size[1] + 16
+        img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
+        sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=30, fill=(0, 0, 0, 45))
+        img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
+        col = th["me"] if side == "me" else th["them"]
+        ImageDraw.Draw(img).rounded_rectangle([15, 15, 15 + bw, 15 + bh], radius=30, fill=col + (255,))
+        m = Image.new("L", ph.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] - 1], radius=24, fill=255)
+        ph.putalpha(m)
+        img.alpha_composite(ph, (23, 23))
+        d = ImageDraw.Draw(img)
+        tw = int(f_time.getlength(stamp)) + 26
+        x0, y0 = 15 + bw - 14 - tw, 15 + bh - 56
+        d.rounded_rectangle([x0, y0, x0 + tw, y0 + 42], radius=20, fill=(0, 0, 0, 110))
+        d.text((x0 + 13, y0 + 4), stamp, font=f_time, fill=(255, 255, 255, 255))
+        return img
     if kind == "sticker":
         e = EMO.get((arg or "laugh").strip(), EMO["laugh"])
         sz = 250
@@ -477,7 +504,7 @@ def render_chat(v, out_path, log=print):
         prev = c["msgs"][k - 1] if k else None
         same = k > 0 and prev[0] == side and (len(prev) > 2 and prev[2]) == (len(m) > 2 and m[2])
         y += 8 if same else 26
-        bubs.append(dict(img=im, x=x, y=y, side=side, chars=12 if sp else len(TOK.sub("", text)), who=who))
+        bubs.append(dict(img=im, x=x, y=y, side=side, chars=(22 if sp.group(1) == "photo" else 12) if sp else len(TOK.sub("", text)), who=who))
         y += im.size[1] - 30
     # расписание
     t, events = 0.6, []
