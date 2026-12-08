@@ -408,11 +408,12 @@ def run_mass(d, slot, theme, mode, yt, state, t0):
                  json.dumps(meta, ensure_ascii=False, indent=1))
 
 
-def next_chat(state):
-    """Следующая переписка из банка (uz_chats.ORDER), ещё не выложенная; кончились — None."""
+def next_chat(state, d=None):
+    """Следующая переписка из банка (uz_chats.ORDER), ещё не выложенная; с датой — с учётом окон праздничных
+    (uz_chat_bank.WIN); кончились — None."""
     import uz_chats
     done = set(state.get("chat_done", []))
-    return next((c for c in uz_chats.queue() if c["key"] not in done), None)
+    return next((c for c in uz_chats.queue(d) if c["key"] not in done), None)
 
 
 def run_chat(d, slot, c, mode, yt, state, t0):
@@ -547,7 +548,7 @@ def main():
     chat_all = CHAT_ALL_FROM is not None and d >= CHAT_ALL_FROM and req["league"] == "auto"
     if req["league"] == "chat" or chat_all or (MASS_ON and req["league"] == "auto" and slot == CHAT_SLOT
                                                and CHAT_FROM <= d <= CHAT_UNTIL):
-        c = next_chat(state)
+        c = next_chat(state, d)
         if c:
             run_chat(d, slot, c, mode, yt, state, t0)
             return

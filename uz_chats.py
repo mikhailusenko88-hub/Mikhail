@@ -14,7 +14,8 @@ from pathlib import Path
 import uz_chat_bank as bank
 
 BASE = Path(__file__).resolve().parent
-UI = {"mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
+THEMES = ["paper"]   # 5 видов: ["paper", "night", "light", "mint", "ornament"] (render_fun.THEMES) — включить после ответа Михаила
+UI = {"labels": {"call": "Javobsiz qoʻngʻiroq", "deleted": "Bu xabar oʻchirildi"}, "mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
       "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing"}
 TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
@@ -105,7 +106,7 @@ def ensure_quotes(dest="/tmp/quotes"):
         subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", "-b", "quotes",
                         "--single-branch", REPO, str(d)], check=True)
         subprocess.run(["git", "-C", str(d), "sparse-checkout", "set", "--no-cone", "/*.py", "/fonts/",
-                        "/brand/emoji/"], check=True)
+                        "/brand/emoji/", "/brand/photos/"], check=True)
     return d
 
 
@@ -121,14 +122,27 @@ def render_one(key, dest, quotes_dir=None, log=print):
     try:
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
-        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], **UI)
+        # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
+        th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
+        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **UI)
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
 
 
-def queue():
-    return [{"key": k, "file": f"chat/{k}.mp4", **meta(k)} for k in ORDER]
+def in_window(key, d):
+    """Окно дат переписки (uz_chat_bank.WIN): d — дата выхода; без окна — всегда можно."""
+    w = getattr(bank, "WIN", {}).get(key)
+    if not w or d is None:
+        return True
+    md = d.strftime("%m-%d")
+    a, b = w
+    return a <= md <= b if a <= b else (md >= a or md <= b)
+
+
+def queue(d=None):
+    """Очередь в порядке ORDER; с датой — только переписки, чьё окно (WIN) включает этот день."""
+    return [{"key": k, "file": f"chat/{k}.mp4", **meta(k)} for k in ORDER if in_window(k, d)]
 
 
 if __name__ == "__main__":
