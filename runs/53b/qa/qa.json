@@ -1,0 +1,270 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя",
+  "глаза закрыты дольше 1,5 с: Топа 240–242 с (зевает)"
+ ],
+ "file": {
+  "mb": 344.0,
+  "dur": 493.17,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 492.67,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 493,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 182.4
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 2.7,
+  "peak_db": -0.6,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.2,
+  "lines": 123,
+  "by_hero": {
+   "Филя": 96.2,
+   "Барсик": 98.6,
+   "Рон": 97.7,
+   "Пик": 96.5,
+   "Топа": 98.6
+  },
+  "worst": [
+   {
+    "t": 137.649,
+    "name": "Рон",
+    "text": "Рыбка с крыльями! Летит и машет плавниками!",
+    "ok": 4,
+    "n": 7,
+    "miss": [
+     "крыльями",
+     "летит",
+     "и"
+    ],
+    "heard": "ха ха рыбка с крылемей летек ты машет плавниками ха"
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 230.0,
+   "range_st": 5.3,
+   "hnr": 14.3,
+   "jitter": 2.1,
+   "shimmer": 8.7,
+   "F1": 449.0,
+   "F2": 2154.0,
+   "F3": 3170.0,
+   "bright": -13.9,
+   "air": -15.0,
+   "cog": 511.0,
+   "rate": 4.9,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Пик": {
+   "f0": 352.0,
+   "range_st": 9.0,
+   "hnr": 15.3,
+   "jitter": 1.8,
+   "shimmer": 8.4,
+   "F1": 655.0,
+   "F2": 1969.0,
+   "F3": 3064.0,
+   "bright": -15.4,
+   "air": -21.6,
+   "cog": 844.0,
+   "rate": 5.7,
+   "voiced": 0.7,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.5
+  },
+  "Рон": {
+   "f0": 287.0,
+   "range_st": 8.7,
+   "hnr": 12.9,
+   "jitter": 2.2,
+   "shimmer": 8.6,
+   "F1": 474.0,
+   "F2": 2070.0,
+   "F3": 3455.0,
+   "bright": -16.3,
+   "air": -14.2,
+   "cog": 904.0,
+   "rate": 4.2,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.7
+  },
+  "Топа": {
+   "f0": 163.0,
+   "range_st": 5.3,
+   "hnr": 12.0,
+   "jitter": 2.5,
+   "shimmer": 10.6,
+   "F1": 438.0,
+   "F2": 2069.0,
+   "F3": 3343.0,
+   "bright": -15.6,
+   "air": -23.5,
+   "cog": 537.0,
+   "rate": 3.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Филя": {
+   "f0": 291.0,
+   "range_st": 6.0,
+   "hnr": 15.8,
+   "jitter": 1.9,
+   "shimmer": 8.1,
+   "F1": 510.0,
+   "F2": 2125.0,
+   "F3": 3229.0,
+   "bright": -16.6,
+   "air": -21.9,
+   "cog": 653.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.2
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   0.2
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 45,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 189,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 12.5,
+   "Рон": 9.1,
+   "Филя": 9.8,
+   "Пик": 8.4,
+   "Барсик": 7.7
+  },
+  "son": {},
+  "long": [
+   {
+    "sc": 2,
+    "n": "Топа",
+    "t0": 239.5,
+    "t1": 242.2,
+    "d": 2.7,
+    "why": "зевает"
+   }
+  ]
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 3474,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 492.6760000000001,
+   "video": "video/Кот Барсик - 53. Как рыбки зимуют подо льдом!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "f3e16d6",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 42.4,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 6,
+    "e": 124,
+    "b": 3,
+    "w": 1,
+    "n": 12310,
+    "at": 12310,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 142,
+   "voiceFail": 0,
+   "voiceSec": 94,
+   "ttsSec": 1,
+   "frames": 12979,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -23.8,
+   "lufs_out": -15.2,
+   "gain_db": 9.4
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 53,
+   "title": "Как рыбки зимуют подо льдом?!",
+   "scenes": 6,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
