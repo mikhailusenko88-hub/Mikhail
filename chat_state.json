@@ -3,7 +3,8 @@
   "en_wrong_number",
   "en_mom_house",
   "en_grandma_scam",
-  "en_dad_voice"
+  "en_dad_voice",
+  "en_group_news"
  ],
  "history": [
   {
@@ -33,6 +34,13 @@
    "key": "en_dad_voice",
    "link": "https://youtube.com/shorts/O5kh2BaZUm0",
    "at": "2026-12-08 15:19"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 3,
+   "key": "en_group_news",
+   "link": "https://youtube.com/shorts/511Afu-_bns",
+   "at": "2026-12-08 22:34"
   }
  ]
 }
