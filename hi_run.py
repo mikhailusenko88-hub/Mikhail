@@ -75,8 +75,8 @@ def slot_time(d, s):
 
 
 def due_slot(now, history):
-    """Самый ранний слот, время которого (минус LEAD_MIN) наступило, а ролика ещё нет. Вечерний слот вчера —
-    если запуск ушёл за полночь."""
+    """Последний слот, время которого (минус LEAD_MIN) наступило, если его ролика ещё нет. Вечерний слот вчера —
+    если запуск ушёл за полночь (до 01:00 IST)."""
     done = {(h.get("date"), h.get("slot")) for h in history}
     cands = []
     if now.hour < 1:                       # вечерний слот вчера — только до часа ночи (дальше пик Индии кончился)
@@ -84,10 +84,13 @@ def due_slot(now, history):
     for s in sorted(SLOTS):
         if now >= slot_time(now.date(), s) - dt.timedelta(minutes=LEAD_MIN):
             cands.append((now.date(), s))
-    for d, s in cands:
-        if d >= START and (d.isoformat(), s) not in done:
-            return d, s
-    return None
+    # только последний наступивший слот: пропущенные раньше не догоняем пачкой (два ролика подряд — хуже)
+    if not cands:
+        return None
+    d, s = cands[-1]
+    if d < START or (d.isoformat(), s) in done:
+        return None
+    return d, s
 
 
 def login():
