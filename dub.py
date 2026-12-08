@@ -229,6 +229,10 @@ def main():
     # пересинтезирует нейросеть), а не сдвигом Praat готовых фраз. У id Рон, Филя и Пик по высоте в 2–3 раза дальше от голоса
     # модели, чем Барсик и Топа, и звучат на 0,5–1 UTMOS хуже. Сами реплики — как раньше, с обычным образцом модели.
     NPROMPT = set(G["src"].get(LANG, {}).get("natref_prompt") or [])
+    # 09.12.2026 (ночная проба id): natref_pre — героев, у которых и с родным образцом источник поднимается до перекраски
+    # (pre героя, если он задан, иначе — к его высоте). В id перекраска в родной образец выходит ниже героя (после неё сдвиг вверх
+    # на 3–8 пт у Рона, Фили и Пика) — похоже, её тянет вниз голос-источник. Без ключа — как раньше: с родным образцом без pre.
+    NPRE = set(G["src"].get(LANG, {}).get("natref_pre") or [])
     for name, (voice, F) in NATREF.items():
         if name not in refs:
             continue
@@ -258,6 +262,8 @@ def main():
         natspec[name] = spec0
     if natspec:
         D.log("родные образцы героев:", {k: v["voice"] for k, v in natspec.items()})
+        if NPRE & set(natspec):
+            D.log("подъём источника до перекраски и с родным образцом:", sorted(NPRE & set(natspec)))
 
     # озвучка реплик
     rows, dub = [], {}
@@ -283,7 +289,7 @@ def main():
         pre = (hero.get("pre") or {}).get(LANG) or hero.get("pre_all")
         if name in natspec:            # родной образец: источник — его голос, без подъёма высоты до перекраски
             spec = dict(natspec[name], speed=spec.get("speed", natspec[name].get("speed", 1.0)))
-            pre = None
+            pre = (pre or {"f0": f0s[name]}) if name in NPRE else None
         nxt =min([s for s in starts if s > ln["t"] + 0.05] + [L["dur"]])
         window = max(ln["bdur"], nxt - ln["t"] - 0.08)
         # длина русской реплики (и не дальше следующей); LENK — языку можно чуть длиннее русской, в паузу (хинди 26.11: голос медленный,
