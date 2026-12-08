@@ -1,4 +1,4 @@
-2026-12-08 02:10 UTC
+2026-12-08 18:41 UTC
 200 https://www.youtube.com/@TheHandwriting_of_Silence
 200 avatar TheHandwriting_of_Silence
 200 banner TheHandwriting_of_Silence
@@ -39,3 +39,72 @@
 200 banner cartoon_friend3
 200 https://www.youtube.com/@cartoon_friend3/shorts
 200 https://www.youtube.com/feeds/videos.xml?channel_id=UCe72zB7nk8xkf3cHFL15luA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCRv76wLBC73jiP7LX4C3l8Q
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCh4LXQWe5NG1gCcZxZLMd7Q
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCs_uv3QyUIQjBoL1Ij5BdlQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC5A-Wp9ujcr5g9sYagAafEA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdSaNPMpj-Vi_SF6_MAFpSw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCoP1_wpRZj-qmmVUCGz3_Aw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCIMeqT0RytDcUmUyBlbtKiA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCWOLaDvygI5nPirySSuccSg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCUWktU9yc1kitioCNS-U6hw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC_sl0iB9sVbKmc7YJdQA78w
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCn8CnDy4-uzkxXzXPSzQZ0A
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdgDIIKpFlpHB1L0LZnh5EQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCA_paIvH8wifT3Vy9cqBeZg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCwQVH2MqlzxN7t8ADcyFHHQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC8PwjCg61OUxIurOsllQhDw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC4cA5f7NxikxuoXQGC_OsRg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC2el0G8cIcOOdjlHy2KOBkQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC_T5XbinlhZfQ9reWLAGjxw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCm_gLwr7Z9c1KErLbiXaIOQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJi5zUBCBQZFqL6I1xD7e6w
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCu-m7YNTxxUcfQablPJXB1w
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCHS2LM1n3f5cyL-ebgkqyLw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCpzqhHX6sgdqKQA-R9fyZCg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCpcsHUwpxO8tDqjoX4bzhWQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAC2gMyB4R2hCBTU3nitSCg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCsW-jp9u-iT6v4gVmnjdxeQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCc-w5-p_9jQIN-ZIf-CHbRA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCWPYBDltWARUN5ychcTiqYQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC5YlTWCe5npJ_fZ6mCO6sBQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCtzxSDCAc7al2eSzV7fJxgQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC3A4kD58xGZ3dL5no8lgpxg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCbCmjCuTUZos6Inko4u57UQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAOtE1V7Ots4DjM8JLlrYgg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCVzLLZkDuFGAE2BGdBuBNBg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCvksjnr7kInzcIjMpJpqF2A
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdwLMPsaU2ezNSJU1nFoBQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC5PYHgAzJ1wLEidB58SK6Xw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCu59yAFE8fM0sVNTipR4edw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCKS1HX4moHCcDBZnM9k4giw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCtlth0w7_mYqpHPViMhQ99Q
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC5Ti4_DVp7LW34PjEwB13Xg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UChULBXQf9VDYAi3vRLu_U-w
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCdknlZNiH-2VWrvjXkx9dJA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCr-rCvgg21KqfrnGopaQeGw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC9CsZoTaHZqZjnNZv7v3T1g
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC-cY4X2sLECUhishGNiyofQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCG2CL6EUjG8TVT1Tpl9nJdg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6zhI71atP7YLoZyIyCIGNw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCKAqou7V9FAWXpZd9xtOg3Q
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCBnZ16ahKA2DZ_T5W0FPUXg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCvlE5gTbOvjiolFlEm-c_Ow
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJplp5SjeGSdVdwsfb9Q7lQ
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCtf9cFBJkHVAf2qMqF01xYg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCF5IUvgXe_3sHBuKpEz7Btw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCn9l4gU5mkmmlC2eiVu0LHw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCcKJJuOe2tOqgrKw0Gks-sw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCph-WGR0oCbJDpaWmNHb5zg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCSVSJ1OCSv5ClFgKFTHIDew
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuSo4gcgxJRf4Bzu43wwVyg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCJKBSfD5JSUxGhriFeoPCCg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCBAb_DK4GYZqZR9MFA7y2Xg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCvD9GB-E4q_TuMpwUtFBhLA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCxTmdyNdj-s9t79UjVdLT_g
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC2xjgvWb9cx5F637XjsUNxw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCK1i2UviaXLUNrZlAFpw_jA
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCD3Y8PJM8Dt9TlJBHj6GqTg
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCnB5W_ZJgiDFnklejRGADxw
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC9Vv1LScecnPZI778jocihA
+kids: RSS 68/68 каналов
