@@ -81,6 +81,9 @@ if os.environ.get("DUB_SRC"):
 # 06.12.2026: набор голоса может нести свой порог подгонки высоты после перекраски (как pitch_thr.<язык>) — для проб без правки основного
 if "pitch_thr" in G["src"].get(LANG, {}):
     G.setdefault("pitch_thr", {})[LANG] = float(G["src"][LANG]["pitch_thr"])
+# 08.12.2026: и свои родные образцы героев (как natref.<язык>; {} — без них, перекраска в русский образец героя)
+if "natref" in G["src"].get(LANG, {}):
+    G.setdefault("natref", {})[LANG] = dict(G["src"][LANG]["natref"])
 
 
 def lufs(path):
