@@ -29,12 +29,18 @@ LONG_SLOTS = {(6, 2)}                           # (день недели: 0 = п
 # выкладывается, в status/last.txt — «ПАУЗА». Тест (mode: test в request.txt) работает. Снять: PAUSED = False.
 PAUSED = True
 # H62 (06.12.2026, Михаил: «попробуй туда какие-нибудь сюжетные интересные заложить, которые их цепляют»):
-#   вместо гонок — английские переписки-истории с поворотом (en_chat_bank.py), 2 в день: слоты 2 (~15:00 МСК =
-#   07:00 Нью-Йорка, 20:00 Джакарты) и 3 (~23:00 МСК = 15:00 Нью-Йорка). Слот 1 — ничего. Ролик рендерится здесь же
+#   вместо гонок — английские переписки-истории с поворотом (en_chat_bank.py), 2 в день: слоты 2 и 3 (часы — CHAT_HOURS).
+#   Слот 1 — ничего. Ролик рендерится здесь же
 #   (en_chats.render_one, ветка quotes). Учёт — chat_state.json. Проверка 21.12: медиана за 48 ч против гонок (~1K).
 #   Откат: CHAT_ON = False (тогда снова действует PAUSED).
 CHAT_ON = True
 CHAT_SLOTS = (2, 3)
+# Часы выхода переписок по Москве (правило Михаила 08.12.2026: время — по местному времени аудитории, по её всплескам).
+# Studio «Когда ваши зрители на YouTube» (28 дней) по МСК: всплески 15–17 (вечер Джакарты 19–21) и 02–05
+# (вечер США 18–21 по Нью-Йорку); с 06.12 США — треть просмотров, Индонезия вторая. Выход — за 1–1,5 ч до всплеска:
+#   слот 2 — 14:00 МСК (18:00 Джакарты), слот 3 — 00:30 МСК следующей ночи (16:30 Нью-Йорка).
+# Число > 24 — после полуночи; ролик считается за вечер прошлого дня (как запуск «ушёл за полночь»).
+CHAT_HOURS = {2: 14.0, 3: 24.5}
 ARENA_SLOT = 3      # с 15.11.2026: слот 3 — ролик из игры Flagball Arena (проверка H14), гонки — в слотах 1 и 2
 from season import ARENA_ON   # 15.11.2026: ролики из игры выключены, слот 3 — снова гонка (season.py)
 GAMES_REPO = "https://github.com/mikhailusenko88-hub/Mikhail"
@@ -106,7 +112,8 @@ def chat_due(now, hist):
     if now.hour < 5:
         cands.append((now.date() - dt.timedelta(days=1), 3))
     for s in CHAT_SLOTS:
-        start = dt.datetime(now.year, now.month, now.day, SLOT_HOURS[s], tzinfo=MSK) - dt.timedelta(minutes=45)
+        start = (dt.datetime(now.year, now.month, now.day, tzinfo=MSK) + dt.timedelta(hours=CHAT_HOURS[s])
+                 - dt.timedelta(minutes=45))
         if now >= start:
             cands.append((now.date(), s))
     for d, s in cands:
