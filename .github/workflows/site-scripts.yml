@@ -4,7 +4,7 @@ name: site-scripts
 on:
   push:
     branches: [site-scripts]
-    paths: ['tools/urls.txt', 'tools/scan.py', '.github/workflows/site-scripts.yml']
+    paths: ['tools/urls.txt', 'tools/scan.py', 'tools/crawl.py', '.github/workflows/site-scripts.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +22,7 @@ jobs:
       - name: Playwright
         run: pip install -q playwright && (google-chrome --version || npx -y playwright install --with-deps chrome)
       - name: Снять
-        run: python tools/scan.py
+        run: python tools/crawl.py
       - name: Сохранить
         if: always()
         run: |
