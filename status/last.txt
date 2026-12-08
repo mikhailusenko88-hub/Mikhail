@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-08 слот 2: переписка №7 uz_taksi https://youtube.com/shorts/RRPs9gBD3v8, за 44 с
+ВЫЛОЖЕНО 2026-12-08 слот 3: переписка №8 uz_guruh_tort_2 https://youtube.com/shorts/gb-xf2c1_Do, за 55 с
 
 {
- "title": "Taksi: «Oq Cobalt, yetib keldim» 😂 Yozishma · Переписка с таксистом #shorts",
- "description": "Taksi bilan yozishma 🙂\n\n— Yetib keldim\n— Qayerdasiz? Koʻrmayapman\n— Oq Cobalt\n— Bu yerda 10 ta oq Cobalt turibdi 😅\n— Men qoʻl silkityapman\n— Hammasi qoʻl silkityapti 🤣\n\nПереписка (перевод):\n— Я подъехал\n— Где вы? Не вижу\n— Белый Cobalt\n— Тут стоят 10 белых Cobalt 😅\n— Я машу рукой\n— Все машут рукой 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhi: «Tortni kim yedi?» 2-qism 😂 Yozishma · Семейный чат #shorts",
+ "description": "1-qism: https://youtube.com/shorts/wfzNAMPRWmw\n\nOila guruhi 🙂\n\nOyim: Yangi tort oldim. Bu safar hech kim tegmasin! 😠\nAkam: Biz tegmaymiz\nDadam: Mushukka ham aytib qoʻyinglar 🙂\nMen: Ertalab qarasam, tortning yarmi yoʻq 👀\nOyim: Oshxonaga kamera qoʻygan edim 🤔\nSinglim: Kim ekan?\nOyim: Mushuk… va dadalaring 😠\nDadam: Mushuk boshladi, men faqat yordam berdim 😅\n\nПереписка (перевод):\nМама: — Купила новый торт. В этот раз чтобы никто не трогал! 😠\nБрат: — Мы не тронем\nПапа: — Кошке тоже скажите 🙂\nЯ: — Утром смотрю — половины торта нет 👀\nМама: — Я поставила на кухне камеру 🤔\nСестрёнка: — И кто это?\nМама: — Кошка… и ваш папа 😠\nПапа: — Кошка начала, я только помог 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-15:46:00 режим publish, событие workflow_dispatch
-15:46:00 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-15:46:16 комментарии: роликов просмотрено: 15, комментариев: 16
-15:46:16 комментариев новых: 6, просьб: 0
-15:46:20   переписка uz_taksi: 6 сообщений, ролик 15.7 с
-15:46:41 переписка uz_taksi отрендерена за 25 с
-15:46:41 переписка №7: uz_taksi (chat/uz_taksi.mp4, 1.0 МБ)
-15:46:43 YouTube: https://youtube.com/shorts/RRPs9gBD3v8
-15:46:44 в плейлисте
-15:46:44 статус: public uploaded
+19:40:00 режим publish, событие workflow_dispatch
+19:40:01 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:40:16 комментарии: роликов просмотрено: 15, комментариев: 22
+19:40:16 комментариев новых: 6, просьб: 0
+19:40:19   переписка uz_guruh_tort_2: 8 сообщений, ролик 26.0 с
+19:40:52 переписка uz_guruh_tort_2 отрендерена за 36 с
+19:40:52 переписка №8: uz_guruh_tort_2 (chat/uz_guruh_tort_2.mp4, 2.7 МБ)
+19:40:54 YouTube: https://youtube.com/shorts/gb-xf2c1_Do
+19:40:55 в плейлисте
+19:40:55 статус: public uploaded

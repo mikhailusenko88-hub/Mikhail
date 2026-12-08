@@ -1996,6 +1996,16 @@
    "link": "https://youtube.com/shorts/RRPs9gBD3v8",
    "title": "Taksi: «Oq Cobalt, yetib keldim» 😂 Yozishma · Переписка с таксистом #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 3,
+   "league": "chat",
+   "no": 8,
+   "final": false,
+   "link": "https://youtube.com/shorts/gb-xf2c1_Do",
+   "title": "Oila guruhi: «Tortni kim yedi?» 2-qism 😂 Yozishma · Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2018,7 +2028,13 @@
   "Ugw3aDILe0nMls8qhOV4AaABAg",
   "UgzJOzJuGuKx-xm2wq54AaABAg",
   "Ugzf8PXIR7ZrArthxoZ4AaABAg",
-  "UgyAwgf2mV_Ar7leYGN4AaABAg"
+  "UgyAwgf2mV_Ar7leYGN4AaABAg",
+  "UgwEludTWEsbrZSp1D14AaABAg",
+  "UgzdNi3kEuSTA97PzQh4AaABAg",
+  "Ugyo33d2SVBd86zAjmB4AaABAg",
+  "UgzTHyy2LfeqkgSNrst4AaABAg",
+  "UgzY8-slD7YTLBBDlqJ4AaABAg",
+  "UgyaVQ1xRJ1BMQ-w1_14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2707,6 +2723,7 @@
   "uz_guruh_tort",
   "uz_xotin_kun",
   "uz_qaynona",
-  "uz_taksi"
+  "uz_taksi",
+  "uz_guruh_tort_2"
  ]
 }
