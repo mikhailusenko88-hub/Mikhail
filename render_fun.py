@@ -367,8 +367,8 @@ def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None, name=No
     txt = (th["me_txt"] if side == "me" else th["them_txt"]) + (255,)
     tcol = (th["me_time"] if side == "me" else th["time"]) + (255,)
     if kind == "photo":            # [photo:имя] — картинка из brand/photos (предметы, еда, «скриншоты»; без людей)
-        name = (arg or "").strip()
-        src = next((PHOTOS / f"{name}{ext}" for ext in (".jpg", ".png") if (PHOTOS / f"{name}{ext}").exists()), None)
+        pn = (arg or "").strip()       # имя картинки (не путать с name — отправитель в групповом чате)
+        src = next((PHOTOS / f"{pn}{ext}" for ext in (".jpg", ".png") if (PHOTOS / f"{pn}{ext}").exists()), None)
         if src is None:
             return bubble(":photo:", side, qc.font(F_SANS, 58), f_time, stamp, th=th)
         ph = Image.open(src).convert("RGBA")
