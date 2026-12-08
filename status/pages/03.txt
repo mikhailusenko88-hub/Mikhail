@@ -1,19 +1,284 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/449fe6bc-0221-47a0-9ab8-65d6e249ccd0
+URL: https://www.form-at.ru
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 08 Dec 2026 06:24:07 GMT
-Content-Type: application/json
-Content-Length: 67
+Server: nginx/1.30.7
+Date: Tue, 08 Dec 2026 06:26:00 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
 Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Vary: Accept-Encoding
+P3P: CP="NOI NID ADMa OUR IND UNI COM NAV"
+Cache-Control: private, must-revalidate
+Set-Cookie: evo6zo3zh=a29fc4640fc0878de4482cd55a32007b; path=/
+Set-Cookie: evo6zo3zh=a29fc4640fc0878de4482cd55a32007b; path=/; secure; httponly
 
-{"error":"","sent_at":"2026-12-08T09:23:06+03:00","status":"sent"}
+-->
+ -->
+ -->
+ Дизайн студия интерьера квартир и домов под ключ в СПБ| Дизайн интерьера FORMAT 
+ начнем работу:
+ × 
+ начнем работу:
+ × 
+ Сообщение отправлено, спасибо за заявку!
+ Format
+ студия дизайна интерьера 
+ Открыть навигацию 
+ Мы Команда 
+ Вакансии 
+ Вопросы/FAQ 
+ УСЛУГИ Дизайн интерьера Дизайн жилых интерьеров Квартира 
+ Квартира студия 
+ 1-комнатная квартира 
+ 2-комнатная квартира 
+ 3-комнатная квартира 
+ 4-комнатная квартира 
+ Двухуровневая квартира 
+ Дом 
+ Таунхаус 
+ Коттедж 
+ Загородный дом 
+ Частный дом 
+ Дача 
+ HoReCa Кафе, бистро 
+ Кофейня, кондитерская 
+ Булочная, пекарня 
+ Бар, Паб 
+ Ресторан, гастробар 
+ Кальянная 
+ Ночной клуб 
+ Боулинг 
+ Гостиница, отель 
+ Хостел 
+ Салон красоты 
+ SPA центр 
+ Прачечной, химчистки 
+ Дизайн общественных интерьеров Офис 
+ Планировка современного офиса 
+ Ресепшен, приемная 
+ Переговорная 
+ Кабинет руководителя 
+ Рабочий кабинет 
+ Бизнес Центр 
+ МОПы, входная группа 
+ Бассейн, ФОК 
+ Салон красоты, SPA 
+ Спортклуб, фитнес-клуб 
+ Медицинский центр, клиника 
+ Стоматология 
+ Детский сад, детский центр 
+ Музей 
+ Магазин, showroom 
+ Дизайн торговых помещений Торговый центр 
+ Магазин, showroom 
+ Дизайн-проект 
+ Дистанционная работа 
+ Перепланировка Законность перепланировки 
+ Необходимые документы 
+ Ремонт и отделка 
+ Авторский надзор 
+ СТОИМОСТЬ Жилые интерьеры 
+ Общественные интерьеры 
+ Ремонт и отделка 
+ Декорирование 
+ ПРОЕКТЫ 
+ БЛОГ PRO дизайн 
+ Классные ИДЕИ 
+ Цвет в интерьере 
+ СТИЛИ интерьера 
+ Психология & Дизайн 
+ Недвижимость 
+ FORMATная жизнь 
+ КОНТАКТЫ 
+ +7 (812) 716-50-35 
+ начнём работу 
+ «Формируем пространство»
+ Продумываем, строим, декорируем. Частные и коммерческие интерьеры.
+Как в Санкт-Петербурге, так и в регионах России.
+ Посмотреть проекты 
+ Узнать стоимость 
+ «Формируем пространство»
+ Продумываем, строим, декорируем. Частные и коммерческие интерьеры.
+Как в Санкт-Петербурге, так и в регионах России.
+ Посмотреть проекты 
+ Узнать стоимость 
+ «Формируем пространство»
+ Продумываем, строим, декорируем. Частные и коммерческие интерьеры.
+Как в Санкт-Петербурге, так и в регионах России.
+ Посмотреть проекты 
+ Узнать стоимость 
+ «Формируем пространство»
+ Продумываем, строим, декорируем. Частные и коммерческие интерьеры.
+Как в Санкт-Петербурге, так и в регионах России.
+ Посмотреть проекты 
+ Узнать стоимость 
+ «Формируем пространство»
+ Продумываем, строим, декорируем. Частные и коммерческие интерьеры.
+Как в Санкт-Петербурге, так и в регионах России.
+ Посмотреть проекты 
+ Узнать стоимость 
+ Студия дизайна интерьера FORMAT
+ О нас
+ Мы не просто ищем цветовые сочетания и выбираем мебель, а стараемся создавать уютные и функциональные пространства, продуманные до мелочей.
+ ДИЗАЙН ЧАСТНЫХ ИНТЕРЬЕРОВ 
+ Создадим ДОМ вашей мечты! Будь-то квартира, коттедж или таунхаус.
+ ДИЗАЙН ОБЩЕСТВЕННЫХ ИНТЕРЬЕРОВ 
+ Офисы, салоны красоты, клиники, магазины, объекты ГОС заказа и др.
+ HORECA 
+ Ресторан, паб, гастробар, ночной клуб, гостиница, отель, хостел.
+ Ремонт и отделка 
+ Реализуем частные и коммерческие интерьеры.
+ Авторский надзор 
+ Контролируем работу строителей, подрядчиков над объектом.
+ Декорирование объекта 
+ С нашей помощью ваш дом наполнится деталями, да и просто станет УЮТНЫМ!
+ принципы работы 
+ ГЛАВНОЕ 
+ РАБОТАЕМ ДЛЯ ЛЮДЕЙ
+ Всегда думаем о комфорте, эргономике и удобстве конкретного человека
+ Предлагаем реальные проектные решения, которые можно воплотить на 100%.
+ Услуги 
+ Стремимся к идеалу 
+ КАЧЕСТВО ВАЖНЕЕ КОЛИЧЕСТВА
+ Нами движут вдохновение, новые идеи, желание сделать мир вокруг нас лучше. С каждым годом приобретаем бесценный опыт, которым готовы поделиться с Вами.
+ Дизайн-проект 
+ Совершенствуемся каждый день 
+ ОСОБОЕ ВНИМАНИЕ К ДЕТАЛЯМ
+ Умеем расставлять акценты и находить неуловимые стилистические нюансы. Наполняем интерьеры смыслом и жизнью.
+ Стили интерьера 
+ Что мы предлагаем?
+ 01
+ Разработать подробный, красивый и продуманный дизайн-проект, который освободит Ваше время.
+ 02
+ Подобрать натуральные и экологичные материалы в отделке и мебели согласно вашему бюджету.
+ 03
+ 100% реализацию, работаем «под ключ». Возьмем на себе все заботы от проектирования до готового объекта.
+ 04
+ Выполнить ваш самый сложный заказ в назначенный срок. Мы – не волшебники, а опытные специалисты.
+ 05
+ Согласование бюджета, прозрачность затрат и рациональное использование еще во время проектирования интерьера.
+ 06
+ Работаем над проектами, как в Санкт-Петербурге, так и в регионах. Мы ценим ваше доверие!
+ Наша студия всегда к услугам людей, которые стремятся создать уютное и красивое пространство.
+ Нам есть что предложить своим клиентам, и мы в состоянии решить самые трудные задачи.
+ Новое качество жизни доступно каждому!
+ О НАС
+ Мы - студия дизайна интерьеров FORMAT. Дизайн – наша страсть, наш образ жизни, и поэтому каждый день приносит нам новые вдохновляющие идеи, которыми мы будем рады поделиться с вами.
+ для застройщиков 
+ / 
+ для иногородних клиентов 
+ ПОДПИШИТЕСЬ НА НОВОСТИ:
+ БУДЬТЕ В КУРСЕ:
+ ДАВАЙТЕ ВСТРЕТИМСЯ:
+ г. Санкт-Петербург,
+ 26-линия ВО, д.5, к.4, офис 601
+ info@form-at.ru 
+ +7 (812) 716-50-35 , +7 (905) 254-42-79 
+ © 2009-2026 FORMAT Все права защищены. Нарушение авторских прав преследуется законом (ст. 146 УК РФ).
+ КАРТА САЙТА
 
 ССЫЛКИ:
+/
+/FAQ
+/about
+/assets/templates/site/css/fonts.css
+/assets/templates/site/css/libs.min.css
+/assets/templates/site/css/main.css?n2.9
+/assets/templates/site/css/media.css?n
+/avtorskij-nadzor
+/blog
+/blog/best-in-design
+/blog/design-interier
+/blog/formatnaya-zhizn
+/blog/interier-color
+/blog/interier-styles
+/blog/psihologiya-and-dizajn
+/blog/real-estate
+/distancionnaya-rabota
+/dizajn-proekt
+/favicon.ico
+/interior_design
+/interior_design/dizajn-kommercheskikh-intererov
+/interior_design/dizajn-kommercheskikh-intererov/bar
+/interior_design/dizajn-kommercheskikh-intererov/bouling
+/interior_design/dizajn-kommercheskikh-intererov/bulochnaya-pekarnya
+/interior_design/dizajn-kommercheskikh-intererov/coffeeshop
+/interior_design/dizajn-kommercheskikh-intererov/dizajn-interera-gostinitsy-otelya
+/interior_design/dizajn-kommercheskikh-intererov/dizajn-interera-nochnogo-kluba
+/interior_design/dizajn-kommercheskikh-intererov/dizajn-interera-salona-krasoty
+/interior_design/dizajn-kommercheskikh-intererov/hostel
+/interior_design/dizajn-kommercheskikh-intererov/kalyannaya-kalyan-bar
+/interior_design/dizajn-kommercheskikh-intererov/kofejnya-konditerskaya
+/interior_design/dizajn-kommercheskikh-intererov/prachechnoj-himchistki
+/interior_design/dizajn-kommercheskikh-intererov/restoran
+/interior_design/dizajn-kommercheskikh-intererov/spa-centr
+/interior_design/dizajn-obshchestvennykh-intererov
+/interior_design/dizajn-obshchestvennykh-intererov/bassejn-fok
+/interior_design/dizajn-obshchestvennykh-intererov/biznes-centr
+/interior_design/dizajn-obshchestvennykh-intererov/dizajn-interera-detskogo-sada-shkoly
+/interior_design/dizajn-obshchestvennykh-intererov/dizajn-interera-meditsinskikh-uchrezhdenij
+/interior_design/dizajn-obshchestvennykh-intererov/dizajn-interera-ofisa
+/interior_design/dizajn-obshchestvennykh-intererov/fitness
+/interior_design/dizajn-obshchestvennykh-intererov/kabinet-rukovoditelya
+/interior_design/dizajn-obshchestvennykh-intererov/magazin-showroom
+/interior_design/dizajn-obshchestvennykh-intererov/muzej
+/interior_design/dizajn-obshchestvennykh-intererov/peregovornaya
+/interior_design/dizajn-obshchestvennykh-intererov/planirovka-sovremennogo-ofisa
+/interior_design/dizajn-obshchestvennykh-intererov/rabochij-kabinet
+/interior_design/dizajn-obshchestvennykh-intererov/resepshen-priemnaya
+/interior_design/dizajn-obshchestvennykh-intererov/salon-krasoty-spa
+/interior_design/dizajn-obshchestvennykh-intererov/stomatologiya
+/interior_design/dizajn-obshchestvennykh-intererov/vhodnaya-gruppa
+/interior_design/dizajn-torgovykh-intererov
+/interior_design/dizajn-torgovykh-intererov/dizajn-interera-magazina
+/interior_design/dizajn-torgovykh-intererov/torgovui-centr
+/interior_design/dizajn-zhilykh-intererov
+/interior_design/dizajn-zhilykh-intererov/cottage
+/interior_design/dizajn-zhilykh-intererov/dacha
+/interior_design/dizajn-zhilykh-intererov/dizajn-interera-kvartir
+/interior_design/dizajn-zhilykh-intererov/dizajn-interera-zagorodnykh-domov
+/interior_design/dizajn-zhilykh-intererov/fourroomsapartment
+/interior_design/dizajn-zhilykh-intererov/house
+/interior_design/dizajn-zhilykh-intererov/oneroomapartment
+/interior_design/dizajn-zhilykh-intererov/private-house
+/interior_design/dizajn-zhilykh-intererov/studio-apartment
+/interior_design/dizajn-zhilykh-intererov/threeroomsapartment
+/interior_design/dizajn-zhilykh-intererov/townhouse
+/interior_design/dizajn-zhilykh-intererov/twolevelsapartments
+/interior_design/dizajn-zhilykh-intererov/tworoomsapartment
+/pereplanirovka
+/pereplanirovka/neobhodimye-dokumenty
+/pereplanirovka/zakonnost-pereplanirovki
+/remont-i-otdelka1
+/services
+/sozdaem
+/stoimost
+/stoimost/dekorirovanie
+/stoimost/obshhestvennye-interery
+/stoimost/remont-i-otdelka
+/stoimost/zhilye-interery1
+/team
+/vakansii
+/vstrechaemsya
+200
+avtorskij-nadzor
+blog/interier-styles
+dizajn-proekt
+http://form-at.ru/dizajn-proekt/dlya-inogorodnik-klientov
+http://form-at.ru/dizajn-proekt/sotrudnichestvo-s-zastrojshhikami-stroitelnymi-kompaniyami
+http://form-at.ru/interior_design/dizajn-kommercheskikh-intererov
+http://form-at.ru/interior_design/dizajn-obshchestvennykh-intererov
+http://form-at.ru/interior_design/dizajn-zhilykh-intererov
+http://form-at.ru/stoimost/dekorirovanie
+http://form-at.ru/stoimost/remont-i-otdelka
+https://api.whatsapp.com/send?phone=79052544279
+https://vk.com/clubformatdesign
+https://www.facebook.com/studiodesignformat/
+https://www.instagram.com/format_design/
+index
+mailto:info@form-at.ru
+services
+sozdaem
+stoimost
+tel:+78127165035
+tel:+79052544279

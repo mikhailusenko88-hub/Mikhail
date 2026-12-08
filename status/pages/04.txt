@@ -1,19 +1,369 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/742e1a94-6897-4a3a-a8f0-076dfc4f717c
+URL: https://interno-spb.ru
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 08 Dec 2026 06:24:08 GMT
-Content-Type: application/json
-Content-Length: 67
+Server: nginx/1.30.7
+Date: Tue, 08 Dec 2026 06:26:01 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
 Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Vary: Accept-Encoding
+Link: <https://interno-spb.ru/wp-json/>; rel="https://api.w.org/"
+Link: <https://interno-spb.ru/wp-json/wp/v2/pages/10>; rel="alternate"; type="application/json"
+Link: <https://interno-spb.ru/>; rel=shortlink
 
-{"error":"","sent_at":"2026-12-08T09:23:07+03:00","status":"sent"}
+Главная ~ INterno 
+ Сайт INTERNO-SPB.RU может собирать метаданные пользователя (cookie, данные об IP-адресе и местоположении).
+Если, прочитав это сообщение, вы остаетесь на нашем сайте, это означает, что вы не возражаете против использования этих технологий.
+ OK 
+ INterno - Дизайн интерьеров
+ -->
+ Ирины Малаховой
+ г.Санкт-Петербург, ул. Жукова, д.3 А, пом Н-33
+ +7 (921) 958-35-74 
+ Заказать проект 
+ Главная 
+ О компании 
+ Портфолио 
+ Услуги 
+ Блог 
+ Контакты 
+ Ирина
+ Малахова
+ Дизайн 
+ интерьеров
+ Дизайн-студия Ирины Малаховой
+ Мы создаем интерьеры, которые отражают суть хозяев дома — их жизненный уклад, вкусы, ценности. В такой обстановке и отдыхается легко, и живется счастливо!
+ подробнее о нас 
+ Портфолио
+ Здесь Вы можете видеть визуализации к нашим проектам. Оцените прекрасное фотореалистичное качество работ, мы постарались максимально погрузить Вас в интерьер.
+ / 
+ 01 
+ Квартира в ЖК «Московский-65», 71,8 кв.м.
+ 02 
+ Квартира в ЖК «Берег» Сестрорецк 97,6 кв.м.
+ 03 
+ Кондитерская “Makonde” в Испании, г. Барселона, 70 кв.м.
+ 04 
+ Квартира в ЖК «Grand View», 49.4 кв.м.
+ 05 
+ Квартира в ЖК «БелАрт» 54,6 кв.м.
+ 06 
+ Квартира на Институтском проспекте 16, 66.5 кв.м.
+ 07 
+ г. Москва, ЖК «Ever», 94,4 кв.м.
+ 08 
+ Квартира в ЖК «Neva Haus» 48,1 кв.м.
+ 09 
+ г. Подольск, КП «Бородино Village», 265 кв.м.
+ 10 
+ Квартира в ЖК «Северная корона», 97,4 кв.м.
+ 11 
+ Квартира в г. Выборг, 25,3 кв.м.
+ 12 
+ Квартира в ЖК «Крестовский de luxe», 115,1 кв.м.
+ 13 
+ Квартира в ЖК «Московский, 65» , 41,1 кв.м.
+ 14 
+ г. Москва, квартира в ЖК «Царицыно», 63,2 кв. м.
+ 15 
+ Квартира на Тверской, Санкт-Петербург, 69,1 кв.м.
+ 16 
+ Квартира в ЖК «Петровская Доминанта», 141,1 кв. м.
+ 17 
+ Квартира в ЖК «Фамилия», 104.5 кв.м.
+ 18 
+ г. Москва, квартира в ЖК «Ariosto», 104 кв.м.
+ 19 
+ Квартира в ЖК «Esper Club», 138,3 кв. м.
+ 20 
+ г. Москва, ЖК «Head Liner» , 82,5 кв. м.
+ 21 
+ Загородный дом в п. Ропша, 342 кв.м.
+ 22 
+ Квартира в ЖК «Жемчужная гавань», 96.8 кв.м.
+ 23 
+ Квартира в ЖК «Futurist», 140 кв.м.
+ 24 
+ Дом «Резиденция у озера», 237 кв.м.
+ 25 
+ Загородный дом в п.Сукко, Анапа , 310 кв.м.
+ 26 
+ Квартира в ЖК «Приморский квартал», 68 кв.м.
+ 27 
+ Загородный дом в п. Сукко, интерьер и экстерьер, 310 кв.м.
+ 28 
+ Барбершоп в Испании, г.Барселона, 50 кв.м.
+ 29 
+ Квартира в ЖК «Привилегия», 146 кв.м.
+ 30 
+ г. Москва, ЖК «Настоящее», 104 кв.м.
+ 31 
+ Квартира в ЖК «Modum», 74,1 кв.м.
+ 32 
+ Квартира в ЖК «Golden City», 97.9 кв.м.
+ 33 
+ Квартира в ЖК «Цивилизация на Неве», 88 кв.м.
+ 34 
+ г. Москва, ЖК «Ever», 47 кв.м.
+ 35 
+ Квартира в г. Колпино, ул. Ленина, 92 кв.м.
+ 36 
+ Студия пилатес «Be Positive», 118 кв.м.
+ 37 
+ Квартира в ЖК «Усадьба на Ланском», 122 кв.м.
+ 38 
+ г. Пятигорск, квартира на ул. Петухова, 78 кв.м.
+ 39 
+ Квартира в ЖК «Heva Haus» 120 кв.м.
+ 40 
+ Квартира в ЖК «Маленькая Франция» 92 кв.м.
+ 41 
+ Квартира в ЖК «Neva Haus» 90,2 кв.м.
+ 42 
+ г. Петергоф, ЖК «Династия», квартира 75.3 кв.м.
+ 43 
+ г. Москва, ЖК «Береговой», 70 кв.м.
+ 44 
+ Квартира в ЖК «Europa City», 100.6 кв.м
+ 45 
+ Квартира в ЖК «New Time», 97.7 кв.м.
+ 46 
+ Квартира на Невском пр., 90 кв.м.
+ 47 
+ Квартира в Латвии г. Рига, 80 кв.м.
+ 48 
+ Квартира на ул. Кораблестроителей, 76 кв.м
+ 49 
+ Квартира в ЖК «Петровский квартал на воде» 101 кв.м.
+ 50 
+ Квартира в ЖК «Приморский квартал», 126 кв.м.
+ 51 
+ Квартира в ЖК «Legenda Комендантского» 112 кв.м.
+ 52 
+ Квартира в г. Москва в ЖК «Level на Амурской» 40 кв.м.
+ 53 
+ Дом в Подмосковье в КП «Рождественно» 204,6 кв.м.
+ 54 
+ Квартира в ЖК «Шереметьевский дворец» 78,6 кв.м.
+ 55 
+ Квартира в г. Петергоф, 87,4 кв.м.
+ 56 
+ Офис юридической компании
+ 57 
+ Квартира в ЖК «Legenda Комендантского» 112 кв.м.
+ 58 
+ Квартира в ЖК «Ланской квартал», 42 кв.м.
+ 59 
+ Квартира в ЖК «Ланская усадьба» 84 кв.м.
+ 60 
+ Квартира в Италии, г. Дзамброне, 44,3 кв.м.
+ 61 
+ Квартира в ЖК «Legenda» 145 кв.м.
+ 62 
+ Квартира в ЖК «Две эпохи» 97,5 кв.м.
+ 63 
+ Квартира на Богатырском пр. 60/1, 112 кв.м.
+ 64 
+ Эллинг на Петергофском ш., 180 кв.м.
+ О компании
+ Начиная с самого первого заказа, студия выстраивала долговременные отношения с клиентами. Искреннее желание отразить их индивидуальность окупилось сторицей: нам доверяют, прислушиваются, советуются. И я очень дорожу этим, потому что нет ничего важнее, чем человеческие отношения.
+ Работаем мы небольшим, молодым и креативным коллективом. Проекты создаются графическими дизайнерами. Это истинные профи своего дела, их визуализации позволяют погрузиться в интерьер еще до момента воплощения. Проектировщики разрабатывают документацию, чтобы вся эта красота могла быть реализована.
+ Мы не бросаем своих клиентов один на один с проектом, а воплощаем его от и до: все работы выполняются «под ключ». В процессе задействованы не только строители и инженеры, но и художники, декораторы, скульпторы — целая плеяда творческих специалистов, которые прилагают свой талант и опыт для создания неповторимых интерьеров. Заказчики же в это время занимаются своей работой и семьей, а хлопоты по ремонту полностью исключены из их расписания.
+ СМИ о нас
+ 📌ЦЕНЫ НА УСЛУГИ 
+ Интерьер по удаленке — ЛЕГКО! 
+ Вдохновение 
+ Наши услуги
+ Дизайн проект 
+ Согласование 
+ Строительные работы 
+ Авторский надзор 
+ Стоимость услуг
+ Договора
+ -->
+ Виды интерьеров
+ Классические интерьеры 
+ Современные интерьеры 
+ Коммерческие интерьеры 
+ Фотогалерея реализованных проектов
+ В этом разделе представлены фотографии реализованных нами проектов.
+ / 
+ 01 
+ Квартира в ЖК «Europa City» 100 кв.м.
+ 02 
+ Эллинг в яхтклубе «Балтиец»г. Санкт-Петербург, 180 кв.м.
+ 03 
+ Квартира на Невском проспекте, 90 кв.м.
+ 04 
+ Квартира в ЖК «Шереметевский дворец» 78 кв.м.
+ 05 
+ Квартира в ЖК «Кремлевские звезды», 47,3 кв.м.
+ 06 
+ Квартира в г.Самара в ЖК «Ладья» 125 кв.м.
+ 07 
+ Квартира на ул. Капитанская, 155 кв.м.
+ Блог
+ Дизайн-дебаты: сколько длится ремонт?
+ Итак, снова СРОКИ😵‍💫 Это прямо камень преткновения для любой коммуникации вокруг ремонта. Все хотят быстрее! Мне называют пожелания и срок в три месяца на ремонт 100-метровой и хорошо так декорированной квартиры😳 Откуда такие сроки? Что в них заказчики вкладывают? Что хотят в итоге увидеть? Какие требования к людям, которые будут заниматься ремонтом и организацией поставок? […]
+ 26.02.2025 
+ читать далее 
+ Дизайн 
+ интерьеров.
+ Ирина
+ Малахова
+ Оставьте заявку и мы сделаем рассчет
+ Оставить заявку
+ -->
+ Контакты
+ г.Санкт-Петербург, ул. Жукова, д.3 А, пом Н-33 
+ Понедельник – пятница: с 11-00 – 20-00 
+ +7 (921) 958-35-74 
+ info@interno-spb.ru 
+ Оставьте заявку
+ Нажимая на кнопку «Отправить», вы принимаете Политику конфиденциальности и Согласие на обработку персональных данных. 
+ Поставщикам
+ Как нас найти?
+ -->
+ + 
+ Заказать звонок
+ Отправьте свои контактные данные и мы свяжемся с вами.
+ Нажимая на кнопку «Отправить», вы принимаете Политику конфиденциальности и Согласие на обработку персональных данных. 
+ Заказать дизайн интерьера
+ Отправьте свои контактные данные 
+ и мы свяжемся с вами.
+ Нажимая на кнопку «Отправить», вы принимаете Политику конфиденциальности и Согласие на обработку персональных данных. 
+ Спасибо за заявку
+ Мы свяжемся с Вами в ближайшее время!
+ Заказать дизайн интерьера
+ Отправьте свои контактные данные 
+ и мы свяжемся с вами.
+ -->
+ Договор на полный дизайн-проект 
+ Договор на планировочные решения 
+ Договор на визуализации 
+ Договор на согласование перепланировки 
+ Договор на строительные работы 
+ Договор на авторский надзор 
+ Главная 
+ О компании 
+ Портфолио 
+ Услуги 
+ Блог 
+ Контакты 
+ г.Санкт-Петербург, ул. Жукова, д.3 А, пом Н-33 
+ +7 (921) 958-35-74 
+ info@interno-spb.ru 
+ Политика конфиденциальности
+ Мы в социальных сетях:
+ Разработка сайта: JulyLAB.ru 
+ INterno - дизайн интерьеров. +7 (921) 958-35-74
+ © 2017. Все права защищены.
+ -->
 
 ССЫЛКИ:
+/docs/oferta.pdf
+/docs/soglasie.pdf
+http://interno-spb.ru/portfolio/
+http://interno-spb.ru/uslugi/
+http://julylab.ru
+https://goo.gl/forms/ZnZ7Rma1DeMVDfgp2
+https://interno-spb.ru/
+https://interno-spb.ru/?page_id=12
+https://interno-spb.ru/bez-rubriki/5817/
+https://interno-spb.ru/nashi-novosti/2935/
+https://interno-spb.ru/nashi-novosti/tseny-na-uslugi/
+https://interno-spb.ru/nashi-novosti/vdohnovenie/
+https://interno-spb.ru/o-kompanii
+https://interno-spb.ru/o-kompanii/
+https://interno-spb.ru/portfolio/3255-2/
+https://interno-spb.ru/portfolio/dom-rezidentsiya-u-ozera-237-kv-m/
+https://interno-spb.ru/portfolio/dom-v-podmoskove-v-kp-rozhdestvenno/
+https://interno-spb.ru/portfolio/elling-na-petergofskom-sh-180-kv-m/
+https://interno-spb.ru/portfolio/elling-v-yahtklube-baltiets-g-sankt-peterburg-180-kv-m/
+https://interno-spb.ru/portfolio/g-barselona-barbershop-50-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-kvartira-v-zhk-ariosto-104-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-kvartira-v-zhk-tsaritsyno-63-2-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-zhk-beregovoj-70-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-zhk-ever-47-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-zhk-ever-94-4-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-zhk-head-liner-82-5-kv-m/
+https://interno-spb.ru/portfolio/g-moskva-zhk-nastoyashhee-104-kv-m/
+https://interno-spb.ru/portfolio/g-petergof-zhk-dinastiya-kvartira-75-3-kv-m/
+https://interno-spb.ru/portfolio/g-podolsk-kp-borodino-village/
+https://interno-spb.ru/portfolio/g-pyatigorsk-kvartira-na-ul-petuhova-78-kv-m/
+https://interno-spb.ru/portfolio/konditerskaya-makonde-v-ispanii-g-barselona-70-kv-m/
+https://interno-spb.ru/portfolio/kvartira-na-bogatyrskom-pr-60-1-112-kv-m/
+https://interno-spb.ru/portfolio/kvartira-na-institutskom-prospekte-16/
+https://interno-spb.ru/portfolio/kvartira-na-nevskom-pr-95-kv-m/
+https://interno-spb.ru/portfolio/kvartira-na-nevskom-prospekte-90-kv-m/
+https://interno-spb.ru/portfolio/kvartira-na-tverskoj-sankt-peterburg-69-1-kv-m/
+https://interno-spb.ru/portfolio/kvartira-na-ul-kapitanskaya-d-15-155-kv-m-2/
+https://interno-spb.ru/portfolio/kvartira-na-ul-korablestroitelej-76-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-g-kolpino-ul-lenina-92-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-g-moskva-v-zhk-level-na-amurskoj/
+https://interno-spb.ru/portfolio/kvartira-v-g-petergof-87-4-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-g-samara-v-zhk-ladya-125-kv-m-2/
+https://interno-spb.ru/portfolio/kvartira-v-g-vyborg-25-3-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-italii-g-dzambrone-44-3-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-latvii-g-riga-80-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-belart-54-6-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-bereg-sestroretsk-97-6-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-dve-epohi-97-5-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-esper-club/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-europa-city-100-6-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-europa-city-125-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-familiya-104-5-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-futurist-140-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-golden-city-97-9-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-grand-view-49-4-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-heva-haus-120-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-kremlevskie-zvezdy-45-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-krestovskij-de-luxe-115-1-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-lanskaya-usadba-84-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-lanskoj-kvartal-42-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-legenda-112-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-legenda-145-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-legenda-komendantskogo-112-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-malenkaya-frantsiya/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-modum-74-1-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-moskovskij-65-41-1-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-moskovskij-65-71-8-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-neva-haus-2/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-neva-haus-90-2-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-new-time-97-7-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-petrovskaya-dominanta-141-1-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-petrovskij-kvartal-na-vode-101-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-primorskij-kvartal-68-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-severnaya-korona-97-4-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-sheremetevskij-dvorets-78-6-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-sheremetevskij-dvorets-78-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-tsivilizatsiya-na-neve-88-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-usadba-na-lanskom-122-kv-m/
+https://interno-spb.ru/portfolio/kvartira-v-zhk-zhemchuzhnaya-gavan-96-8-kv-m/
+https://interno-spb.ru/portfolio/ofis-yuridicheskoj-kompanii/
+https://interno-spb.ru/portfolio/studiya-pilates-be-positive-118-kv-m/
+https://interno-spb.ru/portfolio/zagorodnyj-dom-v-p-ropsha-342-kv-m/
+https://interno-spb.ru/portfolio/zagorodnyj-dom-v-p-sukko-anapa/
+https://interno-spb.ru/portfolio/zagorodnyj-dom-v-p-sukko-interer-i-eksterer-310-kv-m/
+https://interno-spb.ru/portfolio/zhk-privilegiya-146-kv-m/
+https://interno-spb.ru/portfolio_category/klassicheskie-interery/
+https://interno-spb.ru/portfolio_category/kommercheskie-interery/
+https://interno-spb.ru/portfolio_category/sovremennye-interery/
+https://interno-spb.ru/stoimost-uslug/
+https://interno-spb.ru/uslugi/avtorskij-nadzor/
+https://interno-spb.ru/uslugi/dizajn-proekt/
+https://interno-spb.ru/uslugi/soglasovanie/
+https://interno-spb.ru/uslugi/stroitelnye-raboty/
+https://interno-spb.ru/wp-content/themes/interno/img/favicon.png?=3
+https://interno-spb.ru/wp-includes/wlwmanifest.xml
+https://interno-spb.ru/wp-json/
+https://interno-spb.ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finterno-spb.ru%2F
+https://interno-spb.ru/wp-json/wp/v2/pages/10
+https://interno-spb.ru/xmlrpc.php?rsd
+https://ru.pinterest.com/internodiz/
+https://t.me/malakhova_design
+https://vk.com/malahova_design
+https://www.instagram.com/malakhova_design/
+javascript:;
+mailto:info@interno-spb.ru
+tel:+7 (921) 958-35-74

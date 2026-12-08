@@ -1,19 +1,82 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/16c332aa-4c4e-4f8e-8338-6fcef4e923d1
+URL: https://www.rhizome.works
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 08 Dec 2026 06:24:09 GMT
-Content-Type: application/json
-Content-Length: 67
+Date: Tue, 08 Dec 2026 06:26:02 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
 Connection: close
-Cache-Control: no-store
+set-cookie: _cfuvid=Vrg5xYE9mAl1Jn9g9b4.3tTcUw_d2MbP8H0v9njiP_c-1796711162.2502623-1.0.1.1-jCnxAxAHdRRxo3S_NvZ36bL0ZHccNSUwP3yeAViTZuo; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.rhizome.works
+CF-Ray: a669b23c0deb165c-IAD
+CF-Cache-Status: HIT
+Age: 286406
+Last-Modified: Fri, 04 Dec 2026 22:52:36 GMT
+Link: <https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/645910ff19152356d0aea1d2/css/rhizome-staging.webflow.shared.e348a1753.css>; rel=preload; as=style; crossorigin; integrity="sha384-40ihdTHLOWwKIahHUReaSTvUkJE886CkTUd6eNTy0YPq6tv/wIgN2zAGNgWVIm0D"
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000
+Vary: accept-encoding
 X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+surrogate-control: max-age=432000
+surrogate-key: www.rhizome.works 645910ff19152356d0aea1d2 pageId:645910ff1915239cabaea1da 645910ff19152336e9aea1d8 sp:4930c25bf1269fea05e44f4de2325369
+x-lambda-id: 1bd286a4-516d-4cdb-b08d-7c2ba8b1dda4
+x-wf-region: us-east-1
+alt-svc: h3=":443"; ma=86400
 
-{"error":"","sent_at":"2026-12-08T09:23:08+03:00","status":"sent"}
+Rhizome 
+ We use cookies on our website to give you the most relevant experience
+ deny Accept 
+ WORKS News ABOUT contacts projects News Office contacts RHIZOME. (C) 2022
+ Made by vosk 
+ TOP↑ 
+ Contact us:
+ info@rhizomegroup.eu 
+ Follow us on social:
+ Instagram Facebook Linkedin 
+ menu
+ Close
+ IS AN ARCHITECTURAL practice 
+CREATING PLACES TO LIVE IN, 
+TO GET TO, TO BE PART OF
+ RHIZOME
+ ORIGINATES IN NORDIC REGION WHICH DEFINES OUR AESTHETICS AND DESIGN APPROACH. ALBEIT, WE EXIST AND LIVE BEYOND THE BOUNDARIES
+ (
+ 01
+ )
+ WE CREATE RESIDENTIAL AND PUBLIC ARCHITECTURE, WORK ON CREATIVE REUSE OF EXISTING STRUCTURES AND DEVELOP PROJECTS IN THE FIELDS OF CULTURE AND HOSPITALITY.
+ (
+ 02
+ )
+ WORKING ON DIFFERENT SCALES, WE EMBODY OUR PRINCIPLES AND IDEAS IN A WIDE RANGE OF OBJECTS. FROM TINY CABINS HIDDEN IN THE WOODS TO RE-THINKING CITYSCAPES
+ Our approach
+ IS BASED ON CONSTANT REEVALUATION OF WELL-ESTABLISHED VIEWS AND PRACTICES IN AN ATTEMPT TO CREATE SPACES THAT MEET THE NEEDS OF THE PRESENT, KEEPING FUTURE IN MINd.
+ (
+ 01
+ )
+ WITH EVERY NEW PROJECT WE DEEPEN OUR EXPERTISE IN CONTEMPORARY CONSTRUCTION METHODS SUCH AS MODULAR AND PREFAB AND MASS TIMBER CONSTRUCTIONS.
+ (
+ 02
+ )
+ WE DO NOT VIEW OUR WORKS SEPARATELY FROM SOCIAL, CULTURAL AND ENVIRONMENTAL CONDITIONS THAT DETERMINE AND INFLUENCE THEM.
+ (
+ 03
+ )
+ aRCHITECTURE FOR US IS A WAY TO COMPREHEND REALITY, TO LOOK BEHIND THE SCENERY AND TO SEE WHAT LIES BENEATH THE FAÇADE OF MANY PROCESSES
+ RHIZOME. (C) 2022
+ Made by vosk 
+ TOP↑ 
+ Contact us:
+ info@rhizomegroup.eu 
+ Follow us on social:
+ Instagram Facebook Linkedin
 
 ССЫЛКИ:
+/
+/about
+/contacts
+/news
+/projects
+https://cdn.prod.website-files.com
+https://cdn.prod.website-files.com/645910ff19152356d0aea1d2/65aa67c53ffbd3129cc109fe_fav%20(1).png
+https://cdn.prod.website-files.com/645910ff19152356d0aea1d2/css/rhizome-staging.webflow.shared.e348a1753.css
+https://cdn.prod.website-files.com/img/webclip.png
+https://www.facebook.com/awesomerhizome
+https://www.instagram.com/rhizome.architecture/
