@@ -352,6 +352,75 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), t
     return img
 
 
+SPECIAL = re.compile(r"^\[(voice|call|deleted|sticker)(?:[: ]\s*([^\]]*))?\]$")
+LABELS = {"call": "Пропущенный звонок", "deleted": "Сообщение удалено"}
+
+
+def special_bubble(kind, arg, side, f_time, stamp, th=None, labels=None):
+    """08.12.2026 — разнообразие переписок: голосовое [voice 0:42], пропущенный звонок [call],
+    удалённое [deleted], стикер [sticker:laugh]. Подписи — на языке канала (labels)."""
+    th = th or THEMES["paper"]
+    lab = dict(LABELS, **(labels or {}))
+    txt = (th["me_txt"] if side == "me" else th["them_txt"]) + (255,)
+    tcol = (th["me_time"] if side == "me" else th["time"]) + (255,)
+    if kind == "sticker":
+        e = EMO.get((arg or "laugh").strip(), EMO["laugh"])
+        sz = 250
+        e = e.resize((sz, int(sz * e.size[1] / e.size[0])), Image.LANCZOS)
+        tw = int(f_time.getlength(stamp)) + 28
+        img = Image.new("RGBA", (sz + 30, e.size[1] + 70), (0, 0, 0, 0))
+        img.alpha_composite(e, (15, 15))
+        d = ImageDraw.Draw(img)
+        x0 = sz + 15 - tw if side == "me" else 15
+        d.rounded_rectangle([x0, e.size[1] + 20, x0 + tw, e.size[1] + 62], radius=20, fill=(0, 0, 0, 90))
+        d.text((x0 + 14, e.size[1] + 24), stamp, font=f_time, fill=(255, 255, 255, 255))
+        return img
+    fl = qc.font(F_SANS, 46)
+    if kind == "voice":
+        bw, bh = 600, 132
+    else:
+        label = lab["call" if kind == "call" else "deleted"]
+        bw, bh = int(110 + fl.getlength(label) + 40 + f_time.getlength(stamp) + 30), 112
+    img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=34, fill=(0, 0, 0, 38))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
+    d = ImageDraw.Draw(img)
+    col = th["me"] if side == "me" else th["them"]
+    d.rounded_rectangle([15, 15, 15 + bw, 15 + bh], radius=34, fill=col + (255,))
+    if side == "me":
+        d.polygon([(15 + bw - 30, 15 + bh - 26), (15 + bw + 12, 15 + bh + 2), (15 + bw - 4, 15 + bh - 6)], fill=col + (255,))
+    else:
+        d.polygon([(45, 15 + bh - 26), (15 - 12, 15 + bh + 2), (19, 15 + bh - 6)], fill=col + (255,))
+    cy = 15 + bh // 2
+    if kind == "voice":
+        cx, r = 15 + 70, 40
+        d.ellipse([cx - r, cy - r - 8, cx + r, cy + r - 8], fill=txt)
+        d.polygon([(cx - 12, cy - 26), (cx - 12, cy + 10), (cx + 20, cy - 8)], fill=col + (255,))
+        rnd = random.Random(hash(arg or "") & 0xFFFF)
+        for k in range(28):
+            x = 15 + 135 + k * 14
+            hgt = 10 + rnd.random() * 46 * (0.5 + 0.5 * math.sin(k * 0.45))
+            d.rounded_rectangle([x, cy - 8 - hgt / 2, x + 7, cy - 8 + hgt / 2], radius=3,
+                                fill=txt[:3] + (190,))
+        d.text((15 + 135, 15 + bh - 44), (arg or "0:12").strip(), font=f_time, fill=tcol)
+    elif kind == "call":
+        cx, r = 15 + 62, 34
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(226, 72, 72, 255))
+        d.line([(cx + 14, cy - 14), (cx - 12, cy + 12)], fill=(255, 255, 255, 255), width=6)
+        d.line([(cx - 12, cy + 12), (cx - 12, cy - 4)], fill=(255, 255, 255, 255), width=6)
+        d.line([(cx - 12, cy + 12), (cx + 4, cy + 12)], fill=(255, 255, 255, 255), width=6)
+        d.text((15 + 115, cy - 30), label, font=fl, fill=txt)
+    else:  # deleted
+        cx, r = 15 + 58, 24
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=tcol, width=5)
+        d.line([(cx - 17, cy + 17), (cx + 17, cy - 17)], fill=tcol, width=5)
+        d.text((15 + 100, cy - 30), label, font=fl, fill=tcol)
+    tx = 15 + bw - 24 - f_time.getlength(stamp)
+    d.text((tx, 15 + bh - 40), stamp, font=f_time, fill=tcol)
+    return img
+
+
 def typing_bubble(phase, th=None):
     th = th or THEMES["paper"]
     img = Image.new("RGBA", (190, 120), (0, 0, 0, 0))
@@ -399,12 +468,16 @@ def render_chat(v, out_path, log=print):
         side, text = m[0], m[1]
         who = m[2] if len(m) > 2 and side == "them" else None
         stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
-        im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)), th)
+        sp = SPECIAL.match(text.strip())
+        if sp:
+            im = special_bubble(sp.group(1), sp.group(2), side, f_time, stamp, th, v.get("labels"))
+        else:
+            im = bubble(text, side, fnt, f_time, stamp, who, names.get(who, (60, 120, 170)), th)
         x = CHAT_X1 - im.size[0] + 15 if side == "me" else CHAT_X0 - 15
         prev = c["msgs"][k - 1] if k else None
         same = k > 0 and prev[0] == side and (len(prev) > 2 and prev[2]) == (len(m) > 2 and m[2])
         y += 8 if same else 26
-        bubs.append(dict(img=im, x=x, y=y, side=side, chars=len(TOK.sub("", text)), who=who))
+        bubs.append(dict(img=im, x=x, y=y, side=side, chars=12 if sp else len(TOK.sub("", text)), who=who))
         y += im.size[1] - 30
     # расписание
     t, events = 0.6, []
