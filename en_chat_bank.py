@@ -5,7 +5,7 @@
 Запись: chat(key, who, avatar, color, title, msgs)
   msgs — «< текст» — собеседник, «> текст» — «я», «<Имя> текст» — групповой чат.
   эмодзи — :smile: :eyes: :love: :sweat: :heart: :rofl: :photo: :angry: :think: :pray: :cake: :tree: :money: :ok: :laugh:
-Очередь — ORDER (2 в день с 07.12.2026: слоты 15:00 и 23:00 МСК). Новые — в конец.
+Очередь — ORDER (2 в день с 07.12.2026; с 09.12 — 14:00 и 00:30 МСК, ci_run.CHAT_HOURS). Новые — в конец.
 """
 import re
 
@@ -493,6 +493,327 @@ chat("en_gf_stickers", "Emma", "E", "bff", "My girlfriend only answers in sticke
 < Don't call. Bring flowers :love:
 """)
 
+# ---------------------------------------------------------------------------------------------------------
+# 08.12.2026 (проверка каналов по просьбе Михаила): +35 историй — очередь кончалась ~27.12. Праздничные (снег,
+# свитера, эльф, Рождество 24–25.12, канун Нового года, 1–3.01) стоят на свои даты: SEASON_0912 ниже — номер места
+# в очереди; с 09.12 переписки выходят в 14:00 и 00:30 МСК, чётное место = 00:30 МСК = 16:30 Нью-Йорка того же дня.
+
+chat("en_snow_day", "Mom", "M", "mom", "SNOW DAY! Then Mom made plans for me 😭", """
+< School is closed tomorrow. SNOW DAY :tree:
+> YESSS! I'm sleeping until noon
+< Great. Then you'll have energy to shovel the driveway
+< And the neighbor's
+> Why the neighbor's??
+< I told her you'd do it. For free :heart:
+""")
+
+chat("en_ugly_sweater", "Wife", "W", "wife", "Ugly sweater party… she picked my BEST sweater 💀", """
+< Ugly sweater party tonight! Wear your ugliest one
+> I don't have an ugly sweater
+< Wear the one you wore to my parents' dinner
+> That's my BEST sweater :eyes:
+< I know :smile:
+""")
+
+chat("en_elf_shelf", "Son", "S", "kid", "The Elf ate the last cupcake… Dad had crumbs on his shirt 👀", """
+< Mom, the Elf on the Shelf moved again!
+> Wow! Christmas magic!
+< He's on the fridge now. And he ate the last cupcake
+> Elves love cupcakes
+< Then why does Dad have crumbs on his shirt? :eyes:
+""")
+
+chat("en_xmas_santa", "Son", "S", "kid", "My son asked if Santa is real… then he dropped THIS 😳", """
+< Dad, is Santa real?
+> Of course, buddy
+< Then why does his handwriting look like yours?
+> Santa is very busy. I help him
+< Ok. Then tell him I know where the presents are
+< In the garage. Behind the tires :smile:
+> …Merry Christmas :sweat:
+""")
+
+chat("en_secret_santa", "Office", "O", "group", "Office Secret Santa went wrong 💀", """
+<Boss> Secret Santa reveal tomorrow! $20 limit
+<Kevin> Who got the mug that says "World's Okayest Employee"?
+<Sarah> Me :angry:
+<Kevin> Wasn't me
+<Mike> Wasn't me
+<Boss> It was me. Merry Christmas, Sarah :smile:
+""")
+
+chat("en_lights_neighbor", "Neighbor", "N", "nb", "My neighbor loved my Christmas lights… then THIS 😳", """
+< Hey, your Christmas lights are amazing!
+> Thanks! 4,000 bulbs :tree:
+< Can you see them from space?
+> Haha probably
+< Because I can see them from my bedroom
+< At 3 AM. Every night :angry:
+""")
+
+chat("en_family_photo", "Family", "F", "group", "Mom planned the Christmas card photo… Dad had other plans 😂", """
+<Mom> Christmas card photo Saturday! Everyone wears RED
+<Bro> Ok
+<Sis> Ok
+<Dad> I'll wear green
+<Mom> RED
+<Dad> [voice 0:03]
+<Sis> Dad just said "I'm the tree" :rofl:
+""")
+
+chat("en_dad_lights", "Dad", "D", "dad", "Dad fixed the Christmas lights… in one step 😂", """
+< Son, the Christmas lights don't work
+> Did you check the fuse?
+< Yes
+> Did you check every bulb?
+< Yes. All 300
+> Is it plugged in?
+< …
+< Merry Christmas :tree:
+""")
+
+chat("en_airport", "Mom", "M", "mom", "Mom picked me up from the airport… a day early 😂", """
+< Your flight lands at 6?
+> Yes! Can you pick me up?
+< Of course. I'm here
+> Mom, I land TOMORROW at 6
+< I know. Parking is crazy, I wanted a good spot :heart:
+""")
+
+chat("en_xmas_gift", "Wife", "W", "wife", "'Surprise me' she said… then she listed everything 😂", """
+> What do you want for Christmas?
+< Surprise me :love:
+> Ok
+< Not a vacuum
+> Ok
+< Not a gym membership
+> Ok
+< Why do you keep saying ok? :eyes:
+> I'm at the store. Returning things :sweat:
+""")
+
+chat("en_cookies_santa", "Son", "S", "kid", "My kid tested if Santa is real… with salty cookies 💀", """
+< Dad, did Santa eat the cookies?
+> Yes! All of them
+< Even the ones I made with salt instead of sugar?
+> …
+> Santa loves salt
+< Then why did you drink 3 glasses of water at midnight? :eyes:
+""")
+
+chat("en_return_gift", "Wife", "W", "wife", "Returning gifts… ran into my mother-in-law 😳", """
+< Where are you?
+> Returning the sweater your mom got me
+< She's at the same store
+> WHAT
+< Returning the scarf you got her :smile:
+""")
+
+chat("en_regift", "Sis", "S", "sis", "My sister found out I re-gifted her present 💀", """
+< Thanks for the candle! :heart:
+> You're welcome! Picked it myself
+< Sweet. There was a card inside
+> Oh?
+< "Merry Christmas Jessica, love Aunt Linda" :eyes:
+> …Merry Christmas Jessica :sweat:
+""")
+
+chat("en_fruitcake", "Grandma", "G", "gma", "Grandma caught me lying about her fruitcake 💀", """
+< Did you get my fruitcake?
+> Yes Grandma, thank you!
+< Did you eat it?
+> Of course! Delicious :love:
+< Interesting
+< I mailed it to your brother :eyes:
+""")
+
+chat("en_nye", "Squad", "S", "group", "New Year's Eve: I went to the wrong party 💀", at=(23, 57), msgs="""
+<Kevin> Where is everyone? It's 11:58!
+<Sarah> Stuck in traffic
+<Mike> Still looking for my shoes
+> I'm at the party. Alone. With the host's dog :sweat:
+<Kevin> Wait, which party?
+> 1520 Oak Street
+<Kevin> We're at 1520 Oak AVENUE :rofl:
+""")
+
+chat("en_resolution", "Bro", "B", "bro", "New year, new me… day 1 💀", """
+< New year, new me :ok:
+> What's the resolution?
+< Gym every day
+> Proud of you bro
+< Day 1 done
+> Nice! How was it?
+< I found where it is :sweat:
+""")
+
+chat("en_boss_ny", "Boss", "B", "boss", "Boss approved my vacation… at the holiday party 😂", """
+< Happy New Year, team!
+< Quick question: who's in the office on Jan 2?
+> Not me, I'm on vacation
+< Who approved your vacation?
+> You did
+< When??
+> At the holiday party. On the dance floor :smile:
+""")
+
+chat("en_wife_diet", "Wife", "W", "wife", "She started her diet… I helped 😂", """
+< I'm starting my diet today
+> Proud of you :heart:
+< Hide the cookies please
+> Done
+< Where?
+> Somewhere you'll never find them :cake:
+< You ATE them?! :angry:
+""")
+
+chat("en_mom_typo", "Mom", "M", "mom", "Mom said I'm her favorite… then she sent it to my brother 💀", """
+< Happy birthday to my favorite son! So prod of you
+> Prod? :smile:
+< PROUD. Stupid phone
+< Also I'm sorry
+> For what?
+< I sent the same message to your brother :sweat:
+""")
+
+chat("en_dad_venmo", "Dad", "D", "dad", "Dad sent me $50… or did he? 😂", """
+< Sent you $50 for lunch :ok:
+> Thanks Dad!! :love:
+> Wait
+> It says you REQUESTED $50 :eyes:
+< That button was bigger :sweat:
+""")
+
+chat("en_teacher_mom", "Mom", "M", "mom", "My teacher emailed my mom… 😳", """
+< Why did your teacher email me?
+> Which teacher?
+< Mrs. Parker
+> I don't know :sweat:
+< She says you're doing great and she's proud of you :heart:
+> Oh
+< Who are you and what did you do with my son? :eyes:
+""")
+
+chat("en_dog_love", "Babe", "B", "bff", "She asked if I love her more than my dog 💀", """
+< Can I ask you something?
+> Sure
+< Do you love me more than your dog?
+> …
+< Why are you typing for 5 minutes? :angry:
+> I'm asking the dog :sweat:
+""")
+
+chat("en_landlord_heat", "Landlord", "L", "land", "Landlord said wait a week… so I did the same 😂", """
+> The heat is broken again
+< I'll send someone next week
+> It's 40 degrees in here
+< Wear a sweater :smile:
+> Ok. I'll pay rent next week then :smile:
+< Technician is on his way :sweat:
+""")
+
+chat("en_grandpa_emoji", "Grandpa", "G", "gpa", "Grandpa learned what this emoji means 💀", """
+< Happy birthday kiddo :rofl:
+> Thanks Grandpa! Why the crying face?
+< That's crying? I thought it was a happy face
+< I've been sending it to everyone for a year
+< I sent it to the pastor when he said he's retiring :sweat:
+""")
+
+chat("en_mom_print", "Mom", "M", "mom", "Mom tried to print from her phone… 😂", """
+< How do I print from my phone?
+> Tap the three dots, then Print
+< Ok
+< Nothing happened
+> Is the printer on?
+< We don't have a printer :think:
+""")
+
+chat("en_sis_wedding", "Sis", "S", "sis", "My sister asked me to be maid of honor… then the price 💀", """
+< I'M ENGAGED!!! :love:
+> OMG congrats!!! When's the wedding?
+< June. You're my maid of honor!
+> I'd love to!!
+< The dress is $600 :money:
+> …I'd love to send a card :sweat:
+""")
+
+chat("en_dad_wifi", "Dad", "D", "dad", "Dad asked for the WiFi password… 😂", """
+< What's the WiFi password?
+> It's on the router
+< It says "password"
+> Yes. That's the password
+< So I typed "it's on the router" for nothing? :think:
+""")
+
+chat("en_lost_dog", "Neighbor", "N", "nb", "Neighbor found my dog… now he lives there 😂", """
+< Is this your dog? He's in my yard
+> Yes! So sorry, I'll come get him
+< No rush. He's eating my steak
+> I'm SO sorry
+< Don't be. I'm grilling him another one :love:
+""")
+
+chat("en_grandma_cookies", "Grandma", "G", "gma", "Grandma's secret cookie recipe 😂", """
+> Grandma, your cookies are amazing! What's the secret?
+< Love :heart:
+> Aww
+< And three sticks of butter
+< Per cookie :smile:
+""")
+
+chat("en_kid_spelling", "Son", "S", "kid", "My son asked how to spell 'grounded'… 😳", """
+< Mom, how do you spell "definitely"?
+> D-E-F-I-N-I-T-E-L-Y
+< Thanks
+< And "grounded"?
+> Why?
+< Asking for a friend :sweat:
+""")
+
+chat("en_husband_dinner", "Husband", "H", "dad", "My husband said he's 'making dinner' 😂", """
+< I'm making dinner tonight :smile:
+> Wow! What are you making?
+< Reservations
+< 7 PM. Wear the blue dress :heart:
+""")
+
+chat("en_roommate", "Roommate", "R", "bro", "My roommate's yogurt said JASON… 😂", """
+< Did you eat my yogurt?
+> No
+< It had my name on it
+> I didn't see a name
+< It says JASON in huge letters
+> I thought that was the brand :sweat:
+""")
+
+chat("en_interview", "Bestie", "B", "bff", "'Don't call us, we'll call you' — good sign? 💀", """
+< How did the interview go?
+> Great! They loved me
+< Did they say when they'll call?
+> They said "don't call us, we'll call you"
+< …
+> That's good, right? :smile:
+""")
+
+chat("en_dad_car", "Dad", "D", "dad", "Dad was being REALLY nice with my car… 😳", """
+< Took your car for a wash :ok:
+> Aw thanks Dad!
+< And an oil change
+< And new tires
+> You're the best!! :love:
+< And there's a small dent. That's why I did everything else :sweat:
+""")
+
+chat("en_wife_asleep", "Wife", "W", "wife", "'Are you asleep?' 💀", """
+< Are you asleep?
+> Yes
+< Then why are you answering?
+> I'm sleep-texting
+< Great. Sleep-walk the trash outside :angry:
+""")
+
+
 ORDER = [
     # 07.12
     "en_wrong_number", "en_mom_house",
@@ -545,4 +866,17 @@ def _mix(order, new, done=3):
 
 
 ORDER = _mix(ORDER, NEW_0812)
+
+# 08.12.2026: праздничные истории — на свои места в очереди (место 0 — 06.12 вечер; дальше по 2 в день с 07.12)
+SEASON_0912 = {12: "en_snow_day", 16: "en_ugly_sweater", 20: "en_elf_shelf", 24: "en_secret_santa",
+               26: "en_xmas_santa", 28: "en_lights_neighbor", 30: "en_family_photo", 32: "en_dad_lights",
+               34: "en_airport", 36: "en_xmas_gift", 38: "en_cookies_santa", 40: "en_return_gift", 42: "en_regift",
+               44: "en_fruitcake", 50: "en_nye", 52: "en_resolution", 54: "en_boss_ny", 56: "en_wife_diet"}
+NEW_0912 = ["en_mom_typo", "en_dad_venmo", "en_teacher_mom", "en_dog_love", "en_landlord_heat", "en_grandpa_emoji",
+            "en_mom_print", "en_sis_wedding", "en_dad_wifi", "en_lost_dog", "en_grandma_cookies", "en_kid_spelling",
+            "en_husband_dinner", "en_roommate", "en_interview", "en_dad_car", "en_wife_asleep"]
+for _pos, _k in sorted(SEASON_0912.items()):
+    ORDER.insert(_pos, _k)
+ORDER += NEW_0912
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь"
+assert set(CHATS) == set(ORDER), "история не в очереди: " + ", ".join(sorted(set(CHATS) - set(ORDER)))
