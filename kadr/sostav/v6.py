@@ -268,7 +268,8 @@ elif N in ('52', '52b'):   # «один крупно»: морозное роз�
     L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — тёплый розово-голубой, не белое на белом
     for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(120, 140, 230, int(85 * t)))
     cv.alpha_composite(L)
-    SX, SY, SH = .45, .50, .40   # снежок: центр, низ, высота (доля кадра)
+    ALL = os.environ.get('V6_ALL') == '1'   # 08.12: вариант «все пятеро смеются» — опыт обложек 52 (v6/v5 по дням), Михаил 07.12: «попробуй на 1 серии»
+    SX, SY, SH = (.50, .47, .30) if ALL else (.45, .50, .40)   # снежок: центр, низ, высота (доля кадра)
     glow(cv, SX, SY - .16, .30, col=(255, 236, 200), a=150)
     SNB = next((os.path.join(el, f) for f in ('v_snowball_GLAVNOE.png', 'v_snowball.png') if os.path.exists(os.path.join(el, f))))
     obj = A.layer(); paste_h(obj, SNB, SH, SX, SY, rot=-8, bri=1.02, sat=1.05)
@@ -284,6 +285,13 @@ elif N in ('52', '52b'):   # «один крупно»: морозное роз�
     items = [dict(name='Барсик', im=barsik(), cx=.80, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
              dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.13, bottom=.86, h=.46, dx=.04, dy=.04, minh=.84, rot=3)]
     order = ['OBJ', 'Топа', 'Барсик']; SPX = (SX, SY - .2); rim = (255, 214, 176); rk = .55
+    if ALL:   # как v5: Барсик крупно справа, Рон слева, Филя и Топа дальше по бокам от снежка, Пик маленький под ним
+        items = [dict(name='Барсик', im=barsik(), cx=.895, bottom=1.02, h=.80, dx=.04, dy=.06, minh=.82, rot=-2, ff=.55),
+                 dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.10, bottom=1.02, h=.64, dx=.04, dy=.10, minh=.8, rot=2),
+                 dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.27, bottom=.70, h=.42, dx=.05, dy=.04, minh=.8, rot=3),
+                 dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.73, bottom=.70, h=.42, dx=.05, dy=.04, minh=.8, rot=-3),
+                 dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.36, bottom=.74, h=.22, dx=.03, dy=.02, minh=.85)]
+        order = ['Филя', 'Топа', 'OBJ', 'Пик', 'Барсик', 'Рон']; SPX = (SX, SY - .16)
 elif N in ('53', '53b'):   # «у вещи»: морозный голубой день у пруда, огромная миска с водой слева — сверху лёд (как в серии на кухне), Филя крупно справа смеётся, Рон показывает на миску
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 53', ['КАК РЫБКИ ЗИМУЮТ', 'ПОДО ЛЬДОМ?!'], float(os.environ.get('V6_MW', .60)), 96, 'center'
     cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.40, 1.22), sky=False, sun=None, blur=2.2)
