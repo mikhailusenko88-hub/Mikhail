@@ -551,11 +551,34 @@ chat("uz_sevgi_rashk", "Sevgilim", "S", "sevgi", "Sevgilim: «Kim bilan yozishya
 — Мне тоже скинь 🙂
 """)
 
+
+# Михаил 08.12: «делайте, что приведёт лучше просмотры и реакции». Под «Tortni kim yedi?» (wfzNAMPRWmw) зрители
+# спорят, кто съел торт («Singil yigan», «Dadam: Oʻzim», «Mushuk») — вторая часть с ответом, ссылка на первую.
+chat("uz_guruh_tort_2", "Oila guruhi", "O", (40, 140, 150), "Oila guruhi: «Tortni kim yedi?» 2-qism 😂 Yozishma · Семейный чат", """
+<Oyim> Yangi tort oldim. Bu safar hech kim tegmasin! :angry:
+<Akam> Biz tegmaymiz
+<Dadam> Mushukka ham aytib qoʻyinglar :smile:
+> Ertalab qarasam, tortning yarmi yoʻq :eyes:
+<Oyim> Oshxonaga kamera qoʻygan edim :think:
+<Singlim> Kim ekan?
+<Oyim> Mushuk… va dadalaring :angry:
+<Dadam> Mushuk boshladi, men faqat yordam berdim :sweat:
+""", """
+Мама: — Купила новый торт. В этот раз чтобы никто не трогал! 😠
+Брат: — Мы не тронем
+Папа: — Кошке тоже скажите 🙂
+Я: — Утром смотрю — половины торта нет 👀
+Мама: — Я поставила на кухне камеру 🤔
+Сестрёнка: — И кто это?
+Мама: — Кошка… и ваш папа 😠
+Папа: — Кошка начала, я только помог 😅
+""", status="5 aʼzo", pre="1-qism: https://youtube.com/shorts/wfzNAMPRWmw")
+
 ORDER = [
     # 07.12
     "uz_oyi_seul", "uz_guruh_tort", "uz_xotin_kun",
     # 08.12
-    "uz_qaynona", "uz_taksi", "uz_buvi_ok",
+    "uz_qaynona", "uz_taksi", "uz_guruh_tort_2", "uz_buvi_ok",
     # 09.12
     "uz_dada", "uz_xotin_hafta", "uz_sevgi_osh",
     # 10.12

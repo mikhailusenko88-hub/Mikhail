@@ -100,7 +100,7 @@ def meta(key):
     else:
         uz = "\n".join("— " + _plain(m[1]) for m in c["msgs"])
         head = f"{c['who']} bilan yozishma 🙂"
-    desc = (f"{head}\n\n{uz}\n\n"
+    desc = ((c["pre"] + "\n\n") if c.get("pre") else "") + (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
             "Oʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\n"
             "Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n" + TAGS)
