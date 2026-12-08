@@ -1,5 +1,67 @@
-# ТВ-зона: полоса чуть-чуть шире экрана (tvn, 1,65 м; 08.12.2026) — 28 декоров под дерево и бетон + маска
+# ТВ-зона точечно (08.12.2026): сначала кадры для страницы и статьи, потом остальные декоры — tvs, tvm, tvn (+ последний tvw)
+g_tvs_mask scene=use use=tvs decor=A907 mask=1 cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900
+g_tvm_mask scene=use use=tvm decor=A907 mask=1 cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900
 g_tvn_mask scene=use use=tvn decor=A907 mask=1 cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900
+g_tvn_3-7 scene=use use=tvn decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-7 scene=use use=tvs decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-7 scene=use use=tvm decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvn_3-9 scene=use use=tvn decor=3-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-15 scene=use use=tvs decor=3-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-12 scene=use use=tvm decor=3-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-10 scene=use use=tvm decor=5-10 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvn_3-15 scene=use use=tvn decor=3-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvw_5-15 scene=use use=tvw decor=5-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-3 scene=use use=tvs decor=2-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-4 scene=use use=tvs decor=2-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-5 scene=use use=tvs decor=2-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-7 scene=use use=tvs decor=2-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-8 scene=use use=tvs decor=2-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-9 scene=use use=tvs decor=2-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-10 scene=use use=tvs decor=2-10 cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-11 scene=use use=tvs decor=2-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-12 scene=use use=tvs decor=2-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-13 scene=use use=tvs decor=2-13 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_2-14 scene=use use=tvs decor=2-14 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-3 scene=use use=tvs decor=3-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-4 scene=use use=tvs decor=3-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-5 scene=use use=tvs decor=3-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-8 scene=use use=tvs decor=3-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-9 scene=use use=tvs decor=3-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-11 scene=use use=tvs decor=3-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_3-12 scene=use use=tvs decor=3-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-5 scene=use use=tvs decor=5-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-6 scene=use use=tvs decor=5-6 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-8 scene=use use=tvs decor=5-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-9 scene=use use=tvs decor=5-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-10 scene=use use=tvs decor=5-10 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-11 scene=use use=tvs decor=5-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-12 scene=use use=tvs decor=5-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvs_5-15 scene=use use=tvs decor=5-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-3 scene=use use=tvm decor=2-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-4 scene=use use=tvm decor=2-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-5 scene=use use=tvm decor=2-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-7 scene=use use=tvm decor=2-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-8 scene=use use=tvm decor=2-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-9 scene=use use=tvm decor=2-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-10 scene=use use=tvm decor=2-10 cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-11 scene=use use=tvm decor=2-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-12 scene=use use=tvm decor=2-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-13 scene=use use=tvm decor=2-13 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_2-14 scene=use use=tvm decor=2-14 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-3 scene=use use=tvm decor=3-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-4 scene=use use=tvm decor=3-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-5 scene=use use=tvm decor=3-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-8 scene=use use=tvm decor=3-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-9 scene=use use=tvm decor=3-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-11 scene=use use=tvm decor=3-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_3-15 scene=use use=tvm decor=3-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-5 scene=use use=tvm decor=5-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-6 scene=use use=tvm decor=5-6 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-8 scene=use use=tvm decor=5-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-9 scene=use use=tvm decor=5-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-11 scene=use use=tvm decor=5-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-12 scene=use use=tvm decor=5-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
+g_tvm_5-15 scene=use use=tvm decor=5-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_2-3 scene=use use=tvn decor=2-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_2-4 scene=use use=tvn decor=2-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_2-5 scene=use use=tvn decor=2-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
@@ -14,12 +76,9 @@ g_tvn_2-14 scene=use use=tvn decor=2-14 tex=strip cabcol=C9B8A0 view=Khronos_PBR
 g_tvn_3-3 scene=use use=tvn decor=3-3 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_3-4 scene=use use=tvn decor=3-4 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_3-5 scene=use use=tvn decor=3-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
-g_tvn_3-7 scene=use use=tvn decor=3-7 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_3-8 scene=use use=tvn decor=3-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
-g_tvn_3-9 scene=use use=tvn decor=3-9 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_3-11 scene=use use=tvn decor=3-11 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_3-12 scene=use use=tvn decor=3-12 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
-g_tvn_3-15 scene=use use=tvn decor=3-15 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_5-5 scene=use use=tvn decor=5-5 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_5-6 scene=use use=tvn decor=5-6 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
 g_tvn_5-8 scene=use use=tvn decor=5-8 tex=strip cabcol=C9B8A0 view=Khronos_PBR_Neutral look=None res=1350x900 ev=-0.9 calfile=cal_photo.json samples=120 noise=0.05
