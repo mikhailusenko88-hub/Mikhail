@@ -16,48 +16,29 @@
  "dur": 489.82,
  "lines": 116,
  "done": 116,
- "clear_avg": 88.2,
+ "clear_avg": 92.9,
  "low": [
-  0,
-  7,
   8,
-  16,
   24,
-  31,
-  32,
   35,
-  43,
-  61,
-  78,
   79,
-  87,
-  91,
   95,
-  96,
   99,
   100,
   121,
-  123,
   126,
-  130,
-  156,
   158,
   169,
-  175,
-  186,
-  199
+  175
  ],
  "stretched": [],
  "over": [],
- "minutes": 171.2,
+ "minutes": 48.2,
  "syl_ru": 4.6,
  "syl": 5.1,
- "len_ratio": 0.9,
+ "len_ratio": 0.89,
  "fast": [
-  78,
-  123,
-  124,
-  148
+  78
  ],
  "rows": [
   {
@@ -65,20 +46,21 @@
    "name": "Рон",
    "t": 1.45,
    "ru": "Ура, снег! Бегу-бегу!",
-   "text": "Que legal, neve! Vou correr!",
+   "text": "Oba, neve! Eu vou correr!",
    "src": "kokoro:pf_dora",
-   "heard": "Que legal, né, vivo ocorrers?",
-   "clear": 40.0,
-   "extra": 3,
+   "heard": "Soba, Neve, eu vou correr.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.97,
+   "sec": 1.94,
    "window": 2.62,
    "ru_sec": 2.05,
    "syl_ru": 3.4,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48013039093"
   },
   {
    "i": 2,
@@ -86,24 +68,21 @@
    "t": 5.104,
    "ru": "Ой! Обо что я споткнулся? Тут только снег!",
    "text": "Ai! Em que eu tropecei? Só tem neve!",
-   "takes": [
-    3.97,
-    3.81
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.97,
-   "heard": "A em que eu tropecei só tem neve.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 4.1,
+   "heard": "Aí em que eu tropecei só tem neve.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.38,
+   "sec": 2.18,
    "window": 3.59,
    "ru_sec": 3.37,
    "syl_ru": 3.6,
-   "syl": 4.6
+   "syl": 5.1,
+   "pick": "r48013039093"
   },
   {
    "i": 4,
@@ -116,34 +95,41 @@
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.26,
+   "sec": 2.09,
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.8,
-   "syl": 4.0
+   "syl": 4.3,
+   "pick": "r47774130528"
   },
   {
    "i": 7,
    "name": "Рон",
    "t": 14.452,
    "ru": "Филя? Я тебя совсем не видел! Вижу только морковку!",
-   "text": "Filya? Nem te vi! Só vi a cenoura!",
+   "text": "Filya? Nem te vi! Vi só a cenoura!",
+   "takes": [
+    3.61,
+    3.94
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Filha nem te vi sobe a cenoura.",
-   "clear": 62.5,
-   "extra": 2,
+   "mos": 3.94,
+   "heard": "Filha, nem te vi, vi só a cenoura.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.06,
+   "sec": 2.37,
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 4.2,
-   "syl": 5.3
+   "syl": 4.6,
+   "pick": "r48013039093"
   },
   {
    "i": 8,
@@ -156,14 +142,15 @@
    "clear": 75.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.95,
+   "sec": 2.75,
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 5.8,
+   "pick": "r47774130528"
   },
   {
    "i": 9,
@@ -172,12 +159,12 @@
    "ru": "А вы как думаете, ребята? Почему?",
    "text": "O que vocês acham? Por quê?",
    "takes": [
-    2.62,
-    3.11
+    2.4,
+    2.57
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.11,
+   "mos": 2.57,
    "heard": "O que vocês acham por que?",
    "clear": 100.0,
    "extra": 0,
@@ -185,11 +172,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.15,
+   "sec": 2.14,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47774130528"
   },
   {
    "i": 10,
@@ -198,11 +186,11 @@
    "ru": "Я знаю! Филя — волшебник! Он умеет становиться невидимкой!",
    "text": "Já sei! O Filya é mágico! Ele fica invisível!",
    "takes": [
-    3.41,
-    3.75
+    3.39,
+    3.17
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.75,
+   "mos": 3.39,
    "heard": "Já sei, o filho é mágico, ele fica invisível.",
    "clear": 88.9,
    "extra": 1,
@@ -210,11 +198,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.94,
+   "sec": 3.02,
    "window": 4.61,
    "ru_sec": 4.39,
    "syl_ru": 4.1,
-   "syl": 5.8
+   "syl": 5.6,
+   "pick": "r47774130528"
   },
   {
    "i": 11,
@@ -222,12 +211,8 @@
    "t": 29.296,
    "ru": "А может, Филя прячется? Зарывается в снег, как в одеяло!",
    "text": "Ou ele se esconde? Entra na neve, como num cobertor!",
-   "takes": [
-    3.93,
-    4.06
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.06,
+   "mos": 4.05,
    "heard": "ou ele se esconde, entra na neve como num cobertor.",
    "clear": 100.0,
    "extra": 0,
@@ -235,11 +220,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.93,
+   "sec": 2.92,
    "window": 4.9,
    "ru_sec": 4.68,
    "syl_ru": 3.6,
-   "syl": 6.1
+   "syl": 6.2,
+   "pick": "r47774130528"
   },
   {
    "i": 12,
@@ -247,13 +233,9 @@
    "t": 34.278,
    "ru": "А может, снег такой яркий, что глаза́ слепит?",
    "text": "Ou a neve brilha tanto que cega?",
-   "takes": [
-    4.03,
-    4.13
-   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.13,
+   "mos": 4.14,
    "heard": "ou a neve brilha tanto que cega.",
    "clear": 100.0,
    "extra": 0,
@@ -265,7 +247,8 @@
    "window": 2.96,
    "ru_sec": 2.75,
    "syl_ru": 4.7,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 13,
@@ -274,7 +257,7 @@
    "ru": "Три догадки! Проверим каждую. Сначала невидимка. Пойдёмте до́мой!",
    "text": "Três palpites! Primeiro, o invisível. Vamos pra casa!",
    "src": "kokoro:pf_dora",
-   "mos": 2.43,
+   "mos": 2.46,
    "heard": "Três palpites, primeiro invisível, vamos pra casa.",
    "clear": 87.5,
    "extra": 0,
@@ -282,11 +265,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.86,
+   "sec": 3.74,
    "window": 8.59,
    "ru_sec": 3.97,
    "syl_ru": 5.3,
-   "syl": 4.4
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 14,
@@ -298,15 +282,16 @@
    "heard": "Ai, o filho eu vejo ele.",
    "clear": 83.3,
    "extra": 1,
-   "shift": 0.0,
+   "shift": 1.9,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.76,
+   "sec": 1.78,
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 3.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 15,
@@ -315,11 +300,11 @@
    "ru": "И я вижу! Белый зайчик на коричневом полу!",
    "text": "Eu também! Lebre branca no chão marrom!",
    "takes": [
-    3.94,
-    3.88
+    3.87,
+    3.9
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.94,
+   "mos": 3.9,
    "heard": "Eu também, Lebre Branca no Chão Marrons.",
    "clear": 85.7,
    "extra": 1,
@@ -327,11 +312,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.42,
+   "sec": 2.43,
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 16,
@@ -340,18 +326,20 @@
    "ru": "Значит, Филя не невидимка. До́ма его ви́дно!",
    "text": "Filya não é invisível. Em casa, dá pra ver!",
    "src": "kokoro:pf_dora",
-   "heard": "Filha não é invisível em caso da pra ver.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 2.66,
+   "heard": "Filha não é invisível em casa dá pra ver.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.83,
+   "sec": 2.82,
    "window": 2.97,
    "ru_sec": 2.75,
    "syl_ru": 5.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 17,
@@ -360,7 +348,7 @@
    "ru": "Эх! А я хотел, чтобы он был волшебником!",
    "text": "Ah! Queria que fosse mágico!",
    "src": "kokoro:pf_dora",
-   "mos": 4.06,
+   "mos": 4.22,
    "heard": "Ah, queria que fosse mágico.",
    "clear": 100.0,
    "extra": 0,
@@ -372,7 +360,8 @@
    "window": 3.04,
    "ru_sec": 2.82,
    "syl_ru": 4.6,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47774130528"
   },
   {
    "i": 22,
@@ -380,8 +369,12 @@
    "t": 61.134,
    "ru": "Я не волшебник! Я просто зайчик!",
    "text": "Não sou mago! Sou só uma lebre!",
+   "takes": [
+    3.57,
+    3.57
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.5,
+   "mos": 3.57,
    "heard": "Não sou mago, sou só uma lebre.",
    "clear": 100.0,
    "extra": 0,
@@ -393,7 +386,8 @@
    "window": 2.44,
    "ru_sec": 2.22,
    "syl_ru": 4.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47774130528"
   },
   {
    "i": 23,
@@ -410,11 +404,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.4,
+   "sec": 2.38,
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 3.8,
-   "syl": 5.8
+   "syl": 5.9,
+   "pick": "r47774130528"
   },
   {
    "i": 24,
@@ -423,18 +418,19 @@
    "ru": "Проверим! Идём на улицу. Топа, ты тоже спрячься. Как Филя!",
    "text": "Vamos lá fora! Topa, se esconde como o Filya!",
    "src": "kokoro:pf_dora",
-   "heard": "Vamos lá fora? Topa, se esconde como filha.",
+   "heard": "Vamos lá fora, Topa se esconde como filha.",
    "clear": 77.8,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.2,
+   "sec": 3.18,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 25,
@@ -443,11 +439,11 @@
    "ru": "Я умею прятаться! Вот увидите!",
    "text": "Eu sei me esconder! Vocês vão ver!",
    "takes": [
-    3.91,
-    3.9
+    3.98,
+    4.05
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.91,
+   "mos": 4.05,
    "heard": "Eu sei me esconder, vocês vão ver.",
    "clear": 100.0,
    "extra": 0,
@@ -455,11 +451,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.05,
+   "sec": 2.16,
    "window": 4.26,
    "ru_sec": 2.04,
    "syl_ru": 5.4,
-   "syl": 4.9
+   "syl": 4.6,
+   "pick": "r47774130528"
   },
   {
    "i": 26,
@@ -468,7 +465,7 @@
    "ru": "Я спрятался! Меня не ви́дно!",
    "text": "Me escondi! Ninguém me vê!",
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
+   "mos": 4.13,
    "heard": "Me escondi, ninguém me vê.",
    "clear": 100.0,
    "extra": 0,
@@ -476,11 +473,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.72,
+   "sec": 1.57,
    "window": 1.92,
    "ru_sec": 1.7,
    "syl_ru": 5.3,
-   "syl": 4.6
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 28,
@@ -489,23 +487,24 @@
    "ru": "Ви́дно, Топа! Ты коричневый, а снег белый!",
    "text": "Te vejo, Topa! Marrom na neve branca!",
    "takes": [
-    3.27,
-    3.95
+    3.77,
+    3.59
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.95,
+   "mos": 3.77,
    "heard": "Te vejo topa marrom na neve branca.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.75,
+   "sec": 2.32,
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 4.1,
-   "syl": 4.4
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 31,
@@ -513,19 +512,25 @@
    "t": 83.694,
    "ru": "А Филя в снег не зарывается. Он сидит сверху.",
    "text": "O Filya não entra na neve. Senta em cima.",
+   "takes": [
+    2.6,
+    2.42
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "O filho não entra na neve, sente em cima.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 2.6,
+   "heard": "O filho não entra na neve, senta em cima.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.71,
+   "sec": 3.11,
    "window": 3.53,
    "ru_sec": 2.71,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 32,
@@ -534,18 +539,20 @@
    "ru": "Опять пропал! Сидит прямо тут, а его не ви́дно!",
    "text": "Sumiu de novo! Tá bem aqui, e ninguém vê!",
    "src": "kokoro:pf_dora",
-   "heard": "Sumiu de novo? Está bem aqui, ninguém vê.",
-   "clear": 77.8,
-   "extra": 1,
+   "mos": 3.92,
+   "heard": "Sumiu de novo? Tá bem aqui ninguém vê.",
+   "clear": 88.9,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.44,
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 4.4,
-   "syl": 5.0
+   "syl": 5.3,
+   "pick": "r47774130528"
   },
   {
    "i": 33,
@@ -553,13 +560,9 @@
    "t": 91.004,
    "ru": "Значит, Филя не прячется под снегом. Его и сверху не ви́дно.",
    "text": "Ele não se esconde na neve. E em cima, nem se vê.",
-   "takes": [
-    2.37,
-    2.51
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.51,
-   "heard": "Ele não se esconde na neve e em cima nem se vê.",
+   "mos": 2.66,
+   "heard": "Ele não se esconde na neve e em cima, nem se vê.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -570,7 +573,8 @@
    "window": 3.74,
    "ru_sec": 3.52,
    "syl_ru": 5.4,
-   "syl": 5.1
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 34,
@@ -579,7 +583,7 @@
    "ru": "Теперь моя догадка. Снег яркий, глаза́ слепит!",
    "text": "Meu palpite: a neve brilha e cega!",
    "src": "kokoro:pf_dora",
-   "mos": 4.3,
+   "mos": 4.29,
    "heard": "Meu palpite, a neve brilha e cega.",
    "clear": 100.0,
    "extra": 0,
@@ -587,31 +591,33 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.24,
+   "sec": 2.44,
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.0,
-   "syl": 5.4
+   "syl": 4.9,
+   "pick": "r47774130528"
   },
   {
    "i": 35,
    "name": "Пик",
    "t": 98.336,
    "ru": "Проверим. Рон, встань на снег рядом с Филей.",
-   "text": "Vamos ver! Ron, fica perto do Filya.",
+   "text": "Vamos ver! Ron, fique ao lado do Filya.",
    "src": "kokoro:pf_dora",
-   "heard": "Vamos ver como fica perto do filho.",
-   "clear": 71.4,
+   "heard": "Vamos ver, Home, fique ao lado do filho.",
+   "clear": 75.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.04,
+   "sec": 2.6,
    "window": 3.1,
    "ru_sec": 2.58,
    "syl_ru": 4.3,
-   "syl": 3.6
+   "syl": 4.6,
+   "pick": "r47774130528"
   },
   {
    "i": 36,
@@ -619,9 +625,13 @@
    "t": 101.519,
    "ru": "Вот я! Меня ви́дно?",
    "text": "Tô aqui! Dá pra me ver?",
+   "takes": [
+    3.47,
+    3.55
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.4,
+   "mos": 3.55,
    "heard": "Tô aqui, dá pra me ver.",
    "clear": 100.0,
    "extra": 0,
@@ -633,7 +643,8 @@
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 3.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47774130528"
   },
   {
    "i": 37,
@@ -641,20 +652,25 @@
    "t": 103.509,
    "ru": "Ви́дно! Серый щенок, белая кепка и красный ошейник!",
    "text": "Sim! Cachorro cinza, boné branco, coleira vermelha!",
+   "takes": [
+    3.73,
+    3.75
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
+   "mos": 3.75,
    "heard": "Sim, cachorro cinza, boné branco, coleira vermelha.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.01,
+   "sec": 3.07,
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 4.5,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 38,
@@ -663,11 +679,11 @@
    "ru": "Снег такой же яркий. А Рона ви́дно! И Топу ви́дно. И меня ви́дно!",
    "text": "A neve brilha igual, mas o Ron aparece! E o Topa, e eu!",
    "takes": [
-    2.51,
-    2.48
+    2.47,
+    2.39
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.51,
+   "mos": 2.47,
    "heard": "A neve brilha igual, mas o ron aparece e o topa e eu.",
    "clear": 100.0,
    "extra": 0,
@@ -675,11 +691,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.74,
+   "sec": 3.81,
    "window": 4.15,
    "ru_sec": 3.93,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 39,
@@ -688,18 +705,19 @@
    "ru": "Значит, дело не в ярком снеге.",
    "text": "Não é culpa da neve.",
    "src": "kokoro:pf_dora",
-   "heard": "Não é culpa da Neves.",
+   "heard": "Não é culpa da Neves!",
    "clear": 80.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.82,
+   "sec": 1.81,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r47774130528"
   },
   {
    "i": 40,
@@ -708,23 +726,24 @@
    "ru": "А я тоже хочу быть невидимкой! Покатаюсь в снегу и стану белым!",
    "text": "Quero ser invisível! Vou rolar na neve e ficar branco!",
    "takes": [
-    3.57,
-    3.66
+    3.34,
+    3.69
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.66,
+   "mos": 3.69,
    "heard": "Quero ser invisível, vou rolar na neve e ficar branco.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.29,
+   "sec": 3.31,
    "window": 7.2,
    "ru_sec": 4.17,
    "syl_ru": 5.0,
-   "syl": 5.5
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 41,
@@ -738,34 +757,41 @@
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.0,
+   "sec": 1.94,
    "window": 2.42,
    "ru_sec": 2.2,
    "syl_ru": 4.5,
-   "syl": 3.5
+   "syl": 3.6,
+   "pick": "r47774130528"
   },
   {
    "i": 43,
    "name": "Филя",
    "t": 124.372,
    "ru": "Ви́дно, Рон! Кепку ви́дно! И ошейник красный!",
-   "text": "Te vejo, Ron! Boné e coleira vermelha!",
+   "text": "Te vejo, Ron! O boné e a coleira vermelha!",
+   "takes": [
+    3.74,
+    3.62
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Te vejo, hom, boneia e coleira vermelha.",
-   "clear": 71.4,
-   "extra": 2,
+   "mos": 3.74,
+   "heard": "Te vejo, hon, o boné e a coleira vermelha.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.42,
+   "sec": 2.8,
    "window": 3.4,
    "ru_sec": 3.18,
    "syl_ru": 4.1,
-   "syl": 5.4
+   "syl": 5.3,
+   "pick": "r47774130528"
   },
   {
    "i": 49,
@@ -774,18 +800,19 @@
    "ru": "Я понял! Филя белый, и снег белый! Поэтому его не ви́дно!",
    "text": "Entendi! Filya é branco, a neve também! Por isso não se vê!",
    "src": "kokoro:pf_dora",
-   "heard": "Entendi, filha branco, a neve também, por isso não se vê.",
+   "heard": "Entendi filha branco a neve também, por isso não se vê.",
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.55,
+   "sec": 3.64,
    "window": 4.48,
    "ru_sec": 4.26,
    "syl_ru": 4.5,
-   "syl": 5.4
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 50,
@@ -794,23 +821,24 @@
    "ru": "Верно, Барсик! Белое на белом не ви́дно. Это называется маскировка.",
    "text": "Isso, Barsik! Branco no branco some. Se chama camuflagem.",
    "takes": [
-    2.21,
-    2.3
+    1.87,
+    2.06
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.3,
-   "heard": "Isso, Barsic, branco no branco some, se chama camuflagem.",
+   "mos": 2.06,
+   "heard": "Isso, Bacique! Branco no branco, some, se chama camuflagem.",
    "clear": 88.9,
    "extra": 1,
-   "shift": 0.0,
+   "shift": 2.6,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.81,
+   "sec": 3.8,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.8,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47774130528"
   },
   {
    "i": 51,
@@ -820,7 +848,7 @@
    "text": "Camuflagem? Tipo fantasia?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.35,
+   "mos": 4.31,
    "heard": "Camuflagem tipo fantasia.",
    "clear": 100.0,
    "extra": 0,
@@ -828,11 +856,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.05,
+   "sec": 2.06,
    "window": 2.82,
    "ru_sec": 2.6,
    "syl_ru": 4.2,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47774130528"
   },
   {
    "i": 52,
@@ -841,23 +870,24 @@
    "ru": "Почти! Маскировка — это когда прячешься цветом. Ты такого же цвета, как всё вокруг.",
    "text": "Quase! É se esconder com a cor. Da mesma cor de tudo em volta.",
    "takes": [
-    2.92,
-    2.89
+    3.0,
+    3.06
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.92,
-   "heard": "quase é se esconder com a cor, da mesma cor de tudo em volta.",
+   "mos": 3.06,
+   "heard": "Quase é se esconder com a cor, da mesma cor de tudo em volta.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": 1.5,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.4,
+   "sec": 4.42,
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 53,
@@ -866,11 +896,11 @@
    "ru": "Значит, я прячусь цветом! Как ниндзя!",
    "text": "Me escondo com a cor! Tipo ninja!",
    "takes": [
-    3.48,
-    3.73
+    3.74,
+    3.69
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.73,
+   "mos": 3.74,
    "heard": "Me escondo com a cor tipo ninja.",
    "clear": 100.0,
    "extra": 0,
@@ -878,11 +908,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.3,
+   "sec": 2.23,
    "window": 2.75,
    "ru_sec": 2.53,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.9,
+   "pick": "r47774130528"
   },
   {
    "i": 59,
@@ -891,12 +922,12 @@
    "ru": "А Филя всегда белый? И летом тоже?",
    "text": "Filya é sempre branco? E no verão?",
    "takes": [
-    3.75,
-    3.65
+    3.96,
+    3.59
    ],
    "qrise": 3.0,
    "src": "kokoro:pm_alex",
-   "mos": 3.75,
+   "mos": 3.96,
    "heard": "Filha é sempre branco e no verão.",
    "clear": 85.7,
    "extra": 1,
@@ -908,48 +939,55 @@
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 4.0,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 60,
    "name": "Пик",
    "t": 154.57,
    "ru": "А вот и нет! Пойдёмте, я нарисую.",
-   "text": "Que nada! Venham, vou desenhar.",
+   "text": "Nada disso! Venham, eu desenho.",
+   "takes": [
+    2.48,
+    2.6
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.49,
-   "heard": "Que nada, venham vou desenhar.",
+   "mos": 2.6,
+   "heard": "Nada disso, venham eu desenho.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.02,
+   "sec": 2.44,
    "window": 6.43,
    "ru_sec": 2.01,
    "syl_ru": 5.5,
-   "syl": 4.5
+   "syl": 4.1,
+   "pick": "r48013039093"
   },
   {
    "i": 61,
    "name": "Пик",
    "t": 161.081,
    "ru": "Смотри́те! Каждая шерстинка у Фили белая. А внутри шерстинки воздух. Поэтому шубка ещё и тёплая!",
-   "text": "Olhem! Cada pelinho é branco, e dentro dele tem ar. Por isso o casaco é quentinho!",
+   "text": "Olhem! Cada pelinho é branco, e dentro dele tem ar. Por isso o pelo é quentinho!",
    "src": "kokoro:pf_dora",
-   "heard": "Olhem cada pelinho é branco e dentro dele tem ar, por isso casar com a quentinho.",
+   "heard": "Olhem cada pelinho é branco e dentro dele tem ar, por isso pelo aquentinho.",
    "clear": 81.2,
-   "extra": 3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.21,
+   "sec": 4.91,
    "window": 6.11,
    "ru_sec": 5.89,
    "syl_ru": 5.3,
-   "syl": 5.4
+   "syl": 5.5,
+   "pick": "r48013039093"
   },
   {
    "i": 62,
@@ -958,7 +996,7 @@
    "ru": "Моя шубка и прячет, и гре́ет!",
    "text": "Meu casaco esconde e esquenta!",
    "src": "kokoro:pf_dora",
-   "mos": 4.23,
+   "mos": 4.24,
    "heard": "Meu casaco esconde e esquenta.",
    "clear": 100.0,
    "extra": 0,
@@ -966,11 +1004,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.0,
+   "sec": 1.98,
    "window": 2.48,
    "ru_sec": 2.25,
    "syl_ru": 4.0,
-   "syl": 5.5
+   "syl": 5.6,
+   "pick": "r47774130528"
   },
   {
    "i": 63,
@@ -978,20 +1017,25 @@
    "t": 169.829,
    "ru": "А моя шубка только гре́ет. И то не очень!",
    "text": "O meu pelo só esquenta. E nem tanto!",
+   "takes": [
+    4.16,
+    3.37
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
-   "heard": "O meu pelo só esquenta e nem tanto.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 4.16,
+   "heard": "o meu pelo só esquentar e nem tanto.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.2,
+   "sec": 2.44,
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 4.5,
-   "syl": 5.5
+   "syl": 4.9,
+   "pick": "r47774130528"
   },
   {
    "i": 67,
@@ -1000,23 +1044,24 @@
    "ru": "Нарисую зайчика летом и зимой.",
    "text": "A lebre no verão e no inverno.",
    "takes": [
-    2.31,
-    2.22
+    2.22,
+    2.51
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.31,
-   "heard": "A Lebre no verão e no inverno.",
+   "mos": 2.51,
+   "heard": "A Lebre no Verão e no Inverno.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
-   "speed": 0.88,
+   "shift": 0.0,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.97,
+   "sec": 2.21,
    "window": 3.46,
    "ru_sec": 1.88,
    "syl_ru": 5.8,
-   "syl": 5.6
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 68,
@@ -1025,23 +1070,24 @@
    "ru": "Вот летом. Заяц серый, как земля и сухая травка. Летом его тоже трудно заметить!",
    "text": "No verão, ela é cinza, como a terra e o capim seco. Difícil de ver!",
    "takes": [
-    2.18,
-    2.85
+    2.48,
+    2.46
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.85,
-   "heard": "No virão ela é cinza como a terra e o capim seco, difícil de ver.",
-   "clear": 93.3,
-   "extra": 1,
+   "mos": 2.48,
+   "heard": "No verão ela é cinza como a terra e o capim seco. Difícil de ver.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.83,
+   "sec": 4.82,
    "window": 5.3,
    "ru_sec": 5.08,
    "syl_ru": 4.9,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 69,
@@ -1050,12 +1096,12 @@
    "ru": "А осенью у зайца растёт новая шубка. Белая-белая! Тёплая и пушистая.",
    "text": "No outono, a lebre ganha um casaco novo. Branquinho! Quente e fofinho.",
    "takes": [
-    2.25,
-    2.06
+    2.0,
+    1.97
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.25,
-   "heard": "No outono, a Lebre ganha um casaco novo, brantinho, quente e fofinho.",
+   "mos": 2.0,
+   "heard": "No outono a Lebre ganha um casaco novo. Brantinho, quente e fofinho.",
    "clear": 91.7,
    "extra": 1,
    "shift": 0.0,
@@ -1066,7 +1112,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 70,
@@ -1075,12 +1122,12 @@
    "ru": "Значит, у меня две шубки? Летняя и зимняя?",
    "text": "Tenho dois casacos? De verão e de inverno?",
    "takes": [
-    3.29,
-    3.13
+    3.45,
+    3.28
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.29,
+   "mos": 3.45,
    "heard": "Tenho dois casacos de verão e de inverno.",
    "clear": 100.0,
    "extra": 0,
@@ -1088,11 +1135,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.56,
    "window": 3.7,
    "ru_sec": 3.48,
    "syl_ru": 3.7,
-   "syl": 5.4
+   "syl": 5.5,
+   "pick": "r47774130528"
   },
   {
    "i": 71,
@@ -1101,11 +1149,11 @@
    "ru": "Да! Весной белая шерсть выпадает, и растёт серая. А осенью снова белая.",
    "text": "Sim! Na primavera, ela fica cinza. No outono, branca de novo.",
    "takes": [
-    2.49,
-    2.43
+    2.35,
+    2.39
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.49,
+   "mos": 2.39,
    "heard": "Sim, na primavera ela fica cinza, no outono branca de novo.",
    "clear": 100.0,
    "extra": 0,
@@ -1117,7 +1165,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47774130528"
   },
   {
    "i": 72,
@@ -1125,12 +1174,8 @@
    "t": 200.837,
    "ru": "Как у меня! Летом кепка, а зимой… тоже кепка!",
    "text": "Igual eu! Verão, boné. Inverno… também boné!",
-   "takes": [
-    3.24,
-    2.89
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.24,
+   "mos": 3.01,
    "heard": "De igual eu verão boné, inverno também boné.",
    "clear": 100.0,
    "extra": 1,
@@ -1138,11 +1183,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.57,
+   "sec": 2.64,
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 3.9,
-   "syl": 5.4
+   "syl": 5.3,
+   "pick": "r47774130528"
   },
   {
    "i": 76,
@@ -1151,19 +1197,20 @@
    "ru": "А зачем зайчику прятаться?",
    "text": "E por que a lebre se esconde?",
    "src": "kokoro:pf_dora",
-   "mos": 4.08,
-   "heard": "E por que a Lebre se esconde?",
+   "mos": 4.39,
+   "heard": "E por que a lebre se esconde?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 1.75,
+   "speed": 0.92,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 1.87,
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 5.5,
-   "syl": 5.7
+   "syl": 5.4,
+   "pick": "r48013039093"
   },
   {
    "i": 77,
@@ -1172,43 +1219,46 @@
    "ru": "В лесу живёт хитрая лиса. Она хочет поймать зайчика. А ещё волк и сова.",
    "text": "Na floresta, a raposa quer pegar a lebre. E o lobo, e a coruja!",
    "takes": [
-    2.24,
-    2.19
+    2.42,
+    1.88
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.24,
-   "heard": "Na floresta, a raposa quer pegar a Lebre e o lubo e a coruja.",
-   "clear": 92.9,
+   "mos": 2.42,
+   "heard": "Na floresta, Raposa quer pegar a lembre e o Lobo e a coruja.",
+   "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.2,
+   "sec": 4.65,
    "window": 4.72,
    "ru_sec": 4.5,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 4.9,
+   "pick": "r48013039093"
   },
   {
    "i": 78,
    "name": "Топа",
    "t": 213.758,
    "ru": "Ой! Лиса!",
-   "text": "Ai, uma raposa!",
+   "text": "Ai! Raposa!",
    "src": "kokoro:pm_alex",
-   "heard": "Aí uma reposa.",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 4.09,
+   "heard": "Ai Raposa!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.449,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.86,
+   "sec": 0.76,
    "window": 1.32,
    "ru_sec": 0.73,
    "syl_ru": 4.1,
-   "syl": 7.0
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 79,
@@ -1217,18 +1267,19 @@
    "ru": "Не бойся, Топа. Лиса бежит по снегу и смотрит туда-сюда. А белого зайчика не замечает! И бежит мимо.",
    "text": "Calma, Topa. A raposa olha pra todo lado. Mas não vê a lebre branca! E passa direto.",
    "src": "kokoro:pf_dora",
-   "heard": "Calma e topa, a rapusa olha para todo lado, mas não via leve branca e passa direto.",
-   "clear": 70.6,
-   "extra": 5,
+   "heard": "Calma, topa, arruza a olha pra todo lado, mas não via leve branca e passa direto.",
+   "clear": 76.5,
+   "extra": 3,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.6,
+   "sec": 5.61,
    "window": 6.44,
    "ru_sec": 6.22,
    "syl_ru": 5.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48013039093"
   },
   {
    "i": 80,
@@ -1237,23 +1288,24 @@
    "ru": "Ура! Белая шубка меня спасает!",
    "text": "Que bom! Meu casaco branco me salva!",
    "takes": [
-    3.98,
-    3.66
+    3.56,
+    3.7
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.98,
-   "heard": "Que bom, meu casaco branco me salva.",
+   "mos": 3.7,
+   "heard": "Que bom, meu casaco branco me salva!",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 1.112,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.14,
+   "sec": 1.97,
    "window": 2.31,
    "ru_sec": 2.08,
    "syl_ru": 4.8,
-   "syl": 5.1
+   "syl": 5.6,
+   "pick": "r47774130528"
   },
   {
    "i": 81,
@@ -1262,44 +1314,51 @@
    "ru": "А давайте проверим! Я буду лисой! А Филя пусть прячется!",
    "text": "Vamos testar! Eu sou a raposa! E o Filya se esconde!",
    "takes": [
-    4.05,
-    4.05
+    4.29,
+    4.21
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.05,
-   "heard": "Vamos testar? Eu sou a raposa e o filho se esconde.",
+   "mos": 4.29,
+   "heard": "Vamos testar, eu sou a raposa e o filho se esconde.",
    "clear": 90.9,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.09,
+   "sec": 3.1,
    "window": 4.32,
    "ru_sec": 4.1,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r47774130528"
   },
   {
    "i": 87,
    "name": "Рон",
    "t": 232.975,
    "ru": "Р-р-р! Я хитрая лиса! Где тут зайчик?",
-   "text": "Grrr! Sou raposa esperta! Cadê a lebre?",
+   "text": "Sou a raposa esperta! Cadê a lebre?",
+   "takes": [
+    3.49,
+    3.51
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "GRR, sou raposa esperta, cadeia lebre.",
-   "clear": 57.1,
-   "extra": 2,
-   "shift": 0.0,
+   "mos": 3.51,
+   "heard": "Sou a raposa esperta, cadê a Lebre?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.8,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.25,
+   "sec": 2.42,
    "window": 6.47,
    "ru_sec": 3.85,
    "syl_ru": 2.3,
-   "syl": 3.7
+   "syl": 5.4,
+   "pick": "r48013039093"
   },
   {
    "i": 88,
@@ -1308,23 +1367,24 @@
    "ru": "Снег… Снег… Сугроб… Нет зайчика!",
    "text": "Neve, neve… E nada de lebre!",
    "takes": [
-    4.09,
-    4.1
+    3.65,
+    3.64
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.1,
-   "heard": "Neve's Neve e nada de Lebre.",
+   "mos": 3.65,
+   "heard": "Neve, neve e nada de lebre.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.39,
+   "sec": 2.43,
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 2.1,
-   "syl": 4.2
+   "syl": 4.1,
+   "pick": "r48013039093"
   },
   {
    "i": 91,
@@ -1333,18 +1393,19 @@
    "ru": "А я буду совой! Угу-угу! Сова смотрит сверху. Ей всё ви́дно!",
    "text": "Eu sou a coruja! Uhu, uhu! Olho de cima. Vejo tudo!",
    "src": "kokoro:pm_alex",
-   "heard": "Eu sou a Coruja, o óleo de cima, vejo tudo.",
-   "clear": 72.7,
-   "extra": 2,
+   "heard": "Eu sou a Coruja, o Olho de cima, vejo tudo.",
+   "clear": 81.8,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.19,
+   "sec": 3.18,
    "window": 7.52,
    "ru_sec": 4.9,
    "syl_ru": 4.1,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47774130528"
   },
   {
    "i": 92,
@@ -1354,22 +1415,23 @@
    "text": "Uhu… De cima, só neve. Nada de lebre!",
    "takes": [
     4.31,
-    4.35
+    4.3
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.35,
-   "heard": "O de cima só neve nada de lebre.",
+   "mos": 4.31,
+   "heard": "U de cima, só neve nada de lebre.",
    "clear": 87.5,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.83,
+   "sec": 2.4,
    "window": 4.97,
    "ru_sec": 4.75,
    "syl_ru": 2.7,
-   "syl": 4.6
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 95,
@@ -1378,38 +1440,45 @@
    "ru": "Видите? Филя сидит тихо-тихо и не шевелится. Поэтому его не ви́дно.",
    "text": "Viram? O Filya fica quietinho e não se mexe. Por isso não dá pra ver.",
    "src": "kokoro:pf_dora",
-   "heard": "Virão, o filho fica quietinho e não se mexe. Por isso não dá pra ver.",
+   "heard": "Virão o filha fica quietinho e não se mexe. Por isso não dá pra ver.",
    "clear": 86.7,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.59,
+   "sec": 4.6,
    "window": 6.23,
    "ru_sec": 5.11,
    "syl_ru": 4.9,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47774130528"
   },
   {
    "i": 96,
    "name": "Рон",
    "t": 266.51,
    "ru": "Ага! Что-то прыгнуло! Вижу зайчика!",
-   "text": "Ahá! Algo pulou! Vi a lebre!",
+   "text": "Opa, algo pulou! Vejo a lebre!",
+   "takes": [
+    2.79,
+    2.87
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Tarra algo pulou via Lebre's.",
-   "clear": 50.0,
-   "extra": 3,
+   "mos": 2.87,
+   "heard": "Opa! Algo pulou! Vejo a Lebre.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.11,
+   "sec": 1.92,
    "window": 3.27,
    "ru_sec": 3.05,
    "syl_ru": 3.9,
-   "syl": 4.7
+   "syl": 5.7,
+   "pick": "r48013039093"
   },
   {
    "i": 97,
@@ -1418,23 +1487,24 @@
    "ru": "Вот! Пока заяц сидит тихо, его не ви́дно. А когда прыгает, ви́дно.",
    "text": "Isso! Lebre parada não se vê. Mas se pula, se vê.",
    "takes": [
-    2.48,
-    2.47
+    2.56,
+    2.7
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.48,
-   "heard": "Isso, Lebe parada, não se vê, mas se pula, se vê.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 2.7,
+   "heard": "Isso, Lebre parada, não se vê, mas se pula se vê.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.27,
+   "sec": 3.3,
    "window": 4.16,
    "ru_sec": 3.94,
    "syl_ru": 5.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48013039093"
   },
   {
    "i": 98,
@@ -1454,7 +1524,8 @@
    "window": 4.02,
    "ru_sec": 3.8,
    "syl_ru": 5.5,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48013039093"
   },
   {
    "i": 99,
@@ -1470,11 +1541,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.22,
+   "sec": 4.23,
    "window": 5.44,
    "ru_sec": 5.22,
    "syl_ru": 3.8,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47774130528"
   },
   {
    "i": 100,
@@ -1484,7 +1556,7 @@
    "text": "Zigue-zague? Tipo fio enrolado?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Zig Zag tipo fio enrolado.",
+   "heard": "Zig-Zag tipo fio enrolado.",
    "clear": 60.0,
    "extra": 2,
    "shift": 0.0,
@@ -1495,7 +1567,8 @@
    "window": 2.96,
    "ru_sec": 2.74,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 106,
@@ -1504,23 +1577,24 @@
    "ru": "Да! Настоящие зайцы так и делают. Лиса идёт по следу и запутывается.",
    "text": "Isso! Lebres de verdade fazem assim. A raposa segue e se perde.",
    "takes": [
-    2.21,
-    2.12
+    2.7,
+    2.78
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.21,
-   "heard": "Isso, lepreis de verdade fazem assim, a raposa segue e se perde.",
+   "mos": 2.78,
+   "heard": "Isso, lepreis de verdade, fazem assim. A raposa segue e se perde.",
    "clear": 91.7,
    "extra": 1,
-   "shift": 1.6,
-   "speed": 0.88,
-   "tempo": 1.0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.07,
    "over": 0.0,
-   "sec": 4.06,
+   "sec": 4.35,
    "window": 4.35,
    "ru_sec": 4.13,
    "syl_ru": 5.6,
-   "syl": 5.4
+   "syl": 5.1,
+   "pick": "r48013039093"
   },
   {
    "i": 108,
@@ -1529,23 +1603,24 @@
    "ru": "А я ещё вижу голубой шарф! Зайчик в шарфе!",
    "text": "E vejo um cachecol azul! Lebre de cachecol!",
    "takes": [
-    3.51,
-    4.19
+    4.06,
+    4.05
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.19,
-   "heard": "E vejo um cachecol azul, lebre de cachecol.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 4.06,
+   "heard": "E vejam um cachecol azul, lebre de cachecol.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.04,
+   "sec": 3.01,
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 4.5,
-   "syl": 4.9
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 110,
@@ -1554,11 +1629,11 @@
    "ru": "Это мой шарф! Настоящие зайцы ходят без шарфа!",
    "text": "É meu! Lebre de verdade não usa cachecol!",
    "takes": [
-    3.55,
-    3.44
+    3.52,
+    3.61
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.55,
+   "mos": 3.61,
    "heard": "É meu, lebre de verdade, não usa cachecol.",
    "clear": 100.0,
    "extra": 0,
@@ -1566,11 +1641,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.69,
+   "sec": 2.8,
    "window": 3.49,
    "ru_sec": 3.27,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.0,
+   "pick": "r48013039093"
   },
   {
    "i": 116,
@@ -1579,11 +1655,11 @@
    "ru": "Ребята, а вы бы нашли зайчика на снегу? Смотри́те внимательно!",
    "text": "Crianças, vocês achariam a lebre na neve? Olhem bem!",
    "takes": [
-    2.12,
-    2.48
+    2.45,
+    2.21
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.48,
+   "mos": 2.45,
    "heard": "Crianças, vocês achariam a Lebre na Neve? Olhem bem!",
    "clear": 100.0,
    "extra": 0,
@@ -1591,11 +1667,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.58,
+   "sec": 3.55,
    "window": 5.22,
    "ru_sec": 3.6,
    "syl_ru": 5.8,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 117,
@@ -1605,7 +1682,7 @@
    "text": "Quem mais fica branco? Só as lebres?",
    "qrise": 3.0,
    "src": "kokoro:pm_alex",
-   "mos": 4.14,
+   "mos": 4.22,
    "heard": "Quem mais fica branco, só as lebres.",
    "clear": 100.0,
    "extra": 0,
@@ -1613,11 +1690,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.32,
+   "sec": 2.33,
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.2,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47774130528"
   },
   {
    "i": 118,
@@ -1626,23 +1704,24 @@
    "ru": "Нет! Белая куропатка. Это такая птичка. Летом она пёстрая, а зимой белая-белая.",
    "text": "Não! A perdiz-branca. É um passarinho. No verão é pintadinha, e no inverno, branquinha.",
    "takes": [
-    2.26,
-    2.14
+    2.34,
+    2.16
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.26,
-   "heard": "Não, a perdiz branca é um passarinho. No verão é pintadinha e no inverno branquinha.",
+   "mos": 2.34,
+   "heard": "Não a perdiz branca é um passarinho. No verão é pintadinha e no inverno branquinha.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.96,
+   "sec": 4.94,
    "window": 5.32,
    "ru_sec": 5.1,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.7,
+   "pick": "r47774130528"
   },
   {
    "i": 119,
@@ -1651,11 +1730,11 @@
    "ru": "А ещё песец. Это северная лисичка. Зимой у неё белая шубка.",
    "text": "E a raposa-do-ártico! No inverno, ela fica branquinha.",
    "takes": [
-    3.6,
-    3.49
+    3.51,
+    4.16
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.6,
+   "mos": 4.16,
    "heard": "e a raposa do Ártico no inverno ela fica branquinha.",
    "clear": 100.0,
    "extra": 0,
@@ -1663,11 +1742,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.32,
+   "sec": 3.37,
    "window": 4.52,
    "ru_sec": 4.29,
    "syl_ru": 4.9,
-   "syl": 6.0
+   "syl": 5.9,
+   "pick": "r48013039093"
   },
   {
    "i": 120,
@@ -1676,44 +1756,46 @@
    "ru": "И горностай! Маленький и быстрый. Зимой он белый, а кончик хвоста чёрный!",
    "text": "E o arminho! No inverno é branco, mas a pontinha do rabo é preta!",
    "takes": [
-    2.47,
-    2.27
+    2.43,
+    2.37
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.47,
-   "heard": "Que o arminho no inverno é branco, mas a pontinha do rabo é preta.",
+   "mos": 2.43,
+   "heard": "Gui o arminho no inverno é branco, mas a pontinha do rabo é preta.",
    "clear": 92.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.28,
+   "sec": 3.92,
    "window": 4.54,
    "ru_sec": 4.33,
    "syl_ru": 5.1,
-   "syl": 5.4
+   "syl": 5.9,
+   "pick": "r48013039093"
   },
   {
    "i": 121,
    "name": "Рон",
    "t": 327.322,
    "ru": "Чёрный кончик? Зачем?",
-   "text": "Ponta preta? Pra quê?",
+   "text": "A ponta é preta? Por quê?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "bom sapeito da ques",
-   "clear": 0.0,
-   "extra": 4,
-   "shift": 1.7,
-   "speed": 0.9,
+   "heard": "A ponta é preta porque...",
+   "clear": 66.7,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.61,
+   "sec": 1.96,
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 2.9,
-   "syl": 3.7
+   "syl": 4.1,
+   "pick": "r47774130528"
   },
   {
    "i": 122,
@@ -1722,11 +1804,11 @@
    "ru": "Чтобы обмануть того, кто ловит. Он смотрит на чёрный кончик, а горностай уже́ убежал!",
    "text": "Pra enganar quem tenta pegar. Ele olha a ponta preta, e o arminho já fugiu!",
    "takes": [
-    2.18,
-    2.08
+    2.06,
+    2.16
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.18,
+   "mos": 2.16,
    "heard": "Para enganar quem tenta pegar, ele olha a ponta preta e o arminho já fugiu.",
    "clear": 93.3,
    "extra": 1,
@@ -1734,56 +1816,64 @@
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.8,
+   "sec": 4.83,
    "window": 5.2,
    "ru_sec": 4.98,
    "syl_ru": 5.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 123,
    "name": "Филя",
    "t": 334.979,
    "ru": "Ух ты!",
-   "text": "Uau, que esperto!",
+   "text": "Que legal!",
+   "takes": [
+    2.78,
+    3.87
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Qual que esperto?",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 3.87,
+   "heard": "Que legal!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.369,
+   "speed": 1.132,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.83,
+   "sec": 0.7,
    "window": 0.89,
    "ru_sec": 0.67,
    "syl_ru": 3.0,
-   "syl": 6.0
+   "syl": 4.3,
+   "pick": "r47774130528"
   },
   {
    "i": 124,
    "name": "Рон",
    "t": 334.979,
    "ru": "Ух ты!",
-   "text": "Uau, que esperto!",
+   "text": "Que legal!",
    "takes": [
-    3.92,
-    3.88
+    3.14,
+    3.34
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.92,
-   "heard": "Uau que esperto!",
+   "mos": 3.34,
+   "heard": "Que legal!",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
-   "speed": 1.401,
+   "shift": 2.0,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.88,
+   "sec": 0.76,
    "window": 0.89,
    "ru_sec": 0.62,
    "syl_ru": 3.2,
-   "syl": 5.7
+   "syl": 3.9,
+   "pick": "r47774130528"
   },
   {
    "i": 125,
@@ -1792,11 +1882,11 @@
    "ru": "А белочка зимой тоже меняет шубку! Летом она рыжая, а зимой серенькая.",
    "text": "O esquilo também troca de casaco! Ruivo no verão, cinzento no inverno.",
    "takes": [
-    3.23,
-    3.53
+    3.32,
+    3.33
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.53,
+   "mos": 3.33,
    "heard": "O esquilo também troca de casaco, ruívo no verão, cinzento no inverno.",
    "clear": 100.0,
    "extra": 0,
@@ -1804,11 +1894,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.19,
+   "sec": 4.2,
    "window": 5.14,
    "ru_sec": 4.92,
    "syl_ru": 4.9,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47774130528"
   },
   {
    "i": 126,
@@ -1828,7 +1919,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48013039093"
   },
   {
    "i": 127,
@@ -1837,11 +1929,11 @@
    "ru": "А мой дядя — белый медве́дь! Он белый всегда! И зимой, и летом!",
    "text": "Meu tio é urso-polar! Sempre branco, no inverno e no verão!",
    "takes": [
-    3.65,
-    3.8
+    3.67,
+    3.76
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.8,
+   "mos": 3.76,
    "heard": "Meu tio é urso polar, sempre branco no inverno e no verão.",
    "clear": 100.0,
    "extra": 0,
@@ -1849,11 +1941,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.63,
+   "sec": 3.62,
    "window": 4.73,
    "ru_sec": 4.51,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 128,
@@ -1863,10 +1956,10 @@
    "text": "Isso! O urso-polar mora no norte, com neve e gelo quase o ano todo. Não precisa trocar.",
    "takes": [
     2.23,
-    2.15
+    2.33
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.23,
+   "mos": 2.33,
    "heard": "Isso, o urso polar mora no norte com neve e gelo quase o ano todo, não precisa trocar.",
    "clear": 100.0,
    "extra": 0,
@@ -1874,11 +1967,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.1,
+   "sec": 6.09,
    "window": 6.59,
    "ru_sec": 6.37,
    "syl_ru": 5.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 129,
@@ -1887,11 +1981,11 @@
    "ru": "А Топа коричневый. Значит, Топе в снегу прятаться трудно!",
    "text": "O Topa é marrom. Na neve, ele não se esconde!",
    "takes": [
-    3.35,
-    3.53
+    3.34,
+    3.75
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.53,
+   "mos": 3.75,
    "heard": "O top é marrom, na neve ele não se esconde.",
    "clear": 90.0,
    "extra": 1,
@@ -1903,27 +1997,34 @@
    "window": 4.3,
    "ru_sec": 4.08,
    "syl_ru": 4.4,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r47774130528"
   },
   {
    "i": 130,
    "name": "Топа",
    "t": 361.541,
    "ru": "А мне и не надо! Я зимой сплю в берлоге!",
-   "text": "Nem preciso! No inverno durmo na toca!",
+   "text": "No inverno eu durmo na toca!",
+   "takes": [
+    3.81,
+    3.92
+   ],
    "src": "kokoro:pm_alex",
-   "heard": "Nem preciso no inverno do um na toca.",
-   "clear": 85.7,
-   "extra": 2,
+   "mos": 3.92,
+   "heard": "No inverno eu durmo na toca.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.26,
+   "sec": 1.84,
    "window": 2.67,
    "ru_sec": 2.44,
    "syl_ru": 5.3,
-   "syl": 5.8
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 136,
@@ -1932,11 +2033,11 @@
    "ru": "А я хочу, как Филя! Зимой белым, а летом серым!",
    "text": "Igual ao Filya! Branco no inverno, cinza no verão!",
    "takes": [
-    3.69,
-    3.51
+    3.56,
+    3.32
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.69,
+   "mos": 3.56,
    "heard": "igual ao Filha, branco no inverno cinza no verão.",
    "clear": 88.9,
    "extra": 1,
@@ -1944,11 +2045,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.24,
+   "sec": 3.03,
    "window": 3.89,
    "ru_sec": 3.67,
    "syl_ru": 4.4,
-   "syl": 4.9
+   "syl": 5.3,
+   "pick": "r47774130528"
   },
   {
    "i": 138,
@@ -1957,11 +2059,11 @@
    "ru": "Рон, ты и так серый! Летом ты уже́ в маскировке!",
    "text": "Ron, você já é cinza! No verão, camuflado!",
    "takes": [
-    3.9,
-    3.92
+    4.1,
+    4.08
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.92,
+   "mos": 4.1,
    "heard": "com você já é cinza no verão camuflado.",
    "clear": 87.5,
    "extra": 1,
@@ -1973,7 +2075,8 @@
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 4.9,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 139,
@@ -1982,11 +2085,11 @@
    "ru": "Ура! Значит, я наполовину заяц!",
    "text": "Que legal! Então eu sou meio lebre!",
    "takes": [
-    3.51,
-    3.91
+    3.78,
+    3.64
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.91,
+   "mos": 3.78,
    "heard": "Que legal, então eu sou meio lebre.",
    "clear": 100.0,
    "extra": 0,
@@ -1994,11 +2097,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.04,
+   "sec": 2.2,
    "window": 2.76,
    "ru_sec": 2.54,
    "syl_ru": 4.3,
-   "syl": 4.9
+   "syl": 4.6,
+   "pick": "r47774130528"
   },
   {
    "i": 145,
@@ -2007,23 +2111,24 @@
    "ru": "А теперь игра! Ви́дно на снегу или не ви́дно? Я спрашиваю, вы отвечаете!",
    "text": "Agora, um jogo! Dá pra ver na neve ou não? Eu pergunto, vocês respondem!",
    "takes": [
-    3.63,
-    3.81
+    3.8,
+    3.55
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.81,
-   "heard": "Agora um jogo dá pra ver na neve ou não? Eu pergunto vocês respondem.",
+   "mos": 3.8,
+   "heard": "Agora um jogo dá pra ver na neve ou não, eu pergunto vocês respondem.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.49,
+   "sec": 4.5,
    "window": 5.75,
    "ru_sec": 5.53,
    "syl_ru": 4.3,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 146,
@@ -2031,21 +2136,26 @@
    "t": 386.599,
    "ru": "Белый зайчик?",
    "text": "Uma lebre branca?",
+   "takes": [
+    4.03,
+    3.62
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
+   "mos": 4.03,
    "heard": "uma lebre branca.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.18,
+   "speed": 1.212,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 1.05,
    "window": 1.25,
    "ru_sec": 1.03,
    "syl_ru": 3.9,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r47774130528"
   },
   {
    "i": 147,
@@ -2054,44 +2164,46 @@
    "ru": "Не ви́дно!",
    "text": "Não se vê!",
    "src": "kokoro:pm_alex",
-   "mos": 4.27,
+   "mos": 4.12,
    "heard": "Não se vê.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.153,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 0.78,
+   "speed": 0.846,
+   "tempo": 1.01,
+   "over": 0.01,
+   "sec": 1.02,
    "window": 1.02,
    "ru_sec": 0.8,
    "syl_ru": 3.8,
-   "syl": 3.8
+   "syl": 2.9,
+   "pick": "r47774130528"
   },
   {
    "i": 148,
    "name": "Пик",
    "t": 387.926,
    "ru": "Не ви́дно!",
-   "text": "Não se vê!",
+   "text": "Não vejo!",
    "takes": [
-    2.75,
-    2.24
+    2.76,
+    3.04
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.75,
-   "heard": "Não se vê!",
+   "mos": 3.04,
+   "heard": "Não vejo!",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.6,
-   "speed": 1.45,
+   "shift": 0.0,
+   "speed": 1.182,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.7,
+   "sec": 0.75,
    "window": 1.02,
    "ru_sec": 0.62,
    "syl_ru": 4.8,
-   "syl": 4.3
+   "syl": 4.0,
+   "pick": "r47774130528"
   },
   {
    "i": 149,
@@ -2099,25 +2211,22 @@
    "t": 389.024,
    "ru": "Рыжий котик?",
    "text": "Um gato laranja?",
-   "takes": [
-    4.0,
-    4.11
-   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.11,
+   "mos": 4.12,
    "heard": "Um gato laranja.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.073,
-   "tempo": 1.02,
+   "speed": 1.069,
+   "tempo": 1.03,
    "over": 0.01,
    "sec": 1.18,
    "window": 1.18,
    "ru_sec": 0.96,
    "syl_ru": 4.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47774130528"
   },
   {
    "i": 151,
@@ -2126,44 +2235,51 @@
    "ru": "Ви́дно! Ты рыжий, как морковка!",
    "text": "Te vejo! Cor de cenoura!",
    "takes": [
-    4.11,
-    4.18
+    4.05,
+    4.09
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.18,
-   "heard": "Te vejo o Cor de cenoura.",
+   "mos": 4.09,
+   "heard": "Te vejo o Cor de cenoura!",
    "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.7,
+   "sec": 1.69,
    "window": 2.37,
    "ru_sec": 2.15,
    "syl_ru": 4.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47774130528"
   },
   {
    "i": 156,
    "name": "Барсик",
    "t": 395.647,
    "ru": "Белая куропатка?",
-   "text": "A perdiz-branca?",
+   "text": "E o passarinho branco?",
+   "takes": [
+    3.73,
+    3.88
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Aperdice branca!",
-   "clear": 33.3,
-   "extra": 1,
+   "mos": 3.88,
+   "heard": "e o passarinho branco.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.224,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.27,
+   "sec": 1.18,
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 5.0,
-   "syl": 4.0
+   "syl": 6.8,
+   "pick": "r48013039093"
   },
   {
    "i": 157,
@@ -2172,44 +2288,46 @@
    "ru": "Не ви́дно! Она белая, как снег!",
    "text": "Não se vê! Branca como a neve!",
    "takes": [
-    2.37,
-    2.68
+    2.55,
+    2.18
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.68,
+   "mos": 2.55,
    "heard": "Não se vê branca como a neve.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.942,
-   "tempo": 1.03,
+   "speed": 0.88,
+   "tempo": 1.01,
    "over": 0.01,
    "sec": 2.01,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 158,
    "name": "Барсик",
    "t": 399.238,
    "ru": "Коричневый медвежонок?",
-   "text": "Um ursinho marrom?",
+   "text": "E um urso marrom?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Ongos cinlamajão",
-   "clear": 0.0,
-   "extra": 2,
+   "heard": "e um urso mahão.",
+   "clear": 75.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.48,
+   "sec": 1.54,
    "window": 1.64,
    "ru_sec": 1.42,
    "syl_ru": 5.6,
-   "syl": 4.1
+   "syl": 3.9,
+   "pick": "r47774130528"
   },
   {
    "i": 160,
@@ -2218,23 +2336,24 @@
    "ru": "Ви́дно! Топа на снегу, как шоколадка!",
    "text": "Dá pra ver! Chocolate na neve!",
    "takes": [
-    3.61,
-    3.17
+    3.64,
+    3.57
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.61,
+   "mos": 3.64,
    "heard": "Dá pra ver chocolate na neve.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.2,
+   "shift": 1.9,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 2.11,
    "window": 2.98,
    "ru_sec": 2.75,
    "syl_ru": 4.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47774130528"
   },
   {
    "i": 166,
@@ -2243,24 +2362,25 @@
    "ru": "Белый песец?",
    "text": "A raposa-do-ártico?",
    "takes": [
-    3.92,
-    3.97
+    3.95,
+    3.86
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.97,
-   "heard": "A Raposa do Ártico",
+   "mos": 3.95,
+   "heard": "A Raposa do Ártico.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.219,
+   "speed": 1.212,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.16,
+   "sec": 1.17,
    "window": 1.17,
    "ru_sec": 0.95,
    "syl_ru": 4.2,
-   "syl": 6.9
+   "syl": 6.8,
+   "pick": "r47774130528"
   },
   {
    "i": 167,
@@ -2269,12 +2389,12 @@
    "ru": "Не ви́дно! Он же белый!",
    "text": "Não se vê! Ele é branco!",
    "takes": [
-    4.01,
-    4.1
+    3.91,
+    4.12
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.1,
-   "heard": "Não se vê, ele é branco.",
+   "mos": 4.12,
+   "heard": "Não se vê ele é branco.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -2285,7 +2405,8 @@
    "window": 1.78,
    "ru_sec": 1.56,
    "syl_ru": 4.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 168,
@@ -2294,12 +2415,12 @@
    "ru": "Зелёная лягушка?",
    "text": "Um sapo verde?",
    "takes": [
-    4.02,
-    3.89
+    3.54,
+    3.88
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.02,
+   "mos": 3.88,
    "heard": "Um sapo verde.",
    "clear": 100.0,
    "extra": 0,
@@ -2307,11 +2428,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.18,
+   "sec": 1.31,
    "window": 1.48,
    "ru_sec": 1.26,
    "syl_ru": 4.8,
-   "syl": 4.2
+   "syl": 3.8,
+   "pick": "r47774130528"
   },
   {
    "i": 169,
@@ -2320,18 +2442,19 @@
    "ru": "Зимой лягушка спит под водой. Её на снегу вообще нет!",
    "text": "O sapo dorme debaixo d'água. Nem tá na neve!",
    "src": "kokoro:pf_dora",
-   "heard": "O sapo dorme debaixo da água nem está na neve.",
+   "heard": "Pulsar por dorme debaixo d'água nem tá na neve.",
    "clear": 80.0,
    "extra": 2,
-   "shift": 0.0,
-   "speed": 0.88,
+   "shift": 1.5,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.13,
+   "sec": 3.34,
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 5.0,
-   "syl": 4.8
+   "syl": 4.5,
+   "pick": "r47774130528"
   },
   {
    "i": 175,
@@ -2341,18 +2464,19 @@
    "text": "E o Ron de boné?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Deu um honro de boné!",
-   "clear": 40.0,
-   "extra": 3,
+   "heard": "e o Home de Bones.",
+   "clear": 60.0,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.075,
-   "tempo": 1.05,
+   "speed": 0.988,
+   "tempo": 1.13,
    "over": 0.01,
-   "sec": 1.25,
+   "sec": 1.26,
    "window": 1.24,
    "ru_sec": 1.02,
    "syl_ru": 3.9,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48013039093"
   },
   {
    "i": 176,
@@ -2361,11 +2485,11 @@
    "ru": "Ви́дно! Я самый заметный!",
    "text": "Dá pra ver! Sou o mais visível!",
    "takes": [
-    3.98,
-    3.87
+    3.93,
+    4.07
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.98,
+   "mos": 4.07,
    "heard": "Dá pra ver só o mais visível.",
    "clear": 85.7,
    "extra": 1,
@@ -2373,11 +2497,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.98,
+   "sec": 2.12,
    "window": 2.25,
    "ru_sec": 2.03,
    "syl_ru": 3.9,
-   "syl": 4.6
+   "syl": 4.2,
+   "pick": "r47774130528"
   },
   {
    "i": 182,
@@ -2386,11 +2511,11 @@
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Vamos lembrar o que aprendemos.",
    "takes": [
-    2.45,
-    2.1
+    2.04,
+    2.44
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.45,
+   "mos": 2.44,
    "heard": "Vamos lembrar o que aprendemos.",
    "clear": 100.0,
    "extra": 0,
@@ -2402,7 +2527,8 @@
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 183,
@@ -2411,11 +2537,11 @@
    "ru": "Зимой зайчика не ви́дно на снегу. Потому что он белый, и снег тоже белый.",
    "text": "No inverno, a lebre some na neve. Porque é branca, e a neve também.",
    "takes": [
-    3.36,
-    3.33
+    3.25,
+    2.67
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.36,
+   "mos": 3.25,
    "heard": "No inverno, a lepre some na neve, porque é branca e a neve também.",
    "clear": 92.9,
    "extra": 1,
@@ -2423,11 +2549,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.08,
+   "sec": 4.06,
    "window": 5.48,
    "ru_sec": 5.26,
    "syl_ru": 4.6,
-   "syl": 5.6
+   "syl": 5.7,
+   "pick": "r48013039093"
   },
   {
    "i": 184,
@@ -2436,8 +2563,8 @@
    "ru": "Это маскировка. Зайчик прячется цветом.",
    "text": "É camuflagem: se esconde com a cor.",
    "src": "kokoro:pf_dora",
-   "mos": 4.25,
-   "heard": "é camuflagem, se esconde com a cor.",
+   "mos": 4.19,
+   "heard": "É camuflagem se esconde com a cor.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -2448,7 +2575,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 4.7,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 185,
@@ -2457,11 +2585,11 @@
    "ru": "Летом у зайца серая шубка, а осенью вырастает белая.",
    "text": "No verão a lebre é cinza, e no outono fica branca.",
    "takes": [
-    2.14,
-    2.11
+    2.01,
+    1.88
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.14,
+   "mos": 2.01,
    "heard": "No verão a lebre é cinza e no outono fica branca.",
    "clear": 100.0,
    "extra": 0,
@@ -2469,31 +2597,38 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.02,
+   "sec": 3.23,
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 5.6,
-   "syl": 6.0
+   "syl": 5.6,
+   "pick": "r47774130528"
   },
   {
    "i": 186,
    "name": "Рон",
    "t": 438.317,
    "ru": "А ещё надо сидеть тихо-тихо! И петлять, чтобы запутать следы!",
-   "text": "E ficar quietinho! E zigue-zague, pra confundir as pegadas!",
+   "text": "E ficar quietinho! E pular de lado, pra confundir as pegadas!",
+   "takes": [
+    3.59,
+    3.68
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "e ficar quietinho e zigzag para confundir as pegadas.",
-   "clear": 70.0,
-   "extra": 2,
+   "mos": 3.68,
+   "heard": "e ficar quietinho e pular de lado para confundir as pegadas.",
+   "clear": 90.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.9,
+   "sec": 3.72,
    "window": 4.24,
    "ru_sec": 4.02,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 5.4,
+   "pick": "r48013039093"
   },
   {
    "i": 187,
@@ -2502,11 +2637,11 @@
    "ru": "А в каждой белой шерстинке воздух. Поэтому шубка тёплая!",
    "text": "Cada pelinho branco tem ar. Por isso é quentinho!",
    "takes": [
-    3.55,
-    3.25
+    3.72,
+    3.0
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.55,
+   "mos": 3.72,
    "heard": "Cada pelinho branco tem ar, por isso é quentinho.",
    "clear": 100.0,
    "extra": 0,
@@ -2514,11 +2649,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.94,
+   "sec": 2.99,
    "window": 4.38,
    "ru_sec": 4.16,
    "syl_ru": 4.1,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47774130528"
   },
   {
    "i": 188,
@@ -2526,20 +2662,25 @@
    "t": 447.09,
    "ru": "А белый медве́дь белый всегда. И зимой, и летом!",
    "text": "E o urso-polar é branco o ano todo!",
+   "takes": [
+    3.98,
+    3.8
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 3.99,
-   "heard": "E o urso polar é branco o ano todo.",
-   "clear": 100.0,
+   "mos": 3.98,
+   "heard": "E o urso polar é branco ano todo.",
+   "clear": 88.9,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.35,
+   "sec": 2.34,
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 3.6,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r47774130528"
   },
   {
    "i": 189,
@@ -2548,7 +2689,7 @@
    "ru": "Ребята, а вы зимой, наоборот, не прячьтесь! Надевайте яркую куртку или шапку.",
    "text": "Crianças, no inverno, não se escondam! Usem jaqueta ou gorro colorido.",
    "src": "kokoro:pf_dora",
-   "mos": 4.15,
+   "mos": 4.2,
    "heard": "Crianças no inverno não se escondam, usem jaqueta ou gorro colorido.",
    "clear": 100.0,
    "extra": 0,
@@ -2560,7 +2701,8 @@
    "window": 5.24,
    "ru_sec": 5.02,
    "syl_ru": 5.0,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47774130528"
   },
   {
    "i": 190,
@@ -2569,12 +2711,12 @@
    "ru": "Тогда маме и папе вас хорошо ви́дно на у́лице.",
    "text": "Assim, papai e mamãe veem vocês bem na rua.",
    "takes": [
-    2.67,
-    2.5
+    2.33,
+    2.3
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.67,
-   "heard": "Assim, papai e mamãe, vem vocês bem na rua.",
+   "mos": 2.33,
+   "heard": "Assim, papai e mamãe vem vocês bem na rua.",
    "clear": 88.9,
    "extra": 1,
    "shift": 0.0,
@@ -2585,7 +2727,8 @@
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 6.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47774130528"
   },
   {
    "i": 191,
@@ -2594,11 +2737,11 @@
    "ru": "И на дороге вас тоже хорошо ви́дно!",
    "text": "E na estrada também dá pra ver vocês!",
    "takes": [
-    3.82,
-    3.94
+    3.88,
+    3.56
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.94,
+   "mos": 3.88,
    "heard": "E na estrada também dá pra ver vocês.",
    "clear": 100.0,
    "extra": 0,
@@ -2606,11 +2749,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.46,
+   "sec": 2.4,
    "window": 2.57,
    "ru_sec": 2.35,
    "syl_ru": 5.5,
-   "syl": 4.9
+   "syl": 5.0,
+   "pick": "r47774130528"
   },
   {
    "i": 192,
@@ -2623,14 +2767,15 @@
    "clear": 83.3,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.08,
+   "sec": 2.31,
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.3,
+   "pick": "r47774130528"
   },
   {
    "i": 198,
@@ -2639,23 +2784,24 @@
    "ru": "Смотри́те! Уже́ ночь. А на снегу всё ви́дно!",
    "text": "Olhem! Já é noite, e na neve se vê tudo!",
    "takes": [
-    3.99,
-    3.84
+    3.45,
+    4.08
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.99,
-   "heard": "Olhem já a noite e na neve se vê tudo.",
+   "mos": 4.08,
+   "heard": "Olhem já a noite e na neve se vê tudo!",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.45,
+   "sec": 2.71,
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 3.7,
-   "syl": 5.7
+   "syl": 5.2,
+   "pick": "r47774130528"
   },
   {
    "i": 199,
@@ -2664,18 +2810,20 @@
    "ru": "И правда! Небо тёмное, а снег светлый!",
    "text": "É mesmo! Céu escuro e neve clara!",
    "src": "kokoro:pm_alex",
-   "heard": "É mesmo o céu escuro e nave clara.",
+   "mos": 4.27,
+   "heard": "É mesmo seu escuro e neve clara?",
    "clear": 85.7,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.06,
+   "sec": 2.46,
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 3.8,
-   "syl": 5.8
+   "syl": 4.9,
+   "pick": "r47774130528"
   },
   {
    "i": 200,
@@ -2684,8 +2832,8 @@
    "ru": "Почему ночью на снегу светло? Вот это загадка! Завтра узнаем!",
    "text": "Por que à noite a neve fica clara? Que mistério! Amanhã a gente vê!",
    "takes": [
-    4.05,
-    4.13
+    4.13,
+    3.86
    ],
    "src": "kokoro:pf_dora",
    "mos": 4.13,
@@ -2696,11 +2844,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.9,
+   "sec": 3.89,
    "window": 6.23,
    "ru_sec": 4.41,
    "syl_ru": 4.5,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r47774130528"
   },
   {
    "i": 201,
@@ -2709,26 +2858,27 @@
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Gostou do desenho? Peça pra mamãe ou papai curtir e se inscrever no canal. Até o próximo episódio!",
    "takes": [
-    2.41,
-    1.97
+    2.01,
+    2.12
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.41,
-   "heard": "Gostou do desenho? Peça pra mamãe, o papai curtir e se inscrever no canal. Até o próximo episódio!",
+   "mos": 2.12,
+   "heard": "Gostou do desenho? Peça pra mamãe, o papai, curtir e se inscrever no canal. Até o próximo episódio!",
    "clear": 94.4,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.14,
+   "sec": 6.66,
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.1,
+   "pick": "r47774130528"
   }
  ],
- "mos_avg": 3.47,
+ "mos_avg": 3.48,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -2750,5 +2900,9 @@
   166,
   168,
   175
- ]
+ ],
+ "picks": {
+  "r48013039093": 22,
+  "r47774130528": 94
+ }
 }
