@@ -1,8 +1,1 @@
-https://www.v-artland.ru
-https://artspice.ru
-https://www.form-at.ru
-https://interno-spb.ru
-https://www.rhizome.works
-https://yaro-company.com
-https://garmonia-spb.ru
-https://garmonia-spb.ru/o-nas.html
+https://crm.nashdekor.ru/api/outbox/status/f21bb79c-47e6-4110-931f-5a24b08b8f35
