@@ -1,16 +1,5 @@
-# студии из каталога peterburg2 (Дизайнеры интерьера, стр. 1), 08.12
-site https://aggadesign.com
-site https://v-artland.ru
-site https://artspice.ru
-site https://asvstudio.ru
-site https://form-at.ru
-site https://interno-spb.ru
-site https://projectline.info
-site https://genius-house.su
-site https://studiomilagro.ru
-site https://new-in.ru
-site https://interior.spb.ru
-site https://praxis-si.ru
-site https://rhizomegroup.eu
-site https://yaro-company.com
-site https://garmonia-spb.ru
+# MX студий peterburg2, 08.12
+mx v-artland.ru
+mx form-at.ru
+mx interno-spb.ru
+mx rhizomegroup.eu
