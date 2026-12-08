@@ -15,50 +15,38 @@
  "dur": 489.82,
  "lines": 116,
  "done": 116,
- "clear_avg": 90.8,
+ "clear_avg": 93.5,
  "low": [
   11,
   23,
-  24,
   31,
-  37,
   38,
   88,
-  92,
   96,
-  99,
-  123,
   124,
-  126,
   129,
-  136,
-  151,
   156,
   160,
   175
  ],
  "stretched": [
-  39,
+  24,
   71,
+  128,
   148,
-  182
+  157
  ],
  "over": [
-  39,
-  148,
-  182
+  148
  ],
- "minutes": 80.5,
+ "minutes": 93.9,
  "syl_ru": 4.6,
- "syl": 4.5,
+ "syl": 4.4,
  "len_ratio": 1.0,
  "fast": [
   16,
-  24,
   33,
   35,
-  52,
-  60,
   67,
   68,
   71,
@@ -70,8 +58,8 @@
   123,
   124,
   126,
-  128,
-  157,
+  169,
+  182,
   185
  ],
  "rows": [
@@ -82,18 +70,20 @@
    "ru": "Ура, снег! Бегу-бегу!",
    "text": "Super, Schnee! Ich renne los!",
    "src": "piper:",
-   "heard": "Super, Schnee, ich weine los.",
-   "clear": 80.0,
-   "extra": 1,
-   "shift": 3.3,
-   "speed": 0.8,
-   "tempo": 1.01,
-   "over": 0.02,
-   "sec": 2.64,
+   "mos": 3.17,
+   "heard": "Super. Schnee. Ich renne los.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
+   "speed": 0.92,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.3,
    "window": 2.62,
    "ru_sec": 2.05,
    "syl_ru": 3.4,
-   "syl": 2.7
+   "syl": 3.0,
+   "pick": "r47774089732"
   },
   {
    "i": 2,
@@ -118,7 +108,8 @@
    "window": 3.59,
    "ru_sec": 3.37,
    "syl_ru": 3.6,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47639133645"
   },
   {
    "i": 4,
@@ -143,7 +134,8 @@
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.8,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47639133645"
   },
   {
    "i": 7,
@@ -168,7 +160,8 @@
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47639133645"
   },
   {
    "i": 8,
@@ -193,7 +186,8 @@
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 5.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47639133645"
   },
   {
    "i": 9,
@@ -218,7 +212,8 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r47639133645"
   },
   {
    "i": 10,
@@ -243,7 +238,8 @@
    "window": 4.61,
    "ru_sec": 4.39,
    "syl_ru": 4.1,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 11,
@@ -263,7 +259,8 @@
    "window": 4.9,
    "ru_sec": 4.68,
    "syl_ru": 3.6,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47639133645"
   },
   {
    "i": 12,
@@ -271,25 +268,22 @@
    "t": 34.278,
    "ru": "А может, снег такой яркий, что глаза́ слепит?",
    "text": "Oder ist der Schnee so hell, dass er uns blendet?",
-   "takes": [
-    3.8,
-    3.72
-   ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 3.8,
-   "heard": "Oder ist der Schnee so hell, als er uns blendet?",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 3.72,
+   "heard": "Oder ist der Schnee so hell, dass er uns blendet?",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.4,
+   "sec": 2.33,
    "window": 2.96,
    "ru_sec": 2.75,
    "syl_ru": 4.7,
-   "syl": 5.0
+   "syl": 5.1,
+   "pick": "r47774089732"
   },
   {
    "i": 13,
@@ -298,23 +292,24 @@
    "ru": "Три догадки! Проверим каждую. Сначала невидимка. Пойдёмте до́мой!",
    "text": "Drei Ideen! Wir prüfen jede. Zuerst: unsichtbar? Gehen wir nach Hause!",
    "takes": [
-    1.9,
-    2.68
+    2.72,
+    2.51
    ],
    "src": "mtl:de",
-   "mos": 2.68,
-   "heard": "Drei Ideen. Wir pupfen jede. Zuerst unsichtbar. Gehen wir nach Hause.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 2.72,
+   "heard": "Drei Ideen. Wir prüfen jede. Zuerst unsichtbar. Gehen wir nach Hause.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.153,
+   "speed": 1.095,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.25,
+   "sec": 4.92,
    "window": 8.59,
    "ru_sec": 3.97,
    "syl_ru": 5.3,
-   "syl": 4.2
+   "syl": 3.7,
+   "pick": "r47774089732"
   },
   {
    "i": 14,
@@ -339,7 +334,8 @@
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 3.4,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47639133645"
   },
   {
    "i": 15,
@@ -360,7 +356,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47639133645"
   },
   {
    "i": 16,
@@ -385,7 +382,8 @@
    "window": 2.97,
    "ru_sec": 2.75,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47639133645"
   },
   {
    "i": 17,
@@ -410,7 +408,8 @@
    "window": 3.04,
    "ru_sec": 2.82,
    "syl_ru": 4.6,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 22,
@@ -419,23 +418,24 @@
    "ru": "Я не волшебник! Я просто зайчик!",
    "text": "Ich bin kein Zauberer! Ich bin nur ein Häschen!",
    "takes": [
-    3.86,
-    2.91
+    3.07,
+    3.05
    ],
    "src": "piper:",
-   "mos": 3.86,
-   "heard": "Ich bin kein Zauberer. Ich bin nur ein Hesim.",
-   "clear": 88.9,
-   "extra": 1,
+   "mos": 3.07,
+   "heard": "Ich bin kein Zauberer. Ich bin nur ein Häschen.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.3,
+   "sec": 2.36,
    "window": 2.44,
    "ru_sec": 2.22,
    "syl_ru": 4.5,
-   "syl": 5.2
+   "syl": 5.1,
+   "pick": "r47774089732"
   },
   {
    "i": 23,
@@ -444,18 +444,19 @@
    "ru": "Теперь моя догадка. Филя зарывается в снег!",
    "text": "Jetzt meine Idee. Filya gräbt sich im Schnee ein!",
    "src": "piper:",
-   "heard": "Jetzt meine Idee. Für Jua krebt sich im Schnee ein.",
+   "heard": "Jetzt meine Idee. Filio quäppt sich im Schnee ein.",
    "clear": 77.8,
-   "extra": 3,
-   "shift": 0.0,
-   "speed": 0.9,
+   "extra": 2,
+   "shift": 2.1,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.86,
+   "sec": 2.87,
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 3.8,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47774089732"
   },
   {
    "i": 24,
@@ -464,18 +465,19 @@
    "ru": "Проверим! Идём на улицу. Топа, ты тоже спрячься. Как Филя!",
    "text": "Wir prüfen es! Gehen wir raus. Topa, versteck dich auch. Wie Filya!",
    "src": "mtl:de",
-   "heard": "Wir prüfen, es gehen wir raus. Topa, versteck dich auch. Wie viel hier?",
-   "clear": 91.7,
-   "extra": 2,
+   "heard": "Wir prüfen es, gehen wir raus. Topa, versteck dich auch.",
+   "clear": 83.3,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.366,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 3.25,
+   "speed": 0.792,
+   "tempo": 1.27,
+   "over": 0.01,
+   "sec": 4.01,
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.0,
-   "syl": 5.2
+   "syl": 4.2,
+   "pick": "r47774089732"
   },
   {
    "i": 25,
@@ -496,7 +498,8 @@
    "window": 4.26,
    "ru_sec": 2.04,
    "syl_ru": 5.4,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47639133645"
   },
   {
    "i": 26,
@@ -504,24 +507,21 @@
    "t": 75.766,
    "ru": "Я спрятался! Меня не ви́дно!",
    "text": "Ich hab mich versteckt! Man sieht mich nicht!",
-   "takes": [
-    3.92,
-    3.91
-   ],
    "src": "piper:",
-   "mos": 3.92,
-   "heard": "Ich habe mich versteckt. Man sieht mich nicht.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.163,
+   "mos": 3.86,
+   "heard": "Ich hab mich versteckt. Man sieht mich nicht.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.3,
+   "speed": 1.149,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.78,
+   "sec": 1.9,
    "window": 1.92,
    "ru_sec": 1.7,
    "syl_ru": 5.3,
-   "syl": 5.1
+   "syl": 4.7,
+   "pick": "r47774089732"
   },
   {
    "i": 28,
@@ -546,7 +546,8 @@
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 4.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47639133645"
   },
   {
    "i": 31,
@@ -566,7 +567,8 @@
    "window": 3.53,
    "ru_sec": 2.71,
    "syl_ru": 5.2,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47639133645"
   },
   {
    "i": 32,
@@ -587,7 +589,8 @@
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 4.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 33,
@@ -612,7 +615,8 @@
    "window": 3.74,
    "ru_sec": 3.52,
    "syl_ru": 5.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47639133645"
   },
   {
    "i": 34,
@@ -637,7 +641,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 35,
@@ -662,7 +667,8 @@
    "window": 3.1,
    "ru_sec": 2.58,
    "syl_ru": 4.3,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 36,
@@ -684,7 +690,8 @@
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 3.6,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r47639133645"
   },
   {
    "i": 37,
@@ -692,19 +699,25 @@
    "t": 103.509,
    "ru": "Ви́дно! Серый щенок, белая кепка и красный ошейник!",
    "text": "Ja! Grauer Welpe, weiße Kappe und rotes Halsband!",
+   "takes": [
+    3.45,
+    3.77
+   ],
    "src": "piper:",
-   "heard": "Ja, graue Welpe, weiße Kerbe und rotes Halsband.",
-   "clear": 75.0,
-   "extra": 2,
+   "mos": 3.77,
+   "heard": "Ja, grauer Welpe, weiße Kerpe und rotes Halsband.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
-   "tempo": 1.0,
+   "speed": 0.846,
+   "tempo": 1.06,
    "over": 0.0,
-   "sec": 3.44,
+   "sec": 3.78,
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 4.5,
-   "syl": 3.8
+   "syl": 3.4,
+   "pick": "r47774089732"
   },
   {
    "i": 38,
@@ -724,32 +737,34 @@
    "window": 4.15,
    "ru_sec": 3.93,
    "syl_ru": 5.3,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47639133645"
   },
   {
    "i": 39,
    "name": "Пик",
    "t": 111.592,
    "ru": "Значит, дело не в ярком снеге.",
-   "text": "Es liegt also nicht am hellen Schnee.",
+   "text": "Also nicht der helle Schnee.",
    "takes": [
-    2.91,
-    2.25
+    2.71,
+    2.48
    ],
    "src": "mtl:de",
-   "mos": 2.91,
-   "heard": "Es liegt also nicht am hellen Schnee.",
+   "mos": 2.71,
+   "heard": "Also nicht der helle Schnee.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.792,
-   "tempo": 1.44,
-   "over": 0.22,
-   "sec": 2.22,
+   "tempo": 1.09,
+   "over": 0.0,
+   "sec": 1.99,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 4.1
+   "syl": 3.5,
+   "pick": "r47774089732"
   },
   {
    "i": 40,
@@ -770,7 +785,8 @@
    "window": 7.2,
    "ru_sec": 4.17,
    "syl_ru": 5.0,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r47639133645"
   },
   {
    "i": 41,
@@ -796,7 +812,8 @@
    "window": 2.42,
    "ru_sec": 2.2,
    "syl_ru": 4.5,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 43,
@@ -805,23 +822,24 @@
    "ru": "Ви́дно, Рон! Кепку ви́дно! И ошейник красный!",
    "text": "Man sieht dich, Ron! Die Kappe sieht man! Und das rote Halsband!",
    "takes": [
-    3.44,
-    3.34
+    3.41,
+    3.23
    ],
    "src": "piper:",
-   "mos": 3.44,
-   "heard": "Man sieht dich und die Kappe sieht man und das rote Halsband.",
-   "clear": 91.7,
-   "extra": 1,
+   "mos": 3.41,
+   "heard": "Man sieht dich, Ron, die Kappe sieht man, und das rote Halsband.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.203,
+   "speed": 1.174,
    "tempo": 1.0,
-   "over": 0.0,
-   "sec": 3.22,
+   "over": 0.01,
+   "sec": 3.41,
    "window": 3.4,
    "ru_sec": 3.18,
    "syl_ru": 4.1,
-   "syl": 4.7
+   "syl": 4.4,
+   "pick": "r47774089732"
   },
   {
    "i": 49,
@@ -846,7 +864,8 @@
    "window": 4.48,
    "ru_sec": 4.26,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r47639133645"
   },
   {
    "i": 50,
@@ -867,7 +886,8 @@
    "window": 4.0,
    "ru_sec": 3.78,
    "syl_ru": 5.8,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47639133645"
   },
   {
    "i": 51,
@@ -876,18 +896,19 @@
    "ru": "Маскировка? Как маска на празднике?",
    "text": "Tarnung? Wie eine Maske beim Fest?",
    "src": "piper:",
-   "heard": "Tanum wie eine Maske beim Fest",
+   "heard": "wie eine Maske beim Fest",
    "clear": 83.3,
-   "extra": 1,
-   "shift": 2.0,
-   "speed": 1.0,
+   "extra": 0,
+   "shift": 3.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.2,
+   "sec": 2.07,
    "window": 2.82,
    "ru_sec": 2.6,
    "syl_ru": 4.2,
-   "syl": 4.1
+   "syl": 4.3,
+   "pick": "r47774089732"
   },
   {
    "i": 52,
@@ -896,23 +917,24 @@
    "ru": "Почти! Маскировка — это когда прячешься цветом. Ты такого же цвета, как всё вокруг.",
    "text": "Fast! Tarnung heißt, sich mit der Farbe verstecken. Du hast die gleiche Farbe wie alles rundherum.",
    "takes": [
-    2.48,
-    2.4
+    2.31,
+    2.67
    ],
    "src": "mtl:de",
-   "mos": 2.48,
-   "heard": "Tanu heißt sich mit der Farbe verstecken. Du hast die gleiche Farbe wie alles rundherum.",
-   "clear": 87.5,
+   "mos": 2.67,
+   "heard": "Fast. Taunung heißt, sich mit der Farbe verstecken. Du hast die gleiche Farbe wie alles rundherum.",
+   "clear": 93.8,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.278,
+   "speed": 1.243,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.79,
+   "sec": 4.92,
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.4,
-   "syl": 5.2
+   "syl": 5.1,
+   "pick": "r47774089732"
   },
   {
    "i": 53,
@@ -937,7 +959,8 @@
    "window": 2.75,
    "ru_sec": 2.53,
    "syl_ru": 4.0,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r47639133645"
   },
   {
    "i": 59,
@@ -963,7 +986,8 @@
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 60,
@@ -972,23 +996,24 @@
    "ru": "А вот и нет! Пойдёмте, я нарисую.",
    "text": "Nein, gar nicht! Kommt, ich male es euch.",
    "takes": [
-    2.2,
-    2.37
+    1.96,
+    2.2
    ],
    "src": "mtl:de",
-   "mos": 2.37,
-   "heard": "Nein, gar nicht kommt, ich mache es euch.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.35,
+   "mos": 2.2,
+   "heard": "Nein, gar nicht. Kommt, ich male es euch.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.0,
+   "speed": 1.153,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.8,
+   "sec": 3.35,
    "window": 6.43,
    "ru_sec": 2.01,
    "syl_ru": 5.5,
-   "syl": 5.0
+   "syl": 2.7,
+   "pick": "r47774089732"
   },
   {
    "i": 61,
@@ -1013,7 +1038,8 @@
    "window": 6.11,
    "ru_sec": 5.89,
    "syl_ru": 5.3,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47639133645"
   },
   {
    "i": 62,
@@ -1038,7 +1064,8 @@
    "window": 2.48,
    "ru_sec": 2.25,
    "syl_ru": 4.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47639133645"
   },
   {
    "i": 63,
@@ -1063,7 +1090,8 @@
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 4.5,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47639133645"
   },
   {
    "i": 67,
@@ -1088,7 +1116,8 @@
    "window": 3.46,
    "ru_sec": 1.88,
    "syl_ru": 5.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47639133645"
   },
   {
    "i": 68,
@@ -1113,7 +1142,8 @@
    "window": 5.3,
    "ru_sec": 5.08,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47639133645"
   },
   {
    "i": 69,
@@ -1138,7 +1168,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.5,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47639133645"
   },
   {
    "i": 70,
@@ -1164,7 +1195,8 @@
    "window": 3.7,
    "ru_sec": 3.48,
    "syl_ru": 3.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47639133645"
   },
   {
    "i": 71,
@@ -1189,7 +1221,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47639133645"
   },
   {
    "i": 72,
@@ -1214,7 +1247,8 @@
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 3.9,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r47639133645"
   },
   {
    "i": 76,
@@ -1222,20 +1256,25 @@
    "t": 207.019,
    "ru": "А зачем зайчику прятаться?",
    "text": "Aber warum muss sich ein Häschen verstecken?",
+   "takes": [
+    2.64,
+    3.81
+   ],
    "src": "piper:",
-   "mos": 3.18,
-   "heard": "Aber warum muss ich ein Häschen verstecken?",
-   "clear": 85.7,
-   "extra": 1,
-   "shift": 1.7,
-   "speed": 1.0,
-   "tempo": 1.01,
-   "over": 0.0,
+   "mos": 3.81,
+   "heard": "Aber warum muss sich ein Häschen verstecken?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.982,
+   "tempo": 1.1,
+   "over": 0.01,
    "sec": 1.86,
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 5.5,
-   "syl": 6.5
+   "syl": 6.4,
+   "pick": "r47774089732"
   },
   {
    "i": 77,
@@ -1256,7 +1295,8 @@
    "window": 4.72,
    "ru_sec": 4.5,
    "syl_ru": 5.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47639133645"
   },
   {
    "i": 78,
@@ -1281,7 +1321,8 @@
    "window": 1.32,
    "ru_sec": 0.73,
    "syl_ru": 4.1,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r47639133645"
   },
   {
    "i": 79,
@@ -1306,7 +1347,8 @@
    "window": 6.44,
    "ru_sec": 6.22,
    "syl_ru": 5.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47639133645"
   },
   {
    "i": 80,
@@ -1314,19 +1356,25 @@
    "t": 221.676,
    "ru": "Ура! Белая шубка меня спасает!",
    "text": "Super! Mein weißer Pelz rettet mich!",
+   "takes": [
+    2.97,
+    3.44
+   ],
    "src": "piper:",
-   "heard": "Super, mein weißer Pilz rettet mich.",
-   "clear": 83.3,
-   "extra": 1,
-   "shift": 1.8,
-   "speed": 1.0,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.16,
+   "mos": 3.44,
+   "heard": "Super, mein weißer Pelz rettet mich.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.2,
+   "speed": 0.92,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 2.32,
    "window": 2.31,
    "ru_sec": 2.08,
    "syl_ru": 4.8,
-   "syl": 4.2
+   "syl": 3.9,
+   "pick": "r47774089732"
   },
   {
    "i": 81,
@@ -1351,7 +1399,8 @@
    "window": 4.32,
    "ru_sec": 4.1,
    "syl_ru": 4.6,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47639133645"
   },
   {
    "i": 87,
@@ -1372,7 +1421,8 @@
    "window": 6.47,
    "ru_sec": 3.85,
    "syl_ru": 2.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r47639133645"
   },
   {
    "i": 88,
@@ -1392,7 +1442,8 @@
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 2.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r47639133645"
   },
   {
    "i": 91,
@@ -1417,7 +1468,8 @@
    "window": 7.52,
    "ru_sec": 4.9,
    "syl_ru": 4.1,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 92,
@@ -1426,18 +1478,20 @@
    "ru": "Угу… Сверху тоже только снег. Зайчика нет!",
    "text": "Schuhu… Von oben auch nur Schnee. Kein Häschen!",
    "src": "piper:",
-   "heard": "Schuhe von oben auch nur Schmäh. Kein Häschen.",
-   "clear": 75.0,
-   "extra": 2,
-   "shift": 2.8,
-   "speed": 0.8,
+   "mos": 3.96,
+   "heard": "Schuhe von oben auch nur Schnee. Kein Häschen.",
+   "clear": 87.5,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.82,
+   "sec": 2.58,
    "window": 4.97,
    "ru_sec": 4.75,
    "syl_ru": 2.7,
-   "syl": 3.9
+   "syl": 4.3,
+   "pick": "r47774089732"
   },
   {
    "i": 95,
@@ -1462,7 +1516,8 @@
    "window": 6.23,
    "ru_sec": 5.11,
    "syl_ru": 4.9,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r47639133645"
   },
   {
    "i": 96,
@@ -1471,18 +1526,19 @@
    "ru": "Ага! Что-то прыгнуло! Вижу зайчика!",
    "text": "Aha! Da ist was gehüpft! Ich seh das Häschen!",
    "src": "piper:",
-   "heard": "Ah, da ist was gehöpft. Ich sehe das Herzchen.",
-   "clear": 55.6,
-   "extra": 4,
-   "shift": 2.3,
-   "speed": 1.0,
+   "heard": "Ah, da ist was gehöpft. Ich seh das Häschen.",
+   "clear": 77.8,
+   "extra": 2,
+   "shift": 2.2,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.72,
+   "sec": 3.15,
    "window": 3.27,
    "ru_sec": 3.05,
    "syl_ru": 3.9,
-   "syl": 4.4
+   "syl": 3.8,
+   "pick": "r47774089732"
   },
   {
    "i": 97,
@@ -1507,7 +1563,8 @@
    "window": 4.16,
    "ru_sec": 3.94,
    "syl_ru": 5.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47639133645"
   },
   {
    "i": 98,
@@ -1515,24 +1572,21 @@
    "t": 274.101,
    "ru": "А ещё на снегу остаются следы. По следам можно найти зайчика.",
    "text": "Und im Schnee bleiben Spuren. An den Spuren kann man das Häschen finden.",
-   "takes": [
-    3.42,
-    3.83
-   ],
    "src": "piper:",
-   "mos": 3.83,
-   "heard": "Und im Schnee bleiben Spuren. An den Spuren kann man das Häuschen finden.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 3.73,
+   "heard": "Und im Schnee bleiben Spuren. An den Spuren kann man das Häschen finden.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.44,
+   "sec": 3.72,
    "window": 4.02,
    "ru_sec": 3.8,
    "syl_ru": 5.5,
-   "syl": 5.2
+   "syl": 4.8,
+   "pick": "r47774089732"
   },
   {
    "i": 99,
@@ -1541,18 +1595,20 @@
    "ru": "А я хитрый! Я петляю. Прыгаю туда, пото́м сюда. И путаю следы!",
    "text": "Aber ich bin schlau! Ich schlage Haken. Ich hüpfe hierhin, dann dorthin. Und verwirre meine Spuren!",
    "src": "piper:",
-   "heard": "Aber ich bin schlau. Ich schlage Hutten. Ich öpfe hierhin, dann dorthin und verwirre meine Spuren.",
-   "clear": 87.5,
-   "extra": 2,
-   "shift": 2.2,
-   "speed": 1.0,
+   "mos": 2.75,
+   "heard": "Aber ich bin schlau. Ich schlage Haken. Ich hüpfe hierhin, dann dorthin und verwirrse meine Spuren.",
+   "clear": 93.8,
+   "extra": 1,
+   "shift": 2.1,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.13,
+   "sec": 5.32,
    "window": 5.44,
    "ru_sec": 5.22,
    "syl_ru": 3.8,
-   "syl": 5.1
+   "syl": 4.9,
+   "pick": "r47774089732"
   },
   {
    "i": 100,
@@ -1572,7 +1628,8 @@
    "window": 2.96,
    "ru_sec": 2.74,
    "syl_ru": 4.0,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47639133645"
   },
   {
    "i": 106,
@@ -1597,7 +1654,8 @@
    "window": 4.35,
    "ru_sec": 4.13,
    "syl_ru": 5.6,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47639133645"
   },
   {
    "i": 108,
@@ -1618,7 +1676,8 @@
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 4.5,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r47639133645"
   },
   {
    "i": 110,
@@ -1643,7 +1702,8 @@
    "window": 3.49,
    "ru_sec": 3.27,
    "syl_ru": 4.3,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 116,
@@ -1668,7 +1728,8 @@
    "window": 5.22,
    "ru_sec": 3.6,
    "syl_ru": 5.8,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r47639133645"
   },
   {
    "i": 117,
@@ -1677,24 +1738,25 @@
    "ru": "А кто ещё зимой белеет? Только зайчики?",
    "text": "Wer wird im Winter noch weiß? Nur Hasen?",
    "takes": [
-    3.54,
-    3.55
+    3.64,
+    3.46
    ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 3.55,
-   "heard": "Wer wird im Winter noch weiß, nur hassen.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 2.2,
-   "speed": 0.9,
+   "mos": 3.64,
+   "heard": "Wer wird im Winter noch weiß? Nur Hasen.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.3,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.5,
+   "sec": 2.19,
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 4.2,
-   "syl": 4.0
+   "syl": 4.6,
+   "pick": "r47774089732"
   },
   {
    "i": 118,
@@ -1719,7 +1781,8 @@
    "window": 5.32,
    "ru_sec": 5.1,
    "syl_ru": 5.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r47639133645"
   },
   {
    "i": 119,
@@ -1744,7 +1807,8 @@
    "window": 4.52,
    "ru_sec": 4.29,
    "syl_ru": 4.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r47639133645"
   },
   {
    "i": 120,
@@ -1769,7 +1833,8 @@
    "window": 4.54,
    "ru_sec": 4.33,
    "syl_ru": 5.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47639133645"
   },
   {
    "i": 121,
@@ -1791,7 +1856,8 @@
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 2.9,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r47639133645"
   },
   {
    "i": 122,
@@ -1816,7 +1882,8 @@
    "window": 5.2,
    "ru_sec": 4.98,
    "syl_ru": 5.4,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47639133645"
   },
   {
    "i": 123,
@@ -1824,19 +1891,25 @@
    "t": 334.979,
    "ru": "Ух ты!",
    "text": "Wow, wie schlau!",
+   "takes": [
+    2.57,
+    2.78
+   ],
    "src": "piper:",
-   "heard": "Wow, wir schauen.",
-   "clear": 33.3,
-   "extra": 2,
-   "shift": 1.6,
-   "speed": 1.45,
-   "tempo": 1.01,
-   "over": 0.01,
-   "sec": 0.89,
+   "mos": 2.78,
+   "heard": "Wow, wie schlau.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.362,
+   "tempo": 1.04,
+   "over": 0.0,
+   "sec": 0.87,
    "window": 0.89,
    "ru_sec": 0.67,
    "syl_ru": 3.0,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r47774089732"
   },
   {
    "i": 124,
@@ -1856,7 +1929,8 @@
    "window": 0.89,
    "ru_sec": 0.62,
    "syl_ru": 3.2,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47639133645"
   },
   {
    "i": 125,
@@ -1881,7 +1955,8 @@
    "window": 5.14,
    "ru_sec": 4.92,
    "syl_ru": 4.9,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47639133645"
   },
   {
    "i": 126,
@@ -1890,18 +1965,20 @@
    "ru": "Верно, Филя! Белочка зимой немножко серая. А зайчик зимой совсем белый.",
    "text": "Richtig, Filya! Das Eichhörnchen ist im Winter etwas grau. Aber das Häschen ist ganz weiß.",
    "src": "mtl:de",
-   "heard": "Richtig, Filia. Das Eichhörnchen ist im Winter etwas kaum. Aber das Häschen ist ganz weiß.",
+   "mos": 2.48,
+   "heard": "Das Eichhörnchen ist im Winter etwas grau, aber das Häschen ist ganz weiß.",
    "clear": 86.7,
-   "extra": 2,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.36,
+   "sec": 4.22,
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.5,
-   "syl": 5.3
+   "syl": 5.4,
+   "pick": "r47774089732"
   },
   {
    "i": 127,
@@ -1926,7 +2003,8 @@
    "window": 4.73,
    "ru_sec": 4.51,
    "syl_ru": 4.2,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r47639133645"
   },
   {
    "i": 128,
@@ -1935,23 +2013,24 @@
    "ru": "Верно! Белый медве́дь живёт далеко на севере. Там снег и лёд почти круглый год. Поэтому ему́ не надо менять шубку.",
    "text": "Richtig! Der Eisbär lebt weit im Norden. Dort gibt es fast das ganze Jahr Schnee und Eis. Darum muss er seinen Pelz nicht wechseln.",
    "takes": [
-    2.45,
-    2.36
+    2.21,
+    2.9
    ],
    "src": "mtl:de",
-   "mos": 2.45,
-   "heard": "Richtig, der Eisbär lebt weit im Norden. Dort gibt es fast das ganze Jahr Schnee und Eis. Darum muss er seinen Pilz nicht wechseln.",
-   "clear": 95.8,
-   "extra": 1,
+   "mos": 2.9,
+   "heard": "Richtig. Der Eisbär lebt weit im Norden. Dort gibt es fast das ganze Jahr Schnee und Eis. Darum muss er seinen Pelz nicht wechseln.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.0,
+   "speed": 1.133,
+   "tempo": 1.22,
    "over": 0.0,
-   "sec": 6.4,
+   "sec": 6.59,
    "window": 6.59,
    "ru_sec": 6.37,
    "syl_ru": 5.7,
-   "syl": 4.8
+   "syl": 4.7,
+   "pick": "r47774089732"
   },
   {
    "i": 129,
@@ -1971,7 +2050,8 @@
    "window": 4.3,
    "ru_sec": 4.08,
    "syl_ru": 4.4,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 130,
@@ -1992,7 +2072,8 @@
    "window": 2.67,
    "ru_sec": 2.44,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r47639133645"
   },
   {
    "i": 136,
@@ -2000,19 +2081,25 @@
    "t": 366.3,
    "ru": "А я хочу, как Филя! Зимой белым, а летом серым!",
    "text": "Ich will so sein wie Filya! Im Winter weiß und im Sommer grau!",
+   "takes": [
+    3.27,
+    3.35
+   ],
    "src": "piper:",
-   "heard": "Ich will so sein nicht für dir. Im Winter weiß und im Sommer grau.",
-   "clear": 84.6,
-   "extra": 3,
-   "shift": 2.3,
+   "mos": 3.35,
+   "heard": "Ich will so sein wie Filia. Im Winter weiß und im Sommer grau.",
+   "clear": 92.3,
+   "extra": 1,
+   "shift": 1.8,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.56,
+   "sec": 3.44,
    "window": 3.89,
    "ru_sec": 3.67,
    "syl_ru": 4.4,
-   "syl": 4.5
+   "syl": 4.7,
+   "pick": "r47774089732"
   },
   {
    "i": 138,
@@ -2037,7 +2124,8 @@
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 4.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47639133645"
   },
   {
    "i": 139,
@@ -2062,7 +2150,8 @@
    "window": 2.76,
    "ru_sec": 2.54,
    "syl_ru": 4.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r47639133645"
   },
   {
    "i": 145,
@@ -2070,24 +2159,21 @@
    "t": 380.771,
    "ru": "А теперь игра! Ви́дно на снегу или не ви́дно? Я спрашиваю, вы отвечаете!",
    "text": "Jetzt ein Spiel! Sieht man es im Schnee oder nicht? Ich frage, ihr antwortet!",
-   "takes": [
-    3.56,
-    3.5
-   ],
    "src": "piper:",
-   "mos": 3.56,
-   "heard": "Jetzt dein Spiel. Sieht man es im Schnee oder nicht? Ich frage. Ihr antwortet.",
-   "clear": 92.9,
-   "extra": 1,
+   "mos": 3.86,
+   "heard": "Jetzt ein Spiel. Sieht man es im Schnee oder nicht? Ich frage. Ihr antwortet.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.49,
+   "sec": 4.39,
    "window": 5.75,
    "ru_sec": 5.53,
    "syl_ru": 4.3,
-   "syl": 4.0
+   "syl": 4.1,
+   "pick": "r47774089732"
   },
   {
    "i": 146,
@@ -2109,7 +2195,8 @@
    "window": 1.25,
    "ru_sec": 1.03,
    "syl_ru": 3.9,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47639133645"
   },
   {
    "i": 147,
@@ -2130,7 +2217,8 @@
    "window": 1.02,
    "ru_sec": 0.8,
    "syl_ru": 3.8,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r47639133645"
   },
   {
    "i": 148,
@@ -2155,7 +2243,8 @@
    "window": 1.02,
    "ru_sec": 0.62,
    "syl_ru": 4.8,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r47639133645"
   },
   {
    "i": 149,
@@ -2181,7 +2270,8 @@
    "window": 1.18,
    "ru_sec": 0.96,
    "syl_ru": 4.2,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 151,
@@ -2189,19 +2279,25 @@
    "t": 391.19,
    "ru": "Ви́дно! Ты рыжий, как морковка!",
    "text": "Sieht man! Du bist ja orange wie eine Karotte!",
+   "takes": [
+    3.02,
+    2.7
+   ],
    "src": "piper:",
-   "heard": "Sieht man. Du bist ja auch range wie eine Karotte.",
+   "mos": 3.02,
+   "heard": "Sieht man, du bist ja orane wie eine Karotte.",
    "clear": 88.9,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
-   "tempo": 1.03,
+   "speed": 1.109,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.37,
+   "sec": 2.11,
    "window": 2.37,
    "ru_sec": 2.15,
    "syl_ru": 4.2,
-   "syl": 5.9
+   "syl": 6.6,
+   "pick": "r47774089732"
   },
   {
    "i": 156,
@@ -2222,7 +2318,8 @@
    "window": 1.43,
    "ru_sec": 1.21,
    "syl_ru": 5.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r47639133645"
   },
   {
    "i": 157,
@@ -2231,23 +2328,24 @@
    "ru": "Не ви́дно! Она белая, как снег!",
    "text": "Sieht man nicht! Es ist weiß wie Schnee!",
    "takes": [
-    2.75,
-    2.6
+    3.14,
+    2.63
    ],
    "src": "mtl:de",
-   "mos": 2.75,
-   "heard": "sieht man nicht, das ist weiß wie Schnee.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 3.14,
+   "heard": "Sieht man nicht. Es ist weiß wie Schnee.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.0,
+   "speed": 1.015,
+   "tempo": 1.26,
    "over": 0.0,
-   "sec": 1.32,
+   "sec": 2.0,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 6.1
+   "syl": 4.0,
+   "pick": "r47774089732"
   },
   {
    "i": 158,
@@ -2269,7 +2367,8 @@
    "window": 1.64,
    "ru_sec": 1.42,
    "syl_ru": 5.6,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r47639133645"
   },
   {
    "i": 160,
@@ -2278,18 +2377,19 @@
    "ru": "Ви́дно! Топа на снегу, как шоколадка!",
    "text": "Sieht man! Topa im Schnee ist wie ein Schokoriegel!",
    "src": "piper:",
-   "heard": "Sieht man, Poppa im Schnee ist du ja ein Schokohödi.",
-   "clear": 66.7,
-   "extra": 4,
-   "shift": 2.8,
-   "speed": 1.0,
+   "heard": "Sieht man? Tropfen im Schnee ist wie ein Schokohidi.",
+   "clear": 77.8,
+   "extra": 2,
+   "shift": 3.5,
+   "speed": 0.926,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.87,
+   "sec": 2.9,
    "window": 2.98,
    "ru_sec": 2.75,
    "syl_ru": 4.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47774089732"
   },
   {
    "i": 166,
@@ -2311,7 +2411,8 @@
    "window": 1.17,
    "ru_sec": 0.95,
    "syl_ru": 4.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47639133645"
   },
   {
    "i": 167,
@@ -2336,7 +2437,8 @@
    "window": 1.78,
    "ru_sec": 1.56,
    "syl_ru": 4.5,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r47639133645"
   },
   {
    "i": 168,
@@ -2362,7 +2464,8 @@
    "window": 1.48,
    "ru_sec": 1.26,
    "syl_ru": 4.8,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r47639133645"
   },
   {
    "i": 169,
@@ -2371,23 +2474,24 @@
    "ru": "Зимой лягушка спит под водой. Её на снегу вообще нет!",
    "text": "Im Winter schläft der Frosch unter Wasser. Im Schnee ist er gar nicht!",
    "takes": [
-    2.95,
-    2.48
+    2.75,
+    2.13
    ],
    "src": "mtl:de",
-   "mos": 2.95,
-   "heard": "Im Winter schläft der Frosch unter Wasser. Im Schnee hisst er gar nicht.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 2.75,
+   "heard": "Im Winter schläft der Frosch unter Wasser. Im Schnee ist er gar nicht.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.138,
-   "tempo": 1.1,
+   "speed": 1.407,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.45,
+   "sec": 3.17,
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 5.0,
-   "syl": 4.6
+   "syl": 5.0,
+   "pick": "r47774089732"
   },
   {
    "i": 175,
@@ -2408,7 +2512,8 @@
    "window": 1.24,
    "ru_sec": 1.02,
    "syl_ru": 3.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 176,
@@ -2433,32 +2538,34 @@
    "window": 2.25,
    "ru_sec": 2.03,
    "syl_ru": 3.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 182,
    "name": "Пик",
    "t": 424.187,
    "ru": "Давайте вспомним, что мы узнали.",
-   "text": "Erinnern wir uns, was wir gelernt haben.",
+   "text": "Was haben wir gelernt?",
    "takes": [
-    2.91,
-    2.56
+    3.05,
+    2.17
    ],
    "src": "mtl:de",
-   "mos": 2.91,
-   "heard": "Erinnern wir uns, was wir gelernt haben.",
+   "mos": 3.05,
+   "heard": "Was haben wir gelernt?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.178,
-   "tempo": 1.42,
-   "over": 0.18,
-   "sec": 2.08,
+   "speed": 1.45,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.31,
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.3
+   "syl": 4.6,
+   "pick": "r47774089732"
   },
   {
    "i": 183,
@@ -2483,7 +2590,8 @@
    "window": 5.48,
    "ru_sec": 5.26,
    "syl_ru": 4.6,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r47639133645"
   },
   {
    "i": 184,
@@ -2504,7 +2612,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 4.7,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47639133645"
   },
   {
    "i": 185,
@@ -2529,7 +2638,8 @@
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 5.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r47639133645"
   },
   {
    "i": 186,
@@ -2550,7 +2660,8 @@
    "window": 4.24,
    "ru_sec": 4.02,
    "syl_ru": 5.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r47639133645"
   },
   {
    "i": 187,
@@ -2559,23 +2670,24 @@
    "ru": "А в каждой белой шерстинке воздух. Поэтому шубка тёплая!",
    "text": "Und in jedem weißen Härchen ist Luft. Darum ist der Pelz warm!",
    "takes": [
-    2.58,
-    3.38
+    2.75,
+    3.16
    ],
    "src": "piper:",
-   "mos": 3.38,
-   "heard": "Und in jedem weißen Härchen ist Luft. Garum ist der Pelz warm.",
-   "clear": 91.7,
-   "extra": 1,
+   "mos": 3.16,
+   "heard": "Und in jedem weißen Härchen ist Luft. Darum ist der Pelz warm.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.39,
+   "sec": 3.56,
    "window": 4.38,
    "ru_sec": 4.16,
    "syl_ru": 4.1,
-   "syl": 4.7
+   "syl": 4.5,
+   "pick": "r47774089732"
   },
   {
    "i": 188,
@@ -2600,7 +2712,8 @@
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 3.6,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47639133645"
   },
   {
    "i": 189,
@@ -2625,7 +2738,8 @@
    "window": 5.24,
    "ru_sec": 5.02,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r47639133645"
   },
   {
    "i": 190,
@@ -2650,7 +2764,8 @@
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 6.8,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47639133645"
   },
   {
    "i": 191,
@@ -2675,7 +2790,8 @@
    "window": 2.57,
    "ru_sec": 2.35,
    "syl_ru": 5.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r47639133645"
   },
   {
    "i": 192,
@@ -2695,7 +2811,8 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 4.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r47639133645"
   },
   {
    "i": 198,
@@ -2720,7 +2837,8 @@
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 3.7,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r47639133645"
   },
   {
    "i": 199,
@@ -2745,7 +2863,8 @@
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 3.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r47639133645"
   },
   {
    "i": 200,
@@ -2766,7 +2885,8 @@
    "window": 6.23,
    "ru_sec": 4.41,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r47639133645"
   },
   {
    "i": 201,
@@ -2791,7 +2911,8 @@
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r47639133645"
   }
  ],
  "mos_avg": 3.24,
@@ -2812,5 +2933,9 @@
   166,
   168,
   175
- ]
+ ],
+ "picks": {
+  "r47774089732": 31,
+  "r47639133645": 85
+ }
 }
