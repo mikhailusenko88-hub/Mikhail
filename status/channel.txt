@@ -1,0 +1,29 @@
+ОФОРМЛЕНИЕ КАНАЛА: описание 462 знаков, ключевые слова: да, баннер: да
+
+Название: Ghar Ki Chat
+Адрес: @gharkichathindi
+Ссылка: https://www.youtube.com/channel/UCCRN6OoNQydbry0DY2JHLiw
+Страна: — НЕ УКАЗАНА
+Ключевые слова: — нет
+Для детей: None (сам указал: None)
+Фото: https://yt3.ggpht.com/ytc/AIdro_kVfxBemKTXVOvYzuHj3r_aqBBGDF_m8iUtvR9qB3klUkFKm43FfQihtLRU7-euWiffJg=s800-c-k-c0x00ffffff-no-rj
+Шапка: есть
+Подписчики: 0 · роликов: 1
+Описание:
+— пусто
+
+--- журнал (время Индии) ---
+02:41:15 режим branding, событие push
+02:41:16 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+02:41:18 баннер: 200 {
+  "kind": "youtube#channelBannerResource",
+  "etag": "9cPOKVKbnhiIMLsPIyBgOZJ8HKc",
+  "url": "https://yt3.googleusercontent.com/SShQRyNvwZ8jgLVfhzzlk-9ptoCbuioTlHrEW1pQ1fR-wRoK4kSrC1mKcXs0dhASDm70uo
+02:41:18 канал: 200 {
+  "kind": "youtube#channel",
+  "etag": "UBm2xJr0H-HLo6LwwgpOIIAGGK8",
+  "id": "UCCRN6OoNQydbry0DY2JHLiw",
+  "brandingSettings": {
+    "channel": {
+      "title": "Ghar Ki Chat",
+      "description": "Ghar Ki Chat 😂 — har ghar ki family chats!\n\nMummy ka \"khana khaya?\", Papa ke good morning forw
