@@ -1,19 +1,19 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/c15080e6-cfdd-47c2-a71d-757e6c775ddf
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D1%81%D1%82%D0%B5%D0%BD%D0%B0%20%D0%B7%D0%B0%20%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D0%B7%D0%BE%D1%80%D0%BE%D0%BC%20&uil=ru&lr=2&sn=10
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 08 Dec 2026 06:36:57 GMT
-Content-Type: application/json
-Content-Length: 43
-Connection: close
-Cache-Control: no-store
 X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+X-XSS-Protection: 1; mode=block
+Content-Type: application/json; charset=utf-8
+Set-Cookie: _yasc=b1APVV2fTr0Z4Ry+s0IL6TrR4fP9RzcDdArz8SIrWcVPOA49vfsCSIXS04m6nLwe0uct9Eg=; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:00 GMT; SameSite=None; Secure
+Set-Cookie: pi=Cmj5x+/jK60Lt3pFCHK9Och39lMksf7MmEjZSXXiLmWERyWAvQPpTBFcE6KLLuiycm55rZk/CiUYG2TfVPhhC3Itl24=; Expires=Thu, 07-Dec-2028 06:38:00 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=rbyLzIQEw2awHIur0UcBzfcMBqLG4HsxagiZNYWi0180TBm1rWpucADmunHb7UkYk1tqevjLUCkm8NQNGBN6KYZXRS4=; Expires=Thu, 07-Dec-2028 06:38:00 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=215364201796711880; Expires=Thu, 07-Dec-2028 06:38:00 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=1948766341796711880; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:00 GMT; Secure; HttpOnly; Partitioned
+Cache-Control: private, max-age=60
+Content-Length: 708
+Content-Disposition: attachment; filename="f.txt"
+Connection: Close
 
-{"error":"","sent_at":"","status":"saved"}
+["стена за телевизором ",["стена за телевизором в гостиной дизайн","стена за телевизором в гостиной оформление","стена за телевизором в гостиной","стена за телевизором дизайн","акцентная стена за телевизором","стена за телевизором","стена для телевизора дизайн","стена для телевизора дизайн в гостиную","зона за телевизором дизайн","стена для телевизора дизайн в гостиную в современном стиле"]]
 
 ССЫЛКИ:

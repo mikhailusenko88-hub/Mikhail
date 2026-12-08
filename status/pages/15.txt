@@ -1,0 +1,19 @@
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D1%81%D1%82%D0%B5%D0%BD%D0%B0%20%D1%81%20%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D0%B7%D0%BE%D1%80%D0%BE%D0%BC%20%D0%B2%20%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%BE%D0%B9%20&uil=ru&lr=2&sn=10
+КОД: 200
+ЗАГОЛОВКИ:
+Content-Type: application/json; charset=utf-8
+X-XSS-Protection: 1; mode=block
+Content-Length: 1003
+Cache-Control: private, max-age=60
+Set-Cookie: _yasc=MtJ+Dem7roBTXedA0kI4tDK4XKw/CsYn7T/fv0QHAOPvexpHJ7AzeESn3lbwi0TN2me8QjQ=; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:11 GMT; SameSite=None; Secure
+Set-Cookie: pi=GVkGxrS7XkcVvxtG3pyf46CNhbz1gaFkyXt6k4Y9M0mXG0qM0Rj+xaQrD+ORM0j4fHWSu6PLhxtViRr1f7RQjsr8Zl4=; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=cj+uaBsGq8Npz/WIaIbJI8gH8OeqGMZpJWIx5lHC2Iafr9+421zH9aPiDrX60QspbmElpMYhcQI6a0Ex8+N8Vt/Mp9Q=; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=9277582211796711891; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=6147843401796711891; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:11 GMT; Secure; HttpOnly; Partitioned
+X-Content-Type-Options: nosniff
+Content-Disposition: attachment; filename="f.txt"
+Connection: Close
+
+["стена с телевизором в гостиной ",["стена с телевизором в гостиной оформление","стена с телевизором в гостиной оформление в современном стиле","стена с телевизором в гостиной оформление в современном стиле фото","стена с телевизором в гостиной дизайн","акцентная стена в гостиной с телевизором в современном стиле","акцентная стена в гостиной с телевизором в современном","акцентная стена в гостиной с телевизором","декоративная стена в гостиной с телевизором","стена с камином и телевизором в интерьере гостиной фото","стена с телевизором в гостиной"]]
+
+ССЫЛКИ:

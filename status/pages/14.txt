@@ -1,0 +1,19 @@
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D1%82%D0%B2%20%D1%81%D1%82%D0%B5%D0%BD%D0%B0%20&uil=ru&lr=2&sn=10
+КОД: 200
+ЗАГОЛОВКИ:
+Cache-Control: private, max-age=60
+Set-Cookie: _yasc=CqAWN/LQ+8tuayOQjPUHEIrZIsTI1hIbEzR8OtCsEW/3dNZBjuM6dVat07RQqT2Ync4FYG8=; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:11 GMT; SameSite=None; Secure
+Set-Cookie: pi=7c0LcojuALOHmV/ttIwf7/sV8mxOFrjaru3gPgAS4pCGcQN5X99LIoD7rsRiKdbMmVqu2IYgEUSmKaM4gy3P+/mXWIw=; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=Zs8yOvfkoww+ZlzEwIqPX27noEPdss5VyowErynlhKu3JFWxTWaGELAfEvWFWG0F739Id8Dd9HFJ+TnGlon3cPa8SEc=; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=4657792541796711891; Expires=Thu, 07-Dec-2028 06:38:11 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=9035961261796711891; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:11 GMT; Secure; HttpOnly; Partitioned
+Content-Length: 385
+X-XSS-Protection: 1; mode=block
+Content-Disposition: attachment; filename="f.txt"
+X-Content-Type-Options: nosniff
+Connection: Close
+Content-Type: application/json; charset=utf-8
+
+["тв стена ",["тв стена в гостиной дизайн","тв стена в гостиной","стена под тв","стена под тв дизайн","стена под тв зону","стена с тв дизайнерская идея","реечная стена за тв","стена за тв","стена для тв зоны","стена тв зона"]]
+
+ССЫЛКИ:

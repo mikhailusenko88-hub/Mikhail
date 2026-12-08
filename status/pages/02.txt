@@ -1,19 +1,19 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/916ed8c4-1ae8-47b5-95d3-fc15ddb4c468
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D1%82%D0%B2%20%D0%B7%D0%BE%D0%BD%D0%B0%20&uil=ru&lr=2&sn=10
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 08 Dec 2026 06:36:58 GMT
-Content-Type: application/json
-Content-Length: 67
-Connection: close
-Cache-Control: no-store
+Content-Type: application/json; charset=utf-8
+Cache-Control: private, max-age=60
+Set-Cookie: _yasc=sAGgbPCYg+EjHuAcJI850JHuFH2ygcs0YTJ/DLi7ls5UpxGuL6NpNbZe2Lrewubj8Rz2SjI=; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:01 GMT; SameSite=None; Secure
+Set-Cookie: pi=CayrpgI3vkJ3cXGXn2YNGzu7cXsLKtYimUBljhxACtzgxU9y+xz3FHg6RJcE4YYsvj/9KttIgkP64sdlGpi9cHgXhMM=; Expires=Thu, 07-Dec-2028 06:38:01 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=5kDSL5eFw8dYKtQjVb7RTqtmEXK5C7E2+kqBTgr0GMgJaPmsbEyb/z8fUNIZqw6ep75DwYjNF4EM53ZYDYnJDXeqz7U=; Expires=Thu, 07-Dec-2028 06:38:01 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=8476117871796711881; Expires=Thu, 07-Dec-2028 06:38:01 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=2661986611796711881; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:01 GMT; Secure; HttpOnly; Partitioned
 X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
+Connection: Close
+X-XSS-Protection: 1; mode=block
+Content-Length: 519
+Content-Disposition: attachment; filename="f.txt"
 
-{"error":"","sent_at":"2026-12-08T09:36:04+03:00","status":"sent"}
+["тв зона ",["тв зона в гостиной в современном стиле","тв зона в гостиной","тв зона с подсветкой","тв зона 2026","тв зона купить","тв зона с рейками и тумбой","тв зона с камином","тв зона в гостиной в современном стиле 2025","тв зона в гостиной в современном стиле фото","тв зона гибкий мрамор и рейки"]]
 
 ССЫЛКИ:

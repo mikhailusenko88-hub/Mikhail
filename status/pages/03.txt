@@ -1,0 +1,19 @@
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D0%B7%D0%BE%D0%BD%D0%B0%20%D1%82%D0%B2%20%D0%B2%20%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%BE%D0%B9%20&uil=ru&lr=2&sn=10
+КОД: 200
+ЗАГОЛОВКИ:
+Content-Type: application/json; charset=utf-8
+Connection: Close
+Set-Cookie: _yasc=40QNFnUgUT7qlTyaw+ck+Oz3ZlXyITAsnose6MkQv6ulSF61Z9LfhPtEETz96+mB+uvzbw==; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:02 GMT; SameSite=None; Secure
+Set-Cookie: pi=3V8ePZyqELdkpwE59iz5R6/tZNJoJB2+7dKUyN4kRHLfMPPsBjBFLFXcpdb1BgRl3IXCyw/DPDw5ttkPuKoiKENZfsM=; Expires=Thu, 07-Dec-2028 06:38:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=YCJyyOWaxA6VtnsU+CkQfTxvTx+omW9naovyXqPOdZkUg/OnjgpVmNr4hTtDDm8etYVDomER4THgSoW95360QUzK1CQ=; Expires=Thu, 07-Dec-2028 06:38:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=6895396071796711882; Expires=Thu, 07-Dec-2028 06:38:02 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=8444770591796711882; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:02 GMT; Secure; HttpOnly; Partitioned
+Content-Disposition: attachment; filename="f.txt"
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: private, max-age=60
+Content-Length: 815
+
+["зона тв в гостиной ",["зона тв в гостиной в современном стиле дизайн","зона тв в гостиной в современном стиле","зона тв в гостиной в современном стиле дизайн фото","зона тв в гостиной фото","зона тв в гостиной в современном стиле дизайн фото интерьера","зона тв в гостиной в современном","зона тв в гостиной в современном стиле фото","зона тв в гостиной в современном стиле 2026","зона тв в гостиной дизайн","зона тв в гостиной в современном стиле с рейками"]]
+
+ССЫЛКИ:

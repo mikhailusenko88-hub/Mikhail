@@ -1,0 +1,19 @@
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D1%80%D0%B5%D0%B9%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%82%D0%B2%20%D0%B7%D0%BE%D0%BD%D1%8B%20&uil=ru&lr=2&sn=10
+КОД: 200
+ЗАГОЛОВКИ:
+X-Content-Type-Options: nosniff
+Cache-Control: private, max-age=60
+Content-Type: application/json; charset=utf-8
+Content-Length: 178
+Content-Disposition: attachment; filename="f.txt"
+Set-Cookie: _yasc=dHpQjqUqTIb69M54Tu+Kf6S0TYNZUElSN+wTOhns0233a7ggMr/jqBzKlBJFHXJrtSn/hbw=; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:10 GMT; SameSite=None; Secure
+Set-Cookie: pi=ZXPg+OKEtKSGwurmu8wmcT/MfNHlJLRqIOt0YFnUR2qpHpd8PmL5zWxtCKsKAuEFUpPoH45FECeko8H+vgGAutHjvfA=; Expires=Thu, 07-Dec-2028 06:38:10 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=kEEysl+X2DArqLzAyRnHPEn4c4UMWonuoDeI9mreODNNCuKIC25cY8v5xmDJs0WaP4v7QtDNGHFOzcLJJhbEaj46M9s=; Expires=Thu, 07-Dec-2028 06:38:10 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=5587931891796711890; Expires=Thu, 07-Dec-2028 06:38:10 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=700893371796711890; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:10 GMT; Secure; HttpOnly; Partitioned
+X-XSS-Protection: 1; mode=block
+Connection: Close
+
+["рейки для тв зоны ",["рейки для тв зоны декоративные","купить рейки для тв зоны","рейки для тв зоны"]]
+
+ССЫЛКИ:

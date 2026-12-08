@@ -1,0 +1,19 @@
+URL: https://suggest.yandex.ru/suggest-ff.cgi?part=%D0%B8%D0%B7%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%B8%D0%B7%20%D1%80%D0%B5%D0%B5%D0%BA%20&uil=ru&lr=2&sn=10
+КОД: 200
+ЗАГОЛОВКИ:
+Content-Disposition: attachment; filename="f.txt"
+Cache-Control: private, max-age=60
+X-Content-Type-Options: nosniff
+Set-Cookie: _yasc=u6YFUsl/E+1PZmnx3urVNm4mkRC6rf0Gjw0L5mFYikIEErfvNKstGTxyWUrKCwnl3ADVdg==; domain=.yandex.ru; path=/; expires=Fri, 05 Dec 2036 06:38:15 GMT; SameSite=None; Secure
+Set-Cookie: pi=lcIq2HDjaRX/vGTipwkLNcqcZLBBZF2uqVlImEtyrndxcR+il4KKwRapB/M+q35Un8yo+Lox00AuTESMsWYV6mXye+s=; Expires=Thu, 07-Dec-2028 06:38:15 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=tqSfF4YeZDI0b1WCgSdEA+dZzaeWHMRS9CrpoRFrIFX7j75ezCy7tJurqNyId6eI3/1y5pGJf58MJBjlpl08WGd/mCE=; Expires=Thu, 07-Dec-2028 06:38:15 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=7345525281796711895; Expires=Thu, 07-Dec-2028 06:38:15 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=2879841741796711895; Path=/; Domain=.yandex.ru; Expires=Wed, 08 Dec 2027 06:38:15 GMT; Secure; HttpOnly; Partitioned
+Content-Type: application/json; charset=utf-8
+Content-Length: 124
+Connection: Close
+X-XSS-Protection: 1; mode=block
+
+["изголовье из реек ",["изголовье кровати из реек","изголовье из реек"]]
+
+ССЫЛКИ:
