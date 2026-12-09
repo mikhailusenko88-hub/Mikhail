@@ -323,7 +323,15 @@ def main():
         if l.startswith("rss-retry:"):
             os.environ["RSS_RETRY_MIN"] = l.split(":", 1)[1].strip() or "0"
     # детские каналы (kids.txt, «Время выкладки» Барсика): строка «kids», полный обход и вечерний запуск
-    kids = "kids" in lines or (daily and (full or now_dt.hour in (17, 18, 19)))
+    # GitHub часто запускает расписание с опозданием на 1–2 ч (06:23 → 07:59), поэтому не по часу,
+    # а по возрасту прошлого сбора: если ему 10 ч и больше — собрать (выходит 2–3 снимка в сутки).
+    kids_age_h = 99.0
+    try:
+        _kl = json.loads(Path("status/kids/last.json").read_text(encoding="utf-8"))
+        kids_age_h = (now_dt.replace(tzinfo=None) - datetime.strptime(_kl["checked"], "%Y-%m-%d %H:%M")).total_seconds() / 3600
+    except Exception:  # noqa: BLE001
+        pass
+    kids = "kids" in lines or (daily and kids_age_h >= 10)
     lines = [l for l in lines if l != "kids"]
     handles = [l.lstrip("@") for l in lines
                if l and not l.startswith("#") and not l.startswith(("video:", "info:", "scan:", "rss-retry:"))]
