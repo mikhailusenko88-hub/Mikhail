@@ -26,7 +26,9 @@ jobs:
       - name: Собрать данные
         run: |
           H=$(date -u +%H)
-          if [ "$H" = "06" ] || [ "${{ github.event.inputs.full }}" = "1" ]; then export YT_FULL=1; fi
+          # полный обход — запуск «06:23»; GitHub часто опаздывает на 1–2 ч (07:42–08:25 в декабре), поэтому 06–09
+          case "$H" in 06|07|08|09) export YT_FULL=1;; esac
+          if [ "${{ github.event.inputs.full }}" = "1" ]; then export YT_FULL=1; fi
           python3 yt_check.py --daily
           [ -f tools/yt_report.py ] && python3 tools/yt_report.py || true
       - name: Сохранить
