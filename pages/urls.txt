@@ -1,4 +1,5 @@
-https://crm.nashdekor.ru/api/outbox/status/fa18dc22-2fbd-4113-a060-b0c3457c2e8f
-https://crm.nashdekor.ru/api/outbox/status/27dab3f1-d1ff-446c-988b-7b525e36272f
-https://crm.nashdekor.ru/api/outbox/status/ea0f17dc-4fef-4cc7-89b1-8ac85d615368
-https://crm.nashdekor.ru/api/outbox/status/fe0d3bbe-01c6-4e84-a0da-7a14eab7db7c
+https://interio-lab.ru
+https://ladiza.ru
+http://www.ds-melange.spb.ru
+https://renovazzio.ru
+https://indigo-ds.ru

@@ -1,19 +1,4 @@
-# студии peterburg2 стр. 2–3, 09.12
-site https://algoritm7.ru
-site https://caryatide.ru
-site https://interio-lab.ru
-site https://ladiza.ru
-site https://lovekvartira.ru
-site https://ds-melange.spb.ru
-site https://mk-interio.com
-site https://renovazzio.ru
-site https://sky3d.ru
-site https://vis-art.su
-site https://aster-design.ru
-site https://d-h.ru
-site https://neexdesign.com
-site https://ritrus.ru
-site https://envy.su
-site https://trds.ru
-site https://indigo-ds.ru
-site https://interiopro.ru
+# MX студий стр. 2–3, 09.12
+mx interio-lab.ru
+mx renovazzio.ru
+mx indigo-ds.ru
