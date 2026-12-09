@@ -99,3 +99,4 @@
 | 2026-12-08 | 1 | chat №6 | uz_qaynona | https://youtube.com/shorts/Amk_x5Fb9uw | public |
 | 2026-12-08 | 2 | chat №7 | uz_taksi | https://youtube.com/shorts/RRPs9gBD3v8 | public |
 | 2026-12-08 | 3 | chat №8 | uz_guruh_tort_2 | https://youtube.com/shorts/gb-xf2c1_Do | public |
+| 2026-12-09 | 4 | chat №9 | uz_buvi_ok | https://youtube.com/shorts/5WXt6rBv9-c | public |

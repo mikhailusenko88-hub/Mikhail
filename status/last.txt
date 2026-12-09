@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-08 слот 3: переписка №8 uz_guruh_tort_2 https://youtube.com/shorts/gb-xf2c1_Do, за 55 с
+ВЫЛОЖЕНО 2026-12-09 слот 4: переписка №9 uz_buvi_ok https://youtube.com/shorts/5WXt6rBv9-c, за 54 с
 
 {
- "title": "Oila guruhi: «Tortni kim yedi?» 2-qism 😂 Yozishma · Семейный чат #shorts",
- "description": "1-qism: https://youtube.com/shorts/wfzNAMPRWmw\n\nOila guruhi 🙂\n\nOyim: Yangi tort oldim. Bu safar hech kim tegmasin! 😠\nAkam: Biz tegmaymiz\nDadam: Mushukka ham aytib qoʻyinglar 🙂\nMen: Ertalab qarasam, tortning yarmi yoʻq 👀\nOyim: Oshxonaga kamera qoʻygan edim 🤔\nSinglim: Kim ekan?\nOyim: Mushuk… va dadalaring 😠\nDadam: Mushuk boshladi, men faqat yordam berdim 😅\n\nПереписка (перевод):\nМама: — Купила новый торт. В этот раз чтобы никто не трогал! 😠\nБрат: — Мы не тронем\nПапа: — Кошке тоже скажите 🙂\nЯ: — Утром смотрю — половины торта нет 👀\nМама: — Я поставила на кухне камеру 🤔\nСестрёнка: — И кто это?\nМама: — Кошка… и ваш папа 😠\nПапа: — Кошка начала, я только помог 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Buvijon: «Ok nima degani?» 😂 Yozishma · Переписка с бабушкой #shorts",
+ "description": "Buvijon bilan yozishma 🙂\n\n— Nabiram, «ok» nima degani?\n— «Xoʻp» degani, buvijon\n— Unda nega «xoʻp» deb yozmaysan?\n— Tezroq boʻlishi uchun 🙂\n— Men senga 3 soat osh pishirdim. Sen 2 ta harfga erinasanmi? 😠\n— Xoʻp, buvijon ❤️\n— Ana endi ok 🙂\n\nПереписка (перевод):\n— Внучек, что значит «ок»?\n— Значит «хорошо», бабуль\n— Тогда почему не пишешь «хорошо»?\n— Чтобы быстрее 🙂\n— Я тебе 3 часа плов варила. А тебе 2 буквы лень? 😠\n— Хорошо, бабуля ❤️\n— Вот теперь ок 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:40:00 режим publish, событие workflow_dispatch
-19:40:01 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:40:16 комментарии: роликов просмотрено: 15, комментариев: 22
-19:40:16 комментариев новых: 6, просьб: 0
-19:40:19   переписка uz_guruh_tort_2: 8 сообщений, ролик 26.0 с
-19:40:52 переписка uz_guruh_tort_2 отрендерена за 36 с
-19:40:52 переписка №8: uz_guruh_tort_2 (chat/uz_guruh_tort_2.mp4, 2.7 МБ)
-19:40:54 YouTube: https://youtube.com/shorts/gb-xf2c1_Do
-19:40:55 в плейлисте
-19:40:55 статус: public uploaded
+07:35:32 режим publish, событие workflow_dispatch
+07:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+07:35:49 комментарии: роликов просмотрено: 15, комментариев: 23
+07:35:49 комментариев новых: 1, просьб: 0
+07:35:52   переписка uz_buvi_ok: 7 сообщений, ролик 20.4 с
+07:36:22 переписка uz_buvi_ok отрендерена за 33 с
+07:36:22 переписка №9: uz_buvi_ok (chat/uz_buvi_ok.mp4, 1.8 МБ)
+07:36:24 YouTube: https://youtube.com/shorts/5WXt6rBv9-c
+07:36:25 в плейлисте
+07:36:25 статус: public uploaded

@@ -2006,6 +2006,16 @@
    "link": "https://youtube.com/shorts/gb-xf2c1_Do",
    "title": "Oila guruhi: «Tortni kim yedi?» 2-qism 😂 Yozishma · Семейный чат #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 4,
+   "league": "chat",
+   "no": 9,
+   "final": false,
+   "link": "https://youtube.com/shorts/5WXt6rBv9-c",
+   "title": "Buvijon: «Ok nima degani?» 😂 Yozishma · Переписка с бабушкой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2034,7 +2044,8 @@
   "Ugyo33d2SVBd86zAjmB4AaABAg",
   "UgzTHyy2LfeqkgSNrst4AaABAg",
   "UgzY8-slD7YTLBBDlqJ4AaABAg",
-  "UgyaVQ1xRJ1BMQ-w1_14AaABAg"
+  "UgyaVQ1xRJ1BMQ-w1_14AaABAg",
+  "UgyaCZPJpt03AnP2oHh4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2724,6 +2735,7 @@
   "uz_xotin_kun",
   "uz_qaynona",
   "uz_taksi",
-  "uz_guruh_tort_2"
+  "uz_guruh_tort_2",
+  "uz_buvi_ok"
  ]
 }
