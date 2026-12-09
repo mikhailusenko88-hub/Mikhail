@@ -1,2 +1,2 @@
-# 09.12.2026 01:49 МСК — ночная проба id _pre (Claude): 48b
-48b id 8 tag=_pre src=id_pre
+# 09.12.2026 06:00 МСК — ночная проба id _rf (Claude): 46b
+46b id 8 tag=_rf src=id_rf
