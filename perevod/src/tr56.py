@@ -637,3 +637,6 @@ T = [
  "Yılbaşı ağacına neden ışık takarız? İşte bilmece, yarın öğreneceğiz!", "Kenapa pohon cemara dihias lampu? Ini teka-teki! Bésok kita cari tahu!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
+
+# 09.12: в сборке 56b реплика Рона — «маленькую ёлку» (ёлка обычного размера); перевод тот же
+T += [('Смотрите, мы нарядили маленькую ёлку! Огоньки мигают!', 'Look! We decorated the Christmas tree! The lights are twinkling!', '¡Miren! ¡Adornamos el árbol! ¡Las luces parpadean!', 'Olhem! Enfeitamos a árvore! As luzinhas piscam!', 'देखो! हमने नए साल का पेड़ सजाया! बत्तियाँ टिमटिमा रही हैं!', 'Schaut! Wir haben den Weihnachtsbaum geschmückt! Die Lichter blinken!', 'Regardez ! On a décoré le sapin ! Les lumières clignotent !', 'انظروا! زينا الشجرة! الأضواء تومض!', '見て！もみの木を、かざったよ！あかりが、ピカピカしてる！', 'Bakın, ağacı süsledik, ışıklar yanıp sönüyor!', 'Lihat! Kita sudah menghias pohon cemara! Lampunya berkedip!')]
