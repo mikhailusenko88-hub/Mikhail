@@ -30,6 +30,16 @@ done
 sub=$(echo | timeout 15 openssl s_client -starttls smtp -connect $IP:587 -servername mail.$D 2>/dev/null | openssl x509 -noout -subject -enddate 2>/dev/null | tr '\n' ' ')
 [[ -n $sub ]] && ok "порт 587 (STARTTLS): $sub" || no "порт 587 не отвечает"
 echo "- порт 25 из GitHub не проверить (у раннеров закрыт исходящий 25)"
+echo; echo "## Чёрные списки (DNSBL): пусто = не в списке; 127.255.255.x — список не отвечает этому DNS"
+R=$(echo $IP | awk -F. '{print $4"."$3"."$2"."$1}')
+for L in zen.spamhaus.org b.barracudacentral.org bl.spamcop.net dnsbl-1.uceprotect.net dnsbl-2.uceprotect.net psbl.surriel.com bl.mailspike.net ix.dnsbl.manitu.net; do
+  r=$(timeout 10 dig +short +time=3 +tries=1 $R.$L A 2>/dev/null | tr '\n' ' ')
+  [[ -z $r ]] && ok "IP $IP — нет в $L" || no "IP $IP в $L: $r"
+done
+for L in dbl.spamhaus.org multi.surbl.org multi.uribl.com; do
+  r=$(timeout 10 dig +short +time=3 +tries=1 $D.$L A 2>/dev/null | tr '\n' ' ')
+  [[ -z $r ]] && ok "домен $D — нет в $L" || no "домен $D в $L: $r"
+done
 echo; echo "## Сайты"
 for u in https://$D/ https://mail.$D/ https://crm.$D/login https://mail.$D/pochta-dns.txt; do
   c=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' "$u" 2>/dev/null || echo ERR)
