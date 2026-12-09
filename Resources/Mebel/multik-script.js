@@ -11,7 +11,9 @@ function picOf(t) { t = String(t || '').toLowerCase().replace(/ё/g, 'е');   //
   let best = null, bi = 1e9; for (const [k, re] of P) { const m = t.match(re); if (m && m.index < bi) { bi = m.index; best = k; } }
   if (!best) return null;
   if (best === 'fir' || best === 'birch') return /берез/.test(t) ? 'firbirch' : 'fir';
-  if (best === 'ice') return /(вод|пленк)/.test(t) ? 'icewater' : 'ice';
+  if (best === 'ice') return /(пруд|озер|речк|(^|[^а-я])рек[аеиу]([^а-я]|$))/.test(t) ? 'pond' : /(вод|пленк)/.test(t) ? 'icewater' : 'ice';   // 09.12.2026: «лёд на пруду» — пруд в разрезе (снег, лёд, вода, рыбки у дна), а не кубик льда
+  if (best === 'stars' && /лун/.test(t) && /снег/.test(t)) return 'moonsnow';   // 09.12.2026: «ночь, луна и снег» — путь света солнце → луна → снег → глаза
+  if (best === 'snowflake' && /(сух|колюч|рассып|липк|липн|прилип|слип)/.test(t)) return 'flakes2';   // 09.12.2026: сухие снежинки рассыпаются, мокрые слипаются в снежок
   if ((best === 'winter' || best === 'cloud') && /(мороз|зим|снег)/.test(t) && /(облач|(^|[^а-я])пар)/.test(t)) return 'breath';
   return best; }
 const has = (t, re) => re.test(t);
