@@ -1,6 +1,6 @@
 # Снятые страницы
 
-- 01 200 https://t.me/s/nashdekorspb (3781 симв.)
-- 02 200 https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1299 симв.)
-- 03 200 https://max-catalog.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1265 симв.)
-- 04 200 https://vsepromax.com/channels/interer-i-stroitelstvo/ (8091 симв.)
+- 01 200 https://nashdekor.ru/ (5084 симв.)
+- 02 200 https://kabinetdizaynera.ru/ (379 симв.)
+- 03 200 https://profi.ru/geo-spb/remont/ (102209 симв.)
+- 04 200 https://t.me/s/nashdekorspb?before=95 (3781 симв.)
