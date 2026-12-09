@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 1: переписка №2 hi_saas_mehmaan https://youtube.com/shorts/fE_uceawMEc, за 19 с
+ВЫЛОЖЕНО 2026-12-09 слот 2: переписка №3 hi_group_ladoo https://youtube.com/shorts/J_n1JnuDIqY, за 42 с
 
 {
- "title": "Saasu Maa: «Kal thode mehmaan aa rahe hain» 😳 | Family Chat #shorts",
- "description": "Saasu Maa: «Kal thode mehmaan aa rahe hain» 😳 | Family Chat\n\nMummy ji: Bahu, kal thode mehmaan aa rahe hain\nMain: Ji mummy ji. Kitne log?\nMummy ji: Bas thode se 🙂\nMain: Phir bhi, kitne?\nMummy ji: 40 🙂\nMain: 40?? 👀\nMummy ji: Baaki shaam ko aayenge 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "12 ladoo the… ab 3 hain 😳 | Family Group Chat #shorts",
+ "description": "12 ladoo the… ab 3 hain 😳 | Family Group Chat\n\nMummy: Dabbe mein 12 ladoo the. Ab 3 hain 😠\nBhaiya: Maine 2 khaye\nDidi: Maine 1\nChotu: Main toh school mein tha\nMummy: Toh baaki 6 kisne khaye?\nPapa: 🚫 This message was deleted\nDidi: Papa ne \"bahut tasty the\" likh ke delete kiya 👀\nPapa: Sugar check karne ke liye khaye the 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:30 режим publish, событие workflow_dispatch
-12:00:30 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:33   переписка hi_saas_mehmaan: 7 сообщений, ролик 17.6 с
-12:00:46 переписка №2 hi_saas_mehmaan отрендерена за 16 с (1.3 МБ)
-12:00:48 YouTube: https://youtube.com/shorts/fE_uceawMEc
-12:00:49 в плейлисте
-12:00:49 статус: public uploaded
+17:44:34 режим publish, событие workflow_dispatch
+17:44:35 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+17:44:38   переписка hi_group_ladoo: 8 сообщений, ролик 24.7 с
+17:45:13 переписка №3 hi_group_ladoo отрендерена за 39 с (1.9 МБ)
+17:45:16 YouTube: https://youtube.com/shorts/J_n1JnuDIqY
+17:45:16 в плейлисте
+17:45:17 статус: public uploaded
