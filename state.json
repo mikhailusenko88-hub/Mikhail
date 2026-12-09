@@ -2016,6 +2016,16 @@
    "link": "https://youtube.com/shorts/5WXt6rBv9-c",
    "title": "Buvijon: «Ok nima degani?» 😂 Yozishma · Переписка с бабушкой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 1,
+   "league": "chat",
+   "no": 10,
+   "final": false,
+   "link": "https://youtube.com/shorts/gAZ3uGASuqE",
+   "title": "Dadam telefonni oʻrganmoqda 😂 Yozishma · Папа и телефон #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2045,7 +2055,12 @@
   "UgzTHyy2LfeqkgSNrst4AaABAg",
   "UgzY8-slD7YTLBBDlqJ4AaABAg",
   "UgyaVQ1xRJ1BMQ-w1_14AaABAg",
-  "UgyaCZPJpt03AnP2oHh4AaABAg"
+  "UgyaCZPJpt03AnP2oHh4AaABAg",
+  "Ugy2IprIOIUwDP8wFj14AaABAg",
+  "UgxgvhjbUItiEpVSb894AaABAg",
+  "Ugz3Xa4_tPHQMgdEMG54AaABAg",
+  "Ugz8i5laXTUiRzPOAcB4AaABAg",
+  "Ugw0NMjHqJhkazn2mxx4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2736,6 +2751,7 @@
   "uz_qaynona",
   "uz_taksi",
   "uz_guruh_tort_2",
-  "uz_buvi_ok"
+  "uz_buvi_ok",
+  "uz_dada"
  ]
 }

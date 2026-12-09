@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 4: переписка №9 uz_buvi_ok https://youtube.com/shorts/5WXt6rBv9-c, за 54 с
+ВЫЛОЖЕНО 2026-12-09 слот 1: переписка №10 uz_dada https://youtube.com/shorts/gAZ3uGASuqE, за 47 с
 
 {
- "title": "Buvijon: «Ok nima degani?» 😂 Yozishma · Переписка с бабушкой #shorts",
- "description": "Buvijon bilan yozishma 🙂\n\n— Nabiram, «ok» nima degani?\n— «Xoʻp» degani, buvijon\n— Unda nega «xoʻp» deb yozmaysan?\n— Tezroq boʻlishi uchun 🙂\n— Men senga 3 soat osh pishirdim. Sen 2 ta harfga erinasanmi? 😠\n— Xoʻp, buvijon ❤️\n— Ana endi ok 🙂\n\nПереписка (перевод):\n— Внучек, что значит «ок»?\n— Значит «хорошо», бабуль\n— Тогда почему не пишешь «хорошо»?\n— Чтобы быстрее 🙂\n— Я тебе 3 часа плов варила. А тебе 2 буквы лень? 😠\n— Хорошо, бабуля ❤️\n— Вот теперь ок 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Dadam telefonni oʻrganmoqda 😂 Yozishma · Папа и телефон #shorts",
+ "description": "Dadam bilan yozishma 🙂\n\n— Bolam, rasmni qanday yuboraman?\n— Galereyani oching, rasmni bosing\n— Bosdim\n— Endi «Yuborish»ni bosing\n— 📷\n— Keldimi?\n— Dada, bu sizning yuzingiz-ku 🤣\n— Kamerani qanday oʻchiraman? 😅\n\nПереписка (перевод):\n— Сынок, как отправить фото?\n— Откройте галерею и нажмите на фото\n— Нажал\n— Теперь «Отправить»\n📷\n— Дошло?\n— Пап, это же ваше лицо 😂\n— А как камеру выключить? 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-07:35:32 режим publish, событие workflow_dispatch
-07:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-07:35:49 комментарии: роликов просмотрено: 15, комментариев: 23
-07:35:49 комментариев новых: 1, просьб: 0
-07:35:52   переписка uz_buvi_ok: 7 сообщений, ролик 20.4 с
-07:36:22 переписка uz_buvi_ok отрендерена за 33 с
-07:36:22 переписка №9: uz_buvi_ok (chat/uz_buvi_ok.mp4, 1.8 МБ)
-07:36:24 YouTube: https://youtube.com/shorts/5WXt6rBv9-c
-07:36:25 в плейлисте
-07:36:25 статус: public uploaded
+11:35:28 режим publish, событие workflow_dispatch
+11:35:29 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+11:35:52 комментарии: роликов просмотрено: 15, комментариев: 28
+11:35:52 комментариев новых: 5, просьб: 0
+11:35:56   переписка uz_dada: 8 сообщений, ролик 20.6 с
+11:36:12 переписка uz_dada отрендерена за 19 с
+11:36:12 переписка №10: uz_dada (chat/uz_dada.mp4, 3.0 МБ)
+11:36:14 YouTube: https://youtube.com/shorts/gAZ3uGASuqE
+11:36:15 в плейлисте
+11:36:15 статус: public uploaded
