@@ -354,6 +354,31 @@ elif N in ('54',):   # «двое»: морозный яркий день, бо�
     items = [dict(name=BIG, im=spr(BIG, 'left_cheer_0_9'), cx=.79, bottom=1.05, h=.95, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
              dict(name=SMALL, im=spr(SMALL, 'right_cheer_0_9'), cx=.14, bottom=.88, h=.50, dx=.04, dy=.04, minh=.85, rot=2)]
     order = ['OBJ', SMALL, BIG]; SPX = (MX, MY - .36); rim = (255, 214, 176); rk = .5
+elif N in ('55',):   # «движение»: зимний вечер, огромное закатное солнце быстро садится за снежный горизонт (полосы движения вниз), Топа крупно справа удивлённо показывает, Филя слева с фонарём
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 55', ['ПОЧЕМУ ЗИМОЙ', 'ТАК РАНО ТЕМНЕЕТ?!'], float(os.environ.get('V6_MW', .62)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.50, 0.36, 1.25), sky=False, sun=None, blur=2.6)
+    sky(cv, [(16, 22, 84), (52, 44, 140), (150, 70, 150), (250, 120, 90), (255, 186, 110)], h0=.60, a0=255, stars=70, seed=55)
+    SX, SY, SR = .47, .50, .16
+    glow(cv, SX, SY, .40, col=(255, 170, 90), a=190); glow(cv, SX, SY, .2, col=(255, 230, 160), a=210)
+    obj = A.layer(); d = ImageDraw.Draw(obj); r = SR * BH
+    for (k, c) in ((1.0, (255, 150, 60, 255)), (.86, (255, 186, 80, 255)), (.7, (255, 214, 110, 255))): d.ellipse([SX * BW - r * k, SY * BH - r * k, SX * BW + r * k, SY * BH + r * k], fill=c)
+    for i, (dx, l) in enumerate(((-.10, .10), (-.03, .14), (.04, .12), (.11, .09))):   # полосы движения: солнце уходит вниз
+        x = SX + dx; y0 = SY - SR - .04 - l; d.rounded_rectangle([BW * x - 6 * S, BH * y0, BW * x + 6 * S, BH * (SY - SR - .03)], 6 * S, fill=(255, 236, 190, 200))
+    obj_sun = obj; obj = A.layer()   # солнце и полосы — в фон (за холмом), в OBJ — только фонарь
+    cv.alpha_composite(obj_sun)
+    H = A.layer(); dh = ImageDraw.Draw(H)   # снежный холм перекрывает низ солнца — «садится»
+    HY = SY + .03; dh.ellipse([-.3 * BW, HY * BH, 1.3 * BW, (HY + .9) * BH], fill=(214, 222, 255, 255))
+    Hm = H.split()[3]; G2 = Image.new('RGBA', (BW, BH)); dg2 = ImageDraw.Draw(G2)
+    for y in range(int(HY * BH) - 40, BH, 3): t = max(0, (y - HY * BH) / (BH * (1 - HY))); dg2.rectangle([0, y, BW, y + 3], fill=(int(236 - 110 * t), int(226 - 100 * t), int(255 - 50 * t), 255))
+    G2.putalpha(Hm); cv.alpha_composite(G2.filter(ImageFilter.GaussianBlur(2 * S)))
+    glow(cv, SX, HY, .30, col=(255, 190, 120), a=120)
+    LAN = next((os.path.join(el, f) for f in ('v_lantern_GLAVNOE.png', 'v_lantern.png') if os.path.exists(os.path.join(el, f))))
+    LX, LY = .30, .80; G = A.layer(); dg = ImageDraw.Draw(G)
+    for (rr, a) in ((.16, 80), (.10, 140), (.05, 220)): dg.ellipse([(LX - rr) * BW, (LY - .12 - rr) * BH, (LX + rr) * BW, (LY - .12 + rr) * BH], fill=(255, 220, 140, a))
+    obj.alpha_composite(G.filter(ImageFilter.GaussianBlur(14 * S))); paste_h(obj, LAN, .26, LX, LY, rot=6, bri=1.12, sat=1.2)
+    items = [dict(name='Топа', im=spr('Топа', 'left_point_0_9'), cx=.80, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.12, bottom=.92, h=.54, dx=.04, dy=.04, minh=.85, rot=2)]
+    order = ['OBJ', 'Филя', 'Топа']; SPX = (SX, SY - .2); rim = (255, 196, 150); rk = .6; snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
