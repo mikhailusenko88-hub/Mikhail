@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 2: переписка №11 uz_xotin_hafta https://youtube.com/shorts/_4CcoVQSC8s, за 50 с
+ВЫЛОЖЕНО 2026-12-09 слот 3: переписка №12 uz_sevgi_osh https://youtube.com/shorts/u2TZo_9QyBI, за 52 с
 
 {
- "title": "Xotinim: «Oyim bir haftaga keladilar» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Xotinim bilan yozishma 🙂\n\n— Oyim bir haftaga keladilar 🙂\n— Bir hafta?! 👀\n— Ha. Nima, xursand emasmisiz?\n— Juda xursandman 🙂\n— Aytgancha, meni bir haftaga komandirovkaga yuborishyapti 😅\n— Komandirovkangiz bekor boʻldi\n— Oyim boshligʻingizga qoʻngʻiroq qildilar 🙂\n\nПереписка (перевод):\n— Мама приезжает на неделю 🙂\n— На неделю?! 👀\n— Да. Что, не рад?\n— Очень рад 🙂\n— Кстати, меня на неделю отправляют в командировку 😅\n— Командировку отменили\n— Мама позвонила твоему начальнику 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Sevgilim: «Meni oshdan ham koʻproq sevasanmi?» 😂 Yozishma · Переписка с любимой #shorts",
+ "description": "Sevgilim bilan yozishma 🙂\n\n— Meni sevasanmi?\n— Albatta 😍\n— Qanchalik?\n— Juda-juda\n— Oshdan ham koʻproqmi?\n— …\n— Javob ber! 😠\n— Oʻylayapman 😅\n\nПереписка (перевод):\n— Ты меня любишь?\n— Конечно 😍\n— Насколько?\n— Очень-очень\n— Больше, чем плов?\n— …\n— Отвечай! 😠\n— Думаю 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-15:35:40 режим publish, событие workflow_dispatch
-15:35:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-15:36:00 комментарии: роликов просмотрено: 15, комментариев: 34
-15:36:01 комментариев новых: 6, просьб: 0
-15:36:04   переписка uz_xotin_hafta: 7 сообщений, ролик 22.1 с
-15:36:26 переписка uz_xotin_hafta отрендерена за 26 с
-15:36:26 переписка №11: uz_xotin_hafta (chat/uz_xotin_hafta.mp4, 5.1 МБ)
-15:36:29 YouTube: https://youtube.com/shorts/_4CcoVQSC8s
-15:36:30 в плейлисте
-15:36:30 статус: public uploaded
+20:10:37 режим publish, событие workflow_dispatch
+20:10:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+20:10:59 комментарии: роликов просмотрено: 15, комментариев: 42
+20:10:59 комментариев новых: 8, просьб: 0
+20:11:03   переписка uz_sevgi_osh: 8 сообщений, ролик 16.1 с
+20:11:25 переписка uz_sevgi_osh отрендерена за 26 с
+20:11:25 переписка №12: uz_sevgi_osh (chat/uz_sevgi_osh.mp4, 1.0 МБ)
+20:11:28 YouTube: https://youtube.com/shorts/u2TZo_9QyBI
+20:11:29 в плейлисте
+20:11:29 статус: public uploaded

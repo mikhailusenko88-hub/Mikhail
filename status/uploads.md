@@ -102,3 +102,4 @@
 | 2026-12-09 | 4 | chat №9 | uz_buvi_ok | https://youtube.com/shorts/5WXt6rBv9-c | public |
 | 2026-12-09 | 1 | chat №10 | uz_dada | https://youtube.com/shorts/gAZ3uGASuqE | public |
 | 2026-12-09 | 2 | chat №11 | uz_xotin_hafta | https://youtube.com/shorts/_4CcoVQSC8s | public |
+| 2026-12-09 | 3 | chat №12 | uz_sevgi_osh | https://youtube.com/shorts/u2TZo_9QyBI | public |
