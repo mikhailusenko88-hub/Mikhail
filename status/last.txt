@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 2: переписка №3 hi_group_ladoo https://youtube.com/shorts/J_n1JnuDIqY, за 42 с
+ВЫЛОЖЕНО 2026-12-09 слот 3: переписка №4 hi_papa_ac https://youtube.com/shorts/VeaARF2JlPc, за 33 с
 
 {
- "title": "12 ladoo the… ab 3 hain 😳 | Family Group Chat #shorts",
- "description": "12 ladoo the… ab 3 hain 😳 | Family Group Chat\n\nMummy: Dabbe mein 12 ladoo the. Ab 3 hain 😠\nBhaiya: Maine 2 khaye\nDidi: Maine 1\nChotu: Main toh school mein tha\nMummy: Toh baaki 6 kisne khaye?\nPapa: 🚫 This message was deleted\nDidi: Papa ne \"bahut tasty the\" likh ke delete kiya 👀\nPapa: Sugar check karne ke liye khaye the 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Papa: «AC kisne chalaya?» 😂 | Family WhatsApp Chat #shorts",
+ "description": "Papa: «AC kisne chalaya?» 😂 | Family WhatsApp Chat\n\nPapa: AC kisne chalaya?\nMain: Papa, main toh college mein hoon\nPapa: Bijli ka bill 8000 aaya hai 😠\nMain: Bhaiya se puchiye\nPapa: Bhaiya Pune mein hai\nMain: Didi?\nPapa: Didi ki shaadi 2 saal pehle ho gayi\nMain: Toh phir kaun?\nPapa: Tumhari mummy. AC 16 pe, kambal odh ke so rahi hai 👀\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:44:34 режим publish, событие workflow_dispatch
-17:44:35 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:44:38   переписка hi_group_ladoo: 8 сообщений, ролик 24.7 с
-17:45:13 переписка №3 hi_group_ladoo отрендерена за 39 с (1.9 МБ)
-17:45:16 YouTube: https://youtube.com/shorts/J_n1JnuDIqY
-17:45:16 в плейлисте
-17:45:17 статус: public uploaded
+21:33:24 режим publish, событие workflow_dispatch
+21:33:24 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:33:27   переписка hi_papa_ac: 9 сообщений, ролик 24.9 с
+21:33:54 переписка №4 hi_papa_ac отрендерена за 30 с (2.1 МБ)
+21:33:55 YouTube: https://youtube.com/shorts/VeaARF2JlPc
+21:33:56 в плейлисте
+21:33:56 статус: public uploaded
