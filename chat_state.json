@@ -5,7 +5,8 @@
   "en_grandma_scam",
   "en_dad_voice",
   "en_group_news",
-  "en_babysitter"
+  "en_babysitter",
+  "en_dad_library"
  ],
  "history": [
   {
@@ -49,6 +50,13 @@
    "key": "en_babysitter",
    "link": "https://youtube.com/shorts/EXUHDUsWOVc",
    "at": "2026-12-09 04:26"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 2,
+   "key": "en_dad_library",
+   "link": "https://youtube.com/shorts/izcYE9Twjpk",
+   "at": "2026-12-09 14:23"
   }
  ]
 }
