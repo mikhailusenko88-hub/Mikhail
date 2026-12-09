@@ -1,115 +1,19 @@
-URL: https://indigo-ds.ru
+URL: https://crm.nashdekor.ru/api/outbox/status/abbd7966-4a55-4ef0-928e-5d2566aee25f
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx-reuseport/1.30.7
-Date: Wed, 09 Dec 2026 06:26:39 GMT
-Content-Type: text/html; charset=UTF-8
-Transfer-Encoding: chunked
+Server: nginx
+Date: Wed, 09 Dec 2026 06:32:44 GMT
+Content-Type: application/json
+Content-Length: 67
 Connection: close
-Vary: Accept-Encoding
-X-Powered-By: PHP/7.4.33
-Link: <https://indigo-ds.ru/wp-json/>; rel="https://api.w.org/"
-Link: <https://indigo-ds.ru/wp-json/wp/v2/pages/34>; rel="alternate"; type="application/json"
-Link: <https://indigo-ds.ru/>; rel=shortlink
+Cache-Control: no-store
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Vary: Cookie
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
 
-Дизайн студия "Индиго" | Дизайн интерьеров • Дизайн студия "Индиго" 
- Перейти к содержимому 
- Переключатель навигации (Toggle) 
- Портфолио 
- Услуги 
- Контакты 
- Портфолио 
- Услуги 
- Контакты 
- «Наша миссия – создание баланса между стилем и функциональностью. В каждый интерьер, будь то небольшая квартира, загородный дом, офис или промышленное помещение, мы стремимся привнести красоту, комфорт и уют. Клиент приходит к нам с мечтами о своем идеальном интерьере, наша задача – перенести это на чертежи и 3D визуализацию, и в дальнейшем воплотить в реальность.»
- ОЛЬГА ПАЗУХИНА,
-основатель и руководитель дизайн студии Индиго
- Портфолио
- Премьер 
- Португалия 
- Дом 
- Офис 
- Зеленина 
- Услуги
- Дизайн-проект
- Разработка планировочного решения
- Разработка концепции. Предоставляется в виде скетчей или коллажей
- План обмеров помещения с привязкой инженерных коммуникаций
- План возводимых перегородок
- План расстановки мебели и оборудования
- План привязки электрооборудования
- Развертки стен с керамической плиткой и декоративными элементами
- Дизайн-проект с визуализацией
- Разработка планировочного решения
- Разработка концепции в виде скетчей или коллажей
- План обмеров с привязкой инженерных коммуникаций
- План возводимых перегородок
- План расстановки мебели и оборудования
- План привязки электрооборудования
- План сантехнического оборудования
- План отделки пола
- План отделки потолка
- План отделки стен
- Разрезы и развертки стен
- Чертежи заказных изделий индивидуального дизайна
- 3D визуализация интерьера
- Ведомость используемых чистовых декоративных материалов с указанием их количества (такие как — краска, обои, декоративная штукатурка, архитектурный декор, плитка, напольные покрытия)
- Авторское сопровождение
- Освобождает Заказчика от необходимости ежедневно решать ряд непростых технических задач и вопросов, связанных со строительством, ведением ремонтных работ и комплектацией объекта.
- Услуга, направленная на контроль и четкое соблюдение дизайн-проекта, включает в себя:
- Регулярный выезд на объект. Консультации по телефону Заказчика и подрядчиков.
- Уточнение деталей проекта, внесение изменений в рабочие чертежи корректировок, возникших в процессе строительных работ.
- Архитектурный
-эскиз-проект
- Создание эскизов вашего будущего загородного дома:
- Разработка планировочного решения
- Разработка концепции в виде скетчей или коллажей
- Чертежи фасадов
- Планы этажей
- План кровли
- Разрезы по основным конструктивным элементам
- 3D визуализация объекта 
- Контакты
- Phone-alt 
- Envelope 
- Instagram 
- © 2008 - 2026 | Дизайн студия Индиго | Все права защищены
+{"error":"","sent_at":"2026-12-09T09:31:04+03:00","status":"sent"}
 
 ССЫЛКИ:
-/
-https://gmpg.org/xfn/11
-https://indigo-ds.ru/
-https://indigo-ds.ru/comments/feed/
-https://indigo-ds.ru/feed/
-https://indigo-ds.ru/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css
-https://indigo-ds.ru/wp-content/uploads/2021/10/office-08.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/office-15.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/office-33.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/office-41.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/premier-01.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/premier-08.jpg
-https://indigo-ds.ru/wp-content/uploads/2021/10/синий_2.svg
-https://indigo-ds.ru/wp-content/uploads/2023/11/DSC_2624сору.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/DSC_2628сору.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/DSC_2643сору.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/DSC_2648сору.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/DSC_2656сору.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG-befa33ee5105a0be8963868f84ae009a-V.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG-c5f1d24fb4e64cbfb5602ee36fefc79b-V.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG-edc197bda21fb2a3fdb32bec1ad83104-V.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG_3234.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG_3238.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG_3379.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG_3435.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/IMG_3475.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/image-0-02-05-e77e5b4105e4b91b950810e95802fd127708ebc103c9af07520f19d1a4905f1d-V.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/office-70.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/office-80.jpg
-https://indigo-ds.ru/wp-content/uploads/2023/11/premier-17.jpg
-https://indigo-ds.ru/wp-json/
-https://indigo-ds.ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findigo-ds.ru%2F
-https://indigo-ds.ru/wp-json/wp/v2/pages/34
-https://indigo-ds.ru/xmlrpc.php?rsd
-https://www.instagram.com/olenapazukhina/
-mailto:info@indigo-ds.ru
-tel:89062749562
