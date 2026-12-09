@@ -1,24 +1,24 @@
-URL: https://peterburg2.ru/comp/dizaynery_interera?p=2
+URL: https://peterburg2.ru/comp/akant-237790.html
 КОД: 200
 ЗАГОЛОВКИ:
 Server: ddos-guard
 Connection: close
-Set-Cookie: __ddg8_=1fFvmfuNFwaYRhKC; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:40:44 GMT
-Set-Cookie: __ddg10_=1796797244; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:40:44 GMT
-Set-Cookie: __ddg9_=4.155.197.82; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:40:44 GMT
+Set-Cookie: __ddg8_=9R5SCc0edeSSh21A; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:43:01 GMT
+Set-Cookie: __ddg10_=1796797381; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:43:01 GMT
+Set-Cookie: __ddg9_=172.169.236.180; Domain=.peterburg2.ru; Path=/; Expires=Wed, 09-Dec-2026 06:43:01 GMT
 Content-Security-Policy: upgrade-insecure-requests;
-Set-Cookie: __ddg1_=bekJgTwPZiPaqiyIkMqm; Domain=.peterburg2.ru; HttpOnly; Path=/; Expires=Thu, 09-Dec-2027 06:20:44 GMT
-Date: Wed, 09 Dec 2026 06:20:44 GMT
+Set-Cookie: __ddg1_=4ZIg1dsn0P42jF2SNRuq; Domain=.peterburg2.ru; HttpOnly; Path=/; Expires=Thu, 09-Dec-2027 06:23:01 GMT
+Date: Wed, 09 Dec 2026 06:23:01 GMT
 Content-Type: text/html; charset=utf-8
 Vary: Accept-Encoding
-Set-Cookie: pd4=dn28a7rsc9rp9vve1ru3a7q0u5; expires=Wed, 16-Dec-2026 06:20:44 GMT; Max-Age=604800; path=/; domain=peterburg2.ru
+Set-Cookie: pd4=punltbc70jth40jbdr9jpka6i1; expires=Wed, 16-Dec-2026 06:23:01 GMT; Max-Age=604800; path=/; domain=peterburg2.ru
 Expires: Thu, 19 Nov 1981 08:52:00 GMT
 Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
 Pragma: no-cache
 Set-Cookie: _mobile_detect=computer; path=/
 Transfer-Encoding: chunked
 
-Дизайнеры интерьера. Страница 2 
+Акант: студия дизайна. Лиговский проспект, 74 Дизайнеры интерьера 
  Декабрь 
  2026 
  Пн
@@ -470,125 +470,84 @@ Transfer-Encoding: chunked
  Забыли пароль? 
  Еще нет аккаунта? 
  Зарегистрироваться 
+ Рождественская ярмарка в Ботаническом саду 
  Международный зимний фестиваль "Площадь Искусств" 
  Праздничная программа "От Вивальди до Jingle Bells" 
- Семейный фестиваль "Код Даля" 
- Интерьеры Гатчинского дворца ХVIII - начала ХХ веков 
+ Концерт группы "Radio Tapok" 
  Гид Петербург2 
  / Компании 
- Дизайнеры интерьера. Страница 2 
- Все компании 
- Выберите район 
- Адмиралтейский 
- Василеостровский 
- Выборгский 
- Калининский 
- Кировский 
- Красногвардейский 
- Красносельский 
- Московский 
- Невский 
- Петроградский 
- Петродворцовый 
- Приморский 
- Фрунзенский 
- Центральный 
- Выберите станцию метро 
- Автово 
- Адмиралтейская 
- Академическая 
- Александра Невского площадь 
- Балтийская 
- Большевиков проспект 
- Василеостровская 
- Ветеранов проспект 
- Владимирская 
- Волковская 
- Восстания площадь 
- Выборгская 
- Горьковская 
- Гостиный двор 
- Гражданский проспект 
- Звенигородская 
- Кировский завод 
- Комендантский проспект 
- Крестовский остров 
- Купчино 
- Ладожская 
- Ленинский проспект 
- Лесная 
+ / Дизайнеры интерьера 
+ Акант 
+ студия дизайна 
+ (812) 937-21-54 
+ Россия 
+ Санкт-Петербург 
+ Лиговский проспект, 74 
+ Акант
+ Адрес:
+ Лиговский проспект, 74; 514 офис; 5 этаж
+ Телефон:
+ показать телефон 
+ Раздел:
+ Дизайнеры интерьера 
+ E-mail:
+ akant.ov@mail.ru 
+ Ближайшие станции метро:
  Лиговский проспект 
- Международная 
- Московская 
- Московские ворота 
- Мужества площадь 
- Нарвская 
- Невский проспект 
- Новочеркасская 
- Обводный канал 
- Обухово 
- Озерки 
- Парк Победы 
- Парнас 
- Петроградская 
- Пионерская 
- Приморская 
- Просвещения проспект 
- Пушкинская 
- Садовая 
- Спортивная 
- Старая деревня 
- Технологический институт 
- Удельная 
- Черная речка 
- Чернышевская 
- Чкаловская 
- Электросила 
- Tarasov decor студия дизайна, Ленинский проспект, 114, Показать телефон 
- Меланж дизайн-студия, Социалистическая, 3, Показать телефон 
- 8 к 1 дизайн-студия, Ремесленная, 2, Показать телефон 
- Лаборатория Дизайна ООО, Новолитовская, 15а, Показать телефон 
- INterno дизайн-студия, ул. Миллионная, д.4/1
-, Показать телефон 
- Кариатида архитектурно-дизайнерская студия, Просвещения проспект, 40, Показать телефон 
- Пропеллер ООО дизайн-студия, Ланское шоссе, 59, Показать телефон 
- 100cm.ru дизайн-студия, Заставская, 23, Показать телефон 
- Renovazzio студия дизайна и ремонта, Гражданский проспект, 41 лит А, Показать телефон 
- Зодчие ЗАО архитектурно-строительная компания, Гороховая, 25, Показать телефон 
- Sky3D Studio дизайн-студия, Ириновский проспект, 9, Показать телефон 
- ЯРО дизайн-студия, Набережная Обводного канала, 60, Показать телефон 
- Архитектурный Альянс архитектурно-дизайнерская компания, Серебристый бульвар, 29 к1, Показать телефон 
- Инжиком-Проект проектно-дизайнерская компания, Стахановцев, 14 к1, Показать телефон 
- Ладиза ООО дизайн-студия, Чугунная, 14, Показать телефон 
- Дайнемик Дизайн ремонтно-дизайнерская компания, Северный проспект, 24 к1, Показать телефон 
- Luxedeco архитектурно-дизайнерское бюро, Каменноостровский проспект, 62, Показать телефон 
- Ассоциация Питерских Дизайнеров строительно-дизайнерская компания, Двинская, 8, Показать телефон 
- ART-E студия дизайна, Чайковского, 16, Показать телефон 
- РосСтройИнтерьер ООО ремонтно-дизайнерская компания, 4-я линия В.О., 19, Показать телефон 
- МК-Интерио архитектурная студия, Ленина, 8, Показать телефон 
- Визуал Арт ООО архитектурно-строительная компания, Средний проспект В.О., 86, Показать телефон 
- Интерьер Проект ООО архитектурно-дизайнерская мастерская, Невский проспект, 65, Показать телефон 
- Любимая Квартира ремонтно-дизайнерская компания, Кондратьевский проспект, 15 к3, Показать телефон 
- Алгоритм 7 ООО архитектурно-дизайнерское бюро, Октябрьская Набережная, 6, Показать телефон 
- Пятый Океан дизайн-студия, Фабричная (Петергоф), 1, Показать телефон 
- Art Land дизайн-студия, 22-я линия В.О., 3 к1, Показать телефон 
- Палладио творческая мастерская, Большой проспект П.С., 80, Показать телефон 
- Студия дизайна интерьеров Павла Полынова ООО, Песочная Набережная, 40, Показать телефон 
- MastersGroup ремонтно-дизайнерская компания, Волхонское шоссе, 6, Показать телефон 
- Петербургский Интерьер дизайн-студия, Люботинский проспект, 5, Показать телефон 
- КУБ ООО архитектурное бюро, Почтамтская, 1, Показать телефон 
- Акант студия дизайна, Лиговский проспект, 74, Показать телефон 
- Архитектор студия интерьера, Галерная, 19, Показать телефон 
- Декоративные Технологии студия ремонта и дизайна, Чугунная, 14, Показать телефон 
- New Interior бюро архитектуры и дизайна, Набережная реки Мойки, 35, Показать телефон 
- Делюкс Декор дизайн-студия, Фабричная (Петергоф), 1, Показать телефон 
- ПРАКСИС мастерская интерьера, Кропоткина, 1, Показать телефон 
- ЕвроУют ООО проектно-ремонтная компания, Магнитогорская, 30, Показать телефон 
- NOVA-строй проектно-ремонтная компания, Рижский проспект, 23, Показать телефон 
- ← 1 2 3 4 5 
-Показано с 41 по 80 
+ Район:
+ Центральный 
+ Все объекты категории Дизайнеры интерьера 
+ Фото добавлено пользователем сайта. В контактных данных, карте или адресе есть неточность? Расскажите нам об этом 
+ Вы владелец? Нажмите , чтобы поправить информацию 
+ Адрес Акант на карте: Лиговский проспект, 74 
+ Карта 
+ Панорама улицы 
+ Выберите тип маршрута и кликните на карте для указания места отправления
+ Как добраться
+ Авто 
+ Общ. траспорт 
+ Пешком 
+ Проложить маршрут 
+ От текущего местоположения 
+ От точки на карте 
+ Маршрут 
+ студия дизайна
+ Комментарии пользователей 
+ Оставить отзыв
+ Комментарии от
+ зарегистрированных 
+пользователей
+отображаются сразу.
+ Войти через 
+ Спасибо за ваш комментарий.
+ Он будет опубликован сразу же после проверки модератором.
+ Написать еще комментарий 
+ Ваше имя
+ Дизайнеры интерьера рядом
+ Fabric Fancy ~ 693 метра 
+ дизайн-студия, Боровая, 32 
+ А-7 ~ 814 метров 
+ дизайн-студия, Марата, 14 
+ Арт Этаж ~ 1.2 км 
+ студия дизайна и ремонта, Невский проспект, 53 
+ Aster-design ~ 1.5 км 
+ студия интерьеров, Лиговский проспект, 21Б 
+ A & D Group ~ 1.8 км 
+ ООО интерьерное бюро, Набережная реки Фонтанки, 32 
+ NVersio ~ 2.2 км 
+ мастерская декора, Моховая, 32 
+ Icon ~ 2.2 км 
+ студия дизайна
+, Литейный проспект, 28, 1-ый этаж 
+ Prestige Deco ~ 2.6 км 
+ ООО проектно-ремонтная компания, Набережная канала Грибоедова, 3 
+ Loka-ok ~ 2.6 км 
+ дизайн-студия, Конюшенная площадь, 2 
+ ART-E ~ 2.8 км 
+ студия дизайна, Чайковского, 16 
  Читайте по теме:
  -->
+ Белые полотенца стали серыми после множества стирок? Попробуйте кислородный отбеливатель, но сначала проверьте тип ткани
  Дорогие простыни на резинке больше не покупаю: переделываю обычные — держатся на матрасе намертво
  Обычная миска с водой и ещё 3 хитрости: как увлажнить воздух в квартире в отопительный сезон
  Больше не готовлю скучные котлеты к празднику — делаю биточки с грибной шапочкой: главное не переборщить с яйцом в фарше
@@ -597,7 +556,6 @@ Transfer-Encoding: chunked
  Запекаю булочки с курицей и помидорами, а сверху кладу яйцо: разрезаю — и золотистый желток пропитывает всю начинку
  Не тру раковину до седьмого пота: кладу пропитанную салфетку на слив и занимаюсь своими делами
  Когда доставать семена и готовить грунт: таблица посева рассады на сезон 2027
- Беру куриную грудку, тортилью и сыр — готовлю ужин вкуснее обычной шаурмы: хрустящая корочка и сочная начинка
  Что 
  Всё 
  Развлекательные события 
@@ -745,10 +703,10 @@ Transfer-Encoding: chunked
  Поиск по сайту 
  -->
  Маргарита Дьяченкова — о мистике, любви в «Нерожденной» и Петербурге, который её завораживает
- «Человеку нужен человек»: актёр Александр Мартынов — о будущем кино в эпоху искусственного интеллекта
- Интервью с Анной Ратниковой — о секретах молодости, здоровье после 60 и работе с Прохором Шаляпиным в шоу «Хочу жить вечно»
  Последний шанс увидеть Шишкина: афиша Петербурга на 7–8 ноября
+ «Человеку нужен человек»: актёр Александр Мартынов — о будущем кино в эпоху искусственного интеллекта
  Куда сходить с ребёнком 7–8 лет: 10 меств Петербурге, где будет интересно и детям, и взрослым
+ Интервью с Анной Ратниковой — о секретах молодости, здоровье после 60 и работе с Прохором Шаляпиным в шоу «Хочу жить вечно»
  Магия, криминал и звёздный каст: режиссёр Андрей Туманов рассказал о создании «Тайного города»
  Хочешь получать все
 самое интересное
@@ -779,8 +737,6 @@ Transfer-Encoding: chunked
 ' + window.location.href + '
 /
 //peterburg2.ru/about.html
-//peterburg2.ru/comp/dizaynery_interera?p=1
-//peterburg2.ru/comp/dizaynery_interera?p=3
 //peterburg2.ru/disclaimer.html
 //peterburg2.ru/personaldata.html
 //vk.com/peterburg2
@@ -789,115 +745,31 @@ Transfer-Encoding: chunked
 /apple-touch-icon.png
 /articles/
 /comp/
-/comp/100cm-ru-237684.html
-/comp/8-k-1-237701.html
-/comp/akant-237790.html
-/comp/algoritm-7-237677.html
-/comp/arhitektor-237727.html
-/comp/arhitekturnyy-alyans-237818.html
-/comp/art-land-237702.html
-/comp/arte-237813.html
-/comp/associaciya-piterskih-dizaynerov-237827.html
-/comp/daynemik-dizayn-237771.html
-/comp/dekorativnye-tehnologii-237820.html
-/comp/delyuks-dekor-237728.html
+/comp/a7-237703.html
+/comp/a7.html?section_alias=dizaynery_interera
+/comp/a_%26_d_group.html?section_alias=dizaynery_interera
+/comp/art-etazh-237653.html
+/comp/art_etazh.html?section_alias=dizaynery_interera
+/comp/arte_1.html?section_alias=dizaynery_interera
+/comp/asterdesign-237736.html
+/comp/asterdesign.html?section_alias=dizaynery_interera
 /comp/dizaynery_interera
 /comp/dizaynery_interera/rayon/1/
-/comp/dizaynery_interera/rayon/13/
-/comp/dizaynery_interera/rayon/14/
-/comp/dizaynery_interera/rayon/16/
-/comp/dizaynery_interera/rayon/17/
-/comp/dizaynery_interera/rayon/18/
-/comp/dizaynery_interera/rayon/19/
-/comp/dizaynery_interera/rayon/2/
-/comp/dizaynery_interera/rayon/20/
-/comp/dizaynery_interera/rayon/4/
-/comp/dizaynery_interera/rayon/5/
-/comp/dizaynery_interera/rayon/6/
-/comp/dizaynery_interera/rayon/8/
-/comp/dizaynery_interera/rayon/9/
-/comp/dizaynery_interera/underground/154/
-/comp/dizaynery_interera/underground/155/
-/comp/dizaynery_interera/underground/156/
-/comp/dizaynery_interera/underground/157/
-/comp/dizaynery_interera/underground/158/
-/comp/dizaynery_interera/underground/159/
-/comp/dizaynery_interera/underground/160/
-/comp/dizaynery_interera/underground/161/
-/comp/dizaynery_interera/underground/162/
-/comp/dizaynery_interera/underground/163/
-/comp/dizaynery_interera/underground/164/
-/comp/dizaynery_interera/underground/165/
-/comp/dizaynery_interera/underground/166/
-/comp/dizaynery_interera/underground/172/
-/comp/dizaynery_interera/underground/173/
-/comp/dizaynery_interera/underground/174/
-/comp/dizaynery_interera/underground/175/
-/comp/dizaynery_interera/underground/176/
-/comp/dizaynery_interera/underground/178/
-/comp/dizaynery_interera/underground/179/
 /comp/dizaynery_interera/underground/180/
-/comp/dizaynery_interera/underground/183/
-/comp/dizaynery_interera/underground/184/
-/comp/dizaynery_interera/underground/185/
-/comp/dizaynery_interera/underground/186/
-/comp/dizaynery_interera/underground/187/
-/comp/dizaynery_interera/underground/188/
-/comp/dizaynery_interera/underground/189/
-/comp/dizaynery_interera/underground/190/
-/comp/dizaynery_interera/underground/191/
-/comp/dizaynery_interera/underground/192/
-/comp/dizaynery_interera/underground/193/
-/comp/dizaynery_interera/underground/195/
-/comp/dizaynery_interera/underground/197/
-/comp/dizaynery_interera/underground/198/
-/comp/dizaynery_interera/underground/200/
-/comp/dizaynery_interera/underground/202/
-/comp/dizaynery_interera/underground/203/
-/comp/dizaynery_interera/underground/204/
-/comp/dizaynery_interera/underground/205/
-/comp/dizaynery_interera/underground/207/
-/comp/dizaynery_interera/underground/208/
-/comp/dizaynery_interera/underground/209/
-/comp/dizaynery_interera/underground/210/
-/comp/dizaynery_interera/underground/211/
-/comp/dizaynery_interera/underground/214/
-/comp/dizaynery_interera/underground/215/
-/comp/dizaynery_interera/underground/244/
-/comp/dizaynery_interera/underground/245/
-/comp/dizaynery_interera/underground/246/
-/comp/dizaynery_interera?p=2
-/comp/dizaynery_interera?p=3
-/comp/dizaynery_interera?p=4
-/comp/dizaynery_interera?p=5
-/comp/evrouyut-237679.html
+/comp/dizaynstudiya-sergeevoy-nadezhdy-237753.html
+/comp/dominanta-237650.html
+/comp/fabric-fancy-237712.html
+/comp/fabric_fancy_1.html?section_alias=dizaynery_interera
+/comp/icon.html?section_alias=dizaynery_interera
 /comp/interer-proekt-237783.html
-/comp/interno-237725.html
-/comp/inzhikomproekt-237692.html
-/comp/kariatida-237654.html
-/comp/kub-237784.html
-/comp/laboratoriya-dizayna-237731.html
-/comp/ladiza-237754.html
-/comp/luxedeco-237710.html
-/comp/lyubimaya-kvartira-237776.html
-/comp/mastersgroup-237777.html
-/comp/melanzh-237664.html
-/comp/mkinterio-237766.html
-/comp/new-interior-237652.html
-/comp/novastroy-237787.html
-/comp/palladio-237808.html
-/comp/peterburgskiy-interer-237755.html
-/comp/praksis-237733.html
-/comp/propeller-237811.html
-/comp/pyatyy-okean-237706.html
-/comp/renovazzio-237697.html
-/comp/rosstroyinterer-237690.html
-/comp/sky3d-studio-237751.html
-/comp/studiya-dizayna-intererov-pavla-polynova-237649.html
-/comp/tarasov-decor-237726.html
-/comp/vizual-art-237663.html
-/comp/yaro-237734.html
-/comp/zodchie-237749.html
+/comp/kurazh-237670.html
+/comp/lokaok.html?section_alias=dizaynery_interera
+/comp/modern-237719.html
+/comp/nversio_1.html?section_alias=dizaynery_interera
+/comp/prestige_deco.html?section_alias=dizaynery_interera
+/comp/svs-237750.html
+/comp/top-proekt-237786.html
+/complaint/add
 /css/adaptive_fixes_14014.css?v=2
 /css/alex/common.css?v=2
 /css/alex/cookiePopup-style.css?v=2
@@ -909,6 +781,7 @@ Transfer-Encoding: chunked
 /css/patch2.css
 /css/print.css
 /css/style.css?x=2.2
+/css/voting.css
 /deti/
 /eatplaces/
 /events/2026/12/07/
@@ -967,13 +840,15 @@ Transfer-Encoding: chunked
 /favicon-32x32.png
 /favicon.svg
 /free/
+/js/colorbox/colorbox.css
 /js/tiny_box/style.css
+/js/tipsy/tipsy.css
 /kino/
 /map/
 /mostspb.html
 /news/
 /news/goryachie-bulochki-s-kuricey-podayut-s-yaycom-za-chetyre-minuty-261613.html
-/news/kurinaya-nachinka-dlya-tortili-tomitsya-v-slivochno-tomatnom-souse-261612.html
+/news/kislorodnyy-otbelivatel-pomozhet-osvezhit-beloe-bele-261615.html
 /news/kurinye-bitochki-s-gribnoy-shapochkoy-ukrasyat-prazdnichnyy-stol-261614.html
 /news/minstroy-predlozhil-novye-pravila-proverok-gazovogo-oborudovaniya-v-domah-261164.html
 /news/pervyy-zelenyy-luk-zimoy-zavisit-ot-sveta-i-zdorovoy-lukovicy-261533.html
@@ -1006,6 +881,7 @@ Transfer-Encoding: chunked
 /restplaces/172/
 /restplaces/380/
 /restplaces/386/
+/routing/routing.css
 /s/
 /search
 /site.webmanifest
@@ -1019,7 +895,6 @@ Transfer-Encoding: chunked
 /travel/eng/
 /vendor/sfJqueryReloadedPlugin/css/blitzer/jquery-ui-1.9.2.custom.css
 /vendor/sfJqueryReloadedPlugin/css/form.styler.css
-http://peterburg2.ru/events/festival-kod-dalya-277526.html
 http://peterburg2.ru/events/mezhdunarodnyy-zimniy-festival-ploshhad-iskusstv-266194.html
 https://dzen.ru/peterburg2
 https://peterburg2.ru/articles/intervyu-s-annoy-ratnikovoy-o-sekretah-molodosti-zdorove-posle-60-i-rabote-s-prohorom-shalyapinym-v-260013.html
@@ -1027,11 +902,13 @@ https://peterburg2.ru/articles/kino-na-poroge-peremen-aleksandr-martynov-o-neyro
 https://peterburg2.ru/articles/peterburg-zavorazhivaet-margarita-dyachenkova-ob-ermitazhe-ulice-rubinshteyna-i-puteshestvii-v-256866.html
 https://peterburg2.ru/articles/rezhissyor-andrey-tumanov-pro-serial-taynyy-gorod-aktyory-roskoshny-za-eto-ya-ruchayus-260636.html
 https://peterburg2.ru/articles/top10-kuda-shodit-s-pervoklassnikom-26508.html
-https://peterburg2.ru/comp/dizaynery_interera
-https://peterburg2.ru/events/gatchinskiy-dvorec-interery-hviii-nachala-hh-v-274293.html
+https://peterburg2.ru/comp/akant-237790.html
 https://peterburg2.ru/events/prazdnichnaya-programma-ot-vivaldi-do-jingle-bells-v-rotonde-doma-gollandskoy-cerkvi-290221.html
+https://peterburg2.ru/events/radio-tapok-281795.html
+https://peterburg2.ru/events/rozhdestvenskaya-yarmarka-v-botanicheskom-sadu-2025-2026-267683.html
 https://peterburg2.ru/go/b/c/1/b/342
 https://peterburg2.ru/news/peterburg-ne-dast-skuchat-pyat-yarkih-sobytiy-blizhayshih-vyhodnyh-257582.html
 https://peterburg2.ru/search
 https://t.me/peterburg2ru
 https://vk.com/peterburg2
+mailto:akant.ov@mail.ru
