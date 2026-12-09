@@ -604,3 +604,6 @@ T = [
  "Kar taneleri neden yavaş düşer? İşte bilmece, yarın öğreneceğiz!", "Kenapa kepingan salju turun pelan? Ini teka-teki! Bésok kita cari tahu!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
+
+# 09.12: в сборке 57b первая реплика Рона — «на маленькой ёлочке» (ёлка обычного размера); перевод тот же
+T += [('Ой! Я так спешил! Смотрите, на маленькой ёлочке огоньки! Мигают!', "Oops! I was in such a hurry! Look, there are lights on the Christmas tree! They're twinkling!", '¡Ay! ¡Qué prisa! ¡Miren, luces en el árbol! ¡Parpadean!', 'Ai! Que pressa! Olhem, luzinhas na árvore! Piscando!', 'अरे! मैं बहुत जल्दी में था! देखो, पेड़ पर बत्तियाँ! टिमटिमा रही हैं!', 'Huch! Ich hatte es so eilig! Schaut, am Weihnachtsbaum sind Lichter! Sie blinken!', "Oups ! J'étais trop pressé ! Regardez, il y a des lumières sur le sapin ! Elles clignotent !", 'أوه! كنت مسرعا! انظروا، أضواء على الشجرة تومض!', 'わっ！いそいでたんだ！見て、もみの木に、あかり！ピカピカしてる！', 'Ay, koştum, bakın, ağaçta ışıklar yanıp sönüyor!', 'Aduh! Aku buru-buru sekali! Lihat, di pohon cemara ada lampu! Berkedip-kedip!')]
