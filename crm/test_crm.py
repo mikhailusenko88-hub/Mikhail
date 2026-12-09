@@ -417,7 +417,7 @@ class TestVisits(Base):
         self.assertEqual((it["A912"]["visitors"], it["A912"]["use"], it["A912"]["calc"], it["A912"]["color"]), (2, 1, 1, 1))
         self.assertEqual(it["A116"]["ask"], 1)
         self.assertEqual(dict(rep["pages"]), {"Главная": 2, "Политика": 1})
-        self.assertEqual(self.app.extensions["visits"].brief(crm_app.today()), {"today": 2, "yesterday": 0, "leads": 1})
+        self.assertEqual(self.app.extensions["visits"].brief(crm_app.today()), {"today": 2, "yesterday": 0, "leads": 1, "filtered": 0})
 
     def test_all_site_pages_and_tags(self) -> None:
         """С 17.11.2026 считаются страницы товаров, разделов и статей (раньше — только главная и документы)."""
@@ -3226,6 +3226,24 @@ class TestVisitsDeep(Base):
         v = self.app.extensions["visits"]
         v.deep_since = "2099-12-31"                                                                    # до 24.11 правила нет
         self.assertEqual(v.report(crm_app.today(), 7)["visitors"], 6)
+
+    def test_today_line_matches_site_page(self) -> None:
+        """09.12.2026: на главной «На сайте сегодня: 5», а в «Сайт → сегодня» — 0: главная считала и роботов."""
+        self.hit([["view", "/"]], ip="198.51.100.81", ua=MAC, m=0)                                   # робот: 0 с
+        self.hit([["view", "/privacy.html"]], ip="198.51.100.82", ua=MAC, m=0)                       # робот: 0 с
+        self.hit([["view", "/"]], ip="198.51.100.83", r="aimanhunt.online")                          # спам-ссылка
+        v = self.app.extensions["visits"]
+        b = v.brief(crm_app.today())
+        self.assertEqual((b["today"], b["filtered"], b["leads"]), (0, 3, 0))
+        self.assertEqual(v.report(crm_app.today(), 1)["visitors"], 0)
+        self.hit([["view", "/"], ["item", "A912", "ask"]], ip="198.51.100.84")                       # человек
+        b = v.brief(crm_app.today())
+        self.assertEqual((b["today"], b["filtered"]), (1, 3))
+        self.assertEqual(v.report(crm_app.today(), 1)["visitors"], 1)
+        self.login()
+        t = self.c.get("/").get_data(as_text=True)
+        self.assertIn("На сайте сегодня: 1 человек", t)
+        self.assertIn("отсеяно роботов сегодня: 3", t)
 
     def test_far_abroad_short_direct_is_robot(self) -> None:
         """07.12.2026: прямые заходы из дата-центров — одна главная, несколько секунд на первом экране или «нажатие по странице»."""

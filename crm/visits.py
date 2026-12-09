@@ -524,11 +524,27 @@ class Visits:
 
     # ------------------------------------------------------------ отчёт
     def brief(self, day: str) -> dict[str, int]:
-        c = self.store.c()
+        """Строка «На сайте сегодня» на главной CRM. Считает людей по тем же правилам, что и раздел «Сайт»:
+        роботы, спам-ссылки, «меньше секунды на сайте» и короткие прямые заходы из дальнего зарубежья — в «отсеяно»
+        (09.12.2026: на главной было «5 человек», а в «Сайт → сегодня» — 0, потому что здесь роботов не отсеивали)."""
         y = (date.fromisoformat(day) - timedelta(days=1)).isoformat()
-        def n(d: str, kind: str) -> int:
-            return int(c.execute("SELECT COUNT(DISTINCT vid) FROM visits WHERE day=? AND kind=?", (d, kind)).fetchone()[0])
-        return {"today": n(day, "view"), "yesterday": n(y, "view"), "leads": n(day, "lead")}
+        rows = self.store.c().execute(
+            "SELECT id, day, at, vid, kind, key, act, src, dev, city, app, camp FROM visits WHERE day>=? AND day<=? ORDER BY id",
+            (y, day)).fetchall()
+        who = self._people(rows)
+        spam = self.spam_hosts()
+        out = {"today": 0, "yesterday": 0, "leads": 0, "filtered": 0}
+        for (d, _), w in who.items():
+            robot = bool("view" in w["did"] and self._robot(w, spam))
+            if d == day and robot:
+                out["filtered"] += 1
+            if robot:
+                continue
+            if "view" in w["did"]:
+                out["today" if d == day else "yesterday"] += 1
+            if d == day and "lead" in w["did"]:
+                out["leads"] += 1
+        return out
 
     def count(self) -> int:
         return int(self.store.c().execute("SELECT COUNT(*) FROM visits").fetchone()[0])
