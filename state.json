@@ -2026,6 +2026,16 @@
    "link": "https://youtube.com/shorts/gAZ3uGASuqE",
    "title": "Dadam telefonni oʻrganmoqda 😂 Yozishma · Папа и телефон #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 2,
+   "league": "chat",
+   "no": 11,
+   "final": false,
+   "link": "https://youtube.com/shorts/_4CcoVQSC8s",
+   "title": "Xotinim: «Oyim bir haftaga keladilar» 😂 Yozishma · Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2060,7 +2070,13 @@
   "UgxgvhjbUItiEpVSb894AaABAg",
   "Ugz3Xa4_tPHQMgdEMG54AaABAg",
   "Ugz8i5laXTUiRzPOAcB4AaABAg",
-  "Ugw0NMjHqJhkazn2mxx4AaABAg"
+  "Ugw0NMjHqJhkazn2mxx4AaABAg",
+  "UgxdEL8x9-2TKPHL6nx4AaABAg",
+  "UgxSyOgn3nVABlXO0iN4AaABAg",
+  "UgxaR6CCQKeamgYT1jd4AaABAg",
+  "UgyWIL60P4-mNmiqPUd4AaABAg",
+  "UgwNbrfuAf2F5JXDbi54AaABAg",
+  "UgwqSUGTZ3qV9Op5kth4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2752,6 +2768,7 @@
   "uz_taksi",
   "uz_guruh_tort_2",
   "uz_buvi_ok",
-  "uz_dada"
+  "uz_dada",
+  "uz_xotin_hafta"
  ]
 }
