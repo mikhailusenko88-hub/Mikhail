@@ -1,53 +1,7 @@
-URL: https://kabinetdizaynera.ru/
-КОД: 200
+URL: http://89.126.192.214:8080/
+КОД: ошибка: <urlopen error timed out>
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Wed, 09 Dec 2026 05:59:46 GMT
-Content-Type: text/html; charset=UTF-8
-Content-Length: 23175
-Connection: close
-Vary: Accept-Encoding
-Vary: HTTPS
-X-Powered-CMS: Bitrix Site Manager (b02bc8152d3db908f46163fcd0736c6c)
-X-DevSrv-CMS: Bitrix
-Set-Cookie: PHPSESSID=HHISR5gK43LYqQIdAQNF4Fnj2NoqESNv; path=/; domain=kabinetdizaynera.ru; HttpOnly; SameSite=Lax
-Expires: Thu, 19 Nov 1981 08:52:00 GMT
-Cache-Control: no-store, no-cache, must-revalidate
-Pragma: no-cache
-X-Bitrix-Ajax-Status: Authorize
-X-Content-Type-Options: nosniff
-X-Frame-Options: SAMEORIGIN
 
-Личный кабинет 
- Создать аккаунт 
- Войти в кабинет
- Добро пожаловать в Кабинет Дизайнера!
-Введите свои данные для
- входа.
- Логин (электронная почта) 
- Пароль 
- Запомнить меня 
- Забыли пароль? 
- У вас еще нет кабинета? 
- Создайте кабинет 
- Нажимая на кнопку, вы соглашаетесь с нашей Политикой
- обработки персональных данных 
- Добро пожаловать в Кабинет Дизайнера!
- Успешно
- Ошибка
+
 
 ССЫЛКИ:
-/?forgot_password=yes
-/agree/
-/bitrix/css/main/system.auth/flat/style.css?17434325125755
-/local/templates/KD2/assets/css/buttons.dataTables.min.css?175474921612845
-/local/templates/KD2/assets/css/dataTables.dataTables.min.css?175474921630508
-/local/templates/KD2/assets/css/select2.min.css?175474921616263
-/local/templates/KD2/assets/images/favicons/apple-touch-icon.png
-/local/templates/KD2/assets/images/favicons/favicon-96x96.png
-/local/templates/KD2/assets/images/favicons/favicon.ico
-/local/templates/KD2/assets/images/favicons/favicon.svg
-/local/templates/KD2/components/bitrix/system.auth.authorize/flat/style.css?17547492161514
-/local/templates/KD2/template_styles.css?1777387095148150
-/registration/
-/site.webmanifest
