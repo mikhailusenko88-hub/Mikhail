@@ -58,6 +58,28 @@ try:
         R['kadry'] = len(cand)
 except Exception as ex: note('кадры-кандидаты: ' + str(ex))
 
+# 2б. рисунок на мольберте = слова (Михаил 09.12.2026: «перепроверял, когда картинку рисуешь, чтобы соответствовала описанию, что говорят?»)
+#     у серий 51 и 53 на холсте было не то, что объясняли (нет снега и пути света; вода над льдом) — теперь лист risunok.jpg: кадры после «Нарисую…», сверять глазами с репликами
+try:
+    if SP:
+        from PIL import Image
+        rs = [x for x in SP.get('speech', []) if re.search(r'(^|[^а-яё])(нарису|рисую|дорису)', x.get('text', '').lower())]
+        if rs:
+            t0 = next((x['t'] for x in rs if re.match(r'\s*нарису', x['text'].lower())), rs[-1]['t'])   # сама сцена рисования («Нарисую лёд…»), а не «пойдёмте, я нарисую»
+            ims = []
+            for k, dt_ in enumerate((3, 9, 16, 26)):
+                f = os.path.join(QA, f'_r{k}.jpg'); run([FF, '-y', '-loglevel', 'error', '-ss', str(max(0, t0 + dt_)), '-i', MP4, '-frames:v', '1', '-vf', 'scale=640:360', f])
+                if os.path.exists(f): ims.append(Image.open(f).convert('RGB'))
+            if ims:
+                sh = Image.new('RGB', (1280, 720), 'white')
+                for k, im in enumerate(ims): sh.paste(im, ((k % 2) * 640, (k // 2) * 360))
+                sh.save(os.path.join(QA, 'risunok.jpg'), quality=85)
+                for f in glob.glob(os.path.join(QA, '_r*.jpg')): os.remove(f)
+            after = [x['text'] for x in SP['speech'] if t0 <= x['t'] <= t0 + 30]
+            R['risunok'] = {'t': round(t0, 1), 'repliki': after[:6], 'list': 'risunok.jpg'}
+            note(f'рисунок на мольберте ({t0:.0f} с): сверить risunok.jpg с тем, что говорят — «{rs[0]["text"][:80]}»')
+except Exception as ex: note('рисунок: ' + str(ex))
+
 # 3. звук: громкость, пик, тишина
 WAV = os.path.join(QA, 'audio16k.wav')
 try:
