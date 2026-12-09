@@ -10,6 +10,7 @@ from sostav2 import *
 import yarko, sostav, ulybka, risunki
 from PIL import ImageEnhance
 import math, random
+from scipy import ndimage
 N, el, out = sys.argv[1], sys.argv[2], sys.argv[3]
 SP = os.path.join(HERE, 'spr', '')
 def spr(name, tag, flip=False):
@@ -324,6 +325,35 @@ elif N in ('53', '53b'):   # «у вещи»: морозный голубой д
     items = [dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.80, bottom=1.05, h=.92, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.60, bottom=.86, h=.50, dx=.04, dy=.04, minh=.84, rot=-2)]
     order = ['OBJ', 'Рон', 'Филя']; SPX = (BX, BY - .30); rim = (214, 232, 255); rk = .55
+elif N in ('54',):   # «двое»: морозный яркий день, большое зеркальце посередине в сиянии (в нём проверяли «краску»), Рон крупно справа смеётся с красными щёками, Филя слева тоже румяный
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 54', ['ПОЧЕМУ НА МОРОЗЕ', 'КРАСНЕЮТ ЩЁКИ?!'], float(os.environ.get('V6_MW', .62)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.34, 1.28), sky=False, sun=None, blur=2.4)
+    sky(cv, [(30, 90, 214), (60, 136, 240), (120, 186, 252), (196, 226, 255)], h0=.55, a0=245)
+    sun(cv, .30, .09, .05); glow(cv, .30, .09, .22, col=(255, 240, 200), a=170)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(104, 150, 232, int(85 * t)))
+    cv.alpha_composite(L)
+    MX, MY = .46, .74; glow(cv, MX, MY - .30, .26, col=(255, 236, 210), a=170)
+    MIR = next((os.path.join(el, f) for f in ('v_mirror_GLAVNOE.png', 'v_mirror.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, MIR, .40, MX, MY, rot=78, bri=1.06, sat=1.25)
+    BIG, SMALL = 'Филя', 'Рон'   # Филя белый — румянец на белой шёрстке виден лучше всего
+    # в стекле зеркальца — отражение: голова Фили с румянцем (как Рон смотрелся в зеркальце в серии)
+    oa = np.asarray(obj).astype(int); gm = (oa[..., 3] > 200) & (oa[..., 0] > 228) & (oa[..., 1] > 228) & (oa[..., 2] > 228)
+    lab, nn = ndimage.label(gm); sz = ndimage.sum(gm, lab, range(1, nn + 1)); gm = lab == (1 + int(np.argmax(sz)))
+    ys, xs = np.nonzero(gm); gx0, gx1, gy0, gy1 = xs.min(), xs.max(), ys.min(), ys.max()
+    hs = Image.open(SP + 's_Филя_right_cheer_0_9.png').convert('RGBA'); hs = hs.crop(hs.getbbox()); hs = hs.crop((0, int(hs.height * .2), hs.width, int(hs.height * .62)))
+    k = (gy1 - gy0) * .95 / hs.height; hs = hs.resize((max(1, int(hs.width * k)), max(1, int(hs.height * k))), Image.LANCZOS)
+    hs = yarko.pop(hs, bri=1.06, sat=1.15); HL = Image.new('RGBA', obj.size, (0, 0, 0, 0)); HL.alpha_composite(hs, (int((gx0 + gx1) / 2 - hs.width / 2), int(gy0 + (gy1 - gy0) * .06)))
+    hd = ImageDraw.Draw(HL); hx, hy, hr = (gx0 + gx1) / 2, gy0 + (gy1 - gy0) * .58, (gx1 - gx0) * .16
+    for sx in (-1, 1):
+        for i in range(8): q = 1 - i / 8; hd.ellipse([hx + sx * (gx1 - gx0) * .22 - hr * q, hy - hr * q * .7, hx + sx * (gx1 - gx0) * .22 + hr * q, hy + hr * q * .7], fill=(255, 60, 90, 30 + 18 * i))
+    HL.putalpha(ImageChops.multiply(HL.split()[3], Image.fromarray((gm * 235).astype(np.uint8))))
+    sky_t = Image.new('RGBA', obj.size, (190, 220, 255, 0)); sky_t.putalpha(Image.fromarray((gm * 120).astype(np.uint8)))
+    obj.alpha_composite(sky_t); obj.alpha_composite(HL)
+    MOUTH = {'Филя': (.35, .457, 335 / 760), 'Рон': (.395, .275, 362 / 542)}   # рот на спрайте «left_cheer» (как у 46)
+    items = [dict(name=BIG, im=spr(BIG, 'left_cheer_0_9'), cx=.79, bottom=1.05, h=.95, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
+             dict(name=SMALL, im=spr(SMALL, 'right_cheer_0_9'), cx=.14, bottom=.88, h=.50, dx=.04, dy=.04, minh=.85, rot=2)]
+    order = ['OBJ', SMALL, BIG]; SPX = (MX, MY - .36); rim = (255, 214, 176); rk = .5
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -356,6 +386,19 @@ if N in ('46', '46b'):   # облака пара рисуем после гер�
     sostav.sparkle(cv, mx - .28, my - .14, .16, n=7, seed=46)
     fx, fy = mouth(SMALL, True); fx += .008
     for (dx, dy, r) in ((.025, .0, .022), (.065, -.012, .036)): puff(cv, fx + dx, fy + dy, r, .95)
+if N in ('54',):   # румянец: мягкие красные пятна на щеках по обе стороны от рта (рот — по MOUTH, как у 46)
+    def mouth54(nm, mirror):
+        r = R[nm]; ux, uy, ar = MOUTH[nm]; wf = r['h'] * ar * (BH / BW); ux = 1 - ux if mirror else ux
+        return r['cx'] + (ux - .5) * wf, r['bottom'] - (1 - uy) * r['h'], wf
+    for nm, mirror, kx, ky, kr in ((BIG, False, float(os.environ.get('B_KX', .30)), float(os.environ.get('B_KY', .045)), float(os.environ.get('B_KR', .085))),
+                                   (SMALL, True, float(os.environ.get('S_KX', .26)), float(os.environ.get('S_KY', .03)), float(os.environ.get('S_KR', .075)))):
+        mx, my, wf = mouth54(nm, mirror)
+        for sx in (-1, 1):
+            kxs = kx * (.42 if (sx < 0) != mirror else 1.0)   # лицо в три четверти: ближняя к носу щека ближе ко рту
+            cx_, cy_, rr = float((mx + sx * kxs * wf) * BW), float((my - ky * R[nm]['h']) * BH), float(kr * wf * BW * (.85 if (sx < 0) != mirror else 1.0))
+            L = A.layer(); d = ImageDraw.Draw(L)
+            for i in range(10): q = 1 - i / 10; d.ellipse([cx_ - rr * q, cy_ - rr * q * .7, cx_ + rr * q, cy_ + rr * q * .7], fill=(255, 50, 85, int(40 + 15 * i)))
+            cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(float(rr) * .35)))
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
