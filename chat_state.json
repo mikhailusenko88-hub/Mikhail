@@ -7,7 +7,8 @@
   "en_group_news",
   "en_babysitter",
   "en_dad_library",
-  "en_gf_deleted"
+  "en_gf_deleted",
+  "en_mom_story"
  ],
  "history": [
   {
@@ -65,6 +66,13 @@
    "key": "en_gf_deleted",
    "link": "https://youtube.com/shorts/HUF9ER65UzM",
    "at": "2026-12-10 00:21"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 1,
+   "key": "en_mom_story",
+   "link": "https://youtube.com/shorts/KFwvWpfTgvw",
+   "at": "2026-12-10 04:10"
   }
  ]
 }
