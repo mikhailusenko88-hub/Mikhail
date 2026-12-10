@@ -104,3 +104,4 @@
 | 2026-12-09 | 2 | chat №11 | uz_xotin_hafta | https://youtube.com/shorts/_4CcoVQSC8s | public |
 | 2026-12-09 | 3 | chat №12 | uz_sevgi_osh | https://youtube.com/shorts/u2TZo_9QyBI | public |
 | 2026-12-10 | 4 | chat №13 | uz_kelin_osh | https://youtube.com/shorts/4-yevDWFhGc | public |
+| 2026-12-10 | 1 | chat №14 | uz_dada_pul | https://youtube.com/shorts/awwCqw_Lsr8 | public |

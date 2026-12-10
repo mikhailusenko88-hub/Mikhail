@@ -2056,6 +2056,16 @@
    "link": "https://youtube.com/shorts/4-yevDWFhGc",
    "title": "Qaynonam: «Osh qanday boʻldi?» 😂 Yozishma · Свекровь и невестка #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 1,
+   "league": "chat",
+   "no": 14,
+   "final": false,
+   "link": "https://youtube.com/shorts/awwCqw_Lsr8",
+   "title": "Dadam: «Qanaqa kitob?» 😂 Yozishma · Переписка с папой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2110,7 +2120,9 @@
   "Ugz1R5TRMoARX3O1b6d4AaABAg",
   "Ugxtp0Y7rz5Q9TnJBbR4AaABAg",
   "Ugynm5AXRG3TFscYzWt4AaABAg",
-  "UgyvTDqB75uMai67l2h4AaABAg"
+  "UgyvTDqB75uMai67l2h4AaABAg",
+  "UgyjF-DKgPnvZUzqVpB4AaABAg",
+  "UgyAqo7HgVOnMKs3DgN4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2805,6 +2817,7 @@
   "uz_dada",
   "uz_xotin_hafta",
   "uz_sevgi_osh",
-  "uz_kelin_osh"
+  "uz_kelin_osh",
+  "uz_dada_pul"
  ]
 }

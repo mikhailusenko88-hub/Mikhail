@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-10 слот 4: переписка №13 uz_kelin_osh https://youtube.com/shorts/4-yevDWFhGc, за 55 с
+ВЫЛОЖЕНО 2026-12-10 слот 1: переписка №14 uz_dada_pul https://youtube.com/shorts/awwCqw_Lsr8, за 54 с
 
 {
- "title": "Qaynonam: «Osh qanday boʻldi?» 😂 Yozishma · Свекровь и невестка #shorts",
- "description": "Qaynonam bilan yozishma 🙂\n\n— Kelinjon, osh qanday boʻldi?\n— Zoʻr chiqdi, oyijon!\n— Zirasini soldingmi?\n— Ha\n— Noʻxatini?\n— Ha\n— Goʻshtini?\n— …Goʻsht ham kerakmidi? 👀\n— Hozir yetib boraman 😠\n\nПереписка (перевод):\n— Невестушка, как получился плов?\n— Отлично, мама!\n— Зиру положила?\n— Да\n— Нут?\n— Да\n— Мясо?\n— …А мясо тоже надо было? 👀\n— Сейчас приеду 😠\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Dadam: «Qanaqa kitob?» 😂 Yozishma · Переписка с папой #shorts",
+ "description": "Dadam bilan yozishma 🙂\n\n— Dada, 200 ming kerak edi\n— Nimaga?\n— Kitob olishga\n— Qanaqa kitob?\n— …Matematika\n— Yaxshi. Nomini yoz, oʻzim olib beraman 🙂\n— Aslida krossovka edi 😅\n— Rost gapirganing uchun — 100 ming 🤣\n\nПереписка (перевод):\n— Пап, нужно 200 тысяч\n— Зачем?\n— Книгу купить\n— Какую книгу?\n— …По математике\n— Хорошо. Напиши название, сам куплю 🙂\n— Вообще-то кроссовки 😅\n— За честность — 100 тысяч 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-07:36:04 режим publish, событие workflow_dispatch
-07:36:04 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-07:36:32 комментарии: роликов просмотрено: 15, комментариев: 48
-07:36:32 комментариев новых: 6, просьб: 1
-07:36:36   переписка uz_kelin_osh: 9 сообщений, ролик 20.2 с
-07:36:56 переписка uz_kelin_osh отрендерена за 23 с
-07:36:56 переписка №13: uz_kelin_osh (chat/uz_kelin_osh.mp4, 1.7 МБ)
-07:36:57 YouTube: https://youtube.com/shorts/4-yevDWFhGc
-07:36:58 в плейлисте
-07:36:58 статус: public uploaded
+11:35:43 режим publish, событие workflow_dispatch
+11:35:44 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+11:36:11 комментарии: роликов просмотрено: 15, комментариев: 50
+11:36:11 комментариев новых: 2, просьб: 0
+11:36:14   переписка uz_dada_pul: 8 сообщений, ролик 20.5 с
+11:36:35 переписка uz_dada_pul отрендерена за 24 с
+11:36:35 переписка №14: uz_dada_pul (chat/uz_dada_pul.mp4, 1.8 МБ)
+11:36:37 YouTube: https://youtube.com/shorts/awwCqw_Lsr8
+11:36:38 в плейлисте
+11:36:38 статус: public uploaded
