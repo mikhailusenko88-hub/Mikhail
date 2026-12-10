@@ -1,0 +1,28 @@
+ВЫЛОЖЕНО: серия toy_1 https://youtu.be/TSXqxv0xwd4 (public, в плейлисте), 8.5 мин
+
+{
+ "title": "Katta oila: Toʻy 💍 1-qism — Sovchilik 😂 Oilaviy yozishma",
+ "description": "Katta oila: Toʻy — oilaviy guruhdagi yozishmalar serial. Jasur uylanmoqchi, butun oila sovchilikka tayyorlanmoqda: kim boradi, nima olib boriladi, kim gapni boshlaydi… 😂\n\n«Большая семья: Свадьба» — сериал в семейном чате. Жасур решил жениться, и вся родня готовится к сватовству.\n\n0:00 Muhim xabar\n1:27 Sovchilikka kim boradi?\n3:16 Nima olib boramiz?\n5:13 Ammamning nutqi\n6:06 Dilorom opa kim?\n7:16 Amakim yozdi\n\nGuruhda: Oyim, Dadam, Buvim, Ammam, Xolam, Togʻam, Amakim, Kelinoyim va kuyov Jasur.\nDavomi bor: 2-qism: Fotiha · Obuna boʻling 🔔\n\n#yozishma #oila #toy #sovchilik #kulgu #hazil #ozbekcha #serial",
+ "tags": [
+  "yozishma",
+  "yozishmalar",
+  "oila",
+  "toy",
+  "sovchilik",
+  "kulgu",
+  "hazil",
+  "ozbekcha",
+  "serial",
+  "kelin",
+  "qaynona",
+  "uzbekistan",
+  "переписка"
+ ]
+}
+
+--- журнал (время Ташкента) ---
+22:54:09 режим long, событие push
+22:54:12 серия toy_1: 100 сообщений, ролик 511 с (8.5 мин)
+23:03:29 серия toy_1: 511 с, 33 МБ, собрана за 560 с
+23:03:30 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+23:03:33 YouTube: https://youtu.be/TSXqxv0xwd4
