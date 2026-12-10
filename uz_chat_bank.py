@@ -342,7 +342,7 @@ chat("uz_dada_internet", "Dadam", "D", "dada", "Dadam: «Internet ishlamayapti»
 > Chiroqlari yonib turadigan quti
 < Topdim. Hammasini o'chirdim
 < Endi televizor ham, muzlatgich ham ishlamayapti :sweat:
-> Dada, siz elektrni o'chiribsiz :rofl:
+> Dada, siz svetni o'chiribsiz :rofl:
 """, """
 — Сынок, интернет не работает
 — Выключите и включите роутер, пап
@@ -1014,7 +1014,7 @@ chat("uz_xotin_qozon", "Xotinim", "X", "xotin", "Xotinim: «Bu sovg'ami?!» 😂
 """)
 
 chat("uz_guruh_ovoz", "Oila guruhi", "O", "guruh", "Oila guruhi: «7 daqiqalik ovozli xabar» 😂 Yozishma · Семейный чат", """
-<Oyim> Ovozli xabar · 7:12
+<Oyim> [voice 7:12]
 <Akam> Oyi, 7 daqiqa?! :eyes:
 <Oyim> Qisqasini yozaymi?
 <Akam> Ha, iltimos
@@ -1022,7 +1022,7 @@ chat("uz_guruh_ovoz", "Oila guruhi", "O", "guruh", "Oila guruhi: «7 daqiqalik o
 <Akam> Shu 7 daqiqami? :sweat:
 <Oyim> Qolgani — kim nima olib kelishi :smile:
 """, """
-Мама: — Голосовое · 7:12
+Мама: [голосовое 7:12]
 Брат: — Мам, 7 минут?! 👀
 Мама: — Написать коротко?
 Брат: — Да, пожалуйста
@@ -1663,7 +1663,7 @@ WIN = {
     "uz_oyi_bilet": ("12-15", "12-29"), "uz_dada_archa": ("12-20", "12-30"), "uz_qaynona_3kun": ("12-22", "12-30"),
     "uz_boshliq_sovga": ("12-22", "12-30"), "uz_dost_kompaniya": ("12-24", "12-31"), "uz_guruh_menyu": ("12-25", "12-31"),
     "uz_xotin_olivye": ("12-27", "12-31"), "uz_guruh_31": ("12-30", "12-31"), "uz_dada_salyut": ("12-30", "01-02"),
-    "uz_buvi_tabrik": ("12-31", "01-02"), "uz_sevgi_tilak": ("12-31", "01-03"), "uz_guruh_rasm": ("01-01", "01-05"),
+    "uz_buvi_tabrik": ("12-30", "01-02"), "uz_sevgi_tilak": ("12-31", "01-03"), "uz_guruh_rasm": ("01-01", "01-05"),
     "uz_oyi_qoldi": ("01-01", "01-06"),
 }
 
@@ -2644,7 +2644,7 @@ chat("uz_oyi_kuryer", "Oyijon", "O", "oyi", "Oyijon: «Kuryer keldi» 😂 Yozis
 < Osh ham suzdim
 < 2 soatdan beri o'tiribdi :smile:
 > Oyi, uni qo'yib yuboring, boshqa buyurtmalari bor :sweat:
-< Uchinchi likopchani yeyapti :smile:
+< Uchinchi likopcha oshni yeyapti :smile:
 """, """
 — Мам, заказал вам подарок. Завтра курьер привезёт ❤️
 — Спасибо, сынок!
@@ -2889,7 +2889,7 @@ _cut = ORDER.index("uz_kelin_osh") + 1
 WIN_AT = {"uz_guruh_bayram": "12-16", "uz_sevgi_sovga": "12-17", "uz_oyi_bilet": "12-20", "uz_qaynona_3kun": "12-23",
           "uz_uka_ps": "12-24", "uz_dada_archa": "12-25", "uz_boshliq_sovga": "12-26", "uz_dost_kompaniya": "12-27",
           "uz_guruh_menyu": "12-28", "uz_xotin_olivye": "12-29", "uz_guruh_31": "12-30", "uz_dada_salyut": "12-31",
-          "uz_buvi_tabrik": "12-31", "uz_sevgi_tilak": "01-01", "uz_guruh_rasm": "01-01", "uz_oyi_qoldi": "01-02"}
+          "uz_buvi_tabrik": "12-30", "uz_sevgi_tilak": "01-01", "uz_guruh_rasm": "01-01", "uz_oyi_qoldi": "01-02"}
 assert set(WIN_AT) == set(WIN) and all(k in ORDER[_cut:] for k in WIN_AT)
 _old = [k for k in ORDER[_cut:] if k not in WIN_AT]
 _new = list(NEW_1012)
