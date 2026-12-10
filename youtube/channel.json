@@ -1,20 +1,92 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "180",
- "videos": "92",
+ "subs": "194",
+ "videos": "94",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 70
+   "n": 72
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 74
+   "n": 76
   }
  ],
  "last": [
+  {
+   "id": "oKWEKeG0Meg",
+   "title": "🐰 ПОЧЕМУ ФИЛЮ НЕ ВИДНО НА СНЕГУ?! Секрет белой шубки | Кот Барсик | Новая серия 50",
+   "published": "2026-12-10T06:30:10Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M10S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "b7S3mmQpvkg",
+   "title": "Почему медведи спят всю зиму?! 🐱 Кот Барсик | 49 серия #shorts",
+   "published": "2026-12-09T13:30:03Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT36S",
+   "views": 20,
+   "likes": 1
+  },
+  {
+   "id": "QFxO1-0700I",
+   "title": "Почему зимой так рано темнеет?! 🐱 Кот Барсик | 55 серия #shorts",
+   "published": "2026-12-09T11:25:26Z",
+   "privacy": "private",
+   "publishAt": "2026-12-15T13:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT32S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "xsiUVOgvFlM",
+   "title": "🌙 ПОЧЕМУ ЗИМОЙ ТАК РАНО ТЕМНЕЕТ?! Секрет короткого дня | Кот Барсик | Новая серия 55",
+   "published": "2026-12-09T11:23:40Z",
+   "privacy": "private",
+   "publishAt": "2026-12-15T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M12S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "_qw8RvVibZ8",
+   "title": "Почему на морозе краснеют щёки?! 🐱 Кот Барсик | 54 серия #shorts",
+   "published": "2026-12-09T11:20:22Z",
+   "privacy": "private",
+   "publishAt": "2026-12-14T13:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT33S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "4iqmjwGdLt4",
+   "title": "😊 ПОЧЕМУ НА МОРОЗЕ КРАСНЕЮТ ЩЁКИ?! Секрет румянца | Кот Барсик | Новая серия 54",
+   "published": "2026-12-09T10:40:49Z",
+   "privacy": "private",
+   "publishAt": "2026-12-14T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M23S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "PBqimKedpAA",
    "title": "🐻 ПОЧЕМУ МЕДВЕДИ СПЯТ ВСЮ ЗИМУ?! Секрет берлоги | Кот Барсик | Новая серия 49",
@@ -24,8 +96,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M26S",
-   "views": 0,
-   "likes": 0
+   "views": 1914,
+   "likes": 2
   },
   {
    "id": "u_nCEuARtVg",
@@ -84,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 10,
+   "views": 54,
    "likes": 0
   },
   {
@@ -120,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M6S",
-   "views": 35,
+   "views": 49,
    "likes": 0
   },
   {
@@ -132,8 +204,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 72,
-   "likes": 0
+   "views": 193,
+   "likes": 5
   },
   {
    "id": "zRt7JfdVPr8",
@@ -168,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M31S",
-   "views": 6,
+   "views": 8,
    "likes": 1
   },
   {
@@ -182,78 +254,6 @@
    "dur": "PT31S",
    "views": 0,
    "likes": 0
-  },
-  {
-   "id": "b7S3mmQpvkg",
-   "title": "Почему медведи спят всю зиму?! 🐱 Кот Барсик | 49 серия #shorts",
-   "published": "2026-12-06T15:43:14Z",
-   "privacy": "private",
-   "publishAt": "2026-12-09T13:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT36S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "yqogsYP84lc",
-   "title": "Почему изо рта идёт пар?! 🐱 Кот Барсик | 46 серия #shorts",
-   "published": "2026-12-06T13:30:38Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT26S",
-   "views": 54,
-   "likes": 0
-  },
-  {
-   "id": "oKWEKeG0Meg",
-   "title": "🐰 ПОЧЕМУ ФИЛЮ НЕ ВИДНО НА СНЕГУ?! Секрет белой шубки | Кот Барсик | Новая серия 50",
-   "published": "2026-12-06T10:32:36Z",
-   "privacy": "private",
-   "publishAt": "2026-12-10T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M10S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "7qrfLsifEBc",
-   "title": "🐱 КОТ БАРСИК — 3 серии подряд! Будильник, бабочка и скрипучий снег | Мультики для детей",
-   "published": "2026-12-06T03:00:11Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT25M8S",
-   "views": 2551,
-   "likes": 5
-  },
-  {
-   "id": "G7YItNr4L7M",
-   "title": "☁️ ПОЧЕМУ ИЗО РТА ИДЁТ ПАР?! Секрет зимнего облачка | Кот Барсик | Новая серия 46",
-   "published": "2026-12-06T00:00:11Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M19S",
-   "views": 2258,
-   "likes": 5
-  },
-  {
-   "id": "bxwS6Egy_CA",
-   "title": "Почему ёлка зимой зелёная?! 🐱 Кот Барсик | 45 серия #shorts",
-   "published": "2026-12-05T13:30:11Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT22S",
-   "views": 102,
-   "likes": 1
   }
  ]
 }
