@@ -640,3 +640,10 @@ LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
 
 # 09.12: в сборке 56b реплика Рона — «маленькую ёлку» (ёлка обычного размера); перевод тот же
 T += [('Смотрите, мы нарядили маленькую ёлку! Огоньки мигают!', 'Look! We decorated the Christmas tree! The lights are twinkling!', '¡Miren! ¡Adornamos el árbol! ¡Las luces parpadean!', 'Olhem! Enfeitamos a árvore! As luzinhas piscam!', 'देखो! हमने नए साल का पेड़ सजाया! बत्तियाँ टिमटिमा रही हैं!', 'Schaut! Wir haben den Weihnachtsbaum geschmückt! Die Lichter blinken!', 'Regardez ! On a décoré le sapin ! Les lumières clignotent !', 'انظروا! زينا الشجرة! الأضواء تومض!', '見て！もみの木を、かざったよ！あかりが、ピカピカしてる！', 'Bakın, ağacı süsledik, ışıklar yanıp sönüyor!', 'Lihat! Kita sudah menghias pohon cemara! Lampunya berkedip!')]
+
+# 10.12: в сборке 56b рассказчик — «Рон заглянул в колокольчик.» (было незнакомое действие) и «Начался снегопад.» (как в 47)
+T += [('Рон заглянул в колокольчик.', 'Ron peeked into the little bell.', 'Ron miró dentro de la campanita.', 'Ron espiou dentro do sininho.',
+       'रॉन ने घंटी के अंदर झाँका।', 'Ron schaut in das Glöckchen.', 'Ron regarde dans la clochette.', 'نظر رون داخل الجرس.',
+       'ロンは、ベルの中を、のぞいた。', 'Ron zilin içine baktı.', 'Ron mengintip ke dalam lonceng.'),
+      ('Начался снегопад.', 'It started to snow.', 'Empezó a nevar.', 'Começou a nevar.', 'बर्फ़ के फाहे गिरने लगे।', 'Es fängt an zu schneien.',
+       'Il commence à neiger.', 'بدأ الثلج يتساقط.', '雪がふってきた。', 'Kar yağmaya başladı.', 'Salju mulai turun.')]
