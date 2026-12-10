@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 3: переписка №12 uz_sevgi_osh https://youtube.com/shorts/u2TZo_9QyBI, за 52 с
+ВЫЛОЖЕНО 2026-12-10 слот 4: переписка №13 uz_kelin_osh https://youtube.com/shorts/4-yevDWFhGc, за 55 с
 
 {
- "title": "Sevgilim: «Meni oshdan ham koʻproq sevasanmi?» 😂 Yozishma · Переписка с любимой #shorts",
- "description": "Sevgilim bilan yozishma 🙂\n\n— Meni sevasanmi?\n— Albatta 😍\n— Qanchalik?\n— Juda-juda\n— Oshdan ham koʻproqmi?\n— …\n— Javob ber! 😠\n— Oʻylayapman 😅\n\nПереписка (перевод):\n— Ты меня любишь?\n— Конечно 😍\n— Насколько?\n— Очень-очень\n— Больше, чем плов?\n— …\n— Отвечай! 😠\n— Думаю 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam: «Osh qanday boʻldi?» 😂 Yozishma · Свекровь и невестка #shorts",
+ "description": "Qaynonam bilan yozishma 🙂\n\n— Kelinjon, osh qanday boʻldi?\n— Zoʻr chiqdi, oyijon!\n— Zirasini soldingmi?\n— Ha\n— Noʻxatini?\n— Ha\n— Goʻshtini?\n— …Goʻsht ham kerakmidi? 👀\n— Hozir yetib boraman 😠\n\nПереписка (перевод):\n— Невестушка, как получился плов?\n— Отлично, мама!\n— Зиру положила?\n— Да\n— Нут?\n— Да\n— Мясо?\n— …А мясо тоже надо было? 👀\n— Сейчас приеду 😠\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-20:10:37 режим publish, событие workflow_dispatch
-20:10:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-20:10:59 комментарии: роликов просмотрено: 15, комментариев: 42
-20:10:59 комментариев новых: 8, просьб: 0
-20:11:03   переписка uz_sevgi_osh: 8 сообщений, ролик 16.1 с
-20:11:25 переписка uz_sevgi_osh отрендерена за 26 с
-20:11:25 переписка №12: uz_sevgi_osh (chat/uz_sevgi_osh.mp4, 1.0 МБ)
-20:11:28 YouTube: https://youtube.com/shorts/u2TZo_9QyBI
-20:11:29 в плейлисте
-20:11:29 статус: public uploaded
+07:36:04 режим publish, событие workflow_dispatch
+07:36:04 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+07:36:32 комментарии: роликов просмотрено: 15, комментариев: 48
+07:36:32 комментариев новых: 6, просьб: 1
+07:36:36   переписка uz_kelin_osh: 9 сообщений, ролик 20.2 с
+07:36:56 переписка uz_kelin_osh отрендерена за 23 с
+07:36:56 переписка №13: uz_kelin_osh (chat/uz_kelin_osh.mp4, 1.7 МБ)
+07:36:57 YouTube: https://youtube.com/shorts/4-yevDWFhGc
+07:36:58 в плейлисте
+07:36:58 статус: public uploaded

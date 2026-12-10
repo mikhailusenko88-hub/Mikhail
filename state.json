@@ -2046,6 +2046,16 @@
    "link": "https://youtube.com/shorts/u2TZo_9QyBI",
    "title": "Sevgilim: «Meni oshdan ham koʻproq sevasanmi?» 😂 Yozishma · Переписка с любимой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 4,
+   "league": "chat",
+   "no": 13,
+   "final": false,
+   "link": "https://youtube.com/shorts/4-yevDWFhGc",
+   "title": "Qaynonam: «Osh qanday boʻldi?» 😂 Yozishma · Свекровь и невестка #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2094,7 +2104,13 @@
   "UgzT4O8BE8DGOLvjVk54AaABAg",
   "UgyOMxi3-qq6DbzTDp54AaABAg",
   "UgxsloNY7mevmYEtiVV4AaABAg",
-  "Ugz6gJrJVc2MUQjHWc14AaABAg"
+  "Ugz6gJrJVc2MUQjHWc14AaABAg",
+  "UgwbXQQDcg82u2w0e5V4AaABAg",
+  "Ugys500KirEI76yL8iZ4AaABAg",
+  "Ugz1R5TRMoARX3O1b6d4AaABAg",
+  "Ugxtp0Y7rz5Q9TnJBbR4AaABAg",
+  "Ugynm5AXRG3TFscYzWt4AaABAg",
+  "UgyvTDqB75uMai67l2h4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2788,6 +2804,7 @@
   "uz_buvi_ok",
   "uz_dada",
   "uz_xotin_hafta",
-  "uz_sevgi_osh"
+  "uz_sevgi_osh",
+  "uz_kelin_osh"
  ]
 }
