@@ -1,6 +1,7 @@
-# 2026-12-06 22:20 МСК — ТЕСТ H60: «Oila chati», переписка рендерится при выкладке (uz_chats.render_one), не выкладывать
-mode: test    # test | publish | login | check | comments | probe
-league: chat     # auto | cities | cars | clubs | mass_cars | mass_cities | mass_map | chat
+# 2026-12-10 МСК — сериал «Katta oila: Toʻy», 1-я серия: сборка без выкладки (проверка кадров)
+mode: long_test    # test | publish | login | check | comments | probe | long_test | long
+episode: toy_1
+league: chat
 final: auto
 date: auto
 slot: auto

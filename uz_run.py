@@ -451,6 +451,47 @@ def run_chat(d, slot, c, mode, yt, state, t0):
                  json.dumps(meta, ensure_ascii=False, indent=1))
 
 
+def run_long(req, mode, t0):
+    """Длинная серия: long_test — только собрать (+ 4 кадра в status/long/), long — собрать и выложить."""
+    import subprocess as sp
+    import uz_chats
+    import uz_long
+    ep = req.get("episode", "toy_1")
+    state = json.loads(Path("state.json").read_text(encoding="utf-8"))
+    if mode == "long" and ep in state.get("long_done", []):
+        write_status(f"ПРОПУСК: серия {ep} уже выложена", name="long.txt")
+        return
+    out = Path("long_out") / f"{ep}.mp4"
+    out.parent.mkdir(exist_ok=True)
+    total, meta = uz_long.build(ep, uz_chats.ensure_quotes(), str(out), log=log)
+    log(f"серия {ep}: {total:.0f} с, {out.stat().st_size / 1e6:.0f} МБ, собрана за {time.time() - t0:.0f} с")
+    os.makedirs("status/long", exist_ok=True)
+    for k, f in enumerate((0.12, 0.45, 0.8, 0.99)):
+        sp.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{total * f:.1f}", "-i", str(out), "-frames:v", "1",
+                "-vf", "scale=960:-1", f"status/long/{ep}_{k}.jpg"])
+    if mode == "long_test":
+        write_status(f"ТЕСТ ОК: серия {ep} собрана ({total / 60:.1f} мин), не выложена",
+                     json.dumps(meta, ensure_ascii=False, indent=1), name="long.txt")
+        return
+    import ytkey
+    if not ytkey.credentials():
+        write_status("ЖДУ ВХОД: канал не подключён", name="long.txt")
+        return
+    import yt as ytmod
+    yt = ytmod.YT()
+    log("канал:", yt.channel())
+    vid = yt.upload(str(out), meta)
+    link = f"https://youtu.be/{vid}"
+    log("YouTube:", link)
+    pl = yt.to_playlist(vid, "Katta oila: Toʻy · Serial")
+    st = yt.status(vid)
+    state.setdefault("long_done", []).append(ep)
+    state.setdefault("long_history", []).append({"ep": ep, "link": link, "title": meta["title"], "at": time.strftime("%Y-%m-%d %H:%M")})
+    Path("state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_status(f"ВЫЛОЖЕНО: серия {ep} {link} ({st.get('privacyStatus')}, {pl}), {total / 60:.1f} мин",
+                 json.dumps(meta, ensure_ascii=False, indent=1), name="long.txt")
+
+
 def main():
     t0 = time.time()
     req = read_request()
@@ -462,6 +503,9 @@ def main():
             return
         log(f"вход сделан — дальше: {then}")
         mode = req["mode"] = then
+    if mode in ("long", "long_test"):    # 10.12.2026: сериал «Katta oila: Toʻy» (uz_serial.py, uz_long.py), 16:9
+        run_long(req, mode, t0)
+        return
     if mode == "probe":          # проверка чтения комментариев на чужом/старом ролике: probe: VIDEOID
         import comments_pub
         import uz_places as P
