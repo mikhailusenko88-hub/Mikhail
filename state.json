@@ -2066,6 +2066,16 @@
    "link": "https://youtube.com/shorts/awwCqw_Lsr8",
    "title": "Dadam: «Qanaqa kitob?» 😂 Yozishma · Переписка с папой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 2,
+   "league": "chat",
+   "no": 15,
+   "final": false,
+   "link": "https://youtube.com/shorts/I24LhLqYhqw",
+   "title": "Xotinim: «Kimga yozyapsiz?» 😂 Yozishma · Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2122,7 +2132,10 @@
   "Ugynm5AXRG3TFscYzWt4AaABAg",
   "UgyvTDqB75uMai67l2h4AaABAg",
   "UgyjF-DKgPnvZUzqVpB4AaABAg",
-  "UgyAqo7HgVOnMKs3DgN4AaABAg"
+  "UgyAqo7HgVOnMKs3DgN4AaABAg",
+  "UgyPevTtg8-VRPwcgoZ4AaABAg",
+  "Ugz99ZqZpoWigGqIxM94AaABAg",
+  "UgxHG0IoS12BbRcPKpB4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2818,6 +2831,7 @@
   "uz_xotin_hafta",
   "uz_sevgi_osh",
   "uz_kelin_osh",
-  "uz_dada_pul"
+  "uz_dada_pul",
+  "uz_xotin_onam"
  ]
 }

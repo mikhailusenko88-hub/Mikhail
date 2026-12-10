@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-10 слот 1: переписка №14 uz_dada_pul https://youtube.com/shorts/awwCqw_Lsr8, за 54 с
+ВЫЛОЖЕНО 2026-12-10 слот 2: переписка №15 uz_xotin_onam https://youtube.com/shorts/I24LhLqYhqw, за 46 с
 
 {
- "title": "Dadam: «Qanaqa kitob?» 😂 Yozishma · Переписка с папой #shorts",
- "description": "Dadam bilan yozishma 🙂\n\n— Dada, 200 ming kerak edi\n— Nimaga?\n— Kitob olishga\n— Qanaqa kitob?\n— …Matematika\n— Yaxshi. Nomini yoz, oʻzim olib beraman 🙂\n— Aslida krossovka edi 😅\n— Rost gapirganing uchun — 100 ming 🤣\n\nПереписка (перевод):\n— Пап, нужно 200 тысяч\n— Зачем?\n— Книгу купить\n— Какую книгу?\n— …По математике\n— Хорошо. Напиши название, сам куплю 🙂\n— Вообще-то кроссовки 😅\n— За честность — 100 тысяч 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Kimga yozyapsiz?» 😂 Yozishma · Переписка с женой #shorts",
+ "description": "Xotinim bilan yozishma 🙂\n\n— Kimga yozyapsiz? 👀\n— Oyimga\n— Rostdanmi?\n— Ha, oyim bilan gaplashyapman 🙂\n— Oyingiz yonimda oʻtiribdilar 👀\n— Assalomu alaykum, oyijon! 😅\n\nПереписка (перевод):\n— Кому пишешь? 👀\n— Маме\n— Правда?\n— Да, с мамой переписываюсь 🙂\n— Твоя мама сидит рядом со мной 👀\n— Здравствуйте, мама! 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-11:35:43 режим publish, событие workflow_dispatch
-11:35:44 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-11:36:11 комментарии: роликов просмотрено: 15, комментариев: 50
-11:36:11 комментариев новых: 2, просьб: 0
-11:36:14   переписка uz_dada_pul: 8 сообщений, ролик 20.5 с
-11:36:35 переписка uz_dada_pul отрендерена за 24 с
-11:36:35 переписка №14: uz_dada_pul (chat/uz_dada_pul.mp4, 1.8 МБ)
-11:36:37 YouTube: https://youtube.com/shorts/awwCqw_Lsr8
-11:36:38 в плейлисте
-11:36:38 статус: public uploaded
+16:48:11 режим publish, событие workflow_dispatch
+16:48:11 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:48:33 комментарии: роликов просмотрено: 15, комментариев: 51
+16:48:33 комментариев новых: 3, просьб: 0
+16:48:36   переписка uz_xotin_onam: 6 сообщений, ролик 15.8 с
+16:48:55 переписка uz_xotin_onam отрендерена за 21 с
+16:48:55 переписка №15: uz_xotin_onam (chat/uz_xotin_onam.mp4, 1.7 МБ)
+16:48:56 YouTube: https://youtube.com/shorts/I24LhLqYhqw
+16:48:57 в плейлисте
+16:48:57 статус: public uploaded
