@@ -180,10 +180,13 @@ if BG == "neon":
 floor.data.materials.append(m_floor)
 if BG == "light":                                # циклорама: пол плавно переходит в стену — фон без линии горизонта
     prof = [(0.45 + 0.9 * math.sin(math.radians(a)), 0.9 - 0.9 * math.cos(math.radians(a))) for a in range(0, 91, 5)] + [(1.35, 4.0)]
+    if A.get("cycfix") == "1":                   # циклорама сама — и пол: с высокой камеры был виден шов пола и начала изгиба
+        prof = [(-6.0, 0.0), (0.0, 0.0)] + prof[1:]
+        floor.hide_render = True
     bmc = bmesh.new()
     rows = []
     for x in (-5.0, 5.0):
-        rows.append([bmc.verts.new((x, y, max(z, 0.0006))) for y, z in prof])
+        rows.append([bmc.verts.new((x, y, max(z, 0.0 if A.get("cycfix") == "1" else 0.0006))) for y, z in prof])
     for i in range(len(prof) - 1):
         bmc.faces.new((rows[0][i], rows[1][i], rows[1][i + 1], rows[0][i + 1]))
     mec = bpy.data.meshes.new("cyc")
