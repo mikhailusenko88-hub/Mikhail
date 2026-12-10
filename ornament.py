@@ -885,7 +885,7 @@ if SNOW:                                         # шляпа, лицо, пуг�
     def pmat(name, **kw):
         return mat_principled(name, **kw)[0]
     m_coal = pmat("coal", **{"Base Color": (0.012, 0.012, 0.014, 1), "Roughness": 0.28, "Coat Weight": 1.0, "Coat Roughness": 0.05})
-    m_hat = pmat("hat", **{"Base Color": (0.010, 0.010, 0.013, 1), "Roughness": 0.35, "Sheen Weight": 0.6, "Coat Weight": 0.4, "Coat Roughness": 0.2})
+    m_hat = pmat("hat", **{"Base Color": (0.006, 0.006, 0.008, 1), "Roughness": 0.55, "Specular IOR Level": 0.25, "Sheen Weight": 0.25})   # чёрный фетр: без лака, иначе верхний софтбокс делает его серым
     m_band = pmat("band", **{"Base Color": (0.60, 0.010, 0.025, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Coat Roughness": 0.1})
     m_carrot = pmat("carrot", **{"Base Color": (1.0, 0.26, 0.015, 1), "Roughness": 0.45, "Coat Weight": 0.4, "Coat Roughness": 0.2})
     m_btn = pmat("btn", **{"Base Color": (0.62, 0.008, 0.03, 1), "Metallic": 0.4, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02})
@@ -915,10 +915,13 @@ if SNOW:                                         # шляпа, лицо, пуг�
     # лицо: глаза-угольки, нос-морковка, улыбка
     for sx in (-1, 1):
         ball((sx * 0.034, YF - 0.012, zh + 0.030), 0.012, m_coal)
-    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.015, radius2=0.0025, depth=0.085)
+    CL = float(A.get("carl", "0.095"))
+    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.016, radius2=0.0025, depth=CL)
     car = bpy.context.active_object
-    car.rotation_euler = (math.radians(98), 0, 0)    # остриём к камере и чуть вниз
-    car.location = Vector((0, YF - 0.002, zh - 0.002)) + Vector((0, -0.99, -0.139)) * 0.0425
+    cd = Vector([float(v) for v in A.get("card", "0.62,-0.72,-0.18").split(",")]).normalized()   # остриём вбок-вперёд: в кадре видна морковка, а не точка
+    car.rotation_mode = "QUATERNION"
+    car.rotation_quaternion = cd.to_track_quat("Z", "Y")
+    car.location = Vector((0, YF - 0.004, zh - 0.004)) + cd * (CL / 2)
     bpy.ops.object.shade_smooth()
     car.data.materials.append(m_carrot)
     for q in range(5):
@@ -941,7 +944,9 @@ if SNOW:                                         # шляпа, лицо, пуг�
     hat = bpy.data.objects.new("hat", None)
     sc.collection.objects.link(hat)
     hat.location = (0, 0, ztop)
-    for loc, r, d, m in (((0, 0, 0.0), 0.098, 0.008, m_hat), ((0, 0, 0.004 + 0.0625), 0.060, 0.125, m_hat), ((0, 0, 0.004 + 0.014), 0.0612, 0.022, m_band)):
+    HS = float(A.get("hats", "1.12"))               # размер шляпы
+    for loc, r, d, m in (((0, 0, 0.0), 0.098 * HS, 0.008, m_hat), ((0, 0, 0.004 + 0.0625 * HS), 0.060 * HS, 0.125 * HS, m_hat),
+                         ((0, 0, 0.004 + 0.014 * HS), 0.0612 * HS, 0.022 * HS, m_band)):
         bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=r, depth=d, location=(loc[0], loc[1], ztop + loc[2]))
         o = bpy.context.active_object
         bpy.ops.object.shade_smooth()
