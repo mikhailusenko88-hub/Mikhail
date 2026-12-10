@@ -111,10 +111,11 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
         online = c["status"]
         hdr_online = rf.chat_header(c, online, online, th)
         hdr_who = {w: rf.chat_header(c, f"{w} {v.get('typing')}", online, th) for w in names}
-        f_end = qc.font(rf.F_SANS_B, 64)
-        f_end2 = qc.font(rf.F_SANS_M, 44)
-        nxt = qc.text_sprite(bank.uz(f"Davomi bor… {S.EPISODES[ep].get('next', '')}"), f_end, th["ask"] + (255,))
-        sub = qc.text_sprite(bank.uz("Obuna boʻling — keyingi qismni oʻtkazib yubormang"), f_end2, th["ask"] + (255,))
+        cream, gold = (246, 236, 214, 255), (232, 190, 110, 255)
+        end_spr = [(qc.text_sprite(bank.uz("Davomi bor…"), qc.font(rf.F_SANS_B, 80), gold), 700),
+                   (qc.text_sprite(bank.uz(S.EPISODES[ep].get("next", "")), qc.font(rf.F_SANS_B, 66), cream), 810),
+                   (qc.text_sprite(bank.uz("Obuna boʻling"), qc.font(rf.F_SANS_M, 54), gold), 990),
+                   (qc.text_sprite(bank.uz("keyingi qismni oʻtkazib yubormang"), qc.font(rf.F_SANS, 42), cream), 1065)]
         W, H = qc.W, qc.H
         AREA_TOP, AREA_BOT = rf.AREA_TOP, 1640
         writer = fv.Writer(out_path, fps=FPS)
@@ -156,9 +157,9 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
             img.alpha_composite(hdr, (0, AREA_TOP - 205))
             k = rf.ease((tt - t_end) / 0.6)
             if k > 0:
-                veil = Image.new("RGBA", (W, H), (0, 0, 0, int(150 * k)))
+                veil = Image.new("RGBA", (W, H), (28, 52, 58, int(240 * k)))
                 img.alpha_composite(veil)
-                for spr, yy in ((nxt, 820), (sub, 940)):
+                for spr, yy in end_spr:
                     a = spr.copy()
                     a.putalpha(a.getchannel("A").point(lambda p, k=k: int(p * k)))
                     img.alpha_composite(a, (int((W - a.size[0]) / 2), yy))

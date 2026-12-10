@@ -1,5 +1,5 @@
-# 2026-12-10 20:30 МСК — сериал «Katta oila: Toʻy», 1-я серия: сборка без выкладки (повтор: абсолютные пути)
-mode: long_test    # test | publish | login | check | comments | probe | long_test | long
+# 2026-12-10 21:20 МСК — сериал «Katta oila: Toʻy», 1-я серия «Sovchilik»: собрать и выложить (Михаил: «делай одну, выложим, посмотрим»)
+mode: long    # test | publish | login | check | comments | probe | long_test | long
 episode: toy_1
 league: chat
 final: auto
