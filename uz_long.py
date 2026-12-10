@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 import uz_chat_bank as bank
+import uz_chats
 import uz_serial as S
 
 MIN_LEN = 490.0          # секунд до финальной карточки (+ ~8 с карточка) → ролик ≥ 8:10
@@ -46,7 +47,7 @@ def episode_chat(ep, cut=None):
                        title=bank.uz(e["title"]), status=bank.uz(f"{len(S.MEMBERS) + 1} a'zo"), ru=[])
 
 
-def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
+def render_vertical(ep, out_path, quotes_dir, cut=None, log=print, fmt="v"):
     """Копия render_fun.render_chat с медленным темпом и финальной карточкой; вернёт (длина, времена сообщений)."""
     q = str(Path(quotes_dir).resolve())
     if q not in sys.path:
@@ -61,7 +62,7 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
         from PIL import Image, ImageDraw
         import random
         lines, c = episode_chat(ep, cut)
-        v = dict(theme="paper", seed=7001, music="cozy_clarinet", **{k: x for k, x in __import__("uz_chats").UI.items()})
+        v = dict(theme="paper", seed=7001, music="cozy_clarinet", **uz_chats.UI)
         fnt = qc.font(rf.F_SANS, 58)
         f_time = qc.font(rf.F_SANS, 30)
         th = rf.theme(v)
@@ -86,7 +87,8 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
                              chars=12 if sp else len(rf.TOK.sub("", text))))
             y += im.size[1] - 30
         # темп для длинного ролика: печатает дольше, пауза на чтение длиннее
-        t = 1.2
+        INTRO = 5.0 if fmt == "v" else 0.0     # вертикальная серия: в начале карточка «кто есть кто»
+        t = 1.2 + INTRO
         for b in bubs:
             if b["side"] == "them":
                 b["typing"] = (t, t + min(2.4, max(1.0, 0.6 + 0.05 * b["chars"])))
@@ -106,19 +108,38 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
         events = [(b["t"], b["side"]) for b in bubs]
         total = t_end + 8.0
         log(f"серия {ep}: {len(bubs)} сообщений, ролик {total:.0f} с ({total / 60:.1f} мин)")
-        FH = 1080                       # 10.12 (Михаил): переписка крупнее — квадрат 1080×1080 без уменьшения
+        # fmt «v» (с 2-й серии, Михаил 10.12: «под вертикальное видео») — 1080×1920 на весь экран телефона;
+        # fmt «sq» — квадрат 1080×1080 в центр горизонтального кадра 1920×1080
+        FH = 1920 if fmt == "v" else 1080
         base = rf.chat_bg(th, v["seed"]).crop((0, 0, qc.W, FH))
-        rf.mark(base, 28, v.get("mark"), th["mark"] + (255,))
+        part = re.search(r"(\d+)-qism\s*—\s*([^😂]+)", S.EPISODES[ep]["title"])
+        mark_txt = bank.uz(f"KATTA OILA: TOʻY  ·  {part.group(1)}-QISM") if part else v.get("mark")
+        rf.mark(base, 92 if fmt == "v" else 28, mark_txt, th["mark"] + (255,))
         online = c["status"]
         hdr_online = rf.chat_header(c, online, online, th)
         hdr_who = {w: rf.chat_header(c, f"{w} {v.get('typing')}", online, th) for w in names}
         cream, gold = (246, 236, 214, 255), (232, 190, 110, 255)
-        end_spr = [(qc.text_sprite(bank.uz("Davomi bor…"), qc.font(rf.F_SANS_B, 80), gold), 300),
-                   (qc.text_sprite(bank.uz(S.EPISODES[ep].get("next", "")), qc.font(rf.F_SANS_B, 66), cream), 410),
-                   (qc.text_sprite(bank.uz("Obuna boʻling"), qc.font(rf.F_SANS_M, 54), gold), 590),
-                   (qc.text_sprite(bank.uz("keyingi qismni oʻtkazib yubormang"), qc.font(rf.F_SANS, 42), cream), 665)]
+        dy = 400 if fmt == "v" else 0
+        end_spr = [(qc.text_sprite(bank.uz("Davomi bor…"), qc.font(rf.F_SANS_B, 80), gold), 300 + dy),
+                   (qc.text_sprite(bank.uz(S.EPISODES[ep].get("next", "")), qc.font(rf.F_SANS_B, 66), cream), 410 + dy),
+                   (qc.text_sprite(bank.uz("Obuna boʻling"), qc.font(rf.F_SANS_M, 54), gold), 590 + dy),
+                   (qc.text_sprite(bank.uz("keyingi qismni oʻtkazib yubormang"), qc.font(rf.F_SANS, 42), cream), 665 + dy)]
+        intro = []
+        if INTRO:
+            pal = dict(bank.NAMES, **{bank.uz(k): x for k, x in EXTRA_NAMES.items()})
+            intro = [(qc.text_sprite("KATTA OILA", qc.font(rf.F_SANS_B, 96), cream), 300),
+                     (qc.text_sprite(bank.uz("Toʻy"), qc.font(rf.F_SANS_B, 96), gold), 410)]
+            if part:
+                intro.append((qc.text_sprite(bank.uz(f"{part.group(1)}-qism: {part.group(2).strip()}"),
+                                             qc.font(rf.F_SANS_M, 60), cream), 540))
+            intro.append((qc.text_sprite(bank.uz("Guruhda kim kim:"), qc.font(rf.F_SANS_M, 50), gold), 720))
+            yy = 800
+            for n, role in ROLES:
+                col = pal.get(bank.uz(n), (90, 170, 120))
+                intro.append((qc.text_sprite(bank.uz(f"{n} — {role}"), qc.font(rf.F_SANS, 44), col + (255,)), yy))
+                yy += 78
         W, H = qc.W, FH
-        AREA_TOP, AREA_BOT = 300, 1060
+        AREA_TOP, AREA_BOT = (rf.AREA_TOP, 1840) if fmt == "v" else (300, 1060)
         writer = fv.Writer(out_path, w=W, h=H, fps=FPS)
         area_h = AREA_BOT - AREA_TOP
         scroll = 0.0
@@ -156,6 +177,13 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
             img.paste(layer, (0, 0), Image.composite(layer.getchannel("A"), Image.new("L", (W, H), 0), mask))
             hdr = hdr_who.get(typing.get("who"), hdr_online) if typing else hdr_online
             img.alpha_composite(hdr, (0, AREA_TOP - 205))
+            if intro and tt < INTRO:
+                ki = 1.0 - rf.ease((tt - (INTRO - 0.7)) / 0.7)
+                img.alpha_composite(Image.new("RGBA", (W, H), (28, 52, 58, int(245 * ki))))
+                for spr, yy in intro:
+                    a = spr.copy()
+                    a.putalpha(a.getchannel("A").point(lambda p, ki=ki: int(p * ki)))
+                    img.alpha_composite(a, (int((W - a.size[0]) / 2), yy))
             k = rf.ease((tt - t_end) / 0.6)
             if k > 0:
                 veil = Image.new("RGBA", (W, H), (28, 52, 58, int(240 * k)))
@@ -247,8 +275,12 @@ def meta(ep, lines, times):
 
 def build(ep, quotes_dir, out, cut=None, log=print):
     out = str(Path(out).resolve())          # render_vertical меняет папку — пути только абсолютные
+    fmt = S.EPISODES[ep].get("format", "v")
+    if fmt == "v":                          # вертикальная серия — готовый ролик сразу
+        total, lines, times = render_vertical(ep, out, quotes_dir, cut, log, "v")
+        return total, meta(ep, lines, times)
     vert = out + ".vert.mp4"
-    total, lines, times = render_vertical(ep, vert, quotes_dir, cut, log)
+    total, lines, times = render_vertical(ep, vert, quotes_dir, cut, log, "sq")
     png = str(out) + ".bg.png"
     side_panel(ep, png, quotes_dir)
     compose(vert, png, str(out))

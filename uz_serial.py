@@ -15,6 +15,7 @@ EPISODES = {}
 EPISODES["toy_1"] = dict(
     title="Katta oila: Toʻy 💍 1-qism — Sovchilik 😂 Oilaviy yozishma",
     next="2-qism: Fotiha",
+    format="sq",          # вышла 10.12 горизонтальной (16:9); со 2-й серии — вертикальные (format="v", по умолчанию)
     msgs="""
 > Hammaga salom! Bir muhim gap bor :sweat:
 <Oyim> Nima bo'ldi, bolam? :eyes:
