@@ -34,7 +34,10 @@ os.chdir(BASE)
 TASH = dt.timezone(dt.timedelta(hours=5))
 WORK = Path("/tmp/uz")
 LOG = []
-SLOTS = {1: ("cities", 12), 2: ("cars", 16), 3: ("clubs", 20), 4: ("cars", 8)}
+SLOTS = {1: ("cities", 14), 2: ("cars", 17), 3: ("clubs", 20), 4: ("cars", 10)}
+# 10.12.2026 (Михаил: «Да, время передела»): по «Когда зрители на YouTube» (28 дн.) пик — 14–20 Ташкента (12–18 МСК),
+# 22–04 почти никого. Запуски теперь 09:35 / 13:35 / 16:35 / 19:35 Ташкента (07:35 / 11:35 / 14:35 / 17:35 МСК);
+# было 07:35 / 11:35 / 15:35 / 19:35. Номера слотов прежние (state.json). Откат: 12 / 16 / 20 / 8 и старые часы в auto_slot.
 # 08.12.2026 (Михаил: «4 ролика… каждый по времени разбить», «Да, давай»): утренний слот 4 — 08:00 Ташкента
 # (запуск 07:35 = 02:35 UTC ≈ 05:35 МСК). Пик зрителей канала по часам 7–8.12 — 06:00–13:00 Ташкента, второй — 20–23.
 # Номер 4, а не сдвиг нумерации: в state.json слоты 1–3 уже записаны по старым часам. Действует с MORNING_FROM,
@@ -182,9 +185,9 @@ def auto_slot(now):
     h = now.hour
     if h < 5:
         return now.date() - dt.timedelta(days=1), 3
-    if h < 10 and MORNING_FROM is not None and now.date() >= MORNING_FROM:
+    if h < 12 and MORNING_FROM is not None and now.date() >= MORNING_FROM:
         return now.date(), 4
-    if h < 14:
+    if h < 15:
         return now.date(), 1
     if h < 18:
         return now.date(), 2
