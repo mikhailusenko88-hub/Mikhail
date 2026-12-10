@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-10 10:17 UTC, коммит a3e127b
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (108) из 111 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/tv-zona/
+  https://nashdekor.ru/p/2-10/
+  https://nashdekor.ru/p/2-11/
+  https://nashdekor.ru/p/2-12/
+  https://nashdekor.ru/p/2-13/
+  https://nashdekor.ru/p/2-14/
+  https://nashdekor.ru/p/2-3/
+  https://nashdekor.ru/p/2-4/
+  https://nashdekor.ru/p/2-5/
+  https://nashdekor.ru/p/2-7/
+  https://nashdekor.ru/p/2-8/
+  https://nashdekor.ru/p/2-9/
+  https://nashdekor.ru/p/3-11/
+  https://nashdekor.ru/p/3-12/
+  https://nashdekor.ru/p/3-15/
+  … и ещё 93
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-08 09:17 UTC, коммит e6dbebf
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (2) из 162 изменённых файлов; без изменений по сути (только ?v=): 130
@@ -481,18 +507,6 @@
 # IndexNow — 2026-11-19 13:44 UTC, коммит 795ea9e
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 131 изменённых файлов; без изменений по сути (только ?v=): 125
-  https://nashdekor.ru/dostavka/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-11-19 13:09 UTC, коммит 32e472e
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (2) из 132 изменённых файлов; без изменений по сути (только ?v=): 124
-  https://nashdekor.ru/catalog/stenovye-paneli/
   https://nashdekor.ru/dostavka/
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
