@@ -379,6 +379,57 @@ elif N in ('55',):   # «движение»: зимний вечер, огром
     items = [dict(name='Топа', im=spr('Топа', 'left_point_0_9'), cx=.80, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.12, bottom=.92, h=.54, dx=.04, dy=.04, minh=.85, rot=2)]
     order = ['OBJ', 'Филя', 'Топа']; SPX = (SX, SY - .2); rim = (255, 196, 150); rk = .6; snow = True
+elif N in ('56', '56b'):   # «один крупно»: яркий зимний день, огромный золотой колокольчик качается и звенит (дуги звука), Рон крупно справа смеётся, Филя слева маленький (упал с колокольчиком)
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 56', ['ПОЧЕМУ КОЛОКОЛЬЧИК', 'ЗВЕНИТ?!'], float(os.environ.get('V6_MW', .62)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.34, 1.28), sky=False, sun=None, blur=2.6)
+    sky(cv, [(24, 80, 206), (50, 124, 236), (110, 176, 252), (190, 222, 255)], h0=.56, a0=245)
+    glow(cv, .62, .06, .22, col=(255, 240, 200), a=150)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(100, 146, 230, int(90 * t)))
+    cv.alpha_composite(L)
+    BX, BY, BHt = float(os.environ.get('V6_BX', .45)), .66, .46   # колокольчик: центр, низ, высота
+    glow(cv, BX, BY - .22, .30, col=(255, 226, 140), a=170); glow(cv, BX, BY - .22, .15, col=(255, 248, 215), a=190)
+    BELL = next((os.path.join(el, f) for f in ('v_bell_GLAVNOE.png', 'v_bell.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); risunki.arcs(obj, BX, BY - .22, .13)
+    paste_h(obj, BELL, BHt, BX, BY, rot=14, bri=1.08, sat=1.30)
+    items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=.82, bottom=1.05, h=.92, dx=.03, dy=.03, minh=.88, rot=-3, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.12, bottom=.92, h=.50, dx=.04, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Филя', 'Рон']; SPX = (BX, BY - .30); rim = (255, 214, 170); rk = .55; snow = True
+elif N in ('57', '57b'):   # «у вещи» (Рождество): синий-розовый зимний вечер, огромная ёлка слева в разноцветных огоньках и со звездой, Барсик крупно справа смеётся, Филя рядом радуется, снег
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 57', ['ПОЧЕМУ ЁЛКУ УКРАШАЮТ', 'ОГОНЬКАМИ?!'], float(os.environ.get('V6_MW', .64)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.50, 0.36, 1.25), sky=False, sun=None, blur=2.6)
+    sky(cv, [(14, 22, 92), (44, 46, 150), (120, 70, 170), (236, 110, 130), (255, 176, 120)], h0=.60, a0=255, stars=90, seed=57)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — сиренево-голубой от вечернего неба, не белое на белом
+    for y in range(int(BH * .54), BH, 3): t = (y - BH * .54) / (BH * .46); d.rectangle([0, y, BW, y + 3], fill=(120, 120, 220, int(80 * t)))
+    cv.alpha_composite(L)
+    TX, TB, TH = float(os.environ.get('V6_TX', .27)), .97, .89   # ёлка: центр, низ, высота
+    glow(cv, TX, TB - .45, .42, col=(255, 200, 120), a=150)
+    obj = A.layer(); paste_h(obj, os.path.join(HERE, 'vesch', 'v_tree_fir.png'), TH, TX, TB, bri=1.06, sat=1.25)
+    oa = np.asarray(obj.split()[3]) > 150; ys, xs = np.nonzero(oa); top = ys.min()
+    rnd = random.Random(57); G = A.layer(); dg = ImageDraw.Draw(G); B = A.layer(); db = ImageDraw.Draw(B)
+    COLS = [(255, 60, 70), (255, 210, 60), (70, 150, 255), (90, 230, 120), (255, 120, 220), (255, 160, 50)]
+    for row in range(9):   # гирлянда: огоньки по ярусам, по дуге, внутри силуэта ёлки
+        yy = top + (row + 1.3) / 10.5 * (oa.shape[0] * TB - top) * .92
+        y = int(yy); cols = np.nonzero(oa[min(y, oa.shape[0] - 1)])[0]
+        if len(cols) < 8: continue
+        x0, x1 = cols.min() + (cols.max() - cols.min()) * .10, cols.max() - (cols.max() - cols.min()) * .10
+        n = max(2, int((x1 - x0) / (BW * .045)))
+        for i in range(n):
+            u = (i + .5) / n; x = x0 + (x1 - x0) * u; y2 = y + (1 - (2 * u - 1) ** 2) * BH * .018
+            if not oa[min(int(y2), oa.shape[0] - 1), min(int(x), oa.shape[1] - 1)]: continue
+            c = COLS[(row * 3 + i) % len(COLS)]; r = BH * rnd.uniform(.013, .017)
+            dg.ellipse([x - r * 3.2, y2 - r * 3.2, x + r * 3.2, y2 + r * 3.2], fill=c + (130,))
+            db.ellipse([x - r, y2 - r, x + r, y2 + r], fill=c + (255,)); db.ellipse([x - r * .45, y2 - r * .55, x + r * .15, y2 - r * .05], fill=(255, 255, 255, 230))
+    obj.alpha_composite(G.filter(ImageFilter.GaussianBlur(9 * S))); obj.alpha_composite(B)
+    sx_, sy_, sr = float(xs[ys < top + 30].mean()), top - BH * .025, BH * .06   # звезда на макушке
+    glow(obj, sx_ / BW, sy_ / BH, .12, col=(255, 230, 120), a=220)
+    S5 = A.layer(); d5 = ImageDraw.Draw(S5)
+    pts = [(sx_ + (sr if k % 2 == 0 else sr * .45) * math.sin(math.pi * k / 5), sy_ - (sr if k % 2 == 0 else sr * .45) * math.cos(math.pi * k / 5)) for k in range(10)]
+    d5.polygon([(x, y + 3 * S) for x, y in pts], fill=(200, 120, 20, 255)); d5.polygon(pts, fill=(255, 214, 60, 255))
+    obj.alpha_composite(S5)
+    items = [dict(name='Барсик', im=barsik(), cx=.80, bottom=1.05, h=.90, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.57, bottom=.92, h=.48, dx=.04, dy=.04, minh=.85, rot=-2)]
+    order = ['OBJ', 'Филя', 'Барсик']; SPX = (TX, .12); rim = (255, 200, 150); rk = .6; snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
