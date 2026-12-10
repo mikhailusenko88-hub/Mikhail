@@ -106,19 +106,20 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
         events = [(b["t"], b["side"]) for b in bubs]
         total = t_end + 8.0
         log(f"серия {ep}: {len(bubs)} сообщений, ролик {total:.0f} с ({total / 60:.1f} мин)")
-        base = rf.chat_bg(th, v["seed"])
-        rf.mark(base, 92, v.get("mark"), th["mark"] + (255,))
+        FH = 1080                       # 10.12 (Михаил): переписка крупнее — квадрат 1080×1080 без уменьшения
+        base = rf.chat_bg(th, v["seed"]).crop((0, 0, qc.W, FH))
+        rf.mark(base, 28, v.get("mark"), th["mark"] + (255,))
         online = c["status"]
         hdr_online = rf.chat_header(c, online, online, th)
         hdr_who = {w: rf.chat_header(c, f"{w} {v.get('typing')}", online, th) for w in names}
         cream, gold = (246, 236, 214, 255), (232, 190, 110, 255)
-        end_spr = [(qc.text_sprite(bank.uz("Davomi bor…"), qc.font(rf.F_SANS_B, 80), gold), 700),
-                   (qc.text_sprite(bank.uz(S.EPISODES[ep].get("next", "")), qc.font(rf.F_SANS_B, 66), cream), 810),
-                   (qc.text_sprite(bank.uz("Obuna boʻling"), qc.font(rf.F_SANS_M, 54), gold), 990),
-                   (qc.text_sprite(bank.uz("keyingi qismni oʻtkazib yubormang"), qc.font(rf.F_SANS, 42), cream), 1065)]
-        W, H = qc.W, qc.H
-        AREA_TOP, AREA_BOT = rf.AREA_TOP, 1640
-        writer = fv.Writer(out_path, fps=FPS)
+        end_spr = [(qc.text_sprite(bank.uz("Davomi bor…"), qc.font(rf.F_SANS_B, 80), gold), 300),
+                   (qc.text_sprite(bank.uz(S.EPISODES[ep].get("next", "")), qc.font(rf.F_SANS_B, 66), cream), 410),
+                   (qc.text_sprite(bank.uz("Obuna boʻling"), qc.font(rf.F_SANS_M, 54), gold), 590),
+                   (qc.text_sprite(bank.uz("keyingi qismni oʻtkazib yubormang"), qc.font(rf.F_SANS, 42), cream), 665)]
+        W, H = qc.W, FH
+        AREA_TOP, AREA_BOT = 300, 1060
+        writer = fv.Writer(out_path, w=W, h=H, fps=FPS)
         area_h = AREA_BOT - AREA_TOP
         scroll = 0.0
         for i in range(int(total * FPS)):
@@ -172,50 +173,45 @@ def render_vertical(ep, out_path, quotes_dir, cut=None, log=print):
 
 
 def side_panel(ep, png, quotes_dir):
-    """Фон 1920×1080: слева название серии, справа «kim kim» (кто есть кто в чате)."""
+    """Фон 1920×1080: в центре место под переписку 1080 px; слева (420 px) — название серии, справа — кто есть кто."""
     q = str(Path(quotes_dir).resolve())
     if q not in sys.path:
         sys.path.insert(0, q)
     import quotecard as qc
     import render_fun as rf
-    from PIL import Image, ImageDraw, ImageFilter
+    from PIL import Image, ImageDraw
     W, H = 1920, 1080
     bg = Image.new("RGB", (W, H), (28, 52, 58))
     d = ImageDraw.Draw(bg)
-    for yy in range(H):                                     # мягкий градиент
+    for yy in range(H):
         c = int(14 * yy / H)
         d.line([(0, yy), (W, yy)], fill=(28 + c, 52 + c // 2, 58 + c))
-    bg = bg.filter(ImageFilter.GaussianBlur(1))
-    d = ImageDraw.Draw(bg)
-    big = qc.font(rf.F_SANS_B, 76)
-    mid = qc.font(rf.F_SANS_M, 46)
-    small = qc.font(rf.F_SANS, 34)
-    cream = (246, 236, 214)
-    gold = (232, 190, 110)
+    cream, gold, grey = (246, 236, 214), (232, 190, 110), (190, 196, 190)
+    F = lambda f, n: qc.font(f, n)
     title = S.EPISODES[ep]["title"]
     part = re.search(r"(\d+)-qism\s*—\s*([^😂]+)", title)
-    d.text((80, 300), "KATTA OILA", font=big, fill=cream)
-    d.text((80, 395), bank.uz("Toʻy"), font=big, fill=gold)
+    d.text((40, 330), "KATTA OILA", font=F(rf.F_SANS_B, 58), fill=cream)
+    d.text((40, 400), bank.uz("Toʻy"), font=F(rf.F_SANS_B, 58), fill=gold)
     if part:
-        d.text((80, 520), f"{part.group(1)}-qism", font=mid, fill=cream)
-        d.text((80, 580), bank.uz(part.group(2).strip()), font=mid, fill=gold)
-    d.text((80, 690), bank.uz("Oilaviy yozishma · serial"), font=small, fill=(200, 205, 200))
-    d.text((1330, 220), bank.uz("Guruhda kim kim:"), font=mid, fill=cream)
+        d.text((40, 500), f"{part.group(1)}-qism", font=F(rf.F_SANS_M, 40), fill=cream)
+        d.text((40, 548), bank.uz(part.group(2).strip()), font=F(rf.F_SANS_M, 40), fill=gold)
+    d.text((40, 630), bank.uz("Oilaviy yozishma · serial"), font=F(rf.F_SANS, 26), fill=grey)
+    d.text((1530, 170), bank.uz("Guruhda kim kim:"), font=F(rf.F_SANS_M, 32), fill=cream)
     pal = dict(bank.NAMES, **{bank.uz(k): v for k, v in EXTRA_NAMES.items()})
-    yy = 300
+    yy = 235
     for n, role in ROLES:
         col = pal.get(bank.uz(n), (90, 170, 120))
-        d.ellipse([1330, yy + 10, 1356, yy + 36], fill=col)
-        d.text((1372, yy), bank.uz(n), font=small, fill=cream)
-        d.text((1372, yy + 40), bank.uz(role), font=qc.font(rf.F_SANS, 26), fill=(190, 196, 190))
-        yy += 76
+        d.ellipse([1530, yy + 8, 1550, yy + 28], fill=col)
+        d.text((1562, yy), bank.uz(n), font=F(rf.F_SANS, 30), fill=cream)
+        d.text((1562, yy + 34), bank.uz(role), font=F(rf.F_SANS, 21), fill=grey)
+        yy += 70
     bg.save(png)
 
 
 def compose(vertical, png, out):
-    """Вертикальный ролик (1080×1920) → в центр кадра 1920×1080 поверх фона."""
+    """Переписка 1080×1080 → в центр кадра 1920×1080 поверх фона (без уменьшения)."""
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", png, "-i", vertical,
-                    "-filter_complex", "[1:v]scale=608:1080:flags=lanczos[c];[0:v][c]overlay=656:0:shortest=1[v]",
+                    "-filter_complex", "[0:v][1:v]overlay=420:0:shortest=1[v]",
                     "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                     "-r", str(FPS), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
                     out], check=True)
