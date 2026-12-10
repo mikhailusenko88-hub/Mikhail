@@ -2916,3 +2916,31 @@ for _k, _d in sorted(WIN_AT.items(), key=lambda kv: (_slot_of(kv[1]), kv[0])):
 ORDER = ORDER[:_cut] + _mixed
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in NEW_1012)
 assert not set(PHOTO_LATER) & set(ORDER)
+
+# ───────────── 10.12.2026: тренд дня — Жавохир Синдаров чемпион мира по шахматам (ничья в 13-й партии, 7,5:5,5) ─────
+# Михаил: «завтра какую-то шутку… чтобы трендовая новость в ролике отразилась». Выходит первым 11.12, окно до 13.12.
+chat("uz_oyi_sindarov", "Oyijon", "O", "oyi", "Oyijon: «Sindarov jahon chempioni, sen-chi?» ♟😂 Yozishma · Переписка с мамой", """
+< Bolam, eshitdingmi? Javohir Sindarov jahon chempioni bo'ldi! :eyes:
+> Ha, oyi, ko'rdim! Butun O'zbekiston xursand :heart:
+< 21 yoshda jahon chempioni! Sen 21 yoshingda nima qilding?
+> Oyi, men ham shaxmat o'ynayman-ku :smile:
+< Qachon o'ynading?
+> Kecha dadamni yutdim! :laugh:
+< Dadang 3-yurishda uxlab qolgan edi :sweat:
+> Baribir g'alaba :ok:
+< Mayli, chempion. Avval xonangni yig'ishtir :smile:
+""", """
+— Сынок, слышал? Жавохир Синдаров стал чемпионом мира!
+— Да, мам, видел! Весь Узбекистан радуется ❤️
+— В 21 год чемпион мира! А ты что сделал в свои 21?
+— Мам, я тоже играю в шахматы 🙂
+— Когда играл?
+— Вчера папу обыграл! 😆
+— Папа на 3-м ходу уснул 😅
+— Всё равно победа 👌
+— Ладно, чемпион. Сначала комнату свою убери 🙂
+""", tags_x=["Sindarov", "Javohir Sindarov", "shaxmat", "jahon chempioni", "Синдаров"],
+     hash="#Sindarov #shaxmat")
+ORDER.insert(ORDER.index("uz_oyi_direktor") + 1, "uz_oyi_sindarov")
+WIN["uz_oyi_sindarov"] = ("12-10", "12-13")
+assert len(ORDER) == len(set(ORDER))

@@ -103,9 +103,10 @@ def meta(key):
     desc = ((c["pre"] + "\n\n") if c.get("pre") else "") + (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
             "Oʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\n"
-            "Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n" + TAGS)
+            "Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n" + TAGS
+            + ((" " + c["hash"]) if c.get("hash") else ""))
     tags = ["yozishmalar", "yozishma", "kulgu", "hazil", "oila", "ozbekcha", "kulgili", "prikol", "переписка",
-            "uzbekistan", "shorts"]
+            "uzbekistan", "shorts"] + list(c.get("tags_x", []))
     return {"title": (c["title"] + " #shorts")[:100], "description": desc, "tags": tags}
 
 
