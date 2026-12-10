@@ -71,13 +71,13 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <div><span>СК кронштейны Boyard СКАТ P304BL.4 чёрн. мат., пара (лев. + прав.), сверху полки по краям, в стену над плиткой</span><b>160 × 230 × 120</b></div>
       <div><span>Л1 подсветка только на П1: Макмарт 2206 врезной, золото шлиф. (HW.012.2206.3000.PR.GOLD.BR), рассеиватель FR.D3 клип, 22×6, паз по живому профилю, 36 от концов</span><b>1009</b></div>
       <div><span>В1 / В2 / В3, полка внутри, глубина 400 / 400 / 580</span><b>675 / 406 / 700</b></div>
-      <div><span>В1–В3 без ручек: двери ниже дна на 15 (тянуть за низ), дно утоплено на 20 за дверь</span><b>свес 15</b></div>
-      <div><span>Двери В1 / В2 / В3</span><b>2×318×797 / 370×797 / 2×330×757</b></div>
+      <div><span>В1–В3 без ручек: двери до низа боковин, дно поднято на 15 и утоплено на 20 — за дверью снизу щель под пальцы</span><b>15</b></div>
+      <div><span>Двери В1 / В2 / В3</span><b>2×318×782 / 370×782 / 2×330×742</b></div>
       <div><span>В1, В2: низ / высота / верх</span><b>1800 / 800 / 2600</b></div>
-      <div><span>Зазор верх М1 — низ брючницы СД</span><b>30</b></div>
+      <div><span>Зазор верх М1 — низ брючницы СД</span><b>40</b></div>
       <div><span>СД брючница-сушилка БЭЛЛЬ 700 графит (МДМ BE70TRGR), 7 вешал, до 20 кг, без доводчика</span><b>B 656–710, тут 668</b></div>
       <div><span>СД высота / выдвижение (примерно, замерить)</span><b>≈ 100 / замерить</b></div>
-      <div><span>СД опущена на 10 под свес дверей В3; боковины В3 ниже дна / до М1</span><b>110 / 30</b></div>
+      <div><span>СД боковины В3 ниже низа дверей / до М1</span><b>100 / 40</b></div>
       <div><span>СД без фасада — тянуть за переднюю планку брючницы</span><b>—</b></div>
       <div><span>В3 над колонной, глубже и короче (низ 1840, верх 2600)</span><b>700 × 760 × 580</b></div>
       <div><span>М2 стиралка + М1 сушилка</span><b>595, h ≈ 1700</b></div>
@@ -294,19 +294,19 @@ machine(0,'М2'); machine(MH,'М1');
 
 
 
-const LIP=15, LIP_D=20; // двери верха ниже дна на 15 — за край и открывать; дно утоплено на 20 (дверь 18 + 2)
+const LIP=15, LIP_D=20; // без ручек: двери до низа боковин, дно поднято на 15 (щель под пальцы за дверью) и утоплено на 20 (дверь 18 + 2)
 // В1–В3 — верхние модули, вкладные двери, полка внутри. y0/hh — низ и высота (В3 короче: под ним брючница и зазор до М1)
 function upper(x,w,n,code,hinge,dep=UP_D,y0=UP_Y,hh=UP_H){
   box(16,hh,dep,x,y0,0,bodyMat); box(16,hh,dep,x+w-16,y0,0,bodyMat);
-  box(w-32,16,dep-LIP_D,x+16,y0,0,bodyMat); box(w-32,16,dep,x+16,y0+hh-16,0,bodyMat); // дно утоплено за дверь
-  box(w-32,hh-32,4,x+16,y0+16,0,bodyMat);
+  box(w-32,16,dep-LIP_D,x+16,y0+LIP,0,bodyMat); box(w-32,16,dep,x+16,y0+hh-16,0,bodyMat); // дно поднято на LIP и утоплено за дверь
+  box(w-32,hh-32-LIP,4,x+16,y0+16+LIP,0,bodyMat);
   box(w-32,16,dep-40,x+16,y0+hh/2-8,0,bodyMat); // полка
-  inset(x+16,x+w-16,y0-LIP-2,y0+hh-16,dep,n,null,hinge); // без ручек: дверь ниже дна на LIP
+  inset(x+16,x+w-16,y0-2,y0+hh-16,dep,n,null,hinge); // без ручек: дверь до низа боковин, за ней снизу щель LIP
   label(code,x+w/2,y0+hh/2+110,dep+40,true,codes);
   label(`${w}×${hh}×${dep}`,x+w/2,y0+hh/2-90,dep+40,false,dims);
 }
 // СД под В3: высота брючницы BR_H (примерно, уточнить замером), зазор до верха сушильной М1 — GAP_M. Верх В3 остаётся на 2600.
-const SD_H=100, SD_DROP=10, BR_H=SD_H+SD_DROP, GAP_M=30, B3_Y=2*MH+GAP_M+BR_H, B3_H=UP_Y+UP_H-B3_Y, RT=B3_Y-SD_DROP; // брючница опущена на 10 под свес дверей В3
+const SD_H=100, SD_DROP=0, BR_H=SD_H+SD_DROP, GAP_M=40, B3_Y=2*MH+GAP_M+BR_H, B3_H=UP_Y+UP_H-B3_Y, RT=B3_Y-SD_DROP; // низ дверей В3 = 1840, брючница под ним
 upper(0,AW,2,'В1'); upper(AW,ROB+BS,1,'В2','R'); upper(x2,W-x2,2,'В3',null,R3D,B3_Y,B3_H);
 
 // СД — выдвижная брючница БЭЛЛЬ 700 графит (МДМ BE70TRGR, PULSE), до 20 кг, под дном В3, как сушилка. Без фасада. Внутри 668 (B 656–710).
@@ -324,7 +324,7 @@ const rods=new THREE.Group(); rack.add(rods);
 const NR=7; for(let i=0;i<NR;i++){const L=BR_D-90; const r=new THREE.Mesh(new THREE.CylinderGeometry(0.005,0.005,L*S,8),grL);
   r.rotation.x=Math.PI/2; r.position.set((RX+45+i*(RW-90)/(NR-1))*S,(RT-20)*S,(BZ+10+L/2)*S); rods.add(r);}
 label('СД',RX+RW/2,B3_Y-BR_H-70,R3D+40,true,codes);
-label(`СД брючница БЭЛЛЬ 700, без фасада: ${RW} внутри, h ≈ ${SD_H}, опущена на ${SD_DROP}, до М1 ${GAP_M}`,RX+RW/2,B3_Y-BR_H-180,R3D+40,false,dims);
+label(`СД брючница БЭЛЛЬ 700, без фасада: ${RW} внутри, h ≈ ${SD_H}, до М1 ${GAP_M}`,RX+RW/2,B3_Y-BR_H-180,R3D+40,false,dims);
 function applyRack(){
   rack.position.z=rackOut?ROUT*S:0;
   const b=document.getElementById('bR'); b.setAttribute('aria-pressed',rackOut); b.textContent=rackOut?'Сушилку задвинуть':'Сушилку выдвинуть';
