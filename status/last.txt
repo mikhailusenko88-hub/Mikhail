@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-10 слот 1: переписка №5 hi_mummy_marks https://youtube.com/shorts/5gGIjeia0rQ, за 31 с
+ВЫЛОЖЕНО 2026-12-10 слот 2: переписка №6 hi_dadi_forward https://youtube.com/shorts/3I1tGpNMLZ8, за 20 с
 
 {
- "title": "Sharma ji ke bete ke 95 aaye… 😂 | Family WhatsApp Chat #shorts",
- "description": "Sharma ji ke bete ke 95 aaye… 😂 | Family WhatsApp Chat\n\nMummy: Result aaya?\nMain: Haan mummy, 92% 😍\nMummy: Sharma ji ke bete ke 95 aaye\nMain: Mummy, uske 95 out of 200 hain\nMummy: …\nMummy: Achha. Mera beta topper hai ❤️\nMummy: Aaj aloo paratha banaungi 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Dadi ka Good Morning forward 😂 | Family WhatsApp Chat #shorts",
+ "description": "Dadi ka Good Morning forward 😂 | Family WhatsApp Chat\n\nDadi: Good morning beta 🙏 ❤️\nDadi: Ye message 10 logon ko bhejo warna 7 saal buri kismat 👀\nMain: Dadi, ye fake hai\nDadi: Maine 10 ko bhej diya\nMain: Kisko?\nDadi: Tumhe. 10 baar 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-11:50:11 режим publish, событие schedule
-11:50:11 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-11:50:15   переписка hi_mummy_marks: 7 сообщений, ролик 19.3 с
-11:50:40 переписка №5 hi_mummy_marks отрендерена за 28 с (2.4 МБ)
-11:50:41 YouTube: https://youtube.com/shorts/5gGIjeia0rQ
-11:50:42 в плейлисте
-11:50:42 статус: public uploaded
+18:09:06 режим publish, событие workflow_dispatch
+18:09:07 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+18:09:08   переписка hi_dadi_forward: 6 сообщений, ролик 16.9 с
+18:09:24 переписка №6 hi_dadi_forward отрендерена за 17 с (3.5 МБ)
+18:09:25 YouTube: https://youtube.com/shorts/3I1tGpNMLZ8
+18:09:26 в плейлисте
+18:09:26 статус: public uploaded
