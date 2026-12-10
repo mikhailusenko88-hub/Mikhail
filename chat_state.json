@@ -9,7 +9,8 @@
   "en_dad_library",
   "en_gf_deleted",
   "en_mom_story",
-  "en_dad_review"
+  "en_dad_review",
+  "en_wife_card"
  ],
  "history": [
   {
@@ -81,6 +82,13 @@
    "key": "en_dad_review",
    "link": "https://youtube.com/shorts/Bp8ysXpY37U",
    "at": "2026-12-10 13:29"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 3,
+   "key": "en_wife_card",
+   "link": "https://youtube.com/shorts/clu9jHqZx94",
+   "at": "2026-12-11 00:20"
   }
  ]
 }
