@@ -1,30 +1,24 @@
-ВЫЛОЖЕНО 2026-12-10 слот 3: переписка №16 uz_oyi_direktor https://youtube.com/shorts/bj-9aTecneo, за 53 с
+ОШИБКА: [Errno 32] Broken pipe
 
-{
- "title": "Oyijon: «Direktoringga salom ayt» 😂 Yozishma · Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Nega telefonni olmayapsan?\n— Yigʻilishdaman, oyi\n— Muhim yigʻilishmi?\n— Ha, direktor bilan\n— Unga mendan salom ayt 🙂\n— Oyi! 😅\n— Yana ayt, seni bugun ertaroq qoʻyib yuborsin. Osh qildim 😍\n\nПереписка (перевод):\n— Почему не берёшь трубку?\n— Я на совещании, мам\n— Важное совещание?\n— Да, с директором\n— Передай ему от меня привет 🙂\n— Мам! 😅\n— И скажи, пусть отпустит тебя сегодня пораньше. Я плов сделала 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
- "tags": [
-  "yozishmalar",
-  "yozishma",
-  "kulgu",
-  "hazil",
-  "oila",
-  "ozbekcha",
-  "kulgili",
-  "prikol",
-  "переписка",
-  "uzbekistan",
-  "shorts"
- ]
-}
+
 
 --- журнал (время Ташкента) ---
-19:40:16 режим publish, событие workflow_dispatch
-19:40:16 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:40:38 комментарии: роликов просмотрено: 15, комментариев: 51
-19:40:41   переписка uz_oyi_direktor: 7 сообщений, ролик 19.5 с
-19:41:07 переписка uz_oyi_direktor отрендерена за 29 с
-19:41:07 переписка №16: uz_oyi_direktor (chat/uz_oyi_direktor.mp4, 4.4 МБ)
-19:41:08 YouTube: https://youtube.com/shorts/bj-9aTecneo
-19:41:09 в плейлисте
-19:41:09 статус: public uploaded
+22:11:02 режим long_test, событие push
+22:11:06 серия toy_1: 100 сообщений, ролик 511 с (8.5 мин)
+Traceback (most recent call last):
+  File "/home/runner/work/Mikhail/Mikhail/uz_run.py", line 700, in <module>
+    main()
+  File "/home/runner/work/Mikhail/Mikhail/uz_run.py", line 507, in main
+    run_long(req, mode, t0)
+  File "/home/runner/work/Mikhail/Mikhail/uz_run.py", line 466, in run_long
+    total, meta = uz_long.build(ep, uz_chats.ensure_quotes(), str(out), log=log)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Mikhail/Mikhail/uz_long.py", line 253, in build
+    total, lines, times = render_vertical(ep, vert, quotes_dir, cut, log)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Mikhail/Mikhail/uz_long.py", line 165, in render_vertical
+    writer.add(img.convert("RGB"))
+  File "/tmp/quotes/fastvid.py", line 29, in add
+    self.p.stdin.write(np.ascontiguousarray(frame, np.uint8).tobytes())
+BrokenPipeError: [Errno 32] Broken pipe
+
