@@ -8,7 +8,8 @@
   "en_babysitter",
   "en_dad_library",
   "en_gf_deleted",
-  "en_mom_story"
+  "en_mom_story",
+  "en_dad_review"
  ],
  "history": [
   {
@@ -73,6 +74,13 @@
    "key": "en_mom_story",
    "link": "https://youtube.com/shorts/KFwvWpfTgvw",
    "at": "2026-12-10 04:10"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 2,
+   "key": "en_dad_review",
+   "link": "https://youtube.com/shorts/Bp8ysXpY37U",
+   "at": "2026-12-10 13:29"
   }
  ]
 }
