@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-10 слот 2: переписка №6 hi_dadi_forward https://youtube.com/shorts/3I1tGpNMLZ8, за 20 с
+ВЫЛОЖЕНО 2026-12-10 слот 3: переписка №7 hi_biwi_sale https://youtube.com/shorts/7dfCXVltkzI, за 31 с
 
 {
- "title": "Dadi ka Good Morning forward 😂 | Family WhatsApp Chat #shorts",
- "description": "Dadi ka Good Morning forward 😂 | Family WhatsApp Chat\n\nDadi: Good morning beta 🙏 ❤️\nDadi: Ye message 10 logon ko bhejo warna 7 saal buri kismat 👀\nMain: Dadi, ye fake hai\nDadi: Maine 10 ko bhej diya\nMain: Kisko?\nDadi: Tumhe. 10 baar 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Biwi: «Sirf 2 kurtis li» 😳 | Husband Wife WhatsApp Chat #shorts",
+ "description": "Biwi: «Sirf 2 kurtis li» 😳 | Husband Wife WhatsApp Chat\n\nBiwi: Suno, sale lagi hai 😍\nMain: Kitna kharcha hua?\nBiwi: Sirf 2 kurtis li\nMain: Bas 2? 🙂\nBiwi: Aur 2 saree, 1 bag, 3 chappal\nMain: Ye \"sirf 2\" kaise hua?\nBiwi: Kurtis toh 2 hi li na 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-18:09:06 режим publish, событие workflow_dispatch
-18:09:07 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-18:09:08   переписка hi_dadi_forward: 6 сообщений, ролик 16.9 с
-18:09:24 переписка №6 hi_dadi_forward отрендерена за 17 с (3.5 МБ)
-18:09:25 YouTube: https://youtube.com/shorts/3I1tGpNMLZ8
-18:09:26 в плейлисте
-18:09:26 статус: public uploaded
+21:48:26 режим publish, событие workflow_dispatch
+21:48:26 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:48:30   переписка hi_biwi_sale: 7 сообщений, ролик 18.1 с
+21:48:54 переписка №7 hi_biwi_sale отрендерена за 27 с (1.2 МБ)
+21:48:56 YouTube: https://youtube.com/shorts/7dfCXVltkzI
+21:48:57 в плейлисте
+21:48:57 статус: public uploaded
