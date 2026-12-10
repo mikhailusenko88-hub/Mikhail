@@ -1,4 +1,4 @@
-# 2026-12-10 МСК — сериал «Katta oila: Toʻy», 1-я серия: сборка без выкладки (проверка кадров)
+# 2026-12-10 20:30 МСК — сериал «Katta oila: Toʻy», 1-я серия: сборка без выкладки (повтор: абсолютные пути)
 mode: long_test    # test | publish | login | check | comments | probe | long_test | long
 episode: toy_1
 league: chat

@@ -249,7 +249,8 @@ def meta(ep, lines, times):
 
 
 def build(ep, quotes_dir, out, cut=None, log=print):
-    vert = str(out) + ".vert.mp4"
+    out = str(Path(out).resolve())          # render_vertical меняет папку — пути только абсолютные
+    vert = out + ".vert.mp4"
     total, lines, times = render_vertical(ep, vert, quotes_dir, cut, log)
     png = str(out) + ".bg.png"
     side_panel(ep, png, quotes_dir)
