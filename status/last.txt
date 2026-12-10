@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-09 слот 3: переписка №4 hi_papa_ac https://youtube.com/shorts/VeaARF2JlPc, за 33 с
+ВЫЛОЖЕНО 2026-12-10 слот 1: переписка №5 hi_mummy_marks https://youtube.com/shorts/5gGIjeia0rQ, за 31 с
 
 {
- "title": "Papa: «AC kisne chalaya?» 😂 | Family WhatsApp Chat #shorts",
- "description": "Papa: «AC kisne chalaya?» 😂 | Family WhatsApp Chat\n\nPapa: AC kisne chalaya?\nMain: Papa, main toh college mein hoon\nPapa: Bijli ka bill 8000 aaya hai 😠\nMain: Bhaiya se puchiye\nPapa: Bhaiya Pune mein hai\nMain: Didi?\nPapa: Didi ki shaadi 2 saal pehle ho gayi\nMain: Toh phir kaun?\nPapa: Tumhari mummy. AC 16 pe, kambal odh ke so rahi hai 👀\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Sharma ji ke bete ke 95 aaye… 😂 | Family WhatsApp Chat #shorts",
+ "description": "Sharma ji ke bete ke 95 aaye… 😂 | Family WhatsApp Chat\n\nMummy: Result aaya?\nMain: Haan mummy, 92% 😍\nMummy: Sharma ji ke bete ke 95 aaye\nMain: Mummy, uske 95 out of 200 hain\nMummy: …\nMummy: Achha. Mera beta topper hai ❤️\nMummy: Aaj aloo paratha banaungi 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:33:24 режим publish, событие workflow_dispatch
-21:33:24 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:33:27   переписка hi_papa_ac: 9 сообщений, ролик 24.9 с
-21:33:54 переписка №4 hi_papa_ac отрендерена за 30 с (2.1 МБ)
-21:33:55 YouTube: https://youtube.com/shorts/VeaARF2JlPc
-21:33:56 в плейлисте
-21:33:56 статус: public uploaded
+11:50:11 режим publish, событие schedule
+11:50:11 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+11:50:15   переписка hi_mummy_marks: 7 сообщений, ролик 19.3 с
+11:50:40 переписка №5 hi_mummy_marks отрендерена за 28 с (2.4 МБ)
+11:50:41 YouTube: https://youtube.com/shorts/5gGIjeia0rQ
+11:50:42 в плейлисте
+11:50:42 статус: public uploaded
