@@ -15,15 +15,13 @@
  "dur": 491.21,
  "lines": 117,
  "done": 117,
- "clear_avg": 94.4,
+ "clear_avg": 96.4,
  "low": [
   4,
   12,
   28,
-  29,
   92,
   97,
-  134,
   136,
   140,
   160
@@ -31,6 +29,7 @@
  "stretched": [
   31,
   80,
+  84,
   92,
   98,
   115,
@@ -40,10 +39,10 @@
  "over": [
   31
  ],
- "minutes": 100.9,
+ "minutes": 117.8,
  "syl_ru": 4.7,
  "syl": 4.8,
- "len_ratio": 0.99,
+ "len_ratio": 1.01,
  "fast": [
   5,
   12,
@@ -82,7 +81,8 @@
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48286377891"
   },
   {
    "i": 5,
@@ -107,7 +107,8 @@
    "window": 2.54,
    "ru_sec": 2.32,
    "syl_ru": 5.2,
-   "syl": 7.0
+   "syl": 7.0,
+   "pick": "r48286377891"
   },
   {
    "i": 6,
@@ -132,7 +133,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48286377891"
   },
   {
    "i": 7,
@@ -157,7 +159,8 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r48286377891"
   },
   {
    "i": 8,
@@ -182,7 +185,8 @@
    "window": 4.14,
    "ru_sec": 3.93,
    "syl_ru": 3.8,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 9,
@@ -203,7 +207,8 @@
    "window": 4.08,
    "ru_sec": 3.86,
    "syl_ru": 3.9,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r48286377891"
   },
   {
    "i": 10,
@@ -229,7 +234,8 @@
    "window": 3.76,
    "ru_sec": 3.54,
    "syl_ru": 5.1,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48286377891"
   },
   {
    "i": 11,
@@ -254,7 +260,8 @@
    "window": 9.66,
    "ru_sec": 4.44,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   },
   {
    "i": 12,
@@ -275,7 +282,8 @@
    "window": 3.13,
    "ru_sec": 2.91,
    "syl_ru": 5.8,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r48286377891"
   },
   {
    "i": 13,
@@ -300,7 +308,8 @@
    "window": 3.94,
    "ru_sec": 3.72,
    "syl_ru": 4.6,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 14,
@@ -325,7 +334,8 @@
    "window": 5.48,
    "ru_sec": 5.26,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 15,
@@ -350,7 +360,8 @@
    "window": 4.21,
    "ru_sec": 3.99,
    "syl_ru": 4.8,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   },
   {
    "i": 16,
@@ -375,7 +386,8 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 4.8,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48286377891"
   },
   {
    "i": 17,
@@ -400,7 +412,8 @@
    "window": 4.24,
    "ru_sec": 2.92,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 18,
@@ -425,7 +438,8 @@
    "window": 4.88,
    "ru_sec": 4.66,
    "syl_ru": 4.9,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 19,
@@ -450,7 +464,8 @@
    "window": 4.92,
    "ru_sec": 4.7,
    "syl_ru": 4.5,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48286377891"
   },
   {
    "i": 20,
@@ -476,7 +491,8 @@
    "window": 3.36,
    "ru_sec": 3.14,
    "syl_ru": 5.4,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r48286377891"
   },
   {
    "i": 21,
@@ -501,7 +517,8 @@
    "window": 3.64,
    "ru_sec": 3.42,
    "syl_ru": 5.6,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 23,
@@ -522,7 +539,8 @@
    "window": 4.26,
    "ru_sec": 4.04,
    "syl_ru": 4.5,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 27,
@@ -548,7 +566,8 @@
    "window": 4.64,
    "ru_sec": 1.73,
    "syl_ru": 5.2,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48286377891"
   },
   {
    "i": 28,
@@ -568,7 +587,8 @@
    "window": 4.24,
    "ru_sec": 4.02,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   },
   {
    "i": 29,
@@ -576,19 +596,25 @@
    "t": 96.414,
    "ru": "Кручу, кручу! Ой, дом ушёл в тень!",
    "text": "Ich dreh, ich dreh! Oh, das Haus ist im Schatten!",
+   "takes": [
+    3.4,
+    2.81
+   ],
    "src": "piper:",
-   "heard": "Ich drehe, ich drehe. Oh, das Haus ist im Schatten.",
-   "clear": 80.0,
-   "extra": 2,
-   "shift": 2.9,
-   "speed": 1.0,
+   "mos": 3.4,
+   "heard": "Ich dreh, ich dreh. Oh, das Haus ist im Schatten.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.129,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.68,
+   "sec": 2.75,
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 3.3,
-   "syl": 4.1
+   "syl": 4.0,
+   "pick": "r48499852584"
   },
   {
    "i": 30,
@@ -613,7 +639,8 @@
    "window": 7.43,
    "ru_sec": 6.71,
    "syl_ru": 5.4,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48286377891"
   },
   {
    "i": 31,
@@ -639,7 +666,8 @@
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 5.6,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 32,
@@ -664,7 +692,8 @@
    "window": 3.46,
    "ru_sec": 3.24,
    "syl_ru": 3.4,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48286377891"
   },
   {
    "i": 33,
@@ -689,7 +718,8 @@
    "window": 5.19,
    "ru_sec": 4.97,
    "syl_ru": 4.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48286377891"
   },
   {
    "i": 34,
@@ -710,7 +740,8 @@
    "window": 4.12,
    "ru_sec": 3.9,
    "syl_ru": 4.9,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48286377891"
   },
   {
    "i": 35,
@@ -735,7 +766,8 @@
    "window": 4.86,
    "ru_sec": 4.64,
    "syl_ru": 3.0,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48286377891"
   },
   {
    "i": 41,
@@ -756,7 +788,8 @@
    "window": 2.14,
    "ru_sec": 1.93,
    "syl_ru": 4.7,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48286377891"
   },
   {
    "i": 42,
@@ -765,23 +798,24 @@
    "ru": "Умеют! Тучи укрывают землю, как одеяло. Ночью под тучами теплее, чем под чистым небом.",
    "text": "Und ob! Wolken decken die Erde zu wie eine Decke. Nachts ist es unter Wolken wärmer als unter klarem Himmel.",
    "takes": [
-    1.84,
-    2.13
+    1.91,
+    2.14
    ],
    "src": "mtl:de",
-   "mos": 2.13,
-   "heard": "Und auch Wolken decken die Erde zu wie eine Decke. Nachts ist es unter Wolken wärmer als unter klarem Himmel.",
-   "clear": 95.0,
-   "extra": 1,
+   "mos": 2.14,
+   "heard": "Und ob Wolken decken die Erde zu wie eine Decke. Nachts ist es unter Wolken wärmer als unter klarem Himmel.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.225,
-   "tempo": 1.05,
-   "over": 0.0,
-   "sec": 5.52,
+   "speed": 1.247,
+   "tempo": 1.07,
+   "over": 0.02,
+   "sec": 5.54,
    "window": 5.52,
    "ru_sec": 5.3,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48499852584"
   },
   {
    "i": 43,
@@ -806,7 +840,8 @@
    "window": 5.86,
    "ru_sec": 5.64,
    "syl_ru": 5.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 44,
@@ -831,7 +866,8 @@
    "window": 4.04,
    "ru_sec": 3.82,
    "syl_ru": 4.2,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48286377891"
   },
   {
    "i": 45,
@@ -856,7 +892,8 @@
    "window": 3.89,
    "ru_sec": 3.67,
    "syl_ru": 5.5,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48286377891"
   },
   {
    "i": 46,
@@ -881,7 +918,8 @@
    "window": 3.65,
    "ru_sec": 3.42,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48286377891"
   },
   {
    "i": 47,
@@ -889,24 +927,21 @@
    "t": 155.478,
    "ru": "А зимой оно низко. Встаёт поздно, а прячется рано.",
    "text": "Und im Winter steht sie tief. Sie geht spät auf und früh unter.",
-   "takes": [
-    3.82,
-    3.77
-   ],
    "src": "piper:",
-   "mos": 3.82,
-   "heard": "Und im Winter steht sie tief. Sie geht still auf und früh unter.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 3.91,
+   "heard": "Und im Winter steht sie tief, sie geht spät auf und früh unter.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.35,
+   "sec": 3.5,
    "window": 3.96,
    "ru_sec": 3.74,
    "syl_ru": 4.3,
-   "syl": 4.5
+   "syl": 4.3,
+   "pick": "r48499852584"
   },
   {
    "i": 48,
@@ -931,7 +966,8 @@
    "window": 7.75,
    "ru_sec": 6.13,
    "syl_ru": 5.4,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48286377891"
   },
   {
    "i": 49,
@@ -956,7 +992,8 @@
    "window": 7.58,
    "ru_sec": 2.96,
    "syl_ru": 4.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48286377891"
   },
   {
    "i": 50,
@@ -981,7 +1018,8 @@
    "window": 6.1,
    "ru_sec": 5.88,
    "syl_ru": 4.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48286377891"
   },
   {
    "i": 51,
@@ -1001,7 +1039,8 @@
    "window": 1.97,
    "ru_sec": 1.75,
    "syl_ru": 3.4,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r48286377891"
   },
   {
    "i": 57,
@@ -1010,23 +1049,24 @@
    "ru": "Я не гуляю по небу, Рон! Я гуляю по снегу!",
    "text": "Ich gehe nicht über den Himmel, Ron! Ich gehe über den Schnee!",
    "takes": [
-    0.0,
-    0.0
+    3.34,
+    3.65
    ],
    "src": "piper:",
-   "mos": 0.0,
-   "heard": "Ich gehe nicht über den Himmel hohen, ich gehe über den Schnee.",
-   "clear": 91.7,
-   "extra": 1,
-   "shift": 1.9,
-   "speed": 1.0,
+   "mos": 3.65,
+   "heard": "Ich gehe nicht über den Himmel. Ron, ich gehe über den Schnee.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.73,
+   "sec": 2.91,
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 4.5,
-   "syl": 6.2
+   "syl": 5.8,
+   "pick": "r48499852584"
   },
   {
    "i": 59,
@@ -1051,7 +1091,8 @@
    "window": 3.36,
    "ru_sec": 3.14,
    "syl_ru": 3.8,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 60,
@@ -1076,7 +1117,8 @@
    "window": 4.76,
    "ru_sec": 4.54,
    "syl_ru": 3.7,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48286377891"
   },
   {
    "i": 61,
@@ -1101,7 +1143,8 @@
    "window": 0.77,
    "ru_sec": 0.55,
    "syl_ru": 3.6,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48286377891"
   },
   {
    "i": 62,
@@ -1122,7 +1165,8 @@
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48286377891"
   },
   {
    "i": 67,
@@ -1147,7 +1191,8 @@
    "window": 4.82,
    "ru_sec": 4.61,
    "syl_ru": 4.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48286377891"
   },
   {
    "i": 68,
@@ -1155,24 +1200,21 @@
    "t": 210.304,
    "ru": "Я знаю! Мой ошейник! Он всегда красный!",
    "text": "Ich weiß! Mein Halsband! Es ist immer rot!",
-   "takes": [
-    0.0,
-    0.0
-   ],
    "src": "piper:",
-   "mos": 0.0,
-   "heard": "Ich weiß, mein Halsband, es ist immer Hund.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 2.0,
-   "speed": 0.9,
+   "mos": 3.92,
+   "heard": "Ich weiß, mein Halsband, es ist immer rot.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.07,
+   "sec": 3.05,
    "window": 3.58,
    "ru_sec": 3.36,
    "syl_ru": 3.3,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r48499852584"
   },
   {
    "i": 74,
@@ -1193,7 +1235,8 @@
    "window": 2.89,
    "ru_sec": 2.67,
    "syl_ru": 3.7,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48286377891"
   },
   {
    "i": 75,
@@ -1218,7 +1261,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 4.3,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48286377891"
   },
   {
    "i": 76,
@@ -1227,24 +1271,25 @@
    "ru": "А зимой мне вечером так хочется спать. Это из-за темноты?",
    "text": "Und im Winter bin ich abends so müde. Liegt das an der Dunkelheit?",
    "takes": [
-    3.46,
-    3.68
+    3.41,
+    3.52
    ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 3.68,
-   "heard": "Und im Winter bin ich abends so müde. Liegt das in der Dunkelheit?",
-   "clear": 92.3,
-   "extra": 1,
-   "shift": 2.0,
-   "speed": 0.9,
+   "mos": 3.52,
+   "heard": "Und im Winter bin ich abends so müde. Liegt das an der Dunkelheit?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.5,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.19,
+   "sec": 3.25,
    "window": 6.08,
    "ru_sec": 5.86,
    "syl_ru": 3.2,
-   "syl": 5.6
+   "syl": 5.5,
+   "pick": "r48499852584"
   },
   {
    "i": 77,
@@ -1269,7 +1314,8 @@
    "window": 5.5,
    "ru_sec": 5.28,
    "syl_ru": 5.1,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r48286377891"
   },
   {
    "i": 78,
@@ -1278,24 +1324,25 @@
    "ru": "А почему зимой солнышко ходит низко? Ему́ лень подниматься?",
    "text": "Aber warum geht die Sonne im Winter so tief? Ist sie zu faul, nach oben zu gehen?",
    "takes": [
-    3.34,
-    3.28
+    2.98,
+    3.18
    ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 3.34,
-   "heard": "Aber warum geht die Sonne im Winter so tief, bis sie zu faul nach oben zu gehen?",
-   "clear": 94.1,
-   "extra": 1,
-   "shift": 2.6,
-   "speed": 1.086,
+   "mos": 3.18,
+   "heard": "Aber warum geht die Sonne im Winter so tief, ist sie zu faul, nach oben zu gehen?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.3,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.12,
+   "sec": 4.34,
    "window": 4.49,
    "ru_sec": 4.27,
    "syl_ru": 4.7,
-   "syl": 5.6
+   "syl": 5.3,
+   "pick": "r48499852584"
   },
   {
    "i": 79,
@@ -1320,7 +1367,8 @@
    "window": 7.92,
    "ru_sec": 3.3,
    "syl_ru": 5.5,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 80,
@@ -1345,7 +1393,8 @@
    "window": 6.11,
    "ru_sec": 5.89,
    "syl_ru": 5.6,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 81,
@@ -1370,7 +1419,8 @@
    "window": 5.38,
    "ru_sec": 5.16,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48286377891"
   },
   {
    "i": 82,
@@ -1395,7 +1445,8 @@
    "window": 3.92,
    "ru_sec": 3.7,
    "syl_ru": 5.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48286377891"
   },
   {
    "i": 83,
@@ -1420,7 +1471,8 @@
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48286377891"
   },
   {
    "i": 84,
@@ -1429,23 +1481,24 @@
    "ru": "А зимой наш край наклонён от солнышка. Света мало, день короткий.",
    "text": "Und im Winter ist unser Teil von der Sonne weg geneigt. Wenig Licht, ein kurzer Tag.",
    "takes": [
-    2.6,
-    2.16
+    2.19,
+    2.22
    ],
    "src": "mtl:de",
-   "mos": 2.6,
-   "heard": "Und im Winter ist unser Teil von der Sonne weggeneigt. Wenig Licht, ein kurzer Tag.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 2.22,
+   "heard": "Und im Winter ist unser Teil von der Sonne weg geneigt. Wenig Licht, ein kurzer Tag.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.417,
-   "tempo": 1.02,
-   "over": 0.0,
-   "sec": 4.02,
+   "speed": 1.428,
+   "tempo": 1.18,
+   "over": 0.01,
+   "sec": 4.04,
    "window": 4.04,
    "ru_sec": 3.81,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 5.4,
+   "pick": "r48499852584"
   },
   {
    "i": 85,
@@ -1453,25 +1506,22 @@
    "t": 272.079,
    "ru": "А в полдень зимой солнышко тоже низко?",
    "text": "Und mittags im Winter steht die Sonne auch tief?",
-   "takes": [
-    0.0,
-    0.0
-   ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 0.0,
-   "heard": "Und mittags im Winter geht die Sonne auch tief.",
-   "clear": 88.9,
-   "extra": 1,
+   "mos": 3.73,
+   "heard": "Und mittags im Winter steht die Sonne auch tief.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.52,
+   "sec": 2.39,
    "window": 2.53,
    "ru_sec": 2.31,
    "syl_ru": 5.2,
-   "syl": 4.8
+   "syl": 5.0,
+   "pick": "r48499852584"
   },
   {
    "i": 86,
@@ -1496,7 +1546,8 @@
    "window": 5.09,
    "ru_sec": 4.87,
    "syl_ru": 5.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48286377891"
   },
   {
    "i": 87,
@@ -1521,7 +1572,8 @@
    "window": 3.37,
    "ru_sec": 3.15,
    "syl_ru": 4.1,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r48286377891"
   },
   {
    "i": 91,
@@ -1547,7 +1599,8 @@
    "window": 3.87,
    "ru_sec": 3.65,
    "syl_ru": 4.9,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r48286377891"
   },
   {
    "i": 92,
@@ -1567,7 +1620,8 @@
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 5.9,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48286377891"
   },
   {
    "i": 93,
@@ -1588,7 +1642,8 @@
    "window": 1.88,
    "ru_sec": 1.66,
    "syl_ru": 5.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   },
   {
    "i": 94,
@@ -1613,7 +1668,8 @@
    "window": 5.16,
    "ru_sec": 4.94,
    "syl_ru": 5.5,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48286377891"
   },
   {
    "i": 95,
@@ -1635,7 +1691,8 @@
    "window": 2.45,
    "ru_sec": 2.23,
    "syl_ru": 4.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r48286377891"
   },
   {
    "i": 96,
@@ -1660,7 +1717,8 @@
    "window": 5.16,
    "ru_sec": 4.94,
    "syl_ru": 5.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48286377891"
   },
   {
    "i": 97,
@@ -1669,18 +1727,19 @@
    "ru": "Ура! Значит, после Нового года солнышко будет гулять дольше!",
    "text": "Hurra! Dann geht die Sonne nach Silvester länger spazieren!",
    "src": "piper:",
-   "heard": "Hoha, dann geht die Sonne nach Silvesterlänge spazieren.",
-   "clear": 66.7,
+   "heard": "Hora, dann geht die Sonne nach Silveste länger spazieren.",
+   "clear": 77.8,
    "extra": 2,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.62,
+   "sec": 3.67,
    "window": 3.99,
    "ru_sec": 3.77,
    "syl_ru": 5.3,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48499852584"
   },
   {
    "i": 98,
@@ -1705,7 +1764,8 @@
    "window": 4.88,
    "ru_sec": 4.67,
    "syl_ru": 5.4,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r48286377891"
   },
   {
    "i": 99,
@@ -1714,23 +1774,24 @@
    "ru": "Совсем не встаёт? Как же там ребята?",
    "text": "Gar nicht? Und wie geht's den Kindern dort?",
    "takes": [
-    4.04,
-    3.58
+    3.36,
+    3.78
    ],
    "src": "piper:",
-   "mos": 4.04,
-   "heard": "Gar nicht? Und wie geht es den Kindern dort?",
-   "clear": 88.9,
-   "extra": 1,
-   "shift": 1.8,
-   "speed": 1.0,
+   "mos": 3.78,
+   "heard": "Gar nicht. Und wie geht's den Kindern dort?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.1,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 2.36,
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 3.4,
-   "syl": 4.2
+   "syl": 3.8,
+   "pick": "r48499852584"
   },
   {
    "i": 100,
@@ -1755,7 +1816,8 @@
    "window": 5.09,
    "ru_sec": 4.87,
    "syl_ru": 5.5,
-   "syl": 6.6
+   "syl": 6.6,
+   "pick": "r48286377891"
   },
   {
    "i": 101,
@@ -1781,7 +1843,8 @@
    "window": 2.4,
    "ru_sec": 2.18,
    "syl_ru": 4.1,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48286377891"
   },
   {
    "i": 102,
@@ -1806,7 +1869,8 @@
    "window": 3.98,
    "ru_sec": 3.75,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48286377891"
   },
   {
    "i": 103,
@@ -1815,23 +1879,24 @@
    "ru": "А где сейчас солнышко гуляет долго?",
    "text": "Und wo geht die Sonne jetzt lange spazieren?",
    "takes": [
-    2.64,
-    3.05
+    2.84,
+    2.25
    ],
    "src": "piper:",
-   "mos": 3.05,
-   "heard": "Und wo geht die Sonne jetzt leider spazieren?",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 2.84,
+   "heard": "Und wo geht die Sonne jetzt lange spazieren?",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 1.9,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.28,
+   "sec": 2.13,
    "window": 2.62,
    "ru_sec": 2.4,
    "syl_ru": 4.6,
-   "syl": 5.3
+   "syl": 5.6,
+   "pick": "r48499852584"
   },
   {
    "i": 104,
@@ -1840,23 +1905,24 @@
    "ru": "На другой половине Земли́! В Австралии сейчас лето. Там Новый год встречают на пляже!",
    "text": "Auf der anderen Hälfte der Erde! In Australien ist jetzt Sommer. Dort feiert man Silvester am Strand!",
    "takes": [
-    2.27,
-    2.02
+    2.26,
+    1.87
    ],
    "src": "mtl:de",
-   "mos": 2.27,
-   "heard": "Auf der anderen Hälfte der Erde. In Australien ist jetzt Sommer. Dort feiert man Silvester am Schrank.",
-   "clear": 94.1,
-   "extra": 1,
+   "mos": 2.26,
+   "heard": "Auf der anderen Hälfte der Erde. In Australien ist jetzt Sommer. Dort feiert man Silvester am Strand.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.395,
+   "speed": 1.329,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.52,
+   "sec": 4.79,
    "window": 4.79,
    "ru_sec": 4.57,
    "syl_ru": 5.5,
-   "syl": 5.8
+   "syl": 5.4,
+   "pick": "r48499852584"
   },
   {
    "i": 106,
@@ -1877,7 +1943,8 @@
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 3.6,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48286377891"
   },
   {
    "i": 108,
@@ -1898,7 +1965,8 @@
    "window": 2.09,
    "ru_sec": 1.87,
    "syl_ru": 4.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 114,
@@ -1907,23 +1975,24 @@
    "ru": "Пойдёмте гулять! Только недолго и рядом с домом.",
    "text": "Kommt, wir gehen raus! Aber nur kurz und in der Nähe vom Haus.",
    "takes": [
-    3.7,
-    3.65
+    3.33,
+    3.74
    ],
    "src": "piper:",
-   "mos": 3.7,
-   "heard": "Punkt, wir gehen raus, aber nur kurz und in der Nähe vom Haus.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 3.74,
+   "heard": "Kommt, wir gehen raus, aber nur kurz und in der Nähe vom Haus.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
-   "tempo": 1.08,
+   "speed": 1.031,
+   "tempo": 1.03,
    "over": 0.01,
    "sec": 3.13,
    "window": 3.12,
    "ru_sec": 2.9,
    "syl_ru": 5.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48499852584"
   },
   {
    "i": 115,
@@ -1944,7 +2013,8 @@
    "window": 3.39,
    "ru_sec": 3.17,
    "syl_ru": 5.4,
-   "syl": 7.4
+   "syl": 7.4,
+   "pick": "r48286377891"
   },
   {
    "i": 116,
@@ -1969,7 +2039,8 @@
    "window": 5.84,
    "ru_sec": 5.62,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48286377891"
   },
   {
    "i": 117,
@@ -1990,7 +2061,8 @@
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 4.5,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48286377891"
   },
   {
    "i": 118,
@@ -2015,7 +2087,8 @@
    "window": 6.18,
    "ru_sec": 5.96,
    "syl_ru": 5.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48286377891"
   },
   {
    "i": 119,
@@ -2037,7 +2110,8 @@
    "window": 2.58,
    "ru_sec": 2.36,
    "syl_ru": 3.0,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48286377891"
   },
   {
    "i": 120,
@@ -2046,23 +2120,24 @@
    "ru": "Нет, Топа! Это значок. Он ярко блестит, когда на него светят фары. Его называют светоотражатель.",
    "text": "Nein, Topa! Das ist ein Anstecker. Er glänzt hell, wenn die Lichter der Autos darauf scheinen. Man nennt ihn Reflektor.",
    "takes": [
-    2.16,
-    2.51
+    2.25,
+    2.43
    ],
    "src": "mtl:de",
-   "mos": 2.51,
-   "heard": "Nein, Tupper, das ist ein Anstecker. Er glänzt hell, wenn die Lichter der Autos darauf scheinen. Man nennt ihn Reflektor.",
-   "clear": 95.0,
-   "extra": 1,
+   "mos": 2.43,
+   "heard": "Nein, Topa, das ist ein Anstecker. Er glänzt hell, wenn die Lichter der Autos darauf scheinen. Man nennt ihn Reflektor.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.134,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 6.03,
+   "speed": 1.141,
+   "tempo": 1.12,
+   "over": 0.01,
+   "sec": 6.06,
    "window": 6.05,
    "ru_sec": 5.83,
    "syl_ru": 5.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48499852584"
   },
   {
    "i": 121,
@@ -2087,7 +2162,8 @@
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 127,
@@ -2095,24 +2171,21 @@
    "t": 387.468,
    "ru": "А теперь игра! Длинный день или короткий? Я спрашиваю, вы отвечаете!",
    "text": "Jetzt ein Spiel! Langer Tag oder kurzer Tag? Ich frage, ihr antwortet!",
-   "takes": [
-    3.86,
-    3.96
-   ],
    "src": "piper:",
-   "mos": 3.96,
-   "heard": "Jetzt ein Spiel, langer Tag oder kurzer Tag. Ich frage, ihr antwortete.",
-   "clear": 91.7,
-   "extra": 1,
+   "mos": 3.78,
+   "heard": "Jetzt ein Spiel. Langer Tag oder kurzer Tag. Ich frage. Ihr antwortet.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.29,
+   "sec": 4.53,
    "window": 5.7,
    "ru_sec": 5.48,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 4.0,
+   "pick": "r48499852584"
   },
   {
    "i": 128,
@@ -2134,7 +2207,8 @@
    "window": 0.82,
    "ru_sec": 0.6,
    "syl_ru": 3.3,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48286377891"
   },
   {
    "i": 129,
@@ -2154,7 +2228,8 @@
    "window": 2.68,
    "ru_sec": 2.46,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48286377891"
   },
   {
    "i": 130,
@@ -2180,7 +2255,8 @@
    "window": 0.83,
    "ru_sec": 0.61,
    "syl_ru": 3.3,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48286377891"
   },
   {
    "i": 131,
@@ -2205,7 +2281,8 @@
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 4.5,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48286377891"
   },
   {
    "i": 132,
@@ -2231,7 +2308,8 @@
    "window": 1.48,
    "ru_sec": 1.26,
    "syl_ru": 4.8,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48286377891"
   },
   {
    "i": 133,
@@ -2240,18 +2318,20 @@
    "ru": "Длинный! Там сейчас лето!",
    "text": "Lang! Da ist jetzt Sommer!",
    "src": "piper:",
-   "heard": "Lamm, da ist jetzt Sommer.",
-   "clear": 80.0,
-   "extra": 1,
-   "shift": 2.3,
-   "speed": 1.0,
+   "mos": 3.49,
+   "heard": "Lang, da ist jetzt Sommer.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.59,
+   "sec": 1.66,
    "window": 1.89,
    "ru_sec": 1.67,
    "syl_ru": 4.2,
-   "syl": 3.8
+   "syl": 3.6,
+   "pick": "r48499852584"
   },
   {
    "i": 134,
@@ -2261,18 +2341,20 @@
    "text": "Ende Dezember, vor Silvester?",
    "qrise": 3.0,
    "src": "piper:",
-   "heard": "Ende Dezember, für Silvester",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.93,
+   "heard": "Ende Dezember, vor Silvester,",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.8,
+   "sec": 2.1,
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 5.3,
-   "syl": 5.0
+   "syl": 4.3,
+   "pick": "r48499852584"
   },
   {
    "i": 135,
@@ -2293,7 +2375,8 @@
    "window": 1.67,
    "ru_sec": 1.45,
    "syl_ru": 5.5,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48286377891"
   },
   {
    "i": 136,
@@ -2314,7 +2397,8 @@
    "window": 1.54,
    "ru_sec": 1.32,
    "syl_ru": 6.1,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r48286377891"
   },
   {
    "i": 137,
@@ -2335,7 +2419,8 @@
    "window": 1.84,
    "ru_sec": 1.29,
    "syl_ru": 4.6,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48286377891"
   },
   {
    "i": 138,
@@ -2356,7 +2441,8 @@
    "window": 1.84,
    "ru_sec": 1.62,
    "syl_ru": 3.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48286377891"
   },
   {
    "i": 139,
@@ -2377,7 +2463,8 @@
    "window": 1.84,
    "ru_sec": 1.41,
    "syl_ru": 4.2,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48286377891"
   },
   {
    "i": 140,
@@ -2397,7 +2484,8 @@
    "window": 1.84,
    "ru_sec": 1.24,
    "syl_ru": 4.9,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r48286377891"
   },
   {
    "i": 141,
@@ -2418,7 +2506,8 @@
    "window": 1.84,
    "ru_sec": 1.54,
    "syl_ru": 3.9,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48286377891"
   },
   {
    "i": 147,
@@ -2443,7 +2532,8 @@
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 6.9
+   "syl": 6.9,
+   "pick": "r48286377891"
   },
   {
    "i": 148,
@@ -2468,7 +2558,8 @@
    "window": 3.64,
    "ru_sec": 3.42,
    "syl_ru": 4.4,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48286377891"
   },
   {
    "i": 149,
@@ -2493,7 +2584,8 @@
    "window": 4.19,
    "ru_sec": 3.97,
    "syl_ru": 3.8,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48286377891"
   },
   {
    "i": 150,
@@ -2518,7 +2610,8 @@
    "window": 5.15,
    "ru_sec": 4.93,
    "syl_ru": 4.7,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48286377891"
   },
   {
    "i": 151,
@@ -2527,23 +2620,24 @@
    "ru": "Земля крутится, как юла. Где светит солнышко — там день, а с другой стороны — ночь.",
    "text": "Die Erde dreht sich wie ein Kreisel. Wo die Sonne scheint, ist Tag, und auf der anderen Seite Nacht.",
    "takes": [
-    2.73,
-    2.43
+    2.78,
+    2.44
    ],
    "src": "mtl:de",
-   "mos": 2.73,
-   "heard": "Die Erde dreht sich wie ein Kreisel, wo die Sonne scheint als Tag und auf der anderen Seite Nacht.",
-   "clear": 94.7,
-   "extra": 1,
+   "mos": 2.78,
+   "heard": "Die Erde dreht sich wie ein Kreisel, wo die Sonne scheint, ist Tag und auf der anderen Seite Nacht.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.334,
+   "speed": 1.254,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.55,
+   "sec": 4.75,
    "window": 5.17,
    "ru_sec": 4.95,
    "syl_ru": 4.6,
-   "syl": 5.5
+   "syl": 5.3,
+   "pick": "r48499852584"
   },
   {
    "i": 152,
@@ -2568,7 +2662,8 @@
    "window": 4.74,
    "ru_sec": 4.52,
    "syl_ru": 5.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48286377891"
   },
   {
    "i": 153,
@@ -2593,7 +2688,8 @@
    "window": 2.68,
    "ru_sec": 2.46,
    "syl_ru": 4.9,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48286377891"
   },
   {
    "i": 154,
@@ -2614,7 +2710,8 @@
    "window": 4.2,
    "ru_sec": 3.98,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 155,
@@ -2623,23 +2720,24 @@
    "ru": "После Нового года солнышко будет гулять по небу дольше!",
    "text": "Nach Silvester geht die Sonne länger über den Himmel!",
    "takes": [
-    3.51,
-    3.18
+    2.9,
+    2.96
    ],
    "src": "piper:",
-   "mos": 3.51,
-   "heard": "Nach Silvestre geht die Sonne länger über den Himmel.",
-   "clear": 88.9,
-   "extra": 1,
-   "shift": 0.0,
+   "mos": 2.96,
+   "heard": "Nach Silvester geht die Sonne länger über den Himmel.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.7,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.65,
+   "sec": 2.54,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 5.3,
-   "syl": 5.7
+   "syl": 5.9,
+   "pick": "r48499852584"
   },
   {
    "i": 156,
@@ -2664,7 +2762,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 4.3,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   },
   {
    "i": 157,
@@ -2689,7 +2788,8 @@
    "window": 4.21,
    "ru_sec": 3.99,
    "syl_ru": 4.5,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r48286377891"
   },
   {
    "i": 158,
@@ -2714,7 +2814,8 @@
    "window": 6.1,
    "ru_sec": 4.48,
    "syl_ru": 5.6,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48286377891"
   },
   {
    "i": 159,
@@ -2735,7 +2836,8 @@
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 3.8,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r48286377891"
   },
   {
    "i": 160,
@@ -2744,18 +2846,19 @@
    "ru": "Он звенит так красиво! Динь-динь-динь!",
    "text": "Es klingt so schön! Bim-bim-bim!",
    "src": "piper:",
-   "heard": "Es klingt doch schön, bing bing bing.",
-   "clear": 42.9,
-   "extra": 4,
-   "shift": 1.9,
-   "speed": 0.92,
+   "heard": "Es klingt so schön. Yin-Bien-Bien.",
+   "clear": 57.1,
+   "extra": 3,
+   "shift": 0.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.17,
+   "sec": 2.22,
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 3.7,
-   "syl": 3.2
+   "syl": 3.1,
+   "pick": "r48499852584"
   },
   {
    "i": 161,
@@ -2780,7 +2883,8 @@
    "window": 2.86,
    "ru_sec": 2.64,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48286377891"
   },
   {
    "i": 162,
@@ -2806,7 +2910,8 @@
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 4.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48286377891"
   },
   {
    "i": 163,
@@ -2831,7 +2936,8 @@
    "window": 6.05,
    "ru_sec": 4.23,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48286377891"
   },
   {
    "i": 164,
@@ -2856,10 +2962,11 @@
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48286377891"
   }
  ],
- "mos_avg": 3.18,
+ "mos_avg": 3.19,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -2882,5 +2989,9 @@
   134,
   136,
   162
- ]
+ ],
+ "picks": {
+  "r48286377891": 96,
+  "r48499852584": 21
+ }
 }
