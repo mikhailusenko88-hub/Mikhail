@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-11 слот 2: переписка №9 hi_mummy_dost https://youtube.com/shorts/KIMaSFhevhc, за 21 с
+ВЫЛОЖЕНО 2026-12-11 слот 3: переписка №10 hi_bhai_wifi https://youtube.com/shorts/e69cBZthmGg, за 28 с
 
 {
- "title": "Dost ke ghar rukne ka plan… 😂 | Family WhatsApp Chat #shorts",
- "description": "Dost ke ghar rukne ka plan… 😂 | Family WhatsApp Chat\n\nMain: Mummy, aaj Rahul ke ghar ruk jaun?\nMummy: Rahul ki mummy mere saath kitty party mein hai\nMummy: Wo bol rahi hai Rahul aaj humare ghar ruk raha hai 👀\nMain: …\nMummy: Dono ghar aa jao. Chappal ready hai 😠\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Wifi ka password badal gaya 😳 | Family WhatsApp Chat #shorts",
+ "description": "Wifi ka password badal gaya 😳 | Family WhatsApp Chat\n\nMain: Bhaiya, wifi ka password?\nBhaiya: Mummy se pooch\nMain: Mummy ne bola Papa se pooch\nBhaiya: Papa ne badal diya\nMain: Kyun??\nBhaiya: Tune kal raat 3 baje tak reels dekhi\nBhaiya: Router Papa ke room mein hai 👀\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-18:12:06 режим publish, событие workflow_dispatch
-18:12:07 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-18:12:09   переписка hi_mummy_dost: 5 сообщений, ролик 18.7 с
-18:12:26 переписка №9 hi_mummy_dost отрендерена за 19 с (1.4 МБ)
-18:12:27 YouTube: https://youtube.com/shorts/KIMaSFhevhc
-18:12:28 в плейлисте
-18:12:28 статус: public uploaded
+23:34:12 режим publish, событие workflow_dispatch
+23:34:12 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+23:34:15   переписка hi_bhai_wifi: 7 сообщений, ролик 19.5 с
+23:34:36 переписка №10 hi_bhai_wifi отрендерена за 24 с (2.5 МБ)
+23:34:38 YouTube: https://youtube.com/shorts/e69cBZthmGg
+23:34:39 в плейлисте
+23:34:39 статус: public uploaded
