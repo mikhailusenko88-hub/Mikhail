@@ -490,6 +490,17 @@ def chat_header(c, status, online="в сети", th=None):
     return img
 
 
+def day_pill(label, f_time, th):
+    """Плашка даты по центру ленты («Ertasi kuni», «Keyingi hafta»…), как в мессенджерах."""
+    tw = int(f_time.getlength(label))
+    w, h = tw + 56, 58
+    im = Image.new("RGBA", (w + 30, h + 30), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([15, 15, 15 + w, 15 + h], radius=29, fill=th["them"] + (215,))
+    d.text((15 + 28, 15 + 11), label, font=f_time, fill=th["time"] + (255,))
+    return im
+
+
 def render_chat(v, out_path, log=print):
     c = v.get("chat_data") or CHATS[v["chat"]]          # chat_data — переписка не из fun_bank (Kim yutadi?, 05.12.2026)
     fnt = qc.font(F_SANS, 58)
@@ -501,10 +512,22 @@ def render_chat(v, out_path, log=print):
         hh, mm = c["at"]
     bubs, y = [], 0
     names = c.get("names", {})          # групповой чат: {"Dadam": (r, g, b), ...}
+    jumps, extra = c.get("jumps") or {}, 0   # 11.12.2026: время по сюжету — {№ сообщения: минуты или (минуты, «плашка дня»)}
     for k, m in enumerate(c["msgs"]):
         side, text = m[0], m[1]
         who = m[2] if len(m) > 2 and side == "them" else None
-        stamp = f"{hh}:{(mm + k // 2) % 60:02d}"
+        jp = jumps.get(k, jumps.get(str(k)))
+        if jp:
+            mins, label = (jp, None) if isinstance(jp, (int, float)) else (jp[0], jp[1])
+            extra += int(mins)
+            if label:
+                sep = day_pill(label, f_time, th)
+                y += 26
+                bubs.append(dict(img=sep, x=int((CHAT_X0 + CHAT_X1) / 2 - sep.size[0] / 2), y=y, side="sep",
+                                 chars=0, who=None))
+                y += sep.size[1] - 30
+        tot = hh * 60 + mm + k // 2 + extra
+        stamp = f"{(tot // 60) % 24}:{tot % 60:02d}"
         sp = SPECIAL.match(text.strip())
         if sp:
             im = special_bubble(sp.group(1), sp.group(2), side, f_time, stamp, th, v.get("labels"),
@@ -520,6 +543,10 @@ def render_chat(v, out_path, log=print):
     # расписание
     t, events = 0.6, []
     for k, b in enumerate(bubs):
+        if b["side"] == "sep":                  # плашка дня — сразу, без звука
+            b["t"] = t + 0.2
+            t += 0.55
+            continue
         if b["side"] == "them":
             b["typing"] = (t, t + min(1.3, max(0.55, 0.3 + 0.025 * b["chars"])))
             t = b["typing"][1]
