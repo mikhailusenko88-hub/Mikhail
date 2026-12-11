@@ -2106,6 +2106,16 @@
    "link": "https://youtube.com/shorts/aLdEArGCEUM",
    "title": "Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 2,
+   "league": "chat",
+   "no": 19,
+   "final": false,
+   "link": "https://youtube.com/shorts/PEJMjZvbX2E",
+   "title": "«Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2243,7 +2253,15 @@
   "Ugz3V8fmIUNpzZTej0B4AaABAg",
   "UgxBtKfdU62Kn9iLQUV4AaABAg",
   "UgwJMq4kEjb4nmNOBp14AaABAg",
-  "UgxmTNl8AlYG912da6F4AaABAg"
+  "UgxmTNl8AlYG912da6F4AaABAg",
+  "Ugw5iRSK2DNhwZfld6d4AaABAg",
+  "UgzgKRFH32zpCcatBD14AaABAg",
+  "UgzhEoiZrPplhcIjkCJ4AaABAg",
+  "UgyDu0Cjx_YHkR5We8J4AaABAg",
+  "UgwLVyTWnDFxk2XsWGJ4AaABAg",
+  "Ugyjd-9locqeD1Q_YZV4AaABAg",
+  "UgyjNM9Zr85ZKpw0VBp4AaABAg",
+  "UgwDB1bCAnQ_h1U7VNt4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2943,7 +2961,8 @@
   "uz_xotin_onam",
   "uz_oyi_direktor",
   "uz_oyi_sindarov",
-  "uz_kelin_eshik"
+  "uz_kelin_eshik",
+  "uz_toy"
  ],
  "long_done": [
   "toy_1"

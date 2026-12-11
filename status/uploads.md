@@ -109,3 +109,4 @@
 | 2026-12-10 | 3 | chat №16 | uz_oyi_direktor | https://youtube.com/shorts/bj-9aTecneo | public |
 | 2026-12-11 | 4 | chat №17 | uz_oyi_sindarov | https://youtube.com/shorts/aQg7U-iAX84 | public |
 | 2026-12-11 | 1 | chat №18 | uz_kelin_eshik | https://youtube.com/shorts/aLdEArGCEUM | public |
+| 2026-12-11 | 2 | chat №19 | uz_toy | https://youtube.com/shorts/PEJMjZvbX2E | public |
