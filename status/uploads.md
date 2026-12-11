@@ -107,3 +107,4 @@
 | 2026-12-10 | 1 | chat №14 | uz_dada_pul | https://youtube.com/shorts/awwCqw_Lsr8 | public |
 | 2026-12-10 | 2 | chat №15 | uz_xotin_onam | https://youtube.com/shorts/I24LhLqYhqw | public |
 | 2026-12-10 | 3 | chat №16 | uz_oyi_direktor | https://youtube.com/shorts/bj-9aTecneo | public |
+| 2026-12-11 | 4 | chat №17 | uz_oyi_sindarov | https://youtube.com/shorts/aQg7U-iAX84 | public |
