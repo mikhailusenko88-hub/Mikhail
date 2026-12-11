@@ -6,6 +6,9 @@
   в узбекском тексте можно писать o' g' и a'zo — превращаются в oʻ gʻ и aʼzo;
   :smile: :eyes: :love: :sweat: :heart: :rofl: :photo: :angry: :think: :pray: :cake: :tree: :money: :ok: :laugh: — эмодзи.
   ru — перевод для описания (по строке на сообщение).
+  Время по сюжету (правило Михаила 11.12.2026): если в переписке проходят минуты/часы/день («1 soat o'tdi», «ertaga»,
+  «soat 6») — ставить at=(ч, мин) и/или jumps={№ сообщения: минуты или (минуты, "Ertasi kuni")}; иначе время на
+  сообщениях идёт подряд и зрители ловят ляп (11.12: «Kuryer keldi» — «завтра», а через минуту курьер у мамы).
 Очередь выкладки — ORDER (по 3 в день, с 07.12.2026; 90 переписок — до 05.01.2027). Новые дописывать в конец.
 """
 import re
@@ -531,7 +534,7 @@ chat("uz_oyi_non", "Oyijon", "O", "oyi", "Oyijon: «Turdingmi?» ❤️ Yozishma
 — Хлеб не отдыхает 🙂
 — Приезжай, попьём чай с горячей лепёшкой ❤️
 — Уже еду 😍
-""")
+""", at=(6, 2))
 
 chat("uz_sevgi_rashk", "Sevgilim", "S", "sevgi", "Sevgilim: «Kim bilan yozishyapsan?» 😂 Yozishma · Переписка с любимой", """
 < Kim bilan yozishyapsan?
@@ -1059,7 +1062,7 @@ chat("uz_kelin_erta", "Qaynonam", "Q", "qaynona", "Qaynonam: «Soat necha bo'ldi
 — Я тоже уже встала 🙂
 — Тогда почему нет завтрака?
 — Сейчас, через 5 минут 😅
-""")
+""", at=(7, 0))
 
 chat("uz_oyi_instagram", "Oyijon", "O", "oyi", "Oyijon: «Instagramdagi qiz kim?» 😂 Yozishma · Переписка с мамой", """
 < Instagramingdagi qiz kim?
@@ -1180,7 +1183,7 @@ chat("uz_dost_yoldaman", "Do'stim", "D", "dost", "Do'stim: «Yo'ldaman» 😂 Yo
 — Куртку надеваю 😅
 — Ты уже полчаса пишешь «в пути»
 — Путь — это состояние души 🙂
-""")
+""", jumps={6: 30})
 
 chat("uz_kelin_belgi", "Qaynonam", "Q", "qaynona", "Qaynonam: «Nega meni belgilamading?» 😂 Yozishma · Свекровь и невестка", """
 < Kelinjon, Instagramdagi rasmingni ko'rdim
@@ -1460,7 +1463,7 @@ chat("uz_taksi_2", "Taksi", "T", "taksi", "Taksi: «2 daqiqada yetib boraman» �
 — Буду через 2 минуты 🙂
 — Вы это писали 20 минут назад 😠
 — Так пробки же 😅
-""")
+""", jumps={2: 20})
 
 chat("uz_xotin_idish", "Xotinim", "X", "xotin", "Xotinim: «Bugun idishni kim yuvadi?» 😂 Yozishma · Переписка с женой", """
 > Bugun idishni kim yuvadi?
@@ -1530,7 +1533,7 @@ chat("uz_oyi_soat11", "Oyijon", "O", "oyi", "Oyijon: «Soat 11 bo'ldi!» 😂 Yo
 — Уже 11 часов!
 — Мам, мне 35 лет 😅
 — Знаю. Иди домой, завтра на работу 🙂
-""")
+""", at=(23, 0))
 
 chat("uz_dost_variant", "Do'stim", "D", "dost", "Do'stim: «Javoblarni yubor» 😂 Yozishma · Переписка с другом", """
 < Imtihondaman. Javoblarni yubor! :pray:
@@ -1630,7 +1633,7 @@ chat("uz_sevgi_oylash", "Sevgilim", "S", "sevgi", "Sevgilim: «Nega 3 soat javob
 — Да
 — Тогда почему 3 часа не отвечал? 😠
 — Очень глубоко задумался 😅
-""")
+""", jumps={1: 180})
 
 ORDER += [
     # 27.12
@@ -2280,7 +2283,7 @@ chat("uz_xotin_choyxona", "Xotinim", "X", "xotin", "Xotinim: «Qachon kelasiz?»
 — На какой дороге?
 — На большой
 — Твоя машина стоит у чайханы. Я тоже здесь 😠
-""")
+""", jumps={2: 60})
 
 chat("uz_xotin_qarz", "Xotinim", "X", "xotin", "Xotinim: «Bugun oyim keladilar» 😂 Yozishma · Переписка с женой", """
 < Bugun kechqurun oyim keladilar
@@ -2334,7 +2337,7 @@ chat("uz_xotin_rasm", "Xotinim", "X", "xotin", "Xotinim: «Qanday chiqibman?» �
 — Просто красиво? 😠
 — Очень красиво! Как королева! 😍
 — Ты 2 минуты думал, прежде чем написать 😠
-""")
+""", jumps={4: 2})
 
 chat("uz_xotin_gol", "Xotinim", "X", "xotin", "Xotinim: «Qayerdasiz?» 😂 Yozishma · Переписка с женой", """
 < Qayerdasiz?
@@ -2654,7 +2657,7 @@ chat("uz_oyi_kuryer", "Oyijon", "O", "oyi", "Oyijon: «Kuryer keldi» 😂 Yozis
 — Сидит уже 2 часа 🙂
 — Мам, отпустите его, у него другие заказы 😅
 — Доедает третью тарелку 🙂
-""")
+""", jumps={2: (900, "Ertasi kuni"), 5: 115})
 
 chat("uz_oyi_video", "Oyijon", "O", "oyi", "Oyijon: «Yuzingni ko'rsat» 😂 Yozishma · Переписка с мамой", """
 < [call]
@@ -2682,7 +2685,7 @@ chat("uz_oyi_onlayn", "Oyijon", "O", "oyi", "Oyijon: «Soat 3 da onlayn eding» 
 — Вчера в 3 ночи ты был онлайн. Почему не спал? 😠
 — Мам, вы тоже были онлайн в 3 ночи 👀
 — Я за тобой следила 🙂
-""")
+""", at=(8, 14))
 
 chat("uz_oyi_telefon_qidir", "Oyijon", "O", "oyi", "Oyijon: «Telefonimni topolmayapman» 😂 Yozishma · Переписка с мамой", """
 < Bolam, telefonimni topolmayapman
