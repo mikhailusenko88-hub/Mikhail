@@ -1,0 +1,37 @@
+{
+"54": {
+"id": "4iqmjwGdLt4",
+"jobs": [
+{
+"lang": "Hindi",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/5517ddac912c37949ee5fb81b6277b51762e58e9/54/dub_hi.mp3",
+"aname": "Barsik-54-hi.mp3"
+},
+{
+"lang": "Arabic",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/097d1e57e14c87f127a3b106fddd3cc067d0c8cb/54/dub_ar.mp3",
+"aname": "Barsik-54-ar.mp3"
+}
+]
+},
+"55": {
+"id": "xsiUVOgvFlM",
+"jobs": [
+{
+"lang": "Japanese",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/5517ddac912c37949ee5fb81b6277b51762e58e9/55/dub_ja.mp3",
+"aname": "Barsik-55-ja.mp3"
+}
+]
+},
+"56": {
+"id": "b9LCt7QShSs",
+"jobs": [
+{
+"lang": "Indonesian",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/6f2110d716f126417c64f81c43a43e4426dac6d6/56b/dub_id.mp3",
+"aname": "Barsik-56-id.mp3"
+}
+]
+}
+}
