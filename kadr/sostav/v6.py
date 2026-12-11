@@ -430,6 +430,46 @@ elif N in ('57', '57b'):   # «у вещи» (Рождество): синий-р
     items = [dict(name='Барсик', im=barsik(), cx=.80, bottom=1.05, h=.90, dx=.04, dy=.03, minh=.86, rot=-2, ff=.5),
              dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.57, bottom=.92, h=.48, dx=.04, dy=.04, minh=.85, rot=-2)]
     order = ['OBJ', 'Филя', 'Барсик']; SPX = (TX, .12); rim = (255, 200, 150); rk = .6; snow = True
+elif N in ('58',):   # «движение»: яркий зимний день, огромная снежинка плывёт вниз «качелями» (пунктир-след волной), рядом снежок падает камнем (полосы скорости), Топа крупно справа смеётся, Филя слева со снежинкой в лапе
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 58', ['ПОЧЕМУ СНЕЖИНКИ', 'ПАДАЮТ МЕДЛЕННО?!'], float(os.environ.get('V6_MW', .62)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.34, 1.28), sky=False, sun=None, blur=2.6)
+    sky(cv, [(20, 70, 196), (44, 112, 230), (96, 164, 248), (176, 214, 255)], h0=.58, a0=250)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(96, 140, 228, int(95 * t)))
+    cv.alpha_composite(L)
+    FX, FY, FR = float(os.environ.get('V6_FX', .40)), float(os.environ.get('V6_FY', .40)), float(os.environ.get('V6_FR', .17))   # снежинка: центр, радиус (доля высоты)
+    glow(cv, FX, FY, .30, col=(170, 214, 255), a=130); glow(cv, FX, FY, .13, col=(235, 246, 255), a=120)
+    obj = A.layer(); d = ImageDraw.Draw(obj)
+    # след снежинки: волна из точек сверху-слева (плывёт, качается), точки мельче к началу
+    for i in range(16):
+        t = i / 15; x = FX - .30 + .27 * t + .035 * math.sin(t * 3 * math.pi); y = FY - .36 + .27 * t
+        r = S * (2.2 + 4.4 * t); d.ellipse([x * BW - r, y * BH - r, x * BW + r, y * BH + r], fill=(255, 255, 255, int(120 + 120 * t)))
+    def flake(layer, cx, cy, R, rot=8):
+        cx, cy, R = cx * BW, cy * BH, R * BH
+        def seg(d_, w, col):
+            for k in range(6):
+                a = math.radians(rot + 60 * k); ux, uy = math.sin(a), -math.cos(a)
+                d_.line([(cx, cy), (cx + ux * R, cy + uy * R)], fill=col, width=int(w))
+                for (p, l) in ((.42, .34), (.68, .26), (.86, .14)):   # веточки
+                    bx, by = cx + ux * R * p, cy + uy * R * p
+                    for sgn in (-1, 1):
+                        b = a + sgn * math.radians(55); d_.line([(bx, by), (bx + math.sin(b) * R * l, by - math.cos(b) * R * l)], fill=col, width=int(w * .8))
+                r2 = w * .9; ex, ey = cx + ux * R, cy + uy * R; d_.ellipse([ex - r2, ey - r2, ex + r2, ey + r2], fill=col)
+            rc = R * .16; d_.regular_polygon((cx, cy, rc), 6, rotation=rot, fill=col)
+        Ls = A.layer(); seg(ImageDraw.Draw(Ls), R * .16, (20, 60, 150, 150)); layer.alpha_composite(Ls.transform(Ls.size, Image.AFFINE, (1, 0, -10 * S, 0, 1, -16 * S)).filter(ImageFilter.GaussianBlur(10 * S)))
+        Lb = A.layer(); seg(ImageDraw.Draw(Lb), R * .15, (40, 110, 220, 255)); layer.alpha_composite(Lb)
+        Lw = A.layer(); seg(ImageDraw.Draw(Lw), R * .095, (255, 255, 255, 255)); layer.alpha_composite(Lw)
+        Lh = A.layer(); seg(ImageDraw.Draw(Lh), R * .035, (200, 232, 255, 255)); layer.alpha_composite(Lh)
+    flake(obj, FX, FY, FR)
+    for (x, y, r, ro) in ((.62, .16, .045, 20), (.18, .20, .035, 40)): flake(obj, x, y, r, ro)   # маленькие снежинки вокруг
+    BX, BB, BHh = float(os.environ.get('V6_BX', .64)), .64, .13   # снежок: падает камнем (вертикальные полосы скорости над ним)
+    d = ImageDraw.Draw(obj)
+    for i, (dx, l) in enumerate(((-.035, .13), (0, .19), (.035, .13))):
+        x = BX + dx; y1 = BB - BHh - .01; d.rounded_rectangle([BW * x - 6 * S, BH * (y1 - l), BW * x + 6 * S, BH * y1], 6 * S, fill=(255, 255, 255, 220))
+    paste_h(obj, os.path.join(el, 'v_snowball.png'), BHh, BX, BB, bri=1.02, sat=1.0)
+    items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.84, bottom=1.05, h=.90, dx=.03, dy=.03, minh=.88, rot=-3, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_flake_0_9'), cx=.13, bottom=.80, h=.46, dx=.04, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Филя', 'Топа']; SPX = (FX, FY); rim = (255, 220, 170); rk = .5; snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
