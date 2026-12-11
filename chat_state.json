@@ -11,7 +11,8 @@
   "en_mom_story",
   "en_dad_review",
   "en_wife_card",
-  "en_mom_lol"
+  "en_mom_lol",
+  "en_casserole"
  ],
  "history": [
   {
@@ -97,6 +98,13 @@
    "key": "en_mom_lol",
    "link": "https://youtube.com/shorts/aoF-iD8bywQ",
    "at": "2026-12-11 04:26"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 2,
+   "key": "en_casserole",
+   "link": "https://youtube.com/shorts/F83hBqMRIKA",
+   "at": "2026-12-11 13:56"
   }
  ]
 }
