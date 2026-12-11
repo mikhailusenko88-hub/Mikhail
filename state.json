@@ -2116,6 +2116,16 @@
    "link": "https://youtube.com/shorts/PEJMjZvbX2E",
    "title": "«Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 3,
+   "league": "chat",
+   "no": 20,
+   "final": false,
+   "link": "https://youtube.com/shorts/0nMGm_pyfyM",
+   "title": "Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2261,7 +2271,25 @@
   "UgwLVyTWnDFxk2XsWGJ4AaABAg",
   "Ugyjd-9locqeD1Q_YZV4AaABAg",
   "UgyjNM9Zr85ZKpw0VBp4AaABAg",
-  "UgwDB1bCAnQ_h1U7VNt4AaABAg"
+  "UgwDB1bCAnQ_h1U7VNt4AaABAg",
+  "UgyYIW0KSw875ElWSIh4AaABAg",
+  "UgxDZotlA-oqpnfZpqp4AaABAg",
+  "UgzJ9TeCmuCLWdW3lsl4AaABAg",
+  "UgxdJGjmreSHBmI89-J4AaABAg",
+  "UgxN1D3wMdszxh-FWKh4AaABAg",
+  "Ugy8DvNsxMdslYUFLB14AaABAg",
+  "UgyJA_AQL-zW2RaVRkp4AaABAg",
+  "UgxvYOZBpecNl-OoMe94AaABAg",
+  "UgxOMG7oBznPwS73Rw54AaABAg",
+  "UgyqvS2QKBFSX7HR1dF4AaABAg",
+  "UgxTsuzISTUjqW1_Ekl4AaABAg",
+  "UgwrzYEC2OTsHLVcCJR4AaABAg",
+  "UgxgDKvBNXdODDAv7rV4AaABAg",
+  "Ugx6AVXlQ3uOJ631Vhh4AaABAg",
+  "Ugxr8_zWfvcyYe5FyIt4AaABAg",
+  "UgwdwxENpzYICegIH0N4AaABAg",
+  "UgxsETS4UkzuiMvvjhd4AaABAg",
+  "UgxMzmdbXIoFMKompdx4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2962,7 +2990,8 @@
   "uz_oyi_direktor",
   "uz_oyi_sindarov",
   "uz_kelin_eshik",
-  "uz_toy"
+  "uz_toy",
+  "uz_oyi_kuryer"
  ],
  "long_done": [
   "toy_1"

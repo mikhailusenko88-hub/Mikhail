@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-11 слот 2: переписка №19 uz_toy https://youtube.com/shorts/PEJMjZvbX2E, за 56 с
+ВЫЛОЖЕНО 2026-12-11 слот 3: переписка №20 uz_oyi_kuryer https://youtube.com/shorts/0nMGm_pyfyM, за 57 с
 
 {
- "title": "«Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts",
- "description": "Doʻstim bilan yozishma 🙂\n\n— Shanba kuni toʻyim! Albatta kel\n— Tabriklayman! Albatta boraman\n— Kichkina toʻy, 800 kishi\n— 800 kishi — kichkinami? 👀\n— Akamning toʻyida 1500 kishi boʻlgan 🤣\n— Unda ikki kun oldin borib, joy olaman 😅\n\nПереписка (перевод):\n— В субботу моя свадьба! Обязательно приходи\n— Поздравляю! Конечно приду\n— Маленькая свадьба, 800 человек\n— 800 — это маленькая?\n— На свадьбе брата было 1500 😂\n— Тогда приду за два дня и займу место 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts",
+ "description": "Oyijon bilan yozishma 🙂\n\n— Oyi, sizga sovgʻa buyurtma qildim. Ertaga kuryer olib keladi ❤️\n— Rahmat, bolam!\n— Kuryer keldi. Choy damladim 🙂\n— Oyi, unga choy shart emas\n— Osh ham suzdim\n— 2 soatdan beri oʻtiribdi 🙂\n— Oyi, uni qoʻyib yuboring, boshqa buyurtmalari bor 😅\n— Uchinchi likopcha oshni yeyapti 🙂\n\nПереписка (перевод):\n— Мам, заказал вам подарок. Завтра курьер привезёт ❤️\n— Спасибо, сынок!\n— Курьер пришёл. Заварила чай 🙂\n— Мам, чай ему не обязателен\n— И плов положила\n— Сидит уже 2 часа 🙂\n— Мам, отпустите его, у него другие заказы 😅\n— Доедает третью тарелку 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:44:54 режим publish, событие workflow_dispatch
-16:44:55 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:45:20 комментарии: роликов просмотрено: 16, комментариев: 120
-16:45:20 комментариев новых: 8, просьб: 0
-16:45:23   переписка uz_toy: 6 сообщений, ролик 19.8 с
-16:45:48 переписка uz_toy отрендерена за 28 с
-16:45:48 переписка №19: uz_toy (chat/uz_toy.mp4, 1.6 МБ)
-16:45:49 YouTube: https://youtube.com/shorts/PEJMjZvbX2E
-16:45:50 в плейлисте
-16:45:51 статус: public uploaded
+19:45:54 режим publish, событие workflow_dispatch
+19:45:54 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:46:19 комментарии: роликов просмотрено: 16, комментариев: 113
+19:46:19 комментариев новых: 18, просьб: 0
+19:46:23   переписка uz_oyi_kuryer: 8 сообщений, ролик 24.0 с
+19:46:47 переписка uz_oyi_kuryer отрендерена за 28 с
+19:46:47 переписка №20: uz_oyi_kuryer (chat/uz_oyi_kuryer.mp4, 3.4 МБ)
+19:46:49 YouTube: https://youtube.com/shorts/0nMGm_pyfyM
+19:46:50 в плейлисте
+19:46:51 статус: public uploaded
