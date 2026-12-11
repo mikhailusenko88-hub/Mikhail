@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-11 слот 1: переписка №8 hi_papa_voice https://youtube.com/shorts/MpMovaZVArM, за 21 с
+ВЫЛОЖЕНО 2026-12-11 слот 2: переписка №9 hi_mummy_dost https://youtube.com/shorts/KIMaSFhevhc, за 21 с
 
 {
- "title": "Papa ka 6 minute ka voice note 😂 | Family WhatsApp Chat #shorts",
- "description": "Papa ka 6 minute ka voice note 😂 | Family WhatsApp Chat\n\nPapa: 🎤 Voice message 6:12\nMain: Papa, 6 minute ka voice note?\nMain: Text kar do na\nPapa: Ok\nPapa: Beta\nPapa: Main\nPapa: Station\nPapa: Pe\nPapa: Hoon\nPapa: Lene aa jao 🙂\nMain: Papa… voice note hi theek tha 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Dost ke ghar rukne ka plan… 😂 | Family WhatsApp Chat #shorts",
+ "description": "Dost ke ghar rukne ka plan… 😂 | Family WhatsApp Chat\n\nMain: Mummy, aaj Rahul ke ghar ruk jaun?\nMummy: Rahul ki mummy mere saath kitty party mein hai\nMummy: Wo bol rahi hai Rahul aaj humare ghar ruk raha hai 👀\nMain: …\nMummy: Dono ghar aa jao. Chappal ready hai 😠\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:32 режим publish, событие workflow_dispatch
-12:00:32 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:34   переписка hi_papa_voice: 11 сообщений, ролик 21.5 с
-12:00:50 переписка №8 hi_papa_voice отрендерена за 18 с (1.7 МБ)
-12:00:52 YouTube: https://youtube.com/shorts/MpMovaZVArM
-12:00:53 в плейлисте
-12:00:53 статус: public uploaded
+18:12:06 режим publish, событие workflow_dispatch
+18:12:07 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+18:12:09   переписка hi_mummy_dost: 5 сообщений, ролик 18.7 с
+18:12:26 переписка №9 hi_mummy_dost отрендерена за 19 с (1.4 МБ)
+18:12:27 YouTube: https://youtube.com/shorts/KIMaSFhevhc
+18:12:28 в плейлисте
+18:12:28 статус: public uploaded
