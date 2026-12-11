@@ -1257,6 +1257,10 @@ const propCache = {};
 // ---------- предметы: каждый собран из нескольких деталей и своих материалов (блеск, металл, дерево, бумага, ткань, воск, стекло) ----------
 const V2 = (x, y) => new THREE.Vector2(x, y);
 function lathe(pts, seg) { return new THREE.LatheGeometry(pts.map(([x, y]) => V2(Math.max(0, x), y)), seg || 32); }
+// 11.12.2026 (серия 59 «Почему сосульки растут вниз?!»): сосулька — ледяной конус острием вниз, с наплывами-колечками; кончик на y=0, верх на y=len
+function icicleGeo(len, rad, seed) { const pts = [[0, 0]]; for (let i = 1; i <= 12; i++) { const t = i / 12; pts.push([rad * Math.pow(t, .85) * (1 + .13 * Math.sin(t * 19 + seed) + .06 * Math.sin(t * 41 + seed * 1.7)), t * len]); } pts.push([0, len]); return lathe(pts, 16); }
+let _iceM = null; function icicleMat() { if (_iceM) return _iceM; if (!MK3D.hq) return (_iceM = toon('#cfeeff'));
+  _iceM = new THREE.MeshPhysicalMaterial({ color: '#e6f6ff', roughness: .12, clearcoat: 1, clearcoatRoughness: .05, transparent: true, opacity: .93, emissive: new THREE.Color('#7fc4ff'), emissiveIntensity: .32, envMapIntensity: 1.2 }); return _iceM; }
 function taperTube(curve, n, rfn, radial) { // трубка с переменной толщиной (банан, морковка, стебли)
   radial = radial || 10; const fr = curve.computeFrenetFrames(n, false), P = [], N = [], U = [], I = [];
   for (let i = 0; i <= n; i++) { const t = i / n, c = curve.getPointAt(t), r = rfn(t); for (let j = 0; j <= radial; j++) { const a = j / radial * Math.PI * 2, nx = Math.cos(a), ny = Math.sin(a);
@@ -1755,6 +1759,12 @@ function propMesh(p) {
         A(ext(starShape(.034 + dl, .03 + dl, 6), .012, .003, 4), m, lg, 0); };
       layer(2.1, mb, -.008, .008); layer(1, mt, 0, 0);
       g.userData.heldRot = [Math.PI / 2, 0, 0]; g.userData.heldS = 1; g.userData.sz = .26; break; }
+    case 'icicle': {   // 11.12.2026 (серия 59): сосулька — лежит на снегу боком; в лапе — стоит острием вниз (heldRot), видно наплывы и капельку на кончике
+      const ig = new THREE.Group(); ig.rotation.z = Math.PI / 2; ig.position.set(.17, .04, 0); g.add(ig);
+      A(icicleGeo(.34, .042, 2.1), icicleMat(), ig, 0);
+      const core = A(icicleGeo(.3, .016, 4.3), P('#4f9fe6', 'gloss'), ig, 0); core.position.y = .03;   // голубая серединка — сосулька читается на белом снегу и белой шерсти
+      const dr = A(G.sph(.011, 12, 10), P('#bfe6ff', 'water'), ig, 0); dr.position.y = -.008; dr.scale.set(1, 1.4, 1);   // капелька на кончике
+      g.userData.heldRot = [0, 0, -Math.PI / 2]; g.userData.heldS = 1; g.userData.sz = .34; break; }
     case 'mirror': { const c0 = cl || '#ff8fb1'; const mg = new THREE.Group(); mg.position.y = .02; mg.rotation.x = -Math.PI / 2 + .2; g.add(mg);
       A(G.tor(.08, .014, 12, 40), P(c0, 'gloss'), mg); const gl = A(G.cyl(.078, .078, .006, 32), P('#e8f2ff', 'metal'), mg, 0); gl.rotation.set(Math.PI / 2, Math.PI / 2, 0);   /* 21.11.2026: отражение стояло на боку (серия 28) — повернул стекло на четверть оборота */ g.userData.glass = gl;
       const h = A(G.cap(.014, .1, 6, 12), P(c0, 'gloss'), mg); h.position.y = -.15; g.userData.heldRot = [Math.PI / 2 - .2, 0, 0]; g.userData.heldS = 1; break; }
@@ -1973,6 +1983,16 @@ function drawPictureOf(g, W, H, k, pic) { const r = rng(91), layer = (a, b, fn) 
       flake(x - 14, y - 10, 13, '#cfe4f7', 2.5); flake(x + 16, y + 12, 12, '#cfe4f7', 2.5); for (const [dx, dy] of [[-28, 10], [22, -22], [4, 30], [30, 20]]) { blob(x + dx, y + dy, 4.5, 5.5, '#3d8fe0', 1); blob(x + dx - .5, y + dy - 1.5, 1.4, 1.6, '#ffffff', 1); } }); return; }
   if (pic === 'snowflake') { layer(0, .3, () => { sky(['#5b8fd8', '#6f9fe0', '#4f84cf'], 1); }); layer(.25, .85, () => { flake(W * .5, H * .48, H * .36, '#ffffff', 11); flake(W * .5, H * .48, H * .36, '#7fc4f5', 4); blob(W * .5, H * .48, 10, 10, '#ffffff', 1); });
     layer(.8, 1.001, () => { flake(W * .14, H * .2, 22, '#ffffff', 4); flake(W * .86, H * .78, 26, '#ffffff', 4); flake(W * .84, H * .18, 16, '#ffffff', 3); dots(16, 1); }); return; }
+  if (pic === 'icicles') {   // 11.12.2026 (серия 59 «Почему сосульки растут вниз?!»): край крыши со снегом, с него свисают сосульки острием вниз; солнышко греет — капелька бежит по сосульке к самому кончику (пунктир вниз) и висит там
+    layer(0, .3, () => { winterBg(); });
+    layer(.2, .55, () => { g.fillStyle = '#b84a3a'; g.beginPath(); g.moveTo(-10, H * .06); g.lineTo(W + 10, H * .18); g.lineTo(W + 10, H * .3); g.lineTo(-10, H * .2); g.closePath(); g.fill();   // крыша
+      g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(-10, H * .0); g.lineTo(W + 10, H * .12); g.lineTo(W + 10, H * .2); g.lineTo(-10, H * .09); g.closePath(); g.fill(); g.strokeStyle = '#9fc4e8'; g.lineWidth = 2; g.stroke(); });   // снег на крыше
+    const eave = x => H * (.2 + .1 * x / W);   // нижний край крыши
+    const ic = (x, len, w) => { const y = eave(x) - 2; g.fillStyle = '#bfe6ff'; g.strokeStyle = '#2f7fd0'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - w, y); g.lineTo(x + w, y + 2); g.lineTo(x + w * .12, y + len); g.lineTo(x - w * .12, y + len); g.closePath(); g.fill(); g.stroke();
+      g.strokeStyle = '#ffffff'; g.lineWidth = 3; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - w * .45, y + 6); g.lineTo(x - w * .08, y + len * .7); g.stroke(); return [x, y + len]; };
+    let tip = null; layer(.4, .8, () => { const L = [[.14, .3, 16], [.28, .46, 20], [.44, .62, 24], [.6, .4, 18], [.74, .52, 20], [.88, .28, 15]]; for (const [fx, fl, fw] of L) { const t = ic(W * fx, H * fl, fw); if (fx === .44) tip = t; } });
+    layer(.75, 1.001, () => { sunAt(W * .1, H * .42, 16); const x = W * .44, y0 = eave(x) + 10, t = [x, eave(x) - 2 + H * .62];
+      arrowD(x + 34, y0 + 6, x + 34, t[1] - 4, '#2a7fe0', 4); blob(t[0], t[1] + 12, 7, 10, '#2a7fe0', 1); blob(t[0] - 2, t[1] + 9, 2, 3, '#ffffff', 1); dots(8, .5); }); return; }
   if (pic === 'ice' || pic === 'icewater') { layer(0, .3, () => { winterBg(); }); layer(.25, .8, () => { const x0 = W * .28, y0 = H * .3, w = W * .44, h = H * .42;
       g.fillStyle = 'rgba(120,200,245,.75)'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + w, y0); g.lineTo(x0 + w, y0 + h); g.lineTo(x0, y0 + h); g.closePath(); g.fill();
       g.fillStyle = 'rgba(200,238,255,.9)'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + w * .18, y0 - h * .22); g.lineTo(x0 + w * 1.18, y0 - h * .22); g.lineTo(x0 + w, y0); g.closePath(); g.fill();
@@ -2837,7 +2857,15 @@ function winterHQ(g, spec, r) { const time = spec.time || 'day', night = time ==
   if (!spec.noSnowman) { const sm = hill ? placeProp(g, 'snowman', 1.9, 0, -4.5, 1.7, .2) : placeProp(g, 'snowman', -3.3, 0, -4.4, 1.7, .4);   /* на горке — снеговик сбоку, не на пути санок */ sm.traverse(o => { if (o.isMesh && o.material && o.material.map && o.material.color && o.material.color.r > .9 && o.material.color.g > .9) o.material = snowMat(); }); }
   if (!hill) placeProp(g, 'sled', -4.4, 0, .4, 1.5, .7);   /* на горке у каждого героя свои санки */ for (let k = 0; k < 7; k++) { const b = new THREE.Mesh(G.sph(.1 + r() * .04, 14, 10), snowMat()); b.position.set((hill ? -7.2 : -5.4) + (r() - .5) * .5, .09, (hill ? -.4 : -1.2) + (r() - .5) * .4 - (k > 4 ? 0 : 0));   /* на горке снежки не на пути санок */ if (k > 4) b.position.y = .26; b.castShadow = true; g.add(b); }
   // избушка с тёплым окном и дымком
-  { const cx = 11.5, cz = -19, hs = gableHouse({ w: 3.4, d: 3, h: 2.1, rh: 1.5, wallMap: grainTex('#8a5a3a'), roof: '#f2f6fc', lit: '#ffc070', chim: '#7a5a48' }); hs.position.set(cx, H(cx, cz) - .05, cz); hs.rotation.y = -.35; g.add(hs);
+  if (spec.icicles) {   // 11.12.2026 (серия 59 «Почему сосульки растут вниз?!»): домик ближе, за спинами компании, длинной стороной к камере — по краю крыши ряд сосулек разной длины, на кончиках капельки
+    const cx = Number(MK3D.iciX != null ? MK3D.iciX : -.8), cz = Number(MK3D.iciZ != null ? MK3D.iciZ : -10.5), hs = gableHouse({ w: 3.4, d: 3.6, h: 2.1, rh: 1.5, wallMap: grainTex('#8a5a3a'), roof: '#f2f6fc', lit: '#ffc070', chimney: false }); hs.position.set(cx, H(cx, cz) - .05, cz); hs.rotation.y = Math.PI / 2 - .32; g.add(hs);
+    hs.traverse(o => { if (o.isMesh && o.material.color && o.material.color.getHex() === new THREE.Color('#f2f6fc').getHex()) o.material = snowMat(); });
+    const ir = rng(59), im = icicleMat(), dm = MK3D.hq ? new THREE.MeshPhysicalMaterial({ color: '#cfeeff', roughness: .03, clearcoat: 1, transparent: true, opacity: .85 }) : toon('#cfeeff');
+    for (const sd of [-1, 1]) { const n = 13; for (let k = 0; k < n; k++) { const z = -2.05 + (k + .5) * 4.1 / n + (ir() - .5) * .12, len = (.3 + ir() * .62) * (k % 3 === 1 ? 1.25 : 1), rad = .055 + ir() * .04;
+        const ic = new THREE.Mesh(icicleGeo(len, rad, ir() * 9), im); ic.position.set(sd * 1.78, 1.86 - len, z); ic.castShadow = true; hs.add(ic);
+        if (ir() < .45) { const d = new THREE.Mesh(G.sph(.022, 10, 8), dm); d.scale.set(1, 1.5, 1); d.position.set(sd * 1.78, 1.86 - len - .028, z); hs.add(d); } } }
+    const lt = new THREE.PointLight(0xffb070, 3, 6, 1.6); lt.position.set(cx + 2.2, H(cx, cz) + 1.3, cz + .6); g.add(lt); }
+  else { const cx = 11.5, cz = -19, hs = gableHouse({ w: 3.4, d: 3, h: 2.1, rh: 1.5, wallMap: grainTex('#8a5a3a'), roof: '#f2f6fc', lit: '#ffc070', chim: '#7a5a48' }); hs.position.set(cx, H(cx, cz) - .05, cz); hs.rotation.y = -.35; g.add(hs);
     hs.traverse(o => { if (o.isMesh && o.material.color && o.material.color.getHex() === new THREE.Color('#f2f6fc').getHex()) o.material = snowMat(); });
     const lt = new THREE.PointLight(0xffb070, 4, 7, 1.6); lt.position.set(cx - .3, H(cx, cz) + 1.3, cz + 2.4); g.add(lt);
     const sp = []; for (let k = 0; k < 14; k++) sp.push([cx + .55, H(cx, cz) + 3.9, cz - .3]); glowPoints(g, sp, night ? '#4a5470' : '#dde2ea', 1.1, 2); }
