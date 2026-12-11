@@ -1988,11 +1988,11 @@ function drawPictureOf(g, W, H, k, pic) { const r = rng(91), layer = (a, b, fn) 
     layer(.2, .55, () => { g.fillStyle = '#b84a3a'; g.beginPath(); g.moveTo(-10, H * .06); g.lineTo(W + 10, H * .18); g.lineTo(W + 10, H * .3); g.lineTo(-10, H * .2); g.closePath(); g.fill();   // крыша
       g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(-10, H * .0); g.lineTo(W + 10, H * .12); g.lineTo(W + 10, H * .2); g.lineTo(-10, H * .09); g.closePath(); g.fill(); g.strokeStyle = '#9fc4e8'; g.lineWidth = 2; g.stroke(); });   // снег на крыше
     const eave = x => H * (.2 + .1 * x / W);   // нижний край крыши
-    const ic = (x, len, w) => { const y = eave(x) - 2; g.fillStyle = '#bfe6ff'; g.strokeStyle = '#2f7fd0'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - w, y); g.lineTo(x + w, y + 2); g.lineTo(x + w * .12, y + len); g.lineTo(x - w * .12, y + len); g.closePath(); g.fill(); g.stroke();
-      g.strokeStyle = '#ffffff'; g.lineWidth = 3; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - w * .45, y + 6); g.lineTo(x - w * .08, y + len * .7); g.stroke(); return [x, y + len]; };
-    let tip = null; layer(.4, .8, () => { const L = [[.14, .3, 16], [.28, .46, 20], [.44, .62, 24], [.6, .4, 18], [.74, .52, 20], [.88, .28, 15]]; for (const [fx, fl, fw] of L) { const t = ic(W * fx, H * fl, fw); if (fx === .44) tip = t; } });
-    layer(.75, 1.001, () => { sunAt(W * .1, H * .42, 16); const x = W * .44, y0 = eave(x) + 10, t = [x, eave(x) - 2 + H * .62];
-      arrowD(x + 34, y0 + 6, x + 34, t[1] - 4, '#2a7fe0', 4); blob(t[0], t[1] + 12, 7, 10, '#2a7fe0', 1); blob(t[0] - 2, t[1] + 9, 2, 3, '#ffffff', 1); dots(8, .5); }); return; }
+    const ic = (x, len, w) => { const y = eave(x) - 2; w = W * w / 512; g.fillStyle = '#6cbcf2'; g.strokeStyle = '#1f5fb0'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - w, y); g.lineTo(x + w, y + 2); g.lineTo(x + w * .12, y + len); g.lineTo(x - w * .12, y + len); g.closePath(); g.fill(); g.stroke();
+      g.strokeStyle = '#ffffff'; g.lineWidth = Math.max(3, w * .22); g.lineCap = 'round'; g.beginPath(); g.moveTo(x - w * .42, y + 8); g.lineTo(x - w * .1, y + len * .62); g.stroke(); return [x, y + len]; };
+    let tip = null; layer(.4, .8, () => { const L = [[.14, .26, 26], [.29, .4, 32], [.44, .54, 38], [.6, .36, 30], [.75, .46, 34], [.89, .24, 24]]; for (const [fx, fl, fw] of L) { const t = ic(W * fx, H * fl, fw); if (fx === .44) tip = t; } });
+    layer(.75, 1.001, () => { sunAt(W * .1, H * .42, 16); const x = W * .44, y0 = eave(x) + 10, t = [x, eave(x) - 2 + H * .54];
+      arrowD(x + W * .1, y0 + 6, x + W * .1, t[1] - 4, '#1f5fb0', 5); blob(t[0], t[1] + 12, 7, 10, '#2a7fe0', 1); blob(t[0] - 2, t[1] + 9, 2, 3, '#ffffff', 1); dots(8, .5); }); return; }
   if (pic === 'ice' || pic === 'icewater') { layer(0, .3, () => { winterBg(); }); layer(.25, .8, () => { const x0 = W * .28, y0 = H * .3, w = W * .44, h = H * .42;
       g.fillStyle = 'rgba(120,200,245,.75)'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + w, y0); g.lineTo(x0 + w, y0 + h); g.lineTo(x0, y0 + h); g.closePath(); g.fill();
       g.fillStyle = 'rgba(200,238,255,.9)'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + w * .18, y0 - h * .22); g.lineTo(x0 + w * 1.18, y0 - h * .22); g.lineTo(x0 + w, y0); g.closePath(); g.fill();
