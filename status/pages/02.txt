@@ -1,103 +1,245 @@
-URL: https://max-catalog.com/?s=%D0%9D%D0%B0%D1%88%20%D0%B4%D0%B5%D0%BA%D0%BE%D1%80
+URL: https://pressfeed.ru/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Fri, 11 Dec 2026 05:54:49 GMT
-Content-Type: text/html; charset=UTF-8
+Server: nginx/1.30.6
+Date: Fri, 11 Dec 2026 05:57:31 GMT
+Content-Type: text/html; charset=utf-8
 Transfer-Encoding: chunked
 Connection: close
-Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
-X-WP-Cache: BYPASS
+Content-Security-Policy-Report-Only: script-src 'self' 'unsafe-inline' 'unsafe-eval' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://smartcaptcha.yandexcloud.net https://*.jivo.ru https://*.jivosite.com; connect-src 'self' https://*.pressfeed.ru wss://*.pressfeed.ru https://mc.yandex.ru https://mc.yandex.com https://*.yandexcloud.net https://*.jivo.ru wss://*.jivo.ru https://*.jivosite.com wss://*.jivosite.com; object-src 'none'; base-uri 'self'; report-uri /api/csp-report
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+Link: </>; rel=preconnect; crossorigin="", </_next/static/chunks/15b2168xpvzqs.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f>; rel=preload; as="style", </_next/static/chunks/07qb82uaqzkz3.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f>; rel=preload; as="style"
+X-Powered-By: Next.js
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
 
-Поиск «Наш декор» в каталоге MAX 
- M 
- Каналы 17.4K 
- Чаты 565 
- Боты 277 
- Стикеры 17 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- 0 
- Добавить 
- M 
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- Избранное 
- Добавить в каталог 
- Результаты поиска: Наш декор 
- Ничего не найдено 
- Найти 
- Ничего не найдено
- К сожалению, по вашему запросу ничего не найдено. Попробуйте изменить запрос или воспользуйтесь каталогом.
- Советы для поиска:
- Проверьте правильность написания
- Попробуйте более общие слова
- Используйте меньше слов в запросе
- Все каналы 
- На главную 
- M 
- Самый полный каталог каналов, чатов, ботов и стикеров для мессенджера MAX. Находите интересный контент и добавляйте свои ресурсы. 
- Каталог
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- ТОП каналов 
- Категории
- Новости и СМИ 
+Pressfeed – продвижение бренда через публикации в СМИ 
+ Что мы наделали! 
+ Продукты Выберите свой путь продвижения в СМИ
+ сделаю все сам сделайте все за меня 
+ 1 ответ в месяц Старт вы сами ищете запросы и отвечаете журналистам мы даем базовый доступ к запросам 
+ Ответы без лимита Про-аккаунт вы делаете все сами или с нашей поддержкой мы даем полный доступ, а на отдельных тарифах – личного менеджера 
+ Гарантия публикаций Куратор-копирайтер вы делитесь фактурой и согласовываете ответы мы подбираем запросы, пишем и отправляем ответы 
+ Полное сопровождение Пиар под ключ вы общаетесь с личным пиар-менеджером мы готовим материалы и организуем публикации в нужных вам СМИ 
+ Решения под конкретную задачу
+ Рассылка пресс-релизов 
+ Юристам 
+ ИТ-компаниям 
+ GEO для ИИ-поиска 
+ Психологам и коучам 
+ Клиникам и врачам 
+ Виза талантов 
+ Топовые СМИ 
+ SEO-статьи 
+ Тарифы Кейсы Вопросы Релизы Блог Журналистам Вход Регистрация 
+ Вход Рега Регистрация 
+ Подпишись на наши каналы:
+ Телеграм Макс 
+ Получайте публикации в СМИ через Pressfeed
+ Отвечайте на запросы журналистов и становитесь экспертом в материалах СМИ Находите темы, по которым журналисты уже ищут комментарии Продвигайте компанию или личный бренд без холодных писем в редакции Превращайте вашу экспертизу в публикации, доверие и новых клиентов 
+ Сейчас у нас 881 запрос журналистов. Им нужны ваши экспертные комментарии, истории, фактура. Выберите тему и ответьте на запрос, который приведет вас в СМИ.
+ Посмотреть запросы по моей теме Я журналист 
+ Журналисты уже ищут экспертов 
+ Все запросы › 
+ Исполнительный лист: кто выдает, сроки выдачи и куда предъявить РИА Новости 
+ 3 дня Ответ Владимира Путина на прямой линии про доначисление утильсбора ФедералПресс 
+ 2 часа Чем запомнился 2026 год: экономика Юга и Северного Кавказа Коммерсантъ-Кавказ 
+ 9 часов Комментарий к статье "Блумскроллинг: что это за тренд и почему зумеры устали от плохих новостей" Rambler 
+ 6 часов Бизнес поменял отношение к консалтингу РБК 
+ 3 дня 
+ Как это работает Как получить публикацию через Pressfeed
+ Вам не нужно искать контакты редакций и писать журналистам вслепую. На Pressfeed журналисты сами публикуют темы, по которым им уже нужны эксперты.
+ 1 Выберите запрос по вашей теме
+ Журналисты публикуют запросы: ищут комментарии, героев, данные, кейсы, продукты для обзоров и участников эфиров. Вы видите, кто и для какого материала ищет эксперта.
+ 2 Ответьте журналисту
+ Подготовьте короткий комментарий, поделитесь опытом или предложите героя. Ответ уходит журналисту через платформу.
+ 3 Получите публикацию
+ Если комментарий подходит, журналист берет его в работу. После выхода материала вы получаете публикацию в СМИ, которую можно использовать на сайте, в соцсетях, продажах и личном бренде.
+ 4 Повторяйте регулярно
+ Пиар работает системно: чем чаще вы отвечаете на запросы, тем выше шанс получать публикации и становиться заметнее в своей теме.
+ Previous slide Next slide 
+ Найти запросы для моей темы 
+ Преимущества Почему эксперты используют Pressfeed
+ Реальные запросы от журналистов
+ Вы отвечаете не в пустоту, а на конкретные темы, по которым СМИ уже готовят материалы.
+ РИА Новости Как вернуть билет на поезд РЖД: правила возврата и сдачи онлайн Деловой Петербург Беспилотные перевозки грузов в 2027-м Новые известия Разворот на рынке труда Коммерсантъ. Санкт-Петербург Вопросы по рынку генподряда на объектах энергетического строительства в СЗФО. 
+ 0 рублей Можно начать бесплатно
+ Просто посмотрите запросы и попробуйте ответить журналистам.
+ Разные тематики
+ Бизнес, менеджмент 
+ Финансы 
+ Право 
+ ИТ 
+ Маркетинг 
+ Управление персоналом 
+ Здоровье 
+ Недвижимость 
  Образование 
- Политика 
- Семья и дети 
- Блоги 
- Другое 
- Информация
- О проекте 
- Добавить ресурс 
- Контакты 
- Политика конфиденциальности 
- Условия использования 
- © 2026 MAX-Catalog.com. Все права защищены. 
- Данный сайт не является официальным сайтом мессенджера MAX и никак не связан с max.ru. Все товарные знаки принадлежат их законным владельцам.
+ Промышленность 
+ Наука 
+ Туризм 
+ Спорт 
+ Техника 
+ Психология 
+ Торговля и рынок 
+ Экология 
+ Шоу-бизнес 
+ Подходит не только пиарщикам
+ Pressfeed используют предприниматели, руководители, специалисты из разных отраслей. Начать можно вообще без опыта работы со СМИ.
+ Предприниматель Маркетолог Руководитель Консультант 
+ Сделаем за вас Можно делегировать пиар
+ Если нет времени искать запросы и писать комментарии, работу можно передать команде Pressfeed: куратор подбирает запросы и общается с журналистами, копирайтер готовит тексты комментариев.
+ Максим, куратор 10:42 Подобрал для вас 3 подходящих запроса 3 запроса 
+ Айгуль, копирайтер 11:15 Подготовила черновик комментария .docx 
+ 118 000+ публикаций Вышли в России благодаря экспертам Pressfeed
+ Каждая публикация – плюс к репутации и будущим продажам.
+ Попробовать бесплатно 
+ Кейсы Как упоминания в СМИ помогают бизнесу расти
+ Кейсы экспертов и компаний, которые использовали Pressfeed, чтобы получать публикации, а с ними – трафик, заявки и доверие аудитории.
+ Хочу так же Смотреть все кейсы 
+ Коммуникационная стратегия для промо стартапа. Топ-10 инструментов
+ Penenza нужно было продвигать сложный финтех-продукт и повышать доверие к нему без больших рекламных затрат.
+ 523 публикации за год Как в 36 раз увеличить число брендовых запросов с помощью пиара в СМИ
+ SmartLeads продвигали бренды клиентов, но сами оставались малоизвестными широкой аудитории.
+ ×36 рост брендовых запросов Как сделать пресс-релиз инструментом продаж
+ «НейроТехнолоджи» нужно было получить широкий охват для запуска обновленной версии нейротрекера.
+ ×2,5 рост продаж 
+ Пользователи 183 000+ экспертов и компаний используют Pressfeed
+ От предпринимателей и частных консультантов до известных брендов и медийных команд.
+ Что говорят пользователи
+ Три комментария приняли 
+ Отобрал ряд запросов, за раз ответил на 3 из них. Оперативно были приняты все 3 моих питча, и один из них уже вышел. Василий Паев Эксперт 
+ 20+ статей за два месяца 
+ На сайте «Комсомольской Правды» вышло уже более 20 статей с комментариями наших учителей и методистов. ИнтернетУрок Онлайн-школа 
+ 184 комментария 
+ С Pressfeed я лично работаю уже несколько лет. С его помощью только за последний год я получила 184 комментария. TexTerra Агентство 
+ первая публикация 
+ Вышла первая публикация с упоминанием Radario благодаря Pressfeed. Через пару дней выйдет еще две. Дария Бедная Radario 
+ публикации в ведущих СМИ 
+ Прокомментировали для ДОЛГ РФ поручение Президента РФ о снижении ставок налога на имущество. Благодаря Pressfeed наши публикации попадают на страницы ведущих СМИ. Митсан Консалтинг Консалтинг 
+ нашла журналиста 
+ Даже бесплатная версия предоставляет массу возможностей. Например, познакомилась через Pressfeed с журналисткой из журнала «Директор по персоналу». Мария Ханина Эксперт 
+ 5 журналистов за две недели 
+ За две недели я познакомилась с 5 журналистами, изучила возможности 5 изданий. Lada Shcherbakova Пиар и коммуникации 
+ редакторы и публикации 
+ За пару дней с Pressfeed мы успели познакомиться с редакторами ключевых для нас изданий и получить публикации. Ekaterina Ryzhkova Пиар и коммуникации 
+ комментарий стал интервью 
+ Крошечный комментарий на Pressfeed, похоже, превратился в целое интервью. Michael Vinogradov Эксперт 
+ каждый второй берут в работу 
+ Мой каждый второй комментарий берется в работу. Просто материал должен быть уникальным, мне кажется. Кирилл Уютнов Эксперт 
+ ищет темы для комментариев 
+ Открываю Pressfeed, выбираю нужную рубрику и подбираю интересующие темы, на которые даю комментарии. Ярослав Сафронов Эксперт 
+ Previous slide Next slide 
+ Вопросы Что важно знать перед стартом
+ Не нашли ответ на свой вопрос?
+ Напишите нам – ответим, поддержим и поможем разобраться.
+ Зарегистрироваться 
+ Могу ли я пользоваться Pressfeed бесплатно?
+ Зачем покупать платный тариф?
+ Какие издания публикуют запросы на Pressfeed?
+ Я представляю небольшую компанию, буду ли я интересен СМИ?
+ Как понять, есть ли запросы по моей теме?
+ Для чего нужны публикации в СМИ?
+ Мне нужны публикации в СМИ, но у меня нет опыта работы с журналистами. Что делать?
+ Бесплатный старт Найдите запрос журналиста, на который можете ответить уже сегодня
+ Зарегистрируйтесь бесплатно, выберите свою тему и посмотрите, какие СМИ сейчас ищут экспертов. Один хороший комментарий может стать вашей первой публикацией.
+ Начать работу 
+ +7 495 109-35-89 sales@pressfeed.ru 
+ Пользовательское соглашение Политика обработки персональных данных Согласие на обработку персональных данных Согласие на рассылку электронных сообщений Техническая информация
 
 ССЫЛКИ:
-https://max-catalog.com/
-https://max-catalog.com/about/
-https://max-catalog.com/add/
-https://max-catalog.com/bots/
-https://max-catalog.com/channels/
-https://max-catalog.com/channels/blogi/
-https://max-catalog.com/channels/drugoe/
-https://max-catalog.com/channels/novosti-i-smi/
-https://max-catalog.com/channels/obrazovanie/
-https://max-catalog.com/channels/politika/
-https://max-catalog.com/channels/semya-i-deti/
-https://max-catalog.com/chats/
-https://max-catalog.com/contacts/
-https://max-catalog.com/download/
-https://max-catalog.com/download/android/
-https://max-catalog.com/download/ios/
-https://max-catalog.com/download/linux/
-https://max-catalog.com/download/macos/
-https://max-catalog.com/download/windows/
-https://max-catalog.com/favorites/
-https://max-catalog.com/privacy/
-https://max-catalog.com/stickers/
-https://max-catalog.com/terms/
-https://max-catalog.com/top/
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/css/components.css
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/inter-v20-cyrillic_latin-regular.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/unbounded-v12-cyrillic_latin-600.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/js/main.js
-https://max-catalog.com/wp-content/themes/max-catalog-theme/favicon.svg
+/?utm_param=home_new_footer_logo
+/?utm_param=home_new_header_logo
+/_next/static/chunks/00yytufftzxys.js?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/_next/static/chunks/07qb82uaqzkz3.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/_next/static/chunks/15b2168xpvzqs.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/all-queries?utm_param=home_new_hero_all_queries
+/apple-touch-icon.png?v=22
+/blog
+/cases?utm_param=home_new_benefits_roles_card
+/cases?utm_param=home_new_cases_all
+/curator?utm_param=home_product_menu_journey_v1_curator
+/favicon-16x16.png?v=22
+/favicon-32x32.png?v=22
+/favicon.ico?v=22
+/favicon.svg?v=22
+/geo?utm_param=home_product_menu_journey_v1_geo
+/images/pressfeed-logo-white.svg?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/it?utm_param=home_product_menu_journey_v1_it
+/jours?utm_param=home_new_hero_journalists
+/lawyers?utm_param=home_product_menu_journey_v1_lawyers
+/mailing-press-releases?utm_param=home_product_menu_journey_v1_mailing_press_releases
+/plans?utm_param=home_product_menu_journey_v1_plans
+/pr-medical?utm_param=home_product_menu_journey_v1_pr_medical
+/pr-psychologists?utm_param=home_product_menu_journey_v1_pr_psychologists
+/pr-smi?utm_param=home_product_menu_journey_v1_pr_smi
+/publications?utm_param=home_new_benefits_publications_card
+/releases?utm_param=home_new_header_releases
+/s-jours.html?utm_param=home_new_header_journalists
+/s-plans.html?utm_param=home_new_header_tariffs
+/seo?utm_param=home_product_menu_journey_v1_seo
+/signin?utm_param=home_new_header_signin
+/signin?utm_param=home_new_header_signin_mobile
+/signup?utm_param=home_new_benefits_free_card_signup
+/signup?utm_param=home_new_benefits_free_signup
+/signup?utm_param=home_new_cases_signup
+/signup?utm_param=home_new_faq_signup
+/signup?utm_param=home_new_final_signup
+/signup?utm_param=home_new_header_signup
+/signup?utm_param=home_new_hero_find_requests
+/signup?utm_param=home_new_how_it_works_signup
+/signup?utm_param=home_product_menu_journey_v1_free
+/site.webmanifest
+/talent_visa?utm_param=home_product_menu_journey_v1_talent_visa
+/tech-info?utm_param=home_new_footer_technical
+/theme/116?utm_param=home_new_benefits_theme_tech
+/theme/144?utm_param=home_new_benefits_theme_ecology
+/theme/27?utm_param=home_new_benefits_theme_finance
+/theme/28?utm_param=home_new_benefits_theme_hr
+/theme/29?utm_param=home_new_benefits_theme_marketing
+/theme/30?utm_param=home_new_benefits_theme_sport
+/theme/32?utm_param=home_new_benefits_theme_law
+/theme/33?utm_param=home_new_benefits_theme_science
+/theme/36?utm_param=home_new_benefits_theme_real_estate
+/theme/38?utm_param=home_new_benefits_theme_it
+/theme/39?utm_param=home_new_benefits_theme_tourism
+/theme/43?utm_param=home_new_benefits_theme_health
+/theme/48?utm_param=home_new_benefits_theme_show_business
+/theme/49?utm_param=home_new_benefits_theme_education
+/theme/50?utm_param=home_new_benefits_theme_industry
+/theme/53?utm_param=home_new_benefits_theme_business_management
+/theme/55?utm_param=home_new_benefits_theme_psychology
+/theme/63?utm_param=home_new_benefits_theme_trade_market
+/vp?utm_param=home_product_menu_journey_v1_vp
+https://apps.apple.com/ru/app/id1569398270
+https://news.pressfeed.ru/kejs-kak-s-pomoshhyu-piara-v-smi-v-36-raz-uvelichit-chislo-brendovyh-zaprosov/?utm_param=home_new_cases_smartleads
+https://news.pressfeed.ru/kejs-kak-sdelat-press-reliz-instrumentom-prodazh/?utm_param=home_new_cases_neurotechnology
+https://news.pressfeed.ru/kommunikacionnaya-strategiya/?utm_param=home_new_cases_penenza
+https://play.google.com/store/apps/details?id=ru.pressfeed.mobile
+https://pressfeed.ru
+https://pressfeed.ru/curator?utm_param=home_new_benefits_curator_card
+https://pressfeed.ru/query/212133?utm_param=home_new_benefits_query
+https://pressfeed.ru/query/212177?utm_param=home_new_benefits_query
+https://pressfeed.ru/query/212191?utm_param=home_new_benefits_query
+https://pressfeed.ru/query/212207?utm_param=home_new_hero_query
+https://pressfeed.ru/query/212215?utm_param=home_new_hero_query
+https://pressfeed.ru/query/212220?utm_param=home_new_hero_query
+https://pressfeed.ru/query/212226?utm_param=home_new_hero_query
+https://pressfeed.ru/query/212235?utm_param=home_new_benefits_query
+https://pressfeed.ru/query/212237?utm_param=home_new_hero_query
+https://t.me/pressfeed
+https://tenchat.ru/post/397032
+https://tenchat.ru/post/543754
+https://tenchat.ru/post/611230
+https://tenchat.ru/pressfeed_channel
+https://vk.com/interneturok?w=wall-19083451_11051
+https://vk.com/prsfd
+https://vk.com/web_texterra?w=wall-44750488_97971
+https://www.facebook.com/MitsanCons/posts/3904282719654241
+https://www.facebook.com/dafyas/posts/10205927778421404
+https://www.facebook.com/groups/pressuha/permalink/794172687323393/
+https://www.facebook.com/mikevinogradov/posts/10205492849910186
+https://www.facebook.com/prsfd/posts/301489270061262
+https://www.facebook.com/prsfd/posts/798068800403304
+https://zen.yandex.ru/news.pressfeed.ru
+mailto:sales@pressfeed.ru
+tel:+74951093589

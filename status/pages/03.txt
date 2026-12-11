@@ -1,49 +1,31 @@
-URL: https://realty.yandex.ru/journal/writing/
+URL: https://pressfeed.ru/queries
 КОД: 200
 ЗАГОЛОВКИ:
-Transfer-Encoding: chunked
-Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate
-Pragma: no-cache
-Expires: 0
-X-Yandex-Passport-Authorize: 1
-X-XSS-Protection: 0
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=315360000; includeSubDomains; preload
-Set-Cookie: uniqueuid=4f953ef9e365447888f7b67f47dc729f1796968491; Max-Age=315360000; Path=/; Expires=Mon, 08 Dec 2036 05:54:51 GMT; HttpOnly; Secure; SameSite=Lax
-Set-Cookie: lah=; Domain=.passport.yandex.ru; Expires=Thu, 01 Jan 1970 00:00:01 GMT; Secure; HttpOnly; Path=/
-Set-Cookie: _yasc=b3v10Z4k2NCQRngdGy7ExS3Agv9gcd8TdGZC0ecrfyoOBykQQopLtBSxr6cr5LUPTfU=; domain=.yandex.ru; path=/; expires=Mon, 08 Dec 2036 05:54:51 GMT; SameSite=None; Secure
-Set-Cookie: pi=3ysEQXyYp2z15Z2QV5XwitR/pUm9MXT0i/E3hIXonKJqmPlhyrxEf81ignk3WubHp4xfgfRtCsjO6Q9+Ujea/LOR/yo=; Expires=Sun, 10-Dec-2028 05:54:51 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=Uorq/KsNhqQAKUmTJQkg7KRvewSrXs9Ml90RC8DbXSvlge7QXFnqISPy+h6jFMthk3NTQC6eBmq1aDNmtV0WhFMZsZM=; Expires=Sun, 10-Dec-2028 05:54:51 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=3486032181796968491; Expires=Sun, 10-Dec-2028 05:54:51 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=2330532261796968491; Path=/; Domain=.yandex.ru; Expires=Sat, 11 Dec 2027 05:54:51 GMT; Secure; HttpOnly; Partitioned
+Server: nginx/1.30.6
+Date: Fri, 11 Dec 2026 05:57:32 GMT
 Content-Type: text/html; charset=utf-8
-X-Download-Options: noopen
-Date: Fri, 11 Dec 2026 05:54:51 GMT
-Vary: Accept-Encoding
-Vary: Sec-CH-Prefers-Color-Scheme
-Accept-CH: Sec-CH-Prefers-Color-Scheme
-X-DNS-Prefetch-Control: off
-X-Content-Type-Options: nosniff
-Surrogate-Control: no-store
-Content-Security-Policy: default-src 'none';style-src 'self' yastatic.net static.yandexcom.net 'unsafe-inline' 'unsafe-eval' s3.mds.yandex.net s3.mdst.yandex.net;script-src 'self' yastatic.net static.yandexcom.net st.max.ru mc.admetrica.ru mc.yandex.ru mc.yandex.kz mc.admetrica.com mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.kz wss://mc.yandex.com chat.s3.yandex.net api-maps.yandex.ru suggest-maps.yandex.net export.yandex.ru 'unsafe-eval' 'unsafe-inline' 'nonce-640c0deb2b42-4205-bc5f-7d18d7c1a832' https://yastatic.net/s3/frontend/butterfly/latest/butterfly.js;img-src 'self' yastatic.net static.yandexcom.net https://ysa-static.passport.yandex.ru https://ysa-static.passport.yandex.net yandex.st data: mc.admetrica.ru mc.yandex.ru mc.yandex.kz mc.admetrica.com mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.kz wss://mc.yandex.com api-maps.yandex.ru *.captcha.yandex.net s3.mds.yandex.net s3.mdst.yandex.net avatars.mds.yandex.net avatars.mdst.yandex.net avatars.mds.yandexcom.net clck.yandex.ru *.maps.yandex.net yapic.yandex.ru img.yandex.ru static-maps.yandex.ru https://video-tub-ru.yandex.net https://img0-tub-ru.yandex.net https://img1-tub-ru.yandex.net https://img2-tub-ru.yandex.net https://img3-tub-ru.yandex.net yango.com funtechservices.com blob:  mc.webvisor.com mc.webvisor.org https://downloader.disk.yandex.ru;font-src 'self' data: yastatic.net static.yandexcom.net;object-src yastatic.net static.yandexcom.net;media-src *.captcha.yandex.net data: yastatic.net static.yandexcom.net;connect-src mail.yandex.ru 'self' mc.admetrica.ru mc.yandex.ru mc.yandex.kz mc.admetrica.com mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.kz wss://mc.yandex.com *.captcha.yandex.net trust.yandex.ru trust.yandex.com suggest-maps.yandex.net mc.webvisor.com mc.webvisor.org yandex.ru api.passport.yandex.ru *.disk.yandex.net;frame-ancestors 'self';frame-src 'self' yandex.st s4.money.yandex.net https://yandex.ru/chat split.yandex.ru 3ds-gate.yoomoney.ru yastatic.net static.yandexcom.net yandex.ru  sso.passport.yandex.ru sso.ya.ru pass.yandex.ru magic.passport.yandex.ru passport.yandex.ru https://trust.yandex.ru id.yandex.ru blob: mc.admetrica.ru mc.yandex.ru mc.yandex.kz mc.admetrica.com mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.kz wss://mc.yandex.com https://yandex.ru/forms https://forms.yandex.ru/;child-src 'self' yandex.st yandex.ru  passport.yandex.ru pass.yandex.ru https://trust.yandex.ru blob: mc.yandex.ru;report-uri https://csp.yandex.net/csp?from=passport&project=passport&yandex_login=&yandexuid=3486032181796968491;manifest-src 'self' yastatic.net static.yandexcom.net;base-uri 'self';script-src-attr 'none';upgrade-insecure-requests
-Referrer-Policy: origin
-Connection: Close
+Content-Length: 29410
+Connection: close
+Content-Security-Policy-Report-Only: script-src 'self' 'unsafe-inline' 'unsafe-eval' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net https://smartcaptcha.yandexcloud.net https://*.jivo.ru https://*.jivosite.com; connect-src 'self' https://*.pressfeed.ru wss://*.pressfeed.ru https://mc.yandex.ru https://mc.yandex.com https://*.yandexcloud.net https://*.jivo.ru wss://*.jivo.ru https://*.jivosite.com wss://*.jivosite.com; object-src 'none'; base-uri 'self'; report-uri /api/csp-report
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-nextjs-cache: HIT
+x-nextjs-prerender: 1
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+X-Powered-By: Next.js
+Cache-Control: s-maxage=31536000
+ETag: "zkba89wi9xlu1"
 
-Авторизация 
- Войдите с ID
- Почта 
- Телефон 
- Далее По лицу или отпечатку QR-код Создать ID 
- Яндекс ID — ключ для всех сервисов Узнать больше
+Мои запросы | Pressfeed
 
 ССЫЛКИ:
-//yastatic.net
-//yastatic.net/s3/passport-static/pwl-yandex/_/41d42fc3a28a1eb99662.js
-//yastatic.net/s3/passport-static/pwl-yandex/_/44b4a3d68d2c98b9518b.js
-//yastatic.net/s3/passport-static/pwl-yandex/_/52183c2b794e54e7a39c.js
-//yastatic.net/s3/passport-static/pwl-yandex/_/a15a851e9c93b93311a0.js
-/favicon.ico
-422309_d48ac2a3d62f.css
-911068_f18cc313d56c.css
-c13n_yandex.css
-https://id.yandex.ru/about
+/
+/_next/static/chunks/00yytufftzxys.js?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/_next/static/chunks/07qb82uaqzkz3.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/_next/static/chunks/15b2168xpvzqs.css?dpl=69aa90da67bb8a4d29e3734c1780473b9513ae9f
+/apple-touch-icon.png?v=22
+/favicon-16x16.png?v=22
+/favicon-32x32.png?v=22
+/favicon.ico?v=22
+/favicon.svg?v=22
+/site.webmanifest
