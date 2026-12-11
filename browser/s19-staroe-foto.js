@@ -64,6 +64,22 @@ const descOf = d => (d.querySelector('textarea[name=description]') || {}).value 
 (async () => {
   try {
     L('=== старое', ID, '===');
+    // кадры берём из пяти объявлений, срок которых кончился 11.12: если какое-то ещё активно — не трогаем (риск «дублей»)
+    const FIVE = ['8402676722', '8530976650', '8546190071', '8523521242', '8495178294'];
+    {
+      let pf = document.getElementById('nd_fr'); if (pf) pf.remove();
+      pf = document.createElement('iframe'); pf.id = 'nd_fr';
+      pf.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups allow-modals');
+      pf.style.cssText = 'position:fixed;left:0;top:0;width:1366px;height:2400px;z-index:-1;background:#fff;border:0;opacity:0.01';
+      pf.src = '/profile'; document.body.appendChild(pf);
+      await until(() => pf.contentDocument && pf.contentDocument.querySelector('[data-marker^="item-snippet/"]'), 30000);
+      await sleep(4000);
+      const pd = pf.contentDocument;
+      const live = FIVE.filter(x => /Осталось|Остался/.test(((pd && pd.querySelector('[data-marker="item-snippet/' + x + '"]')) || {}).innerText || ''));
+      L('кабинет: старое', pd && pd.querySelector('[data-marker="item-snippet/' + ID + '"]') ? 'в списке' : 'НЕ ВИДНО', '| из пяти ещё активны:', live.length);
+      pf.remove();
+      if (live.length) { L('СТОП: пять новых ещё активны (' + live.join(', ') + ') — фото не трогаю'); return L('ВСЁ'); }
+    }
     const fr = await frame('/items/edit/' + ID);
     if (!fr) return L('ВСЁ');
     const d = fr.contentDocument, w = fr.contentWindow;
