@@ -470,6 +470,45 @@ elif N in ('58',):   # «движение»: яркий зимний день, �
     items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.84, bottom=1.05, h=.90, dx=.03, dy=.03, minh=.88, rot=-3, ff=.5),
              dict(name='Филя', im=spr('Филя', 'right_flake_0_9'), cx=.13, bottom=.80, h=.46, dx=.04, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Филя', 'Топа']; SPX = (FX, FY); rim = (255, 220, 170); rk = .5; snow = True
+elif N in ('59', '59b'):   # «один крупно»: яркий зимний день, сверху край снежной крыши, с него огромные сосульки острием вниз, на кончиках капельки; Филя крупно справа смеётся, Рон слева маленький показывает вверх
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 59', ['ПОЧЕМУ СОСУЛЬКИ', 'РАСТУТ ВНИЗ?!'], float(os.environ.get('V6_MW', .56)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.40, 1.25), sky=False, sun=None, blur=2.6)
+    sky(cv, [(22, 76, 200), (46, 120, 234), (104, 172, 250), (186, 220, 255)], h0=.60, a0=250)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — голубой, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(96, 140, 228, int(95 * t)))
+    cv.alpha_composite(L)
+    obj = A.layer(); d = ImageDraw.Draw(obj)
+    E0, E1 = .205, .245   # нижний край крыши слева и справа (доля высоты)
+    eave = lambda x: E0 + (E1 - E0) * x
+    sh = A.layer(); ImageDraw.Draw(sh).polygon([(0, BH * (eave(0) - .02)), (BW, BH * (eave(1) - .02)), (BW, BH * (eave(1) + .03)), (0, BH * (eave(0) + .03))], fill=(20, 40, 90, 120)); obj.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10 * S)))
+    d.polygon([(0, BH * (eave(0) - .11)), (BW, BH * (eave(1) - .11)), (BW, BH * eave(1)), (0, BH * eave(0))], fill=(150, 70, 50, 255))   # доска карниза
+    d.polygon([(0, BH * (eave(0) - .17)), (BW, BH * (eave(1) - .17)), (BW, BH * (eave(1) - .07)), (0, BH * (eave(0) - .07))], fill=(250, 252, 255, 255))   # снег на крыше
+    for i in range(14):   # снежный край волнами
+        x = (i + .5) / 14; y = eave(x) - .07; r = BH * .028; d.ellipse([BW * x - r * 1.6, BH * y - r, BW * x + r * 1.6, BH * y + r], fill=(250, 252, 255, 255))
+    rnd = random.Random(59)
+    def icicle(x, ln, w):
+        y0 = eave(x) - .005; X, Y0, Ln, Wd = BW * x, BH * y0, BH * ln, BW * w
+        pts = [(X - Wd, Y0), (X + Wd, Y0)]; n = 6
+        for k in range(1, n + 1):   # правый край вниз с наплывами
+            t = k / n; pts.append((X + Wd * (1 - t) ** .9 * (1 + .12 * math.sin(t * 13 + x * 9)), Y0 + Ln * t))
+        for k in range(n, 0, -1):
+            t = k / n; pts.append((X - Wd * (1 - t) ** .9 * (1 + .12 * math.sin(t * 11 + x * 7)), Y0 + Ln * t))
+        out_ = A.layer(); ImageDraw.Draw(out_).polygon(pts, fill=(30, 90, 190, 255)); obj.alpha_composite(out_.filter(ImageFilter.MaxFilter(7)))
+        m = Image.new('L', (BW, BH), 0); ImageDraw.Draw(m).polygon(pts, fill=255)
+        g2 = Image.new('RGBA', (BW, BH)); gd = ImageDraw.Draw(g2)
+        for k in range(30): t = k / 29; c = (int(120 + 120 * t), int(196 + 52 * t), 255, 255); gd.rectangle([X - Wd * (1 - .9 * t) - 2, 0, X + Wd * (1 - .9 * t) + 2, BH], fill=c) if False else None
+        gd.rectangle([0, 0, BW, BH], fill=(150, 214, 255, 255)); gd.rectangle([X - Wd * .15, 0, X + Wd * .9, BH], fill=(110, 186, 246, 255))
+        g2.putalpha(m); obj.alpha_composite(g2)
+        hl = A.layer(); ImageDraw.Draw(hl).line([(X - Wd * .5, Y0 + Ln * .06), (X - Wd * .12, Y0 + Ln * .72)], fill=(255, 255, 255, 235), width=int(max(3, Wd * .22)))
+        obj.alpha_composite(hl.filter(ImageFilter.GaussianBlur(1.2 * S)))
+        dy = Y0 + Ln + BH * .022; r = BH * .018   # капелька на кончике
+        dr = A.layer(); dd = ImageDraw.Draw(dr); dd.polygon([(X, dy - r * 2.0), (X - r * .9, dy - r * .1), (X + r * .9, dy - r * .1)], fill=(60, 150, 240, 255)); dd.ellipse([X - r, dy - r, X + r, dy + r], fill=(60, 150, 240, 255)); dd.ellipse([X - r * .45, dy - r * .6, X - r * .05, dy - r * .2], fill=(255, 255, 255, 240))
+        obj.alpha_composite(dr)
+    for (x, ln, w) in ((.35, .22, .026), (.43, .31, .032), (.515, .37, .038), (.60, .28, .030), (.68, .33, .034), (.76, .19, .024), (.27, .14, .020), (.19, .09, .016)): icicle(x, ln, w)
+    glow(cv, .52, .40, .16, col=(200, 236, 255), a=120)
+    items = [dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.86, bottom=1.08, h=1.0, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.12, bottom=.95, h=.50, dx=.04, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Рон', 'Филя']; SPX = (.52, .74); rim = (255, 220, 170); rk = .5; snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
