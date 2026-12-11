@@ -1,5 +1,5 @@
-URL: https://max-catalog.com/?s=Наш+декор
-КОД: ошибка: 'ascii' codec can't encode characters in position 8-10: ordinal not in range(128)
+URL: https://creative.spb-brand.ru/
+КОД: ошибка: <urlopen error [Errno 101] Network is unreachable>
 ЗАГОЛОВКИ:
 
 
