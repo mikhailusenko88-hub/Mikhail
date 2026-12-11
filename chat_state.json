@@ -12,7 +12,8 @@
   "en_dad_review",
   "en_wife_card",
   "en_mom_lol",
-  "en_casserole"
+  "en_casserole",
+  "en_snow_day"
  ],
  "history": [
   {
@@ -105,6 +106,13 @@
    "key": "en_casserole",
    "link": "https://youtube.com/shorts/F83hBqMRIKA",
    "at": "2026-12-11 13:56"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 3,
+   "key": "en_snow_day",
+   "link": "https://youtube.com/shorts/Bk0kKmevgrU",
+   "at": "2026-12-12 00:21"
   }
  ]
 }
