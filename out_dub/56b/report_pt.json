@@ -16,25 +16,23 @@
  "dur": 501.35,
  "lines": 128,
  "done": 128,
- "clear_avg": 84.5,
+ "clear_avg": 87.7,
  "low": [
   4,
   6,
   12,
   23,
+  27,
   28,
-  31,
   38,
   39,
-  52,
-  55,
   56,
   57,
+  72,
   73,
   78,
+  82,
   83,
-  89,
-  92,
   97,
   103,
   105,
@@ -44,26 +42,21 @@
   127,
   131,
   132,
-  135,
   136,
   139,
   140,
   142,
-  143,
   144,
   145,
-  146,
   148,
-  149,
-  160,
   165
  ],
  "stretched": [],
  "over": [],
- "minutes": 140.4,
+ "minutes": 95.2,
  "syl_ru": 4.7,
  "syl": 5.1,
- "len_ratio": 0.92,
+ "len_ratio": 0.94,
  "fast": [
   146,
   148
@@ -76,18 +69,19 @@
    "ru": "Ой! Упал, а колокольчик всё равно звенит! Дзынь-дзынь!",
    "text": "Ai! Caí, mas o sininho continua tocando! Blim-blim!",
    "src": "kokoro:pf_dora",
-   "heard": "Ai, cai, mas o sininho continua tocando blin-blin.",
+   "heard": "Ai, cai, mas o Sininho continua tocando bling bling.",
    "clear": 77.8,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.18,
+   "sec": 3.19,
    "window": 3.69,
    "ru_sec": 3.47,
    "syl_ru": 4.3,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739345444"
   },
   {
    "i": 5,
@@ -96,23 +90,24 @@
    "ru": "Он сам звенит! Как живой!",
    "text": "Ele toca! Tá vivo!",
    "takes": [
-    3.88,
-    3.66
+    3.97,
+    3.71
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.88,
-   "heard": "Ele te toca, tá vivo!",
+   "mos": 3.97,
+   "heard": "Ele toca, tá vivo!",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.73,
+   "sec": 1.64,
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 3.3,
-   "syl": 4.0
+   "syl": 4.3,
+   "pick": "r48739345444"
   },
   {
    "i": 6,
@@ -128,11 +123,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.15,
+   "sec": 2.16,
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 7,
@@ -141,24 +137,25 @@
    "ru": "А вы как думаете, ребята? Почему?",
    "text": "O que vocês acham? Por quê?",
    "takes": [
-    2.49,
-    2.2
+    2.63,
+    2.65
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 2.49,
-   "heard": "O que vocês acham por que?",
+   "mos": 2.65,
+   "heard": "O que vocês acham por quê?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.14,
+   "sec": 2.29,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.7
+   "syl": 3.5,
+   "pick": "r48739345444"
   },
   {
    "i": 8,
@@ -167,18 +164,19 @@
    "ru": "Я знаю! Внутри живёт маленькая птичка! Она поёт: динь-динь!",
    "text": "Já sei! Lá dentro mora um passarinho! Ele canta: dim-dim!",
    "src": "kokoro:pf_dora",
-   "heard": "Já sei, lá dentro mora um passarinho, ele canta dindin.",
+   "heard": "Já sei, lá dentro mora um passarinho, ele canta Jinjin.",
    "clear": 81.8,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.25,
+   "sec": 3.76,
    "window": 4.97,
    "ru_sec": 4.75,
    "syl_ru": 3.4,
-   "syl": 5.5
+   "syl": 4.8,
+   "pick": "r48739363991"
   },
   {
    "i": 9,
@@ -186,8 +184,12 @@
    "t": 21.073,
    "ru": "А может, колокольчик волшебный? Новогодний!",
    "text": "Ou o sininho é mágico? De Ano Novo!",
+   "takes": [
+    3.76,
+    3.84
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.05,
+   "mos": 3.84,
    "heard": "ou o sininho é mágico de ano novo.",
    "clear": 100.0,
    "extra": 0,
@@ -195,11 +197,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.25,
+   "sec": 2.26,
    "window": 3.58,
    "ru_sec": 3.37,
    "syl_ru": 4.2,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r48739345444"
   },
   {
    "i": 10,
@@ -208,23 +211,24 @@
    "ru": "А может, внутри что-то стучит? Я слышу: тук-тук, дзынь!",
    "text": "Ou tem algo batendo lá dentro? Eu ouço: toc-toc, blim!",
    "takes": [
-    3.32,
-    3.41
+    3.1,
+    3.27
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.41,
-   "heard": "Ou tem algo batendo lá dentro? Eu ouço Toc Toc Blaine.",
+   "mos": 3.27,
+   "heard": "Ou tem algo batendo lá dentro, eu ouço Toc Toc Plane.",
    "clear": 90.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.79,
+   "sec": 3.59,
    "window": 4.8,
    "ru_sec": 4.58,
    "syl_ru": 3.3,
-   "syl": 4.2
+   "syl": 4.5,
+   "pick": "r48739345444"
   },
   {
    "i": 11,
@@ -233,23 +237,24 @@
    "ru": "Три догадки! Проверим каждую. Сначала Рона. Есть ли внутри птичка? Заглянем в колокольчик!",
    "text": "Três palpites! Primeiro, o do Ron. Tem um passarinho lá dentro? Vamos olhar no sininho!",
    "takes": [
-    2.32,
-    2.44
+    2.38,
+    2.18
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.44,
-   "heard": "Três palpites, primeiro do Home, tem um passarinho lá dentro. Vamos olhar no sininho.",
-   "clear": 86.7,
-   "extra": 1,
+   "mos": 2.38,
+   "heard": "Três palpites, primeiro do Ron, tem um passarinho lá dentro. Vamos olhar no sininho.",
+   "clear": 93.3,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.81,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.08,
+   "sec": 4.75,
    "window": 5.58,
    "ru_sec": 5.36,
    "syl_ru": 5.0,
-   "syl": 5.3
+   "syl": 5.7,
+   "pick": "r48739363991"
   },
   {
    "i": 12,
@@ -262,14 +267,15 @@
    "clear": 60.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.04,
+   "sec": 1.77,
    "window": 2.39,
    "ru_sec": 2.17,
    "syl_ru": 3.7,
-   "syl": 4.4
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 13,
@@ -277,24 +283,21 @@
    "t": 37.752,
    "ru": "Птички нет! Внутри качается маленький язычок!",
    "text": "Não tem pássaro! Lá dentro balança um badalinho!",
-   "takes": [
-    4.09,
-    4.05
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.09,
-   "heard": "Não tem pássaro, lá dentro balança um badalhinho.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 4.2,
+   "heard": "Não tem pássaro, lá dentro balança um badalinho.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.92,
+   "sec": 3.08,
    "window": 3.48,
    "ru_sec": 3.26,
    "syl_ru": 4.3,
-   "syl": 5.5
+   "syl": 5.2,
+   "pick": "r48739363991"
   },
   {
    "i": 14,
@@ -302,24 +305,21 @@
    "t": 41.311,
    "ru": "Да, это язычок. Когда колокольчик качается, язычок стучит по стенкам.",
    "text": "Sim, é o badalo. Quando o sininho balança, o badalo bate nas paredes.",
-   "takes": [
-    2.49,
-    2.31
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.49,
-   "heard": "Sim, é o badalo. Quando o similho balança, o badalo bate nas paredes.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 2.22,
+   "heard": "Sim, é o badalo. Quando o sininho balança, o badalo bate nas paredes.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
-   "tempo": 1.06,
+   "speed": 0.88,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.55,
+   "sec": 4.28,
    "window": 4.55,
    "ru_sec": 4.33,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.8,
+   "pick": "r48739345444"
   },
   {
    "i": 16,
@@ -327,24 +327,21 @@
    "t": 46.849,
    "ru": "Эх! А я хотел подружиться с птичкой!",
    "text": "Ah! Queria um amigo passarinho!",
-   "takes": [
-    4.01,
-    3.33
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.01,
+   "mos": 3.73,
    "heard": "Ah, queria um amigo passarinho.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.01,
+   "sec": 1.97,
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 4.4,
-   "syl": 5.5
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 22,
@@ -353,12 +350,12 @@
    "ru": "Значит, внутри правда что-то стучит! Я угадал?",
    "text": "Então tem mesmo algo batendo! Eu acertei?",
    "takes": [
-    3.66,
-    4.04
+    3.9,
+    3.31
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.04,
+   "mos": 3.9,
    "heard": "Então tem mesmo algo batendo, eu acertei.",
    "clear": 100.0,
    "extra": 0,
@@ -366,11 +363,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.64,
+   "sec": 2.57,
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 4.8,
-   "syl": 5.3
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 23,
@@ -379,18 +377,19 @@
    "ru": "Почти угадал, Филя! Но это ещё не всё. Пойдёмте домой, там проверим.",
    "text": "Quase acertou, Filya! Mas não é só isso. Vamos pra casa testar.",
    "src": "kokoro:pf_dora",
-   "heard": "quase acertou filha, mas não é só isso, vamos para casa testar.",
+   "heard": "Quase acertou filha, mas não é só isso. Vamos para casa testar.",
    "clear": 83.3,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.9,
+   "sec": 3.92,
    "window": 4.48,
    "ru_sec": 4.26,
    "syl_ru": 5.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 24,
@@ -399,11 +398,11 @@
    "ru": "Колокольчик такой маленький, а звенит на весь двор!",
    "text": "Sininho tão pequeno, e toca no quintal todo!",
    "takes": [
-    3.91,
-    3.88
+    3.85,
+    3.34
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.91,
+   "mos": 3.85,
    "heard": "Zininho tão pequeno e toca no quintal todo.",
    "clear": 87.5,
    "extra": 1,
@@ -411,11 +410,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.52,
+   "sec": 2.51,
    "window": 7.49,
    "ru_sec": 2.87,
    "syl_ru": 5.2,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48739345444"
   },
   {
    "i": 25,
@@ -424,23 +424,24 @@
    "ru": "Теперь догадка Топы. Колокольчик волшебный? Давайте проверим на чашке.",
    "text": "O palpite do Topa: o sininho é mágico? Vamos testar numa xícara.",
    "takes": [
-    2.47,
+    2.33,
     2.34
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.47,
-   "heard": "O palpite do topa, o sininho é mágico, vamos testar uma xícara.",
-   "clear": 91.7,
-   "extra": 1,
+   "mos": 2.34,
+   "heard": "O palpite do topa, o sininho é mágico, vamos testar numa xícara.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.09,
+   "sec": 4.49,
    "window": 4.85,
    "ru_sec": 4.03,
    "syl_ru": 5.7,
-   "syl": 5.9
+   "syl": 5.3,
+   "pick": "r48739363991"
   },
   {
    "i": 26,
@@ -449,11 +450,11 @@
    "ru": "Это обычная чашка. Совсем не волшебная. Стукну по ней ложкой. Слушайте!",
    "text": "É uma xícara comum. Nada mágica. Vou bater com a colher. Escutem!",
    "takes": [
-    2.66,
-    2.85
+    2.96,
+    2.71
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.85,
+   "mos": 2.96,
    "heard": "É uma xícara comum, nada mágica. Vou bater com a colher, escutem.",
    "clear": 100.0,
    "extra": 0,
@@ -461,11 +462,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.52,
+   "sec": 4.51,
    "window": 4.86,
    "ru_sec": 4.64,
    "syl_ru": 4.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739363991"
   },
   {
    "i": 27,
@@ -474,19 +476,19 @@
    "ru": "Дзынь! Чашка тоже звенит! Как колокольчик!",
    "text": "Blim! A xícara toca que nem sininho!",
    "src": "kokoro:pm_alex",
-   "mos": 4.39,
-   "heard": "Bling, a xícara toca que nem sininho.",
-   "clear": 85.7,
-   "extra": 1,
+   "heard": "Bling a xícara toca que nem esse ninho.",
+   "clear": 71.4,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.52,
    "window": 2.98,
    "ru_sec": 2.77,
    "syl_ru": 4.3,
-   "syl": 4.7
+   "syl": 4.8,
+   "pick": "r48739345444"
   },
   {
    "i": 28,
@@ -495,18 +497,19 @@
    "ru": "Вот! Обычная чашка звенит. Значит, дело не в волшебстве.",
    "text": "Viu? Uma xícara comum toca. Então não é mágica.",
    "src": "kokoro:pf_dora",
-   "heard": "Viu uma xícara com um toque, então não é mágica.",
-   "clear": 77.8,
-   "extra": 3,
+   "heard": "Viu uma xícara como um toca, então não é mágica.",
+   "clear": 88.9,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.12,
+   "sec": 3.35,
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 4.8,
-   "syl": 5.4
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 29,
@@ -516,7 +519,7 @@
    "text": "E se a gente puser água na xícara? Vai tocar igual?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.06,
+   "mos": 4.28,
    "heard": "E se a gente puser água na xícara, vai tocar igual.",
    "clear": 100.0,
    "extra": 0,
@@ -524,11 +527,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 3.24,
    "window": 3.56,
    "ru_sec": 3.34,
    "syl_ru": 5.1,
-   "syl": 5.8
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 30,
@@ -541,14 +545,15 @@
    "clear": 80.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.54,
+   "sec": 2.42,
    "window": 3.98,
    "ru_sec": 1.76,
    "syl_ru": 5.1,
-   "syl": 3.5
+   "syl": 3.7,
+   "pick": "r48739345444"
   },
   {
    "i": 31,
@@ -557,18 +562,19 @@
    "ru": "Звук стал ниже! Дзынь стал как дон-н!",
    "text": "Som mais grave! Blim virou dom!",
    "src": "kokoro:pf_dora",
-   "heard": "São mais grave, Plin virou dom.",
-   "clear": 66.7,
-   "extra": 2,
+   "heard": "Som mais grave, Plin virou dom.",
+   "clear": 83.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.15,
+   "sec": 2.14,
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 3.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48739363991"
   },
   {
    "i": 32,
@@ -577,23 +583,24 @@
    "ru": "Вода мешает чашке дрожать быстро. Поэтому звук ниже.",
    "text": "A água atrapalha o tremor. Por isso o som é mais grave.",
    "takes": [
-    2.13,
-    2.47
+    2.28,
+    2.4
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.47,
-   "heard": "A água atrapalha o tremor, por isso o som é mais grave.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 2.4,
+   "heard": "A água atrapalha o tremor, por isso o som é mais gravei.",
+   "clear": 91.7,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.2,
+   "sec": 3.19,
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 5.2,
-   "syl": 5.9
+   "syl": 6.0,
+   "pick": "r48739345444"
   },
   {
    "i": 33,
@@ -602,12 +609,12 @@
    "ru": "А можно сыграть на чашках песенку?",
    "text": "Dá pra tocar música nas xícaras?",
    "takes": [
-    3.2,
-    3.87
+    3.49,
+    3.46
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.87,
+   "mos": 3.49,
    "heard": "Dá pra tocar música nas xícaras.",
    "clear": 100.0,
    "extra": 0,
@@ -619,7 +626,8 @@
    "window": 2.49,
    "ru_sec": 2.27,
    "syl_ru": 4.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739363991"
   },
   {
    "i": 34,
@@ -628,23 +636,24 @@
    "ru": "Можно! Нальём в каждую чашку разную воду. Звуки будут разные: высокий, пониже и низкий.",
    "text": "Dá! Vamos pôr água diferente em cada xícara. Os sons vão ser diferentes: alto, mais baixo e baixo.",
    "takes": [
-    2.11,
-    2.15
+    2.27,
+    1.93
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.15,
-   "heard": "Dá vãos por água diferente em cada xícara. Os sons vão ser diferentes alto mais baixo e baixo.",
+   "mos": 2.27,
+   "heard": "Dá avãos por água diferente em cada xícara, os sons vão ser diferentes alto mais baixo e baixo.",
    "clear": 94.4,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.969,
+   "speed": 0.97,
    "tempo": 1.03,
-   "over": 0.0,
-   "sec": 5.57,
+   "over": 0.01,
+   "sec": 5.59,
    "window": 5.57,
    "ru_sec": 5.35,
    "syl_ru": 5.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48739345444"
   },
   {
    "i": 35,
@@ -653,11 +662,11 @@
    "ru": "Ну ладно. Колокольчик не волшебный. Но всё равно красивый!",
    "text": "Tá bom. O sininho não é mágico. Mas é lindo!",
    "takes": [
-    3.91,
-    3.84
+    3.79,
+    3.99
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.91,
+   "mos": 3.99,
    "heard": "Tá bom, o sininho não é mágico, mas é lindo.",
    "clear": 100.0,
    "extra": 0,
@@ -665,11 +674,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.7,
+   "sec": 2.71,
    "window": 6.31,
    "ru_sec": 5.59,
    "syl_ru": 3.2,
-   "syl": 5.6
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 36,
@@ -685,11 +695,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.32,
+   "sec": 3.33,
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48739345444"
   },
   {
    "i": 37,
@@ -698,23 +709,24 @@
    "ru": "Когда стучишь, чашка начинает дрожать. Быстро-быстро. Так быстро, что глазами не ви́дно.",
    "text": "Quando bate, a xícara começa a tremer. Bem rápido. Tão rápido que nem dá pra ver.",
    "takes": [
-    2.08,
-    2.53
+    2.48,
+    2.22
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.53,
-   "heard": "Quando bate, a xícara começa a tremer bem rápido, tão rápido que nem dá pra ver.",
+   "mos": 2.48,
+   "heard": "Quando bate, a xícara começa a tremer, bem rápido, tão rápido que nem dá pra ver.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.0,
+   "sec": 4.87,
    "window": 5.51,
    "ru_sec": 5.29,
    "syl_ru": 4.7,
-   "syl": 5.4
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 38,
@@ -723,18 +735,19 @@
    "ru": "А дрожит чашка — дрожит и воздух вокруг. И этот дрожащий воздух прилетает к нам в уши. Мы слышим звук!",
    "text": "Se a xícara treme, o ar em volta treme também. E esse ar chega nos ouvidos. Ouvimos o som!",
    "src": "kokoro:pf_dora",
-   "heard": "Se a xícara treme, o ar envolve a treme também. E esse ar chega nos ouvidos. Ouvimos o som.",
-   "clear": 89.5,
-   "extra": 2,
+   "heard": "Se a xícara treme, o ar envolta treme também. E se a ar chega nos ouvidos, ouvimos o som.",
+   "clear": 84.2,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.8,
-   "tempo": 1.04,
-   "over": 0.01,
-   "sec": 6.19,
+   "speed": 0.81,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 5.96,
    "window": 6.18,
    "ru_sec": 5.96,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.2,
+   "pick": "r48739363991"
   },
   {
    "i": 39,
@@ -750,11 +763,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.07,
+   "sec": 2.08,
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 4.2,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 46,
@@ -762,12 +776,8 @@
    "t": 133.482,
    "ru": "Я не дрожу! Я пушистый!",
    "text": "Eu não tremo! Sou fofinho!",
-   "takes": [
-    3.96,
-    3.98
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 3.98,
+   "mos": 4.07,
    "heard": "Eu não tremo, sou fofinho.",
    "clear": 100.0,
    "extra": 0,
@@ -775,11 +785,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.69,
+   "sec": 1.67,
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 4.9,
-   "syl": 4.7
+   "syl": 4.8,
+   "pick": "r48739345444"
   },
   {
    "i": 47,
@@ -788,24 +799,25 @@
    "ru": "А можно я позвоню в колокольчик?",
    "text": "Posso tocar o sininho?",
    "takes": [
-    3.7,
-    3.74
+    3.43,
+    3.62
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.74,
-   "heard": "Posso tocar o sininho?",
+   "mos": 3.62,
+   "heard": "Posso tocar o sininho.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.7,
-   "speed": 0.9,
+   "shift": 1.7,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.87,
+   "sec": 1.65,
    "window": 5.06,
    "ru_sec": 2.04,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 48,
@@ -814,11 +826,11 @@
    "ru": "Теперь, Топа, возьми колокольчик лапой. Крепко-крепко. И позвони ещё раз.",
    "text": "Agora, Topa, pega o sininho com a pata. Bem firme. E toca de novo.",
    "takes": [
-    2.6,
-    2.73
+    2.43,
+    2.53
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.73,
+   "mos": 2.53,
    "heard": "Agora a topa pega o sininho com a pata. Bem firme e toca de novo.",
    "clear": 100.0,
    "extra": 1,
@@ -826,11 +838,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.75,
+   "sec": 4.74,
    "window": 6.68,
    "ru_sec": 4.46,
    "syl_ru": 5.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 49,
@@ -838,13 +851,9 @@
    "t": 147.326,
    "ru": "Держу крепко. и тихо! Звон пропал!",
    "text": "Seguro... e silêncio! Sumiu o som!",
-   "takes": [
-    4.03,
-    4.12
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
-   "heard": "seguro e silêncio sumiu o som.",
+   "mos": 4.15,
+   "heard": "Seguro e silêncio sumiu o som.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -855,7 +864,8 @@
    "window": 3.38,
    "ru_sec": 3.16,
    "syl_ru": 3.2,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 50,
@@ -864,23 +874,24 @@
    "ru": "Вот! Твоя лапа не даёт колокольчику дрожать. Нет дрожи — нет звука!",
    "text": "Viu? A sua pata não deixa o sininho tremer. Sem tremor, sem som!",
    "takes": [
-    2.24,
-    2.6
+    2.36,
+    2.31
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.6,
-   "heard": "Viu a sua pata não deixa o sininho tremer sem tremor, sem som?",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 2.36,
+   "heard": "Viu a sua pata não deixa o sininho tremer sem tremer, sem som?",
+   "clear": 92.3,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.81,
-   "tempo": 1.05,
-   "over": 0.01,
-   "sec": 4.09,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.04,
    "window": 4.08,
    "ru_sec": 3.86,
    "syl_ru": 4.9,
-   "syl": 4.6
+   "syl": 4.7,
+   "pick": "r48739345444"
   },
   {
    "i": 51,
@@ -888,24 +899,21 @@
    "t": 154.953,
    "ru": "Значит, звук — это дрожь! Колокольчик дрожит и звенит!",
    "text": "Então som é tremor! O sininho treme e toca!",
-   "takes": [
-    3.94,
-    4.06
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.06,
-   "heard": "Então, som é tremor, o sininho treme e toca.",
-   "clear": 100.0,
+   "mos": 4.03,
+   "heard": "Então, som é tremor, o sininho treme toca.",
+   "clear": 88.9,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.91,
+   "sec": 2.8,
    "window": 3.55,
    "ru_sec": 3.33,
    "syl_ru": 4.5,
-   "syl": 5.2
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 52,
@@ -914,18 +922,20 @@
    "ru": "Да, Барсик! Язычок стучит, стенки дрожат, воздух дрожит — и мы слышим дзынь!",
    "text": "Isso! O badalo bate, as paredes tremem, o ar treme, e ouvimos blim!",
    "src": "kokoro:pf_dora",
-   "heard": "Isso, o Badalu bate, as paredes tremem, o ar treme e ouvimos bling.",
-   "clear": 84.6,
-   "extra": 2,
+   "mos": 2.2,
+   "heard": "Isso, o Badalo bate, as paredes tremem, o ar treme e ouvimos Duim.",
+   "clear": 92.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.84,
+   "sec": 4.83,
    "window": 8.63,
    "ru_sec": 4.51,
    "syl_ru": 4.7,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739363991"
   },
   {
    "i": 53,
@@ -934,23 +944,24 @@
    "ru": "Бум-бум! Барабан тоже звенит! Только громко!",
    "text": "Bum-bum! O tambor também toca! Só que alto!",
    "takes": [
-    4.04,
-    4.0
+    4.01,
+    4.13
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.04,
-   "heard": "Bum bum, o tambor também toque, só que alto.",
-   "clear": 88.9,
+   "mos": 4.13,
+   "heard": "Bum bum, o tambor também toca, só que é alto.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.56,
+   "sec": 2.88,
    "window": 2.98,
    "ru_sec": 2.76,
    "syl_ru": 4.7,
-   "syl": 5.1
+   "syl": 4.5,
+   "pick": "r48739345444"
   },
   {
    "i": 54,
@@ -958,19 +969,25 @@
    "t": 170.351,
    "ru": "Барабан тоже дрожит, Топа. Положи лапу на барабан — и звук стихнет.",
    "text": "O tambor também treme, Topa. Põe a pata nele, e o som para.",
+   "takes": [
+    2.12,
+    2.22
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Putambur também treme topa. Põe a pata nele e o som para.",
-   "clear": 84.6,
-   "extra": 1,
+   "mos": 2.22,
+   "heard": "O tambor também treme topa. Põe a pata nele e o som para.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.07,
+   "sec": 4.06,
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 5.4,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739363991"
   },
   {
    "i": 55,
@@ -979,18 +996,20 @@
    "ru": "Положил. и тихо! Как с колокольчиком!",
    "text": "Pus... e silêncio! Que nem com o sininho!",
    "src": "kokoro:pm_alex",
-   "heard": "Pôs e silêncio que nem com o seu filho.",
-   "clear": 75.0,
-   "extra": 3,
+   "mos": 4.17,
+   "heard": "pôs e silêncio que nem com o sininho.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.26,
+   "sec": 2.44,
    "window": 3.8,
    "ru_sec": 3.08,
    "syl_ru": 3.9,
-   "syl": 5.3
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 56,
@@ -999,18 +1018,19 @@
    "ru": "А теперь загадка! Не птица, а поёт. Не жук, а звенит. Маленький, с язычком. Что это?",
    "text": "Adivinha! Não é ave e canta, não é bicho e toca, tem badalo. O que é?",
    "src": "kokoro:pf_dora",
-   "heard": "A divinha não é ave e canta, não é bicho e toca, tem badalo. O que é essa?",
+   "heard": "A divinha não é ave e canta, não é bicho e toca, tem badalo. O que é?",
    "clear": 93.8,
-   "extra": 3,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.34,
+   "sec": 4.35,
    "window": 7.78,
    "ru_sec": 7.56,
    "syl_ru": 3.3,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r48739363991"
   },
   {
    "i": 57,
@@ -1020,18 +1040,19 @@
    "text": "Um sininho?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Um seninho!",
+   "heard": "Um serenho.",
    "clear": 50.0,
    "extra": 1,
-   "shift": 0.0,
-   "speed": 0.92,
+   "shift": 2.9,
+   "speed": 1.136,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.09,
+   "sec": 0.91,
    "window": 1.13,
    "ru_sec": 0.91,
    "syl_ru": 4.4,
-   "syl": 3.7
+   "syl": 4.4,
+   "pick": "r48739345444"
   },
   {
    "i": 58,
@@ -1040,23 +1061,24 @@
    "ru": "Правильно! Ой, а я хотел, чтобы вы сказали — Топа!",
    "text": "Certo! Ai, e eu queria que vocês dissessem: Topa!",
    "takes": [
-    4.0,
-    3.68
+    3.92,
+    3.74
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.0,
-   "heard": "Certo? Aí eu queria que vocês dissessem topa.",
+   "mos": 3.92,
+   "heard": "Certo? Aí eu queria que vocês dissessem, topa!",
    "clear": 88.9,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.12,
+   "sec": 2.89,
    "window": 3.65,
    "ru_sec": 3.43,
    "syl_ru": 4.7,
-   "syl": 4.8
+   "syl": 5.2,
+   "pick": "r48739345444"
   },
   {
    "i": 64,
@@ -1065,23 +1087,24 @@
    "ru": "А теперь моя загадка! Шумит на кухне, свистит носиком, а воду гре́ет. Что это?",
    "text": "Minha adivinha! Chia na cozinha, apita pelo nariz e esquenta água. O que é?",
    "takes": [
-    4.31,
-    4.04
+    4.27,
+    3.99
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.31,
-   "heard": "Minha adivinha, xira cozinha, apita pelo nariz e esquenta água. O que é?",
-   "clear": 85.7,
+   "mos": 4.27,
+   "heard": "Minha adivinha, xia na cozinha, apita pelo nariz e esquenta água. O que é?",
+   "clear": 92.9,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.85,
+   "sec": 4.45,
    "window": 6.34,
    "ru_sec": 6.12,
    "syl_ru": 4.1,
-   "syl": 5.6
+   "syl": 6.1,
+   "pick": "r48739363991"
   },
   {
    "i": 65,
@@ -1090,11 +1113,11 @@
    "ru": "Я знаю! Это я, когда сплю!",
    "text": "Já sei! Sou eu dormindo!",
    "takes": [
-    3.7,
-    3.99
+    3.75,
+    4.19
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.99,
+   "mos": 4.19,
    "heard": "Já sei, sou eu dormindo.",
    "clear": 100.0,
    "extra": 0,
@@ -1102,11 +1125,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.0,
+   "sec": 2.05,
    "window": 2.48,
    "ru_sec": 2.26,
    "syl_ru": 3.5,
-   "syl": 3.5
+   "syl": 3.4,
+   "pick": "r48739345444"
   },
   {
    "i": 72,
@@ -1115,9 +1139,9 @@
    "ru": "Правильный ответ — чайник, Рон! Чайник!",
    "text": "É a chaleira, Ron! A chaleira!",
    "src": "kokoro:pm_alex",
-   "heard": "é a chaleira, ou a chaleira.",
+   "heard": "É a chaleira, o vong a chaleira.",
    "clear": 83.3,
-   "extra": 1,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -1126,7 +1150,8 @@
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 3.4,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 73,
@@ -1135,18 +1160,19 @@
    "ru": "Пойдёмте в комнату. Я нарисую, как звук летит.",
    "text": "Vamos pra sala. Vou desenhar como o som voa.",
    "src": "kokoro:pf_dora",
-   "heard": "Vamos para a sala, vou desenhar como som voa.",
+   "heard": "Vamos para a sala, vou desenhar como som vôa.",
    "clear": 77.8,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 3.07,
    "window": 7.5,
    "ru_sec": 2.88,
    "syl_ru": 4.9,
-   "syl": 4.5
+   "syl": 4.6,
+   "pick": "r48739345444"
   },
   {
    "i": 74,
@@ -1154,20 +1180,25 @@
    "t": 216.175,
    "ru": "Нарисую колокольчик и звук. Вот колокольчик. Язычок стучит, и стенки дрожат.",
    "text": "Desenho o sininho e o som. Aqui está. O badalo bate, e as paredes tremem.",
+   "takes": [
+    2.32,
+    2.03
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.19,
-   "heard": "Desenho sininho e o som. Aqui está o Badalo Bat e as paredes Tremem.",
+   "mos": 2.32,
+   "heard": "Desenho sininho e o som, aqui está o Badalo Bati e as Paredes Tremem.",
    "clear": 86.7,
    "extra": 1,
-   "shift": 1.9,
-   "speed": 0.81,
+   "shift": 0.0,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.94,
+   "sec": 4.44,
    "window": 5.05,
    "ru_sec": 4.83,
    "syl_ru": 5.0,
-   "syl": 5.5
+   "syl": 6.1,
+   "pick": "r48739345444"
   },
   {
    "i": 75,
@@ -1175,20 +1206,25 @@
    "t": 221.307,
    "ru": "А вот волны. Это дрожит воздух. Волны бегут во все́ стороны, как круги на воде.",
    "text": "Aqui as ondas: é o ar tremendo. Correm pra todo lado, como círculos na água.",
+   "takes": [
+    2.42,
+    2.16
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.24,
-   "heard": "Aqui as ondas é o ar tremendo. Correm para todo lado como círculos na água.",
+   "mos": 2.42,
+   "heard": "Aqui as ondas é o ar tremendo, correm para todo lado como círculos na água.",
    "clear": 93.3,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
-   "tempo": 1.01,
-   "over": 0.03,
-   "sec": 4.93,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.69,
    "window": 4.9,
    "ru_sec": 4.67,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 76,
@@ -1197,23 +1233,24 @@
    "ru": "А вот ушко. Волны прилетают в ушко, и мы слышим звон.",
    "text": "Aqui o ouvido. As ondas chegam, e ouvimos o blim.",
    "takes": [
-    2.44,
-    2.67
+    2.68,
+    2.84
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.67,
-   "heard": "Aqui o ouvido, as ondas chegam e ouvimos o play.",
+   "mos": 2.84,
+   "heard": "Aqui o ouvido, as ondas chegam e ouvimos o plin.",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.03,
+   "sec": 3.04,
    "window": 3.56,
    "ru_sec": 3.34,
    "syl_ru": 4.8,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 77,
@@ -1222,7 +1259,7 @@
    "ru": "Как круги на луже, когда бросишь камешек!",
    "text": "Que nem na poça, quando joga pedrinha!",
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
+   "mos": 4.21,
    "heard": "que nem na poça quando joga pedrinha.",
    "clear": 100.0,
    "extra": 0,
@@ -1230,11 +1267,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.63,
+   "sec": 2.67,
    "window": 2.93,
    "ru_sec": 2.71,
    "syl_ru": 4.8,
-   "syl": 4.6
+   "syl": 4.5,
+   "pick": "r48739345444"
   },
   {
    "i": 78,
@@ -1243,18 +1281,19 @@
    "ru": "Верно, Филя! Только звуковых волн не ви́дно. Их слышно.",
    "text": "Isso, Filya! Mas onda de som não se vê. Se ouve.",
    "src": "kokoro:pf_dora",
-   "heard": "Isso filha, mas onda de som não se vete se ouve.",
-   "clear": 81.8,
+   "heard": "Isso filha, mas onda de som não se vê de se ouve.",
+   "clear": 90.9,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.15,
+   "sec": 3.11,
    "window": 3.44,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739345444"
   },
   {
    "i": 79,
@@ -1263,23 +1302,24 @@
    "ru": "А как ушко слышит?",
    "text": "Como ouvimos?",
    "takes": [
-    3.12,
-    3.95
+    3.62,
+    3.78
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.95,
-   "heard": "como ouvimos.",
+   "mos": 3.78,
+   "heard": "Como ouvimos.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": -1.6,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.09,
+   "sec": 1.08,
    "window": 1.49,
    "ru_sec": 1.27,
    "syl_ru": 4.7,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739345444"
   },
   {
    "i": 80,
@@ -1288,23 +1328,24 @@
    "ru": "В ушке есть тоненькая перепонка, как маленький барабан. Волны стучат в неё — и мы слышим.",
    "text": "No ouvido tem um tímpano, que nem um tamborzinho. As ondas batem nele, e ouvimos.",
    "takes": [
-    2.58,
-    2.42
+    2.65,
+    2.6
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.58,
-   "heard": "No ouvido tem um timpano que nem um tamborzinho. As ondas batem nele e ouvimos.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 2.65,
+   "heard": "No ouvido tem um chimpano que nem um tamborzinho, as ondas batem nele e ouvimos.",
+   "clear": 93.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.28,
+   "sec": 5.27,
    "window": 5.29,
    "ru_sec": 5.07,
    "syl_ru": 5.1,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 81,
@@ -1313,24 +1354,25 @@
    "ru": "А у меня уши большие! Я слышу лучше всех?",
    "text": "Eu tenho orelhas grandes! Ouço melhor que todos?",
    "takes": [
-    3.28,
-    3.44
+    3.17,
+    3.71
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.44,
-   "heard": "Eu tenho orelhas grandes ouso melhor que todos.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 3.71,
+   "heard": "Eu tenho orelhas grandes ouço melhor que todos.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.9,
+   "sec": 2.92,
    "window": 2.93,
    "ru_sec": 2.71,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 82,
@@ -1339,19 +1381,19 @@
    "ru": "Зайчики слышат очень хорошо! Большие уши ловят звук, как ладошки. А ещё зайчик может повернуть каждое ухо отдельно.",
    "text": "As lebres ouvem muito bem! Orelhas grandes pegam o som, que nem mãozinhas. E a lebre vira cada orelha sozinha.",
    "src": "kokoro:pf_dora",
-   "mos": 2.36,
-   "heard": "As lebras ouvem muito bem, orelhas grandes pegam som que nem mãozinhas, e a lebre vira cada orelha sozinha.",
-   "clear": 90.0,
-   "extra": 1,
+   "heard": "As lepe ouvem muito bem, orelhas grandes pegam um som que nem mãozinhas, e a lepe vira cada orelha sozinha.",
+   "clear": 85.0,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.81,
-   "tempo": 1.07,
-   "over": 0.0,
+   "speed": 0.884,
+   "tempo": 1.0,
+   "over": 0.01,
    "sec": 6.78,
    "window": 6.77,
    "ru_sec": 6.55,
    "syl_ru": 5.8,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 83,
@@ -1360,18 +1402,19 @@
    "ru": "Одно ухо слушает Пика, а другое — Рона!",
    "text": "Uma orelha escuta o Pik, e a outra, o Ron!",
    "src": "kokoro:pf_dora",
-   "heard": "Tum aurele escuta o pic e a outra o home.",
+   "heard": "Zumor, ele escuta o pic e a outra o hon.",
    "clear": 60.0,
    "extra": 4,
-   "shift": 1.7,
-   "speed": 0.828,
+   "shift": 0.0,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.73,
+   "sec": 2.85,
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 4.2,
-   "syl": 5.9
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 87,
@@ -1392,7 +1435,8 @@
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 5.5,
-   "syl": 4.7
+   "syl": 4.6,
+   "pick": "r48739363991"
   },
   {
    "i": 88,
@@ -1401,11 +1445,11 @@
    "ru": "Собаки слышат даже очень тонкие звуки. Такие, которые мы совсем не слышим!",
    "text": "Os cachorros ouvem até sons bem fininhos. Que a gente nem escuta!",
    "takes": [
-    2.44,
-    2.6
+    2.59,
+    2.78
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.6,
+   "mos": 2.78,
    "heard": "Os cachorros ouvem até sons bem fininhos que a gente nem escuta.",
    "clear": 100.0,
    "extra": 0,
@@ -1413,11 +1457,12 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.21,
+   "sec": 4.4,
    "window": 4.69,
    "ru_sec": 4.47,
    "syl_ru": 5.4,
-   "syl": 5.0
+   "syl": 4.8,
+   "pick": "r48739363991"
   },
   {
    "i": 89,
@@ -1426,18 +1471,19 @@
    "ru": "А почему маленький колокольчик звенит тонко, а большой — низко?",
    "text": "E por que o sininho toca fino, e o sino grande, grosso?",
    "src": "kokoro:pm_alex",
-   "heard": "E porque o sininho toca fino e o sino grande e grosso.",
+   "heard": "E porque o sininho toca fino e o sino grande grosso?",
    "clear": 83.3,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.29,
+   "sec": 3.51,
    "window": 4.52,
    "ru_sec": 4.3,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 90,
@@ -1446,23 +1492,24 @@
    "ru": "Маленький колокольчик дрожит быстро-быстро. Поэтому звенит тонко: дзынь! А большой дрожит медленнее. Поэтому гудит низко: бом-м!",
    "text": "O sininho treme bem rápido. Por isso toca fino: blim! E o sino grande treme mais devagar. Por isso faz grosso: bom!",
    "takes": [
-    2.3,
-    2.11
+    2.31,
+    2.36
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.3,
-   "heard": "O sininho treme bem rápido. Por isso toca fino, Bling. E o sino grande treme mais devagar. Por isso faz grosso. Bom!",
+   "mos": 2.36,
+   "heard": "O sininho treme bem rápido. Por isso toca fino, Bling. E o sino grande treme mais devagar. Por isso faz grosso. Bom.",
    "clear": 95.5,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.9,
+   "sec": 6.91,
    "window": 7.82,
    "ru_sec": 7.59,
    "syl_ru": 4.9,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 92,
@@ -1471,18 +1518,20 @@
    "ru": "А я лаю низко: гав! Значит, я большой колокол!",
    "text": "E eu lato grosso: au! Então sou um sino grande!",
    "src": "kokoro:pf_dora",
-   "heard": "E é o Lato Grosso, ao então sou um sino grande.",
-   "clear": 80.0,
-   "extra": 3,
+   "mos": 3.62,
+   "heard": "E eu lato grosso, ao então sou um sino grande.",
+   "clear": 90.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.11,
+   "sec": 3.12,
    "window": 3.89,
    "ru_sec": 3.67,
    "syl_ru": 3.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739363991"
   },
   {
    "i": 97,
@@ -1491,18 +1540,19 @@
    "ru": "А почему звук бывает громкий и тихий?",
    "text": "E por que o som é alto ou baixinho?",
    "src": "kokoro:pf_dora",
-   "heard": "E porque o som é alto ou baixinho?",
+   "heard": "E porque o som é alto ou baixinho.",
    "clear": 77.8,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.23,
+   "sec": 2.06,
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.8,
+   "pick": "r48739345444"
   },
   {
    "i": 98,
@@ -1511,11 +1561,11 @@
    "ru": "Сильно стукнешь — колокольчик дрожит сильно, звук громкий. Легонько стукнешь — звук тихий.",
    "text": "Bate forte, o sininho treme forte: som alto. Bate de leve: som baixinho.",
    "takes": [
-    2.65,
-    2.18
+    2.37,
+    2.23
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.65,
+   "mos": 2.37,
    "heard": "Bate forte, o sininho treme forte, som alto, bate de leve e som baixinho.",
    "clear": 100.0,
    "extra": 1,
@@ -1527,7 +1577,8 @@
    "window": 5.18,
    "ru_sec": 4.96,
    "syl_ru": 4.6,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739345444"
   },
   {
    "i": 99,
@@ -1536,24 +1587,25 @@
    "ru": "А если я гавкну в трубу? Будет громче?",
    "text": "E se eu latir num cano? Fica mais alto?",
    "takes": [
-    3.73,
-    3.55
+    3.44,
+    3.73
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
    "mos": 3.73,
-   "heard": "E se eu latir um cano fica mais alto.",
-   "clear": 88.9,
-   "extra": 1,
+   "heard": "E se eu latir num cano, fica mais alto.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.45,
+   "sec": 2.71,
    "window": 3.0,
    "ru_sec": 2.78,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 4.8,
+   "pick": "r48739345444"
   },
   {
    "i": 100,
@@ -1562,23 +1614,24 @@
    "ru": "Будет! Труба не даёт звуку разбегаться во все́ стороны.",
    "text": "Fica! O cano não deixa o som fugir pra todo lado.",
    "takes": [
-    2.37,
-    2.22
+    1.99,
+    2.81
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.37,
-   "heard": "Fica o cano não deixe o som fugir pra todo lado.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 2.81,
+   "heard": "Fica, o cano não deixa o som fugir pra todo lado.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.978,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.9,
+   "speed": 0.88,
+   "tempo": 1.07,
+   "over": 0.01,
+   "sec": 2.97,
    "window": 2.96,
    "ru_sec": 2.74,
    "syl_ru": 6.2,
-   "syl": 5.9
+   "syl": 5.7,
+   "pick": "r48739345444"
   },
   {
    "i": 101,
@@ -1587,11 +1640,11 @@
    "ru": "А знаете, самый большой колокол стои́т в Москве. Он называется Царь-колокол.",
    "text": "Sabiam? O maior sino do mundo fica em Moscou. Ele se chama Sino do Czar.",
    "takes": [
-    2.25,
-    2.38
+    2.43,
+    2.43
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.38,
+   "mos": 2.43,
    "heard": "Sabiam o maior sino do mundo fica em Moscou? Ele se chama Sino do Xar.",
    "clear": 93.3,
    "extra": 1,
@@ -1599,11 +1652,12 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.38,
+   "sec": 4.37,
    "window": 4.68,
    "ru_sec": 4.46,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 102,
@@ -1612,12 +1666,12 @@
    "ru": "Он весит, как сорок слонов! Под ним поместились бы все́ мы. И ещё много друзей.",
    "text": "Pesa que nem quarenta elefantes! Embaixo cabe todo mundo, e mais amigos.",
    "takes": [
-    2.36,
-    2.36
+    2.33,
+    2.49
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.36,
-   "heard": "Pesa que nem 40 elefantes, embaixo cabe todo mundo e mais amigos.",
+   "mos": 2.49,
+   "heard": "Pesa que nem 40 elefantes. Embaixo cabe todo mundo e mais amigos.",
    "clear": 91.7,
    "extra": 1,
    "shift": 0.0,
@@ -1628,7 +1682,8 @@
    "window": 4.47,
    "ru_sec": 4.25,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 103,
@@ -1649,7 +1704,8 @@
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 3.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48739345444"
   },
   {
    "i": 104,
@@ -1658,11 +1714,11 @@
    "ru": "Никак! У него отломился большой кусок. Поэтому он ни разу не звонил.",
    "text": "Não toca! Quebrou um pedaço grande dele. Por isso nunca tocou.",
    "takes": [
-    2.15,
-    2.05
+    1.87,
+    2.28
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.15,
+   "mos": 2.28,
    "heard": "Não toca, quebrou um pedaço grande dele, por isso nunca tocou.",
    "clear": 100.0,
    "extra": 0,
@@ -1674,7 +1730,8 @@
    "window": 4.06,
    "ru_sec": 3.84,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 105,
@@ -1683,18 +1740,19 @@
    "ru": "Бедный колокол! Самый большой — и молчит!",
    "text": "Pobre sino! O maior, e calado!",
    "src": "kokoro:pf_dora",
-   "heard": "pobrecino, o maior e calado.",
+   "heard": "Poplicino o maior e calado.",
    "clear": 66.7,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.16,
+   "sec": 2.15,
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 4.0,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739345444"
   },
   {
    "i": 106,
@@ -1702,8 +1760,12 @@
    "t": 318.835,
    "ru": "За́то на него все́ приходят посмотреть!",
    "text": "Mas todo mundo vai ver ele!",
+   "takes": [
+    4.0,
+    4.01
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.13,
+   "mos": 4.01,
    "heard": "Mas todo mundo vai ver ele.",
    "clear": 100.0,
    "extra": 0,
@@ -1715,7 +1777,8 @@
    "window": 2.16,
    "ru_sec": 1.94,
    "syl_ru": 6.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 107,
@@ -1724,24 +1787,25 @@
    "ru": "А в космосе колокольчик звенит?",
    "text": "E no espaço o sininho toca?",
    "takes": [
-    3.71,
-    4.02
+    3.95,
+    3.53
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.02,
+   "mos": 3.95,
    "heard": "E no espaço o sininho toca.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 1.73,
    "window": 2.23,
    "ru_sec": 2.02,
    "syl_ru": 5.0,
-   "syl": 5.2
+   "syl": 6.4,
+   "pick": "r48739345444"
   },
   {
    "i": 108,
@@ -1750,23 +1814,24 @@
    "ru": "Нет! В космосе нет воздуха. Звуку не по чему лететь. Там тихо-тихо.",
    "text": "Não! No espaço não tem ar. O som não tem por onde ir. Lá é silêncio total.",
    "takes": [
-    2.29,
-    2.51
+    2.46,
+    2.34
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.51,
-   "heard": "Não do espaço não tem ar, o som não tem por onde ir, lá é silêncio total.",
-   "clear": 94.1,
-   "extra": 1,
+   "mos": 2.46,
+   "heard": "Não no espaço não tem ar. O som não tem por onde ir. Lá é silêncio total.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.03,
    "over": 0.0,
-   "sec": 4.29,
+   "sec": 4.28,
    "window": 4.29,
    "ru_sec": 4.07,
    "syl_ru": 5.2,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 109,
@@ -1774,9 +1839,13 @@
    "t": 327.754,
    "ru": "Даже если очень громко крикнуть?",
    "text": "Mesmo gritando bem alto?",
+   "takes": [
+    3.61,
+    3.93
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
+   "mos": 3.93,
    "heard": "mesmo gritando bem alto.",
    "clear": 100.0,
    "extra": 0,
@@ -1788,7 +1857,8 @@
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 5.1,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739345444"
   },
   {
    "i": 110,
@@ -1797,11 +1867,11 @@
    "ru": "Даже если очень громко. Космонавты разговаривают по радио.",
    "text": "Mesmo bem alto. Os astronautas conversam pelo rádio.",
    "takes": [
-    2.87,
-    2.87
+    3.07,
+    2.97
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.87,
+   "mos": 3.07,
    "heard": "Mesmo bem alto, os astronautas conversam pelo rádio.",
    "clear": 100.0,
    "extra": 0,
@@ -1809,11 +1879,12 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.44,
+   "sec": 3.45,
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 5.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 111,
@@ -1822,11 +1893,11 @@
    "ru": "Ребята, не кричите никому в ухо. Громкий звук может сделать ушкам больно!",
    "text": "Crianças, não gritem no ouvido de ninguém. Som alto pode machucar!",
    "takes": [
-    3.67,
-    3.8
+    3.54,
+    3.64
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.8,
+   "mos": 3.64,
    "heard": "Crianças não gritem no ouvido de ninguém. Som alto pode machucar.",
    "clear": 100.0,
    "extra": 0,
@@ -1834,11 +1905,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.78,
+   "sec": 3.79,
    "window": 6.35,
    "ru_sec": 4.23,
    "syl_ru": 5.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 112,
@@ -1846,20 +1918,25 @@
    "t": 340.153,
    "ru": "Начался снегопад.",
    "text": "Começou a nevar.",
+   "takes": [
+    4.02,
+    4.05
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.16,
+   "mos": 4.05,
    "heard": "começou a nevar.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.23,
+   "sec": 1.38,
    "window": 1.87,
    "ru_sec": 1.65,
    "syl_ru": 3.6,
-   "syl": 4.9
+   "syl": 4.4,
+   "pick": "r48739345444"
   },
   {
    "i": 113,
@@ -1868,18 +1945,19 @@
    "ru": "Пойдёмте гулять! Смотри́те, снег идёт!",
    "text": "Vamos passear! Olhem, tá nevando!",
    "src": "kokoro:pf_dora",
-   "heard": "Vamos passear, o Olim está nevando.",
+   "heard": "Vamos passear, olhem, está levando.",
    "clear": 60.0,
-   "extra": 3,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.05,
+   "sec": 2.46,
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 4.2,
-   "syl": 4.9
+   "syl": 4.1,
+   "pick": "r48739363991"
   },
   {
    "i": 114,
@@ -1888,12 +1966,12 @@
    "ru": "Как тихо стало! Даже машин не слышно!",
    "text": "Que silêncio! Nem dá pra ouvir os carros!",
    "takes": [
-    3.9,
-    3.1
+    3.61,
+    4.01
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.9,
-   "heard": "que silêncio nem dá pra ouvir os carros.",
+   "mos": 4.01,
+   "heard": "Que silêncio nem dá pra ouvir os carros.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -1904,7 +1982,8 @@
    "window": 2.85,
    "ru_sec": 2.63,
    "syl_ru": 4.6,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 115,
@@ -1913,18 +1992,20 @@
    "ru": "Это снег! Пушистый снег глушит звуки. Как мя́гкая подушка.",
    "text": "É a neve! Neve fofa abafa os sons, que nem travesseiro.",
    "src": "kokoro:pf_dora",
-   "heard": "É a neve, neve fofa báfal sons que nem travesseiro.",
-   "clear": 81.8,
+   "mos": 2.54,
+   "heard": "É a neve, neve fofa, bafa, os sons que nem travesseiro.",
+   "clear": 90.9,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.01,
-   "over": 0.0,
-   "sec": 3.59,
+   "over": 0.03,
+   "sec": 3.63,
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 5.0,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r48739363991"
   },
   {
    "i": 116,
@@ -1934,7 +2015,7 @@
    "text": "Então, depois da neve, a rua fica bem quietinha?",
    "qrise": 3.0,
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
+   "mos": 4.09,
    "heard": "Então, depois da neve, a rua fica bem quietinha.",
    "clear": 100.0,
    "extra": 0,
@@ -1942,11 +2023,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.82,
+   "sec": 2.83,
    "window": 3.49,
    "ru_sec": 3.27,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 117,
@@ -1955,14 +2037,14 @@
    "ru": "Да! Звук прячется в пушистом снегу, как в одеяле.",
    "text": "Sim! O som se esconde na neve, como num cobertor.",
    "takes": [
-    2.64,
-    2.41
+    2.86,
+    2.86
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.64,
-   "heard": "5. O som se esconde na neve como num cobertor.",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 2.86,
+   "heard": "Sim, o som se esconde na neve como num cobertor.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
@@ -1971,7 +2053,8 @@
    "window": 2.88,
    "ru_sec": 2.66,
    "syl_ru": 5.3,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48739345444"
   },
   {
    "i": 118,
@@ -1984,15 +2067,16 @@
    "heard": "Ou vem a neve instalando nas patas.",
    "clear": 66.7,
    "extra": 3,
-   "shift": 2.5,
+   "shift": 1.8,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.45,
+   "sec": 2.44,
    "window": 3.1,
    "ru_sec": 2.88,
    "syl_ru": 3.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 119,
@@ -2001,18 +2085,19 @@
    "ru": "Скрип-скрип! Это тоже звук!",
    "text": "Crec, crec! Também é som!",
    "src": "kokoro:pf_dora",
-   "heard": "Crack crack também é som.",
+   "heard": "Crack Crack também é som.",
    "clear": 60.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.73,
+   "sec": 2.06,
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 3.3,
-   "syl": 3.5
+   "syl": 2.9,
+   "pick": "r48739345444"
   },
   {
    "i": 120,
@@ -2021,11 +2106,11 @@
    "ru": "Тогда я буду говорить шёпотом. Чтобы не будить снег!",
    "text": "Então vou falar baixinho. Pra não acordar a neve!",
    "takes": [
-    3.37,
-    3.59
+    3.4,
+    3.32
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.59,
+   "mos": 3.4,
    "heard": "Então vou falar paixinho pra não acordar a neve.",
    "clear": 88.9,
    "extra": 1,
@@ -2033,11 +2118,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.21,
+   "sec": 3.22,
    "window": 3.73,
    "ru_sec": 3.51,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48739345444"
   },
   {
    "i": 126,
@@ -2046,23 +2132,24 @@
    "ru": "А раньше колокольчики вешали лошадкам, которые возили сани. Чтобы издалека было слышно: едут сани!",
    "text": "Antigamente, penduravam sininhos nos cavalinhos que puxavam o trenó. Pra ouvir de longe: lá vem o trenó!",
    "takes": [
-    2.51,
-    2.36
+    2.28,
+    2.55
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.51,
-   "heard": "Antigamente penduravam sininhos nos cavalinhos que puxavam o trenó para ouvir de longe lá vem o trenó.",
-   "clear": 94.1,
-   "extra": 1,
+   "mos": 2.55,
+   "heard": "Antigamente penduravam sininhos nos cavalinhos que puxavam o trenó. Pra ouvir de longe, lá vem o trenó.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.937,
    "tempo": 1.0,
-   "over": 0.01,
-   "sec": 6.34,
+   "over": 0.0,
+   "sec": 6.11,
    "window": 6.33,
    "ru_sec": 6.11,
    "syl_ru": 5.9,
-   "syl": 5.5
+   "syl": 5.7,
+   "pick": "r48739363991"
   },
   {
    "i": 127,
@@ -2071,18 +2158,19 @@
    "ru": "Динь-динь-динь! Едут сани! Посторонись!",
    "text": "Dim-dim-dim! Lá vem o trenó! Sai da frente!",
    "src": "kokoro:pm_alex",
-   "heard": "Din din din, lá vem o trenor, sai da frente.",
-   "clear": 60.0,
-   "extra": 4,
+   "heard": "Din din din, lá vem o trenó, sai da frente.",
+   "clear": 70.0,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.53,
+   "sec": 2.37,
    "window": 2.58,
    "ru_sec": 2.36,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 5.1,
+   "pick": "r48739345444"
   },
   {
    "i": 128,
@@ -2091,24 +2179,25 @@
    "ru": "А медве́ди в лесу слышат колокольчик?",
    "text": "Os ursos da floresta ouvem o sininho?",
    "takes": [
-    3.89,
-    3.86
+    3.28,
+    3.73
    ],
    "qrise": 3.0,
    "src": "kokoro:pm_alex",
-   "mos": 3.89,
-   "heard": "Os urses da floresta ouvem o sininho.",
-   "clear": 85.7,
-   "extra": 1,
+   "mos": 3.73,
+   "heard": "Os ursos da floresta ouvem o sininho.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 1.09,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.35,
+   "sec": 2.22,
    "window": 2.4,
    "ru_sec": 2.18,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.8,
+   "pick": "r48739345444"
   },
   {
    "i": 129,
@@ -2116,20 +2205,25 @@
    "t": 381.079,
    "ru": "Медве́ди зимой спят в берлоге, Топа. Под снегом тихо. Не разбудим!",
    "text": "Os ursos dormem na toca, Topa. Lá é silêncio, não acordam!",
+   "takes": [
+    2.44,
+    2.5
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.53,
-   "heard": "Os ursos dormem na toca topa. Lá em silêncio não acordam.",
-   "clear": 90.9,
+   "mos": 2.5,
+   "heard": "Os ursos dormem na toca, topa! Lá é silêncio e não acordam!",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.8,
+   "sec": 4.23,
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 4.9,
-   "syl": 5.0
+   "syl": 4.5,
+   "pick": "r48739345444"
   },
   {
    "i": 130,
@@ -2138,11 +2232,11 @@
    "ru": "А теперь игра! Звенит или не звенит? Я спрашиваю, вы отвечаете!",
    "text": "Agora, um jogo! Toca ou não toca? Eu pergunto, vocês respondem!",
    "takes": [
-    3.93,
-    3.93
+    3.71,
+    3.77
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.93,
+   "mos": 3.77,
    "heard": "Agora um jogo toca ou não toca, eu pergunto vocês respondem.",
    "clear": 100.0,
    "extra": 0,
@@ -2150,11 +2244,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.16,
+   "sec": 4.11,
    "window": 5.53,
    "ru_sec": 5.31,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 5.1,
+   "pick": "r48739363991"
   },
   {
    "i": 131,
@@ -2164,18 +2259,19 @@
    "text": "Um sininho?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Um seninho.",
+   "heard": "um seninho.",
    "clear": 50.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.87,
+   "sec": 1.01,
    "window": 1.14,
    "ru_sec": 0.92,
    "syl_ru": 4.4,
-   "syl": 4.6
+   "syl": 4.0,
+   "pick": "r48739363991"
   },
   {
    "i": 132,
@@ -2191,11 +2287,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.26,
+   "sec": 1.27,
    "window": 1.63,
    "ru_sec": 1.42,
    "syl_ru": 2.8,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r48739345444"
   },
   {
    "i": 133,
@@ -2203,13 +2300,9 @@
    "t": 394.037,
    "ru": "Колокольчик, если держать его лапой?",
    "text": "O sininho, se segurar com a pata?",
-   "takes": [
-    3.99,
-    4.18
-   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.18,
+   "mos": 4.04,
    "heard": "O sininho se segurar com a pata.",
    "clear": 100.0,
    "extra": 0,
@@ -2221,7 +2314,8 @@
    "window": 2.47,
    "ru_sec": 2.25,
    "syl_ru": 5.3,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r48739345444"
   },
   {
    "i": 134,
@@ -2229,11 +2323,15 @@
    "t": 396.59,
    "ru": "Не звенит! Лапа не даёт дрожать!",
    "text": "Não toca! A pata não deixa tremer!",
+   "takes": [
+    4.1,
+    3.99
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.06,
-   "heard": "Não toca, a pata não deixa tremer.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 4.1,
+   "heard": "Não toque, a pata não deixa tremer.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
@@ -2242,7 +2340,8 @@
    "window": 2.33,
    "ru_sec": 2.11,
    "syl_ru": 4.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739345444"
   },
   {
    "i": 135,
@@ -2250,20 +2349,26 @@
    "t": 399.001,
    "ru": "Чашка, если стукнуть ложкой?",
    "text": "Colher na xícara?",
+   "takes": [
+    3.94,
+    3.69
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "colhev na xícara.",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 3.94,
+   "heard": "colher na xícara.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.37,
+   "sec": 1.33,
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 4.2,
-   "syl": 4.4
+   "syl": 4.5,
+   "pick": "r48739363991"
   },
   {
    "i": 136,
@@ -2272,18 +2377,19 @@
    "ru": "Звенит! Дзынь!",
    "text": "Toca! Blim!",
    "src": "kokoro:pf_dora",
-   "heard": "Soca blins!",
+   "heard": "Saca, blins!",
    "clear": 0.0,
    "extra": 2,
-   "shift": 0.0,
+   "shift": 2.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.96,
+   "sec": 0.97,
    "window": 1.64,
    "ru_sec": 1.43,
    "syl_ru": 2.1,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48739345444"
   },
   {
    "i": 137,
@@ -2291,25 +2397,22 @@
    "t": 402.938,
    "ru": "Подушка, если стукнуть ложкой?",
    "text": "Colher no travesseiro?",
-   "takes": [
-    3.92,
-    4.02
-   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.02,
-   "heard": "colher no travesseiro.",
+   "mos": 4.07,
+   "heard": "Colher no travesseiro.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.62,
+   "sec": 1.6,
    "window": 2.25,
    "ru_sec": 2.02,
    "syl_ru": 4.4,
-   "syl": 4.3
+   "syl": 4.4,
+   "pick": "r48739345444"
   },
   {
    "i": 138,
@@ -2318,23 +2421,24 @@
    "ru": "Не звенит! Она мя́гкая. Она не дрожит!",
    "text": "Não toca! Ele é macio. Não treme!",
    "takes": [
-    2.28,
-    2.08
+    2.13,
+    2.3
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.28,
+   "mos": 2.3,
    "heard": "Não toca, ele é macio, não treme.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.33,
+   "sec": 2.14,
    "window": 2.51,
    "ru_sec": 2.29,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 5.1,
+   "pick": "r48739363991"
   },
   {
    "i": 139,
@@ -2344,18 +2448,19 @@
    "text": "Tambor, batendo com a pata?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Sambors batendo com a patas.",
-   "clear": 60.0,
+   "heard": "o tambor batendo com a patas.",
+   "clear": 80.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.11,
+   "sec": 1.78,
    "window": 2.19,
    "ru_sec": 1.97,
    "syl_ru": 4.6,
-   "syl": 4.3
+   "syl": 5.0,
+   "pick": "r48739363991"
   },
   {
    "i": 140,
@@ -2364,18 +2469,19 @@
    "ru": "Бум! Гремит! Он дрожит!",
    "text": "Bum! Ressoa! Treme!",
    "src": "kokoro:pm_alex",
-   "heard": "Bom ressoa, Tremi!",
-   "clear": 33.3,
+   "heard": "Bundes 광고.",
+   "clear": 0.0,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.42,
+   "sec": 1.72,
    "window": 1.83,
    "ru_sec": 1.61,
    "syl_ru": 3.7,
-   "syl": 3.5
+   "syl": 2.9,
+   "pick": "r48739345444"
   },
   {
    "i": 141,
@@ -2385,19 +2491,20 @@
    "text": "Neve nas patas?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.22,
+   "mos": 4.36,
    "heard": "Neve nas patas.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.2,
+   "sec": 1.33,
    "window": 1.42,
    "ru_sec": 1.2,
    "syl_ru": 4.2,
-   "syl": 4.2
+   "syl": 3.8,
+   "pick": "r48739345444"
   },
   {
    "i": 142,
@@ -2406,9 +2513,9 @@
    "ru": "Скрипит! Скрип-скрип!",
    "text": "Range! Crec, crec!",
    "src": "kokoro:pf_dora",
-   "heard": "Hische K successor",
+   "heard": "!\"",
    "clear": 0.0,
-   "extra": 3,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.846,
    "tempo": 1.0,
@@ -2417,7 +2524,8 @@
    "window": 1.77,
    "ru_sec": 1.55,
    "syl_ru": 2.6,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r48739363991"
   },
   {
    "i": 143,
@@ -2427,18 +2535,20 @@
    "text": "Sininho no espaço?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "sem nenhum espaço.",
-   "clear": 33.3,
-   "extra": 2,
+   "mos": 4.18,
+   "heard": "Sininho no espaço.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.48,
+   "sec": 1.39,
    "window": 1.61,
    "ru_sec": 1.39,
    "syl_ru": 5.0,
-   "syl": 4.7
+   "syl": 5.0,
+   "pick": "r48739345444"
   },
   {
    "i": 144,
@@ -2450,15 +2560,16 @@
    "heard": "Não tocas lá, não tem ars.",
    "clear": 66.7,
    "extra": 2,
-   "shift": 1.7,
+   "shift": 1.6,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.67,
+   "sec": 1.74,
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 4.4,
-   "syl": 4.2
+   "syl": 4.0,
+   "pick": "r48739345444"
   },
   {
    "i": 145,
@@ -2468,18 +2579,19 @@
    "text": "E o Ron, quando ri?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Tiu Hong, quando o relevo.",
+   "heard": "Di Alhón, quando él.",
    "clear": 20.0,
-   "extra": 4,
+   "extra": 3,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.36,
+   "sec": 1.46,
    "window": 1.72,
    "ru_sec": 1.5,
    "syl_ru": 4.0,
-   "syl": 4.4
+   "syl": 4.1,
+   "pick": "r48739345444"
   },
   {
    "i": 146,
@@ -2488,18 +2600,20 @@
    "ru": "Звенит!",
    "text": "Toca, sim!",
    "src": "kokoro:pf_dora",
-   "heard": "Toca assim!",
-   "clear": 50.0,
-   "extra": 1,
+   "mos": 3.94,
+   "heard": "Toca sim!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.31,
+   "speed": 1.309,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 0.78,
    "window": 0.97,
    "ru_sec": 0.66,
    "syl_ru": 3.0,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48739363991"
   },
   {
    "i": 147,
@@ -2507,8 +2621,12 @@
    "t": 420.998,
    "ru": "Звенит!",
    "text": "Toca, sim!",
+   "takes": [
+    3.59,
+    4.15
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.26,
+   "mos": 4.15,
    "heard": "Toca sim!",
    "clear": 100.0,
    "extra": 0,
@@ -2516,11 +2634,12 @@
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.96,
+   "sec": 0.98,
    "window": 0.97,
    "ru_sec": 0.74,
    "syl_ru": 2.7,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48739345444"
   },
   {
    "i": 148,
@@ -2529,18 +2648,19 @@
    "ru": "Звенит!",
    "text": "Toca, sim!",
    "src": "kokoro:pf_dora",
-   "heard": "Tocassini!",
+   "heard": "Tocacini!",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.274,
+   "speed": 1.262,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.92,
+   "sec": 0.73,
    "window": 0.97,
    "ru_sec": 0.6,
    "syl_ru": 3.3,
-   "syl": 3.3
+   "syl": 4.1,
+   "pick": "r48739345444"
   },
   {
    "i": 149,
@@ -2549,18 +2669,20 @@
    "ru": "Звенит!",
    "text": "Toca, sim!",
    "src": "kokoro:pm_alex",
-   "heard": "Toca assim.",
-   "clear": 50.0,
-   "extra": 1,
+   "mos": 4.2,
+   "heard": "Toca sim.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.142,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.81,
+   "sec": 0.95,
    "window": 0.97,
    "ru_sec": 0.75,
    "syl_ru": 2.7,
-   "syl": 3.7
+   "syl": 3.1,
+   "pick": "r48739345444"
   },
   {
    "i": 150,
@@ -2568,20 +2690,25 @@
    "t": 420.998,
    "ru": "Звенит!",
    "text": "Toca, sim!",
+   "takes": [
+    4.03,
+    4.22
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.2,
+   "mos": 4.22,
    "heard": "Toca sim!",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.988,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.87,
+   "sec": 0.95,
    "window": 0.97,
    "ru_sec": 0.69,
    "syl_ru": 2.9,
-   "syl": 3.5
+   "syl": 3.2,
+   "pick": "r48739363991"
   },
   {
    "i": 156,
@@ -2590,23 +2717,24 @@
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Vamos lembrar o que aprendemos.",
    "takes": [
-    2.19,
-    2.05
+    2.08,
+    2.41
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.19,
+   "mos": 2.41,
    "heard": "Vamos lembrar o que aprendemos.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.07,
-   "over": 0.0,
-   "sec": 1.89,
+   "over": 0.01,
+   "sec": 1.91,
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r48739345444"
   },
   {
    "i": 157,
@@ -2615,7 +2743,7 @@
    "ru": "Внутри колокольчика нет птички. Там язычок. Он стучит по стенкам.",
    "text": "No sininho não tem pássaro. Tem um badalo que bate nas paredes.",
    "src": "kokoro:pf_dora",
-   "mos": 4.22,
+   "mos": 4.13,
    "heard": "No sininho não tem pássaro, tem um badalo que bate nas paredes.",
    "clear": 100.0,
    "extra": 0,
@@ -2623,11 +2751,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.94,
+   "sec": 3.78,
    "window": 5.18,
    "ru_sec": 4.96,
    "syl_ru": 4.0,
-   "syl": 5.3
+   "syl": 5.6,
+   "pick": "r48739345444"
   },
   {
    "i": 158,
@@ -2636,7 +2765,7 @@
    "ru": "Колокольчик не волшебный. Обычная чашка тоже звенит.",
    "text": "O sininho não é mágico. Xícara comum também toca.",
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
+   "mos": 4.06,
    "heard": "O sininho não é mágico, xícara comum também toca.",
    "clear": 100.0,
    "extra": 0,
@@ -2644,11 +2773,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.26,
+   "sec": 3.27,
    "window": 4.1,
    "ru_sec": 3.88,
    "syl_ru": 4.4,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739345444"
   },
   {
    "i": 159,
@@ -2657,23 +2787,24 @@
    "ru": "Когда стучишь, колокольчик дрожит. Дрожит воздух — и мы слышим звук!",
    "text": "Quando bate, o sininho treme. O ar treme, e ouvimos o som!",
    "takes": [
-    3.03,
-    3.2
+    3.11,
+    3.4
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.2,
+   "mos": 3.4,
    "heard": "Quando bate o sininho treme, o ar treme e ouvimos o som.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.54,
+   "sec": 3.7,
    "window": 5.23,
    "ru_sec": 5.01,
    "syl_ru": 3.8,
-   "syl": 5.6
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 160,
@@ -2682,18 +2813,19 @@
    "ru": "Нет дрожи — нет звука. Подержи колокольчик лапой — и он замолчит.",
    "text": "Sem tremor, sem som. Segura o sininho com a pata, e ele cala.",
    "src": "kokoro:pf_dora",
-   "heard": "Sem tremor, sem som, segura o chininho com a pata e a licala.",
-   "clear": 76.9,
-   "extra": 3,
+   "heard": "Sem tremor, sem som, segura o sininho com a pata e alicala.",
+   "clear": 84.6,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.81,
-   "tempo": 1.06,
-   "over": 0.01,
-   "sec": 4.04,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.89,
    "window": 4.03,
    "ru_sec": 3.81,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 161,
@@ -2702,23 +2834,24 @@
    "ru": "Барабан тоже дрожит. Положишь лапу — и тихо.",
    "text": "O tambor também treme. Põe a pata, e silêncio.",
    "takes": [
-    4.0,
-    3.49
+    3.82,
+    3.83
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.0,
-   "heard": "O tambor também treme, ponha a pata e silêncio.",
-   "clear": 88.9,
-   "extra": 1,
+   "mos": 3.83,
+   "heard": "O tambor também treme, põe a pata e silêncio.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.91,
+   "sec": 3.21,
    "window": 4.22,
    "ru_sec": 4.0,
    "syl_ru": 3.7,
-   "syl": 5.2
+   "syl": 4.7,
+   "pick": "r48739345444"
   },
   {
    "i": 162,
@@ -2727,23 +2860,24 @@
    "ru": "А в ушке есть перепонка, как маленький барабан. Волны стучат в неё — и мы слышим!",
    "text": "No ouvido tem um tímpano, que nem um tamborzinho. As ondas batem nele, e ouvimos!",
    "takes": [
-    2.75,
-    2.88
+    3.79,
+    3.65
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.88,
-   "heard": "No ouvido tem um chimpano que nem um tamborzinho. As ondas batem nele e ouvimos.",
-   "clear": 93.3,
-   "extra": 1,
-   "shift": 1.6,
+   "mos": 3.79,
+   "heard": "No ouvido tem um timpano que nem um tamborzinho. As ondas batem nele e ouvimos.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.15,
+   "sec": 5.0,
    "window": 5.99,
    "ru_sec": 5.77,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 163,
@@ -2751,24 +2885,21 @@
    "t": 456.686,
    "ru": "Маленький колокольчик звенит тонко, а большой колокол гудит низко.",
    "text": "O sininho toca fino, e o sino grande toca grosso.",
-   "takes": [
-    4.27,
-    4.25
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.27,
-   "heard": "O sininho toca afínio e o sino grande toca grosso.",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 4.25,
+   "heard": "O sininho toca fino e o sino grande toca grosso.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.22,
+   "sec": 3.23,
    "window": 4.25,
    "ru_sec": 4.03,
    "syl_ru": 5.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r48739363991"
   },
   {
    "i": 164,
@@ -2776,20 +2907,25 @@
    "t": 461.017,
    "ru": "Сильно стукнешь — громко, легонько — тихо!",
    "text": "Bate forte: alto! De leve: baixinho!",
+   "takes": [
+    4.27,
+    4.26
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.21,
-   "heard": "Bate forte alto de leve baixinho.",
+   "mos": 4.27,
+   "heard": "Bate forte, alto de leve e baixinho.",
    "clear": 100.0,
-   "extra": 0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.4,
+   "sec": 2.39,
    "window": 2.97,
    "ru_sec": 2.75,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48739345444"
   },
   {
    "i": 165,
@@ -2798,18 +2934,19 @@
    "ru": "В космосе нет воздуха, поэтому там тихо. А пушистый снег глушит звуки.",
    "text": "No espaço não tem ar, por isso é silêncio. E a neve fofa abafa os sons.",
    "src": "kokoro:pf_dora",
-   "heard": "No espaço não tem ar, por isso é silêncio, e a neve forfaba a forções.",
-   "clear": 75.0,
-   "extra": 3,
+   "heard": "No espaço não tem ar, por isso é silêncio e a neve forfa abaixa os sons.",
+   "clear": 87.5,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.0,
+   "speed": 0.81,
+   "tempo": 1.07,
    "over": 0.0,
-   "sec": 4.38,
+   "sec": 4.52,
    "window": 4.53,
    "ru_sec": 4.31,
    "syl_ru": 5.1,
-   "syl": 5.7
+   "syl": 5.5,
+   "pick": "r48739363991"
   },
   {
    "i": 166,
@@ -2818,23 +2955,24 @@
    "ru": "Ребята, берегите ушки! Не кричите друзьям в ухо.",
    "text": "Cuidem das orelhas, crianças! Não gritem no ouvido de ninguém.",
    "takes": [
-    3.89,
-    3.59
+    3.77,
+    3.94
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.89,
-   "heard": "Cuidem das orelhas, crianças. Não gritem no ouvido de ninguém.",
+   "mos": 3.94,
+   "heard": "Cuidem das orelhas, crianças, não gritem no ouvido de ninguém.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.43,
+   "sec": 3.42,
    "window": 4.89,
    "ru_sec": 3.27,
    "syl_ru": 5.2,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739345444"
   },
   {
    "i": 167,
@@ -2843,12 +2981,12 @@
    "ru": "Смотри́те, мы нарядили маленькую ёлку! Огоньки мигают!",
    "text": "Olhem! Enfeitamos a árvore! As luzinhas piscam!",
    "takes": [
-    3.62,
-    3.46
+    2.96,
+    3.27
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.62,
-   "heard": "Olhem e enfeitamos a árvore, as luzinhas piscam.",
+   "mos": 3.27,
+   "heard": "Olhem, enfeitamos a árvore e as luzinhas piscam.",
    "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
@@ -2859,7 +2997,8 @@
    "window": 4.02,
    "ru_sec": 3.8,
    "syl_ru": 4.7,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739345444"
   },
   {
    "i": 168,
@@ -2868,23 +3007,24 @@
    "ru": "Красные, синие, жёлтые! Как звёздочки!",
    "text": "Vermelho, azul, amarelo! Que nem estrela!",
    "takes": [
-    3.31,
-    3.5
+    3.66,
+    3.42
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.5,
-   "heard": "vermelho, azul, amarelo, que nem estrela.",
+   "mos": 3.66,
+   "heard": "vermelho azul amarelo que nem estrela",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.7,
+   "sec": 2.87,
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 3.1,
-   "syl": 5.2
+   "syl": 4.9,
+   "pick": "r48739345444"
   },
   {
    "i": 169,
@@ -2894,22 +3034,23 @@
    "text": "E eu vou pendurar o sininho num galho! Pra tocar!",
    "takes": [
     3.57,
-    3.47
+    3.31
    ],
    "src": "kokoro:pm_alex",
    "mos": 3.57,
-   "heard": "e eu vou pendurar o sininho num galho pra tocar.",
+   "heard": "E eu vou pendurar o sininho num galho pra tocar.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.64,
+   "sec": 2.65,
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 5.1,
-   "syl": 6.1
+   "syl": 6.0,
+   "pick": "r48739345444"
   },
   {
    "i": 170,
@@ -2917,19 +3058,25 @@
    "t": 484.51,
    "ru": "Колокольчик на ёлке — это красиво!",
    "text": "Um sininho na árvore fica lindo!",
+   "takes": [
+    2.52,
+    2.82
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "com sininho na árvore fica lindo.",
-   "clear": 83.3,
+   "mos": 2.82,
+   "heard": "com um sininho na árvore fica lindo.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.81,
-   "tempo": 1.02,
+   "speed": 0.88,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.36,
+   "sec": 2.23,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 5.1
+   "syl": 5.4,
+   "pick": "r48739363991"
   },
   {
    "i": 171,
@@ -2938,11 +3085,11 @@
    "ru": "Почему ёлку украшают огоньками? Вот это загадка! Завтра узнаем!",
    "text": "Por que a árvore de Natal tem luzinhas? Que mistério! Amanhã a gente vê!",
    "takes": [
-    3.81,
-    3.57
+    3.73,
+    4.03
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.81,
+   "mos": 4.03,
    "heard": "Porque a árvore de Natal tem luzinhas, que mistério, amanhã a gente vê.",
    "clear": 85.7,
    "extra": 1,
@@ -2954,7 +3101,8 @@
    "window": 6.53,
    "ru_sec": 4.71,
    "syl_ru": 4.7,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r48739345444"
   },
   {
    "i": 172,
@@ -2963,11 +3111,11 @@
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Gostou do desenho? Peça pra mamãe ou papai curtir e se inscrever no canal. Até o próximo episódio!",
    "takes": [
-    2.42,
-    2.03
+    2.32,
+    1.97
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.42,
+   "mos": 2.32,
    "heard": "Gostou do desenho? Peça pra mamãe, o papai curtir e se inscrever no canal. Até o próximo episódio!",
    "clear": 94.4,
    "extra": 1,
@@ -2975,14 +3123,15 @@
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.15,
+   "sec": 6.17,
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739345444"
   }
  ],
- "mos_avg": 3.39,
+ "mos_avg": 3.4,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -3009,5 +3158,9 @@
   141,
   143,
   145
- ]
+ ],
+ "picks": {
+  "r48739345444": 99,
+  "r48739363991": 29
+ }
 }
