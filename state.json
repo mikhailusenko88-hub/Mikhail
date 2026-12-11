@@ -2096,6 +2096,16 @@
    "link": "https://youtube.com/shorts/aQg7U-iAX84",
    "title": "Oyijon: «Sindarov jahon chempioni, sen-chi?» ♟😂 Yozishma · Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 1,
+   "league": "chat",
+   "no": 18,
+   "final": false,
+   "link": "https://youtube.com/shorts/aLdEArGCEUM",
+   "title": "Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2227,7 +2237,13 @@
   "UgwpNpjJ7TzFG2mBP2Z4AaABAg",
   "UgwXt8yjpZj-piLs6pZ4AaABAg",
   "UgzFPB-gWmDR9-UajVd4AaABAg",
-  "UgwqqrmZU3EVSPDrn0x4AaABAg"
+  "UgwqqrmZU3EVSPDrn0x4AaABAg",
+  "UgyttkeNgxaou1tKmDF4AaABAg",
+  "UgxQ2ooEGRyt_aMBarF4AaABAg",
+  "Ugz3V8fmIUNpzZTej0B4AaABAg",
+  "UgxBtKfdU62Kn9iLQUV4AaABAg",
+  "UgwJMq4kEjb4nmNOBp14AaABAg",
+  "UgxmTNl8AlYG912da6F4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2926,7 +2942,8 @@
   "uz_dada_pul",
   "uz_xotin_onam",
   "uz_oyi_direktor",
-  "uz_oyi_sindarov"
+  "uz_oyi_sindarov",
+  "uz_kelin_eshik"
  ],
  "long_done": [
   "toy_1"

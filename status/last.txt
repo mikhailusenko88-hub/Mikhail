@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-11 слот 4: переписка №17 uz_oyi_sindarov https://youtube.com/shorts/aQg7U-iAX84, за 63 с
+ВЫЛОЖЕНО 2026-12-11 слот 1: переписка №18 uz_kelin_eshik https://youtube.com/shorts/aLdEArGCEUM, за 53 с
 
 {
- "title": "Oyijon: «Sindarov jahon chempioni, sen-chi?» ♟😂 Yozishma · Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Bolam, eshitdingmi? Javohir Sindarov jahon chempioni boʻldi! 👀\n— Ha, oyi, koʻrdim! Butun Oʻzbekiston xursand ❤️\n— 21 yoshda jahon chempioni! Sen 21 yoshingda nima qilding?\n— Oyi, men ham shaxmat oʻynayman-ku 🙂\n— Qachon oʻynading?\n— Kecha dadamni yutdim! 😂\n— Dadang 3-yurishda uxlab qolgan edi 😅\n— Baribir gʻalaba 👌\n— Mayli, chempion. Avval xonangni yigʻishtir 🙂\n\nПереписка (перевод):\n— Сынок, слышал? Жавохир Синдаров стал чемпионом мира!\n— Да, мам, видел! Весь Узбекистан радуется ❤️\n— В 21 год чемпион мира! А ты что сделал в свои 21?\n— Мам, я тоже играю в шахматы 🙂\n— Когда играл?\n— Вчера папу обыграл! 😆\n— Папа на 3-м ходу уснул 😅\n— Всё равно победа 👌\n— Ладно, чемпион. Сначала комнату свою убери 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts #Sindarov #shaxmat",
+ "title": "Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts",
+ "description": "Qaynonam bilan yozishma 🙂\n\n— Kelin, uydamisan?\n— Ha, oyijon\n— Uy tozami?\n— Ha, albatta 🙂\n— Yaxshi. Eshik oldidaman 🙂\n— 5 daqiqa kuting, oyijon! 😅\n\nПереписка (перевод):\n— Невестушка, ты дома?\n— Да, мама\n— В доме чисто?\n— Да, конечно 🙂\n— Хорошо. Я у двери 🙂\n— Подождите 5 минут, мама! 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -14,23 +14,18 @@
   "prikol",
   "переписка",
   "uzbekistan",
-  "shorts",
-  "Sindarov",
-  "Javohir Sindarov",
-  "shaxmat",
-  "jahon chempioni",
-  "Синдаров"
+  "shorts"
  ]
 }
 
 --- журнал (время Ташкента) ---
-09:35:31 режим publish, событие workflow_dispatch
-09:35:31 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:55 комментарии: роликов просмотрено: 16, комментариев: 122
-09:35:56 комментариев новых: 72, просьб: 0
-09:35:59   переписка uz_oyi_sindarov: 9 сообщений, ролик 29.7 с
-09:36:32 переписка uz_oyi_sindarov отрендерена за 36 с
-09:36:32 переписка №17: uz_oyi_sindarov (chat/uz_oyi_sindarov.mp4, 3.3 МБ)
-09:36:33 YouTube: https://youtube.com/shorts/aQg7U-iAX84
-09:36:34 в плейлисте
-09:36:34 статус: public uploaded
+13:40:56 режим publish, событие workflow_dispatch
+13:40:57 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:41:23 комментарии: роликов просмотрено: 16, комментариев: 122
+13:41:23 комментариев новых: 6, просьб: 0
+13:41:27   переписка uz_kelin_eshik: 6 сообщений, ролик 14.6 с
+13:41:46 переписка uz_kelin_eshik отрендерена за 23 с
+13:41:46 переписка №18: uz_kelin_eshik (chat/uz_kelin_eshik.mp4, 1.0 МБ)
+13:41:47 YouTube: https://youtube.com/shorts/aLdEArGCEUM
+13:41:48 в плейлисте
+13:41:49 статус: public uploaded
