@@ -1,13 +1,13 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-10 22:56 UTC
+Проверено: 2026-12-11 15:19 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
-- Шапка: 44 подписчика · 87 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-10 15:00 · 110 просм. · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
-- 2026-12-09 15:00 · 915 просм. · Голосовое на 4 минуты 😂 | A 4-Minute Voice Message #Shorts · 5LDrNEiJYMM
-- 2026-12-08 15:00 · 234 просм. · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
+- 2026-12-11 15:00 · 2 просм. · Генеральная уборка пошла не по плану 😂 | Deep Cleaning #Shorts · On0-wTrMe8o
+- 2026-12-10 15:00 · 156 просм. · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
+- 2026-12-09 15:00 · 921 просм. · Голосовое на 4 минуты 😂 | A 4-Minute Voice Message #Shorts · 5LDrNEiJYMM
+- 2026-12-08 15:00 · 235 просм. · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
 - 2026-12-07 15:00 · 379 просм. · Ты поймёшь это, когда перестанешь спешить… 🤍 | Slow Down & Feel Life #Shorts · 604EboPRh4w
 - 2026-12-06 15:00 · 434 просм. · Иногда счастье — это всего один вопрос… 🤍 | How Was Your Day? #Shorts · F2hAAUoqt-o
 - 2026-12-04 21:00 · 926 просм. · И всё, не усложняйте! 😂 3 ситуации, в которых ты узнаешь себя | #Shorts · RjoWc7HFrrk
@@ -19,9 +19,9 @@
 - 2026-11-29 15:00 · 854 просм. · Однажды ты поймёшь, что скучаешь не по тому… 🥹 | The Little Things #Shorts · _YKnvr8O_ko
 - 2026-11-28 15:00 · 1021 просм. · Однажды ты просто перестаёшь возвращаться… 🤍 | Quiet Changes #Shorts · YfqXpjTsiQU
 - 2026-11-27 15:00 · 1013 просм. · Когда будущее манит, а прошлое не отпускает… 🥹 | Between Past & Future #Shorts · -MpYDyFQwWM
-- 2026-11-26 15:00 · 2348 просм. · Свободен, но не настолько! 😂 Когда друзья просят помочь #Shorts · BhRZ_rJut0A
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Генеральная уборка пошла не по плану 😂 | Deep Cleaning #Shorts · On0-wTrMe8o
 - ? · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
 - ? · Голосовое на 4 минуты 😂 | A 4-Minute Voice Message #Shorts · 5LDrNEiJYMM
 - ? · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
@@ -51,4 +51,3 @@
 - ? · Ты уверен, что видишь мир таким, какой он есть? ✨ | Марк Твен #Shorts · m0OAs9apqa4
 - ? · Для чего мы живём? | Достоевский «Братья Карамазовы» #Shorts · 47Zecy9YXfA
 - ? · Ты ещё не знаешь, что уже меняется внутри… ✨ | Райнер Мария Рильке #Shorts · H64N8iB3EJo
-- ? · Самое большое счастье — знать, что тебя любят… ❤️ | Виктор Гюго #Shorts · r7CyQZLAJwc
