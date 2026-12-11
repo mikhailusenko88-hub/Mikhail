@@ -1,19 +1,7 @@
-URL: https://crm.nashdekor.ru/api/outbox/status/27dab3f1-d1ff-446c-988b-7b525e36272f
-КОД: 200
+URL: http://89.126.192.214/
+КОД: ошибка: <urlopen error timed out>
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Wed, 09 Dec 2026 06:32:40 GMT
-Content-Type: application/json
-Content-Length: 67
-Connection: close
-Cache-Control: no-store
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-Referrer-Policy: same-origin
-Vary: Cookie
-Strict-Transport-Security: max-age=15552000
-X-Robots-Tag: noindex, nofollow
 
-{"error":"","sent_at":"2026-12-09T09:23:07+03:00","status":"sent"}
+
 
 ССЫЛКИ:
