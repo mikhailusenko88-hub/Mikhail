@@ -1,0 +1,244 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/es2_361/f_0361.jpg'
+Time: 00:23.47 (Saving: 00:00.21)
+
+кадр 361
+Saved: 'out/es2_361/f_0362.jpg'
+Time: 00:22.12 (Saving: 00:00.11)
+
+кадр 362
+Saved: 'out/es2_361/f_0363.jpg'
+Time: 00:22.31 (Saving: 00:00.11)
+
+кадр 363
+Saved: 'out/es2_361/f_0364.jpg'
+Time: 00:22.52 (Saving: 00:00.11)
+
+кадр 364
+Saved: 'out/es2_361/f_0365.jpg'
+Time: 00:22.75 (Saving: 00:00.11)
+
+кадр 365
+Saved: 'out/es2_361/f_0366.jpg'
+Time: 00:22.89 (Saving: 00:00.11)
+
+кадр 366
+Saved: 'out/es2_361/f_0367.jpg'
+Time: 00:23.08 (Saving: 00:00.11)
+
+кадр 367
+Saved: 'out/es2_361/f_0368.jpg'
+Time: 00:23.06 (Saving: 00:00.11)
+
+кадр 368
+Saved: 'out/es2_361/f_0369.jpg'
+Time: 00:22.93 (Saving: 00:00.11)
+
+кадр 369
+Saved: 'out/es2_361/f_0370.jpg'
+Time: 00:22.98 (Saving: 00:00.11)
+
+кадр 370
+Saved: 'out/es2_361/f_0371.jpg'
+Time: 00:22.95 (Saving: 00:00.11)
+
+кадр 371
+Saved: 'out/es2_361/f_0372.jpg'
+Time: 00:22.91 (Saving: 00:00.11)
+
+кадр 372
+Saved: 'out/es2_361/f_0373.jpg'
+Time: 00:22.85 (Saving: 00:00.11)
+
+кадр 373
+Saved: 'out/es2_361/f_0374.jpg'
+Time: 00:22.78 (Saving: 00:00.11)
+
+кадр 374
+Saved: 'out/es2_361/f_0375.jpg'
+Time: 00:22.81 (Saving: 00:00.11)
+
+кадр 375
+Saved: 'out/es2_361/f_0376.jpg'
+Time: 00:22.74 (Saving: 00:00.11)
+
+кадр 376
+Saved: 'out/es2_361/f_0377.jpg'
+Time: 00:22.83 (Saving: 00:00.11)
+
+кадр 377
+Saved: 'out/es2_361/f_0378.jpg'
+Time: 00:22.92 (Saving: 00:00.11)
+
+кадр 378
+Saved: 'out/es2_361/f_0379.jpg'
+Time: 00:22.98 (Saving: 00:00.11)
+
+кадр 379
+Saved: 'out/es2_361/f_0380.jpg'
+Time: 00:23.19 (Saving: 00:00.11)
+
+кадр 380
+Saved: 'out/es2_361/f_0381.jpg'
+Time: 00:23.07 (Saving: 00:00.11)
+
+кадр 381
+Saved: 'out/es2_361/f_0382.jpg'
+Time: 00:23.24 (Saving: 00:00.11)
+
+кадр 382
+Saved: 'out/es2_361/f_0383.jpg'
+Time: 00:23.25 (Saving: 00:00.11)
+
+кадр 383
+Saved: 'out/es2_361/f_0384.jpg'
+Time: 00:23.14 (Saving: 00:00.11)
+
+кадр 384
+Saved: 'out/es2_361/f_0385.jpg'
+Time: 00:23.04 (Saving: 00:00.11)
+
+кадр 385
+Saved: 'out/es2_361/f_0386.jpg'
+Time: 00:22.82 (Saving: 00:00.11)
+
+кадр 386
+Saved: 'out/es2_361/f_0387.jpg'
+Time: 00:22.80 (Saving: 00:00.11)
+
+кадр 387
+Saved: 'out/es2_361/f_0388.jpg'
+Time: 00:22.78 (Saving: 00:00.11)
+
+кадр 388
+Saved: 'out/es2_361/f_0389.jpg'
+Time: 00:22.73 (Saving: 00:00.11)
+
+кадр 389
+Saved: 'out/es2_361/f_0390.jpg'
+Time: 00:22.71 (Saving: 00:00.11)
+
+кадр 390
+Saved: 'out/es2_361/f_0391.jpg'
+Time: 00:22.69 (Saving: 00:00.11)
+
+кадр 391
+Saved: 'out/es2_361/f_0392.jpg'
+Time: 00:22.71 (Saving: 00:00.11)
+
+кадр 392
+Saved: 'out/es2_361/f_0393.jpg'
+Time: 00:22.75 (Saving: 00:00.11)
+
+кадр 393
+Saved: 'out/es2_361/f_0394.jpg'
+Time: 00:22.60 (Saving: 00:00.11)
+
+кадр 394
+Saved: 'out/es2_361/f_0395.jpg'
+Time: 00:22.51 (Saving: 00:00.11)
+
+кадр 395
+Saved: 'out/es2_361/f_0396.jpg'
+Time: 00:22.55 (Saving: 00:00.11)
+
+кадр 396
+Saved: 'out/es2_361/f_0397.jpg'
+Time: 00:22.65 (Saving: 00:00.11)
+
+кадр 397
+Saved: 'out/es2_361/f_0398.jpg'
+Time: 00:22.70 (Saving: 00:00.11)
+
+кадр 398
+Saved: 'out/es2_361/f_0399.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 399
+Saved: 'out/es2_361/f_0400.jpg'
+Time: 00:22.56 (Saving: 00:00.11)
+
+кадр 400
+Saved: 'out/es2_361/f_0401.jpg'
+Time: 00:22.68 (Saving: 00:00.11)
+
+кадр 401
+Saved: 'out/es2_361/f_0402.jpg'
+Time: 00:22.63 (Saving: 00:00.11)
+
+кадр 402
+Saved: 'out/es2_361/f_0403.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 403
+Saved: 'out/es2_361/f_0404.jpg'
+Time: 00:22.74 (Saving: 00:00.11)
+
+кадр 404
+Saved: 'out/es2_361/f_0405.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 405
+Saved: 'out/es2_361/f_0406.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 406
+Saved: 'out/es2_361/f_0407.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 407
+Saved: 'out/es2_361/f_0408.jpg'
+Time: 00:22.59 (Saving: 00:00.11)
+
+кадр 408
+Saved: 'out/es2_361/f_0409.jpg'
+Time: 00:22.65 (Saving: 00:00.11)
+
+кадр 409
+Saved: 'out/es2_361/f_0410.jpg'
+Time: 00:22.53 (Saving: 00:00.11)
+
+кадр 410
+Saved: 'out/es2_361/f_0411.jpg'
+Time: 00:22.55 (Saving: 00:00.11)
+
+кадр 411
+Saved: 'out/es2_361/f_0412.jpg'
+Time: 00:22.52 (Saving: 00:00.11)
+
+кадр 412
+Saved: 'out/es2_361/f_0413.jpg'
+Time: 00:22.48 (Saving: 00:00.11)
+
+кадр 413
+Saved: 'out/es2_361/f_0414.jpg'
+Time: 00:22.44 (Saving: 00:00.11)
+
+кадр 414
+Saved: 'out/es2_361/f_0415.jpg'
+Time: 00:22.42 (Saving: 00:00.11)
+
+кадр 415
+Saved: 'out/es2_361/f_0416.jpg'
+Time: 00:22.41 (Saving: 00:00.11)
+
+кадр 416
+Saved: 'out/es2_361/f_0417.jpg'
+Time: 00:22.40 (Saving: 00:00.11)
+
+кадр 417
+Saved: 'out/es2_361/f_0418.jpg'
+Time: 00:22.56 (Saving: 00:00.11)
+
+кадр 418
+Saved: 'out/es2_361/f_0419.jpg'
+Time: 00:22.60 (Saving: 00:00.11)
+
+кадр 419
+Saved: 'out/es2_361/f_0420.jpg'
+Time: 00:22.71 (Saving: 00:00.11)
+
+кадр 420
+готово 60
+
+Blender quit
