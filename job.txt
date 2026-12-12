@@ -1,7 +1,4 @@
-# 2026-12-12 23:00 МСК — фото для «Угадай» (тест 5 дней)
-c7 py=commons.py q=peacock+feather+macro n=4
-c8 py=commons.py q=pomegranate+seeds n=4
-c9 py=commons.py q=dragonfly+head+compound+eyes n=4
-c10 py=commons.py q=pine+cone+close+up n=4
-c11 py=commons.py q=nautilus+shell n=4
-c12 py=commons.py q=sunflower+head+seeds n=4
+# 2026-12-12 23:30 МСК — кадры-проверки новых тем «Сравнения размеров»
+nb py=razmer2_bl.py topic=neboskreby frames=60,140,220,300,400,520 res=540x960 samples=16
+gp py=razmer2_bl.py topic=giperion frames=50,120,190,260,330,460 res=540x960 samples=16
+gr py=razmer2_bl.py topic=gory frames=50,130,215,300,420,520 res=540x960 samples=16
