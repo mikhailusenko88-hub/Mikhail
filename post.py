@@ -30,7 +30,7 @@ def frames_of(folder):
 
 def load_json(folder, pat):
     d = {}
-    for p in sorted(glob.glob(f"{folder}/**/{pat}", recursive=True)):
+    for p in sorted(glob.glob(f"{folder}/*/{pat}") + glob.glob(f"{folder}/{pat}")):
         d.update({int(k): v for k, v in json.loads(Path(p).read_text()).items()})
     return d
 
@@ -72,7 +72,7 @@ def encode(out, gen, wav):
 
 
 def razmer(folder, out):
-    st = json.loads(next(Path(folder).rglob("stages.json")).read_text())
+    st = json.loads(Path(sorted(glob.glob(f"{folder}/*/stages.json") + glob.glob(f"{folder}/stages.json"))[0]).read_text())
     stages, t_end = st["stages"], st["t_end"]
     labels = load_json(folder, "labels_*.json")
     pills = {s["key"]: pill(f"{s['label']} · {s['size']}", 46) for s in stages}
