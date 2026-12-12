@@ -1,0 +1,9 @@
+# 2026-12-12 20:00 МСК — пробы форматов «Почему так?»: фото для «Угадай» + кадры-проверки 3D
+c1 py=commons.py q=strawberry+macro n=4
+c2 py=commons.py q=romanesco+broccoli n=4
+c3 py=commons.py q=butterfly+wing+scales+macro n=4
+c4 py=commons.py q=pineapple+close+up n=4
+c5 py=commons.py q=compound+eye+insect+macro n=4
+c6 py=commons.py q=kiwifruit+cross+section n=4
+rz py=razmer_bl.py frames=46,121,196,286,361,496 res=540x960 samples=16
+zm py=zemlya_bl.py frames=30,120,200,300,450 res=540x960 samples=16
