@@ -1,14 +1,14 @@
 # Дубляж 59b → pt
 
-Реплик 135, озвучено 135, понято в среднем 89.3%; плохо понятых 27: [4, 5, 11, 28, 38, 45, 56, 57, 65, 66, 90, 92, 93, 119, 148, 154, 158, 166, 167, 168, 169, 170, 171, 172, 186, 191, 198]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 74.7 мин.
+Реплик 135, озвучено 135, понято в среднем 93.0%; плохо понятых 16: [5, 11, 28, 38, 45, 56, 57, 65, 66, 90, 93, 119, 148, 154, 167, 198]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 74.8 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.49. Подъём вопросов +3.0 пт: [7, 10, 13, 27, 29, 33, 42, 53, 58, 60, 66, 69, 81, 139, 149, 152, 157, 159, 161, 163, 165, 167].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.51. Подъём вопросов +3.0 пт: [7, 10, 13, 27, 29, 33, 42, 53, 58, 60, 66, 69, 81, 139, 149, 152, 157, 159, 161, 163, 165, 167].
 
-Темп: по-русски 4.6 слог/с, здесь 5.3 слог/с; реплика длиннее русской в 0.95 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [152, 158, 165].
+Темп: по-русски 4.6 слог/с, здесь 5.3 слог/с; реплика длиннее русской в 0.95 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [152, 165].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
-| 4 | Рон | Ой! Плюх! Смотри́те, лужица! Снег тает! | Ai! Plof! Uma poça! A neve derrete! | 14.3 | 4 | 0.828 | 1.0 | 2.56 (3.98) | Aiplofma pôs a nevidé hatchi. |
+| 4 | Рон | Ой! Плюх! Смотри́те, лужица! Снег тает! | Ai! Caí na poça! A neve tá derretendo! | 100.0 | 0 | 0.9 | 1.0 | 2.31 (3.98) | Aí cai na poça, a neve tá derretendo. |
 | 5 | Филя | Смотри́те! Сосулька упала! Острая, как морковка! | Olhem! Caiu um pingente de gelo! Pontudo que nem cenoura! | 80.0 | 3 | 1.0 | 1.0 | 3.22 (3.59) | Olhem, cai um pingente de gelo com tudo que nem cenoura. |
 | 6 | Барсик | Почему сосульки растут вниз, а не вверх? Вот это загадка! | Por que os pingentes de gelo crescem pra baixo? Que mistério! | 81.8 | 1 | 0.9 | 1.0 | 3.46 (4.0) | Porque os pingentes de gelo crescem pra baixo, que mistério. |
 | 7 | Пик | А вы как думаете, ребята? Почему? | O que vocês acham? Por quê? | 100.0 | 0 | 0.8 | 1.0 | 2.12 (2.13) | O que vocês acham por quê? |
@@ -20,7 +20,7 @@
 | 13 | Рон | Сосульки, ку-ку! Где мы? | Pingentes, cucu! Cadê a gente? | 80.0 | 1 | 0.846 | 1.0 | 2.21 (2.38) | Pinjentes, cúcú, cadê a gente? |
 | 14 | Филя | Сосульки не повернулись! Висят, как висели. Носиком вниз! | Os pingentes não viraram! Tão iguais. De nariz pra baixo! | 90.0 | 1 | 0.9 | 1.0 | 3.59 (4.2) | Os pingentes não viraram tão iguais de nariz para baixo. |
 | 15 | Рон | Эх! Значит, они на нас не смотрят. У них и глаз-то нет! | Ah! Então eles não olham pra gente. Nem têm olhos! | 100.0 | 0 | 0.9 | 1.0 | 2.9 (4.15) | Ah, então eles não olham pra gente, nem têm olhos. |
-| 21 | Пик | Догадка Рона не подошла. Сосульки растут вниз не потому, что смотрят на нас. | O palpite do Ron não deu certo. Eles não crescem pra baixo pra olhar a gente. | 93.8 | 1 | 0.957 | 1.0 | 4.53 (4.3) | O palpite do Hull não deu certo, eles não crescem pra baixo pra olhar a gente. |
+| 21 | Пик | Догадка Рона не подошла. Сосульки растут вниз не потому, что смотрят на нас. | O palpite do Ron não deu certo. Eles não crescem pra baixo pra olhar a gente. | 100.0 | 0 | 0.955 | 1.01 | 4.54 (4.3) | O palpite do Ron não deu certo, eles não crescem pra baixo pra olhar a gente. |
 | 22 | Рон | Тогда я подойду поближе! Посмотрю им прямо в носик! | Então vou chegar pertinho! Vou olhar bem no narizinho deles! | 100.0 | 0 | 1.0 | 1.0 | 3.28 (3.31) | Então vou chegar pertinho, vou olhar bem no narizinho deles. |
 | 23 | Барсик | Стой, Рон! Под крышей с сосульками ходить нельзя! | Para, Ron! Embaixo de pingente não pode! | 85.7 | 1 | 1.0 | 1.0 | 2.31 (2.61) | Para hon, embaixo de pingente não pode. |
 | 24 | Пик | Сосулька тяжёлая и острая. Она может упасть прямо на голову. | O pingente é pesado e pontudo. Pode cair bem na cabeça. | 100.0 | 0 | 0.88 | 1.0 | 3.7 (3.59) | O pingente é pesado e pontudo, pode cair bem na cabeça. |
@@ -33,15 +33,15 @@
 | 32 | Топа | Прыгнул вверх, а упал вниз! Бух! Каждый раз! | Pulei pra cima e caí pra baixo! Bum! Toda vez! | 90.0 | 1 | 0.846 | 1.0 | 3.05 (3.11) | Pulei pra cima e caí pra baixo, bom toda vez. |
 | 33 | Барсик | А давай проверим с капелькой. Капелька лёгкая-лёгкая. Её тоже тянет вниз? | Vamos testar com uma gotinha. Ela é levinha. Também é puxada pra baixo? | 92.3 | 1 | 0.92 | 1.0 | 4.31 (4.68) | Vamos testar com uma gotinha, ela é levinha, também é puxada para baixo. |
 | 34 | Пик | Проверим до́ма. Нам нужна ложка и чуть-чуть водички. Пойдёмте! | Vamos testar em casa. Precisa de colher e de água. Vamos! | 90.9 | 0 | 0.8 | 1.0 | 4.23 (3.84) | Vamos testar em casa. Precisa de colher de água, vamos! |
-| 35 | Пик | Вот ложка. Я капну на неё водичкой. Одну капельку. | Olha a colher. Vou pingar água nela. Só uma gotinha. | 90.0 | 1 | 0.88 | 1.0 | 3.0 (3.25) | Olha a colher, vou pingar água nela, sou uma gotinha. |
+| 35 | Пик | Вот ложка. Я капну на неё водичкой. Одну капельку. | Olha a colher. Vou pingar água nela. Só uma gotinha. | 100.0 | 0 | 0.88 | 1.0 | 3.0 (3.25) | Olha a colher, vou pingar água nela, só uma gotinha. |
 | 36 | Пик | Смотри́те! Капелька бежит по ложке вниз. К самому кончику! | Olhem! A gotinha desce pela colher. Até a pontinha! | 88.9 | 1 | 0.88 | 1.0 | 3.08 (3.28) | Olhe a gotinha desce pela colher até a pontinha. |
 | 37 | Филя | Повисла на кончике! Круглая, как бусинка! | Pendurada na pontinha! Redonda que nem continha! | 100.0 | 0 | 0.846 | 1.07 | 3.29 (3.06) | pendurada na pontinha, redonda que nem continha. |
 | 38 | Рон | Кап! Упала! Прямо мне на лапу! | Plic! Caiu! Bem na minha pata! | 66.7 | 2 | 0.8 | 1.0 | 2.2 (2.69) | Lique caiu bem na minha patas. |
 | 42 | Топа | А вверх капелька не побежала? | E a gotinha não subiu? | 100.0 | 0 | 0.846 | 1.0 | 1.99 (1.82) | E a gotinha não subiu. |
 | 43 | Пик | Нет, Топа! Капелька всегда бежит вниз. И дождик, и вода из крана, и капли с крыши. | Não, Topa! A gotinha sempre desce. A chuva, a torneira, os pingos do telhado. | 92.9 | 0 | 0.88 | 1.0 | 4.63 (4.83) | Não topa, a gotinha sempre desce. A chuva torneira os pingos do telhado. |
 | 44 | Барсик | Значит, вниз тянет всё. И Топу, и капельку! | Então tudo vai pra baixo. O Topa e a gotinha! | 90.0 | 1 | 0.828 | 1.0 | 3.31 (4.08) | Então tudo vai para baixo, o topa e a gotinha. |
-| 45 | Пик | Верно, Барсик! Вниз падает всё: и тяжёлое, и лёгкое. Догадка Топы верная! | Isso, Barsik! Tudo cai, o pesado e o leve. O palpite do Topa tá certo! | 66.7 | 3 | 0.81 | 1.0 | 4.75 (4.86) | Pisso, Marsik, tudo caiu pesado e leve, o palpite do topa tá certo. |
-| 46 | Топа | Ура! Я угадал! Меня тянет вниз, как капельку! | Oba! Acertei! Eu caio pra baixo, que nem a gotinha! | 90.0 | 1 | 0.92 | 1.0 | 3.01 (3.0) | Oba, assestei, eu caio pra baixo que nem a gotinha. |
+| 45 | Пик | Верно, Барсик! Вниз падает всё: и тяжёлое, и лёгкое. Догадка Топы верная! | Isso, Barsik! Tudo cai, o pesado e o leve. O palpite do Topa tá certo! | 73.3 | 2 | 0.8 | 1.0 | 5.01 (4.86) | Isso, Marsik, tudo caiu pesado e leve, o palpite do topa tá certo. |
+| 46 | Топа | Ура! Я угадал! Меня тянет вниз, как капельку! | Oba! Acertei! Eu caio pra baixo, que nem a gotinha! | 100.0 | 0 | 0.92 | 1.0 | 3.03 (3.0) | Oba acertei, eu caio pra baixo que nem a gotinha. |
 | 47 | Рон | Только ты падаешь громче! Бух! | Só que você faz mais barulho! Bum! | 85.7 | 1 | 1.0 | 1.0 | 2.1 (2.24) | Só que você faz mais barulho bom. |
 | 53 | Рон | Но капелька упала и убежала. А сосулька висит и растёт. Почему? | Mas a gotinha caiu e sumiu. E o pingente fica ali e cresce. Por quê? | 93.3 | 1 | 0.9 | 1.0 | 3.86 (4.89) | Mas a gotinha caiu e sumiu, e o pingente fica ali, Cress, e por quê? |
 | 54 | Пик | Сейчас нарисую. Так будет понятно. | Vou desenhar. Assim fica claro. | 100.0 | 0 | 0.8 | 1.0 | 2.51 (2.23) | Vou desenhar, assim fica claro. |
@@ -72,7 +72,7 @@
 | 89 | Пик | А теперь сделаем маленькую сосульку сами. На кухне! | Agora vamos fazer um pingente pequeno. Na cozinha! | 100.0 | 0 | 0.88 | 1.0 | 3.16 (2.98) | Agora vamos fazer um pingente pequeno na cozinha. |
 | 90 | Пик | Капнем на ложку водичку. И положим ложку в морозилку. Кончиком вниз. | Pinga água na colher. E põe a colher no freezer. Com a ponta pra baixo. | 86.7 | 2 | 0.81 | 1.0 | 4.51 (4.13) | Pinga água na colher e ponha a colher no freezer com a ponta para baixo. |
 | 91 | Топа | Пока ложка мёрзнет, давайте пить чай! Горячий, с мёдом! | Enquanto congela, um chá! Quentinho, com mel! | 100.0 | 0 | 0.9 | 1.0 | 2.68 (4.26) | enquanto congela um chá quentinho com mel. |
-| 92 | Топа | Ух! Тёплый! А в морозилке сейчас холодно-холодно. | Uh! Que quentinho! E no freezer agora tá geladinho. | 66.7 | 2 | 0.828 | 1.0 | 3.22 (2.75) | PULQ quentinho e no frezeiro agora tá geladinho. |
+| 92 | Топа | Ух! Тёплый! А в морозилке сейчас холодно-холодно. | Uh! Que quentinho! E no freezer agora tá geladinho. | 88.9 | 1 | 1.0 | 1.0 | 2.71 (2.75) | O que quentinho e no freezer agora tá geladinho. |
 | 93 | Филя | Пока пьём чай, загадка! Растёт вниз головой. Не летом растёт, а зимой. Что это? | Adivinha! Cresce de cabeça pra baixo. Não no verão, mas no inverno. O que é? | 93.3 | 2 | 0.9 | 1.0 | 4.51 (6.19) | A divinha cresce de cabeça pra baixo, não no verão, mas no inverno. O que é? |
 | 94 | Рон | Я знаю! Это Топа, когда стои́т на голове! | Já sei! É o Topa de cabeça pra baixo! | 88.9 | 1 | 0.9 | 1.0 | 2.76 (2.98) | Já sei, é o topo de cabeça pra baixo. |
 | 101 | Барсик | Топа не растёт вниз головой, Рон! Правильный ответ — сосулька! | O Topa não cresce de ponta-cabeça, Ron! É o pingente de gelo! | 92.3 | 1 | 1.0 | 1.0 | 3.6 (3.7) | O topa não cresce de ponta cabeça, hon, é o pingente de gelo. |
@@ -82,7 +82,7 @@
 | 116 | Топа | Правильный ответ — снег, Рон! Снег! | É a neve, Ron! A neve! | 83.3 | 1 | 0.9 | 1.0 | 1.7 (2.8) | E a neve honra a neve. |
 | 117 | Пик | Прошёл час. Пора смотреть нашу ложку! | Passou uma hora. Hora de ver a colher! | 100.0 | 0 | 0.8 | 1.0 | 2.66 (2.37) | Passou uma hora, hora de ver a colher. |
 | 118 | Пик | Смотри́те! На кончике ложки ледяная капелька! | Olhem! Na pontinha da colher tem uma gotinha de gelo! | 100.0 | 0 | 1.004 | 1.14 | 2.69 (2.46) | Olhem, na pontinha da colher tem uma gotinha de gelo. |
-| 119 | Филя | Маленькая сосулька! Острая и вниз! | Um pingentinho! Pontudo e pra baixo! | 66.7 | 3 | 1.0 | 1.0 | 2.42 (2.52) | Um pincentinho, o pontudo e para baixo. |
+| 119 | Филя | Маленькая сосулька! Острая и вниз! | Um pingentinho! Pontudo e pra baixo! | 83.3 | 2 | 0.846 | 1.0 | 2.71 (2.52) | Um pingentinho, pão tudo e pra baixo. |
 | 120 | Пик | Капнем ещё капельку. Она бежит по льдинке вниз, к самому кончику. | Mais uma gotinha. Ela desce pelo gelo, até a pontinha. | 100.0 | 0 | 0.88 | 1.0 | 3.79 (3.86) | Mais uma gotinha, ela desce pelo gelo até a pontinha. |
 | 121 | Пик | Положим ложку обратно в морозилку. Капелька замёрзнет, и сосулька станет длиннее. | A colher volta pro freezer. A gotinha congela, e o pingente fica mais comprido. | 92.9 | 1 | 0.88 | 1.04 | 4.84 (4.62) | A colher volta pro freezer, a gotinha congela e o pingente fica mais comprida. |
 | 122 | Барсик | Так и на крыше! Капелька за капелькой. Каждый день! | Igual no telhado! Gotinha por gotinha. Todo dia! | 100.0 | 0 | 0.9 | 1.0 | 3.05 (3.31) | Igual no telhado, gotinha por gotinha, todo dia. |
@@ -90,7 +90,7 @@
 | 124 | Барсик | Нет, Рон! Эту ложку мы помоем. А сосульки на у́лице не лижем и не едим. | Não, Ron! Essa colher a gente lava. E pingente da rua não se lambe nem se come. | 94.1 | 1 | 0.9 | 1.0 | 4.69 (5.42) | Não rom essa colher a gente lava e pingente da rua não se lambe nem se come. |
 | 125 | Пик | Сосулька только кажется чистой. На крыше пыль и грязь, а сосулька растёт прямо оттуда. | O pingente só parece limpo. No telhado tem poeira e sujeira, e ele cresce dali. | 100.0 | 0 | 0.913 | 1.0 | 4.77 (4.93) | O pingente só parece limpo. No telhado tem poeira e sujeira e ele cresce dali. |
 | 126 | Топа | А ещё сосулька очень холодная. Горло заболит! | E o pingente é muito gelado. A garganta vai doer! | 100.0 | 0 | 0.9 | 1.0 | 3.52 (3.76) | E o pingente é muito gelado, a garganta vai doer. |
-| 127 | Барсик | Верно, Топа! Сосульки не лижем и не едим. Даже самые красивые. | Isso, Topa! Pingente não se lambe nem se come. Nem o mais bonito. | 92.3 | 1 | 0.9 | 1.0 | 3.91 (4.43) | Isso topa, pingente não se lampe nem se come, nem o mais bonito. |
+| 127 | Барсик | Верно, Топа! Сосульки не лижем и не едим. Даже самые красивые. | Isso, Topa! Pingente não se lambe nem se come. Nem o mais bonito. | 100.0 | 0 | 0.9 | 1.0 | 3.87 (4.43) | Isso topa, pingente não se lambe nem se come, nem o mais bonito. |
 | 128 | Рон | Ладно. Тогда я лизну мёд! Он чистый и сладкий! | Tá bom. Então eu lambo o mel! É limpinho e doce! | 81.8 | 1 | 0.9 | 1.0 | 2.98 (3.89) | Tá bom, então eu lãbul mel é limpinho e doce. |
 | 134 | Барсик | Пойдёмте на улицу! Узнаем, что стало с лужицей вечером. | Vamos lá fora! Ver como tá a poça agora de noitinha. | 90.9 | 1 | 0.9 | 1.0 | 3.21 (3.62) | Vamos lá fora ver como está a poça agora de noitinha. |
 | 135 | Филя | Смотри́те! Лужица замёрзла! Теперь тут лёд! | Olhem! A poça congelou! Agora é gelo! | 100.0 | 0 | 0.9 | 1.0 | 2.67 (2.9) | Olhem a poça congelou, agora é gelo. |
@@ -111,7 +111,7 @@
 | 155 | Барсик | Молодец, Рон! Всё запомнил! | Muito bem, Ron! Lembrou de tudo! | 83.3 | 1 | 1.0 | 1.0 | 1.94 (2.05) | Muito bem, Hong lembrou de tudo. |
 | 156 | Барсик | А теперь игра! Вниз или вверх? Я спрашиваю, вы отвечаете! | Agora, um jogo! Pra baixo ou pra cima? Eu pergunto, vocês respondem! | 100.0 | 0 | 0.9 | 1.0 | 4.26 (5.01) | Agora um jogo pra baixo ou pra cima, eu pergunto vocês respondem. |
 | 157 | Барсик | Капелька с крыши? | A gotinha do telhado? | 100.0 | 0 | 1.091 | 1.0 | 1.32 (1.11) | A gotinha do telhado. |
-| 158 | Филя | Вниз! Кап-кап! | Pra baixo! Plic, plic! | 0.0 | 0 | 1.399 | 1.0 | 1.16 (1.16) | ". |
+| 158 | Филя | Вниз! Кап-кап! | Para baixo! Pinga, pinga! | 100.0 | 0 | 1.222 | 1.15 | 1.39 (1.16) | Para baixo, pinga, pinga. |
 | 159 | Барсик | Сосулька растёт? | O pingente cresce? | 100.0 | 0 | 0.92 | 1.05 | 1.38 (1.16) | O pingente cresce. |
 | 160 | Топа | Вниз! Капелька за капелькой! | Pra baixo! Gotinha por gotinha! | 100.0 | 0 | 1.0 | 1.0 | 2.0 (1.86) | pra Baixo, gotinha por gotinha. |
 | 161 | Барсик | Пар от горячего чая? | O vapor do chá quente? | 100.0 | 0 | 1.129 | 1.0 | 1.39 (1.39) | O vapor do chá quente. |
@@ -119,21 +119,21 @@
 | 163 | Барсик | Снежинки? | Os flocos de neve? | 100.0 | 0 | 1.157 | 1.13 | 1.13 (0.91) | Os flocos de neve. |
 | 164 | Филя | Вниз! Медленно-медленно, как балерины! | Pra baixo! Devagarinho, que nem bailarinas! | 83.3 | 1 | 1.0 | 1.0 | 2.65 (2.79) | para baixo devagarinho que nem bailarinas. |
 | 165 | Барсик | Дым из трубы? | A fumaça da chaminé? | 100.0 | 0 | 1.317 | 1.13 | 1.08 (0.85) | A fumaça da Chamine. |
-| 166 | Топа | Вверх! К самым облакам! | Pra cima! Até as nuvens! | 60.0 | 1 | 1.0 | 1.0 | 1.66 (1.69) | Pracima até as nuvens. |
+| 166 | Топа | Вверх! К самым облакам! | Para cima! Até as nuvens! | 100.0 | 0 | 1.0 | 1.0 | 1.67 (1.69) | Para cima até as nuvens. |
 | 167 | Барсик | А Рон, когда прыгает? | E o Ron, quando pula? | 60.0 | 2 | 0.92 | 1.0 | 1.43 (1.4) | que o homens quando pula. |
-| 168 | Филя | Сначала вверх, а пото́м вниз! Бух! | Pra cima, depois pra baixo! Bum! | 50.0 | 2 | 1.0 | 1.0 | 2.2 (2.59) | Próxima, depois pra baixo, bom! |
-| 169 | Рон | Сначала вверх, а пото́м вниз! Бух! | Pra cima, depois pra baixo! Bum! | 50.0 | 3 | 0.9 | 1.0 | 2.37 (2.68) | Para cima, depois para baixo, bom. |
-| 170 | Пик | Сначала вверх, а пото́м вниз! Бух! | Pra cima, depois pra baixo! Bum! | 50.0 | 3 | 0.88 | 1.0 | 2.25 (1.95) | Para cima, depois para baixo, BAM! |
-| 171 | Барсик | Сначала вверх, а пото́м вниз! Бух! | Pra cima, depois pra baixo! Bum! | 50.0 | 3 | 0.8 | 1.0 | 2.85 (2.86) | Para cima, depois para baixo, bom! |
-| 172 | Топа | Сначала вверх, а пото́м вниз! Бух! | Pra cima, depois pra baixo! Bum! | 50.0 | 3 | 0.9 | 1.0 | 2.37 (2.6) | Para cima, depois para baixo, bão. |
+| 168 | Филя | Сначала вверх, а пото́м вниз! Бух! | Para cima, depois para baixo! Bum! | 83.3 | 1 | 1.0 | 1.0 | 2.26 (2.59) | Para cima, depois para baixo, bom. |
+| 169 | Рон | Сначала вверх, а пото́м вниз! Бух! | Para cima, depois para baixo! Bum! | 83.3 | 1 | 1.0 | 1.0 | 2.42 (2.68) | Para cima, depois para baixo, bom. |
+| 170 | Пик | Сначала вверх, а пото́м вниз! Бух! | Para cima, depois para baixo! Bum! | 83.3 | 1 | 0.88 | 1.0 | 2.31 (1.95) | Para cima, depois para baixo, bom! |
+| 171 | Барсик | Сначала вверх, а пото́м вниз! Бух! | Para cima, depois para baixo! Bum! | 83.3 | 1 | 0.9 | 1.0 | 2.37 (2.86) | Para cima, depois para baixo, bom. |
+| 172 | Топа | Сначала вверх, а пото́м вниз! Бух! | Para cima, depois para baixo! Bum! | 83.3 | 1 | 0.9 | 1.0 | 2.25 (2.6) | para cima, depois para baixo, boom. |
 | 179 | Рон | Да! Я прыгаю выше всех! А падаю громче всех! | É! Eu pulo mais alto! E caio mais forte! | 100.0 | 1 | 0.828 | 1.0 | 3.13 (3.5) | É agudo eu pulo mais alto e caio mais forte. |
 | 185 | Пик | Давайте вспомним, что мы узнали. | Vamos lembrar o que aprendemos. | 100.0 | 0 | 1.017 | 1.0 | 1.82 (1.68) | Vamos lembrar o que aprendemos. |
-| 186 | Рон | Сосульки на нас не смотрят! Мы прятались, а они не повернулись. | Pingente não olha pra gente! A gente se escondeu, e eles nem viraram. | 84.6 | 3 | 1.0 | 1.0 | 3.8 (3.88) | Pinguem não olha para a gente. A gente se escondeu e eles nem viraram. |
+| 186 | Рон | Сосульки на нас не смотрят! Мы прятались, а они не повернулись. | Pingente não olha pra gente! A gente se escondeu, e eles nem viraram. | 92.3 | 1 | 1.0 | 1.0 | 3.77 (3.88) | Pinguem não olha pra gente, a gente se escondeu e eles nem viraram. |
 | 187 | Топа | Вниз тянет всё. И меня, и капельку! | Tudo vai pra baixo. Eu e a gotinha! | 100.0 | 0 | 0.9 | 1.0 | 2.4 (3.53) | Tudo vai pra baixo, eu e a gotinha. |
 | 188 | Филя | А сосульку делают капельки. Капелька за капелькой! | E as gotinhas fazem o pingente. Gotinha por gotinha! | 100.0 | 0 | 1.0 | 1.0 | 3.19 (3.54) | E as gotinhas fazem o pingente. Gotinha por gotinha. |
 | 189 | Пик | Днём солнышко гре́ет крышу. Снег тает, и капелька бежит к самому краю. | De dia, o sol esquenta o telhado. A neve derrete e a gotinha vai pra beira. | 100.0 | 0 | 0.982 | 1.0 | 4.33 (4.1) | De dia, o sol esquenta o telhado, a neve derrete e a gotinha vai pra beira. |
 | 190 | Барсик | Ночью мороз, и капелька замерзает. А утром новая капелька бежит вниз, к самому кончику. | De noite faz frio, e a gotinha congela. E de manhã, outra gotinha desce até a pontinha. | 100.0 | 0 | 0.9 | 1.0 | 5.45 (6.37) | De noite faz frio e a gotinha congela, e de manhã outra gotinha desce até a pontinha. |
-| 191 | Пик | Вот сосулька и растёт вниз. А кончик у неё тоненький и острый. | Por isso o pingente cresce pra baixo. E a ponta é fininha. | 75.0 | 2 | 0.88 | 1.0 | 3.38 (3.71) | Por isso o pingente cresce para baixo e aponta a fininha. |
+| 191 | Пик | Вот сосулька и растёт вниз. А кончик у неё тоненький и острый. | Por isso o pingente cresce pra baixo. E a ponta é fininha. | 91.7 | 1 | 0.81 | 1.0 | 3.57 (3.71) | Por isso o pingente cresce para baixo e a ponta é fininha. |
 | 192 | Филя | А на ложке мы сами сделали маленькую сосульку! | E na colher a gente mesmo fez um pingente pequenininho! | 100.0 | 0 | 1.094 | 1.0 | 3.27 (3.09) | E na colher a gente mesmo fez um pingente pequenininho. |
 | 193 | Барсик | Попробуйте и вы! Капельку на ложку — и в морозилку. Только вместе с мамой или папой. | Tentem também! Uma gotinha na colher, e pro freezer. Só junto com a mamãe ou o papai. | 94.1 | 1 | 0.846 | 1.0 | 5.54 (5.47) | Tentem também uma gotinha na colher e pro freser, só junto com a mamãe ou o papai. |
 | 194 | Барсик | Ребята, под крышами с сосульками не ходим. Сосульки не лижем. А сбивают их только взрослые! | Crianças, não anda embaixo de telhado com pingente. Pingente não se lambe. E só adulto derruba! | 93.8 | 1 | 0.92 | 1.0 | 5.75 (6.18) | Crianças não andam embaixo de telhado com pingente. Pingente não se lambe e só adulto derruba. |
