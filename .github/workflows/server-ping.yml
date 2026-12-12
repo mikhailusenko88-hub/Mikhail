@@ -14,14 +14,14 @@ concurrency:
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Проверить
         run: |
           mkdir -p status
           {
-          for H in 185.60.134.150 flagball-arena.duckdns.org 89.126.192.214; do
+          for H in 185.60.134.150 flagball-arena.duckdns.org; do
             echo "# Сервер $H снаружи"
             echo "Проверено: $(date -u '+%F %T') UTC ($(TZ=Europe/Moscow date '+%H:%M') МСК)"
             echo
