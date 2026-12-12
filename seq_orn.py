@@ -44,7 +44,11 @@ assert S in FR and END in FR, (S, END, min(FR), max(FR))
 
 R = max(10, round((END - S) / SPEED))
 u = (np.arange(R) + 1) / R
-ease = u - np.sin(2 * np.pi * u) / (2 * np.pi)                 # скорость 0 → максимум → 0
+if KV.get("ease") == "fast":                                    # сборка сразу: разгон за ~8% хода, дальше плавное торможение (Михаил: «быстрее начал собираться»)
+    VEL = np.minimum(1.0, u / 0.08) * (1 - u + 1e-3) ** 1.3
+else:
+    VEL = 1 - np.cos(2 * np.pi * u)                                # скорость 0 → максимум → 0
+ease = np.cumsum(VEL) / VEL.sum()
 rew = END - (END - S) * ease                                    # кадр-источник на каждом кадре обратного хода
 seq = list(range(S, END + 1)) + [END] * HOLD + [int(round(v)) for v in rew[:-1]]
 NF = len(seq)
@@ -109,7 +113,7 @@ MUS = np.zeros((n, 2))
 def t_rew(f):
     """когда на обратном ходе показывается кадр f"""
     j = int(np.argmin(np.abs(rew - f)))
-    return T_REW0 + j / FPS, max(0.4, (END - S) / R * (1 - math.cos(2 * math.pi * u[j])))
+    return T_REW0 + j / FPS, max(0.4, (END - S) / R * VEL[j] / VEL.mean())
 
 
 def add(buf, sig, at, g=1.0):
