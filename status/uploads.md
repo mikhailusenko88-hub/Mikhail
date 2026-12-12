@@ -9,3 +9,4 @@
 | 2026-12-11 | 2 | №9 | hi_mummy_dost | https://youtube.com/shorts/KIMaSFhevhc | public |
 | 2026-12-11 | 3 | №10 | hi_bhai_wifi | https://youtube.com/shorts/e69cBZthmGg | public |
 | 2026-12-12 | 1 | №11 | hi_nani_halka | https://youtube.com/shorts/RNAejLJtAXQ | public |
+| 2026-12-12 | 2 | №12 | hi_chachi_salary | https://youtube.com/shorts/0t34n--_Bb8 | public |
