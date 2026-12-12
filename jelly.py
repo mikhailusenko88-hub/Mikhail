@@ -114,8 +114,12 @@ for k in range(NSTEP):
     z1 = Z_TOP - 0.02 - k * STEP_H
     y1 = Y_TOP - k * STEP_D
     st = box(f"step{k}", -0.42, 0.42, -STEP_D / 2, STEP_D / 2, -0.5, 0.0, m_step)
+    bpy.ops.object.select_all(action="DESELECT")
+    st.select_set(True)
+    bpy.context.view_layer.objects.active = st
+    bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)   # начало — в центре верхней грани
     st.rotation_euler = (TILT, 0, 0)
-    st.location = (0, y1 - STEP_D / 2, z1 - (STEP_D / 2) * math.sin(TILT))
+    st.location = (0, y1 - (STEP_D / 2) * math.cos(TILT), z1 - (STEP_D / 2) * math.sin(TILT))
     bpy.context.view_layer.update()
     obstacle(st, 0.55, 0.35)
     st.collision.cloth_friction = 0.6
