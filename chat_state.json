@@ -14,7 +14,8 @@
   "en_mom_lol",
   "en_casserole",
   "en_snow_day",
-  "en_wife_gym"
+  "en_wife_gym",
+  "en_boss_beach"
  ],
  "history": [
   {
@@ -121,6 +122,13 @@
    "key": "en_wife_gym",
    "link": "https://youtube.com/shorts/ldWeC7TVt1Q",
    "at": "2026-12-12 04:26"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 2,
+   "key": "en_boss_beach",
+   "link": "https://youtube.com/shorts/MExgxqp7uvg",
+   "at": "2026-12-12 13:51"
   }
  ]
 }
