@@ -1983,6 +1983,33 @@ function drawPictureOf(g, W, H, k, pic) { const r = rng(91), layer = (a, b, fn) 
       flake(x - 14, y - 10, 13, '#cfe4f7', 2.5); flake(x + 16, y + 12, 12, '#cfe4f7', 2.5); for (const [dx, dy] of [[-28, 10], [22, -22], [4, 30], [30, 20]]) { blob(x + dx, y + dy, 4.5, 5.5, '#3d8fe0', 1); blob(x + dx - .5, y + dy - 1.5, 1.4, 1.6, '#ffffff', 1); } }); return; }
   if (pic === 'snowflake') { layer(0, .3, () => { sky(['#5b8fd8', '#6f9fe0', '#4f84cf'], 1); }); layer(.25, .85, () => { flake(W * .5, H * .48, H * .36, '#ffffff', 11); flake(W * .5, H * .48, H * .36, '#7fc4f5', 4); blob(W * .5, H * .48, 10, 10, '#ffffff', 1); });
     layer(.8, 1.001, () => { flake(W * .14, H * .2, 22, '#ffffff', 4); flake(W * .86, H * .78, 26, '#ffffff', 4); flake(W * .84, H * .18, 16, '#ffffff', 3); dots(16, 1); }); return; }
+  if (pic === 'birds') {   // 12.12.2026 (серия 60 «Почему птички зимой круглые?!»): слева летом — худенький воробей на зелёной веточке, пёрышки прижаты, солнышко; справа зимой — тот же воробей на снежной ветке, круглый пушистый шарик, внутри пунктир — сама птичка такого же размера, между пёрышками голубые кружочки воздуха, вокруг тёплое свечение
+    const bird = (x, y, s, fat) => { g.save(); g.lineJoin = 'round';
+      const bx = fat ? 44 : 30, by = fat ? 40 : 21;
+      g.fillStyle = '#7a4e2a'; g.beginPath(); g.moveTo(x + bx * .7 * s, y - 4 * s); g.lineTo(x + (bx + 30) * s, y + (fat ? 6 : 10) * s); g.lineTo(x + (bx + 26) * s, y + (fat ? 18 : 20) * s); g.lineTo(x + bx * .6 * s, y + 10 * s); g.closePath(); g.fill();   // хвостик
+      if (fat) { g.fillStyle = 'rgba(255,190,90,.28)'; g.beginPath(); g.ellipse(x, y - 8 * s, (bx + 16) * s, (by + 16) * s, 0, 0, 7); g.fill();   // тепло вокруг
+        g.fillStyle = '#a8743f'; for (let i = 0; i < 26; i++) { const a = i / 26 * 6.283; g.beginPath(); g.arc(x + Math.cos(a) * bx * s, y - 8 * s + Math.sin(a) * by * s, 9 * s, 0, 7); g.fill(); } }   // пушистый край
+      g.fillStyle = '#a8743f'; g.strokeStyle = '#5a3a1e'; g.lineWidth = 3; g.beginPath(); g.ellipse(x, y - (fat ? 8 : 0) * s, bx * s, by * s, fat ? 0 : -.12, 0, 7); g.fill(); g.stroke();   // тело
+      g.fillStyle = '#f1e2c6'; g.beginPath(); g.ellipse(x - bx * .3 * s, y + (fat ? 6 : 6) * s, bx * .55 * s, by * .6 * s, 0, 0, 7); g.fill();   // светлый животик
+      g.fillStyle = '#6e4423'; g.beginPath(); g.ellipse(x + bx * .2 * s, y - (fat ? 12 : 4) * s, bx * .5 * s, by * .42 * s, -.25, 0, 7); g.fill();   // крылышко
+      g.strokeStyle = '#3e2814'; g.lineWidth = 2; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(x + (bx * .02 + i * 6) * s, y - (fat ? 16 : 7) * s + i * 4 * s); g.lineTo(x + (bx * .5 + i * 6) * s, y - (fat ? 8 : 2) * s + i * 4 * s); g.stroke(); }
+      const hx = x - bx * (fat ? .55 : .85) * s, hy = y - (fat ? by * .75 : by * 1.05) * s, hr = (fat ? 17 : 15) * s;   // голова
+      g.fillStyle = '#a8743f'; g.strokeStyle = '#5a3a1e'; g.lineWidth = 3; g.beginPath(); g.arc(hx, hy, hr, 0, 7); g.fill(); g.stroke();
+      g.fillStyle = '#7a4e2a'; g.beginPath(); g.arc(hx, hy - hr * .25, hr * .85, Math.PI * 1.05, Math.PI * 1.95); g.fill();   // шапочка
+      g.fillStyle = '#e8a52a'; g.beginPath(); g.moveTo(hx - hr * .85, hy - 2 * s); g.lineTo(hx - hr * 1.55, hy + 2 * s); g.lineTo(hx - hr * .85, hy + 5 * s); g.closePath(); g.fill();   // клювик
+      g.fillStyle = '#1e1a18'; g.beginPath(); g.arc(hx - hr * .35, hy - 2 * s, 3.4 * s, 0, 7); g.fill(); g.fillStyle = '#ffffff'; g.beginPath(); g.arc(hx - hr * .42, hy - 3.4 * s, 1.2 * s, 0, 7); g.fill();
+      if (!fat) { g.strokeStyle = '#c47a2a'; g.lineWidth = 3; for (const dx of [-6, 6]) { g.beginPath(); g.moveTo(x + dx * s, y + by * .9 * s); g.lineTo(x + dx * s, y + (by + 12) * s); g.stroke(); } }   // лапки (зимой спрятаны в пёрышки)
+      if (fat) { g.setLineDash([7 * s, 6 * s]); g.strokeStyle = '#3e2814'; g.lineWidth = 2.5; g.beginPath(); g.ellipse(x + 2 * s, y - 2 * s, 30 * s, 21 * s, -.12, 0, 7); g.stroke(); g.setLineDash([]);   // сама птичка внутри — такая же, как летом
+        for (const [dx, dy, rr] of [[-34, -26, 6], [30, -30, 5.5], [38, 2, 6], [-38, 8, 5], [14, 26, 5.5], [-14, -40, 5], [36, -16, 4.5], [-24, 26, 4.5]]) { g.fillStyle = 'rgba(150,215,255,.95)'; g.strokeStyle = '#ffffff'; g.lineWidth = 2; g.beginPath(); g.arc(x + dx * s, y - 8 * s + dy * s, rr * s, 0, 7); g.fill(); g.stroke(); } }   // воздух между пёрышками
+      g.restore(); };
+    const branch = (x0, x1, y, col, snow) => { g.strokeStyle = col; g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y - 6); g.stroke();
+      if (snow) { for (let i = 0; i < 9; i++) blob(x0 + (x1 - x0) * (.06 + i * .11), y - 8 - (i % 2) * 2, 16, 7, ['#ffffff', '#f3f8fd'][i % 2], 1); }
+      else for (let i = 0; i < 5; i++) blob(x0 + (x1 - x0) * (.1 + i * .2), y - 10 - (i % 2) * 8, 13, 7, ['#4caf50', '#66bb6a', '#3d9b45'][i % 3], 1); };
+    layer(0, .28, () => { g.save(); g.beginPath(); g.rect(0, 0, W / 2, H); g.clip(); for (let i = 0; i < 45; i++) blob(r() * W * .5, r() * H, 26 + r() * 24, 10 + r() * 8, ['#9fd3f5', '#b4ddf7', '#a8e0b0'][i % 3], .6); sunAt(W * .1, H * .14, 13); g.restore(); });
+    layer(.22, .5, () => { branch(W * .04, W * .46, H * .74, '#7a4a2a', false); bird(W * .25, H * .6, 1.25, false); });
+    layer(.48, .72, () => { g.save(); g.beginPath(); g.rect(W / 2, 0, W / 2, H); g.clip(); for (let i = 0; i < 45; i++) blob(W * .5 + r() * W * .5, r() * H, 26 + r() * 24, 10 + r() * 8, ['#7fb2e8', '#93bfee', '#a9cdf2'][i % 3], .7); for (let i = 0; i < 14; i++) blob(W * .52 + r() * W * .46, r() * H * .5, 2.5, 2.5, '#ffffff', 1); g.restore();
+      g.strokeStyle = '#c4553f'; g.lineWidth = 4; g.beginPath(); g.moveTo(W * .5, H * .04); g.lineTo(W * .5, H * .96); g.stroke(); });
+    layer(.7, 1.001, () => { branch(W * .54, W * .96, H * .8, '#6a3e22', true); for (let i = 0; i < 30; i++) blob(W * .52 + r() * W * .46, H * .88 + r() * H * .12, 30 + r() * 20, 9 + r() * 6, ['#ffffff', '#eaf3fc'][i % 2], .9); bird(W * .76, H * .64, 1.2, true); }); return; }
   if (pic === 'icicles') {   // 11.12.2026 (серия 59 «Почему сосульки растут вниз?!»): край крыши со снегом, с него свисают сосульки острием вниз; солнышко греет — капелька бежит по сосульке к самому кончику (пунктир вниз) и висит там
     layer(0, .3, () => { winterBg(); });
     layer(.2, .55, () => { g.fillStyle = '#b84a3a'; g.beginPath(); g.moveTo(-10, H * .06); g.lineTo(W + 10, H * .18); g.lineTo(W + 10, H * .3); g.lineTo(-10, H * .2); g.closePath(); g.fill();   // крыша
