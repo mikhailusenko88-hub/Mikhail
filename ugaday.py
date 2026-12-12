@@ -71,12 +71,19 @@ def main():
     cx, cy, z0 = (float(x) for x in (sys.argv[6:9] if len(sys.argv) >= 9 else (0.5, 0.5, 0.12)))
     img = cv2.cvtColor(np.array(Image.open(src).convert("RGB")), cv2.COLOR_RGB2BGR)
     ih, iw = img.shape[:2]
-    # конечный кадр — самый большой 9:16, влезающий в фото
-    w1 = min(iw, ih * W / H)
-    h1 = w1 * H / W
+    # конечный кадр — фото целиком (по ширине или высоте), вокруг — размытая копия
+    w1 = max(iw, ih * W / H)
     w0 = max(iw * z0, 360)
     ex1, ey1 = iw / 2, ih / 2
     ex0, ey0 = cx * iw, cy * ih
+    k = max(W / iw, H / ih)
+    bg = cv2.resize(img, (int(iw * k) + 2, int(ih * k) + 2), interpolation=cv2.INTER_AREA)
+    oy, ox = (bg.shape[0] - H) // 2, (bg.shape[1] - W) // 2
+    bg = bg[oy:oy + H, ox:ox + W]
+    small = cv2.resize(bg, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    bg = cv2.resize(cv2.GaussianBlur(small, (0, 0), 9), (W, H), interpolation=cv2.INTER_LINEAR)
+    bg = (bg * 0.55).astype(np.uint8)
+    ones = np.full((ih, iw), 255, np.uint8)
 
     hook = text_layer(["ЧТО ЭТО?"], 150, 170)
     sub = text_layer(["Угадай, пока камера отъезжает"], 54, 360, font=FM, stroke=5)
@@ -105,11 +112,15 @@ def main():
         ch = cw * H / W
         x = ex0 + (ex1 - ex0) * u
         y = ey0 + (ey1 - ey0) * u
-        x = min(max(x, cw / 2), iw - cw / 2)
-        y = min(max(y, ch / 2), ih - ch / 2)
+        x = min(max(x, cw / 2), iw - cw / 2) if cw <= iw else iw / 2
+        y = min(max(y, ch / 2), ih - ch / 2) if ch <= ih else ih / 2
         M = np.float32([[W / cw, 0, -(x - cw / 2) * W / cw], [0, H / ch, -(y - ch / 2) * H / ch]])
-        fr = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC if cw < W else cv2.INTER_AREA,
-                            borderMode=cv2.BORDER_REFLECT)
+        fl = cv2.INTER_CUBIC if cw < W else cv2.INTER_AREA
+        fr = cv2.warpAffine(img, M, (W, H), flags=fl, borderMode=cv2.BORDER_CONSTANT)
+        if cw > iw or ch > ih:
+            a = cv2.warpAffine(ones, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+            a3 = cv2.merge([a, a, a])
+            fr = cv2.add(cv2.multiply(fr, a3, scale=1 / 255), cv2.multiply(bg, 255 - a3, scale=1 / 255))
         if t < T_REVEAL:
             fr = over(fr, hook, ease(t / 0.3))
             fr = over(fr, sub, ease((t - 0.3) / 0.4) * (1 - ease((t - 6.5) / 0.4)))
