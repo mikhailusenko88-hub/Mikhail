@@ -509,6 +509,27 @@ elif N in ('59', '59b'):   # «один крупно»: яркий зимний 
     items = [dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.86, bottom=1.08, h=1.0, dx=.03, dy=.03, minh=.9, rot=-3, ff=.5),
              dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.12, bottom=.95, h=.50, dx=.04, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Рон', 'Филя']; SPX = (.52, .74); rim = (255, 220, 170); rk = .5; snow = True
+elif N in ('60', '60b'):   # «двое»: розово-золотой зимний вечер, воробей Чирик крупно слева — круглый пушистый шарик в тёплом сиянии, вокруг голубые пузырьки воздуха; Филя крупно справа смеётся; между ними пёрышко в сиянии
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 60', ['ПОЧЕМУ ПТИЧКИ', 'ЗИМОЙ КРУГЛЫЕ?!'], float(os.environ.get('V6_MW', .56)), 96, 'center'
+    cv = yarko.bright_scene(el, 'winter_evening', zoom=(0.50, 0.40, 1.25), sky=False, sun=None, blur=2.6)
+    sky(cv, [(96, 54, 168), (206, 92, 150), (252, 150, 110), (255, 206, 150)], h0=.62, a0=250)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — тёплый сиреневый, не белое на белом
+    for y in range(int(BH * .52), BH, 3): t = (y - BH * .52) / (BH * .48); d.rectangle([0, y, BW, y + 3], fill=(170, 110, 190, int(90 * t)))
+    cv.alpha_composite(L)
+    CX = float(os.environ.get('V6_CX', .27))
+    glow(cv, CX, .44, .34, col=(255, 200, 130), a=200); glow(cv, CX, .44, .17, col=(255, 236, 200), a=150)
+    FX, FY = float(os.environ.get('V6_FX', .55)), float(os.environ.get('V6_FY', .44))
+    glow(cv, FX, FY, .20, col=(200, 236, 255), a=150)
+    obj = A.layer(); paste_h(obj, os.path.join(el, 'v_feather_GLAVNOE.png'), .40, FX, FY + .20, rot=-28, bri=1.05, sat=1.15)
+    BY = float(os.environ.get('V6_BY', .74)); d = ImageDraw.Draw(obj)   # снежная ветка, на ней сидит Чирик
+    d.line([(-10, BH * (BY + .02)), (BW * .56, BH * (BY - .03))], fill=(92, 56, 30, 255), width=int(BH * .045)); d.line([(BW * .42, BH * (BY - .015)), (BW * .52, BH * (BY - .10))], fill=(92, 56, 30, 255), width=int(BH * .022))
+    for i in range(12): x = (i + .3) / 12 * .56; y = BY + .02 - .05 * x / .56 - .028; r_ = BH * .022; d.ellipse([BW * x - r_ * 1.8, BH * y - r_, BW * x + r_ * 1.8, BH * y + r_], fill=(252, 250, 255, 255))
+    def chirik():
+        im = yarko.defringe(yarko.pop(sprite(os.path.join(el, 'g6_Чирик_smeh.png'), tk=0), bri=1.06, sat=1.18, con=1.08))
+        return im
+    items = [dict(name='Чирик', im=chirik(), cx=CX, bottom=BY - .02, h=float(os.environ.get('V6_CH', .60)), dx=.03, dy=.01, minh=.92, rot=2, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.84, bottom=1.08, h=.92, dx=.03, dy=.03, minh=.88, rot=-3, ff=.5)]
+    order = ['OBJ', 'Чирик', 'Филя']; SPX = (FX, FY); rim = (255, 214, 160); rk = .5; snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -554,6 +575,13 @@ if N in ('54',):   # румянец: мягкие красные пятна на
             L = A.layer(); d = ImageDraw.Draw(L)
             for i in range(10): q = 1 - i / 10; d.ellipse([cx_ - rr * q, cy_ - rr * q * .7, cx_ + rr * q, cy_ + rr * q * .7], fill=(255, 50, 85, int(40 + 15 * i)))
             cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(float(rr) * .35)))
+if N in ('60', '60b'):   # голубые пузырьки воздуха между пёрышками — по краю Чирика (как на рисунке в серии)
+    r = R['Чирик']; cx_, top_, hh = r['cx'], r['bottom'] - r['h'], r['h']; L = A.layer(); d = ImageDraw.Draw(L)
+    for (u, v, q) in ((-.30, .30, .030), (.30, .26, .026), (-.36, .52, .024), (.36, .50, .028), (-.26, .72, .022), (.30, .74, .024), (-.08, .10, .020), (.16, .08, .018)):
+        x0, y0, rr = (cx_ + u * hh * BH / BW) * BW, (top_ + v * hh) * BH, q * BH
+        d.ellipse([x0 - rr, y0 - rr, x0 + rr, y0 + rr], fill=(150, 215, 255, 235), outline=(255, 255, 255, 255), width=int(3 * S))
+        d.ellipse([x0 - rr * .5, y0 - rr * .55, x0 - rr * .1, y0 - rr * .15], fill=(255, 255, 255, 230))
+    cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
