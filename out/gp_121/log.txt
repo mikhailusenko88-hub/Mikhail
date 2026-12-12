@@ -1,0 +1,244 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/gp_121/f_0121.jpg'
+Time: 00:19.39 (Saving: 00:00.16)
+
+кадр 121
+Saved: 'out/gp_121/f_0122.jpg'
+Time: 00:18.61 (Saving: 00:00.08)
+
+кадр 122
+Saved: 'out/gp_121/f_0123.jpg'
+Time: 00:18.62 (Saving: 00:00.08)
+
+кадр 123
+Saved: 'out/gp_121/f_0124.jpg'
+Time: 00:18.64 (Saving: 00:00.08)
+
+кадр 124
+Saved: 'out/gp_121/f_0125.jpg'
+Time: 00:18.64 (Saving: 00:00.08)
+
+кадр 125
+Saved: 'out/gp_121/f_0126.jpg'
+Time: 00:18.66 (Saving: 00:00.08)
+
+кадр 126
+Saved: 'out/gp_121/f_0127.jpg'
+Time: 00:18.68 (Saving: 00:00.08)
+
+кадр 127
+Saved: 'out/gp_121/f_0128.jpg'
+Time: 00:18.64 (Saving: 00:00.08)
+
+кадр 128
+Saved: 'out/gp_121/f_0129.jpg'
+Time: 00:18.71 (Saving: 00:00.08)
+
+кадр 129
+Saved: 'out/gp_121/f_0130.jpg'
+Time: 00:18.66 (Saving: 00:00.08)
+
+кадр 130
+Saved: 'out/gp_121/f_0131.jpg'
+Time: 00:18.63 (Saving: 00:00.08)
+
+кадр 131
+Saved: 'out/gp_121/f_0132.jpg'
+Time: 00:18.72 (Saving: 00:00.08)
+
+кадр 132
+Saved: 'out/gp_121/f_0133.jpg'
+Time: 00:18.56 (Saving: 00:00.08)
+
+кадр 133
+Saved: 'out/gp_121/f_0134.jpg'
+Time: 00:19.01 (Saving: 00:00.08)
+
+кадр 134
+Saved: 'out/gp_121/f_0135.jpg'
+Time: 00:19.15 (Saving: 00:00.08)
+
+кадр 135
+Saved: 'out/gp_121/f_0136.jpg'
+Time: 00:19.24 (Saving: 00:00.08)
+
+кадр 136
+Saved: 'out/gp_121/f_0137.jpg'
+Time: 00:19.28 (Saving: 00:00.08)
+
+кадр 137
+Saved: 'out/gp_121/f_0138.jpg'
+Time: 00:19.33 (Saving: 00:00.08)
+
+кадр 138
+Saved: 'out/gp_121/f_0139.jpg'
+Time: 00:19.41 (Saving: 00:00.09)
+
+кадр 139
+Saved: 'out/gp_121/f_0140.jpg'
+Time: 00:19.48 (Saving: 00:00.08)
+
+кадр 140
+Saved: 'out/gp_121/f_0141.jpg'
+Time: 00:19.53 (Saving: 00:00.08)
+
+кадр 141
+Saved: 'out/gp_121/f_0142.jpg'
+Time: 00:19.52 (Saving: 00:00.08)
+
+кадр 142
+Saved: 'out/gp_121/f_0143.jpg'
+Time: 00:19.65 (Saving: 00:00.08)
+
+кадр 143
+Saved: 'out/gp_121/f_0144.jpg'
+Time: 00:19.72 (Saving: 00:00.08)
+
+кадр 144
+Saved: 'out/gp_121/f_0145.jpg'
+Time: 00:19.90 (Saving: 00:00.08)
+
+кадр 145
+Saved: 'out/gp_121/f_0146.jpg'
+Time: 00:19.92 (Saving: 00:00.08)
+
+кадр 146
+Saved: 'out/gp_121/f_0147.jpg'
+Time: 00:20.03 (Saving: 00:00.08)
+
+кадр 147
+Saved: 'out/gp_121/f_0148.jpg'
+Time: 00:20.11 (Saving: 00:00.08)
+
+кадр 148
+Saved: 'out/gp_121/f_0149.jpg'
+Time: 00:20.08 (Saving: 00:00.08)
+
+кадр 149
+Saved: 'out/gp_121/f_0150.jpg'
+Time: 00:20.10 (Saving: 00:00.08)
+
+кадр 150
+Saved: 'out/gp_121/f_0151.jpg'
+Time: 00:20.04 (Saving: 00:00.08)
+
+кадр 151
+Saved: 'out/gp_121/f_0152.jpg'
+Time: 00:19.91 (Saving: 00:00.08)
+
+кадр 152
+Saved: 'out/gp_121/f_0153.jpg'
+Time: 00:19.82 (Saving: 00:00.08)
+
+кадр 153
+Saved: 'out/gp_121/f_0154.jpg'
+Time: 00:19.78 (Saving: 00:00.08)
+
+кадр 154
+Saved: 'out/gp_121/f_0155.jpg'
+Time: 00:19.59 (Saving: 00:00.08)
+
+кадр 155
+Saved: 'out/gp_121/f_0156.jpg'
+Time: 00:19.45 (Saving: 00:00.09)
+
+кадр 156
+Saved: 'out/gp_121/f_0157.jpg'
+Time: 00:19.23 (Saving: 00:00.08)
+
+кадр 157
+Saved: 'out/gp_121/f_0158.jpg'
+Time: 00:19.12 (Saving: 00:00.08)
+
+кадр 158
+Saved: 'out/gp_121/f_0159.jpg'
+Time: 00:19.00 (Saving: 00:00.08)
+
+кадр 159
+Saved: 'out/gp_121/f_0160.jpg'
+Time: 00:18.88 (Saving: 00:00.08)
+
+кадр 160
+Saved: 'out/gp_121/f_0161.jpg'
+Time: 00:18.67 (Saving: 00:00.08)
+
+кадр 161
+Saved: 'out/gp_121/f_0162.jpg'
+Time: 00:18.57 (Saving: 00:00.08)
+
+кадр 162
+Saved: 'out/gp_121/f_0163.jpg'
+Time: 00:18.52 (Saving: 00:00.08)
+
+кадр 163
+Saved: 'out/gp_121/f_0164.jpg'
+Time: 00:18.31 (Saving: 00:00.08)
+
+кадр 164
+Saved: 'out/gp_121/f_0165.jpg'
+Time: 00:18.21 (Saving: 00:00.08)
+
+кадр 165
+Saved: 'out/gp_121/f_0166.jpg'
+Time: 00:18.12 (Saving: 00:00.08)
+
+кадр 166
+Saved: 'out/gp_121/f_0167.jpg'
+Time: 00:18.02 (Saving: 00:00.08)
+
+кадр 167
+Saved: 'out/gp_121/f_0168.jpg'
+Time: 00:17.89 (Saving: 00:00.08)
+
+кадр 168
+Saved: 'out/gp_121/f_0169.jpg'
+Time: 00:17.81 (Saving: 00:00.08)
+
+кадр 169
+Saved: 'out/gp_121/f_0170.jpg'
+Time: 00:17.80 (Saving: 00:00.08)
+
+кадр 170
+Saved: 'out/gp_121/f_0171.jpg'
+Time: 00:17.78 (Saving: 00:00.08)
+
+кадр 171
+Saved: 'out/gp_121/f_0172.jpg'
+Time: 00:17.76 (Saving: 00:00.08)
+
+кадр 172
+Saved: 'out/gp_121/f_0173.jpg'
+Time: 00:17.79 (Saving: 00:00.08)
+
+кадр 173
+Saved: 'out/gp_121/f_0174.jpg'
+Time: 00:17.70 (Saving: 00:00.08)
+
+кадр 174
+Saved: 'out/gp_121/f_0175.jpg'
+Time: 00:17.69 (Saving: 00:00.08)
+
+кадр 175
+Saved: 'out/gp_121/f_0176.jpg'
+Time: 00:17.67 (Saving: 00:00.08)
+
+кадр 176
+Saved: 'out/gp_121/f_0177.jpg'
+Time: 00:17.72 (Saving: 00:00.08)
+
+кадр 177
+Saved: 'out/gp_121/f_0178.jpg'
+Time: 00:17.73 (Saving: 00:00.08)
+
+кадр 178
+Saved: 'out/gp_121/f_0179.jpg'
+Time: 00:17.70 (Saving: 00:00.08)
+
+кадр 179
+Saved: 'out/gp_121/f_0180.jpg'
+Time: 00:17.78 (Saving: 00:00.08)
+
+кадр 180
+готово 60
+
+Blender quit
