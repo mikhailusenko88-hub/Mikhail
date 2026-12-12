@@ -46,6 +46,7 @@ sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 93
 sc.view_settings.view_transform = "AgX"
 sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.exposure = -1.3
 
 
 def mat(name, rgb, rough=0.6, metal=0.0, tex=None):
@@ -87,15 +88,17 @@ def ground_grid(nt, b):
     br.inputs["Row Height"].default_value = 10.0
     br.inputs["Mortar Size"].default_value = 0.12
     br.inputs["Mortar Smooth"].default_value = 0.3
-    br.inputs["Color1"].default_value = (0.52, 0.55, 0.50, 1)
-    br.inputs["Color2"].default_value = (0.50, 0.53, 0.48, 1)
-    br.inputs["Mortar"].default_value = (0.66, 0.68, 0.64, 1)
+    br.inputs["Color1"].default_value = (0.16, 0.24, 0.12, 1)
+    br.inputs["Color2"].default_value = (0.15, 0.23, 0.11, 1)
+    br.inputs["Mortar"].default_value = (0.30, 0.36, 0.26, 1)
     nt.links.new(br.outputs["Color"], b.inputs["Base Color"])
 
 
 def add(fn, parent=None, m=None, **kw):
     fn(**kw)
     o = bpy.context.active_object
+    if "scale" in kw:
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     if m:
         o.data.materials.append(m)
     if parent:
@@ -124,10 +127,10 @@ sky.sun_rotation = math.radians(200)
 sky.air_density = 1.2
 sky.dust_density = 1.5
 wn.links.new(sky.outputs["Color"], wn.nodes["Background"].inputs["Color"])
-wn.nodes["Background"].inputs["Strength"].default_value = 0.35
+wn.nodes["Background"].inputs["Strength"].default_value = 0.25
 bpy.ops.object.light_add(type="SUN", rotation=(math.radians(55), 0, math.radians(-30)))
 sun = bpy.context.active_object
-sun.data.energy = 3.2
+sun.data.energy = 2.2
 sun.data.angle = math.radians(1.5)
 
 # ---------- объекты ----------
@@ -205,6 +208,11 @@ for st in STAGES:
     if f0 > 2:
         o.scale = (1, 1, 0.0001)
         o.keyframe_insert("scale", frame=1)
+    for ch in [o] + list(o.children_recursive):
+        ch.hide_render = f0 > 2
+        ch.keyframe_insert("hide_render", frame=1)
+        ch.hide_render = False
+        ch.keyframe_insert("hide_render", frame=max(2, f0))
 
 # ---------- камера: держит в кадре всё, что уже стоит ----------
 cam_d = bpy.data.cameras.new("cam")
@@ -220,6 +228,8 @@ HF = 2 * math.atan(18 * W / H / 35)
 
 def frame_for(st):
     x0, x1, h = -2.0, st["x1"] + 3, st["h"]
+    if st["key"] == "man":
+        x0, x1, h = -1.3, 1.3, 2.4
     wid = x1 - x0
     d = max(wid / 2 / math.tan(HF / 2) * 1.08, h / (2 * math.tan(VF / 2)) / 0.70)
     vis = 2 * d * math.tan(VF / 2)

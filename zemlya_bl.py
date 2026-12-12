@@ -84,6 +84,9 @@ def cut(o, cutter):
     md.operation = "DIFFERENCE"
     md.object = cutter
     md.solver = "EXACT"
+    bpy.context.view_layer.objects.active = o
+    bpy.ops.object.modifier_apply(modifier="cut")
+    bpy.ops.object.shade_smooth_by_angle(angle=math.radians(35))
 
 
 # вырез: четверть x>0, y<0 (к камере)
@@ -91,6 +94,7 @@ bpy.ops.mesh.primitive_cube_add(size=1, location=(R, -R, 0), scale=(2 * R, 2 * R
 cutter = bpy.context.active_object
 cutter.hide_render = True
 cutter.display_type = "WIRE"
+bpy.context.view_layer.update()
 
 layers = [  # радиус (доля R), цвет, свечение
     (1.000, None, 0),
@@ -100,6 +104,7 @@ layers = [  # радиус (доля R), цвет, свечение
     (0.192, (1.00, 0.85, 0.45), 6.0),     # внутреннее ядро
 ]
 for k, (fr, rgb, em) in enumerate(layers):
+    cutter.location = (R + 0.03 * k, -R - 0.03 * k, 0)
     bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=R * fr)
     s = bpy.context.active_object
     bpy.ops.object.shade_smooth()
@@ -120,7 +125,7 @@ m, nt, b = nodes_mat("hero")
 b.inputs["Emission Color"].default_value = (0.55, 0.9, 1.0, 1)
 b.inputs["Emission Strength"].default_value = 25
 hero_mat = m
-bpy.ops.mesh.primitive_uv_sphere_add(radius=0.22)
+bpy.ops.mesh.primitive_uv_sphere_add(radius=0.16)
 hero = bpy.context.active_object
 hero.data.materials.append(hero_mat)
 TRAIL = 10
@@ -178,7 +183,7 @@ def cam_pose(t):
     """0–3 с: близко к «дыре» на полюсе; 3–6 с: отъезд на всю Землю; дальше — общий план, лёгкий облёт."""
     az = math.radians(-45 + 8 * t / T_END)
     u = smooth((t - 2.5) / 3.5)
-    dist = 7 + (52 - 7) * u
+    dist = 7 + (46 - 7) * u
     tz = (R * 0.9) * (1 - u) + 0.0 * u
     el = math.radians(35 * (1 - u) + 12 * u)
     target = Vector((0, 0, tz))
