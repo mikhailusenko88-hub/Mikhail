@@ -21,7 +21,7 @@ OUT = Path("out") / NAME
 OUT.mkdir(parents=True, exist_ok=True)
 EV = float(A.get("ev", "-1.7"))
 LP = float(A.get("lp", "0.55"))
-R = float(A.get("r", "0.075"))                # радиус шара, м
+R = float(A.get("r", "0.09"))                # радиус шара, м
 LANES = [-0.28, 0.0, 0.28]
 NSTEP, STEP_H, STEP_D = 5, 0.12, 0.30
 TILT = math.radians(float(A.get("tilt", "11")))   # ступени наклонены к зрителю — шары сами катятся
@@ -100,6 +100,8 @@ rbw = sc.rigidbody_world
 rbw.point_cache.frame_start, rbw.point_cache.frame_end = 1, NF
 rbw.substeps_per_frame = 20
 rbw.solver_iterations = 20
+TS = float(A.get("slow", "0.5"))               # замедление: спуск ~4 с вместо 2
+rbw.time_scale = TS
 
 m_floor = mat("floor", (0.42, 0.44, 0.48), 0.5)
 floor = box("floor", -8, 8, -8, 8, -0.2, 0.0, m_floor)     # толстая плита — ничего не проваливается
@@ -140,8 +142,8 @@ gold = mat("gold", (1.0, 0.72, 0.28), 0.22, 1.0)
 BALLS = [dict(key="hard", x=LANES[0], col=(0.70, 0.02, 0.03), kind="rigid", label="0%"),
          dict(key="mid", x=LANES[1], col=(0.95, 0.62, 0.12), kind="cloth", t=float(A.get("tm", 25)),
               bend=float(A.get("bm", 3.0)), p=float(A.get("pm", 8.0)), label="50%"),
-         dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 5.0)),
-              bend=float(A.get("bs", 0.2)), p=float(A.get("ps", 3.0)), label="100%")]
+         dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 2.0)),
+              bend=float(A.get("bs", 0.15)), p=float(A.get("ps", 1.2)), label="100%")]
 VMASS, AIR = float(A.get("vm", 0.06)), float(A.get("air", 0.2))
 Y0, Z0 = Y_TOP - 0.08, Z_TOP + 0.2             # старт — уже в воздухе над верхней ступенью
 
@@ -207,6 +209,7 @@ for b in BALLS:
         s.shear_stiffness = b["t"] * 0.6
         s.bending_stiffness = b["bend"]
         s.tension_damping = s.compression_damping = 3.0
+        s.time_scale = TS
         s.use_pressure = True
         s.uniform_pressure_force = b["p"]
         md.collision_settings.use_collision = True
@@ -214,7 +217,8 @@ for b in BALLS:
         md.collision_settings.use_self_collision = False
         md.collision_settings.collision_quality = 4
         md.point_cache.frame_start, md.point_cache.frame_end = 1, NF
-        o.modifiers.new("sub", "SUBSURF").levels = 1
+        sub = o.modifiers.new("sub", "SUBSURF")
+        sub.levels, sub.render_levels = 0, 1          # в расчёте — точки ткани как есть, в рендере — гладко
     OBJ[b["key"]] = o
 
 # ---------------- Рождество: огоньки гирлянды (размыты глубиной резкости) и снег ----------------
@@ -273,10 +277,10 @@ cd.dof.aperture_fstop = 3.2
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CAM0, CAM1 = Vector((0.0, -1.75, 1.15)), Vector((0.0, -1.95, 0.85))
-TGT0, TGT1 = Vector((0, 0.35, 0.40)), Vector((0, -0.45, 0.18))
+CAM0, CAM1 = Vector((0.0, -1.25, 1.2)), Vector((0.0, -2.0, 0.78))
+TGT0, TGT1 = Vector((0, 0.42, 0.48)), Vector((0, -0.78, 0.12))
 for f in range(1, NF + 1):
-    u = (f - 1) / max(1, NF - 1)
+    u = min(1.0, max(0.0, (f - 8) / (NF * 0.62)))   # камера едет вниз вслед за шарами и встаёт к концу
     u = u * u * (3 - 2 * u)
     p = CAM0.lerp(CAM1, u)
     t = TGT0.lerp(TGT1, u)
@@ -297,19 +301,44 @@ elif fr == "all":
 else:
     frames = [int(x) for x in fr.split(",")]
 want = set(frames)
-last = max(frames) if "track" not in A else NF
+ANIM = A.get("anim")
+if ANIM:                                              # рендер по записи: физику выключить, точки — из файла
+    AN = np.load(ANIM)
+    for k, b in enumerate(BALLS):
+        o = OBJ[b["key"]]
+        if b["kind"] == "rigid":
+            bpy.context.view_layer.objects.active = o
+            bpy.ops.object.select_all(action="DESELECT")
+            o.select_set(True)
+            bpy.ops.rigidbody.object_remove()
+        else:
+            o.modifiers.remove(o.modifiers["cloth"])
+            o.location = (0, 0, 0)
+last = NF if ("sim" in A and not ANIM) else max(frames)
 track = np.zeros((NF, len(BALLS), 4), np.float32)     # x, y, z, сплющенность (0 — круглый)
-dg = bpy.context.evaluated_depsgraph_get()
+rec = {b["key"]: [] for b in BALLS}
 for f in range(1, last + 1):
+    if ANIM and f not in want:
+        continue
     sc.frame_set(f)
     dg = bpy.context.evaluated_depsgraph_get()
     for k, b in enumerate(BALLS):
-        o = OBJ[b["key"]].evaluated_get(dg)
+        o0 = OBJ[b["key"]]
+        if ANIM:
+            if b["kind"] == "rigid":
+                o0.matrix_world = __import__("mathutils").Matrix(AN[b["key"]][f - 1].tolist())
+            else:
+                o0.data.vertices.foreach_set("co", AN[b["key"]][f - 1].astype(np.float32).ravel())
+                o0.data.update()
+            continue
+        o = o0.evaluated_get(dg)
         if b["kind"] == "rigid":
             c = o.matrix_world.translation
             track[f - 1, k] = (c.x, c.y, c.z, 0.0)
+            rec[b["key"]].append(np.array(o.matrix_world, np.float32))
         else:
             me = o.to_mesh()
+            n = len(o0.data.vertices)
             P = np.empty(len(me.vertices) * 3, np.float32)
             me.vertices.foreach_get("co", P)
             P = P.reshape(-1, 3) @ np.array(o.matrix_world.to_3x3()).T + np.array(o.matrix_world.translation)
@@ -317,11 +346,15 @@ for f in range(1, last + 1):
             c = P.mean(0)
             ext = P.max(0) - P.min(0)
             track[f - 1, k] = (*c, float(1 - ext[2] / max(ext[0], ext[1], 1e-4)))
+            rec[b["key"]].append(P[:n].astype(np.float32))
     if f in want:
         sc.render.filepath = str(OUT / f"f_{f:04d}.jpg")
         bpy.ops.render.render(write_still=True)
         print("кадр", f, flush=True)
-np.savez(OUT / "track.npz", track=track[:last], fps=FPS, keys=np.array([b["key"] for b in BALLS]))
+if "sim" in A and not ANIM:
+    np.savez_compressed(OUT / "anim.npz", **{k: np.array(v) for k, v in rec.items()})
+if not ANIM:
+    np.savez(OUT / "track.npz", track=track[:last], fps=FPS, keys=np.array([b["key"] for b in BALLS]))
 # экранные точки подписей «0% / 50% / 100%» (над верхом лестницы) — для сборки
 from bpy_extras.object_utils import world_to_camera_view
 sc.frame_set(1)
