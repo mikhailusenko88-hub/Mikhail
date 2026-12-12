@@ -52,12 +52,12 @@ TOPICS = {
     "gory": dict(env="mountains", t_end=18.0,
                  hook="НАСКОЛЬКО ВЫСОК ЭВЕРЕСТ НА САМОМ ДЕЛЕ?",
                  fin="Самолёт летает на 10–11 км — выше Эвереста. Поэтому за бортом −50 °C",
-                 objs=[dict(key="burj", kind="burj", x=-1500, w=110, h=828, label="Бурдж-Халифа", size="828 м", t=0),
-                       dict(key="elbrus", kind="mountain", x=4500, w=9000, h=5642, label="Эльбрус", size="5 642 м", t=2.6,
-                            p=dict(r=4800, seed=3)),
-                       dict(key="everest", kind="mountain", x=14500, w=12000, h=8849, label="Эверест", size="8 849 м", t=5.6,
-                            p=dict(r=6500, seed=7)),
-                       dict(key="plane", kind="plane", x=8000, w=16000, h=10600, label="Самолёт", size="10–11 км", t=8.8,
+                 objs=[dict(key="burj", kind="burj", x=-3300, w=110, h=828, label="Бурдж-Халифа", size="828 м", t=0),
+                       dict(key="elbrus", kind="mountain", x=0, w=5000, h=5642, label="Эльбрус", size="5 642 м", t=2.6,
+                            p=dict(r=3100, seed=3)),
+                       dict(key="everest", kind="mountain", x=6200, w=6000, h=8849, label="Эверест", size="8 849 м", t=5.6,
+                            p=dict(r=4300, seed=7)),
+                       dict(key="plane", kind="plane", x=2500, w=2000, h=10600, label="Самолёт", size="10–11 км", t=8.8,
                             p=dict(z=10500))])}
 
 T = TOPICS[TOPIC]
@@ -138,7 +138,7 @@ def ground_mat(env):
     nz.inputs["Detail"].default_value = 6
     ramp = nt.nodes.new("ShaderNodeValToRGB")
     cols = {"city": [(0.10, 0.17, 0.06), (0.16, 0.24, 0.09)], "forest": [(0.07, 0.14, 0.05), (0.13, 0.20, 0.07)],
-            "mountains": [(0.18, 0.16, 0.12), (0.26, 0.24, 0.18)]}[env]
+            "mountains": [(0.17, 0.17, 0.11), (0.22, 0.21, 0.14)]}[env]
     ramp.color_ramp.elements[0].color = (*cols[0], 1)
     ramp.color_ramp.elements[1].color = (*cols[1], 1)
     nt.links.new(coords_xyz(nt), nz.inputs["Vector"])
@@ -166,9 +166,10 @@ def rock_mat(snow_z):
     nt.links.new(sp.outputs["Z"], mz.inputs[2])
     ramp = nt.nodes.new("ShaderNodeValToRGB")
     e = ramp.color_ramp.elements
-    e[0].position, e[0].color = 0.0, (0.20, 0.18, 0.15, 1)
-    e[1].position, e[1].color = 1.0, (0.92, 0.94, 0.98, 1)
-    e.new(0.97).color = (0.36, 0.33, 0.29, 1)
+    e[0].position, e[0].color = 0.0, (0.20, 0.19, 0.13, 1)       # как земля у подножия
+    e[1].position, e[1].color = 1.0, (0.92, 0.94, 0.98, 1)       # снег
+    e.new(0.25).color = (0.07, 0.065, 0.06, 1)                   # тёмные склоны
+    e.new(0.96).color = (0.16, 0.15, 0.14, 1)
     mr = nt.nodes.new("ShaderNodeMapRange")
     mr.inputs["From Min"].default_value = 0.0
     mr.inputs["From Max"].default_value = snow_z + 900
@@ -342,15 +343,16 @@ def b_tree(r, p):
 
 def b_mountain(r, p):
     h, rad, seed = p["h"], p["r"], p.get("seed", 1)
-    bpy.ops.mesh.primitive_grid_add(x_subdivisions=220, y_subdivisions=220, size=rad * 2.6)
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=260, y_subdivisions=260, size=rad * 2.05)
     o = bpy.context.active_object
     for v in o.data.vertices:
         x, y = v.co.x, v.co.y
         d = math.hypot(x, y) / rad
-        base = max(0.0, 1 - d) ** 1.6
+        base = max(0.0, 1 - d) ** 1.35
         n = noise.fractal(Vector((x / rad * 3 + seed * 10, y / rad * 3, seed)), 0.6, 2.2, 6)
         ridge = 1 - abs(noise.noise(Vector((x / rad * 1.6, y / rad * 1.6, seed * 3.1))))
-        v.co.z = max(0.0, h * base * (0.82 + 0.18 * ridge) + h * 0.07 * n * base)
+        n2 = noise.fractal(Vector((x / rad * 14, y / rad * 14, seed + 5)), 0.55, 2.0, 5)
+        v.co.z = max(0.0, h * base * (0.70 + 0.30 * ridge) + h * 0.14 * n * base + h * 0.025 * n2 * base ** 0.5)
     o.data.update()
     o.data.materials.append(rock_mat(h * 0.62))
     bpy.ops.object.shade_smooth()
@@ -365,7 +367,7 @@ def b_plane(r, p):
     add(bpy.ops.mesh.primitive_cube_add, r, white, size=1, location=(4, 0, z), scale=(10, 64, 0.8))
     add(bpy.ops.mesh.primitive_cube_add, r, white, size=1, location=(-32, 0, z + 6), scale=(8, 1, 12))
     trail = mat("trail", (1, 1, 1), 0.5, emit=0.6)
-    add(bpy.ops.mesh.primitive_cylinder_add, r, trail, vertices=12, radius=6, depth=6000, location=(-3035, 0, z),
+    add(bpy.ops.mesh.primitive_cylinder_add, r, trail, vertices=12, radius=14, depth=6000, location=(-3035, 0, z),
         rotation=(0, math.radians(90), 0))
 
 
@@ -416,7 +418,7 @@ for ob in OBJS:
     if ob["kind"] == "plane":                  # самолёт не растёт, а влетает
         for f in range(1, sc.frame_end + 1):
             u = ease((f - f0) / (2.0 * FPS))
-            o.location = (ob["x"] - 9000 * (1 - u), 0, 0)
+            o.location = (ob["x"] - 6000 * (1 - u), 0, 0)
             o.keyframe_insert("location", frame=f)
     else:
         for f in range(max(1, f0 - 1), f0 + int(GROW * FPS) + 2):
