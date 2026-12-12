@@ -492,6 +492,52 @@ def run_long(req, mode, t0):
                  json.dumps(meta, ensure_ascii=False, indent=1), name="long.txt")
 
 
+def run_sbornik(req, mode, t0):
+    """12.12.2026: сборник вышедших переписок (uz_sbornik.py), вертикальный, > 3:00 — обычное видео.
+    sbornik_test — собрать (+ кадры в status/sbornik/), sbornik — собрать и выложить. Имя: sbornik: top_1."""
+    import subprocess as sp
+    import uz_chats
+    import uz_sbornik
+    name = req.get("sbornik", "top_1")
+    state = json.loads(Path("state.json").read_text(encoding="utf-8"))
+    if mode == "sbornik" and name in state.get("sbornik_done", []):
+        write_status(f"ПРОПУСК: сборник {name} уже выложен", name="sbornik.txt")
+        return
+    out = (Path("long_out") / f"sbornik_{name}.mp4").resolve()
+    out.parent.mkdir(exist_ok=True)
+    total, meta = uz_sbornik.build(name, str(out), uz_chats.ensure_quotes(), log=log)
+    log(f"сборник {name}: {total:.0f} с, {out.stat().st_size / 1e6:.0f} МБ, собран за {time.time() - t0:.0f} с")
+    os.makedirs("status/sbornik", exist_ok=True)
+    for k, f in enumerate((0.01, 0.3, 0.98)):
+        sp.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{total * f:.1f}", "-i", str(out), "-frames:v", "1",
+                "-vf", "scale=540:-1", f"status/sbornik/{name}_{k}.jpg"])
+    if total <= 181:
+        write_status(f"СТОП: сборник {name} {total:.0f} с — это станет Shorts (нужно больше 3:00)", name="sbornik.txt")
+        return
+    if mode == "sbornik_test":
+        write_status(f"ТЕСТ ОК: сборник {name} собран ({total:.0f} с), не выложен",
+                     json.dumps(meta, ensure_ascii=False, indent=1), name="sbornik.txt")
+        return
+    import ytkey
+    if not ytkey.credentials():
+        write_status("ЖДУ ВХОД: канал не подключён", name="sbornik.txt")
+        return
+    import yt as ytmod
+    yt = ytmod.YT()
+    log("канал:", yt.channel())
+    vid = yt.upload(str(out), meta)
+    link = f"https://youtu.be/{vid}"
+    log("YouTube:", link)
+    pl = yt.to_playlist(vid, "Eng kulgili yozishmalar · Toʻplam")
+    st = yt.status(vid)
+    state.setdefault("sbornik_done", []).append(name)
+    state.setdefault("sbornik_history", []).append({"name": name, "link": link, "title": meta["title"],
+                                                    "at": time.strftime("%Y-%m-%d %H:%M")})
+    Path("state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_status(f"ВЫЛОЖЕНО: сборник {name} {link} ({st.get('privacyStatus')}, {pl}), {total:.0f} с",
+                 json.dumps(meta, ensure_ascii=False, indent=1), name="sbornik.txt")
+
+
 def main():
     t0 = time.time()
     req = read_request()
@@ -505,6 +551,9 @@ def main():
         mode = req["mode"] = then
     if mode in ("long", "long_test"):    # 10.12.2026: сериал «Katta oila: Toʻy» (uz_serial.py, uz_long.py), 16:9
         run_long(req, mode, t0)
+        return
+    if mode in ("sbornik", "sbornik_test"):    # 12.12.2026: сборник переписок (uz_sbornik.py)
+        run_sbornik(req, mode, t0)
         return
     if mode == "probe":          # проверка чтения комментариев на чужом/старом ролике: probe: VIDEOID
         import comments_pub

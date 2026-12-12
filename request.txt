@@ -1,6 +1,6 @@
-# 2026-12-10 21:20 МСК — сериал «Katta oila: Toʻy», 1-я серия «Sovchilik»: собрать и выложить (Михаил: «делай одну, выложим, посмотрим»)
-mode: long    # test | publish | login | check | comments | probe | long_test | long
-episode: toy_1
+# 2026-12-12 — сборник «Eng kulgili oilaviy yozishmalar — TOP 9» (~3:13, вертикальный): собрать и выложить (Михаил: «сборник на 3 минуты… начнём»)
+mode: sbornik    # test | publish | login | check | comments | probe | long_test | long | sbornik_test | sbornik
+sbornik: top_1
 league: chat
 final: auto
 date: auto
