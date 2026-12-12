@@ -15,37 +15,30 @@
  "dur": 528.25,
  "lines": 132,
  "done": 132,
- "clear_avg": 93.2,
+ "clear_avg": 95.5,
  "low": [
-  11,
-  43,
-  71,
   78,
   79,
-  83,
   101,
   112,
-  131,
-  134,
   158,
   161,
   164,
-  188,
   189
  ],
  "stretched": [
   24,
   51,
   61,
-  64,
   139,
   146,
+  185,
   187
  ],
  "over": [
   146
  ],
- "minutes": 86.5,
+ "minutes": 180.8,
  "syl_ru": 4.4,
  "syl": 4.3,
  "len_ratio": 1.0,
@@ -92,7 +85,8 @@
    "window": 4.56,
    "ru_sec": 4.34,
    "syl_ru": 4.6,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48739438318"
   },
   {
    "i": 5,
@@ -117,7 +111,8 @@
    "window": 3.68,
    "ru_sec": 3.46,
    "syl_ru": 4.6,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 6,
@@ -142,7 +137,8 @@
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48739438318"
   },
   {
    "i": 7,
@@ -167,7 +163,8 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r48739438318"
   },
   {
    "i": 8,
@@ -188,7 +185,8 @@
    "window": 4.36,
    "ru_sec": 4.13,
    "syl_ru": 4.4,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48739438318"
   },
   {
    "i": 9,
@@ -197,23 +195,24 @@
    "ru": "А может, их ветер держит? Дует снизу и не пускает!",
    "text": "Oder hält sie der Wind? Er bläst von unten und lässt sie nicht runter!",
    "takes": [
-    3.1,
-    3.61
+    3.37,
+    3.45
    ],
    "src": "piper:",
-   "mos": 3.61,
-   "heard": "oder hält sie der Wind. Er blässt von unten und lässt sie nicht runter.",
-   "clear": 92.9,
-   "extra": 1,
-   "shift": 1.6,
+   "mos": 3.45,
+   "heard": "Oder hält sie der Wind, er bläst von unten und lässt sie nicht runter.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.1,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.72,
+   "sec": 3.6,
    "window": 4.5,
    "ru_sec": 4.29,
    "syl_ru": 3.5,
-   "syl": 4.6
+   "syl": 4.7,
+   "pick": "r48814756559"
   },
   {
    "i": 10,
@@ -238,7 +237,8 @@
    "window": 3.66,
    "ru_sec": 3.44,
    "syl_ru": 4.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 11,
@@ -246,20 +246,26 @@
    "t": 31.706,
    "ru": "Три догадки! Проверим каждую. Сначала догадка Рона. Ленивые ли снежинки?",
    "text": "Drei Ideen! Wir prüfen jede. Zuerst Rons Idee. Sind Schneeflocken faul?",
+   "takes": [
+    2.13,
+    2.48
+   ],
    "qrise": 3.0,
    "src": "mtl:de",
-   "heard": "Drei Ideen. Wir prüfen jede. Zuerst war uns Idee. Sind Schneeflocken faul?",
+   "mos": 2.48,
+   "heard": "Drei Ideen. Wir prüfen jede. Zuerst unsere Idee. Sind Schneeflocken faul?",
    "clear": 90.9,
-   "extra": 2,
-   "shift": 2.0,
-   "speed": 1.163,
-   "tempo": 1.11,
+   "extra": 1,
+   "shift": 1.9,
+   "speed": 1.234,
+   "tempo": 1.03,
    "over": 0.01,
    "sec": 4.6,
    "window": 4.59,
    "ru_sec": 4.37,
    "syl_ru": 5.5,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48814756559"
   },
   {
    "i": 12,
@@ -284,7 +290,8 @@
    "window": 4.86,
    "ru_sec": 4.64,
    "syl_ru": 4.3,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48739438318"
   },
   {
    "i": 13,
@@ -305,7 +312,8 @@
    "window": 5.5,
    "ru_sec": 4.17,
    "syl_ru": 4.6,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r48739438318"
   },
   {
    "i": 14,
@@ -326,7 +334,8 @@
    "window": 2.23,
    "ru_sec": 2.01,
    "syl_ru": 3.5,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48739438318"
   },
   {
    "i": 15,
@@ -351,7 +360,8 @@
    "window": 3.98,
    "ru_sec": 2.66,
    "syl_ru": 4.9,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 16,
@@ -371,7 +381,8 @@
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 3.4,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48739438318"
   },
   {
    "i": 18,
@@ -396,7 +407,8 @@
    "window": 3.57,
    "ru_sec": 3.35,
    "syl_ru": 3.6,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739438318"
   },
   {
    "i": 19,
@@ -421,7 +433,8 @@
    "window": 4.41,
    "ru_sec": 4.19,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739438318"
   },
   {
    "i": 20,
@@ -446,7 +459,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.0,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 21,
@@ -472,7 +486,8 @@
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 5.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48739438318"
   },
   {
    "i": 22,
@@ -498,7 +513,8 @@
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 4.1,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48739438318"
   },
   {
    "i": 23,
@@ -519,7 +535,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 3.3,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r48739438318"
   },
   {
    "i": 24,
@@ -544,7 +561,8 @@
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 25,
@@ -569,7 +587,8 @@
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 4.0,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48739438318"
   },
   {
    "i": 26,
@@ -594,7 +613,8 @@
    "window": 4.72,
    "ru_sec": 4.5,
    "syl_ru": 5.8,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48739438318"
   },
   {
    "i": 27,
@@ -619,7 +639,8 @@
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 4.2,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48739438318"
   },
   {
    "i": 33,
@@ -640,7 +661,8 @@
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 4.9,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739438318"
   },
   {
    "i": 34,
@@ -665,7 +687,8 @@
    "window": 4.15,
    "ru_sec": 1.93,
    "syl_ru": 5.2,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48739438318"
   },
   {
    "i": 35,
@@ -674,23 +697,24 @@
    "ru": "Вот пёрышко. Лёгкое-лёгкое. А вот камешек. Он тяжёлый.",
    "text": "Hier ist eine Feder. Ganz, ganz leicht. Und hier ist ein Stein. Der ist schwer.",
    "takes": [
-    2.35,
-    2.18
+    2.09,
+    2.11
    ],
    "src": "mtl:de",
-   "mos": 2.35,
-   "heard": "Hier ist eine Feder ganz, ganz leicht. Und hier ist ein Stein. Der ist Schreo.",
-   "clear": 93.3,
-   "extra": 1,
-   "shift": 2.3,
-   "speed": 1.197,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 4.01,
+   "mos": 2.11,
+   "heard": "Hier ist eine Feder. Ganz, ganz leicht. Und hier ist ein Stein. Der ist schwer.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 3.1,
+   "speed": 1.105,
+   "tempo": 1.01,
+   "over": 0.04,
+   "sec": 4.69,
    "window": 4.65,
    "ru_sec": 3.83,
    "syl_ru": 4.4,
-   "syl": 4.2
+   "syl": 3.6,
+   "pick": "r48814756559"
   },
   {
    "i": 36,
@@ -711,7 +735,8 @@
    "window": 5.59,
    "ru_sec": 3.17,
    "syl_ru": 3.8,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r48739438318"
   },
   {
    "i": 37,
@@ -732,7 +757,8 @@
    "window": 2.17,
    "ru_sec": 1.95,
    "syl_ru": 4.1,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48739438318"
   },
   {
    "i": 38,
@@ -757,7 +783,8 @@
    "window": 3.64,
    "ru_sec": 3.42,
    "syl_ru": 5.0,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48739438318"
   },
   {
    "i": 39,
@@ -783,7 +810,8 @@
    "window": 1.62,
    "ru_sec": 1.4,
    "syl_ru": 5.7,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48739438318"
   },
   {
    "i": 41,
@@ -808,7 +836,8 @@
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 5.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 42,
@@ -816,24 +845,21 @@
    "t": 127.928,
    "ru": "Воздух? Но я его не вижу!",
    "text": "Die Luft? Aber ich sehe sie nicht!",
-   "takes": [
-    3.39,
-    3.86
-   ],
    "src": "piper:",
-   "mos": 3.86,
-   "heard": "Die doof, aber ich sehe sie nicht.",
-   "clear": 85.7,
-   "extra": 1,
+   "mos": 3.95,
+   "heard": "die Luft, aber ich sehe sie nicht.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.0,
+   "sec": 1.7,
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 4.1,
-   "syl": 4.5
+   "syl": 5.3,
+   "pick": "r48814756559"
   },
   {
    "i": 43,
@@ -841,20 +867,26 @@
    "t": 130.414,
    "ru": "Воздух не ви́дно. Но он везде! Помаши лапой. Чувствуешь ветерок?",
    "text": "Luft kann man nicht sehen. Aber sie ist überall! Wedel mit der Pfote. Spürst du ein Lüftchen?",
+   "takes": [
+    2.13,
+    2.4
+   ],
    "qrise": 3.0,
    "src": "mtl:de",
-   "heard": "Luft kann man nicht sehen, aber sie ist überall. Wie denn mit der Pfote? Spürst du ein Luftchen?",
-   "clear": 94.1,
-   "extra": 2,
-   "shift": 1.9,
-   "speed": 1.02,
-   "tempo": 1.02,
+   "mos": 2.4,
+   "heard": "Luft kann man nicht sehen. Aber sie ist überall. Wedel mit der Pfote. Spürst du ein Luftchen?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.5,
+   "speed": 1.022,
+   "tempo": 1.06,
    "over": 0.0,
-   "sec": 5.52,
+   "sec": 5.51,
    "window": 5.52,
    "ru_sec": 3.7,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48814756559"
   },
   {
    "i": 44,
@@ -863,23 +895,24 @@
    "ru": "Чувствую! Воздух дует мне в нос!",
    "text": "Ich spür's! Die Luft bläst mir in die Nase!",
    "takes": [
-    3.53,
-    3.42
+    3.19,
+    3.04
    ],
    "src": "piper:",
-   "mos": 3.53,
-   "heard": "Ich spür's. Die Luft bist mir in die Nase.",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 3.19,
+   "heard": "Ich spür's. Die Luft bläst mir in die Nase.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.37,
+   "sec": 2.52,
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 2.9,
-   "syl": 4.2
+   "syl": 4.0,
+   "pick": "r48814756559"
   },
   {
    "i": 50,
@@ -888,24 +921,25 @@
    "ru": "Значит, моя догадка верная? Снежинка лёгкая, как пёрышко?",
    "text": "Also stimmt meine Idee? Die Schneeflocke ist leicht wie eine Feder?",
    "takes": [
-    2.99,
-    2.97
+    2.94,
+    2.96
    ],
    "qrise": 3.0,
    "src": "piper:",
-   "mos": 2.99,
-   "heard": "Also stimmt meine Idee. Die Schneeflock ist leicht wie eine Feder.",
-   "clear": 90.9,
-   "extra": 1,
-   "shift": 2.9,
-   "speed": 0.9,
+   "mos": 2.96,
+   "heard": "Also stimmt, meine Idee, die Schneeflocke ist leicht wie eine Feder.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.6,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.71,
+   "sec": 3.5,
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 5.1,
+   "pick": "r48814756559"
   },
   {
    "i": 51,
@@ -926,7 +960,8 @@
    "window": 4.56,
    "ru_sec": 4.34,
    "syl_ru": 5.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48739438318"
   },
   {
    "i": 52,
@@ -951,7 +986,8 @@
    "window": 4.41,
    "ru_sec": 4.19,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48739438318"
   },
   {
    "i": 58,
@@ -976,7 +1012,8 @@
    "window": 3.7,
    "ru_sec": 3.49,
    "syl_ru": 5.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739438318"
   },
   {
    "i": 59,
@@ -1001,7 +1038,8 @@
    "window": 6.55,
    "ru_sec": 2.23,
    "syl_ru": 4.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739438318"
   },
   {
    "i": 60,
@@ -1026,7 +1064,8 @@
    "window": 3.69,
    "ru_sec": 3.47,
    "syl_ru": 5.2,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48739438318"
   },
   {
    "i": 61,
@@ -1051,7 +1090,8 @@
    "window": 4.81,
    "ru_sec": 4.59,
    "syl_ru": 5.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48739438318"
   },
   {
    "i": 62,
@@ -1076,7 +1116,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739438318"
   },
   {
    "i": 63,
@@ -1085,23 +1126,24 @@
    "ru": "Как будто снежинка катается на воздухе!",
    "text": "Als ob die Schneeflocke auf der Luft reitet!",
    "takes": [
-    3.38,
-    3.76
+    2.91,
+    3.23
    ],
    "src": "piper:",
-   "mos": 3.76,
-   "heard": "Als ob die Schmähflocke auf der Luft reitet.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.0,
+   "mos": 3.23,
+   "heard": "Als ob die Schneeflocke auf der Luft reitet.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 3.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.28,
+   "sec": 2.52,
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.4,
+   "pick": "r48814756559"
   },
   {
    "i": 64,
@@ -1109,19 +1151,25 @@
    "t": 183.239,
    "ru": "Да! А камешек круглый и тяжёлый. Воздух его не удержит. Он падает сразу.",
    "text": "Ja! Aber der Stein ist rund und schwer. Die Luft kann ihn nicht halten. Er fällt sofort.",
+   "takes": [
+    2.59,
+    1.83
+   ],
    "src": "mtl:de",
-   "heard": "Ja, aber der Stein ist hundundschwer. Die Luft kann ihn nicht halten. Er fällt sofort.",
-   "clear": 82.4,
-   "extra": 1,
+   "mos": 2.59,
+   "heard": "Ja, aber der Stein ist rund und schwer. Die Luft kann ihn nicht halten. Er fällt sofort.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.113,
-   "tempo": 1.22,
-   "over": 0.01,
-   "sec": 4.71,
+   "speed": 1.226,
+   "tempo": 1.02,
+   "over": 0.0,
+   "sec": 4.7,
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 5.4,
-   "syl": 4.2
+   "syl": 4.3,
+   "pick": "r48814756559"
   },
   {
    "i": 65,
@@ -1146,7 +1194,8 @@
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739438318"
   },
   {
    "i": 66,
@@ -1167,7 +1216,8 @@
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 67,
@@ -1192,7 +1242,8 @@
    "window": 3.74,
    "ru_sec": 3.52,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48739438318"
   },
   {
    "i": 68,
@@ -1213,7 +1264,8 @@
    "window": 4.19,
    "ru_sec": 3.97,
    "syl_ru": 5.0,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739438318"
   },
   {
    "i": 69,
@@ -1238,7 +1290,8 @@
    "window": 5.02,
    "ru_sec": 4.8,
    "syl_ru": 4.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48739438318"
   },
   {
    "i": 71,
@@ -1246,19 +1299,25 @@
    "t": 208.317,
    "ru": "В окно не надо, Рон! В мяч играем только на у́лице!",
    "text": "Nicht ins Fenster, Ron! Ball spielen wir nur draußen!",
+   "takes": [
+    3.42,
+    3.57
+   ],
    "src": "piper:",
-   "heard": "Nicht ins Fenster ruhen, weil spielen wir nur draußen.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 3.57,
+   "heard": "Nicht ins Fenster, Ron. Alles spielen wir nur draußen.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.05,
+   "sec": 2.99,
    "window": 3.39,
    "ru_sec": 3.17,
    "syl_ru": 4.7,
-   "syl": 3.9
+   "syl": 4.0,
+   "pick": "r48814756559"
   },
   {
    "i": 77,
@@ -1267,19 +1326,20 @@
    "ru": "Сейчас покажу! Вот мой зонтик.",
    "text": "Ich zeig's euch! Hier ist mein Schirm.",
    "src": "piper:",
-   "mos": 3.42,
-   "heard": "Ich zeig's euch. Hier ist mein Schirn.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 1.6,
-   "speed": 0.828,
+   "mos": 3.9,
+   "heard": "Ich zeig's euch. Hier ist mein Schirm.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.28,
+   "sec": 1.98,
    "window": 3.55,
    "ru_sec": 2.23,
    "syl_ru": 4.0,
-   "syl": 3.1
+   "syl": 3.5,
+   "pick": "r48814756559"
   },
   {
    "i": 78,
@@ -1300,7 +1360,8 @@
    "window": 5.06,
    "ru_sec": 4.84,
    "syl_ru": 4.5,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739438318"
   },
   {
    "i": 79,
@@ -1320,7 +1381,8 @@
    "window": 3.56,
    "ru_sec": 3.34,
    "syl_ru": 3.6,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739438318"
   },
   {
    "i": 80,
@@ -1345,7 +1407,8 @@
    "window": 4.36,
    "ru_sec": 4.14,
    "syl_ru": 5.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 81,
@@ -1370,7 +1433,8 @@
    "window": 2.68,
    "ru_sec": 2.46,
    "syl_ru": 4.1,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48739438318"
   },
   {
    "i": 82,
@@ -1395,7 +1459,8 @@
    "window": 5.48,
    "ru_sec": 4.76,
    "syl_ru": 4.8,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48739438318"
   },
   {
    "i": 83,
@@ -1403,19 +1468,25 @@
    "t": 238.968,
    "ru": "Снежинка летит с тучи до земли́ долго-долго. Иногда целый час! А капелька дождя — всего несколько минут.",
    "text": "Eine Schneeflocke fliegt ganz lange von der Wolke bis zum Boden. Manchmal eine ganze Stunde! Und ein Regentropfen nur ein paar Minuten.",
+   "takes": [
+    1.85,
+    1.77
+   ],
    "src": "mtl:de",
-   "heard": "Eine Schneeflocke fliegt ganz lange von der Wolke bis zum Boden. Manchmal eine ganze Stunde und ein Regen trotzdem nur ein paar Minuten.",
+   "mos": 1.85,
+   "heard": "Eine Schneeflocke fliegt ganz lange von der Wolke bis zum Boden. Manchmal eine ganze Stunde. Und ein Legentopfen nur ein paar Minuten.",
    "clear": 95.5,
-   "extra": 2,
-   "shift": 0.0,
-   "speed": 1.367,
+   "extra": 1,
+   "shift": 2.3,
+   "speed": 1.45,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.78,
+   "sec": 5.55,
    "window": 5.95,
    "ru_sec": 5.72,
    "syl_ru": 5.8,
-   "syl": 6.4
+   "syl": 6.7,
+   "pick": "r48814756559"
   },
   {
    "i": 84,
@@ -1423,20 +1494,25 @@
    "t": 244.993,
    "ru": "Целый час? Это как мультик посмотреть!",
    "text": "Eine ganze Stunde? So lange wie ein Zeichentrickfilm!",
+   "takes": [
+    3.66,
+    3.6
+   ],
    "src": "piper:",
-   "mos": 3.78,
-   "heard": "Eine ganze Stunde, so lange wie ein Zeitentrickfilm.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 0.0,
+   "mos": 3.66,
+   "heard": "Eine ganze Stunde, so lange wie ein Zeichentrickfilm.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.9,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.06,
+   "sec": 2.8,
    "window": 3.57,
    "ru_sec": 3.35,
    "syl_ru": 3.3,
-   "syl": 4.9
+   "syl": 5.4,
+   "pick": "r48814756559"
   },
   {
    "i": 85,
@@ -1461,7 +1537,8 @@
    "window": 3.17,
    "ru_sec": 2.94,
    "syl_ru": 4.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 86,
@@ -1469,20 +1546,26 @@
    "t": 251.885,
    "ru": "А бывают снежинки быстрые?",
    "text": "Gibt es auch schnelle Schneeflocken?",
+   "takes": [
+    3.51,
+    3.36
+   ],
    "qrise": 3.0,
    "src": "piper:",
-   "heard": "Gibt es auch schnelle Schläflocken?",
-   "clear": 80.0,
-   "extra": 1,
+   "mos": 3.51,
+   "heard": "Gibt es auch schnelle Schneeflocken?",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.63,
+   "sec": 1.76,
    "window": 1.85,
    "ru_sec": 1.64,
    "syl_ru": 4.9,
-   "syl": 4.9
+   "syl": 4.5,
+   "pick": "r48814756559"
   },
   {
    "i": 87,
@@ -1507,7 +1590,8 @@
    "window": 4.96,
    "ru_sec": 4.74,
    "syl_ru": 5.1,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739438318"
   },
   {
    "i": 88,
@@ -1528,7 +1612,8 @@
    "window": 5.35,
    "ru_sec": 5.13,
    "syl_ru": 5.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 89,
@@ -1553,7 +1638,8 @@
    "window": 2.23,
    "ru_sec": 2.02,
    "syl_ru": 3.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48739438318"
   },
   {
    "i": 95,
@@ -1574,7 +1660,8 @@
    "window": 8.5,
    "ru_sec": 3.88,
    "syl_ru": 3.9,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48739438318"
   },
   {
    "i": 96,
@@ -1595,7 +1682,8 @@
    "window": 2.81,
    "ru_sec": 2.59,
    "syl_ru": 5.0,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 97,
@@ -1604,15 +1692,15 @@
    "ru": "Смотри́те, снежинка се́ла на окно! Какая красивая!",
    "text": "Schaut, eine Schneeflocke sitzt am Fenster! Wie schön!",
    "takes": [
-    3.91,
-    3.38
+    3.24,
+    2.96
    ],
    "src": "piper:",
-   "mos": 3.91,
-   "heard": "Schaut, eine Schilflocke sitzt am Fenster. Wie schön.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 2.8,
+   "mos": 3.24,
+   "heard": "Schaut, eine Schneeflocke sitzt am Fenster. Wie schön.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.2,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1620,7 +1708,8 @@
    "window": 3.85,
    "ru_sec": 3.63,
    "syl_ru": 4.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48814756559"
   },
   {
    "i": 98,
@@ -1645,7 +1734,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 2.9,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r48739438318"
   },
   {
    "i": 99,
@@ -1670,7 +1760,8 @@
    "window": 4.38,
    "ru_sec": 4.17,
    "syl_ru": 4.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739438318"
   },
   {
    "i": 100,
@@ -1678,24 +1769,21 @@
    "t": 292.959,
    "ru": "А можно снег есть? Он такой белый!",
    "text": "Darf man Schnee essen? Er ist so weiß!",
-   "takes": [
-    3.41,
-    3.51
-   ],
    "src": "piper:",
-   "mos": 3.51,
-   "heard": "Darf man Schnee essen? Er ist zu weiß.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 2.5,
-   "speed": 0.8,
+   "mos": 3.15,
+   "heard": "Darf man Schnee essen? Er ist so weiß.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.61,
+   "sec": 2.09,
    "window": 3.13,
    "ru_sec": 2.91,
    "syl_ru": 3.4,
-   "syl": 3.4
+   "syl": 4.3,
+   "pick": "r48814756559"
   },
   {
    "i": 101,
@@ -1715,7 +1803,8 @@
    "window": 5.33,
    "ru_sec": 5.11,
    "syl_ru": 4.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 102,
@@ -1740,7 +1829,8 @@
    "window": 4.76,
    "ru_sec": 4.54,
    "syl_ru": 3.3,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48739438318"
   },
   {
    "i": 108,
@@ -1766,7 +1856,8 @@
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 3.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48739438318"
   },
   {
    "i": 109,
@@ -1787,7 +1878,8 @@
    "window": 4.92,
    "ru_sec": 4.7,
    "syl_ru": 6.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48739438318"
   },
   {
    "i": 110,
@@ -1796,23 +1888,24 @@
    "ru": "Так и растёт снежинка — лучик за лучиком. А пото́м летит к нам.",
    "text": "So wächst eine Schneeflocke, Zacke um Zacke. Und dann fliegt sie zu uns.",
    "takes": [
-    2.59,
-    2.59
+    2.28,
+    2.15
    ],
    "src": "mtl:de",
-   "mos": 2.59,
-   "heard": "So wächst eine Schneeflocke zacke rum zacke und dann fliegt sie zu uns.",
-   "clear": 92.3,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.335,
+   "mos": 2.28,
+   "heard": "So wächst eine Schneeflocke zacke um zacke und dann fliegt sie zu uns.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.1,
+   "speed": 1.408,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.28,
+   "sec": 3.72,
    "window": 3.84,
    "ru_sec": 3.62,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 4.8,
+   "pick": "r48814756559"
   },
   {
    "i": 111,
@@ -1837,7 +1930,8 @@
    "window": 3.34,
    "ru_sec": 3.12,
    "syl_ru": 3.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48739438318"
   },
   {
    "i": 112,
@@ -1857,7 +1951,8 @@
    "window": 4.51,
    "ru_sec": 4.29,
    "syl_ru": 5.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739438318"
   },
   {
    "i": 113,
@@ -1866,23 +1961,24 @@
    "ru": "Пока пьём чай, загадка! Белая, лёгкая, летит медленно. На лапке тает. Что это?",
    "text": "Beim Tee ein Rätsel! Weiß, leicht, fällt langsam. Auf der Pfote schmilzt es. Was ist das?",
    "takes": [
-    2.78,
-    2.79
+    3.03,
+    2.66
    ],
    "src": "piper:",
-   "mos": 2.79,
-   "heard": "Ein Tee ein Rätsel. Weiß, leicht, fällt langsam. Auf der Pfote schmilzt es. Was ist das?",
-   "clear": 93.8,
-   "extra": 1,
-   "shift": 2.8,
+   "mos": 3.03,
+   "heard": "Beim Tee ein Rätsel, weiß, leicht, fällt langsam, auf der Pfote schmilzt es. Was ist das?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 3.5,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.78,
+   "sec": 6.25,
    "window": 6.36,
    "ru_sec": 6.14,
    "syl_ru": 3.7,
-   "syl": 3.3
+   "syl": 3.0,
+   "pick": "r48814756559"
   },
   {
    "i": 114,
@@ -1903,7 +1999,8 @@
    "window": 2.28,
    "ru_sec": 2.05,
    "syl_ru": 3.4,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48739438318"
   },
   {
    "i": 121,
@@ -1911,24 +2008,21 @@
    "t": 339.906,
    "ru": "Кепка не тает, Рон! Правильный ответ — снежинка!",
    "text": "Eine Kappe schmilzt nicht, Ron! Die richtige Antwort ist die Schneeflocke!",
-   "takes": [
-    3.53,
-    3.98
-   ],
    "src": "piper:",
-   "mos": 3.98,
-   "heard": "Eine Kappe schmilzt nicht, Ron. Die richtige Antwort ist die Schnüfflocke.",
+   "mos": 3.97,
+   "heard": "Eine Kappe schmilzt nicht. Die richtige Antwort ist die Schneeflocke.",
    "clear": 90.9,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.051,
-   "tempo": 1.04,
-   "over": 0.0,
-   "sec": 3.43,
+   "speed": 0.984,
+   "tempo": 1.08,
+   "over": 0.01,
+   "sec": 3.44,
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.1,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r48814756559"
   },
   {
    "i": 122,
@@ -1949,7 +2043,8 @@
    "window": 5.12,
    "ru_sec": 4.9,
    "syl_ru": 4.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r48739438318"
   },
   {
    "i": 123,
@@ -1974,7 +2069,8 @@
    "window": 7.13,
    "ru_sec": 6.91,
    "syl_ru": 3.8,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48739438318"
   },
   {
    "i": 124,
@@ -1983,19 +2079,20 @@
    "ru": "Я знаю! Это Топа с зонтиком!",
    "text": "Ich weiß! Das ist Topa mit dem Schirm!",
    "src": "piper:",
-   "mos": 3.88,
-   "heard": "Ich weiß, das ist Tropa mit dem Schirm.",
-   "clear": 87.5,
-   "extra": 1,
+   "mos": 4.01,
+   "heard": "Ich weiß, das ist Topa mit dem Schirm.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.44,
+   "sec": 2.2,
    "window": 2.52,
    "ru_sec": 2.3,
    "syl_ru": 3.9,
-   "syl": 3.7
+   "syl": 4.1,
+   "pick": "r48814756559"
   },
   {
    "i": 131,
@@ -2003,19 +2100,25 @@
    "t": 361.36,
    "ru": "Правильный ответ — пёрышко, Рон! Пёрышко!",
    "text": "Die richtige Antwort ist die Feder, Ron! Die Feder!",
+   "takes": [
+    3.56,
+    3.27
+   ],
    "src": "piper:",
-   "heard": "Die wichtige Antwort ist die Feder und die Feder.",
-   "clear": 77.8,
-   "extra": 2,
-   "shift": 2.6,
+   "mos": 3.56,
+   "heard": "Die richtige Antwort ist die Feder, Ron, die Feder.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.72,
+   "sec": 2.8,
    "window": 4.69,
    "ru_sec": 3.08,
    "syl_ru": 3.9,
-   "syl": 5.1
+   "syl": 5.0,
+   "pick": "r48814756559"
   },
   {
    "i": 132,
@@ -2036,7 +2139,8 @@
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48739438318"
   },
   {
    "i": 133,
@@ -2061,7 +2165,8 @@
    "window": 3.98,
    "ru_sec": 3.76,
    "syl_ru": 4.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48739438318"
   },
   {
    "i": 134,
@@ -2069,19 +2174,25 @@
    "t": 373.596,
    "ru": "А я ловлю снежинку на нос! Вот она!",
    "text": "Und ich fange eine Schneeflocke mit der Nase! Da ist sie!",
+   "takes": [
+    3.3,
+    3.25
+   ],
    "src": "piper:",
-   "heard": "Und ich schaue eine Schmierflocke mit der Nase, da ist sie.",
-   "clear": 81.8,
-   "extra": 2,
-   "shift": 0.0,
+   "mos": 3.3,
+   "heard": "Und ich fange eine Schmiefloge mit der Nase, da ist sie.",
+   "clear": 90.9,
+   "extra": 1,
+   "shift": 2.2,
    "speed": 1.0,
-   "tempo": 1.03,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.77,
+   "sec": 2.72,
    "window": 2.77,
    "ru_sec": 2.55,
    "syl_ru": 4.7,
-   "syl": 5.8
+   "syl": 5.9,
+   "pick": "r48814756559"
   },
   {
    "i": 135,
@@ -2102,7 +2213,8 @@
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 3.4,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r48739438318"
   },
   {
    "i": 139,
@@ -2127,7 +2239,8 @@
    "window": 3.96,
    "ru_sec": 3.74,
    "syl_ru": 5.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48739438318"
   },
   {
    "i": 140,
@@ -2148,7 +2261,8 @@
    "window": 6.48,
    "ru_sec": 4.06,
    "syl_ru": 4.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 141,
@@ -2173,7 +2287,8 @@
    "window": 3.93,
    "ru_sec": 3.71,
    "syl_ru": 5.9,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739438318"
   },
   {
    "i": 142,
@@ -2198,7 +2313,8 @@
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 4.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739438318"
   },
   {
    "i": 143,
@@ -2223,7 +2339,8 @@
    "window": 3.92,
    "ru_sec": 3.7,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48739438318"
   },
   {
    "i": 144,
@@ -2248,7 +2365,8 @@
    "window": 5.09,
    "ru_sec": 4.87,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48739438318"
   },
   {
    "i": 145,
@@ -2273,7 +2391,8 @@
    "window": 3.28,
    "ru_sec": 3.05,
    "syl_ru": 4.9,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48739438318"
   },
   {
    "i": 146,
@@ -2298,7 +2417,8 @@
    "window": 1.85,
    "ru_sec": 1.63,
    "syl_ru": 5.5,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 147,
@@ -2318,7 +2438,8 @@
    "window": 2.05,
    "ru_sec": 1.83,
    "syl_ru": 4.4,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48739438318"
   },
   {
    "i": 153,
@@ -2343,7 +2464,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.3,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48739438318"
   },
   {
    "i": 154,
@@ -2368,7 +2490,8 @@
    "window": 4.79,
    "ru_sec": 4.57,
    "syl_ru": 2.4,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r48739438318"
   },
   {
    "i": 155,
@@ -2393,7 +2516,8 @@
    "window": 3.04,
    "ru_sec": 2.82,
    "syl_ru": 5.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739438318"
   },
   {
    "i": 156,
@@ -2418,7 +2542,8 @@
    "window": 5.46,
    "ru_sec": 5.23,
    "syl_ru": 4.0,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 157,
@@ -2444,7 +2569,8 @@
    "window": 0.94,
    "ru_sec": 0.72,
    "syl_ru": 4.2,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r48739438318"
   },
   {
    "i": 158,
@@ -2453,18 +2579,19 @@
    "ru": "Быстро! Бух — и упал!",
    "text": "Schnell! Bumm, und unten!",
    "src": "piper:",
-   "heard": "Schmelzen auf und unten.",
-   "clear": 50.0,
-   "extra": 2,
-   "shift": 3.5,
+   "heard": "Schnell, Baum und unten.",
+   "clear": 75.0,
+   "extra": 1,
+   "shift": 2.4,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.69,
+   "sec": 1.7,
    "window": 2.19,
    "ru_sec": 1.97,
    "syl_ru": 3.0,
-   "syl": 3.0
+   "syl": 2.9,
+   "pick": "r48814756559"
   },
   {
    "i": 159,
@@ -2486,7 +2613,8 @@
    "window": 0.93,
    "ru_sec": 0.71,
    "syl_ru": 4.2,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48739438318"
   },
   {
    "i": 160,
@@ -2511,7 +2639,8 @@
    "window": 2.48,
    "ru_sec": 2.26,
    "syl_ru": 4.0,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r48739438318"
   },
   {
    "i": 161,
@@ -2532,7 +2661,8 @@
    "window": 1.1,
    "ru_sec": 0.88,
    "syl_ru": 3.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48739438318"
   },
   {
    "i": 162,
@@ -2557,7 +2687,8 @@
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 5.2,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r48739438318"
   },
   {
    "i": 163,
@@ -2579,7 +2710,8 @@
    "window": 1.22,
    "ru_sec": 1.0,
    "syl_ru": 5.0,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48739438318"
   },
   {
    "i": 164,
@@ -2588,18 +2720,19 @@
    "ru": "Быстро! Кап-кап-кап!",
    "text": "Schnell! Tropf, tropf, tropf!",
    "src": "piper:",
-   "heard": "Schmiri, trotz, trotz, trotz.",
-   "clear": 0.0,
-   "extra": 4,
-   "shift": 0.0,
-   "speed": 1.0,
+   "heard": "Schnell. Kratz. Kratz. Kratz.",
+   "clear": 25.0,
+   "extra": 3,
+   "shift": 1.6,
+   "speed": 1.082,
    "tempo": 1.01,
-   "over": 0.01,
-   "sec": 2.15,
+   "over": 0.0,
+   "sec": 2.13,
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 2.6,
-   "syl": 1.9
+   "syl": 1.9,
+   "pick": "r48814756559"
   },
   {
    "i": 165,
@@ -2621,7 +2754,8 @@
    "window": 1.35,
    "ru_sec": 1.13,
    "syl_ru": 4.4,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r48739438318"
   },
   {
    "i": 166,
@@ -2646,7 +2780,8 @@
    "window": 2.36,
    "ru_sec": 2.14,
    "syl_ru": 4.2,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r48739438318"
   },
   {
    "i": 167,
@@ -2672,7 +2807,8 @@
    "window": 2.43,
    "ru_sec": 2.21,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739438318"
   },
   {
    "i": 168,
@@ -2697,7 +2833,8 @@
    "window": 2.12,
    "ru_sec": 1.74,
    "syl_ru": 3.5,
-   "syl": 1.9
+   "syl": 1.9,
+   "pick": "r48739438318"
   },
   {
    "i": 169,
@@ -2722,7 +2859,8 @@
    "window": 2.12,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 1.7
+   "syl": 1.7,
+   "pick": "r48739438318"
   },
   {
    "i": 170,
@@ -2747,7 +2885,8 @@
    "window": 2.12,
    "ru_sec": 1.9,
    "syl_ru": 3.2,
-   "syl": 2.0
+   "syl": 2.0,
+   "pick": "r48739438318"
   },
   {
    "i": 171,
@@ -2772,7 +2911,8 @@
    "window": 2.12,
    "ru_sec": 1.24,
    "syl_ru": 4.9,
-   "syl": 1.4
+   "syl": 1.4,
+   "pick": "r48739438318"
   },
   {
    "i": 172,
@@ -2797,7 +2937,8 @@
    "window": 2.12,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 2.0
+   "syl": 2.0,
+   "pick": "r48739438318"
   },
   {
    "i": 179,
@@ -2822,7 +2963,8 @@
    "window": 2.78,
    "ru_sec": 2.56,
    "syl_ru": 2.7,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r48739438318"
   },
   {
    "i": 180,
@@ -2847,7 +2989,8 @@
    "window": 5.69,
    "ru_sec": 4.07,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739438318"
   },
   {
    "i": 181,
@@ -2872,7 +3015,8 @@
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r48739438318"
   },
   {
    "i": 182,
@@ -2897,7 +3041,8 @@
    "window": 3.66,
    "ru_sec": 3.44,
    "syl_ru": 4.6,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48739438318"
   },
   {
    "i": 183,
@@ -2906,23 +3051,24 @@
    "ru": "И ветер ни при чём. Без ветра снежинки тоже падают медленно.",
    "text": "Und der Wind ist es nicht. Ohne Wind fallen Schneeflocken auch langsam.",
    "takes": [
-    3.64,
-    3.52
+    3.69,
+    3.62
    ],
    "src": "piper:",
-   "mos": 3.64,
-   "heard": "Oder der Wind ist es nicht. Ohne Wind fallen Schneeflocken auch langsam.",
-   "clear": 91.7,
-   "extra": 1,
-   "shift": 2.5,
-   "speed": 0.9,
+   "mos": 3.69,
+   "heard": "Und der Wind ist es nicht. Ohne Wind fallen Schneeflocken auch langsam.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.64,
+   "sec": 3.76,
    "window": 4.65,
    "ru_sec": 4.43,
    "syl_ru": 4.3,
-   "syl": 4.7
+   "syl": 4.5,
+   "pick": "r48814756559"
   },
   {
    "i": 184,
@@ -2931,23 +3077,24 @@
    "ru": "Снежинка лёгкая-лёгкая, как пёрышко!",
    "text": "Eine Schneeflocke ist ganz, ganz leicht, wie eine Feder!",
    "takes": [
-    3.11,
-    2.91
+    3.01,
+    3.73
    ],
    "src": "piper:",
-   "mos": 3.11,
-   "heard": "Eine Schmähflocke ist ganz, ganz leicht wie eine Feder.",
-   "clear": 88.9,
-   "extra": 1,
-   "shift": 2.8,
+   "mos": 3.73,
+   "heard": "Eine Schneeflocke ist ganz, ganz leicht wie eine Feder.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.98,
+   "sec": 3.16,
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 3.7,
-   "syl": 4.7
+   "syl": 4.4,
+   "pick": "r48814756559"
   },
   {
    "i": 185,
@@ -2956,23 +3103,24 @@
    "ru": "Снежинка широкая и плоская, а воздух снизу её подпирает. Как парашютик!",
    "text": "Eine Schneeflocke ist breit und flach, und die Luft hält sie von unten. Wie ein Fallschirm!",
    "takes": [
-    2.9,
-    2.17
+    2.07,
+    1.97
    ],
    "src": "mtl:de",
-   "mos": 2.9,
-   "heard": "Eine Schneeflocker ist breit und flach und die Luft hält sie von unten wie ein Fallschirm.",
-   "clear": 93.8,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.079,
-   "tempo": 1.03,
-   "over": 0.0,
-   "sec": 4.73,
+   "mos": 2.07,
+   "heard": "Eine Schneeflocke ist breit und flach und die Luft hält sie von unten, wie ein Fallschirm.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.7,
+   "speed": 1.205,
+   "tempo": 1.2,
+   "over": 0.01,
+   "sec": 4.74,
    "window": 4.73,
    "ru_sec": 4.51,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48814756559"
   },
   {
    "i": 186,
@@ -2997,7 +3145,8 @@
    "window": 3.48,
    "ru_sec": 3.26,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48739438318"
   },
   {
    "i": 187,
@@ -3022,7 +3171,8 @@
    "window": 3.46,
    "ru_sec": 3.24,
    "syl_ru": 5.2,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r48739438318"
   },
   {
    "i": 188,
@@ -3030,19 +3180,25 @@
    "t": 494.106,
    "ru": "А снег мы не едим. Только смотрим и ловим на варежку!",
    "text": "Und Schnee essen wir nicht. Wir schauen ihn nur an und fangen ihn mit dem Handschuh!",
+   "takes": [
+    3.27,
+    3.61
+   ],
    "src": "piper:",
-   "heard": "Und Schley essen den nicht. Wir schauen ihn nur an und fangen ihn mit dem Handschuh.",
-   "clear": 87.5,
-   "extra": 2,
+   "mos": 3.61,
+   "heard": "Und Schnee essen die nicht. Wir schauen ihn nur an und fangen ihn mit dem Handschuh.",
+   "clear": 93.8,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 1.089,
    "tempo": 1.13,
    "over": 0.02,
-   "sec": 3.42,
+   "sec": 3.43,
    "window": 3.41,
    "ru_sec": 3.19,
    "syl_ru": 5.3,
-   "syl": 5.6
+   "syl": 5.5,
+   "pick": "r48814756559"
   },
   {
    "i": 189,
@@ -3062,7 +3218,8 @@
    "window": 5.71,
    "ru_sec": 3.79,
    "syl_ru": 5.0,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48739438318"
   },
   {
    "i": 190,
@@ -3083,7 +3240,8 @@
    "window": 4.26,
    "ru_sec": 4.04,
    "syl_ru": 3.7,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r48739438318"
   },
   {
    "i": 191,
@@ -3104,7 +3262,8 @@
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 3.7,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48739438318"
   },
   {
    "i": 192,
@@ -3129,7 +3288,8 @@
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 4.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48739438318"
   },
   {
    "i": 193,
@@ -3154,7 +3314,8 @@
    "window": 6.13,
    "ru_sec": 4.31,
    "syl_ru": 4.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r48739438318"
   },
   {
    "i": 194,
@@ -3179,10 +3340,11 @@
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48739438318"
   }
  ],
- "mos_avg": 3.16,
+ "mos_avg": 3.13,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -3201,5 +3363,9 @@
   163,
   165,
   167
- ]
+ ],
+ "picks": {
+  "r48739438318": 104,
+  "r48814756559": 28
+ }
 }
