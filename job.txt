@@ -1,19 +1,5 @@
-# 2026-12-13 00:00 МСК — полный рендер «размеры»: небоскрёбы, Гиперион; кадры-проверки гор
-gr py=razmer2_bl.py topic=gory frames=50,130,215,300,420,520 res=540x960 samples=16
-nb_001 py=razmer2_bl.py topic=neboskreby range=1-60 res=720x1280 samples=20
-nb_061 py=razmer2_bl.py topic=neboskreby range=61-120 res=720x1280 samples=20
-nb_121 py=razmer2_bl.py topic=neboskreby range=121-180 res=720x1280 samples=20
-nb_181 py=razmer2_bl.py topic=neboskreby range=181-240 res=720x1280 samples=20
-nb_241 py=razmer2_bl.py topic=neboskreby range=241-300 res=720x1280 samples=20
-nb_301 py=razmer2_bl.py topic=neboskreby range=301-360 res=720x1280 samples=20
-nb_361 py=razmer2_bl.py topic=neboskreby range=361-420 res=720x1280 samples=20
-nb_421 py=razmer2_bl.py topic=neboskreby range=421-480 res=720x1280 samples=20
-nb_481 py=razmer2_bl.py topic=neboskreby range=481-540 res=720x1280 samples=20
-gp_001 py=razmer2_bl.py topic=giperion range=1-60 res=720x1280 samples=20
-gp_061 py=razmer2_bl.py topic=giperion range=61-120 res=720x1280 samples=20
-gp_121 py=razmer2_bl.py topic=giperion range=121-180 res=720x1280 samples=20
-gp_181 py=razmer2_bl.py topic=giperion range=181-240 res=720x1280 samples=20
-gp_241 py=razmer2_bl.py topic=giperion range=241-300 res=720x1280 samples=20
-gp_301 py=razmer2_bl.py topic=giperion range=301-360 res=720x1280 samples=20
-gp_361 py=razmer2_bl.py topic=giperion range=361-420 res=720x1280 samples=20
-gp_421 py=razmer2_bl.py topic=giperion range=421-480 res=720x1280 samples=20
+# 2026-12-13 00:20 МСК — кадры-проверки «Что будет, если…»: вода, куб людей, чёрная дыра, Солнце-мяч
+ev py=esli_bl.py topic=voda frames=40,150,280,330,400,500 res=540x960 samples=16
+ek py=esli_bl.py topic=kub frames=40,150,250,330,400,500 res=540x960 samples=16
+ed py=esli_bl.py topic=dyra frames=40,150,250,330,400,500 res=540x960 samples=16
+es py=esli_bl.py topic=solnce frames=40,150,200,280,380,500 res=540x960 samples=16

@@ -76,8 +76,8 @@ def razmer(folder, out):
     stages, t_end = st["stages"], st["t_end"]
     labels = load_json(folder, "labels_*.json")
     pills = {s["key"]: pill(f"{s['label']} · {s['size']}", 46) for s in stages}
-    hook = text_layer(wrap("НАСКОЛЬКО ОГРОМНА САМАЯ БОЛЬШАЯ ПОДЛОДКА?", FB, 92, 980), 92, 120)
-    fin = text_layer(wrap("Поставь «Акулу» на корму — она выше «Лондонского глаза» и втрое выше Пизанской башни",
+    hook = text_layer(wrap(st.get("hook", "НАСКОЛЬКО ОГРОМНА САМАЯ БОЛЬШАЯ ПОДЛОДКА?"), FB, 92, 980), 92, 120)
+    fin = text_layer(wrap(st.get("fin", "Поставь «Акулу» на корму — она выше «Лондонского глаза» и втрое выше Пизанской башни"),
                           FB, 70, 980), 70, 110, box=(15, 18, 26, 200), stroke=0)
     endl = text_layer(["Что сравнить дальше? Пиши в комментариях"], 50, 1800, font=FM, stroke=5)
     t_fin = stages[-1]["t"] + 3.0
@@ -143,7 +143,38 @@ def zemlya(folder, out):
     encode(out, gen(), wav)
 
 
+
+
+def esli(folder, out):
+    cj = json.loads(Path(sorted(glob.glob(f"{folder}/*/caps.json") + glob.glob(f"{folder}/caps.json"))[0]).read_text())
+    caps, t_end = cj["caps"], cj["t_end"]
+    pts = load_json(folder, "pts_*.json")
+    layers = [(a, b, text_layer(wrap(tx, FB, 84 if k == 0 else 68, 980), 84 if k == 0 else 68, 130 if k == 0 else 150,
+                                box=None if k == 0 else (12, 14, 22, 190), stroke=8 if k == 0 else 0))
+              for k, (a, b, tx) in enumerate(caps)]
+    pills = {}
+    parts = [(0.0, sfx.pad(t_end, 0.11, (146.83, 174.61, 220.0)))]
+    parts += [(a, sfx.whoosh(0.6, 0.3)) for a, _, _ in caps[1:]]
+    parts += [(caps[2][0], sfx.ding(740, 1.6, 0.35))]
+    wav = str(Path(out).with_suffix(".wav"))
+    sfx.save_wav(wav, sfx.mix(t_end, parts))
+
+    def gen():
+        for i, fr in enumerate(frames_of(folder)):
+            t = i / FPS
+            for k, (x, y, txt, t0) in pts.get(i + 1, {}).items():
+                if txt not in pills:
+                    pills[txt] = pill(txt, 44)
+                fr = paste(fr, pills[txt], x * W, y * H - 8, ease((t - t0) / 0.3))
+            for a, b, ly in layers:
+                if a - 0.3 <= t <= b + 0.3:
+                    fr = over(fr, ly, ease((t - a) / 0.3) * (1 - ease((t - b) / 0.3)))
+            yield fr
+
+    encode(out, gen(), wav)
+
+
 if __name__ == "__main__":
     kind, folder, out = sys.argv[1:4]
-    {"razmer": razmer, "zemlya": zemlya}[kind](folder, out)
+    {"razmer": razmer, "zemlya": zemlya, "esli": esli}[kind](folder, out)
     print("готово", out)
