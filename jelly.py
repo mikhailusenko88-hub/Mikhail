@@ -16,7 +16,7 @@ A = dict(a.split("=", 1) for a in sys.argv[sys.argv.index("--") + 1:] if "=" in 
 NAME = A.get("name", "jelly")
 W, H = map(int, A.get("res", "1080x1920").split("x"))
 FPS = 30
-NF = int(float(A.get("dur", "7")) * FPS)
+NF = int(float(A.get("dur", "6")) * FPS)
 OUT = Path("out") / NAME
 OUT.mkdir(parents=True, exist_ok=True)
 EV = float(A.get("ev", "-1.7"))
@@ -140,10 +140,10 @@ obstacle(curb, 0.3, 0.6)
 # ---------------- шары ----------------
 gold = mat("gold", (1.0, 0.72, 0.28), 0.22, 1.0)
 BALLS = [dict(key="hard", x=LANES[0], col=(0.70, 0.02, 0.03), kind="rigid", label="0%"),
-         dict(key="mid", x=LANES[1], col=(0.95, 0.62, 0.12), kind="cloth", t=float(A.get("tm", 25)),
-              bend=float(A.get("bm", 3.0)), p=float(A.get("pm", 8.0)), label="50%"),
-         dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 2.0)),
-              bend=float(A.get("bs", 0.15)), p=float(A.get("ps", 1.2)), label="100%")]
+         dict(key="mid", x=LANES[1], col=(0.95, 0.62, 0.12), kind="cloth", t=float(A.get("tm", 12)),
+              bend=float(A.get("bm", 2.0)), p=float(A.get("pm", 14.0)), label="50%"),
+         dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 1.5)),
+              bend=float(A.get("bs", 0.5)), p=float(A.get("ps", 6.0)), jelly=True, label="100%")]
 VMASS, AIR = float(A.get("vm", 0.06)), float(A.get("air", 0.2))
 Y0, Z0 = Y_TOP - 0.08, Z_TOP + 0.2             # старт — уже в воздухе над верхней ступенью
 
@@ -175,7 +175,10 @@ for b in BALLS:
     o = bpy.context.active_object
     o.name = b["key"]
     bpy.ops.object.shade_smooth()
-    m = mat(b["key"], b["col"], 0.12, 0.85, coat=1.0)
+    m = (mat(b["key"], b["col"], 0.04, 0.0, trans=0.9, coat=1.0) if b.get("jelly")
+         else mat(b["key"], b["col"], 0.12, 0.85, coat=1.0))
+    if b.get("jelly"):
+        m.node_tree.nodes["Principled BSDF"].inputs["IOR"].default_value = 1.35
     nt = m.node_tree
     tc = nt.nodes.new("ShaderNodeTexCoord")
     sp = nt.nodes.new("ShaderNodeSeparateXYZ")
@@ -211,7 +214,10 @@ for b in BALLS:
         s.tension_damping = s.compression_damping = 3.0
         s.time_scale = TS
         s.use_pressure = True
-        s.uniform_pressure_force = b["p"]
+        s.uniform_pressure_force = 0.0
+        s.use_pressure_volume = True
+        s.target_volume = 4 / 3 * math.pi * R ** 3
+        s.pressure_factor = b["p"]
         md.collision_settings.use_collision = True
         md.collision_settings.distance_min = 0.003
         md.collision_settings.use_self_collision = False
@@ -223,11 +229,11 @@ for b in BALLS:
 
 # ---------------- Рождество: огоньки гирлянды (размыты глубиной резкости) и снег ----------------
 rng = np.random.default_rng(5)
-warm = [mat(f"bulb{k}", c, 0.5, emit=18.0) for k, c in
+warm = [mat(f"bulb{k}", c, 0.5, emit=45.0) for k, c in
         enumerate([(1.0, 0.75, 0.35), (1.0, 0.3, 0.2), (0.3, 1.0, 0.45), (0.4, 0.6, 1.0)])]
 for i in range(70):
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=0.012,
-                                         location=(rng.uniform(-1.4, 1.4), rng.uniform(1.6, 2.1), rng.uniform(0.5, 2.6)))
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=0.02,
+                                         location=(rng.uniform(-1.4, 1.4), rng.uniform(1.4, 2.1), rng.uniform(0.9, 2.6)))
     bl = bpy.context.active_object
     bl.data.materials.append(warm[i % 4])
     bl.visible_shadow = False
@@ -273,14 +279,14 @@ cd.lens = 35
 cd.sensor_fit = "VERTICAL"
 cd.sensor_height = 36
 cd.dof.use_dof = True
-cd.dof.aperture_fstop = 3.2
+cd.dof.aperture_fstop = 2.4
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CAM0, CAM1 = Vector((0.0, -1.25, 1.2)), Vector((0.0, -2.0, 0.78))
+CAM0, CAM1 = Vector((0.0, -1.25, 1.2)), Vector((0.0, -2.45, 0.95))
 TGT0, TGT1 = Vector((0, 0.42, 0.48)), Vector((0, -0.78, 0.12))
 for f in range(1, NF + 1):
-    u = min(1.0, max(0.0, (f - 8) / (NF * 0.62)))   # камера едет вниз вслед за шарами и встаёт к концу
+    u = min(1.0, max(0.0, (f - 8) / (NF * 0.6)))   # камера едет вниз вслед за шарами и встаёт к концу
     u = u * u * (3 - 2 * u)
     p = CAM0.lerp(CAM1, u)
     t = TGT0.lerp(TGT1, u)
