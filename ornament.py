@@ -991,7 +991,7 @@ if SNOW or SANTA:                                # украшения без ф�
             hat.keyframe_insert("rotation_euler", frame=f_)
     if SANTA:                                    # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
-        m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.75, "Sheen Weight": 1.0, "Sheen Roughness": 0.4})
+        m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
         z5 = SANTA_FACE_Z
         EX, EZ = float(A.get("eyex", "0.075")), float(A.get("eyez", "0.03"))
         eyes = [ball((sx * EX, YF - 0.014, z5 + EZ), 0.014, m_coal) for sx in (-1, 1)]
