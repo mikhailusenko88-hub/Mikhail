@@ -1,2 +1,7 @@
-# 2026-12-13 03:35 МСК — «мягкие ёлочные шары» v5: желе держит объём, прозрачное; кадр шире в конце; 6 с
-jz py=jelly.py sim=1 frames=1,25,50,75,100,125,150,180 res=540x960 samples=16
+# 2026-12-13 03:55 МСК — «мягкие ёлочные шары»: чистовой рендер по записи out/jz/anim.npz, 1080x1920
+jf001 py=jelly.py anim=out/jz/anim.npz range=1-30 res=1080x1920 samples=40
+jf031 py=jelly.py anim=out/jz/anim.npz range=31-60 res=1080x1920 samples=40
+jf061 py=jelly.py anim=out/jz/anim.npz range=61-90 res=1080x1920 samples=40
+jf091 py=jelly.py anim=out/jz/anim.npz range=91-120 res=1080x1920 samples=40
+jf121 py=jelly.py anim=out/jz/anim.npz range=121-150 res=1080x1920 samples=40
+jf151 py=jelly.py anim=out/jz/anim.npz range=151-180 res=1080x1920 samples=40

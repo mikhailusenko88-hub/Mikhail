@@ -275,7 +275,7 @@ area("rim", (0.9, 1.2, 1.4), (math.radians(-55), math.radians(35), math.radians(
 area("fill", (-1.2, -1.0, 0.8), (math.radians(70), 0, math.radians(-50)), 0.7, 80, (1.0, 0.8, 0.7))
 
 cd = bpy.data.cameras.new("cam")
-cd.lens = 35
+cd.lens = float(A.get("lens", 30))
 cd.sensor_fit = "VERTICAL"
 cd.sensor_height = 36
 cd.dof.use_dof = True
@@ -283,8 +283,8 @@ cd.dof.aperture_fstop = 2.4
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CAM0, CAM1 = Vector((0.0, -1.25, 1.2)), Vector((0.0, -2.45, 0.95))
-TGT0, TGT1 = Vector((0, 0.42, 0.48)), Vector((0, -0.78, 0.12))
+CAM0, CAM1 = Vector((0.0, -1.1, 1.12)), Vector((0.0, -2.2, 0.72))
+TGT0, TGT1 = Vector((0, 0.42, 0.48)), Vector((0, -0.98, 0.1))
 for f in range(1, NF + 1):
     u = min(1.0, max(0.0, (f - 8) / (NF * 0.6)))   # камера едет вниз вслед за шарами и встаёт к концу
     u = u * u * (3 - 2 * u)
