@@ -400,7 +400,29 @@ if SNOW:
     _rs = A.get("sskins", "pearl:swirl;silver:dots;snow:swirl;pearl:dots;frost:swirl").split(";")
     SEQ_SKIN = [A.get("scskin", "frost:dots") if j < 0 else _rs[(j + 2 * k) % len(_rs)] for x, z, k, j in SNOW_P]
     print("снеговик: центры", [round(v[0], 3) for v in SNOW_Z], "отпуск", SEQ_FR, flush=True)
-HANG = TREE or SNOW                              # шар висит на месте (кинематический) до кадра отпуска, без стоянки
+SANTA = SEQ and A.get("santa") == "1"            # Санта из шаров: ряды «пиксель-арта» на шестиугольной сетке, лицом к камере
+if SANTA:                                        # буквы: W борода, P лицо, F опушка, R колпак, O помпон
+    _rows = A.get("prows", "W,WW,WWW,WWWW,WPPPW,FFFF,RRR,RR,R,O").split(",")
+    _s, _z = float(A.get("psp", "0.105")), float(A.get("sz0", "0.17"))
+    SANTA_P, _prev = [], None
+    for k, row in enumerate(_rows):
+        n = len(row)
+        if _prev is not None:                    # соседние ряды разной чётности ложатся в ямки (шаг по высоте s·√3/2), одной — друг над другом
+            _z += math.sqrt(_s ** 2 - (_s / 2) ** 2) if (n - _prev) % 2 else _s + float(A.get("pgap", "0.01"))
+        for j, ch in enumerate(row):
+            SANTA_P.append(((j - (n - 1) / 2) * _s, _z, ch, j, k))
+        _prev = n
+    SANTA_FACE_Z = max(p_[1] for p_ in SANTA_P if p_[2] == "P")
+    SANTA_P.sort(key=lambda p_: (round(p_[1], 4), p_[0]))
+    assert len(SANTA_P) == len(SEQ_FIMP), (len(SANTA_P), len(SEQ_FIMP))
+    SEQ_XY = [(x, 0.0) for x, z, ch, j, k in SANTA_P]
+    SEQ_H = [z - ORN_R for x, z, ch, j, k in SANTA_P]
+    SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
+    _psk = {"W": A.get("pw", "ivory:dots;pearl:swirl;ivory:swirl;pearl:dots"), "P": A.get("pp", "skin:plain"), "F": A.get("pf", "pearl:dots"),
+            "R": A.get("pr", "ruby:swirl;ruby:dots"), "O": A.get("po", "ivory:dots")}
+    SEQ_SKIN = [_psk[ch].split(";")[(j + k) % len(_psk[ch].split(";"))] for x, z, ch, j, k in SANTA_P]
+    print("Санта: ряды", _rows, "лицо z", round(SANTA_FACE_Z, 3), "верх", round(max(p_[1] for p_ in SANTA_P), 3), "отпуск", SEQ_FR, flush=True)
+HANG = TREE or SNOW or SANTA                     # шар висит на месте (кинематический) до кадра отпуска, без стоянки
 if SEQ:
     import json
     with open(os.path.join(OUT, "centers.json"), "w") as fj:
@@ -448,6 +470,10 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
              {"Base Color": (0.10, 0.32, 0.85, 1), "Metallic": 0.5, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02}),
     "frost": ({"Base Color": (0.30, 0.55, 0.92, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
               {"Base Color": (0.94, 0.94, 0.96, 1), "Metallic": 0.0, "Roughness": 0.4}),
+    "ivory": ({"Base Color": (0.86, 0.85, 0.82, 1), "Metallic": 0.1, "Roughness": 0.22, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+              {"Base Color": (1.0, 0.68, 0.18, 1), "Metallic": 0.85, "Roughness": 0.2}),
+    "skin": ({"Base Color": (0.85, 0.50, 0.38, 1), "Metallic": 0.15, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+             {"Base Color": (0.90, 0.35, 0.35, 1), "Metallic": 0.1, "Roughness": 0.3}),
     "pink": ({"Base Color": (0.95, 0.32, 0.52, 1), "Metallic": 0.3, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
              {"Base Color": (0.95, 0.93, 0.92, 1), "Metallic": 0.0, "Roughness": 0.4}),
     "mint": ({"Base Color": (0.16, 0.68, 0.50, 1), "Metallic": 0.3, "Roughness": 0.12, "Coat Weight": 1.0, "Coat Roughness": 0.02},
@@ -884,7 +910,7 @@ if TREE:                                         # звезда на макуш�
     bm_, _ = emis_mat("beads_warm", (1.0, 0.62, 0.28), float(A.get("bglow", "18")))
     mbd.materials.append(bm_)
 
-if SNOW:                                         # шляпа, лицо, пуговицы, руки-веточки и снег — без физики, остаются висеть, когда шары упали
+if SNOW or SANTA:                                # украшения без физики (остаются висеть, когда шары упали) и снег
     def pmat(name, **kw):
         return mat_principled(name, **kw)[0]
     m_coal = pmat("coal", **{"Base Color": (0.012, 0.012, 0.014, 1), "Roughness": 0.28, "Coat Weight": 1.0, "Coat Roughness": 0.05})
@@ -913,55 +939,71 @@ if SNOW:                                         # шляпа, лицо, пуг�
         o.data.materials.append(m)
         return o
 
-    zh, rh = SNOW_Z[-1]
-    zm, rm = SNOW_Z[1]
-    # лицо: глаза-угольки, нос-морковка, улыбка
-    for sx in (-1, 1):
-        ball((sx * 0.034, YF - 0.012, zh + 0.030), 0.012, m_coal)
-    CL = float(A.get("carl", "0.095"))
-    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.016, radius2=0.0025, depth=CL)
-    car = bpy.context.active_object
-    cd = Vector([float(v) for v in A.get("card", "0.62,-0.72,-0.18").split(",")]).normalized()   # остриём вбок-вперёд: в кадре видна морковка, а не точка
-    car.rotation_mode = "QUATERNION"
-    car.rotation_quaternion = cd.to_track_quat("Z", "Y")
-    car.location = Vector((0, YF - 0.004, zh - 0.004)) + cd * (CL / 2)
-    bpy.ops.object.shade_smooth()
-    car.data.materials.append(m_carrot)
-    for q in range(5):
-        a = math.radians(222 + 24 * q)
-        ball((0.046 * math.cos(a), YF - 0.006, zh + 0.012 + 0.046 * math.sin(a)), 0.0065, m_coal, 20)
-    # пуговицы на среднем «снежке»
-    for q in (-1, 0, 1):
-        ball((0, YF - 0.016, zm + 0.048 * q), 0.0145, m_btn)
-    # руки-веточки из боков среднего «снежка»
-    for sx in (-1, 1):
-        x0 = rm + ORN_R + 0.006
-        p0, p1 = (sx * x0, 0.0, zm + 0.02), (sx * float(A.get("arm", "0.31")), 0.0, zm + 0.16)
-        stick(p0, p1, 0.0065, m_twig)
-        pm = Vector(p0).lerp(Vector(p1), 0.62)
-        stick(pm, pm + Vector((sx * 0.025, 0.0, 0.07)), 0.0042, m_twig)
-        stick(Vector(p1), Vector(p1) + Vector((sx * 0.045, 0.0, 0.02)), 0.0035, m_twig)
-        stick(Vector(p1), Vector(p1) + Vector((sx * 0.012, 0.0, 0.05)), 0.0035, m_twig)
-    # цилиндр на макушке; на последней ноте («hey!») он приподнимается и наклоняется — снеговик здоровается
-    ztop = max(z for x, z, k, j in SNOW_P) + ORN_R + float(A.get("hgap", "0.024"))
-    hat = bpy.data.objects.new("hat", None)
-    sc.collection.objects.link(hat)
-    hat.location = (0, 0, ztop)
-    HS = float(A.get("hats", "1.12"))               # размер шляпы
-    for loc, r, d, m in (((0, 0, 0.0), 0.098 * HS, 0.008, m_hat), ((0, 0, 0.004 + 0.0625 * HS), 0.060 * HS, 0.125 * HS, m_hat),
-                         ((0, 0, 0.004 + 0.014 * HS), 0.0612 * HS, 0.022 * HS, m_band)):
-        bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=r, depth=d, location=(loc[0], loc[1], ztop + loc[2]))
-        o = bpy.context.active_object
+    if SNOW:
+        zh, rh = SNOW_Z[-1]
+        zm, rm = SNOW_Z[1]
+        # лицо: глаза-угольки, нос-морковка, улыбка
+        for sx in (-1, 1):
+            ball((sx * 0.034, YF - 0.012, zh + 0.030), 0.012, m_coal)
+        CL = float(A.get("carl", "0.095"))
+        bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.016, radius2=0.0025, depth=CL)
+        car = bpy.context.active_object
+        cd = Vector([float(v) for v in A.get("card", "0.62,-0.72,-0.18").split(",")]).normalized()   # остриём вбок-вперёд: в кадре видна морковка, а не точка
+        car.rotation_mode = "QUATERNION"
+        car.rotation_quaternion = cd.to_track_quat("Z", "Y")
+        car.location = Vector((0, YF - 0.004, zh - 0.004)) + cd * (CL / 2)
         bpy.ops.object.shade_smooth()
-        o.data.materials.append(m)
-        o.parent = hat
-        o.matrix_parent_inverse = hat.matrix_world.inverted()
-    lf = SEQ_FIMP[-1]
-    for f_, dz, ang in ((1, 0, 0), (lf, 0, 0), (lf + 5, 0.055, -16), (lf + 9, 0.06, -18), (lf + 20, 0, 0)):
-        hat.location = (0, 0, ztop + dz)
-        hat.rotation_euler = (0, math.radians(ang), 0)
-        hat.keyframe_insert("location", frame=f_)
-        hat.keyframe_insert("rotation_euler", frame=f_)
+        car.data.materials.append(m_carrot)
+        for q in range(5):
+            a = math.radians(222 + 24 * q)
+            ball((0.046 * math.cos(a), YF - 0.006, zh + 0.012 + 0.046 * math.sin(a)), 0.0065, m_coal, 20)
+        # пуговицы на среднем «снежке»
+        for q in (-1, 0, 1):
+            ball((0, YF - 0.016, zm + 0.048 * q), 0.0145, m_btn)
+        # руки-веточки из боков среднего «снежка»
+        for sx in (-1, 1):
+            x0 = rm + ORN_R + 0.006
+            p0, p1 = (sx * x0, 0.0, zm + 0.02), (sx * float(A.get("arm", "0.31")), 0.0, zm + 0.16)
+            stick(p0, p1, 0.0065, m_twig)
+            pm = Vector(p0).lerp(Vector(p1), 0.62)
+            stick(pm, pm + Vector((sx * 0.025, 0.0, 0.07)), 0.0042, m_twig)
+            stick(Vector(p1), Vector(p1) + Vector((sx * 0.045, 0.0, 0.02)), 0.0035, m_twig)
+            stick(Vector(p1), Vector(p1) + Vector((sx * 0.012, 0.0, 0.05)), 0.0035, m_twig)
+        # цилиндр на макушке; на последней ноте («hey!») он приподнимается и наклоняется — снеговик здоровается
+        ztop = max(z for x, z, k, j in SNOW_P) + ORN_R + float(A.get("hgap", "0.024"))
+        hat = bpy.data.objects.new("hat", None)
+        sc.collection.objects.link(hat)
+        hat.location = (0, 0, ztop)
+        HS = float(A.get("hats", "1.12"))               # размер шляпы
+        for loc, r, d, m in (((0, 0, 0.0), 0.098 * HS, 0.008, m_hat), ((0, 0, 0.004 + 0.0625 * HS), 0.060 * HS, 0.125 * HS, m_hat),
+                             ((0, 0, 0.004 + 0.014 * HS), 0.0612 * HS, 0.022 * HS, m_band)):
+            bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=r, depth=d, location=(loc[0], loc[1], ztop + loc[2]))
+            o = bpy.context.active_object
+            bpy.ops.object.shade_smooth()
+            o.data.materials.append(m)
+            o.parent = hat
+            o.matrix_parent_inverse = hat.matrix_world.inverted()
+        lf = SEQ_FIMP[-1]
+        for f_, dz, ang in ((1, 0, 0), (lf, 0, 0), (lf + 5, 0.055, -16), (lf + 9, 0.06, -18), (lf + 20, 0, 0)):
+            hat.location = (0, 0, ztop + dz)
+            hat.rotation_euler = (0, math.radians(ang), 0)
+            hat.keyframe_insert("location", frame=f_)
+            hat.keyframe_insert("rotation_euler", frame=f_)
+    if SANTA:                                    # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
+        m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
+        m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.75, "Sheen Weight": 1.0, "Sheen Roughness": 0.4})
+        z5 = SANTA_FACE_Z
+        EX, EZ = float(A.get("eyex", "0.075")), float(A.get("eyez", "0.03"))
+        eyes = [ball((sx * EX, YF - 0.014, z5 + EZ), 0.014, m_coal) for sx in (-1, 1)]
+        ball((0, YF - 0.026, z5 - 0.012), 0.026, m_nose)
+        for sx in (-1, 1):
+            mu = ball((sx * 0.058, YF - 0.03, z5 - 0.05), 1.0, m_fur)
+            mu.scale = (0.072, 0.03, 0.03)
+            mu.rotation_euler = (0, math.radians(sx * 18), 0)       # кончики усов вниз
+        e, lf = eyes[1], SEQ_FIMP[-1]
+        for f_, k_ in ((1, 1.0), (lf + 2, 1.0), (lf + 6, 0.12), (lf + 12, 0.12), (lf + 16, 1.0)):
+            e.scale = (1.0, 1.0, k_)
+            e.keyframe_insert("scale", frame=f_)
     # снег: мелкие хлопья за снеговиком медленно падают (в фокусе нет — мягкие пятна)
     NFL = int(A.get("snowfall", "0"))
     if NFL:
