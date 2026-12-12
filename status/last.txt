@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 2: переписка №12 hi_chachi_salary https://youtube.com/shorts/0t34n--_Bb8, за 30 с
+ВЫЛОЖЕНО 2026-12-12 слот 3: переписка №13 hi_didi_lipstick https://youtube.com/shorts/sObDTDILKZE, за 31 с
 
 {
- "title": "Chachi: «Salary kitni hai?» 😂 | Family WhatsApp Chat #shorts",
- "description": "Chachi: «Salary kitni hai?» 😂 | Family WhatsApp Chat\n\nChachi: Beta, job lag gayi?\nMain: Haan chachi 🙂\nChachi: Kitna milta hai?\nMain: Theek-thaak\nChachi: Phir bhi?\nMain: Utna jitna aapke Bunty ko milta hai 🙂\nChachi: …\nChachi: Achha beta, khush raho 🙏\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat #shorts",
+ "description": "Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat\n\nMain: Didi, tumhari lipstick kahan hai?\nDidi: Kyun?\nMain: Bas aise hi\nDidi: Chotu, sach bol 😠\nMain: Mummy ko video call pe \"makeup tutorial\" diya tha 😅\nDidi: Kiski lipstick se?\nMain: Teri 3000 wali se 🙂\nDidi: 📞 Missed call\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:30:36 режим publish, событие workflow_dispatch
-17:30:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:30:39   переписка hi_chachi_salary: 8 сообщений, ролик 18.7 с
-17:31:04 переписка №12 hi_chachi_salary отрендерена за 28 с (1.4 МБ)
-17:31:06 YouTube: https://youtube.com/shorts/0t34n--_Bb8
-17:31:07 в плейлисте
-17:31:07 статус: public uploaded
+21:31:26 режим publish, событие workflow_dispatch
+21:31:27 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:31:30   переписка hi_didi_lipstick: 8 сообщений, ролик 19.3 с
+21:31:55 переписка №13 hi_didi_lipstick отрендерена за 28 с (1.9 МБ)
+21:31:56 YouTube: https://youtube.com/shorts/sObDTDILKZE
+21:31:57 в плейлисте
+21:31:57 статус: public uploaded
