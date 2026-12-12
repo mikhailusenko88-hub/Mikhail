@@ -3420,7 +3420,13 @@ function camFor(c, S, seg, lib) {
   if (c.mode === 'prop') {   // 21.11.2026: вещь на весь кадр (главный предмет серии, «КАМЕРА: крупно компас»): в лапе или лежит; плоскую — чуть сверху, зеркальце — спереди
     const ok = p => p._vis !== false && (!c.prop || p.type === c.prop), hp = (seg.props || []).find(p => c.pid ? p.id === c.pid : ok(p) && p._holder && (!c.on || p._holder === c.on)) || (seg.props || []).find(p => ok(p) && !p._holder && !p.decor) || (seg.props || []).find(p => ok(p) && !p._holder);
     if (hp && hp.type === 'easel' && !hp._holder) { const pm = propMesh(hp); pm.updateMatrixWorld(true); const ps = pm.scale.x || 1, c0 = new THREE.Vector3(0, .64, .02).applyMatrix4(pm.matrixWorld), fw = new THREE.Vector3(0, 0, 1).transformDirection(pm.matrixWorld);   // 12.12.2026: «КАМЕРА: крупно мольберт» — холст спереди, во весь кадр (серия 60: рисунок закрывал Барсик)
-      return { pos: c0.clone().addScaledVector(fw, 1.0 * ps).add(new THREE.Vector3(0, .08 * ps, 0)), look: c0 }; }
+      const pts = []; for (const id2 of ids) { const tp = topOf(id2); for (const k of [.82, .55]) pts.push(new THREE.Vector3(px(id2), tp * k, pz(id2))); }   // 12.12.2026 (60b): холст закрывал Рон — из 8 точек съёмки берём ту, где линия камера→холст дальше всего от голов и тел героев
+      const side = new THREE.Vector3(-fw.z, 0, fw.x); let best = null, bs = -1e9;
+      for (const [yaw, d] of [[0, 1.0], [.35, 1.0], [-.35, 1.0], [.6, .95], [-.6, .95], [0, .62], [.35, .62], [-.35, .62]]) {
+        const dir = fw.clone().applyAxisAngle(new THREE.Vector3(0, 1, 0), yaw), pos = c0.clone().addScaledVector(dir, d * ps).add(new THREE.Vector3(0, .08 * ps, 0)); let clr = 9;
+        for (const q of pts) for (const off of [-.22, 0, .22]) { const tg = c0.clone().addScaledVector(side, off * ps), ab = tg.clone().sub(pos), tt = Math.max(0, Math.min(1, q.clone().sub(pos).dot(ab) / ab.lengthSq())); clr = Math.min(clr, q.distanceTo(pos.clone().addScaledVector(ab, tt))); }
+        const sc = Math.min(clr, .45 * ps) - Math.abs(yaw) * .04 * ps - (1 - d) * .06 * ps; if (sc > bs) { bs = sc; best = pos; } }
+      return { pos: best, look: c0 }; }
     const id = (hp && hp._holder) || c.on, lc = id && lib.characters[id], rg = lc && rigFor(lc);
     if (hp && (rg && rg.headH || !hp._holder)) { const pm = propMesh(hp), v = new THREE.Vector3(); pm.updateMatrixWorld(true); pm.getWorldPosition(v); const ps = pm.scale.x || 1; v.y += (pm.userData.topY || 0) * ps;
       const ws = (pm.userData.sz || .17) * ps, hr = rg && rg.headH ? rg.headR || .22 * (rg.scale || 1) : ws * .55, d = Math.max(hr * 1.8, Math.min(hr * 4, ws * 2.5)) * (c.vert ? 1.6 : 1) * (c.lens ? .62 : 1), sd = c.vert ? 0 : id && S[id] && S[id].face < 0 ? -1 : 1, front = hp.type === 'mirror' || hp.type === 'frost' || hp.type === 'snowflake';
