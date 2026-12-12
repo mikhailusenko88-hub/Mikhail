@@ -1,4 +1,4 @@
-# 2026-12-12 — сборник «Eng kulgili oilaviy yozishmalar — TOP 9» (~3:13, вертикальный): собрать и выложить (Михаил: «сборник на 3 минуты… начнём»)
+# 2026-12-12 18:40 МСК (повтор: прошлый запуск снят будильником) — сборник «Eng kulgili oilaviy yozishmalar — TOP 9» (~3:13): собрать и выложить
 mode: sbornik    # test | publish | login | check | comments | probe | long_test | long | sbornik_test | sbornik
 sbornik: top_1
 league: chat
