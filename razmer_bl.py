@@ -66,7 +66,15 @@ def windows(nt, b):
     """Окна девятиэтажки: кирпичная текстура — «кирпич» = окно, «раствор» = стена."""
     br = nt.nodes.new("ShaderNodeTexBrick")
     tc = nt.nodes.new("ShaderNodeTexCoord")
-    nt.links.new(tc.outputs["Object"], br.inputs["Vector"])
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    ad = nt.nodes.new("ShaderNodeMath")
+    cb = nt.nodes.new("ShaderNodeCombineXYZ")
+    nt.links.new(tc.outputs["Object"], sp.inputs[0])
+    nt.links.new(sp.outputs["X"], ad.inputs[0])
+    nt.links.new(sp.outputs["Y"], ad.inputs[1])
+    nt.links.new(ad.outputs[0], cb.inputs["X"])          # стены: (x + y, z) — окна рядами по этажам
+    nt.links.new(sp.outputs["Z"], cb.inputs["Y"])
+    nt.links.new(cb.outputs[0], br.inputs["Vector"])
     br.offset = 0.0
     br.inputs["Scale"].default_value = 1.0
     br.inputs["Brick Width"].default_value = 3.3
@@ -236,8 +244,11 @@ def frame_for(st):
     return Vector(((x0 + x1) / 2, -d, vis * 0.42))
 
 
-keys = [(st["t"] + 0.15, frame_for(st)) for st in STAGES]
-keys = [(0.0, keys[0][1])] + keys + [(T_END, keys[-1][1])]
+# камера стоит на текущем объекте и отъезжает, только когда появляется следующий (1,4 с)
+keys = [(0.0, frame_for(STAGES[0]))]
+for a, b in zip(STAGES, STAGES[1:]):
+    keys += [(b["t"], frame_for(a)), (b["t"] + 1.4, frame_for(b))]
+keys.append((T_END, frame_for(STAGES[-1])))
 
 
 def cam_at(t):

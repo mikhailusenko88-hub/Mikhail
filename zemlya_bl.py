@@ -125,13 +125,13 @@ m, nt, b = nodes_mat("hero")
 b.inputs["Emission Color"].default_value = (0.55, 0.9, 1.0, 1)
 b.inputs["Emission Strength"].default_value = 25
 hero_mat = m
-bpy.ops.mesh.primitive_uv_sphere_add(radius=0.16)
+bpy.ops.mesh.primitive_uv_sphere_add(radius=0.28)
 hero = bpy.context.active_object
 hero.data.materials.append(hero_mat)
 TRAIL = 10
 trail = []
 for k in range(TRAIL):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.2 * (1 - k / TRAIL) + 0.03)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.26 * (1 - k / TRAIL) + 0.04)
     t = bpy.context.active_object
     mt, ntt, bt = nodes_mat(f"tr{k}")
     bt.inputs["Emission Color"].default_value = (0.4, 0.8, 1.0, 1)
@@ -181,7 +181,7 @@ def smooth(u):
 
 def cam_pose(t):
     """0–3 с: близко к «дыре» на полюсе; 3–6 с: отъезд на всю Землю; дальше — общий план, лёгкий облёт."""
-    az = math.radians(-45 + 8 * t / T_END)
+    az = math.radians(-24 + 8 * t / T_END)
     u = smooth((t - 2.5) / 3.5)
     dist = 7 + (46 - 7) * u
     tz = (R * 0.9) * (1 - u) + 0.0 * u
