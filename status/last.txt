@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 1: переписка №22 uz_xotin_sumka https://youtube.com/shorts/PFff0tssyKI, за 28 с
+ВЫЛОЖЕНО 2026-12-12 слот 2: переписка №23 uz_xotin_chegirma https://youtube.com/shorts/znwFah_xH4g, за 29 с
 
 {
- "title": "Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Xotinim bilan yozishma 🙂\n\n— Bitta sumka koʻrdim 😍\n— Qancha turadi?\n— Arzon 🙂\n— Qanchalik arzon?\n— Oyligingizdan arzon\n— Qanchaga arzon? 👀\n— 10 ming soʻmga 🙂\n\nПереписка (перевод):\n— Я увидела одну сумку 😍\n— Сколько стоит?\n— Недорого 🙂\n— Насколько недорого?\n— Дешевле твоей зарплаты\n— На сколько дешевле? 👀\n— На 10 тысяч сумов 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts",
+ "description": "Xotinim bilan yozishma 🙂\n\n— Doʻkonda 50% chegirma! 😍\n— Yaxshi\n— 3 ta koʻylak oldim\n— Qancha tejading?\n— 1 million! 🙂\n— Qancha sarflading?\n— Bu haqida gaplashmaymiz 🙂\n\nПереписка (перевод):\n— В магазине скидка 50%! 😍\n— Хорошо\n— Купила 3 платья\n— Сколько сэкономила?\n— 1 миллион! 🙂\n— А сколько потратила?\n— Об этом мы не говорим 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-14:19:45 режим publish, событие workflow_dispatch
-14:19:45 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-14:19:51 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
-14:19:54   переписка uz_xotin_sumka: 7 сообщений, ролик 16.2 с
-14:20:10 переписка uz_xotin_sumka отрендерена за 19 с
-14:20:10 переписка №22: uz_xotin_sumka (chat/uz_xotin_sumka.mp4, 1.0 МБ)
-14:20:12 YouTube: https://youtube.com/shorts/PFff0tssyKI
-14:20:12 в плейлисте
-14:20:13 статус: public uploaded
+16:35:44 режим publish, событие workflow_dispatch
+16:35:44 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:51 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
+16:35:54   переписка uz_xotin_chegirma: 7 сообщений, ролик 17.0 с
+16:36:10 переписка uz_xotin_chegirma отрендерена за 19 с
+16:36:10 переписка №23: uz_xotin_chegirma (chat/uz_xotin_chegirma.mp4, 1.3 МБ)
+16:36:12 YouTube: https://youtube.com/shorts/znwFah_xH4g
+16:36:13 в плейлисте
+16:36:13 статус: public uploaded

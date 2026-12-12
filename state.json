@@ -2146,6 +2146,16 @@
    "link": "https://youtube.com/shorts/PFff0tssyKI",
    "title": "Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 2,
+   "league": "chat",
+   "no": 23,
+   "final": false,
+   "link": "https://youtube.com/shorts/znwFah_xH4g",
+   "title": "Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3024,7 +3034,8 @@
   "uz_toy",
   "uz_oyi_kuryer",
   "uz_qoshni_tuz",
-  "uz_xotin_sumka"
+  "uz_xotin_sumka",
+  "uz_xotin_chegirma"
  ],
  "long_done": [
   "toy_1"
