@@ -15,7 +15,8 @@
   "en_casserole",
   "en_snow_day",
   "en_wife_gym",
-  "en_boss_beach"
+  "en_boss_beach",
+  "en_report_card"
  ],
  "history": [
   {
@@ -129,6 +130,13 @@
    "key": "en_boss_beach",
    "link": "https://youtube.com/shorts/MExgxqp7uvg",
    "at": "2026-12-12 13:51"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 3,
+   "key": "en_report_card",
+   "link": "https://youtube.com/shorts/ymooapoupzc",
+   "at": "2026-12-13 00:21"
   }
  ]
 }
