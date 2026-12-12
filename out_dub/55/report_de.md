@@ -1,10 +1,10 @@
 # Дубляж 55 → de
 
-Реплик 117, озвучено 117, понято в среднем 96.4%; плохо понятых 8: [4, 12, 28, 92, 97, 136, 140, 160]; ускорено больше ×1,15: [31, 80, 84, 92, 98, 115, 140, 153]; вылезли за окно: [31]. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 117.8 мин.
+Реплик 117, озвучено 117, понято в среднем 97.9%; плохо понятых 2: [4, 136]; ускорено больше ×1,15: [31, 80, 84, 98, 115, 153]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 204.1 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.19. Подъём вопросов +3.0 пт: [10, 12, 20, 27, 31, 41, 76, 78, 85, 91, 95, 101, 119, 128, 130, 132, 134, 136, 162].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.2. Подъём вопросов +3.0 пт: [10, 12, 20, 27, 31, 41, 76, 78, 85, 91, 95, 101, 119, 128, 130, 132, 134, 136, 162].
 
-Темп: по-русски 4.7 слог/с, здесь 4.8 слог/с; реплика длиннее русской в 1.01 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [5, 12, 15, 17, 18, 21, 31, 34, 48, 77, 84, 100, 104, 118, 140, 147, 151].
+Темп: по-русски 4.7 слог/с, здесь 4.8 слог/с; реплика длиннее русской в 1.02 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [5, 15, 17, 18, 21, 28, 34, 48, 77, 84, 100, 104, 118, 147, 151].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,13 +12,13 @@
 | 5 | Филя | Уже́ темно! А мы только пообедали! | Schon dunkel! Dabei haben wir gerade erst zu Mittag gegessen! | 100.0 | 0 | 1.353 | 1.01 | 2.56 (2.32) | Schon dunkel, dabei haben wir gerade erst zu Mittag gegessen. |
 | 6 | Барсик | Почему зимой так рано темнеет? Вот это загадка! | Warum wird es im Winter so früh dunkel? Was für ein Rätsel! | 100.0 | 0 | 1.0 | 1.0 | 2.87 (3.21) | Warum wird es im Winter so früh dunkel? Was für ein Rätsel. |
 | 7 | Пик | А вы как думаете, ребята? Почему? | Was meint ihr, Kinder? Warum? | 100.0 | 0 | 0.792 | 1.02 | 2.34 (2.13) | Was meint ihr Kinder? Warum? |
-| 8 | Рон | Я знаю! Солнышко замёрзло! Пошло спать под одеяло! | Ich weiß! Die Sonne ist gefroren! Sie schläft unter der Decke! | 90.9 | 1 | 1.0 | 1.0 | 3.63 (3.93) | Ich weiß, die Sonne ist gefroren. Sie schwirft unter der Decke. |
+| 8 | Рон | Я знаю! Солнышко замёрзло! Пошло спать под одеяло! | Ich weiß! Die Sonne ist gefroren! Sie schläft unter der Decke! | 100.0 | 0 | 0.9 | 1.0 | 3.65 (3.93) | Ich weiß, die Sonne ist gefroren. Sie schläft unter der Decke. |
 | 9 | Топа | А может, это тучи? Тучи закрыли солнышко! | Oder sind es die Wolken? Die Wolken haben die Sonne zugedeckt! | 100.0 | 0 | 1.0 | 1.0 | 2.91 (3.86) | Oder sind es die Wolken? Die Wolken haben die Sonne zugedeckt. |
-| 10 | Филя | А может, солнышко зимой ходит по небу совсем коротко? | Oder geht die Sonne im Winter nur ganz kurz über den Himmel? | 100.0 | 1 | 0.9 | 1.0 | 2.83 (3.54) | Oder er geht die Sonne im Winter nur ganz kurz über den Himmel. |
+| 10 | Филя | А может, солнышко зимой ходит по небу совсем коротко? | Oder geht die Sonne im Winter nur ganz kurz über den Himmel? | 100.0 | 0 | 0.9 | 1.0 | 2.95 (3.54) | Oder geht die Sonne im Winter nur ganz kurz über den Himmel? |
 | 11 | Пик | Три догадки! Проверим каждую. Пойдёмте домой, там светло. Возьмём фонарь! | Drei Ideen! Wir prüfen jede. Kommt nach Hause, da ist es hell. Wir nehmen die Taschenlampe! | 100.0 | 0 | 1.145 | 1.0 | 5.15 (4.44) | Drei Ideen. Wir prüfen jede. Kommt nach Hause, da ist es hell. Wir nehmen die Taschenlampe. |
-| 12 | Пик | Сначала догадка Рона. Может ли солнышко замёрзнуть? | Zuerst Rons Idee. Kann die Sonne frieren? | 57.1 | 0 | 1.28 | 1.0 | 2.82 (2.91) | Kann die Sonne frieren? |
+| 12 | Пик | Сначала догадка Рона. Может ли солнышко замёрзнуть? | Zuerst Rons Idee. Kann die Sonne frieren? | 100.0 | 0 | 0.899 | 1.02 | 3.13 (2.91) | Zuerst Rons Idee. Kann die Sonne frieren? |
 | 13 | Рон | Конечно! На у́лице мороз! Даже у меня нос замё́рз! | Klar! Draußen ist Frost! Sogar meine Nase ist gefroren! | 100.0 | 0 | 1.0 | 1.0 | 3.44 (3.72) | Klar, draußen ist Frost, sogar meine Nase ist gefroren. |
-| 14 | Пик | Солнышко не мёрзнет, Рон. Оно горячее любого костра! Солнышко — самая настоящая звезда. | Die Sonne friert nicht, Ron. Sie ist heißer als jedes Lagerfeuer! Die Sonne ist ein echter Stern. | 94.1 | 1 | 1.155 | 1.02 | 5.49 (5.26) | Die Sonne friert nicht rum. Sie ist heißer als jedes Lagerfeuer. Die Sonne ist ein echter Stern. |
+| 14 | Пик | Солнышко не мёрзнет, Рон. Оно горячее любого костра! Солнышко — самая настоящая звезда. | Die Sonne friert nicht, Ron. Sie ist heißer als jedes Lagerfeuer! Die Sonne ist ein echter Stern. | 100.0 | 0 | 1.039 | 1.11 | 5.49 (5.26) | Die Sonne friert nicht, Ron. Sie ist heißer als jedes Lagerfeuer. Die Sonne ist ein echter Stern. |
 | 15 | Пик | И солнышко светит всегда. И днём, и ночью, и зимой, и летом. | Und die Sonne scheint immer. Am Tag und in der Nacht, im Winter und im Sommer. | 100.0 | 0 | 1.266 | 1.03 | 4.22 (3.99) | Und die Sonne scheint immer. Am Tag und in der Nacht, im Winter und im Sommer. |
 | 16 | Рон | И ночью светит? А почему тогда темно? | Auch in der Nacht? Warum ist es dann dunkel? | 100.0 | 0 | 0.9 | 1.0 | 2.46 (2.72) | Auch in der Nacht. Warum ist es dann dunkel? |
 | 17 | Пик | Сейчас покажу! Вот фонарь. Пусть он будет солнышком. | Ich zeig's euch! Hier ist die Taschenlampe. Sie ist jetzt die Sonne. | 100.0 | 0 | 1.296 | 1.0 | 3.63 (2.92) | Ich zeig's euch. Hier ist die Taschenlampe. Sie ist jetzt die Sonne. |
@@ -28,11 +28,11 @@
 | 21 | Пик | Да, Барсик! Когда у нас ночь, у кого-то далеко-далеко день. | Ja, Barsik! Wenn bei uns Nacht ist, ist irgendwo weit, weit weg Tag. | 92.3 | 1 | 1.251 | 1.06 | 3.65 (3.42) | Ja, Basik, wenn bei uns Nacht ist, ist irgendwo weit, weit weg Tag. |
 | 23 | Рон | Значит, солнышко не спит! Оно просто светит другим ребятам! | Also schläft die Sonne nicht! Sie scheint nur für andere Kinder! | 100.0 | 0 | 0.9 | 1.0 | 3.05 (4.04) | Also schläft die Sonne nicht. Sie scheint nur für andere Kinder. |
 | 27 | Филя | А можно я покручу Землю? | Darf ich die Erde drehen? | 100.0 | 0 | 0.828 | 1.0 | 1.68 (1.73) | Darf ich die Erde drehen? |
-| 28 | Пик | Крути, Филя! Вот здесь наш дом. Сейчас он смотрит на фонарь — у нас день. | Dreh, Filya! Hier ist unser Haus. Jetzt schaut es zur Taschenlampe, bei uns ist Tag. | 86.7 | 2 | 1.161 | 1.15 | 4.24 (4.02) | Wehe, Filia, hier ist unser Haus. Jetzt schaut es zur Taschenlampe, bei uns ist Tag. |
+| 28 | Пик | Крути, Филя! Вот здесь наш дом. Сейчас он смотрит на фонарь — у нас день. | Dreh, Filya! Hier ist unser Haus. Jetzt schaut es zur Taschenlampe, bei uns ist Tag. | 93.3 | 1 | 1.322 | 1.14 | 4.26 (4.02) | Dreh, Filia. Hier ist unser Haus. Jetzt schaut es zur Taschenlampe bei uns ist Tag. |
 | 29 | Филя | Кручу, кручу! Ой, дом ушёл в тень! | Ich dreh, ich dreh! Oh, das Haus ist im Schatten! | 100.0 | 0 | 1.129 | 1.0 | 2.75 (2.72) | Ich dreh, ich dreh. Oh, das Haus ist im Schatten. |
 | 30 | Пик | Вот и ночь пришла! Земля крутится сама, всегда-всегда. Даже когда мы спим. Поэтому день и ночь приходят по очереди. | Und schon ist es Nacht! Die Erde dreht sich von selbst, immer, immer. Auch wenn wir schlafen. Darum kommen Tag und Nacht immer nacheinander. | 100.0 | 0 | 1.161 | 1.0 | 6.94 (6.71) | Und schon ist es Nacht. Die Erde dreht sich von selbst immer, immer, auch wenn wir schlafen. Darum kommen Tag und Nacht immer nacheinander. |
-| 31 | Пик | Теперь догадка Топы. Тучи закрыли солнышко? | Jetzt Topas Idee. Haben die Wolken die Sonne zugedeckt? | 88.9 | 1 | 1.324 | 1.39 | 3.11 (2.69) | Jetzt Tupas Idee. Haben die Wolken die Sonne zugedeckt? |
-| 32 | Топа | Да! Зимой всегда тучи. Серые-серые! | Ja! Im Winter gibt es immer Wolken. Ganz graue! | 88.9 | 1 | 1.0 | 1.0 | 3.18 (3.24) | Ja, im Winter gibt es immer Wolken, ganz grau. |
+| 31 | Пик | Теперь догадка Топы. Тучи закрыли солнышко? | Jetzt Topas Idee: Sind es die Wolken? | 85.7 | 1 | 0.792 | 1.2 | 2.91 (2.69) | Jetzt Tupas Idee, sind es die Wolken. |
+| 32 | Топа | Да! Зимой всегда тучи. Серые-серые! | Ja! Im Winter gibt es immer Wolken. Ganz graue! | 100.0 | 0 | 1.0 | 1.0 | 3.07 (3.24) | Ja, im Winter gibt es immer Wolken, ganz graue. |
 | 33 | Барсик | А вчера туч не было. Небо было чистое. А стемнело всё равно рано! | Aber gestern gab es keine Wolken. Der Himmel war klar. Und es wurde trotzdem früh dunkel! | 93.8 | 1 | 1.0 | 1.0 | 4.52 (4.97) | Aber gestern gab es kein Wolken, der Himmel war klar und es wurde trotzdem früh dunkel. |
 | 34 | Пик | Верно, Барсик! Тучи делают день серым. Но темнеет рано и без туч. | Richtig, Barsik! Wolken machen den Tag grau. Aber es wird auch ohne Wolken früh dunkel. | 93.3 | 1 | 1.45 | 1.03 | 4.11 (3.9) | Richtig, bausig. Wolken machen den Tag grau. Aber es wird auch ohne Wolken früh dunkel. |
 | 35 | Топа | Значит, тучи не виноваты. Простите, тучи! | Also sind die Wolken nicht schuld. Tut mir leid, ihr Wolken! | 100.0 | 0 | 0.9 | 1.0 | 3.25 (4.64) | Also sind die Wolken nicht schuld. Tut mir leid, ihr Wolken. |
@@ -49,7 +49,7 @@
 | 51 | Рон | Я знаю! Это Топа! | Ich weiß! Das ist Topa! | 80.0 | 1 | 1.0 | 1.0 | 1.71 (1.75) | Ich weiß, das ist Topper. |
 | 57 | Топа | Я не гуляю по небу, Рон! Я гуляю по снегу! | Ich gehe nicht über den Himmel, Ron! Ich gehe über den Schnee! | 100.0 | 0 | 0.9 | 1.0 | 2.91 (3.11) | Ich gehe nicht über den Himmel. Ron, ich gehe über den Schnee. |
 | 59 | Филя | Правильный ответ — солнышко, Рон! Солнышко! | Die richtige Antwort ist die Sonne, Ron! Die Sonne! | 100.0 | 0 | 0.9 | 1.0 | 2.73 (3.14) | Die richtige Antwort ist die Sonne, Ron, die Sonne. |
-| 60 | Рон | А теперь моя загадка! Ночью светит, а днём спит. Что это? | Jetzt mein Rätsel! Nachts leuchtet es, und am Tag schläft es. Was ist das? | 92.9 | 1 | 1.0 | 1.0 | 4.38 (4.54) | Jetzt meine Rätsel. Nachts leuchtet es und am Tag schläft es. Was ist das? |
+| 60 | Рон | А теперь моя загадка! Ночью светит, а днём спит. Что это? | Jetzt mein Rätsel! Nachts leuchtet es, und am Tag schläft es. Was ist das? | 100.0 | 0 | 0.92 | 1.0 | 4.76 (4.54) | Jetzt mein Rätsel. Nachts leuchtet es und am Tag schläft es. Was ist das? |
 | 61 | Барсик | Луна! | Der Mond! | 100.0 | 0 | 0.828 | 1.0 | 0.55 (0.55) | Der Mond. |
 | 62 | Рон | Нет! Это мой фонарик! Днём я его выключаю! | Nein! Das ist meine Taschenlampe! Am Tag mache ich sie aus! | 100.0 | 0 | 0.92 | 1.0 | 3.3 (3.5) | Nein, das ist meine Taschenlampe. Am Tag mache ich sie aus. |
 | 67 | Топа | А теперь моя загадка! Зимой и летом одним цветом. Что это? | Jetzt mein Rätsel! Im Winter und im Sommer immer dieselbe Farbe. Was ist das? | 100.0 | 0 | 1.0 | 1.0 | 4.42 (4.61) | Jetzt mein Rätsel. Im Winter und im Sommer immer dieselbe Farbe. Was ist das? |
@@ -69,12 +69,12 @@
 | 86 | Пик | Да! Даже в полдень оно не поднимается высоко. Поэтому зимой у всех длинные-длинные те́ни. | Ja! Sogar mittags steigt sie nicht hoch. Darum haben im Winter alle ganz, ganz lange Schatten. | 100.0 | 0 | 1.187 | 1.0 | 4.97 (4.87) | Ja, sogar mittags steigt sie nicht hoch. Darum haben im Winter alle ganz, ganz lange Schatten. |
 | 87 | Рон | Моя тень зимой как жираф! А летом как такса! | Mein Schatten im Winter ist wie eine Giraffe! Und im Sommer wie ein Dackel! | 92.9 | 1 | 0.846 | 1.08 | 3.38 (3.15) | Mein Schatten im Winter ist wie eine Gierhafel und im Sommer wie ein Dackel. |
 | 91 | Филя | Значит, мы зимой как будто отворачиваемся от солнышка? | Also drehen wir uns im Winter ein bisschen von der Sonne weg? | 100.0 | 0 | 0.9 | 1.0 | 2.8 (3.65) | Also drehen wir uns im Winter ein bisschen von der Sonne weg. |
-| 92 | Пик | Да, Филя! Немножко отворачиваемся. А летом поворачиваемся обратно. | Ja, Filya! Ein bisschen. Und im Sommer drehen wir uns wieder hin. | 91.7 | 2 | 0.792 | 1.19 | 4.32 (4.09) | Ja, viel ja, ein bisschen. Und im Sommer drehen wir uns wieder hin. |
+| 92 | Пик | Да, Филя! Немножко отворачиваемся. А летом поворачиваемся обратно. | Ja, Filya! Ein bisschen. Und im Sommer drehen wir uns wieder hin. | 91.7 | 1 | 0.887 | 1.0 | 4.33 (4.09) | Ja, Philia, ein bisschen. Und im Sommer drehen wir uns wieder hin. |
 | 93 | Барсик | А когда самый короткий день? | Und wann ist der kürzeste Tag? | 100.0 | 0 | 1.0 | 1.0 | 1.72 (1.66) | Und wann ist der kürzeste Tag? |
 | 94 | Пик | В конце декабря, перед самым Новым годом. Это самый короткий день и самая длинная ночь. | Ende Dezember, kurz vor Silvester. Das ist der kürzeste Tag und die längste Nacht. | 100.0 | 0 | 1.082 | 1.0 | 5.06 (4.94) | Ende Dezember, kurz vor Silvester. Das ist der kürzeste Tag und die längste Nacht. |
 | 95 | Топа | А пото́м что? Ещё короче? | Und dann? Noch kürzer? | 100.0 | 0 | 0.9 | 1.0 | 1.74 (2.23) | Und dann noch kürzer. |
 | 96 | Пик | Нет! Пото́м день начинает расти. Сначала совсем чуть-чуть, а пото́м всё больше и больше. | Nein! Dann wird der Tag wieder länger. Erst nur ein kleines bisschen, dann immer mehr. | 100.0 | 0 | 0.792 | 1.13 | 5.16 (4.94) | Nein, dann wird der Tag wieder länger. Erst nur ein kleines bisschen, dann immer mehr. |
-| 97 | Рон | Ура! Значит, после Нового года солнышко будет гулять дольше! | Hurra! Dann geht die Sonne nach Silvester länger spazieren! | 77.8 | 2 | 0.846 | 1.0 | 3.67 (3.77) | Hora, dann geht die Sonne nach Silveste länger spazieren. |
+| 97 | Рон | Ура! Значит, после Нового года солнышко будет гулять дольше! | Hurra! Dann geht die Sonne nach Silvester länger spazieren! | 88.9 | 1 | 0.92 | 1.0 | 3.76 (3.77) | Oha, dann geht die Sonne nach Silvester länger spazieren. |
 | 98 | Пик | А знаете, есть город на севере, где зимой солнышко совсем не встаёт! Больше месяца! | Und wisst ihr, es gibt eine Stadt im Norden, da geht die Sonne im Winter gar nicht auf! Über einen Monat lang! | 100.0 | 0 | 1.197 | 1.27 | 4.89 (4.67) | Und wisst ihr, es gibt eine Stadt im Norden, da geht die Sonne im Winter gar nicht auf, über einen Monat lang. |
 | 99 | Топа | Совсем не встаёт? Как же там ребята? | Gar nicht? Und wie geht's den Kindern dort? | 100.0 | 0 | 0.828 | 1.0 | 2.36 (2.98) | Gar nicht. Und wie geht's den Kindern dort? |
 | 100 | Пик | В таких городах зимой зажигают фонари и гирлянды. И ждут, когда солнышко вернётся. | In solchen Städten macht man im Winter Laternen und Lichterketten an. Und wartet, bis die Sonne zurückkommt. | 94.1 | 1 | 1.304 | 1.0 | 4.4 (4.87) | In solchen Städten macht man im Winter Laternen und Richterketten an und wartet, bis die Sonne zurückkommt. |
@@ -85,7 +85,7 @@
 | 106 | Рон | На пляже? В панамке? А где же снеговик? | Am Strand? Mit Sonnenhut? Und wo ist der Schneemann? | 100.0 | 0 | 0.9 | 1.0 | 3.16 (3.31) | Am Strand mit Sonnenhut und wo ist der Schneemann? |
 | 108 | Барсик | У них песочный снеговик, Рон! | Die haben einen Schneemann aus Sand, Ron! | 100.0 | 0 | 1.08 | 1.0 | 1.91 (1.87) | Die haben einen Schneemann aus Sand, Ron. |
 | 114 | Барсик | Пойдёмте гулять! Только недолго и рядом с домом. | Kommt, wir gehen raus! Aber nur kurz und in der Nähe vom Haus. | 100.0 | 0 | 1.031 | 1.03 | 3.13 (2.9) | Kommt, wir gehen raus, aber nur kurz und in der Nähe vom Haus. |
-| 115 | Филя | А утром в садик тоже темно идти! Я фонарик беру! | Und morgens ist es auf dem Weg zum Kindergarten auch dunkel! Ich nehme die Taschenlampe mit! | 93.8 | 1 | 1.213 | 1.27 | 3.39 (3.17) | Und morgens ist es auf dem Weg zum Kindergarten auf dunkel. Ich nehme die Taschenlampe mit. |
+| 115 | Филя | А утром в садик тоже темно идти! Я фонарик беру! | Und morgens ist es auf dem Weg zum Kindergarten auch dunkel! Ich nehme die Taschenlampe mit! | 100.0 | 0 | 1.246 | 1.21 | 3.39 (3.17) | Und morgens ist es auf dem Weg zum Kindergarten auch dunkel. Ich nehme die Taschenlampe mit. |
 | 116 | Барсик | Да! Зимой утром темно и вечером темно. За́то в середине дня светло. Тогда и гуляем! | Ja! Im Winter ist es morgens dunkel und abends dunkel. Aber mitten am Tag ist es hell. Dann gehen wir raus! | 100.0 | 0 | 1.109 | 1.02 | 5.85 (5.62) | Ja, im Winter ist es morgens dunkel und abends dunkel, aber mitten am Tag ist es hell. Dann gehen wir raus. |
 | 117 | Рон | Темно! А я всё вижу! У меня фонарик! | Dunkel! Aber ich sehe alles! Ich hab eine Taschenlampe! | 88.9 | 1 | 1.0 | 1.0 | 3.0 (2.92) | dunkel. Aber ich sehe alles. Ich habe eine Taschenlampe. |
 | 118 | Пик | Ребята, зимой рано темнеет. Гуляйте со взрослыми. И чтобы вас было ви́дно, нужен светлячок на куртке. | Kinder, im Winter wird es früh dunkel. Geht mit Erwachsenen raus. Und damit man euch sieht, braucht ihr ein Glühwürmchen auf der Jacke. | 100.0 | 0 | 1.362 | 1.08 | 6.19 (5.96) | Kinder, im Winter wird es früh dunkel, geht mit Erwachsenen raus und damit man euch sieht, braucht ihr ein Glühwürmchen auf der Jacke. |
@@ -94,7 +94,7 @@
 | 121 | Топа | Тогда я буду светиться, как ёлка! | Dann leuchte ich wie ein Weihnachtsbaum! | 100.0 | 0 | 0.9 | 1.0 | 1.73 (2.51) | Dann leuchte ich wie ein Weihnachtsbaum. |
 | 127 | Барсик | А теперь игра! Длинный день или короткий? Я спрашиваю, вы отвечаете! | Jetzt ein Spiel! Langer Tag oder kurzer Tag? Ich frage, ihr antwortet! | 100.0 | 0 | 0.828 | 1.0 | 4.53 (5.48) | Jetzt ein Spiel. Langer Tag oder kurzer Tag. Ich frage. Ihr antwortet. |
 | 128 | Барсик | Летом? | Im Sommer? | 100.0 | 0 | 1.006 | 1.0 | 0.76 (0.6) | Im Sommer. |
-| 129 | Рон | Длинный! Играем до самого ужина! | Lang! Wir spielen bis zum Abendessen! | 83.3 | 1 | 1.0 | 1.0 | 2.2 (2.46) | Lang, wir spielen das zum Abendessen. |
+| 129 | Рон | Длинный! Играем до самого ужина! | Lang! Wir spielen bis zum Abendessen! | 100.0 | 0 | 0.92 | 1.0 | 2.41 (2.46) | Lang. Wir spielen bis zum Abendessen. |
 | 130 | Барсик | Зимой? | Im Winter? | 100.0 | 0 | 0.92 | 1.0 | 0.75 (0.61) | Im Winter |
 | 131 | Филя | Короткий! Пообедал — и уже́ темно! | Kurz! Mittag gegessen, und schon ist es dunkel! | 100.0 | 0 | 1.0 | 1.0 | 2.37 (2.42) | Kurz, Mittag gegessen und schon ist es dunkel. |
 | 132 | Барсик | В Австралии в декабре? | In Australien im Dezember? | 100.0 | 0 | 1.222 | 1.05 | 1.48 (1.26) | In Australien im Dezember. |
@@ -105,7 +105,7 @@
 | 137 | Барсик | День начинает расти! | Der Tag wird länger! | 100.0 | 0 | 0.9 | 1.0 | 1.28 (1.29) | Der Tag wird länger. |
 | 138 | Филя | День начинает расти! | Der Tag wird länger! | 100.0 | 0 | 0.9 | 1.0 | 1.17 (1.62) | Der Tag wird länger. |
 | 139 | Рон | День начинает расти! | Der Tag wird länger! | 100.0 | 0 | 0.9 | 1.0 | 1.09 (1.41) | Der Tag wird länger. |
-| 140 | Пик | День начинает расти! | Der Tag wird länger! | 75.0 | 1 | 1.45 | 1.17 | 1.85 (1.24) | Ihr tag wird länger. |
+| 140 | Пик | День начинает расти! | Der Tag wird länger! | 100.0 | 0 | 0.8 | 1.0 | 1.61 (1.24) | Der Tag wird länger. |
 | 141 | Топа | День начинает расти! | Der Tag wird länger! | 100.0 | 0 | 0.846 | 1.0 | 1.13 (1.54) | Der Tag wird länger. |
 | 147 | Пик | Давайте вспомним, что мы узнали. | Erinnern wir uns, was wir gelernt haben. | 100.0 | 0 | 1.45 | 1.0 | 1.59 (1.68) | Erinnern wir uns, was wir gelernt haben. |
 | 148 | Рон | Солнышко не мёрзнет и не спит. Оно светит всегда. | Die Sonne friert nicht und schläft nicht. Sie scheint immer. | 100.0 | 0 | 1.0 | 1.0 | 3.18 (3.42) | Die Sonne friert nicht und schläft nicht. Sie scheint immer. |
@@ -118,9 +118,9 @@
 | 155 | Топа | После Нового года солнышко будет гулять по небу дольше! | Nach Silvester geht die Sonne länger über den Himmel! | 100.0 | 0 | 0.9 | 1.0 | 2.54 (3.6) | Nach Silvester geht die Sonne länger über den Himmel. |
 | 156 | Филя | А в Австралии сейчас лето и длинный день! | Und in Australien ist jetzt Sommer und ein langer Tag! | 100.0 | 0 | 0.846 | 1.06 | 2.99 (2.77) | Und in Australien ist jetzt Sommer und ein langer Tag. |
 | 157 | Рон | А утром и вечером зимой темно. Гуляем днём, пока светло! | Und im Winter ist es morgens und abends dunkel. Wir gehen am Tag raus, solange es hell ist! | 100.0 | 0 | 1.096 | 1.1 | 4.22 (3.99) | Und im Winter ist es morgens und abends dunkel. Wir gehen am Tag raus, solange es hell ist. |
-| 158 | Барсик | Ребята, зимой рано темнеет. Гуляйте со взрослыми и носите светоотражатель! | Kinder, im Winter wird es früh dunkel. Geht mit Erwachsenen raus und tragt einen Reflektor! | 93.3 | 1 | 1.133 | 1.0 | 4.78 (4.48) | Kinder, im Winter wird es früh dunkel, geht mit Erwachsenen raus, und trat einen Reflektor. |
+| 158 | Барсик | Ребята, зимой рано темнеет. Гуляйте со взрослыми и носите светоотражатель! | Kinder, im Winter wird es früh dunkel. Geht mit Erwachsenen raus und tragt einen Reflektor! | 100.0 | 0 | 0.92 | 1.0 | 5.39 (4.48) | Kinder, im Winter wird es früh dunkel, geht mit Erwachsenen raus und tragt einen Reflektor. |
 | 159 | Филя | Слышите? Дзынь-дзынь! Это колокольчик! | Hört ihr? Kling-kling! Das ist ein Glöckchen! | 100.0 | 0 | 1.0 | 1.0 | 2.59 (2.87) | Hört ihr? Kling Kling. Das ist ein Glöckchen. |
-| 160 | Рон | Он звенит так красиво! Динь-динь-динь! | Es klingt so schön! Bim-bim-bim! | 57.1 | 3 | 0.9 | 1.0 | 2.22 (2.73) | Es klingt so schön. Yin-Bien-Bien. |
+| 160 | Рон | Он звенит так красиво! Динь-динь-динь! | Es klingt so schön! Bim-bim-bim! | 85.7 | 1 | 0.828 | 1.0 | 2.33 (2.73) | Es klingt so schön. Wim, bim, bim. |
 | 161 | Пик | Колокольчик маленький, а звенит на всю улицу! | Das Glöckchen ist klein, aber man hört es in der ganzen Straße! | 100.0 | 0 | 1.112 | 1.04 | 2.86 (2.64) | Das Glöckchen ist klein, aber man hört es in der ganzen Straße. |
 | 162 | Топа | А если его подержать лапой, он замолчит? | Und wenn ich es mit der Pfote halte, ist es dann still? | 100.0 | 0 | 1.0 | 1.0 | 2.68 (2.93) | Und wenn ich es mit der Pfote halte, ist es dann still. |
 | 163 | Барсик | Почему колокольчик звенит? Вот это загадка! Завтра узнаем! | Warum klingelt das Glöckchen? Was für ein Rätsel! Morgen finden wir's raus! | 92.3 | 1 | 0.8 | 1.0 | 4.47 (4.23) | Warum klingelt das Glöckchen? Was für ein Rätsel. Morgen finden wir es raus. |
