@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 4: переписка №21 uz_qoshni_tuz https://youtube.com/shorts/bKPHq23TdQY, за 50 с
+ВЫЛОЖЕНО 2026-12-12 слот 1: переписка №22 uz_xotin_sumka https://youtube.com/shorts/PFff0tssyKI, за 28 с
 
 {
- "title": "Qoʻshni: «Sizlarda tuz bormi?» 😂 Yozishma · Переписка с соседкой #shorts",
- "description": "Qoʻshni opa bilan yozishma 🙂\n\n— Assalomu alaykum, qoʻshni. Sizlarda tuz bormi?\n— Vaalaykum assalom, bor. Olib chiqaman\n— Yana ozgina guruch, sabzi, goʻsht ham kerak edi 🙂\n— Osh qilyapsizlarmi? 🙂\n— Ha! Sizlarni ham chaqiramiz 😍\n— Unda qozonni ham olib chiqaymi? 🤣\n\nПереписка (перевод):\n— Здравствуйте, соседи. У вас соль есть?\n— Здравствуйте, есть. Вынесу\n— И ещё немного риса, морковки и мяса надо 🙂\n— Плов готовите? 🙂\n— Да! Вас тоже позовём 😍\n— Тогда и казан вынести? 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts",
+ "description": "Xotinim bilan yozishma 🙂\n\n— Bitta sumka koʻrdim 😍\n— Qancha turadi?\n— Arzon 🙂\n— Qanchalik arzon?\n— Oyligingizdan arzon\n— Qanchaga arzon? 👀\n— 10 ming soʻmga 🙂\n\nПереписка (перевод):\n— Я увидела одну сумку 😍\n— Сколько стоит?\n— Недорого 🙂\n— Насколько недорого?\n— Дешевле твоей зарплаты\n— На сколько дешевле? 👀\n— На 10 тысяч сумов 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-09:29:55 режим publish, событие schedule
-09:29:55 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:30:21 комментарии: роликов просмотрено: 16, комментариев: 113
-09:30:21 комментариев новых: 11, просьб: 0
-09:30:24   переписка uz_qoshni_tuz: 6 сообщений, ролик 21.2 с
-09:30:42 переписка uz_qoshni_tuz отрендерена за 21 с
-09:30:42 переписка №21: uz_qoshni_tuz (chat/uz_qoshni_tuz.mp4, 4.3 МБ)
-09:30:44 YouTube: https://youtube.com/shorts/bKPHq23TdQY
-09:30:45 в плейлисте
-09:30:45 статус: public uploaded
+14:19:45 режим publish, событие workflow_dispatch
+14:19:45 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+14:19:51 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
+14:19:54   переписка uz_xotin_sumka: 7 сообщений, ролик 16.2 с
+14:20:10 переписка uz_xotin_sumka отрендерена за 19 с
+14:20:10 переписка №22: uz_xotin_sumka (chat/uz_xotin_sumka.mp4, 1.0 МБ)
+14:20:12 YouTube: https://youtube.com/shorts/PFff0tssyKI
+14:20:12 в плейлисте
+14:20:13 статус: public uploaded

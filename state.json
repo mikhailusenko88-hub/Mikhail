@@ -2136,6 +2136,16 @@
    "link": "https://youtube.com/shorts/bKPHq23TdQY",
    "title": "Qoʻshni: «Sizlarda tuz bormi?» 😂 Yozishma · Переписка с соседкой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 1,
+   "league": "chat",
+   "no": 22,
+   "final": false,
+   "link": "https://youtube.com/shorts/PFff0tssyKI",
+   "title": "Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3013,7 +3023,8 @@
   "uz_kelin_eshik",
   "uz_toy",
   "uz_oyi_kuryer",
-  "uz_qoshni_tuz"
+  "uz_qoshni_tuz",
+  "uz_xotin_sumka"
  ],
  "long_done": [
   "toy_1"

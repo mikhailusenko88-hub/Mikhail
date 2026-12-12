@@ -112,3 +112,4 @@
 | 2026-12-11 | 2 | chat №19 | uz_toy | https://youtube.com/shorts/PEJMjZvbX2E | public |
 | 2026-12-11 | 3 | chat №20 | uz_oyi_kuryer | https://youtube.com/shorts/0nMGm_pyfyM | public |
 | 2026-12-12 | 4 | chat №21 | uz_qoshni_tuz | https://youtube.com/shorts/bKPHq23TdQY | public |
+| 2026-12-12 | 1 | chat №22 | uz_xotin_sumka | https://youtube.com/shorts/PFff0tssyKI | public |
