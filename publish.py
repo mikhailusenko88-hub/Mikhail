@@ -92,7 +92,16 @@ def when_utc(s):
 
 
 def short_name(it):
-    """Название серии для Shorts: из строки сценария «СЕРИЯ: 27. Почему лодка не тонет?», иначе — вопрос из названия ролика."""
+    """Название серии для Shorts: из строки сценария «СЕРИЯ: 27. Почему лодка не тонет?», иначе — вопрос из названия ролика.
+    12.12.2026 (Михаил: «у нас все мультики почему да почему»): если название ролика по новой схеме — картинка впереди
+    («🐦 ВОРОБЕЙ-ШАРИК?! Почему птички зимой круглые | …»), Shorts берёт её же: «Воробей-шарик?! Почему птички зимой круглые»."""
+    first = re.sub(r"^[^\wЁё]+", "", (it.get("title") or "").split("|")[0]).strip()
+    mh = re.match(r"(.+?[?!]+)\s*(.*)$", first)
+    if mh and not first.upper().startswith(("ПОЧЕМУ", "КАК ", "КУДА ", "КТО ", "ГДЕ ", "ЗАЧЕМ ")) and "Секрет" not in first:
+        hook, rest = mh.group(1).strip(), mh.group(2).strip()
+        if hook.isupper():
+            hook = hook[:1] + hook[1:].lower()
+        return (hook + (" " + rest if rest else "")).strip()
     m = re.search(r"СЕРИЯ:\s*\d+\.\s*(.+)", it.get("scenario") or "")
     if m:
         return m.group(1).strip()
