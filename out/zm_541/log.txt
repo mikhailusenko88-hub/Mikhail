@@ -1,0 +1,124 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/zm_541/f_0541.jpg'
+Time: 00:13.12 (Saving: 00:00.13)
+
+кадр 541
+Saved: 'out/zm_541/f_0542.jpg'
+Time: 00:12.39 (Saving: 00:00.07)
+
+кадр 542
+Saved: 'out/zm_541/f_0543.jpg'
+Time: 00:12.42 (Saving: 00:00.07)
+
+кадр 543
+Saved: 'out/zm_541/f_0544.jpg'
+Time: 00:12.42 (Saving: 00:00.07)
+
+кадр 544
+Saved: 'out/zm_541/f_0545.jpg'
+Time: 00:12.51 (Saving: 00:00.07)
+
+кадр 545
+Saved: 'out/zm_541/f_0546.jpg'
+Time: 00:12.66 (Saving: 00:00.07)
+
+кадр 546
+Saved: 'out/zm_541/f_0547.jpg'
+Time: 00:12.53 (Saving: 00:00.07)
+
+кадр 547
+Saved: 'out/zm_541/f_0548.jpg'
+Time: 00:12.53 (Saving: 00:00.07)
+
+кадр 548
+Saved: 'out/zm_541/f_0549.jpg'
+Time: 00:12.66 (Saving: 00:00.07)
+
+кадр 549
+Saved: 'out/zm_541/f_0550.jpg'
+Time: 00:12.74 (Saving: 00:00.07)
+
+кадр 550
+Saved: 'out/zm_541/f_0551.jpg'
+Time: 00:12.74 (Saving: 00:00.07)
+
+кадр 551
+Saved: 'out/zm_541/f_0552.jpg'
+Time: 00:12.47 (Saving: 00:00.07)
+
+кадр 552
+Saved: 'out/zm_541/f_0553.jpg'
+Time: 00:12.74 (Saving: 00:00.07)
+
+кадр 553
+Saved: 'out/zm_541/f_0554.jpg'
+Time: 00:12.76 (Saving: 00:00.07)
+
+кадр 554
+Saved: 'out/zm_541/f_0555.jpg'
+Time: 00:12.65 (Saving: 00:00.07)
+
+кадр 555
+Saved: 'out/zm_541/f_0556.jpg'
+Time: 00:12.70 (Saving: 00:00.07)
+
+кадр 556
+Saved: 'out/zm_541/f_0557.jpg'
+Time: 00:12.65 (Saving: 00:00.07)
+
+кадр 557
+Saved: 'out/zm_541/f_0558.jpg'
+Time: 00:12.85 (Saving: 00:00.07)
+
+кадр 558
+Saved: 'out/zm_541/f_0559.jpg'
+Time: 00:12.68 (Saving: 00:00.07)
+
+кадр 559
+Saved: 'out/zm_541/f_0560.jpg'
+Time: 00:12.75 (Saving: 00:00.07)
+
+кадр 560
+Saved: 'out/zm_541/f_0561.jpg'
+Time: 00:12.66 (Saving: 00:00.08)
+
+кадр 561
+Saved: 'out/zm_541/f_0562.jpg'
+Time: 00:12.83 (Saving: 00:00.07)
+
+кадр 562
+Saved: 'out/zm_541/f_0563.jpg'
+Time: 00:12.70 (Saving: 00:00.08)
+
+кадр 563
+Saved: 'out/zm_541/f_0564.jpg'
+Time: 00:12.73 (Saving: 00:00.07)
+
+кадр 564
+Saved: 'out/zm_541/f_0565.jpg'
+Time: 00:12.78 (Saving: 00:00.08)
+
+кадр 565
+Saved: 'out/zm_541/f_0566.jpg'
+Time: 00:12.67 (Saving: 00:00.07)
+
+кадр 566
+Saved: 'out/zm_541/f_0567.jpg'
+Time: 00:12.60 (Saving: 00:00.07)
+
+кадр 567
+Saved: 'out/zm_541/f_0568.jpg'
+Time: 00:12.39 (Saving: 00:00.07)
+
+кадр 568
+Saved: 'out/zm_541/f_0569.jpg'
+Time: 00:12.52 (Saving: 00:00.07)
+
+кадр 569
+Saved: 'out/zm_541/f_0570.jpg'
+Time: 00:12.42 (Saving: 00:00.07)
+
+кадр 570
+готово 30
+
+Blender quit
