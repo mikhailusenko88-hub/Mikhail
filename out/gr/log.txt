@@ -1,26 +1,26 @@
 Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
 Saved: 'out/gr/f_0050.jpg'
-Time: 00:06.15 (Saving: 00:00.12)
+Time: 00:08.19 (Saving: 00:00.22)
 
 кадр 50
 Saved: 'out/gr/f_0130.jpg'
-Time: 00:06.84 (Saving: 00:00.06)
+Time: 00:08.93 (Saving: 00:00.06)
 
 кадр 130
 Saved: 'out/gr/f_0215.jpg'
-Time: 00:06.42 (Saving: 00:00.05)
+Time: 00:07.87 (Saving: 00:00.06)
 
 кадр 215
 Saved: 'out/gr/f_0300.jpg'
-Time: 00:06.51 (Saving: 00:00.05)
+Time: 00:08.81 (Saving: 00:00.06)
 
 кадр 300
 Saved: 'out/gr/f_0420.jpg'
-Time: 00:06.52 (Saving: 00:00.05)
+Time: 00:08.77 (Saving: 00:00.06)
 
 кадр 420
 Saved: 'out/gr/f_0520.jpg'
-Time: 00:06.47 (Saving: 00:00.05)
+Time: 00:08.82 (Saving: 00:00.06)
 
 кадр 520
 готово 6
