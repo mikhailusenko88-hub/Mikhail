@@ -1,20 +1,7 @@
-# 2026-12-12 21:40 МСК — полный рендер проб 3D (720x1280, 20 сэмплов), по 60 кадров на задание
-rz_001 py=razmer_bl.py range=1-60 res=720x1280 samples=20
-rz_061 py=razmer_bl.py range=61-120 res=720x1280 samples=20
-rz_121 py=razmer_bl.py range=121-180 res=720x1280 samples=20
-rz_181 py=razmer_bl.py range=181-240 res=720x1280 samples=20
-rz_241 py=razmer_bl.py range=241-300 res=720x1280 samples=20
-rz_301 py=razmer_bl.py range=301-360 res=720x1280 samples=20
-rz_361 py=razmer_bl.py range=361-420 res=720x1280 samples=20
-rz_421 py=razmer_bl.py range=421-480 res=720x1280 samples=20
-rz_481 py=razmer_bl.py range=481-510 res=720x1280 samples=20
-zm_001 py=zemlya_bl.py range=1-60 res=720x1280 samples=20
-zm_061 py=zemlya_bl.py range=61-120 res=720x1280 samples=20
-zm_121 py=zemlya_bl.py range=121-180 res=720x1280 samples=20
-zm_181 py=zemlya_bl.py range=181-240 res=720x1280 samples=20
-zm_241 py=zemlya_bl.py range=241-300 res=720x1280 samples=20
-zm_301 py=zemlya_bl.py range=301-360 res=720x1280 samples=20
-zm_361 py=zemlya_bl.py range=361-420 res=720x1280 samples=20
-zm_421 py=zemlya_bl.py range=421-480 res=720x1280 samples=20
-zm_481 py=zemlya_bl.py range=481-540 res=720x1280 samples=20
-zm_541 py=zemlya_bl.py range=541-570 res=720x1280 samples=20
+# 2026-12-12 23:00 МСК — фото для «Угадай» (тест 5 дней)
+c7 py=commons.py q=peacock+feather+macro n=4
+c8 py=commons.py q=pomegranate+seeds n=4
+c9 py=commons.py q=dragonfly+head+compound+eyes n=4
+c10 py=commons.py q=pine+cone+close+up n=4
+c11 py=commons.py q=nautilus+shell n=4
+c12 py=commons.py q=sunflower+head+seeds n=4
