@@ -2126,6 +2126,16 @@
    "link": "https://youtube.com/shorts/0nMGm_pyfyM",
    "title": "Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 4,
+   "league": "chat",
+   "no": 21,
+   "final": false,
+   "link": "https://youtube.com/shorts/bKPHq23TdQY",
+   "title": "Qoʻshni: «Sizlarda tuz bormi?» 😂 Yozishma · Переписка с соседкой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2289,7 +2299,18 @@
   "Ugxr8_zWfvcyYe5FyIt4AaABAg",
   "UgwdwxENpzYICegIH0N4AaABAg",
   "UgxsETS4UkzuiMvvjhd4AaABAg",
-  "UgxMzmdbXIoFMKompdx4AaABAg"
+  "UgxMzmdbXIoFMKompdx4AaABAg",
+  "UgzNGaW9A2tu9eIKykR4AaABAg",
+  "UgzL8V1gVAGZiHoKWgt4AaABAg",
+  "UgynYsZeR1hE2bbyl2x4AaABAg",
+  "UgyVfBUblWGFmOrG9iN4AaABAg",
+  "UgwVG8s2LO7Igp0nblN4AaABAg",
+  "UgyWZH4DOWviPjLjdaJ4AaABAg",
+  "Ugz9PD_rJHvobYgq_pZ4AaABAg",
+  "UgzLbffWc--zFRqF3FN4AaABAg",
+  "UgztFlE_oc-fuundsox4AaABAg",
+  "UgzqDCP-kCy1nMyvDWx4AaABAg",
+  "UgwFDa6Vzn3hzi2pm_54AaABAg"
  ],
  "mass": {
   "cars": {
@@ -2991,7 +3012,8 @@
   "uz_oyi_sindarov",
   "uz_kelin_eshik",
   "uz_toy",
-  "uz_oyi_kuryer"
+  "uz_oyi_kuryer",
+  "uz_qoshni_tuz"
  ],
  "long_done": [
   "toy_1"
