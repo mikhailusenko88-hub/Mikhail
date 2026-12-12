@@ -60,6 +60,19 @@ TOPICS = {
                        dict(key="plane", kind="plane", x=2500, w=2000, h=10600, label="Самолёт", size="10–11 км", t=8.8,
                             p=dict(z=10500))])}
 
+TOPICS["statui"] = dict(env="city", t_end=16.0,
+    hook="НАСКОЛЬКО ОГРОМНА САМАЯ ВЫСОКАЯ СТАТУЯ МИРА?",
+    fin="Статуя Единства в Индии — 182 м: почти вдвое выше Статуи Свободы",
+    objs=[dict(key="man", kind="man", x=0, w=2, h=1.8, label="Человек", size="1,8 м", t=0),
+          dict(key="christ", kind="statue", x=12, w=30, h=38, label="Христос-Искупитель", size="38 м", t=2.2,
+               p=dict(ped=8, arms="wide", rgb=(0.85, 0.84, 0.80))),
+          dict(key="rodina", kind="statue", x=45, w=26, h=85, label="«Родина-мать зовёт!»", size="85 м", t=4.6,
+               p=dict(ped=0, arms="up", rgb=(0.72, 0.70, 0.66))),
+          dict(key="liberty", kind="statue", x=80, w=30, h=93, label="Статуя Свободы", size="93 м", t=7.0,
+               p=dict(ped=47, arms="up", rgb=(0.35, 0.62, 0.52))),
+          dict(key="unity", kind="statue", x=130, w=50, h=182, label="Статуя Единства", size="182 м", t=9.4,
+               p=dict(ped=0, rgb=(0.45, 0.33, 0.22), metal=0.5))])
+
 T = TOPICS[TOPIC]
 OBJS, T_END = T["objs"], T["t_end"]
 GROW = 0.8
@@ -212,6 +225,36 @@ def b_man(r, p):
         a = add(bpy.ops.mesh.primitive_cylinder_add, r, cloth, radius=0.055, depth=0.62, location=(sx, 0, 1.12))
         a.rotation_euler = (0, math.copysign(0.12, sx), 0)
     add(bpy.ops.mesh.primitive_uv_sphere_add, r, skin, True, radius=0.12, location=(0, 0, 1.64))
+
+
+def b_statue(r, p):
+    """Стилизованная статуя: фигура человека в масштабе (камень/бронза) на постаменте."""
+    h, ped = p["h"], p.get("ped", 0.0)
+    stone = mat(f"st_{r.name}", p.get("rgb", (0.75, 0.73, 0.68)), 0.7, p.get("metal", 0.0))
+    if ped:
+        add(bpy.ops.mesh.primitive_cube_add, r, mat(f"ped_{r.name}", (0.55, 0.52, 0.48), 0.8), size=1,
+            location=(0, 0, ped / 2), scale=(ped * 0.55, ped * 0.55, ped))
+    fig = bpy.data.objects.new(f"fig_{r.name}", None)
+    sc.collection.objects.link(fig)
+    fig.parent = r
+    fig.location = (0, 0, ped)
+    k = (h - ped) / 1.76
+    fig.scale = (k, k, k)
+    for sx in (-0.1, 0.1):
+        add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.08, depth=0.85, location=(sx, 0, 0.425))
+    add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.2, depth=0.62, location=(0, 0, 1.16), scale=(1, 0.65, 1))
+    if p.get("arms") == "up":                   # рука поднята (факел / меч)
+        a = add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.055, depth=0.7, location=(0.3, 0, 1.68))
+        a.rotation_euler = (0, -0.25, 0)
+        add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.055, depth=0.62, location=(-0.25, 0, 1.12))
+    elif p.get("arms") == "wide":               # руки в стороны
+        for sx in (-1, 1):
+            a = add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.055, depth=0.62, location=(sx * 0.48, 0, 1.38))
+            a.rotation_euler = (0, math.radians(90), 0)
+    else:
+        for sx in (-0.25, 0.25):
+            add(bpy.ops.mesh.primitive_cylinder_add, fig, stone, radius=0.055, depth=0.62, location=(sx, 0, 1.12))
+    add(bpy.ops.mesh.primitive_uv_sphere_add, fig, stone, True, radius=0.12, location=(0, 0, 1.64))
 
 
 def b_house9(r, p):
@@ -371,7 +414,7 @@ def b_plane(r, p):
         rotation=(0, math.radians(90), 0))
 
 
-BUILD = dict(man=b_man, house9=b_house9, pisa=b_pisa, eye=b_eye, sub=b_sub, eiffel=b_eiffel, lakhta=b_lakhta,
+BUILD = dict(statue=b_statue, man=b_man, house9=b_house9, pisa=b_pisa, eye=b_eye, sub=b_sub, eiffel=b_eiffel, lakhta=b_lakhta,
              ostankino=b_ostankino, burj=b_burj, tree=b_tree, mountain=b_mountain, plane=b_plane)
 
 # ---------------- сцена ----------------
