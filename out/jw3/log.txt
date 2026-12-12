@@ -1,0 +1,36 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/jw3/f_0001.jpg'
+Time: 00:32.33 (Saving: 00:00.16)
+
+кадр 1
+Saved: 'out/jw3/f_0020.jpg'
+Time: 00:30.67 (Saving: 00:00.06)
+
+кадр 20
+Saved: 'out/jw3/f_0040.jpg'
+Time: 00:31.21 (Saving: 00:00.06)
+
+кадр 40
+Saved: 'out/jw3/f_0060.jpg'
+Time: 00:31.33 (Saving: 00:00.06)
+
+кадр 60
+Saved: 'out/jw3/f_0090.jpg'
+Time: 00:32.15 (Saving: 00:00.06)
+
+кадр 90
+Saved: 'out/jw3/f_0120.jpg'
+Time: 00:32.07 (Saving: 00:00.06)
+
+кадр 120
+Saved: 'out/jw3/f_0160.jpg'
+Time: 00:33.22 (Saving: 00:00.06)
+
+кадр 160
+Saved: 'out/jw3/f_0205.jpg'
+Time: 00:33.29 (Saving: 00:00.06)
+
+кадр 205
+готово 8 кадров; расчёт до 205
+
+Blender quit
