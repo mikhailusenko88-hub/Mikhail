@@ -13,7 +13,8 @@
   "en_wife_card",
   "en_mom_lol",
   "en_casserole",
-  "en_snow_day"
+  "en_snow_day",
+  "en_wife_gym"
  ],
  "history": [
   {
@@ -113,6 +114,13 @@
    "key": "en_snow_day",
    "link": "https://youtube.com/shorts/Bk0kKmevgrU",
    "at": "2026-12-12 00:21"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": 1,
+   "key": "en_wife_gym",
+   "link": "https://youtube.com/shorts/ldWeC7TVt1Q",
+   "at": "2026-12-12 04:26"
   }
  ]
 }
