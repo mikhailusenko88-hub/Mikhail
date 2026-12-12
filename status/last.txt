@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 2: переписка №23 uz_xotin_chegirma https://youtube.com/shorts/znwFah_xH4g, за 29 с
+ВЫЛОЖЕНО 2026-12-12 слот 3: переписка №24 uz_kelin_maqtov https://youtube.com/shorts/XmwiLxqcEGw, за 30 с
 
 {
- "title": "Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Xotinim bilan yozishma 🙂\n\n— Doʻkonda 50% chegirma! 😍\n— Yaxshi\n— 3 ta koʻylak oldim\n— Qancha tejading?\n— 1 million! 🙂\n— Qancha sarflading?\n— Bu haqida gaplashmaymiz 🙂\n\nПереписка (перевод):\n— В магазине скидка 50%! 😍\n— Хорошо\n— Купила 3 платья\n— Сколько сэкономила?\n— 1 миллион! 🙂\n— А сколько потратила?\n— Об этом мы не говорим 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam 2 ta ovozli xabar yubordi ❤️ Yozishma · Свекровь и невестка #shorts",
+ "description": "Qaynonam bilan yozishma 🙂\n\n— 🎤 Ovozli xabar 2:14\n— 🎤 Ovozli xabar 3:40\n— Oyijon, tushundim. Ertaga tuzni kamroq solaman 🙏\n— Men tuz haqida gapirmadim\n— Seni maqtadim, qizim ❤️\n— 😍\n\nПереписка (перевод):\n[голосовое 2:14]\n[голосовое 3:40]\n— Мама, поняла. Завтра положу меньше соли 🙏\n— Я не про соль говорила\n— Я тебя хвалила, доченька ❤️\n— 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:44 режим publish, событие workflow_dispatch
-16:35:44 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:35:51 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
-16:35:54   переписка uz_xotin_chegirma: 7 сообщений, ролик 17.0 с
-16:36:10 переписка uz_xotin_chegirma отрендерена за 19 с
-16:36:10 переписка №23: uz_xotin_chegirma (chat/uz_xotin_chegirma.mp4, 1.3 МБ)
-16:36:12 YouTube: https://youtube.com/shorts/znwFah_xH4g
-16:36:13 в плейлисте
-16:36:13 статус: public uploaded
+20:55:03 режим publish, событие workflow_dispatch
+20:55:03 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+20:55:11 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
+20:55:13   переписка uz_kelin_maqtov: 6 сообщений, ролик 16.2 с
+20:55:31 переписка uz_kelin_maqtov отрендерена за 20 с
+20:55:31 переписка №24: uz_kelin_maqtov (chat/uz_kelin_maqtov.mp4, 1.1 МБ)
+20:55:32 YouTube: https://youtube.com/shorts/XmwiLxqcEGw
+20:55:33 в плейлисте
+20:55:33 статус: public uploaded
