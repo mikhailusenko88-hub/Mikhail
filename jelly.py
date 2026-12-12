@@ -19,13 +19,14 @@ FPS = 30
 NF = int(float(A.get("dur", "7")) * FPS)
 OUT = Path("out") / NAME
 OUT.mkdir(parents=True, exist_ok=True)
-EV = float(A.get("ev", "-1.3"))
+EV = float(A.get("ev", "-1.7"))
 LP = float(A.get("lp", "0.55"))
-R = float(A.get("r", "0.085"))                # радиус шара, м
-LANES = [-0.34, 0.0, 0.34]
-NSTEP, STEP_H, STEP_D = 6, 0.105, 0.17
+R = float(A.get("r", "0.075"))                # радиус шара, м
+LANES = [-0.28, 0.0, 0.28]
+NSTEP, STEP_H, STEP_D = 5, 0.12, 0.30
+TILT = math.radians(float(A.get("tilt", "11")))   # ступени наклонены к зрителю — шары сами катятся
 Z_TOP = NSTEP * STEP_H + 0.02                  # верх лестницы
-Y_TOP = 0.55                                   # задний край верхней ступени
+Y_TOP = 0.75                                   # задний край верхней ступени
 
 sc = bpy.context.scene
 for o in list(bpy.data.objects):
@@ -93,42 +94,42 @@ w = bpy.data.worlds.new("w")
 sc.world = w
 w.use_nodes = True
 w.node_tree.nodes["Background"].inputs[0].default_value = (0.55, 0.56, 0.60, 1)
-w.node_tree.nodes["Background"].inputs[1].default_value = 0.8
+w.node_tree.nodes["Background"].inputs[1].default_value = 0.6
 bpy.ops.rigidbody.world_add()
 rbw = sc.rigidbody_world
 rbw.point_cache.frame_start, rbw.point_cache.frame_end = 1, NF
 rbw.substeps_per_frame = 20
 rbw.solver_iterations = 20
 
-m_floor = mat("floor", (0.72, 0.73, 0.76), 0.55)
-floor = box("floor", -3, 3, -3, 3, -0.2, 0.0, m_floor)     # толстая плита — ничего не проваливается
+m_floor = mat("floor", (0.42, 0.44, 0.48), 0.5)
+floor = box("floor", -8, 8, -8, 8, -0.2, 0.0, m_floor)     # толстая плита — ничего не проваливается
 obstacle(floor, 0.4, 0.6)
 bpy.ops.mesh.primitive_plane_add(size=8, location=(0, 2.2, 1.5), rotation=(math.radians(90), 0, 0))
 wall = bpy.context.active_object
 wall.data.materials.append(m_floor)
 
-# лестница: белый мрамор, три дорожки, прозрачные перегородки
-m_step = mat("marble", (0.93, 0.93, 0.95), 0.18, coat=0.4)
+# лестница: белый мрамор, наклонные ступени, три дорожки, невидимые перегородки
+m_step = mat("marble", (0.80, 0.82, 0.86), 0.15, coat=0.5)
 for k in range(NSTEP):
     z1 = Z_TOP - 0.02 - k * STEP_H
     y1 = Y_TOP - k * STEP_D
-    st = box(f"step{k}", -0.52, 0.52, y1 - STEP_D, y1, 0.0, z1, m_step)
-    obstacle(st, 0.55, 0.5)
-# горка сверху: шары уже катятся в первом кадре
-bpy.ops.mesh.primitive_cube_add(size=1)
-ch = bpy.context.active_object
-ch.scale = (1.04, 0.5, 0.04)
-bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-ch.rotation_euler = (math.radians(32), 0, 0)
-ch.location = (0, Y_TOP + 0.2, Z_TOP + 0.11)
-ch.data.materials.append(m_step)
-bpy.ops.object.transform_apply(location=True, rotation=True, scale=False)
-obstacle(ch, 0.3, 0.3)
+    st = box(f"step{k}", -0.42, 0.42, -STEP_D / 2, STEP_D / 2, -0.5, 0.0, m_step)
+    st.rotation_euler = (TILT, 0, 0)
+    st.location = (0, y1 - STEP_D / 2, z1 - (STEP_D / 2) * math.sin(TILT))
+    bpy.context.view_layer.update()
+    obstacle(st, 0.55, 0.35)
+    st.collision.cloth_friction = 0.6
 m_glass = mat("acryl", (0.9, 0.95, 1.0), 0.03, trans=1.0)
-for x in (-0.52, -0.17, 0.17, 0.52):
-    g = box(f"div{x}", x - 0.004, x + 0.004, -0.6, Y_TOP + 0.45, 0.0, Z_TOP + 0.45, m_glass)
+for x in (-0.42, -0.14, 0.14, 0.42):
+    g = box(f"div{x}", x - 0.004, x + 0.004, -1.2, Y_TOP + 0.3, 0.0, Z_TOP + 0.6, m_glass)
+    g.visible_camera = False
     g.visible_shadow = False
     obstacle(g, 0.5, 0.2)
+    g.collision.cloth_friction = 0.2
+curb = box("curb", -0.5, 0.5, -1.25, -1.2, 0.0, 0.25, m_glass)   # невидимый бортик — шары не уезжают из кадра
+curb.visible_camera = False
+curb.visible_shadow = False
+obstacle(curb, 0.3, 0.6)
 
 # ---------------- шары ----------------
 gold = mat("gold", (1.0, 0.72, 0.28), 0.22, 1.0)
@@ -138,7 +139,7 @@ BALLS = [dict(key="hard", x=LANES[0], col=(0.70, 0.02, 0.03), kind="rigid", labe
          dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 5.0)),
               bend=float(A.get("bs", 0.2)), p=float(A.get("ps", 3.0)), label="100%")]
 VMASS, AIR = float(A.get("vm", 0.06)), float(A.get("air", 0.2))
-Y0, Z0 = Y_TOP + 0.33, Z_TOP + 0.33            # старт — на горке
+Y0, Z0 = Y_TOP - 0.08, Z_TOP + 0.2             # старт — уже в воздухе над верхней ступенью
 
 
 def cap_for(parent, cloth, top_idx=None):
@@ -168,7 +169,23 @@ for b in BALLS:
     o = bpy.context.active_object
     o.name = b["key"]
     bpy.ops.object.shade_smooth()
-    o.data.materials.append(mat(b["key"], b["col"], 0.12, 0.85, coat=1.0))
+    m = mat(b["key"], b["col"], 0.12, 0.85, coat=1.0)
+    nt = m.node_tree
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sp.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = 0.90, 0.905
+    nt.links.new(sp.outputs["Z"], mr.inputs["Value"])
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    mx.inputs[6].default_value = (*b["col"], 1)
+    mx.inputs[7].default_value = (1.0, 0.72, 0.28, 1)
+    nt.links.new(mr.outputs["Result"], mx.inputs["Factor"])
+    nt.links.new(mx.outputs[2], nt.nodes["Principled BSDF"].inputs["Base Color"])
+    band = nt.nodes.new("ShaderNodeMapRange")              # тонкий золотой поясок по экватору
+    band.inputs["From Min"].default_value, band.inputs["From Max"].default_value = 0.0, 1.0
+    o.data.materials.append(m)
     if b["kind"] == "rigid":
         bpy.ops.rigidbody.object_add(type="ACTIVE")
         o.rigid_body.collision_shape = "SPHERE"
@@ -176,7 +193,6 @@ for b in BALLS:
         o.rigid_body.restitution = 0.62
         o.rigid_body.friction = 0.45
         o.rigid_body.angular_damping = 0.05
-        cap_for(o, False)
     else:
         md = o.modifiers.new("cloth", "CLOTH")
         s = md.settings
@@ -191,11 +207,10 @@ for b in BALLS:
         s.uniform_pressure_force = b["p"]
         md.collision_settings.use_collision = True
         md.collision_settings.distance_min = 0.003
+        md.collision_settings.use_self_collision = False
         md.collision_settings.collision_quality = 4
         md.point_cache.frame_start, md.point_cache.frame_end = 1, NF
         o.modifiers.new("sub", "SUBSURF").levels = 1
-        top = sorted(range(len(o.data.vertices)), key=lambda i: -o.data.vertices[i].co.z)[1:4]
-        cap_for(o, True, tuple(top))
     OBJ[b["key"]] = o
 
 # ---------------- Рождество: огоньки гирлянды (размыты глубиной резкости) и снег ----------------
@@ -241,7 +256,7 @@ def area(name, loc, rot, size, power, color):
     return o
 
 
-area("top", (0.05, -0.6, 2.1), (math.radians(25), 0, 0), 0.9, 260, (1.0, 0.95, 0.88))
+area("top", (0.05, -0.6, 2.1), (math.radians(25), 0, 0), 0.9, 170, (1.0, 0.95, 0.88))
 area("rim", (0.9, 1.2, 1.4), (math.radians(-55), math.radians(35), math.radians(140)), 0.6, 60, (0.55, 0.7, 1.0))
 area("fill", (-1.2, -1.0, 0.8), (math.radians(70), 0, math.radians(-50)), 0.7, 80, (1.0, 0.8, 0.7))
 
@@ -254,8 +269,8 @@ cd.dof.aperture_fstop = 3.2
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CAM0, CAM1 = Vector((0.0, -1.55, 1.25)), Vector((0.0, -1.35, 1.0))
-TGT0, TGT1 = Vector((0, 0.25, 0.42)), Vector((0, -0.05, 0.22))
+CAM0, CAM1 = Vector((0.0, -1.75, 1.15)), Vector((0.0, -1.95, 0.85))
+TGT0, TGT1 = Vector((0, 0.35, 0.40)), Vector((0, -0.45, 0.18))
 for f in range(1, NF + 1):
     u = (f - 1) / max(1, NF - 1)
     u = u * u * (3 - 2 * u)
@@ -308,7 +323,7 @@ from bpy_extras.object_utils import world_to_camera_view
 sc.frame_set(1)
 lab = {}
 for b in BALLS:
-    v = world_to_camera_view(sc, cam, Vector((b["x"], Y_TOP + 0.1, Z_TOP + 0.55)))
+    v = world_to_camera_view(sc, cam, Vector((b["x"], Y_TOP, Z_TOP + 0.42)))
     lab[b["label"]] = [round(v.x, 4), round(1 - v.y, 4)]
 (OUT / "labels.json").write_text(json.dumps(lab), encoding="utf-8")
 print("готово", len(frames), "кадров; расчёт до", last)
