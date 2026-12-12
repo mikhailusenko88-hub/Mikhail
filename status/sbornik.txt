@@ -1,0 +1,41 @@
+ВЫЛОЖЕНО: сборник top_1 https://youtu.be/dfYnAhvILqU (public, в плейлисте), 193 с
+
+{
+ "title": "Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati",
+ "description": "Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati\n\nEng koʻp koʻrilgan oilaviy yozishmalar bitta videoda: dadam, xotinim, buvijon, qaynonam, oyijon…\n\n0:00 Kirish\n0:03 Dadam: «Qanaqa kitob?»\n0:23 Xotinim: «Non olib kel»\n0:49 Buvijon: «Ok nima degani?»\n1:09 Qaynonam: «Ertaga ozgina mehmon»\n1:27 Oyijon: «Direktoringga salom ayt»\n1:47 Xotinim: «Bugun qanaqa kun?»\n2:12 Oyijon: «Uyga kel, osh qildim»\n2:33 Xotinim: «Kimga yozyapsiz?»\n2:48 Oyijon: «Kuryer keldi»\n\nQaysi biri sizga koʻproq yoqdi? Izohlarda yozing 👇\nObuna boʻling — har kuni yangi yozishmalar.\n\nСамые смешные семейные переписки на узбекском — сборник.\n\n#yozishma #yozishmalar #oila #kulgu #ozbekcha",
+ "tags": [
+  "yozishma",
+  "yozishmalar",
+  "oilaviy yozishmalar",
+  "eng kulgili",
+  "kulgu",
+  "hazil",
+  "oila",
+  "dadam",
+  "xotinim",
+  "qaynonam",
+  "buvijon",
+  "oyijon",
+  "ozbekcha",
+  "uzbekistan",
+  "Oila chati",
+  "переписки",
+  "узбекские переписки"
+ ]
+}
+
+--- журнал (время Ташкента) ---
+20:56:08 режим sbornik, событие push
+20:56:13   переписка uz_dada_pul: 8 сообщений, ролик 20.5 с
+20:56:37   переписка uz_xotin: 10 сообщений, ролик 25.9 с
+20:57:07   переписка uz_buvi_ok: 7 сообщений, ролик 20.4 с
+20:57:35   переписка uz_qaynona: 7 сообщений, ролик 17.8 с
+20:57:59   переписка uz_oyi_direktor: 7 сообщений, ролик 19.5 с
+20:58:24   переписка uz_xotin_kun: 10 сообщений, ролик 25.3 с
+20:58:53   переписка uz_oyi_seul: 8 сообщений, ролик 20.7 с
+20:59:21   переписка uz_xotin_onam: 6 сообщений, ролик 15.8 с
+20:59:43   переписка uz_oyi_kuryer: 9 сообщений, ролик 24.5 с
+21:00:45 сборник top_1: 9 переписок, 193.3 с
+21:00:45 сборник top_1: 193 с, 10 МБ, собран за 277 с
+21:00:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+21:00:48 YouTube: https://youtu.be/dfYnAhvILqU
