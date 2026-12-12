@@ -16,43 +16,37 @@
  "dur": 528.25,
  "lines": 132,
  "done": 132,
- "clear_avg": 88.8,
+ "clear_avg": 90.4,
  "low": [
   14,
   15,
   37,
+  38,
   41,
-  43,
   51,
-  71,
+  67,
   78,
   79,
   86,
   89,
-  96,
   98,
   133,
-  135,
+  139,
   158,
   159,
+  160,
   162,
   164,
   166,
-  167,
-  168,
-  169,
-  170,
   179,
-  184,
-  191,
   192
  ],
  "stretched": [],
  "over": [],
- "minutes": 195.2,
+ "minutes": 75.8,
  "syl_ru": 4.4,
  "syl": 5.0,
- "len_ratio": 0.92,
+ "len_ratio": 0.91,
  "fast": [
   157
  ],
@@ -63,12 +57,8 @@
    "t": 4.505,
    "ru": "Ой! Я упал быстро-быстро! А снежинки падают медленно-медленно!",
    "text": "Ai! Eu caí bem rapidinho! E os flocos caem devagarinho!",
-   "takes": [
-    3.54,
-    4.2
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.2,
+   "mos": 4.22,
    "heard": "Aí eu caí bem rapidinho e os flocos caem devagarinho.",
    "clear": 100.0,
    "extra": 0,
@@ -76,11 +66,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.4,
+   "sec": 3.38,
    "window": 4.56,
    "ru_sec": 4.34,
    "syl_ru": 4.6,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 5,
@@ -89,23 +80,24 @@
    "ru": "Смотри́те, они кружатся! Как маленькие балерины!",
    "text": "Olhem, eles giram! Que nem bailarinas!",
    "takes": [
-    2.82,
-    3.44
+    0.0,
+    0.0
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.44,
+   "mos": 0.0,
    "heard": "Olhem eles giram que nem bailarinas.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
-   "speed": 1.0,
+   "shift": 1.7,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.47,
+   "sec": 2.37,
    "window": 3.68,
    "ru_sec": 3.46,
    "syl_ru": 4.6,
-   "syl": 4.9
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 6,
@@ -114,19 +106,19 @@
    "ru": "Почему снежинки падают медленно? Вот это загадка!",
    "text": "Por que os flocos de neve caem devagar? Que mistério!",
    "src": "kokoro:pf_dora",
-   "mos": 4.2,
-   "heard": "Por que os flocos de neve caem devagar? Que mistério!",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Porque os flocos de neve caem devagar, que mistério.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.1,
+   "sec": 2.87,
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.1,
-   "syl": 5.2
+   "syl": 5.6,
+   "pick": "r48792717309"
   },
   {
    "i": 7,
@@ -135,24 +127,25 @@
    "ru": "А вы как думаете, ребята? Почему?",
    "text": "O que vocês acham? Por quê?",
    "takes": [
-    3.06,
-    3.01
+    2.82,
+    2.94
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.06,
-   "heard": "E o que vocês acham por quê?",
+   "mos": 2.94,
+   "heard": "O que vocês acham por que?",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.13,
+   "sec": 2.06,
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 5.6,
-   "syl": 3.8
+   "syl": 3.9,
+   "pick": "r48792717309"
   },
   {
    "i": 8,
@@ -161,11 +154,11 @@
    "ru": "Я знаю! Снежинки ленивые! Им не хочется падать на землю!",
    "text": "Já sei! Os flocos são preguiçosos! Não querem cair no chão!",
    "takes": [
-    3.49,
-    3.71
+    0.0,
+    0.0
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.71,
+   "mos": 0.0,
    "heard": "Já sei, os flocos são preguiçosos, não querem cair no chão.",
    "clear": 100.0,
    "extra": 0,
@@ -177,7 +170,8 @@
    "window": 4.36,
    "ru_sec": 4.13,
    "syl_ru": 4.4,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48792717309"
   },
   {
    "i": 9,
@@ -186,11 +180,11 @@
    "ru": "А может, их ветер держит? Дует снизу и не пускает!",
    "text": "Ou o vento segura? Sopra de baixo!",
    "takes": [
-    3.69,
-    4.09
+    4.03,
+    4.23
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.09,
+   "mos": 4.23,
    "heard": "ou o vento segura sópla de baixo.",
    "clear": 85.7,
    "extra": 1,
@@ -202,7 +196,8 @@
    "window": 4.5,
    "ru_sec": 4.29,
    "syl_ru": 3.5,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48792717309"
   },
   {
    "i": 10,
@@ -211,11 +206,11 @@
    "ru": "А может, они лёгкие? Как пёрышко у птички!",
    "text": "Ou são leves? Como peninha de pássaro!",
    "takes": [
-    3.69,
-    3.32
+    3.62,
+    3.43
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.69,
+   "mos": 3.62,
    "heard": "ou são leves como peninha de pássaro.",
    "clear": 100.0,
    "extra": 0,
@@ -223,11 +218,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.51,
+   "sec": 2.52,
    "window": 3.66,
    "ru_sec": 3.44,
    "syl_ru": 4.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 11,
@@ -237,11 +233,10 @@
    "text": "Três palpites! Primeiro, o do Ron. Os flocos são preguiçosos?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 2.3,
-   "heard": "Três palpites primeiro do RON. Os flocos são preguiçosos.",
-   "clear": 90.0,
-   "extra": 0,
-   "shift": 1.9,
+   "heard": "Três palpites primeiro do hon, os flocos são preguiçosos.",
+   "clear": 80.0,
+   "extra": 1,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
@@ -249,7 +244,8 @@
    "window": 4.59,
    "ru_sec": 4.37,
    "syl_ru": 5.5,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48792717309"
   },
   {
    "i": 12,
@@ -258,7 +254,7 @@
    "ru": "Конечно ленивые! Смотри́те, как медленно летят. Я бы так не смог!",
    "text": "Claro que são! Olhem que devagar. Eu não consigo!",
    "src": "kokoro:pf_dora",
-   "mos": 4.26,
+   "mos": 4.16,
    "heard": "Claro que são, olhem que devagar, eu não consigo.",
    "clear": 100.0,
    "extra": 0,
@@ -266,11 +262,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.89,
+   "sec": 2.88,
    "window": 4.86,
    "ru_sec": 4.64,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 13,
@@ -279,11 +276,11 @@
    "ru": "А давай проверим. Снежок ведь тоже из сне́га. Слепи снежок, Рон!",
    "text": "Vamos ver. Bola de neve também é neve. Faz uma, Ron!",
    "takes": [
-    3.81,
-    4.12
+    4.12,
+    4.14
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.12,
+   "mos": 4.14,
    "heard": "Vamos ver, bola de neve também é neve. Faz uma rom.",
    "clear": 90.9,
    "extra": 1,
@@ -291,11 +288,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.31,
+   "sec": 3.3,
    "window": 5.5,
    "ru_sec": 4.17,
    "syl_ru": 4.6,
-   "syl": 5.1
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 14,
@@ -304,9 +302,9 @@
    "ru": "Готово! Вот мой снежок!",
    "text": "Pronto! Olha a bola!",
    "src": "kokoro:pf_dora",
-   "heard": "Pronto, olhem a bolas!",
-   "clear": 50.0,
-   "extra": 2,
+   "heard": "Pronto, olhem a bola!",
+   "clear": 75.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
@@ -315,7 +313,8 @@
    "window": 2.23,
    "ru_sec": 2.01,
    "syl_ru": 3.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48792738809"
   },
   {
    "i": 15,
@@ -324,18 +323,19 @@
    "ru": "А теперь подбрось его вверх. Только не в друзей!",
    "text": "Joga pra cima. Mas não nos amigos!",
    "src": "kokoro:pf_dora",
-   "heard": "Jogue para cima, mas não nos amigos.",
+   "heard": "Joke pra cima, mas não nos amigas.",
    "clear": 71.4,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.82,
+   "sec": 2.92,
    "window": 3.98,
    "ru_sec": 2.66,
    "syl_ru": 4.9,
-   "syl": 3.9
+   "syl": 3.8,
+   "pick": "r48792717309"
   },
   {
    "i": 16,
@@ -351,11 +351,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.1,
+   "sec": 2.09,
    "window": 3.45,
    "ru_sec": 3.23,
    "syl_ru": 3.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48792717309"
   },
   {
    "i": 18,
@@ -363,20 +364,25 @@
    "t": 57.752,
    "ru": "Значит, снег не ленивый. Он просто разный!",
    "text": "Neve não é preguiçosa. É diferente!",
+   "takes": [
+    0.0,
+    0.0
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.1,
+   "mos": 0.0,
    "heard": "Neve não é preguiçosa, é diferente.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.74,
+   "sec": 2.61,
    "window": 3.57,
    "ru_sec": 3.35,
    "syl_ru": 3.6,
-   "syl": 4.7
+   "syl": 5.0,
+   "pick": "r48792717309"
   },
   {
    "i": 19,
@@ -385,23 +391,24 @@
    "ru": "Верно, Топа! Снежок и снежинка из одного сне́га. А падают по-разному.",
    "text": "Isso, Topa! Bola e floco são da mesma neve. Mas caem diferente.",
    "takes": [
-    2.28,
-    2.29
+    2.45,
+    2.33
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.29,
-   "heard": "Isso topa! Bola e floco são da mesma neve. Mas can diferente.",
+   "mos": 2.45,
+   "heard": "Isso topa! Bola e floco são da mesma neve, mas cai diferente.",
    "clear": 91.7,
    "extra": 1,
-   "shift": 1.9,
+   "shift": 2.8,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.81,
+   "sec": 4.04,
    "window": 4.41,
    "ru_sec": 4.19,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 20,
@@ -410,23 +417,24 @@
    "ru": "Снежок тяжёлый и круглый. А снежинка лёгкая и тоненькая!",
    "text": "A bola é pesada e redonda. O floco, leve e fininho!",
    "takes": [
-    2.89,
-    2.9
+    2.32,
+    2.8
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.9,
-   "heard": "A bola pesada e redonda, o floco leve e fininho.",
-   "clear": 90.9,
+   "mos": 2.8,
+   "heard": "A bola é pesada e redonda, o floco leve e fininho.",
+   "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
+   "shift": 1.9,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.56,
+   "sec": 3.41,
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.0,
-   "syl": 5.6
+   "syl": 5.9,
+   "pick": "r48792717309"
   },
   {
    "i": 21,
@@ -435,24 +443,25 @@
    "ru": "Теперь догадка Топы. Держит ли снежинки ветер?",
    "text": "O palpite do Topa: o vento segura os flocos?",
    "takes": [
-    2.69,
-    2.26
+    0.0,
+    0.0
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 2.69,
-   "heard": "O palpite do topa, o vento segura os flocos.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 0.0,
+   "heard": "O palpite na topa, o vento segura os flocos.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 1.9,
-   "speed": 0.81,
-   "tempo": 1.05,
+   "speed": 0.88,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.95,
+   "sec": 2.93,
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 5.5,
+   "pick": "r48792717309"
   },
   {
    "i": 22,
@@ -473,7 +482,8 @@
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 4.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 23,
@@ -482,7 +492,7 @@
    "ru": "Нет! Всё стои́т тихо-тихо. Ветра совсем нет!",
    "text": "Não! Tudo paradinho. Nada de vento!",
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
+   "mos": 4.14,
    "heard": "Não tudo paradinho, nada de vento.",
    "clear": 100.0,
    "extra": 0,
@@ -494,7 +504,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 3.3,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 24,
@@ -503,15 +514,15 @@
    "ru": "Ветра нет, а снежинки всё равно падают медленно. Значит, дело не в ветре.",
    "text": "Não tem vento, e os flocos caem devagar. Então não é o vento.",
    "takes": [
-    2.34,
-    2.44
+    0.0,
+    0.0
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.44,
-   "heard": "Não tem vento e os flocos querem devagar. Então não é o vento.",
-   "clear": 92.3,
-   "extra": 1,
-   "shift": 2.8,
+   "mos": 0.0,
+   "heard": "Não tem vento e os flocos caem devagar. Então não é o vento.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.1,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
@@ -519,7 +530,8 @@
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 5.2,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48792717309"
   },
   {
    "i": 25,
@@ -528,11 +540,11 @@
    "ru": "Эх! А я думал, ветер их подпирает.",
    "text": "Ah! E eu achando que era o vento.",
    "takes": [
-    3.87,
-    3.99
+    4.01,
+    4.11
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.99,
+   "mos": 4.11,
    "heard": "Ah, e eu achando que era o vento.",
    "clear": 100.0,
    "extra": 0,
@@ -540,11 +552,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.1,
+   "sec": 1.95,
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 4.0,
-   "syl": 5.7
+   "syl": 6.1,
+   "pick": "r48792717309"
   },
   {
    "i": 26,
@@ -553,23 +566,24 @@
    "ru": "Ветер помогает им кружиться и танцевать. Но и без ветра снежинки летят медленно.",
    "text": "O vento ajuda eles a girar e dançar. Mas sem vento também caem devagar.",
    "takes": [
-    2.63,
-    2.33
+    2.32,
+    2.49
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.63,
-   "heard": "O vento ajuda eles a girar e dançar, mas sem vento também cai devagar.",
-   "clear": 92.9,
-   "extra": 1,
+   "mos": 2.49,
+   "heard": "O vento ajuda eles a girar e dançar, mas sem vento também caem devagar.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 4.48,
+   "speed": 0.81,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 4.73,
    "window": 4.72,
    "ru_sec": 4.5,
    "syl_ru": 5.8,
-   "syl": 5.4
+   "syl": 5.1,
+   "pick": "r48792738809"
   },
   {
    "i": 27,
@@ -578,11 +592,11 @@
    "ru": "Тогда я знаю! Они ждут, пока мы их поймаем!",
    "text": "Então já sei! Eles esperam a gente pegar!",
    "takes": [
-    3.7,
-    3.43
+    0.0,
+    0.0
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.7,
+   "mos": 0.0,
    "heard": "Então já sei, eles esperam a gente pegar.",
    "clear": 100.0,
    "extra": 0,
@@ -594,7 +608,8 @@
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 33,
@@ -603,23 +618,24 @@
    "ru": "Давайте проверим мою́ догадку! Нужно пёрышко!",
    "text": "Vamos testar meu palpite! Precisa de peninha!",
    "takes": [
-    3.81,
-    2.84
+    3.36,
+    3.63
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.81,
-   "heard": "Vamos testar meu palpite preciso de peninha.",
-   "clear": 85.7,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.0,
+   "mos": 3.63,
+   "heard": "Vamos testar meu palpite? Precisa de peninha!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.7,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.8,
+   "sec": 2.91,
    "window": 3.29,
    "ru_sec": 3.07,
    "syl_ru": 4.9,
-   "syl": 5.4
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 34,
@@ -628,10 +644,10 @@
    "ru": "Пойдёмте домой. Проверим до́ма!",
    "text": "Vamos pra casa. Lá testamos!",
    "src": "kokoro:pf_dora",
-   "heard": "Vamos para casa, lá testamos.",
+   "heard": "Vamos para casa lá testamos.",
    "clear": 80.0,
    "extra": 1,
-   "shift": 0.0,
+   "shift": 1.6,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
@@ -639,7 +655,8 @@
    "window": 4.15,
    "ru_sec": 1.93,
    "syl_ru": 5.2,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48792717309"
   },
   {
    "i": 35,
@@ -648,15 +665,15 @@
    "ru": "Вот пёрышко. Лёгкое-лёгкое. А вот камешек. Он тяжёлый.",
    "text": "Olha a peninha, levinha. E a pedrinha, pesada.",
    "takes": [
-    1.98,
-    2.05
+    1.86,
+    2.26
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.05,
+   "mos": 2.26,
    "heard": "Olha a peninha, a levinha e a pedrinha pesada.",
    "clear": 100.0,
    "extra": 1,
-   "shift": 2.4,
+   "shift": 1.9,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
@@ -664,7 +681,8 @@
    "window": 4.65,
    "ru_sec": 3.83,
    "syl_ru": 4.4,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 36,
@@ -672,12 +690,8 @@
    "t": 110.146,
    "ru": "Давайте отпустим их вместе. Раз, два, три!",
    "text": "Vamos soltar juntas. Um, dois, três!",
-   "takes": [
-    3.97,
-    4.15
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.15,
+   "mos": 4.06,
    "heard": "Vamos soltar juntas um, dois, três.",
    "clear": 100.0,
    "extra": 0,
@@ -685,11 +699,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.34,
+   "sec": 2.35,
    "window": 5.59,
    "ru_sec": 3.17,
    "syl_ru": 3.8,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r48792717309"
   },
   {
    "i": 37,
@@ -705,11 +720,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.68,
+   "sec": 1.69,
    "window": 2.17,
    "ru_sec": 1.95,
    "syl_ru": 4.1,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r48792717309"
   },
   {
    "i": 38,
@@ -717,24 +733,20 @@
    "t": 118.07,
    "ru": "А пёрышко плывёт по воздуху! Качается, как лодочка!",
    "text": "E a peninha flutua no ar! Balança que nem barquinho!",
-   "takes": [
-    3.17,
-    3.41
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.41,
-   "heard": "E a peninha frutua no ar, balança que nem barquinho.",
-   "clear": 90.0,
-   "extra": 1,
-   "shift": 1.9,
-   "speed": 0.846,
+   "heard": "E a peninha frutua no ar, balança que nem partinho.",
+   "clear": 80.0,
+   "extra": 2,
+   "shift": 1.6,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.25,
+   "sec": 3.45,
    "window": 3.64,
    "ru_sec": 3.42,
    "syl_ru": 5.0,
-   "syl": 5.2
+   "syl": 4.9,
+   "pick": "r48792738809"
   },
   {
    "i": 39,
@@ -743,24 +755,25 @@
    "ru": "Пёрышко тоже ленивое?",
    "text": "E a peninha, preguiçosa?",
    "takes": [
-    3.85,
-    4.21
+    3.82,
+    3.7
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.21,
-   "heard": "E a peninha preguiçosa.",
+   "mos": 3.82,
+   "heard": "e a peninha preguiçosa.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.093,
-   "tempo": 1.06,
-   "over": 0.01,
-   "sec": 1.62,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.58,
    "window": 1.62,
    "ru_sec": 1.4,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.7,
+   "pick": "r48792717309"
   },
   {
    "i": 41,
@@ -769,7 +782,7 @@
    "ru": "Нет, Рон! Пёрышко лёгкое и широкое. Его держит воздух.",
    "text": "Não, Ron! A peninha é leve e larga. O ar segura ela.",
    "src": "kokoro:pf_dora",
-   "heard": "Não home a peninha leve e larga, o ar-segura dela.",
+   "heard": "Não ron a peninha e lesi larga, o ar segura dela.",
    "clear": 75.0,
    "extra": 2,
    "shift": 2.2,
@@ -780,7 +793,8 @@
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 5.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 42,
@@ -788,20 +802,25 @@
    "t": 127.928,
    "ru": "Воздух? Но я его не вижу!",
    "text": "O ar? Mas eu não vejo ele!",
+   "takes": [
+    3.56,
+    3.51
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.31,
-   "heard": "O ar, mas eu não vejo eles.",
+   "mos": 3.56,
+   "heard": "o ar, mas eu não vejo eles.",
    "clear": 85.7,
    "extra": 1,
-   "shift": 1.7,
+   "shift": 1.6,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.87,
+   "sec": 1.86,
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 4.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 43,
@@ -811,18 +830,20 @@
    "text": "O ar não se vê, mas tá em tudo! Abana a pata. Sente o ventinho?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "O ar não se vê, mas está em tudo. Abauna a pata, sente o ventinho.",
-   "clear": 86.7,
-   "extra": 2,
+   "mos": 2.78,
+   "heard": "O ar não se vê, mas está em tudo. Abana a pata, sente o ventinho.",
+   "clear": 93.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.0,
+   "sec": 4.01,
    "window": 5.52,
    "ru_sec": 3.7,
    "syl_ru": 5.1,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48792717309"
   },
   {
    "i": 44,
@@ -830,20 +851,25 @@
    "t": 136.01,
    "ru": "Чувствую! Воздух дует мне в нос!",
    "text": "Sinto! O ar sopra no nariz!",
+   "takes": [
+    3.73,
+    3.82
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.16,
+   "mos": 3.82,
    "heard": "Sinto o ar sopra no nariz.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.8,
+   "sec": 2.15,
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 2.9,
-   "syl": 5.0
+   "syl": 4.2,
+   "pick": "r48792738809"
   },
   {
    "i": 50,
@@ -852,24 +878,25 @@
    "ru": "Значит, моя догадка верная? Снежинка лёгкая, как пёрышко?",
    "text": "Então meu palpite tá certo? O floco é leve que nem peninha?",
    "takes": [
-    2.61,
-    2.63
+    2.68,
+    3.48
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 2.63,
+   "mos": 3.48,
    "heard": "Então, meu palpite tá certo, o floco é leve que nem peninha.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.3,
-   "speed": 0.9,
+   "shift": 0.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.72,
+   "sec": 3.91,
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 4.0,
-   "syl": 5.4
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 51,
@@ -878,18 +905,19 @@
    "ru": "Верно, Филя! Снежинка лёгкая-лёгкая. И ещё она широкая, как пёрышко.",
    "text": "Isso, Filya! O floco é levinho. E também é largo, que nem peninha.",
    "src": "kokoro:pf_dora",
-   "heard": "Isso filha, o floco alevinho e também é largo que na impeninha.",
-   "clear": 61.5,
-   "extra": 4,
-   "shift": 1.6,
-   "speed": 0.8,
+   "heard": "que sofilha o floco alesinho e também é largo que nem peninha.",
+   "clear": 69.2,
+   "extra": 3,
+   "shift": 2.7,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.31,
+   "sec": 4.08,
    "window": 4.56,
    "ru_sec": 4.34,
    "syl_ru": 5.3,
-   "syl": 5.1
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 52,
@@ -897,8 +925,12 @@
    "t": 149.905,
    "ru": "Ого! А я тяжёлый. Поэтому я упал быстро-быстро!",
    "text": "Nossa! E eu sou pesado. Por isso caí bem rapidinho!",
+   "takes": [
+    4.01,
+    4.16
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.22,
+   "mos": 4.16,
    "heard": "Nossa, e eu sou pesado? Por isso caí bem rapidinho.",
    "clear": 100.0,
    "extra": 0,
@@ -906,11 +938,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.41,
+   "sec": 3.25,
    "window": 4.41,
    "ru_sec": 4.19,
    "syl_ru": 4.1,
-   "syl": 5.0
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 58,
@@ -926,11 +959,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.16,
+   "sec": 3.18,
    "window": 3.7,
    "ru_sec": 3.49,
    "syl_ru": 5.5,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r48792717309"
   },
   {
    "i": 59,
@@ -939,23 +973,24 @@
    "ru": "Сейчас нарисую. Так будет понятно.",
    "text": "Vou desenhar. Assim fica claro.",
    "takes": [
-    2.62,
-    2.73
+    3.06,
+    2.42
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.73,
+   "mos": 3.06,
    "heard": "Vou desenhar, assim fica claro.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.71,
+   "sec": 2.46,
    "window": 6.55,
    "ru_sec": 2.23,
    "syl_ru": 4.9,
-   "syl": 3.7
+   "syl": 4.1,
+   "pick": "r48792717309"
   },
   {
    "i": 60,
@@ -964,23 +999,24 @@
    "ru": "Нарисую снежинку. Смотри́те, какие у неё тонкие лучики.",
    "text": "Vou desenhar um floco. Olhem que pontinhas finas.",
    "takes": [
-    2.51,
-    2.82
+    2.3,
+    2.46
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.82,
-   "heard": "Vou desenhar o floco. Olhem que pontinhas finas.",
-   "clear": 87.5,
-   "extra": 1,
-   "shift": 0.0,
+   "mos": 2.46,
+   "heard": "Vou desenhar um floco, olhem que pontinhas finas.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.6,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.53,
+   "sec": 3.52,
    "window": 3.69,
    "ru_sec": 3.47,
    "syl_ru": 5.2,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48792738809"
   },
   {
    "i": 61,
@@ -989,23 +1025,24 @@
    "ru": "Лучиков много, а между ними пусто. Снежинка плоская, как маленькая тарелочка.",
    "text": "Tem muitas pontinhas, e entre elas, nada. O floco é plano, que nem um pratinho.",
    "takes": [
-    2.7,
-    2.3
+    2.21,
+    2.24
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.7,
-   "heard": "Tem muitas pontinhas e, entre elas, nada, o floco é plano que nem um pratinho.",
+   "mos": 2.24,
+   "heard": "Tem muitas pontinhas e entre elas nada, o floco é plano que nem um pratinho.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.0,
+   "shift": 1.7,
+   "speed": 0.81,
+   "tempo": 1.03,
    "over": 0.0,
-   "sec": 4.59,
+   "sec": 4.8,
    "window": 4.81,
    "ru_sec": 4.59,
    "syl_ru": 5.4,
-   "syl": 5.4
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 62,
@@ -1014,19 +1051,20 @@
    "ru": "Снежинка падает, а воздух снизу её подпирает. Мягко-мягко, как ладошка.",
    "text": "O floco cai, e o ar segura por baixo. Macio, que nem mãozinha.",
    "src": "kokoro:pf_dora",
-   "mos": 2.09,
-   "heard": "O floco cai e o ar segura por baixo, macio que nem mãozinha.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 2.9,
+   "mos": 2.43,
+   "heard": "Por floco cai e o ar segura por baixo, macio que nem mãozinha.",
+   "clear": 92.3,
+   "extra": 1,
+   "shift": 3.1,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.35,
+   "sec": 4.33,
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.9,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48792738809"
   },
   {
    "i": 63,
@@ -1035,23 +1073,24 @@
    "ru": "Как будто снежинка катается на воздухе!",
    "text": "Parece que o floco passeia no ar!",
    "takes": [
-    3.25,
-    3.7
+    3.81,
+    3.38
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.7,
-   "heard": "Parece que o floco passeia no ar.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 2.3,
-   "speed": 1.0,
+   "mos": 3.81,
+   "heard": "Parece que o floco passeio no ar.",
+   "clear": 85.7,
+   "extra": 1,
+   "shift": 2.5,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.3,
+   "sec": 2.39,
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 64,
@@ -1060,23 +1099,24 @@
    "ru": "Да! А камешек круглый и тяжёлый. Воздух его не удержит. Он падает сразу.",
    "text": "Isso! A pedrinha é redonda e pesada. O ar não segura. Cai na hora.",
    "takes": [
-    1.99,
-    2.03
+    1.89,
+    2.18
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.03,
-   "heard": "Pisso, a pedrinha redonda e pesada, o ar não segura, cai na hora.",
-   "clear": 85.7,
-   "extra": 1,
-   "shift": 2.6,
+   "mos": 2.18,
+   "heard": "Isso, a pedrinha redonda e pesada. O ar não segura, cai na hora.",
+   "clear": 92.9,
+   "extra": 0,
+   "shift": 2.2,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.01,
+   "sec": 4.24,
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 5.4,
-   "syl": 6.0
+   "syl": 5.7,
+   "pick": "r48792738809"
   },
   {
    "i": 65,
@@ -1085,11 +1125,11 @@
    "ru": "Значит, снежинка как маленький парашютик!",
    "text": "Então o floco é que nem paraquedas!",
    "takes": [
-    3.68,
-    3.67
+    3.79,
+    3.75
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.68,
+   "mos": 3.79,
    "heard": "Então, floco é que nem paraquedas.",
    "clear": 85.7,
    "extra": 0,
@@ -1097,11 +1137,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.11,
+   "sec": 2.12,
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 5.3,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48792717309"
   },
   {
    "i": 66,
@@ -1109,24 +1150,21 @@
    "t": 190.752,
    "ru": "Верно, Барсик! Чем шире и легче, тем медленнее падает.",
    "text": "Isso, Barsik! Quanto mais largo e leve, mais devagar cai.",
-   "takes": [
-    2.29,
-    2.17
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.29,
-   "heard": "Isso, Bacic, quanto mais largo e leve, mais devagar cai.",
+   "mos": 2.54,
+   "heard": "Isso, Parcic, quanto mais largo e leve, mais devagar cai.",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.918,
-   "tempo": 1.01,
+   "speed": 0.88,
+   "tempo": 1.03,
    "over": 0.0,
-   "sec": 3.43,
+   "sec": 3.44,
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 4.9,
+   "pick": "r48792717309"
   },
   {
    "i": 67,
@@ -1134,24 +1172,20 @@
    "t": 194.272,
    "ru": "А летом пушинки одуванчика тоже летают медленно!",
    "text": "E no verão o dente-de-leão também voa devagar!",
-   "takes": [
-    2.77,
-    2.82
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.82,
-   "heard": "E no verão, o Tente de Leão também voa devagar.",
-   "clear": 90.0,
-   "extra": 1,
-   "shift": 1.7,
-   "speed": 0.846,
+   "heard": "E no verão o Dente de Leão também vou defagar.",
+   "clear": 80.0,
+   "extra": 2,
+   "shift": 1.6,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.19,
+   "sec": 3.2,
    "window": 3.74,
    "ru_sec": 3.52,
    "syl_ru": 5.1,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48792717309"
   },
   {
    "i": 68,
@@ -1159,20 +1193,25 @@
    "t": 198.09,
    "ru": "Верно, Филя! Пушинка лёгкая и пушистая. Её тоже держит воздух.",
    "text": "Isso, Filya! Ele é leve e fofinho. O ar também segura.",
+   "takes": [
+    1.99,
+    2.13
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 2.26,
-   "heard": "Isso filha, ele é leve e fofinho, o ar também segura.",
+   "mos": 2.13,
+   "heard": "Isso filha ele é leve e fofinho, o ar também segura.",
    "clear": 90.9,
    "extra": 1,
-   "shift": 2.9,
-   "speed": 0.81,
+   "shift": 2.1,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.65,
+   "sec": 3.73,
    "window": 4.19,
    "ru_sec": 3.97,
    "syl_ru": 5.0,
-   "syl": 5.5
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 69,
@@ -1181,23 +1220,24 @@
    "ru": "А мой мячик круглый и тяжёлый. Он летит быстро! Бум — и в окно!",
    "text": "Minha bola é pesada e voa rápido! Bum, na janela!",
    "takes": [
-    3.77,
-    3.52
+    4.08,
+    3.71
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.77,
-   "heard": "Minha bola é pesada e voa rápido, bumb na janela.",
+   "mos": 4.08,
+   "heard": "Minha bola é pesada e voa rápido, bu na janela.",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.3,
+   "sec": 3.71,
    "window": 5.02,
    "ru_sec": 4.8,
    "syl_ru": 4.0,
-   "syl": 5.5
+   "syl": 4.9,
+   "pick": "r48792717309"
   },
   {
    "i": 71,
@@ -1205,19 +1245,25 @@
    "t": 208.317,
    "ru": "В окно не надо, Рон! В мяч играем только на у́лице!",
    "text": "Na janela não, Ron! Bola só lá fora!",
+   "takes": [
+    4.0,
+    3.99
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Na janela de um ron, bola só lá fora.",
+   "mos": 4.0,
+   "heard": "Na janela não com bola só lá fora.",
    "clear": 87.5,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.7,
+   "sec": 2.62,
    "window": 3.39,
    "ru_sec": 3.17,
    "syl_ru": 4.7,
-   "syl": 4.4
+   "syl": 4.6,
+   "pick": "r48792738809"
   },
   {
    "i": 77,
@@ -1225,20 +1271,25 @@
    "t": 213.794,
    "ru": "Сейчас покажу! Вот мой зонтик.",
    "text": "Vou mostrar! Meu guarda-chuva.",
+   "takes": [
+    3.75,
+    3.53
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.17,
+   "mos": 3.75,
    "heard": "Vou mostrar meu guarda-chuva.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.87,
+   "sec": 1.96,
    "window": 3.55,
    "ru_sec": 2.23,
    "syl_ru": 4.0,
-   "syl": 4.3
+   "syl": 4.1,
+   "pick": "r48792717309"
   },
   {
    "i": 78,
@@ -1248,18 +1299,19 @@
    "text": "O guarda-chuva é largo. Abano, e o ar empurra. Sentem o ventinho?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "O guarda-chuva é largo, a bano e o ar empurra, sentem o ventinho.",
+   "heard": "O guarda-chuva é largo, a bano e o ar empurra sentem o ventinho.",
    "clear": 92.3,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.84,
+   "sec": 3.83,
    "window": 5.06,
    "ru_sec": 4.84,
    "syl_ru": 4.5,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48792717309"
   },
   {
    "i": 79,
@@ -1268,18 +1320,19 @@
    "ru": "Чувствую! Зонтик гонит воздух, как большой веер!",
    "text": "Sinto! Ele empurra o ar que nem leque!",
    "src": "kokoro:pm_alex",
-   "heard": "sem que ele empurra o arco e nem leque.",
-   "clear": 62.5,
-   "extra": 4,
+   "heard": "Sinto ele empurra o arque nem leque.",
+   "clear": 75.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.57,
+   "sec": 2.56,
    "window": 3.56,
    "ru_sec": 3.34,
    "syl_ru": 3.6,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 80,
@@ -1288,23 +1341,24 @@
    "ru": "Вот и снежинку воздух держит снизу. Она широкая, как маленький зонтик!",
    "text": "Assim o ar segura o floco por baixo. É largo, que nem guarda-chuva!",
    "takes": [
-    2.31,
-    2.18
+    2.4,
+    2.46
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.31,
-   "heard": "Assim o ar segura o floco por baixo, é largo que nem guarda chuva.",
+   "mos": 2.46,
+   "heard": "Assim o ar segura o floco por baixo e largo que nem guarda chuva.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.2,
+   "shift": 2.4,
    "speed": 0.8,
    "tempo": 1.06,
-   "over": 0.01,
-   "sec": 4.37,
+   "over": 0.0,
+   "sec": 4.36,
    "window": 4.36,
    "ru_sec": 4.14,
    "syl_ru": 5.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48792738809"
   },
   {
    "i": 81,
@@ -1312,21 +1366,26 @@
    "t": 230.646,
    "ru": "А дождик падает быстро. Почему?",
    "text": "E a chuva cai rápido. Por quê?",
+   "takes": [
+    4.17,
+    4.12
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.77,
-   "heard": "De a chuva cai rápido por que?",
+   "mos": 4.17,
+   "heard": "e a chuva cai rápido por causa.",
    "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.32,
+   "sec": 2.18,
    "window": 2.68,
    "ru_sec": 2.46,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 82,
@@ -1335,23 +1394,24 @@
    "ru": "Капелька дождя круглая и тяжелее снежинки. Она падает быстро. Бух — и всё!",
    "text": "A gota de chuva é redonda, mais pesada que o floco. Cai rápido: plof!",
    "takes": [
-    2.29,
-    1.78
+    2.42,
+    2.31
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.29,
-   "heard": "A gota de chuva é redonda mais pesada que o floco. Cai rápido, Ploff!",
+   "mos": 2.42,
+   "heard": "A gota de chuva é redonda, mais pesada que o floco. Cai rápido, ploff!",
    "clear": 92.9,
    "extra": 1,
-   "shift": 2.2,
+   "shift": 1.8,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.2,
+   "sec": 5.11,
    "window": 5.48,
    "ru_sec": 4.76,
    "syl_ru": 4.8,
-   "syl": 4.4
+   "syl": 4.5,
+   "pick": "r48792717309"
   },
   {
    "i": 83,
@@ -1360,23 +1420,24 @@
    "ru": "Снежинка летит с тучи до земли́ долго-долго. Иногда целый час! А капелька дождя — всего несколько минут.",
    "text": "O floco desce da nuvem bem devagar. Às vezes, uma hora! E a gota de chuva, uns minutos.",
    "takes": [
-    2.19,
-    1.99
+    2.22,
+    2.22
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.19,
+   "mos": 2.22,
    "heard": "O floco desce da nuvem bem devagar, às vezes uma hora e a gota de chuva uns minutos.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.7,
-   "speed": 0.81,
-   "tempo": 1.07,
+   "shift": 1.9,
+   "speed": 0.88,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.94,
+   "sec": 5.55,
    "window": 5.95,
    "ru_sec": 5.72,
    "syl_ru": 5.8,
-   "syl": 5.0
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 84,
@@ -1385,15 +1446,15 @@
    "ru": "Целый час? Это как мультик посмотреть!",
    "text": "Uma hora? Que nem ver desenho!",
    "takes": [
-    3.72,
-    3.06
+    3.46,
+    3.02
    ],
    "src": "kokoro:pm_alex",
-   "mos": 3.72,
+   "mos": 3.46,
    "heard": "Uma hora que nem ver desenho.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.0,
+   "shift": 2.5,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -1401,7 +1462,8 @@
    "window": 3.57,
    "ru_sec": 3.35,
    "syl_ru": 3.3,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 85,
@@ -1410,23 +1472,24 @@
    "ru": "Снежинка долго-долго летит к нам в гости!",
    "text": "O floco demora pra visitar a gente!",
    "takes": [
-    2.32,
-    2.46
+    2.51,
+    2.71
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.46,
+   "mos": 2.71,
    "heard": "O floco demora para visitar a gente.",
    "clear": 85.7,
    "extra": 1,
-   "shift": 2.1,
+   "shift": 1.9,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.54,
+   "sec": 2.55,
    "window": 3.17,
    "ru_sec": 2.94,
    "syl_ru": 4.1,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 86,
@@ -1436,18 +1499,19 @@
    "text": "E tem floco rápido?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "e tem social rápido.",
+   "heard": "e tem sloco rápido.",
    "clear": 75.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.5,
+   "sec": 1.52,
    "window": 1.85,
    "ru_sec": 1.64,
    "syl_ru": 4.9,
-   "syl": 4.7
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 87,
@@ -1456,15 +1520,15 @@
    "ru": "Бывают! Мокрые снежинки слипаются в большие хлопья. Они тяжелее и падают быстрее.",
    "text": "Tem! Flocos molhados grudam em flocos grandes. São mais pesados e caem mais rápido.",
    "takes": [
-    2.19,
-    1.85
+    2.05,
+    2.1
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.19,
-   "heard": "Tem flocos molhados, grudam em flocos grandes, são mais pesados e caem mais rápida.",
-   "clear": 92.9,
-   "extra": 1,
-   "shift": 2.2,
+   "mos": 2.1,
+   "heard": "Tem flocos molhados, grudam em flocos grandes, são mais pesados e caem mais rápido.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.4,
    "speed": 0.88,
    "tempo": 1.06,
    "over": 0.0,
@@ -1472,7 +1536,8 @@
    "window": 4.96,
    "ru_sec": 4.74,
    "syl_ru": 5.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 88,
@@ -1481,23 +1546,24 @@
    "ru": "А град — это маленькие льдинки. Они тяжёлые и падают очень быстро. Стучат по крыше!",
    "text": "E o granizo são bolinhas de gelo. São pesadas e caem bem rápido. Batem no telhado!",
    "takes": [
-    2.38,
-    2.16
+    2.3,
+    2.22
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.38,
-   "heard": "E o granizo são bolinhas de gelo, são pesadas e caem bem rápido, batem no telhado.",
+   "mos": 2.3,
+   "heard": "E o granizo são bolinhas de gelo. São pesadas e caem bem rápido. Batem no telhado.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
+   "shift": 2.4,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 5.24,
+   "sec": 5.22,
    "window": 5.35,
    "ru_sec": 5.13,
    "syl_ru": 5.1,
-   "syl": 5.3
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 89,
@@ -1506,18 +1572,19 @@
    "ru": "Стук-стук! Как барабан!",
    "text": "Toc, toc! Que nem tambor!",
    "src": "kokoro:pf_dora",
-   "heard": "Só que toque aqui nem tambor.",
-   "clear": 60.0,
-   "extra": 3,
+   "heard": "Só que toque que nem tambores.",
+   "clear": 40.0,
+   "extra": 4,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.14,
+   "sec": 1.91,
    "window": 2.23,
    "ru_sec": 2.02,
    "syl_ru": 3.0,
-   "syl": 2.8
+   "syl": 3.1,
+   "pick": "r48792717309"
   },
   {
    "i": 95,
@@ -1525,8 +1592,12 @@
    "t": 269.989,
    "ru": "Пока думаем, давайте пить чай! Горячий, с печеньем!",
    "text": "Enquanto pensamos, um chá! Quentinho, com biscoito!",
+   "takes": [
+    4.0,
+    4.1
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.23,
+   "mos": 4.1,
    "heard": "Enquanto pensamos um chá quentinho com biscoito.",
    "clear": 100.0,
    "extra": 0,
@@ -1538,7 +1609,8 @@
    "window": 8.5,
    "ru_sec": 3.88,
    "syl_ru": 3.9,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 96,
@@ -1546,19 +1618,25 @@
    "t": 278.567,
    "ru": "Ух! Тёплое! А за окном снег идёт и идёт.",
    "text": "Uh! Que quentinho! E lá fora neva sem parar.",
+   "takes": [
+    4.16,
+    4.13
+   ],
    "src": "kokoro:pm_alex",
-   "heard": "O que quentinho e lá fora neba sem parar.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 4.16,
+   "heard": "O que quentinho e lá fora neva sem parar.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.72,
+   "sec": 2.42,
    "window": 2.81,
    "ru_sec": 2.59,
    "syl_ru": 5.0,
-   "syl": 5.2
+   "syl": 5.8,
+   "pick": "r48792717309"
   },
   {
    "i": 97,
@@ -1567,23 +1645,24 @@
    "ru": "Смотри́те, снежинка се́ла на окно! Какая красивая!",
    "text": "Olhem, um floco pousou na janela! Que lindo!",
    "takes": [
-    3.02,
-    3.06
+    2.87,
+    3.11
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.06,
-   "heard": "Olhei um floco, pousou na janela, que lindo!",
+   "mos": 3.11,
+   "heard": "Olhem o floco, pousou na janela, que lindo!",
    "clear": 87.5,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.55,
+   "sec": 3.29,
    "window": 3.85,
    "ru_sec": 3.63,
    "syl_ru": 4.4,
-   "syl": 5.5
+   "syl": 4.3,
+   "pick": "r48792717309"
   },
   {
    "i": 98,
@@ -1596,14 +1675,15 @@
    "clear": 50.0,
    "extra": 3,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.62,
+   "sec": 1.8,
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 2.9,
-   "syl": 4.3
+   "syl": 3.9,
+   "pick": "r48792717309"
   },
   {
    "i": 99,
@@ -1612,23 +1692,24 @@
    "ru": "Окно тёплое, и снежинка тает. Она ведь из воды́. Замёрзшей воды́.",
    "text": "A janela é quente, e o floco derrete. É água congelada.",
    "takes": [
-    2.4,
-    2.92
+    2.49,
+    2.44
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.92,
+   "mos": 2.49,
    "heard": "A janela é quente e o floco derrete. É água congelada.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
+   "shift": 1.7,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.19,
+   "sec": 3.97,
    "window": 4.38,
    "ru_sec": 4.17,
    "syl_ru": 4.8,
-   "syl": 5.0
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 100,
@@ -1636,8 +1717,12 @@
    "t": 292.959,
    "ru": "А можно снег есть? Он такой белый!",
    "text": "Pode comer neve? É tão branca!",
+   "takes": [
+    3.88,
+    4.11
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.12,
+   "mos": 4.11,
    "heard": "Pode comer neve é tão branca.",
    "clear": 100.0,
    "extra": 0,
@@ -1649,7 +1734,8 @@
    "window": 3.13,
    "ru_sec": 2.91,
    "syl_ru": 3.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r48792717309"
   },
   {
    "i": 101,
@@ -1658,19 +1744,20 @@
    "ru": "Нет, Топа! Снег только кажется чистым. В нём пыль и микробы. Снег не едим!",
    "text": "Não, Topa! Só parece limpa. Tem poeira e micróbio. Neve não se come!",
    "src": "kokoro:pf_dora",
-   "mos": 4.24,
-   "heard": "Não topa, só parece limpa, tem poeira e micróbio, neve não se come.",
+   "mos": 4.22,
+   "heard": "Não topa, só parece limpa. Tem poeira e micróbio, neve não se come.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.38,
+   "sec": 4.05,
    "window": 5.33,
    "ru_sec": 5.11,
    "syl_ru": 4.1,
-   "syl": 5.0
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 102,
@@ -1678,24 +1765,21 @@
    "t": 301.582,
    "ru": "Ладно. Тогда я съем печенье. Оно точно чистое!",
    "text": "Tá bom. Então eu como biscoito. Esse é limpinho!",
-   "takes": [
-    4.02,
-    3.9
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.02,
-   "heard": "Tá bom, então eu como biscoito esse é limpinho.",
+   "mos": 4.04,
+   "heard": "Tá bom, então eu como biscoito, esse é limpinho.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.93,
+   "sec": 3.32,
    "window": 4.76,
    "ru_sec": 4.54,
    "syl_ru": 3.3,
-   "syl": 5.5
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 108,
@@ -1704,16 +1788,16 @@
    "ru": "А где рождаются снежинки? В туче?",
    "text": "E onde nascem os flocos? Na nuvem?",
    "takes": [
-    3.18,
-    3.57
+    3.29,
+    3.46
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.57,
-   "heard": "e onde nascem os flocos na nuvem.",
+   "mos": 3.46,
+   "heard": "E onde nascem os flocos na nuvem?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
+   "shift": 1.9,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
@@ -1721,7 +1805,8 @@
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 3.8,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 109,
@@ -1730,15 +1815,15 @@
    "ru": "Да! Высоко в туче очень холодно. Там вода из воздуха замерзает на крошечной пылинке.",
    "text": "Sim! Lá no alto, na nuvem, faz muito frio. A água do ar congela num grãozinho de poeira.",
    "takes": [
-    1.83,
-    1.82
+    1.78,
+    2.16
    ],
    "src": "kokoro:pf_dora",
-   "mos": 1.83,
-   "heard": "Sindo lá no alto, na nuvem faz muito frio, a água do ar congela num grãozinho de poeira.",
-   "clear": 94.4,
-   "extra": 1,
-   "shift": 2.2,
+   "mos": 2.16,
+   "heard": "Sim, lá no alto, na nuvem, faz muito frio. A água do ar congela num grãozinho de poeira.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.8,
    "speed": 0.88,
    "tempo": 1.05,
    "over": 0.0,
@@ -1746,7 +1831,8 @@
    "window": 4.92,
    "ru_sec": 4.7,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48792717309"
   },
   {
    "i": 110,
@@ -1755,15 +1841,15 @@
    "ru": "Так и растёт снежинка — лучик за лучиком. А пото́м летит к нам.",
    "text": "Assim cresce o floco, pontinha por pontinha. Depois, desce.",
    "takes": [
-    2.46,
-    2.27
+    2.17,
+    2.31
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.46,
+   "mos": 2.31,
    "heard": "Assim cresce o floco pontinha por pontinha, depois desce.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.2,
+   "shift": 2.8,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
@@ -1771,7 +1857,8 @@
    "window": 3.84,
    "ru_sec": 3.62,
    "syl_ru": 5.2,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 111,
@@ -1780,7 +1867,7 @@
    "ru": "Значит, туча — это фабрика снежинок!",
    "text": "A nuvem é fábrica de flocos!",
    "src": "kokoro:pm_alex",
-   "mos": 4.28,
+   "mos": 4.34,
    "heard": "A nuvem é fábrica de flocos.",
    "clear": 100.0,
    "extra": 0,
@@ -1788,11 +1875,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.25,
+   "sec": 2.1,
    "window": 3.34,
    "ru_sec": 3.12,
    "syl_ru": 3.8,
-   "syl": 4.4
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 112,
@@ -1801,23 +1889,24 @@
    "ru": "Почти так, Топа! А когда тепло, снежинки по дороге тают. И идёт дождик.",
    "text": "Quase, Topa! Se tá quente, os flocos derretem no caminho. E chove.",
    "takes": [
-    2.26,
-    2.2
+    2.34,
+    2.7
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.26,
-   "heard": "Quase topa! Se tá quente, os flocos derretem no caminho e chovem.",
+   "mos": 2.7,
+   "heard": "Quase topa, se está quente os flocos derretem no caminho e chove.",
    "clear": 91.7,
    "extra": 1,
-   "shift": 1.8,
-   "speed": 0.81,
+   "shift": 0.0,
+   "speed": 0.8,
    "tempo": 1.0,
-   "over": 0.0,
-   "sec": 4.24,
+   "over": 0.02,
+   "sec": 4.53,
    "window": 4.51,
    "ru_sec": 4.29,
    "syl_ru": 5.4,
-   "syl": 5.0
+   "syl": 4.6,
+   "pick": "r48792738809"
   },
   {
    "i": 113,
@@ -1826,23 +1915,24 @@
    "ru": "Пока пьём чай, загадка! Белая, лёгкая, летит медленно. На лапке тает. Что это?",
    "text": "Adivinha! Branco, leve, cai devagar. Derrete na patinha. O que é?",
    "takes": [
-    3.6,
-    3.57
+    3.04,
+    2.95
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.6,
+   "mos": 3.04,
    "heard": "Adivinha, branco, leve, cai devagar, derrete na patinha. O que é?",
    "clear": 100.0,
    "extra": 0,
-   "shift": 0.0,
-   "speed": 0.8,
+   "shift": 2.1,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.26,
+   "sec": 3.97,
    "window": 6.36,
    "ru_sec": 6.14,
    "syl_ru": 3.7,
-   "syl": 5.2
+   "syl": 5.5,
+   "pick": "r48792717309"
   },
   {
    "i": 114,
@@ -1851,8 +1941,8 @@
    "ru": "Я знаю! Это моя кепка!",
    "text": "Já sei! Meu boné!",
    "src": "kokoro:pf_dora",
-   "mos": 4.4,
-   "heard": "Já sei meu bone.",
+   "mos": 4.38,
+   "heard": "Já sei meu boné.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -1863,7 +1953,8 @@
    "window": 2.28,
    "ru_sec": 2.05,
    "syl_ru": 3.4,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r48792717309"
   },
   {
    "i": 121,
@@ -1872,23 +1963,24 @@
    "ru": "Кепка не тает, Рон! Правильный ответ — снежинка!",
    "text": "Boné não derrete, Ron! É o floco de neve!",
    "takes": [
-    3.83,
-    3.84
+    4.14,
+    3.8
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.84,
-   "heard": "Boné não derrete ron, é o floco de neve.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 4.14,
+   "heard": "Boné não derrete Rhone, é o floco de neve.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.04,
+   "sec": 3.06,
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.1,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 122,
@@ -1896,20 +1988,25 @@
    "t": 343.415,
    "ru": "Ну ладно. Кепка белая, а снежинка тоже белая. Почти угадал!",
    "text": "Tá bom. O boné é branco, e o floco também. Quase acertei!",
+   "takes": [
+    3.55,
+    3.68
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.11,
-   "heard": "Tá bom o boné branco e o floco também, quase acertei!",
-   "clear": 91.7,
+   "mos": 3.68,
+   "heard": "Tá bom, o bone é branco e o floco também, quase acertei.",
+   "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.36,
+   "sec": 4.06,
    "window": 5.12,
    "ru_sec": 4.9,
    "syl_ru": 4.1,
-   "syl": 5.7
+   "syl": 4.7,
+   "pick": "r48792738809"
   },
   {
    "i": 123,
@@ -1917,24 +2014,21 @@
    "t": 348.617,
    "ru": "А теперь моя загадка! Не птица, а летает. Не лодка, а плывёт по воздуху. Что это?",
    "text": "Minha adivinha! Não é pássaro, mas voa. Não é barco, mas flutua no ar. O que é?",
-   "takes": [
-    4.04,
-    4.29
-   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.29,
-   "heard": "Minha adivinha, não é pássaro, mas voa. Não é barco, mas frutua no ar. O que é?",
-   "clear": 94.1,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 0.828,
+   "mos": 4.09,
+   "heard": "Minha adivinha não é pássaro, mas voa. Não é barco, mas flutua no ar. O que é?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.6,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.79,
+   "sec": 4.59,
    "window": 7.13,
    "ru_sec": 6.91,
    "syl_ru": 3.8,
-   "syl": 5.2
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 124,
@@ -1943,11 +2037,11 @@
    "ru": "Я знаю! Это Топа с зонтиком!",
    "text": "Já sei! É o Topa de guarda-chuva!",
    "takes": [
-    3.93,
-    4.32
+    4.32,
+    4.39
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.32,
+   "mos": 4.39,
    "heard": "Já sei, é o topo de guarda-chuva.",
    "clear": 87.5,
    "extra": 1,
@@ -1955,11 +2049,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.22,
+   "sec": 2.11,
    "window": 2.52,
    "ru_sec": 2.3,
    "syl_ru": 3.9,
-   "syl": 5.0
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 131,
@@ -1968,18 +2063,19 @@
    "ru": "Правильный ответ — пёрышко, Рон! Пёрышко!",
    "text": "É a peninha, Ron! A peninha!",
    "src": "kokoro:pm_alex",
-   "heard": "É a peninha, rons, a peninha.",
+   "heard": "É a peninha, com a peninha.",
    "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.05,
+   "sec": 2.02,
    "window": 4.69,
    "ru_sec": 3.08,
    "syl_ru": 3.9,
-   "syl": 4.9
+   "syl": 5.0,
+   "pick": "r48792738809"
   },
   {
    "i": 132,
@@ -1988,7 +2084,7 @@
    "ru": "Пойдёмте снова на улицу! Бу́дем ловить снежинки!",
    "text": "Vamos lá fora de novo! Pegar flocos!",
    "src": "kokoro:pf_dora",
-   "mos": 4.12,
+   "mos": 4.21,
    "heard": "Vamos lá fora de novo pegar flocos.",
    "clear": 100.0,
    "extra": 0,
@@ -1996,11 +2092,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.44,
+   "sec": 2.35,
    "window": 3.32,
    "ru_sec": 3.1,
    "syl_ru": 5.2,
-   "syl": 4.9
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 133,
@@ -2013,14 +2110,15 @@
    "clear": 87.5,
    "extra": 2,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.98,
+   "sec": 2.54,
    "window": 3.98,
    "ru_sec": 3.76,
    "syl_ru": 4.5,
-   "syl": 4.4
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 134,
@@ -2029,23 +2127,24 @@
    "ru": "А я ловлю снежинку на нос! Вот она!",
    "text": "E eu pego no nariz! Olha ele!",
    "takes": [
-    3.87,
-    3.83
+    3.97,
+    3.93
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.87,
-   "heard": "e eu pego no nariz, olha ele.",
-   "clear": 100.0,
-   "extra": 0,
+   "mos": 3.97,
+   "heard": "de eu pego no nariz, olha ele.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.09,
+   "sec": 2.08,
    "window": 2.77,
    "ru_sec": 2.55,
    "syl_ru": 4.7,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 135,
@@ -2054,18 +2153,20 @@
    "ru": "Ой, щекотно! Растаяла!",
    "text": "Ai, que cócegas! Derreteu!",
    "src": "kokoro:pf_dora",
-   "heard": "Ai que cossas derreteu!",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 4.29,
+   "heard": "Ai que cócegas derreteu!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.08,
+   "sec": 1.76,
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 3.4,
-   "syl": 3.8
+   "syl": 4.5,
+   "pick": "r48792717309"
   },
   {
    "i": 139,
@@ -2074,19 +2175,19 @@
    "ru": "А теперь посмотрим на снежинку через лупу. Топа, подставь шарфик!",
    "text": "Agora vamos olhar um floco na lupa. Topa, põe o cachecol!",
    "src": "kokoro:pf_dora",
-   "mos": 1.92,
-   "heard": "Agora vamos olhar o floco na lupa. Topa, poe, o cachecol.",
-   "clear": 90.9,
-   "extra": 1,
-   "shift": 1.6,
+   "heard": "Agora vamos olhar um floco na lupa, topa, ponho o cachecão.",
+   "clear": 81.8,
+   "extra": 2,
+   "shift": 2.2,
    "speed": 0.81,
-   "tempo": 1.02,
+   "tempo": 1.03,
    "over": 0.0,
-   "sec": 3.95,
+   "sec": 3.96,
    "window": 3.96,
    "ru_sec": 3.74,
    "syl_ru": 5.4,
-   "syl": 5.1
+   "syl": 5.0,
+   "pick": "r48792717309"
   },
   {
    "i": 140,
@@ -2095,23 +2196,24 @@
    "ru": "Вот! Шарфик тёмно-зелёный, на нём снежинку хорошо ви́дно.",
    "text": "Toma! No cachecol verde-escuro o floco aparece bem.",
    "takes": [
-    4.05,
-    4.17
+    4.12,
+    4.06
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.17,
-   "heard": "Toma no Cachecal verde escuro o floco aparece bem.",
+   "mos": 4.12,
+   "heard": "Toma no cachecal verde escuro o floco aparece bem.",
    "clear": 88.9,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.45,
+   "sec": 3.67,
    "window": 6.48,
    "ru_sec": 4.06,
    "syl_ru": 4.4,
-   "syl": 5.5
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 141,
@@ -2120,23 +2222,24 @@
    "ru": "Ого! Какие тонкие лучики! И на каждом лучике маленькие веточки!",
    "text": "Nossa! Que pontinhas finas! E cada pontinha tem raminhos!",
    "takes": [
-    3.28,
-    3.49
+    3.16,
+    2.93
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.49,
-   "heard": "Nossa, que pontinhas finas! E cada pontinha tem raminhos!",
+   "mos": 3.16,
+   "heard": "Nossa, que pontinhas finas! E cada pontinha tem raminhos.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.75,
+   "sec": 3.63,
    "window": 3.93,
    "ru_sec": 3.71,
    "syl_ru": 5.9,
-   "syl": 4.8
+   "syl": 5.0,
+   "pick": "r48792717309"
   },
   {
    "i": 142,
@@ -2144,8 +2247,12 @@
    "t": 396.05,
    "ru": "Дай посмотреть! Правда! Как ёлочка изо льда!",
    "text": "Deixa ver! É mesmo! Um pinheirinho de gelo!",
+   "takes": [
+    4.23,
+    3.78
+   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.16,
+   "mos": 4.23,
    "heard": "Deixar ver é mesmo um pinheirinho de gelo.",
    "clear": 87.5,
    "extra": 1,
@@ -2153,11 +2260,12 @@
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.85,
+   "sec": 2.86,
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 4.4,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48792738809"
   },
   {
    "i": 143,
@@ -2166,23 +2274,24 @@
    "ru": "А между лучиками дырочки. Сквозь них ви́дно шарфик!",
    "text": "Entre as pontinhas, buraquinhos. Dá pra ver o cachecol!",
    "takes": [
-    3.57,
-    3.54
+    3.61,
+    3.24
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.57,
-   "heard": "Entre as pontinhas, buraquinhos, dá pra ver o cachecol.",
+   "mos": 3.61,
+   "heard": "Entre as pontinhas buraquinhos dá pra ver o cachecol.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.4,
+   "sec": 3.47,
    "window": 3.92,
    "ru_sec": 3.7,
    "syl_ru": 4.3,
-   "syl": 5.0
+   "syl": 4.9,
+   "pick": "r48792717309"
   },
   {
    "i": 144,
@@ -2191,15 +2300,15 @@
    "ru": "Вот почему снежинка такая лёгкая. Внутри неё много воздуха, а льда совсем чуть-чуть.",
    "text": "Por isso o floco é tão leve. Dentro dele tem muito ar, e só um pouquinho de gelo.",
    "takes": [
-    2.35,
-    2.03
+    2.24,
+    2.42
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.35,
-   "heard": "Por isso o floco é tão leve, dentro dele tem muito ar e só um pouquinho de gelo.",
+   "mos": 2.42,
+   "heard": "Por isso o floco é tão leve. Dentro dele tem muito ar e só um pouquinho de gelo.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.9,
+   "shift": 0.0,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
@@ -2207,7 +2316,8 @@
    "window": 5.09,
    "ru_sec": 4.87,
    "syl_ru": 5.1,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r48792717309"
   },
   {
    "i": 145,
@@ -2216,23 +2326,24 @@
    "ru": "Значит, снежинка — это воздух в ледяной рамочке!",
    "text": "O floco é ar numa moldurinha de gelo!",
    "takes": [
-    3.94,
-    3.91
+    3.51,
+    3.6
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.94,
-   "heard": "O floco é numa moldurinha de gelo.",
-   "clear": 87.5,
+   "mos": 3.6,
+   "heard": "O floco é ar numa moldurinha de gelo.",
+   "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.65,
+   "sec": 2.42,
    "window": 3.28,
    "ru_sec": 3.05,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.8,
+   "pick": "r48792738809"
   },
   {
    "i": 146,
@@ -2241,23 +2352,24 @@
    "ru": "Очень похоже, Рон! Молодец!",
    "text": "Bem parecido, Ron! Muito bem!",
    "takes": [
-    2.74,
-    2.68
+    2.65,
+    3.1
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.74,
+   "mos": 3.1,
    "heard": "Bem parecido, Ron, muito bem!",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.8,
-   "speed": 1.026,
-   "tempo": 1.01,
-   "over": 0.01,
-   "sec": 1.87,
+   "shift": 0.0,
+   "speed": 1.04,
+   "tempo": 1.09,
+   "over": 0.0,
+   "sec": 1.86,
    "window": 1.85,
    "ru_sec": 1.63,
    "syl_ru": 5.5,
-   "syl": 4.8
+   "syl": 4.9,
+   "pick": "r48792717309"
   },
   {
    "i": 147,
@@ -2267,22 +2379,23 @@
    "text": "Oba! Eu também sou cientista!",
    "takes": [
     3.82,
-    4.07
+    3.78
    ],
    "src": "kokoro:pf_dora",
-   "mos": 4.07,
+   "mos": 3.82,
    "heard": "Oba, eu também sou cientista.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.96,
+   "sec": 1.89,
    "window": 2.05,
    "ru_sec": 1.83,
    "syl_ru": 4.4,
-   "syl": 4.6
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 153,
@@ -2291,11 +2404,11 @@
    "ru": "А у каждой снежинки шесть лучиков. Посчитайте!",
    "text": "E todo floco tem seis pontinhas. Contem!",
    "takes": [
-    2.36,
-    2.26
+    2.18,
+    2.18
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.36,
+   "mos": 2.18,
    "heard": "E tudo floco tem seis pontinhas, contem!",
    "clear": 85.7,
    "extra": 1,
@@ -2307,7 +2420,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r48792717309"
   },
   {
    "i": 154,
@@ -2315,8 +2429,12 @@
    "t": 421.05,
    "ru": "Раз, два, три, четыре, пять, шесть! Правда шесть!",
    "text": "Um, dois, três, quatro, cinco, seis! Seis mesmo!",
+   "takes": [
+    4.01,
+    4.15
+   ],
    "src": "kokoro:pm_alex",
-   "mos": 4.06,
+   "mos": 4.15,
    "heard": "Um, dois, três, quatro, cinco, seis, seis mesmo.",
    "clear": 100.0,
    "extra": 0,
@@ -2324,11 +2442,12 @@
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.54,
+   "sec": 3.52,
    "window": 4.79,
    "ru_sec": 4.57,
    "syl_ru": 2.4,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48792717309"
   },
   {
    "i": 155,
@@ -2337,23 +2456,24 @@
    "ru": "И у каждой свой узор! Ни одной одинаковой!",
    "text": "E cada um tem seu desenho! Nenhum é igual!",
    "takes": [
-    2.93,
-    3.12
+    2.96,
+    3.02
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.12,
+   "mos": 3.02,
    "heard": "E cada um tem seu desenho, nenhum é igual.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.1,
+   "shift": 1.8,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.75,
+   "sec": 2.79,
    "window": 3.04,
    "ru_sec": 2.82,
    "syl_ru": 5.3,
-   "syl": 5.1
+   "syl": 5.0,
+   "pick": "r48792717309"
   },
   {
    "i": 156,
@@ -2362,23 +2482,24 @@
    "ru": "А теперь игра! Быстро или медленно? Я спрашиваю, вы отвечаете!",
    "text": "Agora, um jogo! Rápido ou devagar? Eu pergunto, vocês respondem!",
    "takes": [
-    3.96,
-    3.99
+    4.16,
+    4.18
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.99,
-   "heard": "Agora é um jogo rápido ou devagar? Eu pergunto vocês respondem.",
+   "mos": 4.18,
+   "heard": "Agora um jogo rápido ou devagar, eu pergunto vocês respondem.",
    "clear": 100.0,
-   "extra": 1,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.08,
+   "sec": 4.07,
    "window": 5.46,
    "ru_sec": 5.23,
    "syl_ru": 4.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r48792738809"
   },
   {
    "i": 157,
@@ -2387,24 +2508,25 @@
    "ru": "Камешек?",
    "text": "A pedrinha?",
    "takes": [
-    3.85,
-    3.77
+    3.84,
+    3.84
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.85,
-   "heard": "A Pedrinha.",
+   "mos": 3.84,
+   "heard": "A pedrinha.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.276,
+   "speed": 1.279,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.78,
+   "sec": 0.84,
    "window": 0.94,
    "ru_sec": 0.72,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 4.8,
+   "pick": "r48792717309"
   },
   {
    "i": 158,
@@ -2416,7 +2538,7 @@
    "heard": "Rápido, bom caiu!",
    "clear": 66.7,
    "extra": 1,
-   "shift": 2.2,
+   "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
@@ -2424,7 +2546,8 @@
    "window": 2.19,
    "ru_sec": 1.97,
    "syl_ru": 3.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r48792717309"
   },
   {
    "i": 159,
@@ -2434,18 +2557,19 @@
    "text": "A peninha?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "Apeninha!",
+   "heard": "Apenas.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.225,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 0.82,
+   "speed": 0.92,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 0.94,
    "window": 0.93,
    "ru_sec": 0.71,
    "syl_ru": 4.2,
-   "syl": 4.9
+   "syl": 4.3,
+   "pick": "r48792717309"
   },
   {
    "i": 160,
@@ -2453,24 +2577,20 @@
    "t": 438.877,
    "ru": "Медленно! Плывёт, как лодочка!",
    "text": "Devagar! Que nem barquinho!",
-   "takes": [
-    3.58,
-    3.15
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 3.58,
-   "heard": "Devagar que nem barquinho.",
-   "clear": 100.0,
-   "extra": 0,
-   "shift": 0.0,
-   "speed": 0.9,
+   "heard": "Devagar, que nem baquinho.",
+   "clear": 75.0,
+   "extra": 1,
+   "shift": 2.3,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.66,
+   "sec": 1.7,
    "window": 2.48,
    "ru_sec": 2.26,
    "syl_ru": 4.0,
-   "syl": 4.8
+   "syl": 4.7,
+   "pick": "r48792717309"
   },
   {
    "i": 161,
@@ -2479,24 +2599,25 @@
    "ru": "Снежинка?",
    "text": "E o floco?",
    "takes": [
-    4.02,
-    3.85
+    3.88,
+    3.88
    ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.02,
+   "mos": 3.88,
    "heard": "e o floco.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.1,
+   "sec": 0.93,
    "window": 1.1,
    "ru_sec": 0.88,
    "syl_ru": 3.4,
-   "syl": 3.6
+   "syl": 4.3,
+   "pick": "r48792717309"
   },
   {
    "i": 162,
@@ -2508,15 +2629,16 @@
    "heard": "Devagar elevando planos.",
    "clear": 20.0,
    "extra": 2,
-   "shift": 2.0,
+   "shift": 1.9,
    "speed": 0.8,
    "tempo": 1.05,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 2.13,
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 5.2,
-   "syl": 4.3
+   "syl": 4.2,
+   "pick": "r48792717309"
   },
   {
    "i": 163,
@@ -2526,19 +2648,20 @@
    "text": "A gota de chuva?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 4.27,
+   "mos": 4.3,
    "heard": "A Gota de Chuva",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.997,
+   "speed": 1.207,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.21,
+   "sec": 1.12,
    "window": 1.22,
    "ru_sec": 1.0,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 164,
@@ -2547,18 +2670,19 @@
    "ru": "Быстро! Кап-кап-кап!",
    "text": "Rápido! Plic, plic, plic!",
    "src": "kokoro:pf_dora",
-   "heard": "lationas deγ",
+   "heard": "Feliz naparito Doex",
    "clear": 0.0,
-   "extra": 2,
-   "shift": -1.8,
+   "extra": 3,
+   "shift": 0.0,
    "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.84,
+   "sec": 1.96,
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 2.6,
-   "syl": 3.3
+   "syl": 3.1,
+   "pick": "r48792717309"
   },
   {
    "i": 165,
@@ -2566,21 +2690,26 @@
    "t": 448.344,
    "ru": "Осенний листик?",
    "text": "Folha de outono?",
+   "takes": [
+    3.44,
+    3.8
+   ],
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "mos": 3.23,
-   "heard": "Folha de Outono",
+   "mos": 3.8,
+   "heard": "Folha de outono.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.16,
+   "sec": 1.15,
    "window": 1.35,
    "ru_sec": 1.13,
    "syl_ru": 4.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 166,
@@ -2600,7 +2729,8 @@
    "window": 2.36,
    "ru_sec": 2.14,
    "syl_ru": 4.2,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48792717309"
   },
   {
    "i": 167,
@@ -2610,9 +2740,9 @@
    "text": "E o Ron, descendo de trenó?",
    "qrise": 3.0,
    "src": "kokoro:pf_dora",
-   "heard": "e o Hong descendo de Trinó.",
-   "clear": 66.7,
-   "extra": 2,
+   "heard": "e o home descendo de trenó.",
+   "clear": 83.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
@@ -2621,7 +2751,8 @@
    "window": 2.43,
    "ru_sec": 2.21,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r48792738809"
   },
   {
    "i": 168,
@@ -2630,18 +2761,20 @@
    "ru": "Быстро! Очень быстро!",
    "text": "Rápido! Muito rápido!",
    "src": "kokoro:pf_dora",
-   "heard": "Tápido, muito rápido!",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 4.14,
+   "heard": "Rápido, muito rápido!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.67,
+   "sec": 1.55,
    "window": 2.12,
    "ru_sec": 1.74,
    "syl_ru": 3.5,
-   "syl": 4.8
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 169,
@@ -2649,19 +2782,25 @@
    "t": 454.717,
    "ru": "Быстро! Очень быстро!",
    "text": "Rápido! Muito rápido!",
+   "takes": [
+    3.79,
+    4.01
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Tápido, muito rápido!",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 4.01,
+   "heard": "Rápido, muito rápido!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.69,
+   "sec": 1.7,
    "window": 2.12,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r48792738809"
   },
   {
    "i": 170,
@@ -2670,18 +2809,20 @@
    "ru": "Быстро! Очень быстро!",
    "text": "Rápido! Muito rápido!",
    "src": "kokoro:pf_dora",
-   "heard": "Tápido, muito rápido!",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 4.11,
+   "heard": "Rápido, muito rápido!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 1.61,
    "window": 2.12,
    "ru_sec": 1.9,
    "syl_ru": 3.2,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r48792738809"
   },
   {
    "i": 171,
@@ -2690,23 +2831,24 @@
    "ru": "Быстро! Очень быстро!",
    "text": "Rápido! Muito rápido!",
    "takes": [
-    1.99,
-    2.06
+    2.82,
+    2.8
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.06,
+   "mos": 2.82,
    "heard": "Rápido, muito rápido!",
    "clear": 100.0,
    "extra": 0,
-   "shift": 2.9,
-   "speed": 1.011,
+   "shift": 2.1,
+   "speed": 1.008,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 1.51,
    "window": 2.12,
    "ru_sec": 1.24,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 172,
@@ -2715,19 +2857,20 @@
    "ru": "Быстро! Очень быстро!",
    "text": "Rápido! Muito rápido!",
    "src": "kokoro:pm_alex",
-   "mos": 4.25,
-   "heard": "Rápido, muito rápido!",
+   "mos": 4.21,
+   "heard": "Rápido, muito rápido.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.64,
+   "sec": 1.49,
    "window": 2.12,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 4.9
+   "syl": 5.4,
+   "pick": "r48792717309"
   },
   {
    "i": 179,
@@ -2739,15 +2882,16 @@
    "heard": "É agudo, sou mais rápido zoom.",
    "clear": 66.7,
    "extra": 2,
-   "shift": 1.5,
+   "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.46,
+   "sec": 2.21,
    "window": 2.78,
    "ru_sec": 2.56,
    "syl_ru": 2.7,
-   "syl": 3.3
+   "syl": 3.6,
+   "pick": "r48792738809"
   },
   {
    "i": 180,
@@ -2756,23 +2900,24 @@
    "ru": "Ребята, с горки катаемся только со взрослыми. И не там, где дорога!",
    "text": "Crianças, trenó só com adultos. E longe da rua!",
    "takes": [
-    2.47,
-    2.32
+    2.43,
+    2.49
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.47,
-   "heard": "Crianças, treinam só com adultos e longe da rua.",
+   "mos": 2.49,
+   "heard": "Crianças treinam só com adultos e longe da rua.",
    "clear": 88.9,
    "extra": 1,
    "shift": 0.0,
    "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.49,
+   "sec": 3.5,
    "window": 5.69,
    "ru_sec": 4.07,
    "syl_ru": 5.2,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r48792717309"
   },
   {
    "i": 181,
@@ -2781,23 +2926,24 @@
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Vamos lembrar o que aprendemos.",
    "takes": [
-    2.0,
-    2.36
+    1.74,
+    2.61
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.36,
+   "mos": 2.61,
    "heard": "Vamos lembrar o que aprendemos.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
-   "speed": 0.946,
-   "tempo": 1.09,
+   "shift": 1.9,
+   "speed": 0.88,
+   "tempo": 1.06,
    "over": 0.0,
-   "sec": 1.91,
+   "sec": 1.9,
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.2
+   "syl": 5.3,
+   "pick": "r48792717309"
   },
   {
    "i": 182,
@@ -2805,12 +2951,8 @@
    "t": 470.458,
    "ru": "Снежинки не ленивые! Снежок из сне́га падает быстро.",
    "text": "Os flocos não são preguiçosos! A bola de neve cai rápido.",
-   "takes": [
-    4.14,
-    4.22
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.22,
+   "mos": 4.15,
    "heard": "Os flocos não são preguiçosos, a bola de neve cai rápido.",
    "clear": 100.0,
    "extra": 0,
@@ -2822,7 +2964,8 @@
    "window": 3.66,
    "ru_sec": 3.44,
    "syl_ru": 4.6,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48792717309"
   },
   {
    "i": 183,
@@ -2831,11 +2974,11 @@
    "ru": "И ветер ни при чём. Без ветра снежинки тоже падают медленно.",
    "text": "E não é o vento. Sem vento, os flocos também caem devagar.",
    "takes": [
-    3.97,
-    4.01
+    4.03,
+    3.95
    ],
    "src": "kokoro:pm_alex",
-   "mos": 4.01,
+   "mos": 4.03,
    "heard": "E não é o vento, sem vento, os flocos também caem devagar.",
    "clear": 100.0,
    "extra": 0,
@@ -2843,11 +2986,12 @@
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.52,
+   "sec": 3.69,
    "window": 4.65,
    "ru_sec": 4.43,
    "syl_ru": 4.3,
-   "syl": 5.1
+   "syl": 4.9,
+   "pick": "r48792717309"
   },
   {
    "i": 184,
@@ -2856,18 +3000,20 @@
    "ru": "Снежинка лёгкая-лёгкая, как пёрышко!",
    "text": "O floco é levinho, que nem peninha!",
    "src": "kokoro:pf_dora",
-   "heard": "E o floco alevinho, que nem peninha.",
-   "clear": 71.4,
-   "extra": 2,
-   "shift": 3.0,
+   "mos": 2.68,
+   "heard": "O floco é levinho que nem peninha.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.3,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.59,
+   "sec": 2.6,
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 3.7,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 185,
@@ -2876,23 +3022,24 @@
    "ru": "Снежинка широкая и плоская, а воздух снизу её подпирает. Как парашютик!",
    "text": "O floco é largo e plano, e o ar segura por baixo. Que nem paraquedas!",
    "takes": [
-    2.18,
-    2.2
+    2.5,
+    1.64
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.2,
+   "mos": 2.5,
    "heard": "O floco é largo e plano e o ar segura por baixo, que nem paraquedas.",
    "clear": 100.0,
    "extra": 0,
-   "shift": 1.6,
-   "speed": 0.88,
+   "shift": 0.0,
+   "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.53,
+   "sec": 4.65,
    "window": 4.73,
    "ru_sec": 4.51,
    "syl_ru": 5.1,
-   "syl": 5.3
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 186,
@@ -2901,7 +3048,7 @@
    "ru": "А капелька дождя и град тяжёлые. Они падают быстро.",
    "text": "A gota de chuva e o granizo pesam. Caem rápido.",
    "src": "kokoro:pf_dora",
-   "mos": 4.1,
+   "mos": 4.11,
    "heard": "A gota de chuva e o granizo pesam, caem rápido.",
    "clear": 100.0,
    "extra": 0,
@@ -2909,11 +3056,12 @@
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.84,
+   "sec": 2.83,
    "window": 3.48,
    "ru_sec": 3.26,
    "syl_ru": 5.2,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r48792738809"
   },
   {
    "i": 187,
@@ -2922,15 +3070,15 @@
    "ru": "Снежинка летит с тучи долго-долго. Иногда целый час!",
    "text": "O floco desce bem devagar. Às vezes, uma hora!",
    "takes": [
-    2.33,
-    2.62
+    2.34,
+    2.42
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.62,
-   "heard": "O floco desce bem defagar, às vezes uma hora.",
-   "clear": 88.9,
-   "extra": 1,
-   "shift": 2.1,
+   "mos": 2.42,
+   "heard": "O floco desce bem devagar, às vezes uma hora.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.2,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
@@ -2938,7 +3086,8 @@
    "window": 3.46,
    "ru_sec": 3.24,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r48792717309"
   },
   {
    "i": 188,
@@ -2946,24 +3095,21 @@
    "t": 494.106,
    "ru": "А снег мы не едим. Только смотрим и ловим на варежку!",
    "text": "E neve não se come. Só se olha e se pega na luva!",
-   "takes": [
-    4.2,
-    4.3
-   ],
    "src": "kokoro:pf_dora",
-   "mos": 4.3,
-   "heard": "e neve não se come, só se olhe e se pega na luva.",
-   "clear": 92.3,
-   "extra": 1,
+   "mos": 4.24,
+   "heard": "e neve não se come, só se olha e se pega na luva.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.97,
+   "sec": 2.98,
    "window": 3.41,
    "ru_sec": 3.19,
    "syl_ru": 5.3,
-   "syl": 6.1
+   "syl": 6.0,
+   "pick": "r48792738809"
   },
   {
    "i": 189,
@@ -2972,19 +3118,20 @@
    "ru": "До завтра, ребята! Ловите снежинки и считайте лучики!",
    "text": "Até amanhã, crianças! Peguem flocos e contem as pontinhas!",
    "src": "kokoro:pf_dora",
-   "mos": 4.22,
-   "heard": "Até amanhã, crianças. Peguem flocos e contem as pontinhas.",
+   "mos": 4.27,
+   "heard": "Até amanhã, crianças, peguem flocos e contem as pontinhas.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.64,
+   "sec": 3.56,
    "window": 5.71,
    "ru_sec": 3.79,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 5.1,
+   "pick": "r48792717309"
   },
   {
    "i": 190,
@@ -2993,11 +3140,11 @@
    "ru": "Смотри́те! На крыше висят сосульки! Длинные-длинные!",
    "text": "Olhem! No telhado tem pingentes de gelo! Compridos!",
    "takes": [
-    3.11,
-    3.62
+    3.45,
+    3.79
    ],
    "src": "kokoro:pf_dora",
-   "mos": 3.62,
+   "mos": 3.79,
    "heard": "Olhem no telhado tem pingentes de gelo compridos.",
    "clear": 100.0,
    "extra": 0,
@@ -3009,7 +3156,8 @@
    "window": 4.26,
    "ru_sec": 4.04,
    "syl_ru": 3.7,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r48792717309"
   },
   {
    "i": 191,
@@ -3018,18 +3166,20 @@
    "ru": "Острые, как морковки! И все́ растут вниз!",
    "text": "Pontudos como cenoura! Crescem pra baixo!",
    "src": "kokoro:pf_dora",
-   "heard": "Põe todos como cenoura, crescem pra baixo.",
-   "clear": 83.3,
-   "extra": 2,
-   "shift": 1.6,
-   "speed": 0.9,
+   "mos": 3.36,
+   "heard": "Pontudos como cenoura crescem pra baixo.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.8,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.96,
+   "sec": 2.76,
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 3.7,
-   "syl": 4.4
+   "syl": 4.7,
+   "pick": "r48792717309"
   },
   {
    "i": 192,
@@ -3049,7 +3199,8 @@
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 4.4,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r48792717309"
   },
   {
    "i": 193,
@@ -3059,7 +3210,7 @@
    "text": "Por que os pingentes de gelo crescem pra baixo? Que mistério! Amanhã a gente vê!",
    "takes": [
     4.02,
-    3.91
+    3.65
    ],
    "src": "kokoro:pf_dora",
    "mos": 4.02,
@@ -3074,7 +3225,8 @@
    "window": 6.13,
    "ru_sec": 4.31,
    "syl_ru": 4.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r48792717309"
   },
   {
    "i": 194,
@@ -3083,26 +3235,27 @@
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Gostou do desenho? Peça pra mamãe ou papai curtir e se inscrever no canal. Até o próximo episódio!",
    "takes": [
-    2.04,
-    1.88
+    2.18,
+    1.73
    ],
    "src": "kokoro:pf_dora",
-   "mos": 2.04,
-   "heard": "Gostou do desenho? Peça pra mamãe, o papai curtir e se inscrever no canal. Até o próximo episódio!",
-   "clear": 94.4,
-   "extra": 1,
-   "shift": 2.5,
+   "mos": 2.18,
+   "heard": "Gostou do desenho? Peça pra mamãe, ou papai curtir e se inscrever no canal. Até o próximo episódio!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.3,
    "speed": 0.88,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.16,
+   "sec": 6.14,
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r48792717309"
   }
  ],
- "mos_avg": 3.37,
+ "mos_avg": 3.44,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -3123,5 +3276,9 @@
   163,
   165,
   167
- ]
+ ],
+ "picks": {
+  "r48792717309": 111,
+  "r48792738809": 21
+ }
 }
