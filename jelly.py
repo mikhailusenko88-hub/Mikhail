@@ -1,0 +1,314 @@
+"""«0% vs 50% vs 100% softness» — ёлочные шары разной мягкости катятся по лестнице (Beautiful Shorts, 13.12.2026).
+Красный 0% — твёрдый (rigid body, скачет), золотой 50% — мнётся, зелёный 100% — желе (ткань с давлением).
+blender -b -P jelly.py -- name=N [frames=1,30,…|all] [range=S-E] [res=1080x1920] [samples=40] [dur=7]
+Кадры -> out/<name>/f_XXXX.jpg; центры и «сплющенность» шаров -> out/<name>/track.npz (для звука).
+"""
+import bpy
+import json
+import math
+import sys
+from pathlib import Path
+
+import numpy as np
+from mathutils import Vector
+
+A = dict(a.split("=", 1) for a in sys.argv[sys.argv.index("--") + 1:] if "=" in a)
+NAME = A.get("name", "jelly")
+W, H = map(int, A.get("res", "1080x1920").split("x"))
+FPS = 30
+NF = int(float(A.get("dur", "7")) * FPS)
+OUT = Path("out") / NAME
+OUT.mkdir(parents=True, exist_ok=True)
+EV = float(A.get("ev", "-1.3"))
+LP = float(A.get("lp", "0.55"))
+R = float(A.get("r", "0.085"))                # радиус шара, м
+LANES = [-0.34, 0.0, 0.34]
+NSTEP, STEP_H, STEP_D = 6, 0.105, 0.17
+Z_TOP = NSTEP * STEP_H + 0.02                  # верх лестницы
+Y_TOP = 0.55                                   # задний край верхней ступени
+
+sc = bpy.context.scene
+for o in list(bpy.data.objects):
+    bpy.data.objects.remove(o, do_unlink=True)
+sc.render.engine = "CYCLES"
+sc.cycles.device = "CPU"
+sc.cycles.samples = int(A.get("samples", 40))
+sc.cycles.use_denoising = True
+sc.cycles.max_bounces = 6
+sc.render.resolution_x, sc.render.resolution_y = W, H
+sc.render.fps = FPS
+sc.frame_start, sc.frame_end = 1, NF
+sc.render.image_settings.file_format = "JPEG"
+sc.render.image_settings.quality = 94
+sc.view_settings.view_transform = "AgX"
+sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.exposure = EV
+sc.gravity = (0, 0, -9.81)
+
+
+def mat(name, rgb, rough=0.3, metal=0.0, emit=0.0, trans=0.0, coat=0.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*rgb, 1)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    b.inputs["Transmission Weight"].default_value = trans
+    b.inputs["Coat Weight"].default_value = coat
+    if emit:
+        b.inputs["Emission Color"].default_value = (*rgb, 1)
+        b.inputs["Emission Strength"].default_value = emit
+    return m
+
+
+def box(name, x0, x1, y0, y1, z0, z1, m):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2))
+    o = bpy.context.active_object
+    o.name = name
+    o.scale = (x1 - x0, y1 - y0, z1 - z0)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    o.data.materials.append(m)
+    return o
+
+
+def obstacle(o, rest=0.55, fric=0.5):
+    """Препятствие и для твёрдого шара (пассивное тело), и для мягких (столкновение ткани)."""
+    bpy.ops.object.select_all(action="DESELECT")
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.rigidbody.object_add(type="PASSIVE")
+    o.rigid_body.collision_shape = "MESH"
+    o.rigid_body.restitution = rest
+    o.rigid_body.friction = fric
+    o.rigid_body.collision_margin = 0.001
+    md = o.modifiers.new("col", "COLLISION")
+    o.collision.thickness_outer = 0.004
+    o.collision.cloth_friction = 4.0
+    o.collision.damping = 0.1
+    o.select_set(False)
+
+
+# ---------------- мир и студия (светлая, как у канала) ----------------
+w = bpy.data.worlds.new("w")
+sc.world = w
+w.use_nodes = True
+w.node_tree.nodes["Background"].inputs[0].default_value = (0.55, 0.56, 0.60, 1)
+w.node_tree.nodes["Background"].inputs[1].default_value = 0.8
+bpy.ops.rigidbody.world_add()
+rbw = sc.rigidbody_world
+rbw.point_cache.frame_start, rbw.point_cache.frame_end = 1, NF
+rbw.substeps_per_frame = 20
+rbw.solver_iterations = 20
+
+m_floor = mat("floor", (0.72, 0.73, 0.76), 0.55)
+floor = box("floor", -3, 3, -3, 3, -0.2, 0.0, m_floor)     # толстая плита — ничего не проваливается
+obstacle(floor, 0.4, 0.6)
+bpy.ops.mesh.primitive_plane_add(size=8, location=(0, 2.2, 1.5), rotation=(math.radians(90), 0, 0))
+wall = bpy.context.active_object
+wall.data.materials.append(m_floor)
+
+# лестница: белый мрамор, три дорожки, прозрачные перегородки
+m_step = mat("marble", (0.93, 0.93, 0.95), 0.18, coat=0.4)
+for k in range(NSTEP):
+    z1 = Z_TOP - 0.02 - k * STEP_H
+    y1 = Y_TOP - k * STEP_D
+    st = box(f"step{k}", -0.52, 0.52, y1 - STEP_D, y1, 0.0, z1, m_step)
+    obstacle(st, 0.55, 0.5)
+# горка сверху: шары уже катятся в первом кадре
+bpy.ops.mesh.primitive_cube_add(size=1)
+ch = bpy.context.active_object
+ch.scale = (1.04, 0.5, 0.04)
+bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+ch.rotation_euler = (math.radians(32), 0, 0)
+ch.location = (0, Y_TOP + 0.2, Z_TOP + 0.11)
+ch.data.materials.append(m_step)
+bpy.ops.object.transform_apply(location=True, rotation=True, scale=False)
+obstacle(ch, 0.3, 0.3)
+m_glass = mat("acryl", (0.9, 0.95, 1.0), 0.03, trans=1.0)
+for x in (-0.52, -0.17, 0.17, 0.52):
+    g = box(f"div{x}", x - 0.004, x + 0.004, -0.6, Y_TOP + 0.45, 0.0, Z_TOP + 0.45, m_glass)
+    g.visible_shadow = False
+    obstacle(g, 0.5, 0.2)
+
+# ---------------- шары ----------------
+gold = mat("gold", (1.0, 0.72, 0.28), 0.22, 1.0)
+BALLS = [dict(key="hard", x=LANES[0], col=(0.70, 0.02, 0.03), kind="rigid", label="0%"),
+         dict(key="mid", x=LANES[1], col=(0.95, 0.62, 0.12), kind="cloth", t=float(A.get("tm", 25)),
+              bend=float(A.get("bm", 3.0)), p=float(A.get("pm", 8.0)), label="50%"),
+         dict(key="soft", x=LANES[2], col=(0.03, 0.42, 0.10), kind="cloth", t=float(A.get("ts", 5.0)),
+              bend=float(A.get("bs", 0.2)), p=float(A.get("ps", 3.0)), label="100%")]
+VMASS, AIR = float(A.get("vm", 0.06)), float(A.get("air", 0.2))
+Y0, Z0 = Y_TOP + 0.33, Z_TOP + 0.33            # старт — на горке
+
+
+def cap_for(parent, cloth, top_idx=None):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=R * 0.2, depth=R * 0.26)
+    c = bpy.context.active_object
+    c.data.materials.append(gold)
+    bpy.ops.mesh.primitive_torus_add(major_radius=R * 0.1, minor_radius=R * 0.025, location=(0, 0, R * 0.2),
+                                     rotation=(math.radians(90), 0, 0))
+    lp = bpy.context.active_object
+    lp.data.materials.append(gold)
+    lp.parent = c
+    c.location = parent.location + Vector((0, 0, R * 1.04))
+    bpy.context.view_layer.update()
+    M = c.matrix_world.copy()
+    c.parent = parent
+    if cloth:
+        c.parent_type = "VERTEX_3"
+        c.parent_vertices = top_idx
+    bpy.context.view_layer.update()
+    c.matrix_world = M                         # та же точка в мире при любом виде привязки
+    return c
+
+
+OBJ = {}
+for b in BALLS:
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=36, ring_count=18, radius=R, location=(b["x"], Y0, Z0))
+    o = bpy.context.active_object
+    o.name = b["key"]
+    bpy.ops.object.shade_smooth()
+    o.data.materials.append(mat(b["key"], b["col"], 0.12, 0.85, coat=1.0))
+    if b["kind"] == "rigid":
+        bpy.ops.rigidbody.object_add(type="ACTIVE")
+        o.rigid_body.collision_shape = "SPHERE"
+        o.rigid_body.mass = 0.25
+        o.rigid_body.restitution = 0.62
+        o.rigid_body.friction = 0.45
+        o.rigid_body.angular_damping = 0.05
+        cap_for(o, False)
+    else:
+        md = o.modifiers.new("cloth", "CLOTH")
+        s = md.settings
+        s.quality = 12
+        s.mass = VMASS
+        s.air_damping = AIR
+        s.tension_stiffness = s.compression_stiffness = b["t"]
+        s.shear_stiffness = b["t"] * 0.6
+        s.bending_stiffness = b["bend"]
+        s.tension_damping = s.compression_damping = 3.0
+        s.use_pressure = True
+        s.uniform_pressure_force = b["p"]
+        md.collision_settings.use_collision = True
+        md.collision_settings.distance_min = 0.003
+        md.collision_settings.collision_quality = 4
+        md.point_cache.frame_start, md.point_cache.frame_end = 1, NF
+        o.modifiers.new("sub", "SUBSURF").levels = 1
+        top = sorted(range(len(o.data.vertices)), key=lambda i: -o.data.vertices[i].co.z)[1:4]
+        cap_for(o, True, tuple(top))
+    OBJ[b["key"]] = o
+
+# ---------------- Рождество: огоньки гирлянды (размыты глубиной резкости) и снег ----------------
+rng = np.random.default_rng(5)
+warm = [mat(f"bulb{k}", c, 0.5, emit=18.0) for k, c in
+        enumerate([(1.0, 0.75, 0.35), (1.0, 0.3, 0.2), (0.3, 1.0, 0.45), (0.4, 0.6, 1.0)])]
+for i in range(70):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=0.012,
+                                         location=(rng.uniform(-1.4, 1.4), rng.uniform(1.6, 2.1), rng.uniform(0.5, 2.6)))
+    bl = bpy.context.active_object
+    bl.data.materials.append(warm[i % 4])
+    bl.visible_shadow = False
+snow = mat("snow", (1, 1, 1), 0.6, emit=0.6)
+for i in range(110):
+    x, y, z = rng.uniform(-0.75, 0.75), rng.uniform(-0.7, 1.2), rng.uniform(0.0, 1.9)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=rng.uniform(0.0035, 0.007), location=(x, y, z))
+    sn = bpy.context.active_object
+    sn.data.materials.append(snow)
+    sn.visible_shadow = False
+    v = rng.uniform(0.08, 0.16)
+    dx = rng.uniform(-0.03, 0.03)
+    for f in (1, NF):
+        t = (f - 1) / FPS
+        zz = z - v * t
+        sn.location = (x + dx * t + 0.01 * math.sin(3 * t + i), y, zz if zz > 0 else zz + 1.9)
+        sn.keyframe_insert("location", frame=f)
+    for fc in sn.animation_data.action.fcurves:
+        for kp in fc.keyframe_points:
+            kp.interpolation = "LINEAR"
+
+# ---------------- свет и камера ----------------
+def area(name, loc, rot, size, power, color):
+    d = bpy.data.lights.new(name, "AREA")
+    d.shape = "DISK"
+    d.size = size * 1.8
+    d.energy = power * LP
+    d.color = color
+    o = bpy.data.objects.new(name, d)
+    sc.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = rot
+    o.visible_camera = False
+    return o
+
+
+area("top", (0.05, -0.6, 2.1), (math.radians(25), 0, 0), 0.9, 260, (1.0, 0.95, 0.88))
+area("rim", (0.9, 1.2, 1.4), (math.radians(-55), math.radians(35), math.radians(140)), 0.6, 60, (0.55, 0.7, 1.0))
+area("fill", (-1.2, -1.0, 0.8), (math.radians(70), 0, math.radians(-50)), 0.7, 80, (1.0, 0.8, 0.7))
+
+cd = bpy.data.cameras.new("cam")
+cd.lens = 35
+cd.sensor_fit = "VERTICAL"
+cd.sensor_height = 36
+cd.dof.use_dof = True
+cd.dof.aperture_fstop = 3.2
+cam = bpy.data.objects.new("cam", cd)
+sc.collection.objects.link(cam)
+sc.camera = cam
+CAM0, CAM1 = Vector((0.0, -1.55, 1.25)), Vector((0.0, -1.35, 1.0))
+TGT0, TGT1 = Vector((0, 0.25, 0.42)), Vector((0, -0.05, 0.22))
+for f in range(1, NF + 1):
+    u = (f - 1) / max(1, NF - 1)
+    u = u * u * (3 - 2 * u)
+    p = CAM0.lerp(CAM1, u)
+    t = TGT0.lerp(TGT1, u)
+    cam.location = p
+    cam.rotation_euler = (t - p).to_track_quat("-Z", "Y").to_euler()
+    cd.dof.focus_distance = (t - p).length
+    cam.keyframe_insert("location", frame=f)
+    cam.keyframe_insert("rotation_euler", frame=f)
+    cd.dof.keyframe_insert("focus_distance", frame=f)
+
+# ---------------- расчёт и рендер ----------------
+fr = A.get("frames", "all")
+if "range" in A:
+    s0, e0 = map(int, A["range"].split("-"))
+    frames = list(range(s0, min(e0, NF) + 1))
+elif fr == "all":
+    frames = list(range(1, NF + 1))
+else:
+    frames = [int(x) for x in fr.split(",")]
+want = set(frames)
+last = max(frames) if "track" not in A else NF
+track = np.zeros((NF, len(BALLS), 4), np.float32)     # x, y, z, сплющенность (0 — круглый)
+dg = bpy.context.evaluated_depsgraph_get()
+for f in range(1, last + 1):
+    sc.frame_set(f)
+    dg = bpy.context.evaluated_depsgraph_get()
+    for k, b in enumerate(BALLS):
+        o = OBJ[b["key"]].evaluated_get(dg)
+        if b["kind"] == "rigid":
+            c = o.matrix_world.translation
+            track[f - 1, k] = (c.x, c.y, c.z, 0.0)
+        else:
+            me = o.to_mesh()
+            P = np.empty(len(me.vertices) * 3, np.float32)
+            me.vertices.foreach_get("co", P)
+            P = P.reshape(-1, 3) @ np.array(o.matrix_world.to_3x3()).T + np.array(o.matrix_world.translation)
+            o.to_mesh_clear()
+            c = P.mean(0)
+            ext = P.max(0) - P.min(0)
+            track[f - 1, k] = (*c, float(1 - ext[2] / max(ext[0], ext[1], 1e-4)))
+    if f in want:
+        sc.render.filepath = str(OUT / f"f_{f:04d}.jpg")
+        bpy.ops.render.render(write_still=True)
+        print("кадр", f, flush=True)
+np.savez(OUT / "track.npz", track=track[:last], fps=FPS, keys=np.array([b["key"] for b in BALLS]))
+# экранные точки подписей «0% / 50% / 100%» (над верхом лестницы) — для сборки
+from bpy_extras.object_utils import world_to_camera_view
+sc.frame_set(1)
+lab = {}
+for b in BALLS:
+    v = world_to_camera_view(sc, cam, Vector((b["x"], Y_TOP + 0.1, Z_TOP + 0.55)))
+    lab[b["label"]] = [round(v.x, 4), round(1 - v.y, 4)]
+(OUT / "labels.json").write_text(json.dumps(lab), encoding="utf-8")
+print("готово", len(frames), "кадров; расчёт до", last)
