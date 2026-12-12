@@ -1,27 +1,28 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-11 15:19 UTC
+Проверено: 2026-12-12 10:05 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
+- Шапка: 280 подписчиков · 150 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-10 20:24 · 43 просм. · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · zskiR4ZGhvA
-- 2026-12-09 03:55 · 40964 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying #shorts · tLkeDrzpcgQ
-- 2026-12-07 21:35 · 7072 просм. · 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfying #shorts · -wPsQW2KkbU
-- 2026-12-06 18:11 · 8295 просм. · 11 Glass Bells Shatter to Jingle Bells… Then Rebuild 🔔 #satisfying #shorts · 7BB8-18rZio
-- 2026-12-05 17:11 · 26986 просм. · 11 Christmas Ornaments Shatter to Jingle Bells… Then Rebuild 🎄 #satisfying #shorts · CDLg5I3XN8s
-- 2026-12-04 15:03 · 1974 просм. · Gold & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · eIdEwDdsbBk
-- 2026-12-03 19:28 · 1416 просм. · Pink & Mint Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · 8yVq6NaHmUQ
-- 2026-12-02 20:47 · 6906 просм. · Ruby & Emerald Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · -fJJHkClHXk
-- 2026-12-02 14:42 · 2553 просм. · Emerald & Gold Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · EdAWHW4xWcc
-- 2026-12-01 19:53 · 1381 просм. · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
-- 2026-11-29 22:40 · 211 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
-- 2026-11-27 16:47 · 1496 просм. · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
-- 2026-11-26 22:33 · 3605 просм. · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
-- 2026-11-25 17:56 · 3606 просм. · Glass Cat vs Glass Bear — Which Holds More? 🐱🐻 Satisfying 3D Simulation #shorts #asmr · RxTYbB3I4JY
-- 2026-11-24 21:03 · 2124 просм. · 3,294 Balls Into a Glass Bear… and Back 🔄🐻 Satisfying 3D Loop #shorts #asmr · 1tZcFYIjxJk
+- 2026-12-11 19:52 · 9995 просм. · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · u9Kf98jXYfw
+- 2026-12-09 03:55 · 44729 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying #shorts · tLkeDrzpcgQ
+- 2026-12-07 21:35 · 7309 просм. · 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfying #shorts · -wPsQW2KkbU
+- 2026-12-06 18:11 · 8474 просм. · 11 Glass Bells Shatter to Jingle Bells… Then Rebuild 🔔 #satisfying #shorts · 7BB8-18rZio
+- 2026-12-05 17:11 · 27108 просм. · 11 Christmas Ornaments Shatter to Jingle Bells… Then Rebuild 🎄 #satisfying #shorts · CDLg5I3XN8s
+- 2026-12-04 15:03 · 2001 просм. · Gold & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · eIdEwDdsbBk
+- 2026-12-03 19:28 · 1443 просм. · Pink & Mint Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · 8yVq6NaHmUQ
+- 2026-12-02 20:47 · 6946 просм. · Ruby & Emerald Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · -fJJHkClHXk
+- 2026-12-02 14:42 · 2592 просм. · Emerald & Gold Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · EdAWHW4xWcc
+- 2026-12-01 19:53 · 1395 просм. · Sapphire & Ruby Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · zJB3hH4onr8
+- 2026-11-29 22:40 · 225 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
+- 2026-11-27 16:47 · 1506 просм. · Christmas Ornament With 925 Balls Shatters… Then Rebuilds 🎄 Satisfying 3D Simulation #shorts #asmr · 6TSl7E9VaYQ
+- 2026-11-26 22:33 · 3615 просм. · Red vs Gold Christmas Ornaments Shatter — 1,850 Balls Inside! 🎄 Satisfying 3D #shorts #asmr · iEd3d9m7PlQ
+- 2026-11-25 17:56 · 3621 просм. · Glass Cat vs Glass Bear — Which Holds More? 🐱🐻 Satisfying 3D Simulation #shorts #asmr · RxTYbB3I4JY
+- 2026-11-24 21:03 · 2128 просм. · 3,294 Balls Into a Glass Bear… and Back 🔄🐻 Satisfying 3D Loop #shorts #asmr · 1tZcFYIjxJk
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
-- ? · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · zskiR4ZGhvA
+- ? · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · u9Kf98jXYfw
 - ? · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying #shorts · tLkeDrzpcgQ
 - ? · 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfying #shorts · -wPsQW2KkbU
 - ? · 11 Glass Bells Shatter to Jingle Bells… Then Rebuild 🔔 #satisfying #shorts · 7BB8-18rZio
