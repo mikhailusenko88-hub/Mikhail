@@ -257,13 +257,13 @@ def scene_kub():
     sc.view_settings.exposure = -1.2
     bpy.ops.mesh.primitive_plane_add(size=20000)
     bpy.context.active_object.data.materials.append(solid("ground", (0.12, 0.18, 0.08), 0.9))
-    glass = solid("glass", (0.35, 0.45, 0.55), 0.15, 0.5)
+    glass = solid("glass", (0.16, 0.26, 0.38), 0.12, 0.6)
     rnd = random.Random(4)
     for k in range(14):                       # город вокруг
         x, y = rnd.uniform(-900, 1600), rnd.uniform(500, 1600)
         tower(x, y, rnd.uniform(60, 250), rnd.uniform(18, 35), 4, glass, 3)
-    tower(1250, 150, 640, 50, 6, glass, 7)    # Бурдж-Халифа
-    bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=8, radius2=0.5, depth=188, location=(1250, 150, 734))
+    tower(1250, 450, 640, 50, 6, glass, 7)    # Бурдж-Халифа
+    bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=8, radius2=0.5, depth=188, location=(1250, 450, 734))
     bpy.context.active_object.data.materials.append(glass)
     # куб из людей: пёстрая «толпа» (ячейки разных цветов)
     bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0.5))
@@ -271,11 +271,11 @@ def scene_kub():
     bpy.ops.object.transform_apply(location=True, scale=True)
     m, nt, b = nm("crowd")
     vor = nt.nodes.new("ShaderNodeTexVoronoi")
-    vor.inputs["Scale"].default_value = 260
+    vor.inputs["Scale"].default_value = 90
     hue = nt.nodes.new("ShaderNodeHueSaturation")
     nt.links.new(vor.outputs["Color"], hue.inputs["Color"])
-    hue.inputs["Saturation"].default_value = 0.55
-    hue.inputs["Value"].default_value = 0.8
+    hue.inputs["Saturation"].default_value = 1.6
+    hue.inputs["Value"].default_value = 0.9
     nt.links.new(hue.outputs["Color"], b.inputs["Base Color"])
     b.inputs["Roughness"].default_value = 0.8
     cube.data.materials.append(m)
@@ -294,18 +294,20 @@ def scene_kub():
         u = ease((t - 3.5) / 6.5) ** 1.5
         s = max(0.002, SIDE * u)
         cube.scale = (s, s, s)
+        cube.location = (0, 25 + s / 2, 0)           # растёт от зрителя вглубь, не накрывает человека
         cube.keyframe_insert("scale", frame=f)
+        cube.keyframe_insert("location", frame=f)
         a = ease((t - 2.8) / 7.5)
         b2 = ease((t - 10.8) / 2.5)
         d = math.exp(math.log(9) * (1 - a) + math.log(2900) * a) + 600 * b2
-        tgt = Vector((-6 + 6 * a + 600 * b2, -8 + 8 * a, 1.0 + 420 * a))
+        tgt = Vector((-6 + 6 * a + 600 * b2, -8 + 433 * a, 1.0 + 420 * a))
         pos = tgt + Vector((-0.25, -1, 0.08 + 0.1 * a)).normalized() * d
         look(pos, tgt)
         cam.keyframe_insert("location", frame=f)
         cam.keyframe_insert("rotation_euler", frame=f)
     ANCH["man"] = (lambda: Vector((-6, -8, 2.1)), 0.3, 3.4, "Это ты · 1,8 м")
-    ANCH["cube"] = (lambda: Vector((0, 0, cube.scale.z * 1.03)), 8.0, 18.0, "8 млрд человек · ~800 м")
-    ANCH["burj"] = (lambda: Vector((1250, 150, 840)), 11.2, 18.0, "Бурдж-Халифа · 828 м")
+    ANCH["cube"] = (lambda: Vector((0, 25 + cube.scale.z / 2, cube.scale.z * 1.03)), 8.0, 18.0, "8 млрд человек · ~800 м")
+    ANCH["burj"] = (lambda: Vector((1250, 450, 840)), 11.2, 18.0, "Бурдж-Халифа · 828 м")
 
 
 def scene_dyra():
@@ -322,13 +324,13 @@ def scene_dyra():
     bpy.ops.mesh.primitive_torus_add(major_radius=1.6, minor_radius=0.45, major_segments=96, minor_segments=24)
     disk = bpy.context.active_object
     disk.scale = (1, 1, 0.12)
-    disk.data.materials.append(solid("disk", (1.0, 0.55, 0.15), 0.5, emit=9.0))
+    disk.data.materials.append(solid("disk", (1.0, 0.45, 0.08), 0.5, emit=2.2))
     disk.parent = bh
     disk.rotation_euler = (math.radians(12), 0, 0)
     bpy.ops.mesh.primitive_torus_add(major_radius=0.75, minor_radius=0.06, major_segments=96, minor_segments=12)
     ring = bpy.context.active_object
     ring.rotation_euler = (math.radians(90), 0, 0)
-    ring.data.materials.append(solid("ring", (1.0, 0.8, 0.5), 0.5, emit=14.0))
+    ring.data.materials.append(solid("ring", (1.0, 0.65, 0.3), 0.5, emit=3.0))
     ring.parent = bh
     bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=0.35)
     moon = bpy.context.active_object
@@ -408,7 +410,7 @@ def scene_solnce():
     EX = 23.6
     bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=0.001, location=(EX, 0, 0.001))
     ea = bpy.context.active_object
-    ea.data.materials.append(solid("earth_s", (0.1, 0.35, 0.9), 0.4, emit=1.5))
+    ea.data.materials.append(solid("earth_s", (0.08, 0.3, 0.85), 0.4, emit=0.4))
     bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=0.00027, location=(EX + 0.06, 0, 0.00027))
     bpy.context.active_object.data.materials.append(solid("moon_s", (0.7, 0.7, 0.7), 0.6, emit=0.5))
     for f in range(1, sc.frame_end + 1):
@@ -418,11 +420,11 @@ def scene_solnce():
             pos, tgt = Vector((-0.9 + 0.3 * u, -0.9, 0.25)), Vector((0, 0, 0.1))
         elif tt < 7.5:                                # к Земле — макро
             u = ease((tt - 3.2) / 4.3)
-            pos = Vector((EX - 0.03 - 0.6 * (1 - u), -0.035 - 0.5 * (1 - u), 0.006 + 0.3 * (1 - u)))
+            pos = Vector((EX - 0.009 - 0.6 * (1 - u), -0.011 - 0.5 * (1 - u), 0.0035 + 0.3 * (1 - u)))
             tgt = Vector((EX, 0, 0.001)) * u + Vector((EX * 0.5, 0, 0.05)) * (1 - u)
         elif tt < 11.5:                               # отъезд: видно и мяч, и Землю
             u = ease((tt - 7.5) / 4.0)
-            pos = Vector((EX + 4 * u, -0.035 - 18 * u, 0.006 + 6 * u))
+            pos = Vector((EX - 0.009 + 4 * u, -0.011 - 18 * u, 0.0035 + 6 * u))
             tgt = Vector((EX - 11.8 * u, 0, 0.001))
         else:                                         # высоко над стадионом
             u = ease((tt - 11.5) / 3.5)

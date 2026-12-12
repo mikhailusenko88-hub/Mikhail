@@ -181,8 +181,8 @@ def rock_mat(snow_z):
     e = ramp.color_ramp.elements
     e[0].position, e[0].color = 0.0, (0.20, 0.19, 0.13, 1)       # как земля у подножия
     e[1].position, e[1].color = 1.0, (0.92, 0.94, 0.98, 1)       # снег
-    e.new(0.25).color = (0.07, 0.065, 0.06, 1)                   # тёмные склоны
-    e.new(0.96).color = (0.16, 0.15, 0.14, 1)
+    e.new(0.20).color = (0.035, 0.03, 0.028, 1)                  # тёмные склоны
+    e.new(0.95).color = (0.09, 0.085, 0.08, 1)
     mr = nt.nodes.new("ShaderNodeMapRange")
     mr.inputs["From Min"].default_value = 0.0
     mr.inputs["From Max"].default_value = snow_z + 900
@@ -395,7 +395,8 @@ def b_mountain(r, p):
         n = noise.fractal(Vector((x / rad * 3 + seed * 10, y / rad * 3, seed)), 0.6, 2.2, 6)
         ridge = 1 - abs(noise.noise(Vector((x / rad * 1.6, y / rad * 1.6, seed * 3.1))))
         n2 = noise.fractal(Vector((x / rad * 14, y / rad * 14, seed + 5)), 0.55, 2.0, 5)
-        v.co.z = max(0.0, h * base * (0.70 + 0.30 * ridge) + h * 0.14 * n * base + h * 0.025 * n2 * base ** 0.5)
+        zz = h * base * (0.70 + 0.30 * ridge) + h * 0.14 * n * base + h * 0.025 * n2 * base ** 0.5
+        v.co.z = zz if zz > 1.0 else -5.0          # плоские края — под землю (без мерцания)
     o.data.update()
     o.data.materials.append(rock_mat(h * 0.62))
     bpy.ops.object.shade_smooth()
