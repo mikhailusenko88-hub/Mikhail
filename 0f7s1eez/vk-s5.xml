@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08 12:13"><shop><name>Наш декор</name><company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/></currencies><categories>
+<category id="1">Стеновые панели</category>
+<category id="11" parentId="1">Реечные панели под покраску</category>
+<category id="12" parentId="1">Реечные панели под дерево и бетон</category>
+<category id="2">Плинтусы напольные</category>
+<category id="3">Потолочные плинтусы</category>
+<category id="4">Молдинги</category>
+<category id="5">Уголки декоративные</category>
+</categories><offers>
+<offer id="A33" available="true"><url>https://nashdekor.ru/p/a33/</url><price>655</price><currencyId>RUR</currencyId><categoryId>2</categoryId><picture>https://nashdekor.ru/img/2x/A33.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A33_2.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A33_3.jpg?v=14</picture><name>Плинтус напольный белый под покраску 65 мм, ударопрочный влагостойкий, 65×20×2000 мм — A33</name><vendorCode>A33</vendorCode><description>Под заказ, 3–4 недели. Плинтус напольный: высота 65 мм, 65×20×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый. Цена 655 ₽ за шт, 24 шт в коробке. Доставка по СПб и Ленобласти, самовывоз со склада в СПб. 3D-просмотр, чертёж профиля и заявка на сайте. Где применяют: квартира, дом, офис — закрывает зазор между полом и стеной. Красят в цвет стены или двери любой краской для стен. Подходит и для прихожей, и для кухни, где пол часто моют. Сколько нужно: периметр комнаты без дверных проёмов, делённый на 2 м, и 10 % запаса на углы. Вопросы и расчёт — в сообщениях сообщества.</description><param name="Размер, мм">65×20×2000</param><param name="В коробке, шт">24</param></offer>
+</offers></shop></yml_catalog>

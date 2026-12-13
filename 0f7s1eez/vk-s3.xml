@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08 12:13"><shop><name>Наш декор</name><company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/></currencies><categories>
+<category id="1">Стеновые панели</category>
+<category id="11" parentId="1">Реечные панели под покраску</category>
+<category id="12" parentId="1">Реечные панели под дерево и бетон</category>
+<category id="2">Плинтусы напольные</category>
+<category id="3">Потолочные плинтусы</category>
+<category id="4">Молдинги</category>
+<category id="5">Уголки декоративные</category>
+</categories><offers>
+<offer id="A504" available="true"><url>https://nashdekor.ru/p/a504/</url><price>1645</price><currencyId>RUR</currencyId><categoryId>3</categoryId><picture>https://nashdekor.ru/img/2x/A504.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A504_2.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A504_3.jpg?v=14</picture><name>Потолочный плинтус белый под покраску, ударопрочный, 180×20×2000 мм — A504</name><vendorCode>A504</vendorCode><description>Под заказ, 3–4 недели. Потолочный плинтус: 180×20×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый. Цена 1 645 ₽ за шт, 8 шт в коробке. Доставка по СПб и Ленобласти, самовывоз со склада в СПб. 3D-просмотр, чертёж профиля и заявка на сайте. Где применяют: стык стены и потолка в комнате, на кухне, в коридоре; подходит и к натяжному потолку — плинтус держится на стене. Красят вместе со стенами или потолком. Сколько нужно: периметр комнаты, делённый на 2 м, и 10 % запаса на углы. Вопросы и расчёт — в сообщениях сообщества.</description><param name="Размер, мм">180×20×2000</param><param name="В коробке, шт">8</param></offer>
+</offers></shop></yml_catalog>
