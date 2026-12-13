@@ -1,0 +1,89 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/jf001/f_0001.jpg'
+Time: 05:15.95 (Saving: 00:00.34)
+
+кадр 1
+Saved: 'out/jf001/f_0002.jpg'
+Time: 05:14.99 (Saving: 00:00.25)
+
+кадр 2
+Saved: 'out/jf001/f_0003.jpg'
+Time: 05:13.83 (Saving: 00:00.25)
+
+кадр 3
+Saved: 'out/jf001/f_0004.jpg'
+Time: 05:13.22 (Saving: 00:00.24)
+
+кадр 4
+Saved: 'out/jf001/f_0005.jpg'
+Time: 05:13.23 (Saving: 00:00.25)
+
+кадр 5
+Saved: 'out/jf001/f_0006.jpg'
+Time: 05:13.08 (Saving: 00:00.25)
+
+кадр 6
+Saved: 'out/jf001/f_0007.jpg'
+Time: 05:16.18 (Saving: 00:00.25)
+
+кадр 7
+Saved: 'out/jf001/f_0008.jpg'
+Time: 05:16.16 (Saving: 00:00.25)
+
+кадр 8
+Saved: 'out/jf001/f_0009.jpg'
+Time: 05:16.14 (Saving: 00:00.25)
+
+кадр 9
+Saved: 'out/jf001/f_0010.jpg'
+Time: 05:17.68 (Saving: 00:00.25)
+
+кадр 10
+Saved: 'out/jf001/f_0011.jpg'
+Time: 05:17.25 (Saving: 00:00.25)
+
+кадр 11
+Saved: 'out/jf001/f_0012.jpg'
+Time: 05:17.32 (Saving: 00:00.25)
+
+кадр 12
+Saved: 'out/jf001/f_0013.jpg'
+Time: 05:16.57 (Saving: 00:00.26)
+
+кадр 13
+Saved: 'out/jf001/f_0014.jpg'
+Time: 05:16.70 (Saving: 00:00.25)
+
+кадр 14
+Saved: 'out/jf001/f_0015.jpg'
+Time: 05:15.52 (Saving: 00:00.25)
+
+кадр 15
+Saved: 'out/jf001/f_0016.jpg'
+Time: 05:14.83 (Saving: 00:00.25)
+
+кадр 16
+Saved: 'out/jf001/f_0017.jpg'
+Time: 05:14.62 (Saving: 00:00.25)
+
+кадр 17
+Saved: 'out/jf001/f_0018.jpg'
+Time: 05:15.74 (Saving: 00:00.25)
+
+кадр 18
+Saved: 'out/jf001/f_0019.jpg'
+Time: 05:16.17 (Saving: 00:00.25)
+
+кадр 19
+Saved: 'out/jf001/f_0020.jpg'
+Time: 05:16.92 (Saving: 00:00.25)
+
+кадр 20
+Saved: 'out/jf001/f_0021.jpg'
+Time: 05:16.44 (Saving: 00:00.25)
+
+кадр 21
+Saved: 'out/jf001/f_0022.jpg'
+Time: 05:17.01 (Saving: 00:00.25)
+
+кадр 22
