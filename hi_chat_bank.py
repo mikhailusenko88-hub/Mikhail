@@ -2619,9 +2619,48 @@ SEASON = {"hi_xmas_dadi": "2026-12-25", "hi_ny_resolution": "2026-12-31", "hi_ny
           "hi_republic_speech": "2027-01-26", "hi_valentine_papa": "2027-02-14", "hi_womensday": "2027-03-08"}
 
 
+# 13.12.2026, «да» Михаила («переделай для их аудитории, чтобы в другую мы не попадали»): узнаваемо индийские
+# темы (сас, Sharma ji, Maggi, бабушки, праздники, еда) YouTube показывает в основном Индии и Пакистану,
+# а общие (кондиционер, голосовое, покупки) — другим странам, где хинглиш не понимают.
+# Поэтому общие темы — в конец очереди. Названия: «Desi …» вместо «Family WhatsApp Chat».
+LATER = ['hi_biwi_lastseen', 'hi_group_photo', 'hi_biwi_aajkyahai', 'hi_mummy_storage', 'hi_papa_gym',
+         'hi_mummy_reel', 'hi_papa_selfie', 'hi_mummy_5min', 'hi_pati_dinner', 'hi_mummy_sheru', 'hi_papa_status',
+         'hi_mummy_raat1', 'hi_mummy_sheesha', 'hi_biwi_5min', 'hi_mummy_contact', 'hi_didi_result',
+         'hi_mummy_monday', 'hi_papa_pocket', 'hi_pati_mummyjaisa', 'hi_group_wifi', 'hi_mummy_dp', 'hi_papa_car',
+         'hi_bhai_chocolate', 'hi_papa_font', 'hi_group_trip', 'hi_mummy_party', 'hi_papa_chashma', 'hi_mummy_jeans',
+         'hi_group_naam', 'hi_mummy_educational', 'hi_mummy_coupon', 'hi_biwi_gym', 'hi_papa_share',
+         'hi_mummy_settle', 'hi_mummy_class', 'hi_biwi_kuchnahi', 'hi_papa_netflix', 'hi_mummy_iphone',
+         'hi_mummy_haircut', 'hi_biwi_meeting', 'hi_didi_photo', 'hi_mummy_goa', 'hi_papa_parking',
+         'hi_mummy_pattern', 'hi_group_bathroom', 'hi_papa_bday', 'hi_mummy_licence', 'hi_biwi_ac',
+         'hi_mummy_remote', 'hi_papa_iloveyou', 'hi_group_maths', 'hi_mummy_lastseen', 'hi_bhai_scratch',
+         'hi_biwi_cart', 'hi_papa_retire', 'hi_papa_atm', 'hi_group_chhutti', 'hi_bhai_kdrama', 'hi_papa_sale',
+         'hi_mummy_sweater', 'hi_biwi_photo', 'hi_group_surprise', 'hi_mummy_icecream', 'hi_biwi_movie',
+         'hi_papa_dietcoke', 'hi_papa_data', 'hi_mummy_canteen', 'hi_biwi_sunday', 'hi_mummy_gamer', 'hi_group_cake',
+         'hi_papa_baal', 'hi_biwi_coffee', 'hi_mummy_charger', 'hi_papa_weather', 'hi_mummy_screentime',
+         'hi_papa_sim', 'hi_mummy_status', 'hi_papa_tie', 'hi_biwi_shirt', 'hi_mummy_handwriting', 'hi_bhai_udhaar',
+         'hi_papa_golu', 'hi_biwi_alarm', 'hi_bhai_haircut_mummy', 'hi_mummy_gol', 'hi_papa_lift', 'hi_papa_quiz',
+         'hi_biwi_weekend', 'hi_papa_shoes', 'hi_mummy_light', 'hi_papa_fan', 'hi_group_pet', 'hi_mummy_chocolate',
+         'hi_biwi_naam', 'hi_papa_cheque', 'hi_group_blackout', 'hi_papa_reunion', 'hi_mummy_baatein',
+         'hi_biwi_tareef', 'hi_papa_photo_studio', 'hi_papa_dog_walk', 'hi_mummy_kapde', 'hi_biwi_anniversary_gift',
+         'hi_group_last']
+
+# Прошедшие праздники (Дивали, Дхантерас, Ракхи) — в самый конец, не в декабре.
+OFFSEASON = ['hi_mummy_safai', 'hi_group_diwali', 'hi_biwi_dhanteras', 'hi_didi_rakhi']
+
+SUFFIX = {"Family WhatsApp Chat": "Desi Family Chat", "Family Chat": "Desi Family Chat",
+          "Family Group Chat": "Desi Family Group Chat", "Husband Wife WhatsApp Chat": "Desi Pati Patni Chat",
+          "Husband Wife Chat": "Desi Pati Patni Chat"}
+for _c in CHATS.values():
+    _h, _sep, _suf = _c["title"].partition(" | ")
+    if _suf in SUFFIX:
+        _c["title"] = f"{_h} | {SUFFIX[_suf]}"
+
+
 def _order():
     import datetime as _dt
-    base = [k for k in CHATS if k not in SEASON]
+    late = set(LATER) | set(OFFSEASON)
+    base = ([k for k in CHATS if k not in SEASON and k not in late] + [k for k in LATER if k in CHATS]
+            + [k for k in OFFSEASON if k in CHATS])
     for k, d in sorted(SEASON.items(), key=lambda kv: kv[1]):
         pos = 3 * (_dt.date.fromisoformat(d) - _dt.date(2026, 12, 9)).days + 1
         base.insert(min(pos, len(base)), k)

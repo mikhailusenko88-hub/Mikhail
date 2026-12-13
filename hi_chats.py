@@ -21,7 +21,7 @@ THEMES = ["paper", "night", "light", "mint", "ornament"]
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 TAGS = ["funny whatsapp chat", "whatsapp chat story", "family chat", "mummy chat", "saas bahu", "hindi comedy",
         "desi family", "indian mom", "family group chat", "hinglish", "chat story", "shorts"]
-HASH = "#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts"
+HASH = "#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts"
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
 CHATS, ORDER = bank.CHATS, bank.ORDER
 EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
