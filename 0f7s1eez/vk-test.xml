@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08 12:13"><shop><name>Наш декор</name><company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/></currencies><categories>
+<category id="1">Стеновые панели</category>
+<category id="11" parentId="1">Реечные панели под покраску</category>
+<category id="12" parentId="1">Реечные панели под дерево и бетон</category>
+<category id="2">Плинтусы напольные</category>
+<category id="3">Потолочные плинтусы</category>
+<category id="4">Молдинги</category>
+<category id="5">Уголки декоративные</category>
+</categories><offers>
+<offer id="A902" available="true"><url>https://nashdekor.ru/p/a902/</url><price>1780</price><currencyId>RUR</currencyId><categoryId>11</categoryId><picture>https://nashdekor.ru/img/2x/A902.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A902_2.jpg?v=14</picture><picture>https://nashdekor.ru/img/2x/A902_3.jpg?v=14</picture><name>Стеновая реечная панель белая под покраску, ударопрочная, 130×10×3000 мм — A902</name><vendorCode>A902</vendorCode><description>Под заказ, 3–4 недели. Стеновая реечная панель: полукруглые рейки (каннелюры), 130×10×3000 мм, дюрополимер, ударопрочная, влагостойкая, под покраску — белая, красится в любой цвет. Цена 1 780 ₽ за шт (≈ 4 564 ₽/м²), 11 шт в коробке. Доставка по СПб и Ленобласти, самовывоз со склада в СПб. 3D-просмотр, чертёж профиля и расчёт стены онлайн. Где применяют: стена за телевизором или диваном, изголовье кровати, прихожая и коридор, зонирование комнаты. Без каркаса — не съедает площадь. Под любую акриловую краску для стен. Сколько нужно: ширина стены, делённая на ширину панели, и 10 % запаса. Вопросы и расчёт — в сообщениях сообщества.</description><param name="Размер, мм">130×10×3000</param><param name="В коробке, шт">11</param></offer>
+</offers></shop></yml_catalog>
