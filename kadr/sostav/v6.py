@@ -530,6 +530,64 @@ elif N in ('60', '60b'):   # «двое»: розово-золотой зимн�
     items = [dict(name='Чирик', im=chirik(), cx=CX, bottom=BY - .02, h=float(os.environ.get('V6_CH', .60)), dx=.03, dy=.01, minh=.92, rot=2, ff=.5),
              dict(name='Филя', im=spr('Филя', 'left_cheer_0_9'), cx=.84, bottom=1.08, h=.92, dx=.03, dy=.03, minh=.88, rot=-3, ff=.5)]
     order = ['OBJ', 'Чирик', 'Филя']; SPX = (FX, FY); rim = (255, 214, 160); rk = .5; snow = True
+elif N in ('61', '61b'):   # «у вещи»: морозный день у домика, огромная красная железная лопатка в сиянии блестит, как леденец; Рон крупно тянется к ней лапой (язык не трогает!), Барсик смеётся рядом
+    # 61 — синее морозное небо с золотом у горизонта, лопатка справа, Рон в центре тянется вправо, Барсик слева, Топа маленький справа; 61b — запасная: сиренево-золотой закат, лопатка слева, домик, Рон справа, Барсик и Пик
+    # на языках: oblozhka_lang.py v6.py … <язык> 61 el/61b … — свиток тот же широкий; V6_MW меньше .84 сужает свиток (мельче буквы, у Барсика виден край вырезки) — хинди тоже без него
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 61', os.environ.get('V6_LINES', 'ЯЗЫК ПРИЛИП К ЛОПАТКЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'   # одна строка-удивление, как у 60 (V6_BASE=92 — если на языке в две строки)
+    _b0 = A.C.banner   # свиток во всю ширину: надпись до 84 % кадра, по центру (у compose «center» — не шире 74 %, длинная строка мельчает); на языках — тот же свиток
+    def _wide(img, lines, where, maxw=.52, base=None):
+        if where != 'wide': return _b0(img, lines, where, maxw, base)
+        L = Image.new('RGBA', img.size, (0, 0, 0, 0)); _b0(L, lines, 'left', maxw, base)
+        bb = L.getbbox(); dx = (img.width - (bb[2] - bb[0])) // 2 - bb[0]
+        img.alpha_composite(L.crop(bb), (bb[0] + dx, bb[1]))
+    A.C.banner = _wide
+    ALT = N == '61b'
+    cv = yarko.bright_scene(el, 'winter_evening' if ALT else 'winter_day', zoom=(0.42, 0.36, 1.25) if ALT else (0.40, 0.36, 1.25), sky=False, sun=None, blur=2.6)
+    if ALT:
+        sky(cv, [(26, 40, 140), (70, 60, 176), (176, 86, 164), (255, 140, 84), (255, 200, 120)], h0=.62, a0=255, stars=60, seed=61)   # закат: синее → сиреневое → оранжево-золотое (у 60 — розовое)
+        snowc = (120, 100, 210)
+    else:
+        sky(cv, [(24, 96, 222), (44, 140, 244), (96, 186, 255), (170, 222, 255), (255, 226, 160)], h0=.62, a0=255)   # яркое синее морозное небо, у горизонта золото
+        sun(cv, .14, .10, .045); glow(cv, .14, .10, .20, col=(255, 236, 180), a=160)
+        snowc = (96, 140, 228)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег внизу — цветной, не белое на белом
+    for y in range(int(BH * .46), BH, 3): t = (y - BH * .46) / (BH * .54); d.rectangle([0, y, BW, y + 3], fill=snowc + (int(95 + 75 * t),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    # лопатка: из движка (красная, деревянный черенок), блестит — блики-полосы на ковше, как на леденце; ковш вверху, черенок уходит вниз за край
+    SHV = next((os.path.join(el, f) for f in ('v_shovel_GLAVNOE.png', 'v_shovel.png') if os.path.exists(os.path.join(el, f))))
+    sv = yarko.pop(Image.open(SHV).convert('RGBA'), bri=1.08, sat=1.20, con=1.06); sv = sv.crop(sv.getbbox())
+    a = np.asarray(sv).astype(int); red = (a[..., 3] > 200) & (a[..., 0] > 150) & (a[..., 1] < 110); red[:int(sv.height * .55)] = False   # ковш — красное в нижней половине
+    ys, xs = np.nonzero(red); ky0, ky1, kx0, kx1 = int(ys.min()), int(ys.max()), int(xs.min()), int(xs.max()); kw, kh = kx1 - kx0, ky1 - ky0
+    G = Image.new('RGBA', sv.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(G)
+    for (u0, w, al) in ((.16, .20, 235), (.50, .08, 200), (.66, .05, 160)):   # косые блики через ковш
+        x0 = kx0 + kw * u0; dg.polygon([(x0, ky0), (x0 + kw * w, ky0), (x0 + kw * w - kw * .42, ky1), (x0 - kw * .42, ky1)], fill=(255, 250, 252, al))
+    G = G.filter(ImageFilter.GaussianBlur(max(1, kw * .03))); G.putalpha(ImageChops.multiply(G.split()[3], Image.fromarray((red * 255).astype(np.uint8))))
+    sv.alpha_composite(G)
+    SL = float(os.environ.get('V6_SL', 1.36)); ROT = 200 if not ALT else 160   # длина лопатки (доля высоты кадра) и поворот: ковш вверх, наклон к Рону
+    BXc, BYc = (.735, .31) if not ALT else (.335, .35)   # где центр ковша на кадре
+    k = BH * SL / sv.height; sv = sv.resize((max(1, int(sv.width * k)), int(sv.height * k)), Image.LANCZOS)
+    pcx, pcy = (kx0 + kx1) / 2 * k - sv.width / 2, (ky0 + ky1) / 2 * k - sv.height / 2   # центр ковша от центра картинки
+    sv = sv.rotate(ROT, expand=True, resample=Image.BICUBIC); th = math.radians(ROT)
+    qx, qy = pcx * math.cos(th) + pcy * math.sin(th), -pcx * math.sin(th) + pcy * math.cos(th)   # поворот против часовой (как у PIL)
+    Rl = A.layer(); dr = ImageDraw.Draw(Rl); rx_, ry_ = BW * BXc, BH * BYc   # сияние: лучи от ковша, к краю гаснут
+    for i in range(18):
+        t0 = 2 * math.pi * i / 18 + .12; t1 = t0 + math.pi / 18 * .6
+        dr.polygon([(rx_, ry_), (rx_ + math.cos(t0) * BW, ry_ + math.sin(t0) * BW), (rx_ + math.cos(t1) * BW, ry_ + math.sin(t1) * BW)], fill=(255, 236, 170, 110))
+    Mr = Image.new('L', (BW, BH), 0); ImageDraw.Draw(Mr).ellipse([rx_ - BH * .34, ry_ - BH * .34, rx_ + BH * .34, ry_ + BH * .34], fill=255); Mr = Mr.filter(ImageFilter.GaussianBlur(BH * .10))
+    Rl = Rl.filter(ImageFilter.GaussianBlur(4 * S)); Rl.putalpha(ImageChops.multiply(Rl.split()[3], Mr)); cv.alpha_composite(Rl)
+    glow(cv, BXc, BYc, .24, col=(255, 214, 120) if not ALT else (255, 220, 150), a=215, soft=40); glow(cv, BXc, BYc, .12, col=(255, 248, 220), a=225, soft=30)   # золотое сияние — на синем небе ярче всего
+    obj = A.layer(); obj.alpha_composite(sv, (int(BW * BXc - sv.width / 2 - qx), int(BH * BYc - sv.height / 2 - qy)))
+    if ALT:
+        items = [dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=.66, bottom=1.10, h=1.0, dx=.04, dy=.03, minh=.88, rot=-3, ff=.5),
+                 dict(name='Барсик', im=barsik(), cx=.91, bottom=.88, h=.58, dx=.04, dy=.03, minh=.84, rot=-2, ff=.55),
+                 dict(name='Пик', im=spr('Пик', 'right_cheer_0_9'), cx=.10, bottom=.80, h=.30, dx=.04, dy=.04, minh=.85, rot=3)]
+        order = ['OBJ', 'Пик', 'Барсик', 'Рон']; rim = (255, 200, 170); rk = .6
+    else:
+        items = [dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.43, bottom=1.10, h=1.0, dx=.04, dy=.03, minh=.88, rot=3, ff=.5),
+                 dict(name='Барсик', im=barsik(flip=True), cx=.12, bottom=.86, h=.60, dx=.04, dy=.04, minh=.84, rot=2, ff=.55),
+                 dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.92, bottom=.82, h=.34, dx=.03, dy=.04, minh=.85, rot=-3)]   # третий — маленький справа под лопаткой, радуется (иначе там пустой снег)
+        order = ['OBJ', 'Топа', 'Барсик', 'Рон']; rim = (255, 220, 170); rk = .5
+    SPX = (BXc, BYc); snow = True
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
