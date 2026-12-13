@@ -2012,7 +2012,7 @@ ORDER_MIX = ["kzm_mama_toy", "kzm_ene_et", "kzm_papa_mashina", "kzm_apa_video", 
              "kzm_apa_kurtka", "kzm_mama_timlid"]
 MIX_HOUR_UTC = 14          # слот бота 14:00 UTC (19:00 Алматы) — смешанная переписка, пока ORDER_MIX не кончится
 UI = {"mark": "ОТБАСЫ ЧАТЫ  ·  ЖАЗЫСУЛАР"}   # 13.12: канал переименован в «Отбасы чаты»
-FIRST_COMMENT = "Сіздің үйде де солай ма? 😄 А у вас дома так же? Жазыңыз 👇"
+FIRST_COMMENT = ""   # 13.12: выключено — комментарии от бота YouTube не пропускает (Михаил: «не может комментарии писать боты»)
 
 
 def order2():
