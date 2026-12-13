@@ -17,7 +17,8 @@
   "en_wife_gym",
   "en_boss_beach",
   "en_report_card",
-  "en_first_date"
+  "en_first_date",
+  "en_teacher_homework"
  ],
  "history": [
   {
@@ -145,6 +146,13 @@
    "key": "en_first_date",
    "link": "https://youtube.com/shorts/qdbVa3U72U4",
    "at": "2026-12-13 04:25"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 2,
+   "key": "en_teacher_homework",
+   "link": "https://youtube.com/shorts/M_gwq3y7q5s",
+   "at": "2026-12-13 14:31"
   }
  ]
 }
