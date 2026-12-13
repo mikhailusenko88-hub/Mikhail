@@ -201,6 +201,31 @@ def main():
             bad.append(ln["i"])
     if bad:
         D.log("ВНИМАНИЕ: текст реплик не совпадает с переводом:", bad[:10])
+    # 13.12.2026: перевод от другой сборки той же серии (нумерация сдвинулась — 60d взяла perevod от 60c: с №41 у каждой реплики
+    # звучал текст следующей). Перевод ищется по русскому тексту; не нашёлся у реплики с чужим текстом — задание падает, а не озвучивает мимо.
+    import re as _re
+    _norm = lambda s: _re.sub(r"[^а-яё]", "", (s or "").lower().replace("+", "").replace("\u0301", ""))
+    _byt = {}
+    for _k, _v in (P.get("ru") or {}).items():
+        _byt.setdefault(_norm(_v), _k)
+    _T0, _moved, _lost = dict(T), [], []
+    for ln in L["lines"]:
+        if ln["vocal"] or not P.get("ru"):
+            continue
+        _i = str(ln["i"])
+        if _norm(P["ru"].get(_i)) == _norm(ln["text"]):
+            continue
+        _k = _byt.get(_norm(ln["text"]))
+        if _k is not None and _T0.get(_k):
+            T[_i] = _T0[_k]; _moved.append(f"{_i}←{_k}")
+        elif P["ru"].get(_i) is not None:
+            _lost.append(ln["i"])
+            T.pop(_i, None)
+    if _moved:
+        D.log(f"перевод сопоставлен по тексту, не по номеру: {len(_moved)} реплик ({', '.join(_moved[:8])}…)")
+    if _lost:
+        raise SystemExit(f"СТОП: у реплик {_lost[:12]} текст не совпадает с perevod/{ep}.json и перевода по тексту нет — "
+                         f"сделать perevod заново: perevod/src/mk_perevod.py <dub.zip этой сборки> tr<N>.py perevod/{ep}.json …")
 
     # образцы голосов героев — их же реплики из этой серии (самые длинные, всего ~12 с)
     refs, f0s = {}, {}
