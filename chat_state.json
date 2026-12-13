@@ -18,7 +18,8 @@
   "en_boss_beach",
   "en_report_card",
   "en_first_date",
-  "en_teacher_homework"
+  "en_teacher_homework",
+  "en_ugly_sweater"
  ],
  "history": [
   {
@@ -153,6 +154,13 @@
    "key": "en_teacher_homework",
    "link": "https://youtube.com/shorts/M_gwq3y7q5s",
    "at": "2026-12-13 14:31"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 3,
+   "key": "en_ugly_sweater",
+   "link": "https://youtube.com/shorts/Ja1q_gLPK3g",
+   "at": "2026-12-14 00:21"
   }
  ]
 }
