@@ -1,3 +1,10 @@
+# IndexNow — 2026-12-13 20:26 UTC, коммит ab2e40c
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (0) из 18 изменённых файлов; без изменений по сути (только ?v=): 0
+- отправлять нечего (изменились не страницы)
+
+---
+
 # IndexNow — 2026-12-13 20:17 UTC, коммит f040a37
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 1 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -434,32 +441,6 @@
   https://nashdekor.ru/p/3-15/
   https://nashdekor.ru/p/3-3/
   … и ещё 32
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-11-25 14:11 UTC, коммит ebfb511
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (115) из 132 изменённых файлов; без изменений по сути (только ?v=): 12
-  https://nashdekor.ru/catalog/karnizy/
-  https://nashdekor.ru/catalog/moldingi/
-  https://nashdekor.ru/catalog/paneli-pod-derevo/
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/catalog/ugolki/
-  https://nashdekor.ru/p/2-10/
-  https://nashdekor.ru/p/2-11/
-  https://nashdekor.ru/p/2-12/
-  https://nashdekor.ru/p/2-13/
-  https://nashdekor.ru/p/2-14/
-  https://nashdekor.ru/p/2-3/
-  https://nashdekor.ru/p/2-4/
-  … и ещё 100
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
