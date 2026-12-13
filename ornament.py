@@ -422,7 +422,7 @@ if SANTA:                                        # буквы: W борода, P
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
     _psk = {"W": A.get("pw", "ivory:dots;pearl:swirl;ivory:swirl;pearl:dots"), "P": A.get("pp", "skin:plain"), "F": A.get("pf", "pearl:dots"),
             "R": A.get("pr", "ruby:swirl;ruby:dots"), "O": A.get("po", "ivory:dots"),
-            "B": A.get("pb", "cocoa:dots;cocoa:swirl"), "T": A.get("pt", "tan:plain;tan:dots"), "E": A.get("pe", "tan:swirl")}   # олень: шерсть, мордочка, уши
+            "B": A.get("pb", "cocoa:dots;cocoa:swirl"), "T": A.get("pt", "tan:plain;tan:dots"), "E": A.get("pe", "cocoa:bands")}   # олень: шерсть, мордочка, уши
     SEQ_SKIN = [_psk[ch].split(";")[(j + k) % len(_psk[ch].split(";"))] for x, z, ch, j, k in SANTA_P]
     print("Санта: ряды", _rows, "лицо z", round(SANTA_FACE_Z, 3), "верх", round(max(p_[1] for p_ in SANTA_P), 3), "отпуск", SEQ_FR, flush=True)
 HANG = TREE or SNOW or SANTA                     # шар висит на месте (кинематический) до кадра отпуска, без стоянки
@@ -1003,24 +1003,27 @@ if SNOW or SANTA:                                # украшения без ф�
                                 "Emission Color": (1.0, 0.05, 0.03, 1), "Emission Strength": 0.0})
         ze, zt = ROWZ[int(A.get("eyerow", "4"))], ROWZ[-1]
         EX = float(A.get("eyex", "0.105"))
-        for sx in (-1, 1):
-            ball((sx * EX, YF - 0.016, ze + 0.01), 0.016, m_coal)
+        m_white = pmat("sclera", **{"Base Color": (0.95, 0.95, 0.95, 1), "Roughness": 0.25, "Coat Weight": 1.0, "Coat Roughness": 0.03})
+        for sx in (-1, 1):                       # мультяшный глаз: белок + зрачок (на шоколадных шарах чёрный уголёк не виден)
+            ball((sx * EX, YF - 0.024, ze + 0.012), 0.024, m_white)
+            ball((sx * (EX - 0.004), YF - 0.044, ze + 0.008), 0.0125, m_coal, 24)
         ball((0, YF - 0.034, ROWZ[0] - 0.005), 0.034, m_rn)
         em = m_rn.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
         lf = SEQ_FIMP[-1]
-        for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 3, float(A.get("nglow", "14"))), (lf + 9, 4.0), (lf + 16, 3.0)):
+        for f_, v_ in ((1, 0.4), (lf, 0.4), (lf + 3, float(A.get("nglow", "6"))), (lf + 9, 2.2), (lf + 16, 1.8)):
             em.default_value = v_
             em.keyframe_insert("default_value", frame=f_)
         YA = float(A.get("ya", "0.03"))             # рога чуть позади плоскости шаров: растут «из-за головы»
         for sx in (-1, 1):
-            P_ = lambda x, z: Vector((sx * x, YA, zt + z))
+            AS = float(A.get("ants", "0.8"))   # размер рогов
+            P_ = lambda x, z: Vector((sx * (0.06 + (x - 0.06) * AS), YA, zt + z * AS))
             stick(P_(0.09, 0.02), P_(0.19, 0.15), 0.013, m_gold)
             stick(P_(0.19, 0.15), P_(0.23, 0.29), 0.010, m_gold)
             stick(P_(0.15, 0.10), P_(0.09, 0.20), 0.007, m_gold)
             stick(P_(0.21, 0.22), P_(0.30, 0.26), 0.007, m_gold)
             stick(P_(0.23, 0.29), P_(0.20, 0.36), 0.006, m_gold)
             stick(P_(0.23, 0.29), P_(0.30, 0.34), 0.006, m_gold)
-            ball((sx * 0.09, YA, zt + 0.02), 0.013, m_gold, 20)
+            ball(tuple(P_(0.09, 0.02)), 0.013, m_gold, 20)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
