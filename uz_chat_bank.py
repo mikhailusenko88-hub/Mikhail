@@ -2989,12 +2989,12 @@ chat("uz_buvi_somsa", "Buvijon", "B", "buvi", "Buvijon: «Tandirda somsa yopdim!
 — Ладно, одну
 — Я приготовила 12. Все маленькие 😍
 """)
-chat("uz_xotin_norin", "Xotinim", "X", "xotin", "Xotinim: «Bizga ham norin olib kel» 😂 Yozishma · Переписка с женой", """
-< To'ydan qachon qaytasan?
+chat("uz_xotin_norin", "Xotinim", "X", "xotin", "Xotinim: «Bizga ham norin olib keling» 😂 Yozishma · Переписка с женой", """
+< To'ydan qachon qaytasiz?
 > Hozir, norin tortishdi
-< Bizga ham olib kel
+< Bizga ham olib keling
 > To'ydan norin olib ketish uyat-ku :sweat:
-< Unda o'zing ko'p ye, uyda kechki ovqat yo'q :smile:
+< Unda o'zingiz ko'proq yeng, uyda kechki ovqat yo'q :smile:
 > Allaqachon uch likopcha yedim :laugh:
 """, """
 — Когда вернёшься со свадьбы?
@@ -3008,7 +3008,7 @@ chat("uz_dada_kabob", "Dadam", "D", "dada", "Dadam: «Shanba kuni qozon kabob qi
 < Shanba kuni qozon kabob qilamiz
 > Zo'r! Kimlar keladi?
 < Amakilaring, tog'alaring, qo'shnilar
-> Qancha go'sht olding?
+> Qancha go'sht oldingiz?
 < 5 kilo
 > Dada, bu hammaga yetmaydi-ku :eyes:
 < Yetadi. Sen kartoshka arching :smile:
