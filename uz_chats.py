@@ -9,6 +9,7 @@ H58 (05.12.2026): первая переписка в слоте 3. H60 (06.12.20
 import json
 import re
 import subprocess
+import zlib
 import sys
 from pathlib import Path
 
@@ -20,6 +21,47 @@ UI = {"labels": {"call": "Javobsiz qoʻngʻiroq", "deleted": "Bu xabar oʻchiril
       "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing"}
 TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
+
+# 13.12.2026 (Михаил: «подготовь, чтобы потом проверку монетизации прошли»): названия, призыв в конце ролика и в описании —
+# по-разному от ролика к ролику (у большинства было одно и то же), чтобы канал не выглядел сделанным по одному шаблону.
+ASKS = [("Oʻzingizni tanidingizmi? Izohlarda yozing", "Узнали себя? Пишите в комментариях"),
+        ("Sizda ham shunday boʻlganmi? Izohlarda yozing", "У вас тоже так было? Пишите в комментариях"),
+        ("Kimni eslatdi? Izohlarda yozing", "Кого вам это напомнило? Пишите в комментариях"),
+        ("Oilangizda kim shunaqa? Izohlarda yozing", "Кто у вас в семье такой? Пишите в комментариях"),
+        ("Qaysi joyi koʻproq kuldirdi? Izohlarda yozing", "Какой момент рассмешил больше? Пишите в комментариях")]
+SUBS = ["Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день",
+        "Har kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь"]
+EMO2 = ["🤣", "😅", "😁", "🙈", "😆"]
+TITLE_RX = re.compile(r"^(?P<who>[^:«»]+): «(?P<q>[^»]+)»(?P<part> \d+-qism)? (?P<emo>\S+) Yozishma · (?P<ru>.+)$")
+
+
+def _h(key, salt):
+    return zlib.crc32((salt + key).encode())
+
+
+def ask_for(key):
+    """Призыв в конце ролика и в описании: (узб., рус.); в банке можно задать свой — ask=(…, …)."""
+    return tuple(CHATS[key].get("ask") or ASKS[_h(key, "ask") % len(ASKS)])
+
+
+def title_for(key):
+    """Название по одному из 5 видов (по ключу — у одного ролика всегда одно и то же)."""
+    t = CHATS[key]["title"]
+    m = TITLE_RX.match(t)
+    if not m or CHATS[key].get("title_fixed"):
+        return t
+    who, q, part, emo, ru = m["who"], m["q"], m["part"] or "", m["emo"], m["ru"]
+    e2 = EMO2[_h(key, "emo") % len(EMO2)]
+    grp = "guruh" in who.lower()
+    v = [f"{who}: «{q}»{part} {emo} Yozishma · {ru}",
+         f"«{q}»{part} — {who} {e2} {ru}",
+         f"{who}da: «{q}»{part} {e2}" if grp else f"{who} yozdi: «{q}»{part} {e2}",
+         f"«{q}»{part} {e2} · {who}" if grp else f"«{q}»{part} {e2} · {who} bilan yozishma",
+         f"{who}: «{q}»{part} {e2} {ru}"]
+    out = v[_h(key, "title") % len(v)]
+    return out if len(out) + 8 <= 100 else t
+
+
 
 OLD = {
     "uz_oyi": dict(
@@ -102,12 +144,12 @@ def meta(key):
         head = f"{c['who']} bilan yozishma 🙂"
     desc = ((c["pre"] + "\n\n") if c.get("pre") else "") + (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
-            "Oʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\n"
-            "Obuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n" + TAGS
+            f"{ask_for(key)[0]} 👇 · {ask_for(key)[1]} 👇\n"
+            f"{SUBS[_h(key, 'sub') % len(SUBS)]}\n\n" + TAGS
             + ((" " + c["hash"]) if c.get("hash") else ""))
     tags = ["yozishmalar", "yozishma", "kulgu", "hazil", "oila", "ozbekcha", "kulgili", "prikol", "переписка",
             "uzbekistan", "shorts"] + list(c.get("tags_x", []))
-    return {"title": (c["title"] + " #shorts")[:100], "description": desc, "tags": tags}
+    return {"title": (title_for(key) + " #shorts")[:100], "description": desc, "tags": tags}
 
 
 def ensure_quotes(dest="/tmp/quotes"):
@@ -135,7 +177,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
         k = ORDER.index(key) if key in ORDER else 0
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **UI)
+        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0]})
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
