@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 3: переписка №24 uz_kelin_maqtov https://youtube.com/shorts/XmwiLxqcEGw, за 30 с
+ВЫЛОЖЕНО 2026-12-13 слот 4: переписка №25 uz_buvi_video https://youtube.com/shorts/3OSy-A4lZyQ, за 67 с
 
 {
- "title": "Qaynonam 2 ta ovozli xabar yubordi ❤️ Yozishma · Свекровь и невестка #shorts",
- "description": "Qaynonam bilan yozishma 🙂\n\n— 🎤 Ovozli xabar 2:14\n— 🎤 Ovozli xabar 3:40\n— Oyijon, tushundim. Ertaga tuzni kamroq solaman 🙏\n— Men tuz haqida gapirmadim\n— Seni maqtadim, qizim ❤️\n— 😍\n\nПереписка (перевод):\n[голосовое 2:14]\n[голосовое 3:40]\n— Мама, поняла. Завтра положу меньше соли 🙏\n— Я не про соль говорила\n— Я тебя хвалила, доченька ❤️\n— 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Buvijon: «Ozib ketibsan» 😂 Yozishma · Переписка с бабушкой #shorts",
+ "description": "Buvijon bilan yozishma 🙂\n\n— Nabiram, videoqoʻngʻiroq qil\n— Qildim, buvijon\n— Seni koʻrmayapman, faqat shift koʻrinyapti\n— Telefonni teskari ushlab turibsiz 🙂\n— Ha, endi koʻrdim! Ozib ketibsan-ku 👀\n— Buvijon, men 5 kilo semirdim 😅\n— Baribir ozibsan. Kel, osh qildim 😍\n\nПереписка (перевод):\n— Внучек, позвони по видео\n— Позвонил, бабуль\n— Не вижу тебя, только потолок видно\n— Вы телефон вверх ногами держите 🙂\n— Да, теперь вижу! Похудел-то как 👀\n— Бабуль, я на 5 кило поправился 😅\n— Всё равно похудел. Приезжай, плов сделала 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-20:55:03 режим publish, событие workflow_dispatch
-20:55:03 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-20:55:11 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
-20:55:13   переписка uz_kelin_maqtov: 6 сообщений, ролик 16.2 с
-20:55:31 переписка uz_kelin_maqtov отрендерена за 20 с
-20:55:31 переписка №24: uz_kelin_maqtov (chat/uz_kelin_maqtov.mp4, 1.1 МБ)
-20:55:32 YouTube: https://youtube.com/shorts/XmwiLxqcEGw
-20:55:33 в плейлисте
-20:55:33 статус: public uploaded
+09:35:42 режим publish, событие workflow_dispatch
+09:35:42 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:11 комментарии: роликов просмотрено: 16, комментариев: 112
+09:36:12 комментариев новых: 52, просьб: 1
+09:36:15   переписка uz_buvi_video: 7 сообщений, ролик 23.5 с
+09:36:46 переписка uz_buvi_video отрендерена за 34 с
+09:36:46 переписка №25: uz_buvi_video (chat/uz_buvi_video.mp4, 3.3 МБ)
+09:36:47 YouTube: https://youtube.com/shorts/3OSy-A4lZyQ
+09:36:48 в плейлисте
+09:36:48 статус: public uploaded
