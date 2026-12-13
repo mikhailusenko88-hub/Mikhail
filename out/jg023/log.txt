@@ -1,0 +1,20 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/jg023/f_0023.jpg'
+Time: 06:03.52 (Saving: 00:00.34)
+
+кадр 23
+Saved: 'out/jg023/f_0024.jpg'
+Time: 06:00.87 (Saving: 00:00.23)
+
+кадр 24
+Saved: 'out/jg023/f_0025.jpg'
+Time: 06:03.69 (Saving: 00:00.23)
+
+кадр 25
+Saved: 'out/jg023/f_0026.jpg'
+Time: 06:03.93 (Saving: 00:00.23)
+
+кадр 26
+готово 4 кадров; расчёт до 26
+
+Blender quit
