@@ -15,7 +15,7 @@
  "dur": 514.47,
  "lines": 124,
  "done": 124,
- "clear_avg": 93.2,
+ "clear_avg": 93.0,
  "low": [
   11,
   16,
@@ -41,10 +41,8 @@
   120,
   145
  ],
- "over": [
-  145
- ],
- "minutes": 99.0,
+ "over": [],
+ "minutes": 98.8,
  "syl_ru": 4.7,
  "syl": 4.5,
  "len_ratio": 1.02,
@@ -2480,21 +2478,21 @@
    "name": "Пик",
    "t": 420.847,
    "ru": "Гре́ет! Как пёрышки у птички!",
-   "text": "Es wärmt! Wie Vogelfedern!",
+   "text": "Es wärmt! Wie die Federn vom Vogel!",
    "src": "mtl:de",
-   "heard": "Es wärmt wie Vogelfeddon.",
-   "clear": 75.0,
-   "extra": 1,
+   "heard": "Das war ja um die Federn vom Vogel.",
+   "clear": 57.1,
+   "extra": 4,
    "shift": 0.0,
-   "speed": 1.287,
-   "tempo": 1.45,
-   "over": 0.23,
-   "sec": 2.17,
+   "speed": 1.45,
+   "tempo": 1.16,
+   "over": 0.0,
+   "sec": 1.94,
    "window": 1.94,
    "ru_sec": 1.72,
    "syl_ru": 5.2,
-   "syl": 3.2,
-   "pick": "r49116882328"
+   "syl": 4.6,
+   "pick": "r49083809334"
   },
   {
    "i": 146,
@@ -3104,7 +3102,7 @@
   151
  ],
  "picks": {
-  "r49116882328": 40,
-  "r49083809334": 84
+  "r49116882328": 39,
+  "r49083809334": 85
  }
 }
