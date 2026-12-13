@@ -118,3 +118,4 @@
 | 2026-12-13 | 4 | chat №25 | uz_buvi_video | https://youtube.com/shorts/3OSy-A4lZyQ | public |
 | 2026-12-13 | 1 | chat №26 | uz_oyi_onlayn | https://youtube.com/shorts/qIC4Cn1bvSY | public |
 | 2026-12-13 | 2 | chat №27 | uz_guruh_xabar | https://youtube.com/shorts/nZ0m8a1GvEA | public |
+| 2026-12-13 | 3 | chat №28 | uz_xotin_choyxona | https://youtube.com/shorts/XLvZ_N7Lo64 | public |
