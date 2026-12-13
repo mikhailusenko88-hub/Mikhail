@@ -1,7 +1,8 @@
-# 2026-12-13 03:55 МСК — «мягкие ёлочные шары»: чистовой рендер по записи out/jz/anim.npz, 1080x1920
-jf001 py=jelly.py anim=out/jz/anim.npz range=1-30 res=1080x1920 samples=40
-jf031 py=jelly.py anim=out/jz/anim.npz range=31-60 res=1080x1920 samples=40
-jf061 py=jelly.py anim=out/jz/anim.npz range=61-90 res=1080x1920 samples=40
-jf091 py=jelly.py anim=out/jz/anim.npz range=91-120 res=1080x1920 samples=40
-jf121 py=jelly.py anim=out/jz/anim.npz range=121-150 res=1080x1920 samples=40
-jf151 py=jelly.py anim=out/jz/anim.npz range=151-180 res=1080x1920 samples=40
+# 2026-12-13 04:20 МСК — «мягкие ёлочные шары»: докадрировка (машины упёрлись в 120 мин)
+jg023 py=jelly.py anim=out/jz/anim.npz range=23-26 res=1080x1920 samples=40
+jg027 py=jelly.py anim=out/jz/anim.npz range=27-30 res=1080x1920 samples=40
+jg056 py=jelly.py anim=out/jz/anim.npz range=56-60 res=1080x1920 samples=40
+jg113 py=jelly.py anim=out/jz/anim.npz range=113-116 res=1080x1920 samples=40
+jg117 py=jelly.py anim=out/jz/anim.npz range=117-120 res=1080x1920 samples=40
+jg143 py=jelly.py anim=out/jz/anim.npz range=143-146 res=1080x1920 samples=40
+jg147 py=jelly.py anim=out/jz/anim.npz range=147-150 res=1080x1920 samples=40
