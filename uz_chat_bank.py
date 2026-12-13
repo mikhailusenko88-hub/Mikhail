@@ -448,7 +448,7 @@ chat("uz_dost_kafe", "Do'stim", "D", "dost", "Do'stim: «Men to'layman» 😂 Yo
 — Каждый раз так 😠
 — В следующий раз точно я плачу 🙂
 — Это ты тоже каждый раз говоришь 🤣
-""")
+""", hero="jasur")
 
 chat("uz_kelin_tort", "Qaynonam", "Q", "qaynona", "Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка", """
 > Oyijon, sizga tort pishirdim :cake:
@@ -466,7 +466,7 @@ chat("uz_kelin_tort", "Qaynonam", "Q", "qaynona", "Qaynonam: «Hammasini yedim»
 — В следующий раз сделаю лучше
 — Но я съела весь 🙂
 — Значит, получился отличный ❤️
-""")
+""", hero="madina")
 
 chat("uz_uka_komp", "Ukam", "U", "aka", "Ukam: «Uy vazifasi uchun» 😂 Yozishma · Переписка с братом", """
 < Aka, kompyuteringni olsam bo'ladimi?
@@ -484,7 +484,7 @@ chat("uz_uka_komp", "Ukam", "U", "aka", "Ukam: «Uy vazifasi uchun» 😂 Yozish
 — Физика
 — Что ты по физике на компьютере делать будешь? 🤔
 — В футбольной игре тоже есть физика 🙂
-""")
+""", hero="jasur")
 
 chat("uz_boshliq", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Ertaga dam olish kuni» 😂 Yozishma · Переписка с начальником", """
 < Ertaga dam olish kuni
@@ -498,7 +498,7 @@ chat("uz_boshliq", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Ertaga dam olish
 — Но в 9 утра все должны быть на работе
 — Это какой же выходной?
 — Активный отдых 🙂
-""")
+""", hero="jasur")
 
 chat("uz_xotin_dieta", "Xotinim", "X", "xotin", "Xotinim: «Bugundan dietadaman» 😂 Yozishma · Переписка с женой", """
 < Bugundan boshlab dietadaman
@@ -516,10 +516,10 @@ chat("uz_xotin_dieta", "Xotinim", "X", "xotin", "Xotinim: «Bugundan dietadaman�
 — Диета была утром 🙂
 — Взять 5 штук?
 — 6 😅
-""")
+""", hero="jasur")
 
 chat("uz_oyi_non", "Oyijon", "O", "oyi", "Oyijon: «Turdingmi?» ❤️ Yozishma · Переписка с мамой", """
-< Bolam, turdingmi?
+< Sardor, turdingmi?
 > Oyi, soat 6 :sweat:
 < Men 5 da turib non yopdim :smile:
 > Bugun dam olish kuni-ku
@@ -527,7 +527,7 @@ chat("uz_oyi_non", "Oyijon", "O", "oyi", "Oyijon: «Turdingmi?» ❤️ Yozishma
 < Kel, issiq non bilan choy ichamiz :heart:
 > Yo'ldaman :love:
 """, """
-— Сынок, встал?
+— Сардор, встал?
 — Мам, 6 утра 😅
 — Я в 5 встала и испекла лепёшки 🙂
 — Сегодня же выходной
@@ -552,7 +552,7 @@ chat("uz_sevgi_rashk", "Sevgilim", "S", "sevgi", "Sevgilim: «Kim bilan yozishya
 — Какое видео?
 — Про переписки 😅
 — Мне тоже скинь 🙂
-""")
+""", hero="sardor")
 
 
 # Михаил 08.12: «делайте, что приведёт лучше просмотры и реакции». Под «Tortni kim yedi?» (wfzNAMPRWmw) зрители
@@ -616,10 +616,10 @@ chat("uz_guruh_bayram", "Oila guruhi", "O", "guruh", "Oila guruhi: «Bayramni qa
 Папа: — Все приезжаете к нам 🙂
 Я: — Мам, в этом году всю работу сделаем мы
 Мама: — В прошлом году ты тоже так говорил. Посуду тоже я мыла 😅
-""")
+""", hero="sardor")
 
 chat("uz_oyi_moskva", "Oyijon", "O", "oyi", "Oyijon: «Paypog'ingni ikkita kiy» ❤️ Yozishma · Переписка с мамой", """
-< Bolam, u yerda sovuqmi?
+< Sardor, u yerda sovuqmi?
 > Minus 20, oyi
 < Kurtkangni kiy
 > Kiydim
@@ -629,7 +629,7 @@ chat("uz_oyi_moskva", "Oyijon", "O", "oyi", "Oyijon: «Paypog'ingni ikkita kiy»
 > Oyi, men 30 yoshdaman :sweat:
 < Onang uchun sen doim bolasan :heart:
 """, """
-— Сынок, у тебя там холодно?
+— Сардор, у тебя там холодно?
 — Минус 20, мам
 — Надень куртку
 — Надел
@@ -638,7 +638,7 @@ chat("uz_oyi_moskva", "Oyijon", "O", "oyi", "Oyijon: «Paypog'ingni ikkita kiy»
 — Носки надень двое
 — Мам, мне 30 лет 😅
 — Для мамы ты всегда ребёнок ❤️
-""")
+""", hero="sardor")
 
 chat("uz_xotin_parol", "Xotinim", "X", "xotin", "Xotinim: «Parol nima?» 😂 Yozishma · Переписка с женой", """
 < Telefoningizning paroli nima?
@@ -652,7 +652,7 @@ chat("uz_xotin_parol", "Xotinim", "X", "xotin", "Xotinim: «Parol nima?» 😂 Y
 — Не открывается 😠
 — …
 — Напомни, когда ты родилась? 😅
-""")
+""", hero="jasur")
 
 chat("uz_sevgi_sovga", "Sevgilim", "S", "sevgi", "Sevgilim: «Hech narsa kerak emas» 😂 Yozishma · Переписка с любимой", """
 > Bayramga senga nima sovg'a qilay?
@@ -675,7 +675,7 @@ chat("uz_sevgi_sovga", "Sevgilim", "S", "sevgi", "Sevgilim: «Hech narsa kerak e
 """, hero="sardor")
 
 chat("uz_qaynona_rang", "Qaynonam", "Q", "qaynona", "Qaynonam: «Oshxona qanday rangda bo'lsin?» 😂 Yozishma · Свекровь и невестка", """
-< Kelinjon, oshxonani ta'mirlaymiz
+< Madinajon, oshxonani ta'mirlaymiz
 > Zo'r, oyijon!
 < Qanaqa rang bo'lsin?
 > Men yashil xohlardim :love:
@@ -683,14 +683,14 @@ chat("uz_qaynona_rang", "Qaynonam", "Q", "qaynona", "Qaynonam: «Oshxona qanday 
 > Bu savol emasmidi? :sweat:
 < Maslahat edi :smile:
 """, """
-— Невестушка, будем ремонтировать кухню
+— Мадинаджон, будем ремонтировать кухню
 — Отлично, мама!
 — Какого цвета сделаем?
 — Я бы хотела зелёный 😍
 — Хорошо. Тогда будет синий 🙂
 — Это разве был не вопрос? 😅
 — Это был совет 🙂
-""")
+""", hero="madina")
 
 chat("uz_dada_pitsa", "Dadam", "D", "dada", "Dadam: «Bugun ovqatni men qilaman» 😂 Yozishma · Переписка с папой", """
 < Onang mehmonga ketdi. Bugun ovqatni men qilaman :smile:
@@ -710,7 +710,7 @@ chat("uz_dada_pitsa", "Dadam", "D", "dada", "Dadam: «Bugun ovqatni men qilaman�
 — Тут 3 разных мешка. Какой из них рис? 🤔
 — Пап, может, закажем пиццу? 😅
 — Да. Только маме не говори 🙂
-""")
+""", hero="sardor")
 
 chat("uz_dost_sartarosh", "Do'stim", "D", "dost", "Do'stim: «Ozgina olib tashla dedim» 😂 Yozishma · Переписка с другом", """
 < Sartaroshga borib, «ozgina olib tashla» dedim
@@ -726,7 +726,7 @@ chat("uz_dost_sartarosh", "Do'stim", "D", "dost", "Do'stim: «Ozgina olib tashla
 — Немного и осталось 🤣
 — До свадьбы 2 дня 😅
 — Наденешь тюбетейку 🙂
-""")
+""", hero="jasur")
 
 chat("uz_buvi_caps", "Buvijon", "B", "buvi", "Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой", """
 < NABIRAM, ASSALOMU ALAYKUM
@@ -742,7 +742,7 @@ chat("uz_buvi_caps", "Buvijon", "B", "buvi", "Buvijon: «NEGA BAQIRYAPSAN?» �
 — Тогда наденьте очки 🙂
 — НЕ МОГУ НАЙТИ ОЧКИ
 — Бабуль, очки у вас на голове 🤣
-""")
+""", hero="sardor")
 
 chat("uz_guruh_gul", "Oila guruhi", "O", "guruh", "Oila guruhi: «Qaysi gul chiroyli?» 😂 Yozishma · Семейный чат", """
 <Dadam> :photo:
@@ -763,7 +763,7 @@ chat("uz_guruh_gul", "Oila guruhi", "O", "guruh", "Oila guruhi: «Qaysi gul chir
 """)
 
 chat("uz_kelin_dasturxon", "Qaynonam", "Q", "qaynona", "Qaynonam: «Yana nima bor?» 😂 Yozishma · Свекровь и невестка", """
-< Kelinjon, mehmonlarga nima tayyorlading?
+< Madinajon, mehmonlarga nima tayyorlading?
 > Osh, somsa, manti, chuchvara, salat, tort
 < Yaxshi. Yana?
 > Yana?! :eyes:
@@ -771,14 +771,14 @@ chat("uz_kelin_dasturxon", "Qaynonam", "Q", "qaynona", "Qaynonam: «Yana nima bo
 > Oyijon, stolda joy qolmadi
 < Unda yana bitta stol qo'yamiz :smile:
 """, """
-— Невестушка, что приготовила для гостей?
+— Мадинаджон, что приготовила для гостей?
 — Плов, самсу, манты, чучвару, салат, торт
 — Хорошо. А ещё?
 — Ещё?! 👀
 — Дастархан должен быть полным, чтобы гостям не было неловко 🙂
 — Мама, на столе места не осталось
 — Тогда поставим ещё один стол 🙂
-""")
+""", hero="madina")
 
 chat("uz_oyi_dieta", "Oyijon", "O", "oyi", "Oyijon: «Soat 5:50 da osh tayyor» 😂 Yozishma · Переписка с мамой", """
 < Ozib ketibsan, bolam. Ovqat yeyapsanmi?
@@ -792,7 +792,7 @@ chat("uz_oyi_dieta", "Oyijon", "O", "oyi", "Oyijon: «Soat 5:50 da osh tayyor» 
 — Что?!
 — После 6 вечера не ем
 — Тогда плов будет готов в 5:50 🙂
-""")
+""", hero="sardor")
 
 chat("uz_aka_qarz", "Ukam", "U", "aka", "Ukam: «Aka, ozgina qarz berib turing» 😂 Yozishma · Переписка с братом", """
 < Aka, 100 ming qarz berib turing
@@ -808,7 +808,7 @@ chat("uz_aka_qarz", "Ukam", "U", "aka", "Ukam: «Aka, ozgina qarz berib turing»
 — В прошлом месяце ты то же самое говорил
 — Так я на ней жениться хочу 🙂
 — Значит, на свадьбу тоже я деньги дам 😅
-""")
+""", hero="jasur")
 
 chat("uz_xotin_dostlar", "Xotinim", "X", "xotin", "Xotinim: «Mehmonlar keladi, uyni yig'ishtiring» 😂 Yozishma · Переписка с женой", """
 < 1 soatdan keyin mehmonlar keladi
@@ -824,7 +824,7 @@ chat("uz_xotin_dostlar", "Xotinim", "X", "xotin", "Xotinim: «Mehmonlar keladi, 
 — А гости кто?
 — Твои друзья 🙂
 — Тогда пусть не приходят 😅
-""")
+""", hero="jasur")
 
 chat("uz_boshliq_kech", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Bitta kichik iltimos» 😂 Yozishma · Переписка с начальником", """
 < Uxlamadingmi?
@@ -844,7 +844,7 @@ chat("uz_boshliq_kech", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Bitta kichi
 — Сколько страниц?
 — 50 страниц 🙂
 — Теперь вообще не усну 😅
-""")
+""", hero="jasur")
 
 chat("uz_qoshni_parma", "Qo'shni aka", "Q", "qoshni", "Qo'shni: «Ertaga ozgina shovqin bo'ladi» 😂 Yozishma · Переписка с соседом", """
 < Assalomu alaykum. Ertaga ozgina shovqin bo'ladi
@@ -876,7 +876,7 @@ chat("uz_dada_futbol", "Dadam", "D", "dada", "Dadam: «Bugun futbol, erta kel» 
 — Пап, я болею за «Бунёдкор»
 — Тогда телевизора нет 🙂
 — С этой минуты болею за «Пахтакор» 😅
-""")
+""", hero="sardor")
 
 chat("uz_sevgi_tanla", "Sevgilim", "S", "sevgi", "Sevgilim: «Sen tanla» 😂 Yozishma · Переписка с любимой", """
 < Qayerda ovqatlanamiz?
@@ -898,7 +898,7 @@ chat("uz_sevgi_tanla", "Sevgilim", "S", "sevgi", "Sevgilim: «Sen tanla» 😂 Y
 — Нет
 — Тогда выбирай ты 😅
 — Я же сказала: выбирай ты! 😠
-""")
+""", hero="sardor")
 
 chat("uz_xotin_vazifa", "Xotinim", "X", "xotin", "Xotinim: «Bolalarga uy vazifasini qilib bering» 😂 Yozishma · Переписка с женой", """
 < O'g'lingizning uy vazifasini qilib bering
@@ -914,7 +914,7 @@ chat("uz_xotin_vazifa", "Xotinim", "X", "xotin", "Xotinim: «Bolalarga uy vazifa
 — Легко 🙂
 — Учительница написала: оба ответа неверные 👀
 — Я 5 класс закончил 20 лет назад 😅
-""")
+""", hero="jasur")
 
 chat("uz_guruh_ustoz", "Ota-onalar guruhi", "O", "guruh", "Ota-onalar guruhi: «Uy vazifasi — oila daraxti» 😂 Yozishma · Родительский чат", """
 <Ustoz> Hurmatli ota-onalar! Bugun bolalarga uy vazifasi berdim
@@ -950,10 +950,10 @@ chat("uz_dost_mashina", "Do'stim", "D", "dost", "Do'stim: «Mashinangni bir kung
 — Сватовство прошло отлично!
 — Девушка согласилась?
 — Девушка выходит за меня. А её отец просит твою машину 😅
-""")
+""", hero="jasur")
 
 chat("uz_buvi_telegram", "Buvijon", "B", "buvi", "Buvijon: «Men Telegramga kirdim!» 😂 Yozishma · Переписка с бабушкой", """
-< Nabiram, men Telegramga kirdim! :smile:
+< Sardorjon, men Telegramga kirdim! :smile:
 > Zo'r, buvijon!
 < Hamma qarindoshlarga yozib chiqdim
 > Nima deb?
@@ -961,14 +961,14 @@ chat("uz_buvi_telegram", "Buvijon", "B", "buvi", "Buvijon: «Men Telegramga kird
 > Buvi! :eyes:
 < Allaqachon 3 ta javob keldi :love:
 """, """
-— Внучек, я зашла в Телеграм! 🙂
+— Сардорджон, я зашла в Телеграм! 🙂
 — Здорово, бабуль!
 — Написала всем родственникам
 — Что написала?
 — «Внук ещё не женат, ищем невесту»
 — Бабуль! 👀
 — Уже пришло 3 ответа 😍
-""")
+""", hero="sardor")
 
 chat("uz_taksi_chorsu", "Taksi", "T", "taksi", "Taksi: «Boshqa yo'ldan boraymi?» 😂 Yozishma · Переписка с таксистом", """
 < Yo'l tirband. Boshqa yo'ldan boraymi?
@@ -1014,7 +1014,7 @@ chat("uz_xotin_qozon", "Xotinim", "X", "xotin", "Xotinim: «Bu sovg'ami?!» 😂
 — Казан?! 😠
 — Ты же любишь готовить плов 😍
 — Ладно. Теперь плов готовишь ты 😠
-""")
+""", hero="jasur")
 
 chat("uz_guruh_ovoz", "Oila guruhi", "O", "guruh", "Oila guruhi: «7 daqiqalik ovozli xabar» 😂 Yozishma · Семейный чат", """
 <Oyim> [voice 7:12]
@@ -1046,17 +1046,17 @@ chat("uz_dost_toylar", "Do'stim", "D", "dost", "Do'stim: «Shanba kuni 3 ta to'y
 — Да. На первой плов, на второй шашлык, на третьей торт 😍
 — Ты не на свадьбу идёшь, а на еду 🤣
 — Женихов тоже поздравлю 🙂
-""")
+""", hero="jasur")
 
 chat("uz_kelin_erta", "Qaynonam", "Q", "qaynona", "Qaynonam: «Soat necha bo'ldi, kelin?» 😂 Yozishma · Свекровь и невестка", """
-< Kelin, soat necha bo'ldi?
+< Madinajon, soat necha bo'ldi?
 > 7 bo'ldi, oyijon
 < Men 5 da turib hovlini supurdim
 > Men ham turganman :smile:
 < Unda nega nonushta yo'q?
 > Hozir, 5 daqiqada :sweat:
 """, """
-— Невестушка, который час?
+— Мадинаджон, который час?
 — 7, мама
 — Я в 5 встала и подмела двор
 — Я тоже уже встала 🙂
@@ -1080,7 +1080,7 @@ chat("uz_oyi_instagram", "Oyijon", "O", "oyi", "Oyijon: «Instagramdagi qiz kim?
 — Её тоже позови в гости 🙂
 — Мам, она замужем 😅
 — Тогда, может, у неё есть подружка? 🙂
-""")
+""", hero="madina")
 
 chat("uz_dada_ish", "Dadam", "D", "dada", "Dadam: «Yaxshi» ❤️ Yozishma · Переписка с папой", """
 > Dada, meni ishga olishdi!
@@ -1100,7 +1100,7 @@ chat("uz_dada_ish", "Dadam", "D", "dada", "Dadam: «Yaxshi» ❤️ Yozishma · 
 — Хорошо
 — …
 — Сегодня вечером позвал всех родственников на плов ❤️
-""")
+""", hero="sardor")
 
 chat("uz_guruh_kalit", "Oila guruhi", "O", "guruh", "Oila guruhi: «Mashina kalitini kim oldi?» 😂 Yozishma · Семейный чат", """
 <Dadam> Mashina kalitini kim oldi?
@@ -1120,7 +1120,7 @@ chat("uz_guruh_kalit", "Oila guruhi", "O", "guruh", "Oila guruhi: «Mashina kali
 Младший: — Во дворе. Немножко задел ворота
 Младший: — Мам, папе не говорите
 Папа: — Я тоже в этом чате 😠
-""")
+""", hero="sardor")
 
 ORDER += [
     # 17.12
@@ -1186,20 +1186,20 @@ chat("uz_dost_yoldaman", "Do'stim", "D", "dost", "Do'stim: «Yo'ldaman» 😂 Yo
 """, jumps={6: 30})
 
 chat("uz_kelin_belgi", "Qaynonam", "Q", "qaynona", "Qaynonam: «Nega meni belgilamading?» 😂 Yozishma · Свекровь и невестка", """
-< Kelinjon, Instagramdagi rasmingni ko'rdim
+< Madinajon, Instagramdagi rasmingni ko'rdim
 > Yoqdimi, oyijon? :love:
 < Yoqdi
 < Lekin nega meni belgilamading?
 > Siz rasmda yo'q edingiz-ku :sweat:
 < Shuning uchun ham :angry:
 """, """
-— Невестушка, видела твою фотку в Инстаграме
+— Мадинаджон, видела твою фотку в Инстаграме
 — Понравилась, мама? 😍
 — Понравилась
 — Но почему ты меня не отметила?
 — Так вас же нет на фото 😅
 — Вот именно 😠
-""")
+""", hero="jasur")
 
 chat("uz_xotin_ok", "Xotinim", "X", "xotin", "Xotinim: «Ok?!» 😂 Yozishma · Переписка с женой", """
 < Sizni sevaman :heart:
@@ -1217,7 +1217,7 @@ chat("uz_xotin_ok", "Xotinim", "X", "xotin", "Xotinim: «Ok?!» 😂 Yozishma ·
 — Поздно
 — Принести цветы?
 — Цветы и торт 🎂
-""")
+""", hero="madina")
 
 chat("uz_uka_ps", "Ukam", "U", "aka", "Ukam: «Yangi yilga PlayStation» 😂 Yozishma · Переписка с братом", """
 < Aka, Yangi yilga menga PlayStation olib berasizmi?
@@ -1231,7 +1231,7 @@ chat("uz_uka_ps", "Ukam", "U", "aka", "Ukam: «Yangi yilga PlayStation» 😂 Yo
 — …
 — После Нового года станут хорошими 🙂
 — Тогда и PlayStation после Нового года 🙂
-""")
+""", hero="jasur")
 
 chat("uz_qoshni_stul", "Qo'shni opa", "Q", "qoshni", "Qo'shni: «Ozgina stul kerak edi» 😂 Yozishma · Переписка с соседкой", """
 < Qo'shnijon, to'yga 20 ta stul kerak edi
@@ -1249,7 +1249,7 @@ chat("uz_qoshni_stul", "Qo'shni opa", "Q", "qoshni", "Qo'shni: «Ozgina stul ker
 — И сами приходите
 — В гости? 😍
 — Нет, работать 🙂
-""")
+""", hero="jasur")
 
 chat("uz_dada_archa", "Dadam", "D", "dada", "Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой", """
 < Yangi yilga archa oldim :smile:
@@ -1261,7 +1261,7 @@ chat("uz_dada_archa", "Dadam", "D", "dada", "Dadam: «Archa oldim» 😂 Yozishm
 — 📷
 — Пап, она же совсем маленькая 👀
 — Зато цена была большая 😅
-""")
+""", hero="sardor")
 
 chat("uz_oyi_bilet", "Oyijon", "O", "oyi", "Oyijon: «Yangi yilga kelasanmi?» ❤️ Yozishma · Переписка с мамой", """
 < Yangi yilga kelasanmi, bolam?
@@ -1293,7 +1293,7 @@ chat("uz_qaynona_3kun", "Qaynonam", "Q", "qaynona", "Qaynonam: «Qaysi kuni kela
 — И 2-го тоже 🙂
 — Мама, это же 3 дня 👀
 — Вы же издалека, устанете 🙂
-""")
+""", hero="jasur")
 
 chat("uz_xotin_olivye", "Xotinim", "X", "xotin", "Xotinim: «5 kilo kartoshka oling» 😂 Yozishma · Переписка с женой", """
 < Olivye uchun 5 kilo kartoshka oling
@@ -1309,21 +1309,21 @@ chat("uz_xotin_olivye", "Xotinim", "X", "xotin", "Xotinim: «5 kilo kartoshka ol
 — Сколько гостей?
 — Твои родственники 🙂
 — Тогда возьму 10 кило 😅
-""")
+""", hero="jasur")
 
 chat("uz_buvi_tabrik", "Buvijon", "B", "buvi", "Buvijon: «Yangi yil bilan!» ❤️ Yozishma · Переписка с бабушкой", """
-< Nabiram, Yangi yil bilan! :tree:
+< Sardorjon, Yangi yil bilan! :tree:
 > Buvijon, bugun 30-dekabr-ku :smile:
 < Bilaman
 < Ertaga internet ishlamay qolsa-chi?
 < Birinchi bo'lib men tabriklashim kerak :heart:
 """, """
-— Внучек, с Новым годом! 🌲
+— Сардорджон, с Новым годом! 🌲
 — Бабуль, сегодня же 30 декабря 🙂
 — Знаю
 — А вдруг завтра интернет не будет работать?
 — Я должна поздравить первой ❤️
-""")
+""", hero="sardor")
 
 chat("uz_guruh_menyu", "Oila guruhi", "O", "guruh", "Oila guruhi: «Yangi yilda nima pishiramiz?» 😂 Yozishma · Семейный чат", """
 <Oyim> Yangi yilda nima pishiramiz?
@@ -1355,7 +1355,7 @@ chat("uz_boshliq_sovga", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Hammaga so
 — Всем есть подарок 🙂
 — Какой подарок? 😍
 — 2 января выходите на работу 🙂
-""")
+""", hero="jasur")
 
 chat("uz_guruh_31", "Oila guruhi", "O", "guruh", "Oila guruhi: «Soat 12 da hamma uyda bo'lsin» 😂 Yozishma · Семейный чат", """
 <Oyim> Soat 12 da hamma uyda bo'lsin!
@@ -1389,7 +1389,7 @@ chat("uz_dost_kompaniya", "Do'stim", "D", "dost", "Do'stim: «Katta kompaniya bo
 — Сколько человек?
 — Пока трое
 — Придёшь ты — будет четверо 🙂
-""")
+""", hero="jasur")
 
 chat("uz_dada_salyut", "Dadam", "D", "dada", "Dadam: «Ozgina salyut oldim» 😂 Yozishma · Переписка с папой", """
 < Yangi yilga ozgina salyut oldim :smile:
@@ -1403,7 +1403,7 @@ chat("uz_dada_salyut", "Dadam", "D", "dada", "Dadam: «Ozgina salyut oldim» �
 — 📷
 — Пап, это же целый магазин 👀
 — Пусть и соседи посмотрят 🙂
-""")
+""", hero="sardor")
 
 chat("uz_sevgi_tilak", "Sevgilim", "S", "sevgi", "Sevgilim: «Qanday tilak qilding?» 😂 Yozishma · Переписка с любимой", """
 < Yangi yilda qanday tilak qilding?
@@ -1417,7 +1417,7 @@ chat("uz_sevgi_tilak", "Sevgilim", "S", "sevgi", "Sevgilim: «Qanday tilak qildi
 — Правда? ❤️
 — Да
 — И новый телефон 😅
-""")
+""", hero="sardor")
 
 chat("uz_guruh_rasm", "Oila guruhi", "O", "guruh", "Oila guruhi: «Rasm chiroyli chiqibdi» 😂 Yozishma · Семейный чат", """
 <Oyim> :photo:
@@ -1436,18 +1436,18 @@ chat("uz_guruh_rasm", "Oila guruhi", "O", "guruh", "Oila guruhi: «Rasm chiroyli
 """)
 
 chat("uz_oyi_qoldi", "Oyijon", "O", "oyi", "Oyijon: «Ovqat qoldi, olib ket» 😂 Yozishma · Переписка с мамой", """
-< Bolam, Yangi yildan osh qoldi. Kelib olib ket
+< Sardor, Yangi yildan osh qoldi. Kelib olib ket
 > Oyi, 3 kundan beri osh yeyapman :sweat:
 < Somsa, manti, salat ham bor :heart:
 > Sizda doim ovqat ortib qoladi
 < Chunki men doim ko'p qilaman :smile:
 """, """
-— Сынок, с Нового года остался плов. Приезжай, забери
+— Сардор, с Нового года остался плов. Приезжай, забери
 — Мам, я уже 3 дня ем плов 😅
 — Ещё самса, манты и салат есть ❤️
 — У вас всегда еда остаётся
 — Потому что я всегда готовлю много 🙂
-""")
+""", hero="sardor")
 
 chat("uz_taksi_2", "Taksi", "T", "taksi", "Taksi: «2 daqiqada yetib boraman» 😂 Yozishma · Переписка с таксистом", """
 < 2 daqiqada yetib boraman
@@ -1485,7 +1485,7 @@ chat("uz_xotin_idish", "Xotinim", "X", "xotin", "Xotinim: «Bugun idishni kim yu
 — Это нечестно 😅
 — Тогда завтра готовишь ты 🙂
 — Посуду помыл 👌
-""")
+""", hero="jasur")
 
 chat("uz_kuyov_osh", "Qaynonam", "Q", "qaynona", "Qaynonam: «Osh sizga, kuyov bola» 😂 Yozishma · Зять и тёща", """
 < Kuyov bola, shanba kuni mehmonlar keladi. Osh sizga :smile:
@@ -1499,7 +1499,7 @@ chat("uz_kuyov_osh", "Qaynonam", "Q", "qaynona", "Qaynonam: «Osh sizga, kuyov b
 — Немного. 50 человек
 — 50?! 👀
 — Казан большой, и ты парень большой 🙂
-""")
+""", hero="jasur")
 
 chat("uz_buvi_retsept", "Buvijon", "B", "buvi", "Buvijon: «Oshning retsepti» ❤️ Yozishma · Переписка с бабушкой", """
 > Buvijon, oshning retseptini yozib bering
@@ -1519,7 +1519,7 @@ chat("uz_buvi_retsept", "Buvijon", "B", "buvi", "Buvijon: «Oshning retsepti» �
 — На сердце ❤️
 — Бабуль, это не рецепт 😅
 — Плов делают не по рецепту, а с любовью 🙂
-""")
+""", hero="sardor")
 
 chat("uz_oyi_soat11", "Oyijon", "O", "oyi", "Oyijon: «Soat 11 bo'ldi!» 😂 Yozishma · Переписка с мамой", """
 < Qayerdasan?
@@ -1551,7 +1551,7 @@ chat("uz_dost_variant", "Do'stim", "D", "dost", "Do'stim: «Javoblarni yubor» �
 — А у тебя был вариант А? 👀
 — Да
 — А у меня вариант Б 😅
-""")
+""", hero="sardor")
 
 chat("uz_xotin_kuyov", "Xotinim", "X", "xotin", "Xotinim: «Oyim sizni maqtadilar» 😂 Yozishma · Переписка с женой", """
 < Oyim aytdilar: siz yaxshi kuyov ekansiz :smile:
@@ -1565,21 +1565,21 @@ chat("uz_xotin_kuyov", "Xotinim", "X", "xotin", "Xotinim: «Oyim sizni maqtadila
 — Да
 — Поэтому в субботу поедешь к ним помогать 🙂
 — Так и знал 😅
-""")
+""", hero="sardor")
 
 chat("uz_buvi_internet", "Buvijon", "B", "buvi", "Buvijon: «Internet qachon keladi?» 😂 Yozishma · Переписка с бабушкой", """
-< Nabiram, internetga pul to'ladim
+< Sardorjon, internetga pul to'ladim
 > Barakalla, buvijon :smile:
 < Endi internet uyga qachon keladi?
 > Allaqachon keldi
 < Eshikni ochib qo'yibman, hech kim kelmadi-ku :think:
 """, """
-— Внучек, я заплатила за интернет
+— Сардорджон, я заплатила за интернет
 — Молодец, бабуль 🙂
 — А когда интернет придёт домой?
 — Он уже пришёл
 — Я дверь открыла — никто не приходил 🤔
-""")
+""", hero="jasur")
 
 chat("uz_xotin_mashina", "Xotinim", "X", "xotin", "Xotinim: «Ustun o'zi keldi» 😂 Yozishma · Переписка с женой", """
 > Mashinani kim tirnadi?
@@ -1599,7 +1599,7 @@ chat("uz_xotin_mashina", "Xotinim", "X", "xotin", "Xotinim: «Ustun o'zi keldi»
 — Тогда не знаю 🙂
 — Вчера машину водила ты
 — Столб сам подъехал 😅
-""")
+""", hero="sardor")
 
 chat("uz_oyi_sovchi", "Oyijon", "O", "oyi", "Oyijon: «Shanba kuni sovchilar keladi» 😂 Yozishma · Переписка с мамой", """
 < Qizim, shanba kuni sovchilar keladi
@@ -1617,7 +1617,7 @@ chat("uz_oyi_sovchi", "Oyijon", "O", "oyi", "Oyijon: «Shanba kuni sovchilar kel
 — Закончишь. Жених тоже образованный
 — Где он учился?
 — Не знаю. Но на фото он в очках 🙂
-""")
+""", hero="jasur")
 
 chat("uz_sevgi_oylash", "Sevgilim", "S", "sevgi", "Sevgilim: «Nega 3 soat javob bermading?» 😂 Yozishma · Переписка с любимой", """
 < Nima qilyapsan?
@@ -1693,7 +1693,7 @@ chat("uz_oyi_ovozli", "Oyijon", "O", "oyi", "Oyijon: 3 ta ovozli xabar 😂 Yozi
 [голосовое 0:03]
 — А это что было?
 — Спросила, поел ли ты 🙂
-""")
+""", hero="sardor")
 
 chat("uz_xotin_restoran", "Xotinim", "X", "xotin", "Xotinim: «Karta sizdami?» 😂 Yozishma · Переписка с женой", """
 < Restoranda yaxshi o'tirdingizmi? :smile:
@@ -1713,7 +1713,7 @@ chat("uz_xotin_restoran", "Xotinim", "X", "xotin", "Xotinim: «Karta sizdami?» 
 — Теперь до конца месяца хлеб и чай 😠
 — Зарплата через 5 дней 😅
 — Эти 5 дней ужин готовите вы 🙂
-""")
+""", hero="jasur")
 
 chat("uz_dada_kundalik", "Dadam", "D", "dada", "Dadam kundalikni ko'rib qoldi 😂 Yozishma · Папа и дневник", """
 < [photo:uz_kundalik_2]
@@ -1769,7 +1769,7 @@ chat("uz_kelin_qongiroq", "Qaynonam", "Q", "qaynona", "Qaynonam 3 marta qo'ng'ir
 — Всё в порядке? Я испугалась 👀
 — Да, всё хорошо. Что случилось?
 — Хотела спросить, как правильно томить плов 🙂
-""")
+""", hero="madina")
 
 chat("uz_dost_ochirdi", "Do'stim", "D", "dost", "Do'stim xabarni o'chirib yubordi 😂 Yozishma · Переписка с другом", """
 < Do'stim, senga muhim gap bor
@@ -1785,7 +1785,7 @@ chat("uz_dost_ochirdi", "Do'stim", "D", "dost", "Do'stim xabarni o'chirib yubord
 — Ничего, ошибся
 — В уведомлении было видно: «100 тысяч в долг…» 👀
 — Тогда… 200 тысяч сможешь дать? 😅
-""")
+""", hero="jasur")
 
 chat("uz_guruh_bobo_ovoz", "Oila guruhi", "G", "guruh", "Oila guruhi: bobomning ovozli xabari 😂 Yozishma · Семейный чат", """
 <Bobom> [voice 0:01]
@@ -1947,7 +1947,7 @@ chat("uz_boshliq_shanba", "Boshlig'im", "B", "boshliq", "Boshlig'im: «Ertaga sh
 — Да, близнецы 😅
 — У вас же одна дочь 👀
 — …Во сколько приходить?
-""")
+""", hero="jasur")
 
 chat("uz_guruh_qor", "Oila guruhi", "G", "guruh", "Oila guruhi: «Qorni kim kuraydi?» 😂 Yozishma · Семейный чат", """
 <Dadam> Hovlida qor ko'p. Kim kuraydi?
@@ -1983,10 +1983,10 @@ chat("uz_xotin_ochirdi", "Xotinim", "X", "xotin", "Xotinim xabarni o'chirdi 😂
 — В уведомлении было видно: «Мама на месяц…» 👀
 — Тогда… вы рады? 😍
 — Очень 😅
-""")
+""", hero="jasur")
 
 chat("uz_oyi_telefon", "Oyijon", "O", "oyi", "Oyijon yangi telefon oldi 😂 Yozishma · Переписка с мамой", """
-< Bolam, yangi telefon oldim :smile:
+< Sardor, yangi telefon oldim :smile:
 < [voice 0:58]
 > Nima dedingiz?
 < Hech narsa, tugmani bilmay bosib yubordim
@@ -1994,14 +1994,14 @@ chat("uz_oyi_telefon", "Oyijon", "O", "oyi", "Oyijon yangi telefon oldi 😂 Yoz
 < Yana bosib yubordim :sweat:
 > Oyi, men kelib o'rgataman :pray:
 """, """
-— Сынок, купила новый телефон 🙂
+— Сардор, купила новый телефон 🙂
 [голосовое 0:58]
 — Что вы сказали?
 — Ничего, случайно нажала кнопку
 [голосовое 1:24]
 — Опять нажала 😅
 — Мам, я приеду и научу 🙏
-""")
+""", hero="sardor")
 
 chat("uz_kuyov_mashina", "Qaynonam", "Q", "qaynona", "Qaynonam: «Mashinangiz bo'shmi?» 😂 Yozishma · Зять и тёща", """
 < Kuyov bola, mashinangiz bo'shmi? :pray:
@@ -2019,7 +2019,7 @@ chat("uz_kuyov_mashina", "Qaynonam", "Q", "qaynona", "Qaynonam: «Mashinangiz bo
 — Сейчас. Соседки тоже поедут
 — Сколько соседок?
 — Четыре. И их сумки 🙂
-""")
+""", hero="jasur")
 
 chat("uz_buvi_stiker", "Buvijon", "B", "buvi", "Buvijon stiker yuborishni o'rgandi 😂 Yozishma · Переписка с бабушкой", """
 < [sticker:love]
@@ -2039,7 +2039,7 @@ chat("uz_buvi_stiker", "Buvijon", "B", "buvi", "Buvijon stiker yuborishni o'rgan
 — Внучка научила. Красиво, да? 🙂
 — Очень красиво 😍
 [стикер 🎂]
-""")
+""", hero="sardor")
 
 chat("uz_dost_kino", "Do'stim", "D", "dost", "Do'stim: «Kinoga ikkita bilet oldim» 😂 Yozishma · Переписка с другом", """
 < Do'stim, kinoga ikkita bilet oldim :smile:
@@ -2057,7 +2057,7 @@ chat("uz_dost_kino", "Do'stim", "D", "dost", "Do'stim: «Kinoga ikkita bilet old
 — Сегодня в 20:00. С тебя 120 тысяч за билет 🙂
 — …Разве это не подарок? 👀
 — Подарок — моя компания 🤣
-""")
+""", hero="jasur")
 
 chat("uz_singil_akajon", "Singlim", "S", "opa", "Singlim: «Akajon» 😂 Yozishma · Переписка с сестрой", """
 < Akajon :love:
@@ -2089,7 +2089,7 @@ chat("uz_xotin_ovoz", "Xotinim", "X", "xotin", "Xotinim: «Ovozli yubormang!» �
 — 😠
 — Пишу: хлеб купить?
 — Да. Вы это 12 секунд говорили? 🙂
-""")
+""", hero="jasur")
 
 chat("uz_dada_ochirdi", "Dadam", "D", "dada", "Dadam 3 ta xabarni o'chirdi 😂 Yozishma · Переписка с папой", """
 < [deleted]
@@ -2111,7 +2111,7 @@ chat("uz_dada_ochirdi", "Dadam", "D", "dada", "Dadam 3 ta xabarni o'chirdi 😂 
 — Немного стукнул машину 😅
 — Мама сейчас рядом со мной 👀
 [сообщение удалено]
-""")
+""", hero="jasur")
 
 chat("uz_kelin_mastava", "Qaynonam", "Q", "kelin", "Qaynonamdan retsept so'radim 😂 Yozishma · Свекровь и невестка", """
 > Oyijon, mastavani qanday qilasiz? :pray:
@@ -2127,7 +2127,7 @@ chat("uz_kelin_mastava", "Qaynonam", "Q", "kelin", "Qaynonamdan retsept so'radim
 — Коротко: сама приеду и приготовлю 🙂
 — Когда?
 — Уже выехала 😍
-""")
+""", hero="madina")
 
 chat("uz_guruh_dada_sovga", "Oila guruhi", "G", "guruh", "Oila guruhi: dadamga sovg'a 😂 Yozishma · Семейный чат", """
 <Oyim> Ertaga dadangizning tug'ilgan kuni. Nima sovg'a qilamiz?
@@ -2164,18 +2164,18 @@ chat("uz_taksi_darvoza", "Taksi", "T", "taksi", "Taksi: «Darvozangiz oldidaman�
 """)
 
 chat("uz_buvi_zanjir", "Buvijon", "B", "buvi", "Buvijon: «Bu xabarni 10 kishiga yubor» 😂 Yozishma · Переписка с бабушкой", """
-< Bolam, bu xabarni 10 kishiga yubor, bo'lmasa omad ketadi :eyes:
+< Sardorjon, bu xabarni 10 kishiga yubor, bo'lmasa omad ketadi :eyes:
 > Buvijon, bu yolg'on xabar :smile:
 < Men yubordim. 10 kishiga
 > Kimlarga?
 < Senga. 10 marta :love:
 """, """
-— Внучек, отправь это сообщение 10 людям, иначе уйдёт удача 👀
+— Сардорджон, отправь это сообщение 10 людям, иначе уйдёт удача 👀
 — Бабушка, это неправда 🙂
 — Я уже отправила. 10 людям
 — Кому?
 — Тебе. 10 раз 😍
-""")
+""", hero="sardor")
 
 chat("uz_xotin_layk", "Xotinim", "X", "xotin", "Xotinim: «Kimga layk bosdingiz?» 😂 Yozishma · Переписка с женой", """
 < Kimning rasmiga layk bosdingiz? :angry:
@@ -2193,7 +2193,7 @@ chat("uz_xotin_layk", "Xotinim", "X", "xotin", "Xotinim: «Kimga layk bosdingiz?
 — Знаю. А моё почему не лайкнули? 😠
 — Сейчас лайкну 😍
 — Поздно 😠
-""")
+""", hero="jasur")
 
 chat("uz_aka_mashina", "Akam", "A", "aka", "Akam: «Mashinamni kim urdi?» 😂 Yozishma · Переписка с братом", """
 < Ukajon, mening mashinamni kim urdi? :angry:
@@ -2209,7 +2209,7 @@ chat("uz_aka_mashina", "Akam", "A", "aka", "Akam: «Mashinamni kim urdi?» 😂 
 [сообщение удалено]
 — Что ты написал?
 — Ничего. Сейчас приеду, поговорим 😅
-""")
+""", hero="sardor")
 
 ORDER += [
     "uz_oyi_ovozli",
@@ -2297,7 +2297,7 @@ chat("uz_xotin_qarz", "Xotinim", "X", "xotin", "Xotinim: «Bugun oyim keladilar�
 — Мама едет вернуть долг
 — Ухожу с работы пораньше! 🙂
 — 😠
-""")
+""", hero="jasur")
 
 chat("uz_xotin_ovqat", "Xotinim", "X", "xotin", "Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой", """
 < Kechki ovqatga nima qilay?
@@ -2321,7 +2321,7 @@ chat("uz_xotin_ovqat", "Xotinim", "X", "xotin", "Xotinim: «Kechki ovqatga nima 
 — Не люблю
 — Тогда готовь сам 😠
 — Мастава — это же отлично 🙂
-""")
+""", hero="jasur")
 
 chat("uz_xotin_rasm", "Xotinim", "X", "xotin", "Xotinim: «Qanday chiqibman?» 😂 Yozishma · Переписка с женой", """
 < :photo:
@@ -2353,7 +2353,7 @@ chat("uz_xotin_gol", "Xotinim", "X", "xotin", "Xotinim: «Qayerdasiz?» 😂 Yoz
 [голосовое 0:06]
 — В твоём голосовом кричат «ГОЛ!» 😠
 — Совещание проходит бурно 😅
-""")
+""", hero="jasur")
 
 chat("uz_xotin_shkaf", "Xotinim", "X", "xotin", "Xotinim: «Shkafni surib qo'ying» 😂 Yozishma · Переписка с женой", """
 < Shkafni deraza yoniga surib qo'ying
@@ -2371,7 +2371,7 @@ chat("uz_xotin_shkaf", "Xotinim", "X", "xotin", "Xotinim: «Shkafni surib qo'yin
 — Теперь посмотрим диван 🙂
 — Завтра у меня много работы 😅
 — Завтра выходной 🙂
-""")
+""", hero="jasur")
 
 chat("uz_xotin_ozdim", "Xotinim", "X", "xotin", "Xotinim: «2 kilo ozdim!» 😂 Yozishma · Переписка с женой", """
 < Bugun 2 kilo ozdim! :love:
@@ -2403,7 +2403,7 @@ chat("uz_xotin_taom", "Xotinim", "X", "xotin", "Xotinim: «Yangi taom pishirdim!
 — А на вкус как?
 — Даже кошка не стала есть 😅
 — По дороге купи хлеба и колбасы
-""")
+""", hero="jasur")
 
 chat("uz_xotin_qaynona_tel", "Xotinim", "X", "xotin", "Xotinim: «Oyingiz qo'ng'iroq qildilar» 😂 Yozishma · Переписка с женой", """
 < Oyingiz qo'ng'iroq qildilar
@@ -2417,7 +2417,7 @@ chat("uz_xotin_qaynona_tel", "Xotinim", "X", "xotin", "Xotinim: «Oyingiz qo'ng'
 — «Сын похудел, ты его не кормишь?» 😠
 — Я ничего не говорил! 😅
 — Тогда зачем ты отправил маме фото, втянув живот? 👀
-""")
+""", hero="jasur")
 
 chat("uz_xotin_tugilgan", "Xotinim", "X", "xotin", "Xotinim: «Ertaga kimning tug'ilgan kuni?» 😂 Yozishma · Переписка с женой", """
 < Ertaga kimning tug'ilgan kuni?
@@ -2433,7 +2433,7 @@ chat("uz_xotin_tugilgan", "Xotinim", "X", "xotin", "Xotinim: «Ertaga kimning tu
 — Твой! 😍
 — Моей мамы 😠
 — Цветов будет два букета 😅
-""")
+""", hero="jasur")
 
 chat("uz_kelin_maqtov", "Qaynonam", "Q", "qaynona", "Qaynonam 2 ta ovozli xabar yubordi ❤️ Yozishma · Свекровь и невестка", """
 < [voice 2:14]
@@ -2449,7 +2449,7 @@ chat("uz_kelin_maqtov", "Qaynonam", "Q", "qaynona", "Qaynonam 2 ta ovozli xabar 
 — Я не про соль говорила
 — Я тебя хвалила, доченька ❤️
 — 😍
-""")
+""", hero="jasur")
 
 chat("uz_kelin_eshik", "Qaynonam", "Q", "qaynona", "Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка", """
 < Kelin, uydamisan?
@@ -2482,7 +2482,7 @@ chat("uz_kelin_somsa", "Qaynonam", "Q", "qaynona", "Qaynonamdan somsaning sirini
 """, hero="madina")
 
 chat("uz_kelin_sir", "Qaynonam", "Q", "qaynona", "Qaynonam: «Seni olib kelmasin» ❤️ Yozishma · Свекровь и невестка", """
-< Kelin, o'g'lim telefonni olmayapti
+< Madinajon, o'g'lim telefonni olmayapti
 > Ishda, oyijon
 < Kechqurun bizga kelsin, sen aytib qo'y
 > Aytaman :ok:
@@ -2490,14 +2490,14 @@ chat("uz_kelin_sir", "Qaynonam", "Q", "qaynona", "Qaynonam: «Seni olib kelmasin
 > :eyes:
 < Tug'ilgan kuningga sovg'a tanlaymiz. Sir! :heart:
 """, """
-— Невестушка, сын не берёт трубку
+— Мадинаджон, сын не берёт трубку
 — Он на работе, мама
 — Пусть вечером заедет к нам, передай
 — Передам 👌
 — Тебя пусть не берёт, пусть едет один
 — 👀
 — Будем выбирать тебе подарок на день рождения. Секрет! ❤️
-""")
+""", hero="madina")
 
 chat("uz_kelin_nevara", "Qaynonam", "Q", "qaynona", "Qaynonam: «Nevaramning rasmini yubor» 😂 Yozishma · Свекровь и невестка", """
 < Nevaram nima qilyapti?
@@ -2513,7 +2513,7 @@ chat("uz_kelin_nevara", "Qaynonam", "Q", "qaynona", "Qaynonam: «Nevaramning ras
 — 📷
 — Ой, как похудел! Вы его не кормите? 👀
 — Мама, это наша кошка 😅
-""")
+""", hero="madina")
 
 chat("uz_kuyov_shanba", "Qaynonam", "Q", "qaynona", "Qaynonam: «Shanba kuni bo'shmisiz?» 😂 Yozishma · Тёща и зять", """
 < Jasurjon, yaxshimisiz?
@@ -2534,25 +2534,25 @@ chat("uz_kuyov_shanba", "Qaynonam", "Q", "qaynona", "Qaynonam: «Shanba kuni bo'
 """, hero="jasur")
 
 chat("uz_kelin_guruh", "Qaynonam", "Q", "qaynona", "Qaynonam meni «Kelinlar» guruhiga qo'shdi 😂 Yozishma · Свекровь и невестка", """
-< Kelin, seni «Kelinlar» guruhiga qo'shdim
+< Madinajon, seni «Kelinlar» guruhiga qo'shdim
 > Rahmat, oyijon. Bu qanaqa guruh?
 < Har kuni kelinlar nima pishirganini rasmga olib tashlaydi
 > :eyes:
 < Bugun sening navbating :smile:
 < Hamma kutyapti :smile:
 """, """
-— Невестушка, добавила тебя в группу «Невестки»
+— Мадинаджон, добавила тебя в группу «Невестки»
 — Спасибо, мама. Что за группа?
 — Каждый день невестки выкладывают фото того, что приготовили
 — 👀
 — Сегодня твоя очередь 🙂
 — Все ждут 🙂
-""")
+""", hero="madina")
 
 chat("uz_kelin_bozor", "Qaynonam", "Q", "qaynona", "Qaynonam: «Qayerdasan?» 😂 Yozishma · Свекровь и невестка", """
 < [call]
 < [call]
-< Kelin, qayerdasan?
+< Madinajon, qayerdasan?
 > Bozordaman, oyijon
 < Unda 1 kilo olma ol
 < 2 kilo kartoshka, 3 kilo piyoz, go'sht, guruch, sabzi, yog'…
@@ -2560,12 +2560,12 @@ chat("uz_kelin_bozor", "Qaynonam", "Q", "qaynona", "Qaynonam: «Qayerdasan?» �
 """, """
 [пропущенный звонок]
 [пропущенный звонок]
-— Невестушка, ты где?
+— Мадинаджон, ты где?
 — На базаре, мама
 — Тогда купи 1 кило яблок
 — 2 кило картошки, 3 кило лука, мясо, рис, морковь, масло…
 — Мама, может, такси вызвать? 😅
-""")
+""", hero="madina")
 
 chat("uz_kelin_romol", "Qaynonam", "Q", "qaynona", "Qaynonamga ro'mol oldim ❤️ Yozishma · Свекровь и невестка", """
 > Oyijon, sizga ro'mol oldim :heart:
@@ -2579,7 +2579,7 @@ chat("uz_kelin_romol", "Qaynonam", "Q", "qaynona", "Qaynonamga ro'mol oldim ❤�
 — Красного
 — Ой, я не люблю красный…
 — Но раз ты купила, буду носить каждый день ❤️
-""")
+""", hero="madina")
 
 chat("uz_kuyov_televizor", "Qaynonam", "Q", "qaynona", "Qaynonam: «Televizor ishlamayapti» 😂 Yozishma · Тёща и зять", """
 < Kuyov bola, televizor ishlamayapti
@@ -2600,16 +2600,16 @@ chat("uz_kuyov_televizor", "Qaynonam", "Q", "qaynona", "Qaynonam: «Televizor is
 """)
 
 chat("uz_kelin_chang", "Qaynonam", "Q", "qaynona", "Qaynonam: «Uyingda bir narsani ko'rmadim» ❤️ Yozishma · Свекровь и невестка", """
-< Kelin, kecha uyingda bir narsani ko'rmadim
+< Madinajon, kecha uyingda bir narsani ko'rmadim
 > Nimani, oyijon? :eyes:
 < Changni :smile:
 < Barakalla, qizim :heart:
 """, """
-— Невестушка, вчера у тебя дома я кое-чего не увидела
+— Мадинаджон, вчера у тебя дома я кое-чего не увидела
 — Чего, мама? 👀
 — Пыли 🙂
 — Молодец, доченька ❤️
-""")
+""", hero="madina")
 
 chat("uz_oyi_wifi", "Oyijon", "O", "oyi", "Oyijon: «Wi-Fi parolini ayt» 😂 Yozishma · Переписка с мамой", """
 < Bolam, Wi-Fi parolini ayt
@@ -2637,7 +2637,7 @@ chat("uz_oyi_qarz", "Oyijon", "O", "oyi", "Oyijon: «Endi qarzingni qaytar» �
 — Теперь верни долг 🙂
 — Какой долг? 👀
 — Плов, который ты ел 4 года, пока учился 🙂
-""")
+""", hero="jasur")
 
 chat("uz_oyi_kuryer", "Oyijon", "O", "oyi", "Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой", """
 > Oyi, sizga sovg'a buyurtma qildim. Ertaga kuryer olib keladi :heart:
@@ -2675,7 +2675,7 @@ chat("uz_oyi_video", "Oyijon", "O", "oyi", "Oyijon: «Yuzingni ko'rsat» 😂 Yo
 — Тогда покажи работу 🙂
 — Начальник рядом 😅
 — И его покажи. Поздороваюсь 🙂
-""")
+""", hero="jasur")
 
 chat("uz_oyi_onlayn", "Oyijon", "O", "oyi", "Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой", """
 < Kecha soat 3 da onlayn eding. Nega uxlamading? :angry:
@@ -2688,18 +2688,18 @@ chat("uz_oyi_onlayn", "Oyijon", "O", "oyi", "Oyijon: «Soat 3 da onlayn eding» 
 """, at=(8, 14))
 
 chat("uz_oyi_telefon_qidir", "Oyijon", "O", "oyi", "Oyijon: «Telefonimni topolmayapman» 😂 Yozishma · Переписка с мамой", """
-< Bolam, telefonimni topolmayapman
+< Sardor, telefonimni topolmayapman
 < Qo'ng'iroq qilib ko'r
 > Oyi, siz menga telefoningizdan yozyapsiz :sweat:
 < Voy… :eyes:
 < Topdim, qo'limda ekan :smile:
 """, """
-— Сынок, не могу найти свой телефон
+— Сардор, не могу найти свой телефон
 — Позвони на него
 — Мам, вы пишете мне со своего телефона 😅
 — Ой… 👀
 — Нашла, он у меня в руке 🙂
-""")
+""", hero="sardor")
 
 chat("uz_oyi_shamollash", "Oyijon", "O", "oyi", "Oyijon: «Hozir yetib boraman!» ❤️ Yozishma · Переписка с мамой", """
 > Oyi, ozgina shamollabman :sweat:
@@ -2713,7 +2713,7 @@ chat("uz_oyi_shamollash", "Oyijon", "O", "oyi", "Oyijon: «Hozir yetib boraman!�
 — Сейчас приеду!
 — Мам, вы в Самарканде, я в Ташкенте 😅
 — Я уже в поезде 🙂
-""")
+""", hero="sardor")
 
 chat("uz_guruh_dada_rasm", "Oila guruhi", "O", "guruh", "Oila guruhi: «Yangi rasm qo'ydim» 😂 Yozishma · Семейный чат", """
 <Dadam> Hammaga salom! Profilimga yangi rasm qo'ydim
@@ -2798,20 +2798,20 @@ chat("uz_guruh_internet", "Oila guruhi", "O", "guruh", "Oila guruhi: «Internet 
 """)
 
 chat("uz_buvi_navbat", "Buvijon", "B", "buvi", "Buvijon: «Soat 7 da boramiz» 😂 Yozishma · Переписка с бабушкой", """
-< Nevaram, ertaga poliklinikaga olib borasanmi?
+< Sardorjon, ertaga poliklinikaga olib borasanmi?
 > Albatta, buvijon. Soat nechada?
 < Soat 7 da
 > Navbatingiz soat 10 da-ku
 < 7 da borsak, birinchi bo'lamiz :smile:
 > :sweat:
 """, """
-— Внучек, завтра отвезёшь в поликлинику?
+— Сардорджон, завтра отвезёшь в поликлинику?
 — Конечно, бабуль. Во сколько?
 — В 7
 — Так ваша очередь в 10
 — Если в 7 приедем, будем первыми 🙂
 — 😅
-""")
+""", hero="sardor")
 
 chat("uz_buvi_uylanaman", "Buvijon", "B", "buvi", "Buvijon: «Osh qila oladimi?» 😂 Yozishma · Переписка с бабушкой", """
 > Buvijon, men uylanaman! :love:
@@ -2841,7 +2841,7 @@ chat("uz_dada_probeg", "Dadam", "D", "dada", "Dadam: «Mashinamni olding-a?» �
 — Спасибо, сынок
 — Пробег вырос на 300 км 👀
 — Мойка оказалась далековато 😅
-""")
+""", hero="jasur")
 
 chat("uz_dada_tanishuv", "Dadam", "D", "dada", "Dadam: «Oyimga qanday uylangansiz?» 😂 Yozishma · Переписка с папой", """
 > Dada, oyimga qanday uylangansiz?
@@ -2855,7 +2855,7 @@ chat("uz_dada_tanishuv", "Dadam", "D", "dada", "Dadam: «Oyimga qanday uylangans
 [голосовое 6:12]
 — А если коротко?
 — Похвалил бабушкин плов 🙂
-""")
+""", hero="sardor")
 
 chat("uz_bobo_shrift", "Bobojon", "B", "bobo", "Bobojon: «Yozuvlar juda mayda» 😂 Yozishma · Переписка с дедушкой", """
 < Nevaram, telefonimda yozuvlar juda mayda
@@ -3003,7 +3003,7 @@ chat("uz_xotin_norin", "Xotinim", "X", "xotin", "Xotinim: «Bizga ham norin olib
 — Со свадьбы нарын уносить неудобно 😅
 — Тогда сам ешь побольше, ужина дома нет 🙂
 — Я уже три тарелки съел 😆
-""")
+""", hero="jasur")
 chat("uz_dada_kabob", "Dadam", "D", "dada", "Dadam: «Shanba kuni qozon kabob qilamiz» 😂 Yozishma · Переписка с папой", """
 < Shanba kuni qozon kabob qilamiz
 > Zo'r! Kimlar keladi?
@@ -3024,9 +3024,9 @@ chat("uz_dada_kabob", "Dadam", "D", "dada", "Dadam: «Shanba kuni qozon kabob qi
 — Хватит. Ты картошку почисти 🙂
 — 5 кило картошки?
 — 15 😅
-""")
+""", hero="sardor")
 chat("uz_qaynona_manti", "Qaynonam", "Q", "qaynona", "Qaynonam: «Bugun manti qilasanmi?» 😂 Yozishma · Переписка со свекровью", """
-< Kelin, bugun manti qilasanmi?
+< Madinajon, bugun manti qilasanmi?
 > Ha, oyi, qilaman
 < Xamirini yupqa yoy
 > Xo'p
@@ -3036,7 +3036,7 @@ chat("uz_qaynona_manti", "Qaynonam", "Q", "qaynona", "Qaynonam: «Bugun manti qi
 > Xo'p :sweat:
 < Yaxshisi, men o'zim boraman :smile:
 """, """
-— Невестка, сегодня манты будешь делать?
+— Мадинаджон, сегодня манты будешь делать?
 — Да, мама, сделаю
 — Тесто раскатай тонко
 — Хорошо
@@ -3045,7 +3045,7 @@ chat("uz_qaynona_manti", "Qaynonam", "Q", "qaynona", "Qaynonam: «Bugun manti qi
 — Пусть час стоят на пару. Не 40 минут
 — Хорошо 😅
 — Лучше я сама приеду 🙂
-""")
+""", hero="madina")
 chat("uz_dost_lagmon", "Do'stim", "D", "dost", "Do'stim: «Qovurma lag'monmi, suyuqmi?» 😂 Yozishma · Переписка с другом", """
 < Tushlikka lag'monga boramizmi?
 > Boramiz. Qovurma lag'monmi, suyuqmi?
@@ -3062,9 +3062,9 @@ chat("uz_dost_lagmon", "Do'stim", "D", "dost", "Do'stim: «Qovurma lag'monmi, su
 — Тогда пойдём по отдельности 😠
 — Значит, дружба до лагмана 😅
 — Ладно, приходи. Я жареный, ты с бульоном. Счёт платишь ты 🙂
-""")
+""", hero="jasur")
 chat("uz_oyi_shorva", "Oyijon", "O", "oyi", "Oyijon: «Dori — dori, sho'rva — davo» ❤️ Yozishma · Переписка с мамой", """
-< Bolam, ovozing nega xirillab qoldi?
+< Jasur, ovozing nega xirillab qoldi?
 > Shamollabman, oyi
 < Hozir sho'rva qilib olib boraman
 > Oyi, dori ichdim, yaxshiman
@@ -3072,14 +3072,14 @@ chat("uz_oyi_shorva", "Oyijon", "O", "oyi", "Oyijon: «Dori — dori, sho'rva �
 > Mayli, keling :smile:
 < Qalampirni ko'p solaman. Ertaga sakrab yurasan :laugh:
 """, """
-— Сынок, почему голос охрип?
+— Жасур, почему голос охрип?
 — Простыл, мам
 — Сейчас сварю шурпу и привезу
 — Мам, я выпил лекарство, мне лучше
 — Лекарство — это лекарство. А шурпа — исцеление ❤️
 — Ладно, приезжайте 🙂
 — Перца побольше положу. Завтра будешь прыгать 😆
-""")
+""", hero="jasur")
 chat("uz_buvi_halim", "Buvijon", "B", "buvi", "Buvijon: «Halim shoshilishni yoqtirmaydi» 😂 Yozishma · Переписка с бабушкой", """
 < Kecha tun bo'yi halim qaynatdim
 > Buvi, nega tun bo'yi?
@@ -3096,7 +3096,7 @@ chat("uz_buvi_halim", "Buvijon", "B", "buvi", "Buvijon: «Halim shoshilishni yoq
 — Приходи утром в 7. Потом не останется
 — А кому уйдёт?
 — Всей махалле 😆
-""")
+""", hero="sardor")
 chat("uz_xotin_dimlama", "Xotinim", "X", "xotin", "Xotinim: «Kechki ovqatga dimlama qildim» 😂 Yozishma · Переписка с женой", """
 < Kechki ovqatga dimlama qildim
 > Zo'r! Nima solding?
@@ -3113,7 +3113,7 @@ chat("uz_xotin_dimlama", "Xotinim", "X", "xotin", "Xotinim: «Kechki ovqatga dim
 — Всё, что было в холодильнике 🙂
 — Тогда и вчерашняя пицца внутри? 👀
 — Новый рецепт 😆
-""")
+""", hero="jasur")
 chat("uz_qoshni_mastava", "Qo'shni", "Q", "qoshni", "Qo'shni: «Kosamni bo'sh qaytarmang!» 😂 Yozishma · Переписка с соседкой", """
 < Qo'shni, mastava pishirdim, bir kosa chiqardim :smile:
 > Rahmat, opa! Juda mazali
@@ -3146,3 +3146,46 @@ for _k in FOOD_1312:
     ORDER[_p] = _k
     _p += 8
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in FOOD_1312)
+
+# 13.12.2026: постоянные герои (claude/oila-qahramonlar.md) — две переписки про них; бабушка пишет кириллицей (uz_chats.with_kiril)
+chat("uz_buvi_lotin", "Buvijon", "B", "buvi", "Buvijon: «Endi lotinchada yozaman» 😂 Yozishma · Переписка с бабушкой", """
+< Sardorjon, kecha nega telefonni ko'tarmading?
+> Buvi, darsda edim. Iltimos, lotinchada yozing, kirillchani sekin o'qiyman :sweat:
+< Men maktabda shunday o'qiganman
+> Hozir hamma lotinchada yozadi-ku
+< Yaxshi, endi lotinchada yozaman
+> Buvi, bu ham kirillcha :rofl:
+< Mayli, sekinroq o'qi :smile:
+""", """
+— Сардорджон, почему вчера не взял трубку?
+— Бабуль, был на паре. Пожалуйста, пишите латиницей, кириллицу я читаю медленно 😅
+— Я так в школе училась
+— Сейчас же все пишут латиницей
+— Хорошо, теперь буду писать латиницей
+— Бабуль, это тоже кириллица 🤣
+— Ничего, читай помедленнее 🙂
+""", hero="sardor")
+
+chat("uz_qaynim_mehmon", "Qaynim", "Q", "aka", "Qaynim: «Faqat 5 kishi» 😂 Yozishma · Невестка и деверь", """
+< Kelinoyi, bugun uyda nima ovqat?
+> Mastava. Nima edi?
+< Kechqurun do'stlarim bilan kiramiz :smile:
+> Necha kishi?
+< Faqat 5 kishi
+> O'tgan safar ham «5 kishi» degandingiz, 12 kishi keldi :sweat:
+< Bu safar rostdan 5 kishi. Qolgani ertaga keladi :smile:
+""", """
+— Невестушка, что сегодня дома на ужин?
+— Мастава. А что?
+— Вечером зайдём с друзьями 🙂
+— Сколько человек?
+— Всего 5
+— В прошлый раз тоже говорили «5 человек», а пришло 12 😅
+— В этот раз правда 5. Остальные придут завтра 🙂
+""", hero="madina")
+
+for _new, _at in [("uz_buvi_lotin", "uz_dost_kafe"), ("uz_qaynim_mehmon", "uz_xotin_qarz")]:
+    _i = ORDER.index(_at)
+    ORDER.append(ORDER[_i])
+    ORDER[_i] = _new
+assert len(ORDER) == len(set(ORDER)) and {"uz_buvi_lotin", "uz_qaynim_mehmon"} <= set(CHATS)
