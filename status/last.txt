@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-13 слот 1: переписка №14 hi_papa_upi https://youtube.com/shorts/sI6tQ960iGw, за 27 с
+ВЫЛОЖЕНО 2026-12-13 слот 2: переписка №15 hi_saas_daal https://youtube.com/shorts/g4ae0GRo2jM, за 34 с
 
 {
- "title": "Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts",
- "description": "Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat\n\nPapa: Beta, galti se 5000 bhej diye\nMain: Kisko papa??\nPapa: \"Sabziwala Ramesh\"\nMain: Sabzi kitne ki thi?\nPapa: 50 rupaye 😅\nMain: Papa! 5000 kaise?\nPapa: Do zero zyada daba diye\nPapa: Ramesh bol raha hai ab mahine bhar sabzi free 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts",
+ "description": "Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat\n\nMummy ji: Bahu, aaj daal mein namak zyada tha\nMain: Sorry mummy ji, kal kam daalungi\nMummy ji: Haan, dhyaan rakhna 🙂\nMain: Ji\nMain: Waise aaj daal aapne banayi thi 🙂\nMummy ji: …\nMummy ji: Bahu, aaj dinner bahar karte hain 😍\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:33 режим publish, событие workflow_dispatch
-12:00:34 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:36   переписка hi_papa_upi: 8 сообщений, ролик 21.6 с
-12:00:58 переписка №14 hi_papa_upi отрендерена за 24 с (1.7 МБ)
-12:00:59 YouTube: https://youtube.com/shorts/sI6tQ960iGw
-12:01:00 в плейлисте
-12:01:00 статус: public uploaded
+17:30:34 режим publish, событие workflow_dispatch
+17:30:35 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+17:30:37   переписка hi_saas_daal: 7 сообщений, ролик 20.1 с
+17:31:05 переписка №15 hi_saas_daal отрендерена за 31 с (2.6 МБ)
+17:31:07 YouTube: https://youtube.com/shorts/g4ae0GRo2jM
+17:31:08 в плейлисте
+17:31:08 статус: public uploaded
