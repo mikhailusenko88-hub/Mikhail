@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-13 слот 4: переписка №25 uz_buvi_video https://youtube.com/shorts/3OSy-A4lZyQ, за 67 с
+ВЫЛОЖЕНО 2026-12-13 слот 1: переписка №26 uz_oyi_onlayn https://youtube.com/shorts/qIC4Cn1bvSY, за 57 с
 
 {
- "title": "Buvijon: «Ozib ketibsan» 😂 Yozishma · Переписка с бабушкой #shorts",
- "description": "Buvijon bilan yozishma 🙂\n\n— Nabiram, videoqoʻngʻiroq qil\n— Qildim, buvijon\n— Seni koʻrmayapman, faqat shift koʻrinyapti\n— Telefonni teskari ushlab turibsiz 🙂\n— Ha, endi koʻrdim! Ozib ketibsan-ku 👀\n— Buvijon, men 5 kilo semirdim 😅\n— Baribir ozibsan. Kel, osh qildim 😍\n\nПереписка (перевод):\n— Внучек, позвони по видео\n— Позвонил, бабуль\n— Не вижу тебя, только потолок видно\n— Вы телефон вверх ногами держите 🙂\n— Да, теперь вижу! Похудел-то как 👀\n— Бабуль, я на 5 кило поправился 😅\n— Всё равно похудел. Приезжай, плов сделала 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts",
+ "description": "Oyijon bilan yozishma 🙂\n\n— Kecha soat 3 da onlayn eding. Nega uxlamading? 😠\n— Oyi, siz ham soat 3 da onlayn ekansiz 👀\n— Seni kuzatib oʻtirgandim 🙂\n\nПереписка (перевод):\n— Вчера в 3 ночи ты был онлайн. Почему не спал? 😠\n— Мам, вы тоже были онлайн в 3 ночи 👀\n— Я за тобой следила 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:42 режим publish, событие workflow_dispatch
-09:35:42 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:11 комментарии: роликов просмотрено: 16, комментариев: 112
-09:36:12 комментариев новых: 52, просьб: 1
-09:36:15   переписка uz_buvi_video: 7 сообщений, ролик 23.5 с
-09:36:46 переписка uz_buvi_video отрендерена за 34 с
-09:36:46 переписка №25: uz_buvi_video (chat/uz_buvi_video.mp4, 3.3 МБ)
-09:36:47 YouTube: https://youtube.com/shorts/3OSy-A4lZyQ
-09:36:48 в плейлисте
-09:36:48 статус: public uploaded
+14:43:10 режим publish, событие workflow_dispatch
+14:43:10 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+14:43:47 комментарии: роликов просмотрено: 16, комментариев: 118
+14:43:47 комментариев новых: 10, просьб: 0
+14:43:50   переписка uz_oyi_onlayn: 3 сообщений, ролик 13.0 с
+14:44:04 переписка uz_oyi_onlayn отрендерена за 16 с
+14:44:04 переписка №26: uz_oyi_onlayn (chat/uz_oyi_onlayn.mp4, 2.5 МБ)
+14:44:06 YouTube: https://youtube.com/shorts/qIC4Cn1bvSY
+14:44:07 в плейлисте
+14:44:07 статус: public uploaded

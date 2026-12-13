@@ -2176,6 +2176,16 @@
    "link": "https://youtube.com/shorts/3OSy-A4lZyQ",
    "title": "Buvijon: «Ozib ketibsan» 😂 Yozishma · Переписка с бабушкой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 1,
+   "league": "chat",
+   "no": 26,
+   "final": false,
+   "link": "https://youtube.com/shorts/qIC4Cn1bvSY",
+   "title": "Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2402,7 +2412,17 @@
   "UgxIj1Sw2Gs1Rz94WkV4AaABAg",
   "UgxR0WLdF_S-a3r0sXl4AaABAg",
   "UgwSMwuux5VG5jdDMlR4AaABAg",
-  "UgzErr6tDndu0TA8hf94AaABAg"
+  "UgzErr6tDndu0TA8hf94AaABAg",
+  "Ugz5h4dENfAhiuDZX7d4AaABAg",
+  "UgzerwT9KxwN60F_TGx4AaABAg",
+  "UgzuMdk9XmvZZ8JWyy54AaABAg",
+  "Ugx9lZT_mgx_Dhtybxl4AaABAg",
+  "UgyYk-v5r5NeHNnzPZN4AaABAg",
+  "UgwvgNEN1NszcnVs54J4AaABAg",
+  "Ugxn4oIvtoXtZtyWI7Z4AaABAg",
+  "UgxBn0SyoRePkG6i40l4AaABAg",
+  "Ugw9rjMSp15Sp_YQ7f54AaABAg",
+  "UgxJd1Vznl9LLaiMwLx4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3109,7 +3129,8 @@
   "uz_xotin_sumka",
   "uz_xotin_chegirma",
   "uz_kelin_maqtov",
-  "uz_buvi_video"
+  "uz_buvi_video",
+  "uz_oyi_onlayn"
  ],
  "long_done": [
   "toy_1"

@@ -116,3 +116,4 @@
 | 2026-12-12 | 2 | chat №23 | uz_xotin_chegirma | https://youtube.com/shorts/znwFah_xH4g | public |
 | 2026-12-12 | 3 | chat №24 | uz_kelin_maqtov | https://youtube.com/shorts/XmwiLxqcEGw | public |
 | 2026-12-13 | 4 | chat №25 | uz_buvi_video | https://youtube.com/shorts/3OSy-A4lZyQ | public |
+| 2026-12-13 | 1 | chat №26 | uz_oyi_onlayn | https://youtube.com/shorts/qIC4Cn1bvSY | public |
