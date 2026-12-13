@@ -62,6 +62,65 @@ def title_for(key):
     return out if len(out) + 8 <= 100 else t
 
 
+# 13.12.2026 (Михаил: старшие — бабушки, дедушки, пожилые дяди — часто пишут только кириллицей): их сообщения в ролике —
+# узбекской кириллицей, остальные — латиницей. Бабушки, дедушки, дяди и тёти — всегда; родители и свекровь — в каждой
+# третьей переписке (по ключу). Название и описание — латиницей (по ним ищут).
+_KM = {"a": "а", "b": "б", "d": "д", "e": "е", "f": "ф", "g": "г", "h": "ҳ", "i": "и", "j": "ж", "k": "к", "l": "л",
+       "m": "м", "n": "н", "o": "о", "p": "п", "q": "қ", "r": "р", "s": "с", "t": "т", "u": "у", "v": "в", "x": "х",
+       "y": "й", "z": "з", "ʼ": "ъ"}
+_KD = [("yoʻ", "йў"), ("oʻ", "ў"), ("gʻ", "ғ"), ("sh", "ш"), ("ch", "ч"), ("yo", "ё"), ("yu", "ю"), ("ya", "я"), ("ye", "е")]
+OLD_ALWAYS = {"Buvim", "Bobom", "Amakim", "Xolam"}           # подписи в семейных группах
+OLD_SOMETIMES = {"Dadam", "Oyim"}
+OLD_WHO = {"buvi": "always", "bobo": "always", "oyi": "sometimes", "dada": "sometimes", "qaynona": "sometimes"}
+
+
+def _kword(w):
+    lw, out, i = w.lower(), [], 0
+    while i < len(w):
+        for a, b in _KD:
+            if lw.startswith(a, i):
+                ch, n = b, len(a)
+                break
+        else:
+            c, n = lw[i], 1
+            ch = "э" if c == "e" and i == 0 else _KM.get(c, w[i])
+        out.append(ch[0].upper() + ch[1:] if w[i].isupper() else ch)
+        i += n
+    return "".join(out)
+
+
+def kiril(t):
+    """Узбекская латиница → кириллица; :смайлы:, [голосовые/звонки], слова с w/c/цифрами (Wi-Fi, iPhone) — как есть."""
+    if t.strip().startswith("["):
+        return t
+
+    def tok(m):
+        w = m.group(0)
+        if re.search(r"[wW]|[cC](?![hH])|\d", w) or (len(w) > 1 and w.replace("-", "").isupper()):
+            return w
+        return "-".join(_kword(x) for x in w.split("-"))
+    return "".join(x if re.fullmatch(r":[a-z_]+:", x) else re.sub(r"[A-Za-zʻʼ]+(?:-[A-Za-zʻʼ]+)*", tok, x)
+                   for x in re.split(r"(:[a-z_]+:)", t))
+
+
+def _old(rule, key, salt):
+    return rule == "always" or (rule == "sometimes" and _h(key, "kir" + salt) % 3 == 0)
+
+
+def with_kiril(key):
+    """chat_data для рендера: сообщения старших — кириллицей."""
+    c = CHATS[key]
+    col = {v: k for k, v in bank.COL.items()}.get(tuple(c.get("color") or ()), "")
+    them_old = _old(OLD_WHO.get(col), key, "who") and not c.get("names")
+    msgs = []
+    for m in c["msgs"]:
+        lbl = m[2] if len(m) > 2 else None
+        old = (_old("always" if lbl in OLD_ALWAYS else "sometimes" if lbl in OLD_SOMETIMES else None, key, lbl or "")
+               if lbl else (m[0] == "them" and them_old))
+        msgs.append((m[0], kiril(m[1]), *m[2:]) if old and not c.get("latin") else m)
+    return {**c, "msgs": msgs}
+
+
 
 OLD = {
     "uz_oyi": dict(
@@ -177,7 +236,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
         k = ORDER.index(key) if key in ORDER else 0
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=CHATS[key], seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0]})
+        v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0]})
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
