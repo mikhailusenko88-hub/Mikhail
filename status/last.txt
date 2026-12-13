@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-12 слот 3: переписка №13 hi_didi_lipstick https://youtube.com/shorts/sObDTDILKZE, за 31 с
+ВЫЛОЖЕНО 2026-12-13 слот 1: переписка №14 hi_papa_upi https://youtube.com/shorts/sI6tQ960iGw, за 27 с
 
 {
- "title": "Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat #shorts",
- "description": "Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat\n\nMain: Didi, tumhari lipstick kahan hai?\nDidi: Kyun?\nMain: Bas aise hi\nDidi: Chotu, sach bol 😠\nMain: Mummy ko video call pe \"makeup tutorial\" diya tha 😅\nDidi: Kiski lipstick se?\nMain: Teri 3000 wali se 🙂\nDidi: 📞 Missed call\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
+ "title": "Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts",
+ "description": "Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat\n\nPapa: Beta, galti se 5000 bhej diye\nMain: Kisko papa??\nPapa: \"Sabziwala Ramesh\"\nMain: Sabzi kitne ki thi?\nPapa: 50 rupaye 😅\nMain: Papa! 5000 kaise?\nPapa: Do zero zyada daba diye\nPapa: Ramesh bol raha hai ab mahine bhar sabzi free 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#whatsappchat #funnychat #desifamily #indianmom #saasbahu #hindicomedy #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:31:26 режим publish, событие workflow_dispatch
-21:31:27 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:31:30   переписка hi_didi_lipstick: 8 сообщений, ролик 19.3 с
-21:31:55 переписка №13 hi_didi_lipstick отрендерена за 28 с (1.9 МБ)
-21:31:56 YouTube: https://youtube.com/shorts/sObDTDILKZE
-21:31:57 в плейлисте
-21:31:57 статус: public uploaded
+12:00:33 режим publish, событие workflow_dispatch
+12:00:34 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:36   переписка hi_papa_upi: 8 сообщений, ролик 21.6 с
+12:00:58 переписка №14 hi_papa_upi отрендерена за 24 с (1.7 МБ)
+12:00:59 YouTube: https://youtube.com/shorts/sI6tQ960iGw
+12:01:00 в плейлисте
+12:01:00 статус: public uploaded
