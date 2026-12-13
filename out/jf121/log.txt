@@ -1,0 +1,89 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/jf121/f_0121.jpg'
+Time: 05:14.84 (Saving: 00:00.35)
+
+кадр 121
+Saved: 'out/jf121/f_0122.jpg'
+Time: 05:13.82 (Saving: 00:00.23)
+
+кадр 122
+Saved: 'out/jf121/f_0123.jpg'
+Time: 05:13.88 (Saving: 00:00.23)
+
+кадр 123
+Saved: 'out/jf121/f_0124.jpg'
+Time: 05:14.29 (Saving: 00:00.24)
+
+кадр 124
+Saved: 'out/jf121/f_0125.jpg'
+Time: 05:14.69 (Saving: 00:00.23)
+
+кадр 125
+Saved: 'out/jf121/f_0126.jpg'
+Time: 05:14.52 (Saving: 00:00.23)
+
+кадр 126
+Saved: 'out/jf121/f_0127.jpg'
+Time: 05:13.68 (Saving: 00:00.24)
+
+кадр 127
+Saved: 'out/jf121/f_0128.jpg'
+Time: 05:14.05 (Saving: 00:00.23)
+
+кадр 128
+Saved: 'out/jf121/f_0129.jpg'
+Time: 05:14.31 (Saving: 00:00.23)
+
+кадр 129
+Saved: 'out/jf121/f_0130.jpg'
+Time: 05:14.12 (Saving: 00:00.23)
+
+кадр 130
+Saved: 'out/jf121/f_0131.jpg'
+Time: 05:13.50 (Saving: 00:00.23)
+
+кадр 131
+Saved: 'out/jf121/f_0132.jpg'
+Time: 05:13.16 (Saving: 00:00.23)
+
+кадр 132
+Saved: 'out/jf121/f_0133.jpg'
+Time: 05:20.53 (Saving: 00:00.23)
+
+кадр 133
+Saved: 'out/jf121/f_0134.jpg'
+Time: 05:21.81 (Saving: 00:00.23)
+
+кадр 134
+Saved: 'out/jf121/f_0135.jpg'
+Time: 05:20.96 (Saving: 00:00.23)
+
+кадр 135
+Saved: 'out/jf121/f_0136.jpg'
+Time: 05:21.08 (Saving: 00:00.23)
+
+кадр 136
+Saved: 'out/jf121/f_0137.jpg'
+Time: 05:19.59 (Saving: 00:00.23)
+
+кадр 137
+Saved: 'out/jf121/f_0138.jpg'
+Time: 05:19.70 (Saving: 00:00.23)
+
+кадр 138
+Saved: 'out/jf121/f_0139.jpg'
+Time: 05:19.07 (Saving: 00:00.23)
+
+кадр 139
+Saved: 'out/jf121/f_0140.jpg'
+Time: 05:18.97 (Saving: 00:00.23)
+
+кадр 140
+Saved: 'out/jf121/f_0141.jpg'
+Time: 05:19.17 (Saving: 00:00.23)
+
+кадр 141
+Saved: 'out/jf121/f_0142.jpg'
+Time: 05:19.01 (Saving: 00:00.23)
+
+кадр 142
