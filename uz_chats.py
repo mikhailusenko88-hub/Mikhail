@@ -107,6 +107,17 @@ def _old(rule, key, salt):
     return rule == "always" or (rule == "sometimes" and _h(key, "kir" + salt) % 3 == 0)
 
 
+# 13.12.2026 (Михаил: «давай будем имена им присваивать потихоньку»): постоянные герои — одна семья. Jasur (женат на Madina,
+# работает), Madina (его жена, невестка в переписках со свекровью), Sardor (младший брат Jasur, студент, не женат).
+# В банке у переписки hero="jasur" и т. п.: имя — вверху ролика вместо «YOZISHMALAR» и строкой в описании.
+CAST = {"jasur": ("Jasur", "Жасур"), "madina": ("Madina", "Мадина"), "sardor": ("Sardor", "Сардор")}
+
+
+def mark_for(key):
+    h = CHATS[key].get("hero")
+    return f"OILA CHATI  ·  {CAST[h][0].upper()}" if h in CAST else UI["mark"]
+
+
 def with_kiril(key):
     """chat_data для рендера: сообщения старших — кириллицей."""
     c = CHATS[key]
@@ -201,7 +212,11 @@ def meta(key):
     else:
         uz = "\n".join("— " + _plain(m[1]) for m in c["msgs"])
         head = f"{c['who']} bilan yozishma 🙂"
-    desc = ((c["pre"] + "\n\n") if c.get("pre") else "") + (f"{head}\n\n{uz}\n\n"
+    hero = CAST.get(c.get("hero"))
+    pre = (c["pre"] + "\n\n") if c.get("pre") else ""
+    if hero:
+        pre += f"Qahramon: {hero[0]} · Герой: {hero[1]}\n\n"
+    desc = pre + (f"{head}\n\n{uz}\n\n"
             f"Переписка (перевод):\n" + "\n".join(c["ru"]) + "\n\n"
             f"{ask_for(key)[0]} 👇 · {ask_for(key)[1]} 👇\n"
             f"{SUBS[_h(key, 'sub') % len(SUBS)]}\n\n" + TAGS
@@ -236,7 +251,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
         k = ORDER.index(key) if key in ORDER else 0
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0]})
+        v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0], "mark": mark_for(key)})
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
