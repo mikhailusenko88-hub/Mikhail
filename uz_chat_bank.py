@@ -2947,3 +2947,202 @@ chat("uz_oyi_sindarov", "Oyijon", "O", "oyi", "Oyijon: «Sindarov jahon chempion
 ORDER.insert(ORDER.index("uz_oyi_direktor") + 1, "uz_oyi_sindarov")
 WIN["uz_oyi_sindarov"] = ("12-10", "12-13")
 assert len(ORDER) == len(set(ORDER))
+
+# ───────────── 13.12.2026: узбекская кухня — не только плов (Михаил: «скоро начнут думать, что только плов едят,
+# а у них разнообразная еда»). 10 переписок о разных блюдах. Ставятся заменой обычных переписок (их — в конец), чтобы
+# даты праздничных (WIN/WIN_AT) не сдвинулись: с позиции 30 через каждые 8 (≈ раз в 2 дня при 4 роликах в день).
+chat("uz_oyi_chuchvara", "Oyijon", "O", "oyi", "Oyijon: «Bugun chuchvara tugamiz!» 😂 Yozishma · Переписка с мамой", """
+< Bolam, bugun chuchvara tugamiz. Kech qolma!
+> Oyi, men ishdaman :sweat:
+< 500 tasini tugish kerak
+> 500?! Kim uchun?
+< Hammamiz uchun. Muzlatgichga ham
+> Oyi, do'kondan tayyorini olsa bo'ladi-ku
+< Do'konniki chuchvara emas :angry:
+> Xo'p, soat 6 da boraman
+< Barmoqlaringni ham olib kel, ko'p kerak bo'ladi :smile:
+""", """
+— Сынок, сегодня лепим чучвару. Не опаздывай!
+— Мам, я на работе 😅
+— Надо слепить 500 штук
+— 500?! Для кого?
+— Для всех нас. И в морозилку
+— Мам, можно же в магазине готовую купить
+— Магазинная — это не чучвара 😠
+— Ладно, приду в 6
+— И пальцы прихвати, много понадобится 🙂
+""")
+chat("uz_buvi_somsa", "Buvijon", "B", "buvi", "Buvijon: «Tandirda somsa yopdim!» 😂 Yozishma · Переписка с бабушкой", """
+< Nevaram, tandirda somsa yopdim. Kel!
+> Buvi, men dietadaman :sweat:
+< Dieta nima degani?
+> Kam yeyish
+< Unda bitta ye. Kichkinasini :smile:
+> Mayli, bitta
+< 12 ta tayyorlab qo'ydim. Hammasi kichkina :love:
+""", """
+— Внучек, испекла самсу в тандыре. Приходи!
+— Бабуль, я на диете 😅
+— Диета — это что?
+— Есть мало
+— Тогда съешь одну. Маленькую 🙂
+— Ладно, одну
+— Я приготовила 12. Все маленькие 😍
+""")
+chat("uz_xotin_norin", "Xotinim", "X", "xotin", "Xotinim: «Bizga ham norin olib kel» 😂 Yozishma · Переписка с женой", """
+< To'ydan qachon qaytasan?
+> Hozir, norin tortishdi
+< Bizga ham olib kel
+> To'ydan norin olib ketish uyat-ku :sweat:
+< Unda o'zing ko'p ye, uyda kechki ovqat yo'q :smile:
+> Allaqachon uch likopcha yedim :laugh:
+""", """
+— Когда вернёшься со свадьбы?
+— Сейчас, нарын подали
+— И нам принеси
+— Со свадьбы нарын уносить неудобно 😅
+— Тогда сам ешь побольше, ужина дома нет 🙂
+— Я уже три тарелки съел 😆
+""")
+chat("uz_dada_kabob", "Dadam", "D", "dada", "Dadam: «Shanba kuni qozon kabob qilamiz» 😂 Yozishma · Переписка с папой", """
+< Shanba kuni qozon kabob qilamiz
+> Zo'r! Kimlar keladi?
+< Amakilaring, tog'alaring, qo'shnilar
+> Qancha go'sht olding?
+< 5 kilo
+> Dada, bu hammaga yetmaydi-ku :eyes:
+< Yetadi. Sen kartoshka arching :smile:
+> 5 kilo kartoshkami?
+< 15 :sweat:
+""", """
+— В субботу делаем казан-кабоб
+— Класс! Кто придёт?
+— Твои дяди, родня мамы, соседи
+— Сколько мяса взял?
+— 5 кило
+— Пап, это же на всех не хватит 👀
+— Хватит. Ты картошку почисти 🙂
+— 5 кило картошки?
+— 15 😅
+""")
+chat("uz_qaynona_manti", "Qaynonam", "Q", "qaynona", "Qaynonam: «Bugun manti qilasanmi?» 😂 Yozishma · Переписка со свекровью", """
+< Kelin, bugun manti qilasanmi?
+> Ha, oyi, qilaman
+< Xamirini yupqa yoy
+> Xo'p
+< Piyozni ko'p sol, go'shtni mayda to'gra
+> Xo'p, oyi
+< Bir soat bug'da tursin. 40 daqiqa emas
+> Xo'p :sweat:
+< Yaxshisi, men o'zim boraman :smile:
+""", """
+— Невестка, сегодня манты будешь делать?
+— Да, мама, сделаю
+— Тесто раскатай тонко
+— Хорошо
+— Лука клади побольше, мясо мелко режь
+— Хорошо, мама
+— Пусть час стоят на пару. Не 40 минут
+— Хорошо 😅
+— Лучше я сама приеду 🙂
+""")
+chat("uz_dost_lagmon", "Do'stim", "D", "dost", "Do'stim: «Qovurma lag'monmi, suyuqmi?» 😂 Yozishma · Переписка с другом", """
+< Tushlikka lag'monga boramizmi?
+> Boramiz. Qovurma lag'monmi, suyuqmi?
+< Albatta qovurma
+> Yo'q, suyuq lag'mon zo'r
+< Unda alohida-alohida boramiz :angry:
+> Do'stlik lag'mongacha ekan-da :sweat:
+< Mayli, kel. Men qovurma, sen suyuq. Hisobni sen to'laysan :smile:
+""", """
+— На обед на лагман пойдём?
+— Пойдём. Жареный лагман или с бульоном?
+— Конечно, жареный
+— Нет, лагман с бульоном лучше
+— Тогда пойдём по отдельности 😠
+— Значит, дружба до лагмана 😅
+— Ладно, приходи. Я жареный, ты с бульоном. Счёт платишь ты 🙂
+""")
+chat("uz_oyi_shorva", "Oyijon", "O", "oyi", "Oyijon: «Dori — dori, sho'rva — davo» ❤️ Yozishma · Переписка с мамой", """
+< Bolam, ovozing nega xirillab qoldi?
+> Shamollabman, oyi
+< Hozir sho'rva qilib olib boraman
+> Oyi, dori ichdim, yaxshiman
+< Dori — dori. Sho'rva — davo :heart:
+> Mayli, keling :smile:
+< Qalampirni ko'p solaman. Ertaga sakrab yurasan :laugh:
+""", """
+— Сынок, почему голос охрип?
+— Простыл, мам
+— Сейчас сварю шурпу и привезу
+— Мам, я выпил лекарство, мне лучше
+— Лекарство — это лекарство. А шурпа — исцеление ❤️
+— Ладно, приезжайте 🙂
+— Перца побольше положу. Завтра будешь прыгать 😆
+""")
+chat("uz_buvi_halim", "Buvijon", "B", "buvi", "Buvijon: «Halim shoshilishni yoqtirmaydi» 😂 Yozishma · Переписка с бабушкой", """
+< Kecha tun bo'yi halim qaynatdim
+> Buvi, nega tun bo'yi?
+< Halim shoshilishni yoqtirmaydi
+> Men ham :smile: Ertalab kelaman
+< Ertalab soat 7 da kel. Keyin qolmaydi
+> Kimga ketadi?
+< Butun mahallaga :laugh:
+""", """
+— Вчера всю ночь варила халим
+— Бабуль, почему всю ночь?
+— Халим не любит спешки
+— Я тоже 🙂 Утром приду
+— Приходи утром в 7. Потом не останется
+— А кому уйдёт?
+— Всей махалле 😆
+""")
+chat("uz_xotin_dimlama", "Xotinim", "X", "xotin", "Xotinim: «Kechki ovqatga dimlama qildim» 😂 Yozishma · Переписка с женой", """
+< Kechki ovqatga dimlama qildim
+> Zo'r! Nima solding?
+< Go'sht, kartoshka, karam, sabzi, bulg'or qalampiri, pomidor...
+> Hammasi bormidi?
+< Muzlatgichda nima bo'lsa, hammasi :smile:
+> Unda kechagi pitsa ham ichidami? :eyes:
+< Yangi retsept :laugh:
+""", """
+— На ужин сделала димламу
+— Класс! Что положила?
+— Мясо, картошку, капусту, морковь, болгарский перец, помидоры...
+— Всё было?
+— Всё, что было в холодильнике 🙂
+— Тогда и вчерашняя пицца внутри? 👀
+— Новый рецепт 😆
+""")
+chat("uz_qoshni_mastava", "Qo'shni", "Q", "qoshni", "Qo'shni: «Kosamni bo'sh qaytarmang!» 😂 Yozishma · Переписка с соседкой", """
+< Qo'shni, mastava pishirdim, bir kosa chiqardim :smile:
+> Rahmat, opa! Juda mazali
+< Kosamni qachon qaytarasiz?
+> Hozir yuvib beraman
+< Bo'sh qaytarmang-a, odat shunaqa :eyes:
+> Ichiga nima solay?
+< Nima pishirgan bo'lsangiz :smile:
+> Men faqat makaron qaynatdim :sweat:
+< Mayli, makaron ham ovqat :laugh:
+""", """
+— Соседка, сварила маставу, вынесла вам пиалу 🙂
+— Спасибо, опа! Очень вкусно
+— Когда пиалу вернёте?
+— Сейчас помою и отдам
+— Только пустой не возвращайте, обычай такой 👀
+— А что положить?
+— Что приготовили 🙂
+— Я только макароны сварила 😅
+— Ладно, макароны тоже еда 😆
+""")
+FOOD_1312 = ["uz_oyi_chuchvara", "uz_buvi_somsa", "uz_dada_kabob", "uz_oyi_shorva", "uz_qoshni_mastava",
+             "uz_dost_lagmon", "uz_xotin_dimlama", "uz_buvi_halim", "uz_qaynona_manti", "uz_xotin_norin"]
+_dated = set(WIN) | set(WIN_AT)
+_p = 30
+for _k in FOOD_1312:
+    while ORDER[_p] in _dated:
+        _p += 1
+    ORDER.append(ORDER[_p])
+    ORDER[_p] = _k
+    _p += 8
+assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in FOOD_1312)
