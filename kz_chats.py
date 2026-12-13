@@ -1,4 +1,4 @@
-"""«Білесің бе?» — переписки на казахском (H61, 06.12.2026, Михаил: «давай, так и сделаем… может и все 3 сразу поменяем»).
+"""«Отбасы чаты» (бывш. «Білесің бе?») — переписки на казахском (H61, 06.12.2026, Михаил: «давай, так и сделаем… может и все 3 сразу поменяем»).
 
 На «Kim yutadi?» (теперь «Oila chati») первая узбекская переписка стала лучшим роликом канала; на казахском YouTube
 коротких текстовых переписок почти нет (сканы @KZ 06.12). С 07.12 все три слота «Білесің бе?» — переписки.
@@ -22,7 +22,7 @@ BASE = Path(__file__).resolve().parent
 BANK = BASE / "kz_chats.json"
 RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot/kz_chats.json"
 QUOTES = BASE / "quotes-lite"
-UI = {"mark": "БІЛЕСІҢ БЕ?  ·  ЖАЗЫСУЛАР", "online": "желіде", "typing": "жазып жатыр…",
+UI = {"mark": "ОТБАСЫ ЧАТЫ  ·  ЖАЗЫСУЛАР", "online": "желіде", "typing": "жазып жатыр…",
       "ask": "Өзіңді таныдың ба? Пікірге жаз",
       "labels": {"call": "Қабылданбаған қоңырау", "deleted": "Бұл хабарлама жойылды"}}
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
@@ -69,6 +69,17 @@ def next_key(state, bank=None):
     return next((k for k in order_of(bank) if k not in done), None)
 
 
+def mix_key(state, bank=None, hour=None):
+    """Смешанная переписка (казахский + русский, 13.12.2026): в слот bank["mix_hour_utc"], пока order_mix не кончится."""
+    import datetime as _dt
+    bank = bank or load()
+    hour = _dt.datetime.now(_dt.timezone.utc).hour if hour is None else hour
+    if bank.get("mix_hour_utc") is None or hour != int(bank["mix_hour_utc"]):
+        return None
+    done = set(state.get("chat_done", []))
+    return next((k for k in bank.get("order_mix", []) if k in bank["chats"] and k not in done), None)
+
+
 SPEC = re.compile(r"^\[(voice|call|deleted|sticker|photo)(?:[: ]\s*([^\]]*))?\]$")
 SPEC_TXT = {"voice": "🎤 Дауыстық хабарлама {}", "call": "📞 Қабылданбаған қоңырау",
             "deleted": "🚫 Бұл хабарлама жойылды", "photo": "📷 Сурет", "sticker": "{}"}
@@ -104,7 +115,7 @@ def meta(key, bank=None):
 def render(key, out, log=print):
     bank = load()
     c = bank["chats"][key]
-    o = order_of(bank)
+    o = order_of(bank) + bank.get("order_mix", [])
     k = o.index(key) if key in o else 0
     q = QUOTES.resolve()
     out = Path(out).resolve()
@@ -113,7 +124,8 @@ def render(key, out, log=print):
     import render_fun
     c = dict(c)
     c["msgs"] = [tuple(m) for m in c["msgs"]]
-    v = dict(chat=key, chat_data=c, seed=7100 + k, music=MUSIC[k % len(MUSIC)], **UI)
+    ui = {**UI, **bank.get("ui", {}), **c.pop("ui", {})}     # 13.12: название и подписи — из банка, без команды на сервере
+    v = dict(chat=key, chat_data=c, seed=7100 + k, music=MUSIC[k % len(MUSIC)], **ui)
     return render_fun.render_chat(v, str(out), log)
 
 

@@ -472,7 +472,7 @@ def run_chat(BASE, cfg, log, notify, state, state_f, test, no_youtube):
     import kz_chats
     kz_chats.refresh(log)
     bank = kz_chats.load()
-    key = kz_chats.next_key(state, bank)
+    key = (kz_chats.mix_key(state, bank) if hasattr(kz_chats, "mix_key") else None) or kz_chats.next_key(state, bank)
     if not key:
         log("Переписки кончились — вместо них «1000 шарик»")
         notify("Переписки на казахском кончились — вышел «1000 шарик». Нужны новые в kz_chat_bank.py")
@@ -503,6 +503,8 @@ def run_chat(BASE, cfg, log, notify, state, state_f, test, no_youtube):
         except Exception as e:
             log(f"YouTube: ошибка {e}")
             notify(f"Переписка №{no} собрана, но не выложена: {e}")
+    if link and cfg.get("first_comment", True) and bank.get("first_comment"):
+        post_first_comment(link, bank["first_comment"], log, tries=2, pause=30)   # 13.12: вопрос зрителям под переписку
     if link or not want_yt:
         state.setdefault("chat_done", []).append(key)
         state["n_done"] = state.get("n_done", 0) + 1
