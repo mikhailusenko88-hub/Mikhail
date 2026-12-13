@@ -76,8 +76,10 @@ if os.environ.get("DUB_SRC"):
     _k = os.environ["DUB_SRC"].strip()
     # 06.12.2026: src=<ключ> — набор из geroi.json → src.<ключ> (пробы ночного улучшения языков, например src=id_pt4)
     G["src"][LANG] = dict(SRC_PRESET.get(_k) or (G["src"].get(_k) if not _k.startswith("{") else None) or json.loads(_k))
-    for _h in G["heroes"].values():
-        (_h.get("src") or {}).pop(LANG, None)
+    # 13.12.2026: «keep_heroes»: true в наборе — свои голоса героев этого языка остаются (Топа pm_alex/em_alex в pt/es), меняется только общий голос и его настройки
+    if not G["src"][LANG].get("keep_heroes"):
+        for _h in G["heroes"].values():
+            (_h.get("src") or {}).pop(LANG, None)
 # 06.12.2026: набор голоса может нести свой порог подгонки высоты после перекраски (как pitch_thr.<язык>) — для проб без правки основного
 if "pitch_thr" in G["src"].get(LANG, {}):
     G.setdefault("pitch_thr", {})[LANG] = float(G["src"][LANG]["pitch_thr"])
