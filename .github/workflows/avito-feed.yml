@@ -64,6 +64,16 @@ jobs:
             python3 avito/yml_prices.py mebel/0f7s1eez/yml.xml | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
+      # С 13.12.2026: фид товаров ВКонтакте 0f7s1eez/vk.xml → https://nashdekor.ru/vk.xml
+      # (группа vk.ru/nashdekorspb грузит товары по этой ссылке). Собирается из yml.xml после цен из CRM.
+      # Если сборка не вышла — остальные фиды всё равно публикуются, на сайте остаётся прежний vk.xml.
+      - name: Фид ВКонтакте из фида Яндекс Товаров
+        continue-on-error: true
+        run: |
+          if [ -f mebel/0f7s1eez/yml.xml ] && [ -f avito/feed_vk.py ]; then
+            python3 avito/feed_vk.py mebel/0f7s1eez/yml.xml mebel/0f7s1eez/vk.xml | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Наличие из фида на страницах товаров и разделов
         run: |
           if [ -f mebel/0f7s1eez/yml.xml ] && [ -f avito/stock_pages.py ]; then
@@ -76,7 +86,7 @@ jobs:
             cp new_avito.xml mebel/0f7s1eez/avito.xml
           fi
           cd mebel
-          if git diff --quiet -- 0f7s1eez/avito.xml 0f7s1eez/yml.xml 0f7s1eez/p 0f7s1eez/catalog; then
+          if git diff --quiet -- 0f7s1eez/avito.xml 0f7s1eez/yml.xml 0f7s1eez/vk.xml 0f7s1eez/p 0f7s1eez/catalog; then
             echo "Фиды не изменились — публиковать нечего." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
@@ -84,6 +94,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add 0f7s1eez/avito.xml
           [ -f 0f7s1eez/yml.xml ] && git add 0f7s1eez/yml.xml
+          [ -f 0f7s1eez/vk.xml ] && git add 0f7s1eez/vk.xml
           git add 0f7s1eez/p 0f7s1eez/catalog
           git commit -q -m "Фиды Авито и Яндекс Товаров: цены и наличие из CRM ($(date -u +'%Y-%m-%d %H:%M') UTC)"
           for i in 1 2 3; do
