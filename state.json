@@ -2186,6 +2186,16 @@
    "link": "https://youtube.com/shorts/qIC4Cn1bvSY",
    "title": "Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 2,
+   "league": "chat",
+   "no": 27,
+   "final": false,
+   "link": "https://youtube.com/shorts/nZ0m8a1GvEA",
+   "title": "Oila guruhi: «Bu xabarni 10 kishiga yuboring» 😂 Yozishma · Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2422,7 +2432,12 @@
   "Ugxn4oIvtoXtZtyWI7Z4AaABAg",
   "UgxBn0SyoRePkG6i40l4AaABAg",
   "Ugw9rjMSp15Sp_YQ7f54AaABAg",
-  "UgxJd1Vznl9LLaiMwLx4AaABAg"
+  "UgxJd1Vznl9LLaiMwLx4AaABAg",
+  "UgxCz-sGfxEe7JlAX914AaABAg",
+  "Ugzs1jUScFvFtRVDkHp4AaABAg",
+  "UgyYuHpzvQ3PMjL6gS94AaABAg",
+  "UgyBq4YetttD01xH8tF4AaABAg",
+  "UgyFJcvzuoO5dOUx1xt4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3130,7 +3145,8 @@
   "uz_xotin_chegirma",
   "uz_kelin_maqtov",
   "uz_buvi_video",
-  "uz_oyi_onlayn"
+  "uz_oyi_onlayn",
+  "uz_guruh_xabar"
  ],
  "long_done": [
   "toy_1"

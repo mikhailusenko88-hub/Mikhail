@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-13 слот 1: переписка №26 uz_oyi_onlayn https://youtube.com/shorts/qIC4Cn1bvSY, за 57 с
+ВЫЛОЖЕНО 2026-12-13 слот 2: переписка №27 uz_guruh_xabar https://youtube.com/shorts/nZ0m8a1GvEA, за 53 с
 
 {
- "title": "Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Kecha soat 3 da onlayn eding. Nega uxlamading? 😠\n— Oyi, siz ham soat 3 da onlayn ekansiz 👀\n— Seni kuzatib oʻtirgandim 🙂\n\nПереписка (перевод):\n— Вчера в 3 ночи ты был онлайн. Почему не спал? 😠\n— Мам, вы тоже были онлайн в 3 ночи 👀\n— Я за тобой следила 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhi: «Bu xabarni 10 kishiga yuboring» 😂 Yozishma · Семейный чат #shorts",
+ "description": "Oila guruhi 🙂\n\nDadam: Bu xabarni 10 kishiga yuboring, omad keladi 🙏\nAkam: Dada, bu yolgʻon\nDadam: Men yubordim. Bugun pensiyam keldi 🙂\nOyim: Pensiya har oyning 5-sanasida keladi-ku\nDadam: Baribir omad 🙂\nMen: Dada, menga ham yuboring, maoshim kelsin 🤣\n\nПереписка (перевод):\nПапа: — Перешлите это 10 людям — будет удача 🙏\nБрат: — Пап, это неправда\nПапа: — Я переслал. Сегодня пенсия пришла 🙂\nМама: — Пенсия приходит каждое 5-е число\nПапа: — Всё равно удача 🙂\nЯ: — Пап, мне тоже перешли, пусть зарплата придёт 🤣\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-14:43:10 режим publish, событие workflow_dispatch
-14:43:10 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-14:43:47 комментарии: роликов просмотрено: 16, комментариев: 118
-14:43:47 комментариев новых: 10, просьб: 0
-14:43:50   переписка uz_oyi_onlayn: 3 сообщений, ролик 13.0 с
-14:44:04 переписка uz_oyi_onlayn отрендерена за 16 с
-14:44:04 переписка №26: uz_oyi_onlayn (chat/uz_oyi_onlayn.mp4, 2.5 МБ)
-14:44:06 YouTube: https://youtube.com/shorts/qIC4Cn1bvSY
-14:44:07 в плейлисте
-14:44:07 статус: public uploaded
+16:35:24 режим publish, событие workflow_dispatch
+16:35:24 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:54 комментарии: роликов просмотрено: 16, комментариев: 120
+16:35:54 комментариев новых: 5, просьб: 0
+16:35:56   переписка uz_guruh_xabar: 6 сообщений, ролик 21.4 с
+16:36:14 переписка uz_guruh_xabar отрендерена за 20 с
+16:36:14 переписка №27: uz_guruh_xabar (chat/uz_guruh_xabar.mp4, 1.7 МБ)
+16:36:16 YouTube: https://youtube.com/shorts/nZ0m8a1GvEA
+16:36:17 в плейлисте
+16:36:17 статус: public uploaded
