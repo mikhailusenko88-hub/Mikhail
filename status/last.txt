@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-13 слот 2: переписка №15 hi_saas_daal https://youtube.com/shorts/g4ae0GRo2jM, за 34 с
+ВЫЛОЖЕНО 2026-12-13 слот 3: переписка №16 hi_dadi_haldi https://youtube.com/shorts/M_8_pKfO77o, за 23 с
 
 {
- "title": "Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts",
- "description": "Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat\n\nMummy ji: Bahu, aaj daal mein namak zyada tha\nMain: Sorry mummy ji, kal kam daalungi\nMummy ji: Haan, dhyaan rakhna 🙂\nMain: Ji\nMain: Waise aaj daal aapne banayi thi 🙂\nMummy ji: …\nMummy ji: Bahu, aaj dinner bahar karte hain 😍\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
+ "title": "Dadi vs Doctor 😂 | Desi Family Chat #shorts",
+ "description": "Dadi vs Doctor 😂 | Desi Family Chat\n\nDadi: Beta, khaansi hai?\nMain: Haan dadi, thodi si\nDadi: Haldi wala doodh pi\nMain: Doctor ne dawai di hai\nDadi: Doctor ko kya pata\nMain: Dadi, doctor MBBS hai\nDadi: Maine 5 bachche bade kiye hain. Haldi doodh pi 😠\nMain: Ji dadi 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:30:34 режим publish, событие workflow_dispatch
-17:30:35 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:30:37   переписка hi_saas_daal: 7 сообщений, ролик 20.1 с
-17:31:05 переписка №15 hi_saas_daal отрендерена за 31 с (2.6 МБ)
-17:31:07 YouTube: https://youtube.com/shorts/g4ae0GRo2jM
-17:31:08 в плейлисте
-17:31:08 статус: public uploaded
+21:30:29 режим publish, событие workflow_dispatch
+21:30:30 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:30:32   переписка hi_dadi_haldi: 8 сообщений, ролик 20.7 с
+21:30:50 переписка №16 hi_dadi_haldi отрендерена за 20 с (4.4 МБ)
+21:30:52 YouTube: https://youtube.com/shorts/M_8_pKfO77o
+21:30:52 в плейлисте
+21:30:53 статус: public uploaded
