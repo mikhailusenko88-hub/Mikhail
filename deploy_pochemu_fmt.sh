@@ -5,7 +5,7 @@
 #   … | bash -s -- --off   — выключить (вернуть run_daily.py как был)
 # Безопасно: прежний run_daily.py хранится как run_daily.py.bak-fmt; при любой ошибке всё возвращается.
 set -u
-RAW=https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot
+RAW=${RAW:-https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot}
 MARK="# --- тест форматов (H64)"
 OFF=0; for a in "$@"; do [ "$a" = "--off" ] && OFF=1; done
 fail() { echo "!! $1"; echo "НЕ ВСТАЛО — на сервере ничего не изменено"; exit 1; }
