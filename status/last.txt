@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-14 слот 3: переписка №19 hi_saas_remote https://youtube.com/shorts/VvEAZeKVSIQ, за 29 с
+ТЕСТ ОК: переписка №20 hi_group_shaadi собрана (не выложена)
 
 {
- "title": "Saas: «Remote kahan hai?» 😂 | Desi Family Chat #shorts",
- "description": "Saas: «Remote kahan hai?» 😂 | Desi Family Chat\n\nMummy ji: Bahu, remote kahan hai?\nMain: Mummy ji, Papa ji ke paas\nMummy ji: Unse le lo\nMain: Wo match dekh rahe hain\nMummy ji: Mera serial shuru ho gaya 😠\nMain: Mummy ji, phone pe dekh lo\nMummy ji: Bahu tum bahut smart ho 😍\nMummy ji: Ab Papa ji ka phone charging se nikaal do 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
+ "title": "Family group mein shaadi ka card 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
+ "description": "Family group mein shaadi ka card 😂 | Desi Family Group Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMamaji: Pinky ki shaadi 12 Feb ko 😍\nMummy: Badhai ho 🙏\nPapa: Badhai 🙏\nChotu: Mamaji, DJ hoga?\nMamaji: Haan beta\nChotu: Aur biryani?\nMamaji: Haan\nChotu: Toh mera naam 3 baar likh lo 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,6 @@
 }
 
 --- журнал (время Индии) ---
-21:30:32 режим publish, событие workflow_dispatch
-21:30:33 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:35   переписка hi_saas_remote: 8 сообщений, ролик 23.1 с
-21:30:58 переписка №19 hi_saas_remote отрендерена за 25 с (2.1 МБ)
-21:31:00 YouTube: https://youtube.com/shorts/VvEAZeKVSIQ
-21:31:01 в плейлисте
-21:31:01 статус: public uploaded
+04:06:36 режим test, событие push
+04:06:39   переписка hi_group_shaadi: 8 сообщений, ролик 17.3 с
+04:06:56 переписка №20 hi_group_shaadi отрендерена за 20 с (3.3 МБ)
