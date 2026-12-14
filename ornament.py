@@ -1062,9 +1062,9 @@ if SNOW or SANTA:                                # украшения без ф�
                 o_.scale = (o_.scale[0], o_.scale[1], o_.scale[0] * k_)
                 o_.keyframe_insert("scale", frame=f_)
     if SANTA and FACE == "penguin":              # пингвин: глаза, клюв, щёчки, шарф, лапки, колпак Санты; на «hey!» колпак подпрыгивает и крутится, хвост шарфа машет
-        m_or = pmat("beak", **{"Base Color": (1.0, 0.36, 0.02, 1), "Roughness": 0.3, "Coat Weight": 0.8, "Coat Roughness": 0.05})
+        m_or = pmat("beak", **{"Base Color": (0.90, 0.20, 0.008, 1), "Roughness": 0.3, "Coat Weight": 0.8, "Coat Roughness": 0.05})
         m_ck = pmat("cheek", **{"Base Color": (0.95, 0.30, 0.42, 1), "Roughness": 0.5})
-        m_sc = pmat("scarf", **{"Base Color": (0.62, 0.01, 0.03, 1), "Roughness": 0.85, "Specular IOR Level": 0.2, "Sheen Weight": 0.8, "Sheen Roughness": 0.5})
+        m_sc = pmat("scarf", **{"Base Color": (0.48, 0.004, 0.016, 1), "Roughness": 0.6, "Specular IOR Level": 0.3, "Sheen Weight": 0.12, "Sheen Roughness": 0.5})   # глубокий красный: сильный sheen под мягким светом делал его розовым
         m_fur = pmat("fur", **{"Base Color": (0.93, 0.93, 0.95, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})
         m_hl = pmat("hl", **{"Base Color": (1, 1, 1, 1), "Roughness": 0.2, "Emission Color": (1, 1, 1, 1), "Emission Strength": 1.5})
         ze = ROWZ[int(A.get("eyerow", "4"))] + float(A.get("eyez", "0.012"))
