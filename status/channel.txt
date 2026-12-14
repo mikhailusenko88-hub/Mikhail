@@ -3,25 +3,35 @@
 Название: Ghar Ki Chat
 Адрес: @gharkichathindi
 Ссылка: https://www.youtube.com/channel/UCCRN6OoNQydbry0DY2JHLiw
-Страна: — НЕ УКАЗАНА
-Ключевые слова: — нет
+Страна: KZ
+Ключевые слова: "ghar ki chat" "family chat" "whatsapp chat" "chat story" "funny chat" hinglish "saas bahu" "mummy papa" "family group" "hindi comedy" "desi family" shorts
 Для детей: None (сам указал: None)
-Фото: https://yt3.ggpht.com/ytc/AIdro_kVfxBemKTXVOvYzuHj3r_aqBBGDF_m8iUtvR9qB3klUkFKm43FfQihtLRU7-euWiffJg=s800-c-k-c0x00ffffff-no-rj
+Фото: https://yt3.ggpht.com/EbQ-raf0PE6VkV11ereAOPcRjAN_1kfjpJBcZZXf8UIWHc0s4WLzT7oUA-mohq3_idnpY0Xj=s800-c-k-c0x00ffffff-no-rj
 Шапка: есть
-Подписчики: 0 · роликов: 1
+Подписчики: 4 · роликов: 19
 Описание:
-— пусто
+Ghar Ki Chat 😂 — har ghar ki family chats!
+
+Mummy ka "khana khaya?", Papa ke good morning forwards, Saas-Bahu ki baatein, Bhai-Behen ki ladai aur family group ka drama — sab kuch ek chat mein.
+
+📱 Roz 3 nayi chats — 12:30 PM, 6 PM aur 10 PM (IST)
+👇 Aapke ghar mein bhi aisa hota hai? Comment karo
+❤️ Subscribe karo aur family group mein share karo
+
+Sab chats aur kirdaar kaalpanik hain — bas hasne ke liye.
+
+#gharkichat #familychat #chatstory #funnychat #hinglish
 
 --- журнал (время Индии) ---
-02:41:15 режим branding, событие push
-02:41:16 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-02:41:18 баннер: 200 {
+04:04:11 режим branding, событие push
+04:04:11 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+04:04:12 баннер: 200 {
   "kind": "youtube#channelBannerResource",
   "etag": "9cPOKVKbnhiIMLsPIyBgOZJ8HKc",
   "url": "https://yt3.googleusercontent.com/SShQRyNvwZ8jgLVfhzzlk-9ptoCbuioTlHrEW1pQ1fR-wRoK4kSrC1mKcXs0dhASDm70uo
-02:41:18 канал: 200 {
+04:04:13 канал: 200 {
   "kind": "youtube#channel",
-  "etag": "UBm2xJr0H-HLo6LwwgpOIIAGGK8",
+  "etag": "YkkiJ_Q-Pvj_UwF92PrS3LU0ZWk",
   "id": "UCCRN6OoNQydbry0DY2JHLiw",
   "brandingSettings": {
     "channel": {
