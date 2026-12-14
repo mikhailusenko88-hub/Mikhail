@@ -1,0 +1,280 @@
+{
+ "ok": true,
+ "notes": [],
+ "file": {
+  "mb": 475.6,
+  "dur": 574.4,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 573.9,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg",
+   "list_04.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 574,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 166.5
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 3.2,
+  "peak_db": -1.3,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 96.4,
+  "lines": 138,
+  "by_hero": {
+   "Рон": 96.8,
+   "Филя": 92.5,
+   "Барсик": 97.2,
+   "Пик": 96.2,
+   "Топа": 98.6
+  },
+  "worst": [
+   {
+    "t": 101.554,
+    "name": "Пик",
+    "text": "Т-с-с…",
+    "ok": 0,
+    "n": 2,
+    "miss": [
+     "т",
+     "с"
+    ],
+    "heard": "ха ха ха ха до свидания бурвар",
+    "second": true
+   },
+   {
+    "t": 239.252,
+    "name": "Пик",
+    "text": "Догадка Топы верная!",
+    "ok": 1,
+    "n": 3,
+    "miss": [
+     "догадка",
+     "топы"
+    ],
+    "heard": "такая ткотопа верная ура"
+   },
+   {
+    "t": 119.16,
+    "name": "Пик",
+    "text": "Догадка Фили не подошла.",
+    "ok": 2,
+    "n": 4,
+    "miss": [
+     "фили",
+     "не"
+    ],
+    "heard": "догадка селина подошла эхо"
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 227.0,
+   "range_st": 5.6,
+   "hnr": 12.8,
+   "jitter": 2.5,
+   "shimmer": 9.6,
+   "F1": 463.0,
+   "F2": 2079.0,
+   "F3": 3311.0,
+   "bright": -12.5,
+   "air": -14.1,
+   "cog": 628.0,
+   "rate": 4.3,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.2
+  },
+  "Пик": {
+   "f0": 361.0,
+   "range_st": 9.2,
+   "hnr": 13.6,
+   "jitter": 1.9,
+   "shimmer": 8.6,
+   "F1": 636.0,
+   "F2": 1904.0,
+   "F3": 3476.0,
+   "bright": -15.3,
+   "air": -19.3,
+   "cog": 846.0,
+   "rate": 5.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.2
+  },
+  "Рон": {
+   "f0": 241.0,
+   "range_st": 7.6,
+   "hnr": 13.7,
+   "jitter": 2.0,
+   "shimmer": 8.1,
+   "F1": 467.0,
+   "F2": 1774.0,
+   "F3": 3581.0,
+   "bright": -13.4,
+   "air": -14.4,
+   "cog": 766.0,
+   "rate": 4.2,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.8
+  },
+  "Топа": {
+   "f0": 159.0,
+   "range_st": 5.7,
+   "hnr": 11.0,
+   "jitter": 3.0,
+   "shimmer": 11.1,
+   "F1": 479.0,
+   "F2": 2020.0,
+   "F3": 3373.0,
+   "bright": -15.6,
+   "air": -25.7,
+   "cog": 560.0,
+   "rate": 4.0,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 98.6
+  },
+  "Филя": {
+   "f0": 293.0,
+   "range_st": 5.6,
+   "hnr": 14.7,
+   "jitter": 1.9,
+   "shimmer": 8.0,
+   "F1": 550.0,
+   "F2": 2035.0,
+   "F3": 3212.0,
+   "bright": -15.3,
+   "air": -22.9,
+   "cog": 672.0,
+   "rate": 4.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 92.5
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 63,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 255,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 11.2,
+   "Филя": 7.0,
+   "Рон": 9.1,
+   "Барсик": 9.1,
+   "Пик": 6.3
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 5794,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 573.8982727272727,
+   "video": "video/Кот Барсик - 66. Почему в животе урчит!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "0c99ea9",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 65.9,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 15,
+    "e": 141,
+    "b": 8,
+    "w": 2,
+    "n": 14340,
+    "at": 14340,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 156,
+   "voiceFail": 0,
+   "voiceSec": 86,
+   "ttsSec": 1,
+   "frames": 15022,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.3,
+   "lufs_out": -15.2,
+   "gain_db": 9.9
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 66,
+   "title": "Почему в животе урчит?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
