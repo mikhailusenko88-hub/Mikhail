@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-14 слот 1: переписка №30 uz_guruh_navbat https://youtube.com/shorts/H6zbrOYeTxI, за 59 с
+ВЫЛОЖЕНО 2026-12-14 слот 2: переписка №31 uz_dada_internet https://youtube.com/shorts/0EcLxVIKxcc, за 58 с
 
 {
- "title": "Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nOyim: Bugun idishni kim yuvadi?\nAkam: Men ishdaman\nSinglim: Ertaga imtihonim bor\nUkam: Men kasalman 😅\nOyim: Yaxshi. Unda tortni yolgʻiz oʻzim yeyman 🎂\nUkam: Tuzalib qoldim! 🙂\nAkam: Ishdan chiqdim! 🙂\n\nПереписка (перевод):\nМама: — Кто сегодня моет посуду?\nБрат: — Я на работе\nСестрёнка: — У меня завтра экзамен\nМладший брат: — Я болею 😅\nМама: — Хорошо. Тогда торт съем одна 🎂\nМладший брат: — Я выздоровел! 🙂\nБрат: — Ушёл с работы! 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Dadam yozdi: «Internet ishlamayapti» 😁 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Sardor, internet ishlamayapti\n— Routerni oʻchirib yoqing, dada\n— Router qaysi biri?\n— Chiroqlari yonib turadigan quti\n— Topdim. Hammasini oʻchirdim\n— Endi televizor ham, muzlatgich ham ishlamayapti 😅\n— Dada, siz svetni oʻchiribsiz 🤣\n\nПереписка (перевод):\n— Сардор, интернет не работает\n— Выключите и включите роутер, пап\n— Который роутер?\n— Коробка с лампочками\n— Нашёл. Всё выключил\n— Теперь и телевизор, и холодильник не работают 😅\n— Пап, вы электричество выключили 🤣\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:36:03 режим publish, событие workflow_dispatch
-13:36:03 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:31 комментарии: роликов просмотрено: 16, комментариев: 113
-13:36:31 из комментария добавлен: Kogon (cities)
-13:36:31 комментариев новых: 23, просьб: 1
-13:36:35   переписка uz_guruh_navbat: 7 сообщений, ролик 19.5 с
-13:36:59 переписка uz_guruh_navbat отрендерена за 28 с
-13:36:59 переписка №30: uz_guruh_navbat (chat/uz_guruh_navbat.mp4, 3.1 МБ)
-13:37:01 YouTube: https://youtube.com/shorts/H6zbrOYeTxI
-13:37:02 в плейлисте
-13:37:02 статус: public uploaded
+16:35:30 режим publish, событие workflow_dispatch
+16:35:30 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:03 комментарии: роликов просмотрено: 16, комментариев: 110
+16:36:03 комментариев новых: 3, просьб: 0
+16:36:06   переписка uz_dada_internet: 7 сообщений, ролик 22.1 с
+16:36:25 переписка uz_dada_internet отрендерена за 21 с
+16:36:25 переписка №31: uz_dada_internet (chat/uz_dada_internet.mp4, 4.8 МБ)
+16:36:27 YouTube: https://youtube.com/shorts/0EcLxVIKxcc
+16:36:28 в плейлисте
+16:36:28 статус: public uploaded

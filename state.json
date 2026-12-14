@@ -2231,6 +2231,16 @@
    "link": "https://youtube.com/shorts/H6zbrOYeTxI",
    "title": "Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 2,
+   "league": "chat",
+   "no": 31,
+   "final": false,
+   "link": "https://youtube.com/shorts/0EcLxVIKxcc",
+   "title": "Dadam yozdi: «Internet ishlamayapti» 😁 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2512,7 +2522,10 @@
   "Ugx2EgNJHxMvwQW-Bmp4AaABAg",
   "Ugz6yJond6QvRWtXVfR4AaABAg",
   "Ugwx5bQDY-jxz5qg8qt4AaABAg",
-  "UgyYmgOlCOMR8h_kh5J4AaABAg"
+  "UgyYmgOlCOMR8h_kh5J4AaABAg",
+  "UgzY46joPzsigRKUxZp4AaABAg",
+  "UgzhQRLony8c4nv_Hal4AaABAg",
+  "UgygVEf-AxhqBAuvJrN4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3224,7 +3237,8 @@
   "uz_guruh_xabar",
   "uz_xotin_choyxona",
   "uz_kuyov",
-  "uz_guruh_navbat"
+  "uz_guruh_navbat",
+  "uz_dada_internet"
  ],
  "long_done": [
   "toy_1"
