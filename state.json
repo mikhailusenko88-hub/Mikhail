@@ -2206,6 +2206,16 @@
    "link": "https://youtube.com/shorts/XLvZ_N7Lo64",
    "title": "Xotinim: «Qachon kelasiz?» 😂 Yozishma · Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 4,
+   "league": "chat",
+   "no": 29,
+   "final": false,
+   "link": "https://youtube.com/shorts/Z3ctME0RZ0o",
+   "title": "Qaynonam yozdi: «Ozgina ish bor» 😅 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3174,7 +3184,8 @@
   "uz_buvi_video",
   "uz_oyi_onlayn",
   "uz_guruh_xabar",
-  "uz_xotin_choyxona"
+  "uz_xotin_choyxona",
+  "uz_kuyov"
  ],
  "long_done": [
   "toy_1"
