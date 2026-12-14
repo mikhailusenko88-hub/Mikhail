@@ -34,7 +34,7 @@ def apply(y, banner="brand/banner.png", log=print):
                      timeout=30).json()["items"][0]
     br = c.get("brandingSettings", {})
     ch = dict(br.get("channel", {}))
-    ch.update(description=DESCRIPTION, keywords=KEYWORDS, defaultLanguage="hi", country="IN")   # страна — 15.12.2026
+    ch.update(description=DESCRIPTION, keywords=KEYWORDS, defaultLanguage="hi")
     body = {"id": c["id"], "brandingSettings": {"channel": ch}}
     if url:
         body["brandingSettings"]["image"] = {"bannerExternalUrl": url}
