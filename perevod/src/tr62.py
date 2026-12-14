@@ -687,6 +687,12 @@ T = [
  "दोस्तो! मैं ख़ाली कमरे में गया और पुकारा: “हैलो!” और किसी ने जवाब दिया: “हैलो!”", "Leute! Ich bin in ein leeres Zimmer gegangen und hab gerufen: „Hallo!“ Und jemand hat geantwortet: „Hallo!“", "Les amis ! Je suis entré dans une pièce vide, et j'ai appelé : « Coucou ! » Et quelqu'un m'a répondu : « Coucou ! »",
  "يا أصدقاء! دخلت غرفة فارغة وناديت: مرحبا! فأجابني أحد: مرحبا!", "みんな！からっぽの、へやで、「おーい！」って、よんだら、だれかが、「おーい！」って、こたえたの！",
  "Arkadaşlar, boş odaya girip “Hey!” diye seslendim, biri de bana “Hey!” dedi!", "Teman-teman! Aku masuk kamar kosong dan memanggil: “Halo!” Lalu ada yang menjawab: “Halo!”"),
+# 14.12: реплика в сборке 62b — без кавычек и с «тоже» (сценарий scripts/62b.txt, строка 189)
+("Ребята! Я зашёл в пустую комнату и позвал: Ау! А мне кто-то тоже ответил: Ау!",
+ "Guys! I went into an empty room and called, Hello! And someone answered me too, Hello!", "¡Chicos! Entré a un cuarto vacío y llamé: ¡Hola! Y alguien también me respondió: ¡Hola!", "Pessoal! Eu entrei no quarto vazio e chamei: Alô! E alguém também me respondeu: Alô!",
+ "दोस्तो! मैं ख़ाली कमरे में गया और पुकारा: हैलो! और किसी ने भी मुझे जवाब दिया: हैलो!", "Leute! Ich bin in ein leeres Zimmer gegangen und hab gerufen: Hallo! Und jemand hat mir auch geantwortet: Hallo!", "Les amis ! Je suis entré dans une pièce vide, et j'ai appelé : Coucou ! Et quelqu'un m'a répondu aussi : Coucou !",
+ "يا أصدقاء! دخلت غرفة فارغة وناديت: مرحبا! فأجابني أحد أيضا: مرحبا!", "みんな！からっぽの、へやで、おーい！って、よんだら、だれかも、おーい！って、こたえたの！",
+ "Arkadaşlar, boş odaya girip Hey! diye seslendim, biri de bana Hey! dedi!", "Teman-teman! Aku masuk kamar kosong dan memanggil: Halo! Lalu ada yang menjawab juga: Halo!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
 
