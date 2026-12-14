@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-13 слот 3: переписка №16 hi_dadi_haldi https://youtube.com/shorts/M_8_pKfO77o, за 23 с
+ВЫЛОЖЕНО 2026-12-14 слот 1: переписка №17 hi_papa_match https://youtube.com/shorts/ZbpAj-nrERM, за 31 с
 
 {
- "title": "Dadi vs Doctor 😂 | Desi Family Chat #shorts",
- "description": "Dadi vs Doctor 😂 | Desi Family Chat\n\nDadi: Beta, khaansi hai?\nMain: Haan dadi, thodi si\nDadi: Haldi wala doodh pi\nMain: Doctor ne dawai di hai\nDadi: Doctor ko kya pata\nMain: Dadi, doctor MBBS hai\nDadi: Maine 5 bachche bade kiye hain. Haldi doodh pi 😠\nMain: Ji dadi 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
+ "title": "Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts",
+ "description": "Papa ko match nahi dekhne diya 😂 | Desi Family Chat\n\nPapa: India jeet raha hai?\nMain: Haan papa, 2 ball pe 4 run chahiye\nPapa: Score batate rehna\nMain: Aap TV pe dekh lo na\nPapa: Tumhari mummy ne serial laga diya hai 😅\nMain: Remote le lo\nPapa: Remote unke paas hai. Aur himmat mere paas nahi 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:30:29 режим publish, событие workflow_dispatch
-21:30:30 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:32   переписка hi_dadi_haldi: 8 сообщений, ролик 20.7 с
-21:30:50 переписка №16 hi_dadi_haldi отрендерена за 20 с (4.4 МБ)
-21:30:52 YouTube: https://youtube.com/shorts/M_8_pKfO77o
-21:30:52 в плейлисте
-21:30:53 статус: public uploaded
+12:00:31 режим publish, событие workflow_dispatch
+12:00:31 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:35   переписка hi_papa_match: 7 сообщений, ролик 21.4 с
+12:01:00 переписка №17 hi_papa_match отрендерена за 28 с (1.5 МБ)
+12:01:02 YouTube: https://youtube.com/shorts/ZbpAj-nrERM
+12:01:02 в плейлисте
+12:01:02 статус: public uploaded
