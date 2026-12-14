@@ -1,18 +1,18 @@
-# gharkichathindi  (@gharkichathindi)
-Проверено: 2026-12-14 22:13 UTC
+# Ghar Ki Chat  (@gharkichathindi)
+Проверено: 2026-12-14 22:14 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
 - 2026-12-14 16:01 · 575 просм. · Saas: «Remote kahan hai?» 😂 | Desi Family Chat #shorts · VvEAZeKVSIQ
-- 2026-12-14 12:01 · 912 просм. · Mummy: «Hostel ka khana kaisa hai?» ❤️ | Desi Family Chat #shorts · wWAgmWljFoQ
-- 2026-12-14 06:31 · 943 просм. · Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts · ZbpAj-nrERM
-- 2026-12-13 16:01 · 993 просм. · Dadi vs Doctor 😂 | Desi Family Chat #shorts · M_8_pKfO77o
-- 2026-12-13 12:01 · 1091 просм. · Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts · g4ae0GRo2jM
+- 2026-12-14 12:01 · 653 просм. · Mummy: «Hostel ka khana kaisa hai?» ❤️ | Desi Family Chat #shorts · wWAgmWljFoQ
+- 2026-12-14 06:31 · 999 просм. · Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts · ZbpAj-nrERM
+- 2026-12-13 16:01 · 1003 просм. · Dadi vs Doctor 😂 | Desi Family Chat #shorts · M_8_pKfO77o
+- 2026-12-13 12:01 · 1093 просм. · Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts · g4ae0GRo2jM
 - 2026-12-13 06:31 · 1214 просм. · Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts · sI6tQ960iGw
 - 2026-12-12 16:02 · 1223 просм. · Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat #shorts · sObDTDILKZE
 - 2026-12-12 12:01 · 1041 просм. · Chachi: «Salary kitni hai?» 😂 | Family WhatsApp Chat #shorts · 0t34n--_Bb8
-- 2026-12-12 06:31 · 4001 просм. · Nani: «Halka sa khana banaungi» 😂 | Family WhatsApp Chat #shorts · RNAejLJtAXQ
+- 2026-12-12 06:31 · 4007 просм. · Nani: «Halka sa khana banaungi» 😂 | Family WhatsApp Chat #shorts · RNAejLJtAXQ
 - 2026-12-11 18:05 · 126 просм. · Wifi ka password badal gaya 😳 | Family WhatsApp Chat #shorts · e69cBZthmGg
 - 2026-12-11 12:42 · 1319 просм. · Dost ke ghar rukne ka plan… 😂 | Family WhatsApp Chat #shorts · KIMaSFhevhc
 - 2026-12-11 06:31 · 1063 просм. · Papa ka 6 minute ka voice note 😂 | Family WhatsApp Chat #shorts · MpMovaZVArM
