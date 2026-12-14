@@ -2,11 +2,11 @@ URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx/1.30.7
-Date: Sun, 13 Dec 2026 05:50:37 GMT
+Date: Mon, 14 Dec 2026 05:55:35 GMT
 Content-Type: text/html; charset=utf-8
 Content-Length: 83137
 Connection: close
-Set-Cookie: stel_ssid=c1a6270ea45d87efc7_3844888520342153930; expires=Mon, 14 Dec 2026 05:50:37 GMT; path=/; samesite=None; secure; HttpOnly
+Set-Cookie: stel_ssid=c8d1dc1e64c64b8b4c_3273634484353675386; expires=Tue, 15 Dec 2026 05:55:34 GMT; path=/; samesite=None; secure; HttpOnly
 Pragma: no-cache
 Cache-control: no-store
 X-Frame-Options: SAMEORIGIN
@@ -87,11 +87,11 @@ Strict-Transport-Security: max-age=35768000
  Читать статью 
  Все молдинги 
  Наш декор — стеновые панели и молдинги 
- 1 view 16:00 
+ 2 views 16:00 
  Наш декор — стеновые панели и молдинги 
  Как отрезать угол потолочного плинтуса 
 Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
- 1 view 16:00 
+ 2 views 16:00 
  Читать статью 
  Потолочные плинтусы 
  Наш декор — стеновые панели и молдинги 
@@ -99,7 +99,7 @@ Strict-Transport-Security: max-age=35768000
 Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
 В статье — что это за материал на самом деле и чего от него ждать.
 На фото — 3D-визуализация.
- 1 view 17:00 
+ 2 views 17:00 
  Читать статью
 
 ССЫЛКИ:
@@ -109,7 +109,7 @@ Strict-Transport-Security: max-age=35768000
 //telegram.org/css/font-roboto.css?1
 //telegram.org/css/telegram-web.css?39
 //telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=c1a6270ea45d87efc7_3844888520342153930
+//telegram.org/dl?tme=c8d1dc1e64c64b8b4c_3273634484353675386
 //telegram.org/faq
 //telegram.org/img/apple-touch-icon.png
 //telegram.org/img/favicon-16x16.png
