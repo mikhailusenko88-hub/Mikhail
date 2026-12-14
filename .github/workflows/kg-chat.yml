@@ -1,0 +1,52 @@
+name: Үй-бүлө чаты — семейные переписки (Кыргызстан)
+
+on:
+  schedule:
+    - cron: "22 6 * * *"    # 12:22 Бишкек → ролик к 13:00
+    - cron: "47 6 * * *"    # повтор, если GitHub пропустил
+    - cron: "22 10 * * *"   # 16:22 Бишкек → к 17:00
+    - cron: "47 10 * * *"
+    - cron: "22 13 * * *"   # 19:22 Бишкек → к 20:00 (вечер)
+    - cron: "47 13 * * *"
+  push:
+    branches: [kg-chat]
+    paths: [request.txt]
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "extra — ещё один ролик сейчас; schedule — как по расписанию (так зовёт будильник с сервера)"
+        type: choice
+        options: [extra, schedule]
+        default: schedule
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kg-chat
+  cancel-in-progress: false
+
+jobs:
+  chat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: kg-chat
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Подготовка
+        run: bash ci_setup.sh
+      - name: Переписка / вход
+        env:
+          FLAGBALL_YT: ${{ secrets.FLAGBALL_YT }}
+          KG_YT: ${{ secrets.KG_YT }}
+          EVENT: ${{ github.event_name }}
+          IN_KIND: ${{ inputs.kind }}
+        run: python kg_run.py
+      - name: Сохранить состояние и отчёт
+        if: always()
+        run: bash ci_commit.sh
