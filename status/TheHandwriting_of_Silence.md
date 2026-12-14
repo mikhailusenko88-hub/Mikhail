@@ -1,15 +1,16 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-13 21:48 UTC
+Проверено: 2026-12-14 14:36 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
+- Шапка: 44 подписчика · 90 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
 - 2026-12-13 15:00 · 3 просм. · Телефон умнее меня… и это уже пугает! 😂 | Digital Life Problems #Shorts · dDddEiOLdXs
 - 2026-12-12 15:00 · 4 просм. · Я просто кивнул… а ты уже всё решил? 😂 | Everyday Conversations #Shorts · nE2qcxH7U-M
 - 2026-12-11 15:00 · 60 просм. · Генеральная уборка пошла не по плану 😂 | Deep Cleaning #Shorts · On0-wTrMe8o
-- 2026-12-10 15:00 · 162 просм. · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
+- 2026-12-10 15:00 · 161 просм. · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
 - 2026-12-09 15:00 · 929 просм. · Голосовое на 4 минуты 😂 | A 4-Minute Voice Message #Shorts · 5LDrNEiJYMM
-- 2026-12-08 15:00 · 236 просм. · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
+- 2026-12-08 15:00 · 237 просм. · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
 - 2026-12-07 15:00 · 379 просм. · Ты поймёшь это, когда перестанешь спешить… 🤍 | Slow Down & Feel Life #Shorts · 604EboPRh4w
 - 2026-12-06 15:00 · 434 просм. · Иногда счастье — это всего один вопрос… 🤍 | How Was Your Day? #Shorts · F2hAAUoqt-o
 - 2026-12-04 21:00 · 926 просм. · И всё, не усложняйте! 😂 3 ситуации, в которых ты узнаешь себя | #Shorts · RjoWc7HFrrk

@@ -1,26 +1,30 @@
 # Oila chati  (@oilachati)
-Проверено: 2026-12-13 21:48 UTC
+Проверено: 2026-12-14 14:36 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
+- Шапка: 850 подписчиков · 31 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-13 14:48 · 9750 просм. · Xotinim: «Qachon kelasiz?» 😂 Yozishma · Переписка с женой #shorts · XLvZ_N7Lo64
-- 2026-12-13 11:36 · 13744 просм. · Oila guruhi: «Bu xabarni 10 kishiga yuboring» 😂 Yozishma · Семейный чат #shorts · nZ0m8a1GvEA
-- 2026-12-13 09:44 · 12702 просм. · Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts · qIC4Cn1bvSY
-- 2026-12-13 04:37 · 65986 просм. · Buvijon: «Ozib ketibsan» 😂 Yozishma · Переписка с бабушкой #shorts · 3OSy-A4lZyQ
-- 2026-12-12 16:01 · 150 просм. · Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati · dfYnAhvILqU
-- 2026-12-12 15:55 · 9224 просм. · Qaynonam 2 ta ovozli xabar yubordi ❤️ Yozishma · Свекровь и невестка #shorts · XmwiLxqcEGw
-- 2026-12-12 11:36 · 28393 просм. · Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts · znwFah_xH4g
-- 2026-12-12 09:20 · 40942 просм. · Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts · PFff0tssyKI
-- 2026-12-12 04:31 · 127731 просм. · Qoʻshni: «Sizlarda tuz bormi?» 😂 Yozishma · Переписка с соседкой #shorts · bKPHq23TdQY
-- 2026-12-11 14:47 · 57700 просм. · Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts · 0nMGm_pyfyM
-- 2026-12-11 11:46 · 26618 просм. · «Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts · PEJMjZvbX2E
-- 2026-12-11 08:42 · 24599 просм. · Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts · aLdEArGCEUM
-- 2026-12-10 14:41 · 92650 просм. · Oyijon: «Direktoringga salom ayt» 😂 Yozishma · Переписка с мамой #shorts · bj-9aTecneo
-- 2026-12-10 11:49 · 72436 просм. · Xotinim: «Kimga yozyapsiz?» 😂 Yozishma · Переписка с женой #shorts · I24LhLqYhqw
-- 2026-12-10 06:37 · 525802 просм. · Dadam: «Qanaqa kitob?» 😂 Yozishma · Переписка с папой #shorts · awwCqw_Lsr8
+- 2026-12-14 11:36 · 3452 просм. · Dadam yozdi: «Internet ishlamayapti» 😁 #shorts · 0EcLxVIKxcc
+- 2026-12-14 08:37 · 6426 просм. · Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts · H6zbrOYeTxI
+- 2026-12-14 04:36 · 5937 просм. · Qaynonam yozdi: «Ozgina ish bor» 😅 #shorts · Z3ctME0RZ0o
+- 2026-12-13 14:48 · 34651 просм. · Xotinim: «Qachon kelasiz?» 😂 Yozishma · Переписка с женой #shorts · XLvZ_N7Lo64
+- 2026-12-13 11:36 · 28210 просм. · Oila guruhi: «Bu xabarni 10 kishiga yuboring» 😂 Yozishma · Семейный чат #shorts · nZ0m8a1GvEA
+- 2026-12-13 09:44 · 22178 просм. · Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts · qIC4Cn1bvSY
+- 2026-12-13 04:37 · 71843 просм. · Buvijon: «Ozib ketibsan» 😂 Yozishma · Переписка с бабушкой #shorts · 3OSy-A4lZyQ
+- 2026-12-12 16:01 · 181 просм. · Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati · dfYnAhvILqU
+- 2026-12-12 15:55 · 10750 просм. · Qaynonam 2 ta ovozli xabar yubordi ❤️ Yozishma · Свекровь и невестка #shorts · XmwiLxqcEGw
+- 2026-12-12 11:36 · 29157 просм. · Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts · znwFah_xH4g
+- 2026-12-12 09:20 · 41122 просм. · Xotinim: «Bitta sumka koʻrdim» 😂 Yozishma · Переписка с женой #shorts · PFff0tssyKI
+- 2026-12-12 04:31 · 131004 просм. · Qoʻshni: «Sizlarda tuz bormi?» 😂 Yozishma · Переписка с соседкой #shorts · bKPHq23TdQY
+- 2026-12-11 14:47 · 61066 просм. · Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts · 0nMGm_pyfyM
+- 2026-12-11 11:46 · 28170 просм. · «Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts · PEJMjZvbX2E
+- 2026-12-11 08:42 · 24779 просм. · Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts · aLdEArGCEUM
 
-## Вкладка Shorts (видно всем) — 27 шт. на первой странице
+## Вкладка Shorts (видно всем) — 30 шт. на первой странице
+- ? · Dadam yozdi: «Internet ishlamayapti» 😁 #shorts · 0EcLxVIKxcc
+- ? · Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts · H6zbrOYeTxI
+- ? · Qaynonam yozdi: «Ozgina ish bor» 😅 #shorts · Z3ctME0RZ0o
 - ? · Xotinim: «Qachon kelasiz?» 😂 Yozishma · Переписка с женой #shorts · XLvZ_N7Lo64
 - ? · Oila guruhi: «Bu xabarni 10 kishiga yuboring» 😂 Yozishma · Семейный чат #shorts · nZ0m8a1GvEA
 - ? · Oyijon: «Soat 3 da onlayn eding» 😂 Yozishma · Переписка с мамой #shorts · qIC4Cn1bvSY
