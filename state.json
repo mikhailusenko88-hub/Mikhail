@@ -212,7 +212,9 @@
    "champion": null,
    "season_races": 4,
    "season": "2026-W47",
-   "new_pending": [],
+   "new_pending": [
+    "Kogon"
+   ],
    "final_season": "2026-W46",
    "champions": [
     {
@@ -303,6 +305,9 @@
      ],
      "champion": "Olmaliq"
     }
+   ],
+   "extra": [
+    "Kogon"
    ]
   },
   "cars": {
@@ -2216,6 +2221,16 @@
    "link": "https://youtube.com/shorts/Z3ctME0RZ0o",
    "title": "Qaynonam yozdi: «Ozgina ish bor» 😅 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 1,
+   "league": "chat",
+   "no": 30,
+   "final": false,
+   "link": "https://youtube.com/shorts/H6zbrOYeTxI",
+   "title": "Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2474,7 +2489,30 @@
   "UgyOGQcMholgxQXrXpx4AaABAg",
   "UgzWNKECV8hPykcU-xh4AaABAg",
   "UgxVCpBPHaF0ojO9H_94AaABAg",
-  "UgyiJbBrHnhqnddVihp4AaABAg"
+  "UgyiJbBrHnhqnddVihp4AaABAg",
+  "Ugzhp9Pj-kooayTQqwl4AaABAg",
+  "UgwvFJ2JdWgnBxu-Ncl4AaABAg",
+  "UgwWaMckd8wFa_-KCVV4AaABAg",
+  "Ugx0UyJqTGQnfdsWWGl4AaABAg",
+  "UgyJgXdap5EVr-ro7bJ4AaABAg",
+  "UgwlE3IDA9yVEBU8P754AaABAg",
+  "Ugx39VbU9T_i_T_YfDF4AaABAg",
+  "UgzJ52531miH-W6lNnJ4AaABAg",
+  "UgxTlWVeQ722QmV9bW94AaABAg",
+  "Ugy13U2cCo1glAmIi1F4AaABAg",
+  "Ugwzmz95DQWW-1vQuzl4AaABAg",
+  "UgwOiz1TGY3jZNlIYv54AaABAg",
+  "UgzWZ9nwHMlgpyKYNVh4AaABAg",
+  "UgwzhLJyrziBDRbnx4F4AaABAg",
+  "UgzvoCAWYRU49VAKmoZ4AaABAg",
+  "UgxvB0X8QpfXxaq7sSB4AaABAg",
+  "Ugy_h-pYV_xc7bZoWpl4AaABAg",
+  "UgwNDc-xSnQ1Uj9SAgZ4AaABAg",
+  "Ugw7IBJ6oEziYWmJ2KV4AaABAg",
+  "Ugx2EgNJHxMvwQW-Bmp4AaABAg",
+  "Ugz6yJond6QvRWtXVfR4AaABAg",
+  "Ugwx5bQDY-jxz5qg8qt4AaABAg",
+  "UgyYmgOlCOMR8h_kh5J4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3185,7 +3223,8 @@
   "uz_oyi_onlayn",
   "uz_guruh_xabar",
   "uz_xotin_choyxona",
-  "uz_kuyov"
+  "uz_kuyov",
+  "uz_guruh_navbat"
  ],
  "long_done": [
   "toy_1"

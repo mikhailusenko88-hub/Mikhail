@@ -120,3 +120,4 @@
 | 2026-12-13 | 2 | chat №27 | uz_guruh_xabar | https://youtube.com/shorts/nZ0m8a1GvEA | public |
 | 2026-12-13 | 3 | chat №28 | uz_xotin_choyxona | https://youtube.com/shorts/XLvZ_N7Lo64 | public |
 | 2026-12-14 | 4 | chat №29 | uz_kuyov | https://youtube.com/shorts/Z3ctME0RZ0o | public |
+| 2026-12-14 | 1 | chat №30 | uz_guruh_navbat | https://youtube.com/shorts/H6zbrOYeTxI | public |

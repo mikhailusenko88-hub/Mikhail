@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-14 слот 4: переписка №29 uz_kuyov https://youtube.com/shorts/Z3ctME0RZ0o, за 26 с
+ВЫЛОЖЕНО 2026-12-14 слот 1: переписка №30 uz_guruh_navbat https://youtube.com/shorts/H6zbrOYeTxI, за 59 с
 
 {
- "title": "Qaynonam yozdi: «Ozgina ish bor» 😅 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nQaynonam bilan yozishma 🙂\n\n— Kuyov bola, shanba kuni bizga keling\n— Xoʻp, oyijon\n— Ozgina ish bor 🙂\n— Qanaqa ish?\n— Tom, devor, gilam, ariq 🙂\n— Bu ozginami? 👀\n— Osh ham bor 😍\n— Unda juma kuni kelaman 🤣\n\nПереписка (перевод):\n— Зятёк, в субботу приезжай к нам\n— Хорошо, мама\n— Есть немного работы 🙂\n— Какой работы?\n— Крыша, стена, ковёр, арык 🙂\n— Это немного?! 👀\n— И плов будет 😍\n— Тогда приеду в пятницу 🤣\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhi: «Bugun navbatchi kim?» 😂 Yozishma · Семейный чат #shorts",
+ "description": "Oila guruhi 🙂\n\nOyim: Bugun idishni kim yuvadi?\nAkam: Men ishdaman\nSinglim: Ertaga imtihonim bor\nUkam: Men kasalman 😅\nOyim: Yaxshi. Unda tortni yolgʻiz oʻzim yeyman 🎂\nUkam: Tuzalib qoldim! 🙂\nAkam: Ishdan chiqdim! 🙂\n\nПереписка (перевод):\nМама: — Кто сегодня моет посуду?\nБрат: — Я на работе\nСестрёнка: — У меня завтра экзамен\nМладший брат: — Я болею 😅\nМама: — Хорошо. Тогда торт съем одна 🎂\nМладший брат: — Я выздоровел! 🙂\nБрат: — Ушёл с работы! 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:28 режим publish, событие workflow_dispatch
-09:35:28 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:35 комментарии: 16 роликов не прочиталось · роликов просмотрено: 16, комментариев: 0
-09:35:37   переписка uz_kuyov: 8 сообщений, ролик 19.2 с
-09:35:51 переписка uz_kuyov отрендерена за 16 с
-09:35:51 переписка №29: uz_kuyov (chat/uz_kuyov.mp4, 1.7 МБ)
-09:35:53 YouTube: https://youtube.com/shorts/Z3ctME0RZ0o
-09:35:54 в плейлисте
-09:35:54 статус: public uploaded
+13:36:03 режим publish, событие workflow_dispatch
+13:36:03 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:31 комментарии: роликов просмотрено: 16, комментариев: 113
+13:36:31 из комментария добавлен: Kogon (cities)
+13:36:31 комментариев новых: 23, просьб: 1
+13:36:35   переписка uz_guruh_navbat: 7 сообщений, ролик 19.5 с
+13:36:59 переписка uz_guruh_navbat отрендерена за 28 с
+13:36:59 переписка №30: uz_guruh_navbat (chat/uz_guruh_navbat.mp4, 3.1 МБ)
+13:37:01 YouTube: https://youtube.com/shorts/H6zbrOYeTxI
+13:37:02 в плейлисте
+13:37:02 статус: public uploaded
