@@ -260,7 +260,7 @@ function buyWallInput(){
   if ($("qty")) $("qty").dispatchEvent(new Event("input"));           // корзина: прежний расчёт доставки — «посчитайте ещё раз»
 }
 if (BW && BH) [BW, BH].forEach(el => el.addEventListener("input", buyWallInput));
-let view =has3d && !(isWood && P.photo) ? "frag" : "photo";   // под дерево — сначала фото, 3D по кнопке
+let view = has3d && !P.photo ? "frag" : "photo";   // 14.12.2026: у всех карточек с фото — сначала фото, 3D по кнопке (раньше 3D стартовал при открытии и рисовался без остановки: PageSpeed A910 — 69)
 const W3 = (() => {
   let R, S, cam, ctl, grp, mat, ready = false, inited = false, tex = null, backM = null;
   /* Фон за изделием (11.11.2026): светлое изделие — на тёмной стене «Антрацит», как на фото каталога; тёмное — на светлой («Дымка»).
@@ -284,7 +284,7 @@ const W3 = (() => {
     const fill = new THREE.DirectionalLight(0xdfe6f2, 0.35); fill.position.set(1, 0.6, -1); S.add(fill);
     new ResizeObserver(size).observe(stage); size();
     ready = true; build();
-    (function loop(){ ctl.update(); R.render(S, cam); requestAnimationFrame(loop); })();
+    (function loop(){ if (view !== "photo" && !document.hidden) { ctl.update(); R.render(S, cam); } requestAnimationFrame(loop); })();   // 14.12.2026: не рисуем, когда 3D скрыт или вкладка в фоне
   }
   function size(){ if (!R) return; const r = stage.getBoundingClientRect(); if (!r.width) return; R.setSize(r.width, r.height, false); cam.aspect = r.width / Math.max(1, r.height); cam.updateProjectionMatrix(); }
   function profGeo(len){

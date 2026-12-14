@@ -117,8 +117,8 @@ CATS = [  # код, адрес, название в меню, H1, вводный
      "Молдинги для стен под покраску из дюрополимера: 28 профилей шириной 15–96 мм, длина 2 м, от {min} ₽ за шт. Доставка по СПб и Ленобласти, 3D и чертёж профиля."),
     ("corner", "ugolki", "Уголки", "Декоративные уголки для стен и стеновых панелей",
      "Декоративные уголки под покраску из дюрополимера для внешних углов 22×22 и 30×30 мм, длина 2 м — закрывают торцы стеновых панелей на углу и защищают угол от сколов.",
-     "Декоративные уголки для стеновых панелей — купить в СПб | Наш декор",
-     "Декоративные уголки для внешних углов и торцов стеновых панелей, 22×22 и 30×30 мм, длина 2 м, под покраску, от {min} ₽ за шт. Доставка по СПб и Ленобласти."),
+     "Декоративные уголки для стен и стеновых панелей, наружные, под покраску — купить в СПб | Наш декор",   # 14.12.2026: «для стен» и «наружные» — как ищут (Вордстат СПб и ЛО)
+     "Декоративные наружные уголки для стен и торцов стеновых панелей: 22×22 и 30×30 мм, длина 2 м, под покраску, от {min} ₽ за шт. Доставка по СПб и Ленобласти."),
 ]
 # FAQ по разделам: вопрос → ответ (на странице и в разметке FAQPage)
 FAQ = {
@@ -138,6 +138,7 @@ FAQ = {
         ("Можно ли сделать подсветку с датчиком движения?", "Да. Ленту 12 или 24 В подключают через датчик движения: свет включается, когда кто-то идёт по коридору или встаёт ночью, и гаснет сам. Датчик ставят там, где он «видит» проход, и подключают между блоком питания и лентой."),
         ("Можно ли красить плинтус с подсветкой?", "Да, любой краской для стен на водной основе. Красят до установки ленты; паз под ленту можно оставить белым или покрасить вместе со всем профилем."),
         ("Чем напольный плинтус с подсветкой отличается от потолочного?", "Напольные A11-80, A11-100 и A12-100 светят вдоль пола — подсветка коридора, спальни, лестницы. Потолочный A503 крепится к стене с отступом от потолка, лента светит вверх — получается «парящий» потолок; подходит и для натяжного потолка."),
+        ("Подходит ли потолочный плинтус с подсветкой для натяжного потолка?", "Да. A503 клеится только к стене, с отступом от полотна: лента в нише светит вверх — получается скрытая подсветка и «парящий» потолок. К натяжному полотну плинтус не приклеивают."),   # 14.12.2026
         ("Сколько нужно?", "Периметр комнаты без дверных проёмов ÷ 2 м, плюс 10 % на подрезку. Лента берётся той же длины."),
     ],
     "panel": [
@@ -507,7 +508,7 @@ def diff_html(x):
 ART_FOR = {"panel": ("rejki-na-stenu-v-interere", "montazh-stenovyh-panelej"),
            "color": ("rejki-na-stenu-v-interere", "montazh-stenovyh-panelej"),
            "wall": ("rejki-na-stenu-v-interere", "montazh-stenovyh-panelej"),
-           "plinth": ("kak-sdelat-ugol-napolnogo-plintusa", "kak-kleit-plintus-iz-duropolimera", "kak-pokrasit-plintus-i-paneli"),
+           "plinth": ("kak-vybrat-napolnyj-plintus", "kak-sdelat-ugol-napolnogo-plintusa", "kak-kleit-plintus-iz-duropolimera"),   # 14.12.2026: статья о выборе — первой; на неё не вело ни одной ссылки с раздела и карточек
            "led": ("kak-sdelat-podsvetku-plintusom", "kak-vybrat-potolochnyj-plintus", "kak-kleit-plintus-iz-duropolimera"),
            "cornice": ("kak-vybrat-potolochnyj-plintus", "kak-otrezat-ugol-potolochnogo-plintusa"),
            "mold": ("moldingi-na-stene-v-interere", "kak-pokrasit-plintus-i-paneli"),
@@ -591,13 +592,14 @@ def product_page(x):
                '<button type="button" id="nMinus" aria-label="Меньше">−</button><b id="nVal">1</b><button type="button" id="nPlus" aria-label="Больше">+</button></span>') if is_panel else ""
         second = ('<button type="button" data-v="wall" aria-pressed="false">3D · моя стена</button>' if is_panel else
                   '<button type="button" data-v="full" aria-pressed="false">3D · вся длина %s м</button>' % (("%d" % (x["l"] // 1000)) if x["l"] % 1000 == 0 else "%.1f" % (x["l"] / 1000)))
-        tabs = ('<div class="vtabs" role="group" aria-label="Вид"><button type="button" data-v="frag" aria-pressed="true">3D · %s</button>%s%s%s</div>'
-                % ("панель" if is_panel else "фрагмент", second, '<button type="button" data-v="photo" aria-pressed="false">Фото</button>' if ph else "", cnt))
-    stage = '<div class="pview%s" id="pview">' % (" is3d" if has3d else " photoonly")
-    if has3d: stage += '<canvas id="c3" aria-label="%s %s в 3D"></canvas><div class="nogl" id="nogl" hidden>3D не запускается в этом браузере — посмотрите фото.</div>' % (esc(KIND[c]), esc(a))
+        # 14.12.2026: у карточек с фото сначала фото, 3D по кнопке (как p.js) — HTML совпадает с тем, что видно после загрузки
+        tabs = ('<div class="vtabs" role="group" aria-label="Вид"><button type="button" data-v="frag" aria-pressed="%s">3D · %s</button>%s%s%s</div>'
+                % ("false" if ph else "true", "панель" if is_panel else "фрагмент", second, '<button type="button" data-v="photo" aria-pressed="true">Фото</button>' if ph else "", cnt))
+    stage = '<div class="pview%s" id="pview">' % ((" is3d" if not ph else "") if has3d else " photoonly")
+    if has3d: stage += '<canvas id="c3" aria-label="%s %s в 3D"%s></canvas><div class="nogl" id="nogl" hidden>3D не запускается в этом браузере — посмотрите фото.</div>' % (esc(KIND[c]), esc(a), " hidden" if ph else "")
     if ph:
         p2 = photo2x(a); srcset = (' srcset="%s%s 790w, %s%s 1580w" sizes="(max-width: 860px) 100vw, 640px"' % (ROOT, ph, ROOT, p2)) if p2 != ph else ""
-        stage += '<img id="photo" src="%s%s"%s alt="%s %s — %s" width="790" height="449"%s>' % (ROOT, ph, srcset, esc(KIND[c]), esc(a), esc(x["d"]), " hidden" if has3d else "")
+        stage += '<img id="photo" src="%s%s"%s alt="%s %s — %s" width="790" height="449"%s>' % (ROOT, ph, srcset, esc(KIND[c]), esc(a), esc(x["d"]), "")   # 14.12.2026: фото видно сразу (раньше — hidden у карточек с 3D)
     elif not has3d: stage += '<div class="nogl">Фото скоро. Размеры и цена — ниже.</div>'
     stage += '<div class="hint" id="hint"></div></div>'
     if is_panel:
@@ -680,6 +682,10 @@ def product_page(x):
         sd = color_same_decor(x)
         rel = (sd + [y for y in rel if y not in sd and series(y) != series(x)] + [y for y in rel if y not in sd and series(y) == series(x)])[:6]
     elif c == "plinth": rel = plinth_near(x, 6)   # 10.12.2026: ближайшие по размеру (раньше у всех плинтусов — одни и те же первые 6)
+    elif c in ("mold", "panel"):   # 14.12.2026: следующие 6 по кругу — раньше у всех одни и те же первые 6, и 10 молдингов были только в разделе
+        same = [y for y in CAT if y["c"] == c]
+        i = [y["a"] for y in same].index(a)
+        rel = (same[i + 1:] + same[:i])[:6]
     else: rel = rel[:6]
     related = ('<section class="rel"><div class="wrap"><h2>Ещё в разделе «%s»</h2><div class="grid">%s</div>'
                '<p class="more"><a class="btn ghost" href="%scatalog/%s/">Весь раздел</a></p></div></section>' % (esc(catc[2]), "".join(card(y, ROOT) for y in rel), ROOT, catc[1])) if rel else ""
@@ -772,6 +778,12 @@ def category_page(code, sl, menu, h1, intro, ctitle, cdesc):
             led = [x for x in g if x["a"] in LED_ARTS]
             groups.append(H2 % ("h%d" % h, "Плинтус напольный %d мм — %d %s%s" % (h, len(g), "модель" if len(g) == 1 else ("модели" if len(g) < 5 else "моделей"), ", в том числе с подсветкой" if led else "")) + '<div class="grid">%s</div>' % "".join(card(x, ROOT) for x in g))
         grid = nav + "".join(groups)
+    elif code == "led":   # 14.12.2026: подзаголовки — «потолочный плинтус с подсветкой» ищут чаще всего (Вордстат СПб и ЛО), а на странице не было ни одного
+        ceil = [x for x in items if x["c"] == "cornice"]; flr = [x for x in items if x["c"] == "plinth"]; rest = [x for x in items if x not in ceil and x not in flr]
+        grid = ""
+        if ceil: grid += H2 % ("ceiling", "Потолочный плинтус с подсветкой — скрытая подсветка потолка") + '<div class="grid">%s</div>' % "".join(card(x, ROOT) for x in ceil)
+        if flr: grid += H2 % ("floor", "Напольный плинтус с подсветкой — %d %s, высота %s мм" % (len(flr), "модель" if len(flr) == 1 else ("модели" if len(flr) < 5 else "моделей"), " и ".join(str(h) for h in sorted({x["w"] for x in flr})))) + '<div class="grid">%s</div>' % "".join(card(x, ROOT) for x in flr)
+        if rest: grid += '<div class="grid">%s</div>' % "".join(card(x, ROOT) for x in rest)
     elif code == "wall":
         white = [x for x in items if x["c"] == "panel"]; dec = [x for x in items if x["c"] == "color"]
         grid = (H2 % ("white", "Белые реечные панели под покраску — %d профилей, цена от %s ₽/м²" % (len(white), fmt(min(m2(x) for x in white if m2(x))))) + '<div class="grid">%s</div>' % "".join(card(x, ROOT) for x in white) +
@@ -1061,7 +1073,8 @@ def article_page(a, others):
     if not ph and first_pic: ph = "img/stati/" + first_pic.group(1)
     og_img = (BASE + "/" + ph) if ph else BASE + "/og.jpg"
     crumb_items = [("Главная", ROOT), ("Статьи", ROOT + "stati/"), (a["title"], "")]
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["description"], "datePublished": a["date"], "dateModified": a["date"],
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["description"], "datePublished": a["date"], "dateModified": a.get("updated", a["date"]),   # 14.12.2026: поле "updated" — только при правке по сути
+         
           "mainEntityOfPage": url, "inLanguage": "ru", "author": {"@type": "Organization", "name": "Наш декор", "url": BASE + "/"},
           "publisher": {"@type": "Organization", "name": "Наш декор", "url": BASE + "/", "logo": {"@type": "ImageObject", "url": BASE + "/apple-touch-icon.png"}}}
     if ph: ld["image"] = [og_img]
@@ -1071,7 +1084,7 @@ def article_page(a, others):
     body = (header(ROOT) + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<article class="article"><h1>%s</h1><p class="lead">%s</p><p class="meta">Наш декор · %s</p>%s'
             '<p class="shipline">Отправляем в Москву и любой регион транспортной компанией — <a href="%sdostavka/">как устроена доставка</a>. Самовывоз в Санкт-Петербурге бесплатно.</p>'
-            '%s%s<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]), fill_article(a["body"]), ROOT, art_buy(a), art_share(a), more) +
+            '%s%s<aside class="more-art"><h2>Ещё по теме</h2><ul>%s</ul></aside></article></div>' % (esc(a["h1"]), esc(a["lead"]), fmt_date(a["date"]) + (" · обновлено " + fmt_date(a["updated"]) if a.get("updated") else ""), fill_article(a["body"]), ROOT, art_buy(a), art_share(a), more) +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(a["title"] + " | Наш декор", a["description"], url, og_img, extra, ROOT) + body
