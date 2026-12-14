@@ -744,6 +744,32 @@ elif N in ('63', '63b'):   # «находка»: солнечная кухня, 
                  dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=.10, bottom=.88, h=.46, dx=.03, dy=.04, minh=.85, rot=3)]
         order = ['OBJ', 'Рон', 'Топа']; rim = (255, 220, 170); rk = .5
     SPX = (BX, MY)
+elif N in ('65', '65b'):   # «двое»: солнечная комната, Барсик крупно справа смеётся, а из спины у него торчит большой золотой ключик, как у заводной игрушки (ключ крутится — дуги); Рон слева показывает на него, перед Роном на полу заводная машинка
+    # 65 — Барсик справа, ключ за спиной справа, Рон слева; 65b — запасная: зеркально — Барсик слева (смотрит вправо), ключ слева, Топа справа смеётся
+    # ключ рисуется после расстановки героев (по месту Барсика) в слой вещей — под Барсиком, видно только то, что торчит из спины
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 65" "IS BARSIK A WIND-UP TOY?!" en 65 el/65 out/v6_65/cover_en.jpg — свиток широкий, как у 61–63
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 65', os.environ.get('V6_LINES', 'БАРСИК ЗАВОДНОЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '65b'; snow = False
+    cv = yarko.bright_scene(el, 'room_day', zoom=(0.50, 0.36, 1.22), sky=False, sun=None, blur=2.6)
+    L = A.layer(); d = ImageDraw.Draw(L)   # тёплый свет сверху, голубоватая тень на полу
+    for y in range(0, int(BH * .40), 3): t = y / (BH * .40); d.rectangle([0, y, BW, y + 3], fill=(255, 226, 160, int(70 * (1 - t))))
+    for y in range(int(BH * .62), BH, 3): t = (y - BH * .62) / (BH * .38); d.rectangle([0, y, BW, y + 3], fill=(70, 120, 200, int(60 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    BXh = float(os.environ.get('V6_BX', .64 if not ALT else .36))
+    glow(cv, BXh, .42, .36, col=(255, 214, 130), a=170, soft=40)
+    CAR = next((os.path.join(el, f) for f in ('v_car_GLAVNOE.png', 'v_car.png') if os.path.exists(os.path.join(el, f))), None)
+    obj = A.layer()
+    if CAR: paste_h(obj, CAR, .17, .34 if not ALT else .66, .80, rot=-6 if not ALT else 6, bri=1.08, sat=1.25)
+    if ALT:
+        items = [dict(name='Барсик', im=barsik(flip=True), cx=BXh, bottom=float(os.environ.get('V6_BB', 1.02)), h=float(os.environ.get('V6_BH', .80)), dx=.04, dy=.03, minh=.88, rot=2, ff=.55),
+                 dict(name='Топа', im=spr('Топа', 'left_laugh_0_9'), cx=.88, bottom=.90, h=.54, dx=.04, dy=.04, minh=.84, rot=-3)]
+        order = ['OBJ', 'Топа', 'Барсик']; rim = (255, 220, 170); rk = .55
+    else:
+        items = [dict(name='Барсик', im=barsik(), cx=BXh, bottom=float(os.environ.get('V6_BB', 1.02)), h=float(os.environ.get('V6_BH', .80)), dx=.04, dy=.03, minh=.88, rot=-2, ff=.55),
+                 dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.14, bottom=.92, h=.58, dx=.04, dy=.04, minh=.84, rot=3)]
+        order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 220, 170); rk = .55
+    SPX = (BXh, .30)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -753,6 +779,27 @@ om = np.asarray(obj.split()[3].resize((GW, GH))) > 40
 if om_extra is not None: om = om | om_extra   # то, что нельзя закрывать героями, но что не в obj (рисунок на стекле у 62)
 res = solve(items, forbid_face, forbid_body, om); R = {r['name']: r for r in res}
 for r in res: print(r['name'], 'cx %.3f bottom %.3f h %.3f наложение %.3f лицо закрыто %.3f' % (r['cx'], r['bottom'], r['h'], r['overlap'], r['face_hidden']))
+if N in ('65', '65b'):   # золотой ключик заводной игрушки из спины Барсика (в слой вещей — под Барсиком); вокруг — дуги «крутится»
+    r = R['Барсик']; bb = r['im'].getbbox() or (0, 0, r['im'].width, r['im'].height)
+    wf = r['h'] * (bb[2] - bb[0]) / (bb[3] - bb[1]) * BH / BW   # ширина Барсика — доля кадра
+    sgn = 1 if N == '65' else -1   # 65: смотрит влево — спина справа; 65b: наоборот
+    KX = r['cx'] + sgn * wf * float(os.environ.get('V6_KX', .56)); KY = r['bottom'] - r['h'] * float(os.environ.get('V6_KY', .40)); KS = BH * float(os.environ.get('V6_KS', .10))
+    kx, ky = BW * KX, BH * KY
+    K = A.layer(); dk = ImageDraw.Draw(K)
+    gold, dark, hi_ = (255, 196, 40, 255), (150, 92, 10, 255), (255, 240, 170, 255)
+    sx0 = kx - sgn * KS * 1.6; dk.rounded_rectangle([min(sx0, kx), ky - KS * .16, max(sx0, kx), ky + KS * .16], radius=int(KS * .1), fill=gold, outline=dark, width=int(KS * .07))   # стержень уходит в спину
+    for dy_ in (-1, 1):   # два «ушка» ключа — как у бабочки
+        cx_, cy_ = kx + sgn * KS * .62, ky + dy_ * KS * .58
+        dk.ellipse([cx_ - KS * .62, cy_ - KS * .55, cx_ + KS * .62, cy_ + KS * .55], fill=gold, outline=dark, width=int(KS * .08))
+        dk.ellipse([cx_ - KS * .16, cy_ - KS * .13, cx_ + KS * .16, cy_ + KS * .13], fill=(150, 92, 10, 255))
+        dk.ellipse([cx_ - KS * .45, cy_ - KS * .40, cx_ - KS * .10, cy_ - KS * .18], fill=hi_)   # блик
+    dk.ellipse([kx - KS * .26, ky - KS * .26, kx + KS * .26, ky + KS * .26], fill=gold, outline=dark, width=int(KS * .07))   # втулка
+    for i, rr in enumerate((1.75, 2.15)):   # дуги «ключ крутится»
+        box = [kx + sgn * KS * .55 - KS * rr, ky - KS * rr, kx + sgn * KS * .55 + KS * rr, ky + KS * rr]
+        a0, a1 = ((-60, 20) if sgn > 0 else (160, 240))
+        dk.arc(box, a0, a1, fill=(255, 255, 255, 255), width=int(KS * .14)); dk.arc(box, a0 + 4, a1 - 4, fill=(255, 140, 60, 255) if i == 0 else (255, 205, 70, 255), width=int(KS * .07))
+    sh = Image.new('RGBA', K.size, (0, 0, 0, 0)); sh.paste((60, 30, 10, 120), (int(6 * S), int(8 * S)), K.split()[3].filter(ImageFilter.GaussianBlur(6 * S)))
+    obj.alpha_composite(sh); obj.alpha_composite(K); SPX = (KX + sgn * .04, KY - .10)
 if snow: yarko.flurries(cv, n=26)
 for k in order:
     if k == 'OBJ': cv.alpha_composite(obj); sostav.sparkle(cv, SPX[0], SPX[1], .2, n=9, seed=5)
