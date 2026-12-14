@@ -2241,6 +2241,16 @@
    "link": "https://youtube.com/shorts/0EcLxVIKxcc",
    "title": "Dadam yozdi: «Internet ishlamayapti» 😁 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 3,
+   "league": "chat",
+   "no": 32,
+   "final": false,
+   "link": "https://youtube.com/shorts/nidNCBMKq4w",
+   "title": "Qaynonam yozdi: «Shanba kuni boʻshmisiz?» 😆 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2525,7 +2535,15 @@
   "UgyYmgOlCOMR8h_kh5J4AaABAg",
   "UgzY46joPzsigRKUxZp4AaABAg",
   "UgzhQRLony8c4nv_Hal4AaABAg",
-  "UgygVEf-AxhqBAuvJrN4AaABAg"
+  "UgygVEf-AxhqBAuvJrN4AaABAg",
+  "UgxffcyvjeymyNetKPp4AaABAg",
+  "Ugz_yqlErUpc1WRXeg14AaABAg",
+  "UgxRi6iQRDlOZjfOV094AaABAg",
+  "UgyK7fHcDR-o1YFih1d4AaABAg",
+  "Ugw31UryR8Ms_CHQybp4AaABAg",
+  "UgyZuHfGOiIkSrCTSHR4AaABAg",
+  "UgyoEoeCs7Oc4uphiQt4AaABAg",
+  "UgxT2V7ydEPmpeYU63p4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3238,7 +3256,8 @@
   "uz_xotin_choyxona",
   "uz_kuyov",
   "uz_guruh_navbat",
-  "uz_dada_internet"
+  "uz_dada_internet",
+  "uz_kuyov_shanba"
  ],
  "long_done": [
   "toy_1"

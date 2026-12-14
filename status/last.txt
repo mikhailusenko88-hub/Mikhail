@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-14 слот 2: переписка №31 uz_dada_internet https://youtube.com/shorts/0EcLxVIKxcc, за 58 с
+ВЫЛОЖЕНО 2026-12-14 слот 3: переписка №32 uz_kuyov_shanba https://youtube.com/shorts/nidNCBMKq4w, за 65 с
 
 {
- "title": "Dadam yozdi: «Internet ishlamayapti» 😁 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Sardor, internet ishlamayapti\n— Routerni oʻchirib yoqing, dada\n— Router qaysi biri?\n— Chiroqlari yonib turadigan quti\n— Topdim. Hammasini oʻchirdim\n— Endi televizor ham, muzlatgich ham ishlamayapti 😅\n— Dada, siz svetni oʻchiribsiz 🤣\n\nПереписка (перевод):\n— Сардор, интернет не работает\n— Выключите и включите роутер, пап\n— Который роутер?\n— Коробка с лампочками\n— Нашёл. Всё выключил\n— Теперь и телевизор, и холодильник не работают 😅\n— Пап, вы электричество выключили 🤣\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam yozdi: «Shanba kuni boʻshmisiz?» 😆 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nQaynonam bilan yozishma 🙂\n\n— Jasurjon, yaxshimisiz?\n— Yaxshi, oyijon. Oʻzingiz yaxshimisiz?\n— Rahmat. Shanba kuni boʻshmisiz?\n— Afsus, shanba kuni ishdaman 😅\n— Sizga osh qilmoqchi edim 🙂\n— Ish bekor boʻldi! 🙂\n— Yaxshi. Avval gilamlarni qoqib berasiz 🙂\n\nПереписка (перевод):\n— Жасуржон, как вы?\n— Хорошо, мама. А вы как?\n— Спасибо. В субботу свободны?\n— Жаль, в субботу я работаю 😅\n— Хотела вам плов сделать 🙂\n— Работу отменили! 🙂\n— Хорошо. Сначала выбьете ковры 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:30 режим publish, событие workflow_dispatch
-16:35:30 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:03 комментарии: роликов просмотрено: 16, комментариев: 110
-16:36:03 комментариев новых: 3, просьб: 0
-16:36:06   переписка uz_dada_internet: 7 сообщений, ролик 22.1 с
-16:36:25 переписка uz_dada_internet отрендерена за 21 с
-16:36:25 переписка №31: uz_dada_internet (chat/uz_dada_internet.mp4, 4.8 МБ)
-16:36:27 YouTube: https://youtube.com/shorts/0EcLxVIKxcc
-16:36:28 в плейлисте
-16:36:28 статус: public uploaded
+19:48:39 режим publish, событие workflow_dispatch
+19:48:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:49:11 комментарии: роликов просмотрено: 16, комментариев: 108
+19:49:11 комментариев новых: 8, просьб: 0
+19:49:15   переписка uz_kuyov_shanba: 7 сообщений, ролик 21.5 с
+19:49:42 переписка uz_kuyov_shanba отрендерена за 31 с
+19:49:42 переписка №32: uz_kuyov_shanba (chat/uz_kuyov_shanba.mp4, 1.9 МБ)
+19:49:43 YouTube: https://youtube.com/shorts/nidNCBMKq4w
+19:49:44 в плейлисте
+19:49:44 статус: public uploaded
