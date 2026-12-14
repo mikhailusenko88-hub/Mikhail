@@ -1,7 +1,18 @@
-ВХОД: КОД XCR-CKJ-PKJV  ·  открыть https://www.google.com/device  ·  до 22:34 МСК
+ВХОД ОК: канал «Үй-бүлө чаты» https://www.youtube.com/channel/UCsLO2DcNc_SqefxMWAmCLpw
 
-Открой ссылку, введи код, выбери аккаунт и канал Үй-бүлө чаты, нажми «Разрешить».
+Название: Үй-бүлө чаты
+Адрес: @uybulochaty
+Ссылка: https://www.youtube.com/channel/UCsLO2DcNc_SqefxMWAmCLpw
+Страна: — НЕ УКАЗАНА
+Ключевые слова: — нет
+Для детей: None (сам указал: None)
+Фото: https://yt3.ggpht.com/ytc/AIdro_miluwNPVD4gUXAcDMN24TNB08W83aVBZBNIFtyGVJi1Ea_Ltm7TBZD063NmUXdjmQjoWE=s800-c-k-c0x00ffffff-no-rj
+Шапка: — нет
+Подписчики: 0 · роликов: 0
+Описание:
+— пусто
 
 --- журнал (время Бишкека) ---
 01:04:12 режим login, событие push
 01:04:12 код XCR-CKJ-PKJV, действует 30 мин
+01:05:14 вход сделан: «Үй-бүлө чаты» @uybulochaty (UCsLO2DcNc_SqefxMWAmCLpw), роликов 0
