@@ -825,6 +825,30 @@ elif N in ('67', '67b'):   # «движение»: ночной двор, неб
                  dict(name='Топа', im=spr('Топа', 'left_laugh_0_9'), cx=.90, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3)]
         order = ['OBJ', 'Топа', 'Рон']; rim = (200, 210, 255); rk = .6
     SPX = (MX, MY - MH * .4)
+elif N in ('68', '68b'):   # «один крупно»: солнечный двор, Рон крупно справа (рот открыт), нос блестит мокрым — блики и капельки, косточка в золотом сиянии слева, Филя маленький слева внизу смеётся
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 68" "A WET NOSE?!" en 68 el/68 out/v6_68/cover_en.jpg — свиток широкий, как у 61–67
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 68', os.environ.get('V6_LINES', 'НОС МОКРЫЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '68b'; snow = False
+    cv = yarko.bright_scene(el, 'yard_day', zoom=(0.50, 0.38, 1.22), sky=False, sun=None, blur=2.6)
+    sky(cv, [(30, 110, 230), (60, 150, 250), (120, 196, 255), (190, 230, 255), (255, 236, 180)], h0=.50, a0=235)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .40), 3): t = y / (BH * .40); d.rectangle([0, y, BW, y + 3], fill=(255, 232, 170, int(60 * (1 - t))))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    BX = float(os.environ.get('V6_BX', .30 if not ALT else .70)); BYb = float(os.environ.get('V6_BB', .62)); BHt = float(os.environ.get('V6_BH', .26))
+    glow(cv, BX, BYb - BHt * .5, .30, col=(255, 214, 120), a=200, soft=40); glow(cv, BX, BYb - BHt * .5, .15, col=(255, 248, 220), a=210, soft=30)
+    BONE = next((os.path.join(el, f) for f in ('v_bone_GLAVNOE.png', 'v_bone.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, BONE, BHt, BX, BYb, rot=-14 if not ALT else 14, bri=1.10, sat=1.25)
+    MOUTH = {'Рон': (.395, .275, 362 / 542)}
+    if ALT:
+        items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9', flip=True), cx=float(os.environ.get('V6_RX', .30)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .94)), dx=.04, dy=.03, minh=.88, rot=3, ff=.5),
+                 dict(name='Топа', im=spr('Топа', 'left_laugh_0_9'), cx=.90, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3)]
+        order = ['OBJ', 'Топа', 'Рон']; rim = (255, 226, 170); rk = .5
+    else:
+        items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .70)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .94)), dx=.04, dy=.03, minh=.88, rot=-3, ff=.5),
+                 dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.10, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
+        order = ['OBJ', 'Филя', 'Рон']; rim = (255, 226, 170); rk = .5
+    SPX = (BX, BYb - BHt)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -913,6 +937,20 @@ if N in ('66', '66b'):   # живот бурчит: волнистые дуги 
             w = int(BH * (.026 - i * .004))
             d.line(pts, fill=(255, 255, 255, al), width=w + int(4 * S), joint='curve')
             d.line(pts, fill=((255, 130, 40) if i % 2 == 0 else (255, 200, 60)) + (al,), width=w, joint='curve')
+    cv.alpha_composite(L)
+if N in ('68', '68b'):   # мокрый нос Рона: белые блики на носу и голубые капельки рядом (после героев, поверх)
+    r = R['Рон']; ux, uy, ar = MOUTH['Рон']; mirror = (N == '68b'); ux = 1 - ux if mirror else ux
+    wf = r['h'] * ar * (BH / BW)
+    NX = r['cx'] + (ux - .5) * wf + float(os.environ.get('V6_NDX', -.004)) * (-1 if mirror else 1); NY = r['bottom'] - (1 - uy) * r['h'] - float(os.environ.get('V6_NDY', .075)) * r['h']
+    L = A.layer(); d = ImageDraw.Draw(L); x0, y0 = NX * BW, NY * BH; s_ = BH * r['h']
+    for (u, v, q, a) in ((-.010, -.010, .013, 250), (.012, -.012, .008, 235), (.000, .006, .005, 210)):   # блики на носу
+        rr = s_ * q; d.ellipse([x0 + u * s_ - rr, y0 + v * s_ - rr * .8, x0 + u * s_ + rr, y0 + v * s_ + rr * .8], fill=(255, 255, 255, a))
+    sg = -1 if not mirror else 1
+    for (u, v, q) in ((.065, -.025, .024), (.105, .010, .019), (.095, -.075, .015), (.135, -.035, .012)):   # капельки разлетаются от носа вбок-вверх (не вниз — иначе похоже на слёзы)
+        cx_, cy_, rr = x0 + sg * u * s_, y0 + v * s_, s_ * q
+        d.polygon([(cx_, cy_ - rr * 1.9), (cx_ - rr * .9, cy_ - rr * .2), (cx_ + rr * .9, cy_ - rr * .2)], fill=(120, 200, 255, 245))
+        d.ellipse([cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr], fill=(120, 200, 255, 245), outline=(255, 255, 255, 255), width=int(3 * S))
+        d.ellipse([cx_ - rr * .5, cy_ - rr * .55, cx_ - rr * .1, cy_ - rr * .15], fill=(255, 255, 255, 235))
     cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
