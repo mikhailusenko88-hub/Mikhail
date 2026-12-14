@@ -1,0 +1,42 @@
+ОФОРМЛЕНИЕ КАНАЛА: описание 555 знаков, ключевые слова: да, баннер: да
+
+Название: Үй-бүлө чаты
+Адрес: @uybulochaty
+Ссылка: https://www.youtube.com/channel/UCsLO2DcNc_SqefxMWAmCLpw
+Страна: — НЕ УКАЗАНА
+Ключевые слова: — нет
+Для детей: None (сам указал: None)
+Фото: https://yt3.ggpht.com/0ZQ2CkzU73CaR3EfGHfuFKhhk46oQ0KAjkfkctNneSjzNowrRJeMFS9ZarJpkkRsrxvSMnFA=s800-c-k-c0x00ffffff-no-rj
+Шапка: есть
+Подписчики: 0 · роликов: 1
+Описание:
+Үй-бүлө чаты 😂 — ар бир үйдөгү жазышуулар!
+
+Апанын «тамак ичтиңби?», атанын «акча керекпи?», кайнене менен келин, эже-байкелер, үй-бүлө тобундагы той талкуусу — баары бир чатта.
+
+📱 Күн сайын 3 жаңы чат — 13:00, 17:00, 20:00 (Бишкек)
+👇 Сиздерде да ушундай болобу? Комментке жазыңыз
+❤️ Жазылыңыз жана үй-бүлө тобуңузга бөлүшүңүз
+
+Семейные переписки на кыргызском — смешно и знакомо каждому. Перевод на русский — в описании каждого ролика.
+
+Бардык чаттар жана каармандар ойдон чыгарылган — күлүү үчүн гана.
+
+#үйбүлөчаты #кыргызча #жазышуу #тамаша #kyrgyzstan
+
+
+--- журнал (время Бишкека) ---
+01:20:40 режим branding, событие push
+01:20:40 канал: Үй-бүлө чаты @uybulochaty (UCsLO2DcNc_SqefxMWAmCLpw)
+01:20:44 баннер: 200 {
+  "kind": "youtube#channelBannerResource",
+  "etag": "AvmEL-UUkyHYdHX5TvZNBMbJtxE",
+  "url": "https://yt3.googleusercontent.com/PoL3ae3Y7v_v6ixRZCtmAEWHBT2A9mwB_b1rHgIEM9QN9xU6BD5srIgHGYfsSiQoZgogHW
+01:20:45 канал: 200 {
+  "kind": "youtube#channel",
+  "etag": "VBw8wpwfbSurlxyKCUyN2D1X4yA",
+  "id": "UCsLO2DcNc_SqefxMWAmCLpw",
+  "brandingSettings": {
+    "channel": {
+      "title": "Үй-бүлө чаты",
+      "description": "Үй-бүлө чаты 😂 — ар бир үйдөгү жазышуулар!\n\nАпанын «тамак ичтиңби?», атанын «акча керекпи?», кай
