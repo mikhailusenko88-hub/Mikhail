@@ -203,7 +203,8 @@
  ],
  "mix_hour_utc": 14,
  "ui": {
-  "mark": "ОТБАСЫ ЧАТЫ  ·  ЖАЗЫСУЛАР"
+  "mark": "ОТБАСЫ ЧАТЫ  ·  ЖАЗЫСУЛАР",
+  "fast": true
  },
  "first_comment": "",
  "chats": {
