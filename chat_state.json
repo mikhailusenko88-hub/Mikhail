@@ -19,7 +19,8 @@
   "en_report_card",
   "en_first_date",
   "en_teacher_homework",
-  "en_ugly_sweater"
+  "en_ugly_sweater",
+  "en_mom_calls"
  ],
  "history": [
   {
@@ -161,6 +162,13 @@
    "key": "en_ugly_sweater",
    "link": "https://youtube.com/shorts/Ja1q_gLPK3g",
    "at": "2026-12-14 00:21"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 1,
+   "key": "en_mom_calls",
+   "link": "https://youtube.com/shorts/NdWbHfTXX48",
+   "at": "2026-12-14 04:25"
   }
  ]
 }
