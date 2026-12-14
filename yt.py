@@ -117,7 +117,8 @@ class YT:
         title = meta["title"].replace("<", "").replace(">", "")[:100]
         desc = meta["description"].replace("<", "").replace(">", "")[:4900]
         variants = [
-            {"title": title, "description": desc, "tags": tags, "categoryId": "24", "defaultLanguage": "hi"},
+            {"title": title, "description": desc, "tags": tags, "categoryId": "24", "defaultLanguage": "hi",
+             "defaultAudioLanguage": "hi"},
             {"title": title, "description": desc, "categoryId": "24"},          # запасной: без тегов и языка
         ]
         size = os.path.getsize(path)

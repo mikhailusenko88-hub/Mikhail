@@ -14,14 +14,24 @@ import hi_chat_bank as bank
 BASE = Path(__file__).resolve().parent
 UI = {"mark": "GHAR KI CHAT", "online": "online", "typing": "typing…",
       "ask": "Aapke ghar mein bhi aisa hota hai? Comment karo",
-      "labels": {"call": "Missed call", "deleted": "This message was deleted"}}
+      "labels": {"call": "Missed call", "deleted": "This message was deleted"},
+      # H67 (15.12.2026, Михаил: «чтобы чат начинался быстрее»): первое сообщение с первого кадра, крупнее шрифт,
+      # сверху строка-крючок (часть названия до « | »). Откат — убрать эти три ключа и hook в render_one.
+      "fast": True, "font_size": 62}
 # 5 оформлений по кругу (render_fun.THEMES) — чтобы ролики не были однотипными; в историях — голосовые,
 # пропущенные, удалённые, стикеры (картинки на хинди-канале пока не ставим — проверяем их на казахском и английском).
 THEMES = ["paper", "night", "light", "mint", "ornament"]
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 TAGS = ["funny whatsapp chat", "whatsapp chat story", "family chat", "mummy chat", "saas bahu", "hindi comedy",
         "desi family", "indian mom", "family group chat", "hinglish", "chat story", "shorts"]
-HASH = "#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #shorts"
+HASH = "#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts"
+# 15.12.2026 (Михаил: «чтобы Индию контент цеплял, а не другие страны»): почти половина просмотров шла не из Индии.
+# Язык ролика YouTube узнаёт по названию, описанию и субтитрам — хинглиш латиницей похож на английский, поэтому
+# в название и описание добавлена строка на деванагари (хинди), а у ролика — язык и язык звука «hi».
+DEV = {"pati patni": " | देसी पति पत्नी चैट", "group": " | देसी फैमिली ग्रुप चैट"}
+DEV_LINE = "हर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏"
+HOOK_EMO = {"😂": ":laugh:", "🤣": ":rofl:", "❤️": ":heart:", "😍": ":love:", "😅": ":sweat:", "🙂": ":smile:",
+            "👀": ":eyes:", "😠": ":angry:", "🤔": ":think:", "😳": ":eyes:", "🙏": ":pray:", "💰": ":money:"}
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
 CHATS, ORDER = bank.CHATS, bank.ORDER
 EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
@@ -52,9 +62,26 @@ def meta(key):
         body = "\n".join((f"{m[2]}: " if len(m) > 2 else "Main: ") + _plain(m[1]) for m in c["msgs"])
     else:
         body = "\n".join(("Main: " if m[0] == "me" else f"{c['who']}: ") + _plain(m[1]) for m in c["msgs"])
-    desc = (f"{c['title']}\n\n{body}\n\n"
+    desc = (f"{c['title']}\n{DEV_LINE}\n\n{body}\n\n"
             "Aapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n" + HASH)
-    return {"title": (c["title"] + " #shorts")[:100], "description": desc, "tags": TAGS, "category": "23"}
+    return {"title": title_of(c), "description": desc, "tags": TAGS, "category": "23"}
+
+
+def title_of(c):
+    """Название + строка на деванагари (если влезает в 100 знаков) + #shorts."""
+    low = c["title"].lower()
+    dev = next((v for k, v in DEV.items() if k in low), " | देसी फैमिली चैट")
+    t = c["title"] + dev + " #shorts"
+    return t if len(t) <= 100 else (c["title"] + " #shorts")[:100]
+
+
+def hook_of(c):
+    """Крючок на экране — часть названия до « | », эмодзи — картинками рендера (неизвестные убираем)."""
+    h = c.get("hook") or c["title"].split(" | ")[0]
+    for e, tok in HOOK_EMO.items():
+        h = h.replace(e, tok)
+    h = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]", "", h)
+    return re.sub(r"\s+", " ", h).strip()
 
 
 def ensure_quotes(dest="/tmp/quotes"):
@@ -79,7 +106,8 @@ def render_one(key, dest, quotes_dir=None, log=print):
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=CHATS[key], seed=7300 + k, music=MUSIC[k % len(MUSIC)], theme=th, **UI)
+        v = dict(chat=key, chat_data=CHATS[key], seed=7300 + k, music=MUSIC[k % len(MUSIC)], theme=th,
+                 hook=hook_of(CHATS[key]), **UI)
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
