@@ -503,6 +503,10 @@ def diff_html(x):
     return "<p><b>Чем отличается от похожих:</b> %s</p>" % t
 
 # ---------- страница товара ----------
+# 14.12.2026: на телефоне «Цена и заказ» — сразу под выбором цвета. Раньше переносил только p.js (в самом конце страницы, после three.js),
+# и до его загрузки под фото стояла галерея, которая потом уезжала вниз — сдвиг макета. Теперь переносим сразу после разметки блока.
+BUY_MOVE = ('<script>(function(){var m=window.matchMedia&&matchMedia("(max-width: 860px)"),b=document.querySelector(".ptop aside.buy"),'
+            'c=document.querySelector(".ptop .colors");if(m&&m.matches&&b&&c&&c.nextElementSibling!==b)c.after(b)})()</script>')
 # «Полезно почитать» — 1–2 свои статьи под описанием карточки и под FAQ раздела (25.11.2026): робот находит статьи
 # с разделов и карточек, покупатель — ответ «какой выбрать / как поставить». Названия ссылок — заголовки статей.
 ART_FOR = {"panel": ("rejki-na-stenu-v-interere", "montazh-stenovyh-panelej"),
@@ -619,7 +623,12 @@ def product_page(x):
             series(x), "".join('<a href="%sp/%s/"%s><i style="background-image:url(\'%simg/dot/%s\')"></i>%s · %s</a>' % (
                 ROOT, slug(y["a"]), ' aria-current="page"' if y["a"] == a else "", ROOT, PHOTO.get(y["a"], ""), esc(y["a"]), esc(y["d"].split(",")[0])) for y in sibs), esc(x["d"].split(",")[0]))
     else:
-        colors = '<div class="colors" id="colors"></div>'
+        # 14.12.2026: выбор цвета — сразу в HTML (та же разметка, что рисует renderDots в p.js при «Белом»): раньше блок был пустым
+        # до загрузки p.js, а потом вырастал на ~120 px и сдвигал фото и цену на телефоне (PageSpeed: сдвиг макета)
+        colors = ('<div class="colors" id="colors"><div class="eyebrow">Цвет покраски</div>\n    <div class="dots" role="group" aria-label="Цвет покраски">%s\n    '
+                  '<label class="dot own" title="Свой цвет" aria-pressed="false" style=""><input type="color" id="ownColor" value="#9A8C7A" aria-label="Свой цвет"></label></div>\n    '
+                  '<div class="cname">Цвет: <b id="cname">Белый</b> <span class="note" id="cnote">— как с завода, под покраску</span></div>\n    </div>') % "".join(
+            '<button type="button" class="dot" data-name="%s" data-hex="%s" aria-pressed="%s" title="%s" style="background:%s"></button>' % (esc(n), h, "true" if n == "Белый" else "false", esc(n), h) for n, h in PAINT)
 
     prof = prof_svg(x)
     if a in PROF2:
@@ -699,7 +708,7 @@ def product_page(x):
 
     body = (header(ROOT) + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<div class="ptop"><div><div class="ptitle"><h1>%s</h1><p class="lead">%s</p></div>' % (esc(x["n"]), esc(x["d"])) + tabs + stage + colors + gal_html + int_gallery(x, ROOT) + prof_html + specs_html +
-            '<div class="about"><h2>О товаре</h2>%s</div>%s%s</div>%s</div></div>' % (about(x), read_more("led" if a in LED_ARTS else c, ROOT), revs_html, buy) +
+            '<div class="about"><h2>О товаре</h2>%s</div>%s%s</div>%s</div>%s</div>' % (about(x), read_more("led" if a in LED_ARTS else c, ROOT), revs_html, buy, BUY_MOVE) +
             with_it + related + lead_form(x) + "</main>" + footer(ROOT) +
             ('<script src="/mebel/_lib/three.min.js"></script><script src="/mebel/_lib/OrbitControls.js"></script>' if has3d else "") +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps(data, ensure_ascii=False), ROOT, VER))

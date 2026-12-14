@@ -85,7 +85,7 @@ const X = P.item; if (!X) return;
 /* Телефон: блок «Цена и заказ» — сразу под выбором цвета, а не в самом низу после характеристик и описания
    (разбор сайта 30.11.2026: с телефона до цены не доходили). На компьютере — справа, как был. */
 (() => {
-  const buy = document.querySelector(".ptop > aside.buy"), col = document.querySelector(".ptop .colors"), home = buy && buy.parentNode;
+  const buy = document.querySelector(".ptop aside.buy"), col = document.querySelector(".ptop .colors"), home = document.querySelector(".ptop");   // 14.12.2026: на телефоне блок уже перенесён скриптом в HTML
   if (!buy || !col || !window.matchMedia) return;
   const mq = matchMedia("(max-width: 860px)");
   const place = () => { if (mq.matches) { if (col.nextElementSibling !== buy) col.after(buy); } else if (buy.parentNode !== home) home.appendChild(buy); };
