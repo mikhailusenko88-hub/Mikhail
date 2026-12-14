@@ -710,6 +710,40 @@ elif N in ('62', '62b'):   # «один крупно»: тёплая комна�
         order = ['OBJ', 'Топа', 'Филя']; rim = (255, 226, 170); rk = .5
     om_extra = np.asarray(Image.fromarray((np.asarray(SM) > 30).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(9)).resize((GW, GH))) > 0   # рисунок не закрывать
     SPX = (SX, SY)
+elif N in ('63', '63b'):   # «находка»: солнечная кухня, большое синее ведро в тёплом сиянии, из него во все стороны дуги звука — ведро «отвечает» (эхо); Топа крупно справа удивлённо вскинул лапы (у спрайта «left_point» Топы дырка в лапе — не брать), Рон маленький слева радуется
+    # 63 — ведро слева-в-центре, дуги звука: ближние яркие (громкое «Ау!»), дальние бледнее (тихое эхо); Топа справа, Рон слева; 63b — запасная: ведро справа, Филя крупно слева («Ой! Кто это? Ведро отвечает!»), Барсик справа маленький
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 63" "THE BUCKET ANSWERS?!" en 63 el/63 out/v6_63/cover_en.jpg — свиток широкий, как у 61/62; ar — AR_FONT=DejaVuSans-Bold.ttf
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 63', os.environ.get('V6_LINES', 'ВЕДРО ОТВЕЧАЕТ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '63b'; snow = False
+    cv = yarko.bright_scene(el, 'kitchen_day', zoom=(0.50, 0.36, 1.22), sky=False, sun=None, blur=2.6)
+    L = A.layer(); d = ImageDraw.Draw(L)   # тёплый солнечный свет сверху и мягкая голубоватая тень на полу — ведро и герои ярче фона
+    for y in range(0, int(BH * .40), 3): t = y / (BH * .40); d.rectangle([0, y, BW, y + 3], fill=(255, 232, 170, int(70 * (1 - t))))
+    for y in range(int(BH * .62), BH, 3): t = (y - BH * .62) / (BH * .38); d.rectangle([0, y, BW, y + 3], fill=(70, 120, 200, int(70 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    BX = float(os.environ.get('V6_BX', .66 if ALT else .38)); BB = float(os.environ.get('V6_BB', .74)); BHt = float(os.environ.get('V6_BH', .50))   # ведро: центр, низ, высота
+    MY = BB - BHt * .80   # где отверстие ведра (дуги звука — от него)
+    glow(cv, BX, MY + .12, .34, col=(255, 214, 130), a=190, soft=40); glow(cv, BX, MY + .12, .16, col=(255, 246, 215), a=200, soft=30)
+    BUCK = next((os.path.join(el, f) for f in ('v_bucket_GLAVNOE.png', 'v_bucket.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer()
+    Ar = A.layer(); da = ImageDraw.Draw(Ar); cx_, cy_ = BW * BX, BH * (MY + .04)
+    for sx in (-1, 1):   # дуги звука: ближние — яркие (громкое «Ау!»), дальние — бледнее (тихое эхо)
+        for i, (k, al) in enumerate(((.17, 255), (.23, 255), (.29, 255), (.38, 150), (.44, 110))):
+            rr = BH * k; a0, a1 = (196, 244) if sx < 0 else (-64, -16)
+            box = [cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr]; w = int(BH * (.020 if i < 3 else .014))
+            da.arc(box, a0, a1, fill=(255, 255, 255, al), width=w)
+            da.arc(box, a0 + 3, a1 - 3, fill=((255, 140, 60) if i % 2 == 0 else (255, 205, 70)) + (al,), width=max(1, w // 2))
+    obj.alpha_composite(Ar)
+    paste_h(obj, BUCK, BHt, BX, BB, rot=-8 if not ALT else 8, bri=1.10, sat=1.30)
+    if ALT:
+        items = [dict(name='Филя', im=spr('Филя', 'right_point_0_9'), cx=.22, bottom=1.10, h=1.0, dx=.04, dy=.03, minh=.88, rot=2, ff=.5),
+                 dict(name='Барсик', im=barsik(), cx=.92, bottom=.86, h=.48, dx=.04, dy=.04, minh=.84, rot=-2, ff=.55)]
+        order = ['OBJ', 'Барсик', 'Филя']; rim = (255, 220, 170); rk = .5
+    else:
+        items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .80)), bottom=1.10, h=float(os.environ.get('V6_TH', 1.0)), dx=.04, dy=.03, minh=.88, rot=-3, ff=.5),
+                 dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=.10, bottom=.88, h=.46, dx=.03, dy=.04, minh=.85, rot=3)]
+        order = ['OBJ', 'Рон', 'Топа']; rim = (255, 220, 170); rk = .5
+    SPX = (BX, MY)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
