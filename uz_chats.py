@@ -18,7 +18,10 @@ import uz_chat_bank as bank
 BASE = Path(__file__).resolve().parent
 THEMES = ["paper", "night", "light", "mint", "ornament"]   # render_fun.THEMES; Михаил 08.12: «все, кроме картинок»
 UI = {"labels": {"call": "Javobsiz qoʻngʻiroq", "deleted": "Bu xabar oʻchirildi"}, "mark": "OILA CHATI  ·  YOZISHMALAR", "online": "onlayn", "typing": "yozmoqda…",
-      "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing"}
+      "ask": "Oʻzingizni tanidingizmi? Izohlarda yozing",
+      # H67 (15.12.2026, Михаил: «для узбекского тоже быстрее первое сообщение»): первое сообщение с первого кадра,
+      # без пустого чата и «yozmoqda…» в начале (render_fun, ветка quotes). Откат — убрать "fast".
+      "fast": True}
 TAGS = "#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts"
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
 
