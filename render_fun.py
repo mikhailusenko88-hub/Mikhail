@@ -503,9 +503,13 @@ def day_pill(label, f_time, th):
 
 def render_chat(v, out_path, log=print):
     c = v.get("chat_data") or CHATS[v["chat"]]          # chat_data — переписка не из fun_bank (Kim yutadi?, 05.12.2026)
-    fnt = qc.font(F_SANS, 58)
+    fnt = qc.font(F_SANS, int(v.get("font_size", 58)))
     f_time = qc.font(F_SANS, 30)
     rnd = random.Random(v["seed"])
+    # H67 (15.12.2026, Ghar Ki Chat и Отбасы чаты, Михаил: «чтобы чат начинался быстрее»): fast — первое сообщение
+    # видно с первого кадра, без пустого чата и «печатает…»; hook — крупная строка-крючок над чатом.
+    # Оба по умолчанию выключены — Oila chati и Living Lines рисуются как раньше.
+    fast = bool(v.get("fast"))
     th = theme(v)
     hh, mm = rnd.choice([18, 19, 20, 21]), rnd.randrange(0, 50)
     if c.get("at"):                      # H57: время в чате важно для шутки (родительский чат в 23:15)
@@ -541,14 +545,23 @@ def render_chat(v, out_path, log=print):
         bubs.append(dict(img=im, x=x, y=y, side=side, chars=(22 if sp.group(1) == "photo" else 12) if sp else len(TOK.sub("", text)), who=who))
         y += im.size[1] - 30
     # расписание
-    t, events = 0.6, []
+    t, events = (0.0 if fast else 0.6), []
+    first = True
     for k, b in enumerate(bubs):
         if b["side"] == "sep":                  # плашка дня — сразу, без звука
             b["t"] = t + 0.2
             t += 0.55
             continue
+        if fast and first:                      # H67: первое сообщение уже на экране в кадре 0
+            first = False
+            b["t"] = -1.0
+            events.append((0.05, b["side"]))
+            t = 0.0 + min(2.6, max(0.85, 0.5 + 0.05 * b["chars"]))
+            continue
+        first = False
         if b["side"] == "them":
-            b["typing"] = (t, t + min(1.3, max(0.55, 0.3 + 0.025 * b["chars"])))
+            dur = min(1.3, max(0.55, 0.3 + 0.025 * b["chars"]))
+            b["typing"] = (t, t + (min(dur, 0.8) if fast else dur))
             t = b["typing"][1]
         else:
             t += 0.25
@@ -559,7 +572,22 @@ def render_chat(v, out_path, log=print):
     total = float(min(34.0, t_end + 2.6))
     log(f"  переписка {v['chat']}: {len(bubs)} сообщений, ролик {total:.1f} с")
     base = chat_bg(th, v["seed"])           # фон по теме («paper» — как было: бумага поверх BG)
-    mark(base, 92, v.get("mark"), th["mark"] + (255,))
+    top = AREA_TOP
+    if v.get("hook"):                       # H67: крючок крупно над шапкой, чат сдвигается ниже
+        mark(base, 34, v.get("mark"), th["mark"] + (255,))
+        f_hook = qc.font(F_SANS_B, 76)
+        lines = wrap_runs(v["hook"], f_hook, 940)
+        if len(lines) > 2:
+            f_hook = qc.font(F_SANS_B, 62)
+            lines = wrap_runs(v["hook"], f_hook, 940)[:3]
+        lh = int(f_hook.size * 1.22)
+        hy = 96
+        for toks, w_ in lines:
+            draw_runs(base, (int((W - w_) / 2), hy), toks, f_hook, tuple(th.get("hook", th["ask"])) + (255,))
+            hy += lh
+        top = max(AREA_TOP, hy + 24 + 205)
+    else:
+        mark(base, 92, v.get("mark"), th["mark"] + (255,))
     online = c.get("status") or v.get("online", "в сети")
     hdr_online = chat_header(c, online, online, th)
     hdr_typing = chat_header(c, v.get("typing", "печатает…"), online, th)
@@ -567,7 +595,7 @@ def render_chat(v, out_path, log=print):
     f_ask = qc.font(F_SANS_M, 40)
     ask = qc.text_sprite(v.get("ask", "Узнал себя? Напиши в комментариях"), f_ask, th["ask"] + (255,))
     writer = fv.Writer(out_path, fps=FPS)
-    area_h = AREA_BOT - AREA_TOP
+    area_h = AREA_BOT - top
     for i in range(int(total * FPS)):
         tt = i / FPS
         img = base.copy()
@@ -591,21 +619,21 @@ def render_chat(v, out_path, log=print):
                 im = im.resize((max(1, int(im.size[0] * s)), max(1, int(im.size[1] * s))), Image.BILINEAR)
                 im.putalpha(im.getchannel("A").point(lambda p, k=k: int(p * min(1, k * 1.5))))
             ox = b["x"] + (b["img"].size[0] - im.size[0]) * (1 if b["side"] == "me" else 0)
-            oy = AREA_TOP + b["y"] - scroll + (b["img"].size[1] - im.size[1])
-            if oy + im.size[1] < AREA_TOP - 40:
+            oy = top + b["y"] - scroll + (b["img"].size[1] - im.size[1])
+            if oy + im.size[1] < top - 40:
                 continue
             layer.alpha_composite(im, (int(ox), int(oy)))
         if typing:
             tb = typing_bubble((tt - typing["typing"][0]) * 1.6, th)
-            layer.alpha_composite(tb, (CHAT_X0 - 15, int(AREA_TOP + typing["y"] - scroll)))
+            layer.alpha_composite(tb, (CHAT_X0 - 15, int(top + typing["y"] - scroll)))
         # сообщения уходят под шапку
         mask = Image.new("L", (W, H), 255)
-        ImageDraw.Draw(mask).rectangle([0, 0, W, AREA_TOP - 30], fill=0)
+        ImageDraw.Draw(mask).rectangle([0, 0, W, top - 30], fill=0)
         img.paste(layer, (0, 0), Image.composite(layer.getchannel("A"), Image.new("L", (W, H), 0), mask))
         hdr = hdr_online
         if typing:
             hdr = hdr_who.get(typing.get("who"), hdr_typing)
-        img.alpha_composite(hdr, (0, AREA_TOP - 205))
+        img.alpha_composite(hdr, (0, top - 205))
         k = ease((tt - t_end) / 0.4)
         if k > 0:
             a = ask.copy()
