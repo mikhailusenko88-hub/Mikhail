@@ -498,6 +498,23 @@ class YT:
         d = requests.delete(f"{API}/videos", params={"id": vid}, headers=self.h(), timeout=30)
         return f"УДАЛЁН «{sn['title'][:50]}» (двойник {twin[0]['id']})" if d.status_code == 204 else f"не удалился: {d.status_code} {d.text[:200]}"
 
+    def delete_short(self, vid, allow):
+        """14.12.2026, «Удалить все 7» Михаила: Shorts на паузе — удалить закрытые Shorts 54–60, снятые с таймера.
+        Только id из списка allow, только закрытый, без таймера и без просмотров. Иначе не трогаем."""
+        if vid not in allow:
+            return "не в списке Михаила 14.12 — не трогаю"
+        r = requests.get(f"{API}/videos", params={"part": "snippet,status,statistics", "id": vid}, headers=self.h(), timeout=30)
+        items = r.json().get("items", []) if r.status_code == 200 else []
+        if not items:
+            return "не найден"
+        st, sn, sc = items[0]["status"], items[0]["snippet"], items[0].get("statistics", {})
+        if st.get("privacyStatus") != "private" or st.get("publishAt"):
+            return f"{st.get('privacyStatus')}{' с таймером ' + st['publishAt'] if st.get('publishAt') else ''} — не трогаю"
+        if int(sc.get("viewCount", 0)):
+            return f"просмотров {sc.get('viewCount')} — не трогаю"
+        d = requests.delete(f"{API}/videos", params={"id": vid}, headers=self.h(), timeout=30)
+        return f"УДАЛЁН «{sn['title'][:60]}»" if d.status_code == 204 else f"не удалился: {d.status_code} {d.text[:200]}"
+
     def cancel(self, vid):
         """Снять таймер выхода: ролик остаётся закрытым. Уже вышедший ролик этим не закрывается — только по отдельной просьбе Михаила."""
         st = self.status(vid)

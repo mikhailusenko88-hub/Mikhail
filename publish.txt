@@ -1,2 +1,2 @@
-# 14.12.2026 — менеджер: Shorts на паузе (Михаил 14.12: «может, пока вообще эти шортсы остановить, только серии выкладывать») — снять таймер Shorts 60
-cancel wfAhjUjqnUY
+# 14.12.2026 14:10 МСК — менеджер: Shorts на паузе (Михаил 14.12: «остановить шортсы», «Удалить все 7») — удалить закрытые Shorts 54–60
+delshort _qw8RvVibZ8 QFxO1-0700I RpHA2Iyv_wI _vf1DxKfM3c tYpJwRXgv1c Vo5KcrRdx1c wfAhjUjqnUY

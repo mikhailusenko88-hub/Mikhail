@@ -145,7 +145,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "list"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -179,6 +179,11 @@ def main():
         vids = yt.last_videos(50)
         os.makedirs(OUT, exist_ok=True); json.dump(vids, open(f"{OUT}/all.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return finish([f"СПИСОК РОЛИКОВ: {len(vids)} — youtube/all.json"])
+    if mode == "delshort":                                     # 14.12.2026, «Удалить все 7» Михаила: Shorts на паузе — удалить закрытые Shorts 54–60 (только эти id; закрытые, без таймера, без просмотров)
+        allow = {"_qw8RvVibZ8", "QFxO1-0700I", "RpHA2Iyv_wI", "_vf1DxKfM3c", "tYpJwRXgv1c", "Vo5KcrRdx1c", "wfAhjUjqnUY"}
+        res = [f"{v}: {yt.delete_short(v, allow)}" for v in a[1:]]
+        n = sum(1 for x in res if "УДАЛЁН" in x)
+        return finish([f"УДАЛЕНО SHORTS: {n} из {len(a) - 1}"] + res)
     if mode == "delete":                                       # 25.11.2026, «да» Михаила: delete [--dry] <id> … — только закрытые дубли без таймера и без просмотров, у которых есть живой двойник
         dry = "--dry" in a
         ids = [x for x in a[1:] if not x.startswith("--")]
