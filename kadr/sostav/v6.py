@@ -794,6 +794,37 @@ elif N in ('66', '66b'):   # «у вещи»: солнечная кухня, о�
                  dict(name='Филя', im=spr('Филя', os.environ.get('V6_FS', 'right_cheer_0_9')), cx=.10, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
         order = ['OBJ', 'Филя', 'Рон']; rim = (255, 220, 170); rk = .5
     SPX = (SX, SB - SH * .9)
+elif N in ('67', '67b'):   # «движение»: ночной двор, небо цветное (синее → сиреневое → розово-золотое у горизонта), огромная луна в сиянии справа, за ней тающие «следы» — луна будто идёт за Роном; Рон крупно слева показывает на неё, Топа маленький справа внизу смеётся
+    # 67 — Рон слева, луна справа; 67b — запасная: зеркально, луна слева, Рон справа, Филя маленький слева внизу
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 67" "THE MOON FOLLOWS ME?!" en 67 el/67 out/v6_67/cover_en.jpg — свиток широкий, как у 61–66
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 67', os.environ.get('V6_LINES', 'ЛУНА ИДЁТ ЗА МНОЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '67b'; snow = False
+    cv = yarko.bright_scene(el, 'yard_night', zoom=(0.50, 0.40, 1.20), sky=False, sun=None, blur=2.6)
+    sky(cv, [(18, 30, 110), (44, 52, 160), (110, 70, 176), (220, 110, 160), (255, 176, 120)], h0=.66, a0=255, stars=80, seed=67)
+    L = A.layer(); d = ImageDraw.Draw(L)   # трава внизу — тёплее и светлее (луна светит), не чёрная
+    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(60, 150, 120, int(70 + 50 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    MX = float(os.environ.get('V6_MX', .70 if not ALT else .30)); MY = float(os.environ.get('V6_MY', .34)); MH = float(os.environ.get('V6_MH', .40))
+    MOON = next((os.path.join(el, f) for f in ('v_moon_GLAVNOE.png', 'v_moon.png') if os.path.exists(os.path.join(el, f))))
+    glow(cv, MX, MY, .46, col=(255, 236, 170), a=170, soft=50); glow(cv, MX, MY, .26, col=(255, 250, 220), a=210, soft=34)
+    obj = A.layer(); sg = 1 if not ALT else -1
+    mo = yarko.pop(Image.open(MOON).convert('RGBA'), bri=1.10, sat=1.15); mo = mo.crop(mo.getbbox())
+    for k, (dx, dy, sc, al) in enumerate(((.30, -.10, .55, 60), (.20, -.06, .70, 95), (.11, -.03, .85, 140))):   # «следы» луны: откуда она пришла — меньше и прозрачнее
+        hh = int(BH * MH * sc); g = mo.resize((int(mo.width * hh / mo.height), hh), Image.LANCZOS)
+        a = g.split()[3].point(lambda q, al=al: q * al // 255); g.putalpha(a)
+        obj.alpha_composite(g, (int(BW * (MX + sg * dx) - g.width / 2), int(BH * (MY + dy) - g.height / 2)))
+    hh = int(BH * MH); g = mo.resize((int(mo.width * hh / mo.height), hh), Image.LANCZOS)
+    obj.alpha_composite(g, (int(BW * MX - g.width / 2), int(BH * MY - g.height / 2)))
+    if ALT:
+        items = [dict(name='Рон', im=spr('Рон', 'left_point_0_9'), cx=float(os.environ.get('V6_RX', .72)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .92)), dx=.04, dy=.03, minh=.88, rot=-3, ff=.5),
+                 dict(name='Филя', im=spr('Филя', 'right_laugh_0_9'), cx=.10, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
+        order = ['OBJ', 'Филя', 'Рон']; rim = (200, 210, 255); rk = .6
+    else:
+        items = [dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=float(os.environ.get('V6_RX', .28)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .92)), dx=.04, dy=.03, minh=.88, rot=3, ff=.5),
+                 dict(name='Топа', im=spr('Топа', 'left_laugh_0_9'), cx=.90, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3)]
+        order = ['OBJ', 'Топа', 'Рон']; rim = (200, 210, 255); rk = .6
+    SPX = (MX, MY - MH * .4)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
