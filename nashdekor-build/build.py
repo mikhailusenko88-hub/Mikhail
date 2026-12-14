@@ -326,8 +326,8 @@ def head(t, desc, canon, og_img, extra_ld, root):
             '<meta property="og:type" content="%s"><meta property="og:site_name" content="Наш декор"><meta property="og:locale" content="ru_RU"><meta property="og:title" content="%s">'
             '<meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="og:image" content="%s"><meta name="twitter:card" content="summary_large_image">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">%s'
-            '<style>%s</style><link rel="stylesheet" href="%sassets/p.css?v=%s"><link rel="stylesheet" href="%sassets/brand.css?v=%s"><meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#26292E" media="(prefers-color-scheme: dark)"><link rel="preload" href="%sassets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin></head><body>' % (
-                esc(t), esc(desc), canon, root, root, root, "product" if "/p/" in canon else "website", esc(t), esc(desc), canon, og_img, extra_ld, RESET_CSS, root, VER, root, VER, root))
+            '<style>%s</style><link rel="stylesheet" href="%sassets/p.css?v=%s"><link rel="stylesheet" href="%sassets/brand.css?v=%s"><meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#26292E" media="(prefers-color-scheme: dark)"><link rel="preload" href="%sassets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="%sassets/fonts/inter-600.woff" as="font" type="font/woff" crossorigin></head><body>' % (
+                esc(t), esc(desc), canon, root, root, root, "product" if "/p/" in canon else "website", esc(t), esc(desc), canon, og_img, extra_ld, RESET_CSS, root, VER, root, VER, root, root))   # 14.12.2026: + inter-600 (заголовки) — без него H1 перестраивался после загрузки шрифта и сдвигал фото
 
 def header(root):
     return ('<header class="top"><div class="wrap bar"><a class="logo" href="%s" aria-label="Наш декор — на главную"><svg viewBox="0 0 724 120" width="169" height="28" aria-hidden="true" focusable="false"><use href="%sassets/logo.svg#logo"/></svg></a>'
@@ -588,8 +588,8 @@ def product_page(x):
     # вид: вкладки и сцена
     tabs = ""
     if has3d:
-        cnt = ('<span class="sp"></span><span class="ncount" role="group" aria-label="Сколько панелей рядом"><span class="note">Панелей рядом</span>'
-               '<button type="button" id="nMinus" aria-label="Меньше">−</button><b id="nVal">1</b><button type="button" id="nPlus" aria-label="Больше">+</button></span>') if is_panel else ""
+        cnt = ('<span class="sp"></span><span class="ncount" role="group" aria-label="Сколько панелей рядом"%s><span class="note">Панелей рядом</span>'
+               '<button type="button" id="nMinus" aria-label="Меньше">−</button><b id="nVal">1</b><button type="button" id="nPlus" aria-label="Больше">+</button></span>' % (" hidden" if ph else "")) if is_panel else ""   # 14.12.2026: при фото счётчик скрыт сразу (p.js прячет его вне 3D) — без сдвига строки кнопок
         second = ('<button type="button" data-v="wall" aria-pressed="false">3D · моя стена</button>' if is_panel else
                   '<button type="button" data-v="full" aria-pressed="false">3D · вся длина %s м</button>' % (("%d" % (x["l"] // 1000)) if x["l"] % 1000 == 0 else "%.1f" % (x["l"] / 1000)))
         # 14.12.2026: у карточек с фото сначала фото, 3D по кнопке (как p.js) — HTML совпадает с тем, что видно после загрузки
