@@ -422,7 +422,8 @@ if SANTA:                                        # буквы: W борода, P
     SEQ_FR = [max(2, int(round(fi - math.sqrt(2 * h / 9.81) * 30 / float(A.get("ts", "0.4"))))) for fi, h in zip(SEQ_FIMP, SEQ_H)]
     _psk = {"W": A.get("pw", "ivory:dots;pearl:swirl;ivory:swirl;pearl:dots"), "P": A.get("pp", "skin:plain"), "F": A.get("pf", "pearl:dots"),
             "R": A.get("pr", "ruby:swirl;ruby:dots"), "O": A.get("po", "ivory:dots"),
-            "B": A.get("pb", "cocoa:dots;cocoa:swirl"), "T": A.get("pt", "tan:plain;tan:dots"), "E": A.get("pe", "cocoa:bands")}   # олень: шерсть, мордочка, уши
+            "B": A.get("pb", "cocoa:dots;cocoa:swirl"), "T": A.get("pt", "tan:plain;tan:dots"), "E": A.get("pe", "cocoa:bands"),
+            "A": A.get("pa", "ginger:bands"), "G": A.get("pg", "ginger:dots;ginger:swirl"), "H": A.get("ph", "ginger:plain;ginger:dots")}   # пряничный: руки-ноги, тело, голова   # олень: шерсть, мордочка, уши
     SEQ_SKIN = [_psk[ch].split(";")[(j + k) % len(_psk[ch].split(";"))] for x, z, ch, j, k in SANTA_P]
     print("Санта: ряды", _rows, "лицо z", round(SANTA_FACE_Z, 3), "верх", round(max(p_[1] for p_ in SANTA_P), 3), "отпуск", SEQ_FR, flush=True)
 HANG = TREE or SNOW or SANTA                     # шар висит на месте (кинематический) до кадра отпуска, без стоянки
@@ -473,6 +474,8 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
              {"Base Color": (0.10, 0.32, 0.85, 1), "Metallic": 0.5, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02}),
     "frost": ({"Base Color": (0.30, 0.55, 0.92, 1), "Metallic": 0.6, "Roughness": 0.10, "Coat Weight": 1.0, "Coat Roughness": 0.02},
               {"Base Color": (0.94, 0.94, 0.96, 1), "Metallic": 0.0, "Roughness": 0.4}),
+    "ginger": ({"Base Color": (0.40, 0.16, 0.05, 1), "Metallic": 0.3, "Roughness": 0.2, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+               {"Base Color": (0.97, 0.96, 0.94, 1), "Metallic": 0.0, "Roughness": 0.35}),       # пряник с белой глазурью
     "cocoa": ({"Base Color": (0.20, 0.08, 0.03, 1), "Metallic": 0.5, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02},
               {"Base Color": (1.0, 0.68, 0.18, 1), "Metallic": 0.85, "Roughness": 0.2}),
     "tan": ({"Base Color": (0.78, 0.55, 0.34, 1), "Metallic": 0.2, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02},
@@ -1024,6 +1027,38 @@ if SNOW or SANTA:                                # украшения без ф�
             stick(P_(0.23, 0.29), P_(0.20, 0.36), 0.006, m_gold)
             stick(P_(0.23, 0.29), P_(0.30, 0.34), 0.006, m_gold)
             ball(tuple(P_(0.09, 0.02)), 0.013, m_gold, 20)
+    if SANTA and FACE == "ginger":               # пряничный человечек: глаза, улыбка из глазури, бантик, пуговицы-мармеладки; на «hey!» подмигивает
+        m_white = pmat("icing", **{"Base Color": (0.96, 0.95, 0.93, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Coat Roughness": 0.08})
+        m_bow = pmat("bow", **{"Base Color": (0.70, 0.01, 0.03, 1), "Roughness": 0.25, "Coat Weight": 1.0, "Coat Roughness": 0.03})
+        m_gr = pmat("gumg", **{"Base Color": (0.05, 0.55, 0.12, 1), "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
+        m_gm = pmat("gumr", **{"Base Color": (0.80, 0.02, 0.05, 1), "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
+        zH = ROWZ[int(A.get("headrow", "6"))]
+        EX = float(A.get("eyex", "0.05"))
+        eyes = []
+        for sx in (-1, 1):
+            e1 = ball((sx * EX, YF - 0.022, zH + 0.018), 0.022, m_white)
+            e2 = ball((sx * (EX - 0.003), YF - 0.041, zH + 0.016), 0.0115, m_coal, 24)
+            eyes.append((e1, e2))
+        for q in range(7):                       # улыбка — капли глазури
+            a = math.radians(205 + 130 * q / 6)
+            ball((0.052 * math.cos(a), YF - 0.007, zH - 0.004 + 0.052 * math.sin(a)), 0.0075, m_white, 20)
+        zb = (ROWZ[4] + ROWZ[5]) / 2             # бантик на шее
+        for sx in (-1, 1):
+            bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.028, radius2=0.004, depth=0.05)
+            c = bpy.context.active_object
+            c.rotation_euler = (0, math.radians(-90 * sx), 0)   # остриём к центру
+            c.location = (sx * 0.027, YF - 0.016, zb)
+            bpy.ops.object.shade_smooth()
+            c.data.materials.append(m_bow)
+        ball((0, YF - 0.02, zb), 0.012, m_bow, 24)
+        for q, zr in enumerate((ROWZ[1], ROWZ[2], ROWZ[3])):   # пуговицы-мармеладки
+            g = ball((0, YF - 0.016, zr), 1.0, m_gr if q == 1 else m_gm, 24)
+            g.scale = (0.019, 0.016, 0.015)
+        lf = SEQ_FIMP[-1]
+        for o_ in eyes[1]:
+            for f_, k_ in ((1, 1.0), (lf + 2, 1.0), (lf + 6, 0.12), (lf + 12, 0.12), (lf + 16, 1.0)):
+                o_.scale = (o_.scale[0], o_.scale[1], o_.scale[0] * k_)
+                o_.keyframe_insert("scale", frame=f_)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
