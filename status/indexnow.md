@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-14 10:00 UTC, коммит 3d2480f
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (107) из 137 изменённых файлов; без изменений по сути (только ?v=): 25
+  https://nashdekor.ru/p/2-10/
+  https://nashdekor.ru/p/2-11/
+  https://nashdekor.ru/p/2-12/
+  https://nashdekor.ru/p/2-13/
+  https://nashdekor.ru/p/2-14/
+  https://nashdekor.ru/p/2-3/
+  https://nashdekor.ru/p/2-4/
+  https://nashdekor.ru/p/2-5/
+  https://nashdekor.ru/p/2-7/
+  https://nashdekor.ru/p/2-8/
+  https://nashdekor.ru/p/2-9/
+  https://nashdekor.ru/p/3-11/
+  https://nashdekor.ru/p/3-12/
+  https://nashdekor.ru/p/3-15/
+  https://nashdekor.ru/p/3-3/
+  … и ещё 92
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-14 09:50 UTC, коммит 6ecf81e
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (132) из 136 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -423,32 +449,6 @@
   https://nashdekor.ru/p/gs1/
   https://nashdekor.ru/p/gs2/
   https://nashdekor.ru/p/gs3/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-11-27 10:13 UTC, коммит 412935f
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (41) из 135 изменённых файлов; без изменений по сути (только ?v=): 88
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/p/a004/
-  https://nashdekor.ru/p/a005/
-  https://nashdekor.ru/p/a100l/
-  https://nashdekor.ru/p/a105/
-  https://nashdekor.ru/p/a11-100/
-  https://nashdekor.ru/p/a11-80/
-  https://nashdekor.ru/p/a12-100/
-  https://nashdekor.ru/p/a122/
-  https://nashdekor.ru/p/a137/
-  https://nashdekor.ru/p/a15/
-  https://nashdekor.ru/p/a153/
-  https://nashdekor.ru/p/a31/
-  https://nashdekor.ru/p/a33/
-  … и ещё 26
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
   "success":true
