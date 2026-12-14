@@ -770,6 +770,30 @@ elif N in ('65', '65b'):   # «двое»: солнечная комната, Б
                  dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.14, bottom=.92, h=.58, dx=.04, dy=.04, minh=.84, rot=3)]
         order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 220, 170); rk = .55
     SPX = (BXh, .30)
+elif N in ('66', '66b'):   # «у вещи»: солнечная кухня, огромный бутерброд в золотом сиянии слева (Рон бежал с ним и упал), Рон крупно справа смеётся, а живот у него бурчит — волнистые дуги «бур-р-р» по бокам живота; Филя маленький слева внизу смеётся
+    # 66 — бутерброд слева, Рон справа; 66b — запасная: зеркально, бутерброд справа, Рон слева, Топа маленький справа внизу
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 66" "TUMMY RUMBLING?!" en 66 el/66 out/v6_66/cover_en.jpg — свиток широкий, как у 61–65
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 66', os.environ.get('V6_LINES', 'ЖИВОТ БУРЧИТ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '66b'; snow = False
+    cv = yarko.bright_scene(el, 'kitchen_day', zoom=(0.50, 0.36, 1.22), sky=False, sun=None, blur=2.6)
+    L = A.layer(); d = ImageDraw.Draw(L)   # тёплый солнечный свет сверху, голубоватая тень на полу
+    for y in range(0, int(BH * .40), 3): t = y / (BH * .40); d.rectangle([0, y, BW, y + 3], fill=(255, 226, 150, int(80 * (1 - t))))
+    for y in range(int(BH * .62), BH, 3): t = (y - BH * .62) / (BH * .38); d.rectangle([0, y, BW, y + 3], fill=(70, 120, 200, int(65 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    SX = float(os.environ.get('V6_SX', .33 if not ALT else .67)); SB = float(os.environ.get('V6_SB', .66)); SH = float(os.environ.get('V6_SH', .40))   # бутерброд: центр, низ, высота
+    glow(cv, SX, SB - SH * .5, .34, col=(255, 210, 120), a=200, soft=40); glow(cv, SX, SB - SH * .5, .17, col=(255, 246, 215), a=210, soft=30)
+    SAND = next((os.path.join(el, f) for f in ('v_sandwich_GLAVNOE.png', 'v_sandwich.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, SAND, SH, SX, SB, rot=-10 if not ALT else 10, bri=1.10, sat=1.30)
+    if ALT:
+        items = [dict(name='Рон', im=spr('Рон', 'right_laugh_0_9'), cx=float(os.environ.get('V6_RX', .27)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .92)), dx=.04, dy=.03, minh=.88, rot=3, ff=.5),
+                 dict(name='Топа', im=spr('Топа', 'left_laugh_0_9'), cx=.90, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3)]
+        order = ['OBJ', 'Топа', 'Рон']; rim = (255, 220, 170); rk = .5
+    else:
+        items = [dict(name='Рон', im=spr('Рон', os.environ.get('V6_RS', 'left_cheer_0_9')), cx=float(os.environ.get('V6_RX', .70)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .92)), dx=.04, dy=.03, minh=.88, rot=-3, ff=.5),
+                 dict(name='Филя', im=spr('Филя', os.environ.get('V6_FS', 'right_cheer_0_9')), cx=.10, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
+        order = ['OBJ', 'Филя', 'Рон']; rim = (255, 220, 170); rk = .5
+    SPX = (SX, SB - SH * .9)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -843,6 +867,21 @@ if N in ('60', '60b'):   # голубые пузырьки воздуха меж
         x0, y0, rr = (cx_ + u * hh * BH / BW) * BW, (top_ + v * hh) * BH, q * BH
         d.ellipse([x0 - rr, y0 - rr, x0 + rr, y0 + rr], fill=(150, 215, 255, 235), outline=(255, 255, 255, 255), width=int(3 * S))
         d.ellipse([x0 - rr * .5, y0 - rr * .55, x0 - rr * .1, y0 - rr * .15], fill=(255, 255, 255, 230))
+    cv.alpha_composite(L)
+if N in ('66', '66b'):   # живот бурчит: волнистые дуги «бур-р-р» по обе стороны живота Рона (после героев, поверх)
+    r = R['Рон']; bb = r['im'].getbbox() or (0, 0, r['im'].width, r['im'].height)
+    wf = r['h'] * (bb[2] - bb[0]) / (bb[3] - bb[1]) * BH / BW
+    TY = r['bottom'] - r['h'] * float(os.environ.get('V6_TY', .44)); TX = r['cx']
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for sx in (-1, 1):
+        for i, (off, ln, al) in enumerate(((.52, .12, 255), (.66, .14, 235), (.80, .15, 200))):
+            x0 = BW * (TX + sx * wf * off); pts = []
+            for q in range(25):
+                u = q / 24; y = BH * (TY - ln / 2 + ln * u); x = x0 + sx * BH * .022 * math.sin(u * math.pi * 3)
+                pts.append((x, y))
+            w = int(BH * (.026 - i * .004))
+            d.line(pts, fill=(255, 255, 255, al), width=w + int(4 * S), joint='curve')
+            d.line(pts, fill=((255, 130, 40) if i % 2 == 0 else (255, 200, 60)) + (al,), width=w, joint='curve')
     cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
