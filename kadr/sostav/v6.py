@@ -51,7 +51,16 @@ def paste_h(obj, path, h, x, b, rot=0, **pop):
     if rot: im = im.rotate(rot, expand=True, resample=Image.BICUBIC)
     obj.alpha_composite(im, (int(BW * x - im.width / 2), int(BH * b - im.height)))
 
-snow = True; rim = (255, 214, 150); rk = .45
+def wide_banner():   # свиток во всю ширину (WHERE='wide'): надпись до MW кадра, по центру (у compose «center» — не шире 74 %, длинная строка мельчает); на языках — тот же свиток
+    _b0 = A.C.banner
+    def _wide(img, lines, where, maxw=.52, base=None):
+        if where != 'wide': return _b0(img, lines, where, maxw, base)
+        L = Image.new('RGBA', img.size, (0, 0, 0, 0)); _b0(L, lines, 'left', maxw, base)
+        bb = L.getbbox(); dx = (img.width - (bb[2] - bb[0])) // 2 - bb[0]
+        img.alpha_composite(L.crop(bb), (bb[0] + dx, bb[1]))
+    A.C.banner = _wide
+
+snow = True; rim = (255, 214, 150); rk = .45; om_extra = None
 if N == '43':   # «находка»: тёплая комната днём, бабочка на окне справа, Барсик слева тянется к ней, Филя и Пик рядом
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 43', ['БАБОЧКА', 'ЗИМОЙ?!'], .40, 104, 'right'
     cv = yarko.bright_scene(el, 'room_day', zoom=(0.42, 0.30, 1.50), sky=False, sun=None, blur=1.6)
@@ -588,12 +597,126 @@ elif N in ('61', '61b'):   # «у вещи»: морозный день у до�
                  dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=.92, bottom=.82, h=.34, dx=.03, dy=.04, minh=.85, rot=-3)]   # третий — маленький справа под лопаткой, радуется (иначе там пустой снег)
         order = ['OBJ', 'Топа', 'Барсик', 'Рон']; rim = (255, 220, 170); rk = .5
     SPX = (BXc, BYc); snow = True
+elif N in ('62', '62b'):   # «один крупно»: тёплая комната днём, большое окно — стекло в белой дымке, на нём пальцем нарисовано солнышко с улыбкой, от лучиков стекают капли; Филя крупно слева смеётся и показывает на солнышко, Топа маленький слева внизу, чашка чая с паром на подоконнике
+    # 62 — день: окно справа, солнышко в правом нижнем стёклышке, за окном синее небо и золотое солнце; 62b — запасная: тёплый вечер, закат за окном, окно слева, рядом с солнышком портрет Рона пальцем, Филя справа, Рон слева внизу
+    # окно и рамы — из фона серии (f3_room_day / f4_room_evening), поверх в PIL только дымка, рисунок пальцем, капли и пар над чашкой (как блики и сияние у других серий)
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 62" "THE WINDOW FOGGED UP?!" en 62 el/62 out/v6_62/cover_en.jpg — свиток тот же широкий, V6_MW не нужен; ar — AR_FONT=DejaVuSans-Bold.ttf
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 62', os.environ.get('V6_LINES', 'ОКНО ЗАПОТЕЛО?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '62b'; snow = False
+    KEY = 'room_evening' if ALT else 'room_day'
+    Z = tuple(float(v) for v in os.environ.get('V6_Z', '0.5245,0.357,2.9' if ALT else '0.418,0.357,2.9').split(','))
+    cv = yarko.bright_scene(el, KEY, zoom=Z, sky=False, sun=None, blur=1.0)
+    SRC = Image.open(os.path.join(el, bgf(el, KEY))).convert('RGB'); sa = np.asarray(SRC).astype(int)
+    _w, _h = SRC.width / Z[2], SRC.height / Z[2]
+    _x0 = min(max(0, Z[0] * SRC.width - _w / 2), SRC.width - _w); _y0 = min(max(0, Z[1] * SRC.height - _h / 2), SRC.height - _h)
+    s2f = lambda sx, sy: ((sx - int(_x0)) / int(_w), (sy - int(_y0)) / int(_h))   # точка фона 1920×1080 → доля кадра
+    def to_frame(m):   # маска на фоне → маска кадра (та же вырезка, что у afisha.background)
+        im = Image.fromarray(np.clip(m * 255, 0, 255).astype(np.uint8)).crop((int(_x0), int(_y0), int(_x0 + _w), int(_y0 + _h)))
+        return im.resize((BW, BH), Image.LANCZOS)
+    # стекло окна на фоне: 822–1082 × 261–476, рамы-перекладины x 952–960, y 323–328; цветы на подоконнике стоят перед стеклом
+    gm = np.zeros(sa.shape[:2], float); gm[261:476, 822:1083] = 1; gm[:, 951:962] = 0; gm[322:330, :] = 0
+    r_, g_, b_ = sa[..., 0], sa[..., 1], sa[..., 2]
+    plant = ndimage.binary_dilation(ndimage.binary_opening((g_ > r_ + 10) & (g_ > b_ + 4) & (g_ < 200)), iterations=3)
+    gm[plant] = 0
+    sky_s = np.clip((b_ - r_ - 8) / 30, 0, 1) if not ALT else np.clip((r_ - b_ - 40) / 40, 0, 1)   # где за стеклом небо (а не снежные холмы)
+    GM = to_frame(gm).filter(ImageFilter.GaussianBlur(1.2 * S)); SKY_M = ImageChops.multiply(GM, to_frame(sky_s).filter(ImageFilter.GaussianBlur(2 * S)))
+    (gx0, gy0), (gx1, gy1) = s2f(822, 261), s2f(1083, 476)
+    # солнышко над цветами, лучи заходят за рамы
+    (px0, py0), (px1, py1) = s2f(962, 330), s2f(1083, 425)   # солнышко — в правом нижнем стёклышке; у 62b в левом — портрет Рона («А я нарисую себя! Ушки, нос и кепку!»)
+    SX = float(os.environ.get('V6_SX', (px0 + px1) / 2)); SY = float(os.environ.get('V6_SY', py0 + .05)); SR = float(os.environ.get('V6_SR', .112))   # над цветами: капли видно; верх кружка заходит за перекладину
+    # 1) за окном — цветное зимнее небо (у 62 синее с золотым солнцем, у 62b — розово-сиреневый закат), солнце — за нарисованным солнышком
+    cols = [(70, 50, 170), (190, 80, 170), (255, 110, 130), (255, 170, 110)] if ALT else [(20, 80, 214), (40, 128, 244), (96, 178, 255), (255, 206, 140)]
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * gy0) - 4, int(BH * gy1) + 4, 2): d.rectangle([0, y, BW, y + 2], fill=grad(cols, min(1, max(0, (y / BH - gy0) / (gy1 - gy0)))) + (255,))
+    L.putalpha(SKY_M); cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L); x, y = BW * SX, BH * SY
+    for i in range(24):   # золотое солнце за стеклом: насыщенное, до концов лучиков — сквозь рисунок пальцем видно золото
+        q = 1 - i / 24; rr = BH * SR * 2.35 * q; c = grad([(255, 120, 40), (255, 160, 40), (255, 200, 60), (255, 226, 120)], 1 - q)
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=c + (255 if i else 200,))
+    L = L.filter(ImageFilter.GaussianBlur(5 * S)); L.putalpha(ImageChops.multiply(L.split()[3], GM)); cv.alpha_composite(L)
+    # 2) рисунок пальцем: кружок, лучики, глазки, улыбка + капли, стекающие вниз (по ним стекло прозрачное)
+    SM = Image.new('L', (BW, BH), 0); d = ImageDraw.Draw(SM); x, y, R = BW * SX, BH * SY, BH * SR; wd = int(BH * float(os.environ.get('V6_SW', .026)))
+    d.ellipse([x - R, y - R, x + R, y + R], outline=255, width=wd)
+    for i in range(10):
+        t = 2 * math.pi * i / 10 + .16; r0, r1 = R + BH * .045, R + BH * (.115 if i % 2 else .095)
+        d.line([(x + math.cos(t) * r0, y + math.sin(t) * r0), (x + math.cos(t) * r1, y + math.sin(t) * r1)], fill=255, width=wd)
+        for (rr_, xx, yy) in ((wd / 2, x + math.cos(t) * r0, y + math.sin(t) * r0), (wd / 2, x + math.cos(t) * r1, y + math.sin(t) * r1)): d.ellipse([xx - rr_, yy - rr_, xx + rr_, yy + rr_], fill=255)
+    for ex in (-.36, .36):   # глазки — точки пальцем
+        er = wd * .78; d.ellipse([x + ex * R - er, y - .30 * R - er * 1.25, x + ex * R + er, y - .30 * R + er * 1.25], fill=255)
+    d.arc([x - .58 * R, y - .42 * R, x + .58 * R, y + .62 * R], 20, 160, fill=255, width=wd)
+    for t_ in (20, 160):
+        a_ = math.radians(t_); ex_, ey_ = x + .58 * R * math.cos(a_), y + .10 * R + .52 * R * math.sin(a_); d.ellipse([ex_ - wd / 2, ey_ - wd / 2, ex_ + wd / 2, ey_ + wd / 2], fill=255)
+    if ALT:   # портрет Рона пальцем: голова, длинные висячие ушки, кепка с козырьком, глазки, нос, улыбка — линии тоньше, чем у солнышка (главное — солнышко)
+        (qx0, qy0), (qx1, qy1) = s2f(822, 330), s2f(951, 425); RX, RY, RR = (qx0 + qx1) / 2 * BW, (qy0 + .10) * BH, BH * .085; w2 = int(wd * .62)
+        d.ellipse([RX - RR * .82, RY - RR * .80, RX + RR * .82, RY + RR * .85], outline=255, width=w2)
+        for sx in (-1, 1): d.ellipse([RX + sx * RR * 1.02 - RR * .24, RY - RR * .62, RX + sx * RR * 1.02 + RR * .24, RY + RR * .62], outline=255, width=w2)
+        d.arc([RX - RR * .74, RY - RR * 1.42, RX + RR * .74, RY - RR * .30], 185, 355, fill=255, width=w2); d.line([(RX - RR * .80, RY - RR * .82), (RX + RR * 1.40, RY - RR * .82)], fill=255, width=w2)
+        for ex in (-.32, .32): er = w2 * .8; d.ellipse([RX + ex * RR - er, RY - .18 * RR - er, RX + ex * RR + er, RY - .18 * RR + er], fill=255)
+        d.ellipse([RX - RR * .15, RY + RR * .06, RX + RR * .15, RY + RR * .28], fill=255)
+        d.arc([RX - .42 * RR, RY + .02 * RR, RX + .42 * RR, RY + .62 * RR], 25, 155, fill=255, width=w2)
+    rnd = random.Random(62); drops = []
+    for (ang, rs, ln) in ((117.2, R + BH * .115, .07), (132, R, .095), (97, R, .028)):   # капли бегут вниз от низа кружка и концов нижних лучиков («солнышко плачет»)
+        t = math.radians(ang); x1, y1 = x + math.cos(t) * rs, y + math.sin(t) * rs; pts = []
+        for k in range(16): q = k / 15; pts.append((x1 + math.sin(q * 4 + ang) * BH * .003, y1 + q * BH * ln))
+        d.line(pts, fill=255, width=max(4, int(wd * .36)), joint='curve'); drops.append((pts[-1][0], pts[-1][1] + BH * .012))
+    for (dx_, dy_) in drops:   # капля-слёзка: снизу круглая, сверху острая
+        rr_ = BH * .015; d.ellipse([dx_ - rr_, dy_ - rr_, dx_ + rr_, dy_ + rr_], fill=255); d.polygon([(dx_ - rr_ * .92, dy_ - rr_ * .35), (dx_ + rr_ * .92, dy_ - rr_ * .35), (dx_, dy_ - rr_ * 2.3)], fill=255)
+    SM = SM.filter(ImageFilter.GaussianBlur(1.3 * S))
+    # 3) дымка: белая, внизу гуще; у солнышка — тёплая (солнце светит сквозь); край штриха — плотнее (палец собрал капельки)
+    tt = np.clip((np.arange(BH) / BH - gy0) / (gy1 - gy0), 0, 1)[:, None] * np.ones((1, BW))
+    lowf = np.asarray(Image.effect_noise((BW // 32, BH // 32), 40).resize((BW, BH), Image.BICUBIC)).astype(float) / 255 - .5
+    _, bar_y = s2f(0, 326); prof = np.clip((np.arange(BH) / BH - gy0) / (bar_y + .08 - gy0), 0, 1)[:, None] ** .7 * np.ones((1, BW))   # вверху стекло почти чистое (видно синее небо), ниже — густая белая дымка
+    fa = np.clip(.30 + float(os.environ.get('V6_FOG', .64)) * prof + .04 * tt + .06 * lowf, 0, 1) * (np.asarray(GM) / 255.) * (1 - np.asarray(SM) / 255.)
+    ring = np.asarray(ImageChops.subtract(SM.filter(ImageFilter.MaxFilter(int(5 * S) * 2 + 1)), SM).filter(ImageFilter.GaussianBlur(1.5 * S))) / 255.
+    fa = np.clip(fa + .35 * ring * (np.asarray(GM) / 255.), 0, 1)
+    yy, xx = np.mgrid[0:BH, 0:BW]; dd = np.sqrt(((xx - BW * SX) / BH) ** 2 + ((yy - BH * SY) / BH) ** 2); wk = np.clip(1 - dd / (SR * 2.6), 0, 1) ** 1.5
+    fc = np.stack([248 + 7 * wk, 250 - 6 * wk, 253 - 20 * wk], -1)
+    FOG = Image.fromarray(np.dstack([fc, fa * 255]).astype(np.uint8), 'RGBA'); cv.alpha_composite(FOG)
+    L = A.layer(); d = ImageDraw.Draw(L)   # капельки на дымке (видно крупно, на мини — просто белое)
+    gm_a = np.asarray(GM)
+    for i in range(500):
+        px_, py_ = rnd.uniform(gx0, gx1) * BW, rnd.uniform(gy0, gy1) * BH
+        if gm_a[int(min(BH - 1, py_)), int(min(BW - 1, px_))] < 200 or np.asarray(SM)[int(min(BH - 1, py_)), int(min(BW - 1, px_))] > 40: continue
+        rr_ = S * rnd.choice((1.0, 1.0, 1.3, 1.6, 2.6)); d.ellipse([px_ - rr_, py_ - rr_, px_ + rr_, py_ + rr_], fill=(255, 255, 255, rnd.randint(110, 190)))
+        if rr_ > 2.5 * S: d.ellipse([px_ - rr_ * .6, py_ + rr_ * .2, px_ + rr_ * .6, py_ + rr_ * 1.0], fill=(150, 170, 200, 90))
+    cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L)   # капли на концах дорожек: прозрачные слёзки — голубоватые, тонкий тёмный край, блик
+    for (dx_, dy_) in drops:
+        rr_ = BH * .015
+        if gm_a[int(min(BH - 1, dy_)), int(min(BW - 1, dx_))] < 128: continue
+        tear = [(dx_ + rr_ * math.cos(math.radians(a_)), dy_ + rr_ * math.sin(math.radians(a_))) for a_ in range(-20, 201, 10)] + [(dx_, dy_ - rr_ * 2.3)]
+        d.polygon(tear, fill=(190, 225, 255, 110), outline=(50, 110, 200, 210), width=int(2 * S))
+        d.ellipse([dx_ - rr_ * .55, dy_ - rr_ * .45, dx_ - rr_ * .1, dy_ + rr_ * .05], fill=(255, 255, 255, 250))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(.5 * S)))
+    glow(cv, SX, SY, SR * 1.9, col=(255, 226, 150), a=60, soft=30)   # свет солнышка — самое яркое пятно кадра
+    # 4) чашка чая на подоконнике, над ней вьётся пар к стеклу (из сцены «окно возле чашки запотело»)
+    obj = A.layer()
+    CUPX = float(os.environ.get('V6_CUPX', s2f(942, 0)[0])); _, CUPB = s2f(0, 478)   # между цветами, у перекладины
+    CUPH = float(os.environ.get('V6_CUPH', .13))
+    paste_h(obj, os.path.join(el, 'v_cup.png'), CUPH, CUPX, CUPB, bri=1.06, sat=1.15)
+    St = A.layer(); d = ImageDraw.Draw(St)
+    for (ox, ph, ln) in ((-.012, 0, .20), (.010, 1.7, .24), (.0, 3.4, .16)):
+        pts = [(BW * (CUPX + ox + .012 * math.sin(q * 7 + ph) * (q + .3)), BH * (CUPB - CUPH * .92 - q * ln)) for q in [k / 30 for k in range(31)]]
+        for k in range(30): d.line([pts[k], pts[k + 1]], fill=(255, 255, 255, int(200 * (1 - k / 30) ** .8)), width=int(BH * .016 * (1 - k / 45)))
+    St = St.filter(ImageFilter.GaussianBlur(2.5 * S)); obj.alpha_composite(St)
+    if ALT:
+        items = [dict(name='Филя', im=spr('Филя', 'left_point_0_9'), cx=float(os.environ.get('V6_FX', .81)), bottom=float(os.environ.get('V6_FB', 1.21)), h=float(os.environ.get('V6_FH', 1.02)), dx=.04, dy=.02, minh=.96, rot=2, ff=.5),   # справа плашка «СЕРИЯ» сверху и свиток снизу: крупнее не помещается
+                 dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=.09, bottom=.97, h=.48, dx=.03, dy=.03, minh=.85, rot=3)]   # Рон маленький слева, показывает на свой портрет
+        order = ['OBJ', 'Рон', 'Филя']; rim = (255, 206, 150); rk = .55
+    else:
+        items = [dict(name='Филя', im=spr('Филя', 'right_point_0_9'), cx=float(os.environ.get('V6_FX', .40)), bottom=float(os.environ.get('V6_FB', 1.25)), h=float(os.environ.get('V6_FH', 1.14)), dx=.04, dy=.03, minh=.92, rot=-2, ff=.5),
+                 dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.11, bottom=.95, h=.46, dx=.03, dy=.03, minh=.85, rot=3)]   # Топа маленький слева внизу, под логотипом, смотрит на окно
+        order = ['OBJ', 'Топа', 'Филя']; rim = (255, 226, 170); rk = .5
+    om_extra = np.asarray(Image.fromarray((np.asarray(SM) > 30).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(9)).resize((GW, GH))) > 0   # рисунок не закрывать
+    SPX = (SX, SY)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
 lg, pl, bn = zones(SER, LINES, MW, BASE, WHERE)
 forbid_face = zone_mask([grow(lg), grow(pl), grow(bn)]); forbid_body = zone_mask([grow(lg, 0), grow(pl, 0)])
 om = np.asarray(obj.split()[3].resize((GW, GH))) > 40
+if om_extra is not None: om = om | om_extra   # то, что нельзя закрывать героями, но что не в obj (рисунок на стекле у 62)
 res = solve(items, forbid_face, forbid_body, om); R = {r['name']: r for r in res}
 for r in res: print(r['name'], 'cx %.3f bottom %.3f h %.3f наложение %.3f лицо закрыто %.3f' % (r['cx'], r['bottom'], r['h'], r['overlap'], r['face_hidden']))
 if snow: yarko.flurries(cv, n=26)
