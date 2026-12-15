@@ -7,7 +7,10 @@
 - название товара в ВК — до 100 знаков (у части панелей и плинтусов длиннее);
 - available="false" ВК показывает как «Нет в наличии», а у нас правило: нет остатка — «Под заказ, 3–4 недели».
 Поэтому: все товары available="true", а наличие пишется первой фразой описания
-(«В наличии.» / «Под заказ, 3–4 недели.»); свойства — «Размер, мм» и «В коробке, шт»;
+(«В наличии.» / «Под заказ, 3–4 недели.»); свойства — «Длина, мм» и «В коробке, шт»;
+у каждого свойства не больше 50 разных значений на весь фид (ответ поддержки ВК 14.12.2026:
+иначе «превышено количество вариантов», а при загрузке — только «Не удалось загрузить файл»).
+Поэтому полный размер Ш×Т×Д (64 разных) свойством не даём: он есть в названии и описании;
 бренд поставщика (vendor) не выводится.
 Дата фида берётся из yml.xml: файл меняется только когда меняется yml.xml (без лишних коммитов каждый час).
 
@@ -20,6 +23,7 @@ import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 MAX_NAME = 100
+MAX_VALUES = 50  # разных значений одного свойства на весь фид
 # Сокращения длинных названий — по очереди, пока не влезет в 100 знаков.
 SHORT = [(", готовый декор", ""), ("Стеновая реечная панель", "Реечная панель"), (", 2 рейки", ""),
          (", 3 рейки", ""), (" под покраску", ""), (", ударопрочный влагостойкий", ", ударопрочный")]
@@ -57,7 +61,7 @@ def main(src, dst):
         pid = c.get("parentId")
         cats.append('<category id="%s"%s>%s</category>' % (
             escape(c.get("id", "")), (' parentId="%s"' % escape(pid)) if pid else "", escape((c.text or "").strip())))
-    offers, n_stock = [], 0
+    offers, n_stock, values = [], 0, {}
     for o in root.iter("offer"):
         oid = o.get("id", "")
         pics = [p.text.strip() for p in o.findall("picture") if p.text and p.text.strip()]
@@ -72,15 +76,11 @@ def main(src, dst):
         desc = re.sub(r"<[^>]+>", " ", text(o, "description"))
         desc = re.sub(r"\s+", " ", desc).strip()
         desc = ("В наличии. " if stock else "Под заказ, 3–4 недели. ") + desc + " " + TAIL
-        # панели: Ширина×Толщина×Длина; плинтусы и карнизы: Высота×Толщина(Вынос)×Длина
-        size = "×".join(v for v in (ps.get("Ширина") or ps.get("Высота"),
-                                     ps.get("Толщина") or ps.get("Глубина") or ps.get("Вынос"),
-                                     ps.get("Длина")) if v)
         params = []
-        if size:
-            params.append('<param name="Размер, мм">%s</param>' % escape(size))
-        if ps.get("В коробке"):
-            params.append('<param name="В коробке, шт">%s</param>' % escape(ps["В коробке"]))
+        for pname, key in (("Длина, мм", "Длина"), ("В коробке, шт", "В коробке")):
+            if ps.get(key):
+                params.append('<param name="%s">%s</param>' % (pname, escape(ps[key])))
+                values.setdefault(pname, set()).add(ps[key])
         offers.append(
             '<offer id="%s" available="true"><url>%s</url><price>%s</price><currencyId>RUR</currencyId>'
             '<categoryId>%s</categoryId>%s<name>%s</name><vendorCode>%s</vendorCode><description>%s</description>%s</offer>' % (
@@ -91,6 +91,10 @@ def main(src, dst):
            '<company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/>'
            '</currencies><categories>\n%s\n</categories><offers>\n%s\n</offers></shop></yml_catalog>\n') % (
         feed_date(root), "\n".join(cats), "\n".join(offers))
+    many = ["%s — %d" % (k, len(v)) for k, v in values.items() if len(v) > MAX_VALUES]
+    if many:
+        raise SystemExit("У свойства больше %d разных значений (%s) — ВК не примет часть товаров, файл не записан"
+                         % (MAX_VALUES, ", ".join(many)))
     low = xml.lower()
     hits = [w for w in BAD if w in low]
     if hits:
