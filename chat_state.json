@@ -24,7 +24,8 @@
   "en_cat_sitter",
   "en_grandma_caps",
   "en_dad_netflix",
-  "en_new_number"
+  "en_new_number",
+  "en_elf_shelf"
  ],
  "history": [
   {
@@ -201,6 +202,13 @@
    "key": "en_new_number",
    "link": "https://youtube.com/shorts/HjxSxFqNgQk",
    "at": "2026-12-15 13:51"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 3,
+   "key": "en_elf_shelf",
+   "link": "https://youtube.com/shorts/1NIdUHqCK3M",
+   "at": "2026-12-16 00:23"
   }
  ]
 }
