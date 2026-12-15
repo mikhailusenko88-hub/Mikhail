@@ -1,91 +1,247 @@
-URL: https://m.vk.ru/@business-tri-besplatnyh-sposoba-privlech-trafik-v-soobschestvo
+URL: https://nashdekor.ru/catalog/moldingi/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Tue, 15 Dec 2026 06:04:30 GMT
+Server: nginx
+Date: Tue, 15 Dec 2026 06:24:04 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 552886
+Content-Length: 52629
+Last-Modified: Tue, 15 Dec 2026 06:23:02 GMT
 Connection: close
-Cache-Control: no-store
-Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
-Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-23.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=152132191_bUEbsibsH684Dj7GbzRw1uFzQzWp4bU0bXi95ZiYaXX; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:29 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9070644987969818315_RpZtfmvLVQBS7oBBgKoBZWcdngHYTtw1XsBPS0zIJlc; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:29 GMT; Secure; SameSite=None
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Fri, 17 Dec 2027 02:39:37 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:04:29 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Tue, 21 Dec 2027 10:41:06 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
-X-Frontend-Release: 261091
-X-Powered-By: KPHP/7.4.127998
-X-Runtime-Kind: kphp
-X-Xss-Protection: 1; report=/xss_reports
-Strict-Transport-Security: max-age=15768000
-X-Frontend: front848318
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: PMCosmMDItarWCOabzu5J3d5lXcdfQ
-Server-Timing: tid;desc="PMCosmMDItarWCOabzu5J3d5lXcdfQ",front;dur=204.470
+Vary: Accept-Encoding
+ETag: "6b20dcc6-cd95"
+Expires: Thu, 01 Jan 1970 00:00:01 GMT
+Cache-Control: no-cache
+Strict-Transport-Security: max-age=15552000
+X-Content-Type-Options: nosniff
+Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
+Referrer-Policy: strict-origin-when-cross-origin
+Accept-Ranges: bytes
 
-Три бесплатных способа привлечь трафик в сообщество | ВКонтакте 
- ВКонтакте для бизнеса 
- Три бесплатных способа привлечь трафик в сообщество 
- ВКонтакте для бизнеса · 27 янв 2023
- Продвижение сообщества — это не только грамотная настройка рекламы. Удобная навигация, продуманный контент и регулярное общение с подписчиками сделают страницу привлекательной площадкой для новых пользователей и увеличат охваты постов. Вместе с экспертами из TargetHunter рассказываем, как привлечь дополнительный трафик в сообщество и какие инструменты для этого есть ВКонтакте. 
- Запускайте продвижение сообществ в VK Рекламе . Для старта кампании нужно в три раза меньше действий. Улучшенные алгоритмы и инструменты автоматизации помогут охватить именно тех пользователей, которые вероятнее подпишутся на страницу бизнеса, купят товар, поставят лайк к посту или поделятся им с друзьями. Шаг 1. Правильно оформите страницу 
- По названию, описанию и оформлению сообщества пользователям должно быть понятно, чем занимается ваша компания, какие товары вы предлагаете и как с вами связаться. 
- Подготовьте аватар и обложку — это первое, что клиенты увидят на странице. Не обязательно нанимать дизайнера: сделать фирменные изображения можно в онлайн-сервисах .
- Заполните блок с информацией. Добавьте краткое описание вашего бизнеса, адрес, часы работы, контакты и способы доставки.
- Сделайте подборки товаров: новинки, бестселлеры, товары в наличии или по категориям. Так пользователи быстрее найдут то, что нужно.
- Создайте альбомы с фотографиями вашей продукции, видеообзорами товаров или отзывами клиентов.
- Настройте меню под блоком основной информации для удобной навигации. В него можно загрузить до семи внутренних ссылок и добавить обложки к каждому разделу. Не забывайте закреплять важные посты и введите уникальные хештеги-рубрикаторы, по которым пользователи смогут найти необходимую информацию. 
- Уникальный хештег сообщества выглядит так: #хештег@названиесообщества . Он покажет материалы только вашей страницы и не переадресует пользователя в общую ленту новостей. 
- Пример оформления сообщества Подготовка к школе c «Понятно.Ру» 
- Шаг 2. Настройте контентную сетку 
- Чтобы сообщество работало лучше, регулярно публикуйте контент. Ориентируйтесь не на количество, а на качество постов — введите постоянные рубрики, размещайте полезные материалы и отвечайте на частые вопросы клиентов. 
- Например, в сообществах на тему недвижимости публикуйте материалы о налоговом вычете или юридических нюансах оформления сделок. Если вы продаёте одежду, рассказывайте о материалах, об особенностях пошива и уходе за изделиями.
- Где брать нескучные темы для постов и регулярно генерировать новые идеи — читайте в статье про матрицу контента . Реакции 
- Размещая образовательный контент, вы формируете комьюнити из подписчиков и создаёте образ эксперта в области, в которой ведёте бизнес. Такие публикации чаще лайкают, репостят и отправляют друзьям.
- Публикации, набирающие реакции, чаще попадают в раздел рекомендаций в новостной ленте ВКонтакте. Так вы сможете продвигаться с помощью вирального охвата.
- 1 из 4
- Шаг 3. Подключите рассылки и чат-ботов 
- Пользователь может пропустить вашу публикацию в новостной ленте, но точно обратит внимание на личное сообщение. Рассылки увеличивают охваты, помогают собрать обратную связь и повышают шансы на продажу. 
- Определитесь с тематикой рассылки, выберите подходящий сервис в каталоге приложений ВКонтакте , добавьте его в своё сообщество в разделе управления и не забудьте рассказать об этом подписчикам. Помните, что для рассылок нужно собрать отдельную базу контактов: не отправляйте пользователям сообщения, на которые они не соглашались.
- Подсказки по темам, обзор полезных приложений и правила сбора лояльной базы подписчиков — учимся запускать эффективные рассылки для бизнеса . 
- Пример лид-магнита для подписки на рассылку в сообществе Подготовка к школе c «Понятно.Ру» 
- Другая опция — чат-боты . Они помогут оперативно ответить на вопросы клиентов и вовлечь аудиторию в ваш контент. Можно подключить автоответчик, сделать бот с тестом или полезными материалами. 
- Например, тест «Проверь себя» или «А знаете ли вы?». В сообществе мебели на заказ можно сделать тест «Какой стиль подходит вам?», а в группе подготовки к ЕГЭ по истории — «Кто ты из царской династии». Если пост с ботом попадёт в рекомендации, вы получите охват и новых подписчиков.
- Как чат-боты помогают автоматизировать рутину и повысить продажи через геймификацию — читайте в нашем гиде . 
- 3128 просмотров · 85 поделились
- 3128 просмотров
+Молдинги для стен под покраску — купить в СПб | Наш декор Стеновые панели Плинтусы Расчёт стены Статьи Доставка Корзина 0 Заказать 
+ Главная Молдинги Молдинги для стен под покраску: узкие, широкие, для рамок
+ Молдинги для стен под покраску из дюрополимера — для рамок и панно на стенах, стыка обоев и покраски, зонирования. Ширина от 15 до 96 мм, длина 2 м (A611/3 и A611/4 — 3 м). У A35/2 и A157/2 сзади канал под кабель. Молдинг белый, красится в цвет стены или в контраст; углы запиливаются под 45°, стыки шпаклюются. Цены от 210 ₽ за штуку.
+ Стеновые панели Реечные панели Под дерево и бетон Плинтусы Плинтус с подсветкой Потолочный плинтус Молдинги Уголки ТВ-зона 
+ Молдинг для стен
+ A002
+ 40×19×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 360 ₽ за шт · 48 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A002/2
+ 40×19×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 410 ₽ за шт · 48 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A35
+ 25×12×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 210 ₽ за шт · 120 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A35/2
+ 25×12×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый, сзади канал под кабель
+ 290 ₽ за шт · 120 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A10
+ 26×12×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 275 ₽ за шт · 134 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A23
+ 38×15×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 490 ₽ за шт · 60 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A25
+ 19×9×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 260 ₽ за шт · 80 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A302
+ 60×25×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 595 ₽ за шт · 26 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A151
+ 50×22×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 540 ₽ за шт · 35 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A152
+ 85×25×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 1 295 ₽ за шт · 21 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A161
+ 59×21×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 580 ₽ за шт · 27 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A400
+ 44×16×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 340 ₽ за шт · 51 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A157
+ 30×13×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 345 ₽ за шт · 85 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A157/2
+ 30×13×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый, сзади канал под кабель
+ 375 ₽ за шт · 85 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A156
+ 50×10×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 575 ₽ за шт · 54 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A602
+ 20×10×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 260 ₽ за шт · 70 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A611
+ 30×20×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 560 ₽ за шт · 44 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A611/2
+ 30×20×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 375 ₽ за шт · 44 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A301
+ 42×16×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 345 ₽ за шт · 62 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A150
+ 79×12×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый, подходит как молдинг, плинтус или наличник
+ 805 ₽ за шт · 27 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A601
+ 96×25×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 945 ₽ за шт · 14 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A605
+ 22×12×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 260 ₽ за шт · 60 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A130
+ 15×8×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 310 ₽ за шт · 100 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A354
+ 67×26×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 1 200 ₽ за шт · 18 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A165
+ 30×10×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 425 ₽ за шт · 100 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A608
+ 40×20×2000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 590 ₽ за шт · 46 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A611/3
+ 30×20×3000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 840 ₽ за шт · 25 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Молдинг для стен
+ A611/4
+ 30×20×3000 мм, дюрополимер, ударопрочный, влагостойкий, под покраску — белый
+ 435 ₽ за шт · 25 шт в коробке Под заказ, 3–4 недели 
+ В корзину 
+ Цены предварительные, за штуку, без НДС. Нажмите на товар — там фото, 3D, профиль, размеры, цена и заявка.
+ Вопросы и ответы
+ Как запилить углы молдинга? Под 45° в стусле ножовкой с мелким зубом; стык промазывается клеем и шпаклюется.
+ Чем клеить молдинги на стену? Жидкими гвоздями на водной основе или акриловым монтажным клеем. Клеи с растворителями нельзя. Для рамок на обоях — на клей по обоям, предварительно разметив рамку.
+ Чем красить молдинги? Водно-дисперсионной краской для стен — в цвет стены или в контраст. Молдинг белый, под покраску.
+ Сколько молдинга нужно на рамку? Периметр рамки плюс запас 10 % на подрезку углов; длина молдинга — 2 м (A611/3 и A611/4 — 3 м).
+ Есть ли молдинг с кабель-каналом? Да: A35/2 и A157/2 — сзади канал под кабель, остальное как у A35 и A157.
+ Где купить молдинги для стен в Санкт-Петербурге? В интернет-магазине «Наш декор» на этом сайте — цены от 210 ₽ за штуку. Самовывоз со склада в Санкт-Петербурге бесплатно, доставка по СПб и Ленобласти, в другие города — транспортной компанией. Положите нужные модели в корзину (кнопка «В корзину» на странице товара) и оформите заказ — менеджер подтвердит наличие и дату доставки и пришлёт ссылку на оплату картой или через СБП, компаниям и ИП — счёт.
+ Сколько стоят молдинги для стен? От 210 ₽ за штуку. Цена каждой модели — в её карточке; продаём поштучно и коробками, цены без НДС.
+ Есть ли молдинги для стен в наличии? Наличие каждой модели показано в карточке и обновляется по нашему складу в Санкт-Петербурге. Если нужной модели нет на складе — привезём под заказ, срок 3–4 недели.
+ Полезно почитать
+ Молдинги на стене в интерьере: идеи, размеры, правила 
+ Как покрасить плинтус и стеновые панели из дюрополимера 
+ Заявка
+ Ответим с ценой, наличием и сроком в рабочее время. Быстрее всего — написать в чат (кнопка «Чат» внизу справа) или заказать обратный звонок — перезвоним сами.
+ Оставьте номер — перезвоним в рабочее время, расскажем про наличие, цену и доставку. Укажите в комментарии, когда удобно принять звонок.
+ Менеджер подтвердит наличие и стоимость доставки и пришлёт ссылку на оплату картой или через СБП — оплата до отгрузки, электронный чек придёт на e-mail. Компаниям и ИП — счёт. Самовывоз со склада в СПб — бесплатно. Об оплате и возврате 
+ Имя Телефон или мессенджер 
+ E-mail — пришлём расчёт письмом (необязательно) Получение Доставка по адресу Самовывоз со склада, СПб 
+ Кто вы Делаю ремонт у себя Дизайнер Ремонтная бригада Компания, объект Комментарий Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных и условиями продажи 
+ Отправить заявку 
+ Наш декор · Санкт-Петербург · Мы на Авито · Канал в MAX · Канал в Telegram · ВКонтакте ИП Усенко Юлия Валерьевна · ОГРНИП 326784700412203 · ИНН 470331302505 · info@nashdekor.ru Стеновые панели Реечные панели Под дерево и бетон Плинтусы Плинтус с подсветкой Потолочный плинтус Молдинги Уголки ТВ-зона с рейками Статьи Доставка в Москву и по России Оплата и возврат Оферта Политика конфиденциальности Согласие на обработку данных
 
 ССЫЛКИ:
-/@business-kak-fotografirovat-tovary-tak-chtoby-ih-zahoteli-kupit
-/@business-novaya-platforma-vk-reklama-dlya-prodvizheniya-soobschestv-i
-/business
-/images/icons/favicons/fav_logo.ico?10
-/images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-tri-besplatnyh-sposoba-privlech-trafik-v-soobschestvo
-https://ads.vk.ru/?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=%202018_2022_longread
-https://st1-23.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@business-chat-bot?anchor=geymifikatsia
-https://vk.ru/@business-lid-magnit
-https://vk.ru/@business-matrica-kontenta
-https://vk.ru/@business-rassylki
-https://vk.ru/@business-tri-besplatnyh-sposoba-privlech-trafik-v-soobschestvo
-https://vk.ru/community_apps
-https://vk.ru/ponyatnoru
-https://vk.ru/targethunter
-https://vk.ru/wall-131101936_306179
+../../
+../../apple-touch-icon.png
+../../assets/brand.css?v=202612150621
+../../assets/fonts/inter-400.woff
+../../assets/fonts/inter-600.woff
+../../assets/p.css?v=202612150621
+../../catalog/karnizy/
+../../catalog/moldingi/
+../../catalog/paneli-pod-derevo/
+../../catalog/plintus-s-podsvetkoy/
+../../catalog/plintusy/
+../../catalog/reechnye-paneli/
+../../catalog/stenovye-paneli/
+../../catalog/tv-zona/
+../../catalog/ugolki/
+../../consent.html
+../../dostavka/
+../../favicon.ico
+../../icon.svg
+../../korzina/
+../../oferta.html
+../../oplata/
+../../p/a002-2/
+../../p/a002/
+../../p/a10/
+../../p/a130/
+../../p/a150/
+../../p/a151/
+../../p/a152/
+../../p/a156/
+../../p/a157-2/
+../../p/a157/
+../../p/a161/
+../../p/a165/
+../../p/a23/
+../../p/a25/
+../../p/a301/
+../../p/a302/
+../../p/a35-2/
+../../p/a35/
+../../p/a354/
+../../p/a400/
+../../p/a601/
+../../p/a602/
+../../p/a605/
+../../p/a608/
+../../p/a611-2/
+../../p/a611-3/
+../../p/a611-4/
+../../p/a611/
+../../privacy.html
+../../stati/
+../../stati/kak-pokrasit-plintus-i-paneli/
+../../stati/moldingi-na-stene-v-interere/
+https://max.ru/id470331302505_biz
+https://nashdekor.ru/catalog/moldingi/
+https://t.me/nashdekorspb
+https://vk.ru/nashdekorspb
+https://www.avito.ru/brands/41c3cda03dbcc4779122153b28a75b36
+mailto:info@nashdekor.ru
