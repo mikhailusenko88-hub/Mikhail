@@ -100,7 +100,8 @@ jobs:
         if: always()
         run: |
           O="out_dub/$NAME"; L="${{ matrix.lang }}"; [ -f "$O/dub_$L.mp3" ] || exit 0
-          git clone -q --depth 1 -b dub-files "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" df
+          git clone -q --depth 1 --filter=blob:none --sparse -b dub-files "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" df   # 16.12: без чужих дорожек (ветка 6 ГБ) — секунды вместо 4 мин
+          git -C df sparse-checkout set "$NAME"
           mkdir -p "df/$NAME"; cp "$O/dub_$L.mp3" "df/$NAME/"
           cd df && git config user.name dub && git config user.email dub@users.noreply.github.com
           git add "$NAME/dub_$L.mp3" && git commit -qm "dub-files: $NAME $L" || exit 0
@@ -108,7 +109,12 @@ jobs:
       - name: Отчёт — в ветку
         if: always()
         run: |
+          # 16.12: отдельный лёгкий клон — «git pull» в клоне checkout тянул всю историю ветки 8–14 мин
+          O="$PWD/out_dub/$NAME"
+          git clone -q --depth 1 --filter=blob:none --sparse -b golos-en "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" rp
+          cd rp && git sparse-checkout set "out_dub/$NAME" && mkdir -p "out_dub/$NAME"
+          cp "$O/report_${{ matrix.lang }}.md" "$O/report_${{ matrix.lang }}.json" "out_dub/$NAME/" || exit 0
           git config user.name dub; git config user.email dub@users.noreply.github.com
-          git add out_dub/$NAME/report_${{ matrix.lang }}.md out_dub/$NAME/report_${{ matrix.lang }}.json 2>/dev/null || true
-          git commit -qm "dub $NAME ${{ matrix.lang }}" || echo nothing
+          git add "out_dub/$NAME/report_${{ matrix.lang }}.md" "out_dub/$NAME/report_${{ matrix.lang }}.json"
+          git commit -qm "dub $NAME ${{ matrix.lang }}" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 10 + 3)); done
