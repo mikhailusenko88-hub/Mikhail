@@ -62,6 +62,7 @@ def wide_banner():   # свиток во всю ширину (WHERE='wide'): н�
     A.C.banner = _wide
 
 snow = True; rim = (255, 214, 150); rk = .45; om_extra = None
+has = lambda k: any(f.startswith('f') and k in f for f in os.listdir(el))   # есть ли в сборке такое место
 if N == '43':   # «находка»: тёплая комната днём, бабочка на окне справа, Барсик слева тянется к ней, Филя и Пик рядом
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 43', ['БАБОЧКА', 'ЗИМОЙ?!'], .40, 104, 'right'
     cv = yarko.bright_scene(el, 'room_day', zoom=(0.42, 0.30, 1.50), sky=False, sun=None, blur=1.6)
@@ -801,10 +802,11 @@ elif N in ('67', '67b'):   # «движение»: ночной двор, неб
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 67', os.environ.get('V6_LINES', 'ЛУНА ИДЁТ ЗА МНОЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner()
     ALT = N == '67b'; snow = False
-    cv = yarko.bright_scene(el, 'yard_night', zoom=(0.50, 0.40, 1.20), sky=False, sun=None, blur=2.6)
-    sky(cv, [(18, 30, 110), (44, 52, 160), (110, 70, 176), (220, 110, 160), (255, 176, 120)], h0=.66, a0=255, stars=80, seed=67)
-    L = A.layer(); d = ImageDraw.Draw(L)   # трава внизу — тёплее и светлее (луна светит), не чёрная
-    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(60, 150, 120, int(70 + 50 * t)))
+    ZIMA = has('winter_night')   # 16.12.2026: зимой — снежная ночь (двор с травой — только летом)
+    cv = yarko.bright_scene(el, 'winter_night' if ZIMA else 'yard_night', zoom=(0.50, 0.40, 1.20) if not ZIMA else (0.46, 0.36, 1.30), sky=False, sun=None, blur=2.6 if not ZIMA else 2.0)
+    sky(cv, [(18, 30, 110), (44, 52, 160), (110, 70, 176), (220, 110, 160), (255, 176, 120)], h0=.66 if not ZIMA else .52, a0=255 if not ZIMA else 215, stars=80, seed=67)
+    L = A.layer(); d = ImageDraw.Draw(L)   # трава внизу — тёплее и светлее (луна светит), не чёрная; снег — серебристо-голубой
+    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(60, 150, 120, int(70 + 50 * t)) if not ZIMA else (150, 176, 255, int(30 + 60 * t)))
     cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
     MX = float(os.environ.get('V6_MX', .70 if not ALT else .30)); MY = float(os.environ.get('V6_MY', .34)); MH = float(os.environ.get('V6_MH', .40))
     MOON = next((os.path.join(el, f) for f in ('v_moon_GLAVNOE.png', 'v_moon.png') if os.path.exists(os.path.join(el, f))))
@@ -831,8 +833,13 @@ elif N in ('68', '68b'):   # «один крупно»: солнечный дв�
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 68', os.environ.get('V6_LINES', 'НОС МОКРЫЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner()
     ALT = N == '68b'; snow = False
-    cv = yarko.bright_scene(el, 'yard_day', zoom=(0.50, 0.38, 1.22), sky=False, sun=None, blur=2.6)
-    sky(cv, [(30, 110, 230), (60, 150, 250), (120, 196, 255), (190, 230, 255), (255, 236, 180)], h0=.50, a0=235)
+    ZIMA = has('winter_day')
+    cv = yarko.bright_scene(el, 'winter_day' if ZIMA else 'yard_day', zoom=(0.50, 0.38, 1.22) if not ZIMA else (0.50, 0.34, 1.28), sky=False, sun=None, blur=2.6)
+    sky(cv, [(30, 110, 230), (60, 150, 250), (120, 196, 255), (190, 230, 255), (255, 236, 180)] if not ZIMA else [(20, 70, 196), (44, 112, 230), (96, 164, 248), (176, 214, 255)], h0=.50 if not ZIMA else .58, a0=235 if not ZIMA else 250)
+    if ZIMA:   # снег внизу — голубее, чтобы белая мордочка и косточка читались
+        L = A.layer(); d = ImageDraw.Draw(L)
+        for y in range(int(BH * .45), BH, 3): t = (y - BH * .45) / (BH * .55); d.rectangle([0, y, BW, y + 3], fill=(90, 150, 240, int(60 + 70 * t)))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S))); snow = True
     L = A.layer(); d = ImageDraw.Draw(L)
     for y in range(0, int(BH * .40), 3): t = y / (BH * .40); d.rectangle([0, y, BW, y + 3], fill=(255, 232, 170, int(60 * (1 - t))))
     cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
@@ -855,8 +862,13 @@ elif N in ('69', '69b'):   # «движение»: солнечный двор �
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 69', os.environ.get('V6_LINES', 'ШАРИК УБЕГАЕТ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner()
     ALT = N == '69b'; snow = False; sg = 1 if not ALT else -1
-    cv = yarko.bright_scene(el, 'playground_day' if not ALT else 'yard_day', zoom=(0.50, 0.40, 1.20), sky=False, sun=None, blur=2.6)
-    sky(cv, [(20, 90, 220), (50, 140, 250), (110, 192, 255), (190, 230, 255), (255, 236, 180)], h0=.56, a0=240)
+    ZIMA = has('winter_day')
+    cv = yarko.bright_scene(el, 'winter_day' if ZIMA else 'playground_day' if not ALT else 'yard_day', zoom=(0.50, 0.40, 1.20) if not ZIMA else (0.50, 0.34, 1.26), sky=False, sun=None, blur=2.6)
+    sky(cv, [(20, 90, 220), (50, 140, 250), (110, 192, 255), (190, 230, 255), (255, 236, 180)] if not ZIMA else [(40, 70, 190), (96, 110, 220), (214, 140, 200), (255, 176, 150), (255, 214, 170)], h0=.56 if not ZIMA else .60, a0=240 if not ZIMA else 250)
+    if ZIMA:
+        L = A.layer(); d = ImageDraw.Draw(L)
+        for y in range(int(BH * .45), BH, 3): t = (y - BH * .45) / (BH * .55); d.rectangle([0, y, BW, y + 3], fill=(110, 140, 240, int(60 + 70 * t)))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S))); snow = True
     BAX = float(os.environ.get('V6_BAX', .625 if not ALT else .375)); BAY = float(os.environ.get('V6_BAY', .30)); BAH = float(os.environ.get('V6_BAH', .52))
     glow(cv, BAX, BAY, .50, col=(255, 240, 170), a=170, soft=50); glow(cv, BAX, BAY, .32, col=(255, 252, 225), a=200, soft=36)
     bl = np.asarray(Image.open(os.path.join(el, 'v_airball.png')).convert('RGBA')).astype(np.float32)   # синий шарик крупнее снят (красный — вместе с длинной ниточкой) → перекрасить в красный
