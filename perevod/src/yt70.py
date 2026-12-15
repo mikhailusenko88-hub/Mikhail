@@ -1,3 +1,4 @@
+# 16.12.2026 — Михаил: «назовём не «почему зеваем», а «хочется зевать»… почему не использовать». Русское: «🥱 ХОЧЕТСЯ ЗЕВАТЬ?! Зевота прыгает от одного к другому | Кот Барсик | Новая серия 70»; на языках — «хочется зевать?!».
 # Названия и описания серии 70 «Почему мы зеваем?!» на 10 языках для YouTube (15.12.2026). В perevod/<сборка>.json → ключ "yt".
 # Русское: «🥱 ЗЕВОТА ПРЫГАЕТ?! Почему мы зеваем | Кот Барсик | Новая серия 70».
 #   В названиях на языках — картинка-удивление «ВСЕ ЗЕВАЮТ?!» на языке, дальше как в yt68.py (бренд | главный запрос | «серия» N), как делает trTitle (lang_lib.js):
@@ -11,7 +12,7 @@
 #   рот прикрываем; вечером зеваем — пора спать; перед сном экран выключаем.
 # Названия ≤ 100 знаков по len() и в UTF-16 (python3 yt70.py печатает обе длины).
 YT = {
- 'en': {'title': "🥱 EVERYBODY YAWNS?! | Barsik the Cat | Cartoon for Kids | Episode 70",
+ 'en': {'title': "🥱 FEEL LIKE YAWNING?! | Barsik the Cat | Cartoon for Kids | Episode 70",
         'desc': ("🥱 Morning. Topa runs in with a pillow: “Oh, I'm so sleepy!” And Ron yawns, and Filya yawns too! One yawns, and everybody yawns! Why do we yawn?\n\n"
                  "Three guesses: a yawn is an invisible ball, and we throw it to each other (Ron), we're hungry (Topa), we're sleepy and want to wake up (Filya). "
                  "Filya throws the ball to Ron, and the ball is gone. But when Ron “throws” a yawn to Topa, the yawn stays with Ron too! Topa eats Mom's pie right up to his ears — and still yawns. So it isn't hunger. "
@@ -26,7 +27,7 @@ YT = {
                  "A kind educational cartoon for kids about yawning: why we yawn, why it's contagious, why we cover our mouths, and why sleep is important.\n\n"
                  "🐱 Barsik the Cat — new episodes every day!\n👍 Like the cartoon? Ask mom or dad to like it and subscribe to the channel.\n\n"
                  "#cartoon #kidscartoon #barsik #yawn #learningforkids")},
- 'es': {'title': "🥱 ¿TODOS BOSTEZAN?! | Barsik el Gato | Dibujos animados para niños | Episodio 70",
+ 'es': {'title': "🥱 ¿GANAS DE BOSTEZAR?! | Barsik el Gato | Dibujos animados para niños | Episodio 70",
         'desc': ("🥱 Es de mañana. Topa entra corriendo con una almohada: «¡Ay, qué sueño tengo!». ¡Y Ron bosteza, y Filya también! ¡Bosteza uno, y bostezan todos! ¿Por qué bostezamos?\n\n"
                  "Tres ideas: el bostezo es una pelota invisible y nos la lanzamos (Ron), tenemos hambre (Topa), tenemos sueño y queremos despertar (Filya). "
                  "Filya le lanza la pelota a Ron, y ya no la tiene. Pero Ron le «lanza» un bostezo a Topa… ¡y el bostezo también se queda con Ron! Topa come el pastel de mamá hasta las orejas, y sigue bostezando. No es el hambre. "
@@ -41,7 +42,7 @@ YT = {
                  "Dibujos animados educativos para niños sobre el bostezo: por qué bostezamos, por qué se contagia, por qué nos tapamos la boca y por qué es importante dormir.\n\n"
                  "🐱 Barsik el Gato — ¡episodios nuevos cada día!\n👍 ¿Te gustó? Pídele a mamá o papá que den like y se suscriban al canal.\n\n"
                  "#dibujosanimados #barsik #bostezo #niños")},
- 'pt': {'title': "🥱 TODO MUNDO BOCEJA?! | Barsik o Gato | Desenho animado infantil | Episódio 70",
+ 'pt': {'title': "🥱 VONTADE DE BOCEJAR?! | Barsik o Gato | Desenho animado infantil | Episódio 70",
         'desc': ("🥱 É de manhã. O Topa entra correndo com um travesseiro: “Nossa, estou com tanto sono!” E o Ron boceja, e o Filya também! Um boceja, e todo mundo boceja! Por que a gente boceja?\n\n"
                  "Três palpites: o bocejo é uma bola invisível, e a gente joga um para o outro (Ron), é fome (Topa), é sono, e a gente quer despertar (Filya). "
                  "O Filya joga a bola para o Ron e fica sem ela. Mas o Ron “joga” um bocejo no Topa — e o bocejo fica com o Ron também! O Topa come a torta da mamãe até as orelhinhas — e boceja mesmo assim. Então não é a fome. "
@@ -56,7 +57,7 @@ YT = {
                  "Desenho educativo para crianças sobre o bocejo: por que a gente boceja, por que ele é contagioso, por que cobrir a boca e por que é importante dormir.\n\n"
                  "🐱 Barsik o Gato — episódios novos todo dia!\n👍 Gostou? Peça para a mamãe ou o papai curtir e se inscrever no canal.\n\n"
                  "#desenhoanimado #desenhoinfantil #barsik #bocejo")},
- 'hi': {'title': "🥱 सबको जम्हाई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 70",
+ 'hi': {'title': "🥱 जम्हाई आ रही है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 70",
         'desc': ("🥱 सुबह टोपा तकिया लिए दौड़ता हुआ आता है: “ओह, कितनी नींद आ रही है!” रॉन जम्हाई लेता है, और फ़िल्या भी! एक ने जम्हाई ली, और सब लेने लगे! हमें जम्हाई क्यों आती है?\n\n"
                  "तीन अंदाज़े: जम्हाई ऐसी गेंद है, जो दिखती नहीं, और हम उसे एक-दूसरे को फेंकते हैं (रॉन), हम भूखे हैं (टोपा), हमें नींद आ रही है और हम जागना चाहते हैं (फ़िल्या)। "
                  "फ़िल्या रॉन को गेंद फेंकता है, और गेंद उसके पास नहीं रहती। पर रॉन टोपा को जम्हाई “फेंकता” है, तो जम्हाई रॉन के पास भी रह जाती है! टोपा माँ की पाई भरपेट खाता है, फिर भी उसे जम्हाई आती है। यानी ये भूख नहीं है। "
@@ -71,7 +72,7 @@ YT = {
                  "जम्हाई के बारे में बच्चों का प्यारा शैक्षिक कार्टून: जम्हाई क्यों आती है, एक से दूसरे को क्यों लगती है, मुँह क्यों ढकते हैं और नींद क्यों ज़रूरी है।\n\n"
                  "🐱 बार्सिक बिल्ली — हर दिन नया एपिसोड!\n👍 कार्टून अच्छा लगा? मम्मी-पापा से लाइक और सब्सक्राइब करवाओ।\n\n"
                  "#hindicartoon #cartoonhindi #billiwalacartoon #barsik #जम्हाई")},
- 'de': {'title': "🥱 ALLE GÄHNEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 70",
+ 'de': {'title': "🥱 MUSST DU AUCH GÄHNEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 70",
         'desc': ("🥱 Es ist Morgen. Topa rennt mit einem Kissen herein: „Oh, bin ich müde!“ Da gähnt Ron, und Filya gähnt auch! Einer gähnt, und alle gähnen! Warum gähnen wir?\n\n"
                  "Drei Ideen: Das Gähnen ist ein unsichtbarer Ball, und wir werfen ihn uns zu (Ron), wir haben Hunger (Topa), wir sind müde und wollen munter werden (Filya). "
                  "Filya wirft Ron den Ball zu – und hat ihn nicht mehr. Aber als Ron Topa ein Gähnen „zuwirft“, bleibt es auch bei Ron! Topa isst Mamas Kuchen, bis er satt ist bis zu den Ohren – und gähnt trotzdem. Der Hunger ist es also nicht. "
@@ -86,7 +87,7 @@ YT = {
                  "Ein lehrreicher Zeichentrick für Kinder über das Gähnen: warum wir gähnen, warum es ansteckend ist, warum wir die Hand vor den Mund halten und warum Schlaf wichtig ist.\n\n"
                  "🐱 Barsik der Kater — jeden Tag neue Folgen!\n👍 Gefällt dir der Film? Bitte Mama oder Papa um ein Like und ein Abo.\n\n"
                  "#zeichentrick #kinderfilme #barsik #gähnen")},
- 'fr': {'title': "🥱 TOUT LE MONDE BÂILLE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 70",
+ 'fr': {'title': "🥱 ENVIE DE BÂILLER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 70",
         'desc': ("🥱 C'est le matin. Topa arrive en courant avec un oreiller : « Oh là là, que j'ai sommeil ! » Et Ron bâille, et Filya aussi ! Un seul bâille, et tout le monde bâille ! Pourquoi on bâille ?\n\n"
                  "Trois idées : le bâillement est une balle invisible, et on se la lance (Ron), on a faim (Topa), on a sommeil et on veut se réveiller (Filya). "
                  "Filya lance la balle à Ron, et il ne l'a plus. Mais quand Ron « lance » un bâillement à Topa, il en reste à Ron ! Topa mange le gâteau de maman jusqu'aux oreilles… et il bâille quand même. Ce n'est donc pas la faim. "
@@ -101,7 +102,7 @@ YT = {
                  "Un dessin animé éducatif pour enfants sur le bâillement : pourquoi on bâille, pourquoi c'est contagieux, pourquoi on cache sa bouche et pourquoi il est important de dormir.\n\n"
                  "🐱 Barsik le Chat — de nouveaux épisodes chaque jour !\n👍 Tu as aimé ? Demande à maman ou papa de liker et de s'abonner.\n\n"
                  "#dessinanimé #dessinanimépourenfant #barsik #bâiller")},
- 'ar': {'title': "🥱 الكل يتثاءب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 70",
+ 'ar': {'title': "🥱 هل تريد التثاؤب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 70",
         'desc': ("🥱 في الصباح يركض توبا ومعه وسادة: كم أشعر بالنعاس! فيتثاءب رون، ثم فيليا! تثاءب واحد، فتثاءب الكل! لماذا نتثاءب؟\n\n"
                  "ثلاث أفكار: التثاؤب كرة خفية نرميها لبعضنا (رون)، نحن جائعون (توبا)، نشعر بالنعاس ونريد أن ننشط (فيليا). "
                  "يرمي فيليا الكرة إلى رون، فلا تبقى معه. لكن رون «يرمي» التثاؤب لتوبا، فيبقى التثاؤب عنده أيضا! ويأكل توبا فطيرة أمه حتى يشبع، وما زال يتثاءب. إذن ليس الجوع هو السبب. "
@@ -116,7 +117,7 @@ YT = {
                  "كرتون تعليمي لطيف للأطفال عن التثاؤب: لماذا نتثاءب، ولماذا ينتقل بيننا، ولماذا نغطي الفم، ولماذا النوم مهم، بالعربي.\n\n"
                  "👍 هل أعجبك الكرتون؟ اطلب من أمك أو أبيك الإعجاب والاشتراك في القناة.\n\n"
                  "#كرتون_اطفال #كرتون_تعليمي #barsik #التثاؤب")},
- 'ja': {'title': "🥱 みんな、あくび？！ | ねこのバルシク | 子供向けアニメ | 第70話",
+ 'ja': {'title': "🥱 あくび、しちゃう？！ | ねこのバルシク | 子供向けアニメ | 第70話",
         'desc': ("子供向けアニメ：ねこのバルシクと仲間たち — 3〜7歳の子どものための知育アニメ（日本語）。\n\n"
                  "🥱 あさ。トパが、まくらを、もって、はしってきて、「すごく、ねむたい！」すると、ロンも、フィーリャも、あくび！ひとりが、あくびしたら、みんなも、あくび！どうして、あくびが、でるのでしょう？"
                  "考えは三つ：あくびは、見えない、ボールで、みんなで、なげあう（ロン）、おなかが、すいた（トパ）、ねむくて、しゃきっと、したい（フィーリャ）。"
@@ -132,7 +133,7 @@ YT = {
                  "どうして、あくびが、でるのか、どうして、うつるのか、くちを、かくす、マナー、そして、ねることの、たいせつさを、学べる、やさしい知育アニメです。\n\n"
                  "🐱 ねこのバルシク — 新しいお話を毎日おとどけします！\n👍 アニメが気に入ったら、ママかパパに「いいね」とチャンネル登録をたのんでね。\n\n"
                  "#子供向けアニメ #知育アニメ #ねこ #barsik #あくび")},
- 'tr': {'title': "🥱 HERKES ESNİYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 70",
+ 'tr': {'title': "🥱 ESNEYESİN Mİ GELDİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 70",
         'desc': ("Çocuklar için çizgi film: Kedi Barsik ve arkadaşları — 3-7 yaş çocuklar için eğitici çocuk çizgi filmleri (Türkçe).\n\n"
                  "🥱 Sabah Topa yastığıyla koşarak geliyor: “Of, çok uykum var!” Ron esniyor, Filya da esniyor! Biri esnedi, herkes esniyor! Neden esneriz?\n\n"
                  "Üç tahmin: esneme görünmez bir top, onu birbirimize atıyoruz (Ron), karnımız aç (Topa), uykuluyuz ve canlanmak istiyoruz (Filya). "
@@ -148,7 +149,7 @@ YT = {
                  "Esneme hakkında sevimli, eğitici bir çizgi film: neden esneriz, esneme neden bulaşıcıdır, neden ağzımızı kapatırız ve uyku neden önemlidir.\n\n"
                  "🐱 Kedi Barsik — her gün yeni bölümler!\n👍 Çizgi filmi beğendin mi? Annenden ya da babandan beğenmesini ve kanala abone olmasını iste.\n\n"
                  "#çizgifilm #çocukçizgifilm #eğiticiçizgifilm #barsik #esneme")},
- 'id': {'title': "🥱 SEMUA MENGUAP?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 70",
+ 'id': {'title': "🥱 INGIN MENGUAP?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 70",
         'desc': ("🥱 Pagi hari. Topa berlari masuk membawa bantal: “Aduh, aku ngantuk sekali!” Ron menguap, Filya juga menguap! Satu menguap, semua ikut menguap! Kenapa kita menguap?\n\n"
                  "Tiga tebakan: menguap itu bola tak terlihat, kita saling lempar (Ron), kita lapar (Topa), kita ngantuk dan ingin segar lagi (Filya). "
                  "Filya melempar bola ke Ron, dan bolanya tidak ada lagi padanya. Tapi waktu Ron “melempar” menguap ke Topa, Ron masih menguap juga! Topa makan kue buatan ibu sampai kenyang — tapi tetap menguap. Jadi bukan karena lapar. "
