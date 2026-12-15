@@ -16,7 +16,7 @@
  "dur": 574.4,
  "lines": 138,
  "done": 138,
- "clear_avg": 88.3,
+ "clear_avg": 90.2,
  "low": [
   5,
   11,
@@ -34,18 +34,14 @@
   76,
   77,
   78,
-  100,
   102,
   107,
-  111,
   116,
   118,
   119,
-  131,
   133,
   137,
   155,
-  161,
   169,
   181,
   187
@@ -58,7 +54,7 @@
  "minutes": 266.5,
  "syl_ru": 4.5,
  "syl": 5.5,
- "len_ratio": 0.96,
+ "len_ratio": 0.97,
  "fast": [
   26,
   29,
@@ -92,7 +88,8 @@
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 2.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 4,
@@ -117,7 +114,8 @@
    "window": 3.22,
    "ru_sec": 3.0,
    "syl_ru": 4.3,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 5,
@@ -137,7 +135,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 4.9,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 6,
@@ -162,7 +161,8 @@
    "window": 1.77,
    "ru_sec": 1.55,
    "syl_ru": 5.8,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49490448652"
   },
   {
    "i": 7,
@@ -187,7 +187,8 @@
    "window": 3.92,
    "ru_sec": 3.7,
    "syl_ru": 4.6,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r49490448652"
   },
   {
    "i": 8,
@@ -212,7 +213,8 @@
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 4.1,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49490448652"
   },
   {
    "i": 9,
@@ -237,7 +239,8 @@
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 3.6,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 10,
@@ -257,27 +260,29 @@
    "window": 3.23,
    "ru_sec": 3.01,
    "syl_ru": 5.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 11,
    "name": "Барсик",
    "t": 30.329,
    "ru": "Рон, котята мурлычут вот так. Мур-мур-мур…",
-   "text": "Ron, os gatinhos ronronam assim, bem baixinho.",
+   "text": "Olha, Ron! Os gatinhos ronronam assim, bem baixinho.",
    "src": "kokoro:pf_dora",
-   "heard": "Com os gatinhos honronam assim bem baixinho.",
-   "clear": 71.4,
+   "heard": "Olha, Ron, os gatinhos Ron Ronam assim bem baixinho.",
+   "clear": 87.5,
    "extra": 2,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.78,
+   "sec": 3.42,
    "window": 5.19,
    "ru_sec": 2.97,
    "syl_ru": 4.0,
-   "syl": 5.0
+   "syl": 4.7,
+   "pick": "r49649377578"
   },
   {
    "i": 12,
@@ -297,7 +302,8 @@
    "window": 1.83,
    "ru_sec": 1.61,
    "syl_ru": 1.2,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r49490448652"
   },
   {
    "i": 14,
@@ -317,7 +323,8 @@
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 4.1,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 15,
@@ -338,7 +345,8 @@
    "window": 5.11,
    "ru_sec": 4.89,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 16,
@@ -363,7 +371,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 5.8,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r49490448652"
   },
   {
    "i": 17,
@@ -388,7 +397,8 @@
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 4.2,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 23,
@@ -413,7 +423,8 @@
    "window": 5.64,
    "ru_sec": 4.92,
    "syl_ru": 4.3,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 24,
@@ -433,7 +444,8 @@
    "window": 7.02,
    "ru_sec": 1.8,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49490448652"
   },
   {
    "i": 25,
@@ -453,7 +465,8 @@
    "window": 1.57,
    "ru_sec": 1.35,
    "syl_ru": 3.0,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r49490448652"
   },
   {
    "i": 26,
@@ -473,7 +486,8 @@
    "window": 0.73,
    "ru_sec": 0.51,
    "syl_ru": 2.0,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r49490448652"
   },
   {
    "i": 27,
@@ -493,27 +507,29 @@
    "window": 6.21,
    "ru_sec": 5.18,
    "syl_ru": 4.2,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49490448652"
   },
   {
    "i": 28,
    "name": "Филя",
    "t": 78.809,
    "ru": "Животик, ау!",
-   "text": "Oi, barriga! Alô!",
+   "text": "Ei, barriga, alô!",
    "src": "kokoro:pf_dora",
-   "heard": "Com o pahiga aloço.",
-   "clear": 0.0,
-   "extra": 4,
+   "heard": "Tem barriga, o alô!",
+   "clear": 66.7,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.3,
+   "sec": 1.43,
    "window": 1.47,
    "ru_sec": 1.25,
    "syl_ru": 3.2,
-   "syl": 4.6
+   "syl": 4.2,
+   "pick": "r49649377578"
   },
   {
    "i": 29,
@@ -538,7 +554,8 @@
    "window": 0.95,
    "ru_sec": 0.73,
    "syl_ru": 1.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r49490448652"
   },
   {
    "i": 34,
@@ -558,7 +575,8 @@
    "window": 7.2,
    "ru_sec": 6.98,
    "syl_ru": 3.4,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 35,
@@ -578,7 +596,8 @@
    "window": 3.29,
    "ru_sec": 3.08,
    "syl_ru": 4.6,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r49490448652"
   },
   {
    "i": 36,
@@ -599,7 +618,8 @@
    "window": 4.47,
    "ru_sec": 4.25,
    "syl_ru": 4.2,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49490448652"
   },
   {
    "i": 42,
@@ -624,27 +644,29 @@
    "window": 0.85,
    "ru_sec": 0.64,
    "syl_ru": 1.6,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r49490448652"
   },
   {
    "i": 43,
    "name": "Рон",
    "t": 102.488,
    "ru": "Бур-р-р… Буль-буль…",
-   "text": "Glub-glub, glub-glub…",
+   "text": "Glub, glub… e mais glub!",
    "src": "kokoro:pf_dora",
-   "heard": "Globiclub e Globiclub.",
-   "clear": 0.0,
-   "extra": 3,
+   "heard": "Globe, globe em mais globes.",
+   "clear": 20.0,
+   "extra": 4,
    "shift": 0.0,
-   "speed": 0.828,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.97,
+   "sec": 2.03,
    "window": 2.24,
    "ru_sec": 2.02,
    "syl_ru": 1.5,
-   "syl": 2.0
+   "syl": 2.5,
+   "pick": "r49649377578"
   },
   {
    "i": 44,
@@ -665,7 +687,8 @@
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 4.0,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49490448652"
   },
   {
    "i": 45,
@@ -690,7 +713,8 @@
    "window": 5.42,
    "ru_sec": 5.2,
    "syl_ru": 5.2,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 46,
@@ -711,7 +735,8 @@
    "window": 5.49,
    "ru_sec": 5.27,
    "syl_ru": 3.8,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49490448652"
   },
   {
    "i": 47,
@@ -736,7 +761,8 @@
    "window": 1.65,
    "ru_sec": 1.43,
    "syl_ru": 6.3,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49490448652"
   },
   {
    "i": 48,
@@ -761,7 +787,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.2,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 54,
@@ -783,7 +810,8 @@
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 5.3,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r49490448652"
   },
   {
    "i": 55,
@@ -808,7 +836,8 @@
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 4.3,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49490448652"
   },
   {
    "i": 56,
@@ -829,7 +858,8 @@
    "window": 4.21,
    "ru_sec": 3.99,
    "syl_ru": 3.5,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 57,
@@ -854,7 +884,8 @@
    "window": 4.48,
    "ru_sec": 2.86,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 58,
@@ -879,7 +910,8 @@
    "window": 2.46,
    "ru_sec": 2.24,
    "syl_ru": 6.2,
-   "syl": 7.3
+   "syl": 7.3,
+   "pick": "r49490448652"
   },
   {
    "i": 59,
@@ -904,7 +936,8 @@
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 5.1,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49490448652"
   },
   {
    "i": 60,
@@ -929,7 +962,8 @@
    "window": 3.79,
    "ru_sec": 3.58,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 61,
@@ -950,7 +984,8 @@
    "window": 2.94,
    "ru_sec": 2.71,
    "syl_ru": 2.9,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 62,
@@ -975,7 +1010,8 @@
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 5.4,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r49490448652"
   },
   {
    "i": 63,
@@ -1000,7 +1036,8 @@
    "window": 5.37,
    "ru_sec": 5.15,
    "syl_ru": 6.0,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 64,
@@ -1026,7 +1063,8 @@
    "window": 1.66,
    "ru_sec": 1.44,
    "syl_ru": 4.9,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49490448652"
   },
   {
    "i": 65,
@@ -1051,7 +1089,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.7,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 66,
@@ -1071,7 +1110,8 @@
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 4.1,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 67,
@@ -1091,7 +1131,8 @@
    "window": 4.54,
    "ru_sec": 4.32,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 68,
@@ -1116,7 +1157,8 @@
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.4,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r49490448652"
   },
   {
    "i": 69,
@@ -1141,7 +1183,8 @@
    "window": 4.5,
    "ru_sec": 4.28,
    "syl_ru": 5.1,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r49490448652"
   },
   {
    "i": 75,
@@ -1166,7 +1209,8 @@
    "window": 2.58,
    "ru_sec": 1.76,
    "syl_ru": 6.2,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49490448652"
   },
   {
    "i": 76,
@@ -1186,47 +1230,50 @@
    "window": 4.01,
    "ru_sec": 2.46,
    "syl_ru": 5.3,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 77,
    "name": "Пик",
    "t": 196.56,
    "ru": "Рон, попрыгай с бутылкой!",
-   "text": "Pula com a garrafa, Ron!",
+   "text": "Agora pula com a garrafa, Ron!",
    "src": "kokoro:pf_dora",
-   "heard": "Boa noite, gente!",
-   "clear": 0.0,
-   "extra": 3,
+   "heard": "éimo a",
+   "clear": 16.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.885,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.01,
+   "sec": 2.14,
    "window": 2.67,
    "ru_sec": 1.54,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 5.1,
+   "pick": "r49649377578"
   },
   {
    "i": 78,
    "name": "Рон",
    "t": 199.305,
    "ru": "Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик!",
-   "text": "Glub-glub, glub-glub! A garrafa faz barulho, igualzinho à minha barriga!",
+   "text": "A garrafa faz glub, glub! Igualzinho à minha barriga!",
    "src": "kokoro:pf_dora",
-   "heard": "Gloop, gloop, e gloop, gloop. A garrafa faz barulho igualzinho a minha barriga.",
-   "clear": 66.7,
-   "extra": 5,
+   "heard": "A garrafa faz glúbe-glúpe igualzinho a minha barriga.",
+   "clear": 77.8,
+   "extra": 2,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.15,
+   "sec": 3.08,
    "window": 5.22,
    "ru_sec": 5.0,
    "syl_ru": 3.2,
-   "syl": 5.3
+   "syl": 5.5,
+   "pick": "r49649377578"
   },
   {
    "i": 79,
@@ -1247,7 +1294,8 @@
    "window": 4.71,
    "ru_sec": 4.49,
    "syl_ru": 5.8,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49490448652"
   },
   {
    "i": 80,
@@ -1268,7 +1316,8 @@
    "window": 6.92,
    "ru_sec": 6.7,
    "syl_ru": 5.5,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 81,
@@ -1288,7 +1337,8 @@
    "window": 3.95,
    "ru_sec": 3.73,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 82,
@@ -1313,7 +1363,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 5.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49490448652"
   },
   {
    "i": 83,
@@ -1338,7 +1389,8 @@
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 5.3,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 84,
@@ -1363,7 +1415,8 @@
    "window": 6.54,
    "ru_sec": 6.32,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 85,
@@ -1388,7 +1441,8 @@
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 4.0,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r49490448652"
   },
   {
    "i": 86,
@@ -1409,7 +1463,8 @@
    "window": 1.54,
    "ru_sec": 1.32,
    "syl_ru": 5.3,
-   "syl": 7.2
+   "syl": 7.2,
+   "pick": "r49490448652"
   },
   {
    "i": 87,
@@ -1434,7 +1489,8 @@
    "window": 4.05,
    "ru_sec": 3.83,
    "syl_ru": 5.2,
-   "syl": 6.6
+   "syl": 6.6,
+   "pick": "r49490448652"
   },
   {
    "i": 93,
@@ -1459,7 +1515,8 @@
    "window": 5.65,
    "ru_sec": 4.03,
    "syl_ru": 4.5,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 94,
@@ -1479,7 +1536,8 @@
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 3.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 95,
@@ -1504,7 +1562,8 @@
    "window": 4.44,
    "ru_sec": 4.22,
    "syl_ru": 3.8,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 96,
@@ -1529,7 +1588,8 @@
    "window": 3.76,
    "ru_sec": 3.54,
    "syl_ru": 5.1,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49490448652"
   },
   {
    "i": 97,
@@ -1554,7 +1614,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 6.4,
-   "syl": 6.9
+   "syl": 6.9,
+   "pick": "r49490448652"
   },
   {
    "i": 98,
@@ -1579,7 +1640,8 @@
    "window": 10.8,
    "ru_sec": 2.98,
    "syl_ru": 4.7,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49490448652"
   },
   {
    "i": 99,
@@ -1604,27 +1666,34 @@
    "window": 6.43,
    "ru_sec": 3.41,
    "syl_ru": 3.2,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 100,
    "name": "Рон",
    "t": 284.846,
    "ru": "Ам! Ам! Ам-ам-ам!",
-   "text": "Que gostoso! Nhac, nhac, nhac!",
+   "text": "Que gostoso! Que delícia!",
+   "takes": [
+    4.03,
+    3.59
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Que gostoso, niac niac niac!",
-   "clear": 40.0,
-   "extra": 3,
+   "mos": 4.03,
+   "heard": "Que gostoso, que delícia!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.9,
+   "sec": 1.73,
    "window": 2.38,
    "ru_sec": 2.16,
    "syl_ru": 2.3,
-   "syl": 3.7
+   "syl": 4.6,
+   "pick": "r49649377578"
   },
   {
    "i": 102,
@@ -1644,7 +1713,8 @@
    "window": 2.77,
    "ru_sec": 2.55,
    "syl_ru": 3.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 107,
@@ -1664,7 +1734,8 @@
    "window": 3.61,
    "ru_sec": 3.38,
    "syl_ru": 4.7,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49490448652"
   },
   {
    "i": 108,
@@ -1685,7 +1756,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r49490448652"
   },
   {
    "i": 109,
@@ -1710,7 +1782,8 @@
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 5.8,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 110,
@@ -1735,27 +1808,34 @@
    "window": 8.8,
    "ru_sec": 5.78,
    "syl_ru": 3.3,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49490448652"
   },
   {
    "i": 111,
    "name": "Филя",
    "t": 312.185,
    "ru": "А я жую морковку. Хрум-хрум! Медленно-медленно.",
-   "text": "E eu mastigo uma cenoura. Cronc, cronc! Bem devagarinho.",
+   "text": "E eu mastigo uma cenoura, bem devagarinho.",
+   "takes": [
+    3.55,
+    3.27
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "E eu mastigo uma cenoura, cronk, cronk, bem devagarinho.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 3.55,
+   "heard": "E eu mastigo uma cenoura bem devagarinho.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.38,
+   "sec": 2.55,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 3.9,
-   "syl": 5.3
+   "syl": 6.3,
+   "pick": "r49649377578"
   },
   {
    "i": 112,
@@ -1780,7 +1860,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.9,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r49490448652"
   },
   {
    "i": 113,
@@ -1805,7 +1886,8 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 2.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49490448652"
   },
   {
    "i": 114,
@@ -1825,7 +1907,8 @@
    "window": 4.4,
    "ru_sec": 4.17,
    "syl_ru": 2.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 115,
@@ -1850,7 +1933,8 @@
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 5.6,
-   "syl": 6.9
+   "syl": 6.9,
+   "pick": "r49490448652"
   },
   {
    "i": 116,
@@ -1870,7 +1954,8 @@
    "window": 5.44,
    "ru_sec": 5.22,
    "syl_ru": 5.4,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 117,
@@ -1891,7 +1976,8 @@
    "window": 2.5,
    "ru_sec": 2.28,
    "syl_ru": 4.8,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49490448652"
   },
   {
    "i": 118,
@@ -1911,7 +1997,8 @@
    "window": 5.61,
    "ru_sec": 5.39,
    "syl_ru": 5.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 119,
@@ -1931,7 +2018,8 @@
    "window": 1.49,
    "ru_sec": 1.27,
    "syl_ru": 5.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 120,
@@ -1956,7 +2044,8 @@
    "window": 4.52,
    "ru_sec": 4.3,
    "syl_ru": 5.6,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49490448652"
   },
   {
    "i": 121,
@@ -1982,7 +2071,8 @@
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 3.9,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 122,
@@ -2007,7 +2097,8 @@
    "window": 3.96,
    "ru_sec": 3.74,
    "syl_ru": 4.0,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 123,
@@ -2032,7 +2123,8 @@
    "window": 3.94,
    "ru_sec": 3.72,
    "syl_ru": 6.2,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 124,
@@ -2052,7 +2144,8 @@
    "window": 4.38,
    "ru_sec": 4.16,
    "syl_ru": 3.8,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 125,
@@ -2077,7 +2170,8 @@
    "window": 4.19,
    "ru_sec": 1.97,
    "syl_ru": 3.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r49490448652"
   },
   {
    "i": 126,
@@ -2098,27 +2192,30 @@
    "window": 3.39,
    "ru_sec": 2.82,
    "syl_ru": 4.3,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 131,
    "name": "Рон",
    "t": 378.234,
    "ru": "Бух! Хорошо, что я не успел откусить!",
-   "text": "Bum! Ainda bem que eu não mordi!",
+   "text": "Caí! Ainda bem que eu não mordi.",
    "src": "kokoro:pf_dora",
-   "heard": "Bom, ainda bem que eu não morjeis.",
-   "clear": 71.4,
-   "extra": 2,
+   "mos": 3.94,
+   "heard": "Cai ainda bem que eu não mordiz.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 0.8,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.86,
+   "sec": 2.26,
    "window": 2.88,
    "ru_sec": 2.66,
    "syl_ru": 4.5,
-   "syl": 4.8
+   "syl": 4.0,
+   "pick": "r49649377578"
   },
   {
    "i": 132,
@@ -2138,7 +2235,8 @@
    "window": 2.17,
    "ru_sec": 1.95,
    "syl_ru": 5.7,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 133,
@@ -2158,7 +2256,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 134,
@@ -2178,7 +2277,8 @@
    "window": 5.71,
    "ru_sec": 2.69,
    "syl_ru": 4.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 135,
@@ -2198,7 +2298,8 @@
    "window": 3.95,
    "ru_sec": 3.73,
    "syl_ru": 3.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49490448652"
   },
   {
    "i": 136,
@@ -2218,7 +2319,8 @@
    "window": 5.38,
    "ru_sec": 5.16,
    "syl_ru": 4.7,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r49490448652"
   },
   {
    "i": 137,
@@ -2238,7 +2340,8 @@
    "window": 4.38,
    "ru_sec": 4.17,
    "syl_ru": 3.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   },
   {
    "i": 139,
@@ -2258,7 +2361,8 @@
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 3.8,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r49490448652"
   },
   {
    "i": 145,
@@ -2278,7 +2382,8 @@
    "window": 4.26,
    "ru_sec": 4.04,
    "syl_ru": 5.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 146,
@@ -2298,7 +2403,8 @@
    "window": 3.02,
    "ru_sec": 2.79,
    "syl_ru": 3.2,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49490448652"
   },
   {
    "i": 153,
@@ -2318,7 +2424,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49490448652"
   },
   {
    "i": 154,
@@ -2338,7 +2445,8 @@
    "window": 4.56,
    "ru_sec": 2.94,
    "syl_ru": 4.1,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49490448652"
   },
   {
    "i": 155,
@@ -2358,7 +2466,8 @@
    "window": 5.49,
    "ru_sec": 5.27,
    "syl_ru": 4.0,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49490448652"
   },
   {
    "i": 156,
@@ -2379,7 +2488,8 @@
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 5.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 157,
@@ -2399,7 +2509,8 @@
    "window": 3.25,
    "ru_sec": 3.03,
    "syl_ru": 4.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49490448652"
   },
   {
    "i": 158,
@@ -2420,7 +2531,8 @@
    "window": 1.61,
    "ru_sec": 1.39,
    "syl_ru": 5.8,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49490448652"
   },
   {
    "i": 159,
@@ -2440,7 +2552,8 @@
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 4.2,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 160,
@@ -2461,27 +2574,34 @@
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 5.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 161,
    "name": "Рон",
    "t": 453.028,
    "ru": "Булькает! Бур-бур! Как мой живот!",
-   "text": "Faz glub-glub! Que nem a minha barriga!",
+   "text": "Faz barulhinho, que nem a minha barriga!",
+   "takes": [
+    2.77,
+    3.26
+   ],
    "src": "kokoro:pf_dora",
-   "heard": "Faz Gloob Gloob que nem a minha barriga.",
-   "clear": 75.0,
-   "extra": 2,
+   "mos": 3.26,
+   "heard": "faz barulhinho que nem a minha barriga.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.23,
+   "sec": 2.24,
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 2.8,
-   "syl": 4.9
+   "syl": 5.8,
+   "pick": "r49649377578"
   },
   {
    "i": 162,
@@ -2502,7 +2622,8 @@
    "window": 1.37,
    "ru_sec": 1.15,
    "syl_ru": 5.2,
-   "syl": 7.4
+   "syl": 7.4,
+   "pick": "r49490448652"
   },
   {
    "i": 163,
@@ -2522,7 +2643,8 @@
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 5.9,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49490448652"
   },
   {
    "i": 164,
@@ -2543,7 +2665,8 @@
    "window": 1.42,
    "ru_sec": 1.2,
    "syl_ru": 5.8,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r49490448652"
   },
   {
    "i": 165,
@@ -2563,7 +2686,8 @@
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 4.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r49490448652"
   },
   {
    "i": 166,
@@ -2584,7 +2708,8 @@
    "window": 1.33,
    "ru_sec": 1.11,
    "syl_ru": 4.5,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 167,
@@ -2604,7 +2729,8 @@
    "window": 6.17,
    "ru_sec": 5.96,
    "syl_ru": 4.5,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 168,
@@ -2625,27 +2751,29 @@
    "window": 1.38,
    "ru_sec": 1.16,
    "syl_ru": 5.2,
-   "syl": 8.3
+   "syl": 8.3,
+   "pick": "r49490448652"
   },
   {
    "i": 169,
    "name": "Рон",
    "t": 475.297,
    "ru": "Урчит! Я проверял! Всё утро!",
-   "text": "Ronca sim! Eu testei a manhã toda!",
+   "text": "Ronca, sim! Testei a manhã toda!",
    "src": "kokoro:pf_dora",
-   "heard": "Com que assim eu testei amanhã toda?",
-   "clear": 42.9,
-   "extra": 4,
+   "heard": "Honca sim, testei amanhã toda!",
+   "clear": 50.0,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.25,
+   "sec": 2.02,
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 3.3,
-   "syl": 4.9
+   "syl": 5.0,
+   "pick": "r49649377578"
   },
   {
    "i": 170,
@@ -2666,7 +2794,8 @@
    "window": 1.85,
    "ru_sec": 1.63,
    "syl_ru": 4.9,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r49490448652"
   },
   {
    "i": 171,
@@ -2686,7 +2815,8 @@
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 2.1,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49490448652"
   },
   {
    "i": 177,
@@ -2706,7 +2836,8 @@
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49490448652"
   },
   {
    "i": 178,
@@ -2726,7 +2857,8 @@
    "window": 4.54,
    "ru_sec": 4.32,
    "syl_ru": 4.9,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r49490448652"
   },
   {
    "i": 179,
@@ -2746,7 +2878,8 @@
    "window": 5.08,
    "ru_sec": 4.86,
    "syl_ru": 3.9,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 180,
@@ -2766,7 +2899,8 @@
    "window": 4.49,
    "ru_sec": 4.27,
    "syl_ru": 5.4,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49490448652"
   },
   {
    "i": 181,
@@ -2786,7 +2920,8 @@
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.5,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49490448652"
   },
   {
    "i": 182,
@@ -2806,7 +2941,8 @@
    "window": 5.21,
    "ru_sec": 4.99,
    "syl_ru": 3.6,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49490448652"
   },
   {
    "i": 183,
@@ -2826,7 +2962,8 @@
    "window": 6.2,
    "ru_sec": 5.98,
    "syl_ru": 4.7,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49490448652"
   },
   {
    "i": 184,
@@ -2846,7 +2983,8 @@
    "window": 4.8,
    "ru_sec": 4.58,
    "syl_ru": 4.1,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49490448652"
   },
   {
    "i": 185,
@@ -2866,7 +3004,8 @@
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 4.2,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49490448652"
   },
   {
    "i": 186,
@@ -2886,7 +3025,8 @@
    "window": 4.08,
    "ru_sec": 3.87,
    "syl_ru": 4.7,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49490448652"
   },
   {
    "i": 187,
@@ -2906,7 +3046,8 @@
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 6.5,
-   "syl": 6.6
+   "syl": 6.6,
+   "pick": "r49490448652"
   },
   {
    "i": 188,
@@ -2926,7 +3067,8 @@
    "window": 4.21,
    "ru_sec": 2.59,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49490448652"
   },
   {
    "i": 189,
@@ -2946,7 +3088,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 3.9,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49490448652"
   },
   {
    "i": 190,
@@ -2966,7 +3109,8 @@
    "window": 2.07,
    "ru_sec": 1.55,
    "syl_ru": 6.5,
-   "syl": 7.9
+   "syl": 7.9,
+   "pick": "r49490448652"
   },
   {
    "i": 191,
@@ -2986,7 +3130,8 @@
    "window": 3.47,
    "ru_sec": 2.95,
    "syl_ru": 3.4,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 192,
@@ -3006,7 +3151,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 3.9,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49490448652"
   },
   {
    "i": 194,
@@ -3027,7 +3173,8 @@
    "window": 3.88,
    "ru_sec": 3.66,
    "syl_ru": 4.4,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 198,
@@ -3047,7 +3194,8 @@
    "window": 2.07,
    "ru_sec": 1.85,
    "syl_ru": 6.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49490448652"
   },
   {
    "i": 199,
@@ -3067,7 +3215,8 @@
    "window": 6.04,
    "ru_sec": 4.22,
    "syl_ru": 4.7,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49490448652"
   },
   {
    "i": 200,
@@ -3087,10 +3236,11 @@
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49490448652"
   }
  ],
- "mos_avg": 3.41,
+ "mos_avg": 3.43,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -3107,5 +3257,9 @@
   168,
   170,
   194
- ]
+ ],
+ "picks": {
+  "r49490448652": 128,
+  "r49649377578": 10
+ }
 }

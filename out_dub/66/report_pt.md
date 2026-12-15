@@ -1,10 +1,10 @@
 # Дубляж 66 → pt
 
-Реплик 138, озвучено 138, понято в среднем 88.3%; плохо понятых 31: [5, 11, 12, 14, 24, 25, 26, 27, 28, 34, 35, 43, 66, 76, 77, 78, 100, 102, 107, 111, 116, 118, 119, 131, 133, 137, 155, 161, 169, 181, 187]; ускорено больше ×1,15: [47, 97]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 266.5 мин.
+Реплик 138, озвучено 138, понято в среднем 90.2%; плохо понятых 27: [5, 11, 12, 14, 24, 25, 26, 27, 28, 34, 35, 43, 66, 76, 77, 78, 102, 107, 116, 118, 119, 133, 137, 155, 169, 181, 187]; ускорено больше ×1,15: [47, 97]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 266.5 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.41. Подъём вопросов +3.0 пт: [54, 64, 117, 121, 156, 158, 160, 162, 164, 166, 168, 170, 194].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.43. Подъём вопросов +3.0 пт: [54, 64, 117, 121, 156, 158, 160, 162, 164, 166, 168, 170, 194].
 
-Темп: по-русски 4.5 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 0.96 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [26, 29, 86, 98, 162, 168, 190].
+Темп: по-русски 4.5 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 0.97 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [26, 29, 86, 98, 162, 168, 190].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 8 | Филя | А может, это эхо? Как в пустом ведре! | Ou é eco? Que nem no balde vazio! | 87.5 | 1 | 0.9 | 1.0 | 2.16 (2.96) | ou é eco que nem no balde fazio. |
 | 9 | Топа | А может, Рон просто голодный? Животик пустой! | Ou o Ron só está com fome? A barriga está vazia! | 100.0 | 0 | 0.9 | 1.0 | 3.14 (3.87) | ou o ron só está com fome, a barriga está vazia. |
 | 10 | Пик | Три догадки! Проверим каждую. Сначала догадка Рона. | Três palpites! Vamos testar cada um. Primeiro, o do Ron. | 80.0 | 1 | 0.88 | 1.02 | 3.24 (3.01) | Três palpites, vamos testar cada um primeiro do Home. |
-| 11 | Барсик | Рон, котята мурлычут вот так. Мур-мур-мур… | Ron, os gatinhos ronronam assim, bem baixinho. | 71.4 | 2 | 1.0 | 1.0 | 2.78 (2.97) | Com os gatinhos honronam assim bem baixinho. |
+| 11 | Барсик | Рон, котята мурлычут вот так. Мур-мур-мур… | Olha, Ron! Os gatinhos ronronam assim, bem baixinho. | 87.5 | 2 | 0.828 | 1.0 | 3.42 (2.97) | Olha, Ron, os gatinhos Ron Ronam assim bem baixinho. |
 | 12 | Рон | Бур-р-р… Буль! | E eu faço glub, glub! | 60.0 | 2 | 1.0 | 1.0 | 1.72 (1.61) | E eu faço glúbe-glubes. |
 | 14 | Топа | Не похоже! У Барсика мур. А у Рона бур и буль! | Não parece nada! O Barsik ronrona, e a barriga do Ron borbulha! | 83.3 | 2 | 1.0 | 1.0 | 3.7 (3.87) | Não parece nada o barcicron rona e a barriga do ron borbulha. |
 | 15 | Барсик | И котёнок в живот не поместится. Я котёнок — и то почти с Рона! | E gatinho não cabe na barriga. Eu sou gatinho, e sou quase igual ao Ron! | 93.3 | 1 | 0.846 | 1.0 | 4.55 (4.89) | E gatinho não cabe na barriga? Eu sou gatinho e sou quase igual ao Home. |
@@ -27,13 +27,13 @@
 | 25 | Филя | Помните? Ау! | Lembram do eco? Alô! | 75.0 | 2 | 0.846 | 1.05 | 1.58 (1.35) | Lembram do eco a luz. |
 | 26 | Барсик | Ау… | …alô… | 0.0 | 1 | 1.45 | 1.0 | 0.56 (0.51) | Anote! |
 | 27 | Филя | Вот! Ведро пустое — и эхо отвечает. А у Рона животик тоже пустой! | Viram? O balde está vazio, e o eco responde. E a barriga do Ron também! | 86.7 | 2 | 0.9 | 1.0 | 4.11 (5.18) | Virão o balde está vazio e o eco responde. E a barriga do Hound também. |
-| 28 | Филя | Животик, ау! | Oi, barriga! Alô! | 0.0 | 4 | 1.0 | 1.0 | 1.3 (1.25) | Com o pahiga aloço. |
+| 28 | Филя | Животик, ау! | Ei, barriga, alô! | 66.7 | 2 | 0.846 | 1.0 | 1.43 (1.25) | Tem barriga, o alô! |
 | 29 | Рон | Бур-р-р… | Ai, de novo! | 100.0 | 0 | 1.314 | 1.0 | 0.86 (0.73) | Ai de novo. |
 | 34 | Топа | Эхо отвечает теми же словами. Филя сказал: Ау. А животик ответил: Бур! | O eco responde com as mesmas palavras. O Filya disse: Alô. E a barriga respondeu: glub! | 87.5 | 2 | 0.9 | 1.0 | 5.41 (6.98) | O eco responde com as mesmas palavras. O filho disse, alô, e a barriga respondeu, glube. |
 | 35 | Пик | Ещё одна проверка. Рон, помолчи. Ни звука! | Mais um teste. Ron, fique quieto. Nem um pio! | 77.8 | 2 | 0.8 | 1.0 | 3.16 (3.08) | Mais um teste, hom, fique quieto nem um píola. |
 | 36 | Рон | Молчу! Совсем молчу! Я самый молчаливый щенок на свете! | Quieto! Bem quietinho! Sou o cachorro mais quieto do mundo! | 100.0 | 0 | 0.9 | 1.0 | 3.4 (4.25) | Quieto bem quietinho, sou o cachorro mais quieto do mundo. |
 | 42 | Пик | Т-с-с… | Silêncio… | 100.0 | 0 | 1.094 | 1.0 | 0.84 (0.64) | Silêncio! |
-| 43 | Рон | Бур-р-р… Буль-буль… | Glub-glub, glub-glub… | 0.0 | 3 | 0.828 | 1.0 | 1.97 (2.02) | Globiclub e Globiclub. |
+| 43 | Рон | Бур-р-р… Буль-буль… | Glub, glub… e mais glub! | 20.0 | 4 | 0.846 | 1.0 | 2.03 (2.02) | Globe, globe em mais globes. |
 | 44 | Филя | Рон молчит, а животик всё равно урчит! | O Ron está quieto, mas a barriga ronca! | 100.0 | 0 | 0.828 | 1.0 | 2.85 (2.98) | O ron está quieto, mas a barriga ronca. |
 | 45 | Пик | Эху нужен звук. Сначала крикнешь — пото́м эхо ответит. А животик урчит сам, без крика. | O eco precisa de som. Você grita, e o eco responde. Mas a barriga ronca sozinha, sem grito. | 100.0 | 0 | 0.962 | 1.03 | 5.42 (5.2) | O eco precisa de som, você grita e o eco responde, mas a barriga ronca sozinha sem grito. |
 | 46 | Барсик | И эхо живёт там, где твёрдо. А животик мягкий. Мягкое звук ловит! | E o eco mora no que é duro. A barriga é macia. E o macio pega o som! | 100.0 | 0 | 0.828 | 1.0 | 4.26 (5.27) | E o eco mora no que é duro, a barriga é macia, e o macio pega o som. |
@@ -57,8 +57,8 @@
 | 69 | Рон | А я люблю болтать за едой! Значит, у меня в животе целое облако! | E eu adoro falar comendo! Então tem uma nuvem inteira na minha barriga! | 92.3 | 1 | 0.92 | 1.0 | 4.12 (4.28) | que eu adoro falar comendo, então tem uma nuvem inteira na minha barriga. |
 | 75 | Пик | А теперь опыт! Мне нужна бутылка. | Uma experiência! Preciso de uma garrafa. | 100.0 | 0 | 1.053 | 1.0 | 2.23 (1.76) | Uma experiência preciso de uma garrafa. |
 | 76 | Пик | Внизу немножко молока. А сверху воздух. | Embaixo, um pouco de leite. E em cima, ar. | 88.9 | 2 | 0.88 | 1.0 | 2.6 (2.46) | Tem baixo um pouco de leite e em cima ar. |
-| 77 | Пик | Рон, попрыгай с бутылкой! | Pula com a garrafa, Ron! | 0.0 | 3 | 0.8 | 1.0 | 2.01 (1.54) | Boa noite, gente! |
-| 78 | Рон | Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик! | Glub-glub, glub-glub! A garrafa faz barulho, igualzinho à minha barriga! | 66.7 | 5 | 0.9 | 1.0 | 4.15 (5.0) | Gloop, gloop, e gloop, gloop. A garrafa faz barulho igualzinho a minha barriga. |
+| 77 | Пик | Рон, попрыгай с бутылкой! | Agora pula com a garrafa, Ron! | 16.7 | 1 | 0.885 | 1.0 | 2.14 (1.54) | éimo a |
+| 78 | Рон | Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик! | A garrafa faz glub, glub! Igualzinho à minha barriga! | 77.8 | 2 | 0.9 | 1.0 | 3.08 (5.0) | A garrafa faz glúbe-glúpe igualzinho a minha barriga. |
 | 79 | Пик | Молоко перекатывается вместе с пузырьками воздуха. Вот и получается: бур-бур. | O leite balança com as bolhinhas de ar. E assim sai esse barulhinho. | 92.3 | 1 | 0.81 | 1.0 | 4.51 (4.49) | O leite balança com as bolinhas de ar e assim sai esse barulhinho. |
 | 80 | Пик | В животике так же. Только он не прыгает, как Рон. Он сжимается — и внутри перекатываются водичка и пузырьки воздуха. | Na barriga é igual. Só que ela não pula como o Ron. Ela aperta, e lá dentro a água e as bolhinhas balançam. | 91.3 | 1 | 0.88 | 1.0 | 6.37 (6.7) | Na barriga é igual, só que ela não pula como ron, ela aperta e lá dentro a água e as bolinhas balançam. |
 | 81 | Топа | А почему у Рона так громко? Прямо на всю кухню! | E por que a do Ron é tão alta? A cozinha toda ouve! | 84.6 | 1 | 0.828 | 1.0 | 3.4 (3.73) | E porque a do ron é tão alta, a cozinha toda ouve. |
@@ -75,13 +75,13 @@
 | 97 | Пик | Микробы попадут в животик — и животик может заболеть. | Se os micróbios entram na barriga, a barriga pode ficar doente. | 100.0 | 0 | 1.112 | 1.2 | 3.04 (2.83) | Se os microbios entram na barriga, a barriga pode ficar doente. |
 | 98 | Барсик | Поэтому перед едой всегда моем лапки. С мылом! | Por isso, antes de comer, lavamos as patinhas. Com sabonete! | 100.0 | 0 | 1.26 | 1.0 | 3.0 (2.98) | Por isso, antes de comer, lavamos as patinhas com sabonete. |
 | 99 | Рон | Помыл! С мылом! Лапки чистые-пречистые! | Lavei! Com sabonete! As patinhas estão limpinhas! | 100.0 | 0 | 1.0 | 1.0 | 2.98 (3.41) | Lavei com sabonete as patinhas estão limpinhas. |
-| 100 | Рон | Ам! Ам! Ам-ам-ам! | Que gostoso! Nhac, nhac, nhac! | 40.0 | 3 | 0.9 | 1.0 | 1.9 (2.16) | Que gostoso, niac niac niac! |
+| 100 | Рон | Ам! Ам! Ам-ам-ам! | Que gostoso! Que delícia! | 100.0 | 0 | 1.0 | 1.0 | 1.73 (2.16) | Que gostoso, que delícia! |
 | 102 | Топа | Рон, ты глотаешь, как пылесос! | Ron, você engole igual a um aspirador! | 71.4 | 2 | 0.92 | 1.0 | 2.71 (2.55) | como você engolir igual a um aspirador. |
 | 107 | Пик | Не торопись, Рон! Кто глотает быстро, тот глотает и воздух. | Calma, Ron! Quem come depressa engole ar também. | 62.5 | 3 | 0.8 | 1.0 | 3.23 (3.38) | Calma, hon, quem come depressa em golias também. |
 | 108 | Барсик | А лишний воздух в животике — это лишнее бур-бур. | E mais ar na barriga é mais barulho. | 100.0 | 0 | 0.92 | 1.0 | 2.57 (2.8) | E mais ar na barriga é mais barulho. |
 | 109 | Пик | Откусываем маленький кусочек. И жуём хорошо-хорошо. | A gente morde um pedacinho. E mastiga bem direitinho. | 100.0 | 0 | 0.88 | 1.0 | 3.21 (3.11) | A gente morde um pedacinho e mastiga bem direitinho. |
 | 110 | Рон | Жую. Раз, два, три, четыре, пять… Ой, как вкусно, когда не торопишься! | Mastigando. Um, dois, três, quatro, cinco… Hum, que gostoso sem pressa! | 90.9 | 1 | 0.9 | 1.0 | 4.23 (5.78) | Mastigando um, dois, três, quatro, cinco, um, que gostoso sem pressa! |
-| 111 | Филя | А я жую морковку. Хрум-хрум! Медленно-медленно. | E eu mastigo uma cenoura. Cronc, cronc! Bem devagarinho. | 77.8 | 2 | 0.92 | 1.0 | 3.38 (3.6) | E eu mastigo uma cenoura, cronk, cronk, bem devagarinho. |
+| 111 | Филя | А я жую морковку. Хрум-хрум! Медленно-медленно. | E eu mastigo uma cenoura, bem devagarinho. | 100.0 | 0 | 0.9 | 1.0 | 2.55 (3.6) | E eu mastigo uma cenoura bem devagarinho. |
 | 112 | Филя | Хорошо прожёванное легче проглотить. И животику легче работать. | O que é bem mastigado é mais fácil de engolir. E a barriga trabalha melhor. | 100.0 | 0 | 1.0 | 1.0 | 4.1 (4.48) | O que é bem mastigado é mais fácil de engolir e a barriga trabalha melhor. |
 | 113 | Рон | Ох! Наелся! Животик полный! | Nossa, comi bem! A barriga está cheia! | 85.7 | 1 | 0.9 | 1.0 | 2.46 (2.72) | Nossa, comem bem a barriga está cheia. |
 | 114 | Рон | Бур-р-р… Ой! Я же поел! Почему опять урчит? | Ai! Mas eu já comi! Por que a barriga ronca de novo? | 83.3 | 1 | 0.828 | 1.0 | 3.12 (4.17) | Ai, mas eu já comi, porque a barriga ronca de novo. |
@@ -97,7 +97,7 @@
 | 124 | Рон | Понял! Урчит — это нормально. А болит — сразу к маме! | Entendi! Roncar é normal. E se doer, logo para a mamãe! | 81.8 | 1 | 0.9 | 1.0 | 3.39 (4.16) | Entendi, roncar a normal e se doer logo para mamãe. |
 | 125 | Рон | Пойдёмте во двор! Гулять! | Vamos brincar no quintal! | 100.0 | 0 | 0.9 | 1.0 | 1.76 (1.97) | Vamos brincar no quintal! |
 | 126 | Рон | Съем яблоко прямо на бегу! Так быстрее! | Vou comer a maçã correndo! Assim é mais rápido! | 100.0 | 0 | 1.0 | 1.0 | 2.73 (2.82) | Vou comer a maçã correndo assim é mais rápido. |
-| 131 | Рон | Бух! Хорошо, что я не успел откусить! | Bum! Ainda bem que eu não mordi! | 71.4 | 2 | 0.9 | 1.0 | 1.86 (2.66) | Bom, ainda bem que eu não morjeis. |
+| 131 | Рон | Бух! Хорошо, что я не успел откусить! | Caí! Ainda bem que eu não mordi. | 85.7 | 1 | 0.8 | 1.0 | 2.26 (2.66) | Cai ainda bem que eu não mordiz. |
 | 132 | Барсик | Вот поэтому на бегу не едим, Рон! | É por isso que não se come correndo, Ron! | 88.9 | 1 | 1.15 | 1.01 | 2.18 (1.95) | É por isso que não se come correndo home. |
 | 133 | Пик | На бегу можно поперхнуться. И воздуха наглотаешься — пото́м животик бурчит. | Correndo, a gente pode engasgar. E engole ar, e a barriga ronca. | 75.0 | 1 | 0.81 | 1.0 | 4.1 (4.21) | Correndo a gente pode engasgar, engoliar e a barriga ronca. |
 | 134 | Барсик | Кушаем сидя. Спокойно и не торопясь. | A gente come sentado. Com calma e sem pressa. | 100.0 | 0 | 1.0 | 1.0 | 2.75 (2.69) | A gente come sentado com calma e sem pressa. |
@@ -115,7 +115,7 @@
 | 158 | Барсик | Животик после обеда? | A barriga depois do almoço? | 100.0 | 0 | 1.123 | 1.04 | 1.61 (1.39) | A barriga depois do almoço. |
 | 159 | Топа | Тоже урчит! Тихонько. Это животик работает! | Também ronca! Baixinho. É a barriga trabalhando! | 85.7 | 1 | 0.9 | 1.0 | 3.01 (3.56) | Também honca Baixinho é a barriga trabalhando. |
 | 160 | Барсик | Бутылка с молоком, если с ней попрыгать? | Uma garrafa de leite, se pular com ela? | 100.0 | 0 | 1.0 | 1.0 | 2.48 (2.42) | Uma garrafa de leite se pular com ela. |
-| 161 | Рон | Булькает! Бур-бур! Как мой живот! | Faz glub-glub! Que nem a minha barriga! | 75.0 | 2 | 0.9 | 1.0 | 2.23 (2.87) | Faz Gloob Gloob que nem a minha barriga. |
+| 161 | Рон | Булькает! Бур-бур! Как мой живот! | Faz barulhinho, que nem a minha barriga! | 100.0 | 0 | 0.9 | 1.0 | 2.24 (2.87) | faz barulhinho que nem a minha barriga. |
 | 162 | Барсик | Камень на дорожке? | Uma pedra no caminho? | 100.0 | 0 | 1.296 | 1.0 | 1.09 (1.15) | Uma pedra no caminho. |
 | 163 | Пик | Не урчит! Он твёрдый. Внутри у него ничего не переливается. | Não ronca! Ela é dura. Dentro dela nada balança. | 88.9 | 1 | 0.81 | 1.0 | 3.3 (3.38) | Não honca, ela é dura, dentro dela nada balança. |
 | 164 | Барсик | Подушка на диване? | Uma almofada no sofá? | 100.0 | 0 | 1.106 | 1.1 | 1.43 (1.2) | Uma almofada no sofá. |
@@ -123,7 +123,7 @@
 | 166 | Барсик | Чайник на плите? | A chaleira no fogão? | 100.0 | 0 | 1.0 | 1.0 | 1.18 (1.11) | A chaleira no fogão. |
 | 167 | Топа | Шумит! Но это не животик. Это вода в нём кипит. К горячему чайнику не тянемся! | Faz barulho! Mas não é barriga. É a água fervendo dentro. Na chaleira quente, a gente não mexe! | 100.0 | 0 | 1.0 | 1.0 | 5.2 (5.96) | Faz barulho, mas não é barriga, é a água fervendo dentro. Na chaleira quente a gente não mexe. |
 | 168 | Барсик | Животик у щенка? | A barriga de um cachorrinho? | 100.0 | 0 | 1.449 | 1.0 | 1.2 (1.16) | A barriga de um cachorrinho. |
-| 169 | Рон | Урчит! Я проверял! Всё утро! | Ronca sim! Eu testei a manhã toda! | 42.9 | 4 | 1.0 | 1.0 | 2.25 (2.77) | Com que assim eu testei amanhã toda? |
+| 169 | Рон | Урчит! Я проверял! Всё утро! | Ronca, sim! Testei a manhã toda! | 50.0 | 2 | 0.9 | 1.0 | 2.02 (2.77) | Honca sim, testei amanhã toda! |
 | 170 | Барсик | А Топа, когда видит мёд? | E o Topa quando vê mel? | 100.0 | 0 | 1.0 | 1.0 | 1.67 (1.63) | E o topa quando vê mel. |
 | 171 | Рон | Урчит! Громче всех! Бур-р-р! | Ronca! Mais alto que todo mundo! | 83.3 | 1 | 0.9 | 1.0 | 2.17 (2.81) | Honka mais alto que todo mundo. |
 | 177 | Пик | Давайте вспомним, что мы узнали. | Vamos lembrar o que aprendemos. | 100.0 | 0 | 0.88 | 1.07 | 1.9 (1.68) | Vamos lembrar o que aprendemos. |
