@@ -423,7 +423,7 @@ if SANTA:                                        # буквы: W борода, P
     _psk = {"W": A.get("pw", "ivory:dots;pearl:swirl;ivory:swirl;pearl:dots"), "P": A.get("pp", "skin:plain"), "F": A.get("pf", "pearl:dots"),
             "R": A.get("pr", "ruby:swirl;ruby:dots"), "O": A.get("po", "ivory:dots"),
             "B": A.get("pb", "cocoa:dots;cocoa:swirl"), "T": A.get("pt", "tan:plain;tan:dots"), "E": A.get("pe", "cocoa:bands"),
-            "K": A.get("pk", "onyx:swirl;onyx:dots;onyx:bands"), "S": A.get("ps", "ruby:bands"), "V": A.get("pv", "emerald:swirl;emerald:dots"), "Q": A.get("pq", "emerald:dots;emerald:plain"), "A": A.get("pa", "ginger:bands"), "G": A.get("pg", "ginger:dots;ginger:swirl"), "H": A.get("ph", "ginger:plain;ginger:dots")}   # пряничный: руки-ноги, тело, голова   # олень: шерсть, мордочка, уши
+            "K": A.get("pk", "onyx:swirl;onyx:dots;onyx:bands"), "S": A.get("ps", "ruby:bands"), "D": A.get("pd", "pearl:swirl;ivory:dots;pearl:dots"), "U": A.get("pu", "ivory:swirl;pearl:plain"), "Y": A.get("py_", "honey:swirl;honey:dots"), "V": A.get("pv", "emerald:swirl;emerald:dots"), "Q": A.get("pq", "emerald:dots;emerald:plain"), "A": A.get("pa", "ginger:bands"), "G": A.get("pg", "ginger:dots;ginger:swirl"), "H": A.get("ph", "ginger:plain;ginger:dots")}   # пряничный: руки-ноги, тело, голова   # олень: шерсть, мордочка, уши
     SEQ_SKIN = [_psk[ch].split(";")[(j + k) % len(_psk[ch].split(";"))] for x, z, ch, j, k in SANTA_P]
     print("Санта: ряды", _rows, "лицо z", round(SANTA_FACE_Z, 3), "верх", round(max(p_[1] for p_ in SANTA_P), 3), "отпуск", SEQ_FR, flush=True)
 HANG = TREE or SNOW or SANTA                     # шар висит на месте (кинематический) до кадра отпуска, без стоянки
@@ -480,6 +480,8 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
               {"Base Color": (1.0, 0.68, 0.18, 1), "Metallic": 0.85, "Roughness": 0.2}),
     "onyx": ({"Base Color": (0.010, 0.011, 0.016, 1), "Metallic": 0.5, "Roughness": 0.08, "Coat Weight": 1.0, "Coat Roughness": 0.02},
              {"Base Color": (0.85, 0.87, 0.92, 1), "Metallic": 1.0, "Roughness": 0.18}),      # чёрное стекло с серебром (пингвин)
+    "honey": ({"Base Color": (0.85, 0.52, 0.10, 1), "Metallic": 0.7, "Roughness": 0.14, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+              {"Base Color": (0.97, 0.95, 0.90, 1), "Metallic": 0.2, "Roughness": 0.3}),     # золотые волосы ангела с белым узором
     "tan": ({"Base Color": (0.78, 0.55, 0.34, 1), "Metallic": 0.2, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02},
             {"Base Color": (0.95, 0.92, 0.86, 1), "Metallic": 0.1, "Roughness": 0.3}),
     "ivory": ({"Base Color": (0.86, 0.85, 0.82, 1), "Metallic": 0.1, "Roughness": 0.22, "Coat Weight": 1.0, "Coat Roughness": 0.02},
@@ -1165,7 +1167,8 @@ if SNOW or SANTA:                                # украшения без ф�
         m_gd = pmat("goldacc", **{"Base Color": (1.0, 0.70, 0.28, 1), "Metallic": 1.0, "Roughness": 0.14, "Coat Weight": 0.6, "Coat Roughness": 0.05})
         m_bell = pmat("bell", **{"Base Color": (1.0, 0.70, 0.28, 1), "Metallic": 1.0, "Roughness": 0.12, "Coat Weight": 0.6, "Coat Roughness": 0.05, "Emission Color": (1.0, 0.75, 0.3, 1), "Emission Strength": 0.0})
         m_sh = pmat("shoe", **{"Base Color": (0.48, 0.004, 0.016, 1), "Roughness": 0.45, "Coat Weight": 0.5, "Coat Roughness": 0.1})
-        zE = (ROWZ[4] + ROWZ[5]) / 2 + float(A.get("eyez", "0.012"))
+        HR = int(A.get("headrow", "4"))
+        zE = (ROWZ[HR] + ROWZ[HR + 1]) / 2 + float(A.get("eyez", "0.012"))
         EX = float(A.get("eyex", "0.058"))
         for sx in (-1, 1):
             ball((sx * EX, YF - 0.022, zE), 0.023, m_white)
@@ -1181,7 +1184,7 @@ if SNOW or SANTA:                                # украшения без ф�
         for sx in (-1, 1):                       # острые уши — перед плоскостью шаров, ось у основания
             pv = bpy.data.objects.new("ear_piv", None)
             sc.collection.objects.link(pv)
-            base = Vector((sx * 0.19, YF - 0.012, ROWZ[4] + 0.02))
+            base = Vector((sx * float(A.get("earx", "0.19")), YF - 0.012, ROWZ[HR] + 0.02))
             pv.location = base
             dvec = Vector((sx * 1.0, 0, 0.75)).normalized()
             EL = float(A.get("earl", "0.10"))
@@ -1196,7 +1199,7 @@ if SNOW or SANTA:                                # украшения без ф�
             er.parent = pv
             er.matrix_parent_inverse = pv.matrix_world.inverted()
             ears.append((pv, sx))
-        zb = (ROWZ[5] + ROWZ[6]) / 2 - 0.004     # белая опушка колпака
+        zb = (ROWZ[HR + 1] + ROWZ[HR + 2]) / 2 - 0.004     # белая опушка колпака
         BW = float(A.get("brimw", "0.20"))
         bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.027, depth=2 * BW, location=(0, YF - 0.008, zb))
         br = bpy.context.active_object
@@ -1205,8 +1208,8 @@ if SNOW or SANTA:                                # украшения без ф�
         br.data.materials.append(m_fur)
         for sx in (-1, 1):
             ball((sx * BW, YF - 0.008, zb), 0.027, m_fur, 24)
-        zr = ROWZ[2]                             # ремень с золотой пряжкой
-        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.02, depth=0.40, location=(0, YF - 0.004, zr))
+        zr = ROWZ[int(A.get("beltrow", "2"))]   # ремень с золотой пряжкой
+        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.02, depth=float(A.get("beltw", "0.40")), location=(0, YF - 0.004, zr))
         bl = bpy.context.active_object
         bl.rotation_euler = (0, math.radians(90), 0)
         bpy.ops.object.shade_smooth()
@@ -1223,7 +1226,7 @@ if SNOW or SANTA:                                # украшения без ф�
         bh.data.materials.append(m_blt)
         zs = ROWZ[0] - ORN_R - float(A.get("footz", "0.022"))   # башмаки с загнутыми носками
         for sx in (-1, 1):
-            x0 = sx * 0.0525
+            x0 = sx * float(A.get("legx", "0.0525"))
             sh = ball((x0 + sx * 0.022, YF - 0.004, zs), 1.0, m_sh, 24)
             sh.scale = (0.05, 0.03, 0.019)
             stick((x0 + sx * 0.06, YF - 0.004, zs + 0.004), (x0 + sx * 0.095, YF - 0.004, zs + 0.03), 0.014, m_sh)
@@ -1262,6 +1265,74 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((1, 0), (lf + 1, 0), (lf + 4, -14 * sx), (lf + 8, 6 * sx), (lf + 12, -4 * sx), (lf + 16, 0)):
                 pv.rotation_euler = (0, math.radians(a_), 0)
                 pv.keyframe_insert("rotation_euler", frame=f_)
+    if SANTA and FACE == "angel":                # ангел: глаза, щёчки, улыбка, крылья за спиной (позади плоскости шаров), золотой нимб; на «hey!» нимб вспыхивает и взлетает с поворотом, крылья взмахивают
+        m_white = pmat("eyew", **{"Base Color": (0.96, 0.95, 0.93, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Coat Roughness": 0.08})
+        m_ck = pmat("cheek", **{"Base Color": (0.95, 0.30, 0.42, 1), "Roughness": 0.5})
+        m_lip = pmat("lip", **{"Base Color": (0.55, 0.06, 0.08, 1), "Roughness": 0.3, "Coat Weight": 0.6})
+        m_wing = pmat("wing", **{"Base Color": (0.95, 0.95, 0.97, 1), "Roughness": 0.45, "Specular IOR Level": 0.3, "Sheen Weight": 0.6, "Sheen Roughness": 0.4, "Coat Weight": 0.3, "Coat Roughness": 0.1})
+        m_halo = pmat("halo", **{"Base Color": (1.0, 0.74, 0.30, 1), "Metallic": 1.0, "Roughness": 0.12, "Emission Color": (1.0, 0.80, 0.40, 1), "Emission Strength": 0.6})
+        zF = ROWZ[int(A.get("eyerow", "5"))] + float(A.get("eyez", "-0.004"))
+        EX = float(A.get("eyex", "0.05"))
+        for sx in (-1, 1):
+            ball((sx * EX, YF - 0.02, zF), 0.021, m_white)
+            ball((sx * (EX - 0.003), YF - 0.038, zF - 0.002), 0.0115, m_coal, 24)
+            ball((sx * (EX - 0.008), YF - 0.048, zF + 0.005), 0.0038, m_white, 12)
+            ck = ball((sx * (EX + 0.026), YF - 0.006, zF - 0.04), 1.0, m_ck, 20)
+            ck.scale = (0.016, 0.006, 0.010)
+        zm = zF - float(A.get("mouthz", "0.062"))
+        for q in range(5):                       # улыбка
+            a_ = math.radians(220 + 100 * q / 4)
+            ball((0.03 * math.cos(a_), YF - 0.008, zm + 0.03 * math.sin(a_) + 0.03), 0.0055, m_lip, 16)
+        lf = SEQ_FIMP[-1]
+        zW = ROWZ[int(A.get("wingrow", "3"))] + float(A.get("wingz", "0.03"))
+        WS = float(A.get("wings", "1.0"))
+        YW = float(A.get("wingy", "0.075"))      # крылья позади шаров: падающие шары их не задевают
+        for sx in (-1, 1):
+            pv = bpy.data.objects.new("wing_piv", None)
+            sc.collection.objects.link(pv)
+            pv.location = (sx * 0.10, YW, zW)
+            parts = []
+            for a_, L in ((62, 0.27), (46, 0.32), (30, 0.33), (14, 0.30), (-2, 0.25), (-18, 0.19), (-32, 0.14)):
+                L *= WS
+                d_ = Vector((sx * math.cos(math.radians(a_)), 0, math.sin(math.radians(a_))))
+                f_o = ball(tuple(Vector((sx * 0.10, YW, zW)) + d_ * (L * 0.5)), 1.0, m_wing, 24)
+                f_o.rotation_mode = "QUATERNION"
+                f_o.rotation_quaternion = d_.to_track_quat("X", "Y")
+                f_o.scale = (L * 0.5, 0.012, 0.034 * WS)
+                parts.append(f_o)
+            for a_, r_, sz in ((40, 0.09, (0.10, 0.016, 0.06)), (10, 0.08, (0.09, 0.016, 0.05))):   # кроющие перья у основания
+                d_ = Vector((sx * math.cos(math.radians(a_)), 0, math.sin(math.radians(a_))))
+                f_o = ball(tuple(Vector((sx * 0.10, YW - 0.012, zW)) + d_ * r_ * WS), 1.0, m_wing, 24)
+                f_o.rotation_mode = "QUATERNION"
+                f_o.rotation_quaternion = d_.to_track_quat("X", "Y")
+                f_o.scale = tuple(v * WS for v in sz)
+                parts.append(f_o)
+            for o_ in parts:
+                o_.parent = pv
+                o_.matrix_parent_inverse = pv.matrix_world.inverted()
+            for f_, a_ in ((1, 0), (lf, 0), (lf + 4, -24 * sx), (lf + 8, 10 * sx), (lf + 12, -18 * sx), (lf + 16, 6 * sx), (lf + 20, 0)):
+                pv.rotation_euler = (0, math.radians(a_), 0)
+                pv.keyframe_insert("rotation_euler", frame=f_)
+        zt = ROWZ[-1] + ORN_R + float(A.get("haloz", "0.055"))   # нимб над головой
+        hp = bpy.data.objects.new("halo_piv", None)
+        sc.collection.objects.link(hp)
+        hp.location = (0, 0, zt)
+        bpy.ops.mesh.primitive_torus_add(major_radius=float(A.get("halor", "0.10")), minor_radius=0.013, major_segments=72, minor_segments=16, location=(0, 0, zt))
+        ho = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        ho.data.materials.append(m_halo)
+        ho.parent = hp
+        ho.matrix_parent_inverse = hp.matrix_world.inverted()
+        TL = float(A.get("halotilt", "22"))
+        for f_, dz, rz in ((1, 0, 0), (lf, 0, 0), (lf + 5, 0.045, 140), (lf + 10, 0.06, 300), (lf + 15, 0.01, 360), (lf + 19, 0, 360)):
+            hp.location = (0, 0, zt + dz)
+            hp.rotation_euler = (math.radians(TL), 0, math.radians(rz))
+            hp.keyframe_insert("location", frame=f_)
+            hp.keyframe_insert("rotation_euler", frame=f_)
+        es = m_halo.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+        for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 2, float(A.get("haloglow", "6.0"))), (lf + 10, 2.5), (lf + 20, 1.2)):
+            es.default_value = v_
+            es.keyframe_insert("default_value", frame=f_)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
