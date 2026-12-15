@@ -386,7 +386,7 @@ def b_tree(r, p):
 
 def b_mountain(r, p):
     h, rad, seed = p["h"], p["r"], p.get("seed", 1)
-    bpy.ops.mesh.primitive_grid_add(x_subdivisions=260, y_subdivisions=260, size=rad * 2.05)
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=420, y_subdivisions=420, size=rad * 2.05)   # 16.12: гладче склоны
     o = bpy.context.active_object
     for v in o.data.vertices:
         x, y = v.co.x, v.co.y
