@@ -22,7 +22,8 @@
   "en_ugly_sweater",
   "en_mom_calls",
   "en_cat_sitter",
-  "en_grandma_caps"
+  "en_grandma_caps",
+  "en_dad_netflix"
  ],
  "history": [
   {
@@ -185,6 +186,13 @@
    "key": "en_grandma_caps",
    "link": "https://youtube.com/shorts/t_8Qh49vIbo",
    "at": "2026-12-15 00:21"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 1,
+   "key": "en_dad_netflix",
+   "link": "https://youtube.com/shorts/H600sg5pWKI",
+   "at": "2026-12-15 04:25"
   }
  ]
 }
