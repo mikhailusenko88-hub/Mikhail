@@ -1,0 +1,47 @@
+# Будильник роликов на GitHub (deploy_gh_timer.sh): сервер каждые 5 минут скачивает этот файл и в указанное время
+# нажимает «Run workflow». Время — UTC, только кратное 5 минутам. Формат: ЧЧ:ММ имя.yml json-inputs
+# Боты не выкладывают дубль: если ролик слота уже есть, запуск ничего не делает.
+#
+# Oila chati (uz-race, Ташкент = UTC+5): 09:35, 13:35, 16:35, 19:35 Ташкента + повторы через 25 и 50 мин
+04:35 uz-race.yml {"kind":"schedule"}
+05:00 uz-race.yml {"kind":"schedule"}
+05:25 uz-race.yml {"kind":"schedule"}
+08:35 uz-race.yml {"kind":"schedule"}
+09:00 uz-race.yml {"kind":"schedule"}
+09:25 uz-race.yml {"kind":"schedule"}
+11:35 uz-race.yml {"kind":"schedule"}
+12:00 uz-race.yml {"kind":"schedule"}
+12:25 uz-race.yml {"kind":"schedule"}
+14:35 uz-race.yml {"kind":"schedule"}
+15:00 uz-race.yml {"kind":"schedule"}
+15:25 uz-race.yml {"kind":"schedule"}
+# Plot Twist Texts (flagball): 04:30, 14:00, 00:30 МСК — за 5–10 мин и два повтора
+01:25 flagball.yml {}
+01:50 flagball.yml {}
+02:15 flagball.yml {}
+10:50 flagball.yml {}
+11:15 flagball.yml {}
+11:40 flagball.yml {}
+21:20 flagball.yml {}
+21:45 flagball.yml {}
+22:10 flagball.yml {}
+# Ghar Ki Chat (hi-chat, Индия = UTC+5:30): 12:30, 18:00, 22:00 по Индии — за 30 мин и два повтора
+06:30 hi-chat.yml {"kind":"schedule"}
+06:55 hi-chat.yml {"kind":"schedule"}
+07:20 hi-chat.yml {"kind":"schedule"}
+12:00 hi-chat.yml {"kind":"schedule"}
+12:25 hi-chat.yml {"kind":"schedule"}
+12:50 hi-chat.yml {"kind":"schedule"}
+16:00 hi-chat.yml {"kind":"schedule"}
+16:25 hi-chat.yml {"kind":"schedule"}
+16:50 hi-chat.yml {"kind":"schedule"}
+# Үй-бүлө чаты (kg-chat, Бишкек = UTC+6, с 16.12.2026): 13:00, 17:00, 20:00 Бишкека — за 40 мин и два повтора
+06:20 kg-chat.yml {"kind":"schedule"}
+06:45 kg-chat.yml {"kind":"schedule"}
+07:10 kg-chat.yml {"kind":"schedule"}
+10:20 kg-chat.yml {"kind":"schedule"}
+10:45 kg-chat.yml {"kind":"schedule"}
+11:10 kg-chat.yml {"kind":"schedule"}
+13:20 kg-chat.yml {"kind":"schedule"}
+13:45 kg-chat.yml {"kind":"schedule"}
+14:10 kg-chat.yml {"kind":"schedule"}

@@ -1,4 +1,4 @@
-"""«Отбасы чаты» (бывш. «Білесің бе?») — переписки на казахском (H61, 06.12.2026, Михаил: «давай, так и сделаем… может и все 3 сразу поменяем»).
+"""«Чат с продавцом» (с 16.12.2026; бывш. «Отбасы чаты», «Білесің бе?») — переписки; до 16.12 — на казахском (H61, 06.12.2026, Михаил: «давай, так и сделаем… может и все 3 сразу поменяем»).
 
 На «Kim yutadi?» (теперь «Oila chati») первая узбекская переписка стала лучшим роликом канала; на казахском YouTube
 коротких текстовых переписок почти нет (сканы @KZ 06.12). С 07.12 все три слота «Білесің бе?» — переписки.
@@ -20,7 +20,9 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 BANK = BASE / "kz_chats.json"
-RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot/kz_chats.json"
+# 16.12.2026: канал стал «Чат с продавцом» — русские переписки покупателей (ru_shop_bank.py → kz_chats_ru.json).
+# Название, подписи, описание, теги — из банка («ui», «meta»), так их можно менять без команды на сервере.
+RAW = "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/kz-bot/kz_chats_ru.json"
 QUOTES = BASE / "quotes-lite"
 UI = {"mark": "ОТБАСЫ ЧАТЫ  ·  ЖАЗЫСУЛАР", "online": "желіде", "typing": "жазып жатыр…",
       "ask": "Өзіңді таныдың ба? Пікірге жаз",
@@ -96,8 +98,35 @@ def _plain(t):
     return t
 
 
+def _plain_m(t, spec):
+    m = SPEC.match(t.strip())
+    if m:
+        a = (m.group(2) or "").strip()
+        return spec.get(m.group(1), "{}").format(STICK.get(a, "😂") if m.group(1) == "sticker" else a).strip()
+    for k, e in EMO.items():
+        t = t.replace(k, e)
+    return t
+
+
 def meta(key, bank=None):
-    c = (bank or load())["chats"][key]
+    bank = bank or load()
+    c = bank["chats"][key]
+    M = bank.get("meta")
+    if M:                     # 16.12.2026: описание и теги — из банка (русский канал «Чат с продавцом»)
+        import zlib
+        h = zlib.crc32(key.encode())
+        spec = {**SPEC_TXT, **M.get("spec", {})}
+        if c.get("names"):
+            body = "\n".join((f"{m[2]}: " if len(m) > 2 else f"{M.get('me', 'Я')}: ") + _plain_m(m[1], spec)
+                             for m in c["msgs"])
+            head = M.get("head_group", "{who}").format(who=c["who"])
+        else:
+            body = "\n".join("— " + _plain_m(m[1], spec) for m in c["msgs"])
+            head = M.get("head", "{who}").format(who=c["who"])
+        asks, subs = M.get("asks") or [""], M.get("subs") or [""]
+        desc = (f"{head}\n\n{body}\n\n{asks[h % len(asks)]}\n{subs[(h // 7) % len(subs)]}\n\n"
+                + M.get("hashtags", ""))
+        return {"title": c["title"], "description": desc.strip(), "tags": list(M.get("tags", []))}
     if c.get("names"):
         kk = "\n".join((f"{m[2]}: " if len(m) > 2 else "Мен: ") + _plain(m[1]) for m in c["msgs"])
         head = f"{c['who']} 🙂"
