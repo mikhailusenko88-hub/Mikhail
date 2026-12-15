@@ -1,2 +1,2 @@
-# 16.12.2026 01:58 МСК — менеджер: названия 56–68 без «почему» (Михаил 16.12)
-title --ref=f9b7cec0f75590991db91a77e35f9d87adbaae61 QyQY0FuAY9Q:62 b9LCt7QShSs:56 UvkxKKit2s4:63 uFNlKCj8ZrY:57 Nd9AjzAyMTg:65 UtBM8B7eitk:58 PXpwKMEj8y0:59 N7G3rxioB84:66 m3Cf--Xpxmo:60 P7fifIm58o4:67 qIfrPgWztmU:68
+# 16.12.2026 02:40 МСК — менеджер: серия 70 «Хочется зевать?!» — второй слот, вт 22.12 03:00
+plan 70 70 2026-12-22T03:00
