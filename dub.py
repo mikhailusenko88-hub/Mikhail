@@ -33,6 +33,9 @@ NAME, LANG = sys.argv[1], sys.argv[2]
 # долю реплик и сохранить; «merge» — собрать доли и свести. Без третьего слова — как раньше, всё одним заданием.
 MODE = sys.argv[3] if len(sys.argv) > 3 else ""
 PART = tuple(int(x) for x in MODE[5:].split("/")) if MODE.startswith("part=") else None
+# 15.12.2026: DUB_ONLY="58,104" — озвучить только эти реплики (правка слабых мест: минуты вместо часов), потом dub-best из полного
+# прогона и этого: переписанная реплика выигрывает, остальные — из полного. В dubp-request.txt — «<сборка> <язык> 1 tag=_f1 only=58,104».
+ONLY = {int(x) for x in os.environ.get("DUB_ONLY", "").replace(";", ",").split(",") if x.strip()}
 # Пробы (26.11): DUB_TAG — суффикс файлов (report_ar<тег>, parts_ar<тег>, dub_ar<тег>), чтобы не затереть основную дорожку;
 # DUB_TKEY — какой ключ перевода брать (например ar_v2); DUB_SRC — другой источник голоса для языка (silma).
 TAG = os.environ.get("DUB_TAG", "")
@@ -298,6 +301,8 @@ def main():
     nv = -1
     for k, ln in enumerate(L["lines"]):
         if ln["vocal"] or MODE == "merge":
+            continue
+        if ONLY and ln["i"] not in ONLY:
             continue
         nv += 1
         if PART and nv % PART[1] != PART[0]:

@@ -78,7 +78,16 @@ jobs:
           gh release download "studio-$NAME" -R ${{ github.repository }} -p "ep-$NAME-540.mp4" -D "tmp_dubsrc/$NAME" || true
           ls -la "tmp_dubsrc/$NAME"
       - name: Дубляж
-        run: python dub.py "$NAME" "${{ matrix.lang }}"
+        run: |
+          # 15.12.2026: через «долю 0/1» + сведение — реплики сохраняются (DP-<язык>-0), слабые потом правятся по одной (dubp … only=) и dub-best
+          python dub.py "$NAME" "${{ matrix.lang }}" "part=0/1"
+          python dub.py "$NAME" "${{ matrix.lang }}" merge
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: DP-${{ matrix.lang }}-0
+          path: out_dub/${{ needs.plan.outputs.name }}/parts_${{ matrix.lang }}/p0.*
+          retention-days: 7
       - name: Превью и релиз
         if: always()
         run: |

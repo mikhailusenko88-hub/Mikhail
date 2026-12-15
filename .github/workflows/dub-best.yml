@@ -69,7 +69,8 @@ jobs:
           B=""
           for id in ${{ needs.plan.outputs.runs }}; do
             mkdir -p "tmp_runs/r$id"
-            gh run download "$id" -R ${{ github.repository }} -p 'DP-*' -D "tmp_runs/r$id" || echo "нет долей у $id"
+            # обычный dub (с 15.12) кладёт доли как DP-<язык>-0, dub-parts — DP-<номер>
+            gh run download "$id" -R ${{ github.repository }} -p "DP-${{ matrix.lang }}-*" -D "tmp_runs/r$id" || gh run download "$id" -R ${{ github.repository }} -p 'DP-[0-9]*' -D "tmp_runs/r$id" || echo "нет долей у $id"
             ls -R "tmp_runs/r$id" | head -20
             B="$B,tmp_runs/r$id"
           done
