@@ -849,6 +849,27 @@ elif N in ('68', '68b'):   # «один крупно»: солнечный дв�
                  dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.10, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
         order = ['OBJ', 'Филя', 'Рон']; rim = (255, 226, 170); rk = .5
     SPX = (BX, BYb - BHt)
+elif N in ('69', '69b'):   # «движение»: солнечный двор и небо, огромный красный шарик в сиянии рвётся вверх вправо и тянет за ниточку Рона — Рон крупно летит за ним (наклон, рот открыт), под ним чёрточки «вверх!», Топа маленький справа внизу смеётся
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 69" "THE BALLOON IS RUNNING AWAY?!" en 69 el/69 out/v6_69/cover_en.jpg — свиток широкий, как у 61–68
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 69', os.environ.get('V6_LINES', 'ШАРИК УБЕГАЕТ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '69b'; snow = False; sg = 1 if not ALT else -1
+    cv = yarko.bright_scene(el, 'playground_day' if not ALT else 'yard_day', zoom=(0.50, 0.40, 1.20), sky=False, sun=None, blur=2.6)
+    sky(cv, [(20, 90, 220), (50, 140, 250), (110, 192, 255), (190, 230, 255), (255, 236, 180)], h0=.56, a0=240)
+    BAX = float(os.environ.get('V6_BAX', .625 if not ALT else .375)); BAY = float(os.environ.get('V6_BAY', .30)); BAH = float(os.environ.get('V6_BAH', .52))
+    glow(cv, BAX, BAY, .50, col=(255, 240, 170), a=170, soft=50); glow(cv, BAX, BAY, .32, col=(255, 252, 225), a=200, soft=36)
+    bl = np.asarray(Image.open(os.path.join(el, 'v_airball.png')).convert('RGBA')).astype(np.float32)   # синий шарик крупнее снят (красный — вместе с длинной ниточкой) → перекрасить в красный
+    hi = bl[..., :3].min(axis=2); gg, bb_ = bl[..., 1] - hi, bl[..., 2] - hi
+    bl[..., 0] = hi + bb_ * 1.06; bl[..., 1] = hi + gg * .18; bl[..., 2] = hi + gg * .42
+    ball = Image.fromarray(np.clip(bl, 0, 255).astype(np.uint8), 'RGBA'); ball = ball.crop(ball.getbbox())
+    hh = int(BH * BAH); ball = ball.resize((int(ball.width * hh / ball.height), hh), Image.LANCZOS).rotate(-12 * sg, expand=True, resample=Image.BICUBIC)
+    obj = A.layer()
+    bxc, byc = BW * BAX, BH * BAY; obj.alpha_composite(ball, (int(bxc - ball.width / 2), max(0, int(byc - ball.height / 2))))
+    KNX, KNY = bxc - sg * hh * .12, byc + hh * .47   # узелок
+    items = [dict(name='Рон', im=spr('Рон', 'right_ura_0_9' if not ALT else 'right_ura_0_9', flip=ALT), cx=float(os.environ.get('V6_RX', .325 if not ALT else .675)), bottom=float(os.environ.get('V6_RB', 1.00)), h=float(os.environ.get('V6_RH', .86)), dx=.03, dy=.03, minh=.9, rot=10 * sg, ff=.5),
+             dict(name='Топа', im=spr('Топа', 'left_laugh_0_9' if not ALT else 'right_laugh_0_9'), cx=.905 if not ALT else .095, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3 * sg)]
+    order = ['OBJ', 'Топа', 'Рон']; rim = (255, 226, 170); rk = .5
+    SPX = (BAX + sg * .10, BAY - .18)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -951,6 +972,20 @@ if N in ('68', '68b'):   # мокрый нос Рона: белые блики �
         d.polygon([(cx_, cy_ - rr * 1.9), (cx_ - rr * .9, cy_ - rr * .2), (cx_ + rr * .9, cy_ - rr * .2)], fill=(120, 200, 255, 245))
         d.ellipse([cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr], fill=(120, 200, 255, 245), outline=(255, 255, 255, 255), width=int(3 * S))
         d.ellipse([cx_ - rr * .5, cy_ - rr * .55, cx_ - rr * .1, cy_ - rr * .15], fill=(255, 255, 255, 235))
+    cv.alpha_composite(L)
+if N in ('69', '69b'):   # ниточка от узелка шарика к лапе Рона (поверх) и чёрточки «вверх» под шариком
+    r = R['Рон']; im_ = r['im']; a_ = np.asarray(im_.split()[3]) > 120; ys, xs = np.nonzero(a_)
+    k_ = (xs.max() if sg > 0 else xs.min()); sel = np.abs(xs - k_) < im_.width * .03   # кончик вытянутой лапы — крайняя точка спрайта
+    bb = im_.getbbox(); sc = r['h'] * BH / (bb[3] - bb[1])
+    PX = BW * r['cx'] + (k_ - (bb[0] + bb[2]) / 2) * sc - sg * .012 * BW; PY = BH * r['bottom'] - (bb[3] - ys[sel].mean()) * sc - .012 * BH
+    L = A.layer(); d = ImageDraw.Draw(L); pts = []
+    for q in range(41):
+        u = q / 40; pts.append((KNX + (PX - KNX) * u + math.sin(u * math.pi * 2) * BW * .010, KNY + (PY - KNY) * u))
+    d.line(pts, fill=(120, 60, 60, 160), width=int(9 * S), joint='curve'); d.line(pts, fill=(255, 255, 255, 255), width=int(5.5 * S), joint='curve')
+    for (ox, oy, ln) in ((-.085, .30, .085), (.02, .335, .10), (.115, .30, .08)):   # чёрточки движения
+        x0, y0 = BW * (BAX + sg * (.03 + ox)), BH * (BAY + oy); x1, y1 = x0 - sg * BH * ln * .22, y0 + BH * ln
+        d.line([(x0, y0), (x1, y1)], fill=(255, 255, 255, 235), width=int(9 * S)); 
+        for (x, y) in ((x0, y0), (x1, y1)): d.ellipse([x - 4.5 * S, y - 4.5 * S, x + 4.5 * S, y + 4.5 * S], fill=(255, 255, 255, 235))
     cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
