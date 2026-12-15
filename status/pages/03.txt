@@ -1,86 +1,129 @@
-URL: https://m.vk.ru/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
+URL: https://vk.ru/faq18477
 КОД: 200
 ЗАГОЛОВКИ:
 Server: kittenx
-Date: Tue, 15 Dec 2026 06:01:14 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 520107
+Date: Tue, 15 Dec 2026 06:04:32 GMT
+Content-Type: text/html; charset=windows-1251
+Content-Length: 246140
 Connection: close
 Cache-Control: no-store
 Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
 Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=344017025_gY7UhGShLUQFMhORYHQX8R3KmgcOiz8xCEvI6cXjZyw; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:14 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9102451660142903727_i2J7LMTozxrZwouhl61MfRMczzH8BaimM35zRcoSKE0; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:14 GMT; Secure; SameSite=None
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/vk.ru\/csp"}]}
+Reporting-Endpoints: default="https://vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://vk.ru/csp"
+Set-Cookie: remixstid=1054192950_qocgBQfKHlwq1SCtj0MNIQkfMdfqw30q4C1l2PWK4FX; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:31 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9112866234478449992_IgaqP2ctiZ4x8AHYINjiX056XECnJGLcEpF9BF6OMrk; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:31 GMT; Secure; SameSite=None
 Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Tue, 14 Dec 2027 21:25:10 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:01:14 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Thu, 16 Dec 2027 07:23:47 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
+Set-Cookie: remixlang=0; expires=Wed, 15 Dec 2027 07:48:39 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixlgck=e6605d78b56babe034; expires=Wed, 08 Dec 2027 12:54:47 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+X-Frame-Options: DENY
 X-Frontend-Release: 261091
 X-Powered-By: KPHP/7.4.127998
 X-Runtime-Kind: kphp
 X-Xss-Protection: 1; report=/xss_reports
 Strict-Transport-Security: max-age=15768000
-X-Frontend: front848318
+NEL: {"report_to":"default","max_age":86400,"include_subdomains":true,"failure_fraction":1.0}
+Report-To: {"group":"default","max_age":86400,"endpoints":[{"url":"https://akashi.vk-portal.net/api/v1/nel"}],"include_subdomains":true}
+X-Frontend: front844014
 Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: 4c7UsWDCk8S2f_PK5hdhHZVP-4lElA
-Server-Timing: tid;desc="4c7UsWDCk8S2f_PK5hdhHZVP-4lElA",front;dur=140.117
+X-Trace-Id: 59aDZc0tqxKGBb4st6xkGuBDDjtbuQ
+Server-Timing: tid;desc="59aDZc0tqxKGBb4st6xkGuBDDjtbuQ",front;dur=353.110
 
-Критерии разметки бизнес-сообществ ВКонтакте | ВКонтакте 
- ВКонтакте для бизнеса 
- Критерии разметки бизнес-сообществ ВКонтакте 
- ВКонтакте для бизнеса · 11 ноя 2024
- ВКонтакте есть три вида сообществ: для бизнеса, для создания контента и для встреч. Основная цель первого — ведение бизнеса, в том числе продажа товаров и услуг.
- Если это про вас, но вы создали сообщество другого типа, оно может быть размечено алгоритмами как бизнес-сообщество. Так у вас появятся дополнительные инструменты и возможности для развития. Рассказываем, что учитывается при разметке.
- Оформление сообщества 
- У бизнес-сообществ есть ряд особенностей, которые отличают их от контентных. Это касается не только записей, которые они публикуют, но и описания, виджетов и других разделов.
- Описание 
- • Текст может быть о том, что в сообществе продают товары или предоставляют услуги.
- • Есть ключевые слова: «доставка», «возврат», «отзывы», «корзина», «забронировать», «записаться», «заказ» и тому подобные. 
- • Адрес и номер телефона, по которому можно обращаться, есть прямо в описании.
- • Есть часы работы — в отдельном блоке или текстом в описании.
- • Есть ссылки на маркетплейсы с витриной товаров или услуг — в отдельном блоке или в описании.
- Разделы 
- • Под описанием есть раздел «Условия оплаты, доставки и возврата».
- • Среди виджетов — VK Pay, FAQ, корзина, каталог, акции, а также сервисы для бизнеса: YCLIENTS, Senler, формы сбора заявок или отзывов и так далее.
- Контент сообщества 
- В сообществах для ведения бизнеса, как правило, продают товары или предлагают услуги. При разметке алгоритмы обращают внимание на последние записи на стене — собрали особенности, которые при этом учитываются.
- В постах бизнес-сообществ:
- • описывают и презентуют товары и услуги этого же сообщества;
- • делятся скидками и бонусами этого же сообщества;
- • прикрепляют ссылки на товары;
- • публикуют отзывы клиентов о своих товарах и услугах;
- • проводят розыгрыши своих товаров или услуг;
- • рассказывают, как сделать заказ и совершить покупку товара или услуги.
- Какие сообщества не размечаются как бизнес-сообщества 
- Есть критерии, по которым алгоритмы определяют, что сообщество создано не для ведения бизнеса, либо это не его основная цель. Рассказываем, какие особенности на это указывают.
- • Основная цель — продвижение не товаров или услуг, а личности . При этом в сообществе могут быть и часы работы, и адрес, и продажа мерча, альбомов или других товаров. В описании таких сообществ предлагают обращаться за рекламой или указывают контакты ассистента.
- • Сообщество создавалось под конкретное событие — и после того, как мероприятие прошло, не ведётся. При этом, если сообщество продолжает работать и после события, то алгоритмы проверяют его по критериям выше.
- • Сообщество создано для совместных покупок , обмена товарами или услугами. При этом в сообществе может быть витрина с товарами, но они не продаются или их продажа — не основная цель.
- • Сообщество создано для благотворительных или государственных организаций. 
- Когда все рекомендации будут соблюдены, алгоритмы быстро разметят ваш паблик как бизнес-сообщество. Если остались вопросы — заходите в Поддержку .
- 151857 просмотров · 345 поделились
- 151857 просмотров
+Как привлечь в своё сообщество новых подписчиков? | ВКонтакте 
+ ‌ 
+ ‌ 
+ ‌ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ Помощь
+ Список вопросов
+ Задан слишком общий вопрос, уточните его.
+ Показаны результаты поиска по запросу .
+ По запросу ничего не найдено.
+ Как привлечь в своё сообщество новых подписчиков?
+ Компьютер
+ iOS
+ Android
+ Мобильный браузер
+ 1. Если сообщество некоммерческое , вы можете: 
+ нажать на кнопку Пригласить друзей или Рассказать друзьям в правом блоке сообщества; 
+ предложить друзьям поделиться новостью о сообществе с их друзьями и подписчиками; 
+ опубликовать новость в сообществе и предложить подписчикам приглашать в него своих друзей. 
+Интересные материалы — основа успеха для любого сообщества. Отыщите своё направление — и люди будут приходить к вам сами благодаря эффекту сарафанного радио. 
+2. Если сообщество коммерческое , вы можете: 
+ разместить его виджет на сайте компании; 
+ запустить рекламное объявление на нашей платформе; 
+ договориться с другими сообществами о размещении в них рекламы; 
+ провести конкурс или акцию с ценными призами. 
+ Как поступать ни за что не следует? 
+ Ни в коем случае нельзя : 
+ отправлять друзьям и незнакомым людям личные сообщения с призывами вступить в сообщество; 
+ размещать ссылки на сообщество и призывы вступать в него в других сообществах и в личных профилях пользователей; 
+ заказывать раскрутку сообщества у сомнительных компаний или специалистов, особенно если они не могут объяснить, как именно она будет происходить; 
+ использовать программы или сервисы для «накрутки» участников. 
+ 1. Если сообщество некоммерческое , вы можете позвать друзей с помощью кнопки Пригласить друзей или Рассказать друзьям и попросить их поделиться новостью о сообществе. Также можно опубликовать новость в сообществе и предложить подписчикам приглашать в него своих друзей. 
+2. Если сообщество коммерческое , вы можете разместить его виджет на сайте, запустить рекламное объявление , договориться с другими сообществами о размещении в них рекламы, а также провести конкурс или акцию с ценными призами. 
+ Важно! Ни в коем случае нельзя рассылать личные сообщения с призывами вступить в сообщество, размещать повсюду ссылки на сообщество, использовать сервисы, услуги или программы по «накрутке» участников. 
+ 1. Если сообщество некоммерческое , вы можете позвать друзей с помощью кнопки Пригласить друзей или Рассказать друзьям и попросить их поделиться новостью о сообществе. Также можно опубликовать новость в сообществе и предложить подписчикам приглашать в него своих друзей. 
+2. Если сообщество коммерческое , вы можете разместить его виджет на сайте, запустить рекламное объявление , договориться с другими сообществами о размещении в них рекламы, а также провести конкурс или акцию с ценными призами. 
+ Важно! Ни в коем случае нельзя рассылать личные сообщения с призывами вступить в сообщество, размещать повсюду ссылки на сообщество, использовать сервисы, услуги или программы по «накрутке» участников. 
+ 1. Если сообщество некоммерческое , вы можете позвать друзей с помощью кнопки Пригласить друзей или Рассказать друзьям и попросить их поделиться новостью о сообществе. Также можно опубликовать новость в сообществе и предложить подписчикам приглашать в него своих друзей. 
+2. Если сообщество коммерческое , вы можете разместить его виджет на сайте, запустить рекламное объявление , договориться с другими сообществами о размещении в них рекламы, а также провести конкурс или акцию с ценными призами. 
+ Важно! Ни в коем случае нельзя рассылать личные сообщения с призывами вступить в сообщество, размещать повсюду ссылки на сообщество, использовать сервисы, услуги или программы по «накрутке» участников. 
+ По запросу ничего не найдено.
+ Попробуйте использовать другие ключевые слова: «удалить страницу», «создать чат».
+ Убедитесь, что в запрос не прокрались опечатки.
+ Создание сообщества 
+ Настройки сообщества 
+ Контент в сообществе 
+ Статистика сообщества 
+ Проблемы с сообществом
 
 ССЫЛКИ:
-/@business-ozon-vkontakte
-/business
-/images/icons/favicons/fav_logo.ico?10
+/feed
+/images/icons/favicons/fav_logo.ico?8
 /images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
-https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
-https://vk.ru/support?act=faqs&amp;c=3&amp;from=all
+/support?act=faqs_community_manage&c=1&from=right
+/support?act=faqs_community_manage&c=13&from=right
+/support?act=faqs_community_manage&c=19&from=right
+/support?act=faqs_community_manage&c=3&from=right
+/support?act=faqs_community_manage&c=9&from=right
+https://login.vk.ru
+https://m.vk.ru/faq18477
+https://st1-23.vk.ru/css/al/base.04474267.css
+https://st1-23.vk.ru/css/al/common.20843346.css
+https://st1-23.vk.ru/css/al/fonts_cnt.08a47511.css
+https://st1-23.vk.ru/css/al/fonts_utf.0dce0054.css
+https://st1-23.vk.ru/css/al/page.d8a45908.css
+https://st1-23.vk.ru/css/al/search.7671f837.css
+https://st1-23.vk.ru/css/al/tickets.f7c777ef.css
+https://st1-23.vk.ru/css/al/ui_common.a7304961.css
+https://st1-23.vk.ru/css/al/vk_sans_display.52fe1328.css
+https://st1-23.vk.ru/css/al/vk_sans_display_faux.a22ab8ec.css
+https://st1-23.vk.ru/css/al/vkui.fc1bb3fb.css
+https://st1-23.vk.ru/css/al/wk.d83f372b.css
+https://st1-23.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://st1-23.vk.ru/dist/core_spa/core_spa_vk.67be6e2c.css
+https://st1-23.vk.ru/dist/web/chunks/audioplayer-lib.6e3d1a24.css
+https://st1-23.vk.ru/dist/web/chunks/vkcom-kit.bff84645.css
+https://st1-23.vk.ru/dist/web/common_web.9b650363.css
+https://st1-23.vk.ru/dist/web/page.6a3145d4.css
+https://st1-23.vk.ru/dist/web/search_top_anonymous.c1f05fcd.css
+https://st1-23.vk.ru/dist/web/site_layout.9e9328c7.css
+https://st1-23.vk.ru/dist/web/support.63c50364.css
+https://vk.ru/ads?act=office_help
+https://vk.ru/faq18407
+https://vk.ru/faq18477
+https://vk.ru/faq18477?lang=en
+https://vk.ru/faq18477?lang=uk
+https://web.api.vk.ru
+support?act=faqs_community_manage
+support?act=home_community_manage

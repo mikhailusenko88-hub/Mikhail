@@ -1,10 +1,10 @@
-URL: https://m.vk.ru/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
+URL: https://m.vk.ru/@vkmarket-web-chto-takoe-vkmarket
 КОД: 200
 ЗАГОЛОВКИ:
 Server: kittenx
-Date: Tue, 15 Dec 2026 06:01:11 GMT
+Date: Tue, 15 Dec 2026 06:04:28 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 618457
+Content-Length: 550410
 Connection: close
 Cache-Control: no-store
 Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
@@ -15,88 +15,68 @@ Link: <https://r3.mail.ru/>; rel=dns-prefetch
 Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
 Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
 Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
+Link: <https://st1-23.vk.ru/>; rel=dns-prefetch
 Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
 Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=1480279753_YzksaoZTztjQweeeL2ZPVlbpUZ9FPJYbESUmH7X4oDw; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:11 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9116666146463404134_V4FVgMP7Vg4AoX1kmsNtKlSx4p1Oe3YhZHQj1ZkKCzc; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:11 GMT; Secure; SameSite=None
+Set-Cookie: remixstid=2014098148_o7itbWK9pOBiRPirRvNjfv3peHn2Rd07PuUXlmDyFxL; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:28 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9083874311873786411_9gvHRtunaFHtcvEWt8VMn7Jflzo5ZLcnlewVLSzmBLs; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:28 GMT; Secure; SameSite=None
 Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Thu, 16 Dec 2027 17:48:40 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixlang=0; expires=Fri, 17 Dec 2027 08:20:26 GMT; path=/; domain=.vk.ru
 Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
 Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:01:11 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Sun, 12 Dec 2027 14:39:55 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:04:28 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Fri, 10 Dec 2027 03:07:22 GMT; path=/; domain=.vk.ru; secure
 X-Frame-Options: sameorigin
 X-Frontend-Release: 261091
 X-Powered-By: KPHP/7.4.127998
 X-Runtime-Kind: kphp
 X-Xss-Protection: 1; report=/xss_reports
 Strict-Transport-Security: max-age=15768000
-X-Frontend: front918400
+X-Frontend: front849208
 Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: WNwi-wpzVU55CGwwOpLOqc5UOsI5cw
-Server-Timing: tid;desc="WNwi-wpzVU55CGwwOpLOqc5UOsI5cw",front;dur=415.946
+X-Trace-Id: 7rEWzDXvQRjyVm4lhP_QZF3Z6un97A
+Server-Timing: tid;desc="7rEWzDXvQRjyVm4lhP_QZF3Z6un97A",front;dur=193.567
 
-Магазин ВКонтакте: рекомендации для продавцов | ВКонтакте 
- ВКонтакте для бизнеса 
- Магазин ВКонтакте: рекомендации для продавцов 
- ВКонтакте для бизнеса · 19 сен 2025
- В серии мини-роликов делимся рекомендациями по продвижению Магазина ВКонтакте, которые помогут подобрать маркетинговые инструменты и стимулировать продажи с учётом ниши и сезонности ваших товаров или услуг.
- Эксперты расскажут :
- как выстраивать работу Магазина ВКонтакте в зависимости от сферы бизнеса;
- как сформировать основной ассортимент и продавать сопутствующие товары;
- как увеличить средний чек, используя маркетинговые инструменты;
- как подготовить Магазин ВКонтакте к сезону высокого спроса и стимулировать сбыт в несезон;
- как стимулировать позитивные отзывы и отрабатывать негативные;
- что такое VK Маркет: как найти объявления, разместить товары и провести оплату.
- Для кого : ролики будут полезны предпринимателям, SMM-менеджерам и всем, кто хочет развивать и продвигать Магазин ВКонтакте.
- Продолжительность : 15 видео, 45 минут
- Эксперты :
- — Александра Черкас — эксперт в маркетинге, продвижении крупных бизнесов и сегмента СМБ, спикер ключевых отраслевых конференций
- — Анастасия Москвитина — руководитель группы контента, VK
- Как продавать товары для активного отдыха и туризма 
- Перейти в Магазин→ 
- Как Магазину ВКонтакте работать с отзывами клиентов 
- Перейти в Магазин→ 
- Как продавать летом: идеи для вашего Магазина ВКонтакте 
- Перейти в Магазин→ 
- Советы для продавцов хендмейда 
- Перейти в Магазин→ 
- Как работать с ассортиментом, чтобы увеличить продажи 
- Перейти в Магазин→ 
- 7 советов, как продавать товары для школьников 
- Перейти в Магазин→ 
- Как создать новогоднюю атмосферу в Магазине ВКонтакте 
- Перейти в Магазин→ 
- Как подготовиться к новогодним продажам 
- Перейти в Магазин→ 
- Как продвигать свой магазин в праздничный сезон 
- Перейти в Магазин→ 
- Как использовать трансляции ВКонтакте для повышения эффективности продаж 
- Перейти в Магазин→ 
- Как Магазину ВКонтакте увеличить средний чек 
- Перейти в Магазин→ 
- Как работать с VK Маркетом 
- Перейти в Магазин→ 
- Как продавцу продвигать свой бренд одежды ВКонтакте 
- Перейти в Магазин→ 
- Как бизнесу подготовить рекламу к высокому сезону 
- Перейти в Магазин→ 
- Как добавить товары из OZON в сообщество ВКонтакте 
- Перейти в Магазин→ 
- Используйте все возможности Магазина ВКонтакте 
- Теперь вы знаете всё необходимое, осталась только практика .
- 316 просмотров · 6 поделились
- 316 просмотров
+Что такое Маркет ВКонтакте? | ВКонтакте 
+ VK Маркет 
+ Что такое Маркет ВКонтакте? 
+ VK Маркет · 26 мая 2022
+ «Маркет» – это новый раздел ВКонтакте, где можно найти миллионы товаров зарубежных и локальных брендов, а также объявления обычных пользователей соцсети.
+ Объявления ВКонтакте никуда не исчезли – они стали частью «Маркета» в виде подборки внутри раздела. 
+ Как в «Маркете» появляются товары? 
+ Товары попадают в «Маркет» из сообществ ВКонтакте с подключенным разделом «Товары» – находить нужное теперь быстрее и проще.
+ Если вы продавец и хотите узнать больше о том, как попасть в «Маркет», переходите по этой ссылке. 
+ Как искать товары? 
+ Есть несколько удобных способов, чтобы найти нужный товар в «Маркете»:
+ Общий поиск. Найдите раздел «Маркет» в главном меню слева. Если такого пункта нет, его можно включить в настройках – переместите курсор слева от любого пункта меню, кликните по шестерёнке, найдите в списке «Маркет» и поставьте рядом галочку. 
+ Подборки. Для удобства поиска мы разделили ленту «Маркета» на тематические подборки, в которых можно найти популярные товары известных брендов, товары из ваших любимых магазинов или объявления частных продавцов ВКонтакте и Юлы.
+ Категории. Выберите нужную категорию под строкой поиска, чтобы найти товар быстрее. Например: Гардероб, Транспорт, Детские товары, Недвижимость и другие. 
+ Фильтры по товарам. Введите в поиск название товара, и справа от результатов поиска появятся фильтры. 
+ Как покупать товары? 
+ Перейдите в карточку товара и оформите заказ доступным для продавца способом:
+ Купите товар прямо ВКонтакте. В карточке товара нажмите на кнопку «Добавить в корзину» и оплатите его прямо ВКонтакте через кошелек VK Pay. Кошелек можно пополнить с помощью банковской карты или другим удобным способом.
+ Свяжитесь с продавцом. По клику на кнопку в карточке товара вы можете написать продавцу сообщение, позвонить или перейти на сайт. Дальнейшее оформление заказа происходит по вашей обоюдной договорённости.
+ Где теперь объявления? 
+ Объявления ВКонтакте стали частью «Маркета», в котором собраны миллионы предложений от пользователей ВКонтакте и Юлы. 
+ Товары попадают в подборку «Объявления» внутри «Маркета»:
+ из сообществ с разделом «Объявления»;
+ из сервиса «Юла»;
+ из постов в сообществах ВКонтакте и на страницах пользователей, если алгоритмы распознали эти посты как объявления.
+ Как искать, публиковать объявления и покупать товары? 
+ Найти объявления можно через общий поиск, в подборке «Объявления» в ленте или с помощью специального фильтра «Объявления от пользователей». 
+ Чтобы опубликовать своё объявление в Маркете ВКонтакте , нужно под поиском кликнуть на вкладку «Мои объявления», а затем нажать «Разместить объявление».
+ Чтобы купить товар , нужно открыть карточку с объявлением, нажать на кнопку «Написать продавцу» или «Показать номер» и связаться с продавцом. Функция оплаты и доставки товаров в разделе «Объявления» через ВКонтакте недоступна.
+ 30524 просмотра · 69 поделились
+ 30524 просмотра
 
 ССЫЛКИ:
-/@business-ozon-vkontakte
-/business
+/@vkmarket-kak-ukrasit-dom-fotografiyami-sovety-periodiki
 /images/icons/favicons/fav_logo.ico?10
 /images/icons/pwa/apple/default.png?15
 /images/icons/pwa/favicon_32.png?12
 /manifest.webmanifest?ver=228
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
-https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
-https://vk.ru/groups?tab=admin&amp;utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=edu_magazin-vkontakte-rekomendatsii-dlya-prodavtsov
+/public200241296
+android-app://com.vkontakte.android/vkontakte/m.vk.com/@vkmarket-web-chto-takoe-vkmarket
+https://st1-23.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://vk.ru/@vkmarket-market-b2b
+https://vk.ru/@vkmarket-web-chto-takoe-vkmarket

@@ -1,101 +1,103 @@
-URL: https://m.vk.ru/@business-metki-dlya-biznesa
+URL: https://vk.ru/faq21696
 КОД: 200
 ЗАГОЛОВКИ:
 Server: kittenx
-Date: Tue, 15 Dec 2026 06:01:16 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 539010
+Date: Tue, 15 Dec 2026 06:04:33 GMT
+Content-Type: text/html; charset=windows-1251
+Content-Length: 242826
 Connection: close
 Cache-Control: no-store
 Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
 Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=681440634_7pzLBugPkoPvbHm5SaX4ozmdjBF3FMBMPZiGEiYmfQ0; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:16 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9072052362659727391_voVdCMsEdzfrUaq7m5t9gnIfr8EGoEZd4scF7O5UTz0; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:16 GMT; Secure; SameSite=None
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/vk.ru\/csp"}]}
+Reporting-Endpoints: default="https://vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://vk.ru/csp"
+Set-Cookie: remixstid=2086060559_F1thkV0EcSPowtlX929dwV8d3bQcz9V8ywOhKTEIlmH; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:33 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9062060001183599611_ATsEbWqYz1zUp8kRSvpc2jyZJhZ0ITZ9wQYgOIPhgI8; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:04:33 GMT; Secure; SameSite=None
 Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Thu, 16 Dec 2027 19:52:58 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:01:16 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Mon, 13 Dec 2027 12:29:35 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
+Set-Cookie: remixlang=0; expires=Mon, 13 Dec 2027 10:04:24 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixlgck=b652fd5813d5be8b89; expires=Sun, 12 Dec 2027 02:14:19 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+X-Frame-Options: DENY
 X-Frontend-Release: 261091
 X-Powered-By: KPHP/7.4.127998
 X-Runtime-Kind: kphp
 X-Xss-Protection: 1; report=/xss_reports
 Strict-Transport-Security: max-age=15768000
-X-Frontend: front922200
+NEL: {"report_to":"default","max_age":86400,"include_subdomains":true,"failure_fraction":1.0}
+Report-To: {"group":"default","max_age":86400,"endpoints":[{"url":"https://akashi.vk-portal.net/api/v1/nel"}],"include_subdomains":true}
+X-Frontend: front923104
 Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: rDFkZ4VJvDXDQC3frP8D0a7I_9godw
-Server-Timing: tid;desc="rDFkZ4VJvDXDQC3frP8D0a7I_9godw",front;dur=169.060
+X-Trace-Id: 80ZBDBVpixWTVOvKNZWzMgVUMZWvaQ
+Server-Timing: tid;desc="80ZBDBVpixWTVOvKNZWzMgVUMZWvaQ",front;dur=364.402
 
-Метки, доступные в бизнес-сообществах | ВКонтакте 
- ВКонтакте для бизнеса 
- Метки, доступные в бизнес-сообществах 
- ВКонтакте для бизнеса · 17 апр в 11:50
- В бизнес-сообществах ВКонтакте появились метки, которые помогают сразу обратить внимание пользователей на важное: популярный магазин, есть товары с Ozon или запись через YCLIENTS, в сообществе покупают друзья. Бизнесу метки помогут завоевать доверие клиентов и подчеркнуть свои ключевые особенности, а пользователям — принять взвешенное решение о покупке. 
- Метка отображается в шапке сообщества, рядом с ней есть кликабельная ссылка «О магазине» — это информация о текущей метке и дополнительные данные о продавце.
- Внимание : сейчас отметки отображаются только в мобильной версии и мобильных приложениях. В полной версии они появятся позже. 
- Пример: метка в сообществе и дополнительная информация по ссылке 
- Какие метки доступны и как их получить 
- Всего доступно 10 меток, в шапке сообщества отображается одна — самая приоритетная. Пример: если бизнес-сообщество соответствует условиям для получения метки «Популярный магазин» — она ему присваивается. Если нет — сообщество получает следующую метку в порядке приоритета. 
- Приоритет 
- Название метки 
- Условия получения метки 
- 1
- Популярный магазин
- Сообщество пользуется спросом у подписчиков: они оставляют сообщения, переходят в магазин ВКонтакте и на сайт бизнеса.
- 2
- Здесь покупают друзья
- Метка отображается, если хотя бы один друг пользователя покупал товары в сообществе.
- 3
- Подтверждённый бизнес
- Сообщество прошло верификацию через VK Бизнес ID .
- 4
- Есть товары с Ozon
- Настроена интеграция Ozon × ВКонтакте — продавец продублировал карточки товаров 
-с маркетплейса в витрину товаров сообщества. 
- 5
- Запись через YCLIENTS
- Настроена интеграция сообщества с YCLIENTS .
- 6
- Бесплатная доставка
- Заполнена соответствующая информация 
-в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
- 7
- Есть самовывоз
- Заполнена соответствующая информация 
-в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
- 8
- Есть доставка
- Заполнена соответствующая информация 
-в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
- 9
- Доставка, оплата и возврат 
- Заполнено хотя бы одно поле в разделе «Бизнес-инструменты» → «Общие настройки» → пункт меню «Условия оплаты, доставки и возврата».
- 10
- N лет ВКонтакте
- Сообщество существует более двух лет. 
- 1604 просмотра · 8 поделились
- 1604 просмотра
+Что делать, если товар не появился в разделе VK Маркет? | ВКонтакте 
+ ‌ 
+ ‌ 
+ ‌ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ Помощь
+ Список вопросов
+ Задан слишком общий вопрос, уточните его.
+ Показаны результаты поиска по запросу .
+ По запросу ничего не найдено.
+ Что делать, если товар не появился в разделе VK Маркет?
+ Товары попадают в VK Маркет автоматически, когда вы размещаете их в открытом сообществе. Если сообщество малочисленное или создано недавно, воспользуйтесь инструкцией для его продвижения . 
+Кроме того, товары, которые были размещены недавно, проходят премодерацию — на это требуется время. Немного подождите и проверьте, появились ли они в списке товаров, чуть позже. 
+ По запросу ничего не найдено.
+ Попробуйте использовать другие ключевые слова: «удалить страницу», «создать чат».
+ Убедитесь, что в запрос не прокрались опечатки.
+ О бизнес-инcтрументах VK 
+ Создание товаров 
+ Настройка товаров 
+ Продвижение товаров 
+ Публикация отзывов 
+ Настройка отзывов
 
 ССЫЛКИ:
-/@business-ozon-vkontakte
-/away.php?to=https%3A%2F%2Fsupport.yclients.com%2F792-597--nastrojka-prilozheniya-yclients-dlya-onlajn-zapisi-vkontakte%2F
-/business
-/images/icons/favicons/fav_logo.ico?10
+/feed
+/images/icons/favicons/fav_logo.ico?8
 /images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-metki-dlya-biznesa
-https://id.vk.ru/about/faq/business/vkbid/confirm_vkbid/35011
-https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@business-metki-dlya-biznesa
+/support?act=faqs_business_instruments&c=1&from=right
+/support?act=faqs_business_instruments&c=2&from=right
+/support?act=faqs_business_instruments&c=3&from=right
+/support?act=faqs_business_instruments&c=4&from=right
+/support?act=faqs_business_instruments&c=5&from=right
+/support?act=faqs_business_instruments&c=6&from=right
+https://login.vk.ru
+https://m.vk.ru/faq21696
+https://st.vk.ru/css/al/base.04474267.css
+https://st.vk.ru/css/al/common.20843346.css
+https://st.vk.ru/css/al/fonts_cnt.08a47511.css
+https://st.vk.ru/css/al/fonts_utf.0dce0054.css
+https://st.vk.ru/css/al/page.d8a45908.css
+https://st.vk.ru/css/al/search.7671f837.css
+https://st.vk.ru/css/al/tickets.f7c777ef.css
+https://st.vk.ru/css/al/ui_common.a7304961.css
+https://st.vk.ru/css/al/vk_sans_display.52fe1328.css
+https://st.vk.ru/css/al/vk_sans_display_faux.a22ab8ec.css
+https://st.vk.ru/css/al/vkui.fc1bb3fb.css
+https://st.vk.ru/css/al/wk.d83f372b.css
+https://st.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://st.vk.ru/dist/core_spa/core_spa_vk.67be6e2c.css
+https://st.vk.ru/dist/web/chunks/audioplayer-lib.6e3d1a24.css
+https://st.vk.ru/dist/web/chunks/vkcom-kit.bff84645.css
+https://st.vk.ru/dist/web/common_web.9b650363.css
+https://st.vk.ru/dist/web/page.6a3145d4.css
+https://st.vk.ru/dist/web/search_top_anonymous.c1f05fcd.css
+https://st.vk.ru/dist/web/site_layout.9e9328c7.css
+https://st.vk.ru/dist/web/support.63c50364.css
+https://vk.ru/faq18477
+https://vk.ru/faq21696
+https://vk.ru/faq21696?lang=en
+https://vk.ru/faq21696?lang=uk
+https://web.api.vk.ru
+support?act=faqs_business_instruments
+support?act=home_business_instruments
