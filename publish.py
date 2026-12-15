@@ -11,6 +11,7 @@
   retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ>  — перенести таймер выхода закрытого ролика (время московское)
   stats                                  — последние ролики канала: просмотры, статус
   lang [сколько] [от скольки секунд]     — старым полным сериям проставить русский язык и категорию «Фильмы и анимация» (текст не меняется, Shorts не трогает)
+  title [--dry] [--ref=<коммит mebel>] <id>:<серия> … — русское название невышедшей серии взять с карточки страницы (описание, метки, язык и таймер не меняются; Михаил 16.12: «почему не использовать»)
   thumb <id ролика> <серия> [--file=путь]  — заменить обложку ролика на serii/<серия>/cover.jpg со страницы (или файл ветки); только закрытому (ещё не вышедшему) ролику
   kanal [--go]                           — главная канала по kanal.json (описание, трейлер для неподписанных); без --go только показать «было/станет»
   sbornik <имя> <ГГГГ-ММ-ДДTЧЧ:ММ>       — сборник серий подряд по sborniki/<имя>.json (склейка ep-<релиз>.mp4 без пересжатия, главы в описании), закрытым с таймером
@@ -62,9 +63,9 @@ def request_line():
     return []
 
 
-def card(num):
+def card(num, ref="mebel"):
     loc = os.environ.get("SERII_JSON")                      # для проверки без сети
-    d = json.load(open(loc, encoding="utf-8")) if loc else requests.get(f"{RAW}/mebel/s9kbars/serii.json", timeout=30).json()
+    d = json.load(open(loc, encoding="utf-8")) if loc else requests.get(f"{RAW}/{ref}/s9kbars/serii.json", timeout=30).json()
     it = next((x for x in d.get("items", []) if str(x.get("num")) == str(num)), None)
     if not it:
         raise SystemExit(f"серии {num} нет на странице (serii.json)")
@@ -145,7 +146,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -197,6 +198,17 @@ def main():
         at, human = when_utc(a[2])
         ok, msg = yt.retime(a[1], at)
         return finish([("ТАЙМЕР ПЕРЕНЕСЁН" if ok else "ТАЙМЕР НЕ ПЕРЕНЕСЁН") + f": https://youtu.be/{a[1]} — выйдет {human}" if ok else f"ТАЙМЕР НЕ ПЕРЕНЕСЁН: https://youtu.be/{a[1]}", msg])
+    if mode == "title":                                        # 16.12.2026 (Михаил: «Пока да»): русское название невышедших серий — с карточки
+        ref = next((x.split("=", 1)[1] for x in a if x.startswith("--ref=")), "mebel")   # коммит ветки mebel: raw отдаёт ветку с опозданием до 5 мин
+        rows = []
+        for pair in [x for x in a[1:] if ":" in x and not x.startswith("--")]:
+            vid, num = pair.rsplit(":", 1)
+            ok, msg = yt.retitle(vid, card(num, ref)["title"], f"серия {num}", dry="--dry" in a)
+            rows.append((ok, f"{'✅' if ok else '❌'} {num} https://youtu.be/{vid}: {msg}"))
+            if not ok and "СТОП" in msg:
+                break
+        n = sum(1 for ok, _ in rows if ok)
+        return finish([f"НАЗВАНИЯ {'(проба) ' if '--dry' in a else ''}{n} из {len(rows)}"] + [r for _, r in rows])
     if mode == "thumb":                                        # новая обложка ещё не вышедшему ролику: thumb <id ролика> <серия> (Михаил 19.11: надпись меньше)
         vid, num = a[1], a[2]
         LOCK = {"3U-NlUBrul4": "39", "9WkWQUeXjCk": "40", "2s6cvqVQV_w": "42", "Y2dZtLjoXKI": "43", "-SxEYxI4XyM": "44", "UrV5bt9F7wI": "45"}   # обложки v6 — у каждой серии своя схема (Михаил 03.12 08:17 «Ставь и делай новые варианты»)

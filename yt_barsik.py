@@ -440,6 +440,43 @@ class YT:
                 break
         return now.get("privacyStatus") == "private" and (now.get("publishAt") or "")[:16] == publish_at[:16], f"было {st.get('publishAt')}, стало {now.get('publishAt')}, {now.get('privacyStatus')}"
 
+    def retitle(self, vid, title, must, dry=False):
+        """Русское название закрытого ролика с таймером. Остальное в snippet (описание, метки, категория, языки) переносим как было; таймер и переводы — другие части, их не трогаем."""
+        title = title.strip()
+        if not title or len(title) > 100:
+            return False, f"длина названия {len(title)}"
+        g = requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30)
+        it = (g.json().get("items") or [None])[0] if g.status_code == 200 else None
+        if not it:
+            return False, f"ролик не найден ({g.status_code})"
+        sn, st, loc = it["snippet"], it["status"], it.get("localizations", {})
+        if must not in sn["title"].lower() or must not in title.lower():
+            return False, f"не та серия: «{sn['title']}»"
+        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
+            return False, f"ролик {st.get('privacyStatus')} — вышедшее не трогаю"
+        if sn["title"] == title:
+            return True, "уже так"
+        if dry:
+            return True, f"было «{sn['title']}» → станет «{title}»; языков {len(loc)}"
+        body = {k: sn[k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if sn.get(k)}
+        r = requests.put(f"{API}/videos", params={"part": "snippet"}, headers=self.h({"Content-Type": "application/json"}), data=json.dumps({"id": vid, "snippet": {**body, "title": title}}), timeout=30)
+        if r.status_code != 200:
+            return False, ("СТОП " if r.status_code in (401, 403, 429) else "") + f"{r.status_code} {r.text[:200]}"
+        for _ in range(5):
+            time.sleep(3)
+            b = requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items", [{}])[0]
+            if b.get("snippet", {}).get("title") == title:
+                break
+        bs, bt, bl = b.get("snippet", {}), b.get("status", {}), b.get("localizations", {})
+        bad = [k for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if bs.get(k) != sn.get(k)]
+        if bt.get("publishAt") != st.get("publishAt") or bt.get("privacyStatus") != "private":
+            bad.append("таймер")
+        lost = [k for k in loc if k != sn.get("defaultLanguage") and bl.get(k) != loc[k]]
+        if lost:
+            bad.append("переводы " + ",".join(lost))
+        ok = bs.get("title") == title and not bad
+        return ok, ("" if ok else "СТОП ") + f"«{bs.get('title')}»; языков {len(loc)}→{len(bl)}; выход {bt.get('publishAt')}" + (f"; ИЗМЕНИЛОСЬ: {bad}" if bad else "")
+
     def branding(self):
         r = requests.get(f"{API}/channels", params={"part": "brandingSettings", "mine": "true"}, headers=self.h(), timeout=30)
         r.raise_for_status()
