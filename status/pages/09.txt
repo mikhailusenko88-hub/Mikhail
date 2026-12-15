@@ -1,0 +1,131 @@
+URL: https://yandex.ru/support/merchants/ru/quick-check
+КОД: 200
+ЗАГОЛОВКИ:
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Vary: Accept-Encoding
+Content-Length: 160945
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+x-content-type-options: nosniff
+Connection: Close
+surrogate-control: no-store
+x-xss-protection: 1; mode=block
+set-cookie: _yasc=JR1l8lBafetTF44a4PchjTQsGIC2djUjfkVBI8XzTmWPdLXiRLu5nwVjRL4zbneZZIk=; Path=/; Domain=.yandex.ru; Expires=Fri, 12 Dec 2036 06:01:25 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 14 Dec 2028 06:01:25 GMT
+set-cookie: is_gdpr_b=CNOvbRCJrQM=; Path=/; Domain=.yandex.ru; Expires=Thu, 14 Dec 2028 06:01:25 GMT
+set-cookie: _yasc=KRuSGqqAhM6lxv0raf0ZslA7EsCbPmlNeQyurHeHiI+SQc/J0f92PmtnSbCBQMNwBBo=; domain=.yandex.ru; path=/; expires=Fri, 12 Dec 2036 06:01:25 GMT; SameSite=None; Secure
+set-cookie: pi=cjTsqcV9jUyo5r+oKkQsmZl9la8V8vZtvRfJAkUYYSXHM5KxNoZlKl6Jb8L+k/8+Q/+t4s0582db2sanNMP4mS+1Clo=; Expires=Thu, 14-Dec-2028 06:01:25 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=wIAvtzmuytKImn6GyDUGjWKeo09O4I9qFaQDmJLn+DK4qZt9g/3tja9iclcmxnpONQnt6/cqXUNNbznpGu+O6vdYYck=; Expires=Thu, 14-Dec-2028 06:01:25 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=2426342841797314485; Expires=Thu, 14-Dec-2028 06:01:25 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=3025983251797314485; Path=/; Domain=.yandex.ru; Expires=Wed, 15 Dec 2027 06:01:25 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YLWvg9kGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 19 Jan 2028 06:01:25 GMT
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+x-trace-id: e0fb6e89b3b64ea2404f3964bc284699
+link: <https://yandex.ru/support/merchants/ru/quick-check.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/merchants/ru/llms.txt?revision=r22645698>; rel="describedby", <https://yandex.ru/support/merchants/docs-api/agent/overview?project=common%2Fsupport-merchants&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+X-Yandex-Req-Id: 1797314485290268-17163171937042634284-bc2vvj7sxphcuk6r-BAL
+Content-Type: text/html;charset=utf-8
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+date: Tue, 15 Dec 2026 06:01:25 GMT
+X-Frame-Options: DENY
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+
+Как проверяются товары | Яндекс Товары Справка 
+ Зарегистрироваться 
+ Добавить товары 
+ Рассказать о магазине 
+ Видеоинструкции 
+ Решить проблему 
+ Яндекс Товары 
+ Что такое Яндекс Товары 
+ Кнопка Купить 
+ О сервисе На каких местах могут показываться товары в Поиске Яндекса 
+ Рекомендации β 
+ Как попасть в Поиск Требования к интернет-магазинам 
+ Как проверяются товары 
+ Как зарегистрироваться 
+ Как подтвердить права на сайт 
+ Как добавить товары 
+ Как рассказать о магазине 
+ Аналитика 
+ Рейтинг и отзывы 
+ Настройки личного кабинета 
+ Видеоинструкции 
+ Справочник API 
+ Уведомления с напоминанием о заказе 
+ Решение проблем 
+ Как проверяются товары 
+ О сервисе 
+ Как попасть в Поиск 
+ Как проверяются товары 
+ Как проверяются товары 
+ Служба контроля качества проверяет интернет-магазин на соответствие требованиям . Также проверяются товары магазина:
+ которые вы передали в товарных фидах ;
+ которые попали в базу данных Яндекса с помощью микроразметки товарных страниц сайта.
+ Все товары проходят автоматическую и/или ручную проверку — проверяются названия, описания, изображения, цены, наличие и т. д.
+ Если предложение содержит ошибку (например, цена не совпадает с ценой на сайте, не работает ссылка или товар относится к запрещенной категории), служба контроля качества может ограничить показ товара в Поиске — полностью или частично, во всех или некоторых местах показа . 
+ Примеры, когда товар может не попасть в Поиск или попасть в места показа в ограниченном виде
+ Цена на сайте и в фиде не совпадает.
+ На сайте указано, что товара нет в наличии.
+ В фиде указана цена не для всех пользователей (учитывает персональные скидочные/клубные карты, регистрацию на сайте и т.д.).
+ Товар относится к запрещенным категориям .
+ Изображения товара низкого качества или с нарушениями: содержат рекламу, текст, логотипы, которые не относятся к товару, водные знаки, контактные данные, ценники, рамки, поля, тени, отражения и т. д.
+ В названии товара используются эмодзи, повторяющиеся слова, текст из заглавных букв и т.д.
+ Название или описание товара содержит текст, который не относится к товару напрямую (например, эмоциональные высказывания или акции).
+ В названии официально восстановленной производителем электроники не указан один из терминов: «восстановленный», «восстановлен», «refurbished», «как новый».
+ Если в товарном фиде подобные ошибки встречаются в большинстве позиций, фид может быть полностью заблокирован.
+ За товары из запрещенных категорий , в Яндекс Товарах может быть заблокирован сам интернет-магазин.
+ Чтобы ваши товары были видны покупателям, загружайте качественные фиды и добавляйте на товарные страницы вашего сайта наиболее полную микроразметку .
+ Уже проверенные товары могут быть проверены повторно.
+ Чтобы поддерживать актуальность данных в фиде, который вы загрузили, настройте автообновление или передавайте измененные данные с помощью API Яндекс Товаров .
+ Написать в службу поддержки 
+ Была ли статья полезна?
+ Да Нет 
+ Предыдущая
+ Требования к интернет-магазинам
+ Следующая
+ Как зарегистрироваться
+ Agent guide (current publication)
+
+ССЫЛКИ:
+/support/merchants/ru/connect/registration
+/support/merchants/ru/market-icon
+/support/merchants/ru/product-add
+/support/merchants/ru/troubleshooting
+/support/merchants/ru/video-instructions
+https://cdn-viewer.diplodoc.com/docs-assets/support-merchants/rev/r22645698/_assets/style/styles.css
+https://merchants.yandex.ru?utm_source=yandex&amp;utm_medium=spravka&amp;utm_campaign=osnovnaya_spravka
+https://yandex.ru/dev/products/doc/ru/
+https://yandex.ru/feed.atom
+https://yandex.ru/feed.rss
+https://yandex.ru/support/merchants/
+https://yandex.ru/support/merchants/docs-api/agent/overview?project=common%2Fsupport-merchants
+https://yandex.ru/support/merchants/docs-api/agent/overview?project=common%2Fsupport-merchants&amp;lang=ru
+https://yandex.ru/support/merchants/ru/llms.txt?revision=r22645698
+https://yandex.ru/support/merchants/ru/quick-check
+https://yandex.ru/support/merchants/ru/quick-check.md
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/3431.8b56dc58.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/common.8ce0d23f.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/common.8ce0d23f.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/init.c632931b.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/runtime.db2d3863.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/vendor.1f80330b.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/2c-PsfW_DXj1J_W5aGKxq/vendor.1f80330b.js
+https://yastatic.net/s3/doc-binary/src/support/products/ru/files/fav.svg
+ru/
+ru/about
+ru/buy-button
+ru/connect/form-feed
+ru/connect/registration
+ru/connect/right
+ru/display
+ru/microdata
+ru/product-add
+ru/quick-check
+ru/recommendations
+ru/reminder-push
+ru/requirement
+ru/troubleshooting
+ru/troubleshooting.html
+ru/video-instructions

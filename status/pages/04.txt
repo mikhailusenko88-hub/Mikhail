@@ -1,136 +1,101 @@
-URL: https://nashdekor.ru/
+URL: https://m.vk.ru/@business-metki-dlya-biznesa
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Tue, 15 Dec 2026 05:53:27 GMT
+Server: kittenx
+Date: Tue, 15 Dec 2026 06:01:16 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 182315
-Last-Modified: Mon, 14 Dec 2026 09:47:03 GMT
+Content-Length: 539010
 Connection: close
-Vary: Accept-Encoding
-ETag: "6b1fbb17-2c82b"
-Expires: Thu, 01 Jan 1970 00:00:01 GMT
-Cache-Control: no-cache
-Strict-Transport-Security: max-age=15552000
-X-Content-Type-Options: nosniff
-Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
-Referrer-Policy: strict-origin-when-cross-origin
-Accept-Ranges: bytes
+Cache-Control: no-store
+Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
+Document-Policy: include-js-call-stacks-in-crash-reports
+Link: <https://api.vk.ru/>; rel=dns-prefetch
+Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
+Link: <https://r3.mail.ru/>; rel=dns-prefetch
+Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
+Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
+Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
+Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
+Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
+Set-Cookie: remixstid=681440634_7pzLBugPkoPvbHm5SaX4ozmdjBF3FMBMPZiGEiYmfQ0; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:16 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9072052362659727391_voVdCMsEdzfrUaq7m5t9gnIfr8EGoEZd4scF7O5UTz0; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:16 GMT; Secure; SameSite=None
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixlang=0; expires=Thu, 16 Dec 2027 19:52:58 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:01:16 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Mon, 13 Dec 2027 12:29:35 GMT; path=/; domain=.vk.ru; secure
+X-Frame-Options: sameorigin
+X-Frontend-Release: 261091
+X-Powered-By: KPHP/7.4.127998
+X-Runtime-Kind: kphp
+X-Xss-Protection: 1; report=/xss_reports
+Strict-Transport-Security: max-age=15768000
+X-Frontend: front922200
+Access-Control-Expose-Headers: X-Frontend
+X-Trace-Id: rDFkZ4VJvDXDQC3frP8D0a7I_9godw
+Server-Timing: tid;desc="rDFkZ4VJvDXDQC3frP8D0a7I_9godw",front;dur=169.060
 
-Стеновые панели, плинтусы и молдинги под покраску — купить в СПб | Наш декор 
- Стеновые панели Плинтусы Расчёт стены Статьи Доставка 
- Корзина 0 
- Получить расчёт Расчёт 
- Санкт-Петербург и Ленинградская область
- Стеновые панели, плинтусы и молдинги под покраску 
- Стеновые панели для внутренней отделки — реечные под покраску и под дерево, напольные и потолочные плинтусы, молдинги и уголки из дюрополимера: ударопрочные, влагостойкие, под покраску. Панели 3 м — без стыков до потолка. Показываем панели в интерьере, считаем количество по размерам стены, привозим по Санкт-Петербургу и Ленобласти, в другие города отправляем транспортной компанией. 
- Рассчитать стену Смотреть каталог 
- Реечные панели 3 м, под покраску 
- Под покраску любой цвет — вместе со стеной 
- 108 артикулов в каталоге 
- 3 м длина панели — стена без стыков 
- Поштучно и коробками со склада 
- Каталог
- Стеновые панели (реечные под покраску, под дерево и бетон), плинтусы напольные и потолочные, молдинги, уголки. Цены предварительные, за штуку (у панелей — и за м²). Точную стоимость и наличие подтвердим в ответ на заявку. 
- Разделы: Стеновые панели Реечные панели под покраску Под дерево и бетон Плинтус напольный Плинтус с подсветкой Потолочный плинтус Молдинги для стен Уголки ТВ-зона с рейками Статьи 
- Показать ещё 
- Реечные панели в интерьере и расчёт на стену
- Нажмите на панель — она встанет на стену в кадре; кадр листается в сторону. Ниже калькулятор: укажите размеры стены — посчитаются штуки, коробки и сумма. Можно добавить плинтус и потолочный плинтус. Расчёт уйдёт вместе с заявкой.
- 3D-визуализация 
- Два пальца или двойное касание — приблизить Поверните телефон — кадр станет крупнее Колесо мыши или двойной щелчок — приблизить · Esc — свернуть 
- ‹ › 
- Панель 
- Цвет 
- Ширина стены, см 
- Высота стены, см 
- Окна и двери на этой стене, м² (если есть) 
- Запас 10% на подрезку 
- Добавить плинтус по ширине стены 
- Плинтус 
- Добавить потолочный плинтус (карниз) 
- Потолочный плинтус 
- Итого по стене
- —
- Отправить расчёт 
- Или получите этот расчёт в мессенджер — он сохранится в переписке с ботом, и менеджеру его можно отправить прямо оттуда:
- В MAX В Telegram 
- Покраска и монтаж не входят. Клей и шпаклёвку для швов подберём под панель.
- Наши панели в интерьере
- Живые фото из квартиры: реечные панели под покраску на стенах, выступах и в нишах, окрашены в цвет стен.
- Дизайнерам и бригадам
- Подберём профили под проект и привезём на объект к нужному этапу ремонта. 
- Работаем с дизайнерами 
- Ведём объекты дизайнеров и бригад: держим нужные профили и привозим к сроку. 
- Расчёт по проекту 
- Пришлите развёртку стены — вернём спецификацию по артикулам и смету. 
- Документы для объекта 
- Счёт, накладная и закрывающие документы для компаний и ИП, по ЭДО или на бумаге. 
- 3D-модели всех профилей — бесплатно
- 105 моделей в натуральную величину: белые панели под покраску, панели с декором под дерево и бетон, плинтусы, потолочные плинтусы, молдинги и уголки. Точные сечения, длина как у товара, материалы и текстуры декоров.
- Форматы: FBX и OBJ — 3ds Max, Corona, V-Ray; DAE — SketchUp; GLB — Blender; сечения в DXF — AutoCAD. Оставьте e-mail и телефон — пришлём архив на почту.
- Имя 
- Телефон 
- E-mail — пришлём архив сюда 
- В какой программе работаете 3ds Max SketchUp ArchiCAD Revit Blender Другая 
- Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных 
- Прислать 3D-модели 
- Заявка
- Ответим с ценой и наличием в рабочее время. Быстрее всего — написать в чат (кнопка «Чат» внизу справа) или заказать обратный звонок — перезвоним сами.
- Имя 
- Телефон или мессенджер 
- E-mail — пришлём расчёт письмом (необязательно) 
- Кто вы Делаю ремонт у себя Дизайнер Ремонтная бригада Компания, объект 
- Комментарий 
- Приложить расчёт стены 
- Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных 
- Отправить заявку 
- Доставка по СПб и Ленобласти, оплата и возврат
- Стоимость доставки называем до оплаты. Цены без НДС: продавец на упрощённой системе. 
- Доставка
- Самовывоз со склада — бесплатно. По Петербургу — 1–2 дня, по Ленобласти — 1–3 дня после оплаты, по тарифу перевозчика. Отправляем в Москву и любой регион транспортной компанией, доставку получатель оплачивает перевозчику по его тарифу — сроки, упаковка, как получить . Панели 3 м едут в машине с кузовом от 3 м.
- Оплата
- Частным покупателям — картой или через СБП по ссылке после подтверждения заказа, электронный чек на e-mail. Компаниям и ИП — по счёту, закрывающие документы по ЭДО или на бумаге. Об оплате и возврате 
- Возврат
- Неподошедший товар — в течение 7 дней после получения, если он не распилен, не окрашен и не монтировался. Деньги возвращаем в течение 10 дней. Брак меняем или возвращаем деньги. 
- Наш декор · Санкт-Петербург · Мы на Авито · Канал в MAX · Канал в Telegram 
- · info@nashdekor.ru 
- Стеновые панели Реечные панели Под дерево и бетон Плинтусы Плинтус с подсветкой Потолочный плинтус Молдинги Уголки Статьи Доставка в Москву и по России 
- Оплата и возврат Оферта Политика конфиденциальности Согласие на обработку данных
+Метки, доступные в бизнес-сообществах | ВКонтакте 
+ ВКонтакте для бизнеса 
+ Метки, доступные в бизнес-сообществах 
+ ВКонтакте для бизнеса · 17 апр в 11:50
+ В бизнес-сообществах ВКонтакте появились метки, которые помогают сразу обратить внимание пользователей на важное: популярный магазин, есть товары с Ozon или запись через YCLIENTS, в сообществе покупают друзья. Бизнесу метки помогут завоевать доверие клиентов и подчеркнуть свои ключевые особенности, а пользователям — принять взвешенное решение о покупке. 
+ Метка отображается в шапке сообщества, рядом с ней есть кликабельная ссылка «О магазине» — это информация о текущей метке и дополнительные данные о продавце.
+ Внимание : сейчас отметки отображаются только в мобильной версии и мобильных приложениях. В полной версии они появятся позже. 
+ Пример: метка в сообществе и дополнительная информация по ссылке 
+ Какие метки доступны и как их получить 
+ Всего доступно 10 меток, в шапке сообщества отображается одна — самая приоритетная. Пример: если бизнес-сообщество соответствует условиям для получения метки «Популярный магазин» — она ему присваивается. Если нет — сообщество получает следующую метку в порядке приоритета. 
+ Приоритет 
+ Название метки 
+ Условия получения метки 
+ 1
+ Популярный магазин
+ Сообщество пользуется спросом у подписчиков: они оставляют сообщения, переходят в магазин ВКонтакте и на сайт бизнеса.
+ 2
+ Здесь покупают друзья
+ Метка отображается, если хотя бы один друг пользователя покупал товары в сообществе.
+ 3
+ Подтверждённый бизнес
+ Сообщество прошло верификацию через VK Бизнес ID .
+ 4
+ Есть товары с Ozon
+ Настроена интеграция Ozon × ВКонтакте — продавец продублировал карточки товаров 
+с маркетплейса в витрину товаров сообщества. 
+ 5
+ Запись через YCLIENTS
+ Настроена интеграция сообщества с YCLIENTS .
+ 6
+ Бесплатная доставка
+ Заполнена соответствующая информация 
+в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
+ 7
+ Есть самовывоз
+ Заполнена соответствующая информация 
+в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
+ 8
+ Есть доставка
+ Заполнена соответствующая информация 
+в разделе «Бизнес-инструменты» → «Оплата и доставка» → «Способы доставки».
+ 9
+ Доставка, оплата и возврат 
+ Заполнено хотя бы одно поле в разделе «Бизнес-инструменты» → «Общие настройки» → пункт меню «Условия оплаты, доставки и возврата».
+ 10
+ N лет ВКонтакте
+ Сообщество существует более двух лет. 
+ 1604 просмотра · 8 поделились
+ 1604 просмотра
 
 ССЫЛКИ:
-${SITE_BOT(SHOP.max)}
-${SITE_BOT(SHOP.telegram)}
-${href}
-${v}
-/apple-touch-icon.png
-/favicon.ico
-/icon.svg
-assets/brand.css?v=20261111e
-assets/fonts/inter-400.woff
-catalog/karnizy/
-catalog/moldingi/
-catalog/paneli-pod-derevo/
-catalog/plintus-s-podsvetkoy/
-catalog/plintusy/
-catalog/reechnye-paneli/
-catalog/stenovye-paneli/
-catalog/tv-zona/
-catalog/ugolki/
-consent.html
-dostavka/
-https://max.ru/id470331302505_biz
-https://nashdekor.ru/
-https://t.me/nashdekorspb
-https://www.avito.ru/brands/41c3cda03dbcc4779122153b28a75b36
-img/live/2x/1.jpg
-img/live/2x/2.jpg
-img/live/2x/3.jpg
-img/live/2x/4.jpg
-img/live/2x/5.jpg
-img/live/2x/6.jpg
-korzina/
-mailto:info@nashdekor.ru
-oferta.html
-oplata/
-privacy.html
-stati/
+/@business-ozon-vkontakte
+/away.php?to=https%3A%2F%2Fsupport.yclients.com%2F792-597--nastrojka-prilozheniya-yclients-dlya-onlajn-zapisi-vkontakte%2F
+/business
+/images/icons/favicons/fav_logo.ico?10
+/images/icons/pwa/apple/default.png?15
+/images/icons/pwa/favicon_32.png?12
+/manifest.webmanifest?ver=228
+android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-metki-dlya-biznesa
+https://id.vk.ru/about/faq/business/vkbid/confirm_vkbid/35011
+https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://vk.ru/@business-metki-dlya-biznesa

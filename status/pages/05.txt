@@ -1,0 +1,203 @@
+URL: https://expert.vk.ru/articles/kak-prodvigat-tovari-v-soobschestve-vkontakte/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: kittenx
+Date: Tue, 15 Dec 2026 06:01:18 GMT
+Content-Type: text/html; charset=windows-1251
+Content-Length: 361008
+Connection: close
+X-Powered-By: KPHP/7.4.127998
+X-Runtime-Kind: kphp
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.com; secure; HttpOnly
+Set-Cookie: remixlang=0; expires=Fri, 10 Dec 2027 07:36:50 GMT; path=/; domain=.vk.com
+Set-Cookie: remixstlid=9102873872611897399_ZPxFnpnfXzgJli6nRXmNniPxcGQzzvQ6N1nsUxOOMy0; expires=Wed, 15 Dec 2027 06:01:18 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixstid=0_3mnZmDXyiM7vdVeERZugIbPfi1fl0DrWyvyhuS7zZXH; expires=Mon, 20 Dec 2027 16:35:14 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixstid=0_3mnZmDXyiM7vdVeERZugIbPfi1fl0DrWyvyhuS7zZXH; expires=Fri, 17 Dec 2027 08:33:51 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixstid=0_3mnZmDXyiM7vdVeERZugIbPfi1fl0DrWyvyhuS7zZXH; expires=Fri, 17 Dec 2027 01:19:41 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixstid=82120157_Gfiz2qIV2D17GhwrJHnQ9HhVwZrJqDKlM9NAeZBtZkw; expires=Sun, 12 Dec 2027 05:15:22 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixlgck=a6040cb4bd9f575099; expires=Tue, 14 Dec 2027 18:55:36 GMT; path=/; domain=.vk.com; secure; HttpOnly
+Cache-control: no-store
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/vk.com\/csp"}]}
+Reporting-Endpoints: default="https://vk.com/browser_reports?dest=default_reports", csp-endpoint="https://vk.com/csp"
+Document-Policy: include-js-call-stacks-in-crash-reports
+Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
+X-XSS-Protection: 1; report=/xss_reports
+X-Frame-Options: deny
+Strict-Transport-Security: max-age=15768000
+NEL: {"report_to":"default","max_age":86400,"include_subdomains":true,"failure_fraction":1.0}
+Report-To: {"group":"default","max_age":86400,"endpoints":[{"url":"https://akashi.vk-portal.net/api/v1/nel"}],"include_subdomains":true}
+X-Frontend: front920200
+Access-Control-Expose-Headers: X-Frontend
+X-Trace-Id: fHKMbNXlthpHnAWPqvLdhqoztJcg9Q
+Server-Timing: tid;desc="fHKMbNXlthpHnAWPqvLdhqoztJcg9Q",front;dur=346.545
+
+Как продвигать товары в сообществе ВКонтакте | ВКонтакте 
+ 1x
+ Назад
+ ВКонтакте для бизнеса 
+ 12 сен 2025 
+ Как продвигать товары в сообществе ВКонтакте 
+ ВКонтакте существует большое количество возможностей для продвижения сообществ с товарами — как узконишевыми, так и с продукцией повседневного спроса. В этой статье расскажем подробнее, как добавить товары в своё сообщество ВКонтакте и запустить для них рекламу.
+ Как добавить товары в сообщество ВКонтакте 
+ Товары ВКонтакте можно продавать в сообществах, цель которых — «Развивать бизнес». В таких сообществах раздел «Товары» включён по умолчанию. 
+ Размещать карточки товаров могут владелец сообщества, редакторы и администраторы. Чтобы подключить товары, в меню сообщества нажмите «Управление» → «Настройки» → «Разделы» → включите товары.
+ 1 из 2
+ Как включить раздел «Товары» в сообществе ВКонтакте 
+ Покупателям станут доступны корзина, выбор способа оплаты, доставки, получения товара и другое. Вы можете выбрать географию доставки товара, способы оповещения о заказах, возможность оставить комментарии к товару и так далее. Когда всё будет готово, сохраните выбранные настройки.
+ После подключения товаров в меню сообщества появится раздел «Магазин». В нём может быть несколько типов карточек товаров: с переходом на внешний сайт или с оформлением заказов через сообщество ВКонтакте.
+ Как выглядит раздел «Магазин» в сообществе ВКонтакте 
+ Если приём заказов настроен на вашем сайте или маркетплейсе, в карточке товара вместо корзины покупатель видит кнопку перехода на внешний ресурс, а оформление заказа происходит уже там.
+ Как настроить 
+ Выберите для товаров настройку «Переход на другой сайт». В этом случае важно указать корректную ссылку на товар на вашем ресурсе — без неё кнопка перехода работать не будет.
+ Где указать ссылку: раздел «Товары» → значок карандаша → поле «Ссылка на товар». Здесь же укажите, кто из руководителей сообщества будет получать сообщения о заказе.
+ Больше о правильном оформлении карточки товара вы можете узнать из статьи « Как создать продающую карточку в Магазине ». Если наименований много и у вас есть готовый файл со всеми данными о них, в разделе «Магазин» нажмите «Товары», далее — «Добавить товар» и выберите «Импортировать из файла». Вы можете загрузить сам файл или вставить ссылку на него.
+ Файл должен соответствовать следующим критериям: — иметь формат YML; — иметь размер до 8 Мбайт; — содержать наименования не более 15 000 товаров, у каждого из которых — не более 2 свойств и 50 значений. На основе категорий товаров система может создать подборки. Для этого заполните соответствующий чекбокс внизу страницы. По завершении работы с файлом нажмите «Добавить товары».
+ Как импортировать товары из файла 
+ Как добавить товары из Ozon в сообщество ВКонтакте 
+ Вы можете перенести товары из своего магазина на Ozon в сообщество ВКонтакте. Это откроет новый канал продаж и поможет улучшить пользовательский опыт.
+ Откройте личный кабинет продавца на Ozon с компьютера, перейдите в раздел «Приложения» и выберите «ВКонтакте». Подключите ваше сообщество — через некоторое время товары из Ozon будут перенесены в него.
+ Важно : переносить товары в сообщество могут только его владельцы или администраторы. 
+ Личный кабинет продавца Ozon 
+ Если раньше вы уже добавляли карточки товаров в сообщество, то при интеграции они будут временно скрыты, а вместо них появятся карточки Ozon. Товары ВКонтакте можно вернуть, отключив интеграцию.
+ Когда покупатель оформит заказ ВКонтакте, система перенаправит его в корзину Ozon. Новый заказ отобразится в личном кабинете продавца и в статистике сообщества ВКонтакте.
+ Карточки товаров из Ozon появятся ВКонтакте в том же виде, в каком они размещены на маркетплейсе.
+ Синхронизируются следующие параметры товаров:
+ картинки и видео — первые 5 штук;
+ название товара;
+ цена по карте Ozon, без неё, а также старая цена без скидки;
+ описание, характеристики и свойства товара.
+ Товары из магазина Ozon автоматически попадают в VK Маркет, поиск и другие разделы ВКонтакте (кроме товаров 18+). Изменения товаров синхронизируются: когда информация обновляется на маркетплейсе, данные карточки товара в Магазине ВКонтакте меняются соответственно. Рейтинг товара на Ozon и отзывы к нему не переносятся в Магазин ВКонтакте.
+ Чтобы узнать больше о работе с товарами магазина на Ozon в сообществе ВКонтакте, рекомендуем ознакомиться со статьёй « Как добавить товары и услуги в сообщество ВКонтакте ». Как продвигать товары в сообществе ВКонтакте 
+ Привлечь аудиторию и её внимание к товарам бизнес может с помощью контент-маркетинга, таргетированной рекламы, а также заказа продвижения у блогеров и инфлюенсеров. Рассмотрим подробнее каждый из этих способов.
+ Контент-маркетинг 
+ 1. Подготовьте своё сообщество к реализации товаров. Оформите паблик и настройте Магазин ВКонтакте таким образом, чтобы пользователь понимал, какой товар вы продаёте, с первого момента своего перехода в сообщество. Например, разместите на обложке сообщества последние обновления ассортимента и добавьте соответствующие изображения для пунктов меню.
+ Пример оформления сообщества по продаже товаров 
+ Разработайте контент-план . Он поможет систематизировать ведение сообщества, поддерживать вовлечённость аудитории и свести вероятность возникновения кризиса идей к нулю.
+ Больше о том, как рассказывать о своих товарах с помощью разных видов контента, вы можете узнать из статьи « Как бизнесу продавать товары с помощью контента ». 
+ Пример оформления контент-плана для сообщества по продаже товаров 
+ Прикрепляйте товары к контенту, который размещаете в паблике. Сегодня товары (в том числе, из магазина на Ozon) можно прикрепить к:
+ постам;
+ трансляциям ;
+ статьям;
+ фотоальбомам;
+ клипам ;
+ историям.
+ Это значительно сократит путь пользователя от взаимодействия с публикацией до покупки. Пользователь сможет перейти в карточку товара прямо в процессе просмотра контента и оформить заказ в один клик. Подробными инструкциями мы поделились в статье « Как прикрепить товар или услугу ВКонтакте ».
+ 1 из 4
+ Пример поста с товаром 
+ Таргетированная реклама 
+ Вы можете запустить продвижение товаров из Магазина ВКонтакте и из магазина на Ozon в VK Рекламе . Платформа позволяет показывать объявления более 95% пользователей Рунета и находить среди них тех, кто вероятнее всего заинтересуется вашим предложением.
+ Чтобы запустить продвижение товаров из Магазина ВКонтакте или из магазина на Ozon в VK Рекламе, сперва нужно создать каталог. 
+ Как создать каталог с товарами Магазина ВКонтакте? 
+ Перейдите в кабинет VK Рекламы и выберите «Центр коммерции» в левом меню.
+ Центр коммерции — это раздел VK Рекламы для работы с каталогами товаров и услуг. Он позволяет бизнесу легко управлять ассортиментом и удобно отслеживать эффективность его продвижения. 
+ Как выглядит раздел «Центр коммерции» в VK Рекламе 
+ 2. Нажмите «Создать каталог», задайте для него название и в качестве источника загрузки товаров выберите «Фид или сообщество».
+ 1 из 2
+ Как создать новый каталог в VK Рекламе 
+ Вставьте ссылку на фид или сообщество с услугами и укажите период обновления данных — 1 час, 4 часа, 8 часов или ежедневно.
+ Рекомендуем поставить галочку в чекбоксе «Автоматически удалять UTM-метки» — это позволит очистить ссылки от разметки, которая может конфликтовать с метками VK Рекламы. Когда всё будет готово, нажмите «Создать каталог» — теперь вы можете запустить для него продвижение. Процесс настройки кампании мы опишем ниже.
+ Как создать каталог с товарами из магазина на Ozon? 
+ Перейдите в кабинет VK Рекламы и выберите «Центр коммерции» в левом меню.
+ Нажмите «Создать каталог», укажите его название и в качестве источника загрузки товаров выберите «Маркетплейс».
+ Укажите ссылку на страницу своего магазина на Ozon.
+ Как создать каталог товаров из Ozon в VK Рекламе 
+ Далее вам нужно будет создать ключ доступа к каталогу товаров. Подробную инструкцию вы можете найти на сайте Ozon . 4. Скопируйте получившийся ключ и добавьте его в соответствующее поле в VK Рекламе.
+ 1 из 2
+ Как скопировать ключ доступа из кабинета продавца на Ozon 
+ Задайте период обновления каталога в VK Рекламе: 1 час, 4 часа, 8 часов или ежедневно.
+ Важно : в каталоге должно быть не менее трёх активных товаров. Если товар закончится, то он пропадёт из рекламы, а новые позиции будут добавляться в показ автоматически. 6. Когда всё будет готово, нажмите кнопку «Создать каталог».
+ Как создать каталог товаров из Ozon в VK Рекламе 
+ После того как каталог с нужными товарами создан, вы можете запустить его продвижение . Алгоритм действий для каталогов с товарами из Магазина ВКонтакте схож с соответствующим алгоритмом для каталога Ozon.
+ 1. Перейдите в кабинет VK Рекламы и в разделе «Кампании» нажмите «Создать кампанию».
+ Как создать кампанию в VK Рекламе 
+ В качестве объекта продвижения выберите «Каталог товаров».
+ 2.1 Если вы продвигаете каталог из Магазина ВКонтакте, выберите соответствующий пункт. Введите ссылку на своё сообщество в поле «Рекламируемый объект» и выберите каталог для продвижения. Если он у вас только один, то VK Реклама выберет этот каталог автоматически.
+ 2.2. Если вы продвигаете каталог Ozon, выберите «Магазин на маркетплейсе» в качестве объекта рекламы. Выберите каталог магазина, который хотите продвигать. Единственный каталог система выберет автоматически.
+ Далее выберите тип кампании — «Привлечение потенциальных клиентов» или «Динамический ретаргетинг».
+ Важно : если ранее вы не запускали кампанию по продвижению товаров и/или развиваете паблик недавно, рекомендуем выбрать тип кампании «Привлечение потенциальных клиентов». Это поможет собрать достаточную для ретаргетинга аудиторию. Больше об инструменте вы можете узнать из статьи « Что такое динамический ретаргетинг в VK Рекламе ». 4. Выберите целевое действие и задайте оставшиеся настройки на уровне кампании — бюджет, стратегию ставок и даты проведения кампании при необходимости. Кликните «Продолжить».
+ Как задать настройки на уровне кампании для рекламы каталога товаров 
+ На уровне групп объявлений выберите весь каталог товаров или отдельные товары, которые будете продвигать. Если в качестве типа кампании вы выбрали «Динамический ретаргетинг», укажите период ретаргетинга: 0–30 дней.
+ Задайте социально-демографические, географические и другие характеристики аудитории при необходимости. Рекомендуем оставлять включенной настройку «Автоматический выбор мест размещения» — так система будет показывать ваши объявления максимальному количеству подходящих пользователей. Нажмите «Продолжить».
+ Задайте настройки на уровне объявления: добавьте заголовок и описания для креатива, надпись на кнопке, заголовок и описание карточки, укажите данные рекламодателя при необходимости. Когда всё будет готово, нажмите «Опубликовать». Если на счёте VK Рекламы достаточно средств, кампания запустится сразу после прохождения модерации.
+ Подробнее о настройке групп объявлений и объявлений в кампаниях по продвижению товаров в сообществах мы рассказываем в статье « Как продвигать товары с маркетплейсов в VK Рекламе ». Заказ продвижения у блогеров 
+ Реклама у инфлюенсеров и в сообществах — эффективный способ повысить охват контента и знание пользователей о бренде и его продуктах. VK AdBlogger позволяет запускать продвижение в личных блогах и пабликах, подписчики которых наверняка заинтересуются вашими товарами. На платформе можно:
+ собирать базу сообществ и профилей с подходящей аудиторией;
+ заказывать у авторов рекламные посты по своим брифам;
+ автоматически маркировать креативы;
+ отслеживать размещение рекламы;
+ анализировать статистику продвижения в разных каналах.
+ 1 из 2
+ Как выглядит форма создания брифа в кабинете рекламодателя K AdBlogger 
+ Все процессы прозрачны и автоматизированы: рекламодателям не нужно выстраивать коммуникацию с авторами вручную и лично согласовывать размещение рекламы.
+ Как запустить продвижение у блогеров и в сообществах? 
+ Откройте главную страницу сайта и кликните по кнопке «Перейти в кабинет».
+ Авторизуйтесь с помощью VK ID и выберите «Рекламодатель» в качестве своей роли.
+ Введите адрес электронной почты и кликните «Создать кабинет».
+ Укажите данные о компании, юридический адрес, контакты и загрузите необходимые документы.
+ Как указать реквизиты рекламодателя на платформе VK AdBlogger 
+ Система автоматически зарегистрирует вас в ОРД VK и далее будет самостоятельно добавлять токены (ERID) к постам, отправлять отчёты, размечать ссылки и контролировать другие процессы. Вы сможете сосредоточиться на поиске подходящих для вашего бизнеса сообществ и блогов, составлении брифов и анализе статистики продвижения.
+ Больше о работе с платформой вы можете узнать из нашего бесплатного видеокурса « Знакомство с платформой VK AdBlogger ».
+ Подведём итоги 
+ ВКонтакте позволяет бизнес-сообществам рассказывать аудитории о своём ассортименте товарах (их стоимости, размере, весе, наличии и др.) и контролировать все этапы их реализации. Чтобы продвигать товары, подключите их к своему сообществу, следуя нашей инструкции.
+ Создавать коммерческие сообщества могут юридические и физические лица.
+ Магазин ВКонтакте имеет полную функциональность интернет-магазина: вы можете настраивать карточки товаров, создавать подборки, принимать оплату и подключить доставку.
+ Вы можете перенести товары из своего магазина на Ozon в сообщество ВКонтакте. Прежние карточки Магазина ВКонтакте при этом будут скрыты. При необходимости вы можете вернуть их, отключив интеграцию с Ozon.
+ Для продвижения товаров можно использовать разные способы в комплексе — это поможет рассказать о предложении подробно, повысить охваты и узнаваемость бренда.
+ Контент-маркетинг — наиболее распространённый способ продвижения сообществ в соцсетях. Предприниматели могут рассказывать об ассортименте товаров, делиться новостями бренда, демонстрировать процесс работы и размещать отзывы клиентов.
+ Подготовьте сообщество к продвижению, разработайте контент-план и прикрепляйте товары к контенту в процессе ведения паблика. Это повысит вовлечённость пользователей и значительно сократит их путь от взаимодействия с публикацией до покупки. Они смогут перейти в карточку товара прямо в процессе просмотра контента и оформить заказ в один клик.
+ Таргетированная реклама позволяет показывать объявления пользователям, которым предложения бизнеса актуальны в данный момент. Запустить продвижение можно на платформе VK Реклама .
+ Центр коммерции позволяет объединять товары в каталоги, легко управлять ассортиментом и детально анализировать эффективность продвижения. Чтобы правильно настроить продвижение каталога товаров, следуйте нашей инструкции.
+ Заказать рекламу у блогеров, повысить узнаваемость бренда и охват контента в паблике помогает VK AdBlogger . О том, как правильно зарегистрироваться на платформе и начать работать с ней, читайте в инструкции .
+ После теории — практика 
+ Примените новые идеи для развития своего сообщества ВКонтакте .
+ Подробнее про магазин можете прочитать в нашей статье .
+ Если появятся вопросы, пишите в поддержку: https://vk.me/business_supp .
+ 1110 просмотров
+
+ССЫЛКИ:
+/@business-ozon-vkontakte
+/away.php?to=https%3A%2F%2Fseller-edu.ozon.ru%2Fapi-ozon%2Fhow-to-api%3Futm_source%3Dvk%26utm_medium%3Dsmm_vkdb%26utm_campaign%3Dedu_kak-prodvigat-tovari-v-soobschestve-vkontakte&cc_key=
+/business
+/images/icons/favicons/fav_logo.ico?8
+/images/icons/pwa/apple/default.png?15
+android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-kak-prodvigat-tovary-v-soobschestve-vkontakte
+https://adblogger.vk.com/
+https://adblogger.vk.com/for-advertisers?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=edu_kak-prodvigat-tovari-v-soobschestve-vkontakte
+https://ads.vk.com/hq/ecomm/catalogs?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=article_widget
+https://ads.vk.com/hq/overview?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=article_widget
+https://ads.vk.com/insights/chto-takoe-dinamicheskij-retargeting?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=article_widget
+https://ads.vk.com/insights/prodvizhenie-tovarov-s-marketplejsov-gajd?utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=article_widget
+https://expert.vk.com/articles/chto-takoe-kontentplan-i-kak-ego-sostavit/
+https://expert.vk.com/articles/kak-biznesu-prodavat-tovari-s-pomoschyu-kontenta/
+https://expert.vk.com/articles/kak-dobavit-tovari-i-uslugi-v-soobschestvo-vkontakte/
+https://expert.vk.com/articles/kak-oformit-soobshchestvo-vkontakte/
+https://expert.vk.com/articles/kak-prikrepit-tovar-ili-uslugu-vkontakte/
+https://expert.vk.com/articles/kak-prodavat-tovari-v-pryamom-efire-vkontakte/
+https://expert.vk.com/articles/kak-sozdat-prodayuschuyu-kartochku-v-magazine/
+https://expert.vk.com/articles/kak-zakupat-reklamu-u-blogerov-i-v-soobschestvah-na-vk-adblogger-5-prostih-shagov/
+https://expert.vk.com/articles/nachalo-raboti-s-magazinom-vkontakte/
+https://expert.vk.com/courses/znakomstvo-s-platformoi-vk-adblogger/
+https://login.vk.com
+https://m.vk.com/@business-kak-prodvigat-tovary-v-soobschestve-vkontakte
+https://st1-85.vk.ru/css/al/article.2e9408df.css
+https://st1-85.vk.ru/css/al/base.04474267.css
+https://st1-85.vk.ru/css/al/common.20843346.css
+https://st1-85.vk.ru/css/al/fonts_utf.0dce0054.css
+https://st1-85.vk.ru/css/al/reports.8287bf4b.css
+https://st1-85.vk.ru/css/al/search.7671f837.css
+https://st1-85.vk.ru/css/al/vk_sans_display.52fe1328.css
+https://st1-85.vk.ru/css/al/vk_sans_display_faux.a22ab8ec.css
+https://st1-85.vk.ru/css/al/vkui.fc1bb3fb.css
+https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://st1-85.vk.ru/dist/core_spa/core_spa_vk.67be6e2c.css
+https://st1-85.vk.ru/dist/web/article_layer.aed73bfd.css
+https://st1-85.vk.ru/dist/web/chunks/audioplayer-lib.6e3d1a24.css
+https://st1-85.vk.ru/dist/web/chunks/vkcom-kit.bff84645.css
+https://st1-85.vk.ru/dist/web/common_web.9b650363.css
+https://st1-85.vk.ru/dist/web/search_top_anonymous.c1f05fcd.css
+https://st1-85.vk.ru/dist/web/site_layout.9e9328c7.css
+https://vk.com/@business-edinyi-magazin-vkontakte-chto-izmenitsya-dlya-prodavcov
+https://vk.com/clips-194351072?z=clip-194351072_456240477&amp;utm_source=education&amp;utm_medium=platform&amp;utm_campaign=articles&amp;utm_content=kak-biznesu-ispolzovat-vk-klipi&amp;utm_term=othervk
+https://vk.com/groups?tab=admin&amp;utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=edu_kak-prodvigat-tovari-v-soobschestve-vkontakte
+https://web.api.vk.com

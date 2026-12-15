@@ -1,0 +1,160 @@
+URL: https://vk.com/market-235674809
+КОД: 200
+ЗАГОЛОВКИ:
+Server: kittenx
+Date: Tue, 15 Dec 2026 06:01:29 GMT
+Content-Type: text/html; charset=windows-1251
+Content-Length: 1118611
+Connection: close
+X-Powered-By: KPHP/7.4.127998
+X-Runtime-Kind: kphp
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.com; secure; HttpOnly
+Set-Cookie: remixlang=0; expires=Mon, 13 Dec 2027 14:37:36 GMT; path=/; domain=.vk.com
+Set-Cookie: remixstlid=9082044724345468588_PTUpmECRTa2OWwanc1zgGGk2GhfHRQkG3MPMHkZ28zz; expires=Wed, 15 Dec 2027 06:01:28 GMT; path=/; domain=.vk.com; secure
+Set-Cookie: remixlgck=47a247211879cd0c7d; expires=Tue, 21 Dec 2027 18:01:54 GMT; path=/; domain=.vk.com; secure; HttpOnly
+Cache-control: no-store
+Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
+X-XSS-Protection: 1; report=/xss_reports
+X-Frame-Options: deny
+Strict-Transport-Security: max-age=15768000
+NEL: {"report_to":"default","max_age":86400,"include_subdomains":true,"failure_fraction":1.0}
+Report-To: {"group":"default","max_age":86400,"endpoints":[{"url":"https://akashi.vk-portal.net/api/v1/nel"}],"include_subdomains":true}
+X-Frontend: front848311
+Access-Control-Expose-Headers: X-Frontend
+X-Trace-Id: ljjtCdPKadz8K8NAnNxhl86bzCLNXg
+Server-Timing: tid;desc="ljjtCdPKadz8K8NAnNxhl86bzCLNXg",front;dur=491.108
+
+ВКонтакте | ВКонтакте 
+ ‌ 
+ ‌ 
+ ‌ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌ 
+ ‌
+
+ССЫЛКИ:
+/feed
+/images/icons/favicons/fav_logo.ico?8
+/images/icons/pwa/apple/default.png?15
+/js/lib/px.js?ch=1
+/js/lib/px.js?ch=2
+https://login.vk.com
+https://st1-85.vk.ru/css/al/base.04474267.css
+https://st1-85.vk.ru/css/al/common.20843346.css
+https://st1-85.vk.ru/css/al/fonts_cnt.08a47511.css
+https://st1-85.vk.ru/css/al/fonts_utf.0dce0054.css
+https://st1-85.vk.ru/css/al/search.7671f837.css
+https://st1-85.vk.ru/css/al/ui_common.a7304961.css
+https://st1-85.vk.ru/css/al/vk_sans_display.52fe1328.css
+https://st1-85.vk.ru/css/al/vk_sans_display_faux.a22ab8ec.css
+https://st1-85.vk.ru/css/al/vkui.fc1bb3fb.css
+https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://st1-85.vk.ru/dist/projects/vk-web/entrypoints/core_spa.e7649da1.css
+https://st1-85.vk.ru/dist/projects/vk-web/entrypoints/vkui-css-76eaccde1442.3b953756.css
+https://st1-85.vk.ru/dist/web/chunks/030613d4.8b1eb1aa.js
+https://st1-85.vk.ru/dist/web/chunks/1318839e.51a79ebf.js
+https://st1-85.vk.ru/dist/web/chunks/3956c922.34cd786d.js
+https://st1-85.vk.ru/dist/web/chunks/4201fa02.bda48439.js
+https://st1-85.vk.ru/dist/web/chunks/5f243773.25bab295.js
+https://st1-85.vk.ru/dist/web/chunks/6d47a2e0.3a318bde.js
+https://st1-85.vk.ru/dist/web/chunks/7dfdab8d.489cfb4b.js
+https://st1-85.vk.ru/dist/web/chunks/a0ed3de9.958953dd.js
+https://st1-85.vk.ru/dist/web/chunks/architecture-mobx.f1ed39c5.js
+https://st1-85.vk.ru/dist/web/chunks/b88c3f0e.4e90ae62.js
+https://st1-85.vk.ru/dist/web/chunks/c70fc240.2ded3e1a.js
+https://st1-85.vk.ru/dist/web/chunks/common.9916b7d1.js
+https://st1-85.vk.ru/dist/web/chunks/common.evergreen.cfda7114.js
+https://st1-85.vk.ru/dist/web/chunks/react.a0edd979.js
+https://st1-85.vk.ru/dist/web/chunks/state-management.19807bc1.js
+https://st1-85.vk.ru/dist/web/chunks/vkcom-kit.7234b4ec.js
+https://st1-85.vk.ru/dist/web/chunks/vkcom-kit.bff84645.css
+https://st1-85.vk.ru/dist/web/chunks/vkui.40f960d8.js
+https://st1-85.vk.ru/dist/web/common_web.88536d46.js
+https://st1-85.vk.ru/dist/web/common_web.9b650363.css
+https://st1-85.vk.ru/dist/web/likes.436ca506.js
+https://st1-85.vk.ru/dist/web/search_top_anonymous.3e61524f.js
+https://st1-85.vk.ru/dist/web/search_top_anonymous.c1f05fcd.css
+https://st1-85.vk.ru/dist/web/site_layout.3457bf4c.js
+https://st1-85.vk.ru/dist/web/site_layout.9e9328c7.css
+https://st1-85.vk.ru/dist/web/ui_common.8e537d91.js
+https://st1-85.vk.ru/dist/web/unauthorized.460c20df.js
+https://st1-85.vk.ru/dist/webl/css_types.0ce119cf.js
+https://st1-85.vk.ru/dist/webl/grip.49c5a7d2.js
+https://st1-85.vk.ru/dist/webl/language.b4b07dc1.js
+https://st1-85.vk.ru/dist/webl/page_layout.20356c25.js
+https://st1-85.vk.ru/dist/webl/performance_observers.5a81f128.js
+https://st1-85.vk.ru/dist/webl/vk_sans_observer.ee602303.js
+https://web.api.vk.com

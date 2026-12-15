@@ -1,161 +1,102 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://m.vk.ru/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Tue, 15 Dec 2026 05:53:22 GMT
+Server: kittenx
+Date: Tue, 15 Dec 2026 06:01:11 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 83140
+Content-Length: 618457
 Connection: close
-Set-Cookie: stel_ssid=85c254b2560d4b942e_7233358980372787822; expires=Wed, 16 Dec 2026 05:53:22 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+Cache-Control: no-store
+Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
+Document-Policy: include-js-call-stacks-in-crash-reports
+Link: <https://api.vk.ru/>; rel=dns-prefetch
+Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
+Link: <https://r3.mail.ru/>; rel=dns-prefetch
+Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
+Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
+Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
+Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
+Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
+Set-Cookie: remixstid=1480279753_YzksaoZTztjQweeeL2ZPVlbpUZ9FPJYbESUmH7X4oDw; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:11 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9116666146463404134_V4FVgMP7Vg4AoX1kmsNtKlSx4p1Oe3YhZHQj1ZkKCzc; Path=/; Domain=vk.ru; Expires=Wed, 15 Dec 2027 06:01:11 GMT; Secure; SameSite=None
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixlang=0; expires=Thu, 16 Dec 2027 17:48:40 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixff=0; expires=Fri, 25 Dec 2026 06:01:11 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Sun, 12 Dec 2027 14:39:55 GMT; path=/; domain=.vk.ru; secure
+X-Frame-Options: sameorigin
+X-Frontend-Release: 261091
+X-Powered-By: KPHP/7.4.127998
+X-Runtime-Kind: kphp
+X-Xss-Protection: 1; report=/xss_reports
+Strict-Transport-Security: max-age=15768000
+X-Frontend: front918400
+Access-Control-Expose-Headers: X-Frontend
+X-Trace-Id: WNwi-wpzVU55CGwwOpLOqc5UOsI5cw
+Server-Timing: tid;desc="WNwi-wpzVU55CGwwOpLOqc5UOsI5cw",front;dur=415.946
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 73 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- Под дерево: «орех тёмный» 3-9 
-Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
-• 120×12×3000 мм — от пола до потолка, без стыков
-• ударопрочная и влагостойкая
-• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
-На фото — 3D-визуализация.
- 6 views 09:00 
- 3-9 — фото, 3D, цена 
- Примерить на свою стену Все декоры 
- Наш декор — стеновые панели и молдинги 
- 6 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Плинтус A703 — с каналом для кабеля 
-Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
-• 80×15×2000 мм
-• белый, под покраску в цвет стены
-• ударопрочный и влагостойкий
-На фото — 3D-визуализация.
- 6 views 09:00 
- A703 — фото, 3D, цена 
- Все плинтусы Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Чем клеить плинтус из дюрополимера 
-Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
-В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
-На фото — 3D-визуализация.
- 6 views 09:00 
- Читать статью 
- Все плинтусы 
- Наш декор — стеновые панели и молдинги 
- 6 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Светлое дерево 3-15 
-Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
-• 120×12×3000 мм
-• рейки под дерево на чёрной основе — красить не нужно
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 7 views 09:00 
- 3-15 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Монтаж стеновых панелей своими руками 
-Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
-В статье: с чего начать, как резать панели и что делать с углами.
-На фото — 3D-визуализация.
- 6 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 5 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Молдинги на стене 
-Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
-В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
- 5 views 09:00 
- Читать статью 
- Все молдинги 
- Наш декор — стеновые панели и молдинги 
- 2 views 16:00 
- Наш декор — стеновые панели и молдинги 
- Как отрезать угол потолочного плинтуса 
-Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
- 3 views 16:00 
- Читать статью 
- Потолочные плинтусы 
- Наш декор — стеновые панели и молдинги 
- Дюрополимер — что это 
-Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
-В статье — что это за материал на самом деле и чего от него ждать.
-На фото — 3D-визуализация.
- 3 views 17:00 
- Читать статью
+Магазин ВКонтакте: рекомендации для продавцов | ВКонтакте 
+ ВКонтакте для бизнеса 
+ Магазин ВКонтакте: рекомендации для продавцов 
+ ВКонтакте для бизнеса · 19 сен 2025
+ В серии мини-роликов делимся рекомендациями по продвижению Магазина ВКонтакте, которые помогут подобрать маркетинговые инструменты и стимулировать продажи с учётом ниши и сезонности ваших товаров или услуг.
+ Эксперты расскажут :
+ как выстраивать работу Магазина ВКонтакте в зависимости от сферы бизнеса;
+ как сформировать основной ассортимент и продавать сопутствующие товары;
+ как увеличить средний чек, используя маркетинговые инструменты;
+ как подготовить Магазин ВКонтакте к сезону высокого спроса и стимулировать сбыт в несезон;
+ как стимулировать позитивные отзывы и отрабатывать негативные;
+ что такое VK Маркет: как найти объявления, разместить товары и провести оплату.
+ Для кого : ролики будут полезны предпринимателям, SMM-менеджерам и всем, кто хочет развивать и продвигать Магазин ВКонтакте.
+ Продолжительность : 15 видео, 45 минут
+ Эксперты :
+ — Александра Черкас — эксперт в маркетинге, продвижении крупных бизнесов и сегмента СМБ, спикер ключевых отраслевых конференций
+ — Анастасия Москвитина — руководитель группы контента, VK
+ Как продавать товары для активного отдыха и туризма 
+ Перейти в Магазин→ 
+ Как Магазину ВКонтакте работать с отзывами клиентов 
+ Перейти в Магазин→ 
+ Как продавать летом: идеи для вашего Магазина ВКонтакте 
+ Перейти в Магазин→ 
+ Советы для продавцов хендмейда 
+ Перейти в Магазин→ 
+ Как работать с ассортиментом, чтобы увеличить продажи 
+ Перейти в Магазин→ 
+ 7 советов, как продавать товары для школьников 
+ Перейти в Магазин→ 
+ Как создать новогоднюю атмосферу в Магазине ВКонтакте 
+ Перейти в Магазин→ 
+ Как подготовиться к новогодним продажам 
+ Перейти в Магазин→ 
+ Как продвигать свой магазин в праздничный сезон 
+ Перейти в Магазин→ 
+ Как использовать трансляции ВКонтакте для повышения эффективности продаж 
+ Перейти в Магазин→ 
+ Как Магазину ВКонтакте увеличить средний чек 
+ Перейти в Магазин→ 
+ Как работать с VK Маркетом 
+ Перейти в Магазин→ 
+ Как продавцу продвигать свой бренд одежды ВКонтакте 
+ Перейти в Магазин→ 
+ Как бизнесу подготовить рекламу к высокому сезону 
+ Перейти в Магазин→ 
+ Как добавить товары из OZON в сообщество ВКонтакте 
+ Перейти в Магазин→ 
+ Используйте все возможности Магазина ВКонтакте 
+ Теперь вы знаете всё необходимое, осталась только практика .
+ 316 просмотров · 6 поделились
+ 316 просмотров
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=85c254b2560d4b942e_7233358980372787822
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=100
-/s/nashdekorspb?before=80
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/moldingi/
-https://nashdekor.ru/catalog/paneli-pod-derevo/
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/p/3-15/
-https://nashdekor.ru/p/3-9/
-https://nashdekor.ru/p/a703/
-https://nashdekor.ru/stati/duropolimer-chto-eto/
-https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
-https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/80
-https://t.me/nashdekorspb/81
-https://t.me/nashdekorspb/81?single
-https://t.me/nashdekorspb/82?single
-https://t.me/nashdekorspb/83?single
-https://t.me/nashdekorspb/84
-https://t.me/nashdekorspb/85
-https://t.me/nashdekorspb/86
-https://t.me/nashdekorspb/86?single
-https://t.me/nashdekorspb/87?single
-https://t.me/nashdekorspb/88?single
-https://t.me/nashdekorspb/89
-https://t.me/nashdekorspb/90
-https://t.me/nashdekorspb/91
-https://t.me/nashdekorspb/91?single
-https://t.me/nashdekorspb/92?single
-https://t.me/nashdekorspb/93?single
-https://t.me/nashdekorspb/94
-https://t.me/nashdekorspb/95
-https://t.me/nashdekorspb/95?single
-https://t.me/nashdekorspb/96?single
-https://t.me/nashdekorspb/97?single
-https://t.me/nashdekorspb/98
-https://t.me/nashdekorspb/99
+/@business-ozon-vkontakte
+/business
+/images/icons/favicons/fav_logo.ico?10
+/images/icons/pwa/apple/default.png?15
+/images/icons/pwa/favicon_32.png?12
+/manifest.webmanifest?ver=228
+android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
+https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://vk.ru/@business-magazin-vkontakte-rekomendacii-dlya-prodavcov
+https://vk.ru/groups?tab=admin&amp;utm_source=vk&amp;utm_medium=smm_vkdb&amp;utm_campaign=edu_magazin-vkontakte-rekomendatsii-dlya-prodavtsov
