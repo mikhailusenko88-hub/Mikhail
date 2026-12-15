@@ -1,0 +1,66 @@
+{
+ "build": "66",
+ "lang": "ja",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "ja",
+ "src": {
+  "engine": "kokoro",
+  "lang": "j",
+  "voice": "jf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2215,
+ "gain_voice": 0.5772,
+ "lufs": -15.3,
+ "dur": 574.4,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 2.4,
+ "syl_ru": 5.8,
+ "syl": 3.5,
+ "len_ratio": 1.18,
+ "fast": [],
+ "rows": [
+  {
+   "i": 164,
+   "name": "Барсик",
+   "t": 461.321,
+   "ru": "Подушка на диване?",
+   "text": "クッションは？",
+   "lid": 0.794,
+   "words": 100.0,
+   "src": "kokoro:jf_alpha",
+   "mos": 3.79,
+   "heard": "クッションは",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": -2.4,
+   "speed": 0.9,
+   "tempo": 1.12,
+   "over": 0.0,
+   "sec": 1.41,
+   "window": 1.42,
+   "ru_sec": 1.2,
+   "syl_ru": 5.8,
+   "syl": 3.5
+  }
+ ],
+ "mos_avg": 3.79,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 0.79,
+ "lid_by_hero": {
+  "Барсик": 0.79
+ },
+ "natref": [
+  "Пик",
+  "Рон"
+ ],
+ "words_avg": 100.0
+}
