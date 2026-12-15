@@ -125,3 +125,4 @@
 | 2026-12-14 | 3 | chat №32 | uz_kuyov_shanba | https://youtube.com/shorts/nidNCBMKq4w | public |
 | 2026-12-15 | 4 | chat №33 | uz_oyi_chuchvara | https://youtube.com/shorts/PxDskbnOFB8 | public |
 | 2026-12-15 | 1 | chat №34 | uz_xotin_ozdim | https://youtube.com/shorts/H1jCESvmN6Q | public |
+| 2026-12-15 | 2 | chat №35 | uz_oyi_rasm | https://youtube.com/shorts/tdeggsjMqzU | public |

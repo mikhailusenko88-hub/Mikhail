@@ -2271,6 +2271,16 @@
    "link": "https://youtube.com/shorts/H1jCESvmN6Q",
    "title": "«2 kilo ozdim!» 😆 · Xotinim bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 2,
+   "league": "chat",
+   "no": 35,
+   "final": false,
+   "link": "https://youtube.com/shorts/tdeggsjMqzU",
+   "title": "Oyijon: «Rasmini yuboraymi?» 😆 Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2584,7 +2594,11 @@
   "UgwnBt4IsD2ZGtdMpF54AaABAg",
   "Ugyypw3rWJsO4c0hCAF4AaABAg",
   "UgwvgE-hEWW8r3lQn9p4AaABAg",
-  "Ugy7xbMuXSZbOuKQouJ4AaABAg"
+  "Ugy7xbMuXSZbOuKQouJ4AaABAg",
+  "Ugw3fuNhPYj2zrX1-LZ4AaABAg",
+  "Ugw08ne3ty0oEuu7HkJ4AaABAg",
+  "UgwhCBL0kWwd0BUf76Z4AaABAg",
+  "Ugwq1EiAabLVh9K5d6l4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3300,7 +3314,8 @@
   "uz_dada_internet",
   "uz_kuyov_shanba",
   "uz_oyi_chuchvara",
-  "uz_xotin_ozdim"
+  "uz_xotin_ozdim",
+  "uz_oyi_rasm"
  ],
  "long_done": [
   "toy_1"
