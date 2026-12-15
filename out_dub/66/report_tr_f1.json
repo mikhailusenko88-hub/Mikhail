@@ -1,0 +1,124 @@
+{
+ "build": "66",
+ "lang": "tr",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "tr",
+ "src": {
+  "engine": "canora",
+  "voice": "elif"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2215,
+ "gain_voice": 0.5772,
+ "lufs": -15.3,
+ "dur": 574.4,
+ "lines": 3,
+ "done": 3,
+ "clear_avg": 66.7,
+ "low": [
+  26
+ ],
+ "stretched": [
+  29,
+  42
+ ],
+ "over": [],
+ "minutes": 8.7,
+ "syl_ru": 1.6,
+ "syl": 2.9,
+ "len_ratio": 1.43,
+ "fast": [
+  26,
+  29,
+  42
+ ],
+ "rows": [
+  {
+   "i": 26,
+   "name": "Барсик",
+   "t": 71.713,
+   "ru": "Ау…",
+   "text": "…hey…",
+   "lid": 0.0,
+   "src": "canora:elif",
+   "heard": "Kayıt.",
+   "clear": 0.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.04,
+   "over": 0.0,
+   "sec": 0.73,
+   "window": 0.73,
+   "ru_sec": 0.51,
+   "syl_ru": 2.0,
+   "syl": 1.4
+  },
+  {
+   "i": 29,
+   "name": "Рон",
+   "t": 80.356,
+   "ru": "Бур-р-р…",
+   "text": "Ay, karnım!",
+   "takes": [
+    3.31,
+    4.17
+   ],
+   "lid": 0.934,
+   "src": "canora:elif",
+   "mos": 4.17,
+   "heard": "Ay karnım",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.39,
+   "over": 0.06,
+   "sec": 1.02,
+   "window": 0.95,
+   "ru_sec": 0.73,
+   "syl_ru": 1.4,
+   "syl": 2.9
+  },
+  {
+   "i": 42,
+   "name": "Пик",
+   "t": 101.554,
+   "ru": "Т-с-с…",
+   "text": "Sessiz ol!",
+   "lid": 0.0,
+   "src": "canora:elif",
+   "mos": 3.33,
+   "heard": "Sessiz ol.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.41,
+   "over": 0.08,
+   "sec": 0.93,
+   "window": 0.85,
+   "ru_sec": 0.64,
+   "syl_ru": 1.6,
+   "syl": 3.2
+  }
+ ],
+ "mos_avg": 3.75,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 0.31,
+ "lid_by_hero": {
+  "Барсик": 0.0,
+  "Пик": 0.0,
+  "Рон": 0.93
+ },
+ "natref": [
+  "Барсик",
+  "Пик",
+  "Рон",
+  "Топа",
+  "Филя"
+ ]
+}
