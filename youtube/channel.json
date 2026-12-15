@@ -1,20 +1,68 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "233",
- "videos": "104",
+ "subs": "244",
+ "videos": "107",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 77
+   "n": 78
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 88
+   "n": 89
   }
  ],
  "last": [
+  {
+   "id": "xsiUVOgvFlM",
+   "title": "🌙 НОЧЬ В ПЯТЬ ЧАСОВ?! Почему зимой так рано темнеет | Кот Барсик | Новая серия 55",
+   "published": "2026-12-15T06:30:00Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M12S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "ac83Nw1GKc8",
+   "title": "👅 ЯЗЫК ПРИЛИП К ЛОПАТКЕ?! Почему язык прилипает к железу | Кот Барсик | Новая серия 61",
+   "published": "2026-12-15T00:00:12Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M31S",
+   "views": 44,
+   "likes": 0
+  },
+  {
+   "id": "xJnNnbfX0FU",
+   "title": "Щёчки-помидорки?! Почему на морозе краснеют щёки 🐱 Кот Барсик | 54 серия #shorts",
+   "published": "2026-12-14T13:30:10Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT33S",
+   "views": 7,
+   "likes": 0
+  },
+  {
+   "id": "qIfrPgWztmU",
+   "title": "🐶 НОС МОКРЫЙ?! Почему у собак нос мокрый | Кот Барсик | Новая серия 68",
+   "published": "2026-12-14T11:24:05Z",
+   "privacy": "private",
+   "publishAt": "2026-12-21T00:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M52S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "P7fifIm58o4",
    "title": "🌙 ЛУНА ИДЁТ ЗА МНОЙ?! Почему луна за нами ходит | Кот Барсик | Новая серия 67",
@@ -48,8 +96,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M23S",
-   "views": 0,
-   "likes": 0
+   "views": 1358,
+   "likes": 3
   },
   {
    "id": "Nd9AjzAyMTg",
@@ -88,18 +136,6 @@
    "likes": 0
   },
   {
-   "id": "ac83Nw1GKc8",
-   "title": "👅 ЯЗЫК ПРИЛИП К ЛОПАТКЕ?! Почему язык прилипает к железу | Кот Барсик | Новая серия 61",
-   "published": "2026-12-13T22:12:24Z",
-   "privacy": "private",
-   "publishAt": "2026-12-15T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M31S",
-   "views": 0,
-   "likes": 0
-  },
-  {
    "id": "kOTbOdRH-Dc",
    "title": "🐟 КАК РЫБКИ ЗИМУЮТ ПОДО ЛЬДОМ?! Секрет ледяной крышки | Кот Барсик | Новая серия 53",
    "published": "2026-12-13T17:35:28Z",
@@ -108,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M14S",
-   "views": 0,
+   "views": 1,
    "likes": 0
   },
   {
@@ -120,20 +156,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 32,
-   "likes": 0
-  },
-  {
-   "id": "wfAhjUjqnUY",
-   "title": "Почему птички зимой круглые?! 🐱 Кот Барсик | 60 серия #shorts",
-   "published": "2026-12-12T13:20:41Z",
-   "privacy": "private",
-   "publishAt": "2026-12-20T13:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT31S",
-   "views": 0,
-   "likes": 0
+   "views": 71,
+   "likes": 3
   },
   {
    "id": "m3Cf--Xpxmo",
@@ -168,20 +192,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M23S",
-   "views": 1984,
+   "views": 2025,
    "likes": 6
-  },
-  {
-   "id": "Vo5KcrRdx1c",
-   "title": "Почему сосульки растут вниз?! 🐱 Кот Барсик | 59 серия #shorts",
-   "published": "2026-12-11T15:46:58Z",
-   "privacy": "private",
-   "publishAt": "2026-12-19T13:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT31S",
-   "views": 0,
-   "likes": 0
   },
   {
    "id": "PXpwKMEj8y0",
@@ -204,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 90,
+   "views": 122,
    "likes": 2
   },
   {
@@ -216,20 +228,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT26S",
-   "views": 136,
+   "views": 183,
    "likes": 2
-  },
-  {
-   "id": "tYpJwRXgv1c",
-   "title": "Почему снежинки падают медленно?! 🐱 Кот Барсик | 58 серия #shorts",
-   "published": "2026-12-11T07:44:27Z",
-   "privacy": "private",
-   "publishAt": "2026-12-18T13:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT35S",
-   "views": 0,
-   "likes": 0
   },
   {
    "id": "UtBM8B7eitk",
@@ -252,7 +252,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M4S",
-   "views": 2118,
+   "views": 2121,
    "likes": 5
   }
  ]
