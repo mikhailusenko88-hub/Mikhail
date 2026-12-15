@@ -1,0 +1,72 @@
+{
+ "build": "66",
+ "lang": "hi",
+ "tag": "_f1",
+ "lenk": 1.25,
+ "tkey": "hi",
+ "src": {
+  "engine": "kokoro",
+  "lang": "h",
+  "voice": "hf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2215,
+ "gain_voice": 0.5772,
+ "lufs": -15.3,
+ "dur": 574.4,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 3.5,
+ "syl_ru": 2.0,
+ "syl": 2.7,
+ "len_ratio": 1.47,
+ "fast": [],
+ "rows": [
+  {
+   "i": 26,
+   "name": "Барсик",
+   "t": 71.713,
+   "ru": "Ау…",
+   "text": "…हैलो…",
+   "takes": [
+    3.25,
+    2.56
+   ],
+   "lid": 0.0,
+   "words": 100.0,
+   "src": "kokoro:hf_beta",
+   "mos": 3.25,
+   "heard": "हेलो",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.1,
+   "over": 0.02,
+   "sec": 0.75,
+   "window": 0.73,
+   "ru_sec": 0.51,
+   "syl_ru": 2.0,
+   "syl": 2.7
+  }
+ ],
+ "mos_avg": 3.25,
+ "takes": 2,
+ "qrise": 3.0,
+ "q_rise": [],
+ "lid_avg": 0.0,
+ "lid_by_hero": {
+  "Барсик": 0.0
+ },
+ "natref": [
+  "Барсик",
+  "Пик",
+  "Рон",
+  "Топа"
+ ],
+ "words_avg": 100.0
+}
