@@ -23,7 +23,8 @@
   "en_mom_calls",
   "en_cat_sitter",
   "en_grandma_caps",
-  "en_dad_netflix"
+  "en_dad_netflix",
+  "en_new_number"
  ],
  "history": [
   {
@@ -193,6 +194,13 @@
    "key": "en_dad_netflix",
    "link": "https://youtube.com/shorts/H600sg5pWKI",
    "at": "2026-12-15 04:25"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 2,
+   "key": "en_new_number",
+   "link": "https://youtube.com/shorts/HjxSxFqNgQk",
+   "at": "2026-12-15 13:51"
   }
  ]
 }
