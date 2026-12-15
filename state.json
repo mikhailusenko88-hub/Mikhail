@@ -2281,6 +2281,16 @@
    "link": "https://youtube.com/shorts/tdeggsjMqzU",
    "title": "Oyijon: «Rasmini yuboraymi?» 😆 Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 3,
+   "league": "chat",
+   "no": 36,
+   "final": false,
+   "link": "https://youtube.com/shorts/W024efDd4GY",
+   "title": "Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2598,7 +2608,11 @@
   "Ugw3fuNhPYj2zrX1-LZ4AaABAg",
   "Ugw08ne3ty0oEuu7HkJ4AaABAg",
   "UgwhCBL0kWwd0BUf76Z4AaABAg",
-  "Ugwq1EiAabLVh9K5d6l4AaABAg"
+  "Ugwq1EiAabLVh9K5d6l4AaABAg",
+  "UgwIo05z04FtL4elTkp4AaABAg",
+  "UgxhR7ErNLprR6cwj-x4AaABAg",
+  "UgzY6T-KutP0_T23zoV4AaABAg",
+  "Ugy_mR0wse7NJlePDYl4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3315,7 +3329,8 @@
   "uz_kuyov_shanba",
   "uz_oyi_chuchvara",
   "uz_xotin_ozdim",
-  "uz_oyi_rasm"
+  "uz_oyi_rasm",
+  "uz_oyi_wifi"
  ],
  "long_done": [
   "toy_1"

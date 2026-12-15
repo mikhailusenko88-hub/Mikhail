@@ -126,3 +126,4 @@
 | 2026-12-15 | 4 | chat №33 | uz_oyi_chuchvara | https://youtube.com/shorts/PxDskbnOFB8 | public |
 | 2026-12-15 | 1 | chat №34 | uz_xotin_ozdim | https://youtube.com/shorts/H1jCESvmN6Q | public |
 | 2026-12-15 | 2 | chat №35 | uz_oyi_rasm | https://youtube.com/shorts/tdeggsjMqzU | public |
+| 2026-12-15 | 3 | chat №36 | uz_oyi_wifi | https://youtube.com/shorts/W024efDd4GY | public |

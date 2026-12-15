@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-15 слот 2: переписка №35 uz_oyi_rasm https://youtube.com/shorts/tdeggsjMqzU, за 52 с
+ВЫЛОЖЕНО 2026-12-15 слот 3: переписка №36 uz_oyi_wifi https://youtube.com/shorts/W024efDd4GY, за 64 с
 
 {
- "title": "Oyijon: «Rasmini yuboraymi?» 😆 Переписка с мамой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, Nodira opaning qizi bor. Juda odobli\n— Oyi, men hozir uylanmayman\n— Rasmini yuboraymi?\n— Yoʻq\n— 📷\n— Oyi! 👀\n— Yaxshi qiz-a? Shanba kuni mehmonga keladi 🙂\n\nПереписка (перевод):\n— Сардор, у тёти Нодиры есть дочка. Очень воспитанная\n— Мам, я пока не женюсь\n— Прислать фото?\n— Нет\n— 📷\n— Мам! 👀\n— Хорошая девушка, да? В субботу придёт в гости 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Bolam, Wi-Fi parolini ayt\n— Routerning ostida yozilgan, oyi\n— Routerni topolmayapman\n— Oq quti, chiroqlari yonib turadi\n— Muzlatgichning ostida hech narsa yozilmagan 🤔\n\nПереписка (перевод):\n— Сынок, скажи пароль от Wi‑Fi\n— Он написан снизу на роутере, мам\n— Не могу найти роутер\n— Белая коробка, на ней горят лампочки\n— Под холодильником ничего не написано 🤔\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:45 режим publish, событие workflow_dispatch
-16:35:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:19 комментарии: роликов просмотрено: 16, комментариев: 118
-16:36:19 комментариев новых: 4, просьб: 0
-16:36:22   переписка uz_oyi_rasm: 7 сообщений, ролик 17.0 с
-16:36:35 переписка uz_oyi_rasm отрендерена за 16 с
-16:36:35 переписка №35: uz_oyi_rasm (chat/uz_oyi_rasm.mp4, 2.3 МБ)
-16:36:37 YouTube: https://youtube.com/shorts/tdeggsjMqzU
-16:36:37 в плейлисте
-16:36:37 статус: public uploaded
+19:45:01 режим publish, событие workflow_dispatch
+19:45:01 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:45:42 комментарии: роликов просмотрено: 16, комментариев: 111
+19:45:42 комментариев новых: 4, просьб: 0
+19:45:45   переписка uz_oyi_wifi: 5 сообщений, ролик 15.4 с
+19:46:02 переписка uz_oyi_wifi отрендерена за 20 с
+19:46:02 переписка №36: uz_oyi_wifi (chat/uz_oyi_wifi.mp4, 2.8 МБ)
+19:46:04 YouTube: https://youtube.com/shorts/W024efDd4GY
+19:46:05 в плейлисте
+19:46:05 статус: public uploaded
