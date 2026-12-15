@@ -1157,6 +1157,39 @@ if SNOW or SANTA:                                # украшения без ф�
         for f_, a_ in ((1, 0), (lf + 1, 0), (lf + 6, 22), (lf + 11, -12), (lf + 16, 4), (lf + 20, 0)):
             tail.rotation_euler = (0, math.radians(a_), 0)
             tail.keyframe_insert("rotation_euler", frame=f_)
+    def face_feats(style, EX, zE, m_white, m_ck, m_lip, nose=False, mouthz=0.03):
+        """Лицо героя: cartoon — глаза с белком и бликом, щёчки, улыбка; coal — маленькие глянцевые глазки (как у Санты) и носик;
+        closed — закрытые глазки-дуги и лёгкий румянец; none — без лица."""
+        if style == "none":
+            return
+        if style == "coal":
+            for sx in (-1, 1):
+                ball((sx * EX, YF - 0.012, zE), float(A.get("coalr", "0.015")), m_coal, 24)
+                ball((sx * EX - 0.005, YF - 0.025, zE + 0.006), 0.0035, m_white, 12)
+            if nose:
+                ball((0, YF - 0.014, zE - 0.03), 0.013, m_ck, 20)
+            return
+        if style == "closed":
+            m_lash = pmat("lash", **{"Base Color": (0.10, 0.05, 0.035, 1), "Roughness": 0.4})
+            for sx in (-1, 1):
+                for q in range(6):
+                    a_ = math.radians(200 + 140 * q / 5)
+                    ball((sx * EX + 0.019 * math.cos(a_), YF - 0.006, zE + 0.008 + 0.012 * math.sin(a_)), 0.0036, m_lash, 12)
+                ck = ball((sx * (EX + 0.022), YF - 0.004, zE - 0.03), 1.0, m_ck, 20)
+                ck.scale = (0.014, 0.004, 0.008)
+            return
+        for sx in (-1, 1):                       # cartoon
+            ball((sx * EX, YF - 0.022, zE), 0.022, m_white)
+            ball((sx * (EX - 0.004), YF - 0.04, zE - 0.002), 0.012, m_coal, 24)
+            ball((sx * (EX - 0.009), YF - 0.05, zE + 0.005), 0.0038, m_white, 12)
+            ck = ball((sx * (EX + 0.035), YF - 0.006, zE - 0.04), 1.0, m_ck, 20)
+            ck.scale = (0.016, 0.006, 0.010)
+        if nose:
+            ball((0, YF - 0.016, zE - 0.03), 0.014, m_ck, 20)
+        zm = zE - mouthz
+        for q in range(5):
+            a_ = math.radians(220 + 100 * q / 4)
+            ball((0.03 * math.cos(a_), YF - 0.008, zm + 0.03 * math.sin(a_) + 0.03), 0.0055, m_lip, 16)
     if SANTA and FACE == "elf":                  # эльф: глаза, щёчки, улыбка, острые уши, опушка колпака, ремень, башмаки; на макушке бубенчик — на «hey!» звенит (качается и вспыхивает), уши дёргаются
         m_white = pmat("eyew", **{"Base Color": (0.96, 0.95, 0.93, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Coat Roughness": 0.08})
         m_ck = pmat("cheek", **{"Base Color": (0.95, 0.30, 0.42, 1), "Roughness": 0.5})
@@ -1170,23 +1203,14 @@ if SNOW or SANTA:                                # украшения без ф�
         HR = int(A.get("headrow", "4"))
         zE = (ROWZ[HR] + ROWZ[HR + 1]) / 2 + float(A.get("eyez", "0.012"))
         EX = float(A.get("eyex", "0.058"))
-        for sx in (-1, 1):
-            ball((sx * EX, YF - 0.022, zE), 0.023, m_white)
-            ball((sx * (EX - 0.004), YF - 0.042, zE - 0.002), 0.0125, m_coal, 24)
-            ball((sx * (EX - 0.009), YF - 0.053, zE + 0.005), 0.004, m_white, 12)
-            ck = ball((sx * (EX + 0.05), YF - 0.006, zE - 0.042), 1.0, m_ck, 20)
-            ck.scale = (0.017, 0.006, 0.011)
-        ball((0, YF - 0.016, zE - 0.03), 0.014, m_ck, 20)           # носик
-        for q in range(7):                       # улыбка
-            a_ = math.radians(215 + 110 * q / 6)
-            ball((0.05 * math.cos(a_), YF - 0.008, zE - 0.03 + 0.05 * math.sin(a_)), 0.0065, m_lip, 16)
+        face_feats(A.get("fstyle", "cartoon"), EX, zE, m_white, m_ck, m_lip, nose=True)
         ears = []
         for sx in (-1, 1):                       # острые уши — перед плоскостью шаров, ось у основания
             pv = bpy.data.objects.new("ear_piv", None)
             sc.collection.objects.link(pv)
             base = Vector((sx * float(A.get("earx", "0.19")), YF - 0.012, ROWZ[HR] + 0.02))
             pv.location = base
-            dvec = Vector((sx * 1.0, 0, 0.75)).normalized()
+            dvec = Vector((sx * 1.0, 0, float(A.get("earup", "0.95")))).normalized()
             EL = float(A.get("earl", "0.10"))
             bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.034, radius2=0.002, depth=EL)
             er = bpy.context.active_object
@@ -1270,19 +1294,10 @@ if SNOW or SANTA:                                # украшения без ф�
         m_ck = pmat("cheek", **{"Base Color": (0.95, 0.30, 0.42, 1), "Roughness": 0.5})
         m_lip = pmat("lip", **{"Base Color": (0.55, 0.06, 0.08, 1), "Roughness": 0.3, "Coat Weight": 0.6})
         m_wing = pmat("wing", **{"Base Color": (0.95, 0.95, 0.97, 1), "Roughness": 0.45, "Specular IOR Level": 0.3, "Sheen Weight": 0.6, "Sheen Roughness": 0.4, "Coat Weight": 0.3, "Coat Roughness": 0.1})
-        m_halo = pmat("halo", **{"Base Color": (1.0, 0.74, 0.30, 1), "Metallic": 1.0, "Roughness": 0.12, "Emission Color": (1.0, 0.80, 0.40, 1), "Emission Strength": 0.6})
+        m_halo = pmat("halo", **{"Base Color": (1.0, 0.74, 0.30, 1), "Metallic": 1.0, "Roughness": 0.12, "Emission Color": (1.0, 0.66, 0.18, 1), "Emission Strength": 0.4})
         zF = ROWZ[int(A.get("eyerow", "5"))] + float(A.get("eyez", "-0.004"))
         EX = float(A.get("eyex", "0.05"))
-        for sx in (-1, 1):
-            ball((sx * EX, YF - 0.02, zF), 0.021, m_white)
-            ball((sx * (EX - 0.003), YF - 0.038, zF - 0.002), 0.0115, m_coal, 24)
-            ball((sx * (EX - 0.008), YF - 0.048, zF + 0.005), 0.0038, m_white, 12)
-            ck = ball((sx * (EX + 0.026), YF - 0.006, zF - 0.04), 1.0, m_ck, 20)
-            ck.scale = (0.016, 0.006, 0.010)
-        zm = zF - float(A.get("mouthz", "0.062"))
-        for q in range(5):                       # улыбка
-            a_ = math.radians(220 + 100 * q / 4)
-            ball((0.03 * math.cos(a_), YF - 0.008, zm + 0.03 * math.sin(a_) + 0.03), 0.0055, m_lip, 16)
+        face_feats(A.get("fstyle", "cartoon"), EX, zF, m_white, m_ck, m_lip, nose=False, mouthz=float(A.get("mouthz", "0.062")))
         lf = SEQ_FIMP[-1]
         zW = ROWZ[int(A.get("wingrow", "3"))] + float(A.get("wingz", "0.03"))
         WS = float(A.get("wings", "1.0"))
@@ -1330,7 +1345,7 @@ if SNOW or SANTA:                                # украшения без ф�
             hp.keyframe_insert("location", frame=f_)
             hp.keyframe_insert("rotation_euler", frame=f_)
         es = m_halo.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-        for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 2, float(A.get("haloglow", "6.0"))), (lf + 10, 2.5), (lf + 20, 1.2)):
+        for f_, v_ in ((1, 0.4), (lf, 0.4), (lf + 2, float(A.get("haloglow", "3.2"))), (lf + 10, 1.6), (lf + 20, 0.8)):
             es.default_value = v_
             es.keyframe_insert("default_value", frame=f_)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
