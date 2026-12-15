@@ -1,59 +1,161 @@
-URL: https://m.vk.ru/nashdekorspb
+URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Mon, 14 Dec 2026 05:57:40 GMT
+Server: nginx/1.30.7
+Date: Tue, 15 Dec 2026 05:53:22 GMT
 Content-Type: text/html; charset=utf-8
-Transfer-Encoding: chunked
+Content-Length: 83140
 Connection: close
-Set-Cookie: remixstid=1984572954_DTizGOakBLbkU02ksGFjdXHGbnAwb2zVFlOl8I9uPqX; Path=/; Domain=vk.ru; Expires=Tue, 14 Dec 2027 05:57:39 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9116243847386964495_zuNr8QMzvQb6wEIn5XfMU1vTvKMZYfGdgNhQju8OEc8; Path=/; Domain=vk.ru; Expires=Tue, 14 Dec 2027 05:57:39 GMT; Secure; SameSite=None
-X-Frontend-Release: 260883
-Strict-Transport-Security: max-age=15768000
-X-Frontend: front849214
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: ggmgywP5dnta22KaN4o-CnEFKEYQZg
-Server-Timing: tid;desc="ggmgywP5dnta22KaN4o-CnEFKEYQZg",front;dur=86.656
+Set-Cookie: stel_ssid=85c254b2560d4b942e_7233358980372787822; expires=Wed, 16 Dec 2026 05:53:22 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ 
- ‌ ‌ ‌ 
- ‌ 
- ‌ ‌ ‌ ‌ 
- ‌ ‌ ‌ 
- ‌ 
- ‌ ‌ ‌ 
- ‌ 
- ‌ ‌ ‌ ‌ 
- ‌ ‌ ‌ 
- ‌
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 73 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ Под дерево: «орех тёмный» 3-9 
+Три рейки с декором тёмного ореха на чёрной основе. Готовая отделка — красить не нужно.
+• 120×12×3000 мм — от пола до потолка, без стыков
+• ударопрочная и влагостойкая
+• в серии на 3 рейки — ещё светлое дерево, дуб и другие декоры
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ 3-9 — фото, 3D, цена 
+ Примерить на свою стену Все декоры 
+ Наш декор — стеновые панели и молдинги 
+ 6 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус A703 — с каналом для кабеля 
+Высота 80 мм, строгая форма с фаской сверху. Сзади канал: туда убирается кабель интернета или телевизора — без коробов на стене.
+• 80×15×2000 мм
+• белый, под покраску в цвет стены
+• ударопрочный и влагостойкий
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ A703 — фото, 3D, цена 
+ Все плинтусы Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ Читать статью 
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 6 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 7 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 5 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Молдинги на стене 
+Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
+В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
+ 5 views 09:00 
+ Читать статью 
+ Все молдинги 
+ Наш декор — стеновые панели и молдинги 
+ 2 views 16:00 
+ Наш декор — стеновые панели и молдинги 
+ Как отрезать угол потолочного плинтуса 
+Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
+ 3 views 16:00 
+ Читать статью 
+ Потолочные плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ Дюрополимер — что это 
+Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
+В статье — что это за материал на самом деле и чего от него ждать.
+На фото — 3D-визуализация.
+ 3 views 17:00 
+ Читать статью
 
 ССЫЛКИ:
-/clips
-/discover_search
-/feed
-/images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/mail
-/manifest.webmanifest?ver=228
-/menu
-https://st.vk.ru/css/mobile/common.31e12b17e49aa94e.css
-https://st.vk.ru/css/mobile/legacy.7e703360774ea2aa.css
-https://st.vk.ru/css/mobile/variables.e190f0ee583db69b.css
-https://st.vk.ru/css/mobile/vkui.a906d484ce3fed3c.css
-https://st.vk.ru/dist/mobile/second_wave.d25fbdc3fcf148dd.css
-https://st.vk.ru/dist/mobile/window_proxy.26b6107c3c392ad9.css
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=85c254b2560d4b942e_7233358980372787822
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=100
+/s/nashdekorspb?before=80
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/
+https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/paneli-pod-derevo/
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/3-9/
+https://nashdekor.ru/p/a703/
+https://nashdekor.ru/stati/duropolimer-chto-eto/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/80
+https://t.me/nashdekorspb/81
+https://t.me/nashdekorspb/81?single
+https://t.me/nashdekorspb/82?single
+https://t.me/nashdekorspb/83?single
+https://t.me/nashdekorspb/84
+https://t.me/nashdekorspb/85
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
+https://t.me/nashdekorspb/91
+https://t.me/nashdekorspb/91?single
+https://t.me/nashdekorspb/92?single
+https://t.me/nashdekorspb/93?single
+https://t.me/nashdekorspb/94
+https://t.me/nashdekorspb/95
+https://t.me/nashdekorspb/95?single
+https://t.me/nashdekorspb/96?single
+https://t.me/nashdekorspb/97?single
+https://t.me/nashdekorspb/98
+https://t.me/nashdekorspb/99
