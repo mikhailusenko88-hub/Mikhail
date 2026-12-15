@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: studio
+  group: studio-${{ github.sha }}   # 16.12: каждая сборка сама по себе — несколько Маков сразу (до 5), ожидающая больше не отменяется
   cancel-in-progress: false
 jobs:
   build:
@@ -96,4 +96,4 @@ jobs:
           # ударения и омографы по голосам героев (chk/omografy.py, 24.11): список для проверки после сборки — runs/<имя>/omografy.txt
           python3 chk/omografy.py "scripts/${{ steps.req.outputs.name }}.txt" --golos golosa.json > "$D"/omografy.txt 2>&1 || true
           git config user.name "studio"; git config user.email "actions@users.noreply.github.com"
-          git add runs && git commit -qm "студия: ${{ steps.req.outputs.name }} $(date -u +%F_%H:%M)" && git pull -q --rebase origin studio && git push -q || true
+          git add runs && git commit -qm "студия: ${{ steps.req.outputs.name }} $(date -u +%F_%H:%M)" && for i in 1 2 3 4 5; do git pull -q --rebase origin studio && git push -q && break; sleep $((RANDOM % 10 + 3)); done
