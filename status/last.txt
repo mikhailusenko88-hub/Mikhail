@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-15 слот 2: переписка №21 hi_dadi_videocall https://youtube.com/shorts/v8Iy761b6K8, за 24 с
+ВЫЛОЖЕНО 2026-12-15 слот 3: переписка №22 hi_mummy_chawal https://youtube.com/shorts/xKTHOFwRXHA, за 23 с
 
 {
- "title": "Dadi ki video call 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Dadi ki video call 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, video call karo\nMain: Dadi, kiya tha. Aapka camera ulta hai\nDadi: Mujhe toh tum dikh rahe ho\nMain: Aapko main dikh raha hoon, mujhe sirf pankha 😅\nDadi: Pankha saaf hai na? 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Beta pehli baar chawal bana raha hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Beta pehli baar chawal bana raha hai 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMain: Mummy, chawal mein kitna paani daalte hain?\nMummy: Kitne log ho?\nMain: Main akela\nMummy: Chawal kitna liya?\nMain: 2 kilo 🙂\nMummy: …\nMummy: Beta, tum akele ho ya poora hostel? 👀\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:31:05 режим publish, событие workflow_dispatch
-17:31:05 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:31:08   переписка hi_dadi_videocall: 5 сообщений, ролик 15.1 с
-17:31:26 переписка №21 hi_dadi_videocall отрендерена за 21 с (2.8 МБ)
-17:31:28 YouTube: https://youtube.com/shorts/v8Iy761b6K8
-17:31:29 в плейлисте
-17:31:29 статус: public uploaded
+21:30:33 режим publish, событие workflow_dispatch
+21:30:33 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:30:36   переписка hi_mummy_chawal: 7 сообщений, ролик 16.6 с
+21:30:53 переписка №22 hi_mummy_chawal отрендерена за 20 с (1.3 МБ)
+21:30:55 YouTube: https://youtube.com/shorts/xKTHOFwRXHA
+21:30:56 в плейлисте
+21:30:56 статус: public uploaded
