@@ -15,6 +15,7 @@ N, el, out = sys.argv[1], sys.argv[2], sys.argv[3]
 SP = os.path.join(HERE, 'spr', '')
 def spr(name, tag, flip=False):
     src = SP + f's_{name}_{tag}.png'; o = f'/tmp/v6_{name}_{tag}.png'
+    if name == 'Топа' and '_laugh' in tag: import zevok; o = o.replace('.png', '_16.png'); zevok.topa_smeh(src, o, tag.split('_')[0])   # 16.12: рот — на мордочке, а не на веке
     if not os.path.exists(o): ulybka.smile(src, o)
     im = yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.08, sat=1.22, con=1.08))
     return im.transpose(Image.FLIP_LEFT_RIGHT) if flip else im
@@ -870,6 +871,26 @@ elif N in ('69', '69b'):   # «движение»: солнечный двор �
              dict(name='Топа', im=spr('Топа', 'left_laugh_0_9' if not ALT else 'right_laugh_0_9'), cx=.905 if not ALT else .095, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=-3 * sg)]
     order = ['OBJ', 'Топа', 'Рон']; rim = (255, 226, 170); rk = .5
     SPX = (BAX + sg * .10, BAY - .18)
+elif N in ('70', '70b'):   # «двое»: вечерняя комната в тёплом свете, Рон крупно слева и Топа крупно справа зевают во весь рот (глаза закрыты), от одного к другому прыгает зевота — дуга из кружков со звёздочкой; Филя маленький посередине тоже зевает
+    # рты рисует zevok.py (у поз laugh рот закрыт). На языках: oblozhka_lang.py v6.py x.jpg "EPISODE 70" "FEEL LIKE YAWNING?!" en 70 el/70 out/v6_70/cover_en.jpg — свиток широкий, как у 61–69
+    import zevok
+    def zsp(name, side):
+        o = f'/tmp/v6z_{name}_{side}.png'; zevok.zev(SP + f's_{name}_{side}_laugh_0_9.png', o, name, side)
+        return yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.10, sat=1.22, con=1.06))
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 70', os.environ.get('V6_LINES', 'ХОЧЕТСЯ ЗЕВАТЬ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '70b'; snow = False
+    cv = yarko.bright_scene(el, 'room_evening' if not ALT else 'room_day', zoom=(0.50, 0.36, 1.24), sky=False, sun=None, blur=2.8)
+    L = A.layer(); d = ImageDraw.Draw(L)   # сиреневый вечер сверху и по краям — герои на нём ярче
+    for y in range(0, int(BH * .55), 3): t = y / (BH * .55); d.rectangle([0, y, BW, y + 3], fill=((70, 50, 190) if not ALT else (60, 130, 240)) + (int(150 * (1 - t)),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    glow(cv, .50, .36, .40, col=(255, 224, 140), a=190, soft=46); glow(cv, .50, .34, .20, col=(255, 248, 214), a=190, soft=34)
+    obj = A.layer(); L1, L2 = ('Рон', 'Топа') if not ALT else ('Топа', 'Рон')
+    items = [dict(name=L1, im=zsp(L1, 'right'), cx=float(os.environ.get('V6_AX', .265)), bottom=float(os.environ.get('V6_AB', 1.10)), h=float(os.environ.get('V6_AH', .90)), dx=.05, dy=.03, minh=.88, rot=-4, ff=.5),
+             dict(name=L2, im=zsp(L2, 'left'), cx=float(os.environ.get('V6_BX', .745)), bottom=float(os.environ.get('V6_BB', 1.10)), h=float(os.environ.get('V6_BH', .90)), dx=.05, dy=.03, minh=.88, rot=4, ff=.5),
+             dict(name='Филя', im=zsp('Филя', 'right'), cx=.505, bottom=.86, h=.42, dx=.03, dy=.04, minh=.85, rot=0)]
+    order = ['OBJ', 'Филя', L1, L2]; rim = (255, 214, 170); rk = .55
+    SPX = (.50, .12)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -986,6 +1007,17 @@ if N in ('69', '69b'):   # ниточка от узелка шарика к ла
         x0, y0 = BW * (BAX + sg * (.03 + ox)), BH * (BAY + oy); x1, y1 = x0 - sg * BH * ln * .22, y0 + BH * ln
         d.line([(x0, y0), (x1, y1)], fill=(255, 255, 255, 235), width=int(9 * S)); 
         for (x, y) in ((x0, y0), (x1, y1)): d.ellipse([x - 4.5 * S, y - 4.5 * S, x + 4.5 * S, y + 4.5 * S], fill=(255, 255, 255, 235))
+    cv.alpha_composite(L)
+if N in ('70', '70b'):   # «зевота прыгает»: дуга из кружков ото рта левого героя ко рту правого, на вершине — звёздочка
+    def rot_(nm, side):
+        r = R[nm]; bb = r['im'].getbbox(); wf = r['h'] * (bb[2] - bb[0]) / (bb[3] - bb[1]) * BH / BW; fx, fy = zevok.ROT[(nm, side)]
+        return r['cx'] + (fx - .5) * wf, r['bottom'] - (1 - fy) * r['h']
+    (xa, ya), (xb, yb) = rot_(L1, 'right'), rot_(L2, 'left'); xa += .055; xb -= .055; L = A.layer(); d = ImageDraw.Draw(L)
+    top_ = min(ya, yb) - float(os.environ.get('V6_ARC', .17))
+    for q in range(1, 10):
+        u = q / 10; x = xa + (xb - xa) * u; y = (1 - u) ** 2 * ya + 2 * u * (1 - u) * (2 * top_ - (ya + yb) / 2) + u * u * yb
+        rr = BH * (.010 + .012 * math.sin(math.pi * u))
+        d.ellipse([x * BW - rr - 3 * S, y * BH - rr - 3 * S, x * BW + rr + 3 * S, y * BH + rr + 3 * S], fill=(255, 130, 60, 235)); d.ellipse([x * BW - rr, y * BH - rr, x * BW + rr, y * BH + rr], fill=(255, 255, 255, 255))
     cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
