@@ -15,7 +15,7 @@ N, el, out = sys.argv[1], sys.argv[2], sys.argv[3]
 SP = os.path.join(HERE, 'spr', '')
 def spr(name, tag, flip=False):
     src = SP + f's_{name}_{tag}.png'; o = f'/tmp/v6_{name}_{tag}.png'
-    if name == 'Топа' and '_laugh' in tag: import zevok; o = o.replace('.png', '_16.png'); zevok.topa_smeh(src, o, tag.split('_')[0])   # 16.12: рот — на мордочке, а не на веке
+    if name == 'Топа' and '_laugh' in tag: import zevok; o = o.replace('.png', f'_{os.getpid()}.png'); zevok.topa_smeh(src, o, tag.split('_')[0])   # 16.12: рот — на мордочке, а не на веке
     if not os.path.exists(o): ulybka.smile(src, o)
     im = yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.08, sat=1.22, con=1.08))
     return im.transpose(Image.FLIP_LEFT_RIGHT) if flip else im
@@ -875,7 +875,7 @@ elif N in ('70', '70b'):   # «двое»: вечерняя комната в т
     # рты рисует zevok.py (у поз laugh рот закрыт). На языках: oblozhka_lang.py v6.py x.jpg "EPISODE 70" "FEEL LIKE YAWNING?!" en 70 el/70 out/v6_70/cover_en.jpg — свиток широкий, как у 61–69
     import zevok
     def zsp(name, side):
-        o = f'/tmp/v6z_{name}_{side}.png'; zevok.zev(SP + f's_{name}_{side}_laugh_0_9.png', o, name, side)
+        o = f'/tmp/v6z_{os.getpid()}_{name}_{side}.png'; zevok.zev(SP + f's_{name}_{side}_laugh_0_9.png', o, name, side)
         return yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.10, sat=1.22, con=1.06))
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 70', os.environ.get('V6_LINES', 'ХОЧЕТСЯ ЗЕВАТЬ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner()
