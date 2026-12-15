@@ -18,3 +18,4 @@
 | 2026-12-14 | 2 | №18 | hi_mummy_hostel | https://youtube.com/shorts/wWAgmWljFoQ | public |
 | 2026-12-14 | 3 | №19 | hi_saas_remote | https://youtube.com/shorts/VvEAZeKVSIQ | public |
 | 2026-12-15 | 1 | №20 | hi_group_shaadi | https://youtube.com/shorts/KUpbXS4mnag | public |
+| 2026-12-15 | 2 | №21 | hi_dadi_videocall | https://youtube.com/shorts/v8Iy761b6K8 | public |

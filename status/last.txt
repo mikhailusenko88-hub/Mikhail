@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-15 слот 1: переписка №20 hi_group_shaadi https://youtube.com/shorts/KUpbXS4mnag, за 27 с
+ВЫЛОЖЕНО 2026-12-15 слот 2: переписка №21 hi_dadi_videocall https://youtube.com/shorts/v8Iy761b6K8, за 24 с
 
 {
- "title": "Family group mein shaadi ka card 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
- "description": "Family group mein shaadi ka card 😂 | Desi Family Group Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMamaji: Pinky ki shaadi 12 Feb ko 😍\nMummy: Badhai ho 🙏\nPapa: Badhai 🙏\nChotu: Mamaji, DJ hoga?\nMamaji: Haan beta\nChotu: Aur biryani?\nMamaji: Haan\nChotu: Toh mera naam 3 baar likh lo 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Dadi ki video call 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Dadi ki video call 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, video call karo\nMain: Dadi, kiya tha. Aapka camera ulta hai\nDadi: Mujhe toh tum dikh rahe ho\nMain: Aapko main dikh raha hoon, mujhe sirf pankha 😅\nDadi: Pankha saaf hai na? 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:41 режим publish, событие workflow_dispatch
-12:00:41 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:45   переписка hi_group_shaadi: 8 сообщений, ролик 17.3 с
-12:01:05 переписка №20 hi_group_shaadi отрендерена за 24 с (3.3 МБ)
-12:01:07 YouTube: https://youtube.com/shorts/KUpbXS4mnag
-12:01:08 в плейлисте
-12:01:08 статус: public uploaded
+17:31:05 режим publish, событие workflow_dispatch
+17:31:05 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+17:31:08   переписка hi_dadi_videocall: 5 сообщений, ролик 15.1 с
+17:31:26 переписка №21 hi_dadi_videocall отрендерена за 21 с (2.8 МБ)
+17:31:28 YouTube: https://youtube.com/shorts/v8Iy761b6K8
+17:31:29 в плейлисте
+17:31:29 статус: public uploaded
