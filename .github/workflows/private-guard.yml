@@ -1,0 +1,41 @@
+name: private-guard
+# Сторож открытого репозитория: раз в час проверяет новые коммиты всех веток (.claude/guard.py).
+# Нашёл похожее на закрытые данные — заводит issue без самого текста. Подробно — CLAUDE.md.
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'За сколько часов проверить коммиты'
+        default: '48'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: private-guard
+  cancel-in-progress: false
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: .claude
+      - uses: actions/cache/restore@v4
+        with:
+          path: .guard
+          key: guard-seen-${{ github.run_id }}
+          restore-keys: guard-seen-
+      - name: Проверка новых коммитов
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 .claude/guard.py --hours "${{ github.event.inputs.hours || '48' }}"
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .guard
+          key: guard-seen-${{ github.run_id }}
