@@ -123,3 +123,4 @@
 | 2026-12-14 | 1 | chat №30 | uz_guruh_navbat | https://youtube.com/shorts/H6zbrOYeTxI | public |
 | 2026-12-14 | 2 | chat №31 | uz_dada_internet | https://youtube.com/shorts/0EcLxVIKxcc | public |
 | 2026-12-14 | 3 | chat №32 | uz_kuyov_shanba | https://youtube.com/shorts/nidNCBMKq4w | public |
+| 2026-12-15 | 4 | chat №33 | uz_oyi_chuchvara | https://youtube.com/shorts/PxDskbnOFB8 | public |

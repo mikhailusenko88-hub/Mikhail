@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-14 слот 3: переписка №32 uz_kuyov_shanba https://youtube.com/shorts/nidNCBMKq4w, за 65 с
+ВЫЛОЖЕНО 2026-12-15 слот 4: переписка №33 uz_oyi_chuchvara https://youtube.com/shorts/PxDskbnOFB8, за 40 с
 
 {
- "title": "Qaynonam yozdi: «Shanba kuni boʻshmisiz?» 😆 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nQaynonam bilan yozishma 🙂\n\n— Jasurjon, yaxshimisiz?\n— Yaxshi, oyijon. Oʻzingiz yaxshimisiz?\n— Rahmat. Shanba kuni boʻshmisiz?\n— Afsus, shanba kuni ishdaman 😅\n— Sizga osh qilmoqchi edim 🙂\n— Ish bekor boʻldi! 🙂\n— Yaxshi. Avval gilamlarni qoqib berasiz 🙂\n\nПереписка (перевод):\n— Жасуржон, как вы?\n— Хорошо, мама. А вы как?\n— Спасибо. В субботу свободны?\n— Жаль, в субботу я работаю 😅\n— Хотела вам плов сделать 🙂\n— Работу отменили! 🙂\n— Хорошо. Сначала выбьете ковры 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Bugun chuchvara tugamiz!» — Oyijon 😁 Переписка с мамой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nOyijon bilan yozishma 🙂\n\n— Jasur, bugun chuchvara tugamiz. Kech qolma!\n— Oyi, men ishdaman 😅\n— 500 tasini tugish kerak\n— 500?! Kim uchun?\n— Hammamiz uchun. Muzlatgichga ham\n— Oyi, doʻkondan tayyorini olsa boʻladi-ku\n— Doʻkonniki chuchvara emas 😠\n— Xoʻp, soat 6 da boraman\n— Barmoqlaringni ham olib kel, koʻp kerak boʻladi 🙂\n\nПереписка (перевод):\n— Жасур, сегодня лепим чучвару. Не опаздывай!\n— Мам, я на работе 😅\n— Надо слепить 500 штук\n— 500?! Для кого?\n— Для всех нас. И в морозилку\n— Мам, можно же в магазине готовую купить\n— Магазинная — это не чучвара 😠\n— Ладно, приду в 6\n— И пальцы прихвати, много понадобится 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-19:48:39 режим publish, событие workflow_dispatch
-19:48:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:49:11 комментарии: роликов просмотрено: 16, комментариев: 108
-19:49:11 комментариев новых: 8, просьб: 0
-19:49:15   переписка uz_kuyov_shanba: 7 сообщений, ролик 21.5 с
-19:49:42 переписка uz_kuyov_shanba отрендерена за 31 с
-19:49:42 переписка №32: uz_kuyov_shanba (chat/uz_kuyov_shanba.mp4, 1.9 МБ)
-19:49:43 YouTube: https://youtube.com/shorts/nidNCBMKq4w
-19:49:44 в плейлисте
-19:49:44 статус: public uploaded
+09:35:51 режим publish, событие workflow_dispatch
+09:35:52 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:58 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+09:36:00   переписка uz_oyi_chuchvara: 9 сообщений, ролик 25.0 с
+09:36:29 переписка uz_oyi_chuchvara отрендерена за 31 с
+09:36:29 переписка №33: uz_oyi_chuchvara (chat/uz_oyi_chuchvara.mp4, 2.6 МБ)
+09:36:31 YouTube: https://youtube.com/shorts/PxDskbnOFB8
+09:36:32 в плейлисте
+09:36:32 статус: public uploaded

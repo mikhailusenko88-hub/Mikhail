@@ -2251,6 +2251,16 @@
    "link": "https://youtube.com/shorts/nidNCBMKq4w",
    "title": "Qaynonam yozdi: «Shanba kuni boʻshmisiz?» 😆 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 4,
+   "league": "chat",
+   "no": 33,
+   "final": false,
+   "link": "https://youtube.com/shorts/PxDskbnOFB8",
+   "title": "«Bugun chuchvara tugamiz!» — Oyijon 😁 Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3257,7 +3267,8 @@
   "uz_kuyov",
   "uz_guruh_navbat",
   "uz_dada_internet",
-  "uz_kuyov_shanba"
+  "uz_kuyov_shanba",
+  "uz_oyi_chuchvara"
  ],
  "long_done": [
   "toy_1"
