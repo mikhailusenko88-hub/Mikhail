@@ -1,5 +1,5 @@
-# 2026-12-16 02:30 МСК — «Размеры» v2 (Михаил: «хороший ролик, но качество картинок нет»): сразу 1080x1920 (было 720p и растяжка), горы гладче
-gr3_001 py=razmer2_bl.py topic=gory range=1-135 res=1080x1920 samples=32
-gr3_136 py=razmer2_bl.py topic=gory range=136-270 res=1080x1920 samples=32
-gr3_271 py=razmer2_bl.py topic=gory range=271-405 res=1080x1920 samples=32
-gr3_406 py=razmer2_bl.py topic=gory range=406-540 res=1080x1920 samples=32
+# 2026-12-16 09:35 МСК — «Размеры» статуи v2 (R5, выход 17.12 11:00): сразу 1080x1920, как горы gr3
+st3_001 py=razmer2_bl.py topic=statui range=1-120 res=1080x1920 samples=32
+st3_121 py=razmer2_bl.py topic=statui range=121-240 res=1080x1920 samples=32
+st3_241 py=razmer2_bl.py topic=statui range=241-360 res=1080x1920 samples=32
+st3_361 py=razmer2_bl.py topic=statui range=361-480 res=1080x1920 samples=32
