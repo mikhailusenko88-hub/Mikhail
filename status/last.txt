@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-15 слот 3: переписка №36 uz_oyi_wifi https://youtube.com/shorts/W024efDd4GY, за 64 с
+ВЫЛОЖЕНО 2026-12-16 слот 4: переписка №37 uz_xotin_muzlatgich https://youtube.com/shorts/2VWTZQlsXwI, за 51 с
 
 {
- "title": "Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Bolam, Wi-Fi parolini ayt\n— Routerning ostida yozilgan, oyi\n— Routerni topolmayapman\n— Oq quti, chiroqlari yonib turadi\n— Muzlatgichning ostida hech narsa yozilmagan 🤔\n\nПереписка (перевод):\n— Сынок, скажи пароль от Wi‑Fi\n— Он написан снизу на роутере, мам\n— Не могу найти роутер\n— Белая коробка, на ней горят лампочки\n— Под холодильником ничего не написано 🤔\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Uyda ovqat bormi?\n— Muzlatgichga qarang\n— Faqat sabzi bilan tuxum bor\n— Mana, ovqat 🙂\n— Sabzi bilan tuxum ovqatmi?\n— Unda kafega boramiz 😍\n— …Gap qanday qilib shunga keldi? 😅\n\nПереписка (перевод):\n— Дома есть еда?\n— Загляни в холодильник\n— Там только морковь и яйца\n— Вот и еда 🙂\n— Морковь с яйцами — это еда?\n— Тогда идём в кафе 😍\n— …Как разговор до этого дошёл? 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:45:01 режим publish, событие workflow_dispatch
-19:45:01 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:45:42 комментарии: роликов просмотрено: 16, комментариев: 111
-19:45:42 комментариев новых: 4, просьб: 0
-19:45:45   переписка uz_oyi_wifi: 5 сообщений, ролик 15.4 с
-19:46:02 переписка uz_oyi_wifi отрендерена за 20 с
-19:46:02 переписка №36: uz_oyi_wifi (chat/uz_oyi_wifi.mp4, 2.8 МБ)
-19:46:04 YouTube: https://youtube.com/shorts/W024efDd4GY
-19:46:05 в плейлисте
-19:46:05 статус: public uploaded
+09:35:44 режим publish, событие workflow_dispatch
+09:35:45 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:12 комментарии: роликов просмотрено: 15, комментариев: 91
+09:36:12 комментариев новых: 7, просьб: 0
+09:36:15   переписка uz_xotin_muzlatgich: 7 сообщений, ролик 17.3 с
+09:36:33 переписка uz_xotin_muzlatgich отрендерена за 21 с
+09:36:33 переписка №37: uz_xotin_muzlatgich (chat/uz_xotin_muzlatgich.mp4, 1.4 МБ)
+09:36:35 YouTube: https://youtube.com/shorts/2VWTZQlsXwI
+09:36:36 в плейлисте
+09:36:36 статус: public uploaded

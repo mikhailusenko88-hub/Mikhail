@@ -2291,6 +2291,16 @@
    "link": "https://youtube.com/shorts/W024efDd4GY",
    "title": "Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 4,
+   "league": "chat",
+   "no": 37,
+   "final": false,
+   "link": "https://youtube.com/shorts/2VWTZQlsXwI",
+   "title": "«Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2612,7 +2622,14 @@
   "UgwIo05z04FtL4elTkp4AaABAg",
   "UgxhR7ErNLprR6cwj-x4AaABAg",
   "UgzY6T-KutP0_T23zoV4AaABAg",
-  "Ugy_mR0wse7NJlePDYl4AaABAg"
+  "Ugy_mR0wse7NJlePDYl4AaABAg",
+  "UgynVLqSnTC7qsnAsYx4AaABAg",
+  "Ugx_jTGRN1f7nROU7m54AaABAg",
+  "UgzkrGHPzCu4zE1As1V4AaABAg",
+  "UgynigEAZ5KyX7LfgEZ4AaABAg",
+  "UgwmeL2W6HFCdl_ZNM54AaABAg",
+  "Ugwaet8onyZ7Z_LPxX94AaABAg",
+  "Ugyp9P55rM5K7Hy9OC54AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3330,7 +3347,8 @@
   "uz_oyi_chuchvara",
   "uz_xotin_ozdim",
   "uz_oyi_rasm",
-  "uz_oyi_wifi"
+  "uz_oyi_wifi",
+  "uz_xotin_muzlatgich"
  ],
  "long_done": [
   "toy_1"
