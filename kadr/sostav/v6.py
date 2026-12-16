@@ -1025,6 +1025,7 @@ elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зим�
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
+SER = os.environ.get('V6_SER', SER)   # 16.12.2026: другой номер на той же обложке (перенумерация 55–62)
 lg, pl, bn = zones(SER, LINES, MW, BASE, WHERE)
 forbid_face = zone_mask([grow(lg), grow(pl), grow(bn)]); forbid_body = zone_mask([grow(lg, 0), grow(pl, 0)])
 om = np.asarray(obj.split()[3].resize((GW, GH))) > 40
