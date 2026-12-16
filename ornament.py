@@ -1348,6 +1348,74 @@ if SNOW or SANTA:                                # украшения без ф�
         for f_, v_ in ((1, 0.4), (lf, 0.4), (lf + 2, float(A.get("haloglow", "3.2"))), (lf + 10, 1.6), (lf + 20, 0.8)):
             es.default_value = v_
             es.keyframe_insert("default_value", frame=f_)
+    if SANTA and FACE == "nutcracker":           # Щелкунчик: глазки-угольки, брови, румяные щёки, белые усы, челюсть-борода на шарнире, золотые пуговицы, белые ремни крест-накрест, эполеты, кокарда и плюмаж; на «hey!» челюсть щёлкает дважды
+        m_fur = pmat("fur", **{"Base Color": (0.93, 0.93, 0.95, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 0.5, "Sheen Roughness": 0.5})
+        m_ck = pmat("cheek", **{"Base Color": (0.80, 0.10, 0.12, 1), "Roughness": 0.4, "Coat Weight": 0.5})
+        m_gd = pmat("goldacc", **{"Base Color": (1.0, 0.70, 0.28, 1), "Metallic": 1.0, "Roughness": 0.14, "Coat Weight": 0.6, "Coat Roughness": 0.05})
+        m_bw = pmat("brow", **{"Base Color": (0.02, 0.02, 0.025, 1), "Roughness": 0.4})
+        m_sk = pmat("nose_acc", **{"Base Color": (0.85, 0.42, 0.33, 1), "Roughness": 0.25, "Coat Weight": 0.8})
+        m_wb = pmat("whitebelt", **{"Base Color": (0.95, 0.95, 0.94, 1), "Roughness": 0.35, "Coat Weight": 0.4})
+        FR = int(A.get("facerow", "5"))
+        zF = ROWZ[FR]
+        EX = float(A.get("eyex", "0.0525"))
+        for sx in (-1, 1):
+            ball((sx * EX, YF - 0.012, zF + 0.014), 0.014, m_coal, 24)
+            ball((sx * EX - 0.004, YF - 0.024, zF + 0.019), 0.0032, m_wb, 12)
+            stick((sx * (EX - 0.022), YF - 0.008, zF + 0.036), (sx * (EX + 0.022), YF - 0.008, zF + 0.046), 0.0055, m_bw)
+            ck = ball((sx * (EX + 0.02), YF - 0.004, zF - 0.016), 1.0, m_ck, 20)
+            ck.scale = (0.014, 0.004, 0.012)
+        ball((0, YF - 0.016, zF - 0.004), 0.013, m_sk, 20)
+        for sx in (-1, 1):                       # усы — два белых завитка
+            mu = ball((sx * 0.034, YF - 0.014, zF - 0.026), 1.0, m_fur, 24)
+            mu.scale = (0.036, 0.014, 0.014)
+            mu.rotation_euler = (0, math.radians(-14 * sx), 0)
+            ball((sx * 0.07, YF - 0.012, zF - 0.017), 0.011, m_fur, 16)
+        jaw = bpy.data.objects.new("jaw_piv", None)   # челюсть-борода на шарнире у усов
+        sc.collection.objects.link(jaw)
+        jaw.location = (0, YF - 0.006, zF - 0.036)
+        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0, YF - 0.012, zF - 0.036 - 0.038))
+        jb = bpy.context.active_object
+        jb.scale = (0.10, 0.022, 0.072)
+        mod = jb.modifiers.new("bev", "BEVEL")
+        mod.width, mod.segments = 0.018, 5
+        bpy.ops.object.shade_smooth()
+        jb.data.materials.append(m_fur)
+        jb.parent = jaw
+        jb.matrix_parent_inverse = jaw.matrix_world.inverted()
+        lf = SEQ_FIMP[-1]
+        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0, YF - 0.004, zF - 0.052))   # тёмный рот — виден, когда челюсть опускается
+        mo = bpy.context.active_object
+        mo.scale = (0.075, 0.006, 0.04)
+        mo.data.materials.append(m_bw)
+        JD = float(A.get("jawdrop", "0.034"))
+        j0 = jaw.location.z
+        for f_, dz in ((1, 0), (lf, 0), (lf + 3, -JD), (lf + 6, 0), (lf + 9, -JD), (lf + 12, 0), (lf + 16, 0)):
+            jaw.location = (0, YF - 0.006, j0 + dz)
+            jaw.keyframe_insert("location", frame=f_)
+        for zr in (ROWZ[2], ROWZ[3]):            # золотые пуговицы
+            ball((0, YF - 0.008, zr), 0.012, m_gd, 20)
+        z0x, z1x = ROWZ[2] - 0.02, ROWZ[4] + 0.03    # белые ремни крест-накрест
+        for sx in (-1, 1):
+            stick((sx * 0.13, YF - 0.004, z0x), (-sx * 0.12, YF - 0.004, z1x), 0.009, m_wb)
+        for sx in (-1, 1):                       # золотые эполеты
+            ep = ball((sx * 0.155, YF - 0.006, ROWZ[4] + 0.045), 1.0, m_gd, 24)
+            ep.scale = (0.05, 0.016, 0.018)
+            for q in range(4):
+                stick((sx * (0.12 + 0.023 * q), YF - 0.008, ROWZ[4] + 0.035), (sx * (0.12 + 0.023 * q), YF - 0.008, ROWZ[4] + 0.008), 0.004, m_gd)
+        zH = ROWZ[int(A.get("hatrow", "7"))]   # кокарда на шапке и плюмаж сверху
+        ball((0, YF - 0.006, zH), 0.022, m_gd, 24)
+        ball((0, YF - 0.026, zH), 0.012, m_ck, 16)
+        zt = ROWZ[-1] + ORN_R
+        pl = bpy.data.objects.new("plume_piv", None)
+        sc.collection.objects.link(pl)
+        pl.location = (0, 0, zt)
+        pp = ball((0, 0, zt + 0.05), 1.0, m_fur, 24)
+        pp.scale = (0.03, 0.03, 0.055)
+        pp.parent = pl
+        pp.matrix_parent_inverse = pl.matrix_world.inverted()
+        for f_, a_ in ((1, 0), (lf, 0), (lf + 4, 18), (lf + 8, -12), (lf + 12, 6), (lf + 16, 0)):
+            pl.rotation_euler = (0, math.radians(a_), 0)
+            pl.keyframe_insert("rotation_euler", frame=f_)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
