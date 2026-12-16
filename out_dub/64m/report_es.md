@@ -1,10 +1,10 @@
 # Дубляж 64m → es
 
-Реплик 171, озвучено 171, понято в среднем 86.5%; плохо понятых 34: [0, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18, 32, 35, 59, 60, 66, 69, 95, 98, 102, 103, 107, 133, 142, 143, 144, 145, 146, 152, 163, 181, 183, 203, 224]; ускорено больше ×1,15: [38]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 158.2 мин.
+Реплик 171, озвучено 171, понято в среднем 93.7%; плохо понятых 18: [0, 11, 12, 13, 14, 15, 35, 59, 60, 66, 102, 107, 133, 143, 163, 181, 203, 224]; ускорено больше ×1,15: [38]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 158.3 мин.
 
 Дублей на реплику: 2; естественность выбранных (UTMOS): 3.47. Подъём вопросов +3.0 пт: [32, 48, 58, 60, 90, 92, 99, 100, 104, 115, 117, 127, 155, 162, 177, 179, 181, 183, 193, 195, 202, 211, 215, 228, 229].
 
-Темп: по-русски 4.3 слог/с, здесь 5.2 слог/с; реплика длиннее русской в 0.96 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [7, 8, 9, 10, 11, 84, 94, 113, 144, 145, 215].
+Темп: по-русски 4.3 слог/с, здесь 5.3 слог/с; реплика длиннее русской в 0.95 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [7, 84, 94, 113, 215].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,18 +12,18 @@
 | 1 | Барсик | Стой, Рон! Не ешь! | ¡No, Ron! ¡No lo comas! | 100.0 | 0 | 0.828 | 1.0 | 1.67 (1.49) | No ron, no lo comas. |
 | 5 | Рон | Ой! Чуть не съел! Почему нельзя есть снег? Вот это загадка! | ¡Ay! ¡Casi lo como! ¿Por qué no se come la nieve? ¡Qué misterio! | 100.0 | 1 | 0.9 | 1.0 | 3.28 (4.69) | ¡Ay, casi lo como! ¿Por qué no se come la nieve y qué misterio? |
 | 6 | Пик | А я спрятала настоящее мороженое! Отгадаете три подсказки — найдёте! | ¡Y yo escondí un helado de verdad! ¡Resuelvan tres pistas y lo encuentran! | 92.3 | 1 | 1.014 | 1.02 | 4.02 (3.81) | y yo escondí un helado de verdad, resuelvan tres pistas si lo encuentran. |
-| 7 | Рон | Ура! | ¡Viva! | 0.0 | 1 | 1.314 | 1.0 | 0.6 (0.47) | ¡Pibos! |
-| 8 | Барсик | Ура! | ¡Viva! | 0.0 | 1 | 1.319 | 1.0 | 0.47 (0.47) | ¡Bibas! |
-| 9 | Топа | Ура! | ¡Viva! | 0.0 | 1 | 1.352 | 1.0 | 0.59 (0.49) | ¡Bibus! |
-| 10 | Филя | Ура! | ¡Viva! | 0.0 | 1 | 1.349 | 1.0 | 0.49 (0.47) | ¡Pibas! |
-| 11 | Пик | Ура! | ¡Viva! | 0.0 | 1 | 1.443 | 1.0 | 0.43 (0.4) | ¡Bibat! |
+| 7 | Рон | Ура! | ¡Bravo! | 100.0 | 0 | 1.27 | 1.0 | 0.68 (0.47) | bravo |
+| 8 | Барсик | Ура! | ¡Bravo! | 100.0 | 0 | 1.068 | 1.0 | 0.61 (0.47) | ¡Bravo! |
+| 9 | Топа | Ура! | ¡Bravo! | 100.0 | 0 | 1.0 | 1.0 | 0.66 (0.49) | bravo |
+| 10 | Филя | Ура! | ¡Bravo! | 100.0 | 0 | 1.113 | 1.0 | 0.63 (0.47) | ¡Bravo! |
+| 11 | Пик | Ура! | ¡Bravo! | 0.0 | 1 | 1.24 | 1.0 | 0.66 (0.4) | ¡Prabos! |
 | 12 | Пик | Первая подсказка! Белый снежок хранит секрет. Растопи его — и увидишь! | ¡Primera pista! La bola blanca guarda un secreto. ¡Derrítela y verás! | 72.7 | 3 | 0.88 | 1.0 | 4.26 (4.12) | Primera pista, la bola blanca guarda un secreto, derrite la hiberás. |
-| 13 | Рон | Бежим домой топить! | ¡A casa, a derretirla! | 50.0 | 1 | 1.121 | 1.0 | 1.37 (1.28) | Acaso a derretirla. |
-| 14 | Филя | Вот миска! Клади сюда, Рон! | ¡Un tazón! ¡Ponla aquí, Ron! | 40.0 | 3 | 0.9 | 1.0 | 1.7 (2.26) | Un tazón por la quiron. |
-| 15 | Рон | Тай, снежок! Тай скорее! | ¡Derrítete, bola! ¡Rápido! | 66.7 | 1 | 0.828 | 1.0 | 2.07 (2.15) | Derricheche bola rápido. |
+| 13 | Рон | Бежим домой топить! | ¡Corramos a casa a derretirla! | 60.0 | 2 | 1.163 | 1.0 | 1.7 (1.28) | Corramos a casa de retirla. |
+| 14 | Филя | Вот миска! Клади сюда, Рон! | ¡Aquí hay un tazón! ¡Ponla, Ron! | 83.3 | 2 | 0.9 | 1.0 | 1.78 (2.26) | Aquí hay un tazón por la ron. |
+| 15 | Рон | Тай, снежок! Тай скорее! | ¡Vamos, bola, hazte agua! | 75.0 | 2 | 0.9 | 1.0 | 1.77 (2.15) | Vamos bola a este agua. |
 | 16 | Филя | Смотри́те! Он уже́ худеет! | ¡Miren! ¡Ya está flaquita! | 100.0 | 0 | 1.0 | 1.0 | 1.62 (1.78) | Miren ya está flaquita. |
 | 17 | Топа | И капает! Кап! Кап! | ¡Y gotea! ¡Plic, plic! | 100.0 | 0 | 0.92 | 1.0 | 1.46 (1.23) | y gotea, ¡plic,plic! |
-| 18 | Рон | Я помогаю! Ха-а! Ха-а! | ¡Yo ayudo! ¡Jaaa, jaaa! | 0.0 | 2 | 0.828 | 1.0 | 1.84 (2.56) | vídeo dentro. |
+| 18 | Рон | Я помогаю! Ха-а! Ха-а! | ¡Yo la ayudo! ¡Soplo calentito! | 100.0 | 0 | 0.9 | 1.0 | 2.2 (2.56) | Yo la ayudo soplo calentito. |
 | 19 | Филя | Смотри́те, вот миска! А в ней теперь водичка! | ¡Miren el tazón! ¡Ahora tiene agua! | 100.0 | 0 | 0.9 | 1.0 | 2.18 (3.21) | Miren el tazón, ahora tiene agua. |
 | 20 | Барсик | Ой! А водичка-то с соринками! | ¡Ay! ¡Pero el agua tiene basuritas! | 100.0 | 0 | 0.8 | 1.0 | 2.36 (2.6) | Ay, pero el agua tiene basuritas. |
 | 21 | Топа | Дай посмотреть! Дай! | ¡A ver! ¡Déjame ver! | 100.0 | 0 | 0.846 | 1.0 | 1.54 (1.34) | A ver, déjame ver. |
@@ -33,7 +33,7 @@
 | 29 | Пик | Снег только кажется чистым! Вот и секрет! | ¡Solo parece limpia! ¡Ese es el secreto! | 85.7 | 1 | 0.88 | 1.0 | 2.61 (2.18) | ¿Sono parece limpia? Ese es el secreto. |
 | 30 | Пик | Первая подсказка разгадана! Держите награду! | ¡Primera pista resuelta! ¡Aquí está su premio! | 85.7 | 1 | 0.955 | 1.03 | 2.66 (2.43) | Primera pista resuesta, aquí está su premio. |
 | 31 | Филя | Смотри́те, вот клубника! | ¡Miren, una fresa! | 100.0 | 0 | 0.9 | 1.0 | 1.46 (1.85) | Miren una fresa. |
-| 32 | Рон | А мороженое? | ¿Y el helado? | 66.7 | 1 | 0.828 | 1.0 | 1.02 (0.88) | Y el aladof. |
+| 32 | Рон | А мороженое? | ¿Y mi helado? | 100.0 | 0 | 1.0 | 1.0 | 0.81 (0.88) | y mi helado. |
 | 33 | Пик | Не торопись, Рон! Ещё две подсказки! | ¡No te apures, Ron! ¡Faltan dos pistas! | 100.0 | 0 | 0.88 | 1.07 | 2.39 (2.17) | No te apures, Ron, faltan dos pistas. |
 | 34 | Барсик | А откуда в снегу пылинки? Он же с неба падает! | ¿Y de dónde sale el polvo? ¡Si la nieve cae del cielo! | 100.0 | 0 | 1.0 | 1.0 | 2.88 (3.08) | y de donde sale el polvo si la nieve cae del cielo. |
 | 35 | Пик | Снежинка летит долго-долго. И собирает пыль по дороге. | El copo vuela mucho, mucho rato. Y junta polvo en el camino. | 83.3 | 2 | 1.028 | 1.02 | 3.41 (3.2) | Te copo, huele mucho, mucho rato y junta polvo en el camino. |
@@ -51,7 +51,7 @@
 | 57 | Пик | Ребята, а вы хотите проверить? Растопите до́ма немножко сне́га вместе с мамой. И посмотрите, что останется! | Niños, ¿quieren probar? Derritan un poco de nieve en casa con mamá. ¡Y miren qué queda! | 93.8 | 1 | 0.8 | 1.0 | 5.92 (6.24) | Niños quieren probar, debitan un poco de nieve en casa con mamá, y miren que queda. |
 | 58 | Рон | Я отгадал! Где вторая подсказка? | ¡Adiviné! ¿Y la segunda pista? | 100.0 | 0 | 0.828 | 1.0 | 2.28 (2.56) | Adiviné y la segunda pista. |
 | 59 | Пик | Вторая подсказка! Подержи меня в лапке, пока не досчитаешь до десяти! | ¡Segunda pista! ¡Tenme en la patita hasta contar diez! | 77.8 | 1 | 0.8 | 1.0 | 3.86 (3.71) | Segunda pista, tenme la patita hasta contar 10. |
-| 60 | Рон | Кого подержать? Филю? | ¿A quién? ¿A Filya? | 0.0 | 3 | 1.0 | 1.0 | 1.32 (1.92) | aquí en off히위ا |
+| 60 | Рон | Кого подержать? Филю? | ¿A quién agarro? ¿A Filya? | 20.0 | 3 | 0.828 | 1.0 | 1.75 (1.92) | Acá en agarro ofilvia. |
 | 62 | Филя | Меня можно! Я тёплый! | ¡A mí sí! ¡Soy calientito! | 100.0 | 0 | 1.0 | 1.0 | 1.55 (1.56) | A mi sí, soy calientito. |
 | 63 | Барсик | Нет, Рон! Снежок! | ¡No, Ron! ¡La nieve! | 100.0 | 0 | 0.828 | 1.0 | 1.45 (1.64) | No ron la nieve. |
 | 64 | Топа | Я подержу! Я сильный! Считайте! | ¡Yo la tengo! ¡Soy fuerte! ¡Cuenten! | 100.0 | 0 | 1.0 | 1.0 | 1.95 (2.04) | Yo la tengo, soy fuerte, cuenten. |
@@ -59,7 +59,7 @@
 | 66 | Барсик | Четыре, пять, шесть! | ¡Cuatro, cinco, seis! | 0.0 | 3 | 0.9 | 1.0 | 1.43 (1.7) | 4, 5, 6 |
 | 67 | Топа | Ой-ой-ой! Холодно! Щиплет! | ¡Ay, ay, ay! ¡Está fría! ¡Pica! | 100.0 | 1 | 0.828 | 1.0 | 2.07 (1.68) | ¡Ay, ay, ay, ni esta fría pica! |
 | 68 | Топа | Лапка заледенела! Дуйте на неё! Дуйте! | ¡Se me congeló la patita! ¡Sóplenla! ¡Soplen! | 85.7 | 1 | 1.0 | 1.0 | 2.51 (2.63) | te me congeló la patita, soplenla, soplen. |
-| 69 | Рон | Ха-а! Спасаю! | ¡Jaaa! ¡Te salvo! | 66.7 | 2 | 0.828 | 1.0 | 1.52 (1.57) | ¡Cara ya te salvo! |
+| 69 | Рон | Ха-а! Спасаю! | ¡Yo te salvo, Topa! | 100.0 | 0 | 1.0 | 1.0 | 1.53 (1.57) | Yo te salvo, Topa. |
 | 75 | Пик | А лапка у Топы толстая, с мехом! А теперь подумайте про горлышко. | ¡Y la patita de Topa es gordita y con pelo! Ahora piensen en la garganta. | 86.7 | 1 | 1.026 | 1.08 | 3.73 (3.5) | La patita de tupa es gordita y con pelo ahora piensen en la garganta. |
 | 76 | Филя | Горлышко маленькое. И без шерсти! | La garganta es chiquita. ¡Y sin pelo! | 100.0 | 0 | 0.9 | 1.0 | 2.19 (2.74) | La garganta es chiquita y sin pelo. |
 | 77 | Барсик | И ему́ холоднее, чем лапке! Вот почему пото́м болит горло! | ¡Y siente más frío que la patita! ¡Por eso luego duele la garganta! | 100.0 | 0 | 1.0 | 1.0 | 3.65 (3.56) | y siente más frío que la patita, por eso luego duele la garganta. |
@@ -75,14 +75,14 @@
 | 92 | Филя | А на морозе мороженое есть не надо? | ¿Y afuera, con frío, no comemos helado? | 100.0 | 0 | 1.0 | 1.0 | 2.4 (2.22) | y afuera con frío no comemos helado. |
 | 93 | Пик | Не надо. Мы бегали, нам жарко, и горлышко тёплое. Холодное ему́ сейчас вредно. | No. Corrimos, tenemos calor, y la garganta está caliente. Algo frío le hace daño ahora. | 93.3 | 1 | 0.88 | 1.02 | 5.17 (4.94) | No ocurrimos, tenemos calor y la garganta está caliente. Algo frío le hace daño ahora. |
 | 94 | Барсик | А вот и вторая награда! | ¡Y aquí está el segundo premio! | 100.0 | 0 | 1.36 | 1.0 | 1.3 (1.4) | Y aquí está el segundo premio. |
-| 95 | Филя | Смотри́те, вот банан! На снегу! | ¡Miren, una banana! ¡En la nieve! | 66.7 | 2 | 0.9 | 1.0 | 2.04 (2.31) | Miren una banana en las nieves. |
+| 95 | Филя | Смотри́те, вот банан! На снегу! | ¡Miren, una banana en la nieve! | 100.0 | 0 | 0.9 | 1.0 | 1.76 (2.31) | Miren una banana en la nieve. |
 | 96 | Рон | Клубника и банан! А мороженое где? | ¡Fresa y banana! ¿Y dónde está el helado? | 100.0 | 0 | 1.0 | 1.0 | 2.45 (2.62) | fresa y banana y dónde está el helado. |
 | 97 | Пик | Осталась последняя подсказка! | ¡Queda la última pista! | 100.0 | 0 | 0.8 | 1.0 | 1.89 (1.68) | ¡Queda la última pista! |
-| 98 | Рон | Уф! Набегался! Пить хочу! | ¡Uf! ¡Corrí mucho! ¡Tengo sed! | 60.0 | 2 | 0.828 | 1.0 | 2.0 (2.53) | ¡Uf, curry mucho, Tengo said! |
+| 98 | Рон | Уф! Набегался! Пить хочу! | ¡Uf! ¡Cuánto corrí! ¡Quiero agua! | 80.0 | 1 | 0.9 | 1.0 | 1.7 (2.53) | ¡Uf! ¿Cuánto colí quiero agua? |
 | 99 | Рон | Вокруг столько сне́га! Он же из воды́! Можно, я его попью? | ¡Cuánta nieve hay aquí! ¡Y es de agua! ¿Me la puedo beber? | 100.0 | 0 | 0.9 | 1.0 | 3.4 (4.21) | ¿Cuánta nieve hay aquí? Y es de agua, me la puedo beber. |
 | 100 | Барсик | Стой, Рон! Опять? | ¡Quieto, Ron! ¿Otra vez? | 100.0 | 0 | 0.9 | 1.0 | 1.56 (1.74) | quieto ron otra vez. |
 | 102 | Пик | А вот и третья подсказка! Съешь целую гору — а выпьешь глоточек! | ¡Y aquí está la tercera pista! ¡Comes una montaña y bebes un traguito! | 92.3 | 2 | 1.042 | 1.05 | 3.72 (3.5) | Y aquí está la tercera pista. Cómo es una montaña y bebes un traguito. |
-| 103 | Топа | Гору? Глоточек? Как это? | ¿Montaña? ¿Traguito? ¿Cómo? | 66.7 | 2 | 0.9 | 1.0 | 1.86 (3.01) | ¡Montaña a Trajito Como! |
+| 103 | Топа | Гору? Глоточек? Как это? | ¿Una montaña? ¿Un traguito? ¿Cómo es eso? | 85.7 | 1 | 0.9 | 1.0 | 2.47 (3.01) | una montaña, un traquito, como es eso. |
 | 104 | Филя | Гора большая! А воды́ в ней только глоток? | ¡La montaña es grande! ¿Y solo da un trago de agua? | 100.0 | 0 | 1.124 | 1.0 | 2.64 (2.52) | La montaña es grande y solo da un trago de agua. |
 | 105 | Рон | Не может быть! Тут вон сколько! | ¡No puede ser! ¡Hay muchísima! | 100.0 | 0 | 1.0 | 1.0 | 2.0 (2.17) | No puede ser hay muchísima. |
 | 106 | Пик | Проверим! Набираем сне́га доверху. С горкой! | ¡Probemos! Nieve hasta arriba. ¡Con montañita! | 100.0 | 0 | 0.88 | 1.0 | 2.6 (2.57) | Probemos nieve hasta arriba con montañita. |
@@ -114,17 +114,17 @@
 | 139 | Рон | Пахнет! Пахнет сладким! | ¡Huele! ¡Huele a dulce! | 100.0 | 0 | 0.9 | 1.0 | 1.57 (1.97) | Huele, huele a dulce. |
 | 140 | Топа | Где? Где? | ¿Dónde? ¿Dónde? | 100.0 | 0 | 0.9 | 1.0 | 1.12 (1.33) | Donde, donde? |
 | 141 | Филя | Смотри́те, вот сундук! Прямо за снеговиком! | ¡Miren, un cofre! ¡Justo detrás del muñeco! | 85.7 | 1 | 0.9 | 1.0 | 2.66 (3.1) | Miren un cofre justo detrás del mulleco. |
-| 142 | Рон | Ура! Открываю! | ¡Hurra! ¡Lo abro! | 33.3 | 1 | 0.9 | 1.0 | 1.27 (1.51) | ¡Cúrralo, abro! |
+| 142 | Рон | Ура! Открываю! | ¡Qué bien! ¡Lo abro! | 100.0 | 0 | 0.9 | 1.0 | 1.25 (1.51) | ¡Que bien, lo abro! |
 | 143 | Рон | Смотри́те, вот мороженое! Настоящее! | ¡Miren, helado! ¡De verdad! | 75.0 | 2 | 0.9 | 1.0 | 1.85 (2.89) | Miren el lado de verdad. |
-| 144 | Филя | Ура! | ¡Viva! | 0.0 | 1 | 1.361 | 1.0 | 0.54 (0.47) | ¡Pibus! |
-| 145 | Рон | Ура! | ¡Viva! | 0.0 | 1 | 1.352 | 1.0 | 0.5 (0.47) | ¡Bibus! |
-| 146 | Топа | Ура! | ¡Viva! | 0.0 | 1 | 0.92 | 1.0 | 0.68 (0.49) | ¡Bibos! |
+| 144 | Филя | Ура! | ¡Bravo! | 100.0 | 0 | 1.083 | 1.0 | 0.56 (0.47) | ¡Bravo! |
+| 145 | Рон | Ура! | ¡Bravo! | 100.0 | 0 | 1.0 | 1.0 | 0.6 (0.47) | ¡Bravo! |
+| 146 | Топа | Ура! | ¡Bravo! | 100.0 | 0 | 1.0 | 1.0 | 0.66 (0.49) | bravo |
 | 147 | Топа | Оно стояло на у́лице! И целёхонькое! | ¡Estaba afuera! ¡Y está enterito! | 100.0 | 0 | 0.9 | 1.0 | 2.23 (3.0) | estaba afuera y está enterito. |
 | 148 | Пик | А зимой улица — как большой холодильник! | ¡En invierno, afuera es un gran refrigerador! | 100.0 | 0 | 1.018 | 1.04 | 2.49 (2.26) | En invierno afuera es un gran refrigerador. |
 | 149 | Барсик | И мороженое в сундуке, и в бумажке! Ни одной пылинки! | ¡Y está en el cofre, envuelto en papel! ¡Ni una pizca de polvo! | 100.0 | 0 | 1.0 | 1.0 | 3.45 (3.59) | y está en el cofre envuelto en papel ni una pizca de polvo. |
 | 150 | Рон | Сейчас как съем! | ¡Me lo como ya! | 100.0 | 0 | 1.0 | 1.0 | 1.14 (1.2) | Me lo como ya. |
-| 151 | Барсик | Стой, Рон! | ¡Quieto, Ron! | 100.0 | 0 | 0.828 | 1.0 | 1.09 (0.95) | ¡Quieto Ron! |
-| 152 | Филя | Стой, Рон! | ¡Quieto, Ron! | 50.0 | 3 | 0.828 | 1.0 | 1.09 (1.14) | ¿Quién es el Ron? |
+| 151 | Барсик | Стой, Рон! | ¡Espera, Ron! | 100.0 | 0 | 0.92 | 1.0 | 1.06 (0.95) | Espera Ron. |
+| 152 | Филя | Стой, Рон! | ¡Espera, Ron! | 100.0 | 0 | 0.828 | 1.0 | 1.14 (1.14) | Espera Ron |
 | 153 | Рон | Ой! Помню! На морозе не едим! Несём домой! | ¡Ay! ¡Me acuerdo! ¡Con frío no se come! ¡A casa! | 100.0 | 0 | 0.9 | 1.0 | 2.74 (3.8) | Ay, me acuerdo, con frío no se come a casa. |
 | 155 | Филя | Мороженое цело? | ¿El helado está bien? | 100.0 | 0 | 1.19 | 1.0 | 1.13 (1.12) | El helado está bien. |
 | 156 | Рон | Цело! Я падал, а его держал! | ¡Está bien! ¡Me caí, pero no lo solté! | 100.0 | 0 | 0.9 | 1.0 | 2.19 (2.56) | Está bien, me caí, pero no lo solté. |
@@ -144,7 +144,7 @@
 | 180 | Филя | Едят! Только помыли сначала! | ¡Se come! ¡Pero primero se lava! | 100.0 | 0 | 1.0 | 1.0 | 1.86 (2.04) | Se come pero primero se lava. |
 | 181 | Барсик | Сосулька! | ¿Un carámbano? | 50.0 | 1 | 0.846 | 1.0 | 1.07 (0.79) | ¡Tú carámbano! |
 | 182 | Топа | Не едят! Ей любуются! | ¡No se come! ¡Solo se mira! | 100.0 | 0 | 1.112 | 1.0 | 1.55 (1.62) | No se come, solo se mira. |
-| 183 | Барсик | Варежка! | ¿Un guante? | 0.0 | 1 | 1.193 | 1.0 | 0.76 (0.72) | ¡Bungoanje! |
+| 183 | Барсик | Варежка! | ¿Un guante? | 100.0 | 0 | 1.217 | 1.0 | 0.74 (0.72) | un guante |
 | 184 | Рон | Едят! Я в детстве пробовал! | ¡Se come! ¡Lo probé de bebé! | 100.0 | 0 | 0.8 | 1.0 | 2.11 (2.24) | Se come lo probé de bebé. |
 | 190 | Пик | Нет, Рон! Варежку не едят! Варежки греют лапки! | ¡No, Ron! ¡Los guantes no se comen! ¡Abrigan las patitas! | 90.0 | 1 | 1.012 | 1.04 | 2.85 (2.63) | Yo, Ron, los guantes no se comen, abrigan las patitas. |
 | 191 | Филя | А моя загадка! Он летит, а не птица. Он ложится, а не спит. Белый, мягкий, весь искрится. Но на вкус он — просто вид! | ¡Mi adivinanza! Vuela, y no es ave. Se acuesta, y no duerme. Blanca y suave, brilla al verla, ¡pero no hay que comerla! | 91.3 | 1 | 0.9 | 1.0 | 6.77 (9.29) | Mi adivinanza, vuela y no sabe, se acuesta y no duerme. Blanca y suave, brilla al verla, pero no hay que comerla. |
