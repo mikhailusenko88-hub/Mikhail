@@ -134,7 +134,7 @@ async function elements(page, start) {
   }, [start.series, start.episode, 1920, 1080]);
 }
 
-// ---- 16.12.2026: быстрая проба картинки без голоса и сборки — по два кадра на сцену (общий план и план режиссёра), за 2–5 мин на обычной машине:
+// ---- 16.12.2026: быстрая проба картинки без голоса и сборки — общий план сцены и четыре кадра режиссёра, за 2–5 мин на обычной машине:
 //   ENG=<клон> node studio.js scripts/N.txt out --soft --only=kadry [--w=800] [--scenes=0,3]   → out/el/k_<сцена>_<время>.jpg
 async function kadry(page, start) {
   return await page.evaluate(async ([se, n, W, scs]) => {
@@ -145,7 +145,7 @@ async function kadry(page, start) {
       for (const wide of [1, 0]) { try {
         const tl = MK.compile(Object.assign({}, ep, { scenes: [ep.scenes[i]], titleCard: false, endCard: false, subscribe: false, main: false, mainSet: false, subtitles: false }, wide ? { autoCam: false } : {}), lib2, {}); tl.style = '3d';
         const sg = tl.segs.find(x => x.kind === 'scene'); if (wide && sg) sg.cam = [{ t: 0, cut: true, mode: 'wide' }];
-        for (const u of wide ? [.5] : [.3, .75]) { const t = sg.t0 + (sg.t1 ? sg.t1 - sg.t0 : tl.dur - sg.t0) * u, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.setTransform(W / 1920, 0, 0, H / 1080, 0, 0); MK.render(x, tl, Math.max(0, t - .1)); MK.render(x, tl, t);
+        for (const u of wide ? [.5] : [.15, .35, .55, .8]) { const t = sg.t0 + (sg.t1 ? sg.t1 - sg.t0 : tl.dur - sg.t0) * u, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.setTransform(W / 1920, 0, 0, H / 1080, 0, 0); MK.render(x, tl, Math.max(0, t - .1)); MK.render(x, tl, t);
           const d = c.toDataURL('image/jpeg', .85), nmf = `k_${String(i).padStart(2, '0')}_${wide ? 'ob' : Math.round(t)}.jpg`; await Native.call('writeFile', { path: 'el/' + nmf, d: d.slice(d.indexOf(',') + 1) }); list.push(nmf); await new Promise(r => setTimeout(r, 0)); }
       } catch (e) { console.log('студия: кадр', i, e && e.message); } } }
     return { ok: list.length > 0, list };
