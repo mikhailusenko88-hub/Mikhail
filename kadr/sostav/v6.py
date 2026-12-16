@@ -903,6 +903,26 @@ elif N in ('70', '70b'):   # «двое»: вечерняя комната в т
              dict(name='Филя', im=zsp('Филя', 'right'), cx=.505, bottom=.86, h=.42, dx=.03, dy=.04, minh=.85, rot=0)]
     order = ['OBJ', 'Филя', L1, L2]; rim = (255, 214, 170); rk = .55
     SPX = (.50, .12)
+elif N in ('71', '71b'):   # «у вещи»: синий морозный день, огромный горшок мёда в золотом сиянии слева, Топа крупно справа (рот «о»), от горшка к поднятой лапе тянутся золотые нити мёда; Филя маленький слева смеётся
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 71" "STICKY PAW?!" en 71 el/71 out/v6_71/cover_en.jpg — свиток широкий, как у 61–70
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 71', os.environ.get('V6_LINES', 'ЛАПКА ПРИЛИПЛА?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '71b'
+    cv = yarko.bright_scene(el, 'winter_day' if not ALT else 'kitchen_day', zoom=(0.50, 0.34, 1.28), sky=False, sun=None, blur=2.8)
+    if not ALT:
+        sky(cv, [(20, 70, 196), (44, 112, 230), (96, 164, 248), (176, 214, 255)], h0=.58, a0=250)
+        L = A.layer(); d = ImageDraw.Draw(L)
+        for y in range(int(BH * .45), BH, 3): t = (y - BH * .45) / (BH * .55); d.rectangle([0, y, BW, y + 3], fill=(90, 150, 240, int(60 + 70 * t)))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(8 * S)))
+    snow = not ALT
+    HX = float(os.environ.get('V6_HX', .335)); HB = float(os.environ.get('V6_HB', .70)); HH = float(os.environ.get('V6_HH', .56))   # горшок: центр, низ, высота
+    glow(cv, HX, HB - HH * .42, .46, col=(255, 206, 110), a=190, soft=46); glow(cv, HX, HB - HH * .42, .26, col=(255, 244, 205), a=200, soft=34)
+    HON = next((os.path.join(el, f) for f in ('v_honey_GLAVNOE.png', 'v_honey.png') if os.path.exists(os.path.join(el, f))))
+    obj = A.layer(); paste_h(obj, HON, HH, HX, HB, rot=-8, bri=1.10, sat=1.28)
+    items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .72)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .95)), dx=.04, dy=.03, minh=.88, rot=2, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.085, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Филя', 'Топа']; rim = (255, 226, 170); rk = .5
+    SPX = (HX, HB - HH * .95)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -1030,6 +1050,23 @@ if N in ('70', '70b'):   # «зевота прыгает»: дуга из кру
         u = q / 10; x = xa + (xb - xa) * u; y = (1 - u) ** 2 * ya + 2 * u * (1 - u) * (2 * top_ - (ya + yb) / 2) + u * u * yb
         rr = BH * (.010 + .012 * math.sin(math.pi * u))
         d.ellipse([x * BW - rr - 3 * S, y * BH - rr - 3 * S, x * BW + rr + 3 * S, y * BH + rr + 3 * S], fill=(255, 130, 60, 235)); d.ellipse([x * BW - rr, y * BH - rr, x * BW + rr, y * BH + rr], fill=(255, 255, 255, 255))
+    cv.alpha_composite(L)
+if N in ('71', '71b'):   # нити мёда от горлышка горшка к лапе Топы (поверх): толстые у концов, тонкие в середине, провисают; капля стекает
+    r = R['Топа']; im_ = r['im']; a_ = np.asarray(im_.split()[3]) > 120; ys, xs = np.nonzero(a_); bb = im_.getbbox(); sc = r['h'] * BH / (bb[3] - bb[1])
+    top = ys < bb[1] + (bb[3] - bb[1]) * .45; k_ = xs[top].min(); sel = top & (np.abs(xs - k_) < im_.width * .07)   # кончик поднятой левой лапы
+    PX = BW * r['cx'] + (xs[sel].mean() - (bb[0] + bb[2]) / 2) * sc; PY = BH * r['bottom'] - (bb[3] - ys[sel].mean()) * sc
+    GX, GY = BW * (HX + float(os.environ.get('V6_GX', .060))), BH * (HB - HH * float(os.environ.get('V6_GY', .675)))
+    L = A.layer(); d = ImageDraw.Draw(L)
+    def nit(x0, y0, x1, y1, sag, w0, w1, col):
+        for q in range(241):
+            u = q / 240; x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u + sag * BH * 4 * u * (1 - u)
+            w = (w1 + (w0 - w1) * (2 * abs(u - .5)) ** 2.2) * S; d.ellipse([x - w, y - w, x + w, y + w], fill=col)
+    ST = ((0, -.030, -.010, -.028, .030, 15, 6), (.006, .010, 0, .002, .075, 18, 7.5), (.0, .055, .006, .034, .125, 15, 5.5))
+    for (ax, ay, bx, by, sg_, w0, w1) in ST: nit(GX + ax * BW, GY + ay * BH, PX + bx * BW, PY + by * BH, sg_, w0 + 4, w1 + 3.5, (150, 78, 6, 235))
+    d.ellipse([PX - 34 * S, PY - 30 * S, PX + 30 * S, PY + 34 * S], fill=(150, 78, 6, 235)); d.ellipse([PX - 30 * S, PY - 26 * S, PX + 26 * S, PY + 30 * S], fill=(255, 176, 24, 255))   # мёд на лапе
+    for (ax, ay, bx, by, sg_, w0, w1) in ST: nit(GX + ax * BW, GY + ay * BH, PX + bx * BW, PY + by * BH, sg_, w0, w1, (255, 176, 24, 255))
+    for (ax, ay, bx, by, sg_, w0, w1) in ST: nit(GX + ax * BW, GY + ay * BH - 4 * S, PX + bx * BW, PY + by * BH - 4 * S, sg_, w0 * .30, w1 * .34, (255, 236, 150, 255))
+    mx, my = (GX + PX) / 2, (GY + PY) / 2 + BH * .165; nit(mx, my, mx, my + BH * .06, 0, 7, 5, (255, 176, 24, 255)); d.ellipse([mx - 15 * S, my + BH * .05, mx + 15 * S, my + BH * .05 + 36 * S], fill=(255, 176, 24, 255), outline=(150, 78, 6, 235), width=int(3 * S)); d.ellipse([mx - 8 * S, my + BH * .05 + 8 * S, mx - 1 * S, my + BH * .05 + 17 * S], fill=(255, 244, 190, 255))
     cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
