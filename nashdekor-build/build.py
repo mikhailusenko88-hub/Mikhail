@@ -14,6 +14,8 @@ import json, os, re, sys, html, datetime, shutil, hashlib
 from urllib.parse import quote   # артикул в ссылке ?panel= — «GS 2» → GS%202 (30.11.2026)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from shapes import SHAPE   # форма профиля словами (16.12.2026)
 SITE = os.path.join(os.path.dirname(HERE), "0f7s1eez")
 BASE = "https://nashdekor.ru"
 TODAY = datetime.date.today().isoformat()
@@ -224,6 +226,7 @@ def faq_extra(code):
                 "Если нужной модели нет на складе — привезём под заказ, срок 3–4 недели."))
     return out
 
+WOOD_SHORT = {"2": "2 рейки", "3": "3 рейки", "5": "5 реек"}
 WOOD_NAMES = {"2": "две широкие ламели", "3": "три ламели", "5": "пять узких ламелей"}
 
 def slug(a): return a.lower().replace("/", "-").replace(" ", "")
@@ -398,7 +401,18 @@ def lead_form(x=None):
             '<div class="err" id="lErr" hidden></div><button class="btn" type="submit" id="lSend">Отправить заявку</button><div id="lDone" hidden></div></form></div></div></section>'
             % (ROOT, prod, seg, ROOT, ROOT, ROOT))
 
-def card(x, root):
+def shape_of(x):   # короткая форма профиля: у белых панелей — первое слово описания, у остальных — shapes.py
+    if x["c"] == "panel": return x["d"].split(",")[0]
+    return SHAPE.get(x["a"], ("", ""))[0]
+def card_d(x, short):
+    """Подпись карточки в сетке. short — в блоках «С этим берут» и «Ещё в разделе» на странице товара: форма и размер без повторов
+    «дюрополимер, ударопрочный, влагостойкий…» у каждого из 9–10 соседей (16.12.2026: из-за них страницы товаров совпадали на 77–94 %)."""
+    f = shape_of(x)
+    if x["c"] in CUSTOM: return x["d"]
+    if not short: return (f + ", " + x["d"]) if f and x["c"] != "panel" else x["d"]
+    if x["c"] == "color": return "%s, %s, %s" % (decor_name(x), WOOD_SHORT.get(series(x), "рейки"), dims(x))
+    return dims(x) + (", " + f if f else "")   # размер первым: на телефоне в карточке видно две строки
+def card(x, root, short=False):
     ph = photo(x["a"])
     img = ('<img src="%s%s" alt="%s %s" loading="lazy" width="790" height="449">' % (root, ph, esc(KIND[x["c"]]), esc(x["a"]))) if ph else ""
     price = ('<b class="num">%s ₽</b>' % fmt(x["r"])) if x.get("r") else "<b>По запросу</b>"
@@ -412,7 +426,7 @@ def card(x, root):
                ("/" + esc(ph)) if ph else "", root, slug(x["a"])))
     return ('<div class="card" data-p="%s"><a class="cl" href="%sp/%s/"><div class="sw" data-c="%s">%s</div><div class="in"><div class="eyebrow">%s</div><div class="art">%s</div><div class="d">%s</div>'
             '<div class="price">%s<small>%s</small><small class="%s">%s</small></div></div></a>%s</div>'
-            % (esc(x["a"]), root, slug(x["a"]), x["c"], img, esc(KIND[x["c"]]), esc(x["a"]), esc(x["d"]), price, per,
+            % (esc(x["a"]), root, slug(x["a"]), x["c"], img, esc(KIND[x["c"]]), esc(x["a"]), esc(card_d(x, short)), price, per,
                stock_cls(x["a"]), stock_txt(x["a"]), cadd))
 
 # ---------- тексты «о товаре» ----------
@@ -423,12 +437,19 @@ def about_custom(x):
     out.append("<p>В упаковке %d шт. Наличие в Санкт-Петербурге или под заказ; доставка по СПб и Ленобласти, в другие города — транспортной компанией.</p>" % x["b"])
     return "".join(out)
 
+def shape_txt(x):
+    t = SHAPE.get(x["a"], ("", ""))[1]
+    return " " + esc(t) if t else ""
 def about(x):
     c, a = x["c"], x["a"]
     if c in CUSTOM: return about_custom(x)
     out = []
     if c == "panel":
-        out.append("<p>%s — стеновая реечная панель ARTDEC (декоративные рейки для стен, ламели) из дюрополимера, %s. Длина 3 м закрывает стену до потолка без горизонтального стыка; при большей высоте панели стыкуются по длине. Куда ставят: ТВ-зона, изголовье кровати, прихожая, стена за диваном, перегородки.</p>" % (esc(a), esc(x["d"].split(",")[0])))
+        out.append("<p>%s — стеновая реечная панель ARTDEC (декоративные рейки для стен, ламели) из дюрополимера, %s.%s %s Куда ставят: ТВ-зона, изголовье кровати, прихожая, стена за диваном, перегородки.</p>" % (esc(a), esc(x["d"].split(",")[0]), shape_txt(x),
+                   # 16.12.2026: у A201 (2 м) и A201/2 (2,4 м) стояло «Длина 3 м закрывает стену до потолка»
+                   "Длина 3 м закрывает стену до потолка без горизонтального стыка; при большей высоте панели стыкуются по длине." if x["l"] >= 2700 else
+                   "Длина %s м — для полосы или нижней части стены; если вести до потолка, панели стыкуют по длине." % ("%g" % (x["l"] / 1000.0)).replace(".", ",")))
+        out.append(diff_html(x))
         out.append("<p>Панель поставляется белой, под покраску: красится в любой цвет вместе со стеной, стыки между панелями шпаклюются. Монтаж на клей (жидкие гвозди), в среднем один тюбик на 5 панелей.</p>")
         out.append("<p><b>Сколько нужно:</b> ширина стены ÷ %d мм = число панелей в ряд, плюс запас 10%% на подрезку. Точный расчёт с плинтусом и карнизом — в <a href=\"%s?panel=%s#calc\" style=\"color:var(--ink)\">3D-расчёте стены</a>.</p>" % (x["w"], ROOT, esc(quote(a))))
     elif c == "color":
@@ -441,19 +462,22 @@ def about(x):
     elif c == "mold":
         extra = " Сзади — канал под кабель." if "канал" in x["d"] else ""
         extra += " Универсальный профиль: подходит как молдинг, плинтус или наличник." if "наличник" in x["d"] else ""
-        out.append("<p>%s — настенный декоративный молдинг ARTDEC из дюрополимера под покраску, %s.%s Из него собирают рамки и панно на стенах, закрывают стык обоев и покраски, делят стену на зоны.</p>" % (esc(a), dims(x), extra))
+        out.append("<p>%s — настенный декоративный молдинг ARTDEC из дюрополимера под покраску, %s.%s%s Из него собирают рамки и панно на стенах, закрывают стык обоев и покраски, делят стену на зоны.</p>" % (esc(a), dims(x), shape_txt(x), extra))
+        out.append(diff_html(x))
         out.append("<p>Молдинг поставляется белым и красится вместе со стеной или в контрастный цвет. Монтаж на клей (жидкие гвозди), углы запиливаются под 45°. Для рамки считайте периметр плюс запас на подрезку.</p>")
     elif c == "plinth":
-        led = " Паз под LED-ленту — подсветка пола." if "LED" in x["d"] else ""
-        out.append("<p>%s — напольный плинтус ARTDEC из дюрополимера под покраску высотой %d мм, толщина %d мм, длина 2 м.%s Не крошится, не боится влажной уборки; красится в цвет стен, дверей или в контраст.</p>" % (esc(a), x["w"], x["t"], led))
+        led = " Подсветка — вдоль пола." if "LED" in x["d"] else ""
+        out.append("<p>%s — напольный плинтус ARTDEC из дюрополимера под покраску высотой %d мм, толщина %d мм, длина 2 м.%s%s Не крошится, не боится влажной уборки; красится в цвет стен, дверей или в контраст.</p>" % (esc(a), x["w"], x["t"], shape_txt(x), led))
         out.append(diff_html(x))
         out.append("<p>Монтаж на клей (жидкие гвозди), углы запиливаются под 45°. Сколько нужно: периметр комнаты без дверных проёмов ÷ 2 м, плюс запас 10%% на подрезку. В коробке %d шт.</p>" % x["b"])
     elif c == "cornice":
-        led = " Ниша под LED-ленту — скрытая подсветка, «парящий» потолок." if "LED" in x["d"] else ""
-        out.append("<p>%s — потолочный плинтус (карниз) ARTDEC из дюрополимера под покраску, %s.%s Закрывает стык стены и потолка, подходит и для натяжного потолка (клеится к стене); красится в цвет потолка или стен.</p>" % (esc(a), dims(x), led))
+        led = " Подсветка скрытая — эффект «парящего» потолка." if "LED" in x["d"] else ""
+        out.append("<p>%s — потолочный плинтус (карниз) ARTDEC из дюрополимера под покраску, %s.%s%s Закрывает стык стены и потолка, подходит и для натяжного потолка (клеится к стене); красится в цвет потолка или стен.</p>" % (esc(a), dims(x), shape_txt(x), led))
+        out.append(diff_html(x))
         out.append("<p>Монтаж на клей, углы запиливаются под 45°. Сколько нужно: периметр потолка ÷ 2 м, плюс запас 10%% на подрезку. В коробке %d шт.</p>" % x["b"])
     else:
-        out.append("<p>%s — декоративный уголок ARTDEC из дюрополимера под покраску для внешних углов, %s. Закрывает торцы реечных панелей и обоев на углу и защищает угол от сколов.</p>" % (esc(a), dims(x)))
+        out.append("<p>%s — декоративный уголок ARTDEC из дюрополимера под покраску для внешних углов, %s.%s Закрывает торцы реечных панелей и обоев на углу и защищает угол от сколов.</p>" % (esc(a), dims(x), shape_txt(x)))
+        out.append(diff_html(x))
         out.append("<p>Монтаж на клей (жидкие гвозди). Сколько нужно: высота угла ÷ 2 м на каждый внешний угол. В коробке %d шт.</p>" % x["b"])
     if x.get("r") and out:   # 10.12.2026 («да» Михаила): цена второй фразой — по запросу с артикулом Яндекс берёт сниппет из начала «О товаре»
         i = out[0].find(". ")
@@ -473,6 +497,13 @@ def plinth_near(x, k):
     return sorted(pl, key=lambda y: (abs(y["w"] - x["w"]), abs(y["t"] - x["t"]), y["w"], y["t"]))[:k]
 def color_same_decor(x):
     return [y for y in CAT if y["c"] == "color" and y["a"] != x["a"] and decor_name(y) == decor_name(x)]
+def near_txt(y, size=True):   # «A701 (100×14 мм — классический, полочка и валик вверху)»
+    f = re.sub(r" \(([^)]*)\)", r", \1", shape_of(y)); sz = "%d×%d мм" % (y["w"], y["t"]) if size else ""   # скобки внутри скобок — запятой
+    if y["l"] != (3000 if y["c"] in ("panel", "color") else 2000): f += ", длина %s м" % ("%g" % (y["l"] / 1000.0)).replace(".", ",")
+    return "%s (%s)" % (plink(y), " — ".join(z for z in (sz, esc(f)) if z)) if (sz or f) else plink(y)
+def same_kind(x): return [y for y in CAT if y["c"] == x["c"]]
+def nearest(x, k, skip=()):
+    return sorted([y for y in same_kind(x) if y["a"] != x["a"] and y not in skip], key=lambda y: (abs(y["w"] - x["w"]), abs(y["t"] - x["t"]), y["w"], y["t"]))[:k]
 SERIES_LOOK = {"2": "рельеф крупнее", "5": "рисунок мельче и строже"}
 def diff_html(x):
     c, a, sent = x["c"], x["a"], []
@@ -480,7 +511,7 @@ def diff_html(x):
         pl = [y for y in CAT if y["c"] == "plinth"]
         tw = [y for y in pl if y["a"] != a and y["w"] == x["w"] and y["t"] == x["t"]]
         parts = []
-        if tw: parts.append("такой же размер %d×%d мм у %s — отличаются формой профиля (сравните сечения)" % (x["w"], x["t"], ", ".join(plink(y) for y in tw)))
+        if tw: parts.append("такой же размер %d×%d мм у %s, но форма другая — сравните сечения" % (x["w"], x["t"], ", ".join(near_txt(y, False) for y in tw)))
         ws = [y["w"] for y in pl]
         if x["w"] == max(ws) and ws.count(x["w"]) == 1: parts.append("самый высокий в каталоге")
         elif x["w"] == min(ws) and ws.count(x["w"]) == 1: parts.append("самый низкий в каталоге")
@@ -491,15 +522,42 @@ def diff_html(x):
         w = x["w"]
         sent.append("высота %d мм — %s" % (w, "для комнат с потолком до 2,6 м" if w <= 80 else "для потолков 2,7–3 м" if w <= 115 else "для потолков от 3 м и классических интерьеров"))
         near = [y for y in plinth_near(x, 4 + len(tw)) if y not in tw][:4]
-        sent.append("рядом по размеру: %s" % ", ".join("%s (%d×%d)" % (plink(y), y["w"], y["t"]) for y in near))
+        sent.append("рядом по размеру: %s" % ", ".join(near_txt(y) for y in near))
     elif c == "color":
         sd = color_same_decor(x)
         if sd: sent.append("тот же декор «%s» — %s: %s" % (esc(decor_name(x)), ("в серии %s" % series(sd[0])) if len(sd) == 1 else "в других сериях", ", ".join("%s (%s, толщина %d мм)" % (plink(y), WOOD_NAMES.get(series(y), "ламели"), y["t"]) for y in sd)))
         else: sent.append("декор «%s» — только в серии %s" % (esc(decor_name(x)), series(x)))
         look = SERIES_LOOK.get(series(x))
         sent.append("у %s — %s, толщина %d мм%s" % (esc(a), WOOD_NAMES.get(series(x), "ламели"), x["t"], (": " + look) if look else ""))
-    else:
-        return ""
+    elif c == "panel":   # 16.12.2026: у белых панелей, молдингов, карнизов и уголков сравнения не было
+        al = same_kind(x); ts = [y["t"] for y in al]; ws = [y["w"] for y in al]
+        tw = [y for y in al if y["a"] != a and (y["w"], y["t"], y["l"]) == (x["w"], x["t"], x["l"])]
+        if tw: sent.append("такой же размер %d×%d мм у %s — выбирайте по рисунку" % (x["w"], x["t"], ", ".join(near_txt(y, False) for y in tw)))
+        if x["t"] == max(ts): sent.append("самый глубокий рельеф среди белых панелей — %d мм" % x["t"])
+        elif x["t"] == min(ts): sent.append("самая тонкая из белых панелей — %d мм" % x["t"])
+        else: sent.append("толщина %d мм; глубже рельеф у %s" % (x["t"], ", ".join(near_txt(y) for y in al if y["t"] == max(ts))))
+        if x["w"] == max(ws): sent.append("самая широкая — меньше стыков на стене")
+        n3 = -(-3000 // x["w"])
+        sent.append("на 3 м стены — %d шт в ряд без запаса" % n3)
+        sent.append("рядом по ширине: %s" % ", ".join(near_txt(y) for y in nearest(x, 3, tw)))
+    elif c == "mold":
+        al = same_kind(x); ws = [y["w"] for y in al]; w = x["w"]
+        tw = [y for y in al if y["a"] != a and (y["w"], y["t"]) == (w, x["t"])]
+        if tw: sent.append("такой же размер %d×%d мм у %s" % (w, x["t"], ", ".join(near_txt(y, False) for y in tw)))
+        if w == min(ws): sent.append("самый узкий молдинг в каталоге")
+        elif w == max(ws): sent.append("самый широкий молдинг в каталоге")
+        # ширина под задачу — как в статье «Молдинги на стене в интерьере»
+        sent.append("ширина %d мм — %s" % (w, "для тонких рамок и нескольких рамок на стене, в спальню и коридор" if w <= 27 else
+                                           "для одной-двух крупных рамок и деления стены по высоте" if w <= 55 else "для широкой рамки-портала и стены с высоким потолком"))
+        sent.append("рядом по ширине: %s" % ", ".join(near_txt(y) for y in nearest(x, 4, tw)))
+    elif c == "cornice":
+        ws = sorted(y["w"] for y in same_kind(x)); w = x["w"]
+        sent.append("высота по стене %d мм — %s" % (w, "самый узкий из потолочных плинтусов: тонкая линия под потолком" if w == ws[0] else "самый высокий из потолочных плинтусов: для высоких комнат" if w == ws[-1] else "средний размер"))
+        sent.append("другие: %s" % ", ".join("%s (%d мм — %s)" % (plink(y), y["w"], esc(shape_of(y))) for y in same_kind(x) if y["a"] != a))
+    elif c == "corner":
+        ot = [y for y in same_kind(x) if y["a"] != a]
+        if ot: sent.append("полки %d×%d мм; есть ещё %s" % (x["w"], x["t"], ", ".join(near_txt(y) for y in ot)))
+    if not sent: return ""
     t = ". ".join([sent[0]] + [z[:1].upper() + z[1:] for z in sent[1:]]) + "."
     return "<p><b>Чем отличается от похожих:</b> %s</p>" % t
 
@@ -582,6 +640,7 @@ def product_page(x):
                "description": x["d"], "url": url,
                "additionalProperty": [{"@type": "PropertyValue", "name": "Ширина", "value": x["w"], "unitText": "мм"}, {"@type": "PropertyValue", "name": "Толщина", "value": x["t"], "unitText": "мм"},
                                       {"@type": "PropertyValue", "name": "Длина", "value": x["l"], "unitText": "мм"}, {"@type": "PropertyValue", "name": "В коробке", "value": x["b"], "unitText": "шт"}]}
+    if not is_wood and not custom and shape_of(x): ld_prod["additionalProperty"].append({"@type": "PropertyValue", "name": "Форма профиля", "value": shape_of(x)})
     if c in GPC: ld_prod["category"] = {"@type": "CategoryCode", "codeValue": GPC[c], "inCodeSet": GPC_SET}
     if ph: ld_prod["image"] = [og_img] + [BASE + "/img/2x/" + f for f in GALLERY.get(a, [])]
     if x.get("r"): ld_prod["offers"] = {"@type": "Offer", "url": url, "priceCurrency": "RUB", "price": x["r"], "availability": stock_ld(a),
@@ -652,6 +711,7 @@ def product_page(x):
              ("Покрытие", ("%s, красить не нужно" if x["d"].startswith("декор") else "декор «%s», красить не нужно") % x["d"].split(",")[0] if is_wood else "белый грунт, под покраску"),
              ("Производитель", "ARTDEC (ТОО «Art Dec», Алматы, Казахстан)"),
              ("Система качества производителя", "сертифицирована по ISO 9001:2015")]   # сертификат KZ.Q.02.0467.C23.04998 до 23.02.2027
+    if not custom and not is_wood and shape_of(x): specs.insert(2, ("Форма профиля", shape_of(x)))   # 16.12.2026
     if "LED" in x["d"]: specs.append(("Подсветка", "паз под LED-ленту"))
     if "канал" in x["d"]: specs.append(("Кабель-канал", "есть, сзади"))
     specs_html = '<div class="specs"><h2>Характеристики</h2><table>%s</table></div>' % "".join("<tr><td>%s</td><td>%s</td></tr>" % (esc(k), esc(v)) for k, v in specs)
@@ -698,7 +758,7 @@ def product_page(x):
         rel = (same[i + 1:] + same[:i])[:6]
     else: rel = rel[:6]
     related = ('<section class="rel"><div class="wrap"><h2>Ещё в разделе «%s»</h2><div class="grid">%s</div>'
-               '<p class="more"><a class="btn ghost" href="%scatalog/%s/">Весь раздел</a></p></div></section>' % (esc(catc[2]), "".join(card(y, ROOT) for y in rel), ROOT, catc[1])) if rel else ""
+               '<p class="more"><a class="btn ghost" href="%scatalog/%s/">Весь раздел</a></p></div></section>' % (esc(catc[2]), "".join(card(y, ROOT, True) for y in rel), ROOT, catc[1])) if rel else ""
 
     data = {"root": ROOT, "item": x, "kind": KIND[c], "photo": ph, "mask": False,   # маски были под старые фото карнизов; новые фото — белое изделие на тёмном фоне, маска не нужна
             
@@ -750,7 +810,7 @@ def buy_with(x):
     why = {"corner": "закрыть торцы панелей на внешнем углу", "plinth": "плинтус в тот же цвет, что и стена", "cornice": "стык стены и потолка",
            "mold": "рамки и панно на соседней стене", "panel": "реечная панель к уголку"}
     return ('<section class="rel with"><div class="wrap"><h2>С этим берут</h2><p class="note">Что обычно докупают вместе с %s (%s): %s.</p><div class="grid">%s</div></div></section>'
-            % (esc(a), esc(KIND[c].lower()), "; ".join(sorted({why.get(y["c"], y["c"]) for y in items})), "".join(card(y, ROOT) for y in items)))
+            % (esc(a), esc(KIND[c].lower()), "; ".join(sorted({why.get(y["c"], y["c"]) for y in items})), "".join(card(y, ROOT, True) for y in items)))
 
 # ---------- страница раздела ----------
 def category_page(code, sl, menu, h1, intro, ctitle, cdesc):
