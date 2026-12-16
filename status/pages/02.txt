@@ -1,36 +1,63 @@
-URL: https://t.me/+I1mspjDeytViYjli
+URL: https://normativ.kontur.ru/document?moduleId=8&documentId=500198
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Wed, 16 Dec 2026 05:58:11 GMT
+Date: Wed, 16 Dec 2026 06:01:53 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 11399
+Content-Length: 26510
 Connection: close
-Set-Cookie: stel_ssid=478dba496eca0bd89c_9405405718777779655; expires=Thu, 17 Dec 2026 05:58:11 GMT; path=/; samesite=None; secure; HttpOnly
+Cache-Control: no-store, no-cache
+Expires: -1
 Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: ALLOW-FROM https://web.telegram.org
-Content-Security-Policy: frame-ancestors https://web.telegram.org
-Strict-Transport-Security: max-age=35768000
+Set-Cookie: sticky=b3f5fa34-169e-4b47-8dbb-63f11200103b; domain=www.kontur-extern.ru; path=/; httponly
+Set-Cookie: Normativ.Sid=beb7d9cc49a34f8c933357c220aa8c8c; path=/; secure; HttpOnly; SameSite=Lax
+Set-Cookie: Normativ.UserMarker=69ef14dd882b497c9fe9faaa746d1ac2; expires=Thu, 03-Dec-2076 06:01:53 GMT; path=/
+X-Kontur-Trace-Id: f0f7672752b2d5889980577896ea14da
+Context-Globals: FgAAAHZvc3Rvay50cmFjaW5nLmNvbnRleHRJAAAAZjBmNzY3MjctNTJiMi1kNTg4LTk5ODAtNTc3ODk2ZWExNGRhOzUwMjExZTQzLWU0YzQtMGI4NC1mNzM1LWYxNmZhODg2YmIwMBcAAAB2b3N0b2sucmVxdWVzdC5wcmlvcml0eQgAAABPcmRpbmFyeQ==
+X-Content-Type-Options: nosniff
+X-Frame-Options: ALLOW-FROM https://ia.kontur.ru/,deny
+X-XSS-Protection: 1; mode=block,0
+Content-Security-Policy: default-src 'self'; child-src 'self' blob: https://*.kontur.ru https://mc.yandex.ru https://mc.yandex.az https://mc.yandex.by https://mc.yandex.co.il https://mc.yandex.com https://mc.yandex.com.am https://mc.yandex.com.ge https://mc.yandex.com.tr https://mc.yandex.ee https://mc.yandex.fr https://mc.yandex.kg https://mc.yandex.kz https://mc.yandex.lt https://mc.yandex.lv https://mc.yandex.md https://mc.yandex.tj https://mc.yandex.tm https://mc.yandex.uz https://mc.webvisor.com https://mc.webvisor.org https://yastatic.net wss://mc.yandex.ru wss://mc.yandex.az wss://mc.yandex.by wss://mc.yandex.co.il wss://mc.yandex.com wss://mc.yandex.com.am wss://mc.yandex.com.ge wss://mc.yandex.com.tr wss://mc.yandex.ee wss://mc.yandex.fr wss://mc.yandex.kg wss://mc.yandex.kz wss://mc.yandex.lt wss://mc.yandex.lv wss://mc.yandex.md wss://mc.yandex.tj wss://mc.yandex.tm wss://mc.yandex.uz wss://mc.webvisor.com wss://mc.webvisor.org; connect-src 'self' chrome-extension https://*.kontur.host https://*.kontur.ru wss://*.kontur.ru/ https://*.skbkontur.ru https://mc.yandex.ru https://mc.yandex.az https://mc.yandex.by https://mc.yandex.co.il https://mc.yandex.com https://mc.yandex.com.am https://mc.yandex.com.ge https://mc.yandex.com.tr https://mc.yandex.ee https://mc.yandex.fr https://mc.yandex.kg https://mc.yandex.kz https://mc.yandex.lt https://mc.yandex.lv https://mc.yandex.md https://mc.yandex.tj https://mc.yandex.tm https://mc.yandex.uz https://mc.webvisor.com https://mc.webvisor.org https://yastatic.net wss://mc.yandex.ru wss://mc.yandex.az wss://mc.yandex.by wss://mc.yandex.co.il wss://mc.yandex.com wss://mc.yandex.com.am wss://mc.yandex.com.ge wss://mc.yandex.com.tr wss://mc.yandex.ee wss://mc.yandex.fr wss://mc.yandex.kg wss://mc.yandex.kz wss://mc.yandex.lt wss://mc.yandex.lv wss://mc.yandex.md wss://mc.yandex.tj wss://mc.yandex.tm wss://mc.yandex.uz wss://mc.webvisor.com wss://mc.webvisor.org; font-src 'self' data: blob: https://*.kontur.ru; frame-src 'self' https://*.kontur.ru https://mc.yandex.ru https://mc.yandex.az https://mc.yandex.by https://mc.yandex.co.il https://mc.yandex.com https://mc.yandex.com.am https://mc.yandex.com.ge https://mc.yandex.com.tr https://mc.yandex.ee https://mc.yandex.fr https://mc.yandex.kg https://mc.yandex.kz https://mc.yandex.lt https://mc.yandex.lv https://mc.yandex.md https://mc.yandex.tj https://mc.yandex.tm https://mc.yandex.uz https://mc.webvisor.com https://mc.webvisor.org https://yastatic.net wss://mc.yandex.ru wss://mc.yandex.az wss://mc.yandex.by wss://mc.yandex.co.il wss://mc.yandex.com wss://mc.yandex.com.am wss://mc.yandex.com.ge wss://mc.yandex.com.tr wss://mc.yandex.ee wss://mc.yandex.fr wss://mc.yandex.kg wss://mc.yandex.kz wss://mc.yandex.lt wss://mc.yandex.lv wss://mc.yandex.md wss://mc.yandex.tj wss://mc.yandex.tm wss://mc.yandex.uz wss://mc.webvisor.com wss://mc.webvisor.org; frame-ancestors kontur.ru *.kontur.ru b-kontur.ru *.b-kontur.ru e-kontur.ru *.e-kontur.ru kontur-extern.ru *.kontur-extern.ru testkontur.ru *.testkontur.ru; img-src 'self' file data: blob: https://*.kontur.ru https://kontur.ru https://mc.yandex.ru https://mc.yandex.az https://mc.yandex.by https://mc.yandex.co.il https://mc.yandex.com https://mc.yandex.com.am https://mc.yandex.com.ge https://mc.yandex.com.tr https://mc.yandex.ee https://mc.yandex.fr https://mc.yandex.kg https://mc.yandex.kz https://mc.yandex.lt https://mc.yandex.lv https://mc.yandex.md https://mc.yandex.tj https://mc.yandex.tm https://mc.yandex.uz https://mc.webvisor.com https://mc.webvisor.org https://yastatic.net wss://mc.yandex.ru wss://mc.yandex.az wss://mc.yandex.by wss://mc.yandex.co.il wss://mc.yandex.com wss://mc.yandex.com.am wss://mc.yandex.com.ge wss://mc.yandex.com.tr wss://mc.yandex.ee wss://mc.yandex.fr wss://mc.yandex.kg wss://mc.yandex.kz wss://mc.yandex.lt wss://mc.yandex.lv wss://mc.yandex.md wss://mc.yandex.tj wss://mc.yandex.tm wss://mc.yandex.uz wss://mc.webvisor.com wss://mc.webvisor.org; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.kontur.host https://*.kontur.ru https://*.skbkontur.ru https://mc.yandex.ru https://mc.yandex.az https://mc.yandex.by https://mc.yandex.co.il https://mc.yandex.com https://mc.yandex.com.am https://mc.yandex.com.ge https://mc.yandex.com.tr https://mc.yandex.ee https://mc.yandex.fr https://mc.yandex.kg https://mc.yandex.kz https://mc.yandex.lt https://mc.yandex.lv https://mc.yandex.md https://mc.yandex.tj https://mc.yandex.tm https://mc.yandex.uz https://mc.webvisor.com https://mc.webvisor.org https://yastatic.net wss://mc.yandex.ru wss://mc.yandex.az wss://mc.yandex.by wss://mc.yandex.co.il wss://mc.yandex.com wss://mc.yandex.com.am wss://mc.yandex.com.ge wss://mc.yandex.com.tr wss://mc.yandex.ee wss://mc.yandex.fr wss://mc.yandex.kg wss://mc.yandex.kz wss://mc.yandex.lt wss://mc.yandex.lv wss://mc.yandex.md wss://mc.yandex.tj wss://mc.yandex.tm wss://mc.yandex.uz wss://mc.webvisor.com wss://mc.webvisor.org; style-src 'self' 'unsafe-inline' https://*.kontur.ru https://kontur.ru; report-uri https://frontreport-relay.kontur.host/csp/
+Strict-Transport-Security: max-age=31536000
+X-Powered-By: ASP.NET
+X-Kontur-Dont-Retry: True
+Dont-Retry: True
+NEL: {"report_to":"nel","max_age":2592000,"include_subdomains":false}
+Report-To: {"group":"nel","max_age":2592000,"endpoints":[{"url":"https://nel.kontur-report.ru/network-error"}]}
+Set-Cookie: ngtoken=LhHLmmsiKVGjPZDPBvO6Ag==; expires=Tue, 11-Sep-29 06:01:53 GMT; domain=.kontur-extern.ru; path=/; secure; samesite=none
 
-Telegram: Join Group Chat 
- Download for Mac
- КлубКомплект - дизайнеры ищут поставщиков 
- 6 744 members, 1 018 online
- Все вопросы +79266366339, Вероника Минаева. Сайт Клуба www.clubcomplect.ru
- Join Group 
-You are invited to the group КлубКомплект - дизайнеры ищут поставщиков . Click above to join.
+Письмо ФАС РФ от 18.06.2026 N АТ/61279/26 — Редакция от 18.06.2026 — Контур.Экстерн 
+ Реквизиты документа 
+ Вид Письмо Принят ФАС РФ 18.06.2026 Номер АТ/61279/26 Редакция от 18.06.2026 Статус Действует Опубликован На момент включения в базу документ опубликован не был 
+ Письмо ФАС РФ от 18.06.2026 N АТ/61279/26
+ "О рассмотрении обращения"
+ ФЕДЕРАЛЬНАЯ АНТИМОНОПОЛЬНАЯ СЛУЖБА
+ ПИСЬМО
+ от 18 июня 2026 г. N АТ/61279/26
+ О РАССМОТРЕНИИ ОБРАЩЕНИЯ
+ ФАС России, рассмотрев обращение в рамках своей компетенции о разъяснении положений Федерального закона от 13.03.2006 N 38-ФЗ "О рекламе" (далее - Федеральный закон "О рекламе"), сообщает.
+ Согласно подпункту "б" пункта 2 постановления Правительства Российской Федерации от 24.07.2025 N 1087 "Об утверждении критериев отнесения к рекламе информации, распространяемой на отдельных информационных ресурсах в информационно-телекоммуникационной сети "Интернет" к справочно-информационным или аналитическим материалам относится информация, включенная в каталог товаров (работ, услуг), то есть сгруппированная по определенным рубрикам без нарушения визуального единообразия и единого стиля представления информации в соответствующей рубрике, представляющая собой однотипный набор кратких информационных сведений о лицах и производимых или реализуемых ими товарах (выполняемых работах, оказываемых услугах).
+ Учитывая вышеизложенное, информация об организациях, выполненная в едином стиле, размещенная в карточках таких организаций на сайте агрегатора (каталога) информации (в том числе в сервисах "2GIS" и "Яндекс.Карты") среди таких же однородных сведений, является справочно-информационной и не может быть признана рекламой, если данная информация, включенная в каталог товаров (услуг), сгруппирована по определенным рубрикам без нарушения визуального единообразия и единого стиля представления информации в соответствующей рубрике и представляет собой однотипный набор кратких информационных сведений о лицах и производимых или реализуемых ими товарах. На такую информацию требования Федерального закона "О рекламе" не распространяются.
+ Вопросы и подходы разграничения рекламы и иной информации, в том числе в информационно-телекоммуникационной сети "Интернет", содержатся в пункте 9 Руководства по соблюдению обязательных требований "Понятие рекламы", утвержденного приказом ФАС России от 14.11.2023 N 821/23, в котором, в частности, отмечается, что не является рекламой информация о товарах, размещенная на официальном сайте производителя таких товаров (лица, оказывающего услуги), на страницах производителя таких товаров (услуг) в социальных сетях в информационно-телекоммуникационной сети "Интернет", в официальном приложении для мобильных устройств, если указанные сведения предназначены для информирования посетителей сайта, соответствующей страницы в социальной сети, мобильного приложения об ассортименте своих товаров (услуг), условиях их приобретения, ценах и скидках, правилах пользования.
+ Однако в отдельных случаях, когда размещаемая на сайте, на странице в социальных сетях, или в приложении для мобильного устройства продавца товаров разных производителей информация направлена не столько на информирование потребителя об ассортименте предлагаемых товаров, работ, услуг или деятельности компании, в том числе о контрагентах (партнерах) данной компании, сколько на привлечение внимания к конкретному товару, работе, услуге и их выделение среди однородных товаров, работ, услуг (например, путем размещения стационарного баннера, размещаемого на каждой странице сайта и не связанного с содержанием таких страниц и т.п.), такая информация может быть признана рекламой, и на такую информацию распространяются требования Федерального закона "О рекламе".
+ Информация о существующих способах оплаты, в частности пополнении/переводе денежных средств посредством электронных кошельков в специальных разделах сервиса, о программе лояльности, размещаемая на страницах производителя таких товаров (услуг) в социальных сетях в информационно-телекоммуникационной сети "Интернет", в официальном приложении для мобильных устройств, может признаваться справочно-информационной, если размещенная информация не формирует интерес непосредственно к партнерам и они не являются самостоятельными объектами рекламирования.
+ Следует отметить, что вопрос отнесения информации к рекламе или иной информации, не являющейся рекламой, решается в каждом конкретном случае исходя из содержания такой информации и всех обстоятельств ее размещения.
+ В целях соблюдения требований части 3 статьи 28 Федерального закона "О рекламе" при размещении рекламы услуг, связанных с предоставлением потребительского кредита (займа), пользованием им и погашением указанного кредита (займа), содержащей информацию о процентных ставках, необходимо в такой рекламе размещать информацию о диапазонах значений полной стоимости потребительского кредита (займа), определенных с учетом требований Федерального закона от 21.12.2013 N 353-ФЗ "О потребительском кредите (займе)" по видам потребительского кредита (займа), с использованием слов "полная стоимость кредита (займа)" полностью, как это установлено указанной нормой.
+ При этом положениями Федерального закона "О рекламе" не предусмотрены требования к оформлению, а именно используемому шрифту и цвету указанных формулировок. Однако такие сведения должны быть представлены таким образом, чтобы гарантировать потребителю получение полной и достоверной информации и исключить риск введения его в заблуждение за счет использования визуальных, цветовых, либо иных способов оформления.
+ С учетом того, что часть 2.1 статьи 28 Федерального закона "О рекламе" направлена на обеспечение получения потребителями наиболее полной информации об условиях потребительского кредита (займа), а также призвана обеспечивать достоверность и добросовестность рекламы потребительского кредита (займа), указание на раздел сайта кредитора должно быть понятным и общедоступным.
+ Дополнительно сообщаем, что в соответствии с Информационным письмом Банка России N ИН-06-59/70 и ФАС России N АК/75514/21 от 06.09.2021 заемщик имеет право на самостоятельное установление срока действия согласия на получение рекламы посредством указания периода времени с возможностью последующего отказа, а также исключения условия автоматической пролонгации срока действия такого согласия.
+ Следовательно, предельный срок действия согласия клиента на получение рекламы не ограничен положениями действующего законодательства Российской Федерации о рекламе и при этом не должен быть бессрочным.
+ А.В. ТЕСЛЕНКО 
+  
+ Напечатать
+  
+ Скачать
+  
+ Поделиться ссылкой
 
 ССЫЛКИ:
-//telegram.org/
-//telegram.org/css/bootstrap.min.css?3
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram.css?256
-//telegram.org/dl?tme=478dba496eca0bd89c_9405405718777779655
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/css/myriad.css
-tg://join?invite=I1mspjDeytViYjli
+/info/normativ/theme/bundles/styles/DocumentCommon.css?1876410818
+https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque.css
+https://s.kontur.ru/common-v2/icons-products/extern/favicon/extern-favicon-16.png
+https://s.kontur.ru/common-v2/icons-products/extern/favicon/extern-favicon-32.png
+https://s.kontur.ru/common-v2/icons-products/extern/favicon/favicon.ico
+https://www.kontur-extern.ru/info/normativ/document/8/500198-pismo-fas-rf-ot-18-06-2026-n-at-61279-26
