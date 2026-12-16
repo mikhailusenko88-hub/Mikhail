@@ -1,0 +1,276 @@
+{
+ "ok": true,
+ "notes": [
+  "глаза закрыты дольше 1,5 с: Рон 517–519 с (обнимает); Филя 517–520 с (обнимает)"
+ ],
+ "file": {
+  "mb": 409.7,
+  "dur": 548.59,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 548.09,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg",
+   "list_04.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 548,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 122.1
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.1,
+  "lra": 2.6,
+  "peak_db": -0.8,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.7,
+  "lines": 135,
+  "by_hero": {
+   "Рон": 96.1,
+   "Барсик": 98.8,
+   "Пик": 97.3,
+   "Топа": 98.2,
+   "Филя": 98.8
+  },
+  "worst": [
+   {
+    "t": 424.59,
+    "name": "Рон",
+    "text": "Ку-ка-ре-ку!",
+    "ok": 0,
+    "n": 4,
+    "miss": [
+     "ку",
+     "ка",
+     "ре",
+     "ку"
+    ],
+    "heard": "вау вау вау вау",
+    "second": true
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 219.0,
+   "range_st": 5.3,
+   "hnr": 14.3,
+   "jitter": 2.1,
+   "shimmer": 8.1,
+   "F1": 439.0,
+   "F2": 2210.0,
+   "F3": 3307.0,
+   "bright": -13.4,
+   "air": -14.2,
+   "cog": 563.0,
+   "rate": 5.0,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.8
+  },
+  "Пик": {
+   "f0": 357.0,
+   "range_st": 8.2,
+   "hnr": 13.9,
+   "jitter": 1.7,
+   "shimmer": 8.1,
+   "F1": 670.0,
+   "F2": 2066.0,
+   "F3": 3173.0,
+   "bright": -14.5,
+   "air": -20.0,
+   "cog": 926.0,
+   "rate": 5.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.3
+  },
+  "Рон": {
+   "f0": 250.0,
+   "range_st": 8.0,
+   "hnr": 13.4,
+   "jitter": 2.0,
+   "shimmer": 8.2,
+   "F1": 445.0,
+   "F2": 1897.0,
+   "F3": 3660.0,
+   "bright": -13.1,
+   "air": -15.3,
+   "cog": 706.0,
+   "rate": 4.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.1
+  },
+  "Топа": {
+   "f0": 157.0,
+   "range_st": 4.7,
+   "hnr": 13.2,
+   "jitter": 2.6,
+   "shimmer": 10.2,
+   "F1": 456.0,
+   "F2": 2016.0,
+   "F3": 3333.0,
+   "bright": -16.9,
+   "air": -28.3,
+   "cog": 512.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 4.3,
+   "why": [
+    "дрожит высота"
+   ],
+   "clear_pct": 98.2
+  },
+  "Филя": {
+   "f0": 292.0,
+   "range_st": 5.1,
+   "hnr": 14.7,
+   "jitter": 1.8,
+   "shimmer": 7.8,
+   "F1": 517.0,
+   "F2": 2207.0,
+   "F3": 3402.0,
+   "bright": -13.7,
+   "air": -20.6,
+   "cog": 735.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.8
+  }
+ },
+ "voices_close": [],
+ "vnutri": [],
+ "kraj": {
+  "shots": 57,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 224,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Филя": 10.9,
+   "Рон": 10.9,
+   "Топа": 9.1,
+   "Барсик": 7.0,
+   "Пик": 7.0
+  },
+  "son": {},
+  "long": [
+   {
+    "sc": 6,
+    "n": "Рон",
+    "t0": 517.3,
+    "t1": 519.1,
+    "d": 1.8,
+    "why": "обнимает"
+   },
+   {
+    "sc": 6,
+    "n": "Филя",
+    "t0": 517.3,
+    "t1": 519.8,
+    "d": 2.5,
+    "why": "обнимает"
+   }
+  ]
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4400,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 548.0918658008657,
+   "video": "video/Кот Барсик - 67. Почему луна за нами ходит!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "4eaa525",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 67,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 7,
+    "e": 127,
+    "b": 3,
+    "w": 1,
+    "n": 13700,
+    "at": 13700,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 4,
+   "ttsFail": 0,
+   "voice": 155,
+   "voiceFail": 0,
+   "voiceSec": 95,
+   "ttsSec": 1,
+   "frames": 14371,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.5,
+   "lufs_out": -15.1,
+   "gain_db": 10.1
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 67,
+   "title": "Почему луна за нами ходит?!",
+   "scenes": 7,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
