@@ -1,2 +1,2 @@
-# 16.12.2026 19:54 МСК — старые номера в описаниях перенумерованных → новые
-opisnomer --ispravit
+# 16.12.2026 20:06 МСК — летние закрытые копии 65–70: проба удаления («да» Михаила 16.12)
+delete --dry Nd9AjzAyMTg N7G3rxioB84 P7fifIm58o4 qIfrPgWztmU xVtCRB4UJxA 6d95Hv365Ys
