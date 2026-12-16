@@ -46,7 +46,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <div class="bar">
   <div id="sheet" hidden>
     <div class="dims">
-      <div><span>Ниша: ширина × глубина × потолок</span><b>1781 × 606 × 2904</b></div>
+      <div><span>Ниша: ширина × глубина × потолок</span><b>1775 × 606 × 2904</b></div>
       <div><span>А тумба под раковину, 2 двери, без полки</span><b>675 × 800 × 580</b></div>
       <div><span>Цоколь А, серый</span><b>100</b></div>
       <div><span>Б ниша робота, внутри (от пола до низа столешницы — не меньше 900, нужно для баков станции)</span><b>390 × 900</b></div>
@@ -72,22 +72,23 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
       <div><span>Л1 подсветка на П1: Макмарт 2206 врезной, золото шлиф. (HW.012.2206.3000.PR.GOLD.BR), рассеиватель FR.D3 клип; паз 22×6 снизу, 20 от концов (1041), ось в 39 от переднего края</span><b>1033 с заглушками</b></div>
       <div><span>Л1 провод: в пазу справа 8 мм под ввод в заглушку; от него к заднему торцу П1 паз 8 × 6, ось в 24 от правого торца</span><b>8 × 6</b></div>
       <div><span>Л1 питание: от Рс провод в штробе под плиткой (вправо, потом вверх), выход у стены под полкой — от лев. / от пола</span><b>1057 / 1422</b></div>
-      <div><span>В1 / В2 / В3, полка внутри, глубина 400 / 400 / 580</span><b>675 / 406 / 700</b></div>
+      <div><span>В1 / В2 / В3, полка внутри, глубина 400 / 400 / 580</span><b>675 / 400 / 690</b></div>
+      <div><span>Верх по замеру 1775: В1 + В2 + В3 = 1765, запас до стен</span><b>10</b></div>
       <div><span>В1–В3 без ручек: двери до низа боковин, дно поднято на 15 и утоплено на 20 — за дверью снизу щель под пальцы</span><b>15</b></div>
       <div><span>Кромка нижних торцов в цвет корпуса: боковины В1–В3 (видно снизу), боковина Б и низ задней стенки Б (у пола вода)</span><b>ПВХ</b></div>
-      <div><span>Двери В1 / В2 / В3</span><b>2×318×782 / 370×782 / 2×330×742</b></div>
+      <div><span>Двери В1 / В2 / В3</span><b>2×318×782 / 364×782 / 2×325×742</b></div>
       <div><span>В1, В2: низ / высота / верх</span><b>1800 / 800 / 2600</b></div>
       <div><span>Зазор верх М1 — низ брючницы СД</span><b>40</b></div>
-      <div><span>СД брючница-сушилка БЭЛЛЬ 700 графит (МДМ BE70TRGR), 7 вешал, до 20 кг, без доводчика</span><b>B 656–710, тут 668</b></div>
+      <div><span>СД брючница-сушилка БЭЛЛЬ 700 графит (МДМ BE70TRGR), 7 вешал, до 20 кг, без доводчика</span><b>B 656–710, тут 658</b></div>
       <div><span>СД высота / выдвижение (примерно, замерить)</span><b>≈ 100 / замерить</b></div>
       <div><span>СД боковины В3 ниже низа дверей / до М1</span><b>100 / 40</b></div>
       <div><span>СД без фасада — тянуть за переднюю планку брючницы</span><b>—</b></div>
-      <div><span>В3 над колонной, глубже и короче (низ 1840, верх 2600)</span><b>700 × 760 × 580</b></div>
+      <div><span>В3 над колонной, глубже и короче (низ 1840, верх 2600)</span><b>690 × 760 × 580</b></div>
       <div><span>М2 стиралка + М1 сушилка</span><b>595, h ≈ 1700</b></div>
       <div><span>Рс розетка → М1 (от пола / от лев.)</span><b>1114 / 891</b></div>
       <div><span>Р2 розетка → робот (верх / от пр.)</span><b>760 / 440</b></div>
-      <div><span>Вода М2 (стиральная), в зазоре 105 справа: от пр. стены / высота</span><b>50 / 460</b></div>
-      <div><span>Слив М2 (канализация), в зазоре 105 справа: от пр. стены / высота</span><b>50 / 250</b></div>
+      <div><span>Вода М2 (стиральная), в зазоре ≈100 справа: от пр. стены / высота</span><b>50 / 460</b></div>
+      <div><span>Слив М2 (канализация), в зазоре ≈100 справа: от пр. стены / высота</span><b>50 / 250</b></div>
     </div>
   </div>
   
@@ -109,7 +110,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <script src="/mebel/_lib/OrbitControls.js"></script>
 <script>
 // Все размеры в мм. x — от левой стены, y — от пола, z — от задней стены к нам
-const W=1781, D=606, H=2904, MW=595, MD=595, MH=850, GAP=105, SOCK_H=1114, SOCK_X=891;
+const W=1775, D=606, H=2904, MW=595, MD=595, MH=850, GAP=99, SOCK_H=1114, SOCK_X=891;
 const UNDER=900, CT=38, TOPY=UNDER+CT, SH_T=18, SH_D=160, SH1=1422, SH_IN=360, TILE=SH1-TOPY; // одна полка П1 (МДФ 18): внутри до шкафов 360, плитка подрезана под полку, полка лежит на её торце
 const UP_Y=1800, UP_H=800, R3D=580, UP_D=400, PL=100, BD=580, CTD=600;
 const x2=W-GAP-MW;               // начало колонны (1081)
@@ -229,7 +230,7 @@ label('мойка SIRIUSLINE 500×500, чаша 206',AW/2,TOPY+120,SKZ+500,false
 // Выводы на стене под мойкой: горячая 280, холодная 350 от левой стены, высота 565; канализация 400 / 450, Ø50
 function pipe(x,y,r,len,col){const m=new THREE.Mesh(new THREE.CylinderGeometry(r*S,r*S,len*S,20),M(col));m.rotation.x=Math.PI/2;m.position.set(x*S,y*S,len/2*S);scene.add(m)}
 pipe(280,565,12,60,0xd23b3b); pipe(350,565,12,60,0x2f55c8); pipe(400,450,30,70,0x9ea2a6);
-// Выводы стиральной М2 — в зазоре 105 между колонной и правой стеной, 50 от правой стены: вода h 460, слив h 250
+// Выводы стиральной М2 — в зазоре ≈100 между колонной и правой стеной, 50 от правой стены: вода h 460, слив h 250
 pipe(W-50,460,12,60,0x2f55c8); pipe(W-50,250,25,70,0x9ea2a6);
 label('вода М2, h 460',W-50,540,90,false,dims); label('слив М2, h 250',W-50,170,100,false,dims);
 label('гор. 280 / хол. 350, h 565',315,640,90,false,dims);
@@ -315,12 +316,13 @@ function upper(x,w,n,code,hinge,dep=UP_D,y0=UP_Y,hh=UP_H){
 }
 // СД под В3: высота брючницы BR_H (примерно, уточнить замером), зазор до верха сушильной М1 — GAP_M. Верх В3 остаётся на 2600.
 const SD_H=100, SD_DROP=0, BR_H=SD_H+SD_DROP, GAP_M=40, B3_Y=2*MH+GAP_M+BR_H, B3_H=UP_Y+UP_H-B3_Y, RT=B3_Y-SD_DROP; // низ дверей В3 = 1840, брючница под ним
-upper(0,AW,2,'В1'); upper(AW,ROB+BS,1,'В2','R'); upper(x2,W-x2,2,'В3',null,R3D,B3_Y,B3_H);
+const V2W=400, V3X=AW+V2W, V3W=690, UP_GAP=W-(V3X+V3W); // верх по замеру 1775: В1+В2+В3 = 1765, запас 10 до стен; В3 не уже 688 — брючнице нужно внутри от 656
+upper(0,AW,2,'В1'); upper(AW,V2W,1,'В2','R'); upper(V3X,V3W,2,'В3',null,R3D,B3_Y,B3_H);
 
-// СД — выдвижная брючница БЭЛЛЬ 700 графит (МДМ BE70TRGR, PULSE), до 20 кг, под дном В3, как сушилка. Без фасада. Внутри 668 (B 656–710).
-const RW=W-x2-32, RX=x2+16, BR_D=542, ROUT=BR_D, BZ=R3D-20-BR_D;
+// СД — выдвижная брючница БЭЛЛЬ 700 графит (МДМ BE70TRGR, PULSE), до 20 кг, под дном В3, как сушилка. Без фасада. Внутри 658 (B 656–710).
+const RW=V3W-32, RX=V3X+16, BR_D=542, ROUT=BR_D, BZ=R3D-20-BR_D;
 let rackOut=false;
-box(16,BR_H,R3D,x2,B3_Y-BR_H,0,bodyMat); box(16,BR_H,R3D,W-16,B3_Y-BR_H,0,bodyMat); // боковины В3 вниз под брючницу
+box(16,BR_H,R3D,V3X,B3_Y-BR_H,0,bodyMat); box(16,BR_H,R3D,V3X+V3W-16,B3_Y-BR_H,0,bodyMat); // боковины В3 вниз под брючницу
 const gr=M(0x55595d), grL=M(0x6c7176);
 box(12,35,BR_D,RX,B3_Y-BR_H+8,BZ,gr); box(12,35,BR_D,RX+RW-12,B3_Y-BR_H+8,BZ,gr); // направляющие на боковинах
 const rack=new THREE.Group(); scene.add(rack);
@@ -350,7 +352,7 @@ function loadDims(){
   dimLine([0,30,fz],[AW,30,fz],'675',AW/2,60,fz);
   dimLine([AW,30,fz],[x2-BS,30,fz],'390',AW+ROB/2,60,fz);
   dimLine([x2,30,fz],[W-GAP,30,fz],'595',x2+MW/2,60,fz);
-  dimLine([W-GAP,30,fz],[W,30,fz],'105',W-GAP/2,60,fz);
+  dimLine([W-GAP,30,fz],[W,30,fz],`${GAP}`,W-GAP/2,60,fz);
   dimLine([vx,0,fz],[vx,UNDER,fz],`${UNDER}`,vx,UNDER/2,fz);
   dimLine([vx,UNDER,fz],[vx,TOPY,fz],'38',vx-60,TOPY-10,fz);
   dimLine([vx,TOPY,SH_D],[vx,SH1,SH_D],`фартук ${TILE}`,vx,TOPY+180,SH_D);
@@ -359,8 +361,9 @@ function loadDims(){
   dimLine([x2+MW+30,2*MH,fz],[x2+MW+30,B3_Y-BR_H,fz],`зазор ${GAP_M}`,x2+MW-60,2*MH+50,fz);
   dimLine([vx-60,0,UP_D+20],[vx-60,UP_Y+UP_H,UP_D+20],`${UP_Y+UP_H}`,vx-60,UP_Y+UP_H+60,UP_D+20);
   dimLine([0,UP_Y+UP_H+40,UP_D],[AW,UP_Y+UP_H+40,UP_D],'675',AW/2,UP_Y+UP_H+90,UP_D);
-  dimLine([AW,UP_Y+UP_H+40,UP_D],[x2,UP_Y+UP_H+40,UP_D],'406',AW+203,UP_Y+UP_H+90,UP_D);
-  dimLine([x2,UP_Y+UP_H+40,UP_D],[W,UP_Y+UP_H+40,UP_D],'700',x2+350,UP_Y+UP_H+90,UP_D);
+  dimLine([AW,UP_Y+UP_H+40,UP_D],[V3X,UP_Y+UP_H+40,UP_D],`${V2W}`,AW+V2W/2,UP_Y+UP_H+90,UP_D);
+  dimLine([V3X,UP_Y+UP_H+40,UP_D],[V3X+V3W,UP_Y+UP_H+40,UP_D],`${V3W}`,V3X+V3W/2,UP_Y+UP_H+90,UP_D);
+  dimLine([V3X+V3W,UP_Y+UP_H+40,UP_D],[W,UP_Y+UP_H+40,UP_D],`${UP_GAP}`,W-UP_GAP/2+20,UP_Y+UP_H+150,UP_D);
   dimLine([W+30,UP_Y,0],[W+30,UP_Y,UP_D],'гл. 400',W+60,UP_Y+60,UP_D/2);
   dimLine([40,SH1+SH_T,0],[40,SH1+SH_T,SH_D],`${SH_D}`,110,SH1+SH_T+50,SH_D/2);
   dimLine([x2-60,SH1+SH_T,SH_D],[x2-60,UP_Y,SH_D],`внутри ${SH_IN}`,x2-170,SH1+SH_T+200,SH_D);
