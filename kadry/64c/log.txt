@@ -1,0 +1,7 @@
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:08] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:08] страница готова; видеокарта: ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)
+[00:08] серия принята: {"ok":true,"series":"Кот Барсик","episode":64,"title":"Где Новый год наступает раньше?!","scenes":7,"errors":[],"unknownWords":[],"unknownObjects":[],"unknownNames":[],"probe":["Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}","Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}","Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}","Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}","Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"]}
+[00:48] ИТОГ кадры {"ok":true,"list":["k_01_ob.jpg","k_01_8.jpg","k_01_19.jpg","k_01_30.jpg","k_01_44.jpg","k_02_ob.jpg","k_02_15.jpg","k_02_35.jpg","k_02_55.jpg","k_02_80.jpg","k_04_ob.jpg","k_04_19.jpg","k_04_45.jpg","k_04_70.jpg","k_04_102.jpg"]}
