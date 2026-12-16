@@ -1,17 +1,405 @@
-URL: https://planoplan.com/ru/business/
-КОД: 404
+URL: https://secrets.tbank.ru/novosti/avito-zapustil-servis-dlya-biznesa/
+КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Wed, 16 Dec 2026 05:50:51 GMT
-Content-Type: text/html; charset=UTF-8
-Content-Length: 55109
+Server: QRATOR
+Date: Wed, 16 Dec 2026 05:55:15 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1556992
 Connection: close
-ETag: "6b11e3de-d745"
+x-request-id: fa471226-d387-4077-a77d-25e453f028ff
+cache-control: max-age=600, s-maxage=600, public
+last-modified: Thu, 26 Sep 2024 07:47:06 GMT
+etag: W/"rz08+Fr0duev6HUWhxOMiw=="
+vary: accept-encoding
+x-cache-cluster-b-cache-status: MISS
+x-cache-cluster-b-date: Wednesday, 16-Dec-2026 05:55:15 UTC
+x-cache-cluster-a-cache-status: MISS
+x-cache-cluster-a-date: Wednesday, 16-Dec-2026 05:55:15 UTC
+age: 0
+x-envoy-upstream-service-time: 1409
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Set-Cookie: qrator_msid2=v2.0.1797400513.631.84c42031OAiBszYQ|4OgmKUGa9HpNfyKa|0GQYMD1vXVfNhoQ2ge40PDeuFFJst8JcvPsC3CL4Rj0SZKwjc4NOCa5Dsed2TeVriJS+qwUHlvN7IUkBMK9fIg==-LvvNYqmshc0ewC6q2znFVlA2TVk=; Max-Age=1000; Path=/; HttpOnly; SameSite=None; Secure; Domain=.tbank.ru;
 
-Страница не найдена - Планоплан 
- 404
- Страница не найдена
- Перейти на главную
+Авито объявил о пилотном этапе запуска сервиса для бизнеса — новости Т-Бизнес секретов 
+ Мессенджер Time Мессенджер Time ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас Подробнее 
+ Подробнее 
+ Локальный код Все статьи 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Тренды 
+ Новости 
+ Блоги компаний 
+ Локальный код Открыть ИП в Т- банке 
+ Все статьи 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Бесплатно открыть ИП и счет для бизнеса 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Бесплатно открыть ИП и счет для бизнеса 
+ Новости 
+ Тренды 
+ Идеи для бизнеса 
+ Бизнес с нуля 
+ Блоги компаний 
+ Онлайн- торговля 
+ Бухгалтерия 
+ Личный опыт 
+ Справочник 
+ Шаблоны документов 
+ Идеи для бизнеса 
+ Бизнес с нуля 
+ Онлайн- торговля 
+ Бухгалтерия 
+ Личный опыт 
+ Справочник 
+ Шаблоны документов 
+ Открыть ИП в Т- банке 
+ Мессенджер Time Мессенджер Time ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас Подробнее 
+ Подробнее 
+ Новости 
+ Авито запустит отдельное пространство для предпринимателей 
+ 26 сентября 2024 
+ Редактор: Алексей Ильин 
+ 0 
+ Сохранить в закладках 
+ Нравится 
+ Сохранить 
+ Сохранить в закладках 
+ Там можно будет искать сотрудников, выбирать поставщиков и закупать товары для офиса 
+Что случилось.
+ Авито объявил о пилотном этапе запуска сервиса для бизнеса «Avito Бизнес 360»: он объединяет в единое пространство товары, услуги и цифровые возможности для предпринимателей. 
+ Сообщение Авито 
+ В разделе товаров собраны ключевые группы для разных видов деятельности — от офисных товаров до спецтехники. В пространстве также будут доступны различные услуги для бизнеса: поиск сотрудников, предложения по продаже и аренде коммерческой недвижимости и транспорта. 
+ В новом сервисе появится каталог поставщиков — он поможет находить и выбирать поставщиков по прозрачным критериям, например рейтингам и отзывам на Авито, а также по данным из открытых источников. 
+ Кроме того, предприниматели смогут создать запрос коммерческих предложений по заданным параметрам и в срок от 24 часов получить ответ от поставщиков в формате таблицы. 
+ Сейчас новое пространство доступно в тестовом режиме и с ограниченной функциональностью для части аудитории в приложении Авито. До конца года оно станет доступно для всех пользователей приложения. 
+ Фото: Semyon Prudiy/Shutterstock/Fotodom 
+ Сохранить в закладках 
+ Telegram 
+ ВКонтакте 
+ Дзен 
+ Публикуйте статьи в Блогах компаний Блогах компаний 
+ Бесплатно делитесь опытом и экспертизой от имени вашей компании и от себя
+ Написать статью Бизнес с нуля
+ Идеи для бизнеса 
+ С чего начать 
+ Вопросы‑ответы 
+ Чек‑листы 
+ Телеграм‑канал с идеями для бизнеса 
+ Курсы Школы Бизнеса 
+ Как начать продавать на Wildberries 
+ Как открыть ИП и запустить бизнес 
+ Excel для работы и бизнеса 
+ Все курсы 
+ Отрасли
+ Маркетплейсы 
+ IT и стартапы 
+ Розница 
+ Телеграм‑канал про маркетплейсы 
+ Личный опыт
+ Интервью 
+ Авторские колонки 
+ Истории бизнеса 
+ Развитие
+ Маркетинг 
+ Сотрудники 
+ Автоматизация 
+ Управление командой 
+ Госзакупки 
+ Валюта 
+ Бухгалтерия
+ Налоги 
+ УСН 
+ Производственный календарь 
+ Календарь бухгалтера 
+ Бизнес‑калькуляторы 
+ Телеграм‑канал для бухгалтеров 
+ В курсе событий
+ Новости 
+ Тренды 
+ Исследования 
+ Телеграм‑канал с новостями бизнеса 
+ Спецпроекты
+ Блоги компаний 
+ Бизнес‑книги 
+ Мероприятия 
+ Технологии 
+ Справочник предпринимателя 
+ Еще
+ Команда проекта 
+ Продукты Т‑Банка 
+ Вакансии 
+ Медиакит Т‑Бизнес секретов 
+ Стать экспертом 
+ © 2006—2026, АО «ТБанк», лицензия ЦБ РФ №2673. Почта для вопросов: secrets@tbank.ru. secrets@tbank.ru. Пожалуйста, ознакомьтесь с Условиями обработки информации, Условиями обработки информации, Правилами пользования сайтом Правилами пользования сайтом и Политикой конфиденциальности. Политикой конфиденциальности. На информационном ресурсе применяются рекомендательные технологии рекомендательные технологии . При применении информационных технологий предоставления информации осуществляется сбор, систематизация и анализ сведений, относящихся к предпочтениям пользователей сети «Интернет», находящихся на территории Российской Федерации. 
+ Войдите 
+ Вы сможете комментировать статьи и сохранять материалы 
+ Электронная почта или телефон 
+ @mail.ru 
+ @gmail.com 
+ @yandex.ru 
+ @ya.ru 
+ @rambler.ru 
+ @yahoo.com 
+ @outlook.com 
+ Войти Через сайт или соцсеть
+ Продолжая, вы даете согласие на получение рекламы согласие на получение рекламы и принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
+ Условия предоставления согласия на получение рекламы и рекламной рассылки по сетям электросвязи 
+ Я даю согласие, если при заполнении формы мной не указано иное, на получение рекламы 
+ и рекламной рассылки по сетям электросвязи, в том числе посредством использования телефонной, факсимильной, подвижной 
+ радиотелефонной связи от АО «ТБанк», ОГРН 1027739642281, универсальная лицензия Банка России № 2673, адрес 127287, г. Москва, 
+ ул. Хуторская 2⁠-⁠я, д. 38А, стр. 26 (далее — Банк) и его аффилированных лиц, а также партнеров Банка.
+ Реклама и рекламная рассылка может быть направлена на привлечение внимания, формирование 
+ или поддержание интереса к продуктам/услугам Банка и партнеров и аффилированных лиц Банка.
+ Я уведомлен, что предоставление настоящего согласия является моим правом, осуществляется мной добровольно 
+ по моему собственному волеизъявлению, и не является обязательным условием для заключения с Банком универсального договора 
+ на предоставление продуктов/услуг Банка. Банк подтверждает, что отказ клиента и/или иного физического лица от получения рекламы 
+ и рекламной рассылки по сетям электросвязи, не является основанием для изменения или расторжения универсального договора, 
+ отказа в выдаче или предоставлении продуктов и услуг Банка или отказа в заключении универсального договора на предоставление продуктов/услуг Банка.
+ Я уведомлен, что могу отказаться от получения рекламы и рекламной рассылки по сетям электросвязи 
+ посредством направления соответствующего уведомления на адрес электронной почты secrets@tbank.ru. secrets@tbank.ru. 
+ Согласие действует без ограничения срока с момента его предоставления до даты отзыва мной согласия.
+ Термины и значения, содержащиеся в настоящих Условиях предоставления согласия на получение рекламы 
+ и рекламной рассылки по сетям электросвязи, используются в значении, определенном Условиями комплексного банковского 
+ обслуживания физических лиц, которые размещены на сайте tbank.ru. tbank.ru. 
+ Я уведомлен, что в случае непредоставления мной при заполнении формы согласия на получение рекламы 
+ и рекламной рассылки по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка, подключение мной рекламы и рекламной рассылки 
+ по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка осуществляется путем обращения через Дистанционные каналы обслуживания Банка.
+ Вы можете написать на электронную почту secrets@tbank.ru. secrets@tbank.ru. 
+ Тогда вы будете получать рекламу и рекламные рассылки и узнавать о выгодных предложениях Банка, его аффилированных лиц и его партнеров 
+ Даю согласие на получение мной рекламы и рекламной рассылки по сетям электросвязи от банка (в т.ч. Т‑Бизнес секретов), аффилированных лиц и партнеров банка 
+ Продолжить 
+ Добавьте почту 
+ Мы отправим вам приглашение на мероприятие 
+ Электронная почта 
+ @mail.ru 
+ @gmail.com 
+ @yandex.ru 
+ @ya.ru 
+ @rambler.ru 
+ @yahoo.com 
+ @outlook.com 
+ Добавить Продолжая, вы принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
+ Публикуйте статьи через телеграм‑бота 
+ Проверим материал в течение 7 рабочих дней и разместим на главной странице сайта 
+ Написать статью
 
 ССЫЛКИ:
 /
+/baza-ekspertov-bs/
+/bezopasnost-biznesa/?internal_source=header-vsestati-bezopasnost_biznesa
+/biznes-s-nulya/?internal_source=header-biznes_s_nulya
+/biznes-s-nulya/?internal_source=header-vsestati-biznes_s_nulya
+/blogi-kompanij/
+/blogi-kompanij/?internal_source=header-blogi_kompanij
+/buhgalteriya/?internal_source=header-buhgalteriya
+/buhgalteriya/?internal_source=header-vsestati-buhgalteriya
+/calculators/
+/calculators/?internal_source=header-vsestati-calculators
+/calendar/2026/
+/calendar/2026/?internal_source=header-vsestati-2026
+/calendar/bukhgalterskiy-2026/
+/calendar/bukhgalterskiy-2026/?internal_source=header-vsestati-bukhgalterskiy_2026
+/check-list/
+/check-list/?internal_source=header-vsestati-check_list
+/courses/
+/courses/?internal_source=header-vsestati-courses
+/courses/kak-ispolzovat-excel-v-malom-biznese/
+/courses/kak-prodavat-na-wildberries/
+/courses/kak-stat-ip/
+/documents/?internal_source=header-documents
+/documents/?internal_source=header-vsestati-documents
+/editor/5da24884-a2bf-4296-adcc-a0988b19ad67/
+/editor/ba747f01-5289-43a1-95c9-090cec73df0d/
+/glossarij/
+/glossarij/?internal_source=header-glossarij
+/glossarij/?internal_source=header-vsestati-glossarij
+/knigi-dlya-biznesa/
+/komanda/
+/lichnyj-opyt/?internal_source=header-lichnyj_opyt
+/mediakit/
+/meropriyatiya/
+/novosti/
+/novosti/?internal_source=header-novosti
+/online-torgovlya/?internal_source=header-online_torgovlya
+/products/
+/profile/116472/
+/razvitie/?internal_source=header-vsestati-razvitie
+/razvitie/goszakupki/
+/search/
+/tag/2027/?internal_source=header-vsestati-2027
+/tag/avtomatizacziya/
+/tag/debaty/?internal_source=header-vsestati-debaty
+/tag/idei-dlya-biznesa/
+/tag/idei-dlya-biznesa/?internal_source=header-idei_dlya_biznesa
+/tag/idei-dlya-biznesa/?internal_source=header-vsestati-idei_dlya_biznesa
+/tag/intervyu/
+/tag/issledovaniya/
+/tag/issledovaniya/?internal_source=header-vsestati-issledovaniya
+/tag/istorii/
+/tag/it/
+/tag/kak-est/?internal_source=header-vsestati-kak_est
+/tag/komanda/
+/tag/marketing/
+/tag/marketing/?internal_source=header-vsestati-marketing
+/tag/marketplejsy/
+/tag/mneniya/
+/tag/nalogi/
+/tag/nalogi/?internal_source=header-vsestati-nalogi
+/tag/osnovy/
+/tag/otchetnost/?internal_source=header-vsestati-otchetnost
+/tag/patent/?internal_source=header-vsestati-patent
+/tag/rabota-s-valyutoj/
+/tag/roznicza/
+/tag/samozanyatye/?internal_source=header-vsestati-samozanyatye
+/tag/shpargalka/?internal_source=header-vsestati-shpargalka
+/tag/sotrudniki/
+/tag/sotrudniki/?internal_source=header-vsestati-sotrudniki
+/tag/usn/
+/tag/usn/?internal_source=header-vsestati-usn
+/tehnologii/
+/terms/
+/trendy/
+/trendy/?internal_source=header-trendy
+/trendy/?internal_source=header-vsestati-trendy
+/usloviya-peredachi-dannyh/
+/vakansii
+/voprosy-otvety/
+http://secrets.tbank.ru/novosti/avito-zapustil-servis-dlya-biznesa/
+https://cdn.tbank.ru
+https://cdn.tbank.ru/static/documents/e4f5df1b-5401-4091-b6ca-8af82e27ed4b.pdf
+https://cdn.tbank.ru/static/documents/rules-use-recommendation-technologies.pdf
+https://dzen.ru/bs_business
+https://localkod.ru/?internal_source=header
+https://mc.yandex.ru
+https://opis-cdn.tinkoffjournal.ru
+https://secrets.tbank.ru/feeds/rss-feed.rss
+https://sso-forms-prod.t-static.ru
+https://static2.tinkoffjournal.ru
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon.ico
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-120x120.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-180x180.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-192x192.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-270x270.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-32x32.png
+https://t.me/+8Qjh0nhAT3ExNjIy
+https://t.me/+P8QMbnb88KI2ZTQy
+https://t.me/+UY8LZgsl2KEwNmUy
+https://t.me/+bQbnuc4VNyEzZDRi
+https://telegram.me/+x1dyq9-0L8QxM2Ni
+https://telegram.me/AvitoLive/2967
+https://telegram.me/bs_community_bot
+https://time-messenger.ru/form/?internal_source=tsecrets-novosti-avito_zapustil_servis_dlya_biznesa-infup-form
+https://tj-static2-origin.t-static.ru
+https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-D_OUm9vY.js
+https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-naDMFAHy.js
+https://vk.com/bizsekrety
+https://www.tbank.ru
+https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header-registration_ip
+https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header_menu-registration_ip
+mailto:secrets@tbank.ru

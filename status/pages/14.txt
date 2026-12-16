@@ -1,42 +1,764 @@
-URL: https://ugoloc.ru/studios/spb
-КОД: 404
+URL: https://stavros.ru/
+КОД: 200
 ЗАГОЛОВКИ:
-Server: 185.71.67.134
-Date: Wed, 16 Dec 2026 05:51:22 GMT
-Content-Type: text/html; charset=utf-8
+Server: nginx/1.30.7
+Date: Wed, 16 Dec 2026 05:56:43 GMT
+Content-Type: text/html; charset=UTF-8
 Transfer-Encoding: chunked
 Connection: close
+X-Powered-By: PHP/8.2.35
+P3P: policyref="/bitrix/p3p.xml", CP="NON DSP COR CUR ADM DEV PSA PSD OUR UNR BUS UNI COM NAV INT DEM STA"
+X-Powered-CMS: Bitrix Site Manager (7ecd6bbc808ae1790b699f20ca6606e2)
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Pragma: no-cache
 Cache-Control: no-cache, private
-Cache-Control: no-cache
-Referrer-Policy: no-referrer
-Set-Cookie: ugolocru_session=eyJpdiI6IktwS09EbDFvL2dHZDZQSDRSWTM1WEE9PSIsInZhbHVlIjoiQlptMmdoY0RFdHZzMENGaHUvK0RnRjBHcUJ6ZXJFMi9ndU93c21PemwzbjIra09RUmZEVndXcmhSNEF5TXdtNkdYSm9BVDdQRnd2NEYyZFlsRytGdW1QenBianU0cW5jWFpmQzRyYjdudTVYMm5yQ092dVpjb2JpOWtEWnJSR0YiLCJtYWMiOiJlYTc3NGNhZTk5ZjZiMGQ2YTI0YWZkMGJjODkwM2JhMzk5MGQyOTNhN2IwNzU3MjA1ZjAwZGJmY2JiYWY1MDlmIiwidGFnIjoiIn0%3D; expires=Thu, 17 Dec 2026 05:51:21 GMT; Max-Age=86400; path=/; domain=.ugoloc.ru; httponly
-Set-Cookie: ugoloc-lk-language=ru; Path=/
-Set-Cookie: i18n_redirected=ru; Path=/; Expires=Thu, 16 Dec 2027 05:51:21 GMT; SameSite=Lax
-Set-Cookie: ugoloc-lk-isNavbarBlurEnabled=true; Path=/
-Set-Cookie: ugoloc-lk-isVerticalNavCollapsed=false; Path=/
-Set-Cookie: ugoloc-lk-appContentWidth=boxed; Path=/
-Set-Cookie: ugoloc-lk-appContentLayoutNav=vertical; Path=/
-Set-Cookie: ugoloc-lk-footerType=static; Path=/
-Set-Cookie: ugoloc-lk-navbarType=sticky; Path=/
-Set-Cookie: ugoloc-lk-horizontalNavType=sticky; Path=/
-Set-Cookie: ugoloc-lk-language=ru; Path=/
-Set-Cookie: i18n_redirected=ru; Path=/; Expires=Thu, 16 Dec 2027 05:51:21 GMT; SameSite=Lax
-Set-Cookie: ugoloc-lk-isNavbarBlurEnabled=true; Path=/
-Set-Cookie: ugoloc-lk-isVerticalNavCollapsed=false; Path=/
-Set-Cookie: ugoloc-lk-appContentWidth=boxed; Path=/
-Set-Cookie: ugoloc-lk-appContentLayoutNav=vertical; Path=/
-Set-Cookie: ugoloc-lk-footerType=static; Path=/
-Set-Cookie: ugoloc-lk-navbarType=sticky; Path=/
-Set-Cookie: ugoloc-lk-horizontalNavType=sticky; Path=/
-Set-Cookie: ugoloc-lk-color-scheme=light; Path=/
-Set-Cookie: ugoloc-lk-isVerticalNavSemiDark=false; Path=/
-Set-Cookie: ugoloc-lk-skin=default; Path=/
-Set-Cookie: X-Ugoloc-City=; Max-Age=31536000; Path=/
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-X-Powered-By: Nuxt
+Vary: Accept-Encoding
+X-Cache: HIT
 
-Страница не найдена — Уголок.Ру 
- .tabler-adjustments-horizontal,.tabler-alert-circle,.tabler-alert-triangle,.tabler-arrow-back-up,.tabler-arrow-down,.tabler-arrow-left,.tabler-arrow-right,.tabler-arrow-up,.tabler-arrows-exchange,.tabler-arrows-move-vertical,.tabler-article,.tabler-bell,.tabler-bell-ringing,.tabler-book,.tabler-box,.tabler-brand-hipchat,.tabler-brand-telegram,.tabler-brand-vk,.tabler-brand-whatsapp,.tabler-briefcase,.tabler-brush,.tabler-building,.tabler-building-factory-2,.tabler-building-skyscraper,.tabler-building-store,.tabler-bulb,.tabler-calendar,.tabler-calendar-check,.tabler-calendar-event,.tabler-camera,.tabler-car,.tabler-caret-down,.tabler-caret-down-filled,.tabler-chart-bar,.tabler-chart-dots-3,.tabler-check,.tabler-checkbox,.tabler-checks,.tabler-chevron-down,.tabler-chevron-left,.tabler-chevron-right,.tabler-chevron-up,.tabler-chevrons-left,.tabler-chevrons-right,.tabler-circle,.tabler-circle-arrow-up-right,.tabler-circle-check,.tabler-circle-dot,.tabler-circle-plus,.tabler-circle-x,.tabler-circle-x-filled,.tabler-clock,.tabler-clock-hour-4,.tabler-code,.tabler-compass,.tabler-confetti,.tabler-copy,.tabler-cpu,.tabler-credit-card,.tabler-crown,.tabler-current-location,.tabler-discount,.tabler-dots,.tabler-dots-vertical,.tabler-download,.tabler-edit,.tabler-exclamation-circle,.tabler-file-filled,.tabler-file-text,.tabler-flame,.tabler-gift,.tabler-grip-vertical,.tabler-hand-finger,.tabler-hanger,.tabler-heart,.tabler-heart-filled,.tabler-history,.tabler-home,.tabler-inbox,.tabler-info-circle,.tabler-list,.tabler-list-details,.tabler-location,.tabler-lock,.tabler-lock-open,.tabler-mail,.tabler-map,.tabler-map-pin,.tabler-map-pin-filled,.tabler-menu-2,.tabler-message,.tabler-message-circle,.tabler-messages,.tabler-minus,.tabler-mood-sad-2,.tabler-mood-smile,.tabler-paperclip,.tabler-pencil,.tabler-phone,.tabler-phone-off,.tabler-photo,.tabler-photo-plus,.tabler-plant-2,.tabler-player-skip-back,.tabler-player-skip-forward,.tabler-plus,.tabler-qrcode,.tabler-receipt,.tabler-refresh,.tabler-reload,.tabler-rosette-discount,.tabler-route,.tabler-scale,.tabler-school,.tabler-search,.tabler-send-2,.tabler-share,.tabler-share-2,.tabler-shield-check,.tabler-sparkles,.tabler-speakerphone,.tabler-stack-2,.tabler-star,.tabler-star-filled,.tabler-star-half-filled,.tabler-sun,.tabler-thumb-up,.tabler-ticket,.tabler-trash,.tabler-tree,.tabler-trees,.tabler-trending-up,.tabler-upload,.tabler-user,.tabler-user-star,.tabler-users,.tabler-users-group,.tabler-video,.tabler-wallet,.tabler-x{background-color:currentColor;display:inline-block;height:1em;-webkit-mask-image:var(--svg);mask-image:var(--svg);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;width:1em}.tabler-circle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0'/%3E%3C/svg%3E")}.tabler-chevron-down{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}.tabler-chevron-right{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m9 6 6 6-6 6'/%3E%3C/svg%3E")}.tabler-x{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E")}.tabler-circle-dot{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M11 12a1 1 0 1 0 2 0 1 1 0 1 0-2 0'/%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-minus{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M5 12h14'/%3E%3C/svg%3E")}.tabler-upload{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 9l5-5 5 5m-5-5v12'/%3E%3C/svg%3E")}.tabler-chevron-left{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m15 6-6 6 6 6'/%3E%3C/svg%3E")}.tabler-confetti{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 5h2M5 4v2m6.5-2L11 6m7-1h2m-1-1v2m-4 3-1 1m4 3 2-.5M18 19h2m-1-1v2m-5-3.482L7.482 10l-4.39 9.58a1 1 0 0 0 1.329 1.329z'/%3E%3C/svg%3E")}.tabler-mood-smile{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m6-2h.01M15 10h.01'/%3E%3Cpath d='M9.5 15a3.5 3.5 0 0 0 5 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-check{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m5 12 5 5L20 7'/%3E%3C/svg%3E")}.tabler-copy{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M7 9.667A2.667 2.667 0 0 1 9.667 7h8.666A2.667 2.667 0 0 1 21 9.667v8.666A2.667 2.667 0 0 1 18.333 21H9.667A2.667 2.667 0 0 1 7 18.333z'/%3E%3Cpath d='M4.012 16.737A2 2 0 0 1 3 15V5c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1'/%3E%3C/g%3E%3C/svg%3E")}.tabler-star-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='m8.243 7.34-6.38.925-.113.023a1 1 0 0 0-.44 1.684l4.622 4.499-1.09 6.355-.013.11a1 1 0 0 0 1.464.944l5.706-3 5.693 3 .1.046a1 1 0 0 0 1.352-1.1l-1.091-6.355 4.624-4.5.078-.085a1 1 0 0 0-.633-1.62l-6.38-.926-2.852-5.78a1 1 0 0 0-1.794 0z'/%3E%3C/svg%3E")}.tabler-star{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m12 17.75-6.172 3.245 1.179-6.873-5-4.867 6.9-1 3.086-6.253 3.086 6.253 6.9 1-5 4.867 1.179 6.873z'/%3E%3C/svg%3E")}.tabler-user{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2'/%3E%3C/svg%3E")}.tabler-mood-sad-2{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0'/%3E%3Cpath d='M14.5 16.05a3.5 3.5 0 0 0-5 0m.5-6.8c-.5 1-2.5 1-3 0m10 0c-.5 1-2.5 1-3 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-reload{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M19.933 13.041a8 8 0 1 1-9.925-8.788c3.899-1 7.935 1.007 9.425 4.747'/%3E%3Cpath d='M20 4v5h-5'/%3E%3C/g%3E%3C/svg%3E")}.tabler-circle-check{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/g%3E%3C/svg%3E")}.tabler-clock{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0'/%3E%3Cpath d='M12 7v5l3 3'/%3E%3C/g%3E%3C/svg%3E")}.tabler-alert-circle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h.01'/%3E%3C/svg%3E")}.tabler-bulb{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7-.7.7M9 16a5 5 0 1 1 6 0 3.5 3.5 0 0 0-1 3 2 2 0 0 1-4 0 3.5 3.5 0 0 0-1-3m.7 1h4.6'/%3E%3C/svg%3E")}.tabler-chevron-up{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 15 6-6 6 6'/%3E%3C/svg%3E")}.tabler-brand-telegram{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4'/%3E%3C/svg%3E")}.tabler-menu-2{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 6h16M4 12h16M4 18h16'/%3E%3C/svg%3E")}.tabler-users{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M5 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2m1-17.87a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85'/%3E%3C/svg%3E")}.tabler-code{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m7 8-4 4 4 4m10-8 4 4-4 4M14 4l-4 16'/%3E%3C/svg%3E")}.tabler-bell{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M10 5a2 2 0 1 1 4 0 7 7 0 0 1 4 6v3a4 4 0 0 0 2 3H4a4 4 0 0 0 2-3v-3a7 7 0 0 1 4-6M9 17v1a3 3 0 0 0 6 0v-1'/%3E%3C/svg%3E")}.tabler-bell-ringing{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M10 5a2 2 0 0 1 4 0 7 7 0 0 1 4 6v3a4 4 0 0 0 2 3H4a4 4 0 0 0 2-3v-3a7 7 0 0 1 4-6M9 17v1a3 3 0 0 0 6 0v-1m6-10.273A11.05 11.05 0 0 0 18.206 3M3 6.727A11.05 11.05 0 0 1 5.792 3'/%3E%3C/svg%3E")}.tabler-message{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M8 9h8m-8 4h6m4-9a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z'/%3E%3C/svg%3E")}.tabler-mail{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/g%3E%3C/svg%3E")}.tabler-share-2{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M8 9H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1m-4 5V3M9 6l3-3 3 3'/%3E%3C/svg%3E")}.tabler-heart-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M6.979 3.074a6 6 0 0 1 4.988 1.425l.037.033.034-.03a6 6 0 0 1 4.733-1.44l.246.036a6 6 0 0 1 3.364 10.008l-.18.185-.048.041-7.45 7.379a1 1 0 0 1-1.313.082l-.094-.082-7.493-7.422A6 6 0 0 1 6.979 3.074'/%3E%3C/svg%3E")}.tabler-heart{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M19.5 12.572 12 20l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572'/%3E%3C/svg%3E")}.tabler-file-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='m12 2 .117.007a1 1 0 0 1 .876.876L13 3v4l.005.15a2 2 0 0 0 1.838 1.844L15 9h4l.117.007a1 1 0 0 1 .876.876L20 10v9a3 3 0 0 1-2.824 2.995L17 22H7a3 3 0 0 1-2.995-2.824L4 19V5a3 3 0 0 1 2.824-2.995L7 2z'/%3E%3Cpath d='M19 7h-4l-.001-4.001z'/%3E%3C/svg%3E")}.tabler-checks{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m7 12 5 5L22 7M2 12l5 5m5-5 5-5'/%3E%3C/svg%3E")}.tabler-exclamation-circle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m9-3v4m0 3v.01'/%3E%3C/svg%3E")}.tabler-info-circle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-3h.01'/%3E%3Cpath d='M11 12h1v4h1'/%3E%3C/g%3E%3C/svg%3E")}.tabler-photo{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M15 8h.01M3 6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z'/%3E%3Cpath d='m3 16 5-5c.928-.893 2.072-.893 3 0l5 5'/%3E%3Cpath d='m14 14 1-1c.928-.893 2.072-.893 3 0l3 3'/%3E%3C/g%3E%3C/svg%3E")}.tabler-send-2{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4.698 4.034 21 12 4.698 19.966a.5.5 0 0 1-.546-.124.56.56 0 0 1-.12-.568L6.5 12 4.032 4.726a.56.56 0 0 1 .12-.568.5.5 0 0 1 .546-.124M6.5 12H21'/%3E%3C/svg%3E")}.tabler-circle-x{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m7-2 4 4m0-4-4 4'/%3E%3C/svg%3E")}.tabler-checkbox{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='m9 11 3 3 8-8'/%3E%3Cpath d='M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9'/%3E%3C/g%3E%3C/svg%3E")}.tabler-plus{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 5v14m-7-7h14'/%3E%3C/svg%3E")}.tabler-trash{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 7h16m-10 4v6m4-6v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3'/%3E%3C/svg%3E")}.tabler-map-pin-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M18.364 4.636a9 9 0 0 1 .203 12.519l-.203.21-4.243 4.242a3 3 0 0 1-4.097.135l-.144-.135-4.244-4.243A9 9 0 0 1 18.364 4.636M12 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6'/%3E%3C/svg%3E")}.tabler-current-location{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0'/%3E%3Cpath d='M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0m8-10v2m0 16v2m8-10h2M2 12h2'/%3E%3C/g%3E%3C/svg%3E")}.tabler-calendar-event{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16'/%3E%3Cpath d='M8 15h2v2H8z'/%3E%3C/g%3E%3C/svg%3E")}.tabler-camera{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M5 7h1a2 2 0 0 0 2-2 1 1 0 0 1 1-1h6a1 1 0 0 1 1 1 2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2'/%3E%3Cpath d='M9 13a3 3 0 1 0 6 0 3 3 0 0 0-6 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-message-circle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m3 20 1.3-3.9C1.976 12.663 2.874 8.228 6.4 5.726c3.526-2.501 8.59-2.296 11.845.48 3.255 2.777 3.695 7.266 1.029 10.501S11.659 20.922 7.7 19z'/%3E%3C/svg%3E")}.tabler-thumb-up{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M7 11v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1za4 4 0 0 0 4-4V6a2 2 0 0 1 4 0v5h3a2 2 0 0 1 2 2l-1 5a2 3 0 0 1-2 2h-7a3 3 0 0 1-3-3'/%3E%3C/svg%3E")}.tabler-compass{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='m8 16 2-6 6-2-2 6z'/%3E%3Cpath d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m9-9v2m0 14v2m-9-9h2m14 0h2'/%3E%3C/g%3E%3C/svg%3E")}.tabler-route{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 19a2 2 0 1 0 4 0 2 2 0 0 0-4 0M19 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m-8 12h5.5a3.5 3.5 0 0 0 0-7h-8a3.5 3.5 0 0 1 0-7H13'/%3E%3C/svg%3E")}.tabler-lock{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M5 13a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z'/%3E%3Cpath d='M11 16a1 1 0 1 0 2 0 1 1 0 0 0-2 0m-3-5V7a4 4 0 1 1 8 0v4'/%3E%3C/g%3E%3C/svg%3E")}.tabler-flame{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 10.941c2.333-3.308.167-7.823-1-8.941 0 3.395-2.235 5.299-3.667 6.706C5.903 10.114 5 12.327 5 14.294 5 17.998 8.134 21 12 21s7-3.002 7-6.706c0-1.712-1.232-4.403-2.333-5.588-2.084 3.353-3.257 3.353-4.667 2.235'/%3E%3C/svg%3E")}.tabler-cpu{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M5 6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z'/%3E%3Cpath d='M9 9h6v6H9zm-6 1h2m-2 4h2m5-11v2m4-2v2m7 5h-2m2 4h-2m-5 7v-2m-4 2v-2'/%3E%3C/g%3E%3C/svg%3E")}.tabler-article{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm4 2h10M7 12h10M7 16h10'/%3E%3C/svg%3E")}.tabler-map-pin{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M9 11a3 3 0 1 0 6 0 3 3 0 0 0-6 0'/%3E%3Cpath d='M17.657 16.657 13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-home{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M5 12H3l9-9 9 9h-2M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7'/%3E%3Cpath d='M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6'/%3E%3C/g%3E%3C/svg%3E")}.tabler-brand-hipchat{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M17.802 17.292s.077-.055.2-.149c1.843-1.425 3-3.49 3-5.789 0-4.286-4.03-7.764-9-7.764s-9 3.478-9 7.764c0 4.288 4.03 7.646 9 7.646q.636 0 2.088-.084c1.262.82 3.104 1.493 4.716 1.493.499 0 .734-.41.414-.828-.486-.596-1.156-1.551-1.416-2.29z'/%3E%3Cpath d='M7.5 13.5c2.5 2.5 6.5 2.5 9 0'/%3E%3C/g%3E%3C/svg%3E")}.tabler-location{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m21 3-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z'/%3E%3C/svg%3E")}.tabler-caret-down-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M18 9c.852 0 1.297.986.783 1.623l-.076.084-6 6a1 1 0 0 1-1.32.083l-.094-.083-6-6-.083-.094-.054-.077-.054-.096-.017-.036-.027-.067-.032-.108-.01-.053-.01-.06-.004-.057v-.118l.005-.058.009-.06.01-.052.032-.108.027-.067.07-.132.065-.09.073-.081.094-.083.077-.054.096-.054.036-.017.067-.027.108-.032.053-.01.06-.01.057-.004z'/%3E%3C/svg%3E")}.tabler-adjustments-horizontal{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M4 6h8m4 0h4M6 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0m-2 0h2m4 0h10m-5 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M4 18h11m4 0h1'/%3E%3C/svg%3E")}.tabler-search{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0m18 11-6-6'/%3E%3C/svg%3E")}.tabler-history{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M12 8v4l2 2'/%3E%3Cpath d='M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5'/%3E%3C/g%3E%3C/svg%3E")}.tabler-arrow-back-up{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='m9 14-4-4 4-4'/%3E%3Cpath d='M5 10h11a4 4 0 1 1 0 8h-1'/%3E%3C/g%3E%3C/svg%3E")}.tabler-dots-vertical{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M11 12a1 1 0 1 0 2 0 1 1 0 1 0-2 0m0 7a1 1 0 1 0 2 0 1 1 0 1 0-2 0m0-14a1 1 0 1 0 2 0 1 1 0 1 0-2 0'/%3E%3C/svg%3E")}.tabler-edit{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1'/%3E%3Cpath d='M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3'/%3E%3C/g%3E%3C/svg%3E")}.tabler-arrows-exchange{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M7 10h14l-4-4m0 8H3l4 4'/%3E%3C/svg%3E")}.tabler-gift{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M3 9a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zm9-1v13'/%3E%3Cpath d='M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7m2.5-4a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5'/%3E%3C/g%3E%3C/svg%3E")}.tabler-phone-off{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 21 21 3M5.831 14.161A15.95 15.95 0 0 1 3 6a2 2 0 0 1 2-2h4l2 5-2.5 1.5q.162.33.345.645m1.751 2.277A11 11 0 0 0 13.5 15.5L15 13l5 2v4a2 2 0 0 1-2 2 15.96 15.96 0 0 1-10.344-4.657'/%3E%3C/svg%3E")}.tabler-clock-hour-4{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m9 0 3 2m-3-7v5'/%3E%3C/svg%3E")}.tabler-credit-card{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zm0 2h18M7 15h.01M11 15h2'/%3E%3C/svg%3E")}.tabler-wallet{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M17 8V5a1 1 0 0 0-1-1H6a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V6'/%3E%3Cpath d='M20 12v4h-4a2 2 0 0 1 0-4z'/%3E%3C/g%3E%3C/svg%3E")}.tabler-trending-up{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='m3 17 6-6 4 4 8-8'/%3E%3Cpath d='M14 7h7v7'/%3E%3C/g%3E%3C/svg%3E")}.tabler-chart-bar{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 13a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zm12-4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zM9 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zM4 20h14'/%3E%3C/svg%3E")}.tabler-users-group{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M10 13a2 2 0 1 0 4 0 2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M15 5a2 2 0 1 0 4 0 2 2 0 0 0-4 0m2 5h2a2 2 0 0 1 2 2v1M5 5a2 2 0 1 0 4 0 2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h2'/%3E%3C/svg%3E")}.tabler-rosette-discount{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='m9 15 6-6'/%3E%3Ccircle cx='9.5' cy='9.5' r='.5' fill='%23000'/%3E%3Ccircle cx='14.5' cy='14.5' r='.5' fill='%23000'/%3E%3Cpath d='M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7a2.2 2.2 0 0 0 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1a2.2 2.2 0 0 0 .64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1a2.2 2.2 0 0 1-2.2-2.2v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2z'/%3E%3C/g%3E%3C/svg%3E")}.tabler-speakerphone{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'%3E%3Cpath d='M18 8a3 3 0 0 1 0 6m-8-6v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-5'/%3E%3Cpath d='m12 8 4.524-3.77A.9.9 0 0 1 18 4.922v12.156a.9.9 0 0 1-1.476.692L12 14H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z'/%3E%3C/g%3E%3C/svg%3E")}.tabler-share{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0m12-6a3 3 0 1 0 6 0 3 3 0 1 0-6 0m0 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0m-6.3-7.3 6.6-3.4m-6.6 6 6.6 3.4'/%3E%3C/svg%3E")}.tabler-arrow-right{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M5 12h14m-6 6 6-6m-6-6 6 6'/%3E%3C/svg%3E")}.tabler-sparkles{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M16 18a2 2 0 0 1 2 2 2 2 0 0 1 2-2 2 2 0 0 1-2-2 2 2 0 0 1-2 2m0-12a2 2 0 0 1 2 2 2 2 0 0 1 2-2 2 2 0 0 1-2-2 2 2 0 0 1-2 2M9 18a6 6 0 0 1 6-6 6 6 0 0 1-6-6 6 6 0 0 1-6 6 6 6 0 0 1 6 6'/%3E%3C/svg%3E")}.tabler-pencil{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 20h4L18.5 9.5a2.828 2.828 0 1 0-4-4L4 16zm9.5-13.5 4 4'/%3E%3C/svg%3E")}.tabler-chevrons-left{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m11 7-5 5 5 5m6-10-5 5 5 5'/%3E%3C/svg%3E")}.tabler-chevrons-right{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m7 7 5 5-5 5m6-10 5 5-5 5'/%3E%3C/svg%3E")}.tabler-calendar{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3'/%3E%3C/svg%3E")}.tabler-circle-x-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M17 3.34a10 10 0 1 1-14.995 8.984L2 12l.005-.324A10 10 0 0 1 17 3.34m-6.489 5.8a1 1 0 0 0-1.218 1.567L10.585 12l-1.292 1.293-.083.094a1 1 0 0 0 1.497 1.32L12 13.415l1.293 1.292.094.083a1 1 0 0 0 1.32-1.497L13.415 12l1.292-1.293.083-.094a1 1 0 0 0-1.497-1.32L12 10.585l-1.293-1.292-.094-.083z'/%3E%3C/svg%3E")}.tabler-alert-triangle{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 9v4m-1.637-9.409L2.257 17.125a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87L13.637 3.59a1.914 1.914 0 0 0-3.274 0zM12 16h.01'/%3E%3C/svg%3E")}.tabler-star-half-filled{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 1a1 1 0 0 1 .823.443l.067.116 2.852 5.781 6.38.925c.741.108 1.08.94.703 1.526l-.07.095-.078.086-4.624 4.499 1.09 6.355a1 1 0 0 1-1.249 1.135l-.101-.035-.101-.046-5.693-3-5.706 3q-.158.082-.32.106l-.106.01a1.003 1.003 0 0 1-1.038-1.06l.013-.11 1.09-6.355-4.623-4.5a1 1 0 0 1 .328-1.647l.113-.036.114-.023 6.379-.925 2.853-5.78A.97.97 0 0 1 12 1m0 3.274V16.75a1 1 0 0 1 .239.029l.115.036.112.05 4.363 2.299-.836-4.873a1 1 0 0 1 .136-.696l.07-.099.082-.09 3.546-3.453-4.891-.708a1 1 0 0 1-.62-.344l-.073-.097-.06-.106z'/%3E%3C/svg%3E")}.tabler-arrow-up{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 5v14m6-8-6-6m-6 6 6-6'/%3E%3C/svg%3E")}.tabler-caret-down{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 10 6 6 6-6z'/%3E%3C/svg%3E")}.tabler-refresh{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M20 11A8.1 8.1 0 0 0 4.5 9M4 5v4h4m-4 4a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4'/%3E%3C/svg%3E")}.tabler-player-skip-back{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M20 5v14L8 12zM4 5v14'/%3E%3C/svg%3E")}.tabler-player-skip-forward{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M4 5v14l12-7zm16 0v14'/%3E%3C/svg%3E")}.tabler-arrows-move-vertical{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m9 18 3 3 3-3m-3-3v6m3-15-3-3-3 3m3-3v6'/%3E%3C/svg%3E")}.tabler-paperclip{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m15 7-6.5 6.5a1.5 1.5 0 0 0 3 3L18 10a3 3 0 0 0-6-6l-6.5 6.5a4.5 4.5 0 0 0 9 9L21 13'/%3E%3C/svg%3E")}.tabler-arrow-down{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M12 5v14m6-6-6 6m-6-6 6 6'/%3E%3C/svg%3E")}.tabler-building{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M3 21h18M9 8h1m-1 4h1m-1 4h1m4-8h1m-1 4h1m-1 4h1M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16'/%3E%3C/svg%3E")}.tabler-trees{--svg:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.or
+Изделия из дерева, полиуретана и МДФ от производителя Ставрос 
+ Каталог 
+ Производителям 
+ Дизайнерам 
+ Дилерам 
+ Прайс 
+ Полезная информация 
+ О компании 
+ Вопрос-ответ 
+ Каталоги, 3D 
+ Контакты 
+ Назад к меню 
+ Изделия из дерева и МДФ 
+ Лепной декор 
+ Стеновые панели 
+ Резной декор 
+ Мебель 
+ Каталоги, 3D 
+ Фурнитура для мебели 
+ Идеи по применению 
+ Коллекции декора 
+ Образцы продукции 
+ Назад к меню 
+ Каталоги и чертежи 
+ Вопрос-ответ 
+ Материалы и качество изделий 
+ Оплата и доставка 
+ Договор купли-продажи 
+ Советы по отделке и монтажу 
+ Хранение и эксплуатация 
+ Гарантия и возврат 
+ Видео 
+ Назад к меню 
+ Авторские права 
+ Новости 
+ Статьи 
+ Карта сайта 
+ Отзывы 
+ Галерея 
+ Назад к меню 
+ Санкт-Петербург 
+ Москва 
+ Регионы РФ 
+ Беларусь 
+ Казахстан 
+ Звонки по России бесплатно
+ +7 (800) 555-46-75 
+ RU 
+ EN 
+ RUB 
+ RUB 
+ USD 
+ EUR 
+ ММ 
+ ММ 
+ INCH 
+ Производителям
+ Дизайнерам
+ Дилерам
+ Прайс
+ Информация
+ Каталоги и чертежи 
+ Разработка дизайн-проекта 
+ Изготовление изделий под заказ 
+ -->
+ Материалы и качество изделий 
+ Оплата и доставка 
+ Договор купли-продажи 
+ Советы по отделке и монтажу 
+ Хранение и эксплуатация 
+ Гарантия и возврат 
+ Видео 
+ О компании
+ О компании 
+ Авторские права 
+ Новости 
+ Статьи 
+ -->
+ Отзывы 
+ Галерея 
+ Вопрос-ответ 
+ FAQ 
+ Каталоги, 3D 
+ Контакты
+ Санкт-Петербург 
+ Москва 
+ Регионы РФ 
+ Беларусь 
+ Казахстан 
+ RU 
+ EN 
+ RUB 
+ RUB 
+ USD 
+ EUR 
+ ММ 
+ ММ 
+ INCH 
+ Каталог 
+ Поиск 
+ Звонки по России бесплатно
+ +7 (800) 555-46-75 
+ 0 
+ 0
+ Каталог 
+ Поиск 
+ Изделия из дерева и МДФ 
+ Лепной декор 
+ Стеновые панели 
+ Резной декор 
+ Мебель 
+ Каталоги, 3D 
+ Фурнитура для мебели 
+ Идеи по применению 
+ Коллекции декора 
+ Образцы продукции 
+ Галерея 
+ Общая 
+ Назад
+ Конструктор 
+ Ножки и опоры мебельные 
+ Погонажные изделия 
+ Стеновые панели 
+ Ручки мебельные 
+ Ручки с покрытием 
+ Ручки неокрашенные 
+ Каркасы мебельные, подстолья 
+ Рамы для зеркал 
+ Декоративные элементы 
+ Деревянный багет 
+ Резной декор 
+ Балясины для лестниц 
+ Декор для стен 
+ Коллекция "Неоклассик" 
+ Коллекция "Неоклассик Лайт" 
+ Коллекция "Джапанди" 
+ Коллекция "Версаль Лайт" 
+ Коллекция "Версаль" 
+ Коллекция "Ботанический сад" 
+ Коллекция "Таврический сад" 
+ Коллекция "Летний сад" 
+ Коллекция "Брюссель" 
+ Коллекция "Верона" 
+ Коллекция "Екатерингоф" 
+ Коллекция "Петербург" 
+ Коллекция "Петергоф" 
+ Коллекция "Царское село" 
+ Коллекция "Павловск" 
+ Декор для потолков 
+ Модульный декор 
+ Комплекты 
+ Углы 
+ Лепнина из полиуретана 
+ Плинтусы, карнизы 
+ Молдинги 
+ Декор для молдингов 
+ Потолочные розетки 
+ Погонаж 
+ Розетки 
+ Кронштейны, капители 
+ Образцы, каталоги, стенды 
+ Гибкие реечные панели 
+ Фрезерованные панели 
+ Плитка из дерева и МДФ 
+ Ножки и опоры мебельные 
+ Декор для молдингов 
+ Декоративные накладки 
+ Деревянный багет 
+ Каркасы мебельные, подстолья 
+ Рамы для зеркал 
+ Комплектующие для лестниц 
+ Столбы для лестниц 
+ Балясины для лестниц 
+ Поручни для лестниц 
+ Деревянные навершия 
+ Резные наличники 
+ Кронштейны 
+ Розетки 
+ Капители 
+ Деревянные навершия 
+ Церковная утварь 
+ Товары для дома 
+ Пилястры, колонны 
+ Классическая мебель 
+ Современная мебель 
+ Ручки из дерева 
+ Ручки с покрытием 
+ Ручки неокрашенные 
+ Фурнитура для ножек и ручек 
+ Материалы для монтажа и отделки 
+ Комоды и тумбы 
+ Шкафы 
+ Стеновые панели 
+ Потолки 
+ Консоли и рамы 
+ Столы 
+ Кухни 
+ Двери 
+ Фасадный декор 
+ Лестницы 
+ Кровати 
+ Рамы для ТВ-зоны 
+ Винные погреба 
+ Порталы 
+ Версаль 
+ Современный 
+ Ар-Деко 
+ Виноград 
+ Готика 
+ Модерн 
+ Классика 
+ Ампир 
+ Русский стиль 
+ Летний Сад 
+ Лепной декор 
+ Декор для стен 
+ Декор для потолков 
+ Модульный декор 
+ Комплекты 
+ Углы 
+ Лепнина из полиуретана 
+ Плинтусы, карнизы 
+ Молдинги 
+ Декор для молдингов 
+ Потолочные розетки 
+ Погонаж 
+ Розетки 
+ Кронштейны, капители 
+ Образцы, каталоги, стенды 
+ Погонажные изделия 
+ Ножки и опоры мебельные 
+ Гибкие реечные панели 
+ Резной декор 
+ Ножки и опоры мебельные 
+ Декор для молдингов 
+ Декоративные накладки 
+ Деревянный багет 
+ Каркасы мебельные, подстолья 
+ Рамы для зеркал 
+ Комплектующие для лестниц 
+ Резные наличники 
+ Кронштейны 
+ Розетки 
+ Капители 
+ Деревянные навершия 
+ Церковная утварь 
+ Товары для дома 
+ Пилястры, колонны 
+ Ручки мебельные 
+ Ручки с покрытием 
+ Ручки неокрашенные 
+ Резные наличники 
+ Мебель 
+ Классическая мебель 
+ Современная мебель 
+ Комплектующие для лестниц 
+ Столбы для лестниц 
+ Балясины для лестниц 
+ Поручни для лестниц 
+ Деревянные навершия 
+ Модульный декор
+ Посмотреть
+ Интерьерный конструктор 
+ Посмотреть
+ Реечные панели 
+ Посмотреть 
+ Погонаж из дерева и МДФ
+ Посмотреть
+ Лепной декор
+ Посмотреть
+ Ножки, которые выбирают
+ Посмотреть
+ Добавляйте стильные акценты
+ Посмотреть
+ Резной декор из дерева 
+ Посмотреть
+ span]:relative [&>span]:w-5 [&>span]:h-5 [&>span]:rounded-full [&>span]:flex [&>span]:items-center [&>span]:justify-center
+ [&>span.swiper-pagination-bullet]:bg-transparent
+ [&>span::before]:content-[''] [&>span::before]:block [&>span::before]:w-2.5 [&>span::before]:h-2.5 [&>span::before]:rounded-full [&>span::before]:bg-[#b0b0b0]
+ [&>span.swiper-pagination-bullet-active]:border [&>span.swiper-pagination-bullet-active]:border-white
+ [&>span.swiper-pagination-bullet-active::before]:bg-white">
+Деревянные изделия, лепной декор и мебель
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ -->
+ Российское производство
+ 24 года 
+ Гарантии STAVROS 
+ Качество изделий без рекламаций 
+ Сохраняем Ваше время, спокойствие и бюджет
+ Большая складская программа 
+ Ваши задачи решаем с максимальной скоростью
+ Соблюдение сроков производства 
+ Отлаженный процесс снижает все риски
+ Доставка от 1 штуки по всей России 
+ Качественный сервис независимо от объёма заказа
+ Ваша положительная деловая репутация 
+ Надёжный партнёр — фундамент Вашего бизнеса
+ Нам доверяют
+ 5,0
+ 248 отзывов, 407 оценок
+ Смотреть все отзывы
+ Популярные категории
+ Погонажные изделия
+ Ножки и опоры мебельные
+ Декоративные накладки
+ Углы
+ Деревянный багет
+ Модульный декор
+ Ручки мебельные
+ Комплекты
+ Декор для молдингов
+ Декор для молдингов
+ Резные наличники
+ Каркасы мебельные, подстолья
+ Современная мебель
+ Классическая мебель
+ Гибкие реечные панели
+ Конструктор
+ Образцы продукции
+ Розетки
+ Плитка из дерева и МДФ
+ Фрезерованные панели
+ Рамы для зеркал
+ Кронштейны
+ Фурнитура для ножек и ручек
+ Материалы для монтажа и отделки
+ Комплектующие для лестниц
+ Розетки
+ Молдинги
+ Плинтусы, карнизы
+ Лепнина из полиуретана
+ Декор для потолков
+ Декор для стен
+ Потолочные розетки
+ Погонаж
+ Капители
+ Деревянные навершия
+ Декоративные элементы
+ Кронштейны, капители
+ Пилястры, колонны
+ Товары для дома
+ Церковная утварь
+ Эксклюзивные деревянные изделия и полиуретановый декор для стильного интерьера 
+ Компания Ставрос предлагает высококачественные изделия из массива дерева и полиуретана, которые придают вашему интерьеру неповторимую элегантность и индивидуальность. Наша продукция сочетает в себе функциональность, стиль и долговечность, благодаря чему вы сможете создать уникальное пространство. В нашем ассортименте представлены мебельные ножки, мебельные ручки, декор из дерева, резные накладки, погонаж, а также полиуретановый декор. Мы с особой тщательностью подходим к каждой детали, предлагая продукцию, которая идеально подходит для любых дизайнерских решений, будь то классика или современность.
+ Мебельные ножки и опоры – изысканность в каждой детали
+ Мебельные ножки и опоры от компании Ставрос создаются с учётом современных тенденций и классических традиций. Наши деревянные мебельные ножки не только обеспечивают надежную опору, но и становятся важной частью дизайна мебели. В нашем каталоге вы найдете как резные ножки для создания элегантного классического интерьера, так и лаконичные современные модели, которые подойдут для минималистичных решений. Ищете, где купить мебельные ножки для стола или кресла? У нас есть всё, что нужно для создания гармоничного и эстетически привлекательного интерьера.
+ Мы предлагаем опоры для столов, мебельные ножки и опоры мебельные деревянные, которые подчеркнут красоту вашей мебели и придадут ей дополнительную устойчивость. Наши мебельные опоры отлично вписываются как в классические, так и в современные дизайнерские решения, обеспечивая идеальное сочетание эстетики и функциональности.
+ Мебельные ручки – стильный акцент для каждой комнаты
+ Мебельные ручки от компании Ставрос – это не просто функциональные элементы, а настоящие акценты, которые завершают внешний облик вашей мебели. Мы предлагаем ручки для шкафов, мебельные ручки для кухни, а также декоративные ручки, которые помогут вам создать стильный и гармоничный интерьер. Ищете, где купить мебельные ручки? У нас вы найдете как классические деревянные ручки, так и современные модели.
+ Мебельные ручки из дерева подчеркивают натуральную текстуру материалов и придают мебели атмосферу уюта и тепла. Наши декоративные ручки и накладные ручки – это идеальное решение для создания уникального стиля. Если вы хотите купить ручки для кухни или ручки для шкафов, наш каталог предложит вам широкий выбор продукции для любого стиля.
+ Резные накладки и декор из дерева – искусство в каждой детали
+ Резные накладки и декор из дерева от компании Ставрос – это уникальные изделия, которые придадут вашему интерьеру выразительность и шарм. Мы предлагаем резные накладки для мебели, которые подчеркнут изысканность и индивидуальность вашего интерьера. Ищете, где купить декор из дерева? Наш ассортимент предложит вам множество решений для создания стильного и гармоничного пространства.
+ Резной декор из дерева идеально подходит для интерьеров в классическом стиле или стиле барокко. Наша продукция помогает создать атмосферу благородства и элегантности в любом доме. Декоративные накладки для мебели и стен добавят выразительности вашему интерьеру, а использование резных накладок придаст ему уникальный облик.
+ Погонаж – изысканная отделка для вашего интерьера
+ Погонаж из дерева от компании Ставрос – это не просто элемент отделки, это деталь, которая завершает образ вашего интерьера. Мы предлагаем резной погонаж и декоративный погонаж, которые идеально подходят для оформления как стен и потолков, так и мебели. Хотите купить погонаж из дерева? В нашем каталоге вы найдёте всё необходимое для создания изысканного и стильного интерьера.
+ Использование погонажа для стен и потолков придает помещению дополнительную элегантность. Мы предлагаем как классические, так и современные решения, которые помогут сделать интерьер более гармоничным. Если вам нужен погонаж для мебели, наши изделия подчеркнут стиль вашего дома и сделают его еще более выразительным.
+ Комплекты декора – гармония в деталях
+ Комплекты декора – это отличное решение для тех, кто стремится создать гармоничный и целостный образ в интерьере. Мы предлагаем комплекты декора для мебели, которые включают в себя разнообразные декоративные элементы. Выбирая декор из дерева, вы получаете уникальный продукт, который подчеркивает стиль вашего дома и придаёт ему неповторимый характер. Наши резные декоры для стен и мебели идеально подойдут как для классической, так и для современной обстановки. Ищете, где купить декор из дерева? Наш каталог предложит вам множество вариантов, которые добавят вашему дому уют и индивидуальность.
+ Деревянный погонаж и карнизы – эстетика классики
+ Деревянный погонаж и карнизы от компании Ставрос – это не просто строительный материал, это важный элемент, который подчеркивает стиль и изысканность вашего интерьера. В нашем ассортименте представлены молдинги деревянные декоративные, плинтусы и карнизы для потолков и стен, которые подойдут для любого дизайнерского решения. Декоративные деревянные молдинги придают интерьеру завершенность и стиль. Мы также предлагаем плинтусы для стен и потолков, а также карнизы деревянные настенные , которые подойдут для любого стиля – от классики до модерна. Ищете, где купить деревянный плинтус или молдинг для мебели? В нашем каталоге вы найдете решения для любого интерьера.
+ Комплектующие и элементы для лестниц – изысканная надежность
+ Комплектующие и элементы для лестниц от компании Ставрос помогут вам создать не только безопасную, но и стильную лестницу. Мы предлагаем балясины из дерева, лестничные опоры и другие элементы, которые придают лестнице элегантность и надёжность. Балясина – это не просто функциональный элемент, но и важная часть декора, которая придаёт лестнице эстетическую привлекательность. Наши деревянные элементы для лестниц обеспечат долговечность и красоту вашей лестницы.
+ Кронштейны – красота и прочность
+ Деревянные кронштейны от компании Ставрос – это надёжные и стильные элементы, которые идеально подходят для поддержки полок и других конструкций. Мы предлагаем декоративные кронштейны, которые подойдут для любых нужд и интерьеров. Кронштейны из дерева создают уникальные интерьерные решения, добавляя стильные акценты в любой уголок вашего дома. Ищете, где купить кронштейны для мебели? В нашем каталоге вы найдёте множество решений для вашего дома.
+ Резной погонаж – искусство в каждой детали
+ Резной погонаж от компании Ставрос – это настоящее искусство, воплощенное в дереве. Наш резной деревянный погонаж может быть использован для оформления стен, потолков и мебели. Мы предлагаем резные багеты и молдинги, которые подчеркнут изысканность и уникальный стиль вашего интерьера. Ищете, где купить резной погонаж? В нашем ассортименте есть всё необходимое для создания роскошного интерьера, от классики до модерна.
+ Мебель и предметы интерьера – роскошь и стиль в каждой детали
+ Мебель и предметы интерьера от компании Ставрос – это уникальные коллекции, которые объединяют комфорт, стиль и функциональность. Мы предлагаем как классическую мебель, так и мебель в стиле барокко, которая подчеркнет роскошь вашего дома. Хотите купить мебель барокко или предпочитаете современную мебель? Наш ассортимент удовлетворит даже самые взыскательные вкусы.
+ Наша мебель в стиле барокко выделяется своими богатыми деталями и резьбой, что придаёт ей неповторимый шарм. Мы предлагаем кровати в стиле барокко , кресла и стулья, которые станут украшением вашей гостиной или спальни, создавая атмосферу благородства и величия.
+ Для тех, кто предпочитает современные интерьеры, мы предлагаем современную мебель, которая отличается лаконичностью и функциональностью. Наши мебельные комплекты для гостиной и спальни помогут создать атмосферу уюта и комфорта.
+ Полиуретановый декор – лёгкость и элегантность в каждой детали
+ Изделия из полиуретана от компании Ставрос – это современное решение для тех, кто хочет добавить в интерьер изысканности. Мы предлагаем декор из полиуретана, который отличается лёгкостью и долговечностью. Наш ассортимент включает накладки из полиуретана, потолочные розетки, кронштейны из полиуретана и погонаж из полиуретана.
+ Ищете, где купить полиуретановый декор ? Наш каталог предложит вам всё необходимое для оформления интерьеров и фасадов. Лепной декор и декоративные накладки помогут создать стильный и элегантный интерьер, а потолочная розетка под люстру станет настоящим украшением в классическом интерьере.
+ Лепнина из полиуретана от компании Ставрос – это идеальный выбор для тех, кто хочет добавить интерьеру изысканности без лишних затрат на сложный монтаж. Мы предлагаем полиуретановые декоративные элементы, такие как кронштейны, розетки, молдинги, которые придают помещению завершенный вид и подчеркнут классический стиль. Лёгкость, прочность и простота установки делают лепнину из полиуретана отличным решением для любого интерьера.
+ Резные наличники – традиции русского зодчества и уникальный стиль вашего дома
+ Резные наличники на окна от компании Ставрос – это воплощение вековых традиций русского зодчества и декоративного искусства, передаваемого из поколения в поколение. Мы предлагаем не только резные наличники, но и карнизы, уголки и другие декоративные элементы, которые придают фасадам домов неповторимый стиль. Использование резьбы по дереву для фасадов – это не только способ украсить ваш дом, но и подчеркнуть его индивидуальность, придав ему традиционный русский облик.
+ Наши резные наличники на деревянные окна изготовлены из высококачественного массива дерева, что гарантирует их долговечность и устойчивость к воздействию внешней среды. Эти декоративные элементы подчеркивают уникальность каждого дома, добавляя фасаду изящество и архитектурную завершенность. Резные наличники не только служат украшением, но и защищают окна, создавая гармонию между практичностью и эстетикой.
+ Если вы хотите восстановить исторический стиль здания или придать новому дому классический облик, наши резные наличники на деревянные окна станут идеальным выбором. Мы гордимся тем, что сохраняем традиции русского зодчества, предлагая изделия, которые объединяют в себе мастерство, качество и стиль. Наличники и другие элементы декора от Ставрос подчеркивают архитектурные особенности вашего дома, делая его по-настоящему уникальным и запоминающимся.
+ Мебельный декор – уникальность в каждой детали
+ Мебельный декор от компании Ставрос – это акценты, которые делают интерьер по-настоящему уникальным. Мы предлагаем разнообразные решения для тех, кто хочет подчеркнуть стиль и элегантность своей мебели. В нашем каталоге представлены декоративные элементы для мебели из дерева, которые помогут вам создать гармоничный и завершенный интерьер. Мебельный декор – это возможность превратить любой предмет мебели в настоящее произведение искусства.
+ Наш декор для мебели включает в себя резные накладки, декоративные ручки и другие элементы, которые подчеркивают индивидуальность вашего интерьера. Эти детали создают атмосферу изысканности и помогают выделить каждую деталь мебели. В каталоге Ставрос вы найдете всё необходимое, чтобы придать мебели уникальный внешний вид. Мы предлагаем как классические, так и современные декоративные решения для любой мебели.
+ Мебельная фурнитура – надёжность и стиль
+ Мебельная фурнитура – это важнейший элемент, который обеспечивает не только функциональность, но и эстетическое завершение каждого предмета мебели. В нашем ассортименте представлены ручки для мебели, опоры для столов, кронштейны и другие элементы фурнитуры, которые отвечают за долговечность и стиль вашей мебели. Мебельная фурнитура от компании Ставрос – это гарантия высокого качества и элегантности.
+ Комплектующие для мебели – функциональность и долговечность
+ Мы предлагаем разнообразные комплектующие для мебели, которые помогут вам создать прочную, надежную и стильную мебель. Наш ассортимент включает мебельные опоры , фурнитуру для мебели и другие элементы, которые обеспечивают долговечность и удобство использования мебели. Хотите купить комплектующие для мебели? У нас вы найдёте всё необходимое для создания надежной и красивой мебели.
+ Резьба по дереву – традиции и мастерство
+ Резьба по дереву – это искусство, которое передается из поколения в поколение и до сих пор сохраняет свою актуальность. В компании Ставрос мы предлагаем резные элементы для мебели и интерьера, которые добавят в ваш дом нотки традиционного мастерства и утонченности. Резьба по дереву используется для создания как классических, так и современных интерьеров, подчеркивая индивидуальность и богатство каждой детали.
+ Компания Ставрос стремится расширять ассортимент своей продукции, добавляя новые виды декора для мебели, мебельных ручек, резных накладок и других элементов как для декора, так и изготовления мебели. Мы постоянно обновляем каталог, чтобы предлагать вам самые свежие решения для создания стильного и гармоничного интерьера.
+ Читать дальше
+ ✕ 
+ Ваша заявка отправлена!
+ Наш менеджер свяжется с Вами в течение 5 минут
+ Заказать звонок
+ Даю согласие на обработку персональных данных 
+ Отправить
+ Политика обработки персональных данных ООО «Ставрос»
+ Купить в 1 клик
+ Оставьте номер телефона — мы Вам перезвоним 
+ Даю согласие на обработку персональных данных 
+ Отправить
+ Политика обработки персональных данных ООО «Ставрос»
+ О компании
+ Авторские права 
+ Новости 
+ Статьи 
+ Карта сайта 
+ Отзывы 
+ Галерея 
+ Полезная информация
+ Вопрос-ответ 
+ Разработка дизайн-проекта 
+ Изготовление изделий под заказ 
+ -->
+ Материалы и качество изделий 
+ Оплата и доставка 
+ Договор купли-продажи 
+ Советы по отделке и монтажу 
+ Гарантия и возврат 
+ Хранение и эксплуатация 
+ Видео 
+ Каталог
+ Изделия из дерева и МДФ 
+ Лепной декор 
+ Стеновые панели 
+ Резной декор 
+ Мебель 
+ Каталоги, 3D 
+ Фурнитура для мебели 
+ Идеи по применению 
+ Коллекции декора 
+ Образцы продукции 
+ Партнерам
+ Дизайнерам 
+ Производителям 
+ Дилерам 
+ Прайс 
+ Контакты
+ Санкт-Петербург 
+ Москва 
+ Регионы РФ 
+ Беларусь 
+ Казахстан 
+ 1440px) -->
+ Заказать звонок
+ Звонки по России бесплатно
+ +7 (800) 505-36-92 
+ info@stavros.ru 
+ 5,0 
+ 248 отзывов 
+ Смотреть все отзывы → 
+ О компании 
+ Авторские права 
+ Новости 
+ Статьи 
+ Карта сайта 
+ Отзывы 
+ Галерея 
+ Полезная информация 
+ Вопрос-ответ 
+ Разработка дизайн-проекта 
+ Изготовление изделий под заказ -->
+ Материалы и качество изделий 
+ Оплата и доставка 
+ Договор купли-продажи 
+ Советы по отделке и монтажу 
+ Хранение и эксплуатация 
+ Гарантия и возврат 
+ Видео 
+ Каталог 
+ Изделия из дерева и МДФ 
+ Лепной декор 
+ Стеновые панели 
+ Резной декор 
+ Мебель 
+ Каталоги, 3D 
+ Фурнитура для мебели 
+ Идеи по применению 
+ Коллекции декора 
+ Образцы продукции 
+ Партнерам 
+ Дизайнерам 
+ Производителям 
+ Дилерам 
+ Прайс 
+ Контакты 
+ Санкт-Петербург 
+ Москва 
+ Регионы РФ 
+ Беларусь 
+ Казахстан 
+ © «Ставрос», 2002 - 2026
+ Политика обработки персональных данных 
+ Политика использования файлов cookie 
+ Настройки cookie 
+ Данные о проведении СОУТ 
+ Сайт защищён Yandex SmartCaptcha. Действуют
+ Уведомление об условиях обработки данных 
+ и
+ Политика конфиденциальности Яндекса .
+ Вся представленная на сайте информация, касающаяся технических характеристик, наличия на складе, стоимости товаров, носит информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437(2) Гражданского кодекса РФ.
+ Скачивание началось 
+ Проверьте папку «Загрузки» в вашем браузере или на устройстве 
+ Мы используем cookies , чтобы сохранять Ваш поиск, рекомендовать полезное и создавать другие удобства. Подробнее — в Политике обработки персональных данных .
+ Принять 
+ Настроить 
+ Настройка файлов cookie
+ Выберите типы cookie, которые вы хотите разрешить. Технические cookie необходимы для работы сайта и не могут быть отключены.
+ Технические cookie Необходимы для работы сайта, авторизации, безопасности и чата поддержки. Отключить нельзя. 
+ Cookies для аналитики и рекламы Используются для анализа посещаемости, улучшения сайта, показа рекламы и ретаргетинга. Включаются только с Вашего согласия. 
+ Вы можете изменить выбор в разделе «Настройки cookie» внизу сайта. Авторизация и чат поддержки продолжат работать.
+ Сохранить настройки 
+ Сейчас на сайте 
+ — человек
 
 ССЫЛКИ:
+/
+/HTML/assets/img/apple-touch-icon.png
+/HTML/assets/img/favicon.svg
+/about/
+/about/avtorskie-prava/
+/about/custom_made/
+/about/gallery/
+/about/services_design/
+/articles/
+/bitrix/cache/css/s1/wedev/template_9c204f9ecaeb9a762bfd017040f848d8/template_9c204f9ecaeb9a762bfd017040f848d8_v1.css?17972477581301
+/bitrix/css/arturgolubev.countrymask/iti-cng.min.css?v=1749754286
+/bitrix/css/arturgolubev.countrymask/iti.min.css?v=1749754286
+/blog/
+/contacts_all/
+/contacts_all/?tab=kazahstan
+/contacts_all/?tab=msk
+/contacts_all/?tab=region
+/contacts_all/?tab=respublika-belarus
+/contacts_all/?tab=spb
+/contacts_all?tab=kazahstan
+/contacts_all?tab=msk
+/contacts_all?tab=region
+/contacts_all?tab=respublika-belarus
+/contacts_all?tab=spb
+/dannye-o-provedenii-sout/
+/favorite/
+/information/
+/information/cookie/
+/information/dileram/
+/information/dogovor-kupli-prodaji/
+/information/faq/
+/information/for-designers-and-architects/
+/information/garantiya-i-vozvrat/
+/information/kachestvo/
+/information/khraneniyu-i-ekspluatatsii/
+/information/oplata-i-dostavka/
+/information/otzyvy/
+/information/price/
+/information/proizvoditelyam/
+/information/skachat/
+/information/soglasie-na-obrabotku-pdn/
+/information/sovety/
+/information/video/
+/local/templates/wedev/css/lightgallery-bundle.min.css?v=1755511448
+/local/templates/wedev/css/styles.css?ver=4.2.83-1796970164
+/local/templates/wedev/css/swiper-bundle.min.css?v=1753953099
+/local/templates/wedev/css/tailwind.css?ver=4.2.83
+/login/
+/personal/cart/
+/privacy/
+/products/
+/products/furnitura-dlya-mebeli/
+/products/furnitura-dlya-mebeli/furnitura/
+/products/furnitura-dlya-mebeli/materialy-dlya-montazha-i-otdelki/
+/products/izdeliya-iz-massiva/
+/products/izdeliya-iz-massiva/dekorativnye-elementy/
+/products/izdeliya-iz-massiva/derevyannyy-baget/
+/products/izdeliya-iz-massiva/karkasy-mebelnye/
+/products/izdeliya-iz-massiva/konstruktor/
+/products/izdeliya-iz-massiva/konstruktor//
+/products/izdeliya-iz-massiva/moldingi-karnizy-plintusy/
+/products/izdeliya-iz-massiva/nozhki-mebelnye/
+/products/izdeliya-iz-massiva/nozhki-mebelnye//
+/products/izdeliya-iz-massiva/nozhki-mebelnye/nozhki-neokrashennye/
+/products/izdeliya-iz-massiva/ramy/
+/products/izdeliya-iz-massiva/reechnye-paneli/
+/products/izdeliya-iz-massiva/ruchki_mebelnye/
+/products/izdeliya-iz-massiva/ruchki_mebelnye/ruchki-bez-pokrytiya/
+/products/izdeliya-iz-massiva/ruchki_mebelnye/ruchki-s-pokrytiem/
+/products/izdeliya-iz-poliuretana/
+/products/izdeliya-iz-poliuretana/dekor-dlya-moldingov-/
+/products/izdeliya-iz-poliuretana/dekor-dlya-potolkov/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-botanicheskiy-sad/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-bryussel/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-dzhapandi/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-ekateringof/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-letniy-sad/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-neoklassik-layt/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-neoklassik/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-pavlovsk/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-peterburg/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-petergof/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-tavricheskiy-sad/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-tsarskoe-selo/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-verona/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-versal-layt/
+/products/izdeliya-iz-poliuretana/dekor-dlya-sten/kollektsiya-versal/
+/products/izdeliya-iz-poliuretana/komplekt/
+/products/izdeliya-iz-poliuretana/kronshteyny-2/
+/products/izdeliya-iz-poliuretana/modulnyy-dekor/
+/products/izdeliya-iz-poliuretana/moldingi-karnizy-plintusy-1/
+/products/izdeliya-iz-poliuretana/nakladki-pu/
+/products/izdeliya-iz-poliuretana/obraztsy-i-katalogi/
+/products/izdeliya-iz-poliuretana/plintusy/
+/products/izdeliya-iz-poliuretana/pogonazh/
+/products/izdeliya-iz-poliuretana/potolochnye-rozetki/
+/products/izdeliya-iz-poliuretana/rozetki-1/
+/products/izdeliya-iz-poliuretana/ugly/
+/products/kollektsii/
+/products/kollektsii/ampir/
+/products/kollektsii/ar-deko/
+/products/kollektsii/gotika/
+/products/kollektsii/klassika/
+/products/kollektsii/letniy-sad/
+/products/kollektsii/modern/
+/products/kollektsii/russkiy/
+/products/kollektsii/sovremennyy/
+/products/kollektsii/versal/
+/products/kollektsii/vinograd/
+/products/mebel-i-predmety-interera/
+/products/mebel-i-predmety-interera/klassicheskaya/
+/products/mebel-i-predmety-interera/sovremennaya/
+/products/obraztsy-produktsii/
+/products/reznoy-dekor/
+/products/reznoy-dekor/dekor-dlya-moldingov/
+/products/reznoy-dekor/domovaya-rezba/
+/products/reznoy-dekor/kapiteli/
+/products/reznoy-dekor/karkasy-mebelnye-podstolya/
+/products/reznoy-dekor/komplektuyushchie-i-elementy-dlya-lestnits/
+/products/reznoy-dekor/komplektuyushchie-i-elementy-dlya-lestnits/balyasiny-dlya-lestnits/
+/products/reznoy-dekor/komplektuyushchie-i-elementy-dlya-lestnits/poruchni_dlya_lestnits/
+/products/reznoy-dekor/komplektuyushchie-i-elementy-dlya-lestnits/stolby-dlya-lestnits/
+/products/reznoy-dekor/kronshteyny/
+/products/reznoy-dekor/nakladki/
+/products/reznoy-dekor/navershiya/
+/products/reznoy-dekor/nozhki-i-opory-mebelnye/
+/products/reznoy-dekor/pilyastry-kolonny/
+/products/reznoy-dekor/pogonazh-iz-massiva/
+/products/reznoy-dekor/polki-reznye/
+/products/reznoy-dekor/ramy-dlya-zerkal/
+/products/reznoy-dekor/rozetki/
+/products/reznoy-dekor/tserkovnyy-dekor/
+/products/stenovye-paneli/
+/products/stenovye-paneli/frezerovannye-paneli/
+/products/stenovye-paneli/plitka-iz-dereva-i-mdf/
+/products/stenovye-paneli/reechnye-paneli/
+/sitemap/
+/solutions/
+/solutions/buazeri/
+/solutions/dveri-reznye/
+/solutions/fasadnyy-dekor/
+/solutions/komody-i-tumby/
+/solutions/konsoli-i-ramy/
+/solutions/krovati/
+/solutions/kyhni/
+/solutions/mebel/
+/solutions/portals/
+/solutions/potolki/
+/solutions/ramy-dlya-tv-zony/
+/solutions/reznye-lestnicy-iz-dereva/
+/solutions/shkafy/
+/solutions/vinnye-pogreba/
+https://ru.pinterest.com/stavros_ltd/
+https://rutube.ru/u/stavrosltd/
+https://stavrosdecor.com
+https://t.me/stavros_ltd
+https://vk.com/stavros_ltd/
+https://www.stavros.ru/products/izdeliya-iz-massiva/dekor-dlya-moldingov/
+https://www.stavros.ru/products/izdeliya-iz-massiva/domovaya-rezba/
+https://www.stavros.ru/products/izdeliya-iz-massiva/komplektuyushchie-i-elementy-dlya-lestnits/
+https://www.stavros.ru/products/izdeliya-iz-massiva/kronshteyny/
+https://www.stavros.ru/products/izdeliya-iz-massiva/moldingi-karnizy-plintusy/
+https://www.stavros.ru/products/izdeliya-iz-massiva/nakladki/
+https://www.stavros.ru/products/izdeliya-iz-massiva/nozhki-mebelnye/
+https://www.stavros.ru/products/izdeliya-iz-massiva/pogonazh-iz-massiva/
+https://www.stavros.ru/products/izdeliya-iz-massiva/ruchki_mebelnye/
+https://www.stavros.ru/products/izdeliya-iz-poliuretana/
+https://www.stavros.ru/products/mebel-i-predmety-interera/
+https://www.stavros.ru/products/mebel-i-predmety-interera/klassicheskaya/vid_izdeliya_krovat/
+https://www.youtube.com/channel/UCpD7hdWfhur5rv82Hu-izaQ
+https://yandex.by/maps/org/stavros/108874010317/reviews/
+https://yandex.ru/legal/confidential/
+https://yandex.ru/legal/smartcaptcha_notice/
+mailto:info@stavros.ru
+tel:+78005554675
+tel:88005053692
+tel:88005554675
