@@ -1389,9 +1389,30 @@ if SNOW or SANTA:                                # украшения без ф�
             jaw.keyframe_insert("location", frame=f_)
         for zr in (ROWZ[2], ROWZ[3]):            # золотые пуговицы
             ball((0, YF - 0.008, zr), 0.012, m_gd, 20)
+        if A.get("ncfull") == "1":           # белые ремни крест-накрест и золотые эполеты, как на пробе nc1
+            z0x, z1x = ROWZ[2] - 0.02, ROWZ[4] + 0.03    # белые ремни крест-накрест
+            for sx in (-1, 1):
+                stick((sx * 0.13, YF - 0.004, z0x), (-sx * 0.12, YF - 0.004, z1x), 0.009, m_wb)
+            for sx in (-1, 1):                       # золотые эполеты
+                ep = ball((sx * 0.155, YF - 0.006, ROWZ[4] + 0.045), 1.0, m_gd, 24)
+                ep.scale = (0.05, 0.016, 0.018)
+                for q in range(4):
+                    stick((sx * (0.12 + 0.023 * q), YF - 0.008, ROWZ[4] + 0.035), (sx * (0.12 + 0.023 * q), YF - 0.008, ROWZ[4] + 0.008), 0.004, m_gd)
         zH = ROWZ[int(A.get("hatrow", "7"))]   # кокарда на шапке и плюмаж сверху
         ball((0, YF - 0.006, zH), 0.022, m_gd, 24)
         ball((0, YF - 0.026, zH), 0.012, m_ck, 16)
+        if A.get("ncfull") == "1":           # плюмаж над шапкой
+            zt = ROWZ[-1] + ORN_R
+            pl = bpy.data.objects.new("plume_piv", None)
+            sc.collection.objects.link(pl)
+            pl.location = (0, 0, zt)
+            pp = ball((0, 0, zt + 0.05), 1.0, m_fur, 24)
+            pp.scale = (0.03, 0.03, 0.055)
+            pp.parent = pl
+            pp.matrix_parent_inverse = pl.matrix_world.inverted()
+            for f_, a_ in ((1, 0), (lf, 0), (lf + 4, 18), (lf + 8, -12), (lf + 12, 6), (lf + 16, 0)):
+                pl.rotation_euler = (0, math.radians(a_), 0)
+                pl.keyframe_insert("rotation_euler", frame=f_)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
