@@ -1,34 +1,37 @@
 # Скан: search:ball escape rings satisfying
-Проверено: 2026-12-02 06:54 UTC · HTTP 200 · найдено 26
+Проверено: 2026-12-16 08:45 UTC · HTTP 200 · найдено 29
 Ссылка: https://www.youtube.com/results?search_query=ball%20escape%20rings%20satisfying
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | 354 | 2 ч | 4470 | Will It Escape? (@willitescaperings, 5) | ? | Can the ball escape 24 hexagon rings? #satisfying #bouncingball |
-| 2 | 816 | 4 ч | 5377 | Satisfying Sims (@SatisfyingSims-1, 258) | ? | Can the ball escape 14 rings? 🤯 #shorts |
-| 3 | 5007 | 23 ч | 5247 | Loopix (@Loopix712, 1020) | ? | Can This Ball Escape Every Ring? 😱 / Escape Rings |
-| 4 | 86000000 | ? | ? | bouncyball (@bouncyball-z8c, 305000) | ? | Will the ball escape 5 million rings? #asmr #adhd #satisfying #ball #bounce #bouncingball |
-| 5 | 975 | 11 ч | 2147 | BloxTales (@Bloxtales-y5f, 57) | ? | Can The Ball Escape All 10 Rings? 👀 #satisfying #shorts |
-| 6 | 316 | 30 дн | 10 | Bounce Lab Daily (@BounceLabDaily, 159) | 10:16 | Can the Ball Escape 100 Rings? (Satisfying Physics Simulation) |
-| 7 | 1334 | 12 ч | 2654 | Satisfy Loop (@SatisfyLoopFX, ?) | ? | Can the Ball Escape All 18 Rings? #satisfying #shorts |
-| 8 | 1119 | 4 ч | 6830 | Bounzora | Satisfying Games  (@Bounzora_11, 13) | ? | Can the Ball Escape Through All the Rings? 😳🌀 / Satisfying Simulation #Shorts |
-| 9 | 2600 | ? | ? | NEON LOOP (@neonloop_sim, ?) | ? | Can the Ball Escape All 12 Rings? #satisfying #oddlysatisfying #physics |
-| 10 | 10000 | ? | ? | TheNoobistNoob (@TheNoobistNoob, ?) | ? | Ball Must Escape Rings Satisfying Balls Physics #Satisfying #physics2d #2d #satisying2d #b |
-| 11 | 1000 | ? | ? | Subliminal_TV (@Subliminal_TVi, ?) | ? | Ball breaks 800+ rings to escape, satisfying simulation / Escape 1000 Nº1 #shorts |
-| 12 | 948 | ? | ? | Bounce Lab Sims (@TheBounceLabYT, ?) | ? | Can this ball escape 11 spinning rings? #shorts |
-| 13 | 1700 | ? | ? | Tumble Box (@tumbleebox, ?) | ? | Will the Ball Escape All 7 Rings?  #satisfying  #simulation |
-| 14 | 2500 | ? | ? | Satisfying Sims (@Satisfying-Sims-1st, ?) | ? | Can this ball escape 15 rings? #satisfying |
-| 15 | 1100 | ? | ? | NeonRicochet (@NeonRicochet, ?) | ? | Can This Ball Escape 15 Spinning Rings?  Satisfying Simulation #bouncingball #satisfying # |
-| 16 | 208 | ? | ? | ? (@?, ?) | ? | Can the Ball Escape All the Rings? 🤯 #Shorts #Satisfying #BallEscape |
-| 17 | 9000 | ? | ? | ? (@?, ?) | ? | Can the ball escape 250,000 rings? 🔥 Wait for 0 |
-| 18 | 940 | ? | ? | ? (@?, ?) | ? | Can the ball escape all 11 rings? #satisfying #puzzle |
-| 19 | 957 | ? | ? | ? (@?, ?) | ? | Can the ball escape 6 spinning rings? #shorts |
-| 20 | 2700 | ? | ? | ? (@?, ?) | ? | Can This Ball Escape All 10 Rings? #satisfying |
-| 21 | 2400 | ? | ? | ? (@?, ?) | ? | Will the ball escape 1,000,000 rings? 🤯 Every bounce breaks 2x more #satisfying #asmr #bou |
-| 22 | 10000 | ? | ? | ? (@?, ?) | ? | Every Hit Breaks A Ring… Can The Ball Escape 64 Rings? 😳 #satisfying #simulation #shorts |
-| 23 | 1400 | ? | ? | ? (@?, ?) | ? | Ball Escape: 1 Ball vs 8 Spinning Rings (Satisfying) 😳 |
-| 24 | 1400 | ? | ? | ? (@?, ?) | ? | Can the ball escape 9 spinning rings? #satisfying #shorts |
-| 25 | 28000 | ? | ? | ? (@?, ?) | ? | Satisfying can the Ball Escape 300 RINGS??!! #satisfying #simulation #bouncingball |
-| 26 | 3100 | ? | ? | ? (@?, ?) | ? | How fast can 1 Ball escape the 360° Ring?  #satisfying |
+| 1 | ? | ? | ? | Ringbreak (@RingbreakSim, ?) | ? | Can the Ball Escape All 1814 Rings? 😳 #satisfying #shorts |
+| 2 | 1059 | 9 ч | 2986 | Last Ball In (@LastBallIn, ?) | ? | Can this ball escape all 10 rings? 😳 #satisfying |
+| 3 | ? | ? | ? | Mellometry (@Mellometry, 14700) | ? | Can It Escape All 1500 Rings? |
+| 4 | 86545 | 69 ч | 29989 | Balls Pulse (@ballspulse, 3960) | ? | Can the ball escape all 1267 rings? 🎧 The Nights #satisfying |
+| 5 | 1000 | 11 ч | 2254 | Battle Ball Arena (@BattleBallArenaShorts, 124) | ? | Can it escape 5,000,000 rings? 😳 #shorts #asmr #adhd #satisfying #ball #bounce #bouncingba |
+| 6 | 154 | 90 дн | 1 | The Bouncing Ball (@TheBouncingBallOfficial, ?) | 20:01 | Can These Balls Escape the Rotating Rings? / 20 Min Satisfying Physics #1 |
+| 7 | 198491 | ? | ? | bouncyball (@bouncyball-z8c, ?) | 2:28 | Will the bouncing ball escape 500000 rings? #asmr #adhd #satisfying #ball #bounce #bouncin |
+| 8 | 4531732 | ? | ? | CodeCraftedPhysics (@CodeCraftedPhysics, 484000) | 8:16 | Bouncing simulations that I watch before sleep |
+| 9 | ? | ? | ? | Vanixen (@musicreelsss, ?) | ? | Will the ball escape 5 million rings? 😳 #satisfying #asmr #ball |
+| 10 | ? | ? | ? | Bouncing Magic (@bouncing_magic, ?) | ? | Will the ball escape 10 million rings?🧐 #shorts #satisfying #asmr #coding |
+| 11 | ? | ? | ? | Bounce Tunes (@dktunes-q7t, ?) | ? | Can the ball escape 15 rings? (Ode to Joy) |
+| 12 | ? | ? | ? | Ultra Balls (@Satysfyingballs, ?) | ? | Will the ball escape from the rings? #satisfyingvideo #satisfying #bouncingball |
+| 13 | 36980 | 31 ч | 28384 | Ringbreak (@RingbreakSim, ?) | ? | Can the Ball Escape All 1505 Rings? 😳 #satisfying #shorts |
+| 14 | ? | ? | ? | Robo Studio (@Robostudio-Rk, ?) | ? | Can this ball escape 7 spinning rings? 🔴 |
+| 15 | ? | ? | ? | Ring Escape Lab (@RingEscapeLabs, ?) | ? | Can the Ball Escape All 2080 Rings? 😳 #satisfying #shorts |
+| 16 | 8177 | 21 ч | 9234 | ? (@?, 3960) | ? | Can the ball escape all 1225 rings? 🎧 All I Want for Christmas Is You #satisfying |
+| 17 | ? | ? | ? | ? (@?, ?) | ? | Will the Ball Escape 10 Spinning Rings? ⭕ Satisfying Bouncing Ball ASMR #shorts |
+| 18 | ? | ? | ? | ? (@?, ?) | ? | This ball has to escape 11 rings 😬 #satisfying #simulation #shorts |
+| 19 | ? | ? | ? | ? (@?, ?) | ? | ball escaping 12 rings |
+| 20 | ? | ? | ? | ? (@?, ?) | ? | Can the ball escape all 5,000 rings? 🌅 / Heat Waves – Glass Animals #shorts |
+| 21 | ? | ? | ? | ? (@?, ?) | ? | ill the ball escape 5 million rings? #asmr #adhd #satisfying #ball #bounce #bouncingball |
+| 22 | ? | ? | ? | ? (@?, ?) | ? | Will the ball escape 500,000 rings? 🎵 |
+| 23 | ? | ? | ? | ? (@?, ?) | ? | Satisfying Ball Escape - 3,073 Rings, Every Bounce on Beat |
+| 24 | ? | ? | ? | ? (@?, ?) | ? | Can the Ball Escape All 18 Rings? #satisfying #shorts |
+| 25 | ? | ? | ? | ? (@?, ?) | ? | Will the ball escape 5,000,000 rings? #satisfying #ball #bouncingball #shorts |
+| 26 | ? | ? | ? | ? (@?, ?) | ? | Can the Ball Escape All 10 Spinning Rings? 🔊 |
+| 27 | ? | ? | ? | ? (@?, ?) | ? | Can it escape all 6 rings? #satisfying #shorts |
+| 28 | ? | ? | ? | ? (@?, ?) | ? | Can the Ball Escape All 12 Rings? 🌅 Guess the Song #14 #satisfying #oddlysatisfying |
+| 29 | ? | 24 ч | ? | Bounce Orbit (@BounceOrbit, ?) | 10:01 | Can the Ball Escape 9 Rings? Satisfying Spinning Ring Maze |
 
-Хэштеги у первых 30: #satisfying ×17, #shorts ×10, #bouncingball ×5, #simulation ×4, #asmr ×2, #adhd ×1, #ball ×1, #bounce ×1, #oddlysatisfying ×1, #physics ×1, #2d ×1, #ballbounce ×1, #physics2d ×1, #satisying2d ×1, #ballescape ×1, #puzzle ×1
+Хэштеги у первых 30: #satisfying ×17, #shorts ×11, #asmr ×5, #ball ×5, #bouncingball ×5, #adhd ×3, #bounce ×3, #1 ×1, #coding ×1, #satisfyingvideo ×1, #simulation ×1, #14 ×1, #oddlysatisfying ×1
