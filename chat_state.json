@@ -27,7 +27,8 @@
   "en_new_number",
   "en_elf_shelf",
   "en_group_pizza",
-  "en_snoring"
+  "en_snoring",
+  "en_gf_dad"
  ],
  "history": [
   {
@@ -225,6 +226,13 @@
    "key": "en_snoring",
    "link": "https://youtube.com/shorts/zpCN9zdJsH8",
    "at": "2026-12-16 13:50"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 3,
+   "key": "en_gf_dad",
+   "link": "https://youtube.com/shorts/3fuz1YvsGmI",
+   "at": "2026-12-17 00:21"
   }
  ]
 }
