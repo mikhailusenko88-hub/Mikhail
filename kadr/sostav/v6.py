@@ -764,6 +764,54 @@ elif N in ('63', '63b'):   # «находка»: солнечная кухня, 
                  dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=.10, bottom=.88, h=.46, dx=.03, dy=.04, minh=.85, rot=3)]
         order = ['OBJ', 'Рон', 'Топа']; rim = (255, 220, 170); rk = .5
     SPX = (BX, MY)
+elif N in ('64', '64m'):   # «двое» зеркально (63 и 65 — крупный герой справа, тут слева): солнечная зима, огромный вафельный рожок со снежком вместо мороженого в холодном сиянии; Рон крупно слева радуется («сейчас съем!»), Барсик справа; со снежка сыплются снежинки
+    # рожок рисуется здесь же (вафля — сетка, снежок — шар с тенями и искрами), элемент сборки не нужен; на языках: python3 yazyki.py 64 64m
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 64', os.environ.get('V6_LINES', 'СНЕЖНОЕ МОРОЖЕНОЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, 'winter_day', zoom=(0.50, 0.34, 1.26), sky=False, sun=None, blur=2.6)
+    sky(cv, [(20, 110, 235), (60, 160, 250), (130, 205, 255), (205, 238, 255)], h0=.60, a0=235)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * .58), BH, 3): t = (y - BH * .58) / (BH * .42); d.rectangle([0, y, BW, y + 3], fill=(60, 120, 225, int(90 * t)))
+    cv.alpha_composite(L)
+    CX, CT, CR = float(os.environ.get('V6_CX', .57)), float(os.environ.get('V6_CT', .335)), float(os.environ.get('V6_CR', .185))   # снежок: центр x, центр y, радиус (доли высоты)
+    Ry = A.layer(); rd_ = ImageDraw.Draw(Ry)   # солнечные лучи за рожком — вместо жёлтого ореола (на голубом он грязно-зелёный)
+    for k in range(16):
+        a0_, a1_ = math.radians(k * 22.5 + 3), math.radians(k * 22.5 + 12); RR = BW * .8
+        rd_.polygon([(BW * CX, BH * CT), (BW * CX + math.cos(a0_) * RR, BH * CT + math.sin(a0_) * RR), (BW * CX + math.cos(a1_) * RR, BH * CT + math.sin(a1_) * RR)], fill=(255, 255, 255, 70))
+    cv.alpha_composite(Ry.filter(ImageFilter.GaussianBlur(5 * S)))
+    glow(cv, CX, CT, .44, col=(225, 244, 255), a=210, soft=44); glow(cv, CX, CT, .26, col=(255, 255, 255), a=220, soft=32)
+    obj = A.layer(); Kn = Image.new('RGBA', (int(BH * 1.0), int(BH * 1.0)), (0, 0, 0, 0)); q = Kn.width; kx, ky, r = q * .5, q * .30, BH * CR
+    kd = ImageDraw.Draw(Kn); yb = ky + r * .42; hw = r * .86; tip = ky + r * 2.75   # рожок
+    cm = Image.new('L', Kn.size, 0); ImageDraw.Draw(cm).polygon([(kx - hw, yb), (kx + hw, yb), (kx + r * .07, tip), (kx - r * .07, tip)], fill=255)
+    cg = np.zeros((q, q, 4), np.uint8); xx = np.arange(q)[None, :].repeat(q, 0); yy = np.arange(q)[:, None].repeat(q, 1)
+    u = np.clip((xx - kx) / np.maximum(hw * (tip - yy) / (tip - yb), 1), -1, 1); sh = 1.06 - .34 * np.clip(u * .9 + .15, 0, 1) - .10 * np.clip(-u - .55, 0, 1)
+    g1 = np.abs(((xx - kx) * .86 + (yy - yb) * .5) % (r * .30) - r * .15) < r * .030; g2 = np.abs(((xx - kx) * -.86 + (yy - yb) * .5) % (r * .30) - r * .15) < r * .030
+    base = np.array([244, 172, 84], float); ln = np.array([196, 112, 40], float)
+    col = np.where((g1 | g2)[..., None], ln, base) * sh[..., None]; cg[..., :3] = np.clip(col, 0, 255); cg[..., 3] = np.asarray(cm)
+    Kn.alpha_composite(Image.fromarray(cg).filter(ImageFilter.GaussianBlur(.8 * S)))
+    rim_ = Image.new('RGBA', Kn.size, (0, 0, 0, 0)); rd = ImageDraw.Draw(rim_)   # край рожка
+    rd.rounded_rectangle([kx - hw * 1.10, yb - r * .10, kx + hw * 1.10, yb + r * .20], r * .14, fill=(222, 138, 56, 255)); rd.rounded_rectangle([kx - hw * 1.06, yb - r * .08, kx + hw * 1.06, yb + r * .04], r * .08, fill=(255, 200, 118, 255)); Kn.alpha_composite(rim_)
+    rs = random.Random(64); lum = np.zeros((q, q), float); dist = np.sqrt((xx - kx) ** 2 + (yy - ky) ** 2)   # снежок — шар со светом сверху-слева, снизу голубая тень, бугорки
+    ang = np.arctan2(yy - ky, xx - kx); rr_ = r * (1 + .022 * np.sin(ang * 5 + 1) + .016 * np.sin(ang * 9 + 2) + .010 * np.sin(ang * 17)); nz = np.sqrt(np.clip(1 - (dist / rr_) ** 2, 0, 1))
+    lam = np.clip((-(xx - kx) / rr_ * .45 - (yy - ky) / rr_ * .62 + nz * .64), 0, 1); nr = np.random.RandomState(64)
+    tex = ndimage.gaussian_filter(nr.randn(q, q), 5 * S); tex /= tex.std(); fin = ndimage.gaussian_filter(nr.randn(q, q), 1.3 * S); fin /= fin.std()
+    k_ = np.clip(.18 + .92 * lam + .050 * tex + .018 * fin, 0, 1)[..., None]; c0, c1 = np.array([120, 170, 240.]), np.array([255, 255, 255.])
+    sn = np.zeros((q, q, 4), np.uint8); sn[..., :3] = np.clip(c0 + (c1 - c0) * k_ ** .75, 0, 255); sn[..., 3] = (np.clip((rr_ - dist) / (1.5 * S) + .5, 0, 1) * 255).astype(np.uint8); Kn.alpha_composite(Image.fromarray(sn))
+    sp = Image.new('RGBA', Kn.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sp)   # искры на снежке
+    for k in range(26):
+        a_, l_ = rs.uniform(0, 6.283), r * .86 * rs.random() ** .5; x, y, w_ = kx + math.cos(a_) * l_, ky + math.sin(a_) * l_, S * rs.uniform(1.6, 3.6)
+        sd.ellipse([x - w_, y - w_, x + w_, y + w_], fill=(255, 255, 255, 235))
+    for (a_, l_, z) in ((-2.3, .52, .20), (-.7, .70, .13), (-1.5, .84, .10)):
+        x, y, w_ = kx + math.cos(a_) * l_ * r, ky + math.sin(a_) * l_ * r, r * z
+        sd.polygon([(x, y - w_), (x + w_ * .16, y - w_ * .16), (x + w_, y), (x + w_ * .16, y + w_ * .16), (x, y + w_), (x - w_ * .16, y + w_ * .16), (x - w_, y), (x - w_ * .16, y - w_ * .16)], fill=(255, 255, 255, 255))
+    Kn.alpha_composite(sp); Kn = Kn.rotate(float(os.environ.get('V6_CROT', -10)), center=(kx, ky), resample=Image.BICUBIC)
+    ol = Kn.split()[3].filter(ImageFilter.GaussianBlur(7 * S)).point(lambda v: min(255, int(v * 1.5))); sh_ = Image.new('RGBA', Kn.size, (20, 50, 130, 0)); sh_.putalpha(ol.point(lambda v: int(v * .55)))
+    px, py = int(BW * CX - kx), int(BH * CT - ky); pad = Image.new('RGBA', (BW + q * 2, BH + q * 2), (0, 0, 0, 0)); pad.alpha_composite(sh_, (px + q + int(5 * S), py + q + int(7 * S))); pad.alpha_composite(Kn, (px + q, py + q)); obj.alpha_composite(pad.crop((q, q, q + BW, q + BH)))
+    for (x, y, rr) in ((CX - .145, .13, .040), (CX + .150, .20, .034), (CX + .115, .52, .026), (CX - .125, .50, .024)): flake(obj, x, y, rr)
+    items = [dict(name='Рон', im=spr('Рон', os.environ.get('V6_RON', 'right_cheer_0_9')), cx=float(os.environ.get('V6_TX', .235)), bottom=float(os.environ.get('V6_TB', 1.08)), h=float(os.environ.get('V6_TH', .96)), dx=.04, dy=.03, minh=.88, rot=3, ff=.5),
+             dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_BX', .87)), bottom=.97, h=float(os.environ.get('V6_BH', .70)), dx=.04, dy=.04, minh=.84, rot=-3, ff=.55)]
+    order = ['OBJ', 'Барсик', 'Рон']; rim = (255, 226, 190); rk = .5
+    SPX = (CX, CT)
 elif N in ('65', '65b'):   # «двое»: солнечная комната, Барсик крупно справа смеётся, а из спины у него торчит большой золотой ключик, как у заводной игрушки (ключ крутится — дуги); Рон слева показывает на него, перед Роном на полу заводная машинка
     # 65 — Барсик справа, ключ за спиной справа, Рон слева; 65b — запасная: зеркально — Барсик слева (смотрит вправо), ключ слева, Топа справа смеётся
     # ключ рисуется после расстановки героев (по месту Барсика) в слой вещей — под Барсиком, видно только то, что торчит из спины
