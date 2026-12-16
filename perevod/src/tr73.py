@@ -944,6 +944,17 @@ T = [
  "みんな、みんな、メリークリスマス！",
  "Herkese, herkese mutlu yıllar!",
  "Selamat liburan untuk semuanya!"),
+("Ура!",
+ "Hooray!",
+ "¡Bravo!",
+ "Viva!",
+ "हुर्रे, हुर्रे!",
+ "Hurra!",
+ "Bravo !",
+ "هييه!",
+ "わーい、わーい！",
+ "Yaşasın!",
+ "Horé, asyik!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
 
