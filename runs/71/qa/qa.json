@@ -1,0 +1,263 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя"
+ ],
+ "file": {
+  "mb": 394.2,
+  "dur": 584.83,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 584.33,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg",
+   "list_04.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 584,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 178.5
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.3,
+  "lra": 3.1,
+  "peak_db": -1.3,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 96.9,
+  "lines": 149,
+  "by_hero": {
+   "Филя": 97.6,
+   "Топа": 100.0,
+   "Барсик": 94.7,
+   "Пик": 96.6,
+   "Рон": 96.1
+  },
+  "worst": [
+   {
+    "t": 337.719,
+    "name": "Рон",
+    "text": "Жу-жу-жу! Уф! Лапы устали!",
+    "ok": 3,
+    "n": 6,
+    "miss": [
+     "жу",
+     "жу",
+     "жу"
+    ],
+    "heard": "уф лапа устали а пчелы"
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 236.0,
+   "range_st": 6.1,
+   "hnr": 14.6,
+   "jitter": 2.2,
+   "shimmer": 8.5,
+   "F1": 455.0,
+   "F2": 2006.0,
+   "F3": 3182.0,
+   "bright": -14.3,
+   "air": -16.5,
+   "cog": 578.0,
+   "rate": 4.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 94.7
+  },
+  "Пик": {
+   "f0": 361.0,
+   "range_st": 8.0,
+   "hnr": 14.4,
+   "jitter": 1.8,
+   "shimmer": 8.5,
+   "F1": 669.0,
+   "F2": 1995.0,
+   "F3": 3307.0,
+   "bright": -15.2,
+   "air": -20.2,
+   "cog": 887.0,
+   "rate": 5.9,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.6
+  },
+  "Рон": {
+   "f0": 284.0,
+   "range_st": 7.9,
+   "hnr": 13.8,
+   "jitter": 1.7,
+   "shimmer": 7.3,
+   "F1": 514.0,
+   "F2": 1960.0,
+   "F3": 3629.0,
+   "bright": -15.9,
+   "air": -13.9,
+   "cog": 1194.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.1
+  },
+  "Топа": {
+   "f0": 157.0,
+   "range_st": 5.0,
+   "hnr": 12.4,
+   "jitter": 2.6,
+   "shimmer": 9.5,
+   "F1": 484.0,
+   "F2": 2069.0,
+   "F3": 3388.0,
+   "bright": -17.3,
+   "air": -24.9,
+   "cog": 549.0,
+   "rate": 3.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 4.3,
+   "why": [
+    "дрожит высота"
+   ],
+   "clear_pct": 100.0
+  },
+  "Филя": {
+   "f0": 288.0,
+   "range_st": 5.4,
+   "hnr": 15.7,
+   "jitter": 1.7,
+   "shimmer": 7.8,
+   "F1": 526.0,
+   "F2": 2027.0,
+   "F3": 3259.0,
+   "bright": -15.6,
+   "air": -23.2,
+   "cog": 608.0,
+   "rate": 4.9,
+   "voiced": 0.7,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.6
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   0.2
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 70,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 253,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Рон": 11.9,
+   "Барсик": 10.5,
+   "Топа": 13.7,
+   "Филя": 13.7,
+   "Пик": 9.1
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 5007,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 584.3375010882698,
+   "video": "video/Кот Барсик - 71. Лапка прилипла!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "4eaa525",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 65.4,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 8,
+    "e": 126,
+    "b": 3,
+    "w": 1,
+    "n": 14600,
+    "at": 14600,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 167,
+   "voiceFail": 0,
+   "voiceSec": 86,
+   "ttsSec": 1,
+   "frames": 15225,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.1,
+   "lufs_out": -15.3,
+   "gain_db": 9.8
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 71,
+   "title": "Лапка прилипла?!",
+   "scenes": 10,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
