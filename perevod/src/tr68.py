@@ -75,7 +75,7 @@
 T = [
 # «Нюх-нюх!» — внутри фразы, как в tr67
 ("Нюх-нюх! Косточка!",
- "Sniff, sniff! A bone!", "¡Snif, snif! ¡Un huesito!", "Que cheirinho bom! Um ossinho!",
+ "Sniff, sniff! A bone!", "¡Qué rico huele! ¡Un huesito!", "Que cheirinho bom! Um ossinho!",
  "सूँ-सूँ! हड्डी है!", "Schnupper, schnupper! Ein Knochen!", "Renifle, renifle ! Un os !",
  "شم، شم! عظمة!", "クンクン！ほねだ！",
  "Kokluyorum… bir kemik!", "Endus, endus! Tulang!"),
@@ -131,7 +131,7 @@ T = [
  "امسح أنفك بيدك حتى يجف!", "じゃあ、てで、はなを、ふいて。かわくまで！",
  "Burnunu patinle sil, kupkuru olsun!", "Lap hidungmu pakai kaki. Sampai kering!"),
 ("Вытер! Сухой-пресухой!",
- "I wiped it! Super, super dry!", "¡Listo! ¡Sequita, sequita!", "Pronto! Sequinho, sequinho!",
+ "I wiped it! Super, super dry!", "¡Listo! ¡Ya está bien seca!", "Pronto! Sequinho, sequinho!",
  "पोंछ ली! एकदम सूखी!", "Abgewischt! Ganz, ganz trocken!", "Essuyé ! Tout sec, tout sec !",
  "مسحته! جاف تماما!", "ふいた！カラカラだよ！",
  "Sildim, kupkuru oldu!", "Sudah! Kering sekali!"),
@@ -262,7 +262,7 @@ T = [
  "نعم، أصبت!", "あたりだよ！",
  "Evet, doğru bildin!", "Tebakanmu betul!"),
 ("Нюх-нюх… Пахнет огородом. Морковка! Это Филя!",
- "Sniff, sniff… It smells like a garden. A carrot! It's Filya!", "Snif, snif… Huele a huerta. ¡Una zanahoria! ¡Es Filya!", "Que cheiro é esse? É de horta! Cenoura! É o Filya!",
+ "Sniff, sniff… It smells like a garden. A carrot! It's Filya!", "¿A qué huele? ¡A huerta! ¡Una zanahoria! ¡Es Filya!", "Que cheiro é esse? É de horta! Cenoura! É o Filya!",
  "सूँ-सूँ… बगीचे की ख़ुशबू। गाजर! ये फ़िल्या है!", "Schnupper, schnupper… Das riecht nach Gemüsegarten. Eine Möhre! Das ist Filya!", "Renifle, renifle… Ça sent le potager. Une carotte ! Filya est là !",
  "شم، شم… رائحة الحديقة. جزر! إنه فيليا!", "クンクン…はたけの、においだ。にんじん！フィーリャだ！",
  "Kokluyorum… bostan kokusu, havuç, bu Filya!", "Endus, endus… Baunya seperti kebun. Wortel! Ini Filya!"),
@@ -378,7 +378,7 @@ T = [
  "Bir deney daha, Filya, ıslak patine üfle.", "Satu percobaan lagi. Filya, tiup kakimu yang basah."),
 # «Ф-ф-ф…» и «Брр!» — внутри фразы (pt «Брр!» — «Que frio!»)
 ("Ф-ф-ф… Ой! Холодно! Брр!",
- "Whoosh… Oh! It's cold! Brrr!", "Fuuu… ¡Ay! ¡Qué frío! ¡Brrr!", "Soprei… Ai! Que frio!",
+ "Whoosh… Oh! It's cold! Brrr!", "Estoy soplando… ¡Ay! ¡Qué frío!", "Soprei… Ai! Que frio!",
  "फूँ… अरे! ठंडा है! ब्र्र!", "Huuuh… Huch! Das ist kalt! Brrr!", "Fouuu… Oh ! C'est froid ! Brrr !",
  "فووو… أوه! بارد! برر!", "フーッ…あれっ！つめたい！ブルッ！",
  "Püüüf… aa, buz gibi, brrr!", "Fuuu… Eh! Dingin! Brrr!"),
@@ -480,7 +480,7 @@ T = [
  "جاهز! ابحث يا رون!", "できた！ロン、さがして！",
  "Hazır, Ron, hadi ara!", "Sudah! Ron, cari!"),
 ("Нюх-нюх… Тут Топа прошёл. Тут Барсик. А тут… Филя с косточкой!",
- "Sniff, sniff… Topa walked here. Barsik here. And here… Filya with the bone!", "Snif, snif… Aquí pasó Topa. Aquí, Barsik. Y aquí… ¡Filya con el huesito!", "Hum… O Topa passou aqui. Aqui, o Barsik. E aqui… o Filya com o ossinho!",
+ "Sniff, sniff… Topa walked here. Barsik here. And here… Filya with the bone!", "A ver… Por aquí pasó Topa. Por aquí, Barsik. Y aquí… ¡Filya con el huesito!", "Hum… O Topa passou aqui. Aqui, o Barsik. E aqui… o Filya com o ossinho!",
  "सूँ-सूँ… यहाँ से टोपा गया। यहाँ बार्सिक। और यहाँ… फ़िल्या, हड्डी के साथ!", "Schnupper, schnupper… Hier war Topa. Hier Barsik. Und hier… Filya mit dem Knochen!", "Renifle, renifle… Topa est passé ici. Là, Barsik. Et là… Filya avec l'os !",
  "شم، شم… هنا مر توبا. وهنا بارسيك. وهنا… فيليا مع العظمة!", "クンクン…ここを、トパが、とおった。ここは、バルシク。ここは…ほねを、もった、フィーリャ！",
  "Kokluyorum… Topa buradan geçmiş, burada Barsik, burada da… kemikli Filya!", "Endus, endus… Topa lewat sini. Ini Barsik. Dan ini… Filya bawa tulang!"),
@@ -491,7 +491,7 @@ T = [
  "Buldum, işte kemik!", "Ketemu! Ini dia tulangnya!"),
 # «Все: Ура!» (0,4–0,5 с) — не одним словом; ar — «هييه!» (окно Пика 0,4 с)
 ("Ура!",
- "Yay, hooray!", "¡Hurra, hurra!", "Que legal!",
+ "Yay, hooray!", "¡Viva!", "Que legal!",
  "हुर्रे, हुर्रे!", "Hurra, hurra!", "Hourra, hourra !",
  "هييه!", "わーい、わーい！",
  "Yaşasın, bulduk!", "Horé, berhasil!"),
