@@ -1,0 +1,66 @@
+{
+ "build": "69b",
+ "lang": "ja",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "ja",
+ "src": {
+  "engine": "kokoro",
+  "lang": "j",
+  "voice": "jf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2179,
+ "gain_voice": 0.5952,
+ "lufs": -15.4,
+ "dur": 581.48,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 2.1,
+ "syl_ru": 4.8,
+ "syl": 7.3,
+ "len_ratio": 1.03,
+ "fast": [],
+ "rows": [
+  {
+   "i": 160,
+   "name": "Барсик",
+   "t": 449.792,
+   "ru": "Шарик, который Рон надул ртом?",
+   "text": "くちで、ふくらませた、ふうせんは？",
+   "lid": 0.999,
+   "words": 100.0,
+   "src": "kokoro:jf_alpha",
+   "mos": 4.01,
+   "heard": "口で膨らませた風船は、",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.92,
+   "window": 2.09,
+   "ru_sec": 1.87,
+   "syl_ru": 4.8,
+   "syl": 7.3
+  }
+ ],
+ "mos_avg": 4.01,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 1.0,
+ "lid_by_hero": {
+  "Барсик": 1.0
+ },
+ "natref": [
+  "Пик",
+  "Рон"
+ ],
+ "words_avg": 100.0
+}
