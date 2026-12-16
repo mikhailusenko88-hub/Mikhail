@@ -9,6 +9,8 @@
   cancel <id ролика>                     — снять таймер выхода (ролик остаётся закрытым)
   delete [--dry] <id> …                  — удалить закрытые дубли перезалитых серий (только без таймера, без просмотров, с живым двойником; «да» Михаила 25.11)
   retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ>  — перенести таймер выхода закрытого ролика (время московское)
+  retime <id> <время> <id> <время> …     — то же для нескольких роликов за один запуск
+  nomera [--playlist]                    — проверка номеров серий: порядок выхода, пропуски, названия на языках, порядок в плейлисте; --playlist — расставить плейлист по номерам
   stats                                  — последние ролики канала: просмотры, статус
   lang [сколько] [от скольки секунд]     — старым полным сериям проставить русский язык и категорию «Фильмы и анимация» (текст не меняется, Shorts не трогает)
   title [--dry] [--ref=<коммит mebel>] <id>:<серия> … — русское название невышедшей серии взять с карточки страницы (описание, метки, язык и таймер не меняются; Михаил 16.12: «почему не использовать»)
@@ -92,6 +94,43 @@ def when_utc(s):
     return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), t.strftime("%d.%m.%Y %H:%M МСК")
 
 
+def ep_num(title):
+    """Номер полной серии из русского названия; Shorts и сборники — None."""
+    t = title.lower()
+    if "#shorts" in t or "подряд" in t:
+        return None
+    m = re.search(r"серия\s*(\d+)", t) or re.search(r"(\d+)\s*серия", t)
+    return int(m.group(1)) if m else None
+
+
+LATE = {61, 62}   # вышли 15–16.12.2026 раньше 55–60: номера тогда раздавались по порядку написания, а не выхода
+
+
+def order_errors(rows, start=None):
+    """Порядок номеров. rows — [(номер, время ISO, открыта ли)]. Правило Михаила 16.12.2026: «чтобы все ровненько шло» —
+    номер = порядок выхода, без пропусков и повторов. Вышедшее не переставить, поэтому 61 и 62 не считаются."""
+    err, fut = [], sorted([(t, n) for n, t, pub in rows if not pub])
+    pub = {n for n, t, p in rows if p}
+    for (t1, n1), (t2, n2) in zip(fut, fut[1:]):
+        if n2 <= n1:
+            err.append(f"{n1} ({t1[:16]}) выходит раньше {n2} ({t2[:16]})")
+    have = pub | {n for _, n in fut}
+    top = max([n for n in pub if n not in LATE], default=0)
+    for t, n in fut:
+        if n <= top:
+            err.append(f"{n} ещё не вышла, а {top} уже открыта")
+    if fut:
+        err += [f"пропущен номер {k}" for k in range(min(n for _, n in fut), max(n for _, n in fut)) if k not in have]
+    dup = [n for _, n in fut]
+    err += [f"два ролика с номером {n} на таймере" for n in sorted({x for x in dup if dup.count(x) > 1 or x in pub})]
+    return err
+
+
+def ep_rows(vids):
+    return [(ep_num(v["title"]), v.get("publishAt") or v.get("published") or "", v["privacy"] == "public") for v in vids
+            if ep_num(v["title"]) and (v["privacy"] == "public" or v.get("publishAt"))]
+
+
 def short_name(it):
     """Название серии для Shorts: из строки сценария «СЕРИЯ: 27. Почему лодка не тонет?», иначе — вопрос из названия ролика.
     12.12.2026 (Михаил: «у нас все мультики почему да почему»): если название ролика по новой схеме — картинка впереди
@@ -146,7 +185,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -194,10 +233,53 @@ def main():
         res = [f"{v}: {yt.delete_dup(v, vids, keep, dry)}" for v in ids]
         n = sum(1 for x in res if ("можно удалить" if dry else "УДАЛЁН") in x)
         return finish([("ПРОБА УДАЛЕНИЯ: можно" if dry else "УДАЛЕНО ДУБЛЕЙ:") + f" {n} из {len(ids)}"] + res)
-    if mode == "retime":                                       # перенести таймер: retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ>
-        at, human = when_utc(a[2])
-        ok, msg = yt.retime(a[1], at)
-        return finish([("ТАЙМЕР ПЕРЕНЕСЁН" if ok else "ТАЙМЕР НЕ ПЕРЕНЕСЁН") + f": https://youtu.be/{a[1]} — выйдет {human}" if ok else f"ТАЙМЕР НЕ ПЕРЕНЕСЁН: https://youtu.be/{a[1]}", msg])
+    if mode == "retime":                                       # перенести таймер: retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ> [<id> <время> …]
+        prs = [x for x in a[1:] if not x.startswith("--")]
+        todo = [(prs[k], *when_utc(prs[k + 1])) for k in range(0, len(prs), 2)]
+        new = {v: at for v, at, _ in todo}
+        vids = yt.last_videos(50)
+        was = order_errors(ep_rows(vids))
+        err = [e for e in order_errors(ep_rows([{**v, "publishAt": new.get(v["id"], v.get("publishAt"))} for v in vids])) if e not in was]
+        if err and "--vne-poryadka" not in a:
+            return finish(["ТАЙМЕР НЕ ПЕРЕНЕСЁН: номера пойдут не по порядку — " + "; ".join(err)])
+        res = [(v, human, *yt.retime(v, at)) for v, at, human in todo]
+        n = sum(1 for r in res if r[2])
+        return finish([f"ТАЙМЕР {'ПЕРЕНЕСЁН' if n == len(res) else 'ПЕРЕНЕСЁН НЕ У ВСЕХ'}: {n} из {len(res)}"] +
+                      [f"{'✅' if ok else '❌'} https://youtu.be/{v} — {human}: {msg}" for v, human, ok, msg in res])
+    if mode == "nomera":                                       # 16.12.2026 (Михаил: «всю нумерацию пересмотри»)
+        vids = yt.last_videos(50)
+        live = [v for v in vids if ep_num(v["title"]) and (v["privacy"] == "public" or v.get("publishAt"))]
+        err, names = order_errors(ep_rows(vids)), yt.titles_all([v["id"] for v in live])
+        rows = []
+        for v in sorted(live, key=lambda v: v.get("publishAt") or v.get("published") or ""):
+            n, loc = ep_num(v["title"]), names.get(v["id"], {}).get("loc", {})
+            bad = {l: t for l, t in loc.items() if re.findall(r"\d+", t) and str(n) not in re.findall(r"\d+", t)}
+            none = [l for l, t in loc.items() if not re.findall(r"\d+", t)]
+            err += [f"{n}: номер в названии на {l} другой — {t}" for l, t in bad.items()]
+            rows.append(f"{n} | {(v.get('publishAt') or v.get('published') or '')[:16]} | {v['privacy']} | языков {len(loc)}" + (f", без номера: {','.join(none)}" if none else "") + f" | {v['id']} | {v['title'][:60]}")
+        pe = yt.playlist_for("episode", yt.playlists())
+        its = yt.playlist_items(pe["id"]) if pe else []
+        seq, moved = [ep_num(x["title"]) for x in its], []
+        if "--playlist" in a and its:                          # серии с номером — по возрастанию на тех же местах, остальное (сборники) не трогаем
+            for _ in range(60):
+                nums = [(k, ep_num(x["title"])) for k, x in enumerate(its) if ep_num(x["title"])]
+                wrong = next(((k, n) for (k0, n0), (k, n) in zip(nums, nums[1:]) if n < n0), None)
+                if not wrong:
+                    break
+                k, n = wrong
+                dst = next(k2 for k2, n2 in nums if n2 > n)
+                ok, msg = yt.move_item(pe["id"], its[k], dst)
+                moved.append(f"{n}: место {k + 1} → {dst + 1}" + ("" if ok else f" ❌ {msg}"))
+                if not ok:
+                    break
+                its.insert(dst, its.pop(k))
+            its = yt.playlist_items(pe["id"]); seq = [ep_num(x["title"]) for x in its]
+        sn = [x for x in seq if x]
+        pl = [f"{b} после {c}" for c, b in zip(sn, sn[1:]) if b < c]
+        dupl = sorted({x for x in sn if sn.count(x) > 1})
+        return finish([f"НОМЕРА: {'всё по порядку' if not err else 'ошибок ' + str(len(err))}; плейлист: {'по порядку' if not pl and not dupl else 'не по порядку'}"] + [f"❌ {e}" for e in err] +
+                      rows + [f"плейлист ({len(its)}): " + " ".join(str(x or ("удалён" if "Deleted" in t["title"] or "Private" in t["title"] else "сб")) for x, t in zip(seq, its))] +
+                      ([f"в плейлисте не по порядку: {'; '.join(pl)}"] if pl else []) + ([f"в плейлисте по два раза: {dupl}"] if dupl else []) + ([f"переставлено: {'; '.join(moved)}"] if moved else []))
     if mode == "title":                                        # 16.12.2026 (Михаил: «Пока да»): русское название невышедших серий — с карточки
         ref = next((x.split("=", 1)[1] for x in a if x.startswith("--ref=")), "mebel")   # коммит ветки mebel: raw отдаёт ветку с опозданием до 5 мин
         rows = []
@@ -310,6 +392,11 @@ def main():
     if same and "--again" not in a:
         v = same[0]
         return finish([f"НЕ ЗАГРУЖАЛ: ролик с таким названием уже есть ({v['privacy']}, https://youtu.be/{v['id']}). Повтор — только с --again"])
+    if mode == "plan" and "--vne-poryadka" not in a:           # 16.12.2026 (Михаил: «чтобы все ровненько шло»): номер серии = порядок выхода
+        was = order_errors(ep_rows(last))
+        err = [e for e in order_errors(ep_rows(last) + [(int(num), body_when[0], False)]) if e not in was and not ("--again" in a and e.startswith("два ролика"))]
+        if err:
+            return finish([f"НЕ ЗАГРУЖАЛ: номер {num} на {body_when[1]} ломает порядок — {'; '.join(err)}. Номер даётся по дате выхода, без пропусков"])
     os.makedirs("tmp", exist_ok=True)
     mb = fetch(f"https://github.com/{REPO}/releases/download/studio-{rel}/ep-{rel}.mp4", "tmp/ep.mp4", 20_000_000) / 1e6
     fetch(f"{RAW}/mebel/s9kbars/{it.get('cover') or f'serii/{num}/cover.jpg'}", "tmp/cover.jpg", 20_000)

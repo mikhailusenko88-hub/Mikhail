@@ -416,6 +416,33 @@ class YT:
                           json={"snippet": {"playlistId": p["id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
         return f"в плейлисте «{p['title']}»" if r.status_code == 200 else f"плейлист: {r.status_code} {r.text[:200]}"
 
+    def playlist_items(self, pid):
+        """Плейлист целиком: [{item, id, pos, title}] по порядку."""
+        out, tok = [], None
+        while True:
+            r = requests.get(f"{API}/playlistItems", params={"part": "snippet", "playlistId": pid, "maxResults": 50, **({"pageToken": tok} if tok else {})}, headers=self.h(), timeout=30)
+            if r.status_code != 200:
+                return out
+            j = r.json()
+            out += [{"item": i["id"], "id": i["snippet"]["resourceId"]["videoId"], "pos": i["snippet"]["position"], "title": i["snippet"]["title"]} for i in j.get("items", [])]
+            tok = j.get("nextPageToken")
+            if not tok:
+                return out
+
+    def move_item(self, pid, it, pos):
+        r = requests.put(f"{API}/playlistItems", params={"part": "snippet"}, headers=self.h({"Content-Type": "application/json"}), timeout=30,
+                         data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
+        return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
+
+    def titles_all(self, ids):
+        """Названия на всех языках: {id: {"title", "loc": {язык: название}}}."""
+        out = {}
+        for k in range(0, len(ids), 50):
+            r = requests.get(f"{API}/videos", params={"part": "snippet,localizations", "id": ",".join(ids[k:k + 50])}, headers=self.h(), timeout=30)
+            for v in r.json().get("items", []) if r.status_code == 200 else []:
+                out[v["id"]] = {"title": v["snippet"]["title"], "loc": {l: x.get("title", "") for l, x in v.get("localizations", {}).items()}}
+        return out
+
     def status(self, vid):
         r = requests.get(f"{API}/videos", params={"part": "status,processingDetails", "id": vid}, headers=self.h(), timeout=30)
         items = r.json().get("items", []) if r.status_code == 200 else []
