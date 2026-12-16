@@ -411,7 +411,7 @@ if SANTA:                                        # буквы: W борода, P
             _z += math.sqrt(_s ** 2 - (_s / 2) ** 2) if (n - _prev) % 2 else _s + float(A.get("pgap", "0.01"))
         for j, ch in enumerate(row):
             if ch != ".":                        # «.» — пустое место в ряду
-                SANTA_P.append(((j - (n - 1) / 2) * _s, _z, ch, j, k))
+                SANTA_P.append(((j - (n - 1) / 2) * _s + float(A.get("px", "0")), _z, ch, j, k))   # px — сдвиг фигуры вбок (олень сбоку)
         ROWZ.append(_z)
         _prev = n
     SANTA_FACE_Z = max([p_[1] for p_ in SANTA_P if p_[2] == "P"] or [ROWZ[len(ROWZ) // 2]])
@@ -1439,15 +1439,15 @@ if SNOW or SANTA:                                # украшения без ф�
             mu.rotation_euler = (0, math.radians(sx * 16), 0)
             mu.parent = mup
             mu.matrix_parent_inverse = mup.matrix_world.inverted()
-        zb = (ROWZ[FR] + ROWZ[FR + 1]) / 2 + 0.004      # белая опушка колпака
-        BW = float(A.get("brimw", "0.16"))
-        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.028, depth=2 * BW, location=(0, YF - 0.008, zb))
+        zb = (ROWZ[FR] + ROWZ[FR + 1]) / 2 + float(A.get("brimz", "0.03"))      # белая опушка колпака — над глазами
+        BW = float(A.get("brimw", "0.12"))
+        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.02, depth=2 * BW, location=(0, YF - 0.008, zb))
         br = bpy.context.active_object
         br.rotation_euler = (0, math.radians(90), 0)
         bpy.ops.object.shade_smooth()
         br.data.materials.append(m_fur)
         for sx in (-1, 1):
-            ball((sx * BW, YF - 0.008, zb), 0.028, m_fur, 24)
+            ball((sx * BW, YF - 0.008, zb), 0.02, m_fur, 24)
         zt = ROWZ[-1] + ORN_R                    # помпон над колпаком
         pp_ = bpy.data.objects.new("pom_piv", None)
         sc.collection.objects.link(pp_)
