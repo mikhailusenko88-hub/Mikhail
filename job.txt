@@ -1,5 +1,5 @@
-# 2026-12-16 09:35 МСК — «Размеры» статуи v2 (R5, выход 17.12 11:00): сразу 1080x1920, как горы gr3
-st3_001 py=razmer2_bl.py topic=statui range=1-120 res=1080x1920 samples=32
-st3_121 py=razmer2_bl.py topic=statui range=121-240 res=1080x1920 samples=32
-st3_241 py=razmer2_bl.py topic=statui range=241-360 res=1080x1920 samples=32
-st3_361 py=razmer2_bl.py topic=statui range=361-480 res=1080x1920 samples=32
+# 2026-12-16 20:20 МСК — статуи (R5) заново: камера дальше (pad 16%, высота 60% кадра), чтобы маленькие ориентиры и подписи были видны
+st4_001 py=razmer2_bl.py topic=statui range=1-120 res=1080x1920 samples=32
+st4_121 py=razmer2_bl.py topic=statui range=121-240 res=1080x1920 samples=32
+st4_241 py=razmer2_bl.py topic=statui range=241-360 res=1080x1920 samples=32
+st4_361 py=razmer2_bl.py topic=statui range=361-480 res=1080x1920 samples=32

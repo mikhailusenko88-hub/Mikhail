@@ -499,9 +499,9 @@ def frame_for(k):
     h = max(o["h"] for o in vis)
     if k == 0 and OBJS[0]["kind"] == "man":
         x0, x1, h = -1.3, 1.3, 2.4
-    pad = (x1 - x0) * 0.06
+    pad = (x1 - x0) * 0.16   # 16.12 Михаил: «слишком близко, Бурдж-Халифу не видно» — шире, чтобы крайние ориентиры и их подписи были в кадре
     x0, x1 = x0 - pad, x1 + pad
-    d = max((x1 - x0) / 2 / math.tan(HF / 2), h / (2 * math.tan(VF / 2)) / 0.70)
+    d = max((x1 - x0) / 2 / math.tan(HF / 2), h / (2 * math.tan(VF / 2)) / 0.60)
     vis_h = 2 * d * math.tan(VF / 2)
     return Vector(((x0 + x1) / 2, -d, vis_h * 0.42))
 
