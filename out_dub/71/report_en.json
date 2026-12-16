@@ -1,0 +1,1226 @@
+{
+ "build": "71",
+ "lang": "en",
+ "tag": "",
+ "lenk": 1.0,
+ "tkey": "en",
+ "src": {
+  "engine": "kokoro",
+  "lang": "a",
+  "voice": "af_heart"
+ },
+ "fit": 0.9992,
+ "gain_music": 0.2172,
+ "gain_voice": 0.5832,
+ "lufs": -15.4,
+ "dur": 584.83,
+ "lines": 149,
+ "done": 0,
+ "clear_avg": null,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 12.5,
+ "syl_ru": null,
+ "syl": null,
+ "len_ratio": null,
+ "fast": [],
+ "rows": [
+  {
+   "i": 1,
+   "name": "Филя",
+   "t": 2.15,
+   "ru": "Спешу на помощь! Лёжа!",
+   "text": "I'm coming to help! Lying down!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 4,
+   "name": "Топа",
+   "t": 6.093,
+   "ru": "Ой! Лапка прилипла! Мёд меня не отпускает!",
+   "text": "Oh! My paw is stuck! The honey won't let me go!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 5,
+   "name": "Барсик",
+   "t": 9.258,
+   "ru": "Почему мёд такой липкий? Вот это загадка!",
+   "text": "Why is honey so sticky? What a mystery!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 6,
+   "name": "Пик",
+   "t": 12.35,
+   "ru": "А вы как думаете, ребята?",
+   "text": "What do you think, kids?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 7,
+   "name": "Топа",
+   "t": 14.203,
+   "ru": "А может, в него клей налили?",
+   "text": "Maybe someone poured glue in it?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 8,
+   "name": "Филя",
+   "t": 16.308,
+   "ru": "А может, он просто мокрый? Мокрый носок тоже липнет!",
+   "text": "Or maybe it's just wet? A wet sock sticks too!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 9,
+   "name": "Рон",
+   "t": 20.35,
+   "ru": "Я знаю! Он объелся са́харом! Густой стал и ленивый!",
+   "text": "I know! It ate too much sugar! It got thick and lazy!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 10,
+   "name": "Пик",
+   "t": 24.687,
+   "ru": "Три догадки! Проверим каждую. Сначала догадка Топы.",
+   "text": "Three guesses! Let's check each one. First, Topa's guess.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 11,
+   "name": "Пик",
+   "t": 28.042,
+   "ru": "Клей за ночь засыхает. А Топа вчера капнул мёдом. Проверим каплю!",
+   "text": "Glue dries overnight. And Topa dripped some honey yesterday. Let's check the drop!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 12,
+   "name": "Топа",
+   "t": 32.297,
+   "ru": "Я так с мёдом и спал! И зубы чистил одной лапкой!",
+   "text": "I slept like that, all sticky! And brushed my teeth with one paw!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 13,
+   "name": "Филя",
+   "t": 37.514,
+   "ru": "Вот она, капля! Мя́гкая! Ой! И подушка прилипла!",
+   "text": "Here it is, the drop! It's soft! Oh! And the pillow got stuck!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 14,
+   "name": "Пик",
+   "t": 41.301,
+   "ru": "Целая ночь прошла, а мёд не засох. Значит, не клей. Догадка Топы не подошла.",
+   "text": "The whole night went by, and the honey didn't dry. So it isn't glue. Topa's guess didn't fit.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 15,
+   "name": "Топа",
+   "t": 46.384,
+   "ru": "Эх! А я хотел мёдом самокат чинить!",
+   "text": "Aww! I wanted to fix my scooter with honey!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 21,
+   "name": "Филя",
+   "t": 51.028,
+   "ru": "А меня кто отлепит? Рон, тяни!",
+   "text": "And who will get me unstuck? Ron, pull!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 22,
+   "name": "Рон",
+   "t": 55.741,
+   "ru": "Раз, два, взяли! Не отлипает!",
+   "text": "One, two, pull! It won't come off!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 23,
+   "name": "Барсик",
+   "t": 58.638,
+   "ru": "Вот что бывает, если липкими лапками всё трогать!",
+   "text": "That's what happens when you touch everything with sticky paws!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 24,
+   "name": "Пик",
+   "t": 61.807,
+   "ru": "Теперь догадка Фили. Пойдёмте на кухню!",
+   "text": "Now Filya's guess. Let's go to the kitchen!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 25,
+   "name": "Рон",
+   "t": 69.567,
+   "ru": "Тарелка готова! Что проверяем?",
+   "text": "The plate is ready! What are we checking?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 26,
+   "name": "Пик",
+   "t": 72.201,
+   "ru": "Капнем две капли. Слева вода, справа мёд. Филя, трогай воду свободной лапкой!",
+   "text": "Let's make two drops. Water on the left, honey on the right. Filya, touch the water with your free paw!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 27,
+   "name": "Филя",
+   "t": 77.478,
+   "ru": "Тронул! Лапка мокрая. И совсем не прилипла!",
+   "text": "I touched it! My paw is wet. And it didn't stick at all!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 28,
+   "name": "Пик",
+   "t": 81.043,
+   "ru": "А теперь трогай мёд!",
+   "text": "Now touch the honey!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 29,
+   "name": "Филя",
+   "t": 82.48,
+   "ru": "Ой! Тянется! Ниточка золотая! Длинная-длинная!",
+   "text": "Oh! It stretches! A golden thread! So, so long!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 30,
+   "name": "Топа",
+   "t": 85.931,
+   "ru": "А я весь в таких ниточках! Как паучок!",
+   "text": "I'm all covered in threads! Like a little spider!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 31,
+   "name": "Пик",
+   "t": 88.682,
+   "ru": "Рон, наклони тарелку!",
+   "text": "Ron, tilt the plate!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 32,
+   "name": "Рон",
+   "t": 90.418,
+   "ru": "Наклоняю! Вода — раз! И убежала!",
+   "text": "I'm tilting it! Look, the water ran away!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 33,
+   "name": "Рон",
+   "t": 93.893,
+   "ru": "А мёд ползёт медленно-медленно! Как улитка!",
+   "text": "But the honey crawls so, so slowly! Like a snail!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 35,
+   "name": "Барсик",
+   "t": 98.198,
+   "ru": "Как Рон утром в садик!",
+   "text": "Like Ron going to preschool!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 41,
+   "name": "Пик",
+   "t": 101.823,
+   "ru": "Вода мокрая, но не липкая. Догадка Фили не подошла.",
+   "text": "Water is wet, but not sticky. Filya's guess didn't fit.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 42,
+   "name": "Филя",
+   "t": 105.236,
+   "ru": "Эх! А я хотел ушки водой приклеить! Чтобы на ветру не хлопали!",
+   "text": "Aww! I wanted to glue my ears down with water! So they don't flap in the wind!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 48,
+   "name": "Пик",
+   "t": 111.443,
+   "ru": "Но кое-что ты заметил верно, Филя. Мёд тоже мочит лапку. Только вода сразу убегает. А мёд никуда не спешит!",
+   "text": "But you noticed something right, Filya. Honey wets the paw too. Only water runs away at once. And honey is in no hurry!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 49,
+   "name": "Топа",
+   "t": 118.437,
+   "ru": "А мою́ лапку кто отлепит? Мне же ещё обедать!",
+   "text": "And who will free my paw? I still have to eat lunch!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 50,
+   "name": "Барсик",
+   "t": 122.283,
+   "ru": "Придумал! Вынесем мёд на мороз! Он замёрзнет и сам отвалится!",
+   "text": "I've got an idea! Let's take the honey out in the frost! It'll freeze and fall right off!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 51,
+   "name": "Рон",
+   "t": 127.088,
+   "ru": "Точно! Бежим во двор!",
+   "text": "Yes! Let's run to the yard!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 52,
+   "name": "Топа",
+   "t": 130.656,
+   "ru": "Ух, холодно! Стою и жду, когда отвалится!",
+   "text": "Ooh, it's cold! I'm standing here, waiting for it to fall off!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 53,
+   "name": "Филя",
+   "t": 134.533,
+   "ru": "А я с подушкой! Хоть сейчас ложись и спи!",
+   "text": "And I have a pillow! I could go to sleep right here!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 57,
+   "name": "Барсик",
+   "t": 139.591,
+   "ru": "Ну как, Топа? Отвалился?",
+   "text": "Well, Topa? Did it fall off?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 58,
+   "name": "Топа",
+   "t": 143.848,
+   "ru": "Ой! Он стал ещё гуще! Почти не шевелится!",
+   "text": "Oh! It got even thicker! It hardly moves!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 59,
+   "name": "Рон",
+   "t": 147.227,
+   "ru": "А я что говорил? Ленивый!",
+   "text": "What did I tell you? It's lazy!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 60,
+   "name": "Рон",
+   "t": 150.208,
+   "ru": "Сейчас я тебя снегом потру! Раз, раз!",
+   "text": "Now I'll rub it with snow! Like this, like this!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 61,
+   "name": "Топа",
+   "t": 153.456,
+   "ru": "Ой! И снег прилип! Теперь лапка в белой шубке!",
+   "text": "Oh! The snow stuck too! Now my paw has a white fur coat!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 66,
+   "name": "Барсик",
+   "t": 159.319,
+   "ru": "Эх! Мороз не помог. Моя догадка тоже не подошла.",
+   "text": "Aww! The frost didn't help. My guess didn't fit either.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 67,
+   "name": "Пик",
+   "t": 163.138,
+   "ru": "Мёд не замерзает, как водичка. На холоде он просто густеет. И тянется медленнее!",
+   "text": "Honey doesn't freeze like water. In the cold, it just gets thicker. And it stretches more slowly!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 68,
+   "name": "Рон",
+   "t": 168.283,
+   "ru": "Значит, он правда ленивый?",
+   "text": "So it really is lazy?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 69,
+   "name": "Пик",
+   "t": 170.233,
+   "ru": "Сейчас узнаем! Устроим гонки!",
+   "text": "Let's find out! Let's have a race!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 70,
+   "name": "Рон",
+   "t": 172.268,
+   "ru": "Гонки? С кем?",
+   "text": "A race? With who?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 71,
+   "name": "Пик",
+   "t": 174.22,
+   "ru": "С каплей мёда! Бежим на горку!",
+   "text": "With a drop of honey! Let's run to the hill!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 72,
+   "name": "Пик",
+   "t": 177.555,
+   "ru": "Топа наклонит бочонок. Рон поедет с горки. Кто первый окажется внизу?",
+   "text": "Topa will tilt the honey pot. Ron will sled down the hill. Who'll reach the bottom first?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 73,
+   "name": "Рон",
+   "t": 182.072,
+   "ru": "Конечно, я! Я самый быстрый!",
+   "text": "Me, of course! I'm the fastest!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 74,
+   "name": "Барсик",
+   "t": 184.661,
+   "ru": "На старт! Внимание! Марш!",
+   "text": "On your marks! Get set! Go!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 75,
+   "name": "Рон",
+   "t": 196.498,
+   "ru": "Приехал! Я первый! А капля где?",
+   "text": "I made it! I'm first! Where's the drop?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 76,
+   "name": "Топа",
+   "t": 199.658,
+   "ru": "Висит! Ещё даже не упала!",
+   "text": "Still hanging! It hasn't even dropped yet!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 82,
+   "name": "Филя",
+   "t": 203.804,
+   "ru": "Капля, не спи! Рон уже́ внизу!",
+   "text": "Wake up, drop! Ron's already down!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 83,
+   "name": "Рон",
+   "t": 206.31,
+   "ru": "Пока она думает, я ещё разок!",
+   "text": "While it's thinking, I'll go again!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 84,
+   "name": "Рон",
+   "t": 215.887,
+   "ru": "Уф! Два раза прокатился! Ну что там?",
+   "text": "Phew! I went down twice! So, how's the drop?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 85,
+   "name": "Топа",
+   "t": 219.265,
+   "ru": "Тянется, тянется! Кап! Упала!",
+   "text": "It's stretching, stretching! There, it fell!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 87,
+   "name": "Филя",
+   "t": 222.779,
+   "ru": "Наконец-то! Капля опоздала на целых две горки!",
+   "text": "Finally! The drop is two whole rides late!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 88,
+   "name": "Рон",
+   "t": 226.274,
+   "ru": "Ура! Я быстрее мёда!",
+   "text": "Hooray! I'm faster than honey!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 94,
+   "name": "Пик",
+   "t": 230.418,
+   "ru": "На морозе мёд очень густой. Поэтому и тянется так медленно.",
+   "text": "In the frost, honey is very thick. That's why it stretches so slowly.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 95,
+   "name": "Барсик",
+   "t": 234.264,
+   "ru": "А в тепле?",
+   "text": "And when it's warm?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 96,
+   "name": "Пик",
+   "t": 235.298,
+   "ru": "А в тепле он жиже. И бежит быстрее!",
+   "text": "When it's warm, it's runnier. And it flows faster!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 97,
+   "name": "Топа",
+   "t": 237.876,
+   "ru": "Тогда мне надо в тепло! Вместе с бочонком! Скорее домой!",
+   "text": "Then I need to get warm! Me and my honey pot! Quick, let's go home!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 98,
+   "name": "Пик",
+   "t": 243.619,
+   "ru": "Сначала холодная вода. Опускай лапку, Топа!",
+   "text": "First, cold water. Put your paw in, Topa!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 99,
+   "name": "Топа",
+   "t": 246.84,
+   "ru": "Ой, холодно! А мёд почти не смывается!",
+   "text": "Oh, that's cold! And the honey hardly washes off!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 100,
+   "name": "Пик",
+   "t": 250.081,
+   "ru": "А теперь тёплая вода. Не горячая, а тёплая! Её нам налила мама.",
+   "text": "Now warm water. Not hot, just warm! Mom poured it for us.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 101,
+   "name": "Топа",
+   "t": 254.281,
+   "ru": "Опускаю! Плюх!",
+   "text": "Into the water it goes!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 102,
+   "name": "Топа",
+   "t": 255.746,
+   "ru": "Ой! Щекотно! Мёд тает!",
+   "text": "Oh, that tickles! The honey's melting!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 103,
+   "name": "Топа",
+   "t": 259.129,
+   "ru": "Отлипла! Лапка свободна! Ура!",
+   "text": "It came off! My paw is free! Hooray!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 104,
+   "name": "Филя",
+   "t": 261.31,
+   "ru": "Теперь я! Теперь я!",
+   "text": "My turn! My turn!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 105,
+   "name": "Филя",
+   "t": 263.41,
+   "ru": "Здравствуй, лапка! Я по тебе скучал!",
+   "text": "Hello, paw! I missed you!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 109,
+   "name": "Барсик",
+   "t": 268.41,
+   "ru": "А подушку отдадим маме в стирку.",
+   "text": "And we'll give the pillow to Mom to wash.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 110,
+   "name": "Рон",
+   "t": 270.521,
+   "ru": "А куда делась капля с лапки? Утонула?",
+   "text": "Where did the drop from the paw go? Did it sink?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 111,
+   "name": "Пик",
+   "t": 273.606,
+   "ru": "Растворилась! В мёде очень много са́хара. А тёплая вода сахар растворяет.",
+   "text": "It dissolved! Honey has lots and lots of sugar in it. And warm water dissolves sugar.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 112,
+   "name": "Барсик",
+   "t": 277.929,
+   "ru": "Как в чае! Положил сахар, помешал — и нет его!",
+   "text": "Like in tea! You put in sugar, stir it, and it's gone!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 113,
+   "name": "Пик",
+   "t": 281.659,
+   "ru": "Правильно! Сахар убежал в воду. И лапка на свободе!",
+   "text": "That's right! The sugar ran away into the water. And the paw is free!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 114,
+   "name": "Рон",
+   "t": 284.952,
+   "ru": "Погодите! Значит, мёд правда объелся са́харом?",
+   "text": "Wait! So the honey really did eat too much sugar?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 115,
+   "name": "Пик",
+   "t": 288.452,
+   "ru": "Правда! Са́хара много-много, а воды́ чуть-чуть. Поэтому мёд густой. Он мочит лапку, обнимает её и не отпускает!",
+   "text": "It's true! Lots and lots of sugar, and just a little water. That's why honey is thick. It wets the paw, hugs it, and won't let go!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 116,
+   "name": "Пик",
+   "t": 295.46,
+   "ru": "Догадка Рона верная!",
+   "text": "Ron's guess is right!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 117,
+   "name": "Рон",
+   "t": 297.078,
+   "ru": "Моя? Верная?",
+   "text": "Mine? It's right?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 124,
+   "name": "Рон",
+   "t": 302.012,
+   "ru": "Ура! Я угадал! Сам! Запишите скорее, пока я не забыл!",
+   "text": "Hooray! I guessed right! All by myself! Write it down, quick, before I forget!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 125,
+   "name": "Пик",
+   "t": 306.94,
+   "ru": "Ребята, повторите до́ма со взрослыми! Капните на блюдце воду и мёд. Потрогайте пальчиком.",
+   "text": "Kids, try this at home with grown-ups! Put a drop of water and a drop of honey on a saucer. Touch them with a finger.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 126,
+   "name": "Пик",
+   "t": 312.231,
+   "ru": "А пото́м смойте мёд холодной водой и тёплой. Какая быстрее?",
+   "text": "Then wash off the honey with cold water and with warm. Which one is faster?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 127,
+   "name": "Топа",
+   "t": 315.87,
+   "ru": "Тёплая! Я уже́ проверил! На себе!",
+   "text": "The warm one! I already checked! On myself!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 128,
+   "name": "Филя",
+   "t": 319.64,
+   "ru": "А кто насыпал в мёд столько са́хара?",
+   "text": "Who put so much sugar in the honey?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 129,
+   "name": "Пик",
+   "t": 322.139,
+   "ru": "Пчёлы! Только не насыпали. Летом они собирали некта́р, сладкий сок.",
+   "text": "Bees! But they didn't pour it in. In summer they gathered nectar, a sweet juice.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 130,
+   "name": "Рон",
+   "t": 326.363,
+   "ru": "Сок? Он же жидкий!",
+   "text": "Juice? But it's runny!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 131,
+   "name": "Пик",
+   "t": 328.486,
+   "ru": "Верно! Жидкий, как водичка. Тогда пчёлы машут крылышками. И лишняя вода улетает!",
+   "text": "That's right! Runny like water. So the bees flap their wings. And the extra water flies away!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 132,
+   "name": "Барсик",
+   "t": 333.654,
+   "ru": "Давайте, как пчёлки! Машем!",
+   "text": "Let's be like bees! Flap your wings!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 133,
+   "name": "Рон",
+   "t": 337.719,
+   "ru": "Жу-жу-жу! Уф! Лапы устали!",
+   "text": "I'm a bee! Phew! My paws are tired!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 134,
+   "name": "Пик",
+   "t": 340.853,
+   "ru": "А пчёлы машут по очереди. День и ночь! Вода улетела, а сахар остался. Так и получается густой мёд.",
+   "text": "Bees take turns flapping. Day and night! The water flew away, but the sugar stayed. That's how we get thick honey.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 135,
+   "name": "Топа",
+   "t": 346.899,
+   "ru": "А где пчёлы сейчас? Зимой?",
+   "text": "Where are the bees now? In winter?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 136,
+   "name": "Пик",
+   "t": 349.663,
+   "ru": "В у́лье! Собрались в клубок и греются. И едят свой мёд.",
+   "text": "In the hive! They huddle in a ball and keep warm. And they eat their honey.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 137,
+   "name": "Топа",
+   "t": 353.071,
+   "ru": "А они сами в мёде не прилипают?",
+   "text": "Don't they get stuck in the honey?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 138,
+   "name": "Пик",
+   "t": 355.316,
+   "ru": "Бывает! Тогда подружки их облизывают. И пчёлка снова чистая!",
+   "text": "Sometimes they do! Then their friends lick them. And the bee is clean again!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 139,
+   "name": "Рон",
+   "t": 359.19,
+   "ru": "Вот бы и меня так мыли! Языком!",
+   "text": "I wish they washed me like that! With a tongue!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 145,
+   "name": "Филя",
+   "t": 363.869,
+   "ru": "А у бабушки мёд белый и твёрдый! Он испортился?",
+   "text": "Grandma's honey is white and hard! Did it go bad?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 146,
+   "name": "Пик",
+   "t": 367.254,
+   "ru": "Нет, Филя! Просто сахар собрался в крупинки. Мёд всё равно вкусный!",
+   "text": "No, Filya! The sugar just gathered into little grains. The honey is still yummy!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 147,
+   "name": "Рон",
+   "t": 371.444,
+   "ru": "Тогда я угощу мёдом соседского малыша! Ему́ полгодика!",
+   "text": "Then I'll give some honey to the baby next door! He's six months old!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 148,
+   "name": "Барсик",
+   "t": 375.476,
+   "ru": "Стой, Рон! Самым маленьким, до годика, мёд нельзя! Совсем нельзя!",
+   "text": "Stop, Ron! Babies under one year old can't have honey! Not at all!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 149,
+   "name": "Рон",
+   "t": 380.493,
+   "ru": "Ой! Тогда я ему́ спою!",
+   "text": "Oh! Then I'll sing to him!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 152,
+   "name": "Филя",
+   "t": 386.193,
+   "ru": "Бедный малыш! Лучше погремушку!",
+   "text": "Poor baby! A rattle would be better!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 158,
+   "name": "Барсик",
+   "t": 390.671,
+   "ru": "Лапки чистые! Бежим гулять!",
+   "text": "Our paws are clean! Let's go play outside!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 159,
+   "name": "Топа",
+   "t": 395.248,
+   "ru": "Ура! Теперь снег к лапке не прилипает!",
+   "text": "Hooray! Now the snow doesn't stick to my paw!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 160,
+   "name": "Рон",
+   "t": 398.962,
+   "ru": "Ой! Прямо на нос! Зато́ не липкий!",
+   "text": "Oh! Right on my nose! But it isn't sticky!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 164,
+   "name": "Филя",
+   "t": 404.092,
+   "ru": "А теперь загадка! Он и сладкий, и тягучий, золотистый и липучий! Пчёлки летом собирали, к чаю в гости нам прислали! Что это?",
+   "text": "Now a riddle! It's sweet and sticky, thick and gold, it's made by bees, I have been told! All summer long they worked, and see, they sent it over for our tea! What is it?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 165,
+   "name": "Рон",
+   "t": 412.775,
+   "ru": "Я знаю! Это Топа! Он сладкий и липучий!",
+   "text": "I know! It's Topa! He's sweet and sticky!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 167,
+   "name": "Топа",
+   "t": 417.456,
+   "ru": "Меня пчёлы не собирали, Рон! Правильный ответ — мёд!",
+   "text": "Bees didn't make me, Ron! The right answer is honey!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 168,
+   "name": "Пик",
+   "t": 421.525,
+   "ru": "А теперь моя загадка! Вся в полоску, и жужжит, летом целый день кружит. А зимой не вылетает, в у́лье лапки согревает! Кто это?",
+   "text": "Now my riddle! She has stripes, she hums a tune, and flies all day from May to June. In winter she won't leave her home, she warms her feet by the honeycomb! Who is it?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 169,
+   "name": "Рон",
+   "t": 428.744,
+   "ru": "Это Барсик! Он полосатый! И зимой лапки гре́ет!",
+   "text": "It's Barsik! He has stripes! And he warms his paws in winter!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 170,
+   "name": "Барсик",
+   "t": 432.685,
+   "ru": "Я не жужжу! Я мурлычу!",
+   "text": "I don't buzz! I purr!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 171,
+   "name": "Филя",
+   "t": 435.4,
+   "ru": "Это пчёлка, Рон!",
+   "text": "It's a bee, Ron!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 177,
+   "name": "Барсик",
+   "t": 440.736,
+   "ru": "А теперь игра! Липкое или не липкое? Я называю, вы отвечаете!",
+   "text": "Now a game! Sticky or not sticky? I name something, and you answer!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 178,
+   "name": "Барсик",
+   "t": 446.453,
+   "ru": "Кто ошибётся — тот жужжит, как пчёлка!",
+   "text": "Whoever gets it wrong has to buzz like a bee!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 179,
+   "name": "Барсик",
+   "t": 449.19,
+   "ru": "Мёд на лапке?",
+   "text": "Honey on your paw?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 180,
+   "name": "Топа",
+   "t": 450.435,
+   "ru": "Липкий! Я с ним спал, я знаю!",
+   "text": "Sticky! I had it on all night, I know!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 181,
+   "name": "Барсик",
+   "t": 453.136,
+   "ru": "Капля воды́?",
+   "text": "A drop of water?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 182,
+   "name": "Филя",
+   "t": 454.25,
+   "ru": "Не липкая! Убежала — и нет её!",
+   "text": "Not sticky! It ran away, and it's gone!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 183,
+   "name": "Барсик",
+   "t": 456.985,
+   "ru": "Варенье на щеке?",
+   "text": "Jam on your cheek?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 184,
+   "name": "Пик",
+   "t": 458.385,
+   "ru": "Липкое! В нём тоже много са́хара!",
+   "text": "Sticky! It has lots of sugar too!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 185,
+   "name": "Барсик",
+   "t": 460.483,
+   "ru": "Мокрый нос Рона?",
+   "text": "Ron's wet nose?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 186,
+   "name": "Рон",
+   "t": 461.94,
+   "ru": "Не липкий! Мокрый, но не липкий! Я проверял!",
+   "text": "Not sticky! It's wet, but not sticky! I checked!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 187,
+   "name": "Барсик",
+   "t": 465.961,
+   "ru": "Сухой сахар в сахарнице?",
+   "text": "Dry sugar in the sugar bowl?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 188,
+   "name": "Рон",
+   "t": 467.986,
+   "ru": "Липкий! Он же сладкий! Ой… Он же сыплется!",
+   "text": "Sticky! Because it's sweet! Oops… It just pours like sand!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 190,
+   "name": "Топа",
+   "t": 473.218,
+   "ru": "Ошибся! Жужжи, Рон!",
+   "text": "You got it wrong! Buzz, Ron!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 191,
+   "name": "Рон",
+   "t": 476.009,
+   "ru": "Жу-жу-жу! Дорогу! Несу некта́р!",
+   "text": "I'm a bee! Make way! I'm carrying nectar!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 197,
+   "name": "Пик",
+   "t": 481.358,
+   "ru": "Сухой сахар не липнет. Ему́ нужна капелька воды́!",
+   "text": "Dry sugar doesn't stick. It needs a little drop of water!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 198,
+   "name": "Барсик",
+   "t": 484.489,
+   "ru": "Лапка после тёплой воды́ с мылом?",
+   "text": "A paw after warm water and soap?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 199,
+   "name": "Филя",
+   "t": 486.725,
+   "ru": "Не липкая! Чистая-чистая!",
+   "text": "Not sticky! Squeaky clean!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 200,
+   "name": "Барсик",
+   "t": 488.96,
+   "ru": "А Рон после блинчиков с мёдом?",
+   "text": "And Ron after pancakes with honey?",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 201,
+   "name": "Топа",
+   "t": 491.053,
+   "ru": "Липкий! От ушей до хвоста!",
+   "text": "Sticky! From his ears to his tail!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 202,
+   "name": "Рон",
+   "t": 493.256,
+   "ru": "Неправда! Хвост чистый!",
+   "text": "That's not true! My tail is clean!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 208,
+   "name": "Пик",
+   "t": 499.042,
+   "ru": "Давайте вспомним, что мы узнали.",
+   "text": "Let's remember what we learned.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 209,
+   "name": "Топа",
+   "t": 501.025,
+   "ru": "Мёд — не клей. Капля всю ночь лежала и не засохла!",
+   "text": "Honey isn't glue. The drop was there all night and didn't dry!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 210,
+   "name": "Филя",
+   "t": 505.683,
+   "ru": "Вода мокрая, но не липкая. Она сразу убегает.",
+   "text": "Water is wet, but not sticky. It runs away at once.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 211,
+   "name": "Барсик",
+   "t": 509.63,
+   "ru": "На холоде мёд гуще. А в тепле он жиже.",
+   "text": "In the cold, honey is thicker. When it's warm, it's runnier.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 212,
+   "name": "Рон",
+   "t": 513.311,
+   "ru": "А моя догадка верная! В мёде много са́хара и мало воды́. Он густой, поэтому и липнет!",
+   "text": "And my guess is right! Honey has lots of sugar and little water. It's thick, so it sticks!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 213,
+   "name": "Пик",
+   "t": 519.439,
+   "ru": "А тёплая вода растворяет сахар. И лапка свободна!",
+   "text": "And warm water dissolves sugar. And the paw is free!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 214,
+   "name": "Филя",
+   "t": 522.706,
+   "ru": "Если лапки липкие, ничего не трогаем! Моем их тёплой водой с мылом.",
+   "text": "If our paws are sticky, we don't touch anything! We wash them with warm water and soap.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 215,
+   "name": "Барсик",
+   "t": 527.683,
+   "ru": "И помните: самым маленьким, до годика, мёд нельзя! А если вы его ещё не пробовали, сначала спросите маму.",
+   "text": "And remember: babies under one year old can't have honey! And if you've never tried it, ask your mom first.",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 216,
+   "name": "Топа",
+   "t": 535.083,
+   "ru": "Мёд и к зубам липнет! Поэтому после него чистим зубы. Теперь я могу двумя лапками!",
+   "text": "Honey sticks to teeth too! So after honey, we brush our teeth. Now I can use both paws!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 222,
+   "name": "Рон",
+   "t": 543.53,
+   "ru": "Ребята, а у вас лапки чистые? Покажите!",
+   "text": "Kids, are your hands clean? Show me!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 223,
+   "name": "Рон",
+   "t": 548.084,
+   "ru": "Молодцы! Не липкие!",
+   "text": "Well done! Not sticky!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 224,
+   "name": "Барсик",
+   "t": 550.152,
+   "ru": "До завтра, ребята!",
+   "text": "See you tomorrow, kids!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 225,
+   "name": "Филя",
+   "t": 553.175,
+   "ru": "Снежинки летят! Давайте ловить их носом!",
+   "text": "Snowflakes are flying! Let's catch them with our noses!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 226,
+   "name": "Топа",
+   "t": 557.05,
+   "ru": "Поймал! Прямо носом! Ой, щекотно!",
+   "text": "I caught one! Right on my nose! Oh, it tickles!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 229,
+   "name": "Рон",
+   "t": 562.581,
+   "ru": "Ой! Меня сдуло!",
+   "text": "Oh! It blew me away!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 233,
+   "name": "Пик",
+   "t": 566.456,
+   "ru": "Будь здоров, Топа!",
+   "text": "Bless you, Topa!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 235,
+   "name": "Филя",
+   "t": 569.211,
+   "ru": "Ой! И я!",
+   "text": "Oh! Me too!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 236,
+   "name": "Барсик",
+   "t": 570.259,
+   "ru": "Почему мы чихаем? Вот это загадка! Завтра узнаем!",
+   "text": "Why do we sneeze? What a mystery! We'll find out tomorrow!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  },
+  {
+   "i": 237,
+   "name": "Рон",
+   "t": 576.005,
+   "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
+   "text": "Did you like the cartoon? Ask mom or dad to like it and subscribe to the channel. See you in the next episode!",
+   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+  }
+ ],
+ "mos_avg": null,
+ "takes": 2,
+ "qrise": 3.0,
+ "q_rise": []
+}
