@@ -180,6 +180,12 @@ T = [
  "رون، صارت لك لحية بيضاء من الحليب!", "ロン、ミルクで、しろい、おひげが、できてる！",
  "Ron, sütten beyaz sakalın olmuş!", "Ron, kamu punya jénggot putih dari susu!"),
 # «Рон-Клаус» — имя Санты на языке + Рон. ar — без «хо-хо-хо»: «هو هو» читается как «он, он»
+# «Хо-хо-хо» движок отделяет как смех (остаётся русским звуком) — в дубляж идёт только вторая половина
+("Я Рон-Клаус! Где мой большой носок?",
+ "I'm Ron Claus! Where's my big stocking?", "¡Soy Papá Ron! ¿Dónde está mi calcetín grande?", "Eu sou o Papai Ron! Cadê a minha meia grande?",
+ "मैं रॉन क्लॉज़ हूँ! मेरा बड़ा मोज़ा कहाँ है?", "Ich bin der Weihnachts-Ron! Wo ist meine große Socke?", "Le Père Ron, c'est moi ! Où est ma grande chaussette ?",
+ "أنا بابا رون! أين جوربي الكبير؟", "ロンサンタだよ！おおきな、くつしたは、どこ？",
+ "Ben Ron Baba'yım, büyük çorabım nerede?", "Aku Sinterklas Ron! Mana kaus kaki besarku?"),
 ("Хо-хо-хо! Я Рон-Клаус! Где мой большой носок?",
  "Ho, ho, ho! I'm Ron Claus! Where's my big stocking?", "¡Jo, jo, jo! ¡Soy Papá Ron! ¿Dónde está mi calcetín grande?", "Ho, ho, ho! Eu sou o Papai Ron! Cadê a minha meia grande?",
  "हो-हो-हो! मैं रॉन क्लॉज़ हूँ! मेरा बड़ा मोज़ा कहाँ है?", "Ho, ho, ho! Ich bin der Weihnachts-Ron! Wo ist meine große Socke?", "Ho, ho, ho ! Le Père Ron, c'est moi ! Où est ma grande chaussette ?",
