@@ -434,6 +434,24 @@ class YT:
                          data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
         return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
 
+    def set_loc_titles(self, vid, new):
+        """Названия на языках невышедшего ролика (без номера серии → с номером). Описания и остальные языки — как были."""
+        g = requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items", [])
+        if not g or g[0]["status"].get("privacyStatus") != "private" or not g[0]["status"].get("publishAt"):
+            return False, "ролик не найден или уже вышел — не трогаю"
+        loc = g[0].get("localizations", {})
+        miss = [l for l in new if l not in loc]
+        if miss or any(len(t) > 100 for t in new.values()):
+            return False, f"нет языка {miss} или название длиннее 100"
+        want = {l: {**x, "title": new.get(l, x.get("title"))} for l, x in loc.items()}
+        r = requests.put(f"{API}/videos", params={"part": "localizations"}, headers=self.h({"Content-Type": "application/json"}), data=json.dumps({"id": vid, "localizations": want}), timeout=30)
+        if r.status_code != 200:
+            return False, f"{r.status_code} {r.text[:200]}"
+        time.sleep(5)
+        b = requests.get(f"{API}/videos", params={"part": "status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items", [{}])[0]
+        ok = b.get("localizations") == want and b.get("status", {}).get("publishAt") == g[0]["status"].get("publishAt")
+        return ok, f"языков {len(loc)}→{len(b.get('localizations', {}))}, изменены {','.join(new)}; выход {b.get('status', {}).get('publishAt')}"
+
     def drop_item(self, it):
         r = requests.delete(f"{API}/playlistItems", params={"id": it["item"]}, headers=self.h(), timeout=30)
         return r.status_code == 204

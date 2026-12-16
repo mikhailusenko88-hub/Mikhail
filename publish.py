@@ -185,7 +185,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera", "loctitle"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -246,6 +246,9 @@ def main():
         n = sum(1 for r in res if r[2])
         return finish([f"ТАЙМЕР {'ПЕРЕНЕСЁН' if n == len(res) else 'ПЕРЕНЕСЁН НЕ У ВСЕХ'}: {n} из {len(res)}"] +
                       [f"{'✅' if ok else '❌'} https://youtu.be/{v} — {human}: {msg}" for v, human, ok, msg in res])
+    if mode == "loctitle":                                     # 16.12.2026: названия на языках из youtube/loc_title.json {id: {язык: название}} — у 59 и 60 на es, pt, fr, hi не было номера
+        res = [(v, *yt.set_loc_titles(v, t)) for v, t in json.load(open(f"{OUT}/loc_title.json", encoding="utf-8")).items()]
+        return finish([f"НАЗВАНИЯ НА ЯЗЫКАХ: {sum(1 for r in res if r[1])} из {len(res)}"] + [f"{'✅' if ok else '❌'} https://youtu.be/{v}: {msg}" for v, ok, msg in res])
     if mode == "nomera":                                       # 16.12.2026 (Михаил: «всю нумерацию пересмотри»)
         vids = yt.last_videos(50)
         live = [v for v in vids if ep_num(v["title"]) and (v["privacy"] == "public" or v.get("publishAt"))]
@@ -276,6 +279,19 @@ def main():
                 k, n = wrong
                 dst = next(k2 for k2, n2 in nums if n2 > n)
                 ok, msg = yt.move_item(pe["id"], its[k], dst)
+                if not ok and "MANUAL" in msg:                  # у плейлиста сортировка «по дате добавления»: место не задать — хвост убрать и добавить заново по номерам
+                    cut = next(q for q, (x1, x2) in enumerate(zip([n3 for _, n3 in nums], sorted(n3 for _, n3 in nums))) if x1 != x2)
+                    tail = [its[q] for q, _ in nums[cut:]]
+                    first = sorted(ep_num(x["title"]) for x in tail)
+                    keepn = []                                   # начало хвоста, уже стоящее по порядку, не трогаем
+                    for x in tail:
+                        if len(keepn) < len(first) and ep_num(x["title"]) == first[len(keepn)]:
+                            keepn.append(ep_num(x["title"]))
+                    redo = sorted([x for x in tail if ep_num(x["title"]) not in keepn], key=lambda x: ep_num(x["title"]))
+                    for x in redo:
+                        yt.drop_item(x)
+                    moved += [f"{ep_num(x['title'])} добавлена заново: {yt.to_playlist(x['id'])[:12]}" for x in redo]
+                    break
                 moved.append(f"{n}: место {k + 1} → {dst + 1}" + ("" if ok else f" ❌ {msg}"))
                 if not ok:
                     break
@@ -287,8 +303,7 @@ def main():
         return finish([f"НОМЕРА: {'всё по порядку' if not err else 'ошибок ' + str(len(err))}; плейлист: {'по порядку' if not pl and not dupl else 'не по порядку'}"] + [f"❌ {e}" for e in err] +
                       rows + [f"плейлист ({len(its)}): " + " ".join(str(x or ("удалён" if "Deleted" in t["title"] or "Private" in t["title"] else "сб")) for x, t in zip(seq, its))] +
                       ([f"в плейлисте не по порядку: {'; '.join(pl)}"] if pl else []) + ([f"в плейлисте по два раза: {dupl}"] if dupl else []) + ([f"переставлено: {'; '.join(moved)}"] if moved else []) +
-                      [f"мёртвых строк в плейлисте: {len(drop)}, убрано {gone}"] + [f"первые в плейлисте: {x['pos'] + 1}. {x['id']} {x['title']}" for x in its[:7]] +
-                      [f"{n}: {names.get(v['id'], {}).get('loc', {})}" for v in live for n in [ep_num(v["title"])] if n in (59, 60)])
+                      [f"мёртвых строк в плейлисте: {len(drop)}, убрано {gone}"] )
     if mode == "title":                                        # 16.12.2026 (Михаил: «Пока да»): русское название невышедших серий — с карточки
         ref = next((x.split("=", 1)[1] for x in a if x.startswith("--ref=")), "mebel")   # коммит ветки mebel: raw отдаёт ветку с опозданием до 5 мин
         rows = []
