@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-16 слот 1: переписка №38 uz_kelin_somsa https://youtube.com/shorts/OWfqIJFzyRM, за 52 с
+ВЫЛОЖЕНО 2026-12-16 слот 2: переписка №39 uz_guruh_bayram https://youtube.com/shorts/_Px9K2YN0Lk, за 50 с
 
 {
- "title": "Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Oyijon, somsangizning siri nima? 😍\n— Siri yoʻq, Madinajon\n— Unda nega meniki bunaqa chiqmaydi? 😅\n— Bozordagi Dilnoza opadan olaman 🙂\n— Faqat oʻgʻlimga aytma 😅\n\nПереписка (перевод):\n— Мама, в чём секрет вашей самсы? 😍\n— Никакого секрета, Мадинаджон\n— Тогда почему у меня так не получается? 😅\n— Я беру у Дильнозы-опы на базаре 🙂\n— Только сыну не говори 😅\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhida: «Bayramni qayerda nishonlaymiz?» 😁 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOila guruhi 🙂\n\nOyim: Bu yil bayramni qayerda nishonlaymiz?\nAkam: Bizda\nOpam: Yoʻq, bizda\nDadam: Hammangiz bizga kelasizlar 🙂\nMen: Oyi, bu yil hamma ishni biz qilamiz\nOyim: Oʻtgan yili ham shunday deding. Idishni ham men yuvdim 😅\n\nПереписка (перевод):\nМама: — Где в этом году отмечаем праздник?\nБрат: — У нас\nСестра: — Нет, у нас\nПапа: — Все приезжаете к нам 🙂\nЯ: — Мам, в этом году всю работу сделаем мы\nМама: — В прошлом году ты тоже так говорил. Посуду тоже я мыла 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:36:26 режим publish, событие workflow_dispatch
-13:36:26 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:55 комментарии: роликов просмотрено: 16, комментариев: 84
-13:36:55 комментариев новых: 4, просьб: 0
-13:36:59   переписка uz_kelin_somsa: 5 сообщений, ролик 15.3 с
-13:37:14 переписка uz_kelin_somsa отрендерена за 19 с
-13:37:14 переписка №38: uz_kelin_somsa (chat/uz_kelin_somsa.mp4, 1.1 МБ)
-13:37:17 YouTube: https://youtube.com/shorts/OWfqIJFzyRM
-13:37:18 в плейлисте
-13:37:18 статус: public uploaded
+16:35:30 режим publish, событие workflow_dispatch
+16:35:31 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:58 комментарии: роликов просмотрено: 16, комментариев: 82
+16:35:58 комментариев новых: 4, просьб: 0
+16:36:01   переписка uz_guruh_bayram: 6 сообщений, ролик 17.1 с
+16:36:17 переписка uz_guruh_bayram отрендерена за 18 с
+16:36:17 переписка №39: uz_guruh_bayram (chat/uz_guruh_bayram.mp4, 1.5 МБ)
+16:36:19 YouTube: https://youtube.com/shorts/_Px9K2YN0Lk
+16:36:20 в плейлисте
+16:36:21 статус: public uploaded
