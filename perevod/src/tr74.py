@@ -1,4 +1,4 @@
-# Серия 64 «Где Новый год наступает раньше?!» — перевод реплик (ru → en es pt hi de fr ar ja tr id). Ключ — русский текст реплики из scripts/64c.txt (ветка studio) слово в слово (в 64b — те же).
+# Серия 74 (до 16.12 была 64) «Где Новый год наступает раньше?!» — перевод реплик (ru → en es pt hi de fr ar ja tr id). Ключ — русский текст реплики из scripts/64c.txt (ветка studio) слово в слово (в 64b — те же).
 #   «… : Ха-ха!» не переводится, призыв «Понравился мультик?…» подставляет mk_perevod.py. Общие правила языков — в шапке tr70.py.
 # Вопрос серии — слова из конца tr73.py: Where does New Year come first? / ¿Dónde llega primero el Año Nuevo? / Onde o Ano Novo chega primeiro? / नया साल सबसे पहले कहाँ आता है? / Wo kommt das neue Jahr zuerst an? /
 #   Où le Nouvel An arrive-t-il en premier ? / أين يأتي رأس السنة أولا؟ / お正月が、さきに、くるのは、どこ？ / Yeni yıl önce nereye gelir? / Di mana Tahun Baru datang lebih dulu?

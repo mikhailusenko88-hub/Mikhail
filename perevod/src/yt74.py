@@ -1,13 +1,13 @@
-# Названия и описания серии 64 «Где Новый год наступает раньше?!» на 10 языках для YouTube (16.12.2026). В perevod/<сборка>.json → ключ "yt".
-# Русское: «🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 64».
-# Вид — как yt73.py: словарь {язык: {'title', 'desc'}} (yt() отдаёт его же). Первая часть названия до « | » — на свиток обложки одной строкой, поэтому короче вопроса из tr64.py (≤ 31 знака).
+# Названия и описания серии 74 «Где Новый год наступает раньше?!» на 10 языках для YouTube (16.12.2026). В perevod/<сборка>.json → ключ "yt".
+# Русское: «🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 74».
+# Вид — как yt73.py: словарь {язык: {'title', 'desc'}} (yt() отдаёт его же). Первая часть названия до « | » — на свиток обложки одной строкой, поэтому короче вопроса из tr74.py (≤ 31 знака).
 # Праздничное слово — в самой загадке: New Year / Año Nuevo / Ano Novo / नया साल / Neujahr (и «Silvester mit Barsik») / Nouvel An / رأس السنة / お正月 / Yılbaşı / Tahun Baru.
 #   trTitle (studio_js/lang_lib.js) не трогает название, если в нём слово в слово есть главный запрос — запрос не менять (en — «New Year Cartoon for Kids»: «Cartoon for Kids» внутри).
 # Первая строка описания — новогодний запрос; tr и ja — сначала строка lang_lib.js (TR_CFG). id: без строки о голосе, без хэштегов и без «é». ar — без строки 🐱.
-# «У нас» в описании — «у Барсика»; страну называем только там, где «в России первые — Камчатка и Чукотка». Последний вопрос — следующая серия («Почему в ёлочном шарике всё кривое?»), как в конце tr64.py.
-# Названия ≤ 100 знаков по len() и в UTF-16 (python3 yt64.py печатает обе длины и длину загадки).
+# «У нас» в описании — «у Барсика»; страну называем только там, где «в России первые — Камчатка и Чукотка». Последний вопрос — следующая серия («Почему в ёлочном шарике всё кривое?»), как в конце tr74.py.
+# Названия ≤ 100 знаков по len() и в UTF-16 (python3 yt74.py печатает обе длины и длину загадки).
 YT = {
- 'en': {'title': "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | New Year Cartoon for Kids | Episode 64",
+ 'en': {'title': "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | New Year Cartoon for Kids | Episode 74",
         'desc': ("New Year cartoon for kids\n\n"
                  "🎄 Grandma calls Topa from Kazakhstan: New Year gets to her before it gets to the friends! So where does New Year come first? And why?\n\n"
                  "Three guesses: where there are more fir trees (Ron), where the biggest clock is (Topa), where the sun rises first (Filya). "
@@ -22,7 +22,7 @@ YT = {
                  "A kind New Year cartoon for kids about the Earth, the sun, day and night, and time around the world.\n\n"
                  "🐱 Barsik the Cat — new episodes every day!\n👍 Like the cartoon? Ask mom or dad to like it and subscribe to the channel.\n\n"
                  "#cartoon #kidscartoon #barsik #newyear #learningforkids")},
- 'es': {'title': "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 64",
+ 'es': {'title': "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 74",
         'desc': ("Dibujos animados de Año Nuevo para niños\n\n"
                  "🎄 La abuelita llama a Topa desde Kazajistán: ¡su Año Nuevo llega antes! ¿Dónde llega primero el Año Nuevo? ¿Y por qué?\n\n"
                  "Tres ideas: donde hay más pinos (Ron), donde está el reloj más grande (Topa), donde el sol sale primero (Filya). "
@@ -37,7 +37,7 @@ YT = {
                  "Dibujos animados de Año Nuevo para niños sobre la Tierra, el sol, el día y la noche, y la hora en el mundo.\n\n"
                  "🐱 Barsik el Gato — ¡episodios nuevos cada día!\n👍 ¿Te gustó? Pídele a mamá o papá que den like y se suscriban al canal.\n\n"
                  "#dibujosanimados #barsik #añonuevo #niños")},
- 'pt': {'title': "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Desenho animado infantil | Episódio 64",
+ 'pt': {'title': "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Desenho animado infantil | Episódio 74",
         'desc': ("Desenho animado de Ano Novo\n\n"
                  "🎄 A vovó liga do Cazaquistão para o Topa: o Ano Novo dela chega antes! Onde o Ano Novo chega primeiro? E por quê?\n\n"
                  "Três palpites: onde tem mais pinheiros (Ron), onde tem o maior relógio (Topa), onde o sol nasce primeiro (Filya). "
@@ -52,7 +52,7 @@ YT = {
                  "Desenho de Ano Novo para crianças sobre a Terra, o sol, o dia e a noite, e as horas pelo mundo.\n\n"
                  "🐱 Barsik o Gato — episódios novos todo dia!\n👍 Gostou? Peça para a mamãe ou o papai curtir e se inscrever no canal.\n\n"
                  "#desenhoanimado #desenhoinfantil #barsik #anonovo")},
- 'hi': {'title': "🎄 नया साल पहले कहाँ आता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 64",
+ 'hi': {'title': "🎄 नया साल पहले कहाँ आता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 74",
         'desc': ("नए साल का कार्टून बच्चों के लिए\n\n"
                  "🎄 कज़ाख़स्तान से टोपा की दादी का फ़ोन आता है: उनका नया साल पहले आएगा! तो नया साल सबसे पहले कहाँ आता है? और क्यों?\n\n"
                  "तीन अंदाज़े: जहाँ ज़्यादा देवदार हैं (रॉन), जहाँ सबसे बड़ी घड़ी है (टोपा), जहाँ सूरज पहले निकलता है (फ़िल्या)। "
@@ -67,7 +67,7 @@ YT = {
                  "धरती, सूरज, दिन-रात और दुनिया भर के समय के बारे में बच्चों का प्यारा शैक्षिक कार्टून।\n\n"
                  "🐱 बार्सिक बिल्ली — हर दिन नया एपिसोड!\n👍 कार्टून अच्छा लगा? मम्मी-पापा से लाइक और सब्सक्राइब करवाओ।\n\n"
                  "#hindicartoon #cartoonhindi #billiwalacartoon #barsik #नयासाल")},
- 'de': {'title': "🎄 WO IST ZUERST NEUJAHR?! | Silvester mit Barsik | Zeichentrickfilme für Kinder | Folge 64",
+ 'de': {'title': "🎄 WO IST ZUERST NEUJAHR?! | Silvester mit Barsik | Zeichentrickfilme für Kinder | Folge 74",
         'desc': ("Silvester-Zeichentrick für Kinder\n\n"
                  "🎄 Oma ruft Topa aus Kasachstan an: Bei ihr kommt das neue Jahr früher! Wo kommt das neue Jahr zuerst an? Und warum?\n\n"
                  "Drei Ideen: wo mehr Tannen stehen (Ron), wo die größte Uhr ist (Topa), wo die Sonne zuerst aufgeht (Filya). "
@@ -82,7 +82,7 @@ YT = {
                  "Ein lieber Silvester-Zeichentrick für Kinder über die Erde, die Sonne, Tag und Nacht und die Uhrzeit in aller Welt.\n\n"
                  "🐱 Barsik der Kater — jeden Tag neue Folgen!\n👍 Gefällt dir der Film? Bitte Mama oder Papa um ein Like und ein Abo.\n\n"
                  "#zeichentrick #kinderfilme #barsik #silvester #neujahr")},
- 'fr': {'title': "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 64",
+ 'fr': {'title': "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 74",
         'desc': ("Dessin animé du Nouvel An pour enfants\n\n"
                  "🎄 Mamie appelle Topa du Kazakhstan : son Nouvel An arrive plus tôt ! Où le Nouvel An arrive-t-il en premier ? Et pourquoi ?\n\n"
                  "Trois idées : là où il y a plus de sapins (Ron), là où il y a la plus grande horloge (Topa), là où le soleil se lève en premier (Filya). "
@@ -97,7 +97,7 @@ YT = {
                  "Un dessin animé du Nouvel An tout doux pour enfants sur la Terre, le soleil, le jour et la nuit, et l'heure dans le monde.\n\n"
                  "🐱 Barsik le Chat — de nouveaux épisodes chaque jour !\n👍 Tu as aimé ? Demande à maman ou papa de liker et de s'abonner.\n\n"
                  "#dessinanimé #dessinanimépourenfant #barsik #nouvelan")},
- 'ar': {'title': "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 64",
+ 'ar': {'title': "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 74",
         'desc': ("كرتون رأس السنة للأطفال\n\n"
                  "🎄 تتصل الجدة بتوبا من كازاخستان: رأس السنة يصلها قبلهم! أين يأتي رأس السنة أولا؟ ولماذا؟\n\n"
                  "ثلاث أفكار: حيث تكثر أشجار الصنوبر (رون)، حيث توجد أكبر ساعة (توبا)، حيث تشرق الشمس أولا (فيليا). "
@@ -112,7 +112,7 @@ YT = {
                  "كرتون تعليمي لطيف للأطفال عن الأرض والشمس والليل والنهار والوقت حول العالم، بالعربي.\n\n"
                  "👍 هل أعجبك الكرتون؟ اطلب من أمك أو أبيك الإعجاب والاشتراك في القناة.\n\n"
                  "#كرتون_اطفال #كرتون_تعليمي #barsik #رأس_السنة")},
- 'ja': {'title': "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 子供向けアニメ | 第64話",
+ 'ja': {'title': "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 子供向けアニメ | 第74話",
         'desc': ("子供向けアニメ：ねこのバルシクと仲間たち — 3〜7歳の子どものための知育アニメ（日本語）。\n\n"
                  "お正月の子供向けアニメ\n\n"
                  "🎄 カザフスタンの、おばあちゃんから、トパに、でんわ。おばあちゃんの、ところは、お正月が、さきに、くるんだって！お正月が、さきに、くるのは、どこ？どうして？"
@@ -128,7 +128,7 @@ YT = {
                  "ちきゅうと、おひさま、ひると、よる、せかいの、じかんについて学べる、やさしい知育アニメです。\n\n"
                  "🐱 ねこのバルシク — 新しいお話を毎日おとどけします！\n👍 アニメが気に入ったら、ママかパパに「いいね」とチャンネル登録をたのんでね。\n\n"
                  "#子供向けアニメ #知育アニメ #ねこ #barsik #お正月")},
- 'tr': {'title': "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 64",
+ 'tr': {'title': "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 74",
         'desc': ("Çocuklar için çizgi film: Kedi Barsik ve arkadaşları — 3-7 yaş çocuklar için eğitici çocuk çizgi filmleri (Türkçe).\n\n"
                  "Çocuklar için yılbaşı çizgi filmi\n\n"
                  "🎄 Topa'yı Kazakistan'dan ninesi arıyor: yeni yıl ona daha önce gelecekmiş! Yeni yıl önce nereye gelir? Neden?\n\n"
@@ -144,7 +144,7 @@ YT = {
                  "Dünya, güneş, gece ile gündüz ve dünyadaki saatler hakkında sevimli, eğitici bir yılbaşı çizgi filmi.\n\n"
                  "🐱 Kedi Barsik — her gün yeni bölümler!\n👍 Çizgi filmi beğendin mi? Annenden ya da babandan beğenmesini ve kanala abone olmasını iste.\n\n"
                  "#çizgifilm #çocukçizgifilm #eğiticiçizgifilm #barsik #yılbaşı")},
- 'id': {'title': "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 64",
+ 'id': {'title': "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 74",
         'desc': ("Kartun Tahun Baru untuk anak\n\n"
                  "🎄 Nenek menelepon Topa dari Kazakhstan: Tahun Baru datang ke sana lebih dulu! Di mana Tahun Baru datang lebih dulu? Kenapa?\n\n"
                  "Tiga tebakan: tempat yang banyak cemara (Ron), tempat jam paling besar (Topa), tempat matahari terbit lebih dulu (Filya). "
