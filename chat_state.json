@@ -25,7 +25,8 @@
   "en_grandma_caps",
   "en_dad_netflix",
   "en_new_number",
-  "en_elf_shelf"
+  "en_elf_shelf",
+  "en_group_pizza"
  ],
  "history": [
   {
@@ -209,6 +210,13 @@
    "key": "en_elf_shelf",
    "link": "https://youtube.com/shorts/1NIdUHqCK3M",
    "at": "2026-12-16 00:23"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 1,
+   "key": "en_group_pizza",
+   "link": "https://youtube.com/shorts/OhwguUjvcas",
+   "at": "2026-12-16 04:27"
   }
  ]
 }
