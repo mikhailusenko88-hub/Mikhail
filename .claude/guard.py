@@ -133,8 +133,8 @@ def main():
         if DRY:
             print(title)
         else:
-            r = subprocess.run(["gh", "issue", "create", "--repo", os.environ["REPO"], "--title", title, "--body", body],
-                               capture_output=True, text=True)
+            r = subprocess.run(["gh", "api", f"repos/{os.environ['REPO']}/issues", "-f", f"title={title}", "-f", f"body={body}",
+                                "-q", ".html_url"], capture_output=True, text=True)   # REST, не GraphQL
             print(r.stdout.strip() or r.stderr.strip()[-300:])
     save("seen.json", sorted(seen)[-50000:])
     save("tips.json", tips)
