@@ -21,3 +21,4 @@
 | 2026-12-15 | 2 | №21 | hi_dadi_videocall | https://youtube.com/shorts/v8Iy761b6K8 | public |
 | 2026-12-15 | 3 | №22 | hi_mummy_chawal | https://youtube.com/shorts/xKTHOFwRXHA | public |
 | 2026-12-16 | 1 | №23 | hi_biwi_diet | https://youtube.com/shorts/Xdab3ZvKubk | public |
+| 2026-12-16 | 2 | №24 | hi_saas_bluetick | https://youtube.com/shorts/t1XT_v0A904 | public |
