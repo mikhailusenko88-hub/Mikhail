@@ -2321,6 +2321,16 @@
    "link": "https://youtube.com/shorts/_Px9K2YN0Lk",
    "title": "Oila guruhida: «Bayramni qayerda nishonlaymiz?» 😁 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 3,
+   "league": "chat",
+   "no": 40,
+   "final": false,
+   "link": "https://youtube.com/shorts/V4wWFbPpzj8",
+   "title": "«Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2657,7 +2667,10 @@
   "Ugzx8_tpkCWpCHdysTZ4AaABAg",
   "UgzQG_NpZYAcUqQQF-94AaABAg",
   "Ugxi8RauL7_7AuUgWJR4AaABAg",
-  "UgyUs421E7guyFNLw6V4AaABAg"
+  "UgyUs421E7guyFNLw6V4AaABAg",
+  "UgxkYA2uiRlpy53EWXZ4AaABAg",
+  "UgyWi_7oI9MebzCN3Ft4AaABAg",
+  "UgzqulnKlrx47q8K8n14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3378,7 +3391,8 @@
   "uz_oyi_wifi",
   "uz_xotin_muzlatgich",
   "uz_kelin_somsa",
-  "uz_guruh_bayram"
+  "uz_guruh_bayram",
+  "uz_dada_baho"
  ],
  "long_done": [
   "toy_1"
