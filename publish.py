@@ -306,7 +306,7 @@ def main():
             its = yt.playlist_items(pe["id"]); seq = [ep_num(x["title"]) for x in its]
         sn = [x for x in seq if x]
         pl = [f"{b} после {c}" for c, b in zip(sn, sn[1:]) if b < c]
-        dupl = sorted({x for x in sn if sn.count(x) > 1})
+        dupl = sorted({x for x in sn if sn.count(x) > 1} - {4})   # 4-я — две части (Хэллоуин), 5-й серии нет: так было до нас
         return finish([f"НОМЕРА: {'всё по порядку' if not err else 'ошибок ' + str(len(err))}; плейлист: {'по порядку' if not pl and not dupl else 'не по порядку'}"] + [f"❌ {e}" for e in err] +
                       rows + [f"плейлист ({len(its)}): " + " ".join(str(x or ("удалён" if "Deleted" in t["title"] or "Private" in t["title"] else "сб")) for x, t in zip(seq, its))] +
                       ([f"в плейлисте не по порядку: {'; '.join(pl)}"] if pl else []) + ([f"в плейлисте по два раза: {dupl}"] if dupl else []) + ([f"переставлено: {'; '.join(moved)}"] if moved else []) +
