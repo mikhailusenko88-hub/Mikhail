@@ -1213,12 +1213,17 @@ function puffTex() { const k = 'puff'; if (texCache[k]) return texCache[k];   //
 function clearSprite(sp) { sp.material.fog = false; sp.material.toneMapped = false; return sp; }   // 03.12.2026: облачко пара — без тумана сцены и без тонмаппинга (в «как в кино» зимний туман делал его невидимым)
 function haloTex(c) { const k = 'halo' + c; if (texCache[k]) return texCache[k]; const t = canvasTex(128, 128, (g) => { const gr = g.createRadialGradient(64, 64, 4, 64, 64, 62); gr.addColorStop(0, c); gr.addColorStop(.35, c + 'aa'); gr.addColorStop(1, c + '00'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); }); texCache[k] = t; return t; }
 const themeCache = {}; let curTheme = null;
+// 16.12.2026: украшение темы вынуть из общего запаса вещей по самому предмету: ключ бывает длиннее (вид, фаза), и новогодняя ёлка оставалась в запасе — её прятали каждый кадр (64, 73 — праздник без ёлки)
+const dropProp = m => { for (const k in propCache) if (propCache[k] === m) delete propCache[k]; };
 function showTheme(seg, T) {
   if (curTheme) curTheme.visible = false; const th = seg.theme; if (!th) return; const L = seg.lspec || {}; const indoor = L.type === 'room' || L.type === 'kitchen';
-  const key = th + ':' + (indoor ? 'in' : 'out'); let g = themeCache[key];
-  if (!g) { g = new THREE.Group(); const add = (type, x, z, sc, extra) => { const o = Object.assign({ id: 'th' + key + x + z, type }, extra || {}); const pm = propMesh(o); delete propCache[o.id + o.type + (o.color || '')]; pm.position.set(x, 0, z); pm.scale.setScalar(sc || 1); pm.visible = true; g.add(pm); return pm; };
+  const key = th + ':' + (indoor ? (L.type === 'kitchen' ? 'kit' : 'in') : 'out'); let g = themeCache[key];
+  if (!g) { g = new THREE.Group(); const add = (type, x, z, sc, extra) => { const o = Object.assign({ id: 'th' + key + x + z, type }, extra || {}); const pm = propMesh(o); dropProp(pm); pm.position.set(x, 0, z); pm.scale.setScalar(sc || 1); pm.visible = true; g.add(pm); return pm; };
     if (th === 'halloween') { [[-4.2, -2.6, 1.3], [-2.4, -3.2, 1], [2.6, -3, 1.2], [4.4, -2.4, 1.4], [-5.2, -.6, 1.1], [5.3, -.4, 1]].forEach(([x, z, k]) => { const j = add('jack', x, z, k); j.userData.glowing = true; });
       g.userData.bats = [0, 1, 2].map(i => { const b = add('bat', -3 + i * 3, -4, 1.4); return b; }); add('garland', 0, -3.6, 1.5, { }); g.userData.halloween = true; }
+    else if (th === 'newyear' && indoor) {   // 16.12.2026: дома — наряженная ёлка с подарками у окна и гирлянда по стене (без столбов: стойка стояла перед Барсиком), снеговик — только на улице
+      add('garland', 0, -3.6, 1.5, { noPosts: true });
+      if (L.type === 'room') { add('tree', -2.5, -2.6, 1.3, { kind: 'xmas' }); add('gift', -1.75, -1.9, 1.3); add('gift', -3.2, -1.8, 1.1, { color: '#3d8fe0' }); } }
     else if (th === 'newyear') { add('tree', -3.6, -2.8, 2.2, { kind: 'xmas' }); add('garland', 0, -3.6, 1.5); add('gift', -2.6, -2.2, 1.6); add('gift', -4.4, -1.9, 1.3, { color: '#3d8fe0' }); add('snowman', 4, -2.8, 1.3); }
     else if (th === 'birthday') { [-4, -2.6, 2.8, 4.2].forEach((x, i) => add('balloon', x, -2.4, 1.8, { color: ['#ff4d6d', '#3d8fe0', '#ffd23f', '#5fbf4a'][i] })); add('garland', 0, -3.6, 1.5); }
     themeCache[key] = g; scene.add(g); }
@@ -1547,7 +1552,7 @@ function propMesh(p) {
         const ey = A(G.sph(.01, 8, 6), P('#ffd23f', 'glow'), g, 0); ey.position.set(sx * .018, 1.69, .038); } g.userData.float = true; break; }
     case 'garland': { const pts = []; for (let i = 0; i <= 12; i++) { const k = i / 12; pts.push(new THREE.Vector3((k - .5) * 3, 1.9 - Math.sin(k * Math.PI) * .35, 0)); } const cv = new THREE.CatmullRomCurve3(pts); A(new THREE.TubeGeometry(cv, 40, .008, 5), P('#2b2b2b', 'plastic'), g, 0);
       for (let i = 1; i < 16; i++) { const q = cv.getPoint(i / 16); const c1 = ['#ffd23f', '#ff4d6d', '#3d8fe0', '#5fbf4a', '#ff8a1f'][i % 5]; const bl = A(lathe([[0, 0], [.02, .01], [.026, .035], [.018, .055], [0, .06]], 12), P(c1, 'glow'), g, 0); bl.position.copy(q); bl.position.y -= .07; const cp = A(G.cyl(.01, .01, .015, 8), P('#555', 'metal'), g, 0); cp.position.copy(q); cp.position.y -= .012; }
-      for (const sx of [-1.55, 1.55]) A(G.cyl(.03, .035, 2, 10), P(null, 'wood', barkTex()), g, .02).position.set(sx, 1, 0); g.userData.bulbs = true; break; }
+      if (!p.noPosts) for (const sx of [-1.55, 1.55]) A(G.cyl(.03, .035, 2, 10), P(null, 'wood', barkTex()), g, .02).position.set(sx, 1, 0); g.userData.bulbs = true; break; }
     case 'tree': { const kd = p.kind || 'leafy', conif = kd === 'fir' || kd === 'xmas';
       if (MK3D.hq) { const tq = treeHQ(g, 0, 0, .55, conif ? 'fir' : kd, cl || (conif ? '#2f8f4e' : null), p.bare && !conif ? 'bare' : undefined); if (kd === 'xmas') { const st = A(ext(starShape(.12, .05), .03, .01), P('#ffd23f', 'glow'), g, 0); st.position.y = 3.62 * .55 + .08;   /* 09.12.2026: звезда — на макушке (было 2.25·.55+.25 — пряталась в хвое) */
         const LC = ['#ff3d5a', '#ffd23f', '#3d8fe0', '#5fdc6a', '#ff8a1f', '#c86bff'], rq = rng(57); let n = 0;   /* 09.12.2026: огоньки на новогодней ёлке (серия 57 «Почему ёлку украшают огоньками?!») — по ярусам, снаружи хвои */
