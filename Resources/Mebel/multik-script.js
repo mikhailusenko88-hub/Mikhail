@@ -392,8 +392,9 @@ S.parse = function (text, lib, opts) {
   applyTheme();
   for (const e of eps) { if (e.scenes.some(x => x.theme)) continue; const th = themeWord(low(e.title)); if (th) e.scenes.forEach(x => { if (x._type !== 'space') x.theme = th; }); }
   // 16.12.2026: на празднике уже стоят наряженная ёлка (комната, улица) и гирлянда — вторые, из разговора («маленькая ёлочка с огоньками!»), не ставим: стойка гирлянды загораживала Барсика (64)
-  for (const e of eps) for (const x of e.scenes) if (x.theme === 'newyear' && x.props) { const used = JSON.stringify(x.steps || []);
-    x.props = x.props.filter(p => !(p.decor && (p.type === 'garland' || (p.type === 'tree' && p.kind === 'xmas' && x._type !== 'kitchen')) && !used.includes('"' + p.id + '"'))); }
+  for (const e of eps) for (const x of e.scenes) if (x.theme === 'newyear' && x.props) { const look = q => q.look && Object.keys(q).every(k => k === 'look' || k === 'who' || k === 'with');
+    const used = JSON.stringify((x.steps || []).filter(q => !look(q))), off = new Set(x.props.filter(p => p.decor && (p.type === 'garland' || (p.type === 'tree' && p.kind === 'xmas' && x._type !== 'kitchen')) && !used.includes('"' + p.id + '"')).map(p => p.id));
+    if (off.size) { x.props = x.props.filter(p => !off.has(p.id)); x.steps = x.steps.filter(q => !(look(q) && off.has(q.look))); } }
   function placeShift(sent) { // «Друзья пришли в лес» → новая сцена
     const d = low(sent); const type = pick(PLACES, d); const gard = type === 'yard' && /((^|[^а-я])сад(а|у|ом|е|ик|ике)?(?![а-я])|огород)/.test(d) ? 'garden' : null; if (!type || (type === sc._type && gard === (sc._variant || null))) return;
     if (!/(^|\s)(в|во|на|к|у)\s/.test(d) && !/домой/.test(d)) return;
