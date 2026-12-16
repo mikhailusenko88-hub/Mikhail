@@ -933,6 +933,17 @@ T = [
  "もみの木の、たまの、なかは、どうして、ゆがむの？これはなぞだね！あした、しらべよう！",
  "Ağaç topunda her şey neden eğri görünür? İşte bilmece, yarın öğreneceğiz!",
  "Kenapa di bola pohon semuanya béngkok? Ini teka-teki! Bésok kita cari tahu!"),
+("Всех-всех с Рождеством!",
+ "Merry Christmas to everyone!",
+ "¡Feliz Navidad a todos, a todos!",
+ "Feliz Natal para todo mundo!",
+ "सबको क्रिसमस मुबारक!",
+ "Frohe Weihnachten euch allen!",
+ "Joyeux Noël à tout le monde !",
+ "أعيادا سعيدة لكم جميعا!",
+ "みんな、みんな、メリークリスマス！",
+ "Herkese, herkese mutlu yıllar!",
+ "Selamat liburan untuk semuanya!"),
 ]
 LANGS = ['en', 'es', 'pt', 'hi', 'de', 'fr', 'ar', 'ja', 'tr', 'id']
 
