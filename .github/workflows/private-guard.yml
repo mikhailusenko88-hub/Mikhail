@@ -4,6 +4,9 @@ name: private-guard
 on:
   schedule:
     - cron: '17 * * * *'
+  workflow_run:                      # запасной запуск: расписание этого файла GitHub не подхватил — идём следом за ежедневными сборами
+    workflows: ["yt-daily", "Flagball Arena — гонка"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       hours:
