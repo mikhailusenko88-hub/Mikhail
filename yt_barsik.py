@@ -434,6 +434,38 @@ class YT:
                          data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
         return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
 
+    def desc_number(self, vid, old, new, dry=True):
+        """Старый номер серии в ОПИСАНИИ («55 серия», «серия 55», Episode 55 …) после перенумерации → новый (16.12.2026: renumber описаний не трогал). Меняется только номер рядом со словом «серия»."""
+        W = r"(?:серия|серии|серию|Episode|Episodio|Episódio|Épisode|Folge|Bölüm|एपिसोड|الحلقة)"
+        pat = re.compile(rf"(?<!\d){old}(?!\d)(?=\s*{W})|(?<={W[3:-1].split('|')[0]} ){old}(?!\d)|第{old}話", re.I)
+        for w in W[3:-1].split("|")[1:]:
+            pat = re.compile(pat.pattern + rf"|(?<={w} ){old}(?!\d)", re.I)
+        sub = lambda s: pat.sub(lambda m: m[0].replace(str(old), str(new)), s or "")
+        get = lambda: (requests.get(f"{API}/videos", params={"part": "snippet,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items") or [None])[0]
+        it = get()
+        if not it:
+            return False, "ролик не найден"
+        sn, loc = it["snippet"], it.get("localizations", {})
+        hit = [x for x in ["ru"] if sub(sn.get("description")) != sn.get("description")] + [l for l, x in loc.items() if sub(x.get("description")) != (x.get("description") or "")]
+        if not hit:
+            return True, "старого номера в описаниях нет"
+        ex = next((m.string[max(0, m.start() - 40):m.end() + 20].replace("\n", " ") for m in [pat.search(sn.get("description") or "")] if m), "")
+        if dry:
+            return False, f"старый номер в описании: {', '.join(hit)} — «…{ex}…»"
+        body = {k: sn[k] for k in ("title", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if sn.get(k)}
+        send = {"id": vid, "snippet": {**body, "description": sub(sn.get("description"))}}
+        if loc:
+            send["localizations"] = {l: {**x, "description": sub(x.get("description"))} for l, x in loc.items()}
+        r = requests.put(f"{API}/videos", params={"part": "snippet,localizations" if loc else "snippet"}, headers=self.h({"Content-Type": "application/json"}), data=json.dumps(send), timeout=30)
+        if r.status_code != 200:
+            return False, f"{r.status_code} {r.text[:200]}"
+        for _ in range(6):
+            time.sleep(4)
+            b = (get() or {}); d = b.get("snippet", {})
+            if d.get("description") == sub(sn.get("description")) and d.get("title") == sn["title"] and set(b.get("localizations", {})) == set(loc):
+                return True, f"описание исправлено: {', '.join(hit)}; название и языки на месте"
+        return False, "отправлено, но не сошлось — проверить ещё раз"
+
     def renumber(self, vid, old, new, dry=False, names=None):
         """Другой номер серии в названии — русском и на всех языках (Михаил 16.12.2026: «вышедшие… переименовать, чтобы путаницы не было»).
         Описания, метки, языки, таймер и доступ не меняются; вышедшие — тоже можно."""
