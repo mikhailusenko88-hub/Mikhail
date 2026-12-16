@@ -1,14 +1,14 @@
 # Дубляж 65b → pt
 
-Реплик 141, озвучено 141, понято в среднем 85.0%; плохо понятых 66: [3, 4, 5, 7, 8, 9, 18, 25, 33, 34, 36, 38, 39, 41, 49, 50, 52, 58, 65, 73, 74, 75, 76, 77, 85, 89, 92, 98, 100, 101, 102, 106, 115, 120, 125, 127, 129, 132, 133, 135, 136, 141, 147, 148, 155, 156, 159, 163, 165, 166, 169, 170, 171, 172, 173, 175, 176, 177, 184, 187, 191, 195, 196, 198, 203, 204]; ускорено больше ×1,15: [6, 16, 50, 135]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 315.0 мин.
+Реплик 141, озвучено 141, понято в среднем 85.6%; плохо понятых 63: [3, 4, 5, 7, 8, 9, 18, 25, 33, 34, 36, 38, 39, 41, 49, 50, 52, 58, 65, 73, 74, 75, 76, 77, 85, 89, 92, 98, 100, 101, 102, 106, 115, 120, 125, 127, 129, 132, 135, 136, 147, 148, 155, 156, 159, 163, 165, 166, 169, 170, 171, 172, 173, 175, 176, 177, 184, 187, 195, 196, 198, 203, 204]; ускорено больше ×1,15: [6, 16]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 315.0 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.35. Подъём вопросов +3.0 пт: [34, 47, 67, 88, 98, 106, 132, 158, 160, 162, 164, 166, 168, 174, 176, 198].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.38. Подъём вопросов +3.0 пт: [34, 47, 67, 88, 98, 106, 132, 158, 160, 162, 164, 166, 168, 174, 176, 198].
 
-Темп: по-русски 4.4 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 0.97 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [3, 50, 88, 109, 135, 169, 170, 171, 195].
+Темп: по-русски 4.4 слог/с, здесь 5.4 слог/с; реплика длиннее русской в 0.97 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [170, 172].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
-| 3 | Барсик | Мур-мур-мур… | Que delícia… estou ronronando… | 50.0 | 2 | 1.45 | 1.03 | 1.18 (0.96) | Delícia estou com conando. |
+| 3 | Барсик | Мур-мур-мур… | Hum… que gostoso… | 0.0 | 0 | 1.017 | 1.14 | 1.19 (0.96) |  |
 | 4 | Филя | Ой! Барсик урчит! Прямо у меня в лапках! | Ai! O Barsik ronrona! Bem nas minhas patinhas! | 75.0 | 3 | 0.846 | 1.01 | 2.96 (2.74) | Ai o parci com jona, bem nas minhas patinhas. |
 | 5 | Барсик | Почему кошки мурлычут? Вот это загадка! | Por que os gatos ronronam? Que mistério! | 57.1 | 2 | 0.9 | 1.0 | 2.34 (2.79) | Porque os gatos honronam que mistério. |
 | 6 | Пик | А вы как думаете, ребята? | O que vocês acham, crianças? | 100.0 | 0 | 1.029 | 1.16 | 1.78 (1.55) | O que vocês acham, crianças? |
@@ -40,7 +40,7 @@
 | 47 | Филя | Значит, остаётся моя догадка? Горлышко? | Então sobrou o meu palpite? A garganta? | 100.0 | 0 | 0.9 | 1.0 | 2.42 (3.18) | Então sobrou o meu palpite a garganta. |
 | 48 | Пик | Да, Филя! Проверим её прямо сейчас. Только тихонечко. | Sim, Filya! Vamos testar agora mesmo. Mas bem de mansinho. | 90.0 | 1 | 0.88 | 1.0 | 3.67 (3.36) | Sim filha, vamos testar agora mesmo, mas bem de mansinho. |
 | 49 | Барсик | Филя, обними меня ещё раз. Только нежно-нежно. | Filya, me abrace de novo. Mas bem de leve. | 77.8 | 3 | 0.9 | 1.0 | 2.67 (3.25) | Filha, e me abraça de novo, mas bem de leve! |
-| 50 | Барсик | Мур-мур-мур… | Que bom… estou ronronando de novo… | 66.7 | 4 | 1.45 | 1.16 | 1.19 (0.96) | E bom, estou com o Renato de novo! |
+| 50 | Барсик | Мур-мур-мур… | Hum… que quentinho… | 66.7 | 1 | 0.926 | 1.04 | 1.19 (0.96) | Homa que quentinho. |
 | 51 | Филя | Дрожит! Прямо в шейке! Тихонечко-тихонечко, как будто щекотно! | Está tremendo! Bem no pescocinho! Bem de leve, que nem cócegas! | 100.0 | 0 | 0.9 | 1.0 | 3.77 (4.36) | Está tremendo bem no pescocinho, bem de leve que nem cócegas. |
 | 52 | Рон | Смотри́те! А рот у Барсика закрыт! Он мурлычет с закрытым ртом! | Olhem! A boca do Barsik está fechada! Ele ronrona de boca fechada! | 91.7 | 2 | 1.0 | 1.0 | 3.94 (4.39) | Olhem a boca do Barsi que está fechada, ele ronrona de boca fechada. |
 | 53 | Топа | С закрытым ртом? Я так только мычу. М-м-м! | De boca fechada? Assim eu só cantarolo. Mmmm! | 100.0 | 0 | 0.9 | 1.0 | 3.48 (4.24) | De boca fechada, assim eu só cantarolo, mmmm. |
@@ -64,7 +64,7 @@
 | 85 | Пик | Ребята, положите ладошку себе на горлышко. И скажите: А-а-а! | Crianças, ponham a mãozinha na garganta. E digam: Aaa! | 88.9 | 2 | 0.8 | 1.0 | 3.82 (4.11) | Crianças, ponham a mãozinha na garganta e digam a-ha! |
 | 86 | Филя | А-а-а! Ой! Дрожит! Значит, и в моём горлышке есть дверца! | Aaa! Ai! Está tremendo! Minha garganta também tem portinha! | 88.9 | 1 | 0.9 | 1.0 | 3.28 (4.86) | Ahá, ai está tremendo, minha garganta também tem portinha. |
 | 87 | Пик | Она есть у всех, Филя. Когда мы говорим, она дрожит. Так получается голос. | Todo mundo tem, Filya. Quando a gente fala, ela treme. Assim sai a voz. | 92.9 | 1 | 0.88 | 1.0 | 4.42 (4.51) | Todo mundo tem filha, quando a gente fala ela treme, assim sai a voz. |
-| 88 | Топа | А мурлыкать мы можем? | E a gente consegue ronronar? | 80.0 | 1 | 1.45 | 1.0 | 1.22 (1.3) | e a gente consegue arrumronar. |
+| 88 | Топа | А мурлыкать мы можем? | E a gente também consegue? | 100.0 | 0 | 1.166 | 1.07 | 1.53 (1.3) | e a gente também consegue. |
 | 89 | Пик | Только понарошку, Топа. Сказать словами: мур-мур. А по-настоящему мурлычут кошки. | Só de brincadeira, Topa. Mas de verdade, só os gatos ronronam. | 81.8 | 2 | 0.8 | 1.0 | 4.45 (5.19) | Sou de brincadeira, Topa, mas de verdade, só os gatos honronam. |
 | 90 | Филя | Значит, у Барсика внутри не моторчик. А горлышко с дверцей! | Então dentro do Barsik não tem motorzinho. Tem uma garganta com portinha! | 91.7 | 1 | 1.0 | 1.0 | 4.11 (4.37) | Então dentro do Bacic não tem motorzinho, tem uma garganta com portinha. |
 | 92 | Рон | Барсик не заводной. Барсик — мурлыкательный! | O Barsik não é de corda. O Barsik é ronronador! | 70.0 | 3 | 0.846 | 1.01 | 3.4 (3.17) | O BASIC não é de corda, o BASIC é honronador. |
@@ -76,10 +76,10 @@
 | 103 | Пик | Похоже, Филя! А ещё мурлыканье — это разговор. Мама-кошка мурлычет своим котятам. | Parece, Filya! E o ronronar também é uma conversa. A mamãe gata ronrona para os filhotes. | 93.8 | 1 | 0.991 | 1.03 | 5.1 (4.87) | Parece filha e o ronronar também é uma conversa. A mamãe gata ronrona para os filhotes. |
 | 104 | Барсик | Котята рождаются крошечные. Глазки закрыты, ушки ещё плохо слышат. | Os gatinhos nascem pequenininhos. De olhinhos fechados, ainda escutam pouco. | 100.0 | 0 | 0.92 | 1.0 | 4.59 (4.4) | Os gatinhos nascem pequenininhos, de olhinhos fechados ainda escutam pouco. |
 | 105 | Пик | А мамино мурлыканье они чувствуют. Дрожит — значит, мама рядом. Всё хорошо. | Mas eles sentem o ronronar da mamãe. Se treme, a mamãe está perto. Está tudo bem. | 93.8 | 1 | 0.88 | 1.03 | 4.87 (4.64) | Mas eles sentem o ronconar da mamãe. Se treme a mamãe está perto, está tudo bem. |
-| 106 | Топа | А котята тоже мурлычут? | E os gatinhos também ronronam? | 60.0 | 3 | 1.213 | 1.0 | 1.7 (1.69) | e os gachinhos também vão hornar. |
+| 106 | Топа | А котята тоже мурлычут? | E os filhotinhos também? | 50.0 | 1 | 0.846 | 1.0 | 1.69 (1.69) | Use filhotinhos também. |
 | 107 | Барсик | Да! Котёнок пьёт мамино молочко и мурлычет. Он говорит: Мама, я тут! Мне хорошо! | Sim! O gatinho mama o leite da mamãe e ronrona. Ele diz: Mamãe, estou aqui! Estou bem! | 82.4 | 1 | 0.828 | 1.0 | 5.79 (6.31) | Sim, o gatinho mamou leite da mamãe, ronrona. Ele diz, mamãe, estou aqui, estou bem. |
 | 108 | Барсик | Когда я был совсем маленький, мама мне тоже мурлыкала. И я засыпал. | Quando eu era bem pequenininho, a mamãe também ronronava para mim. E eu dormia. | 100.0 | 1 | 1.0 | 1.0 | 4.25 (4.74) | Quando eu era bem pequenininho, a mamãe se também ronronava para mim e eu dormia. |
-| 109 | Филя | Как колыбельная! | Que nem uma canção de ninar! | 100.0 | 0 | 1.32 | 1.0 | 1.35 (1.33) | que nem uma canção de Ninar. |
+| 109 | Филя | Как колыбельная! | Parece canção de ninar! | 100.0 | 0 | 1.19 | 1.0 | 1.46 (1.33) | Parece canção de Ninar. |
 | 110 | Рон | А когда кошке плохо, она молчит? | E quando a gata está mal, fica quieta? | 100.0 | 0 | 1.0 | 1.0 | 2.13 (2.08) | E quando a gata está mal, fica quieta. |
 | 111 | Пик | По-разному, Рон. Иногда кошка мурлычет, когда волнуется. Например, у доктора. | Depende, Ron. Às vezes a gata ronrona quando está nervosa. Por exemplo, no médico. | 100.0 | 0 | 0.893 | 1.0 | 4.8 (4.78) | Depende, Ron. As vezes a gata ronrona quando está nervosa, por exemplo, no médico. |
 | 112 | Барсик | Так кошка сама себя успокаивает. Мур-мур — и уже́ не так страшно. | Assim a gata se acalma sozinha. Rom-rom, e já não dá tanto medo. | 100.0 | 0 | 1.0 | 1.0 | 3.85 (3.93) | Assim a gata se acalma sozinha, rom-rom e já não dá tanto medo. |
@@ -97,14 +97,14 @@
 | 130 | Барсик | Если кошка бьёт хвостом туда-сюда — она сердится. Если прижала ушки — тоже. | Se a gata bate o rabo, está brava. Se abaixa as orelhas, também. | 92.3 | 1 | 0.9 | 1.0 | 3.97 (4.95) | Se a gata bate o rebo, está brava. Se abaixa as orelhas também. |
 | 131 | Пик | Тогда кошку оставляем в покое. Не трогаем и не гладим. | Aí a gente deixa a gata em paz. Não mexe e não faz carinho. | 100.0 | 0 | 1.011 | 1.02 | 3.42 (3.2) | Aí a gente deixa a gata em paz. Não mexe e não faz carinho. |
 | 132 | Рон | Понял. Нежно, по спинке. И за хвост не тянем. Барсик, можно? | Entendi. De leve, nas costas. E rabo não se puxa. Barsik, posso? | 91.7 | 2 | 0.828 | 1.0 | 4.41 (5.65) | Entendi de leve nas costas e rabo não se puxa, Barcy que posso. |
-| 133 | Барсик | Можно, Рон! | Pode, sim, Ron! | 66.7 | 1 | 0.92 | 1.0 | 1.16 (1.0) | Pode sim, Homem. |
+| 133 | Барсик | Можно, Рон! | Claro que pode! | 100.0 | 0 | 1.155 | 1.0 | 1.05 (1.0) | Claro que pode. |
 | 134 | Рон | Обнимаю нежно. И глажу по спинке. Тихонечко. | Abraço de leve. E faço carinho nas costas. Devagarinho. | 100.0 | 0 | 0.9 | 1.0 | 3.42 (4.08) | Abraço de leve e faço carinho nas costas devagarinho. |
-| 135 | Барсик | Мур-мур-мур… | Que bom… estou ronronando… | 75.0 | 1 | 1.326 | 1.21 | 1.19 (0.96) | que bom, estou concorrendo. |
+| 135 | Барсик | Мур-мур-мур… | Hum… que delícia… | 66.7 | 1 | 1.209 | 1.0 | 1.09 (0.96) | Um que delícia! |
 | 136 | Рон | Ура! Барсик мурлычет! Значит, ему́ хорошо! | Que legal! O Barsik ronrona! Então ele está feliz! | 77.8 | 3 | 0.9 | 1.0 | 3.09 (3.51) | Que legal o parci com Rona, então ele está feliz. |
 | 137 | Барсик | Очень хорошо! Спасибо, Рон! | Muito feliz! Obrigado, Ron! | 100.0 | 0 | 1.0 | 1.0 | 1.94 (2.12) | Muito feliz, obrigado, Ron. |
 | 138 | Филя | А теперь загадка! Мягкие лапки, а в лапках царапки. Кто это? | Agora uma adivinha! Patinhas macias, e nas patinhas, unhinhas. Quem é? | 90.9 | 1 | 1.0 | 1.0 | 3.93 (4.49) | Agora uma adivinha, patinhas macias e nas patinhas uninhas. Quem é? |
 | 139 | Рон | Я знаю! Это Топа! У него тоже мягкие лапки! | Já sei! É o Topa! Ele também tem patinhas macias! | 100.0 | 0 | 0.9 | 1.0 | 3.23 (3.58) | Já sei, é o Topa. Ele também tem patinhas macias. |
-| 141 | Топа | Я не царапаюсь, Рон! Правильный ответ — кошка! | Eu não arranho, Ron! É o gato! | 42.9 | 2 | 0.9 | 1.0 | 1.91 (3.44) | Eu não aguento, eu gato. |
+| 141 | Топа | Я не царапаюсь, Рон! Правильный ответ — кошка! | Eu não arranho, amigo! A resposta certa é o gato! | 100.0 | 0 | 0.8 | 1.0 | 3.57 (3.44) | Eu não arranho amigo, a resposta certa é o gato. |
 | 147 | Пик | А теперь моя загадка! Не моторчик, а урчит. Не храпит, а песню мурчит. Кто это? | Minha adivinha! Não é motor, mas faz rom-rom. Não ronca, mas canta uma canção. Quem é? | 82.4 | 2 | 0.884 | 1.0 | 4.82 (4.95) | Minha adivinha, não é motor mas faz honron, não honca mas canta uma canção. Quem é? |
 | 148 | Рон | Холодильник! Он тоже урчит! | A geladeira! Ela também faz rom-rom! | 57.1 | 1 | 1.0 | 1.0 | 2.17 (2.1) | A geladeira também faz honron. |
 | 155 | Барсик | Нет, Рон! Это котик мурлычет! | Não, Ron! É um gatinho ronronando! | 66.7 | 2 | 1.0 | 1.0 | 1.95 (2.17) | Não hom é um gatinho homonando. |
@@ -118,14 +118,14 @@
 | 163 | Рон | Не мурлычет! Холодильник гудит! У-у-у! | Não ronrona! A geladeira zumbe! Uuuu! | 50.0 | 2 | 0.9 | 1.0 | 2.46 (4.75) | Não honrona a geladeira zoombe! |
 | 164 | Барсик | Трактор в поле? | Um trator no campo? | 100.0 | 0 | 1.092 | 1.01 | 1.23 (1.0) | um trator no campo. |
 | 165 | Филя | Не мурлычет! Трактор тарахтит! Тр-р-р! | Não ronrona! O trator faz trrrr! | 66.7 | 2 | 0.92 | 1.05 | 2.7 (2.48) | Não roncona, o trator faz TRRRF. |
-| 166 | Барсик | Кошка бьёт хвостом и прижала ушки? | A gata bate o rabo, de orelhas baixas? | 62.5 | 3 | 0.955 | 1.02 | 2.4 (2.18) | A gata bate o rei aburrido às baixas. |
+| 166 | Барсик | Кошка бьёт хвостом и прижала ушки? | A gata bate o rabo e baixa as orelhas? | 77.8 | 3 | 0.92 | 1.08 | 2.4 (2.18) | A gata bate o rei a boi baixa às orelhas. |
 | 167 | Пик | Не мурлычет! Она сердится. Оставляем её в покое! | Não ronrona! Ela está brava. A gente deixa ela em paz! | 100.0 | 0 | 0.982 | 1.05 | 3.22 (2.99) | Não ronrona, ela está brava, a gente deixa ela em paz. |
 | 168 | Барсик | Котика гладят нежно по спинке? | Carinho de leve nas costas do gatinho? | 100.0 | 0 | 1.204 | 1.0 | 2.01 (1.85) | Carinho de leve nas costas do gatinho. |
-| 169 | Барсик | Мурлычет! | Sim, ele ronrona! | 66.7 | 2 | 1.284 | 1.08 | 1.07 (0.78) | Sim, ele é confortável. |
-| 170 | Филя | Мурлычет! | Sim, ele ronrona! | 33.3 | 5 | 1.45 | 1.0 | 0.88 (0.81) | Sim, é de Hong Kong, né? |
-| 171 | Топа | Мурлычет! | Sim, ele ronrona! | 0.0 | 1 | 1.45 | 1.0 | 0.83 (0.84) | computationa. |
-| 172 | Рон | Мурлычет! | Sim, ele ronrona! | 66.7 | 5 | 1.247 | 1.0 | 1.03 (0.74) | Sim, ele é de Hong Kong, né? |
-| 173 | Пик | Мурлычет! | Sim, ele ronrona! | 66.7 | 3 | 1.155 | 1.06 | 1.07 (0.69) | Sim, ele é como corona. |
+| 169 | Барсик | Мурлычет! | Sim, ronrona! | 50.0 | 2 | 0.92 | 1.03 | 1.06 (0.78) | Sim, Hong Kong! |
+| 170 | Филя | Мурлычет! | Sim, ronrona! | 50.0 | 1 | 1.362 | 1.0 | 0.85 (0.81) | Sim, concorda. |
+| 171 | Топа | Мурлычет! | Sim, ronrona! | 50.0 | 1 | 1.227 | 1.0 | 0.84 (0.84) | Sim, concorne. |
+| 172 | Рон | Мурлычет! | Sim, ronrona! | 50.0 | 1 | 1.427 | 1.0 | 0.76 (0.74) | Sim, concorda. |
+| 173 | Пик | Мурлычет! | Sim, ronrona! | 50.0 | 2 | 0.98 | 1.0 | 1.03 (0.69) | Sim, Hong Konger! |
 | 174 | Барсик | А если котика тянуть за хвост? | E se puxarem o rabo do gatinho? | 100.0 | 0 | 1.128 | 1.0 | 1.77 (1.82) | e se puxarem o rabo do gatinho. |
 | 175 | Топа | Не мурлычет! Ему́ больно! За хвост не тянем! | Não ronrona! Dói nele! Rabo não se puxa! | 75.0 | 2 | 0.92 | 1.0 | 2.62 (2.58) | Não honrona, doe nele, rabo não se puxa. |
 | 176 | Барсик | А Топа во сне? | E o Topa dormindo? | 75.0 | 1 | 1.089 | 1.1 | 1.23 (1.0) | E o sopa dormindo. |
@@ -138,11 +138,11 @@
 | 188 | Барсик | Кошки мурлычут и на вдохе, и на выдохе. Поэтому мур не кончается. И рот закрыт! | Os gatos ronronam puxando o ar e soltando. Por isso o rom-rom não acaba. E de boca fechada! | 89.5 | 1 | 1.0 | 1.0 | 5.25 (6.06) | Os gatos ronronam puxando o ar e soltando, por isso o ronron não acaba e de boca fechada. |
 | 189 | Топа | Кошки мурлычут, когда им хорошо и спокойно. | Os gatos ronronam quando estão bem e tranquilos. | 100.0 | 0 | 1.0 | 1.0 | 2.89 (3.21) | Os gatos ronronam quando estão bem e tranquilos. |
 | 190 | Филя | Мама-кошка мурлычет котятам. А котята мурлычут маме: Я тут, всё хорошо! | A mamãe gata ronrona para os filhotes. E eles, para a mamãe: Estou aqui, tudo bem! | 100.0 | 0 | 0.846 | 1.0 | 5.31 (5.89) | A mamãe gata ronrona para os filhotes e eles para a mamãe. Estou aqui, tudo bem. |
-| 191 | Пик | А иногда кошка мурлычет, чтобы успокоиться. | E às vezes a gata ronrona para se acalmar. | 66.7 | 6 | 1.055 | 1.0 | 2.6 (2.38) | e às vezes a gata com a honra para o seu coma. |
+| 191 | Пик | А иногда кошка мурлычет, чтобы успокоиться. | Às vezes, a gata ronrona para ficar calma. | 87.5 | 1 | 1.043 | 1.05 | 2.61 (2.38) | As vezes a gata ronrona pra ficar calma. |
 | 192 | Барсик | Ребята, кошку гладим нежно, по спинке. Не тискаем и за хвост не тянем. | Crianças, na gata, carinho de leve, nas costas. Sem apertar e sem puxar o rabo. | 100.0 | 0 | 1.0 | 1.0 | 4.69 (4.71) | crianças na gata, carinho de leve nas costas, sem apertar e sem puxar o rabo. |
 | 193 | Барсик | А если кошка бьёт хвостом или прижала ушки — оставляем её в покое. | E se a gata bate o rabo ou abaixa as orelhas, deixamos ela em paz. | 100.0 | 0 | 1.0 | 1.0 | 3.84 (4.05) | E se a gata bate o rabo ou abaixa as orelhas, deixamos ela em paz. |
 | 194 | Барсик | До завтра, ребята! Пусть ваши котики мурлычут! | Até amanhã, crianças! Que os seus gatinhos ronronem! | 87.5 | 1 | 1.0 | 1.0 | 2.97 (3.08) | Até amanhã, crianças, que os seus gatinhos honronem. |
-| 195 | Барсик | Мур-мур-мур… | Que bom… estou ronronando… | 75.0 | 1 | 1.337 | 1.07 | 1.18 (0.96) | que bom estou honrando. |
+| 195 | Барсик | Мур-мур-мур… | Hum… que gostoso… | 66.7 | 1 | 0.92 | 1.07 | 1.19 (0.96) | Luna que gostoso! |
 | 196 | Рон | Ой! Слышите? У меня в животе тоже урчит! Ур-р-р! | Ai! Ouviram? A minha barriga também está roncando! Rrrrr! | 77.8 | 2 | 0.828 | 1.0 | 4.13 (4.42) | Mas ouviram, a minha barriga também está roncando. Rrrrrr |
 | 198 | Топа | Рон, ты тоже мурлычешь? Животом? | Ron, você também ronrona? Com a barriga? | 71.4 | 1 | 1.0 | 1.0 | 2.44 (2.81) | com você também com a barriga. |
 | 199 | Рон | Нет! Я не котик! Я щенок! | Não! Não sou gatinho! Sou cachorrinho! | 100.0 | 0 | 0.9 | 1.0 | 2.14 (2.57) | Não, não sou gatinho, sou cachorrinho. |
