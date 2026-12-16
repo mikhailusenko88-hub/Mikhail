@@ -1,0 +1,299 @@
+URL: https://bimlib.pro/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Wed, 16 Dec 2026 05:51:01 GMT
+Content-Type: text/html;charset=utf-8
+Content-Length: 441328
+Connection: close
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://umami.bimlib.ru https://umami.dev2.bimlib.ru https://mc.yandex.ru https://smartcaptcha.yandexcloud.net https://*.smartcaptcha.yandexcloud.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://bimlib-upload.storage.yandexcloud.net https://storage.yandexcloud.net https://*.bimlib.ru https://*.bimlib.pro https://mc.yandex.ru https://*.yandex.net; font-src 'self' data:; connect-src 'self' https://*.bimlib.ru https://*.bimlib.pro https://sso.bimlib.pro https://sso.bimlib.ru https://umami.bimlib.ru https://mc.yandex.ru https://smartcaptcha.yandexcloud.net https://*.smartcaptcha.yandexcloud.net https://bimlib-upload.storage.yandexcloud.net https://storage.yandexcloud.net wss://*.bimlib.ru wss://*.bimlib.pro wss://mc.yandex.ru; media-src 'self' https://bimlib-upload.storage.yandexcloud.net https://storage.yandexcloud.net; frame-src 'self' https://sso.bimlib.pro https://sso.bimlib.ru https://smartcaptcha.yandexcloud.net https://*.smartcaptcha.yandexcloud.net https://www.youtube-nocookie.com https://www.youtube.com https://rutube.ru https://vk.com https://vkvideo.ru https://player.vimeo.com; object-src 'none'; base-uri 'self'; form-action 'self' https://sso.bimlib.pro https://sso.bimlib.ru; frame-ancestors 'none'; upgrade-insecure-requests
+last-modified: Wed, 16 Dec 2026 05:50:47 GMT
+etag: W/"Yyma6sg0Ay"
+cache-control: max-age=0
+set-cookie: i18n_redirected=ru; Path=/; Expires=Thu, 16 Dec 2027 05:50:46 GMT; Secure; SameSite=Lax
+x-powered-by: Nuxt
+X-Request-Id: 0b23a0da82af97a7
+Cache-Host: yccdn-m9-02
+Cache-Status: MISS
+Expires: Wed, 16 Dec 2026 05:51:01 GMT
+Accept-Ranges: bytes
+
+BIMLIB — Все BIM-модели в одном месте 
+ Проекты new BIM-модели Плагины Читальный зал Производителям 
+ 8 800 500-25-75 Войти 
+ Бесплатно: проекты под контролем, подбор оборудования и материалов прямо в САПР, изменения голосом, в кабинете и в плагине, ИИ-агенты: ChatGPT , DeepSeek , Алиса .
+ Новое ИИ-агенты ChatGPT Алиса DeepSeek Проекты Изменения Подбор в САПР 
+ Все BIM‑модели в одном месте
+ 51 043 BIM‑моделей в библиотеке
+ Регистрация Опубликовать модель 
+ Бренды
+ Посмотрите весь список производителей
+ Популярные продукты
+ Актуальное за последний месяц
+ 2026 
+ Novicam
+ Контроллеры СКУД Novicam
+ 2025 
+ ТЕПЛОВОДОХРАН
+ Насосы одноступенчатые вертикальные (ин-лайн) «Пульсар»
+ 2021 
+ Hiref
+ Кондиционер JREF DX модель JAUR 60
+ 2024 
+ ГОРОДСКИЕ ИННОВАЦИИ
+ Остановочный павильон Классика
+ 2026 
+ Хотпайп
+ Цилиндр минераловатный XOTPIPE SP-100 Alu
+ 2025 
+ Симфония тепла
+ Подвес Isoterm Ultima
+ 2025 
+ ТЕПЛОВОДОХРАН
+ Электросчетчики однофазные «Пульсар»
+ Партнёрские программы
+ Закладывайте продукцию брендов в проекты и получайте вознаграждение
+ Avimi
+ Партнёрская программа Авими для проектировщиков
+ Partner Play
+ Реализуйте проекты благоустройства с выгодой для себя!
+ НК КРОН
+ Партнёрская программа НК КРОН для проектировщиков, приглашаем к сотрудничеству
+ ВЭЛДМЕТ
+ Вознаграждение и поддержка для проектировщиков
+ WAER
+ Приглашаем проектировщиков ОВиК к сотрудничеству с WAER
+ PromLED
+ Проектные решения с гарантией выгоды!
+ OptimalVent
+ Приглашаем к сотрудничеству проектировщиков! 
+ ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ "ХОРТУМ" (hortum)
+ НПП "Хортум", завод полного цикла, приглашает проектировщиков к сотрудничеству и партнерству!
+ ЗАВОД ВРК
+ Приглашаем к сотрудничеству проектировщиков, инженеров и архитекторов!
+ НЕВСКИЙ
+ НЕВСКИЙ приглашает проектировщиков к сотрудничеству!
+ BAU
+ BAU приглашает проектировщиков к сотрудничеству!
+ Вертикаль
+ Партнерская программа для проектировщиков «Вентиляция без компромиссов»
+ Категории
+ Подберите продукцию по разделу проекта
+ Генеральный план и транспорт 
+ Архитектурные объекты 
+ Конструкции и несущие элементы 
+ Оборудование для систем электроснабжения 
+ Оборудование для систем водоснабжения и водоотведения 
+ Оборудование для систем отопления, вентиляции и кондиционирования 
+ Оборудование для систем связи, сигнализации и пожарной безопасности 
+ Оборудование для систем газоснабжения 
+ Технологическое оборудование 
+ Объекты организации строительства 
+ Вводы инженерных коммуникаций 
+ Отраслевой проектный спрос · выпуск 2026-12 ↑ Трубы бетонные +536% за год 
+ 342.7 млрд ₽ продукции классов в сметах за 12 месяцев 
+ 473 606 раз продукция заложена в проекты за 12 месяцев 
+ 287 классов с открытой статистикой 
+ Все категории → 
+ Новые продукты
+ Недавно добавленные
+ 2026 
+ Хотпайп
+ Короб XOTPIPE O-МЕ-ZN BOX-FR
+ 2025 
+ ТЕПЛОВОДОХРАН
+ Электросчетчики однофазные «Пульсар»
+ 2024 
+ ГОРОДСКИЕ ИННОВАЦИИ
+ Остановочный павильон Хайтек
+ 2026 
+ Novicam
+ Домофоны Novicam аналоговые
+ 2026 
+ ERA Group
+ Колено КРП разноугловое
+ 2025 
+ QTP
+ Покрытие QTP HS 2640-000 (6,0 мм; 8,0 мм; 10,0 мм)
+ 2024 
+ Vakio
+ Установка VAKIO CITY AIR 250
+ Новые статьи
+ Свежие материалы и новости из мира BIM
+ 22 ноября 2026 г.
+ Лебедь, рак и щука. Почему в проекте бесполезно ускоряться в одиночку
+ 15 декабря 2026 г.
+ Основная ошибка установки клиновой задвижки, которая в разы снижает ресурс срабатываний. 
+ 3 декабря 2026 г.
+ «Сделано в России»: статус «Надёжность» подтверждён для систем SLT AQUA и SLT AQUASEPT
+ 1 декабря 2026 г.
+ Полимерные трубопроводы для складских АУП: высокостеллажное хранение и мезонины
+ 8 800 500-25-75 info@bimlib.pro 
+ Наверх 
+ Главное BIM-модели Плагины Читальный зал Бренды Статистика спроса О компании 
+ Каталоги Семейства Autodesk Revit (BIM 2.0) Каталоги Autodesk Civil 3D Библиотечные элементы Archicad Каталоги Renga Каталоги IFC 
+ Подпишитесь на наш телеграм-канал
+ чтобы не пропускать новости из мира BIM
+ Подписаться 
+ Система управления сайтом
+и модуль библиотеки разработаны
+ООО БИМ при поддержке Фонда Сколково
+ Пользовательское соглашение Политика обработки персональных данных Согласие на обработку персональных данных Публичная оферта Правила применения рекомендательных технологий Политика использования cookies Настройки cookies 
+ © ООО «ИТМ»
+
+ССЫЛКИ:
+/
+/_nuxt/49fsrLIM.js
+/_nuxt/8Jqn1k8q.js
+/_nuxt/9v0QLsiX.js
+/_nuxt/AdBadge.tx6stWkx.css
+/_nuxt/AddToLibraryButton.DwFsWT7c.css
+/_nuxt/B6VqdOe3.js
+/_nuxt/BEx5_7Vb.js
+/_nuxt/BG_3yeun.js
+/_nuxt/BJ7XB1r6.js
+/_nuxt/BLsDoxMn.js
+/_nuxt/BOCrW9zx.js
+/_nuxt/Bb-GQJeJ.js
+/_nuxt/BqTfUioH.js
+/_nuxt/BwweJor5.js
+/_nuxt/C9xwPQJU.js
+/_nuxt/CINH9aBY.js
+/_nuxt/CJFrW_m8.js
+/_nuxt/COQx7zqH.js
+/_nuxt/CUtE87Lh.js
+/_nuxt/CnZq0SBd.js
+/_nuxt/Cp7EYdbW.js
+/_nuxt/CpwXssK3.js
+/_nuxt/CtaDialog.BmiwVdmq.css
+/_nuxt/Cu-EfB0e.js
+/_nuxt/CvQcW8cL.js
+/_nuxt/CyCYOWHa.js
+/_nuxt/CzBJor9q.js
+/_nuxt/DAFKdt6V.js
+/_nuxt/DD_U_HIl.js
+/_nuxt/DdbudLFz.js
+/_nuxt/DfnQtdA8.js
+/_nuxt/Dkt_IOfc.js
+/_nuxt/DmIqMyD7.js
+/_nuxt/DnjW9Oj8.js
+/_nuxt/DqDlShx5.js
+/_nuxt/J8PRHhk-.js
+/_nuxt/OAes1nSe.js
+/_nuxt/P__3xaVD.js
+/_nuxt/PartnershipsBlock.DjdPmnEF.css
+/_nuxt/XmLvfbtO.js
+/_nuxt/ZIb7ouj1.js
+/_nuxt/ava1.-XKSf6HD.png
+/_nuxt/ava10.BoJxQcZk.png
+/_nuxt/ava11.BdosUfbx.png
+/_nuxt/ava12.C1AUV0Dy.png
+/_nuxt/ava13.L_KYHy69.png
+/_nuxt/ava14.wrWiWyIt.png
+/_nuxt/ava15.UaaTX-HA.png
+/_nuxt/ava2.BcEI5hGn.png
+/_nuxt/ava3.DvseiJGi.png
+/_nuxt/ava4.20cYrY-b.png
+/_nuxt/ava5.DFTVXwIp.png
+/_nuxt/ava6.DNG-IvKk.png
+/_nuxt/ava7.D2o70AVK.png
+/_nuxt/ava8.hScqSPDt.png
+/_nuxt/ava9.BJXy7k4W.png
+/_nuxt/builds/meta/96b9d68e-353e-4efd-a8ff-02b2cd48c7e9.json
+/_nuxt/d_qSP-cW.js
+/_nuxt/default.CkuPVKES.css
+/_nuxt/entry.8vIYRbgd.css
+/_nuxt/index.CjwCB7qJ.css
+/_nuxt/k_faQCLC.js
+/_nuxt/oFWZzlEj.js
+/_nuxt/oOHCVWal.js
+/_nuxt/sYNOJrRN.js
+/_nuxt/telegram-footer.B6LnpDDk.svg
+/about
+/apple-touch-icon.png
+/archicad
+/articles
+/articles/lebed-rak-i-suka-pocemu-v-proekte-bespolezno-uskoratsa-v-odinocku-d2db00
+/articles/ocevidnoe-neocevidnoe-pri-vybore-polojenia-zadvijki-na-truboprovode-osnovnaa-osibka-ustanovki-klinovoi-zadvijki-kotoraa-v-razy-snijaet-resurs-srabatyvanii-ac9314
+/articles/polimernye-truboprovody-dla-skladskih-aup-vysokostellajnoe-hranenie-i-mezoniny-b0c9a9
+/articles/sdelano-v-rossii-status-nadejnost-podtverjden-dla-sistem-slt-aqua-i-slt-aquasept-5dfe10
+/civil3d
+/demand
+/favicon-16x16.png
+/favicon-32x32.png
+/favicon.ico
+/for-engineers
+/for-engineers/agents
+/for-engineers/alice
+/for-engineers/changes
+/for-engineers/chatgpt
+/for-engineers/deepseek
+/for-engineers/selection
+/for-manufacturers
+/for-manufacturers/partnership
+/ifc
+/legal/cookie_policy
+/legal/offer
+/legal/pd_processing
+/legal/privacy_policy
+/legal/recommendation
+/legal/user_agreement
+/manufacturer/avimi/423d9f09-62cf-45cc-9764-f079f2f143db
+/manufacturer/bau/6e5a2f26-7aeb-435a-9606-9b7dfcb11658
+/manufacturer/nevskiy/ce51f0f1-1c58-40ce-9a4f-fa6d8da7f75c
+/manufacturer/nk-kron/92cd3630-2b0f-4a7b-a5a1-aaaefb47fab2
+/manufacturer/obshchestvo-s-ogranichennoy-otvetstvennostyu-nauchno-proizvodstvennoe-predpriyat/9e5016c6-0618-4e8e-baca-9c5e902c3051
+/manufacturer/optimalvent/7cda4a70-a451-459f-a19a-65d41dfe0984
+/manufacturer/partner-play/55c7d060-1011-4356-8a3f-3dc06c652fc2
+/manufacturer/promled/470b0ca6-fbe9-4ee2-a5fd-b97c93bec0bb
+/manufacturer/veldmet/c92107ff-cade-407e-8159-57ec469fc082
+/manufacturer/vertikal/f3c03215-4735-4d64-92f5-b745bae71002
+/manufacturer/waer/61925a39-19bb-43b8-969f-832f577e2f94
+/manufacturer/zavod-vrk/bd7379e7-770c-4c52-b4a0-e9312840c8af
+/manufacturers
+/model/cilindr-mineralovatnyy-xotpipe-sp-100-alu/37140
+/model/domofony-novicam-analogovye/1000000000000530
+/model/elektroschetchiki-odnofaznye-pulsar/43599
+/model/koleno-krp-raznouglovoe/1000000000001330
+/model/konditsioner-jref-dx-model-jaur-60/34978
+/model/kontrollery-skud-novicam/1000000000000533
+/model/korob-xotpipe-o-me-zn-box-fr/59392
+/model/nasosy-odnostupenchatye-vertikalnye-in-layn-pulsar/53016
+/model/ostanovochnyy-pavilon-khaytek/48044
+/model/ostanovochnyy-pavilon-klassika/44516
+/model/podves-isoterm-ultima/39641
+/model/pokrytie-qtp-hs-2640-000-60-mm-80-mm-100-mm/58630
+/model/ustanovka-vakio-city-air-250/43096
+/models
+/models?category=c0001
+/models?category=c0002
+/models?category=c0003
+/models?category=c0004
+/models?category=c0005
+/models?category=c0006
+/models?category=c0007
+/models?category=c0008
+/models?category=c0009
+/models?category=c0010
+/models?category=c0011
+/models?sort=popular
+/models?sort=recent
+/plugins
+/renga
+/revit
+http://natamac.ru/?from=bimlib.pro
+https://bimlib-upload.storage.yandexcloud.net
+https://bimlib.pro/
+https://dzen.ru/bimlib
+https://fonts.googleapis.com
+https://navigator.sk.ru/orn/1123273?from=bimlib.pro
+https://phystechpark.ru/?from=bimlib.pro
+https://t.me/bimlib_pro
+https://vk.com/bimlib
+mailto:info@bimlib.pro
+tel:+78005002575

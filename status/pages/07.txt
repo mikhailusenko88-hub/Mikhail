@@ -1,0 +1,227 @@
+URL: https://remplanner.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Wed, 16 Dec 2026 05:50:52 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Reporting-Endpoints: csp-endpoint="https://remplanner.ru/csp-report/"
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://mc.yandex.ru https://mc.yandex.md https://mc.yandex.com https://mc.yandex.by https://mc.yandex.kz https://mc.yandex.uz https://api-maps.yandex.ru https://yastatic.net https://*.maps.yandex.net https://*.yandex.net https://mc.webvisor.org https://mc.yandex.com.tr https://yms1p1qgmp.ru https://ymbxmp1r3m.ru https://log.api-maps.yandex.ru https://www.googletagmanager.com https://google-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://www.google.ru https://www.google.co.uk https://www.google.com.au https://www.google.lv https://gtmpx.net https://stats.g.doubleclick.net https://ad.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net; style-src 'self' 'unsafe-inline'; img-src * data: blob: filesystem:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: wss://remplanner.ru https://cdn.jsdelivr.net https://mc.yandex.ru https://mc.yandex.md https://mc.yandex.com https://mc.yandex.by https://mc.yandex.kz https://mc.yandex.uz https://api-maps.yandex.ru https://yastatic.net https://*.maps.yandex.net https://*.yandex.net https://mc.webvisor.org https://mc.yandex.com.tr https://yms1p1qgmp.ru https://ymbxmp1r3m.ru https://log.api-maps.yandex.ru https://www.googletagmanager.com https://google-analytics.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://www.google.ru https://www.google.co.uk https://www.google.com.au https://www.google.lv https://gtmpx.net https://stats.g.doubleclick.net https://ad.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net; worker-src 'self' blob:; media-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://mc.yandex.ru https://mc.yandex.md https://mc.yandex.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://yandex.ru https://www.google.ru; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests; report-to csp-endpoint; report-uri /csp-report/;
+Set-Cookie: visitor_id=e80fcd3a25f5d900bab35a3084d1e210; expires=Sat, 11-Dec-2027 05:50:52 GMT; Max-Age=31104000; path=/; httponly
+
+Remplanner — программа для дизайна интерьеров и планирования ремонта. Профессиональные чертежи и 3D-визуализация своими руками 
+ Вход в личный кабинет 
+ Регистрация 
+ Москва, Варсонофьевский пер. 4 
+ Меню 
+ 8 (495) 798 66 31 
+ -->
+ Планировщик 
+ Профессиональный дизайн-проект 1875/м 2 под ключ до 10 января 
+ Ремонт квартир 
+ Контакты 
+ Remplanner – программа для 
+ проектирования чертежей и 3D-визуализации интерьеров
+ Уникальный сервис для планирования ремонта, дизайна интерьера и проектирования любых помещений
+ от квартир и домов до магазинов и саун.
+ Создать проект в программе 
+ Бесплатная версия доступна для онлайн использования .
+ Максимально просто и быстро 
+ Программа элементарна в освоении, разберется даже ребенок. Работает онлайн, проекты доступны всегда и везде.
+ Исчерпывающий комплект чертежей 
+ 24 листа рабочих чертежей от обмерного плана и расстановки мебели до раскладки плитки и инженерных сетей.
+ Интерактивный 3D-конструктор 
+ Визуализация ваших чертежей в разных режимах с выбором из тысяч материалов и моделей мебели, освещения и прочего.
+ Автоматические развертки стен 
+ Готовые боковые проекции всех стен ваших комнат с прорисованной мебелью и электрикой буквально в один клик.
+ Автоматические расчеты 
+ Расчет всех возможных объемов и метражей по нарисованным чертежам. Смета по работам и строительным материалам.
+ Смотреть видеообзор 
+ Полноценный комплект рабочих чертежей для проведения капитального ремонта
+ Планировка
+ Расстановка мебели
+ Электрика
+ Освещение
+ Отделка
+ Развертки стен
+ ... и еще 18 листов!
+ Выстраивайте модель помещений со всеми стенами и проемами. Отмечайте демонтируемые конструкции
+ и вновь возводимые перегородки из различных материалов.
+ Детализация чертежей не оставит ни единого вопроса у бригады ваших строителей.
+ Отмечайте комментариями ключевые решения и элементы, добавляйте дополнительные размеры и иллюстрации 
+ для сложных узлов и зон, улучшая читабельность чертежей.
+ Расставляйте мебель, оборудование и сантехнику, выбирая из тысяч предметов в нашем каталоге,
+ а при необходимости создавайте свои нестандартные объекты при помощи свободного рисования. 
+ Создавайте варианты планировок для сравнения буквально в пару кликов без необходимости
+ все рисовать заново. Ни одна другая программа не позволит вам создавать планировочные решения с такой скоростью!
+ Remplanner - веб-сервис, все проекты доступны онлайн с любого устроства. Более того, мы предусмотрели режимы гостевого доступа
+ и режим совместной работы. Каждый дизайнер знает, насколько ценна такая презентация проекта с 
+ возможностью заказчику что-то добавить или изменить.
+ Планируйте расположение всех розеток, выключателей, выводов проводов для освещения и оборудования, зоны
+ теплых полов с терморегуляторами и многое другое. 
+ Все элементы снабжены правильными монтажными размерами и высотами в соответствии со стандартами проектирования.
+ Программа позволяет полноценно проектировать схему электропроводки с автоматическим подсчетом количества каждого кабеля.
+ Проектируйте освещение в комнатах используя весь арсенал инструментов – от простых люстр и точечных светильников
+ до различных трековых систем и линейного освещения. 
+ Подробная карта монтажных размеров поможет точно воспроизвести ваши чертежи в реальном ремонте.
+ Составляйте наглядные схемы включения и выключения света от выключателей, создавая разоннобразные сценарии работы
+ освещения и понятные вашим электрикам монтажные инструкции.
+ Листы отделки потолков, стен и полов позволят вам создать детальные инструкции для ваших рабочих по
+ чистовой отделке комнат, включая сложные конструкции из многоуровневых потолков, закарнизных ниш, закладных, 
+ комбинированной отделки стен и многого другого.
+ Составляйте подробную карту напольных покрытий из целого набора настроек раскладки, включая направление, подрезку, толщину швов, размеры и
+ выбор типа укладки от обычной плитки до паркета английской и французской елочкой.
+ Развертки стен в программе формируются автоматически буквально в один клик – все интерьерные элементы, которые 
+ вы нарисовали на других планах, будут визуализированы здесь с ювелирной точностью и разделены по комнатам.
+ Инструменты, доступные на развертках, позволят вам довести до совершенства ваши решения. Среди них – ниши в стенах,
+ раскладка настенной плитки, управление розетками и многое другое.
+ Открыть демо-проект 
+ -->
+ Показать пример .pdf альбома 
+ Режим 3D-визуализации в
+ формате интерактивного конструктора с уникальным набором возможностей
+ Планировщик Remplanner позволит вам сделать своими руками полноценный дизайн-проект 
+ интерьера любого помещения. Набор инструментов для визуализации, декорирования и создания цвето-стилевых решений
+ не имеет аналогов на рынке дизайна интерьеров.
+ Создать новый проект бесплатно 
+ В нашем каталоге прямо сейчас:
+ 3968 
+ Предметов мебели, освещения и оборудования
+ 5809 
+ Материалов для
+ подбора стиля
+ интерьера
+ 695 
+ Элементов для декорирования
+ комнат
+ Встроенный ИИ-рендеринг для создания фотореалистичных визуализаций
+ Качественная настраиваемая визуализация, которую сложно отличить от фотографий .
+ Рендеры создаются в несколько кликов за 30-40 секунд прямо в интерфейсе программы.
+ Возможность редактировать рендеры при помощи промпта и скачивать в 4К-разрешении .
+ Все примеры ниже – это рендеры, созданные пользователями в нашей программе:
+ Получайте подробные автоматические расчеты по вашим чертежам
+ Создавая проект в программе Remplanner, вы получаете целый набор автоматических расчетов, позволяющих
+ легко планировать закупки материалов и оценивать объем предстоящих работ.
+ Все базовые расчеты: площади стен, полов, потолков, периметры стен и проемов, площадь остекления, электроточки, светильники
+ Метраж всех электрических кабелей, магистралей, треков и линий освещения, плинтусов, ниш, молдингов и многого другого
+ Расчет площадей напольных покрытий, всех видов отделки стен, откосов и подоконников, теплых полов, изоляции, штукатурки
+ Автоматическая смета по ремонтно-отделочным работам. Детальнейший расчет по 289 позициям с ценами!
+ Скачать примеры итоговых расчетов: 
+ Расчет объемов и метражей 
+ Смета по ремонтно-отделочным работам 
+ Смета на строительные материалы 
+ Почему Remplanner – это 
+ безальтернативно лучший сервис для проектирования интерьеров?
+ Программа имеет полный набор инструментов для создания рабочей документации на уровне профессиональных CAD-систем
+ в сочетании с невероятной простотой освоения .
+ Remplanner обладает высочайшим уровнем автоматизации для экономии вашего времени. Визуализация, развертки, смета и
+ многое другое – буквально в один клик .
+ Remplanner – полностью облачная платформа . Все ваши проекты в любой момент доступны для просмотра и редактирования
+ с любого устройства.
+ Широчайший инструментарий для работы в команде, режимы взаимодействия между исполнителями и заказчиками, 
+ профессиональная презентация проектов .
+ У нас без преувеличения топовая техподдержка на рынке . Инструкции, видеоуроки, чаты с сотрудниками, помощь в мессенджерах
+ и по телефону.
+ Мы являемся сертифицированной IT компанией России с одобренным специалистами продуктом.
+ Запись №25583 в реестре Минцифры 
+ Открыть программу и начать новый проект 
+ Универсальный инструмент для проектирования своими руками. Для каких задач подходит наша программа?
+ Будучи заточенным под интерьеры, Remplanner позволяет сделать проект любого помещения от ванной комнаты до частного дома . 
+ Наш сервис идеально подойдет для планирования жилья, он позволяет создавать рабочие чертежи для квартир и апартаментов.
+ Пожалуй, это лучшее решение для быстрой расстановки мебели и создания планировок всех возможных интерьеров.
+ Наборы мебели для коммерческих помещений позволят вам нарисовать проект офиса , магазина или план ПВЗ.
+ В программе есть набор оборудования для проектирования медицинских клиник и стоматологии , салонов красоты .
+ Большой выбор мебели и материалов для бань и саун позволяет делать полноценные дизайн-проекты для них.
+ Remplanner позволяет спланировать интерьеры зон общественного питания от ресторанов и кафе до уличных кофеен и столовых.
+ Широкий выбор спортивного инвентаря доступен для тех, кто строит план фитнес-клубов и тренажерных залов .
+ Remplanner идеально подходит для хоумстейджинга и как стартовый сервис как для начинающих дизайнеров интерьеров.
+ У нас можно спланировать не только большие объекты, но и отдельные комнаты. Например, сделать дизайн кухни или детской комнаты .
+ Широкий набор инструментов позволяет проектировать в программе электрику и схемы электрощитов .
+ Инженерные разделы помогут вам спроектировать системы отопления, водоснабжения и видеонаблюдения .
+ Записки дизайнера 
+ Мы в YouTube: 
+ Мы в соцсетях:
+ © 2026 Дизайн-студия Ремпланнер. 
+ Политика конфиденциальности 
+ Оферта 
+ Онлайн оплата --> 
+ Remplanner является зарегистрированным товарным знаком .
+
+ССЫЛКИ:
+/
+/blog/
+/client/
+/client/register/
+/cloudpayments/
+/contacts/
+/dizayn_proekt_kvartiry/primery_chertegey/
+/favicon.ico
+/files/css/homepage.css?1797320441
+/files/examples/home/remplanner_materials.xls
+/files/examples/home/remplanner_smeta.xls
+/files/examples/home/remplanner_weights.xls
+/files/examples/planner_example.pdf
+/files/min/?f=reset.css,classes.css,animation.css,layout.css,structure.css,structure_custom.css,structure_studio.css,mobile.css,jquery.fancybox.css,v2/planner_chat.css&amp;b=files/css&amp;v=1797320441
+/images/planner/layout/homepage_renders/1.jpg
+/images/planner/layout/homepage_renders/10.jpg
+/images/planner/layout/homepage_renders/11.jpg
+/images/planner/layout/homepage_renders/12.jpg
+/images/planner/layout/homepage_renders/13.jpg
+/images/planner/layout/homepage_renders/14.jpg
+/images/planner/layout/homepage_renders/15.jpg
+/images/planner/layout/homepage_renders/16.jpg
+/images/planner/layout/homepage_renders/2.jpg
+/images/planner/layout/homepage_renders/3.jpg
+/images/planner/layout/homepage_renders/4.jpg
+/images/planner/layout/homepage_renders/5.jpg
+/images/planner/layout/homepage_renders/6.jpg
+/images/planner/layout/homepage_renders/7.jpg
+/images/planner/layout/homepage_renders/8.jpg
+/images/planner/layout/homepage_renders/9.jpg
+/payments_kz/
+/planner/
+/programma-dlya-dizajna-interera-doma/
+/programma-dlya-dizajna-interera-kvartiry/
+/programma-dlya-dizajna-interera-ofisa/
+/programma-dlya-dizajna-salona-krasoty/
+/programma-dlya-houmstejdzhinga/
+/programma-dlya-nachinayushchih-dizajnerov-interera/
+/programma-dlya-proektirovaniya-elektriki/
+/programma-dlya-proektirovaniya-elektroshchitka/
+/programma-dlya-proektirovaniya-kliniki-stomatologii/
+/programma-dlya-proektirovaniya-videonablyudeniya/
+/programma-dlya-proektirovaniya-vodosnabzheniya-i-otopleniya/
+/programma-dlya-rasstanovki-mebeli/
+/remont_kvartir_pod_klyuch/
+/terms_kz/
+/trademark/
+https://dzen.ru/remplanner
+https://remplanner.com/
+https://remplanner.com/cs/
+https://remplanner.com/de/
+https://remplanner.com/es/
+https://remplanner.com/fr/
+https://remplanner.com/hu/
+https://remplanner.com/id/
+https://remplanner.com/it/
+https://remplanner.com/nl/
+https://remplanner.com/pl/
+https://remplanner.com/pt/
+https://remplanner.com/ro/
+https://remplanner.com/sv/
+https://remplanner.com/tr/
+https://remplanner.com/ua/
+https://remplanner.ru/
+https://t.me/remplanner
+https://t.me/remplanner_blog
+https://vk.com/remplanner
+https://wa.me/79164289346
+https://www.instagram.com/remplanner/
+https://www.youtube.com/c/RemPlanner/videos
+tel:+74957986631
