@@ -1008,9 +1008,9 @@ elif N in ('72', '72b'):   # «движение»: комната днём, То
              dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .80)), bottom=float(os.environ.get('V6_RB', .86)), h=float(os.environ.get('V6_RH', .70)), dx=.04, dy=.04, minh=.90, rot=-20, ff=.5)]
     order = ['OBJ', 'Рон', 'Топа']; rim = (255, 240, 200); rk = .5
     SPX = (.52, .16)
-elif N in ('73', '73b'):   # «находка» (Рождество 25.12): вечерняя комната в тёплом свете, слева наряженная ёлка, в центре огромный подарок в сиянии, Рон крупно справа удивлён (красный колпак), Филя маленький слева радуется
+elif N in ('73', '73b', '73c'):   # «находка» (Рождество 25.12): вечерняя комната в тёплом свете, слева наряженная ёлка, в центре огромный подарок в сиянии, Рон крупно справа удивлён (красный колпак), Филя маленький слева радуется
     # на языках: python3 yazyki.py 73 73b
-    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 73', os.environ.get('V6_LINES', 'КТО ПРИНОСИТ ПОДАРКИ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 73', os.environ.get('V6_LINES', 'С РОЖДЕСТВОМ!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner(); snow = True
     cv = yarko.bright_scene(el, 'room_evening', zoom=(0.50, 0.36, 1.24), sky=False, sun=None, blur=3.0)
     L = A.layer(); d = ImageDraw.Draw(L)   # сине-сиреневый вечер сверху и справа — ёлка, подарок и колпак на нём горят
