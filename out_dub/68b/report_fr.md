@@ -1,10 +1,10 @@
 # Дубляж 68b → fr
 
-Реплик 146, озвучено 146, понято в среднем 88.9%; плохо понятых 34: [13, 17, 26, 36, 38, 40, 62, 65, 82, 85, 87, 98, 99, 100, 102, 114, 115, 127, 129, 131, 133, 134, 135, 136, 146, 147, 163, 180, 190, 192, 194, 196, 206, 224]; ускорено больше ×1,15: [80]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 294.8 мин.
+Реплик 146, озвучено 146, понято в среднем 90.8%; плохо понятых 29: [17, 26, 36, 38, 40, 65, 82, 85, 87, 98, 100, 102, 114, 115, 127, 129, 131, 133, 136, 146, 147, 163, 180, 190, 192, 194, 196, 206, 224]; ускорено больше ×1,15: [80]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 294.8 мин.
 
 Дублей на реплику: 2; естественность выбранных (UTMOS): 2.96. Подъём вопросов +3.0 пт: [8, 13, 79, 119, 145, 148, 160, 185, 187, 189, 191, 193, 195, 204, 206].
 
-Темп: по-русски 4.6 слог/с, здесь 5.2 слог/с; реплика длиннее русской в 0.98 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [62, 105, 133, 134, 135, 136, 194].
+Темп: по-русски 4.6 слог/с, здесь 5.2 слог/с; реплика длиннее русской в 0.98 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [105, 133, 134, 136, 194].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 10 | Филя | А может, это снег растаял? Рон нюхал сугроб! | Ou alors, c'est la neige qui a fondu ? Ron a reniflé la neige ! | 92.9 | 1 | 1.0 | 1.0 | 3.31 (3.57) | Ou alors c'est la neige qui a fondu, Ron a renifié la neige. |
 | 11 | Топа | А может, мокрый нос лучше нюхает? У меня нос тоже влажный! | Ou alors, un nez mouillé renifle mieux ? Mon nez aussi est humide ! | 100.0 | 0 | 0.828 | 1.0 | 3.93 (4.54) | Ou alors, un nez mouillé renifle mieux, mon nez aussi est humide. |
 | 12 | Пик | Три догадки! Проверим каждую. Сначала догадка Рона. | Trois idées ! On teste chacune. D'abord, l'idée de Ron. | 100.0 | 1 | 1.033 | 1.0 | 2.91 (3.01) | Trois idées où on teste chacune. D'abord, l'idée de Ron. |
-| 13 | Пик | Рон, ты сегодня пил водичку? | Ron, tu as bu de l'eau aujourd'hui ? | 55.6 | 5 | 0.88 | 1.0 | 1.83 (1.67) | Alors on tient à but de l'eau aujourd'hui. |
+| 13 | Пик | Рон, ты сегодня пил водичку? | Tu as bu de l'eau aujourd'hui, Ron ? | 88.9 | 1 | 0.88 | 1.0 | 1.7 (1.67) | Tu as bu de l'eau aujourd'hui, Hong. |
 | 14 | Рон | Нет! Я с самого утра бегаю. Некогда! | Non ! Je cours depuis ce matin. Pas le temps ! | 100.0 | 0 | 0.9 | 1.0 | 2.29 (3.39) | Non, je cours depuis ce matin, pas le temps. |
 | 15 | Пик | Тогда вытри нос лапкой. Насухо! | Alors, essuie ton nez avec ta patte. Bien sec ! | 88.9 | 1 | 1.126 | 1.0 | 2.28 (2.09) | Alors, essuie ton nez avec ta pâte bien sec. |
 | 16 | Рон | Вытер! Сухой-пресухой! | Essuyé ! Tout sec, tout sec ! | 80.0 | 1 | 0.9 | 1.0 | 1.73 (1.97) | Essuyez tout sec, tout sec. |
@@ -44,7 +44,7 @@
 | 58 | Пик | Играем в угадайку! Рон, закрой глазки. Угадывай только носом. | On joue aux devinettes ! Ron, ferme les yeux. Devine seulement avec ton nez. | 92.3 | 1 | 1.093 | 1.0 | 3.6 (3.67) | On joue aux devinettes, on ferme les yeux, devine seulement avec ton nez. |
 | 59 | Рон | Закрыл! Ничегошеньки не вижу! | Fermés ! Je ne vois rien du tout ! | 85.7 | 1 | 0.9 | 1.0 | 2.09 (2.3) | Fermé, je ne vois rien du tout. |
 | 61 | Рон | Нюх-нюх… Сладко пахнет! Это мёд! И мишка рядом. Это Топа! | Renifle, renifle… Ça sent le sucré ! C'est du miel ! Et un ourson tout près. Topa est là ! | 100.0 | 0 | 1.0 | 1.0 | 4.86 (5.49) | Renifle, renifle, ça sent le sucré, c'est du miel et un ourson tout près, Topa est là. |
-| 62 | Топа | Угадал! | Bien deviné ! | 50.0 | 1 | 1.326 | 1.0 | 0.72 (0.73) | Bien devinez. |
+| 62 | Топа | Угадал! | Bien vu ! | 100.0 | 0 | 1.125 | 1.0 | 0.73 (0.73) | Bien vu. |
 | 64 | Рон | Нюх-нюх… Пахнет огородом. Морковка! Это Филя! | Renifle, renifle… Ça sent le potager. Une carotte ! Filya est là ! | 90.9 | 1 | 0.92 | 1.0 | 4.01 (4.42) | Renifle, renifle, ça sent le potager. Une carotte, Philia, est là. |
 | 65 | Филя | С закрытыми глазками угадал! | Deviné les yeux fermés ! | 75.0 | 1 | 0.9 | 1.0 | 1.44 (2.25) | Devinez les yeux fermés. |
 | 67 | Рон | А это… Сыр! Пик, я тебя по сыру всегда найду! | Et ça… Du fromage ! Pik, je te trouverai toujours grâce au fromage ! | 91.7 | 1 | 0.92 | 1.03 | 4.02 (3.8) | Et ça du fromage, pique, je te trouverai toujours grâce au fromage. |
@@ -68,7 +68,7 @@
 | 96 | Пик | Ребята, попробуйте и вы! Одна ладошка мокрая, другая сухая. И потрогайте крошки. | Les enfants, essayez aussi ! Une main mouillée, l'autre sèche. Et touchez des miettes. | 100.0 | 1 | 0.8 | 1.0 | 5.11 (4.92) | Les enfants, essayez aussi une main mouillée et l'autre sèche et touchez des miettes. |
 | 97 | Филя | А почему нос у Рона ещё и холодный? | Et pourquoi le nez de Ron est aussi froid ? | 100.0 | 0 | 1.0 | 1.0 | 2.46 (2.44) | Et pourquoi le nez de Ron est aussi froid ? |
 | 98 | Пик | А вот ещё опыт. Филя, подуй на мокрую лапку. | Encore une expérience. Filya, souffle sur ta patte mouillée. | 77.8 | 2 | 1.025 | 1.02 | 3.06 (2.83) | Encore une expérience, Filia, souffle sur ta pâte mouillée. |
-| 99 | Филя | Ф-ф-ф… Ой! Холодно! Брр! | Fouuu… Oh ! C'est froid ! Brrr ! | 50.0 | 5 | 0.828 | 1.0 | 2.37 (2.88) | Le fou du ton c'est froide BRRR |
+| 99 | Филя | Ф-ф-ф… Ой! Холодно! Брр! | Je souffle… Oh ! C'est froid ! | 83.3 | 1 | 0.9 | 1.0 | 2.24 (2.88) | Je souffle honte, c'est froid. |
 | 100 | Пик | Ребята, намочите пальчик водичкой. И подуйте на него. | Les enfants, mouillez un doigt avec de l'eau. Et soufflez dessus. | 83.3 | 2 | 0.88 | 1.0 | 3.22 (3.22) | Les enfants mouillaient un doigt avec de l'eau et soufflaient dessus. |
 | 101 | Пик | Чувствуете? Мокрый пальчик холодит. А сухой — нет. | Vous sentez ? Le doigt mouillé devient froid. Le doigt sec, non. | 100.0 | 0 | 0.88 | 1.0 | 3.42 (3.23) | Vous sentez, le doigt mouillé devient froid, le doigt sec non. |
 | 102 | Барсик | Мокрый нос тоже холодный. Ветерок подул — и нос остыл. | Un nez mouillé, c'est froid aussi. Un petit vent souffle, et le nez refroidit. | 80.0 | 2 | 1.0 | 1.0 | 3.73 (3.7) | Un nez mouillé s'effroit aussi, un petit vent souffle et le nez refroidit. |
@@ -87,13 +87,13 @@
 | 121 | Топа | Я так и знал! Я мёд за версту чую! | Je le savais ! Je sens le miel de très loin ! | 100.0 | 0 | 1.0 | 1.0 | 2.28 (2.35) | Je le savais, je sens le miel de très loin. |
 | 127 | Рон | Пойдёмте во двор! Я покажу, как мой нос всё находит! | Allons dans la cour ! Je vais vous montrer comment mon nez trouve tout ! | 84.6 | 3 | 1.0 | 1.0 | 3.15 (3.45) | Allons dans la cour, je vais vous montrer comment m'on y trouve tout. |
 | 128 | Пик | Филя, спрячь косточку. А Рон найдёт её носом. | Filya, cache l'os. Et Ron va le trouver avec son nez. | 91.7 | 1 | 0.88 | 1.0 | 3.27 (2.85) | Filia cache l'os et Ron va le trouver avec son nez. |
-| 129 | Филя | Готово! Рон, ищи! | C'est prêt ! Ron, cherche ! | 60.0 | 3 | 1.0 | 1.0 | 1.61 (1.61) | C'est près où on cherche. |
+| 129 | Филя | Готово! Рон, ищи! | Voilà ! Cherche, Ron ! | 33.3 | 3 | 0.9 | 1.0 | 1.26 (1.61) | Et voilà, tu cherchons. |
 | 131 | Рон | Нюх-нюх… Тут Топа прошёл. Тут Барсик. А тут… Филя с косточкой! | Renifle, renifle… Topa est passé ici. Là, Barsik. Et là… Filya avec l'os ! | 85.7 | 2 | 0.828 | 1.0 | 5.66 (5.98) | Renifle, renifle, topa est passé ici, la barsique et la filia avec l'os. |
 | 132 | Рон | Нашёл! Вот она, косточка! | Trouvé ! Le voilà, l'os ! | 80.0 | 1 | 0.9 | 1.0 | 1.52 (2.29) | Trouvez le voilà l'os. |
-| 133 | Пик | Ура! | Hourra, hourra ! | 0.0 | 4 | 1.45 | 1.0 | 0.85 (0.4) | Sous-titrage ST' 501 |
-| 134 | Рон | Ура! | Hourra, hourra ! | 0.0 | 6 | 1.45 | 1.0 | 0.6 (0.47) | Qu'est-ce que c'est ? |
-| 135 | Филя | Ура! | Hourra, hourra ! | 0.0 | 2 | 1.45 | 1.0 | 0.91 (0.47) | Quai ouai ? |
-| 136 | Барсик | Ура! | Hourra, hourra ! | 0.0 | 3 | 1.45 | 1.0 | 0.54 (0.47) | Quoi au revoir. |
+| 133 | Пик | Ура! | Bravo ! | 0.0 | 1 | 1.45 | 1.0 | 0.51 (0.4) | Passo ! |
+| 134 | Рон | Ура! | Bravo ! | 100.0 | 0 | 1.45 | 1.0 | 0.71 (0.47) | Bravo ! |
+| 135 | Филя | Ура! | Bravo ! | 100.0 | 1 | 1.0 | 1.0 | 0.72 (0.47) | Et bravo ! |
+| 136 | Барсик | Ура! | Bravo ! | 0.0 | 1 | 1.28 | 1.0 | 0.57 (0.47) | Bonjour. |
 | 143 | Рон | Бух! Нос всё нашёл. А ямку под лапами не заметил! | Boum ! Mon nez a tout trouvé. Mais il n'a pas vu le trou sous mes pattes ! | 100.0 | 0 | 1.0 | 1.0 | 3.54 (3.94) | Boum, mon nez a tout trouvé, mais il n'a pas vu le trou sous mes pattes. |
 | 144 | Барсик | Не носись так, Рон! Смотри под лапы. | Ron, ne fonce pas ! Regarde où tu marches. | 87.5 | 1 | 0.9 | 1.0 | 2.29 (2.6) | Oron ne fonce pas, regarde où tu marches. |
 | 145 | Филя | А у соседей тоже есть собачка. Пушистая-пушистая! Можно её погладить? | Les voisins ont aussi un petit chien. Tout doux, tout doux ! Je peux le caresser ? | 100.0 | 0 | 0.9 | 1.0 | 4.37 (4.89) | Les voisins ont aussi un petit chien, tout doux, tout doux, je peux le caresser. |
@@ -122,7 +122,7 @@
 | 187 | Барсик | Нос у щенка, который только проснулся? | Le nez d'un chiot qui vient de se réveiller ? | 100.0 | 0 | 1.0 | 1.0 | 2.15 (2.3) | Le nez d'un chiot qui vient de se réveiller. |
 | 188 | Топа | Бывает сухой! Во сне щенок нос не облизывает. Это нормально. | Il peut être sec ! En dormant, le chiot ne se lèche pas le nez. C'est normal. | 100.0 | 0 | 1.0 | 1.0 | 3.92 (4.24) | Il peut être sec en dormant, le chiot ne se lèche pas le nez, c'est normal. |
 | 189 | Барсик | Лапка, которую намочили в миске? | Une patte qu'on a mouillée dans la gamelle ? | 88.9 | 1 | 1.0 | 1.0 | 1.89 (2.03) | Une pâte qu'on a mouillée dans la gamelle. |
-| 190 | Рон | Мокрая! К ней крошки прилипают! | Mouillée ! Les miettes collent dessus ! | 60.0 | 2 | 0.9 | 1.0 | 1.66 (2.37) | Mouillez les miettes colles dessus. |
+| 190 | Рон | Мокрая! К ней крошки прилипают! | Elle est mouillée ! Les miettes y collent ! | 42.9 | 4 | 0.9 | 1.0 | 1.65 (2.37) | Elle est mouillée au milieu du col. |
 | 191 | Барсик | Варежка на тёплой батарее? | Une moufle sur le radiateur chaud ? | 100.0 | 0 | 1.0 | 1.0 | 1.72 (1.78) | Une moufle sur le radiateur chaud. |
 | 192 | Пик | Сухая! Батарея горячая, и варежка быстро высохла. | Sec ! Le radiateur est chaud, et la moufle a vite séché. | 90.9 | 3 | 0.88 | 1.0 | 3.19 (2.99) | C'est que le radiateur est chaud et la moufle a vite séché. |
 | 193 | Барсик | Язычок у Рона, когда жарко? | La langue de Ron quand il fait chaud ? | 100.0 | 0 | 1.0 | 1.0 | 1.77 (1.87) | La langue de Ron quand il fait chaud. |
