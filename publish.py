@@ -280,7 +280,7 @@ def main():
     if mode == "renum":                                        # 16.12.2026: перенумеровать по youtube/renum.json [{id, old, new, cover}] — названия на всех языках и русская обложка
         rows, dry = [], "--dry" in a
         for x in json.load(open(f"{OUT}/renum.json", encoding="utf-8")):
-            ok, msg = yt.renumber(x["id"], x["old"], x["new"], dry)
+            ok, msg = yt.renumber(x["id"], x["old"], x["new"], dry, x.get("names"))
             if ok and x.get("cover"):
                 if not os.path.exists(x["cover"]):
                     ok, msg = False, msg + f"; нет файла {x['cover']}"

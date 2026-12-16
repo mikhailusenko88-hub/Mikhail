@@ -434,7 +434,7 @@ class YT:
                          data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
         return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
 
-    def renumber(self, vid, old, new, dry=False):
+    def renumber(self, vid, old, new, dry=False, names=None):
         """Другой номер серии в названии — русском и на всех языках (Михаил 16.12.2026: «вышедшие… переименовать, чтобы путаницы не было»).
         Описания, метки, языки, таймер и доступ не меняются; вышедшие — тоже можно."""
         get = lambda: (requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items") or [None])[0]
@@ -444,11 +444,12 @@ class YT:
         sn, st, loc = it["snippet"], it["status"], it.get("localizations", {})
         pat = re.compile(rf"(?<!\d){old}(?!\d)")
         sub = lambda t: pat.sub(str(new), t)
+        names = {l: t for l, t in (names or {}).items() if l in it.get("localizations", {})}   # готовые названия (у этих языков номера не было)
         if sub(sn["title"]) == sn["title"]:
             return bool(re.search(rf"(?<!\d){new}(?!\d)", sn["title"])), f"номера {old} в названии нет: «{sn['title']}»"
-        if len(pat.findall(sn["title"])) != 1 or any(len(pat.findall(x.get("title", ""))) != 1 for x in loc.values()):
+        if len(pat.findall(sn["title"])) != 1 or any(len(pat.findall(x.get("title", ""))) != 1 for l, x in loc.items() if l not in names):
             return False, "номер в каком-то названии встречается не один раз — не трогаю: " + str({l: x.get("title") for l, x in loc.items() if len(pat.findall(x.get("title", ""))) != 1})
-        want = {l: {**x, "title": sub(x.get("title", ""))} for l, x in loc.items()}
+        want = {l: {**x, "title": names.get(l) or sub(x.get("title", ""))} for l, x in loc.items()}
         if dry:
             return True, f"«{sn['title']}» → {new}; языков {len(loc)}; {st.get('privacyStatus')}"
         body = {k: sn[k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if sn.get(k)}
