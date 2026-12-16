@@ -1,14 +1,14 @@
 # Дубляж 68b → es
 
-Реплик 146, озвучено 146, понято в среднем 89.8%; плохо понятых 26: [4, 6, 9, 10, 16, 17, 57, 61, 64, 73, 75, 81, 89, 99, 118, 119, 131, 133, 134, 135, 136, 173, 196, 215, 220, 229]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 217.5 мин.
+Реплик 146, озвучено 146, понято в среднем 92.9%; плохо понятых 20: [6, 9, 10, 17, 57, 61, 64, 73, 75, 81, 89, 118, 119, 131, 133, 134, 173, 196, 215, 220]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 217.5 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.31. Подъём вопросов +3.0 пт: [13, 79, 119, 145, 148, 160, 185, 187, 189, 191, 193, 195, 204, 206].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.33. Подъём вопросов +3.0 пт: [13, 79, 119, 145, 148, 160, 185, 187, 189, 191, 193, 195, 204, 206].
 
-Темп: по-русски 4.6 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 1.0 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [119, 133, 134, 135, 136, 223].
+Темп: по-русски 4.6 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 1.0 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [119, 133, 134, 223].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
-| 4 | Рон | Нюх-нюх! Косточка! | ¡Snif, snif! ¡Un huesito! | 25.0 | 3 | 0.9 | 1.0 | 1.59 (1.84) | SNAVE SNAVE UN WESITO |
+| 4 | Рон | Нюх-нюх! Косточка! | ¡Qué rico huele! ¡Un huesito! | 100.0 | 0 | 0.92 | 1.0 | 1.81 (1.84) | ¡Qué rico huele un huesito! |
 | 6 | Филя | Ай! Рон, у тебя нос мокрый! И холодный! | ¡Ay! ¡Ron, tienes la nariz mojada! ¡Y fría! | 75.0 | 1 | 1.0 | 1.0 | 2.36 (2.74) | Iron, tienes la nariz mojada y fría. |
 | 7 | Барсик | Почему у собак нос мокрый? Вот это загадка! | ¿Por qué los perros tienen la nariz mojada? ¡Qué misterio! | 100.0 | 0 | 1.0 | 1.0 | 2.96 (3.07) | ¿Por qué los perros tienen la nariz mojada? ¡Qué misterio! |
 | 8 | Пик | А вы как думаете, ребята? | ¿Qué piensan, niños? | 100.0 | 0 | 0.8 | 1.09 | 1.77 (1.55) | ¿Qué piensan niños? |
@@ -19,7 +19,7 @@
 | 13 | Пик | Рон, ты сегодня пил водичку? | Ron, ¿tomaste agüita hoy? | 100.0 | 0 | 0.88 | 1.0 | 1.83 (1.67) | ¡Ron! Tomaste agüita hoy. |
 | 14 | Рон | Нет! Я с самого утра бегаю. Некогда! | ¡No! Corro desde la mañana. ¡No tuve tiempo! | 87.5 | 1 | 0.9 | 1.0 | 2.45 (3.39) | No, coro desde la mañana, no tuve tiempo. |
 | 15 | Пик | Тогда вытри нос лапкой. Насухо! | Sécate la nariz con la patita. ¡Bien seca! | 100.0 | 0 | 1.047 | 1.04 | 2.32 (2.09) | Secate la nariz con la patita bien seca. |
-| 16 | Рон | Вытер! Сухой-пресухой! | ¡Listo! ¡Sequita, sequita! | 33.3 | 4 | 1.0 | 1.0 | 1.75 (1.97) | listo, se quita, se quita |
+| 16 | Рон | Вытер! Сухой-пресухой! | ¡Listo! ¡Ya está bien seca! | 100.0 | 0 | 1.0 | 1.0 | 1.78 (1.97) | Listo, ya está bien seca. |
 | 17 | Пик | А теперь подождём. Раз, два, три! | Ahora esperamos. ¡Uno, dos, tres! | 40.0 | 3 | 0.8 | 1.04 | 2.57 (2.33) | Ahora esperamos 1, 2, 3. |
 | 18 | Филя | Ой! Нос опять мокрый! А Рон ничего не пил! | ¡Ay! ¡La nariz otra vez mojada! ¡Y Ron no tomó nada! | 90.9 | 1 | 1.0 | 1.0 | 3.05 (2.83) | Hay la nariz otra vez mojada y Ron no tomó nada. |
 | 19 | Пик | Нос мокнет сам, без миски. Догадка Рона не подошла. | La nariz se moja sola, sin tazón. La idea de Ron no sirve. | 100.0 | 0 | 1.001 | 1.07 | 3.38 (3.14) | La nariz se moja sola sin tazón, la idea de Ron no sirve. |
@@ -45,7 +45,7 @@
 | 59 | Рон | Закрыл! Ничегошеньки не вижу! | ¡Listo! ¡No veo nadita! | 100.0 | 0 | 0.9 | 1.0 | 1.63 (2.3) | Listo, no veo nadita. |
 | 61 | Рон | Нюх-нюх… Сладко пахнет! Это мёд! И мишка рядом. Это Топа! | Snif, snif… ¡Huele dulce! ¡Es miel! Y hay un osito cerca. ¡Es Topa! | 84.6 | 2 | 0.9 | 1.0 | 3.75 (5.49) | Sniff, sniff huele dulce, es miel y hay un osito cerca, es topa. |
 | 62 | Топа | Угадал! | ¡Muy bien! | 100.0 | 0 | 1.117 | 1.0 | 0.77 (0.73) | Muy bien. |
-| 64 | Рон | Нюх-нюх… Пахнет огородом. Морковка! Это Филя! | Snif, snif… Huele a huerta. ¡Una zanahoria! ¡Es Filya! | 66.7 | 4 | 0.828 | 1.0 | 3.41 (4.42) | Sniff sniff y huele a huerta, una zanahoria es filla. |
+| 64 | Рон | Нюх-нюх… Пахнет огородом. Морковка! Это Филя! | ¿A qué huele? ¡A huerta! ¡Una zanahoria! ¡Es Filya! | 77.8 | 1 | 0.9 | 1.0 | 3.13 (4.42) | a que huele, a huerta, una zanahoria esfilia. |
 | 65 | Филя | С закрытыми глазками угадал! | ¡Adivinaste con los ojitos cerrados! | 100.0 | 0 | 0.828 | 1.0 | 2.65 (2.25) | Adivinaste con los ojitos cerrados. |
 | 67 | Рон | А это… Сыр! Пик, я тебя по сыру всегда найду! | Y esto… ¡Queso! ¡Pik, siempre te encuentro por el queso! | 90.0 | 1 | 0.828 | 1.0 | 3.37 (3.8) | Y esto queso, PIC, siempre te encuentro por el queso. |
 | 73 | Рон | Нюх-нюх… Пахнет рыжим котёнком! И чуть-чуть рыбкой! Барсик! | Snif, snif… ¡Huele a gatito naranja! ¡Y un poquito a pescado! ¡Barsik! | 75.0 | 3 | 0.9 | 1.0 | 4.03 (5.01) | Sniff sniff huele a gatito naranja y un poquito a pescado barcic. |
@@ -68,7 +68,7 @@
 | 96 | Пик | Ребята, попробуйте и вы! Одна ладошка мокрая, другая сухая. И потрогайте крошки. | ¡Niños, pruébenlo ustedes también! Una manita mojada, la otra seca. Y toquen unas migas. | 100.0 | 1 | 0.88 | 1.0 | 5.5 (4.92) | Niños pruebenlo ustedes también, una manita mojada a la otra seca y toquen unas migas. |
 | 97 | Филя | А почему нос у Рона ещё и холодный? | ¿Y por qué la nariz de Ron también está fría? | 100.0 | 0 | 1.107 | 1.0 | 2.54 (2.44) | ¿Y por qué la nariz de Ron también está fría? |
 | 98 | Пик | А вот ещё опыт. Филя, подуй на мокрую лапку. | Otro experimento. Filya, sopla la patita mojada. | 85.7 | 1 | 0.994 | 1.0 | 2.93 (2.83) | Otro experimento, Fidia sopla la patita mojada. |
-| 99 | Филя | Ф-ф-ф… Ой! Холодно! Брр! | Fuuu… ¡Ay! ¡Qué frío! ¡Brrr! | 60.0 | 2 | 0.92 | 1.0 | 2.17 (2.88) | Fue, ay que frío, bererera. |
+| 99 | Филя | Ф-ф-ф… Ой! Холодно! Брр! | Estoy soplando… ¡Ay! ¡Qué frío! | 100.0 | 0 | 0.9 | 1.0 | 1.99 (2.88) | Estoy soplando, ay que frío. |
 | 100 | Пик | Ребята, намочите пальчик водичкой. И подуйте на него. | Niños, mojen un dedito con agüita. Y soplen. | 100.0 | 0 | 0.88 | 1.0 | 2.94 (3.22) | Niños mojen un dedito con aguita y soplen. |
 | 101 | Пик | Чувствуете? Мокрый пальчик холодит. А сухой — нет. | ¿Lo sienten? El dedito mojado se siente frío. El seco, no. | 100.0 | 0 | 0.88 | 1.06 | 3.44 (3.23) | Lo sienten, el dedito mojado se siente frío, el seco no. |
 | 102 | Барсик | Мокрый нос тоже холодный. Ветерок подул — и нос остыл. | La nariz mojada también es fría. Sopla un vientito, y se enfría. | 100.0 | 0 | 1.0 | 1.0 | 3.85 (3.7) | La nariz mojada también es fría, sopla un vientito y se enfría. |
@@ -88,12 +88,12 @@
 | 127 | Рон | Пойдёмте во двор! Я покажу, как мой нос всё находит! | ¡Vamos al patio! ¡Les muestro cómo mi nariz encuentra todo! | 100.0 | 1 | 1.0 | 1.0 | 3.31 (3.45) | Vamos al patio, les muestro cómo mi nariz se encuentra todo. |
 | 128 | Пик | Филя, спрячь косточку. А Рон найдёт её носом. | Filya, esconde el huesito. Ron lo buscará con la nariz. | 90.0 | 1 | 0.88 | 1.0 | 3.5 (2.85) | Filia esconde el huesito, Ron lo buscará con la nariz. |
 | 129 | Филя | Готово! Рон, ищи! | ¡Listo! ¡Ron, busca! | 100.0 | 0 | 1.0 | 1.0 | 1.46 (1.61) | Listo, Ron, buscá. |
-| 131 | Рон | Нюх-нюх… Тут Топа прошёл. Тут Барсик. А тут… Филя с косточкой! | Snif, snif… Aquí pasó Topa. Aquí, Barsik. Y aquí… ¡Filya con el huesito! | 69.2 | 4 | 0.8 | 1.0 | 5.1 (5.98) | Sniff Sniff aquí pasó topa, aquí Barsick y aquí Philia con el huesito. |
+| 131 | Рон | Нюх-нюх… Тут Топа прошёл. Тут Барсик. А тут… Филя с косточкой! | A ver… Por aquí pasó Topa. Por aquí, Barsik. Y aquí… ¡Filya con el huesito! | 86.7 | 2 | 0.9 | 1.0 | 4.46 (5.98) | A ver, por aquí pasó Topa, por aquí Bersik y aquí Filia con el huesito. |
 | 132 | Рон | Нашёл! Вот она, косточка! | ¡Lo encontré! ¡Mi huesito! | 100.0 | 1 | 0.9 | 1.0 | 1.7 (2.29) | Lo encontré en mi huesito. |
-| 133 | Пик | Ура! | ¡Hurra, hurra! | 0.0 | 1 | 1.45 | 1.0 | 0.67 (0.4) | ¡Guragurat! |
-| 134 | Рон | Ура! | ¡Hurra, hurra! | 0.0 | 1 | 1.45 | 1.0 | 0.67 (0.47) | huracúdela. |
-| 135 | Филя | Ура! | ¡Hurra, hurra! | 0.0 | 1 | 1.45 | 1.0 | 0.74 (0.47) | jambón |
-| 136 | Барсик | Ура! | ¡Hurra, hurra! | 0.0 | 1 | 1.45 | 1.0 | 0.74 (0.47) | ¡Guragure! |
+| 133 | Пик | Ура! | ¡Viva! | 0.0 | 1 | 1.292 | 1.0 | 0.49 (0.4) | ¡Bibus! |
+| 134 | Рон | Ура! | ¡Viva! | 0.0 | 1 | 1.351 | 1.0 | 0.45 (0.47) | ¡Bibus! |
+| 135 | Филя | Ура! | ¡Viva! | 100.0 | 0 | 1.187 | 1.0 | 0.62 (0.47) | ¡Viva! |
+| 136 | Барсик | Ура! | ¡Viva! | 100.0 | 0 | 1.156 | 1.0 | 0.55 (0.47) | ¡Viva! |
 | 143 | Рон | Бух! Нос всё нашёл. А ямку под лапами не заметил! | ¡Pum! La nariz encontró todo. ¡Pero no vio el hoyo bajo las patas! | 100.0 | 0 | 1.0 | 1.0 | 3.59 (3.94) | Pum, la nariz encontró todo, pero no vio el hoyo bajo las patas. |
 | 144 | Барсик | Не носись так, Рон! Смотри под лапы. | ¡No corras así, Ron! Mira dónde pisas. | 85.7 | 1 | 0.92 | 1.0 | 2.51 (2.6) | No coras así, Ron, mira dónde pisas. |
 | 145 | Филя | А у соседей тоже есть собачка. Пушистая-пушистая! Можно её погладить? | Los vecinos también tienen un perrito. ¡Peludito, peludito! ¿Lo puedo acariciar? | 100.0 | 0 | 1.0 | 1.0 | 4.66 (4.89) | Los vecinos también tienen un perrito. Peludito peludito lo puedo acariciar. |
@@ -148,7 +148,7 @@
 | 225 | Барсик | А после игры с собакой моем ру́ки. С мылом! | Tras jugar con un perro, nos lavamos las manos. ¡Con jabón! | 90.9 | 1 | 1.044 | 1.06 | 2.99 (2.78) | Eras jugar con un perro, nos lavamos las manos con jabón. |
 | 226 | Барсик | До завтра, ребята! Понюхайте сегодня что-нибудь вкусное! | ¡Hasta mañana, niños! ¡Hoy huelan algo rico! | 85.7 | 1 | 0.9 | 1.0 | 2.85 (3.45) | Hasta mañana, niños, hoy vuelan algo rico. |
 | 227 | Топа | Мне пора домой. Мама купила мне шарик. Сейчас возьму. | Tengo que ir a casa. Mamá me compró un globo. Voy a buscarlo. | 100.0 | 0 | 0.9 | 1.0 | 3.61 (4.61) | Tengo que ir a casa. Mamá me compró un globo. Voy a buscarlo. |
-| 229 | Рон | Нюх-нюх! Пахнет резинкой. А сам лёгкий-лёгкий! | ¡Snif, snif! Huele a goma. ¡Y es livianito, livianito! | 55.6 | 4 | 0.8 | 1.0 | 3.84 (3.89) | Sniff sniff huele a goma y es libianito libianito. |
+| 229 | Рон | Нюх-нюх! Пахнет резинкой. А сам лёгкий-лёгкий! | ¿A qué huele? ¡A goma! ¡Y pesa poquito, poquito! | 100.0 | 0 | 0.9 | 1.0 | 2.83 (3.89) | A que huele a goma y pesa poquito poquito. |
 | 230 | Топа | Ой! Смотри́те! Шарик тянется вверх! Рвётся в небо! | ¡Ay! ¡Miren! ¡El globo tira para arriba! ¡Quiere ir al cielo! | 90.9 | 1 | 1.0 | 1.0 | 3.05 (3.32) | Hay miren, el globo tira para arriba quiere ir al cielo. |
 | 231 | Филя | Держи крепче, Топа! А то улетит выше крыши! | ¡Agárralo fuerte, Topa! ¡Si no, vuela más alto que el techo! | 90.9 | 1 | 0.846 | 1.05 | 3.56 (3.33) | Agágalo fuerte, topa, si no vuela más alto que el techo. |
 | 232 | Пик | А почему шарик улетает вверх? | ¿Y por qué el globo vuela hacia arriba? | 87.5 | 1 | 1.015 | 1.02 | 1.89 (1.67) | ¿Y por qué el globo muela hacia arriba? |
