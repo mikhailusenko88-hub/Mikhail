@@ -1,0 +1,25 @@
+name: kadry
+# Быстрая проба картинки без голоса и сборки (16.12.2026): по три кадра на сцену за ~5 мин. Строка в kadry-request.txt: «<сценарий> <ветка движка> [сцены через запятую]».
+# Итог — kadry/<сценарий>/*.jpg в ветке studio.
+on:
+  push:
+    branches: [studio]
+    paths: [kadry-request.txt]
+permissions:
+  contents: write
+jobs:
+  kadry:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Кадры
+        run: |
+          set -- $(grep -v '^#' kadry-request.txt | head -1); N=$1; E=${2:-mebel-3d}; S=$3
+          git clone -q --depth 1 --filter=blob:none --sparse -b "$E" https://github.com/${{ github.repository }} eng; (cd eng && git sparse-checkout set Resources/Mebel)
+          (cd eng/Resources/Mebel && npm pack three@0.169.0 >/dev/null 2>&1 && tar -xzf three-0.169.0.tgz package/build/three.module.min.js && mv package/build/three.module.min.js . && rm -rf package three-0.169.0.tgz)
+          npm init -y >/dev/null && npm i playwright ffmpeg-static >/dev/null 2>&1 && npx playwright install chromium >/dev/null 2>&1
+          ENG="$PWD/eng" node studio.js "scripts/$N.txt" out --only=kadry --w=960 ${S:+--scenes=$S} || true
+          rm -rf "kadry/$N"; mkdir -p "kadry/$N"; cp out/files/el/*.jpg "kadry/$N/" 2>/dev/null || cp out/el/*.jpg "kadry/$N/" 2>/dev/null || true; cp out/log.txt "kadry/$N/"
+          git config user.name "studio"; git config user.email "actions@users.noreply.github.com"
+          git add "kadry/$N" && git commit -qm "кадры: $N" && for i in 1 2 3 4 5; do git pull -q --rebase origin studio && git push -q && break; sleep $((RANDOM % 10 + 3)); done
