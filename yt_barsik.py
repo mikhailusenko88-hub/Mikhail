@@ -434,6 +434,41 @@ class YT:
                          data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
         return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
 
+    def renumber(self, vid, old, new, dry=False):
+        """Другой номер серии в названии — русском и на всех языках (Михаил 16.12.2026: «вышедшие… переименовать, чтобы путаницы не было»).
+        Описания, метки, языки, таймер и доступ не меняются; вышедшие — тоже можно."""
+        get = lambda: (requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items") or [None])[0]
+        it = get()
+        if not it:
+            return False, "ролик не найден"
+        sn, st, loc = it["snippet"], it["status"], it.get("localizations", {})
+        pat = re.compile(rf"(?<!\d){old}(?!\d)")
+        sub = lambda t: pat.sub(str(new), t)
+        if sub(sn["title"]) == sn["title"]:
+            return bool(re.search(rf"(?<!\d){new}(?!\d)", sn["title"])), f"номера {old} в названии нет: «{sn['title']}»"
+        if len(pat.findall(sn["title"])) != 1 or any(len(pat.findall(x.get("title", ""))) != 1 for x in loc.values()):
+            return False, "номер в каком-то названии встречается не один раз — не трогаю: " + str({l: x.get("title") for l, x in loc.items() if len(pat.findall(x.get("title", ""))) != 1})
+        want = {l: {**x, "title": sub(x.get("title", ""))} for l, x in loc.items()}
+        if dry:
+            return True, f"«{sn['title']}» → {new}; языков {len(loc)}; {st.get('privacyStatus')}"
+        body = {k: sn[k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if sn.get(k)}
+        send = {"id": vid, "snippet": {**body, "title": sub(sn["title"])}}
+        if loc:
+            send["localizations"] = want
+        r = requests.put(f"{API}/videos", params={"part": "snippet,localizations" if loc else "snippet"}, headers=self.h({"Content-Type": "application/json"}), data=json.dumps(send), timeout=30)
+        if r.status_code != 200:
+            return False, f"{r.status_code} {r.text[:200]}"
+        for _ in range(6):
+            time.sleep(4)
+            b = get() or {}
+            if b.get("snippet", {}).get("title") == sub(sn["title"]):
+                break
+        bs, bt = b.get("snippet", {}), b.get("status", {})
+        bad = [k for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if bs.get(k) != sn.get(k)]
+        bad += [k for k in ("privacyStatus", "publishAt") if bt.get(k) != st.get(k)]
+        bad += [f"перевод {l}" for l in want if b.get("localizations", {}).get(l) != want[l]]
+        return bs.get("title") == sub(sn["title"]) and not bad, f"«{bs.get('title')}»; языков {len(b.get('localizations', {}))}" + (f"; НЕ СОШЛОСЬ: {bad}" if bad else "")
+
     def set_loc_titles(self, vid, new):
         """Названия на языках невышедшего ролика (без номера серии → с номером). Описания и остальные языки — как были."""
         g = requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items", [])

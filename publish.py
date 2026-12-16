@@ -216,7 +216,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera", "loctitle"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera", "loctitle", "renum"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -277,6 +277,17 @@ def main():
         n = sum(1 for r in res if r[2])
         return finish([f"ТАЙМЕР {'ПЕРЕНЕСЁН' if n == len(res) else 'ПЕРЕНЕСЁН НЕ У ВСЕХ'}: {n} из {len(res)}"] +
                       [f"{'✅' if ok else '❌'} https://youtu.be/{v} — {human}: {msg}" for v, human, ok, msg in res])
+    if mode == "renum":                                        # 16.12.2026: перенумеровать по youtube/renum.json [{id, old, new, cover}] — названия на всех языках и русская обложка
+        rows, dry = [], "--dry" in a
+        for x in json.load(open(f"{OUT}/renum.json", encoding="utf-8")):
+            ok, msg = yt.renumber(x["id"], x["old"], x["new"], dry)
+            if ok and x.get("cover"):
+                if not os.path.exists(x["cover"]):
+                    ok, msg = False, msg + f"; нет файла {x['cover']}"
+                elif not dry:
+                    th = yt.thumbnail(x["id"], x["cover"]); msg += f"; {th}"; ok = th == "обложка поставлена"
+            rows.append((ok, f"{'✅' if ok else '❌'} {x['old']} → {x['new']} https://youtu.be/{x['id']}: {msg}"))
+        return finish([f"НОМЕРА {'(проба) ' if dry else ''}ПЕРЕПИСАНЫ: {sum(1 for o, _ in rows if o)} из {len(rows)}"] + [r for _, r in rows])
     if mode == "loctitle":                                     # 16.12.2026: названия на языках из youtube/loc_title.json {id: {язык: название}} — у 59 и 60 на es, pt, fr, hi не было номера
         res = [(v, *yt.set_loc_titles(v, t)) for v, t in json.load(open(f"{OUT}/loc_title.json", encoding="utf-8")).items()]
         return finish([f"НАЗВАНИЯ НА ЯЗЫКАХ: {sum(1 for r in res if r[1])} из {len(res)}"] + [f"{'✅' if ok else '❌'} https://youtu.be/{v}: {msg}" for v, ok, msg in res])
