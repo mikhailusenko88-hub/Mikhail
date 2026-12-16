@@ -496,7 +496,11 @@ def plinth_near(x, k):
     pl = [y for y in CAT if y["c"] == "plinth" and y["a"] != x["a"]]
     return sorted(pl, key=lambda y: (abs(y["w"] - x["w"]), abs(y["t"] - x["t"]), y["w"], y["t"]))[:k]
 def color_same_decor(x):
-    return [y for y in CAT if y["c"] == "color" and y["a"] != x["a"] and decor_name(y) == decor_name(x)]
+    # 16.12.2026: номер декора = плёнка во всех сериях (ответ поставщика 18.11) — одного названия мало: 2-4 и 5-6 оба «дуб светлый», а плёнки разные
+    return [y for y in CAT if y["c"] == "color" and y["a"] != x["a"] and decor_name(y) == decor_name(x) and decor_no(y) == decor_no(x)]
+def decor_no(x): return x["a"].split("-")[-1]
+def decor_alone(x):   # ни номера, ни названия в других сериях — тогда можно писать «только в серии N»
+    return not [y for y in CAT if y["c"] == "color" and y["a"] != x["a"] and (decor_name(y) == decor_name(x) or decor_no(y) == decor_no(x))]
 def near_txt(y, size=True):   # «A701 (100×14 мм — классический, полочка и валик вверху)»
     f = re.sub(r" \(([^)]*)\)", r", \1", shape_of(y)); sz = "%d×%d мм" % (y["w"], y["t"]) if size else ""   # скобки внутри скобок — запятой
     if y["l"] != (3000 if y["c"] in ("panel", "color") else 2000): f += ", длина %s м" % ("%g" % (y["l"] / 1000.0)).replace(".", ",")
@@ -526,7 +530,7 @@ def diff_html(x):
     elif c == "color":
         sd = color_same_decor(x)
         if sd: sent.append("тот же декор «%s» — %s: %s" % (esc(decor_name(x)), ("в серии %s" % series(sd[0])) if len(sd) == 1 else "в других сериях", ", ".join("%s (%s, толщина %d мм)" % (plink(y), WOOD_NAMES.get(series(y), "ламели"), y["t"]) for y in sd)))
-        else: sent.append("декор «%s» — только в серии %s" % (esc(decor_name(x)), series(x)))
+        elif decor_alone(x): sent.append("декор «%s» — только в серии %s" % (esc(decor_name(x)), series(x)))
         look = SERIES_LOOK.get(series(x))
         sent.append("у %s — %s, толщина %d мм%s" % (esc(a), WOOD_NAMES.get(series(x), "ламели"), x["t"], (": " + look) if look else ""))
     elif c == "panel":   # 16.12.2026: у белых панелей, молдингов, карнизов и уголков сравнения не было
