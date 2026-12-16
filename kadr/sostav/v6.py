@@ -999,6 +999,29 @@ elif N in ('64', '64b', '64c'):   # «один крупно» (Новый год
              dict(name='Топа', im=spr('Топа', 'left_cheer_0_9', flip=True), cx=.085, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Топа', 'Барсик']; rim = (255, 226, 190); rk = .55
     SPX = (HX, HB - HH * .95)
+elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зимняя ночь, большая луна (51), посередине огромный снежок (52) и морковка (50) в тёплом сиянии, фонарик; Барсик крупно справа смеётся, Филя слева; надпись в одну строку. Запуск: python3 v6.py sb50-52 el/sb50 out/sb50-52.jpg
+    SER, LINES, MW, BASE, WHERE = os.environ.get('V6_PILL', '25 МИНУТ'), ['3 СЕРИИ ПОДРЯД!'], float(os.environ.get('V6_MW', .80)), 110, 'wide'; wide_banner()
+    cv = yarko.bright_scene(el, 'winter_night', zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.4)
+    sky(cv, [(10, 18, 84), (24, 44, 140), (48, 84, 196), (96, 130, 226), (160, 180, 245)], h0=.58, a0=255, stars=120, seed=50)
+    MX, MY, MR = .555, .165, .115; glow(cv, MX, MY, .34, col=(200, 220, 255), a=150); glow(cv, MX, MY, .17, col=(250, 248, 225), a=210)
+    L = A.layer(); d = ImageDraw.Draw(L); r = MR * BH; d.ellipse([MX * BW - r, MY * BH - r, MX * BW + r, MY * BH + r], fill=(255, 246, 205, 255))
+    for (u, v, q) in ((-.3, -.2, .22), (.28, .12, .16), (-.05, .38, .12)): rr = q * r; d.ellipse([MX * BW + u * r - rr, MY * BH + v * r - rr, MX * BW + u * r + rr, MY * BH + v * r + rr], fill=(238, 228, 192, 255))
+    cv.alpha_composite(L); L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(150, 186, 250, int(60 + 60 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    glow(cv, .47, .56, .40, col=(190, 222, 255), a=190); glow(cv, .47, .56, .22, col=(240, 248, 255), a=170)   # сияние снежное: жёлтое на синем выходило серым
+    LX, LY = .325, .60; glow(cv, LX, LY, .16, col=(255, 190, 90), a=235)
+    V = lambda k: next(os.path.join(el, f) for f in (f'v_{k}_GLAVNOE.png', f'v_{k}.png') if os.path.exists(os.path.join(el, f)))
+    obj = A.layer(); paste_h(obj, V('snowball'), .30, .455, .74, rot=-8, bri=1.0, sat=1.05); rnd = random.Random(52); D = A.layer(); dd = ImageDraw.Draw(D)
+    for i in range(120):   # крошки снежка (52)
+        t = rnd.random(); x, y = .455 + rnd.gauss(0, .06 + .05 * t), .715 + t * .07; r = S * rnd.uniform(2.2, 6); dd.ellipse([x * BW - r, y * BH - r, x * BW + r, y * BH + r], fill=(150, 176, 236, 210)); dd.ellipse([x * BW - r * .8, y * BH - r * .9, x * BW + r * .8, y * BH + r * .7], fill=(255, 255, 255, 250))
+    obj.alpha_composite(D); paste_h(obj, V('carrot'), .40, .592, .77, rot=-16, bri=1.08, sat=1.4)
+    paste_h(obj, V('lantern'), .30, LX, .78, rot=5, bri=1.15, sat=1.25); G = A.layer(); d = ImageDraw.Draw(G)
+    for (rr, a) in ((.07, 80), (.047, 130), (.028, 200), (.015, 245)): d.ellipse([(LX - rr * .8) * BW, (.655 - rr) * BH, (LX + rr * .8) * BW, (.655 + rr) * BH], fill=(255, 222, 140, a))
+    obj.alpha_composite(G.filter(ImageFilter.GaussianBlur(6 * S)))
+    items = [dict(name='Барсик', im=barsik(), cx=.815, bottom=1.05, h=.90, dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.155, bottom=1.02, h=.74, dx=.02, dy=.04, minh=.86, rot=2)]
+    order = ['OBJ', 'Филя', 'Барсик']; SPX = (.49, .40); rim = (214, 230, 255); rk = .6
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
