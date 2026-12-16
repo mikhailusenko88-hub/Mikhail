@@ -434,6 +434,10 @@ class YT:
                          data=json.dumps({"id": it["item"], "snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": it["id"]}}}))
         return r.status_code == 200, "" if r.status_code == 200 else f"{r.status_code} {r.text[:160]}"
 
+    def drop_item(self, it):
+        r = requests.delete(f"{API}/playlistItems", params={"id": it["item"]}, headers=self.h(), timeout=30)
+        return r.status_code == 204
+
     def titles_all(self, ids):
         """Названия на всех языках: {id: {"title", "loc": {язык: название}}}."""
         out = {}

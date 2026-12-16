@@ -259,6 +259,13 @@ def main():
             rows.append(f"{n} | {(v.get('publishAt') or v.get('published') or '')[:16]} | {v['privacy']} | языков {len(loc)}" + (f", без номера: {','.join(none)}" if none else "") + f" | {v['id']} | {v['title'][:60]}")
         pe = yt.playlist_for("episode", yt.playlists())
         its = yt.playlist_items(pe["id"]) if pe else []
+        old = {v["id"] for v in vids if v["privacy"] == "private" and not v.get("publishAt")}   # старые закрытые копии: из плейлиста убрать, сами ролики не трогать
+        drop = [x for x in its if x["title"] in ("Deleted video", "Private video") or x["id"] in old]
+        gone = 0
+        if "--playlist" in a:
+            for x in drop:
+                gone += yt.drop_item(x)
+            its = yt.playlist_items(pe["id"]) if gone else its
         seq, moved = [ep_num(x["title"]) for x in its], []
         if "--playlist" in a and its:                          # серии с номером — по возрастанию на тех же местах, остальное (сборники) не трогаем
             for _ in range(60):
@@ -279,7 +286,9 @@ def main():
         dupl = sorted({x for x in sn if sn.count(x) > 1})
         return finish([f"НОМЕРА: {'всё по порядку' if not err else 'ошибок ' + str(len(err))}; плейлист: {'по порядку' if not pl and not dupl else 'не по порядку'}"] + [f"❌ {e}" for e in err] +
                       rows + [f"плейлист ({len(its)}): " + " ".join(str(x or ("удалён" if "Deleted" in t["title"] or "Private" in t["title"] else "сб")) for x, t in zip(seq, its))] +
-                      ([f"в плейлисте не по порядку: {'; '.join(pl)}"] if pl else []) + ([f"в плейлисте по два раза: {dupl}"] if dupl else []) + ([f"переставлено: {'; '.join(moved)}"] if moved else []))
+                      ([f"в плейлисте не по порядку: {'; '.join(pl)}"] if pl else []) + ([f"в плейлисте по два раза: {dupl}"] if dupl else []) + ([f"переставлено: {'; '.join(moved)}"] if moved else []) +
+                      [f"мёртвых строк в плейлисте: {len(drop)}, убрано {gone}"] + [f"первые в плейлисте: {x['pos'] + 1}. {x['id']} {x['title']}" for x in its[:7]] +
+                      [f"{n}: {names.get(v['id'], {}).get('loc', {})}" for v in live for n in [ep_num(v["title"])] if n in (59, 60)])
     if mode == "title":                                        # 16.12.2026 (Михаил: «Пока да»): русское название невышедших серий — с карточки
         ref = next((x.split("=", 1)[1] for x in a if x.startswith("--ref=")), "mebel")   # коммит ветки mebel: raw отдаёт ветку с опозданием до 5 мин
         rows = []
