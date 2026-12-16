@@ -131,6 +131,37 @@ def ep_rows(vids):
             if ep_num(v["title"]) and (v["privacy"] == "public" or v.get("publishAt"))]
 
 
+def po_nomeram(yt, pe, its):
+    """Плейлист «Все серии подряд» — по номерам (порядок в Studio — «Manually sorted», 16.12.2026). Сборники и ролики без номера остаются на местах."""
+    moved = []
+    for _ in range(60):
+        nums = [(k, ep_num(x["title"])) for k, x in enumerate(its) if ep_num(x["title"])]
+        wrong = next(((k, n) for (k0, n0), (k, n) in zip(nums, nums[1:]) if n < n0), None)
+        if not wrong:
+            break
+        k, n = wrong
+        dst = next(k2 for k2, n2 in nums if n2 > n)
+        ok, msg = yt.move_item(pe["id"], its[k], dst)
+        if not ok and "MANUAL" in msg:                  # у плейлиста сортировка «по дате добавления»: место не задать — хвост убрать и добавить заново по номерам
+            cut = next(q for q, (x1, x2) in enumerate(zip([n3 for _, n3 in nums], sorted(n3 for _, n3 in nums))) if x1 != x2)
+            tail = [its[q] for q, _ in nums[cut:]]
+            first = sorted(ep_num(x["title"]) for x in tail)
+            keepn = []                                   # начало хвоста, уже стоящее по порядку, не трогаем
+            for x in tail:
+                if len(keepn) < len(first) and ep_num(x["title"]) == first[len(keepn)]:
+                    keepn.append(ep_num(x["title"]))
+            redo = sorted([x for x in tail if ep_num(x["title"]) not in keepn], key=lambda x: ep_num(x["title"]))
+            for x in redo:
+                yt.drop_item(x)
+            moved += [f"{ep_num(x['title'])} добавлена заново: {yt.to_playlist(x['id'])[:12]}" for x in redo]
+            break
+        moved.append(f"{n}: место {k + 1} → {dst + 1}" + ("" if ok else f" ❌ {msg}"))
+        if not ok:
+            break
+        its.insert(dst, its.pop(k))
+    return moved
+
+
 def short_name(it):
     """Название серии для Shorts: из строки сценария «СЕРИЯ: 27. Почему лодка не тонет?», иначе — вопрос из названия ролика.
     12.12.2026 (Михаил: «у нас все мультики почему да почему»): если название ролика по новой схеме — картинка впереди
@@ -271,31 +302,7 @@ def main():
             its = yt.playlist_items(pe["id"]) if gone else its
         seq, moved = [ep_num(x["title"]) for x in its], []
         if "--playlist" in a and its:                          # серии с номером — по возрастанию на тех же местах, остальное (сборники) не трогаем
-            for _ in range(60):
-                nums = [(k, ep_num(x["title"])) for k, x in enumerate(its) if ep_num(x["title"])]
-                wrong = next(((k, n) for (k0, n0), (k, n) in zip(nums, nums[1:]) if n < n0), None)
-                if not wrong:
-                    break
-                k, n = wrong
-                dst = next(k2 for k2, n2 in nums if n2 > n)
-                ok, msg = yt.move_item(pe["id"], its[k], dst)
-                if not ok and "MANUAL" in msg:                  # у плейлиста сортировка «по дате добавления»: место не задать — хвост убрать и добавить заново по номерам
-                    cut = next(q for q, (x1, x2) in enumerate(zip([n3 for _, n3 in nums], sorted(n3 for _, n3 in nums))) if x1 != x2)
-                    tail = [its[q] for q, _ in nums[cut:]]
-                    first = sorted(ep_num(x["title"]) for x in tail)
-                    keepn = []                                   # начало хвоста, уже стоящее по порядку, не трогаем
-                    for x in tail:
-                        if len(keepn) < len(first) and ep_num(x["title"]) == first[len(keepn)]:
-                            keepn.append(ep_num(x["title"]))
-                    redo = sorted([x for x in tail if ep_num(x["title"]) not in keepn], key=lambda x: ep_num(x["title"]))
-                    for x in redo:
-                        yt.drop_item(x)
-                    moved += [f"{ep_num(x['title'])} добавлена заново: {yt.to_playlist(x['id'])[:12]}" for x in redo]
-                    break
-                moved.append(f"{n}: место {k + 1} → {dst + 1}" + ("" if ok else f" ❌ {msg}"))
-                if not ok:
-                    break
-                its.insert(dst, its.pop(k))
+            moved = po_nomeram(yt, pe, its)
             its = yt.playlist_items(pe["id"]); seq = [ep_num(x["title"]) for x in its]
         sn = [x for x in seq if x]
         pl = [f"{b} после {c}" for c, b in zip(sn, sn[1:]) if b < c]
@@ -427,6 +434,12 @@ def main():
     say(f"канал «{title}»; серия {num}, файл {mb:.0f} МБ; загружаю закрытой" + (f", выход {body_when[1]}" if body_when[1] else ""))
     vid = yt.upload("tmp/ep.mp4", body)
     th, pl, st = yt.thumbnail(vid, "tmp/cover.jpg"), yt.to_playlist(vid), yt.status(vid)
+    if mode == "plan" and pe:                                  # новая серия встаёт в плейлист на своё место по номеру
+        try:
+            mv = po_nomeram(yt, pe, yt.playlist_items(pe["id"]))
+            pl += "; на месте по номеру" + (f" ({'; '.join(mv)})" if mv else "")
+        except Exception as e:
+            pl += f"; порядок в плейлисте не проверен: {e}"
     ok = st.get("privacyStatus") == "private" and (mode == "draft" or bool(st.get("publishAt")))
     data = {"mode": mode, "release": rel, "episode": int(num), "id": vid, "url": f"https://youtu.be/{vid}", "studio": f"https://studio.youtube.com/video/{vid}/edit",
             "title": it["title"], "publishAt": st.get("publishAt"), "when": body_when[1], "status": st, "thumbnail": th, "playlist": pl, "mb": round(mb)}
