@@ -3,7 +3,7 @@ name: private-guard
 # Нашёл похожее на закрытые данные — заводит issue без самого текста. Подробно — CLAUDE.md.
 on:
   schedule:
-    - cron: '41 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       hours:
