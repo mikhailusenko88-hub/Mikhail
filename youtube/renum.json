@@ -1,53 +1,5 @@
 [
  {
-  "id": "ac83Nw1GKc8",
-  "old": 61,
-  "new": 55,
-  "cover": "covers/55/cover_n55.jpg"
- },
- {
-  "id": "xsiUVOgvFlM",
-  "old": 55,
-  "new": 56,
-  "cover": "covers/56/cover_n56.jpg"
- },
- {
-  "id": "QyQY0FuAY9Q",
-  "old": 62,
-  "new": 57,
-  "cover": "covers/57/cover_n57.jpg"
- },
- {
-  "id": "b9LCt7QShSs",
-  "old": 56,
-  "new": 58,
-  "cover": "covers/58/cover_n58.jpg"
- },
- {
-  "id": "uFNlKCj8ZrY",
-  "old": 57,
-  "new": 59,
-  "cover": "covers/59/cover_n59.jpg"
- },
- {
-  "id": "UtBM8B7eitk",
-  "old": 58,
-  "new": 60,
-  "cover": "covers/60/cover_n60.jpg"
- },
- {
-  "id": "PXpwKMEj8y0",
-  "old": 59,
-  "new": 61,
-  "cover": "covers/61/cover_n61.jpg",
-  "names": {
-   "es": "🧊 ¿CÓMO CRECEN LOS CARÁMBANOS?! | Barsik el Gato | Dibujos animados para niños | Episodio 61",
-   "pt": "🧊 COMO CRESCEM OS PINGENTES DE GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 61",
-   "fr": "🧊 COMMENT POUSSENT LES GLAÇONS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 61",
-   "hi": "🧊 बर्फ़ की डंडी कैसे बढ़ती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 61"
-  }
- },
- {
   "id": "m3Cf--Xpxmo",
   "old": 60,
   "new": 62,
@@ -58,10 +10,5 @@
    "fr": "🐦 POURQUOI LES OISEAUX SONT RONDS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 62",
    "hi": "🐦 चिड़ियाँ गोल क्यों हैं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 62"
   }
- },
- {
-  "id": "743qBBGpS-w",
-  "old": 55,
-  "new": 56
  }
 ]
