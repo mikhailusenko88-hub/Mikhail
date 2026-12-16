@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-16 слот 4: переписка №37 uz_xotin_muzlatgich https://youtube.com/shorts/2VWTZQlsXwI, за 51 с
+ВЫЛОЖЕНО 2026-12-16 слот 1: переписка №38 uz_kelin_somsa https://youtube.com/shorts/OWfqIJFzyRM, за 52 с
 
 {
- "title": "«Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Uyda ovqat bormi?\n— Muzlatgichga qarang\n— Faqat sabzi bilan tuxum bor\n— Mana, ovqat 🙂\n— Sabzi bilan tuxum ovqatmi?\n— Unda kafega boramiz 😍\n— …Gap qanday qilib shunga keldi? 😅\n\nПереписка (перевод):\n— Дома есть еда?\n— Загляни в холодильник\n— Там только морковь и яйца\n— Вот и еда 🙂\n— Морковь с яйцами — это еда?\n— Тогда идём в кафе 😍\n— …Как разговор до этого дошёл? 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Oyijon, somsangizning siri nima? 😍\n— Siri yoʻq, Madinajon\n— Unda nega meniki bunaqa chiqmaydi? 😅\n— Bozordagi Dilnoza opadan olaman 🙂\n— Faqat oʻgʻlimga aytma 😅\n\nПереписка (перевод):\n— Мама, в чём секрет вашей самсы? 😍\n— Никакого секрета, Мадинаджон\n— Тогда почему у меня так не получается? 😅\n— Я беру у Дильнозы-опы на базаре 🙂\n— Только сыну не говори 😅\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:44 режим publish, событие workflow_dispatch
-09:35:45 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:12 комментарии: роликов просмотрено: 15, комментариев: 91
-09:36:12 комментариев новых: 7, просьб: 0
-09:36:15   переписка uz_xotin_muzlatgich: 7 сообщений, ролик 17.3 с
-09:36:33 переписка uz_xotin_muzlatgich отрендерена за 21 с
-09:36:33 переписка №37: uz_xotin_muzlatgich (chat/uz_xotin_muzlatgich.mp4, 1.4 МБ)
-09:36:35 YouTube: https://youtube.com/shorts/2VWTZQlsXwI
-09:36:36 в плейлисте
-09:36:36 статус: public uploaded
+13:36:26 режим publish, событие workflow_dispatch
+13:36:26 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:55 комментарии: роликов просмотрено: 16, комментариев: 84
+13:36:55 комментариев новых: 4, просьб: 0
+13:36:59   переписка uz_kelin_somsa: 5 сообщений, ролик 15.3 с
+13:37:14 переписка uz_kelin_somsa отрендерена за 19 с
+13:37:14 переписка №38: uz_kelin_somsa (chat/uz_kelin_somsa.mp4, 1.1 МБ)
+13:37:17 YouTube: https://youtube.com/shorts/OWfqIJFzyRM
+13:37:18 в плейлисте
+13:37:18 статус: public uploaded

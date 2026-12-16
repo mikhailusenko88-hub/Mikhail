@@ -128,3 +128,4 @@
 | 2026-12-15 | 2 | chat №35 | uz_oyi_rasm | https://youtube.com/shorts/tdeggsjMqzU | public |
 | 2026-12-15 | 3 | chat №36 | uz_oyi_wifi | https://youtube.com/shorts/W024efDd4GY | public |
 | 2026-12-16 | 4 | chat №37 | uz_xotin_muzlatgich | https://youtube.com/shorts/2VWTZQlsXwI | public |
+| 2026-12-16 | 1 | chat №38 | uz_kelin_somsa | https://youtube.com/shorts/OWfqIJFzyRM | public |

@@ -2301,6 +2301,16 @@
    "link": "https://youtube.com/shorts/2VWTZQlsXwI",
    "title": "«Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-16",
+   "slot": 1,
+   "league": "chat",
+   "no": 38,
+   "final": false,
+   "link": "https://youtube.com/shorts/OWfqIJFzyRM",
+   "title": "Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2629,7 +2639,11 @@
   "UgynigEAZ5KyX7LfgEZ4AaABAg",
   "UgwmeL2W6HFCdl_ZNM54AaABAg",
   "Ugwaet8onyZ7Z_LPxX94AaABAg",
-  "Ugyp9P55rM5K7Hy9OC54AaABAg"
+  "Ugyp9P55rM5K7Hy9OC54AaABAg",
+  "Ugxuy73auE0oMtZDHCd4AaABAg",
+  "Ugw8_gHDRz6eKOV7tH14AaABAg",
+  "UgxmoWfvRiDKDngVlBd4AaABAg",
+  "UgyeS25ny5QCvjqY33p4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3348,7 +3362,8 @@
   "uz_xotin_ozdim",
   "uz_oyi_rasm",
   "uz_oyi_wifi",
-  "uz_xotin_muzlatgich"
+  "uz_xotin_muzlatgich",
+  "uz_kelin_somsa"
  ],
  "long_done": [
   "toy_1"
