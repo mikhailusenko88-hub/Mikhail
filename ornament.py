@@ -1536,6 +1536,90 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((1, 0), (lf, 0), (lf + 2 + q, 26), (lf + 6 + q, -20), (lf + 10 + q, 12), (lf + 14 + q, -6), (lf + 18 + q, 0)):
                 pv.rotation_euler = (0, math.radians(a_), 0)
                 pv.keyframe_insert("rotation_euler", frame=f_)
+    if SANTA and FACE == "xtree":                # ёлка-треугольник: гирлянда огоньков перед шарами, золотая звезда, ствол и подарки; на «hey!» гирлянда загорается, звезда вспыхивает и поворачивается
+        lf = SEQ_FIMP[-1]
+        m_trunk = pmat("trunk", **{"Base Color": (0.22, 0.10, 0.04, 1), "Roughness": 0.6})
+        m_star = pmat("star", **{"Base Color": (1.0, 0.72, 0.25, 1), "Metallic": 1.0, "Roughness": 0.15, "Emission Color": (1.0, 0.78, 0.35, 1), "Emission Strength": 0.3})
+        m_wire = pmat("wire", **{"Base Color": (0.05, 0.22, 0.06, 1), "Roughness": 0.4})
+        cols = [(1.0, 0.12, 0.10), (1.0, 0.78, 0.20), (0.15, 0.45, 1.0), (0.20, 0.95, 0.30), (1.0, 0.35, 0.75)]
+        m_bulbs = [pmat(f"bulb{i}", **{"Base Color": (c_[0], c_[1], c_[2], 1), "Roughness": 0.15, "Coat Weight": 1.0, "Transmission Weight": 0.3,
+                                      "Emission Color": (c_[0], c_[1], c_[2], 1), "Emission Strength": 0.15}) for i, c_ in enumerate(cols)]
+        rw = {}                                  # полуширина рядов
+        for x, z, ch, j, k in SANTA_P:
+            rw[round(z, 4)] = max(rw.get(round(z, 4), 0.0), abs(x - float(A.get("px", "0"))))
+        zs_ = sorted(rw)
+        nb = 0
+        for i in range(len(zs_) - 2):            # провисающие нитки огоньков между рядами
+            za, zb_ = zs_[i], zs_[i + 1]
+            zl = (za + zb_) / 2 - 0.004
+            hw = (rw[za] + rw[zb_]) / 2 + ORN_R * 0.55
+            nbul = max(4, int(2 * hw / float(A.get("bulbstep", "0.05"))))
+            pts = []
+            for q in range(nbul + 1):
+                x = -hw + 2 * hw * q / nbul
+                sag = float(A.get("sag", "0.022")) * (1 - (x / hw) ** 2)
+                pts.append((x, YF - 0.004, zl - sag + 0.012 * (x / hw)))
+            for a_, b_ in zip(pts[:-1], pts[1:]):
+                stick(a_, b_, 0.0018, m_wire)
+            for q, p_ in enumerate(pts[1:-1]):
+                ball((p_[0], YF - 0.012, p_[2] - 0.006), float(A.get("bulbr", "0.0085")), m_bulbs[(q + i) % len(m_bulbs)], 16)
+                nb += 1
+        for m_ in m_bulbs:                       # на «hey!» гирлянда загорается и чуть мигает
+            es = m_.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+            G = float(A.get("glow", "7.0"))
+            for f_, v_ in ((1, 0.15), (lf, 0.15), (lf + 2, G), (lf + 6, G * 0.55), (lf + 10, G), (lf + 16, G * 0.7)):
+                es.default_value = v_
+                es.keyframe_insert("default_value", frame=f_)
+        zt = ROWZ[-1] + ORN_R + float(A.get("starz", "0.06"))   # пятиконечная звезда на макушке
+        bm = bmesh.new()
+        RO, RI, T = 0.07, 0.03, 0.018
+        vf, vb = [], []
+        for q in range(10):
+            a_ = math.pi / 2 + q * math.pi / 5
+            r_ = RO if q % 2 == 0 else RI
+            vf.append(bm.verts.new((r_ * math.cos(a_), -T / 2, r_ * math.sin(a_))))
+            vb.append(bm.verts.new((r_ * math.cos(a_), T / 2, r_ * math.sin(a_))))
+        cf, cb = bm.verts.new((0, -T, 0)), bm.verts.new((0, T, 0))
+        for q in range(10):
+            q2 = (q + 1) % 10
+            bm.faces.new((cf, vf[q], vf[q2]))
+            bm.faces.new((cb, vb[q2], vb[q]))
+            bm.faces.new((vf[q], vb[q], vb[q2], vf[q2]))
+        me_ = bpy.data.meshes.new("star")
+        bm.to_mesh(me_)
+        bm.free()
+        st = bpy.data.objects.new("star", me_)
+        sc.collection.objects.link(st)
+        me_.materials.append(m_star)
+        st.location = (float(A.get("px", "0")), YF - 0.01, zt)
+        for f_, rz in ((1, 0), (lf, 0), (lf + 8, 200), (lf + 16, 360)):
+            st.rotation_euler = (0, 0, math.radians(rz))
+            st.keyframe_insert("rotation_euler", frame=f_)
+        es = m_star.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+        for f_, v_ in ((1, 0.3), (lf, 0.3), (lf + 2, float(A.get("starglow", "5.0"))), (lf + 12, 2.0), (lf + 20, 1.2)):
+            es.default_value = v_
+            es.keyframe_insert("default_value", frame=f_)
+        zb0 = ROWZ[0] - ORN_R                    # ствол и два подарка
+        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.034, depth=0.09, location=(float(A.get("px", "0")), YF + 0.04, zb0 - 0.045))
+        bpy.ops.object.shade_smooth()
+        bpy.context.active_object.data.materials.append(m_trunk)
+        for sx, cbox, crib in ((-1, (0.62, 0.02, 0.04), (1.0, 0.72, 0.25)), (1, (1.0, 0.70, 0.25), (0.62, 0.02, 0.04))):
+            mb = pmat(f"gift{sx}", **{"Base Color": (*cbox, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Metallic": 0.3 if sx > 0 else 0.0})
+            mr = pmat(f"ribbon{sx}", **{"Base Color": (*crib, 1), "Roughness": 0.25, "Metallic": 0.6 if sx < 0 else 0.0})
+            gx = float(A.get("px", "0")) + sx * 0.12
+            gz = zb0 - 0.05
+            bpy.ops.mesh.primitive_cube_add(size=1.0, location=(gx, YF - 0.02, gz))
+            gb = bpy.context.active_object
+            gb.scale = (0.08, 0.06, 0.07)
+            md = gb.modifiers.new("bev", "BEVEL")
+            md.width, md.segments = 0.004, 2
+            gb.data.materials.append(mb)
+            for sc_ in ((0.083, 0.062, 0.014), (0.014, 0.062, 0.073)):
+                bpy.ops.mesh.primitive_cube_add(size=1.0, location=(gx, YF - 0.02, gz))
+                rb = bpy.context.active_object
+                rb.scale = sc_
+                rb.data.materials.append(mr)
+            ball((gx, YF - 0.02, gz + 0.042), 0.012, mr, 16)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
