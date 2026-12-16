@@ -12,58 +12,38 @@
  "fit": 0.9993,
  "gain_music": 0.1921,
  "gain_voice": 0.5772,
- "lufs": -15.2,
+ "lufs": -15.3,
  "dur": 574.33,
  "lines": 138,
  "done": 138,
- "clear_avg": 89.7,
+ "clear_avg": 93.6,
  "low": [
   3,
   11,
   12,
-  14,
   24,
-  25,
   26,
   28,
   29,
-  42,
   43,
-  48,
   58,
-  78,
-  85,
-  100,
-  108,
-  111,
-  114,
   120,
-  133,
-  145,
-  154,
-  155,
-  161,
-  168,
-  169,
-  181
+  155
  ],
- "stretched": [
-  42
- ],
+ "stretched": [],
  "over": [],
  "minutes": 232.5,
  "syl_ru": 4.5,
  "syl": 5.5,
- "len_ratio": 1.01,
+ "len_ratio": 0.98,
  "fast": [
   26,
+  28,
   29,
   42,
   98,
   158,
-  162,
-  168,
-  181
+  162
  ],
  "rows": [
   {
@@ -71,20 +51,21 @@
    "name": "Рон",
    "t": 4.164,
    "ru": "Бур-р-р… Ой! Кто это бурчит?",
-   "text": "Grrr… ¡Ay! ¿Quién ruge así?",
+   "text": "¡Ay! ¿Qué ruido es ese? ¿Quién ruge así?",
    "src": "kokoro:ef_dora",
-   "heard": "que de riera hay quien ruje así.",
-   "clear": 40.0,
-   "extra": 5,
+   "heard": "Ay que el oído es ese quien ruje así.",
+   "clear": 75.0,
+   "extra": 3,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.31,
+   "sec": 2.41,
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 2.5,
-   "syl": 2.6
+   "syl": 5.0,
+   "pick": "r49747023887"
   },
   {
    "i": 4,
@@ -109,7 +90,8 @@
    "window": 3.22,
    "ru_sec": 3.0,
    "syl_ru": 4.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r49710263419"
   },
   {
    "i": 5,
@@ -134,7 +116,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 4.9,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 6,
@@ -159,7 +142,8 @@
    "window": 1.77,
    "ru_sec": 1.55,
    "syl_ru": 5.8,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r49710263419"
   },
   {
    "i": 7,
@@ -184,7 +168,8 @@
    "window": 3.92,
    "ru_sec": 3.7,
    "syl_ru": 4.6,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49710263419"
   },
   {
    "i": 8,
@@ -209,7 +194,8 @@
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 4.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 9,
@@ -230,7 +216,8 @@
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 3.6,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 10,
@@ -255,7 +242,8 @@
    "window": 3.23,
    "ru_sec": 3.01,
    "syl_ru": 5.6,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49710263419"
   },
   {
    "i": 11,
@@ -275,47 +263,51 @@
    "window": 5.19,
    "ru_sec": 2.97,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r49710263419"
   },
   {
    "i": 12,
    "name": "Рон",
    "t": 35.599,
    "ru": "Бур-р-р… Буль!",
-   "text": "¡Me toca! Grrr… ¡glu!",
+   "text": "¡Ahora yo! ¡Glu, glu, glu!",
    "src": "kokoro:ef_dora",
-   "heard": "Me toca heririririgloos.",
-   "clear": 50.0,
-   "extra": 1,
+   "heard": "Ajo de yo, glu, glu, glu.",
+   "clear": 80.0,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.924,
-   "tempo": 1.01,
-   "over": 0.01,
-   "sec": 1.84,
+   "speed": 0.92,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.58,
    "window": 1.83,
    "ru_sec": 1.61,
    "syl_ru": 1.2,
-   "syl": 2.2
+   "syl": 4.4,
+   "pick": "r49747023887"
   },
   {
    "i": 14,
    "name": "Топа",
    "t": 38.457,
    "ru": "Не похоже! У Барсика мур. А у Рона бур и буль!",
-   "text": "¡No se parece! Barsik hace ronrón. ¡Y Ron hace grrr y glu!",
+   "text": "¡No se parece! Barsik ronronea. ¡Y la pancita de Ron ruge!",
    "src": "kokoro:em_alex",
-   "heard": "No se parece, Barsic hace ronron y ron hace herereriglu.",
-   "clear": 66.7,
-   "extra": 2,
+   "mos": 0.0,
+   "heard": "No se parece, Barsic Ronronea y la pancita de Ron Ruge.",
+   "clear": 90.9,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.91,
+   "sec": 4.02,
    "window": 4.09,
    "ru_sec": 3.87,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.7,
+   "pick": "r49747023887"
   },
   {
    "i": 15,
@@ -336,7 +328,8 @@
    "window": 5.11,
    "ru_sec": 4.89,
    "syl_ru": 4.3,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 16,
@@ -361,7 +354,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 5.8,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49710263419"
   },
   {
    "i": 17,
@@ -386,7 +380,8 @@
    "window": 4.27,
    "ru_sec": 4.05,
    "syl_ru": 4.2,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49710263419"
   },
   {
    "i": 23,
@@ -411,47 +406,51 @@
    "window": 5.64,
    "ru_sec": 4.92,
    "syl_ru": 4.3,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 24,
    "name": "Пик",
    "t": 62.962,
    "ru": "Теперь догадка Фили. Эхо!",
-   "text": "Ahora, la de Filya. ¡El eco!",
+   "text": "Ahora, la idea de Filya: ¡el eco!",
    "src": "kokoro:ef_dora",
-   "heard": "Ahora la de Filsia el Echo.",
-   "clear": 66.7,
+   "heard": "Ahora la idea de Figia, el teco.",
+   "clear": 71.4,
    "extra": 2,
    "shift": 0.0,
    "speed": 0.81,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.2,
+   "sec": 2.32,
    "window": 7.02,
    "ru_sec": 1.8,
    "syl_ru": 5.0,
-   "syl": 4.5
+   "syl": 5.2,
+   "pick": "r49747023887"
   },
   {
    "i": 25,
    "name": "Филя",
    "t": 70.061,
    "ru": "Помните? Ау!",
-   "text": "¿Se acuerdan? ¡Hola, hola!",
+   "text": "¿Se acuerdan del eco? ¡Hola!",
    "src": "kokoro:ef_dora",
-   "heard": "Si acusan, hola hola.",
-   "clear": 50.0,
-   "extra": 2,
-   "shift": 3.1,
-   "speed": 0.92,
-   "tempo": 1.08,
-   "over": 0.01,
-   "sec": 1.58,
+   "mos": 0.0,
+   "heard": "¡Se acuerdan del eco! ¡Hola!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.1,
+   "speed": 1.19,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.56,
    "window": 1.57,
    "ru_sec": 1.35,
    "syl_ru": 3.0,
-   "syl": 5.1
+   "syl": 5.8,
+   "pick": "r49747023887"
   },
   {
    "i": 26,
@@ -471,7 +470,8 @@
    "window": 0.73,
    "ru_sec": 0.51,
    "syl_ru": 2.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 27,
@@ -496,47 +496,50 @@
    "window": 6.21,
    "ru_sec": 5.18,
    "syl_ru": 4.2,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 28,
    "name": "Филя",
    "t": 78.809,
    "ru": "Животик, ау!",
-   "text": "¡Pancita! ¡Hola, hola!",
+   "text": "¡Pancita, pancita! ¡Hola!",
    "src": "kokoro:ef_dora",
-   "heard": "Pansita, hola, hola.",
+   "heard": "¡Ancita pancita, hola!",
    "clear": 66.7,
    "extra": 1,
    "shift": 0.0,
-   "speed": 0.957,
+   "speed": 1.412,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.42,
+   "sec": 1.12,
    "window": 1.47,
    "ru_sec": 1.25,
    "syl_ru": 3.2,
-   "syl": 4.9
+   "syl": 7.1,
+   "pick": "r49747023887"
   },
   {
    "i": 29,
    "name": "Рон",
    "t": 80.356,
    "ru": "Бур-р-р…",
-   "text": "¡Uy, no! Grrr…",
+   "text": "¡Uy! ¡Ruge!",
    "src": "kokoro:ef_dora",
-   "heard": "Uy no, Jederiere.",
-   "clear": 66.7,
-   "extra": 1,
+   "heard": "¡Hoy ruja!",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.363,
-   "tempo": 1.11,
+   "speed": 1.256,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.95,
+   "sec": 0.73,
    "window": 0.95,
    "ru_sec": 0.73,
    "syl_ru": 1.4,
-   "syl": 2.1
+   "syl": 4.1,
+   "pick": "r49747023887"
   },
   {
    "i": 34,
@@ -557,7 +560,8 @@
    "window": 7.2,
    "ru_sec": 6.98,
    "syl_ru": 3.4,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r49710263419"
   },
   {
    "i": 35,
@@ -582,7 +586,8 @@
    "window": 3.29,
    "ru_sec": 3.08,
    "syl_ru": 4.6,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 36,
@@ -607,47 +612,55 @@
    "window": 4.47,
    "ru_sec": 4.25,
    "syl_ru": 4.2,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 42,
    "name": "Пик",
    "t": 101.554,
    "ru": "Т-с-с…",
-   "text": "Shhh… silencio…",
+   "text": "¡Silencio todos!",
+   "takes": [
+    2.74,
+    2.72
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Y si ha hecho chan silencio.",
-   "clear": 50.0,
-   "extra": 5,
+   "mos": 2.74,
+   "heard": "Silencio a todos.",
+   "clear": 100.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.28,
+   "speed": 1.251,
+   "tempo": 1.12,
    "over": 0.0,
    "sec": 0.85,
    "window": 0.85,
    "ru_sec": 0.64,
    "syl_ru": 1.6,
-   "syl": 3.5
+   "syl": 5.9,
+   "pick": "r49747023887"
   },
   {
    "i": 43,
    "name": "Рон",
    "t": 102.488,
    "ru": "Бур-р-р… Буль-буль…",
-   "text": "Uy… grrr… glu-glu…",
+   "text": "¡Uy! Mi pancita hace glu, glu, glu.",
    "src": "kokoro:ef_dora",
-   "heard": "Oí, ¡haz arrearar a glu glu!",
-   "clear": 50.0,
-   "extra": 4,
+   "heard": "Oye, me pancita hace glu glu glu.",
+   "clear": 71.4,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 0.8,
+   "speed": 0.846,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.04,
+   "sec": 2.15,
    "window": 2.24,
    "ru_sec": 2.02,
    "syl_ru": 1.5,
-   "syl": 1.5
+   "syl": 4.7,
+   "pick": "r49747023887"
   },
   {
    "i": 44,
@@ -672,7 +685,8 @@
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 4.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 45,
@@ -697,7 +711,8 @@
    "window": 5.42,
    "ru_sec": 5.2,
    "syl_ru": 5.2,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 46,
@@ -722,7 +737,8 @@
    "window": 5.49,
    "ru_sec": 5.27,
    "syl_ru": 3.8,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49710263419"
   },
   {
    "i": 47,
@@ -742,27 +758,34 @@
    "window": 1.65,
    "ru_sec": 1.43,
    "syl_ru": 6.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 48,
    "name": "Филя",
    "t": 120.888,
    "ru": "Эх! А я хотел, чтобы у Рона в животе жило эхо. Ау — бур!",
-   "text": "¡Ay! Yo quería que en la pancita de Ron viviera un eco. Hola… ¡grrr!",
+   "text": "¡Ay! Yo quería que en la pancita de Ron viviera un eco. ¡Y que me contestara!",
+   "takes": [
+    3.2,
+    2.99
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Ay yo quería que en la pancita de rom viviera un eco, o la GRRR.",
-   "clear": 85.7,
-   "extra": 3,
-   "shift": 2.6,
-   "speed": 0.9,
+   "mos": 3.2,
+   "heard": "Ay, yo quería que la pancita de rom viviera un eco y que me contestara.",
+   "clear": 87.5,
+   "extra": 1,
+   "shift": 2.2,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.17,
+   "sec": 3.95,
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.2,
-   "syl": 4.8
+   "syl": 6.3,
+   "pick": "r49747023887"
   },
   {
    "i": 54,
@@ -788,7 +811,8 @@
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 5.3,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49710263419"
   },
   {
    "i": 55,
@@ -813,7 +837,8 @@
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 4.3,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 56,
@@ -838,7 +863,8 @@
    "window": 4.21,
    "ru_sec": 3.99,
    "syl_ru": 3.5,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49710263419"
   },
   {
    "i": 57,
@@ -863,7 +889,8 @@
    "window": 4.48,
    "ru_sec": 2.86,
    "syl_ru": 5.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r49710263419"
   },
   {
    "i": 58,
@@ -883,7 +910,8 @@
    "window": 2.46,
    "ru_sec": 2.24,
    "syl_ru": 6.2,
-   "syl": 7.3
+   "syl": 7.3,
+   "pick": "r49710263419"
   },
   {
    "i": 59,
@@ -908,7 +936,8 @@
    "window": 4.31,
    "ru_sec": 4.09,
    "syl_ru": 5.1,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49710263419"
   },
   {
    "i": 60,
@@ -933,7 +962,8 @@
    "window": 3.79,
    "ru_sec": 3.58,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 61,
@@ -955,7 +985,8 @@
    "window": 2.94,
    "ru_sec": 2.71,
    "syl_ru": 2.9,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 62,
@@ -980,7 +1011,8 @@
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 5.4,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 63,
@@ -1005,7 +1037,8 @@
    "window": 5.37,
    "ru_sec": 5.15,
    "syl_ru": 6.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 64,
@@ -1031,7 +1064,8 @@
    "window": 1.66,
    "ru_sec": 1.44,
    "syl_ru": 4.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 65,
@@ -1052,7 +1086,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 66,
@@ -1078,7 +1113,8 @@
    "window": 2.91,
    "ru_sec": 2.69,
    "syl_ru": 4.1,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49710263419"
   },
   {
    "i": 67,
@@ -1098,7 +1134,8 @@
    "window": 4.54,
    "ru_sec": 4.32,
    "syl_ru": 5.1,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 68,
@@ -1119,7 +1156,8 @@
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.4,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 69,
@@ -1144,27 +1182,34 @@
    "window": 4.5,
    "ru_sec": 4.28,
    "syl_ru": 5.1,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r49710263419"
   },
   {
    "i": 75,
    "name": "Пик",
    "t": 189.806,
    "ru": "А теперь опыт! Мне нужна бутылка.",
-   "text": "¡Un experimento! Necesito una botella.",
+   "text": "¡Ahora, un experimento! Necesito una botella.",
+   "takes": [
+    2.46,
+    2.27
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Un experimento necesita una botella.",
-   "clear": 80.0,
-   "extra": 1,
+   "mos": 2.46,
+   "heard": "Ahora, un experimento, necesito una botella.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.81,
-   "tempo": 1.01,
+   "speed": 1.209,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.58,
+   "sec": 2.22,
    "window": 2.58,
    "ru_sec": 1.76,
    "syl_ru": 6.2,
-   "syl": 5.8
+   "syl": 8.1,
+   "pick": "r49747023887"
   },
   {
    "i": 76,
@@ -1189,7 +1234,8 @@
    "window": 4.01,
    "ru_sec": 2.46,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 77,
@@ -1210,47 +1256,60 @@
    "window": 2.67,
    "ru_sec": 1.54,
    "syl_ru": 4.5,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r49710263419"
   },
   {
    "i": 78,
    "name": "Рон",
    "t": 199.305,
    "ru": "Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик!",
-   "text": "¡Grrr-grrr! ¡Glu-glu! ¡La botella ruge! ¡Igualito que mi pancita!",
+   "text": "¡Glu, glu, glu! ¡La botella ruge! ¡Igualito que mi pancita!",
+   "takes": [
+    3.56,
+    3.6
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "GRRRGRGR, gluglu, la botella ruje igualito que mi pancita.",
-   "clear": 54.5,
-   "extra": 3,
+   "mos": 3.6,
+   "heard": "¡Glú, glú, glú! La botella ruje, igualito que mi pancita.",
+   "clear": 90.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.7,
+   "sec": 3.4,
    "window": 5.22,
    "ru_sec": 5.0,
    "syl_ru": 3.2,
-   "syl": 3.6
+   "syl": 5.3,
+   "pick": "r49747023887"
   },
   {
    "i": 79,
    "name": "Пик",
    "t": 204.608,
    "ru": "Молоко перекатывается вместе с пузырьками воздуха. Вот и получается: бур-бур.",
-   "text": "La leche se mueve con burbujitas de aire. Y así sale: grrr-grrr.",
+   "text": "La leche se mueve con burbujitas de aire. Por eso suena así.",
+   "takes": [
+    2.09,
+    2.5
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "La leche se mueve con burbujitas de aire y así sale Herrererer.",
-   "clear": 84.6,
-   "extra": 1,
+   "mos": 2.5,
+   "heard": "La leche se mueve con burbujitas de aire, por eso suena así.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
-   "tempo": 1.05,
+   "speed": 0.8,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.71,
+   "sec": 4.57,
    "window": 4.71,
    "ru_sec": 4.49,
    "syl_ru": 5.8,
-   "syl": 4.0
+   "syl": 4.6,
+   "pick": "r49747023887"
   },
   {
    "i": 80,
@@ -1275,7 +1334,8 @@
    "window": 6.92,
    "ru_sec": 6.7,
    "syl_ru": 5.5,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49710263419"
   },
   {
    "i": 81,
@@ -1300,7 +1360,8 @@
    "window": 3.95,
    "ru_sec": 3.73,
    "syl_ru": 4.3,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 82,
@@ -1325,7 +1386,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 5.1,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 83,
@@ -1350,7 +1412,8 @@
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 5.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 84,
@@ -1375,27 +1438,30 @@
    "window": 6.54,
    "ru_sec": 6.32,
    "syl_ru": 5.2,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 85,
    "name": "Барсик",
    "t": 235.729,
    "ru": "Как будильник для обеда! Бур-р-р — пора кушать!",
-   "text": "¡Como un despertador! Grrr… ¡hora de comer!",
+   "text": "¡Como un despertador! Suena y dice: ¡hora de comer!",
    "src": "kokoro:ef_dora",
-   "heard": "como un despertador, Harry Harry hora de comer.",
-   "clear": 85.7,
-   "extra": 2,
+   "mos": 4.1,
+   "heard": "Como un despertador suena y dice hora de comer.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.9,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.86,
+   "sec": 2.74,
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 6.2,
+   "pick": "r49747023887"
   },
   {
    "i": 86,
@@ -1420,7 +1486,8 @@
    "window": 1.54,
    "ru_sec": 1.32,
    "syl_ru": 5.3,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r49710263419"
   },
   {
    "i": 87,
@@ -1445,7 +1512,8 @@
    "window": 4.05,
    "ru_sec": 3.83,
    "syl_ru": 5.2,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49710263419"
   },
   {
    "i": 93,
@@ -1470,7 +1538,8 @@
    "window": 5.65,
    "ru_sec": 4.03,
    "syl_ru": 4.5,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49710263419"
   },
   {
    "i": 94,
@@ -1495,7 +1564,8 @@
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 3.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 95,
@@ -1520,7 +1590,8 @@
    "window": 4.37,
    "ru_sec": 4.15,
    "syl_ru": 3.9,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49710263419"
   },
   {
    "i": 96,
@@ -1545,7 +1616,8 @@
    "window": 3.76,
    "ru_sec": 3.54,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 97,
@@ -1570,7 +1642,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 6.4,
-   "syl": 7.2
+   "syl": 7.2,
+   "pick": "r49710263419"
   },
   {
    "i": 98,
@@ -1595,7 +1668,8 @@
    "window": 10.8,
    "ru_sec": 2.98,
    "syl_ru": 4.7,
-   "syl": 6.6
+   "syl": 6.6,
+   "pick": "r49710263419"
   },
   {
    "i": 99,
@@ -1616,27 +1690,34 @@
    "window": 6.43,
    "ru_sec": 3.41,
    "syl_ru": 3.2,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r49710263419"
   },
   {
    "i": 100,
    "name": "Рон",
    "t": 284.778,
    "ru": "Ам! Ам! Ам-ам-ам!",
-   "text": "¡Qué rico! ¡Ñam, ñam, ñam!",
+   "text": "¡Qué rico está! ¡Muy rico!",
+   "takes": [
+    3.06,
+    3.31
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "¡Qué rico! ¡Yam, yam, yam!",
-   "clear": 40.0,
-   "extra": 3,
+   "mos": 3.31,
+   "heard": "¡Qué rico está muy rico!",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.74,
+   "sec": 1.77,
    "window": 2.38,
    "ru_sec": 2.16,
    "syl_ru": 2.3,
-   "syl": 3.4
+   "syl": 4.5,
+   "pick": "r49747023887"
   },
   {
    "i": 102,
@@ -1661,7 +1742,8 @@
    "window": 2.77,
    "ru_sec": 2.55,
    "syl_ru": 3.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 107,
@@ -1686,27 +1768,34 @@
    "window": 3.61,
    "ru_sec": 3.38,
    "syl_ru": 4.7,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 108,
    "name": "Барсик",
    "t": 296.73,
    "ru": "А лишний воздух в животике — это лишнее бур-бур.",
-   "text": "Y aire de más en la pancita es grrr-grrr de más.",
+   "text": "Y si hay mucho aire en la pancita, ruge más.",
+   "takes": [
+    4.25,
+    4.0
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "El aire de más en la pancita es gerererererer de más.",
-   "clear": 75.0,
-   "extra": 2,
+   "mos": 4.25,
+   "heard": "Y si hay mucho aire en la pancita, rujeme más.",
+   "clear": 90.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.19,
-   "tempo": 1.08,
-   "over": 0.01,
-   "sec": 3.04,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.47,
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 6.1,
+   "pick": "r49747023887"
   },
   {
    "i": 109,
@@ -1731,7 +1820,8 @@
    "window": 3.33,
    "ru_sec": 3.11,
    "syl_ru": 5.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r49710263419"
   },
   {
    "i": 110,
@@ -1752,27 +1842,34 @@
    "window": 8.8,
    "ru_sec": 5.78,
    "syl_ru": 3.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r49710263419"
   },
   {
    "i": 111,
    "name": "Филя",
    "t": 312.117,
    "ru": "А я жую морковку. Хрум-хрум! Медленно-медленно.",
-   "text": "Y yo mastico una zanahoria. ¡Crac, crac! Despacito, despacito.",
+   "text": "Y yo mastico mi zanahoria, despacito, despacito.",
+   "takes": [
+    3.47,
+    3.43
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "y yo mastico una zanahoria, crack crack despacito despacito",
-   "clear": 77.8,
-   "extra": 2,
-   "shift": 0.0,
+   "mos": 3.47,
+   "heard": "y yo mastico mi zanahoria despacito despacito",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 1.9,
    "speed": 1.0,
-   "tempo": 1.01,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.81,
+   "sec": 3.14,
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 3.9,
-   "syl": 5.5
+   "syl": 5.7,
+   "pick": "r49747023887"
   },
   {
    "i": 112,
@@ -1797,7 +1894,8 @@
    "window": 4.7,
    "ru_sec": 4.48,
    "syl_ru": 4.9,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49710263419"
   },
   {
    "i": 113,
@@ -1822,27 +1920,34 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 2.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 114,
    "name": "Рон",
    "t": 323.817,
    "ru": "Бур-р-р… Ой! Я же поел! Почему опять урчит?",
-   "text": "Grrr… ¡Ay! ¡Pero si ya comí! ¿Por qué ruge otra vez?",
+   "text": "¡Ay! ¡Pero si ya comí! ¿Por qué ruge otra vez?",
+   "takes": [
+    3.75,
+    4.02
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "GRRR, ay, pero si ya comí, porque ruje otra vez.",
-   "clear": 72.7,
-   "extra": 2,
+   "mos": 4.02,
+   "heard": "Ay, pero si ya comí, ¿por qué ruje otra vez?",
+   "clear": 90.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.828,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.64,
+   "sec": 2.75,
    "window": 4.39,
    "ru_sec": 4.17,
    "syl_ru": 2.9,
-   "syl": 3.8
+   "syl": 5.1,
+   "pick": "r49747023887"
   },
   {
    "i": 115,
@@ -1867,7 +1972,8 @@
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 5.6,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49710263419"
   },
   {
    "i": 116,
@@ -1888,7 +1994,8 @@
    "window": 5.44,
    "ru_sec": 5.22,
    "syl_ru": 5.4,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 117,
@@ -1909,7 +2016,8 @@
    "window": 2.5,
    "ru_sec": 2.28,
    "syl_ru": 4.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 118,
@@ -1934,7 +2042,8 @@
    "window": 5.61,
    "ru_sec": 5.39,
    "syl_ru": 5.4,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 119,
@@ -1959,7 +2068,8 @@
    "window": 1.49,
    "ru_sec": 1.27,
    "syl_ru": 5.5,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r49710263419"
   },
   {
    "i": 120,
@@ -1979,7 +2089,8 @@
    "window": 4.52,
    "ru_sec": 4.3,
    "syl_ru": 5.6,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r49710263419"
   },
   {
    "i": 121,
@@ -2005,7 +2116,8 @@
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 3.9,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r49710263419"
   },
   {
    "i": 122,
@@ -2030,7 +2142,8 @@
    "window": 3.96,
    "ru_sec": 3.74,
    "syl_ru": 4.0,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 123,
@@ -2055,7 +2168,8 @@
    "window": 3.94,
    "ru_sec": 3.72,
    "syl_ru": 6.2,
-   "syl": 6.8
+   "syl": 6.8,
+   "pick": "r49710263419"
   },
   {
    "i": 124,
@@ -2080,7 +2194,8 @@
    "window": 4.38,
    "ru_sec": 4.16,
    "syl_ru": 3.8,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 125,
@@ -2105,7 +2220,8 @@
    "window": 4.19,
    "ru_sec": 1.97,
    "syl_ru": 3.5,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 126,
@@ -2130,7 +2246,8 @@
    "window": 3.39,
    "ru_sec": 2.82,
    "syl_ru": 4.3,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r49710263419"
   },
   {
    "i": 131,
@@ -2151,7 +2268,8 @@
    "window": 2.88,
    "ru_sec": 2.66,
    "syl_ru": 4.5,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r49710263419"
   },
   {
    "i": 132,
@@ -2172,27 +2290,34 @@
    "window": 2.17,
    "ru_sec": 1.95,
    "syl_ru": 5.7,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49710263419"
   },
   {
    "i": 133,
    "name": "Пик",
    "t": 383.367,
    "ru": "На бегу можно поперхнуться. И воздуха наглотаешься — пото́м животик бурчит.",
-   "text": "Corriendo te puedes atragantar. Y tragas aire, y luego la pancita ruge.",
+   "text": "Si comes corriendo, te puedes atragantar. Y tragas aire, y la pancita ruge.",
+   "takes": [
+    2.38,
+    1.75
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Corriéndote puedes a tragarantar y tragas aire y luego la pancita ruje.",
-   "clear": 66.7,
-   "extra": 4,
+   "mos": 2.38,
+   "heard": "Si comes corriendo te puedes atragantar y tragas aire y la pancita ruje.",
+   "clear": 92.3,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.88,
-   "tempo": 1.05,
+   "speed": 0.983,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 4.43,
+   "sec": 4.42,
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 5.7,
-   "syl": 5.4
+   "syl": 5.7,
+   "pick": "r49747023887"
   },
   {
    "i": 134,
@@ -2217,7 +2342,8 @@
    "window": 5.71,
    "ru_sec": 2.69,
    "syl_ru": 4.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49710263419"
   },
   {
    "i": 135,
@@ -2238,7 +2364,8 @@
    "window": 3.95,
    "ru_sec": 3.73,
    "syl_ru": 3.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 136,
@@ -2263,7 +2390,8 @@
    "window": 5.38,
    "ru_sec": 5.16,
    "syl_ru": 4.7,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 137,
@@ -2283,7 +2411,8 @@
    "window": 4.39,
    "ru_sec": 4.17,
    "syl_ru": 3.8,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 139,
@@ -2304,27 +2433,34 @@
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 3.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 145,
    "name": "Пик",
    "t": 415.09,
    "ru": "А теперь моя загадка! Без рта, а говорит: Бур-бур, покорми! Что это?",
-   "text": "¡Mi adivinanza! No tiene boca, pero dice: ¡Grrr-grrr, dame de comer! ¿Qué es?",
+   "text": "¡Mi adivinanza! No tiene boca, pero dice: ¡tengo hambre, dame de comer! ¿Qué es?",
+   "takes": [
+    2.48,
+    2.24
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Mi adivinanza, no tiene boca, pero dice ¡Jefe, jefe, jefe, rey, rey, redame de comer! ¿Qué es?",
-   "clear": 78.6,
-   "extra": 6,
-   "shift": 2.5,
-   "speed": 1.182,
+   "mos": 2.48,
+   "heard": "Mi adivinanza, no tiene boca, pero dice, tengo hambre, dame de comer, ¿qué es?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 2.8,
+   "speed": 0.88,
    "tempo": 1.05,
-   "over": 0.0,
-   "sec": 4.25,
+   "over": 0.01,
+   "sec": 4.27,
    "window": 4.26,
    "ru_sec": 4.04,
    "syl_ru": 5.2,
-   "syl": 5.2
+   "syl": 6.1,
+   "pick": "r49747023887"
   },
   {
    "i": 146,
@@ -2349,7 +2485,8 @@
    "window": 3.02,
    "ru_sec": 2.79,
    "syl_ru": 3.2,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 153,
@@ -2370,27 +2507,30 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 5.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 154,
    "name": "Рон",
    "t": 428.908,
    "ru": "Тогда пойдёмте домой! Поиграем в урчалки!",
-   "text": "¡Entonces vamos a casa! ¡A jugar al grrr-grrr!",
+   "text": "¡Entonces vamos a casa! ¡A jugar a las pancitas!",
    "src": "kokoro:ef_dora",
-   "heard": "Entonces vamos a casa a jugar al GRRGRGRGR.",
-   "clear": 77.8,
-   "extra": 1,
+   "mos": 4.1,
+   "heard": "Entonces vamos a casa a jugar a las pancitas.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.88,
+   "sec": 2.94,
    "window": 4.56,
    "ru_sec": 2.94,
    "syl_ru": 4.1,
-   "syl": 3.1
+   "syl": 5.4,
+   "pick": "r49747023887"
   },
   {
    "i": 155,
@@ -2410,7 +2550,8 @@
    "window": 5.49,
    "ru_sec": 5.27,
    "syl_ru": 4.0,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49710263419"
   },
   {
    "i": 156,
@@ -2432,7 +2573,8 @@
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 5.6,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r49710263419"
   },
   {
    "i": 157,
@@ -2452,7 +2594,8 @@
    "window": 3.25,
    "ru_sec": 3.03,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 158,
@@ -2474,7 +2617,8 @@
    "window": 1.61,
    "ru_sec": 1.39,
    "syl_ru": 5.8,
-   "syl": 7.5
+   "syl": 7.5,
+   "pick": "r49710263419"
   },
   {
    "i": 159,
@@ -2499,7 +2643,8 @@
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 4.2,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 160,
@@ -2521,27 +2666,30 @@
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 5.0,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49710263419"
   },
   {
    "i": 161,
    "name": "Рон",
    "t": 452.96,
    "ru": "Булькает! Бур-бур! Как мой живот!",
-   "text": "¡Hace glu-glu! ¡Grrr-grrr! ¡Como mi pancita!",
+   "text": "¡Hace glu, glu, glu! ¡Ruge como mi pancita!",
    "src": "kokoro:ef_dora",
-   "heard": "Hace gluglu, gerererererererererererer como mi pancita.",
-   "clear": 50.0,
-   "extra": 2,
+   "mos": 3.87,
+   "heard": "Hace glu glu glu, ruje como mi pancita.",
+   "clear": 87.5,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.017,
-   "tempo": 1.04,
+   "speed": 0.846,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 3.08,
+   "sec": 2.73,
    "window": 3.09,
    "ru_sec": 2.87,
    "syl_ru": 2.8,
-   "syl": 3.2
+   "syl": 4.8,
+   "pick": "r49747023887"
   },
   {
    "i": 162,
@@ -2567,7 +2715,8 @@
    "window": 1.37,
    "ru_sec": 1.15,
    "syl_ru": 5.2,
-   "syl": 9.4
+   "syl": 9.4,
+   "pick": "r49710263419"
   },
   {
    "i": 163,
@@ -2592,7 +2741,8 @@
    "window": 3.6,
    "ru_sec": 3.38,
    "syl_ru": 5.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r49710263419"
   },
   {
    "i": 164,
@@ -2618,7 +2768,8 @@
    "window": 1.42,
    "ru_sec": 1.2,
    "syl_ru": 5.8,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r49710263419"
   },
   {
    "i": 165,
@@ -2638,7 +2789,8 @@
    "window": 3.26,
    "ru_sec": 3.04,
    "syl_ru": 4.3,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 166,
@@ -2659,7 +2811,8 @@
    "window": 1.33,
    "ru_sec": 1.11,
    "syl_ru": 4.5,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49710263419"
   },
   {
    "i": 167,
@@ -2679,48 +2832,52 @@
    "window": 6.17,
    "ru_sec": 5.96,
    "syl_ru": 4.5,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r49710263419"
   },
   {
    "i": 168,
    "name": "Барсик",
    "t": 473.766,
    "ru": "Животик у щенка?",
-   "text": "¿La pancita de un perrito?",
+   "text": "¿Y la pancita de un perrito?",
    "qrise": 3.0,
    "src": "kokoro:ef_dora",
-   "heard": "¡A pancita de un garito!",
-   "clear": 60.0,
-   "extra": 2,
+   "mos": 3.73,
+   "heard": "y la pancita de un perrito.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.0,
+   "speed": 1.208,
+   "tempo": 1.09,
    "over": 0.0,
-   "sec": 1.17,
+   "sec": 1.39,
    "window": 1.38,
    "ru_sec": 1.16,
    "syl_ru": 5.2,
-   "syl": 7.7
+   "syl": 7.2,
+   "pick": "r49747023887"
   },
   {
    "i": 169,
    "name": "Рон",
    "t": 475.229,
    "ru": "Урчит! Я проверял! Всё утро!",
-   "text": "¡Ruge! ¡Lo comprobé! ¡Toda la mañana!",
+   "text": "¡Ruge! ¡Lo escuché toda la mañana!",
    "src": "kokoro:ef_dora",
-   "heard": "Rujes lo comprobes toda la mañana.",
-   "clear": 66.7,
-   "extra": 2,
+   "heard": "Ruje lo escuché toda la mañana.",
+   "clear": 83.3,
+   "extra": 1,
    "shift": 0.0,
    "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.17,
+   "sec": 2.07,
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 3.3,
-   "syl": 5.5
+   "syl": 5.8,
+   "pick": "r49747023887"
   },
   {
    "i": 170,
@@ -2741,27 +2898,30 @@
    "window": 1.85,
    "ru_sec": 1.63,
    "syl_ru": 4.9,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r49710263419"
   },
   {
    "i": 171,
    "name": "Рон",
    "t": 480.22,
    "ru": "Урчит! Громче всех! Бур-р-р!",
-   "text": "¡Ruge! ¡Más fuerte que todos! ¡Grrr!",
+   "text": "¡Ruge! ¡Más fuerte que todas!",
    "src": "kokoro:ef_dora",
-   "heard": "Ruge más fuerte que todos Geriariere.",
-   "clear": 83.3,
-   "extra": 1,
+   "mos": 4.17,
+   "heard": "Ruge más fuerte que todas.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.9,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.39,
+   "sec": 2.0,
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 2.1,
-   "syl": 3.3
+   "syl": 4.0,
+   "pick": "r49747023887"
   },
   {
    "i": 177,
@@ -2781,7 +2941,8 @@
    "window": 1.9,
    "ru_sec": 1.68,
    "syl_ru": 5.9,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r49710263419"
   },
   {
    "i": 178,
@@ -2801,7 +2962,8 @@
    "window": 4.54,
    "ru_sec": 4.32,
    "syl_ru": 4.9,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49710263419"
   },
   {
    "i": 179,
@@ -2821,7 +2983,8 @@
    "window": 5.08,
    "ru_sec": 4.86,
    "syl_ru": 3.9,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r49710263419"
   },
   {
    "i": 180,
@@ -2841,27 +3004,34 @@
    "window": 4.49,
    "ru_sec": 4.27,
    "syl_ru": 5.4,
-   "syl": 6.5
+   "syl": 6.5,
+   "pick": "r49710263419"
   },
   {
    "i": 181,
    "name": "Барсик",
    "t": 503.067,
    "ru": "Внутри перекатываются водичка и пузырьки воздуха. Вот и бур-бур, как в бутылке!",
-   "text": "Adentro se mueven el agüita y las burbujitas de aire. ¡Ahí está el grrr-grrr, como en la botella!",
+   "text": "Adentro se mueven el agüita y las burbujitas de aire. ¡Y suenan como en la botella!",
+   "takes": [
+    3.4,
+    3.79
+   ],
    "src": "kokoro:ef_dora",
-   "heard": "Dentro se mueven el agüita y las burbujitas de aire. Ahí está el Gerrariere Gerrariere como en la botella.",
-   "clear": 84.2,
-   "extra": 3,
+   "mos": 3.79,
+   "heard": "Adentro se mueven el aguita y las burbujitas de aire y suenan como en la botella.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.322,
+   "speed": 1.0,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.93,
+   "sec": 4.8,
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.5,
-   "syl": 6.3
+   "syl": 6.0,
+   "pick": "r49747023887"
   },
   {
    "i": 182,
@@ -2881,7 +3051,8 @@
    "window": 5.21,
    "ru_sec": 4.99,
    "syl_ru": 3.6,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r49710263419"
   },
   {
    "i": 183,
@@ -2901,7 +3072,8 @@
    "window": 6.2,
    "ru_sec": 5.98,
    "syl_ru": 4.7,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 184,
@@ -2921,7 +3093,8 @@
    "window": 4.8,
    "ru_sec": 4.58,
    "syl_ru": 4.1,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r49710263419"
   },
   {
    "i": 185,
@@ -2941,7 +3114,8 @@
    "window": 3.08,
    "ru_sec": 2.85,
    "syl_ru": 4.2,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49710263419"
   },
   {
    "i": 186,
@@ -2961,7 +3135,8 @@
    "window": 4.08,
    "ru_sec": 3.87,
    "syl_ru": 4.7,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 187,
@@ -2981,7 +3156,8 @@
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 6.5,
-   "syl": 6.7
+   "syl": 6.7,
+   "pick": "r49710263419"
   },
   {
    "i": 188,
@@ -3001,7 +3177,8 @@
    "window": 4.21,
    "ru_sec": 2.59,
    "syl_ru": 5.0,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r49710263419"
   },
   {
    "i": 189,
@@ -3021,7 +3198,8 @@
    "window": 3.05,
    "ru_sec": 2.83,
    "syl_ru": 3.9,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r49710263419"
   },
   {
    "i": 190,
@@ -3041,7 +3219,8 @@
    "window": 2.07,
    "ru_sec": 1.55,
    "syl_ru": 6.5,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 191,
@@ -3061,7 +3240,8 @@
    "window": 3.47,
    "ru_sec": 2.95,
    "syl_ru": 3.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 192,
@@ -3081,7 +3261,8 @@
    "window": 3.02,
    "ru_sec": 2.8,
    "syl_ru": 3.9,
-   "syl": 6.0
+   "syl": 6.0,
+   "pick": "r49710263419"
   },
   {
    "i": 194,
@@ -3102,7 +3283,8 @@
    "window": 3.88,
    "ru_sec": 3.66,
    "syl_ru": 4.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r49710263419"
   },
   {
    "i": 198,
@@ -3122,7 +3304,8 @@
    "window": 2.07,
    "ru_sec": 1.85,
    "syl_ru": 6.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r49710263419"
   },
   {
    "i": 199,
@@ -3142,7 +3325,8 @@
    "window": 6.04,
    "ru_sec": 4.22,
    "syl_ru": 4.7,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r49710263419"
   },
   {
    "i": 200,
@@ -3162,10 +3346,11 @@
    "window": 7.22,
    "ru_sec": 5.71,
    "syl_ru": 6.0,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r49710263419"
   }
  ],
- "mos_avg": 3.36,
+ "mos_avg": 3.37,
  "takes": 2,
  "qrise": 3.0,
  "q_rise": [
@@ -3184,5 +3369,9 @@
   168,
   170,
   194
- ]
+ ],
+ "picks": {
+  "r49747023887": 26,
+  "r49710263419": 112
+ }
 }

@@ -1,14 +1,14 @@
 # Дубляж 66b → es
 
-Реплик 138, озвучено 138, понято в среднем 89.7%; плохо понятых 28: [3, 11, 12, 14, 24, 25, 26, 28, 29, 42, 43, 48, 58, 78, 85, 100, 108, 111, 114, 120, 133, 145, 154, 155, 161, 168, 169, 181]; ускорено больше ×1,15: [42]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 232.5 мин.
+Реплик 138, озвучено 138, понято в среднем 93.6%; плохо понятых 11: [3, 11, 12, 24, 26, 28, 29, 43, 58, 120, 155]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 232.5 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.36. Подъём вопросов +3.0 пт: [54, 61, 64, 66, 117, 121, 156, 158, 160, 162, 164, 166, 168, 170, 194].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.37. Подъём вопросов +3.0 пт: [54, 61, 64, 66, 117, 121, 156, 158, 160, 162, 164, 166, 168, 170, 194].
 
-Темп: по-русски 4.5 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 1.01 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [26, 29, 42, 98, 158, 162, 168, 181].
+Темп: по-русски 4.5 слог/с, здесь 5.5 слог/с; реплика длиннее русской в 0.98 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [26, 28, 29, 42, 98, 158, 162].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
-| 3 | Рон | Бур-р-р… Ой! Кто это бурчит? | Grrr… ¡Ay! ¿Quién ruge así? | 40.0 | 5 | 0.828 | 1.0 | 2.31 (2.85) | que de riera hay quien ruje así. |
+| 3 | Рон | Бур-р-р… Ой! Кто это бурчит? | ¡Ay! ¿Qué ruido es ese? ¿Quién ruge así? | 75.0 | 3 | 0.828 | 1.0 | 2.41 (2.85) | Ay que el oído es ese quien ruje así. |
 | 4 | Филя | Слышите? Это у Рона в животе урчит! | ¿Oyen? ¡Es la pancita de Ron, que ruge! | 100.0 | 0 | 0.9 | 1.0 | 2.55 (3.0) | Oyen es la pancita de ron que ruge. |
 | 5 | Барсик | Почему в животе урчит? Вот это загадка! | ¿Por qué ruge la pancita? ¡Qué misterio! | 85.7 | 1 | 1.0 | 1.0 | 2.32 (2.83) | ¿Por qué ruje la pancita? ¡Qué misterio! |
 | 6 | Пик | А вы как думаете, ребята? | ¿Qué piensan, niños? | 100.0 | 0 | 0.88 | 1.0 | 1.73 (1.55) | ¿Qué piensan niños? |
@@ -17,28 +17,28 @@
 | 9 | Топа | А может, Рон просто голодный? Животик пустой! | ¿O será que Ron tiene hambre? ¡La pancita está vacía! | 100.0 | 0 | 0.9 | 1.0 | 3.24 (3.87) | ¿O será que Ron tiene hambre la pancita está vacía? |
 | 10 | Пик | Три догадки! Проверим каждую. Сначала догадка Рона. | ¡Tres ideas! Probemos cada una. Primero, la de Ron. | 100.0 | 0 | 0.88 | 1.0 | 3.19 (3.01) | Tres ideas probemos cada una. Primero la de Ron. |
 | 11 | Барсик | Рон, котята мурлычут вот так. Мур-мур-мур… | Ron, los gatitos ronronean así. Ronrón, ronrón… | 57.1 | 2 | 0.92 | 1.0 | 3.37 (2.97) | Ron, los gatitos ronronan así. Ronronronronron. |
-| 12 | Рон | Бур-р-р… Буль! | ¡Me toca! Grrr… ¡glu! | 50.0 | 1 | 0.924 | 1.01 | 1.84 (1.61) | Me toca heririririgloos. |
-| 14 | Топа | Не похоже! У Барсика мур. А у Рона бур и буль! | ¡No se parece! Barsik hace ronrón. ¡Y Ron hace grrr y glu! | 66.7 | 2 | 1.0 | 1.0 | 3.91 (3.87) | No se parece, Barsic hace ronron y ron hace herereriglu. |
+| 12 | Рон | Бур-р-р… Буль! | ¡Ahora yo! ¡Glu, glu, glu! | 80.0 | 2 | 0.92 | 1.0 | 1.58 (1.61) | Ajo de yo, glu, glu, glu. |
+| 14 | Топа | Не похоже! У Барсика мур. А у Рона бур и буль! | ¡No se parece! Barsik ronronea. ¡Y la pancita de Ron ruge! | 90.9 | 1 | 0.846 | 1.0 | 4.02 (3.87) | No se parece, Barsic Ronronea y la pancita de Ron Ruge. |
 | 15 | Барсик | И котёнок в живот не поместится. Я котёнок — и то почти с Рона! | Y un gatito no cabe en la pancita. ¡Yo soy gatito y soy casi como Ron! | 100.0 | 0 | 1.0 | 1.0 | 4.37 (4.89) | Y un gatito no cabe en la pancita, yo soy gatito y soy casi como Ron. |
 | 16 | Пик | Котёнка в животе нет. Догадка Рона не подошла. | No hay gatito en la pancita. La idea de Ron no sirve. | 91.7 | 1 | 1.007 | 1.0 | 2.98 (2.77) | No hay gatito en la pancita, la idea de Ron nos sirve. |
 | 17 | Рон | Эх! А я хотел поить котёнка молочком. Прямо через рот! | ¡Ay! Yo quería darle lechita al gatito. ¡Directo por la boca! | 100.0 | 0 | 0.9 | 1.0 | 3.44 (4.05) | Ay yo quería darle lechita al gatito directo por la boca. |
 | 23 | Барсик | Мы мурлычем горлышком. А тут урчит животик. Это совсем другой звук. | Ronroneamos con la garganta. Aquí ruge la pancita. Es otro sonido. | 90.9 | 1 | 0.9 | 1.0 | 4.14 (4.92) | Rondroneamos con la garganta, aquí ruge la pancita, es otro sonido. |
-| 24 | Пик | Теперь догадка Фили. Эхо! | Ahora, la de Filya. ¡El eco! | 66.7 | 2 | 0.81 | 1.0 | 2.2 (1.8) | Ahora la de Filsia el Echo. |
-| 25 | Филя | Помните? Ау! | ¿Se acuerdan? ¡Hola, hola! | 50.0 | 2 | 0.92 | 1.08 | 1.58 (1.35) | Si acusan, hola hola. |
+| 24 | Пик | Теперь догадка Фили. Эхо! | Ahora, la idea de Filya: ¡el eco! | 71.4 | 2 | 0.81 | 1.0 | 2.32 (1.8) | Ahora la idea de Figia, el teco. |
+| 25 | Филя | Помните? Ау! | ¿Se acuerdan del eco? ¡Hola! | 100.0 | 0 | 1.19 | 1.0 | 1.56 (1.35) | ¡Se acuerdan del eco! ¡Hola! |
 | 26 | Барсик | Ау… | …hola… hola… | 0.0 | 1 | 1.45 | 1.0 | 0.72 (0.51) | ¡Golahole! |
 | 27 | Филя | Вот! Ведро пустое — и эхо отвечает. А у Рона животик тоже пустой! | ¡Ven! El balde está vacío y el eco responde. ¡Y la pancita de Ron también! | 100.0 | 0 | 0.828 | 1.0 | 4.9 (5.18) | ven el balde está vacío y el eco responde y la pancita de ron también. |
-| 28 | Филя | Животик, ау! | ¡Pancita! ¡Hola, hola! | 66.7 | 1 | 0.957 | 1.0 | 1.42 (1.25) | Pansita, hola, hola. |
-| 29 | Рон | Бур-р-р… | ¡Uy, no! Grrr… | 66.7 | 1 | 1.363 | 1.11 | 0.95 (0.73) | Uy no, Jederiere. |
+| 28 | Филя | Животик, ау! | ¡Pancita, pancita! ¡Hola! | 66.7 | 1 | 1.412 | 1.0 | 1.12 (1.25) | ¡Ancita pancita, hola! |
+| 29 | Рон | Бур-р-р… | ¡Uy! ¡Ruge! | 0.0 | 2 | 1.256 | 1.0 | 0.73 (0.73) | ¡Hoy ruja! |
 | 34 | Топа | Эхо отвечает теми же словами. Филя сказал: Ау. А животик ответил: Бур! | El eco responde con las mismas palabras. Filya dijo: Hola. ¡Y la pancita respondió: grrr! | 93.3 | 1 | 0.828 | 1.0 | 6.64 (6.98) | El eco responde con las mismas palabras. Fidia dijo, hola, y la pancita respondió, GRRR. |
 | 35 | Пик | Ещё одна проверка. Рон, помолчи. Ни звука! | Una prueba más. Ron, guarda silencio. ¡Ni un ruidito! | 100.0 | 0 | 0.88 | 1.07 | 3.3 (3.08) | Una prueba más. Ron guarda silencio, ni un ruidito. |
 | 36 | Рон | Молчу! Совсем молчу! Я самый молчаливый щенок на свете! | ¡Me callo! ¡Me callo del todo! ¡Soy el perrito más callado del mundo! | 100.0 | 0 | 1.0 | 1.0 | 3.66 (4.25) | Me callo, me callo del todo, soy el perrito más callado del mundo. |
-| 42 | Пик | Т-с-с… | Shhh… silencio… | 50.0 | 5 | 1.45 | 1.28 | 0.85 (0.64) | Y si ha hecho chan silencio. |
-| 43 | Рон | Бур-р-р… Буль-буль… | Uy… grrr… glu-glu… | 50.0 | 4 | 0.8 | 1.0 | 2.04 (2.02) | Oí, ¡haz arrearar a glu glu! |
+| 42 | Пик | Т-с-с… | ¡Silencio todos! | 100.0 | 1 | 1.251 | 1.12 | 0.85 (0.64) | Silencio a todos. |
+| 43 | Рон | Бур-р-р… Буль-буль… | ¡Uy! Mi pancita hace glu, glu, glu. | 71.4 | 2 | 0.846 | 1.0 | 2.15 (2.02) | Oye, me pancita hace glu glu glu. |
 | 44 | Филя | Рон молчит, а животик всё равно урчит! | ¡Ron está callado, pero su pancita ruge igual! | 87.5 | 1 | 1.0 | 1.0 | 2.83 (2.98) | Ron está callado pero su pancita rujo igual. |
 | 45 | Пик | Эху нужен звук. Сначала крикнешь — пото́м эхо ответит. А животик урчит сам, без крика. | El eco necesita un sonido: primero gritas, y responde. La pancita ruge sola, sin gritos. | 93.3 | 1 | 0.958 | 1.01 | 5.42 (5.2) | El eco necesita un sonido, primero gritas y responde, la pancita ruge solas sin gritos. |
 | 46 | Барсик | И эхо живёт там, где твёрдо. А животик мягкий. Мягкое звук ловит! | El eco vive en lo duro. La pancita es blandita. ¡Y lo blando atrapa el sonido! | 100.0 | 0 | 0.9 | 1.0 | 4.67 (5.27) | El eco vive en lo duro, la pancita es blandita y lo blando atrapa el sonido. |
 | 47 | Пик | Догадка Фили не подошла. | La idea de Filya no sirve. | 83.3 | 1 | 1.033 | 1.02 | 1.65 (1.43) | La idea de filia no sirve. |
-| 48 | Филя | Эх! А я хотел, чтобы у Рона в животе жило эхо. Ау — бур! | ¡Ay! Yo quería que en la pancita de Ron viviera un eco. Hola… ¡grrr! | 85.7 | 3 | 0.9 | 1.0 | 4.17 (4.48) | Ay yo quería que en la pancita de rom viviera un eco, o la GRRR. |
+| 48 | Филя | Эх! А я хотел, чтобы у Рона в животе жило эхо. Ау — бур! | ¡Ay! Yo quería que en la pancita de Ron viviera un eco. ¡Y que me contestara! | 87.5 | 1 | 1.0 | 1.0 | 3.95 (4.48) | Ay, yo quería que la pancita de rom viviera un eco y que me contestara. |
 | 54 | Пик | Осталась догадка Топы. Рон, ты сегодня завтракал? | Queda la idea de Topa. Ron, ¿desayunaste hoy? | 100.0 | 0 | 0.88 | 1.0 | 3.09 (3.04) | Queda la idea de topa, Ron desayunaste hoy. |
 | 55 | Рон | Нет! Я с самого утра бегал во дворе. Некогда было! | ¡No! Estuve corriendo en el patio desde temprano. ¡No tuve tiempo! | 100.0 | 0 | 1.0 | 1.0 | 3.74 (3.92) | No, estuve corriendo en el patio desde temprano, no tuve tiempo. |
 | 56 | Топа | Вот! Давно не кушал. Животик пустой — и урчит. | ¡Ven! Hace mucho que no come. Pancita vacía, y ruge. | 90.0 | 1 | 0.828 | 1.0 | 3.66 (3.99) | Ben hace mucho que no come, pancita vacía y ruge. |
@@ -55,17 +55,17 @@
 | 67 | Пик | Мы его глотаем. Когда кушаем и пьём, немножко воздуха проскакивает внутрь. | Lo tragamos. Cuando comemos y tomamos, un poquito de aire se cuela adentro. | 84.6 | 1 | 0.88 | 1.01 | 4.58 (4.32) | lo tragamos cuando comemos y tomamos un poquito de aire secuela adentro. |
 | 68 | Пик | А если болтать с полным ртом — воздуха проскочит ещё больше. | Y si hablas con la boca llena, se cuela todavía más aire. | 100.0 | 0 | 0.976 | 1.0 | 3.4 (3.32) | Y si hablas con la boca llena, se cuela todavía más aire. |
 | 69 | Рон | А я люблю болтать за едой! Значит, у меня в животе целое облако! | ¡Y a mí me encanta hablar comiendo! ¡Tengo una nube entera en la pancita! | 100.0 | 0 | 1.0 | 1.0 | 4.04 (4.28) | Y a mí me encanta hablar comiendo, tengo una nube entera en la pancita. |
-| 75 | Пик | А теперь опыт! Мне нужна бутылка. | ¡Un experimento! Necesito una botella. | 80.0 | 1 | 0.81 | 1.01 | 2.58 (1.76) | Un experimento necesita una botella. |
+| 75 | Пик | А теперь опыт! Мне нужна бутылка. | ¡Ahora, un experimento! Necesito una botella. | 100.0 | 0 | 1.209 | 1.0 | 2.22 (1.76) | Ahora, un experimento, necesito una botella. |
 | 76 | Пик | Внизу немножко молока. А сверху воздух. | Abajo hay un poquito de leche. Y arriba, aire. | 100.0 | 0 | 0.8 | 1.0 | 3.1 (2.46) | Abajo hay un poquito de leche y arriba aire. |
 | 77 | Пик | Рон, попрыгай с бутылкой! | ¡Ron, salta con la botella! | 100.0 | 0 | 0.8 | 1.0 | 2.09 (1.54) | Ron, salta con la botella. |
-| 78 | Рон | Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик! | ¡Grrr-grrr! ¡Glu-glu! ¡La botella ruge! ¡Igualito que mi pancita! | 54.5 | 3 | 0.92 | 1.0 | 4.7 (5.0) | GRRRGRGR, gluglu, la botella ruje igualito que mi pancita. |
-| 79 | Пик | Молоко перекатывается вместе с пузырьками воздуха. Вот и получается: бур-бур. | La leche se mueve con burbujitas de aire. Y así sale: grrr-grrr. | 84.6 | 1 | 1.0 | 1.05 | 4.71 (4.49) | La leche se mueve con burbujitas de aire y así sale Herrererer. |
+| 78 | Рон | Бур-бур! Буль-буль! Бутылка урчит! Совсем как мой животик! | ¡Glu, glu, glu! ¡La botella ruge! ¡Igualito que mi pancita! | 90.0 | 1 | 0.9 | 1.0 | 3.4 (5.0) | ¡Glú, glú, glú! La botella ruje, igualito que mi pancita. |
+| 79 | Пик | Молоко перекатывается вместе с пузырьками воздуха. Вот и получается: бур-бур. | La leche se mueve con burbujitas de aire. Por eso suena así. | 100.0 | 0 | 0.8 | 1.0 | 4.57 (4.49) | La leche se mueve con burbujitas de aire, por eso suena así. |
 | 80 | Пик | В животике так же. Только он не прыгает, как Рон. Он сжимается — и внутри перекатываются водичка и пузырьки воздуха. | En la pancita es igual. Pero no salta como Ron. Se aprieta, y adentro se mueven el agüita y las burbujitas de aire. | 95.7 | 1 | 0.88 | 1.02 | 6.91 (6.7) | En la pancita es igual, pero no salta como ron. Se aprieta y adentro se mueven el agujita y las burbujitas de aire. |
 | 81 | Топа | А почему у Рона так громко? Прямо на всю кухню! | ¿Por qué la de Ron suena tan fuerte? ¡Se oye en toda la cocina! | 85.7 | 1 | 1.0 | 1.0 | 3.62 (3.73) | porque la de Ron suena tan fuerte, se oye en toda la cocina. |
 | 82 | Пик | А вот тут твоя догадка, Топа. Когда животик пустой, он всё равно сжимается. | Aquí entra tu idea, Topa. Cuando la pancita está vacía, igual se aprieta. | 100.0 | 0 | 0.88 | 1.0 | 4.67 (4.48) | Aquí entra tu idea topa, cuando la pancita está vacía igual se aprieta. |
 | 83 | Пик | Он делает уборку. Собирает последние крошки и толкает дальше. | Está haciendo limpieza. Junta las últimas migas y las empuja. | 100.0 | 0 | 0.88 | 1.06 | 3.84 (3.6) | Está haciendo limpieza, junta las últimas migas y las empuja. |
 | 84 | Пик | Еды внутри мало, а воздуха больше. Поэтому пустой животик урчит громче. Это сигнал: пора покушать! | Adentro hay poca comida y más aire. Por eso la pancita vacía ruge más fuerte. Es una señal: ¡hora de comer! | 95.2 | 1 | 0.88 | 1.01 | 6.59 (6.32) | Adentro hay poca comida y más aire, por eso la pancita vacía ruje más fuerte. Es una señal hora de comer. |
-| 85 | Барсик | Как будильник для обеда! Бур-р-р — пора кушать! | ¡Como un despertador! Grrr… ¡hora de comer! | 85.7 | 2 | 0.9 | 1.0 | 2.86 (3.22) | como un despertador, Harry Harry hora de comer. |
+| 85 | Барсик | Как будильник для обеда! Бур-р-р — пора кушать! | ¡Como un despertador! Suena y dice: ¡hora de comer! | 100.0 | 0 | 1.0 | 1.0 | 2.74 (3.22) | Como un despertador suena y dice hora de comer. |
 | 86 | Пик | Догадка Топы верная! | ¡La idea de Topa es correcta! | 100.0 | 0 | 1.147 | 1.1 | 1.55 (1.32) | La idea de topa es correcta. |
 | 87 | Топа | Ура! Я угадал! Мой животик всегда знает, когда пора обедать! | ¡Hurra! ¡Adiviné! ¡Mi pancita siempre sabe cuándo es hora de comer! | 90.9 | 1 | 1.0 | 1.0 | 3.62 (3.83) | Urra adiviné, mi pancita siempre sabe cuándo es hora de comer. |
 | 93 | Рон | Тогда я скорее съем свой бутерброд! Пусть животик не волнуется! | ¡Entonces me como mi sándwich ya! ¡Que mi pancita no se preocupe! | 100.0 | 0 | 1.0 | 1.0 | 3.68 (4.03) | Entonces me como mi sandwich ya, que mi pancita no se preocupe. |
@@ -75,16 +75,16 @@
 | 97 | Пик | Микробы попадут в животик — и животик может заболеть. | Si los microbios llegan a la pancita, la pancita se puede enfermar. | 100.0 | 0 | 1.194 | 1.1 | 3.05 (2.83) | Si los microbios llegan a la pancita, la pancita se puede enfermar. |
 | 98 | Барсик | Поэтому перед едой всегда моем лапки. С мылом! | Por eso, antes de comer, siempre nos lavamos las patitas. ¡Con jabón! | 100.0 | 0 | 1.315 | 1.0 | 3.2 (2.98) | Por eso, antes de comer, siempre nos lavamos las patitas con jabón. |
 | 99 | Рон | Помыл! С мылом! Лапки чистые-пречистые! | ¡Ya me las lavé! ¡Con jabón! ¡Patitas limpias, limpiecitas! | 100.0 | 0 | 0.828 | 1.0 | 3.7 (3.41) | Ya me las lavé con jabón, patitas limpias limpiecitas. |
-| 100 | Рон | Ам! Ам! Ам-ам-ам! | ¡Qué rico! ¡Ñam, ñam, ñam! | 40.0 | 3 | 0.9 | 1.0 | 1.74 (2.16) | ¡Qué rico! ¡Yam, yam, yam! |
+| 100 | Рон | Ам! Ам! Ам-ам-ам! | ¡Qué rico está! ¡Muy rico! | 100.0 | 0 | 0.9 | 1.0 | 1.77 (2.16) | ¡Qué rico está muy rico! |
 | 102 | Топа | Рон, ты глотаешь, как пылесос! | ¡Ron, tragas como una aspiradora! | 100.0 | 0 | 0.9 | 1.0 | 2.15 (2.55) | Ron tragas como una aspiradora. |
 | 107 | Пик | Не торопись, Рон! Кто глотает быстро, тот глотает и воздух. | ¡No te apures, Ron! El que traga rápido también traga aire. | 100.0 | 0 | 0.88 | 1.01 | 3.6 (3.38) | No te apures, Ron, el que traga rápido también traga aire. |
-| 108 | Барсик | А лишний воздух в животике — это лишнее бур-бур. | Y aire de más en la pancita es grrr-grrr de más. | 75.0 | 2 | 1.19 | 1.08 | 3.04 (2.8) | El aire de más en la pancita es gerererererer de más. |
+| 108 | Барсик | А лишний воздух в животике — это лишнее бур-бур. | Y si hay mucho aire en la pancita, ruge más. | 90.0 | 1 | 1.0 | 1.0 | 2.47 (2.8) | Y si hay mucho aire en la pancita, rujeme más. |
 | 109 | Пик | Откусываем маленький кусочек. И жуём хорошо-хорошо. | Mordemos un pedacito. Y masticamos muy, muy bien. | 100.0 | 0 | 0.88 | 1.02 | 3.33 (3.11) | Mordemos un pedacito y masticamos muy, muy bien. |
 | 110 | Рон | Жую. Раз, два, три, четыре, пять… Ой, как вкусно, когда не торопишься! | Mastico. Uno, dos, tres, cuatro, cinco… ¡Uy, qué rico cuando no te apuras! | 92.3 | 1 | 0.8 | 1.0 | 5.11 (5.78) | Mástico, uno, dos, tres, cuatro, cinco, ui, que rico cuando no te apuras. |
-| 111 | Филя | А я жую морковку. Хрум-хрум! Медленно-медленно. | Y yo mastico una zanahoria. ¡Crac, crac! Despacito, despacito. | 77.8 | 2 | 1.0 | 1.01 | 3.81 (3.6) | y yo mastico una zanahoria, crack crack despacito despacito |
+| 111 | Филя | А я жую морковку. Хрум-хрум! Медленно-медленно. | Y yo mastico mi zanahoria, despacito, despacito. | 100.0 | 0 | 1.0 | 1.0 | 3.14 (3.6) | y yo mastico mi zanahoria despacito despacito |
 | 112 | Филя | Хорошо прожёванное легче проглотить. И животику легче работать. | Lo bien masticado se traga más fácil. Y la pancita trabaja más fácil. | 100.0 | 0 | 1.0 | 1.0 | 4.23 (4.48) | Lo bien masticado se traga más fácil y la pancita trabaja más fácil. |
 | 113 | Рон | Ох! Наелся! Животик полный! | ¡Uf! ¡Estoy lleno! ¡La pancita está llena! | 100.0 | 0 | 0.9 | 1.0 | 2.47 (2.72) | ¡Uf! Estoy lleno, la pancita está llena. |
-| 114 | Рон | Бур-р-р… Ой! Я же поел! Почему опять урчит? | Grrr… ¡Ay! ¡Pero si ya comí! ¿Por qué ruge otra vez? | 72.7 | 2 | 0.828 | 1.0 | 3.64 (4.17) | GRRR, ay, pero si ya comí, porque ruje otra vez. |
+| 114 | Рон | Бур-р-р… Ой! Я же поел! Почему опять урчит? | ¡Ay! ¡Pero si ya comí! ¿Por qué ruge otra vez? | 90.0 | 1 | 0.828 | 1.0 | 2.75 (4.17) | Ay, pero si ya comí, ¿por qué ruje otra vez? |
 | 115 | Пик | Животик работает! Он сжимается и проталкивает завтрак дальше. | ¡La pancita está trabajando! Se aprieta y empuja el desayuno. | 100.0 | 0 | 0.965 | 1.03 | 3.6 (3.38) | La pancita está trabajando, se aprieta y empuja el desayuno. |
 | 116 | Пик | Еда, водичка и воздух перекатываются. Вот и бур-бур. Только ти́ше, чем у голодного. | La comida, el agüita y el aire se mueven. Ahí está el grrr-grrr. Pero más bajito que con hambre. | 90.0 | 1 | 1.074 | 1.08 | 5.45 (5.22) | La comida, el aguita y el aire se mueven, ahí está el gerrererer, pero más bajito que con hambre. |
 | 117 | Топа | Значит, урчит не только от голода? | ¿Entonces no ruge solo por hambre? | 83.3 | 1 | 1.0 | 1.0 | 2.24 (2.28) | Entonces no rujes solo por hambre. |
@@ -99,38 +99,38 @@
 | 126 | Рон | Съем яблоко прямо на бегу! Так быстрее! | ¡Me como la manzana corriendo! ¡Así es más rápido! | 100.0 | 0 | 1.0 | 1.0 | 2.93 (2.82) | Me como la manzana corriendo, así es más rápido. |
 | 131 | Рон | Бух! Хорошо, что я не успел откусить! | ¡Pum! ¡Menos mal que no alcancé a morder! | 100.0 | 0 | 0.9 | 1.0 | 2.33 (2.66) | Pum, menos mal que no alcance a morder. |
 | 132 | Барсик | Вот поэтому на бегу не едим, Рон! | ¡Por eso no se come corriendo, Ron! | 100.0 | 0 | 1.224 | 1.0 | 2.02 (1.95) | Por eso no se come corriendo ron. |
-| 133 | Пик | На бегу можно поперхнуться. И воздуха наглотаешься — пото́м животик бурчит. | Corriendo te puedes atragantar. Y tragas aire, y luego la pancita ruge. | 66.7 | 4 | 0.88 | 1.05 | 4.43 (4.21) | Corriéndote puedes a tragarantar y tragas aire y luego la pancita ruje. |
+| 133 | Пик | На бегу можно поперхнуться. И воздуха наглотаешься — пото́м животик бурчит. | Si comes corriendo, te puedes atragantar. Y tragas aire, y la pancita ruge. | 92.3 | 1 | 0.983 | 1.02 | 4.42 (4.21) | Si comes corriendo te puedes atragantar y tragas aire y la pancita ruje. |
 | 134 | Барсик | Кушаем сидя. Спокойно и не торопясь. | Comemos sentados. Tranquilos y sin prisa. | 100.0 | 0 | 1.0 | 1.0 | 2.61 (2.69) | comemos sentados, tranquilos y sin prisa. |
 | 135 | Рон | Сижу и жую. Не тороплюсь. Вкусно-вкусно! | Sentado y masticando. Sin prisa. ¡Qué rico, qué rico! | 100.0 | 0 | 0.9 | 1.0 | 3.27 (3.73) | sentado y masticando sin prisa, que rico, que rico. |
 | 136 | Филя | Пока Рон жуёт, загадка! Не будильник, а напоминает: пора обедать! Что это? | Mientras Ron mastica, ¡adivinanza! No es despertador, pero avisa: ¡hora de comer! ¿Qué es? | 100.0 | 0 | 1.0 | 1.0 | 5.21 (5.16) | Mientras Ron mastica adivinanza, no es despertador pero avisa hora de comer qué es. |
 | 137 | Рон | Я знаю! Это Топа! Он всегда первый кричит: Обедать! | ¡Ya sé! ¡Es Topa! ¡Siempre es el primero en gritar: a comer! | 83.3 | 1 | 0.9 | 1.0 | 3.23 (4.17) | Ya sé, estopa, siempre es el primero en gritar a comer. |
 | 139 | Топа | Ну да, я напоминаю. Но правильный ответ — животик! | Bueno, sí, yo aviso. ¡Pero es la pancita! | 100.0 | 0 | 0.9 | 1.0 | 2.53 (4.23) | Bueno, sí, yo aviso, pero es la pancita. |
-| 145 | Пик | А теперь моя загадка! Без рта, а говорит: Бур-бур, покорми! Что это? | ¡Mi adivinanza! No tiene boca, pero dice: ¡Grrr-grrr, dame de comer! ¿Qué es? | 78.6 | 6 | 1.182 | 1.05 | 4.25 (4.04) | Mi adivinanza, no tiene boca, pero dice ¡Jefe, jefe, jefe, rey, rey, redame de comer! ¿Qué es? |
+| 145 | Пик | А теперь моя загадка! Без рта, а говорит: Бур-бур, покорми! Что это? | ¡Mi adivinanza! No tiene boca, pero dice: ¡tengo hambre, dame de comer! ¿Qué es? | 100.0 | 0 | 0.88 | 1.05 | 4.27 (4.04) | Mi adivinanza, no tiene boca, pero dice, tengo hambre, dame de comer, ¿qué es? |
 | 146 | Рон | Я знаю! Чайник! Он тоже шумит! | ¡Ya sé! ¡La tetera! ¡También hace ruido! | 100.0 | 0 | 0.9 | 1.0 | 2.47 (2.79) | Ya sé, la tetera también hace ruido. |
 | 153 | Барсик | Чайник кушать не просит, Рон! Это голодный животик! | ¡La tetera no pide comida, Ron! ¡Es la pancita con hambre! | 100.0 | 0 | 1.0 | 1.0 | 3.33 (3.21) | La tetera no pide comida, Ron, es la pancita con hambre. |
-| 154 | Рон | Тогда пойдёмте домой! Поиграем в урчалки! | ¡Entonces vamos a casa! ¡A jugar al grrr-grrr! | 77.8 | 1 | 0.92 | 1.0 | 3.88 (2.94) | Entonces vamos a casa a jugar al GRRGRGRGR. |
+| 154 | Рон | Тогда пойдёмте домой! Поиграем в урчалки! | ¡Entonces vamos a casa! ¡A jugar a las pancitas! | 100.0 | 0 | 1.0 | 1.0 | 2.94 (2.94) | Entonces vamos a casa a jugar a las pancitas. |
 | 155 | Барсик | А теперь игра! Урчит или не урчит? Я спрашиваю, вы отвечаете! | ¡Ahora un juego! ¿Ruge o no ruge? ¡Pregunto y responden! | 80.0 | 2 | 0.9 | 1.0 | 3.23 (5.27) | Ahora un juego, ruje o no ruje, pregunto y responden. |
 | 156 | Барсик | Животик, который давно не кушал? | ¿Una pancita que hace mucho no come? | 100.0 | 0 | 1.175 | 1.0 | 2.03 (1.96) | una pancita que hace mucho no come. |
 | 157 | Филя | Урчит! Громко! Он говорит: Пора покушать! | ¡Ruge! ¡Fuerte! Dice: ¡Hora de comer! | 83.3 | 1 | 0.9 | 1.0 | 2.11 (3.03) | Ruje fuerte dice hora de comer. |
 | 158 | Барсик | Животик после обеда? | ¿Una pancita después de comer? | 100.0 | 0 | 1.427 | 1.0 | 1.34 (1.39) | Una pancita después de comer. |
 | 159 | Топа | Тоже урчит! Тихонько. Это животик работает! | ¡También ruge! Bajito. ¡Es la pancita trabajando! | 85.7 | 1 | 0.9 | 1.0 | 3.08 (3.56) | También ruje, bajito, es la pancita trabajando. |
 | 160 | Барсик | Бутылка с молоком, если с ней попрыгать? | ¿Una botella con leche, si saltas con ella? | 100.0 | 0 | 1.159 | 1.0 | 2.34 (2.42) | una botella con leche si saltas con ella. |
-| 161 | Рон | Булькает! Бур-бур! Как мой живот! | ¡Hace glu-glu! ¡Grrr-grrr! ¡Como mi pancita! | 50.0 | 2 | 1.017 | 1.04 | 3.08 (2.87) | Hace gluglu, gerererererererererererer como mi pancita. |
+| 161 | Рон | Булькает! Бур-бур! Как мой живот! | ¡Hace glu, glu, glu! ¡Ruge como mi pancita! | 87.5 | 1 | 0.846 | 1.0 | 2.73 (2.87) | Hace glu glu glu, ruje como mi pancita. |
 | 162 | Барсик | Камень на дорожке? | ¿Una piedra en el camino? | 100.0 | 0 | 1.382 | 1.0 | 0.95 (1.15) | una piedra en el camino. |
 | 163 | Пик | Не урчит! Он твёрдый. Внутри у него ничего не переливается. | ¡No ruge! Es dura. Adentro no se mueve nada. | 88.9 | 1 | 0.8 | 1.0 | 3.35 (3.38) | No ruje, es dura, adentro no se mueve nada. |
 | 164 | Барсик | Подушка на диване? | ¿Un cojín en el sofá? | 100.0 | 0 | 1.08 | 1.13 | 1.43 (1.2) | un cojín en el sofá |
 | 165 | Филя | Не урчит! Она мя́гкая, но внутри только пух. | ¡No ruge! Es blandito, pero adentro solo hay plumas. | 88.9 | 1 | 1.0 | 1.0 | 3.11 (3.04) | No ruje, es blandito pero adentro solo hay plumas. |
 | 166 | Барсик | Чайник на плите? | ¿La tetera en la estufa? | 100.0 | 0 | 1.126 | 1.09 | 1.34 (1.11) | La tetera en la estufa. |
 | 167 | Топа | Шумит! Но это не животик. Это вода в нём кипит. К горячему чайнику не тянемся! | ¡Hace ruido! Pero no es una pancita. Es el agua que hierve. ¡La tetera caliente no se toca! | 100.0 | 0 | 1.0 | 1.0 | 5.12 (5.96) | Hace ruido pero no es una pancita, es el agua que hierve, la tetera caliente no se toca. |
-| 168 | Барсик | Животик у щенка? | ¿La pancita de un perrito? | 60.0 | 2 | 1.45 | 1.0 | 1.17 (1.16) | ¡A pancita de un garito! |
-| 169 | Рон | Урчит! Я проверял! Всё утро! | ¡Ruge! ¡Lo comprobé! ¡Toda la mañana! | 66.7 | 2 | 0.9 | 1.0 | 2.17 (2.77) | Rujes lo comprobes toda la mañana. |
+| 168 | Барсик | Животик у щенка? | ¿Y la pancita de un perrito? | 100.0 | 0 | 1.208 | 1.09 | 1.39 (1.16) | y la pancita de un perrito. |
+| 169 | Рон | Урчит! Я проверял! Всё утро! | ¡Ruge! ¡Lo escuché toda la mañana! | 83.3 | 1 | 0.9 | 1.0 | 2.07 (2.77) | Ruje lo escuché toda la mañana. |
 | 170 | Барсик | А Топа, когда видит мёд? | ¿Y Topa cuando ve miel? | 100.0 | 0 | 1.0 | 1.0 | 1.48 (1.63) | y topa cuando ve miel. |
-| 171 | Рон | Урчит! Громче всех! Бур-р-р! | ¡Ruge! ¡Más fuerte que todos! ¡Grrr! | 83.3 | 1 | 1.0 | 1.0 | 2.39 (2.81) | Ruge más fuerte que todos Geriariere. |
+| 171 | Рон | Урчит! Громче всех! Бур-р-р! | ¡Ruge! ¡Más fuerte que todas! | 100.0 | 0 | 0.9 | 1.0 | 2.0 (2.81) | Ruge más fuerte que todas. |
 | 177 | Пик | Давайте вспомним, что мы узнали. | Recordemos lo que aprendimos. | 100.0 | 0 | 0.88 | 1.0 | 1.85 (1.68) | Recordemos lo que aprendimos. |
 | 178 | Рон | В животе не живёт котёнок. Мурлычут горлышком, а урчит животик. | No hay gatito en la pancita. Ronroneamos con la garganta, y la pancita ruge. | 92.9 | 1 | 1.0 | 1.0 | 4.38 (4.32) | No hay gatito en la pancita, ronroneamos con la garganta y la pancita ruje. |
 | 179 | Филя | И эхо там не живёт. Животик мягкий. И урчит сам, без крика. | Y el eco no vive ahí. La pancita es blandita. Y ruge sola, sin gritos. | 93.3 | 1 | 0.9 | 1.0 | 4.44 (4.86) | y el eco no vive ahí, la pancita es blandita y ruge solas sin gritos. |
 | 180 | Пик | Животик сделан из мышц. Он всё время понемножку сжимается и разжимается. | La pancita está hecha de músculos. Se aprieta y se suelta un poquito todo el tiempo. | 100.0 | 0 | 1.02 | 1.04 | 4.49 (4.27) | La pancita está hecha de músculos, se aprieta y se suelta un poquito todo el tiempo. |
-| 181 | Барсик | Внутри перекатываются водичка и пузырьки воздуха. Вот и бур-бур, как в бутылке! | Adentro se mueven el agüita y las burbujitas de aire. ¡Ahí está el grrr-grrr, como en la botella! | 84.2 | 3 | 1.322 | 1.0 | 4.93 (4.77) | Dentro se mueven el agüita y las burbujitas de aire. Ahí está el Gerrariere Gerrariere como en la botella. |
+| 181 | Барсик | Внутри перекатываются водичка и пузырьки воздуха. Вот и бур-бур, как в бутылке! | Adentro se mueven el agüita y las burbujitas de aire. ¡Y suenan como en la botella! | 100.0 | 0 | 1.0 | 1.0 | 4.8 (4.77) | Adentro se mueven el aguita y las burbujitas de aire y suenan como en la botella. |
 | 182 | Топа | Пустой животик урчит громче. Это сигнал: пора покушать! | La pancita vacía ruge más fuerte. Es una señal: ¡hora de comer! | 91.7 | 1 | 0.9 | 1.0 | 4.19 (4.99) | La pancita vacía ruje más fuerte es una señal hora de comer. |
 | 183 | Топа | А после обеда урчит потихоньку. Это животик работает, проталкивает еду дальше. | Y después de comer ruge bajito. Es la pancita trabajando, empujando la comida. | 92.3 | 1 | 0.9 | 1.0 | 5.1 (5.98) | y después de comer ruje bajito, es la pancita trabajando, empujando la comida. |
 | 184 | Филя | Урчит у всех: у людей, у собак и у кошек. Это нормально. | A todos les ruge: a las personas, a los perros y a los gatos. Es normal. | 93.8 | 1 | 1.0 | 1.0 | 4.16 (4.58) | A todos les ruje a las personas, a los perros y a los gatos, es normal. |
