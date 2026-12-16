@@ -1,7 +1,35 @@
-URL: https://mtrl.io/about
-КОД: ошибка: The read operation timed out
+URL: https://max.ru/join/dPpQ_IE3Vam_rSEPFxf6bJOAdGh9k5pVJdgCfmAyIeI
+КОД: 200
 ЗАГОЛОВКИ:
+Server: kittenx
+Date: Wed, 16 Dec 2026 05:58:12 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 13725
+Connection: close
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+etag: "vdqf14"
+link: <../_app/immutable/assets/0.COfhAZrE.css>; rel="preload"; as="style"; nopush, <../_app/immutable/assets/TechLandingButton.Dr--mBck.css>; rel="preload"; as="style"; nopush, <../_app/immutable/assets/2.ChnDz0HO.css>; rel="preload"; as="style"; nopush, <../_app/immutable/assets/8.CWHreuRM.css>; rel="preload"; as="style"; nopush, <../_app/immutable/entry/start.zJVyiJxr.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DP67YRPx.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/BUS8wrtD.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/C9iLT4Ph.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/C2xqDhKA.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/D0iwhpLH.js>; rel="modulepreload"; nopush, <../_app/immutable/entry/app.BVPLOzhp.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/BDBacUwf.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/E-vkuI0X.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DJtSi2u-.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/PzK2Fjjh.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/CKmpNbbp.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DA39zKKO.js>; rel="modulepreload"; nopush, <../_app/immutable/nodes/0.68u6invf.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/Bt3hqmHM.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/C90kIAW4.js>; rel="modulepreload"; nopush, <../_app/immutable/nodes/2.CCmY3iaL.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/P-6wGX77.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/CHCcQYTl.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DDK46QBv.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DUe-FXtz.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/zLNMDql8.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DCod2BdI.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/FJrukTB8.js>; rel="modulepreload"; nopush, <../_app/immutable/nodes/8.CtC41COY.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/z8zzjE5u.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/Ym93FPcD.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/Ckhf8E_z.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/CXPbZkdE.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/DmsJPjWO.js>; rel="modulepreload"; nopush, <../_app/immutable/chunks/BPWWL3dn.js>; rel="modulepreload"; nopush
+x-sveltekit-page: true
+Referrer-Policy: origin
 
-
+КлубКомплект - дизайнеры ищут поставщиков в мессенджере MAX 
+ К- 
+ КлубКомплект - дизайнеры ищут поставщиков 
+ Перейти в канал Открыть в браузере 
+ Если у вас установлено приложение, 
+вы можете сразу перейти в канал
 
 ССЫЛКИ:
+../_app/immutable/assets/0.COfhAZrE.css
+../_app/immutable/assets/2.ChnDz0HO.css
+../_app/immutable/assets/8.CWHreuRM.css
+../_app/immutable/assets/TechLandingButton.Dr--mBck.css
+/apple-touch-icon.png
+/favicon.ico
+/favicon.svg
+/manifest.json
+android-app://ru.oneme.app/https/play.google.com/store/apps/details?id=ru.oneme.app
+https://max.ru
+https://web.max.ru/join/dPpQ_IE3Vam_rSEPFxf6bJOAdGh9k5pVJdgCfmAyIeI
+max://max.ru/join/dPpQ_IE3Vam_rSEPFxf6bJOAdGh9k5pVJdgCfmAyIeI

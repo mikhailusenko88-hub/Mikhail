@@ -1,7 +1,205 @@
-URL: https://3dlancer.net/ru/producermodels
-КОД: ошибка: <urlopen error timed out>
+URL: https://kubaturamall.ru/events/meropriyatiya/
+КОД: 200
 ЗАГОЛОВКИ:
+Server: nginx-reuseport/1.30.7
+Date: Wed, 16 Dec 2026 05:58:17 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 200831
+Connection: close
+Vary: Accept-Encoding
+X-Powered-By: PHP/8.4.28
+P3P: policyref="/bitrix/p3p.xml", CP="NON DSP COR CUR ADM DEV PSA PSD OUR UNR BUS UNI COM NAV INT DEM STA"
+X-Powered-CMS: Bitrix Site Manager (679270603165e1581542a671be9425e4)
+Set-Cookie: PHPSESSID=JF5VJnTRrWpjNK2CgBwBRFxN0cftOJvL; path=/; HttpOnly
+Expires: Thu, 17 Dec 2026 11:58:17 GMT
+Cache-Control: public, max-age=108000
+Last-Modified: Fri, 11 Dec 2026 10:32:50 GMT
 
-
+Мероприятия для дизайнеров в СПб - лекции и мастер-классы в Кубатуре  
+ СПБ, ул.фучика, 9 
+ +7 812 244-10-00 
+ Санкт-петербург 
+ул.фучика, 9 
+ +7 812 244-10-00 
+ Магазины Бренды События Маркетплейс Услуги Карта ТЦ Журнал 
+ ежедневно
+10:00-22:00 
+ События 
+ Мероприятия в Кубатуре 
+ Мероприятия в Кубатуре
+ календарь событий
+ 2026
+ Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь 
+ все события Мероприятия Новости Акции 
+ 19-20 декабря 11:00-21-00 
+ Встречаем праздник вместе! Новогодняя ярмарка в КУБАТУРЕ 
+ 18 декабря 17:00 
+ «Дом встречает Новый год»: лекция о Фэн-шуй и мастер-класс по сервировке в КУБАТУРЕ 
+ 18 декабря 
+ «Однажды в КУБАТУРЕ»: расскажите свою историю и выиграйте приз! 
+ Мастер-класс
+ 03 декабря 17:00 
+ Новогодние традиции, тренды и эстетика: лекция и праздничный мастер-класс в КУБАТУРЕ 
+ Мастер-класс
+ 25.11 
+ «Одна квартира — два взгляда»: практикум по перепланировке и строительной реализации в КУБАТУРЕ 
+ Лекция
+ 19.11 
+ «Тренд-драйверы-2027»: лекция Ксении Бандориной в КУБАТУРЕ 
+ Новости
+ 30 сентября 17:00 
+ Открытие Библиотеки материалов — масштабное мероприятие в КУБАТУРЕ 
+ Выставка
+ 07.10 16:00 
+ «Соткано. Создано»: открытие выставки академии Штиглица в Кубатуре 
+ Подписаться на рассылку 
+ Даю согласие на обработку персональных данных в соответствии с Политикой обработки персональных данных 
+ Хочу получать сообщения рекламного и информационного характера 
+ Ежедневно с 10:00 до 22:00 
+ г. Санкт-Петербург,
+ул.Фучика, д. 9 
+ +7 812 244-10-00 
+ info@kubaturamall.ru 
+ Клуб дизайнеров Контакты Аренда Реклама Конференц-зал 
+ Парковка Кафе и рестораны Детям выставка Штиглица Проекты 
+ медиа услуги О центре Вакансии 
+ Магазины Бренды события документы Журнал 
+ © 2026 Кубатура. Квартал мебели и интерьера 
+ Согласие на получение информационных сообщений Пользовательское соглашение Политика обработки персональных данных 
+ Информация о товарах и ценах на сайте не является публичной офертой, носит исключительно информационный характер.
+Для получения подробной информации о наличии и стоимости указанных товаров и услуг напишите или позвоните нам. 
+ Санкт-петербург
+ул.фучика, 9 
+ Санкт-петербург 
+ КМИ Кубатура
+ ул. Фучика, 9
+ Барнаул 
+ ТЦ Республика
+ пр.Космнавтов, 6г
+ Самара 
+ ЦСР Кубатура
+ ул.Красноармейская, 1
+ Красноярск 
+ Кубатура
+ пр.Космнавтов, 6г
+ О Кубатуре 
+ Карта центра Карта ТЦ 
+ Новости 
+ Медиа 
+ Вакансии 
+ Документы 
+ Как добраться 
+ Контакты 
+ Напишите нам 
+ Покупателям 
+ Магазины 
+ Бренды 
+ Акции 
+ Услуги Парковка 
+ Кафе и рестораны 
+ Детям 
+ Стойка информации 
+ Коворкинг 
+ Банкоматы 
+ Комплектация интерьеров 
+ Дизайнерам 
+ Библиотека материалов 
+ Клуб дизайнеров 
+ Проекты 
+ Мероприятия 
+ Арендаторам 
+ Аренда 
+ Реклама 
+ Конференц-зал 
+ 18 декабря 17:00 
+ «Дом встречает Новый год»: лекция о Фэн-шуй и мастер-класс по сервировке в КУБАТУРЕ 
+ Все события 
+ Ежедневно
+с 10:00 до 22:00 
+ г. Санкт-Петербург,
+ул.Фучика, д. 9 
+ +7 812 244-10-00 
+ info@kubaturamall.ru 
+ Для обеспечения оптимальной работы и улучшения пользовательского опыта на сайте используются технологии cookie.
+Продолжая пользоваться сайтом, Вы соглашаетесь с размещением cookie-файлов на Вашем устройстве на условиях, изложенных в Политике в отношении обработки персональных данных . 
+ принять все cookie
 
 ССЫЛКИ:
+/
+/about/
+/arenda/
+/bitrix/cache/css/s1/kubaturamall/page_6f539ab368401a4b247ef8358671835a/page_6f539ab368401a4b247ef8358671835a_v1.css?179700325115150
+/bitrix/cache/css/s1/kubaturamall/template_692a26c86d94fd5c3eb0bdddad3473bb/template_692a26c86d94fd5c3eb0bdddad3473bb_v1.css?179700325158847
+/brand/
+/brands/
+/contacts/
+/design/
+/docs/
+/docs/personal-dannye.pdf
+/docs/pols-sogl.pdf
+/docs/sogl-reclamn-soobch.pdf
+/events/
+/events/aktsii/
+/events/meropriyatiya/
+/events/meropriyatiya/?date=2026-01-01_2026-01-31
+/events/meropriyatiya/?date=2026-02-01_2026-02-28
+/events/meropriyatiya/?date=2026-03-01_2026-03-31
+/events/meropriyatiya/?date=2026-04-01_2026-04-30
+/events/meropriyatiya/?date=2026-05-01_2026-05-31
+/events/meropriyatiya/?date=2026-06-01_2026-06-30
+/events/meropriyatiya/?date=2026-07-01_2026-07-31
+/events/meropriyatiya/?date=2026-08-01_2026-08-31
+/events/meropriyatiya/?date=2026-09-01_2026-09-30
+/events/meropriyatiya/?date=2026-10-01_2026-10-31
+/events/meropriyatiya/?date=2026-11-01_2026-11-30
+/events/meropriyatiya/?date=2026-12-01_2026-12-31
+/events/meropriyatiya/dom-vstrechaet-novyy-god-lektsiya-o-fen-shuy-i-master-klass-po-servirovke-v-kubature/
+/events/meropriyatiya/novogodnie-traditsii-trendy-i-estetika-lektsiya-i-prazdnichnyy-master-klass-v-kubature/
+/events/meropriyatiya/novogodnyaya-yarmarka-v-kubature/
+/events/meropriyatiya/odna-kvartira-dva-vzglyada-praktikum-po-pereplanirovke-i-stroitelnoy-realizatsii-v-kubature/
+/events/meropriyatiya/odnazhdy-v-kubature-rasskazhite-svoyu-istoriyu-i-vyigrayte-priz/
+/events/meropriyatiya/otkrytie-biblioteki-materialov-masshtabnoe-meropriyatie-v-kubature/
+/events/meropriyatiya/sotkano-sozdano-otkrytie-vystavki-akademii-shtiglitsa-v-kubature/
+/events/meropriyatiya/trend-drayvery-2027-lektsiya-ksenii-bandorinoy-v-kubature/
+/events/novosti/
+/favicon.ico
+/kak-dobratsya/
+/library/
+/local/templates/kubaturamall/images/favicon.ico
+/local/templates/kubaturamall/images/inon/apple-icon-57.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-120.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-152.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-167.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-76.png
+/local/templates/kubaturamall/images/inon/icon-128.png
+/local/templates/kubaturamall/images/inon/icon-192.png
+/media/
+/media/zhurnal/
+/obrantaya-svaz/
+/proekt/
+/reklama/
+/services/
+/services/bankomat/
+/services/cafes-and-restaurants/
+/services/detyam/
+/services/konferents-zal/
+/services/kovorking/
+/services/parkovka/
+/services/stoyka-informatsii/
+/shiglitz/
+/shops/
+/vakansii/
+https://dzen.ru/kubaturamall
+https://kotstudio.ru
+https://kubatura-krs.ru/
+https://kubatura.ru/
+https://kubatura.su/
+https://kubaturamall.ru/events/meropriyatiya/
+https://kubaturamall.ru/local/templates/kubaturamall/images/logo-big.png
+https://respublica.center/
+https://t.me/kubaturamall
+https://vk.com/kubaturamall
+https://www.youtube.com/@kubaturamall
+https://yandex.ru/maps/51/samara/?ll=50.100199%2C53.195876&mode=routes&rtext=~59.876030%2C30.368932&rtt=auto&ruri=~ymapsbm1%3A%2F%2Fgeo%3Fdata%3DIgoNkvPyQRUOgW9C&z=12
+mailto:info@kubaturamall.ru
+tel:+78122441000

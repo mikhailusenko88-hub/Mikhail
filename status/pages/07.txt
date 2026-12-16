@@ -1,407 +1,171 @@
-URL: https://secrets.tbank.ru/novosti/servis-zakupok-dlya-msp-ot-avito/
+URL: https://kubaturamall.ru/proekt/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: QRATOR
-Date: Wed, 16 Dec 2026 05:55:16 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 1544753
+Server: nginx-reuseport/1.30.7
+Date: Wed, 16 Dec 2026 05:58:16 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 170482
 Connection: close
-x-request-id: cc5e848c-7061-44a0-85a3-b29c41e9e771
-cache-control: max-age=600, s-maxage=600, public
-last-modified: Wed, 17 Jul 2024 07:43:18 GMT
-etag: W/"f6uUj7UdL+WbOsB9EQKruA=="
-vary: accept-encoding
-x-cache-cluster-b-cache-status: EXPIRED
-x-cache-cluster-b-date: Tuesday, 15-Dec-2026 15:39:43 UTC
-x-cache-cluster-a-cache-status: STALE
-x-cache-cluster-a-date: Wednesday, 16-Dec-2026 05:55:16 UTC
-age: 0
-x-envoy-upstream-service-time: 11
-Cache-Control: no-cache, no-store, must-revalidate
-Pragma: no-cache
-Expires: 0
-Set-Cookie: qrator_msid2=v2.0.1797400516.360.84c42031BegjUITO|aTd5B81JrYVoeO70|92r2CTvylyl5cDizaDPQ4MpRWM3vvBrn5GbuoDgIBzSgcS34op7Lex/cCPrnJI8+zgF5/SgUdaXn+RzzOKveBA==-al3zU+SAeRK3kvAAgJj8zyP1cIk=; Max-Age=1000; Path=/; HttpOnly; SameSite=None; Secure; Domain=.tbank.ru;
+Vary: Accept-Encoding
+X-Powered-By: PHP/8.4.28
+P3P: policyref="/bitrix/p3p.xml", CP="NON DSP COR CUR ADM DEV PSA PSD OUR UNR BUS UNI COM NAV INT DEM STA"
+X-Powered-CMS: Bitrix Site Manager (679270603165e1581542a671be9425e4)
+Set-Cookie: PHPSESSID=NPKolHSQAmF61jri1IfxX8M5PBOf17QJ; path=/; HttpOnly
+Expires: Thu, 17 Dec 2026 11:58:16 GMT
+Cache-Control: public, max-age=108000
+Last-Modified: Sun, 13 Sep 2026 19:28:23 GMT
 
-Авито создал сервис закупок для МСП — новости Т-Бизнес секретов 
- Мессенджер Time Мессенджер Time ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас Подробнее 
- Подробнее 
- Локальный код Все статьи 
- Запуск и развитие 
- Идеи для бизнеса 
- Онлайн- торговля 
- Развитие бизнеса 
- Сотрудники 
- Маркетинг 
- Безопасность бизнеса 
- Бухгалтерия и налоги 
- УСН и АУСН 
- Патент 
- Самозанятость 
- Уплата налогов 
- 2027 
- Отчетность 
- Календарь бухгалтера 
- Тренды 
- Шпаргалки 
- Как есть 
- Исследования 
- Дебаты 
- Полезные инструменты 
- Шаблоны документов 
- Калькуляторы 
- Чек- листы 
- Бесплатные курсы 
- Производственный календарь 
- Справочник 
- Запуск и развитие 
- Идеи для бизнеса 
- Онлайн- торговля 
- Развитие бизнеса 
- Сотрудники 
- Маркетинг 
- Безопасность бизнеса 
- Бухгалтерия и налоги 
- УСН и АУСН 
- Патент 
- Самозанятость 
- Уплата налогов 
- 2027 
- Отчетность 
- Календарь бухгалтера 
- Тренды 
- Шпаргалки 
- Как есть 
- Исследования 
- Дебаты 
- Полезные инструменты 
- Шаблоны документов 
- Калькуляторы 
- Чек- листы 
- Бесплатные курсы 
- Производственный календарь 
- Справочник 
- Тренды 
+Проекты КУБАТУРЫ — выставки, клуб дизайнеров и библиотека материалов  
+ СПБ, ул.фучика, 9 
+ +7 812 244-10-00 
+ Санкт-петербург 
+ул.фучика, 9 
+ +7 812 244-10-00 
+ Магазины Бренды События Маркетплейс Услуги Карта ТЦ Журнал 
+ ежедневно
+10:00-22:00 
+ Проекты 
+ Проекты
+ Новогодняя ярмарка
+ Кубатура & «Русский дом»: капсула «Ленинградская дача» как симбиоз архитектурной мысли и регионального колорита
+ Библиотека материалов
+ Однажды в КУБАТУРЕ
+ «Время ремонта»: масштабное мероприятие для новоселов в КУБАТУРЕ
+ Клуб для дизайнеров и архитекторов
+ Выставка работ молодых дизайнеров из академии Штиглица
+ Подписаться на рассылку 
+ Даю согласие на обработку персональных данных в соответствии с Политикой обработки персональных данных 
+ Хочу получать сообщения рекламного и информационного характера 
+ Ежедневно с 10:00 до 22:00 
+ г. Санкт-Петербург,
+ул.Фучика, д. 9 
+ +7 812 244-10-00 
+ info@kubaturamall.ru 
+ Клуб дизайнеров Контакты Аренда Реклама Конференц-зал 
+ Парковка Кафе и рестораны Детям выставка Штиглица Проекты 
+ медиа услуги О центре Вакансии 
+ Магазины Бренды события документы Журнал 
+ © 2026 Кубатура. Квартал мебели и интерьера 
+ Согласие на получение информационных сообщений Пользовательское соглашение Политика обработки персональных данных 
+ Информация о товарах и ценах на сайте не является публичной офертой, носит исключительно информационный характер.
+Для получения подробной информации о наличии и стоимости указанных товаров и услуг напишите или позвоните нам. 
+ Санкт-петербург
+ул.фучика, 9 
+ Санкт-петербург 
+ КМИ Кубатура
+ ул. Фучика, 9
+ Барнаул 
+ ТЦ Республика
+ пр.Космнавтов, 6г
+ Самара 
+ ЦСР Кубатура
+ ул.Красноармейская, 1
+ Красноярск 
+ Кубатура
+ пр.Космнавтов, 6г
+ О Кубатуре 
+ Карта центра Карта ТЦ 
  Новости 
- Блоги компаний 
- Локальный код Открыть ИП в Т- банке 
- Все статьи 
- Запуск и развитие 
- Идеи для бизнеса 
- Онлайн- торговля 
- Развитие бизнеса 
- Сотрудники 
- Маркетинг 
- Безопасность бизнеса 
- Бухгалтерия и налоги 
- УСН и АУСН 
- Патент 
- Самозанятость 
- Уплата налогов 
- 2027 
- Отчетность 
- Календарь бухгалтера 
- Тренды 
- Шпаргалки 
- Как есть 
- Исследования 
- Дебаты 
- Полезные инструменты 
- Шаблоны документов 
- Калькуляторы 
- Чек- листы 
- Бесплатные курсы 
- Производственный календарь 
- Справочник 
- Бесплатно открыть ИП и счет для бизнеса 
- Запуск и развитие 
- Идеи для бизнеса 
- Онлайн- торговля 
- Развитие бизнеса 
- Сотрудники 
- Маркетинг 
- Безопасность бизнеса 
- Бухгалтерия и налоги 
- УСН и АУСН 
- Патент 
- Самозанятость 
- Уплата налогов 
- 2027 
- Отчетность 
- Календарь бухгалтера 
- Тренды 
- Шпаргалки 
- Как есть 
- Исследования 
- Дебаты 
- Полезные инструменты 
- Шаблоны документов 
- Калькуляторы 
- Чек- листы 
- Бесплатные курсы 
- Производственный календарь 
- Справочник 
- Бесплатно открыть ИП и счет для бизнеса 
- Новости 
- Тренды 
- Идеи для бизнеса 
- Бизнес с нуля 
- Блоги компаний 
- Онлайн- торговля 
- Бухгалтерия 
- Личный опыт 
- Справочник 
- Шаблоны документов 
- Идеи для бизнеса 
- Бизнес с нуля 
- Онлайн- торговля 
- Бухгалтерия 
- Личный опыт 
- Справочник 
- Шаблоны документов 
- Открыть ИП в Т- банке 
- Мессенджер Time Мессенджер Time ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас ИИ‑агенты в Time: ищут, пересказывают обсуждения и делают задачи за вас Подробнее 
- Подробнее 
- Новости 
- Авито запустил сервис закупок для малого и среднего бизнеса 
- 17 июля 2024 
- Редактор: Алексей Ильин 
- 0 
- Сохранить в закладках 
- Нравится 
- Сохранить 
- Сохранить в закладках 
- Услуга позволит предпринимателям найти оптимальные цены от продавцов 
-Что случилось.
- Авито создал сервис закупок для малого и среднего бизнеса под названием «Запрос коммерческих предложений». Сейчас он доступен в десктопной версии. 
- Новость Авито 
- В компании сообщают, что на первом этапе предприниматели смогут приобретать через сервис оборудование для бизнеса, а в дальнейшем туда добавят категории «Строительство», «Бизнес‑услуги» и «Коммерческий транспорт». 
- Для размещения заявки у покупателя должен быть оформлен бизнес‑аккаунт. Целевая аудитория сервиса со стороны покупателей — индивидуальные предприниматели и сотрудники, работающие в компаниях малого и среднего бизнеса. Самозанятые пользоваться сервисом не смогут. 
- Чтобы создать запрос, покупателю нужно указать характеристики нужного товара и срок сбора заявок. Авито подберет предложения, предоставив данные в общей таблице. 
-Что это значит для бизнеса.
- Сервис позволит малому бизнесу быстро найти выгодные цены и условия. Как отмечает гендиректор Infoline‑аналитики Михаил Бурмистров, Авито пытается сделать удобный инструмент для малого бизнеса с гибким и понятным функционалом и доступом к значительной базе для поставщиков. 
- Новость на сайте Ведомостей 
- Сохранить в закладках 
- Telegram 
- ВКонтакте 
- Дзен 
- Публикуйте статьи в Блогах компаний Блогах компаний 
- Бесплатно делитесь опытом и экспертизой от имени вашей компании и от себя
- Написать статью Бизнес с нуля
- Идеи для бизнеса 
- С чего начать 
- Вопросы‑ответы 
- Чек‑листы 
- Телеграм‑канал с идеями для бизнеса 
- Курсы Школы Бизнеса 
- Как начать продавать на Wildberries 
- Как открыть ИП и запустить бизнес 
- Excel для работы и бизнеса 
- Все курсы 
- Отрасли
- Маркетплейсы 
- IT и стартапы 
- Розница 
- Телеграм‑канал про маркетплейсы 
- Личный опыт
- Интервью 
- Авторские колонки 
- Истории бизнеса 
- Развитие
- Маркетинг 
- Сотрудники 
- Автоматизация 
- Управление командой 
- Госзакупки 
- Валюта 
- Бухгалтерия
- Налоги 
- УСН 
- Производственный календарь 
- Календарь бухгалтера 
- Бизнес‑калькуляторы 
- Телеграм‑канал для бухгалтеров 
- В курсе событий
- Новости 
- Тренды 
- Исследования 
- Телеграм‑канал с новостями бизнеса 
- Спецпроекты
- Блоги компаний 
- Бизнес‑книги 
- Мероприятия 
- Технологии 
- Справочник предпринимателя 
- Еще
- Команда проекта 
- Продукты Т‑Банка 
+ Медиа 
  Вакансии 
- Медиакит Т‑Бизнес секретов 
- Стать экспертом 
- © 2006—2026, АО «ТБанк», лицензия ЦБ РФ №2673. Почта для вопросов: secrets@tbank.ru. secrets@tbank.ru. Пожалуйста, ознакомьтесь с Условиями обработки информации, Условиями обработки информации, Правилами пользования сайтом Правилами пользования сайтом и Политикой конфиденциальности. Политикой конфиденциальности. На информационном ресурсе применяются рекомендательные технологии рекомендательные технологии . При применении информационных технологий предоставления информации осуществляется сбор, систематизация и анализ сведений, относящихся к предпочтениям пользователей сети «Интернет», находящихся на территории Российской Федерации. 
- Войдите 
- Вы сможете комментировать статьи и сохранять материалы 
- Электронная почта или телефон 
- @mail.ru 
- @gmail.com 
- @yandex.ru 
- @ya.ru 
- @rambler.ru 
- @yahoo.com 
- @outlook.com 
- Войти Через сайт или соцсеть
- Продолжая, вы даете согласие на получение рекламы согласие на получение рекламы и принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
- Условия предоставления согласия на получение рекламы и рекламной рассылки по сетям электросвязи 
- Я даю согласие, если при заполнении формы мной не указано иное, на получение рекламы 
- и рекламной рассылки по сетям электросвязи, в том числе посредством использования телефонной, факсимильной, подвижной 
- радиотелефонной связи от АО «ТБанк», ОГРН 1027739642281, универсальная лицензия Банка России № 2673, адрес 127287, г. Москва, 
- ул. Хуторская 2⁠-⁠я, д. 38А, стр. 26 (далее — Банк) и его аффилированных лиц, а также партнеров Банка.
- Реклама и рекламная рассылка может быть направлена на привлечение внимания, формирование 
- или поддержание интереса к продуктам/услугам Банка и партнеров и аффилированных лиц Банка.
- Я уведомлен, что предоставление настоящего согласия является моим правом, осуществляется мной добровольно 
- по моему собственному волеизъявлению, и не является обязательным условием для заключения с Банком универсального договора 
- на предоставление продуктов/услуг Банка. Банк подтверждает, что отказ клиента и/или иного физического лица от получения рекламы 
- и рекламной рассылки по сетям электросвязи, не является основанием для изменения или расторжения универсального договора, 
- отказа в выдаче или предоставлении продуктов и услуг Банка или отказа в заключении универсального договора на предоставление продуктов/услуг Банка.
- Я уведомлен, что могу отказаться от получения рекламы и рекламной рассылки по сетям электросвязи 
- посредством направления соответствующего уведомления на адрес электронной почты secrets@tbank.ru. secrets@tbank.ru. 
- Согласие действует без ограничения срока с момента его предоставления до даты отзыва мной согласия.
- Термины и значения, содержащиеся в настоящих Условиях предоставления согласия на получение рекламы 
- и рекламной рассылки по сетям электросвязи, используются в значении, определенном Условиями комплексного банковского 
- обслуживания физических лиц, которые размещены на сайте tbank.ru. tbank.ru. 
- Я уведомлен, что в случае непредоставления мной при заполнении формы согласия на получение рекламы 
- и рекламной рассылки по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка, подключение мной рекламы и рекламной рассылки 
- по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка осуществляется путем обращения через Дистанционные каналы обслуживания Банка.
- Вы можете написать на электронную почту secrets@tbank.ru. secrets@tbank.ru. 
- Тогда вы будете получать рекламу и рекламные рассылки и узнавать о выгодных предложениях Банка, его аффилированных лиц и его партнеров 
- Даю согласие на получение мной рекламы и рекламной рассылки по сетям электросвязи от банка (в т.ч. Т‑Бизнес секретов), аффилированных лиц и партнеров банка 
- Продолжить 
- Добавьте почту 
- Мы отправим вам приглашение на мероприятие 
- Электронная почта 
- @mail.ru 
- @gmail.com 
- @yandex.ru 
- @ya.ru 
- @rambler.ru 
- @yahoo.com 
- @outlook.com 
- Добавить Продолжая, вы принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
- Публикуйте статьи через телеграм‑бота 
- Проверим материал в течение 7 рабочих дней и разместим на главной странице сайта 
- Написать статью
+ Документы 
+ Как добраться 
+ Контакты 
+ Напишите нам 
+ Покупателям 
+ Магазины 
+ Бренды 
+ Акции 
+ Услуги Парковка 
+ Кафе и рестораны 
+ Детям 
+ Стойка информации 
+ Коворкинг 
+ Банкоматы 
+ Комплектация интерьеров 
+ Дизайнерам 
+ Библиотека материалов 
+ Клуб дизайнеров 
+ Проекты 
+ Мероприятия 
+ Арендаторам 
+ Аренда 
+ Реклама 
+ Конференц-зал 
+ 18 декабря 17:00 
+ «Дом встречает Новый год»: лекция о Фэн-шуй и мастер-класс по сервировке в КУБАТУРЕ 
+ Все события 
+ Ежедневно
+с 10:00 до 22:00 
+ г. Санкт-Петербург,
+ул.Фучика, д. 9 
+ +7 812 244-10-00 
+ info@kubaturamall.ru 
+ Для обеспечения оптимальной работы и улучшения пользовательского опыта на сайте используются технологии cookie.
+Продолжая пользоваться сайтом, Вы соглашаетесь с размещением cookie-файлов на Вашем устройстве на условиях, изложенных в Политике в отношении обработки персональных данных . 
+ принять все cookie
 
 ССЫЛКИ:
 /
-/baza-ekspertov-bs/
-/bezopasnost-biznesa/?internal_source=header-vsestati-bezopasnost_biznesa
-/biznes-s-nulya/?internal_source=header-biznes_s_nulya
-/biznes-s-nulya/?internal_source=header-vsestati-biznes_s_nulya
-/blogi-kompanij/
-/blogi-kompanij/?internal_source=header-blogi_kompanij
-/buhgalteriya/?internal_source=header-buhgalteriya
-/buhgalteriya/?internal_source=header-vsestati-buhgalteriya
-/calculators/
-/calculators/?internal_source=header-vsestati-calculators
-/calendar/2026/
-/calendar/2026/?internal_source=header-vsestati-2026
-/calendar/bukhgalterskiy-2026/
-/calendar/bukhgalterskiy-2026/?internal_source=header-vsestati-bukhgalterskiy_2026
-/check-list/
-/check-list/?internal_source=header-vsestati-check_list
-/courses/
-/courses/?internal_source=header-vsestati-courses
-/courses/kak-ispolzovat-excel-v-malom-biznese/
-/courses/kak-prodavat-na-wildberries/
-/courses/kak-stat-ip/
-/documents/?internal_source=header-documents
-/documents/?internal_source=header-vsestati-documents
-/editor/a5fb8ec7-5768-466c-864c-813be291805f/
-/editor/c180c8ad-7006-4bba-8950-63e012c8bdc8/
-/glossarij/
-/glossarij/?internal_source=header-glossarij
-/glossarij/?internal_source=header-vsestati-glossarij
-/knigi-dlya-biznesa/
-/komanda/
-/lichnyj-opyt/?internal_source=header-lichnyj_opyt
-/mediakit/
-/meropriyatiya/
-/novosti/
-/novosti/?internal_source=header-novosti
-/online-torgovlya/?internal_source=header-online_torgovlya
-/products/
-/profile/116472/
-/razvitie/?internal_source=header-vsestati-razvitie
-/razvitie/goszakupki/
-/search/
-/tag/2027/?internal_source=header-vsestati-2027
-/tag/avtomatizacziya/
-/tag/debaty/?internal_source=header-vsestati-debaty
-/tag/idei-dlya-biznesa/
-/tag/idei-dlya-biznesa/?internal_source=header-idei_dlya_biznesa
-/tag/idei-dlya-biznesa/?internal_source=header-vsestati-idei_dlya_biznesa
-/tag/intervyu/
-/tag/issledovaniya/
-/tag/issledovaniya/?internal_source=header-vsestati-issledovaniya
-/tag/istorii/
-/tag/it/
-/tag/kak-est/?internal_source=header-vsestati-kak_est
-/tag/komanda/
-/tag/marketing/
-/tag/marketing/?internal_source=header-vsestati-marketing
-/tag/marketplejsy/
-/tag/mneniya/
-/tag/nalogi/
-/tag/nalogi/?internal_source=header-vsestati-nalogi
-/tag/osnovy/
-/tag/otchetnost/?internal_source=header-vsestati-otchetnost
-/tag/patent/?internal_source=header-vsestati-patent
-/tag/rabota-s-valyutoj/
-/tag/roznicza/
-/tag/samozanyatye/?internal_source=header-vsestati-samozanyatye
-/tag/shpargalka/?internal_source=header-vsestati-shpargalka
-/tag/sotrudniki/
-/tag/sotrudniki/?internal_source=header-vsestati-sotrudniki
-/tag/usn/
-/tag/usn/?internal_source=header-vsestati-usn
-/tehnologii/
-/terms/
-/trendy/
-/trendy/?internal_source=header-trendy
-/trendy/?internal_source=header-vsestati-trendy
-/usloviya-peredachi-dannyh/
-/vakansii
-/voprosy-otvety/
-http://secrets.tbank.ru/novosti/servis-zakupok-dlya-msp-ot-avito/
-https://cdn.tbank.ru
-https://cdn.tbank.ru/static/documents/e4f5df1b-5401-4091-b6ca-8af82e27ed4b.pdf
-https://cdn.tbank.ru/static/documents/rules-use-recommendation-technologies.pdf
-https://dzen.ru/bs_business
-https://localkod.ru/?internal_source=header
-https://mc.yandex.ru
-https://opis-cdn.tinkoffjournal.ru
-https://secrets.tbank.ru/feeds/rss-feed.rss
-https://sso-forms-prod.t-static.ru
-https://static2.tinkoffjournal.ru
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon.ico
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-120x120.png
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-180x180.png
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-192x192.png
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-270x270.png
-https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-32x32.png
-https://t.me/+8Qjh0nhAT3ExNjIy
-https://t.me/+P8QMbnb88KI2ZTQy
-https://t.me/+UY8LZgsl2KEwNmUy
-https://t.me/+bQbnuc4VNyEzZDRi
-https://telegram.me/+x1dyq9-0L8QxM2Ni
-https://telegram.me/AvitoLive/2710
-https://telegram.me/bs_community_bot
-https://time-messenger.ru/form/?internal_source=tsecrets-novosti-servis_zakupok_dlya_msp_ot_avito-infup-form
-https://tj-static2-origin.t-static.ru
-https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-D_OUm9vY.js
-https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-naDMFAHy.js
-https://vk.com/bizsekrety
-https://www.tbank.ru
-https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header-registration_ip
-https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header_menu-registration_ip
-https://www.vedomosti.ru/business/articles/2024/07/17/1050431-klassifaid-avito-zapustil-servis-zakupok-dlya-predprinimatelei?from=newsline
-mailto:secrets@tbank.ru
+/about/
+/arenda/
+/bitrix/cache/css/s1/kubaturamall/page_c7bb27f4e84242a9ef12b4a5b37fa8c6/page_c7bb27f4e84242a9ef12b4a5b37fa8c6_v1.css?17970040116478
+/bitrix/cache/css/s1/kubaturamall/template_c50bf36b9293074eeab47573b26a624e/template_c50bf36b9293074eeab47573b26a624e_v1.css?179700317761182
+/brand/
+/brands/
+/contacts/
+/design/
+/docs/
+/docs/personal-dannye.pdf
+/docs/pols-sogl.pdf
+/docs/sogl-reclamn-soobch.pdf
+/events/
+/events/aktsii/
+/events/meropriyatiya/
+/events/meropriyatiya/dom-vstrechaet-novyy-god-lektsiya-o-fen-shuy-i-master-klass-po-servirovke-v-kubature/
+/events/meropriyatiya/vremya-remonta-masshtabnoe-meropriyatie-dlya-novoselov-v-kubature-/
+/events/novosti/
+/favicon.ico
+/game/
+/kak-dobratsya/
+/library/
+/local/templates/kubaturamall/images/favicon.ico
+/local/templates/kubaturamall/images/inon/apple-icon-57.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-120.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-152.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-167.png
+/local/templates/kubaturamall/images/inon/apple-touch-icon-76.png
+/local/templates/kubaturamall/images/inon/icon-128.png
+/local/templates/kubaturamall/images/inon/icon-192.png
+/media/
+/media/zhurnal/
+/obrantaya-svaz/
+/proekt/
+/proekt/novogodnyaya-yarmarka/
+/proekt/russkydom/
+/reklama/
+/services/
+/services/bankomat/
+/services/cafes-and-restaurants/
+/services/detyam/
+/services/konferents-zal/
+/services/kovorking/
+/services/parkovka/
+/services/stoyka-informatsii/
+/shiglitz/
+/shops/
+/vakansii/
+https://dzen.ru/kubaturamall
+https://kotstudio.ru
+https://kubatura-krs.ru/
+https://kubatura.ru/
+https://kubatura.su/
+https://kubaturamall.ru/local/templates/kubaturamall/images/logo-big.png
+https://kubaturamall.ru/proekt/
+https://respublica.center/
+https://t.me/kubaturamall
+https://vk.com/kubaturamall
+https://www.youtube.com/@kubaturamall
+https://yandex.ru/maps/51/samara/?ll=50.100199%2C53.195876&mode=routes&rtext=~59.876030%2C30.368932&rtt=auto&ruri=~ymapsbm1%3A%2F%2Fgeo%3Fdata%3DIgoNkvPyQRUOgW9C&z=12
+mailto:info@kubaturamall.ru
+tel:+78122441000
