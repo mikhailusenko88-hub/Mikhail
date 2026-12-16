@@ -1,27 +1,27 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-16 08:45 UTC
+Проверено: 2026-12-16 21:09 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
-- Шапка: 43 подписчика · 152 видео
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-16 01:28 · 770 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
-- 2026-12-15 21:23 · 130 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
-- 2026-12-15 10:51 · 523 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
-- 2026-12-15 01:26 · 514 просм. · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
-- 2026-12-14 21:21 · 1046 просм. · Grandma found caps lock… then she sent everyone money 😂 #shorts · t_8Qh49vIbo
+- 2026-12-16 10:51 · 825 просм. · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
+- 2026-12-16 01:28 · 1504 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
+- 2026-12-15 21:23 · 206 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
+- 2026-12-15 10:51 · 584 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
+- 2026-12-15 01:26 · 611 просм. · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
+- 2026-12-14 21:21 · 1049 просм. · Grandma found caps lock… then she sent everyone money 😂 #shorts · t_8Qh49vIbo
 - 2026-12-14 10:51 · 1206 просм. · Neighbor fed my cat for a week… plot twist 😳 #shorts · 04do0vmz4L4
-- 2026-12-14 01:26 · 1199 просм. · Mom called me 4 times… for THIS 😳 #shorts · NdWbHfTXX48
+- 2026-12-14 01:26 · 1210 просм. · Mom called me 4 times… for THIS 😳 #shorts · NdWbHfTXX48
 - 2026-12-13 21:21 · 72 просм. · Ugly sweater party… she picked my BEST sweater 💀 #shorts · Ja1q_gLPK3g
-- 2026-12-13 11:32 · 1042 просм. · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
+- 2026-12-13 11:32 · 1044 просм. · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
 - 2026-12-13 01:26 · 14 просм. · Mom asked about my first date… she knew too much 😳 #shorts · qdbVa3U72U4
 - 2026-12-12 21:21 · 1096 просм. · I told Mom the school system had a glitch… 😳 #shorts · ymooapoupzc
-- 2026-12-12 10:51 · 1078 просм. · Called in sick… forgot the boss follows him 💀 #shorts · MExgxqp7uvg
+- 2026-12-12 10:51 · 1080 просм. · Called in sick… forgot the boss follows him 💀 #shorts · MExgxqp7uvg
 - 2026-12-12 01:26 · 2679 просм. · 'I'm at the gym' — my location said otherwise 💀 #shorts · ldWeC7TVt1Q
 - 2026-12-11 21:21 · 1144 просм. · SNOW DAY! Then Mom made plans for me 😭 #shorts · Bk0kKmevgrU
-- 2026-12-11 10:57 · 1132 просм. · Sent it to the family chat… Aunt Karen is IN the family chat 💀 #shorts · F83hBqMRIKA
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
 - ? · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
 - ? · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
 - ? · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
@@ -51,4 +51,3 @@
 - ? · He texted the wrong number… she wasn't a stranger 😳 #shorts · Qi-DwRw8rGw
 - ? · Race 17/67: 8 of 24 lose a life 😱 Brazil vs Indonesia vs Mexico #shorts · wngQyA1xdc4
 - ? · SUNDAY MEGA TRACK 🔥 Brazil vs Ukraine vs Peru — who loses a life? #shorts · K9pq-d4mt2M
-- ? · Mexico ❤️❤️❤️ vs Russia ❤️❤️❤️ vs Spain ❤️❤️ — Who Survives? #shorts · YD-9zaZ4w7Q
