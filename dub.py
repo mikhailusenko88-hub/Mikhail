@@ -426,7 +426,7 @@ def main():
         # «Лучшее из проходов» (26.11): доли нескольких прогонов (папки через запятую) — по каждой реплике берётся та озвучка,
         # которую распознаватель понял лучше (меньше лишних слов, не за окном). Голос случаен от прогона к прогону: ±10–60 % на реплике.
         import glob
-        mins, cand = 0.0, {}
+        mins, cand, skip_, RU_ = 0.0, {}, [], {ln["i"]: ln["text"] for ln in L["lines"] if not ln["vocal"]}
         for d in [x for x in os.environ["DUB_BEST"].split(",") if x]:
             for f in sorted(glob.glob(os.path.join(d, "**", "p*.json"), recursive=True)):
                 J = json.load(open(f, encoding="utf-8")); mins = max(mins, J.get("minutes", 0))
@@ -435,12 +435,20 @@ def main():
                     if "clear" not in r or str(r["i"]) not in z.files:
                         continue
                     sc = r["clear"] - 10 * r.get("extra", 0) - 150 * max(0.0, r.get("over", 0.0) - 0.05) - (40 if r.get("over", 0.0) > 0.1 else 0)   # 13.12: «за окном» по отчёту (> 0,1 с) — ещё −40: 60d de №145 понятая на 100 % за окном брала верх над понятой на 57 % в окне   # 27.11: −30/с проигрывал короткой реплике (одно слово распознаётся хуже) — за окном 0,2–0,3 с оставалось
+                    if _norm(r.get("ru")) != _norm(RU_.get(r["i"])):      # 16.12.2026: прогон от прежней сборки (67 → 67c), а реплика с тех пор другая — чужой текст не брать
+                        skip_.append(r["i"]); continue
+                    sc += 1000 * (r.get("text") == T.get(str(r["i"])))    # сначала — озвучка нынешнего перевода, из них — понятнее
                     if r["i"] not in cand or sc > cand[r["i"]][0]:
                         cand[r["i"]] = (sc, dict(r, pick=d.rstrip("/").split("/")[-1]), z[str(r["i"])])
         rows = sorted((c[1] for c in cand.values()), key=lambda r: r["i"])
         dub = {i: c[2] for i, c in cand.items()}
         t_start -= mins * 60
         from collections import Counter
+        no_ = [i for i in RU_ if i not in cand]
+        if skip_ or no_:
+            D.log("реплики с другим русским текстом пропущены:", sorted(set(skip_))[:20], "; без озвучки:", no_[:20])
+        if no_:
+            raise SystemExit(f"СТОП: нет озвучки у реплик {no_[:30]} — дозвучить (dub/dubp only=…) и добавить этот прогон")
         D.log("лучшее из проходов: реплик", len(rows), "откуда:", dict(Counter(r["pick"] for r in rows)))
     elif MODE == "merge":
         import glob

@@ -1,5 +1,6 @@
 name: dub
-# Дубляж серии на другие языки голосами героев. Запуск — строка в dub-request.txt: «<сборка> <язык> [<язык>…]», например «36dub en es pt».
+# Дубляж серии на другие языки голосами героев. Запуск — строка в dub-request.txt: «<сборка> <язык> [<язык>…] [only=<реплики>]», например «36dub en es pt».
+# only=95,96 (16.12) — озвучить только эти реплики на всех языках строки (без дорожки и отчёта), потом dub-best с прежним прогоном.
 on:
   push:
     branches: [golos-en]
@@ -16,13 +17,15 @@ jobs:
     outputs:
       name: ${{ steps.r.outputs.name }}
       langs: ${{ steps.r.outputs.langs }}
+      only: ${{ steps.r.outputs.only }}
     steps:
       - uses: actions/checkout@v4
       - id: r
         run: |
           L=$(grep -v '^#' dub-request.txt | head -1); set -- $L
           echo "name=$1" >> $GITHUB_OUTPUT; shift
-          printf 'langs=%s\n' "$(printf '%s\n' "$@" | python3 -c 'import sys,json;print(json.dumps([x.strip() for x in sys.stdin if x.strip()]))')" >> $GITHUB_OUTPUT
+          LG=(); for x in "$@"; do case "$x" in only=*) echo "$x" >> $GITHUB_OUTPUT;; *) LG+=("$x");; esac; done
+          printf 'langs=%s\n' "$(printf '%s\n' "${LG[@]}" | python3 -c 'import sys,json;print(json.dumps([x.strip() for x in sys.stdin if x.strip()]))')" >> $GITHUB_OUTPUT
           echo "Сборка $L"
   dub:
     needs: plan
@@ -37,6 +40,7 @@ jobs:
       TOKENIZERS_PARALLELISM: 'false'
       GH_TOKEN: ${{ github.token }}
       NAME: ${{ needs.plan.outputs.name }}
+      DUB_ONLY: ${{ needs.plan.outputs.only }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -81,7 +85,7 @@ jobs:
         run: |
           # 15.12.2026: через «долю 0/1» + сведение — реплики сохраняются (DP-<язык>-0), слабые потом правятся по одной (dubp … only=) и dub-best
           python dub.py "$NAME" "${{ matrix.lang }}" "part=0/1"
-          python dub.py "$NAME" "${{ matrix.lang }}" merge
+          [ -n "$DUB_ONLY" ] || python dub.py "$NAME" "${{ matrix.lang }}" merge
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -89,7 +93,7 @@ jobs:
           path: out_dub/${{ needs.plan.outputs.name }}/parts_${{ matrix.lang }}/p0.*
           retention-days: 7
       - name: Превью и релиз
-        if: always()
+        if: always() && needs.plan.outputs.only == ''
         run: |
           O="out_dub/$NAME"; L="${{ matrix.lang }}"; V="tmp_dubsrc/$NAME/ep-$NAME-540.mp4"
           if [ -f "$O/dub_$L.wav" ] && [ -f "$V" ]; then ffmpeg -y -loglevel error -i "$V" -i "$O/dub_$L.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -shortest -movflags +faststart "$O/ep-$NAME-$L-540.mp4"; fi
@@ -97,7 +101,7 @@ jobs:
           gh release create "dub-$NAME" --target golos-en --prerelease --title "Дубляж: $NAME" --notes "Дорожки на других языках для YouTube Studio → Языки → Дубляж. Отчёты — ветка golos-en, out_dub/$NAME." >/dev/null 2>&1 || true
           gh release upload "dub-$NAME" --clobber $(ls $O/dub_$L.wav $O/dub_$L.mp3 $O/ep-$NAME-$L-540.mp4 2>/dev/null) || true
       - name: Дорожка — в ветку dub-files (оттуда страница Studio берёт файл для загрузки)
-        if: always()
+        if: always() && needs.plan.outputs.only == ''
         run: |
           O="out_dub/$NAME"; L="${{ matrix.lang }}"; [ -f "$O/dub_$L.mp3" ] || exit 0
           git clone -q --depth 1 --filter=blob:none --sparse -b dub-files "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" df   # 16.12: без чужих дорожек (ветка 6 ГБ) — секунды вместо 4 мин
@@ -107,7 +111,7 @@ jobs:
           git add "$NAME/dub_$L.mp3" && git commit -qm "dub-files: $NAME $L" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 10 + 3)); done
       - name: Отчёт — в ветку
-        if: always()
+        if: always() && needs.plan.outputs.only == ''
         run: |
           # 16.12: отдельный лёгкий клон — «git pull» в клоне checkout тянул всю историю ветки 8–14 мин
           O="$PWD/out_dub/$NAME"

@@ -1,6 +1,7 @@
 name: dub-best
 # «Лучшее из проходов» (26.11.2026): собрать дорожку из нескольких прогонов dub-parts — по каждой реплике берётся та озвучка,
-# которую распознаватель понял лучше. Запуск — строка в dubb-request.txt: «<сборка> <язык> <запуск1> <запуск2> … [tag=_x]».
+# которую распознаватель понял лучше. Запуск — строка в dubb-request.txt: «<сборка> <язык> <запуск1> <запуск2> … [tag=_x]»
+# или сразу несколько языков (16.12): «<сборка> pt=<запуск1>,<запуск2> hi=<запуск3> …». Прогоны от прежней сборки той же серии годятся: реплика берётся по русскому тексту.
 # Доли (артефакты DP-*) хранятся 7 дней. Превью, релиз, отчёт — как в dub-parts; dub-files — только без тега.
 on:
   push:
@@ -14,25 +15,30 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       name: ${{ steps.r.outputs.name }}
-      lang: ${{ steps.r.outputs.lang }}
-      runs: ${{ steps.r.outputs.runs }}
+      jobs: ${{ steps.r.outputs.jobs }}
       tag: ${{ steps.r.outputs.tag }}
     steps:
       - uses: actions/checkout@v4
       - id: r
         run: |
           L=$(grep -v '^#' dubb-request.txt | head -1); set -- $L
-          echo "name=$1" >> $GITHUB_OUTPUT; echo "lang=$2" >> $GITHUB_OUTPUT
-          R=""; for x in "${@:3}"; do case "$x" in tag=*) echo "$x" >> $GITHUB_OUTPUT;; *) R="$R $x";; esac; done
-          echo "runs=$R" >> $GITHUB_OUTPUT
+          echo "name=$1" >> $GITHUB_OUTPUT
+          python3 - "$@" >> $GITHUB_OUTPUT <<'PY'
+          import json, re, sys
+          a = [x for x in sys.argv[2:] if not x.startswith('tag=')]; t = [x for x in sys.argv[2:] if x.startswith('tag=')]
+          m = [re.fullmatch(r'([a-z]{2})=([0-9,]+)', x) for x in a]
+          J = [{'lang': q[1], 'runs': q[2].replace(',', ' ')} for q in m] if a and all(m) else [{'lang': a[0], 'runs': ' '.join(a[1:])}]
+          print('jobs=' + json.dumps(J)); [print(x) for x in t]
+          PY
           echo "Сборка $L"
   final:
     needs: [plan]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
+      fail-fast: false
       matrix:
-        lang: ['${{ needs.plan.outputs.lang }}']
+        include: ${{ fromJson(needs.plan.outputs.jobs) }}
     env:
       HF_HUB_DISABLE_SYMLINKS_WARNING: '1'
       TOKENIZERS_PARALLELISM: 'false'
@@ -67,7 +73,7 @@ jobs:
       - name: Доли прогонов
         run: |
           B=""
-          for id in ${{ needs.plan.outputs.runs }}; do
+          for id in ${{ matrix.runs }}; do
             mkdir -p "tmp_runs/r$id"
             # обычный dub (с 15.12) кладёт доли как DP-<язык>-0, dub-parts — DP-<номер>
             gh run download "$id" -R ${{ github.repository }} -p "DP-${{ matrix.lang }}-*" -D "tmp_runs/r$id" || gh run download "$id" -R ${{ github.repository }} -p 'DP-[0-9]*' -D "tmp_runs/r$id" || echo "нет долей у $id"
