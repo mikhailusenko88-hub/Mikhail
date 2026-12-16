@@ -923,6 +923,25 @@ elif N in ('71', '71b'):   # «у вещи»: синий морозный ден
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.085, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Филя', 'Топа']; rim = (255, 226, 170); rk = .5
     SPX = (HX, HB - HH * .95)
+elif N in ('72', '72b'):   # «движение»: комната днём, Топа крупно слева чихает (рот широко открыт, глаза закрыты — zevok.py), от него вправо летит вихрь — белые и голубые струи, пёрышко и пушинки, Рона сдувает
+    # на языках: oblozhka_lang.py v6.py x.jpg "EPISODE 72" "ACHOO?!" en 72 el/72 out/v6_72/cover_en.jpg — свиток широкий, как у 61–71
+    import zevok
+    def zsp(name, side):
+        o = f'/tmp/v6z_{os.getpid()}_{name}_{side}.png'; zevok.zev(SP + f's_{name}_{side}_laugh_0_9.png', o, name, side)
+        return yarko.defringe(yarko.pop(sprite(o, tk=0), bri=1.10, sat=1.22, con=1.06))
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 72', os.environ.get('V6_LINES', 'АПЧХИ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner()
+    ALT = N == '72b'; snow = ALT
+    cv = yarko.bright_scene(el, 'room_day' if not ALT else 'winter_day', zoom=(0.50, 0.36, 1.24), sky=False, sun=None, blur=3.0)
+    L = A.layer(); d = ImageDraw.Draw(L)   # голубой холодок справа — куда дует: струи и герои на нём ярче
+    for x in range(int(BW * .35), BW, 3): t = (x - BW * .35) / (BW * .65); d.rectangle([x, 0, x + 3, BH], fill=(50, 130, 240, int(120 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(20 * S)))
+    glow(cv, .46, .42, .34, col=(255, 250, 225), a=190, soft=46)
+    obj = A.layer()
+    items = [dict(name='Топа', im=zsp('Топа', 'right'), cx=float(os.environ.get('V6_TX', .25)), bottom=float(os.environ.get('V6_TB', 1.16)), h=float(os.environ.get('V6_TH', 1.02)), dx=.04, dy=.03, minh=.88, rot=8, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .80)), bottom=float(os.environ.get('V6_RB', .86)), h=float(os.environ.get('V6_RH', .70)), dx=.04, dy=.04, minh=.90, rot=-20, ff=.5)]
+    order = ['OBJ', 'Рон', 'Топа']; rim = (255, 240, 200); rk = .5
+    SPX = (.52, .16)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -1068,6 +1087,22 @@ if N in ('71', '71b'):   # нити мёда от горлышка горшка 
     for (ax, ay, bx, by, sg_, w0, w1) in ST: nit(GX + ax * BW, GY + ay * BH - 4 * S, PX + bx * BW, PY + by * BH - 4 * S, sg_, w0 * .30, w1 * .34, (255, 236, 150, 255))
     mx, my = (GX + PX) / 2, (GY + PY) / 2 + BH * .165; nit(mx, my, mx, my + BH * .06, 0, 7, 5, (255, 176, 24, 255)); d.ellipse([mx - 15 * S, my + BH * .05, mx + 15 * S, my + BH * .05 + 36 * S], fill=(255, 176, 24, 255), outline=(150, 78, 6, 235), width=int(3 * S)); d.ellipse([mx - 8 * S, my + BH * .05 + 8 * S, mx - 1 * S, my + BH * .05 + 17 * S], fill=(255, 244, 190, 255))
     cv.alpha_composite(L)
+if N in ('72', '72b'):   # вихрь чиха: струи веером ото рта Топы, пёрышко и пушинки летят
+    r = R['Топа']; bb = r['im'].getbbox(); wf = r['h'] * (bb[2] - bb[0]) / (bb[3] - bb[1]) * BH / BW; fx, fy = zevok.ROT[('Топа', 'right')]
+    MX_, MY_ = BW * (r['cx'] + (fx - .5) * wf + .030), BH * (r['bottom'] - (1 - fy) * r['h'])
+    L = A.layer(); d = ImageDraw.Draw(L); rq = random.Random(72)
+    for k, (ang, ln, w, col) in enumerate(((-34, .30, 15, (255, 255, 255, 240)), (-22, .27, 12, (120, 206, 255, 245)), (-9, .25, 20, (255, 255, 255, 250)), (4, .27, 13, (120, 206, 255, 245)), (17, .28, 17, (255, 255, 255, 240)))):
+        a_ = math.radians(ang)
+        for q in range(221):
+            u = q / 220; rr = BW * (.02 + ln * u); wob = math.sin(u * math.pi * 1.6 + k) * BH * .020 * u
+            x, y = MX_ + math.cos(a_) * rr, MY_ + math.sin(a_) * rr + wob; ww = w * S * math.sin(math.pi * min(1, u * .92 + .06)) ** .7
+            d.ellipse([x - ww, y - ww * .8, x + ww, y + ww * .8], fill=col)
+    for q in range(26):   # пушинки и капельки
+        u, a_ = rq.uniform(.08, .36), math.radians(rq.uniform(-38, 24)); x, y, rr = MX_ + math.cos(a_) * BW * u, MY_ + math.sin(a_) * BW * u, S * rq.uniform(4, 9)
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(255, 255, 255, 240))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(.8 * S)))
+    PER = next((os.path.join(el, f) for f in ('v_feather_GLAVNOE.png', 'v_feather.png') if os.path.exists(os.path.join(el, f))), None)
+    if PER: P_ = A.layer(); paste_h(P_, PER, float(os.environ.get('V6_PH', .30)), float(os.environ.get('V6_PX', .565)), float(os.environ.get('V6_PY', .40)), rot=62, bri=1.12, sat=1.35); cv.alpha_composite(P_)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
