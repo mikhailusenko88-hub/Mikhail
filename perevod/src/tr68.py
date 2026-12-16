@@ -117,7 +117,7 @@ T = [
  "Üç tahmin, hepsini deneyelim, önce Ron'unki.", "Tiga tebakan! Kita cek satu-satu. Pertama, tebakan Ron."),
 ("Рон, ты сегодня пил водичку?",
  "Ron, did you drink water today?", "Ron, ¿tomaste agüita hoy?", "Ron, você já bebeu água hoje?",
- "रॉन, आज तुमने पानी पिया?", "Ron, hast du heute Wasser getrunken?", "Ron, tu as bu de l'eau aujourd'hui ?",
+ "रॉन, आज तुमने पानी पिया?", "Ron, hast du heute Wasser getrunken?", "Tu as bu de l'eau aujourd'hui, Ron ?",
  "رون، هل شربت ماء اليوم؟", "ロン、きょう、おみず、のんだ？",
  "Ron, bugün su içtin mi?", "Ron, hari ini kamu minum air?"),
 ("Нет! Я с самого утра бегаю. Некогда!",
@@ -258,7 +258,7 @@ T = [
 # не одним словом (правило для всех языков)
 ("Угадал!",
  "You got it!", "¡Muy bien!", "Acertou!",
- "सही पहचाना!", "Gut geraten!", "Bien deviné !",
+ "सही पहचाना!", "Gut geraten!", "Bien vu !",
  "نعم، أصبت!", "あたりだよ！",
  "Evet, doğru bildin!", "Tebakanmu betul!"),
 ("Нюх-нюх… Пахнет огородом. Морковка! Это Филя!",
@@ -379,7 +379,7 @@ T = [
 # «Ф-ф-ф…» и «Брр!» — внутри фразы (pt «Брр!» — «Que frio!»)
 ("Ф-ф-ф… Ой! Холодно! Брр!",
  "Whoosh… Oh! It's cold! Brrr!", "Estoy soplando… ¡Ay! ¡Qué frío!", "Soprei… Ai! Que frio!",
- "फूँ… अरे! ठंडा है! ब्र्र!", "Huuuh… Huch! Das ist kalt! Brrr!", "Fouuu… Oh ! C'est froid ! Brrr !",
+ "फूँ… अरे! ठंडा है! ब्र्र!", "Huuuh… Huch! Das ist kalt! Brrr!", "Je souffle… Oh ! C'est froid !",
  "فووو… أوه! بارد! برر!", "フーッ…あれっ！つめたい！ブルッ！",
  "Püüüf… aa, buz gibi, brrr!", "Fuuu… Eh! Dingin! Brrr!"),
 ("Ребята, намочите пальчик водичкой. И подуйте на него.",
@@ -476,7 +476,7 @@ T = [
  "Filya, kemiği sakla, Ron onu burnuyla bulacak.", "Filya, sembunyikan tulang. Ron cari pakai hidung."),
 ("Готово! Рон, ищи!",
  "All done! Ron, go find it!", "¡Listo! ¡Ron, busca!", "Pronto! Pode procurar, Ron!",
- "हो गया! रॉन, ढूँढो!", "Fertig! Ron, such ihn!", "C'est prêt ! Ron, cherche !",
+ "हो गया! रॉन, ढूँढो!", "Fertig! Ron, such ihn!", "Voilà ! Cherche, Ron !",
  "جاهز! ابحث يا رون!", "できた！ロン、さがして！",
  "Hazır, Ron, hadi ara!", "Sudah! Ron, cari!"),
 ("Нюх-нюх… Тут Топа прошёл. Тут Барсик. А тут… Филя с косточкой!",
@@ -492,7 +492,7 @@ T = [
 # «Все: Ура!» (0,4–0,5 с) — не одним словом; ar — «هييه!» (окно Пика 0,4 с)
 ("Ура!",
  "Yay, hooray!", "¡Viva!", "Que legal!",
- "हुर्रे, हुर्रे!", "Hurra, hurra!", "Hourra, hourra !",
+ "हुर्रे, हुर्रे!", "Hurra, hurra!", "Bravo !",
  "هييه!", "わーい、わーい！",
  "Yaşasın, bulduk!", "Horé, berhasil!"),
 # «Бух!» — как в tr66–67
@@ -638,7 +638,7 @@ T = [
  "Peki kapta ıslatılan pati?", "Kalau kaki yang dicelup ke mangkuk?"),
 ("Мокрая! К ней крошки прилипают!",
  "Wet! Crumbs stick to it!", "¡Mojada! ¡Se le pegan las migas!", "Molhada! Os farelos grudam nela!",
- "गीला! उस पर चूरे चिपकते हैं!", "Nass! Daran kleben die Krümel!", "Mouillée ! Les miettes collent dessus !",
+ "गीला! उस पर चूरे चिपकते हैं!", "Nass! Daran kleben die Krümel!", "Elle est mouillée ! Les miettes y collent !",
  "مبللة! يلتصق بها الفتات!", "ぬれてる！くずが、くっつくよ！",
  "Islak, kırıntılar ona yapışır!", "Basah! Remahnya menempel!"),
 ("Варежка на тёплой батарее?",

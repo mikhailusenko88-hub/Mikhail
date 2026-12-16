@@ -570,7 +570,7 @@ T = [
 ("Шарик, который Рон надул ртом?",
  "A balloon that Ron blew up with his mouth?", "¿Un globo que Ron infló con la boca?", "Um balão que o Ron encheu com a boca?",
  "रॉन का मुँह से फुलाया गुब्बारा?", "Ein Ballon, den Ron mit dem Mund aufgepustet hat?", "Un ballon que Ron a gonflé avec la bouche ?",
- "بالون نفخه رون بفمه؟", "ロンが、くちで、ふくらませた、ふうせんは？",
+ "بالون نفخه رون بفمه؟", "くちで、ふくらませた、ふうせんは？",
  "Peki Ron'un şişirdiği balon?", "Kalau balon yang Ron tiup pakai mulut?"),
 ("Не улетит! В нём обычный воздух. Упадёт на пол.",
  "It won't fly! It has ordinary air. It'll fall on the floor.", "¡No vuela! Tiene aire común. Se cae al piso.", "Não voa! Tem ar comum. Ele cai no chão.",
