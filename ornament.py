@@ -1548,6 +1548,8 @@ if SNOW or SANTA:                                # украшения без ф�
         for x, z, ch, j, k in SANTA_P:
             rw[round(z, 4)] = max(rw.get(round(z, 4), 0.0), abs(x - float(A.get("px", "0"))))
         zs_ = sorted(rw)
+        XP = int(A.get("xtpot", "0"))            # нижние ряды — не ёлка (шар-ствол и кадка): гирлянда только по ёлке, ствол-цилиндр не нужен
+        zall_, zs_ = zs_, zs_[XP:]
         nb = 0
         for i in range(len(zs_) - 2):            # провисающие нитки огоньков между рядами
             za, zb_ = zs_[i], zs_[i + 1]
@@ -1600,14 +1602,18 @@ if SNOW or SANTA:                                # украшения без ф�
             es.default_value = v_
             es.keyframe_insert("default_value", frame=f_)
         zb0 = ROWZ[0] - ORN_R                    # ствол и два подарка
-        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.034, depth=0.09, location=(float(A.get("px", "0")), YF + 0.04, zb0 - 0.045))
-        bpy.ops.object.shade_smooth()
-        bpy.context.active_object.data.materials.append(m_trunk)
+        if not XP:
+            bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.034, depth=0.09, location=(float(A.get("px", "0")), YF + 0.04, zb0 - 0.045))
+            bpy.ops.object.shade_smooth()
+            bpy.context.active_object.data.materials.append(m_trunk)
         for sx, cbox, crib in ((-1, (0.62, 0.02, 0.04), (1.0, 0.72, 0.25)), (1, (1.0, 0.70, 0.25), (0.62, 0.02, 0.04))):
             mb = pmat(f"gift{sx}", **{"Base Color": (*cbox, 1), "Roughness": 0.3, "Coat Weight": 0.6, "Metallic": 0.3 if sx > 0 else 0.0})
             mr = pmat(f"ribbon{sx}", **{"Base Color": (*crib, 1), "Roughness": 0.25, "Metallic": 0.6 if sx < 0 else 0.0})
             gx = float(A.get("px", "0")) + sx * 0.12
             gz = zb0 - 0.05
+            if XP:                               # подарки по бокам кадки, дном вровень с её низом
+                gx = float(A.get("px", "0")) + sx * (rw[zall_[0]] + ORN_R + 0.055)
+                gz = zb0 + 0.035
             bpy.ops.mesh.primitive_cube_add(size=1.0, location=(gx, YF - 0.02, gz))
             gb = bpy.context.active_object
             gb.scale = (0.08, 0.06, 0.07)
