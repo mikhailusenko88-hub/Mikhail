@@ -28,7 +28,8 @@
   "en_elf_shelf",
   "en_group_pizza",
   "en_snoring",
-  "en_gf_dad"
+  "en_gf_dad",
+  "en_grandma_snow"
  ],
  "history": [
   {
@@ -233,6 +234,13 @@
    "key": "en_gf_dad",
    "link": "https://youtube.com/shorts/3fuz1YvsGmI",
    "at": "2026-12-17 00:21"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 1,
+   "key": "en_grandma_snow",
+   "link": "https://youtube.com/shorts/HDROrM6t-Wo",
+   "at": "2026-12-17 04:26"
   }
  ]
 }
