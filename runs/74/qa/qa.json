@@ -1,0 +1,250 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя"
+ ],
+ "file": {
+  "mb": 505.5,
+  "dur": 661.53,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 661.03,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg",
+   "list_04.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 661,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 170.5
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 3.5,
+  "peak_db": -1.5,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 98.1,
+  "lines": 182,
+  "by_hero": {
+   "Рон": 97.2,
+   "Барсик": 98.6,
+   "Филя": 98.5,
+   "Пик": 98.1,
+   "Топа": 98.9
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 231.0,
+   "range_st": 5.7,
+   "hnr": 14.5,
+   "jitter": 2.2,
+   "shimmer": 8.5,
+   "F1": 475.0,
+   "F2": 1837.0,
+   "F3": 3201.0,
+   "bright": -16.8,
+   "air": -14.8,
+   "cog": 648.0,
+   "rate": 4.8,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Пик": {
+   "f0": 356.0,
+   "range_st": 7.3,
+   "hnr": 14.5,
+   "jitter": 1.9,
+   "shimmer": 8.3,
+   "F1": 660.0,
+   "F2": 1867.0,
+   "F3": 3314.0,
+   "bright": -15.9,
+   "air": -18.3,
+   "cog": 856.0,
+   "rate": 5.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.1
+  },
+  "Рон": {
+   "f0": 274.0,
+   "range_st": 7.3,
+   "hnr": 13.7,
+   "jitter": 1.9,
+   "shimmer": 7.7,
+   "F1": 510.0,
+   "F2": 1932.0,
+   "F3": 3571.0,
+   "bright": -16.0,
+   "air": -14.5,
+   "cog": 887.0,
+   "rate": 3.8,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.2
+  },
+  "Топа": {
+   "f0": 155.0,
+   "range_st": 4.4,
+   "hnr": 11.1,
+   "jitter": 2.6,
+   "shimmer": 9.4,
+   "F1": 538.0,
+   "F2": 1889.0,
+   "F3": 3343.0,
+   "bright": -16.6,
+   "air": -24.5,
+   "cog": 610.0,
+   "rate": 4.5,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 98.9
+  },
+  "Филя": {
+   "f0": 292.0,
+   "range_st": 5.8,
+   "hnr": 15.7,
+   "jitter": 1.8,
+   "shimmer": 7.6,
+   "F1": 501.0,
+   "F2": 2021.0,
+   "F3": 3221.0,
+   "bright": -14.7,
+   "air": -22.7,
+   "cog": 680.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.5
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   1.1
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 77,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 248,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Филя": 9.1,
+   "Рон": 7.7,
+   "Барсик": 8.4,
+   "Пик": 9.1,
+   "Топа": 8.4
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 5833,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 661.0369342960095,
+   "video": "video/Кот Барсик - 74. Нос огромный!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "5218aef",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 69.5,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 10,
+    "e": 125,
+    "b": 4,
+    "w": 1,
+    "n": 16520,
+    "at": 16520,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 6,
+   "ttsFail": 0,
+   "voice": 201,
+   "voiceFail": 0,
+   "voiceSec": 97,
+   "ttsSec": 2,
+   "frames": 17170,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.7,
+   "lufs_out": -15.2,
+   "gain_db": 10.4
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 74,
+   "title": "Нос огромный?!",
+   "scenes": 10,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
