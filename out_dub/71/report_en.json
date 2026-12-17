@@ -12,19 +12,35 @@
  "fit": 0.9992,
  "gain_music": 0.2172,
  "gain_voice": 0.5832,
- "lufs": -15.4,
+ "lufs": -15.2,
  "dur": 584.83,
  "lines": 149,
- "done": 0,
- "clear_avg": null,
- "low": [],
- "stretched": [],
+ "done": 149,
+ "clear_avg": 97.4,
+ "low": [
+  41,
+  66,
+  72,
+  103,
+  168,
+  235
+ ],
+ "stretched": [
+  26,
+  31,
+  96
+ ],
  "over": [],
- "minutes": 12.5,
- "syl_ru": null,
- "syl": null,
- "len_ratio": null,
- "fast": [],
+ "minutes": 123.4,
+ "syl_ru": 4.5,
+ "syl": 4.5,
+ "len_ratio": 0.98,
+ "fast": [
+  95,
+  125,
+  168,
+  181
+ ],
  "rows": [
   {
    "i": 1,
@@ -32,7 +48,24 @@
    "t": 2.15,
    "ru": "Спешу на помощь! Лёжа!",
    "text": "I'm coming to help! Lying down!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.32,
+    4.34
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "I'm coming to help lying down.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.112,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.72,
+   "window": 1.86,
+   "ru_sec": 1.64,
+   "syl_ru": 4.3,
+   "syl": 4.1
   },
   {
    "i": 4,
@@ -40,7 +73,24 @@
    "t": 6.093,
    "ru": "Ой! Лапка прилипла! Мёд меня не отпускает!",
    "text": "Oh! My paw is stuck! The honey won't let me go!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.84,
+    3.88
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.88,
+   "heard": "Oh, my par is stuck. The honey won't let me go.",
+   "clear": 91.7,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.93,
+   "window": 3.08,
+   "ru_sec": 2.87,
+   "syl_ru": 4.5,
+   "syl": 4.1
   },
   {
    "i": 5,
@@ -48,7 +98,20 @@
    "t": 9.258,
    "ru": "Почему мёд такой липкий? Вот это загадка!",
    "text": "Why is honey so sticky? What a mystery!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.47,
+   "heard": "Why is honey so sticky? What a mystery!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.48,
+   "window": 3.01,
+   "ru_sec": 2.79,
+   "syl_ru": 5.0,
+   "syl": 4.8
   },
   {
    "i": 6,
@@ -56,7 +119,24 @@
    "t": 12.35,
    "ru": "А вы как думаете, ребята?",
    "text": "What do you think, kids?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.42,
+    2.74
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.42,
+   "heard": "What do you think, kids?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 1.78,
+   "window": 1.77,
+   "ru_sec": 1.55,
+   "syl_ru": 5.8,
+   "syl": 2.8
   },
   {
    "i": 7,
@@ -64,7 +144,21 @@
    "t": 14.203,
    "ru": "А может, в него клей налили?",
    "text": "Maybe someone poured glue in it?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Maybe someone poured glue in it.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.72,
+   "window": 2.03,
+   "ru_sec": 1.8,
+   "syl_ru": 5.0,
+   "syl": 5.8
   },
   {
    "i": 8,
@@ -72,7 +166,20 @@
    "t": 16.308,
    "ru": "А может, он просто мокрый? Мокрый носок тоже липнет!",
    "text": "Or maybe it's just wet? A wet sock sticks too!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "Or maybe it's just wet. A wet sock sticks too.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.85,
+   "window": 3.96,
+   "ru_sec": 3.74,
+   "syl_ru": 4.3,
+   "syl": 3.9
   },
   {
    "i": 9,
@@ -80,7 +187,24 @@
    "t": 20.35,
    "ru": "Я знаю! Он объелся са́харом! Густой стал и ленивый!",
    "text": "I know! It ate too much sugar! It got thick and lazy!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.36,
+    4.23
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "I know it ate too much sugar. It got thick and lazy.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.19,
+   "window": 4.26,
+   "ru_sec": 4.04,
+   "syl_ru": 4.0,
+   "syl": 4.7
   },
   {
    "i": 10,
@@ -88,7 +212,20 @@
    "t": 24.687,
    "ru": "Три догадки! Проверим каждую. Сначала догадка Топы.",
    "text": "Three guesses! Let's check each one. First, Topa's guess.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 3.62,
+   "heard": "Three guesses, let's check each one. First, Topa's guess.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.14,
+   "over": 0.01,
+   "sec": 3.28,
+   "window": 3.28,
+   "ru_sec": 3.06,
+   "syl_ru": 5.6,
+   "syl": 3.7
   },
   {
    "i": 11,
@@ -96,7 +233,24 @@
    "t": 28.042,
    "ru": "Клей за ночь засыхает. А Топа вчера капнул мёдом. Проверим каплю!",
    "text": "Glue dries overnight. And Topa dripped some honey yesterday. Let's check the drop!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.01,
+    3.38
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.38,
+   "heard": "Glue dries overnight and Topa dripped some honey yesterday. Let's check the drop.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.057,
+   "tempo": 1.1,
+   "over": 0.0,
+   "sec": 4.18,
+   "window": 4.17,
+   "ru_sec": 3.96,
+   "syl_ru": 5.1,
+   "syl": 5.0
   },
   {
    "i": 12,
@@ -104,7 +258,20 @@
    "t": 32.297,
    "ru": "Я так с мёдом и спал! И зубы чистил одной лапкой!",
    "text": "I slept like that, all sticky! And brushed my teeth with one paw!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.48,
+   "heard": "I slept like that all sticky and brushed my teeth with one paw.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.03,
+   "window": 5.14,
+   "ru_sec": 4.32,
+   "syl_ru": 3.5,
+   "syl": 4.2
   },
   {
    "i": 13,
@@ -112,7 +279,24 @@
    "t": 37.514,
    "ru": "Вот она, капля! Мя́гкая! Ой! И подушка прилипла!",
    "text": "Here it is, the drop! It's soft! Oh! And the pillow got stuck!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.3,
+    4.1
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.3,
+   "heard": "Here it is the drop, it's soft. Oh, and the pillow got stuck.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.36,
+   "window": 3.71,
+   "ru_sec": 3.49,
+   "syl_ru": 4.3,
+   "syl": 4.5
   },
   {
    "i": 14,
@@ -120,7 +304,24 @@
    "t": 41.301,
    "ru": "Целая ночь прошла, а мёд не засох. Значит, не клей. Догадка Топы не подошла.",
    "text": "The whole night went by, and the honey didn't dry. So it isn't glue. Topa's guess didn't fit.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.26,
+    3.16
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.26,
+   "heard": "The whole night went by and the honey didn't dry, so it isn't glue. Topa's guest didn't fit.",
+   "clear": 95.5,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.988,
+   "tempo": 1.05,
+   "over": 0.0,
+   "sec": 5.0,
+   "window": 5.0,
+   "ru_sec": 4.78,
+   "syl_ru": 4.8,
+   "syl": 4.2
   },
   {
    "i": 15,
@@ -128,7 +329,24 @@
    "t": 46.384,
    "ru": "Эх! А я хотел мёдом самокат чинить!",
    "text": "Aww! I wanted to fix my scooter with honey!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.42
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "Or I wanted to fix my scooter with honey.",
+   "clear": 88.9,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.31,
+   "window": 2.56,
+   "ru_sec": 2.34,
+   "syl_ru": 5.1,
+   "syl": 5.2
   },
   {
    "i": 21,
@@ -136,7 +354,24 @@
    "t": 51.028,
    "ru": "А меня кто отлепит? Рон, тяни!",
    "text": "And who will get me unstuck? Ron, pull!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.29,
+    4.34
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "And who will get me unstuck? Ron Paul.",
+   "clear": 87.5,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.92,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.91,
+   "window": 4.63,
+   "ru_sec": 2.61,
+   "syl_ru": 3.8,
+   "syl": 3.1
   },
   {
    "i": 22,
@@ -144,7 +379,24 @@
    "t": 55.741,
    "ru": "Раз, два, взяли! Не отлипает!",
    "text": "One, two, pull! It won't come off!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.32,
+    3.55
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.32,
+   "heard": "One two pull, it won't come off.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.828,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.59,
+   "window": 2.82,
+   "ru_sec": 2.6,
+   "syl_ru": 3.1,
+   "syl": 3.5
   },
   {
    "i": 23,
@@ -152,7 +404,20 @@
    "t": 58.638,
    "ru": "Вот что бывает, если липкими лапками всё трогать!",
    "text": "That's what happens when you touch everything with sticky paws!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.48,
+   "heard": "That's what happens when you touch everything with sticky paws.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.89,
+   "window": 3.09,
+   "ru_sec": 2.87,
+   "syl_ru": 5.2,
+   "syl": 5.2
   },
   {
    "i": 24,
@@ -160,7 +425,24 @@
    "t": 61.807,
    "ru": "Теперь догадка Фили. Пойдёмте на кухню!",
    "text": "Now Filya's guess. Let's go to the kitchen!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.58,
+    3.51
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.58,
+   "heard": "Now Philia's guess. Let's go to the kitchen.",
+   "clear": 90.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.81,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.51,
+   "window": 7.68,
+   "ru_sec": 2.46,
+   "syl_ru": 5.3,
+   "syl": 2.8
   },
   {
    "i": 25,
@@ -168,7 +450,20 @@
    "t": 69.567,
    "ru": "Тарелка готова! Что проверяем?",
    "text": "The plate is ready! What are we checking?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.49,
+   "heard": "The plate is ready. What are we checking?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.0,
+   "window": 2.55,
+   "ru_sec": 2.33,
+   "syl_ru": 4.3,
+   "syl": 6.0
   },
   {
    "i": 26,
@@ -176,7 +471,24 @@
    "t": 72.201,
    "ru": "Капнем две капли. Слева вода, справа мёд. Филя, трогай воду свободной лапкой!",
    "text": "Let's make two drops. Water on the left, honey on the right. Filya, touch the water with your free paw!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.49,
+    3.47
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.49,
+   "heard": "Let's make two drops. Water on the left, honey on the right. Filia, touch the water with your free paw.",
+   "clear": 95.2,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.076,
+   "tempo": 1.16,
+   "over": 0.0,
+   "sec": 5.2,
+   "window": 5.2,
+   "ru_sec": 4.98,
+   "syl_ru": 4.6,
+   "syl": 4.8
   },
   {
    "i": 27,
@@ -184,7 +496,24 @@
    "t": 77.478,
    "ru": "Тронул! Лапка мокрая. И совсем не прилипла!",
    "text": "I touched it! My paw is wet. And it didn't stick at all!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.26,
+    4.43
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.43,
+   "heard": "I touched it, my paw is wet, and it didn't stick at all.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.99,
+   "window": 3.49,
+   "ru_sec": 3.27,
+   "syl_ru": 4.0,
+   "syl": 4.7
   },
   {
    "i": 28,
@@ -192,7 +521,24 @@
    "t": 81.043,
    "ru": "А теперь трогай мёд!",
    "text": "Now touch the honey!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.53,
+    2.61
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.53,
+   "heard": "Now touch the honey.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.16,
+   "window": 1.36,
+   "ru_sec": 1.14,
+   "syl_ru": 5.3,
+   "syl": 4.3
   },
   {
    "i": 29,
@@ -200,7 +546,24 @@
    "t": 82.48,
    "ru": "Ой! Тянется! Ниточка золотая! Длинная-длинная!",
    "text": "Oh! It stretches! A golden thread! So, so long!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.32,
+    4.27
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.32,
+   "heard": "Oh, it stretches a golden thread so so long.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.01,
+   "over": 0.03,
+   "sec": 3.4,
+   "window": 3.37,
+   "ru_sec": 3.15,
+   "syl_ru": 4.4,
+   "syl": 3.2
   },
   {
    "i": 30,
@@ -208,7 +571,20 @@
    "t": 85.931,
    "ru": "А я весь в таких ниточках! Как паучок!",
    "text": "I'm all covered in threads! Like a little spider!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.43,
+   "heard": "I'm all covered in threads, like a little spider.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.51,
+   "window": 2.67,
+   "ru_sec": 2.45,
+   "syl_ru": 4.5,
+   "syl": 5.6
   },
   {
    "i": 31,
@@ -216,7 +592,24 @@
    "t": 88.682,
    "ru": "Рон, наклони тарелку!",
    "text": "Ron, tilt the plate!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    2.46,
+    2.67
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 2.67,
+   "heard": "Ron tilt the plate.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.81,
+   "tempo": 1.26,
+   "over": 0.0,
+   "sec": 1.66,
+   "window": 1.66,
+   "ru_sec": 1.44,
+   "syl_ru": 4.9,
+   "syl": 3.0
   },
   {
    "i": 32,
@@ -224,7 +617,24 @@
    "t": 90.418,
    "ru": "Наклоняю! Вода — раз! И убежала!",
    "text": "I'm tilting it! Look, the water ran away!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.03,
+    3.95
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.03,
+   "heard": "I'm tilting it. Look, the water ran away.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.89,
+   "window": 3.39,
+   "ru_sec": 3.17,
+   "syl_ru": 3.5,
+   "syl": 3.8
   },
   {
    "i": 33,
@@ -232,7 +642,24 @@
    "t": 93.893,
    "ru": "А мёд ползёт медленно-медленно! Как улитка!",
    "text": "But the honey crawls so, so slowly! Like a snail!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.3,
+    4.34
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "But the honey crawls so, so slowly, like a snail.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.86,
+   "window": 3.14,
+   "ru_sec": 2.92,
+   "syl_ru": 4.8,
+   "syl": 4.6
   },
   {
    "i": 35,
@@ -240,7 +667,24 @@
    "t": 98.198,
    "ru": "Как Рон утром в садик!",
    "text": "Like Ron going to preschool!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.37,
+    4.39
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.39,
+   "heard": "like Ron going to preschool.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.109,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.39,
+   "window": 1.54,
+   "ru_sec": 1.32,
+   "syl_ru": 4.5,
+   "syl": 5.0
   },
   {
    "i": 41,
@@ -248,7 +692,19 @@
    "t": 101.823,
    "ru": "Вода мокрая, но не липкая. Догадка Фили не подошла.",
    "text": "Water is wet, but not sticky. Filya's guess didn't fit.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "Water is wet but not sticky. Philia's guest in fit.",
+   "clear": 66.7,
+   "extra": 3,
+   "shift": 0.0,
+   "speed": 1.035,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.19,
+   "window": 3.33,
+   "ru_sec": 3.11,
+   "syl_ru": 5.5,
+   "syl": 4.1
   },
   {
    "i": 42,
@@ -256,7 +712,24 @@
    "t": 105.236,
    "ru": "Эх! А я хотел ушки водой приклеить! Чтобы на ветру не хлопали!",
    "text": "Aww! I wanted to glue my ears down with water! So they don't flap in the wind!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.96,
+    4.37
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.37,
+   "heard": "All I wanted to glue my ears down with water so they don't flap in the wind.",
+   "clear": 94.4,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.1,
+   "window": 4.14,
+   "ru_sec": 3.92,
+   "syl_ru": 5.1,
+   "syl": 4.6
   },
   {
    "i": 48,
@@ -264,7 +737,24 @@
    "t": 111.443,
    "ru": "Но кое-что ты заметил верно, Филя. Мёд тоже мочит лапку. Только вода сразу убегает. А мёд никуда не спешит!",
    "text": "But you noticed something right, Filya. Honey wets the paw too. Only water runs away at once. And honey is in no hurry!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.1,
+    3.67
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.1,
+   "heard": "But you noticed something right, Philia. Honey wets the paw too. Only water runs away at once, and honey is in no hurry.",
+   "clear": 95.7,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.017,
+   "tempo": 1.0,
+   "over": 0.02,
+   "sec": 6.94,
+   "window": 6.91,
+   "ru_sec": 6.69,
+   "syl_ru": 5.2,
+   "syl": 5.0
   },
   {
    "i": 49,
@@ -272,7 +762,20 @@
    "t": 118.437,
    "ru": "А мою́ лапку кто отлепит? Мне же ещё обедать!",
    "text": "And who will free my paw? I still have to eat lunch!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "and who will free my paw, I still have to eat lunch.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.0,
+   "window": 3.77,
+   "ru_sec": 3.55,
+   "syl_ru": 4.2,
+   "syl": 4.3
   },
   {
    "i": 50,
@@ -280,7 +783,24 @@
    "t": 122.283,
    "ru": "Придумал! Вынесем мёд на мороз! Он замёрзнет и сам отвалится!",
    "text": "I've got an idea! Let's take the honey out in the frost! It'll freeze and fall right off!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.34,
+    4.06
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "I've got an idea. Let's take the honey out in the frost. It'll freeze and fall right off.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.247,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.04,
+   "window": 4.72,
+   "ru_sec": 3.82,
+   "syl_ru": 5.2,
+   "syl": 5.7
   },
   {
    "i": 51,
@@ -288,7 +808,24 @@
    "t": 127.088,
    "ru": "Точно! Бежим во двор!",
    "text": "Yes! Let's run to the yard!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.19,
+    4.31
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.31,
+   "heard": "Yes, let's run to the yard.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.61,
+   "window": 3.49,
+   "ru_sec": 1.87,
+   "syl_ru": 3.2,
+   "syl": 3.7
   },
   {
    "i": 52,
@@ -296,7 +833,20 @@
    "t": 130.656,
    "ru": "Ух, холодно! Стою и жду, когда отвалится!",
    "text": "Ooh, it's cold! I'm standing here, waiting for it to fall off!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.5,
+   "heard": "Ooh, it's cold. I'm standing here, waiting for it to fall off.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.01,
+   "over": 0.02,
+   "sec": 3.82,
+   "window": 3.8,
+   "ru_sec": 3.58,
+   "syl_ru": 3.6,
+   "syl": 3.9
   },
   {
    "i": 53,
@@ -304,7 +854,24 @@
    "t": 134.533,
    "ru": "А я с подушкой! Хоть сейчас ложись и спи!",
    "text": "And I have a pillow! I could go to sleep right here!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.39,
+    3.84
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.39,
+   "heard": "And I have a pillow. I could go to sleep right here.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.91,
+   "window": 2.98,
+   "ru_sec": 2.76,
+   "syl_ru": 4.4,
+   "syl": 5.1
   },
   {
    "i": 57,
@@ -312,7 +879,25 @@
    "t": 139.591,
    "ru": "Ну как, Топа? Отвалился?",
    "text": "Well, Topa? Did it fall off?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.11,
+    4.23
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.23,
+   "heard": "Well Topa did it fall off.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.87,
+   "window": 4.18,
+   "ru_sec": 2.16,
+   "syl_ru": 3.7,
+   "syl": 3.7
   },
   {
    "i": 58,
@@ -320,7 +905,24 @@
    "t": 143.848,
    "ru": "Ой! Он стал ещё гуще! Почти не шевелится!",
    "text": "Oh! It got even thicker! It hardly moves!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.44
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Oh, it got even thicker. It hardly moves.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.56,
+   "window": 3.3,
+   "ru_sec": 3.08,
+   "syl_ru": 4.5,
+   "syl": 4.7
   },
   {
    "i": 59,
@@ -328,7 +930,24 @@
    "t": 147.227,
    "ru": "А я что говорил? Ленивый!",
    "text": "What did I tell you? It's lazy!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.08,
+    4.14
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.14,
+   "heard": "What did I tell you? It's lazy.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.88,
+   "window": 2.9,
+   "ru_sec": 2.08,
+   "syl_ru": 4.3,
+   "syl": 4.2
   },
   {
    "i": 60,
@@ -336,7 +955,24 @@
    "t": 150.208,
    "ru": "Сейчас я тебя снегом потру! Раз, раз!",
    "text": "Now I'll rub it with snow! Like this, like this!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.15,
+    3.69
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.15,
+   "heard": "Now I'll rub it with snow, like this, like this.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.6,
+   "window": 3.17,
+   "ru_sec": 2.95,
+   "syl_ru": 3.7,
+   "syl": 4.6
   },
   {
    "i": 61,
@@ -344,7 +980,24 @@
    "t": 153.456,
    "ru": "Ой! И снег прилип! Теперь лапка в белой шубке!",
    "text": "Oh! The snow stuck too! Now my paw has a white fur coat!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.09,
+    4.36
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "Oh, the snow stuck too. Now my paw has a white fur coat.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.176,
+   "tempo": 1.02,
+   "over": 0.0,
+   "sec": 3.28,
+   "window": 3.28,
+   "ru_sec": 3.06,
+   "syl_ru": 4.2,
+   "syl": 4.3
   },
   {
    "i": 66,
@@ -352,7 +1005,19 @@
    "t": 159.319,
    "ru": "Эх! Мороз не помог. Моя догадка тоже не подошла.",
    "text": "Aww! The frost didn't help. My guess didn't fit either.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "Aw, the frost didn't help. My guests didn't fit either.",
+   "clear": 83.3,
+   "extra": 2,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.98,
+   "window": 3.74,
+   "ru_sec": 3.52,
+   "syl_ru": 4.5,
+   "syl": 3.7
   },
   {
    "i": 67,
@@ -360,7 +1025,24 @@
    "t": 163.138,
    "ru": "Мёд не замерзает, как водичка. На холоде он просто густеет. И тянется медленнее!",
    "text": "Honey doesn't freeze like water. In the cold, it just gets thicker. And it stretches more slowly!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.9,
+    4.36
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "Honey doesn't freeze like water. In the cold it just gets thicker and it stretches more slowly.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.995,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 5.07,
+   "window": 5.06,
+   "ru_sec": 4.84,
+   "syl_ru": 5.2,
+   "syl": 4.9
   },
   {
    "i": 68,
@@ -368,7 +1050,25 @@
    "t": 168.283,
    "ru": "Значит, он правда ленивый?",
    "text": "So it really is lazy?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.13,
+    4.2
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.2,
+   "heard": "So it really is lazy.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.5,
+   "window": 1.87,
+   "ru_sec": 1.65,
+   "syl_ru": 4.8,
+   "syl": 4.7
   },
   {
    "i": 69,
@@ -376,7 +1076,24 @@
    "t": 170.233,
    "ru": "Сейчас узнаем! Устроим гонки!",
    "text": "Let's find out! Let's have a race!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.63,
+    3.7
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.7,
+   "heard": "Let's find out. Let's have a race.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.03,
+   "over": 0.01,
+   "sec": 1.97,
+   "window": 1.95,
+   "ru_sec": 1.74,
+   "syl_ru": 4.6,
+   "syl": 4.6
   },
   {
    "i": 70,
@@ -384,7 +1101,25 @@
    "t": 172.268,
    "ru": "Гонки? С кем?",
    "text": "A race? With who?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.2,
+    4.1
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.2,
+   "heard": "A race with who?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.92,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.68,
+   "window": 1.87,
+   "ru_sec": 1.65,
+   "syl_ru": 1.8,
+   "syl": 3.0
   },
   {
    "i": 71,
@@ -392,7 +1127,24 @@
    "t": 174.22,
    "ru": "С каплей мёда! Бежим на горку!",
    "text": "With a drop of honey! Let's run to the hill!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    2.97,
+    2.86
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 2.97,
+   "heard": "With a drop of honey, let's run to the hill.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.158,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.08,
+   "window": 3.26,
+   "ru_sec": 1.64,
+   "syl_ru": 5.5,
+   "syl": 5.3
   },
   {
    "i": 72,
@@ -400,7 +1152,19 @@
    "t": 177.555,
    "ru": "Топа наклонит бочонок. Рон поедет с горки. Кто первый окажется внизу?",
    "text": "Topa will tilt the honey pot. Ron will sled down the hill. Who'll reach the bottom first?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "Topa will tilt the honeypot. Ron will sled down the hill. Who will reach the bottom first?",
+   "clear": 83.3,
+   "extra": 2,
+   "shift": 0.0,
+   "speed": 1.153,
+   "tempo": 1.12,
+   "over": 0.0,
+   "sec": 4.44,
+   "window": 4.44,
+   "ru_sec": 4.22,
+   "syl_ru": 5.2,
+   "syl": 4.5
   },
   {
    "i": 73,
@@ -408,7 +1172,24 @@
    "t": 182.072,
    "ru": "Конечно, я! Я самый быстрый!",
    "text": "Me, of course! I'm the fastest!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.41,
+    4.45
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.45,
+   "heard": "Me, of course, I'm the fastest.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.19,
+   "window": 2.51,
+   "ru_sec": 2.29,
+   "syl_ru": 3.9,
+   "syl": 3.6
   },
   {
    "i": 74,
@@ -416,7 +1197,20 @@
    "t": 184.661,
    "ru": "На старт! Внимание! Марш!",
    "text": "On your marks! Get set! Go!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "On your marks, get set, go!",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.96,
+   "window": 11.76,
+   "ru_sec": 2.52,
+   "syl_ru": 2.4,
+   "syl": 3.1
   },
   {
    "i": 75,
@@ -424,7 +1218,24 @@
    "t": 196.498,
    "ru": "Приехал! Я первый! А капля где?",
    "text": "I made it! I'm first! Where's the drop?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.06,
+    3.76
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.06,
+   "heard": "I made it, I'm first. Where's the drop?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.58,
+   "window": 3.08,
+   "ru_sec": 2.86,
+   "syl_ru": 3.1,
+   "syl": 3.9
   },
   {
    "i": 76,
@@ -432,7 +1243,24 @@
    "t": 199.658,
    "ru": "Висит! Ещё даже не упала!",
    "text": "Still hanging! It hasn't even dropped yet!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.37
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "Still hanging, it hasn't even dropped yet.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.186,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.01,
+   "window": 2.07,
+   "ru_sec": 1.85,
+   "syl_ru": 5.4,
+   "syl": 5.0
   },
   {
    "i": 82,
@@ -440,7 +1268,24 @@
    "t": 203.804,
    "ru": "Капля, не спи! Рон уже́ внизу!",
    "text": "Wake up, drop! Ron's already down!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.13,
+    4.43
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.43,
+   "heard": "Wake Up Drop, Ron's already down.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.02,
+   "window": 2.43,
+   "ru_sec": 2.21,
+   "syl_ru": 4.1,
+   "syl": 4.5
   },
   {
    "i": 83,
@@ -448,7 +1293,24 @@
    "t": 206.31,
    "ru": "Пока она думает, я ещё разок!",
    "text": "While it's thinking, I'll go again!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.86,
+    3.64
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.86,
+   "heard": "While it's thinking, I'll go again.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.21,
+   "window": 9.5,
+   "ru_sec": 2.06,
+   "syl_ru": 5.3,
+   "syl": 4.1
   },
   {
    "i": 84,
@@ -456,7 +1318,25 @@
    "t": 215.887,
    "ru": "Уф! Два раза прокатился! Ну что там?",
    "text": "Phew! I went down twice! So, how's the drop?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.28,
+    4.41
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.41,
+   "heard": "Few I went down twice, so how's the drop?",
+   "clear": 90.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.63,
+   "window": 3.3,
+   "ru_sec": 3.08,
+   "syl_ru": 3.6,
+   "syl": 3.8
   },
   {
    "i": 85,
@@ -464,7 +1344,24 @@
    "t": 219.265,
    "ru": "Тянется, тянется! Кап! Упала!",
    "text": "It's stretching, stretching! There, it fell!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.4,
+    4.44
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "It's stretching, stretching, there it fell.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.144,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.03,
+   "window": 2.51,
+   "ru_sec": 2.29,
+   "syl_ru": 4.4,
+   "syl": 4.4
   },
   {
    "i": 87,
@@ -472,7 +1369,20 @@
    "t": 222.779,
    "ru": "Наконец-то! Капля опоздала на целых две горки!",
    "text": "Finally! The drop is two whole rides late!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.45,
+   "heard": "Finally, the drop is two whole rides late.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.49,
+   "window": 3.42,
+   "ru_sec": 3.2,
+   "syl_ru": 5.0,
+   "syl": 5.2
   },
   {
    "i": 88,
@@ -480,7 +1390,24 @@
    "t": 226.274,
    "ru": "Ура! Я быстрее мёда!",
    "text": "Hooray! I'm faster than honey!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.27,
+    4.24
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.27,
+   "heard": "Hooray, I'm faster than honey.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.69,
+   "window": 2.07,
+   "ru_sec": 1.84,
+   "syl_ru": 3.8,
+   "syl": 4.7
   },
   {
    "i": 94,
@@ -488,7 +1415,24 @@
    "t": 230.418,
    "ru": "На морозе мёд очень густой. Поэтому и тянется так медленно.",
    "text": "In the frost, honey is very thick. That's why it stretches so slowly.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.48,
+    3.42
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.48,
+   "heard": "In the frost, honey is very thick. That's why it stretches so slowly.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.099,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.57,
+   "window": 3.77,
+   "ru_sec": 3.55,
+   "syl_ru": 5.6,
+   "syl": 4.8
   },
   {
    "i": 95,
@@ -496,7 +1440,24 @@
    "t": 234.264,
    "ru": "А в тепле?",
    "text": "And when it's warm?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.25,
+    4.29
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.29,
+   "heard": "and when it's warm.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.348,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.82,
+   "window": 0.95,
+   "ru_sec": 0.73,
+   "syl_ru": 4.1,
+   "syl": 4.9
   },
   {
    "i": 96,
@@ -504,7 +1465,24 @@
    "t": 235.298,
    "ru": "А в тепле он жиже. И бежит быстрее!",
    "text": "When it's warm, it's runnier. And it flows faster!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.9,
+    3.81
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.9,
+   "heard": "When it's warm, it's runnier and it flows faster.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.19,
+   "over": 0.01,
+   "sec": 2.51,
+   "window": 2.5,
+   "ru_sec": 2.28,
+   "syl_ru": 4.8,
+   "syl": 4.4
   },
   {
    "i": 97,
@@ -512,7 +1490,20 @@
    "t": 237.876,
    "ru": "Тогда мне надо в тепло! Вместе с бочонком! Скорее домой!",
    "text": "Then I need to get warm! Me and my honey pot! Quick, let's go home!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Then I need to get warm, me and my honey pot. Quick, let's go home.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.196,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.25,
+   "window": 5.66,
+   "ru_sec": 3.44,
+   "syl_ru": 4.6,
+   "syl": 5.2
   },
   {
    "i": 98,
@@ -520,7 +1511,24 @@
    "t": 243.619,
    "ru": "Сначала холодная вода. Опускай лапку, Топа!",
    "text": "First, cold water. Put your paw in, Topa!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.27,
+    4.03
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.27,
+   "heard": "First cold water. Put your paw in Topa.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.78,
+   "window": 3.14,
+   "ru_sec": 2.92,
+   "syl_ru": 5.1,
+   "syl": 3.6
   },
   {
    "i": 99,
@@ -528,7 +1536,24 @@
    "t": 246.84,
    "ru": "Ой, холодно! А мёд почти не смывается!",
    "text": "Oh, that's cold! And the honey hardly washes off!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.0,
+    3.99
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.0,
+   "heard": "Oh that's cold, and the honey hardly washes off.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.136,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.03,
+   "window": 3.16,
+   "ru_sec": 2.94,
+   "syl_ru": 4.1,
+   "syl": 4.0
   },
   {
    "i": 100,
@@ -536,7 +1561,24 @@
    "t": 250.081,
    "ru": "А теперь тёплая вода. Не горячая, а тёплая! Её нам налила мама.",
    "text": "Now warm water. Not hot, just warm! Mom poured it for us.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.5,
+    3.32
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.5,
+   "heard": "Now warm water, not hot just warm, mom poured it for us.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.73,
+   "window": 4.12,
+   "ru_sec": 3.9,
+   "syl_ru": 5.4,
+   "syl": 3.8
   },
   {
    "i": 101,
@@ -544,7 +1586,24 @@
    "t": 254.281,
    "ru": "Опускаю! Плюх!",
    "text": "Into the water it goes!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.31,
+    4.35
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.35,
+   "heard": "Into the water it goes.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.172,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.16,
+   "window": 1.39,
+   "ru_sec": 1.17,
+   "syl_ru": 3.4,
+   "syl": 6.0
   },
   {
    "i": 102,
@@ -552,7 +1611,20 @@
    "t": 255.746,
    "ru": "Ой! Щекотно! Мёд тает!",
    "text": "Oh, that tickles! The honey's melting!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Oh that tickles, the honey's melting.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.225,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.84,
+   "window": 3.3,
+   "ru_sec": 1.68,
+   "syl_ru": 3.6,
+   "syl": 4.9
   },
   {
    "i": 103,
@@ -560,7 +1632,19 @@
    "t": 259.129,
    "ru": "Отлипла! Лапка свободна! Ура!",
    "text": "It came off! My paw is free! Hooray!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "It came off my paws free hooray.",
+   "clear": 75.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.97,
+   "window": 2.1,
+   "ru_sec": 1.88,
+   "syl_ru": 5.3,
+   "syl": 5.1
   },
   {
    "i": 104,
@@ -568,7 +1652,24 @@
    "t": 261.31,
    "ru": "Теперь я! Теперь я!",
    "text": "My turn! My turn!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.38
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "My turn, my turn.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.828,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.4,
+   "window": 2.02,
+   "ru_sec": 1.3,
+   "syl_ru": 4.6,
+   "syl": 2.9
   },
   {
    "i": 105,
@@ -576,7 +1677,20 @@
    "t": 263.41,
    "ru": "Здравствуй, лапка! Я по тебе скучал!",
    "text": "Hello, paw! I missed you!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.37,
+   "heard": "Hello, Paw. I missed you.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.74,
+   "window": 2.94,
+   "ru_sec": 2.72,
+   "syl_ru": 3.7,
+   "syl": 4.0
   },
   {
    "i": 109,
@@ -584,7 +1698,19 @@
    "t": 268.41,
    "ru": "А подушку отдадим маме в стирку.",
    "text": "And we'll give the pillow to Mom to wash.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "and will give the pillow to mom to wash.",
+   "clear": 80.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.132,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.86,
+   "window": 2.03,
+   "ru_sec": 1.81,
+   "syl_ru": 6.1,
+   "syl": 5.9
   },
   {
    "i": 110,
@@ -592,7 +1718,20 @@
    "t": 270.521,
    "ru": "А куда делась капля с лапки? Утонула?",
    "text": "Where did the drop from the paw go? Did it sink?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "heard": "Where did the drop from the Pogo did it sink?",
+   "clear": 81.8,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.73,
+   "window": 3.0,
+   "ru_sec": 2.79,
+   "syl_ru": 4.7,
+   "syl": 4.4
   },
   {
    "i": 111,
@@ -600,7 +1739,24 @@
    "t": 273.606,
    "ru": "Растворилась! В мёде очень много са́хара. А тёплая вода сахар растворяет.",
    "text": "It dissolved! Honey has lots and lots of sugar in it. And warm water dissolves sugar.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.06,
+    3.46
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.46,
+   "heard": "It dissolved, honey has lots and lots of sugar in it, and warm water dissolves sugar.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.155,
+   "tempo": 1.14,
+   "over": 0.01,
+   "sec": 4.25,
+   "window": 4.24,
+   "ru_sec": 4.02,
+   "syl_ru": 5.7,
+   "syl": 5.6
   },
   {
    "i": 112,
@@ -608,7 +1764,20 @@
    "t": 277.929,
    "ru": "Как в чае! Положил сахар, помешал — и нет его!",
    "text": "Like in tea! You put in sugar, stir it, and it's gone!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "Like in tea, you put in sugar, stir it, and it's gone.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.14,
+   "window": 3.65,
+   "ru_sec": 3.43,
+   "syl_ru": 4.1,
+   "syl": 4.8
   },
   {
    "i": 113,
@@ -616,7 +1785,24 @@
    "t": 281.659,
    "ru": "Правильно! Сахар убежал в воду. И лапка на свободе!",
    "text": "That's right! The sugar ran away into the water. And the paw is free!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.32,
+    3.15
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.32,
+   "heard": "That's right, the sugar ran away into the water, and the paw is free.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.24,
+   "tempo": 1.0,
+   "over": 0.01,
+   "sec": 3.22,
+   "window": 3.21,
+   "ru_sec": 2.99,
+   "syl_ru": 5.7,
+   "syl": 5.6
   },
   {
    "i": 114,
@@ -624,7 +1810,25 @@
    "t": 284.952,
    "ru": "Погодите! Значит, мёд правда объелся са́харом?",
    "text": "Wait! So the honey really did eat too much sugar?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.41,
+    4.34
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.41,
+   "heard": "Wait, so the honey really did eat too much sugar.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.07,
+   "window": 3.42,
+   "ru_sec": 3.2,
+   "syl_ru": 4.7,
+   "syl": 4.2
   },
   {
    "i": 115,
@@ -632,7 +1836,24 @@
    "t": 288.452,
    "ru": "Правда! Са́хара много-много, а воды́ чуть-чуть. Поэтому мёд густой. Он мочит лапку, обнимает её и не отпускает!",
    "text": "It's true! Lots and lots of sugar, and just a little water. That's why honey is thick. It wets the paw, hugs it, and won't let go!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.02,
+    3.27
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.27,
+   "heard": "It's true, lots and lots of sugar and just a little water. That's why honey is thick. It wets the paw, hugs it, and won't let go.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.032,
+   "tempo": 1.07,
+   "over": 0.01,
+   "sec": 6.93,
+   "window": 6.93,
+   "ru_sec": 6.71,
+   "syl_ru": 5.1,
+   "syl": 4.5
   },
   {
    "i": 116,
@@ -640,7 +1861,24 @@
    "t": 295.46,
    "ru": "Догадка Рона верная!",
    "text": "Ron's guess is right!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.2,
+    3.07
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.2,
+   "heard": "Ron's guess is right.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.34,
+   "window": 1.54,
+   "ru_sec": 1.32,
+   "syl_ru": 5.3,
+   "syl": 3.0
   },
   {
    "i": 117,
@@ -648,7 +1886,25 @@
    "t": 297.078,
    "ru": "Моя? Верная?",
    "text": "Mine? It's right?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.68,
+    4.16
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.16,
+   "heard": "Mine, it's right.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.28,
+   "window": 1.9,
+   "ru_sec": 1.63,
+   "syl_ru": 1.8,
+   "syl": 3.1
   },
   {
    "i": 124,
@@ -656,7 +1912,24 @@
    "t": 302.012,
    "ru": "Ура! Я угадал! Сам! Запишите скорее, пока я не забыл!",
    "text": "Hooray! I guessed right! All by myself! Write it down, quick, before I forget!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.22,
+    4.23
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.23,
+   "heard": "Hooray, I guessed right, all by myself. Write it down quick before I forget.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.37,
+   "window": 4.85,
+   "ru_sec": 4.63,
+   "syl_ru": 4.1,
+   "syl": 4.8
   },
   {
    "i": 125,
@@ -664,7 +1937,24 @@
    "t": 306.94,
    "ru": "Ребята, повторите до́ма со взрослыми! Капните на блюдце воду и мёд. Потрогайте пальчиком.",
    "text": "Kids, try this at home with grown-ups! Put a drop of water and a drop of honey on a saucer. Touch them with a finger.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.45,
+    3.31
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.45,
+   "heard": "Kids, try this at home with grown-ups. Put a drop of water and a drop of honey and a saucer. Touch them with a finger.",
+   "clear": 96.2,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.315,
+   "tempo": 1.01,
+   "over": 0.0,
+   "sec": 5.21,
+   "window": 5.21,
+   "ru_sec": 4.99,
+   "syl_ru": 6.0,
+   "syl": 6.0
   },
   {
    "i": 126,
@@ -672,7 +1962,24 @@
    "t": 312.231,
    "ru": "А пото́м смойте мёд холодной водой и тёплой. Какая быстрее?",
    "text": "Then wash off the honey with cold water and with warm. Which one is faster?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.6,
+    3.27
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.6,
+   "heard": "and wash off the honey with cold water and with warm. Which one is faster?",
+   "clear": 93.3,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.233,
+   "tempo": 1.01,
+   "over": 0.03,
+   "sec": 3.59,
+   "window": 3.56,
+   "ru_sec": 3.34,
+   "syl_ru": 5.4,
+   "syl": 5.3
   },
   {
    "i": 127,
@@ -680,7 +1987,20 @@
    "t": 315.87,
    "ru": "Тёплая! Я уже́ проверил! На себе!",
    "text": "The warm one! I already checked! On myself!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.47,
+   "heard": "the warm one I already checked on myself.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.34,
+   "window": 3.69,
+   "ru_sec": 2.07,
+   "syl_ru": 5.3,
+   "syl": 5.6
   },
   {
    "i": 128,
@@ -688,7 +2008,24 @@
    "t": 319.64,
    "ru": "А кто насыпал в мёд столько са́хара?",
    "text": "Who put so much sugar in the honey?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.24,
+    4.28
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.28,
+   "heard": "who put so much sugar in the honey.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.06,
+   "window": 2.42,
+   "ru_sec": 2.2,
+   "syl_ru": 5.0,
+   "syl": 4.9
   },
   {
    "i": 129,
@@ -696,7 +2033,24 @@
    "t": 322.139,
    "ru": "Пчёлы! Только не насыпали. Летом они собирали некта́р, сладкий сок.",
    "text": "Bees! But they didn't pour it in. In summer they gathered nectar, a sweet juice.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.48,
+    4.09
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.09,
+   "heard": "bees but they didn't pour it in. In summer they gather nectar, a sweet juice.",
+   "clear": 93.8,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.014,
+   "tempo": 1.14,
+   "over": 0.0,
+   "sec": 4.14,
+   "window": 4.14,
+   "ru_sec": 3.92,
+   "syl_ru": 5.6,
+   "syl": 4.8
   },
   {
    "i": 130,
@@ -704,7 +2058,24 @@
    "t": 326.363,
    "ru": "Сок? Он же жидкий!",
    "text": "Juice? But it's runny!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.86,
+    4.31
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.31,
+   "heard": "Juice, but it's runny.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.58,
+   "window": 2.04,
+   "ru_sec": 1.82,
+   "syl_ru": 2.7,
+   "syl": 3.8
   },
   {
    "i": 131,
@@ -712,7 +2083,24 @@
    "t": 328.486,
    "ru": "Верно! Жидкий, как водичка. Тогда пчёлы машут крылышками. И лишняя вода улетает!",
    "text": "That's right! Runny like water. So the bees flap their wings. And the extra water flies away!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.94,
+    3.02
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.94,
+   "heard": "That's right, running like water, so the bees flap their wings and the extra water flies away.",
+   "clear": 94.4,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.041,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 5.1,
+   "window": 5.09,
+   "ru_sec": 4.87,
+   "syl_ru": 5.3,
+   "syl": 4.5
   },
   {
    "i": 132,
@@ -720,7 +2108,20 @@
    "t": 333.654,
    "ru": "Давайте, как пчёлки! Машем!",
    "text": "Let's be like bees! Flap your wings!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "Let's be like bees, flap your wings.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.1,
+   "window": 3.98,
+   "ru_sec": 2.17,
+   "syl_ru": 3.7,
+   "syl": 3.8
   },
   {
    "i": 133,
@@ -728,7 +2129,24 @@
    "t": 337.719,
    "ru": "Жу-жу-жу! Уф! Лапы устали!",
    "text": "I'm a bee! Phew! My paws are tired!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.13
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.35,
+   "heard": "I'm a bee. Few. My paws are tired.",
+   "clear": 88.9,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.31,
+   "window": 3.05,
+   "ru_sec": 2.83,
+   "syl_ru": 3.2,
+   "syl": 4.3
   },
   {
    "i": 134,
@@ -736,7 +2154,24 @@
    "t": 340.853,
    "ru": "А пчёлы машут по очереди. День и ночь! Вода улетела, а сахар остался. Так и получается густой мёд.",
    "text": "Bees take turns flapping. Day and night! The water flew away, but the sugar stayed. That's how we get thick honey.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.83,
+    3.13
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.83,
+   "heard": "Bees tick turns flapping. Day and night, the water flew away, but the sugar stayed. That's how we get thick, honey.",
+   "clear": 95.5,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.152,
+   "tempo": 1.02,
+   "over": 0.0,
+   "sec": 5.96,
+   "window": 5.97,
+   "ru_sec": 5.75,
+   "syl_ru": 5.9,
+   "syl": 4.5
   },
   {
    "i": 135,
@@ -744,7 +2179,21 @@
    "t": 346.899,
    "ru": "А где пчёлы сейчас? Зимой?",
    "text": "Where are the bees now? In winter?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.48,
+   "heard": "Where are the bees now in winter?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.36,
+   "window": 2.68,
+   "ru_sec": 2.46,
+   "syl_ru": 3.2,
+   "syl": 4.2
   },
   {
    "i": 136,
@@ -752,7 +2201,24 @@
    "t": 349.663,
    "ru": "В у́лье! Собрались в клубок и греются. И едят свой мёд.",
    "text": "In the hive! They huddle in a ball and keep warm. And they eat their honey.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    2.82,
+    2.94
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 2.94,
+   "heard": "In the hives, they huddle in a ball and keep warm, and they eat their honey.",
+   "clear": 93.8,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.094,
+   "tempo": 1.09,
+   "over": 0.01,
+   "sec": 3.34,
+   "window": 3.33,
+   "ru_sec": 3.11,
+   "syl_ru": 4.8,
+   "syl": 5.7
   },
   {
    "i": 137,
@@ -760,7 +2226,25 @@
    "t": 353.071,
    "ru": "А они сами в мёде не прилипают?",
    "text": "Don't they get stuck in the honey?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.24
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.35,
+   "heard": "Don't they get stuck in the honey?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.91,
+   "window": 2.16,
+   "ru_sec": 1.95,
+   "syl_ru": 5.7,
+   "syl": 4.2
   },
   {
    "i": 138,
@@ -768,7 +2252,24 @@
    "t": 355.316,
    "ru": "Бывает! Тогда подружки их облизывают. И пчёлка снова чистая!",
    "text": "Sometimes they do! Then their friends lick them. And the bee is clean again!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.93,
+    3.82
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.93,
+   "heard": "Sometimes they do, then their friends lick them, and the bee is clean again.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.13,
+   "over": 0.01,
+   "sec": 3.8,
+   "window": 3.79,
+   "ru_sec": 3.57,
+   "syl_ru": 5.3,
+   "syl": 4.7
   },
   {
    "i": 139,
@@ -776,7 +2277,24 @@
    "t": 359.19,
    "ru": "Вот бы и меня так мыли! Языком!",
    "text": "I wish they washed me like that! With a tongue!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.31,
+    4.33
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.33,
+   "heard": "I wish they washed me like that with a tongue.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.36,
+   "window": 2.6,
+   "ru_sec": 2.38,
+   "syl_ru": 4.6,
+   "syl": 5.5
   },
   {
    "i": 145,
@@ -784,7 +2302,25 @@
    "t": 363.869,
    "ru": "А у бабушки мёд белый и твёрдый! Он испортился?",
    "text": "Grandma's honey is white and hard! Did it go bad?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.15,
+    3.35
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.15,
+   "heard": "Grandma's honey is white and hard. Did it go bad?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.107,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.81,
+   "window": 3.3,
+   "ru_sec": 3.08,
+   "syl_ru": 5.2,
+   "syl": 4.6
   },
   {
    "i": 146,
@@ -792,7 +2328,24 @@
    "t": 367.254,
    "ru": "Нет, Филя! Просто сахар собрался в крупинки. Мёд всё равно вкусный!",
    "text": "No, Filya! The sugar just gathered into little grains. The honey is still yummy!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    2.99,
+    3.26
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.26,
+   "heard": "No, Philia. The sugar just gathered into little grains. The honey is still yummy.",
+   "clear": 92.9,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.047,
+   "tempo": 1.07,
+   "over": 0.0,
+   "sec": 4.11,
+   "window": 4.11,
+   "ru_sec": 3.89,
+   "syl_ru": 4.9,
+   "syl": 5.4
   },
   {
    "i": 147,
@@ -800,7 +2353,24 @@
    "t": 371.444,
    "ru": "Тогда я угощу мёдом соседского малыша! Ему́ полгодика!",
    "text": "Then I'll give some honey to the baby next door! He's six months old!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.17,
+    4.38
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "Then I'll give some honey to the baby next door. He's six months old.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.44,
+   "window": 3.95,
+   "ru_sec": 3.73,
+   "syl_ru": 5.6,
+   "syl": 5.2
   },
   {
    "i": 148,
@@ -808,7 +2378,24 @@
    "t": 375.476,
    "ru": "Стой, Рон! Самым маленьким, до годика, мёд нельзя! Совсем нельзя!",
    "text": "Stop, Ron! Babies under one year old can't have honey! Not at all!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.44,
+    4.49
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.49,
+   "heard": "Stop, run. Babies under one year old can't have honey. Not at all.",
+   "clear": 92.9,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.07,
+   "window": 4.94,
+   "ru_sec": 4.72,
+   "syl_ru": 3.8,
+   "syl": 4.4
   },
   {
    "i": 149,
@@ -816,7 +2403,24 @@
    "t": 380.493,
    "ru": "Ой! Тогда я ему́ спою!",
    "text": "Oh! Then I'll sing to him!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.79,
+    3.84
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.84,
+   "heard": "Oh, then I'll sing to him.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.54,
+   "window": 2.26,
+   "ru_sec": 1.89,
+   "syl_ru": 3.7,
+   "syl": 3.9
   },
   {
    "i": 152,
@@ -824,7 +2428,24 @@
    "t": 386.193,
    "ru": "Бедный малыш! Лучше погремушку!",
    "text": "Poor baby! A rattle would be better!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.19,
+    4.2
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.2,
+   "heard": "Poor baby, a rattle would be better.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.99,
+   "window": 2.4,
+   "ru_sec": 2.17,
+   "syl_ru": 4.6,
+   "syl": 5.0
   },
   {
    "i": 158,
@@ -832,7 +2453,20 @@
    "t": 390.671,
    "ru": "Лапки чистые! Бежим гулять!",
    "text": "Our paws are clean! Let's go play outside!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.5,
+   "heard": "Our paws are clean. Let's go play outside.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.828,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.74,
+   "window": 4.5,
+   "ru_sec": 2.28,
+   "syl_ru": 3.5,
+   "syl": 4.0
   },
   {
    "i": 159,
@@ -840,7 +2474,24 @@
    "t": 395.248,
    "ru": "Ура! Теперь снег к лапке не прилипает!",
    "text": "Hooray! Now the snow doesn't stick to my paw!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.37,
+    4.4
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.4,
+   "heard": "Hooray, now the snow doesn't stick to my paw.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.27,
+   "window": 3.63,
+   "ru_sec": 2.31,
+   "syl_ru": 4.8,
+   "syl": 4.4
   },
   {
    "i": 160,
@@ -848,7 +2499,24 @@
    "t": 398.962,
    "ru": "Ой! Прямо на нос! Зато́ не липкий!",
    "text": "Oh! Right on my nose! But it isn't sticky!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.12,
+    3.99
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.12,
+   "heard": "Oh, right on my nose, but it isn't sticky.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.44,
+   "window": 3.05,
+   "ru_sec": 2.83,
+   "syl_ru": 3.5,
+   "syl": 4.5
   },
   {
    "i": 164,
@@ -856,7 +2524,24 @@
    "t": 404.092,
    "ru": "А теперь загадка! Он и сладкий, и тягучий, золотистый и липучий! Пчёлки летом собирали, к чаю в гости нам прислали! Что это?",
    "text": "Now a riddle! It's sweet and sticky, thick and gold, it's made by bees, I have been told! All summer long they worked, and see, they sent it over for our tea! What is it?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.23,
+    4.45
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.45,
+   "heard": "Now a riddle. It's sweet and sticky, thick and gold. It's made by bees, I have been told. All summer long they worked and see they send it over for our tea. What is it?",
+   "clear": 97.3,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.173,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 8.5,
+   "window": 8.6,
+   "ru_sec": 8.38,
+   "syl_ru": 4.8,
+   "syl": 4.9
   },
   {
    "i": 165,
@@ -864,7 +2549,20 @@
    "t": 412.775,
    "ru": "Я знаю! Это Топа! Он сладкий и липучий!",
    "text": "I know! It's Topa! He's sweet and sticky!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.45,
+   "heard": "I know it's Topa, he's sweet and sticky.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.88,
+   "window": 3.65,
+   "ru_sec": 3.43,
+   "syl_ru": 3.8,
+   "syl": 3.5
   },
   {
    "i": 167,
@@ -872,7 +2570,24 @@
    "t": 417.456,
    "ru": "Меня пчёлы не собирали, Рон! Правильный ответ — мёд!",
    "text": "Bees didn't make me, Ron! The right answer is honey!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.08,
+    4.03
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.08,
+   "heard": "Bees didn't make me run. The right answer is honey.",
+   "clear": 90.9,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.52,
+   "window": 3.99,
+   "ru_sec": 3.77,
+   "syl_ru": 4.2,
+   "syl": 3.7
   },
   {
    "i": 168,
@@ -880,7 +2595,19 @@
    "t": 421.525,
    "ru": "А теперь моя загадка! Вся в полоску, и жужжит, летом целый день кружит. А зимой не вылетает, в у́лье лапки согревает! Кто это?",
    "text": "Now my riddle! She has stripes, she hums a tune, and flies all day from May to June. In winter she won't leave her home, she warms her feet by the honeycomb! Who is it?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "Now my riddle, she has stripes, she hums a tune and flies all day from Aida Jern. In winter she won't leave her home, she wants her feet by the honeycomb. Who is it?",
+   "clear": 88.9,
+   "extra": 3,
+   "shift": 0.0,
+   "speed": 1.343,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 7.14,
+   "window": 7.14,
+   "ru_sec": 6.92,
+   "syl_ru": 5.5,
+   "syl": 6.2
   },
   {
    "i": 169,
@@ -888,7 +2615,24 @@
    "t": 428.744,
    "ru": "Это Барсик! Он полосатый! И зимой лапки гре́ет!",
    "text": "It's Barsik! He has stripes! And he warms his paws in winter!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.44
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "It's Barsik, he has stripes, and he warms his paws in winter.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.65,
+   "window": 3.86,
+   "ru_sec": 3.64,
+   "syl_ru": 4.4,
+   "syl": 4.1
   },
   {
    "i": 170,
@@ -896,7 +2640,24 @@
    "t": 432.685,
    "ru": "Я не жужжу! Я мурлычу!",
    "text": "I don't buzz! I purr!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.25,
+    4.32
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.32,
+   "heard": "I don't buzz, I purr.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.47,
+   "window": 2.63,
+   "ru_sec": 2.42,
+   "syl_ru": 3.3,
+   "syl": 3.4
   },
   {
    "i": 171,
@@ -904,7 +2665,19 @@
    "t": 435.4,
    "ru": "Это пчёлка, Рон!",
    "text": "It's a bee, Ron!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "It's a B, Ron.",
+   "clear": 80.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.45,
+   "window": 1.84,
+   "ru_sec": 1.62,
+   "syl_ru": 3.1,
+   "syl": 2.8
   },
   {
    "i": 177,
@@ -912,7 +2685,20 @@
    "t": 440.736,
    "ru": "А теперь игра! Липкое или не липкое? Я называю, вы отвечаете!",
    "text": "Now a game! Sticky or not sticky? I name something, and you answer!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "Now a game, sticky or not sticky. I name something and you answer.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.02,
+   "window": 5.64,
+   "ru_sec": 5.42,
+   "syl_ru": 3.9,
+   "syl": 5.0
   },
   {
    "i": 178,
@@ -920,7 +2706,24 @@
    "t": 446.453,
    "ru": "Кто ошибётся — тот жужжит, как пчёлка!",
    "text": "Whoever gets it wrong has to buzz like a bee!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.4
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.4,
+   "heard": "Whoever gets it wrong has to buzz like a bee.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.29,
+   "window": 2.66,
+   "ru_sec": 2.44,
+   "syl_ru": 4.5,
+   "syl": 5.2
   },
   {
    "i": 179,
@@ -928,7 +2731,25 @@
    "t": 449.19,
    "ru": "Мёд на лапке?",
    "text": "Honey on your paw?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.1,
+    4.36
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "Honey on your paw.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.03,
+   "window": 1.17,
+   "ru_sec": 0.94,
+   "syl_ru": 4.2,
+   "syl": 4.9
   },
   {
    "i": 180,
@@ -936,7 +2757,24 @@
    "t": 450.435,
    "ru": "Липкий! Я с ним спал, я знаю!",
    "text": "Sticky! I had it on all night, I know!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.39,
+    4.26
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.39,
+   "heard": "Sticky, I had it on all night, I know.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.14,
+   "window": 2.62,
+   "ru_sec": 2.4,
+   "syl_ru": 2.9,
+   "syl": 4.7
   },
   {
    "i": 181,
@@ -944,7 +2782,25 @@
    "t": 453.136,
    "ru": "Капля воды́?",
    "text": "A drop of water?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.95,
+    4.29
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.29,
+   "heard": "A drop of water.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.274,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.87,
+   "window": 1.03,
+   "ru_sec": 0.81,
+   "syl_ru": 4.9,
+   "syl": 5.8
   },
   {
    "i": 182,
@@ -952,7 +2808,24 @@
    "t": 454.25,
    "ru": "Не липкая! Убежала — и нет её!",
    "text": "Not sticky! It ran away, and it's gone!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.39,
+    4.42
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "Not sticky. It ran away and it's gone.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.33,
+   "window": 2.66,
+   "ru_sec": 2.44,
+   "syl_ru": 4.1,
+   "syl": 4.7
   },
   {
    "i": 183,
@@ -960,7 +2833,25 @@
    "t": 456.985,
    "ru": "Варенье на щеке?",
    "text": "Jam on your cheek?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.38
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "Jam on your cheek.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.846,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.26,
+   "window": 1.32,
+   "ru_sec": 1.1,
+   "syl_ru": 5.5,
+   "syl": 3.2
   },
   {
    "i": 184,
@@ -968,7 +2859,24 @@
    "t": 458.385,
    "ru": "Липкое! В нём тоже много са́хара!",
    "text": "Sticky! It has lots of sugar too!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.5,
+    3.3
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.5,
+   "heard": "Sticky, it has lots of sugar too.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.07,
+   "over": 0.01,
+   "sec": 2.03,
+   "window": 2.02,
+   "ru_sec": 1.8,
+   "syl_ru": 5.6,
+   "syl": 4.4
   },
   {
    "i": 185,
@@ -976,7 +2884,25 @@
    "t": 460.483,
    "ru": "Мокрый нос Рона?",
    "text": "Ron's wet nose?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.34,
+    4.3
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "Ron's wet nose.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.09,
+   "window": 1.38,
+   "ru_sec": 1.16,
+   "syl_ru": 4.3,
+   "syl": 3.7
   },
   {
    "i": 186,
@@ -984,7 +2910,20 @@
    "t": 461.94,
    "ru": "Не липкий! Мокрый, но не липкий! Я проверял!",
    "text": "Not sticky! It's wet, but not sticky! I checked!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Not sticky. It's wet but not sticky, I checked.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.81,
+   "window": 3.94,
+   "ru_sec": 3.72,
+   "syl_ru": 3.5,
+   "syl": 4.3
   },
   {
    "i": 187,
@@ -992,7 +2931,25 @@
    "t": 465.961,
    "ru": "Сухой сахар в сахарнице?",
    "text": "Dry sugar in the sugar bowl?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.4,
+    4.44
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "Dry sugar in the sugar bowl.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.55,
+   "window": 1.94,
+   "ru_sec": 1.73,
+   "syl_ru": 4.6,
+   "syl": 5.2
   },
   {
    "i": 188,
@@ -1000,7 +2957,24 @@
    "t": 467.986,
    "ru": "Липкий! Он же сладкий! Ой… Он же сыплется!",
    "text": "Sticky! Because it's sweet! Oops… It just pours like sand!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.14,
+    4.38
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "Sticky because it's sweet. Oops, it just pours like sand.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.43,
+   "window": 4.2,
+   "ru_sec": 3.98,
+   "syl_ru": 3.0,
+   "syl": 4.1
   },
   {
    "i": 190,
@@ -1008,7 +2982,19 @@
    "t": 473.218,
    "ru": "Ошибся! Жужжи, Рон!",
    "text": "You got it wrong! Buzz, Ron!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "You got it wrong, Buzz Run.",
+   "clear": 83.3,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.67,
+   "window": 2.71,
+   "ru_sec": 1.69,
+   "syl_ru": 3.5,
+   "syl": 3.6
   },
   {
    "i": 191,
@@ -1016,7 +3002,19 @@
    "t": 476.009,
    "ru": "Жу-жу-жу! Дорогу! Несу некта́р!",
    "text": "I'm a bee! Make way! I'm carrying nectar!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "I'm a bee, Makeway. I'm carrying nectar.",
+   "clear": 80.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.49,
+   "window": 3.27,
+   "ru_sec": 3.05,
+   "syl_ru": 3.3,
+   "syl": 4.4
   },
   {
    "i": 197,
@@ -1024,7 +3022,24 @@
    "t": 481.358,
    "ru": "Сухой сахар не липнет. Ему́ нужна капелька воды́!",
    "text": "Dry sugar doesn't stick. It needs a little drop of water!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.21,
+    3.17
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.21,
+   "heard": "Dry sugar doesn't stick. It needs a little drop of water.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.14,
+   "over": 0.01,
+   "sec": 3.06,
+   "window": 3.05,
+   "ru_sec": 2.83,
+   "syl_ru": 5.7,
+   "syl": 4.6
   },
   {
    "i": 198,
@@ -1032,7 +3047,25 @@
    "t": 484.489,
    "ru": "Лапка после тёплой воды́ с мылом?",
    "text": "A paw after warm water and soap?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.38,
+    4.36
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.38,
+   "heard": "A pot after warm water and soap.",
+   "clear": 85.7,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.79,
+   "window": 2.16,
+   "ru_sec": 1.94,
+   "syl_ru": 5.2,
+   "syl": 5.0
   },
   {
    "i": 199,
@@ -1040,7 +3073,20 @@
    "t": 486.725,
    "ru": "Не липкая! Чистая-чистая!",
    "text": "Not sticky! Squeaky clean!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "Not sticky, squeaky clean.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.7,
+   "window": 2.15,
+   "ru_sec": 1.94,
+   "syl_ru": 3.6,
+   "syl": 3.5
   },
   {
    "i": 200,
@@ -1048,7 +3094,25 @@
    "t": 488.96,
    "ru": "А Рон после блинчиков с мёдом?",
    "text": "And Ron after pancakes with honey?",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.36
+   ],
+   "qrise": 3.0,
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "and Ron after pancakes with honey.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.9,
+   "window": 2.01,
+   "ru_sec": 1.79,
+   "syl_ru": 5.0,
+   "syl": 5.3
   },
   {
    "i": 201,
@@ -1056,7 +3120,24 @@
    "t": 491.053,
    "ru": "Липкий! От ушей до хвоста!",
    "text": "Sticky! From his ears to his tail!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.39,
+    4.43
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.43,
+   "heard": "sticky from his ears to his tail.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.187,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.08,
+   "window": 2.12,
+   "ru_sec": 1.9,
+   "syl_ru": 4.2,
+   "syl": 3.8
   },
   {
    "i": 202,
@@ -1064,7 +3145,20 @@
    "t": 493.256,
    "ru": "Неправда! Хвост чистый!",
    "text": "That's not true! My tail is clean!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.47,
+   "heard": "That's not true, my tail is clean.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.94,
+   "window": 2.29,
+   "ru_sec": 2.07,
+   "syl_ru": 2.9,
+   "syl": 3.6
   },
   {
    "i": 208,
@@ -1072,7 +3166,24 @@
    "t": 499.042,
    "ru": "Давайте вспомним, что мы узнали.",
    "text": "Let's remember what we learned.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.55,
+    3.67
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.67,
+   "heard": "Let's remember what we learned.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.8,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.85,
+   "window": 1.9,
+   "ru_sec": 1.68,
+   "syl_ru": 5.9,
+   "syl": 4.3
   },
   {
    "i": 209,
@@ -1080,7 +3191,20 @@
    "t": 501.025,
    "ru": "Мёд — не клей. Капля всю ночь лежала и не засохла!",
    "text": "Honey isn't glue. The drop was there all night and didn't dry!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.48,
+   "heard": "Honey isn't glue. The drop was there all night and didn't dry.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.6,
+   "window": 4.58,
+   "ru_sec": 4.36,
+   "syl_ru": 3.4,
+   "syl": 3.9
   },
   {
    "i": 210,
@@ -1088,7 +3212,24 @@
    "t": 505.683,
    "ru": "Вода мокрая, но не липкая. Она сразу убегает.",
    "text": "Water is wet, but not sticky. It runs away at once.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.34,
+    4.34
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.34,
+   "heard": "Water is wet but not sticky. It runs away at once.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.12,
+   "window": 3.87,
+   "ru_sec": 3.65,
+   "syl_ru": 4.1,
+   "syl": 4.8
   },
   {
    "i": 211,
@@ -1096,7 +3237,24 @@
    "t": 509.63,
    "ru": "На холоде мёд гуще. А в тепле он жиже.",
    "text": "In the cold, honey is thicker. When it's warm, it's runnier.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.18,
+    4.42
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.42,
+   "heard": "In the cold, honey is thicker. When it's warm, it's runnier.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.22,
+   "window": 3.6,
+   "ru_sec": 3.38,
+   "syl_ru": 3.8,
+   "syl": 4.4
   },
   {
    "i": 212,
@@ -1104,7 +3262,24 @@
    "t": 513.311,
    "ru": "А моя догадка верная! В мёде много са́хара и мало воды́. Он густой, поэтому и липнет!",
    "text": "And my guess is right! Honey has lots of sugar and little water. It's thick, so it sticks!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.36
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.36,
+   "heard": "And my guess is right, honey has lots of sugar and little water. It's thick so it sticks.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.96,
+   "window": 6.05,
+   "ru_sec": 5.83,
+   "syl_ru": 4.8,
+   "syl": 4.4
   },
   {
    "i": 213,
@@ -1112,7 +3287,24 @@
    "t": 519.439,
    "ru": "А тёплая вода растворяет сахар. И лапка свободна!",
    "text": "And warm water dissolves sugar. And the paw is free!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.77,
+    3.36
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.77,
+   "heard": "and warm water dissolves sugar and the paw is free.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.014,
+   "tempo": 1.05,
+   "over": 0.0,
+   "sec": 3.18,
+   "window": 3.19,
+   "ru_sec": 2.97,
+   "syl_ru": 5.4,
+   "syl": 4.4
   },
   {
    "i": 214,
@@ -1120,7 +3312,20 @@
    "t": 522.706,
    "ru": "Если лапки липкие, ничего не трогаем! Моем их тёплой водой с мылом.",
    "text": "If our paws are sticky, we don't touch anything! We wash them with warm water and soap.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.44,
+   "heard": "If our paws are sticky, we don't touch anything. We wash them with warm water and soap.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 4.54,
+   "window": 4.9,
+   "ru_sec": 4.68,
+   "syl_ru": 4.3,
+   "syl": 4.8
   },
   {
    "i": 215,
@@ -1128,7 +3333,20 @@
    "t": 527.683,
    "ru": "И помните: самым маленьким, до годика, мёд нельзя! А если вы его ещё не пробовали, сначала спросите маму.",
    "text": "And remember: babies under one year old can't have honey! And if you've never tried it, ask your mom first.",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.5,
+   "heard": "And remember, babies under one year old can't have honey, and if you've never tried it, ask your mom first.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 6.36,
+   "window": 7.32,
+   "ru_sec": 7.1,
+   "syl_ru": 5.2,
+   "syl": 4.6
   },
   {
    "i": 216,
@@ -1136,7 +3354,20 @@
    "t": 535.083,
    "ru": "Мёд и к зубам липнет! Поэтому после него чистим зубы. Теперь я могу двумя лапками!",
    "text": "Honey sticks to teeth too! So after honey, we brush our teeth. Now I can use both paws!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.48,
+   "heard": "Honey sticks to teeth too. So after honey, we brush our teeth. Now I can use both paws.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 5.75,
+   "window": 6.36,
+   "ru_sec": 6.14,
+   "syl_ru": 4.4,
+   "syl": 3.8
   },
   {
    "i": 222,
@@ -1144,7 +3375,24 @@
    "t": 543.53,
    "ru": "Ребята, а у вас лапки чистые? Покажите!",
    "text": "Kids, are your hands clean? Show me!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.5,
+    4.07
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.07,
+   "heard": "Kids are your hands clean. Show me.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.2,
+   "window": 4.47,
+   "ru_sec": 3.25,
+   "syl_ru": 4.3,
+   "syl": 3.6
   },
   {
    "i": 223,
@@ -1152,7 +3400,24 @@
    "t": 548.084,
    "ru": "Молодцы! Не липкие!",
    "text": "Well done! Not sticky!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.1,
+    4.07
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.1,
+   "heard": "Well done, not sticky.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.46,
+   "window": 1.99,
+   "ru_sec": 1.77,
+   "syl_ru": 3.4,
+   "syl": 4.1
   },
   {
    "i": 224,
@@ -1160,7 +3425,24 @@
    "t": 550.152,
    "ru": "До завтра, ребята!",
    "text": "See you tomorrow, kids!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.35,
+    4.17
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.35,
+   "heard": "See you tomorrow kids.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.27,
+   "window": 2.94,
+   "ru_sec": 1.32,
+   "syl_ru": 4.5,
+   "syl": 4.7
   },
   {
    "i": 225,
@@ -1168,7 +3450,24 @@
    "t": 553.175,
    "ru": "Снежинки летят! Давайте ловить их носом!",
    "text": "Snowflakes are flying! Let's catch them with our noses!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.41,
+    4.39
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.41,
+   "heard": "Snowflakes are flying. Let's catch them with our noses.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.123,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.83,
+   "window": 3.79,
+   "ru_sec": 2.67,
+   "syl_ru": 4.9,
+   "syl": 4.6
   },
   {
    "i": 226,
@@ -1176,7 +3475,20 @@
    "t": 557.05,
    "ru": "Поймал! Прямо носом! Ой, щекотно!",
    "text": "I caught one! Right on my nose! Oh, it tickles!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.43,
+   "heard": "I caught one right on my nose. Oh, it tickles.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.185,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.36,
+   "window": 2.83,
+   "ru_sec": 2.56,
+   "syl_ru": 3.9,
+   "syl": 5.5
   },
   {
    "i": 229,
@@ -1184,7 +3496,24 @@
    "t": 562.581,
    "ru": "Ой! Меня сдуло!",
    "text": "Oh! It blew me away!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.38,
+    3.58
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.58,
+   "heard": "Oh, it blew me away.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.3,
+   "window": 1.78,
+   "ru_sec": 1.56,
+   "syl_ru": 3.2,
+   "syl": 4.6
   },
   {
    "i": 233,
@@ -1192,7 +3521,24 @@
    "t": 566.456,
    "ru": "Будь здоров, Топа!",
    "text": "Bless you, Topa!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    3.18,
+    2.97
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 3.18,
+   "heard": "Bless you, Topa.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.14,
+   "over": 0.01,
+   "sec": 1.44,
+   "window": 1.42,
+   "ru_sec": 1.16,
+   "syl_ru": 4.3,
+   "syl": 2.8
   },
   {
    "i": 235,
@@ -1200,7 +3546,19 @@
    "t": 569.211,
    "ru": "Ой! И я!",
    "text": "Oh! Me too!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "heard": "I want me too.",
+   "clear": 66.7,
+   "extra": 2,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.79,
+   "window": 0.97,
+   "ru_sec": 0.75,
+   "syl_ru": 4.0,
+   "syl": 3.8
   },
   {
    "i": 236,
@@ -1208,7 +3566,24 @@
    "t": 570.259,
    "ru": "Почему мы чихаем? Вот это загадка! Завтра узнаем!",
    "text": "Why do we sneeze? What a mystery! We'll find out tomorrow!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "takes": [
+    4.32,
+    4.46
+   ],
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "Why do we sneeze? What a mystery we'll find out tomorrow.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.9,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 3.15,
+   "window": 5.67,
+   "ru_sec": 3.85,
+   "syl_ru": 4.2,
+   "syl": 5.1
   },
   {
    "i": 237,
@@ -1216,11 +3591,43 @@
    "t": 576.005,
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Did you like the cartoon? Ask mom or dad to like it and subscribe to the channel. See you in the next episode!",
-   "error": "AttributeError: module 'torch.jit' has no attribute 'script'"
+   "src": "kokoro:af_heart",
+   "mos": 4.46,
+   "heard": "Did you like the cartoon? Ask mom or dad to like it and subscribe to the channel. See you in the next episode.",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 6.28,
+   "window": 8.25,
+   "ru_sec": 6.73,
+   "syl_ru": 5.1,
+   "syl": 5.1
   }
  ],
- "mos_avg": null,
+ "mos_avg": 4.15,
  "takes": 2,
  "qrise": 3.0,
- "q_rise": []
+ "q_rise": [
+  7,
+  57,
+  68,
+  70,
+  84,
+  110,
+  114,
+  117,
+  135,
+  137,
+  145,
+  179,
+  181,
+  183,
+  185,
+  187,
+  198,
+  200
+ ]
 }
