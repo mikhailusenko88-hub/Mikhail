@@ -72,7 +72,7 @@ jobs:
           for i in 1 2 3; do sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg espeak-ng && break; sleep 10; done
           command -v ffmpeg >/dev/null || { echo "::error::ffmpeg не встал — apt"; exit 1; }
           pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts pykakasi --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.15.0" "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts pykakasi --extra-index-url https://download.pytorch.org/whl/cpu
           python -m spacy download en_core_web_sm -q || true
       - name: Японский (Kokoro ja + сравнение по слогам кана)
         if: needs.plan.outputs.lang == 'ja'
@@ -142,7 +142,7 @@ jobs:
           for i in 1 2 3; do sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg espeak-ng && break; sleep 10; done
           command -v ffmpeg >/dev/null || { echo "::error::ffmpeg не встал — apt"; exit 1; }
           pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts pykakasi --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.15.0" "kokoro>=0.9.4" piper-tts speechbrain openai-whisper faster-whisper praat-parselmouth soundfile edge-tts pykakasi --extra-index-url https://download.pytorch.org/whl/cpu
           python -m spacy download en_core_web_sm -q || true
       - name: Файлы сборки
         run: |

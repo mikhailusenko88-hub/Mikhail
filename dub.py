@@ -461,6 +461,8 @@ def main():
         rows.sort(key=lambda r: r["i"])
         t_start -= mins * 60          # в отчёте — время самой долгой доли
         D.log("доли собраны: реплик", len(rows), "звук у", len(dub))
+        if len(dub) < 0.9 * len(rows):   # 17.12: 71 en ушла в dub-files без единого голоса (torch 2.16 сломал английский разбор) — пустую дорожку не выпускать
+            raise SystemExit(f"СТОП: звук только у {len(dub)} из {len(rows)} реплик — дорожку не выпускаю")
 
     # сведение: подобрать громкость музыки (a) и голосов (b) по русскому полному сведению
     me = np.concatenate([D.load(os.path.join(dd, f), SRM) for f in sorted(os.listdir(dd)) if f.startswith("me_")])
