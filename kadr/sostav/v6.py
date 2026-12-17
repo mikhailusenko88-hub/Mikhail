@@ -1024,7 +1024,76 @@ elif N in ('73', '73b', '73c'):   # «находка» (Рождество 25.12
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.075, bottom=.90, h=.40, dx=.03, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Филя', 'Рон']; rim = (255, 220, 170); rk = .55
     SPX = (PDX + .02, PDB - PDH * 1.15)
-elif N in ('74', '74n'):   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
+elif N in ('74', '74b'):   # 17.12.2026 «отражение»: яркая новогодняя комната, справа огромный красный ёлочный шар на золотой нитке — в нём Рон с гигантским носом (рыбий глаз), слева живой Рон крупно ахает, внизу справа Пик
+    # на языках: YT=…/yt74_shar — oblozhka_lang.py v6.py x.jpg "EPISODE 74" "HUGE NOSE?!" en 74 el/74 out/v6_74/cover_en.jpg
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 74', os.environ.get('V6_LINES', 'НОС ОГРОМНЫЙ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('room_day', 'room_evening') if has(k)), zoom=(0.50, 0.36, 1.24), sky=False, sun=None, blur=3.2)
+    L = A.layer(); d = ImageDraw.Draw(L)   # сине-бирюзовый воздух сверху и справа: красный шар на нём горит
+    for y in range(0, int(BH * .85), 3): t = y / (BH * .85); d.rectangle([0, y, BW, y + 3], fill=(18, 96, 205, int(185 * (1 - t) ** .8)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HY, HR = float(os.environ.get('V6_HX', .645)), float(os.environ.get('V6_HY', .435)), float(os.environ.get('V6_HR', .325))   # шар: центр и радиус (доля высоты)
+    glow(cv, HX, HY, .62, col=(255, 214, 120), a=170, soft=50); glow(cv, HX, HY, .42, col=(255, 250, 225), a=150, soft=34)
+    obj = A.layer(); elka(obj, .955, .92, .80, seed=74)
+    def shar(D):   # шар: лицо Рона «рыбьим глазом», красный отлив к краю, блик-окно, золотая шапочка
+        src = next(os.path.join(el, f) for f in sorted(os.listdir(el)) if f.endswith('_Рон_udiv.png')); f_ = Image.open(src).convert('RGBA'); bg = Image.new('RGBA', f_.size, (255, 222, 170, 255)); bg.alpha_composite(f_)
+        F = np.asarray(bg.convert('RGB').resize((f_.width * 2, f_.height * 2), Image.LANCZOS)).astype(np.float32); cx0, cy0 = float(os.environ.get('V6_NX', .36)) * F.shape[1], float(os.environ.get('V6_NY', .255)) * F.shape[0]; RR = .42 * F.shape[1]
+        yy, xx = np.mgrid[0:D, 0:D]; u, v = (xx + .5) / D * 2 - 1, (yy + .5) / D * 2 - 1; r = np.hypot(u, v); k = .25 + .78 * r ** 1.9   # середина раздута в 5 раз
+        sx, sy = cx0 + u * k * RR, cy0 + v * k * RR; out_ = np.stack([ndimage.map_coordinates(F[..., c], [sy, sx], order=1, mode='constant', cval=(238, 190, 130)[c]) for c in range(3)], -1)
+        t = np.clip((r - .35) / .65, 0, 1)[..., None] ** 1.6 * .93; red = np.array([214, 16, 44], np.float32); out_ = out_ * (1 - .10) + red * .10; out_ = out_ * (1 - t) + red * t
+        dk = np.clip((r - .80) / .20, 0, 1)[..., None] * .55; out_ = out_ * (1 - dk) + np.array([92, 0, 20], np.float32) * dk
+        im = Image.fromarray(np.dstack([out_.clip(0, 255), (np.clip((1 - r) * D / 2, 0, 1) * 255)]).astype(np.uint8), 'RGBA')
+        G = Image.new('RGBA', (D, D), (0, 0, 0, 0)); g = ImageDraw.Draw(G); g.pieslice([D * .07, D * .06, D * .93, D * .92], 200, 250, fill=(255, 255, 255, 0)); g.ellipse([D * .17, D * .10, D * .40, D * .24], fill=(255, 255, 255, 235)); g.ellipse([D * .12, D * .27, D * .17, D * .34], fill=(255, 255, 255, 200)); g.arc([D * .06, D * .06, D * .94, D * .94], 20, 80, fill=(255, 190, 200, 170), width=int(D * .022))
+        im.alpha_composite(G.filter(ImageFilter.GaussianBlur(D * .008))); return im
+    D = int(BH * HR * 2); SH = shar(D); d = ImageDraw.Draw(obj); x0, y0 = BW * HX, BH * HY - D / 2
+    d.line([(x0, 0), (x0, y0)], fill=(255, 214, 90, 255), width=int(7 * S)); cw, ch = D * .13, D * .10
+    obj.alpha_composite(SH, (int(x0 - D / 2), int(y0)))
+    d = ImageDraw.Draw(obj); d.rounded_rectangle([x0 - cw, y0 - ch * .65, x0 + cw, y0 + ch * .45], radius=int(D * .03), fill=(246, 190, 50, 255), outline=(150, 92, 10, 255), width=int(4 * S)); d.rectangle([x0 - cw * .7, y0 - ch * .45, x0 - cw * .35, y0 + ch * .25], fill=(255, 240, 180, 255))
+    d.arc([x0 - D * .055, y0 - ch * 1.75, x0 + D * .055, y0 - ch * .55], 0, 360, fill=(246, 190, 50, 255), width=int(8 * S))
+    items = [dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .235)), bottom=float(os.environ.get('V6_RB', 1.22)), h=float(os.environ.get('V6_RH', 1.02)), dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=.925, bottom=.93, h=.40, dx=.03, dy=.03, minh=.85, rot=-3)]
+    order = ['OBJ', 'Пик', 'Рон']; rim = (255, 236, 190); rk = .55; SPX = (HX + .10, HY - HR * .9)
+elif N in ('75', '75b'):   # 17.12.2026 «движение»: вечерняя кухня, огромный красный чайник слева свистит — из носика белая струя пара и дуги звука, Барсик крупно справа смеётся, Рон маленький слева ахает
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 75', os.environ.get('V6_LINES', 'КТО СВИСТИТ НА КУХНЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('kitchen_evening', 'kitchen_day') if has(k)), zoom=(0.45, 0.36, 1.30), sky=False, sun=None, blur=3.2)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(96, 30, 190, int(190 * (1 - t) ** .8)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .345)), float(os.environ.get('V6_HB', .72)), float(os.environ.get('V6_HH', .50))
+    obj = A.layer(); glow(obj, HX, HB - HH * .5, .62, col=(255, 190, 90), a=185, soft=50); glow(obj, HX, HB - HH * .5, .40, col=(255, 246, 210), a=190, soft=36)
+    TP = next(os.path.join(el, f) for f in ('v_teapot_GLAVNOE.png', 'v_teapot.png') if os.path.exists(os.path.join(el, f))); paste_h(obj, TP, HH, HX, HB, rot=float(os.environ.get('V6_TR', -8)), bri=1.12, sat=1.35)
+    items = [dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .80)), bottom=float(os.environ.get('V6_TB', 1.08)), h=float(os.environ.get('V6_TH', .90)), dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=.085, bottom=.92, h=.42, dx=.03, dy=.04, minh=.85, rot=-4)]
+    order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 220, 160); rk = .55; SPX = (HX, HB - HH * .95)
+elif N in ('76', '76b'):   # 17.12.2026 «двое»: розово-золотой зимний закат, огромный снеговик в красном шарфе посередине-слева, с него капают капельки; Топа крупно справа пугается, Филя слева обнимает лапками воздух
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 76', os.environ.get('V6_LINES', 'СНЕГОВИК В ШАРФЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_day', 'winter_evening') if has(k)), zoom=(0.50, 0.36, 1.26), sky=False, sun=None, blur=2.8)
+    sky(cv, [(18, 92, 214), (60, 140, 244), (130, 190, 255), (255, 206, 190), (255, 176, 130)], h0=.60, a0=250)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * .5), BH, 3): t = (y - BH * .5) / (BH * .5); d.rectangle([0, y, BW, y + 3], fill=(90, 140, 240, int(120 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(6 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .40)), float(os.environ.get('V6_HB', .86)), float(os.environ.get('V6_HH', .80))
+    glow(cv, HX, HB - HH * .5, .50, col=(235, 246, 255), a=150, soft=50)
+    obj = A.layer(); paste_h(obj, next(os.path.join(el, f) for f in ('v_snowman_GLAVNOE.png', 'v_snowman.png') if os.path.exists(os.path.join(el, f))), HH, HX, HB, rot=4, bri=1.04, sat=1.35)
+    items = [dict(name='Топа', im=spr('Топа', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .785)), bottom=float(os.environ.get('V6_TB', 1.08)), h=float(os.environ.get('V6_TH', .94)), dx=.03, dy=.03, minh=.88, rot=2, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.12, bottom=.95, h=.52, dx=.03, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Филя', 'Топа']; rim = (255, 214, 160); rk = .55; SPX = (HX, HB - HH * .98)
+elif N in ('77', '77b'):   # 17.12.2026 «у вещи»: солнечная кухня, огромный сыр с дырками в золотом сиянии посередине, Пик крупно справа ахает («Это не я!»), Рон слева показывает на неё
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 77', os.environ.get('V6_LINES', 'КТО ПРОГРЫЗ СЫР?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('kitchen_day', 'kitchen_evening') if has(k)), zoom=(0.50, 0.36, 1.30), sky=False, sun=None, blur=3.2)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(0, 120, 190, int(190 * (1 - t) ** .8)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .475)), float(os.environ.get('V6_HB', .72)), float(os.environ.get('V6_HH', .46))
+    obj = A.layer(); glow(obj, HX, HB - HH * .5, .66, col=(255, 226, 110), a=190, soft=50); glow(obj, HX, HB - HH * .5, .44, col=(255, 250, 215), a=180, soft=36)
+    paste_h(obj, next(os.path.join(el, f) for f in ('v_cheese_GLAVNOE.png', 'v_cheese.png') if os.path.exists(os.path.join(el, f))), HH, HX, HB, rot=-5, bri=1.10, sat=1.30)
+    items = [dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=float(os.environ.get('V6_TX', .835)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .90)), dx=.03, dy=.03, minh=.88, rot=2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=float(os.environ.get('V6_RX', .135)), bottom=1.02, h=.70, dx=.03, dy=.04, minh=.85, rot=-2)]
+    order = ['OBJ', 'Рон', 'Пик']; rim = (255, 232, 170); rk = .55; SPX = (HX, HB - HH * .98)
+elif N in ('74n', '87'):   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
     # на языках: python3 yazyki.py 64 64c
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 74', os.environ.get('V6_LINES', 'ГДЕ НОВЫЙ ГОД РАНЬШЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner(); snow = True
@@ -1244,6 +1313,25 @@ if N in ('73', '73b'):   # красный колпак на Роне: повер
         d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(206, 216, 236, 255)); d.ellipse([x - rr * .94, y - rr * 1.02, x + rr * .86, y + rr * .78], fill=(255, 255, 255, 255))
     for k in range(17): u = k / 16; puh(xa + (xb - xa) * u, ya + (yb - ya) * u - math.sin(math.pi * u) * W_ * .045 + rk_.uniform(-2, 2) * S, W_ * .072)
     puh(px_ + W_ * .02, py_ + W_ * .05, W_ * .12); cv.alpha_composite(L)
+if N in ('75', '75b'):   # струя пара из носика и дуги свиста
+    NX, NY = float(os.environ.get('V6_SX', HX - .155)), float(os.environ.get('V6_SY', HB - HH * .72)); sg = float(os.environ.get('V6_SG', -1))
+    L = A.layer(); d = ImageDraw.Draw(L); rq = random.Random(75)
+    for col, ex in (((120, 130, 200, 120), 8), ((255, 255, 255, 245), 0)):
+        for q in range(34):
+            u = q / 33; x = BW * (NX + sg * (.02 + .115 * u)); y = BH * (NY - .02 - .30 * u ** 1.25) + math.sin(u * 7) * BH * .012; rr = BH * (.014 + .062 * u) + ex * S
+            d.ellipse([x - rr, y - rr * .9, x + rr, y + rr * .9], fill=col)
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(2.2 * S)))
+    L = A.layer(); d = ImageDraw.Draw(L); cx_, cy_ = BW * NX, BH * NY
+    for i, rr in enumerate((.10, .15, .20)):
+        R_ = BH * rr; bx = [cx_ - R_, cy_ - R_, cx_ + R_, cy_ + R_]; a0, a1 = (285, 345) if sg < 0 else (195, 255)
+        d.arc(bx, a0, a1, fill=(255, 255, 255, 255), width=int(BH * .020)); d.arc(bx, a0 + 3, a1 - 3, fill=((255, 120, 40, 255), (255, 200, 50, 255), (255, 120, 40, 255))[i], width=int(BH * .012))
+    cv.alpha_composite(L)
+if N in ('76', '76b'):   # капельки тают со снеговика
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for (u, v, q) in ((-.115, .40, .020), (-.135, .55, .026), (.105, .46, .022), (.135, .62, .028), (-.02, .70, .020)):
+        x, y, rr = BW * (HX + u), BH * (HB - HH * (1 - v)), BH * q
+        d.polygon([(x, y - rr * 2.0), (x - rr * .9, y - rr * .25), (x + rr * .9, y - rr * .25)], fill=(60, 170, 255, 250)); d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(60, 170, 255, 250), outline=(255, 255, 255, 255), width=int(3 * S)); d.ellipse([x - rr * .5, y - rr * .5, x - rr * .05, y - rr * .05], fill=(255, 255, 255, 240))
+    cv.alpha_composite(L)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
