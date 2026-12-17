@@ -630,7 +630,7 @@ class YT:
         return [{"id": s["id"], "type": s["snippet"].get("type"), "title": s["snippet"].get("title"), "pos": s["snippet"].get("position"),
                  "playlists": s.get("contentDetails", {}).get("playlists")} for s in r.json().get("items", [])]
 
-    def delete_dup(self, vid, vids, keep, dry=False):
+    def delete_dup(self, vid, vids, keep, dry=False, twin_id=None):
         """25.11.2026, «да» Михаила: удалить закрытый дубль перезалитой серии. Только если ролик не в списке нужных, закрыт, без таймера, без просмотров
         и на канале есть ролик с тем же названием — открытый или с таймером (живой двойник). Иначе не трогаем."""
         if vid in keep:
@@ -645,6 +645,9 @@ class YT:
         if int(sc.get("viewCount", 0)):
             return f"просмотров {sc.get('viewCount')} — не трогаю"
         twin = [v for v in vids if v["id"] != vid and v["title"] == sn["title"] and (v["privacy"] == "public" or v.get("publishAt"))]
+        if twin_id:   # 17.12.2026, «Да» Михаила на 73b: название у новой версии другое — двойник назван явно (старый=новый); номер серии обязан совпасть, новая — открыта или с таймером
+            num = lambda t: (re.search(r"серия (\d+)", t) or [None, None])[1]
+            twin = [v for v in vids if v["id"] == twin_id != vid and num(v["title"]) and num(v["title"]) == num(sn["title"]) and (v["privacy"] == "public" or v.get("publishAt"))]
         if not twin:
             return f"нет живого двойника для «{sn['title'][:50]}» — не трогаю"
         if dry:

@@ -7,7 +7,7 @@
   short <релиз> <серия> <ГГГГ-ММ-ДДTЧЧ:ММ> — Shorts этой серии (ep-<релиз>-shorts.mp4) с таймером выхода; полная серия уже должна быть загружена
     … --file=<путь в ветке> — взять Shorts из файла ветки studio, а не из релиза (Shorts в формате сервера: shorts_server.py)
   cancel <id ролика>                     — снять таймер выхода (ролик остаётся закрытым)
-  delete [--dry] <id> …                  — удалить закрытые дубли перезалитых серий (только без таймера, без просмотров, с живым двойником; «да» Михаила 25.11)
+  delete [--dry] <id>[=<id новой версии>] … — удалить закрытые дубли перезалитых серий (только без таймера, без просмотров, с живым двойником; «да» Михаила 25.11)
   retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ>  — перенести таймер выхода закрытого ролика (время московское)
   retime <id> <время> <id> <время> …     — то же для нескольких роликов за один запуск
   nomera [--playlist]                    — проверка номеров серий: порядок выхода, пропуски, названия на языках, порядок в плейлисте; --playlist — расставить плейлист по номерам
@@ -261,7 +261,7 @@ def main():
         keep = {"DSKSoIpqPvc", "nCJHU-PLZK8", "P6UAa77a-vE", "EuvuGeu65bU", "mo1ZnkhjVYI", "E7MJ9DqFk40", "kLap1CYx4bs", "x_yxFUnwokg",
                 "3U-NlUBrul4", "WYEunfcK7QI", "9WkWQUeXjCk", "DplvBw_v7lQ", "gMOUtnaFbMo", "7iOil55C5UI", "2s6cvqVQV_w", "A6r6Yt8_U0A", "Y2dZtLjoXKI", "KipDUECNzwE", "rTKjyRowWIE", "NxPBVc1wM3s", "7qrfLsifEBc", "-SxEYxI4XyM", "2frUx8xZu24", "ko1NB7Hx32Q", "SCE7JcQNMAM", "cjAd-R1eaH0", "dxSzLbcBfRA", "fJ8ZJ2N9cx4"}   # серии 33–41 и сборники, что выходят (при перезаливке — заменить id здесь; 27.11: 37–39 — свои голоса, 40; 28.11: 41; 30.11: 41c вместо 41b, 42c вместо 42/42b, 43e вместо 43c; сборник 37–41; 01.12: 44b; 02.12: 43f, 44c вместо 43e, 44b)
         vids = yt.last_videos(50)
-        res = [f"{v}: {yt.delete_dup(v, vids, keep, dry)}" for v in ids]
+        res = [f"{v}: {yt.delete_dup(v.split('=')[0], vids, keep, dry, (v.split('=') + [None])[1])}" for v in ids]   # 17.12: <старый>=<новый> — когда название новой версии другое
         n = sum(1 for x in res if ("можно удалить" if dry else "УДАЛЁН") in x)
         return finish([("ПРОБА УДАЛЕНИЯ: можно" if dry else "УДАЛЕНО ДУБЛЕЙ:") + f" {n} из {len(ids)}"] + res)
     if mode == "retime":                                       # перенести таймер: retime <id ролика> <ГГГГ-ММ-ДДTЧЧ:ММ> [<id> <время> …]
