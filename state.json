@@ -2353,6 +2353,16 @@
    "link": "https://youtube.com/shorts/SoL5s6Jdp7M",
    "title": "«Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 2,
+   "league": "chat",
+   "no": 43,
+   "final": false,
+   "link": "https://youtube.com/shorts/WH-7g_9FtaI",
+   "title": "«Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2704,7 +2714,10 @@
   "UgyXelY2JgDkIxPXzNN4AaABAg",
   "UgxnLBrbhA7ba1FUfhV4AaABAg",
   "UgzlwUBt57stXhvH38p4AaABAg",
-  "Ugwv_OY0fq7SFGP4JU14AaABAg"
+  "Ugwv_OY0fq7SFGP4JU14AaABAg",
+  "UgwJNa9hBIXpF5tCxC14AaABAg",
+  "Ugz1d8z2zHd56WY8Y2J4AaABAg",
+  "UgyLk27P4Qd45IHkxFJ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3428,7 +3441,8 @@
   "uz_guruh_bayram",
   "uz_dada_baho",
   "uz_buvi_somsa",
-  "uz_buvi_lotin"
+  "uz_buvi_lotin",
+  "uz_sevgi_sovga"
  ],
  "long_done": [
   "toy_1"

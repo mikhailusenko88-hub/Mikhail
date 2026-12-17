@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-17 слот 1: переписка №42 uz_buvi_lotin https://youtube.com/shorts/SoL5s6Jdp7M, за 57 с
+ВЫЛОЖЕНО 2026-12-17 слот 2: переписка №43 uz_sevgi_sovga https://youtube.com/shorts/WH-7g_9FtaI, за 48 с
 
 {
- "title": "«Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, kecha nega telefonni koʻtarmading?\n— Buvi, darsda edim. Iltimos, lotinchada yozing, kirillchani sekin oʻqiyman 😅\n— Men maktabda shunday oʻqiganman\n— Hozir hamma lotinchada yozadi-ku\n— Yaxshi, endi lotinchada yozaman\n— Buvi, bu ham kirillcha 🤣\n— Mayli, sekinroq oʻqi 🙂\n\nПереписка (перевод):\n— Сардорджон, почему вчера не взял трубку?\n— Бабуль, был на паре. Пожалуйста, пишите латиницей, кириллицу я читаю медленно 😅\n— Я так в школе училась\n— Сейчас же все пишут латиницей\n— Хорошо, теперь буду писать латиницей\n— Бабуль, это тоже кириллица 🤣\n— Ничего, читай помедленнее 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nSevgilim bilan yozishma 🙂\n\n— Bayramga senga nima sovgʻa qilay?\n— Hech narsa kerak emas 🙂\n— Rostdanmi?\n— Ha, rostdan\n— Mayli 👌\n— Hech narsa olib kelmadingmi?! 😠\n— Oʻzing «hech narsa» deding-ku\n— Qiz «hech narsa» desa — hamma narsa degani 😠\n\nПереписка (перевод):\n— Что тебе подарить на праздник?\n— Ничего не надо 🙂\n— Правда?\n— Да, правда\n— Ладно 👌\n— Ты ничего не принёс?! 😠\n— Ты же сама сказала «ничего»\n— Если девушка говорит «ничего» — значит «всё» 😠\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:36 режим publish, событие workflow_dispatch
-13:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:02 комментарии: роликов просмотрено: 15, комментариев: 79
-13:36:02 комментариев новых: 4, просьб: 0
-13:36:05   переписка uz_buvi_lotin: 7 сообщений, ролик 20.6 с
-13:36:29 переписка uz_buvi_lotin отрендерена за 28 с
-13:36:29 переписка №42: uz_buvi_lotin (chat/uz_buvi_lotin.mp4, 2.1 МБ)
-13:36:32 YouTube: https://youtube.com/shorts/SoL5s6Jdp7M
-13:36:33 в плейлисте
-13:36:33 статус: public uploaded
+16:35:31 режим publish, событие workflow_dispatch
+16:35:31 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:57 комментарии: роликов просмотрено: 15, комментариев: 74
+16:35:57 комментариев новых: 3, просьб: 0
+16:35:59   переписка uz_sevgi_sovga: 8 сообщений, ролик 20.1 с
+16:36:16 переписка uz_sevgi_sovga отрендерена за 19 с
+16:36:16 переписка №43: uz_sevgi_sovga (chat/uz_sevgi_sovga.mp4, 1.9 МБ)
+16:36:18 YouTube: https://youtube.com/shorts/WH-7g_9FtaI
+16:36:19 в плейлисте
+16:36:19 статус: public uploaded

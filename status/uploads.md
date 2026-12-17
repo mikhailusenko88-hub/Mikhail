@@ -133,3 +133,4 @@
 | 2026-12-16 | 3 | chat №40 | uz_dada_baho | https://youtube.com/shorts/V4wWFbPpzj8 | public |
 | 2026-12-17 | 4 | chat №41 | uz_buvi_somsa | https://youtube.com/shorts/65FSgdk8Az8 | public |
 | 2026-12-17 | 1 | chat №42 | uz_buvi_lotin | https://youtube.com/shorts/SoL5s6Jdp7M | public |
+| 2026-12-17 | 2 | chat №43 | uz_sevgi_sovga | https://youtube.com/shorts/WH-7g_9FtaI | public |
