@@ -1109,10 +1109,10 @@ elif N in ('77', '77b'):   # 17.12.2026 «у вещи»: солнечная ку
     wide_banner(); snow = False
     cv = yarko.bright_scene(el, next(k for k in ('kitchen_day', 'kitchen_evening') if has(k)), zoom=(0.50, 0.36, 1.30), sky=False, sun=None, blur=3.2)
     L = A.layer(); d = ImageDraw.Draw(L)
-    for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(0, 120, 190, int(190 * (1 - t) ** .8)))
+    for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(70, 60, 215, int(205 * (1 - t) ** .75)))
     cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
-    HX, HB, HH = float(os.environ.get('V6_HX', .475)), float(os.environ.get('V6_HB', .72)), float(os.environ.get('V6_HH', .46))
-    obj = A.layer(); glow(obj, HX, HB - HH * .5, .66, col=(255, 226, 110), a=190, soft=50); glow(obj, HX, HB - HH * .5, .44, col=(255, 250, 215), a=180, soft=36)
+    HX, HB, HH = float(os.environ.get('V6_HX', .47)), float(os.environ.get('V6_HB', .765)), float(os.environ.get('V6_HH', .62))
+    glow(cv, HX, HB - HH * .5, .62, col=(255, 170, 190), a=150, soft=50); glow(cv, HX, HB - HH * .5, .46, col=(255, 246, 225), a=190, soft=36); obj = A.layer()
     paste_h(obj, next(os.path.join(el, f) for f in ('v_cheese_GLAVNOE.png', 'v_cheese.png') if os.path.exists(os.path.join(el, f))), HH, HX, HB, rot=-5, bri=1.10, sat=1.30)
     items = [dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=float(os.environ.get('V6_TX', .835)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .90)), dx=.03, dy=.03, minh=.88, rot=2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=float(os.environ.get('V6_RX', .135)), bottom=1.02, h=.70, dx=.03, dy=.04, minh=.85, rot=-2)]
