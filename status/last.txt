@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-17 слот 2: переписка №27 hi_didi_photographer https://youtube.com/shorts/QxM7XyJmOMs, за 25 с
+ВЫЛОЖЕНО 2026-12-17 слот 3: переписка №28 hi_dadi_youtube https://youtube.com/shorts/mJW_jNADXyQ, за 21 с
 
 {
- "title": "Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Didi ki shaadi ka photographer 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDidi: Chotu, meri shaadi mein photo tu khinchega\nMain: Kitne milenge?\nDidi: Bhai hai tu mera 😠\nMain: Photographer 50000 leta hai 🙂\nDidi: Theek hai, 500 dungi\nMain: Didi, 500 mein sirf blur photo aayegi 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Dadi ka YouTube channel 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, mera bhajan YouTube pe daal do 🙏\nMain: Theek hai dadi\nDadi: Kitne views aaye?\nMain: 3\nDadi: Kaun kaun?\nMain: Main, mummy aur papa 🙂\nDadi: Kal se poora mohalla dekhega. Sabko bol diya 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:30:42 режим publish, событие workflow_dispatch
-17:30:42 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:30:45   переписка hi_didi_photographer: 6 сообщений, ролик 16.4 с
-17:31:04 переписка №27 hi_didi_photographer отрендерена за 21 с (1.3 МБ)
-17:31:05 YouTube: https://youtube.com/shorts/QxM7XyJmOMs
-17:31:06 в плейлисте
-17:31:06 статус: public uploaded
+21:30:37 режим publish, событие workflow_dispatch
+21:30:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:30:39   переписка hi_dadi_youtube: 7 сообщений, ролик 16.9 с
+21:30:56 переписка №28 hi_dadi_youtube отрендерена за 18 с (1.6 МБ)
+21:30:57 YouTube: https://youtube.com/shorts/mJW_jNADXyQ
+21:30:58 в плейлисте
+21:30:58 статус: public uploaded
