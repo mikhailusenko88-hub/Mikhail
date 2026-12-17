@@ -81,6 +81,30 @@ def elka(obj, TX, TB, TH, seed=57, star=1.0):   # 16.12.2026: наряженна
     sx_, sy_, sr = float(xs[ys < top + 30].mean()), top - BH * .020 * k_, BH * .06 * k_ * star; glow(T_, sx_ / BW, sy_ / BH, .12 * k_, col=(255, 230, 120), a=220); d5 = ImageDraw.Draw(T_)
     pts = [(sx_ + (sr if k % 2 == 0 else sr * .45) * math.sin(math.pi * k / 5), sy_ - (sr if k % 2 == 0 else sr * .45) * math.cos(math.pi * k / 5)) for k in range(10)]
     d5.polygon([(x, y + 3 * S) for x, y in pts], fill=(200, 120, 20, 255)); d5.polygon(pts, fill=(255, 214, 60, 255)); obj.alpha_composite(T_)
+def chajnik(obj, HX, HB, HH):   # 17.12.2026: красный чайник со свистком (носик вправо-вверх): объём — по нормалям шара, блик, тёмный край; HX, HB — центр и низ, HH — высота с ручкой (доли кадра). Возвращает точку свистка
+    H = int(BH * HH); R = H * .36; cx, cy = BW * HX, BH * HB - R * .92
+    def shade(w, h, base, gl=.9):   # эллипсоид со светом слева сверху
+        yy, xx = np.mgrid[0:int(h * 2), 0:int(w * 2)]; u, v = (xx - w) / w, (yy - h) / h; q = u * u + v * v; nz = np.sqrt(np.clip(1 - q, 0, 1)); L_ = np.clip(-.48 * u - .62 * v + .62 * nz, 0, 1); sp = np.clip(-.42 * u - .52 * v + .74 * nz, 0, 1) ** 26 * gl
+        k = .34 + .80 * L_; rim_ = np.clip((q - .80) / .20, 0, 1) * np.clip(u * .7 + v * .7, 0, 1) * .35
+        c = np.stack([np.clip(b * k + 255 * sp + o * rim_, 0, 255) for b, o in zip(base, (255, 190, 120))], -1); al = np.clip((1 - np.sqrt(q)) * min(w, h), 0, 1) * 255
+        return Image.fromarray(np.dstack([c, al]).astype(np.uint8), 'RGBA')
+    d = ImageDraw.Draw(obj); RED, DK = (236, 36, 48), (120, 8, 24, 255)
+    def tube(pts, w0, w1, col, hl):   # трубка переменной толщины: тёмный край, цвет, светлая полоса
+        n = len(pts)
+        for (dw, c, off) in ((5 * S, DK, 0), (0, col + (255,), 0)):
+            for i, (x, y) in enumerate(pts): w = w0 + (w1 - w0) * i / (n - 1) + dw; d.ellipse([x - w, y - w, x + w, y + w], fill=c)
+        for i, (x, y) in enumerate(pts): w = (w0 + (w1 - w0) * i / (n - 1)); d.ellipse([x - w * .62, y - w * .62, x - w * .05, y - w * .05], fill=hl + (255,))
+    bz = lambda p0, p1, p2, n=70: [((1 - u) ** 2 * p0[0] + 2 * u * (1 - u) * p1[0] + u * u * p2[0], (1 - u) ** 2 * p0[1] + 2 * u * (1 - u) * p1[1] + u * u * p2[1]) for u in [k / n for k in range(n + 1)]]
+    hp = [(cx + math.cos(t) * R * .84, cy - R * .42 + math.sin(t) * R * 1.22) for t in [math.pi * (1.04 + .92 * k / 90) for k in range(91)]]; tube(hp, R * .085, R * .085, (46, 52, 74), (150, 160, 190))   # ручка дугой
+    tip = (cx + R * 1.62, cy - R * .78); tube(bz((cx + R * .72, cy + R * .12), (cx + R * 1.28, cy + R * .02), tip), R * .24, R * .115, RED, (255, 140, 140))   # носик
+    im = shade(R * 1.12, R * .92, RED); e = 5 * S; d.ellipse([cx - R * 1.12 - e, cy - R * .92 - e, cx + R * 1.12 + e, cy + R * .92 + e], fill=DK); obj.alpha_composite(im, (int(cx - R * 1.12), int(cy - R * .92)))
+    for (fx, fy, fr) in ((-.50, .40, .10), (-.05, .58, .12), (.42, .42, .10)):   # белые горошины
+        d = ImageDraw.Draw(obj); d.ellipse([cx + fx * R - fr * R, cy + fy * R - fr * R * .9, cx + fx * R + fr * R, cy + fy * R + fr * R * .9], fill=(255, 244, 236, 235))
+    d.ellipse([cx - R * .56, cy - R * 1.02, cx + R * .56, cy - R * .66], fill=DK); lid = shade(R * .52, R * .22, (250, 70, 70)); obj.alpha_composite(lid, (int(cx - R * .52), int(cy - R * 1.06)))
+    kn = shade(R * .13, R * .13, (255, 206, 60)); obj.alpha_composite(kn, (int(cx - R * .13), int(cy - R * 1.28)))
+    a_ = math.atan2(-.80, .34); sx, sy = tip[0] + math.cos(a_) * R * .10, tip[1] + math.sin(a_) * R * .10; d = ImageDraw.Draw(obj)   # золотой свисток на носике
+    d.ellipse([sx - R * .21, sy - R * .21, sx + R * .21, sy + R * .21], fill=(130, 78, 6, 255)); w_ = shade(R * .19, R * .19, (255, 200, 40)); obj.alpha_composite(w_, (int(sx - R * .19), int(sy - R * .19))); d.ellipse([sx - R * .02, sy - R * .13, sx + R * .12, sy + R * .0], fill=(60, 20, 10, 255))
+    return (sx + R * .08) / BW, (sy - R * .10) / BH
 if N == '43':   # «находка»: тёплая комната днём, бабочка на окне справа, Барсик слева тянется к ней, Филя и Пик рядом
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 43', ['БАБОЧКА', 'ЗИМОЙ?!'], .40, 104, 'right'
     cv = yarko.bright_scene(el, 'room_day', zoom=(0.42, 0.30, 1.50), sky=False, sun=None, blur=1.6)
@@ -1060,9 +1084,9 @@ elif N in ('75', '75b'):   # 17.12.2026 «движение»: вечерняя �
     L = A.layer(); d = ImageDraw.Draw(L)
     for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(96, 30, 190, int(190 * (1 - t) ** .8)))
     cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
-    HX, HB, HH = float(os.environ.get('V6_HX', .345)), float(os.environ.get('V6_HB', .72)), float(os.environ.get('V6_HH', .50))
-    obj = A.layer(); glow(obj, HX, HB - HH * .5, .62, col=(255, 190, 90), a=185, soft=50); glow(obj, HX, HB - HH * .5, .40, col=(255, 246, 210), a=190, soft=36)
-    TP = next(os.path.join(el, f) for f in ('v_teapot_GLAVNOE.png', 'v_teapot.png') if os.path.exists(os.path.join(el, f))); paste_h(obj, TP, HH, HX, HB, rot=float(os.environ.get('V6_TR', -8)), bri=1.12, sat=1.35)
+    HX, HB, HH = float(os.environ.get('V6_HX', .37)), float(os.environ.get('V6_HB', .775)), float(os.environ.get('V6_HH', .66))
+    glow(cv, HX, HB - HH * .5, .60, col=(255, 190, 90), a=170, soft=50); glow(cv, HX, HB - HH * .5, .40, col=(255, 246, 210), a=170, soft=36); obj = A.layer()
+    SVX, SVY = chajnik(obj, HX, HB, HH)
     items = [dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .80)), bottom=float(os.environ.get('V6_TB', 1.08)), h=float(os.environ.get('V6_TH', .90)), dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=.085, bottom=.92, h=.42, dx=.03, dy=.04, minh=.85, rot=-4)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 220, 160); rk = .55; SPX = (HX, HB - HH * .95)
@@ -1314,17 +1338,17 @@ if N in ('73', '73b'):   # красный колпак на Роне: повер
     for k in range(17): u = k / 16; puh(xa + (xb - xa) * u, ya + (yb - ya) * u - math.sin(math.pi * u) * W_ * .045 + rk_.uniform(-2, 2) * S, W_ * .072)
     puh(px_ + W_ * .02, py_ + W_ * .05, W_ * .12); cv.alpha_composite(L)
 if N in ('75', '75b'):   # струя пара из носика и дуги свиста
-    NX, NY = float(os.environ.get('V6_SX', HX - .155)), float(os.environ.get('V6_SY', HB - HH * .72)); sg = float(os.environ.get('V6_SG', -1))
-    L = A.layer(); d = ImageDraw.Draw(L); rq = random.Random(75)
-    for col, ex in (((120, 130, 200, 120), 8), ((255, 255, 255, 245), 0)):
-        for q in range(34):
-            u = q / 33; x = BW * (NX + sg * (.02 + .115 * u)); y = BH * (NY - .02 - .30 * u ** 1.25) + math.sin(u * 7) * BH * .012; rr = BH * (.014 + .062 * u) + ex * S
-            d.ellipse([x - rr, y - rr * .9, x + rr, y + rr * .9], fill=col)
-    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(2.2 * S)))
-    L = A.layer(); d = ImageDraw.Draw(L); cx_, cy_ = BW * NX, BH * NY
-    for i, rr in enumerate((.10, .15, .20)):
-        R_ = BH * rr; bx = [cx_ - R_, cy_ - R_, cx_ + R_, cy_ + R_]; a0, a1 = (285, 345) if sg < 0 else (195, 255)
-        d.arc(bx, a0, a1, fill=(255, 255, 255, 255), width=int(BH * .020)); d.arc(bx, a0 + 3, a1 - 3, fill=((255, 120, 40, 255), (255, 200, 50, 255), (255, 120, 40, 255))[i], width=int(BH * .012))
+    def klub(x, y, r):   # клуб пара: синеватая кайма, белые комки, голубая тень снизу
+        C = [(0, 0, 1), (-.72, .16, .66), (.70, .20, .68), (-.32, -.48, .70), (.36, -.46, .66)]
+        for col, ex, dy, kk in (((96, 120, 205, 235), 6 * S, 0, 1), ((255, 255, 255, 255), 0, 0, 1), ((186, 208, 246, 130), 0, .42, .62)):
+            L = A.layer(); d = ImageDraw.Draw(L)
+            for u, v, q in C: rr = r * q * kk * BH + ex; d.ellipse([x * BW + u * r * BH - rr, y * BH + (v + dy) * r * BH - rr * (.5 if dy else 1), x * BW + u * r * BH + rr, y * BH + (v + dy) * r * BH + rr * (.5 if dy else 1)], fill=col)
+            cv.alpha_composite(L.filter(ImageFilter.GaussianBlur((4 if dy else 1.2) * S)))
+    for dx, dy, r in ((.004, -.045, .020), (.016, -.098, .031), (.034, -.170, .044), (.056, -.262, .058)): klub(SVX + dx, SVY + dy, r)
+    L = A.layer(); d = ImageDraw.Draw(L); cx_, cy_ = BW * SVX, BH * SVY   # дуги свиста — вправо от свистка
+    for i, rr in enumerate((.085, .130, .175)):
+        R_ = BH * rr; bx = [cx_ - R_, cy_ - R_, cx_ + R_, cy_ + R_]
+        d.arc(bx, -22, 38, fill=(255, 255, 255, 255), width=int(BH * .022)); d.arc(bx, -19, 35, fill=((255, 110, 30, 255), (255, 190, 30, 255), (255, 110, 30, 255))[i], width=int(BH * .013))
     cv.alpha_composite(L)
 if N in ('76', '76b'):   # капельки тают со снеговика
     L = A.layer(); d = ImageDraw.Draw(L)
