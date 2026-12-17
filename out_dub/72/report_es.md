@@ -1,6 +1,6 @@
 # Дубляж 72 → es
 
-Реплик 171, озвучено 171, понято в среднем 87.6%; плохо понятых 50: [0, 9, 10, 13, 14, 25, 26, 29, 32, 33, 51, 53, 56, 57, 67, 71, 74, 75, 77, 79, 80, 83, 84, 93, 96, 110, 112, 113, 114, 123, 126, 127, 141, 165, 176, 180, 183, 190, 193, 195, 199, 209, 210, 216, 218, 221, 230, 233, 236, 244]; ускорено больше ×1,15: [143]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 248.4 мин.
+Реплик 171, озвучено 171, понято в среднем 89.4%; плохо понятых 42: [0, 9, 10, 13, 14, 25, 26, 29, 32, 33, 51, 56, 71, 74, 75, 77, 79, 83, 84, 96, 110, 112, 113, 123, 126, 127, 141, 165, 176, 180, 183, 190, 195, 199, 209, 210, 216, 218, 230, 233, 236, 244]; ускорено больше ×1,15: [143]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 248.5 мин.
 
 Дублей на реплику: 2; естественность выбранных (UTMOS): 3.37. Подъём вопросов +3.0 пт: [11, 27, 53, 76, 92, 113, 133, 158, 160, 162, 192, 194, 196, 205, 208, 210, 213, 214, 220, 240].
 
@@ -42,18 +42,18 @@
 | 50 | Пик | Осталась догадка Топы. Бежим домой, проверим! | Queda la idea de Topa. ¡Vamos a casa a probarla! | 90.0 | 1 | 0.88 | 1.0 | 2.92 (2.88) | Queda la idea de chopa, vamos a casa a probarla. |
 | 51 | Топа | Утром я взбивал подушку. Вот так! Бух! Бух! | En la mañana sacudí la almohada. ¡Así! ¡Así, así! | 88.9 | 2 | 0.828 | 1.0 | 3.31 (3.44) | En la mañana se acudí la almohada así, así, así. |
 | 52 | Филя | Ой! Смотри́те! Пёрышко вылетело! Прямо из подушки! | ¡Ay! ¡Miren! ¡Salió una plumita! ¡De la almohada! | 87.5 | 1 | 0.9 | 1.0 | 2.5 (3.45) | Ay, Miren salió una prumita de la almohada. |
-| 53 | Филя | Лёгкое-лёгкое! Топа, можно я пощекочу твой нос? | ¡Livianita, livianita! Topa, ¿te hago cosquillas en la nariz? | 55.6 | 3 | 1.0 | 1.0 | 3.4 (3.46) | Libyanita, Libyanita, topate, hago cosquillas en la nariz. |
+| 53 | Филя | Лёгкое-лёгкое! Топа, можно я пощекочу твой нос? | ¡Qué liviana! Topa, ¿te hago cosquillas en la nariz? | 100.0 | 0 | 0.846 | 1.0 | 3.29 (3.46) | que liviana, tópa, te hago cosquillas en la nariz |
 | 54 | Топа | Можно! Только держись покрепче! | ¡Sí, claro! ¡Pero agárrate fuerte! | 100.0 | 0 | 1.0 | 1.0 | 1.92 (1.99) | Sí claro, pero agárrate fuerte. |
 | 55 | Топа | Ой-ой-ой! Щекотно! | ¡Ay, ay, ay! ¡Cosquillas! | 100.0 | 0 | 0.92 | 1.0 | 1.52 (1.3) | Ay ay ay cosquillas |
 | 56 | Топа | Апчхи́! | ¡Ah, achís! | 50.0 | 1 | 0.92 | 1.0 | 0.85 (0.71) | Ah, guachís. |
-| 57 | Филя | Смотри́те! Пёрышко улетело! | ¡Miren! ¡La plumita voló! | 50.0 | 2 | 0.9 | 1.0 | 1.65 (2.0) | Mayrens la plumita bolos. |
+| 57 | Филя | Смотри́те! Пёрышко улетело! | ¡Miren, la pluma salió volando! | 100.0 | 0 | 1.0 | 1.0 | 1.83 (2.0) | Miren, la pluma salió volando. |
 | 58 | Рон | И у Фили ушки назад сдуло! | ¡Y las orejas de Filya, para atrás! | 85.7 | 1 | 1.11 | 1.08 | 1.92 (1.7) | y las orejas de filia para atrás. |
 | 62 | Пик | Всё понятно! Но́су стало щекотно — и он выдул пёрышко. Сильным ветром! | ¡Ya entendí! La nariz sintió cosquillas y sopló la plumita. ¡Con un viento fuerte! | 100.0 | 0 | 0.992 | 1.05 | 4.29 (4.07) | Ya entendí la nariz sintió cosquillas y sopló la plumita con un viento fuerte. |
 | 63 | Топа | Ура! Я угадал! В нос что-то залетело! | ¡Hurra! ¡Adiviné! ¡Se me metió algo en la nariz! | 88.9 | 1 | 1.101 | 1.0 | 2.38 (2.27) | pura adiviné se me metió algo en la nariz. |
 | 64 | Пик | Догадка Топы верная! | ¡La idea de Topa es correcta! | 100.0 | 0 | 1.137 | 1.08 | 1.54 (1.32) | La idea de topa es correcta. |
 | 65 | Барсик | А давайте тоже сделаем ветер! | ¡Hagamos viento también! | 100.0 | 0 | 1.0 | 1.0 | 1.45 (1.63) | Hagamos viento también. |
 | 66 | Филя | Догнал! Оно летело до самого шкафа! | ¡La alcancé! ¡Voló hasta el armario! | 100.0 | 0 | 0.8 | 1.0 | 2.49 (2.57) | La alcance voló hasta el armario. |
-| 67 | Пик | Рон, дунь на него тихонько! | ¡Ron, sóplala despacito! | 66.7 | 3 | 0.88 | 1.0 | 1.75 (1.61) | RON SOPE A LA DESPACITO |
+| 67 | Пик | Рон, дунь на него тихонько! | ¡Ron, sopla muy despacito! | 100.0 | 0 | 0.88 | 1.0 | 1.97 (1.61) | Ron sopla muy despacito. |
 | 68 | Барсик | Смотри́те! Пёрышко шевелится! | ¡Miren! ¡La plumita se mueve! | 100.0 | 0 | 1.0 | 1.0 | 1.89 (2.15) | Miren, la plumita se mueve. |
 | 69 | Пик | А теперь дунь сильно-сильно! | ¡Ahora sopla muy, muy fuerte! | 100.0 | 0 | 0.978 | 1.0 | 1.73 (1.45) | Ahora sopla muy muy fuerte. |
 | 70 | Топа | Смотри́те! Пёрышко улетело под диван! | ¡Miren! ¡La plumita voló debajo del sofá! | 100.0 | 0 | 1.0 | 1.0 | 2.53 (2.57) | Miren, la plumita voló debajo del sofá. |
@@ -66,15 +66,15 @@
 | 77 | Пик | Наоборот, Рон! Пылесос втягивает. А чих выдувает! | ¡Al revés, Ron! La aspiradora aspira. ¡Y el estornudo sopla! | 80.0 | 2 | 1.009 | 1.01 | 3.32 (3.1) | Al revés, Ron, la espinadora aspira y el estornuzo sopla. |
 | 78 | Пик | Ребята, положите на ладошку кусочек бумажки и подуйте. Улетит! | Niños, pongan un papelito en la mano y soplen. ¡Saldrá volando! | 100.0 | 0 | 0.8 | 1.06 | 4.14 (3.92) | Niños pongan un papelito en la mano y soplen saldra volando. |
 | 79 | Рон | Ой! А мне ветром вкусный запах принесло! Бежим на кухню! | ¡Ay! ¡El viento me trajo un olor rico! ¡Vamos a la cocina! | 83.3 | 2 | 0.9 | 1.0 | 3.34 (4.07) | Hay del viento me trajo un olor rico, vamos a la cocina. |
-| 80 | Барсик | Мама варит суп! Скоро обед! | ¡Mamá hace sopa! ¡Ya casi comemos! | 66.7 | 3 | 1.0 | 1.0 | 2.21 (2.09) | MAMÁ HACES SOPA, YA CÁS Y COMEMOS. |
+| 80 | Барсик | Мама варит суп! Скоро обед! | ¡Mamá prepara la sopa! ¡Ya casi comemos! | 85.7 | 1 | 1.211 | 1.0 | 2.25 (2.09) | Amar prepara la sopa, ya casi comemos. |
 | 81 | Рон | А в ложке какая-то серая пыль! Понюхаю-ка поближе! | ¡En la cuchara hay un polvito gris! ¡Voy a olerlo de cerca! | 100.0 | 0 | 1.0 | 1.0 | 3.2 (3.5) | En la cuchara hay un polvito gris, voy a olerlo de cerca. |
-| 83 | Барсик | Стой, Рон! Это перец! | ¡Alto, Ron! ¡Es pimienta! | 0.0 | 3 | 1.0 | 1.0 | 1.53 (1.56) | Al toron espimienta. |
+| 83 | Барсик | Стой, Рон! Это перец! | ¡No, Ron! ¡Es pimienta! | 50.0 | 1 | 1.0 | 1.0 | 1.38 (1.56) | No ron, espimienta. |
 | 84 | Рон | Апчхи́! | ¡Ah, achís! | 0.0 | 2 | 1.0 | 1.0 | 0.78 (0.66) | ¡Ava, cheese! |
 | 86 | Филя | Ой! Теперь и меня сдуло! | ¡Ay! ¡Ahora salí volando yo! | 100.0 | 0 | 1.094 | 1.0 | 1.61 (1.67) | ¡Ay, ahora salí volando yo! |
 | 90 | Пик | Молотый перец — как острая пыль. Он щиплет и нос, и глазки. Близко его не нюхаем! | La pimienta molida es como polvo picante. Pica en la nariz y en los ojos. ¡No la olemos de cerca! | 100.0 | 0 | 0.88 | 1.08 | 5.39 (5.17) | La pimienta molida es como polvo picante. Pica en la nariz y en los ojos, no la olemos de cerca. |
 | 91 | Барсик | Хочешь узнать запах — помаши над ним лапкой. Запах сам прилетит! | ¿Quieres sentir el olor? Mueve la patita por encima. ¡El olor llega solo! | 100.0 | 0 | 1.0 | 1.01 | 4.13 (3.9) | Quieres sentir el olor, mueve la patita por encima, el olor llega solo. |
 | 92 | Топа | А мёд можно нюхать близко? | ¿Y la miel se puede oler de cerca? | 87.5 | 0 | 1.231 | 1.0 | 1.71 (1.67) | La miel se puede oler de cerca. |
-| 93 | Пик | Мёд можно, он не пылит! | ¡La miel sí, no hace polvo! | 66.7 | 1 | 1.08 | 1.0 | 1.54 (1.36) | También sí, no hace polvo. |
+| 93 | Пик | Мёд можно, он не пылит! | ¡La miel no hace polvo! | 100.0 | 0 | 0.88 | 1.0 | 1.55 (1.36) | La miel no hace polvo. |
 | 95 | Рон | Только Топа пото́м весь нос облизывает! | ¡Pero luego Topa se lame toda la nariz! | 100.0 | 0 | 1.138 | 1.03 | 2.41 (2.2) | Pero luego topa se lame toda la nariz. |
 | 96 | Рон | Ой! Опять щекочет! Сейчас зажму нос и не чихну! | ¡Ay! ¡Otra vez cosquillas! ¡Me tapo la nariz y no estornudo! | 81.8 | 3 | 1.0 | 1.0 | 3.24 (3.73) | Hay otra vez cosquillas, me tapo la nariz y no estoy nudo. |
 | 97 | Пик | Нет, Рон! Нос не зажимаем! Чих очень сильный. Ему́ нужно выйти, а то ушкам будет больно. | ¡No, Ron! ¡No nos tapamos la nariz! El estornudo es muy fuerte. Tiene que salir, o te dolerán los oídos. | 95.0 | 1 | 1.071 | 1.03 | 5.12 (4.9) | Yo, Ron, no nos tapamos la nariz. El estornudo es muy fuerte. Tiene que salir o te dolerán los oídos. |
@@ -88,7 +88,7 @@
 | 111 | Барсик | Вот это гром! Даже горка вздрогнула! | ¡Qué trueno! ¡Hasta la colina tembló! | 100.0 | 0 | 0.9 | 1.0 | 2.06 (2.44) | que trueno hasta la colina tembló. |
 | 112 | Филя | Апчхи́! | ¡Ah, achís! | 0.0 | 1 | 0.92 | 1.0 | 0.95 (0.76) | Finished! |
 | 113 | Топа | Филя, а ты когда чихнёшь? | Filya, ¿y tú cuándo estornudas? | 80.0 | 2 | 1.0 | 1.0 | 1.83 (2.09) | Fil ya y tú cuando estornudas. |
-| 114 | Филя | А я уже́! | ¡Ya estornudé! | 50.0 | 2 | 0.92 | 1.07 | 1.03 (0.82) | Ya estoy nude. |
+| 114 | Филя | А я уже́! | ¡Yo ya lo hice! | 100.0 | 0 | 1.112 | 1.08 | 1.04 (0.82) | Yo ya lo hice. |
 | 115 | Топа | Ого! Тихо, как снежинка! | ¡Uy! ¡Suavecito como un copo! | 80.0 | 1 | 0.9 | 1.0 | 1.87 (2.15) | Duy suavecito como un copo. |
 | 123 | Филя | Раз, два, три! Пик чихнула три раза! | ¡Uno, dos, tres! ¡Pik estornudó tres veces! | 28.6 | 5 | 0.828 | 1.0 | 3.09 (3.04) | 1, 2, 3, pique estornudo 3 veces |
 | 124 | Пик | С первого раза нос не всё выдул. Вот и добавил! | A la primera, la nariz no sacó todo. ¡Por eso siguió! | 90.9 | 1 | 0.88 | 1.0 | 3.04 (2.88) | A la primera la nariz nos sacó todo, por eso siguió. |
@@ -136,9 +136,9 @@
 | 190 | Барсик | А теперь игра! Апчхи́ или не апчхи́? Я называю, вы отвечаете! | ¡Ahora un juego! ¿Achís o no achís? ¡Yo digo algo, y ustedes responden! | 84.6 | 4 | 0.9 | 1.0 | 4.4 (5.39) | Ahora un juego a cheese o no a cheese, yo digo algo y ustedes responden. |
 | 191 | Барсик | Кто ошибётся — тот кувыркается! | ¡Quien se equivoque da una voltereta! | 83.3 | 1 | 1.0 | 1.0 | 2.07 (2.02) | quien se equivoque da una boltereta. |
 | 192 | Барсик | Пылинка в носу́? | ¿Polvito en la nariz? | 100.0 | 0 | 1.022 | 1.0 | 1.25 (1.07) | polvito en la nariz. |
-| 193 | Филя | Чихнём! Она щекочет! | ¡Estornudamos! ¡Da cosquillas! | 33.3 | 2 | 1.106 | 1.0 | 1.65 (1.54) | Estornudamos de acosquillas. |
+| 193 | Филя | Чихнём! Она щекочет! | ¡Sí, sí! ¡Da cosquillas! | 100.0 | 0 | 1.0 | 1.0 | 1.49 (1.54) | Si si, da cosquillas. |
 | 194 | Барсик | Снежинка на носу́? | ¿Un copo en la nariz? | 100.0 | 0 | 1.0 | 1.0 | 1.29 (1.22) | un copo en la nariz. |
-| 195 | Топа | Чихнём! Рон проверял! | ¡Estornudamos! ¡Ron lo probó! | 75.0 | 3 | 0.92 | 1.05 | 1.76 (1.52) | Esto nos damos, RON LO PROBO. |
+| 195 | Топа | Чихнём! Рон проверял! | ¡Sí, sí! ¡Ron lo probó! | 20.0 | 3 | 1.0 | 1.0 | 1.33 (1.52) | TC, run the probo. |
 | 196 | Барсик | Холодильник? | ¿Un refrigerador? | 100.0 | 0 | 1.414 | 1.0 | 0.81 (0.87) | Un refrigerador. |
 | 197 | Рон | Чихнём! Ой… Нет! Он в нос не пролезет! | ¡Estornudamos! Uy… ¡No! ¡No cabe en la nariz! | 87.5 | 1 | 0.8 | 1.0 | 3.05 (3.65) | Estornudamos, hui no, no cabe en la nariz. |
 | 199 | Топа | Ошибся! Кувыркайся, Рон! | ¡Perdiste! ¡Una voltereta, Ron! | 75.0 | 1 | 1.0 | 1.0 | 1.87 (2.01) | perdiste una boltereta ron. |
@@ -158,7 +158,7 @@
 | 218 | Рон | В локоток! | ¡En el codo! | 66.7 | 1 | 1.184 | 1.0 | 0.77 (0.73) | en el color |
 | 219 | Пик | В локоток! | ¡En el codo! | 100.0 | 0 | 0.88 | 1.0 | 0.86 (0.71) | ¡En el codo! |
 | 220 | Барсик | А Рон, когда пора делать уборку? | ¿Y Ron, a la hora de limpiar? | 85.7 | 1 | 0.828 | 1.0 | 2.03 (2.04) | Y RON a la SORA de LIMPIAR. |
-| 221 | Рон | Чихну! У меня от уборки в носу́ щекотно! | ¡Estornudo! ¡Limpiar me da cosquillas en la nariz! | 87.5 | 2 | 0.92 | 1.01 | 2.91 (2.66) | Este nudo limpiar me da cosquillas en la nariz. |
+| 221 | Рон | Чихну! У меня от уборки в носу́ щекотно! | ¡Sí! ¡Limpiar me da cosquillas en la nariz! | 100.0 | 0 | 1.0 | 1.0 | 2.43 (2.66) | Si limpiar me da cosquillas en la nariz. |
 | 222 | Пик | А мы уберём пыль — и щекотать будет нечему! | ¡Quitamos el polvo, y se acaban las cosquillas! | 100.0 | 0 | 0.99 | 1.07 | 2.62 (2.4) | Quitamos el polvo y se acaban las cosquillas. |
 | 223 | Рон | Эх! Не вышло! | ¡Ay! ¡No funcionó! | 100.0 | 0 | 1.0 | 1.0 | 1.23 (1.37) | ¡Ay, no funcionó! |
 | 229 | Пик | Давайте вспомним, что мы узнали. | Recordemos lo que aprendimos. | 100.0 | 0 | 0.88 | 1.0 | 1.86 (1.68) | Recordemos lo que aprendimos. |
