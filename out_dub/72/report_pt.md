@@ -1,10 +1,10 @@
 # Дубляж 72 → pt
 
-Реплик 171, озвучено 171, понято в среднем 86.6%; плохо понятых 42: [0, 7, 9, 13, 23, 33, 39, 40, 49, 56, 57, 67, 74, 83, 84, 93, 95, 96, 97, 108, 110, 111, 112, 123, 127, 130, 141, 144, 157, 160, 164, 176, 182, 190, 192, 193, 199, 212, 213, 214, 232, 244]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 294.6 мин.
+Реплик 171, озвучено 171, понято в среднем 88.6%; плохо понятых 35: [0, 7, 13, 23, 33, 39, 40, 49, 56, 57, 67, 74, 83, 84, 95, 96, 97, 108, 110, 112, 123, 127, 141, 144, 157, 160, 164, 176, 190, 192, 199, 212, 213, 214, 232]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.3 LUFS. 294.7 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.6. Подъём вопросов +3.0 пт: [11, 27, 53, 76, 92, 113, 133, 158, 160, 162, 192, 194, 196, 205, 208, 210, 213, 214, 220, 240].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.61. Подъём вопросов +3.0 пт: [11, 27, 53, 76, 92, 113, 133, 158, 160, 162, 192, 194, 196, 205, 208, 210, 213, 220, 240].
 
-Темп: по-русски 4.5 слог/с, здесь 5.2 слог/с; реплика длиннее русской в 1.02 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [33, 64, 84, 213, 215, 218, 240].
+Темп: по-русски 4.5 слог/с, здесь 5.2 слог/с; реплика длиннее русской в 1.02 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [33, 64, 84, 212, 213, 215, 218, 240].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 6 | Топа | Спасибо! Вчера чихал. И сегодня опять! | Obrigado! Ontem espirrei. E hoje de novo! | 100.0 | 0 | 0.9 | 1.0 | 2.71 (3.33) | Obrigado ontem Espirrei e hoje de novo. |
 | 7 | Барсик | Почему мы чихаем? Вот это загадка! | Por que a gente espirra? Que mistério! | 71.4 | 1 | 0.9 | 1.0 | 2.23 (2.58) | Porque a gente espirra que mistério. |
 | 8 | Пик | А вы как думаете, ребята? | O que vocês acham, crianças? | 100.0 | 0 | 1.023 | 1.06 | 1.79 (1.55) | O que vocês acham, crianças? |
-| 9 | Рон | Я знаю! Это нос здоровается! Апчхи́ — значит привет! | Já sei! É o nariz que cumprimenta! Atchim quer dizer oi! | 63.6 | 2 | 0.828 | 1.0 | 3.63 (3.94) | Já sei, é o nariz que cumprimenta a TinCatZeroi. |
+| 9 | Рон | Я знаю! Это нос здоровается! Апчхи́ — значит привет! | Já sei! É o nariz dizendo oi! Espirrar quer dizer oi! | 100.0 | 0 | 0.9 | 1.0 | 3.47 (3.94) | Já sei, é o nariz dizendo oi espirrar quer dizer oi. |
 | 10 | Филя | А может, Топа замё́рз? Вот и чихает! | Será que o Topa está com frio? Por isso espirra! | 100.0 | 0 | 1.0 | 1.0 | 2.7 (2.87) | Será que o topa está com frio? Por isso espirra. |
 | 11 | Топа | А может, ко мне в нос что-то залетело? | Ou entrou alguma coisa no meu nariz? | 100.0 | 0 | 0.92 | 1.0 | 2.22 (2.37) | ou entrou alguma coisa no meu nariz. |
 | 12 | Пик | Три догадки! Проверим каждую. Сначала догадка Рона. | Três palpites! Vamos testar cada um. Primeiro, o do Ron. | 80.0 | 1 | 0.88 | 1.0 | 3.29 (3.01) | Três palpites, vamos testar cada um primeiro do Home. |
@@ -33,7 +33,7 @@
 | 31 | Филя | Смотри́те! Снежинка улетела! | Olhem! O floco saiu voando! | 100.0 | 0 | 0.846 | 1.0 | 2.26 (2.13) | Olhem o floco saiu voando! |
 | 32 | Рон | Она у меня на носу́! Ой, щекотно! | Está no meu nariz! Ai, que cócegas! | 85.7 | 1 | 1.0 | 1.0 | 2.16 (2.39) | Está no meu nariz, aí que consegues. |
 | 33 | Рон | Апчхи́! | Ah, atchim! | 0.0 | 0 | 1.429 | 1.0 | 0.79 (0.66) | �� |
-| 39 | Филя | Будь здоров, Рон! | Saúde, Ron! | 50.0 | 1 | 1.0 | 1.0 | 1.09 (1.5) | Saúde, hon! |
+| 39 | Филя | Будь здоров, Рон! | Saúde, amigo Ron! | 66.7 | 1 | 1.0 | 1.0 | 1.54 (1.5) | Saúde, amigo rossom! |
 | 40 | Рон | Спасибо! Вот щекотуха! | Obrigado! Quanta cócega! | 66.7 | 1 | 0.9 | 1.0 | 1.93 (1.99) | Obrigado, quanta cósiga! |
 | 41 | Барсик | Вот это да! Холодно было всем. А чихнул только тот, кому защекотало нос! | Puxa vida! Todo mundo sentiu frio. Mas só espirrou quem teve cócegas no nariz! | 100.0 | 1 | 0.828 | 1.0 | 5.3 (5.41) | Puxa a vida, todo mundo sentiu frio, mas só espirrou quem teve cócegas no nariz. |
 | 42 | Пик | Значит, дело не в морозе. Догадка Фили не подошла. | Então não é por causa do frio. O palpite do Filya não deu certo. | 92.9 | 1 | 1.047 | 1.11 | 3.25 (3.02) | Então não é por causa do frio, o palpite do filha não deu certo. |
@@ -74,7 +74,7 @@
 | 90 | Пик | Молотый перец — как острая пыль. Он щиплет и нос, и глазки. Близко его не нюхаем! | Pimenta moída é que nem pó ardido. Arde no nariz e nos olhos. A gente não cheira de perto! | 89.5 | 1 | 0.88 | 1.04 | 5.39 (5.17) | Pimenta moída é que nem portido, arde no nariz e nos olhos, a gente não cheira de perto. |
 | 91 | Барсик | Хочешь узнать запах — помаши над ним лапкой. Запах сам прилетит! | Quer sentir o cheiro? Abane com a patinha por cima. O cheiro vem sozinho! | 92.9 | 1 | 1.0 | 1.0 | 3.88 (3.9) | Quer sentir o cheiro? Abani com a patinha por cima. O cheiro vem sozinho. |
 | 92 | Топа | А мёд можно нюхать близко? | E o mel, pode cheirar de perto? | 100.0 | 0 | 1.137 | 1.0 | 1.72 (1.67) | E o mel pode cheirar de perto. |
-| 93 | Пик | Мёд можно, он не пылит! | O mel pode, não solta pó! | 66.7 | 2 | 1.086 | 1.07 | 1.59 (1.36) | O meu pode não solta porra. |
+| 93 | Пик | Мёд можно, он не пылит! | O mel pode, não faz poeira! | 100.0 | 0 | 1.071 | 1.08 | 1.59 (1.36) | O mel pode, não faz poeira. |
 | 95 | Рон | Только Топа пото́м весь нос облизывает! | Só que depois o Topa lambe o nariz todo! | 77.8 | 1 | 0.92 | 1.06 | 2.41 (2.2) | Só que depois o topa alâmbio nariz todo. |
 | 96 | Рон | Ой! Опять щекочет! Сейчас зажму нос и не чихну! | Ai! Cócegas de novo! Vou tapar o nariz e não espirro! | 81.8 | 2 | 0.9 | 1.0 | 3.34 (3.73) | Aí cócegas de novo, voltar para o nariz e não espirro. |
 | 97 | Пик | Нет, Рон! Нос не зажимаем! Чих очень сильный. Ему́ нужно выйти, а то ушкам будет больно. | Não, Ron! A gente não tapa o nariz! O espirro é bem forte. Precisa sair, senão o ouvido dói. | 73.7 | 5 | 0.92 | 1.07 | 5.13 (4.9) | Não hon, a gente não tapa o nariz, o espírito é bem forte. Precisa sair se não ouvido dor. |
@@ -85,7 +85,7 @@
 | 108 | Барсик | Ого! Рон поднял целую тучу снежной пыли! | Uau! O Ron levantou uma nuvem de neve! | 87.5 | 2 | 0.9 | 1.0 | 2.35 (3.1) | O áudio o ron levantou uma nuvem de neve. |
 | 109 | Топа | Ой! Щекотно! | Ai! Que cócegas! | 100.0 | 0 | 1.225 | 1.0 | 1.04 (0.99) | Ai que cocegas! |
 | 110 | Топа | Апчхи́! | Ah, atchim! | 0.0 | 1 | 0.92 | 1.0 | 0.87 (0.71) | Beautiful. |
-| 111 | Барсик | Вот это гром! Даже горка вздрогнула! | Que trovão! Até o morrinho tremeu! | 66.7 | 2 | 0.9 | 1.0 | 2.02 (2.44) | que trovam até o Morrinho Tremeus. |
+| 111 | Барсик | Вот это гром! Даже горка вздрогнула! | Parece um trovão! Até o morro tremeu! | 85.7 | 1 | 1.0 | 1.0 | 2.22 (2.44) | Parece um trovão até o morro tremel. |
 | 112 | Филя | Апчхи́! | Ah, atchim! | 0.0 | 3 | 1.112 | 1.0 | 0.74 (0.76) | Ao by trotzdem! |
 | 113 | Топа | Филя, а ты когда чихнёшь? | Filya, e você, quando vai espirrar? | 83.3 | 1 | 1.0 | 1.0 | 1.96 (2.09) | Filha e você quando vai espirrar. |
 | 114 | Филя | А я уже́! | Eu já espirrei! | 100.0 | 0 | 1.117 | 1.11 | 1.04 (0.82) | Eu já espirrei. |
@@ -95,7 +95,7 @@
 | 125 | Филя | А я заметил! Когда чихаем, глазки закрываются! | Eu percebi! Quando a gente espirra, os olhinhos fecham! | 100.0 | 0 | 1.0 | 1.0 | 3.06 (3.52) | Eu percebi quando a gente espirra os olhinhos fecham. |
 | 126 | Рон | А я не закрою! Ой, щекотно! Следите за мной! | Eu não vou fechar! Ai, que cócegas! Olhem para mim! | 90.0 | 1 | 0.9 | 1.0 | 3.23 (3.46) | Eu não vou fechar. Ai, que cossugas olhem para mim! |
 | 127 | Рон | Апчхи́! | Ah, atchim! | 0.0 | 1 | 1.236 | 1.0 | 0.7 (0.66) | Atching! |
-| 130 | Барсик | Закрыл! Я видел! | Fechou, sim! Eu vi! | 50.0 | 4 | 0.8 | 1.0 | 1.6 (2.17) | Vê só o senh eu vi. |
+| 130 | Барсик | Закрыл! Я видел! | Fechou! Eu vi tudinho! | 100.0 | 0 | 0.9 | 1.0 | 1.57 (2.17) | Fechou, eu vi tudinho. |
 | 131 | Рон | Это не я! Они сами! | Não fui eu! Eles fecharam sozinhos! | 100.0 | 0 | 1.189 | 1.0 | 1.96 (1.81) | Não fui eu, eles fecharam sozinhos. |
 | 132 | Пик | Конечно, сами! Тело само их закрывает. | Claro, sozinhos! É o corpo que fecha. | 100.0 | 0 | 0.88 | 1.04 | 2.51 (2.29) | Claro, sozinhos, é o corpo que fecha. |
 | 133 | Рон | Ребята, а вы как чихаете? Громко, как Топа? Или тихо, как Филя? | Crianças, e vocês, como espirram? Forte, que nem o Topa? Ou baixinho, que nem o Filya? | 93.8 | 1 | 1.0 | 1.0 | 4.75 (5.05) | Crianças e vocês como espirram, forte que nem o topa ou baixinho que nem o filha. |
@@ -115,7 +115,7 @@
 | 157 | Пик | При простуде в носу́ сидят микробы. Крошечные, их не ви́дно. | No resfriado, tem micróbios no nariz. Pequenininhos, ninguém vê. | 88.9 | 2 | 0.917 | 1.06 | 3.72 (3.49) | No resfriado tem micróbios no nariz, pequenos ninhos ninguém vê. |
 | 158 | Рон | В моём носу́? Без спроса? | No meu nariz? Sem pedir? | 100.0 | 0 | 1.0 | 1.0 | 1.87 (2.16) | no meu nariz sem pedir. |
 | 159 | Пик | Вот нос их и выгоняет! Чихнул — и микробы вылетают вместе с капельками. | Por isso o nariz expulsa! A gente espirra, e os micróbios saem com as gotinhas. | 100.0 | 0 | 1.06 | 1.05 | 4.08 (3.84) | Por isso, o nariz expulsa, a gente espirra e os microbios saem com as gotinhas. |
-| 160 | Филя | А далеко летят капельки? | E as gotinhas voam longe? | 60.0 | 2 | 1.082 | 1.0 | 1.7 (1.62) | e as gochinhas vão longe. |
+| 160 | Филя | А далеко летят капельки? | E as gotinhas vão longe? | 40.0 | 5 | 1.031 | 1.03 | 1.84 (1.62) | Ias Go concern as Vão L<|sq|> |
 | 161 | Пик | Далеко! Могут пролететь через всю комнату! | Bem longe! Podem atravessar o quarto todo! | 100.0 | 0 | 1.053 | 1.0 | 2.34 (2.21) | Bem longe podem atravessar o quarto todo. |
 | 162 | Филя | Ой! Прямо на нас? | Ai! Bem na gente? | 100.0 | 0 | 1.234 | 1.0 | 0.98 (0.99) | Ai, bem na gente! |
 | 163 | Барсик | Поэтому чихаем не на друзей, а в локоток! Или в платочек! | Por isso a gente não espirra nos amigos, e sim no cotovelo! Ou no lencinho! | 93.3 | 1 | 1.0 | 1.0 | 3.93 (3.92) | Por isso a gente não espirra nos amigos e siga no cotovelo ou no lencinho. |
@@ -130,18 +130,18 @@
 | 179 | Рон | Микробы, на выход! Пылинки, на выход! | Micróbios, para fora! Poeirinhas, para fora! | 83.3 | 1 | 0.92 | 1.0 | 3.0 (3.11) | Micróbios para fora, Poirinhas para fora. |
 | 180 | Филя | А почему, когда кто-то чихнул, говорят: будь здоров? | E por que a gente diz saúde quando alguém espirra? | 100.0 | 0 | 0.8 | 1.0 | 3.64 (3.86) | E por que a gente diz saúde quando alguém espirra? |
 | 181 | Пик | Это доброе пожелание. Чтобы друг не болел! | É um desejo bom. Para o amigo não ficar doente! | 100.0 | 0 | 0.88 | 1.07 | 2.83 (2.6) | É um desejo bom para o amigo não ficar doente. |
-| 182 | Рон | Тогда будь здоров, Топа! | Então saúde, Topa! | 66.7 | 1 | 1.0 | 1.0 | 1.45 (1.64) | Então saúde etopa! |
+| 182 | Рон | Тогда будь здоров, Топа! | Então, muita saúde, Topa! | 100.0 | 0 | 1.132 | 1.0 | 1.7 (1.64) | Então muita saúde, topa! |
 | 183 | Топа | Спасибо! Но я ещё не чихнул! | Obrigado! Mas eu ainda não espirrei! | 100.0 | 0 | 1.0 | 1.0 | 2.16 (2.08) | Obrigado, mas eu ainda não espirrei. |
 | 184 | Рон | А это на завтра! Про запас! | É para amanhã! De reserva! | 100.0 | 0 | 1.0 | 1.0 | 1.75 (2.07) | É para amanhã de reserva. |
 | 190 | Барсик | А теперь игра! Апчхи́ или не апчхи́? Я называю, вы отвечаете! | Agora, um jogo! Atchim ou não atchim? Eu falo, e vocês respondem! | 83.3 | 2 | 0.828 | 1.0 | 4.36 (5.39) | Agora um jogo, atin ou não atin, eu falo e vocês respondem. |
 | 191 | Барсик | Кто ошибётся — тот кувыркается! | Quem errar dá uma cambalhota! | 80.0 | 1 | 0.92 | 1.0 | 2.07 (2.02) | Quem errar, dá uma campalhotas. |
 | 192 | Барсик | Пылинка в носу́? | Poeirinha no nariz? | 66.7 | 1 | 1.209 | 1.0 | 1.08 (1.07) | Poirinha no nariz. |
-| 193 | Филя | Чихнём! Она щекочет! | Espirra! Faz cócegas! | 0.0 | 1 | 0.846 | 1.02 | 1.76 (1.54) | einesร |
+| 193 | Филя | Чихнём! Она щекочет! | Sim! Faz cócegas! | 100.0 | 0 | 0.828 | 1.0 | 1.75 (1.54) | Sim, faz cócegas. |
 | 194 | Барсик | Снежинка на носу́? | Um floco no nariz? | 100.0 | 0 | 1.085 | 1.0 | 1.21 (1.22) | um floco no nariz. |
 | 195 | Топа | Чихнём! Рон проверял! | Espirra! O Ron testou! | 100.0 | 0 | 0.92 | 1.0 | 1.61 (1.52) | Espirra o ron testou. |
 | 196 | Барсик | Холодильник? | Uma geladeira? | 100.0 | 0 | 1.206 | 1.0 | 0.96 (0.87) | uma geladeira. |
 | 197 | Рон | Чихнём! Ой… Нет! Он в нос не пролезет! | Espirra! Opa… Não! Não cabe no nariz! | 100.0 | 0 | 0.9 | 1.0 | 2.48 (3.65) | Espirra, opa, não, não cabe no nariz. |
-| 199 | Топа | Ошибся! Кувыркайся, Рон! | Errou! Dá uma cambalhota, Ron! | 40.0 | 4 | 1.0 | 1.0 | 1.86 (2.01) | E, então, dá uma quembalhotar, homens. |
+| 199 | Топа | Ошибся! Кувыркайся, Рон! | Você errou! Uma cambalhota, Ron! | 60.0 | 2 | 0.92 | 1.0 | 2.16 (2.01) | você echou uma cambalhota home. |
 | 205 | Барсик | Мячик под диваном? | Bola debaixo do sofá? | 100.0 | 0 | 1.081 | 1.01 | 1.43 (1.22) | Bola debaixo do sofá. |
 | 206 | Топа | Не чихнём! Мячик в нос не залетит! | Não espirra! Bola não entra no nariz! | 100.0 | 0 | 0.846 | 1.03 | 2.39 (2.15) | Não espirra, bola não entra no nariz. |
 | 207 | Рон | А пыль под диваном — залетит! Я там был! | Mas a poeira debaixo do sofá entra! Eu já fui lá! | 100.0 | 0 | 1.0 | 1.0 | 2.83 (2.96) | Mas a poeira debaixo do sofá entra, eu já fui lá. |
@@ -149,9 +149,9 @@
 | 209 | Рон | Не чихнём! Если нос в него не совать! | Não espirra! Se não enfiar o nariz nela! | 87.5 | 1 | 1.0 | 1.0 | 2.49 (2.56) | Não espiga se não enfiar o nariz nela. |
 | 210 | Барсик | Спящий Топа? | O Topa dormindo? | 100.0 | 0 | 0.936 | 1.02 | 1.32 (1.1) | O topa dormindo. |
 | 211 | Пик | Не чихнёт! Во сне мы почти не чихаем. | Ele não! Dormindo, a gente quase não espirra. | 100.0 | 1 | 1.092 | 1.11 | 2.19 (1.96) | Ele não, dormindo com a gente, quase não espirra. |
-| 212 | Филя | Зато́ храпит! | Mas ele ronca! | 33.3 | 2 | 1.103 | 1.0 | 1.05 (1.05) | Mais ele honca! |
+| 212 | Филя | Зато́ храпит! | Mas ele ronca muito! | 75.0 | 1 | 1.368 | 1.0 | 0.99 (1.05) | Mas ele honca muito. |
 | 213 | Барсик | Простуда? | E no resfriado? | 66.7 | 1 | 1.252 | 1.0 | 0.98 (0.8) | e no resfiado. |
-| 214 | Филя | Чихнём! А куда чихаем? | Espirra! E espirra onde? | 25.0 | 3 | 0.92 | 1.0 | 1.66 (1.63) | Espíra e espíra, omg! |
+| 214 | Филя | Чихнём! А куда чихаем? | Sim! E onde a gente espirra? | 33.3 | 5 | 0.92 | 1.02 | 1.86 (1.63) | Rice um ojo a gente$ seda Pirá |
 | 215 | Барсик | В локоток! | No cotovelo! | 100.0 | 0 | 1.336 | 1.0 | 0.78 (0.75) | no cotovelo. |
 | 216 | Филя | В локоток! | No cotovelo! | 100.0 | 0 | 1.0 | 1.0 | 0.98 (0.8) | No cotovelo. |
 | 217 | Топа | В локоток! | No cotovelo! | 100.0 | 0 | 0.92 | 1.06 | 1.07 (0.83) | no cotovelo. |
@@ -175,7 +175,7 @@
 | 240 | Рон | Это мне? | É para mim? | 100.0 | 0 | 1.374 | 1.0 | 0.65 (0.65) | É para mim. |
 | 241 | Филя | Секрет! Это сюрприз к Рождеству! | É segredo! Uma surpresa de Natal! | 100.0 | 0 | 1.0 | 1.0 | 2.1 (2.21) | É segredo uma surpresa de Natal. |
 | 242 | Рон | А я до́ма носок повешу! Самый большой! Папин! | Eu vou pendurar uma meia em casa! A maior de todas! A do papai! | 100.0 | 0 | 1.0 | 1.0 | 3.67 (3.54) | Eu vou pendurar uma meia em casa a maior de todas a do papai. |
-| 244 | Топа | Рон, туда и я помещусь! | Ron, até eu caibo lá dentro! | 66.7 | 4 | 0.9 | 1.0 | 1.93 (2.08) | Tão, até o que eu vou lá dentro. |
+| 244 | Топа | Рон, туда и я помещусь! | Ron, eu também caibo aí dentro! | 83.3 | 1 | 0.846 | 1.0 | 2.09 (2.08) | Então eu também caibo aí dentro. |
 | 248 | Пик | Скоро Рождество! Подарков ждут ребята во всём мире! | Logo é Natal! Crianças do mundo todo esperam presentes! | 88.9 | 1 | 1.024 | 1.08 | 2.93 (2.7) | Logo é Natal, crianças do mundo tudo esperam presentes. |
 | 249 | Барсик | А кто приносит подарки ребятам в других странах? Вот это загадка! Завтра узнаем! | Quem traz os presentes em cada país? Que mistério! Amanhã a gente descobre! | 100.0 | 0 | 0.9 | 1.0 | 4.64 (5.32) | quem traz os presentes em cada país que mistério amanhã a gente descobre. |
 | 250 | Рон | Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии! | Gostou do desenho? Peça pra mamãe ou papai curtir e se inscrever no canal. Até o próximo episódio! | 94.4 | 1 | 1.0 | 1.0 | 5.82 (6.73) | Gostou do desenho? Peça pra mamãe, papai e curtir e se inscrever no canal. Até o próximo episódio! |
