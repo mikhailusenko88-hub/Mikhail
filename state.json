@@ -2363,6 +2363,16 @@
    "link": "https://youtube.com/shorts/WH-7g_9FtaI",
    "title": "«Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 3,
+   "league": "chat",
+   "no": 44,
+   "final": false,
+   "link": "https://youtube.com/shorts/ucqjFWqU9sw",
+   "title": "«Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2717,7 +2727,14 @@
   "Ugwv_OY0fq7SFGP4JU14AaABAg",
   "UgwJNa9hBIXpF5tCxC14AaABAg",
   "Ugz1d8z2zHd56WY8Y2J4AaABAg",
-  "UgyLk27P4Qd45IHkxFJ4AaABAg"
+  "UgyLk27P4Qd45IHkxFJ4AaABAg",
+  "UgxWbaGunqKWogL7p1J4AaABAg",
+  "Ugz9_zGnMUMpFz_PZzR4AaABAg",
+  "UgxD6S-9rqtAUH4rCRx4AaABAg",
+  "UgyRhJIRXwfBau_z0xB4AaABAg",
+  "UgwmGSfRK0i7UFBH3zh4AaABAg",
+  "UgyQf4SeEXuTvFyzAqV4AaABAg",
+  "UgwpowAmrOTTmkLEs_N4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3442,7 +3459,8 @@
   "uz_dada_baho",
   "uz_buvi_somsa",
   "uz_buvi_lotin",
-  "uz_sevgi_sovga"
+  "uz_sevgi_sovga",
+  "uz_buvi_uylanaman"
  ],
  "long_done": [
   "toy_1"
