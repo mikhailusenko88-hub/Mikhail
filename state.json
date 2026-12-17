@@ -213,7 +213,8 @@
    "season_races": 4,
    "season": "2026-W47",
    "new_pending": [
-    "Kogon"
+    "Kogon",
+    "Yangiyoʻl"
    ],
    "final_season": "2026-W46",
    "champions": [
@@ -307,7 +308,8 @@
     }
    ],
    "extra": [
-    "Kogon"
+    "Kogon",
+    "Yangiyoʻl"
    ]
   },
   "cars": {
@@ -2331,6 +2333,16 @@
    "link": "https://youtube.com/shorts/V4wWFbPpzj8",
    "title": "«Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 4,
+   "league": "chat",
+   "no": 41,
+   "final": false,
+   "link": "https://youtube.com/shorts/65FSgdk8Az8",
+   "title": "Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2670,7 +2682,15 @@
   "UgyUs421E7guyFNLw6V4AaABAg",
   "UgxkYA2uiRlpy53EWXZ4AaABAg",
   "UgyWi_7oI9MebzCN3Ft4AaABAg",
-  "UgzqulnKlrx47q8K8n14AaABAg"
+  "UgzqulnKlrx47q8K8n14AaABAg",
+  "Ugx-Fq4hGNu4yY7rPrZ4AaABAg",
+  "UgxGi0fyrIDZmo8PSPl4AaABAg",
+  "UgyHYwAKRfV3oBIOQ894AaABAg",
+  "UgwnFrNRE9JEgPlnxCp4AaABAg",
+  "UgxBd43kil0n-ak9l194AaABAg",
+  "UgzWUItuYHLL1Y6UNXR4AaABAg",
+  "UgwI4jnd9_9aDcVxbXd4AaABAg",
+  "UgyXI5N1DNw2Sxm7I654AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3392,7 +3412,8 @@
   "uz_xotin_muzlatgich",
   "uz_kelin_somsa",
   "uz_guruh_bayram",
-  "uz_dada_baho"
+  "uz_dada_baho",
+  "uz_buvi_somsa"
  ],
  "long_done": [
   "toy_1"

@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-16 слот 3: переписка №40 uz_dada_baho https://youtube.com/shorts/V4wWFbPpzj8, за 51 с
+ВЫЛОЖЕНО 2026-12-17 слот 4: переписка №41 uz_buvi_somsa https://youtube.com/shorts/65FSgdk8Az8, за 59 с
 
 {
- "title": "«Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Sardor, imtihon qanday boʻldi?\n— Yaxshi\n— Necha baho?\n— 3\n— 3?! 😠\n— Dada, siz ham maktabda 3 olgan ekansiz. Buvim aytdi 🙂\n— Buving bilan alohida gaplashaman 😅\n\nПереписка (перевод):\n— Сардор, как экзамен?\n— Хорошо\n— Какая оценка?\n— 3\n— 3?! 😠\n— Пап, вы в школе тоже тройки получали. Бабушка сказала 🙂\n— С бабушкой поговорю отдельно 😅\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, tandirda somsa yopdim. Kel!\n— Buvi, men dietadaman 😅\n— Dieta nima degani?\n— Kam yeyish\n— Unda bitta ye. Kichkinasini 🙂\n— Mayli, bitta\n— 12 ta tayyorlab qoʻydim. Hammasi kichkina 😍\n\nПереписка (перевод):\n— Сардоржон, испекла самсу в тандыре. Приходи!\n— Бабуль, я на диете 😅\n— Диета — это что?\n— Есть мало\n— Тогда съешь одну. Маленькую 🙂\n— Ладно, одну\n— Я приготовила 12. Все маленькие 😍\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:34 режим publish, событие workflow_dispatch
-19:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:59 комментарии: роликов просмотрено: 15, комментариев: 83
-19:35:59 комментариев новых: 3, просьб: 0
-19:36:02   переписка uz_dada_baho: 7 сообщений, ролик 16.2 с
-19:36:22 переписка uz_dada_baho отрендерена за 24 с
-19:36:22 переписка №40: uz_dada_baho (chat/uz_dada_baho.mp4, 2.1 МБ)
-19:36:24 YouTube: https://youtube.com/shorts/V4wWFbPpzj8
-19:36:25 в плейлисте
-19:36:25 статус: public uploaded
+09:35:45 режим publish, событие workflow_dispatch
+09:35:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:15 комментарии: роликов просмотрено: 15, комментариев: 83
+09:36:15 из комментария добавлен: Yangiyoʻl (cities)
+09:36:15 комментариев новых: 8, просьб: 1
+09:36:19   переписка uz_buvi_somsa: 7 сообщений, ролик 18.0 с
+09:36:41 переписка uz_buvi_somsa отрендерена за 25 с
+09:36:41 переписка №41: uz_buvi_somsa (chat/uz_buvi_somsa.mp4, 4.1 МБ)
+09:36:43 YouTube: https://youtube.com/shorts/65FSgdk8Az8
+09:36:44 в плейлисте
+09:36:44 статус: public uploaded
