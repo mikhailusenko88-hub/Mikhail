@@ -2343,6 +2343,16 @@
    "link": "https://youtube.com/shorts/65FSgdk8Az8",
    "title": "Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-17",
+   "slot": 1,
+   "league": "chat",
+   "no": 42,
+   "final": false,
+   "link": "https://youtube.com/shorts/SoL5s6Jdp7M",
+   "title": "«Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2690,7 +2700,11 @@
   "UgxBd43kil0n-ak9l194AaABAg",
   "UgzWUItuYHLL1Y6UNXR4AaABAg",
   "UgwI4jnd9_9aDcVxbXd4AaABAg",
-  "UgyXI5N1DNw2Sxm7I654AaABAg"
+  "UgyXI5N1DNw2Sxm7I654AaABAg",
+  "UgyXelY2JgDkIxPXzNN4AaABAg",
+  "UgxnLBrbhA7ba1FUfhV4AaABAg",
+  "UgzlwUBt57stXhvH38p4AaABAg",
+  "Ugwv_OY0fq7SFGP4JU14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3413,7 +3427,8 @@
   "uz_kelin_somsa",
   "uz_guruh_bayram",
   "uz_dada_baho",
-  "uz_buvi_somsa"
+  "uz_buvi_somsa",
+  "uz_buvi_lotin"
  ],
  "long_done": [
   "toy_1"

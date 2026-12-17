@@ -132,3 +132,4 @@
 | 2026-12-16 | 2 | chat №39 | uz_guruh_bayram | https://youtube.com/shorts/_Px9K2YN0Lk | public |
 | 2026-12-16 | 3 | chat №40 | uz_dada_baho | https://youtube.com/shorts/V4wWFbPpzj8 | public |
 | 2026-12-17 | 4 | chat №41 | uz_buvi_somsa | https://youtube.com/shorts/65FSgdk8Az8 | public |
+| 2026-12-17 | 1 | chat №42 | uz_buvi_lotin | https://youtube.com/shorts/SoL5s6Jdp7M | public |

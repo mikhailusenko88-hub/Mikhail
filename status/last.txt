@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-17 слот 4: переписка №41 uz_buvi_somsa https://youtube.com/shorts/65FSgdk8Az8, за 59 с
+ВЫЛОЖЕНО 2026-12-17 слот 1: переписка №42 uz_buvi_lotin https://youtube.com/shorts/SoL5s6Jdp7M, за 57 с
 
 {
- "title": "Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, tandirda somsa yopdim. Kel!\n— Buvi, men dietadaman 😅\n— Dieta nima degani?\n— Kam yeyish\n— Unda bitta ye. Kichkinasini 🙂\n— Mayli, bitta\n— 12 ta tayyorlab qoʻydim. Hammasi kichkina 😍\n\nПереписка (перевод):\n— Сардоржон, испекла самсу в тандыре. Приходи!\n— Бабуль, я на диете 😅\n— Диета — это что?\n— Есть мало\n— Тогда съешь одну. Маленькую 🙂\n— Ладно, одну\n— Я приготовила 12. Все маленькие 😍\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, kecha nega telefonni koʻtarmading?\n— Buvi, darsda edim. Iltimos, lotinchada yozing, kirillchani sekin oʻqiyman 😅\n— Men maktabda shunday oʻqiganman\n— Hozir hamma lotinchada yozadi-ku\n— Yaxshi, endi lotinchada yozaman\n— Buvi, bu ham kirillcha 🤣\n— Mayli, sekinroq oʻqi 🙂\n\nПереписка (перевод):\n— Сардорджон, почему вчера не взял трубку?\n— Бабуль, был на паре. Пожалуйста, пишите латиницей, кириллицу я читаю медленно 😅\n— Я так в школе училась\n— Сейчас же все пишут латиницей\n— Хорошо, теперь буду писать латиницей\n— Бабуль, это тоже кириллица 🤣\n— Ничего, читай помедленнее 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:45 режим publish, событие workflow_dispatch
-09:35:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:15 комментарии: роликов просмотрено: 15, комментариев: 83
-09:36:15 из комментария добавлен: Yangiyoʻl (cities)
-09:36:15 комментариев новых: 8, просьб: 1
-09:36:19   переписка uz_buvi_somsa: 7 сообщений, ролик 18.0 с
-09:36:41 переписка uz_buvi_somsa отрендерена за 25 с
-09:36:41 переписка №41: uz_buvi_somsa (chat/uz_buvi_somsa.mp4, 4.1 МБ)
-09:36:43 YouTube: https://youtube.com/shorts/65FSgdk8Az8
-09:36:44 в плейлисте
-09:36:44 статус: public uploaded
+13:35:36 режим publish, событие workflow_dispatch
+13:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:02 комментарии: роликов просмотрено: 15, комментариев: 79
+13:36:02 комментариев новых: 4, просьб: 0
+13:36:05   переписка uz_buvi_lotin: 7 сообщений, ролик 20.6 с
+13:36:29 переписка uz_buvi_lotin отрендерена за 28 с
+13:36:29 переписка №42: uz_buvi_lotin (chat/uz_buvi_lotin.mp4, 2.1 МБ)
+13:36:32 YouTube: https://youtube.com/shorts/SoL5s6Jdp7M
+13:36:33 в плейлисте
+13:36:33 статус: public uploaded
