@@ -1,11 +1,12 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-16 21:09 UTC
+Проверено: 2026-12-17 06:02 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
+- RSS: попыток 2, последний ответ HTTP 200
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-16 15:00 · 12 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
-- 2026-12-15 15:00 · 28 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
+- 2026-12-16 15:00 · 16 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
+- 2026-12-15 15:00 · 29 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
 - 2026-12-14 15:00 · 669 просм. · Никто не предупреждал, что взрослая жизнь такая! 😂 | Adulting #Shorts · oO65LWm6Ndc
 - 2026-12-13 15:00 · 110 просм. · Телефон умнее меня… и это уже пугает! 😂 | Digital Life Problems #Shorts · dDddEiOLdXs
 - 2026-12-12 15:00 · 4 просм. · Я просто кивнул… а ты уже всё решил? 😂 | Everyday Conversations #Shorts · nE2qcxH7U-M
