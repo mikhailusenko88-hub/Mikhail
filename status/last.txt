@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-17 слот 1: переписка №26 hi_papa_bill https://youtube.com/shorts/T70VFwhGhSQ, за 25 с
+ВЫЛОЖЕНО 2026-12-17 слот 2: переписка №27 hi_didi_photographer https://youtube.com/shorts/QxM7XyJmOMs, за 25 с
 
 {
- "title": "Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Papa ka restaurant bill 😳 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nPapa: Beta, restaurant ka bill 4000 aaya\nMain: Itna? Kya khaya?\nPapa: 2 thali aur 2 chai\nMain: Thali 1500 ki?\nPapa: Nahi. GST, service charge aur \"candle light\" 😠\nMain: Candle light?\nPapa: Bijli gayi thi. Candle jalayi aur bill mein jod di 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Didi ki shaadi ka photographer 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDidi: Chotu, meri shaadi mein photo tu khinchega\nMain: Kitne milenge?\nDidi: Bhai hai tu mera 😠\nMain: Photographer 50000 leta hai 🙂\nDidi: Theek hai, 500 dungi\nMain: Didi, 500 mein sirf blur photo aayegi 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:38 режим publish, событие workflow_dispatch
-12:00:38 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:43   переписка hi_papa_bill: 7 сообщений, ролик 18.8 с
-12:01:00 переписка №26 hi_papa_bill отрендерена за 22 с (4.7 МБ)
-12:01:02 YouTube: https://youtube.com/shorts/T70VFwhGhSQ
-12:01:03 в плейлисте
-12:01:03 статус: public uploaded
+17:30:42 режим publish, событие workflow_dispatch
+17:30:42 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+17:30:45   переписка hi_didi_photographer: 6 сообщений, ролик 16.4 с
+17:31:04 переписка №27 hi_didi_photographer отрендерена за 21 с (1.3 МБ)
+17:31:05 YouTube: https://youtube.com/shorts/QxM7XyJmOMs
+17:31:06 в плейлисте
+17:31:06 статус: public uploaded
