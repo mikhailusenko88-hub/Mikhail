@@ -1,0 +1,74 @@
+{
+ "ok": true,
+ "err": null,
+ "start": {
+  "ok": true,
+  "series": "Кот Барсик",
+  "episode": 76,
+  "title": "Снеговик в шарфе?!",
+  "scenes": 11,
+  "errors": [],
+  "unknownWords": [],
+  "unknownObjects": [],
+  "unknownNames": [],
+  "probe": [
+   "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+   "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+   "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+   "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+   "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+  ]
+ },
+ "video": {
+  "name": "Кот Барсик - 76. Снеговик в шарфе!",
+  "path": "video/Кот Барсик - 76. Снеговик в шарфе!.mp4",
+  "frames": 16082,
+  "sec": 2161,
+  "ok": true,
+  "err": ""
+ },
+ "card": {
+  "status": "built",
+  "dur": 643.2429966054293,
+  "video": "video/Кот Барсик - 76. Снеговик в шарфе!.mp4",
+  "voiceFb": 0,
+  "made": {
+   "app": "студия",
+   "ver": "5218aef",
+   "intro": "overlay",
+   "open": "new",
+   "q": "hq",
+   "at": null,
+   "text": "заставка: плашкой поверх действия · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+  },
+  "perf": {
+   "r": 8,
+   "e": 123,
+   "b": 3,
+   "w": 1,
+   "n": 16080,
+   "at": 16080,
+   "pipe": true
+  }
+ },
+ "stat": {
+  "tts": 3,
+  "ttsFail": 0,
+  "voice": 198,
+  "voiceFail": 0,
+  "voiceSec": 83,
+  "ttsSec": 1,
+  "frames": 16729,
+  "dialogs": [],
+  "errors": [],
+  "stages": [],
+  "lufs_in": -24.3,
+  "lufs_out": -15.2,
+  "gain_db": 10
+ },
+ "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+ "total_sec": 5370,
+ "mode": "как в кино",
+ "res": 1080,
+ "fps": 25
+}
