@@ -1777,6 +1777,11 @@ function propMesh(p) {
     case 'mirror': { const c0 = cl || '#ff8fb1'; const mg = new THREE.Group(); mg.position.y = .02; mg.rotation.x = -Math.PI / 2 + .2; g.add(mg);
       A(G.tor(.08, .014, 12, 40), P(c0, 'gloss'), mg); const gl = A(G.cyl(.078, .078, .006, 32), P('#e8f2ff', 'metal'), mg, 0); gl.rotation.set(Math.PI / 2, Math.PI / 2, 0);   /* 21.11.2026: отражение стояло на боку (серия 28) — повернул стекло на четверть оборота */ g.userData.glass = gl;
       const h = A(G.cap(.014, .1, 6, 12), P(c0, 'gloss'), mg); h.position.y = -.15; g.userData.heldRot = [Math.PI / 2 - .2, 0, 0]; g.userData.heldS = 1; break; }
+    case 'bauble': { const c0 = cl || '#d81f3a', R = .13, bg = new THREE.Group(); bg.position.y = R; g.add(bg);   // 17.12.2026 (серия 74): ёлочный шар — выпуклое зеркало: в лапах отражает лицо того, кто держит, нос огромный (baubleTex), лежит — комната и окно
+      const sg = G.sph(R, 56, 40).clone(), ps = sg.attributes.position, uv = sg.attributes.uv; for (let i = 0; i < ps.count; i++) uv.setXY(i, .5 + .5 * ps.getX(i) / R, .5 + .5 * ps.getY(i) / R);   // картинка — прямо на зрителя, как отражение
+      const b = A(sg, new THREE.MeshBasicMaterial({ map: baubleTex(null, c0) }), bg); g.userData.glass = b; g.userData.col = c0;
+      const cp = A(G.cyl(.028, .032, .032, 20), P('#f2c14e', 'metal'), bg, 0); cp.position.y = R + .008; const rn = A(G.tor(.018, .005, 10, 24), P('#f2c14e', 'metal'), bg, 0); rn.position.y = R + .036;
+      g.userData.topY = R; g.userData.heldS = 1; g.userData.sz = .27; break; }
     case 'jar': { const c0 = cl || '#d8213a'; A(lathe([[0, 0], [.07, 0], [.075, .01], [.075, .15], [.06, .16], [.06, .17], [0, .17]], 32), P('#ffffff', 'glass'));
       const jm = A(lathe([[0, .005], [.07, .005], [.07, .13], [0, .13]], 32), P(c0, 'gloss'), g, 0); const ld = A(lathe([[0, .17], [.068, .165], [.075, .19], [.06, .2], [0, .2]], 32), P(null, 'cloth', giftT('#e8344e')), g, 0);
       const lb = A(G.cyl(.0765, .0765, .05, 32, true), P('#fbf3e0', 'paper'), g, 0); lb.position.y = .07; break; }
@@ -3442,7 +3447,7 @@ function camFor(c, S, seg, lib) {
     if (hp && hp.type === 'boat' && hp._tb && !hp._holder) { const bw = (seg.props || []).find(q => q.type === 'bowl' && q._tb && q._vis !== false), q = propMesh(bw || hp).position; return { pos: new THREE.Vector3(q.x - .1, q.y + .5, q.z + .58), look: new THREE.Vector3(q.x, q.y + .07, q.z) }; }   // 15.12.2026: кораблик в миске — крупно, чуть сверху (видно воду)
     if (hp && hp.type === 'balloon' && propMesh(hp).userData.bal) { const bc = new THREE.Vector3(0, .24, 0); const bm = propMesh(hp).userData.bal; bm.updateWorldMatrix(true, false); bc.applyMatrix4(bm.matrixWorld); const yd = hp._holder ? .16 : 0, d = hp._holder ? 2.2 : 1.9; return { pos: new THREE.Vector3(bc.x * .97, bc.y - yd, bc.z + d), look: new THREE.Vector3(bc.x, bc.y - yd, bc.z) }; }   // 15.12.2026: крупно шарик — спереди, под ним лицо того, кто держит
     if (hp && (rg && rg.headH || !hp._holder)) { const pm = propMesh(hp), v = new THREE.Vector3(); pm.updateMatrixWorld(true); pm.getWorldPosition(v); const ps = pm.scale.x || 1; v.y += (pm.userData.topY || 0) * ps;
-      const ws = (pm.userData.sz || .17) * ps, hr = rg && rg.headH ? rg.headR || .22 * (rg.scale || 1) : ws * .55, d = Math.max(hr * 1.8, Math.min(hr * 4, ws * 2.5)) * (c.vert ? 1.6 : 1) * (c.lens ? .62 : 1), sd = c.vert ? 0 : id && S[id] && S[id].face < 0 ? -1 : 1, front = hp.type === 'mirror' || hp.type === 'frost' || hp.type === 'snowflake';
+      const ws = (pm.userData.sz || .17) * ps, hr = rg && rg.headH ? rg.headR || .22 * (rg.scale || 1) : ws * .55, d = Math.max(hr * 1.8, Math.min(hr * 4, ws * 2.5)) * (c.vert ? 1.6 : 1) * (c.lens ? .62 : 1), sd = c.vert ? 0 : id && S[id] && S[id].face < 0 ? -1 : 1, front = hp.type === 'mirror' || hp.type === 'bauble' || hp.type === 'frost' || hp.type === 'snowflake';
       if (!front) { const bb = new THREE.Box3().setFromObject(pm); if (!bb.isEmpty()) { bb.getCenter(v); if (pm.userData.topY) v.y = bb.max.y; } }   // в середину вещи (шишка в лапе торчала из кадра), у плоской — на верх
       const el = front ? .2 : .74; return { pos: new THREE.Vector3(v.x + sd * d * .1, v.y + d * Math.sin(el), v.z + d * Math.cos(el)), look: new THREE.Vector3(v.x, v.y, v.z) }; }
     return camFor(Object.assign({}, c, { mode: id ? 'medium' : 'wide', on: id || null }), S, seg, lib); }
@@ -3565,7 +3570,7 @@ function render(ctx) {
 MK3D.draw = function (ctx, tl, seg, t, T) {
   hideAllRigs();
   if (seg.kind === 'title' || seg.kind === 'end') return drawCard3D(ctx, tl, seg, t, T);
-  for (const p of seg.props || []) if (p.type === 'mirror') for (const h of new Set([p.h0].concat(p.ev.map(e => e.holder)).filter(Boolean))) { const lc = tl.lib.characters[h]; if (lc) headTex(lc); }   // лицо для зеркальца — до кадра (своя отрисовка)
+  for (const p of seg.props || []) if (p.type === 'mirror' || p.type === 'bauble') for (const h of new Set([p.h0].concat(p.ev.map(e => e.holder)).filter(Boolean))) { const lc = tl.lib.characters[h]; if (lc) headTex(lc); }   // лицо для зеркальца — до кадра (своя отрисовка)
   const L = seg.lspec || {}; const g = showLoc(seg.lkey, L); g.userData.wxK = wxNow(L, t); animateLoc(g, T);
   const cineF = MK3D.hq && L.type === 'forest', CF = MK3D.hq ? g.userData.cine : null;
   if (CF) { scene.background = CF.bg; scene.fog = CF.fog; lightFor(L.type, L.time || 'day'); lightCine(CF.light); scene.environment = CF.env; }
@@ -3613,11 +3618,14 @@ MK3D.draw = function (ctx, tl, seg, t, T) {
     if (m.userData.fadeMats) { const k2 = p._vis && p._fx === 'appear' ? Math.min(1, fa / 1.8) : 1; for (const mm of m.userData.fadeMats) mm.opacity = .85 * k2 * k2 * (3 - 2 * k2); if (p._vis) sc = 1; }   // радуга не выпрыгивает, а проступает в воздухе
     if (m.userData.paintC) { const q = Math.round((p._paint || 0) * 48) / 48; if (q !== m.userData.paintQ) { m.userData.paintQ = q; drawPicture(m.userData.paintC, q, p.pic); m.userData.paintTex.needsUpdate = true; } }
     m.visible = sc > .01; const big = p.big || 1;
+    if (p.type === 'bauble' && !p._holder && m.userData.glass) { const bt = baubleTex(null, m.userData.col); if (m.userData.glass.material.map !== bt) { m.userData.glass.material.map = bt; m.userData.glass.material.needsUpdate = true; } }
     if (p._holder && S[p._holder] && S[p._holder].vis) { const lc = tl.lib.characters[p._holder]; const rig = rigFor(lc); const v = new THREE.Vector3(); const A = rig.h6 && global.BARSHeroes && BARSHeroes.anchors ? BARSHeroes.anchors(rig) : rig.bars && global.MKBarsik && MKBarsik.anchors ? MKBarsik.anchors(rig) : null; // герой образца: его настоящие лапки, глаза и рот (Барсик — только рот)
       if (A && A.handR) v.copy(A.handR); else rig.hand.getWorldPosition(v); m.position.set(v.x, v.y - .12 * rig.scale, v.z); m.scale.setScalar((m.userData.heldS || .7) * rig.scale * sc);
       if (p.type === 'balloon') { holdBal(p, m, rig, v, sc, T); continue; } if (p._infl < 1) m.scale.multiplyScalar(p._infl);   // надувает — шарик растёт
       if (p.type === 'airball' && (S[p._holder].act || {}).n === 'inflate') { const hr = rig.headR || .2, yw = rig.yaw.rotation.y, my = A && A.mouthY != null ? A.mouthY : (rig.headH || 1) - hr * .45, hx = rig.root.position.x, hz = rig.root.position.z; m.position.set(hx + Math.sin(yw) * hr * 1.12, my - .02, hz + Math.cos(yw) * hr * 1.12); m.rotation.set(0, 0, 0); m.rotateY(yw); m.rotateX(1.25); continue; }   // узелок у рта, шарик растёт вперёд
       if (p.main && m.userData.sz) { const need = 1.1 * (rig.headR || .22 * rig.scale) / m.userData.sz * sc; if (m.scale.x < need) m.scale.setScalar(need); }   // главный предмет серии в лапах — не меньше половины головы героя
+      if (p.type === 'bauble' && m.userData.glass) { const bt = baubleTex(lc, m.userData.col); if (m.userData.glass.material.map !== bt) { m.userData.glass.material.map = bt; m.userData.glass.material.needsUpdate = true; }   // 17.12.2026: держит рядом с мордочкой — видно и героя, и смешное отражение
+        if (rig.headH) { const hr = rig.headR || .2, sd = v.x >= rig.root.position.x ? 1 : -1, k = hr * .92 / .13 * sc; m.scale.setScalar(k); m.position.set(rig.root.position.x + sd * hr * 1.75, rig.headH - hr * .75 - .13 * k, rig.root.position.z + hr * .7); } m.rotation.set(0, 0, 0); continue; }
       if (p.type === 'mirror' && m.userData.glass) { const ht = headTexC['hd:' + global.MK.canon(lc.spec)]; if (ht && m.userData.glass.material.map !== ht) m.userData.glass.material = new THREE.MeshBasicMaterial({ map: ht, color: '#e6eef8' });   // в зеркальце — отражение того, кто держит
         if (rig.headH) { const hr = rig.headR || .2, hp = new THREE.Vector3(rig.root.position.x, rig.headH, rig.root.position.z), sd = v.x >= hp.x ? 1 : -1;   // держит у лица, стеклом к зрителю — видно и героя, и отражение
           m.position.set(hp.x + sd * hr * 1.55, hp.y - hr * .45, hp.z + hr * .85); m.scale.setScalar(Math.max(m.scale.x, hr * .9 / .085 * sc)); } } const hr = m.userData.heldRot; m.rotation.set(hr ? hr[0] : 0, hr ? hr[1] : 0, hr ? hr[2] : 0);
@@ -3708,6 +3716,21 @@ function drawCard3D(ctx, tl, seg, t, T) { MK3D._T = t + 1000;
   cam.fov = 40; cam.position.set(0, 1.25, 6.2); cam.updateProjectionMatrix(); cam.lookAt(0, 1.55, 0); sun.position.set(4, 8, 6); sun.target.position.set(0, 0, 0);
   render(ctx);
 }
+/** 17.12.2026: отражение в ёлочном шаре — лицо героя «рыбьим глазом» (середина раздута, края сжаты), красный отлив к краю и блики; без героя — комната с окном. */
+const baubleC = {};
+function baubleTex(lc, col) { const ht = lc ? headTexC['hd:' + global.MK.canon(lc.spec)] : null, key = (ht ? global.MK.canon(lc.spec) : '-') + col; if (baubleC[key]) return baubleC[key];
+  const N = 384, cv = document.createElement('canvas'); cv.width = cv.height = N; const x = cv.getContext('2d'), gr = x.createLinearGradient(0, 0, 0, N); gr.addColorStop(0, '#fff0d2'); gr.addColorStop(.55, '#f3b77a'); gr.addColorStop(1, '#9a5a35'); x.fillStyle = gr; x.fillRect(0, 0, N, N);
+  if (ht) { const sc0 = ht.image, sw = sc0.width, sh = sc0.height, t = document.createElement('canvas'); t.width = sw; t.height = sh; const tx = t.getContext('2d'); tx.translate(sw, 0); tx.scale(-1, 1); tx.drawImage(sc0, 0, 0);
+    const src = tx.getImageData(0, 0, sw, sh).data, im = x.getImageData(0, 0, N, N), d = im.data, CX = .5, CY = .6;   // нос — чуть ниже середины головы
+    for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const u = (i + .5) / N * 2 - 1, w = (j + .5) / N * 2 - 1, r = Math.hypot(u, w); if (r > 1) continue; const f = .2 + .36 * r * r, X = (CX + u * f) * sw - .5, Y = (CY + w * f - .03) * sh - .5; if (X < 0 || Y < 0 || X >= sw - 1 || Y >= sh - 1) continue;
+      const x0 = X | 0, y0 = Y | 0, a = X - x0, b = Y - y0, o = (j * N + i) * 4, p = (y0 * sw + x0) * 4; for (let k = 0; k < 3; k++) d[o + k] = (src[p + k] * (1 - a) + src[p + 4 + k] * a) * (1 - b) + (src[p + sw * 4 + k] * (1 - a) + src[p + sw * 4 + 4 + k] * a) * b; }
+    x.putImageData(im, 0, 0); }
+  else { x.fillStyle = '#8a4f2c'; x.fillRect(0, N * .66, N, N * .34); x.fillStyle = '#bfe3ff'; x.fillRect(N * .34, N * .3, N * .13, N * .2); x.fillRect(N * .49, N * .3, N * .13, N * .2); x.fillStyle = '#2f8f4a'; x.beginPath(); x.moveTo(N * .74, N * .34); x.lineTo(N * .66, N * .66); x.lineTo(N * .82, N * .66); x.fill(); }
+  const c = new THREE.Color(col), rgb = a => 'rgba(' + [c.r, c.g, c.b].map(v => Math.round(Math.pow(v, 1 / 2.2) * 255)).join(',') + ',' + a + ')', rg = x.createRadialGradient(N / 2, N / 2, N * .1, N / 2, N / 2, N * .5); rg.addColorStop(0, rgb(ht ? .1 : .45)); rg.addColorStop(.62, rgb(ht ? .22 : .6)); rg.addColorStop(.86, rgb(.8)); rg.addColorStop(1, rgb(1)); x.fillStyle = rg; x.fillRect(0, 0, N, N);
+  const sh2 = x.createRadialGradient(N * .42, N * .38, N * .2, N / 2, N / 2, N * .5); sh2.addColorStop(0, 'rgba(60,0,10,0)'); sh2.addColorStop(.8, 'rgba(60,0,10,.12)'); sh2.addColorStop(1, 'rgba(60,0,10,.55)'); x.fillStyle = sh2; x.fillRect(0, 0, N, N);
+  x.save(); x.translate(N * .27, N * .22); x.rotate(-.7); const hl = x.createRadialGradient(0, 0, 0, 0, 0, N * .11); hl.addColorStop(0, 'rgba(255,255,255,.95)'); hl.addColorStop(.5, 'rgba(255,255,255,.7)'); hl.addColorStop(1, 'rgba(255,255,255,0)'); x.scale(1, .5); x.fillStyle = hl; x.beginPath(); x.arc(0, 0, N * .11, 0, 7); x.fill(); x.restore();
+  x.strokeStyle = 'rgba(255,255,255,.35)'; x.lineWidth = N * .012; x.beginPath(); x.arc(N / 2, N / 2, N * .44, .5, 1.3); x.stroke();
+  const tx2 = new THREE.CanvasTexture(cv); tx2.colorSpace = THREE.SRGBColorSpace; tx2.anisotropy = 4; return (baubleC[key] = tx2); }
 /** Голова героя для зеркальца: один раз рисуем её крупно отдельным кадром и отражаем по горизонтали. */
 const headTexC = {};
 function headTex(lc) { const key = 'hd:' + global.MK.canon(lc.spec); if (key in headTexC) return headTexC[key]; headTexC[key] = null;
