@@ -1,244 +1,48 @@
-URL: https://yandex.ru/rythm/forbusiness
+URL: https://t.me/s/yandex_ritm
 КОД: 200
 ЗАГОЛОВКИ:
-X-Content-Type-Options: nosniff
-X-LPC: 1
+Server: nginx/1.30.7
+Date: Thu, 17 Dec 2026 05:59:15 GMT
 Content-Type: text/html; charset=utf-8
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Content-Length: 21859
+Connection: close
+Set-Cookie: stel_ssid=91455038cd0b225133_15604140152452148850; expires=Fri, 18 Dec 2026 05:59:15 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
 X-Frame-Options: SAMEORIGIN
-Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'nonce-Arty6DEOHtPaklD4mIMiGw==' yastatic.net aflt.market.yandex.ru www.youtube.com *.vimeo.com s.ytimg.com lpc.s3.mdst.yandex.net abt.s3.yandex.net chat.s3.yandex.net *.api-maps.yandex.ru yandex.st banners.adfox.ru ads.adfox.ru ads6.adfox.ru yastat.net yandex.ru *.yandex.ru yandex.com *.yandex.com ya.ru *.ya.ru mc.yandex.az mc.yandex.by mc.yandex.co.il mc.yandex.com mc.yandex.com.am mc.yandex.com.ge mc.yandex.com.tr mc.yandex.ee mc.yandex.fr mc.yandex.kg mc.yandex.kz mc.yandex.lt mc.yandex.lv mc.yandex.md mc.yandex.ru mc.yandex.tj mc.yandex.tm mc.yandex.ua mc.yandex.uz blob: *.yastatic.net yandex.net *.yandex.net an.yandex.ru *.yastat.net *.yandex-team.ru yastatic-net.ru; style-src 'self' 'unsafe-inline' 'unsafe-eval' *.yandex.net *.s3.yandex.net yastatic.net lpc.s3.mdst.yandex.net yandex.st banners.adfox.ru content.adfox.ru yastat.net *.yandex.ru *.ya.ru yandex.ru *.yastatic.net yandex.net an.yandex.ru *.yastat.net; object-src yastatic.net; font-src data: *.s3.yandex.net yastatic.net yastat.net *.yandex.ru *.ya.ru 'self' yandex.ru an.yandex.ru; img-src data: *.yandex.net *.s3.yandex.net yastatic.net http://lpc.s3.mds.yandex.net http://yastatic.net mc.admetrica.ru avatars-fast.yandex.net favicon.yandex.net *.verify.yandex.ru banners.adfox.ru content.adfox.ru ads.adfox.ru ads6.adfox.ru yastat.net avatars.mds.yandex.net *.yandex.ru *.ya.ru * 'self' blob: android-webview-video-poster:; frame-src 'self' *.video.yandex.ru *.market.yandex.ru yastatic.net www.youtube.com *.vimeo.com https://vk.com/video_ext.php https://login.vk.com embed.megogo.net coub.com awaps.yandex.net yandexadexchange.net *.yandexadexchange.net banners.adfox.ru yastat.net meyou.ru broadcast.comdi.com *.yandex-team.ru datalens.yandex partner.market.yandex.ru go.yandex yango.com yandexteam-my.sharepoint.com *.bookmate.ru bookmate.ru https://rutube.ru/play/embed/ ya.ru *.ya.ru yandex.ru yandex.com yandex.com.tr yandex.com.am yandex.com.ge yandex.md yandex.by yandex.kz yandex.uz yandex.net yandex.rs *.yandex.ru *.yandex.com *.yandex.com.tr *.yandex.com.am *.yandex.com.ge *.yandex.md *.yandex.by *.yandex.kz *.yandex.uz *.yandex.net *.yandex.rs data: yabrowser: turbopages.org *.turbopages.org *.yastatic.net an.yandex.ru *.yastat.net; media-src data: *.video.yandex.ru *.storage.yandex.net *.s3.yandex.net *.cdn.yandex.net yastatic.net *.yandex.net *.strm.yandex.ru yandex.st banners.adfox.ru content.adfox.ru yastat.net yandex.ru *.yandex.ru ya.ru *.ya.ru * blob: 'self'; child-src 'self'; connect-src 'self' yandex.st milab.s3.yandex.net *.k50.ru *.k50dev.ru openkitchen.media auto.ru yango.com *.yango.com ads.adfox.ru ads6.adfox.ru yastat.net yastatic.net *.yandex-team.ru yandex.ru *.yandex.ru wss://mc.yandex.ru wss://mc.yandex.com ya.ru *.ya.ru dev.introvert.bz mc.yandex.az mc.yandex.by mc.yandex.co.il mc.yandex.com mc.yandex.com.am mc.yandex.com.ge mc.yandex.com.tr mc.yandex.ee mc.yandex.fr mc.yandex.kg mc.yandex.kz mc.yandex.lt mc.yandex.lv mc.yandex.md mc.yandex.ru mc.yandex.tj mc.yandex.tm mc.yandex.ua mc.yandex.uz blob: yandexmetrica.com:* mc.admetrica.ru *.yastatic.net yandex.net *.yandex.net an.yandex.ru *.yastat.net; frame-ancestors 'self' webvisor.com http://webvisor.com *.mtproxy.yandex.net www.kinopoisk.ru *.yandex-team.ru yandex-team.ru n.maps.yandex.ru ya.ru *.ya.ru yandex.ru yandex.com yandex.com.tr yandex.com.am yandex.com.ge yandex.md yandex.by yandex.kz yandex.uz yandex.net yandex.rs *.yandex.ru *.yandex.ru:* *.yandex.com:* *.yandex.com.tr:* *.yandex.com.am *.yandex.com.ge *.yandex.md *.yandex.by *.yandex.kz *.yandex.uz *.yandex.net *.yandex.rs; form-action https://*; worker-src blob: yandex.ru *.yandex.ru yastatic.net *.yastatic.net yandex.net *.yandex.net an.yandex.ru yastat.net *.yastat.net *.yandex-team.ru; base-uri 'self'; report-uri https://csp.yandex.net/csp?from=lp-constructor&project=lp-constructor&yandex_login=undefined&yandexuid=undefined
-Date: Thu, 17 Dec 2026 05:57:54 GMT
-Connection: Close
-X-XSS-Protection: 1; mode=block
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-Set-Cookie: _yasc=gtd6WiZSJmqlLQBIjfmJRwjZOC+0RPTPbIK9guLfHIoWwRnOYyRgJyZUVxNwX2at5aM=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:54 GMT; Secure
-Set-Cookie: bh=YOLzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:54 GMT
-Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:54 GMT
-Set-Cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:54 GMT
-Set-Cookie: _yasc=sBEU2viwXOaD6RXaxDF/RZikjA2np3hkeLaDTE24KppLD4kcdKw4bGq5Zwo7rFwwLyE=; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:54 GMT; SameSite=None; Secure
-Set-Cookie: pi=JtMfFJCCb0g5BQhwLFIH3ywldTPL8tt9a9m91ZJT5mMn2uhhCVGQoAcnppZF7HpTpN0067FZr2BtaLCkU2dS5nHQXWg=; Expires=Sat, 16-Dec-2028 05:57:54 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=TIthia5JttHaMQRMLNNip2h1SIlNiRZQIKLDRxzNPEpQpVwenUxkO99a3zVI5PfeMcUJLphvfmzGlsZiNEs8MB/h1VM=; Expires=Sat, 16-Dec-2028 05:57:54 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=2584766481797487074; Expires=Sat, 16-Dec-2028 05:57:54 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=7129601811797487074; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:54 GMT; Secure; HttpOnly; Partitioned
-Set-Cookie: bh=YOLzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:54 GMT
-Transfer-Encoding: chunked
-Referrer-Policy: no-referrer-when-downgrade
-X-Yandex-Req-Id: 1797487074545519-7977600919058476648-o42wxza5c67uwzqc-BAL
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Strict-Transport-Security: max-age=35768000
 
-Подключайте Яндекс Ритм — продвигайте бренд, находите клиентов и растите лояльность 
- О Ритме
- Как работает
- FAQ
- Установить Ритм 
- Установить Ритм 
- Перейти в Ритм 
- О Ритме для авторов β 
- О Ритме
- Как работает
- FAQ
- Установить Ритм 
- Установить Ритм 
- Перейти в Ритм 
- О Ритме для авторов β 
- Продвигайте бренд и вдохновляйте аудиторию с Яндекс Ритмом
- Новый сервис, где бренды и пользователи 
-находят друг друга через контент
- Присоединиться к Ритму 
- Мода
- Товары для дома и дачи
- Мода
- Техника и электроника
- Красота
- Спорт
- Товары для животных
- Мода
- Техника и электроника
- Товары для дома и дачи
- В тестировании могут участвовать бизнесы из индустрий, указанных
- в Правилах . Заполните форму и дождитесь письма с информацией об участии. Оно придёт на вашу почту
- Какие возможности открывает Ритм
- Рост знания о бренде
- Взаимодействуйте с новой заинтересованной аудиторией через фото, видео, карусели и тексты
- NEW 
-Продвижение постов
- Показывайтесь в ленте чаще и на более высоких позициях. Так вы привлечёте больше внимания заинтересованных пользователей
- Продвижение товаров
- Привлекайте внимание к отдельным товарам или целым категориям и подсвечивайте их преимущества с помощью вовлекающего контента
- Пользователи смогут подписаться на ваш профиль, сохранить понравившиеся посты в коллекции и перейти на ваш сайт, чтобы оформить покупку
- Вдохновляем миллионы пользователей поиска на покупки
- Более 500 тысяч просмотров постов получают активные бизнесы
- Как работает Ритм
- Компании публикуют фото и видео о своих товарах. В рекомендательной ленте Ритма их увидят пользователи, которым понравится такой контент.
- Чем больше контента публикует бренд и чем активнее пользователи, тем точнее будут алгоритмы Ритма.
- Как увеличить охваты постов 
-с помощью инструментов продвижения
- Совместная кампания с РСЯ
- Расширение для текущих РСЯ-кампаний. Бюджет кампании тратиться на продвижении кампании в Ритме.
- Подробнее 
- Как запустить совместную кампанию:
- Для продвижения постов в Ритме необходимо запустить в Директе кампанию с показами в Рекламной сети Яндекса.
- Использовать те же ссылки, что и в постах в Ритме. 
-Посты в Ритме начнут продвигаться автоматически. 
-При продвижении будут учитываться настройки, которые заданы в настройках кампании в Директе (ставка, таргетинги, стратегия).
- Подробнее 
- Отдельная кампания
- Отдельная кампания, которая расходует бюджет кампании только на продвижение постов в рекомендательной ленте Ритма, в том числе на ya.ru .
- Подробнее 
- Как запустить отдельную кампанию:
- Перейдите в кабинет администратора в веб-приложении Ритма с учетной записи, к которой привязан аккаунт Яндекс Директа.
- В разделе «Управление лентой» нажмите «Начать продвижение». 
- Выберите стратегию продвижения: можно запустить кампанию с оплатой за клики или целевые действия.
- Укажите настройки кампании: счетчик Яндекс Метрики, бюджет, дату старта, ограничение расходов, географию, UTM-метки.
- Подробнее 
- Как создавать контент в стиле Ритма
- Узнайте, какие публикации заметят и полюбят пользователи
- Смотреть курс 
- Свежие обновления
- Большие перемены в Яндекс Ритме: выход из беты, продвижение постов и инструменты для авторов
- Рассказываем, что изменится с выходом сервиса из беты, как сделать посты в ленте заметнее и какие возможности Ритма открываются для тех, кто ведёт свой блог.
- Теперь пользователи Ритма смогут публиковать коллекции в ленте и вдохновлять других на покупки
- Так бренды получат возможность увеличить охват своих публикаций и привлечь новых клиентов.
- Публикации из Ритма появились на ya.ru
- Так пользователи смогут найти больше интересного контента и вдохновиться на покупки. Рассказываем, как всё устроено.
- Уже с нами
- You Wanna
- Travelata
- YouTravel
- Lamoda
- Sokolov
- Rendez-Vous
- DetMir
- 1811
- InMyRoom
- FRHT
- Gold Apple
- Hoff
- Морфеус
- To be blossom
- Sunlight
- Nice-one
- Feelz
- Sneakerhead
- Кухни Мария
- Ангстрем
- the select
- mascotte
- belle you
- Ответы на вопросы
- Как стать бизнесом и завести аккаунт?
- Заполните форму. и дождитесь письма с информацией об участии. Оно придёт на вашу почту.
- Сколько стоит использование Яндекс Ритма?
- Основные функции Ритма доступны бесплатно. Владельцы бизнес-профиля могут запустить отдельную кампанию прямо в Ритме или продвигаться в совместной кампании с Рекламной сетью Яндекса (РСЯ) в Директе. Подробнее рассказали в Справке .
- Учитывается ли регион, где находится бизнес и пользователь, при подборе контента
- Ритм ориентирован на бизнесы, чьи товары можно приобрести на территории России. Увидеть контент бизнеса могут пользователи из любого региона России.
- В будущем мы планируем добавить возможность таргетинга по регионам.
- Как устроена рекомендательная лента?
- Умная лента Ритма работает на базе алгоритма Яндекса. Он анализирует поведение пользователей: просмотры, лайки и переходы по ссылкам — и таким образом понимает, какой контент заинтересует пользователя.
- Кто пользуется Яндекс Ритмом?
- Ритм ориентирован на людей, которые ищут контент для идей, вдохновения и покупок.
- Как пользователи могут взаимодействовать с контентом?
- Пользователь может подписываться на профили бизнесов и авторов, лайкать посты, переходить по ссылкам, сохранять публикации в избранном и коллекциях.
- Могут ли пользователи постить контент в Яндекс Ритме?
- Возможность публиковать контент есть у бизнесов и авторов.
- Присоединяйтесь к форуму для интернет-магазинов
- Поделитесь опытом или найдите ответ на свой вопрос в чате для тех, кому интересно развиваться в ecommerce
- Присоединиться 
- Задайте вопрос, если пока не нашли на него ответа
- Расскажите, о чём вам хотелось бы узнать больше, 
-и мы обязательно ответим
- Пользовательское соглашение
- Политика конфиденциальности
- Правила рекомендаций
- © 2026 ООО «Яндекс»
- Присоединиться к Ритму
+01234 – Telegram 
+ 01234 
+ @yandex_ritm 
+ 2 subscribers 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ 01234 
+ 2 subscribers
+ 01234 
+ Channel created
+ 01:05
 
 ССЫЛКИ:
- https://yandex.ru/rythm/businesses/@mf_marya
- https://yandex.ru/rythm/businesses/@morpheus.bed
- https://yandex.ru/rythm/businesses/@to_be_blossom
-//yastatic.net/s3/lpc/renderer/_/1942/1942.3ef21cfcb835a35b.mjs
-//yastatic.net/s3/lpc/renderer/_/1965/1965.35b79b7fa5a0856c.mjs
-//yastatic.net/s3/lpc/renderer/_/239/239.91d44ed70125f45f.mjs
-//yastatic.net/s3/lpc/renderer/_/3614/3614.abea9ac8d353140d.mjs
-//yastatic.net/s3/lpc/renderer/_/4193/4193.d293e00f609e41ab.mjs
-//yastatic.net/s3/lpc/renderer/_/4938/4938.e4f30f3514e52efc.mjs
-//yastatic.net/s3/lpc/renderer/_/7850/7850.1b55eb931ad2794a.mjs
-//yastatic.net/s3/lpc/renderer/_/8416/8416.4521ee0eb45900af.mjs
-//yastatic.net/s3/lpc/renderer/_/8602/8602.0f40ef646d91bd00.mjs
-//yastatic.net/s3/lpc/renderer/_/LcBodyImage/LcBodyImage.c7d0e336267d0853.mjs
-//yastatic.net/s3/lpc/renderer/_/LcBorders/LcBorders.c416e6c69ec30019.mjs
-//yastatic.net/s3/lpc/renderer/_/LcButtonComponent/LcButtonComponent.2e048589ff653618.mjs
-//yastatic.net/s3/lpc/renderer/_/LcButtonList/LcButtonList.1e7f637dd4cd6f2a.mjs
-//yastatic.net/s3/lpc/renderer/_/LcCarousel/LcCarousel.a5be57d7dc6139c4.mjs
-//yastatic.net/s3/lpc/renderer/_/LcCustomHtml/LcCustomHtml.d84c3eb95391d903.mjs
-//yastatic.net/s3/lpc/renderer/_/LcFeatures/LcFeatures.5af3c3c626e20289.mjs
-//yastatic.net/s3/lpc/renderer/_/LcFooterColumns/LcFooterColumns.80d235a2ad04c337.mjs
-//yastatic.net/s3/lpc/renderer/_/LcGroup/LcGroup.f5cf5db02ada5b09.mjs
-//yastatic.net/s3/lpc/renderer/_/LcHeaderLpc/LcHeaderLpc.7281537156952c19.mjs
-//yastatic.net/s3/lpc/renderer/_/LcIframe/LcIframe.387a04cb871944cc.mjs
-//yastatic.net/s3/lpc/renderer/_/LcLogoBlock/LcLogoBlock.bd6801b0ca4306d9.mjs
-//yastatic.net/s3/lpc/renderer/_/LcMenuBlock/LcMenuBlock.e8b378f59344f2fb.mjs
-//yastatic.net/s3/lpc/renderer/_/LcModerationJs/LcModerationJs.dd7e077e4f6e99d4.mjs
-//yastatic.net/s3/lpc/renderer/_/LcMultiBackground/LcMultiBackground.d1ad6502bc004a80.mjs
-//yastatic.net/s3/lpc/renderer/_/LcRem/LcRem.1a317f2ea533c8cf.mjs
-//yastatic.net/s3/lpc/renderer/_/LcSeparator/LcSeparator.7d6c2025c3737f56.mjs
-//yastatic.net/s3/lpc/renderer/_/LcSpoiler/LcSpoiler.84b5a91f97cbdd2e.mjs
-//yastatic.net/s3/lpc/renderer/_/LcText/LcText.700f2551701b41f2.mjs
-//yastatic.net/s3/lpc/renderer/_/LcTextComponent/LcTextComponent.33317f68de889b2a.mjs
-//yastatic.net/s3/lpc/renderer/_/LcYandexForm/LcYandexForm.ec2e85ec651bbe0d.mjs
-//yastatic.net/s3/lpc/renderer/_/css-desktop-desktop-block-css/css-desktop-desktop-block-css.63b7f3fad12647ef.mjs
-//yastatic.net/s3/lpc/renderer/_/index/index.329b7d782e09d361.mjs
-//yastatic.net/s3/lpc/renderer/_/init-bundle/init-bundle.fb636676c86454d0.mjs
-https://avatars.mds.yandex.net/
-https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
-https://mc.yandex.ru/
-https://redirect.appmetrica.yandex.com/serve/677373757517487255
-https://rythm.yandex.ru/rythm/businesses/registration
-https://t.me/+Z5e0IVIkl8tkNmZi
-https://vk.com/video-150593037_456240750?t=21m37s
-https://vk.com/video-150593037_456240750?t=26m52s
-https://yandex.ru/adv/edu/online/kurs-yandex-ritm?utm_source=yandex&amp;utm_medium=landing&amp;utm_campaign=banner_course
-https://yandex.ru/adv/news/novoe-v-ritme-vyhod-iz-bety-prodvizhenie-postov-i-instrumenty-dlya-avtorov
-https://yandex.ru/adv/news/polzovateli-ritma-smogut-publikovat-kollekcii-s-postami-brendov
-https://yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://yandex.ru/legal/confidential/
-https://yandex.ru/legal/recommendations/
-https://yandex.ru/legal/ritm_termsofuse/
-https://yandex.ru/rythm/
-https://yandex.ru/rythm/businesses/@1811eighteenoneone
-https://yandex.ru/rythm/businesses/@angstremmebel
-https://yandex.ru/rythm/businesses/@belleyou.ru
-https://yandex.ru/rythm/businesses/@detmir_shop
-https://yandex.ru/rythm/businesses/@feelz.ru
-https://yandex.ru/rythm/businesses/@frht.off
-https://yandex.ru/rythm/businesses/@goldapple
-https://yandex.ru/rythm/businesses/@hoff_rus
-https://yandex.ru/rythm/businesses/@inmyroom.ru
-https://yandex.ru/rythm/businesses/@lamodaru
-https://yandex.ru/rythm/businesses/@mascotte_shoes
-https://yandex.ru/rythm/businesses/@niceone.ru
-https://yandex.ru/rythm/businesses/@rendezvousrussia
-https://yandex.ru/rythm/businesses/@sneakerheadrussia
-https://yandex.ru/rythm/businesses/@sokolov.russia
-https://yandex.ru/rythm/businesses/@sunlight
-https://yandex.ru/rythm/businesses/@the_select
-https://yandex.ru/rythm/businesses/@travelata.ru
-https://yandex.ru/rythm/businesses/@youtravel.me
-https://yandex.ru/rythm/businesses/@youwanna_official
-https://yandex.ru/rythm/businesses/registration
-https://yandex.ru/rythm/forauthors
-https://yandex.ru/rythm/forbusiness
-https://yandex.ru/support2/rythm/ru/buisness/moderation
-https://yandex.ru/support2/rythm/ru/buisness/promotion
-https://yastatic.net/
-https://yastatic.net/react/17.0.2/react-with-dom.min.js
-https://yastatic.net/s3/home/fonts/ys/4/text-regular.woff2
-https://yastatic.net/s3/lpc/custom-js/18062.js
-https://yastatic.net/s3/lpc/custom-js/18071.js
-https://yastatic.net/s3/lpc/custom-js/18094.js
-https://yastatic.net/s3/lpc/custom-js/18102.js
-https://yastatic.net/s3/lpc/custom-js/18229.js
-https://yastatic.net/s3/lpc/custom-js/8317.js
-https://yastatic.net/s3/lpc/custom-js/8334.js
-ya.ru
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=91455038cd0b225133_15604140152452148850
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/yandex_ritm
+/s/yandex_ritm?before=2
+https://t.me/yandex_ritm
+https://t.me/yandex_ritm/1

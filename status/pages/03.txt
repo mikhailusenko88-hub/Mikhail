@@ -1,37 +1,37 @@
-URL: https://yandex.ru/support/rythm/ru/business/posts
+URL: https://yandex.ru/support/rythm/ru/business/author-promotion
 КОД: 200
 ЗАГОЛОВКИ:
-X-Frame-Options: DENY
-Connection: Close
-x-content-type-options: nosniff
-link: <https://yandex.ru/support/rythm/ru/business/posts.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-set-cookie: _yasc=2EuBWHVXYbMdBpOvUehq33CiqMurleiZyvjU5DPPUIXXVHkcvEwF9VdNSHdjDc224bc2; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:45 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:45 GMT
-set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:45 GMT
-set-cookie: _yasc=raMravBolbQR2opZOxTTy10Mw8curJ6SUs+3di9Mx133NJse4XbXnKomCFRRgUCE9QAD; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:45 GMT; SameSite=None; Secure
-set-cookie: pi=RcSfyTiNz6s8DfdehXw5VcpINpz1bLRmRhZBcRe2cYfgr3cGLd8DKaglm8vXTrM390mgG2zNCHEEr0F0PeH6B++J+U0=; Expires=Sat, 16-Dec-2028 05:57:45 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=UleK+i/cB5Ds+6vu5QVxD6MdS8fFlD/aSbSJvOqJZlbCzc1DaaAiaiE8YY+ASkhB/+TqaVaenXW+v8HM5m4QP5jnghg=; Expires=Sat, 16-Dec-2028 05:57:45 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=1409216571797487065; Expires=Sat, 16-Dec-2028 05:57:45 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=1271841081797487065; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:45 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YNnzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:45 GMT
+surrogate-control: no-store
+Content-Type: text/html;charset=utf-8
 cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-date: Thu, 17 Dec 2026 05:57:45 GMT
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-Content-Length: 166363
+X-Yandex-Req-Id: 1797487149490542-6449593758929529617-udpimyzmiplvuucp-BAL
+X-Frame-Options: DENY
 content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Connection: Close
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Vary: Accept-Encoding
+Content-Length: 136556
 x-xss-protection: 1; mode=block
-surrogate-control: no-store
-Content-Type: text/html;charset=utf-8
-X-Yandex-Req-Id: 1797487065159025-8053271250340921657-alb3ivq5c5u6yqx2-BAL
-x-trace-id: 1f34ad2ef48bb181039f4288e0d7b345
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+x-content-type-options: nosniff
+x-trace-id: 57b6a50cf77a86ae0545f7fb1103627b
+link: <https://yandex.ru/support/rythm/ru/business/author-promotion.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+date: Thu, 17 Dec 2026 05:59:09 GMT
+set-cookie: _yasc=Z4Y7FLgi1WgKhENnQfg3spS8w5K7cHPxv7MvwoQFT4qTw8Pi9H+M9URRz5beuuSJSC64; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:59:09 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:09 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:09 GMT
+set-cookie: _yasc=hNbmWPLlkbTInXpwfo3XE6o5+ah8CoaLy8qeUF+h6zVng3I0mEoq9jTCBhCV/I6sRI7N; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:59:09 GMT; SameSite=None; Secure
+set-cookie: pi=jn2viD14eUrkEiEP1fWHpTNIF+n2bBVupjBKTw7egRwT01xSMNWtQy9h2A5CU6HxZnjJBZRR6L8M9O3AoOtjChA487E=; Expires=Sat, 16-Dec-2028 05:59:09 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=thzsDk2wWe7Zqx+VpxyKd2846fKc136xYjJ9XyUEWLjUi2OSqmDUXvyJSVZqR2zplgZJI5AQvioneA1HMrfywN4HeAI=; Expires=Sat, 16-Dec-2028 05:59:09 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=7295296171797487149; Expires=Sat, 16-Dec-2028 05:59:09 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=6009717971797487149; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:59:09 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YK30jdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:59:09 GMT
 
-Посты | Яндекс Ритм 
+Продвижение через авторов | Яндекс Ритм 
  О Яндекс Ритме 
  Установка 
  Правила и модерация 
@@ -46,116 +46,61 @@ x-trace-id: 1f34ad2ef48bb181039f4288e0d7b345
  Бизнесу, оказывающему услуги 
  Сообщить о нарушении 
  Служба поддержки 
- Посты 
+ Продвижение через авторов 
  В этой статье :
- Создать и опубликовать 
- Автоматическая загрузка контента 
- Автоматическое добавление товаров к постам 
- Управление лентой 
- Черновики 
- Редактировать 
- Удалить 
+ Как запустить продвижение через авторов 
+ Как просмотреть статистику 
+ Как отключить продвижение 
  Бизнесу, продающему товары 
- Посты 
- Посты 
- Создать и опубликовать 
- Автоматическая загрузка контента 
- Автоматическое добавление товаров к постам 
- Управление лентой 
- Черновики 
- Редактировать 
- Удалить 
- Создать и опубликовать
- Нажмите .
- Нажмите Выбрать файл и добавьте фото или видео. Если вы хотите создать карусель, рядом с добавленным контентом нажмите и добавьте еще один файл.
- Важно
- Соотношение сторон любых материалов должно быть от 9:16 до 16:9.
- Поддерживаются только вертикальные и квадратные видео. Если вы загрузите горизонтальное видео, оно автоматически обрежется до квадратного.
- Видео должно быть не больше 200 МБ и не длиннее 3 минут.
- Поддерживаются все популярные форматы файлов: например, gif , heic , jpeg , png (для изображений) и mov , mp4 (для видео).
- Добавьте описание поста. Оно не должно содержать ссылки, нецензурные выражения и жаргонизмы. Количество символов — от 5 до 2200.
- Чтобы ваш пост появлялся при запросе пользователя в Поиске, в описании товаров используйте ключевые слова. Например, слова «красная сумка-багет» помогут продвигать ваш пост по запросу «красная сумка» или «сумка-багет».
- Добавьте ссылку для кнопки в посте. Указывайте полную ссылку на конкретный товар или категорию, которую вы показываете в посте. В ссылку можно добавить UTM-метки и кастомные параметры для более точного отслеживания трафика. Но utm_source использовать нельзя — это сервисная метка, она ставится автоматически ( utm_source=rythm ).
- Чтобы увидеть, как пост будет выглядеть в ленте, нажмите Предпросмотр .
- Выберите один из вариантов:
- В черновики — чтобы добавить пост в черновики и опубликовать его позднее.
- Опубликовать — чтобы опубликовать пост.
- После публикации пост попадет на модерацию — пользователи его видеть не будут. Обычно проверка поста без видео занимает до часа, поста с видео — до 5 часов.
- Когда пост пройдет модерацию, он появится в ленте и в профиле бренда.
- Если пост не пройдет модерацию, он получит статус Отклонён . Отредактируйте его, чтобы снова отправить на проверку, или удалите его. Подробнее читайте в разделе Правила и модерация .
- Чтобы отслеживать статус своих постов, откройте профиль бренда и выберите вкладку Все посты . Здесь отображаются опубликованные, отклоненные и проходящие модерацию посты.
- Ограничение
- С одного аккаунта можно публиковать не более:
- 5 постов в час;
- 20 постов в сутки.
- Автоматическая загрузка контента
- Если вы ведете профиль на другой публичной площадке, вы можете настроить автоматическую загрузку контента из нее. Когда вы опубликуете там новый пост, он появится и на вашей странице в Яндекс Ритме.
- Важно
- Загрузка контента из другого источника может занимать до суток.
- Автоматическое добавление товаров к постам
- Яндекс Ритм автоматически распознает в посте товары бренда, который этот пост выложил, и добавляет ссылки на них. На публикации появится кнопка Товары , которая открывает список карточек с кратким описанием, ценой и ссылкой на страницу товара. Так пользователи смогут сразу из ленты перейти на страницу нужного товара.
- Вы можете отключить автораспознавание в настройках , а также вручную изменить список отмеченных товаров — удалить или добавить товар.
- Чтобы удалить товар из списка, зайдите в режим редактирования и справа от карточки товара нажмите .
- Чтобы добавить товар, введите новую ссылку в поле Ссылка . Если товар распознается, к посту добавится карточка товара.
- Добавленные товары из всех постов отразятся в Каталоге .
- Управление лентой
- Вы можете удобно управлять лентой: группировать посты по статусу и источнику, а также публиковать или удалять их по этим группам.
- Чтобы перейти в управление лентой:
- Нажмите → Источник .
- Выберите источник контента.
- Нажмите Статус и отфильтруйте посты по их статусу.
- Так вы сможете, например, увидеть все отклоненные посты из других источников или все свои черновики.
- Для удобства посты отмечены разными цветами:
- зеленый — опубликован;
- синий — на модерации;
- красный — отклонен;
- серый — черновик.
- Выделите посты:
- Отметьте нужные посты — чтобы выделить несколько постов из группы.
- Выберите пункт слева от Контент — чтобы выделить все посты из группы.
- Выберите действие:
- Удалить 
- Опубликовать (доступно только для черновиков)
- Черновики
- После создания поста вы можете добавить его в черновики, чтобы отредактировать и опубликовать его позже.
- Чтобы опубликовать или удалить сразу несколько черновиков, выделите их на странице управления лентой и выберите нужное действие.
- Чтобы отредактировать или опубликовать конкретный черновик, выберите один из вариантов:
- Через вкладку добавления поста 
- Нажмите .
- Нажмите Черновики и выберите нужный черновик.
- Важно
- Здесь отобразятся только 10 последних черновиков. Чтобы открыть все черновики, перейдите на вкладку управления лентой.
- Внесите изменения и нажмите Опубликовать .
- Через вкладку управления лентой 
- Нажмите .
- На нужном черновике нажмите → Редактировать или Опубликовать .
- Если вы редактируете пост, внесите изменения и нажмите Опубликовать .
- Редактировать
- Зайдите в профиль бренда или в управление лентой.
- На посте нажмите → Редактировать .
- Внесите изменения и нажмите Переопубликовать .
- Удалить
- Зайдите в профиль бренда или в управление лентой.
- На посте нажмите → Удалить .
- Подтвердите удаление.
+ Продвижение через авторов 
+ Продвижение через авторов 
+ Как запустить продвижение через авторов 
+ Как просмотреть статистику 
+ Как отключить продвижение 
+ Авторы Яндекс Ритма рекомендуют товары брендов в своих постах, что позволяет вашему бизнесу нативно продвигаться в ленте пользователей. За свои рекомендации авторы могут получать вознаграждение.
+ Примечание
+ Продвижение через авторов работает только для кампаний с моделью оплаты за целевые действия и клики в Яндекс Директе . Кликом считается переход на сайт бренда по товарному пину в посте автора.
+ Как запустить продвижение через авторов
+ Чтобы участвовать в программе, настройте кампанию в Яндекс Директе с моделью оплаты за целевые действия или клики. Так авторы Ритма смогут продвигать товары вашего бренда с помощью партнерских ссылок.
+ Партнерская ссылка — это специальная ссылка на сайт или конкретный товар, в которой вы определяете целевое действие и сумму вознаграждения за его выполнение. Целевыми действиями могут быть покупки, добавление товаров в корзину или другие конверсии.
+ Получить партнерскую ссылку авторы могут одним из способов:
+ Напрямую — передайте автору ссылки на товары, которые участвуют в продвижении, чтобы он добавил их в свои публикации.
+ Через каталог — авторы самостоятельно находят ваши кампании в каталоге товаров для продвижения в сервисе Ритм.
+ За целевые действия, которые совершат пользователи после перехода по партнерской ссылке из публикации, авторы получают вознаграждение . Что считается целевым действием и его стоимость определяется настройками кампании в Яндекс Директе.
+ Примечание
+ В Ритме есть ограничение на категории товаров, которые можно продвигать. Убедитесь, что товар не нарушает правила сервиса .
+ Как просмотреть статистику
+ Чтобы оценить эффективность продвижения через авторов, используйте отчеты в личном кабинете Яндекс Директа. Отчеты показывают статистику по площадкам и помогают оценить качество кампании, например, по показателю отказов.
+ Чтобы посмотреть отчет:
+ Войдите в кабинет Яндекс Директа .
+ Перейдите в раздел Отчеты → Источники → Директ, площадки .
+ Выберите площадку Продвижение через пользователей Ритма .
+ Как отключить продвижение
+ Чтобы отключить продвижение через авторов:
+ Войдите в кабинет Яндекс Директа .
+ Нажмите Дополнительные настройки → Запрет показов .
+ Выберите площадку Продвижение через пользователей Ритма и отключите ее.
+ Примечание
+ Запретите показы в каждой кампании.
  Была ли статья полезна?
  Да Нет 
  Предыдущая
- Профиль бренда
- Следующая
  Продвижение постов
+ Следующая
+ Кнопка «Купить в 1 клик»
  Agent guide (current publication)
 
 ССЫЛКИ:
 https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
+https://direct.yandex.ru
 https://yandex.ru/feed.atom
 https://yandex.ru/feed.rss
 https://yandex.ru/rythm/
 https://yandex.ru/support/rythm/
 https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
 https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
-https://yandex.ru/support/rythm/ru/business/posts
-https://yandex.ru/support/rythm/ru/business/posts.md
+https://yandex.ru/support/rythm/ru/business/author-promotion
+https://yandex.ru/support/rythm/ru/business/author-promotion.md
 https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css

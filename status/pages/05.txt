@@ -1,116 +1,248 @@
-URL: https://yandex.ru/support/rythm/ru/business/statistics
+URL: https://yandex.ru/support/direct/ru/efficiency/rythm
 КОД: 200
 ЗАГОЛОВКИ:
 surrogate-control: no-store
-x-xss-protection: 1; mode=block
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-x-trace-id: f90cb1aff5bcf7f341446af87a06c84b
-Content-Type: text/html;charset=utf-8
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
 Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+link: <https://yandex.ru/support/direct/ru/efficiency/rythm.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/direct/ru/llms.txt?revision=r22708816>; rel="describedby", <https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+X-Frame-Options: DENY
+X-Yandex-Req-Id: 1797487151699213-8794023417242361481-xtd2lc6sbn2dfhae-BAL
+date: Thu, 17 Dec 2026 05:59:12 GMT
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+Connection: Close
+Content-Type: text/html;charset=utf-8
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+Content-Length: 282266
+x-trace-id: 7a86b4bb29ef7fbb7e37cbb64f9c68c0
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Vary: Accept-Encoding
-Connection: Close
-date: Thu, 17 Dec 2026 05:57:49 GMT
-X-Frame-Options: DENY
-Content-Length: 144018
-link: <https://yandex.ru/support/rythm/ru/business/statistics.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-X-Yandex-Req-Id: 1797487069159757-6160916183929465935-rllenbsfq4pahwwa-BAL
-x-content-type-options: nosniff
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-set-cookie: _yasc=fb72VT18K9Wt1miDoGFctpdv+i+a84Jrf+WZ/Q5PILSfU22zWBJCOdSwcxkCD83sIsM=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:49 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:49 GMT
-set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:49 GMT
-set-cookie: _yasc=2O97rwNWk71tbvhd/g6NZb7SZcFaK8jIoOCN1EYLFtGSd2cKRqD91eWutWVEU1+T8zNk; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:49 GMT; SameSite=None; Secure
-set-cookie: pi=y82t+zhlvKJVXMGMErzrhPH41bzLTJsie2E0y4k7YxYgdsL9ZdJlOC+FDQQQLnOFTW7SJ9jR6B3b5DWEUYG7oWKjdqA=; Expires=Sat, 16-Dec-2028 05:57:49 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=QJefB9nrZQkMboWrl1ANR4ch26fnTA5HLARYrJOBezmC47d2Qf70zkLBMYAydHOV/3zZ56cSQUn3Gl3BdItUeLbRq64=; Expires=Sat, 16-Dec-2028 05:57:49 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=6294659351797487069; Expires=Sat, 16-Dec-2028 05:57:49 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=1001922951797487069; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:49 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YN3zjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:49 GMT
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+set-cookie: _yasc=jmuw4WdiY69MkIdfUohnlcXTPmKafJPTSBofe+RGZIGS+20Murp6d451JNj/ZNvhSMY=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:59:11 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:11 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:11 GMT
+set-cookie: _yasc=VwnizNC3or1ZV0Esgt+kGkE53r+1vIJA4zpbG49fa5xm+05Iffu0avaGVF/dN2F9UcCi; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:59:11 GMT; SameSite=None; Secure
+set-cookie: pi=8jcifcDxPsxgX1Xpbo/9b31qYdnIluX/xMCDI6uETv6uSPJiTRRovUQ+Oh5ylPbD3BUjSkalTbQY8VUcD+emCgbwH0c=; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=E/7psuFlmGXo+lcYMpMkIRkq3IDLmcP0H+DZX+f4yb9wT8Y+NJhvuaSRUlAmIowWe7FL6Dxb08t/t444E/QkQvetoE4=; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=3423614811797487151; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=4784790461797487151; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:59:11 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YK/0jdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:59:11 GMT
 
-Статистика | Яндекс Ритм 
- О Яндекс Ритме 
- Установка 
+Продвижение постов в Яндекс Ритме — Яндекс Директ 
+ Инструменты 
+ Инструменты Единая перфоманс-кампания 
+ Реклама в мессенджерах 
+ Продвижение приложений 
+ Медийная реклама 
+ Мастер кампаний 
+ Товарная кампания 
+ Простой старт 
+ Часто ищут 
+ Часто ищут Управление фидами 
+ Таргетинги 
+ Ретаргетинг 
+ Директ Коммандер 
+ Статистика 
+ Оплата 
  Правила и модерация 
- Пользователю 
- Автору β 
- Бизнесу, продающему товары Профиль бренда 
- Посты 
- Продвижение постов 
- Продвижение через авторов 
- Кнопка «Купить в 1 клик» 
- Статистика 
- Бизнесу, оказывающему услуги 
- Сообщить о нарушении 
- Служба поддержки 
- Статистика 
+ Агентствам 
+ Поддержка 
+ Все инструменты 
+ Директ: места показа 
+ Простой старт 
+ Мастер кампаний 
+ Товарная кампания 
+ Продвижение приложений 
+ Единая перфоманс-кампания 
+ Создание и настройка Шаг 1. Создание кампании 
+ Шаг 2. Создание группы. Настройка таргетингов 
+ Шаг 3. Создание объявлений. Виды объявлений 
+ Создайте отдельную кампанию для показов в сетях 
+ Продвижение постов в Яндекс Ритме 
+ Показы в сетях. Вопросы и ответы 
+ Реклама в мессенджерах 
+ Стратегии показов 
+ Таргетинги (определите целевую аудиторию) 
+ Совместное продвижение вендора и ритейлера β 
+ Статистика показов 
+ Реклама в мессенджерах 
+ Мобильное приложение Директа 
+ Охватные кампании 
+ Продвижение в тематических разделах 
+ Работа с элементами объявления 
+ Статистика и дашборды 
+ Сценарий Web+App 
+ Управление фидами 
+ Управление кампаниями 
+ Оплата и взаиморасчеты 
+ Правила и модерация 
+ Технологии и сервисы 
+ Обратная связь 
+ Директ Про для вендоров 
+ Агентствам 
+ Другое 
+ Сервисы Рекламы 
+ Продвижение постов в Яндекс Ритме 
  В этой статье :
- Открыть статистику 
- Показатели 
- Показатели 
- Статистика в аналитических системах 
- Бизнесу, продающему товары 
+ Совместная кампания в Рекламной сети Яндекса 
+ Как запустить совместную кампанию 
  Статистика 
+ Как отключить продвижение совместной кампании 
+ Отдельная кампания для продвижения постов в Яндекс Ритме 
  Статистика 
- Открыть статистику 
- Показатели 
- Показатели 
- Статистика в аналитических системах 
- Статистика позволяет отслеживать эффективность публикаций и узнавать интересы пользователей на основе их действий.
- В Яндекс Ритме вы можете посмотреть статистику по отдельному посту или сводку по группе публикаций.
- Открыть статистику
- По одному посту
- По бизнес-профилю
- Нажмите на нужный пост. Под ним откроется сводка за все время существования поста — в статистике по конкретному посту выбрать период нельзя.
- Показатели
- Охват — сколько уникальных пользователей хотя бы 1 раз увидели ваши посты.
- Вовлеченные аккаунты — сколько уникальных пользователей взаимодействовало с вашими постами.
- Показы в ленте — сколько раз пользователи увидели ваши посты в ленте.
- Показы с действием — сколько раз пользователи взаимодействовали с вашим постом: открывали полноэкранный формат поста на ya.ru , открывали пост в вебе или приложении, наводили на пост, ставили лайки или сохраняли публикации.
- Подписчики — сколько пользователей подписалось на ваш профиль и отписалось от него.
- Взаимодействия — сколько раз пользователи взаимодействовали с вашими постами: переходили по ссылке, ставили лайки, делились публикациями и сохраняли их.
- Выберите один из способов:
- Нажмите и перейдите на вкладку Сводка .
- На странице профиля в разделе Статистика нажмите Вся статистика .
- Чтобы отфильтровать посты, над статистикой выберите период и источник контента.
- Показатели
- Охват — сколько уникальных пользователей хотя бы 1 раз увидели ваши посты.
- Вовлеченные аккаунты — сколько уникальных пользователей взаимодействовало с вашими постами.
- Показы в ленте — сколько раз пользователи увидели ваши посты в ленте.
- Показы с действием — сколько раз пользователи взаимодействовали с вашим постом: открывали полноэкранный формат поста на ya.ru , открывали пост в вебе или приложении, наводили на пост, ставили лайки или сохраняли публикации.
- Подписчики — сколько пользователей подписалось на ваш профиль и отписалось от него.
- Взаимодействия — сколько раз пользователи взаимодействовали с вашими постами: переходили по ссылке, ставили лайки, делились публикациями и сохраняли их.
- Все показатели, кроме показателя Подписчики , считаются за указанный период. Изменения показываются в процентах относительно такого же периода. Например, если выбрать последнюю неделю, то сравниваться будут предыдущие 7 дней, включая текущий день.
- Показатель Подписчики считается за все время существования профиля, а изменения по нему отображаются за указанный период.
- Справа от значения показателя будет указано изменение по нему в процентах (или количестве — для показателя Подписчики ). Прирост выделен зеленым цветом, спад — красным.
- Статистика в аналитических системах
- В Яндекс Ритме в ссылках постов и профиля добавляется метка utm_source=rythm . С ее помощью внутри аналитических систем можно построить аналитику по трафику и продажам, если на вашем сайте настроен соответствующий трекинг.
- Также в ссылки можно добавлять другие UTM-метки и кастомные параметры для более точного отслеживания трафика. Но utm_source использовать нельзя — это сервисная метка.
- Вы можете отслеживать трафик и продажи в Яндекс Метрике. Чтобы посмотреть данные, перейдите в раздел Источники и выберите Яндекс Ритм.
- Трафик по платному продвижению постов доступен в Яндекс Директе и в Яндекс Метрике. О том, как посмотреть статистику, читайте в разделе Продвижение постов .
+ Как отключить продвижение отдельной кампании 
+ Единая перфоманс-кампания 
+ Создание и настройка 
+ Продвижение постов в Яндекс Ритме 
+ Продвижение постов в Яндекс Ритме 
+ Совместная кампания в Рекламной сети Яндекса Как запустить совместную кампанию 
+ Статистика 
+ Как отключить продвижение совместной кампании 
+ Отдельная кампания для продвижения постов в Яндекс Ритме Статистика 
+ Как отключить продвижение отдельной кампании 
+ Яндекс Ритм — это бесплатный сервис, который помогает привлекать клиентов и повышать узнаваемость бренда. В сервисе можно публиковать видео, изображения и текстовые описания своих товаров и услуг. Пользователи, которые потенциально в них заинтересованы, видят ваши посты в своей ленте.
+ В Яндекс Ритме можно размещать ссылки под постами, чтобы пользователи могли перейти к конкретному товару, категории или же посетить ваш сайт. Благодаря нативному формату можно привлекать внимание к отдельным товарам или целым категориям и подсвечивать их преимущества с помощью вовлекающего контента для миллионов пользователей.
+ Если у вас есть аккаунт в Яндекс Ритме, то вы можете запустить совместную кампанию с Рекламной сетью Яндекса (РСЯ) для продвижения своих постов в сервисе Яндекс Ритма — они будут показываться в ленте сервиса и на главной странице ya.ru чаще и на более высоких позициях.
+ Подробнее о Яндекс Ритме 
+ Совместная кампания в Рекламной сети Яндекса
+ Если у вас есть аккаунты в Директе и Яндекс Ритме, то вы можете запустить совместную кампанию с Рекламной сетью Яндекса (РСЯ) для продвижения своих постов в сервисе Яндекс Ритма.
+ Продвигаться будут посты, в которых ссылка совпадает со ссылкой в настройках кампании.
+ Как запустить совместную кампанию
+ Чтобы запустить продвижение постов, нужен аккаунт в Яндекс Ритме с публикациями за последние 180 дней.
+ Если ваши кампании с показами в сетях содержат ссылки, которые есть и в постах в Яндекс Ритме, то продвижение этих постов запустится автоматически. В продвижении будут участвовать посты, опубликованные не позднее 180 дней с момента старта кампании, чтобы пользователи видели только актуальный контент.
+ Если таких кампаний нет, создайте новую кампанию с показами в сетях и добавьте ссылку, которая есть в постах в Яндекс Ритме.
+ Примечание
+ При показе постов учитываются таргетинги, которые заданы в настройках кампании в Директе.
+ Статистика
+ Оценить эффективность продвижения постов в Яндекс Ритме можно с помощью Мастера отчетов в личном кабинете Директа. Подробнее — в Справке Яндекс Ритма .
+ Если нужно посмотреть статистику по отдельным кампаниям, выберите их с помощью фильтров.
+ Подробнее о статистике кампании 
+ Примечание
+ UTM-метки для продвижения постов в Яндекс Ритме наследуются из вашей кампании в Директе, даже если в постах были указаны другие параметры. Если в запущенной кампании в Директе не указан параметр utm_source , то ему автоматически присваивается значение utm_source=rythm .
+ Как отключить продвижение совместной кампании
+ С помощью постов в Яндекс Ритме можно эффективно привлекать внимание к отдельным товарам или целым категориям и подчеркивать их преимущества с помощью интересного контента, который увидят миллионы пользователей. Если вы все же хотите отключить продвижение, то сделать это можно в настройках кампании в Директе или в Яндекс Ритме:
+ В Директе
+ В Яндекс Ритме
+ В настройках кампании с показами в сетях нажмите Дополнительные настройки .
+ В блоке Запрет показов выберите площадку Продвижение постов в Ритме .
+ Также можно удалить площадку с помощью отчета по площадкам в статистике Директа.
+ По умолчанию все прошедшие модерацию посты участвуют в продвижении. Исключение составляют только посты, опубликованные более 180 дней назад.
+ Чтобы отключить продвижение определенных постов:
+ В левом меню нажмите Профиль → Управление лентой .
+ Во вкладке Посты выберите те посты, продвижение которых вы планируете отключить.
+ Отключите продвижение этих постов.
+ Отключенные посты не будут продвигаться в Яндекс Ритме, даже если ссылка в посте совпадает с той, по которой запускается продвижение через кабинет Директа.
+ Отдельная кампания для продвижения постов в Яндекс Ритме
+ Вы можете запустить отдельную кампанию для продвижения только постов в Яндекс Ритме. Создавать и редактировать такие кампании можно в настройках сервиса. Подробнее о продвижении постов в Справке Яндекс Ритма.
+ После запуска кампания появится в аккаунте Директа.
+ Статистика
+ Оценить эффективность продвижения постов в Яндекс Ритме можно с помощью Мастера отчетов в личном кабинете Директа. Подробнее — в Справке Яндекс Ритма .
+ Чтобы посмотреть статистику по отдельной кампании, выберите ее в фильтрах. Статистика по отдельным кампаниям также доступна на странице со списком всех кампаний.
+ Подробнее о статистике кампании 
+ Как отключить продвижение отдельной кампании
+ В Директе
+ В Яндекс Ритме
+ На странице со списком кампаний выберите нужные кампании и нажмите Остановить .
+ В левом меню нажмите Профиль → Управление лентой → Продвижение контента → Остановить .
+ Остались вопросы?
+ Внимание
+ Специалисты отдела клиентского сервиса могут вас проконсультировать только по кампаниям того логина, с которого вы обращаетесь. Логин можно увидеть, если открыть ya.ru на соседней вкладке браузера. Специалист получит доступ к вашим данным только при обработке обращения.
+ Сканируйте QR-код или нажмите на него для перехода по ссылке.
+ watsapp 
+ -->
+ При выборе Telegram или MAX учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные и переписку на своей стороне, и не несет за это ответственность.
+ Написать в Viber 
+ Для обращений из Республики Беларусь
+ Написать в чат 
+ Позвонить Клиентам и представителям агентств можно связаться с нами круглосуточно по телефонам:
+ Москва : +7 495 139-91-93 
+ Регионы России : 8 800 700-47-45 (звонок из России бесплатный)
+ Беларусь : +375 17 336-31-36 
+ Для доступа к кампаниям специалисту потребуется PIN-код .
+ Написать письмо 
+ Клиентам
+ Агентствам
+ Формы обратной связи 
+ Полезные ссылки 
+ Перейти в кабинет 
+ Мои кампании 
+ Вордстат 
+ Способы оплаты 
+ Контакты 
+ Телеграм-канал Яндекс Рекламы 
+ Правовые документы 
+ Требования к рекламным материалам 
+ Правила показа 
+ Оферта 
+ Онлайн-обучение 
+ Курсы по Директу 
+ Вебинары 
+ Полезные материалы 
+ Узнайте больше 
+ Новости Директа 
+ Кейсы клиентов Яндекса 
+ Тренды и аналитика 
+ Мероприятия Яндекс Рекламы 
+ Телеграм-канал Яндекс Рекламы ПРО 
  Была ли статья полезна?
  Да Нет 
  Предыдущая
- Кнопка «Купить в 1 клик»
+ Создайте отдельную кампанию для показов в сетях
  Следующая
- Профиль бренда
+ Показы в сетях. Вопросы и ответы
  Agent guide (current publication)
 
 ССЫЛКИ:
-https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
-https://ya.ru/
+agencies/interface-guide
+alternative-interfaces/direct-commander
+branding
+campaign-master/about
+campaign-master/product-campaign
+efficiency/messengers-ads
+feeds/about
+http://ya.ru/
+https://avatars.mds.yandex.net/get-lpc/1368426/740d6507-7d58-40a9-9256-ddfbe3c62349/orig
+https://cdn-viewer.diplodoc.com/docs-assets/support-direct-pro/rev/r22708816/_assets/style/custom.css
+https://direct.yandex.ru
+https://direct.yandex.ru/
+https://direct.yandex.ru/dna/grid/campaigns
+https://max.ru/yandex_direct_bot?utm_source=direct&utm_medium=help&utm_campaign=ru
+https://t.me/YANtech
+https://t.me/YandexDirectSupportBot?utm_source=direct&utm_medium=help&utm_campaign=ru
+https://t.me/yndx_ed
+https://telemost.yandex.ru/user/840c4ce4-ed25-4c66-a7c7-ba8c001e02d9?utm_source=pay
+https://wa.me/74951399193?utm_source=direct&utm_medium=help&utm_campaign=ru
+https://wordstat.yandex.ru/
+https://yandex.ru/adv/edu/events
+https://yandex.ru/adv/edu/materials/tag-direct
+https://yandex.ru/adv/edu/online/direct
+https://yandex.ru/adv/meropriyatiya
+https://yandex.ru/adv/news?tag=direkt
+https://yandex.ru/adv/solutions/analytics
+https://yandex.ru/adv/solutions/cases
 https://yandex.ru/feed.atom
 https://yandex.ru/feed.rss
-https://yandex.ru/rythm/
-https://yandex.ru/support/rythm/
-https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
-https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
-https://yandex.ru/support/rythm/ru/business/statistics
-https://yandex.ru/support/rythm/ru/business/statistics.md
-https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
+https://yandex.ru/legal/direct_adv_rules/ru/
+https://yandex.ru/legal/direct_display_rules/ru/
+https://yandex.ru/legal/oferta_direct/ru/
+https://yandex.ru/partner-office/knowledge-base
+https://yandex.ru/rythm
+https://yandex.ru/rythm/forbusiness?utm_source=yandex&amp;utm_medium=spravka&amp;utm_campaign=direct
+https://yandex.ru/support/adv/
+https://yandex.ru/support/direct/
+https://yandex.ru/support/direct/contact-us.html
+https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro
+https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro&amp;lang=ru
+https://yandex.ru/support/direct/en/efficiency/rythm
+https://yandex.ru/support/direct/payments/payment-methods.html
+https://yandex.ru/support/direct/ru/efficiency/rythm
+https://yandex.ru/support/direct/ru/efficiency/rythm.md
+https://yandex.ru/support/direct/ru/llms.txt?revision=r22708816
+https://yandex.ru/support/mobile-app-direct/ru/
+https://yandex.ru/support2/rythm/ru/buisness/promotion
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
@@ -118,15 +250,46 @@ https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvP
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
+impression-criteria/impression-criteria
+impression-criteria/retargeting-lists
+moderation/adv-rules
+payments/payment-methods
+products-automatic/about
+products-mobile-apps-ads/about
 ru/
-ru/business/author-promotion
-ru/business/moderation
-ru/business/one-click
-ru/business/posts
-ru/business/profile
-ru/business/promotion
-ru/business/statistics
-ru/business/support
-ru/install
-ru/service/profile
-ru/violation-report
+ru/campaign-master/about
+ru/campaign-master/product-campaign
+ru/co-promo
+ru/efficiency/content-websites
+ru/efficiency/improve-your-ads
+ru/efficiency/messengers-ads
+ru/efficiency/rythm
+ru/feeds/about
+ru/impression-criteria/impression-criteria
+ru/moderation/adv-rules
+ru/products-automatic/about
+ru/products-mobile-apps-ads/about
+ru/qanda/yan
+ru/reach-campaigns
+ru/statistics
+ru/statistics/library
+ru/statistics/library/platforms-report
+ru/strategies/select-strategy
+ru/technologies-and-services/technologies-and-services
+ru/thematic-section/company-sections
+ru/troubleshooting/other
+ru/troubleshooting/pin-code
+ru/unified-performance-campaign/about
+ru/unified-performance-campaign/create-ads
+ru/unified-performance-campaign/create-campaign
+ru/unified-performance-campaign/create-group
+ru/unified-performance-campaign/statistics
+ru/vendor
+ru/web-app/about
+statistics
+tel:+375173363136
+tel:+74951399193
+tel:88007004745
+troubleshooting/other
+unified-performance-campaign/about
+viber://chat?service=34368
