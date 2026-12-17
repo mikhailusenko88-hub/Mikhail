@@ -13,6 +13,8 @@ console.log(JSON.stringify({ errors: r.errors, unknownWords: r.unknownWords, unk
 for (const ep of r.episodes || []) ep.scenes.forEach((sc, i) => console.log('сцена', i, sc.theme ? 'тема=' + sc.theme : '', (sc.props || []).map(p => p.type + (p.kind ? '(' + p.kind + ')' : '') + (p.pic ? '[рисунок: ' + p.pic + ']' : '') + (p.holder ? '@' + p.holder : '')).join(', ')));
 // какая реплика даёт вещь: каждую реплику разбираем отдельно в своей сцене
 const L = txt.split('\n'), head = L.filter(l => /^(СЕРИАЛ|СЕРИЯ|ПЕРСОНАЖ)/.test(l)).join('\n') + '\n\n'; let scene = 'СЦЕНА: зима, день';
+// 17.12.2026 (77): «Рон съел печенье.» — прошедшее время, движок отдал строку рассказчику, и в серии заговорил чужой голос. Рассказчика у нас нет — такие строки переписать («Рон ест печенье.»)
+for (const ep of r.episodes || []) ep.scenes.forEach((sc, i) => (sc.steps || []).forEach(s => { if (s.who === 'Р' && s.say) console.log('❌ РАССКАЗЧИК, сцена', i, '—', s.say); }));
 console.log('--- вещи от реплик (проверить, что каждая нужна):');
 for (const l of L) { if (/^СЦЕНА/.test(l)) { scene = l; continue; }
   if (!/^[А-ЯЁ][а-яё]+( и [А-ЯЁ][а-яё]+)?( \([^)]*\))?:/.test(l) || /^(СЕРИ|ПЕРСОНАЖ|ГЛАВНОЕ|МУЗЫКА|ЗВУК|КАМЕРА)/.test(l)) continue;
