@@ -1,30 +1,27 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-17 05:59 UTC
+Проверено: 2026-12-17 13:17 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
-- RSS: попыток 11, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 30 шт., HTTP 200
-- 10 дн. назад · ? ·  · Brazil vs Indonesia vs Mexico 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #17 · LnX0UVPeMAo
-- 2 нед. назад · ? ·  · GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race · nyzNyN9CITY
-- 2 нед. назад · ? ·  · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
-- 3 нед. назад · ? ·  · Germany vs Korea vs Pakistan 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #43 · N2O-k9tb6sU
-- 1 мес. назад · ? ·  · USA vs Indonesia vs Germany 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #23 · EVCXBjTSO-k
-- 1 мес. назад · ? ·  · MEGA TRACK 🔥 Russia vs Türkiye vs Poland… 7 of 24 Lose a Life | Country Marble Race #22 · 0OizaWNrguU
-- 1 мес. назад · ? ·  · India vs Saudi Arabia vs Guatemala… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #21 · z25qiEHcZEo
-- 1 мес. назад · ? ·  · France vs Pakistan vs Italy ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #20 · OHjscgPCoE0
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Mexico vs UK vs Nigeria | Country Marble Survival #19 · Irmkldu-qyI
-- 1 мес. назад · ? ·  · Vietnam vs Spain vs Argentina… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #18 · D2uhvl_bFqg
-- 1 мес. назад · ? ·  · Brazil vs Ukraine vs Myanmar ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #17 · 4Gd_lxP6x0U
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Thailand vs Poland vs Malaysia | Country Marble Survival #16 · y48he5TuhAA
-- 1 мес. назад · ? ·  · Indonesia vs Türkiye vs Saudi Arabia… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #15 · gLHFY4oVj9s
-- 1 мес. назад · ? ·  · Thailand vs Korea vs Algeria ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #14 · wBim2xVGDhw
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ India vs Spain vs Colombia | Country Marble Survival #13 · xs-nnApDH_U
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-17 10:51 · 728 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
+- 2026-12-17 01:26 · 115 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
+- 2026-12-16 21:22 · 345 просм. · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
+- 2026-12-16 10:51 · 977 просм. · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
+- 2026-12-16 01:28 · 2236 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
+- 2026-12-15 21:23 · 267 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
+- 2026-12-15 10:51 · 775 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
+- 2026-12-15 01:26 · 671 просм. · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
+- 2026-12-14 21:21 · 1052 просм. · Grandma found caps lock… then she sent everyone money 😂 #shorts · t_8Qh49vIbo
+- 2026-12-14 10:51 · 1207 просм. · Neighbor fed my cat for a week… plot twist 😳 #shorts · 04do0vmz4L4
+- 2026-12-14 01:26 · 1222 просм. · Mom called me 4 times… for THIS 😳 #shorts · NdWbHfTXX48
+- 2026-12-13 21:21 · 72 просм. · Ugly sweater party… she picked my BEST sweater 💀 #shorts · Ja1q_gLPK3g
+- 2026-12-13 11:32 · 1045 просм. · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
+- 2026-12-13 01:26 · 15 просм. · Mom asked about my first date… she knew too much 😳 #shorts · qdbVa3U72U4
+- 2026-12-12 21:21 · 1096 просм. · I told Mom the school system had a glitch… 😳 #shorts · ymooapoupzc
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
 - ? · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
 - ? · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
 - ? · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
@@ -54,4 +51,3 @@
 - ? · Dad sent a 4-minute voice message… I should've listened 😳 #shorts · O5kh2BaZUm0
 - ? · Scammer texted the wrong grandma 💀 #shorts · RXS_EJK5ESM
 - ? · Mom sold the house… but there's a twist 😳 #shorts · PhDX1rgzqQA
-- ? · He texted the wrong number… she wasn't a stranger 😳 #shorts · Qi-DwRw8rGw
