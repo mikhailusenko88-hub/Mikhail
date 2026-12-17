@@ -103,14 +103,14 @@ function renderDots(){
   const custom = !PAINT.some(([n]) => n === cur.name);
   box.innerHTML = `<div class="eyebrow">Цвет покраски</div>
     <div class="dots" role="group" aria-label="Цвет покраски">${PAINT.map(([n,h]) => `<button type="button" class="dot" data-name="${n}" data-hex="${h}" aria-pressed="${cur.name === n}" title="${n}" style="background:${h}"></button>`).join("")}
-    <label class="dot own" title="Свой цвет" aria-pressed="${custom}" style="${custom ? `background:${cur.hex}` : ""}"><input type="color" id="ownColor" value="${custom ? cur.hex : "#9A8C7A"}" aria-label="Свой цвет"></label></div>
+    <label class="dot own${custom ? " on" : ""}" title="Свой цвет" style="${custom ? `background:${cur.hex}` : ""}"><input type="color" id="ownColor" value="${custom ? cur.hex : "#9A8C7A"}" aria-label="Свой цвет"></label></div>
     <div class="cname">Цвет: <b id="cname"></b> <span class="note" id="cnote"></span></div>
     ${custom ? `<input type="text" class="ralcode" id="ral" value="${cur.code || ""}" placeholder="Код цвета (RAL, NCS), если есть" aria-label="Код своего цвета">` : ""}`;
   box.querySelectorAll("button.dot").forEach(b => b.addEventListener("click", () => {
     cur = { name: b.dataset.name, hex: b.dataset.hex, code: "" }; renderDots(); applyColor(); hit("item", X.a, "paint");
   }));
   const own = $("ownColor");
-  own.addEventListener("input", () => { cur = { name: "Свой цвет", hex: own.value, code: cur.code || "" }; own.parentElement.style.background = own.value; own.parentElement.setAttribute("aria-pressed", "true"); box.querySelectorAll("button.dot").forEach(d => d.setAttribute("aria-pressed", "false")); applyColor(); });
+  own.addEventListener("input", () => { cur = { name: "Свой цвет", hex: own.value, code: cur.code || "" }; own.parentElement.style.background = own.value; own.parentElement.classList.add("on"); box.querySelectorAll("button.dot").forEach(d => d.setAttribute("aria-pressed", "false")); applyColor(); });
   own.addEventListener("change", () => { renderDots(); applyColor(); hit("item", X.a, "paint"); });
   const ral = $("ral"); if (ral) ral.addEventListener("input", () => { cur.code = ral.value.trim(); applyColor(); });
   applyColorLabel();
@@ -476,7 +476,7 @@ const BTN = { lead: "Отправить заявку", buy: "Отправить 
 function setMode(m){
   mode = m === "buy" || m === "call" ? m : "lead";
   const buy = mode === "buy", call = mode === "call";
-  document.querySelectorAll("#oMode [data-m]").forEach(b => { const on = b.dataset.m === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+  document.querySelectorAll("#oMode [data-m]").forEach(b => { const on = b.dataset.m === mode; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
   $("oTitle").textContent = buy ? "Заказ" : call ? "Обратный звонок" : "Заявка";
   $("oNote").hidden = buy || call; $("oNoteBuy").hidden = !buy; $("oNoteCall").hidden = !call;
   $("oShip").hidden = !buy; $("lOferta").hidden = !buy;
@@ -489,6 +489,8 @@ function setMode(m){
   shipUI();
 }
 function shipUI(){ const d = document.querySelector('input[name="ship"]:checked'); const pick = d && d.value === "pickup"; $("lAddr").hidden = pick; $("lAddr").required = mode === "buy" && !pick; }
+/* 17.12.2026: «Заявка / Купить / Звонок» — переключатель, а не вкладки: роль tab без панелей — ошибка в PageSpeed и у программ чтения с экрана */
+if ($("oMode")) { $("oMode").setAttribute("role", "group"); document.querySelectorAll("#oMode [data-m]").forEach(b => { b.removeAttribute("role"); b.removeAttribute("aria-selected"); b.setAttribute("aria-pressed", b.classList.contains("on")); }); }
 document.querySelectorAll("#oMode [data-m]").forEach(b => b.addEventListener("click", () => { setMode(b.dataset.m); hit("item", X.a, "ask"); }));
 document.querySelectorAll('input[name="ship"]').forEach(r => r.addEventListener("change", shipUI));
 const WHO = {"Дизайнер": "designer", "Компания, объект": "company", "Ремонтная бригада": "company"};

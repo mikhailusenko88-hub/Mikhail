@@ -261,7 +261,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .buy .price b{font-family:var(--f-display);font-size:30px;line-height:1.1}
 .buy .price small{font-size:13px}
 .buy .stock{font-size:14px;color:var(--muted)}
-.buy .stock.ok{color:#2b7a4b;font-weight:600}
+.buy .stock.ok{color:var(--good,#2b7a4b);font-weight:600}
 .qty{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .qty .qlbl{flex-basis:100%;font-size:13px;color:var(--muted)}
 .qty .unit{font-size:15px;color:var(--muted)}
@@ -331,12 +331,12 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 .buy .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .buy .btns .btn{width:100%;padding-left:8px;padding-right:8px}
 .buy .btns .wide{grid-column:1/-1}
-.seg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--bg2,#eef0ee);margin-bottom:4px}
+.seg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--sunk,#ECEFF2);margin-bottom:4px}
 .seg button{appearance:none;border:0;background:transparent;border-radius:11px;padding:10px 4px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.2}
-.seg button small{font-weight:400;font-size:11px;text-align:center;color:var(--mute,#6b7280)}
-.seg button.on{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.seg button small{font-weight:400;font-size:11px;text-align:center;color:var(--muted,#585E66)}
+.seg button.on{background:var(--paper,#fff);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line,#D9DEE3)}
 .ship{border:0;padding:0;margin:0}
-.ship legend{font-size:13px;color:var(--mute,#6b7280);margin-bottom:6px;padding:0}
+.ship legend{font-size:13px;color:var(--muted,#585E66);margin-bottom:6px;padding:0}
 .ship .radios{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 .ship .radios .chk{font-size:15px}
 .ship input[type=text]{width:100%}
@@ -345,10 +345,10 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 
 /* разделы: плинтус по высоте, хаб «Стеновые панели», «С этим берут» */
 .heights{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:14px 0 4px}
-.heights a{display:inline-block;padding:6px 11px;border:1px solid var(--line,#d9d6cf);border-radius:999px;font-size:14px;color:var(--ink);text-decoration:none;background:#fff}
+.heights a{display:inline-block;padding:6px 11px;border:1px solid var(--line,#d9d6cf);border-radius:999px;font-size:14px;color:var(--ink);text-decoration:none;background:var(--paper,#fff)}
 .heights a:hover{border-color:var(--ink)}
 .hub{display:grid;gap:18px;margin:28px 0 8px}
-.hub section{background:#fff;border:1px solid var(--line,#e4e1da);border-radius:16px;padding:18px 20px}
+.hub section{background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:16px;padding:18px 20px}
 .hub h2{font-size:20px;margin:0 0 8px}
 .hub p,.hub li{font-size:16px;line-height:1.55;color:var(--ink)}
 .hub ul{margin:6px 0 0;padding-left:20px}
@@ -360,15 +360,15 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 
 /* статьи */
 .artlist{list-style:none;padding:0;margin:18px 0 30px;display:grid;gap:12px}
-.artlist a{display:block;padding:16px 18px;background:#fff;border:1px solid var(--line,#e4e1da);border-radius:14px;color:var(--ink);text-decoration:none}
+.artlist a{display:block;padding:16px 18px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px;color:var(--ink);text-decoration:none}
 .artlist a b{display:block;font-size:18px;margin-bottom:4px}
-.artlist a span{font-size:15px;color:var(--mute,#6b7280);line-height:1.45}
+.artlist a span{font-size:15px;color:var(--muted,#585E66);line-height:1.45}
 .artlist a:hover{border-color:var(--ink)}
 @media (min-width:800px){.artlist{grid-template-columns:1fr 1fr}}
 .article{max-width:760px;margin:6px auto 34px}
 .article h1{font-size:clamp(26px,4.2vw,38px);line-height:1.15;margin:8px 0 12px}
 .article .lead{font-size:18px;line-height:1.5;color:var(--ink)}
-.article .meta{font-size:13px;color:var(--mute,#6b7280);margin:0 0 20px}
+.article .meta{font-size:13px;color:var(--muted,#585E66);margin:0 0 20px}
 .article h2{font-size:22px;margin:30px 0 10px}
 .article p,.article li{font-size:17px;line-height:1.6}
 .article ul,.article ol{padding-left:22px}
@@ -376,7 +376,7 @@ a.card .price b,.card a.cl .price b{color:var(--ink)}
 .article a{color:var(--ink)}
 .article figure{margin:20px 0}
 .article figure img{width:100%;height:auto;border-radius:14px;display:block}
-.article figcaption{font-size:13px;color:var(--mute,#6b7280);margin-top:6px}
+.article figcaption{font-size:13px;color:var(--muted,#585E66);margin-top:6px}
 .article .scheme{background:#fff;border:1px solid var(--line,#e4e1da);border-radius:14px;padding:12px}
 .article .scheme svg{width:100%;height:auto;display:block}
 .more-art{margin-top:34px;padding:18px 20px;background:var(--paper,#fff);border:1px solid var(--line,#e4e1da);border-radius:14px}
@@ -427,3 +427,9 @@ main h2[id]{scroll-margin-top:130px}
 .article .art-buy .btn.ghost{color:var(--ink)}
 .art-buy .card .in .d{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 @media (max-width:600px){.art-buy{padding:14px}.art-buy .grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.art-buy .grid .card{scroll-snap-align:start}}
+/* 17.12.2026: тёмная тема телефона — фон #fff был вписан числом, и светлый текст пропадал на белом (кнопки «Заявка / Купить / Звонок»,
+   высоты плинтуса, хаб «Стеновые панели», список статей). Теперь везде var(--paper) и var(--muted). Схемы в статьях нарисованы тёмным по белому —
+   у них белый фон остаётся, подпись — тёмная. */
+.article .scheme figcaption{color:#585E66}
+/* «Свой цвет» — label, у него aria-pressed не положен: кольцо рисуем классом */
+.dot.own.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
