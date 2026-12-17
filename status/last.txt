@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-16 слот 3: переписка №25 hi_mummy_google https://youtube.com/shorts/V8KDZvfjF54, за 20 с
+ВЫЛОЖЕНО 2026-12-17 слот 1: переписка №26 hi_papa_bill https://youtube.com/shorts/T70VFwhGhSQ, за 25 с
 
 {
- "title": "Sharma ji ka beta Google mein hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Sharma ji ka beta Google mein hai 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy: Beta, Sharma ji ka beta engineer ban gaya\nMain: Mummy, main bhi engineer hoon\nMummy: Wo Google mein hai\nMain: Main bhi Google pe hi hoon\nMain: Roz job search karta hoon 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Papa ka restaurant bill 😳 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nPapa: Beta, restaurant ka bill 4000 aaya\nMain: Itna? Kya khaya?\nPapa: 2 thali aur 2 chai\nMain: Thali 1500 ki?\nPapa: Nahi. GST, service charge aur \"candle light\" 😠\nMain: Candle light?\nPapa: Bijli gayi thi. Candle jalayi aur bill mein jod di 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:32:11 режим publish, событие workflow_dispatch
-21:32:11 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:32:13   переписка hi_mummy_google: 5 сообщений, ролик 14.2 с
-21:32:28 переписка №25 hi_mummy_google отрендерена за 18 с (1.9 МБ)
-21:32:30 YouTube: https://youtube.com/shorts/V8KDZvfjF54
-21:32:31 в плейлисте
-21:32:31 статус: public uploaded
+12:00:38 режим publish, событие workflow_dispatch
+12:00:38 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:43   переписка hi_papa_bill: 7 сообщений, ролик 18.8 с
+12:01:00 переписка №26 hi_papa_bill отрендерена за 22 с (4.7 МБ)
+12:01:02 YouTube: https://youtube.com/shorts/T70VFwhGhSQ
+12:01:03 в плейлисте
+12:01:03 статус: public uploaded

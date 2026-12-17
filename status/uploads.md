@@ -23,3 +23,4 @@
 | 2026-12-16 | 1 | №23 | hi_biwi_diet | https://youtube.com/shorts/Xdab3ZvKubk | public |
 | 2026-12-16 | 2 | №24 | hi_saas_bluetick | https://youtube.com/shorts/t1XT_v0A904 | public |
 | 2026-12-16 | 3 | №25 | hi_mummy_google | https://youtube.com/shorts/V8KDZvfjF54 | public |
+| 2026-12-17 | 1 | №26 | hi_papa_bill | https://youtube.com/shorts/T70VFwhGhSQ | public |
