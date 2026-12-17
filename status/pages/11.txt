@@ -1,0 +1,87 @@
+URL: https://yandex.ru/support/rythm/ru/business/support
+КОД: 200
+ЗАГОЛОВКИ:
+X-Yandex-Req-Id: 1797487082066952-6336106367995274982-ftdebdfgjuu5qtab-BAL
+link: <https://yandex.ru/support/rythm/ru/business/support.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+set-cookie: _yasc=Rxk7q+E5/GFc78sGLK7FBiTpoq7LYMpCaeIW6BP4IRgeisF2V959ZmczvM/B2F28P9M=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:58:02 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:58:02 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:58:02 GMT
+set-cookie: _yasc=GFdZeOXSyMnjYeF1bhwoaTmFZ5/EKeiDihTmOwAIKp6r5LwDEnzOU7EhdVX7NTm6XMJ9; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:58:02 GMT; SameSite=None; Secure
+set-cookie: pi=ym0nI53Krqaed5nnncFpwHIfhchd63kagrd0IwV7GEjlDrEAA/HlLmy9gPtXf707lNscsKL2uLD6G3OiFUOFbG+FbPY=; Expires=Sat, 16-Dec-2028 05:58:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=HMTtlTFNa8mGQSL0rnIC/8/4utPnyjI50vqbJ8svExvOCPUDTwRAslw4xCXWx+wLCTrNWzkEYx2FCxUbehYaw3JkJaQ=; Expires=Sat, 16-Dec-2028 05:58:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=6952749821797487082; Expires=Sat, 16-Dec-2028 05:58:02 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=4055631271797487082; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:58:02 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YOrzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:58:02 GMT
+Content-Length: 130651
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+X-Frame-Options: DENY
+Connection: Close
+surrogate-control: no-store
+x-content-type-options: nosniff
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Vary: Accept-Encoding
+Content-Type: text/html;charset=utf-8
+x-xss-protection: 1; mode=block
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+date: Thu, 17 Dec 2026 05:58:02 GMT
+x-trace-id: 509425277978c4da837e89250f9a4bd7
+
+Служба поддержки | Яндекс Ритм 
+ О Яндекс Ритме 
+ Установка 
+ Правила и модерация 
+ Пользователю 
+ Автору β 
+ Бизнесу, продающему товары 
+ Бизнесу, оказывающему услуги 
+ Сообщить о нарушении 
+ Служба поддержки 
+ Служба поддержки 
+ Служба поддержки 
+ Если у вас есть вопросы о Яндекс Ритме, напишите нам.
+ Для бизнеса и авторов
+ Для пользователей
+ Написать в чат 
+ Заполнить форму 
+ Telegram-бот 
+ ⚠ При выборе Telegram учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные и переписку на своей стороне, и не несет за это ответственность.
+ Написать в чат 
+ Заполнить форму 
+ Telegram-бот 
+ ⚠ При выборе Telegram учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные и переписку на своей стороне, и не несет за это ответственность.
+ Была ли статья полезна?
+ Да Нет 
+ Предыдущая
+ Сообщить о нарушении
+ Agent guide (current publication)
+
+ССЫЛКИ:
+https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
+https://t.me/yandex_rythm_bot
+https://telemost.yandex.ru/user/c9945c01-4780-97a7-60a8-f2e495565631
+https://yandex.ru/feed.atom
+https://yandex.ru/feed.rss
+https://yandex.ru/rythm/
+https://yandex.ru/support/rythm/
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
+https://yandex.ru/support/rythm/ru/business/support
+https://yandex.ru/support/rythm/ru/business/support.md
+https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/init.fa53ed4a.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
+ru/
+ru/business/moderation
+ru/business/support
+ru/install
+ru/violation-report

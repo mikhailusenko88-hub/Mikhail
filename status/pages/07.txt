@@ -1,0 +1,115 @@
+URL: https://yandex.ru/support/rythm/ru/user/feed
+КОД: 200
+ЗАГОЛОВКИ:
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+set-cookie: _yasc=tq6PsqquO4tO0MVd4kyVvDsoiAVVGv2xoRg6gXbdJQ+F3ffGH+m5KA7rmKfC2QBYLeS9; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:52 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:52 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:52 GMT
+set-cookie: _yasc=MeaRe6uFJ3IZmyI4Ge4+yiMgPTlzE0H7IfvtJDVy7poDt7nronLxkNS2J5HCFJKuLJel; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:52 GMT; SameSite=None; Secure
+set-cookie: pi=19q6UNvb371q6juQ6E4I1GVHciF0mM2+ufxtCPW7W+/eqL8Y9gp8Vx0zd6J9TL1188Tz3z9RfSYHbr/zU91x8ciJRJU=; Expires=Sat, 16-Dec-2028 05:57:52 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=gNr90iRK5I4eQwelUYVgA884fQFYz05mwVfzAytbeo2IcEUK5Ik2QYDuHpJCukNKt91jaT9N3p/NIUAf8YojQIms/E4=; Expires=Sat, 16-Dec-2028 05:57:52 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=1095192551797487072; Expires=Sat, 16-Dec-2028 05:57:52 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=5806320151797487072; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:52 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YODzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:52 GMT
+date: Thu, 17 Dec 2026 05:57:53 GMT
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Vary: Accept-Encoding
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+Content-Type: text/html;charset=utf-8
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+x-xss-protection: 1; mode=block
+X-Yandex-Req-Id: 1797487072441752-13326916524309519255-qcu2qjk7anrwoqfi-BAL
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+link: <https://yandex.ru/support/rythm/ru/user/feed.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Content-Length: 150192
+x-trace-id: 18e6db7d4d4be114555b49c57e1f8e2d
+x-content-type-options: nosniff
+X-Frame-Options: DENY
+Connection: Close
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+surrogate-control: no-store
+
+Лента | Яндекс Ритм 
+ О Яндекс Ритме 
+ Установка 
+ Правила и модерация 
+ Пользователю Профиль 
+ Лента 
+ Товары и каталог 
+ Поиск 
+ Профиль бренда 
+ Избранное и коллекции 
+ Жалобы на качество приобретенного товара 
+ Автору β 
+ Бизнесу, продающему товары 
+ Бизнесу, оказывающему услуги 
+ Сообщить о нарушении 
+ Служба поддержки 
+ Лента 
+ Пользователю 
+ Лента 
+ Лента 
+ Лента Яндекс Ритма подстраивается под интересы пользователя. Алгоритм учитывает поставленные лайки, просмотры, переходы и добавления в избранное, чтобы сделать рекомендации более точными.
+ В сервисе вы найдете интересные предложения в разных категориях, например: уютные интерьеры кухни, образы для вечеринки, места, где провести вечер пятницы. Сохраняйте новые идеи в коллекции и реализуйте их в удобное вам время. По всем категориям Яндекс Ритм будет показывать контент тех брендов, чьи товары можно приобрести на территории России.
+Чтобы открыть ленту, нажмите .
+ Действия с публикациями
+ Действие 
+ Как выполнить 
+ Поставить лайк
+ На публикации нажмите .
+ Поставить дизлайк
+ На публикации нажмите .
+ Добавить публикацию в избранное 
+ На публикации нажмите .
+ Поделиться публикацией
+ На публикации нажмите и выберите социальную сеть или мессенджер.
+ Скопировать ссылку на публикацию
+ На публикации нажмите и выберите Скопировать .
+ Перейти на страницу товара 
+ На публикации нажмите Товары и в открывшемся списке выберите нужный.
+ Подписаться на профиль
+ На публикации нажмите .
+ Отписаться от профиля
+ На публикации нажмите .
+ Пожаловаться на публикацию
+ На публикации нажмите ее описание и выберите → Пожаловаться . Укажите, что именно вам не понравилось в материале, и нажмите Отправить .
+ Была ли статья полезна?
+ Да Нет 
+ Предыдущая
+ Профиль
+ Следующая
+ Товары и каталог
+ Agent guide (current publication)
+
+ССЫЛКИ:
+https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
+https://yandex.ru/feed.atom
+https://yandex.ru/feed.rss
+https://yandex.ru/rythm/
+https://yandex.ru/support/rythm/
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
+https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
+https://yandex.ru/support/rythm/ru/user/feed
+https://yandex.ru/support/rythm/ru/user/feed.md
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/init.fa53ed4a.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
+ru/
+ru/business/moderation
+ru/business/support
+ru/install
+ru/user/brand-profile
+ru/user/complaints
+ru/user/favourites
+ru/user/feed
+ru/user/goods
+ru/user/profile
+ru/user/search
+ru/violation-report

@@ -1,0 +1,45 @@
+URL: https://rythm.yandex.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Transfer-Encoding: chunked
+Connection: Close
+Content-Type: text/html; charset=utf-8
+Content-Security-Policy: script-src 'self' 'nonce-QdTecVRoDmd7g9/vlyAmYg==' https://runtime.strm.yandex.ru https://static.strm.yandex.net yandex.ru rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net rythm-web-release-static.s3-staff.mds.yandex.net yastatic.net s3.yandex.net s3.mds.yandex.net rythm-web-release-static.s3.yandex.net rythm-web-release-static.s3.mds.yandex.net mc.yandex.ru mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.az mc.yandex.co.il mc.yandex.com.am mc.yandex.com.ge mc.yandex.ee mc.yandex.fr mc.yandex.kg mc.yandex.lt mc.yandex.lv mc.yandex.md mc.yandex.tj mc.yandex.tm mc.yandex.uz blob: an.yandex.ru storage.mds.yandex.net strm.yandex.ru frontend.vh.yandex.ru pass.yandex.ru social.yandex.ru 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://static.strm.yandex.net rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net rythm-web-release-static.s3-staff.mds.yandex.net yastatic.net s3.yandex.net s3.mds.yandex.net rythm-web-release-static.s3.yandex.net rythm-web-release-static.s3.mds.yandex.net; font-src 'self' rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net rythm-web-release-static.s3-staff.mds.yandex.net yastatic.net s3.yandex.net s3.mds.yandex.net rythm-web-release-static.s3.yandex.net rythm-web-release-static.s3.mds.yandex.net data:; img-src 'self' https://rythm.yandex.ru/favicon.ico cpa.s3.yandex.net rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net yandex.ru rythm-web-release-static.s3-staff.mds.yandex.net yastatic.net s3.yandex.net s3.mds.yandex.net rythm-web-release-static.s3.yandex.net rythm-web-release-static.s3.mds.yandex.net avatars.mds.yandex.net mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.ru mc.yandex.az mc.yandex.co.il mc.yandex.com.am mc.yandex.com.ge mc.yandex.ee mc.yandex.fr mc.yandex.kg mc.yandex.lt mc.yandex.lv mc.yandex.md mc.yandex.tj mc.yandex.tm mc.yandex.uz mc.admetrica.ru barcode.yandex.net strm.yandex.net strm.yandex.ru an.yandex.ru awaps.yandex.net blob: data: avatars-fast.yandex.net favicon.yandex.net banners.adfox.ru content.adfox.ru ads6.adfox.ru yastat.net *.tns-counter.ru *.verify.yandex.ru verify.yandex.ru ads.adfox.ru bs.serving-sys.com bs.serving-sys.ru ad.adriver.ru wcm.solution.weborama.fr wcm-ru.frontend.weborama.fr wcm.weborama-tech.ru td.weborama-tech.ru ad.doubleclick.net track.rutarget.ru ssl.hurra.com amc.yandex.ru gdeby.hit.gemius.pl tps.doubleverify.com pixel.adsafeprotected.com impression.appsflyer.com pixel.adlooxtracking.com pixel.adlooxtracking.ru px538.telecid.ru impressions.onelink.me view.adjust.com impression.appmetrica.yandex.com butterfly-proxy.yandex.ru butterfly-proxy.yandex-team.ru passport.yandex.ru; media-src 'self' rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net rythm-web-release-static.s3-staff.mds.yandex.net yastatic.net s3.yandex.net s3.mds.yandex.net rythm-web-release-static.s3.yandex.net rythm-web-release-static.s3.mds.yandex.net strm.yandex.ru *.strm.yandex.net strm-ott.akamaized.net data: blob: *.yandex.net *.strm.yandex.ru yastat.net; frame-src 'self' forms.yandex-team.ru yandex.ru rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net blob: mc.yandex.ru mc.yandex.com mc.yandex.md yastatic.net forms.yandex.ru; worker-src 'self' blob:; connect-src rythm-static.s3.yandex.net rythm-static-dev.s3.mds.yandex.net rythm-web-release-static.s3-staff.mds.yandex.net yandexmetrica.com:* wss://mc.yandex.ru wss://mc.yandex.com mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.ru mc.yandex.az mc.yandex.co.il mc.yandex.com.am mc.yandex.com.ge mc.yandex.ee mc.yandex.fr mc.yandex.kg mc.yandex.lt mc.yandex.lv mc.yandex.md mc.yandex.tj mc.yandex.tm mc.yandex.uz mc.admetrica.ru 127.0.0.1:29009 127.0.0.1:30102 yandexmetrika.com:29010 yandexmetrika.com:30103 csp.yandex.net *.strm.yandex.net strm-ott.akamaized.net 'self' blob: an.yandex.ru strm.yandex.ru *.strm.yandex.ru verify.yandex.ru *.verify.yandex.ru yandex.st yastatic.net matchid.adfox.yandex.ru adfox.yandex.ru ads.adfox.ru ads6.adfox.ru jstracer.yandex.ru yastat.net yandex.ru tps.doubleverify.com pixel.adsafeprotected.com amc.yandex.ru widevine-proxy.ott.yandex.ru fairplay-proxy.ott.yandex.ru playready-proxy.ott.yandex.ru drm.yandex-team.ru https://yandex.ru https://yandex.com ya.ru ecoo.n.yandex-team.ru passport.yandex.ru sso.passport.yandex.ru; child-src blob: mc.yandex.ru forms.yandex.ru forms.yandex-team.ru; frame-ancestors webvisor.com *.webvisor.com http://webvisor.com http://*.webvisor.com; report-uri https://csp.yandex.net/csp?from=rythm&project=rythm;
+Set-Cookie: _yasc=6xBB9liF9H5wuTelAj3w/WBR5WgUrJ9avRMMQSfBu4UvNpKttkYfZEXNB4gJ5e73X3P2; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:58:00 GMT; SameSite=None; Secure
+Set-Cookie: pi=fv1xGSB7+wecmA+EsH0mcHtk5u4581Q9GisvmfDvP+mKQ9n21xO9oK6ZmUgxRWUsUxreetJK9mT0QW31ykKmCd7ZsX8=; Expires=Sat, 16-Dec-2028 05:58:00 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=e/ZzF7McNqTSvu+eKf2K8SUDJ3dzKy/dBUOkocq9waGBdANBGIIO6Fqv+4Zof8kA5r/9fhqkKkFT/KHTZrgRvWCOaNU=; Expires=Sat, 16-Dec-2028 05:58:00 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=4817812771797487080; Expires=Sat, 16-Dec-2028 05:58:00 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=3508023601797487080; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:58:00 GMT; Secure; HttpOnly; Partitioned
+
+Ищите новые идеи от любимых брендов по картинкам — Яндекс Ритм Интересное
+ Гардероб Интерьер и ремонт Косметика Кулинария Авто и мототехника Рукоделие Кино и сериалы Уход за собой Домашние животные Покупки и электроника Туризм Видео, ТВ и шоу 
+ О сервисе Приложение Яндекс Ритм
+ Журнал «Про Покупки» Для бизнесов Для пользователей Пользовательское соглашение Политика конфиденциальности Правила рекомендательных технологий Скачайте приложение для смартфонов
+
+ССЫЛКИ:
+//rythm-static.s3.yandex.net/web-prod-release/releases/v1/4af30ab061a92e7b8b5433d8b5b0601cf59f320d/efbab292f785ab43abfc811e460eb209064080c52d0884aad886004cac1fdbbc/manifest.json
+//rythm-static.s3.yandex.net/web-prod-release/releases/v1/4af30ab061a92e7b8b5433d8b5b0601cf59f320d/efbab292f785ab43abfc811e460eb209064080c52d0884aad886004cac1fdbbc/static/css/main.5220206c.css
+//rythm-static.s3.yandex.net/web-prod-release/releases/v1/4af30ab061a92e7b8b5433d8b5b0601cf59f320d/efbab292f785ab43abfc811e460eb209064080c52d0884aad886004cac1fdbbc/styles/index.css
+//rythm-static.s3.yandex.net/web-prod-release/releases/v1/4af30ab061a92e7b8b5433d8b5b0601cf59f320d/efbab292f785ab43abfc811e460eb209064080c52d0884aad886004cac1fdbbc/styles/variables.css
+/category/auto-service
+/category/cooking
+/category/cosmetics
+/category/handicraft
+/category/home-renovation
+/category/movies
+/category/personal-care
+/category/pets
+/category/shopping
+/category/tourism
+/category/video-tv
+/category/wardrobe
+https://propokupki.yandex.ru/
+https://rythm.yandex.ru/
+https://rythm.yandex.ru/favicon.ico
+https://rythm.yandex.ru/forbusiness
+https://rythm.yandex.ru/welcome
+https://yandex.ru/legal/confidential/ru/
+https://yandex.ru/legal/recommendations
+https://yandex.ru/legal/ritm_termsofuse
+https://yandex.ru/support2/rythm/ru/
+https://yastatic.net/s3/frontend/butterfly/latest/butterfly.css

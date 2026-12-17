@@ -1,137 +1,152 @@
-URL: https://nashdekor.ru/
+URL: https://yandex.ru/support/rythm/ru/business/one-click
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Thu, 17 Dec 2026 05:50:35 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 182868
-Last-Modified: Wed, 16 Dec 2026 09:57:02 GMT
-Connection: close
+X-Yandex-Req-Id: 1797487066939709-4998053955017894551-xgo7lerbupespzat-BAL
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
 Vary: Accept-Encoding
-ETag: "6b22606e-2ca54"
-Expires: Thu, 01 Jan 1970 00:00:01 GMT
-Cache-Control: no-cache
-Strict-Transport-Security: max-age=15552000
-X-Content-Type-Options: nosniff
-Content-Security-Policy: frame-ancestors 'self' https://max.ru https://*.max.ru https://*.oneme.ru
-Referrer-Policy: strict-origin-when-cross-origin
-Accept-Ranges: bytes
+x-content-type-options: nosniff
+Content-Type: text/html;charset=utf-8
+set-cookie: _yasc=f0QFJ8T25YmnHwwblVKNXtsYeik6pgRmvBl21SW71I3zao7r1/J9sk/AItZbQVgooYs=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:47 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:46 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:46 GMT
+set-cookie: _yasc=oYO4bPFqDzMihIvaQnb+je90JVIavrdYy7Yp30ZjgN1dFnAHHo8a2BcJd5gcKIP3Z5E=; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:46 GMT; SameSite=None; Secure
+set-cookie: pi=GBYbO7LHTh6I9t3xPWSTlMk6ttOx2NK2VkJguFtoDafwAev4QCGCHNVseDPjhOJr7FwxRCoKQli1+10RfrxZbJuifOI=; Expires=Sat, 16-Dec-2028 05:57:46 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=GoYm5jR6zqKW/Z8tEFMqg7MqzG0caFlDlkJfiIUhDoRCe2YBJ4gw79o1wiXqyeNCJRC+6cxewusVhFDIBJCrNTGP2ts=; Expires=Sat, 16-Dec-2028 05:57:46 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=4178945511797487066; Expires=Sat, 16-Dec-2028 05:57:46 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=1074730671797487066; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:46 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YNrzjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:46 GMT
+link: <https://yandex.ru/support/rythm/ru/business/one-click.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+surrogate-control: no-store
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+Content-Length: 144915
+Connection: Close
+x-xss-protection: 1; mode=block
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+X-Frame-Options: DENY
+date: Thu, 17 Dec 2026 05:57:47 GMT
+x-trace-id: c41ef9bcab700f3bc7a51e498ce89644
 
-Стеновые панели, плинтусы и молдинги под покраску — купить в СПб | Наш декор 
- Стеновые панели Плинтусы Расчёт стены Статьи Доставка 
- Корзина 0 
- Получить расчёт Расчёт 
- Санкт-Петербург и Ленинградская область
- Стеновые панели, плинтусы и молдинги под покраску 
- Стеновые панели для внутренней отделки — реечные под покраску и под дерево, напольные и потолочные плинтусы, молдинги и уголки из дюрополимера: ударопрочные, влагостойкие, под покраску. Панели 3 м — без стыков до потолка. Показываем панели в интерьере, считаем количество по размерам стены, привозим по Санкт-Петербургу и Ленобласти, в другие города отправляем транспортной компанией. 
- Рассчитать стену Смотреть каталог 
- Реечные панели 3 м, под покраску 
- Под покраску любой цвет — вместе со стеной 
- 108 артикулов в каталоге 
- 3 м длина панели — стена без стыков 
- Поштучно и коробками 
- Каталог
- Стеновые панели (реечные под покраску, под дерево и бетон), плинтусы напольные и потолочные, молдинги, уголки. Цены предварительные, за штуку (у панелей — и за м²). Точную стоимость и наличие подтвердим в ответ на заявку. 
- Разделы: Стеновые панели Реечные панели под покраску Под дерево и бетон Плинтус напольный Плинтус с подсветкой Потолочный плинтус Молдинги для стен Уголки ТВ-зона с рейками Статьи 
- Показать ещё 
- Реечные панели в интерьере и расчёт на стену
- Нажмите на панель — она встанет на стену в кадре; кадр листается в сторону. Ниже калькулятор: укажите размеры стены — посчитаются штуки, коробки и сумма. Можно добавить плинтус и потолочный плинтус. Расчёт уйдёт вместе с заявкой.
- 3D-визуализация 
- Два пальца или двойное касание — приблизить Поверните телефон — кадр станет крупнее Колесо мыши или двойной щелчок — приблизить · Esc — свернуть 
- ‹ › 
- Панель 
- Цвет 
- Ширина стены, см 
- Высота стены, см 
- Окна и двери на этой стене, м² (если есть) 
- Запас 10% на подрезку 
- Добавить плинтус по ширине стены 
- Плинтус 
- Добавить потолочный плинтус (карниз) 
- Потолочный плинтус 
- Итого по стене
- —
- Отправить расчёт 
- Или получите этот расчёт в мессенджер — он сохранится в переписке с ботом, и менеджеру его можно отправить прямо оттуда:
- В MAX В Telegram 
- Покраска и монтаж не входят. Клей и шпаклёвку для швов подберём под панель.
- Наши панели в интерьере
- Живые фото из квартиры: реечные панели под покраску на стенах, выступах и в нишах, окрашены в цвет стен.
- Дизайнерам и бригадам
- Подберём профили под проект и привезём на объект к нужному этапу ремонта. 
- Работаем с дизайнерами 
- Ведём объекты дизайнеров и бригад: держим нужные профили и привозим к сроку. 
- Расчёт по проекту 
- Пришлите развёртку стены — вернём спецификацию по артикулам и смету. 
- Документы для объекта 
- Счёт, накладная и закрывающие документы для компаний и ИП, по ЭДО или на бумаге. 
- 3D-модели всех профилей — бесплатно
- 105 моделей в натуральную величину: белые панели под покраску, панели с декором под дерево и бетон, плинтусы, потолочные плинтусы, молдинги и уголки. Точные сечения, длина как у товара, материалы и текстуры декоров.
- Форматы: FBX и OBJ — 3ds Max, Corona, V-Ray; DAE — SketchUp; GLB — Blender; сечения в DXF — AutoCAD. Оставьте e-mail и телефон — пришлём архив на почту.
- Имя 
- Телефон 
- E-mail — пришлём архив сюда 
- В какой программе работаете 3ds Max SketchUp ArchiCAD Revit Blender Другая 
- Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных 
- Прислать 3D-модели 
- Заявка
- Ответим с ценой и наличием в рабочее время. Быстрее всего — написать в чат (кнопка «Чат» внизу справа) или заказать обратный звонок — перезвоним сами.
- Имя 
- Телефон или мессенджер 
- E-mail — пришлём расчёт письмом (необязательно) 
- Кто вы Делаю ремонт у себя Дизайнер Ремонтная бригада Компания, объект 
- Комментарий 
- Приложить расчёт стены 
- Я даю согласие на обработку персональных данных и ознакомлен с Политикой обработки персональных данных 
- Отправить заявку 
- Доставка по СПб и Ленобласти, оплата и возврат
- Стоимость доставки называем до оплаты. Цены без НДС: продавец на упрощённой системе. 
- Доставка
- Самовывоз со склада — бесплатно. По Петербургу — 1–2 дня, по Ленобласти — 1–3 дня после оплаты, по тарифу перевозчика. Отправляем в Москву и любой регион транспортной компанией, доставку получатель оплачивает перевозчику по его тарифу — сроки, упаковка, как получить . Панели 3 м едут в машине с кузовом от 3 м.
- Оплата
- Частным покупателям — картой или через СБП по ссылке после подтверждения заказа, электронный чек на e-mail. Компаниям и ИП — по счёту, закрывающие документы по ЭДО или на бумаге. Об оплате и возврате 
- Возврат
- Неподошедший товар — в течение 7 дней после получения, если он не распилен, не окрашен и не монтировался. Деньги возвращаем в течение 10 дней. Брак меняем или возвращаем деньги. 
- Наш декор · Санкт-Петербург · Мы на Авито · Канал в MAX · Канал в Telegram · ВКонтакте 
- · info@nashdekor.ru 
- Стеновые панели Реечные панели Под дерево и бетон Плинтусы Плинтус с подсветкой Потолочный плинтус Молдинги Уголки Статьи Доставка в Москву и по России 
- Оплата и возврат Оферта Политика конфиденциальности Согласие на обработку данных
+Кнопка «Купить в 1 клик» | Яндекс Ритм 
+ О Яндекс Ритме 
+ Установка 
+ Правила и модерация 
+ Пользователю 
+ Автору β 
+ Бизнесу, продающему товары Профиль бренда 
+ Посты 
+ Продвижение постов 
+ Продвижение через авторов 
+ Кнопка «Купить в 1 клик» 
+ Статистика 
+ Бизнесу, оказывающему услуги 
+ Сообщить о нарушении 
+ Служба поддержки 
+ Кнопка «Купить в 1 клик» 
+ В этой статье :
+ Как выглядит 
+ Как кнопка работает для пользователя 
+ Какие магазины могут подключить кнопку 
+ Как подключить 
+ Как отключить 
+ Бизнесу, продающему товары 
+ Кнопка «Купить в 1 клик» 
+ Кнопка «Купить в 1 клик» 
+ Как выглядит 
+ Как кнопка работает для пользователя 
+ Какие магазины могут подключить кнопку 
+ Как подключить 
+ Как отключить 
+ Важно
+ Кнопка Купить в 1 клик тестируется, поэтому название кнопки в поисковой выдаче, в Ритме или элементах интерфейса в личном кабинете Яндекс Товаров может меняться.
+ Во время тестирования кнопка может отображаться не для всех пользователей и товаров.
+ Купить в 1 клик — это кнопка, которая появляется рядом с товаром и позволяет пользователю Яндекса сразу начать оформление заказа. Подробнее о кнопке и местах ее показа см. в разделе справки Яндекс Товаров.
+ Если пользователь авторизован через Яндекс ID, его данные для оформления заказа подставляются автоматически. Это сокращает и упрощает путь от выбора товара до покупки и помогает снизить количество отказов.
+ Как выглядит
+ Пример отображения в Ритме (дизайн может меняться):
+ В посте показываются:
+ условия продажи;
+ цена из интернет-магазина или сервиса, на который ведет кнопка.
+ Так пользователь в посте Ритма получит достоверную информацию о покупке и сможет сразу купить товар.
+ Также кнопка Купить в 1 клик показывается в других сервисах Яндекса. Подробнее об этом см. в разделе справки Яндекс Товаров.
+ Как кнопка работает для пользователя
+ Покупка по кнопке Купить в 1 клик осуществляется по сценарию:
+ Пользователь, который авторизован на Яндекс ID, просматривает ленту постов Ритма на ya.ru . Когда пользователь открывает пост, он может нажать на кнопку рядом с товаром, который его заинтересовал.
+ Пользователь переходит на страницу, где можно оформить заказ:
+ Если магазин подключен через Яндекс KIT, пользователь попадает на страницу оформления заказа Яндекс KIT.
+ Если магазин подключен через Яндекс Маркет, пользователь попадает в корзину Яндекс Маркета, где уже лежит товар, и продолжает оформление заказа.
+ В обоих случаях большинство полей (имя, электронная почта, адрес, платежные данные) уже могут быть заполнены автоматически на основании информации из Яндекс ID.
+ Какие магазины могут подключить кнопку
+ Кнопка может отображаться в Ритме для товаров, которые переданы через фиды в личном кабинете Яндекс Товаров.
+ Для подключения кнопки нужен значок магазина .
+ Кнопка автоматически подключена у магазинов, которые:
+ работают на Яндекс KIT ;
+ зарегистрированы на Яндекс Маркете .
+ Другие магазины могут подключить кнопку одним из способов:
+ с помощью готового модуля (для магазинов на 1С-Битрикс );
+ через API-интеграцию по стандарту YCP (Yandex Commerce Protocol);
+ напрямую через службу поддержки (способ доступен при соблюдении требований ).
+ Как подключить
+ О подключении кнопки Купить в 1 клик см. в разделе справки Яндекс Товаров.
+ Как отключить
+ На всех площадках
+ Только в Ритме
+ В Яндекс Товарах перейдите в раздел Магазин → Купить .
+ Рядом с действующим подключением нажмите .
+ Нажмите Отключить и подтвердите действие.
+ Кнопка перестанет отображаться в течение суток.
+ Если вы хотите отключить кнопку Купить в 1 клик в постах вашего бизнеса на Яндекс Ритме, заполните форму :
+ Выберите тему обращения Другое ;
+ Напишите, что вы хотите отключить кнопку Купить в 1 клик .
+ Укажите адрес электронной почты, на которую вам удобно получить ответ.
+ Нажмите Отправить .
+ Обработка заявки занимает до 5 рабочих дней.
+ Была ли статья полезна?
+ Да Нет 
+ Предыдущая
+ Продвижение через авторов
+ Следующая
+ Статистика
+ Agent guide (current publication)
 
 ССЫЛКИ:
-${SITE_BOT(SHOP.max)}
-${SITE_BOT(SHOP.telegram)}
-${href}
-${v}
-/apple-touch-icon.png
-/favicon.ico
-/icon.svg
-assets/brand.css?v=20261111e
-assets/fonts/inter-400.woff
-catalog/karnizy/
-catalog/moldingi/
-catalog/paneli-pod-derevo/
-catalog/plintus-s-podsvetkoy/
-catalog/plintusy/
-catalog/reechnye-paneli/
-catalog/stenovye-paneli/
-catalog/tv-zona/
-catalog/ugolki/
-consent.html
-dostavka/
-https://max.ru/id470331302505_biz
-https://nashdekor.ru/
-https://t.me/nashdekorspb
-https://vk.ru/nashdekorspb
-https://www.avito.ru/brands/41c3cda03dbcc4779122153b28a75b36
-img/live/2x/1.jpg
-img/live/2x/2.jpg
-img/live/2x/3.jpg
-img/live/2x/4.jpg
-img/live/2x/5.jpg
-img/live/2x/6.jpg
-korzina/
-mailto:info@nashdekor.ru
-oferta.html
-oplata/
-privacy.html
-stati/
+https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
+https://kit.yandex.ru/
+https://merchants.yandex.ru/welcome
+https://partner.market.yandex.ru/welcome/partners
+https://www.1c-bitrix.ru/
+https://ya.ru/
+https://yandex.ru/feed.atom
+https://yandex.ru/feed.rss
+https://yandex.ru/rythm/
+https://yandex.ru/support/merchants/ru/buy-button
+https://yandex.ru/support/merchants/ru/connect/form-feed
+https://yandex.ru/support/merchants/ru/market-icon
+https://yandex.ru/support/rythm/
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
+https://yandex.ru/support/rythm/ru/business/one-click
+https://yandex.ru/support/rythm/ru/business/one-click.md
+https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/init.fa53ed4a.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
+ru/
+ru/business/author-promotion
+ru/business/moderation
+ru/business/one-click
+ru/business/posts
+ru/business/profile
+ru/business/promotion
+ru/business/statistics
+ru/business/support
+ru/install
+ru/violation-report

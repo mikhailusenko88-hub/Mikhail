@@ -1,55 +1,105 @@
-URL: https://reviews.yandex.ru/shop/nashdekor.ru
-КОД: 404
+URL: https://yandex.ru/support/rythm/ru/user/goods
+КОД: 200
 ЗАГОЛОВКИ:
 Connection: Close
-X-Req-Id: 1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL
-Content-Type: text/html; charset=utf-8
-Content-Type: text/html; charset=utf-8
-Transfer-Encoding: chunked
-Set-Cookie: _yasc=hRdqptYt0sBxuGo7a/kR5U2gInraYtp2QG3+prPBstgNHl0LkEWFCtmE4fXr5jm/1Tw=; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:50:38 GMT; SameSite=None; Secure
-Set-Cookie: pi=3be90HilMVybLNmYrbWiWXXlW2hSmUhAjT+Txl4JStBzgHF54KVXhlPznZZeaQbRbyaA1UVFR7Bf3CV+tzgaZGOhm2Y=; Expires=Sat, 16-Dec-2028 05:50:38 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=P/jYOlhapQbJ8YQiMyEaYD41olc1xv/Pq9K69+KzgvJjGRmEwxUzTieBwLb8ZqppzPhR7pz3vhQ6noLsdN0ViyX2sNE=; Expires=Sat, 16-Dec-2028 05:50:38 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=4744903231797486638; Expires=Sat, 16-Dec-2028 05:50:38 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=8989006591797486638; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:50:38 GMT; Secure; HttpOnly; Partitioned
-X-Yandex-Req-Id: 1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+X-Frame-Options: DENY
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Content-Type: text/html;charset=utf-8
+surrogate-control: no-store
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Vary: Accept-Encoding
+link: <https://yandex.ru/support/rythm/ru/user/goods.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Content-Length: 126569
+x-xss-protection: 1; mode=block
+X-Yandex-Req-Id: 1797487070717634-8910632963122371948-flizj3vlub7ki6qt-BAL
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+date: Thu, 17 Dec 2026 05:57:51 GMT
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+x-content-type-options: nosniff
+x-trace-id: 96088e221f15a7133182e1f4e8200ad7
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+set-cookie: _yasc=FwYtQSaJJwfK68EUhp33U7yAfriKNrTcioZQ0L8qOlUkYp3ExWa4EUa6QlC1ionxcE5v; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:57:50 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:50 GMT
+set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:57:50 GMT
+set-cookie: _yasc=19596z8yoLc/gQiuar2PY+zHnPS/wc1w8xXdIFGGoqzdvb3C8eMO1cKBKRyKbO+ZsmAo; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:57:50 GMT; SameSite=None; Secure
+set-cookie: pi=BrFgLLq5VkQYWNOa+bhj79yKOnTbP3EjpU7DwiEiJoTlbMamScqiusMe1LzMdQUPcWQkXlOCMTLK0bMN22UpeVrfGXw=; Expires=Sat, 16-Dec-2028 05:57:50 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=luqAROopuvZugslxkz4HUkOmVWvtK48DW+AZcBhtlbks0Y3pkuWy8BubVoolKBMnGttrgCkZj9O8UMy0GEKe+Ks1Y2Q=; Expires=Sat, 16-Dec-2028 05:57:50 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=4223719481797487070; Expires=Sat, 16-Dec-2028 05:57:50 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=1718555661797487070; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:57:50 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YN7zjdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:57:50 GMT
 
-Найти 
- Войти 
- Поиск Алиса AI Отзывы Отзывы Картинки Видео Карты Товары Финансы Квартиры Переводчик 
- Все 
- Такой страницы нет
- Проверьте адрес страницы или воспользуйтесь поиском 
- Ричмонд 
- Сообщить об ошибке 
- Настройки 
- ya.ru 
- О компании Коммерческие предложения Вакансии Лицензия на использование Политика конфиденциальности Правила рекомендаций 
- Яндекс Яндекс Яндекс {"cmu60":{"state":{"headerProps":{"form":{"action":"/ugcpub/object/shop/nashdekor.ru","searchLabel":"Найти","clearLabel":"Очистить","logo":{"href":"//ya.ru","size":44}},"actions":{"favorites":{"ariaLabel":"Избранное","targetServiceUrl":"https://ya.ru/favs?from=desktop_header&lr=29363"}},"user":{"loggedIn":false,"ariaLabel":"Меню","plus":false,"birthdayHat":false,"child":false,"dialogProps":{"host":"yandex.ru","lang":"ru","project":"reviews","queryParams":{"exp_flags":"skin","preset":"oceania","utm_source":"reviews-app"},"retpath":"https%3A%2F%2Freviews.yandex.ru%2Fugcpub%2Fobject%2Fshop%2Fnashdekor.ru%3Flr%3D29363%26pers_suggest%3D0%26text%3Dsite%253Anashdekor.ru%26ncrnd%3D49452","tld":"ru","platform":"desktop"},"loginUrl":"https://passport.yandex.ru/auth?retpath=%2F&origin=serp_desktop_auth_new","loginText":"Войти"},"navigation":{"tabs":[{"id":"search","label":"Поиск","url":"//yandex.ru/search","params":{"text":"[$query]","site":"[$site]","source":"tabbar"}},{"id":"alice_chat","label":"Алиса AI","url":"//yandex.ru/alice","params":{"reqid":"1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL","utm_source":"yandex","utm_campaign":"serp_alicetab_chat","utm_medium":"interface","alice_deeplink":"[$aliceDeeplink]","source_query":"[$query]","theme":"serp"},"target":"_self","viewTransition":true},{"id":"reviews","label":"Отзывы","url":"/shop/nashdekor.ru","params":{"from":"tabbar"},"target":"_self"},{"id":"images","label":"Картинки","url":"//yandex.ru/images/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","nomisspell":"[$nomisspell]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"video","label":"Видео","url":"//yandex.ru/video/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"maps","label":"Карты","url":"//yandex.ru/maps","params":{"text":"[$query]","source":"serp_navig"}},{"id":"products","label":"Товары","url":"//yandex.ru/search","params":{"text":"[$query]","noreask":"[$noreask]","products_mode":"1","from":"tabbar"}},{"id":"finance","label":"Финансы","url":"//yandex.ru/finance","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"realty","label":"Квартиры","url":"//yandex.ru/realty/search","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"translate","label":"Переводчик","url":"//translate.yandex.ru","params":{"text":"[$query]","from":"tabbar"}},{"id":"all","label":"Все","url":"//yandex.ru/all","params":{"text":"[$query]","from":"tabbar"}}],"alwaysVisibleTabs":11},"context":{"reqid":"1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL","lr":"29363","aliceDeeplink":"{\"text\":\"site:nashdekor.ru\"}","selectedTabId":"reviews","counters":{"type":"b","data":{"$header":"cmu6z000","logo":"cmu6z001","advanced-search":"cmu6z002","login":"cmu6z004","usermenu":"cmu6z005","more-button":"cmu6z006","cbir":"cmu6z007","clear":"cmu6z008","submit":"cmu6z009","alice":"cmu6z00a","favorites":"cmu6z00b","ecom-orders":"cmu6z00c","weather-informer":"cmu6z00d","$navigation":"cmu6z00e","item":"cmu6z00z","tab-search":"cmu6z00g","tab-alice_chat":"cmu6z00i","tab-reviews":"cmu6z00k","tab-images":"cmu6z00m","tab-video":"cmu6z00o","tab-maps":"cmu6z00q","tab-products":"cmu6z00s","tab-finance":"cmu6z00u","tab-realty":"cmu6z00w","tab-translate":"cmu6z00y","tab-all":"cmu6z010"}}},"loggedIn":false,"mix":{"outerContainer":[]},"suggestUrl":"/ugcpub/suggest?strict=true&source=common&srv=reviews_ru_desktop&platform=desktop&min_reviews_count=1&remove_punctuation=true","suggestPlaceholder":"Найти отзывы на товары и магазины"},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"cmu6w01-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"header"}}}}},"type":"reviews/page","subtype":"header","rootContext":{}},"cmu61":{"state":{"linksGroups":[{"type":"geo","links":[{"label":"Ричмонд","title":"Ричмонд","url":"//yandex.ru/tune/geo","logNode":{"name":"region"},"target":"_self","a11yLabel":"Ваш регион Ричмонд","needRetpath":true}]},{"type":"feedback","links":[{"label":"Сообщить об ошибке","logNode":{"name":"feedback","attrs":{"behaviour":{"type":"dynamic"}}}}]},{"type":"settings","links":[{"label":"Настройки","url":"//yandex.ru/tune/common","logNode":{"name":"settings"},"target":"_self","needRetpath":true}]},{"type":"morda","links":[{"label":"ya.ru","url":"//ya.ru/?from=reviews_vertical_footer","logNode":{"name":"morda"},"target":"_self"}]},{"type":"company","links":[{"label":"О компании","url":"https://company.yandex.ru","logNode":{"name":"about"},"target":"_blank"},{"label":"Коммерческие предложения","url":"/search/direct?text=site%3Anashdekor.ru&filters_docs=direct_cm","logNode":{"name":"commercial"},"target":"_blank"},{"label":"Вакансии","url":"//yandex.ru/jobs","logNode":{"name":"vacancy"},"target":"_blank"},{"label":"Лицензия на использование","url":"//yandex.ru/legal/termsofuse/","logNode":{"name":"license"},"target":"_blank"},{"label":"Политика конфиденциальности","url":"//yandex.ru/legal/confidential/","logNode":{"name":"confidential"},"target":"_blank"},{"label":"Правила рекомендаций","url":"//yandex.ru/legal/recommendations/#index__search","logNode":{"name":"recommendations"},"target":"_blank"}],"a11yHidden":true}],"reportFeedbackProps":{"feature":"Вертикаль отзывов","title":"Сообщить об ошибке","checkBoxLabels":[]},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"cmu6w03-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"footer"}}}}},"type":"reviews/page","subtype":"footer","rootContext":{}},"cmu62":{"state":{"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"cmu6w05-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"mini-suggest-load"}}}}},"type":"mini-suggest-load","rootContext":{}},"cmu63":{"state":{"statusCode":"404","path":"ugcpub/object/shop/nashdekor.ru","ugcStat":{"reviewsCount":0,"itemsCount":0},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"cmu6w06-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"logger"}}}}},"type":"reviews/page","subtype":"logger","rootContext":{}}}
+Товары и каталог | Яндекс Ритм 
+ О Яндекс Ритме 
+ Установка 
+ Правила и модерация 
+ Пользователю Профиль 
+ Лента 
+ Товары и каталог 
+ Поиск 
+ Профиль бренда 
+ Избранное и коллекции 
+ Жалобы на качество приобретенного товара 
+ Автору β 
+ Бизнесу, продающему товары 
+ Бизнесу, оказывающему услуги 
+ Сообщить о нарушении 
+ Служба поддержки 
+ Товары и каталог 
+ В этой статье :
+ Товары 
+ Каталог 
+ Пользователю 
+ Товары и каталог 
+ Товары и каталог 
+ Товары 
+ Каталог 
+ Товары с публикаций бренда вы можете найти прямо в Яндекс Ритме — в карточках товара в посте или в каталоге товаров бренда.
+ Товары
+ Яндекс Ритм автоматически распознает в посте товары бренда, который этот пост выложил, и добавляет ссылки на них. На публикации появится кнопка Товары , которая открывает список карточек с кратким описанием, ценой и ссылкой на страницу товара. Так вы сможете сразу из ленты перейти на страницу нужного товара.
+ Чтобы открыть список карточек с товарами, на публикации нажмите Товары и в открывшемся списке выберите нужный.
+ Каталог
+ Товары со всех постов бренда объединяются в товарные каталоги, чтобы вы могли посмотреть все товары из постов в одном месте.
+ Откройте каталог одним из способов:
+ Из поста — на публикации нажмите Товары и внизу нажмите Каталог .
+ Из профиля бренда — зайдите в профиль бренда и нажмите Каталог .
+ Была ли статья полезна?
+ Да Нет 
+ Предыдущая
+ Лента
+ Следующая
+ Поиск
+ Agent guide (current publication)
 
 ССЫЛКИ:
-//translate.yandex.ru?from=tabbar
-//ya.ru
-//ya.ru/?from=reviews_vertical_footer
-//yandex.ru/alice?reqid=1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL&amp;utm_source=yandex&amp;utm_campaign=serp_alicetab_chat&amp;utm_medium=interface&amp;alice_deeplink=%7B%22text%22%3A%22site%3Anashdekor.ru%22%7D&amp;theme=serp
-//yandex.ru/all?from=tabbar
-//yandex.ru/finance?lr=29363&amp;from=tabbar
-//yandex.ru/images/search?parent-reqid=1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL&amp;from=tabbar
-//yandex.ru/jobs
-//yandex.ru/legal/confidential/
-//yandex.ru/legal/termsofuse/
-//yandex.ru/maps?source=serp_navig
-//yandex.ru/realty/search?lr=29363&amp;from=tabbar
-//yandex.ru/search?products_mode=1&amp;from=tabbar
-//yandex.ru/search?source=tabbar
-//yandex.ru/tune/common
-//yandex.ru/tune/geo
-//yandex.ru/video/search?parent-reqid=1797486638085020-17001471499328891481-qyzmonem5ksehunh-BAL&amp;from=tabbar
-//yastatic.net/s3/home/fonts/ys/4/text-bold.woff2
-//yastatic.net/s3/home/fonts/ys/4/text-medium.woff2
-//yastatic.net/s3/home/fonts/ys/4/text-regular.woff2
-//yastatic.net/s3/reefstatic/_/v2/static/media/AppFavicon-Icon_size64_ru.53b1bf2f.png
-/search/direct?text=site%3Anashdekor.ru&amp;filters_docs=direct_cm
-/shop/nashdekor.ru?from=tabbar
-https://company.yandex.ru
-https://passport.yandex.ru/auth?retpath=%2F&amp;origin=serp_desktop_auth_new
-https://ya.ru/favs?from=desktop_header&amp;lr=29363
+https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
+https://yandex.ru/feed.atom
+https://yandex.ru/feed.rss
+https://yandex.ru/rythm/
+https://yandex.ru/support/rythm/
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
+https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
+https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
+https://yandex.ru/support/rythm/ru/user/goods
+https://yandex.ru/support/rythm/ru/user/goods.md
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/init.fa53ed4a.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
+https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
+ru/
+ru/business/moderation
+ru/business/support
+ru/install
+ru/user/brand-profile
+ru/user/complaints
+ru/user/favourites
+ru/user/feed
+ru/user/goods
+ru/user/profile
+ru/user/search
+ru/violation-report
