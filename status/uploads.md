@@ -4,3 +4,4 @@
 | 2026-12-16 | 2 | №4 | kg_group_toy | https://youtube.com/shorts/RhS7Dyn_MxQ | public |
 | 2026-12-16 | 3 | №5 | kg_ata_mashina | https://youtube.com/shorts/If66iHdEg_k | public |
 | 2026-12-17 | 1 | №6 | kg_ayal_nan | https://youtube.com/shorts/_O0lXn88S48 | public |
+| 2026-12-17 | 2 | №7 | kg_chapa_voice | https://youtube.com/shorts/z1j0AqL9xtA | public |
