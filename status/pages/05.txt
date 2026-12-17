@@ -1,248 +1,111 @@
-URL: https://yandex.ru/support/direct/ru/efficiency/rythm
+URL: https://yandex.ru/legal/ritm_content
 КОД: 200
 ЗАГОЛОВКИ:
-surrogate-control: no-store
+set-cookie: _yasc=5YW08mhESL21rpcFVm6j4Qy/WiYl2BkjN2Vmh50wEsL3JbJ43nTKr/oTF83NLvBLML4=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 06:06:18 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 06:06:18 GMT
+set-cookie: is_gdpr_b=CNOvbRC5rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 06:06:18 GMT
+set-cookie: _yasc=8wqDbuBf4bEpKpccpqZp3kK2FkT48H/x0k9NdtyWw0jdLzIaoblsct/XHb0SUKOhQGqffmQ=; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 06:06:18 GMT; SameSite=None; Secure
+set-cookie: pi=ogggfb4WIIUQeLF2qXmp5K1QWn+RZTh8vskcrkj0I/3lgieZOGTEZGFSupjBvkAVC78SIpinMh6h5G53E94DVdL4xsk=; Expires=Sat, 16-Dec-2028 06:06:18 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=5Xkz76NYLHtQME9Ap33E9qB2bck0Zgarl+yHpt+D4ewdemf3LGCwRQ+3nH9GQIflhS35cVIjBrDkhrzz+hWE2wTyC0k=; Expires=Sat, 16-Dec-2028 06:06:18 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=4112558211797487578; Expires=Sat, 16-Dec-2028 06:06:18 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=2991315851797487578; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 06:06:18 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YNr3jdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 06:06:18 GMT
 content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-link: <https://yandex.ru/support/direct/ru/efficiency/rythm.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/direct/ru/llms.txt?revision=r22708816>; rel="describedby", <https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-X-Frame-Options: DENY
-X-Yandex-Req-Id: 1797487151699213-8794023417242361481-xtd2lc6sbn2dfhae-BAL
-date: Thu, 17 Dec 2026 05:59:12 GMT
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-Connection: Close
-Content-Type: text/html;charset=utf-8
 x-xss-protection: 1; mode=block
-x-content-type-options: nosniff
-Content-Length: 282266
-x-trace-id: 7a86b4bb29ef7fbb7e37cbb64f9c68c0
+Content-Type: text/html;charset=utf-8
+Content-Length: 136209
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+x-trace-id: 1111aca11fdb0f93c3556861efb131f4
+date: Thu, 17 Dec 2026 06:06:18 GMT
+X-Frame-Options: DENY
+surrogate-control: no-store
+link: <https://yandex.ru/legal/ritm_content/ru/index.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/legal/ritm_content/docs-api/agent/overview?project=common%2Fritm_content&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+X-Yandex-Req-Id: 1797487578436998-12796003828211255821-hacse475z57pvr7b-BAL
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Vary: Accept-Encoding
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-set-cookie: _yasc=jmuw4WdiY69MkIdfUohnlcXTPmKafJPTSBofe+RGZIGS+20Murp6d451JNj/ZNvhSMY=; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:59:11 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:11 GMT
-set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:11 GMT
-set-cookie: _yasc=VwnizNC3or1ZV0Esgt+kGkE53r+1vIJA4zpbG49fa5xm+05Iffu0avaGVF/dN2F9UcCi; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:59:11 GMT; SameSite=None; Secure
-set-cookie: pi=8jcifcDxPsxgX1Xpbo/9b31qYdnIluX/xMCDI6uETv6uSPJiTRRovUQ+Oh5ylPbD3BUjSkalTbQY8VUcD+emCgbwH0c=; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=E/7psuFlmGXo+lcYMpMkIRkq3IDLmcP0H+DZX+f4yb9wT8Y+NJhvuaSRUlAmIowWe7FL6Dxb08t/t444E/QkQvetoE4=; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=3423614811797487151; Expires=Sat, 16-Dec-2028 05:59:11 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=4784790461797487151; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:59:11 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YK/0jdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:59:11 GMT
+Connection: Close
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+x-content-type-options: nosniff
 
-Продвижение постов в Яндекс Ритме — Яндекс Директ 
- Инструменты 
- Инструменты Единая перфоманс-кампания 
- Реклама в мессенджерах 
- Продвижение приложений 
- Медийная реклама 
- Мастер кампаний 
- Товарная кампания 
- Простой старт 
- Часто ищут 
- Часто ищут Управление фидами 
- Таргетинги 
- Ретаргетинг 
- Директ Коммандер 
- Статистика 
- Оплата 
- Правила и модерация 
- Агентствам 
- Поддержка 
- Все инструменты 
- Директ: места показа 
- Простой старт 
- Мастер кампаний 
- Товарная кампания 
- Продвижение приложений 
- Единая перфоманс-кампания 
- Создание и настройка Шаг 1. Создание кампании 
- Шаг 2. Создание группы. Настройка таргетингов 
- Шаг 3. Создание объявлений. Виды объявлений 
- Создайте отдельную кампанию для показов в сетях 
- Продвижение постов в Яндекс Ритме 
- Показы в сетях. Вопросы и ответы 
- Реклама в мессенджерах 
- Стратегии показов 
- Таргетинги (определите целевую аудиторию) 
- Совместное продвижение вендора и ритейлера β 
- Статистика показов 
- Реклама в мессенджерах 
- Мобильное приложение Директа 
- Охватные кампании 
- Продвижение в тематических разделах 
- Работа с элементами объявления 
- Статистика и дашборды 
- Сценарий Web+App 
- Управление фидами 
- Управление кампаниями 
- Оплата и взаиморасчеты 
- Правила и модерация 
- Технологии и сервисы 
- Обратная связь 
- Директ Про для вендоров 
- Агентствам 
- Другое 
- Сервисы Рекламы 
- Продвижение постов в Яндекс Ритме 
- В этой статье :
- Совместная кампания в Рекламной сети Яндекса 
- Как запустить совместную кампанию 
- Статистика 
- Как отключить продвижение совместной кампании 
- Отдельная кампания для продвижения постов в Яндекс Ритме 
- Статистика 
- Как отключить продвижение отдельной кампании 
- Единая перфоманс-кампания 
- Создание и настройка 
- Продвижение постов в Яндекс Ритме 
- Продвижение постов в Яндекс Ритме 
- Совместная кампания в Рекламной сети Яндекса Как запустить совместную кампанию 
- Статистика 
- Как отключить продвижение совместной кампании 
- Отдельная кампания для продвижения постов в Яндекс Ритме Статистика 
- Как отключить продвижение отдельной кампании 
- Яндекс Ритм — это бесплатный сервис, который помогает привлекать клиентов и повышать узнаваемость бренда. В сервисе можно публиковать видео, изображения и текстовые описания своих товаров и услуг. Пользователи, которые потенциально в них заинтересованы, видят ваши посты в своей ленте.
- В Яндекс Ритме можно размещать ссылки под постами, чтобы пользователи могли перейти к конкретному товару, категории или же посетить ваш сайт. Благодаря нативному формату можно привлекать внимание к отдельным товарам или целым категориям и подсвечивать их преимущества с помощью вовлекающего контента для миллионов пользователей.
- Если у вас есть аккаунт в Яндекс Ритме, то вы можете запустить совместную кампанию с Рекламной сетью Яндекса (РСЯ) для продвижения своих постов в сервисе Яндекс Ритма — они будут показываться в ленте сервиса и на главной странице ya.ru чаще и на более высоких позициях.
- Подробнее о Яндекс Ритме 
- Совместная кампания в Рекламной сети Яндекса
- Если у вас есть аккаунты в Директе и Яндекс Ритме, то вы можете запустить совместную кампанию с Рекламной сетью Яндекса (РСЯ) для продвижения своих постов в сервисе Яндекс Ритма.
- Продвигаться будут посты, в которых ссылка совпадает со ссылкой в настройках кампании.
- Как запустить совместную кампанию
- Чтобы запустить продвижение постов, нужен аккаунт в Яндекс Ритме с публикациями за последние 180 дней.
- Если ваши кампании с показами в сетях содержат ссылки, которые есть и в постах в Яндекс Ритме, то продвижение этих постов запустится автоматически. В продвижении будут участвовать посты, опубликованные не позднее 180 дней с момента старта кампании, чтобы пользователи видели только актуальный контент.
- Если таких кампаний нет, создайте новую кампанию с показами в сетях и добавьте ссылку, которая есть в постах в Яндекс Ритме.
- Примечание
- При показе постов учитываются таргетинги, которые заданы в настройках кампании в Директе.
- Статистика
- Оценить эффективность продвижения постов в Яндекс Ритме можно с помощью Мастера отчетов в личном кабинете Директа. Подробнее — в Справке Яндекс Ритма .
- Если нужно посмотреть статистику по отдельным кампаниям, выберите их с помощью фильтров.
- Подробнее о статистике кампании 
- Примечание
- UTM-метки для продвижения постов в Яндекс Ритме наследуются из вашей кампании в Директе, даже если в постах были указаны другие параметры. Если в запущенной кампании в Директе не указан параметр utm_source , то ему автоматически присваивается значение utm_source=rythm .
- Как отключить продвижение совместной кампании
- С помощью постов в Яндекс Ритме можно эффективно привлекать внимание к отдельным товарам или целым категориям и подчеркивать их преимущества с помощью интересного контента, который увидят миллионы пользователей. Если вы все же хотите отключить продвижение, то сделать это можно в настройках кампании в Директе или в Яндекс Ритме:
- В Директе
- В Яндекс Ритме
- В настройках кампании с показами в сетях нажмите Дополнительные настройки .
- В блоке Запрет показов выберите площадку Продвижение постов в Ритме .
- Также можно удалить площадку с помощью отчета по площадкам в статистике Директа.
- По умолчанию все прошедшие модерацию посты участвуют в продвижении. Исключение составляют только посты, опубликованные более 180 дней назад.
- Чтобы отключить продвижение определенных постов:
- В левом меню нажмите Профиль → Управление лентой .
- Во вкладке Посты выберите те посты, продвижение которых вы планируете отключить.
- Отключите продвижение этих постов.
- Отключенные посты не будут продвигаться в Яндекс Ритме, даже если ссылка в посте совпадает с той, по которой запускается продвижение через кабинет Директа.
- Отдельная кампания для продвижения постов в Яндекс Ритме
- Вы можете запустить отдельную кампанию для продвижения только постов в Яндекс Ритме. Создавать и редактировать такие кампании можно в настройках сервиса. Подробнее о продвижении постов в Справке Яндекс Ритма.
- После запуска кампания появится в аккаунте Директа.
- Статистика
- Оценить эффективность продвижения постов в Яндекс Ритме можно с помощью Мастера отчетов в личном кабинете Директа. Подробнее — в Справке Яндекс Ритма .
- Чтобы посмотреть статистику по отдельной кампании, выберите ее в фильтрах. Статистика по отдельным кампаниям также доступна на странице со списком всех кампаний.
- Подробнее о статистике кампании 
- Как отключить продвижение отдельной кампании
- В Директе
- В Яндекс Ритме
- На странице со списком кампаний выберите нужные кампании и нажмите Остановить .
- В левом меню нажмите Профиль → Управление лентой → Продвижение контента → Остановить .
- Остались вопросы?
- Внимание
- Специалисты отдела клиентского сервиса могут вас проконсультировать только по кампаниям того логина, с которого вы обращаетесь. Логин можно увидеть, если открыть ya.ru на соседней вкладке браузера. Специалист получит доступ к вашим данным только при обработке обращения.
- Сканируйте QR-код или нажмите на него для перехода по ссылке.
- watsapp 
- -->
- При выборе Telegram или MAX учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные и переписку на своей стороне, и не несет за это ответственность.
- Написать в Viber 
- Для обращений из Республики Беларусь
- Написать в чат 
- Позвонить Клиентам и представителям агентств можно связаться с нами круглосуточно по телефонам:
- Москва : +7 495 139-91-93 
- Регионы России : 8 800 700-47-45 (звонок из России бесплатный)
- Беларусь : +375 17 336-31-36 
- Для доступа к кампаниям специалисту потребуется PIN-код .
- Написать письмо 
- Клиентам
- Агентствам
- Формы обратной связи 
- Полезные ссылки 
- Перейти в кабинет 
- Мои кампании 
- Вордстат 
- Способы оплаты 
- Контакты 
- Телеграм-канал Яндекс Рекламы 
- Правовые документы 
- Требования к рекламным материалам 
- Правила показа 
- Оферта 
- Онлайн-обучение 
- Курсы по Директу 
- Вебинары 
- Полезные материалы 
- Узнайте больше 
- Новости Директа 
- Кейсы клиентов Яндекса 
- Тренды и аналитика 
- Мероприятия Яндекс Рекламы 
- Телеграм-канал Яндекс Рекламы ПРО 
- Была ли статья полезна?
- Да Нет 
- Предыдущая
- Создайте отдельную кампанию для показов в сетях
- Следующая
- Показы в сетях. Вопросы и ответы
+Требования к Контенту сервиса Яндекс Ритм 
+ Требования к Контенту сервиса Яндекс Ритм 
+ Требования к Контенту сервиса Яндекс Ритм 
+ Настоящий документ устанавливает требования к Контенту, публикуемому в сервисе «Яндекс Ритм» (далее – «Требования»), и является дополнением к Условиям использования сервиса, размещенным по адресу: https://yandex.ru/legal/ritm_termsofuse (далее – «Условия»). 
+ Все термины, употребляемые в документе с заглавной буквы, используются в значении, указанном в Условиях. 
+ 1. Контент, публикуемый в Сервисе, должен соответствовать следующим критериям:
+ 1.1. Требования к содержанию Контента: 
+ 1.1.1. Контент должен относиться к Категории, в которой он опубликован, и быть информативным для Пользователей Сервиса. Контент должен содержать информацию об использовании Пользователями Объектов для личных, семейных, домашних и иных нужд, а также нужд, связанных с осуществлением предпринимательской деятельности.
+ 1.1.2. Не допускается к публикации в Сервисе Контент, который:
+ может вводить Пользователей в заблуждение;
+ направлен на злоупотребление доверием Пользователя;
+ имеет негативный или трагичный контекст;
+ может вызывать негативные реакцию и эмоции у Пользователей (отвращение, злость, гнев, печаль, тоску, депрессию, страх, тревожность, беспокойство и т.д.);
+ содержит формулировки, слова или выражения, имеющие своей единственной целью осуществление перехода по ссылкам (кликбейт);
+ может побуждать к совершению опасных действий, которые могут причинить вред Пользователям, третьим лицам, имуществу, окружающей среде (даже при наличии предупреждений, например, «Не повторять!» или «Опасно!»), содержать неподкрепленные или необоснованные выводы, умозаключения, гарантии, обещания;
+ содержит заведомо ложную информацию, спам, имеет отношение к дезинформации;
+ направлен на то, чтобы пристыдить или оскорбить кого-либо;
+ призывает к активным действиям Пользователя, направленным на приобретение Объектов, реализуемых Автором или третьими лицами;
+ относится к Объектам, запрещенным или ограниченным в обороте на территории Российской Федерации, Объектам, получение которых требует согласования, сертификации, лицензии, разрешения;
+ может побуждать к употреблению алкоголя, курению;
+ может нарушать права третьих лиц, применимое законодательство, содержать признаки таких нарушений (содержать интеллектуальную собственность третьих лиц, изображения знаменитостей и третьих лиц без их согласия и т.д.);
+ содержит изображения обнаженных людей, элементы порнографии, эротики, сексуализированный контент (даже в том случае, если в Контенте не демонстрируется полная или частичная нагота, содержатся ненатуралистичные, мультипликационные изображения, размытость изображения), а также контент по темам, связанным с этим (фетишизм, эскорт-услуги, знакомства с целью вступления в сексуальную связь, интим-чаты и т.д.);
+ содержит нецензурную брань и выражения, обсценную, грубую, криминальную лексику, отсылки к ним, просторечные выражения;
+ содержит признаки дискриминации;
+ содержит признаки информации, запрещенной или ограниченной для распространения;
+ содержит информацию или комментарии по военной тематике, в сфере политики, религии, новостные сводки;
+ относится к оружейной тематике и (или) содержит информацию о любых видах оружия (холодное, охотничье, газовое, пневматическое, антикварное, сувенирное, сигнальное и т.д.), средствах обороны (газовые баллончики, электрошокеры и т.д.);
+ содержит информацию (включая изображения) и комментарии по темам, которые могут привести к ущербу здоровью или финансовой безопасности:
+ криптовалюты, NFT, способы заработка и инвестиций;
+ Товары медицинского назначения, за исключением используемых в косметологических целях;
+ БАДы, лекарственные препараты, терапевтические и профилактические средства;
+ методы лечения и медицины;
+ казино, тотализаторы, азартные игры, игры, основанные на риске и пари;
+ оккультные, магические практики, практики предсказаний, ритуалов и обрядов.
+ 1.2. Требования к оформлению Контента: 
+ 1.2.1. Для опубликования в Сервисе допускается Контент, который соответствует следующим признакам эстетически привлекательного контента и информативности:
+ изображения, тексты и надписи должны быть легко распознаваемыми и читаемыми и не должны содержать мелкий или размытый текст;
+ тексты и надписи не должны содержать грамматических, пунктуационных, орфографических ошибок;
+ тексты и надписи не должны быть набраны разрядкой и (или) заглавными буквами (кроме общепринятых аббревиатур, например, «ГОСТ»);
+ тексты не должны состоять из многократных повторов одних и тех же слов и фраз;
+ изображение на фото/видео должно превышать 100 баллов по оценке классификатора красоты от компьютерного зрения, используемого Яндексом. При оценке изображения классификатор учитывает такие параметры, как фон, на котором размещен объект, яркость изображения/текста, размещенного на изображении, четкость изображения и др. В случае если, например, объект размещен на белом, или изображения/текст на изображении чрезмерно яркие, содержат водяные знаки, то изображению присваивается более низкий балл;
+ обязательно размещение ссылок на площадку, где Пользователь может приобрести Объект или получить право на его использование, например, на сайт магазина, маркетплейс, за исключением ссылок на страницы мессенджеров и социальных сетей;
+ контент не должен содержать ссылки на длинные URL-адреса, пустые или недостаточно наполненные страницы (содержащие менее 5 записей), закрытые ресурсы, профили, группы, аккаунты, рекламу, редиректы, «битые ссылки», сайты-клоны третьих лиц, сайты, основной целью которых является показ рекламы, QR-коды и иные ссылки на ресурсы, которые не открываются без использования специальных программных средств;
+ контент не должен состоять из или содержать скриншоты, сканированные изображения или фотографии документов, а также нечеткие, зернистые, размытые изображения, фото или видео, и (или) имеющие разрешение меньше 600x900 пикселей;
+ используемые изображения должны соответствовать тематике поста и быть понятными пользователю.
+ 1.2.2. Технические требования к контенту:
+ Соотношение сторон любых материалов поддерживается в форматах от 9/16 до 16/9;
+ Вес файла не должен превышать 200 мб. Допустимая длительность видео — не более 3 минут;
+ Для обложки профиля изображение должно быть не менее 1920x1080 px;
+ Для аватара профиля изображение должно быть не менее 150x150 px;
+ Текст описания профиля не должен превышать ограничение в 300 символов;
+ Объем текста постов - от 3 до 2 000 символов с пробелами.
+ 2. Настоящие Требования вступают в силу с момента их опубликования по адресу: https://yandex.ru/legal/ritm_content . Пользователь самостоятельно следит за обновлениями документа.
+ Дата публикации: 19.11.2026 
+ Предыдущая версия документа: https://yandex.ru/legal/ritm_content/30042025 
+ Предыдущая версия документа: https://yandex.ru/legal/ritm_content/11032025 
+ Предыдущая версия документа: https://yandex.ru/legal/ritm_content/23102024 
+ Предыдущая версия документа: https://yandex.ru/legal/ritm_content/28062024 
  Agent guide (current publication)
 
 ССЫЛКИ:
-agencies/interface-guide
-alternative-interfaces/direct-commander
-branding
-campaign-master/about
-campaign-master/product-campaign
-efficiency/messengers-ads
-feeds/about
-http://ya.ru/
-https://avatars.mds.yandex.net/get-lpc/1368426/740d6507-7d58-40a9-9256-ddfbe3c62349/orig
-https://cdn-viewer.diplodoc.com/docs-assets/support-direct-pro/rev/r22708816/_assets/style/custom.css
-https://direct.yandex.ru
-https://direct.yandex.ru/
-https://direct.yandex.ru/dna/grid/campaigns
-https://max.ru/yandex_direct_bot?utm_source=direct&utm_medium=help&utm_campaign=ru
-https://t.me/YANtech
-https://t.me/YandexDirectSupportBot?utm_source=direct&utm_medium=help&utm_campaign=ru
-https://t.me/yndx_ed
-https://telemost.yandex.ru/user/840c4ce4-ed25-4c66-a7c7-ba8c001e02d9?utm_source=pay
-https://wa.me/74951399193?utm_source=direct&utm_medium=help&utm_campaign=ru
-https://wordstat.yandex.ru/
-https://yandex.ru/adv/edu/events
-https://yandex.ru/adv/edu/materials/tag-direct
-https://yandex.ru/adv/edu/online/direct
-https://yandex.ru/adv/meropriyatiya
-https://yandex.ru/adv/news?tag=direkt
-https://yandex.ru/adv/solutions/analytics
-https://yandex.ru/adv/solutions/cases
 https://yandex.ru/feed.atom
 https://yandex.ru/feed.rss
-https://yandex.ru/legal/direct_adv_rules/ru/
-https://yandex.ru/legal/direct_display_rules/ru/
-https://yandex.ru/legal/oferta_direct/ru/
-https://yandex.ru/partner-office/knowledge-base
-https://yandex.ru/rythm
-https://yandex.ru/rythm/forbusiness?utm_source=yandex&amp;utm_medium=spravka&amp;utm_campaign=direct
-https://yandex.ru/support/adv/
-https://yandex.ru/support/direct/
-https://yandex.ru/support/direct/contact-us.html
-https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro
-https://yandex.ru/support/direct/docs-api/agent/overview?project=common%2Fsupport-direct-pro&amp;lang=ru
-https://yandex.ru/support/direct/en/efficiency/rythm
-https://yandex.ru/support/direct/payments/payment-methods.html
-https://yandex.ru/support/direct/ru/efficiency/rythm
-https://yandex.ru/support/direct/ru/efficiency/rythm.md
-https://yandex.ru/support/direct/ru/llms.txt?revision=r22708816
-https://yandex.ru/support/mobile-app-direct/ru/
-https://yandex.ru/support2/rythm/ru/buisness/promotion
+https://yandex.ru/legal/
+https://yandex.ru/legal/ritm_content
+https://yandex.ru/legal/ritm_content/
+https://yandex.ru/legal/ritm_content/11032025
+https://yandex.ru/legal/ritm_content/23102024
+https://yandex.ru/legal/ritm_content/28062024
+https://yandex.ru/legal/ritm_content/30042025
+https://yandex.ru/legal/ritm_content/docs-api/agent/overview?project=common%2Fritm_content
+https://yandex.ru/legal/ritm_content/docs-api/agent/overview?project=common%2Fritm_content&amp;lang=ru
+https://yandex.ru/legal/ritm_content/ru/
+https://yandex.ru/legal/ritm_content/ru/index.md
+https://yandex.ru/legal/ritm_termsofuse
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
@@ -250,46 +113,5 @@ https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvP
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
 https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
-impression-criteria/impression-criteria
-impression-criteria/retargeting-lists
-moderation/adv-rules
-payments/payment-methods
-products-automatic/about
-products-mobile-apps-ads/about
+https://yastatic.net/s3/locdoc/static/support/_/favicon.ico
 ru/
-ru/campaign-master/about
-ru/campaign-master/product-campaign
-ru/co-promo
-ru/efficiency/content-websites
-ru/efficiency/improve-your-ads
-ru/efficiency/messengers-ads
-ru/efficiency/rythm
-ru/feeds/about
-ru/impression-criteria/impression-criteria
-ru/moderation/adv-rules
-ru/products-automatic/about
-ru/products-mobile-apps-ads/about
-ru/qanda/yan
-ru/reach-campaigns
-ru/statistics
-ru/statistics/library
-ru/statistics/library/platforms-report
-ru/strategies/select-strategy
-ru/technologies-and-services/technologies-and-services
-ru/thematic-section/company-sections
-ru/troubleshooting/other
-ru/troubleshooting/pin-code
-ru/unified-performance-campaign/about
-ru/unified-performance-campaign/create-ads
-ru/unified-performance-campaign/create-campaign
-ru/unified-performance-campaign/create-group
-ru/unified-performance-campaign/statistics
-ru/vendor
-ru/web-app/about
-statistics
-tel:+375173363136
-tel:+74951399193
-tel:88007004745
-troubleshooting/other
-unified-performance-campaign/about
-viber://chat?service=34368

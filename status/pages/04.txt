@@ -1,95 +1,553 @@
-URL: https://yandex.ru/support/rythm/ru/user/search
+URL: https://www.unisender.com/ru/blog/servis-yandeks-ritm/
 КОД: 200
 ЗАГОЛОВКИ:
-link: <https://yandex.ru/support/rythm/ru/user/search.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-X-Yandex-Req-Id: 1797487150646268-15366102925454975620-ruwntizldlduk25z-BAL
-x-trace-id: f8df786349ac655e4cb8fa3e62d3e4e1
-X-Frame-Options: DENY
-x-xss-protection: 1; mode=block
-Vary: Origin
-Vary: Access-Control-Request-Method
-Vary: Access-Control-Request-Headers
+Server: ddos-guard
+Connection: close
+Set-Cookie: __ddg8_=ZLKcfY3pDVb2OPXi; Domain=.unisender.com; Path=/; Expires=Thu, 17-Dec-2026 06:26:15 GMT
+Set-Cookie: __ddg10_=1797487575; Domain=.unisender.com; Path=/; Expires=Thu, 17-Dec-2026 06:26:15 GMT
+Set-Cookie: __ddg9_=4.242.60.156; Domain=.unisender.com; Path=/; Expires=Thu, 17-Dec-2026 06:26:15 GMT
+Set-Cookie: __ddg1_=vfT7OZr2eSIyHlLzfZsz; Domain=.unisender.com; HttpOnly; Path=/; Expires=Fri, 17-Dec-2027 06:06:15 GMT
+Date: Thu, 17 Dec 2026 06:06:15 GMT
+Content-Type: text/html; charset=UTF-8
 Vary: Accept-Encoding
-Content-Type: text/html;charset=utf-8
-set-cookie: _yasc=LeE99nz+ZzLuIbxwQFG/jH6dz1VAnjQfbLsYjFFh02OVpSF+xJZ8/JTzR/sZz7kpZBEw; Path=/; Domain=.yandex.ru; Expires=Sun, 14 Dec 2036 05:59:10 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:10 GMT
-set-cookie: is_gdpr_b=CNOvbRC4rQM=; Path=/; Domain=.yandex.ru; Expires=Sat, 16 Dec 2028 05:59:10 GMT
-set-cookie: _yasc=keqSaSF+tY58aoPZlzdjuYNBYlK+nGk0no57Io5/mT9ZQYWqcylwhfn+RE85j5um50ar; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 05:59:10 GMT; SameSite=None; Secure
-set-cookie: pi=5T3CngBp8R99MCUuvYy/z1FOw0ghr1BN33R31KSlMdh846J/wE4vkj2cus3G8KGiSPxhuXUzZ/XHtAbLd7PAn52YWL0=; Expires=Sat, 16-Dec-2028 05:59:10 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=I8Edjdh44ImEE1Gh7rGZRG/U5YouAM9bLugIR/N4ddC0/dekEflhqizTb4KlVrrAFcbIvQwmDMmeSIs321v9uRHs6UY=; Expires=Sat, 16-Dec-2028 05:59:10 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=9549756201797487150; Expires=Sat, 16-Dec-2028 05:59:10 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=6655244231797487150; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 05:59:10 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YK70jdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Fri, 21 Jan 2028 05:59:10 GMT
-Connection: Close
-Content-Length: 122104
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-surrogate-control: no-store
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-x-content-type-options: nosniff
-date: Thu, 17 Dec 2026 05:59:10 GMT
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Vary: Accept-Encoding
+Link: <https://www.unisender.com/ru/blog/wp-json/>; rel="https://api.w.org/"
+Link: <https://www.unisender.com/ru/blog/wp-json/wp/v2/posts/115964>; rel="alternate"; title="JSON"; type="application/json"
+x-upstream-cache-status: MISS
+Transfer-Encoding: chunked
 
-Поиск | Яндекс Ритм 
- О Яндекс Ритме 
- Установка 
- Правила и модерация 
- Пользователю Профиль 
- Лента 
- Товары и каталог 
+Яндекс Ритм: как работает этот сервис и как в нем продвигаться 
+ Unisender обеспечивает защиту ваших данных
+ Читать 
+ Возможности 
+ Email-рассылки 
+ Создание письма 
+ Бесплатные шаблоны 
+ Форма подписки 
+ Сегментация базы 
+ API 
+ Триггерные письма 
+ Транзакционные письма 
+ Email валидатор 
+ Аналитика 
+ A/B тесты 
+ Чат-боты 
+ Чат-боты в Telegram 
+ Чат-боты в МАКС 
+ Автоматизация 
+ SMS рассылка 
+ Персонализированные SMS 
+ Интеграции 
+ Список интеграций 
+ Курс по интеграциям 
+ Лендинги 
+ Unisender Go 
+ Новое в Unisender 
+ MCP-сервер 
+ Все возможности 
+ Повышайте продажи с помощью Unisender
+ Персональные кампании и автоматические цепочки
+ Чат-боты, омниканальные сценарии и смс
+ Удобный редактор и готовые интеграции
+ Аналитика для роста конверсии
+ Попробовать 
+ Цены 
+ Email-рассылки 
+ Чат-боты 
+ SMS 
+ Услуги 
+ Полезное 
+ База знаний 
+ Журнал «Конверт» 
+ Словарь маркетолога 
+ Бесплатные инструменты 
+ О нас 
+ О компании 
+ Отзывы 
+ Контакты 
+ Карьера 
+ Партнёрам 
+ Пресс-центр 
+ Поддержка НКО 
+ Кейсы 
+ Школа 
+ Войти 
+ Зарегистрироваться 
+ Зарегистрироваться 
+ Зарегистрироваться 
+ ... 
+ Популярные
+ Блоги 
+ Новости 
+ Истории 
+ Кейсы 
+ Разборы 
+ Гайды 
+ Инструменты 
+ Ещё темы
+ Подборки 
+ Словарь 
+ Тесты 
+ Спецпроекты 
+ Все темы 
  Поиск 
- Профиль бренда 
- Избранное и коллекции 
- Жалобы на качество приобретенного товара 
- Автору β 
- Бизнесу, продающему товары 
- Бизнесу, оказывающему услуги 
- Сообщить о нарушении 
- Служба поддержки 
- Поиск 
- Пользователю 
- Поиск 
- Поиск 
- Чтобы найти пост на интересующую вас тему или профиль конкретного бренда:
- Нажмите .
- Выберите нужную вкладку — Посты или Профили . Внизу будут отображаться посты или профили, которые могут вам понравиться.
- В поисковой строке начните набирать запрос — лента внизу будет подстраиваться под него.
- Была ли статья полезна?
- Да Нет 
- Предыдущая
- Товары и каталог
- Следующая
- Профиль бренда
- Agent guide (current publication)
+ Главная Конверт Яндекс Ритм: как работает этот сервис и как в нем продвигаться 
+ Яндекс Ритм: как работает этот сервис и как в нем продвигаться
+ Что интересного на площадке для покупателей, бизнеса и авторов
+ Опубликовано:
+ 29.09.2026 
+ 631 
+ Разборы 
+ В этой статье
+ Как работает Яндекс Ритм 
+ Кому подойдет Яндекс Ритм 
+ Кому сервис не подойдет 
+ Как начать пользоваться Яндекс Ритмом 
+ Какой контент публиковать в Ритме бизнесу и блогерам 
+ Как продвигать публикации и оценивать результат 
+ Плюсы и минусы Яндекс Ритма 
+ Чем Ритм отличается от Pinterest, TikTok и Instagram* 
+ Часто задаваемые вопросы про Яндекс Ритм 
+ Ecommerce 
+ SMM 
+ Попробовать рассылки 
+ Автор 
+ Настя Калоева 
+ Автор «Конверта» и копирайтер на фрилансе
+ Яндекс Ритм — бесплатная рекомендательная лента с фото, видео и каруселями от брендов и авторов. Там пользователи могут находить идеи для покупок и сразу переходить к товарам, бизнес — знакомить аудиторию со своими предложениями, авторы — добавлять партнерские ссылки и получать вознаграждение через площадку. 
+ В статье разбираем, как работает Ритм от Яндекса, кому подойдет и что важно знать перед регистрацией. 
+ Как работает Яндекс Ритм
+ По данным Яндекса , в 2026 году сервисом пользуется более 6 млн активных пользователей в месяц. Ритм помогает находить товары и идеи, даже если человек еще не решил, что именно хочет купить. Вместо точного запроса можно выбрать интересные темы, полистать фотографии, карусели и короткие видео от брендов и авторов. 
+ Не только SEO: сервисы Яндекса для бизнеса 
+ Ритм работает как отдельный сайт и приложение , но публикации также появляются под поисковой строкой на ya.ru, в приложении поиска Яндекса и в разделе «Товары». Поэтому материалы могут увидеть даже пользователи, которые специально не открывают Ритм. 
+ Так выглядит главная страница Яндекса с публикациями из Ритма
+ Как настроить новостную ленту в Дзене и перестать читать лишнее: гайд 
+ Когда новый пользователь впервые входит в Ритм, сервис предлагает выбрать темы — например одежду, путешествия или товары для дома ― и собирает по ним ленту. Затем Ритм учитывает, какие публикации человек сохраняет и открывает. Постепенно в рекомендациях появляется больше материалов, которые могут его заинтересовать. 
+ В ленте Ритма появляются фотографии, карусели и видео от брендов и авторов
+ В Ритме нет постов друзей и личных сообщений брендам или авторам. Сервис нужен прежде всего для поиска идей, товаров и услуг, поэтому из публикации можно сразу перейти на сайт продавца, Яндекс Маркет или другой маркетплейс . 
+ Перед публикацией автору или бренду нужно обязательно прикрепить к посту хотя бы одну ссылку на товар или компанию. Дополнительно Ритм попробует определить, что показано на фотографии или видео — если сервис найдет товар, под постом появятся карточки с названиями и ценами, откуда можно перейти к продавцу. Потом стоит вручную проверить найденные ссылки: удалить лишние и добавить недостающие. 
+ Из публикации можно открыть карточки товаров и перейти к покупке
+ Для некоторых магазинов и товаров также работает экспериментальная кнопка «Купить в 1 клик». После нажатия откроется оформление заказа или товар попадет в корзину Яндекс Маркета. Если пользователь вошел через Яндекс ID, часть данных при оформлении заказа заполнится автоматически. 
+ Так путь к покупке получается короче
+ Кому подойдет Яндекс Ритм
+ В Яндекс Ритме пользователи могут найти полезные товары, бизнес — привлечь новых покупателей, авторы — поделиться рекомендациями и получить вознаграждение за действия читателей. 
+ Обычным пользователям
+ Ритм пригодится для поиска образов, интерьеров, подарков , косметики, товаров для дома или идей для поездок. Понравившийся пост можно сохранить в избранное или добавить в тематическую коллекцию. 
+ В коллекцию можно сохранить ссылку на товар с любого сайта, даже если его нет в публикациях Ритма. Для этого нужно открыть коллекцию, нажать «Добавить товар» и вставить адрес страницы. Ритм создаст черновик поста, который нужно сохранить и отправить на модерацию. Если пост пройдет проверку, товар появится в подборке, а публичной коллекцией можно будет поделиться по ссылке. 
+ Можно кликнуть на подборку и поделиться ссылкой через открывшееся меню
+ 10+ лучших подписок на все случаи жизни 
+ Обычные пользователи не могут публиковать посты, но могут собирать коллекции и выбирать, кто их увидит. Подборку можно оставить для себя, открыть по ссылке или вывести в общую ленту. В первом случае удобно сохранять идеи и планировать покупки, в другом — отправлять готовую подборку друзьям и знакомым. Коллекцию из общей ленты увидят другие пользователи Ритма: они смогут поставить лайк или поделиться ей. 
+ Чтобы подборка появилась в ленте, в ней должно быть не меньше четырех публикаций Ритма. Также нужно включить опции «Публичная коллекция» и «Показывать коллекцию в ленте», выбрать одно из четырех предложенных сервисом названий и дождаться модерации. 
+ Интернет-магазинам и брендам
+ Сервис подойдет компаниям, чей продукт легко показать на фото или видео. В первую очередь это одежда, косметика, товары для дома, электроника, еда, цветы и спортивные товары. 
+ Публикации помогут познакомить человека с продуктом. Например, магазин мебели сможет показать товар в готовом интерьере, а бренд одежды ― составить несколько образов. Если предложение заинтересует пользователя, он перейдет к карточке товара для покупки. 
+ Посты бренда могут получать дополнительный охват в пользовательских коллекциях. Если человек добавит материал в подборку, а затем выведет ее в общую ленту или поделится ссылкой, публикацию увидят другие пользователи — так магазин сможет привлечь новых покупателей. 
+ Статистика поможет оценить, какие публикации привлекают аудиторию. Например, какие темы и форматы набрали больше просмотров, сохранений и переходов. 
+ Локальному бизнесу и сфере услуг
+ В Ритме есть четыре категории услуг: «Красота и уход», «Путешествия и туризм», «Дизайн интерьеров» и «Кафе и рестораны». 
+ Например, салон сможет показать работу мастера, а ресторан — подачу блюда. Дизайнер интерьеров продемонстрирует готовый проект, а туристическая компания предложит идеи для поездки. При платном продвижении можно выбрать города и регионы показа. В органической ленте сервис сам покажет публикацию пользователям с подходящими интересами. 
+ Блогерам и авторам
+ Автор может публиковать рекомендации и получать вознаграждение за действия читателей. Для регистрации нужно указать ссылку на активный публичный канал или профиль в соцсети либо мессенджере. Начать с пустого аккаунта не получится: за последний год там должен выйти хотя бы один пост о товаре или услуге из категорий, которые разрешено продвигать в Ритме . Затем Яндекс проверит заявку и сообщит о решении по электронной почте. 
+ После публикации партнерского материала автор получит деньги не за сам переход по ссылке, а за указанное действие. Например, магазин начислит вознаграждение, если читатель положит товар в корзину или купит его в течение 21 дня после перехода. Для этого к публикации добавляют партнерскую ссылку из каталога Ритма или от самого магазина. 
+ Для получения денег понадобится статус самозанятого , ИП или юридического лица. Заключить договор с площадкой можно будет после накопления 1000 ₽, а первая выплата станет доступна после 3000 ₽. Договор нужно оформить в течение тестового периода — шести месяцев, иначе накопленная сумма сгорит. 
+ Размер заработка зависит от охвата, выбранных товаров и действий читателей. По данным площадки , активные авторы могут ежемесячно получать до 160 000 ₽, а максимально — 400 000 ₽ в месяц. Но это результаты отдельных участников, а не сумма, на которую может рассчитывать каждый автор. 
+ Кому сервис не подойдет
+ Ритм рассчитан на товары и услуги, которые продаются в России, поэтому площадка не подойдет бизнесу, который работает только с зарубежной аудиторией. В сервисе не смогут зарегистрироваться компании из закрытых категорий, например алкоголь, табак, лекарства, медицинские услуги и инвестиции. Полный список лучше проверить в правилах модерации до подачи заявки. 
+ Где бизнесу покупать и продавать: подборка B2B-маркетплейсов 
+ Может показаться, что площадка не подойдет B2B-компаниям. Но они уже публикуются там, хоть и не так активно, как сегмент B2C ― всё зависит от целевой аудитории конкретной ниши. Для B2B Яндекс не формулирует отдельных условий, поэтому при регистрации и размещении материалов им нужно ориентироваться на общие требования к бизнесу. 
+ Как начать пользоваться Яндекс Ритмом
+ Обычному пользователю
+ Ленту можно открыть в веб-версии или приложении из официального магазина , для входа понадобится Яндекс ID. При первом запуске нужно выбрать интересные темы, и тогда Ритм покажет первую подборку публикаций. 
+ Бизнесу или автору
+ Бизнесу или автору понадобится отдельный профиль. Один аккаунт Яндекса нельзя одновременно использовать для двух типов. Если автор ведет несколько блогов на разные темы, каждый канал также придется зарегистрировать отдельно. 
+ Порядок регистрации: 
+ Перейти на страницу регистрации Ритма . 
+ Выбрать профиль бизнеса или автора. 
+ Заполнить заявку и добавить ссылки на сайт, магазин или публичный блог. 
+ Дождаться письма с результатом модерации. 
+ Оформить профиль и загрузить первые публикации. 
+ Перед отправкой заявки нужно проверить название, электронную почту и ссылку. Имя профиля и домен сайта получится изменить только через поддержку. 
+ После одобрения заявки бизнес или автор могут оформить страницу. Для обложки понадобится изображение размером от 1920 × 1080 пикселей, для аватара — от 150 × 150 пикселей. В описании доступно до 300 символов, поэтому лучше коротко рассказать о компании или авторе и объяснить, какие публикации появятся в профиле. 
+ В профиле видны обложка, описание, ссылка и публикации бренда
+ UTM-метки: что это такое, для чего нужны и как их сделать 
+ К ссылкам в профиле и публикациях Ритм автоматически добавляет метку «utm_source=rythm». По ней в системе веб-аналитики можно отделить переходы из Ритма от других источников. 
+ Авторы могут управлять профилем в браузере, а бизнес — еще и в мобильном приложении: оформлять страницу, создавать посты и редактировать опубликованные материалы. 
+ Но поскольку в Ритме нельзя обсуждать публикации и переписываться с аудиторией, бизнесу стоит предусмотреть дополнительную площадку или мессенджер для общения с клиентами. 
+ Какой контент публиковать в Ритме бизнесу и блогерам
+ Публикация поможет покупателю рассмотреть товар и понять, где он пригодится. Способ подачи зависит от того, что именно важно показать: 
+ Фотография подойдет, чтобы показать один товар, важную деталь или готовый результат. Например, светильник можно снять в оформленной комнате, чтобы покупателю было легче оценить размер и свет. 
+ Карусель поможет сравнить варианты, собрать подборку или объяснить несколько последовательных шагов. К примеру, магазин одежды сможет составить три образа с одной курткой, а кафе — собрать подборку блюд из сезонного меню. 
+ Видео покажет процесс или продукт в движении. В ролике можно снять нанесение косметики, сборку мебели или результат до и после. 
+ Текст под публикацией должен дополнять изображение по смыслу. В нем можно объяснить пользу товара, дать короткую инструкцию, разобрать частую ошибку или предложить готовое решение. Название и ключевые характеристики лучше указать прямо: тогда пост сможет появиться в результатах поиска по подходящему запросу. Описание может содержать от 5 до 2200 символов. 
+ Например, из этого описания понятно, как обновить пол самоклеящейся плиткой без полноценного ремонта
+ К публикации стоит прикрепить именно тот товар, который показан в кадре. Так будет легче оценить переходы, и человеку не придется долго искать вещь. 
+ Вот несколько вариантов для разных ниш, как интегрировать товары в контент: 
+ интерьерный магазин может показать готовую комнату и отметить предметы, которые в ней находятся; 
+ косметический бренд ― показать крем для лица в работе и рассказать о его полезных свойствах; 
+ ресторан ― показать подачу блюда и связать публикацию со страницей бронирования или меню; 
+ автор ― собрать тематическую подборку товаров и объяснить, почему выбрал каждый вариант. 
+ Яндекс советует создавать фотографии, видео и тексты специально для Ритма, но это не обязательное условие. Если подходящие публикации уже выходят на другой открытой площадке, их можно перенести автоматически. Загрузка занимает до суток, после импорта контент появится в черновиках постов. Перед публикацией стоит проверить, корректно ли отображаются текст и прикрепленные товары. 
+ Перед появлением в ленте пост пройдет модерацию. Обычно фотографию проверяют до часа, видео — до трех часов. Причиной отказа могут стать плохое качество изображения, ошибки в тексте, чужие материалы, запрещенная тема или неподходящая категория товара. Точные требования лучше посмотреть в актуальных требованиях к публикациям перед загрузкой. 
+ Как продвигать публикации и оценивать результат
+ Сначала можно попробовать продвинуть публикации без рекламного бюджета. Органические посты обычно попадают в тематические рекомендации, поэтому их могут увидеть люди, которые еще не знакомы с брендом. По просмотрам, сохранениям и переходам станет понятно, какие материалы заинтересовали аудиторию. Заранее рассчитать органический охват не получится. 
+ Если публикацию нужно показать большему числу людей или только в определенных регионах, бизнес может запустить платное продвижение . Для этого понадобится связать Ритм с кабинетом Яндекс Директа, выбрать посты, географию, бюджет и способ оплаты за переходы или целевые действия. 
+ Что такое Яндекс Бизнес и как им пользоваться 
+ Авторы не могут платно продвигать свои посты, но могут участвовать в партнерских кампаниях бизнеса. Для такого продвижения компании не нужен собственный профиль в Ритме: она настраивает в Яндекс Директе рекламу с оплатой за целевые действия и указывает размер вознаграждения. Автор выбирает товар в каталоге для продвижения в Ритме или получает партнерскую ссылку напрямую от бизнеса и добавляет в пост. 
+ После публикации или запуска рекламы результаты появятся в кабинете Ритма. В статистике есть: 
+ охват и число показов; 
+ подписки на профиль; 
+ лайки, сохранения и переходы по ссылкам. 
+ Каждый показатель помогает оценить отдельный этап. Охват покажет, сколько людей увидели публикацию, сохранения помогут оценить интерес к посту, а переходы — к товару. Продажи и заявки нужно проверять отдельно в Яндекс Метрике или другой системе аналитики. 
+ Статистика помогает сравнить охват и действия пользователей. Источник 
+ Плюсы и минусы Яндекс Ритма
+ У сервиса разные сильные и слабые стороны для обычных пользователей, бизнеса и авторов. 
+ Для кого 
+ Плюсы 
+ Минусы 
+ Пользователи 
+ Персональная лента, поиск идей, избранное и коллекции, быстрый переход к товару 
+ Много коммерческих публикаций, в отдельных темах мало материалов, нет личных сообщений 
+ Бизнес 
+ Бесплатные публикации, показы на нескольких площадках Яндекса, карточки товаров, ссылки и статистика, платное продвижение 
+ Доступны не все категории, заявки и посты проходят модерацию, органический охват нельзя предсказать 
+ Авторы 
+ Нет минимального порога по числу подписчиков, публикации показываются на нескольких площадках Яндекса, есть партнерские ссылки 
+ Заработок не гарантирован, выплаты доступны самозанятым, ИП и юрлицам после накопления 3000 ₽ 
+ В положительных отзывах пользователи хвалят сервис за идею визуального поиска товаров и рекомендаций. В других — чаще встречаются жалобы на большое количество коммерческих публикаций. Некоторые пользователи также считают более удобным и функциональным Pinterest . 
+ Пользователи по-разному оценивают рекомендации и количество рекламы в ленте
+ Чем Ритм отличается от Pinterest, TikTok и Instagram*
+ Ритм часто сравнивают с другими визуальными площадками — собрали основные отличия в таблице , чтобы было удобнее оценить каждый сервис. 
+ При выборе площадки стоит учитывать доступность в России. Доступ к Instagram* ограничен: сервис принадлежит компании Meta, деятельность которой признана экстремистской и запрещена в России. В TikTok для российских пользователей часть функций публикации тоже недоступна. 
+ Пока Яндекс Ритм развивается, его сложно рекомендовать как основной канал продвижения, но он может стать дополнительным источником трафика. К примеру, с Ритмом можно найти новую аудиторию и расширить охват, потому что Яндекс показывает публикации бизнеса и авторов не только в ленте Ритма, но и на ya.ru, в приложении «Яндекс — с Алисой AI» и в разделе «Товары» поиска Яндекса. 
+ Сейчас бренды в основном тестируют сервис. Например, агентство, которое сотрудничало с официальным дилером Changan, рассказало о результатах пяти месяцев работы в Ритме : 98% просмотров публикаций пришлись на новую аудиторию, а в лучший месяц ссылки получили 134 клика. 
+ Комментарий эксперта
+ Мы видим потенциал в этой площадке, поэтому развиваем 3 сообщества, включая общий аккаунт дилера. Помимо охвата, площадка приводит заинтересованную аудиторию на сайт: показатель отказов в 4 раза меньше среднего, глубина и время сессии в 3–4 раза выше средних значений, если опираться на данные из Метрики. Учитывая высокий уровень конкуренции, важно обеспечить касание с ЦА во всех возможных каналах. 
+ (Цитата из кейса на Sostav ) 
+ Алина Булавина 
+ Бренд-менеджер Чанган Центр Аларм-Моторс
+ Топ
+ Разборы 
+ 14.12.2026 
+ Запрет рекламы в Telegram и YouTube: что успеть сделать до 1 января 
+ Новости 
+ 16.12.2026 
+ Гигантский песчаный червь из Дюны появился в реальном мире 
+ Новости 
+ 16.12.2026 
+ Реклама в MAX за год выросла (спойлер: очень сильно) 
+ Кейсы 
+ 22.10.2026 
+ Unisender Agency: как связать email-маркетинг с Битрикс24 — кейсы SSTMK и Кваливэд 
+ Разборы 
+ 16.12.2026 
+ Православный маркетинг: как приходы и монастыри ищут аудиторию 
+ Конверт Блоги 
+ Медиалогия 
+ Мониторинг упоминаний в соцсетях: где, зачем и как искать 
+ Мовавика 
+ Как сделать новогоднее видеопоздравление в разных редакторах 
+ Где Курс 
+ Курсы по вайбкодингу: топ-10 программ обучения в 2027 году 
+ SMSFAST 
+ Виртуальные номера для нейросетей: обзор сервисов и порядок регистрации 
+ Елена Черникова 
+ Контент прокормит или пора на завод — что сейчас с работой 
+ Ещё 
+ ООО «Юнисендер СМАРТ», ИНН 9731091240, erid: 2VSb5xoF7HT 
+ Реклама 
+ Запуск рассылки через 3… 2… 1… 
+ Всё для быстрого старта в email-маркетинге: блочный редактор, 200 шаблонов, ИИ-помощник. 1500 писем бесплатно.
+ Попробовать 
+ Рассылка «Честно» 
+ Авторские письма от маркетологов, предпринимателей, редакторов, дизайнеров и пиарщиков про маркетинг, работу и жизнь.
+ Читать 
+ Часто задаваемые вопросы про Яндекс Ритм
+ Яндекс Ритм бесплатный? 
+ Да. Пользователи могут смотреть ленту и собирать коллекции бесплатно, а бизнес и авторы — размещать органические публикации. Оплата понадобится, если компания решит дополнительно продвигать посты через Яндекс Директ. 
+ Может ли обычный пользователь публиковать посты? 
+ Нет, самостоятельные посты доступны только бизнесу и авторам. Обычный пользователь сможет создать публичную коллекцию минимум из четырех публикаций Ритма и отправить ее на модерацию. После одобрения подборка может появиться в общей ленте. 
+ Нужна ли тысяча подписчиков для регистрации автора? 
+ Нет, для заявки нужен публичный блог, в котором автор уже рекомендует товары. Окончательное решение принимает модерация. 
+ Нужен ли бизнесу собственный интернет-магазин? 
+ Нет. В заявке можно указать сайт, приложение или страницу магазина на маркетплейсе, где пользователь сможет купить товар или заказать услугу. Площадка должна работать в России. 
+ Какие услуги можно продвигать в Ритме? 
+ В сервисе могут регистрироваться компании из сфер красоты и ухода, путешествий и туризма, дизайна интерьеров, кафе и ресторанов. Яндекс может обновить список, поэтому перед заявкой нужно проверить правила площадки. 
+ Почему публикация не прошла модерацию? 
+ Причиной может стать плохое качество изображения, ошибка в тексте, чужой материал, запрещенная тема или товар из неподходящей категории. Статус и причину отклонения можно посмотреть в кабинете, затем исправить пост и отправить его повторно. 
+ Поделиться
+ ВКонтакте ,
+ Telegram 
+ Свежие статьи
+ SMM 
+ 17.12.2026 
+ Где найти готовые шаблоны постов и как сделать их самостоятельно 
+ SMM 
+ 16.12.2026 
+ Православный маркетинг: как приходы и монастыри ищут аудиторию 
+ Email 
+ 16.12.2026 
+ 486 
+ 7 грехов новогодней рассылки 
+ Актуальное 
+ 16.12.2026 
+ Как бывший сотрудник Disney создал его главного конкурента 
+ Рассылка «Честно»
+ Авторские письма от маркетологов, предпринимателей, редакторов, дизайнеров и пиарщиков про маркетинг, работу и жизнь.
+Каждый четверг новое письмо.
+ Подписаться 
+ Я даю согласие на обработку персональных данных для подписки на рассылку «Честно» 
+ Я даю согласие на получение рекламно-информационной рассылки «Честно» 
+ Наш юрист будет ругаться, если вы не примете :( 
+ Нажимая «Подписаться», я принимаю Правила использования и подтверждаю, что ознакомлен с Политикой обработки персональных данных . 
+ Станьте частью закрытого клуба Unisender PRO
+ Эксклюзивные доступы, готовые шаблоны и скидки для роста конверсии.
+ Вступить в клуб 
+ Я принимаю условия
+ Пользовательского соглашения 
+ и даю согласие на обработку персональных данных согласно
+ Политике обработки персональных данных 
+ с целью подписки на рассылку.
+ Я соглашаюсь стать частью закрытого клуба Unisender, получать материалы, новости и
+ рекламу 
+ Unisender.
+ Unisender
+ О нас 
+ Контакты 
+ Реквизиты 
+ Партнёрам 
+ Отзывы 
+ Карьера 
+ Карта сайта 
+ Информация
+ Школа 
+ База знаний 
+ Словарь 
+ Техподдержка 
+ Пресс-центр 
+ Поддержка НКО 
+ Обновления продукта 
+ Компания
+ Правила пользования 
+ Антиспам-политика 
+ Политика обработки персональных данных 
+ Политика cookie 
+ Политика возврата средств 
+ Защита персональных данных 
+ Согласие на рекламу 
+ Правила SMS рассылок 
+ Инструменты
+ Конструктор писем 
+ Валидатор email 
+ Бесплатные шаблоны 
+ Автоматизация 
+ Сводная статистика 
+ Интеграции 
+ MCP-сервер 
+ Журнал
+ О Конверте 
+ Читать 
+ Редакция 
+ Прислать кейс 
+ Условия перепечатки 
+ Нейромедиа 
+ Unisender медиа 
+ Техподдержка
+ support@unisender.com 
+ +7 800 551-68-22 
+ +7 499 113-52-80 
+ +375 17 388-05-09 
+ ВК 
+ TELEGRAM 
+ YOUTUBE 
+ Реклама 
+ © 2008 — 2026 Unisender
+ ⚡️ Реклама в ТГ всё: что делать 
+ Мы используем куки , чтобы сайт хорошо работал.
+ Продолжая им пользоваться, вы соглашаетесь на обработку ваших куки‑файлов.
+ Принято!
 
 ССЫЛКИ:
-https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
-https://yandex.ru/feed.atom
-https://yandex.ru/feed.rss
-https://yandex.ru/rythm/
-https://yandex.ru/support/rythm/
-https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm
-https://yandex.ru/support/rythm/docs-api/agent/overview?project=common%2Fsupport-rythm&amp;lang=ru
-https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
-https://yandex.ru/support/rythm/ru/user/search
-https://yandex.ru/support/rythm/ru/user/search.md
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/3431.8b56dc58.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/common.8ce0d23f.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/init.fa53ed4a.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/runtime.1efd6dca.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/bgW-loSppHvPF5I_jFmKB/vendor.1c1c2870.js
-ru/
-ru/business/moderation
-ru/business/support
-ru/install
-ru/user/brand-profile
-ru/user/complaints
-ru/user/favourites
-ru/user/feed
-ru/user/goods
-ru/user/profile
-ru/user/search
-ru/violation-report
+/
+//cdn.growthbook.io
+//cdn.jsdelivr.net
+/apple-icon-114x114.png
+/apple-icon-120x120.png
+/apple-icon-144x144.png
+/apple-icon-152x152.png
+/apple-icon-180x180.png
+/apple-icon-57x57.png
+/apple-icon-60x60.png
+/apple-icon-72x72.png
+/apple-icon-76x76.png
+/apple-touch-icon-120x120.png
+/apple-touch-icon-precomposed.png
+/apple-touch-icon.png
+/favicon.ico
+/manifest.json
+/ru/about/
+/ru/about/career/
+/ru/about/nko/
+/ru/about/secured/
+/ru/accounts/
+/ru/antispam/
+/ru/blog/
+/ru/blog/kejsy/
+/ru/blog/search/
+/ru/contacts/
+/ru/cookies-policy/
+/ru/features/
+/ru/features/chat-bot/
+/ru/features/chat-bot/max/
+/ru/features/chat-bot/telegram/
+/ru/features/email/
+/ru/features/email/ab-testirovanie-rassylok/
+/ru/features/email/analitika-rassylok/
+/ru/features/email/avtomaticheskie-rassylki/
+/ru/features/email/formy-podpiski/
+/ru/features/email/konstruktor-pisem/
+/ru/features/email/segmentacija-bazy-podpischikov/
+/ru/features/email/tranzakcionnye-rassylki/
+/ru/features/email/triggernye-rassylki/
+/ru/features/email/unisender-go-email-smtp-api/
+/ru/features/email/validator/
+/ru/features/konstruktor-landing-page/
+/ru/features/mcp/
+/ru/features/omnikanalnaya-avtomatizatsya/
+/ru/features/sms-rassylka/
+/ru/features/sms-rassylka/personalizirovannye-sms/
+/ru/glossary/
+/ru/integrations/
+/ru/kursy/kurs-po-rabote-s-integracziyami/
+/ru/otzivy/
+/ru/partners/
+/ru/pravila-osushhestvleniya-sms-rassylok/
+/ru/press/
+/ru/prices/
+/ru/prices/cena-na-chat-boty/
+/ru/prices/stoimost-sms-rassylki/
+/ru/privacy-notice/
+/ru/refund/
+/ru/services/
+/ru/sitemap/
+/ru/soglasie-na-poluchenie-reklamnyh-soobshhenij/
+/ru/support/
+/ru/support/category/api/
+/ru/support/category/integration/
+/ru/support/category/obnovleniya-produkta/
+/ru/technical-support/
+/ru/templates/
+/ru/terms/
+/ru/tools/
+/safari-pinned-tab.svg
+/wp-content/uploads/usloviya-ispolzovaniya-materialov-bloga-unisender.pdf
+http://neiro.unisender.com/
+https://app.unisender.com/ru/v5/spa/login
+https://app.unisender.com/ru/v5/spa/registration/step/1?uni_plc=header&uni_object=button&uni_offer=registration&uni_type=static&uni_name=new_block
+https://cdn.growthbook.io
+https://cdn.jsdelivr.net
+https://chestno.unisender.com/agreement/
+https://chestno.unisender.com/oferta/
+https://chestno.unisender.com/personal_data/
+https://chestno.unisender.com/privacy/
+https://crm.unisender.com/politika_obrabotki_personalnyh_dannyx
+https://crm.unisender.com/polzovatelskoe_soglashenie
+https://crm.unisender.com/soglasie-na-poluchenie-reklamnyh-soobshhenij/
+https://m.seonews.ru/events/yandeks-ritm-otkryl-dostup-k-monetizatsii-dlya-vsekh-blogerov/amp/
+https://media.unisender.com/
+https://rythm.yandex.ru/
+https://school.unisender.com/
+https://vk.com/unisender
+https://www.sostav.ru/blogs/281206/76852
+https://www.unisender.com/
+https://www.unisender.com/ru/blog/
+https://www.unisender.com/ru/blog/7-grehov-novogodney-rassylki/
+https://www.unisender.com/ru/blog/alternativy-whatsapp-i-telegram/
+https://www.unisender.com/ru/blog/author/
+https://www.unisender.com/ru/blog/author/e-chernilova/
+https://www.unisender.com/ru/blog/author/gdekurs/
+https://www.unisender.com/ru/blog/author/medialogia/
+https://www.unisender.com/ru/blog/author/movavika/
+https://www.unisender.com/ru/blog/author/nasty-k/
+https://www.unisender.com/ru/blog/author/smsfast/
+https://www.unisender.com/ru/blog/b2b-marketplejsy/
+https://www.unisender.com/ru/blog/blogs/
+https://www.unisender.com/ru/blog/chto-podarit-klientam-i-partneram/
+https://www.unisender.com/ru/blog/feed/
+https://www.unisender.com/ru/blog/foto-v-dizajne-i-reklame-primery-i-sovety/
+https://www.unisender.com/ru/blog/gid-po-tipam-videokontenta-dlya-prodvizheniya/
+https://www.unisender.com/ru/blog/guides/
+https://www.unisender.com/ru/blog/kak-byvshij-sotrudnik-disney-sozdal-ego-glavnogo-konkurenta/
+https://www.unisender.com/ru/blog/kak-oformit-kartochku-tovara-v-internet-magazine/
+https://www.unisender.com/ru/blog/kak-otkryt-ip-instrukcija/
+https://www.unisender.com/ru/blog/kak-podklyuchit-i-nastroit-yandeks-metriku/
+https://www.unisender.com/ru/blog/kak-polzovatsya-yandex-business/
+https://www.unisender.com/ru/blog/kak-sdelat-karusel/
+https://www.unisender.com/ru/blog/kak-sdelat-ng-video-pozdravlenie-v-raznyh-redaktorah/
+https://www.unisender.com/ru/blog/kak-sozdat-korotkoe-video/
+https://www.unisender.com/ru/blog/kak-sozdat-magazin-vkontakte/
+https://www.unisender.com/ru/blog/kak-udalit-akkaunt-v-instagram/
+https://www.unisender.com/ru/blog/kakoj-marketplejs-vybrat/
+https://www.unisender.com/ru/blog/kejs-unisender-agency-avtomatizaciya-dlya-sstmk-i-qualived/
+https://www.unisender.com/ru/blog/kejsy/
+https://www.unisender.com/ru/blog/kontent-prokormit-ili-pora-na-zavod-chto-sejchas-s-rabotoj/
+https://www.unisender.com/ru/blog/kursy-po-vajbkodingu-top-programm-obucheniya/
+https://www.unisender.com/ru/blog/lenta-v-dzen/
+https://www.unisender.com/ru/blog/luchsjie-servisy-dlya-samozanyatyh/
+https://www.unisender.com/ru/blog/monitoring-upominanij-v-socsetyah-metriki-instrumenty/
+https://www.unisender.com/ru/blog/multipodpiski-na-vse-sluchai-zhizni-i-v-podarok/
+https://www.unisender.com/ru/blog/nastrojka-reklamy-v-yandeks-direkt/
+https://www.unisender.com/ru/blog/news/
+https://www.unisender.com/ru/blog/news/gigantskij-peschanyj-cherv-iz-dyuny-poyavilsya-v-realnom-mire/
+https://www.unisender.com/ru/blog/news/reklama-v-max-vyrosla-v-83-raza-za-god/
+https://www.unisender.com/ru/blog/pinterest-kak-instrument-prodvizheniya/
+https://www.unisender.com/ru/blog/podborki/
+https://www.unisender.com/ru/blog/pravoslavnyj-marketing/
+https://www.unisender.com/ru/blog/pro-konvert/
+https://www.unisender.com/ru/blog/razbory/
+https://www.unisender.com/ru/blog/servis-yandeks-ritm/
+https://www.unisender.com/ru/blog/servisy-yandex-dlya-biznesa/
+https://www.unisender.com/ru/blog/shablony-postov-gde-najti-i-kak-sdelat/
+https://www.unisender.com/ru/blog/specials/
+https://www.unisender.com/ru/blog/stories/
+https://www.unisender.com/ru/blog/tag/aktualnoe/
+https://www.unisender.com/ru/blog/tag/ecommerce/
+https://www.unisender.com/ru/blog/tag/email/
+https://www.unisender.com/ru/blog/tag/smm/
+https://www.unisender.com/ru/blog/tests/
+https://www.unisender.com/ru/blog/tiktok-v-rossii-chto-proiskhodit-s-platformoj/
+https://www.unisender.com/ru/blog/tools/
+https://www.unisender.com/ru/blog/utm-v-rassylkah/
+https://www.unisender.com/ru/blog/virtualnyy-nomer-dlya-neyrosetey/
+https://www.unisender.com/ru/blog/wp-content/themes/uniblog/templates/common/css/common.min.css?v=3032f9cd69a6cf6e26e45d9352219cd0
+https://www.unisender.com/ru/blog/wp-content/themes/uniblog/templates/common/fonts/Fact/fact_semi-expanded-extra-bold.otf
+https://www.unisender.com/ru/blog/wp-content/themes/uniblog/templates/common/fonts/InterDisplay/InterDisplay-Regular.woff2
+https://www.unisender.com/ru/blog/wp-content/themes/uniblog/templates/single/css/single.min.css?v=8d290974a529f600a51c04cf6fbeed2a
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/1-4.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/10-4.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/11-3.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/2-6.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/3-5.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/4-6.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/5-4.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/6-5.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/7-6.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/8-5.jpg.webp
+https://www.unisender.com/ru/blog/wp-content/uploads-webpc/uploads/2026/09/9-5.jpg.webp
+https://www.unisender.com/ru/blog/zapret-reklamy-v-telegram-s-1-yanvarya/
+https://www.unisender.com/ru/press/news/kak-unisender-obespechivaet-sohrannost-dannyh-polzovatelej/
+https://www.unisender.com/wp-content/uploads/o-kejsah-i-intervyu-dlya-bloga-unisender.pdf
+https://www.unisender.com/wp-content/uploads/unisender-mediakit.pdf
+https://www.youtube.com/@newletter_unisender
+https://yandex.ru/rythm
+https://yandex.ru/support/rythm/ru/author/profile
+https://yandex.ru/support/rythm/ru/buisness/moderation
+https://yandex.ru/support/rythm/ru/buisness/posts
+https://yandex.ru/support/rythm/ru/buisness/promotion
+https://yandex.ru/support/rythm/ru/install
+https://yard.yandex.ru/articles/bustim-ecom-ehffektivnye-instrumenty-yandeksa-dlya-internet-magazinov
+https://yard.yandex.ru/courses/yandex-ritm/prosmotr-statistiki
+mailto:support@unisender.com
+tel:+375173880509
+tel:+74991135280
+tel:+78005516822
+tg://resolve?domain=unisender
