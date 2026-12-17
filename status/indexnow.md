@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-17 09:29 UTC, коммит 2de361b
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (21) из 27 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/reechnye-paneli/
+  https://nashdekor.ru/catalog/stenovye-paneli/
+  https://nashdekor.ru/p/a201-2/
+  https://nashdekor.ru/p/a201/
+  https://nashdekor.ru/p/a902/
+  https://nashdekor.ru/p/a903/
+  https://nashdekor.ru/p/a904/
+  https://nashdekor.ru/p/a905/
+  https://nashdekor.ru/p/a906/
+  https://nashdekor.ru/p/a907/
+  https://nashdekor.ru/p/a908/
+  https://nashdekor.ru/p/a910/
+  https://nashdekor.ru/p/a912/
+  https://nashdekor.ru/p/a913/
+  https://nashdekor.ru/p/a915/
+  … и ещё 6
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-16 10:03 UTC, коммит e9ff27a
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (39) из 140 изменённых файлов; без изменений по сути (только ?v=): 95
@@ -466,14 +492,3 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 2 изменённых файлов; без изменений по сути (только ?v=): 0
 - отправлять нечего (изменились не страницы)
-
----
-
-# IndexNow — 2026-11-30 15:11 UTC, коммит ee82a9a
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (1) из 2 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/privacy.html
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
