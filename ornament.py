@@ -1536,6 +1536,37 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((1, 0), (lf, 0), (lf + 2 + q, 26), (lf + 6 + q, -20), (lf + 10 + q, 12), (lf + 14 + q, -6), (lf + 18 + q, 0)):
                 pv.rotation_euler = (0, math.radians(a_), 0)
                 pv.keyframe_insert("rotation_euler", frame=f_)
+    if SANTA and FACE == "heart":                # стеклянное сердце (H74): маленькое светящееся сердечко перед шарами — после разбиения висит одно; на последней ноте бьётся дважды и вспыхивает
+        lf = SEQ_FIMP[-1]
+        m_hc = pmat("hcore", **{"Base Color": (0.85, 0.03, 0.10, 1), "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.03,
+                                "Emission Color": (1.0, 0.10, 0.22, 1), "Emission Strength": 0.0})
+        HS = float(A.get("hsize", "0.034"))
+        HXc = float(A.get("px", "0"))
+        HZc = ROWZ[int(A.get("hrow", "3"))] + float(A.get("hdz", "0.02"))
+        pv = bpy.data.objects.new("heart_piv", None)
+        sc.collection.objects.link(pv)
+        pv.location = (HXc, YF - 0.035, HZc)
+        parts = []
+        for sx in (-1, 1):                      # две доли — шары, низ — конус остриём вниз
+            parts.append(ball((HXc + sx * 0.50 * HS, YF - 0.035, HZc + 0.28 * HS), 0.56 * HS, m_hc, 32))
+        bpy.ops.mesh.primitive_cone_add(vertices=40, radius1=1.02 * HS, radius2=0.0, depth=1.25 * HS,
+                                        location=(HXc, YF - 0.035, HZc - 0.36 * HS), rotation=(math.pi, 0, 0))
+        cn = bpy.context.active_object
+        cn.scale = (1.0, 0.55, 1.0)
+        bpy.ops.object.shade_smooth()
+        cn.data.materials.append(m_hc)
+        parts.append(cn)
+        for o_ in parts:
+            o_.parent = pv
+            o_.matrix_parent_inverse = pv.matrix_world.inverted()
+        em = m_hc.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+        HG = float(A.get("hglow", "7"))
+        for f_, v_ in ((1, 0.8), (lf, 0.8), (lf + 2, HG), (lf + 5, 1.6), (lf + 8, HG * 0.85), (lf + 12, 1.4), (lf + 20, 1.2)):
+            em.default_value = v_
+            em.keyframe_insert("default_value", frame=f_)
+        for f_, k_ in ((1, 1.0), (lf, 1.0), (lf + 2, 1.45), (lf + 5, 1.05), (lf + 8, 1.38), (lf + 12, 1.0), (lf + 20, 1.0)):
+            pv.scale = (k_, k_, k_)
+            pv.keyframe_insert("scale", frame=f_)
     if SANTA and FACE == "xtree":                # ёлка-треугольник: гирлянда огоньков перед шарами, золотая звезда, ствол и подарки; на «hey!» гирлянда загорается, звезда вспыхивает и поворачивается
         lf = SEQ_FIMP[-1]
         m_trunk = pmat("trunk", **{"Base Color": (0.22, 0.10, 0.04, 1), "Roughness": 0.6})
