@@ -1211,6 +1211,16 @@ def fill_article(body):
         im = int_img(sc, s_, cap, ROOT, "(max-width: 860px) 100vw, 790px")
         return '<figure>%s<figcaption>%s</figcaption></figure>' % (('<a href="%sp/%s/">%s</a>' % (ROOT, s_, im)) if x else im, esc(cap))
     body = re.sub(r"\{int:([a-z0-9]+)/([^|}]+)\|([^}]+)\}", intf, body)
+    # 18.12.2026: «Название статьи» в тексте → ссылка на эту статью. Раньше названия соседних статей стояли в кавычках без ссылок
+    # (например, в «Чем клеить…» — самой кликабельной статье в Google — на статьи об углах). Совпадение — по названию целиком или до двоеточия.
+    names = {}
+    for o in ARTICLES:
+        for nm in (o["title"], o["h1"]):
+            names.setdefault(nm.strip(), o["slug"]); names.setdefault(nm.split(":")[0].strip(), o["slug"])
+    def artl(m):
+        s_ = names.get(m.group(1).strip())
+        return '«<a href="%sstati/%s/">%s</a>»' % (ROOT, s_, m.group(1)) if s_ else m.group(0)
+    body = re.sub(r"(?<!>)«([^«»<>{}]{12,140})»(?!</a>)", artl, body)   # уже стоящие ссылки <a …>«…»</a> не трогаем
     body = re.sub(r"\{pic:([^|}]+)\|([^}]*)\}", lambda m: '<figure><img src="%simg/stati/%s" alt="%s" loading="lazy">%s</figure>' % (
         ROOT, esc(m.group(1)), esc(m.group(2) or "фото"), ("<figcaption>%s</figcaption>" % esc(m.group(2))) if m.group(2) else ""), body)
     return body
