@@ -7,3 +7,4 @@
 | 2026-12-17 | 2 | №7 | kg_chapa_voice | https://youtube.com/shorts/z1j0AqL9xtA | public |
 | 2026-12-17 | 3 | №8 | kg_taxi_fit | https://youtube.com/shorts/INwcwcqhs8c | public |
 | 2026-12-18 | 1 | №9 | kg_kuyo_futbol | https://youtube.com/shorts/jdbBuq1en9I | public |
+| 2026-12-18 | 2 | №10 | kg_apa_uylon | https://youtube.com/shorts/BLlgSWZTNdI | public |
