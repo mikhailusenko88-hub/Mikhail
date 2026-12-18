@@ -1,10 +1,11 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-18 12:54 UTC
+Проверено: 2026-12-18 22:05 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-17 15:00 · 30 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
+- 2026-12-18 17:00 · 348 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
+- 2026-12-17 15:00 · 51 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - 2026-12-16 15:00 · 28 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
 - 2026-12-15 15:00 · 30 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
 - 2026-12-14 15:00 · 669 просм. · Никто не предупреждал, что взрослая жизнь такая! 😂 | Adulting #Shorts · oO65LWm6Ndc
@@ -18,9 +19,9 @@
 - 2026-12-06 15:00 · 434 просм. · Иногда счастье — это всего один вопрос… 🤍 | How Was Your Day? #Shorts · F2hAAUoqt-o
 - 2026-12-04 21:00 · 926 просм. · И всё, не усложняйте! 😂 3 ситуации, в которых ты узнаешь себя | #Shorts · RjoWc7HFrrk
 - 2026-12-04 15:00 · 701 просм. · Если ты тоже так живёшь — мы точно поймём друг друга! 😂 | Relatable Humor #Shorts · SJfzTPlxSTY
-- 2026-12-03 15:00 · 873 просм. · И всё, не усложняйте! 😂 3 шутки из жизни | 3 Relatable Jokes #Shorts · 3EcOA1ylWYI
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
 - ? · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - ? · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
 - ? · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
@@ -50,4 +51,3 @@
 - ? · Это не лень, это стратегия! 😂 3 жизненные шутки | #Shorts · uQL-GgpFLw4
 - ? · Взрослая жизнь — это отдельный вид юмора 😂 | 3 жизненные шутки #Shorts · TXuIY-vYzRE
 - ? · Женская логика, которую мужчинам не понять 😂💅 И всё, не усложняйте! #Shorts · eb2g6nxLwl4
-- ? · Сообщение от тебя в детстве… Что бы ты ответил? 💌 #Shorts · y_0y38WTCQI
