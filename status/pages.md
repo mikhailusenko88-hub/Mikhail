@@ -1,8 +1,6 @@
 # Снятые страницы
 
-- 01 200 https://yandex.ru/adv/news/novoe-v-ritme-vyhod-iz-bety-prodvizhenie-postov-i-instrumenty-dlya-avtorov (10181 симв.)
-- 02 200 https://yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru (8014 симв.)
-- 03 200 https://yandex.ru/adv/edu/online/kurs-yandex-ritm (8504 симв.)
-- 04 200 https://www.unisender.com/ru/blog/servis-yandeks-ritm/ (23582 симв.)
-- 05 200 https://yandex.ru/legal/ritm_content (7062 симв.)
-- 06 200 https://kokoc.com/blog/yandeks-ritm-chto-eto-kak-zaregistrirovatsya-i-kak-ispolzovat-dlya-biznesa/ (21625 симв.)
+- 01 200 https://t.me/s/nashdekorspb (3560 симв.)
+- 02 200 https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1299 симв.)
+- 03 200 https://max-catalog.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80 (1265 симв.)
+- 04 200 https://reviews.yandex.ru/shop/nashdekor.ru (8790 симв.)

@@ -1,405 +1,102 @@
-URL: https://yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
+URL: https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80
 КОД: 200
 ЗАГОЛОВКИ:
-Set-Cookie: _yasc=q7c2yWa3jfHTowkofjCnK0UIqGof+Uv+pJBOtbsnl/AEnNttWgnodZwSSSrPVbsYFWwx; domain=.yandex.ru; path=/; expires=Sun, 14 Dec 2036 06:06:09 GMT; SameSite=None; Secure
-Set-Cookie: pi=nGKNUql625671p/KM028KC1d6fxcEQJP5u8h+gA73ddZV+dvCx5pFJy1W2CuI3FbscR1ow+aJnBAaye0qnU4NpbKk94=; Expires=Sat, 16-Dec-2028 06:06:09 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=OgpFvY3PPvnxwnMAoE/ilWZm1AyYHMVB7HPtcLWisC0Fb+I7ksrH5AW6YHb48gObr90p1HWdbN9GNX+BkjXohla8/K0=; Expires=Sat, 16-Dec-2028 06:06:09 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=1770446521797487569; Expires=Sat, 16-Dec-2028 06:06:09 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=2236403481797487569; Path=/; Domain=.yandex.ru; Expires=Fri, 17 Dec 2027 06:06:09 GMT; Secure; HttpOnly; Partitioned
-Referrer-Policy: strict-origin-when-cross-origin
-Content-Length: 572987
-Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
-Permissions-Policy: accelerometer=(), autoplay=(self), camera=(self "https://proctoring.expert.yandex.net"), clipboard-read=(), clipboard-write=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(self "https://proctoring.expert.yandex.net"), midi=(), payment=(), usb=(), fullscreen=(self), display-capture=(self "https://proctoring.expert.yandex.net"), window-management=(self "https://proctoring.expert.yandex.net")
-Vary: Accept-Encoding
-Last-Modified: Mon, 07 Apr 2025 10:00:59 GMT
-Date: Thu, 17 Dec 2026 06:06:10 GMT
-Content-Security-Policy: script-src 'self' 'nonce-aI2DDcQtMvRaIoM7pObkcp4G' yastatic.net mc.yandex.ru mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.ua api-maps.yandex.ru yandex.ru site.yandex.net sitesearch-suggest.yandex.ru an.yandex.ru surveys.yandex.ru abt.s3.yandex.net https://js-eu1.hsforms.net; style-src 'self' 'unsafe-inline' yastatic.net yandex.ru; connect-src https://yandex.ru https://yandex.com 'self' yandexmetrica.com:* mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.ru mc.yandex.ua mc.admetrica.ru yandex.st yandex.ru api.stat.yandex-team.ru https://velobox.in.yandex-team.ru surveys.yandex.ru uaas.yandex.ru https://*.hsforms.com https://*.hubspot.com; default-src 'none'; base-uri 'none'; frame-ancestors 'self' webvisor.com *.webvisor.com http://webvisor.com http://*.webvisor.com yandex.ru passport.yandex.ru passport.yandex.com passport.yandex.com.tr passport.yandex.kz passport.yandex.by *.yandex.ru; frame-src 'self' blob: mc.yandex.ru mc.yandex.com mc.yandex.md *.vh.yandex.ru youtube-nocookie.com youtube.com www.youtube-nocookie.com www.youtube.com vk.com login.vk.com runtime.strm.yandex.ru forms.yandex-team.ru forms.yandex.ru player.video.yandex.net video.yandex.ru vda.yandex.net slides.com download.yandex.ru download.yandex.net *.cdn.yandex.net proctoring.expert.yandex.net proctoring-no-cookie.commerce-int.yandex.net proctoring-no-cookie-dev.commerce-int.yandex.net frontend.vh.yandex.ru lp-constructor.yandex-team.ru streaming.video.yandex.ru passport.yandex.ru passport.yandex.com passport.yandex.com.tr passport.yandex.kz passport.yandex.by yandex.ru/chat music.yandex.ru datalens.yandex metrika.yandex.ru yandex.ru yandex.com https://*.hsforms.com; manifest-src 'self'; font-src 'self' yastatic.net; img-src 'self' data: yastatic.net avatars.mds.yandex.net mc.webvisor.com mc.webvisor.org mc.yandex.com mc.yandex.by mc.yandex.com.tr mc.yandex.kz mc.yandex.ru mc.yandex.ua mc.admetrica.ru *.ytimg.com *.yandex.net:* *.yandex.ru:* yandex.st a.tile.openstreetmap.org img.youtube.com yandex.ru https://*.hsforms.com; media-src 'self' yastatic.net download.yandex.ru *.cdn.yandex.net yandex.ru; child-src blob: mc.yandex.ru forms.yandex.ru video.yandex.ru music.yandex.ru yandex.ru; object-src yandex.st; report-uri https://csp.yandex.net/csp?from=ads&project=ads;
-Connection: Close
-ETag: "zf03vmo4d6bncs"
-Content-Type: text/html; charset=utf-8
-X-Frame-Options: DENY
-X-Powered-By: Next.js
-Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Server: nginx
+Date: Fri, 18 Dec 2026 05:51:56 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
+X-WP-Cache: MISS
 
-Публикации из Ритма появились на ya.ru — Новости Яндекс Рекламы Поддержка по делу для предпринимателей до 80 000 ₽
- Получить бонус
- Сервисы и решения 
- Новости
- Кейсы
- Мероприятия
- Обучение 
+«Наш декор» — Результаты поиска на Всё про MAX 
+ M 
+ Каналы 15.9K 
+ Чаты 410 
+ Боты 99 
+ Стикеры 17 
+ Скачать 
+ MAX для Windows 
+ MAX для Android 
+ MAX для iPhone 
+ MAX для macOS 
+ MAX для Linux 
+ 0 
+ Добавить 
+ M 
+ Каналы 
+ Чаты 
+ Боты 
+ Стикеры 
+ Скачать 
+ MAX для Windows 
+ MAX для Android 
+ MAX для iPhone 
+ MAX для macOS 
+ MAX для Linux 
+ Избранное 
+ Добавить в каталог 
+ Результаты поиска: Наш декор 
+ Ничего не найдено 
+ Найти 
+ Ничего не найдено
+ К сожалению, по вашему запросу ничего не найдено. Попробуйте изменить запрос или воспользуйтесь каталогом.
+ Советы для поиска:
+ Проверьте правильность написания
+ Попробуйте более общие слова
+ Используйте меньше слов в запросе
+ Все каналы 
+ На главную 
+ M 
+ Всё про MAX — справочник каналов, чатов, ботов и стикеров мессенджера MAX. Открывайте новый контент и делитесь своими проектами. 
+ Каталог
+ Каналы 
+ Чаты 
+ Боты 
+ Стикеры 
+ ТОП каналов 
+ Категории
+ Региональное 
+ Новости и СМИ 
+ Образование 
+ Политика 
+ Семья и дети 
+ Экономика 
+ Информация
+ О проекте 
+ Добавить ресурс 
  Контакты 
- Начать обучение
- Войти
- Сервисы Продвижение Аналитика Монетизация Для агентств Для интернет-магазинов 
- Генератор 
-UTM-меток 
- Директ 
- Размещение контекстной и медийной рекламы
- Рекламная сеть 
- Технологии монетизации для любых площадок
- Метрика 
- Универсальная система веб-аналитики
- Метрика Про 
- Пакет для крупного бизнеса, который расширяет базовые возможности Яндекс Метрики
- Adfox 
- Расширенные возможности монетизации
- Яндекс Бизнес 
- Продвижение бизнеса в Картах, Поиске и Рекламной сети
- ЕПК 
- Одно решение для всех перфоманс-задач
- Медийная реклама 
- Набор инструментов для запуска охватной рекламы
- Медийная реклама в Картах 
- Форматы продвижения в Навигаторе, Картах и Метро
- Перфоманс-продвижение в Картах 
- Решение для привлечения новых клиентов из офлайна
- Мастер кампаний 
- Режим упрощённой настройки кампаний Директа
- Товарная кампания 
- Простой инструмент для продвижения товаров в Директе
- Продвижение приложений 
- Решение для привлечения и возвращения пользователей в приложение
- Реклама в мессенджерах 
- Нативный формат рекламы в каналах МАКС и Telegram
- Все решения 
- Для достижения целей на всех этапах маркетинговой воронки
- Базовая аналитика 
- Простые инструменты для решения базовых аналитических задач
- Источники 
- Сравнение источников трафика и оценка каналов привлечения
- Поведение 
- Изучение опыта взаимодействия пользователей с вашим сайтом
- Продажи 
- Оценка эффективности сайтов с товарами или услугами
- Контент 
- Анализ эффективности материалов, авторов и рубрик
- Демоверсия 
- Знакомство с интерфейсом и возможностями Яндекс Метрики
- О сервисе Метрика 
- Всё о том, как устроена Яндекс Метрика
- Новости Яндекс Метрики 
- Последние обновления сервиса на Портале Рекламы
- Для сайтов 
- Зарабатывайте на показах рекламы, размещённой на сайте
- Для приложений 
- Получайте стабильный доход от рекламы в приложении
- Для мессенджеров 
- Зарабатывайте на показах рекламы в каналах от 1 000 подписчиков
- Курсы по монетизации 
- Научитесь монетизировать сайт, телеграм-канал или приложение
- Adfox 
- Расширенные возможности монетизации
- Сертифицированные селлеры 
- Список селлеров, которые прошли сертификацию Яндекса
- Всё о монетизации с РСЯ 
- Технологии монетизации для любых площадок
- Всё для агентств 
- Самое важное о возможностях сотрудничества с Яндексом
- Возможности сотрудничества 
- Как сотрудничать напрямую или через технологических партнёров
- Яндекс Директ 
- Оценка перфоманс-решений, подобранных для клиентов
- Яндекс Метрика 
- Оценка качества услуг по веб-аналитике
- Медийная реклама 
- Оценка качества настройки медийной рекламы и продвижения в Картах
- Продвижение приложений 
- Оценка качества продвижения мобильных приложений
- Перфоманс-продвижение в Картах 
- Оценка качества настройки продвижения в Картах и на других площадках
- ПромоСтраницы 
- Оценка работы по продвижению статей
- Индустриальная сертификация 
- Оценка качества работы с клиентами различных индустрий
- Яндекс Маркет 
- Оценка по параметрам, связанным с развитием магазинов на Маркете
- Для интернет-магазинов
- Генератор <br>UTM-меток
- Вебинары Полезные материалы Сертификация Курсы 
- Про обучение 
- Новый год в кругу партнёров: подводим итоги вместе с РСЯ
- 16 декабря 2026, 15:00
- Продвижение на прокачку. Серия 2: запускаем первую кампанию в Директе 
- 14 декабря 2026, 16:00
- Как запускать и обновлять магазин на Яндекс KITᵝ с помощью скиллов для Codex и Claude
- 9 декабря 2026, 12:00
- Все вебинары 
- Можно посмотреть в записи
- Директ 
- Подборки, статьи и гайды по сервису
- Метрика 
- Подборки, статьи и гайды по сервису
- Яндекс для интернет-магазинов 
- Подборки, статьи и гайды
- Маркетплейс Яндекс Маркет 
- Подборки, статьи и гайды по сервису
- О медийной рекламе 
- Подборки, статьи и гайды
- Рекламная сеть Яндекса 
- Подборки, статьи и гайды по сервису
- Adfox 
- Подборки, статьи и гайды по сервису
- Вебмастер 
- Подборки, статьи и гайды по сервису
- AppMetrica 
- Подборки, статьи и гайды по сервису
- Про рекламу приложений 
- Подборки, статьи и гайды
- Все полезные материалы 
- Подборки, статьи и гайды по всем сервисам и инструментам
- Сертификация специалистов 
- Подтверждение навыков владения рекламными инструментами Яндекса
- Проверка сертификата 
- Проверьте подлинность сертификата по номеру и фамилии владельца
- Мои сертификаты 
- И правила использования знака сертифицированного специалиста
- Правила сертификации 
- Что нужно знать перед прохождением сертификации
- Курсы 
- Про обучение
- Новости 
- 4 апр
- 2025 
- Публикации из Ритма появились на ya.ru
- Так пользователи смогут найти больше интересного контента и вдохновиться на покупки. Рассказываем, как всё устроено.
- Бренды, которые размещаются в Ритме, вкладывают в свой контент много времени и сил. И мы хотим, чтобы их публикации увидело как можно больше пользователей. Поэтому полгода назад запустили тест — начали показывать фото и видео из Ритма части посетителей ya.ru.
- Мы увидели интерес аудитории к таким постам, и теперь фото- и видеоконтент из Ритма отображается во вкладке с интересными предложениями на ya.ru вместе с товарами с Маркета.
- Тесты показали, что бренды, которые активно размещаются в Ритме, получают более 500 тысяч показов.
- Как это работает
- Пока контент из Ритма и товары продавцов Маркета показываются только на десктопной версии ya.ru и распределяются в соотношении 50/50. При клике по товарам с маркетплейса пользователь попадёт на Маркет, а при нажатии на публикацию из Ритма откроется поп-ап.
- В поп-апе показывается само фото или видео, а ещё товары из поста, их стоимость и кнопки для перехода в Ритм или на сайт бренда. Так пользователи смогут не только посмотреть заинтересовавшую публикацию, но и купить товары из неё или подписаться на бренд в Ритме.
- Что в планах на будущее
- В будущем мы планируем сделать карточки с контентом из Ритма ещё привлекательнее и информативнее. Также в планах — учитывать интересы пользователей при подборе контента для вкладки с интересными предложениями: чтобы поклонники шопинга на маркетплейсах видели больше карточек Маркета, а те, кто интересуется контентом, — фото и видео из Ритма.
- Начните рассказывать о своих товарах с Яндекс Ритмом
- Присоединиться
- Читайте также
- Яндекс Ритм — новый сервис для продвижения брендов с помощью фото и видео
- Новое в Ритме: больше возможностей для брендов, которые продают товары
- Поделитесь материалом в соцсетях
- VK
- Одноклассники
- Telegram
- WhatsApp
- Скопировать ссылку
- Главная / 
- Новости / 
- Публикации из Ритма появились на ya.ru 
- Подпишитесь на новости
- Наши соцсети
- ВКонтакте
- Telegram: рынок и аналитика
- Telegram: новости и обучение
- Telegram: акции и сервисы для бизнеса
- YouTube
- 8 800 234-24-80
- Звонок из регионов России бесплатный
- RU
- EN
- TR
- BY
- KZ
- CN
- Сервисы Яндекса
- Директ
- Яндекс Бизнес
- Метрика
- AppMetrica
- Метрика для медийной рекламы
- Вебмастер
- Аудитории
- Яндекс Тег Менеджер
- Яндекс Ритм
- Яндекс Товары
- Сервисы и решения
- Продвижение в Поиске
- Рекламная сеть Яндекса
- Медийная реклама
- Видеореклама
- Стратегии Яндекс Директа
- Продвижение в Картах
- Кейсы, аналитика и практика
- Кейсы
- Отраслевая аналитика
- Тематические подборки
- Обучение
- Вебинары
- Курсы
- Эксперты по обучению
- Сертификация специалистов
- Полезные материалы
- Агентствам
- Стать партнёром
- Сотрудничество
- Сертификация агентств
- Площадкам: технологии для издателей
- Всё о монетизации с РСЯ
- Монетизация сайта
- Монетизация мобильных приложений
- Сертифицированные селлеры
- Технологии рекламы 
- Антифрод
- Учёт видимости
- Кросс-девайс
- Маркировка
- Инструменты
- Генератор UTM-меток
- Технические требования
- Требования к рекламно-информационным материалам
- Общие положения
- Правила размещения объявлений
- Цены
- Тарифы на продвижение в проектах Яндекса
- Политика конфиденциальности
- Персональные данные
- Учёт интересов пользователей
- Контакты
- Отдел клиентского сервиса
- Офисы
- Сертифицированные агентства
- Специалисты по настройке Яндекс Директа
- © 2026 Яндекс
+ Политика конфиденциальности 
+ Условия использования 
+ © 2026 ВсёпроMAX.com. Все права защищены. 
+ Проект vsepromax.com не является официальным представительством мессенджера MAX и не аффилирован с max.ru. Все товарные знаки принадлежат правообладателям.
 
 ССЫЛКИ:
-/adv
-/adv/_next/static/css/87d0b397bfd7bb0f.css
-/adv/_next/static/css/9ac3e45af02d5903.css
-/adv/_next/static/css/a20e3a4f1a71ad3f.css
-/adv/contact
-/adv/edu
-/adv/edu/events
-/adv/edu/events/kak-zapuskat-i-obnovlyat-magazin-na-yandeks-kit
-/adv/edu/events/novyj-god-v-krugu-partnyorov
-/adv/edu/events/prodvijenie-na-prokachku-seriya-2
-/adv/edu/materials
-/adv/edu/materials/tag-adfox
-/adv/edu/materials/tag-appmetrica
-/adv/edu/materials/tag-apps
-/adv/edu/materials/tag-direct
-/adv/edu/materials/tag-display
-/adv/edu/materials/tag-ecom
-/adv/edu/materials/tag-market
-/adv/edu/materials/tag-metrika
-/adv/edu/materials/tag-rsya
-/adv/edu/materials/tag-webmaster
-/adv/edu/online
-/adv/edu/online/rsya
-/adv/expert
-/adv/expert/certificates
-/adv/expert/certificates/my
-/adv/expert/pro-rules
-/adv/instrumenty-prodvizheniya-dlya-ecommerce
-/adv/meropriyatiya
-/adv/metrika
-/adv/metrika/analitika-istochnikov-trafika
-/adv/metrika/analitika-povedeniya
-/adv/metrika/analitika-prodazh
-/adv/metrika/bazovye-vozmozhnosti-analitiki
-/adv/metrika/kontentnaya-analitika
-/adv/news
-/adv/news/katalogi-i-tovary-v-yandex-rythm
-/adv/news/novyj-servis-yandex-rythm
-/adv/news?tag=metrika
-/adv/partners
-/adv/partners/certification_agency_direct
-/adv/partners/certification_agency_display
-/adv/partners/certification_agency_geo
-/adv/partners/certification_agency_market
-/adv/partners/certification_agency_metrika
-/adv/partners/certification_agency_promopages
-/adv/partners/certification_agency_rmp
-/adv/partners/cooperation-contract
-/adv/partners/industrialnaya-sertifikaciya
-/adv/products-new
-/adv/products/campaign-master
-/adv/products/epk
-/adv/products/geo
-/adv/products/geoperfomans
-/adv/products/medijnaya-reklama
-/adv/products/reklama-mobilnyh-prilozhenij
-/adv/products/telegram-reklama
-/adv/products/tovarnaya-kampaniya
-/adv/publishers
-/adv/publishers/adfox
-/adv/publishers/certified-sellers-yan
-/adv/solutions/cases
-/adv/tools/utm-generator
-Https://yard.yandex.ru/main?utm_source=adv&amp;utm_medium=adv&amp;utm_campaign=header&amp;utm_content=button
-https://adfox.yandex.ru/promo
-https://ads.yandex.com/easy/ru?utm_source=adv&amp;utm_medium=cta&amp;utm_campaign=easy_monetization&amp;utm_content=adv_menu_monetization_for_apps
-https://api.whatsapp.com/send?text=https://b2b.yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://appmetrika.yandex.ru/
-https://audience.yandex.ru/
-https://avatars.mds.yandex.net/get-adv/49643/2a000001892516e2a71ff791a8b354a31003/orig
-https://b2b.yandex.ru/adv
-https://b2b.yandex.ru/adv/ad-labeling
-https://b2b.yandex.ru/adv/contact
-https://b2b.yandex.ru/adv/contact/agencies
-https://b2b.yandex.ru/adv/contact/offices
-https://b2b.yandex.ru/adv/edu/events
-https://b2b.yandex.ru/adv/edu/experts
-https://b2b.yandex.ru/adv/edu/materials
-https://b2b.yandex.ru/adv/edu/materials/antifrod-v-direct
-https://b2b.yandex.ru/adv/edu/online
-https://b2b.yandex.ru/adv/expert
-https://b2b.yandex.ru/adv/journals
-https://b2b.yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://b2b.yandex.ru/adv/partners/agency-request
-https://b2b.yandex.ru/adv/partners/cooperation-contract
-https://b2b.yandex.ru/adv/products/campaign-master/prodvizhenie-v-poiske
-https://b2b.yandex.ru/adv/products/geo
-https://b2b.yandex.ru/adv/publishers
-https://b2b.yandex.ru/adv/publishers/certified-sellers-yan
-https://b2b.yandex.ru/adv/publishers/mobile
-https://b2b.yandex.ru/adv/publishers/monetization
-https://b2b.yandex.ru/adv/solutions/analytics
-https://b2b.yandex.ru/adv/solutions/cases
-https://b2b.yandex.ru/adv/tools/utm-generator
-https://business.yandex.ru
-https://business.yandex.ru/sprav/?from=adv
-https://connect.ok.ru/offer?url=https://b2b.yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://direct.yandex.ru/
-https://direct.yandex.ru/ads/delo/?utm_source=adv&amp;utm_medium=banner&amp;utm_campaign=delo&amp;utm_content=banner_top
-https://media.metrica.yandex.ru/
-https://merchants.yandex.ru/utm_source=ADV&amp;utm_medium=tovari&amp;utm_campaign=footer
-https://metrika.yandex.ru
-https://metrika.yandex.ru/
-https://partner.yandex.ru/
-https://partner.yandex.ru/messengers?utm_source=adv&amp;utm_medium=header&amp;utm_campaign=header-link&amp;utm_content=partner
-https://partner.yandex.ru?utm_source=adv&amp;utm_medium=header&amp;utm_campaign=header-link&amp;utm_content=partner
-https://passport.yandex.ru/auth/list?retpath=https%3A%2F%2Fmetrika.yandex.ru%2Fdashboard%3Fid%3D44147844%26utm_source%3Dpromo%26utm_medium%3Dproduct
-https://t.me/YANtech
-https://t.me/share/url?url=https://b2b.yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://t.me/yandexbusiness
-https://t.me/yndx_ed
-https://tune.yandex.ru/adv/
-https://vk.com/share.php?url=https://b2b.yandex.ru/adv/news/publikacii-iz-ritma-poyavilis-na-ya-ru
-https://vk.com/yandex_adv
-https://webmaster.yandex.ru/
-https://www.youtube.com/c/YandexADV
-https://yandex-ad.cn
-https://yandex.by/adv
-https://yandex.com.tr/adv
-https://yandex.com/adv
-https://yandex.kz/adv
-https://yandex.ru/adv/contact/freelancers
-https://yandex.ru/adv/materials/cross-device
-https://yandex.ru/adv/materials/viewability
-https://yandex.ru/adv/prices
-https://yandex.ru/adv/products/display
-https://yandex.ru/adv/products/optimization/autostrategies
-https://yandex.ru/adv/products/platforms
-https://yandex.ru/adv/products/video
-https://yandex.ru/adv/requirements
-https://yandex.ru/legal/adv_rules/ru/
-https://yandex.ru/legal/confidential/ru/
-https://yandex.ru/legal/general_adv_rules/ru/
-https://yandex.ru/project/metrica/pro
-https://yandex.ru/project/metrica/tagmanager
-https://yandex.ru/rythm/?utm_source=adv&amp;utm_medium=rythm&amp;utm_campaign=footer
-https://yandex.ru/rythm/forbusiness?utm_source=yandex&amp;utm_medium=adv&amp;utm_campaign=novost_yaru&amp;utm_content=
-https://yastatic.net/s3/home/fonts/ys/1/text-bold.woff2
-https://yastatic.net/s3/home/fonts/ys/1/text-medium.woff2
-https://yastatic.net/s3/home/fonts/ys/1/text-regular.woff2
-https://yastatic.net/s3/home/fonts/ys/4/display-heavy.woff2
-tel:88002342480
+https://vsepromax.com/
+https://vsepromax.com/about/
+https://vsepromax.com/add/
+https://vsepromax.com/bots/
+https://vsepromax.com/channels/
+https://vsepromax.com/channels/ekonomika/
+https://vsepromax.com/channels/novosti-i-smi/
+https://vsepromax.com/channels/obrazovanie/
+https://vsepromax.com/channels/politika/
+https://vsepromax.com/channels/regionalnoe/
+https://vsepromax.com/channels/semya-i-deti/
+https://vsepromax.com/chats/
+https://vsepromax.com/contacts/
+https://vsepromax.com/download/
+https://vsepromax.com/download/android/
+https://vsepromax.com/download/ios/
+https://vsepromax.com/download/linux/
+https://vsepromax.com/download/macos/
+https://vsepromax.com/download/windows/
+https://vsepromax.com/favorites/
+https://vsepromax.com/privacy/
+https://vsepromax.com/stickers/
+https://vsepromax.com/terms/
+https://vsepromax.com/top/
+https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/css/components.css
+https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/js/main.js
+https://vsepromax.com/wp-content/uploads/2026/03/favicon-56x56.png
+https://vsepromax.com/wp-content/uploads/2026/03/favicon.png
