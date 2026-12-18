@@ -31,7 +31,8 @@
   "en_gf_dad",
   "en_grandma_snow",
   "en_group_lasagna",
-  "en_secret_santa"
+  "en_secret_santa",
+  "en_raise"
  ],
  "history": [
   {
@@ -257,6 +258,13 @@
    "key": "en_secret_santa",
    "link": "https://youtube.com/shorts/KIXaGwxBBvY",
    "at": "2026-12-18 00:21"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 1,
+   "key": "en_raise",
+   "link": "https://youtube.com/shorts/wNOE9fZXUYk",
+   "at": "2026-12-18 04:26"
   }
  ]
 }
