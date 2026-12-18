@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-18 слот 4: переписка №45 uz_kelin_tort https://youtube.com/shorts/btMTBGF6gqY, за 50 с
+ВЫЛОЖЕНО 2026-12-18 слот 1: переписка №46 uz_kelin_nevara https://youtube.com/shorts/0PbWgV0npew, за 48 с
 
 {
- "title": "Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Oyijon, sizga tort pishirdim 🎂\n— Rahmat, kelinjon\n— Shakari ozgina koʻp boʻlibdi\n— Qaymogʻi ham ozgina kam\n— Keyingi safar yaxshiroq qilaman\n— Lekin hammasini yedim 🙂\n— Demak, zoʻr chiqibdi ❤️\n\nПереписка (перевод):\n— Мама, я испекла вам торт 🎂\n— Спасибо, невестушка\n— Сахара немного многовато\n— И крема маловато\n— В следующий раз сделаю лучше\n— Но я съела весь 🙂\n— Значит, получился отличный ❤️\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Nevaram nima qilyapti?\n— Uxlayapti, oyijon\n— Rasmini yubor\n— 📷\n— Voy, juda ozib ketibdi! Ovqat bermayapsizlarmi? 👀\n— Oyijon, bu mushugimiz 😅\n\nПереписка (перевод):\n— Что делает внучек?\n— Спит, мама\n— Пришли фото\n— 📷\n— Ой, как похудел! Вы его не кормите? 👀\n— Мама, это наша кошка 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:33 режим publish, событие workflow_dispatch
-09:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:00 комментарии: роликов просмотрено: 15, комментариев: 71
-09:36:00 комментариев новых: 9, просьб: 0
-09:36:03   переписка uz_kelin_tort: 7 сообщений, ролик 18.8 с
-09:36:19 переписка uz_kelin_tort отрендерена за 19 с
-09:36:19 переписка №45: uz_kelin_tort (chat/uz_kelin_tort.mp4, 2.5 МБ)
-09:36:22 YouTube: https://youtube.com/shorts/btMTBGF6gqY
-09:36:23 в плейлисте
-09:36:24 статус: public uploaded
+13:35:38 режим publish, событие workflow_dispatch
+13:35:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:00 комментарии: роликов просмотрено: 15, комментариев: 69
+13:36:00 комментариев новых: 6, просьб: 0
+13:36:03   переписка uz_kelin_nevara: 6 сообщений, ролик 14.5 с
+13:36:23 переписка uz_kelin_nevara отрендерена за 23 с
+13:36:23 переписка №46: uz_kelin_nevara (chat/uz_kelin_nevara.mp4, 2.7 МБ)
+13:36:25 YouTube: https://youtube.com/shorts/0PbWgV0npew
+13:36:26 в плейлисте
+13:36:26 статус: public uploaded
