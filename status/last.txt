@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-17 слот 3: переписка №28 hi_dadi_youtube https://youtube.com/shorts/mJW_jNADXyQ, за 21 с
+ВЫЛОЖЕНО 2026-12-18 слот 1: переписка №29 hi_saas_kangan https://youtube.com/shorts/iPhSl_3mde4, за 28 с
 
 {
- "title": "Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Dadi ka YouTube channel 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, mera bhajan YouTube pe daal do 🙏\nMain: Theek hai dadi\nDadi: Kitne views aaye?\nMain: 3\nDadi: Kaun kaun?\nMain: Main, mummy aur papa 🙂\nDadi: Kal se poora mohalla dekhega. Sabko bol diya 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy ji: Bahu, mera sone ka kangan nahi mil raha 🤔\nMain: Almari mein dekha mummy ji?\nMummy ji: Haan\nMain: Mandir mein?\nMummy ji: Haan\nMain: Aapke haath mein? 🙂\nMummy ji: …\nMummy ji: Bahu, tum hi meri asli beti ho 😍\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:30:37 режим publish, событие workflow_dispatch
-21:30:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:39   переписка hi_dadi_youtube: 7 сообщений, ролик 16.9 с
-21:30:56 переписка №28 hi_dadi_youtube отрендерена за 18 с (1.6 МБ)
-21:30:57 YouTube: https://youtube.com/shorts/mJW_jNADXyQ
-21:30:58 в плейлисте
-21:30:58 статус: public uploaded
+12:00:39 режим publish, событие workflow_dispatch
+12:00:39 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:42   переписка hi_saas_kangan: 8 сообщений, ролик 17.9 с
+12:01:04 переписка №29 hi_saas_kangan отрендерена за 25 с (1.8 МБ)
+12:01:06 YouTube: https://youtube.com/shorts/iPhSl_3mde4
+12:01:06 в плейлисте
+12:01:06 статус: public uploaded
