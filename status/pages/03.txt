@@ -1,103 +1,407 @@
-URL: https://max-catalog.com/?s=%D0%9D%D0%B0%D1%88+%D0%B4%D0%B5%D0%BA%D0%BE%D1%80
+URL: https://secrets.tbank.ru/novosti/vkontakte-zapustil-otzyvy-dlya-biznes-soobshchestv/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Fri, 18 Dec 2026 05:51:58 GMT
-Content-Type: text/html; charset=UTF-8
-Transfer-Encoding: chunked
+Server: QRATOR
+Date: Fri, 18 Dec 2026 05:54:57 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1552432
 Connection: close
-Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
-X-WP-Cache: BYPASS
+x-request-id: 8cb64d9b-bfc0-4258-a7bb-16137ee2b978
+cache-control: max-age=600, s-maxage=600, public
+last-modified: Tue, 19 Nov 2024 12:43:36 GMT
+etag: W/"HKgSO7Ahi+5kKJVGQfwAuQ=="
+vary: accept-encoding
+x-cache-cluster-b-cache-status: EXPIRED
+x-cache-cluster-b-date: Wednesday, 16-Dec-2026 23:36:22 UTC
+x-cache-cluster-a-cache-status: STALE
+x-cache-cluster-a-date: Friday, 18-Dec-2026 05:54:56 UTC
+age: 0
+x-envoy-upstream-service-time: 11
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Set-Cookie: qrator_msid2=v2.0.1797573296.895.2850d5a3aUBDckn1|jKkZODe8UZKhfhEU|c5mMklinXYGKB5PRWj5CypdKiBjUZLDy7EVyGMHKu+ncEczXsP4LwrP1JtIw+XYVIS81bWN64Qh7tZ3A9e1XBA==-xlEtuqns9fUPkl8AP0BJigAfr10=; Max-Age=1000; Path=/; HttpOnly; SameSite=None; Secure; Domain=.tbank.ru;
 
-Поиск «Наш декор» в каталоге MAX 
- M 
- Каналы 17.4K 
- Чаты 565 
- Боты 277 
- Стикеры 17 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
+В соцсети ВКонтакте появился раздел с отзывами для бизнес-сообществ — новости Т-Бизнес секретов 
+ Бухгалтерское обслуживание Бухгалтерское обслуживание Личный бухгалтер заберет налоговый учет под ключ — это удобно Личный бухгалтер заберет налоговый учет под ключ — это удобно Подробнее 
+ Подробнее 
+ Локальный код Все статьи 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Тренды 
+ Новости 
+ Блоги компаний 
+ Локальный код Открыть ИП в Т- банке 
+ Все статьи 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Бесплатно открыть ИП и счет для бизнеса 
+ Запуск и развитие 
+ Идеи для бизнеса 
+ Онлайн- торговля 
+ Развитие бизнеса 
+ Сотрудники 
+ Маркетинг 
+ Безопасность бизнеса 
+ Бухгалтерия и налоги 
+ УСН и АУСН 
+ Патент 
+ Самозанятость 
+ Уплата налогов 
+ 2027 
+ Отчетность 
+ Календарь бухгалтера 
+ Тренды 
+ Шпаргалки 
+ Как есть 
+ Исследования 
+ Дебаты 
+ Полезные инструменты 
+ Шаблоны документов 
+ Калькуляторы 
+ Чек- листы 
+ Бесплатные курсы 
+ Производственный календарь 
+ Справочник 
+ Бесплатно открыть ИП и счет для бизнеса 
+ Новости 
+ Тренды 
+ Идеи для бизнеса 
+ Бизнес с нуля 
+ Блоги компаний 
+ Онлайн- торговля 
+ Бухгалтерия 
+ Личный опыт 
+ Справочник 
+ Шаблоны документов 
+ Идеи для бизнеса 
+ Бизнес с нуля 
+ Онлайн- торговля 
+ Бухгалтерия 
+ Личный опыт 
+ Справочник 
+ Шаблоны документов 
+ Открыть ИП в Т- банке 
+ Бухгалтерское обслуживание Бухгалтерское обслуживание Личный бухгалтер заберет налоговый учет под ключ — это удобно Личный бухгалтер заберет налоговый учет под ключ — это удобно Подробнее 
+ Подробнее 
+ Новости 
+ ВКонтакте запустил раздел с отзывами для бизнес‑сообществ 
+ 19 ноября 2024 
+ Редактор: Максим Кушнарев 
  0 
- Добавить 
- M 
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- Избранное 
- Добавить в каталог 
- Результаты поиска: Наш декор 
- Ничего не найдено 
- Найти 
- Ничего не найдено
- К сожалению, по вашему запросу ничего не найдено. Попробуйте изменить запрос или воспользуйтесь каталогом.
- Советы для поиска:
- Проверьте правильность написания
- Попробуйте более общие слова
- Используйте меньше слов в запросе
- Все каналы 
- На главную 
- M 
- Самый полный каталог каналов, чатов, ботов и стикеров для мессенджера MAX. Находите интересный контент и добавляйте свои ресурсы. 
- Каталог
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- ТОП каналов 
- Категории
- Новости и СМИ 
- Образование 
- Политика 
- Семья и дети 
- Блоги 
- Другое 
- Информация
- О проекте 
- Добавить ресурс 
- Контакты 
- Политика конфиденциальности 
- Условия использования 
- © 2026 MAX-Catalog.com. Все права защищены. 
- Данный сайт не является официальным сайтом мессенджера MAX и никак не связан с max.ru. Все товарные знаки принадлежат их законным владельцам.
+ Сохранить в закладках 
+ Нравится 
+ Сохранить 
+ Сохранить в закладках 
+ Отзывы будут отображаться в открытом доступе и влиять на рейтинг компании 
+Что случилось.
+ В бизнес‑сообществах ВКонтакте появилась возможность оставлять отзывы, рассказали Т‑Бизнес секретам в пресс‑службе компании. Пользователи теперь могут оценить качество товара, услуги или визита в магазин. 
+ Новая опция доступна в шапке бизнес‑сообщества. Пользователи могут написать один отзыв на каждое сообщество, прикрепить к нему до пяти фотографий, а также редактировать или удалять свои записи. Все отзывы проходят автоматическую модерацию перед публикацией. 
+ Отзывы отображаются в открытом доступе и влияют на рейтинг сообщества — от 1 до 5 звезд. Их можно сортировать, а также увидеть, кто из друзей поделился своим мнением о компании. 
+ Раздел с отзывами ранее тестировали на отдельных бизнес‑сообществах, теперь он доступен всем пользователям и компаниям. 
+Что это значит для бизнеса.
+ Новая функция позволяет компаниям получать обратную связь и работать над улучшением сервиса. Клиенты получают больше информации о бизнесе, включая рекомендации друзей. 
+ Т‑Бизнес секреты: новости, анонсы событий, советы предпринимателей 
+ Телеграм Макс 
+ Сохранить в закладках 
+ Telegram 
+ ВКонтакте 
+ Дзен 
+ Публикуйте статьи в Блогах компаний Блогах компаний 
+ Бесплатно делитесь опытом и экспертизой от имени вашей компании и от себя
+ Написать статью Бизнес с нуля
+ Идеи для бизнеса 
+ С чего начать 
+ Вопросы‑ответы 
+ Чек‑листы 
+ Телеграм‑канал с идеями для бизнеса 
+ Курсы Школы Бизнеса 
+ Как начать продавать на Wildberries 
+ Как открыть ИП и запустить бизнес 
+ Excel для работы и бизнеса 
+ Все курсы 
+ Отрасли
+ Маркетплейсы 
+ IT и стартапы 
+ Розница 
+ Телеграм‑канал про маркетплейсы 
+ Личный опыт
+ Интервью 
+ Авторские колонки 
+ Истории бизнеса 
+ Развитие
+ Маркетинг 
+ Сотрудники 
+ Автоматизация 
+ Управление командой 
+ Госзакупки 
+ Валюта 
+ Бухгалтерия
+ Налоги 
+ УСН 
+ Производственный календарь 
+ Календарь бухгалтера 
+ Бизнес‑калькуляторы 
+ Телеграм‑канал для бухгалтеров 
+ В курсе событий
+ Новости 
+ Тренды 
+ Исследования 
+ Телеграм‑канал с новостями бизнеса 
+ Спецпроекты
+ Блоги компаний 
+ Бизнес‑книги 
+ Мероприятия 
+ Технологии 
+ Справочник предпринимателя 
+ Еще
+ Команда проекта 
+ Продукты Т‑Банка 
+ Вакансии 
+ Медиакит Т‑Бизнес секретов 
+ Стать экспертом 
+ © 2006—2026, АО «ТБанк», лицензия ЦБ РФ №2673. Почта для вопросов: secrets@tbank.ru. secrets@tbank.ru. Пожалуйста, ознакомьтесь с Условиями обработки информации, Условиями обработки информации, Правилами пользования сайтом Правилами пользования сайтом и Политикой конфиденциальности. Политикой конфиденциальности. На информационном ресурсе применяются рекомендательные технологии рекомендательные технологии . При применении информационных технологий предоставления информации осуществляется сбор, систематизация и анализ сведений, относящихся к предпочтениям пользователей сети «Интернет», находящихся на территории Российской Федерации. 
+ Войдите 
+ Вы сможете комментировать статьи и сохранять материалы 
+ Электронная почта или телефон 
+ @mail.ru 
+ @gmail.com 
+ @yandex.ru 
+ @ya.ru 
+ @rambler.ru 
+ @yahoo.com 
+ @outlook.com 
+ Войти Через сайт или соцсеть
+ Продолжая, вы даете согласие на получение рекламы согласие на получение рекламы и принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
+ Условия предоставления согласия на получение рекламы и рекламной рассылки по сетям электросвязи 
+ Я даю согласие, если при заполнении формы мной не указано иное, на получение рекламы 
+ и рекламной рассылки по сетям электросвязи, в том числе посредством использования телефонной, факсимильной, подвижной 
+ радиотелефонной связи от АО «ТБанк», ОГРН 1027739642281, универсальная лицензия Банка России № 2673, адрес 127287, г. Москва, 
+ ул. Хуторская 2⁠-⁠я, д. 38А, стр. 26 (далее — Банк) и его аффилированных лиц, а также партнеров Банка.
+ Реклама и рекламная рассылка может быть направлена на привлечение внимания, формирование 
+ или поддержание интереса к продуктам/услугам Банка и партнеров и аффилированных лиц Банка.
+ Я уведомлен, что предоставление настоящего согласия является моим правом, осуществляется мной добровольно 
+ по моему собственному волеизъявлению, и не является обязательным условием для заключения с Банком универсального договора 
+ на предоставление продуктов/услуг Банка. Банк подтверждает, что отказ клиента и/или иного физического лица от получения рекламы 
+ и рекламной рассылки по сетям электросвязи, не является основанием для изменения или расторжения универсального договора, 
+ отказа в выдаче или предоставлении продуктов и услуг Банка или отказа в заключении универсального договора на предоставление продуктов/услуг Банка.
+ Я уведомлен, что могу отказаться от получения рекламы и рекламной рассылки по сетям электросвязи 
+ посредством направления соответствующего уведомления на адрес электронной почты secrets@tbank.ru. secrets@tbank.ru. 
+ Согласие действует без ограничения срока с момента его предоставления до даты отзыва мной согласия.
+ Термины и значения, содержащиеся в настоящих Условиях предоставления согласия на получение рекламы 
+ и рекламной рассылки по сетям электросвязи, используются в значении, определенном Условиями комплексного банковского 
+ обслуживания физических лиц, которые размещены на сайте tbank.ru. tbank.ru. 
+ Я уведомлен, что в случае непредоставления мной при заполнении формы согласия на получение рекламы 
+ и рекламной рассылки по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка, подключение мной рекламы и рекламной рассылки 
+ по сетям электросвязи от Банка, аффилированных лиц Банка и партнеров Банка осуществляется путем обращения через Дистанционные каналы обслуживания Банка.
+ Вы можете написать на электронную почту secrets@tbank.ru. secrets@tbank.ru. 
+ Тогда вы будете получать рекламу и рекламные рассылки и узнавать о выгодных предложениях Банка, его аффилированных лиц и его партнеров 
+ Даю согласие на получение мной рекламы и рекламной рассылки по сетям электросвязи от банка (в т.ч. Т‑Бизнес секретов), аффилированных лиц и партнеров банка 
+ Продолжить 
+ Добавьте почту 
+ Мы отправим вам приглашение на мероприятие 
+ Электронная почта 
+ @mail.ru 
+ @gmail.com 
+ @yandex.ru 
+ @ya.ru 
+ @rambler.ru 
+ @yahoo.com 
+ @outlook.com 
+ Добавить Продолжая, вы принимаете правила пользования сайтом правила пользования сайтом , условия передачи информации условия передачи информации 
+ Публикуйте статьи через телеграм‑бота 
+ Проверим материал в течение 7 рабочих дней и разместим на главной странице сайта 
+ Написать статью
 
 ССЫЛКИ:
-https://max-catalog.com/
-https://max-catalog.com/about/
-https://max-catalog.com/add/
-https://max-catalog.com/bots/
-https://max-catalog.com/channels/
-https://max-catalog.com/channels/blogi/
-https://max-catalog.com/channels/drugoe/
-https://max-catalog.com/channels/novosti-i-smi/
-https://max-catalog.com/channels/obrazovanie/
-https://max-catalog.com/channels/politika/
-https://max-catalog.com/channels/semya-i-deti/
-https://max-catalog.com/chats/
-https://max-catalog.com/contacts/
-https://max-catalog.com/download/
-https://max-catalog.com/download/android/
-https://max-catalog.com/download/ios/
-https://max-catalog.com/download/linux/
-https://max-catalog.com/download/macos/
-https://max-catalog.com/download/windows/
-https://max-catalog.com/favorites/
-https://max-catalog.com/privacy/
-https://max-catalog.com/stickers/
-https://max-catalog.com/terms/
-https://max-catalog.com/top/
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/css/components.css
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/inter-v20-cyrillic_latin-regular.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/fonts/unbounded-v12-cyrillic_latin-600.woff2
-https://max-catalog.com/wp-content/themes/max-catalog-theme/assets/js/main.js
-https://max-catalog.com/wp-content/themes/max-catalog-theme/favicon.svg
+/
+/baza-ekspertov-bs/
+/bezopasnost-biznesa/?internal_source=header-vsestati-bezopasnost_biznesa
+/biznes-s-nulya/?internal_source=header-biznes_s_nulya
+/biznes-s-nulya/?internal_source=header-vsestati-biznes_s_nulya
+/blogi-kompanij/
+/blogi-kompanij/?internal_source=header-blogi_kompanij
+/buhgalteriya/?internal_source=header-buhgalteriya
+/buhgalteriya/?internal_source=header-vsestati-buhgalteriya
+/calculators/
+/calculators/?internal_source=header-vsestati-calculators
+/calendar/2026/
+/calendar/2026/?internal_source=header-vsestati-2026
+/calendar/bukhgalterskiy-2026/
+/calendar/bukhgalterskiy-2026/?internal_source=header-vsestati-bukhgalterskiy_2026
+/check-list/
+/check-list/?internal_source=header-vsestati-check_list
+/courses/
+/courses/?internal_source=header-vsestati-courses
+/courses/kak-ispolzovat-excel-v-malom-biznese/
+/courses/kak-prodavat-na-wildberries/
+/courses/kak-stat-ip/
+/documents/?internal_source=header-documents
+/documents/?internal_source=header-vsestati-documents
+/editor/3d262c04-708d-4381-9ffd-af8da5a75cc9/
+/editor/5a5eb5fc-cc45-4359-9828-5b4800aa849c/
+/glossarij/
+/glossarij/?internal_source=header-glossarij
+/glossarij/?internal_source=header-vsestati-glossarij
+/knigi-dlya-biznesa/
+/komanda/
+/lichnyj-opyt/?internal_source=header-lichnyj_opyt
+/mediakit/
+/meropriyatiya/
+/novosti/
+/novosti/?internal_source=header-novosti
+/online-torgovlya/?internal_source=header-online_torgovlya
+/products/
+/profile/116469/
+/razvitie/?internal_source=header-vsestati-razvitie
+/razvitie/goszakupki/
+/search/
+/tag/2027/?internal_source=header-vsestati-2027
+/tag/avtomatizacziya/
+/tag/debaty/?internal_source=header-vsestati-debaty
+/tag/idei-dlya-biznesa/
+/tag/idei-dlya-biznesa/?internal_source=header-idei_dlya_biznesa
+/tag/idei-dlya-biznesa/?internal_source=header-vsestati-idei_dlya_biznesa
+/tag/intervyu/
+/tag/issledovaniya/
+/tag/issledovaniya/?internal_source=header-vsestati-issledovaniya
+/tag/istorii/
+/tag/it/
+/tag/kak-est/?internal_source=header-vsestati-kak_est
+/tag/komanda/
+/tag/marketing/
+/tag/marketing/?internal_source=header-vsestati-marketing
+/tag/marketplejsy/
+/tag/mneniya/
+/tag/nalogi/
+/tag/nalogi/?internal_source=header-vsestati-nalogi
+/tag/osnovy/
+/tag/otchetnost/?internal_source=header-vsestati-otchetnost
+/tag/patent/?internal_source=header-vsestati-patent
+/tag/rabota-s-valyutoj/
+/tag/roznicza/
+/tag/samozanyatye/?internal_source=header-vsestati-samozanyatye
+/tag/shpargalka/?internal_source=header-vsestati-shpargalka
+/tag/sotrudniki/
+/tag/sotrudniki/?internal_source=header-vsestati-sotrudniki
+/tag/usn/
+/tag/usn/?internal_source=header-vsestati-usn
+/tehnologii/
+/terms/
+/trendy/
+/trendy/?internal_source=header-trendy
+/trendy/?internal_source=header-vsestati-trendy
+/usloviya-peredachi-dannyh/
+/vakansii
+/voprosy-otvety/
+http://secrets.tbank.ru/novosti/vkontakte-zapustil-otzyvy-dlya-biznes-soobshchestv/
+https://cdn.tbank.ru
+https://cdn.tbank.ru/static/documents/e4f5df1b-5401-4091-b6ca-8af82e27ed4b.pdf
+https://cdn.tbank.ru/static/documents/rules-use-recommendation-technologies.pdf
+https://dzen.ru/bs_business
+https://eye.targetads.io/view/click?pid=12486&amp;cn=44389&amp;pl=119664&amp;internal_source=tsecrets-novosti-vkontakte_zapustil_otzyvy_dlya_biznes_soobshchestv-infup-click
+https://localkod.ru/?internal_source=header
+https://max.ru/bs_business?internal_source=tsecrets-novosti-vkontakte_zapustil_otzyvy_dlya_biznes_soobshchestv-insetend-bs_business
+https://mc.yandex.ru
+https://opis-cdn.tinkoffjournal.ru
+https://secrets.tbank.ru/feeds/rss-feed.rss
+https://sso-forms-prod.t-static.ru
+https://static2.tinkoffjournal.ru
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon.ico
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-120x120.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-180x180.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-192x192.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-270x270.png
+https://static2.tinkoffjournal.ru/business-secrets-static/master/assets/images/favicon/favicon-32x32.png
+https://t.me/+8Qjh0nhAT3ExNjIy
+https://t.me/+P8QMbnb88KI2ZTQy
+https://t.me/+P8QMbnb88KI2ZTQy?internal_source=tsecrets-novosti-vkontakte_zapustil_otzyvy_dlya_biznes_soobshchestv-insetend-%2BP8QMbnb88KI2ZTQy
+https://t.me/+UY8LZgsl2KEwNmUy
+https://t.me/+bQbnuc4VNyEzZDRi
+https://telegram.me/+x1dyq9-0L8QxM2Ni
+https://telegram.me/bs_community_bot
+https://tj-static2-origin.t-static.ru
+https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-D_OUm9vY.js
+https://tj-static2-origin.t-static.ru/ssr-facade-business-secrets/release-v3-58-0/979f2813f14be409ae8d890f50b61b74a107acc4/build/q-naDMFAHy.js
+https://vk.com/bizsekrety
+https://www.tbank.ru
+https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header-registration_ip
+https://www.tbank.ru/business/registration-ip/form/?internal_source=tsecrets-through-header_menu-registration_ip
+mailto:secrets@tbank.ru
