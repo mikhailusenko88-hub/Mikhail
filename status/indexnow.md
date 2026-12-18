@@ -1,3 +1,20 @@
+# IndexNow — 2026-12-18 09:49 UTC, коммит 2500562
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (7) из 11 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
+  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
+  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
+  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
+  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-18 09:30 UTC, коммит 631f89b
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 5 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -463,10 +480,3 @@
 - https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
   "success":true
 }
-
----
-
-# IndexNow — 2026-12-03 07:26 UTC, коммит a2d0281
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (0) из 3 изменённых файлов; без изменений по сути (только ?v=): 1
-- отправлять нечего (изменились не страницы)
