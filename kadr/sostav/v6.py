@@ -1117,6 +1117,33 @@ elif N in ('77', '77b'):   # 17.12.2026 «у вещи»: солнечная ку
     items = [dict(name='Пик', im=spr('Пик', 'left_ura_0_9'), cx=float(os.environ.get('V6_TX', .835)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .90)), dx=.03, dy=.03, minh=.88, rot=2, ff=.5),
              dict(name='Рон', im=spr('Рон', 'right_point_0_9'), cx=float(os.environ.get('V6_RX', .135)), bottom=1.02, h=.70, dx=.03, dy=.04, minh=.85, rot=-2)]
     order = ['OBJ', 'Рон', 'Пик']; rim = (255, 232, 170); rk = .55; SPX = (HX, HB - HH * .98)
+elif N in ('78', '78b'):   # 18.12.2026 «один крупно»: вечерняя кухня, огромное печенье в золотом сиянии слева, Рон крупно справа ахает от икоты, Топа маленький слева смеётся
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 78', os.environ.get('V6_LINES', 'ИКОТА НАПАЛА?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('kitchen_evening', 'kitchen_day') if has(k)), zoom=(0.45, 0.36, 1.30), sky=False, sun=None, blur=3.2)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .9), 3): t = y / (BH * .9); d.rectangle([0, y, BW, y + 3], fill=(40, 120, 220, int(195 * (1 - t) ** .8)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .33)), float(os.environ.get('V6_HB', .74)), float(os.environ.get('V6_HH', .50))
+    glow(cv, HX, HB - HH * .5, .58, col=(255, 200, 90), a=170, soft=50); glow(cv, HX, HB - HH * .5, .40, col=(255, 246, 210), a=180, soft=36); obj = A.layer()
+    paste_h(obj, next(os.path.join(el, f) for f in ('v_cookie_GLAVNOE.png', 'v_cookie.png') if os.path.exists(os.path.join(el, f))), HH, HX, HB, rot=-8, bri=1.10, sat=1.30)
+    items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .79)), bottom=float(os.environ.get('V6_TB', .97)), h=float(os.environ.get('V6_TH', .86)), dx=.03, dy=.03, minh=.86, rot=4, ff=.5),
+             dict(name='Топа', im=spr('Топа', 'right_laugh_0_9'), cx=.09, bottom=.95, h=.46, dx=.03, dy=.04, minh=.85, rot=-3)]
+    order = ['OBJ', 'Топа', 'Рон']; rim = (255, 220, 160); rk = .55; SPX = (HX, HB - HH * .98)
+elif N in ('79', '79b'):   # 18.12.2026 «у вещи»: синий морозный день, посередине-слева огромная заснеженная ёлка (фон двора крупно) в светлом сиянии, Рон крупно справа (хотел унести ёлку греться), Филя маленький слева радуется
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 79', os.environ.get('V6_LINES', 'ЁЛКА НЕ МЁРЗНЕТ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_day', 'winter_evening') if has(k)), zoom=(float(os.environ.get('V6_ZX', .50)), float(os.environ.get('V6_ZY', .28)), float(os.environ.get('V6_ZK', 1.6))), sky=False, sun=None, blur=0.6)
+    _c = ImageEnhance.Contrast(ImageEnhance.Color(cv.convert('RGB')).enhance(1.6)).enhance(1.12); cv.paste(_c.convert('RGBA'))
+    sky(cv, [(18, 92, 214), (50, 130, 244), (110, 180, 255), (190, 225, 255)], h0=.42, a0=230)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(int(BH * .55), BH, 3): t = (y - BH * .55) / (BH * .45); d.rectangle([0, y, BW, y + 3], fill=(90, 150, 245, int(110 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(6 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .44)), float(os.environ.get('V6_HB', .80)), float(os.environ.get('V6_HH', .80))
+    glow(cv, HX, HB - HH * .55, .40, col=(255, 236, 170), a=45, soft=50); obj = A.layer()
+    items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .80)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .88)), dx=.03, dy=.03, minh=.86, rot=3, ff=.5),
+             dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.10, bottom=.96, h=.50, dx=.03, dy=.04, minh=.85, rot=-3)]
+    order = ['OBJ', 'Филя', 'Рон']; rim = (255, 230, 190); rk = .55; SPX = (HX, HB - HH * 1.0)
 elif N in ('74n', '87'):   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
     # на языках: python3 yazyki.py 64 64c
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 74', os.environ.get('V6_LINES', 'ГДЕ НОВЫЙ ГОД РАНЬШЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
