@@ -1,3 +1,14 @@
+# IndexNow — 2026-12-18 09:30 UTC, коммит 631f89b
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (1) из 5 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/moldingi/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-17 09:40 UTC, коммит 3586f29
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 135 изменённых файлов; без изменений по сути (только ?v=): 132
@@ -459,25 +470,3 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 3 изменённых файлов; без изменений по сути (только ?v=): 1
 - отправлять нечего (изменились не страницы)
-
----
-
-# IndexNow — 2026-12-03 06:57 UTC, коммит ed9cbe6
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (12) из 16 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/stati/
-  https://nashdekor.ru/stati/duropolimer-chto-eto/
-  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
-  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-  https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
-  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
-  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
-  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-  https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-  https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
