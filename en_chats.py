@@ -79,7 +79,11 @@ def render_one(key, dest, quotes_dir=None, log=print):
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=CHATS[key], seed=5100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **UI)
+        # 18.12.2026: первое сообщение с первого кадра (fast) и крючок крупно над чатом (hook; нет своего — название
+        # без эмодзи) — у Ghar Ki Chat и «Чата с продавцом» так зрители уходят реже (render_fun H67).
+        hook = CHATS[key].get("hook") or re.sub(r"[^\w\s'\"?!.,:$%…—-]+", "", CHATS[key]["title"]).strip()
+        v = dict(chat=key, chat_data=CHATS[key], seed=5100 + k, music=MUSIC[k % len(MUSIC)], theme=th,
+                 fast=True, hook=hook, **UI)
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)

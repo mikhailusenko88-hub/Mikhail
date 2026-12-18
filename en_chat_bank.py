@@ -1141,3 +1141,189 @@ def _place(order):
 ORDER = _place(_mix(ORDER, NEW_0912B, done=5) + NEW_0912)
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь"
 assert set(CHATS) == set(ORDER), "история не в очереди: " + ", ".join(sorted(set(CHATS) - set(ORDER)))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# 18.12.2026 (Михаил: «да» на план). Канал упёрся в потолок: ролики не выходят за пробную группу. Лучше всего шли
+# истории «родители ловят детей на вранье», хуже всего — вторая пачка (офис, праздники, свидания). Теперь только эта
+# тема и семейный чат: офис, праздники, свидания, жёны/мужья, таксисты, соседи, арендодатели — убраны из очереди
+# (тексты — в истории git). Новые истории короткие (4–6 сообщений, 12–16 с), в первую секунду — крючок крупно
+# (hook, en_chats: fast + hook).
+DONE_1812 = ["en_wrong_number", "en_mom_house", "en_grandma_scam", "en_dad_voice", "en_group_news", "en_babysitter",
+             "en_dad_library", "en_gf_deleted", "en_mom_story", "en_dad_review", "en_wife_card", "en_mom_lol",
+             "en_casserole", "en_snow_day", "en_wife_gym", "en_boss_beach", "en_report_card", "en_first_date",
+             "en_teacher_homework", "en_ugly_sweater", "en_mom_calls", "en_cat_sitter", "en_grandma_caps",
+             "en_dad_netflix", "en_new_number", "en_elf_shelf", "en_group_pizza", "en_snoring", "en_gf_dad",
+             "en_grandma_snow", "en_group_lasagna", "en_secret_santa", "en_raise"]
+DROP_1812 = ["en_landlord", "en_lights_neighbor", "en_ride_receipt", "en_wifi_name", "en_gf_stickers", "en_xmas_santa",
+             "en_wife_flowers", "en_family_photo", "en_dad_lights", "en_wife_receipt", "en_landlord_max", "en_gym_6am",
+             "en_xmas_gift", "en_cookies_santa", "en_sis_dress", "en_return_gift", "en_fries", "en_regift",
+             "en_ex_netflix", "en_payday", "en_fruitcake", "en_bff_crush", "en_paint_color", "en_office_lunch",
+             "en_wife_sofa", "en_neighbor_book", "en_sis_car", "en_nye", "en_resolution", "en_boss_ny", "en_uber",
+             "en_bro_haircut", "en_gf_nothing", "en_wife_diet", "en_dog_love", "en_landlord_heat", "en_sis_wedding",
+             "en_lost_dog", "en_husband_dinner", "en_roommate", "en_interview", "en_wife_asleep"]
+
+chat("en_p_sleepover", "Dad", "D", "dad", "'I'm sleeping at Jake's' — Dad was with Jake's mom 😳", """
+> Sleeping at Jake's tonight, ok?
+< Sure. Say hi to his mom
+> She says hi!
+< Funny. She's at our house playing cards with me :smile:
+""", hook="I told Dad I'm sleeping at Jake's…")
+
+chat("en_p_finals", "Dad", "D", "dad", "'Studying for finals' — Dad checked my Xbox 💀", """
+> Can't talk, studying for finals
+< Proud of you!
+< Quick question
+< Why has your Xbox been online for 6 hours?
+> …it's studying too
+""", hook="I told Dad I'm studying for finals…")
+
+chat("en_p_miles", "Dad", "D", "dad", "Borrowed Dad's car for '10 minutes'… 340 miles 💀", """
+> Car's back, thanks Dad!
+< Just the mall like you said?
+> Yep, 10 minutes away
+< Then why did you drive 340 miles?
+> …the mall was closed
+""", hook="I borrowed Dad's car for 10 minutes…")
+
+chat("en_p_veggies", "Mom", "M", "mom", "'I ate all my veggies' — the dog snitched 😂", """
+> Ate all my veggies Mom :smile:
+< Wow, great job!
+< Then why is the dog burping broccoli?
+> …he's on a diet
+""", hook="I told Mom I ate all my vegetables…")
+
+chat("en_p_bedtime", "Mom", "M", "mom", "'Already sleeping' — Mom: sleeping people don't type 💀", """
+< Lights off, it's 10 PM
+> Already sleeping
+< Sleeping people don't type
+> …sleep texting
+< Your tablet is mine till Friday :heart:
+""", hook="Mom texted me at 10 PM…")
+
+chat("en_p_bake_sale", "Family Group", "F", "group", "Who ate the bake sale cookies? Mom has footage 😂", """
+<Mom> Who ate the cookies for the bake sale?
+<Sis> Not me
+> Not me either
+<Dad> Not me
+<Mom> The kitchen camera shows all THREE of you :angry:
+""", hook="Someone ate the bake sale cookies…")
+
+chat("en_p_math", "Mom", "M", "mom", "'I was in math all day' — math was cancelled 💀", """
+< School called. You weren't there today
+> What?? I was in math all day!
+< Interesting. Math was cancelled
+< Your teacher is sick
+> …I sat there alone
+""", hook="The school called my mom…")
+
+chat("en_p_bowl_cut", "Mom", "M", "mom", "Mom found my sister's hair on the floor 😳", """
+< Why is your sister's hair on the floor?
+> Maybe it fell
+< It fell into a perfect bowl cut?
+> She asked for it :sweat:
+< She's 4
+""", hook="Mom came home early…")
+
+chat("en_p_signature", "Mom", "M", "mom", "I signed my test for Mom… with 'Mom' 💀", """
+< Your teacher says she never got my signature
+> Weird, I gave it to her
+< She says it's signed "Mom"
+> That's your name to me :love:
+""", hook="My teacher emailed Mom about my test…")
+
+chat("en_p_curfew", "Mom", "M", "mom", "'I'm literally at the door' — Mom was AT the door 😳", """
+> Home by 11, promise!
+< It's 11:05
+> I'm literally at the door
+< Which door? I'm standing at it
+""", hook="I promised Mom I'd be home by 11…")
+
+chat("en_p_tracking", "Dad", "D", "dad", "'Stop tracking me, Dad' — I told him myself 💀", """
+> Dad stop tracking my location
+< I'm not tracking you
+> Then how do you know I'm at the arcade?
+< You just told me :smile:
+""", hook="I caught Dad tracking my location…")
+
+chat("en_p_book_money", "Mom", "M", "mom", "$20 'for a school book'… then the pizza guy arrived 😂", """
+> Mom can I have $20 for a school book?
+< Which book?
+> Uh… Pizza for Beginners
+< The pizza guy is at our door asking for you
+""", hook="I asked Mom for $20 for a school book…")
+
+chat("en_p_emma", "Mom", "M", "mom", "'Studying at Emma's' — Emma posted a photo 💀", """
+> Mom I'm at Emma's, studying
+< Nice! Emma just posted a photo
+< You're at a concert
+> It's a… study concert
+""", hook="I told Mom I'm studying at Emma's…")
+
+chat("en_p_dog_walk", "Mom", "M", "mom", "'I walked the dog 30 minutes' — the dog was at the groomer 😂", """
+< Did you walk the dog?
+> Yes! 30 minutes!
+< He's been at the groomer all day
+> …such a good boy, he waited
+""", hook="Mom asked if I walked the dog…")
+
+chat("en_p_grandma_ipad", "Family Group", "F", "group", "Grandma thanked me in the family chat… big mistake 💀", """
+<Grandma> Thank you for the iPad lesson yesterday sweetie :heart:
+<Mom> Yesterday? He said he was at practice
+<Grandma> We practiced on the iPad :smile:
+> Grandma please stop helping
+""", hook="Grandma wrote in the family chat…")
+
+chat("en_p_sneakers", "Mom", "M", "mom", "'A friend gave me these sneakers' — the friend is Visa 💀", """
+< Where did you get $200 sneakers?
+> A friend gave them to me
+< Which friend?
+> Uh… Visa
+< That's MY Visa
+""", hook="Mom saw my new sneakers…")
+
+chat("en_p_test_95", "Mom", "M", "mom", "'I got 95 on my test!' — Mom turned the photo 💀", """
+> Got 95 on my test!!
+< Amazing! Send a photo
+< Honey, it's upside down
+< It's 56
+""", hook="I got my test back…")
+
+chat("en_p_sick_day", "Mom", "M", "mom", "'Too sick for school' — until Mom said THIS 😂", """
+> Mom I'm too sick for school
+< Ok rest. I'll cancel your game tonight
+> Wait I feel a lot better
+< Get dressed :smile:
+""", hook="I told Mom I'm too sick for school…")
+
+chat("en_p_birthday", "Mom", "M", "mom", "'Happy birthday Mom!' — it was yesterday 💀", """
+> Happy birthday Mom!!! :heart:
+< Thank you sweetie
+< It was yesterday
+> I'm early for next year
+""", hook="I texted Mom happy birthday…")
+
+chat("en_p_cake", "Family Group", "F", "group", "Who ate half the birthday cake? Grandma confessed 😂", """
+<Dad> Who ate half of Grandma's birthday cake?
+<Bro> Wasn't me
+> Not me either
+<Grandma> It was me. I'm 80, I eat what I want :laugh:
+""", hook="Half of Grandma's birthday cake is gone…")
+
+NEW_1812 = ["en_p_sleepover", "en_p_finals", "en_p_miles", "en_p_veggies", "en_p_bedtime", "en_p_bake_sale",
+            "en_p_math", "en_p_bowl_cut", "en_p_signature", "en_p_curfew", "en_p_tracking", "en_p_book_money",
+            "en_p_emma", "en_p_dog_walk", "en_p_grandma_ipad", "en_p_sneakers", "en_p_test_95", "en_p_sick_day",
+            "en_p_birthday", "en_p_cake"]
+for _k in DROP_1812:
+    CHATS.pop(_k)
+_old = [k for k in ORDER if k in CHATS and k not in DONE_1812]
+_new = list(NEW_1812)
+_rest = []
+while _old or _new:                       # новая, старая семейная, новая, старая…
+    if _new:
+        _rest.append(_new.pop(0))
+    if _old:
+        _rest.append(_old.pop(0))
+ORDER = DONE_1812 + _rest
+assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь 18.12"
+assert set(CHATS) == set(ORDER), "история не в очереди: " + ", ".join(sorted(set(CHATS) - set(ORDER)))
