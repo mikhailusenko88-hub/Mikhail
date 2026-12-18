@@ -33,7 +33,8 @@
   "en_group_lasagna",
   "en_secret_santa",
   "en_raise",
-  "en_p_sleepover"
+  "en_p_sleepover",
+  "en_screenshot_mom"
  ],
  "history": [
   {
@@ -273,6 +274,13 @@
    "key": "en_p_sleepover",
    "link": "https://youtube.com/shorts/mGVHEyNxHuM",
    "at": "2026-12-18 13:51"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 3,
+   "key": "en_screenshot_mom",
+   "link": "https://youtube.com/shorts/EkCyJrC26TE",
+   "at": "2026-12-19 00:20"
   }
  ]
 }
