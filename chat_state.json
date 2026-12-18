@@ -32,7 +32,8 @@
   "en_grandma_snow",
   "en_group_lasagna",
   "en_secret_santa",
-  "en_raise"
+  "en_raise",
+  "en_p_sleepover"
  ],
  "history": [
   {
@@ -265,6 +266,13 @@
    "key": "en_raise",
    "link": "https://youtube.com/shorts/wNOE9fZXUYk",
    "at": "2026-12-18 04:26"
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 2,
+   "key": "en_p_sleepover",
+   "link": "https://youtube.com/shorts/mGVHEyNxHuM",
+   "at": "2026-12-18 13:51"
   }
  ]
 }
