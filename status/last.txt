@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-18 слот 2: переписка №47 uz_uka_komp https://youtube.com/shorts/Kyw6BFGPXOk, за 48 с
+ВЫЛОЖЕНО 2026-12-18 слот 3: переписка №48 uz_oyi_shamollash https://youtube.com/shorts/KVLWF-oXXck, за 52 с
 
 {
- "title": "Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nUkam bilan yozishma 🙂\n\n— Aka, kompyuteringni olsam boʻladimi?\n— Nimaga?\n— Uy vazifasi\n— Qaysi fan?\n— Fizika\n— Fizikadan kompyuterda nima qilasan? 🤔\n— Futbol oʻyinida ham fizika bor-ku 🙂\n\nПереписка (перевод):\n— Брат, можно взять твой компьютер?\n— Зачем?\n— Домашнее задание\n— По какому предмету?\n— Физика\n— Что ты по физике на компьютере делать будешь? 🤔\n— В футбольной игре тоже есть физика 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Oyi, ozgina shamollabman 😅\n— Voy! Asal bilan issiq choy ich\n— Hozir yetib boraman!\n— Oyi, siz Samarqanddasiz, men Toshkentdaman 😅\n— Poyezddaman 🙂\n\nПереписка (перевод):\n— Мам, я немного простыл 😅\n— Ой! Пей горячий чай с мёдом\n— Сейчас приеду!\n— Мам, вы в Самарканде, я в Ташкенте 😅\n— Я уже в поезде 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:39 режим publish, событие workflow_dispatch
-16:35:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:01 комментарии: роликов просмотрено: 15, комментариев: 69
-16:36:01 комментариев новых: 4, просьб: 0
-16:36:04   переписка uz_uka_komp: 7 сообщений, ролик 16.4 с
-16:36:24 переписка uz_uka_komp отрендерена за 23 с
-16:36:24 переписка №47: uz_uka_komp (chat/uz_uka_komp.mp4, 1.1 МБ)
-16:36:26 YouTube: https://youtube.com/shorts/Kyw6BFGPXOk
-16:36:27 в плейлисте
-16:36:27 статус: public uploaded
+19:35:51 режим publish, событие workflow_dispatch
+19:35:52 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:18 комментарии: роликов просмотрено: 15, комментариев: 74
+19:36:18 комментариев новых: 10, просьб: 0
+19:36:21   переписка uz_oyi_shamollash: 5 сообщений, ролик 14.6 с
+19:36:40 переписка uz_oyi_shamollash отрендерена за 22 с
+19:36:40 переписка №48: uz_oyi_shamollash (chat/uz_oyi_shamollash.mp4, 1.0 МБ)
+19:36:42 YouTube: https://youtube.com/shorts/KVLWF-oXXck
+19:36:43 в плейлисте
+19:36:43 статус: public uploaded
