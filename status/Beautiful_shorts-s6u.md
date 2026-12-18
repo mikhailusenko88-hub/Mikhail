@@ -1,24 +1,24 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-18 05:30 UTC
+Проверено: 2026-12-18 12:54 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-17 16:58 · 85084 просм. · Broken Glass Rebuilds a Reindeer to Jingle Bells… One Note at a Time 🦌 #shorts · OYyfQ7-6o-8
-- 2026-12-17 06:54 · 47241 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Only the Lights Stay 🎄 #shorts · 4aAksN5u-mY
-- 2026-12-16 18:22 · 92563 просм. · Nutcracker Made of Glass Ornaments Shatters to Jingle Bells… and Snaps His Jaw on HEY! #shorts · Pvl-PbQygBA
-- 2026-12-16 09:42 · 129679 просм. · Angel of Glass Ornaments Shatters to Jingle Bells… Only Her Wings and Halo Survive 😇 #shorts · tZS-mwMqrdk
-- 2026-12-15 17:30 · 366210 просм. · Glass Ornament Penguin Shatters to Jingle Bells… Watch the Hat on HEY! 🐧 #satisfying #shorts · uWljFqyYTrg
-- 2026-12-14 17:23 · 337654 просм. · Gingerbread Man from 26 Glass Ornaments Shatters to Jingle Bells… and Rebuilds Himself 🍪 #shorts · Z7m7F7pyeh8
-- 2026-12-13 16:56 · 914093 просм. · Reindeer of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🦌 #satisfying #shorts · WjfVF-Chh3Q
-- 2026-12-12 19:24 · 840013 просм. · Santa of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎅 #satisfying #shorts · 4bF_H3-026M
-- 2026-12-11 19:52 · 286892 просм. · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · u9Kf98jXYfw
-- 2026-12-09 03:55 · 121707 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying #shorts · tLkeDrzpcgQ
-- 2026-12-07 21:35 · 34239 просм. · 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfying #shorts · -wPsQW2KkbU
-- 2026-12-06 18:11 · 36852 просм. · 11 Glass Bells Shatter to Jingle Bells… Then Rebuild 🔔 #satisfying #shorts · 7BB8-18rZio
-- 2026-12-05 17:11 · 42552 просм. · 11 Christmas Ornaments Shatter to Jingle Bells… Then Rebuild 🎄 #satisfying #shorts · CDLg5I3XN8s
-- 2026-12-02 20:47 · 18352 просм. · Ruby & Emerald Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · -fJJHkClHXk
-- 2026-11-29 22:40 · 5689 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
+- 2026-12-17 16:58 · 132566 просм. · Broken Glass Rebuilds a Reindeer to Jingle Bells… One Note at a Time 🦌 #shorts · OYyfQ7-6o-8
+- 2026-12-17 06:54 · 51229 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Only the Lights Stay 🎄 #shorts · 4aAksN5u-mY
+- 2026-12-16 18:22 · 94252 просм. · Nutcracker Made of Glass Ornaments Shatters to Jingle Bells… and Snaps His Jaw on HEY! #shorts · Pvl-PbQygBA
+- 2026-12-16 09:42 · 131519 просм. · Angel of Glass Ornaments Shatters to Jingle Bells… Only Her Wings and Halo Survive 😇 #shorts · tZS-mwMqrdk
+- 2026-12-15 17:30 · 368983 просм. · Glass Ornament Penguin Shatters to Jingle Bells… Watch the Hat on HEY! 🐧 #satisfying #shorts · uWljFqyYTrg
+- 2026-12-14 17:23 · 339141 просм. · Gingerbread Man from 26 Glass Ornaments Shatters to Jingle Bells… and Rebuilds Himself 🍪 #shorts · Z7m7F7pyeh8
+- 2026-12-13 16:56 · 915149 просм. · Reindeer of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🦌 #satisfying #shorts · WjfVF-Chh3Q
+- 2026-12-12 19:24 · 841630 просм. · Santa of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎅 #satisfying #shorts · 4bF_H3-026M
+- 2026-12-11 19:52 · 289953 просм. · Snowman of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds ☃️ #satisfying #shorts · u9Kf98jXYfw
+- 2026-12-09 03:55 · 122602 просм. · Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying #shorts · tLkeDrzpcgQ
+- 2026-12-07 21:35 · 34877 просм. · 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfying #shorts · -wPsQW2KkbU
+- 2026-12-06 18:11 · 37044 просм. · 11 Glass Bells Shatter to Jingle Bells… Then Rebuild 🔔 #satisfying #shorts · 7BB8-18rZio
+- 2026-12-05 17:11 · 42776 просм. · 11 Christmas Ornaments Shatter to Jingle Bells… Then Rebuild 🎄 #satisfying #shorts · CDLg5I3XN8s
+- 2026-12-02 20:47 · 18593 просм. · Ruby & Emerald Christmas Ornaments Shatter… Then Rebuild 🎄 #satisfying #shorts · -fJJHkClHXk
+- 2026-11-29 22:40 · 5854 просм. · POV: 31 days until New Year's Eve (sound ON) #shorts · MijiOkvoVKQ
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · Broken Glass Rebuilds a Reindeer to Jingle Bells… One Note at a Time 🦌 #shorts · OYyfQ7-6o-8

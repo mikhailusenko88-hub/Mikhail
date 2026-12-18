@@ -1,26 +1,28 @@
 # Oila chati  (@oilachati)
-Проверено: 2026-12-18 05:30 UTC
+Проверено: 2026-12-18 12:54 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-18 04:36 · 289 просм. · Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка #shorts · btMTBGF6gqY
-- 2026-12-17 14:36 · 4439 просм. · «Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts · ucqjFWqU9sw
-- 2026-12-17 11:36 · 41502 просм. · «Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts · WH-7g_9FtaI
-- 2026-12-17 08:36 · 24771 просм. · «Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts · SoL5s6Jdp7M
-- 2026-12-17 04:37 · 88474 просм. · Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts · 65FSgdk8Az8
-- 2026-12-16 14:36 · 8121 просм. · «Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts · V4wWFbPpzj8
-- 2026-12-16 11:36 · 79466 просм. · Oila guruhida: «Bayramni qayerda nishonlaymiz?» 😁 #shorts · _Px9K2YN0Lk
-- 2026-12-16 08:37 · 12847 просм. · Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts · OWfqIJFzyRM
-- 2026-12-16 04:37 · 48275 просм. · «Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts · 2VWTZQlsXwI
-- 2026-12-15 14:46 · 28543 просм. · Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts · W024efDd4GY
-- 2026-12-15 11:36 · 46495 просм. · Oyijon: «Rasmini yuboraymi?» 😆 Переписка с мамой #shorts · tdeggsjMqzU
-- 2026-12-15 08:36 · 32282 просм. · «2 kilo ozdim!» 😆 · Xotinim bilan yozishma #shorts · H1jCESvmN6Q
-- 2026-12-15 04:36 · 421910 просм. · «Bugun chuchvara tugamiz!» — Oyijon 😁 Переписка с мамой #shorts · PxDskbnOFB8
-- 2026-12-14 14:50 · 38797 просм. · Qaynonam yozdi: «Shanba kuni boʻshmisiz?» 😆 #shorts · nidNCBMKq4w
-- 2026-12-14 11:36 · 37481 просм. · Dadam yozdi: «Internet ishlamayapti» 😁 #shorts · 0EcLxVIKxcc
+- 2026-12-18 11:36 · 634 просм. · Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts · Kyw6BFGPXOk
+- 2026-12-18 08:36 · 5846 просм. · «Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts · 0PbWgV0npew
+- 2026-12-18 04:36 · 11810 просм. · Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка #shorts · btMTBGF6gqY
+- 2026-12-17 14:36 · 5544 просм. · «Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts · ucqjFWqU9sw
+- 2026-12-17 11:36 · 56883 просм. · «Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts · WH-7g_9FtaI
+- 2026-12-17 08:36 · 34557 просм. · «Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts · SoL5s6Jdp7M
+- 2026-12-17 04:37 · 100468 просм. · Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts · 65FSgdk8Az8
+- 2026-12-16 14:36 · 8505 просм. · «Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts · V4wWFbPpzj8
+- 2026-12-16 11:36 · 82785 просм. · Oila guruhida: «Bayramni qayerda nishonlaymiz?» 😁 #shorts · _Px9K2YN0Lk
+- 2026-12-16 08:37 · 13829 просм. · Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts · OWfqIJFzyRM
+- 2026-12-16 04:37 · 51423 просм. · «Muzlatgichga qarang» 😁 · Xotinim bilan yozishma #shorts · 2VWTZQlsXwI
+- 2026-12-15 14:46 · 28720 просм. · Oyijon yozdi: «Wi-Fi parolini ayt» 😅 #shorts · W024efDd4GY
+- 2026-12-15 11:36 · 47385 просм. · Oyijon: «Rasmini yuboraymi?» 😆 Переписка с мамой #shorts · tdeggsjMqzU
+- 2026-12-15 08:36 · 32354 просм. · «2 kilo ozdim!» 😆 · Xotinim bilan yozishma #shorts · H1jCESvmN6Q
+- 2026-12-15 04:36 · 499754 просм. · «Bugun chuchvara tugamiz!» — Oyijon 😁 Переписка с мамой #shorts · PxDskbnOFB8
 
-## Вкладка Shorts (видно всем) — 44 шт. на первой странице
+## Вкладка Shorts (видно всем) — 46 шт. на первой странице
+- ? · Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts · Kyw6BFGPXOk
+- ? · «Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts · 0PbWgV0npew
 - ? · Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка #shorts · btMTBGF6gqY
 - ? · «Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts · ucqjFWqU9sw
 - ? · «Hech narsa kerak emas» — Sevgilim 🙈 Переписка с любимой #shorts · WH-7g_9FtaI
@@ -49,5 +51,3 @@
 - ? · Oyijon: «Kuryer keldi» 😂 Yozishma · Переписка с мамой #shorts · 0nMGm_pyfyM
 - ? · «Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts · PEJMjZvbX2E
 - ? · Qaynonam: «Uydamisan?» 😂 Yozishma · Свекровь и невестка #shorts · aLdEArGCEUM
-- ? · Oyijon: «Direktoringga salom ayt» 😂 Yozishma · Переписка с мамой #shorts · bj-9aTecneo
-- ? · Xotinim: «Kimga yozyapsiz?» 😂 Yozishma · Переписка с женой #shorts · I24LhLqYhqw
