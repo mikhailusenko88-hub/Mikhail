@@ -965,6 +965,93 @@ class TestApi(Base):
         self.assertEqual(self.c.get("/api/health").get_json(), {"ok": True})
 
 
+class TestLeadWarnings(Base):
+    """18.12.2026: заявка с почтой из случайных букв, номер уже был под другим именем. Не блокируем, предупреждаем."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.pushes: list[tuple[str, str, str]] = []
+        self.store.on_notify = lambda title, text, url: self.pushes.append((title, text, url))
+
+    def lead(self, name, contact, email="", message="", ip="203.0.113.10"):
+        body = {"name": name, "contact": contact, "consent": True, "who": "designer", "message": message}
+        if email:
+            body["email"] = email
+        r = self.c.post("/api/lead", json=body, headers={"Origin": "https://nashdekor.ru"}, environ_base={"REMOTE_ADDR": ip})
+        self.assertEqual(r.status_code, 200, r.get_data(as_text=True))
+        return r.get_json()["id"]
+
+    def test_junk_email(self) -> None:
+        from store import junk_email
+        for bad in ("zvqkxjtbpfwr@mail.ru", "qwerty123@ya.ru", "sdfgsdfgsd@gmail.com", "xkzqvbtrw@bk.ru"):
+            self.assertTrue(junk_email(bad), bad)
+        for ok in ("ivanov.petr@mail.ru", "shcherbakova@yandex.ru", "mkrtchyan.a@gmail.com", "przhevalsky@ya.ru",
+                   "info@studio.ru", "k.smirnova88@mail.ru", "zhanibekov@mail.kz", "djamshid.uz@gmail.com",
+                   "kudryavtseva@bk.ru", "vsevolod77@inbox.ru", "", "a@b.ru"):
+            self.assertFalse(junk_email(ok), ok)
+
+    def test_repeat_number_other_name_and_junk_email(self) -> None:
+        first = self.lead("Ирина", "+7 900 555-01-02", email="zvqkxjtbpfwr@mail.ru",
+                          message="3D-МОДЕЛИ: прислать архив 3D-моделей на zvqkxjtbpfwr@mail.ru")
+        self.assertTrue(self.pushes[-1][1].startswith("⚠ Проверьте: почта из случайных букв\nИрина"), self.pushes[-1])
+        second = self.lead("Марина", "+79005550102", email="zvqkxjtbpfwr@mail.ru", ip="198.51.100.20",
+                           message="3D-МОДЕЛИ: прислать архив 3D-моделей на zvqkxjtbpfwr@mail.ru")
+        title, body, url = self.pushes[-1]
+        self.assertEqual((title, url), (f"Новая заявка с сайта №{second}", f"/deals/{second}"))
+        self.assertTrue(body.startswith(f"⚠ Проверьте: почта из случайных букв; номер уже был в №{first} под именем «Ирина»\nМарина"), body)
+        d = self.store.deal(second)
+        self.assertEqual((d["form_name"], d["form_phone"], d["form_email"]), ("Марина", "+79005550102", "zvqkxjtbpfwr@mail.ru"))
+        self.login()
+        t = self.c.get(f"/deals/{second}").get_data(as_text=True)
+        self.assertIn("Почта похожа на случайные буквы: zvqkxjtbpfwr@mail.ru", t)
+        self.assertIn(f"Этот номер уже оставлял заявку: №{first} от", t)
+        self.assertIn("Сейчас имя другое — «Марина», в карточке клиента — «Ирина»", t)
+        t1 = self.c.get(f"/deals/{first}").get_data(as_text=True)              # у первой — ссылка на более позднюю
+        self.assertIn(f"С тем же телефоном или почтой есть ещё заявки: №{second} от", t1)
+
+    def test_returning_client_is_info_not_alarm(self) -> None:
+        a = self.lead("Ольга", "+7 911 000-11-22", email="olga.design@mail.ru")
+        self.assertNotIn("⚠", self.pushes[-1][1])
+        b = self.lead("Ольга", "+7 911 000-11-22", email="olga.design@mail.ru", ip="198.51.100.21")
+        self.assertNotIn("⚠", self.pushes[-1][1])                             # тот же человек вернулся — пуш без тревоги
+        w = self.store.lead_warnings(b)
+        self.assertEqual([x["level"] for x in w], ["info"])
+        self.assertIn(f"Этот номер уже оставлял заявку: №{a}", w[0]["full"])
+        self.login()
+        t = self.c.get(f"/deals/{b}").get_data(as_text=True)
+        self.assertIn('class="alert info"', t)
+        self.assertNotIn('class="alert warn"', t)
+
+    def test_clean_lead_has_no_warnings(self) -> None:
+        did = self.lead("Анна", "+7 999 123-45-67", email="anna.k@yandex.ru")
+        self.assertEqual(self.store.lead_warnings(did), [])
+        self.assertTrue(self.pushes[-1][1].startswith("Анна, +7 999 123-45-67"))
+        self.login()
+        self.assertNotIn('class="alert', self.c.get(f"/deals/{did}").get_data(as_text=True))
+
+    def test_old_deal_without_form_fields(self) -> None:
+        """Заявки до обновления: имени из формы нет — предупреждение всё равно есть (почта в тексте заявки, повтор по клиенту)."""
+        first = self.lead("Ирина", "+7 900 555-01-02")
+        second = self.lead("Марина", "+7 900 555-01-02", message="3D-МОДЕЛИ: прислать архив на zvqkxjtbpfwr@mail.ru.",
+                           ip="198.51.100.22")
+        with self.store.tx() as c:
+            c.execute("UPDATE deals SET form_name='', form_phone='', form_email=''")
+        w = self.store.lead_warnings(second)
+        self.assertEqual([x["level"] for x in w], ["warn", "warn"])
+        self.assertIn("случайные буквы: zvqkxjtbpfwr@mail.ru. Так", w[0]["full"])   # точка из текста заявки отрезана
+        self.assertIn(f"№{first} от", w[1]["full"])
+
+    def test_warnings_never_break_lead_or_card(self) -> None:
+        orig = self.store.lead_warnings
+        self.store.lead_warnings = lambda did: 1 / 0
+        try:
+            did = self.lead("Анна", "+7 999 123-45-67")
+            self.login()
+            self.assertEqual(self.c.get(f"/deals/{did}").status_code, 200)
+        finally:
+            self.store.lead_warnings = orig
+
+
 class TestBot(Base):
     def make_bot_db(self) -> sqlite3.Connection:
         b = sqlite3.connect(self.botdb)

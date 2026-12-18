@@ -520,7 +520,13 @@ def create_app(cfg: dict[str, Any] | None = None) -> Flask:
             site_path = visits.deal_path(did)
         except Exception:  # noqa: BLE001 — статистика не должна ломать карточку
             site_path = None
+        try:
+            warns = store.lead_warnings(did)
+        except Exception:  # noqa: BLE001 — предупреждения не должны ломать карточку
+            log.warning("заявка №%s: предупреждения не посчитаны", did)
+            warns = []
         return render_template("deal.html", d=d, site_path=site_path, fmt_sec=fmt_sec, lines=lines, gross=gross, total_sum=Store.total(gross, d["discount"]),
+                               warns=warns,
                                calc_text=calc_text(d, lines, who()) if lines else "",
                                stock=stock, tasks=store.tasks(deal_id=did, open_only=False),
                                events=store.events(deal_id=did), bot=bot, msgs=msgs,
@@ -2367,7 +2373,13 @@ def create_app(cfg: dict[str, Any] | None = None) -> Flask:
         if is_call:
             store.rename_open_task(did, "Связаться с клиентом", "Перезвонить клиенту", "сайт")
         head = f"Новый ЗАКАЗ {via} №{did}" if is_order else f"Просьба ПЕРЕЗВОНИТЬ {via} №{did}" if is_call else f"Новая заявка {via} №{did}"
-        txt = head + f": {name}, {contact}" + (f", {email}" if email else "") + (f"\n{msg}" if msg else "")
+        try:                                       # 18.12.2026: почта из случайных букв, номер уже был под другим именем
+            warns = [w for w in store.lead_warnings(did) if w["level"] == "warn"]
+        except Exception:  # noqa: BLE001 — предупреждение не должно мешать заявке
+            log.warning("заявка №%s: предупреждения не посчитаны", did)
+            warns = []
+        alarm = ("⚠ Проверьте: " + "; ".join(w["short"] for w in warns) + "\n") if warns else ""
+        txt = head + ": " + alarm + f"{name}, {contact}" + (f", {email}" if email else "") + (f"\n{msg}" if msg else "")
         store.notify_team(txt, title=head, url=f"/deals/{did}")
         send_mail(conf["NOTIFY_EMAIL"], head, txt + f"\n\nCRM: https://crm.{conf['SHOP_DOMAIN']}/deals/{did}"
                   if conf["SHOP_DOMAIN"] else txt)

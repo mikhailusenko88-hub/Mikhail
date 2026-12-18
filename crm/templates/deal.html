@@ -16,6 +16,7 @@
   {% if d['messenger'] %}<span class="btn-s static">{{ d['messenger'] }}</span>{% endif %}
   {% if d['company'] %}<span class="btn-s static">{{ d['company'] }}{% if d['inn'] %} · ИНН {{ d['inn'] }}{% endif %}</span>{% endif %}
 </div>
+{% for w in warns %}<div class="alert {{ w['level'] }}" role="status">{{ '⚠' if w['level'] == 'warn' else 'ℹ' }} {{ w['full'] }}</div>{% endfor %}
 
 <form class="stagebar" method="post" action="{{ url_for('deal_stage', did=d['id']) }}">
   <input type="hidden" name="csrf" value="{{ csrf }}">

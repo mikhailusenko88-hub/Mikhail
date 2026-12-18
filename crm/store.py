@@ -387,6 +387,39 @@ def split_contact(contact: str) -> tuple[str, str, str]:
     return phone, email, messenger
 
 
+# 18.12.2026: заявки с почтой из случайных букв (zvqkxjtbpfwr@mail.ru) и чужим номером. Заявку не блокируем —
+# только предупреждаем в пуше и карточке. Подобрано на ~400 настоящих адресах, именах и фамилиях (латиницей):
+# ложных срабатываний нет (Мкртчян, Щербакова, Пржевальский — проходят), случайные 12 букв ловит примерно в 7 из 10.
+JUNK_VOWELS = set("aeiouy")
+JUNK_DIGRAPHS = ("shch", "sch", "sh", "ch", "zh", "kh", "ts", "th", "ph", "ck", "gh")
+JUNK_KEYBOARD = ("qwert", "werty", "asdfg", "sdfgh", "zxcvb", "xcvbn", "yuiop", "ghjkl", "qazwsx", "1qaz2wsx")
+
+
+def _junk_score(run: str) -> int:
+    ratio = sum(ch in JUNK_VOWELS for ch in run) / len(run)
+    s = run
+    for dg in JUNK_DIGRAPHS:
+        s = s.replace(dg, "C")
+    cluster = max((len(m) for m in re.findall(r"[^aeiouy]+", s)), default=0)
+    rare = sum(1 for a, b in zip(run, run[1:])
+               if a not in JUNK_VOWELS and b not in JUNK_VOWELS and (a in "qxj" or b in "qxj")) + len(re.findall(r"q(?!u)", run))
+    sc = 2 if ratio < 0.22 else 1 if ratio < 0.30 else 0
+    sc += 2 if cluster >= 5 else 1 if cluster == 4 else 0
+    sc += 2 if rare >= 2 else 1 if rare == 1 else 0
+    sc += 1 if sum(ch in "qxjwz" for ch in run) >= 3 else 0
+    return sc
+
+
+def junk_email(email: str) -> bool:
+    """Почта похожа на набор случайных букв или клавиш: zvqkxjtbpfwr@…, qwerty123@… — так пишут боты и те, кто не хочет давать почту."""
+    local = (email or "").strip().split("@")[0].lower()
+    if not local:
+        return False
+    if any(k in local for k in JUNK_KEYBOARD):
+        return True
+    return any(len(run) >= 7 and _junk_score(run) >= 4 for run in re.findall(r"[a-z]+", local))
+
+
 def norm_phone(p: str) -> str:
     digits = re.sub(r"\D", "", p or "")
     if len(digits) == 11 and digits[0] in "78":
@@ -596,6 +629,10 @@ class Store:
             for col, typ in (("designer_id", "INTEGER"), ("designer_pct", "INTEGER NOT NULL DEFAULT 10")):
                 if col not in cols:
                     c.execute(f"ALTER TABLE deals ADD COLUMN {col} {typ}")
+            # 18.12.2026: имя, телефон и почта, как их написали в этой заявке (клиент один на телефон — имя в нём первое)
+            for col in ("form_name", "form_phone", "form_email"):
+                if col not in cols:
+                    c.execute(f"ALTER TABLE deals ADD COLUMN {col} TEXT NOT NULL DEFAULT ''")
             # 11.11.2026: дата изготовления партии — срок годности по ТУ ARTDEC (1 год), видно только в CRM
             if "made_at" not in {r[1] for r in c.execute("PRAGMA table_info(lots)").fetchall()}:
                 c.execute("ALTER TABLE lots ADD COLUMN made_at TEXT NOT NULL DEFAULT ''")
@@ -788,10 +825,11 @@ class Store:
                 k = kind
             ts = iso_now()
             cur = c.execute("INSERT INTO deals(client_id, want, source, stage, discount, calc, bot_lead_id, consent_at,"
-                            " consent_version, created_at, updated_at, stage_at, created_by) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                            " consent_version, created_at, updated_at, stage_at, created_by, form_name, form_phone, form_email)"
+                            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             (cid, want.strip()[:2000], source, stage if stage in STAGE_NAMES else "new",
                              DESIGNER_DISCOUNT if k == "d" else 0, calc[:4000], bot_lead_id, consent_at, consent_version,
-                             ts, ts, ts, user_id))
+                             ts, ts, ts, user_id, (name or "").strip()[:120], phone[:30], (email or "").strip()[:120]))
             did = int(cur.lastrowid)
             self.log(c, f"Создана заявка ({SOURCE_NAMES[source]})", user, deal_id=did, client_id=cid)
             self.auto_task(c, did, "Связаться с клиентом", 0, user)
@@ -809,6 +847,42 @@ class Store:
             " cl.note AS client_note, cl.bot_client_id, cl.full_name, cl.kpp, cl.ogrn, cl.legal_address, cl.doc_email, cl.edo"
             " FROM deals d JOIN clients cl ON cl.id=d.client_id WHERE d.id=?",
             (did,)).fetchone()
+
+    def lead_warnings(self, did: int) -> list[dict[str, str]]:
+        """Предупреждения к заявке (18.12.2026): почта из случайных букв, тот же телефон/почта в других заявках, другое имя.
+        Ничего не блокирует. full — для карточки, short — строка для пуша, level — warn (подозрительно) или info (повторный клиент)."""
+        d = self.deal(did)
+        if not d:
+            return []
+        out: list[dict[str, str]] = []
+        keys = d.keys()
+        f_name = (d["form_name"] if "form_name" in keys else "") or ""
+        f_email = (d["form_email"] if "form_email" in keys else "") or ""
+        mails = [d["email"] or "", f_email] + EMAIL_RE.findall(d["want"] or "")
+        junk = sorted({m.strip().rstrip(".,;:)»\"'").lower() for m in mails if m and junk_email(m)})
+        if junk:
+            out.append({"level": "warn", "short": "почта из случайных букв",
+                        "full": f"Почта похожа на случайные буквы: {', '.join(junk)}. Так пишут боты или те, кто не хочет "
+                                "оставлять почту; возможно, и телефон чужой. Пока человек сам не ответил — лучше не слать ему файлы."})
+        rows = self.c().execute("SELECT * FROM deals WHERE client_id=? AND id<>? ORDER BY id DESC LIMIT 5",
+                                (d["client_id"], did)).fetchall()
+        if rows:
+            def nm(r: sqlite3.Row) -> str:
+                return (r["form_name"] if "form_name" in r.keys() else "") or ""
+            names = {n.strip().lower() for n in [nm(r) for r in rows] + [d["client_name"] or ""] if n.strip()}
+            other_name = bool(f_name.strip()) and f_name.strip().lower() not in names
+            parts = [f"№{r['id']} от {r['created_at'][8:10]}.{r['created_at'][5:7]}" + (f" (имя «{nm(r)}»)" if nm(r) else "")
+                     for r in rows[:3]]
+            earlier = all(int(r["id"]) < did for r in rows)
+            who = "Этот номер" if d["phone"] else "Этот клиент"
+            lead = (f"{who} уже оставлял заявк{'у' if len(rows) == 1 else 'и'}: " if earlier
+                    else "С тем же телефоном или почтой есть ещё заявки: ") + ", ".join(parts) + ("…" if len(rows) > 3 else "") + "."
+            if other_name:
+                lead += f" Сейчас имя другое — «{f_name.strip()}», в карточке клиента — «{d['client_name']}»."
+            short = (f"{'номер' if d['phone'] else 'клиент'} уже был в №{rows[0]['id']}"
+                     + (f" под именем «{nm(rows[0]) or d['client_name']}»" if other_name else ""))
+            out.append({"level": "warn" if other_name or junk else "info", "short": short, "full": lead})
+        return out
 
     def deals(self, stage: str | None = None, q: str = "", client_id: int | None = None, limit: int = 500) -> list[sqlite3.Row]:
         t = today()
