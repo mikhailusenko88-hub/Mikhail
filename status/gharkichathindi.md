@@ -1,21 +1,21 @@
 # Ghar Ki Chat  (@gharkichathindi)
-Проверено: 2026-12-17 22:11 UTC
+Проверено: 2026-12-18 05:30 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-17 16:01 · 667 просм. · Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · mJW_jNADXyQ
-- 2026-12-17 12:01 · 287 просм. · Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · QxM7XyJmOMs
-- 2026-12-17 06:31 · 1205 просм. · Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · T70VFwhGhSQ
-- 2026-12-16 16:02 · 55 просм. · Sharma ji ka beta Google mein hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · V8KDZvfjF54
-- 2026-12-16 12:01 · 2538 просм. · Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · t1XT_v0A904
+- 2026-12-17 16:01 · 844 просм. · Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · mJW_jNADXyQ
+- 2026-12-17 12:01 · 295 просм. · Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · QxM7XyJmOMs
+- 2026-12-17 06:31 · 1208 просм. · Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · T70VFwhGhSQ
+- 2026-12-16 16:02 · 56 просм. · Sharma ji ka beta Google mein hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · V8KDZvfjF54
+- 2026-12-16 12:01 · 2560 просм. · Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · t1XT_v0A904
 - 2026-12-16 06:39 · 24 просм. · Biwi: «Kal se diet shuru» 😂 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · Xdab3ZvKubk
 - 2026-12-15 16:01 · 1058 просм. · Beta pehli baar chawal bana raha hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · xKTHOFwRXHA
 - 2026-12-15 12:01 · 1056 просм. · Dadi ki video call 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · v8Iy761b6K8
 - 2026-12-15 06:31 · 1112 просм. · Family group mein shaadi ka card 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · KUpbXS4mnag
 - 2026-12-14 16:01 · 1007 просм. · Saas: «Remote kahan hai?» 😂 | Desi Family Chat #shorts · VvEAZeKVSIQ
 - 2026-12-14 12:01 · 1012 просм. · Mummy: «Hostel ka khana kaisa hai?» ❤️ | Desi Family Chat #shorts · wWAgmWljFoQ
-- 2026-12-14 06:31 · 1200 просм. · Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts · ZbpAj-nrERM
+- 2026-12-14 06:31 · 1201 просм. · Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts · ZbpAj-nrERM
 - 2026-12-13 16:01 · 1085 просм. · Dadi vs Doctor 😂 | Desi Family Chat #shorts · M_8_pKfO77o
 - 2026-12-13 12:01 · 1183 просм. · Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts · g4ae0GRo2jM
 - 2026-12-13 06:31 · 1221 просм. · Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts · sI6tQ960iGw
