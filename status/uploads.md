@@ -8,3 +8,4 @@
 | 2026-12-17 | 3 | №8 | kg_taxi_fit | https://youtube.com/shorts/INwcwcqhs8c | public |
 | 2026-12-18 | 1 | №9 | kg_kuyo_futbol | https://youtube.com/shorts/jdbBuq1en9I | public |
 | 2026-12-18 | 2 | №10 | kg_apa_uylon | https://youtube.com/shorts/BLlgSWZTNdI | public |
+| 2026-12-18 | 3 | №11 | kg_group_beshbarmak | https://youtube.com/shorts/3UW9y8t1kGw | public |
