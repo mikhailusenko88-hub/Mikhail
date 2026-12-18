@@ -2614,6 +2614,178 @@ chat("hi_group_last", "Sharma Parivar", "S", "group", "Family group ka sabse lam
 
 
 # к праздникам: ключ → дата. Очередь — 3 в день с 09.12.2026 (hi_run.START), поэтому место = 3·(день от 09.12) + 1.
+# ---------------------------------------------------------------------------------------------------------------
+# 18.12.2026 (Михаил: «да» на план). Обычный ролик упирается в первую проверочную партию; лучше всего идут «старшие
+# и телефон» (Nani, «Saas ne seekha blue tick», Dadi video call / forward), хуже — общие темы. Теперь: вперёд —
+# 20 новых коротких переписок с одной героиней-бабушкой Dadi (4–6 сообщений, 15–18 с) и прежние «бабушки/свекровь
+# и телефон»; в конце у роликов с Dadi — «Dadi kal phir aayengi», чтобы ждали продолжения и подписывались.
+DADI_ASK = "Dadi kal phir aayengi — Subscribe karo!"
+
+
+def dadi(key, title, msgs, hook, group=False):
+    if group:
+        chat(key, "Sharma Parivar", "S", "group", title + " | Desi Family Group Chat", msgs, hook=hook, ask=DADI_ASK)
+    else:
+        chat(key, "Dadi", "D", "gma", title + " | Desi Family Chat", msgs, hook=hook, ask=DADI_ASK)
+
+
+dadi("hi_d_voicetype", "Dadi ne bolkar message type kiya 😂", """
+< Beta khana kha liya
+< Arre ye phone sab likh raha hai kya
+< Chup kar Pinky ki mummy main message bol rahi hoon
+> Dadi :laugh: sab aa gaya
+< Ab ye bhi likh diya!!
+""", "Dadi ne pehli baar voice typing use ki…")
+
+dadi("hi_d_qr", "Dadi ne sabzi wale ko QR se pay kiya 😳", """
+< Beta QR scan kar diya
+> Wah Dadi! Kitne bheje?
+< Paise nahi gaye
+< Maine sabzi ki photo scan ki thi :sweat:
+""", "Dadi ne pehli baar QR scan kiya…")
+
+dadi("hi_d_dp", "Dadi ne meri bachpan ki photo DP lagayi 😂", """
+> Dadi ye kaunsi DP lagayi hai??
+< Tumhari bachpan ki photo :love:
+> Dadi main nahaate hue hoon usme!
+< Isiliye toh cute hai :laugh:
+""", "Dadi ne nayi DP lagayi…")
+
+dadi("hi_d_location", "Dadi: «Main sabzi lene ja rahi hoon» 😳", """
+<Dadi> Main sabzi lene ja rahi hoon
+<Papa> Dadi aapki live location chalu hai
+<Papa> Aap cinema hall mein ho
+<Dadi> Sabzi wali film lagi hai :sweat:
+""", "Dadi ne family group mein bataya…", group=True)
+
+dadi("hi_d_lastseen", "Dadi: «Raat 2 baje online kyun the?» 😳", """
+< Beta raat 2 baje online kyun the?
+> Dadi aap bhi toh online thi tabhi dekha
+< Main pani peene uthi thi
+> Pani peene WhatsApp pe?
+< Achha so jao ab :angry:
+""", "Dadi ne subah subah poocha…")
+
+dadi("hi_d_typing", "Dadi 10 minute se typing… 😂", """
+> Dadi aap 10 minute se typing kar rahi ho
+< Ok
+> Bas itna??
+< Baaki galti se delete ho gaya :sweat:
+""", "Dadi 10 minute se typing kar rahi thi…")
+
+dadi("hi_d_alarm", "Dadi ne mere phone mein 5 baje ka alarm lagaya 😳", """
+> Dadi mera alarm subah 5 baje kisne lagaya??
+< Maine :smile:
+> Kyun Dadi??
+< Main uthi toh tum bhi utho
+""", "Subah 5 baje mera alarm baja…")
+
+dadi("hi_d_screenshot", "Dadi ne mera message mujhe hi bhej diya 😂", """
+< [photo]
+< Beta ye "brb" kya hota hai?
+> Dadi ye maine Riya ko likha tha
+< Riya kaun hai? :eyes:
+""", "Dadi ne mujhe ek screenshot bheja…")
+
+dadi("hi_d_cooker", "Dadi ne online 12 pressure cooker mangwa liye 😳", """
+< Beta delivery wala 12 cooker laaya hai
+> Dadi aapne quantity 12 daali thi
+< Maine toh 1 hi socha tha
+< Ab poore mohalle ko gift karungi :laugh:
+""", "Dadi ne pehli baar online order kiya…")
+
+dadi("hi_d_wifi", "Dadi ne Wi-Fi password poore mohalle ko bata diya 😂", """
+> Dadi internet itna slow kyun hai?
+< Pata nahi beta
+< Waise Sharma aunty, Gupta ji aur dhobi ne password maanga tha
+> DADI!
+""", "Ghar ka internet achanak slow ho gaya…")
+
+dadi("hi_d_frontcam", "Dadi ne pehli baar front camera khola 😂", """
+< Beta phone mein koi budhiya baithi hai
+> Dadi wo aap ho, front camera hai
+< Itni budhi lagti hoon main? :angry:
+< Ye phone wapas karo
+""", "Dadi ne naya phone khola…")
+
+dadi("hi_d_block", "Dadi ne galti se mujhe block kar diya 😳", """
+<Dadi> Chotu 2 din se reply nahi kar raha :angry:
+<Papa> Chotu?
+> Papa maine 20 message bheje
+<Papa> Dadi ne tumhe block kiya hua hai :laugh:
+""", "Dadi ne family group mein shikayat ki…", group=True)
+
+dadi("hi_d_forward10", "Dadi ka «10 logon ko bhejo» message 😂", """
+< Ye message 10 logon ko bhejo varna…
+< Ye message 10 logon ko bhejo varna…
+< Ye message 10 logon ko bhejo varna…
+> Dadi 10 logon ko bhejna tha, mujhe 10 baar nahi
+< Ek hi baat hai :smile:
+""", "Dadi ne ek forward bheja…")
+
+dadi("hi_d_autocorrect", "Dadi aur autocorrect 😂", """
+< Beta aaj gobhi banayi hai
+< Gobi Manchurian*
+< Gobhi!!
+< Ye phone mujhse zyada fancy hai :angry:
+""", "Dadi ka phone khud likh raha hai…")
+
+dadi("hi_d_ceiling", "Dadi ka 5 minute ka video call… pankhe ka 😂", """
+> Dadi video call pe sirf pankha dikh raha hai
+< Main dikh rahi hoon na?
+> 5 minute se sirf pankha
+< Pankha bhi toh ghar ka hai :heart:
+""", "Dadi ne video call kiya…")
+
+dadi("hi_d_cashback", "Dadi ko ₹2 cashback mila… poore khandan ko bataya 😂", """
+<Dadi> Mujhe lottery lagi hai!!
+<Bua> Kitne ki Dadi?
+<Dadi> 2 rupaye ka cashback :money:
+<Papa> Party kab de rahi ho? :laugh:
+""", "Dadi ne family group mein khushkhabri di…", group=True)
+
+dadi("hi_d_admin", "Dadi family group ki admin ban gayi 😳", """
+<Dadi> Aaj se main admin hoon
+<Dadi> Jo Good Morning nahi bolega, bahar
+<Chachu> Good night Dadi
+<Dadi> Chachu ko remove kiya :angry:
+""", "Dadi family group ki admin ban gayi…", group=True)
+
+dadi("hi_d_song", "Dadi ne phone se purana gaana lagaya… rap baj gaya 😂", """
+< Beta maine phone se bola «purana gaana chalao»
+< Ye kaun chilla raha hai?
+> Dadi ye rap hai :laugh:
+< Achha hai, dobara lagao
+""", "Dadi ne phone se gaana lagaya…")
+
+dadi("hi_d_sticker", "Dadi ne pehli baar sticker bheja 😂", """
+< [sticker:rofl]
+< [sticker:rofl]
+< [sticker:rofl]
+> Dadi kya hua?
+< Pata nahi ye ruk kyun nahi raha :sweat:
+""", "Dadi ne pehli baar sticker bheja…")
+
+dadi("hi_d_status", "Dadi ka WhatsApp status 😳", """
+> Dadi aapne status pe kya lagaya?
+< Ration ki list
+> Sabko dikh rahi hai Dadi
+< Achha hai, sab yaad dilayenge :smile:
+""", "Dadi ne pehli baar status lagaya…")
+
+NEW_1812 = ["hi_d_voicetype", "hi_d_qr", "hi_d_dp", "hi_d_location", "hi_d_lastseen", "hi_d_typing", "hi_d_alarm",
+            "hi_d_screenshot", "hi_d_cooker", "hi_d_wifi", "hi_d_frontcam", "hi_d_block", "hi_d_forward10",
+            "hi_d_autocorrect", "hi_d_ceiling", "hi_d_cashback", "hi_d_admin", "hi_d_song", "hi_d_sticker",
+            "hi_d_status"]
+OLD_1812 = ["hi_dadi_tv", "hi_saas_reels", "hi_dadi_mic", "hi_group_dadi_selfie", "hi_nani_fridge", "hi_dadi_insta",
+            "hi_saas_awaaz", "hi_saas_ghadi", "hi_saas_beststatus", "hi_group_dadi_likes", "hi_dadi_ringtone",
+            "hi_dadi_new_phone"]
+for _k in OLD_1812:
+    if CHATS[_k]["who"] == "Dadi":
+        CHATS[_k].setdefault("ask", DADI_ASK)
+DONE_1812 = ["hi_mummy_maggi", "hi_saas_mehmaan", "hi_group_ladoo", "hi_papa_ac", "hi_mummy_marks", "hi_dadi_forward", "hi_biwi_sale", "hi_papa_voice", "hi_mummy_dost", "hi_bhai_wifi", "hi_nani_halka", "hi_chachi_salary", "hi_didi_lipstick", "hi_papa_upi", "hi_saas_daal", "hi_dadi_haldi", "hi_papa_match", "hi_mummy_hostel", "hi_saas_remote", "hi_group_shaadi", "hi_dadi_videocall", "hi_mummy_chawal", "hi_biwi_diet", "hi_saas_bluetick", "hi_mummy_google", "hi_papa_bill", "hi_didi_photographer", "hi_dadi_youtube", "hi_saas_kangan", "hi_mummy_kurkure"]
+
+
 SEASON = {"hi_xmas_dadi": "2026-12-25", "hi_ny_resolution": "2026-12-31", "hi_ny_mummy": "2026-12-31",
           "hi_ny_papa": "2027-01-01", "hi_lohri": "2027-01-13", "hi_patang": "2027-01-14",
           "hi_republic_speech": "2027-01-26", "hi_valentine_papa": "2027-02-14", "hi_womensday": "2027-03-08"}
@@ -2661,6 +2833,13 @@ def _order():
     late = set(LATER) | set(OFFSEASON)
     base = ([k for k in CHATS if k not in SEASON and k not in late] + [k for k in LATER if k in CHATS]
             + [k for k in OFFSEASON if k in CHATS])
+    # 18.12.2026: после уже выложенных — новые с Dadi вперемешку с прежними «старшие и телефон», потом остальное
+    pri, a, b = [], [k for k in NEW_1812 if k in base], [k for k in OLD_1812 if k in base]
+    while a or b:
+        pri += a[:2] + b[:1]
+        a, b = a[2:], b[1:]
+    done = [k for k in DONE_1812 if k in base]
+    base = done + pri + [k for k in base if k not in done and k not in pri]
     for k, d in sorted(SEASON.items(), key=lambda kv: kv[1]):
         pos = 3 * (_dt.date.fromisoformat(d) - _dt.date(2026, 12, 9)).days + 1
         base.insert(min(pos, len(base)), k)

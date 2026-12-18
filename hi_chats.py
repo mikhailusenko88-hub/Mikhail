@@ -106,8 +106,10 @@ def render_one(key, dest, quotes_dir=None, log=print):
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
-        v = dict(chat=key, chat_data=CHATS[key], seed=7300 + k, music=MUSIC[k % len(MUSIC)], theme=th,
-                 hook=hook_of(CHATS[key]), **UI)
+        v = dict(UI, chat=key, chat_data=CHATS[key], seed=7300 + k, music=MUSIC[k % len(MUSIC)], theme=th,
+                 hook=hook_of(CHATS[key]))
+        if CHATS[key].get("ask"):          # 18.12.2026: у роликов с Dadi в конце «Dadi kal phir aayengi»
+            v["ask"] = CHATS[key]["ask"]
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
