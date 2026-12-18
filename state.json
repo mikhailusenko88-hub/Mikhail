@@ -2393,6 +2393,16 @@
    "link": "https://youtube.com/shorts/0PbWgV0npew",
    "title": "«Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-18",
+   "slot": 2,
+   "league": "chat",
+   "no": 47,
+   "final": false,
+   "link": "https://youtube.com/shorts/Kyw6BFGPXOk",
+   "title": "Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2769,7 +2779,11 @@
   "UgzaC4vG2JaK7GKg-uN4AaABAg",
   "UgwR4tEcG_RbtYEalCB4AaABAg",
   "UgwnQ0uY8MN-O-DzLAl4AaABAg",
-  "UgwxJB7eezElFCqlc_B4AaABAg"
+  "UgwxJB7eezElFCqlc_B4AaABAg",
+  "UgzMVyYyBgr19JIR3NN4AaABAg",
+  "UgyVnGj13_5uB0B8VzB4AaABAg",
+  "UgyLB03BYUXwVtJj4np4AaABAg",
+  "Ugx-nrr2Ic1yDUO8VrF4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3497,7 +3511,8 @@
   "uz_sevgi_sovga",
   "uz_buvi_uylanaman",
   "uz_kelin_tort",
-  "uz_kelin_nevara"
+  "uz_kelin_nevara",
+  "uz_uka_komp"
  ],
  "long_done": [
   "toy_1"

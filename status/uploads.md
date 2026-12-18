@@ -137,3 +137,4 @@
 | 2026-12-17 | 3 | chat №44 | uz_buvi_uylanaman | https://youtube.com/shorts/ucqjFWqU9sw | public |
 | 2026-12-18 | 4 | chat №45 | uz_kelin_tort | https://youtube.com/shorts/btMTBGF6gqY | public |
 | 2026-12-18 | 1 | chat №46 | uz_kelin_nevara | https://youtube.com/shorts/0PbWgV0npew | public |
+| 2026-12-18 | 2 | chat №47 | uz_uka_komp | https://youtube.com/shorts/Kyw6BFGPXOk | public |

@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-18 слот 1: переписка №46 uz_kelin_nevara https://youtube.com/shorts/0PbWgV0npew, за 48 с
+ВЫЛОЖЕНО 2026-12-18 слот 2: переписка №47 uz_uka_komp https://youtube.com/shorts/Kyw6BFGPXOk, за 48 с
 
 {
- "title": "«Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Nevaram nima qilyapti?\n— Uxlayapti, oyijon\n— Rasmini yubor\n— 📷\n— Voy, juda ozib ketibdi! Ovqat bermayapsizlarmi? 👀\n— Oyijon, bu mushugimiz 😅\n\nПереписка (перевод):\n— Что делает внучек?\n— Спит, мама\n— Пришли фото\n— 📷\n— Ой, как похудел! Вы его не кормите? 👀\n— Мама, это наша кошка 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nUkam bilan yozishma 🙂\n\n— Aka, kompyuteringni olsam boʻladimi?\n— Nimaga?\n— Uy vazifasi\n— Qaysi fan?\n— Fizika\n— Fizikadan kompyuterda nima qilasan? 🤔\n— Futbol oʻyinida ham fizika bor-ku 🙂\n\nПереписка (перевод):\n— Брат, можно взять твой компьютер?\n— Зачем?\n— Домашнее задание\n— По какому предмету?\n— Физика\n— Что ты по физике на компьютере делать будешь? 🤔\n— В футбольной игре тоже есть физика 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:38 режим publish, событие workflow_dispatch
-13:35:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:00 комментарии: роликов просмотрено: 15, комментариев: 69
-13:36:00 комментариев новых: 6, просьб: 0
-13:36:03   переписка uz_kelin_nevara: 6 сообщений, ролик 14.5 с
-13:36:23 переписка uz_kelin_nevara отрендерена за 23 с
-13:36:23 переписка №46: uz_kelin_nevara (chat/uz_kelin_nevara.mp4, 2.7 МБ)
-13:36:25 YouTube: https://youtube.com/shorts/0PbWgV0npew
-13:36:26 в плейлисте
-13:36:26 статус: public uploaded
+16:35:39 режим publish, событие workflow_dispatch
+16:35:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:01 комментарии: роликов просмотрено: 15, комментариев: 69
+16:36:01 комментариев новых: 4, просьб: 0
+16:36:04   переписка uz_uka_komp: 7 сообщений, ролик 16.4 с
+16:36:24 переписка uz_uka_komp отрендерена за 23 с
+16:36:24 переписка №47: uz_uka_komp (chat/uz_uka_komp.mp4, 1.1 МБ)
+16:36:26 YouTube: https://youtube.com/shorts/Kyw6BFGPXOk
+16:36:27 в плейлисте
+16:36:27 статус: public uploaded
