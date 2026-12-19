@@ -1,0 +1,66 @@
+{
+ "build": "75",
+ "lang": "ja",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "ja",
+ "src": {
+  "engine": "kokoro",
+  "lang": "j",
+  "voice": "jf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.5171,
+ "gain_voice": 0.6015,
+ "lufs": -15.3,
+ "dur": 655.02,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 2.9,
+ "syl_ru": 5.5,
+ "syl": 4.9,
+ "len_ratio": 1.13,
+ "fast": [],
+ "rows": [
+  {
+   "i": 186,
+   "name": "Рон",
+   "t": 497.866,
+   "ru": "Это голодный кот на крыше!",
+   "text": "やねの、はらぺこねこ！",
+   "lid": 0.998,
+   "words": 100.0,
+   "src": "kokoro:jf_alpha",
+   "mos": 4.0,
+   "heard": "屋根の腹ペコネコ。",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.12,
+   "over": 0.0,
+   "sec": 1.84,
+   "window": 1.85,
+   "ru_sec": 1.63,
+   "syl_ru": 5.5,
+   "syl": 4.9
+  }
+ ],
+ "mos_avg": 4.0,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 1.0,
+ "lid_by_hero": {
+  "Рон": 1.0
+ },
+ "natref": [
+  "Пик",
+  "Рон"
+ ],
+ "words_avg": 100.0
+}
