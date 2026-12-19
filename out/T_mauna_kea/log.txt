@@ -1,0 +1,20 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/T_mauna_kea/f_0020.jpg'
+Time: 00:08.08 (Saving: 00:00.13)
+
+кадр 20
+Saved: 'out/T_mauna_kea/f_0195.jpg'
+Time: 00:07.93 (Saving: 00:00.05)
+
+кадр 195
+Saved: 'out/T_mauna_kea/f_0276.jpg'
+Time: 00:07.62 (Saving: 00:00.05)
+
+кадр 276
+Saved: 'out/T_mauna_kea/f_0420.jpg'
+Time: 00:07.61 (Saving: 00:00.04)
+
+кадр 420
+готово 4
+
+Blender quit
