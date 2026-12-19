@@ -1,21 +1,21 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-19 12:21 UTC
+Проверено: 2026-12-19 17:12 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-19 10:51 · 56 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
-- 2026-12-19 01:26 · 5 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
-- 2026-12-18 21:21 · 725 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
-- 2026-12-18 10:51 · 1005 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
+- 2026-12-19 10:51 · 1036 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
+- 2026-12-19 01:26 · 8 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
+- 2026-12-18 21:21 · 756 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
+- 2026-12-18 10:51 · 1008 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
 - 2026-12-18 01:26 · 653 просм. · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
-- 2026-12-17 21:21 · 285 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
-- 2026-12-17 10:51 · 869 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
-- 2026-12-17 01:26 · 275 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
+- 2026-12-17 21:21 · 313 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
+- 2026-12-17 10:51 · 1146 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
+- 2026-12-17 01:26 · 273 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
 - 2026-12-16 21:22 · 631 просм. · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
-- 2026-12-16 10:51 · 1039 просм. · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
+- 2026-12-16 10:51 · 1040 просм. · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
 - 2026-12-16 01:28 · 2306 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
-- 2026-12-15 21:23 · 385 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
+- 2026-12-15 21:23 · 386 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
 - 2026-12-15 10:51 · 973 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
 - 2026-12-15 01:26 · 675 просм. · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
 - 2026-12-14 21:21 · 1052 просм. · Grandma found caps lock… then she sent everyone money 😂 #shorts · t_8Qh49vIbo
