@@ -1,0 +1,68 @@
+{
+ "build": "77b",
+ "lang": "hi",
+ "tag": "_f1",
+ "lenk": 1.25,
+ "tkey": "hi",
+ "src": {
+  "engine": "kokoro",
+  "lang": "h",
+  "voice": "hf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2315,
+ "gain_voice": 0.5853,
+ "lufs": -15.3,
+ "dur": 618.5,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 2.9,
+ "syl_ru": 3.0,
+ "syl": 4.4,
+ "len_ratio": 1.38,
+ "fast": [],
+ "rows": [
+  {
+   "i": 48,
+   "name": "Барсик",
+   "t": 129.2,
+   "ru": "Нельзя!",
+   "text": "नहीं, रुको!",
+   "lid": 0.0,
+   "words": 100.0,
+   "src": "kokoro:hf_beta",
+   "mos": 4.3,
+   "heard": "नहीं रुको",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.02,
+   "over": 0.0,
+   "sec": 0.91,
+   "window": 0.91,
+   "ru_sec": 0.66,
+   "syl_ru": 3.0,
+   "syl": 4.4
+  }
+ ],
+ "mos_avg": 4.3,
+ "takes": 2,
+ "qrise": 3.0,
+ "q_rise": [],
+ "lid_avg": 0.0,
+ "lid_by_hero": {
+  "Барсик": 0.0
+ },
+ "natref": [
+  "Барсик",
+  "Пик",
+  "Рон",
+  "Топа"
+ ],
+ "words_avg": 100.0
+}
