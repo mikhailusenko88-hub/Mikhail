@@ -1,4 +1,4 @@
-# Сводка аналитики · 19.12.2026 20:12 МСК
+# Сводка аналитики · 20.12.2026 00:25 МСК
 
 Считано по history/*.csv. Просмотры через 24/48 ч — по снимкам (чем чаще снимки, тем точнее).
 
@@ -10,8 +10,8 @@
 | LivingLinesTV (цитаты) | 116 | ? | ? | 28 | 1263 / 1029 | 1202 | 1 из 48 |
 | bilesin_be_kz (kz-гонки) | 59 | ? | ? | 21 | 1513 / 1217 | 1851 | 13 из 35 |
 | pochemu_tak_fakty (факты) | 98 | ? | ? | 21 | 1228 / 1039 | 1157 | 0 из 35 |
-| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 10 | 143846 / 7905 🔺 | 143366 | 1 из 13 |
-| plottwistchats (en-переписки) | 43 | ? | ? | 21 | 758 / 1051 | 1041 | 3 из 35 |
+| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 9 | 128512 / 11348 🔺 | 143366 | 1 из 13 |
+| plottwistchats (en-переписки) | 43 | ? | ? | 21 | 716 / 1061 🔻 | 1041 | 3 из 35 |
 | oilachati (uz-переписки) | 903 | ? | ? | 28 | 31568 / 28022 | 37125 | 2 из 47 |
 | gharkichathindi (hi-переписки) | 5 | ? | ? | 21 | 989 / ? | 1056 | 2 из 24 |
 | cartoon_friend3 (мультики) | 256 | ? | ? | 18 | 36 / 28 | 69 | 19 из 30 |
@@ -20,28 +20,28 @@
   - лучший: 909 — Друг уже «почти вышел» 😂 | Almost Ready #Shorts (5JbmJlAWpv8)
   - худший: 28 — А что, если всё проще? | Keep It Simple #Shorts (DpwkEXcf_c8)
 **LivingLinesTV** — выкладки по дням: 13.12: 4, 14.12: 4, 15.12: 4, 16.12: 4, 17.12: 4, 18.12: 4, 19.12: 4; часы (МСК): 09ч×7, 11ч×7, 14ч×7, 19ч×7
-  - лучший: 19253 — Мама проверяет, где сын 😂 #shorts (Dw0gcayFIvM)
+  - лучший: 21154 — Мама проверяет, где сын 😂 #shorts (Dw0gcayFIvM)
   - худший: 23 — Сын был самым смелым в классе 😂 #shorts (a3eLF9-_rFc)
 **bilesin_be_kz** — выкладки по дням: 13.12: 3, 14.12: 3, 15.12: 3, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3; часы (МСК): 06ч×4, 11ч×4, 13ч×3, 15ч×3, 17ч×7
-  - лучший: 5643 — Мамам: «Конвертті ұмытпа» 😂 Жазысу · Переписка с мамой #shorts (1GOeitBETXY)
-  - худший: 16 — Курьер: «Я у двери с вашей пиццей» 😂 Переписка с курьером #shorts (k6AMAEeUacY)
+  - лучший: 5736 — Мамам: «Телефоным өшіп қалады» 😂 Жазысу · Переписка с мамой #shorts (UScjIE1QjT0)
+  - худший: 21 — Курьер: «Я у двери с вашей пиццей» 😂 Переписка с курьером #shorts (k6AMAEeUacY)
 **pochemu_tak_fakty** — выкладки по дням: 13.12: 3, 14.12: 3, 15.12: 3, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3; часы (МСК): 11ч×7, 15ч×7, 19ч×7
-  - лучший: 3916 — Насколько высок Эверест на самом деле? 😱 #shorts (fBd3uE-vCY4)
-  - худший: 879 — Столбняк бывает от ржавого гвоздя? #shorts (BWwH4kqsrH0)
-**Beautiful_shorts-s6u** — выкладки по дням: 12.12: 1, 13.12: 1, 14.12: 1, 15.12: 1, 16.12: 2, 17.12: 2, 18.12: 1, 19.12: 1; часы (МСК): 09ч×1, 11ч×1, 12ч×1, 19ч×3, 20ч×2, 21ч×1, 22ч×1
-  - лучший: 920084 — Reindeer of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🦌 #satisf (WjfVF-Chh3Q)
-  - худший: 54338 — Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Only the Lights S (4aAksN5u-mY)
-**plottwistchats** — выкладки по дням: 13.12: 3, 14.12: 3, 15.12: 3, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3; часы (МСК): 00ч×7, 04ч×7, 13ч×6, 14ч×1
-  - лучший: 2306 — Who ate the last slice? Dad deleted his answer 👀 #shorts (OhwguUjvcas)
+  - лучший: 3917 — Насколько высок Эверест на самом деле? 😱 #shorts (fBd3uE-vCY4)
+  - худший: 882 — Столбняк бывает от ржавого гвоздя? #shorts (BWwH4kqsrH0)
+**Beautiful_shorts-s6u** — выкладки по дням: 13.12: 1, 14.12: 1, 15.12: 1, 16.12: 2, 17.12: 2, 18.12: 1, 19.12: 1; часы (МСК): 09ч×1, 11ч×1, 12ч×1, 19ч×3, 20ч×2, 21ч×1
+  - лучший: 920788 — Reindeer of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🦌 #satisf (WjfVF-Chh3Q)
+  - худший: 54841 — Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Only the Lights S (4aAksN5u-mY)
+**plottwistchats** — выкладки по дням: 13.12: 2, 14.12: 3, 15.12: 3, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3, 20.12: 1; часы (МСК): 00ч×7, 04ч×7, 13ч×6, 14ч×1
+  - лучший: 2307 — Who ate the last slice? Dad deleted his answer 👀 #shorts (OhwguUjvcas)
   - худший: 15 — Mom asked about my first date… she knew too much 😳 #shorts (qdbVa3U72U4)
 **oilachati** — выкладки по дням: 13.12: 4, 14.12: 4, 15.12: 4, 16.12: 4, 17.12: 4, 18.12: 4, 19.12: 4; часы (МСК): 07ч×7, 11ч×6, 12ч×1, 14ч×7, 17ч×7
   - лучший: 499754 — «Bugun chuchvara tugamiz!» — Oyijon 😁 Переписка с мамой #shorts (PxDskbnOFB8)
-  - худший: 6551 — «Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts (ucqjFWqU9sw)
+  - худший: 6643 — «Osh qila oladimi?» 😅 · Buvijon bilan yozishma #shorts (ucqjFWqU9sw)
 **gharkichathindi** — выкладки по дням: 13.12: 3, 14.12: 3, 15.12: 3, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3; часы (МСК): 09ч×7, 15ч×7, 19ч×7
-  - лучший: 2783 — Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts (t1XT_v0A904)
+  - лучший: 2784 — Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts (t1XT_v0A904)
   - худший: 24 — Biwi: «Kal se diet shuru» 😂 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts (Xdab3ZvKubk)
 **cartoon_friend3** — выкладки по дням: 13.12: 2, 14.12: 2, 15.12: 2, 16.12: 3, 17.12: 3, 18.12: 3, 19.12: 3; часы (МСК): 03ч×6, 06ч×1, 09ч×6, 16ч×4, 20ч×1
-  - лучший: 2442 — 🐦 ВОРОБЕЙ-ШАРИК?! Как птички греются зимой | Кот Барсик | Новая серия 62 (m3Cf--Xpxmo)
+  - лучший: 2441 — 🐦 ВОРОБЕЙ-ШАРИК?! Как птички греются зимой | Кот Барсик | Новая серия 62 (m3Cf--Xpxmo)
   - худший: 2 — 🐟 КАК РЫБКИ ЗИМУЮТ ПОДО ЛЬДОМ?! Секрет ледяной крышки | Кот Барсик | Новая серия (wIbzZLTkgVc)
 
 ## Соседи
@@ -57,9 +57,9 @@
 | Chinawalk88 | шарики | 248000 | 1 | 349 |
 | TismTickle | шарики | 20 | 0 | ? |
 | ballssimulator | шарики | 770 | 12 | 4582 |
-| SatisfyingPhysicsSimulation | шарики | 13900 | 8 | 12468 |
+| SatisfyingPhysicsSimulation | шарики | 13900 | 7 | 9944 |
 | getitstudy | шарики | 17 | 0 | ? |
-| ASMRBallSimulations | шарики | 3000 | 4 | 64830 |
+| ASMRBallSimulations | шарики | 3000 | 3 | 37364 |
 | MudrostBytiya | цитаты | 26900 | 7 | 11798 |
 | neochevidno_tv | факты | 5350 | 0 | ? |
 | moreballs | гонки | 206000 | 1 | 77938 |
@@ -87,12 +87,12 @@
 | AsmrLabs3D | 3d-asmr | 29 | 0 | ? |
 | 2D3Dasmr | 3d-asmr | 24 | 2 | 43 |
 | Physics3DSim | 3d-asmr | 98 | 1 | 5254 |
-| Mellometry | 3d-asmr | 14700 | 13 | 52322 |
+| Mellometry | 3d-asmr | 14700 | 12 | 46891 |
 | MotionDelight3D | 3d-asmr | 12200 | 15 | 2257 |
 | EnbiLoop | 3d-asmr | 1890 | 1 | 120 |
-| FizzArcade | 3d-asmr | 477 | 12 | 25455 |
+| FizzArcade | 3d-asmr | 477 | 11 | 24378 |
 | Loopcraft-o2b | 3d-asmr | 527 | 0 | ? |
-| PixelPhysics1 | 3d-asmr | 967 | 11 | 12010 |
+| PixelPhysics1 | 3d-asmr | 967 | 10 | 11046 |
 | Факт_за_Фактом | факты | 92500 | 0 | ? |
 | Rusneuro | мультики | 33900 | 1 | 40336 |
 | soul.notes777 | цитаты | 34600 | 1 | 142 |
