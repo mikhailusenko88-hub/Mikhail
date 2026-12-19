@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-19 слот 4: переписка №49 uz_dada_kabob https://youtube.com/shorts/UNyAJamrH-M, за 47 с
+ВЫЛОЖЕНО 2026-12-19 слот 1: переписка №50 uz_qaynim_mehmon https://youtube.com/shorts/Anos3zSfWA0, за 48 с
 
 {
- "title": "«Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Shanba kuni qozon kabob qilamiz\n— Zoʻr! Kimlar keladi?\n— Amakilaring, togʻalaring, qoʻshnilar\n— Qancha goʻsht oldingiz?\n— 5 kilo\n— Dada, bu hammaga yetmaydi-ku 👀\n— Yetadi. Sen kartoshka arching 🙂\n— 5 kilo kartoshkami?\n— 15 😅\n\nПереписка (перевод):\n— В субботу делаем казан-кабоб\n— Класс! Кто придёт?\n— Твои дяди, родня мамы, соседи\n— Сколько мяса взял?\n— 5 кило\n— Пап, это же на всех не хватит 👀\n— Хватит. Ты картошку почисти 🙂\n— 5 кило картошки?\n— 15 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynim bilan yozishma 🙂\n\n— Kelinoyi, bugun uyda nima ovqat?\n— Mastava. Nima edi?\n— Kechqurun doʻstlarim bilan kiramiz 🙂\n— Necha kishi?\n— Faqat 5 kishi\n— Oʻtgan safar ham «5 kishi» degandingiz, 12 kishi keldi 😅\n— Bu safar rostdan 5 kishi. Qolgani ertaga keladi 🙂\n\nПереписка (перевод):\n— Невестушка, что сегодня дома на ужин?\n— Мастава. А что?\n— Вечером зайдём с друзьями 🙂\n— Сколько человек?\n— Всего 5\n— В прошлый раз тоже говорили «5 человек», а пришло 12 😅\n— В этот раз правда 5. Остальные придут завтра 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:30 режим publish, событие workflow_dispatch
-09:35:30 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:55 комментарии: роликов просмотрено: 15, комментариев: 62
-09:35:55 комментариев новых: 5, просьб: 0
-09:35:57   переписка uz_dada_kabob: 9 сообщений, ролик 21.5 с
-09:36:14 переписка uz_dada_kabob отрендерена за 19 с
-09:36:14 переписка №49: uz_dada_kabob (chat/uz_dada_kabob.mp4, 2.2 МБ)
-09:36:16 YouTube: https://youtube.com/shorts/UNyAJamrH-M
-09:36:17 в плейлисте
-09:36:17 статус: public uploaded
+13:35:32 режим publish, событие workflow_dispatch
+13:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:35:55 комментарии: роликов просмотрено: 15, комментариев: 65
+13:35:55 комментариев новых: 7, просьб: 0
+13:35:58   переписка uz_qaynim_mehmon: 7 сообщений, ролик 19.4 с
+13:36:17 переписка uz_qaynim_mehmon отрендерена за 22 с
+13:36:17 переписка №50: uz_qaynim_mehmon (chat/uz_qaynim_mehmon.mp4, 2.9 МБ)
+13:36:19 YouTube: https://youtube.com/shorts/Anos3zSfWA0
+13:36:20 в плейлисте
+13:36:20 статус: public uploaded

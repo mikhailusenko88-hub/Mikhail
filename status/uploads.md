@@ -140,3 +140,4 @@
 | 2026-12-18 | 2 | chat №47 | uz_uka_komp | https://youtube.com/shorts/Kyw6BFGPXOk | public |
 | 2026-12-18 | 3 | chat №48 | uz_oyi_shamollash | https://youtube.com/shorts/KVLWF-oXXck | public |
 | 2026-12-19 | 4 | chat №49 | uz_dada_kabob | https://youtube.com/shorts/UNyAJamrH-M | public |
+| 2026-12-19 | 1 | chat №50 | uz_qaynim_mehmon | https://youtube.com/shorts/Anos3zSfWA0 | public |

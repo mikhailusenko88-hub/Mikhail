@@ -2423,6 +2423,16 @@
    "link": "https://youtube.com/shorts/UNyAJamrH-M",
    "title": "«Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 1,
+   "league": "chat",
+   "no": 50,
+   "final": false,
+   "link": "https://youtube.com/shorts/Anos3zSfWA0",
+   "title": "Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2818,7 +2828,14 @@
   "UgweRhst5oXmW7cgisp4AaABAg",
   "UgwGFgxXJnRYf26yNBt4AaABAg",
   "UgysQ7olj88RvnzgzOF4AaABAg",
-  "UgzlriMYoXJnxwrrbJV4AaABAg"
+  "UgzlriMYoXJnxwrrbJV4AaABAg",
+  "UgxAxwONA75aNNqWUfl4AaABAg",
+  "UgxcCWn2K6ysIIo5RVR4AaABAg",
+  "Ugzpg39jzPcK0X9wByl4AaABAg",
+  "UgzQ-HXuyJdgopPBJcB4AaABAg",
+  "Ugzi0cteWu2jNNLjtC14AaABAg",
+  "UgzqxugUxszrj1na6Yl4AaABAg",
+  "UgwwMWZgwPGeJi1ajSB4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3549,7 +3566,8 @@
   "uz_kelin_nevara",
   "uz_uka_komp",
   "uz_oyi_shamollash",
-  "uz_dada_kabob"
+  "uz_dada_kabob",
+  "uz_qaynim_mehmon"
  ],
  "long_done": [
   "toy_1"
