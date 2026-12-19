@@ -34,7 +34,8 @@
   "en_secret_santa",
   "en_raise",
   "en_p_sleepover",
-  "en_screenshot_mom"
+  "en_screenshot_mom",
+  "en_p_finals"
  ],
  "history": [
   {
@@ -281,6 +282,13 @@
    "key": "en_screenshot_mom",
    "link": "https://youtube.com/shorts/EkCyJrC26TE",
    "at": "2026-12-19 00:20"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 1,
+   "key": "en_p_finals",
+   "link": "https://youtube.com/shorts/Z81l8eZpebw",
+   "at": "2026-12-19 04:26"
   }
  ]
 }
