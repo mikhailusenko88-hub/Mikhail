@@ -1,0 +1,74 @@
+{
+ "build": "76b",
+ "lang": "hi",
+ "tag": "_f1",
+ "lenk": 1.25,
+ "tkey": "hi",
+ "src": {
+  "engine": "kokoro",
+  "lang": "h",
+  "voice": "hf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2325,
+ "gain_voice": 0.5806,
+ "lufs": -15.3,
+ "dur": 643.74,
+ "lines": 1,
+ "done": 1,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [],
+ "over": [],
+ "minutes": 3.3,
+ "syl_ru": 6.4,
+ "syl": 6.2,
+ "len_ratio": 0.89,
+ "fast": [
+  128
+ ],
+ "rows": [
+  {
+   "i": 128,
+   "name": "Пик",
+   "t": 324.217,
+   "ru": "И кто же его нагрел?",
+   "text": "किसने गरम किया?",
+   "takes": [
+    0.0,
+    0.0
+   ],
+   "lid": 0.0,
+   "words": 100.0,
+   "src": "kokoro:hf_alpha",
+   "mos": 0.0,
+   "heard": "किसने गरम किया?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.363,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.97,
+   "window": 1.32,
+   "ru_sec": 1.09,
+   "syl_ru": 6.4,
+   "syl": 6.2
+  }
+ ],
+ "mos_avg": null,
+ "takes": 2,
+ "qrise": 3.0,
+ "q_rise": [],
+ "lid_avg": 0.0,
+ "lid_by_hero": {
+  "Пик": 0.0
+ },
+ "natref": [
+  "Барсик",
+  "Пик",
+  "Рон",
+  "Топа"
+ ],
+ "words_avg": 100.0
+}
