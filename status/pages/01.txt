@@ -1,112 +1,158 @@
-URL: https://vk.ru/terms/review_rules
+URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Fri, 18 Dec 2026 05:56:06 GMT
-Content-Type: text/html; charset=windows-1251
-Content-Length: 226500
+Server: nginx/1.30.7
+Date: Sat, 19 Dec 2026 05:51:36 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 83486
 Connection: close
-Cache-Control: no-store
-Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
-Document-Policy: include-js-call-stacks-in-crash-reports
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://vk.ru/csp"
-Set-Cookie: remixstid=338937504_wgAF1jhOSXijJ5nGpL7BvCBzO9oS9WEhrWtrYMMTch0; Path=/; Domain=vk.ru; Expires=Sat, 18 Dec 2027 05:56:06 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9105688881266626582_apdGW5mRUwLznZVucn6DbHUcQUJYUDb7XtTCqjzPRvw; Path=/; Domain=vk.ru; Expires=Sat, 18 Dec 2027 05:56:06 GMT; Secure; SameSite=None
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Mon, 13 Dec 2027 21:03:54 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixlgck=37b5fcb4d41e40764d; expires=Wed, 22 Dec 2027 21:39:36 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-X-Frame-Options: DENY
-X-Frontend-Release: 261963
-X-Powered-By: KPHP/7.4.128017
-X-Runtime-Kind: kphp
-X-Xss-Protection: 1; report=/xss_reports
-Strict-Transport-Security: max-age=15768000
-NEL: {"report_to":"default","max_age":86400,"include_subdomains":true,"failure_fraction":1.0}
-Report-To: {"group":"default","max_age":86400,"endpoints":[{"url":"https://akashi.vk-portal.net/api/v1/nel"}],"include_subdomains":true}
-X-Frontend: front845213
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: t_iEJMvXHG2zXzWLxhJQKj93hfn7rg
-Server-Timing: tid;desc="t_iEJMvXHG2zXzWLxhJQKj93hfn7rg",front;dur=329.324
+Set-Cookie: stel_ssid=f8b74954ae8a88f723_11352485314938714353; expires=Sun, 20 Dec 2026 05:51:35 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-Правила публикации отзывов о Сообществах/Продавцах и Товарах | ВКонтакте 
- ‌ 
- ‌ 
- ‌ ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- ‌ 
- Правила публикации отзывов о Сообществах/Продавцах и Товарах
-Настоящий документ (далее «Правила») регламентирует порядок и условия публикации Пользователями на Сайте отзывов о Сообществах, размещенных на Сайте, и о Товарах, реализуемых Продавцами посредством Сервиса «Товары Сообщества» на условиях Договора-оферты на оказание услуг ( https://vk.com/terms/market_oferta ) и Пользовательского соглашения Сервиса «Маркет ВКонтакте» ( https://vk.com/terms/market_agreement ). 
- Толкование всех терминов и определений, написанных с заглавной буквы в настоящих Правилах, производится в соответствии с текстом вышеуказанных Договора-оферты и/или Пользовательского соглашения. В случае отсутствия однозначного толкования понятия в тексте указанных документов, следует руководствоваться толкованием понятия, определенным действующим законодательством РФ, на Сайте или общеупотребимым в сети Интернет. 
- 1. По итогам выполнения Заказов Пользователи имеют право оставлять на Сайте отзывы как в отношении Товаров, так и в отношении Сообществ и Продавцов, а также прикладывать фотографии Товара. 
- 2. Пользователи имеют право, используя доступный функционал Сайта, размещать отзывы о Сообществах и делиться собственным опытом совершения покупки в Сообществах/у Продавцов, а также оценивать Продавцов (путем проставления оценки от 1 до 5 звёзд) или, при желании, оставлять подробные комментарии о том, как прошло общение с Продавцом, насколько быстро и подробно Продавец отвечал на вопросы о заказе и т.п. Пользователь может поставить оценку и не написать отзыв, но оставить отзыв без оценки нельзя. Поэтому у Сообщества/Продавца количество оценок может быть больше, чем отзывов. 
- 3. Пользователь имеет возможность оставить только один отзыв об каждом Сообществе. При этом Пользователь имеет право на изменение (редактирование) или удаление своего отзыва о Сообществе. 
- 4. Пользователи имеют право, используя доступный функционал Сайта, размещать в карточках Товаров отзывы о Товарах, которые они приобрели посредством оформления Заказа в Сервисе «Товары Сообщества» у Продавца, при этом Заказ должен быть в статусе «Выполнен» или «Возврат». После выполнения Заказа Пользователю может быть направлено push-уведомление с предложением оставить отзыв. 
- 5. До момента опубликования отзывов Пользователей Администрация Сайта осуществляет их модерацию. Под «модерацией» в данном случае понимается проверка отзыва Пользователя на соответствие настоящим Правилам и что отзыв оставлен реальным Покупателем. Публикуются только те отзывы, которые успешно прошли модерацию. Несмотря на предварительную модерацию, Администрация Сайта не несет ответственность за отзывы, оставленные Пользователями. 
- 6. Пользователь несет ответственность за достоверность сведений, содержащихся в оставленном им отзыве о Сообществе/Продавце и/или о Товаре. 
- 7. При публикации отзывов ЗАПРЕЩАЕТСЯ: публиковать отзывы, содержащие высказывания оскорбительного характера, утверждения, порочащие честь, достоинство и/или деловую репутацию Продавцов и третьих лиц;
- Если у Пользователя есть подозрения или основания предполагать, что Продавец занимается мошенничеством или иным образом нарушает действующее законодательство РФ, то Пользователю следует обратиться в службу поддержки Сайта через форму “Пожаловаться на Сообщество”, выбрать тему обращения и подробно описать ситуацию. 
- копировать или использовать за основу отзыв другого пользователя для написания собственного или публиковать отзыв о Сообществе/Продавце или Товаре с чужих слов; 
- использовать фотографии, не имеющие отношения к Сообществу/Продавцу/Товару; 
- использовать фотографии третьих лиц без их предварительного и надлежащим образом оформленного согласия; 
- размещать отзывы, написанные с целью вызвать спор или дискуссию; 
- публиковать отзывы, содержащие рекламу (например, с упоминанием конкретных товарных знаков, брендов, товаров/услуг с призывом их купить) или упоминание о конкурентах Сообщества/Продавца/Товара или сравнение с ними; 
- размещать отзывы, содержащие заведомо ложную информацию с целью введения в заблуждение, обмана других пользователей или совершения иных мошеннических действий; 
- размещать отзывы, нарушающие права несовершеннолетних лиц; 
- размещать вульгарные или непристойные отзывы, содержащие порнографические изображения и тексты или сцены сексуального характера, в том числе с участием несовершеннолетних, а также содержащие нецензурную брань, бранные слова и выражения, не относящиеся к нецензурной брани; 
- размещать отзывы, содержащие информацию о жестоком обращении с животными; 
- размещать отзывы, содержащие описание средств и способов суицида, любое подстрекательство к его совершению; 
- размещать отзывы, пропагандирующие и/или способствующие разжиганию расовой, религиозной, этнической ненависти или вражды, пропагандирующие фашизм или идеологию расового превосходства; 
- размещать отзывы, содержащие экстремистские материалы, или пропагандирующие преступную деятельность, или содержащие советы, инструкции или руководства по совершению преступных действий; 
- размещать отзывы, содержащие информацию ограниченного доступа, включая, но не ограничиваясь, государственной и коммерческой тайной, информацией о частной жизни третьих лиц; 
- размещать отзывы, описывающие привлекательность употребления наркотических веществ, в том числе «цифровых наркотиков» (звуковых файлов, оказывающих воздействие на мозг человека за счет бинауральных ритмов), информацию о распространении наркотиков, рецепты их изготовления и советы по употреблению; 
- размещать отзывы, содержащие ссылки на другие веб-сайты или материалы, нарушающие права третьих лиц, в том числе права на результаты интеллектуальной собственности и средства индивидуализации; 
- посредством отзывов распространять/размещать спам, в том числе в виде простого набора букв; 
- размещать отзывы, нарушающие иные права и интересы граждан и юридических лиц или требования законодательства Российской Федерации. 
- 8. Отзывы, не соответствующие настоящим Правилам и/или нарушающие права третьих лиц и/или нормы действующего законодательства РФ, не подлежат размещению. 
- 9. Администрация Сайта вправе не публиковать отзыв Пользователя, если он: 
- не относится к Заказу Пользователя, независимо от того был он выполнен Продавцом или нет; 
- не содержит сведения, которые были бы полезны для других пользователей. 
- 10. Администрация Сайта вправе отказать в публикации отзыва Пользователя и удалить его в любой момент, при этом Администрация Сайта вправе не сообщать Пользователю причину отказа в публикации отзыва Пользователя и/или причину удаления информации Пользователя. 
- 11. Пользователи, которые являются владельцами или администраторами Сообществ, не могут поставить оценку и оставить отзыв о своем Сообществе или о Товарах, реализуемых в данном Сообществе. 
- 12. Размещая информацию на Сайте, в частности отзывы, комментарии, фотографии, Пользователь автоматически безвозмездно, безусловно и безотзывно предоставляет Администрации Сайта неисключительное право на использование такой информации на территории всего мира без ограничения срока, по усмотрению Администрации Сайта, в том числе, но не ограничиваясь, на воспроизведение, копирование, систематизацию, преобразование, изменение, редактирование, опубликование, распространение любыми законными способами. Администрация Сайта имеет право использовать соответствующую информацию как с указанием имени автора, так и без. Администрация Сайта вправе передавать права, указанные в настоящем пункте, аффилированным лицам и иным третьим лицам. 
- 13. Размещая информацию на Сайте, Пользователь подтверждает, что обладает соответствующими законными правами и полномочиями для предоставления Администрации Сайта указанного в пункте 12 настоящих Правил неисключительного права на использование информации. 
- 14. Администрация Сайта имеет право вносить в одностороннем порядке изменения в настоящие Правила без предварительного уведомления Пользователя. Внесённые изменения вступают в силу с даты размещения новой редакции настоящих Правил на Сайте по ссылке: https://vk.com/terms/review_rules , если иное не предусмотрено новой редакцией. 
- Редакция от 19 января 2024 года
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 77 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ Чем клеить плинтус из дюрополимера 
+Плинтус ставится на клей — без саморезов и дюбелей. Но подходит не всякий клей: часть составов портит профиль.
+В статье: какой клей брать, как подготовить стену и как сделать стыки незаметными.
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ Читать статью 
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 6 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 7 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 6 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 5 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Молдинги на стене 
+Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
+В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
+ 5 views 09:00 
+ Читать статью 
+ Все молдинги 
+ Наш декор — стеновые панели и молдинги 
+ 2 views 16:00 
+ Наш декор — стеновые панели и молдинги 
+ Как отрезать угол потолочного плинтуса 
+Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
+ 3 views 16:00 
+ Читать статью 
+ Потолочные плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ Дюрополимер — что это 
+Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
+В статье — что это за материал на самом деле и чего от него ждать.
+На фото — 3D-визуализация.
+ 3 views 17:00 
+ Читать статью 
+ Наш декор — стеновые панели и молдинги 
+ Рейки на стену: где и какой профиль 
+Рейки работают почти в любом интерьере — от скандинавского до классики. Панель 3 м клеится на стену за несколько минут, без столярной работы.
+В статье: где использовать, какой профиль выбрать и как посчитать количество.
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Панель «волна» A910 
+Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
+• 180×12×3000 мм — одна панель от пола до потолка, без стыков
+• белая, красится в любой цвет
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ A910 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram
 
 ССЫЛКИ:
-/feed
-/images/icons/favicons/fav_logo.ico?8
-/images/icons/pwa/apple/default.png?15
-android-app://com.vkontakte.android/vkontakte/m.vk.com/terms/review_rules
-https://login.vk.ru
-https://m.vk.ru/terms/review_rules
-https://st1-47.vk.ru/css/al/base.04474267.css
-https://st1-47.vk.ru/css/al/common.20843346.css
-https://st1-47.vk.ru/css/al/fonts_cnt.08a47511.css
-https://st1-47.vk.ru/css/al/fonts_utf.0dce0054.css
-https://st1-47.vk.ru/css/al/help.c29e0685.css
-https://st1-47.vk.ru/css/al/search.7671f837.css
-https://st1-47.vk.ru/css/al/ui_common.a7304961.css
-https://st1-47.vk.ru/css/al/vk_sans_display.52fe1328.css
-https://st1-47.vk.ru/css/al/vk_sans_display_faux.a22ab8ec.css
-https://st1-47.vk.ru/css/al/vkui.fc1bb3fb.css
-https://st1-47.vk.ru/css/al/wiki.d98f2fe8.css
-https://st1-47.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://st1-47.vk.ru/dist/core_spa/core_spa_vk.eddda59a.css
-https://st1-47.vk.ru/dist/web/chunks/vkcom-kit.48cca398.css
-https://st1-47.vk.ru/dist/web/common_web.9b650363.css
-https://st1-47.vk.ru/dist/web/search_top_anonymous.c1f05fcd.css
-https://st1-47.vk.ru/dist/web/site_layout.9e9328c7.css
-https://vk.com/terms/market_agreement
-https://vk.com/terms/market_oferta
-https://vk.com/terms/review_rules
-https://web.api.vk.ru
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=f8b74954ae8a88f723_11352485314938714353
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=105
+/s/nashdekorspb?before=85
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/
+https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/a910/
+https://nashdekor.ru/stati/duropolimer-chto-eto/
+https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/100
+https://t.me/nashdekorspb/101
+https://t.me/nashdekorspb/101?single
+https://t.me/nashdekorspb/102?single
+https://t.me/nashdekorspb/103?single
+https://t.me/nashdekorspb/104
+https://t.me/nashdekorspb/85
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
+https://t.me/nashdekorspb/91
+https://t.me/nashdekorspb/91?single
+https://t.me/nashdekorspb/92?single
+https://t.me/nashdekorspb/93?single
+https://t.me/nashdekorspb/94
+https://t.me/nashdekorspb/95
+https://t.me/nashdekorspb/95?single
+https://t.me/nashdekorspb/96?single
+https://t.me/nashdekorspb/97?single
+https://t.me/nashdekorspb/98
+https://t.me/nashdekorspb/99

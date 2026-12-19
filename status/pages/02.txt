@@ -1,86 +1,102 @@
-URL: https://m.vk.ru/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
+URL: https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88%20%D0%B4%D0%B5%D0%BA%D0%BE%D1%80
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Fri, 18 Dec 2026 05:56:08 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 538340
+Server: nginx
+Date: Sat, 19 Dec 2026 05:51:37 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
 Connection: close
-Cache-Control: no-store
-Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r.mradx.net https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
-Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-47.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=925479708_sqtN9JZdTgUMQSo5qdNJoCwYK2YK5WURl0O1j6q4XT8; Path=/; Domain=vk.ru; Expires=Sat, 18 Dec 2027 05:56:08 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9054460435507481031_R83VKwib4xs0GrSlsaueUStIg7DDsMsggon1n2zLc30; Path=/; Domain=vk.ru; Expires=Sat, 18 Dec 2027 05:56:08 GMT; Secure; SameSite=None
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Sun, 12 Dec 2027 02:41:20 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Mon, 28 Dec 2026 05:56:08 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Wed, 15 Dec 2027 15:35:01 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
-X-Frontend-Release: 261963
-X-Powered-By: KPHP/7.4.128017
-X-Runtime-Kind: kphp
-X-Xss-Protection: 1; report=/xss_reports
-Strict-Transport-Security: max-age=15768000
-X-Frontend: front844005
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: k6hhJJDWi3hta6_yWHlv32QylizA1g
-Server-Timing: tid;desc="k6hhJJDWi3hta6_yWHlv32QylizA1g",front;dur=215.631
+Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
+X-WP-Cache: MISS
 
-Критерии разметки бизнес-сообществ ВКонтакте | ВКонтакте 
- ВКонтакте для бизнеса 
- Критерии разметки бизнес-сообществ ВКонтакте 
- ВКонтакте для бизнеса · 11 ноя 2024
- ВКонтакте есть три вида сообществ: для бизнеса, для создания контента и для встреч. Основная цель первого — ведение бизнеса, в том числе продажа товаров и услуг.
- Если это про вас, но вы создали сообщество другого типа, оно может быть размечено алгоритмами как бизнес-сообщество. Так у вас появятся дополнительные инструменты и возможности для развития. Рассказываем, что учитывается при разметке.
- Оформление сообщества 
- У бизнес-сообществ есть ряд особенностей, которые отличают их от контентных. Это касается не только записей, которые они публикуют, но и описания, виджетов и других разделов.
- Описание 
- • Текст может быть о том, что в сообществе продают товары или предоставляют услуги.
- • Есть ключевые слова: «доставка», «возврат», «отзывы», «корзина», «забронировать», «записаться», «заказ» и тому подобные. 
- • Адрес и номер телефона, по которому можно обращаться, есть прямо в описании.
- • Есть часы работы — в отдельном блоке или текстом в описании.
- • Есть ссылки на маркетплейсы с витриной товаров или услуг — в отдельном блоке или в описании.
- Разделы 
- • Под описанием есть раздел «Условия оплаты, доставки и возврата».
- • Среди виджетов — VK Pay, FAQ, корзина, каталог, акции, а также сервисы для бизнеса: YCLIENTS, Senler, формы сбора заявок или отзывов и так далее.
- Контент сообщества 
- В сообществах для ведения бизнеса, как правило, продают товары или предлагают услуги. При разметке алгоритмы обращают внимание на последние записи на стене — собрали особенности, которые при этом учитываются.
- В постах бизнес-сообществ:
- • описывают и презентуют товары и услуги этого же сообщества;
- • делятся скидками и бонусами этого же сообщества;
- • прикрепляют ссылки на товары;
- • публикуют отзывы клиентов о своих товарах и услугах;
- • проводят розыгрыши своих товаров или услуг;
- • рассказывают, как сделать заказ и совершить покупку товара или услуги.
- Какие сообщества не размечаются как бизнес-сообщества 
- Есть критерии, по которым алгоритмы определяют, что сообщество создано не для ведения бизнеса, либо это не его основная цель. Рассказываем, какие особенности на это указывают.
- • Основная цель — продвижение не товаров или услуг, а личности . При этом в сообществе могут быть и часы работы, и адрес, и продажа мерча, альбомов или других товаров. В описании таких сообществ предлагают обращаться за рекламой или указывают контакты ассистента.
- • Сообщество создавалось под конкретное событие — и после того, как мероприятие прошло, не ведётся. При этом, если сообщество продолжает работать и после события, то алгоритмы проверяют его по критериям выше.
- • Сообщество создано для совместных покупок , обмена товарами или услугами. При этом в сообществе может быть витрина с товарами, но они не продаются или их продажа — не основная цель.
- • Сообщество создано для благотворительных или государственных организаций. 
- Когда все рекомендации будут соблюдены, алгоритмы быстро разметят ваш паблик как бизнес-сообщество. Если остались вопросы — заходите в Поддержку .
- 152268 просмотров · 347 поделились
- 152268 просмотров
+«Наш декор» — Результаты поиска на Всё про MAX 
+ M 
+ Каналы 15.9K 
+ Чаты 410 
+ Боты 99 
+ Стикеры 17 
+ Скачать 
+ MAX для Windows 
+ MAX для Android 
+ MAX для iPhone 
+ MAX для macOS 
+ MAX для Linux 
+ 0 
+ Добавить 
+ M 
+ Каналы 
+ Чаты 
+ Боты 
+ Стикеры 
+ Скачать 
+ MAX для Windows 
+ MAX для Android 
+ MAX для iPhone 
+ MAX для macOS 
+ MAX для Linux 
+ Избранное 
+ Добавить в каталог 
+ Результаты поиска: Наш декор 
+ Ничего не найдено 
+ Найти 
+ Ничего не найдено
+ К сожалению, по вашему запросу ничего не найдено. Попробуйте изменить запрос или воспользуйтесь каталогом.
+ Советы для поиска:
+ Проверьте правильность написания
+ Попробуйте более общие слова
+ Используйте меньше слов в запросе
+ Все каналы 
+ На главную 
+ M 
+ Всё про MAX — справочник каналов, чатов, ботов и стикеров мессенджера MAX. Открывайте новый контент и делитесь своими проектами. 
+ Каталог
+ Каналы 
+ Чаты 
+ Боты 
+ Стикеры 
+ ТОП каналов 
+ Категории
+ Региональное 
+ Новости и СМИ 
+ Образование 
+ Политика 
+ Семья и дети 
+ Экономика 
+ Информация
+ О проекте 
+ Добавить ресурс 
+ Контакты 
+ Политика конфиденциальности 
+ Условия использования 
+ © 2026 ВсёпроMAX.com. Все права защищены. 
+ Проект vsepromax.com не является официальным представительством мессенджера MAX и не аффилирован с max.ru. Все товарные знаки принадлежат правообладателям.
 
 ССЫЛКИ:
-/@business-ozon-vkontakte
-/business
-/images/icons/favicons/fav_logo.ico?10
-/images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
-https://st1-47.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@business-kriterii-razmetki-biznes-soobschestv-vkontakte
-https://vk.ru/support?act=faqs&amp;c=3&amp;from=all
+https://vsepromax.com/
+https://vsepromax.com/about/
+https://vsepromax.com/add/
+https://vsepromax.com/bots/
+https://vsepromax.com/channels/
+https://vsepromax.com/channels/ekonomika/
+https://vsepromax.com/channels/novosti-i-smi/
+https://vsepromax.com/channels/obrazovanie/
+https://vsepromax.com/channels/politika/
+https://vsepromax.com/channels/regionalnoe/
+https://vsepromax.com/channels/semya-i-deti/
+https://vsepromax.com/chats/
+https://vsepromax.com/contacts/
+https://vsepromax.com/download/
+https://vsepromax.com/download/android/
+https://vsepromax.com/download/ios/
+https://vsepromax.com/download/linux/
+https://vsepromax.com/download/macos/
+https://vsepromax.com/download/windows/
+https://vsepromax.com/favorites/
+https://vsepromax.com/privacy/
+https://vsepromax.com/stickers/
+https://vsepromax.com/terms/
+https://vsepromax.com/top/
+https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/css/components.css
+https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/js/main.js
+https://vsepromax.com/wp-content/uploads/2026/03/favicon-56x56.png
+https://vsepromax.com/wp-content/uploads/2026/03/favicon.png
