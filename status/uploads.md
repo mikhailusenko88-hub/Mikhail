@@ -31,3 +31,4 @@
 | 2026-12-18 | 3 | №31 | hi_d_voicetype | https://youtube.com/shorts/U3VRTu5Y1po | public |
 | 2026-12-19 | 1 | №32 | hi_d_qr | https://youtube.com/shorts/iNOGYcsj5kQ | public |
 | 2026-12-19 | 2 | №33 | hi_dadi_tv | https://youtube.com/shorts/l3lP6E-1Bnk | public |
+| 2026-12-19 | 3 | №34 | hi_d_dp | https://youtube.com/shorts/CfO3K-3LSIo | public |

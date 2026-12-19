@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-19 слот 2: переписка №33 hi_dadi_tv https://youtube.com/shorts/l3lP6E-1Bnk, за 24 с
+ВЫЛОЖЕНО 2026-12-19 слот 3: переписка №34 hi_d_dp https://youtube.com/shorts/CfO3K-3LSIo, за 21 с
 
 {
- "title": "Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Dadi aur Smart TV 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, TV angrezi mein bol raha hai\nMain: Dadi, galat app khul gaya\nDadi: Mera serial kahan gaya?\nMain: Remote pe \"Home\" dabao\nDadi: Dabaya. Ab pooch raha hai \"Are you still watching?\"\nMain: Haan dabao\nDadi: Main dekh rahi hoon. Ye kaun hota hai poochne wala? 😠\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMain: Dadi ye kaunsi DP lagayi hai??\nDadi: Tumhari bachpan ki photo 😍\nMain: Dadi main nahaate hue hoon usme!\nDadi: Isiliye toh cute hai 😂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-17:30:55 режим publish, событие workflow_dispatch
-17:30:56 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-17:30:58   переписка hi_dadi_tv: 7 сообщений, ролик 19.8 с
-17:31:17 переписка №33 hi_dadi_tv отрендерена за 21 с (2.0 МБ)
-17:31:19 YouTube: https://youtube.com/shorts/l3lP6E-1Bnk
-17:31:20 в плейлисте
-17:31:20 статус: public uploaded
+21:30:36 режим publish, событие workflow_dispatch
+21:30:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+21:30:40   переписка hi_d_dp: 4 сообщений, ролик 12.4 с
+21:30:55 переписка №34 hi_d_dp отрендерена за 18 с (0.9 МБ)
+21:30:56 YouTube: https://youtube.com/shorts/CfO3K-3LSIo
+21:30:57 в плейлисте
+21:30:57 статус: public uploaded
