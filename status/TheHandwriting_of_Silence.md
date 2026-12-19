@@ -1,11 +1,12 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-18 22:05 UTC
+Проверено: 2026-12-19 05:27 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
+- RSS: попыток 3, последний ответ HTTP 200
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-18 17:00 · 348 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
-- 2026-12-17 15:00 · 51 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
+- 2026-12-18 17:00 · 622 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
+- 2026-12-17 15:00 · 58 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - 2026-12-16 15:00 · 28 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
 - 2026-12-15 15:00 · 30 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
 - 2026-12-14 15:00 · 669 просм. · Никто не предупреждал, что взрослая жизнь такая! 😂 | Adulting #Shorts · oO65LWm6Ndc
