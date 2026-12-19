@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-19 слот 1: переписка №50 uz_qaynim_mehmon https://youtube.com/shorts/Anos3zSfWA0, за 48 с
+ВЫЛОЖЕНО 2026-12-19 слот 2: переписка №51 uz_xotin_dieta https://youtube.com/shorts/M9jXlWdB5j8, за 51 с
 
 {
- "title": "Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynim bilan yozishma 🙂\n\n— Kelinoyi, bugun uyda nima ovqat?\n— Mastava. Nima edi?\n— Kechqurun doʻstlarim bilan kiramiz 🙂\n— Necha kishi?\n— Faqat 5 kishi\n— Oʻtgan safar ham «5 kishi» degandingiz, 12 kishi keldi 😅\n— Bu safar rostdan 5 kishi. Qolgani ertaga keladi 🙂\n\nПереписка (перевод):\n— Невестушка, что сегодня дома на ужин?\n— Мастава. А что?\n— Вечером зайдём с друзьями 🙂\n— Сколько человек?\n— Всего 5\n— В прошлый раз тоже говорили «5 человек», а пришло 12 😅\n— В этот раз правда 5. Остальные придут завтра 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Bugundan dietadaman» 😅 Переписка с женой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Bugundan boshlab dietadaman\n— Barakalla 🙂\n— Uyga kelayotganda somsa olib keling 😍\n— Dieta-chi?\n— Dieta ertalab edi 🙂\n— 5 ta olaymi?\n— 6 ta 😅\n\nПереписка (перевод):\n— С сегодняшнего дня я на диете\n— Молодец 🙂\n— По дороге домой купи самсу 😍\n— А диета?\n— Диета была утром 🙂\n— Взять 5 штук?\n— 6 😅\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:32 режим publish, событие workflow_dispatch
-13:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:35:55 комментарии: роликов просмотрено: 15, комментариев: 65
-13:35:55 комментариев новых: 7, просьб: 0
-13:35:58   переписка uz_qaynim_mehmon: 7 сообщений, ролик 19.4 с
-13:36:17 переписка uz_qaynim_mehmon отрендерена за 22 с
-13:36:17 переписка №50: uz_qaynim_mehmon (chat/uz_qaynim_mehmon.mp4, 2.9 МБ)
-13:36:19 YouTube: https://youtube.com/shorts/Anos3zSfWA0
-13:36:20 в плейлисте
-13:36:20 статус: public uploaded
+16:35:35 режим publish, событие workflow_dispatch
+16:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:57 комментарии: роликов просмотрено: 15, комментариев: 64
+16:35:57 комментариев новых: 4, просьб: 0
+16:36:00   переписка uz_xotin_dieta: 7 сообщений, ролик 15.5 с
+16:36:22 переписка uz_xotin_dieta отрендерена за 25 с
+16:36:22 переписка №51: uz_xotin_dieta (chat/uz_xotin_dieta.mp4, 2.7 МБ)
+16:36:24 YouTube: https://youtube.com/shorts/M9jXlWdB5j8
+16:36:25 в плейлисте
+16:36:26 статус: public uploaded

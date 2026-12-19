@@ -2433,6 +2433,16 @@
    "link": "https://youtube.com/shorts/Anos3zSfWA0",
    "title": "Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 2,
+   "league": "chat",
+   "no": 51,
+   "final": false,
+   "link": "https://youtube.com/shorts/M9jXlWdB5j8",
+   "title": "Xotinim: «Bugundan dietadaman» 😅 Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2835,7 +2845,11 @@
   "UgzQ-HXuyJdgopPBJcB4AaABAg",
   "Ugzi0cteWu2jNNLjtC14AaABAg",
   "UgzqxugUxszrj1na6Yl4AaABAg",
-  "UgwwMWZgwPGeJi1ajSB4AaABAg"
+  "UgwwMWZgwPGeJi1ajSB4AaABAg",
+  "Ugy7SdE41PLmapBsFiR4AaABAg",
+  "UgyUq_9a9s3MTtqXTA94AaABAg",
+  "Ugw0sDDWppGWrnr3A-x4AaABAg",
+  "Ugxod9-svuBltDSejf14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3567,7 +3581,8 @@
   "uz_uka_komp",
   "uz_oyi_shamollash",
   "uz_dada_kabob",
-  "uz_qaynim_mehmon"
+  "uz_qaynim_mehmon",
+  "uz_xotin_dieta"
  ],
  "long_done": [
   "toy_1"
