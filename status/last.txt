@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-18 слот 3: переписка №31 hi_d_voicetype https://youtube.com/shorts/U3VRTu5Y1po, за 27 с
+ВЫЛОЖЕНО 2026-12-19 слот 1: переписка №32 hi_d_qr https://youtube.com/shorts/iNOGYcsj5kQ, за 17 с
 
 {
- "title": "Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Dadi ne bolkar message type kiya 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta khana kha liya\nDadi: Arre ye phone sab likh raha hai kya\nDadi: Chup kar Pinky ki mummy main message bol rahi hoon\nMain: Dadi 😂 sab aa gaya\nDadi: Ab ye bhi likh diya!!\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta QR scan kar diya\nMain: Wah Dadi! Kitne bheje?\nDadi: Paise nahi gaye\nDadi: Maine sabzi ki photo scan ki thi 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:30:39 режим publish, событие workflow_dispatch
-21:30:39 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:43   переписка hi_d_voicetype: 5 сообщений, ролик 15.1 с
-21:31:03 переписка №31 hi_d_voicetype отрендерена за 24 с (2.8 МБ)
-21:31:05 YouTube: https://youtube.com/shorts/U3VRTu5Y1po
-21:31:06 в плейлисте
-21:31:06 статус: public uploaded
+12:01:01 режим publish, событие workflow_dispatch
+12:01:02 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:01:05   переписка hi_d_qr: 4 сообщений, ролик 11.5 с
+12:01:16 переписка №32 hi_d_qr отрендерена за 15 с (0.8 МБ)
+12:01:18 YouTube: https://youtube.com/shorts/iNOGYcsj5kQ
+12:01:18 в плейлисте
+12:01:19 статус: public uploaded

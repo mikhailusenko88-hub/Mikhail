@@ -29,3 +29,4 @@
 | 2026-12-18 | 1 | №29 | hi_saas_kangan | https://youtube.com/shorts/iPhSl_3mde4 | public |
 | 2026-12-18 | 2 | №30 | hi_mummy_kurkure | https://youtube.com/shorts/ThL3RsuaD-s | public |
 | 2026-12-18 | 3 | №31 | hi_d_voicetype | https://youtube.com/shorts/U3VRTu5Y1po | public |
+| 2026-12-19 | 1 | №32 | hi_d_qr | https://youtube.com/shorts/iNOGYcsj5kQ | public |
