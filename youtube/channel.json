@@ -1,20 +1,92 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "271",
- "videos": "115",
+ "subs": "284",
+ "videos": "119",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 80
+   "n": 81
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 78
+   "n": 80
   }
  ],
  "last": [
+  {
+   "id": "SlZLejJc4P4",
+   "title": "🍦 СНЕЖНОЕ МОРОЖЕНОЕ?! Можно ли есть снег | Кот Барсик | Новая серия 64",
+   "published": "2026-12-19T06:30:30Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M16S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "CyxnYeujQpk",
+   "title": "🐱 КОТ БАРСИК — 3 серии подряд! Зайчик-невидимка, луна и рассыпчатый снежок | Мультики для детей",
+   "published": "2026-12-19T03:00:08Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT24M36S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "UvkxKKit2s4",
+   "title": "🪣 ВЕДРО ОТВЕЧАЕТ?! Где живёт эхо | Кот Барсик | Новая серия 63",
+   "published": "2026-12-19T00:00:32Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M24S",
+   "views": 1,
+   "likes": 0
+  },
+  {
+   "id": "fPUPo6ksDEI",
+   "title": "Воробей-шарик?! Как птички греются зимой 🐱 Кот Барсик | 62 серия #shorts",
+   "published": "2026-12-18T13:30:23Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT31S",
+   "views": 22,
+   "likes": 0
+  },
+  {
+   "id": "RF4XGsOkiLs",
+   "title": "🌲 ЁЛКА НЕ МЁРЗНЕТ?! Секрет зелёных иголок | Кот Барсик | Новая серия 79",
+   "published": "2026-12-18T12:50:50Z",
+   "privacy": "private",
+   "publishAt": "2026-12-27T00:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M52S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "MIVHjyisCwI",
+   "title": "🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78",
+   "published": "2026-12-18T12:49:16Z",
+   "privacy": "private",
+   "publishAt": "2026-12-26T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M11S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "m3Cf--Xpxmo",
    "title": "🐦 ВОРОБЕЙ-ШАРИК?! Как птички греются зимой | Кот Барсик | Новая серия 62",
@@ -24,8 +96,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M35S",
-   "views": 0,
-   "likes": 0
+   "views": 2426,
+   "likes": 9
   },
   {
    "id": "PXpwKMEj8y0",
@@ -36,7 +108,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M9S",
-   "views": 0,
+   "views": 3,
    "likes": 0
   },
   {
@@ -72,8 +144,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 8,
-   "likes": 0
+   "views": 53,
+   "likes": 1
   },
   {
    "id": "ZR-J8SbLfck",
@@ -132,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M8S",
-   "views": 2011,
+   "views": 2043,
    "likes": 3
   },
   {
@@ -144,8 +216,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 32,
-   "likes": 1
+   "views": 68,
+   "likes": 2
   },
   {
    "id": "Uk2dbTMvGhU",
@@ -156,30 +228,6 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M28S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "SlZLejJc4P4",
-   "title": "🍦 СНЕЖНОЕ МОРОЖЕНОЕ?! Можно ли есть снег | Кот Барсик | Новая серия 64",
-   "published": "2026-12-16T12:27:26Z",
-   "privacy": "private",
-   "publishAt": "2026-12-19T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M16S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "CyxnYeujQpk",
-   "title": "🐱 КОТ БАРСИК — 3 серии подряд! Зайчик-невидимка, луна и рассыпчатый снежок | Мультики для детей",
-   "published": "2026-12-16T08:17:16Z",
-   "privacy": "private",
-   "publishAt": "2026-12-19T03:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT24M36S",
    "views": 0,
    "likes": 0
   },
@@ -205,54 +253,6 @@
    "category": "1",
    "dur": "PT8M22S",
    "views": 45,
-   "likes": 0
-  },
-  {
-   "id": "kghUjy08-ew",
-   "title": "🤧 АПЧХИ?! Кто щекочет в носу | Кот Барсик | Новая серия 72",
-   "published": "2026-12-16T05:09:05Z",
-   "privacy": "private",
-   "publishAt": "2026-12-23T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M49S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "7HQsHGlWK7w",
-   "title": "🌙 ЛУНА ИДЁТ ЗА МНОЙ?! Рон играет с луной в догонялки | Кот Барсик | Новая серия 67",
-   "published": "2026-12-16T04:56:34Z",
-   "privacy": "private",
-   "publishAt": "2026-12-21T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M9S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "u6Urgp57uI8",
-   "title": "🐱 БАРСИК ЗАВОДНОЙ?! Как мурлычут кошки | Кот Барсик | Новая серия 65",
-   "published": "2026-12-16T04:54:48Z",
-   "privacy": "private",
-   "publishAt": "2026-12-20T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M38S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "8CPU1U8Kv4M",
-   "title": "🍯 ЛАПКА ПРИЛИПЛА?! Топа и липкий-липкий мёд | Кот Барсик | Новая серия 71",
-   "published": "2026-12-16T03:31:30Z",
-   "privacy": "private",
-   "publishAt": "2026-12-23T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M45S",
-   "views": 0,
    "likes": 0
   }
  ]
