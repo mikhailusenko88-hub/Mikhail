@@ -1545,22 +1545,22 @@ if SNOW or SANTA:                                # украшения без ф�
         m_bg = pmat("bgold", **{"Base Color": (0.95, 0.66, 0.24, 1), "Metallic": 1.0, "Roughness": 0.18,
                                 "Emission Color": (1.0, 0.78, 0.35, 1), "Emission Strength": 0.0})
         m_bow = pmat("bbow", **{"Base Color": (0.62, 0.02, 0.05, 1), "Roughness": 0.35, "Sheen Weight": 0.6})
-        m_wave = pmat("bwave", **{"Base Color": (1.0, 0.8, 0.4, 1), "Emission Color": (1.0, 0.78, 0.38, 1), "Emission Strength": 0.0, "Alpha": 0.0})
+        m_wave = pmat("bwave", **{"Base Color": (1.0, 0.75, 0.3, 1), "Emission Color": (1.0, 0.70, 0.25, 1), "Emission Strength": 0.0, "Alpha": 0.0})
         try:
             m_wave.blend_method = "BLEND"
         except Exception:
             pass
         # язычок: шарнир внутри колокола, стержень и шарик ниже края
         zl = ROWZ[0]
-        zp = ROWZ[1] + 0.01
+        zp = zl - ORN_R * 0.55                  # шарнир у нижнего края, язычок короткий — висит прямо под краем
         piv = bpy.data.objects.new("clap_piv", None)
         sc.collection.objects.link(piv)
         piv.location = (BX, BY, zp)
-        rod_len = zp - (zl - ORN_R - 0.035)
-        bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.0045, depth=rod_len, location=(BX, BY, zp - rod_len / 2))
+        rod_len = 0.036
+        bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.004, depth=rod_len, location=(BX, BY, zp - rod_len / 2))
         rod = bpy.context.active_object
         rod.data.materials.append(m_br)
-        cl = ball((BX, BY, zl - ORN_R - 0.035), 0.022, m_br, 32)
+        cl = ball((BX, BY, zp - rod_len - 0.016), 0.02, m_br, 32)
         for o_ in (rod, cl):
             o_.parent = piv
             o_.matrix_parent_inverse = piv.matrix_world.inverted()
@@ -1591,17 +1591,17 @@ if SNOW or SANTA:                                # украшения без ф�
         # две волны звука: тонкие кольца расходятся от центра колокола и гаснут
         zc = (ROWZ[0] + ROWZ[-1]) / 2
         pr_ = m_wave.node_tree.nodes["Principled BSDF"].inputs
-        for f_, e_, a_ in ((1, 0, 0), (lf, 0, 0), (lf + 1, 5, 0.9), (lf + 16, 2, 0.5), (lf + 30, 0, 0)):
+        for f_, e_, a_ in ((1, 0, 0), (lf, 0, 0), (lf + 1, 2.6, 0.55), (lf + 12, 1.2, 0.28), (lf + 22, 0, 0)):
             pr_["Emission Strength"].default_value = e_
             pr_["Emission Strength"].keyframe_insert("default_value", frame=f_)
             pr_["Alpha"].default_value = a_
             pr_["Alpha"].keyframe_insert("default_value", frame=f_)
         for k_, d_ in ((0, 0), (1, 6)):
-            bpy.ops.mesh.primitive_torus_add(major_radius=0.10, minor_radius=0.0035, location=(BX, BY - 0.01, zc), rotation=(math.pi / 2, 0, 0))
+            bpy.ops.mesh.primitive_torus_add(major_radius=0.10, minor_radius=0.0016, location=(BX, BY - 0.01, zc), rotation=(math.pi / 2, 0, 0))
             wv = bpy.context.active_object
             bpy.ops.object.shade_smooth()
             wv.data.materials.append(m_wave)
-            for f_, sc_ in ((1, 0.01), (lf + d_, 0.01), (lf + d_ + 1, 1.0), (lf + d_ + 24, 3.6)):
+            for f_, sc_ in ((1, 0.01), (lf + d_, 0.01), (lf + d_ + 1, 1.0), (lf + d_ + 22, 2.4)):
                 wv.scale = (sc_, sc_, sc_)
                 wv.keyframe_insert("scale", frame=f_)
     if SANTA and FACE == "heart":                # стеклянное сердце (H74): маленькое светящееся сердечко перед шарами — после разбиения висит одно; на последней ноте бьётся дважды и вспыхивает
