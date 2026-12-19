@@ -73,6 +73,12 @@ TOPICS["statui"] = dict(env="city", t_end=16.0,
           dict(key="unity", kind="statue", x=130, w=50, h=182, label="Статуя Единства", size="182 м", t=9.4,
                p=dict(ped=0, rgb=(0.45, 0.33, 0.22), metal=0.5))])
 
+# 19.12.2026: темы автомата (банк razmer_bank.py, ключи A_<тема>)
+import os
+sys.path[:0] = [os.getcwd(), str(Path(__file__).resolve().parent)]
+import razmer_bank  # noqa: E402
+TOPICS.update(razmer_bank.blender_topics())
+
 T = TOPICS[TOPIC]
 OBJS, T_END = T["objs"], T["t_end"]
 GROW = 0.8
@@ -398,7 +404,7 @@ def b_mountain(r, p):
         zz = h * base * (0.70 + 0.30 * ridge) + h * 0.14 * n * base + h * 0.025 * n2 * base ** 0.5
         v.co.z = zz if zz > 1.0 else -5.0          # плоские края — под землю (без мерцания)
     o.data.update()
-    o.data.materials.append(rock_mat(h * 0.62))
+    o.data.materials.append(rock_mat(h * p.get("snow", 0.62)))
     bpy.ops.object.shade_smooth()
     o.parent = r
 
@@ -415,8 +421,172 @@ def b_plane(r, p):
         rotation=(0, math.radians(90), 0))
 
 
+
+# ---------------- построители автомата (19.12.2026) ----------------
+def b_tower(r, p):
+    """Небоскрёб: ярусы-усечённые призмы (sides, r, top — доля радиуса наверху, twist — закрутка, °), шпиль spire м."""
+    h, sp = p["h"], p.get("spire", 0)
+    body = h - sp
+    m = windows_mat(f"tw_{r.name}", p.get("wall", (0.70, 0.74, 0.78)), p.get("glass", (0.30, 0.38, 0.46)),
+                    bw=4, rh=4, mortar=0.45, glossy=True)
+    rb, rt, n = p["r"], p["r"] * p.get("top", 0.6), max(1, p.get("tiers", 1))
+    for k in range(n):
+        z0, z1 = body * k / n, body * (k + 1) / n
+        ra, rz = rb + (rt - rb) * k / n, rb + (rt - rb) * (k + 1) / n
+        frustum(r, m, z0, z1, ra, rz * (0.94 if n > 1 else 1.0), sides=p.get("sides", 4),
+                rot=math.radians(45 * (p.get("sides", 4) == 4) + p.get("twist", 0) * k / n))
+    if sp:
+        frustum(r, mat(f"sp_{r.name}", (0.82, 0.82, 0.84), 0.3, 0.7), body, h, max(rt * 0.22, 0.8), 0.25, sides=8)
+
+
+def b_tvtower(r, p):
+    """Телебашня: ствол shaft·h, «тарелка» на pod·h (gold — золотой шар, как у «Байтерека»), антенна до верха."""
+    h, rad = p["h"], p["r"]
+    conc, red = mat(f"tv_{r.name}", (0.82, 0.80, 0.76), 0.55), mat(f"tvr_{r.name}", (0.62, 0.10, 0.08), 0.5)
+    sh = h * p.get("shaft", 0.75)
+    frustum(r, conc, 0, sh, rad * 1.6, rad * 0.8, sides=32)
+    pz = h * p.get("pod", 0.6)
+    if p.get("gold"):
+        add(bpy.ops.mesh.primitive_uv_sphere_add, r, mat(f"gold_{r.name}", (0.95, 0.70, 0.25), 0.25, 1.0), True,
+            radius=p.get("podr", rad * 3), location=(0, 0, pz))
+        for k in range(8):
+            a = 2 * math.pi * k / 8
+            s = add(bpy.ops.mesh.primitive_cylinder_add, r, conc, vertices=8, radius=rad * 0.25, depth=pz * 0.4,
+                    location=(rad * 1.2 * math.cos(a), rad * 1.2 * math.sin(a), pz * 0.78))
+            s.rotation_euler = (0, 0.25 * math.cos(a), 0)
+        return
+    pr = p.get("podr", rad * 2.6)
+    add(bpy.ops.mesh.primitive_cylinder_add, r, conc, vertices=48, radius=pr, depth=h * 0.035, location=(0, 0, pz))
+    add(bpy.ops.mesh.primitive_cylinder_add, r, windows_mat(f"tvw_{r.name}", (0.8, 0.8, 0.8), (0.2, 0.3, 0.4)),
+        vertices=48, radius=pr * 0.85, depth=h * 0.02, location=(0, 0, pz + h * 0.027))
+    frustum(r, red, sh, h, rad * 0.45, 0.25, sides=12)
+
+
+def b_rocket(r, p):
+    """Ракета: корпус, обтекатель, у «Союза» — четыре боковых блока; style: soyuz / saturn / steel."""
+    h, rad, st = p["h"], p["r"], p.get("style", "saturn")
+    body = mat(f"rk_{r.name}", (0.75, 0.76, 0.78) if st == "steel" else (0.93, 0.93, 0.92), 0.3, 0.9 if st == "steel" else 0.0)
+    dark = mat(f"rkd_{r.name}", (0.05, 0.05, 0.06), 0.5)
+    nose = 0.16 * h if st != "steel" else 0.10 * h
+    add(bpy.ops.mesh.primitive_cylinder_add, r, body, vertices=40, radius=rad, depth=h - nose, location=(0, 0, (h - nose) / 2))
+    add(bpy.ops.mesh.primitive_cone_add, r, body, vertices=40, radius1=rad, radius2=rad * 0.15, depth=nose,
+        location=(0, 0, h - nose / 2))
+    if st == "saturn":
+        for z in (0.18, 0.47, 0.70):
+            add(bpy.ops.mesh.primitive_cylinder_add, r, dark, vertices=40, radius=rad * 1.01, depth=h * 0.03, location=(0, 0, h * z))
+    if st == "steel":
+        for z in (0.33, 0.40):
+            add(bpy.ops.mesh.primitive_cylinder_add, r, dark, vertices=40, radius=rad * 1.01, depth=h * 0.012, location=(0, 0, h * z))
+        for k in range(2):
+            f = add(bpy.ops.mesh.primitive_cube_add, r, body, size=1, location=(0, 0, h * 0.86), scale=(rad * 3.2, 0.4, h * 0.06))
+            f.rotation_euler = (0, 0, k * math.pi / 2)
+    for k in range(p.get("boosters", 0)):
+        a = 2 * math.pi * k / p["boosters"]
+        o = add(bpy.ops.mesh.primitive_cone_add, r, body, vertices=24, radius1=rad * 0.9, radius2=rad * 0.35, depth=h * 0.42,
+                location=(rad * 1.55 * math.cos(a), rad * 1.55 * math.sin(a), h * 0.21))
+        add(bpy.ops.mesh.primitive_cylinder_add, r, dark, vertices=24, radius=rad * 0.92, depth=h * 0.02,
+            location=(rad * 1.55 * math.cos(a), rad * 1.55 * math.sin(a), h * 0.02))
+
+
+def b_pyramid(r, p):
+    h, half = p["h"], p.get("base", h * 1.65) / 2
+    sand = mat(f"py_{r.name}", (0.78, 0.64, 0.42), 0.85)
+    frustum(r, sand, 0, h, half * math.sqrt(2), 0.4, sides=4, rot=math.pi / 4)
+
+
+def b_ship(r, p):
+    """Корабль, поставленный на корму: корпус, нос вверх, красная подводная часть, белые надстройки."""
+    h, bm, st = p["h"], p["beam"], p.get("style", "cruise")
+    hullc = (0.04, 0.04, 0.05) if st == "titanic" else (0.92, 0.93, 0.95)
+    hull, red = mat(f"sh_{r.name}", hullc, 0.4), mat(f"shr_{r.name}", (0.55, 0.08, 0.06), 0.5)
+    hb = h * 0.9
+    add(bpy.ops.mesh.primitive_cube_add, r, hull, size=1, location=(0, 0, hb / 2), scale=(bm, bm * 0.55, hb))
+    bow = add(bpy.ops.mesh.primitive_cone_add, r, hull, vertices=4, radius1=bm * 0.62, radius2=0.3, depth=h - hb,
+              location=(0, 0, hb + (h - hb) / 2))
+    bow.rotation_euler = (0, 0, math.pi / 4)
+    add(bpy.ops.mesh.primitive_cube_add, r, red, size=1, location=(bm * 0.40, 0, hb / 2), scale=(bm * 0.22, bm * 0.56, hb * 0.98))
+    sup = windows_mat(f"sw_{r.name}", (0.95, 0.95, 0.95), (0.15, 0.25, 0.38), bw=3, rh=3, mortar=0.6)
+    add(bpy.ops.mesh.primitive_cube_add, r, sup, size=1, location=(-bm * 0.62, 0, h * 0.45),
+        scale=(bm * (0.35 if st == "titanic" else 0.6), bm * 0.45, h * (0.45 if st == "titanic" else 0.7)))
+    if st == "titanic":
+        for k in range(4):
+            add(bpy.ops.mesh.primitive_cylinder_add, r, mat(f"fu{k}_{r.name}", (0.85, 0.55, 0.15), 0.5), vertices=16,
+                radius=bm * 0.16, depth=bm * 0.5, location=(-bm * 0.95, 0, h * (0.28 + 0.12 * k)), rotation=(0, math.radians(90), 0))
+
+
+def b_wheel(r, p):
+    """Колесо обозрения любого роста — «Лондонский глаз» (135 м) в масштабе."""
+    e = bpy.data.objects.new(f"wsc_{r.name}", None)
+    sc.collection.objects.link(e)
+    e.parent = r
+    k = p["h"] / 135
+    e.scale = (k, k, k)
+    b_eye(e, p)
+
+
+def b_chimney(r, p):
+    """Дымовая труба: бетон снизу, красно-белые пояса в верхней трети."""
+    h, rb, rt = p["h"], p["r"], p.get("rt", p["r"] * 0.4)
+    conc = mat(f"ch_{r.name}", (0.70, 0.69, 0.66), 0.7)
+    red, white = mat(f"chr_{r.name}", (0.65, 0.08, 0.06), 0.6), mat(f"chw_{r.name}", (0.92, 0.92, 0.90), 0.6)
+    z0 = h * 0.62
+    frustum(r, conc, 0, z0, rb, rb + (rt - rb) * 0.62, sides=40)
+    n = 7
+    for k in range(n):
+        za, zb = z0 + (h - z0) * k / n, z0 + (h - z0) * (k + 1) / n
+        ra, rbb = rb + (rt - rb) * za / h, rb + (rt - rb) * zb / h
+        frustum(r, red if k % 2 == 0 else white, za, zb, ra, rbb, sides=40)
+
+
+def b_flag(r, p):
+    """Флагшток с полотнищем: stripes — цвета горизонтальных полос сверху вниз."""
+    h, fw = p["h"], p["fw"]
+    fh = fw * 0.66
+    pole = mat(f"fp_{r.name}", (0.85, 0.85, 0.87), 0.3, 0.8)
+    frustum(r, pole, 0, h, max(1.2, h * 0.012), max(0.5, h * 0.005), sides=16)
+    cols = p.get("stripes", [(0.8, 0.1, 0.1)])
+    for k, c in enumerate(cols):
+        sh = fh / len(cols)
+        add(bpy.ops.mesh.primitive_cube_add, r, mat(f"fl{k}_{r.name}", c, 0.7), size=1,
+            location=(fw / 2 + 1, 0, h - 1 - sh * (k + 0.5)), scale=(fw, 0.3, sh))
+
+
+def b_snowman(r, p):
+    h = p["h"]
+    snow = mat(f"sn_{r.name}", (0.94, 0.96, 0.99), 0.6)
+    r1, r2, r3 = 0.19 * h, 0.13 * h, 0.09 * h
+    z1, z2 = r1, 2 * r1 + r2 * 0.75
+    z3 = z2 + r2 * 0.8 + r3 * 0.8
+    for z, rr in ((z1, r1), (z2, r2), (z3, r3)):
+        add(bpy.ops.mesh.primitive_uv_sphere_add, r, snow, True, segments=48, ring_count=24, radius=rr, location=(0, 0, z))
+    hat_h = h - (z3 + r3 * 0.85)
+    blk = mat(f"snb_{r.name}", (0.03, 0.03, 0.03), 0.5)
+    add(bpy.ops.mesh.primitive_cylinder_add, r, blk, vertices=32, radius=r3 * 0.7, depth=max(hat_h, 0.5),
+        location=(0, 0, z3 + r3 * 0.85 + hat_h / 2))
+    add(bpy.ops.mesh.primitive_cylinder_add, r, blk, vertices=32, radius=r3 * 1.0, depth=r3 * 0.08, location=(0, 0, z3 + r3 * 0.8))
+    add(bpy.ops.mesh.primitive_cone_add, r, mat(f"snc_{r.name}", (0.95, 0.45, 0.08), 0.5), vertices=16, radius1=r3 * 0.16,
+        radius2=0.01, depth=r3 * 0.9, location=(0, -r3 * 1.3, z3), rotation=(math.radians(90), 0, 0))
+    for sx in (-1, 1):
+        add(bpy.ops.mesh.primitive_uv_sphere_add, r, blk, True, radius=r3 * 0.1, location=(sx * r3 * 0.35, -r3 * 0.88, z3 + r3 * 0.3))
+    add(bpy.ops.mesh.primitive_torus_add, r, mat(f"sns_{r.name}", (0.75, 0.08, 0.08), 0.8), major_radius=r2 * 0.78,
+        minor_radius=r2 * 0.14, location=(0, 0, z2 + r2 * 0.68))
+
+
+def b_cliff(r, p):
+    """Скала с водопадом: каменный уступ cw шириной и струя воды ww шириной по фасаду."""
+    h, cw, ww = p["h"], p["cw"], p.get("ww", p["cw"] * 0.2)
+    rock = rock_mat(h * 5)
+    add(bpy.ops.mesh.primitive_cube_add, r, rock, size=1, location=(0, cw * 0.3, h / 2), scale=(cw, cw * 0.6, h))
+    water = mat(f"wf_{r.name}", (0.85, 0.92, 0.98), 0.2, emit=0.15)
+    add(bpy.ops.mesh.primitive_cube_add, r, water, size=1, location=(0, -0.6, h / 2), scale=(ww, 1.0, h))
+    add(bpy.ops.mesh.primitive_uv_sphere_add, r, mat(f"wm_{r.name}", (0.95, 0.97, 1.0), 0.3, emit=0.1), True,
+        radius=ww * 0.8, location=(0, -ww * 0.3, 0), scale=(1.2, 0.8, 0.45))
+
+
 BUILD = dict(statue=b_statue, man=b_man, house9=b_house9, pisa=b_pisa, eye=b_eye, sub=b_sub, eiffel=b_eiffel, lakhta=b_lakhta,
-             ostankino=b_ostankino, burj=b_burj, tree=b_tree, mountain=b_mountain, plane=b_plane)
+             ostankino=b_ostankino, burj=b_burj, tree=b_tree, mountain=b_mountain, plane=b_plane,
+             tower=b_tower, tvtower=b_tvtower, rocket=b_rocket, pyramid=b_pyramid, ship=b_ship, wheel=b_wheel,
+             chimney=b_chimney, flag=b_flag, snowman=b_snowman, cliff=b_cliff)
 
 # ---------------- сцена ----------------
 env = T["env"]
