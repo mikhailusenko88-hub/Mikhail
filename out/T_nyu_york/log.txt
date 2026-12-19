@@ -1,0 +1,20 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/T_nyu_york/f_0020.jpg'
+Time: 00:05.15 (Saving: 00:00.10)
+
+кадр 20
+Saved: 'out/T_nyu_york/f_0195.jpg'
+Time: 00:03.88 (Saving: 00:00.04)
+
+кадр 195
+Saved: 'out/T_nyu_york/f_0351.jpg'
+Time: 00:04.23 (Saving: 00:00.05)
+
+кадр 351
+Saved: 'out/T_nyu_york/f_0510.jpg'
+Time: 00:04.21 (Saving: 00:00.04)
+
+кадр 510
+готово 4
+
+Blender quit
