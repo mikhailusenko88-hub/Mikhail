@@ -1,0 +1,170 @@
+name: pochemu-razmer
+# Автомат «Размеры» для «Почему так?» (19.12.2026, Михаил: «Почему так делай что нужно… чтобы бот на автомате делал»).
+# Ночью рисует ролики «Сравнение размеров» на 3 дня вперёд из банка razmer_bank.py (ветка pochemu-format)
+# и кладёт их в ветку pochemu-format-out (A_<тема>.mp4 + запись в plan.json). Бот на сервере (fmt_override.py)
+# выкладывает их в 15:00 и 19:00 МСК; в 11:00 — обычные факты. Сколько тем осталось — bank_left.txt там же.
+on:
+  schedule:
+    - cron: "35 22 * * *"   # 01:35 МСК
+    - cron: "35 4 * * *"    # 07:35 МСК — повтор, если ночной запуск GitHub пропустил (лишнего не нарисует)
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Сколько роликов нарисовать за запуск (по умолчанию 4)"
+        default: "4"
+permissions:
+  contents: write
+concurrency:
+  group: pochemu-razmer
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      assign: ${{ steps.p.outputs.assign }}
+      n: ${{ steps.p.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: pochemu-format
+          sparse-checkout: |
+            razmer_auto.py
+            razmer_bank.py
+          sparse-checkout-cone-mode: false
+      - id: p
+        env:
+          RAZMER_MAX: ${{ github.event.inputs.max || '4' }}
+        run: |
+          git fetch -q --depth 1 --filter=blob:none origin pochemu-format-out
+          git show FETCH_HEAD:plan.json > plan.json || echo '[]' > plan.json
+          python3 razmer_auto.py plan plan.json > r.json
+          cat r.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r = json.load(open('r.json'))
+          print('matrix=' + json.dumps({'include': r['segments'] or [{'name': 'none', 'topic': 'none', 'range': '1-1'}]}))
+          print('assign=' + json.dumps(r['assign'], ensure_ascii=True))
+          print('n=' + str(len(r['assign'])))
+          PY
+  render:
+    needs: plan
+    if: needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      NAME: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: pochemu-format
+          sparse-checkout: |
+            razmer2_bl.py
+            razmer_bank.py
+          sparse-checkout-cone-mode: false
+      - name: Cache Blender
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-4.2.0-linux-x64-dir
+      - name: Render
+        run: |
+          set -o pipefail
+          mkdir -p "out/$NAME"
+          if [ ! -x blender/blender ]; then
+            for u in https://download.blender.org/release/Blender4.2/blender-4.2.0-linux-x64.tar.xz https://mirror.clarkson.edu/blender/release/Blender4.2/blender-4.2.0-linux-x64.tar.xz https://ftp.nluug.nl/pub/graphics/blender/release/Blender4.2/blender-4.2.0-linux-x64.tar.xz; do
+              wget -q --tries=3 --waitretry=5 -O blender.tar.xz "$u" && break
+            done
+            mkdir -p blender && tar xf blender.tar.xz -C blender --strip-components=1 && rm -f blender.tar.xz
+          fi
+          ./blender/blender --version >/dev/null 2>&1 || { sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libegl1 >/dev/null || true; }
+          ./blender/blender -b --factory-startup --python-exit-code 1 -P razmer2_bl.py -- name=$NAME topic=${{ matrix.topic }} range=${{ matrix.range }} res=1080x1920 samples=32 2>&1 | grep --line-buffered -v "^Fra:\| Sample \|Rendered \|Updating \|Loading render kernels\|Path Tracing\|Denoising\|Synchronizing\|Waiting for" | tail -40
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq --fix-missing ffmpeg >/dev/null || true; }
+          if command -v ffmpeg >/dev/null && ffmpeg -y -loglevel error -framerate 30 -pattern_type glob -i "out/$NAME/f_*.jpg" -vf "format=yuv420p" -c:v libx264 -preset slow -crf 14 "out/$NAME/seg.mp4"; then
+            rm -f out/$NAME/f_*.jpg
+          fi
+          ls out/$NAME | head
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.name }}
+          path: out/${{ matrix.name }}/
+          retention-days: 3
+  assemble:
+    needs: [plan, render]
+    if: always() && needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    env:
+      ASSIGN: ${{ needs.plan.outputs.assign }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: pochemu-format
+          sparse-checkout: |
+            post.py
+            sfx.py
+            ugaday.py
+            razmer_auto.py
+            razmer_bank.py
+            /fonts/
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          path: segs
+      - name: Build videos
+        run: |
+          sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq --fix-missing ffmpeg >/dev/null
+          pip install -q opencv-python-headless numpy pillow >/dev/null 2>&1
+          mkdir -p final
+          python3 - <<'PY'
+          import glob, json, os, subprocess
+          import razmer_auto as A
+          for a in json.loads(os.environ["ASSIGN"]):
+              key = a["key"]
+              dirs = sorted(glob.glob(f"segs/seg-{key}__*"))
+              n = int(A.B.layout(a["topic"])["t_end"] * 30)
+              need = len(range(1, n + 1, A.SEG))
+              if len(dirs) != need:
+                  print(key, f"кусков {len(dirs)} из {need} — пропускаю, нарисую в следующий раз")
+                  continue
+              ok = True
+              for d in dirs:
+                  if not os.path.exists(f"{d}/seg.mp4"):
+                      r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-pattern_type", "glob",
+                                          "-i", f"{d}/f_*.jpg", "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "slow",
+                                          "-crf", "14", f"{d}/seg.mp4"])
+                      ok = ok and r.returncode == 0
+              if not ok:
+                  print(key, "не склеились кадры — пропускаю")
+                  continue
+              b = f"build/{key}"                      # post.py ждёт <папка>/<кусок>/seg.mp4 по порядку
+              os.makedirs(b, exist_ok=True)
+              for d in dirs:
+                  os.symlink(os.path.abspath(d), f"{b}/{d.rsplit('__', 1)[1]}")
+              r = subprocess.run(["python3", "post.py", "razmer", b, f"final/{key}.mp4"])
+              print(key, "готово" if r.returncode == 0 else "ошибка сборки")
+          PY
+          ls -la final
+      - uses: actions/checkout@v4
+        with:
+          ref: pochemu-format-out
+          path: outb
+          fetch-depth: 1
+          sparse-checkout: |
+            plan.json
+            bank_left.txt
+          sparse-checkout-cone-mode: false
+      - name: Publish to plan
+        run: |
+          cp final/A_*.mp4 outb/ 2>/dev/null || { echo "нет готовых роликов"; exit 0; }
+          python3 razmer_auto.py apply outb/plan.json "$ASSIGN" outb
+          cd outb
+          git config user.name render-bot
+          git config user.email render-bot@users.noreply.github.com
+          git add --sparse plan.json bank_left.txt A_*.mp4
+          git commit -q -m "«Почему так» автомат «Размеры»: $(ls A_*.mp4 | tr '\n' ' ')"
+          for i in 1 2 3; do git push -q origin HEAD:pochemu-format-out && break; sleep 5; git pull -q --rebase origin pochemu-format-out; done
