@@ -1144,6 +1144,26 @@ elif N in ('79', '79b'):   # 18.12.2026 «у вещи»: синий морозн
     items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .80)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .88)), dx=.03, dy=.03, minh=.86, rot=3, ff=.5),
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.10, bottom=.96, h=.50, dx=.03, dy=.04, minh=.85, rot=-3)]
     order = ['OBJ', 'Филя', 'Рон']; rim = (255, 230, 190); rk = .55; SPX = (HX, HB - HH * 1.0)
+elif N in ('80', '80b'):   # 19.12.2026 «двое»: солнечная комната под сиренево-синим «грозовым» небом, Рон крупно слева (лапы вверх, рот открыт), к груди сам прилип синий шарик; Барсик справа смеётся; вокруг шарика и головы Рона — нарисованные молнии-искорки («щёлк»). 80b — запасная: Барсик крупно слева, шарик прилип к нему, Рон справа
+    # шёрстку дыбом движок не рисует — только искорки поверх. На языках: python3 yazyki.py 80 80
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 80', os.environ.get('V6_LINES', 'ШЁРСТКА ДЫБОМ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False; ALT = N == '80b'
+    cv = yarko.bright_scene(el, next(k for k in ('room_day', 'room_evening') if has(k)), zoom=(0.50, 0.36, 1.26), sky=False, sun=None, blur=3.0)
+    L = A.layer(); d = ImageDraw.Draw(L)   # сверху — сине-сиреневый «электрический» свет: жёлтые искры на нём горят
+    for y in range(0, int(BH * .95), 3): t = y / (BH * .95); d.rectangle([0, y, BW, y + 3], fill=grad([(40, 40, 190), (90, 60, 220), (160, 90, 225)], t) + (int(float(os.environ.get('V6_FA', 225)) * (1 - t) ** .7),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    glow(cv, .55, .45, .40, col=(255, 226, 150), a=int(os.environ.get('V6_GA', 90)), soft=50)
+    obj = A.layer()
+    BALL = next(os.path.join(el, f) for f in ('v_airball_GLAVNOE.png', 'v_airball.png') if os.path.exists(os.path.join(el, f)))
+    if not ALT:
+        items = [dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .41)), bottom=float(os.environ.get('V6_RB', 1.12)), h=float(os.environ.get('V6_RH', 1.06)), dx=.04, dy=.03, minh=.94, rot=-3, ff=.5),
+                 dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_BX', .80)), bottom=float(os.environ.get('V6_BB', 1.02)), h=float(os.environ.get('V6_BH', .80)), dx=.04, dy=.04, minh=.86, rot=3, ff=.55)]
+        order = ['OBJ', 'Барсик', 'Рон']
+    else:
+        items = [dict(name='Барсик', im=barsik(flip=True), cx=float(os.environ.get('V6_BX', .32)), bottom=float(os.environ.get('V6_BB', 1.10)), h=float(os.environ.get('V6_BH', .92)), dx=.04, dy=.03, minh=.88, rot=-2, ff=.55),
+                 dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .80)), bottom=float(os.environ.get('V6_RB', 1.00)), h=float(os.environ.get('V6_RH', .78)), dx=.04, dy=.04, minh=.86, rot=4, ff=.5)]
+        order = ['OBJ', 'Рон', 'Барсик']
+    rim = (255, 226, 180); rk = .55; SPX = (.62, .20) if not ALT else (.56, .22)
 elif N in ('74n', '87'):   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
     # на языках: python3 yazyki.py 64 64c
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 74', os.environ.get('V6_LINES', 'ГДЕ НОВЫЙ ГОД РАНЬШЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
@@ -1383,6 +1403,40 @@ if N in ('76', '76b'):   # капельки тают со снеговика
         x, y, rr = BW * (HX + u), BH * (HB - HH * (1 - v)), BH * q
         d.polygon([(x, y - rr * 2.0), (x - rr * .9, y - rr * .25), (x + rr * .9, y - rr * .25)], fill=(60, 170, 255, 250)); d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(60, 170, 255, 250), outline=(255, 255, 255, 255), width=int(3 * S)); d.ellipse([x - rr * .5, y - rr * .5, x - rr * .05, y - rr * .05], fill=(255, 255, 255, 240))
     cv.alpha_composite(L)
+if N in ('80', '80b'):   # синий шарик сам прилип к шёрстке (без лап) и электрические искорки «щёлк» — свои рисунки поверх героев
+    WHO = 'Рон' if not ALT else 'Барсик'; r = R[WHO]; im_ = r['im']; bb = im_.getbbox(); sc = r['h'] * BH / (bb[3] - bb[1])
+    X = lambda fx: BW * r['cx'] + (fx - .5) * (bb[2] - bb[0]) * sc; Y = lambda fy: BH * r['bottom'] - (1 - fy) * (bb[3] - bb[1]) * sc
+    bf = [float(q) for q in os.environ.get('V6_BALL', '.50,.56,.34,8' if not ALT else '.99,.50,.30,-10').split(',')]   # центр шарика (доли фигуры), высота (доля фигуры), наклон
+    ball = yarko.pop(Image.open(BALL).convert('RGBA'), bri=1.06, sat=1.30, con=1.08); ball = ball.crop(ball.getbbox())
+    hh = int(bf[2] * r['h'] * BH); ball = ball.resize((int(ball.width * hh / ball.height), hh), Image.LANCZOS).rotate(bf[3], expand=True, resample=Image.BICUBIC)
+    BX, BY = X(bf[0]), Y(bf[1]); RB = hh * .45   # центр и «радиус» шарика в пикселях кадра
+    sh = A.layer(); ImageDraw.Draw(sh).ellipse([BX - RB * .95, BY - RB * .80, BX + RB * 1.05, BY + RB * 1.10], fill=(20, 20, 70, 110)); cv.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14 * S)))   # тень шарика на шёрстке
+    G = A.layer(); ImageDraw.Draw(G).ellipse([BX - RB * 1.25, BY - RB * 1.30, BX + RB * 1.25, BY + RB * 1.20], fill=(120, 190, 255, 120)); cv.alpha_composite(G.filter(ImageFilter.GaussianBlur(26 * S)))   # голубое сияние
+    cv.alpha_composite(ball, (int(BX - ball.width / 2), int(BY - ball.height / 2)))
+    rq = random.Random(80)
+    def tresk(pts_from, pts_to, w=6, col=(200, 236, 255)):   # трещащая дуга-разряд: ломаная с дрожанием, белая сердцевина в голубом ореоле
+        (x0, y0), (x1, y1) = pts_from, pts_to; n = 7; P = [(x0, y0)]
+        for k in range(1, n): u = k / n; nx, ny = -(y1 - y0), (x1 - x0); ln = math.hypot(nx, ny) + 1e-6; j = rq.uniform(-1, 1) * ln * .16; P.append((x0 + (x1 - x0) * u + nx / ln * j, y0 + (y1 - y0) * u + ny / ln * j))
+        P.append((x1, y1)); L = A.layer(); d = ImageDraw.Draw(L); d.line(P, fill=col + (230,), width=int(w * 3.2 * S), joint='curve'); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(5 * S)))
+        L = A.layer(); d = ImageDraw.Draw(L); d.line(P, fill=(255, 255, 255, 255), width=int(w * S), joint='curve'); cv.alpha_composite(L)
+    def molniya(cx, cy, s, ang, col=(255, 222, 40)):   # мультяшная молния ⚡: тёмный край, жёлтая заливка, светлый блик, тёплое свечение
+        base = [(.12, -1.0), (.62, -1.0), (.22, -.18), (.60, -.18), (-.30, 1.0), (-.02, .10), (-.40, .10)]
+        a = math.radians(ang); rot_ = lambda p, k=1.0: (cx + (p[0] * math.cos(a) - p[1] * math.sin(a)) * s * k, cy + (p[0] * math.sin(a) + p[1] * math.cos(a)) * s * k)
+        P = [rot_(p) for p in base]; L = A.layer(); d = ImageDraw.Draw(L); d.polygon(P, fill=(255, 200, 60, 200)); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(s * .30)))
+        L = A.layer(); d = ImageDraw.Draw(L); d.line(P + [P[0]], fill=(150, 60, 0, 255), width=int(s * .16), joint='curve'); d.polygon(P, fill=col + (255,))
+        d.polygon([rot_(p, .55) for p in [(.24, -1.4), (.62, -1.4), (.30, -.50)]], fill=(255, 252, 214, 255)); cv.alpha_composite(L)
+    def zvezda(x, y, s, col=(255, 250, 220)):
+        L = A.layer(); d = ImageDraw.Draw(L); d.polygon([(x, y - s * 2), (x + s * .35, y - s * .35), (x + s * 2, y), (x + s * .35, y + s * .35), (x, y + s * 2), (x - s * .35, y + s * .35), (x - s * 2, y), (x - s * .35, y - s * .35)], fill=col + (255,))
+        cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(s * .5))); cv.alpha_composite(L)
+    sg = 1 if not ALT else -1   # в какую сторону от главного — второй герой
+    for a_ in ((205 if not ALT else 335), (150 if not ALT else 30), (-20 if not ALT else 200), (25 if not ALT else 155)):   # дуги от края шарика в шёрстку — «трещит»
+        t = math.radians(a_); x0, y0 = BX + math.cos(t) * RB * .96, BY + math.sin(t) * RB * 1.02; x1, y1 = BX + math.cos(t) * RB * 1.75, BY + math.sin(t) * RB * 1.60
+        tresk((x0, y0), (x1, y1), w=7)
+    MZ = [float(q) for q in os.environ.get('V6_MZ', '').split(',') if q] or ([.625, .30, .095, 18, .67, .11, .070, -12, .205, .43, .065, -16] if not ALT else [.40, .30, .085, -18, .60, .12, .070, 12, .62, .42, .060, -24])
+    for k in range(0, len(MZ), 4):   # молнии: x, y (доли кадра), размер (доля высоты кадра), наклон
+        molniya(BW * MZ[k], BH * MZ[k + 1], BH * MZ[k + 2], MZ[k + 3])
+    for (u, v, q) in (((.705, .30, 6), (.62, .50, 5), (.20, .62, 6), (.60, .05, 5), (.64, .66, 4)) if not ALT else ((.66, .30, 6), (.56, .50, 5), (.47, .12, 5), (.70, .06, 5), (.62, .62, 4))):   # звёздочки — мимо лиц
+        zvezda(BW * u, BH * v, S * q)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
