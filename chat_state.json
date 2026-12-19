@@ -35,7 +35,8 @@
   "en_raise",
   "en_p_sleepover",
   "en_screenshot_mom",
-  "en_p_finals"
+  "en_p_finals",
+  "en_kid_calculator"
  ],
  "history": [
   {
@@ -289,6 +290,13 @@
    "key": "en_p_finals",
    "link": "https://youtube.com/shorts/Z81l8eZpebw",
    "at": "2026-12-19 04:26"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 2,
+   "key": "en_kid_calculator",
+   "link": "https://youtube.com/shorts/o_KtDHkmv7Q",
+   "at": "2026-12-19 13:51"
   }
  ]
 }
