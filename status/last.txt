@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-18 слот 3: переписка №48 uz_oyi_shamollash https://youtube.com/shorts/KVLWF-oXXck, за 52 с
+ВЫЛОЖЕНО 2026-12-19 слот 4: переписка №49 uz_dada_kabob https://youtube.com/shorts/UNyAJamrH-M, за 47 с
 
 {
- "title": "«Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Oyi, ozgina shamollabman 😅\n— Voy! Asal bilan issiq choy ich\n— Hozir yetib boraman!\n— Oyi, siz Samarqanddasiz, men Toshkentdaman 😅\n— Poyezddaman 🙂\n\nПереписка (перевод):\n— Мам, я немного простыл 😅\n— Ой! Пей горячий чай с мёдом\n— Сейчас приеду!\n— Мам, вы в Самарканде, я в Ташкенте 😅\n— Я уже в поезде 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Shanba kuni qozon kabob qilamiz\n— Zoʻr! Kimlar keladi?\n— Amakilaring, togʻalaring, qoʻshnilar\n— Qancha goʻsht oldingiz?\n— 5 kilo\n— Dada, bu hammaga yetmaydi-ku 👀\n— Yetadi. Sen kartoshka arching 🙂\n— 5 kilo kartoshkami?\n— 15 😅\n\nПереписка (перевод):\n— В субботу делаем казан-кабоб\n— Класс! Кто придёт?\n— Твои дяди, родня мамы, соседи\n— Сколько мяса взял?\n— 5 кило\n— Пап, это же на всех не хватит 👀\n— Хватит. Ты картошку почисти 🙂\n— 5 кило картошки?\n— 15 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:51 режим publish, событие workflow_dispatch
-19:35:52 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:18 комментарии: роликов просмотрено: 15, комментариев: 74
-19:36:18 комментариев новых: 10, просьб: 0
-19:36:21   переписка uz_oyi_shamollash: 5 сообщений, ролик 14.6 с
-19:36:40 переписка uz_oyi_shamollash отрендерена за 22 с
-19:36:40 переписка №48: uz_oyi_shamollash (chat/uz_oyi_shamollash.mp4, 1.0 МБ)
-19:36:42 YouTube: https://youtube.com/shorts/KVLWF-oXXck
-19:36:43 в плейлисте
-19:36:43 статус: public uploaded
+09:35:30 режим publish, событие workflow_dispatch
+09:35:30 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:55 комментарии: роликов просмотрено: 15, комментариев: 62
+09:35:55 комментариев новых: 5, просьб: 0
+09:35:57   переписка uz_dada_kabob: 9 сообщений, ролик 21.5 с
+09:36:14 переписка uz_dada_kabob отрендерена за 19 с
+09:36:14 переписка №49: uz_dada_kabob (chat/uz_dada_kabob.mp4, 2.2 МБ)
+09:36:16 YouTube: https://youtube.com/shorts/UNyAJamrH-M
+09:36:17 в плейлисте
+09:36:17 статус: public uploaded

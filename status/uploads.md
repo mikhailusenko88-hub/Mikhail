@@ -139,3 +139,4 @@
 | 2026-12-18 | 1 | chat №46 | uz_kelin_nevara | https://youtube.com/shorts/0PbWgV0npew | public |
 | 2026-12-18 | 2 | chat №47 | uz_uka_komp | https://youtube.com/shorts/Kyw6BFGPXOk | public |
 | 2026-12-18 | 3 | chat №48 | uz_oyi_shamollash | https://youtube.com/shorts/KVLWF-oXXck | public |
+| 2026-12-19 | 4 | chat №49 | uz_dada_kabob | https://youtube.com/shorts/UNyAJamrH-M | public |

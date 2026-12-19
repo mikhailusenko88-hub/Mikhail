@@ -2413,6 +2413,16 @@
    "link": "https://youtube.com/shorts/KVLWF-oXXck",
    "title": "«Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-19",
+   "slot": 4,
+   "league": "chat",
+   "no": 49,
+   "final": false,
+   "link": "https://youtube.com/shorts/UNyAJamrH-M",
+   "title": "«Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2803,7 +2813,12 @@
   "UgzQ_246Y5mRIAnLGVt4AaABAg",
   "UgyHZ5fPYd9OKwmwc0h4AaABAg",
   "Ugy-ijAF99p3pj3aj2N4AaABAg",
-  "UgzurefQH01MGtDVn5V4AaABAg"
+  "UgzurefQH01MGtDVn5V4AaABAg",
+  "UgxApjeIqzPbWgrPPoR4AaABAg",
+  "UgweRhst5oXmW7cgisp4AaABAg",
+  "UgwGFgxXJnRYf26yNBt4AaABAg",
+  "UgysQ7olj88RvnzgzOF4AaABAg",
+  "UgzlriMYoXJnxwrrbJV4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3533,7 +3548,8 @@
   "uz_kelin_tort",
   "uz_kelin_nevara",
   "uz_uka_komp",
-  "uz_oyi_shamollash"
+  "uz_oyi_shamollash",
+  "uz_dada_kabob"
  ],
  "long_done": [
   "toy_1"
