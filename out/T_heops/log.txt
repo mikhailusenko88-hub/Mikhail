@@ -1,12 +1,20 @@
 Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
-Traceback (most recent call last):
-  File "/home/runner/work/Mikhail/Mikhail/razmer2_bl.py", line 618, in <module>
-    BUILD[ob["kind"]](e, p)
-  File "/home/runner/work/Mikhail/Mikhail/razmer2_bl.py", line 492, in b_pyramid
-    h, half = p["h"], p.get("base", h * 1.65) / 2
-                                    ^
-UnboundLocalError: cannot access local variable 'h' where it is not associated with a value
+Saved: 'out/T_heops/f_0020.jpg'
+Time: 00:07.67 (Saving: 00:00.14)
 
-Error: script failed, file: 'razmer2_bl.py', exiting.
+кадр 20
+Saved: 'out/T_heops/f_0300.jpg'
+Time: 00:08.41 (Saving: 00:00.04)
+
+кадр 300
+Saved: 'out/T_heops/f_0420.jpg'
+Time: 00:07.21 (Saving: 00:00.04)
+
+кадр 420
+Saved: 'out/T_heops/f_0510.jpg'
+Time: 00:07.23 (Saving: 00:00.05)
+
+кадр 510
+готово 4
 
 Blender quit
