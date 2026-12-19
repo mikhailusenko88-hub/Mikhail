@@ -10,6 +10,7 @@
 """
 import datetime as dt
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -18,7 +19,7 @@ import razmer_bank as B
 MSK = dt.timezone(dt.timedelta(hours=3))
 SLOTS = ["15:00", "19:00"]          # 11:00 — обычные факты бота (для сравнения)
 DAYS = 3                            # рисуем на 3 дня вперёд
-MAX_PER_RUN = 4                     # не больше 4 роликов за ночь (≈20 машин)
+MAX_PER_RUN = int(os.environ.get("RAZMER_MAX") or 4)   # не больше 4 роликов за запуск (≈20 машин)
 LEAD = dt.timedelta(hours=3)        # слот ближе 3 ч не берём — не успеет нарисоваться
 SEG = 120                           # кадров на машину
 

@@ -489,7 +489,8 @@ def b_rocket(r, p):
 
 
 def b_pyramid(r, p):
-    h, half = p["h"], p.get("base", h * 1.65) / 2
+    h = p["h"]
+    half = p.get("base", h * 1.65) / 2
     sand = mat(f"py_{r.name}", (0.78, 0.64, 0.42), 0.85)
     frustum(r, sand, 0, h, half * math.sqrt(2), 0.4, sides=4, rot=math.pi / 4)
 
@@ -580,7 +581,7 @@ def b_cliff(r, p):
     water = mat(f"wf_{r.name}", (0.85, 0.92, 0.98), 0.2, emit=0.15)
     add(bpy.ops.mesh.primitive_cube_add, r, water, size=1, location=(0, -0.6, h / 2), scale=(ww, 1.0, h))
     add(bpy.ops.mesh.primitive_uv_sphere_add, r, mat(f"wm_{r.name}", (0.95, 0.97, 1.0), 0.3, emit=0.1), True,
-        radius=ww * 0.8, location=(0, -ww * 0.3, 0), scale=(1.2, 0.8, 0.45))
+        radius=min(ww * 0.5, h * 0.5), location=(0, -ww * 0.3, 0), scale=(1.2, 0.8, 0.45))
 
 
 BUILD = dict(statue=b_statue, man=b_man, house9=b_house9, pisa=b_pisa, eye=b_eye, sub=b_sub, eiffel=b_eiffel, lakhta=b_lakhta,

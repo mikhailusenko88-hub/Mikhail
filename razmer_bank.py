@@ -202,10 +202,11 @@ BANK = {
         objs=[MAN, HOUSE, RODINA, O("pyramid", 139, "Пирамида Хеопса", "139 м", base=230), EIFFEL]),
 }
 
-ORDER = ["snegovik", "gory_sng", "top3_zdaniy", "rakety", "mauna_kea", "korabli", "moskva", "vodopad", "kilimandzharo",
+ORDER = ["snegovik", "gory_sng", "top3_zdaniy", "rakety", "mauna_kea", "korabli", "moskva", "kilimandzharo",
          "kolesa", "centr_aziya", "heops", "vulkany", "truba_ekibastuz", "telebashni", "olimp_mars", "nyu_york",
          "pamyatniki_rf", "tyan_shan", "flagshtok", "eyfeleva"]
-assert sorted(ORDER) == sorted(BANK), set(ORDER) ^ set(BANK)
+assert set(ORDER) <= set(BANK) and len(set(ORDER)) == len(ORDER)
+# «vodopad» — пока не в очереди: скала выглядит как дом (пробные кадры 19.12), доделать построитель cliff
 
 
 def width(o):

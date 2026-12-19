@@ -1,22 +1,3 @@
-# 2026-12-19 11:00 МСК — автомат «Размеры»: пробные кадры всех 21 тем банка (начало, середина, конец), малое разрешение
-T_snegovik py=razmer2_bl.py topic=A_snegovik frames=20,195,276,420 res=540x960 samples=12
-T_gory_sng py=razmer2_bl.py topic=A_gory_sng frames=20,195,351,510 res=540x960 samples=12
-T_top3_zdaniy py=razmer2_bl.py topic=A_top3_zdaniy frames=20,195,351,510 res=540x960 samples=12
-T_rakety py=razmer2_bl.py topic=A_rakety frames=20,195,351,510 res=540x960 samples=12
-T_mauna_kea py=razmer2_bl.py topic=A_mauna_kea frames=20,195,276,420 res=540x960 samples=12
-T_korabli py=razmer2_bl.py topic=A_korabli frames=20,195,351,510 res=540x960 samples=12
-T_moskva py=razmer2_bl.py topic=A_moskva frames=20,195,351,510 res=540x960 samples=12
-T_vodopad py=razmer2_bl.py topic=A_vodopad frames=20,195,351,510 res=540x960 samples=12
-T_kilimandzharo py=razmer2_bl.py topic=A_kilimandzharo frames=20,195,276,420 res=540x960 samples=12
-T_kolesa py=razmer2_bl.py topic=A_kolesa frames=20,195,351,510 res=540x960 samples=12
-T_centr_aziya py=razmer2_bl.py topic=A_centr_aziya frames=20,195,351,510 res=540x960 samples=12
-T_heops py=razmer2_bl.py topic=A_heops frames=20,195,351,510 res=540x960 samples=12
-T_vulkany py=razmer2_bl.py topic=A_vulkany frames=20,195,351,510 res=540x960 samples=12
-T_truba_ekibastuz py=razmer2_bl.py topic=A_truba_ekibastuz frames=20,195,351,510 res=540x960 samples=12
-T_telebashni py=razmer2_bl.py topic=A_telebashni frames=20,195,351,510 res=540x960 samples=12
-T_olimp_mars py=razmer2_bl.py topic=A_olimp_mars frames=20,195,276,420 res=540x960 samples=12
-T_nyu_york py=razmer2_bl.py topic=A_nyu_york frames=20,195,351,510 res=540x960 samples=12
-T_pamyatniki_rf py=razmer2_bl.py topic=A_pamyatniki_rf frames=20,195,351,510 res=540x960 samples=12
-T_tyan_shan py=razmer2_bl.py topic=A_tyan_shan frames=20,195,351,510 res=540x960 samples=12
-T_flagshtok py=razmer2_bl.py topic=A_flagshtok frames=20,195,351,510 res=540x960 samples=12
-T_eyfeleva py=razmer2_bl.py topic=A_eyfeleva frames=20,195,351,510 res=540x960 samples=12
+# 2026-12-19 13:45 МСК — пирамида: проверка после исправления
+T_heops py=razmer2_bl.py topic=A_heops frames=20,300,420,510 res=540x960 samples=12
+T_eyfeleva py=razmer2_bl.py topic=A_eyfeleva frames=300,510 res=540x960 samples=12
