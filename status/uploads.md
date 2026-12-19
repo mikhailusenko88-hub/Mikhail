@@ -11,3 +11,4 @@
 | 2026-12-18 | 3 | №11 | kg_group_beshbarmak | https://youtube.com/shorts/3UW9y8t1kGw | public |
 | 2026-12-19 | 1 | №12 | kg_eje_koynok | https://youtube.com/shorts/1VABAc0H1o0 | public |
 | 2026-12-19 | 2 | №13 | kg_ata_wifi | https://youtube.com/shorts/FtBAMHY43pI | public |
+| 2026-12-19 | 3 | №14 | kg_chata_tiktok | https://youtube.com/shorts/_5KDd3Z8OHA | public |
