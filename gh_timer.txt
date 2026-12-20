@@ -55,3 +55,13 @@
 14:20 tj-chat.yml {"kind":"schedule"}
 14:45 tj-chat.yml {"kind":"schedule"}
 15:10 tj-chat.yml {"kind":"schedule"}
+# Bizim Aile Grubu (tr-chat, Турция = UTC+3, с 20.12.2026): 13:00, 18:00, 21:00 Турции — за 40 мин и два повтора
+09:20 tr-chat.yml {"kind":"schedule"}
+09:45 tr-chat.yml {"kind":"schedule"}
+10:10 tr-chat.yml {"kind":"schedule"}
+14:20 tr-chat.yml {"kind":"schedule"}
+14:45 tr-chat.yml {"kind":"schedule"}
+15:10 tr-chat.yml {"kind":"schedule"}
+17:20 tr-chat.yml {"kind":"schedule"}
+17:45 tr-chat.yml {"kind":"schedule"}
+18:10 tr-chat.yml {"kind":"schedule"}
