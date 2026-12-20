@@ -1,1 +1,17 @@
-{"chat_done": [], "history": []}
+{
+ "chat_done": [
+  "tr_anne_yemek"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "slot": 1,
+   "key": "tr_anne_yemek",
+   "no": 1,
+   "link": "https://youtube.com/shorts/AljfTNznbuk",
+   "title": "Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts",
+   "pl": false,
+   "at": "2026-12-20 15:36 МСК"
+  }
+ ]
+}
