@@ -1,6 +1,7 @@
 {
  "chat_done": [
-  "tj_ocha_hurok"
+  "tj_ocha_hurok",
+  "tj_dada_daler"
  ],
  "history": [
   {
@@ -12,6 +13,16 @@
    "title": "Очаҷон: «Хӯрок хӯрдӣ?» 😂 Чат бо модар · Переписка с мамой #shorts",
    "pl": false,
    "at": "2026-12-20 14:37 МСК"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 3,
+   "key": "tj_dada_daler",
+   "no": 2,
+   "link": "https://youtube.com/shorts/ioonoXD-PIE",
+   "title": "Дадаҷон: «Пулро ба Далер фиристодам» 😅 Чат бо падар · Переписка с папой #shorts",
+   "pl": true,
+   "at": "2026-12-20 17:20 МСК"
   }
  ]
 }
