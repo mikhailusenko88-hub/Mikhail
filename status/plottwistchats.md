@@ -1,26 +1,27 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-19 21:25 UTC
+Проверено: 2026-12-20 05:11 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-19 21:21 · 1 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
-- 2026-12-19 10:51 · 1147 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
-- 2026-12-19 01:26 · 11 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
-- 2026-12-18 21:21 · 786 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
-- 2026-12-18 10:51 · 1010 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
+- 2026-12-20 01:26 · 575 просм. · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
+- 2026-12-19 21:21 · 797 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
+- 2026-12-19 10:51 · 1162 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
+- 2026-12-19 01:26 · 13 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
+- 2026-12-18 21:21 · 803 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
+- 2026-12-18 10:51 · 1028 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
 - 2026-12-18 01:26 · 653 просм. · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
-- 2026-12-17 21:21 · 375 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
+- 2026-12-17 21:21 · 428 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
 - 2026-12-17 10:51 · 1182 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
 - 2026-12-17 01:26 · 273 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
 - 2026-12-16 21:22 · 631 просм. · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
 - 2026-12-16 10:51 · 1040 просм. · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
-- 2026-12-16 01:28 · 2307 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
+- 2026-12-16 01:28 · 2309 просм. · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
 - 2026-12-15 21:23 · 386 просм. · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
-- 2026-12-15 10:51 · 972 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
-- 2026-12-15 01:26 · 675 просм. · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
+- 2026-12-15 10:51 · 974 просм. · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
 - ? · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
 - ? · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
 - ? · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
@@ -50,4 +51,3 @@
 - ? · Mom thought LOL means "lots of love"… for a week 💀 #shorts · aoF-iD8bywQ
 - ? · He used our joint card… then she checked the balance 😳 #shorts · clu9jHqZx94
 - ? · Dad left a 1-star review on my restaurant 😂 #shorts · Bp8ysXpY37U
-- ? · Too sick for Sunday dinner… Mom checked my story 💀 #shorts · KFwvWpfTgvw
