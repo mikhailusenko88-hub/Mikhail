@@ -1,0 +1,62 @@
+{
+ "75": {
+  "id": "ZR-J8SbLfck",
+  "jobs": [
+   {
+    "lang": "Japanese",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/1d8352f3e520752f1a588dae249e386653ae3116/75/dub_ja.mp3",
+    "aname": "Barsik-75-ja.mp3"
+   }
+  ]
+ },
+ "76": {
+  "id": "JznrPwMVEO0",
+  "jobs": [
+   {
+    "lang": "French",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/7883eba7eabb78fee6244aab38bca226d89da488/76b/dub_fr.mp3",
+    "aname": "Barsik-76-fr.mp3"
+   },
+   {
+    "lang": "Japanese",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/c2781f7602daadffb94bfc91731e18b270a51af5/76b/dub_ja.mp3",
+    "aname": "Barsik-76-ja.mp3"
+   },
+   {
+    "lang": "Turkish",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/202349b65475d0bda04b2626e2d412142d16c429/76b/dub_tr.mp3",
+    "aname": "Barsik-76-tr.mp3"
+   }
+  ]
+ },
+ "77": {
+  "id": "3lOcJZ3BhFg",
+  "jobs": [
+   {
+    "lang": "English",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/db4dd24a5d1f1591716b5b8a8e8bcf61917b3c2b/77b/dub_en.mp3",
+    "aname": "Barsik-77-en.mp3"
+   },
+   {
+    "lang": "Spanish",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/f3139703a026fc337a40d303c87d8294e9bd0cb5/77b/dub_es.mp3",
+    "aname": "Barsik-77-es.mp3"
+   },
+   {
+    "lang": "Portuguese",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/bbbd87f93d2e13976280b57e4ce87865f152b2b5/77b/dub_pt.mp3",
+    "aname": "Barsik-77-pt.mp3"
+   },
+   {
+    "lang": "Arabic",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/8aa5343d0d84e1bb34388eb980493467d3409fa7/77b/dub_ar.mp3",
+    "aname": "Barsik-77-ar.mp3"
+   },
+   {
+    "lang": "French",
+    "audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/e22b8d0aaa9a1fb759120721425d42aae883c38a/77b/dub_fr.mp3",
+    "aname": "Barsik-77-fr.mp3"
+   }
+  ]
+ }
+}
