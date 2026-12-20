@@ -1,0 +1,177 @@
+{
+ "spec": "search:чат тоҷикӣ shorts @TJ",
+ "url": "https://www.youtube.com/results?search_query=%D1%87%D0%B0%D1%82%20%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D3%A3%20shorts&gl=TJ",
+ "status": 200,
+ "checked": "2026-12-20 11:08 UTC",
+ "header": "",
+ "items": [
+  {
+   "id": "IMOvI_kXEiw",
+   "kind": "short",
+   "title": "Гитарист в чат-рулетке сыграл чаки-чаки.На Таджикском языке! #дядяалик#guitar#реакциядевушек#shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "МАЭСТРО",
+   "handle": "@AAA-ALI-AAA",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#guitar",
+    "#shorts",
+    "#дядяалик",
+    "#реакциядевушек"
+   ]
+  },
+  {
+   "id": "vSmXOu3_gOE",
+   "kind": "short",
+   "title": "Husan — Naravad (Tojik Tilida) #shorts #гитара #youtube #subscribe",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "МАЭСТРО",
+   "handle": "@AAA-ALI-AAA",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#subscribe",
+    "#youtube",
+    "#гитара"
+   ]
+  },
+  {
+   "id": "Jo1LWITON9A",
+   "kind": "short",
+   "title": "Почему ChatGPT не говорит «Я не знаю»? 🤖 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Talgat Rashit",
+   "handle": "@Talgat.RashIT",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "Ra6jcravCT4",
+   "kind": "short",
+   "title": "Притворился малышом — и сыграл как монстр 🎸🔥 | Таджик из Узбекистана",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Niyazov live",
+   "handle": "@niyazovlive",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "fgIfK9H3SiY",
+   "kind": "short",
+   "title": "4 коди фоиданок барои ChatGPT: аксатонро дигар кунед #shorts",
+   "views": 149,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Устоди ИИ",
+   "handle": "@ustodi_ii",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-10T08:10:54+00:00",
+   "channel_subs": null,
+   "age_h": 242.9555912675,
+   "per_day": 14,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "xRh68o_ut58",
+   "kind": "short",
+   "title": "Гулру-кати-очаш | Шухихои Шохмансур | Таджик Блогер #comedy #shorts #youtubeshorts",
+   "views": 33328,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Саидов Шохмансур",
+   "handle": "@Saidovshohmansur",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-06-24T14:46:55+00:00",
+   "channel_subs": null,
+   "age_h": 4292.355313489722,
+   "per_day": 186,
+   "tags": [
+    "#comedy",
+    "#shorts",
+    "#youtubeshorts"
+   ]
+  },
+  {
+   "id": "Rzy_XWRtFFE",
+   "kind": "short",
+   "title": "СЛУЧАЙНО ТАҒА АЙ ҚШЛОҚ НЕСТ? 🤣 🔥 #shorts #тоҷикистон",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "MuhammadiYunusi",
+   "handle": "@MuhammadiYunusi",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#тоҷикистон"
+   ]
+  },
+  {
+   "id": "_i4S8mWB4uY",
+   "kind": "short",
+   "title": "Farahnoz 2026 #точикистон #tajiksong #tajikistan #tojik #shorts #trend #tajikvideo #душанбе",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Almozka ",
+   "handle": "@almozka",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#tajikistan",
+    "#tajiksong",
+    "#tajikvideo",
+    "#tojik",
+    "#trend",
+    "#душанбе",
+    "#точикистон"
+   ]
+  }
+ ]
+}
