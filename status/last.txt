@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-20 слот 1: переписка №1 tr_anne_yemek https://youtube.com/shorts/AljfTNznbuk, за 25 с
+ВЫЛОЖЕНО 2026-12-20 слот 2: переписка №2 tr_baba_kombi https://youtube.com/shorts/Xl0C0duIB7s, за 24 с
 
 {
- "title": "Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts",
- "description": "Annem ile mesajlaşma 🙂\n\n— Emre, yemek yedin mi?\n— Yedim anne 🙂\n— Ne yedin?\n— Tost 😅\n— Tost yemek değil. Akşam bize gel.\n— Anne, akşam işim var\n— Patronunla konuştum, erken çıkıyorsun 🙂\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts",
+ "description": "Babam ile mesajlaşma 🙂\n\n— Kombiyi kim 25'e açtı?!\n— Ben baba, üşüyoruz 😅\n— Üşüyen kazak giysin\n— Baba dışarısı eksi 3\n— Tamam. Bu ayın faturasını da sen ödüyorsun 😠\n— Kombi 20'ye indi baba 🙂\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,18 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-15:35:37 режим publish, событие push
-15:35:37 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-15:35:39   переписка tr_anne_yemek: 7 сообщений, ролик 18.8 с
-15:35:59 переписка №1 tr_anne_yemek отрендерена за 23 с (3.7 МБ)
-15:36:01 YouTube: https://youtube.com/shorts/AljfTNznbuk
-15:36:02 плейлист: 409 {
-  "error": {
-    "code": 409,
-    "message": "Requested entity already exists",
-    "errors": [
-      {
-        "message": "Requested entity already exists",
-        "domain": "global",
-        "rea
-15:36:02 статус: public uploaded
+17:20:52 режим publish, событие workflow_dispatch
+17:20:53 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:56   переписка tr_baba_kombi: 6 сообщений, ролик 17.8 с
+17:21:14 переписка №2 tr_baba_kombi отрендерена за 21 с (1.3 МБ)
+17:21:15 YouTube: https://youtube.com/shorts/Xl0C0duIB7s
+17:21:16 в плейлисте
+17:21:16 статус: public uploaded

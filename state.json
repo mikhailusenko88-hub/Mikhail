@@ -1,6 +1,7 @@
 {
  "chat_done": [
-  "tr_anne_yemek"
+  "tr_anne_yemek",
+  "tr_baba_kombi"
  ],
  "history": [
   {
@@ -12,6 +13,16 @@
    "title": "Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts",
    "pl": false,
    "at": "2026-12-20 15:36 МСК"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 2,
+   "key": "tr_baba_kombi",
+   "no": 2,
+   "link": "https://youtube.com/shorts/Xl0C0duIB7s",
+   "title": "Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-20 17:21 МСК"
   }
  ]
 }
