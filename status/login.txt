@@ -1,7 +1,18 @@
-ВХОД: КОД CFT-KVF-FKL  ·  открыть https://www.google.com/device  ·  до 15:01 МСК
+ВХОД ОК: канал «Чати оилавӣ» https://www.youtube.com/channel/UCSX6KSXsODWSmxMWsz08ANA
 
-Открой ссылку, введи код, выбери аккаунт и канал Чати оилавӣ, нажми «Разрешить».
+Название: Чати оилавӣ
+Адрес: @chatioilavi
+Ссылка: https://www.youtube.com/channel/UCSX6KSXsODWSmxMWsz08ANA
+Страна: — НЕ УКАЗАНА
+Ключевые слова: — нет
+Для детей: None (сам указал: None)
+Фото: https://yt3.ggpht.com/ytc/AIdro_nufgAsH5pzCpCpVRRGwM7TJcpE-GAddb28-t-RbrneJ6e2BIZB_AfrxsfuNl-0nPWvEpM=s800-c-k-c0x00ffffff-no-rj
+Шапка: — нет
+Подписчики: 0 · роликов: 0
+Описание:
+— пусто
 
 --- журнал (время Душанбе) ---
 16:31:03 режим login, событие push
 16:31:04 код CFT-KVF-FKL, действует 30 мин
+16:33:23 вход сделан: «Чати оилавӣ» @chatioilavi (UCSX6KSXsODWSmxMWsz08ANA), роликов 0
