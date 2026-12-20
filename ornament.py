@@ -482,6 +482,8 @@ LOOKS = {   # рисунок ёлочного шара: основа + узор 
              {"Base Color": (0.85, 0.87, 0.92, 1), "Metallic": 1.0, "Roughness": 0.18}),      # чёрное стекло с серебром (пингвин)
     "honey": ({"Base Color": (0.85, 0.52, 0.10, 1), "Metallic": 0.7, "Roughness": 0.14, "Coat Weight": 1.0, "Coat Roughness": 0.02},
               {"Base Color": (0.97, 0.95, 0.90, 1), "Metallic": 0.2, "Roughness": 0.3}),     # золотые волосы ангела с белым узором
+    "tabby": ({"Base Color": (0.88, 0.26, 0.025, 1), "Metallic": 0.45, "Roughness": 0.14, "Coat Weight": 1.0, "Coat Roughness": 0.02},
+              {"Base Color": (0.98, 0.82, 0.58, 1), "Metallic": 0.1, "Roughness": 0.3}),     # рыжий кот: оранжевый с кремовыми полосками
     "tan": ({"Base Color": (0.78, 0.55, 0.34, 1), "Metallic": 0.2, "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.02},
             {"Base Color": (0.95, 0.92, 0.86, 1), "Metallic": 0.1, "Roughness": 0.3}),
     "ivory": ({"Base Color": (0.86, 0.85, 0.82, 1), "Metallic": 0.1, "Roughness": 0.22, "Coat Weight": 1.0, "Coat Roughness": 0.02},
@@ -1726,7 +1728,7 @@ if SNOW or SANTA:                                # украшения без ф�
                 rb.data.materials.append(mr)
             ball((gx, YF - 0.02, gz + 0.042), 0.012, mr, 16)
     if SANTA and FACE == "cat":                  # рыжий кот в колпаке Санты (H77): уши, глазки-угольки, розовый нос, усы, бубенчик на ленточке, колпак; висят, когда шары упали
-        m_ear = pmat("catear", **{"Base Color": (0.85, 0.50, 0.10, 1), "Metallic": 0.6, "Roughness": 0.16, "Coat Weight": 1.0, "Coat Roughness": 0.03})
+        m_ear = pmat("catear", **{"Base Color": (0.88, 0.26, 0.025, 1), "Metallic": 0.45, "Roughness": 0.16, "Coat Weight": 1.0, "Coat Roughness": 0.03})
         m_pink = pmat("catpink", **{"Base Color": (0.95, 0.42, 0.52, 1), "Roughness": 0.35, "Coat Weight": 0.8, "Coat Roughness": 0.05})
         m_wh = pmat("whisker", **{"Base Color": (0.96, 0.96, 0.97, 1), "Roughness": 0.3, "Coat Weight": 0.5, "Coat Roughness": 0.1})
         m_hl = pmat("hl", **{"Base Color": (1, 1, 1, 1), "Roughness": 0.2, "Emission Color": (1, 1, 1, 1), "Emission Strength": 1.5})
@@ -1736,9 +1738,9 @@ if SNOW or SANTA:                                # украшения без ф�
         ze = ROWZ[int(A.get("eyerow", "3"))] + float(A.get("eyez", "0.045"))
         EX = float(A.get("eyex", "0.10"))
         for sx in (-1, 1):                       # глазки-угольки с бликом (без белков и щёк)
-            e_ = ball((sx * EX, YF - 0.012, ze), float(A.get("coalr", "0.019")), m_coal, 24)
+            e_ = ball((sx * EX, YF - 0.012, ze), float(A.get("coalr", "0.023")), m_coal, 24)
             e_.scale = (1.0, 1.0, 1.15)
-            ball((sx * EX - 0.006, YF - 0.03, ze + 0.008), 0.0045, m_hl, 12)
+            ball((sx * EX - 0.007, YF - 0.034, ze + 0.01), 0.0055, m_hl, 12)
         zn = ROWZ[2] + float(A.get("nosez", "0.04"))
         nz = ball((0, YF - 0.016, zn), 1.0, m_pink, 24)   # носик-сердечко: приплюснутый розовый
         nz.scale = (0.024, 0.012, 0.016)
@@ -1751,10 +1753,10 @@ if SNOW or SANTA:                                # украшения без ф�
         for sx in (-1, 1):                       # уши: плоские треугольники из-за макушки (позади плоскости шаров), внутри розовые
             piv = bpy.data.objects.new(f"ear_piv{sx}", None)
             sc.collection.objects.link(piv)
-            bx, bz = sx * float(A.get("earx", "0.17")), ZT + float(A.get("earz", "0.0"))
+            bx, bz = sx * float(A.get("earx", "0.20")), ZT + float(A.get("earz", "-0.01"))
             piv.location = (bx, 0.02, bz)
-            EH = float(A.get("earh", "0.17"))
-            tilt = math.radians(sx * -float(A.get("eartilt", "24")))
+            EH = float(A.get("earh", "0.19"))
+            tilt = math.radians(sx * float(A.get("eartilt", "14")))   # кончики наружу
             for r1, dp, yy, sy, m_ in ((0.078, EH, 0.02, 0.32, m_ear), (0.046, EH * 0.66, 0.02 - 0.026, 0.22, m_pink)):
                 bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=r1, radius2=0.004, depth=dp, location=(bx, yy, bz + dp / 2))
                 o = bpy.context.active_object
@@ -1772,7 +1774,7 @@ if SNOW or SANTA:                                # украшения без ф�
             bw.rotation_euler = (0, math.radians(sx * -15), 0)
         ball((0, YF - 0.016, zb + 0.022), 0.009, m_sc, 16)
         ball((0, YF - 0.014, zb - 0.01), 0.026, m_gb, 32)
-        HS = float(A.get("hats", "1.1"))          # колпак Санты на макушке между ушами, чуть набок
+        HS = float(A.get("hats", "0.82"))         # колпак Санты на макушке между ушами, чуть набок
         ztop = ZT + ORN_R - 0.006
         hat = bpy.data.objects.new("hat", None)
         sc.collection.objects.link(hat)
