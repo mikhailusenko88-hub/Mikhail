@@ -1,6 +1,11 @@
-# 2026-12-20 tj-scan — есть ли таджикские переписки (Shorts) в выдаче Таджикистана
-scan:search:хушдоман келин чат shorts @TJ
-scan:search:переписка shorts @TJ
-scan:search:чат тоҷикӣ shorts @TJ
-scan:search-views:келин хушдоман shorts @TJ
-scan:search:мукотиба shorts @TJ
+# 2026-12-20 market-scan — где семейных переписок нет (замена для Ghar Ki Chat / Plot Twist Texts)
+scan:search:yazışma shorts @AZ
+scan:search:mesajlaşma komik shorts @TR
+scan:search:aile grubu mesajları shorts @TR
+scan:search:chat wa lucu keluarga shorts @ID
+scan:search:মজার চ্যাট shorts @BD
+scan:search:محادثة مضحكة مع امي shorts @EG
+scan:search:гэр бүлийн чат shorts @MN
+scan:search:چت خنده دار با مادر @AF
+scan:search:family chat urdu shorts @PK
+scan:search:typing tales hindi chat @IN
