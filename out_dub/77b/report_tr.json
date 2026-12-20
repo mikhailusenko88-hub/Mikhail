@@ -15,34 +15,28 @@
  "dur": 618.5,
  "lines": 190,
  "done": 190,
- "clear_avg": 85.1,
+ "clear_avg": 85.3,
  "low": [
-  3,
   7,
-  10,
-  12,
   15,
   22,
   23,
   27,
-  40,
-  52,
+  46,
+  47,
+  48,
+  50,
   56,
   61,
   62,
   65,
   66,
-  72,
-  74,
   75,
   107,
   108,
   124,
-  130,
-  136,
   137,
   149,
-  159,
   160,
   167,
   171,
@@ -61,8 +55,7 @@
   219,
   220,
   223,
-  226,
-  240
+  226
  ],
  "stretched": [
   5,
@@ -72,7 +65,6 @@
   46,
   47,
   48,
-  49,
   50,
   58,
   62,
@@ -94,34 +86,22 @@
   123,
   125,
   130,
-  136,
   167,
   180,
   185,
-  193,
   196,
   198,
   200,
   202,
   204,
-  211,
   220,
   222,
   229,
   236
  ],
  "over": [
-  46,
-  47,
-  48,
-  50,
-  58,
   86,
-  104,
-  193,
-  196,
-  204,
-  211
+  204
  ],
  "minutes": 275.4,
  "syl_ru": 4.3,
@@ -148,7 +128,6 @@
   32,
   33,
   34,
-  40,
   44,
   45,
   46,
@@ -302,7 +281,8 @@
    "window": 3.68,
    "ru_sec": 3.46,
    "syl_ru": 3.5,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 1,
@@ -324,7 +304,8 @@
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 4.3,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 2,
@@ -350,7 +331,8 @@
    "window": 2.9,
    "ru_sec": 2.68,
    "syl_ru": 3.7,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 3,
@@ -358,20 +340,26 @@
    "t": 9.538,
    "ru": "Кто прогрыз сыр? Вот это загадка!",
    "text": "Peyniri kim kemirdi? İşte bilmece!",
-   "lid": 0.811,
+   "takes": [
+    3.26,
+    3.4
+   ],
+   "lid": 0.849,
    "src": "canora:elif",
-   "heard": "Peyniri kim kemirdi? İşte bir meca.",
-   "clear": 80.0,
-   "extra": 2,
+   "mos": 3.4,
+   "heard": "Peyniri kim kemirdi? İşte bilmece.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.08,
+   "tempo": 1.06,
    "over": 0.01,
-   "sec": 2.73,
+   "sec": 2.72,
    "window": 2.71,
    "ru_sec": 2.49,
    "syl_ru": 4.0,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50489370428"
   },
   {
    "i": 4,
@@ -397,7 +385,8 @@
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 3.3,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 5,
@@ -423,7 +412,8 @@
    "window": 1.93,
    "ru_sec": 1.71,
    "syl_ru": 4.7,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50461569347"
   },
   {
    "i": 6,
@@ -445,7 +435,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 4.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50461569347"
   },
   {
    "i": 7,
@@ -466,7 +457,8 @@
    "window": 2.34,
    "ru_sec": 2.12,
    "syl_ru": 3.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 8,
@@ -492,7 +484,8 @@
    "window": 5.39,
    "ru_sec": 4.07,
    "syl_ru": 4.2,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50461569347"
   },
   {
    "i": 9,
@@ -518,7 +511,8 @@
    "window": 3.28,
    "ru_sec": 2.46,
    "syl_ru": 3.3,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50461569347"
   },
   {
    "i": 10,
@@ -526,20 +520,22 @@
    "t": 32.771,
    "ru": "Смотри́те! Край неровный! Весь зубчиками, как заборчик!",
    "text": "Bakın! Kenar düzensiz! Çit gibi diş diş!",
-   "lid": 0.855,
+   "lid": 0.945,
    "src": "canora:elif",
-   "heard": "Bakın kenar düzensiz çift gibi deş deş.",
-   "clear": 57.1,
-   "extra": 3,
+   "mos": 0.0,
+   "heard": "Bakın kenar düzensiz çit gibi diş deşe.",
+   "clear": 85.7,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.352,
+   "speed": 1.35,
    "tempo": 1.03,
    "over": 0.01,
    "sec": 4.05,
    "window": 4.04,
    "ru_sec": 3.82,
    "syl_ru": 4.2,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50489370428"
   },
   {
    "i": 11,
@@ -565,7 +561,8 @@
    "window": 3.14,
    "ru_sec": 2.92,
    "syl_ru": 4.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 12,
@@ -575,18 +572,20 @@
    "text": "Hiç diş izi yok!",
    "lid": 0.0,
    "src": "canora:emre",
-   "heard": "Er hiç dış izi yoker.",
-   "clear": 75.0,
-   "extra": 2,
+   "mos": 3.77,
+   "heard": "He, hiç dış izi yok.",
+   "clear": 100.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 0.846,
+   "speed": 0.92,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.12,
+   "sec": 1.9,
    "window": 2.19,
    "ru_sec": 1.97,
    "syl_ru": 5.1,
-   "syl": 2.4
+   "syl": 2.6,
+   "pick": "r50489370428"
   },
   {
    "i": 13,
@@ -608,7 +607,8 @@
    "window": 2.3,
    "ru_sec": 2.08,
    "syl_ru": 5.3,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50461569347"
   },
   {
    "i": 14,
@@ -634,7 +634,8 @@
    "window": 4.48,
    "ru_sec": 2.06,
    "syl_ru": 6.3,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50461569347"
   },
   {
    "i": 15,
@@ -655,7 +656,8 @@
    "window": 4.92,
    "ru_sec": 4.7,
    "syl_ru": 3.2,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 21,
@@ -681,7 +683,8 @@
    "window": 4.56,
    "ru_sec": 4.34,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 22,
@@ -702,7 +705,8 @@
    "window": 3.0,
    "ru_sec": 2.78,
    "syl_ru": 4.3,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50461569347"
   },
   {
    "i": 23,
@@ -723,7 +727,8 @@
    "window": 2.95,
    "ru_sec": 2.73,
    "syl_ru": 4.0,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 24,
@@ -749,7 +754,8 @@
    "window": 2.92,
    "ru_sec": 2.7,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r50461569347"
   },
   {
    "i": 25,
@@ -771,7 +777,8 @@
    "window": 7.21,
    "ru_sec": 2.6,
    "syl_ru": 4.2,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r50461569347"
   },
   {
    "i": 26,
@@ -797,7 +804,8 @@
    "window": 3.59,
    "ru_sec": 3.37,
    "syl_ru": 4.4,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r50461569347"
   },
   {
    "i": 27,
@@ -818,7 +826,8 @@
    "window": 4.43,
    "ru_sec": 4.21,
    "syl_ru": 3.8,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50461569347"
   },
   {
    "i": 28,
@@ -844,7 +853,8 @@
    "window": 2.99,
    "ru_sec": 2.17,
    "syl_ru": 4.1,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50461569347"
   },
   {
    "i": 29,
@@ -865,7 +875,8 @@
    "window": 4.1,
    "ru_sec": 3.27,
    "syl_ru": 4.0,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 30,
@@ -891,7 +902,8 @@
    "window": 4.13,
    "ru_sec": 3.91,
    "syl_ru": 2.6,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50461569347"
   },
   {
    "i": 31,
@@ -913,7 +925,8 @@
    "window": 2.73,
    "ru_sec": 2.51,
    "syl_ru": 4.4,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50461569347"
   },
   {
    "i": 32,
@@ -934,7 +947,8 @@
    "window": 2.86,
    "ru_sec": 2.64,
    "syl_ru": 3.0,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50461569347"
   },
   {
    "i": 33,
@@ -960,7 +974,8 @@
    "window": 1.67,
    "ru_sec": 1.45,
    "syl_ru": 6.2,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r50461569347"
   },
   {
    "i": 34,
@@ -968,21 +983,26 @@
    "t": 104.484,
    "ru": "Ни одной! Я весь стол обнюхал! Хотел доесть!",
    "text": "Hiç yok! Bütün masayı kokladım! Yemek istedim!",
-   "lid": 0.976,
+   "takes": [
+    4.12,
+    4.11
+   ],
+   "lid": 0.99,
    "src": "canora:emre",
-   "mos": 4.04,
-   "heard": "Hiç yok. Bütün masayı kokadım. Yemek istedim.",
-   "clear": 85.7,
+   "mos": 4.12,
+   "heard": "Hiç yok ha. Bütün masayı kokladım. Yemek istedim.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.13,
-   "over": 0.01,
+   "over": 0.02,
    "sec": 3.16,
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 4.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50489370428"
   },
   {
    "i": 40,
@@ -990,20 +1010,22 @@
    "t": 109.692,
    "ru": "Вторая улика! Крошек нет. Значит, это и не воробей!",
    "text": "İkinci ipucu! Kırıntı yok. Demek serçe de değil!",
-   "lid": 0.296,
+   "lid": 0.961,
    "src": "canora:elif",
-   "heard": "İkinci ipucu, kırıntı yok. Demek sarçede değil.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.53,
+   "heard": "İkinci ipucu, kırıntı yok demek serçe de değil.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.351,
-   "tempo": 1.0,
+   "speed": 1.048,
+   "tempo": 1.03,
    "over": 0.0,
-   "sec": 4.3,
+   "sec": 5.62,
    "window": 5.62,
    "ru_sec": 3.8,
    "syl_ru": 4.5,
-   "syl": 3.9
+   "syl": 3.0,
+   "pick": "r50489370428"
   },
   {
    "i": 41,
@@ -1029,7 +1051,8 @@
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 3.4,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50461569347"
   },
   {
    "i": 43,
@@ -1055,7 +1078,8 @@
    "window": 4.06,
    "ru_sec": 2.24,
    "syl_ru": 4.9,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50461569347"
   },
   {
    "i": 44,
@@ -1081,7 +1105,8 @@
    "window": 4.14,
    "ru_sec": 3.92,
    "syl_ru": 4.1,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50461569347"
   },
   {
    "i": 45,
@@ -1107,137 +1132,123 @@
    "window": 1.52,
    "ru_sec": 1.3,
    "syl_ru": 4.6,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50461569347"
   },
   {
    "i": 46,
    "name": "Филя",
    "t": 129.2,
    "ru": "Нельзя!",
-   "text": "Olmaz, yapma!",
-   "takes": [
-    3.76,
-    3.74
-   ],
+   "text": "Dur, dur!",
    "lid": 0.0,
    "src": "canora:elif",
-   "mos": 3.76,
-   "heard": "Olmaz yapma.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Doğru doşa.",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.55,
-   "over": 0.19,
-   "sec": 1.09,
+   "tempo": 1.16,
+   "over": 0.01,
+   "sec": 0.92,
    "window": 0.91,
    "ru_sec": 0.64,
    "syl_ru": 3.1,
-   "syl": 3.7
+   "syl": 2.2,
+   "pick": "r50489370428"
   },
   {
    "i": 47,
    "name": "Рон",
    "t": 129.2,
    "ru": "Нельзя!",
-   "text": "Olmaz, yapma!",
-   "takes": [
-    3.43,
-    3.65
-   ],
-   "lid": 0.758,
+   "text": "Dur, dur!",
+   "lid": 0.0,
    "src": "canora:elif",
-   "mos": 3.65,
-   "heard": "Olmaz, yapma.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Doğru doşa.",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.55,
-   "over": 0.18,
-   "sec": 1.09,
+   "tempo": 1.17,
+   "over": 0.0,
+   "sec": 0.9,
    "window": 0.91,
    "ru_sec": 0.64,
    "syl_ru": 3.1,
-   "syl": 3.7
+   "syl": 2.2,
+   "pick": "r50489370428"
   },
   {
    "i": 48,
    "name": "Барсик",
    "t": 129.2,
    "ru": "Нельзя!",
-   "text": "Olmaz, yapma!",
-   "takes": [
-    3.06,
-    3.17
-   ],
+   "text": "Dur, dur!",
    "lid": 0.0,
    "src": "canora:elif",
-   "mos": 3.17,
-   "heard": "Olmaz yapma.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Doğru doşa.",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.47,
-   "over": 0.13,
-   "sec": 1.04,
+   "tempo": 1.17,
+   "over": 0.0,
+   "sec": 0.91,
    "window": 0.91,
    "ru_sec": 0.66,
    "syl_ru": 3.0,
-   "syl": 3.9
+   "syl": 2.2,
+   "pick": "r50489370428"
   },
   {
    "i": 49,
    "name": "Топа",
    "t": 129.2,
    "ru": "Нельзя!",
-   "text": "Olmaz, yapma!",
+   "text": "Dur, dur!",
    "takes": [
-    3.77,
-    3.9
+    3.48,
+    3.44
    ],
-   "lid": 0.967,
+   "lid": 0.0,
    "src": "canora:emre",
-   "mos": 3.9,
-   "heard": "Olmaz yapma.",
+   "mos": 3.48,
+   "heard": "Dur, dur, şey.",
    "clear": 100.0,
-   "extra": 0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.23,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.91,
+   "sec": 0.82,
    "window": 0.91,
    "ru_sec": 0.69,
    "syl_ru": 2.9,
-   "syl": 4.4
+   "syl": 2.4,
+   "pick": "r50489370428"
   },
   {
    "i": 50,
    "name": "Пик",
    "t": 129.2,
    "ru": "Нельзя!",
-   "text": "Olmaz, yapma!",
-   "takes": [
-    3.12,
-    3.29
-   ],
+   "text": "Dur, dur!",
    "lid": 0.0,
    "src": "canora:elif",
-   "mos": 3.29,
-   "heard": "Olmaz yapma.",
-   "clear": 100.0,
-   "extra": 0,
+   "heard": "Doğru, doşa.",
+   "clear": 0.0,
+   "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.56,
-   "over": 0.19,
-   "sec": 1.09,
+   "tempo": 1.17,
+   "over": 0.0,
+   "sec": 0.91,
    "window": 0.91,
    "ru_sec": 0.51,
    "syl_ru": 3.9,
-   "syl": 3.7
+   "syl": 2.2,
+   "pick": "r50489370428"
   },
   {
    "i": 51,
@@ -1263,7 +1274,8 @@
    "window": 2.4,
    "ru_sec": 2.18,
    "syl_ru": 5.1,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r50461569347"
   },
   {
    "i": 52,
@@ -1271,20 +1283,21 @@
    "t": 132.662,
    "ru": "Нет входа! Со всех сторон лёд!",
    "text": "Giriş yok! Her yanı buz!",
-   "lid": 0.411,
+   "lid": 0.813,
    "src": "canora:emre",
-   "heard": "Giriş ok. Her yana buz.",
-   "clear": 60.0,
-   "extra": 2,
+   "heard": "Giriş yok. Her yana buz.",
+   "clear": 80.0,
+   "extra": 1,
    "shift": 0.0,
-   "speed": 1.378,
-   "tempo": 1.04,
-   "over": 0.01,
-   "sec": 2.25,
+   "speed": 1.335,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 2.23,
    "window": 2.24,
    "ru_sec": 2.02,
    "syl_ru": 4.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50489370428"
   },
   {
    "i": 53,
@@ -1310,7 +1323,8 @@
    "window": 1.51,
    "ru_sec": 1.29,
    "syl_ru": 5.4,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r50461569347"
   },
   {
    "i": 54,
@@ -1336,7 +1350,8 @@
    "window": 2.9,
    "ru_sec": 2.68,
    "syl_ru": 5.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 55,
@@ -1362,7 +1377,8 @@
    "window": 3.98,
    "ru_sec": 3.76,
    "syl_ru": 3.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50461569347"
   },
   {
    "i": 56,
@@ -1383,7 +1399,8 @@
    "window": 4.31,
    "ru_sec": 2.69,
    "syl_ru": 4.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 57,
@@ -1409,33 +1426,35 @@
    "window": 2.35,
    "ru_sec": 2.13,
    "syl_ru": 4.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50461569347"
   },
   {
    "i": 58,
    "name": "Пик",
    "t": 150.418,
    "ru": "Правильно! Нож берут только взрослые!",
-   "text": "Doğru! Bıçağı sadece büyükler alır!",
+   "text": "Doğru! Bıçağı büyükler alır!",
    "takes": [
-    3.8,
-    3.25
+    3.33,
+    3.36
    ],
-   "lid": 0.999,
+   "lid": 0.997,
    "src": "canora:elif",
-   "mos": 3.8,
-   "heard": "Doğru. Bıçağı sadece büyükler alır.",
+   "mos": 3.36,
+   "heard": "Doğru. Bıçağı büyükler alır.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.38,
-   "over": 0.14,
-   "sec": 2.25,
+   "tempo": 1.19,
+   "over": 0.02,
+   "sec": 2.13,
    "window": 2.11,
    "ru_sec": 1.89,
    "syl_ru": 5.3,
-   "syl": 5.3
+   "syl": 4.2,
+   "pick": "r50489370428"
   },
   {
    "i": 59,
@@ -1461,7 +1480,8 @@
    "window": 4.04,
    "ru_sec": 3.22,
    "syl_ru": 3.7,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50461569347"
   },
   {
    "i": 60,
@@ -1483,7 +1503,8 @@
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 5.0,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50461569347"
   },
   {
    "i": 61,
@@ -1491,20 +1512,21 @@
    "t": 159.65,
    "ru": "Входа нет! Выхода нет! Со всех сторон сыр!",
    "text": "Giriş yok! Çıkış yok! Her yanı peynir!",
-   "lid": 0.0,
+   "lid": 0.346,
    "src": "canora:elif",
-   "heard": "Geriş yoka, çıkış yoka, her yanı peniş.",
-   "clear": 42.9,
-   "extra": 4,
+   "heard": "Geriş yok. Çıkış yok. Her yanlı peynir.",
+   "clear": 71.4,
+   "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.05,
-   "over": 0.02,
+   "over": 0.01,
    "sec": 3.45,
    "window": 3.44,
    "ru_sec": 3.22,
    "syl_ru": 3.7,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50489370428"
   },
   {
    "i": 62,
@@ -1525,7 +1547,8 @@
    "window": 4.05,
    "ru_sec": 3.83,
    "syl_ru": 2.9,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 63,
@@ -1547,7 +1570,8 @@
    "window": 1.81,
    "ru_sec": 1.59,
    "syl_ru": 5.0,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r50461569347"
   },
   {
    "i": 64,
@@ -1555,20 +1579,22 @@
    "t": 169.193,
    "ru": "Никак! Туда и муравей не пролезет!",
    "text": "İmkânsız! Oraya karınca bile giremez!",
-   "lid": 0.914,
+   "lid": 0.967,
    "src": "canora:elif",
-   "heard": "İmkansız oraya kırınca bile giremez.",
-   "clear": 80.0,
+   "mos": 4.04,
+   "heard": "İmkansız da oraya karınca bile giremez.",
+   "clear": 100.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.2,
+   "tempo": 1.19,
    "over": 0.01,
    "sec": 2.61,
    "window": 2.6,
    "ru_sec": 2.38,
    "syl_ru": 5.0,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50489370428"
   },
   {
    "i": 65,
@@ -1589,7 +1615,8 @@
    "window": 4.24,
    "ru_sec": 4.02,
    "syl_ru": 4.2,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50461569347"
   },
   {
    "i": 66,
@@ -1610,7 +1637,8 @@
    "window": 2.25,
    "ru_sec": 2.03,
    "syl_ru": 4.9,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 67,
@@ -1636,7 +1664,8 @@
    "window": 3.64,
    "ru_sec": 3.42,
    "syl_ru": 3.8,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50461569347"
   },
   {
    "i": 68,
@@ -1658,7 +1687,8 @@
    "window": 1.36,
    "ru_sec": 1.1,
    "syl_ru": 3.6,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 69,
@@ -1684,7 +1714,8 @@
    "window": 1.36,
    "ru_sec": 1.14,
    "syl_ru": 3.5,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50461569347"
   },
   {
    "i": 70,
@@ -1710,7 +1741,8 @@
    "window": 5.47,
    "ru_sec": 2.54,
    "syl_ru": 5.1,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 71,
@@ -1736,7 +1768,8 @@
    "window": 2.98,
    "ru_sec": 2.76,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50461569347"
   },
   {
    "i": 72,
@@ -1744,20 +1777,26 @@
    "t": 192.301,
    "ru": "А хотите секрет? Мышки сыр не очень-то и любят!",
    "text": "Bir sır vereyim mi? Fareler peyniri o kadar sevmez!",
+   "takes": [
+    3.06,
+    3.12
+   ],
    "lid": 0.996,
    "src": "canora:elif",
-   "heard": "Bir sürü vereyim mi? Fareler peyniri o kadar semez.",
-   "clear": 77.8,
-   "extra": 2,
+   "mos": 3.12,
+   "heard": "Bir sır vereyim mi? Fareler peyniri o kadar semiz.",
+   "clear": 88.9,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.16,
-   "over": 0.01,
-   "sec": 3.16,
+   "tempo": 1.17,
+   "over": 0.02,
+   "sec": 3.17,
    "window": 3.15,
    "ru_sec": 2.93,
    "syl_ru": 5.5,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50489370428"
   },
   {
    "i": 73,
@@ -1779,7 +1818,8 @@
    "window": 2.31,
    "ru_sec": 2.09,
    "syl_ru": 2.9,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 74,
@@ -1787,20 +1827,22 @@
    "t": 197.919,
    "ru": "Так то в сказках! Нам вкуснее зёрнышки и сладкое. Я больше люблю печенье!",
    "text": "O masallarda! Biz tane ve tatlı severiz. En çok kurabiye!",
-   "lid": 0.996,
+   "lid": 0.995,
    "src": "canora:elif",
-   "heard": "O masalarda, biz tane ve tatlı severiz. En çok krabiye,",
-   "clear": 80.0,
-   "extra": 2,
+   "mos": 3.28,
+   "heard": "O masallarda, biz tane ve tatlı severiz. En çok krabiye,",
+   "clear": 90.0,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.09,
+   "tempo": 1.08,
    "over": 0.02,
    "sec": 4.53,
    "window": 4.51,
    "ru_sec": 4.29,
    "syl_ru": 4.9,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50489370428"
   },
   {
    "i": 75,
@@ -1821,7 +1863,8 @@
    "window": 2.45,
    "ru_sec": 2.23,
    "syl_ru": 4.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50461569347"
   },
   {
    "i": 76,
@@ -1847,7 +1890,8 @@
    "window": 5.59,
    "ru_sec": 3.37,
    "syl_ru": 5.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 77,
@@ -1868,7 +1912,8 @@
    "window": 2.67,
    "ru_sec": 2.45,
    "syl_ru": 5.3,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r50461569347"
   },
   {
    "i": 78,
@@ -1894,7 +1939,8 @@
    "window": 1.89,
    "ru_sec": 1.67,
    "syl_ru": 3.0,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 79,
@@ -1903,24 +1949,25 @@
    "ru": "Малютки-сыроде́лы! Это добрые бактерии! Такие крошечные, что их не ви́дно!",
    "text": "Minik peynir ustaları! İyi bakteriler! O kadar küçükler ki görünmüyorlar!",
    "takes": [
-    2.91,
-    2.88
+    2.98,
+    3.07
    ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 2.91,
-   "heard": "Minik peynir ustaları, iyi bakdeliler o kadar küçükler ki görünmüyorlar.",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 3.07,
+   "heard": "Minik peynir ustaları, iyi bakteriler o kadar küçükler ki görünmüyorlar.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.24,
-   "over": 0.0,
-   "sec": 4.22,
+   "over": 0.02,
+   "sec": 4.24,
    "window": 4.23,
    "ru_sec": 4.01,
    "syl_ru": 6.0,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r50489370428"
   },
   {
    "i": 80,
@@ -1946,7 +1993,8 @@
    "window": 2.19,
    "ru_sec": 1.97,
    "syl_ru": 5.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 81,
@@ -1972,7 +2020,8 @@
    "window": 3.16,
    "ru_sec": 2.94,
    "syl_ru": 5.1,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50461569347"
   },
   {
    "i": 82,
@@ -1994,7 +2043,8 @@
    "window": 1.39,
    "ru_sec": 1.17,
    "syl_ru": 4.3,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 83,
@@ -2020,7 +2070,8 @@
    "window": 3.19,
    "ru_sec": 2.97,
    "syl_ru": 6.4,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r50461569347"
   },
   {
    "i": 84,
@@ -2028,20 +2079,26 @@
    "t": 229.987,
    "ru": "Проверим! Рон, подуй в молоко через трубочку!",
    "text": "Deneyelim! Ron, pipetle sütü üfle!",
-   "lid": 0.96,
+   "takes": [
+    3.36,
+    3.53
+   ],
+   "lid": 0.978,
    "src": "canora:elif",
-   "heard": "Deneyelim. Ron pipette sütü üfle.",
-   "clear": 80.0,
-   "extra": 1,
+   "mos": 3.53,
+   "heard": "Deneyelim. Ron pipetle sütü üfle.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.216,
-   "tempo": 1.0,
+   "speed": 1.112,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 3.41,
+   "sec": 3.68,
    "window": 3.68,
    "ru_sec": 2.86,
    "syl_ru": 4.9,
-   "syl": 3.2
+   "syl": 3.0,
+   "pick": "r50489370428"
   },
   {
    "i": 85,
@@ -2067,29 +2124,30 @@
    "window": 3.01,
    "ru_sec": 2.79,
    "syl_ru": 3.6,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50461569347"
   },
   {
    "i": 86,
    "name": "Филя",
    "t": 236.84,
    "ru": "Хлоп! Лопнул! И ещё один! И ещё!",
-   "text": "Pat! Biri patladı! Bir tane daha! Bir tane daha!",
-   "lid": 0.823,
+   "text": "Pat! Patladı! Bir daha! Bir daha!",
+   "lid": 0.912,
    "src": "canora:elif",
-   "mos": 3.39,
-   "heard": "Pacı, biri patladı, bir tane daha, bir tane daha.",
-   "clear": 88.9,
+   "heard": "Patsy, patladı, bir daha, bir daha.",
+   "clear": 83.3,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.65,
-   "over": 0.76,
-   "sec": 3.57,
+   "tempo": 1.39,
+   "over": 0.19,
+   "sec": 3.0,
    "window": 2.81,
    "ru_sec": 2.59,
    "syl_ru": 4.2,
-   "syl": 4.5
+   "syl": 3.3,
+   "pick": "r50489370428"
   },
   {
    "i": 87,
@@ -2115,7 +2173,8 @@
    "window": 2.67,
    "ru_sec": 2.45,
    "syl_ru": 4.9,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 88,
@@ -2141,7 +2200,8 @@
    "window": 2.92,
    "ru_sec": 2.7,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 89,
@@ -2162,7 +2222,8 @@
    "window": 2.69,
    "ru_sec": 2.47,
    "syl_ru": 4.5,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50461569347"
   },
   {
    "i": 90,
@@ -2188,7 +2249,8 @@
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 5.2,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 91,
@@ -2214,7 +2276,8 @@
    "window": 2.66,
    "ru_sec": 2.44,
    "syl_ru": 3.3,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50461569347"
   },
   {
    "i": 97,
@@ -2240,7 +2303,8 @@
    "window": 4.18,
    "ru_sec": 3.96,
    "syl_ru": 5.6,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r50461569347"
   },
   {
    "i": 98,
@@ -2266,7 +2330,8 @@
    "window": 5.35,
    "ru_sec": 3.13,
    "syl_ru": 3.8,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 99,
@@ -2288,7 +2353,8 @@
    "window": 3.1,
    "ru_sec": 2.88,
    "syl_ru": 3.1,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50461569347"
   },
   {
    "i": 100,
@@ -2314,7 +2380,8 @@
    "window": 2.43,
    "ru_sec": 2.21,
    "syl_ru": 5.4,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r50461569347"
   },
   {
    "i": 101,
@@ -2340,7 +2407,8 @@
    "window": 1.73,
    "ru_sec": 1.5,
    "syl_ru": 5.3,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50461569347"
   },
   {
    "i": 102,
@@ -2366,7 +2434,8 @@
    "window": 2.92,
    "ru_sec": 2.69,
    "syl_ru": 4.8,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r50461569347"
   },
   {
    "i": 103,
@@ -2392,33 +2461,35 @@
    "window": 1.71,
    "ru_sec": 1.49,
    "syl_ru": 5.4,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50461569347"
   },
   {
    "i": 104,
    "name": "Пик",
    "t": 278.313,
    "ru": "Не одну неделю! Сыр лежит и зреет.",
-   "text": "Bir haftadan fazla! Peynir bekler ve olgunlaşır.",
+   "text": "Haftalarca! Peynir olgunlaşır.",
    "takes": [
-    2.87,
-    2.84
+    3.45,
+    3.26
    ],
-   "lid": 0.997,
+   "lid": 0.992,
    "src": "canora:elif",
-   "mos": 2.87,
-   "heard": "Bir haftadan fazla peynir beter ve olgunlaşır.",
-   "clear": 85.7,
-   "extra": 1,
+   "mos": 3.45,
+   "heard": "Haftalarca peynir olgunlaşır.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.63,
-   "over": 0.58,
-   "sec": 2.79,
+   "tempo": 1.21,
+   "over": 0.01,
+   "sec": 2.23,
    "window": 2.21,
    "ru_sec": 1.99,
    "syl_ru": 5.5,
-   "syl": 5.4
+   "syl": 4.5,
+   "pick": "r50489370428"
   },
   {
    "i": 105,
@@ -2439,7 +2510,8 @@
    "window": 3.17,
    "ru_sec": 2.95,
    "syl_ru": 5.1,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50461569347"
   },
   {
    "i": 106,
@@ -2448,24 +2520,25 @@
    "ru": "Учёные узнали, что пузырёк растёт вокруг крошечной пылинки сена!",
    "text": "Bilim insanları buldu: baloncuk, minik bir kuru ot tozunun çevresinde büyür!",
    "takes": [
-    2.73,
-    2.9
+    2.88,
+    2.63
    ],
-   "lid": 0.998,
+   "lid": 0.999,
    "src": "canora:elif",
-   "mos": 2.9,
-   "heard": "Bilim insanları buldu, baloncuk minik bir kuru ot tozunun çebesinde büyür.",
-   "clear": 90.9,
-   "extra": 1,
+   "mos": 2.88,
+   "heard": "Bilim insanları buldu. Baloncuk minik bir kuru ot tozunun çevresinde büyür.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.06,
-   "over": 0.02,
-   "sec": 3.93,
+   "over": 0.01,
+   "sec": 3.92,
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 6.0,
-   "syl": 6.4
+   "syl": 6.4,
+   "pick": "r50489370428"
   },
   {
    "i": 107,
@@ -2486,7 +2559,8 @@
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 3.3,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 108,
@@ -2507,7 +2581,8 @@
    "window": 2.46,
    "ru_sec": 2.24,
    "syl_ru": 5.8,
-   "syl": 6.1
+   "syl": 6.1,
+   "pick": "r50461569347"
   },
   {
    "i": 109,
@@ -2533,7 +2608,8 @@
    "window": 2.82,
    "ru_sec": 2.6,
    "syl_ru": 4.2,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 115,
@@ -2554,7 +2630,8 @@
    "window": 3.17,
    "ru_sec": 2.94,
    "syl_ru": 4.4,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 116,
@@ -2580,7 +2657,8 @@
    "window": 6.03,
    "ru_sec": 4.41,
    "syl_ru": 3.6,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50461569347"
   },
   {
    "i": 117,
@@ -2606,7 +2684,8 @@
    "window": 9.72,
    "ru_sec": 1.64,
    "syl_ru": 5.5,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r50461569347"
   },
   {
    "i": 119,
@@ -2632,7 +2711,8 @@
    "window": 1.52,
    "ru_sec": 1.3,
    "syl_ru": 4.6,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 121,
@@ -2654,7 +2734,8 @@
    "window": 2.08,
    "ru_sec": 1.86,
    "syl_ru": 3.2,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 123,
@@ -2680,7 +2761,8 @@
    "window": 3.94,
    "ru_sec": 3.72,
    "syl_ru": 4.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 124,
@@ -2690,18 +2772,19 @@
    "text": "Hemen belli, kim yaptı!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Hem an belli kimyapta.",
+   "heard": "Hayman belli kimyaptı.",
    "clear": 25.0,
-   "extra": 3,
+   "extra": 2,
    "shift": 0.0,
-   "speed": 1.305,
+   "speed": 1.3,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.89,
+   "sec": 1.88,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 4.5,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50489370428"
   },
   {
    "i": 125,
@@ -2727,7 +2810,8 @@
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 4.1,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50461569347"
   },
   {
    "i": 130,
@@ -2735,20 +2819,26 @@
    "t": 333.477,
    "ru": "Дырка от Рона похожа на Рона. А дырка от пузырька круглая!",
    "text": "Ron deliği açınca Ron gibi olur. Baloncuk deliği ise yuvarlak!",
-   "lid": 0.984,
+   "takes": [
+    2.97,
+    3.13
+   ],
+   "lid": 0.982,
    "src": "canora:elif",
-   "heard": "Ron deliği açınca ron gibi olur. Boloncuk deliği ser yuvarlak.",
-   "clear": 80.0,
-   "extra": 2,
+   "mos": 3.13,
+   "heard": "Ron deliği açınca ron gibi olur. Baloncuk deliği ise yuvarlak.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.16,
-   "over": 0.02,
-   "sec": 3.69,
+   "over": 0.01,
+   "sec": 3.68,
    "window": 3.67,
    "ru_sec": 3.45,
    "syl_ru": 5.8,
-   "syl": 6.2
+   "syl": 6.2,
+   "pick": "r50489370428"
   },
   {
    "i": 131,
@@ -2774,7 +2864,8 @@
    "window": 1.5,
    "ru_sec": 1.28,
    "syl_ru": 4.7,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50461569347"
   },
   {
    "i": 132,
@@ -2800,7 +2891,8 @@
    "window": 2.44,
    "ru_sec": 2.22,
    "syl_ru": 6.7,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r50461569347"
   },
   {
    "i": 133,
@@ -2822,7 +2914,8 @@
    "window": 2.12,
    "ru_sec": 1.85,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r50461569347"
   },
   {
    "i": 135,
@@ -2848,7 +2941,8 @@
    "window": 2.31,
    "ru_sec": 2.09,
    "syl_ru": 4.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 136,
@@ -2856,20 +2950,22 @@
    "t": 346.873,
    "ru": "В ней можно зимовать!",
    "text": "Burada kış uykusuna yatılır!",
-   "lid": 0.994,
+   "lid": 0.998,
    "src": "canora:elif",
-   "heard": "Burada kış uykusuna yatılış.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 4.0,
+   "heard": "Burada kış uykusuna yatılır.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.22,
+   "tempo": 1.1,
    "over": 0.01,
    "sec": 1.55,
    "window": 1.54,
    "ru_sec": 1.32,
    "syl_ru": 4.5,
-   "syl": 7.1
+   "syl": 7.1,
+   "pick": "r50489370428"
   },
   {
    "i": 137,
@@ -2890,7 +2986,8 @@
    "window": 8.7,
    "ru_sec": 8.48,
    "syl_ru": 4.7,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 138,
@@ -2911,7 +3008,8 @@
    "window": 3.28,
    "ru_sec": 3.06,
    "syl_ru": 3.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 139,
@@ -2937,7 +3035,8 @@
    "window": 1.89,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 140,
@@ -2963,7 +3062,8 @@
    "window": 1.71,
    "ru_sec": 1.49,
    "syl_ru": 5.4,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r50461569347"
   },
   {
    "i": 146,
@@ -2989,7 +3089,8 @@
    "window": 1.73,
    "ru_sec": 1.36,
    "syl_ru": 4.4,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 148,
@@ -3011,7 +3112,8 @@
    "window": 3.2,
    "ru_sec": 1.58,
    "syl_ru": 4.4,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50461569347"
   },
   {
    "i": 149,
@@ -3032,7 +3134,8 @@
    "window": 1.76,
    "ru_sec": 1.53,
    "syl_ru": 4.6,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50461569347"
   },
   {
    "i": 150,
@@ -3058,7 +3161,8 @@
    "window": 4.41,
    "ru_sec": 4.19,
    "syl_ru": 3.1,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50461569347"
   },
   {
    "i": 151,
@@ -3084,7 +3188,8 @@
    "window": 2.9,
    "ru_sec": 2.68,
    "syl_ru": 4.1,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 152,
@@ -3110,7 +3215,8 @@
    "window": 3.19,
    "ru_sec": 2.98,
    "syl_ru": 4.7,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r50461569347"
   },
   {
    "i": 153,
@@ -3132,7 +3238,8 @@
    "window": 7.19,
    "ru_sec": 6.97,
    "syl_ru": 5.5,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50461569347"
   },
   {
    "i": 154,
@@ -3158,7 +3265,8 @@
    "window": 2.83,
    "ru_sec": 2.61,
    "syl_ru": 4.6,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 155,
@@ -3180,7 +3288,8 @@
    "window": 2.18,
    "ru_sec": 1.96,
    "syl_ru": 3.6,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 156,
@@ -3206,7 +3315,8 @@
    "window": 2.5,
    "ru_sec": 2.28,
    "syl_ru": 3.5,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50461569347"
   },
   {
    "i": 157,
@@ -3228,7 +3338,8 @@
    "window": 1.52,
    "ru_sec": 1.3,
    "syl_ru": 4.6,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50461569347"
   },
   {
    "i": 158,
@@ -3254,7 +3365,8 @@
    "window": 3.75,
    "ru_sec": 2.93,
    "syl_ru": 4.1,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 159,
@@ -3262,20 +3374,22 @@
    "t": 405.935,
    "ru": "Смотри́те! В пироге тоже дырочки!",
    "text": "Bakın! Böreğin de delikleri var!",
-   "lid": 0.991,
+   "lid": 0.993,
    "src": "canora:elif",
-   "heard": "Bakın bariğinde delikleri var.",
-   "clear": 60.0,
-   "extra": 1,
+   "mos": 3.86,
+   "heard": "Bakın böreğin de delikleri var.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.383,
-   "tempo": 1.0,
+   "tempo": 1.01,
    "over": 0.01,
    "sec": 2.56,
    "window": 2.55,
    "ru_sec": 2.33,
    "syl_ru": 4.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50489370428"
   },
   {
    "i": 160,
@@ -3296,7 +3410,8 @@
    "window": 2.39,
    "ru_sec": 2.17,
    "syl_ru": 3.2,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 161,
@@ -3317,7 +3432,8 @@
    "window": 2.06,
    "ru_sec": 1.84,
    "syl_ru": 6.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50461569347"
   },
   {
    "i": 167,
@@ -3338,7 +3454,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 6.5,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50461569347"
   },
   {
    "i": 168,
@@ -3359,7 +3476,8 @@
    "window": 5.27,
    "ru_sec": 1.75,
    "syl_ru": 5.7,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50461569347"
   },
   {
    "i": 169,
@@ -3380,7 +3498,8 @@
    "window": 3.27,
    "ru_sec": 3.05,
    "syl_ru": 3.9,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 170,
@@ -3401,7 +3520,8 @@
    "window": 5.08,
    "ru_sec": 4.86,
    "syl_ru": 5.8,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50461569347"
   },
   {
    "i": 171,
@@ -3422,7 +3542,8 @@
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 3.6,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r50461569347"
   },
   {
    "i": 172,
@@ -3443,7 +3564,8 @@
    "window": 1.01,
    "ru_sec": 0.79,
    "syl_ru": 3.8,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 173,
@@ -3464,7 +3586,8 @@
    "window": 1.35,
    "ru_sec": 1.13,
    "syl_ru": 3.5,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50461569347"
   },
   {
    "i": 179,
@@ -3485,7 +3608,8 @@
    "window": 4.93,
    "ru_sec": 4.71,
    "syl_ru": 4.5,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50461569347"
   },
   {
    "i": 180,
@@ -3506,7 +3630,8 @@
    "window": 1.21,
    "ru_sec": 0.99,
    "syl_ru": 4.0,
-   "syl": 5.7
+   "syl": 5.7,
+   "pick": "r50461569347"
   },
   {
    "i": 181,
@@ -3527,7 +3652,8 @@
    "window": 1.71,
    "ru_sec": 1.49,
    "syl_ru": 4.7,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r50461569347"
   },
   {
    "i": 182,
@@ -3548,7 +3674,8 @@
    "window": 1.33,
    "ru_sec": 1.11,
    "syl_ru": 4.5,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r50461569347"
   },
   {
    "i": 183,
@@ -3569,7 +3696,8 @@
    "window": 1.39,
    "ru_sec": 1.17,
    "syl_ru": 4.3,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 184,
@@ -3590,7 +3718,8 @@
    "window": 1.34,
    "ru_sec": 1.12,
    "syl_ru": 4.5,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50461569347"
   },
   {
    "i": 185,
@@ -3611,7 +3740,8 @@
    "window": 2.33,
    "ru_sec": 2.11,
    "syl_ru": 4.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50461569347"
   },
   {
    "i": 187,
@@ -3632,7 +3762,8 @@
    "window": 3.19,
    "ru_sec": 2.07,
    "syl_ru": 5.8,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50461569347"
   },
   {
    "i": 188,
@@ -3653,7 +3784,8 @@
    "window": 3.2,
    "ru_sec": 2.98,
    "syl_ru": 1.7,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50461569347"
   },
   {
    "i": 189,
@@ -3674,7 +3806,8 @@
    "window": 4.08,
    "ru_sec": 2.86,
    "syl_ru": 4.9,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 190,
@@ -3695,7 +3828,8 @@
    "window": 2.43,
    "ru_sec": 2.21,
    "syl_ru": 6.8,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50461569347"
   },
   {
    "i": 191,
@@ -3703,20 +3837,21 @@
    "t": 470.856,
    "ru": "Дырочки в носу́?",
    "text": "Burundaki delikler?",
-   "lid": 0.996,
+   "lid": 0.985,
    "src": "canora:elif",
-   "heard": "Burundaki deri kaş.",
+   "heard": "Burundaki delikaj.",
    "clear": 50.0,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.01,
+   "tempo": 1.02,
    "over": 0.0,
    "sec": 1.29,
    "window": 1.29,
    "ru_sec": 1.07,
    "syl_ru": 4.7,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r50489370428"
   },
   {
    "i": 192,
@@ -3737,28 +3872,30 @@
    "window": 2.7,
    "ru_sec": 2.48,
    "syl_ru": 4.0,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r50461569347"
   },
   {
    "i": 193,
    "name": "Барсик",
    "t": 475.008,
    "ru": "Дырка у Топы на варежке?",
-   "text": "Peki eldivendeki delik? Topa, anlat!",
-   "lid": 0.0,
+   "text": "Ya eldivendeki delik?",
+   "lid": 0.319,
    "src": "canora:elif",
-   "heard": "Peki azbandaki delik topağı anlat.",
-   "clear": 60.0,
-   "extra": 2,
+   "heard": "Ya Ed ben de ki Derik.",
+   "clear": 33.3,
+   "extra": 5,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.75,
-   "over": 0.61,
-   "sec": 2.36,
+   "speed": 1.281,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.71,
    "window": 1.75,
    "ru_sec": 1.53,
    "syl_ru": 5.9,
-   "syl": 5.5
+   "syl": 4.7,
+   "pick": "r50489370428"
   },
   {
    "i": 194,
@@ -3779,7 +3916,8 @@
    "window": 2.65,
    "ru_sec": 2.43,
    "syl_ru": 4.9,
-   "syl": 5.3
+   "syl": 5.3,
+   "pick": "r50461569347"
   },
   {
    "i": 195,
@@ -3787,20 +3925,26 @@
    "t": 479.567,
    "ru": "А дырка в снегу, с ушками и хвостом?",
    "text": "Peki karda kulaklı, kuyruklu delik?",
-   "lid": 0.999,
+   "takes": [
+    3.69,
+    3.47
+   ],
+   "lid": 0.998,
    "src": "canora:elif",
-   "heard": "Peki karda kulaklı, kuyruklu derik?",
-   "clear": 80.0,
-   "extra": 1,
+   "mos": 3.69,
+   "heard": "Peki karda kulaklı, kuyruklu delik.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.251,
-   "tempo": 1.02,
+   "speed": 1.333,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.49,
+   "sec": 2.42,
    "window": 2.49,
    "ru_sec": 2.27,
    "syl_ru": 4.8,
-   "syl": 4.8
+   "syl": 5.0,
+   "pick": "r50489370428"
   },
   {
    "i": 196,
@@ -3808,20 +3952,21 @@
    "t": 482.14,
    "ru": "Рон!",
    "text": "Ron!",
-   "lid": 0.701,
+   "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Rönlık içi.",
+   "heard": "Rönnet et",
    "clear": 0.0,
    "extra": 2,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.56,
-   "over": 0.11,
-   "sec": 0.62,
+   "tempo": 1.55,
+   "over": 0.09,
+   "sec": 0.6,
    "window": 0.51,
    "ru_sec": 0.51,
    "syl_ru": 1.9,
-   "syl": 1.6
+   "syl": 1.7,
+   "pick": "r50489370428"
   },
   {
    "i": 198,
@@ -3829,20 +3974,21 @@
    "t": 482.14,
    "ru": "Рон!",
    "text": "Ron!",
-   "lid": 0.257,
+   "lid": 0.753,
    "src": "canora:elif",
-   "heard": "Rahanlık et.",
+   "heard": "Rönlıktır.",
    "clear": 0.0,
-   "extra": 2,
+   "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.51,
-   "over": 0.09,
-   "sec": 0.62,
+   "over": 0.1,
+   "sec": 0.63,
    "window": 0.53,
    "ru_sec": 0.53,
    "syl_ru": 1.9,
-   "syl": 1.6
+   "syl": 1.6,
+   "pick": "r50489370428"
   },
   {
    "i": 200,
@@ -3863,7 +4009,8 @@
    "window": 0.54,
    "ru_sec": 0.54,
    "syl_ru": 1.8,
-   "syl": 1.8
+   "syl": 1.8,
+   "pick": "r50461569347"
   },
   {
    "i": 202,
@@ -3884,7 +4031,8 @@
    "window": 0.52,
    "ru_sec": 0.52,
    "syl_ru": 1.9,
-   "syl": 1.7
+   "syl": 1.7,
+   "pick": "r50461569347"
   },
   {
    "i": 204,
@@ -3894,18 +4042,19 @@
    "text": "Ron!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Röntet",
+   "heard": "Röntek",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.87,
-   "over": 0.19,
-   "sec": 0.61,
+   "tempo": 1.89,
+   "over": 0.18,
+   "sec": 0.6,
    "window": 0.42,
    "ru_sec": 0.42,
    "syl_ru": 2.4,
-   "syl": 1.6
+   "syl": 1.7,
+   "pick": "r50489370428"
   },
   {
    "i": 206,
@@ -3926,7 +4075,8 @@
    "window": 2.9,
    "ru_sec": 2.68,
    "syl_ru": 4.1,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 207,
@@ -3947,7 +4097,8 @@
    "window": 1.45,
    "ru_sec": 1.23,
    "syl_ru": 4.1,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50461569347"
   },
   {
    "i": 208,
@@ -3955,20 +4106,22 @@
    "t": 489.852,
    "ru": "Не знаю кто! Но точно не Пик!",
    "text": "Kim bilmem! Ama Pik değil!",
-   "lid": 0.921,
+   "lid": 0.958,
    "src": "canora:elif",
-   "heard": "Kim bilmem ama pik değeri.",
-   "clear": 80.0,
-   "extra": 1,
+   "mos": 3.51,
+   "heard": "Kim bilmem ama pik değil.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.446,
    "tempo": 1.01,
-   "over": 0.0,
-   "sec": 2.41,
+   "over": 0.02,
+   "sec": 2.44,
    "window": 2.41,
    "ru_sec": 2.19,
    "syl_ru": 3.6,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r50489370428"
   },
   {
    "i": 209,
@@ -3989,7 +4142,8 @@
    "window": 1.27,
    "ru_sec": 1.05,
    "syl_ru": 3.8,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 210,
@@ -4010,28 +4164,35 @@
    "window": 2.01,
    "ru_sec": 1.79,
    "syl_ru": 5.0,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50461569347"
   },
   {
    "i": 211,
    "name": "Пик",
    "t": 495.792,
    "ru": "Нет! Там большие ямы. Давным-давно туда падали камни из космоса.",
-   "text": "Hayır! Orada büyük kraterler var. Çok eskiden uzaydan taşlar düştü.",
-   "lid": 0.999,
+   "text": "Hayır! Orada büyük çukurlar var. Uzaydan taşlar düşmüş.",
+   "takes": [
+    2.91,
+    3.22
+   ],
+   "lid": 0.964,
    "src": "canora:elif",
-   "heard": "Hayır. Orada büyük köterler var. Çok eskiden uzaydan taşlar düştü.",
-   "clear": 90.0,
-   "extra": 1,
+   "mos": 3.22,
+   "heard": "Hayır. Orada büyük çukurlar var. Uzaydan taşlar düşmüş.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.35,
-   "over": 0.17,
-   "sec": 4.18,
+   "tempo": 1.15,
+   "over": 0.02,
+   "sec": 4.03,
    "window": 4.01,
    "ru_sec": 3.79,
    "syl_ru": 5.5,
-   "syl": 4.8
+   "syl": 4.0,
+   "pick": "r50489370428"
   },
   {
    "i": 212,
@@ -4039,20 +4200,22 @@
    "t": 499.886,
    "ru": "Значит, дырки бывают разные! Каждую надо проверять!",
    "text": "Demek deliklerin türü çok! Hepsini kontrol etmeli!",
-   "lid": 0.995,
+   "lid": 0.998,
    "src": "canora:elif",
-   "heard": "Demek dediklerin türü çok. Hepsini kontrol etmeli.",
-   "clear": 85.7,
-   "extra": 1,
+   "mos": 4.12,
+   "heard": "Demek deliklerin türü çok. Hepsini kontrol etmeli.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.394,
-   "tempo": 1.0,
+   "speed": 1.372,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 3.92,
+   "sec": 3.93,
    "window": 3.93,
    "ru_sec": 3.71,
    "syl_ru": 4.0,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50489370428"
   },
   {
    "i": 213,
@@ -4073,7 +4236,8 @@
    "window": 8.51,
    "ru_sec": 7.29,
    "syl_ru": 4.5,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50461569347"
   },
   {
    "i": 214,
@@ -4083,18 +4247,19 @@
    "text": "Bu ay!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Bayit.",
-   "clear": 0.0,
+   "heard": "Bu ayet.",
+   "clear": 50.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.09,
-   "over": 0.01,
-   "sec": 0.79,
+   "tempo": 1.08,
+   "over": 0.0,
+   "sec": 0.78,
    "window": 0.78,
    "ru_sec": 0.56,
    "syl_ru": 3.6,
-   "syl": 2.5
+   "syl": 2.6,
+   "pick": "r50489370428"
   },
   {
    "i": 215,
@@ -4115,7 +4280,8 @@
    "window": 3.58,
    "ru_sec": 1.96,
    "syl_ru": 3.6,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 216,
@@ -4136,7 +4302,8 @@
    "window": 2.65,
    "ru_sec": 2.43,
    "syl_ru": 5.4,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50461569347"
   },
   {
    "i": 217,
@@ -4157,7 +4324,8 @@
    "window": 4.38,
    "ru_sec": 4.17,
    "syl_ru": 3.8,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 218,
@@ -4178,7 +4346,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 3.3,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50461569347"
   },
   {
    "i": 219,
@@ -4199,7 +4368,8 @@
    "window": 3.75,
    "ru_sec": 3.53,
    "syl_ru": 5.1,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50461569347"
   },
   {
    "i": 220,
@@ -4220,7 +4390,8 @@
    "window": 3.63,
    "ru_sec": 3.41,
    "syl_ru": 6.5,
-   "syl": 6.6
+   "syl": 6.6,
+   "pick": "r50461569347"
   },
   {
    "i": 221,
@@ -4241,7 +4412,8 @@
    "window": 2.15,
    "ru_sec": 1.94,
    "syl_ru": 5.7,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50461569347"
   },
   {
    "i": 222,
@@ -4262,7 +4434,8 @@
    "window": 3.28,
    "ru_sec": 3.06,
    "syl_ru": 4.9,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r50461569347"
   },
   {
    "i": 223,
@@ -4283,7 +4456,8 @@
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 4.4,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50461569347"
   },
   {
    "i": 224,
@@ -4304,7 +4478,8 @@
    "window": 4.96,
    "ru_sec": 1.94,
    "syl_ru": 4.1,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 225,
@@ -4325,7 +4500,8 @@
    "window": 3.61,
    "ru_sec": 3.39,
    "syl_ru": 3.2,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50461569347"
   },
   {
    "i": 226,
@@ -4346,7 +4522,8 @@
    "window": 2.81,
    "ru_sec": 2.59,
    "syl_ru": 3.9,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50461569347"
   },
   {
    "i": 227,
@@ -4367,7 +4544,8 @@
    "window": 4.4,
    "ru_sec": 4.18,
    "syl_ru": 3.1,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50461569347"
   },
   {
    "i": 228,
@@ -4388,7 +4566,8 @@
    "window": 2.51,
    "ru_sec": 2.29,
    "syl_ru": 3.9,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50461569347"
   },
   {
    "i": 229,
@@ -4409,7 +4588,8 @@
    "window": 1.83,
    "ru_sec": 1.61,
    "syl_ru": 4.3,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r50461569347"
   },
   {
    "i": 235,
@@ -4430,7 +4610,8 @@
    "window": 6.97,
    "ru_sec": 3.37,
    "syl_ru": 4.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50461569347"
   },
   {
    "i": 236,
@@ -4451,7 +4632,8 @@
    "window": 2.84,
    "ru_sec": 2.62,
    "syl_ru": 4.6,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50461569347"
   },
   {
    "i": 237,
@@ -4472,7 +4654,8 @@
    "window": 7.0,
    "ru_sec": 3.18,
    "syl_ru": 4.7,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50461569347"
   },
   {
    "i": 238,
@@ -4493,7 +4676,8 @@
    "window": 3.01,
    "ru_sec": 2.79,
    "syl_ru": 2.2,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50461569347"
   },
   {
    "i": 239,
@@ -4514,7 +4698,8 @@
    "window": 2.48,
    "ru_sec": 2.26,
    "syl_ru": 3.5,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50461569347"
   },
   {
    "i": 240,
@@ -4522,20 +4707,22 @@
    "t": 590.98,
    "ru": "Некогда! Ам! Ик!",
    "text": "Vakit yok! Hıçkırık tuttu!",
-   "lid": 0.0,
+   "lid": 0.122,
    "src": "canora:elif",
-   "heard": "Vaket yok. Hıçkırık tuttu.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.82,
+   "heard": "Vakit yok. Hıçkırık tuttu.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.161,
+   "speed": 1.181,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 3.08,
    "window": 3.11,
    "ru_sec": 1.99,
    "syl_ru": 2.5,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50489370428"
   },
   {
    "i": 241,
@@ -4556,7 +4743,8 @@
    "window": 3.66,
    "ru_sec": 2.54,
    "syl_ru": 3.1,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50461569347"
   },
   {
    "i": 243,
@@ -4577,7 +4765,8 @@
    "window": 2.52,
    "ru_sec": 2.3,
    "syl_ru": 3.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50461569347"
   },
   {
    "i": 244,
@@ -4598,7 +4787,8 @@
    "window": 2.52,
    "ru_sec": 2.3,
    "syl_ru": 4.3,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50461569347"
   },
   {
    "i": 245,
@@ -4619,7 +4809,8 @@
    "window": 5.52,
    "ru_sec": 3.7,
    "syl_ru": 4.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50461569347"
   },
   {
    "i": 246,
@@ -4640,20 +4831,25 @@
    "window": 8.25,
    "ru_sec": 6.73,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r50461569347"
   }
  ],
  "mos_avg": 3.66,
  "takes": 2,
  "qrise": 0.0,
  "q_rise": [],
+ "picks": {
+  "r50461569347": 154,
+  "r50489370428": 36
+ },
  "lid_avg": 0.85,
  "lid_by_hero": {
-  "Барсик": 0.78,
+  "Барсик": 0.8,
   "Пик": 0.94,
-  "Рон": 0.84,
-  "Топа": 0.87,
-  "Филя": 0.82
+  "Рон": 0.83,
+  "Топа": 0.85,
+  "Филя": 0.84
  },
  "natref": [
   "Барсик",
