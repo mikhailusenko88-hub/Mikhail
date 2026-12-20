@@ -1,7 +1,9 @@
-# 2026-12-20 market-scan 2 — азербайджанский и персидский
-scan:search:ailə qrupu yazışma shorts @AZ
-scan:search:anamla yazışma shorts @AZ
-scan:search:چت خانوادگی خنده دار shorts @IR
-scan:search:چت با مامان shorts @AF
-@Chat_plot-m9m
-@YaziyorMesaj
+# 2026-12-20 en-scan — что растёт в английских Shorts (для Plot Twist Texts)
+scan:search-month:text message story shorts @US
+scan:search-month:funny texts from parents shorts @US
+scan:search-month:family group chat shorts @US
+scan:search-month:riddle shorts @US
+scan:search-month:spot the difference shorts @US
+scan:search-month:would you rather shorts @US
+scan:search-month:guess the emoji shorts @US
+scan:search-month:only geniuses can solve shorts @US
