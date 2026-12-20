@@ -1,11 +1,12 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-20 12:28 UTC
+Проверено: 2026-12-20 21:42 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-20 17:00 · 1 просм. · У друга уборка… но он онлайн 😂 | Busy Cleaning #Shorts · UfdN2CkaXjM
 - 2026-12-19 17:00 · 1 просм. · Удалил доставку ради экономии 😂 | Saving Money #Shorts · t-Mt5pVC6f0
-- 2026-12-18 17:00 · 910 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
+- 2026-12-18 17:00 · 924 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
 - 2026-12-17 15:00 · 60 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - 2026-12-16 15:00 · 28 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
 - 2026-12-15 15:00 · 30 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
@@ -18,9 +19,9 @@
 - 2026-12-08 15:00 · 242 просм. · Однажды ты поймёшь, почему стало так тихо… 🤍 | When Silence Becomes Peace #Shorts · TI-js-I6gf4
 - 2026-12-07 15:00 · 380 просм. · Ты поймёшь это, когда перестанешь спешить… 🤍 | Slow Down & Feel Life #Shorts · 604EboPRh4w
 - 2026-12-06 15:00 · 434 просм. · Иногда счастье — это всего один вопрос… 🤍 | How Was Your Day? #Shorts · F2hAAUoqt-o
-- 2026-12-04 21:00 · 926 просм. · И всё, не усложняйте! 😂 3 ситуации, в которых ты узнаешь себя | #Shorts · RjoWc7HFrrk
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · У друга уборка… но он онлайн 😂 | Busy Cleaning #Shorts · UfdN2CkaXjM
 - ? · Удалил доставку ради экономии 😂 | Saving Money #Shorts · t-Mt5pVC6f0
 - ? · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
 - ? · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
@@ -50,4 +51,3 @@
 - ? · И всё, не усложняйте! 😂 Если понял эти 3 шутки — мы точно земляки! #Shorts · 2eC5KtLp4ks
 - ? · Если ты понял эти 3 шутки — мы точно земляки! 😂🤫 #Shorts · jAv94j7s7Ws
 - ? · Это не лень, это стратегия! 😂 3 жизненные шутки | #Shorts · uQL-GgpFLw4
-- ? · Взрослая жизнь — это отдельный вид юмора 😂 | 3 жизненные шутки #Shorts · TXuIY-vYzRE

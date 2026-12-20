@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20 05:11",
- "ok": 61,
+ "checked": "2026-12-20 21:42",
+ "ok": 68,
  "total": 68,
  "channels": {
   "Маша и Медведь": {
@@ -12,8 +12,8 @@
   "Фиксики (новые серии)": {
    "market": "RU",
    "id": "UCh4LXQWe5NG1gCcZxZLMd7Q",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Фиксики": {
    "market": "RU",
@@ -24,8 +24,8 @@
   "Смешарики": {
    "market": "RU",
    "id": "UC5A-Wp9ujcr5g9sYagAafEA",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Три кота": {
    "market": "RU",
@@ -60,8 +60,8 @@
   "Жила-была Царевна": {
    "market": "RU",
    "id": "UC_sl0iB9sVbKmc7YJdQA78w",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Малышарики": {
    "market": "RU",
@@ -72,8 +72,8 @@
   "Лунтик": {
    "market": "RU",
    "id": "UCdgDIIKpFlpHB1L0LZnh5EQ",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Тима и Тома": {
    "market": "RU",
@@ -180,8 +180,8 @@
   "Мультфильмы Енота": {
    "market": "RU",
    "id": "UCtzxSDCAc7al2eSzV7fJxgQ",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Шоу 3 кота": {
    "market": "RU",
@@ -294,8 +294,8 @@
   "Little Baby Bum": {
    "market": "EN",
    "id": "UCKAqou7V9FAWXpZd9xtOg3Q",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "ChuChu TV": {
    "market": "EN",
@@ -354,8 +354,8 @@
   "Masha y el Oso": {
    "market": "ES",
    "id": "UCuSo4gcgxJRf4Bzu43wwVyg",
-   "http": 503,
-   "n": 0
+   "http": 200,
+   "n": 15
   },
   "Masha e o Urso": {
    "market": "PT",
