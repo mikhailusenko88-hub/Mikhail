@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "284",
- "videos": "119",
+ "subs": "293",
+ "videos": "121",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -16,6 +16,30 @@
  ],
  "last": [
   {
+   "id": "2Dn0zuJgnbc",
+   "title": "🍞 ЖИВОТ БУРЧИТ?! Кто урчит в животе | Кот Барсик | Новая серия 66",
+   "published": "2026-12-20T06:30:02Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M35S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "u6Urgp57uI8",
+   "title": "🐱 БАРСИК ЗАВОДНОЙ?! Как мурлычут кошки | Кот Барсик | Новая серия 65",
+   "published": "2026-12-20T00:01:00Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M38S",
+   "views": 390,
+   "likes": 0
+  },
+  {
    "id": "SlZLejJc4P4",
    "title": "🍦 СНЕЖНОЕ МОРОЖЕНОЕ?! Можно ли есть снег | Кот Барсик | Новая серия 64",
    "published": "2026-12-19T06:30:30Z",
@@ -24,7 +48,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M16S",
-   "views": 0,
+   "views": 1,
    "likes": 0
   },
   {
@@ -36,8 +60,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT24M36S",
-   "views": 0,
-   "likes": 0
+   "views": 2,
+   "likes": 1
   },
   {
    "id": "UvkxKKit2s4",
@@ -48,8 +72,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M24S",
-   "views": 1,
-   "likes": 0
+   "views": 3,
+   "likes": 1
   },
   {
    "id": "fPUPo6ksDEI",
@@ -60,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT31S",
-   "views": 22,
+   "views": 26,
    "likes": 0
   },
   {
@@ -68,7 +92,7 @@
    "title": "🌲 ЁЛКА НЕ МЁРЗНЕТ?! Секрет зелёных иголок | Кот Барсик | Новая серия 79",
    "published": "2026-12-18T12:50:50Z",
    "privacy": "private",
-   "publishAt": "2026-12-27T00:00:00Z",
+   "publishAt": "2026-12-29T06:30:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT9M52S",
@@ -80,7 +104,7 @@
    "title": "🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78",
    "published": "2026-12-18T12:49:16Z",
    "privacy": "private",
-   "publishAt": "2026-12-26T06:30:00Z",
+   "publishAt": "2026-12-28T06:30:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT10M11S",
@@ -96,7 +120,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M35S",
-   "views": 2426,
+   "views": 2456,
    "likes": 9
   },
   {
@@ -116,7 +140,7 @@
    "title": "🧀 КТО ПРОГРЫЗ СЫР?! Барсик ищет три улики | Кот Барсик | Новая серия 77",
    "published": "2026-12-17T16:31:53Z",
    "privacy": "private",
-   "publishAt": "2026-12-26T00:00:00Z",
+   "publishAt": "2026-12-27T00:00:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT10M19S",
@@ -128,7 +152,7 @@
    "title": "⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76",
    "published": "2026-12-17T15:09:12Z",
    "privacy": "private",
-   "publishAt": "2026-12-25T06:30:00Z",
+   "publishAt": "2026-12-26T00:00:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
@@ -144,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 53,
+   "views": 47,
    "likes": 1
   },
   {
@@ -152,7 +176,7 @@
    "title": "🫖 КТО СВИСТИТ НА КУХНЕ?! Барсик и друзья ловят свистуна | Кот Барсик | Новая серия 75",
    "published": "2026-12-17T10:00:15Z",
    "privacy": "private",
-   "publishAt": "2026-12-25T00:00:00Z",
+   "publishAt": "2026-12-25T06:30:00Z",
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
@@ -204,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M8S",
-   "views": 2043,
+   "views": 2057,
    "likes": 3
   },
   {
@@ -216,8 +240,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 68,
-   "likes": 2
+   "views": 77,
+   "likes": 3
   },
   {
    "id": "Uk2dbTMvGhU",
@@ -229,30 +253,6 @@
    "category": "1",
    "dur": "PT8M28S",
    "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "Xm-tG5YkPy8",
-   "title": "🐶 НОС МОКРЫЙ?! Секрет собачьего носа | Кот Барсик | Новая серия 68",
-   "published": "2026-12-16T06:36:53Z",
-   "privacy": "private",
-   "publishAt": "2026-12-21T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M52S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "b9LCt7QShSs",
-   "title": "🔔 У КОЛОКОЛЬЧИКА ЯЗЫЧОК?! Кто там звенит внутри | Кот Барсик | Новая серия 58",
-   "published": "2026-12-16T06:30:24Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M22S",
-   "views": 45,
    "likes": 0
   }
  ]
