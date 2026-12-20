@@ -1,0 +1,29 @@
+ОФОРМЛЕНИЕ КАНАЛА: описание 457 знаков, ключевые слова: да, баннер: да
+
+Название: Bizim Aile Grubu
+Адрес: @bizimailegrubu
+Ссылка: https://www.youtube.com/channel/UCCovjC-H0G_Lt8P6rGYQEEA
+Страна: — НЕ УКАЗАНА
+Ключевые слова: — нет
+Для детей: None (сам указал: None)
+Фото: https://yt3.ggpht.com/ytc/AIdro_k72kUK-NdEdKfvEjJEUjhKu5jOpxP8mcXuVAfdnchHTvhLLwVeyihENTDtYpKNM5EVmA=s800-c-k-c0x00ffffff-no-rj
+Шапка: — нет
+Подписчики: 0 · роликов: 0
+Описание:
+— пусто
+
+--- журнал (время Турции) ---
+15:33:12 режим branding, событие push
+15:33:12 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+15:33:15 баннер: 200 {
+  "kind": "youtube#channelBannerResource",
+  "etag": "0QHz1BBQ8c6WqpL-kY-zKgN_Rc8",
+  "url": "https://yt3.googleusercontent.com/14eyCgt3IIPFDE_rtcfK4xueqa9UdSBaONYxa5NojDn2H2XjcSv9rWazi6aqfbdXR3kt0R
+15:33:16 канал: 200 {
+  "kind": "youtube#channel",
+  "etag": "loP-MCCWBxu9UUJu3U8DcI7_v-o",
+  "id": "UCCovjC-H0G_Lt8P6rGYQEEA",
+  "brandingSettings": {
+    "channel": {
+      "title": "Bizim Aile Grubu",
+      "description": "Bizim Aile Grubu 😂 — her evde olan mesajlaşmalar!\n\nAnnenin «Yemek yedin mi?», babanın «Kombi
