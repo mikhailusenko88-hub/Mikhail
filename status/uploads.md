@@ -12,3 +12,4 @@
 | 2026-12-19 | 1 | №12 | kg_eje_koynok | https://youtube.com/shorts/1VABAc0H1o0 | public |
 | 2026-12-19 | 2 | №13 | kg_ata_wifi | https://youtube.com/shorts/FtBAMHY43pI | public |
 | 2026-12-19 | 3 | №14 | kg_chata_tiktok | https://youtube.com/shorts/_5KDd3Z8OHA | public |
+| 2026-12-20 | 1 | №15 | kg_kaynene_eshik | https://youtube.com/shorts/TjnNsdFVNFY | public |
