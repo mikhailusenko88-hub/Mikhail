@@ -38,7 +38,8 @@
   "en_p_finals",
   "en_kid_calculator",
   "en_p_miles",
-  "en_doorbell"
+  "en_doorbell",
+  "en_p_veggies"
  ],
  "history": [
   {
@@ -313,6 +314,13 @@
    "key": "en_doorbell",
    "link": "https://youtube.com/shorts/m27u-71dwW4",
    "at": "2026-12-20 04:26"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 2,
+   "key": "en_p_veggies",
+   "link": "https://youtube.com/shorts/1jvFb8YrsAs",
+   "at": "2026-12-20 13:59"
   }
  ]
 }
