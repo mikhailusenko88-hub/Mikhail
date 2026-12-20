@@ -1,0 +1,3 @@
+# 2026-12-20 — первый запуск: вход в канал (код в status/login.txt)
+mode: login
+then: none

@@ -1,0 +1,52 @@
+name: Bizim Aile Grubu — семейные переписки (Турция)
+
+on:
+  schedule:
+    - cron: "22 9 * * *"    # 12:22 Турции → ролик к 13:00
+    - cron: "47 9 * * *"    # повтор, если GitHub пропустил
+    - cron: "22 14 * * *"   # 17:22 Турции → к 18:00
+    - cron: "47 14 * * *"
+    - cron: "22 17 * * *"   # 20:22 Турции → к 21:00 (вечер)
+    - cron: "47 17 * * *"
+  push:
+    branches: [tr-chat]
+    paths: [request.txt]
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "extra — ещё один ролик сейчас; schedule — как по расписанию (так зовёт будильник с сервера)"
+        type: choice
+        options: [extra, schedule]
+        default: schedule
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tr-chat
+  cancel-in-progress: false
+
+jobs:
+  chat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tr-chat
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Подготовка
+        run: bash ci_setup.sh
+      - name: Переписка / вход
+        env:
+          FLAGBALL_YT: ${{ secrets.FLAGBALL_YT }}
+          TR_YT: ${{ secrets.TR_YT }}
+          EVENT: ${{ github.event_name }}
+          IN_KIND: ${{ inputs.kind }}
+        run: python tr_run.py
+      - name: Сохранить состояние и отчёт
+        if: always()
+        run: bash ci_commit.sh
