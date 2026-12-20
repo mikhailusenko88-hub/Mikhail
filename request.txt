@@ -1,9 +1,5 @@
-# 2026-12-20 en-scan — что растёт в английских Shorts (для Plot Twist Texts)
-scan:search-month:text message story shorts @US
-scan:search-month:funny texts from parents shorts @US
-scan:search-month:family group chat shorts @US
-scan:search-month:riddle shorts @US
-scan:search-month:spot the difference shorts @US
-scan:search-month:would you rather shorts @US
-scan:search-month:guess the emoji shorts @US
-scan:search-month:only geniuses can solve shorts @US
+# 2026-12-20 en-scan 2 — как устроены быстрые английские каналы
+@Harrytxt
+@BaitzLore
+@TextMishaps
+info:SrTBjiatxHU
