@@ -13,3 +13,4 @@
 | 2026-12-19 | 2 | №13 | kg_ata_wifi | https://youtube.com/shorts/FtBAMHY43pI | public |
 | 2026-12-19 | 3 | №14 | kg_chata_tiktok | https://youtube.com/shorts/_5KDd3Z8OHA | public |
 | 2026-12-20 | 1 | №15 | kg_kaynene_eshik | https://youtube.com/shorts/TjnNsdFVNFY | public |
+| 2026-12-20 | 2 | №16 | kg_dos_ysykkol | https://youtube.com/shorts/1c6NlQftqk8 | public |
