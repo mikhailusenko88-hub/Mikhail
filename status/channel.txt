@@ -1,14 +1,14 @@
-ОФОРМЛЕНИЕ КАНАЛА: описание 462 знаков, ключевые слова: да, баннер: да
+ОФОРМЛЕНИЕ КАНАЛА: описание 468 знаков, ключевые слова: да, баннер: да
 
 Название: Ghar Ki Chat
 Адрес: @gharkichathindi
 Ссылка: https://www.youtube.com/channel/UCCRN6OoNQydbry0DY2JHLiw
-Страна: KZ
+Страна: IN
 Ключевые слова: "ghar ki chat" "family chat" "whatsapp chat" "chat story" "funny chat" hinglish "saas bahu" "mummy papa" "family group" "hindi comedy" "desi family" shorts
 Для детей: None (сам указал: None)
 Фото: https://yt3.ggpht.com/EbQ-raf0PE6VkV11ereAOPcRjAN_1kfjpJBcZZXf8UIWHc0s4WLzT7oUA-mohq3_idnpY0Xj=s800-c-k-c0x00ffffff-no-rj
 Шапка: есть
-Подписчики: 4 · роликов: 19
+Подписчики: 6 · роликов: 36
 Описание:
 Ghar Ki Chat 😂 — har ghar ki family chats!
 
@@ -22,18 +22,19 @@ Sab chats aur kirdaar kaalpanik hain — bas hasne ke liye.
 
 #gharkichat #familychat #chatstory #funnychat #hinglish
 
+
 --- журнал (время Индии) ---
-04:04:11 режим branding, событие push
-04:04:11 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-04:04:12 баннер: 200 {
+18:30:44 режим branding, событие push
+18:30:45 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+18:30:46 баннер: 200 {
   "kind": "youtube#channelBannerResource",
-  "etag": "9cPOKVKbnhiIMLsPIyBgOZJ8HKc",
-  "url": "https://yt3.googleusercontent.com/SShQRyNvwZ8jgLVfhzzlk-9ptoCbuioTlHrEW1pQ1fR-wRoK4kSrC1mKcXs0dhASDm70uo
-04:04:13 канал: 200 {
+  "etag": "sMqf4L8qKiFykp5A-leG-jIL8X4",
+  "url": "https://yt3.googleusercontent.com/8Oje9AiAqvZsVGAvSFhJvm29yij6eF325A7OazsnP9pFlxfYNxTr3GnaoEIac1hLeRnJ0o
+18:30:47 канал: 200 {
   "kind": "youtube#channel",
-  "etag": "YkkiJ_Q-Pvj_UwF92PrS3LU0ZWk",
+  "etag": "kzitKxus0Ih8VAd1SjFSjCfQuSc",
   "id": "UCCRN6OoNQydbry0DY2JHLiw",
   "brandingSettings": {
     "channel": {
       "title": "Ghar Ki Chat",
-      "description": "Ghar Ki Chat 😂 — har ghar ki family chats!\n\nMummy ka \"khana khaya?\", Papa ke good morning forw
+      "description": "Yaari Chat 😂 — dosti, pyaar aur padhai ki sabse funny WhatsApp chats!\n\nBestie ki roasting, crush
