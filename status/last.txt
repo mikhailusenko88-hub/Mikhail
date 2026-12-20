@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-20 слот 2: переписка №55 uz_oyi_bilet https://youtube.com/shorts/EyZ2l0GPNUs, за 41 с
+ВЫЛОЖЕНО 2026-12-20 слот 3: переписка №56 uz_sevgi_rashk https://youtube.com/shorts/OEIBpc9yriU, за 27 с
 
 {
- "title": "Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Yangi yilga kelasanmi, bolam?\n— Oyi, ishim juda koʻp\n— Qoʻshnining oʻgʻli ham Koreyadan keladi\n— …Mayli, men ham kelaman\n— Biletingni allaqachon olib qoʻydim ❤️\n\nПереписка (перевод):\n— Приедешь на Новый год, сынок?\n— Мам, у меня очень много работы\n— Соседский сын тоже из Кореи приезжает\n— …Ладно, я тоже приеду\n— Я тебе уже купила билет ❤️\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nSevgilim bilan yozishma 🙂\n\n— Kim bilan yozishyapsan?\n— Hech kim bilan\n— Unda nega onlaynsan? 😠\n— Video koʻryapman\n— Qanaqa video?\n— Yozishmalar haqida 😅\n— Menga ham yubor 🙂\n\nПереписка (перевод):\n— С кем переписываешься?\n— Ни с кем\n— Тогда почему ты онлайн? 😠\n— Видео смотрю\n— Какое видео?\n— Про переписки 😅\n— Мне тоже скинь 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:34 режим publish, событие workflow_dispatch
-16:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:35:57 комментарии: роликов просмотрено: 15, комментариев: 109
-16:35:57 комментариев новых: 7, просьб: 0
-16:35:59   переписка uz_oyi_bilet: 5 сообщений, ролик 15.1 с
-16:36:12 переписка uz_oyi_bilet отрендерена за 15 с
-16:36:12 переписка №55: uz_oyi_bilet (chat/uz_oyi_bilet.mp4, 1.6 МБ)
-16:36:14 YouTube: https://youtube.com/shorts/EyZ2l0GPNUs
-16:36:15 в плейлисте
-16:36:15 статус: public uploaded
+19:36:00 режим publish, событие workflow_dispatch
+19:36:00 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:07 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+19:36:10   переписка uz_sevgi_rashk: 7 сообщений, ролик 15.7 с
+19:36:24 переписка uz_sevgi_rashk отрендерена за 17 с
+19:36:24 переписка №56: uz_sevgi_rashk (chat/uz_sevgi_rashk.mp4, 2.8 МБ)
+19:36:26 YouTube: https://youtube.com/shorts/OEIBpc9yriU
+19:36:27 в плейлисте
+19:36:27 статус: public uploaded

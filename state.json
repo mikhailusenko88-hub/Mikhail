@@ -2483,6 +2483,16 @@
    "link": "https://youtube.com/shorts/EyZ2l0GPNUs",
    "title": "Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 3,
+   "league": "chat",
+   "no": 56,
+   "final": false,
+   "link": "https://youtube.com/shorts/OEIBpc9yriU",
+   "title": "Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3692,7 +3702,8 @@
   "uz_guruh_dada_adashdi",
   "uz_oyi_non",
   "uz_kelin_sir",
-  "uz_oyi_bilet"
+  "uz_oyi_bilet",
+  "uz_sevgi_rashk"
  ],
  "long_done": [
   "toy_1"
