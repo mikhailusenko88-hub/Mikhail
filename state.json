@@ -1,7 +1,8 @@
 {
  "chat_done": [
   "tr_anne_yemek",
-  "tr_baba_kombi"
+  "tr_baba_kombi",
+  "tr_kayinvalide_pilav"
  ],
  "history": [
   {
@@ -23,6 +24,16 @@
    "title": "Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-20 17:21 МСК"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 3,
+   "key": "tr_kayinvalide_pilav",
+   "no": 3,
+   "link": "https://youtube.com/shorts/wm7dSttpXFo",
+   "title": "Kayınvalidem: «Pilavı nasıl yapıyorsun?» 🙈 Gelin ve Kayınvalide #shorts",
+   "pl": true,
+   "at": "2026-12-20 20:21 МСК"
   }
  ]
 }
