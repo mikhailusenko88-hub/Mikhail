@@ -1,0 +1,99 @@
+{
+ "build": "77b",
+ "lang": "ja",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "ja",
+ "src": {
+  "engine": "kokoro",
+  "lang": "j",
+  "voice": "jf_alpha"
+ },
+ "fit": 0.9993,
+ "gain_music": 0.2315,
+ "gain_voice": 0.5853,
+ "lufs": -15.3,
+ "dur": 618.5,
+ "lines": 2,
+ "done": 2,
+ "clear_avg": 100.0,
+ "low": [],
+ "stretched": [
+  207,
+  209
+ ],
+ "over": [
+  209
+ ],
+ "minutes": 2.7,
+ "syl_ru": 3.9,
+ "syl": 4.8,
+ "len_ratio": 1.27,
+ "fast": [],
+ "rows": [
+  {
+   "i": 207,
+   "name": "Топа",
+   "t": 488.326,
+   "ru": "Кто прогрыз луну?!",
+   "text": "だれが、かじったの？！",
+   "lid": 0.998,
+   "words": 100.0,
+   "src": "kokoro:jf_alpha",
+   "mos": 3.85,
+   "heard": "誰がかじったの。",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.0,
+   "tempo": 1.29,
+   "over": 0.0,
+   "sec": 1.45,
+   "window": 1.45,
+   "ru_sec": 1.23,
+   "syl_ru": 4.1,
+   "syl": 5.5
+  },
+  {
+   "i": 209,
+   "name": "Пик",
+   "t": 492.345,
+   "ru": "Спасибо, Рон!",
+   "text": "ありがと、ロン！",
+   "takes": [
+    2.3,
+    2.59
+   ],
+   "lid": 0.974,
+   "words": 100.0,
+   "src": "kokoro:jf_alpha",
+   "mos": 2.59,
+   "heard": "ありがとろん。",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 0.88,
+   "tempo": 1.45,
+   "over": 0.15,
+   "sec": 1.42,
+   "window": 1.27,
+   "ru_sec": 1.05,
+   "syl_ru": 3.8,
+   "syl": 4.2
+  }
+ ],
+ "mos_avg": 3.22,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 0.99,
+ "lid_by_hero": {
+  "Пик": 0.97,
+  "Топа": 1.0
+ },
+ "natref": [
+  "Пик",
+  "Рон"
+ ],
+ "words_avg": 100.0
+}
