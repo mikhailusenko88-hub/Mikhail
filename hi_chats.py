@@ -12,8 +12,8 @@ from pathlib import Path
 import hi_chat_bank as bank
 
 BASE = Path(__file__).resolve().parent
-UI = {"mark": "GHAR KI CHAT", "online": "online", "typing": "typing…",
-      "ask": "Aapke ghar mein bhi aisa hota hai? Comment karo",
+UI = {"mark": "YAARI CHAT", "online": "online", "typing": "typing…",
+      "ask": "Apne us dost ko tag karo! Comment karo",
       "labels": {"call": "Missed call", "deleted": "This message was deleted"},
       # H67 (15.12.2026, Михаил: «чтобы чат начинался быстрее»): первое сообщение с первого кадра, крупнее шрифт,
       # сверху строка-крючок (часть названия до « | »). Откат — убрать эти три ключа и hook в render_one.
@@ -25,6 +25,12 @@ MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 TAGS = ["funny whatsapp chat", "whatsapp chat story", "family chat", "mummy chat", "saas bahu", "hindi comedy",
         "desi family", "indian mom", "family group chat", "hinglish", "chat story", "shorts"]
 HASH = "#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts"
+# 20.12.2026: канал «Yaari Chat» — молодёжные переписки (ключи hi_y_*): свои хэштеги, теги, призыв, строка на хинди
+HASH_Y = "#funnychat #whatsappchat #hindichat #dosti #crush #comedy #hindi #shorts"
+TAGS_Y = ["funny whatsapp chat", "funny chat", "hindi chat", "whatsapp chat story", "dosti", "best friend",
+          "crush", "college life", "hostel life", "exam", "hinglish", "hindi comedy", "shorts"]
+DEV_Y = " | मज़ेदार चैट"
+DEV_LINE_Y = "दोस्ती, प्यार और पढ़ाई की मज़ेदार चैट 😂 रोज़ नई चैट — सब्सक्राइब करें!"
 # 15.12.2026 (Михаил: «чтобы Индию контент цеплял, а не другие страны»): почти половина просмотров шла не из Индии.
 # Язык ролика YouTube узнаёт по названию, описанию и субтитрам — хинглиш латиницей похож на английский, поэтому
 # в название и описание добавлена строка на деванагари (хинди), а у ролика — язык и язык звука «hi».
@@ -62,15 +68,19 @@ def meta(key):
         body = "\n".join((f"{m[2]}: " if len(m) > 2 else "Main: ") + _plain(m[1]) for m in c["msgs"])
     else:
         body = "\n".join(("Main: " if m[0] == "me" else f"{c['who']}: ") + _plain(m[1]) for m in c["msgs"])
+    if key.startswith("hi_y_"):
+        desc = (f"{c['title']}\n{DEV_LINE_Y}\n\n{body}\n\n"
+                "Apne us dost ko tag karo 😂 Comment karo 👇\nRoz nayi chat — subscribe karo! 🔔\n\n" + HASH_Y)
+        return {"title": title_of(c, young=True), "description": desc, "tags": TAGS_Y, "category": "23"}
     desc = (f"{c['title']}\n{DEV_LINE}\n\n{body}\n\n"
             "Aapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n" + HASH)
     return {"title": title_of(c), "description": desc, "tags": TAGS, "category": "23"}
 
 
-def title_of(c):
+def title_of(c, young=False):
     """Название + строка на деванагари (если влезает в 100 знаков) + #shorts."""
     low = c["title"].lower()
-    dev = next((v for k, v in DEV.items() if k in low), " | देसी फैमिली चैट")
+    dev = DEV_Y if young else next((v for k, v in DEV.items() if k in low), " | देसी फैमिली चैट")
     t = c["title"] + dev + " #shorts"
     return t if len(t) <= 100 else (c["title"] + " #shorts")[:100]
 

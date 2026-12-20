@@ -2786,7 +2786,392 @@ for _k in OLD_1812:
 DONE_1812 = ["hi_mummy_maggi", "hi_saas_mehmaan", "hi_group_ladoo", "hi_papa_ac", "hi_mummy_marks", "hi_dadi_forward", "hi_biwi_sale", "hi_papa_voice", "hi_mummy_dost", "hi_bhai_wifi", "hi_nani_halka", "hi_chachi_salary", "hi_didi_lipstick", "hi_papa_upi", "hi_saas_daal", "hi_dadi_haldi", "hi_papa_match", "hi_mummy_hostel", "hi_saas_remote", "hi_group_shaadi", "hi_dadi_videocall", "hi_mummy_chawal", "hi_biwi_diet", "hi_saas_bluetick", "hi_mummy_google", "hi_papa_bill", "hi_didi_photographer", "hi_dadi_youtube", "hi_saas_kangan", "hi_mummy_kurkure"]
 
 
-SEASON = {"hi_xmas_dadi": "2026-12-25", "hi_ny_resolution": "2026-12-31", "hi_ny_mummy": "2026-12-31",
+
+# ───────── партия 20.12.2026: «Yaari Chat» — молодёжные переписки (друзья, краш, учёба) ─────────
+# Михаил 20.12: «6 подписчиков так и висят… тему менять или что?» → да, молодёжная, канал — «Yaari Chat».
+# Почему: хиты индийских переписок сейчас — друзья, любовь, учёба (TYPOCRAZE «behas karegi kya mere saath» 311 тыс.
+# за сутки, Chat wala «kyo nahi ho rahi padhai» 318 тыс., Typing Tales «Definition of Love», «Proposed to my crush»);
+# семейные (мамы, сас, Dadi) у нас — ~1 тыс. на ролик. Названия — по-английски, как у лидеров: «… | Funny WhatsApp Chat».
+NAMES.update({"Aman": (70, 150, 80), "Sid": (60, 110, 180), "Neha": (200, 90, 140), "Sir": (120, 120, 140)})
+COL.update({"crush": (220, 110, 150), "gf": (196, 110, 160), "teacher": (120, 120, 140)})
+
+chat("hi_y_bhaiya", "Riya", "R", "crush", "My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat", """
+> Hey Riya! Kaisi ho? :smile:
+< Theek
+> Kal free ho?
+< Haan
+> Movie chalein? :love:
+< Haan, Rakhi pe ghar aa jaana, saath mein dekhenge :smile:
+""")
+
+chat("hi_y_goa", "Goa Plan 2027", "G", "group", "Goa plan with friends 😭 | Funny WhatsApp Chat", """
+<Aman> Goa chalein? :love:
+<Sid> Pakka!
+<Neha> Main bhi!
+> Kab?
+<Aman> Jab sabke paas paise honge
+<Sid> Matlab 2035 ka plan hai :sweat:
+""")
+
+chat("hi_y_syllabus", "Aman", "A", "frnd", "Night before exam 💀 | Funny WhatsApp Chat", """
+< Bhai kal exam hai, kitna padha?
+> Index padh liya :smile:
+< Main cover page tak pahuncha
+> Naam likh liya?
+< Haan. Spelling check kar raha hoon :sweat:
+""")
+
+chat("hi_y_notes", "Riya", "R", "crush", "I confessed… she asked for my notes 😭 | Funny WhatsApp Chat", """
+> Riya, ek baat bolni hai
+< Bolo
+> Tum mujhe bahut achhi lagti ho :love:
+< Aww
+< Mujhe bhi tumhare notes bahut achhe lagte hain :smile:
+< Kal bhej dena, exam hai
+""")
+
+chat("hi_y_udhaar", "Aman", "A", "frnd", "Friend asked for money again 💀 | Funny WhatsApp Chat", """
+< Bhai 500 dena, kal lauta dunga
+> Pichle mahine wale 500?
+< Wo toh dosti ka tax tha :smile:
+> Aur ye?
+< Ye dosti ka GST :rofl:
+""")
+
+chat("hi_y_fees", "Papa", "P", "dad", "Asked Papa for coaching fees 💀 | Funny WhatsApp Chat", """
+> Papa, coaching ki fees bharni hai
+< Kitni?
+> 50,000
+< Itne mein toh main tumhe khud padha deta :angry:
+> Physics?
+< ...Fees bhej di :sweat:
+""")
+
+chat("hi_y_late", "Simran", "S", "gf", "1 hour late for date… my excuse 💀 | Funny WhatsApp Chat", """
+< 5 baje milna tha. 6 baj gaye :angry:
+> Traffic tha baby :sweat:
+< Tum ghar se 2 minute door rehte ho
+> Isliye toh. Ghar ke saamne hi traffic tha
+< Jhooth ki bhi limit hoti hai :angry:
+> Limit bhi traffic mein phasi hai :sweat:
+""")
+
+chat("hi_y_project", "Project Group", "P", "group", "Group project reality 😂 | Funny WhatsApp Chat", """
+<Neha> Project kal submit hai. Kisne kya kiya?
+<Aman> Maine group banaya :smile:
+<Sid> Maine group ka naam rakha
+> Maine group ki DP lagayi
+<Neha> Matlab project maine akele kiya?
+<Aman> Haan, isliye tera naam sabse upar likhenge :love:
+""")
+
+chat("hi_y_dp", "Aman", "A", "frnd", "Asked bestie about my new DP 💀 | Funny WhatsApp Chat", """
+< Bhai nayi DP lagayi?
+> Haan, kaisi hai? :smile:
+< Achhi hai
+< Filter ne bahut mehnat ki hai :rofl:
+> Block kar raha hoon
+< Unblock karke batana, roast abhi baaki hai :smile:
+""")
+
+chat("hi_y_kuchnahi", "Simran", "S", "gf", "When she says 'kuch nahi hua' 💀 | Funny WhatsApp Chat", """
+< Kuch nahi hua :angry:
+> Pakka?
+< Haan
+> Toh main so jaun?
+< Haan, so jao :angry:
+> Good night baby :love:
+< Itni jaldi so gaye?? Tumhe meri parwah hi nahi :angry:
+""")
+
+chat("hi_y_pass", "Aman", "A", "frnd", "Passed by 1 mark 💀 | Funny WhatsApp Chat", """
+< Bhai result dekha?
+> Haan
+< Kitne aaye?
+> Pass ho gaya :love:
+< Badhai!! Kitne se?
+> 1 number se :sweat:
+< Wo 1 number bhi sir ne daya karke diya hoga :rofl:
+""")
+
+chat("hi_y_mess", "Sid (roommate)", "S", "bro", "Hostel mess paneer 😭 | Funny WhatsApp Chat", """
+< Bhai aaj mess mein paneer hai!
+> Sach mein?? :love:
+< Haan
+> Main aa raha hoon
+< Ruk. Pehle paneer dhundhna padega, sabzi mein kahin chhupa hai :sweat:
+""")
+
+chat("hi_y_proxy", "Aman", "A", "frnd", "Gave proxy for my friend 💀 | Funny WhatsApp Chat", """
+< Bhai meri proxy laga dena
+> Pakka
+< Lagayi?
+> Haan. Sir ne bola «Aman present»
+< Badhiya!
+> Phir sir ne bola «Aman, board pe aake sawal solve karo» :sweat:
+""")
+
+chat("hi_y_sir", "Sharma Sir", "S", "teacher", "Coaching sir surprise test 💀 | Funny WhatsApp Chat", """
+< Kal test hai. Taiyaari?
+> Full sir :smile:
+< Formula batao: v = u + ?
+> at, sir
+< Aur s = ?
+> Sir mera network kharab ho raha hai :sweat:
+< [call]
+""")
+
+chat("hi_y_contacts", "Simran", "S", "gf", "Girlfriend checked my contacts 😳 | Funny WhatsApp Chat", """
+< Tumhare phone mein «Mummy 2» kaun hai? :angry:
+> Tumhari mummy :sweat:
+< Mummy 2??
+> Mummy 1 meri mummy hai na :smile:
+< Achha. Aur mera naam kya save hai?
+> «Boss» :sweat:
+""")
+
+chat("hi_y_gym", "Aman", "A", "frnd", "Bestie joining gym 'from tomorrow' 💀 | Funny WhatsApp Chat", """
+< Bhai kal se gym pakka
+> Ye tu 6 mahine se bol raha hai
+< Is baar sach mein
+< Gym ki dress le li, shoes bhi
+> Aur gym?
+< Wo kal se :sweat:
+""")
+
+chat("hi_y_sister", "Chhoti", "C", "sis", "Little sister blackmailed me 😂 | Funny WhatsApp Chat", """
+< Bhaiya, chocolate chahiye
+> Kyun?
+< Warna mummy ko bata dungi ki tum raat 2 baje tak game khel rahe the :smile:
+> Tu bhi toh jaag rahi thi
+< Main tumhe dekh rahi thi :eyes:
+> ...Kaunsi chocolate?
+< Dairy Milk Silk. 2 :smile:
+""")
+
+chat("hi_y_hotspot", "Aman", "A", "frnd", "Friend asked for my hotspot 💀 | Funny WhatsApp Chat", """
+< Bhai hotspot on kar
+> Kitna data chahiye?
+< Bas ek video
+> Konsi?
+< 3 ghante ki movie, HD mein :smile:
+> Hotspot ka password badal diya :angry:
+""")
+
+chat("hi_y_ex", "Unknown", "?", "gf", "My ex texted after 6 months 💀 | Funny WhatsApp Chat", """
+< Hi
+> Tum? 6 mahine baad?
+< Haan. Kaise ho?
+> Achha hoon
+< Tumhare paas Netflix ka password hai na? :smile:
+""")
+
+chat("hi_y_class_group", "Class 12 B", "C", "group", "Class group excuses 😂 | Funny WhatsApp Chat", """
+<Sir> Kal test hai, sab aana
+<Aman> Sir kal mera birthday hai
+<Sid> Sir kal meri cousin ki shaadi hai
+> Sir kal mera bhi birthday hai
+<Sir> Bahut badhiya. Test aapka birthday gift hai :smile:
+""")
+
+chat("hi_y_samosa", "Aman", "A", "frnd", "Last samosa in the canteen 😭 | Funny WhatsApp Chat", """
+< Bhai canteen mein last samosa bacha hai
+> Le le mere liye!
+< Le liya
+> Thank you bhai :love:
+< Kha bhi liya :smile:
+""")
+
+chat("hi_y_breakup", "Aman", "A", "frnd", "Bestie's breakup reason 💀 | Funny WhatsApp Chat", """
+< Bhai breakup ho gaya :sweat:
+> Kya hua?
+< Usne bola main bahut bachpana karta hoon
+> Phir?
+< Maine bola «ok», aur uski Maggi kha li :angry:
+> Bhai, ye bachpana nahi, crime hai :rofl:
+""")
+
+chat("hi_y_alarm", "Sid (roommate)", "S", "bro", "My 7 alarms explained 😂 | Funny WhatsApp Chat", """
+< Bhai tera alarm 6 baje se baj raha hai
+> Band kar de
+< 7 alarm hain!
+> Har ek ka alag kaam hai
+< Uthne wala kaunsa hai?
+> Koi nahi :smile:
+""")
+
+chat("hi_y_diet", "Simran", "S", "gf", "Girlfriend on a diet 😂 | Funny WhatsApp Chat", """
+< Main diet pe hoon
+> Good baby :smile:
+< Momos khane chalein?
+> Diet?
+< Momos steamed hote hain, healthy :love:
+> 3 plate?
+< Healthy cheez zyada khani chahiye na :smile:
+""")
+
+chat("hi_y_tukka", "Aman", "A", "frnd", "Online test answers from bestie 💀 | Funny WhatsApp Chat", """
+< Bhai Q5 ka answer?
+> B
+< Q6?
+> B
+< Q7?
+> B
+< Sab B??
+> Main bhi tukka laga raha hoon bhai :sweat:
+""")
+
+chat("hi_y_rizz", "Papa", "P", "dad", "Papa learned the word 'rizz' 😂 | Funny WhatsApp Chat", """
+< Beta, ye «rizz» kya hota hai?
+> Papa, kisi ko impress karne ka talent
+< Achha
+< Tumhari mummy ko maine 1998 mein rizz kiya tha :smile:
+> Papa please :sweat:
+< Gaana gaa ke. Abhi bhi yaad hai :love:
+""")
+
+chat("hi_y_maggi", "Sid (roommate)", "S", "bro", "Who ate my Maggi? 😂 | Funny WhatsApp Chat", """
+< Mera Maggi kisne khaya?
+> Mujhe kya pata
+< Tere muh pe masala laga hai :eyes:
+> Wo... face pack hai :sweat:
+""")
+
+chat("hi_y_story", "Aman", "A", "frnd", "Crush replied to my story 😭 | Funny WhatsApp Chat", """
+< Bhai Riya ne meri story pe reply kiya!!! :love:
+> Kya likha?
+< «😂»
+> Story kya thi?
+< Meri gym wali photo :sweat:
+""")
+
+chat("hi_y_shaadi", "Aman", "A", "frnd", "Bestie's wedding is 'fixed' 💀 | Funny WhatsApp Chat", """
+< Bhai meri shaadi pakki ho gayi! :love:
+> Kya baat! Kisse?
+< Ladki abhi nahi mili
+> Toh pakki kya hui?
+< DJ book kar liya :smile:
+""")
+
+chat("hi_y_photo", "Simran", "S", "gf", "She asked 'photo kaisi hai?' 😳 | Funny WhatsApp Chat", """
+< [photo]
+< Kaisi hai?
+> Achhi hai :smile:
+< Bas achhi?
+> Bahut achhi :love:
+< Bas bahut achhi? :angry:
+> Itni achhi ki iske liye apna PS5 bech dun :sweat:
+""")
+
+chat("hi_y_cricket", "Cricket Gang", "C", "group", "Gully cricket rules 😂 | Funny WhatsApp Chat", """
+<Aman> Kal cricket?
+<Sid> Haan. Bat kiska?
+> Mera
+<Aman> Toh pehli batting teri :sweat:
+> Aur out hua toh?
+<Sid> Bat wale ko out nahi kehte :rofl:
+""")
+
+chat("hi_y_seen", "Aman", "A", "frnd", "Left on seen for 3 days 💀 | Funny WhatsApp Chat", """
+< Bhai 3 din se seen pe chhoda hai :angry:
+> Soch raha tha kya reply karu
+< 3 din??
+> Achha reply sochne mein time lagta hai
+< Toh kya socha?
+> «Hmm» :smile:
+""")
+
+chat("hi_y_bike", "Aman", "A", "frnd", "Friend returned my bike 💀 | Funny WhatsApp Chat", """
+> Bhai meri bike ka mirror kahan gaya?
+< Kaunsa mirror?
+> Dono!
+< Ab teri bike sports model hai bhai :smile:
+""")
+
+chat("hi_y_gift", "Aman", "A", "frnd", "Gift for crush in Rs 200 😭 | Funny WhatsApp Chat", """
+< Bhai Riya ka birthday hai, kya gift du?
+> Budget?
+< 200
+> Toh card bana de
+< Card mein kya likhu?
+> «Agle saal gift dunga» :rofl:
+""")
+
+chat("hi_y_online", "Online Class 12 B", "O", "group", "Online class, camera off 💀 | Funny WhatsApp Chat", """
+<Sir> Rohan, answer do
+<Sir> Rohan?
+<Sir> Rohan, camera on karo
+> Sir network issue hai :sweat:
+<Sir> Network issue mein kharrate bhi sunai dete hain? :angry:
+""")
+
+chat("hi_y_haircut", "Aman", "A", "frnd", "Bestie's new haircut 😂 | Funny WhatsApp Chat", """
+< Bhai naya haircut :smile:
+< [photo]
+> Kitne ka?
+< 500
+> 500 dekar bhi waisa hi dikh raha hai bhai :rofl:
+""")
+
+chat("hi_y_bday_party", "Aman", "A", "frnd", "Birthday party promise 💀 | Funny WhatsApp Chat", """
+< Happy birthday bhai!!! :cake:
+> Thank you bhai! :love:
+< Party kab?
+> Kal
+< Pakka? Main 10 logon ko bata chuka hoon :smile:
+> 10 log?! Mere paas 500 rupaye hain :sweat:
+""")
+
+chat("hi_y_library", "Aman", "A", "frnd", "Library at 8 AM?! 😭 | Funny WhatsApp Chat", """
+< Bhai kal 8 baje library chalein?
+> Raat 8?
+< Subah 8
+> Subah bhi 8 bajte hain?? :eyes:
+""")
+
+chat("hi_y_chai", "Sid (roommate)", "S", "bro", "Can you make chai? 😂 | Funny WhatsApp Chat", """
+< Bhai chai banana aata hai?
+> Haan
+< Kaise?
+> Zomato pe order karke :smile:
+""")
+
+chat("hi_y_mummy_online", "Mummy", "M", "mom", "Mummy caught me online 😂 | Funny WhatsApp Chat", """
+< Padhai ho rahi hai?
+> Haan mummy
+< Toh online kyun ho?
+> Notes download kar raha hoon
+< 3 ghante se? :angry:
+> Notes bahut bade hain :sweat:
+< Reels bhi notes hain? :angry:
+""")
+
+chat("hi_y_crush_seat", "Riya", "R", "crush", "Asked my crush to sit with me 😭 | Funny WhatsApp Chat", """
+> Kal class aaogi?
+< Haan
+> Mere saath baithogi? :love:
+< Haan
+> Sach mein?? :love:
+< Haan, meri seat tumhare aage wali hai, saath hi toh hai :smile:
+""")
+
+chat("hi_y_ny_party", "College Gang", "C", "group", "New Year party plan 😂 | Funny WhatsApp Chat", """
+<Aman> New Year party kahan?
+<Neha> Club?
+<Sid> Entry 3000 hai
+> Mere ghar aa jao
+<Aman> Pakka! Kya kya hai?
+> Wifi aur mummy ke haath ki chai :smile:
+""")
+
+YOUNG = ["hi_y_bhaiya", "hi_y_goa", "hi_y_syllabus", "hi_y_notes", "hi_y_udhaar", "hi_y_fees", "hi_y_late",
+         "hi_y_project", "hi_y_dp", "hi_y_kuchnahi", "hi_y_pass", "hi_y_mess", "hi_y_proxy", "hi_y_sir",
+         "hi_y_contacts", "hi_y_gym", "hi_y_sister", "hi_y_hotspot", "hi_y_ex", "hi_y_class_group", "hi_y_samosa",
+         "hi_y_breakup", "hi_y_alarm", "hi_y_diet", "hi_y_tukka", "hi_y_rizz", "hi_y_maggi", "hi_y_story",
+         "hi_y_shaadi", "hi_y_photo", "hi_y_cricket", "hi_y_seen", "hi_y_bike", "hi_y_gift", "hi_y_online",
+         "hi_y_haircut", "hi_y_bday_party", "hi_y_library", "hi_y_chai", "hi_y_mummy_online", "hi_y_crush_seat"]
+
+SEASON = {"hi_y_ny_party": "2026-12-31", "hi_xmas_dadi": "2026-12-25", "hi_ny_resolution": "2026-12-31", "hi_ny_mummy": "2026-12-31",
           "hi_ny_papa": "2027-01-01", "hi_lohri": "2027-01-13", "hi_patang": "2027-01-14",
           "hi_republic_speech": "2027-01-26", "hi_valentine_papa": "2027-02-14", "hi_womensday": "2027-03-08"}
 
@@ -2839,7 +3224,9 @@ def _order():
         pri += a[:2] + b[:1]
         a, b = a[2:], b[1:]
     done = [k for k in DONE_1812 if k in base]
-    base = done + pri + [k for k in base if k not in done and k not in pri]
+    # 20.12.2026: «Yaari Chat» — молодёжные вперёд всех невыложенных; семейные — запас после них
+    young = [k for k in YOUNG if k in base]
+    base = done + young + pri + [k for k in base if k not in done and k not in pri and k not in young]
     for k, d in sorted(SEASON.items(), key=lambda kv: kv[1]):
         pos = 3 * (_dt.date.fromisoformat(d) - _dt.date(2026, 12, 9)).days + 1
         base.insert(min(pos, len(base)), k)

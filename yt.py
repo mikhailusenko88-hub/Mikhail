@@ -9,7 +9,7 @@ import ytkey
 
 API = "https://www.googleapis.com/youtube/v3"
 UP = "https://www.googleapis.com/upload/youtube/v3"
-CHANNEL_MUST = ("ghar ki chat",)   # защита: выкладываем только на «Ghar Ki Chat» (создан 08.12.2026)
+CHANNEL_MUST = ("ghar ki chat", "yaari chat")   # защита: только этот канал (создан 08.12.2026 как «Ghar Ki Chat», 20.12 — «Yaari Chat»)
 
 
 def token(cid, sec, rt):

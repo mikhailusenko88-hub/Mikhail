@@ -1,23 +1,25 @@
-"""Описание, ключевые слова и баннер канала Ghar Ki Chat (mode: branding в request.txt; Михаил 08.12.2026 23:23:
-«Делай всё, что надо, что к улучшению приведёт»). Аватар через API не ставится — только вручную."""
+"""Описание, ключевые слова и баннер канала «Yaari Chat» (бывш. Ghar Ki Chat; mode: branding в request.txt).
+20.12.2026 — переименован под молодёжные переписки. Аватар через API не ставится — только в Studio."""
 from pathlib import Path
 
 import requests
 
 API = "https://www.googleapis.com/youtube/v3"
-DESCRIPTION = """Ghar Ki Chat 😂 — har ghar ki family chats!
+DESCRIPTION = """Yaari Chat 😂 — dosti, pyaar aur padhai ki sabse funny WhatsApp chats!
 
-Mummy ka "khana khaya?", Papa ke good morning forwards, Saas-Bahu ki baatein, Bhai-Behen ki ladai aur family group ka drama — sab kuch ek chat mein.
+Bestie ki roasting, crush ko propose, exam se pehle ki raat, hostel ki masti — sab ek chat mein.
 
 📱 Roz 3 nayi chats — 12:30 PM, 6 PM aur 10 PM (IST)
-👇 Aapke ghar mein bhi aisa hota hai? Comment karo
-❤️ Subscribe karo aur family group mein share karo
+👇 Apne us dost ko tag karo
+❤️ Subscribe karo aur dosto ke group mein share karo
+
+दोस्ती, प्यार और पढ़ाई की मज़ेदार चैट — रोज़ नई चैट!
 
 Sab chats aur kirdaar kaalpanik hain — bas hasne ke liye.
 
-#gharkichat #familychat #chatstory #funnychat #hinglish"""
-KEYWORDS = ('"ghar ki chat" "family chat" "whatsapp chat" "chat story" "funny chat" hinglish "saas bahu" '
-            '"mummy papa" "family group" "hindi comedy" "desi family" shorts')
+#yaarichat #funnychat #whatsappchat #hindichat #dosti"""
+KEYWORDS = ('"yaari chat" "funny chat" "whatsapp chat" "hindi chat" "chat story" dosti "best friend" crush '
+            '"college life" "hostel life" hinglish "hindi comedy" shorts')
 
 
 def apply(y, banner="brand/banner.png", log=print):
