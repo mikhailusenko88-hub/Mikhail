@@ -1,20 +1,56 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "293",
+ "subs": "299",
  "videos": "121",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 81
+   "n": 82
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 80
+   "n": 82
   }
  ],
  "last": [
+  {
+   "id": "-DxILtSxLSI",
+   "title": "🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 81",
+   "published": "2026-12-20T12:49:41Z",
+   "privacy": "private",
+   "publishAt": "2026-12-31T00:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M27S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "m-ssejyoSks",
+   "title": "⚡ ШЁРСТКА ДЫБОМ?! Секрет искорки и шарика | Кот Барсик | Новая серия 80",
+   "published": "2026-12-20T12:47:37Z",
+   "privacy": "private",
+   "publishAt": "2026-12-30T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M50S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "tT4_UaqWKSw",
+   "title": "Барсик заводной?! Как мурлычут кошки 🐱 Кот Барсик | 65 серия #shorts",
+   "published": "2026-12-20T12:46:14Z",
+   "privacy": "private",
+   "publishAt": "2026-12-20T13:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT33S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "2Dn0zuJgnbc",
    "title": "🍞 ЖИВОТ БУРЧИТ?! Кто урчит в животе | Кот Барсик | Новая серия 66",
@@ -36,8 +72,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M38S",
-   "views": 390,
-   "likes": 0
+   "views": 873,
+   "likes": 4
   },
   {
    "id": "SlZLejJc4P4",
@@ -48,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M16S",
-   "views": 1,
+   "views": 3,
    "likes": 0
   },
   {
@@ -60,7 +96,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT24M36S",
-   "views": 2,
+   "views": 4,
    "likes": 1
   },
   {
@@ -120,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M35S",
-   "views": 2456,
+   "views": 2457,
    "likes": 9
   },
   {
@@ -168,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 47,
+   "views": 48,
    "likes": 1
   },
   {
@@ -217,42 +253,6 @@
    "category": "1",
    "dur": "PT8M49S",
    "views": 3,
-   "likes": 0
-  },
-  {
-   "id": "uFNlKCj8ZrY",
-   "title": "🎄 ЁЛОЧКА, ГОРИ! Тайна новогодних огоньков | Кот Барсик | Новая серия 59",
-   "published": "2026-12-17T00:00:38Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M8S",
-   "views": 2057,
-   "likes": 3
-  },
-  {
-   "id": "743qBBGpS-w",
-   "title": "Ночь в пять часов?! Почему зимой так рано темнеет 🐱 Кот Барсик | 56 серия #shorts",
-   "published": "2026-12-16T13:30:18Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT32S",
-   "views": 77,
-   "likes": 3
-  },
-  {
-   "id": "Uk2dbTMvGhU",
-   "title": "🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 87",
-   "published": "2026-12-16T12:31:07Z",
-   "privacy": "private",
-   "publishAt": "2026-12-31T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M28S",
-   "views": 0,
    "likes": 0
   }
  ]
