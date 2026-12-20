@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-19 слот 3: переписка №34 hi_d_dp https://youtube.com/shorts/CfO3K-3LSIo, за 21 с
+ВЫЛОЖЕНО 2026-12-20 слот 1: переписка №35 hi_d_location https://youtube.com/shorts/B70Ccd5ckyw, за 23 с
 
 {
- "title": "Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMain: Dadi ye kaunsi DP lagayi hai??\nDadi: Tumhari bachpan ki photo 😍\nMain: Dadi main nahaate hue hoon usme!\nDadi: Isiliye toh cute hai 😂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
+ "description": "Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Main sabzi lene ja rahi hoon\nPapa: Dadi aapki live location chalu hai\nPapa: Aap cinema hall mein ho\nDadi: Sabzi wali film lagi hai 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:30:36 режим publish, событие workflow_dispatch
-21:30:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:40   переписка hi_d_dp: 4 сообщений, ролик 12.4 с
-21:30:55 переписка №34 hi_d_dp отрендерена за 18 с (0.9 МБ)
-21:30:56 YouTube: https://youtube.com/shorts/CfO3K-3LSIo
-21:30:57 в плейлисте
-21:30:57 статус: public uploaded
+12:00:36 режим publish, событие workflow_dispatch
+12:00:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:40   переписка hi_d_location: 4 сообщений, ролик 13.1 с
+12:00:56 переписка №35 hi_d_location отрендерена за 20 с (1.6 МБ)
+12:00:58 YouTube: https://youtube.com/shorts/B70Ccd5ckyw
+12:00:59 в плейлисте
+12:00:59 статус: public uploaded
