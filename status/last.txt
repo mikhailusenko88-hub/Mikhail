@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-20 слот 1: переписка №35 hi_d_location https://youtube.com/shorts/B70Ccd5ckyw, за 23 с
+ВЫЛОЖЕНО 2026-12-20 слот 2: переписка №36 hi_saas_reels https://youtube.com/shorts/C65cgx_l-eg, за 25 с
 
 {
- "title": "Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
- "description": "Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Main sabzi lene ja rahi hoon\nPapa: Dadi aapki live location chalu hai\nPapa: Aap cinema hall mein ho\nDadi: Sabzi wali film lagi hai 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Saas ki reel viral ho gayi 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy ji: Bahu, meri reel pe 1000 like aaye 😍\nMain: Wah mummy ji! Kaunsi?\nMummy ji: Jisme main tumhe daant rahi hoon 🤣\nMain: Mummy ji!! 😅\nMummy ji: Comment mein sab likh rahe hain \"saas ho toh aisi\" 😍\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:36 режим publish, событие workflow_dispatch
-12:00:37 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:40   переписка hi_d_location: 4 сообщений, ролик 13.1 с
-12:00:56 переписка №35 hi_d_location отрендерена за 20 с (1.6 МБ)
-12:00:58 YouTube: https://youtube.com/shorts/B70Ccd5ckyw
-12:00:59 в плейлисте
-12:00:59 статус: public uploaded
+17:30:47 режим publish, событие workflow_dispatch
+17:30:47 канал: Ghar Ki Chat @gharkichathindi (UCCRN6OoNQydbry0DY2JHLiw)
+17:30:51   переписка hi_saas_reels: 5 сообщений, ролик 14.8 с
+17:31:09 переписка №36 hi_saas_reels отрендерена за 22 с (2.8 МБ)
+17:31:11 YouTube: https://youtube.com/shorts/C65cgx_l-eg
+17:31:12 в плейлисте
+17:31:12 статус: public uploaded

@@ -33,3 +33,4 @@
 | 2026-12-19 | 2 | №33 | hi_dadi_tv | https://youtube.com/shorts/l3lP6E-1Bnk | public |
 | 2026-12-19 | 3 | №34 | hi_d_dp | https://youtube.com/shorts/CfO3K-3LSIo | public |
 | 2026-12-20 | 1 | №35 | hi_d_location | https://youtube.com/shorts/B70Ccd5ckyw | public |
+| 2026-12-20 | 2 | №36 | hi_saas_reels | https://youtube.com/shorts/C65cgx_l-eg | public |
