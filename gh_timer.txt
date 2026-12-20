@@ -45,3 +45,13 @@
 13:20 kg-chat.yml {"kind":"schedule"}
 13:45 kg-chat.yml {"kind":"schedule"}
 14:10 kg-chat.yml {"kind":"schedule"}
+# Чати оилавӣ (tj-chat, Душанбе = UTC+5, с 20.12.2026): 13:00, 17:00, 20:00 Душанбе — за 40 мин и два повтора
+07:20 tj-chat.yml {"kind":"schedule"}
+07:45 tj-chat.yml {"kind":"schedule"}
+08:10 tj-chat.yml {"kind":"schedule"}
+11:20 tj-chat.yml {"kind":"schedule"}
+11:45 tj-chat.yml {"kind":"schedule"}
+12:10 tj-chat.yml {"kind":"schedule"}
+14:20 tj-chat.yml {"kind":"schedule"}
+14:45 tj-chat.yml {"kind":"schedule"}
+15:10 tj-chat.yml {"kind":"schedule"}
