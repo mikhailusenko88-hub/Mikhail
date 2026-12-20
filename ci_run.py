@@ -136,8 +136,13 @@ def chat_due(now, hist):
 
 
 def chat_run(now, req, mode, t0):
-    """H62: английская переписка-история — рендер и выкладка."""
+    """H62: английская переписка-история — рендер и выкладка. С 20.12.2026 (выбор Михаила) сначала идут подборки
+    «Funniest Texting Fails» (en_fails: 4 мини-переписки в ролике), старые истории en_chats — запас."""
     import en_chats
+    import en_fails
+    mod = en_fails if any(k not in (cs0 := (json.load(open("chat_state.json", encoding="utf-8"))
+                                             if os.path.exists("chat_state.json") else {"done": []}))["done"]
+                          for k in en_fails.ORDER) else en_chats
     cs = json.load(open("chat_state.json", encoding="utf-8")) if os.path.exists("chat_state.json") \
         else {"done": [], "history": []}
     d, slot = auto_slot(now)
@@ -152,17 +157,18 @@ def chat_run(now, req, mode, t0):
         if not os.environ.get("FLAGBALL_YT", "").strip():
             write_status(f"ЖДУ ВХОД: нет секрета FLAGBALL_YT (переписка {d} слот {slot} пропущена)")
             return
-    key = next((k for k in en_chats.ORDER if k not in cs["done"]), None)
+    key = next((k for k in mod.ORDER if k not in cs["done"]), None)
     if not key:
-        write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — в en_chat_bank.py кончились новые")
+        write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — кончились и подборки (en_fails_bank.py), "
+                     f"и истории (en_chat_bank.py)")
         return
-    m = en_chats.meta(key)
+    m = mod.meta(key)
     no = len(cs["done"]) + 1
     os.makedirs(WORK, exist_ok=True)
     out = os.path.join(WORK, f"chat_{key}.mp4")
     log(f"переписка №{no}: {key} — {m['title']}")
     tr = time.time()
-    en_chats.render_one(key, out, log=log)
+    mod.render_one(key, out, log=log)
     log(f"собрана за {time.time() - tr:.0f} с, {os.path.getsize(out) / 1e6:.1f} МБ")
     if mode != "publish":
         write_status(f"ТЕСТ ОК: переписка №{no} {key} собрана (не выложена)", m["title"] + "\n\n" + m["description"])
