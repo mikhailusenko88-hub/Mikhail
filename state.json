@@ -2473,6 +2473,16 @@
    "link": "https://youtube.com/shorts/LssTOWhzVrQ",
    "title": "«Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 2,
+   "league": "chat",
+   "no": 55,
+   "final": false,
+   "link": "https://youtube.com/shorts/EyZ2l0GPNUs",
+   "title": "Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2938,7 +2948,14 @@
   "UgzezgjPbaqTYNXLbwl4AaABAg",
   "UgztNuHaiIsX8i0Eu7x4AaABAg",
   "UgxGjGd7n5tmGIEkjoF4AaABAg",
-  "UgxgYgAx-CjTfYmzO_N4AaABAg"
+  "UgxgYgAx-CjTfYmzO_N4AaABAg",
+  "Ugw3phjhRkX4LClwStV4AaABAg",
+  "UgxzH1HLnkzp4bgTkHZ4AaABAg",
+  "UgxWqcD-sBNFFYCiPll4AaABAg",
+  "UgzGIizChKWUOiPAurx4AaABAg",
+  "UgxY2IUSWDKu6f6_3R54AaABAg",
+  "UgxIr6AfZrEWpQhic4J4AaABAg",
+  "UgyCJR0UqafnB_w_Uwt4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3674,7 +3691,8 @@
   "uz_xotin_dieta",
   "uz_guruh_dada_adashdi",
   "uz_oyi_non",
-  "uz_kelin_sir"
+  "uz_kelin_sir",
+  "uz_oyi_bilet"
  ],
  "long_done": [
   "toy_1"

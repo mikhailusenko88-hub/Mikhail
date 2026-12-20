@@ -145,3 +145,4 @@
 | 2026-12-19 | 3 | chat №52 | uz_guruh_dada_adashdi | https://youtube.com/shorts/DtlvAHswR0U | public |
 | 2026-12-20 | 4 | chat №53 | uz_oyi_non | https://youtube.com/shorts/i0u43YI3NSo | public |
 | 2026-12-20 | 1 | chat №54 | uz_kelin_sir | https://youtube.com/shorts/LssTOWhzVrQ | public |
+| 2026-12-20 | 2 | chat №55 | uz_oyi_bilet | https://youtube.com/shorts/EyZ2l0GPNUs | public |
