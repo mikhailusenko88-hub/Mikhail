@@ -1,11 +1,6 @@
-# 2026-12-17 22:10 UTC — Beautiful Shorts: свежие просмотры + разведка «что даёт 10 млн» в satisfying/3D
-@Beautiful_shorts-s6u
-scan:search-views:satisfying
-scan:search-month:satisfying
-scan:search-views:satisfying 3d animation
-scan:search-month:satisfying 3d animation
-scan:search-month:oddly satisfying asmr
-scan:search-views:glass breaking satisfying
-scan:hashtag:satisfying
-scan:search-month:satisfying music animation
-scan:search-month:reverse satisfying rebuild
+# 2026-12-20 tj-scan — есть ли таджикские переписки (Shorts) в выдаче Таджикистана
+scan:search:хушдоман келин чат shorts @TJ
+scan:search:переписка shorts @TJ
+scan:search:чат тоҷикӣ shorts @TJ
+scan:search-views:келин хушдоман shorts @TJ
+scan:search:мукотиба shorts @TJ
