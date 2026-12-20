@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-19 слот 3: переписка №52 uz_guruh_dada_adashdi https://youtube.com/shorts/DtlvAHswR0U, за 42 с
+ВЫЛОЖЕНО 2026-12-20 слот 4: переписка №53 uz_oyi_non https://youtube.com/shorts/i0u43YI3NSo, за 46 с
 
 {
- "title": "Oila guruhi: dadam adashib yozdi 😂 Yozishma · Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nDadam: Jonim, bugun kechqurun restoranga boramizmi? 😍\nAkam: 👀\nSinglim: 👀\nMen: 👀\nOyim: Dadasi, bu oila guruhi 😅\nDadam: Bilaman. Bolalar, bugun kechki ovqatni oʻzlaringiz qilasizlar 🙂\n\nПереписка (перевод):\nПапа: — Дорогая, сходим сегодня вечером в ресторан? 😍\nБрат: 👀\nСестрёнка: 👀\nЯ: 👀\nМама: — Отец, это семейная группа 😅\nПапа: — Знаю. Дети, ужин сегодня готовите сами 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Turdingmi?» 🤣 · Oyijon bilan yozishma #shorts",
+ "description": "Oyijon bilan yozishma 🙂\n\n— Sardor, turdingmi?\n— Oyi, soat 6 😅\n— Men 5 da turib non yopdim 🙂\n— Bugun dam olish kuni-ku\n— Non dam olmaydi 🙂\n— Kel, issiq non bilan choy ichamiz ❤️\n— Yoʻldaman 😍\n\nПереписка (перевод):\n— Сардор, встал?\n— Мам, 6 утра 😅\n— Я в 5 встала и испекла лепёшки 🙂\n— Сегодня же выходной\n— Хлеб не отдыхает 🙂\n— Приезжай, попьём чай с горячей лепёшкой ❤️\n— Уже еду 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:12 режим publish, событие schedule
-19:35:12 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:37 комментарии: роликов просмотрено: 15, комментариев: 63
-19:35:37 комментариев новых: 4, просьб: 0
-19:35:39   переписка uz_guruh_dada_adashdi: 6 сообщений, ролик 15.5 с
-19:35:51 переписка uz_guruh_dada_adashdi отрендерена за 15 с
-19:35:51 переписка №52: uz_guruh_dada_adashdi (chat/uz_guruh_dada_adashdi.mp4, 1.2 МБ)
-19:35:53 YouTube: https://youtube.com/shorts/DtlvAHswR0U
-19:35:54 в плейлисте
-19:35:54 статус: public uploaded
+09:35:35 режим publish, событие workflow_dispatch
+09:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:01 комментарии: роликов просмотрено: 15, комментариев: 106
+09:36:02 комментариев новых: 52, просьб: 0
+09:36:04   переписка uz_oyi_non: 7 сообщений, ролик 16.6 с
+09:36:17 переписка uz_oyi_non отрендерена за 15 с
+09:36:17 переписка №53: uz_oyi_non (chat/uz_oyi_non.mp4, 1.1 МБ)
+09:36:19 YouTube: https://youtube.com/shorts/i0u43YI3NSo
+09:36:20 в плейлисте
+09:36:20 статус: public uploaded
