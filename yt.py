@@ -191,7 +191,7 @@ class YT:
         pid = next((p["id"] for p in r.json().get("items", []) if p["snippet"]["title"].strip() == name), None)
         if not pid:
             r = requests.post(f"{API}/playlists", params={"part": "snippet,status"}, headers=self.h(), timeout=30,
-                              json={"snippet": {"title": name, "defaultLanguage": "tg"},
+                              json={"snippet": {"title": name},       # с «tg» YouTube отвечает 400 (проверено 20.12)
                                     "status": {"privacyStatus": "public"}})
             if r.status_code != 200:
                 return f"плейлист не создался: {r.status_code} {r.text[:200]}"
