@@ -1,25 +1,39 @@
-2026-12-20 12:37 UTC
-200 https://www.youtube.com/@Harrytxt
-200 avatar Harrytxt
-200 banner Harrytxt
-200 https://www.youtube.com/@Harrytxt/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6akV6pQHUxrZQsQJrHWXqA
-200 https://www.youtube.com/@BaitzLore
-200 avatar BaitzLore
-200 https://www.youtube.com/@BaitzLore/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCI9TQ-xNMrDqGNiFnOnpfAg
-200 https://www.youtube.com/@TextMishaps
-200 avatar TextMishaps
-200 banner TextMishaps
-200 https://www.youtube.com/@TextMishaps/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC8QZECIbeUvwO86Owhlc0aQ
-200 https://www.youtube.com/watch?v=SrTBjiatxHU&hl=ru
-200 player WEB SrTBjiatxHU
-ERR player ANDROID SrTBjiatxHU HTTP Error 400: Bad Request
-200 thumb SrTBjiatxHU/maxresdefault.jpg 75197 B
-200 thumb SrTBjiatxHU/sddefault.jpg 40457 B
-200 thumb SrTBjiatxHU/oar2.jpg 147127 B
-200 thumb SrTBjiatxHU/hqdefault.jpg 11257 B
-200 thumb SrTBjiatxHU/hq1.jpg 6077 B
-200 thumb SrTBjiatxHU/hq2.jpg 11257 B
-200 thumb SrTBjiatxHU/hq3.jpg 13071 B
+2026-12-20 12:50 UTC
+200 https://www.youtube.com/@Chat_Wala
+200 https://www.youtube.com/@Chat_Wala/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCGrQJzQW2o8lfcspKfvemkg
+200 https://www.youtube.com/@TypingTales-18
+200 avatar TypingTales-18
+200 banner TypingTales-18
+200 https://www.youtube.com/@TypingTales-18/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAPokaETOz5mKs1Gs4vsnWg
+200 https://www.youtube.com/results?search_query=funny%20whatsapp%20chat%20hindi%20shorts&sp=EgIIBA%3D%3D&gl=IN
+200 https://www.youtube.com/@TypingTales-18
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCAPokaETOz5mKs1Gs4vsnWg
+200 https://www.youtube.com/@ChattingTales08
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCYTsOMZgod6xp2M9zjp_XeQ
+200 https://www.youtube.com/@TYPOCRAZE
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCibkMw7sLQKanC4qNdUgPQg
+200 https://www.youtube.com/@ChatTadka_7
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC-LvLSAu1GmfiGIg1nvzjMA
+200 https://www.youtube.com/@US_baba
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCRPJfO0cewuEWJojkDqP4gA
+200 https://www.youtube.com/@ChatzyTales
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCQmV4fs6K4m2FF_k7fGBzBQ
+200 https://www.youtube.com/@TypingPlayss
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCg_OUIfTtw8mKV-Ph_7vpIw
+200 https://www.youtube.com/@bluetick-tales
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCvlXh0A6zD7hNUL6vXuVoZg
+200 https://www.youtube.com/results?search_query=padhai%20chat%20funny%20shorts&sp=EgIIBA%3D%3D&gl=IN
+200 https://www.youtube.com/@Chat_Wala
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCGrQJzQW2o8lfcspKfvemkg
+200 https://www.youtube.com/@Sb_chuckle
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC67mpdMbDBQT8R6RHeMjYkA
+200 https://www.youtube.com/@ayontalks1
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCEbqdkDPuJxV7eP-WJur3LA
+200 https://www.youtube.com/@asad-n7k5j
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCMAqY12qTM1-UbUVE83WoYw
+200 https://www.youtube.com/@Ai_Story-r8q
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCOcdO_0gqHEWG_ySiOkpmig
+200 https://www.youtube.com/@G_XY_UP
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCo81NkCLAoTid-JfyBX1KcA
