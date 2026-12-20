@@ -144,3 +144,4 @@
 | 2026-12-19 | 2 | chat №51 | uz_xotin_dieta | https://youtube.com/shorts/M9jXlWdB5j8 | public |
 | 2026-12-19 | 3 | chat №52 | uz_guruh_dada_adashdi | https://youtube.com/shorts/DtlvAHswR0U | public |
 | 2026-12-20 | 4 | chat №53 | uz_oyi_non | https://youtube.com/shorts/i0u43YI3NSo | public |
+| 2026-12-20 | 1 | chat №54 | uz_kelin_sir | https://youtube.com/shorts/LssTOWhzVrQ | public |

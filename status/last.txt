@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-20 слот 4: переписка №53 uz_oyi_non https://youtube.com/shorts/i0u43YI3NSo, за 46 с
+ВЫЛОЖЕНО 2026-12-20 слот 1: переписка №54 uz_kelin_sir https://youtube.com/shorts/LssTOWhzVrQ, за 47 с
 
 {
- "title": "«Turdingmi?» 🤣 · Oyijon bilan yozishma #shorts",
- "description": "Oyijon bilan yozishma 🙂\n\n— Sardor, turdingmi?\n— Oyi, soat 6 😅\n— Men 5 da turib non yopdim 🙂\n— Bugun dam olish kuni-ku\n— Non dam olmaydi 🙂\n— Kel, issiq non bilan choy ichamiz ❤️\n— Yoʻldaman 😍\n\nПереписка (перевод):\n— Сардор, встал?\n— Мам, 6 утра 😅\n— Я в 5 встала и испекла лепёшки 🙂\n— Сегодня же выходной\n— Хлеб не отдыхает 🙂\n— Приезжай, попьём чай с горячей лепёшкой ❤️\n— Уже еду 😍\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, oʻgʻlim telefonni olmayapti\n— Ishda, oyijon\n— Kechqurun bizga kelsin, sen aytib qoʻy\n— Aytaman 👌\n— Seni olib kelmasin, yolgʻiz kelsin\n— 👀\n— Tugʻilgan kuningga sovgʻa tanlaymiz. Sir! ❤️\n\nПереписка (перевод):\n— Мадинаджон, сын не берёт трубку\n— Он на работе, мама\n— Пусть вечером заедет к нам, передай\n— Передам 👌\n— Тебя пусть не берёт, пусть едет один\n— 👀\n— Будем выбирать тебе подарок на день рождения. Секрет! ❤️\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:35 режим publish, событие workflow_dispatch
-09:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:01 комментарии: роликов просмотрено: 15, комментариев: 106
-09:36:02 комментариев новых: 52, просьб: 0
-09:36:04   переписка uz_oyi_non: 7 сообщений, ролик 16.6 с
-09:36:17 переписка uz_oyi_non отрендерена за 15 с
-09:36:17 переписка №53: uz_oyi_non (chat/uz_oyi_non.mp4, 1.1 МБ)
-09:36:19 YouTube: https://youtube.com/shorts/i0u43YI3NSo
-09:36:20 в плейлисте
-09:36:20 статус: public uploaded
+13:35:36 режим publish, событие workflow_dispatch
+13:35:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:01 комментарии: роликов просмотрено: 15, комментариев: 107
+13:36:01 комментариев новых: 3, просьб: 0
+13:36:03   переписка uz_kelin_sir: 7 сообщений, ролик 18.9 с
+13:36:20 переписка uz_kelin_sir отрендерена за 19 с
+13:36:20 переписка №54: uz_kelin_sir (chat/uz_kelin_sir.mp4, 1.6 МБ)
+13:36:21 YouTube: https://youtube.com/shorts/LssTOWhzVrQ
+13:36:23 в плейлисте
+13:36:23 статус: public uploaded

@@ -2463,6 +2463,16 @@
    "link": "https://youtube.com/shorts/i0u43YI3NSo",
    "title": "«Turdingmi?» 🤣 · Oyijon bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-20",
+   "slot": 1,
+   "league": "chat",
+   "no": 54,
+   "final": false,
+   "link": "https://youtube.com/shorts/LssTOWhzVrQ",
+   "title": "«Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -2925,7 +2935,10 @@
   "UgwIcUeCS-rRC8OcLJp4AaABAg",
   "UgxK-SXx_Nmp3YdcG894AaABAg",
   "Ugy2MWpG_poz1dlwbSV4AaABAg",
-  "UgzezgjPbaqTYNXLbwl4AaABAg"
+  "UgzezgjPbaqTYNXLbwl4AaABAg",
+  "UgztNuHaiIsX8i0Eu7x4AaABAg",
+  "UgxGjGd7n5tmGIEkjoF4AaABAg",
+  "UgxgYgAx-CjTfYmzO_N4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3660,7 +3673,8 @@
   "uz_qaynim_mehmon",
   "uz_xotin_dieta",
   "uz_guruh_dada_adashdi",
-  "uz_oyi_non"
+  "uz_oyi_non",
+  "uz_kelin_sir"
  ],
  "long_done": [
   "toy_1"
