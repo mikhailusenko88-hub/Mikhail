@@ -1,7 +1,159 @@
-URL: https://partner.lsr.ru/
-КОД: ошибка: <urlopen error timed out>
+URL: https://t.me/s/nashdekorspb
+КОД: 200
 ЗАГОЛОВКИ:
+Server: nginx/1.30.7
+Date: Sun, 20 Dec 2026 05:51:10 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 83955
+Connection: close
+Set-Cookie: stel_ssid=a6d9bde916b65dc518_10636919760491625295; expires=Mon, 21 Dec 2026 05:51:10 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-
+Наш декор — стеновые панели и молдинги – Telegram 
+ Наш декор — стеновые панели и молдинги 
+ @nashdekorspb 
+ 4 subscribers 
+ 78 photos 
+ 1 link 
+ Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Наш декор — стеновые панели и молдинги 
+ 4 subscribers
+ Наш декор — стеновые панели и молдинги 
+ 7 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Светлое дерево 3-15 
+Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
+• 120×12×3000 мм
+• рейки под дерево на чёрной основе — красить не нужно
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 8 views 09:00 
+ 3-15 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Монтаж стеновых панелей своими руками 
+Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
+В статье: с чего начать, как резать панели и что делать с углами.
+На фото — 3D-визуализация.
+ 7 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 6 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Молдинги на стене 
+Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
+В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
+ 6 views 09:00 
+ Читать статью 
+ Все молдинги 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 16:00 
+ Наш декор — стеновые панели и молдинги 
+ Как отрезать угол потолочного плинтуса 
+Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
+ 4 views 16:00 
+ Читать статью 
+ Потолочные плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ Дюрополимер — что это 
+Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
+В статье — что это за материал на самом деле и чего от него ждать.
+На фото — 3D-визуализация.
+ 4 views 17:00 
+ Читать статью 
+ Наш декор — стеновые панели и молдинги 
+ Рейки на стену: где и какой профиль 
+Рейки работают почти в любом интерьере — от скандинавского до классики. Панель 3 м клеится на стену за несколько минут, без столярной работы.
+В статье: где использовать, какой профиль выбрать и как посчитать количество.
+На фото — 3D-визуализация.
+ 4 views 09:00 
+ Читать статью 
+ Посчитать панели на стену 
+ Наш декор — стеновые панели и молдинги 
+ 3 views 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Панель «волна» A910 
+Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
+• 180×12×3000 мм — одна панель от пола до потолка, без стыков
+• белая, красится в любой цвет
+• ударопрочная и влагостойкая
+На фото — 3D-визуализация.
+ 3 views 09:00 
+ A910 — фото, 3D, цена 
+ Примерить на свою стену Заказать в Telegram 
+ Наш декор — стеновые панели и молдинги 
+ Как покрасить плинтус и панели 
+Плинтусы, молдинги и реечные панели под покраску приходят белыми, с заводским грунтом. Покрасить в цвет стены — и плинтус «растворяется», контрастом — и он становится акцентом.
+В статье: какая краска подходит, сколько слоёв и когда красить — до монтажа или после.
+На фото — плинтус A703 в цвет стены, 3D-визуализация.
+ 3 views 09:00 
+ Читать статью 
+ Плинтусы Панели под покраску
 
 ССЫЛКИ:
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=a6d9bde916b65dc518_10636919760491625295
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/nashdekorspb
+/s/nashdekorspb?before=106
+/s/nashdekorspb?before=86
+http://nashdekor.ru/
+https://nashdekor.ru/catalog/karnizy/
+https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/plintusy/
+https://nashdekor.ru/catalog/reechnye-paneli/
+https://nashdekor.ru/p/3-15/
+https://nashdekor.ru/p/a910/
+https://nashdekor.ru/stati/duropolimer-chto-eto/
+https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
+https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
+https://t.me/nashdekor_bot
+https://t.me/nashdekor_bot?start=ch
+https://t.me/nashdekorspb
+https://t.me/nashdekorspb/100
+https://t.me/nashdekorspb/101
+https://t.me/nashdekorspb/101?single
+https://t.me/nashdekorspb/102?single
+https://t.me/nashdekorspb/103?single
+https://t.me/nashdekorspb/104
+https://t.me/nashdekorspb/105
+https://t.me/nashdekorspb/86
+https://t.me/nashdekorspb/86?single
+https://t.me/nashdekorspb/87?single
+https://t.me/nashdekorspb/88?single
+https://t.me/nashdekorspb/89
+https://t.me/nashdekorspb/90
+https://t.me/nashdekorspb/91
+https://t.me/nashdekorspb/91?single
+https://t.me/nashdekorspb/92?single
+https://t.me/nashdekorspb/93?single
+https://t.me/nashdekorspb/94
+https://t.me/nashdekorspb/95
+https://t.me/nashdekorspb/95?single
+https://t.me/nashdekorspb/96?single
+https://t.me/nashdekorspb/97?single
+https://t.me/nashdekorspb/98
+https://t.me/nashdekorspb/99
