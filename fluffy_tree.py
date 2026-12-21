@@ -63,18 +63,21 @@ for t in range(NT):
         dn = d.normalized()
         M = Matrix.Translation((root + tip) / 2) @ dn.to_track_quat("Z", "Y").to_matrix().to_4x4()
         bmesh.ops.create_cone(bm_tw, cap_ends=False, segments=6, radius1=0.0065, radius2=0.002, depth=ln, matrix=M)
-        side = dn.cross(_ZUP)
-        side = side.normalized() if side.length > 1e-6 else Vector((1, 0, 0))
-        W0 = float(A.get("ftw", "0.11")) * min(1.0, 0.45 + R / FT_R)
-        prev = None
-        for q in range(6):                       # полоса сужается к кончику
-            s_ = q / 5
-            p = root.lerp(tip, 0.12 + 0.88 * s_)
-            w = W0 * (1 - 0.75 * s_)
-            pair = (bm_fr.verts.new(p - side * w / 2), bm_fr.verts.new(p + side * w / 2))
-            if prev:
-                bm_fr.faces.new((prev[0], prev[1], pair[1], pair[0]))
-            prev = pair
+        side0 = dn.cross(_ZUP)
+        side0 = side0.normalized() if side0.length > 1e-6 else Vector((1, 0, 0))
+        W0 = float(A.get("ftw", "0.05")) * min(1.0, 0.45 + R / FT_R)
+        NS = int(A.get("ftstrips", "4"))
+        for si in range(NS):                     # несколько узких полос вокруг ветки: хвоя растёт по нормали каждой — во все стороны
+            side = Matrix.Rotation(2 * math.pi * si / NS + float(_rt.uniform(-0.2, 0.2)), 3, dn) @ side0
+            prev = None
+            for q in range(6):                   # полоса сужается к кончику
+                s_ = q / 5
+                p = root.lerp(tip, 0.10 + 0.90 * s_)
+                w = W0 * (1 - 0.7 * s_)
+                pair = (bm_fr.verts.new(p), bm_fr.verts.new(p + side * w))
+                if prev:
+                    bm_fr.faces.new((prev[0], prev[1], pair[1], pair[0]))
+                prev = pair
 # макушка: вертикальная «лапа» над верхним ярусом
 for k_ in range(3):
     a_ = k_ * math.pi / 3
@@ -102,14 +105,12 @@ _psys = _fr.particle_systems[0]
 _psys.seed = int(A.get("ftseed", "7"))
 _pset = _psys.settings
 _pset.type = "HAIR"
-_pset.count = int(A.get("ftn", "140000"))
-_pset.hair_length = float(A.get("ftnl", "0.05"))
+_pset.count = int(A.get("ftn", "180000"))
+_pset.hair_length = float(A.get("ftnl", "0.045"))
 _pset.emit_from = "FACE"
 _pset.use_even_distribution = True
 _pset.use_emit_random = True
-_pset.use_advanced_hair = True
-_pset.normal_factor = float(A.get("ftnorm", "0.6"))
-_pset.factor_random = float(A.get("ftrand", "0.9"))
+_pset.use_advanced_hair = False                  # в режиме «advanced» длину задаёт скорость — волоски вырастали на метр через весь кадр
 _pset.hair_step = 2
 _pset.render_step = 2
 _pset.display_step = 2
