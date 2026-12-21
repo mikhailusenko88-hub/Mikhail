@@ -148,3 +148,4 @@
 | 2026-12-20 | 2 | chat №55 | uz_oyi_bilet | https://youtube.com/shorts/EyZ2l0GPNUs | public |
 | 2026-12-20 | 3 | chat №56 | uz_sevgi_rashk | https://youtube.com/shorts/OEIBpc9yriU | public |
 | 2026-12-21 | 4 | chat №57 | uz_oyi_shorva | https://youtube.com/shorts/MxbgC9mxCio | public |
+| 2026-12-21 | 1 | chat №58 | uz_oyi_moskva | https://youtube.com/shorts/1mi3ks5WAXY | public |
