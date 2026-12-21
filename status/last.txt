@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-20 слот 3: переписка №56 uz_sevgi_rashk https://youtube.com/shorts/OEIBpc9yriU, за 27 с
+ВЫЛОЖЕНО 2026-12-21 слот 4: переписка №57 uz_oyi_shorva https://youtube.com/shorts/MxbgC9mxCio, за 57 с
 
 {
- "title": "Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nSevgilim bilan yozishma 🙂\n\n— Kim bilan yozishyapsan?\n— Hech kim bilan\n— Unda nega onlaynsan? 😠\n— Video koʻryapman\n— Qanaqa video?\n— Yozishmalar haqida 😅\n— Menga ham yubor 🙂\n\nПереписка (перевод):\n— С кем переписываешься?\n— Ни с кем\n— Тогда почему ты онлайн? 😠\n— Видео смотрю\n— Какое видео?\n— Про переписки 😅\n— Мне тоже скинь 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon: «Dori — dori, shoʻrva — davo» ❤️ Yozishma · Переписка с мамой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nOyijon bilan yozishma 🙂\n\n— Jasur, ovozing nega xirillab qoldi?\n— Shamollabman, oyi\n— Hozir shoʻrva qilib olib boraman\n— Oyi, dori ichdim, yaxshiman\n— Dori — dori. Shoʻrva — davo ❤️\n— Mayli, keling 🙂\n— Qalampirni koʻp solaman. Ertaga sakrab yurasan 😂\n\nПереписка (перевод):\n— Жасур, почему голос охрип?\n— Простыл, мам\n— Сейчас сварю шурпу и привезу\n— Мам, я выпил лекарство, мне лучше\n— Лекарство — это лекарство. А шурпа — исцеление ❤️\n— Ладно, приезжайте 🙂\n— Перца побольше положу. Завтра будешь прыгать 😆\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:36:00 режим publish, событие workflow_dispatch
-19:36:00 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:07 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-19:36:10   переписка uz_sevgi_rashk: 7 сообщений, ролик 15.7 с
-19:36:24 переписка uz_sevgi_rashk отрендерена за 17 с
-19:36:24 переписка №56: uz_sevgi_rashk (chat/uz_sevgi_rashk.mp4, 2.8 МБ)
-19:36:26 YouTube: https://youtube.com/shorts/OEIBpc9yriU
-19:36:27 в плейлисте
-19:36:27 статус: public uploaded
+09:35:36 режим publish, событие workflow_dispatch
+09:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:03 комментарии: роликов просмотрено: 15, комментариев: 124
+09:36:03 комментариев новых: 20, просьб: 0
+09:36:06   переписка uz_oyi_shorva: 7 сообщений, ролик 19.6 с
+09:36:30 переписка uz_oyi_shorva отрендерена за 26 с
+09:36:30 переписка №57: uz_oyi_shorva (chat/uz_oyi_shorva.mp4, 1.5 МБ)
+09:36:31 YouTube: https://youtube.com/shorts/MxbgC9mxCio
+09:36:32 в плейлисте
+09:36:32 статус: public uploaded
