@@ -1,0 +1,22 @@
+{
+"78": {
+"id": "MIVHjyisCwI",
+"jobs": [
+{
+"lang": "Spanish",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/913aceed58c0747f8230ebdbf044d8311eb72d81/78/dub_es.mp3",
+"aname": "Barsik-78-es.mp3"
+},
+{
+"lang": "Turkish",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/ccf38526a60138eebb4b733eb8a668e042c90d45/78/dub_tr.mp3",
+"aname": "Barsik-78-tr.mp3"
+},
+{
+"lang": "Portuguese",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/2ddd59bd7c971d1702c20dd76de3f4d9f80e164b/78/dub_pt.mp3",
+"aname": "Barsik-78-pt.mp3"
+}
+]
+}
+}
