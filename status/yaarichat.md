@@ -1,23 +1,23 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-20 21:42 UTC
+Проверено: 2026-12-21 05:48 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-20 16:01 · 515 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
+- 2026-12-20 16:01 · 583 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
 - 2026-12-20 12:01 · 282 просм. · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
-- 2026-12-20 06:31 · 1427 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
+- 2026-12-20 06:31 · 1443 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
 - 2026-12-19 16:01 · 951 просм. · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
-- 2026-12-19 12:01 · 589 просм. · Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · l3lP6E-1Bnk
-- 2026-12-19 06:31 · 955 просм. · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
-- 2026-12-18 16:01 · 954 просм. · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
+- 2026-12-19 12:01 · 601 просм. · Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · l3lP6E-1Bnk
+- 2026-12-19 06:31 · 958 просм. · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
+- 2026-12-18 16:01 · 957 просм. · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
 - 2026-12-18 12:01 · 198 просм. · Mummy ke chhupe hue kurkure 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · ThL3RsuaD-s
-- 2026-12-18 06:31 · 1529 просм. · Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iPhSl_3mde4
+- 2026-12-18 06:31 · 1532 просм. · Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iPhSl_3mde4
 - 2026-12-17 16:01 · 1230 просм. · Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · mJW_jNADXyQ
 - 2026-12-17 12:01 · 445 просм. · Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · QxM7XyJmOMs
 - 2026-12-17 06:31 · 2114 просм. · Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · T70VFwhGhSQ
 - 2026-12-16 16:02 · 58 просм. · Sharma ji ka beta Google mein hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · V8KDZvfjF54
-- 2026-12-16 12:01 · 2787 просм. · Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · t1XT_v0A904
+- 2026-12-16 12:01 · 2789 просм. · Saas ne seekha «blue tick» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · t1XT_v0A904
 - 2026-12-16 06:39 · 25 просм. · Biwi: «Kal se diet shuru» 😂 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · Xdab3ZvKubk
 
 ## Вкладка Shorts (видно всем) — 37 шт. на первой странице
