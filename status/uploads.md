@@ -35,3 +35,4 @@
 | 2026-12-20 | 1 | №35 | hi_d_location | https://youtube.com/shorts/B70Ccd5ckyw | public |
 | 2026-12-20 | 2 | №36 | hi_saas_reels | https://youtube.com/shorts/C65cgx_l-eg | public |
 | 2026-12-20 | 3 | №37 | hi_y_bhaiya | https://youtube.com/shorts/n5NSWBIbOfc | public |
+| 2026-12-21 | 1 | №38 | hi_y_goa | https://youtube.com/shorts/ZEOVjCVsCbY | public |
