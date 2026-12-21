@@ -1758,11 +1758,19 @@ if SNOW or SANTA:                                # украшения без ф�
                 o_.matrix_parent_inverse = piv.matrix_world.inverted()
             EARS.append(piv)
         zs = ROWZ[0] - ORN_R + float(A.get("scarfz", "0.0"))   # шарф: кольцо вокруг шеи + свисающий хвост
-        bpy.ops.mesh.primitive_torus_add(major_radius=float(A.get("scarfr", "0.13")), minor_radius=0.034, major_segments=64, minor_segments=20, location=(0, 0, zs))
+        bpy.ops.mesh.primitive_torus_add(major_radius=float(A.get("scarfr", "0.13")), minor_radius=0.036, major_segments=64, minor_segments=20, location=(0, 0, zs))
         ring = bpy.context.active_object
-        ring.scale = (1.0, 0.75, 0.62)
+        import bmesh                            # только передняя половина кольца — полоса шарфа на шее, без «дырки бублика»
+        bm = bmesh.new()
+        bm.from_mesh(ring.data)
+        bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.y > 0.035], context="VERTS")
+        bm.to_mesh(ring.data)
+        bm.free()
+        ring.scale = (1.0, 0.8, 1.35)
         bpy.ops.object.shade_smooth()
         ring.data.materials.append(m_scf)
+        knot = ball((tx0 := float(A.get("tailx", "0.075")), YF - 0.035, zs), 1.0, m_scf, 24)   # узел шарфа
+        knot.scale = (0.045, 0.03, 0.042)
         tail = bpy.data.objects.new("scarf_tail", None)
         sc.collection.objects.link(tail)
         tx = float(A.get("tailx", "0.075"))
