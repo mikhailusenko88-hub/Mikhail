@@ -1727,6 +1727,75 @@ if SNOW or SANTA:                                # украшения без ф�
                 rb.scale = sc_
                 rb.data.materials.append(mr)
             ball((gx, YF - 0.02, gz + 0.042), 0.012, mr, 16)
+    if SANTA and FACE == "puppy":                # щенок с рожками оленя на ободке (H79): висячие уши, глазки-угольки, нос, язычок, бубенчик на красной ленточке
+        m_ear = pmat("pupear", **{"Base Color": (0.30, 0.14, 0.05, 1), "Metallic": 0.35, "Roughness": 0.2, "Coat Weight": 1.0, "Coat Roughness": 0.03})
+        m_pink = pmat("tongue", **{"Base Color": (0.95, 0.38, 0.48, 1), "Roughness": 0.3, "Coat Weight": 0.8, "Coat Roughness": 0.05})
+        m_hl = pmat("hl", **{"Base Color": (1, 1, 1, 1), "Roughness": 0.2, "Emission Color": (1, 1, 1, 1), "Emission Strength": 1.5})
+        m_nose = pmat("pupnose", **{"Base Color": (0.02, 0.015, 0.015, 1), "Roughness": 0.1, "Coat Weight": 1.0, "Coat Roughness": 0.02})
+        m_ant = pmat("feltant", **{"Base Color": (0.55, 0.30, 0.12, 1), "Roughness": 0.85, "Sheen Weight": 0.8, "Sheen Roughness": 0.4})
+        m_band = pmat("band", **{"Base Color": (0.55, 0.01, 0.03, 1), "Roughness": 0.35, "Coat Weight": 0.6, "Coat Roughness": 0.05})
+        m_sc = pmat("ribbon", **{"Base Color": (0.55, 0.01, 0.03, 1), "Roughness": 0.4})
+        m_gb = pmat("jbell", **{"Base Color": (1.0, 0.72, 0.25, 1), "Metallic": 1.0, "Roughness": 0.15})
+        ze = ROWZ[int(A.get("eyerow", "3"))] + float(A.get("eyez", "0.045"))
+        EX = float(A.get("eyex", "0.10"))
+        for sx in (-1, 1):
+            e_ = ball((sx * EX, YF - 0.012, ze), float(A.get("coalr", "0.024")), m_coal, 24)
+            ball((sx * EX - 0.007, YF - 0.035, ze + 0.01), 0.006, m_hl, 12)
+        zn = ROWZ[2] + float(A.get("nosez", "0.03"))
+        nose = ball((0, YF - 0.02, zn), 1.0, m_nose, 32)
+        nose.scale = (0.04, 0.022, 0.028)
+        ball((-0.012, YF - 0.044, zn + 0.01), 0.006, m_hl, 12)
+        tg = ball((0.008, YF - 0.02, zn - 0.062), 1.0, m_pink, 24)   # язычок
+        tg.scale = (0.022, 0.009, 0.03)
+        tg.rotation_euler = (0, math.radians(8), 0)
+        EARS = []
+        for sx in (-1, 1):                       # висячие уши по бокам головы
+            piv = bpy.data.objects.new(f"ear_piv{sx}", None)
+            sc.collection.objects.link(piv)
+            ex_, ez_ = sx * float(A.get("earx", "0.29")), ROWZ[4] + float(A.get("earz", "0.02"))
+            piv.location = (ex_, 0.01, ez_)
+            o = ball((ex_ + sx * 0.012, 0.01, ez_ - 0.10), 1.0, m_ear, 32)
+            o.scale = (0.062, 0.024, 0.125)
+            o.rotation_euler = (0, math.radians(sx * -14), 0)
+            o.parent = piv
+            o.matrix_parent_inverse = piv.matrix_world.inverted()
+            EARS.append(piv)
+        zt = ROWZ[-1] + ORN_R * 0.6               # ободок с рожками оленя
+        bpy.ops.mesh.primitive_torus_add(major_radius=float(A.get("bandr", "0.17")), minor_radius=0.011, major_segments=64, minor_segments=12, location=(0, 0.02, zt - 0.10), rotation=(math.pi / 2, 0, 0))
+        bd = bpy.context.active_object
+        import bmesh
+        bm = bmesh.new()
+        bm.from_mesh(bd.data)
+        bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.y < 0.07], context="VERTS")   # только верхняя дуга над макушкой (после поворота локальная y → мировая z)
+        bm.to_mesh(bd.data)
+        bm.free()
+        bpy.ops.object.shade_smooth()
+        bd.data.materials.append(m_band)
+        AS = float(A.get("ants", "0.62"))
+        for sx in (-1, 1):
+            P_ = lambda x, z: Vector((sx * (0.06 + (x - 0.06) * AS), 0.02, zt + z * AS))
+            stick(P_(0.09, 0.0), P_(0.17, 0.15), 0.016, m_ant)
+            stick(P_(0.17, 0.15), P_(0.20, 0.28), 0.013, m_ant)
+            stick(P_(0.14, 0.09), P_(0.07, 0.18), 0.010, m_ant)
+            stick(P_(0.19, 0.22), P_(0.28, 0.27), 0.010, m_ant)
+            ball(tuple(P_(0.20, 0.28)), 0.013, m_ant, 20)
+            ball(tuple(P_(0.07, 0.18)), 0.010, m_ant, 20)
+            ball(tuple(P_(0.28, 0.27)), 0.010, m_ant, 20)
+        zb = ROWZ[0] - ORN_R - float(A.get("bellz", "0.03"))   # бубенчик на красной ленточке
+        for sx in (-1, 1):
+            bw = ball((sx * 0.024, YF - 0.01, zb + 0.022), 1.0, m_sc, 20)
+            bw.scale = (0.026, 0.01, 0.014)
+            bw.rotation_euler = (0, math.radians(sx * -15), 0)
+        ball((0, YF - 0.016, zb + 0.022), 0.009, m_sc, 16)
+        ball((0, YF - 0.014, zb - 0.01), 0.026, m_gb, 32)
+        TW = [int(v) for v in A.get("twitch", "").split(",") if v]   # уши качнутся в конце сборки (для сборки по нотам)
+        if TW:
+            f0 = TW[0]
+            for q, piv in enumerate(EARS):
+                sgn = -1 if q == 0 else 1
+                for f_, a_ in ((max(1, f0 - 1), 0), (f0 + 2, 16), (f0 + 4, -8), (f0 + 6, 0)):
+                    piv.rotation_euler = (0, math.radians(a_ * sgn), 0)
+                    piv.keyframe_insert("rotation_euler", frame=f_)
     if SANTA and FACE == "bear":                 # белый медведь в зелёном шарфе (H78): круглые уши, глазки-угольки, чёрный нос, шарф с хвостом; на «hey!» хвост шарфа машет, уши дёргаются
         m_snow = pmat("bearear", **{"Base Color": (0.90, 0.90, 0.92, 1), "Roughness": 0.25, "Coat Weight": 1.0, "Coat Roughness": 0.03})
         m_in = pmat("bearin", **{"Base Color": (0.55, 0.50, 0.52, 1), "Roughness": 0.4, "Coat Weight": 0.6, "Coat Roughness": 0.05})
