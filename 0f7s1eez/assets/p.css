@@ -76,7 +76,7 @@ section{padding-block:8px 56px}
 .dots{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
 .dot{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);padding:0;position:relative;background-size:cover;background-position:center;flex:none}
 .dot.wood{background-size:cover}
-.dot[aria-pressed="true"]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+.dot[aria-pressed="true"],.dot.own.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
 .dot.own{background:conic-gradient(#d94c4c,#e2b13c,#6fae5a,#3f8fc4,#8a5cc2,#d94c4c);cursor:pointer;overflow:hidden}
 .dot.own input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;border:0;padding:0}
 .cname{font-size:13px;color:var(--ink)}
