@@ -16,3 +16,4 @@
 | 2026-12-20 | 2 | №16 | kg_dos_ysykkol | https://youtube.com/shorts/1c6NlQftqk8 | public |
 | 2026-12-20 | 3 | №17 | kg_apa_shapka | https://youtube.com/shorts/CCMPAmK7IaY | public |
 | 2026-12-21 | 1 | №18 | kg_kongshu_yr | https://youtube.com/shorts/TiH_nkdtINg | public |
+| 2026-12-21 | 2 | №19 | kg_ayal_shef | https://youtube.com/shorts/W8CFIEE-Bo0 | public |
