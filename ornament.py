@@ -360,6 +360,7 @@ if SEQ:
     if _cxy:
         SEQ_XY = [(_cxy[2 * (i % _nc)] + (dx if i else 0.0), _cxy[2 * (i % _nc) + 1] + (dy if i else 0.0)) for i, (dx, dy) in enumerate(SEQ_XY)]
     print("удары (кадры):", SEQ_FIMP, "отпуск:", SEQ_FR, "высоты:", SEQ_H, flush=True)
+FLUFFY = False
 TREE = SEQ and A.get("tree") == "1"              # ёлка из шаров: висят по кольцам конуса, падают снизу вверх, по кругу
 if TREE:
     _rc = [int(v) for v in A.get("rings", "8,7,5,4,2").split(",")]
@@ -367,11 +368,20 @@ if TREE:
     _z0, _z1 = float(A.get("tz0", "0.17")), float(A.get("tz1", "0.69"))
     _of = [float(v) for v in A.get("toff", "0,25,0,45,90").split(",")]
     TREE_P = []
+    FLUFFY = A.get("fluffy") == "1"              # настоящая пушистая ёлка (H80): шары висят на кончиках веток по передней дуге
+    FT_H, FT_R, FT_Z0 = float(A.get("fth", "1.0")), float(A.get("ftr", "0.42")), float(A.get("ftz0", "0.10"))
+    FT_R_AT = lambda z: max(0.0, FT_R * (1 - (z - FT_Z0) / FT_H))   # радиус кончиков веток на высоте z
+    _arc = [float(v) for v in A.get("tarc", "110,105,100,95,80,40").split(",")]
     for k, n in enumerate(_rc):
         u = k / (len(_rc) - 1)
         r, z = _r0 + (_r1 - _r0) * u, _z0 + (_z1 - _z0) * u
+        if FLUFFY:
+            r = FT_R_AT(z) * float(A.get("tkr", "0.9"))
         for j in range(n):
-            a = math.radians(-90 + _of[k]) + 2 * math.pi * j / n
+            if FLUFFY:
+                a = math.radians(-90 + _of[k]) + (math.radians(_arc[k % len(_arc)]) * (j / (n - 1) - 0.5) if n > 1 else 0.0)
+            else:
+                a = math.radians(-90 + _of[k]) + 2 * math.pi * j / n
             TREE_P.append((r * math.cos(a), r * math.sin(a), z))
     assert len(TREE_P) == len(SEQ_FIMP), (len(TREE_P), len(SEQ_FIMP))
     SEQ_XY = [(x, y) for x, y, z in TREE_P]
@@ -769,7 +779,22 @@ def make_ornament(cx, col, fimp=None, look=None, fr=None, cyo=0.0, k_=0, h=None)
         wh.matrix_parent_inverse = cap.matrix_world.inverted()
         WHOLE.append((wh, [pieces[k][0] for k in pieces], fimp, None if HANG else fr, [cap, loop]))
     if fr is not None and not ANIM and HANG:         # ёлка, снеговик: шар висит на месте (кинематический) до кадра отпуска
+        KICK = float(A.get("kick", "0")) if FLUFFY else 0.0   # пушистая ёлка: шар соскальзывает с ветки наружу (м/с) — падает перед нижними ветками
+        _rn = math.hypot(cx, cyo) or 1.0
+        _kd = Vector((cx / _rn, cyo / _rn, 0.0)) * (KICK * float(A.get("ts", "0.4")) / 30.0)
         for o in [pieces[k][0] for k in pieces] + [cap]:
+            if KICK > 0 and fr > 3:
+                home = Vector(o.location)
+                o.keyframe_insert("location", frame=1)
+                o.keyframe_insert("location", frame=fr - 2)
+                o.location = home + _kd
+                o.keyframe_insert("location", frame=fr - 1)
+                o.location = home + _kd * 2
+                o.keyframe_insert("location", frame=fr)
+                o.location = home
+                for fc in o.animation_data.action.fcurves:
+                    for kp in fc.keyframe_points:
+                        kp.interpolation = "LINEAR"
             o.rigid_body.kinematic = True
             o.rigid_body.keyframe_insert("kinematic", frame=1)
             o.rigid_body.keyframe_insert("kinematic", frame=max(1, fr - 1))
@@ -866,7 +891,10 @@ else:
         CENTERS.append((cx, make_ornament(cx, col)))
 print(f"осколков и колпачков {NSHARD}, связей {len([o for o in sc.objects if o.name.startswith('con')])}", flush=True)
 
-if TREE:                                         # звезда на макушке и гирлянда-спираль снаружи шаров (без физики)
+if TREE and FLUFFY:                              # пушистая ёлка: ствол, ветки, иголки (волосы), гирлянда и звезда — без физики
+    _ftp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fluffy_tree.py") if "__file__" in globals() else "fluffy_tree.py"
+    exec(open(_ftp if os.path.exists(_ftp) else "fluffy_tree.py").read())
+if TREE and not FLUFFY:                          # звезда на макушке и гирлянда-спираль снаружи шаров (без физики)
     def emis_mat(name, col, strength, metal=None):
         m = bpy.data.materials.new(name)
         m.use_nodes = True
