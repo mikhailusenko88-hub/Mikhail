@@ -365,7 +365,7 @@ TREE = SEQ and A.get("tree") == "1"              # ёлка из шаров: в�
 if TREE:
     _rc = [int(v) for v in A.get("rings", "8,7,5,4,2").split(",")]
     _r0, _r1 = float(A.get("tr0", "0.24")), float(A.get("tr1", "0.055"))
-    _z0, _z1 = float(A.get("tz0", "0.17")), float(A.get("tz1", "0.69"))
+    _z0, _z1 = float(A.get("rz0", A.get("tz0", "0.17"))), float(A.get("rz1", A.get("tz1", "0.69")))   # rz0/rz1 — не путать с tz1 камеры (поворот взгляда)
     _of = [float(v) for v in A.get("toff", "0,25,0,45,90").split(",")]
     TREE_P = []
     FLUFFY = A.get("fluffy") == "1"              # настоящая пушистая ёлка (H80): шары висят на кончиках веток по передней дуге
