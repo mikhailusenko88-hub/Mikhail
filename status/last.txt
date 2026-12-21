@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 1: переписка №4 tr_babaanne_siri https://youtube.com/shorts/9OMafXRUmww, за 27 с
+ВЫЛОЖЕНО 2026-12-21 слот 2: переписка №5 tr_es_ekmek https://youtube.com/shorts/Oecevr8na8E, за 19 с
 
 {
- "title": "Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts",
- "description": "Babaannem ile mesajlaşma 🙂\n\n— Can, bu telefondaki kadın kim?\n— Hangi kadın babaanne?\n— Konuşuyorum, cevap veriyor. «Anlamadım» diyor\n— O Siri babaanne 🙂\n— Ona üç kere «evlen artık» dedim, «anlamadım» dedi\n— Aynı sen 😠\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts",
+ "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, eve gelirken bir ekmek al. Yumurta varsa 6 tane al\n— Tamam aşkım\n— Geldim 🙂\n— Neden 6 ekmek aldın?!\n— Yumurta vardı 😅\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:25:30 режим publish, событие workflow_dispatch
-12:25:30 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:25:33   переписка tr_babaanne_siri: 6 сообщений, ролик 19.5 с
-12:25:54 переписка №4 tr_babaanne_siri отрендерена за 24 с (1.6 МБ)
-12:25:56 YouTube: https://youtube.com/shorts/9OMafXRUmww
-12:25:57 в плейлисте
-12:25:57 статус: public uploaded
+17:21:09 режим publish, событие workflow_dispatch
+17:21:09 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:21:12   переписка tr_es_ekmek: 5 сообщений, ролик 13.9 с
+17:21:25 переписка №5 tr_es_ekmek отрендерена за 16 с (1.5 МБ)
+17:21:27 YouTube: https://youtube.com/shorts/Oecevr8na8E
+17:21:28 в плейлисте
+17:21:28 статус: public uploaded

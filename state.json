@@ -3,7 +3,8 @@
   "tr_anne_yemek",
   "tr_baba_kombi",
   "tr_kayinvalide_pilav",
-  "tr_babaanne_siri"
+  "tr_babaanne_siri",
+  "tr_es_ekmek"
  ],
  "history": [
   {
@@ -45,6 +46,16 @@
    "title": "Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-21 12:25 МСК"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "key": "tr_es_ekmek",
+   "no": 5,
+   "link": "https://youtube.com/shorts/Oecevr8na8E",
+   "title": "Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-21 17:21 МСК"
   }
  ]
 }
