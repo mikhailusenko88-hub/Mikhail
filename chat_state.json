@@ -42,7 +42,8 @@
   "en_p_veggies",
   "fails_01",
   "fails_02",
-  "fails_03"
+  "fails_03",
+  "fails_04"
  ],
  "history": [
   {
@@ -345,6 +346,13 @@
    "key": "fails_03",
    "link": "https://youtube.com/shorts/rhXIiP9ZTFI",
    "at": "2026-12-21 13:51"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 3,
+   "key": "fails_04",
+   "link": "https://youtube.com/shorts/WnXK-SFCUuw",
+   "at": "2026-12-22 00:21"
   }
  ]
 }
