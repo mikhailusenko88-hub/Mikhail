@@ -1,2 +1,2 @@
-# 21.12.2026 МСК — менеджер: delete --dry: перезалитые копии новогодней 81 (Uk2dbTMvGhU) и 80 (m-ssejyoSks)
-delete --dry Uk2dbTMvGhU=-DxILtSxLSI m-ssejyoSks=e8On3RQvU0c
+# 21.12.2026 МСК — менеджер: delete m-ssejyoSks — перезалитая копия 80 (живая — e8On3RQvU0c, правило 27.11)
+delete m-ssejyoSks=e8On3RQvU0c
