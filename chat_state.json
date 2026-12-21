@@ -41,7 +41,8 @@
   "en_doorbell",
   "en_p_veggies",
   "fails_01",
-  "fails_02"
+  "fails_02",
+  "fails_03"
  ],
  "history": [
   {
@@ -337,6 +338,13 @@
    "key": "fails_02",
    "link": "https://youtube.com/shorts/zyNTWnn_Nkw",
    "at": "2026-12-21 04:27"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "key": "fails_03",
+   "link": "https://youtube.com/shorts/rhXIiP9ZTFI",
+   "at": "2026-12-21 13:51"
   }
  ]
 }
