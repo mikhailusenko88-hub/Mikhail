@@ -36,3 +36,4 @@
 | 2026-12-20 | 2 | №36 | hi_saas_reels | https://youtube.com/shorts/C65cgx_l-eg | public |
 | 2026-12-20 | 3 | №37 | hi_y_bhaiya | https://youtube.com/shorts/n5NSWBIbOfc | public |
 | 2026-12-21 | 1 | №38 | hi_y_goa | https://youtube.com/shorts/ZEOVjCVsCbY | public |
+| 2026-12-21 | 2 | №39 | hi_y_syllabus | https://youtube.com/shorts/eMvjzWyFuOI | public |
