@@ -15,7 +15,7 @@
  "dur": 610.72,
  "lines": 164,
  "done": 164,
- "clear_avg": 77.0,
+ "clear_avg": 77.8,
  "low": [
   0,
   2,
@@ -26,7 +26,6 @@
   11,
   18,
   20,
-  22,
   28,
   30,
   36,
@@ -42,7 +41,6 @@
   82,
   84,
   88,
-  90,
   98,
   101,
   103,
@@ -66,7 +64,6 @@
   160,
   162,
   165,
-  166,
   174,
   177,
   187,
@@ -76,8 +73,7 @@
   195,
   203,
   210,
-  220,
-  230
+  220
  ],
  "stretched": [
   6,
@@ -103,10 +99,10 @@
  "over": [
   191
  ],
- "minutes": 116.6,
+ "minutes": 197.4,
  "syl_ru": 4.5,
  "syl": 3.7,
- "len_ratio": 1.09,
+ "len_ratio": 1.1,
  "fast": [
   0,
   2,
@@ -140,9 +136,9 @@
   51,
   52,
   53,
+  54,
   60,
   63,
-  64,
   65,
   66,
   67,
@@ -152,7 +148,6 @@
   76,
   77,
   78,
-  79,
   80,
   82,
   84,
@@ -194,7 +189,6 @@
   145,
   152,
   153,
-  157,
   159,
   160,
   161,
@@ -252,7 +246,8 @@
    "window": 3.25,
    "ru_sec": 1.03,
    "syl_ru": 1.9,
-   "syl": 1.4
+   "syl": 1.4,
+   "pick": "r50755678836"
   },
   {
    "i": 1,
@@ -260,25 +255,22 @@
    "t": 4.177,
    "ru": "Ик! Запью икоту! Целую бутылку! Залпом!",
    "text": "Hıçkırık tuttu! Bütün şişeyi bir dikişte içeceğim!",
-   "takes": [
-    3.78,
-    4.15
-   ],
-   "lid": 0.994,
+   "lid": 0.989,
    "src": "canora:elif",
-   "mos": 4.15,
+   "mos": 4.06,
    "heard": "Hıçkırık tuttu. Bütün şişeyi bir dikişte içeceğim.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.179,
-   "tempo": 1.08,
+   "tempo": 1.09,
    "over": 0.0,
    "sec": 4.19,
    "window": 4.19,
    "ru_sec": 3.97,
    "syl_ru": 3.3,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50598491636"
   },
   {
    "i": 2,
@@ -299,7 +291,8 @@
    "window": 1.32,
    "ru_sec": 0.86,
    "syl_ru": 2.3,
-   "syl": 1.9
+   "syl": 1.9,
+   "pick": "r50755678836"
   },
   {
    "i": 3,
@@ -308,24 +301,25 @@
    "ru": "Почему мы икаем? Вот это загадка!",
    "text": "Neden hıçkırık tutar? İşte bilmece!",
    "takes": [
-    0.0,
-    0.0
+    3.73,
+    3.62
    ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 0.0,
+   "mos": 3.73,
    "heard": "Neden hıçkırık tutar? İşte bilmece...",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.124,
+   "speed": 1.117,
    "tempo": 1.04,
-   "over": 0.0,
+   "over": 0.01,
    "sec": 3.6,
    "window": 3.59,
    "ru_sec": 2.47,
    "syl_ru": 4.9,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r50598491636"
   },
   {
    "i": 4,
@@ -346,7 +340,8 @@
    "window": 2.25,
    "ru_sec": 2.03,
    "syl_ru": 3.9,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50755678836"
   },
   {
    "i": 5,
@@ -354,25 +349,52 @@
    "t": 15.847,
    "ru": "Три подсказки — и найдём, кто прячется у Рона в животе!",
    "text": "Üç ipucuyla Ron'un karnındaki kim, bulacağız!",
-   "lid": 0.998,
+   "takes": [
+    0.0,
+    0.0
+   ],
+   "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.1,
+   "mos": 0.0,
    "heard": "Üç ipucuyla Ron'un karnındaki kim bulacağız?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.343,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 3.14,
+   "speed": 1.278,
+   "tempo": 1.01,
+   "over": 0.01,
+   "sec": 3.37,
    "window": 3.36,
    "ru_sec": 3.14,
    "syl_ru": 5.4,
-   "syl": 5.1
+   "syl": 4.8,
+   "pick": "r50598491636"
   },
   {
    "i": 6,
    "name": "Рон",
+   "t": 19.286,
+   "ru": "Ура!",
+   "text": "Oley!",
+   "lid": 0.0,
+   "src": "canora:elif",
+   "heard": "Olay",
+   "clear": 0.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.16,
+   "over": 0.01,
+   "sec": 0.7,
+   "window": 0.69,
+   "ru_sec": 0.47,
+   "syl_ru": 4.3,
+   "syl": 2.9,
+   "pick": "r50598491636"
+  },
+  {
+   "i": 7,
+   "name": "Барсик",
    "t": 19.286,
    "ru": "Ура!",
    "text": "Oley!",
@@ -384,16 +406,17 @@
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.16,
-   "over": 0.02,
+   "over": 0.01,
    "sec": 0.7,
    "window": 0.69,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50598491636"
   },
   {
-   "i": 7,
-   "name": "Барсик",
+   "i": 8,
+   "name": "Пик",
    "t": 19.286,
    "ru": "Ура!",
    "text": "Oley!",
@@ -405,33 +428,13 @@
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.16,
-   "over": 0.01,
-   "sec": 0.7,
-   "window": 0.69,
-   "ru_sec": 0.47,
-   "syl_ru": 4.3,
-   "syl": 2.9
-  },
-  {
-   "i": 8,
-   "name": "Пик",
-   "t": 19.286,
-   "ru": "Ура!",
-   "text": "Oley!",
-   "lid": 0.0,
-   "src": "canora:elif",
-   "heard": "Olayız.",
-   "clear": 0.0,
-   "extra": 1,
-   "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.16,
    "over": 0.0,
    "sec": 0.69,
    "window": 0.69,
    "ru_sec": 0.4,
    "syl_ru": 5.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50598491636"
   },
   {
    "i": 9,
@@ -440,24 +443,25 @@
    "ru": "А я знаю! Тебя кто-то вспоминает!",
    "text": "Ben biliyorum! Biri seni anıyor!",
    "takes": [
-    3.82,
-    3.73
+    3.67,
+    3.75
    ],
    "lid": 0.999,
    "src": "canora:emre",
-   "mos": 3.82,
+   "mos": 3.75,
    "heard": "Ben biliyorum, biri seni anıyor.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.407,
+   "speed": 1.405,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 2.3,
    "window": 3.78,
    "ru_sec": 2.06,
    "syl_ru": 4.9,
-   "syl": 4.3
+   "syl": 4.4,
+   "pick": "r50598491636"
   },
   {
    "i": 10,
@@ -478,7 +482,8 @@
    "window": 2.81,
    "ru_sec": 2.6,
    "syl_ru": 3.9,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50755678836"
   },
   {
    "i": 11,
@@ -499,7 +504,8 @@
    "window": 4.03,
    "ru_sec": 3.31,
    "syl_ru": 3.3,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50755678836"
   },
   {
    "i": 12,
@@ -520,7 +526,8 @@
    "window": 4.65,
    "ru_sec": 3.53,
    "syl_ru": 3.7,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50755678836"
   },
   {
    "i": 14,
@@ -528,21 +535,26 @@
    "t": 36.568,
    "ru": "Вспоминают — это просто шутка такая!",
    "text": "Anılıyorlar demek sadece bir şaka!",
+   "takes": [
+    3.79,
+    3.7
+   ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 4.31,
+   "mos": 3.79,
    "heard": "Anılıyorlar demek sadece bir şaka.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.166,
-   "tempo": 1.0,
+   "speed": 1.128,
+   "tempo": 1.05,
    "over": 0.01,
-   "sec": 2.93,
+   "sec": 2.92,
    "window": 2.92,
    "ru_sec": 2.7,
    "syl_ru": 4.1,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50598491636"
   },
   {
    "i": 15,
@@ -568,7 +580,8 @@
    "window": 3.74,
    "ru_sec": 3.52,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 16,
@@ -577,13 +590,13 @@
    "ru": "Ребята, положите ладошку на животик! Прямо под грудку!",
    "text": "Çocuklar, elinizi karnınıza koyun! Göğsün hemen altına!",
    "takes": [
-    3.89,
-    3.95
+    3.91,
+    3.56
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.95,
-   "heard": "Çocuklar elinizi karnınıza koyun. Göğsün hemen altına",
+   "mos": 3.91,
+   "heard": "Çocuklar elinizi karnınıza koyun. Göğsün hemen altına.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -594,7 +607,8 @@
    "window": 5.48,
    "ru_sec": 3.36,
    "syl_ru": 5.6,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50598491636"
   },
   {
    "i": 17,
@@ -615,7 +629,8 @@
    "window": 2.96,
    "ru_sec": 2.74,
    "syl_ru": 3.3,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50755678836"
   },
   {
    "i": 18,
@@ -636,7 +651,8 @@
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 4.9,
-   "syl": 5.9
+   "syl": 5.9,
+   "pick": "r50755678836"
   },
   {
    "i": 19,
@@ -658,7 +674,8 @@
    "window": 3.5,
    "ru_sec": 3.28,
    "syl_ru": 4.9,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50755678836"
   },
   {
    "i": 20,
@@ -679,7 +696,8 @@
    "window": 2.86,
    "ru_sec": 2.64,
    "syl_ru": 4.9,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r50755678836"
   },
   {
    "i": 21,
@@ -705,7 +723,8 @@
    "window": 3.78,
    "ru_sec": 3.56,
    "syl_ru": 5.1,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50755678836"
   },
   {
    "i": 22,
@@ -713,20 +732,22 @@
    "t": 64.321,
    "ru": "А лёгкие — это что?",
    "text": "Akciğer da ne?",
-   "lid": 0.0,
+   "lid": 0.488,
    "src": "canora:elif",
-   "heard": "Aç yer da ne?",
-   "clear": 66.7,
-   "extra": 2,
+   "mos": 3.71,
+   "heard": "Akciğer da ne?",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.011,
-   "tempo": 1.04,
-   "over": 0.01,
-   "sec": 1.71,
+   "speed": 1.0,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.66,
    "window": 1.7,
    "ru_sec": 1.48,
    "syl_ru": 4.1,
-   "syl": 2.9
+   "syl": 3.0,
+   "pick": "r50598491636"
   },
   {
    "i": 23,
@@ -752,7 +773,8 @@
    "window": 2.7,
    "ru_sec": 2.48,
    "syl_ru": 5.2,
-   "syl": 5.5
+   "syl": 5.5,
+   "pick": "r50755678836"
   },
   {
    "i": 24,
@@ -761,24 +783,25 @@
    "ru": "Сделайте глубокий вдох! Батут опускается, а животик надувается!",
    "text": "Derin nefes alın! Trambolin iner, karın şişer!",
    "takes": [
-    2.55,
-    3.28
+    0.0,
+    0.0
    ],
-   "lid": 0.998,
+   "lid": 0.997,
    "src": "canora:elif",
-   "mos": 3.28,
-   "heard": "Derin nefes alın, trambolin iner, karın şişer.",
+   "mos": 0.0,
+   "heard": "Derin nefes alın Trambolin iner, karın şişer",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.044,
+   "speed": 1.057,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.89,
+   "sec": 5.08,
    "window": 6.47,
    "ru_sec": 3.65,
    "syl_ru": 5.8,
-   "syl": 3.1
+   "syl": 3.0,
+   "pick": "r50598491636"
   },
   {
    "i": 25,
@@ -804,7 +827,8 @@
    "window": 3.18,
    "ru_sec": 2.96,
    "syl_ru": 4.4,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50755678836"
   },
   {
    "i": 26,
@@ -830,7 +854,8 @@
    "window": 5.76,
    "ru_sec": 2.94,
    "syl_ru": 6.1,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 27,
@@ -851,7 +876,8 @@
    "window": 4.23,
    "ru_sec": 4.02,
    "syl_ru": 2.5,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 28,
@@ -872,7 +898,8 @@
    "window": 3.62,
    "ru_sec": 3.4,
    "syl_ru": 4.7,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50755678836"
   },
   {
    "i": 29,
@@ -893,7 +920,8 @@
    "window": 3.22,
    "ru_sec": 3.0,
    "syl_ru": 5.7,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50755678836"
   },
   {
    "i": 30,
@@ -914,7 +942,8 @@
    "window": 4.66,
    "ru_sec": 3.54,
    "syl_ru": 3.7,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50755678836"
   },
   {
    "i": 36,
@@ -935,7 +964,8 @@
    "window": 2.47,
    "ru_sec": 2.25,
    "syl_ru": 4.9,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50755678836"
   },
   {
    "i": 37,
@@ -944,24 +974,25 @@
    "ru": "А почему он вдруг вздрагивает?",
    "text": "Peki neden birden titriyor?",
    "takes": [
-    4.02,
-    3.94
+    4.01,
+    4.15
    ],
-   "lid": 0.999,
+   "lid": 0.998,
    "src": "canora:elif",
-   "mos": 4.02,
+   "mos": 4.15,
    "heard": "Peki neden birden titriyor?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.23,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.11,
+   "speed": 1.229,
+   "tempo": 1.04,
+   "over": 0.02,
+   "sec": 2.15,
    "window": 2.14,
    "ru_sec": 1.92,
    "syl_ru": 4.7,
-   "syl": 3.8
+   "syl": 3.7,
+   "pick": "r50598491636"
   },
   {
    "i": 38,
@@ -982,7 +1013,8 @@
    "window": 3.5,
    "ru_sec": 3.28,
    "syl_ru": 5.5,
-   "syl": 5.0
+   "syl": 5.0,
+   "pick": "r50755678836"
   },
   {
    "i": 39,
@@ -1008,7 +1040,8 @@
    "window": 7.25,
    "ru_sec": 2.83,
    "syl_ru": 3.5,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 40,
@@ -1034,7 +1067,8 @@
    "window": 3.5,
    "ru_sec": 2.68,
    "syl_ru": 3.7,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r50755678836"
   },
   {
    "i": 41,
@@ -1056,7 +1090,8 @@
    "window": 4.59,
    "ru_sec": 4.37,
    "syl_ru": 2.1,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r50755678836"
   },
   {
    "i": 42,
@@ -1082,7 +1117,8 @@
    "window": 2.34,
    "ru_sec": 1.12,
    "syl_ru": 4.5,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50755678836"
   },
   {
    "i": 43,
@@ -1103,7 +1139,8 @@
    "window": 1.88,
    "ru_sec": 0.76,
    "syl_ru": 3.9,
-   "syl": 1.9
+   "syl": 1.9,
+   "pick": "r50755678836"
   },
   {
    "i": 44,
@@ -1112,24 +1149,25 @@
    "ru": "Ой! Меня тоже подбросило!",
    "text": "Ay! Beni de zıplattı!",
    "takes": [
-    3.46,
-    3.41
+    3.64,
+    3.61
    ],
-   "lid": 0.993,
+   "lid": 0.277,
    "src": "canora:emre",
-   "mos": 3.46,
-   "heard": "Ay. Beni de zıplattı.",
+   "mos": 3.64,
+   "heard": "Ay, beni de zıplattı.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.382,
+   "speed": 1.374,
    "tempo": 1.02,
    "over": 0.0,
-   "sec": 2.0,
+   "sec": 1.99,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.1,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50598491636"
   },
   {
    "i": 45,
@@ -1150,7 +1188,8 @@
    "window": 4.62,
    "ru_sec": 3.5,
    "syl_ru": 3.1,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 50,
@@ -1171,7 +1210,8 @@
    "window": 2.54,
    "ru_sec": 2.32,
    "syl_ru": 3.5,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 51,
@@ -1179,25 +1219,22 @@
    "t": 144.522,
    "ru": "Вторая подсказка разгадана! Кто ест быстро, тот икает!",
    "text": "İkinci ipucu çözüldü! Hızlı yiyen hıçkırır!",
-   "takes": [
-    2.86,
-    2.84
-   ],
-   "lid": 0.99,
+   "lid": 0.955,
    "src": "canora:elif",
-   "mos": 2.86,
+   "mos": 2.74,
    "heard": "ikinci ipucu çözüldü hızlı yiyen hıçkırır",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.438,
+   "speed": 1.45,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 3.24,
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 5.2,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50598491636"
   },
   {
    "i": 52,
@@ -1205,21 +1242,26 @@
    "t": 147.904,
    "ru": "А почему так?",
    "text": "Peki neden böyle?",
+   "takes": [
+    3.88,
+    3.91
+   ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 4.06,
+   "mos": 3.91,
    "heard": "Peki neden böyle?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.17,
-   "over": 0.0,
-   "sec": 1.18,
+   "tempo": 1.18,
+   "over": 0.02,
+   "sec": 1.19,
    "window": 1.17,
    "ru_sec": 0.95,
    "syl_ru": 5.2,
-   "syl": 5.1
+   "syl": 5.0,
+   "pick": "r50598491636"
   },
   {
    "i": 53,
@@ -1228,24 +1270,25 @@
    "ru": "Когда спешим, мы глотаем воздух. Много-много воздуха!",
    "text": "Acele edince hava yutarız. Bir sürü hava!",
    "takes": [
-    2.62,
-    2.76
+    2.69,
+    2.64
    ],
-   "lid": 0.996,
+   "lid": 0.99,
    "src": "canora:elif",
-   "mos": 2.76,
+   "mos": 2.69,
    "heard": "Acele edince hava yutarız. Bir sürü hava",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.362,
-   "tempo": 1.03,
+   "speed": 1.374,
+   "tempo": 1.0,
    "over": 0.01,
    "sec": 3.51,
    "window": 3.5,
    "ru_sec": 3.27,
    "syl_ru": 4.9,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50598491636"
   },
   {
    "i": 54,
@@ -1253,25 +1296,22 @@
    "t": 152.733,
    "ru": "Я ел воздух? А он без печенья невкусный!",
    "text": "Hava mı yedim? Kurabiyesiz tadı yok!",
-   "takes": [
-    3.64,
-    4.19
-   ],
-   "lid": 0.882,
+   "lid": 0.932,
    "src": "canora:elif",
-   "mos": 4.19,
+   "mos": 4.05,
    "heard": "Hava mı yedim? Kurabiyesiz tadı yok.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.219,
-   "tempo": 1.07,
+   "speed": 1.266,
+   "tempo": 1.06,
    "over": 0.01,
    "sec": 3.31,
    "window": 3.3,
    "ru_sec": 3.08,
    "syl_ru": 4.2,
-   "syl": 3.6
+   "syl": 3.6,
+   "pick": "r50598491636"
   },
   {
    "i": 60,
@@ -1292,7 +1332,8 @@
    "window": 4.33,
    "ru_sec": 4.11,
    "syl_ru": 5.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50755678836"
   },
   {
    "i": 61,
@@ -1300,25 +1341,22 @@
    "t": 162.53,
    "ru": "Значит, батут не любит спешку?",
    "text": "Demek trambolin acele sevmiyor?",
-   "takes": [
-    4.03,
-    4.1
-   ],
    "lid": 0.999,
    "src": "canora:emre",
-   "mos": 4.1,
-   "heard": "Demek Trambolin acele sevmiyor?",
+   "mos": 4.09,
+   "heard": "Demek Trambolin acele sevmiyor.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.103,
-   "tempo": 1.06,
+   "speed": 1.0,
+   "tempo": 1.1,
    "over": 0.01,
-   "sec": 2.4,
+   "sec": 2.39,
    "window": 2.38,
    "ru_sec": 2.16,
    "syl_ru": 4.2,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50598491636"
   },
   {
    "i": 62,
@@ -1344,7 +1382,8 @@
    "window": 4.99,
    "ru_sec": 4.77,
    "syl_ru": 5.7,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50755678836"
   },
   {
    "i": 63,
@@ -1365,7 +1404,8 @@
    "window": 2.76,
    "ru_sec": 2.54,
    "syl_ru": 3.5,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50755678836"
   },
   {
    "i": 64,
@@ -1374,24 +1414,25 @@
    "ru": "Вот поэтому я тебя и остановил!",
    "text": "Bu yüzden seni durdurdum!",
    "takes": [
-    3.89,
-    3.85
+    3.52,
+    4.03
    ],
-   "lid": 0.998,
+   "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.89,
+   "mos": 4.03,
    "heard": "Bu yüzden seni durdurdum.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.255,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.04,
+   "speed": 1.204,
+   "tempo": 1.01,
+   "over": 0.01,
+   "sec": 2.15,
    "window": 2.14,
    "ru_sec": 1.91,
    "syl_ru": 6.3,
-   "syl": 3.9
+   "syl": 3.7,
+   "pick": "r50598491636"
   },
   {
    "i": 65,
@@ -1413,7 +1454,8 @@
    "window": 2.03,
    "ru_sec": 1.81,
    "syl_ru": 5.0,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 66,
@@ -1422,24 +1464,25 @@
    "ru": "Когда очень-очень много смеёмся! От смеха мы тоже глотаем воздух.",
    "text": "Çok çok güldüğümüzde! Gülünce de hava yutarız.",
    "takes": [
-    3.28,
-    3.31
+    3.22,
+    3.1
    ],
-   "lid": 0.997,
+   "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.31,
-   "heard": "Çok çok güldüğümüzde Gülünce de hava yutarız",
+   "mos": 3.22,
+   "heard": "Çok çok güldüğümüzde Gülünce de hava yutarız.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.295,
+   "speed": 1.303,
    "tempo": 1.02,
    "over": 0.01,
    "sec": 3.72,
    "window": 3.72,
    "ru_sec": 3.5,
    "syl_ru": 5.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50598491636"
   },
   {
    "i": 67,
@@ -1460,7 +1503,8 @@
    "window": 1.86,
    "ru_sec": 1.64,
    "syl_ru": 4.9,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 68,
@@ -1481,7 +1525,8 @@
    "window": 3.08,
    "ru_sec": 2.86,
    "syl_ru": 5.9,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50755678836"
   },
   {
    "i": 69,
@@ -1502,7 +1547,8 @@
    "window": 3.11,
    "ru_sec": 1.99,
    "syl_ru": 4.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50755678836"
   },
   {
    "i": 70,
@@ -1528,7 +1574,8 @@
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 3.8,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50755678836"
   },
   {
    "i": 76,
@@ -1537,24 +1584,25 @@
    "ru": "Ой… А у меня прошло! Само!",
    "text": "Ay… Benimki geçti! Kendiliğinden!",
    "takes": [
-    3.49,
-    3.41
+    3.53,
+    3.37
    ],
-   "lid": 0.996,
+   "lid": 0.998,
    "src": "canora:emre",
-   "mos": 3.49,
-   "heard": "Ay, benimki geçti. Kendiliğinden...",
+   "mos": 3.53,
+   "heard": "Ay benimki geçti. Kendiliğinden.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.02,
-   "over": 0.0,
-   "sec": 2.91,
+   "tempo": 1.07,
+   "over": 0.01,
+   "sec": 2.92,
    "window": 2.92,
    "ru_sec": 2.69,
    "syl_ru": 3.3,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50598491636"
   },
   {
    "i": 77,
@@ -1576,7 +1624,8 @@
    "window": 3.04,
    "ru_sec": 2.82,
    "syl_ru": 5.7,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50755678836"
   },
   {
    "i": 78,
@@ -1597,7 +1646,8 @@
    "window": 4.9,
    "ru_sec": 4.68,
    "syl_ru": 4.7,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50755678836"
   },
   {
    "i": 79,
@@ -1606,24 +1656,25 @@
    "ru": "Рон, подожди! Бежим за ним!",
    "text": "Ron, bekle! Peşinden koşalım!",
    "takes": [
-    3.63,
-    3.65
+    3.95,
+    3.4
    ],
-   "lid": 0.999,
+   "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.65,
+   "mos": 3.95,
    "heard": "Ron bekle, peşinden koşalım.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.16,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.73,
+   "sec": 3.47,
    "window": 4.49,
    "ru_sec": 2.15,
    "syl_ru": 3.7,
-   "syl": 3.3
+   "syl": 2.6,
+   "pick": "r50598491636"
   },
   {
    "i": 80,
@@ -1644,7 +1695,8 @@
    "window": 3.97,
    "ru_sec": 3.7,
    "syl_ru": 2.7,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50755678836"
   },
   {
    "i": 82,
@@ -1665,7 +1717,8 @@
    "window": 4.41,
    "ru_sec": 1.99,
    "syl_ru": 4.0,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50755678836"
   },
   {
    "i": 84,
@@ -1686,7 +1739,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 5.1,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50755678836"
   },
   {
    "i": 85,
@@ -1712,7 +1766,8 @@
    "window": 3.81,
    "ru_sec": 3.59,
    "syl_ru": 5.0,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50755678836"
   },
   {
    "i": 86,
@@ -1721,24 +1776,25 @@
    "ru": "Дверца? Вот дверь! Сейчас найду, кто там икает!",
    "text": "Kapı mı? İşte kapı! Orada kim hıçkırıyor, bulacağım!",
    "takes": [
-    3.98,
-    3.82
+    3.95,
+    3.88
    ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.98,
+   "mos": 3.95,
    "heard": "Kapı mı? İşte kapı. Orada kim hıçkırıyor? Bulacağım.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.34,
-   "tempo": 1.04,
+   "speed": 1.343,
+   "tempo": 1.03,
    "over": 0.0,
    "sec": 4.56,
    "window": 4.56,
    "ru_sec": 3.99,
    "syl_ru": 3.0,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50598491636"
   },
   {
    "i": 88,
@@ -1759,7 +1815,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 2.7,
-   "syl": 2.1
+   "syl": 2.1,
+   "pick": "r50755678836"
   },
   {
    "i": 90,
@@ -1767,20 +1824,22 @@
    "t": 242.488,
    "ru": "Рон, это же ты икаешь!",
    "text": "Ron, hıçkıran sensin!",
-   "lid": 0.578,
+   "lid": 0.876,
    "src": "canora:emre",
-   "heard": "Ron Kıçkıran Sensin",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 3.86,
+   "heard": "Ron hıçkıran sensin",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 0.97,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.11,
+   "sec": 2.16,
    "window": 2.21,
    "ru_sec": 1.99,
    "syl_ru": 3.5,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50598491636"
   },
   {
    "i": 96,
@@ -1789,12 +1848,12 @@
    "ru": "Не та дверца! Наша дверца прячется в горлышке. Её не ви́дно.",
    "text": "Bu kapı değil! Bizim kapımız boğazda saklı. Görünmez.",
    "takes": [
-    3.58,
-    3.25
+    3.63,
+    3.6
    ],
-   "lid": 0.989,
+   "lid": 0.995,
    "src": "canora:elif",
-   "mos": 3.58,
+   "mos": 3.63,
    "heard": "Bu kapı değil, bizim kapımız boğazda saklı, görünmez.",
    "clear": 100.0,
    "extra": 0,
@@ -1806,7 +1865,8 @@
    "window": 4.42,
    "ru_sec": 4.21,
    "syl_ru": 4.3,
-   "syl": 4.2
+   "syl": 4.2,
+   "pick": "r50598491636"
   },
   {
    "i": 97,
@@ -1832,7 +1892,8 @@
    "window": 4.71,
    "ru_sec": 3.49,
    "syl_ru": 5.4,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50755678836"
   },
   {
    "i": 98,
@@ -1853,7 +1914,8 @@
    "window": 2.55,
    "ru_sec": 2.33,
    "syl_ru": 4.3,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50755678836"
   },
   {
    "i": 99,
@@ -1862,12 +1924,12 @@
    "ru": "Это и есть дверца! Когда мы спокойно дышим, она открыта.",
    "text": "İşte o kapı! Sakin nefes alırken açıktır.",
    "takes": [
-    3.16,
-    3.43
+    3.21,
+    3.36
    ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.43,
+   "mos": 3.36,
    "heard": "İşte o kapı, sakin nefes alırken açıktır.",
    "clear": 100.0,
    "extra": 0,
@@ -1879,7 +1941,8 @@
    "window": 3.41,
    "ru_sec": 3.19,
    "syl_ru": 6.0,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50598491636"
   },
   {
    "i": 100,
@@ -1905,7 +1968,8 @@
    "window": 3.21,
    "ru_sec": 2.99,
    "syl_ru": 5.0,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 101,
@@ -1926,7 +1990,8 @@
    "window": 5.69,
    "ru_sec": 5.47,
    "syl_ru": 3.1,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 102,
@@ -1952,7 +2017,8 @@
    "window": 3.09,
    "ru_sec": 1.97,
    "syl_ru": 4.6,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50755678836"
   },
   {
    "i": 103,
@@ -1973,7 +2039,8 @@
    "window": 2.01,
    "ru_sec": 1.79,
    "syl_ru": 4.5,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50755678836"
   },
   {
    "i": 104,
@@ -1982,24 +2049,25 @@
    "ru": "Я воздух! Бегу-у-у!",
    "text": "Ben havayım! Koşuyorum!",
    "takes": [
-    3.77,
-    3.6
+    3.85,
+    3.75
    ],
-   "lid": 0.99,
+   "lid": 0.972,
    "src": "canora:elif",
-   "mos": 3.77,
-   "heard": "Ben Hava'yım. Koşuyorum.",
+   "mos": 3.85,
+   "heard": "Ben Hava'yım, koşuyorum.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
-   "tempo": 1.0,
+   "speed": 1.298,
+   "tempo": 1.02,
    "over": 0.0,
-   "sec": 2.32,
+   "sec": 2.44,
    "window": 2.45,
    "ru_sec": 1.93,
    "syl_ru": 3.6,
-   "syl": 2.6
+   "syl": 2.5,
+   "pick": "r50598491636"
   },
   {
    "i": 105,
@@ -2025,7 +2093,8 @@
    "window": 2.15,
    "ru_sec": 1.88,
    "syl_ru": 4.2,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50755678836"
   },
   {
    "i": 107,
@@ -2046,7 +2115,8 @@
    "window": 0.62,
    "ru_sec": 0.4,
    "syl_ru": 2.5,
-   "syl": 1.7
+   "syl": 1.7,
+   "pick": "r50755678836"
   },
   {
    "i": 113,
@@ -2067,7 +2137,8 @@
    "window": 5.27,
    "ru_sec": 5.05,
    "syl_ru": 5.1,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50755678836"
   },
   {
    "i": 114,
@@ -2089,7 +2160,8 @@
    "window": 6.1,
    "ru_sec": 5.88,
    "syl_ru": 5.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50755678836"
   },
   {
    "i": 115,
@@ -2115,7 +2187,8 @@
    "window": 4.44,
    "ru_sec": 4.22,
    "syl_ru": 5.7,
-   "syl": 4.7
+   "syl": 4.7,
+   "pick": "r50755678836"
   },
   {
    "i": 116,
@@ -2124,12 +2197,12 @@
    "ru": "Так вот кто прятался у Рона в животе! Батут и дверца!",
    "text": "Ron'un karnında saklanan bunlarmış! Trambolin ve kapı!",
    "takes": [
-    4.0,
-    3.87
+    4.1,
+    4.1
    ],
    "lid": 0.989,
    "src": "canora:elif",
-   "mos": 4.0,
+   "mos": 4.1,
    "heard": "Ron'un karnında saklanan bunlarmış. Çamburin ve kapı.",
    "clear": 85.7,
    "extra": 1,
@@ -2141,7 +2214,8 @@
    "window": 3.82,
    "ru_sec": 3.6,
    "syl_ru": 4.7,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50598491636"
   },
   {
    "i": 117,
@@ -2151,18 +2225,19 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Olay.",
+   "heard": "Olayız.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.12,
-   "over": 0.01,
-   "sec": 0.73,
+   "over": 0.0,
+   "sec": 0.72,
    "window": 0.71,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.7
+   "syl": 2.8,
+   "pick": "r50598491636"
   },
   {
    "i": 118,
@@ -2172,18 +2247,19 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Olay!",
+   "heard": "Olayız.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.12,
-   "over": 0.0,
-   "sec": 0.71,
+   "tempo": 1.11,
+   "over": 0.01,
+   "sec": 0.73,
    "window": 0.71,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.8
+   "syl": 2.7,
+   "pick": "r50598491636"
   },
   {
    "i": 119,
@@ -2193,7 +2269,7 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Olay.",
+   "heard": "Olayız.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
@@ -2204,7 +2280,8 @@
    "window": 0.71,
    "ru_sec": 0.4,
    "syl_ru": 5.0,
-   "syl": 2.8
+   "syl": 2.8,
+   "pick": "r50598491636"
   },
   {
    "i": 120,
@@ -2214,18 +2291,19 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:emre",
-   "heard": "Olay.",
+   "heard": "Onayt.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.429,
+   "speed": 1.45,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 0.69,
+   "sec": 0.68,
    "window": 0.71,
    "ru_sec": 0.49,
    "syl_ru": 4.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50598491636"
   },
   {
    "i": 121,
@@ -2242,11 +2320,12 @@
    "speed": 1.45,
    "tempo": 1.12,
    "over": 0.01,
-   "sec": 0.72,
+   "sec": 0.73,
    "window": 0.71,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.8
+   "syl": 2.7,
+   "pick": "r50598491636"
   },
   {
    "i": 122,
@@ -2267,7 +2346,8 @@
    "window": 3.07,
    "ru_sec": 2.85,
    "syl_ru": 4.2,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50755678836"
   },
   {
    "i": 123,
@@ -2288,7 +2368,8 @@
    "window": 5.18,
    "ru_sec": 3.56,
    "syl_ru": 5.6,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r50755678836"
   },
   {
    "i": 124,
@@ -2314,7 +2395,8 @@
    "window": 5.31,
    "ru_sec": 2.69,
    "syl_ru": 5.2,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50755678836"
   },
   {
    "i": 125,
@@ -2340,7 +2422,8 @@
    "window": 5.58,
    "ru_sec": 5.36,
    "syl_ru": 2.8,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50755678836"
   },
   {
    "i": 126,
@@ -2361,7 +2444,8 @@
    "window": 3.71,
    "ru_sec": 3.49,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 127,
@@ -2370,24 +2454,25 @@
    "ru": "Глоток… Ещё глоток…",
    "text": "Bir yudum… Bir yudum daha…",
    "takes": [
-    3.74,
-    3.55
+    3.8,
+    3.79
    ],
-   "lid": 0.958,
+   "lid": 0.0,
    "src": "canora:elif",
-   "mos": 3.74,
-   "heard": "Bir yudum, bir yudum daha.",
+   "mos": 3.8,
+   "heard": "Bir yudum, bir yudum daha",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.442,
-   "tempo": 1.0,
-   "over": 0.0,
-   "sec": 2.18,
+   "speed": 1.439,
+   "tempo": 1.06,
+   "over": 0.01,
+   "sec": 2.28,
    "window": 2.27,
    "ru_sec": 2.05,
    "syl_ru": 2.9,
-   "syl": 3.7
+   "syl": 3.5,
+   "pick": "r50598491636"
   },
   {
    "i": 128,
@@ -2396,24 +2481,25 @@
    "ru": "Второе — дышим спокойно. Медленно вдыхаем носиком. И медленно выдыхаем.",
    "text": "İkincisi sakin nefes alalım. Burnumuzdan yavaşça alıp yavaşça verelim.",
    "takes": [
-    3.09,
-    2.81
+    3.29,
+    3.18
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.09,
+   "mos": 3.29,
    "heard": "İkincisi sakin nefes alalım. Burnumuzdan yavaşça alıp yavaşça verelim.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.198,
+   "speed": 1.202,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 6.02,
+   "sec": 5.96,
    "window": 7.25,
    "ru_sec": 4.43,
    "syl_ru": 5.0,
-   "syl": 4.3
+   "syl": 4.4,
+   "pick": "r50598491636"
   },
   {
    "i": 129,
@@ -2422,24 +2508,25 @@
    "ru": "Вдох… Выдох… Вдох… Выдох…",
    "text": "Nefes al… Nefes ver… Nefes al… Nefes ver…",
    "takes": [
-    3.37,
-    3.29
+    3.42,
+    3.44
    ],
-   "lid": 0.983,
+   "lid": 0.959,
    "src": "canora:elif",
-   "mos": 3.37,
+   "mos": 3.44,
    "heard": "Nefes al, nefes ver, nefes al, nefes ver.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.31,
-   "over": 0.02,
-   "sec": 3.72,
+   "over": 0.04,
+   "sec": 3.74,
    "window": 3.7,
    "ru_sec": 3.48,
    "syl_ru": 1.7,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50598491636"
   },
   {
    "i": 130,
@@ -2448,24 +2535,25 @@
    "ru": "Ребята, подышите вместе с Роном! Медленно-медленно!",
    "text": "Çocuklar, Ron'la birlikte nefes alın! Yavaş yavaş!",
    "takes": [
-    3.41,
-    3.58
+    3.52,
+    3.69
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.58,
+   "mos": 3.69,
    "heard": "Çocuklar Ron'la birlikte nefes alın. Yavaş yavaş.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.449,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 3.61,
    "window": 5.52,
    "ru_sec": 3.3,
    "syl_ru": 5.2,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50598491636"
   },
   {
    "i": 131,
@@ -2491,7 +2579,8 @@
    "window": 3.31,
    "ru_sec": 3.09,
    "syl_ru": 5.2,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50755678836"
   },
   {
    "i": 132,
@@ -2513,7 +2602,8 @@
    "window": 5.31,
    "ru_sec": 5.09,
    "syl_ru": 1.4,
-   "syl": 1.1
+   "syl": 1.1,
+   "pick": "r50755678836"
   },
   {
    "i": 133,
@@ -2534,7 +2624,8 @@
    "window": 3.53,
    "ru_sec": 3.31,
    "syl_ru": 2.7,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 134,
@@ -2555,7 +2646,8 @@
    "window": 1.61,
    "ru_sec": 0.4,
    "syl_ru": 5.0,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50598491636"
   },
   {
    "i": 135,
@@ -2565,7 +2657,7 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:elif",
-   "heard": "Olayız.",
+   "heard": "Olay.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
@@ -2576,7 +2668,8 @@
    "window": 1.61,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50598491636"
   },
   {
    "i": 136,
@@ -2597,7 +2690,8 @@
    "window": 1.61,
    "ru_sec": 0.47,
    "syl_ru": 4.3,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50598491636"
   },
   {
    "i": 137,
@@ -2607,7 +2701,7 @@
    "text": "Oley!",
    "lid": 0.0,
    "src": "canora:emre",
-   "heard": "Olayın.",
+   "heard": "Olay.",
    "clear": 0.0,
    "extra": 1,
    "shift": 0.0,
@@ -2618,7 +2712,8 @@
    "window": 1.61,
    "ru_sec": 0.49,
    "syl_ru": 4.0,
-   "syl": 2.9
+   "syl": 2.9,
+   "pick": "r50598491636"
   },
   {
    "i": 138,
@@ -2644,7 +2739,8 @@
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 4.5,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50755678836"
   },
   {
    "i": 143,
@@ -2665,7 +2761,8 @@
    "window": 3.54,
    "ru_sec": 3.32,
    "syl_ru": 5.1,
-   "syl": 3.7
+   "syl": 3.7,
+   "pick": "r50755678836"
   },
   {
    "i": 144,
@@ -2691,7 +2788,8 @@
    "window": 4.45,
    "ru_sec": 4.23,
    "syl_ru": 5.4,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 145,
@@ -2712,7 +2810,8 @@
    "window": 4.4,
    "ru_sec": 4.18,
    "syl_ru": 4.1,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50755678836"
   },
   {
    "i": 150,
@@ -2721,24 +2820,25 @@
    "ru": "Водичка маленькими глоточками, спокойное дыхание и немножко подождать. Вот и вся помощь!",
    "text": "Küçük yudumlarla su, sakin nefes ve biraz bekleme. Yardım bu kadar!",
    "takes": [
-    3.92,
-    3.64
+    3.99,
+    3.87
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.92,
+   "mos": 3.99,
    "heard": "Küçük yudumlarla su, sakin nefes ve biraz bekleme. Yardım bu kadar.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.153,
+   "speed": 1.152,
    "tempo": 1.06,
-   "over": 0.01,
-   "sec": 5.61,
+   "over": 0.02,
+   "sec": 5.62,
    "window": 5.61,
    "ru_sec": 5.39,
    "syl_ru": 5.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50598491636"
   },
   {
    "i": 151,
@@ -2746,25 +2846,22 @@
    "t": 387.064,
    "ru": "А если икота очень-очень долго не проходит?",
    "text": "Peki hıçkırık çok çok uzun süre geçmezse?",
-   "takes": [
-    3.95,
-    3.81
-   ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.95,
+   "mos": 4.05,
    "heard": "Peki hıçkırık çok çok uzun süre geçmezse?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.188,
    "tempo": 1.06,
-   "over": 0.0,
-   "sec": 3.13,
+   "over": 0.01,
+   "sec": 3.14,
    "window": 3.13,
    "ru_sec": 2.91,
    "syl_ru": 5.5,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r50598491636"
   },
   {
    "i": 152,
@@ -2790,7 +2887,8 @@
    "window": 3.03,
    "ru_sec": 2.81,
    "syl_ru": 5.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 153,
@@ -2816,7 +2914,8 @@
    "window": 3.4,
    "ru_sec": 3.18,
    "syl_ru": 6.3,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 154,
@@ -2842,7 +2941,8 @@
    "window": 5.22,
    "ru_sec": 5.0,
    "syl_ru": 2.8,
-   "syl": 2.7
+   "syl": 2.7,
+   "pick": "r50755678836"
   },
   {
    "i": 155,
@@ -2851,12 +2951,12 @@
    "ru": "Молодец, Рон! А теперь — на горку!",
    "text": "Aferin Ron! Şimdi tepeye!",
    "takes": [
-    3.52,
-    3.68
+    3.46,
+    3.85
    ],
-   "lid": 0.994,
+   "lid": 0.986,
    "src": "canora:elif",
-   "mos": 3.68,
+   "mos": 3.85,
    "heard": "Aferin Ron, şimdi tepeye",
    "clear": 100.0,
    "extra": 0,
@@ -2868,7 +2968,8 @@
    "window": 12.48,
    "ru_sec": 3.0,
    "syl_ru": 3.3,
-   "syl": 2.2
+   "syl": 2.2,
+   "pick": "r50598491636"
   },
   {
    "i": 157,
@@ -2876,21 +2977,22 @@
    "t": 415.665,
    "ru": "Приехал! Голова в снегу, хвост на у́лице!",
    "text": "Vardım! Kafam karda, kuyruğum dışarıda!",
-   "lid": 0.994,
+   "lid": 0.995,
    "src": "canora:elif",
-   "mos": 3.83,
+   "mos": 4.2,
    "heard": "Vardım, kafam karda, kuyruğum dışarıda.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.266,
-   "tempo": 1.01,
-   "over": 0.02,
-   "sec": 3.44,
+   "speed": 1.206,
+   "tempo": 1.13,
+   "over": 0.0,
+   "sec": 3.42,
    "window": 3.42,
    "ru_sec": 3.2,
    "syl_ru": 3.8,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50598491636"
   },
   {
    "i": 159,
@@ -2911,7 +3013,8 @@
    "window": 2.8,
    "ru_sec": 1.68,
    "syl_ru": 4.2,
-   "syl": 2.2
+   "syl": 2.2,
+   "pick": "r50755678836"
   },
   {
    "i": 160,
@@ -2932,7 +3035,8 @@
    "window": 1.95,
    "ru_sec": 1.74,
    "syl_ru": 4.0,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50755678836"
   },
   {
    "i": 161,
@@ -2953,7 +3057,8 @@
    "window": 2.63,
    "ru_sec": 2.4,
    "syl_ru": 5.0,
-   "syl": 3.0
+   "syl": 3.0,
+   "pick": "r50755678836"
   },
   {
    "i": 162,
@@ -2974,7 +3079,8 @@
    "window": 1.94,
    "ru_sec": 1.72,
    "syl_ru": 4.6,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50755678836"
   },
   {
    "i": 163,
@@ -3000,7 +3106,8 @@
    "window": 5.85,
    "ru_sec": 3.03,
    "syl_ru": 3.0,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 164,
@@ -3008,25 +3115,22 @@
    "t": 435.664,
    "ru": "А я не буду тебя пугать! Я буду ждать! Тихо-тихо!",
    "text": "Ben seni korkutmayacağım! Sessizce bekleyeceğim!",
-   "takes": [
-    3.84,
-    4.31
-   ],
    "lid": 0.998,
    "src": "canora:elif",
-   "mos": 4.31,
-   "heard": "Ben seni korkutmayacağım, sessizce bekleyeceğim.",
+   "mos": 4.32,
+   "heard": "Ben seni korkutmayacağım. Sessizce bekleyeceğim.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.206,
+   "speed": 1.201,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 4.46,
+   "sec": 4.35,
    "window": 4.54,
    "ru_sec": 3.72,
    "syl_ru": 4.6,
-   "syl": 3.4
+   "syl": 3.4,
+   "pick": "r50598491636"
   },
   {
    "i": 165,
@@ -3047,7 +3151,8 @@
    "window": 2.59,
    "ru_sec": 2.37,
    "syl_ru": 3.0,
-   "syl": 3.1
+   "syl": 3.1,
+   "pick": "r50755678836"
   },
   {
    "i": 166,
@@ -3055,20 +3160,26 @@
    "t": 442.95,
    "ru": "Работает! Батут успокоился!",
    "text": "İşe yaradı! Trambolin sakinleşti!",
+   "takes": [
+    3.69,
+    3.79
+   ],
    "lid": 0.998,
    "src": "canora:emre",
-   "heard": "İşe yaradı. Tramborin sakinleşti.",
-   "clear": 75.0,
-   "extra": 1,
+   "mos": 3.79,
+   "heard": "İşe yaradı. Trambolin sakinleşti.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.448,
    "tempo": 1.06,
    "over": 0.0,
    "sec": 2.29,
    "window": 2.29,
    "ru_sec": 2.07,
    "syl_ru": 4.3,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r50598491636"
   },
   {
    "i": 167,
@@ -3094,7 +3205,8 @@
    "window": 14.25,
    "ru_sec": 4.25,
    "syl_ru": 4.5,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50755678836"
   },
   {
    "i": 168,
@@ -3120,7 +3232,8 @@
    "window": 2.7,
    "ru_sec": 2.48,
    "syl_ru": 5.2,
-   "syl": 4.1
+   "syl": 4.1,
+   "pick": "r50755678836"
   },
   {
    "i": 174,
@@ -3141,7 +3254,8 @@
    "window": 5.61,
    "ru_sec": 5.4,
    "syl_ru": 5.7,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 175,
@@ -3150,24 +3264,25 @@
    "ru": "Я знаю! Это котлета! Я её быстро съел!",
    "text": "Biliyorum! Köfte! Hızlı yedim!",
    "takes": [
-    3.27,
-    3.06
+    2.78,
+    3.43
    ],
-   "lid": 0.959,
+   "lid": 0.982,
    "src": "canora:elif",
-   "mos": 3.27,
+   "mos": 3.43,
    "heard": "Biliyorum köfte hızlı yedim.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.195,
-   "tempo": 1.03,
+   "speed": 1.216,
+   "tempo": 1.01,
    "over": 0.0,
-   "sec": 3.69,
+   "sec": 3.68,
    "window": 3.68,
    "ru_sec": 3.46,
    "syl_ru": 3.5,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r50598491636"
   },
   {
    "i": 176,
@@ -3176,24 +3291,25 @@
    "ru": "Котлета не скачет, Рон!",
    "text": "Köfte zıplamaz Ron!",
    "takes": [
-    3.98,
-    4.0
+    3.86,
+    3.97
    ],
-   "lid": 0.933,
+   "lid": 0.952,
    "src": "canora:emre",
-   "mos": 4.0,
-   "heard": "Köfte zıplamaz, Ron.",
+   "mos": 3.97,
+   "heard": "Köfte zıplamaz Ron.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 0.92,
-   "tempo": 1.02,
+   "speed": 1.0,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.16,
+   "sec": 1.94,
    "window": 2.16,
    "ru_sec": 1.94,
    "syl_ru": 3.6,
-   "syl": 2.8
+   "syl": 3.1,
+   "pick": "r50598491636"
   },
   {
    "i": 177,
@@ -3214,7 +3330,8 @@
    "window": 2.43,
    "ru_sec": 2.21,
    "syl_ru": 3.6,
-   "syl": 3.3
+   "syl": 3.3,
+   "pick": "r50755678836"
   },
   {
    "i": 183,
@@ -3223,24 +3340,25 @@
    "ru": "Это икота!",
    "text": "Hıçkırık bu!",
    "takes": [
-    3.76,
-    3.63
+    3.68,
+    3.79
    ],
-   "lid": 0.0,
+   "lid": 0.36,
    "src": "canora:elif",
-   "mos": 3.76,
+   "mos": 3.79,
    "heard": "Hıçkırık bu.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.289,
-   "tempo": 1.04,
+   "speed": 1.415,
+   "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.23,
+   "sec": 1.12,
    "window": 1.23,
    "ru_sec": 1.01,
    "syl_ru": 5.0,
-   "syl": 3.3
+   "syl": 3.6,
+   "pick": "r50598491636"
   },
   {
    "i": 184,
@@ -3266,7 +3384,8 @@
    "window": 4.86,
    "ru_sec": 3.25,
    "syl_ru": 4.3,
-   "syl": 3.5
+   "syl": 3.5,
+   "pick": "r50755678836"
   },
   {
    "i": 185,
@@ -3275,24 +3394,25 @@
    "ru": "А теперь игра! Икнёт или не икнёт? Кто ошибётся — прыгает, как Рон!",
    "text": "Şimdi oyun! Hıçkırır mı, hıçkırmaz mı? Yanılan Ron gibi zıplar!",
    "takes": [
-    3.24,
-    3.25
+    3.39,
+    3.36
    ],
-   "lid": 0.999,
+   "lid": 0.992,
    "src": "canora:elif",
-   "mos": 3.25,
-   "heard": "Şimdi oyun. Hıçkırır mı? Hıçkırmaz mı? Yanılan Ron gibi zıper.",
+   "mos": 3.39,
+   "heard": "Şimdi oyun. Hıçkırır mı, hıçkırmaz mı? Yanılan ron gibi zıper.",
    "clear": 90.0,
    "extra": 1,
    "shift": 0.0,
-   "speed": 1.444,
+   "speed": 1.45,
    "tempo": 1.01,
-   "over": 0.05,
-   "sec": 4.92,
+   "over": 0.0,
+   "sec": 4.88,
    "window": 4.88,
    "ru_sec": 4.66,
    "syl_ru": 4.5,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50598491636"
   },
   {
    "i": 186,
@@ -3301,24 +3421,25 @@
    "ru": "Ест быстро-быстро, большими кусками?",
    "text": "Çok hızlı, büyük lokmalarla mı yiyor?",
    "takes": [
-    3.85,
-    3.84
+    3.88,
+    3.43
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.85,
+   "mos": 3.88,
    "heard": "Çok hızlı büyük lokmalarla mı yiyor?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.316,
-   "tempo": 1.04,
+   "speed": 1.315,
+   "tempo": 1.03,
    "over": 0.01,
    "sec": 2.57,
    "window": 2.56,
    "ru_sec": 2.34,
    "syl_ru": 4.7,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50598491636"
   },
   {
    "i": 187,
@@ -3339,7 +3460,8 @@
    "window": 1.59,
    "ru_sec": 1.37,
    "syl_ru": 4.4,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50755678836"
   },
   {
    "i": 188,
@@ -3348,12 +3470,12 @@
    "ru": "Пьёт водичку маленькими глоточками?",
    "text": "Küçük yudumlarla su mu içiyor?",
    "takes": [
-    4.03,
-    3.64
+    3.91,
+    3.95
    ],
-   "lid": 0.992,
+   "lid": 0.996,
    "src": "canora:elif",
-   "mos": 4.03,
+   "mos": 3.95,
    "heard": "Küçük yudumlarla su mu içiyor?",
    "clear": 100.0,
    "extra": 0,
@@ -3365,7 +3487,8 @@
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 5.7,
-   "syl": 4.5
+   "syl": 4.5,
+   "pick": "r50598491636"
   },
   {
    "i": 189,
@@ -3386,7 +3509,8 @@
    "window": 2.07,
    "ru_sec": 1.85,
    "syl_ru": 4.3,
-   "syl": 4.3
+   "syl": 4.3,
+   "pick": "r50755678836"
   },
   {
    "i": 190,
@@ -3394,25 +3518,22 @@
    "t": 500.708,
    "ru": "Пьёт холодную газировку залпом?",
    "text": "Soğuk gazlı içeceği bir dikişte mi içiyor?",
-   "takes": [
-    4.02,
-    3.59
-   ],
-   "lid": 0.997,
+   "lid": 0.996,
    "src": "canora:elif",
-   "mos": 4.02,
-   "heard": "Soğuk gazlı içeceği bir dikişli mi içiyor?",
+   "mos": 3.78,
+   "heard": "Soğuk gazla içeceği bir dikişte mi içiyor?",
    "clear": 85.7,
    "extra": 1,
    "shift": 0.0,
    "speed": 1.45,
    "tempo": 1.15,
-   "over": 0.02,
-   "sec": 2.15,
+   "over": 0.01,
+   "sec": 2.14,
    "window": 2.13,
    "ru_sec": 1.91,
    "syl_ru": 5.2,
-   "syl": 7.0
+   "syl": 7.0,
+   "pick": "r50598491636"
   },
   {
    "i": 191,
@@ -3433,7 +3554,8 @@
    "window": 1.91,
    "ru_sec": 1.69,
    "syl_ru": 5.3,
-   "syl": 4.9
+   "syl": 4.9,
+   "pick": "r50755678836"
   },
   {
    "i": 192,
@@ -3442,24 +3564,25 @@
    "ru": "Сидит тихо и дышит ровно?",
    "text": "Sessiz oturuyor, düzenli nefes alıyor mu?",
    "takes": [
-    3.81,
-    3.84
+    3.92,
+    3.8
    ],
-   "lid": 0.996,
+   "lid": 0.998,
    "src": "canora:elif",
-   "mos": 3.84,
+   "mos": 3.92,
    "heard": "Sessiz oturuyor, düzenli nefes alıyor mu?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.22,
+   "tempo": 1.21,
    "over": 0.01,
-   "sec": 2.24,
+   "sec": 2.23,
    "window": 2.23,
    "ru_sec": 2.01,
    "syl_ru": 4.5,
-   "syl": 5.8
+   "syl": 5.8,
+   "pick": "r50598491636"
   },
   {
    "i": 193,
@@ -3480,7 +3603,8 @@
    "window": 3.89,
    "ru_sec": 3.67,
    "syl_ru": 2.7,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 195,
@@ -3501,7 +3625,8 @@
    "window": 2.79,
    "ru_sec": 1.67,
    "syl_ru": 3.6,
-   "syl": 2.5
+   "syl": 2.5,
+   "pick": "r50755678836"
   },
   {
    "i": 196,
@@ -3527,7 +3652,8 @@
    "window": 2.94,
    "ru_sec": 2.72,
    "syl_ru": 2.9,
-   "syl": 2.0
+   "syl": 2.0,
+   "pick": "r50755678836"
   },
   {
    "i": 202,
@@ -3553,7 +3679,8 @@
    "window": 2.32,
    "ru_sec": 2.1,
    "syl_ru": 5.7,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50755678836"
   },
   {
    "i": 203,
@@ -3574,7 +3701,8 @@
    "window": 1.7,
    "ru_sec": 1.48,
    "syl_ru": 4.1,
-   "syl": 2.4
+   "syl": 2.4,
+   "pick": "r50755678836"
   },
   {
    "i": 209,
@@ -3600,7 +3728,8 @@
    "window": 4.62,
    "ru_sec": 1.8,
    "syl_ru": 5.0,
-   "syl": 2.6
+   "syl": 2.6,
+   "pick": "r50755678836"
   },
   {
    "i": 210,
@@ -3608,7 +3737,7 @@
    "t": 530.883,
    "ru": "Уф! Прошло! Я опять медве́дь, а не мячик!",
    "text": "Oh be! Geçti! Yine ayıyım, top değil!",
-   "lid": 0.997,
+   "lid": 0.996,
    "src": "canora:emre",
    "heard": "Of be, akı geçti. Yine ayıyım top değil.",
    "clear": 85.7,
@@ -3621,7 +3750,8 @@
    "window": 4.54,
    "ru_sec": 2.92,
    "syl_ru": 4.1,
-   "syl": 2.3
+   "syl": 2.3,
+   "pick": "r50598491636"
   },
   {
    "i": 211,
@@ -3630,24 +3760,25 @@
    "ru": "Давайте вспомним, что мы узнали!",
    "text": "Neler öğrendik, hatırlayalım!",
    "takes": [
-    3.41,
-    3.26
+    3.56,
+    3.51
    ],
-   "lid": 0.994,
+   "lid": 0.997,
    "src": "canora:elif",
-   "mos": 3.41,
+   "mos": 3.56,
    "heard": "Neler öğrendik hatırlayalım.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.43,
+   "speed": 1.424,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.92,
+   "sec": 1.95,
    "window": 2.0,
    "ru_sec": 1.78,
    "syl_ru": 5.6,
-   "syl": 4.7
+   "syl": 4.6,
+   "pick": "r50598491636"
   },
   {
    "i": 212,
@@ -3669,7 +3800,8 @@
    "window": 4.25,
    "ru_sec": 4.03,
    "syl_ru": 4.2,
-   "syl": 4.6
+   "syl": 4.6,
+   "pick": "r50755678836"
   },
   {
    "i": 213,
@@ -3678,24 +3810,25 @@
    "ru": "Когда спешим, глотаем воздух. И батут вздрагивает!",
    "text": "Acele edince hava yutarız. Trambolin de titrer!",
    "takes": [
-    3.94,
-    3.77
+    3.92,
+    3.99
    ],
    "lid": 0.999,
    "src": "canora:emre",
-   "mos": 3.94,
+   "mos": 3.99,
    "heard": "Acele edince hava yutarız. Trambolin de titrer.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.12,
+   "speed": 1.123,
    "tempo": 1.03,
    "over": 0.01,
    "sec": 4.33,
    "window": 4.32,
    "ru_sec": 4.1,
    "syl_ru": 3.4,
-   "syl": 3.9
+   "syl": 3.9,
+   "pick": "r50598491636"
   },
   {
    "i": 214,
@@ -3704,13 +3837,13 @@
    "ru": "А дверца в горлышке хлоп — и ик!",
    "text": "Boğazdaki kapı çat diye kapanır, hık!",
    "takes": [
-    3.13,
+    3.97,
     3.94
    ],
-   "lid": 0.995,
+   "lid": 0.997,
    "src": "canora:elif",
-   "mos": 3.94,
-   "heard": "Boğazdaki kapı çat diye kapanır, hık.",
+   "mos": 3.97,
+   "heard": "Boğazdaki kapı çat diye kapanır. Hık.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
@@ -3721,7 +3854,8 @@
    "window": 2.36,
    "ru_sec": 2.14,
    "syl_ru": 4.2,
-   "syl": 5.1
+   "syl": 5.1,
+   "pick": "r50598491636"
   },
   {
    "i": 215,
@@ -3742,7 +3876,8 @@
    "window": 2.99,
    "ru_sec": 2.77,
    "syl_ru": 5.8,
-   "syl": 6.3
+   "syl": 6.3,
+   "pick": "r50755678836"
   },
   {
    "i": 216,
@@ -3751,12 +3886,12 @@
    "ru": "Помогает водичка маленькими глоточками, спокойное дыхание и немножко подождать!",
    "text": "İşe yarayanlar: küçük yudumlarla su, sakin nefes ve biraz bekleme!",
    "takes": [
-    3.59,
-    4.02
+    3.96,
+    3.89
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 4.02,
+   "mos": 3.96,
    "heard": "İşe yarayanlar, küçük yudumlarla su, sakin nefes ve biraz bekleme.",
    "clear": 100.0,
    "extra": 0,
@@ -3768,7 +3903,8 @@
    "window": 4.63,
    "ru_sec": 4.41,
    "syl_ru": 6.1,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50598491636"
   },
   {
    "i": 217,
@@ -3794,7 +3930,8 @@
    "window": 2.5,
    "ru_sec": 2.28,
    "syl_ru": 5.7,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50755678836"
   },
   {
    "i": 218,
@@ -3803,12 +3940,12 @@
    "ru": "А вспоминают — это просто шутка!",
    "text": "Anılıyorlar demek sadece bir şaka!",
    "takes": [
-    3.68,
-    3.7
+    3.23,
+    3.71
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.7,
+   "mos": 3.71,
    "heard": "Anılıyorlar demek sadece bir şaka.",
    "clear": 100.0,
    "extra": 0,
@@ -3816,11 +3953,12 @@
    "speed": 1.287,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 2.64,
+   "sec": 2.53,
    "window": 2.64,
    "ru_sec": 2.42,
    "syl_ru": 4.1,
-   "syl": 4.5
+   "syl": 4.7,
+   "pick": "r50598491636"
   },
   {
    "i": 219,
@@ -3829,24 +3967,25 @@
    "ru": "И не пугать друга! А если икота долго не проходит — сказать маме!",
    "text": "Arkadaşı korkutmamak! Hıçkırık uzun sürerse anneye söylemek!",
    "takes": [
-    3.52,
-    3.71
+    3.91,
+    4.08
    ],
    "lid": 0.999,
    "src": "canora:elif",
-   "mos": 3.71,
-   "heard": "arkadaşı korkutmamak, hıçkırık uzun sürerse anneye söylemek,",
+   "mos": 4.08,
+   "heard": "Arkadaşı korkutmamak, hıçkırık uzun sürerse anneye söylemek,",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.396,
-   "tempo": 1.01,
-   "over": 0.02,
-   "sec": 4.36,
+   "speed": 1.381,
+   "tempo": 1.04,
+   "over": 0.0,
+   "sec": 4.34,
    "window": 4.34,
    "ru_sec": 4.12,
    "syl_ru": 5.3,
-   "syl": 4.8
+   "syl": 4.8,
+   "pick": "r50598491636"
   },
   {
    "i": 220,
@@ -3867,7 +4006,8 @@
    "window": 5.58,
    "ru_sec": 5.36,
    "syl_ru": 6.0,
-   "syl": 5.4
+   "syl": 5.4,
+   "pick": "r50755678836"
   },
   {
    "i": 221,
@@ -3893,7 +4033,8 @@
    "window": 3.91,
    "ru_sec": 3.69,
    "syl_ru": 4.9,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50755678836"
   },
   {
    "i": 227,
@@ -3902,12 +4043,12 @@
    "ru": "До завтра, ребята!",
    "text": "Yarın görüşürüz çocuklar!",
    "takes": [
-    3.71,
-    3.91
+    3.67,
+    3.88
    ],
-   "lid": 0.988,
+   "lid": 0.976,
    "src": "canora:elif",
-   "mos": 3.91,
+   "mos": 3.88,
    "heard": "Yarın görüşürüz çocuklar.",
    "clear": 100.0,
    "extra": 0,
@@ -3915,11 +4056,12 @@
    "speed": 1.45,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 1.64,
+   "sec": 1.62,
    "window": 2.94,
    "ru_sec": 1.32,
    "syl_ru": 4.5,
-   "syl": 5.5
+   "syl": 5.6,
+   "pick": "r50598491636"
   },
   {
    "i": 228,
@@ -3941,7 +4083,8 @@
    "window": 3.43,
    "ru_sec": 3.21,
    "syl_ru": 4.1,
-   "syl": 3.2
+   "syl": 3.2,
+   "pick": "r50755678836"
   },
   {
    "i": 229,
@@ -3962,7 +4105,8 @@
    "window": 2.63,
    "ru_sec": 2.41,
    "syl_ru": 4.6,
-   "syl": 4.4
+   "syl": 4.4,
+   "pick": "r50755678836"
   },
   {
    "i": 230,
@@ -3970,20 +4114,26 @@
    "t": 587.134,
    "ru": "Берёзе холодно! Отдам ей свой шарф!",
    "text": "Huş ağacı üşüyor! Ona atkımı vereceğim!",
-   "lid": 0.987,
+   "takes": [
+    3.2,
+    3.82
+   ],
+   "lid": 0.997,
    "src": "canora:elif",
-   "heard": "Huşacı üşüyor. Ona atkımı vereceğim.",
-   "clear": 66.7,
-   "extra": 1,
+   "mos": 3.82,
+   "heard": "Huş ağacı üşüyor. Ona atkımı vereceğim.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
    "speed": 1.45,
-   "tempo": 1.05,
+   "tempo": 1.07,
    "over": 0.0,
    "sec": 2.89,
    "window": 2.89,
    "ru_sec": 2.67,
    "syl_ru": 4.1,
-   "syl": 5.2
+   "syl": 5.2,
+   "pick": "r50598491636"
   },
   {
    "i": 232,
@@ -4005,7 +4155,8 @@
    "window": 1.73,
    "ru_sec": 1.51,
    "syl_ru": 4.6,
-   "syl": 4.0
+   "syl": 4.0,
+   "pick": "r50755678836"
   },
   {
    "i": 233,
@@ -4014,24 +4165,25 @@
    "ru": "Почему одна раздетая, а другая нет?",
    "text": "Neden biri çıplak, öteki değil?",
    "takes": [
-    4.03,
-    4.23
+    3.93,
+    4.11
    ],
-   "lid": 0.986,
+   "lid": 0.987,
    "src": "canora:elif",
-   "mos": 4.23,
-   "heard": "Neden biri çıplak öteki değil?",
+   "mos": 4.11,
+   "heard": "Neden biri çıplak, öteki değil?",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.0,
+   "speed": 1.006,
    "tempo": 1.01,
-   "over": 0.0,
-   "sec": 2.85,
+   "over": 0.01,
+   "sec": 2.86,
    "window": 2.85,
    "ru_sec": 2.63,
    "syl_ru": 4.6,
-   "syl": 3.9
+   "syl": 3.8,
+   "pick": "r50598491636"
   },
   {
    "i": 234,
@@ -4041,23 +4193,24 @@
    "text": "Ladin kışın neden yeşil? İşte bilmece, yarın öğreneceğiz!",
    "takes": [
     4.0,
-    3.95
+    3.84
    ],
-   "lid": 0.998,
+   "lid": 0.997,
    "src": "canora:elif",
    "mos": 4.0,
    "heard": "Ladin kışın neden yeşil? İşte bilmece yarın öğreneceğiz.",
    "clear": 100.0,
    "extra": 0,
    "shift": 0.0,
-   "speed": 1.16,
+   "speed": 1.163,
    "tempo": 1.0,
    "over": 0.0,
    "sec": 5.25,
    "window": 6.22,
    "ru_sec": 4.4,
    "syl_ru": 4.5,
-   "syl": 3.8
+   "syl": 3.8,
+   "pick": "r50598491636"
   },
   {
    "i": 235,
@@ -4066,37 +4219,42 @@
    "ru": "Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии!",
    "text": "Çizgi filmi beğendin mi? Annenden ya da babandan beğenmesini ve kanala abone olmasını iste. Yeni bölümde görüşürüz!",
    "takes": [
-    3.83,
-    3.43
+    4.02,
+    3.93
    ],
-   "lid": 0.986,
+   "lid": 0.943,
    "src": "canora:elif",
-   "mos": 3.83,
-   "heard": "Çizgi filmi beğendin mi? Annenden ya da babandan beğenmesini ve kanala abone olmasını iste. Yeni buramda görüşürüz.",
-   "clear": 94.1,
-   "extra": 1,
+   "mos": 4.02,
+   "heard": "Çizgi filmi beğendin mi? Annenden ya da babandan beğenmesini ve kanala abone olmasını iste. Yeni bölümde görüşürüz.",
+   "clear": 100.0,
+   "extra": 0,
    "shift": 0.0,
-   "speed": 1.45,
+   "speed": 1.433,
    "tempo": 1.0,
    "over": 0.0,
-   "sec": 7.67,
+   "sec": 7.72,
    "window": 8.25,
    "ru_sec": 6.73,
    "syl_ru": 5.1,
-   "syl": 5.6
+   "syl": 5.6,
+   "pick": "r50598491636"
   }
  ],
- "mos_avg": 3.66,
+ "mos_avg": 3.69,
  "takes": 2,
  "qrise": 0.0,
  "q_rise": [],
+ "picks": {
+  "r50755678836": 97,
+  "r50598491636": 67
+ },
  "lid_avg": 0.81,
  "lid_by_hero": {
   "Барсик": 0.85,
   "Пик": 0.89,
-  "Рон": 0.78,
-  "Топа": 0.75,
-  "Филя": 0.75
+  "Рон": 0.76,
+  "Топа": 0.73,
+  "Филя": 0.79
  },
  "natref": [
   "Барсик",
