@@ -1,16 +1,16 @@
 # Дубляж 78 → es
 
-Реплик 164, озвучено 164, понято в среднем 89.2%; плохо понятых 28: [0, 2, 26, 40, 41, 43, 68, 84, 85, 97, 98, 107, 113, 114, 121, 127, 129, 132, 154, 159, 160, 165, 183, 196, 202, 203, 209, 230]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 257.0 мин.
+Реплик 164, озвучено 164, понято в среднем 92.0%; плохо понятых 18: [0, 26, 40, 43, 84, 85, 97, 98, 107, 114, 121, 132, 159, 160, 183, 196, 203, 209]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.1 LUFS. 257.0 мин.
 
-Дублей на реплику: 2; естественность выбранных (UTMOS): 3.38. Подъём вопросов +3.0 пт: [28, 61, 63, 67, 122, 151, 162, 186, 188, 190, 192, 202].
+Дублей на реплику: 2; естественность выбранных (UTMOS): 3.4. Подъём вопросов +3.0 пт: [28, 61, 63, 67, 122, 151, 162, 186, 188, 190, 192, 202].
 
-Темп: по-русски 4.5 слог/с, здесь 5.3 слог/с; реплика длиннее русской в 1.02 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [61, 69, 107, 119, 135, 192].
+Темп: по-русски 4.5 слог/с, здесь 5.3 слог/с; реплика длиннее русской в 1.02 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [2, 61, 69, 119, 135, 192, 232].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
 | 0 | Рон | Ам! Ик! | ¡Ñam! ¡Tengo hipo! | 0.0 | 2 | 1.149 | 1.0 | 1.01 (1.03) | ¡Hemstengo, Hippo! |
 | 1 | Рон | Ик! Запью икоту! Целую бутылку! Залпом! | ¡Tengo hipo! ¡Me tomo una botella entera de un trago! | 90.0 | 1 | 0.828 | 1.0 | 3.11 (3.97) | Sengo hipo, me tomo una botella entera de un trago. |
-| 2 | Барсик | Стой, Рон! | ¡Espera, Ron! | 0.0 | 1 | 1.0 | 1.0 | 0.92 (0.86) | Esperadron. |
+| 2 | Барсик | Стой, Рон! | ¡Ron, espera! | 100.0 | 0 | 1.346 | 1.0 | 0.86 (0.86) | Ron Espera. |
 | 3 | Барсик | Почему мы икаем? Вот это загадка! | ¿Por qué nos da hipo? ¡Qué misterio! | 85.7 | 1 | 0.9 | 1.0 | 2.0 (2.47) | ¿Por qué nos da Hippo, qué misterio? |
 | 4 | Рон | Ик! Кто меня подбрасывает? | ¡Tengo hipo! ¿Quién me lanza? | 100.0 | 0 | 0.9 | 1.0 | 1.73 (2.03) | Tengo hipo, quien me lanza. |
 | 5 | Пик | Три подсказки — и найдём, кто прячется у Рона в животе! | ¡Tres ayuditas y sabremos quién se esconde en la panza de Ron! | 91.7 | 0 | 0.986 | 1.06 | 3.36 (3.14) | Tres ayuditas y sabremos quién se esconde la panza de ron. |
@@ -40,10 +40,10 @@
 | 30 | Рон | А мой батут сломался! Ик! Скачет без спросу! | ¡Mi trampolín se rompió! ¡Tengo hipo! ¡Salta sin permiso! | 100.0 | 0 | 1.0 | 1.0 | 3.23 (3.54) | Mi trampolín se rompió, tengo hipo, salta sin permiso. |
 | 36 | Пик | Он не сломался, Рон! Он просто вздрогнул. | ¡No se rompió, Ron! Solo dio un saltito. | 100.0 | 0 | 0.88 | 1.0 | 2.47 (2.25) | No se rompió Ron, solo dio un saltito. |
 | 37 | Филя | А почему он вдруг вздрагивает? | ¿Y por qué se sacude de repente? | 100.0 | 0 | 1.0 | 1.0 | 1.82 (1.92) | ¿Y por qué se sacudé de repente? |
-| 38 | Пик | Это вторая подсказка! Батут вздрагивает, когда кто-то спешит! | ¡Esa es la segunda ayudita! ¡El trampolín se sacude cuando alguien tiene prisa! | 84.6 | 1 | 1.236 | 1.14 | 3.5 (3.28) | ¿Sabes la segunda ayudita? El trampolín se sacude cuando alguien tiene prisa. |
+| 38 | Пик | Это вторая подсказка! Батут вздрагивает, когда кто-то спешит! | ¡Esa es la segunda ayudita! ¡El trampolín se sacude cuando alguien se apura! | 92.3 | 1 | 1.179 | 1.15 | 3.5 (3.28) | Si es la segunda ayudita, el trampolín se sacude cuando alguien se apura. |
 | 39 | Топа | Спешит? Проверим! Я умею спешить! | ¿Con prisa? ¡Probemos! ¡Yo sé tener prisa! | 100.0 | 0 | 1.0 | 1.0 | 2.43 (2.83) | Con prisa probemos yo se tener prisa. |
-| 40 | Топа | Глядите, как я быстро! Ам! Ам! Ам! | ¡Miren qué rápido! ¡Ñam! ¡Ñam! ¡Ñam! | 50.0 | 3 | 0.9 | 1.0 | 2.29 (2.68) | Miren que rápido. ¡Yam, Yam, Yam! |
-| 41 | Филя | А я медленно. Хрум… Жую… Хрум… Жую… | Y yo despacio. Crac… Mastico… Crac… Mastico… | 71.4 | 2 | 0.828 | 1.0 | 3.23 (4.37) | Y yo despacio, craque mastico, craque mastico. |
+| 40 | Топа | Глядите, как я быстро! Ам! Ам! Ам! | ¡Miren qué rápido soy! ¡Ñam, ñam! | 66.7 | 2 | 0.9 | 1.0 | 2.16 (2.68) | Miren que rápido soy, yam, yam. |
+| 41 | Филя | А я медленно. Хрум… Жую… Хрум… Жую… | Y yo como despacio. Mastico, mastico… | 100.0 | 0 | 0.9 | 1.0 | 2.54 (4.37) | y yo como despacio, mastico mastico. |
 | 42 | Барсик | Кто первым икнёт? | ¿Quién tendrá hipo primero? | 100.0 | 0 | 1.075 | 1.0 | 1.57 (1.12) | ¿Quién tendrá hipo primero? |
 | 43 | Топа | Ам! Ам! Ик! | ¡Ñam, ñam! ¡Hipo! | 0.0 | 3 | 1.124 | 1.0 | 1.09 (0.76) | Jam, jam, zipo. |
 | 44 | Топа | Ой! Меня тоже подбросило! | ¡Ay! ¡A mí también me lanzó! | 100.0 | 0 | 0.9 | 1.0 | 1.68 (1.78) | Ay, a mí también me lanzó. |
@@ -61,7 +61,7 @@
 | 65 | Филя | А ещё когда он вздрагивает? | ¿Y cuándo más se sacude? | 100.0 | 0 | 0.9 | 1.0 | 1.66 (1.81) | y cuando más se sacude. |
 | 66 | Пик | Когда очень-очень много смеёмся! От смеха мы тоже глотаем воздух. | ¡Cuando nos reímos muchísimo! Al reír también tragamos aire. | 100.0 | 0 | 0.88 | 1.0 | 3.52 (3.5) | Cuando nos reímos muchísimo, al reír también tragamos aire. |
 | 67 | Топа | Ик! А смеяться теперь нельзя? | ¡Tengo hipo! ¿Ya no se puede reír? | 100.0 | 0 | 1.159 | 1.01 | 1.86 (1.64) | Tengo hipo, ya no se puede reír. |
-| 68 | Пик | Можно! Смеяться очень полезно. Икота — это не страшно! | ¡Se puede! Reír es muy sano. ¡El hipo no da miedo! | 72.7 | 1 | 0.81 | 1.03 | 3.08 (2.86) | Se puede reir es muy sano el hiponodo miedo. |
+| 68 | Пик | Можно! Смеяться очень полезно. Икота — это не страшно! | ¡Sí se puede! Reír es muy sano. ¡El hipo no asusta! | 81.8 | 1 | 0.88 | 1.0 | 3.07 (2.86) | Si se puede reír es muy sano, el hipólogo asusta. |
 | 69 | Топа | Тогда ладно! Ик! Ха-ха! Ик! | ¡Entonces bien! ¡Tengo hipo! ¡Ja, ja! ¡Tengo hipo! | 100.0 | 0 | 1.396 | 1.0 | 1.77 (1.99) | Entonces bien, tengo hipo, ja ja, tengo hipo. |
 | 70 | Рон | Топа! Ты прыгаешь выше меня! Нечестно! | ¡Topa! ¡Saltas más alto que yo! ¡No es justo! | 100.0 | 1 | 0.9 | 1.0 | 2.71 (3.2) | Topa, saltas más alto que yo y no es justo. |
 | 76 | Топа | Ой… А у меня прошло! Само! | Ay… ¡Ya se me pasó! ¡Solito! | 100.0 | 0 | 0.9 | 1.0 | 1.83 (2.69) | Ay, ya se me pasó solito. |
@@ -70,14 +70,14 @@
 | 79 | Барсик | Рон, подожди! Бежим за ним! | ¡Ron, espera! ¡Corramos tras él! | 100.0 | 0 | 0.9 | 1.0 | 1.92 (2.15) | Ron espera, corramos tras él. |
 | 80 | Рон | Убежал! Ура! Ик! Ой… Догнала! | ¡Escapé! ¡Bravo! ¡Tengo hipo! Ay… ¡Me alcanzó! | 100.0 | 0 | 0.9 | 1.0 | 2.59 (3.7) | Escapé, bravo, tengo hipo, ay me alcanzó. |
 | 82 | Рон | Ик! Даже в снегу догнала! | ¡Tengo hipo! ¡Me alcanzó hasta en la nieve! | 100.0 | 0 | 1.138 | 1.0 | 2.05 (1.99) | Tengo hipo, me alcanzó hasta en la nieve. |
-| 84 | Филя | От икоты не убежишь, Рон! Она же внутри! | ¡Del hipo no se huye, Ron! ¡Está adentro! | 75.0 | 1 | 0.9 | 1.0 | 2.35 (2.77) | Delipo no se huye, Ron está adentro. |
+| 84 | Филя | От икоты не убежишь, Рон! Она же внутри! | ¡Ron, del hipo no se puede huir! ¡Está adentro! | 77.8 | 2 | 0.92 | 1.0 | 2.58 (2.77) | Ron de Lipo no se puede huir, está adentro. |
 | 85 | Пик | Подсказка третья! В горлышке хлопает дверца. А дверцы не ви́дно! | ¡Tercera ayudita! En la garganta se cierra una puertita. ¡Y la puertita no se ve! | 86.7 | 2 | 1.205 | 1.03 | 3.81 (3.59) | Tercera ayudita, en la garganta se cierra una portita y la portita no se ve. |
 | 86 | Рон | Дверца? Вот дверь! Сейчас найду, кто там икает! | ¿Una puerta? ¡Aquí hay una puerta! ¡Voy a ver quién tiene hipo ahí! | 100.0 | 0 | 1.0 | 1.0 | 3.44 (3.99) | Una puerta, aquí hay una puerta, voy a ver quién tiene hipo ahí. |
 | 88 | Рон | Тук-тук! Кто тут икает? Выходи! Ик! | ¡Toc, toc! ¿Quién tiene hipo ahí? ¡Sal! ¡Tengo hipo! | 100.0 | 0 | 0.9 | 1.0 | 2.93 (3.69) | Toc, toc, ¿quién tiene hipo ahí? Sal, tengo hipo. |
 | 90 | Топа | Рон, это же ты икаешь! | ¡Ron, si eres tú el que tiene hipo! | 87.5 | 1 | 1.0 | 1.0 | 1.86 (1.99) | Ron si eres tu el que tiene Hippo. |
 | 96 | Барсик | Не та дверца! Наша дверца прячется в горлышке. Её не ви́дно. | ¡No es esa puertita! Nuestra puertita se esconde en la garganta. No se ve. | 100.0 | 0 | 1.0 | 1.0 | 4.31 (4.21) | No es esa puertita, nuestra puertita se esconde en la garganta, no se ve. |
-| 97 | Пик | Ребята, скажите тихонько ик! Чувствуете? В горлышке щёлкнуло! | ¡Niños, digan «hip» bajito! ¿Lo sienten? ¡Algo hizo clic en la garganta! | 83.3 | 2 | 0.95 | 1.0 | 4.18 (3.49) | Niños digan y bajito lo sienten, algo hizo click en la garganta. |
-| 98 | Филя | Ик! Ой! Щёлкнуло! Прямо в горлышке! | ¡Hip! ¡Ay! ¡Hizo clic! ¡Justo en la garganta! | 62.5 | 3 | 0.92 | 1.0 | 2.47 (2.33) | Y paí hizo click justo en la garganta. |
+| 97 | Пик | Ребята, скажите тихонько ик! Чувствуете? В горлышке щёлкнуло! | ¡Niños, hagan hip bajito! ¿Lo sienten? ¡Algo hizo clic en la garganta! | 83.3 | 2 | 0.88 | 1.0 | 4.33 (3.49) | Niños hagan y bajito lo sienten, algo hizo click en la garganta. |
+| 98 | Филя | Ик! Ой! Щёлкнуло! Прямо в горлышке! | ¡Ay! ¡Algo hizo clic justo en la garganta! | 75.0 | 2 | 1.0 | 1.0 | 2.24 (2.33) | Hay algo hizo click justo en la garganta. |
 | 99 | Пик | Это и есть дверца! Когда мы спокойно дышим, она открыта. | ¡Esa es la puertita! Cuando respiramos tranquilos, está abierta. | 88.9 | 1 | 1.037 | 1.05 | 3.4 (3.19) | Esa es la portita cuando respiramos tranquilos está abierta. |
 | 100 | Филя | Почему же мы икаем? Кто у Рона говорит ик? | ¿Y por qué nos da hipo? ¿Quién dice «hip» dentro de Ron? | 91.7 | 1 | 0.846 | 1.02 | 3.21 (2.99) | y por qué nos da hipo, quien dice hipy dentro de Ron. |
 | 101 | Барсик | Давайте играть! Рон — воздух. Филя — дверца. А Топа — батут! | ¡Juguemos! Ron es el aire. Filya es la puertita. ¡Y Topa es el trampolín! | 92.9 | 1 | 0.8 | 1.0 | 5.23 (5.47) | Juguemos, Ron es el aire, Philia es la puertita y Topa es el trampolín. |
@@ -85,8 +85,8 @@
 | 103 | Пик | Батут вздрогнул! Воздух, беги! | ¡El trampolín se sacudió! ¡Aire, corre! | 100.0 | 0 | 1.03 | 1.09 | 2.01 (1.79) | El trampolín se sacudió aire corre. |
 | 104 | Рон | Я воздух! Бегу-у-у! | ¡Soy el aire! ¡Voy corriendo! | 100.0 | 0 | 0.9 | 1.0 | 1.9 (1.93) | Soy el Aire, voy corriendo. |
 | 105 | Филя | А я дверца! Хлоп! Закрыто! | ¡Y yo soy la puertita! ¡Plaf! ¡Cerrado! | 85.7 | 1 | 0.92 | 1.04 | 2.16 (1.88) | y yo soy la puertita Plav Cerrado. |
-| 107 | Рон | Ик! | ¡Hipo! | 0.0 | 2 | 1.45 | 1.0 | 0.45 (0.4) | Y por... |
-| 113 | Барсик | Третья подсказка разгадана! Вот почему мы икаем! Батут вздрагивает, а дверца хлопает! | ¡Tercera ayudita resuelta! ¡Por eso nos da hipo! ¡El trampolín se sacude y la puertita se cierra! | 82.4 | 3 | 1.01 | 1.03 | 5.27 (5.05) | Tercera ayudita resuelta, por eso nos da Hippo, es trampolín se sacude y la portita se cierra. |
+| 107 | Рон | Ик! | ¡Hip! | 0.0 | 1 | 0.92 | 1.0 | 0.56 (0.4) | ¡Lipo! |
+| 113 | Барсик | Третья подсказка разгадана! Вот почему мы икаем! Батут вздрагивает, а дверца хлопает! | ¡Tercera ayudita resuelta! ¡Así nos da el hipo! ¡El trampolín se sacude y la puertita se cierra! | 94.1 | 1 | 1.0 | 1.03 | 5.27 (5.05) | Tercera ayudita resuelta, así nos da el hipo, el trampolín se sacude y la portita se cierra. |
 | 114 | Пик | Батут вздрогнул — и мы резко вдохнули. Воздух мчится в горлышко, а дверца раз — и закрылась! Получилось ик! | El trampolín se sacude y de repente respiramos. El aire corre a la garganta, ¡y la puertita se cierra! ¡Y sale el hip! | 91.3 | 2 | 1.008 | 1.1 | 6.1 (5.88) | De trampolín se sacude y de repente respiramos. El aire corre a la garganta y la portita se cierra y sale el hip. |
 | 115 | Пик | По-научному она называется голосовые связки. Ими мы говорим и поём. | En la ciencia se llama cuerdas vocales. Con ellas hablamos y cantamos. | 100.0 | 0 | 0.88 | 1.0 | 4.33 (4.22) | En la ciencia se llama Cuerdas Vocales, con ellas hablamos y cantamos. |
 | 116 | Филя | Так вот кто прятался у Рона в животе! Батут и дверца! | ¡Así que eso se escondía en la panza de Ron! ¡El trampolín y la puertita! | 100.0 | 0 | 1.053 | 1.03 | 3.82 (3.6) | Así que eso se escondía en la panza de ron, el trampolín y la puertita. |
@@ -100,9 +100,9 @@
 | 124 | Пик | Первое — водичка. Пей маленькими глоточками! | Primero, agüita. ¡Toma traguitos pequeños! | 100.0 | 0 | 0.8 | 1.0 | 3.36 (2.69) | Primero, Agüita, toma traguitos pequeños. |
 | 125 | Рон | Глоток… Ещё глоток… Ик! А можно залпом? Так быстрее! | Un trago… Otro trago… ¡Tengo hipo! ¿Puedo de un trago? ¡Es más rápido! | 100.0 | 0 | 0.9 | 1.0 | 4.07 (5.36) | Un trago otro trago tengo hipo, puedo de un trago es más rápido. |
 | 126 | Пик | Нет! Залпом батут опять вздрогнет. Только маленькими глоточками! | ¡No! De un trago el trampolín se sacude otra vez. ¡Solo traguitos! | 100.0 | 0 | 0.88 | 1.04 | 3.71 (3.49) | No de un trago el trampolín se sacude otra vez, solo traguitos. |
-| 127 | Рон | Глоток… Ещё глоток… | Un trago… Otro trago… | 50.0 | 2 | 0.9 | 1.0 | 1.68 (2.05) | Un traigo otro traigo |
+| 127 | Рон | Глоток… Ещё глоток… | Un sorbito… Otro sorbito… | 100.0 | 0 | 1.0 | 1.0 | 1.79 (2.05) | Un sorbito, otro sorbito. |
 | 128 | Пик | Второе — дышим спокойно. Медленно вдыхаем носиком. И медленно выдыхаем. | Segundo, respiramos con calma. Inhalamos despacio por la nariz. Y exhalamos despacio. | 100.0 | 0 | 0.88 | 1.0 | 5.42 (4.43) | Segundo, respiramos con calma, inhalamos despacio por la nariz y exhalamos despacio. |
-| 129 | Рон | Вдох… Выдох… Вдох… Выдох… | Inhalo… Exhalo… Inhalo… Exhalo… | 0.0 | 4 | 0.9 | 1.0 | 2.04 (3.48) | Inalo, exalo, inalo, exalo. |
+| 129 | Рон | Вдох… Выдох… Вдох… Выдох… | Aire adentro… Aire afuera… Aire adentro… Aire afuera… | 100.0 | 0 | 0.9 | 1.0 | 3.16 (3.48) | Aire adentro, aire afuera, aire adentro, aire afuera. |
 | 130 | Барсик | Ребята, подышите вместе с Роном! Медленно-медленно! | ¡Niños, respiren junto con Ron! ¡Muy despacito! | 100.0 | 0 | 1.0 | 1.0 | 2.81 (3.3) | Niños respiren junto con Ron muy despacito. |
 | 131 | Пик | И третье — немножко подождать. Батут сам успокоится. | Y tercero, esperar un poquito. El trampolín se calma solo. | 100.0 | 0 | 0.991 | 1.06 | 3.32 (3.09) | y tercero, esperar un poquito, el trampolín se calma solo. |
 | 132 | Топа | Раз… Два… Три… Четыре… Пять… | Uno… Dos… Tres… Cuatro… Cinco… | 0.0 | 5 | 0.9 | 1.0 | 2.17 (5.09) | 1, 2, 3, 4, 5 |
@@ -119,16 +119,16 @@
 | 151 | Филя | А если икота очень-очень долго не проходит? | ¿Y si el hipo no se pasa en muchísimo tiempo? | 100.0 | 0 | 1.0 | 1.0 | 2.63 (2.91) | y si el hipo no se pasa en muchísimo tiempo. |
 | 152 | Пик | Тогда скажем маме или папе. Взрослые помогут! | Entonces se lo decimos a mamá o a papá. ¡Los adultos ayudan! | 91.7 | 1 | 1.174 | 1.13 | 3.03 (2.81) | Entonces, se lo decimos a mamá o a papá, los adultos ayuden. |
 | 153 | Пик | А ещё икают даже совсем маленькие малыши. Это не страшно! | Hasta los bebés más pequeñitos tienen hipo. ¡No da miedo! | 100.0 | 0 | 0.88 | 1.01 | 3.43 (3.18) | Hasta los bebés más pequeñitos tienen hipo, no da miedo. |
-| 154 | Рон | Теперь буду есть медленно! Как Филя! Хрум… Жую… Хрум… | ¡Ahora comeré despacio! ¡Como Filya! Crac… Mastico… Crac… | 62.5 | 4 | 0.9 | 1.0 | 3.51 (5.0) | Ahora comeré despacio como Filia, crack y mastico crack. |
+| 154 | Рон | Теперь буду есть медленно! Как Филя! Хрум… Жую… Хрум… | ¡Ahora comeré despacio! ¡Como Filya! Mastico… Mastico… | 85.7 | 1 | 0.8 | 1.0 | 3.87 (5.0) | Ahora comeré despacio como filia mastico mastico. |
 | 155 | Барсик | Молодец, Рон! А теперь — на горку! | ¡Bien, Ron! ¡Y ahora, a la colina! | 100.0 | 0 | 0.9 | 1.0 | 1.88 (3.0) | Bien Ron y ahora a la colina. |
 | 157 | Рон | Приехал! Голова в снегу, хвост на у́лице! | ¡Llegué! ¡La cabeza en la nieve y la cola afuera! | 100.0 | 0 | 1.0 | 1.0 | 2.64 (3.2) | Llegué la cabeza en la nieve y la cola afuera. |
-| 159 | Филя | Ой, не могу! Ха-ха! Ик! | ¡Ay, no puedo más! ¡Ja, ja! ¡Tengo hipo! | 75.0 | 1 | 0.92 | 1.0 | 2.25 (1.68) | Ay no puedo más, jaja, tengo hipo. |
-| 160 | Топа | Филя икает! От смеха! | ¡Filya tiene hipo! ¡De la risa! | 83.3 | 2 | 1.158 | 1.0 | 1.72 (1.74) | Pil ya tiene hipo de la risa. |
-| 161 | Пик | Вот! Много смеялся — наглотался воздуха! | ¡Ven! ¡Se rio mucho y tragó aire! | 85.7 | 1 | 0.8 | 1.01 | 2.64 (2.4) | Ben se rió mucho y trago aire. |
-| 162 | Барсик | Филя, а что надо делать? | Filya, ¿y qué hay que hacer? | 83.3 | 1 | 1.0 | 1.0 | 1.56 (1.72) | Fila y que hay que hacer. |
+| 159 | Филя | Ой, не могу! Ха-ха! Ик! | ¡Ay, no puedo más! ¡Ja, ja! ¡Hip! | 57.1 | 1 | 1.162 | 1.0 | 1.66 (1.68) | ¡Ay no puedo más, kahaip! |
+| 160 | Топа | Филя икает! От смеха! | ¡Filya tiene hipo de tanto reír! | 83.3 | 2 | 1.197 | 1.0 | 1.85 (1.74) | Phil ya tiene hipo de tanto reír. |
+| 161 | Пик | Вот! Много смеялся — наглотался воздуха! | ¡Miren! Se rio mucho y tragó aire! | 85.7 | 1 | 0.8 | 1.0 | 2.57 (2.4) | Maiden se rió mucho y trago aire. |
+| 162 | Барсик | Филя, а что надо делать? | Dime, Filya, ¿qué hay que hacer? | 83.3 | 1 | 1.0 | 1.0 | 1.83 (1.72) | Dime, ¿filla qué hay que hacer? |
 | 163 | Филя | Дышать спокойно! Вдох… Выдох… Ик! | ¡Respirar con calma! Inhalo… exhalo… ¡Tengo hipo! | 100.0 | 0 | 0.828 | 1.0 | 3.24 (3.03) | Respirar con calma, inhalo exhalo tengo hipo. |
 | 164 | Рон | А я не буду тебя пугать! Я буду ждать! Тихо-тихо! | ¡Yo no te voy a asustar! ¡Voy a esperar! ¡Calladito! | 100.0 | 0 | 1.0 | 1.0 | 3.04 (3.72) | Yo no te voy a asustar, voy a esperar calladito. |
-| 165 | Филя | Вдох… Выдох… Прошло! Ура! | Inhalo… exhalo… ¡Se me pasó! ¡Bravo! | 66.7 | 2 | 0.828 | 1.0 | 2.4 (2.37) | Tinalo exhalo si me pasó, bravo. |
+| 165 | Филя | Вдох… Выдох… Прошло! Ура! | Aire adentro… aire afuera… ¡Se pasó! ¡Bravo! | 100.0 | 0 | 0.92 | 1.06 | 2.58 (2.37) | Aire adentro, aire afuera, se pasó bravo. |
 | 166 | Топа | Работает! Батут успокоился! | ¡Funciona! ¡El trampolín se calmó! | 100.0 | 0 | 1.0 | 1.0 | 2.06 (2.07) | Funciona, el trampolín se calmó. |
 | 167 | Топа | А я съеду медленно-медленно. Чтобы мой батут не проснулся! | Yo bajaré despacito. ¡Para que mi trampolín no se despierte! | 100.0 | 0 | 0.9 | 1.0 | 4.04 (4.25) | Yo bajaré despacito para que mi trampolín no se despierte. |
 | 168 | Топа | Ух! Медленно не вышло! Зато́ не икается! | ¡Uf! ¡Despacito no salió! ¡Pero no tengo hipo! | 87.5 | 1 | 1.0 | 1.0 | 2.6 (2.48) | ¡Buf, despacito, no salió, pero no tengo hipo! |
@@ -136,7 +136,7 @@
 | 175 | Рон | Я знаю! Это котлета! Я её быстро съел! | ¡Ya sé! ¡Es una albóndiga! ¡Me la comí rápido! | 100.0 | 0 | 0.9 | 1.0 | 2.71 (3.46) | Ya sé, es una albóndiga, me la comí rápido. |
 | 176 | Топа | Котлета не скачет, Рон! | ¡Una albóndiga no salta, Ron! | 100.0 | 0 | 1.0 | 1.0 | 1.84 (1.94) | Una albóndiga no salta ron. |
 | 177 | Рон | Моя скакала! Я сам видел! | ¡La mía saltaba! ¡Yo mismo la vi! | 100.0 | 0 | 1.0 | 1.0 | 1.91 (2.21) | La mía saltaba yo mismo la vi. |
-| 183 | Филя | Это икота! | ¡Es el hipo! | 0.0 | 1 | 0.828 | 1.0 | 1.02 (1.01) | Черigitan |
+| 183 | Филя | Это икота! | ¡Eso es hipo! | 33.3 | 2 | 1.0 | 1.0 | 1.02 (1.01) | Es un recipo. |
 | 184 | Барсик | Правильно! Пойдёмте домой, ребята. Холодает! | ¡Correcto! Vamos a casa, niños. ¡Está enfriando! | 100.0 | 0 | 0.9 | 1.0 | 2.81 (3.25) | Correcto, vamos a casa, niños, está enfriando. |
 | 185 | Барсик | А теперь игра! Икнёт или не икнёт? Кто ошибётся — прыгает, как Рон! | ¡Ahora un juego! ¿Tendrá hipo o no? ¡Quien se equivoque salta como Ron! | 100.0 | 0 | 0.9 | 1.0 | 3.98 (4.66) | Ahora un juego tendrá hipo o no, quien se equivoque salta como Ron. |
 | 186 | Барсик | Ест быстро-быстро, большими кусками? | ¿Come muy rápido, en bocados grandes? | 100.0 | 0 | 1.0 | 1.0 | 2.46 (2.34) | Come muy rápido en bocados grandes. |
@@ -148,17 +148,17 @@
 | 192 | Барсик | Сидит тихо и дышит ровно? | ¿Está sentado tranquilo y respira parejo? | 100.0 | 1 | 1.321 | 1.0 | 2.03 (2.01) | Está sentado, te tranquilo y respira parejo. |
 | 193 | Рон | Икнёт! Ой… Нет! Батут же спокойный! | ¡Sí tendrá! Ay… ¡No! ¡El trampolín está tranquilo! | 100.0 | 0 | 0.828 | 1.0 | 2.97 (3.67) | Si tendrá, ay no, el trampolín está tranquilo. |
 | 195 | Филя | Ошибся! Прыгай, Рон! | ¡Te equivocaste! ¡Salta, Ron! | 100.0 | 0 | 0.846 | 1.0 | 2.1 (1.67) | Te equivocaste, salta ron. |
-| 196 | Рон | Ик-прыг! Ик-прыг! Я кенгуру! | ¡Hip-salto! ¡Hip-salto! ¡Soy un canguro! | 42.9 | 2 | 0.828 | 1.0 | 2.47 (2.72) | Ypsalto, ypsalto, soy un canguro. |
-| 202 | Барсик | А Топа, который хохочет над Роном? | ¿Y Topa, que se ríe a carcajadas de Ron? | 77.8 | 1 | 1.162 | 1.0 | 2.14 (2.1) | y topa que se ruía carcajadas de ron. |
-| 203 | Топа | Икнёт! Ха-ха! Ик! Ой… | ¡Sí tendrá! ¡Ja, ja! ¡Tengo hipo! Ay… | 28.6 | 3 | 1.168 | 1.09 | 1.7 (1.48) | Si tendrás jajaja tengo hipoai. |
-| 209 | Пик | Топа, вдох и выдох! Спокойно! | ¡Topa, inhala y exhala! ¡Con calma! | 83.3 | 2 | 0.8 | 1.0 | 2.72 (1.8) | Topa y nale y exhala con calma. |
+| 196 | Рон | Ик-прыг! Ик-прыг! Я кенгуру! | ¡Hip y salto! ¡Hip y salto! ¡Soy un canguro! | 55.6 | 4 | 0.9 | 1.0 | 2.55 (2.72) | Y pis alto, y pis alto, soy un canguro. |
+| 202 | Барсик | А Топа, который хохочет над Роном? | ¿Y Topa, que se ríe a carcajadas? | 100.0 | 0 | 0.92 | 1.0 | 2.18 (2.1) | y topa que se ríe a carcajadas. |
+| 203 | Топа | Икнёт! Ха-ха! Ик! Ой… | ¡Tendrá hipo! ¡Ja, ja! ¡Hip! Ay… | 33.3 | 3 | 1.171 | 1.01 | 1.7 (1.48) | tendrá hipo, jaja y pi. |
+| 209 | Пик | Топа, вдох и выдох! Спокойно! | ¡Topa, respira hondo! ¡Con calma! | 60.0 | 3 | 0.88 | 1.0 | 2.06 (1.8) | Todo para respirar hondo con calma. |
 | 210 | Топа | Уф! Прошло! Я опять медве́дь, а не мячик! | ¡Uf! ¡Se me pasó! ¡Otra vez soy un oso y no una pelota! | 92.3 | 1 | 1.0 | 1.0 | 3.04 (2.92) | ¡Puf se me pasó! ¡Otra vez soy un oso y no una pelota! |
 | 211 | Барсик | Давайте вспомним, что мы узнали! | ¡Recordemos lo que aprendimos! | 100.0 | 0 | 1.0 | 1.0 | 1.69 (1.78) | Recordemos lo que aprendimos. |
 | 212 | Филя | Под лёгкими живёт мышца-батут. Она помогает дышать! | Bajo los pulmones vive un músculo trampolín. ¡Nos ayuda a respirar! | 100.0 | 0 | 1.0 | 1.0 | 3.85 (4.03) | Bajo los pulmones vive un músculo trampolín, nos ayuda a respirar. |
 | 213 | Топа | Когда спешим, глотаем воздух. И батут вздрагивает! | Cuando tenemos prisa, tragamos aire. ¡Y el trampolín se sacude! | 100.0 | 0 | 1.0 | 1.0 | 4.03 (4.1) | Cuando tenemos prisa, tragamos aire y el trampolín se sacude. |
 | 214 | Рон | А дверца в горлышке хлоп — и ик! | ¡Y la puertita de la garganta se cierra, y sale el hip! | 83.3 | 1 | 1.22 | 1.04 | 2.36 (2.14) | La portita de la garganta se cierra y sale el hip. |
 | 215 | Пик | Икота не страшная. Обычно она проходит сама. | El hipo no da miedo. Suele pasar solito. | 100.0 | 0 | 0.81 | 1.01 | 3.0 (2.77) | El hipo no da miedo, suele pasar solito. |
-| 216 | Барсик | Помогает водичка маленькими глоточками, спокойное дыхание и немножко подождать! | Ayudan: agüita en traguitos, respirar con calma y esperar un poquito. | 81.8 | 1 | 0.92 | 1.0 | 4.2 (4.41) | Ayudan agüitan traguitos, respirar con calma y esperar un poquito. |
+| 216 | Барсик | Помогает водичка маленькими глоточками, спокойное дыхание и немножко подождать! | Ayuda tomar agüita despacito, respirar con calma y esperar un poquito. | 100.0 | 1 | 0.92 | 1.0 | 4.5 (4.41) | ayuda a tomar agüita despacito, respirar con calma y esperar un poquito. |
 | 217 | Пик | А ещё — есть медленно и хорошо жевать. | Y también: comer despacio y masticar bien. | 100.0 | 0 | 0.96 | 1.03 | 2.5 (2.28) | y también comer despacio y masticar bien. |
 | 218 | Филя | А вспоминают — это просто шутка! | ¡Y eso de que te recuerdan es solo una broma! | 100.0 | 0 | 1.0 | 1.0 | 2.6 (2.42) | Y eso de que te recuerdan es solo una broma. |
 | 219 | Рон | И не пугать друга! А если икота долго не проходит — сказать маме! | ¡Y no asustar a un amigo! Si el hipo no se pasa, ¡decírselo a mamá! | 93.3 | 1 | 0.92 | 1.0 | 3.98 (4.12) | y no asustar a un amigo si el hipo no se pasa, decíbselo a mamá. |
@@ -167,8 +167,8 @@
 | 227 | Барсик | До завтра, ребята! | ¡Hasta mañana, niños! | 100.0 | 0 | 1.124 | 1.0 | 1.31 (1.32) | Hasta mañana, niños. |
 | 228 | Филя | Смотри́те, берёза совсем голая! Раздетая! | ¡Miren, el abedul está totalmente pelado! ¡Sin ropa! | 100.0 | 0 | 1.0 | 1.0 | 3.13 (3.21) | Miren, el abedul está totalmente pelado, sin ropa. |
 | 229 | Топа | А там ёлка! Зелёная! Вся в иголках! | ¡Y allá hay un abeto! ¡Verde! ¡Lleno de agujas! | 100.0 | 0 | 1.0 | 1.0 | 2.52 (2.41) | y allá hay un abeto verde lleno de agujas. |
-| 230 | Рон | Берёзе холодно! Отдам ей свой шарф! | ¡Al abedul le da frío! ¡Le daré mi bufanda! | 77.8 | 3 | 1.0 | 1.0 | 2.61 (2.67) | A la pedul le da frío, le dare mi bufanda. |
-| 232 | Пик | Рон, у берёзы нет шеи! | ¡Ron, el abedul no tiene cuello! | 83.3 | 1 | 1.056 | 1.08 | 1.72 (1.51) | Ron el Avedul no tiene cuello. |
+| 230 | Рон | Берёзе холодно! Отдам ей свой шарф! | ¡El abedul tiene frío! ¡Le daré mi bufanda! | 87.5 | 1 | 1.0 | 1.0 | 2.73 (2.67) | El abedur tiene frío, le daré mi bufanda. |
+| 232 | Пик | Рон, у берёзы нет шеи! | ¡Ron, mira, el abedul no tiene cuello! | 85.7 | 1 | 1.271 | 1.07 | 1.73 (1.51) | Ron, mira, el abedón no tiene cuello. |
 | 233 | Филя | Почему одна раздетая, а другая нет? | ¿Por qué uno está sin ropa y el otro no? | 100.0 | 0 | 1.0 | 1.0 | 2.32 (2.63) | ¿Por qué uno está sin ropa y el otro no? |
 | 234 | Барсик | Почему ёлка зимой зелёная? Вот это загадка! Завтра узнаем! | ¿Por qué el abeto es verde en invierno? ¡Qué misterio! ¡Mañana lo sabremos! | 100.0 | 0 | 1.0 | 1.0 | 3.92 (4.4) | ¿Por qué el abeto es verde en invierno? ¡Que misterio mañana lo sabremos! |
 | 235 | Рон | Понравился мультик? Попроси маму или папу поставить лайк и подписаться на канал. До встречи в новой серии! | ¿Te gustó? Pídele a mamá o papá que den like y se suscriban al canal. ¡Hasta el próximo episodio! | 94.7 | 1 | 0.9 | 1.0 | 5.67 (6.73) | ¿Te gustó? Pídale a mamá o papá que den like y se suscriban al canal. Hasta el próximo episodio. |
