@@ -1,2 +1,2 @@
-# 21.12.2026 МСК — менеджер: nomera — проверка порядка после 80b и 82
-nomera
+# 21.12.2026 МСК — менеджер: delete --dry: перезалитые копии новогодней 81 (Uk2dbTMvGhU) и 80 (m-ssejyoSks)
+delete --dry Uk2dbTMvGhU=-DxILtSxLSI m-ssejyoSks=e8On3RQvU0c
