@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 1: переписка №58 uz_oyi_moskva https://youtube.com/shorts/1mi3ks5WAXY, за 58 с
+ВЫЛОЖЕНО 2026-12-21 слот 2: переписка №59 uz_oyi_telefon_qidir https://youtube.com/shorts/7AlYcpYgdrQ, за 49 с
 
 {
- "title": "Oyijon: «Paypogʻingni ikkita kiy» ❤️ Yozishma · Переписка с мамой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, u yerda sovuqmi?\n— Minus 20, oyi\n— Kurtkangni kiy\n— Kiydim\n— Shapkangni-chi?\n— Kiydim\n— Paypogʻingni ikkita kiy\n— Oyi, men 30 yoshdaman 😅\n— Onang uchun sen doim bolasan ❤️\n\nПереписка (перевод):\n— Сардор, у тебя там холодно?\n— Минус 20, мам\n— Надень куртку\n— Надел\n— А шапку?\n— Надел\n— Носки надень двое\n— Мам, мне 30 лет 😅\n— Для мамы ты всегда ребёнок ❤️\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, telefonimni topolmayapman\n— Qoʻngʻiroq qilib koʻr\n— Oyi, siz menga telefoningizdan yozyapsiz 😅\n— Voy… 👀\n— Topdim, qoʻlimda ekan 🙂\n\nПереписка (перевод):\n— Сардор, не могу найти свой телефон\n— Позвони на него\n— Мам, вы пишете мне со своего телефона 😅\n— Ой… 👀\n— Нашла, он у меня в руке 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-14:30:40 режим publish, событие workflow_dispatch
-14:30:40 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-14:31:06 комментарии: роликов просмотрено: 15, комментариев: 123
-14:31:06 комментариев новых: 5, просьб: 0
-14:31:09   переписка uz_oyi_moskva: 9 сообщений, ролик 19.0 с
-14:31:34 переписка uz_oyi_moskva отрендерена за 27 с
-14:31:34 переписка №58: uz_oyi_moskva (chat/uz_oyi_moskva.mp4, 1.7 МБ)
-14:31:36 YouTube: https://youtube.com/shorts/1mi3ks5WAXY
-14:31:37 в плейлисте
-14:31:37 статус: public uploaded
+16:36:12 режим publish, событие workflow_dispatch
+16:36:12 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:38 комментарии: роликов просмотрено: 15, комментариев: 116
+16:36:38 комментариев новых: 6, просьб: 0
+16:36:41   переписка uz_oyi_telefon_qidir: 5 сообщений, ролик 14.3 с
+16:36:59 переписка uz_oyi_telefon_qidir отрендерена за 21 с
+16:36:59 переписка №59: uz_oyi_telefon_qidir (chat/uz_oyi_telefon_qidir.mp4, 1.0 МБ)
+16:37:00 YouTube: https://youtube.com/shorts/7AlYcpYgdrQ
+16:37:01 в плейлисте
+16:37:01 статус: public uploaded

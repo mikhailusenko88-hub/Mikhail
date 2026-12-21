@@ -2513,6 +2513,16 @@
    "link": "https://youtube.com/shorts/1mi3ks5WAXY",
    "title": "Oyijon: «Paypogʻingni ikkita kiy» ❤️ Yozishma · Переписка с мамой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "league": "chat",
+   "no": 59,
+   "final": false,
+   "link": "https://youtube.com/shorts/7AlYcpYgdrQ",
+   "title": "«Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3010,7 +3020,13 @@
   "UgxBMakkWWUmY9iFlG54AaABAg",
   "Ugzi9mH7fgvrJIa7yZd4AaABAg",
   "Ugw7VhdmoyRB3X_gxP14AaABAg",
-  "UgycH_JxpB6BCKGiXCR4AaABAg"
+  "UgycH_JxpB6BCKGiXCR4AaABAg",
+  "Ugwir4SwxJfmCPmkn0p4AaABAg",
+  "Ugyhts08X99xZ7xPEbV4AaABAg",
+  "UgzIIlNcTxZ7GDJOMOh4AaABAg",
+  "Ugx3zwAo0SBUzRYrO614AaABAg",
+  "Ugy2u4A_dUnG4Y6-7814AaABAg",
+  "UgwdvjWzS12vU2mraJB4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -3750,7 +3766,8 @@
   "uz_oyi_bilet",
   "uz_sevgi_rashk",
   "uz_oyi_shorva",
-  "uz_oyi_moskva"
+  "uz_oyi_moskva",
+  "uz_oyi_telefon_qidir"
  ],
  "long_done": [
   "toy_1"
