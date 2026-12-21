@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 2: переписка №59 uz_oyi_telefon_qidir https://youtube.com/shorts/7AlYcpYgdrQ, за 49 с
+ВЫЛОЖЕНО 2026-12-21 слот 3: переписка №60 uz_xotin_parol https://youtube.com/shorts/5SENbVQpTNg, за 55 с
 
 {
- "title": "«Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, telefonimni topolmayapman\n— Qoʻngʻiroq qilib koʻr\n— Oyi, siz menga telefoningizdan yozyapsiz 😅\n— Voy… 👀\n— Topdim, qoʻlimda ekan 🙂\n\nПереписка (перевод):\n— Сардор, не могу найти свой телефон\n— Позвони на него\n— Мам, вы пишете мне со своего телефона 😅\n— Ой… 👀\n— Нашла, он у меня в руке 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Telefoningizning paroli nima?\n— Sening tugʻilgan kuning 😍\n— Ochilmayapti 😠\n— …\n— Sen qachon tugʻilgansan, eslatib yubor 😅\n\nПереписка (перевод):\n— Какой пароль на твоём телефоне?\n— Твой день рождения 😍\n— Не открывается 😠\n— …\n— Напомни, когда ты родилась? 😅\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:36:12 режим publish, событие workflow_dispatch
-16:36:12 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:38 комментарии: роликов просмотрено: 15, комментариев: 116
-16:36:38 комментариев новых: 6, просьб: 0
-16:36:41   переписка uz_oyi_telefon_qidir: 5 сообщений, ролик 14.3 с
-16:36:59 переписка uz_oyi_telefon_qidir отрендерена за 21 с
-16:36:59 переписка №59: uz_oyi_telefon_qidir (chat/uz_oyi_telefon_qidir.mp4, 1.0 МБ)
-16:37:00 YouTube: https://youtube.com/shorts/7AlYcpYgdrQ
-16:37:01 в плейлисте
-16:37:01 статус: public uploaded
+20:15:52 режим publish, событие workflow_dispatch
+20:15:53 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+20:16:21 комментарии: роликов просмотрено: 15, комментариев: 131
+20:16:21 комментариев новых: 17, просьб: 0
+20:16:25   переписка uz_xotin_parol: 5 сообщений, ролик 12.7 с
+20:16:43 переписка uz_xotin_parol отрендерена за 22 с
+20:16:43 переписка №60: uz_xotin_parol (chat/uz_xotin_parol.mp4, 1.5 МБ)
+20:16:45 YouTube: https://youtube.com/shorts/5SENbVQpTNg
+20:16:46 в плейлисте
+20:16:46 статус: public uploaded
