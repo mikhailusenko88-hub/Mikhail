@@ -2,7 +2,8 @@
  "chat_done": [
   "tj_ocha_hurok",
   "tj_dada_daler",
-  "tj_hushdoman_osh"
+  "tj_hushdoman_osh",
+  "tj_zan_dushanbe"
  ],
  "history": [
   {
@@ -34,6 +35,16 @@
    "title": "Хушдоман: «Имрӯз ош мепазӣ?» 🙈 Келин ва хушдоман · Свекровь и невестка #shorts",
    "pl": true,
    "at": "2026-12-21 10:21 МСК"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 2,
+   "key": "tj_zan_dushanbe",
+   "no": 4,
+   "link": "https://youtube.com/shorts/5Lh1oD6EFt8",
+   "title": "Занакам: «Имрӯз чӣ рӯз аст?» 😅 Чат бо зан · Переписка с женой #shorts",
+   "pl": true,
+   "at": "2026-12-21 14:23 МСК"
   }
  ]
 }
