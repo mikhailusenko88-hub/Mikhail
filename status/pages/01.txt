@@ -2,11 +2,11 @@ URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx/1.30.7
-Date: Sun, 20 Dec 2026 05:51:10 GMT
+Date: Mon, 21 Dec 2026 05:58:35 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 83955
+Content-Length: 83951
 Connection: close
-Set-Cookie: stel_ssid=a6d9bde916b65dc518_10636919760491625295; expires=Mon, 21 Dec 2026 05:51:10 GMT; path=/; samesite=None; secure; HttpOnly
+Set-Cookie: stel_ssid=c0719d85f156c09c3b_107620508780469641; expires=Tue, 22 Dec 2026 05:58:35 GMT; path=/; samesite=None; secure; HttpOnly
 Pragma: no-cache
 Cache-control: no-store
 X-Frame-Options: SAMEORIGIN
@@ -107,7 +107,7 @@ Strict-Transport-Security: max-age=35768000
 //telegram.org/css/font-roboto.css?1
 //telegram.org/css/telegram-web.css?39
 //telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=a6d9bde916b65dc518_10636919760491625295
+//telegram.org/dl?tme=c0719d85f156c09c3b_107620508780469641
 //telegram.org/faq
 //telegram.org/img/apple-touch-icon.png
 //telegram.org/img/favicon-16x16.png

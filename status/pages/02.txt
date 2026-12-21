@@ -1,102 +1,64 @@
-URL: https://vsepromax.com/?s=%D0%9D%D0%B0%D1%88%20%D0%B4%D0%B5%D0%BA%D0%BE%D1%80
+URL: https://reviews.yandex.ru/shop/nashdekor.ru
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx
-Date: Sun, 20 Dec 2026 05:51:12 GMT
-Content-Type: text/html; charset=UTF-8
+Connection: Close
 Transfer-Encoding: chunked
-Connection: close
-Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
-X-WP-Cache: MISS
+Set-Cookie: _yasc=9POR7Ony0FedNbHwa5M/fdk69HPOFy7L/BwvQcdZSB0+1A19ZuVuVNy3Pl2lpStQC/23; domain=.yandex.ru; path=/; expires=Thu, 18 Dec 2036 05:58:36 GMT; SameSite=None; Secure
+Set-Cookie: pi=Zwk1k2GFemBZjr7x3LwFFyKzEVhf16Y+QQdrt8Y4u/tAsWgQ6kjxzgqvqlurQr0UrB8LTofh1r1pPCJ7Grd/+9dtyl4=; Expires=Wed, 20-Dec-2028 05:58:36 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=dQK2InM6UhM87YZlRGBxlB6nFfRbTvj0BDH5wRvvZquLqWs8Xs2Aw3bcbbIgs4Em8Dgmz0ctYwjGI/Jj1cq4vqgmjBQ=; Expires=Wed, 20-Dec-2028 05:58:36 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=9827370451797832716; Expires=Wed, 20-Dec-2028 05:58:36 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=22507751797832716; Path=/; Domain=.yandex.ru; Expires=Tue, 21 Dec 2027 05:58:36 GMT; Secure; HttpOnly; Partitioned
+Content-Type: text/html; charset=utf-8
+X-Req-Id: 1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL
+X-Yandex-Req-Id: 1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL
+Content-Security-Policy: child-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;connect-src 'self' blob: wss://*.yandex.net wss://yandex.net wss://*.yandex.ru wss://yandex.ru wss://*.ya.ru wss://ya.ru yandexmetrica.com:* mc.admetrica.ru mc.yandex.md clck.ru an.yandex.ru jstracer.yandex.ru amc.yandex.ru strm.yandex.ru *.strm.yandex.ru *.strm.yandex.net verify.yandex.ru *.verify.yandex.ru *.cdn.yandex.net network-lc.ru icmp0.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;default-src 'self' blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;img-src * data: blob:;script-src 'self' 'unsafe-inline' 'unsafe-eval' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru 'nonce-J+Lg48VH/f8v4GoHL6uBqw==' mc.yandex.com;style-src blob: 'self' 'unsafe-inline' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;frame-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;media-src 'self' data: blob: *.s3.dzeninfra.ru strm.yandex.ru *.strm.yandex.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;font-src 'self' data: blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;base-uri none;worker-src blob: data: 'self' api-maps.yandex.ru *.api-maps.yandex.ru yastatic.net;object-src none;manifest-src 'self';frame-ancestors yandex.ru *.yandex.ru sandbox.toloka.yandex.com sandbox.iframe-toloka.com iframe-toloka.com yang.yandex-team.ru iframe-yang.yandex;report-uri https://csp.yandex.net/csp?from=reviews%3Adesktop&project=reef&reqid=1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL&yandexuid=9827370451797832716&yandex_login=;
+Expires: Mon, 21 Dec 2026 06:03:36 GMT
+Cache-Control: no-cache,no-store,max-age=0,must-revalidate,no-transform
 
-«Наш декор» — Результаты поиска на Всё про MAX 
- M 
- Каналы 15.9K 
- Чаты 410 
- Боты 99 
- Стикеры 17 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- 0 
- Добавить 
- M 
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- Скачать 
- MAX для Windows 
- MAX для Android 
- MAX для iPhone 
- MAX для macOS 
- MAX для Linux 
- Избранное 
- Добавить в каталог 
- Результаты поиска: Наш декор 
- Ничего не найдено 
+Наш декор — отзывы 
  Найти 
- Ничего не найдено
- К сожалению, по вашему запросу ничего не найдено. Попробуйте изменить запрос или воспользуйтесь каталогом.
- Советы для поиска:
- Проверьте правильность написания
- Попробуйте более общие слова
- Используйте меньше слов в запросе
- Все каналы 
- На главную 
- M 
- Всё про MAX — справочник каналов, чатов, ботов и стикеров мессенджера MAX. Открывайте новый контент и делитесь своими проектами. 
- Каталог
- Каналы 
- Чаты 
- Боты 
- Стикеры 
- ТОП каналов 
- Категории
- Региональное 
- Новости и СМИ 
- Образование 
- Политика 
- Семья и дети 
- Экономика 
- Информация
- О проекте 
- Добавить ресурс 
- Контакты 
- Политика конфиденциальности 
- Условия использования 
- © 2026 ВсёпроMAX.com. Все права защищены. 
- Проект vsepromax.com не является официальным представительством мессенджера MAX и не аффилирован с max.ru. Все товарные знаки принадлежат правообладателям.
+ Войти 
+ Поиск Алиса AI Отзывы Отзывы Картинки Видео Карты Товары Финансы Квартиры Переводчик 
+ Все 
+ Наш декор
+ Стеновые панели 
+ Перейти на сайт
+ nashdekor.ru 
+ Больше отзывов про Наш декор
+ Сакраменто 
+ Сообщить об ошибке 
+ Настройки 
+ ya.ru 
+ О компании Коммерческие предложения Вакансии Лицензия на использование Политика конфиденциальности Правила рекомендаций 
+ Яндекс Яндекс Яндекс {"0_ed2f0":{"state":{"headerProps":{"form":{"action":"/ugcpub/object/shop/nashdekor.ru","searchLabel":"Найти","clearLabel":"Очистить","logo":{"href":"//ya.ru","size":44}},"actions":{"favorites":{"ariaLabel":"Избранное","targetServiceUrl":"https://ya.ru/favs?from=desktop_header&lr=29322"}},"user":{"loggedIn":false,"ariaLabel":"Меню","plus":false,"birthdayHat":false,"child":false,"dialogProps":{"host":"yandex.ru","lang":"ru","project":"reviews","queryParams":{"exp_flags":"skin","preset":"oceania","utm_source":"reviews-app"},"retpath":"https%3A%2F%2Freviews.yandex.ru%2Fugcpub%2Fobject%2Fshop%2Fnashdekor.ru%3Flr%3D29322%26pers_suggest%3D0%26text%3Dsite%253Anashdekor.ru%26ncrnd%3D94917","tld":"ru","platform":"desktop"},"loginUrl":"https://passport.yandex.ru/auth?retpath=%2F&origin=serp_desktop_auth_new","loginText":"Войти"},"navigation":{"tabs":[{"id":"search","label":"Поиск","url":"//yandex.ru/search","params":{"text":"[$query]","site":"[$site]","source":"tabbar"}},{"id":"alice_chat","label":"Алиса AI","url":"//yandex.ru/alice","params":{"reqid":"1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL","utm_source":"yandex","utm_campaign":"serp_alicetab_chat","utm_medium":"interface","alice_deeplink":"[$aliceDeeplink]","source_query":"[$query]","theme":"serp"},"target":"_self","viewTransition":true},{"id":"reviews","label":"Отзывы","url":"/shop/nashdekor.ru","params":{"from":"tabbar"},"target":"_self"},{"id":"images","label":"Картинки","url":"//yandex.ru/images/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","nomisspell":"[$nomisspell]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"video","label":"Видео","url":"//yandex.ru/video/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"maps","label":"Карты","url":"//yandex.ru/maps","params":{"text":"[$query]","source":"serp_navig"}},{"id":"products","label":"Товары","url":"//yandex.ru/search","params":{"text":"[$query]","noreask":"[$noreask]","products_mode":"1","from":"tabbar"}},{"id":"finance","label":"Финансы","url":"//yandex.ru/finance","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"realty","label":"Квартиры","url":"//yandex.ru/realty/search","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"translate","label":"Переводчик","url":"//translate.yandex.ru","params":{"text":"[$query]","from":"tabbar"}},{"id":"all","label":"Все","url":"//yandex.ru/all","params":{"text":"[$query]","from":"tabbar"}}],"alwaysVisibleTabs":11},"context":{"query":"nashdekor.ru","reqid":"1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL","lr":"29322","aliceDeeplink":"{\"text\":\"site:nashdekor.ru\"}","selectedTabId":"reviews","counters":{"type":"b","data":{"$header":"0_ed2fz000","logo":"0_ed2fz001","advanced-search":"0_ed2fz002","login":"0_ed2fz004","usermenu":"0_ed2fz005","more-button":"0_ed2fz006","cbir":"0_ed2fz007","clear":"0_ed2fz008","submit":"0_ed2fz009","alice":"0_ed2fz00a","favorites":"0_ed2fz00b","ecom-orders":"0_ed2fz00c","weather-informer":"0_ed2fz00d","$navigation":"0_ed2fz00e","item":"0_ed2fz00z","tab-search":"0_ed2fz00g","tab-alice_chat":"0_ed2fz00i","tab-reviews":"0_ed2fz00k","tab-images":"0_ed2fz00m","tab-video":"0_ed2fz00o","tab-maps":"0_ed2fz00q","tab-products":"0_ed2fz00s","tab-finance":"0_ed2fz00u","tab-realty":"0_ed2fz00w","tab-translate":"0_ed2fz00y","tab-all":"0_ed2fz010"}}},"loggedIn":false,"mix":{"outerContainer":[]},"suggestUrl":"/ugcpub/suggest?strict=true&source=common&srv=reviews_ru_desktop&platform=desktop&min_reviews_count=1&remove_punctuation=true","suggestPlaceholder":"Найти отзывы на товары и магазины","initialRender":true},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_ed2fw01-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"header"}}}}},"type":"reviews/page","subtype":"header","rootContext":{}},"0_ed2f1":{"state":{"mainProps":{"title":"Наш декор","subtitle":"Стеновые панели","logoUrl":"https://favicon.yandex.net/favicon/v2/nashdekor.ru?size=120&stub=1","logoAlt":"Наш декор","rating":0,"reviewsCount":0,"ratingCount":0,"shareData":{"url":"https://reviews.yandex.ru/ugcpub/object/shop/nashdekor.ru?lr=29322&pers_suggest=0&text=site%3Anashdekor.ru&utm_source=share_button"},"url":"nashdekor.ru"},"searchData":{},"ugcData":{"reviews":{"count":0,"totalCount":0,"items":[]},"status":"finish","csrfToken":"null","hasMore":false,"ranking":"","aspectId":"","aspectKey":"","searchQuery":"","searchAspectId":"","searchAspectTag":"","searchUtmSource":"","isNps":false,"hideReactions":true,"longAspectsName":false,"fetchedReviewsCount":0,"showAuthorLevel":false,"hasNewDesign":false,"hasRatingTen":false,"unfilteredReviewsCount":0,"myReview":{"object":{"id":""},"author":{"name":"Анонимный пользователь","avatarId":"0/0-0","hasPublicProfile":false,"linkTheme":"normal","scoreQuestion":""},"photos":[],"text":"","fullText":"","textTranslations":{}},"zeroSuggestForSearch":{"items":[]},"ratingStats":[0,0,0,0,0],"usedRatingStats":[0,0,0,0,0],"historicalRatingTrend":"NO_NEW_RATINGS_LONG_TIME","isTrusted":false,"statusAgeDays":0,"hiddenReviewsPercent":0,"answeredReviewsCategory":"rarely"},"isLoggedIn":false,"ugcRequestParams":{"limit":5,"initLimit":5,"appId":"vertical-object","hideReactions":true,"disableFetchOnFirstRender":true,"objectId":"/site/bmFzaGRla29yLnJ1","otype":"Site","requestParams":{"isSiteShop":1}},"isRichPreSearchEnabled":true,"rsyData":{"bluelinkText":"Наш декор Стеновые панели","src":"https://yandex.ru/ads/system/context.js","blockIds":{"betweenReviewEvenDesktop":"R-I-10486202-4","betweenReviewOddDesktop":"R-I-10486202-3","betweenReviewTouch":"R-I-10486871-3","endlessTapeTouch":"R-I-10486871-5","inHeaderDesktop":"R-I-10486202-1","mainTouch":"R-I-10486871-6","rightDesktop":"R-I-10486202-2"}},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_ed2fw02-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"site"}}}}},"type":"reviews/page","subtype":"site","rootContext":{}},"2_ed2f2":{"state":{"linksGroups":[{"type":"geo","links":[{"label":"Сакраменто","title":"Сакраменто","url":"//yandex.ru/tune/geo","logNode":{"name":"region"},"target":"_self","a11yLabel":"Ваш регион Сакраменто","needRetpath":true}]},{"type":"feedback","links":[{"label":"Сообщить об ошибке","logNode":{"name":"feedback","attrs":{"behaviour":{"type":"dynamic"}}}}]},{"type":"settings","links":[{"label":"Настройки","url":"//yandex.ru/tune/common","logNode":{"name":"settings"},"target":"_self","needRetpath":true}]},{"type":"morda","links":[{"label":"ya.ru","url":"//ya.ru/?from=reviews_vertical_footer","logNode":{"name":"morda"},"target":"_self"}]},{"type":"company","links":[{"label":"О компании","url":"https://company.yandex.ru","logNode":{"name":"about"},"target":"_blank"},{"label":"Коммерческие предложения","url":"/search/direct?text=site%3Anashdekor.ru&filters_docs=direct_cm","logNode":{"name":"commercial"},"target":"_blank"},{"label":"Вакансии","url":"//yandex.ru/jobs","logNode":{"name":"vacancy"},"target":"_blank"},{"label":"Лицензия на использование","url":"//yandex.ru/legal/termsofuse/","logNode":{"name":"license"},"target":"_blank"},{"label":"Политика конфиденциальности","url":"//yandex.ru/legal/confidential/","logNode":{"name":"confidential"},"target":"_blank"},{"label":"Правила рекомендаций","url":"//yandex.ru/legal/recommendations/#index__search","logNode":{"name":"recommendations"},"target":"_blank"}],"a11yHidden":true}],"reportFeedbackProps":{"feature":"Вертикаль отзывов","title":"Сообщить об ошибке","checkBoxLabels":[]},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_ed2fw03-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"footer"}}}}},"type":"reviews/page","subtype":"footer","rootContext":{}},"2_ed2f3":{"state":{"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_ed2fw05-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"mini-suggest-load"}}}}},"type":"mini-suggest-load","rootContext":{}},"2_ed2f4":{"state":{"statusCode":"200","path":"ugcpub/object/shop/nashdekor.ru","ugcStat":{"reviewsCount":0,"itemsCount":0},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_ed2fw06-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"logger"}}}}},"type":"reviews/page","subtype":"logger","rootContext":{}}}
 
 ССЫЛКИ:
-https://vsepromax.com/
-https://vsepromax.com/about/
-https://vsepromax.com/add/
-https://vsepromax.com/bots/
-https://vsepromax.com/channels/
-https://vsepromax.com/channels/ekonomika/
-https://vsepromax.com/channels/novosti-i-smi/
-https://vsepromax.com/channels/obrazovanie/
-https://vsepromax.com/channels/politika/
-https://vsepromax.com/channels/regionalnoe/
-https://vsepromax.com/channels/semya-i-deti/
-https://vsepromax.com/chats/
-https://vsepromax.com/contacts/
-https://vsepromax.com/download/
-https://vsepromax.com/download/android/
-https://vsepromax.com/download/ios/
-https://vsepromax.com/download/linux/
-https://vsepromax.com/download/macos/
-https://vsepromax.com/download/windows/
-https://vsepromax.com/favorites/
-https://vsepromax.com/privacy/
-https://vsepromax.com/stickers/
-https://vsepromax.com/terms/
-https://vsepromax.com/top/
-https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/css/components.css
-https://vsepromax.com/wp-content/themes/max-catalog-theme-new/assets/js/main.js
-https://vsepromax.com/wp-content/uploads/2026/03/favicon-56x56.png
-https://vsepromax.com/wp-content/uploads/2026/03/favicon.png
+//translate.yandex.ru?text=nashdekor.ru&amp;from=tabbar
+//ya.ru
+//ya.ru/?from=reviews_vertical_footer
+//yandex.ru/alice?reqid=1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL&amp;utm_source=yandex&amp;utm_campaign=serp_alicetab_chat&amp;utm_medium=interface&amp;alice_deeplink=%7B%22text%22%3A%22site%3Anashdekor.ru%22%7D&amp;source_query=nashdekor.ru&amp;theme=serp
+//yandex.ru/all?text=nashdekor.ru&amp;from=tabbar
+//yandex.ru/finance?text=nashdekor.ru&amp;lr=29322&amp;from=tabbar
+//yandex.ru/images/search?text=nashdekor.ru&amp;parent-reqid=1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL&amp;from=tabbar
+//yandex.ru/jobs
+//yandex.ru/legal/confidential/
+//yandex.ru/legal/termsofuse/
+//yandex.ru/maps?text=nashdekor.ru&amp;source=serp_navig
+//yandex.ru/realty/search?text=nashdekor.ru&amp;lr=29322&amp;from=tabbar
+//yandex.ru/search?text=nashdekor.ru&amp;products_mode=1&amp;from=tabbar
+//yandex.ru/search?text=nashdekor.ru&amp;source=tabbar
+//yandex.ru/tune/common
+//yandex.ru/tune/geo
+//yandex.ru/video/search?text=nashdekor.ru&amp;parent-reqid=1797832716526824-10876578946800900457-suskqjuttzsez6pl-BAL&amp;from=tabbar
+//yastatic.net/s3/home/fonts/ys/4/text-bold.woff2
+//yastatic.net/s3/home/fonts/ys/4/text-medium.woff2
+//yastatic.net/s3/home/fonts/ys/4/text-regular.woff2
+//yastatic.net/s3/reefstatic/_/v2/static/media/AppFavicon-Icon_size64_ru.53b1bf2f.png
+/search/direct?text=site%3Anashdekor.ru&amp;filters_docs=direct_cm
+/shop/nashdekor.ru?from=tabbar
+https://company.yandex.ru
+https://nashdekor.ru
+https://passport.yandex.ru/auth?retpath=%2F&amp;origin=serp_desktop_auth_new
+https://reviews.yandex.ru/shop/nashdekor.ru
+https://ya.ru/favs?from=desktop_header&amp;lr=29322
+https://yandex.ru/search/?text=Наш декор+отзывы&amp;utm_source=reviews
