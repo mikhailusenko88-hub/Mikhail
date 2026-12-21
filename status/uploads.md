@@ -37,3 +37,4 @@
 | 2026-12-20 | 3 | №37 | hi_y_bhaiya | https://youtube.com/shorts/n5NSWBIbOfc | public |
 | 2026-12-21 | 1 | №38 | hi_y_goa | https://youtube.com/shorts/ZEOVjCVsCbY | public |
 | 2026-12-21 | 2 | №39 | hi_y_syllabus | https://youtube.com/shorts/eMvjzWyFuOI | public |
+| 2026-12-21 | 3 | №40 | hi_y_notes | https://youtube.com/shorts/8JjWr9ryrQo | public |

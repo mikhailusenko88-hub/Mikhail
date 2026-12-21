@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 2: переписка №39 hi_y_syllabus https://youtube.com/shorts/eMvjzWyFuOI, за 22 с
+ВЫЛОЖЕНО 2026-12-21 слот 3: переписка №40 hi_y_notes https://youtube.com/shorts/8JjWr9ryrQo, за 24 с
 
 {
- "title": "Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
- "description": "Night before exam 💀 | Funny WhatsApp Chat\nदोस्ती, प्यार और पढ़ाई की मज़ेदार चैट 😂 रोज़ नई चैट — सब्सक्राइब करें!\n\nAman: Bhai kal exam hai, kitna padha?\nMain: Index padh liya 🙂\nAman: Main cover page tak pahuncha\nMain: Naam likh liya?\nAman: Haan. Spelling check kar raha hoon 😅\n\nApne us dost ko tag karo 😂 Comment karo 👇\nRoz nayi chat — subscribe karo! 🔔\n\n#funnychat #whatsappchat #hindichat #dosti #crush #comedy #hindi #shorts",
+ "title": "I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+ "description": "I confessed… she asked for my notes 😭 | Funny WhatsApp Chat\nदोस्ती, प्यार और पढ़ाई की मज़ेदार चैट 😂 रोज़ नई चैट — सब्सक्राइब करें!\n\nMain: Riya, ek baat bolni hai\nRiya: Bolo\nMain: Tum mujhe bahut achhi lagti ho 😍\nRiya: Aww\nRiya: Mujhe bhi tumhare notes bahut achhe lagte hain 🙂\nRiya: Kal bhej dena, exam hai\n\nApne us dost ko tag karo 😂 Comment karo 👇\nRoz nayi chat — subscribe karo! 🔔\n\n#funnychat #whatsappchat #hindichat #dosti #crush #comedy #hindi #shorts",
  "tags": [
   "funny whatsapp chat",
   "funny chat",
@@ -22,10 +22,10 @@
 }
 
 --- журнал (время Индии) ---
-17:36:19 режим publish, событие workflow_dispatch
-17:36:19 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-17:36:22   переписка hi_y_syllabus: 5 сообщений, ролик 14.0 с
-17:36:37 переписка №39 hi_y_syllabus отрендерена за 18 с (1.0 МБ)
-17:36:40 YouTube: https://youtube.com/shorts/eMvjzWyFuOI
-17:36:41 в плейлисте
-17:36:41 статус: public uploaded
+21:31:55 режим publish, событие schedule
+21:31:55 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+21:31:58   переписка hi_y_notes: 6 сообщений, ролик 15.8 с
+21:32:15 переписка №40 hi_y_notes отрендерена за 20 с (1.3 МБ)
+21:32:17 YouTube: https://youtube.com/shorts/8JjWr9ryrQo
+21:32:18 в плейлисте
+21:32:18 статус: public uploaded
