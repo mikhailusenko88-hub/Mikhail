@@ -1,0 +1,249 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя"
+ ],
+ "file": {
+  "mb": 431.9,
+  "dur": 535.0,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 534.5,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 535,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 129.6
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.1,
+  "lra": 3.0,
+  "peak_db": -1.6,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 96.2,
+  "lines": 129,
+  "by_hero": {
+   "Рон": 95.7,
+   "Барсик": 98.6,
+   "Пик": 95.8,
+   "Топа": 96.9,
+   "Филя": 94.1
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 222.0,
+   "range_st": 5.0,
+   "hnr": 14.1,
+   "jitter": 2.4,
+   "shimmer": 9.6,
+   "F1": 434.0,
+   "F2": 2073.0,
+   "F3": 3258.0,
+   "bright": -14.6,
+   "air": -15.5,
+   "cog": 558.0,
+   "rate": 4.8,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.6
+  },
+  "Пик": {
+   "f0": 357.0,
+   "range_st": 8.0,
+   "hnr": 14.9,
+   "jitter": 1.8,
+   "shimmer": 8.4,
+   "F1": 621.0,
+   "F2": 1914.0,
+   "F3": 3337.0,
+   "bright": -15.3,
+   "air": -20.4,
+   "cog": 846.0,
+   "rate": 6.1,
+   "voiced": 0.7,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 95.8
+  },
+  "Рон": {
+   "f0": 283.0,
+   "range_st": 8.2,
+   "hnr": 15.0,
+   "jitter": 1.8,
+   "shimmer": 7.7,
+   "F1": 487.0,
+   "F2": 1960.0,
+   "F3": 3611.0,
+   "bright": -15.5,
+   "air": -17.0,
+   "cog": 826.0,
+   "rate": 4.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 95.7
+  },
+  "Топа": {
+   "f0": 162.0,
+   "range_st": 4.9,
+   "hnr": 11.8,
+   "jitter": 2.6,
+   "shimmer": 10.8,
+   "F1": 513.0,
+   "F2": 1996.0,
+   "F3": 3349.0,
+   "bright": -15.5,
+   "air": -23.1,
+   "cog": 622.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 96.9
+  },
+  "Филя": {
+   "f0": 288.0,
+   "range_st": 5.1,
+   "hnr": 15.5,
+   "jitter": 1.7,
+   "shimmer": 8.2,
+   "F1": 548.0,
+   "F2": 2040.0,
+   "F3": 3295.0,
+   "bright": -15.4,
+   "air": -21.9,
+   "cog": 668.0,
+   "rate": 4.6,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 94.1
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   0.3
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 47,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 193,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Топа": 8.4,
+   "Филя": 5.6,
+   "Рон": 8.4,
+   "Барсик": 6.3,
+   "Пик": 7.0
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4087,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 534.5020000000001,
+   "video": "video/Кот Барсик - 82. Как встречают Новый год!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "5218aef",
+    "intro": "overlay",
+    "open": "new",
+    "q": "hq",
+    "at": null,
+    "text": "заставка: плашкой поверх действия · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 10,
+    "e": 135,
+    "b": 4,
+    "w": 1,
+    "n": 13360,
+    "at": 13360,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 147,
+   "voiceFail": 0,
+   "voiceSec": 72,
+   "ttsSec": 1,
+   "frames": 13973,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -23.8,
+   "lufs_out": -15.1,
+   "gain_db": 9.4
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 82,
+   "title": "Как встречают Новый год?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
