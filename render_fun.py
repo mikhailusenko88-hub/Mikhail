@@ -501,6 +501,49 @@ def day_pill(label, f_time, th):
     return im
 
 
+QMARK = re.compile(r"[?？؟]")
+
+
+def chat_clock(msgs, jumps, seed):
+    """21.12.2026 (зритель Oila chati: «каждое сообщение — 1 daqiqa»; Михаил: «чтобы по смыслу: раз вопрос —
+    задумались, через 2–5 минут ответили, или в 1 минуту, потом в следующую»). Раньше время шло ровно +1 минута
+    на каждые 2 сообщения. Теперь — минуты от начала чата для каждого сообщения, как в живом чате:
+    подряд от того же человека — та же минута; короткая реакция — та же или следующая; обычный ответ — 0–2 мин;
+    1–2 паузы «задумался» по 2–5 мин — на ответ после вопроса (ближе к развязке) или после длинного сообщения.
+    Где в банке задан скачок по сюжету (jumps), своя пауза не добавляется. Случайность — от seed ролика."""
+    rnd = random.Random(f"{seed}-clock")
+    n = len(msgs)
+    who = lambda m: (m[0], m[2] if len(m) > 2 and m[0] == "them" else None)
+    plain = [TOK.sub("", m[1]).strip() for m in msgs]
+    turn = [k for k in range(1, n) if who(msgs[k]) != who(msgs[k - 1])
+            and jumps.get(k, jumps.get(str(k))) is None]
+    asked = [k for k in turn if QMARK.search(plain[k - 1]) and len(plain[k]) >= 4]
+    pool = asked or [k for k in turn if len(plain[k - 1]) >= 45]
+    think = set()
+    if pool and (asked or rnd.random() < 0.5):
+        want = 1 if n <= 8 else 2
+        cand = list(pool)
+        while cand and len(think) < want:
+            k = rnd.choices(cand, weights=[c + 1 for c in cand])[0]     # ближе к развязке — чаще
+            think.add(k)
+            cand.remove(k)
+    mins, cur = [0] * n, 0
+    for k in range(1, n):
+        if jumps.get(k, jumps.get(str(k))) is not None:
+            gap = 0
+        elif k in think:
+            gap = rnd.randint(2, 5)
+        elif who(msgs[k]) == who(msgs[k - 1]):
+            gap = 0 if rnd.random() < 0.85 else 1
+        elif len(plain[k]) < 6:
+            gap = 0 if rnd.random() < 0.6 else 1
+        else:
+            gap = rnd.choices([0, 1, 2], weights=[35, 50, 15])[0]
+        cur += gap
+        mins[k] = cur
+    return mins
+
+
 def render_chat(v, out_path, log=print):
     c = v.get("chat_data") or CHATS[v["chat"]]          # chat_data — переписка не из fun_bank (Kim yutadi?, 05.12.2026)
     fnt = qc.font(F_SANS, int(v.get("font_size", 58)))
@@ -517,6 +560,9 @@ def render_chat(v, out_path, log=print):
     bubs, y = [], 0
     names = c.get("names", {})          # групповой чат: {"Dadam": (r, g, b), ...}
     jumps, extra = c.get("jumps") or {}, 0   # 11.12.2026: время по сюжету — {№ сообщения: минуты или (минуты, «плашка дня»)}
+    # 21.12.2026: живое время (chat_clock); откат на старое «+1 минута на 2 сообщения» — "old_clock" в задании ролика
+    clock = ([k // 2 for k in range(len(c["msgs"]))] if v.get("old_clock")
+             else chat_clock(c["msgs"], jumps, v["seed"]))
     for k, m in enumerate(c["msgs"]):
         side, text = m[0], m[1]
         who = m[2] if len(m) > 2 and side == "them" else None
@@ -530,7 +576,7 @@ def render_chat(v, out_path, log=print):
                 bubs.append(dict(img=sep, x=int((CHAT_X0 + CHAT_X1) / 2 - sep.size[0] / 2), y=y, side="sep",
                                  chars=0, who=None))
                 y += sep.size[1] - 30
-        tot = hh * 60 + mm + k // 2 + extra
+        tot = hh * 60 + mm + clock[k] + extra
         stamp = f"{(tot // 60) % 24}:{tot % 60:02d}"
         sp = SPECIAL.match(text.strip())
         if sp:
