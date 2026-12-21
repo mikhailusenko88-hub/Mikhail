@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 2: переписка №5 tr_es_ekmek https://youtube.com/shorts/Oecevr8na8E, за 19 с
+ВЫЛОЖЕНО 2026-12-21 слот 3: переписка №6 tr_anne_fasulye https://youtube.com/shorts/1avac0XoJNg, за 34 с
 
 {
- "title": "Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts",
- "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, eve gelirken bir ekmek al. Yumurta varsa 6 tane al\n— Tamam aşkım\n— Geldim 🙂\n— Neden 6 ekmek aldın?!\n— Yumurta vardı 😅\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts",
+ "description": "Annem ile mesajlaşma 🙂\n\n— Can, akşam ne yiyelim?\n— Fark etmez anne 🙂\n— Kuru fasulye?\n— Olmaz 😅\n— Mercimek?\n— Dün yedik\n— Karnıyarık?\n— Olur!\n— Yok. Kuru fasulye yaptım zaten, sadece sordum 🙂\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:21:09 режим publish, событие workflow_dispatch
-17:21:09 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:21:12   переписка tr_es_ekmek: 5 сообщений, ролик 13.9 с
-17:21:25 переписка №5 tr_es_ekmek отрендерена за 16 с (1.5 МБ)
-17:21:27 YouTube: https://youtube.com/shorts/Oecevr8na8E
-17:21:28 в плейлисте
-17:21:28 статус: public uploaded
+20:20:37 режим publish, событие workflow_dispatch
+20:20:38 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:41   переписка tr_anne_fasulye: 9 сообщений, ролик 20.0 с
+20:21:09 переписка №6 tr_anne_fasulye отрендерена за 32 с (4.9 МБ)
+20:21:11 YouTube: https://youtube.com/shorts/1avac0XoJNg
+20:21:11 в плейлисте
+20:21:12 статус: public uploaded

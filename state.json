@@ -4,7 +4,8 @@
   "tr_baba_kombi",
   "tr_kayinvalide_pilav",
   "tr_babaanne_siri",
-  "tr_es_ekmek"
+  "tr_es_ekmek",
+  "tr_anne_fasulye"
  ],
  "history": [
   {
@@ -56,6 +57,16 @@
    "title": "Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-21 17:21 МСК"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": 3,
+   "key": "tr_anne_fasulye",
+   "no": 6,
+   "link": "https://youtube.com/shorts/1avac0XoJNg",
+   "title": "Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-21 20:21 МСК"
   }
  ]
 }
