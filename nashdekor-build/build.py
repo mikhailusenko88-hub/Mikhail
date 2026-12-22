@@ -343,6 +343,7 @@ def footer(root):
     cats = "".join('<a href="%scatalog/%s/" style="color:inherit">%s</a>' % (root, s, esc(menu)) for _, s, menu, _, _, _, _ in CATS)
     cats += '<a href="%scatalog/tv-zona/" style="color:inherit">ТВ-зона с рейками</a>' % root   # 08.12.2026
     cats += '<a href="%scatalog/prihozhaya/" style="color:inherit">Панели в прихожую</a>' % root   # 19.12.2026
+    cats += '<a href="%scatalog/spalnya/" style="color:inherit">Панели в спальню</a>' % root   # 22.12.2026
     avito = (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit">Мы на Авито</a>' % esc(SHOP["avito"])) if SHOP.get("avito") else ""
     avito += (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit" data-channel>Канал в MAX</a>' % esc(SHOP["channel"])) if SHOP.get("channel") else ""
     avito += (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit" data-tgchannel>Канал в Telegram</a>' % esc(SHOP["tgchannel"])) if SHOP.get("tgchannel") else ""
@@ -358,7 +359,8 @@ def sections_nav(cur_code, root):
     return '<nav class="sections" aria-label="Разделы каталога">' + "".join(
         '<a href="%scatalog/%s/"%s>%s</a>' % (root, s, ' aria-current="page"' if code == cur_code else "", esc(menu)) for code, s, menu, _, _, _, _ in CATS) + (
         '<a href="%scatalog/tv-zona/"%s>ТВ-зона</a>' % (root, ' aria-current="page"' if cur_code == "tv" else "") +
-        '<a href="%scatalog/prihozhaya/"%s>Прихожая</a>' % (root, ' aria-current="page"' if cur_code == "hall" else "")) + "</nav>"   # 19.12.2026
+        '<a href="%scatalog/prihozhaya/"%s>Прихожая</a>' % (root, ' aria-current="page"' if cur_code == "hall" else "") +
+        '<a href="%scatalog/spalnya/"%s>Спальня</a>' % (root, ' aria-current="page"' if cur_code == "bed" else "")) + "</nav>"   # 19.12.2026, спальня — 22.12.2026
 
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Вы здесь">' + "".join('<span>%s</span>' % ('<a href="%s">%s</a>' % (h, esc(t)) if h else esc(t)) for t, h in items) + "</nav>"
@@ -633,7 +635,8 @@ def int_gallery(x, root):
     if not shots: return ""
     what = "%s %s (%s)" % (KIND[x["c"]], x["a"], x["d"].split(",")[0])
     tvl = ('<p class="note" style="margin-top:8px">Все декоры за телевизором и цены готовых схем — <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; '
-           'для прихожей и коридора — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>.</p>' % (root, root)) if x["c"] in ("panel", "color") else ""   # 19.12.2026
+           'для прихожей и коридора — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>; '
+           'за изголовьем кровати — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>.</p>' % (root, root, root)) if x["c"] in ("panel", "color") else ""   # 19.12.2026, спальня — 22.12.2026
     return ('<div class="gal int"><h2>В интерьере</h2><p class="note">3D-визуализация: так %s смотрится на стене целиком.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div>%s</div>' % (
         esc(x["a"]), "".join('<a href="%simg/int/%s/%s.jpg" target="_blank" rel="noopener">%s</a>' % (root, sc, s, int_img(sc, s, "%s %s — 3D-визуализация" % (what, w), root))
                              for sc, w in shots), tvl))
@@ -654,7 +657,7 @@ def section_int(code, root):
         cells.append('<a href="%sp/%s/">%s</a>' % (root, s, int_img(sc, s, alt, root, sizes="(max-width: 860px) 50vw, 540px")))   # в разделе сетка шире, чем на карточке
     if not cells: return ""
     return ('<div class="gal int"><h2>В интерьере</h2><p class="note">3D-визуализация: панели из этого раздела на стене целиком. '
-            'Нажмите на картинку — откроется карточка с ценой. Стена за телевизором — все декоры и цены схем: <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; прихожая и коридор — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (root, root, "".join(cells)))
+            'Нажмите на картинку — откроется карточка с ценой. Стена за телевизором — все декоры и цены схем: <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; прихожая и коридор — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>; спальня — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (root, root, root, "".join(cells)))
 
 def product_page(x):
     a, c = x["a"], x["c"]
@@ -997,7 +1000,7 @@ def wall_hub_blocks():
             'панели под дерево и под бетон идут с готовым декором на чёрной основе. Режутся ножовкой с мелким зубом или лобзиком.</p></section>'
             '<section><h2>Где ставят стеновые панели</h2><ul>'
             '<li><b>ТВ-зона и стена за диваном</b> — объёмный рельеф, кабель ТВ прячется в молдинге с кабель-каналом A35/2.</li>'
-            '<li><b>Спальня</b> — изголовье кровати во всю стену, панели под дерево или окрашенные в цвет стен.</li>'
+            '<li><b>Спальня</b> — полоса за изголовьем кровати или вся стена, панели под дерево или окрашенные в цвет стен. Фото, варианты и цены — <a href="%scatalog/spalnya/">панели в спальню</a>.</li>'
             '<li><b>Прихожая и коридор</b> — твёрдая поверхность не боится сумок, колёс и обуви; низ закрывают плинтусом в тот же цвет. Фото, варианты и цены — <a href="%scatalog/prihozhaya/">панели в прихожую</a>.</li>'
             '<li><b>Кухня</b> — обеденная зона и стена у стола; вплотную к плите не ставят.</li>'
             '<li><b>Санузел</b> — материал влагостойкий: подходит для ванной с вытяжкой вне зоны прямого попадания воды (не в душевой).</li></ul></section>'
@@ -1006,7 +1009,7 @@ def wall_hub_blocks():
             'Расчёт стены целиком — с плинтусом, потолочным плинтусом и уголками — на <a href="%s#calc">главной странице</a>.</p></section>'
             '<section><h2>Доставка и самовывоз</h2><p>%sСамовывоз со склада в Санкт-Петербурге — бесплатно. Доставка по Петербургу 1–2 дня, по Ленобласти 1–3 дня после оплаты, по тарифу перевозчика — ПЭК, грузовое такси или для небольших заказов курьер СДЭК, что выгоднее и удобнее вам; '
             'в другие города — транспортной компанией, доставку получатель оплачивает перевозчику по его тарифу. Панели 3 м едут в машине с кузовом от 3 м. Продаём поштучно и коробками; цены без НДС, компаниям и ИП — по счёту с закрывающими документами.</p></section>'
-            '</div>') % (ROOT, ROOT, "Сейчас панели под заказ: поставка 3–4 недели, дальше — срок доставки. " if under else "")
+            '</div>') % (ROOT, ROOT, ROOT, "Сейчас панели под заказ: поставка 3–4 недели, дальше — срок доставки. " if under else "")
 
 # ---------- ТВ-зона с рейками: /catalog/tv-zona/ (08.12.2026, идея Михаила: «рейки сами готовы… приклеил… красить не нужно») ----------
 # Вордстат 08.12 (СПб и ЛО, месяц; claude/artdec-tv-zona.md): «панели под телевизор» 176, «панели за телевизором» 98, «тв зона с рейками» 71,
@@ -1325,6 +1328,173 @@ def hall_page():
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(t, desc, url, og, ld, ROOT) + body
 
+# ---------- Панели в спальню: /catalog/spalnya/ (22.12.2026, по образцу «Прихожей») ----------
+# Вордстат 18.11–17.12 (СПб и ЛО, месяц): «панели в спальню» 243 (часть — мягкие, не наш товар), «стеновые панели в спальне» 88,
+# «панели в интерьере спальни» 26, «панели для стен в спальне» 24, «декоративные панели в спальне» 23, «купить панели в спальню» 16.
+# Картинки — готовые рендеры img/int: bed (вся стена), bed1 (полоса за кроватью), bedd (крупно); новых не считаем.
+BED_SLUG = "spalnya"
+BED_MENU = "Спальня"
+BED_HERO = "3-7"       # схемы и цены — на ходовом «дубе натуральном», как на ТВ-зоне и в прихожей
+BED_WHITE = "A910"     # белая — та же, что в прихожей и в таблице «Сколько стоит стена»
+BED_STRIP = 2.2        # полоса за изголовьем: кровать 160 см и по 30 см с каждой стороны (статья «Рейки на стену в интерьере» — 30–40 см)
+BED_WALL = 3.0
+# Пары «сцена + панель» не повторяют «В интерьере» разделов (a913, 2-7, 3-9 — bed), статью о рейках (A910 — bed) и плитки bedd ниже
+BED_TOP = (("bed", "5-10"), ("bed1", "3-15"), ("bed", "a905"), ("bed1", "2-9"), ("bed", "gs3"), ("bed1", "a912"))
+BED_SCHEMES = (("bed1", BED_WHITE, "Полоса за изголовьем", BED_STRIP,
+                "Полоса от пола до потолка чуть шире кровати — изголовье без отдельной спинки. Розетки и бра у тумбочек остаются на гладкой стене, переносить их не нужно."),
+               ("bed", BED_HERO, "Вся стена", BED_WALL,
+                "Стена за кроватью целиком в рейках — спальня выглядит собранной и тёплой. Розетки у тумбочек выводят на уровень панели."))
+BED_EXTRA = ("A116", "A06", "A503", "A11-80")
+
+def pan(n):
+    """«21 панель», «14 панелей», «3 панели»."""
+    w = "панель" if n % 10 == 1 and n % 100 != 11 else ("панели" if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else "панелей")
+    return "%d %s" % (n, w)
+
+def bed_faq():
+    d = by_art(BED_HERO); w = by_art(BED_WHITE); rd, rw = d["r"], w["r"]
+    white = [x for x in CAT if x["c"] == "panel"]
+    ns, ws = tv_count(BED_STRIP, d), tv_count(BED_STRIP, w)
+    nw, ww = tv_count(BED_WALL, d), tv_count(BED_WALL, w)
+    thin = min(x["t"] for x in white); thick = max(x["t"] for x in white)
+    under = not any(in_stock(x["a"]) for x in CAT if x["c"] in ("panel", "color"))
+    return [
+        ("Сколько стоят стеновые панели для спальни?",
+         "Панель под дерево или под бетон 120 мм × 3 м — %s ₽, белая под покраску — %s. С запасом 10 %%: полоса за изголовьем шириной 2,2 м (кровать 160 см и по 30 см с боков) — "
+         "%s под дерево (≈ %s ₽) или %d белых %s (≈ %s ₽); вся стена 3 м — %d под дерево (≈ %s ₽) или %d белых (≈ %s ₽). Клей и доставка — отдельно." % (
+             fmt(rd), rng([x["r"] for x in white if x.get("r")], "₽"), pan(ns), fmt(ns * rd), ws, esc(w["a"]), fmt(ws * rw), nw, fmt(nw * rd), ww, fmt(ww * rw))),
+        ("Где купить панели в спальню в Санкт-Петербурге?",
+         "В интернет-магазине «Наш декор» на этом сайте — панели под дерево и бетон по %s ₽ за штуку, белые под покраску — от %s ₽; полоса за изголовьем 2,2 м — около %s ₽. "
+         "Самовывоз со склада в Санкт-Петербурге бесплатно, доставка по СПб и Ленобласти, в другие города — транспортной компанией. "
+         "Положите панели в корзину или напишите в чат — посчитаем вашу спальню." % (fmt(rd), fmt(min(x["r"] for x in white if x.get("r"))), fmt(ns * rd))),
+        ("Какие панели лучше для спальни?",
+         "Под дерево — если хочется тёплую спокойную стену без покраски: светлые дубы и бежевое дерево — для небольшой спальни, орех и тёмные декоры — для акцентной стены в просторной. "
+         "Белые под покраску — если стена должна быть в цвет спальни или в тон текстиля. Мелкий частый рисунок (серия 5, A915, A910) читается как фактура, "
+         "крупный (серия 2, A920) — как выразительный рельеф. Дюрополимер — ударопрочный полистирол: не впитывает воду и моется влажной тряпкой."),
+        ("Полоса за кроватью или вся стена?",
+         "Полоса шириной с кровать плюс 30–40 см с каждой стороны — самый частый вариант: она работает как изголовье, а розетки и бра у тумбочек остаются на гладкой стене. "
+         "Вся стена — когда кровать стоит посередине широкой стены или хочется сделать спальню одним цельным объёмом."),
+        ("Можно ли сделать подсветку за изголовьем?",
+         "Да. Сверху — потолочный плинтус A503 с нишей под LED-ленту: свет ложится на потолок и мягко подчёркивает рельеф реек; снизу — напольный плинтус A11-80 с пазом под ленту, "
+         "ночной свет вдоль пола. Плинтусы белые, под покраску. Светодиодную ленту и блок питания мы не продаём — их берут в магазине электрики."),
+        ("Как быть с розетками и бра у кровати?",
+         "Если полоса — по ширине кровати, розетки и выключатели у тумбочек остаются на гладкой стене. Если панели на всю стену, в панели вырезают отверстие по подрозетнику "
+         "и выводят розетку на уровень панели удлинителем подрозетника; электрику делают до монтажа. Бра и полку крепят в стену сквозь панель: дюбели и саморезы берут длиннее "
+         "на толщину панели (белые — %d–%d мм, под дерево — 12 мм, у серии 2 — 17 мм)." % (thin, thick)),
+        ("Глушат ли рейки звук?",
+         "Это не акустические панели на войлоке: рельеф немного рассеивает отражённый звук, но звукоизоляцией не является и от шума соседей не защищает."),
+        ("Чем красить белые панели в спальне?",
+         "Любой краской для стен на водной основе — акриловой, латексной, водно-дисперсионной; в спальне обычно берут матовую. Панели идут уже с грунтом: под светлые цвета хватает двух тонких слоёв."),
+        ("На что клеить панели?",
+         "Только на голую, ровную, загрунтованную стену: если там обои, на этом участке их снимают. Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей."),
+        ("Сколько ждать заказ?",
+         ("Сейчас панели под заказ, срок 3–4 недели. " if under else "") + "Доставка по Санкт-Петербургу и Ленобласти, самовывоз со склада в СПб — бесплатно."),
+    ]
+
+def bed_page():
+    url = "%s/catalog/%s/" % (BASE, BED_SLUG)
+    dec = [x for x in CAT if x["c"] == "color"]; white = [x for x in CAT if x["c"] == "panel"]
+    d = by_art(BED_HERO); w = by_art(BED_WHITE); rd = d["r"]
+    wmin = min(x["r"] for x in white if x.get("r"))
+    crumb_items = [("Главная", ROOT), ("Стеновые панели", ROOT + "catalog/stenovye-paneli/"), (BED_MENU, "")]
+    h1 = "Стеновые панели в спальню: стена за изголовьем кровати — реечные под дерево и под покраску"
+    intro = ("Реечные панели для стены за кроватью: полоса за изголовьем или вся стена. Длина 3 м — от пола до потолка без стыков, рельеф читается мягкой светотенью от бра и подсветки. "
+             "%d декоров под дерево и бетон (панель 120 мм — %s ₽, красить не нужно) и %d белых профилей под покраску (от %s ₽). "
+             "Ниже — как это выглядит, варианты с ценой, все панели в спальне и ответы на вопросы." % (len(dec), fmt(rd), len(white), fmt(wmin)))
+    t = "Панели в спальню — стеновые реечные за изголовье кровати, фото и цены | Наш декор"
+    desc = ("Стеновые панели для спальни: %d декоров под дерево и бетон и %d белых под покраску. Полоса за изголовьем 2,2 м — от %s ₽, вся стена 3 м — от %s ₽. "
+            "Фото, расчёт, доставка по СПб и ЛО." % (len(dec), len(white), fmt(tv_count(BED_STRIP, d) * rd), fmt(tv_count(BED_WALL, d) * rd)))
+    where = {"bed": "на стене за кроватью в спальне", "bed1": "полосой за изголовьем кровати", "bedd": "в спальне, крупный план"}
+    def nm(x): return tv_decor(x) if x["c"] == "color" else x["d"].split(",")[0]
+    def alt(x, sc, extra=""): return "%s %s (%s) %s%s — 3D-визуализация" % (KIND[x["c"]], x["a"], nm(x), where[sc], extra)
+    # 1. как выглядит
+    top = []
+    for sc, s in BED_TOP:
+        x = next((y for y in CAT if slug(y["a"]) == s), None)
+        if x and int_shot(sc, s) and len(top) < 4:
+            top.append('<a href="%sp/%s/">%s</a>' % (ROOT, s, int_img(sc, s, alt(x, sc), ROOT, sizes="(max-width: 860px) 50vw, 540px")))
+    top_html = ('<div class="gal int"><h2>Как это выглядит</h2><p class="note">3D-визуализация: панели в спальне — вся стена и полоса за изголовьем. Нажмите на картинку — откроется панель с ценой. '
+                'Другие комнаты — в статье <a href="%sstati/rejki-na-stenu-v-interere/" style="color:var(--ink)">«Рейки на стену в интерьере»</a>.</p>'
+                '<div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (ROOT, "".join(top))) if top else ""
+    # 2. варианты с ценой: на картинке — своя панель, цена — и для неё, и для другого вида
+    cells = []
+    for sc, s0, name, wd, text in BED_SCHEMES:
+        x = by_art(s0); s = slug(x["a"])
+        if not int_shot(sc, s): continue
+        other = w if x["c"] == "color" else d
+        n1, n2 = tv_count(wd, x), tv_count(wd, other)
+        size = "%s м по ширине, от пола до потолка" % ("%g" % wd).replace(".", ",")
+        cells.append('<figure><a href="%sp/%s/">%s</a><figcaption><b>%s</b> · %s<br>%s<br><b>%s — ≈ %s · %s ₽</b><br>%s — ≈ %s · %s ₽ '
+                     '<span class="note">(с запасом 10 %%)</span></figcaption></figure>' % (
+                         ROOT, s, int_img(sc, s, alt(x, sc, " — " + name.lower()), ROOT, sizes="(max-width: 860px) 100vw, 540px"), esc(name), size, esc(text),
+                         plink(x), pan(n1), fmt(n1 * x["r"]), plink(other), pan(n2), fmt(n2 * other["r"])))
+    schemes = ('<section class="tvsec"><h2>Варианты для спальни и цена</h2><p class="note">Все декоры под дерево и бетон стоят одинаково — %s ₽ за панель 120 мм × 3 м; '
+               'белые под покраску — %s. Одна панель на всю высоту при потолке до 3 м. Полоса посчитана на кровать 160 см и по 30 см с каждой стороны; '
+               'другая ширина или окно на стене — точный расчёт кнопкой «На мою стену» у панели.</p><div class="tvs bedtvs">%s</div>'
+               '<p><a class="btn" href="%s?panel=%s#calc">Посчитать свою стену</a></p></section>' % (
+                   fmt(rd), rng([x["r"] for x in white if x.get("r")], "₽"), "".join(cells), ROOT, esc(quote(d["a"])))) if cells else ""
+    # 3. все декоры и белые — крупный план в спальне
+    def tiles(xs):
+        return "".join('<figure><a href="%sp/%s/">%s</a><figcaption><b>%s</b> %s<br><a href="%sp/%s/">Цена</a> · <a href="%s?panel=%s#calc">На мою стену</a></figcaption></figure>' % (
+            ROOT, slug(x["a"]), int_img("bedd", slug(x["a"]), alt(x, "bedd"), ROOT, sizes="(max-width: 860px) 50vw, 260px"), esc(x["a"]), esc(nm(x)),
+            ROOT, slug(x["a"]), ROOT, esc(quote(x["a"]))) for x in xs)
+    groups = []
+    for ser in ("3", "5", "2"):
+        g = [x for x in dec if series(x) == ser and int_shot("bedd", slug(x["a"]))]
+        if g: groups.append('<h3>Серия %s — %s, толщина %d мм</h3><div class="tvd">%s</div>' % (ser, TV_SER[ser], g[0]["t"], tiles(g)))
+    decors = ('<section class="tvsec"><h2>Панели под дерево и бетон — %d декоров</h2><p class="note">Крупный план в спальне, рядом с ночником. Готовый декор на чёрной основе — после монтажа стена готова. '
+              'Серии отличаются числом реек на панели 120 мм; декоры одной серии одинаковы по размеру и цене. Все декоры с фото — '
+              '<a href="%scatalog/paneli-pod-derevo/" style="color:var(--ink)">панели под дерево</a>.</p>%s</section>' % (len(dec), ROOT, "".join(groups))) if groups else ""
+    wg = [x for x in white if int_shot("bedd", slug(x["a"]))]
+    whites = ('<section class="tvsec"><h2>Белые панели под покраску — %d профилей</h2><p class="note">Белые, с грунтом: красят любой краской для стен в цвет спальни, в тон текстиля или в контраст. '
+              'Каждый профиль можно посмотреть в нужном цвете RAL/NCS на странице панели. Все профили — '
+              '<a href="%scatalog/reechnye-paneli/" style="color:var(--ink)">реечные панели под покраску</a>.</p><div class="tvd">%s</div></section>' % (len(white), ROOT, tiles(wg))) if wg else ""
+    # 4. как выбрать
+    tips = ('<section class="tvsec"><h2>Как выбрать панели для спальни</h2><ul>'
+            '<li><b>Без покраски</b> — панели под дерево и бетон: декор готовый, после монтажа стена готова. Светлое дерево делает небольшую спальню просторнее, орех и тёмные декоры — уютнее и глубже.</li>'
+            '<li><b>В цвет стены</b> — белые под покраску: рельеф остаётся, цвет любой — в тон стен, текстиля или изголовья; стыки шпаклюют и красят вместе со стеной.</li>'
+            '<li><b>Ширина полосы</b> — кровать плюс 30–40 см с каждой стороны или до края тумбочек; полосу размечают от оси кровати, симметрично.</li>'
+            '<li><b>Рисунок</b> — мелкий частый (серия 5, <a href="%sp/a915/">A915</a>, <a href="%sp/a910/">A910</a>) — спокойный фон; крупный (серия 2, <a href="%sp/a920/">A920</a>) — акцентная стена.</li>'
+            '<li><b>Свет</b> — бра у кровати и подсветка сверху или снизу дают рельефу мягкую тень; торцы полосы закрывают уголком в цвет панели или стены.</li></ul></section>' % (ROOT, ROOT, ROOT))
+    # 5. что ещё понадобится
+    extra = [by_art(a) for a in BED_EXTRA if by_art(a)]
+    extras = ('<section class="tvsec"><h2>Что ещё понадобится</h2><p>Уголок — на боковые торцы полосы за изголовьем и на внешние углы. '
+              'Для подсветки — потолочный плинтус A503 с нишей под LED-ленту и напольный A11-80 с пазом под ленту; оба белые, под покраску. '
+              'Подробнее — <a href="%scatalog/ugolki/">уголки</a> и <a href="%scatalog/plintus-s-podsvetkoy/">плинтус с подсветкой</a>.</p>'
+              '<div class="grid">%s</div></section>' % (ROOT, ROOT, "".join(card(x, ROOT) for x in extra))) if extra else ""
+    # 6. монтаж
+    mont = ('<section class="tvsec"><h2>Как сделать за выходные</h2><ol>'
+            '<li>Стена — голая, ровная, загрунтованная; обои на участке под панелями снимают. Розетки и провода к бра — до монтажа.</li>'
+            '<li>Отметьте ось кровати и от неё — края полосы симметрично; первую панель ставьте по уровню.</li>'
+            '<li>Отрежьте панели по высоте ножовкой с мелким зубом или лобзиком.</li>'
+            '<li>Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей; следующая панель заходит в замок предыдущей.</li>'
+            '<li>Торцы полосы — уголком, низ — плинтусом; бра и полку — в стену сквозь панель.</li></ol>'
+            '<p>Подробно, с разметкой и углами — <a href="%sstati/montazh-stenovyh-panelej/">монтаж реечных панелей своими руками</a>; как покрасить белые — '
+            '<a href="%sstati/kak-pokrasit-plintus-i-paneli/">как покрасить плинтус и панели</a>; подсветка — <a href="%sstati/kak-sdelat-podsvetku-plintusom/">как сделать подсветку плинтусом</a>; '
+            'стена за телевизором — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>, прихожая — <a href="%scatalog/prihozhaya/">панели в прихожую</a>.</p></section>' % (ROOT, ROOT, ROOT, ROOT, ROOT))
+    faq = bed_faq()
+    faq_html = '<section class="faq"><h2>Вопросы и ответы</h2>%s</section>' % "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a_)) for q, a_ in faq)
+    ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in faq]}, ensure_ascii=False)
+    items = dec + white
+    ld += '<script type="application/ld+json">%s</script>' % json.dumps({
+        "@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": url, "description": intro,
+        "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": "%s/p/%s/" % (BASE, slug(x["a"])), "name": x["n"]} for i, x in enumerate(items)]}}, ensure_ascii=False)
+    ld += '<script type="application/ld+json">%s</script>' % json.dumps(crumbs_ld(crumb_items, lambda h: BASE + "/" if h == ROOT else (BASE + "/catalog/stenovye-paneli/" if "stenovye" in h else url)), ensure_ascii=False)
+    css = ('<style>.tvsec{margin-top:26px}.tvsec h3{font-size:16px;margin:18px 0 8px}.tvs,.tvd{display:grid;gap:14px;grid-template-columns:1fr}'
+           '.tvd{grid-template-columns:repeat(2,1fr);gap:12px}.tvs figure,.tvd figure{margin:0}.tvs img,.tvd img{width:100%;height:auto;display:block;border-radius:10px}'
+           '.tvs figcaption,.tvd figcaption{font-size:14px;line-height:1.4;margin-top:6px}.tvd figcaption a,.tvs figcaption a{color:var(--ink)}.tvsec ol,.tvsec ul{padding-left:20px;line-height:1.5}'
+           '.tvsec li{margin:6px 0}.tvsec li a{color:var(--ink)}.tvsec p{max-width:75ch;line-height:1.5}'
+           '@media(min-width:860px){.tvs{grid-template-columns:repeat(3,1fr)}.bedtvs{grid-template-columns:repeat(2,1fr)}.tvd{grid-template-columns:repeat(4,1fr)}}</style>')
+    og = (BASE + "/img/int/bed1/%s.jpg" % slug(d["a"])) if int_shot("bed1", slug(d["a"])) else BASE + "/og.jpg"
+    body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
+            '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
+            sections_nav("bed", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + faq_html + '</div>' +
+            lead_form(None) + "</main>" + footer(ROOT) +
+            '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
+    return head(t, desc, url, og, ld, ROOT) + body
+
 # ---------- статьи ----------
 sys.path.insert(0, HERE)
 from articles import ARTICLES, SVG   # noqa: E402
@@ -1629,6 +1799,9 @@ urls.insert(0, ("%s/catalog/%s/" % (BASE, TV_SLUG), "weekly", "0.8"))
 d = os.path.join(cdir, HALL_SLUG); os.makedirs(d)   # Панели в прихожую (19.12.2026)
 open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(hall_page())
 urls.insert(1, ("%s/catalog/%s/" % (BASE, HALL_SLUG), "weekly", "0.8"))
+d = os.path.join(cdir, BED_SLUG); os.makedirs(d)   # Панели в спальню (22.12.2026)
+open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(bed_page())
+urls.insert(2, ("%s/catalog/%s/" % (BASE, BED_SLUG), "weekly", "0.8"))
 os.makedirs(ddir, exist_ok=True)
 open(os.path.join(ddir, "index.html"), "w", encoding="utf-8").write(delivery_page())
 urls.append(("%s/dostavka/" % BASE, "monthly", "0.6"))
@@ -1668,6 +1841,7 @@ def home_sync():
     nav = "".join(' <a href="catalog/%s/">%s</a>' % (k["slug"], esc(k["menu"])) for k in CUSTOM.values())
     nav += ' <a href="catalog/tv-zona/">ТВ-зона с рейками</a>'   # 08.12.2026
     nav += ' <a href="catalog/prihozhaya/">Панели в прихожую</a>'   # 19.12.2026
+    nav += ' <a href="catalog/spalnya/">Панели в спальню</a>'   # 22.12.2026
     if REVIEWS: nav += ' <a href="otzyvy/">Отзывы и наши работы</a>'
     h = re.sub(r"<!--ed:navx-->.*?<!--/ed:navx-->", lambda _: "<!--ed:navx-->%s<!--/ed:navx-->" % nav, h, flags=re.S)
     block = ""
