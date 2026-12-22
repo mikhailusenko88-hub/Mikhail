@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
  "subs": "306",
- "videos": "124",
+ "videos": "126",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -15,6 +15,30 @@
   }
  ],
  "last": [
+  {
+   "id": "Efb9Iq4Qv5U",
+   "title": "🥱 ХОЧЕТСЯ ЗЕВАТЬ?! Зевота прыгает от одного к другому | Кот Барсик | Новая серия 70",
+   "published": "2026-12-22T06:30:15Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M42S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "sQNFAm9eJdc",
+   "title": "🎈 ШАРИК УБЕГАЕТ?! Что прячется внутри шарика | Кот Барсик | Новая серия 69",
+   "published": "2026-12-22T00:00:36Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M42S",
+   "views": 3,
+   "likes": 0
+  },
   {
    "id": "26lfndHN7v4",
    "title": "🎆 С НОВЫМ ГОДОМ! Как встречают Новый год в разных странах | Кот Барсик | Новая серия 82",
@@ -48,7 +72,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M52S",
-   "views": 0,
+   "views": 3,
    "likes": 0
   },
   {
@@ -72,7 +96,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 9,
+   "views": 14,
    "likes": 0
   },
   {
@@ -108,7 +132,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M38S",
-   "views": 2731,
+   "views": 2725,
    "likes": 4
   },
   {
@@ -156,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT31S",
-   "views": 44,
+   "views": 53,
    "likes": 0
   },
   {
@@ -228,30 +252,6 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "Q8DELLUcN1E",
-   "title": "Ёлочка, гори! Тайна новогодних огоньков 🐱 Кот Барсик | 59 серия #shorts",
-   "published": "2026-12-17T13:30:31Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT32S",
-   "views": 61,
-   "likes": 2
-  },
-  {
-   "id": "ZR-J8SbLfck",
-   "title": "🫖 КТО СВИСТИТ НА КУХНЕ?! Барсик и друзья ловят свистуна | Кот Барсик | Новая серия 75",
-   "published": "2026-12-17T10:00:15Z",
-   "privacy": "private",
-   "publishAt": "2026-12-25T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT10M56S",
    "views": 0,
    "likes": 0
   }
