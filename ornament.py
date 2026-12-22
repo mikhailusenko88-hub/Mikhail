@@ -1755,6 +1755,63 @@ if SNOW or SANTA:                                # украшения без ф�
                 rb.scale = sc_
                 rb.data.materials.append(mr)
             ball((gx, YF - 0.02, gz + 0.042), 0.012, mr, 16)
+    if SANTA and FACE == "panda":                # панда в колпаке Санты (H81, «угадай, кто соберётся»): чёрные уши, «очки» вокруг глаз, нос, колпак;
+        # при reveal=1 всё лицо появляется только на «hey!» (ролик идёт задом наперёд: в прямом времени видно до кадра первого удара, потом исчезает)
+        m_blk = pmat("pblack", **{"Base Color": (0.02, 0.02, 0.025, 1), "Roughness": 0.18, "Coat Weight": 1.0, "Coat Roughness": 0.03})
+        m_hl = pmat("hl", **{"Base Color": (1, 1, 1, 1), "Roughness": 0.2, "Emission Color": (1, 1, 1, 1), "Emission Strength": 1.5})
+        m_eye = pmat("peye", **{"Base Color": (0.85, 0.85, 0.88, 1), "Roughness": 0.25, "Coat Weight": 0.8, "Coat Roughness": 0.05})
+        m_sc = pmat("hatred", **{"Base Color": (0.48, 0.004, 0.016, 1), "Roughness": 0.6, "Specular IOR Level": 0.3, "Sheen Weight": 0.12, "Sheen Roughness": 0.5})
+        m_fur = pmat("fur", **{"Base Color": (0.93, 0.93, 0.95, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})
+        ZT = ROWZ[-1]
+        root = bpy.data.objects.new("face_root", None)
+        sc.collection.objects.link(root)
+        root.location = (0, YF, ROWZ[3])
+        made = []
+        ze = ROWZ[3] + float(A.get("eyez", "0.035"))
+        EX = float(A.get("eyex", "0.105"))
+        for sx in (-1, 1):                       # «очки» панды: чёрные овалы, наклонённые к носу, в них глаз с бликом
+            pt = ball((sx * EX, YF - 0.006, ze), 1.0, m_blk, 32)
+            pt.scale = (0.052, 0.016, 0.068)
+            pt.rotation_euler = (0, math.radians(sx * -28), 0)
+            e_ = ball((sx * (EX - 0.006), YF - 0.024, ze + 0.008), 0.017, m_eye, 24)
+            e2 = ball((sx * (EX - 0.006), YF - 0.036, ze + 0.008), 0.011, m_coal, 20)
+            h_ = ball((sx * (EX - 0.006) - 0.005, YF - 0.046, ze + 0.014), 0.004, m_hl, 12)
+            made += [pt, e_, e2, h_]
+        zn = ROWZ[2] + float(A.get("nosez", "0.02"))
+        nose = ball((0, YF - 0.02, zn), 1.0, m_blk, 32)
+        nose.scale = (0.036, 0.02, 0.024)
+        made += [nose, ball((-0.01, YF - 0.04, zn + 0.008), 0.005, m_hl, 12)]
+        for sx in (-1, 1):                       # круглые чёрные уши за макушкой
+            made.append(ball((sx * float(A.get("earx", "0.19")), 0.015, ZT + float(A.get("earz", "0.03"))), float(A.get("earr", "0.07")), m_blk, 32))
+        HS = float(A.get("hats", "0.8"))          # колпак Санты
+        ztop = ZT + ORN_R - 0.006
+        hp = []
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.112 * HS, minor_radius=0.028 * HS, major_segments=64, minor_segments=20, location=(0, 0, ztop + 0.01 * HS))
+        hp.append((bpy.context.active_object, m_fur))
+        bpy.ops.mesh.primitive_cone_add(vertices=48, radius1=0.105 * HS, radius2=0.052 * HS, depth=0.10 * HS, location=(0.008 * HS, 0, ztop + 0.06 * HS))
+        c1 = bpy.context.active_object
+        c1.rotation_euler = (0, math.radians(10), 0)
+        hp.append((c1, m_sc))
+        p0 = Vector((0.018 * HS, 0, ztop + 0.105 * HS))
+        p1 = p0 + Vector((0.11, 0, 0.055)) * HS
+        hp.append((stick(p0, p1, 0.052 * HS, m_sc), None))
+        hp.append((ball(tuple(p1 + Vector((0.012, 0, -0.006)) * HS), 0.03 * HS, m_fur, 24), None))
+        for o_, m_ in hp:
+            if m_ is not None:
+                bpy.ops.object.select_all(action="DESELECT")
+                o_.select_set(True)
+                bpy.context.view_layer.objects.active = o_
+                bpy.ops.object.shade_smooth()
+                o_.data.materials.append(m_)
+            made.append(o_)
+        for o_ in made:
+            o_.parent = root
+            o_.matrix_parent_inverse = root.matrix_world.inverted()
+        if A.get("reveal") == "1":               # лицо «выпрыгивает» на последней ноте (в прямом времени — исчезает после первого удара)
+            f0 = int(round(SEQ_FIMP[0])) if SEQ_FIMP else 20
+            for f_, k_ in ((1, 1.0), (f0 - 3, 1.0), (f0 - 1, 1.18), (f0 + 1, 0.0005)):
+                root.scale = (k_, k_, k_)
+                root.keyframe_insert("scale", frame=f_)
     if SANTA and FACE == "puppy":                # щенок с рожками оленя на ободке (H79): висячие уши, глазки-угольки, нос, язычок, бубенчик на красной ленточке
         m_ear = pmat("pupear", **{"Base Color": (0.30, 0.14, 0.05, 1), "Metallic": 0.35, "Roughness": 0.2, "Coat Weight": 1.0, "Coat Roughness": 0.03})
         m_pink = pmat("tongue", **{"Base Color": (0.95, 0.38, 0.48, 1), "Roughness": 0.3, "Coat Weight": 0.8, "Coat Roughness": 0.05})
