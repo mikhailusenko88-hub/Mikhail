@@ -23,22 +23,20 @@ window.TR_CFG={
  Arabic:{brand:"القط بارسيك",kw:"كرتون اطفال تعليمي",ep:"الحلقة",line:"كرتون اطفال تعليمي بالعربي: القط بارسيك وأصدقاؤه — كرتون قطط للاطفال الصغار من 3 إلى 7 سنوات.",tags:["#كرتون_اطفال", "#كرتون_تعليمي", "#كرتون_قطط", "#barsik"]}
 };
 window.TR_L=s=>[...s].length;
-window.trTitle=function(lang,t){
-  const c=window.TR_CFG[lang]; t=t.trim();
-  if(t.includes(c.kw.split(' | ')[0])) return null;               // уже сделано
+window.trTitle=function(lang,t){   // 22.12.2026 (Михаил: «исправляй как нужно»): без цепочек детских запросов (keyword stuffing по правилам YouTube) — «загадка | бренд | эпизод N»; так же чистит бот (publish.py chistka)
+  const c=window.TR_CFG[lang]; t=t.trim(); const br=c.brand||(lang==='Hindi'?'बिल्ली बार्सिक':'');
   const isSb=/5 (episodes|episodios|episódios|épisodes|Folgen|حلقات)|लगातार|متتالية|подряд/i.test(t);
   if(isSb){
     let base=t.split(' | ')[0].trim();
-    let n=base+' | '+c.kw; if(window.TR_L(n)<=100) return n;
-    base=base.slice(0,base.indexOf('!')+1)||base; n=base+' | '+c.kw; return window.TR_L(n)<=100?n:base;
+    let n=br?base+' | '+br:base; if(window.TR_L(n)<=100) return n;
+    base=base.slice(0,base.indexOf('!')+1)||base; n=br?base+' | '+br:base; return window.TR_L(n)<=100?n:base;
   }
-  const num=(t.match(/(\d+)\s*$/)||[])[1];
+  const num=(t.match(/(\d+)話?\s*$/)||[])[1];
   let i=t.indexOf('?!'); if(i<0){ i=t.indexOf('？！'); } let hook=i>=0?t.slice(0,i+2):t.split(' | ')[0];
   hook=hook.trim();
-  const parts=[hook]; if(c.brand) parts.push(c.brand); parts.push(c.kw);
+  const parts=[hook]; if(br) parts.push(br);
   let n=parts.join(' | ')+(num?' | '+(c.epFmt?c.epFmt.replace('N',num):c.ep+' '+num):'');
   if(window.TR_L(n)>100) n=parts.join(' | ');
-  if(window.TR_L(n)>100) n=[hook,c.kw].join(' | ');
   return n;
 }
 window.trDesc=function(lang,d){
