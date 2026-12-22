@@ -36,6 +36,7 @@ ACCENT = (120, 82, 50)
 INK = (34, 28, 25)
 EMO = {p.stem: Image.open(p).convert("RGBA") for p in (HERE / "brand" / "emoji").glob("*.png")}
 TOK = re.compile(r"(:[a-z]+:)")
+NBSP_NUM = re.compile(r"(?<=\d) (?=\d{3}(?!\d))|(?<=\d) (?=(?:тг|сом|сум|руб|₽|\$)(?!\w))")
 
 
 # ---------- общее ----------
@@ -66,7 +67,9 @@ def runs(text):
         if TOK.fullmatch(part) and part[1:-1] in EMO:
             out.append(part)
         else:
-            out += [w for w in re.split(r"(\s+)", part) if w]
+            # 22.12.2026: «25 000 тг» не рвём по строкам — пробел внутри числа и перед валютой неразрывный
+            part = NBSP_NUM.sub("\u00a0", part)
+            out += [w for w in re.split(r"([ \t\n]+)", part) if w]
     return out
 
 
