@@ -2,25 +2,25 @@
  "Efb9Iq4Qv5U": {
   "title": "🥱 ХОЧЕТСЯ ЗЕВАТЬ?! Зевота прыгает от одного к другому | Кот Барсик | Новая серия 70",
   "loc": {
-   "ar": [
-    "🥱 هل تريد التثاؤب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 70",
-    "🥱 هل تريد التثاؤب؟! | القط بارسيك | الحلقة 70"
-   ],
    "ja": [
     "🥱 あくび、しちゃう？！ | ねこのバルシク | 子供向けアニメ | 第70話",
     "🥱 あくび、しちゃう？！ | ねこのバルシク | 第70話"
-   ],
-   "en": [
-    "🥱 FEEL LIKE YAWNING?! | Barsik the Cat | Cartoon for Kids | Episode 70",
-    "🥱 FEEL LIKE YAWNING?! | Barsik the Cat | Episode 70"
    ],
    "es": [
     "🥱 ¿GANAS DE BOSTEZAR?! | Barsik el Gato | Dibujos animados para niños | Episodio 70",
     "🥱 ¿GANAS DE BOSTEZAR?! | Barsik el Gato | Episodio 70"
    ],
-   "hi": [
-    "🥱 जम्हाई आ रही है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 70",
-    "🥱 जम्हाई आ रही है?! | बिल्ली बार्सिक | एपिसोड 70"
+   "en": [
+    "🥱 FEEL LIKE YAWNING?! | Barsik the Cat | Cartoon for Kids | Episode 70",
+    "🥱 FEEL LIKE YAWNING?! | Barsik the Cat | Episode 70"
+   ],
+   "pt": [
+    "🥱 VONTADE DE BOCEJAR?! | Barsik o Gato | Desenho animado infantil | Episódio 70",
+    "🥱 VONTADE DE BOCEJAR?! | Barsik o Gato | Episódio 70"
+   ],
+   "tr": [
+    "🥱 ESNEYESİN Mİ GELDİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 70",
+    "🥱 ESNEYESİN Mİ GELDİ?! | Kedi Barsik | Bölüm 70"
    ],
    "de": [
     "🥱 MUSST DU AUCH GÄHNEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 70",
@@ -30,38 +30,54 @@
     "🥱 ENVIE DE BÂILLER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 70",
     "🥱 ENVIE DE BÂILLER ?! | Barsik le Chat | Épisode 70"
    ],
+   "ar": [
+    "🥱 هل تريد التثاؤب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 70",
+    "🥱 هل تريد التثاؤب؟! | القط بارسيك | الحلقة 70"
+   ],
    "id": [
     "🥱 INGIN MENGUAP?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 70",
     "🥱 INGIN MENGUAP?! | Kucing Barsik | Episode 70"
    ],
-   "pt": [
-    "🥱 VONTADE DE BOCEJAR?! | Barsik o Gato | Desenho animado infantil | Episódio 70",
-    "🥱 VONTADE DE BOCEJAR?! | Barsik o Gato | Episódio 70"
-   ],
-   "tr": [
-    "🥱 ESNEYESİN Mİ GELDİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 70",
-    "🥱 ESNEYESİN Mİ GELDİ?! | Kedi Barsik | Bölüm 70"
+   "hi": [
+    "🥱 जम्हाई आ रही है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 70",
+    "🥱 जम्हाई आ रही है?! | बिल्ली बार्सिक | एपिसोड 70"
    ]
   }
  },
  "sQNFAm9eJdc": {
   "title": "🎈 ШАРИК УБЕГАЕТ?! Что прячется внутри шарика | Кот Барсик | Новая серия 69",
   "loc": {
-   "ar": [
-    "🎈 البالون يهرب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 69",
-    "🎈 البالون يهرب؟! | القط بارسيك | الحلقة 69"
+   "ja": [
+    "🎈 ふうせんが、にげる？！ | ねこのバルシク | 子供向けアニメ | 第69話",
+    "🎈 ふうせんが、にげる？！ | ねこのバルシク | 第69話"
+   ],
+   "id": [
+    "🎈 BALONNYA KABUR?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 69",
+    "🎈 BALONNYA KABUR?! | Kucing Barsik | Episode 69"
+   ],
+   "hi": [
+    "🎈 गुब्बारा भाग गया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 69",
+    "🎈 गुब्बारा भाग गया?! | बिल्ली बार्सिक | एपिसोड 69"
+   ],
+   "en": [
+    "🎈 RUNAWAY BALLOON?! | Barsik the Cat | Cartoon for Kids | Episode 69",
+    "🎈 RUNAWAY BALLOON?! | Barsik the Cat | Episode 69"
    ],
    "tr": [
     "🎈 BALON KAÇIYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 69",
     "🎈 BALON KAÇIYOR?! | Kedi Barsik | Bölüm 69"
    ],
-   "ja": [
-    "🎈 ふうせんが、にげる？！ | ねこのバルシク | 子供向けアニメ | 第69話",
-    "🎈 ふうせんが、にげる？！ | ねこのバルシク | 第69話"
-   ],
    "pt": [
     "🎈 O BALÃO FUGIU?! | Barsik o Gato | Desenho animado infantil | Episódio 69",
     "🎈 O BALÃO FUGIU?! | Barsik o Gato | Episódio 69"
+   ],
+   "fr": [
+    "🎈 LE BALLON S'ENFUIT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 69",
+    "🎈 LE BALLON S'ENFUIT ?! | Barsik le Chat | Épisode 69"
+   ],
+   "ar": [
+    "🎈 البالون يهرب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 69",
+    "🎈 البالون يهرب؟! | القط بارسيك | الحلقة 69"
    ],
    "de": [
     "🎈 DER BALLON HAUT AB?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 69",
@@ -70,35 +86,31 @@
    "es": [
     "🎈 ¿EL GLOBO SE ESCAPA?! | Barsik el Gato | Dibujos animados para niños | Episodio 69",
     "🎈 ¿EL GLOBO SE ESCAPA?! | Barsik el Gato | Episodio 69"
-   ],
-   "id": [
-    "🎈 BALONNYA KABUR?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 69",
-    "🎈 BALONNYA KABUR?! | Kucing Barsik | Episode 69"
-   ],
-   "en": [
-    "🎈 RUNAWAY BALLOON?! | Barsik the Cat | Cartoon for Kids | Episode 69",
-    "🎈 RUNAWAY BALLOON?! | Barsik the Cat | Episode 69"
-   ],
-   "hi": [
-    "🎈 गुब्बारा भाग गया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 69",
-    "🎈 गुब्बारा भाग गया?! | बिल्ली बार्सिक | एपिसोड 69"
-   ],
-   "fr": [
-    "🎈 LE BALLON S'ENFUIT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 69",
-    "🎈 LE BALLON S'ENFUIT ?! | Barsik le Chat | Épisode 69"
    ]
   }
  },
  "26lfndHN7v4": {
   "title": "🎆 С НОВЫМ ГОДОМ! Как встречают Новый год в разных странах | Кот Барсик | Новая серия 82",
   "loc": {
+   "ja": [
+    "🎆 あけまして おめでとう！ | ねこのバルシク | 子供向けアニメ | 第82話",
+    "🎆 あけまして おめでとう！ | ねこのバルシク | 第82話"
+   ],
+   "fr": [
+    "🎆 BONNE ANNÉE ! | Barsik le Chat | Dessin animé pour enfant | Épisode 82",
+    "🎆 BONNE ANNÉE ! | Barsik le Chat | Épisode 82"
+   ],
    "tr": [
     "🎆 MUTLU YILLAR! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 82",
     "🎆 MUTLU YILLAR! | Kedi Barsik | Bölüm 82"
    ],
-   "en": [
-    "🎆 HAPPY NEW YEAR! | Barsik the Cat | New Year Cartoon for Kids | Episode 82",
-    "🎆 HAPPY NEW YEAR! | Barsik the Cat | Episode 82"
+   "ar": [
+    "🎆 عام جديد سعيد! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 82",
+    "🎆 عام جديد سعيد! | القط بارسيك | الحلقة 82"
+   ],
+   "pt": [
+    "🎆 FELIZ ANO NOVO! | Barsik o Gato | Desenho animado infantil | Episódio 82",
+    "🎆 FELIZ ANO NOVO! | Barsik o Gato | Episódio 82"
    ],
    "es": [
     "🎆 ¡FELIZ AÑO NUEVO! | Barsik el Gato | Dibujos animados para niños | Episodio 82",
@@ -108,152 +120,120 @@
     "🎆 नया साल मुबारक! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 82",
     "🎆 नया साल मुबारक! | बिल्ली बार्सिक | एपिसोड 82"
    ],
-   "pt": [
-    "🎆 FELIZ ANO NOVO! | Barsik o Gato | Desenho animado infantil | Episódio 82",
-    "🎆 FELIZ ANO NOVO! | Barsik o Gato | Episódio 82"
-   ],
    "id": [
     "🎆 SELAMAT TAHUN BARU! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 82",
     "🎆 SELAMAT TAHUN BARU! | Kucing Barsik | Episode 82"
    ],
-   "fr": [
-    "🎆 BONNE ANNÉE ! | Barsik le Chat | Dessin animé pour enfant | Épisode 82",
-    "🎆 BONNE ANNÉE ! | Barsik le Chat | Épisode 82"
-   ],
-   "ar": [
-    "🎆 عام جديد سعيد! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 82",
-    "🎆 عام جديد سعيد! | القط بارسيك | الحلقة 82"
-   ],
-   "ja": [
-    "🎆 あけまして おめでとう！ | ねこのバルシク | 子供向けアニメ | 第82話",
-    "🎆 あけまして おめでとう！ | ねこのバルシク | 第82話"
+   "en": [
+    "🎆 HAPPY NEW YEAR! | Barsik the Cat | New Year Cartoon for Kids | Episode 82",
+    "🎆 HAPPY NEW YEAR! | Barsik the Cat | Episode 82"
    ]
   }
  },
  "e8On3RQvU0c": {
   "title": "⚡ ШЁРСТКА ДЫБОМ?! Секрет искорки и шарика | Кот Барсик | Новая серия 80",
   "loc": {
-   "es": [
-    "⚡ ¿EL PELO DE PUNTA?! | Barsik el Gato | Dibujos animados para niños | Episodio 80",
-    "⚡ ¿EL PELO DE PUNTA?! | Barsik el Gato | Episodio 80"
-   ],
-   "tr": [
-    "⚡ TÜYLER DİKEN DİKEN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 80",
-    "⚡ TÜYLER DİKEN DİKEN?! | Kedi Barsik | Bölüm 80"
-   ],
-   "ar": [
-    "⚡ الفرو منتصب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 80",
-    "⚡ الفرو منتصب؟! | القط بارسيك | الحلقة 80"
-   ],
-   "hi": [
-    "⚡ रोएँ खड़े?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 80",
-    "⚡ रोएँ खड़े?! | बिल्ली बार्सिक | एपिसोड 80"
-   ],
-   "id": [
-    "⚡ BULU BERDIRI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 80",
-    "⚡ BULU BERDIRI?! | Kucing Barsik | Episode 80"
-   ],
-   "ja": [
-    "⚡ けが、さかだつ？！ | ねこのバルシク | 子供向けアニメ | 第80話",
-    "⚡ けが、さかだつ？！ | ねこのバルシク | 第80話"
+   "fr": [
+    "⚡ LE POIL SE HÉRISSE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 80",
+    "⚡ LE POIL SE HÉRISSE ?! | Barsik le Chat | Épisode 80"
    ],
    "en": [
     "⚡ FUR STANDS UP?! | Barsik the Cat | Cartoon for Kids | Episode 80",
     "⚡ FUR STANDS UP?! | Barsik the Cat | Episode 80"
    ],
-   "de": [
-    "⚡ FELL STEHT HOCH?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 80",
-    "⚡ FELL STEHT HOCH?! | Barsik der Kater | Folge 80"
+   "tr": [
+    "⚡ TÜYLER DİKEN DİKEN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 80",
+    "⚡ TÜYLER DİKEN DİKEN?! | Kedi Barsik | Bölüm 80"
    ],
-   "fr": [
-    "⚡ LE POIL SE HÉRISSE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 80",
-    "⚡ LE POIL SE HÉRISSE ?! | Barsik le Chat | Épisode 80"
+   "es": [
+    "⚡ ¿EL PELO DE PUNTA?! | Barsik el Gato | Dibujos animados para niños | Episodio 80",
+    "⚡ ¿EL PELO DE PUNTA?! | Barsik el Gato | Episodio 80"
+   ],
+   "id": [
+    "⚡ BULU BERDIRI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 80",
+    "⚡ BULU BERDIRI?! | Kucing Barsik | Episode 80"
+   ],
+   "ar": [
+    "⚡ الفرو منتصب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 80",
+    "⚡ الفرو منتصب؟! | القط بارسيك | الحلقة 80"
    ],
    "pt": [
     "⚡ PELO ARREPIADO?! | Barsik o Gato | Desenho animado infantil | Episódio 80",
     "⚡ PELO ARREPIADO?! | Barsik o Gato | Episódio 80"
+   ],
+   "de": [
+    "⚡ FELL STEHT HOCH?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 80",
+    "⚡ FELL STEHT HOCH?! | Barsik der Kater | Folge 80"
+   ],
+   "ja": [
+    "⚡ けが、さかだつ？！ | ねこのバルシク | 子供向けアニメ | 第80話",
+    "⚡ けが、さかだつ？！ | ねこのバルシク | 第80話"
+   ],
+   "hi": [
+    "⚡ रोएँ खड़े?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 80",
+    "⚡ रोएँ खड़े?! | बिल्ली बार्सिक | एपिसोड 80"
    ]
   }
  },
  "Xm-tG5YkPy8": {
   "title": "🐶 НОС МОКРЫЙ?! Секрет собачьего носа | Кот Барсик | Новая серия 68",
   "loc": {
-   "de": [
-    "🐶 NASSE NASE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 68",
-    "🐶 NASSE NASE?! | Barsik der Kater | Folge 68"
-   ],
-   "pt": [
-    "🐶 NARIZ MOLHADO?! | Barsik o Gato | Desenho animado infantil | Episódio 68",
-    "🐶 NARIZ MOLHADO?! | Barsik o Gato | Episódio 68"
-   ],
-   "en": [
-    "🐶 WET NOSE?! | Barsik the Cat | Cartoon for Kids | Episode 68",
-    "🐶 WET NOSE?! | Barsik the Cat | Episode 68"
+   "ja": [
+    "🐶 はなが、ぬれてる？！ | ねこのバルシク | 子供向けアニメ | 第68話",
+    "🐶 はなが、ぬれてる？！ | ねこのバルシク | 第68話"
    ],
    "tr": [
     "🐶 ISLAK BURUN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 68",
     "🐶 ISLAK BURUN?! | Kedi Barsik | Bölüm 68"
    ],
-   "fr": [
-    "🐶 NEZ MOUILLÉ ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 68",
-    "🐶 NEZ MOUILLÉ ?! | Barsik le Chat | Épisode 68"
-   ],
    "hi": [
     "🐶 गीली नाक?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 68",
     "🐶 गीली नाक?! | बिल्ली बार्सिक | एपिसोड 68"
    ],
-   "ja": [
-    "🐶 はなが、ぬれてる？！ | ねこのバルシク | 子供向けアニメ | 第68話",
-    "🐶 はなが、ぬれてる？！ | ねこのバルシク | 第68話"
+   "fr": [
+    "🐶 NEZ MOUILLÉ ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 68",
+    "🐶 NEZ MOUILLÉ ?! | Barsik le Chat | Épisode 68"
    ],
-   "ar": [
-    "🐶 أنف مبلل؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 68",
-    "🐶 أنف مبلل؟! | القط بارسيك | الحلقة 68"
+   "de": [
+    "🐶 NASSE NASE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 68",
+    "🐶 NASSE NASE?! | Barsik der Kater | Folge 68"
+   ],
+   "en": [
+    "🐶 WET NOSE?! | Barsik the Cat | Cartoon for Kids | Episode 68",
+    "🐶 WET NOSE?! | Barsik the Cat | Episode 68"
+   ],
+   "id": [
+    "🐶 HIDUNG BASAH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 68",
+    "🐶 HIDUNG BASAH?! | Kucing Barsik | Episode 68"
    ],
    "es": [
     "🐶 ¿NARIZ MOJADA?! | Barsik el Gato | Dibujos animados para niños | Episodio 68",
     "🐶 ¿NARIZ MOJADA?! | Barsik el Gato | Episodio 68"
    ],
-   "id": [
-    "🐶 HIDUNG BASAH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 68",
-    "🐶 HIDUNG BASAH?! | Kucing Barsik | Episode 68"
+   "pt": [
+    "🐶 NARIZ MOLHADO?! | Barsik o Gato | Desenho animado infantil | Episódio 68",
+    "🐶 NARIZ MOLHADO?! | Barsik o Gato | Episódio 68"
+   ],
+   "ar": [
+    "🐶 أنف مبلل؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 68",
+    "🐶 أنف مبلل؟! | القط بارسيك | الحلقة 68"
    ]
   }
  },
  "7HQsHGlWK7w": {
   "title": "🌙 ЛУНА ИДЁТ ЗА МНОЙ?! Рон играет с луной в догонялки | Кот Барсик | Новая серия 67",
   "loc": {
-   "de": [
-    "🌙 DER MOND FOLGT UNS?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 67",
-    "🌙 DER MOND FOLGT UNS?! | Barsik der Kater | Folge 67"
-   ],
-   "fr": [
-    "🌙 LA LUNE NOUS SUIT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 67",
-    "🌙 LA LUNE NOUS SUIT ?! | Barsik le Chat | Épisode 67"
+   "ja": [
+    "🌙 おつきさまが、ついてくる？！ | ねこのバルシク | 子供向けアニメ | 第67話",
+    "🌙 おつきさまが、ついてくる？！ | ねこのバルシク | 第67話"
    ],
    "es": [
     "🌙 ¿LA LUNA NOS SIGUE?! | Barsik el Gato | Dibujos animados para niños | Episodio 67",
     "🌙 ¿LA LUNA NOS SIGUE?! | Barsik el Gato | Episodio 67"
    ],
-   "id": [
-    "🌙 BULAN MENGIKUTI KITA?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 67",
-    "🌙 BULAN MENGIKUTI KITA?! | Kucing Barsik | Episode 67"
-   ],
-   "en": [
-    "🌙 THE MOON IS FOLLOWING US?! | Barsik the Cat | Cartoon for Kids | Episode 67",
-    "🌙 THE MOON IS FOLLOWING US?! | Barsik the Cat | Episode 67"
-   ],
-   "ja": [
-    "🌙 おつきさまが、ついてくる？！ | ねこのバルシク | 子供向けアニメ | 第67話",
-    "🌙 おつきさまが、ついてくる？！ | ねこのバルシク | 第67話"
-   ],
    "hi": [
     "🌙 चाँद पीछे-पीछे आ रहा है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 67",
     "🌙 चाँद पीछे-पीछे आ रहा है?! | बिल्ली बार्सिक | एपिसोड 67"
-   ],
-   "tr": [
-    "🌙 AY PEŞİMİZDEN GELİYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 67",
-    "🌙 AY PEŞİMİZDEN GELİYOR?! | Kedi Barsik | Bölüm 67"
    ],
    "pt": [
     "🌙 A LUA SEGUE A GENTE?! | Barsik o Gato | Desenho animado infantil | Episódio 67",
@@ -262,15 +242,47 @@
    "ar": [
     "🌙 القمر يتبعنا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 67",
     "🌙 القمر يتبعنا؟! | القط بارسيك | الحلقة 67"
+   ],
+   "id": [
+    "🌙 BULAN MENGIKUTI KITA?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 67",
+    "🌙 BULAN MENGIKUTI KITA?! | Kucing Barsik | Episode 67"
+   ],
+   "tr": [
+    "🌙 AY PEŞİMİZDEN GELİYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 67",
+    "🌙 AY PEŞİMİZDEN GELİYOR?! | Kedi Barsik | Bölüm 67"
+   ],
+   "fr": [
+    "🌙 LA LUNE NOUS SUIT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 67",
+    "🌙 LA LUNE NOUS SUIT ?! | Barsik le Chat | Épisode 67"
+   ],
+   "en": [
+    "🌙 THE MOON IS FOLLOWING US?! | Barsik the Cat | Cartoon for Kids | Episode 67",
+    "🌙 THE MOON IS FOLLOWING US?! | Barsik the Cat | Episode 67"
+   ],
+   "de": [
+    "🌙 DER MOND FOLGT UNS?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 67",
+    "🌙 DER MOND FOLGT UNS?! | Barsik der Kater | Folge 67"
    ]
   }
  },
  "-DxILtSxLSI": {
   "title": "🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 81",
   "loc": {
-   "fr": [
-    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 81",
-    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Épisode 81"
+   "ar": [
+    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 81",
+    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | الحلقة 81"
+   ],
+   "es": [
+    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 81",
+    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Episodio 81"
+   ],
+   "ja": [
+    "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 子供向けアニメ | 第81話",
+    "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 第81話"
+   ],
+   "hi": [
+    "🎄 नया साल पहले कहाँ आता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 81",
+    "🎄 नया साल पहले कहाँ आता है?! | बिल्ली बार्सिक | एपिसोड 81"
    ],
    "id": [
     "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 81",
@@ -280,10 +292,6 @@
     "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | New Year Cartoon for Kids | Episode 81",
     "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | Episode 81"
    ],
-   "ja": [
-    "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 子供向けアニメ | 第81話",
-    "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 第81話"
-   ],
    "tr": [
     "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 81",
     "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Bölüm 81"
@@ -292,113 +300,109 @@
     "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Desenho animado infantil | Episódio 81",
     "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Episódio 81"
    ],
-   "es": [
-    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 81",
-    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Episodio 81"
-   ],
-   "hi": [
-    "🎄 नया साल पहले कहाँ आता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 81",
-    "🎄 नया साल पहले कहाँ आता है?! | बिल्ली बार्सिक | एपिसोड 81"
-   ],
-   "ar": [
-    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 81",
-    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | الحلقة 81"
+   "fr": [
+    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 81",
+    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Épisode 81"
    ]
   }
  },
  "2Dn0zuJgnbc": {
   "title": "🍞 ЖИВОТ БУРЧИТ?! Кто урчит в животе | Кот Барсик | Новая серия 66",
   "loc": {
-   "de": [
-    "🍞 DER BAUCH KNURRT?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 66",
-    "🍞 DER BAUCH KNURRT?! | Barsik der Kater | Folge 66"
-   ],
-   "tr": [
-    "🍞 KARNIM GURULDIYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 66",
-    "🍞 KARNIM GURULDIYOR?! | Kedi Barsik | Bölüm 66"
-   ],
-   "ja": [
-    "🍞 おなかが、グーって、なった？！ | ねこのバルシク | 子供向けアニメ | 第66話",
-    "🍞 おなかが、グーって、なった？！ | ねこのバルシク | 第66話"
-   ],
    "hi": [
     "🍞 पेट गुड़गुड़ कर रहा है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 66",
     "🍞 पेट गुड़गुड़ कर रहा है?! | बिल्ली बार्सिक | एपिसोड 66"
-   ],
-   "ar": [
-    "🍞 البطن يقرقر؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 66",
-    "🍞 البطن يقرقر؟! | القط بارسيك | الحلقة 66"
-   ],
-   "en": [
-    "🍞 WHAT'S RUMBLING IN MY TUMMY?! | Barsik the Cat | Cartoon for Kids | Episode 66",
-    "🍞 WHAT'S RUMBLING IN MY TUMMY?! | Barsik the Cat | Episode 66"
-   ],
-   "id": [
-    "🍞 PERUT BERBUNYI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 66",
-    "🍞 PERUT BERBUNYI?! | Kucing Barsik | Episode 66"
-   ],
-   "es": [
-    "🍞 ¿QUÉ RUGE EN MI PANCITA?! | Barsik el Gato | Dibujos animados para niños | Episodio 66",
-    "🍞 ¿QUÉ RUGE EN MI PANCITA?! | Barsik el Gato | Episodio 66"
    ],
    "pt": [
     "🍞 A BARRIGA ESTÁ RONCANDO?! | Barsik o Gato | Desenho animado infantil | Episódio 66",
     "🍞 A BARRIGA ESTÁ RONCANDO?! | Barsik o Gato | Episódio 66"
    ],
+   "ja": [
+    "🍞 おなかが、グーって、なった？！ | ねこのバルシク | 子供向けアニメ | 第66話",
+    "🍞 おなかが、グーって、なった？！ | ねこのバルシク | 第66話"
+   ],
+   "id": [
+    "🍞 PERUT BERBUNYI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 66",
+    "🍞 PERUT BERBUNYI?! | Kucing Barsik | Episode 66"
+   ],
+   "en": [
+    "🍞 WHAT'S RUMBLING IN MY TUMMY?! | Barsik the Cat | Cartoon for Kids | Episode 66",
+    "🍞 WHAT'S RUMBLING IN MY TUMMY?! | Barsik the Cat | Episode 66"
+   ],
+   "de": [
+    "🍞 DER BAUCH KNURRT?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 66",
+    "🍞 DER BAUCH KNURRT?! | Barsik der Kater | Folge 66"
+   ],
+   "es": [
+    "🍞 ¿QUÉ RUGE EN MI PANCITA?! | Barsik el Gato | Dibujos animados para niños | Episodio 66",
+    "🍞 ¿QUÉ RUGE EN MI PANCITA?! | Barsik el Gato | Episodio 66"
+   ],
+   "tr": [
+    "🍞 KARNIM GURULDIYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 66",
+    "🍞 KARNIM GURULDIYOR?! | Kedi Barsik | Bölüm 66"
+   ],
    "fr": [
     "🍞 LE VENTRE GARGOUILLE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 66",
     "🍞 LE VENTRE GARGOUILLE ?! | Barsik le Chat | Épisode 66"
+   ],
+   "ar": [
+    "🍞 البطن يقرقر؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 66",
+    "🍞 البطن يقرقر؟! | القط بارسيك | الحلقة 66"
    ]
   }
  },
  "u6Urgp57uI8": {
   "title": "🐱 БАРСИК ЗАВОДНОЙ?! Как мурлычут кошки | Кот Барсик | Новая серия 65",
   "loc": {
-   "es": [
-    "🐱 ¿BARSIK ES DE CUERDA?! | Barsik el Gato | Dibujos animados para niños | Episodio 65",
-    "🐱 ¿BARSIK ES DE CUERDA?! | Barsik el Gato | Episodio 65"
-   ],
    "pt": [
     "🐱 O BARSIK É DE CORDA?! | Barsik o Gato | Desenho animado infantil | Episódio 65",
     "🐱 O BARSIK É DE CORDA?! | Barsik o Gato | Episódio 65"
+   ],
+   "ja": [
+    "🐱 バルシクは、ねじまき？！ | ねこのバルシク | 子供向けアニメ | 第65話",
+    "🐱 バルシクは、ねじまき？！ | 第65話"
    ],
    "en": [
     "🐱 IS BARSIK A WIND-UP TOY?! | Barsik the Cat | Cartoon for Kids | Episode 65",
     "🐱 IS BARSIK A WIND-UP TOY?! | Barsik the Cat | Episode 65"
    ],
-   "de": [
-    "🐱 IST BARSIK ZUM AUFZIEHEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 65",
-    "🐱 IST BARSIK ZUM AUFZIEHEN?! | Barsik der Kater | Folge 65"
-   ],
-   "ar": [
-    "🐱 بارسيك لعبة بمفتاح؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 65",
-    "🐱 بارسيك لعبة بمفتاح؟! | القط بارسيك | الحلقة 65"
-   ],
-   "tr": [
-    "🐱 BARSİK KURMALI OYUNCAK MI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 65",
-    "🐱 BARSİK KURMALI OYUNCAK MI?! | Kedi Barsik | Bölüm 65"
-   ],
-   "ja": [
-    "🐱 バルシクは、ねじまき？！ | ねこのバルシク | 子供向けアニメ | 第65話",
-    "🐱 バルシクは、ねじまき？！ | ねこのバルシク | 第65話"
+   "es": [
+    "🐱 ¿BARSIK ES DE CUERDA?! | Barsik el Gato | Dibujos animados para niños | Episodio 65",
+    "🐱 ¿BARSIK ES DE CUERDA?! | Barsik el Gato | Episodio 65"
    ],
    "id": [
     "🐱 BARSIK PAKAI KUNCI PUTAR?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 65",
     "🐱 BARSIK PAKAI KUNCI PUTAR?! | Kucing Barsik | Episode 65"
    ],
+   "tr": [
+    "🐱 BARSİK KURMALI OYUNCAK MI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 65",
+    "🐱 BARSİK KURMALI OYUNCAK MI?! | Kedi Barsik | Bölüm 65"
+   ],
+   "hi": [
+    "🐱 बार्सिक चाबी वाला है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 65",
+    "🐱 बार्सिक चाबी वाला है?! | एपिसोड 65"
+   ],
+   "de": [
+    "🐱 IST BARSIK ZUM AUFZIEHEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 65",
+    "🐱 IST BARSIK ZUM AUFZIEHEN?! | Barsik der Kater | Folge 65"
+   ],
    "fr": [
     "🐱 BARSIK, UN JOUET À REMONTER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 65",
     "🐱 BARSIK, UN JOUET À REMONTER ?! | Barsik le Chat | Épisode 65"
    ],
-   "hi": [
-    "🐱 बार्सिक चाबी वाला है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 65",
-    "🐱 बार्सिक चाबी वाला है?! | बिल्ली बार्सिक | एपिसोड 65"
+   "ar": [
+    "🐱 بارسيك لعبة بمفتاح؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 65",
+    "🐱 بارسيك لعبة بمفتاح؟! | الحلقة 65"
    ]
   }
  },
  "SlZLejJc4P4": {
   "title": "🍦 СНЕЖНОЕ МОРОЖЕНОЕ?! Можно ли есть снег | Кот Барсик | Новая серия 64",
   "loc": {
+   "pt": [
+    "🍦 SORVETE DE NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 64",
+    "🍦 SORVETE DE NEVE?! | Barsik o Gato | Episódio 64"
+   ],
    "en": [
     "🍦 SNOW ICE CREAM?! | Barsik the Cat | Cartoon for Kids | Episode 64",
     "🍦 SNOW ICE CREAM?! | Barsik the Cat | Episode 64"
@@ -407,37 +411,33 @@
     "🍦 बर्फ़ वाली आइसक्रीम?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 64",
     "🍦 बर्फ़ वाली आइसक्रीम?! | बिल्ली बार्सिक | एपिसोड 64"
    ],
-   "es": [
-    "🍦 ¿HELADO DE NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 64",
-    "🍦 ¿HELADO DE NIEVE?! | Barsik el Gato | Episodio 64"
-   ],
    "tr": [
     "🍦 KARDAN DONDURMA?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 64",
     "🍦 KARDAN DONDURMA?! | Kedi Barsik | Bölüm 64"
    ],
-   "de": [
-    "🍦 EIS AUS SCHNEE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 64",
-    "🍦 EIS AUS SCHNEE?! | Barsik der Kater | Folge 64"
+   "es": [
+    "🍦 ¿HELADO DE NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 64",
+    "🍦 ¿HELADO DE NIEVE?! | Barsik el Gato | Episodio 64"
    ],
    "fr": [
     "🍦 UNE GLACE À LA NEIGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 64",
     "🍦 UNE GLACE À LA NEIGE ?! | Barsik le Chat | Épisode 64"
    ],
-   "ja": [
-    "🍦 雪の、アイス？！ | ねこのバルシク | 子供向けアニメ | 第64話",
-    "🍦 雪の、アイス？！ | ねこのバルシク | 第64話"
+   "id": [
+    "🍦 ES KRIM SALJU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 64",
+    "🍦 ES KRIM SALJU?! | Kucing Barsik | Episode 64"
    ],
    "ar": [
     "🍦 آيس كريم من الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 64",
     "🍦 آيس كريم من الثلج؟! | القط بارسيك | الحلقة 64"
    ],
-   "id": [
-    "🍦 ES KRIM SALJU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 64",
-    "🍦 ES KRIM SALJU?! | Kucing Barsik | Episode 64"
+   "de": [
+    "🍦 EIS AUS SCHNEE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 64",
+    "🍦 EIS AUS SCHNEE?! | Barsik der Kater | Folge 64"
    ],
-   "pt": [
-    "🍦 SORVETE DE NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 64",
-    "🍦 SORVETE DE NEVE?! | Barsik o Gato | Episódio 64"
+   "ja": [
+    "🍦 雪の、アイス？！ | ねこのバルシク | 子供向けアニメ | 第64話",
+    "🍦 雪の、アイス？！ | ねこのバルシク | 第64話"
    ]
   }
  },
@@ -446,16 +446,24 @@
   "loc": {
    "hi": [
     "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून",
-    "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड! | बिल्ली बार्सिक"
+    "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड!"
    ]
   }
  },
  "UvkxKKit2s4": {
   "title": "🪣 ВЕДРО ОТВЕЧАЕТ?! Где живёт эхо | Кот Барсик | Новая серия 63",
   "loc": {
-   "pt": [
-    "🪣 O BALDE RESPONDE?! | Barsik o Gato | Desenho animado infantil | Episódio 63",
-    "🪣 O BALDE RESPONDE?! | Barsik o Gato | Episódio 63"
+   "ar": [
+    "🪣 الدلو يجيب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 63",
+    "🪣 الدلو يجيب؟! | القط بارسيك | الحلقة 63"
+   ],
+   "en": [
+    "🪣 THE BUCKET ANSWERS?! | Barsik the Cat | Cartoon for Kids | Episode 63",
+    "🪣 THE BUCKET ANSWERS?! | Barsik the Cat | Episode 63"
+   ],
+   "hi": [
+    "🪣 बाल्टी जवाब देती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 63",
+    "🪣 बाल्टी जवाब देती है?! | बिल्ली बार्सिक | एपिसोड 63"
    ],
    "de": [
     "🪣 DER EIMER ANTWORTET?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 63",
@@ -465,33 +473,25 @@
     "🪣 ¿EL BALDE RESPONDE?! | Barsik el Gato | Dibujos animados para niños | Episodio 63",
     "🪣 ¿EL BALDE RESPONDE?! | Barsik el Gato | Episodio 63"
    ],
-   "en": [
-    "🪣 THE BUCKET ANSWERS?! | Barsik the Cat | Cartoon for Kids | Episode 63",
-    "🪣 THE BUCKET ANSWERS?! | Barsik the Cat | Episode 63"
-   ],
    "tr": [
     "🪣 KOVA CEVAP VERİYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 63",
     "🪣 KOVA CEVAP VERİYOR?! | Kedi Barsik | Bölüm 63"
-   ],
-   "fr": [
-    "🪣 LE SEAU RÉPOND ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 63",
-    "🪣 LE SEAU RÉPOND ?! | Barsik le Chat | Épisode 63"
    ],
    "id": [
     "🪣 EMBER MENJAWAB?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 63",
     "🪣 EMBER MENJAWAB?! | Kucing Barsik | Episode 63"
    ],
-   "hi": [
-    "🪣 बाल्टी जवाब देती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 63",
-    "🪣 बाल्टी जवाब देती है?! | बिल्ली बार्सिक | एपिसोड 63"
-   ],
-   "ar": [
-    "🪣 الدلو يجيب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 63",
-    "🪣 الدلو يجيب؟! | القط بارسيك | الحلقة 63"
+   "pt": [
+    "🪣 O BALDE RESPONDE?! | Barsik o Gato | Desenho animado infantil | Episódio 63",
+    "🪣 O BALDE RESPONDE?! | Barsik o Gato | Episódio 63"
    ],
    "ja": [
     "🪣 バケツが、こたえる？！ | ねこのバルシク | 子供向けアニメ | 第63話",
     "🪣 バケツが、こたえる？！ | ねこのバルシク | 第63話"
+   ],
+   "fr": [
+    "🪣 LE SEAU RÉPOND ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 63",
+    "🪣 LE SEAU RÉPOND ?! | Barsik le Chat | Épisode 63"
    ]
   }
  },
@@ -502,6 +502,34 @@
     "🌲 देवदार को ठंड नहीं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 79",
     "🌲 देवदार को ठंड नहीं?! | बिल्ली बार्सिक | एपिसोड 79"
    ],
+   "de": [
+    "🌲 FRIERT DER TANNENBAUM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 79",
+    "🌲 FRIERT DER TANNENBAUM?! | Barsik der Kater | Folge 79"
+   ],
+   "tr": [
+    "🌲 LADİN ÜŞÜMEZ Mİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 79",
+    "🌲 LADİN ÜŞÜMEZ Mİ?! | Kedi Barsik | Bölüm 79"
+   ],
+   "id": [
+    "🌲 CEMARA TAK KEDINGINAN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 79",
+    "🌲 CEMARA TAK KEDINGINAN?! | Kucing Barsik | Episode 79"
+   ],
+   "en": [
+    "🌲 FIR TREE NEVER FREEZES?! | Barsik the Cat | Cartoon for Kids | Episode 79",
+    "🌲 FIR TREE NEVER FREEZES?! | Barsik the Cat | Episode 79"
+   ],
+   "es": [
+    "🌲 ¿ABETO SIN FRÍO?! | Barsik el Gato | Dibujos animados para niños | Episodio 79",
+    "🌲 ¿ABETO SIN FRÍO?! | Barsik el Gato | Episodio 79"
+   ],
+   "ja": [
+    "🌲 もみの、きは、さむくない？！ | ねこのバルシク | 子供向けアニメ | 第79話",
+    "🌲 もみの、きは、さむくない？！ | ねこのバルシク | 第79話"
+   ],
+   "pt": [
+    "🌲 PINHEIRO NÃO CONGELA?! | Barsik o Gato | Desenho animado infantil | Episódio 79",
+    "🌲 PINHEIRO NÃO CONGELA?! | Barsik o Gato | Episódio 79"
+   ],
    "ar": [
     "🌲 ألا يبرد التنوب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 79",
     "🌲 ألا يبرد التنوب؟! | القط بارسيك | الحلقة 79"
@@ -509,67 +537,23 @@
    "fr": [
     "🌲 LE SAPIN GÈLE-T-IL ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 79",
     "🌲 LE SAPIN GÈLE-T-IL ?! | Barsik le Chat | Épisode 79"
-   ],
-   "es": [
-    "🌲 ¿ABETO SIN FRÍO?! | Barsik el Gato | Dibujos animados para niños | Episodio 79",
-    "🌲 ¿ABETO SIN FRÍO?! | Barsik el Gato | Episodio 79"
-   ],
-   "tr": [
-    "🌲 LADİN ÜŞÜMEZ Mİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 79",
-    "🌲 LADİN ÜŞÜMEZ Mİ?! | Kedi Barsik | Bölüm 79"
-   ],
-   "en": [
-    "🌲 FIR TREE NEVER FREEZES?! | Barsik the Cat | Cartoon for Kids | Episode 79",
-    "🌲 FIR TREE NEVER FREEZES?! | Barsik the Cat | Episode 79"
-   ],
-   "pt": [
-    "🌲 PINHEIRO NÃO CONGELA?! | Barsik o Gato | Desenho animado infantil | Episódio 79",
-    "🌲 PINHEIRO NÃO CONGELA?! | Barsik o Gato | Episódio 79"
-   ],
-   "id": [
-    "🌲 CEMARA TAK KEDINGINAN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 79",
-    "🌲 CEMARA TAK KEDINGINAN?! | Kucing Barsik | Episode 79"
-   ],
-   "ja": [
-    "🌲 もみの、きは、さむくない？！ | ねこのバルシク | 子供向けアニメ | 第79話",
-    "🌲 もみの、きは、さむくない？！ | ねこのバルシク | 第79話"
-   ],
-   "de": [
-    "🌲 FRIERT DER TANNENBAUM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 79",
-    "🌲 FRIERT DER TANNENBAUM?! | Barsik der Kater | Folge 79"
    ]
   }
  },
  "MIVHjyisCwI": {
   "title": "🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78",
   "loc": {
-   "hi": [
-    "🍪 हिचकी का हमला?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 78",
-    "🍪 हिचकी का हमला?! | बिल्ली बार्सिक | एपिसोड 78"
-   ],
-   "tr": [
-    "🍪 HIÇKIRIK SALDIRISI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 78",
-    "🍪 HIÇKIRIK SALDIRISI?! | Kedi Barsik | Bölüm 78"
-   ],
-   "pt": [
-    "🍪 ATAQUE DE SOLUÇO?! | Barsik o Gato | Desenho animado infantil | Episódio 78",
-    "🍪 ATAQUE DE SOLUÇO?! | Barsik o Gato | Episódio 78"
-   ],
-   "ar": [
-    "🍪 هجوم الفواق؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 78",
-    "🍪 هجوم الفواق؟! | القط بارسيك | الحلقة 78"
-   ],
-   "es": [
-    "🍪 ¿ATAQUE DE HIPO?! | Barsik el Gato | Dibujos animados para niños | Episodio 78",
-    "🍪 ¿ATAQUE DE HIPO?! | Barsik el Gato | Episodio 78"
-   ],
-   "ja": [
-    "🍪 しゃっくりが、とまらない？！ | ねこのバルシク | 子供向けアニメ | 第78話",
-    "🍪 しゃっくりが、とまらない？！ | ねこのバルシク | 第78話"
-   ],
    "de": [
     "🍪 SCHLUCKAUF-ALARM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 78",
     "🍪 SCHLUCKAUF-ALARM?! | Barsik der Kater | Folge 78"
+   ],
+   "id": [
+    "🍪 SERANGAN CEGUKAN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 78",
+    "🍪 SERANGAN CEGUKAN?! | Kucing Barsik | Episode 78"
+   ],
+   "hi": [
+    "🍪 हिचकी का हमला?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 78",
+    "🍪 हिचकी का हमला?! | बिल्ली बार्सिक | एपिसोड 78"
    ],
    "en": [
     "🍪 HICCUP ATTACK?! | Barsik the Cat | Cartoon for Kids | Episode 78",
@@ -579,67 +563,83 @@
     "🍪 ATTAQUE DE HOQUET ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 78",
     "🍪 ATTAQUE DE HOQUET ?! | Barsik le Chat | Épisode 78"
    ],
-   "id": [
-    "🍪 SERANGAN CEGUKAN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 78",
-    "🍪 SERANGAN CEGUKAN?! | Kucing Barsik | Episode 78"
+   "es": [
+    "🍪 ¿ATAQUE DE HIPO?! | Barsik el Gato | Dibujos animados para niños | Episodio 78",
+    "🍪 ¿ATAQUE DE HIPO?! | Barsik el Gato | Episodio 78"
+   ],
+   "tr": [
+    "🍪 HIÇKIRIK SALDIRISI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 78",
+    "🍪 HIÇKIRIK SALDIRISI?! | Kedi Barsik | Bölüm 78"
+   ],
+   "pt": [
+    "🍪 ATAQUE DE SOLUÇO?! | Barsik o Gato | Desenho animado infantil | Episódio 78",
+    "🍪 ATAQUE DE SOLUÇO?! | Barsik o Gato | Episódio 78"
+   ],
+   "ja": [
+    "🍪 しゃっくりが、とまらない？！ | ねこのバルシク | 子供向けアニメ | 第78話",
+    "🍪 しゃっくりが、とまらない？！ | ねこのバルシク | 第78話"
+   ],
+   "ar": [
+    "🍪 هجوم الفواق؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 78",
+    "🍪 هجوم الفواق؟! | القط بارسيك | الحلقة 78"
    ]
   }
  },
  "m3Cf--Xpxmo": {
   "title": "🐦 ВОРОБЕЙ-ШАРИК?! Как птички греются зимой | Кот Барсик | Новая серия 62",
   "loc": {
-   "ja": [
-    "🐦 とりは、どうして、冬に、まるいの？！ | ねこのバルシク | 子供向けアニメ | 第62話",
-    "🐦 とりは、どうして、冬に、まるいの？！ | ねこのバルシク | 第62話"
-   ],
-   "tr": [
-    "🐦 KUŞLAR KIŞIN NEDEN YUVARLAK?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 62",
-    "🐦 KUŞLAR KIŞIN NEDEN YUVARLAK?! | Kedi Barsik | Bölüm 62"
-   ],
    "hi": [
     "🐦 चिड़ियाँ गोल क्यों हैं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 62",
     "🐦 चिड़ियाँ गोल क्यों हैं?! | बिल्ली बार्सिक | एपिसोड 62"
-   ],
-   "fr": [
-    "🐦 POURQUOI LES OISEAUX SONT RONDS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 62",
-    "🐦 POURQUOI LES OISEAUX SONT RONDS ?! | Barsik le Chat | Épisode 62"
-   ],
-   "id": [
-    "🐦 KENAPA BURUNG BULAT DI MUSIM DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 62",
-    "🐦 KENAPA BURUNG BULAT DI MUSIM DINGIN?! | Kucing Barsik | Episode 62"
-   ],
-   "es": [
-    "🐦 ¿POR QUÉ LOS PAJARITOS SON REDONDOS?! | Barsik el Gato | Dibujos animados para niños | Episodio 62",
-    "🐦 ¿POR QUÉ LOS PAJARITOS SON REDONDOS?! | Barsik el Gato | Episodio 62"
-   ],
-   "de": [
-    "🐦 WARUM SIND VÖGEL IM WINTER RUND?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 62",
-    "🐦 WARUM SIND VÖGEL IM WINTER RUND?! | Barsik der Kater | Folge 62"
-   ],
-   "ar": [
-    "🐦 لماذا تكون العصافير مستديرة في الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 62",
-    "🐦 لماذا تكون العصافير مستديرة في الشتاء؟! | القط بارسيك | الحلقة 62"
    ],
    "en": [
     "🐦 WHY ARE BIRDS ROUND IN WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 62",
     "🐦 WHY ARE BIRDS ROUND IN WINTER?! | Barsik the Cat | Episode 62"
    ],
+   "fr": [
+    "🐦 POURQUOI LES OISEAUX SONT RONDS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 62",
+    "🐦 POURQUOI LES OISEAUX SONT RONDS ?! | Barsik le Chat | Épisode 62"
+   ],
+   "tr": [
+    "🐦 KUŞLAR KIŞIN NEDEN YUVARLAK?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 62",
+    "🐦 KUŞLAR KIŞIN NEDEN YUVARLAK?! | Kedi Barsik | Bölüm 62"
+   ],
+   "ar": [
+    "🐦 لماذا تكون العصافير مستديرة في الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 62",
+    "🐦 لماذا تكون العصافير مستديرة في الشتاء؟! | القط بارسيك | الحلقة 62"
+   ],
    "pt": [
     "🐦 POR QUE OS PASSARINHOS SÃO REDONDOS?! | Barsik o Gato | Desenho animado infantil | Episódio 62",
     "🐦 POR QUE OS PASSARINHOS SÃO REDONDOS?! | Barsik o Gato | Episódio 62"
+   ],
+   "es": [
+    "🐦 ¿POR QUÉ LOS PAJARITOS SON REDONDOS?! | Barsik el Gato | Dibujos animados para niños | Episodio 62",
+    "🐦 ¿POR QUÉ LOS PAJARITOS SON REDONDOS?! | Barsik el Gato | Episodio 62"
+   ],
+   "id": [
+    "🐦 KENAPA BURUNG BULAT DI MUSIM DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 62",
+    "🐦 KENAPA BURUNG BULAT DI MUSIM DINGIN?! | Kucing Barsik | Episode 62"
+   ],
+   "ja": [
+    "🐦 とりは、どうして、冬に、まるいの？！ | ねこのバルシク | 子供向けアニメ | 第62話",
+    "🐦 とりは、どうして、冬に、まるいの？！ | ねこのバルシク | 第62話"
+   ],
+   "de": [
+    "🐦 WARUM SIND VÖGEL IM WINTER RUND?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 62",
+    "🐦 WARUM SIND VÖGEL IM WINTER RUND?! | Barsik der Kater | Folge 62"
    ]
   }
  },
  "PXpwKMEj8y0": {
   "title": "🧊 СОСУЛЬКА ИЗ КАПЕЛЕК?! Как растут сосульки | Кот Барсик | Новая серия 61",
   "loc": {
+   "id": [
+    "🧊 KENAPA ES GANTUNG TUMBUH KE BAWAH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 61",
+    "🧊 KENAPA ES GANTUNG TUMBUH KE BAWAH?! | Kucing Barsik | Episode 61"
+   ],
    "ja": [
     "🧊 つららは、どうして、下に、のびるの？！ | ねこのバルシク | 子供向けアニメ | 第61話",
     "🧊 つららは、どうして、下に、のびるの？！ | ねこのバルシク | 第61話"
-   ],
-   "ar": [
-    "🧊 لماذا تنمو دلايات الجليد إلى الأسفل؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 61",
-    "🧊 لماذا تنمو دلايات الجليد إلى الأسفل؟! | القط بارسيك | الحلقة 61"
    ],
    "de": [
     "🧊 WARUM WACHSEN EISZAPFEN NACH UNTEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 61",
@@ -649,25 +649,25 @@
     "🧊 ¿CÓMO CRECEN LOS CARÁMBANOS?! | Barsik el Gato | Dibujos animados para niños | Episodio 61",
     "🧊 ¿CÓMO CRECEN LOS CARÁMBANOS?! | Barsik el Gato | Episodio 61"
    ],
-   "id": [
-    "🧊 KENAPA ES GANTUNG TUMBUH KE BAWAH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 61",
-    "🧊 KENAPA ES GANTUNG TUMBUH KE BAWAH?! | Kucing Barsik | Episode 61"
-   ],
-   "pt": [
-    "🧊 COMO CRESCEM OS PINGENTES DE GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 61",
-    "🧊 COMO CRESCEM OS PINGENTES DE GELO?! | Barsik o Gato | Episódio 61"
-   ],
-   "fr": [
-    "🧊 COMMENT POUSSENT LES GLAÇONS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 61",
-    "🧊 COMMENT POUSSENT LES GLAÇONS ?! | Barsik le Chat | Épisode 61"
+   "ar": [
+    "🧊 لماذا تنمو دلايات الجليد إلى الأسفل؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 61",
+    "🧊 لماذا تنمو دلايات الجليد إلى الأسفل؟! | القط بارسيك | الحلقة 61"
    ],
    "en": [
     "🧊 WHY DO ICICLES GROW DOWN?! | Barsik the Cat | Cartoon for Kids | Episode 61",
     "🧊 WHY DO ICICLES GROW DOWN?! | Barsik the Cat | Episode 61"
    ],
+   "pt": [
+    "🧊 COMO CRESCEM OS PINGENTES DE GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 61",
+    "🧊 COMO CRESCEM OS PINGENTES DE GELO?! | Barsik o Gato | Episódio 61"
+   ],
    "tr": [
     "🧊 BUZ SARKITLARI NEDEN AŞAĞI UZAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 61",
     "🧊 BUZ SARKITLARI NEDEN AŞAĞI UZAR?! | Kedi Barsik | Bölüm 61"
+   ],
+   "fr": [
+    "🧊 COMMENT POUSSENT LES GLAÇONS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 61",
+    "🧊 COMMENT POUSSENT LES GLAÇONS ?! | Barsik le Chat | Épisode 61"
    ],
    "hi": [
     "🧊 बर्फ़ की डंडी कैसे बढ़ती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 61",
@@ -682,14 +682,6 @@
     "🧀 من قضم الجبن؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 77",
     "🧀 من قضم الجبن؟! | القط بارسيك | الحلقة 77"
    ],
-   "de": [
-    "🧀 WER NAGT AM KÄSE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 77",
-    "🧀 WER NAGT AM KÄSE?! | Barsik der Kater | Folge 77"
-   ],
-   "es": [
-    "🧀 ¿QUIÉN ROYÓ EL QUESO?! | Barsik el Gato | Dibujos animados para niños | Episodio 77",
-    "🧀 ¿QUIÉN ROYÓ EL QUESO?! | Barsik el Gato | Episodio 77"
-   ],
    "pt": [
     "🧀 QUEM ROEU O QUEIJO?! | Barsik o Gato | Desenho animado infantil | Episódio 77",
     "🧀 QUEM ROEU O QUEIJO?! | Barsik o Gato | Episódio 77"
@@ -698,99 +690,115 @@
     "🧀 PEYNİRİ KİM KEMİRDİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 77",
     "🧀 PEYNİRİ KİM KEMİRDİ?! | Kedi Barsik | Bölüm 77"
    ],
+   "en": [
+    "🧀 WHO NIBBLED THE CHEESE?! | Barsik the Cat | Cartoon for Kids | Episode 77",
+    "🧀 WHO NIBBLED THE CHEESE?! | Barsik the Cat | Episode 77"
+   ],
+   "hi": [
+    "🧀 चीज़ किसने कुतरा?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 77",
+    "🧀 चीज़ किसने कुतरा?! | बिल्ली बार्सिक | एपिसोड 77"
+   ],
    "fr": [
     "🧀 QUI RONGE LE FROMAGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 77",
     "🧀 QUI RONGE LE FROMAGE ?! | Barsik le Chat | Épisode 77"
    ],
-   "en": [
-    "🧀 WHO NIBBLED THE CHEESE?! | Barsik the Cat | Cartoon for Kids | Episode 77",
-    "🧀 WHO NIBBLED THE CHEESE?! | Barsik the Cat | Episode 77"
+   "de": [
+    "🧀 WER NAGT AM KÄSE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 77",
+    "🧀 WER NAGT AM KÄSE?! | Barsik der Kater | Folge 77"
    ],
    "id": [
     "🧀 SIAPA GIGIT KEJU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 77",
     "🧀 SIAPA GIGIT KEJU?! | Kucing Barsik | Episode 77"
    ],
+   "es": [
+    "🧀 ¿QUIÉN ROYÓ EL QUESO?! | Barsik el Gato | Dibujos animados para niños | Episodio 77",
+    "🧀 ¿QUIÉN ROYÓ EL QUESO?! | Barsik el Gato | Episodio 77"
+   ],
    "ja": [
     "🧀 チーズを、かじったのは、だれ？！ | ねこのバルシク | 子供向けアニメ | 第77話",
     "🧀 チーズを、かじったのは、だれ？！ | ねこのバルシク | 第77話"
-   ],
-   "hi": [
-    "🧀 चीज़ किसने कुतरा?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 77",
-    "🧀 चीज़ किसने कुतरा?! | बिल्ली बार्सिक | एपिसोड 77"
    ]
   }
  },
  "JznrPwMVEO0": {
   "title": "⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76",
   "loc": {
-   "tr": [
-    "⛄ ATKILI KARDAN ADAM?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 76",
-    "⛄ ATKILI KARDAN ADAM?! | Kedi Barsik | Bölüm 76"
-   ],
    "fr": [
     "⛄ BONHOMME EN ÉCHARPE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 76",
     "⛄ BONHOMME EN ÉCHARPE ?! | Barsik le Chat | Épisode 76"
-   ],
-   "de": [
-    "⛄ SCHNEEMANN IM SCHAL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 76",
-    "⛄ SCHNEEMANN IM SCHAL?! | Barsik der Kater | Folge 76"
-   ],
-   "en": [
-    "⛄ SNOWMAN IN A SCARF?! | Barsik the Cat | Cartoon for Kids | Episode 76",
-    "⛄ SNOWMAN IN A SCARF?! | Barsik the Cat | Episode 76"
    ],
    "pt": [
     "⛄ BONECO COM CACHECOL?! | Barsik o Gato | Desenho animado infantil | Episódio 76",
     "⛄ BONECO COM CACHECOL?! | Barsik o Gato | Episódio 76"
    ],
-   "hi": [
-    "⛄ मफ़लर में स्नोमैन?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 76",
-    "⛄ मफ़लर में स्नोमैन?! | बिल्ली बार्सिक | एपिसोड 76"
+   "en": [
+    "⛄ SNOWMAN IN A SCARF?! | Barsik the Cat | Cartoon for Kids | Episode 76",
+    "⛄ SNOWMAN IN A SCARF?! | Barsik the Cat | Episode 76"
+   ],
+   "tr": [
+    "⛄ ATKILI KARDAN ADAM?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 76",
+    "⛄ ATKILI KARDAN ADAM?! | Kedi Barsik | Bölüm 76"
    ],
    "ar": [
     "⛄ رجل الثلج بوشاح؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 76",
     "⛄ رجل الثلج بوشاح؟! | القط بارسيك | الحلقة 76"
    ],
-   "id": [
-    "⛄ BONEKA SALJU BERSYAL?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 76",
-    "⛄ BONEKA SALJU BERSYAL?! | Kucing Barsik | Episode 76"
-   ],
    "es": [
     "⛄ ¿MUÑECO CON BUFANDA?! | Barsik el Gato | Dibujos animados para niños | Episodio 76",
     "⛄ ¿MUÑECO CON BUFANDA?! | Barsik el Gato | Episodio 76"
    ],
+   "de": [
+    "⛄ SCHNEEMANN IM SCHAL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 76",
+    "⛄ SCHNEEMANN IM SCHAL?! | Barsik der Kater | Folge 76"
+   ],
    "ja": [
     "⛄ マフラーの、ゆきだるま？！ | ねこのバルシク | 子供向けアニメ | 第76話",
     "⛄ マフラーの、ゆきだるま？！ | ねこのバルシク | 第76話"
+   ],
+   "id": [
+    "⛄ BONEKA SALJU BERSYAL?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 76",
+    "⛄ BONEKA SALJU BERSYAL?! | Kucing Barsik | Episode 76"
+   ],
+   "hi": [
+    "⛄ मफ़लर में स्नोमैन?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 76",
+    "⛄ मफ़लर में स्नोमैन?! | बिल्ली बार्सिक | एपिसोड 76"
    ]
   }
  },
  "ZR-J8SbLfck": {
   "title": "🫖 КТО СВИСТИТ НА КУХНЕ?! Барсик и друзья ловят свистуна | Кот Барсик | Новая серия 75",
   "loc": {
-   "id": [
-    "🫖 SIAPA YANG BERSIUL?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 75",
-    "🫖 SIAPA YANG BERSIUL?! | Kucing Barsik | Episode 75"
-   ],
    "fr": [
     "🫖 QUI SIFFLE ICI ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 75",
     "🫖 QUI SIFFLE ICI ?! | Barsik le Chat | Épisode 75"
    ],
-   "es": [
-    "🫖 ¿QUIÉN SILBA?! | Barsik el Gato | Dibujos animados para niños | Episodio 75",
-    "🫖 ¿QUIÉN SILBA?! | Barsik el Gato | Episodio 75"
+   "pt": [
+    "🫖 QUEM ASSOBIA?! | Barsik o Gato | Desenho animado infantil | Episódio 75",
+    "🫖 QUEM ASSOBIA?! | Barsik o Gato | Episódio 75"
+   ],
+   "ar": [
+    "🫖 من يصفر هنا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 75",
+    "🫖 من يصفر هنا؟! | القط بارسيك | الحلقة 75"
    ],
    "de": [
     "🫖 WER PFEIFT DA?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 75",
     "🫖 WER PFEIFT DA?! | Barsik der Kater | Folge 75"
    ],
+   "es": [
+    "🫖 ¿QUIÉN SILBA?! | Barsik el Gato | Dibujos animados para niños | Episodio 75",
+    "🫖 ¿QUIÉN SILBA?! | Barsik el Gato | Episodio 75"
+   ],
+   "id": [
+    "🫖 SIAPA YANG BERSIUL?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 75",
+    "🫖 SIAPA YANG BERSIUL?! | Kucing Barsik | Episode 75"
+   ],
+   "ja": [
+    "🫖 ふえを、ふくのは、だれ？！ | ねこのバルシク | 子供向けアニメ | 第75話",
+    "🫖 ふえを、ふくのは、だれ？！ | ねこのバルシク | 第75話"
+   ],
    "hi": [
     "🫖 सीटी किसने बजाई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 75",
     "🫖 सीटी किसने बजाई?! | बिल्ली बार्सिक | एपिसोड 75"
-   ],
-   "pt": [
-    "🫖 QUEM ASSOBIA?! | Barsik o Gato | Desenho animado infantil | Episódio 75",
-    "🫖 QUEM ASSOBIA?! | Barsik o Gato | Episódio 75"
    ],
    "en": [
     "🫖 WHO'S WHISTLING?! | Barsik the Cat | Cartoon for Kids | Episode 75",
@@ -799,51 +807,31 @@
    "tr": [
     "🫖 ISLIK ÇALAN KİM?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 75",
     "🫖 ISLIK ÇALAN KİM?! | Kedi Barsik | Bölüm 75"
-   ],
-   "ar": [
-    "🫖 من يصفر هنا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 75",
-    "🫖 من يصفر هنا؟! | القط بارسيك | الحلقة 75"
-   ],
-   "ja": [
-    "🫖 ふえを、ふくのは、だれ？！ | ねこのバルシク | 子供向けアニメ | 第75話",
-    "🫖 ふえを、ふくのは、だれ？！ | ねこのバルシク | 第75話"
    ]
   }
  },
  "mS4wwU3s_M8": {
   "title": "🎄 НОС ОГРОМНЫЙ?! Кто живёт в ёлочном шарике | Кот Барсик | Новая серия 74",
   "loc": {
-   "fr": [
-    "🎄 NEZ ÉNORME ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 74",
-    "🎄 NEZ ÉNORME ?! | Barsik le Chat | Épisode 74"
+   "ja": [
+    "🎄 はなが、でっかい？！ | ねこのバルシク | 子供向けアニメ | 第74話",
+    "🎄 はなが、でっかい？！ | ねこのバルシク | 第74話"
    ],
    "de": [
     "🎄 RIESENNASE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 74",
     "🎄 RIESENNASE?! | Barsik der Kater | Folge 74"
    ],
-   "ja": [
-    "🎄 はなが、でっかい？！ | ねこのバルシク | 子供向けアニメ | 第74話",
-    "🎄 はなが、でっかい？！ | ねこのバルシク | 第74話"
-   ],
-   "en": [
-    "🎄 HUGE NOSE?! | Barsik the Cat | Cartoon for Kids | Episode 74",
-    "🎄 HUGE NOSE?! | Barsik the Cat | Episode 74"
+   "hi": [
+    "🎄 इतनी बड़ी नाक?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 74",
+    "🎄 इतनी बड़ी नाक?! | बिल्ली बार्सिक | एपिसोड 74"
    ],
    "tr": [
     "🎄 KOCAMAN BURUN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 74",
     "🎄 KOCAMAN BURUN?! | Kedi Barsik | Bölüm 74"
    ],
-   "id": [
-    "🎄 HIDUNG RAKSASA?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 74",
-    "🎄 HIDUNG RAKSASA?! | Kucing Barsik | Episode 74"
-   ],
-   "hi": [
-    "🎄 इतनी बड़ी नाक?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 74",
-    "🎄 इतनी बड़ी नाक?! | बिल्ली बार्सिक | एपिसोड 74"
-   ],
-   "pt": [
-    "🎄 NARIZ GIGANTE?! | Barsik o Gato | Desenho animado infantil | Episódio 74",
-    "🎄 NARIZ GIGANTE?! | Barsik o Gato | Episódio 74"
+   "en": [
+    "🎄 HUGE NOSE?! | Barsik the Cat | Cartoon for Kids | Episode 74",
+    "🎄 HUGE NOSE?! | Barsik the Cat | Episode 74"
    ],
    "ar": [
     "🎄 أنف ضخم؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 74",
@@ -852,20 +840,24 @@
    "es": [
     "🎄 ¿NARIZ GIGANTE?! | Barsik el Gato | Dibujos animados para niños | Episodio 74",
     "🎄 ¿NARIZ GIGANTE?! | Barsik el Gato | Episodio 74"
+   ],
+   "pt": [
+    "🎄 NARIZ GIGANTE?! | Barsik o Gato | Desenho animado infantil | Episódio 74",
+    "🎄 NARIZ GIGANTE?! | Barsik o Gato | Episódio 74"
+   ],
+   "fr": [
+    "🎄 NEZ ÉNORME ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 74",
+    "🎄 NEZ ÉNORME ?! | Barsik le Chat | Épisode 74"
+   ],
+   "id": [
+    "🎄 HIDUNG RAKSASA?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 74",
+    "🎄 HIDUNG RAKSASA?! | Kucing Barsik | Episode 74"
    ]
   }
  },
  "fusKIzW-kJ8": {
   "title": "🎄 С РОЖДЕСТВОМ! Кто приносит подарки в разных странах | Кот Барсик | Новая серия 73",
   "loc": {
-   "tr": [
-    "🎁 HEDİYELERİ KİM GETİRİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 73",
-    "🎁 HEDİYELERİ KİM GETİRİR?! | Kedi Barsik | Bölüm 73"
-   ],
-   "ar": [
-    "🎁 من يجلب الهدايا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 73",
-    "🎁 من يجلب الهدايا؟! | القط بارسيك | الحلقة 73"
-   ],
    "hi": [
     "🎄 मेरी क्रिसमस! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 73",
     "🎄 मेरी क्रिसमस! | बिल्ली बार्सिक | एपिसोड 73"
@@ -874,9 +866,17 @@
     "🎄 メリークリスマス！ | ねこのバルシク | 子供向けアニメ | 第73話",
     "🎄 メリークリスマス！ | ねこのバルシク | 第73話"
    ],
+   "ar": [
+    "🎁 من يجلب الهدايا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 73",
+    "🎁 من يجلب الهدايا؟! | القط بارسيك | الحلقة 73"
+   ],
    "en": [
     "🎄 MERRY CHRISTMAS! | Christmas Around the World | Barsik the Cat | Cartoon for Kids | Episode 73",
     "🎄 MERRY CHRISTMAS! | Barsik the Cat | Episode 73"
+   ],
+   "tr": [
+    "🎁 HEDİYELERİ KİM GETİRİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 73",
+    "🎁 HEDİYELERİ KİM GETİRİR?! | Kedi Barsik | Bölüm 73"
    ],
    "id": [
     "🎁 SIAPA YANG MEMBAWA KADO?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 73",
@@ -891,6 +891,22 @@
     "❄️ ¿POR QUÉ LOS COPOS CAEN DESPACIO?! | Barsik el Gato | Dibujos animados para niños | Episodio 60",
     "❄️ ¿POR QUÉ LOS COPOS CAEN DESPACIO?! | Barsik el Gato | Episodio 60"
    ],
+   "pt": [
+    "❄️ POR QUE OS FLOCOS DE NEVE CAEM DEVAGAR?! | Barsik o Gato | Desenho animado infantil | Episódio 60",
+    "❄️ POR QUE OS FLOCOS DE NEVE CAEM DEVAGAR?! | Barsik o Gato | Episódio 60"
+   ],
+   "ar": [
+    "❄️ لماذا تسقط ندف الثلج ببطء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 60",
+    "❄️ لماذا تسقط ندف الثلج ببطء؟! | القط بارسيك | الحلقة 60"
+   ],
+   "en": [
+    "❄️ WHY DO SNOWFLAKES FALL SLOWLY?! | Barsik the Cat | Cartoon for Kids | Episode 60",
+    "❄️ WHY DO SNOWFLAKES FALL SLOWLY?! | Barsik the Cat | Episode 60"
+   ],
+   "fr": [
+    "❄️ POURQUOI LE FLOCON TOMBE LENTEMENT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 60",
+    "❄️ POURQUOI LE FLOCON TOMBE LENTEMENT ?! | Barsik le Chat | Épisode 60"
+   ],
    "id": [
     "❄️ KENAPA KEPINGAN SALJU TURUN PELAN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 60",
     "❄️ KENAPA KEPINGAN SALJU TURUN PELAN?! | Kucing Barsik | Episode 60"
@@ -899,39 +915,27 @@
     "❄️ बर्फ़ धीरे क्यों गिरती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 60",
     "❄️ बर्फ़ धीरे क्यों गिरती है?! | बिल्ली बार्सिक | एपिसोड 60"
    ],
-   "en": [
-    "❄️ WHY DO SNOWFLAKES FALL SLOWLY?! | Barsik the Cat | Cartoon for Kids | Episode 60",
-    "❄️ WHY DO SNOWFLAKES FALL SLOWLY?! | Barsik the Cat | Episode 60"
-   ],
-   "pt": [
-    "❄️ POR QUE OS FLOCOS DE NEVE CAEM DEVAGAR?! | Barsik o Gato | Desenho animado infantil | Episódio 60",
-    "❄️ POR QUE OS FLOCOS DE NEVE CAEM DEVAGAR?! | Barsik o Gato | Episódio 60"
-   ],
-   "tr": [
-    "❄️ KAR TANELERİ NEDEN YAVAŞ DÜŞER?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 60",
-    "❄️ KAR TANELERİ NEDEN YAVAŞ DÜŞER?! | Kedi Barsik | Bölüm 60"
-   ],
    "de": [
     "❄️ WARUM FALLEN SCHNEEFLOCKEN LANGSAM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 60",
     "❄️ WARUM FALLEN SCHNEEFLOCKEN LANGSAM?! | Barsik der Kater | Folge 60"
-   ],
-   "ar": [
-    "❄️ لماذا تسقط ندف الثلج ببطء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 60",
-    "❄️ لماذا تسقط ندف الثلج ببطء؟! | القط بارسيك | الحلقة 60"
    ],
    "ja": [
     "❄️ 雪は、どうして、ゆっくり、おちるの？！ | ねこのバルシク | 子供向けアニメ | 第60話",
     "❄️ 雪は、どうして、ゆっくり、おちるの？！ | ねこのバルシク | 第60話"
    ],
-   "fr": [
-    "❄️ POURQUOI LE FLOCON TOMBE LENTEMENT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 60",
-    "❄️ POURQUOI LE FLOCON TOMBE LENTEMENT ?! | Barsik le Chat | Épisode 60"
+   "tr": [
+    "❄️ KAR TANELERİ NEDEN YAVAŞ DÜŞER?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 60",
+    "❄️ KAR TANELERİ NEDEN YAVAŞ DÜŞER?! | Kedi Barsik | Bölüm 60"
    ]
   }
  },
  "uFNlKCj8ZrY": {
   "title": "🎄 ЁЛОЧКА, ГОРИ! Тайна новогодних огоньков | Кот Барсик | Новая серия 59",
   "loc": {
+   "de": [
+    "🎄 WARUM LEUCHTET DER WEIHNACHTSBAUM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 59",
+    "🎄 WARUM LEUCHTET DER WEIHNACHTSBAUM?! | Barsik der Kater | Folge 59"
+   ],
    "fr": [
     "🎄 POURQUOI LE SAPIN DE NOËL BRILLE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 59",
     "🎄 POURQUOI LE SAPIN DE NOËL BRILLE ?! | Barsik le Chat | Épisode 59"
@@ -940,17 +944,9 @@
     "🎄 YILBAŞI AĞACINA NEDEN IŞIK TAKARIZ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 59",
     "🎄 YILBAŞI AĞACINA NEDEN IŞIK TAKARIZ?! | Kedi Barsik | Bölüm 59"
    ],
-   "ja": [
-    "🎄 どうして、もみの木を、あかりで、かざるの？！ | ねこのバルシク | 子供向けアニメ | 第59話",
-    "🎄 どうして、もみの木を、あかりで、かざるの？！ | ねこのバルシク | 第59話"
-   ],
-   "id": [
-    "🎄 KENAPA POHON CEMARA DIHIAS LAMPU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 59",
-    "🎄 KENAPA POHON CEMARA DIHIAS LAMPU?! | Kucing Barsik | Episode 59"
-   ],
-   "hi": [
-    "🎄 नए साल पर बत्तियाँ क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 59",
-    "🎄 नए साल पर बत्तियाँ क्यों?! | बिल्ली बार्सिक | एपिसोड 59"
+   "pt": [
+    "🎄 POR QUE A ÁRVORE DE NATAL TEM LUZINHAS?! | Barsik o Gato | Desenho animado infantil | Episódio 59",
+    "🎄 POR QUE A ÁRVORE DE NATAL TEM LUZINHAS?! | Barsik o Gato | Episódio 59"
    ],
    "es": [
     "🎄 ¿POR QUÉ BRILLA EL ÁRBOL DE NAVIDAD? | Barsik el Gato | Dibujos animados para niños | Episodio 59",
@@ -960,64 +956,76 @@
     "🎄 WHY DO WE PUT LIGHTS ON THE CHRISTMAS TREE?! | Barsik the Cat | Cartoon for Kids | Episode 59",
     "🎄 WHY DO WE PUT LIGHTS ON THE CHRISTMAS TREE?! | Barsik the Cat | Episode 59"
    ],
-   "de": [
-    "🎄 WARUM LEUCHTET DER WEIHNACHTSBAUM?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 59",
-    "🎄 WARUM LEUCHTET DER WEIHNACHTSBAUM?! | Barsik der Kater | Folge 59"
+   "ja": [
+    "🎄 どうして、もみの木を、あかりで、かざるの？！ | ねこのバルシク | 子供向けアニメ | 第59話",
+    "🎄 どうして、もみの木を、あかりで、かざるの？！ | ねこのバルシク | 第59話"
    ],
-   "pt": [
-    "🎄 POR QUE A ÁRVORE DE NATAL TEM LUZINHAS?! | Barsik o Gato | Desenho animado infantil | Episódio 59",
-    "🎄 POR QUE A ÁRVORE DE NATAL TEM LUZINHAS?! | Barsik o Gato | Episódio 59"
+   "id": [
+    "🎄 KENAPA POHON CEMARA DIHIAS LAMPU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 59",
+    "🎄 KENAPA POHON CEMARA DIHIAS LAMPU?! | Kucing Barsik | Episode 59"
    ],
    "ar": [
     "🎄 لماذا نزين شجرة رأس السنة بالأضواء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 59",
     "🎄 لماذا نزين شجرة رأس السنة بالأضواء؟! | القط بارسيك | الحلقة 59"
+   ],
+   "hi": [
+    "🎄 नए साल पर बत्तियाँ क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 59",
+    "🎄 नए साल पर बत्तियाँ क्यों?! | बिल्ली बार्सिक | एपिसोड 59"
    ]
   }
  },
  "Uk2dbTMvGhU": {
   "title": "🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 87",
   "loc": {
-   "ar": [
-    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 87",
-    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | الحلقة 87"
-   ],
-   "tr": [
-    "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 87",
-    "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Bölüm 87"
-   ],
-   "es": [
-    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 87",
-    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Episodio 87"
-   ],
-   "fr": [
-    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 87",
-    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Épisode 87"
-   ],
    "hi": [
     "🎄 नया साल पहले कहाँ आता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 87",
     "🎄 नया साल पहले कहाँ आता है?! | बिल्ली बार्सिक | एपिसोड 87"
-   ],
-   "id": [
-    "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 87",
-    "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Episode 87"
    ],
    "ja": [
     "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 子供向けアニメ | 第87話",
     "🎄 お正月が、さきに、くるのは、どこ？！ | ねこのバルシク | 第87話"
    ],
-   "pt": [
-    "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Desenho animado infantil | Episódio 87",
-    "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Episódio 87"
+   "ar": [
+    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 87",
+    "🎄 أين يأتي رأس السنة أولا؟! | القط بارسيك | الحلقة 87"
    ],
    "en": [
     "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | New Year Cartoon for Kids | Episode 87",
     "🎄 WHERE IS NEW YEAR FIRST?! | Barsik the Cat | Episode 87"
+   ],
+   "fr": [
+    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 87",
+    "🎄 NOUVEL AN : OÙ EN PREMIER ?! | Barsik le Chat | Épisode 87"
+   ],
+   "es": [
+    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Dibujos animados para niños | Episodio 87",
+    "🎄 ¿DÓNDE EMPIEZA EL AÑO NUEVO?! | Barsik el Gato | Episodio 87"
+   ],
+   "pt": [
+    "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Desenho animado infantil | Episódio 87",
+    "🎄 ONDE O ANO NOVO CHEGA ANTES?! | Barsik o Gato | Episódio 87"
+   ],
+   "id": [
+    "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 87",
+    "🎄 DI MANA TAHUN BARU LEBIH DULU?! | Kucing Barsik | Episode 87"
+   ],
+   "tr": [
+    "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 87",
+    "🎄 YILBAŞI ÖNCE NEREYE GELİR?! | Kedi Barsik | Bölüm 87"
    ]
   }
  },
  "b9LCt7QShSs": {
   "title": "🔔 У КОЛОКОЛЬЧИКА ЯЗЫЧОК?! Кто там звенит внутри | Кот Барсик | Новая серия 58",
   "loc": {
+   "ar": [
+    "🔔 لماذا يرن الجرس؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 58",
+    "🔔 لماذا يرن الجرس؟! | القط بارسيك | الحلقة 58"
+   ],
+   "en": [
+    "🔔 WHY DOES THE LITTLE BELL RING?! | Barsik the Cat | Cartoon for Kids | Episode 58",
+    "🔔 WHY DOES THE LITTLE BELL RING?! | Barsik the Cat | Episode 58"
+   ],
    "id": [
     "🔔 KENAPA LONCENG BERBUNYI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 58",
     "🔔 KENAPA LONCENG BERBUNYI?! | Kucing Barsik | Episode 58"
@@ -1026,193 +1034,173 @@
     "🔔 POR QUE O SININHO TOCA?! | Barsik o Gato | Desenho animado infantil | Episódio 58",
     "🔔 POR QUE O SININHO TOCA?! | Barsik o Gato | Episódio 58"
    ],
-   "hi": [
-    "🔔 घंटी क्यों बजती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 58",
-    "🔔 घंटी क्यों बजती है?! | बिल्ली बार्सिक | एपिसोड 58"
+   "de": [
+    "🔔 WARUM KLINGELT DAS GLÖCKCHEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 58",
+    "🔔 WARUM KLINGELT DAS GLÖCKCHEN?! | Barsik der Kater | Folge 58"
    ],
    "tr": [
     "🔔 ZİL NEDEN ÇALAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 58",
     "🔔 ZİL NEDEN ÇALAR?! | Kedi Barsik | Bölüm 58"
    ],
-   "es": [
-    "🔔 ¿POR QUÉ SUENA LA CAMPANITA?! | Barsik el Gato | Dibujos animados para niños | Episodio 58",
-    "🔔 ¿POR QUÉ SUENA LA CAMPANITA?! | Barsik el Gato | Episodio 58"
-   ],
-   "de": [
-    "🔔 WARUM KLINGELT DAS GLÖCKCHEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 58",
-    "🔔 WARUM KLINGELT DAS GLÖCKCHEN?! | Barsik der Kater | Folge 58"
-   ],
-   "ar": [
-    "🔔 لماذا يرن الجرس؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 58",
-    "🔔 لماذا يرن الجرس؟! | القط بارسيك | الحلقة 58"
-   ],
    "ja": [
     "🔔 ベルは、どうして、なるの？！ | ねこのバルシク | 子供向けアニメ | 第58話",
     "🔔 ベルは、どうして、なるの？！ | ねこのバルシク | 第58話"
    ],
+   "es": [
+    "🔔 ¿POR QUÉ SUENA LA CAMPANITA?! | Barsik el Gato | Dibujos animados para niños | Episodio 58",
+    "🔔 ¿POR QUÉ SUENA LA CAMPANITA?! | Barsik el Gato | Episodio 58"
+   ],
+   "hi": [
+    "🔔 घंटी क्यों बजती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 58",
+    "🔔 घंटी क्यों बजती है?! | बिल्ली बार्सिक | एपिसोड 58"
+   ],
    "fr": [
     "🔔 POURQUOI LA CLOCHETTE SONNE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 58",
     "🔔 POURQUOI LA CLOCHETTE SONNE ?! | Barsik le Chat | Épisode 58"
-   ],
-   "en": [
-    "🔔 WHY DOES THE LITTLE BELL RING?! | Barsik the Cat | Cartoon for Kids | Episode 58",
-    "🔔 WHY DOES THE LITTLE BELL RING?! | Barsik the Cat | Episode 58"
    ]
   }
  },
  "kghUjy08-ew": {
   "title": "🤧 АПЧХИ?! Кто щекочет в носу | Кот Барсик | Новая серия 72",
   "loc": {
-   "fr": [
-    "🤧 ATCHOUM ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 72",
-    "🤧 ATCHOUM ?! | Barsik le Chat | Épisode 72"
-   ],
-   "de": [
-    "🤧 HATSCHI?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 72",
-    "🤧 HATSCHI?! | Barsik der Kater | Folge 72"
-   ],
-   "id": [
-    "🤧 HACIH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 72",
-    "🤧 HACIH?! | Kucing Barsik | Episode 72"
-   ],
-   "ja": [
-    "🤧 ハクション？！ | ねこのバルシク | 子供向けアニメ | 第72話",
-    "🤧 ハクション？！ | ねこのバルシク | 第72話"
+   "ar": [
+    "🤧 هاتشو؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 72",
+    "🤧 هاتشو؟! | القط بارسيك | الحلقة 72"
    ],
    "pt": [
     "🤧 ATCHIM?! | Barsik o Gato | Desenho animado infantil | Episódio 72",
     "🤧 ATCHIM?! | Barsik o Gato | Episódio 72"
    ],
-   "es": [
-    "🤧 ¡ACHÍS?! | Barsik el Gato | Dibujos animados para niños | Episodio 72",
-    "🤧 ¡ACHÍS?! | Barsik el Gato | Episodio 72"
+   "en": [
+    "🤧 ACHOO?! | Barsik the Cat | Cartoon for Kids | Episode 72",
+    "🤧 ACHOO?! | Barsik the Cat | Episode 72"
    ],
    "tr": [
     "🤧 HAPŞU?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 72",
     "🤧 HAPŞU?! | Kedi Barsik | Bölüm 72"
    ],
-   "ar": [
-    "🤧 هاتشو؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 72",
-    "🤧 هاتشو؟! | القط بارسيك | الحلقة 72"
+   "ja": [
+    "🤧 ハクション？！ | ねこのバルシク | 子供向けアニメ | 第72話",
+    "🤧 ハクション？！ | ねこのバルシク | 第72話"
+   ],
+   "de": [
+    "🤧 HATSCHI?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 72",
+    "🤧 HATSCHI?! | Barsik der Kater | Folge 72"
+   ],
+   "fr": [
+    "🤧 ATCHOUM ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 72",
+    "🤧 ATCHOUM ?! | Barsik le Chat | Épisode 72"
    ],
    "hi": [
     "🤧 आक्छीं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 72",
     "🤧 आक्छीं?! | बिल्ली बार्सिक | एपिसोड 72"
    ],
-   "en": [
-    "🤧 ACHOO?! | Barsik the Cat | Cartoon for Kids | Episode 72",
-    "🤧 ACHOO?! | Barsik the Cat | Episode 72"
+   "es": [
+    "🤧 ¡ACHÍS?! | Barsik el Gato | Dibujos animados para niños | Episodio 72",
+    "🤧 ¡ACHÍS?! | Barsik el Gato | Episodio 72"
+   ],
+   "id": [
+    "🤧 HACIH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 72",
+    "🤧 HACIH?! | Kucing Barsik | Episode 72"
    ]
   }
  },
  "8CPU1U8Kv4M": {
   "title": "🍯 ЛАПКА ПРИЛИПЛА?! Топа и липкий-липкий мёд | Кот Барсик | Новая серия 71",
   "loc": {
-   "de": [
-    "🍯 PFOTE KLEBT FEST?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 71",
-    "🍯 PFOTE KLEBT FEST?! | Barsik der Kater | Folge 71"
-   ],
-   "pt": [
-    "🍯 PATINHA GRUDOU?! | Barsik o Gato | Desenho animado infantil | Episódio 71",
-    "🍯 PATINHA GRUDOU?! | Barsik o Gato | Episódio 71"
-   ],
-   "ar": [
-    "🍯 يدي التصقت؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 71",
-    "🍯 يدي التصقت؟! | القط بارسيك | الحلقة 71"
-   ],
-   "fr": [
-    "🍯 PATTE COLLÉE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 71",
-    "🍯 PATTE COLLÉE ?! | Barsik le Chat | Épisode 71"
-   ],
-   "id": [
-    "🍯 TANGAN LENGKET?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 71",
-    "🍯 TANGAN LENGKET?! | Kucing Barsik | Episode 71"
-   ],
-   "en": [
-    "🍯 STICKY PAW?! | Barsik the Cat | Cartoon for Kids | Episode 71",
-    "🍯 STICKY PAW?! | Barsik the Cat | Episode 71"
-   ],
    "es": [
     "🍯 ¿PATITA PEGADA?! | Barsik el Gato | Dibujos animados para niños | Episodio 71",
     "🍯 ¿PATITA PEGADA?! | Barsik el Gato | Episodio 71"
+   ],
+   "ja": [
+    "🍯 てが、くっついた？！ | ねこのバルシク | 子供向けアニメ | 第71話",
+    "🍯 てが、くっついた？！ | ねこのバルシク | 第71話"
    ],
    "tr": [
     "🍯 PATİM YAPIŞTI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 71",
     "🍯 PATİM YAPIŞTI?! | Kedi Barsik | Bölüm 71"
    ],
+   "en": [
+    "🍯 STICKY PAW?! | Barsik the Cat | Cartoon for Kids | Episode 71",
+    "🍯 STICKY PAW?! | Barsik the Cat | Episode 71"
+   ],
    "hi": [
     "🍯 पंजा चिपक गया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 71",
     "🍯 पंजा चिपक गया?! | बिल्ली बार्सिक | एपिसोड 71"
    ],
-   "ja": [
-    "🍯 てが、くっついた？！ | ねこのバルシク | 子供向けアニメ | 第71話",
-    "🍯 てが、くっついた？！ | ねこのバルシク | 第71話"
+   "id": [
+    "🍯 TANGAN LENGKET?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 71",
+    "🍯 TANGAN LENGKET?! | Kucing Barsik | Episode 71"
+   ],
+   "fr": [
+    "🍯 PATTE COLLÉE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 71",
+    "🍯 PATTE COLLÉE ?! | Barsik le Chat | Épisode 71"
+   ],
+   "ar": [
+    "🍯 يدي التصقت؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 71",
+    "🍯 يدي التصقت؟! | القط بارسيك | الحلقة 71"
+   ],
+   "pt": [
+    "🍯 PATINHA GRUDOU?! | Barsik o Gato | Desenho animado infantil | Episódio 71",
+    "🍯 PATINHA GRUDOU?! | Barsik o Gato | Episódio 71"
+   ],
+   "de": [
+    "🍯 PFOTE KLEBT FEST?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 71",
+    "🍯 PFOTE KLEBT FEST?! | Barsik der Kater | Folge 71"
    ]
   }
  },
  "QyQY0FuAY9Q": {
   "title": "🪟 ОКНО ЗАПОТЕЛО?! Откуда на стекле капельки | Кот Барсик | Новая серия 57",
   "loc": {
-   "ar": [
-    "🪟 النافذة تغبشت؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 57",
-    "🪟 النافذة تغبشت؟! | القط بارسيك | الحلقة 57"
+   "ja": [
+    "🪟 まどが、くもった？！ | ねこのバルシク | 子供向けアニメ | 第57話",
+    "🪟 まどが、くもった？！ | ねこのバルシク | 第57話"
    ],
    "es": [
     "🪟 ¿LA VENTANA SE EMPAÑÓ?! | Barsik el Gato | Dibujos animados para niños | Episodio 57",
     "🪟 ¿LA VENTANA SE EMPAÑÓ?! | Barsik el Gato | Episodio 57"
    ],
-   "pt": [
-    "🪟 A JANELA EMBAÇOU?! | Barsik o Gato | Desenho animado infantil | Episódio 57",
-    "🪟 A JANELA EMBAÇOU?! | Barsik o Gato | Episódio 57"
-   ],
-   "ja": [
-    "🪟 まどが、くもった？！ | ねこのバルシク | 子供向けアニメ | 第57話",
-    "🪟 まどが、くもった？！ | ねこのバルシク | 第57話"
-   ],
-   "hi": [
-    "🪟 खिड़की धुंधली हो गई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 57",
-    "🪟 खिड़की धुंधली हो गई?! | बिल्ली बार्सिक | एपिसोड 57"
-   ],
-   "de": [
-    "🪟 DAS FENSTER IST BESCHLAGEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 57",
-    "🪟 DAS FENSTER IST BESCHLAGEN?! | Barsik der Kater | Folge 57"
+   "tr": [
+    "🪟 PENCERE BUĞULANDI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 57",
+    "🪟 PENCERE BUĞULANDI?! | Kedi Barsik | Bölüm 57"
    ],
    "fr": [
     "🪟 LA FENÊTRE PLEINE DE BUÉE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 57",
     "🪟 LA FENÊTRE PLEINE DE BUÉE ?! | Barsik le Chat | Épisode 57"
    ],
+   "hi": [
+    "🪟 खिड़की धुंधली हो गई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 57",
+    "🪟 खिड़की धुंधली हो गई?! | बिल्ली बार्सिक | एपिसोड 57"
+   ],
    "en": [
     "🪟 THE WINDOW FOGGED UP?! | Barsik the Cat | Cartoon for Kids | Episode 57",
     "🪟 THE WINDOW FOGGED UP?! | Barsik the Cat | Episode 57"
+   ],
+   "pt": [
+    "🪟 A JANELA EMBAÇOU?! | Barsik o Gato | Desenho animado infantil | Episódio 57",
+    "🪟 A JANELA EMBAÇOU?! | Barsik o Gato | Episódio 57"
+   ],
+   "de": [
+    "🪟 DAS FENSTER IST BESCHLAGEN?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 57",
+    "🪟 DAS FENSTER IST BESCHLAGEN?! | Barsik der Kater | Folge 57"
    ],
    "id": [
     "🪟 JENDELA BEREMBUN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 57",
     "🪟 JENDELA BEREMBUN?! | Kucing Barsik | Episode 57"
    ],
-   "tr": [
-    "🪟 PENCERE BUĞULANDI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 57",
-    "🪟 PENCERE BUĞULANDI?! | Kedi Barsik | Bölüm 57"
+   "ar": [
+    "🪟 النافذة تغبشت؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 57",
+    "🪟 النافذة تغبشت؟! | القط بارسيك | الحلقة 57"
    ]
   }
  },
  "xsiUVOgvFlM": {
   "title": "🌙 НОЧЬ В ПЯТЬ ЧАСОВ?! Почему зимой так рано темнеет | Кот Барсик | Новая серия 56",
   "loc": {
-   "pt": [
-    "🌙 POR QUE NO INVERNO ESCURECE TÃO CEDO?! | Barsik o Gato | Desenho animado infantil | Episódio 56",
-    "🌙 POR QUE NO INVERNO ESCURECE TÃO CEDO?! | Barsik o Gato | Episódio 56"
-   ],
-   "hi": [
-    "🌙 ठंड में जल्दी अँधेरा क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 56",
-    "🌙 ठंड में जल्दी अँधेरा क्यों?! | बिल्ली बार्सिक | एपिसोड 56"
-   ],
-   "fr": [
-    "🌙 POURQUOI IL FAIT NUIT SI TÔT EN HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 56",
-    "🌙 POURQUOI IL FAIT NUIT SI TÔT EN HIVER ?! | Barsik le Chat | Épisode 56"
-   ],
-   "tr": [
-    "🌙 KIŞIN HAVA NEDEN ERKEN KARARIR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 56",
-    "🌙 KIŞIN HAVA NEDEN ERKEN KARARIR?! | Kedi Barsik | Bölüm 56"
+   "en": [
+    "🌙 WHY DOES IT GET DARK SO EARLY IN WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 56",
+    "🌙 WHY DOES IT GET DARK SO EARLY IN WINTER?! | Barsik the Cat | Episode 56"
    ],
    "de": [
     "🌙 WARUM IM WINTER SO FRÜH DUNKEL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 56",
@@ -1222,27 +1210,67 @@
     "🌙 KENAPA MUSIM DINGIN CEPAT GELAP?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 56",
     "🌙 KENAPA MUSIM DINGIN CEPAT GELAP?! | Kucing Barsik | Episode 56"
    ],
-   "es": [
-    "🌙 ¿POR QUÉ OSCURECE TAN PRONTO?! | Barsik el Gato | Dibujos animados para niños | Episodio 56",
-    "🌙 ¿POR QUÉ OSCURECE TAN PRONTO?! | Barsik el Gato | Episodio 56"
-   ],
    "ar": [
     "🌙 لماذا يأتي الظلام مبكرا في الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 56",
     "🌙 لماذا يأتي الظلام مبكرا في الشتاء؟! | القط بارسيك | الحلقة 56"
    ],
+   "fr": [
+    "🌙 POURQUOI IL FAIT NUIT SI TÔT EN HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 56",
+    "🌙 POURQUOI IL FAIT NUIT SI TÔT EN HIVER ?! | Barsik le Chat | Épisode 56"
+   ],
+   "tr": [
+    "🌙 KIŞIN HAVA NEDEN ERKEN KARARIR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 56",
+    "🌙 KIŞIN HAVA NEDEN ERKEN KARARIR?! | Kedi Barsik | Bölüm 56"
+   ],
+   "pt": [
+    "🌙 POR QUE NO INVERNO ESCURECE TÃO CEDO?! | Barsik o Gato | Desenho animado infantil | Episódio 56",
+    "🌙 POR QUE NO INVERNO ESCURECE TÃO CEDO?! | Barsik o Gato | Episódio 56"
+   ],
+   "es": [
+    "🌙 ¿POR QUÉ OSCURECE TAN PRONTO?! | Barsik el Gato | Dibujos animados para niños | Episodio 56",
+    "🌙 ¿POR QUÉ OSCURECE TAN PRONTO?! | Barsik el Gato | Episodio 56"
+   ],
+   "hi": [
+    "🌙 ठंड में जल्दी अँधेरा क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 56",
+    "🌙 ठंड में जल्दी अँधेरा क्यों?! | बिल्ली बार्सिक | एपिसोड 56"
+   ],
    "ja": [
     "🌙 冬は、どうして、はやく、くらくなるの？！ | ねこのバルシク | 子供向けアニメ | 第56話",
     "🌙 冬は、どうして、はやく、くらくなるの？！ | ねこのバルシク | 第56話"
-   ],
-   "en": [
-    "🌙 WHY DOES IT GET DARK SO EARLY IN WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 56",
-    "🌙 WHY DOES IT GET DARK SO EARLY IN WINTER?! | Barsik the Cat | Episode 56"
    ]
   }
  },
  "ac83Nw1GKc8": {
   "title": "👅 ЯЗЫК ПРИЛИП К ЛОПАТКЕ?! Почему язык прилипает к железу | Кот Барсик | Новая серия 55",
   "loc": {
+   "de": [
+    "👅 ZUNGE KLEBT AN DER SCHAUFEL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 55",
+    "👅 ZUNGE KLEBT AN DER SCHAUFEL?! | Barsik der Kater | Folge 55"
+   ],
+   "es": [
+    "👅 ¿LA LENGUA PEGADA A LA PALA?! | Barsik el Gato | Dibujos animados para niños | Episodio 55",
+    "👅 ¿LA LENGUA PEGADA A LA PALA?! | Barsik el Gato | Episodio 55"
+   ],
+   "hi": [
+    "👅 जीभ फावड़े से चिपक गई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 55",
+    "👅 जीभ फावड़े से चिपक गई?! | बिल्ली बार्सिक | एपिसोड 55"
+   ],
+   "ar": [
+    "👅 اللسان التصق بالمجرفة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 55",
+    "👅 اللسان التصق بالمجرفة؟! | القط بارسيك | الحلقة 55"
+   ],
+   "pt": [
+    "👅 LÍNGUA GRUDADA NA PAZINHA?! | Barsik o Gato | Desenho animado infantil | Episódio 55",
+    "👅 LÍNGUA GRUDADA NA PAZINHA?! | Barsik o Gato | Episódio 55"
+   ],
+   "ja": [
+    "👅 べろが、スコップに、くっついた？！ | ねこのバルシク | 子供向けアニメ | 第55話",
+    "👅 べろが、スコップに、くっついた？！ | ねこのバルシク | 第55話"
+   ],
+   "tr": [
+    "👅 DİL KÜREĞE YAPIŞTI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 55",
+    "👅 DİL KÜREĞE YAPIŞTI?! | Kedi Barsik | Bölüm 55"
+   ],
    "id": [
     "👅 LIDAH MENEMPEL DI SEKOP?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 55",
     "👅 LIDAH MENEMPEL DI SEKOP?! | Kucing Barsik | Episode 55"
@@ -1251,74 +1279,22 @@
     "👅 TONGUE STUCK TO THE SHOVEL?! | Barsik the Cat | Cartoon for Kids | Episode 55",
     "👅 TONGUE STUCK TO THE SHOVEL?! | Barsik the Cat | Episode 55"
    ],
-   "pt": [
-    "👅 LÍNGUA GRUDADA NA PAZINHA?! | Barsik o Gato | Desenho animado infantil | Episódio 55",
-    "👅 LÍNGUA GRUDADA NA PAZINHA?! | Barsik o Gato | Episódio 55"
-   ],
-   "ar": [
-    "👅 اللسان التصق بالمجرفة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 55",
-    "👅 اللسان التصق بالمجرفة؟! | القط بارسيك | الحلقة 55"
-   ],
    "fr": [
     "👅 LA LANGUE COLLÉE À LA PELLE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 55",
     "👅 LA LANGUE COLLÉE À LA PELLE ?! | Barsik le Chat | Épisode 55"
-   ],
-   "hi": [
-    "👅 जीभ फावड़े से चिपक गई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 55",
-    "👅 जीभ फावड़े से चिपक गई?! | बिल्ली बार्सिक | एपिसोड 55"
-   ],
-   "es": [
-    "👅 ¿LA LENGUA PEGADA A LA PALA?! | Barsik el Gato | Dibujos animados para niños | Episodio 55",
-    "👅 ¿LA LENGUA PEGADA A LA PALA?! | Barsik el Gato | Episodio 55"
-   ],
-   "tr": [
-    "👅 DİL KÜREĞE YAPIŞTI?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 55",
-    "👅 DİL KÜREĞE YAPIŞTI?! | Kedi Barsik | Bölüm 55"
-   ],
-   "ja": [
-    "👅 べろが、スコップに、くっついた？！ | ねこのバルシク | 子供向けアニメ | 第55話",
-    "👅 べろが、スコップに、くっついた？！ | ねこのバルシク | 第55話"
-   ],
-   "de": [
-    "👅 ZUNGE KLEBT AN DER SCHAUFEL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 55",
-    "👅 ZUNGE KLEBT AN DER SCHAUFEL?! | Barsik der Kater | Folge 55"
    ]
   }
  },
  "4iqmjwGdLt4": {
   "title": "😊 ЩЁЧКИ-ПОМИДОРКИ?! Почему на морозе краснеют щёки | Кот Барсик | Новая серия 54",
   "loc": {
-   "ja": [
-    "😊 さむいと、どうして、ほっぺがあかくなるの？！ | ねこのバルシク | 子供向けアニメ | 第54話",
-    "😊 さむいと、どうして、ほっぺがあかくなるの？！ | ねこのバルシク | 第54話"
-   ],
-   "ar": [
-    "😊 لماذا تحمر الخدود في البرد؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 54",
-    "😊 لماذا تحمر الخدود في البرد؟! | القط بارسيك | الحلقة 54"
-   ],
-   "en": [
-    "😊 WHY DO CHEEKS TURN RED IN THE COLD?! | Barsik the Cat | Cartoon for Kids | Episode 54",
-    "😊 WHY DO CHEEKS TURN RED IN THE COLD?! | Barsik the Cat | Episode 54"
-   ],
-   "id": [
-    "😊 KENAPA PIPI JADI MERAH SAAT DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 54",
-    "😊 KENAPA PIPI JADI MERAH SAAT DINGIN?! | Kucing Barsik | Episode 54"
-   ],
-   "tr": [
-    "😊 SOĞUKTA YANAKLAR NEDEN KIZARIR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 54",
-    "😊 SOĞUKTA YANAKLAR NEDEN KIZARIR?! | Kedi Barsik | Bölüm 54"
-   ],
-   "es": [
-    "😊 ¿MEJILLAS ROJAS CON FRÍO? ¿POR QUÉ?! | Barsik el Gato | Dibujos animados para niños | Episodio 54",
-    "😊 ¿MEJILLAS ROJAS CON FRÍO? ¿POR QUÉ?! | Barsik el Gato | Episodio 54"
-   ],
    "hi": [
     "😊 ठंड में गाल लाल क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 54",
     "😊 ठंड में गाल लाल क्यों?! | बिल्ली बार्सिक | एपिसोड 54"
    ],
-   "fr": [
-    "😊 POURQUOI LE FROID ROUGIT LES JOUES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 54",
-    "😊 POURQUOI LE FROID ROUGIT LES JOUES ?! | Barsik le Chat | Épisode 54"
+   "ar": [
+    "😊 لماذا تحمر الخدود في البرد؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 54",
+    "😊 لماذا تحمر الخدود في البرد؟! | القط بارسيك | الحلقة 54"
    ],
    "pt": [
     "😊 BOCHECHA VERMELHA NO FRIO: POR QUÊ?! | Barsik o Gato | Desenho animado infantil | Episódio 54",
@@ -1327,51 +1303,75 @@
    "de": [
     "😊 WARUM WERDEN WANGEN BEI FROST ROT?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 54",
     "😊 WARUM WERDEN WANGEN BEI FROST ROT?! | Barsik der Kater | Folge 54"
+   ],
+   "ja": [
+    "😊 さむいと、どうして、ほっぺがあかくなるの？！ | ねこのバルシク | 子供向けアニメ | 第54話",
+    "😊 さむいと、どうして、ほっぺがあかくなるの？！ | ねこのバルシク | 第54話"
+   ],
+   "en": [
+    "😊 WHY DO CHEEKS TURN RED IN THE COLD?! | Barsik the Cat | Cartoon for Kids | Episode 54",
+    "😊 WHY DO CHEEKS TURN RED IN THE COLD?! | Barsik the Cat | Episode 54"
+   ],
+   "tr": [
+    "😊 SOĞUKTA YANAKLAR NEDEN KIZARIR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 54",
+    "😊 SOĞUKTA YANAKLAR NEDEN KIZARIR?! | Kedi Barsik | Bölüm 54"
+   ],
+   "fr": [
+    "😊 POURQUOI LE FROID ROUGIT LES JOUES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 54",
+    "😊 POURQUOI LE FROID ROUGIT LES JOUES ?! | Barsik le Chat | Épisode 54"
+   ],
+   "id": [
+    "😊 KENAPA PIPI JADI MERAH SAAT DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 54",
+    "😊 KENAPA PIPI JADI MERAH SAAT DINGIN?! | Kucing Barsik | Episode 54"
+   ],
+   "es": [
+    "😊 ¿MEJILLAS ROJAS CON FRÍO? ¿POR QUÉ?! | Barsik el Gato | Dibujos animados para niños | Episodio 54",
+    "😊 ¿MEJILLAS ROJAS CON FRÍO? ¿POR QUÉ?! | Barsik el Gato | Episodio 54"
    ]
   }
  },
  "kOTbOdRH-Dc": {
   "title": "🐟 КАК РЫБКИ ЗИМУЮТ ПОДО ЛЬДОМ?! Секрет ледяной крышки | Кот Барсик | Новая серия 53",
   "loc": {
-   "ar": [
-    "🐟 كيف تقضي الأسماك الشتاء تحت الجليد؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 53",
-    "🐟 كيف تقضي الأسماك الشتاء تحت الجليد؟! | القط بارسيك | الحلقة 53"
-   ],
-   "pt": [
-    "🐟 COMO OS PEIXES VIVEM SOB O GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 53",
-    "🐟 COMO OS PEIXES VIVEM SOB O GELO?! | Barsik o Gato | Episódio 53"
-   ],
-   "hi": [
-    "🐟 बर्फ़ के नीचे मछलियाँ कैसे?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 53",
-    "🐟 बर्फ़ के नीचे मछलियाँ कैसे?! | बिल्ली बार्सिक | एपिसोड 53"
-   ],
-   "id": [
-    "🐟 BAGAIMANA IKAN HIDUP DI BAWAH ES?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 53",
-    "🐟 BAGAIMANA IKAN HIDUP DI BAWAH ES?! | Kucing Barsik | Episode 53"
-   ],
-   "es": [
-    "🐟 ¿CÓMO VIVE EL PEZ BAJO EL HIELO?! | Barsik el Gato | Dibujos animados para niños | Episodio 53",
-    "🐟 ¿CÓMO VIVE EL PEZ BAJO EL HIELO?! | Barsik el Gato | Episodio 53"
-   ],
-   "ja": [
-    "🐟 おさかなは、こおりの下でどうしてるの？！ | ねこのバルシク | 子供向けアニメ | 第53話",
-    "🐟 おさかなは、こおりの下でどうしてるの？！ | ねこのバルシク | 第53話"
-   ],
-   "de": [
-    "🐟 WIE ÜBERWINTERN FISCHE UNTERM EIS?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 53",
-    "🐟 WIE ÜBERWINTERN FISCHE UNTERM EIS?! | Barsik der Kater | Folge 53"
+   "fr": [
+    "🐟 COMMENT VIT LE POISSON SOUS LA GLACE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 53",
+    "🐟 COMMENT VIT LE POISSON SOUS LA GLACE ?! | Barsik le Chat | Épisode 53"
    ],
    "tr": [
     "🐟 BALIKLAR BUZ ALTINDA NASIL YAŞAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 53",
     "🐟 BALIKLAR BUZ ALTINDA NASIL YAŞAR?! | Kedi Barsik | Bölüm 53"
    ],
-   "fr": [
-    "🐟 COMMENT VIT LE POISSON SOUS LA GLACE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 53",
-    "🐟 COMMENT VIT LE POISSON SOUS LA GLACE ?! | Barsik le Chat | Épisode 53"
+   "ar": [
+    "🐟 كيف تقضي الأسماك الشتاء تحت الجليد؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 53",
+    "🐟 كيف تقضي الأسماك الشتاء تحت الجليد؟! | القط بارسيك | الحلقة 53"
+   ],
+   "de": [
+    "🐟 WIE ÜBERWINTERN FISCHE UNTERM EIS?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 53",
+    "🐟 WIE ÜBERWINTERN FISCHE UNTERM EIS?! | Barsik der Kater | Folge 53"
+   ],
+   "pt": [
+    "🐟 COMO OS PEIXES VIVEM SOB O GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 53",
+    "🐟 COMO OS PEIXES VIVEM SOB O GELO?! | Barsik o Gato | Episódio 53"
+   ],
+   "id": [
+    "🐟 BAGAIMANA IKAN HIDUP DI BAWAH ES?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 53",
+    "🐟 BAGAIMANA IKAN HIDUP DI BAWAH ES?! | Kucing Barsik | Episode 53"
    ],
    "en": [
     "🐟 HOW DO FISH SPEND THE WINTER UNDER THE ICE?! | Barsik the Cat | Cartoon for Kids | Episode 53",
     "🐟 HOW DO FISH SPEND THE WINTER UNDER THE ICE?! | Barsik the Cat | Episode 53"
+   ],
+   "ja": [
+    "🐟 おさかなは、こおりの下でどうしてるの？！ | ねこのバルシク | 子供向けアニメ | 第53話",
+    "🐟 おさかなは、こおりの下でどうしてるの？！ | ねこのバルシク | 第53話"
+   ],
+   "es": [
+    "🐟 ¿CÓMO VIVE EL PEZ BAJO EL HIELO?! | Barsik el Gato | Dibujos animados para niños | Episodio 53",
+    "🐟 ¿CÓMO VIVE EL PEZ BAJO EL HIELO?! | Barsik el Gato | Episodio 53"
+   ],
+   "hi": [
+    "🐟 बर्फ़ के नीचे मछलियाँ कैसे?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 53",
+    "🐟 बर्फ़ के नीचे मछलियाँ कैसे?! | बिल्ली बार्सिक | एपिसोड 53"
    ]
   }
  },
@@ -1380,44 +1380,20 @@
   "loc": {
    "hi": [
     "🐱 बार्सिक बिल्ली — लगातार 5 एपिसोड! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून",
-    "🐱 बार्सिक बिल्ली — लगातार 5 एपिसोड! | बिल्ली बार्सिक"
+    "🐱 बार्सिक बिल्ली — लगातार 5 एपिसोड!"
    ]
   }
  },
  "qW_dRZiR-I0": {
   "title": "⛄ ПОЧЕМУ СНЕЖОК НЕ ЛЕПИТСЯ?! Секрет липкого снега | Кот Барсик | Новая серия 52",
   "loc": {
-   "tr": [
-    "⛄ KARTOPU NEDEN OLMUYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 52",
-    "⛄ KARTOPU NEDEN OLMUYOR?! | Kedi Barsik | Bölüm 52"
-   ],
-   "id": [
-    "⛄ KENAPA BOLA SALJU TAK MAU JADI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 52",
-    "⛄ KENAPA BOLA SALJU TAK MAU JADI?! | Kucing Barsik | Episode 52"
-   ],
    "ar": [
     "⛄ لماذا لا تتماسك كرة الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 52",
     "⛄ لماذا لا تتماسك كرة الثلج؟! | القط بارسيك | الحلقة 52"
    ],
-   "ja": [
-    "⛄ どうして雪がかたまらないの？！ | ねこのバルシク | 子供向けアニメ | 第52話",
-    "⛄ どうして雪がかたまらないの？！ | ねこのバルシク | 第52話"
-   ],
-   "pt": [
-    "⛄ POR QUE A NEVE NÃO GRUDA?! | Barsik o Gato | Desenho animado infantil | Episódio 52",
-    "⛄ POR QUE A NEVE NÃO GRUDA?! | Barsik o Gato | Episódio 52"
-   ],
-   "fr": [
-    "⛄ POURQUOI LA NEIGE NE COLLE PAS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 52",
-    "⛄ POURQUOI LA NEIGE NE COLLE PAS ?! | Barsik le Chat | Épisode 52"
-   ],
-   "es": [
-    "⛄ ¿POR QUÉ LA NIEVE NO SE PEGA?! | Barsik el Gato | Dibujos animados para niños | Episodio 52",
-    "⛄ ¿POR QUÉ LA NIEVE NO SE PEGA?! | Barsik el Gato | Episodio 52"
-   ],
-   "hi": [
-    "⛄ स्नोबॉल क्यों नहीं बनता?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 52",
-    "⛄ स्नोबॉल क्यों नहीं बनता?! | बिल्ली बार्सिक | एपिसोड 52"
+   "tr": [
+    "⛄ KARTOPU NEDEN OLMUYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 52",
+    "⛄ KARTOPU NEDEN OLMUYOR?! | Kedi Barsik | Bölüm 52"
    ],
    "en": [
     "⛄ WHY WON'T THE SNOWBALL STICK TOGETHER?! | Barsik the Cat | Cartoon for Kids | Episode 52",
@@ -1426,84 +1402,100 @@
    "de": [
     "⛄ WARUM HÄLT DER SCHNEEBALL NICHT?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 52",
     "⛄ WARUM HÄLT DER SCHNEEBALL NICHT?! | Barsik der Kater | Folge 52"
+   ],
+   "hi": [
+    "⛄ स्नोबॉल क्यों नहीं बनता?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 52",
+    "⛄ स्नोबॉल क्यों नहीं बनता?! | बिल्ली बार्सिक | एपिसोड 52"
+   ],
+   "pt": [
+    "⛄ POR QUE A NEVE NÃO GRUDA?! | Barsik o Gato | Desenho animado infantil | Episódio 52",
+    "⛄ POR QUE A NEVE NÃO GRUDA?! | Barsik o Gato | Episódio 52"
+   ],
+   "ja": [
+    "⛄ どうして雪がかたまらないの？！ | ねこのバルシク | 子供向けアニメ | 第52話",
+    "⛄ どうして雪がかたまらないの？！ | ねこのバルシク | 第52話"
+   ],
+   "es": [
+    "⛄ ¿POR QUÉ LA NIEVE NO SE PEGA?! | Barsik el Gato | Dibujos animados para niños | Episodio 52",
+    "⛄ ¿POR QUÉ LA NIEVE NO SE PEGA?! | Barsik el Gato | Episodio 52"
+   ],
+   "id": [
+    "⛄ KENAPA BOLA SALJU TAK MAU JADI?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 52",
+    "⛄ KENAPA BOLA SALJU TAK MAU JADI?! | Kucing Barsik | Episode 52"
+   ],
+   "fr": [
+    "⛄ POURQUOI LA NEIGE NE COLLE PAS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 52",
+    "⛄ POURQUOI LA NEIGE NE COLLE PAS ?! | Barsik le Chat | Épisode 52"
    ]
   }
  },
  "CnwRN2m3M60": {
   "title": "🌙 ПОЧЕМУ НОЧЬЮ НА СНЕГУ СВЕТЛО?! Секрет снежного зеркальца | Кот Барсик | Новая серия 51",
   "loc": {
+   "ar": [
+    "🌙 لماذا الثلج مضيء ليلا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 51",
+    "🌙 لماذا الثلج مضيء ليلا؟! | القط بارسيك | الحلقة 51"
+   ],
    "es": [
     "🌙 ¿POR QUÉ BRILLA LA NIEVE DE NOCHE?! | Barsik el Gato | Dibujos animados para niños | Episodio 51",
     "🌙 ¿POR QUÉ BRILLA LA NIEVE DE NOCHE?! | Barsik el Gato | Episodio 51"
-   ],
-   "tr": [
-    "🌙 GECE KAR NEDEN AYDINLIK?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 51",
-    "🌙 GECE KAR NEDEN AYDINLIK?! | Kedi Barsik | Bölüm 51"
-   ],
-   "ja": [
-    "🌙 どうして夜の雪はあかるいの？！ | ねこのバルシク | 子供向けアニメ | 第51話",
-    "🌙 どうして夜の雪はあかるいの？！ | ねこのバルシク | 第51話"
-   ],
-   "en": [
-    "🌙 WHY IS IT BRIGHT ON THE SNOW AT NIGHT?! | Barsik the Cat | Cartoon for Kids | Episode 51",
-    "🌙 WHY IS IT BRIGHT ON THE SNOW AT NIGHT?! | Barsik the Cat | Episode 51"
-   ],
-   "pt": [
-    "🌙 POR QUE À NOITE A NEVE FICA CLARA?! | Barsik o Gato | Desenho animado infantil | Episódio 51",
-    "🌙 POR QUE À NOITE A NEVE FICA CLARA?! | Barsik o Gato | Episódio 51"
    ],
    "fr": [
     "🌙 POURQUOI LA NEIGE EST CLAIRE LA NUIT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 51",
     "🌙 POURQUOI LA NEIGE EST CLAIRE LA NUIT ?! | Barsik le Chat | Épisode 51"
    ],
+   "id": [
+    "🌙 KENAPA SALJU TERANG SAAT MALAM?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 51",
+    "🌙 KENAPA SALJU TERANG SAAT MALAM?! | Kucing Barsik | Episode 51"
+   ],
+   "ja": [
+    "🌙 どうして夜の雪はあかるいの？！ | ねこのバルシク | 子供向けアニメ | 第51話",
+    "🌙 どうして夜の雪はあかるいの？！ | ねこのバルシク | 第51話"
+   ],
    "de": [
     "🌙 WARUM IST SCHNEE NACHTS HELL?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 51",
     "🌙 WARUM IST SCHNEE NACHTS HELL?! | Barsik der Kater | Folge 51"
    ],
-   "id": [
-    "🌙 KENAPA SALJU TERANG SAAT MALAM?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 51",
-    "🌙 KENAPA SALJU TERANG SAAT MALAM?! | Kucing Barsik | Episode 51"
+   "pt": [
+    "🌙 POR QUE À NOITE A NEVE FICA CLARA?! | Barsik o Gato | Desenho animado infantil | Episódio 51",
+    "🌙 POR QUE À NOITE A NEVE FICA CLARA?! | Barsik o Gato | Episódio 51"
    ],
    "hi": [
     "🌙 रात में बर्फ़ उजली क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 51",
     "🌙 रात में बर्फ़ उजली क्यों?! | बिल्ली बार्सिक | एपिसोड 51"
    ],
-   "ar": [
-    "🌙 لماذا الثلج مضيء ليلا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 51",
-    "🌙 لماذا الثلج مضيء ليلا؟! | القط بارسيك | الحلقة 51"
+   "tr": [
+    "🌙 GECE KAR NEDEN AYDINLIK?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 51",
+    "🌙 GECE KAR NEDEN AYDINLIK?! | Kedi Barsik | Bölüm 51"
+   ],
+   "en": [
+    "🌙 WHY IS IT BRIGHT ON THE SNOW AT NIGHT?! | Barsik the Cat | Cartoon for Kids | Episode 51",
+    "🌙 WHY IS IT BRIGHT ON THE SNOW AT NIGHT?! | Barsik the Cat | Episode 51"
    ]
   }
  },
  "oKWEKeG0Meg": {
   "title": "🐰 ПОЧЕМУ ФИЛЮ НЕ ВИДНО НА СНЕГУ?! Секрет белой шубки | Кот Барсик | Новая серия 50",
   "loc": {
-   "pt": [
-    "🐰 POR QUE NÃO DÁ PRA VER O FILYA NA NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 50",
-    "🐰 POR QUE NÃO DÁ PRA VER O FILYA NA NEVE?! | Barsik o Gato | Episódio 50"
-   ],
-   "id": [
-    "🐰 KENAPA FILYA TAK KELIHATAN DI SALJU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 50",
-    "🐰 KENAPA FILYA TAK KELIHATAN DI SALJU?! | Kucing Barsik | Episode 50"
-   ],
-   "hi": [
-    "🐰 फ़िल्या बर्फ़ पर क्यों गुम?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 50",
-    "🐰 फ़िल्या बर्फ़ पर क्यों गुम?! | बिल्ली बार्सिक | एपिसोड 50"
+   "ja": [
+    "🐰 どうして雪の上のフィーリャは見えないの？！ | ねこのバルシク | 子供向けアニメ | 第50話",
+    "🐰 どうして雪の上のフィーリャは見えないの？！ | ねこのバルシク | 第50話"
    ],
    "fr": [
     "🐰 POURQUOI FILYA DISPARAÎT SUR LA NEIGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 50",
     "🐰 POURQUOI FILYA DISPARAÎT SUR LA NEIGE ?! | Barsik le Chat | Épisode 50"
    ],
-   "en": [
-    "🐰 WHY CAN'T WE SEE FILYA ON THE SNOW?! | Barsik the Cat | Cartoon for Kids | Episode 50",
-    "🐰 WHY CAN'T WE SEE FILYA ON THE SNOW?! | Barsik the Cat | Episode 50"
+   "pt": [
+    "🐰 POR QUE NÃO DÁ PRA VER O FILYA NA NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 50",
+    "🐰 POR QUE NÃO DÁ PRA VER O FILYA NA NEVE?! | Barsik o Gato | Episódio 50"
    ],
-   "ar": [
-    "🐰 لماذا لا نرى فيليا على الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 50",
-    "🐰 لماذا لا نرى فيليا على الثلج؟! | القط بارسيك | الحلقة 50"
+   "hi": [
+    "🐰 फ़िल्या बर्फ़ पर क्यों गुम?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 50",
+    "🐰 फ़िल्या बर्फ़ पर क्यों गुम?! | बिल्ली बार्सिक | एपिसोड 50"
    ],
-   "ja": [
-    "🐰 どうして雪の上のフィーリャは見えないの？！ | ねこのバルシク | 子供向けアニメ | 第50話",
-    "🐰 どうして雪の上のフィーリャは見えないの？！ | ねこのバルシク | 第50話"
+   "tr": [
+    "🐰 FİLYA KARDA NEDEN GÖRÜNMÜYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 50",
+    "🐰 FİLYA KARDA NEDEN GÖRÜNMÜYOR?! | Kedi Barsik | Bölüm 50"
    ],
    "de": [
     "🐰 WARUM VERSCHWINDET FILYA IM SCHNEE?! | Barsik der Kater | Zeichentrickfilme für Kinder | Folge 50",
@@ -1513,54 +1505,62 @@
     "🐰 ¿POR QUÉ NO SE VE A FILYA?! | Barsik el Gato | Dibujos animados para niños | Episodio 50",
     "🐰 ¿POR QUÉ NO SE VE A FILYA?! | Barsik el Gato | Episodio 50"
    ],
-   "tr": [
-    "🐰 FİLYA KARDA NEDEN GÖRÜNMÜYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 50",
-    "🐰 FİLYA KARDA NEDEN GÖRÜNMÜYOR?! | Kedi Barsik | Bölüm 50"
+   "id": [
+    "🐰 KENAPA FILYA TAK KELIHATAN DI SALJU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 50",
+    "🐰 KENAPA FILYA TAK KELIHATAN DI SALJU?! | Kucing Barsik | Episode 50"
+   ],
+   "ar": [
+    "🐰 لماذا لا نرى فيليا على الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 50",
+    "🐰 لماذا لا نرى فيليا على الثلج؟! | القط بارسيك | الحلقة 50"
+   ],
+   "en": [
+    "🐰 WHY CAN'T WE SEE FILYA ON THE SNOW?! | Barsik the Cat | Cartoon for Kids | Episode 50",
+    "🐰 WHY CAN'T WE SEE FILYA ON THE SNOW?! | Barsik the Cat | Episode 50"
    ]
   }
  },
  "PBqimKedpAA": {
   "title": "🐻 ПОЧЕМУ МЕДВЕДИ СПЯТ ВСЮ ЗИМУ?! Секрет берлоги | Кот Барсик | Новая серия 49",
   "loc": {
-   "fr": [
-    "🐻 POURQUOI L'OURS DORT TOUT L'HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 49",
-    "🐻 POURQUOI L'OURS DORT TOUT L'HIVER ?! | Barsik le Chat | Épisode 49"
-   ],
-   "ja": [
-    "🐻 どうしてクマは冬じゅうねむるの？！ | ねこのバルシク | 子供向けアニメ | 第49話",
-    "🐻 どうしてクマは冬じゅうねむるの？！ | ねこのバルシク | 第49話"
-   ],
-   "ar": [
-    "🐻 لماذا تنام الدببة طوال الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 49",
-    "🐻 لماذا تنام الدببة طوال الشتاء؟! | القط بارسيك | الحلقة 49"
-   ],
-   "hi": [
-    "🐻 भालू सर्दी भर क्यों सोते?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 49",
-    "🐻 भालू सर्दी भर क्यों सोते?! | बिल्ली बार्सिक | एपिसोड 49"
-   ],
-   "en": [
-    "🐻 WHY DO BEARS SLEEP ALL WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 49",
-    "🐻 WHY DO BEARS SLEEP ALL WINTER?! | Barsik the Cat | Episode 49"
-   ],
-   "id": [
-    "🐻 KENAPA BERUANG TIDUR DI MUSIM DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 49",
-    "🐻 KENAPA BERUANG TIDUR DI MUSIM DINGIN?! | Kucing Barsik | Episode 49"
-   ],
    "es": [
     "🐻 ¿POR QUÉ LOS OSOS HIBERNAN?! | Barsik el Gato | Dibujos animados para niños | Episodio 49",
     "🐻 ¿POR QUÉ LOS OSOS HIBERNAN?! | Barsik el Gato | Episodio 49"
-   ],
-   "tr": [
-    "🐻 AYILAR KIŞIN NEDEN UYUR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 49",
-    "🐻 AYILAR KIŞIN NEDEN UYUR?! | Kedi Barsik | Bölüm 49"
    ],
    "pt": [
     "🐻 POR QUE O URSO DORME O INVERNO TODO?! | Barsik o Gato | Desenho animado infantil | Episódio 49",
     "🐻 POR QUE O URSO DORME O INVERNO TODO?! | Barsik o Gato | Episódio 49"
    ],
+   "id": [
+    "🐻 KENAPA BERUANG TIDUR DI MUSIM DINGIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 49",
+    "🐻 KENAPA BERUANG TIDUR DI MUSIM DINGIN?! | Kucing Barsik | Episode 49"
+   ],
+   "en": [
+    "🐻 WHY DO BEARS SLEEP ALL WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 49",
+    "🐻 WHY DO BEARS SLEEP ALL WINTER?! | Barsik the Cat | Episode 49"
+   ],
+   "ja": [
+    "🐻 どうしてクマは冬じゅうねむるの？！ | ねこのバルシク | 子供向けアニメ | 第49話",
+    "🐻 どうしてクマは冬じゅうねむるの？！ | ねこのバルシク | 第49話"
+   ],
+   "hi": [
+    "🐻 भालू सर्दी भर क्यों सोते?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 49",
+    "🐻 भालू सर्दी भर क्यों सोते?! | बिल्ली बार्सिक | एपिसोड 49"
+   ],
    "de": [
     "🐻 WARUM SCHLAFEN BÄREN DEN GANZEN WINTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 49",
     "🐻 WARUM SCHLAFEN BÄREN DEN GANZEN WINTER?! | Barsik der Kater | Folge 49"
+   ],
+   "tr": [
+    "🐻 AYILAR KIŞIN NEDEN UYUR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 49",
+    "🐻 AYILAR KIŞIN NEDEN UYUR?! | Kedi Barsik | Bölüm 49"
+   ],
+   "fr": [
+    "🐻 POURQUOI L'OURS DORT TOUT L'HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 49",
+    "🐻 POURQUOI L'OURS DORT TOUT L'HIVER ?! | Barsik le Chat | Épisode 49"
+   ],
+   "ar": [
+    "🐻 لماذا تنام الدببة طوال الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 49",
+    "🐻 لماذا تنام الدببة طوال الشتاء؟! | القط بارسيك | الحلقة 49"
    ]
   }
  },
@@ -1571,78 +1571,58 @@
     "⛸️ KENAPA ES LICIN?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 48",
     "⛸️ KENAPA ES LICIN?! | Kucing Barsik | Episode 48"
    ],
-   "en": [
-    "⛸️ WHY IS ICE SLIPPERY?! | Barsik the Cat | Cartoon for Kids | Episode 48",
-    "⛸️ WHY IS ICE SLIPPERY?! | Barsik the Cat | Episode 48"
-   ],
-   "es": [
-    "⛸️ ¿POR QUÉ EL HIELO RESBALA?! | Barsik el Gato | Dibujos animados para niños | Episodio 48",
-    "⛸️ ¿POR QUÉ EL HIELO RESBALA?! | Barsik el Gato | Episodio 48"
-   ],
-   "ja": [
-    "⛸️ どうしてこおりはすべるの？！ | ねこのバルシク | 子供向けアニメ | 第48話",
-    "⛸️ どうしてこおりはすべるの？！ | ねこのバルシク | 第48話"
+   "fr": [
+    "⛸️ POURQUOI LA GLACE GLISSE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 48",
+    "⛸️ POURQUOI LA GLACE GLISSE ?! | Barsik le Chat | Épisode 48"
    ],
    "de": [
     "⛸️ WARUM IST EIS RUTSCHIG?! | Barsik der Kater | Zeichentrick für Kinder | Folge 48",
     "⛸️ WARUM IST EIS RUTSCHIG?! | Barsik der Kater | Folge 48"
    ],
-   "tr": [
-    "⛸️ BUZ NEDEN KAYGAN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 48",
-    "⛸️ BUZ NEDEN KAYGAN?! | Kedi Barsik | Bölüm 48"
+   "es": [
+    "⛸️ ¿POR QUÉ EL HIELO RESBALA?! | Barsik el Gato | Dibujos animados para niños | Episodio 48",
+    "⛸️ ¿POR QUÉ EL HIELO RESBALA?! | Barsik el Gato | Episodio 48"
    ],
-   "fr": [
-    "⛸️ POURQUOI LA GLACE GLISSE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 48",
-    "⛸️ POURQUOI LA GLACE GLISSE ?! | Barsik le Chat | Épisode 48"
-   ],
-   "ar": [
-    "⛸️ لماذا الجليد زلق؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 48",
-    "⛸️ لماذا الجليد زلق؟! | القط بارسيك | الحلقة 48"
+   "pt": [
+    "⛸️ POR QUE O GELO ESCORREGA?! | Barsik o Gato | Desenho animado infantil | Episódio 48",
+    "⛸️ POR QUE O GELO ESCORREGA?! | Barsik o Gato | Episódio 48"
    ],
    "hi": [
     "⛸️ बर्फ़ फिसलन भरी क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 48",
     "⛸️ बर्फ़ फिसलन भरी क्यों?! | बिल्ली बार्सिक | एपिसोड 48"
    ],
-   "pt": [
-    "⛸️ POR QUE O GELO ESCORREGA?! | Barsik o Gato | Desenho animado infantil | Episódio 48",
-    "⛸️ POR QUE O GELO ESCORREGA?! | Barsik o Gato | Episódio 48"
+   "tr": [
+    "⛸️ BUZ NEDEN KAYGAN?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 48",
+    "⛸️ BUZ NEDEN KAYGAN?! | Kedi Barsik | Bölüm 48"
+   ],
+   "ja": [
+    "⛸️ どうしてこおりはすべるの？！ | ねこのバルシク | 子供向けアニメ | 第48話",
+    "⛸️ どうしてこおりはすべるの？！ | ねこのバルシク | 第48話"
+   ],
+   "ar": [
+    "⛸️ لماذا الجليد زلق؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 48",
+    "⛸️ لماذا الجليد زلق؟! | القط بارسيك | الحلقة 48"
+   ],
+   "en": [
+    "⛸️ WHY IS ICE SLIPPERY?! | Barsik the Cat | Cartoon for Kids | Episode 48",
+    "⛸️ WHY IS ICE SLIPPERY?! | Barsik the Cat | Episode 48"
    ]
   }
  },
  "mOl0L5wygJM": {
   "title": "🧊 ПОЧЕМУ СНЕГ БЕЛЫЙ?! А лёд — прозрачный | Кот Барсик | Новая серия 47",
   "loc": {
-   "pt": [
-    "🧊 POR QUE A NEVE É BRANCA?! | Barsik o Gato | Desenho animado infantil | Episódio 47",
-    "🧊 POR QUE A NEVE É BRANCA?! | Barsik o Gato | Episódio 47"
-   ],
    "id": [
     "🧊 KENAPA SALJU PUTIH?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 47",
     "🧊 KENAPA SALJU PUTIH?! | Kucing Barsik | Episode 47"
-   ],
-   "fr": [
-    "🧊 POURQUOI LA NEIGE EST BLANCHE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 47",
-    "🧊 POURQUOI LA NEIGE EST BLANCHE ?! | Barsik le Chat | Épisode 47"
-   ],
-   "ja": [
-    "🧊 どうして雪は白いの？！ | ねこのバルシク | 子供向けアニメ | 第47話",
-    "🧊 どうして雪は白いの？！ | ねこのバルシク | 第47話"
-   ],
-   "es": [
-    "🧊 ¿POR QUÉ LA NIEVE ES BLANCA?! | Barsik el Gato | Dibujos animados para niños | Episodio 47",
-    "🧊 ¿POR QUÉ LA NIEVE ES BLANCA?! | Barsik el Gato | Episodio 47"
-   ],
-   "hi": [
-    "🧊 बर्फ़ के फाहे सफ़ेद क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 47",
-    "🧊 बर्फ़ के फाहे सफ़ेद क्यों?! | बिल्ली बार्सिक | एपिसोड 47"
    ],
    "de": [
     "🧊 WARUM IST SCHNEE WEISS?! | Barsik der Kater | Zeichentrick für Kinder | Folge 47",
     "🧊 WARUM IST SCHNEE WEISS?! | Barsik der Kater | Folge 47"
    ],
-   "en": [
-    "🧊 WHY IS SNOW WHITE?! | Barsik the Cat | Cartoon for Kids | Episode 47",
-    "🧊 WHY IS SNOW WHITE?! | Barsik the Cat | Episode 47"
+   "ja": [
+    "🧊 どうして雪は白いの？！ | ねこのバルシク | 子供向けアニメ | 第47話",
+    "🧊 どうして雪は白いの？！ | ねこのバルシク | 第47話"
    ],
    "tr": [
     "🧊 KAR NEDEN BEYAZ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 47",
@@ -1651,6 +1631,26 @@
    "ar": [
     "🧊 لماذا الثلج أبيض؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 47",
     "🧊 لماذا الثلج أبيض؟! | القط بارسيك | الحلقة 47"
+   ],
+   "en": [
+    "🧊 WHY IS SNOW WHITE?! | Barsik the Cat | Cartoon for Kids | Episode 47",
+    "🧊 WHY IS SNOW WHITE?! | Barsik the Cat | Episode 47"
+   ],
+   "hi": [
+    "🧊 बर्फ़ के फाहे सफ़ेद क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 47",
+    "🧊 बर्फ़ के फाहे सफ़ेद क्यों?! | बिल्ली बार्सिक | एपिसोड 47"
+   ],
+   "fr": [
+    "🧊 POURQUOI LA NEIGE EST BLANCHE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 47",
+    "🧊 POURQUOI LA NEIGE EST BLANCHE ?! | Barsik le Chat | Épisode 47"
+   ],
+   "pt": [
+    "🧊 POR QUE A NEVE É BRANCA?! | Barsik o Gato | Desenho animado infantil | Episódio 47",
+    "🧊 POR QUE A NEVE É BRANCA?! | Barsik o Gato | Episódio 47"
+   ],
+   "es": [
+    "🧊 ¿POR QUÉ LA NIEVE ES BLANCA?! | Barsik el Gato | Dibujos animados para niños | Episodio 47",
+    "🧊 ¿POR QUÉ LA NIEVE ES BLANCA?! | Barsik el Gato | Episodio 47"
    ]
   }
  },
@@ -1659,36 +1659,40 @@
   "loc": {
    "hi": [
     "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड! | Billi wala cartoon | Hindi Cartoon",
-    "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड! | बिल्ली बार्सिक"
+    "🐱 बार्सिक बिल्ली — लगातार 3 एपिसोड!"
    ]
   }
  },
  "G7YItNr4L7M": {
   "title": "☁️ ПОЧЕМУ ИЗО РТА ИДЁТ ПАР?! Секрет зимнего облачка | Кот Барсик | Новая серия 46",
   "loc": {
-   "ar": [
-    "☁️ لماذا يخرج البخار من الفم؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 46",
-    "☁️ لماذا يخرج البخار من الفم؟! | القط بارسيك | الحلقة 46"
+   "en": [
+    "☁️ WHY DOES STEAM COME OUT OF OUR MOUTHS?! | Barsik the Cat | Cartoon for Kids | Episode 46",
+    "☁️ WHY DOES STEAM COME OUT OF OUR MOUTHS?! | Barsik the Cat | Episode 46"
+   ],
+   "hi": [
+    "☁️ मुँह से भाप क्यों आती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 46",
+    "☁️ मुँह से भाप क्यों आती है?! | बिल्ली बार्सिक | एपिसोड 46"
+   ],
+   "fr": [
+    "☁️ POURQUOI ON FAIT DE LA VAPEUR L'HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 46",
+    "☁️ POURQUOI ON FAIT DE LA VAPEUR L'HIVER ?! | Barsik le Chat | Épisode 46"
+   ],
+   "id": [
+    "☁️ KENAPA KELUAR UAP DARI MULUT?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 46",
+    "☁️ KENAPA KELUAR UAP DARI MULUT?! | Kucing Barsik | Episode 46"
    ],
    "pt": [
     "☁️ POR QUE SAI VAPOR DA BOCA NO INVERNO?! | Barsik o Gato | Desenho animado infantil | Episódio 46",
     "☁️ POR QUE SAI VAPOR DA BOCA NO INVERNO?! | Barsik o Gato | Episódio 46"
    ],
-   "en": [
-    "☁️ WHY DOES STEAM COME OUT OF OUR MOUTHS?! | Barsik the Cat | Cartoon for Kids | Episode 46",
-    "☁️ WHY DOES STEAM COME OUT OF OUR MOUTHS?! | Barsik the Cat | Episode 46"
-   ],
-   "ja": [
-    "☁️ どうして冬はいきが白いの？！ | ねこのバルシク | 子供向けアニメ | 第46話",
-    "☁️ どうして冬はいきが白いの？！ | ねこのバルシク | 第46話"
-   ],
    "es": [
     "☁️ ¿POR QUÉ SALE VAPOR DE LA BOCA?! | Barsik el Gato | Dibujos animados para niños | Episodio 46",
     "☁️ ¿POR QUÉ SALE VAPOR DE LA BOCA?! | Barsik el Gato | Episodio 46"
    ],
-   "fr": [
-    "☁️ POURQUOI ON FAIT DE LA VAPEUR L'HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 46",
-    "☁️ POURQUOI ON FAIT DE LA VAPEUR L'HIVER ?! | Barsik le Chat | Épisode 46"
+   "ja": [
+    "☁️ どうして冬はいきが白いの？！ | ねこのバルシク | 子供向けアニメ | 第46話",
+    "☁️ どうして冬はいきが白いの？！ | ねこのバルシク | 第46話"
    ],
    "tr": [
     "☁️ KIŞIN AĞIZDAN NEDEN BUHAR ÇIKAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 46",
@@ -1698,13 +1702,9 @@
     "☁️ WARUM KOMMT DAMPF AUS DEM MUND?! | Barsik der Kater | Zeichentrick für Kinder | Folge 46",
     "☁️ WARUM KOMMT DAMPF AUS DEM MUND?! | Barsik der Kater | Folge 46"
    ],
-   "hi": [
-    "☁️ मुँह से भाप क्यों आती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 46",
-    "☁️ मुँह से भाप क्यों आती है?! | बिल्ली बार्सिक | एपिसोड 46"
-   ],
-   "id": [
-    "☁️ KENAPA KELUAR UAP DARI MULUT?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 46",
-    "☁️ KENAPA KELUAR UAP DARI MULUT?! | Kucing Barsik | Episode 46"
+   "ar": [
+    "☁️ لماذا يخرج البخار من الفم؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 46",
+    "☁️ لماذا يخرج البخار من الفم؟! | القط بارسيك | الحلقة 46"
    ]
   }
  },
@@ -1713,7 +1713,7 @@
   "loc": {
    "hi": [
     "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! बर्फ़, पाला, स्नोफ़्लेक, स्लेज और तारे | Billi wala cartoon",
-    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! बर्फ़, पाला, स्नोफ़्लेक, स्लेज और तारे | बिल्ली बार्सिक"
+    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! बर्फ़, पाला, स्नोफ़्लेक, स्लेज और तारे"
    ]
   }
  },
@@ -1724,6 +1724,10 @@
     "🌲 WHY IS THE FIR TREE GREEN IN WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 45",
     "🌲 WHY IS THE FIR TREE GREEN IN WINTER?! | Barsik the Cat | Episode 45"
    ],
+   "pt": [
+    "🌲 POR QUE O PINHEIRO É VERDE NO INVERNO?! | Barsik o Gato | Desenho animado infantil | Episódio 45",
+    "🌲 POR QUE O PINHEIRO É VERDE NO INVERNO?! | Barsik o Gato | Episódio 45"
+   ],
    "de": [
     "🌲 WARUM IST DIE TANNE IM WINTER GRÜN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 45",
     "🌲 WARUM IST DIE TANNE IM WINTER GRÜN?! | Barsik der Kater | Folge 45"
@@ -1732,62 +1736,54 @@
     "🌲 सर्दी में देवदार हरा क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 45",
     "🌲 सर्दी में देवदार हरा क्यों?! | बिल्ली बार्सिक | एपिसोड 45"
    ],
+   "id": [
+    "🌲 KENAPA CEMARA TETAP HIJAU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 45",
+    "🌲 KENAPA CEMARA TETAP HIJAU?! | Kucing Barsik | Episode 45"
+   ],
    "ar": [
     "🌲 لماذا الصنوبرة خضراء في الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 45",
     "🌲 لماذا الصنوبرة خضراء في الشتاء؟! | القط بارسيك | الحلقة 45"
-   ],
-   "fr": [
-    "🌲 POURQUOI LE SAPIN RESTE VERT EN HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 45",
-    "🌲 POURQUOI LE SAPIN RESTE VERT EN HIVER ?! | Barsik le Chat | Épisode 45"
-   ],
-   "es": [
-    "🌲 ¿POR QUÉ EL ABETO SIGUE VERDE?! | Barsik el Gato | Dibujos animados para niños | Episodio 45",
-    "🌲 ¿POR QUÉ EL ABETO SIGUE VERDE?! | Barsik el Gato | Episodio 45"
    ],
    "tr": [
     "🌲 ÇAM KIŞIN NEDEN YEŞİL?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 45",
     "🌲 ÇAM KIŞIN NEDEN YEŞİL?! | Kedi Barsik | Bölüm 45"
    ],
-   "pt": [
-    "🌲 POR QUE O PINHEIRO É VERDE NO INVERNO?! | Barsik o Gato | Desenho animado infantil | Episódio 45",
-    "🌲 POR QUE O PINHEIRO É VERDE NO INVERNO?! | Barsik o Gato | Episódio 45"
+   "fr": [
+    "🌲 POURQUOI LE SAPIN RESTE VERT EN HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 45",
+    "🌲 POURQUOI LE SAPIN RESTE VERT EN HIVER ?! | Barsik le Chat | Épisode 45"
    ],
    "ja": [
     "🌲 どうしてモミの木は冬もみどりなの？！ | ねこのバルシク | 子供向けアニメ | 第45話",
     "🌲 どうしてモミの木は冬もみどりなの？！ | ねこのバルシク | 第45話"
    ],
-   "id": [
-    "🌲 KENAPA CEMARA TETAP HIJAU?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 45",
-    "🌲 KENAPA CEMARA TETAP HIJAU?! | Kucing Barsik | Episode 45"
+   "es": [
+    "🌲 ¿POR QUÉ EL ABETO SIGUE VERDE?! | Barsik el Gato | Dibujos animados para niños | Episodio 45",
+    "🌲 ¿POR QUÉ EL ABETO SIGUE VERDE?! | Barsik el Gato | Episodio 45"
    ]
   }
  },
  "-SxEYxI4XyM": {
   "title": "🐾 ПОЧЕМУ СНЕГ СКРИПИТ?! Секрет морозного скрипа | Кот Барсик | Новая серия 44",
   "loc": {
-   "id": [
-    "🐾 KENAPA SALJU BERDERIT?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 44",
-    "🐾 KENAPA SALJU BERDERIT?! | Kucing Barsik | Episode 44"
-   ],
-   "hi": [
-    "🐾 बर्फ़ क्यों चरमराती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 44",
-    "🐾 बर्फ़ क्यों चरमराती है?! | बिल्ली बार्सिक | एपिसोड 44"
-   ],
-   "en": [
-    "🐾 WHY DOES SNOW CREAK?! | Barsik the Cat | Cartoon for Kids | Episode 44",
-    "🐾 WHY DOES SNOW CREAK?! | Barsik the Cat | Episode 44"
-   ],
-   "es": [
-    "🐾 ¿POR QUÉ CRUJE LA NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 44",
-    "🐾 ¿POR QUÉ CRUJE LA NIEVE?! | Barsik el Gato | Episodio 44"
+   "pt": [
+    "🐾 POR QUE A NEVE RANGE?! | Barsik o Gato | Desenho animado infantil | Episódio 44",
+    "🐾 POR QUE A NEVE RANGE?! | Barsik o Gato | Episódio 44"
    ],
    "fr": [
     "🐾 POURQUOI LA NEIGE CRISSE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 44",
     "🐾 POURQUOI LA NEIGE CRISSE ?! | Barsik le Chat | Épisode 44"
    ],
-   "pt": [
-    "🐾 POR QUE A NEVE RANGE?! | Barsik o Gato | Desenho animado infantil | Episódio 44",
-    "🐾 POR QUE A NEVE RANGE?! | Barsik o Gato | Episódio 44"
+   "tr": [
+    "🐾 KAR NEDEN GICIRDAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 44",
+    "🐾 KAR NEDEN GICIRDAR?! | Kedi Barsik | Bölüm 44"
+   ],
+   "ja": [
+    "🐾 どうして雪はキュッキュッて鳴るの？！ | ねこのバルシク | 子供向けアニメ | 第44話",
+    "🐾 どうして雪はキュッキュッて鳴るの？！ | ねこのバルシク | 第44話"
+   ],
+   "id": [
+    "🐾 KENAPA SALJU BERDERIT?! | Kucing Barsik | Kartun Anak Bahasa Indonesia | Episode 44",
+    "🐾 KENAPA SALJU BERDERIT?! | Kucing Barsik | Episode 44"
    ],
    "de": [
     "🐾 WARUM KNIRSCHT DER SCHNEE?! | Barsik der Kater | Zeichentrick für Kinder | Folge 44",
@@ -1797,19 +1793,35 @@
     "🐾 لماذا يطقطق الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 44",
     "🐾 لماذا يطقطق الثلج؟! | القط بارسيك | الحلقة 44"
    ],
-   "ja": [
-    "🐾 どうして雪はキュッキュッて鳴るの？！ | ねこのバルシク | 子供向けアニメ | 第44話",
-    "🐾 どうして雪はキュッキュッて鳴るの？！ | ねこのバルシク | 第44話"
+   "en": [
+    "🐾 WHY DOES SNOW CREAK?! | Barsik the Cat | Cartoon for Kids | Episode 44",
+    "🐾 WHY DOES SNOW CREAK?! | Barsik the Cat | Episode 44"
    ],
-   "tr": [
-    "🐾 KAR NEDEN GICIRDAR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 44",
-    "🐾 KAR NEDEN GICIRDAR?! | Kedi Barsik | Bölüm 44"
+   "es": [
+    "🐾 ¿POR QUÉ CRUJE LA NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 44",
+    "🐾 ¿POR QUÉ CRUJE LA NIEVE?! | Barsik el Gato | Episodio 44"
+   ],
+   "hi": [
+    "🐾 बर्फ़ क्यों चरमराती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 44",
+    "🐾 बर्फ़ क्यों चरमराती है?! | बिल्ली बार्सिक | एपिसोड 44"
    ]
   }
  },
  "Y2dZtLjoXKI": {
   "title": "🦋 БАБОЧКА ЗИМОЙ?! Куда прячутся бабочки | Кот Барсик | Новая серия 43",
   "loc": {
+   "tr": [
+    "🦋 KIŞIN KELEBEK Mİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 43",
+    "🦋 KIŞIN KELEBEK Mİ?! | Kedi Barsik | Bölüm 43"
+   ],
+   "de": [
+    "🦋 EIN SCHMETTERLING IM WINTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 43",
+    "🦋 EIN SCHMETTERLING IM WINTER?! | Barsik der Kater | Folge 43"
+   ],
+   "ja": [
+    "🦋 冬にちょうちょ？！ | ねこのバルシク | 子供向けアニメ | 第43話",
+    "🦋 冬にちょうちょ？！ | ねこのバルシク | 第43話"
+   ],
    "es": [
     "🦋 ¿UNA MARIPOSA EN INVIERNO?! | Barsik el Gato | Dibujos animados para niños | Episodio 43",
     "🦋 ¿UNA MARIPOSA EN INVIERNO?! | Barsik el Gato | Episodio 43"
@@ -1818,21 +1830,13 @@
     "🦋 A BUTTERFLY IN WINTER?! | Barsik the Cat | Cartoon for Kids | Episode 43",
     "🦋 A BUTTERFLY IN WINTER?! | Barsik the Cat | Episode 43"
    ],
-   "ja": [
-    "🦋 冬にちょうちょ？！ | ねこのバルシク | 子供向けアニメ | 第43話",
-    "🦋 冬にちょうちょ？！ | ねこのバルシク | 第43話"
-   ],
-   "de": [
-    "🦋 EIN SCHMETTERLING IM WINTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 43",
-    "🦋 EIN SCHMETTERLING IM WINTER?! | Barsik der Kater | Folge 43"
+   "pt": [
+    "🦋 UMA BORBOLETA NO INVERNO?! | Barsik o Gato | Desenho animado infantil | Episódio 43",
+    "🦋 UMA BORBOLETA NO INVERNO?! | Barsik o Gato | Episódio 43"
    ],
    "hi": [
     "🦋 सर्दी में तितली?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 43",
     "🦋 सर्दी में तितली?! | बिल्ली बार्सिक | एपिसोड 43"
-   ],
-   "tr": [
-    "🦋 KIŞIN KELEBEK Mİ?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 43",
-    "🦋 KIŞIN KELEBEK Mİ?! | Kedi Barsik | Bölüm 43"
    ],
    "ar": [
     "🦋 فراشة في الشتاء؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 43",
@@ -1841,23 +1845,15 @@
    "fr": [
     "🦋 UN PAPILLON EN HIVER ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 43",
     "🦋 UN PAPILLON EN HIVER ?! | Barsik le Chat | Épisode 43"
-   ],
-   "pt": [
-    "🦋 UMA BORBOLETA NO INVERNO?! | Barsik o Gato | Desenho animado infantil | Episódio 43",
-    "🦋 UMA BORBOLETA NO INVERNO?! | Barsik o Gato | Episódio 43"
    ]
   }
  },
  "2s6cvqVQV_w": {
   "title": "🌙 ПОЧЕМУ РАНО ТЕМНЕЕТ?! Секрет зимнего солнца | Кот Барсик | Новая серия 42",
   "loc": {
-   "hi": [
-    "🌙 इतनी जल्दी अँधेरा क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 42",
-    "🌙 इतनी जल्दी अँधेरा क्यों?! | बिल्ली बार्सिक | एपिसोड 42"
-   ],
-   "pt": [
-    "🌙 POR QUE ESCURECE TÃO CEDO?! | Barsik o Gato | Desenho animado infantil | Episódio 42",
-    "🌙 POR QUE ESCURECE TÃO CEDO?! | Barsik o Gato | Episódio 42"
+   "ja": [
+    "🌙 どうして早く暗くなるの？！ | ねこのバルシク | 子供向けアニメ | 第42話",
+    "🌙 どうして早く暗くなるの？！ | ねこのバルシク | 第42話"
    ],
    "de": [
     "🌙 WARUM WIRD ES SO FRÜH DUNKEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 42",
@@ -1867,21 +1863,25 @@
     "🌙 ¿POR QUÉ OSCURECE TAN TEMPRANO?! | Barsik el Gato | Dibujos animados para niños | Episodio 42",
     "🌙 ¿POR QUÉ OSCURECE TAN TEMPRANO?! | Barsik el Gato | Episodio 42"
    ],
-   "ar": [
-    "🌙 لماذا يأتي الظلام مبكرا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 42",
-    "🌙 لماذا يأتي الظلام مبكرا؟! | القط بارسيك | الحلقة 42"
+   "en": [
+    "🌙 WHY IS IT DARK SO EARLY?! | Barsik the Cat | Cartoon for Kids | Episode 42",
+    "🌙 WHY IS IT DARK SO EARLY?! | Barsik the Cat | Episode 42"
    ],
    "fr": [
     "🌙 POURQUOI IL FAIT NUIT SI TÔT ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 42",
     "🌙 POURQUOI IL FAIT NUIT SI TÔT ?! | Barsik le Chat | Épisode 42"
    ],
-   "en": [
-    "🌙 WHY IS IT DARK SO EARLY?! | Barsik the Cat | Cartoon for Kids | Episode 42",
-    "🌙 WHY IS IT DARK SO EARLY?! | Barsik the Cat | Episode 42"
+   "ar": [
+    "🌙 لماذا يأتي الظلام مبكرا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 42",
+    "🌙 لماذا يأتي الظلام مبكرا؟! | القط بارسيك | الحلقة 42"
    ],
-   "ja": [
-    "🌙 どうして早く暗くなるの？！ | ねこのバルシク | 子供向けアニメ | 第42話",
-    "🌙 どうして早く暗くなるの？！ | ねこのバルシク | 第42話"
+   "pt": [
+    "🌙 POR QUE ESCURECE TÃO CEDO?! | Barsik o Gato | Desenho animado infantil | Episódio 42",
+    "🌙 POR QUE ESCURECE TÃO CEDO?! | Barsik o Gato | Episódio 42"
+   ],
+   "hi": [
+    "🌙 इतनी जल्दी अँधेरा क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 42",
+    "🌙 इतनी जल्दी अँधेरा क्यों?! | बिल्ली बार्सिक | एपिसोड 42"
    ],
    "tr": [
     "🌙 NEDEN BU KADAR ERKEN KARARIYOR?! | Kedi Barsik | Çocuklar için çizgi film | Bölüm 42",
@@ -1892,21 +1892,13 @@
  "gMOUtnaFbMo": {
   "title": "⭐ КУДА ПРЯЧУТСЯ ЗВЁЗДЫ?! Тайна дневного неба | Кот Барсик | Новая серия 41",
   "loc": {
-   "hi": [
-    "⭐ तारे कहाँ छिपते हैं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 41",
-    "⭐ तारे कहाँ छिपते हैं?! | बिल्ली बार्सिक | एपिसोड 41"
-   ],
-   "en": [
-    "⭐ WHERE DO STARS HIDE?! | Barsik the Cat | Cartoon for Kids | Episode 41",
-    "⭐ WHERE DO STARS HIDE?! | Barsik the Cat | Episode 41"
-   ],
-   "de": [
-    "⭐ WO VERSTECKEN SICH DIE STERNE?! | Barsik der Kater | Zeichentrick für Kinder | Folge 41",
-    "⭐ WO VERSTECKEN SICH DIE STERNE?! | Barsik der Kater | Folge 41"
-   ],
    "es": [
     "⭐ ¿DÓNDE SE ESCONDEN LAS ESTRELLAS?! | Barsik el Gato | Dibujos animados para niños | Episodio 41",
     "⭐ ¿DÓNDE SE ESCONDEN LAS ESTRELLAS?! | Barsik el Gato | Episodio 41"
+   ],
+   "fr": [
+    "⭐ OÙ SE CACHENT LES ÉTOILES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 41",
+    "⭐ OÙ SE CACHENT LES ÉTOILES ?! | Barsik le Chat | Épisode 41"
    ],
    "pt": [
     "⭐ ONDE AS ESTRELAS SE ESCONDEM?! | Barsik o Gato | Desenho animado infantil | Episódio 41",
@@ -1916,15 +1908,39 @@
     "⭐ أين تختبئ النجوم؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 41",
     "⭐ أين تختبئ النجوم؟! | القط بارسيك | الحلقة 41"
    ],
-   "fr": [
-    "⭐ OÙ SE CACHENT LES ÉTOILES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 41",
-    "⭐ OÙ SE CACHENT LES ÉTOILES ?! | Barsik le Chat | Épisode 41"
+   "en": [
+    "⭐ WHERE DO STARS HIDE?! | Barsik the Cat | Cartoon for Kids | Episode 41",
+    "⭐ WHERE DO STARS HIDE?! | Barsik the Cat | Episode 41"
+   ],
+   "hi": [
+    "⭐ तारे कहाँ छिपते हैं?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 41",
+    "⭐ तारे कहाँ छिपते हैं?! | बिल्ली बार्सिक | एपिसोड 41"
+   ],
+   "de": [
+    "⭐ WO VERSTECKEN SICH DIE STERNE?! | Barsik der Kater | Zeichentrick für Kinder | Folge 41",
+    "⭐ WO VERSTECKEN SICH DIE STERNE?! | Barsik der Kater | Folge 41"
    ]
   }
  },
  "9WkWQUeXjCk": {
   "title": "🛷 САНКИ ЕДУТ САМИ?! Секрет горки | Кот Барсик | Новая серия 40",
   "loc": {
+   "es": [
+    "🛷 ¿EL TRINEO VA SOLO?! | Barsik el Gato | Dibujos animados para niños | Episodio 40",
+    "🛷 ¿EL TRINEO VA SOLO?! | Barsik el Gato | Episodio 40"
+   ],
+   "fr": [
+    "🛷 LA LUGE AVANCE TOUTE SEULE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 40",
+    "🛷 LA LUGE AVANCE TOUTE SEULE ?! | Barsik le Chat | Épisode 40"
+   ],
+   "pt": [
+    "🛷 O TRENÓ ANDA SOZINHO?! | Barsik o Gato | Desenho animado infantil | Episódio 40",
+    "🛷 O TRENÓ ANDA SOZINHO?! | Barsik o Gato | Episódio 40"
+   ],
+   "hi": [
+    "🛷 स्लेज अपने आप चलती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 40",
+    "🛷 स्लेज अपने आप चलती है?! | बिल्ली बार्सिक | एपिसोड 40"
+   ],
    "en": [
     "🛷 THE SLED GOES BY ITSELF?! | Barsik the Cat | Cartoon for Kids | Episode 40",
     "🛷 THE SLED GOES BY ITSELF?! | Barsik the Cat | Episode 40"
@@ -1933,58 +1949,42 @@
     "🛷 المزلجة تنزل وحدها؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 40",
     "🛷 المزلجة تنزل وحدها؟! | القط بارسيك | الحلقة 40"
    ],
-   "fr": [
-    "🛷 LA LUGE AVANCE TOUTE SEULE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 40",
-    "🛷 LA LUGE AVANCE TOUTE SEULE ?! | Barsik le Chat | Épisode 40"
-   ],
-   "es": [
-    "🛷 ¿EL TRINEO VA SOLO?! | Barsik el Gato | Dibujos animados para niños | Episodio 40",
-    "🛷 ¿EL TRINEO VA SOLO?! | Barsik el Gato | Episodio 40"
-   ],
    "de": [
     "🛷 DER SCHLITTEN FÄHRT VON ALLEIN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 40",
     "🛷 DER SCHLITTEN FÄHRT VON ALLEIN?! | Barsik der Kater | Folge 40"
-   ],
-   "hi": [
-    "🛷 स्लेज अपने आप चलती है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 40",
-    "🛷 स्लेज अपने आप चलती है?! | बिल्ली बार्सिक | एपिसोड 40"
-   ],
-   "pt": [
-    "🛷 O TRENÓ ANDA SOZINHO?! | Barsik o Gato | Desenho animado infantil | Episódio 40",
-    "🛷 O TRENÓ ANDA SOZINHO?! | Barsik o Gato | Episódio 40"
    ]
   }
  },
  "3U-NlUBrul4": {
   "title": "❄️ ПОЧЕМУ У СНЕЖИНКИ ЛУЧИКИ?! Секрет снежной звёздочки | Кот Барсик | Новая серия 39",
   "loc": {
-   "ar": [
-    "❄️ لماذا للندفة ستة أشعة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 39",
-    "❄️ لماذا للندفة ستة أشعة؟! | القط بارسيك | الحلقة 39"
+   "en": [
+    "❄️ WHY DOES A SNOWFLAKE HAVE SIX POINTS?! | Barsik the Cat | Cartoon for Kids | Episode 39",
+    "❄️ WHY DOES A SNOWFLAKE HAVE SIX POINTS?! | Barsik the Cat | Episode 39"
    ],
    "de": [
     "❄️ WARUM HAT DIE FLOCKE SECHS ZACKEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 39",
     "❄️ WARUM HAT DIE FLOCKE SECHS ZACKEN?! | Barsik der Kater | Folge 39"
    ],
-   "fr": [
-    "❄️ POURQUOI LE FLOCON A SIX BRANCHES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 39",
-    "❄️ POURQUOI LE FLOCON A SIX BRANCHES ?! | Barsik le Chat | Épisode 39"
-   ],
-   "en": [
-    "❄️ WHY DOES A SNOWFLAKE HAVE SIX POINTS?! | Barsik the Cat | Cartoon for Kids | Episode 39",
-    "❄️ WHY DOES A SNOWFLAKE HAVE SIX POINTS?! | Barsik the Cat | Episode 39"
-   ],
-   "es": [
-    "❄️ ¿POR QUÉ EL COPO TIENE SEIS PUNTAS?! | Barsik el Gato | Dibujos animados para niños | Episodio 39",
-    "❄️ ¿POR QUÉ EL COPO TIENE SEIS PUNTAS?! | Barsik el Gato | Episodio 39"
-   ],
    "pt": [
     "❄️ POR QUE O FLOCO TEM SEIS PONTAS?! | Barsik o Gato | Desenho animado infantil | Episódio 39",
     "❄️ POR QUE O FLOCO TEM SEIS PONTAS?! | Barsik o Gato | Episódio 39"
    ],
+   "ar": [
+    "❄️ لماذا للندفة ستة أشعة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 39",
+    "❄️ لماذا للندفة ستة أشعة؟! | القط بارسيك | الحلقة 39"
+   ],
    "hi": [
     "❄️ स्नोफ़्लेक की छह किरणें क्यों?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून",
     "❄️ स्नोफ़्लेक की छह किरणें क्यों?! | बिल्ली बार्सिक"
+   ],
+   "fr": [
+    "❄️ POURQUOI LE FLOCON A SIX BRANCHES ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 39",
+    "❄️ POURQUOI LE FLOCON A SIX BRANCHES ?! | Barsik le Chat | Épisode 39"
+   ],
+   "es": [
+    "❄️ ¿POR QUÉ EL COPO TIENE SEIS PUNTAS?! | Barsik el Gato | Dibujos animados para niños | Episodio 39",
+    "❄️ ¿POR QUÉ EL COPO TIENE SEIS PUNTAS?! | Barsik el Gato | Episodio 39"
    ]
   }
  },
@@ -1993,57 +1993,49 @@
   "loc": {
    "hi": [
     "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून",
-    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! | बिल्ली बार्सिक"
+    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड!"
    ]
   }
  },
  "kLap1CYx4bs": {
   "title": "❄️ КТО РИСУЕТ НА ОКНЕ?! Тайна морозных узоров | Кот Барсик | Новая серия 38",
   "loc": {
-   "en": [
-    "❄️ WHO DRAWS ON THE WINDOW?! | Barsik the Cat | Cartoon for Kids | Episode 38",
-    "❄️ WHO DRAWS ON THE WINDOW?! | Barsik the Cat | Episode 38"
+   "ar": [
+    "❄️ من يرسم على النافذة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 38",
+    "❄️ من يرسم على النافذة؟! | القط بارسيك | الحلقة 38"
+   ],
+   "pt": [
+    "❄️ QUEM DESENHA NA JANELA?! | Barsik o Gato | Desenho animado infantil | Episódio 38",
+    "❄️ QUEM DESENHA NA JANELA?! | Barsik o Gato | Episódio 38"
    ],
    "es": [
     "❄️ ¿QUIÉN DIBUJA EN LA VENTANA?! | Barsik el Gato | Dibujos animados para niños | Episodio 38",
     "❄️ ¿QUIÉN DIBUJA EN LA VENTANA?! | Barsik el Gato | Episodio 38"
    ],
+   "en": [
+    "❄️ WHO DRAWS ON THE WINDOW?! | Barsik the Cat | Cartoon for Kids | Episode 38",
+    "❄️ WHO DRAWS ON THE WINDOW?! | Barsik the Cat | Episode 38"
+   ],
    "fr": [
     "❄️ QUI DESSINE SUR LA FENÊTRE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 38",
     "❄️ QUI DESSINE SUR LA FENÊTRE ?! | Barsik le Chat | Épisode 38"
-   ],
-   "ar": [
-    "❄️ من يرسم على النافذة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 38",
-    "❄️ من يرسم على النافذة؟! | القط بارسيك | الحلقة 38"
-   ],
-   "hi": [
-    "❄️ खिड़की पर कौन बनाता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 38",
-    "❄️ खिड़की पर कौन बनाता है?! | बिल्ली बार्सिक | एपिसोड 38"
    ],
    "de": [
     "❄️ WER MALT AM FENSTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 38",
     "❄️ WER MALT AM FENSTER?! | Barsik der Kater | Folge 38"
    ],
-   "pt": [
-    "❄️ QUEM DESENHA NA JANELA?! | Barsik o Gato | Desenho animado infantil | Episódio 38",
-    "❄️ QUEM DESENHA NA JANELA?! | Barsik o Gato | Episódio 38"
+   "hi": [
+    "❄️ खिड़की पर कौन बनाता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 38",
+    "❄️ खिड़की पर कौन बनाता है?! | बिल्ली बार्सिक | एपिसोड 38"
    ]
   }
  },
  "mo1ZnkhjVYI": {
   "title": "🧊 ЛУЖА СТАЛА ЛЬДОМ?! Секрет мороза | Кот Барсик | Новая серия 37",
   "loc": {
-   "de": [
-    "🧊 IST DIE PFÜTZE ZU EIS GEWORDEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 37",
-    "🧊 IST DIE PFÜTZE ZU EIS GEWORDEN?! | Barsik der Kater | Folge 37"
-   ],
-   "es": [
-    "🧊 ¿EL CHARCO SE HIZO HIELO?! | Barsik el Gato | Dibujos animados para niños | Episodio 37",
-    "🧊 ¿EL CHARCO SE HIZO HIELO?! | Barsik el Gato | Episodio 37"
-   ],
-   "en": [
-    "🧊 THE PUDDLE TURNED TO ICE?! | Barsik the Cat | Cartoon for Kids | Episode 37",
-    "🧊 THE PUDDLE TURNED TO ICE?! | Barsik the Cat | Episode 37"
+   "ar": [
+    "🧊 البركة صارت جليدا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 37",
+    "🧊 البركة صارت جليدا؟! | القط بارسيك | الحلقة 37"
    ],
    "pt": [
     "🧊 A POÇA VIROU GELO?! | Barsik o Gato | Desenho animado infantil | Episódio 37",
@@ -2053,22 +2045,30 @@
     "🧊 LA FLAQUE EST DEVENUE GLACE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 37",
     "🧊 LA FLAQUE EST DEVENUE GLACE ?! | Barsik le Chat | Épisode 37"
    ],
+   "de": [
+    "🧊 IST DIE PFÜTZE ZU EIS GEWORDEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 37",
+    "🧊 IST DIE PFÜTZE ZU EIS GEWORDEN?! | Barsik der Kater | Folge 37"
+   ],
    "hi": [
     "🧊 पोखर बन गया बर्फ़?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 37",
     "🧊 पोखर बन गया बर्फ़?! | बिल्ली बार्सिक | एपिसोड 37"
    ],
-   "ar": [
-    "🧊 البركة صارت جليدا؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 37",
-    "🧊 البركة صارت جليدا؟! | القط بارسيك | الحلقة 37"
+   "en": [
+    "🧊 THE PUDDLE TURNED TO ICE?! | Barsik the Cat | Cartoon for Kids | Episode 37",
+    "🧊 THE PUDDLE TURNED TO ICE?! | Barsik the Cat | Episode 37"
+   ],
+   "es": [
+    "🧊 ¿EL CHARCO SE HIZO HIELO?! | Barsik el Gato | Dibujos animados para niños | Episodio 37",
+    "🧊 ¿EL CHARCO SE HIZO HIELO?! | Barsik el Gato | Episodio 37"
    ]
   }
  },
  "P6UAa77a-vE": {
   "title": "⛄ КУДА УШЁЛ СНЕГОВИК?! Тайна оттепели | Кот Барсик | Новая серия 36",
   "loc": {
-   "en": [
-    "⛄ WHERE DID THE SNOWMAN GO?! | Barsik the Cat | Cartoon for Kids | Episode 36",
-    "⛄ WHERE DID THE SNOWMAN GO?! | Barsik the Cat | Episode 36"
+   "fr": [
+    "⛄ OÙ EST PASSÉ LE BONHOMME DE NEIGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 36",
+    "⛄ OÙ EST PASSÉ LE BONHOMME DE NEIGE ?! | Barsik le Chat | Épisode 36"
    ],
    "ar": [
     "⛄ أين ذهب رجل الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 36",
@@ -2078,17 +2078,17 @@
     "⛄ WO IST DER SCHNEEMANN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 36",
     "⛄ WO IST DER SCHNEEMANN?! | Barsik der Kater | Folge 36"
    ],
-   "es": [
-    "⛄ ¿DÓNDE ESTÁ EL MUÑECO DE NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 36",
-    "⛄ ¿DÓNDE ESTÁ EL MUÑECO DE NIEVE?! | Barsik el Gato | Episodio 36"
-   ],
    "pt": [
     "⛄ CADÊ O BONECO DE NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 36",
     "⛄ CADÊ O BONECO DE NEVE?! | Barsik o Gato | Episódio 36"
    ],
-   "fr": [
-    "⛄ OÙ EST PASSÉ LE BONHOMME DE NEIGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 36",
-    "⛄ OÙ EST PASSÉ LE BONHOMME DE NEIGE ?! | Barsik le Chat | Épisode 36"
+   "en": [
+    "⛄ WHERE DID THE SNOWMAN GO?! | Barsik the Cat | Cartoon for Kids | Episode 36",
+    "⛄ WHERE DID THE SNOWMAN GO?! | Barsik the Cat | Episode 36"
+   ],
+   "es": [
+    "⛄ ¿DÓNDE ESTÁ EL MUÑECO DE NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 36",
+    "⛄ ¿DÓNDE ESTÁ EL MUÑECO DE NIEVE?! | Barsik el Gato | Episodio 36"
    ],
    "hi": [
     "⛄ स्नोमैन कहाँ गया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 36",
@@ -2099,58 +2099,54 @@
  "DSKSoIpqPvc": {
   "title": "❄️ РОСТОК ПОД СНЕГОМ?! Тёплое одеяло зимы | Кот Барсик | Новая серия 35",
   "loc": {
-   "pt": [
-    "❄️ UM BROTO DEBAIXO DA NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 35",
-    "❄️ UM BROTO DEBAIXO DA NEVE?! | Barsik o Gato | Episódio 35"
-   ],
    "ar": [
     "❄️ نبتة تحت الثلج؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 35",
     "❄️ نبتة تحت الثلج؟! | القط بارسيك | الحلقة 35"
    ],
-   "de": [
-    "❄️ EIN PFLÄNZCHEN UNTERM SCHNEE?! | Barsik der Kater | Zeichentrick für Kinder | Folge 35",
-    "❄️ EIN PFLÄNZCHEN UNTERM SCHNEE?! | Barsik der Kater | Folge 35"
-   ],
-   "hi": [
-    "❄️ बर्फ़ के नीचे अंकुर?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 35",
-    "❄️ बर्फ़ के नीचे अंकुर?! | बिल्ली बार्सिक | एपिसोड 35"
-   ],
-   "en": [
-    "❄️ A SPROUT UNDER THE SNOW?! | Barsik the Cat | Cartoon for Kids | Episode 35",
-    "❄️ A SPROUT UNDER THE SNOW?! | Barsik the Cat | Episode 35"
+   "pt": [
+    "❄️ UM BROTO DEBAIXO DA NEVE?! | Barsik o Gato | Desenho animado infantil | Episódio 35",
+    "❄️ UM BROTO DEBAIXO DA NEVE?! | Barsik o Gato | Episódio 35"
    ],
    "es": [
     "❄️ ¿UN BROTE BAJO LA NIEVE?! | Barsik el Gato | Dibujos animados para niños | Episodio 35",
     "❄️ ¿UN BROTE BAJO LA NIEVE?! | Barsik el Gato | Episodio 35"
    ],
+   "en": [
+    "❄️ A SPROUT UNDER THE SNOW?! | Barsik the Cat | Cartoon for Kids | Episode 35",
+    "❄️ A SPROUT UNDER THE SNOW?! | Barsik the Cat | Episode 35"
+   ],
    "fr": [
     "❄️ UNE POUSSE SOUS LA NEIGE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 35",
     "❄️ UNE POUSSE SOUS LA NEIGE ?! | Barsik le Chat | Épisode 35"
+   ],
+   "hi": [
+    "❄️ बर्फ़ के नीचे अंकुर?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 35",
+    "❄️ बर्फ़ के नीचे अंकुर?! | बिल्ली बार्सिक | एपिसोड 35"
+   ],
+   "de": [
+    "❄️ EIN PFLÄNZCHEN UNTERM SCHNEE?! | Barsik der Kater | Zeichentrick für Kinder | Folge 35",
+    "❄️ EIN PFLÄNZCHEN UNTERM SCHNEE?! | Barsik der Kater | Folge 35"
    ]
   }
  },
  "dxSzLbcBfRA": {
   "title": "🌱 ЖЁЛУДЬ ПРОСНУЛСЯ?! Первый росточек | Кот Барсик | Новая серия 34",
   "loc": {
-   "de": [
-    "🌱 IST DIE EICHEL AUFGEWACHT?! | Barsik der Kater | Zeichentrick für Kinder | Folge 34",
-    "🌱 IST DIE EICHEL AUFGEWACHT?! | Barsik der Kater | Folge 34"
-   ],
-   "fr": [
-    "🌱 LE GLAND S'EST RÉVEILLÉ ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 34",
-    "🌱 LE GLAND S'EST RÉVEILLÉ ?! | Barsik le Chat | Épisode 34"
-   ],
    "ar": [
     "🌱 هل استيقظت البلوطة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 34",
     "🌱 هل استيقظت البلوطة؟! | القط بارسيك | الحلقة 34"
+   ],
+   "pt": [
+    "🌱 A BOLOTA ACORDOU?! | Barsik o Gato | Desenho animado infantil | Episódio 34",
+    "🌱 A BOLOTA ACORDOU?! | Barsik o Gato | Episódio 34"
    ],
    "en": [
     "🌱 DID THE ACORN WAKE UP?! | Barsik the Cat | Cartoon for Kids | Episode 34",
     "🌱 DID THE ACORN WAKE UP?! | Barsik the Cat | Episode 34"
    ],
-   "pt": [
-    "🌱 A BOLOTA ACORDOU?! | Barsik o Gato | Desenho animado infantil | Episódio 34",
-    "🌱 A BOLOTA ACORDOU?! | Barsik o Gato | Episódio 34"
+   "de": [
+    "🌱 IST DIE EICHEL AUFGEWACHT?! | Barsik der Kater | Zeichentrick für Kinder | Folge 34",
+    "🌱 IST DIE EICHEL AUFGEWACHT?! | Barsik der Kater | Folge 34"
    ],
    "hi": [
     "🌱 क्या ओक का बीज जाग गया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 34",
@@ -2159,20 +2155,16 @@
    "es": [
     "🌱 ¿LA BELLOTA DESPERTÓ?! | Barsik el Gato | Dibujos animados para niños | Episodio 34",
     "🌱 ¿LA BELLOTA DESPERTÓ?! | Barsik el Gato | Episodio 34"
+   ],
+   "fr": [
+    "🌱 LE GLAND S'EST RÉVEILLÉ ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 34",
+    "🌱 LE GLAND S'EST RÉVEILLÉ ?! | Barsik le Chat | Épisode 34"
    ]
   }
  },
  "SCE7JcQNMAM": {
   "title": "🌲 ШИШКА ЗНАЕТ ПОГОДУ?! Лесной секрет | Кот Барсик | Новая серия 33",
   "loc": {
-   "de": [
-    "🌲 KENNT DER ZAPFEN DAS WETTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 33",
-    "🌲 KENNT DER ZAPFEN DAS WETTER?! | Barsik der Kater | Folge 33"
-   ],
-   "ar": [
-    "🌲 هل يعرف كوز الصنوبر الطقس؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 33",
-    "🌲 هل يعرف كوز الصنوبر الطقس؟! | القط بارسيك | الحلقة 33"
-   ],
    "es": [
     "🌲 ¿LA PIÑA SABE EL TIEMPO?! | Barsik el Gato | Dibujos animados para niños | Episodio 33",
     "🌲 ¿LA PIÑA SABE EL TIEMPO?! | Barsik el Gato | Episodio 33"
@@ -2185,13 +2177,21 @@
     "🌲 DOES THE PINE CONE KNOW THE WEATHER?! | Barsik the Cat | Cartoon for Kids | Episode 33",
     "🌲 DOES THE PINE CONE KNOW THE WEATHER?! | Barsik the Cat | Episode 33"
    ],
+   "fr": [
+    "🌲 LA POMME DE PIN CONNAÎT LA MÉTÉO ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 33",
+    "🌲 LA POMME DE PIN CONNAÎT LA MÉTÉO ?! | Barsik le Chat | Épisode 33"
+   ],
    "hi": [
     "🌲 क्या शंकु मौसम जानता है?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 33",
     "🌲 क्या शंकु मौसम जानता है?! | बिल्ली बार्सिक | एपिसोड 33"
    ],
-   "fr": [
-    "🌲 LA POMME DE PIN CONNAÎT LA MÉTÉO ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 33",
-    "🌲 LA POMME DE PIN CONNAÎT LA MÉTÉO ?! | Barsik le Chat | Épisode 33"
+   "ar": [
+    "🌲 هل يعرف كوز الصنوبر الطقس؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 33",
+    "🌲 هل يعرف كوز الصنوبر الطقس؟! | القط بارسيك | الحلقة 33"
+   ],
+   "de": [
+    "🌲 KENNT DER ZAPFEN DAS WETTER?! | Barsik der Kater | Zeichentrick für Kinder | Folge 33",
+    "🌲 KENNT DER ZAPFEN DAS WETTER?! | Barsik der Kater | Folge 33"
    ]
   }
  },
@@ -2200,32 +2200,24 @@
   "loc": {
    "hi": [
     "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून",
-    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड! | बिल्ली बार्सिक"
+    "🐱 बारसिक बिल्ला — लगातार 5 एपिसोड!"
    ]
   }
  },
  "ZL6aDwt8dN4": {
   "title": "🧭 УПРЯМАЯ СТРЕЛКА?! Секрет компаса | Кот Барсик | Новая серия 32",
   "loc": {
-   "de": [
-    "🧭 EINE STURE NADEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 32",
-    "🧭 EINE STURE NADEL?! | Barsik der Kater | Folge 32"
-   ],
    "ar": [
     "🧭 إبرة عنيدة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 32",
     "🧭 إبرة عنيدة؟! | القط بارسيك | الحلقة 32"
    ],
-   "es": [
-    "🧭 ¿UNA AGUJA TERCA?! | Barsik el Gato | Dibujos animados para niños | Episodio 32",
-    "🧭 ¿UNA AGUJA TERCA?! | Barsik el Gato | Episodio 32"
-   ],
-   "hi": [
-    "🧭 ज़िद्दी सुई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 32",
-    "🧭 ज़िद्दी सुई?! | बिल्ली बार्सिक | एपिसोड 32"
-   ],
    "pt": [
     "🧭 UM PONTEIRO TEIMOSO?! | Barsik o Gato | Desenho animado infantil | Episódio 32",
     "🧭 UM PONTEIRO TEIMOSO?! | Barsik o Gato | Episódio 32"
+   ],
+   "de": [
+    "🧭 EINE STURE NADEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 32",
+    "🧭 EINE STURE NADEL?! | Barsik der Kater | Folge 32"
    ],
    "en": [
     "🧭 THE STUBBORN NEEDLE?! | Barsik the Cat | Cartoon for Kids | Episode 32",
@@ -2234,6 +2226,14 @@
    "fr": [
     "🧭 UNE AIGUILLE TÊTUE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 32",
     "🧭 UNE AIGUILLE TÊTUE ?! | Barsik le Chat | Épisode 32"
+   ],
+   "es": [
+    "🧭 ¿UNA AGUJA TERCA?! | Barsik el Gato | Dibujos animados para niños | Episodio 32",
+    "🧭 ¿UNA AGUJA TERCA?! | Barsik el Gato | Episodio 32"
+   ],
+   "hi": [
+    "🧭 ज़िद्दी सुई?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 32",
+    "🧭 ज़िद्दी सुई?! | बिल्ली बार्सिक | एपिसोड 32"
    ]
   }
  },
@@ -2244,79 +2244,71 @@
     "☀️ DID THE SUN DRINK THE PUDDLE?! | Barsik the Cat | Cartoon for Kids | Episode 31",
     "☀️ DID THE SUN DRINK THE PUDDLE?! | Barsik the Cat | Episode 31"
    ],
-   "fr": [
-    "☀️ LE SOLEIL A BU LA FLAQUE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 31",
-    "☀️ LE SOLEIL A BU LA FLAQUE ?! | Barsik le Chat | Épisode 31"
-   ],
-   "hi": [
-    "☀️ सूरज ने पोखर पी लिया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 31",
-    "☀️ सूरज ने पोखर पी लिया?! | बिल्ली बार्सिक | एपिसोड 31"
+   "pt": [
+    "☀️ O SOL BEBEU A POÇA?! | Barsik o Gato | Desenho animado infantil | Episódio 31",
+    "☀️ O SOL BEBEU A POÇA?! | Barsik o Gato | Episódio 31"
    ],
    "de": [
     "☀️ HAT DIE SONNE DIE PFÜTZE GETRUNKEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 31",
     "☀️ HAT DIE SONNE DIE PFÜTZE GETRUNKEN?! | Barsik der Kater | Folge 31"
    ],
-   "pt": [
-    "☀️ O SOL BEBEU A POÇA?! | Barsik o Gato | Desenho animado infantil | Episódio 31",
-    "☀️ O SOL BEBEU A POÇA?! | Barsik o Gato | Episódio 31"
+   "hi": [
+    "☀️ सूरज ने पोखर पी लिया?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 31",
+    "☀️ सूरज ने पोखर पी लिया?! | बिल्ली बार्सिक | एपिसोड 31"
+   ],
+   "es": [
+    "☀️ ¿EL SOL SE BEBIÓ EL CHARCO?! | Barsik el Gato | Dibujos animados para niños | Episodio 31",
+    "☀️ ¿EL SOL SE BEBIÓ EL CHARCO?! | Barsik el Gato | Episodio 31"
    ],
    "ar": [
     "☀️ هل شربت الشمس البركة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 31",
     "☀️ هل شربت الشمس البركة؟! | القط بارسيك | الحلقة 31"
    ],
-   "es": [
-    "☀️ ¿EL SOL SE BEBIÓ EL CHARCO?! | Barsik el Gato | Dibujos animados para niños | Episodio 31",
-    "☀️ ¿EL SOL SE BEBIÓ EL CHARCO?! | Barsik el Gato | Episodio 31"
+   "fr": [
+    "☀️ LE SOLEIL A BU LA FLAQUE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 31",
+    "☀️ LE SOLEIL A BU LA FLAQUE ?! | Barsik le Chat | Épisode 31"
    ]
   }
  },
  "jUEf1BN18iE": {
   "title": "🌙 КТО ОТКУСИЛ ЛУНУ?! Тайна лунных фаз | Кот Барсик | Новая серия 30",
   "loc": {
-   "de": [
-    "🌙 WER HAT DEN MOND ANGEBISSEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 30",
-    "🌙 WER HAT DEN MOND ANGEBISSEN?! | Barsik der Kater | Folge 30"
-   ],
    "en": [
     "🌙 WHO BIT THE MOON?! | Barsik the Cat | Cartoon for Kids | Episode 30",
     "🌙 WHO BIT THE MOON?! | Barsik the Cat | Episode 30"
-   ],
-   "hi": [
-    "🌙 चाँद को किसने काटा?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 30",
-    "🌙 चाँद को किसने काटा?! | बिल्ली बार्सिक | एपिसोड 30"
-   ],
-   "fr": [
-    "🌙 QUI A CROQUÉ LA LUNE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 30",
-    "🌙 QUI A CROQUÉ LA LUNE ?! | Barsik le Chat | Épisode 30"
    ],
    "pt": [
     "🌙 QUEM MORDEU A LUA?! | Barsik o Gato | Desenho animado infantil | Episódio 30",
     "🌙 QUEM MORDEU A LUA?! | Barsik o Gato | Episódio 30"
    ],
-   "es": [
-    "🌙 ¿QUIÉN MORDIÓ LA LUNA?! | Barsik el Gato | Dibujos animados para niños | Episodio 30",
-    "🌙 ¿QUIÉN MORDIÓ LA LUNA?! | Barsik el Gato | Episodio 30"
+   "fr": [
+    "🌙 QUI A CROQUÉ LA LUNE ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 30",
+    "🌙 QUI A CROQUÉ LA LUNE ?! | Barsik le Chat | Épisode 30"
    ],
    "ar": [
     "🌙 من قضم القمر؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 30",
     "🌙 من قضم القمر؟! | القط بارسيك | الحلقة 30"
+   ],
+   "es": [
+    "🌙 ¿QUIÉN MORDIÓ LA LUNA?! | Barsik el Gato | Dibujos animados para niños | Episodio 30",
+    "🌙 ¿QUIÉN MORDIÓ LA LUNA?! | Barsik el Gato | Episodio 30"
+   ],
+   "de": [
+    "🌙 WER HAT DEN MOND ANGEBISSEN?! | Barsik der Kater | Zeichentrick für Kinder | Folge 30",
+    "🌙 WER HAT DEN MOND ANGEBISSEN?! | Barsik der Kater | Folge 30"
+   ],
+   "hi": [
+    "🌙 चाँद को किसने काटा?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 30",
+    "🌙 चाँद को किसने काटा?! | बिल्ली बार्सिक | एपिसोड 30"
    ]
   }
  },
  "WJgtVbLahok": {
   "title": "🌳 ДУБ ИЗ ЖЁЛУДЯ?! Маленький секрет | Кот Барсик | Новая серия 29",
   "loc": {
-   "de": [
-    "🌳 EINE EICHE AUS EINER EICHEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 29",
-    "🌳 EINE EICHE AUS EINER EICHEL?! | Barsik der Kater | Folge 29"
-   ],
    "hi": [
     "🌳 बीज से ओक का पेड़?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 29",
     "🌳 बीज से ओक का पेड़?! | बिल्ली बार्सिक | एपिसोड 29"
-   ],
-   "fr": [
-    "🌳 UN CHÊNE DANS UN GLAND ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 29",
-    "🌳 UN CHÊNE DANS UN GLAND ?! | Barsik le Chat | Épisode 29"
    ],
    "en": [
     "🌳 AN OAK FROM AN ACORN?! | Barsik the Cat | Cartoon for Kids | Episode 29",
@@ -2326,34 +2318,46 @@
     "🌳 شجرة من بلوطة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 29",
     "🌳 شجرة من بلوطة؟! | القط بارسيك | الحلقة 29"
    ],
+   "es": [
+    "🌳 ¿UN ROBLE DE UNA BELLOTA?! | Barsik el Gato | Dibujos animados para niños | Episodio 29",
+    "🌳 ¿UN ROBLE DE UNA BELLOTA?! | Barsik el Gato | Episodio 29"
+   ],
    "pt": [
     "🌳 UM CARVALHO DE UMA BOLOTA?! | Barsik o Gato | Desenho animado infantil | Episódio 29",
     "🌳 UM CARVALHO DE UMA BOLOTA?! | Barsik o Gato | Episódio 29"
    ],
-   "es": [
-    "🌳 ¿UN ROBLE DE UNA BELLOTA?! | Barsik el Gato | Dibujos animados para niños | Episodio 29",
-    "🌳 ¿UN ROBLE DE UNA BELLOTA?! | Barsik el Gato | Episodio 29"
+   "fr": [
+    "🌳 UN CHÊNE DANS UN GLAND ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 29",
+    "🌳 UN CHÊNE DANS UN GLAND ?! | Barsik le Chat | Épisode 29"
+   ],
+   "de": [
+    "🌳 EINE EICHE AUS EINER EICHEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 29",
+    "🌳 EINE EICHE AUS EINER EICHEL?! | Barsik der Kater | Folge 29"
    ]
   }
  },
  "54Kd2XR7pr8": {
   "title": "🪞 ВТОРОЙ РОН В ЗЕРКАЛЕ?! Живое зеркало | Кот Барсик | Новая серия 28",
   "loc": {
-   "de": [
-    "🪞 EIN ZWEITER RON IM SPIEGEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 28",
-    "🪞 EIN ZWEITER RON IM SPIEGEL?! | Barsik der Kater | Folge 28"
+   "fr": [
+    "🪞 UN DEUXIÈME RON DANS LE MIROIR ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 28",
+    "🪞 UN DEUXIÈME RON DANS LE MIROIR ?! | Barsik le Chat | Épisode 28"
    ],
    "pt": [
     "🪞 OUTRO RON NO ESPELHO?! | Barsik o Gato | Desenho animado infantil | Episódio 28",
     "🪞 OUTRO RON NO ESPELHO?! | Barsik o Gato | Episódio 28"
    ],
-   "fr": [
-    "🪞 UN DEUXIÈME RON DANS LE MIROIR ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 28",
-    "🪞 UN DEUXIÈME RON DANS LE MIROIR ?! | Barsik le Chat | Épisode 28"
+   "en": [
+    "🪞 A SECOND RON IN THE MIRROR?! | Barsik the Cat | Cartoon for Kids | Episode 28",
+    "🪞 A SECOND RON IN THE MIRROR?! | Barsik the Cat | Episode 28"
    ],
    "ar": [
     "🪞 رون ثان في المرآة؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 28",
     "🪞 رون ثان في المرآة؟! | القط بارسيك | الحلقة 28"
+   ],
+   "de": [
+    "🪞 EIN ZWEITER RON IM SPIEGEL?! | Barsik der Kater | Zeichentrick für Kinder | Folge 28",
+    "🪞 EIN ZWEITER RON IM SPIEGEL?! | Barsik der Kater | Folge 28"
    ],
    "hi": [
     "🪞 शीशे में दूसरा रॉन?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 28",
@@ -2362,10 +2366,6 @@
    "es": [
     "🪞 ¿OTRO RON EN EL ESPEJO?! | Barsik el Gato | Dibujos animados para niños | Episodio 28",
     "🪞 ¿OTRO RON EN EL ESPEJO?! | Barsik el Gato | Episodio 28"
-   ],
-   "en": [
-    "🪞 A SECOND RON IN THE MIRROR?! | Barsik the Cat | Cartoon for Kids | Episode 28",
-    "🪞 A SECOND RON IN THE MIRROR?! | Barsik the Cat | Episode 28"
    ]
   }
  },
@@ -2376,10 +2376,6 @@
     "⛵ WHY DOESN'T THE BOAT SINK?! | Barsik the Cat | Cartoon for Kids | Episode 27",
     "⛵ WHY DOESN'T THE BOAT SINK?! | Barsik the Cat | Episode 27"
    ],
-   "de": [
-    "⛵ WARUM SINKT DAS BOOT NICHT?! | Barsik der Kater | Zeichentrick für Kinder | Folge 27",
-    "⛵ WARUM SINKT DAS BOOT NICHT?! | Barsik der Kater | Folge 27"
-   ],
    "hi": [
     "⛵ नाव क्यों नहीं डूबती?! | Billi wala cartoon | Hindi Cartoon | बच्चों का कार्टून | एपिसोड 27",
     "⛵ नाव क्यों नहीं डूबती?! | बिल्ली बार्सिक | एपिसोड 27"
@@ -2388,6 +2384,14 @@
     "⛵ POR QUE O BARCO NÃO AFUNDA?! | Barsik o Gato | Desenho animado infantil | Episódio 27",
     "⛵ POR QUE O BARCO NÃO AFUNDA?! | Barsik o Gato | Episódio 27"
    ],
+   "de": [
+    "⛵ WARUM SINKT DAS BOOT NICHT?! | Barsik der Kater | Zeichentrick für Kinder | Folge 27",
+    "⛵ WARUM SINKT DAS BOOT NICHT?! | Barsik der Kater | Folge 27"
+   ],
+   "ar": [
+    "⛵ لماذا لا يغرق القارب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 27",
+    "⛵ لماذا لا يغرق القارب؟! | القط بارسيك | الحلقة 27"
+   ],
    "fr": [
     "⛵ POURQUOI LE BATEAU NE COULE PAS ?! | Barsik le Chat | Dessin animé pour enfant | Épisode 27",
     "⛵ POURQUOI LE BATEAU NE COULE PAS ?! | Barsik le Chat | Épisode 27"
@@ -2395,10 +2399,6 @@
    "es": [
     "⛵ ¿POR QUÉ EL BARCO NO SE HUNDE?! | Barsik el Gato | Dibujos animados para niños | Episodio 27",
     "⛵ ¿POR QUÉ EL BARCO NO SE HUNDE?! | Barsik el Gato | Episodio 27"
-   ],
-   "ar": [
-    "⛵ لماذا لا يغرق القارب؟! | القط بارسيك | كرتون اطفال تعليمي | الحلقة 27",
-    "⛵ لماذا لا يغرق القارب؟! | القط بارسيك | الحلقة 27"
    ]
   }
  }
