@@ -1,9 +1,3 @@
-https://t.me/s/nashdekorspb
-https://reviews.yandex.ru/shop/nashdekor.ru
-https://yandex.ru/support/rythm/ru/business/posts
-https://yandex.ru/support/rythm/ru/business/profile
-https://yandex.ru/support/rythm/ru/business/statistics
-https://lkseller.petrovich.ru/
-https://yandex.ru/support/merchants/ru/offers
-https://secrets.tbank.ru/biznes-s-nulya/stroimaterialy-dlya-remonta-na-marketplejsah/
-https://market.yandex.ru/category/reyechnyye-paneli-dlya-sten
+https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&lang=ru
+https://yandex.ru/support/rythm/ru/
+https://yandex.ru/support/rythm/ru/business/one-click
