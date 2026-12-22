@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-21 слот 3: переписка №6 tr_anne_fasulye https://youtube.com/shorts/1avac0XoJNg, за 34 с
+ВЫЛОЖЕНО 2026-12-22 слот 1: переписка №7 tr_abla_bulusma https://youtube.com/shorts/ApDbp7lTwg4, за 32 с
 
 {
- "title": "Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts",
- "description": "Annem ile mesajlaşma 🙂\n\n— Can, akşam ne yiyelim?\n— Fark etmez anne 🙂\n— Kuru fasulye?\n— Olmaz 😅\n— Mercimek?\n— Dün yedik\n— Karnıyarık?\n— Olur!\n— Yok. Kuru fasulye yaptım zaten, sadece sordum 🙂\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts",
+ "description": "Ablam ile mesajlaşma 🙂\n\n— Can, 10 dakika sonra beni ara, «acil bir şey var» de\n— Neden abla?\n— Buluşmadayım, çok sıkıcı 😅\n— Tamam\n— Abla, aradım, açmadın\n— Ben de annemi aradım. «Acil durum» dedim 😅\n— CAN!!!\n— Annem kafeye geliyor 😠\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:37 режим publish, событие workflow_dispatch
-20:20:38 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:41   переписка tr_anne_fasulye: 9 сообщений, ролик 20.0 с
-20:21:09 переписка №6 tr_anne_fasulye отрендерена за 32 с (4.9 МБ)
-20:21:11 YouTube: https://youtube.com/shorts/1avac0XoJNg
-20:21:11 в плейлисте
-20:21:12 статус: public uploaded
+12:20:39 режим publish, событие workflow_dispatch
+12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:42   переписка tr_abla_bulusma: 8 сообщений, ролик 21.2 с
+12:21:08 переписка №7 tr_abla_bulusma отрендерена за 29 с (1.8 МБ)
+12:21:10 YouTube: https://youtube.com/shorts/ApDbp7lTwg4
+12:21:11 в плейлисте
+12:21:11 статус: public uploaded
