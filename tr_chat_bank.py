@@ -776,3 +776,767 @@ ORDER = [
     "tr_arkadas_tasinma", "tr_grup_tatil",                                                  # 02.01
 ]
 assert sorted(ORDER) == sorted(CHATS), set(CHATS) ^ set(ORDER)
+
+# ───────────── партия 2 (22.12.2026) ─────────────
+
+chat("tr_anne_cay", "Annem", "A", "anne", "Annem: «Çay demledim, gel» 😂 Annemle Mesajlaşma", """
+< Oğlum çay demledim, gel
+> Anne ben İstanbul'dayım
+< Biliyorum
+< Çay 4 saat sonra hazır olur, yola çık :smile:
+""", """
+— Сынок, я заварила чай, приходи
+— Мам, я в Стамбуле
+— Знаю
+— Чай будет готов через 4 часа, выезжай 🙂
+""")
+
+chat("tr_baba_fatura", "Babam", "B", "baba", "Babam: «Doğalgaz faturası geldi» 😂 Babamla Mesajlaşma", """
+< Doğalgaz faturası geldi
+> Ne kadar?
+< Söylemiyorum, sen otur
+> Baba ben oturuyorum
+< Şimdi kalk, kombiyi 18'e indir :angry:
+""", """
+— Пришёл счёт за газ
+— Сколько?
+— Не скажу, ты сядь
+— Пап, я сижу
+— А теперь встань и убавь котёл до 18 😠
+""")
+
+chat("tr_kayinvalide_tuz", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Yemeğin tuzu az olmuş» 🙈 Gelin ve Kayınvalide", """
+< Kızım dünkü yemeğin tuzu az olmuş
+> Anneciğim o yemeği Emre yaptı
+< ...
+< Ama çok sağlıklı olmuş :love:
+""", """
+— Доченька, во вчерашней еде мало соли
+— Мама, эту еду готовил Эмре
+— ...
+— Но очень полезно получилось 😍
+""")
+
+chat("tr_babaanne_whatsapp_durum", "Babaannem", "B", "babaanne", "Babaannem: «Durumuma baktın mı?» 😂 Babaannemle Mesajlaşma", """
+< Can, durumuma baktın mı?
+> Hangi durum babaanne?
+< WhatsApp durumu. 47 tane çiçek resmi koydum
+> Hepsine baktım :love:
+< Yalan. Sadece 3 kişi baktı, sen yoksun :eyes:
+""", """
+— Джан, ты смотрел мой статус?
+— Какой статус, бабушка?
+— Статус в WhatsApp. Я поставила 47 фото цветов
+— Все посмотрел 😍
+— Неправда. Посмотрели всего 3 человека, тебя нет 👀
+""")
+
+chat("tr_es_kargo", "Zeynep", "Z", "es", "Zeynep: «Kapıya bir kargo geldi» 😅 Eşimle Mesajlaşma", """
+< Kapıya bir kargo geldi
+> Benim değil
+< Üstünde senin adın var
+> Benim değil, oltanın
+< Olta kendini mi sipariş etti? :eyes:
+> Etti. Ben sadece ödedim :sweat:
+""", """
+— К двери пришла посылка
+— Не моя
+— На ней твоё имя
+— Не моя, это удочка
+— Удочка сама себя заказала? 👀
+— Заказала. Я только оплатил 😅
+""")
+
+chat("tr_anne_simit", "Annem", "A", "anne", "Annem: «Simit al gel» 😂 Annemle Mesajlaşma", """
+< Gelirken 2 simit al
+> Aldım
+< Neden 1 tane getirdin?
+> Yolda biri bitti :sweat:
+< Biri yolda mı bitti, yoksa sen mi bitirdin? :angry:
+""", """
+— Купи 2 симита по дороге
+— Купил
+— Почему принёс один?
+— Один по дороге закончился 😅
+— Он сам закончился, или ты его закончил? 😠
+""")
+
+chat("tr_grup_yilbasi_kim", "Aile grubu", "A", "group", "Aile grubu: «Yılbaşı kimde?» 🎄 Aile Grubu Mesajları", """
+<Annem> Yılbaşı kimde toplanıyoruz?
+<Ablam> Bende olmaz, ev küçük
+<Emre> Bizde olmaz, Zeynep'in annesi geliyor
+> Bende de olmaz, ben öğrenciyim
+<Annem> O zaman hepiniz bizde. Herkes bir yemek getirsin :angry:
+""", """
+Мама: У кого собираемся на Новый год?
+Сестра: У меня нельзя, квартира маленькая
+Эмре: У нас нельзя, приезжает мама Зейнеп
+— У меня тоже нельзя, я студент
+Мама: Тогда все у нас. Каждый принесёт по блюду 😠
+""")
+
+chat("tr_baba_galatasaray", "Babam", "B", "baba", "Babam: «Maçı izliyor musun?» 😂 Babamla Mesajlaşma", """
+< Maçı izliyor musun?
+> Evet baba
+< Gol oldu mu?
+> Baba sen statta değil misin?
+< Evet ama sucuk ekmek sırasındayım :sweat:
+""", """
+— Матч смотришь?
+— Да, пап
+— Гол был?
+— Пап, ты же на стадионе?
+— Да, но я в очереди за хлебом с суджуком 😅
+""")
+
+chat("tr_dede_bayram_harclik", "Dedem", "D", "dede", "Dedem: «Sana harçlık gönderdim» ❤️ Dedemle Mesajlaşma", """
+< Can'ım sana harçlık gönderdim
+> Sağ ol dedeciğim! :love:
+< 20 lira
+> ...
+< 1995'te çok paraydı :smile:
+""", """
+— Джан, я отправил тебе карманные
+— Спасибо, дедушка! 😍
+— 20 лир
+— ...
+— В 1995-м это были большие деньги 🙂
+""")
+
+chat("tr_arkadas_mac", "Kanka", "K", "arkadas", "Kanka: «Maçı bizde izleyelim» 😂 Arkadaşla Mesajlaşma", """
+< Akşam maçı bizde izleyelim
+> Olur, ne getireyim?
+< Cips, kola, çekirdek
+> Sen ne yapacaksın?
+< Ben evi vereceğim :smile:
+""", """
+— Вечером смотрим матч у нас
+— Давай, что принести?
+— Чипсы, колу, семечки
+— А ты что сделаешь?
+— Я предоставлю дом 🙂
+""")
+
+chat("tr_anne_zam", "Annem", "A", "anne", "Annem: «Zam gelmiş» 😂 Annemle Mesajlaşma", """
+< Oğlum her şeye zam gelmiş
+> Evet anne
+< Sana zam geldi mi?
+> Gelmedi
+< O zaman ben sana yemek göndereyim :love:
+""", """
+— Сынок, всё подорожало
+— Да, мам
+— А тебе зарплату подняли?
+— Нет
+— Тогда я тебе еду пришлю 😍
+""")
+
+chat("tr_babaanne_dizi_oyuncu", "Babaannem", "B", "babaanne", "Babaannem: «Dizideki oğlan evlendi mi?» 😂 Babaannemle Mesajlaşma", """
+< Can, dizideki o yakışıklı oğlan gerçekte evli mi?
+> Bilmiyorum babaanne
+< Bir bak internette
+> Neden?
+< Ablana söyleyeceğim :smile:
+""", """
+— Джан, этот красавчик из сериала в жизни женат?
+— Не знаю, бабушка
+— Посмотри в интернете
+— Зачем?
+— Скажу твоей сестре 🙂
+""")
+
+chat("tr_es_spor", "Zeynep", "Z", "es", "Zeynep: «Spor salonuna yazıldım» 😂 Eşimle Mesajlaşma", """
+< Spor salonuna yazıldım
+> Harika! Ne zaman başlıyorsun?
+< Pazartesi
+> Hangi pazartesi?
+< Önemli değil, para ödendi :sweat:
+""", """
+— Я записалась в спортзал
+— Отлично! Когда начинаешь?
+— В понедельник
+— В какой понедельник?
+— Неважно, деньги заплачены 😅
+""")
+
+chat("tr_komsu_gurultu", "Komşu", "K", "komsu", "Komşu: «Gece matkap mı çalışıyor?» 😠 Komşuyla Mesajlaşma", """
+< Gece 11'de matkap mı çalışıyor?
+> Hayır, kocam horluyor
+< Tamam, kusura bakmayın
+< Bir dahaki sefere duvara halı asın :sweat:
+""", """
+— В 11 ночи дрель работает?
+— Нет, муж храпит
+— Ладно, извините
+— В следующий раз повесьте ковёр на стену 😅
+""")
+
+chat("tr_baba_tamir", "Babam", "B", "baba", "Babam: «Musluğu tamir ettim» 😂 Babamla Mesajlaşma", """
+< Mutfaktaki musluğu tamir ettim
+> Helal baba!
+< Ama şimdi banyodaki akıyor :sweat:
+> Nasıl?
+< Bilmiyorum. Su da bilmiyor :smile:
+""", """
+— Я починил кран на кухне
+— Молодец, пап!
+— Но теперь течёт в ванной 😅
+— Как так?
+— Не знаю. Вода тоже не знает 🙂
+""")
+
+chat("tr_anne_kiz_bul", "Annem", "A", "anne", "Annem: «Sana bir kız buldum» 🙈 Annemle Mesajlaşma", """
+< Can, sana bir kız buldum
+> Anne ben 20 yaşındayım, öğrenciyim
+< Çok iyi yemek yapıyormuş
+> Anne...
+< Tamam, kızı değil, yemeğini getireyim :smile:
+""", """
+— Джан, я нашла тебе девушку
+— Мам, мне 20, я студент
+— Говорят, очень хорошо готовит
+— Мам...
+— Ладно, не девушку — её еду принесу 🙂
+""")
+
+chat("tr_kayinvalide_tarif", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Tarifi vereyim mi?» 🙈 Gelin ve Kayınvalide", """
+> Anneciğim sarmanız çok güzeldi, tarifini verir misiniz?
+< Tabii kızım
+< Pirinç, salça, baharat
+> Ne kadar?
+< Göz kararı :smile:
+> Benim gözüm o kadar tecrübeli değil :sweat:
+""", """
+— Мама, ваша сарма была очень вкусной, дадите рецепт?
+— Конечно, доченька
+— Рис, томатная паста, специи
+— Сколько?
+— На глаз 🙂
+— Мой глаз не такой опытный 😅
+""")
+
+chat("tr_es_yildonumu", "Zeynep", "Z", "es", "Zeynep: «Bugün ne günü biliyor musun?» 😅 Eşimle Mesajlaşma", """
+< Bugün ne günü biliyor musun?
+> Salı?
+< Bir daha düşün :angry:
+> Evlilik yıldönümümüz! Tabii ki! Mutlu salılar :love:
+""", """
+— Знаешь, какой сегодня день?
+— Вторник?
+— Подумай ещё 😠
+— Годовщина свадьбы! Конечно! Счастливого вторника 😍
+""")
+
+chat("tr_abla_cocuk", "Ablam", "E", "abla", "Ablam: «Çocuklara 1 saat bakar mısın?» 😅 Ablamla Mesajlaşma", """
+< Can, çocuklara 1 saat bakar mısın?
+> Tamam abla
+< Kapındayız
+> Zaten kapıda mıydınız?! :eyes:
+< Hayır yanlışlıkla 3 saattir buradayız :smile:
+""", """
+— Джан, присмотришь за детьми час?
+— Хорошо, сестра
+— Мы у твоей двери
+— Вы уже были у двери?! 👀
+— Нет, мы тут случайно уже 3 часа 🙂
+""")
+
+chat("tr_taksi_yol", "Taksici", "T", "taksi", "Taksici: «Kestirmeden gidelim» 😂 Taksiciyle Mesajlaşma", """
+< Abi kestirmeden gidelim mi?
+> Olur
+< 40 dakikadır kestirmedeyiz
+> Ne kadar kaldı?
+< Kestirmeyi ben de ilk defa görüyorum :sweat:
+""", """
+— Брат, поедем коротким путём?
+— Давай
+— Мы 40 минут едем коротким путём
+— Сколько осталось?
+— Я этот короткий путь тоже первый раз вижу 😅
+""")
+
+chat("tr_babaanne_alarm", "Babaannem", "B", "babaanne", "Babaannem: «Alarm kurdum» 😂 Babaannemle Mesajlaşma", """
+< Can, telefona alarm kurdum
+> Aferin babaanne!
+< Ama nasıl susturulur?
+> Neden?
+< Sabah 5'ten beri çalıyor, dedeni uyandırdı :sweat:
+""", """
+— Джан, я поставила будильник на телефоне
+— Молодец, бабушка!
+— А как его выключить?
+— А что?
+— Звонит с 5 утра, деда разбудил 😅
+""")
+
+chat("tr_arkadas_borc", "Kanka", "K", "arkadas", "Kanka: «Borcu yarın veririm» 😂 Arkadaşla Mesajlaşma", """
+> Kanka 500 lirayı ne zaman vereceksin?
+< Maaş yatınca
+> Maaşın yattı, gördüm, Instagram'da yeni ayakkabı var
+< Ayakkabı borç değil, ihtiyaç :sweat:
+""", """
+— Братан, когда вернёшь 500 лир?
+— Когда придёт зарплата
+— Зарплата пришла, я видел, в Инстаграме новые кроссовки
+— Кроссовки — не долг, а необходимость 😅
+""")
+
+chat("tr_anne_kazak_buyuk", "Annem", "A", "anne", "Annem: «Sana kazak aldım» ❤️ Annemle Mesajlaşma", """
+< Sana kazak aldım
+> Sağ ol anne! Beden?
+< XXL
+> Anne ben M giyiyorum
+< Büyürsün :love:
+> Anne ben 28 yaşındayım :sweat:
+""", """
+— Я купила тебе свитер
+— Спасибо, мам! Размер?
+— XXL
+— Мам, я ношу M
+— Вырастешь 😍
+— Мам, мне 28 😅
+""")
+
+chat("tr_abla_davet", "Ablam", "E", "abla", "Ablam: «Düğüne kiminle geliyorsun?» 😅 Ablamla Mesajlaşma", """
+< Can, düğüne kiminle geliyorsun?
+> Tek başıma
+< İyi
+< Annem senin masana bir kız oturtmuş :eyes:
+> Abla, beni kurtar :sweat:
+""", """
+— Джан, с кем идёшь на свадьбу?
+— Один
+— Хорошо
+— Мама посадила за твой стол девушку 👀
+— Сестра, спаси меня 😅
+""")
+
+chat("tr_baba_yazi", "Babam", "B", "baba", "Babam: «Telefondaki yazılar büyüdü» 😂 Babamla Mesajlaşma", """
+< Oğlum telefondaki yazılar çok büyüdü
+> Ayarlardan küçültürsün baba
+< Küçülttüm
+> Şimdi nasıl?
+< Şimdi bir ekranda 3 harf var :sweat:
+""", """
+— Сынок, на телефоне буквы стали очень большие
+— Уменьшишь в настройках, пап
+— Уменьшил
+— И как теперь?
+— Теперь на экране 3 буквы 😅
+""")
+
+chat("tr_grup_teyze", "Aile grubu", "A", "group", "Aile grubu: «Teyzeyi kim arayacak?» 😂 Aile Grubu Mesajları", """
+<Annem> Teyzenizi bayramda kim aradı?
+<Ablam> Ben işteydim
+<Emre> Ben yoldaydım
+> Ben sınavdaydım
+<Babaannem> Ben aradım. Bir hafta bize kalmaya geliyor :eyes:
+""", """
+Мама: Кто звонил тёте на праздник?
+Сестра: Я была на работе
+Эмре: Я был в дороге
+— А у меня был экзамен
+Бабушка: Я позвонила. Она едет к нам на неделю 👀
+""")
+
+chat("tr_dede_selfie", "Dedem", "D", "dede", "Dedem: «Selfie çektim» 😂 Dedemle Mesajlaşma", """
+< Can, selfie çektim [photo]
+> Dede sadece alnın görünüyor
+< En güzel yerim orası :smile:
+""", """
+— Джан, я сделал селфи 📷 Фото
+— Дедушка, видно только лоб
+— Это моё самое красивое место 🙂
+""")
+
+chat("tr_kayinvalide_dolma", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Size dolma getirdim» 🙈 Gelin ve Kayınvalide", """
+< Kızım size dolma getirdim, kapıdayım
+> Anneciğim biz de sizin kapınızdayız
+< Neden?
+> Size börek getirdik :sweat:
+""", """
+— Доченька, я принесла вам долму, стою у двери
+— Мама, а мы у вашей двери
+— Зачем?
+— Мы вам бёрек принесли 😅
+""")
+
+chat("tr_anne_bulasik", "Annem", "A", "anne", "Annem: «Bulaşık makinesi bozuldu» 😂 Annemle Mesajlaşma", """
+< Oğlum bulaşık makinesi bozuldu
+> Yenisini alalım mı?
+< Gerek yok
+> Nasıl yıkıyorsunuz?
+< Artık bulaşık makinesi baban :smile:
+""", """
+— Сынок, посудомойка сломалась
+— Купим новую?
+— Не нужно
+— А как моете?
+— Теперь посудомойка — твой папа 🙂
+""")
+
+chat("tr_baba_bardak", "Babam", "B", "baba", "Babam: «Çay bardağımı kim kırdı?» 😠 Babamla Mesajlaşma", """
+< Benim çay bardağımı kim kırdı?
+> Kazara oldu baba
+< O bardak 1987'den kalmaydı
+> Eskiydi zaten
+< Senden eskiydi. Ve daha az sorun çıkarıyordu :angry:
+""", """
+— Кто разбил мой стакан для чая?
+— Случайно вышло, пап
+— Этот стакан был с 1987 года
+— Он и так был старый
+— Он был старше тебя. И проблем от него было меньше 😠
+""")
+
+chat("tr_kayinvalide_cay", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Bu çay mı?» 🙈 Gelin ve Kayınvalide", """
+< Kızım dün demlediğin çay çok açıktı
+> Anneciğim ben açık severim
+< O çay değildi
+< Elma suyuydu :angry:
+""", """
+— Доченька, вчерашний чай, что ты заварила, был очень светлый
+— Мама, я люблю светлый
+— Это был не чай
+— Это был яблочный сок 😠
+""")
+
+chat("tr_babaanne_kolonya", "Babaannem", "B", "babaanne", "Babaannem: «Telefonuna kolonya sürdüm» 😂 Babaannemle Mesajlaşma", """
+< Can, telefonunu kolonyayla sildim, mikrop kalmadı
+> Teşekkürler babaanne
+< Ama şimdi açılmıyor
+> ...
+< Temiz ama :smile:
+""", """
+— Джан, протёрла твой телефон одеколоном, микробов не осталось
+— Спасибо, бабушка
+— Но теперь он не включается
+— ...
+— Зато чистый 🙂
+""")
+
+chat("tr_baba_ugurlu_mont", "Babam", "B", "baba", "Babam: «Derbiye iki bilet aldım» 😂 Babamla Mesajlaşma", """
+< Derbiye iki bilet aldım
+> Süper baba! Beraber mi gidiyoruz?
+< Hayır
+> Diğeri kimin?
+< Uğurlu montumun. Onsuz kazanamıyoruz :sweat:
+""", """
+— Я купил два билета на дерби
+— Супер, пап! Идём вместе?
+— Нет
+— А второй чей?
+— Моей счастливой куртки. Без неё мы не выигрываем 😅
+""")
+
+chat("tr_anne_nazar", "Annem", "A", "anne", "Annem: «Nazar boncuğunu taktın mı?» 😂 Annemle Mesajlaşma", """
+> Anne sınavı geçtim!
+< Gördün mü, nazar boncuğu işe yaradı
+> Anne 3 hafta çalıştım
+< Boncuk sayesinde çalıştın :smile:
+""", """
+— Мам, я сдал экзамен!
+— Видишь, назар помог
+— Мам, я 3 недели занимался
+— Благодаря назару и занимался 🙂
+""")
+
+chat("tr_es_kayinpeder", "Zeynep", "Z", "es", "Zeynep: «Baban beni 9 kere aradı» 😅 Eşimle Mesajlaşma", """
+< Baban beni 9 kere aradı
+> Bir şey mi oldu?
+< Görüntülü aramayı öğreniyormuş
+> Öğrendi mi?
+< Hayır. Ama 9 kere tavanını gördüm :sweat:
+""", """
+— Твой папа звонил мне 9 раз
+— Что-то случилось?
+— Учится делать видеозвонки
+— Научился?
+— Нет. Но я 9 раз видела его потолок 😅
+""")
+
+chat("tr_arkadas_halay", "Kanka", "K", "arkadas", "Kanka: «Düğünde halayı sen çekeceksin» 😂 Arkadaşla Mesajlaşma", """
+< Düğünde halayı sen çekeceksin
+> Ben halay bilmiyorum
+< Merak etme
+< Mendili salla, gerisini mendil yapar :smile:
+""", """
+— На свадьбе халай ведёшь ты
+— Я не умею танцевать халай
+— Не волнуйся
+— Маши платком, остальное платок сделает 🙂
+""")
+
+chat("tr_komsu_manti", "Komşu", "K", "komsu", "Komşu: «Ne pişiriyorsunuz?» 😂 Komşuyla Mesajlaşma", """
+< Ne pişiriyorsunuz, kokusu bize geliyor
+> Mantı
+< Tamam
+< Kaşıklarımızı alıp geliyoruz :smile:
+""", """
+— Что вы готовите, запах до нас доходит
+— Манты
+— Хорошо
+— Берём ложки и идём 🙂
+""")
+
+chat("tr_dede_gazete", "Dedem", "D", "dede", "Dedem: «Gazete nerede?» 😂 Dedemle Mesajlaşma", """
+< Can, bugünkü gazete gelmedi
+> Dede, haberleri telefondan oku
+< Okurum da
+< Telefona balık sarılmıyor :smile:
+""", """
+— Джан, сегодняшняя газета не пришла
+— Дедушка, читай новости в телефоне
+— Читать-то прочитаю
+— Но в телефон рыбу не завернёшь 🙂
+""")
+
+chat("tr_baba_otopark", "Babam", "B", "baba", "Babam: «Arabayı nereye park ettim?» 😅 Babamla Mesajlaşma", """
+< Oğlum AVM'de arabayı nereye park ettiğimi unuttum
+> Fotoğraf çekmedin mi?
+< Çektim
+> Nerede o zaman?
+< Arabanın fotoğrafını çektim, yerinin değil :sweat:
+""", """
+— Сынок, забыл, где припарковал машину в торговом центре
+— Ты не сфотографировал?
+— Сфотографировал
+— Тогда где она?
+— Я сфотографировал машину, а не место 😅
+""")
+
+chat("tr_anne_saklama_kabi", "Annem", "A", "anne", "Annem: «Saklama kabımı getir» 😂 Annemle Mesajlaşma", """
+< Oğlum geçen ay yemek gönderdiğim kap nerede?
+> Bende anne
+< Getir
+> Hemen getiriyorum
+< Boş getirme ama :smile:
+""", """
+— Сынок, где контейнер, в котором я в прошлом месяце передала еду?
+— У меня, мам
+— Принеси
+— Сейчас принесу
+— Только пустым не приноси 🙂
+""")
+
+chat("tr_es_maas", "Zeynep", "Z", "es", "Zeynep: «Maaş yattı mı?» 😅 Eşimle Mesajlaşma", """
+< Maaş yattı mı?
+> Yattı
+< Akşam AVM'ye gidiyoruz
+> Kira, faturalar, kart... Maaş gitti bile :sweat:
+< O zaman AVM'ye sadece bakmaya gidiyoruz :smile:
+""", """
+— Зарплата пришла?
+— Пришла
+— Вечером идём в торговый центр
+— Аренда, счета, карта... Зарплата уже ушла 😅
+— Тогда идём в торговый центр просто посмотреть 🙂
+""")
+
+chat("tr_abla_kedi_isim", "Ablam", "E", "abla", "Ablam: «Kediye isim bul» 😂 Ablamla Mesajlaşma", """
+< Can, yeni kedimize isim bul
+> Muhallebi
+< Güzel ama geç kaldın
+> Babam ne koydu?
+< «Cimbom» :sweat:
+""", """
+— Джан, придумай имя нашей новой кошке
+— Мухаллеби
+— Красиво, но ты опоздал
+— Папа как назвал?
+— «Цимбом» 😅
+""")
+
+chat("tr_kayinvalide_perde", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Perdeleri ne zaman yıkadın?» 🙈 Gelin ve Kayınvalide", """
+< Kızım perdeleri ne zaman yıkadın?
+> Geçen hafta anneciğim
+< Görüntülü aramada toz görünüyor :eyes:
+> Anneciğim o kameranın tozu :sweat:
+""", """
+— Доченька, когда ты стирала шторы?
+— На прошлой неделе, мама
+— По видеосвязи видно пыль 👀
+— Мама, это пыль на камере 😅
+""")
+
+chat("tr_baba_tavla", "Babam", "B", "baba", "Babam: «Tavlada seni yendim» 😂 Babamla Mesajlaşma", """
+> Baba 5 el üst üste kazandım :smile:
+< Ben sana yedirdim
+> 5 el mi?
+< Ben iyi bir babayım :smile:
+""", """
+— Пап, я выиграл 5 партий подряд 🙂
+— Это я тебе поддался
+— 5 партий?
+— Я хороший отец 🙂
+""")
+
+chat("tr_es_kedi_koltuk", "Zeynep", "Z", "es", "Zeynep: «Kedi yine senin koltuğunda» 😂 Eşimle Mesajlaşma", """
+< Kedi yine senin koltuğunda uyuyor
+> Kaldır onu
+< Kaldıramam, çok tatlı uyuyor :love:
+> Ben nereye oturacağım?
+< Yere :smile:
+""", """
+— Кот опять спит в твоём кресле
+— Подними его
+— Не могу, он так мило спит 😍
+— А я куда сяду?
+— На пол 🙂
+""")
+
+chat("tr_babaanne_bir_bir", "Babaannem", "B", "babaanne", "Babaannem: «1 alana 1 bedava» 😂 Babaannemle Mesajlaşma", """
+< Can, markette 1 alana 1 bedava deterjan vardı
+> Kaç tane aldın babaanne?
+< 10 alana 10 bedava :smile:
+> Babaanne evde 20 deterjan mı var?!
+< 2030'a kadar yeter :smile:
+""", """
+— Джан, в магазине была акция на порошок: 1+1
+— Сколько ты взяла, бабушка?
+— 10+10 🙂
+— Бабушка, дома 20 пачек порошка?!
+— До 2030 года хватит 🙂
+""")
+
+chat("tr_baba_harclik_simit", "Babam", "B", "baba", "Babam: «Sana 100 lira harçlık» 😂 Babamla Mesajlaşma", """
+< Can, sana 100 lira harçlık gönderdim
+> Sağ ol baba
+> Baba 100 lirayla 3 simit alınıyor :sweat:
+< O zaman 3 simit al
+< Birini bana getir :smile:
+""", """
+— Джан, отправил тебе 100 лир карманных
+— Спасибо, пап
+— Пап, на 100 лир можно купить 3 симита 😅
+— Тогда купи 3 симита
+— Один принеси мне 🙂
+""")
+
+chat("tr_kayinvalide_zayif", "Kayınvalidem", "K", "kayinvalide", "Kayınvalidem: «Emre zayıflamış» 🙈 Gelin ve Kayınvalide", """
+< Kızım Emre zayıflamış
+> Diyete başladı anneciğim
+< Diyet mi?
+< Yarın 3 kilo köfte gönderiyorum :angry:
+""", """
+— Доченька, Эмре похудел
+— Он сел на диету, мама
+— На диету?
+— Завтра отправляю 3 кило кёфте 😠
+""")
+
+chat("tr_anne_iade", "Annem", "A", "anne", "Annem: «Ayakkabı küçük geldi» 😂 Annemle Mesajlaşma", """
+< Oğlum internetten ayakkabı aldım, küçük geldi
+> İade edelim anne
+< Uğraşma
+< Komşunun kızına verdim, o da bana kek yaptı :smile:
+""", """
+— Сынок, купила обувь в интернете, оказалась мала
+— Давай вернём, мам
+— Не возись
+— Отдала дочке соседки, а она мне испекла кекс 🙂
+""")
+
+chat("tr_es_tatil", "Zeynep", "Z", "es", "Zeynep: «Bu yaz tatile gidelim» 😅 Eşimle Mesajlaşma", """
+< Bu yaz tatile gidelim
+> Olur! Nereye?
+< Annemlere
+> Bu tatil değil :sweat:
+< Annem öyle duymasın :angry:
+""", """
+— Этим летом поедем в отпуск
+— Давай! Куда?
+— К моей маме
+— Это не отпуск 😅
+— Только чтобы мама этого не слышала 😠
+""")
+
+chat("tr_dede_kahvehane", "Dedem", "D", "dede", "Dedem: «Kahvehanedeyim» 😂 Dedemle Mesajlaşma", """
+< Can, kahvehanedeyim, babaannene söyleme
+> Neden?
+< Pazara gidiyorum dedim
+> Ne aldın pazardan?
+< Okey'de 3 el kazandım. Domates almayı unuttum :sweat:
+""", """
+— Джан, я в кофейне, бабушке не говори
+— Почему?
+— Я сказал, что иду на рынок
+— А что купил на рынке?
+— Выиграл 3 партии в окей. Помидоры купить забыл 😅
+""")
+
+chat("tr_komsu_wifi_isim", "Komşu", "K", "komsu", "Komşu: «Wi-Fi adınızı değiştirin» 😂 Komşuyla Mesajlaşma", """
+< Wi-Fi'nizin adını değiştirir misiniz?
+> Neden?
+< «Komşu şifreyi sorma» yazıyor
+> E?
+< Ben sormadım, oğlum sordu :sweat:
+""", """
+— Не могли бы вы переименовать ваш Wi-Fi?
+— Почему?
+— Там написано «Сосед, не спрашивай пароль»
+— И что?
+— Я не спрашивал, это сын спросил 😅
+""")
+
+chat("tr_anne_nokta", "Annem", "A", "anne", "Annem: «Sesin kötü geliyor» ❤️ Annemle Mesajlaşma", """
+< Oğlum sesin kötü geliyor, iyi misin?
+> Anne mesaj yazıyoruz
+< Olsun, yazından anladım :love:
+> Nasıl?
+< Nokta koymuşsun. Sen hiç nokta koymazsın :eyes:
+""", """
+— Сынок, голос у тебя какой-то плохой, всё хорошо?
+— Мам, мы же переписываемся
+— Неважно, по тексту поняла 😍
+— Как?
+— Ты поставил точку. Ты никогда не ставишь точку 👀
+""")
+
+chat("tr_arkadas_kahve", "Kanka", "K", "arkadas", "Kanka: «Kahve ısmarlarım» 😂 Arkadaşla Mesajlaşma", """
+< Akşam çıkalım, kahve benden
+> Süper!
+< Ama ben cüzdanı unuttum
+> Daha buluşmadık bile :eyes:
+< Önceden haber veriyorum :smile:
+""", """
+— Вечером выйдем, кофе с меня
+— Супер!
+— Но я забыл кошелёк
+— Мы ещё даже не встретились 👀
+— Заранее предупреждаю 🙂
+""")
+
+chat("tr_grup_ev_isleri", "Aile grubu", "A", "group", "Aile grubu: «Bulaşığı kim yıkayacak?» 😂 Aile Grubu Mesajları", """
+<Annem> Bu akşam bulaşığı kim yıkıyor?
+<Ablam> Benim derslerim var
+> Benim de
+<Babam> Benim de
+<Annem> Babanın dersi ne?
+<Babam> Maç dersi :smile:
+""", """
+Мама: Кто сегодня вечером моет посуду?
+Сестра: У меня уроки
+— У меня тоже
+Папа: И у меня
+Мама: А у папы какие уроки?
+Папа: Урок футбола 🙂
+""")
+
+chat("tr_es_yemek_deneme", "Zeynep", "Z", "es", "Zeynep: «Yeni tarif denedim» 😅 Eşimle Mesajlaşma", """
+< Yeni bir tarif denedim, akşam yiyeceğiz :love:
+> Ne yaptın?
+< Bilmiyorum
+> Nasıl bilmiyorsun?
+< Tarifteki fotoğrafa hiç benzemedi :sweat:
+""", """
+— Я попробовала новый рецепт, вечером едим 😍
+— Что приготовила?
+— Не знаю
+— Как не знаешь?
+— На фото в рецепте было совсем не похоже 😅
+""")
+
+
+ORDER += ['tr_anne_cay', 'tr_baba_fatura', 'tr_kayinvalide_tuz', 'tr_babaanne_whatsapp_durum', 'tr_es_kargo', 'tr_anne_simit', 'tr_grup_yilbasi_kim', 'tr_baba_galatasaray', 'tr_dede_bayram_harclik', 'tr_arkadas_mac', 'tr_anne_zam', 'tr_babaanne_dizi_oyuncu', 'tr_es_spor', 'tr_komsu_gurultu', 'tr_baba_tamir', 'tr_anne_kiz_bul', 'tr_kayinvalide_tarif', 'tr_es_yildonumu', 'tr_abla_cocuk', 'tr_taksi_yol', 'tr_babaanne_alarm', 'tr_arkadas_borc', 'tr_anne_kazak_buyuk', 'tr_abla_davet', 'tr_baba_yazi', 'tr_grup_teyze', 'tr_dede_selfie', 'tr_kayinvalide_dolma', 'tr_anne_bulasik', 'tr_baba_bardak', 'tr_kayinvalide_cay', 'tr_babaanne_kolonya', 'tr_baba_ugurlu_mont', 'tr_anne_nazar', 'tr_es_kayinpeder', 'tr_arkadas_halay', 'tr_komsu_manti', 'tr_dede_gazete', 'tr_baba_otopark', 'tr_anne_saklama_kabi', 'tr_es_maas', 'tr_abla_kedi_isim', 'tr_kayinvalide_perde', 'tr_baba_tavla', 'tr_es_kedi_koltuk', 'tr_babaanne_bir_bir', 'tr_baba_harclik_simit', 'tr_kayinvalide_zayif', 'tr_anne_iade', 'tr_es_tatil', 'tr_dede_kahvehane', 'tr_komsu_wifi_isim', 'tr_anne_nokta', 'tr_arkadas_kahve', 'tr_grup_ev_isleri', 'tr_es_yemek_deneme']
+assert sorted(ORDER) == sorted(CHATS), set(CHATS) ^ set(ORDER)
