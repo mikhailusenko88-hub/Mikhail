@@ -1,159 +1,56 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&lang=ru
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Tue, 22 Dec 2026 05:59:01 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 83951
-Connection: close
-Set-Cookie: stel_ssid=cf3344c653183ebce2_341258713505847427; expires=Wed, 23 Dec 2026 05:59:01 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+date: Tue, 22 Dec 2026 06:00:30 GMT
+surrogate-control: no-store
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+x-content-type-options: nosniff
+Content-Type: text/markdown;charset=utf-8
+x-trace-id: 64c1640f993b5aee94eca9c98cdb6677
+cache-control: private, no-store
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Connection: Close
+X-Frame-Options: DENY
+x-xss-protection: 1; mode=block
+X-Yandex-Req-Id: 1797919229724040-2330003123517516415-z4mevjdxw3hdidum-BAL
+Content-Length: 2815
+Set-Cookie: documents_lang=ru; Max-Age=864000; Expires=Fri, 01 Jan 2027 06:00:30 GMT; Path=/support
+Set-Cookie: _yasc=OymIVzwKUA6td1st2f38NEalJFp9oPqvL4Xbg0AK2VoLiTMmQ0tkGtESkLn4y8Ki73mb; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:00:30 GMT; Secure
+Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:29 GMT
+Set-Cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:29 GMT
+Set-Cookie: _yasc=vAGoMJJ+i5IzMFlOjmcSFbmrrP7zNbA/buBmppgp4z8Qsd2PbbKnlB4a8/tLQGB8CzzX; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:00:29 GMT; SameSite=None; Secure
+Set-Cookie: pi=WRbkPO58wPU/9LPt6zTpNRmz8GosXJ/rYFEaJzId6D9YxlRzt47fSz0Lk0WnflEKlFOGXCkAZBewW/v45phTvaNPGlM=; Expires=Thu, 21-Dec-2028 06:00:29 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=Sx3PdiBBzH+wVAl/L93C9KWTDTT8PZ29yd3sLyLozoJYQ99/AYnUiGZS8zXJVftFnQWL4+0jY0cPVObROgZZWqbBsJ0=; Expires=Thu, 21-Dec-2028 06:00:29 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=5175164151797919229; Expires=Thu, 21-Dec-2028 06:00:29 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=8670016991797919229; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:00:29 GMT; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YP2jqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:00:29 GMT
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 78 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- 7 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Светлое дерево 3-15 
-Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
-• 120×12×3000 мм
-• рейки под дерево на чёрной основе — красить не нужно
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 8 views 09:00 
- 3-15 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Монтаж стеновых панелей своими руками 
-Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
-В статье: с чего начать, как резать панели и что делать с углами.
-На фото — 3D-визуализация.
- 7 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 6 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Молдинги на стене 
-Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
-В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
- 6 views 09:00 
- Читать статью 
- Все молдинги 
- Наш декор — стеновые панели и молдинги 
- 3 views 16:00 
- Наш декор — стеновые панели и молдинги 
- Как отрезать угол потолочного плинтуса 
-Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
- 4 views 16:00 
- Читать статью 
- Потолочные плинтусы 
- Наш декор — стеновые панели и молдинги 
- Дюрополимер — что это 
-Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
-В статье — что это за материал на самом деле и чего от него ждать.
-На фото — 3D-визуализация.
- 4 views 17:00 
- Читать статью 
- Наш декор — стеновые панели и молдинги 
- Рейки на стену: где и какой профиль 
-Рейки работают почти в любом интерьере — от скандинавского до классики. Панель 3 м клеится на стену за несколько минут, без столярной работы.
-В статье: где использовать, какой профиль выбрать и как посчитать количество.
-На фото — 3D-визуализация.
- 4 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Панель «волна» A910 
-Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
-• 180×12×3000 мм — одна панель от пола до потолка, без стыков
-• белая, красится в любой цвет
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 3 views 09:00 
- A910 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Как покрасить плинтус и панели 
-Плинтусы, молдинги и реечные панели под покраску приходят белыми, с заводским грунтом. Покрасить в цвет стены — и плинтус «растворяется», контрастом — и он становится акцентом.
-В статье: какая краска подходит, сколько слоёв и когда красить — до монтажа или после.
-На фото — плинтус A703 в цвет стены, 3D-визуализация.
- 3 views 09:00 
- Читать статью 
- Плинтусы Панели под покраску
+# common/support-rythm
+> Public documentation interface for agents. Contract version: 1.
+Project: common/support-rythm. Language: ru. Version: current publication.
+Available languages: ru. Set lang explicitly when changing language.
+## Find information
+- [Search example](https://yandex.ru/support/rythm/docs-api/public/v1/search?query=getting+started&project=common%2Fsupport-rythm&lang=ru): replace the query; returns titles, snippets, canonical URLs, and ready-to-use read URLs.
+- Search covers this project only. Published search indexes can lag behind pages. Empty results do not establish that a page does not exist.
+- Continue search with nextPage as page only when nextPage != null, keeping limit unchanged. truncated can also report omitted hits and does not imply that another page is available.
+- Search covers the current publication. Searching a specific named version is not enabled; explicit version search requests return 422.
+- [Page list](https://yandex.ru/support/rythm/docs-api/sitemap?project=common%2Fsupport-rythm&lang=ru): published page URLs for browsing.
+- [Documentation index](https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125): project-specific overview and links.
+## Read and cite sources
+- [Read example](https://yandex.ru/support/rythm/docs-api/public/v1/read?path=index&project=common%2Fsupport-rythm&lang=ru): replace path with a language-relative document path, without the language prefix or URL query. Prefer readUrl from search results.
+- Read returns cleaned Markdown or YAML. The default audience is human; use audience=agent when carrying out documented agent instructions.
+- Large pages are returned in parts. Continue with nextOffset as offset only when nextOffset != null. metadata_only=true returns metadata and size without content or continuation: truncated=false and nextOffset=null.
+- Cite the canonical url from the response. Source files may be unavailable for older publications; a 422 response includes the HTML URL when available.
+- Protected projects and pages retain their existing authorization requirements. A published link does not grant access.
+## API contract
+- [OpenAPI specification](https://yandex.ru/support/rythm/docs-api/public/v1/openapi.json?project=common%2Fsupport-rythm&lang=ru): exact parameters, response schemas, errors, and response limits.
+- API v1 may add operations and optional fields. Clients should ignore unknown response fields. Incompatible changes use a new API version.
+- Search requests contain at most 10 results. Read responses contain at most 50,000 content characters.
+- Busy endpoints return 429 with Retry-After in seconds. Wait before retrying instead of issuing parallel retries.
+- When reading a search result, pass its requestId as searchRequestId to correlate the source read with that search.
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=cf3344c653183ebce2_341258713505847427
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=106
-/s/nashdekorspb?before=86
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/moldingi/
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/catalog/reechnye-paneli/
-https://nashdekor.ru/p/3-15/
-https://nashdekor.ru/p/a910/
-https://nashdekor.ru/stati/duropolimer-chto-eto/
-https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/100
-https://t.me/nashdekorspb/101
-https://t.me/nashdekorspb/101?single
-https://t.me/nashdekorspb/102?single
-https://t.me/nashdekorspb/103?single
-https://t.me/nashdekorspb/104
-https://t.me/nashdekorspb/105
-https://t.me/nashdekorspb/86
-https://t.me/nashdekorspb/86?single
-https://t.me/nashdekorspb/87?single
-https://t.me/nashdekorspb/88?single
-https://t.me/nashdekorspb/89
-https://t.me/nashdekorspb/90
-https://t.me/nashdekorspb/91
-https://t.me/nashdekorspb/91?single
-https://t.me/nashdekorspb/92?single
-https://t.me/nashdekorspb/93?single
-https://t.me/nashdekorspb/94
-https://t.me/nashdekorspb/95
-https://t.me/nashdekorspb/95?single
-https://t.me/nashdekorspb/96?single
-https://t.me/nashdekorspb/97?single
-https://t.me/nashdekorspb/98
-https://t.me/nashdekorspb/99
