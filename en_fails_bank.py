@@ -110,7 +110,7 @@ fail("f_netflix_rude", "Mom", "M", "mom", """
 < Well, he's very rude :angry:
 """)
 
-fail("f_wrong_car", "Uber", "U", "driver", """
+fail("f_wrong_car", "Driver", "D", "driver", """  # 23.12.2026: без бренда (было «Uber»)
 < I'm here
 > I don't see you
 < I see you
