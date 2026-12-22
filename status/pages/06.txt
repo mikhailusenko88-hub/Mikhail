@@ -1,0 +1,31 @@
+URL: https://lkseller.petrovich.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: QRATOR
+Date: Tue, 22 Dec 2026 05:59:10 GMT
+Content-Type: text/html
+Content-Length: 1977
+Connection: close
+ETag: "6b24f225-7b9"
+Strict-Transport-Security: max-age=31536000
+Cache-Control: no-cache, no-store, must-revalidate
+Accept-Ranges: bytes
+Last-Modified: Fri, 18 Dec 2026 08:43:17 GMT
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Set-Cookie: qrator_ssid2=v2.0.1797919149.820.1473e6abx5NxyGzT|oCggWIUrmbz1NOXf|t14tmlHKwgP5Z+Z2Xs+DA0lePh9jGn5yxC2NjMO/h9DR+kueJx/uvnX/G0Fn0exf8W59B8+/C/Dm5iqQH2++WxtD7EtSiDxFnVW2BeCv4Gk=-S+NyIyZkEEJzI7fS2vZPYWl10bc=; Max-Age=1800; Path=/; HttpOnly;  Domain=.petrovich.ru;
+
+Петрович
+
+ССЫЛКИ:
+/apple-touch-icon.png
+/assets/style-DhiyeHKk.css
+/favicon-16x16.png
+/favicon-32x32.png
+/manifest.webmanifest
+/safari-pinned-tab.svg
+/site.webmanifest
+https://fonts.googleapis.com
+https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap
+https://fonts.gstatic.com
