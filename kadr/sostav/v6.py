@@ -1209,6 +1209,23 @@ elif N == '82':   # 21.12.2026: «двое» (С Новым годом, 01.01): 
              dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .80)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .86)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 226, 190); rk = .55
     SPX = (HX, HB - HH * .95)
+elif N == '83':   # 22.12.2026 «у вещи» (Рождество два раза, 02.01): тёплая вечерняя комната под сине-сиреневым светом, слева большая наряженная ёлка, посередине ДВА подарка в золотом сиянии («два раза»), Рон крупно справа ликует (хочет открыть подарок ещё раз), Пик маленький слева у ёлки смеётся
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 83', os.environ.get('V6_LINES', 'РОЖДЕСТВО ДВА РАЗА?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('room_evening', 'room_day') if has(k)), zoom=(0.50, 0.36, 1.26), sky=False, sun=None, blur=3.0)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .95), 3): t = y / (BH * .95); d.rectangle([0, y, BW, y + 3], fill=grad([(26, 30, 150), (70, 50, 200), (150, 80, 210)], t) + (int(float(os.environ.get('V6_FA', 215)) * (1 - t) ** .75),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .47)), float(os.environ.get('V6_HB', .76)), float(os.environ.get('V6_HH', .40))
+    obj = A.layer(); elka(obj, float(os.environ.get('V6_EX', .20)), .86, float(os.environ.get('V6_EH', .74)), seed=83)
+    glow(obj, HX, HB - HH * .45, .46, col=(255, 200, 90), a=175, soft=46); glow(obj, HX, HB - HH * .45, .26, col=(255, 246, 210), a=190, soft=32)
+    GIFT = next(os.path.join(el, f) for f in ('v_gift_GLAVNOE.png', 'v_gift.png') if os.path.exists(os.path.join(el, f)))
+    paste_h(obj, GIFT, HH * .72, HX + float(os.environ.get('V6_G2', .115)), HB + .01, rot=9, bri=1.10, sat=1.30)   # второй подарок — «два раза»
+    paste_h(obj, GIFT, HH, HX, HB, rot=-7, bri=1.12, sat=1.32)
+    items = [dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_TX', .81)), bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .88)), dx=.03, dy=.03, minh=.86, rot=3, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'right_laugh_0_9'), cx=float(os.environ.get('V6_PX', .15)), bottom=.98, h=.44, dx=.03, dy=.04, minh=.85, rot=-3)]
+    order = ['OBJ', 'Пик', 'Рон']; rim = (255, 226, 190); rk = .55
+    SPX = (HX, HB - HH * .95)
 elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зимняя ночь, большая луна (51), посередине огромный снежок (52) и морковка (50) в тёплом сиянии, фонарик; Барсик крупно справа смеётся, Филя слева; надпись в одну строку. Запуск: python3 v6.py sb50-52 el/sb50 out/sb50-52.jpg
     SER, LINES, MW, BASE, WHERE = os.environ.get('V6_PILL', '25 МИНУТ'), ['3 СЕРИИ ПОДРЯД!'], float(os.environ.get('V6_MW', .80)), 110, 'wide'; wide_banner()
     cv = yarko.bright_scene(el, 'winter_night', zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.4)
