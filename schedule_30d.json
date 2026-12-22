@@ -8218,21 +8218,31 @@
   "slot": 2,
   "date": "2027-01-10",
   "time": "14:00",
-  "quotes": [
-   "tolstoy7_path",
-   "tr7_coffee",
-   "pushkin7_north"
-  ],
-  "scenes": [
-   "lone_tree",
-   "candle",
-   "moon_forest"
-  ],
-  "music": "dream_maj7",
-  "seed": 1200,
-  "title": "Мы думаем, как нас выкинет из привычной дорожки, что всё… ✨ Words to keep | Leo Tolstoy #shorts",
-  "description": "Три мысли классиков на акварели: Лев Толстой · Турецкая пословица · Александр Пушкин.\nThree timeless thoughts on watercolor: Leo Tolstoy · Turkish proverb · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d67_2"
+  "was61": {
+   "quotes": [
+    "tolstoy7_path",
+    "tr7_coffee",
+    "pushkin7_north"
+   ],
+   "scenes": [
+    "lone_tree",
+    "candle",
+    "moon_forest"
+   ],
+   "music": "dream_maj7",
+   "seed": 1200,
+   "title": "Мы думаем, как нас выкинет из привычной дорожки, что всё… ✨ Words to keep | Leo Tolstoy #shorts",
+   "description": "Три мысли классиков на акварели: Лев Толстой · Турецкая пословица · Александр Пушкин.\nThree timeless thoughts on watercolor: Leo Tolstoy · Turkish proverb · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d67_2"
+  },
+  "kind": "chat",
+  "chat": "c_wife_yolka_ubrat",
+  "music": "cozy_clarinet",
+  "seed": 6036,
+  "name": "d67_2C_wife_yolka_ubrat",
+  "title": "Жена: «Когда уберёшь ёлку?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nЖена: Когда уберёшь ёлку?\nЯ: На выходных\nЖена: Ты это говорил в прошлом году\nЯ: И убрал же!\nЖена: В марте\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 237,
@@ -8240,22 +8250,32 @@
   "slot": 3,
   "date": "2027-01-10",
   "time": "19:00",
-  "quotes": [
-   "caesar7_die",
-   "ru7_early",
-   "aurelius7_dawn"
-  ],
-  "scenes": [
-   "frost_window",
-   "frozen_lake",
-   "sunrise"
-  ],
-  "music": "golos_gimn",
-  "seed": 1201,
-  "title": "Жребий брошен ✨ Julius Caesar + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Юлий Цезарь · Русская пословица · Марк Аврелий.\nThree timeless thoughts on watercolor: Julius Caesar · Russian proverb · Marcus Aurelius.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d67_3",
-  "music_was": "orch_cello"
+  "was61": {
+   "quotes": [
+    "caesar7_die",
+    "ru7_early",
+    "aurelius7_dawn"
+   ],
+   "scenes": [
+    "frost_window",
+    "frozen_lake",
+    "sunrise"
+   ],
+   "music": "golos_gimn",
+   "music_was": "orch_cello",
+   "seed": 1201,
+   "title": "Жребий брошен ✨ Julius Caesar + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Юлий Цезарь · Русская пословица · Марк Аврелий.\nThree timeless thoughts on watercolor: Julius Caesar · Russian proverb · Marcus Aurelius.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d67_3"
+  },
+  "kind": "chat",
+  "chat": "c_mama_salaty_10",
+  "music": "orch_lullaby",
+  "seed": 6037,
+  "name": "d67_3C_mama_salaty_10",
+  "title": "10 января. Мама: «Салаты ещё остались» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nМама: Сынок, приезжай, салаты ещё остались\nЯ: Мам, уже 10 января\nМама: Оливье как новый\nЯ: Он с 31-го?\nМама: Я его 7-го доделала\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 238,
@@ -8307,22 +8327,32 @@
   "slot": 2,
   "date": "2027-01-11",
   "time": "14:00",
-  "quotes": [
-   "shakespeare7_mind",
-   "whitman7_miracle",
-   "john7_fear"
-  ],
-  "scenes": [
-   "meadow",
-   "lone_tree",
-   "steppe_horses"
-  ],
-  "music": "golos_kolybelnaya",
-  "seed": 1203,
-  "title": "Любовь смотрит не глазами, а душой ✨ Words to keep | William Shakespeare #shorts",
-  "description": "Три мысли классиков на акварели: Уильям Шекспир · Уолт Уитмен · Первое послание Иоанна.\nThree timeless thoughts on watercolor: William Shakespeare · Walt Whitman · First Epistle of John.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d68_2",
-  "music_was": "cozy_clarinet"
+  "was61": {
+   "quotes": [
+    "shakespeare7_mind",
+    "whitman7_miracle",
+    "john7_fear"
+   ],
+   "scenes": [
+    "meadow",
+    "lone_tree",
+    "steppe_horses"
+   ],
+   "music": "golos_kolybelnaya",
+   "music_was": "cozy_clarinet",
+   "seed": 1203,
+   "title": "Любовь смотрит не глазами, а душой ✨ Words to keep | William Shakespeare #shorts",
+   "description": "Три мысли классиков на акварели: Уильям Шекспир · Уолт Уитмен · Первое послание Иоанна.\nThree timeless thoughts on watercolor: William Shakespeare · Walt Whitman · First Epistle of John.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d68_2"
+  },
+  "kind": "chat",
+  "chat": "c_nachalnik_posle_prazdnikov",
+  "music": "orch_lullaby",
+  "seed": 6039,
+  "name": "d68_2C_nachalnik_posle_prazdnikov",
+  "title": "Начальник: «Как отдохнули?» 😅 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nНачальник: Доброе утро! Как отдохнули?\nЯ: Отлично, спасибо!\nНачальник: Тогда отчёт за декабрь к обеду\nЯ: Я только понял, что отдохнул не очень\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 240,
@@ -8330,21 +8360,31 @@
   "slot": 3,
   "date": "2027-01-11",
   "time": "19:00",
-  "quotes": [
-   "cn7_see",
-   "rossetti7_wind",
-   "pushkin7_road"
-  ],
-  "scenes": [
-   "street_lamp",
-   "windmill",
-   "moon_forest"
-  ],
-  "music": "orch_night",
-  "seed": 1204,
-  "title": "Лучше один раз увидеть, чем сто раз услышать ✨ Chinese proverb + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Китайская пословица · Кристина Россетти · Александр Пушкин.\nThree timeless thoughts on watercolor: Chinese proverb · Christina Rossetti · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d68_3"
+  "was61": {
+   "quotes": [
+    "cn7_see",
+    "rossetti7_wind",
+    "pushkin7_road"
+   ],
+   "scenes": [
+    "street_lamp",
+    "windmill",
+    "moon_forest"
+   ],
+   "music": "orch_night",
+   "seed": 1204,
+   "title": "Лучше один раз увидеть, чем сто раз услышать ✨ Chinese proverb + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Китайская пословица · Кристина Россетти · Александр Пушкин.\nThree timeless thoughts on watercolor: Chinese proverb · Christina Rossetti · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d68_3"
+  },
+  "kind": "chat",
+  "chat": "c_doch_shkola",
+  "music": "dream_maj7",
+  "seed": 6040,
+  "name": "d68_3C_doch_shkola",
+  "title": "Дочь: «Каникулы кончились?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nДоченька: Пап, а каникулы точно кончились?\nЯ: Да, завтра в школу\nДоченька: А можно я ещё денёк поболею?\nЯ: Ты же не болеешь\nДоченька: Вот поэтому и прошу денёк — заранее\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 241,
@@ -8375,21 +8415,31 @@
   "slot": 2,
   "date": "2027-01-12",
   "time": "14:00",
-  "quotes": [
-   "krylov7_casket",
-   "chiyo7_bucket",
-   "blake7_joy"
-  ],
-  "scenes": [
-   "frost_window",
-   "lotus",
-   "sunrise"
-  ],
-  "music": "ballad_violin",
-  "seed": 1206,
-  "title": "А ларчик просто открывался ✨ Words to keep | Ivan Krylov #shorts",
-  "description": "Три мысли классиков на акварели: Иван Крылов · Тиё-ни · Уильям Блейк.\nThree timeless thoughts on watercolor: Ivan Krylov · Chiyo-ni · William Blake.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d69_2"
+  "was61": {
+   "quotes": [
+    "krylov7_casket",
+    "chiyo7_bucket",
+    "blake7_joy"
+   ],
+   "scenes": [
+    "frost_window",
+    "lotus",
+    "sunrise"
+   ],
+   "music": "ballad_violin",
+   "seed": 1206,
+   "title": "А ларчик просто открывался ✨ Words to keep | Ivan Krylov #shorts",
+   "description": "Три мысли классиков на акварели: Иван Крылов · Тиё-ни · Уильям Блейк.\nThree timeless thoughts on watercolor: Ivan Krylov · Chiyo-ni · William Blake.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d69_2"
+  },
+  "kind": "chat",
+  "chat": "c_muzh_vesy",
+  "music": "dream_maj7",
+  "seed": 6042,
+  "name": "d69_2C_muzh_vesy",
+  "title": "Муж встал на весы после праздников 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nМуж: Весы сломались\nЯ: Что показывают?\nМуж: Ерунду какую-то, +4 кило\nЯ: Может, не весы?\nМуж: Купим новые. Добрые\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 243,
@@ -8397,22 +8447,32 @@
   "slot": 3,
   "date": "2027-01-12",
   "time": "19:00",
-  "quotes": [
-   "lat7_repeat",
-   "surikov7_village",
-   "libai7_moon"
-  ],
-  "scenes": [
-   "beach",
-   "winter",
-   "moon_forest"
-  ],
-  "music": "golos_doroga",
-  "seed": 1207,
-  "title": "Повторение — мать учения ✨ Latin proverb + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Латинская пословица · Иван Суриков · Ли Бо.\nThree timeless thoughts on watercolor: Latin proverb · Ivan Surikov · Li Bai.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d69_3",
-  "music_was": "orch_sea"
+  "was61": {
+   "quotes": [
+    "lat7_repeat",
+    "surikov7_village",
+    "libai7_moon"
+   ],
+   "scenes": [
+    "beach",
+    "winter",
+    "moon_forest"
+   ],
+   "music": "golos_doroga",
+   "music_was": "orch_sea",
+   "seed": 1207,
+   "title": "Повторение — мать учения ✨ Latin proverb + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Латинская пословица · Иван Суриков · Ли Бо.\nThree timeless thoughts on watercolor: Latin proverb · Ivan Surikov · Li Bai.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d69_3"
+  },
+  "kind": "chat",
+  "chat": "c_babushka_staryy_ng",
+  "music": "cozy_clarinet",
+  "seed": 6043,
+  "name": "d69_3C_babushka_staryy_ng",
+  "title": "Бабушка: «Старый Новый год отмечаем?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nБабушка: Внучек, 13-го Старый Новый год, приезжай\nЯ: Бабуль, мы же Новый уже отметили\nБабушка: Тот был новый, а этот наш, старый\nЯ: А что будет?\nБабушка: Всё то же самое, только пельмени я лепила сама\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 244,
@@ -8442,22 +8502,32 @@
   "slot": 2,
   "date": "2027-01-13",
   "time": "14:00",
-  "quotes": [
-   "tolstoy7_hearts",
-   "kz7_father",
-   "shonagon7_winter"
-  ],
-  "scenes": [
-   "waterfall",
-   "sea",
-   "winter_village"
-  ],
-  "music": "golos_prostor",
-  "seed": 1209,
-  "title": "Сколько сердец, столько и родов любви ✨ Words to keep | Leo Tolstoy #shorts",
-  "description": "Три мысли классиков на акварели: Лев Толстой · Казахская пословица · Сэй-Сёнагон.\nThree timeless thoughts on watercolor: Leo Tolstoy · Kazakh proverb · Sei Shōnagon.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d70_2",
-  "music_was": "canon_strings"
+  "was61": {
+   "quotes": [
+    "tolstoy7_hearts",
+    "kz7_father",
+    "shonagon7_winter"
+   ],
+   "scenes": [
+    "waterfall",
+    "sea",
+    "winter_village"
+   ],
+   "music": "golos_prostor",
+   "music_was": "canon_strings",
+   "seed": 1209,
+   "title": "Сколько сердец, столько и родов любви ✨ Words to keep | Leo Tolstoy #shorts",
+   "description": "Три мысли классиков на акварели: Лев Толстой · Казахская пословица · Сэй-Сёнагон.\nThree timeless thoughts on watercolor: Leo Tolstoy · Kazakh proverb · Sei Shōnagon.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d70_2"
+  },
+  "kind": "chat",
+  "chat": "c_sestra_dieta_janv",
+  "music": "cozy_clarinet",
+  "seed": 6045,
+  "name": "d70_2C_sestra_dieta_janv",
+  "title": "Сестра: «С понедельника — никаких сладостей» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nСестра: С понедельника — никаких сладостей\nЯ: Сегодня понедельник\nСестра: Я имела в виду следующий\nЯ: Ты так говорила 3 понедельника назад\nСестра: Значит, коплю силы\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 246,
@@ -8465,21 +8535,31 @@
   "slot": 3,
   "date": "2027-01-13",
   "time": "19:00",
-  "quotes": [
-   "kipling7_blood",
-   "zeno_ears",
-   "confucius7_pines"
-  ],
-  "scenes": [
-   "savanna",
-   "lone_tree",
-   "moon_forest"
-  ],
-  "music": "orch_winter",
-  "seed": 1210,
-  "title": "Мы с тобой одной крови — ты и я ✨ Rudyard Kipling + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Редьярд Киплинг · Зенон Китийский · Конфуций.\nThree timeless thoughts on watercolor: Rudyard Kipling · Zeno of Citium · Confucius.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d70_3"
+  "was61": {
+   "quotes": [
+    "kipling7_blood",
+    "zeno_ears",
+    "confucius7_pines"
+   ],
+   "scenes": [
+    "savanna",
+    "lone_tree",
+    "moon_forest"
+   ],
+   "music": "orch_winter",
+   "seed": 1210,
+   "title": "Мы с тобой одной крови — ты и я ✨ Rudyard Kipling + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Редьярд Киплинг · Зенон Китийский · Конфуций.\nThree timeless thoughts on watercolor: Rudyard Kipling · Zeno of Citium · Confucius.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d70_3"
+  },
+  "kind": "chat",
+  "chat": "c_tescha_podarki",
+  "music": "orch_lullaby",
+  "seed": 6046,
+  "name": "d70_3C_tescha_podarki",
+  "title": "Тёща про подарок на Новый год 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nТёща: Зятёк, спасибо за подарок\nЯ: Понравилась сковородка?\nТёща: Очень. Теперь знаю, чем тебя встречать\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 247,
@@ -8510,21 +8590,31 @@
   "slot": 2,
   "date": "2027-01-14",
   "time": "14:00",
-  "quotes": [
-   "lat7_times",
-   "poe7_dream",
-   "exupery7_stars"
-  ],
-  "scenes": [
-   "street_lamp",
-   "balloons",
-   "aurora"
-  ],
-  "music": "dorian_clarinet",
-  "seed": 1212,
-  "title": "Времена меняются, и мы меняемся вместе с ними ✨ Words to keep | Latin proverb #shorts",
-  "description": "Три мысли классиков на акварели: Латинская пословица · Эдгар По · Антуан де Сент-Экзюпери.\nThree timeless thoughts on watercolor: Latin proverb · Edgar Allan Poe · Antoine de Saint-Exupéry.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d71_2"
+  "was61": {
+   "quotes": [
+    "lat7_times",
+    "poe7_dream",
+    "exupery7_stars"
+   ],
+   "scenes": [
+    "street_lamp",
+    "balloons",
+    "aurora"
+   ],
+   "music": "dorian_clarinet",
+   "seed": 1212,
+   "title": "Времена меняются, и мы меняемся вместе с ними ✨ Words to keep | Latin proverb #shorts",
+   "description": "Три мысли классиков на акварели: Латинская пословица · Эдгар По · Антуан де Сент-Экзюпери.\nThree timeless thoughts on watercolor: Latin proverb · Edgar Allan Poe · Antoine de Saint-Exupéry.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d71_2"
+  },
+  "kind": "chat",
+  "chat": "c_drug_sneg",
+  "music": "orch_lullaby",
+  "seed": 6048,
+  "name": "d71_2C_drug_sneg",
+  "title": "Друг: «Помоги машину откопать» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nСерёга: Выручай, машину замело, помоги откопать\nЯ: Где ты?\nСерёга: У твоего подъезда\nЯ: Серёга, у моего подъезда моя машина\nСерёга: Ну вот, двоим и откопаем\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 249,
@@ -8532,22 +8622,32 @@
   "slot": 3,
   "date": "2027-01-14",
   "time": "19:00",
-  "quotes": [
-   "vivekananda7_arise",
-   "plato7_whole",
-   "muir7_walk"
-  ],
-  "scenes": [
-   "alpine",
-   "boat_dusk",
-   "frozen_lake"
-  ],
-  "music": "golos_kolybelnaya",
-  "seed": 1213,
-  "title": "Встань, проснись и не останавливайся, пока не достигнешь цели ✨ Swami Vivekananda + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Свами Вивекананда · Платон · Джон Мьюир.\nThree timeless thoughts on watercolor: Swami Vivekananda · Plato · John Muir.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d71_3",
-  "music_was": "orch_horns"
+  "was61": {
+   "quotes": [
+    "vivekananda7_arise",
+    "plato7_whole",
+    "muir7_walk"
+   ],
+   "scenes": [
+    "alpine",
+    "boat_dusk",
+    "frozen_lake"
+   ],
+   "music": "golos_kolybelnaya",
+   "music_was": "orch_horns",
+   "seed": 1213,
+   "title": "Встань, проснись и не останавливайся, пока не достигнешь цели ✨ Swami Vivekananda + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Свами Вивекананда · Платон · Джон Мьюир.\nThree timeless thoughts on watercolor: Swami Vivekananda · Plato · John Muir.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d71_3"
+  },
+  "kind": "chat",
+  "chat": "c_mama_zvonok",
+  "music": "dream_maj7",
+  "seed": 6049,
+  "name": "d71_3C_mama_zvonok",
+  "title": "Мама: «Ты почему не звонишь?» 😅 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nМама: Ты почему не звонишь?\nЯ: Мам, мы вчера час разговаривали\nМама: Вчера — это вчера\nЯ: А что сегодня?\nМама: А сегодня я по тебе соскучилась\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 250,
@@ -8577,22 +8677,32 @@
   "slot": 2,
   "date": "2027-01-15",
   "time": "14:00",
-  "quotes": [
-   "heraclitus7_sun",
-   "laozi7_wheel",
-   "pushkin7_besy"
-  ],
-  "scenes": [
-   "sunrise",
-   "bullfinches",
-   "street_lamp"
-  ],
-  "music": "golos_rassvet",
-  "seed": 1215,
-  "title": "Солнце новое каждый день ✨ Words to keep | Heraclitus #shorts",
-  "description": "Три мысли классиков на акварели: Гераклит · Лао-цзы · Александр Пушкин.\nThree timeless thoughts on watercolor: Heraclitus · Lao Tzu · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d72_2",
-  "music_was": "sax_ballad"
+  "was61": {
+   "quotes": [
+    "heraclitus7_sun",
+    "laozi7_wheel",
+    "pushkin7_besy"
+   ],
+   "scenes": [
+    "sunrise",
+    "bullfinches",
+    "street_lamp"
+   ],
+   "music": "golos_rassvet",
+   "music_was": "sax_ballad",
+   "seed": 1215,
+   "title": "Солнце новое каждый день ✨ Words to keep | Heraclitus #shorts",
+   "description": "Три мысли классиков на акварели: Гераклит · Лао-цзы · Александр Пушкин.\nThree timeless thoughts on watercolor: Heraclitus · Lao Tzu · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d72_2"
+  },
+  "kind": "chat",
+  "chat": "c_wife_kartochka",
+  "music": "dream_maj7",
+  "seed": 6051,
+  "name": "d72_2C_wife_kartochka",
+  "title": "Жена увидела выписку по карте 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nЖена: Что за покупка «Рыбалка 24» на 18 000?\nЯ: Это… для дома\nЖена: Для дома?\nЯ: Удочка. Буду ловить на ужин\nЖена: Тогда весь январь ужин — твой\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 252,
@@ -8600,21 +8710,31 @@
   "slot": 3,
   "date": "2027-01-15",
   "time": "19:00",
-  "quotes": [
-   "burnett7_garden",
-   "kilmer7_tree",
-   "sophocles7_love"
-  ],
-  "scenes": [
-   "lavender",
-   "birch",
-   "frozen_lake"
-  ],
-  "music": "orch_lullaby",
-  "seed": 1216,
-  "title": "Если смотреть правильно, весь мир — это сад ✨ Frances Hodgson Burnett + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Фрэнсис Бёрнетт · Джойс Килмер · Софокл.\nThree timeless thoughts on watercolor: Frances Hodgson Burnett · Joyce Kilmer · Sophocles.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d72_3"
+  "was61": {
+   "quotes": [
+    "burnett7_garden",
+    "kilmer7_tree",
+    "sophocles7_love"
+   ],
+   "scenes": [
+    "lavender",
+    "birch",
+    "frozen_lake"
+   ],
+   "music": "orch_lullaby",
+   "seed": 1216,
+   "title": "Если смотреть правильно, весь мир — это сад ✨ Frances Hodgson Burnett + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Фрэнсис Бёрнетт · Джойс Килмер · Софокл.\nThree timeless thoughts on watercolor: Frances Hodgson Burnett · Joyce Kilmer · Sophocles.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d72_3"
+  },
+  "kind": "chat",
+  "chat": "c_papa_sneg",
+  "music": "cozy_clarinet",
+  "seed": 6052,
+  "name": "d72_3C_papa_sneg",
+  "title": "Папа: «Приезжай, снег почистим» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nПапа: Сынок, в субботу приезжай на дачу\nЯ: Зачем зимой?\nПапа: Снег почистим, шашлык пожарим\nЯ: А шашлык зачем?\nПапа: Без шашлыка ты снег чистить не приедешь\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 253,
@@ -8645,21 +8765,31 @@
   "slot": 2,
   "date": "2027-01-16",
   "time": "14:00",
-  "quotes": [
-   "pliny7_line",
-   "ir7_laugh",
-   "ovid7_rest"
-  ],
-  "scenes": [
-   "frost_window",
-   "alpine",
-   "wheat"
-  ],
-  "music": "orch_dorian",
-  "seed": 1218,
-  "title": "Ни дня без строчки ✨ Words to keep | Pliny the Elder #shorts",
-  "description": "Три мысли классиков на акварели: Плиний Старший · Ирландская пословица · Овидий.\nThree timeless thoughts on watercolor: Pliny the Elder · Irish proverb · Ovid.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d73_2"
+  "was61": {
+   "quotes": [
+    "pliny7_line",
+    "ir7_laugh",
+    "ovid7_rest"
+   ],
+   "scenes": [
+    "frost_window",
+    "alpine",
+    "wheat"
+   ],
+   "music": "orch_dorian",
+   "seed": 1218,
+   "title": "Ни дня без строчки ✨ Words to keep | Pliny the Elder #shorts",
+   "description": "Три мысли классиков на акварели: Плиний Старший · Ирландская пословица · Овидий.\nThree timeless thoughts on watercolor: Pliny the Elder · Irish proverb · Ovid.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d73_2"
+  },
+  "kind": "chat",
+  "chat": "c_syn_kanikuly",
+  "music": "cozy_clarinet",
+  "seed": 6054,
+  "name": "d73_2C_syn_kanikuly",
+  "title": "Сын: «Можно ещё 5 минут?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nСын: Мам, можно ещё 5 минут поиграть?\nЯ: Ты играешь с обеда\nСын: Ну это были игровые 5 минут\nЯ: А сейчас какие?\nСын: Последние. Честно\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 255,
@@ -8667,22 +8797,32 @@
   "slot": 3,
   "date": "2027-01-16",
   "time": "19:00",
-  "quotes": [
-   "ru7_goodpeople",
-   "tyutchev7_sea",
-   "pushkin7_carpets"
-  ],
-  "scenes": [
-   "bullfinches",
-   "night",
-   "tianshan_winter"
-  ],
-  "music": "golos_prostor",
-  "seed": 1219,
-  "title": "Мир не без добрых людей ✨ Russian proverb + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Русская пословица · Фёдор Тютчев · Александр Пушкин.\nThree timeless thoughts on watercolor: Russian proverb · Fyodor Tyutchev · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d73_3",
-  "music_was": "orch_lydian"
+  "was61": {
+   "quotes": [
+    "ru7_goodpeople",
+    "tyutchev7_sea",
+    "pushkin7_carpets"
+   ],
+   "scenes": [
+    "bullfinches",
+    "night",
+    "tianshan_winter"
+   ],
+   "music": "golos_prostor",
+   "music_was": "orch_lydian",
+   "seed": 1219,
+   "title": "Мир не без добрых людей ✨ Russian proverb + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Русская пословица · Фёдор Тютчев · Александр Пушкин.\nThree timeless thoughts on watercolor: Russian proverb · Fyodor Tyutchev · Alexander Pushkin.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d73_3"
+  },
+  "kind": "chat",
+  "chat": "c_kollega_obed",
+  "music": "orch_lullaby",
+  "seed": 6055,
+  "name": "d73_3C_kollega_obed",
+  "title": "Коллега: «Пойдём на обед?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nЛена с работы: Пойдём на обед?\nЯ: Я на диете\nЛена с работы: Я тоже\nЯ: Тогда куда пойдём?\nЛена с работы: В пиццерию. Посидим, посмотрим на неё\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 256,
@@ -8712,22 +8852,32 @@
   "slot": 2,
   "date": "2027-01-17",
   "time": "14:00",
-  "quotes": [
-   "schiller7_joy",
-   "lermontov7_peaks",
-   "khayyam7_today"
-  ],
-  "scenes": [
-   "sunrise",
-   "alpine",
-   "lotus"
-  ],
-  "music": "golos_gimn",
-  "seed": 1221,
-  "title": "Радость, искра божества ✨ Words to keep | Friedrich Schiller #shorts",
-  "description": "Три мысли классиков на акварели: Фридрих Шиллер · Михаил Лермонтов · Омар Хайям.\nThree timeless thoughts on watercolor: Friedrich Schiller · Mikhail Lermontov · Omar Khayyam.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d74_2",
-  "music_was": "orch_dawn"
+  "was61": {
+   "quotes": [
+    "schiller7_joy",
+    "lermontov7_peaks",
+    "khayyam7_today"
+   ],
+   "scenes": [
+    "sunrise",
+    "alpine",
+    "lotus"
+   ],
+   "music": "golos_gimn",
+   "music_was": "orch_dawn",
+   "seed": 1221,
+   "title": "Радость, искра божества ✨ Words to keep | Friedrich Schiller #shorts",
+   "description": "Три мысли классиков на акварели: Фридрих Шиллер · Михаил Лермонтов · Омар Хайям.\nThree timeless thoughts on watercolor: Friedrich Schiller · Mikhail Lermontov · Omar Khayyam.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d74_2"
+  },
+  "kind": "chat",
+  "chat": "c_babushka_subtitry",
+  "music": "orch_lullaby",
+  "seed": 6057,
+  "name": "d74_2C_babushka_subtitry",
+  "title": "Бабушка: «Как включить субтитры?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nБабушка: Внучек, как сделать, чтобы в телевизоре внизу писали?\nЯ: Субтитры? Кнопка «Sub» на пульте\nБабушка: Нажала. Теперь пишут на английском\nЯ: Бабуль, а фильм какой?\nБабушка: Наш, «Ирония судьбы»\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 258,
@@ -8735,21 +8885,31 @@
   "slot": 3,
   "date": "2027-01-17",
   "time": "19:00",
-  "quotes": [
-   "ru7_home",
-   "pushkin7_nanny",
-   "carlyle7_work"
-  ],
-  "scenes": [
-   "winter_village",
-   "cabin",
-   "frost_window"
-  ],
-  "music": "ballad_violin",
-  "seed": 1222,
-  "title": "В гостях хорошо, а дома лучше ✨ Russian proverb + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Русская пословица · Александр Пушкин · Томас Карлейль.\nThree timeless thoughts on watercolor: Russian proverb · Alexander Pushkin · Thomas Carlyle.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d74_3"
+  "was61": {
+   "quotes": [
+    "ru7_home",
+    "pushkin7_nanny",
+    "carlyle7_work"
+   ],
+   "scenes": [
+    "winter_village",
+    "cabin",
+    "frost_window"
+   ],
+   "music": "ballad_violin",
+   "seed": 1222,
+   "title": "В гостях хорошо, а дома лучше ✨ Russian proverb + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Русская пословица · Александр Пушкин · Томас Карлейль.\nThree timeless thoughts on watercolor: Russian proverb · Alexander Pushkin · Thomas Carlyle.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d74_3"
+  },
+  "kind": "chat",
+  "chat": "c_muzh_spisok_magazin",
+  "music": "dream_maj7",
+  "seed": 6058,
+  "name": "d74_3C_muzh_spisok_magazin",
+  "title": "Муж в магазине со списком 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nМуж: Я в магазине. Что брать?\nЯ: Я же написала список\nМуж: В списке «и что-нибудь к чаю»\nЯ: Да\nМуж: Взял торт. И себе пельменей. Это к чаю\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 259,
@@ -8780,21 +8940,31 @@
   "slot": 2,
   "date": "2027-01-18",
   "time": "14:00",
-  "quotes": [
-   "holmes7_home",
-   "ru7_frost",
-   "aesop7_grapes"
-  ],
-  "scenes": [
-   "frost_window",
-   "frozen_lake",
-   "steppe_yurts"
-  ],
-  "music": "orch_hope",
-  "seed": 1224,
-  "title": "Где мы любим — там и дом: дом, который могут… ✨ Words to keep | Oliver Wendell Holmes #shorts",
-  "description": "Три мысли классиков на акварели: Оливер Уэнделл Холмс · Русская пословица · Эзоп.\nThree timeless thoughts on watercolor: Oliver Wendell Holmes · Russian proverb · Aesop.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d75_2"
+  "was61": {
+   "quotes": [
+    "holmes7_home",
+    "ru7_frost",
+    "aesop7_grapes"
+   ],
+   "scenes": [
+    "frost_window",
+    "frozen_lake",
+    "steppe_yurts"
+   ],
+   "music": "orch_hope",
+   "seed": 1224,
+   "title": "Где мы любим — там и дом: дом, который могут… ✨ Words to keep | Oliver Wendell Holmes #shorts",
+   "description": "Три мысли классиков на акварели: Оливер Уэнделл Холмс · Русская пословица · Эзоп.\nThree timeless thoughts on watercolor: Oliver Wendell Holmes · Russian proverb · Aesop.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d75_2"
+  },
+  "kind": "chat",
+  "chat": "c_doch_prazdnik_konchilsya",
+  "music": "dream_maj7",
+  "seed": 6060,
+  "name": "d75_2C_doch_prazdnik_konchilsya",
+  "title": "Дочь: «Можно я у вас поживу?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nДоченька: Мам, можно я у вас поживу пару дней?\nЯ: Что случилось?\nДоченька: У меня в квартире ёлка осыпалась\nЯ: Ну подмети\nДоченька: Я и прошу пару дней. Поживу, пока ты подметёшь\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 261,
@@ -8802,22 +8972,32 @@
   "slot": 3,
   "date": "2027-01-18",
   "time": "19:00",
-  "quotes": [
-   "zhukovsky7_svetlana",
-   "epictetus7_fig",
-   "prutkov7_pebbles"
-  ],
-  "scenes": [
-   "winter_village",
-   "apple_orchard",
-   "swans"
-  ],
-  "music": "golos_rassvet",
-  "seed": 1225,
-  "title": "Раз в крещенский вечерок девушки гадали: за ворота башмачок… ✨ Vasily Zhukovsky + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Василий Жуковский · Эпиктет · Козьма Прутков.\nThree timeless thoughts on watercolor: Vasily Zhukovsky · Epictetus · Kozma Prutkov.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d75_3",
-  "music_was": "canon_strings"
+  "was61": {
+   "quotes": [
+    "zhukovsky7_svetlana",
+    "epictetus7_fig",
+    "prutkov7_pebbles"
+   ],
+   "scenes": [
+    "winter_village",
+    "apple_orchard",
+    "swans"
+   ],
+   "music": "golos_rassvet",
+   "music_was": "canon_strings",
+   "seed": 1225,
+   "title": "Раз в крещенский вечерок девушки гадали: за ворота башмачок… ✨ Vasily Zhukovsky + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Василий Жуковский · Эпиктет · Козьма Прутков.\nThree timeless thoughts on watercolor: Vasily Zhukovsky · Epictetus · Kozma Prutkov.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d75_3"
+  },
+  "kind": "chat",
+  "chat": "c_sosed_remont_janv",
+  "music": "cozy_clarinet",
+  "seed": 6061,
+  "name": "d75_3C_sosed_remont_janv",
+  "title": "Сосед сверху: «Мы начинаем ремонт» 😅 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nСосед сверху: Добрый день! Предупреждаем, с понедельника ремонт\nЯ: Надолго?\nСосед сверху: Недели на две\nЯ: Ну ладно\nСосед сверху: В прошлый раз мы тоже говорили две. Вышло полгода\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 262,
@@ -8847,22 +9027,32 @@
   "slot": 2,
   "date": "2027-01-19",
   "time": "14:00",
-  "quotes": [
-   "seneca7_imagine",
-   "defoe7_thankful",
-   "tyutchev7_rainbow"
-  ],
-  "scenes": [
-   "birch",
-   "sea",
-   "waterfall"
-  ],
-  "music": "golos_doroga",
-  "seed": 1227,
-  "title": "Мы чаще страдаем в воображении, чем в действительности ✨ Words to keep | Seneca #shorts",
-  "description": "Три мысли классиков на акварели: Сенека · Даниэль Дефо · Фёдор Тютчев.\nThree timeless thoughts on watercolor: Seneca · Daniel Defoe · Fyodor Tyutchev.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d76_2",
-  "music_was": "orch_cello"
+  "was61": {
+   "quotes": [
+    "seneca7_imagine",
+    "defoe7_thankful",
+    "tyutchev7_rainbow"
+   ],
+   "scenes": [
+    "birch",
+    "sea",
+    "waterfall"
+   ],
+   "music": "golos_doroga",
+   "music_was": "orch_cello",
+   "seed": 1227,
+   "title": "Мы чаще страдаем в воображении, чем в действительности ✨ Words to keep | Seneca #shorts",
+   "description": "Три мысли классиков на акварели: Сенека · Даниэль Дефо · Фёдор Тютчев.\nThree timeless thoughts on watercolor: Seneca · Daniel Defoe · Fyodor Tyutchev.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d76_2"
+  },
+  "kind": "chat",
+  "chat": "c_tescha_vnuki",
+  "music": "cozy_clarinet",
+  "seed": 6063,
+  "name": "d76_2C_tescha_vnuki",
+  "title": "Тёща: «Привозите внуков» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nТёща: Привозите внуков на выходные\nЯ: Спасибо! А вы не устанете?\nТёща: Устану. Но вы же отдохнёте\nЯ: Вы лучшая\nТёща: Знаю. Пирожки привезите\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 264,
@@ -8870,21 +9060,31 @@
   "slot": 3,
   "date": "2027-01-19",
   "time": "19:00",
-  "quotes": [
-   "jerome7_work",
-   "epicurus7_friend",
-   "vandyke7_time"
-  ],
-  "scenes": [
-   "almaty_lake",
-   "meadow",
-   "deer"
-  ],
-  "music": "dorian_clarinet",
-  "seed": 1228,
-  "title": "Я люблю работу: она меня завораживает. Я могу сидеть и… ✨ Jerome K. Jerome + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Джером К. Джером · Эпикур · Генри ван Дайк.\nThree timeless thoughts on watercolor: Jerome K. Jerome · Epicurus · Henry van Dyke.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d76_3"
+  "was61": {
+   "quotes": [
+    "jerome7_work",
+    "epicurus7_friend",
+    "vandyke7_time"
+   ],
+   "scenes": [
+    "almaty_lake",
+    "meadow",
+    "deer"
+   ],
+   "music": "dorian_clarinet",
+   "seed": 1228,
+   "title": "Я люблю работу: она меня завораживает. Я могу сидеть и… ✨ Jerome K. Jerome + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Джером К. Джером · Эпикур · Генри ван Дайк.\nThree timeless thoughts on watercolor: Jerome K. Jerome · Epicurus · Henry van Dyke.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d76_3"
+  },
+  "kind": "chat",
+  "chat": "c_wife_zarplata_janv",
+  "music": "orch_lullaby",
+  "seed": 6064,
+  "name": "d76_3C_wife_zarplata_janv",
+  "title": "Жена: «Когда зарплата?» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nЖена: Когда зарплата?\nЯ: Через 2 недели\nЖена: А деньги закончились\nЯ: Как? Мы же только Новый год отметили\nЖена: Вот именно\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 265,
@@ -8915,21 +9115,31 @@
   "slot": 2,
   "date": "2027-01-20",
   "time": "14:00",
-  "quotes": [
-   "pope7_hope",
-   "ru7_sledge",
-   "montgomery7_kindred"
-  ],
-  "scenes": [
-   "sunrise",
-   "steppe_horses",
-   "tianshan_winter"
-  ],
-  "music": "orch_night",
-  "seed": 1230,
-  "title": "Надежда вечно бьёт ключом в груди человека ✨ Words to keep | Alexander Pope #shorts",
-  "description": "Три мысли классиков на акварели: Александр Поуп · Русская пословица · Люси Мод Монтгомери.\nThree timeless thoughts on watercolor: Alexander Pope · Russian proverb · L. M. Montgomery.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d77_2"
+  "was61": {
+   "quotes": [
+    "pope7_hope",
+    "ru7_sledge",
+    "montgomery7_kindred"
+   ],
+   "scenes": [
+    "sunrise",
+    "steppe_horses",
+    "tianshan_winter"
+   ],
+   "music": "orch_night",
+   "seed": 1230,
+   "title": "Надежда вечно бьёт ключом в груди человека ✨ Words to keep | Alexander Pope #shorts",
+   "description": "Три мысли классиков на акварели: Александр Поуп · Русская пословица · Люси Мод Монтгомери.\nThree timeless thoughts on watercolor: Alexander Pope · Russian proverb · L. M. Montgomery.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d77_2"
+  },
+  "kind": "chat",
+  "chat": "c_ded_planshet_janv",
+  "music": "orch_lullaby",
+  "seed": 6066,
+  "name": "d77_2C_ded_planshet_janv",
+  "title": "Дед освоил видеозвонки 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nДедушка: ВНУЧЕК, Я НАУЧИЛСЯ ЗВОНИТЬ ПО ВИДЕО\nЯ: Ура! Звони!\nДедушка: ЗВОНЮ, А ТЫ НЕ ОТВЕЧАЕШЬ\nЯ: Дед, ты звонишь бабушке, она в соседней комнате\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 267,
@@ -8937,22 +9147,32 @@
   "slot": 3,
   "date": "2027-01-20",
   "time": "19:00",
-  "quotes": [
-   "prutkov7_lied",
-   "proverbs6_heart",
-   "vangogh7_love"
-  ],
-  "scenes": [
-   "moon_forest",
-   "frozen_lake",
-   "sunflowers"
-  ],
-  "music": "golos_gimn",
-  "seed": 1231,
-  "title": "Единожды солгавши, кто тебе поверит? ✨ Kozma Prutkov + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Козьма Прутков · Книга Притчей · Винсент Ван Гог.\nThree timeless thoughts on watercolor: Kozma Prutkov · Book of Proverbs · Vincent van Gogh.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d77_3",
-  "music_was": "sax_ballad"
+  "was61": {
+   "quotes": [
+    "prutkov7_lied",
+    "proverbs6_heart",
+    "vangogh7_love"
+   ],
+   "scenes": [
+    "moon_forest",
+    "frozen_lake",
+    "sunflowers"
+   ],
+   "music": "golos_gimn",
+   "music_was": "sax_ballad",
+   "seed": 1231,
+   "title": "Единожды солгавши, кто тебе поверит? ✨ Kozma Prutkov + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Козьма Прутков · Книга Притчей · Винсент Ван Гог.\nThree timeless thoughts on watercolor: Kozma Prutkov · Book of Proverbs · Vincent van Gogh.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d77_3"
+  },
+  "kind": "chat",
+  "chat": "c_mama_retsept",
+  "music": "dream_maj7",
+  "seed": 6067,
+  "name": "d77_3C_mama_retsept",
+  "title": "Мама диктует рецепт 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nЯ: Мам, как ты делаешь свои котлеты?\nМама: Фарш, лук, хлеб, яйцо\nЯ: И всё?\nМама: И любовь\nЯ: Где её взять?\nМама: Приезжай, у меня есть. И котлеты заодно\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 268,
@@ -8982,22 +9202,32 @@
   "slot": 2,
   "date": "2027-01-21",
   "time": "14:00",
-  "quotes": [
-   "kz7_listen",
-   "confucius7_calm",
-   "thales7_hard"
-  ],
-  "scenes": [
-   "frost_window",
-   "canyon",
-   "street_lamp"
-  ],
-  "music": "golos_kolybelnaya",
-  "seed": 1233,
-  "title": "Говори мало — слушай много ✨ Words to keep | Kazakh proverb #shorts",
-  "description": "Три мысли классиков на акварели: Казахская пословица · Конфуций · Фалес.\nThree timeless thoughts on watercolor: Kazakh proverb · Confucius · Thales.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d78_2",
-  "music_was": "orch_sea"
+  "was61": {
+   "quotes": [
+    "kz7_listen",
+    "confucius7_calm",
+    "thales7_hard"
+   ],
+   "scenes": [
+    "frost_window",
+    "canyon",
+    "street_lamp"
+   ],
+   "music": "golos_kolybelnaya",
+   "music_was": "orch_sea",
+   "seed": 1233,
+   "title": "Говори мало — слушай много ✨ Words to keep | Kazakh proverb #shorts",
+   "description": "Три мысли классиков на акварели: Казахская пословица · Конфуций · Фалес.\nThree timeless thoughts on watercolor: Kazakh proverb · Confucius · Thales.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d78_2"
+  },
+  "kind": "chat",
+  "chat": "c_brat_mashina_janv",
+  "music": "dream_maj7",
+  "seed": 6069,
+  "name": "d78_2C_brat_mashina_janv",
+  "title": "Брат: «Дай машину на вечер» 😂 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nБрат: Дай машину на вечер\nЯ: А твоя где?\nБрат: Её замело\nЯ: Так откопай\nБрат: Пока откапываю твою — быстрее получится\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 270,
@@ -9005,21 +9235,31 @@
   "slot": 3,
   "date": "2027-01-21",
   "time": "19:00",
-  "quotes": [
-   "tolstoy7_warriors",
-   "kz7_crafts",
-   "shakespeare7_mark"
-  ],
-  "scenes": [
-   "moon_forest",
-   "bullfinches",
-   "moon_sea"
-  ],
-  "music": "cine_piano",
-  "seed": 1234,
-  "title": "Нет сильнее тех двух воинов — терпение и время ✨ Leo Tolstoy + 2 more #shorts",
-  "description": "Три мысли классиков на акварели: Лев Толстой · Казахская пословица · Уильям Шекспир.\nThree timeless thoughts on watercolor: Leo Tolstoy · Kazakh proverb · William Shakespeare.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
-  "name": "d78_3"
+  "was61": {
+   "quotes": [
+    "tolstoy7_warriors",
+    "kz7_crafts",
+    "shakespeare7_mark"
+   ],
+   "scenes": [
+    "moon_forest",
+    "bullfinches",
+    "moon_sea"
+   ],
+   "music": "cine_piano",
+   "seed": 1234,
+   "title": "Нет сильнее тех двух воинов — терпение и время ✨ Leo Tolstoy + 2 more #shorts",
+   "description": "Три мысли классиков на акварели: Лев Толстой · Казахская пословица · Уильям Шекспир.\nThree timeless thoughts on watercolor: Leo Tolstoy · Kazakh proverb · William Shakespeare.\nРусский текст и английский перевод.\n\n#цитаты #мудрость #цитатыизкниг #quotes #wisdom #watercolor #shorts",
+   "name": "d78_3"
+  },
+  "kind": "chat",
+  "chat": "c_nachalnik_pyatnitsa",
+  "music": "cozy_clarinet",
+  "seed": 6070,
+  "name": "d78_3C_nachalnik_pyatnitsa",
+  "title": "Начальник: «Можно вас на минутку?» 😅 #shorts",
+  "ask": "Узнал себя? Напиши в комментариях",
+  "description": "Переписка, в которой многие узнают себя 🙂\n\nНачальник: Можно вас на минутку?\nЯ: Конечно\nНачальник: В пятницу в 17:55\nЯ: Это не на минутку\nНачальник: Минутка — это начало\n\nУзнал себя? Напиши в комментариях 👇\n\n#переписка #юмор #жиза #семья #смешно #приколы #shorts"
  },
  {
   "n": 271,
