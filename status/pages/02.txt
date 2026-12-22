@@ -1,34 +1,472 @@
-URL: https://yandex.ru/support/rythm/docs-api/public/v1/search?project=common%2Fsupport-rythm&lang=ru&query=%D0%92%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B5%20Telegram%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%20%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA
+URL: https://moyakuhna.ru/partners/
 КОД: 200
 ЗАГОЛОВКИ:
-Connection: Close
-Content-Type: application/json;charset=utf-8
-Vary: Origin
-Vary: Access-Control-Request-Method
-Vary: Access-Control-Request-Headers
-cache-control: private, no-store
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-date: Tue, 22 Dec 2026 06:02:03 GMT
-X-Frame-Options: DENY
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-Set-Cookie: documents_lang=ru; Max-Age=864000; Expires=Fri, 01 Jan 2027 06:02:03 GMT; Path=/support
-Set-Cookie: _yasc=+KoMKwMbeWRxWX9xAmOTfdRB7IXzIEUtq2OkMPveorAehPZHh8HOW9h9vhF5CM6p0wD5; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:02:03 GMT; Secure
-Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:02 GMT
-Set-Cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:02 GMT
-Set-Cookie: _yasc=waEGDIneuZRN3GzeOGOSHzT1J+OMtu5sCby3jUO/6x074MdHaFiTVg/VbUGvuONMp3m7; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:02:02 GMT; SameSite=None; Secure
-Set-Cookie: pi=eQDMnaucpinci84N9rQxIuL/NczsT8LokvRSrpLPgmmKbu2a0cHQcijTTb4j7iW1SwBMBGDB9+oKohXsBpu43ZBHoS4=; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=xiYB+e62YY6K7aQws7iQcxGluFfL0Xb6OUFceEyIO9n/d7sqkxAKdRuQza/LLPo1JTUiGGOCUV18vBFB+vpwqsbS+6g=; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=9769356031797919322; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=5546146211797919322; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:02:02 GMT; Secure; HttpOnly; Partitioned
-Set-Cookie: bh=YNqkqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:02:02 GMT
-x-xss-protection: 1; mode=block
-surrogate-control: no-store
-Content-Length: 3631
-X-Yandex-Req-Id: 1797919322982959-11002657300176935603-k5v3aiajytqh4j76-BAL
-x-trace-id: f0411de8a0f80a2310fdd3015d8c4ed2
-x-content-type-options: nosniff
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Server: nginx/1.30.9
+Date: Tue, 22 Dec 2026 21:33:12 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 94451
+Connection: close
+Set-Cookie: PHPSESSID=8505284b1084ac16675e58f6f0091664; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+P3P: policyref="/bitrix/p3p.xml", CP="NON DSP COR CUR ADM DEV PSA PSD OUR UNR BUS UNI COM NAV INT DEM STA"
+X-Powered-CMS: Bitrix Site Manager (afba34fc9752a85443420fafe11b7935)
+Content-Encoding: none
 
-{"requestId":"a00f38d4-30d1-422c-ad31-cf72221eea53","project":"common/support-rythm","lang":"ru","version":null,"results":[{"title":"Служба поддержки","snippet":"напишите нам.\nДля бизнеса и авторов.\nДля пользователей.\nНаписать в чат.\nЗаполнить форму.\nTelegram-бот.\n⚠ При выборе Telegram учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные","url":"https://yandex.ru/support/rythm/ru/business/support","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fsupport&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Бизнесу, оказывающему услуги","snippet":"лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте посты по их статусу.\nТак вы сможете, например, увидеть все отклоненные посты из других источников или все свои черновики","url":"https://yandex.ru/support/rythm/ru/service/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=service%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Бизнесу, продающему товары","snippet":"группировать посты по статусу и источнику, а также публиковать или удалять их по этим группам.\nЧтобы перейти в управление лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте","url":"https://yandex.ru/support/rythm/ru/business/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Автору β","snippet":"группировать посты по статусу и источнику, а также публиковать или удалять их по этим группам.\nЧтобы перейти в управление лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте","url":"https://yandex.ru/support/rythm/ru/author/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=author%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Профиль автора - Автору β","snippet":"нужные посты и снова активируйте показ.\nИсточники контента.\nВы можете загружать новые посты вручную или использовать автоматическую загрузку контента из другого источника.\nЧтобы автоматически загружать контент","url":"https://yandex.ru/support/rythm/ru/author/profile","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=author%2Fprofile&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"}],"nextPage":2,"truncated":true}
+Для дизайнеров, строителей, архитекторов | Моя кухня 
+ Фабрика "Моя Кухня" Работаем с 2007 г
+ О нас 
+ Как заказать 
+ Доставка и сборка 
+ Рассрочка 
+ Оплата 
+ Распродажа 
+ Гарантия 
+ Город: 
+ Санкт-Петербург
+ Санкт-Петербург 
+ Москва 
+ Тверь 
+ Фабрика “Моя Кухня” Работаем с 2007 г
+ У нас 11 салонов в Санкт-Петербурге
+ 19 лет опыта и свыше 127 000 установленных кухонь и шкафов
+ +7 (812) 740-11-06 
+ info@moyakuhna.ru 
+ 10:00 - 21:30 
+ без выходных!
+ Заказать звонок 
+ Каталог Кухонь 
+ Шкафы 
+ Мебель 
+ Акции 
+ Отзывы 
+ Избранное 
+ Статьи 
+ Салоны и контакты 
+ Популярные кухни
+ Форма:
+ Угловые 
+ Прямые 
+ С барной стойкой 
+ С островом 
+ П-образные кухни 
+ Со встраиваемой техникой 
+ Стиль:
+ Современный 
+ Классический 
+ Лофт 
+ Хай-тек 
+ Кантри 
+ Модерн 
+ Прованс 
+ Скандинавский 
+ Фасад:
+ ЛДСП 
+ Шпон 
+ Акрил 
+ Эмаль 
+ Пластик 
+ Массив 
+ МДФ 
+ Камень 
+ Металлические 
+ Цвет:
+ Черные 
+ Бежевые 
+ Белые 
+ Голубые 
+ Зеленые 
+ Коричневые 
+ Красные 
+ Розовые 
+ Светлые 
+ Серые 
+ Синие 
+ Темные 
+ Фиолетовые 
+ Тип:
+ Встраиваемые 
+ Отдельно стоящие 
+ Угловые 
+ Гардеробные 
+ Встраиваемые распашные 
+ Встроенные купе 
+ Купе 
+ Распашные 
+ Пенал 
+ С зеркалом 
+ Модульные 
+ Витрины 
+ С выдвижными ящиками 
+ Стиль:
+ Классический 
+ Современный 
+ Хай-тек 
+ Модерн 
+ Лофт 
+ Скандинавский 
+ Прованс 
+ Тип:
+ Гардеробные 
+ Для гостиной 
+ Для ванной 
+ Стиль:
+ Современный 
+ Все кухни 
+ Популярные кухни
+ Форма 
+ Угловые 
+ Прямые 
+ С барной стойкой 
+ С островом 
+ П-образные 
+ Со встраиваемой техникой 
+ Стиль 
+ Современные 
+ Классические 
+ Лофт 
+ Хай-тек 
+ Кантри 
+ Модерн 
+ Прованс 
+ Скандинавские 
+ Фасад 
+ ЛДСП 
+ Шпон 
+ Акрил 
+ Эмаль 
+ Пластик 
+ Массив 
+ МДФ 
+ Из камня 
+ Металл 
+ Цвет 
+ Черные 
+ Бежевые 
+ Белые 
+ Голубые 
+ Зеленые 
+ Коричневые 
+ Красные 
+ Розовые 
+ Светлые 
+ Серые 
+ Синие 
+ Темные 
+ Фиолетовые 
+ Прочая мебель 
+ Шкафы 
+ Тип:
+ Встраиваемые 
+ Отдельно стоящие 
+ Угловые 
+ Гардеробные 
+ Встраиваемые распашные 
+ Встроенные шкафы-купе 
+ Купе 
+ Распашные 
+ Пенал 
+ С зеркалом 
+ Модульные 
+ Витрины 
+ С выдвижными ящиками 
+ Стиль:
+ Классические 
+ Современные 
+ Хай-тек 
+ Модерн 
+ Лофт 
+ Скандинавские 
+ Прованс 
+ Мебель 
+ Тип:
+ Гардеробные 
+ Для гостиной 
+ Для ванной 
+ Стиль:
+ Современные 
+ Производство 
+ Акции 
+ Отзывы 
+ Полезная информация 
+ О нас 
+ Как заказать 
+ Доставка и сборка 
+ Рассрочка 
+ Оплата 
+ Распродажа 
+ Гарантия 
+ Личный кабинет 
+ Салоны и контакты 
+ Выезд дизайнера 
+ +7 (812) 740-11-06 
+ info@moyakuhna.ru 
+ 10:00 - 21:30 
+ без выходных!
+ Главная 
+ Партнерам 
+ Для дизайнеров, строителей, архитекторов
+ Мы запускаем новый формат работы. 
+Акция для клиентов: "Дизайн-проект за счёт фабрики "Моя Кухня" 
+ Хотите дополнительных клиентов на дизайн-проект или ремонт помещений?
+ Активно продвигаем акцию во всех рекламных кампаниях
+Отправьте нам Ваше портфолио, а также стоимость дизайна или ремонта за кв. метр.
+Свяжемся с Вами и расскажем всё подробно 
+ -->
+ Получайте до 20% бонус за рекомендацию
+ нашей корпусной мебели на заказ
+ Стать партнером 
+ Преимущество работы с нами
+ Выплаты бонусов после оформления договора, а не после установки
+ Личный менеджер. Курирует Вас по всем вопросам. 
+ Технически грамотная подготовка проекта 
+ Большой выбор материалов, любой нестандарт 
+ Вы можете быть уверены, что мы сможем сделать мебель под любую потребность. 
+ Свои шоу-румы 
+ Преимущества производства 
+ Работаем с 2007 года
+ Проводим экскурсии на производстве в г. Санкт-Петербург 
+ Итальянское и немецкое оборудование. Станки SCM, Busellato и другие 
+ Дублирующее оборудование 
+ Опыт в коммуникации с прорабами, строителями 
+ Своя доставка, монтаж 
+ Корпус наших кухонь и прочей мебели кромится противоударной кромкой 1 мм со всех сторон. 
+ Срок службы от 20 лет.
+ Фасады: Еггер, АГТ, Феникс, Пластик, Акрил, Эмаль, Шпоны и Массив 
+ Столешницы: влагостойкие столешницы, компакт плита, искусственный камень 
+ Фурнитура: Samet, Hettich, Kessebohmer 
+ Остались вопросы - с удовольствием ответим
+ Получить консультацию 
+ Бонус до 20% выплачивается после оформления заказа
+ Подготовка КП в течение 1 дня
+Персональный менеджер. Курирует Вас по всем вопросам. 
+ Получить консультацию 
+ Процесс работы 
+ Знакомство с Вами 
+ Расчет мебели для Вашего клиента (онлайн или офлайн) 
+ Заключение договора 
+ Выплата бонусов 
+ Производство. Доставка. Сборка. 
+ Кухни по форме
+ Угловые 
+ Прямые 
+ С барной стойкой 
+ С островом 
+ П-образные 
+ Со встраиваемой техникой 
+ Кухни по стилю
+ Современные 
+ Классические 
+ Лофт 
+ Хай-тек 
+ Кантри 
+ Модерн 
+ Прованс 
+ Скандинавские 
+ Кухни по фасадам
+ ЛДСП 
+ Акрил 
+ Эмаль 
+ Пластик 
+ Массив дерева 
+ МДФ 
+ Шпон 
+ Камень 
+ Металл 
+ Кухни по цветам
+ Черные 
+ Бежевые 
+ Белые 
+ Голубые 
+ Зеленые 
+ Коричневые 
+ Красные 
+ Розовые 
+ Светлые 
+ Серые 
+ Синие 
+ Темные 
+ Фиолетовые 
+ Шкафы по типу
+ Встраиваемые шкафы 
+ Отдельно стоящие 
+ Угловые 
+ Для гардеробной 
+ Распашные 
+ Пеналы 
+ Шкафы по стилю
+ Классические 
+ Современные 
+ Хай-тек 
+ Модерн 
+ Лофт 
+ Скандинавские 
+ Прованс 
+ Мебель по типу
+ Гардеробные 
+ Для гостиной 
+ Для ванной 
+ Мебель по стилю
+ Современная 
+197101, Россия, Санкт-Петербург, проспект Каменноостровский, 10, помещение 22-Н, офис 12
+ Моя кухня
+ 197101 ,
+ RU , 
+ Ленинградская область , 
+ Санкт-Петербург , 
+ проспект Каменноостровский, д. 10, корп./ст. м, кв./оф. помещ. 22-н/12 
+ Телефон: +7 (812) 409-43-02 
+ Почта: info@moyakuhna.ru 
+ +7 (812) 740-11-06 
+ info@moyakuhna.ru 
+ 10:00 - 21:30
+ Без выходных
+ Заказать звонок
+ Каталог кухонь 
+ Угловые кухни 
+ Прямые кухни 
+ Кухни с барной стойкой 
+ Кухни с островом 
+ П-образные кухни 
+ Кухни со встраиваемой техникой 
+ Как заказать 
+ Оплата 
+ Доставка 
+ Гарантия 
+ Рассрочка 
+ Выезд дизайнера 
+ Меблировка 
+ Покупателям 
+ Как заказать 
+ Оплата 
+ Доставка 
+ Гарантия 
+ Рассрочка 
+ Выезд дизайнера 
+ Меблировка 
+ О нас 
+ Контакты 
+ Производство 
+ Сотрудничество 
+ Франчайзинг 
+ Отзывы 
+ Статьи 
+ ООО "МЕБЕЛЬНЫЙ СОЮЗ"
+ИНН 9810007681 
+ © 2007 – 2026 Кухни СПб на заказ - «Моя кухня». Все права защищены.
+ Политика конфиденциальности 
+ Войти 
+ Нажимая на кнопку " Заказать звонок ",
+ я соглашаюсь с политикой конфиденциальности и пользовательским соглашением 
+ Заказать звонок 
+ Спасибо!
+ Ваша заявка успешно оформлена.
+Мы свяжемся с вами в ближайшее
+ время!
+ Вернуться на сайт
+ Проект и расчет кухни
+ через ИИ за 5 минут
+ Рассчитать стоимость кухни
+ Онлайн Калькулятор
+ Мы используем файлы cookies для обеспечения корректной работы сайта, улучшения его функциональности, анализа посещаемости и персонализации контента. Эти данные помогают нам помнить ваши предпочтения, сохранять выбранные настройки и обеспечивать более плавное взаимодействие с сайтом. Продолжая использовать сайт, вы даёте согласие на использование cookies. Подробнее в Политике . Для отключения cookies вам необходимо самостоятельно изменить настройки браузера. Инструкции расположены в п 4.4 нашей Политики.
+ Понятно
 
 ССЫЛКИ:
+/
+/akczii-i-skidki/
+/bitrix/cache/css/mk/moyakuhna/template_e1039c718e29a209753fe92663d84c48/template_e1039c718e29a209753fe92663d84c48_v1.css?1794484457605565
+/bitrix/js/main/core/css/core.min.css?15719416302854
+/img/logoMK.png
+/info/company/
+/info/credit/
+/info/delivery/
+/info/designer/
+/info/franchise/
+/info/gurantee/
+/info/order/
+/info/payment-delivery/
+/info/politika-konfidentsialnosti.php
+/info/politika-konfidentsialnosti/
+/info/user-agreement/
+/izbrannoe/
+/kontakty/
+/kontakty/salon/spb/
+/kukhni/
+/kukhni/?order=popularity_desc
+/kukhni/akrilovye-kukhni/
+/kukhni/klassicheskie-kukhni/
+/kukhni/kukhni-iz-emali/
+/kukhni/kukhni-iz-kamnya/
+/kukhni/kukhni-iz-ldsp/
+/kukhni/kukhni-iz-massiva/
+/kukhni/kukhni-iz-mdf/
+/kukhni/kukhni-iz-shpona/
+/kukhni/kukhni-kantri/
+/kukhni/kukhni-khay-tek/
+/kukhni/kukhni-loft/
+/kukhni/kukhni-modern/
+/kukhni/kukhni-provans/
+/kukhni/kukhni-s-barnoy-stoykoy/
+/kukhni/kukhni-s-ostrovom/
+/kukhni/kukhni-so-vstraivaemoy-tekhnikoy/
+/kukhni/metallicheskie-kukhni/
+/kukhni/p-obraznye-kukhni/
+/kukhni/plastikovye-kukhni/
+/kukhni/pryamye-kukhni/
+/kukhni/skandinavskie-kukhni/
+/kukhni/sovremennye-kukhni/
+/kukhni/uglovye-kukhni/
+/mebel/
+/mebel/garderobnye/
+/mebel/mebel-dlya-gostinoy/
+/mebel/mebel-dlya-vannoy/
+/mebel/mebel-v-sovremennom-stile/
+/meblirovka/
+/otzyvy/
+/partners/
+/personal/auth/
+/rasprodazha/
+/shkafy/
+/shkafy/garderobnye-shkafy/
+/shkafy/modulnye-shkafy/
+/shkafy/otdelno-stoyashchie-shkafy/
+/shkafy/raspashnye-shkafy/
+/shkafy/shkaf-penal/
+/shkafy/shkafy-kupe/
+/shkafy/shkafy-s-vydvizhnymi-yashchikami/
+/shkafy/shkafy-s-zerkalom/
+/shkafy/shkafy-v-klassicheskom-stile/
+/shkafy/shkafy-v-skandinavskom-stile/
+/shkafy/shkafy-v-sovremennom-stile/
+/shkafy/shkafy-v-stile-khay-tek/
+/shkafy/shkafy-v-stile-loft/
+/shkafy/shkafy-v-stile-modern/
+/shkafy/shkafy-v-stile-provans/
+/shkafy/shkafy-vitriny/
+/shkafy/uglovye-shkafy/
+/shkafy/vstraivaemye-raspashnye-shkafy/
+/shkafy/vstraivaemye-shkafy/
+/shkafy/vstroennye-shkafy-kupe/
+/stati/
+https://max.ru/u/f9LHodD0cOJTsDIVFISmuzEatbjRompMoPbjzgOjJklCxQSwKwVXXImju6c
+https://moyakuhna.ru/
+https://moyakuhna.ru/kukhni/belye-kukhni/
+https://moyakuhna.ru/kukhni/bezhevye-kukhni/
+https://moyakuhna.ru/kukhni/chernye-kukhni/
+https://moyakuhna.ru/kukhni/fioletovye-kukhni/
+https://moyakuhna.ru/kukhni/golubye-kukhni/
+https://moyakuhna.ru/kukhni/korichnevye-kukhni/
+https://moyakuhna.ru/kukhni/krasnye-kukhni/
+https://moyakuhna.ru/kukhni/rozovye-kukhni/
+https://moyakuhna.ru/kukhni/serye-kukhni/
+https://moyakuhna.ru/kukhni/sinie-kukhni/
+https://moyakuhna.ru/kukhni/svetlye-kukhni/
+https://moyakuhna.ru/kukhni/temnye-kukhni/
+https://moyakuhna.ru/kukhni/zelenye-kukhni/
+https://moyakuhna.ru/partners/
+https://vk.com/moyakuhna
+mailto:info@moyakuhna.ru
+tel:+78124094302
+tel:+78127401106
+tg://resolve?domain=moya_kuhna1&text=&profile

@@ -1,65 +1,258 @@
-URL: https://yandex.ru/support/rythm/ru/llms.txt
+URL: https://kupehouse.ru/partnerka/
 КОД: 200
 ЗАГОЛОВКИ:
-Content-Type: text/plain;charset=utf-8
-Connection: Close
-X-Yandex-Req-Id: 1797919326840822-6522965080939211491-qvvuezfartyqx7yb-BAL
-x-trace-id: 35d2dab20739d5f1d4466be6a9beace0
-X-Frame-Options: DENY
-x-content-type-options: nosniff
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-Content-Length: 2783
-date: Tue, 22 Dec 2026 06:02:07 GMT
-set-cookie: _yasc=QqnimlhN/InboWlJZN67N7JR3dIzbQN8+tL0kOt7GiW1L4eB35Zy0m2hIns0s7Z1Bnw+; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:02:07 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:06 GMT
-set-cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:06 GMT
-set-cookie: _yasc=ZUownk9Hniq9zx5IhQvpXPPJa5i4sFdrW+enkrVui5HlOeVI3EzEtlJXGDwhakYxfUPE; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:02:06 GMT; SameSite=None; Secure
-set-cookie: pi=Cp346qyovdaZ05B/TDJIWHM4NnELSZKJx1juIFczEMOPGNB8MhwDsKst6FX8VBrcZ8lozv5JgPhvy+PbTL95bSXwl18=; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=f4GdnATJZFrl8r7lD+1TMEC6k6K7ANXU/HmO1b07Mo0+oJR1bGA6WC6nwpQNDLCD9UpOh+DNbE4bevZ2lqW5M6+kgBU=; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=8392114911797919326; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=493825961797919326; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:02:06 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YN6kqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:02:06 GMT
-x-xss-protection: 1; mode=block
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-Vary: Origin
-Vary: Access-Control-Request-Method
-Vary: Access-Control-Request-Headers
-x-content-audience: human
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-surrogate-control: no-store
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Server: nginx
+Date: Tue, 22 Dec 2026 21:33:15 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Vary: Accept-Encoding
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: utm[utm_source]=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/
+Set-Cookie: PHPSESSID=d3012dd465fc9c02cad7c9a762f70b02; path=/
+Set-Cookie: utm[utm_source]=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/
 
-# Яндекс Ритм
-## Documentation
-- [О Яндекс Ритме](https://yandex.ru/support/rythm/ru/index.md)
-- [Установка](https://yandex.ru/support/rythm/ru/install.md)
-- [Правила и модерация](https://yandex.ru/support/rythm/ru/business/moderation.md)
-- [Профиль](https://yandex.ru/support/rythm/ru/user/profile.md)
-- [Лента](https://yandex.ru/support/rythm/ru/user/feed.md)
-- [Товары и каталог](https://yandex.ru/support/rythm/ru/user/goods.md)
-- [Поиск](https://yandex.ru/support/rythm/ru/user/search.md)
-- [Профиль бренда](https://yandex.ru/support/rythm/ru/user/brand-profile.md)
-- [Избранное и коллекции](https://yandex.ru/support/rythm/ru/user/favourites.md)
-- [Жалобы на качество приобретенного товара](https://yandex.ru/support/rythm/ru/user/complaints.md)
-- [Профиль автора](https://yandex.ru/support/rythm/ru/author/profile.md)
-- [Посты](https://yandex.ru/support/rythm/ru/author/posts.md)
-- [Избранное и коллекции](https://yandex.ru/support/rythm/ru/author/favourites.md)
-- [Монетизация для авторов через сервис Ритм](https://yandex.ru/support/rythm/ru/author/cpa.md)
-- [Статистика](https://yandex.ru/support/rythm/ru/author/statistics.md)
-- [Профиль бренда](https://yandex.ru/support/rythm/ru/business/profile.md)
-- [Посты](https://yandex.ru/support/rythm/ru/business/posts.md)
-- [Продвижение постов](https://yandex.ru/support/rythm/ru/business/promotion.md)
-- [Продвижение через авторов](https://yandex.ru/support/rythm/ru/business/author-promotion.md)
-- [Кнопка «Купить в 1 клик»](https://yandex.ru/support/rythm/ru/business/one-click.md)
-- [Статистика](https://yandex.ru/support/rythm/ru/business/statistics.md)
-- [Профиль бренда](https://yandex.ru/support/rythm/ru/service/profile.md)
-- [Посты](https://yandex.ru/support/rythm/ru/service/posts.md)
-- [Продвижение постов](https://yandex.ru/support/rythm/ru/service/promotion.md)
-- [Статистика](https://yandex.ru/support/rythm/ru/service/statistics.md)
-- [Выбор фокусного региона](https://yandex.ru/support/rythm/ru/service/focus.md)
-- [Профиль в Яндекс Ритме содержит контент, нарушающий мои интеллектуальные права](https://yandex.ru/support/rythm/ru/violation-report.md)
-- [Служба поддержки](https://yandex.ru/support/rythm/ru/business/support.md)
----
-For more comprehensive documentation, see [llms-full.txt](https://yandex.ru/support/rythm/ru/llms-full.txt)
+Контрактное производство мебели по партнерской программе 
+ +7 (812) 614-11-34 
+ Получить предложение 
+ Контрактное производство мебели в Санкт-Петербурге 
+ Зарабатывайте на мебели без своего производства 
+ Вы находите клиентов и продаёте. КупеХаус берёт изготовление на себя — Полный цикл от распила до сборки, контроль качества на каждом этапе, сроки от 7 дней.
+ Подобрать условия сотрудничества 
+ 3 вопроса о ваших задачах + контакты
+ Мебель по вашим проектам. Производственная база — наша.
+ Без вложений в цех
+ Зарабатывайте на заказах без покупки станков и найма производственной команды.
+ Под вашу задачу
+ Передайте весь заказ или отдельные операции: распил, кромление, присадку, окраску.
+ Гарантия качества
+ Контролируем качество мебели на каждом этапе — от подготовки проекта до сборки и упаковки.
+ 01 / ВОЗМОЖНОСТИ
+ Полный цикл производства мебели к вашим услугам
+ Без вложений в оборудование, цех и персонал.
+ Собственное производство
+ Современное оборудование, станки с ЧПУ, цех покраски. Контроль на каждом этапе изготовления.
+ Быстрые сроки
+ Стандартный срок — 14 дней. Срочные заказы — от 7 дней. Всегда укладываемся в срок.
+ Понятный расчёт
+ Фабричные цены без накруток. Прайс-лист, калькуляция, предсказуемая маржа с каждого заказа.
+ Полный цикл услуг
+ Распил, кромление, присадка и покраска фасадов — под задачи вашего проекта.
+ Индивидуальные решения
+ Работаем по вашим чертежам и размерам. Любая сложность, любые материалы и форматы.
+ Поддержка по проекту
+ Личный менеджер на связи. Консультации, расчёты, оперативные решения любых вопросов.
+ Над вашими заказами трудится опытная команда
+ Оборудование
+ Нестинг-станок для раскроя ЛДСП и фрезеровки деталей
+ Гидравлический подъемный стол для удобной и безопасной загрузки листов
+ Кромкооблицовочный станок для аккуратной обработки прямолинейных деталей
+ Станок для криволинейной кромки — для радиусных элементов и сложных форм
+ Сверлильно-присадочный станок KDT 510 для точной подготовки отверстий под фурнитуру
+ Покрасочная камера
+ Участок предварительной сборки кухонь и дверей-купе
+ Отдельная зона упаковки и склад готовых заказов
+ Видео с нашего производства
+ 02 / ПАРТНЁРАМ
+ Для кого подходит наше партнерство
+ Мебельные компании
+ Расширьте ассортимент и производительность без инвестиций в оборудование. Берите больше заказов — мы обеспечим выполнение.
+ Обсудить сотрудничество 
+ Дилеры и посредники
+ Продавайте качественную мебель с хорошей маржой. Мы — ваш надёжный производственный партнёр в СПб.
+ Обсудить сотрудничество 
+ Дизайнеры интерьеров
+ Воплощайте любые проекты в жизнь. Предлагайте клиентам эксклюзивную мебель по индивидуальным чертежам.
+ Обсудить сотрудничество 
+ Застройщики и стройкомпании
+ Комплектация объектов мебелью под ключ. Большие объёмы, стабильное качество, соблюдение сроков.
+ Обсудить сотрудничество 
+ Корпоративные клиенты
+ Офисная и коммерческая мебель на заказ. Работаем с юрлицами, условия и документы согласуем по проекту.
+ Обсудить сотрудничество 
+ Производства без полного цикла
+ Нужна покраска фасадов, распил, кромление? Отдельные услуги производства доступны в любом объёме.
+ Обсудить сотрудничество 
+ 03 / НАШИ РАБОТЫ
+ Примеры наших работ
+ Реальные проекты: корпусная мебель, кухни, гардеробные, мебель для объектов
+ Рассчитать мой проект 
+ 04 / ПРОЦЕСС
+ Как начать работать
+ 1
+ Оставьте заявку
+Расскажите о вашем бизнесе и задачах — мы подберём оптимальный формат сотрудничества за 2 минуты.
+ 2
+ Получите прайс и консультацию
+ Обсудим состав заказа, материалы, стоимость и сроки.
+ 3
+ Сделайте тестовый заказ
+ Начните с небольшого заказа, оцените качество, сроки и сервис. Без рисков и долгих обязательств.
+ 4
+ Выстраивайте долгосрочное партнёрство
+ Постоянным партнёрам — спецусловия: приоритет в очереди, отсрочка платежа, персональные скидки на объём.
+ Начните с расчёта одного проекта
+ Узнайте стоимость изготовления и условия сотрудничества. Оцените, как наша производственная база подходит вашему бизнесу.
+ Получить персональное предложение 
+ 05 / СЛЕДУЮЩИЙ ШАГ
+ Обсудим ваш заказ?
+ Оставьте заявку — получите персональное предложение, прайс-лист и консультацию в течение 2 часов
+ Подобрать условия 
+ +7 (812) 614-11-34 
+ Ваше имя 
+ Телефон 
+ Email 
+ Кто вы? 
+ Выберите вариант 
+ Мебельная компания 
+ Дилер / посредник 
+ Дизайнер интерьеров 
+ Застройщик / строительная компания 
+ Производство мебели 
+ Корпоративный клиент 
+ Другое 
+ Комментарий 
+ Согласие 
+ Даю согласие на обработку персональных данных в соответствии с политикой 
+ Отправить заявку 
+ Остались вопросы?
+ Хотите обсудить сотрудничество лично? Пишите нам или оставьте заявку!
+ Написать в MAX 
+ Написать в Telegram 
+ Написать в VK 
+ Написать в WhatsApp 
+ Подпишитесь на нас в соцсетях!
+ 8 (812) 614-11-34 
+ zayavka@kupehouse.ru 
+ г. Санкт-Петербург, 10-я Красноармейская улица, 15-17В 
+ КупеХаус · Производство мебели в Санкт-Петербурге и Ленинградской области
+ Согласие на обработку персональных данных 
+ Политика обработки персональных данных 
+ Шаг 1/4 
+ × 
+ Назад Далее 
+ Заявка на замер
+ Введите Ваш номер телефона, мы перезвоним и согласуем с вами дату и время бесплатного замера 
+ Заполните форму, чтобы участвовать в розыгрыше
+ Каталог 
+ Шкафы-купе 
+ Гардеробные 
+ Кухни на заказ 
+ Акции и Рассрочка 
+ О компании 
+ Производство мебели на заказ в Санкт-Петербурге 
+ Блог 
+ Доставка и оплата 
+ Отзывы 
+ FAQ 
+ Контакты 
+ Адрес
+ г. Санкт-Петербург,
+10-я Красноармейская ул., 15-17В
+ Телефон
+ 8 (812) 614-11-34 
+ E-mail
+ office@kupehouse.ru 
+ График работы
+ Пн - Вс 10:00 до 20:00
+ Реквизиты
+ Название организации
+ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ “СТАНДАРТ КАЧЕСТВА”,
+Юридический адрес организации
+190020, город Санкт-Петербург, 10-Я Красноармейская ул, д. 15-17 литера В, помещ. 7-н ком. 6-11, 3 4 
+ИНН 7816736574,
+КПП 783801001,
+ОГРН 1227800154713,
+Расчетный счет 40702810110001244311,
+Банк АО «ТБанк»,
+ИНН банка 7710140679,
+БИК банка 044525974,
+Корреспондентский счет банка 30101810145250000974,
+Юридический адрес банка
+Москва, 127287, ул. Хуторская 2-я, д. 38А, стр. 26
+ Заполните форму, чтобы оплатить ваш заказ
+ Портфолио 
+ Калькулятор стоимости 
+ Акции и Рассрочка 
+ Производство 
+ Отзывы 
+ FAQ 
+ Контакты 
+ Портфолио 
+ Калькулятор стоимости 
+ Акции и Рассрочка 
+ Производство 
+ Отзывы 
+ FAQ 
+ Контакты 
+ Вызовите дизайнера на бесплатный замер! Сделаем бесплатный 3D-проект и точный расчёт стоимости!
+ Вызвать дизайнера 
+бесплатно 
+ Телефон
+ +7(495)445-99-49 
+ E-mail
+ office@kupehouse.ru 
+ График работы
+ Пн - Вс 10:00 до 20:00
+ Введите Ваш номер телефона
+и мы перезвоним в течение 15 минут и согласуем БЕСПЛАТНЫЙ визит дизайнера
+ Имя 
+ Телефон 
+ Согласие с политикой 
+ Даю согласие на обработку персональных данных в соответствии с политикой 
+ Жду звонка 
+ Введите Ваш номер телефона
+и мы перезвоним в течение 15 минут
+ Имя 
+ Телефон 
+ Согласие с политикой 
+ Даю согласие на обработку персональных данных в соответствии с политикой 
+ Жду звонка 
+ Введите Ваше имя и номер телефона,
+и мы перезвоним в течение 15 минут
+ Имя 
+ Телефон 
+ Согласие с политикой 
+ Даю согласие на обработку персональных данных в соответствии с политикой 
+ Жду звонка
 
 ССЫЛКИ:
+https://kupehouse.ru/akczii-i-rassrochka/
+https://kupehouse.ru/category/articles/
+https://kupehouse.ru/dostavka-i-oplata/
+https://kupehouse.ru/faq/
+https://kupehouse.ru/kontakty/
+https://kupehouse.ru/o-kompanii/
+https://kupehouse.ru/otzyvy/
+https://kupehouse.ru/partnerka/
+https://kupehouse.ru/policy/
+https://kupehouse.ru/product-category/garderobnye/
+https://kupehouse.ru/product-category/kuhni-na-zakaz/
+https://kupehouse.ru/product-category/shkafy-kupe/
+https://kupehouse.ru/proizvodstvo/
+https://kupehouse.ru/shop/
+https://kupehouse.ru/soglasie/
+https://kupehouse.ru/wp-content/uploads/2023/06/favicon.svg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6614_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6618_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6622_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6624_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6628_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2025/08/img_6637_gallery.jpg
+https://kupehouse.ru/wp-content/uploads/2026/04/vlcsnap-2026-04-23-21h14m49s384.jpg
+https://kupehouse.ru/wp-content/uploads/2026/04/vlcsnap-2026-04-23-21h15m43s266.jpg
+https://kupehouse.ru/wp-content/uploads/2026/04/vlcsnap-2026-04-23-21h29m13s181.jpg
+https://max.ru/u/f9LHodD0cOLmrzrRSlPyQ5VC4DWU6We1pOTaeycjmc66nIqEa7LFHqek9Xc
+https://t.me/qudesni
+https://vk.com/kupehouse
+https://vk.ru/kupehouse
+https://wa.me/79112198131
+https://www.instagram.com/kupehouse.spb/
+https://www.pinterest.it/KUPEHOUSE/
+https://www.youtube.com/@%D0%9A%D1%83%D0%BF%D0%B5%D0%A5%D0%B0%D1%83%D1%81-%D1%81%D0%BF%D0%B1
+mailto:office@kupehouse.ru
+mailto:zayavka@kupehouse.ru
+tel:+74954459949
+tel:+78126141134
