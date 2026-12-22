@@ -1,0 +1,32 @@
+{
+"81": {
+"id": "-DxILtSxLSI",
+"jobs": [
+{
+"lang": "Arabic",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/06f4f427c11dcd5a972209bcf3747373175bdf3f/81/dub_ar.mp3",
+"aname": "Barsik-81-ar.mp3"
+}
+]
+},
+"82": {
+"id": "26lfndHN7v4",
+"jobs": [
+{
+"lang": "English",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/364f47d4fec9d3db1c8f6fa6d08b146d6ca2ae61/82/dub_en.mp3",
+"aname": "Barsik-82-en.mp3"
+},
+{
+"lang": "Spanish",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/c68a6e94fb16116a610142572ffa56ef4a34dbe8/82/dub_es.mp3",
+"aname": "Barsik-82-es.mp3"
+},
+{
+"lang": "Portuguese",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/351d88a54804fe6b2bb6b657772124878c6c0374/82/dub_pt.mp3",
+"aname": "Barsik-82-pt.mp3"
+}
+]
+}
+}
