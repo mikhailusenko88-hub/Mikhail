@@ -40,6 +40,25 @@ HOOK_EMO = {"😂": ":laugh:", "🤣": ":rofl:", "❤️": ":heart:", "😍": ":
             "👀": ":eyes:", "😠": ":angry:", "🤔": ":think:", "😳": ":eyes:", "🙏": ":pray:", "💰": ":money:"}
 REPO = "https://github.com/mikhailusenko88-hub/mikhail"
 CHATS, ORDER = bank.CHATS, bank.ORDER
+# H70 (22.12.2026, Михаил «делай»): Yaari не растёт — ролики застревают на первой партии показов, листают чаще, чем на других каналах.
+# У лидеров ниши (Chat Wala 318 тыс., TYPOCRAZE 311 тыс.) — чёрная рамка, крупный белый крючок, тёмный WhatsApp,
+# быстрее темп, название — фраза/вопрос зрителю. Тест на половине роликов, через один (слоты чередуются):
+# тема "wadark" рендера quotes, свой крючок и название. Цифры — в документе проекта. Откат — убрать WA_TEST.
+WA_TEST = {
+    "hi_y_project": ("Har group mein ek aisa banda hota hai :laugh:",
+                     "Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat"),
+    "hi_y_kuchnahi": ("Ladkiyon ka 'kuch nahi hua' kisi ko samajh aaya? :think:",
+                      "Ladkiyon ka «kuch nahi hua» kisi ko samajh aaya? 🤔 | Funny WhatsApp Chat"),
+    "hi_y_mess": ("Hostel wale hi samjhenge :laugh:", "Hostel wale hi samjhenge 😂 | Funny WhatsApp Chat"),
+    "hi_y_sir": ("Test ke din ka sabse purana bahana :laugh:",
+                 "Test ke din ka sabse purana bahana 😂 | Funny WhatsApp Chat"),
+    "hi_y_gym": ("Aisa dost sabke paas hota hai :rofl:", "Aisa dost sabke paas hota hai 🤣 | Funny WhatsApp Chat"),
+    "hi_y_hotspot": ("Hotspot maangne wale dost ko tag karo :laugh:",
+                     "Hotspot maangne wale dost ko tag karo 😂 | Funny WhatsApp Chat"),
+}
+for _k, (_hook, _title) in WA_TEST.items():
+    if _k in CHATS:
+        CHATS[_k].update(theme="wadark", hook=_hook, title=_title, pace=0.85)
 EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
        ":photo:": "📷", ":angry:": "😠", ":think:": "🤔", ":pray:": "🙏", ":cake:": "🎂", ":tree:": "🌲",
        ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}
@@ -120,6 +139,8 @@ def render_one(key, dest, quotes_dir=None, log=print):
                  hook=hook_of(CHATS[key]))
         if CHATS[key].get("ask"):          # 18.12.2026: у роликов с Dadi в конце «Dadi kal phir aayengi»
             v["ask"] = CHATS[key]["ask"]
+        if CHATS[key].get("pace"):         # H70: темп быстрее у теста «wadark»
+            v["pace"] = CHATS[key]["pace"]
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)

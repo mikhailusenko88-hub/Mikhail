@@ -168,6 +168,7 @@ def run_chat(d, slot, key, mode, yt, state, t0):
     state.setdefault("chat_done", []).append(key)
     state.setdefault("history", []).append({"date": d.isoformat(), "slot": slot, "key": key, "no": no, "link": link,
                                             "title": meta["title"], "pl": pl == "в плейлисте",
+                                            "theme": hi_chats.CHATS[key].get("theme") or "",
                                             "at": f"{dt.datetime.now(dt.timezone(dt.timedelta(hours=3))):%Y-%m-%d %H:%M} МСК"})
     state["history"] = state["history"][-600:]
     Path("state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
