@@ -1,24 +1,24 @@
 # Oila chati  (@oilachati)
-Проверено: 2026-12-21 15:47 UTC
+Проверено: 2026-12-22 00:43 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-21 15:17 · 982 просм. · Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts · 5SENbVQpTNg
-- 2026-12-21 11:37 · 5803 просм. · «Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts · 7AlYcpYgdrQ
-- 2026-12-21 09:32 · 11053 просм. · Oyijon: «Paypogʻingni ikkita kiy» ❤️ Yozishma · Переписка с мамой #shorts · 1mi3ks5WAXY
-- 2026-12-21 04:36 · 12903 просм. · Oyijon: «Dori — dori, shoʻrva — davo» ❤️ Yozishma · Переписка с мамой #shorts · MxbgC9mxCio
-- 2026-12-20 14:36 · 117983 просм. · Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts · OEIBpc9yriU
-- 2026-12-20 11:36 · 29809 просм. · Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts · EyZ2l0GPNUs
-- 2026-12-20 08:36 · 79796 просм. · «Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts · LssTOWhzVrQ
-- 2026-12-20 04:36 · 14410 просм. · «Turdingmi?» 🤣 · Oyijon bilan yozishma #shorts · i0u43YI3NSo
-- 2026-12-19 14:36 · 149571 просм. · Oila guruhi: dadam adashib yozdi 😂 Yozishma · Семейный чат #shorts · DtlvAHswR0U
-- 2026-12-19 11:36 · 11682 просм. · Xotinim: «Bugundan dietadaman» 😅 Переписка с женой #shorts · M9jXlWdB5j8
-- 2026-12-19 08:36 · 53548 просм. · Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts · Anos3zSfWA0
-- 2026-12-19 04:36 · 105130 просм. · «Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts · UNyAJamrH-M
-- 2026-12-18 14:36 · 34052 просм. · «Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts · KVLWF-oXXck
-- 2026-12-18 11:36 · 84552 просм. · Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts · Kyw6BFGPXOk
-- 2026-12-18 08:36 · 78794 просм. · «Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts · 0PbWgV0npew
+- 2026-12-21 15:17 · 10802 просм. · Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts · 5SENbVQpTNg
+- 2026-12-21 11:37 · 8097 просм. · «Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts · 7AlYcpYgdrQ
+- 2026-12-21 09:32 · 35986 просм. · Oyijon: «Paypogʻingni ikkita kiy» ❤️ Yozishma · Переписка с мамой #shorts · 1mi3ks5WAXY
+- 2026-12-21 04:36 · 17523 просм. · Oyijon: «Dori — dori, shoʻrva — davo» ❤️ Yozishma · Переписка с мамой #shorts · MxbgC9mxCio
+- 2026-12-20 14:36 · 156713 просм. · Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts · OEIBpc9yriU
+- 2026-12-20 11:36 · 30577 просм. · Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts · EyZ2l0GPNUs
+- 2026-12-20 08:36 · 93834 просм. · «Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts · LssTOWhzVrQ
+- 2026-12-20 04:36 · 14831 просм. · «Turdingmi?» 🤣 · Oyijon bilan yozishma #shorts · i0u43YI3NSo
+- 2026-12-19 14:36 · 176048 просм. · Oila guruhi: dadam adashib yozdi 😂 Yozishma · Семейный чат #shorts · DtlvAHswR0U
+- 2026-12-19 11:36 · 12141 просм. · Xotinim: «Bugundan dietadaman» 😅 Переписка с женой #shorts · M9jXlWdB5j8
+- 2026-12-19 08:36 · 61673 просм. · Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts · Anos3zSfWA0
+- 2026-12-19 04:36 · 116026 просм. · «Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts · UNyAJamrH-M
+- 2026-12-18 14:36 · 34357 просм. · «Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts · KVLWF-oXXck
+- 2026-12-18 11:36 · 86969 просм. · Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts · Kyw6BFGPXOk
+- 2026-12-18 08:36 · 81165 просм. · «Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts · 0PbWgV0npew
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts · 5SENbVQpTNg

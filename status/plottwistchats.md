@@ -1,23 +1,53 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-21 15:47 UTC
+Проверено: 2026-12-22 00:43 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-21 10:52 · 710 просм. · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
-- 2026-12-21 01:27 · 991 просм. · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
-- 2026-12-20 21:22 · 2079 просм. · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
-- 2026-12-20 10:59 · 1128 просм. · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
-- 2026-12-20 01:26 · 1002 просм. · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
-- 2026-12-19 21:21 · 989 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
+- 2026-12-21 21:23 · 853 просм. · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
+- 2026-12-21 10:52 · 933 просм. · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
+- 2026-12-21 01:27 · 1017 просм. · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
+- 2026-12-20 21:22 · 2589 просм. · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
+- 2026-12-20 10:59 · 1130 просм. · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
+- 2026-12-20 01:26 · 1006 просм. · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
+- 2026-12-19 21:21 · 993 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
 - 2026-12-19 10:51 · 1183 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
 - 2026-12-19 01:26 · 18 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
-- 2026-12-18 21:21 · 1115 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
-- 2026-12-18 10:51 · 1046 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
+- 2026-12-18 21:21 · 1121 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
+- 2026-12-18 10:51 · 1047 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
 - 2026-12-18 01:26 · 655 просм. · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
 - 2026-12-17 21:21 · 436 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
 - 2026-12-17 10:51 · 1202 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
 - 2026-12-17 01:26 · 274 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
-- 2026-12-16 21:22 · 636 просм. · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
 
-## Вкладка Shorts (видно всем) — 0 шт. на первой странице
+## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
+- ? · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
+- ? · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
+- ? · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
+- ? · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
+- ? · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
+- ? · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
+- ? · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
+- ? · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
+- ? · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
+- ? · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
+- ? · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
+- ? · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
+- ? · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
+- ? · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
+- ? · Meeting her dad… he already knew me 😳 #shorts · 3fuz1YvsGmI
+- ? · 'I don't snore' — she had proof 😂 #shorts · zpCN9zdJsH8
+- ? · Who ate the last slice? Dad deleted his answer 👀 #shorts · OhwguUjvcas
+- ? · The Elf ate the last cupcake… Dad had crumbs on his shirt 👀 #shorts · 1NIdUHqCK3M
+- ? · "Hi it's Mom, new number" — scam or real? 😂 #shorts · HjxSxFqNgQk
+- ? · Dad asked for the Netflix password… whose account is it? 😳 #shorts · H600sg5pWKI
+- ? · Grandma found caps lock… then she sent everyone money 😂 #shorts · t_8Qh49vIbo
+- ? · Neighbor fed my cat for a week… plot twist 😳 #shorts · 04do0vmz4L4
+- ? · Mom called me 4 times… for THIS 😳 #shorts · NdWbHfTXX48
+- ? · Ugly sweater party… she picked my BEST sweater 💀 #shorts · Ja1q_gLPK3g
+- ? · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
+- ? · Mom asked about my first date… she knew too much 😳 #shorts · qdbVa3U72U4
+- ? · I told Mom the school system had a glitch… 😳 #shorts · ymooapoupzc
+- ? · Called in sick… forgot the boss follows him 💀 #shorts · MExgxqp7uvg
+- ? · 'I'm at the gym' — my location said otherwise 💀 #shorts · ldWeC7TVt1Q
