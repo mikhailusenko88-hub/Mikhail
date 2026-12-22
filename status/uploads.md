@@ -151,3 +151,4 @@
 | 2026-12-21 | 1 | chat №58 | uz_oyi_moskva | https://youtube.com/shorts/1mi3ks5WAXY | public |
 | 2026-12-21 | 2 | chat №59 | uz_oyi_telefon_qidir | https://youtube.com/shorts/7AlYcpYgdrQ | public |
 | 2026-12-21 | 3 | chat №60 | uz_xotin_parol | https://youtube.com/shorts/5SENbVQpTNg | public |
+| 2026-12-22 | 4 | chat №61 | uz_kelin_bozor | https://youtube.com/shorts/E5ihTJ9AVag | public |
