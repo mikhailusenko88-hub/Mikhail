@@ -3,3 +3,4 @@
 | 2026-12-21 | 1 | №3 | tj_hushdoman_osh | https://youtube.com/shorts/T_s32IHZVtQ | public |
 | 2026-12-21 | 2 | №4 | tj_zan_dushanbe | https://youtube.com/shorts/5Lh1oD6EFt8 | public |
 | 2026-12-21 | 3 | №5 | tj_ocha_svet | https://youtube.com/shorts/8Y57962mYFM | public |
+| 2026-12-22 | 1 | №6 | tj_bibi_video | https://youtube.com/shorts/h6U35vjcw0U | public |
