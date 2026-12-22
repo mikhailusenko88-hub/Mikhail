@@ -258,6 +258,15 @@ THEMES = {
                      me_time=(150, 130, 100), tick=(25, 120, 190), hdr=(20, 72, 120, 252), hdr_line=(14, 56, 96),
                      name=(255, 255, 255), status=(190, 215, 240), typing_col=(250, 220, 150), back=(250, 220, 150),
                      mark=(30, 90, 130), ask=(20, 80, 130), dots=150),
+    # H70 (22.12.2026, Yaari Chat, Михаил «делай»): как у индийских лидеров (Chat Wala, TYPOCRAZE, Typing Tales) —
+    # чёрная рамка, сверху крупный белый крючок, посередине тёмный WhatsApp (шапка с иконками), окно растёт
+    # вместе с перепиской. frame=True включает раскладку «окно в рамке» в render_chat.
+    "wadark": dict(bg=(0, 0, 0), paper=0.0, pattern=None, frame=True, panel=(11, 20, 26),
+                   panel_pat=(255, 255, 255, 10), radius=22, icons=True, me=(0, 92, 75), them=(32, 44, 51),
+                   me_txt=(233, 237, 239), them_txt=(233, 237, 239), time=(134, 150, 160), me_time=(150, 190, 180),
+                   tick=(83, 189, 235), hdr=(31, 44, 52, 255), hdr_line=(31, 44, 52), name=(233, 237, 239),
+                   status=(134, 150, 160), typing_col=(0, 168, 132), back=(233, 237, 239), mark=(105, 105, 110),
+                   ask=(255, 255, 255), hook=(255, 255, 255), dots=140),
 }
 
 
@@ -331,11 +340,12 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), t
     bh = int(lh * len(lines) + 34 + (30 if extra_line else 0)) + name_h
     img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=34, fill=(0, 0, 0, 38))
+    rad = th.get("radius", 34)
+    ImageDraw.Draw(sh).rounded_rectangle([15, 19, 15 + bw, 19 + bh], radius=rad, fill=(0, 0, 0, 38))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
     d = ImageDraw.Draw(img)
     col = th["me"] if side == "me" else th["them"]
-    d.rounded_rectangle([15, 15, 15 + bw, 15 + bh], radius=34, fill=col + (255,))
+    d.rounded_rectangle([15, 15, 15 + bw, 15 + bh], radius=rad, fill=col + (255,))
     # хвостик
     if side == "me":
         d.polygon([(15 + bw - 30, 15 + bh - 26), (15 + bw + 12, 15 + bh + 2), (15 + bw - 4, 15 + bh - 6)], fill=col + (255,))
@@ -490,7 +500,35 @@ def chat_header(c, status, online="в сети", th=None):
     d.text((250, 34), c["who"], font=qc.font(F_SANS_B, 50), fill=th["name"] + (255,))
     d.text((252, 98), status, font=qc.font(F_SANS, 34),
            fill=(th["typing_col"] if status != online else th["status"]) + (255,))
+    if th.get("icons"):
+        img.alpha_composite(hdr_icons(th["name"]), (W - 330, 50))
     return img
+
+
+def hdr_icons(col):
+    """Видео, звонок, три точки — как в шапке мессенджера (H70). Рисуется в 4× и уменьшается — без лесенки."""
+    S = 4
+    im = Image.new("RGBA", (300 * S, 70 * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    c = col + (255,)
+    # камера
+    d.rounded_rectangle([10 * S, 17 * S, 48 * S, 53 * S], radius=7 * S, outline=c, width=5 * S)
+    d.polygon([(50 * S, 31 * S), (66 * S, 21 * S), (66 * S, 49 * S), (50 * S, 39 * S)], outline=c, width=5 * S)
+    # трубка: дуга (изгиб внизу слева) + наушник и микрофон — утолщения поперёк дуги
+    cx, cy, r = 160 * S, 18 * S, 38 * S
+    d.arc([cx - r, cy - r, cx + r, cy + r], 92, 178, fill=c, width=10 * S)
+    for a in (92, 178):
+        x = cx + r * math.cos(math.radians(a)); y = cy + r * math.sin(math.radians(a))
+        dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
+        L, T = 9 * S, 11 * S          # вдоль радиуса — длиннее, поперёк — как толщина дуги
+        px, py = -dy, dx
+        d.polygon([(x - dx * L - px * T, y - dy * L - py * T), (x + dx * L - px * T, y + dy * L - py * T),
+                   (x + dx * L + px * T, y + dy * L + py * T), (x - dx * L + px * T, y - dy * L + py * T)], fill=c)
+    # три точки
+    for k in range(3):
+        y = (16 + k * 19) * S
+        d.ellipse([268 * S, y - 4 * S, 276 * S, y + 4 * S], fill=c)
+    return im.resize((300, 70), Image.LANCZOS)
 
 
 def day_pill(label, f_time, th):
@@ -608,21 +646,38 @@ def render_chat(v, out_path, log=print):
             t = 0.0 + min(2.6, max(0.85, 0.5 + 0.05 * b["chars"]))
             continue
         first = False
+        pace = float(v.get("pace", 1.0))
         if b["side"] == "them":
-            dur = min(1.3, max(0.55, 0.3 + 0.025 * b["chars"]))
+            dur = min(1.3, max(0.55, 0.3 + 0.025 * b["chars"])) * pace
             b["typing"] = (t, t + (min(dur, 0.8) if fast else dur))
             t = b["typing"][1]
         else:
             t += 0.25
         b["t"] = t
         events.append((t, b["side"]))
-        t += min(2.6, max(0.85, 0.5 + 0.05 * b["chars"]))
+        t += min(2.6, max(0.85, 0.5 + 0.05 * b["chars"])) * pace
     t_end = t + 0.6
     total = float(min(34.0, t_end + 2.6))
     log(f"  переписка {v['chat']}: {len(bubs)} сообщений, ролик {total:.1f} с")
     base = chat_bg(th, v["seed"])           # фон по теме («paper» — как было: бумага поверх BG)
     top = AREA_TOP
-    if v.get("hook"):                       # H67: крючок крупно над шапкой, чат сдвигается ниже
+    frame = bool(th.get("frame"))
+    if frame:                               # H70: чёрная рамка, крючок по центру верхней части, окно чата ниже
+        panel_bg = chat_bg(dict(th, bg=th["panel"], pattern="doodles", pat_col=th["panel_pat"]), v["seed"])
+        mark(base, 120, v.get("mark"), th["mark"] + (255,))
+        if v.get("hook"):
+            f_hook = qc.font(F_SANS_B, 84)
+            lines = wrap_runs(v["hook"], f_hook, 980)
+            if len(lines) > 2:
+                f_hook = qc.font(F_SANS_B, 70)
+                lines = wrap_runs(v["hook"], f_hook, 980)[:3]
+            lh = int(f_hook.size * 1.2)
+            hy = int(335 - len(lines) * lh / 2)
+            for toks, w_ in lines:
+                draw_runs(base, (int((W - w_) / 2), hy), toks, f_hook, tuple(th["hook"]) + (255,))
+                hy += lh
+        top = 520 + 205
+    elif v.get("hook"):                     # H67: крючок крупно над шапкой, чат сдвигается ниже
         mark(base, 34, v.get("mark"), th["mark"] + (255,))
         f_hook = qc.font(F_SANS_B, 76)
         lines = wrap_runs(v["hook"], f_hook, 940)
@@ -635,7 +690,7 @@ def render_chat(v, out_path, log=print):
             draw_runs(base, (int((W - w_) / 2), hy), toks, f_hook, tuple(th.get("hook", th["ask"])) + (255,))
             hy += lh
         top = max(AREA_TOP, hy + 24 + 205)
-    else:
+    elif not frame:
         mark(base, 92, v.get("mark"), th["mark"] + (255,))
     online = c.get("status") or v.get("online", "в сети")
     hdr_online = chat_header(c, online, online, th)
@@ -659,6 +714,10 @@ def render_chat(v, out_path, log=print):
         if i == 0:
             scroll = want
         scroll += (want - scroll) * 0.35
+        if frame:                           # H70: окно растёт вместе с перепиской (плавно), ниже — чёрное
+            pb_want = min(AREA_BOT + 12, top + bottom - scroll + 34) if vis or typing else top + 40
+            pb = pb_want if i == 0 else pb + (pb_want - pb) * 0.35
+            img.alpha_composite(panel_bg.crop((0, top - 40, W, int(pb))), (0, top - 40))
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         for b in vis:
             k = ease((tt - b["t"]) / 0.18)
@@ -678,6 +737,8 @@ def render_chat(v, out_path, log=print):
         # сообщения уходят под шапку
         mask = Image.new("L", (W, H), 255)
         ImageDraw.Draw(mask).rectangle([0, 0, W, top - 30], fill=0)
+        if frame:
+            ImageDraw.Draw(mask).rectangle([0, int(pb), W, H], fill=0)
         img.paste(layer, (0, 0), Image.composite(layer.getchannel("A"), Image.new("L", (W, H), 0), mask))
         hdr = hdr_online
         if typing:
@@ -687,7 +748,8 @@ def render_chat(v, out_path, log=print):
         if k > 0:
             a = ask.copy()
             a.putalpha(a.getchannel("A").point(lambda p, k=k: int(p * k)))
-            img.alpha_composite(a, (int((W - a.size[0]) / 2), AREA_BOT + 28))
+            ay = int(min(AREA_BOT + 28, pb + 40)) if frame else AREA_BOT + 28
+            img.alpha_composite(a, (int((W - a.size[0]) / 2), ay))
         writer.add(img.convert("RGB"))
     music = orchestra_mod.make_music(v["music"], total, v["seed"] + 100, [0.3])
     writer.close(mixdown(music, events, total), peak=0.7)
