@@ -2543,6 +2543,16 @@
    "link": "https://youtube.com/shorts/E5ihTJ9AVag",
    "title": "Qaynonam yozdi: «Qayerdasan?» 😅 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 1,
+   "league": "chat",
+   "no": 62,
+   "final": false,
+   "link": "https://youtube.com/shorts/FOQYmFQrE_4",
+   "title": "«Oshxona qanday rangda boʻlsin?» 😅 · Qaynonam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3828,7 +3838,8 @@
   "uz_oyi_moskva",
   "uz_oyi_telefon_qidir",
   "uz_xotin_parol",
-  "uz_kelin_bozor"
+  "uz_kelin_bozor",
+  "uz_qaynona_rang"
  ],
  "long_done": [
   "toy_1"

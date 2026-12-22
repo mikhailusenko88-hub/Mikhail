@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 4: переписка №61 uz_kelin_bozor https://youtube.com/shorts/E5ihTJ9AVag, за 54 с
+ВЫЛОЖЕНО 2026-12-22 слот 1: переписка №62 uz_qaynona_rang https://youtube.com/shorts/FOQYmFQrE_4, за 31 с
 
 {
- "title": "Qaynonam yozdi: «Qayerdasan?» 😅 #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— 📞 Javobsiz qoʻngʻiroq\n— 📞 Javobsiz qoʻngʻiroq\n— Madinajon, qayerdasan?\n— Bozordaman, oyijon\n— Unda 1 kilo olma ol\n— 2 kilo kartoshka, 3 kilo piyoz, goʻsht, guruch, sabzi, yogʻ…\n— Oyijon, taksi chaqiraymi? 😅\n\nПереписка (перевод):\n[пропущенный звонок]\n[пропущенный звонок]\n— Мадинаджон, ты где?\n— На базаре, мама\n— Тогда купи 1 кило яблок\n— 2 кило картошки, 3 кило лука, мясо, рис, морковь, масло…\n— Мама, может, такси вызвать? 😅\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Oshxona qanday rangda boʻlsin?» 😅 · Qaynonam bilan yozishma #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, oshxonani taʼmirlaymiz\n— Zoʻr, oyijon!\n— Qanaqa rang boʻlsin?\n— Men yashil xohlardim 😍\n— Yaxshi. Unda koʻk boʻladi 🙂\n— Bu savol emasmidi? 😅\n— Maslahat edi 🙂\n\nПереписка (перевод):\n— Мадинаджон, будем ремонтировать кухню\n— Отлично, мама!\n— Какого цвета сделаем?\n— Я бы хотела зелёный 😍\n— Хорошо. Тогда будет синий 🙂\n— Это разве был не вопрос? 😅\n— Это был совет 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:37 режим publish, событие workflow_dispatch
-09:35:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:11 комментарии: роликов просмотрено: 15, комментариев: 150
-09:36:12 комментариев новых: 22, просьб: 0
-09:36:14   переписка uz_kelin_bozor: 7 сообщений, ролик 17.7 с
-09:36:28 переписка uz_kelin_bozor отрендерена за 17 с
-09:36:28 переписка №61: uz_kelin_bozor (chat/uz_kelin_bozor.mp4, 4.1 МБ)
-09:36:30 YouTube: https://youtube.com/shorts/E5ihTJ9AVag
-09:36:31 в плейлисте
-09:36:31 статус: public uploaded
+13:36:12 режим publish, событие workflow_dispatch
+13:36:13 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:20 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+13:36:23   переписка uz_qaynona_rang: 7 сообщений, ролик 16.9 с
+13:36:39 переписка uz_qaynona_rang отрендерена за 19 с
+13:36:39 переписка №62: uz_qaynona_rang (chat/uz_qaynona_rang.mp4, 1.3 МБ)
+13:36:42 YouTube: https://youtube.com/shorts/FOQYmFQrE_4
+13:36:43 в плейлисте
+13:36:43 статус: public uploaded
