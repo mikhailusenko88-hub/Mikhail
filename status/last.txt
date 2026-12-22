@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 1: переписка №7 tr_abla_bulusma https://youtube.com/shorts/ApDbp7lTwg4, за 32 с
+ВЫЛОЖЕНО 2026-12-22 слот 2: переписка №8 tr_baba_yapayzeka https://youtube.com/shorts/7dDdODEQLIQ, за 31 с
 
 {
- "title": "Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts",
- "description": "Ablam ile mesajlaşma 🙂\n\n— Can, 10 dakika sonra beni ara, «acil bir şey var» de\n— Neden abla?\n— Buluşmadayım, çok sıkıcı 😅\n— Tamam\n— Abla, aradım, açmadın\n— Ben de annemi aradım. «Acil durum» dedim 😅\n— CAN!!!\n— Annem kafeye geliyor 😠\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts",
+ "description": "Babam ile mesajlaşma 🙂\n\n— Emre, yapay zekâya bir soru sordum\n— Ne sordun baba?\n— «Oğlum neden babasını aramıyor?» diye\n— ...\n— Cevap: «Belki meşguldür, siz arayın» dedi\n— Arıyorum, aç 🙂\n— 📞 Cevapsız arama\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:39 режим publish, событие workflow_dispatch
-12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:42   переписка tr_abla_bulusma: 8 сообщений, ролик 21.2 с
-12:21:08 переписка №7 tr_abla_bulusma отрендерена за 29 с (1.8 МБ)
-12:21:10 YouTube: https://youtube.com/shorts/ApDbp7lTwg4
-12:21:11 в плейлисте
-12:21:11 статус: public uploaded
+17:20:45 режим publish, событие workflow_dispatch
+17:20:45 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:49   переписка tr_baba_yapayzeka: 7 сообщений, ролик 20.7 с
+17:21:13 переписка №8 tr_baba_yapayzeka отрендерена за 28 с (1.4 МБ)
+17:21:15 YouTube: https://youtube.com/shorts/7dDdODEQLIQ
+17:21:16 в плейлисте
+17:21:16 статус: public uploaded

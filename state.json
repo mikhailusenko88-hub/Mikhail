@@ -6,7 +6,8 @@
   "tr_babaanne_siri",
   "tr_es_ekmek",
   "tr_anne_fasulye",
-  "tr_abla_bulusma"
+  "tr_abla_bulusma",
+  "tr_baba_yapayzeka"
  ],
  "history": [
   {
@@ -78,6 +79,16 @@
    "title": "Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-22 12:21 МСК"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 2,
+   "key": "tr_baba_yapayzeka",
+   "no": 8,
+   "link": "https://youtube.com/shorts/7dDdODEQLIQ",
+   "title": "Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-22 17:21 МСК"
   }
  ]
 }
