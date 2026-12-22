@@ -8,6 +8,7 @@
   эмодзи — :smile: :eyes: :love: :sweat: :heart: :rofl: :angry: :think: :pray: :cake: :tree: :money: :ok: :laugh:
   особые — [voice 0:42] [call] [deleted] [sticker:laugh]
 Очередь — ORDER (3 в день: 09:00, 14:00, 20:30 по Индии). Новые — в конец, партиями.
+Бренды еды, доставки и такси не называем (Михаил 23.12.2026): Maggi → noodles, Zomato → online order, Uber → cab.
 """
 import re
 
@@ -441,7 +442,7 @@ chat("hi_pati_dinner", "Pati", "P", "husb", "Pati: «Aaj dinner main banaunga» 
 < Ok
 < [voice 0:45]
 > Ye awaaz kaisi thi??
-< Aag nahi lagi, bas dhuan hai. Zomato khol do :sweat:
+< Aag nahi lagi, bas dhuan hai. Online order kar do :sweat:
 """)
 
 chat("hi_mummy_sheru", "Mummy", "M", "mom", "Mummy: «Ghar pe kutta nahi aayega» 😂 | Family WhatsApp Chat", """
@@ -882,7 +883,7 @@ chat("hi_biwi_maayka", "Biwi", "B", "wife", "Biwi maayke ja rahi hai 😂 | Husb
 < Itne khush?
 > Nahi nahi, dukhi hoon :sweat:
 < Khana kaise banaoge?
-> Zomato
+> Online order kar lunga
 < Tumhari mummy ko bol diya. Roz subah 7 baje tiffin aayega :rofl:
 """)
 
@@ -1146,8 +1147,8 @@ chat("hi_papa_cylinder", "Papa", "P", "dad", "Cylinder khatam, khana beta banaye
 < Kiya. 3 din lagenge
 > Toh khana?
 < Tumhari mummy ne bola aaj tum banaoge :smile:
-> Papa, mujhe sirf Maggi aati hai
-< Wahi chalegi :sweat:
+> Papa, mujhe sirf noodles banane aate hain
+< Wahi chalenge :sweat:
 """)
 
 chat("hi_saas_nail", "Mummy ji", "M", "saas", "Saas aur nail art 😂 | Family WhatsApp Chat", """
@@ -1746,7 +1747,7 @@ chat("hi_bhabhi_maggi", "Bhabhi", "B", "wife", "Bhabhi: «Aaj khana devar ji ban
 > Kyun bhabhi?
 < Aapke bhaiya bol rahe the aap bahut accha banate ho
 > Maine kab banaya?
-< Pichle saal Maggi. Wo ab tak tareef karte hain :rofl:
+< Pichle saal noodles. Wo ab tak tareef karte hain :rofl:
 """)
 
 chat("hi_mummy_coaching", "Mummy", "M", "mom", "Coaching ki fees aur Physics ke 3 number 😂 | Family Chat", """
@@ -2290,7 +2291,7 @@ chat("hi_mummy_maayka", "Mummy", "M", "mom", "Mummy maayke gayi… ghar ka haal 
 < Papa ne khana banaya?
 > Haan
 < Kya?
-> Maggi, Maggi, aur aaj… Maggi :sweat:
+> Noodles, noodles, aur aaj… noodles :sweat:
 < Main kal aa rahi hoon :angry:
 """)
 
@@ -2946,7 +2947,7 @@ chat("hi_y_sister", "Chhoti", "C", "sis", "Little sister blackmailed me 😂 | F
 > Tu bhi toh jaag rahi thi
 < Main tumhe dekh rahi thi :eyes:
 > ...Kaunsi chocolate?
-< Dairy Milk Silk. 2 :smile:
+< Sabse badi wali chocolate. 2 :smile:
 """)
 
 chat("hi_y_hotspot", "Aman", "A", "frnd", "Friend asked for my hotspot 💀 | Funny WhatsApp Chat", """
@@ -2987,7 +2988,7 @@ chat("hi_y_breakup", "Aman", "A", "frnd", "Bestie's breakup reason 💀 | Funny 
 > Kya hua?
 < Usne bola main bahut bachpana karta hoon
 > Phir?
-< Maine bola «ok», aur uski Maggi kha li :angry:
+< Maine bola «ok», aur uske noodles kha liye :angry:
 > Bhai, ye bachpana nahi, crime hai :rofl:
 """)
 
@@ -3030,8 +3031,8 @@ chat("hi_y_rizz", "Papa", "P", "dad", "Papa learned the word 'rizz' 😂 | Funny
 < Gaana gaa ke. Abhi bhi yaad hai :love:
 """)
 
-chat("hi_y_maggi", "Sid (roommate)", "S", "bro", "Who ate my Maggi? 😂 | Funny WhatsApp Chat", """
-< Mera Maggi kisne khaya?
+chat("hi_y_maggi", "Sid (roommate)", "S", "bro", "Who ate my noodles? 😂 | Funny WhatsApp Chat", """
+< Mere noodles kisne khaye?
 > Mujhe kya pata
 < Tere muh pe masala laga hai :eyes:
 > Wo... face pack hai :sweat:
@@ -3133,7 +3134,7 @@ chat("hi_y_chai", "Sid (roommate)", "S", "bro", "Can you make chai? 😂 | Funny
 < Bhai chai banana aata hai?
 > Haan
 < Kaise?
-> Zomato pe order karke :smile:
+> Online order karke :smile:
 """)
 
 chat("hi_y_mummy_online", "Mummy", "M", "mom", "Mummy caught me online 😂 | Funny WhatsApp Chat", """
