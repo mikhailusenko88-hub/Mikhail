@@ -154,3 +154,4 @@
 | 2026-12-22 | 4 | chat №61 | uz_kelin_bozor | https://youtube.com/shorts/E5ihTJ9AVag | public |
 | 2026-12-22 | 1 | chat №62 | uz_qaynona_rang | https://youtube.com/shorts/FOQYmFQrE_4 | public |
 | 2026-12-22 | 2 | chat №63 | uz_xotin_ovqat | https://youtube.com/shorts/WMWM-QfmSY0 | public |
+| 2026-12-22 | 3 | chat №64 | uz_dada_pitsa | https://youtube.com/shorts/iHtbm2FV2Yw | public |

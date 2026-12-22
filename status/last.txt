@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 2: переписка №63 uz_xotin_ovqat https://youtube.com/shorts/WMWM-QfmSY0, за 56 с
+ВЫЛОЖЕНО 2026-12-22 слот 3: переписка №64 uz_dada_pitsa https://youtube.com/shorts/iHtbm2FV2Yw, за 35 с
 
 {
- "title": "Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Kechki ovqatga nima qilay?\n— Farqi yoʻq\n— Mastavami?\n— Yoʻq\n— Manti?\n— Kecha yedik-ku\n— Lagʻmon?\n— Yoqmaydi\n— Unda oʻzingiz qiling 😠\n— Mastava juda zoʻr-da 🙂\n\nПереписка (перевод):\n— Что приготовить на ужин?\n— Без разницы\n— Маставу?\n— Нет\n— Манты?\n— Вчера же ели\n— Лагман?\n— Не люблю\n— Тогда готовь сам 😠\n— Мастава — это же отлично 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Onang mehmonga ketdi. Bugun ovqatni men qilaman 🙂\n— Nima qilasiz, dada?\n— Osh\n— Guruch qayerda?\n— Oshxonada\n— Bu yerda 3 xil qop bor. Qaysi biri guruch? 🤔\n— Dada, pitsaga buyurtma beraylikmi? 😅\n— Ha. Faqat onangga aytma 🙂\n\nПереписка (перевод):\n— Мама уехала в гости. Сегодня готовлю я 🙂\n— Что будете готовить, пап?\n— Плов\n— Где рис?\n— На кухне\n— Тут 3 разных мешка. Какой из них рис? 🤔\n— Пап, может, закажем пиццу? 😅\n— Да. Только маме не говори 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-16:52:58 режим publish, событие workflow_dispatch
-16:52:59 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:53:28 комментарии: роликов просмотрено: 15, комментариев: 145
-16:53:28 комментариев новых: 7, просьб: 0
-16:53:31   переписка uz_xotin_ovqat: 10 сообщений, ролик 18.5 с
-16:53:52 переписка uz_xotin_ovqat отрендерена за 24 с
-16:53:52 переписка №63: uz_xotin_ovqat (chat/uz_xotin_ovqat.mp4, 1.7 МБ)
-16:53:54 YouTube: https://youtube.com/shorts/WMWM-QfmSY0
-16:53:54 в плейлисте
-16:53:54 статус: public uploaded
+19:36:11 режим publish, событие workflow_dispatch
+19:36:12 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:19 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+19:36:22   переписка uz_dada_pitsa: 8 сообщений, ролик 20.2 с
+19:36:43 переписка uz_dada_pitsa отрендерена за 24 с
+19:36:43 переписка №64: uz_dada_pitsa (chat/uz_dada_pitsa.mp4, 1.9 МБ)
+19:36:45 YouTube: https://youtube.com/shorts/iHtbm2FV2Yw
+19:36:46 в плейлисте
+19:36:46 статус: public uploaded

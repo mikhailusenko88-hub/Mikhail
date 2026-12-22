@@ -2563,6 +2563,16 @@
    "link": "https://youtube.com/shorts/WMWM-QfmSY0",
    "title": "Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 3,
+   "league": "chat",
+   "no": 64,
+   "final": false,
+   "link": "https://youtube.com/shorts/iHtbm2FV2Yw",
+   "title": "«Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3857,7 +3867,8 @@
   "uz_xotin_parol",
   "uz_kelin_bozor",
   "uz_qaynona_rang",
-  "uz_xotin_ovqat"
+  "uz_xotin_ovqat",
+  "uz_dada_pitsa"
  ],
  "long_done": [
   "toy_1"
