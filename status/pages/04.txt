@@ -1,0 +1,65 @@
+URL: https://yandex.ru/support/rythm/ru/llms.txt
+КОД: 200
+ЗАГОЛОВКИ:
+Content-Type: text/plain;charset=utf-8
+Connection: Close
+X-Yandex-Req-Id: 1797919326840822-6522965080939211491-qvvuezfartyqx7yb-BAL
+x-trace-id: 35d2dab20739d5f1d4466be6a9beace0
+X-Frame-Options: DENY
+x-content-type-options: nosniff
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+Content-Length: 2783
+date: Tue, 22 Dec 2026 06:02:07 GMT
+set-cookie: _yasc=QqnimlhN/InboWlJZN67N7JR3dIzbQN8+tL0kOt7GiW1L4eB35Zy0m2hIns0s7Z1Bnw+; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:02:07 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:06 GMT
+set-cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:06 GMT
+set-cookie: _yasc=ZUownk9Hniq9zx5IhQvpXPPJa5i4sFdrW+enkrVui5HlOeVI3EzEtlJXGDwhakYxfUPE; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:02:06 GMT; SameSite=None; Secure
+set-cookie: pi=Cp346qyovdaZ05B/TDJIWHM4NnELSZKJx1juIFczEMOPGNB8MhwDsKst6FX8VBrcZ8lozv5JgPhvy+PbTL95bSXwl18=; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=f4GdnATJZFrl8r7lD+1TMEC6k6K7ANXU/HmO1b07Mo0+oJR1bGA6WC6nwpQNDLCD9UpOh+DNbE4bevZ2lqW5M6+kgBU=; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=8392114911797919326; Expires=Thu, 21-Dec-2028 06:02:06 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=493825961797919326; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:02:06 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YN6kqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:02:06 GMT
+x-xss-protection: 1; mode=block
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+x-content-audience: human
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+surrogate-control: no-store
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+
+# Яндекс Ритм
+## Documentation
+- [О Яндекс Ритме](https://yandex.ru/support/rythm/ru/index.md)
+- [Установка](https://yandex.ru/support/rythm/ru/install.md)
+- [Правила и модерация](https://yandex.ru/support/rythm/ru/business/moderation.md)
+- [Профиль](https://yandex.ru/support/rythm/ru/user/profile.md)
+- [Лента](https://yandex.ru/support/rythm/ru/user/feed.md)
+- [Товары и каталог](https://yandex.ru/support/rythm/ru/user/goods.md)
+- [Поиск](https://yandex.ru/support/rythm/ru/user/search.md)
+- [Профиль бренда](https://yandex.ru/support/rythm/ru/user/brand-profile.md)
+- [Избранное и коллекции](https://yandex.ru/support/rythm/ru/user/favourites.md)
+- [Жалобы на качество приобретенного товара](https://yandex.ru/support/rythm/ru/user/complaints.md)
+- [Профиль автора](https://yandex.ru/support/rythm/ru/author/profile.md)
+- [Посты](https://yandex.ru/support/rythm/ru/author/posts.md)
+- [Избранное и коллекции](https://yandex.ru/support/rythm/ru/author/favourites.md)
+- [Монетизация для авторов через сервис Ритм](https://yandex.ru/support/rythm/ru/author/cpa.md)
+- [Статистика](https://yandex.ru/support/rythm/ru/author/statistics.md)
+- [Профиль бренда](https://yandex.ru/support/rythm/ru/business/profile.md)
+- [Посты](https://yandex.ru/support/rythm/ru/business/posts.md)
+- [Продвижение постов](https://yandex.ru/support/rythm/ru/business/promotion.md)
+- [Продвижение через авторов](https://yandex.ru/support/rythm/ru/business/author-promotion.md)
+- [Кнопка «Купить в 1 клик»](https://yandex.ru/support/rythm/ru/business/one-click.md)
+- [Статистика](https://yandex.ru/support/rythm/ru/business/statistics.md)
+- [Профиль бренда](https://yandex.ru/support/rythm/ru/service/profile.md)
+- [Посты](https://yandex.ru/support/rythm/ru/service/posts.md)
+- [Продвижение постов](https://yandex.ru/support/rythm/ru/service/promotion.md)
+- [Статистика](https://yandex.ru/support/rythm/ru/service/statistics.md)
+- [Выбор фокусного региона](https://yandex.ru/support/rythm/ru/service/focus.md)
+- [Профиль в Яндекс Ритме содержит контент, нарушающий мои интеллектуальные права](https://yandex.ru/support/rythm/ru/violation-report.md)
+- [Служба поддержки](https://yandex.ru/support/rythm/ru/business/support.md)
+---
+For more comprehensive documentation, see [llms-full.txt](https://yandex.ru/support/rythm/ru/llms-full.txt)
+
+ССЫЛКИ:

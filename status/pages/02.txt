@@ -1,105 +1,34 @@
-URL: https://yandex.ru/support/rythm/ru/
+URL: https://yandex.ru/support/rythm/docs-api/public/v1/search?project=common%2Fsupport-rythm&lang=ru&query=%D0%92%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B5%20Telegram%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%20%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA
 КОД: 200
 ЗАГОЛОВКИ:
-X-Yandex-Req-Id: 1797919230706194-16835040080931693753-eo7wlotqekusricy-BAL
-x-xss-protection: 1; mode=block
-X-Frame-Options: DENY
-Content-Type: text/html;charset=utf-8
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-Content-Length: 130329
-x-content-type-options: nosniff
-surrogate-control: no-store
+Connection: Close
+Content-Type: application/json;charset=utf-8
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-Vary: Accept-Encoding
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+cache-control: private, no-store
 Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-date: Tue, 22 Dec 2026 06:00:32 GMT
-link: <https://yandex.ru/support/rythm/ru/index.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-Connection: Close
-set-cookie: _yasc=+POxiBvpGXEwS1sdGF09eBKqSAJxwZVJJLtsPCOL/woFa9Vqn8gS94NTPfb+0zKa3O8b; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:00:31 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:30 GMT
-set-cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:30 GMT
-set-cookie: _yasc=BiEESYs/T2Z0G008qdcRNPZPJAY8XgIMnF66IbL6rHCLhSDq0jhAXyM6b0JYxyk7qpks; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:00:30 GMT; SameSite=None; Secure
-set-cookie: pi=J3tmPJ2o8TFQbR0TcUo5xIRuZKW62Y5y2eeWLDi8/j6ttnTM9eW9dk8d52ZF/hNFwHQEGMdoDqIziIjjuEH71sxYgTk=; Expires=Thu, 21-Dec-2028 06:00:30 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=WRwC0+dMzbUSV7dNNDr6f+Q4fGU+EyMdT0k8gB8Dxy0xRCL68RaiALZ6AOjorODEfvAH0CGaQaNr9bdp+cCNBEHV8n0=; Expires=Thu, 21-Dec-2028 06:00:30 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=9316937531797919230; Expires=Thu, 21-Dec-2028 06:00:30 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=9792567581797919230; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:00:30 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YP6jqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:00:30 GMT
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-x-trace-id: 0f497cbd4c7cee41b57a100e0f0dd081
+date: Tue, 22 Dec 2026 06:02:03 GMT
+X-Frame-Options: DENY
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Set-Cookie: documents_lang=ru; Max-Age=864000; Expires=Fri, 01 Jan 2027 06:02:03 GMT; Path=/support
+Set-Cookie: _yasc=+KoMKwMbeWRxWX9xAmOTfdRB7IXzIEUtq2OkMPveorAehPZHh8HOW9h9vhF5CM6p0wD5; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:02:03 GMT; Secure
+Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:02 GMT
+Set-Cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:02 GMT
+Set-Cookie: _yasc=waEGDIneuZRN3GzeOGOSHzT1J+OMtu5sCby3jUO/6x074MdHaFiTVg/VbUGvuONMp3m7; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:02:02 GMT; SameSite=None; Secure
+Set-Cookie: pi=eQDMnaucpinci84N9rQxIuL/NczsT8LokvRSrpLPgmmKbu2a0cHQcijTTb4j7iW1SwBMBGDB9+oKohXsBpu43ZBHoS4=; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=xiYB+e62YY6K7aQws7iQcxGluFfL0Xb6OUFceEyIO9n/d7sqkxAKdRuQza/LLPo1JTUiGGOCUV18vBFB+vpwqsbS+6g=; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=9769356031797919322; Expires=Thu, 21-Dec-2028 06:02:02 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=5546146211797919322; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:02:02 GMT; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YNqkqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:02:02 GMT
+x-xss-protection: 1; mode=block
+surrogate-control: no-store
+Content-Length: 3631
+X-Yandex-Req-Id: 1797919322982959-11002657300176935603-k5v3aiajytqh4j76-BAL
+x-trace-id: f0411de8a0f80a2310fdd3015d8c4ed2
+x-content-type-options: nosniff
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
 
-О Яндекс Ритме | Яндекс Ритм 
- О Яндекс Ритме 
- Установка 
- Правила и модерация 
- Пользователю 
- Автору β 
- Бизнесу, продающему товары 
- Бизнесу, оказывающему услуги 
- Сообщить о нарушении 
- Служба поддержки 
- О Яндекс Ритме 
- О Яндекс Ритме 
- Яндекс Ритм — это бесплатный сервис с рекомендательной лентой контента от бизнесов и блогеров. Посты Ритма можно увидеть под поисковой строкой на ya.ru , в разделе Поиска Товары и в приложении поиска Яндекс. Это позволяет контенту брендов становиться частью ежедневных сценариев пользователей — от вдохновения до покупки.
- Яндекс Ритм доступен в веб-версии и в мобильном приложении .
- Преимущества для пользователей 
- Преимущества для авторов 
- Преимущества для бизнеса 
- Новые идеи. Яндекс Ритм покажет вдохновляющий контент специально для вас и поможет быстро узнавать о последних новинках и трендах. Сохраняйте новые идеи в коллекции и реализуйте их в удобное вам время.
- Расширение аудитории. Превратите миллионы пользователей Ритма в своих подписчиков. Всё, что нужно, — вдохновение и яркие фото или видео.
- Узнаваемость бренда. Взаимодействуйте с новой заинтересованной аудиторией через Ритм.
- Любимые бренды. Следите за любимыми брендами и находите новые в удобном мобильном формате.
- Продвижение товаров любимых брендов. Добавляйте в посты ссылки на товары, которыми пользуетесь. Так ваши публикации смогут появиться в ленте, а пользователи получат полезные рекомендации.
- Примечание
- Подробнее о возможностях Яндекс Ритма для авторов.
- Дополнительный трафик. Размещайте ссылки под постами, чтобы пользователи могли перейти к конкретному товару или категории, например, на вашем сайте.
- Покупка товара с картинки. Яндекс Ритм подберет, что понравится именно вам, и покажет, где это купить.
- Продвижение товаров. Привлекайте внимание к отдельным товарам или целым категориям и подсвечивайте их преимущества с помощью вовлекающего контента.
- Примечание
- Подробнее о возможностях Яндекс Ритма для бизнесов.
- Где показываются посты Яндекс Ритма
- Посты Яндекс Ритма показываются:
- в веб-версии и мобильном приложении Яндекс Ритма;
- на странице ya.ru ;
- на главной странице приложения «Яндекс — с Алисой AI» ;
- в разделе Товары поиска Яндекса.
- Была ли статья полезна?
- Да Нет 
- Следующая
- Установка
- Agent guide (current publication)
+{"requestId":"a00f38d4-30d1-422c-ad31-cf72221eea53","project":"common/support-rythm","lang":"ru","version":null,"results":[{"title":"Служба поддержки","snippet":"напишите нам.\nДля бизнеса и авторов.\nДля пользователей.\nНаписать в чат.\nЗаполнить форму.\nTelegram-бот.\n⚠ При выборе Telegram учитывайте, что Яндекс не контролирует, как сторонние мессенджеры хранят ваши данные","url":"https://yandex.ru/support/rythm/ru/business/support","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fsupport&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Бизнесу, оказывающему услуги","snippet":"лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте посты по их статусу.\nТак вы сможете, например, увидеть все отклоненные посты из других источников или все свои черновики","url":"https://yandex.ru/support/rythm/ru/service/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=service%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Бизнесу, продающему товары","snippet":"группировать посты по статусу и источнику, а также публиковать или удалять их по этим группам.\nЧтобы перейти в управление лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте","url":"https://yandex.ru/support/rythm/ru/business/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Посты - Автору β","snippet":"группировать посты по статусу и источнику, а также публиковать или удалять их по этим группам.\nЧтобы перейти в управление лентой:\nНажмите → Источник.\nВыберите источник контента.\nНажмите Статус и отфильтруйте","url":"https://yandex.ru/support/rythm/ru/author/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=author%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"},{"title":"Профиль автора - Автору β","snippet":"нужные посты и снова активируйте показ.\nИсточники контента.\nВы можете загружать новые посты вручную или использовать автоматическую загрузку контента из другого источника.\nЧтобы автоматически загружать контент","url":"https://yandex.ru/support/rythm/ru/author/profile","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=author%2Fprofile&project=common%2Fsupport-rythm&lang=ru&searchRequestId=a00f38d4-30d1-422c-ad31-cf72221eea53"}],"nextPage":2,"truncated":true}
 
 ССЫЛКИ:
-https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
-https://ya.ru/
-https://yandex.ru/feed.atom
-https://yandex.ru/feed.rss
-https://yandex.ru/rythm
-https://yandex.ru/rythm/
-https://yandex.ru/rythm/forauthors?utm_source=yandex&amp;utm_medium=spravka&amp;utm_campaign=general
-https://yandex.ru/rythm/forbusiness?utm_source=yandex&amp;utm_medium=spravka&amp;utm_campaign=general
-https://yandex.ru/support/rythm/
-https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm
-https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&amp;lang=ru
-https://yandex.ru/support/rythm/ru/
-https://yandex.ru/support/rythm/ru/index.md
-https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
-https://yandex.ru/support/yandex-app-android-alice/ru/
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/3431.8b56dc58.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/common.280cb75b.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/common.280cb75b.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/init.555598e4.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/runtime.24128ebc.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/vendor.5fbff278.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/vendor.5fbff278.js
-ru/
-ru/author/profile
-ru/business/moderation
-ru/business/profile
-ru/business/support
-ru/install
-ru/user/profile
-ru/violation-report

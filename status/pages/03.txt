@@ -1,152 +1,34 @@
-URL: https://yandex.ru/support/rythm/ru/business/one-click
+URL: https://yandex.ru/support/rythm/docs-api/public/v1/search?project=common%2Fsupport-rythm&lang=ru&query=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F%20%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B0
 КОД: 200
 ЗАГОЛОВКИ:
-X-Yandex-Req-Id: 1797919233670138-4707831605138764194-q5jydnxufn3biqp7-BAL
-link: <https://yandex.ru/support/rythm/ru/business/one-click.md>; rel="alternate"; type="text/markdown"; title="Markdown version", <https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125>; rel="describedby", <https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&lang=ru>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+x-trace-id: 539a366cb2cd5642c0c7ba0bc3696d6a
+Content-Length: 3795
+surrogate-control: no-store
+cache-control: private, no-store
+X-Frame-Options: DENY
+Connection: Close
+x-xss-protection: 1; mode=block
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+x-content-type-options: nosniff
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-Vary: Accept-Encoding
-Content-Type: text/html;charset=utf-8
-Content-Length: 145078
-X-Frame-Options: DENY
-set-cookie: _yasc=xcf/kO8hvISXxazDoRnksuQcTzwfL6woRlULhSw3/NQGUAL9a0LOtMEsnneH5qNhIKvM; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:00:33 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:33 GMT
-set-cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:00:33 GMT
-set-cookie: _yasc=Jq4RURBH19a8TZVr8INwiKnWxTKmQbt3I2k2CIJ4PyVfGXIMq+tsemsKOzrK+UTHK1E8; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:00:33 GMT; SameSite=None; Secure
-set-cookie: pi=nGwlrX/lY/xGDfNtBtlDmu341R/IFzWe0DYYkcaAvdu5V7Wy2P6cggke2q+Gaxtl1mI8F3bLa3lUFC4X5j8DDwMwXd0=; Expires=Thu, 21-Dec-2028 06:00:33 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=Qcss9agNcBytEMSsAv8rf6p90q6+gzGmJnto7hs7wINnf7SHKfVYNIS6Qnd1F4kmpfQLeVMFXNlFDxxdaL3WdVpqsr0=; Expires=Thu, 21-Dec-2028 06:00:33 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=7387641941797919233; Expires=Thu, 21-Dec-2028 06:00:33 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=8839158051797919233; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:00:33 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YIGkqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:00:33 GMT
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-Connection: Close
-x-content-type-options: nosniff
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-date: Tue, 22 Dec 2026 06:00:34 GMT
-x-xss-protection: 1; mode=block
-x-trace-id: bb3398187ecc7dfb023c1a2ec9124529
-surrogate-control: no-store
 NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Content-Type: application/json;charset=utf-8
+Set-Cookie: documents_lang=ru; Max-Age=864000; Expires=Fri, 01 Jan 2027 06:02:06 GMT; Path=/support
+Set-Cookie: _yasc=qvFJmKGAgDi0LfEWhhfRDpXNyqKFQKDXiqWIZmOjIcNKO+qFqeW8yghfsKogDBAiOBEc; Path=/; Domain=.yandex.ru; Expires=Fri, 19 Dec 2036 06:02:05 GMT; Secure
+Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:03 GMT
+Set-Cookie: is_gdpr_b=CPeeBhCxrgM=; Path=/; Domain=.yandex.ru; Expires=Thu, 21 Dec 2028 06:02:03 GMT
+Set-Cookie: _yasc=etZbelyr13xNMsV4UUKLwnjmifpvUD/8eIWGSmVOuBS3kgg5hBqSvMeW1mtQXj/e8oQ=; domain=.yandex.ru; path=/; expires=Fri, 19 Dec 2036 06:02:03 GMT; SameSite=None; Secure
+Set-Cookie: pi=BcQlQ6FwR05+CZ1ATIQMfbY0nmisYmTixjudgd7UiVHKvGdchTcIRF+3xVt+uuBcVy2ojXRZNJh2wihzFwlKnweNPsw=; Expires=Thu, 21-Dec-2028 06:02:03 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=a5LrmkjiLvNvF4EGrGaxo0qIHX6tyjc0WllT0u8FRcTQYW51gLaU/UdRPArjmeBPkuoCPT22PXqd2redSZ5mg/Vy5GM=; Expires=Thu, 21-Dec-2028 06:02:03 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=1213581501797919323; Expires=Thu, 21-Dec-2028 06:02:03 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=3008041401797919323; Path=/; Domain=.yandex.ru; Expires=Wed, 22 Dec 2027 06:02:03 GMT; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YNukqNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 26 Jan 2028 06:02:03 GMT
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+X-Yandex-Req-Id: 1797919323809574-14716033932621358150-fd4gslb6wrjis3rl-BAL
+date: Tue, 22 Dec 2026 06:02:05 GMT
 
-Кнопка «Купить в 1 клик» | Яндекс Ритм 
- О Яндекс Ритме 
- Установка 
- Правила и модерация 
- Пользователю 
- Автору β 
- Бизнесу, продающему товары Профиль бренда 
- Посты 
- Продвижение постов 
- Продвижение через авторов 
- Кнопка «Купить в 1 клик» 
- Статистика 
- Бизнесу, оказывающему услуги 
- Сообщить о нарушении 
- Служба поддержки 
- Кнопка «Купить в 1 клик» 
- В этой статье :
- Как выглядит 
- Как кнопка работает для пользователя 
- Какие магазины могут подключить кнопку 
- Как подключить 
- Как отключить 
- Бизнесу, продающему товары 
- Кнопка «Купить в 1 клик» 
- Кнопка «Купить в 1 клик» 
- Как выглядит 
- Как кнопка работает для пользователя 
- Какие магазины могут подключить кнопку 
- Как подключить 
- Как отключить 
- Важно
- Кнопка Купить в 1 клик тестируется, поэтому название кнопки в поисковой выдаче, в Ритме или элементах интерфейса в личном кабинете Яндекс Товаров может меняться.
- Во время тестирования кнопка может отображаться не для всех пользователей и товаров.
- Купить в 1 клик — это кнопка, которая появляется рядом с товаром и позволяет пользователю Яндекса сразу начать оформление заказа. Подробнее о кнопке и местах ее показа см. в разделе справки Яндекс Товаров.
- Если пользователь авторизован через Яндекс ID, его данные для оформления заказа подставляются автоматически. Это сокращает и упрощает путь от выбора товара до покупки и помогает снизить количество отказов.
- Как выглядит
- Пример отображения в Ритме (дизайн может меняться):
- В посте показываются:
- условия продажи;
- цена из интернет-магазина или сервиса, на который ведет кнопка.
- Так пользователь в посте Ритма получит достоверную информацию о покупке и сможет сразу купить товар.
- Также кнопка Купить в 1 клик показывается в других сервисах Яндекса. Подробнее об этом см. в разделе справки Яндекс Товаров.
- Как кнопка работает для пользователя
- Покупка по кнопке Купить в 1 клик осуществляется по сценарию:
- Пользователь, который авторизован на Яндекс ID, просматривает ленту постов Ритма на ya.ru . Когда пользователь открывает пост, он может нажать на кнопку рядом с товаром, который его заинтересовал.
- Пользователь переходит на страницу, где можно оформить заказ:
- Если магазин подключен через Яндекс KIT, пользователь попадает на страницу оформления заказа Яндекс KIT.
- Если магазин подключен через Яндекс Маркет, пользователь попадает в корзину Яндекс Маркета, где уже лежит товар, и продолжает оформление заказа.
- В обоих случаях большинство полей (имя, электронная почта, адрес, платежные данные) уже могут быть заполнены автоматически на основании информации из Яндекс ID.
- Какие магазины могут подключить кнопку
- Кнопка может отображаться в Ритме для товаров, которые переданы через фиды в личном кабинете Яндекс Товаров.
- Для подключения кнопки нужен значок магазина .
- Кнопка автоматически подключена у магазинов, которые:
- работают на Яндекс KIT ;
- зарегистрированы на Яндекс Маркете .
- Другие магазины могут подключить кнопку одним из способов:
- с помощью готового модуля (для магазинов на 1С-Битрикс );
- через API-интеграцию по стандарту YCP (Yandex Commerce Protocol);
- напрямую через службу поддержки (способ доступен при соблюдении требований ).
- Как подключить
- О подключении кнопки Купить в 1 клик см. в разделе справки Яндекс Товаров.
- Как отключить
- На всех площадках
- Только в Ритме
- В Яндекс Товарах перейдите в раздел Магазин → Купить .
- Рядом с действующим подключением нажмите .
- Нажмите Отключить и подтвердите действие.
- Кнопка перестанет отображаться в течение суток.
- Если вы хотите отключить кнопку Купить в 1 клик в постах вашего бизнеса на Яндекс Ритме, заполните форму :
- Выберите тему обращения Другое ;
- Напишите, что вы хотите отключить кнопку Купить в 1 клик .
- Укажите адрес электронной почты, на которую вам удобно получить ответ.
- Нажмите Отправить .
- Обработка заявки занимает до 5 рабочих дней.
- Была ли статья полезна?
- Да Нет 
- Предыдущая
- Продвижение через авторов
- Следующая
- Статистика
- Agent guide (current publication)
+{"requestId":"b176f74b-da86-4e54-ab6c-fabe35a53318","project":"common/support-rythm","lang":"ru","version":null,"results":[{"title":"Профиль бренда - Бизнесу, продающему товары","snippet":"почту письмо.\nВойти в профиль бренда.\nНажмите на название профиля.\nВ профиле вы можете:\nпоменять обложку;\nпоменять аватарку профиля;\nнастроить профиль;\nскопировать ссылку на профиль. Для этого нажмите Поделиться","url":"https://yandex.ru/support/rythm/ru/business/profile","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fprofile&project=common%2Fsupport-rythm&lang=ru&searchRequestId=b176f74b-da86-4e54-ab6c-fabe35a53318"},{"title":"Профиль бренда - Бизнесу, оказывающему услуги","snippet":"почту письмо.\nВойти в профиль бренда.\nНажмите на название профиля.\nВ профиле вы можете:\nпоменять обложку;\nпоменять аватарку профиля;\nнастроить профиль;\nскопировать ссылку на профиль. Для этого нажмите Поделиться","url":"https://yandex.ru/support/rythm/ru/service/profile","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=service%2Fprofile&project=common%2Fsupport-rythm&lang=ru&searchRequestId=b176f74b-da86-4e54-ab6c-fabe35a53318"},{"title":"Посты - Бизнесу, продающему товары","snippet":"Редактировать.\nЗайдите в профиль бренда или в управление лентой.\nНа посте нажмите → Редактировать.\nВнесите изменения и нажмите Переопубликовать.\nУдалить.\nЗайдите в профиль бренда или в управление лентой","url":"https://yandex.ru/support/rythm/ru/business/posts","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fposts&project=common%2Fsupport-rythm&lang=ru&searchRequestId=b176f74b-da86-4e54-ab6c-fabe35a53318"},{"title":"Профиль бренда - Пользователю","snippet":"На странице профиля вы можете просматривать публикации так же, как в основной ленте.\nДействие.\nКак выполнить.\nСкопировать ссылку на профиль.\nНажмите. Скопируется описание профиля и ссылка на него.\nПерейти","url":"https://yandex.ru/support/rythm/ru/user/brand-profile","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=user%2Fbrand-profile&project=common%2Fsupport-rythm&lang=ru&searchRequestId=b176f74b-da86-4e54-ab6c-fabe35a53318"},{"title":"Продвижение постов - Бизнесу, продающему товары","snippet":"же хотите отключить продвижение, то сделать это можно через профиль бизнеса в Ритме или в настройках кампании в Директе.\nЯндекс Ритм.\nНастройки в Яндекс Директе.\nМастер отчетов в Яндекс Директе.\nПо умолчанию","url":"https://yandex.ru/support/rythm/ru/business/promotion","readUrl":"https://yandex.ru/support/rythm/docs-api/public/v1/read?path=business%2Fpromotion&project=common%2Fsupport-rythm&lang=ru&searchRequestId=b176f74b-da86-4e54-ab6c-fabe35a53318"}],"nextPage":2,"truncated":true}
 
 ССЫЛКИ:
-https://avatars.mds.yandex.net/get-lpc/10116223/02990901-d4d7-4e86-9f79-f84775070be9/orig
-https://kit.yandex.ru/
-https://merchants.yandex.ru/welcome
-https://partner.market.yandex.ru/welcome/partners
-https://www.1c-bitrix.ru/
-https://ya.ru/
-https://yandex.ru/feed.atom
-https://yandex.ru/feed.rss
-https://yandex.ru/rythm/
-https://yandex.ru/support/merchants/ru/buy-button
-https://yandex.ru/support/merchants/ru/connect/form-feed
-https://yandex.ru/support/merchants/ru/market-icon
-https://yandex.ru/support/rythm/
-https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm
-https://yandex.ru/support/rythm/docs-api/public/v1/overview?project=common%2Fsupport-rythm&amp;lang=ru
-https://yandex.ru/support/rythm/ru/business/one-click
-https://yandex.ru/support/rythm/ru/business/one-click.md
-https://yandex.ru/support/rythm/ru/llms.txt?revision=r22585125
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/3431.8b56dc58.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/common.280cb75b.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/common.280cb75b.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/init.555598e4.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/runtime.24128ebc.js
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/vendor.5fbff278.css
-https://yastatic.net/s3/cloud/docs-viewer-external/static/freeze/ru/oBOnLt9Bb2flkpRyYcQZ6/vendor.5fbff278.js
-ru/
-ru/business/author-promotion
-ru/business/moderation
-ru/business/one-click
-ru/business/posts
-ru/business/profile
-ru/business/promotion
-ru/business/statistics
-ru/business/support
-ru/install
-ru/violation-report
