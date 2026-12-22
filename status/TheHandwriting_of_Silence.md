@@ -1,10 +1,10 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-22 00:43 UTC
+Проверено: 2026-12-22 14:12 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-21 17:00 · 146 просм. · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
+- 2026-12-21 17:00 · 149 просм. · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
 - 2026-12-20 17:00 · 1 просм. · У друга уборка… но он онлайн 😂 | Busy Cleaning #Shorts · UfdN2CkaXjM
 - 2026-12-19 17:00 · 0 просм. · Удалил доставку ради экономии 😂 | Saving Money #Shorts · t-Mt5pVC6f0
 - 2026-12-18 17:00 · 923 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8

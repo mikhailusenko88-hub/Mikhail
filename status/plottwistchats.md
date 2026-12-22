@@ -1,26 +1,28 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-22 00:43 UTC
+Проверено: 2026-12-22 14:12 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-21 21:23 · 853 просм. · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
-- 2026-12-21 10:52 · 933 просм. · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
-- 2026-12-21 01:27 · 1017 просм. · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
-- 2026-12-20 21:22 · 2589 просм. · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
-- 2026-12-20 10:59 · 1130 просм. · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
+- 2026-12-22 10:52 · 765 просм. · “Then why did your mom just open it?” 💀😂 | Funniest Texting Fails #shorts · h4f-Q7yr6Jw
+- 2026-12-22 01:27 · 1150 просм. · “It was a test. You failed” 💀😂 | Funniest Texting Fails #shorts · fuVmyqJbGcc
+- 2026-12-21 21:23 · 1135 просм. · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
+- 2026-12-21 10:52 · 966 просм. · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
+- 2026-12-21 01:27 · 1037 просм. · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
+- 2026-12-20 21:22 · 2722 просм. · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
+- 2026-12-20 10:59 · 1134 просм. · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
 - 2026-12-20 01:26 · 1006 просм. · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
-- 2026-12-19 21:21 · 993 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
+- 2026-12-19 21:21 · 1000 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
 - 2026-12-19 10:51 · 1183 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
 - 2026-12-19 01:26 · 18 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
-- 2026-12-18 21:21 · 1121 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
-- 2026-12-18 10:51 · 1047 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
-- 2026-12-18 01:26 · 655 просм. · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
+- 2026-12-18 21:21 · 1122 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
+- 2026-12-18 10:51 · 1049 просм. · 'I'm sleeping at Jake's' — Dad was with Jake's mom 😳 #shorts · mGVHEyNxHuM
+- 2026-12-18 01:26 · 657 просм. · Asked my coworker how to get a raise… sent it to the boss 💀 #shorts · wNOE9fZXUYk
 - 2026-12-17 21:21 · 436 просм. · Office Secret Santa went wrong 💀 #shorts · KIXaGwxBBvY
-- 2026-12-17 10:51 · 1202 просм. · Nobody could come to dinner… until Mom said ONE word 😂 #shorts · RPByaVLfjqo
-- 2026-12-17 01:26 · 274 просм. · Grandma offered to pay me to stay home… then she asked how much 😂 #shorts · HDROrM6t-Wo
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · “Then why did your mom just open it?” 💀😂 | Funniest Texting Fails #shorts · h4f-Q7yr6Jw
+- ? · “It was a test. You failed” 💀😂 | Funniest Texting Fails #shorts · fuVmyqJbGcc
 - ? · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
 - ? · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
 - ? · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
@@ -49,5 +51,3 @@
 - ? · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
 - ? · Mom asked about my first date… she knew too much 😳 #shorts · qdbVa3U72U4
 - ? · I told Mom the school system had a glitch… 😳 #shorts · ymooapoupzc
-- ? · Called in sick… forgot the boss follows him 💀 #shorts · MExgxqp7uvg
-- ? · 'I'm at the gym' — my location said otherwise 💀 #shorts · ldWeC7TVt1Q

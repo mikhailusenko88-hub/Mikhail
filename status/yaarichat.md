@@ -1,26 +1,28 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-22 00:43 UTC
+Проверено: 2026-12-22 14:12 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-21 16:02 · 933 просм. · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
-- 2026-12-21 12:07 · 961 просм. · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
-- 2026-12-21 06:31 · 1547 просм. · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
-- 2026-12-20 16:01 · 731 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
-- 2026-12-20 12:01 · 284 просм. · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
-- 2026-12-20 06:31 · 1487 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
-- 2026-12-19 16:01 · 1018 просм. · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
+- 2026-12-22 12:01 · 62 просм. · Asked Papa for coaching fees 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · CL2JE1iDCig
+- 2026-12-22 06:31 · 716 просм. · Friend asked for money again 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · tzjz7ZUU3sw
+- 2026-12-21 16:02 · 938 просм. · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
+- 2026-12-21 12:07 · 1047 просм. · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
+- 2026-12-21 06:31 · 1595 просм. · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
+- 2026-12-20 16:01 · 756 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
+- 2026-12-20 12:01 · 285 просм. · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
+- 2026-12-20 06:31 · 1496 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
+- 2026-12-19 16:01 · 1022 просм. · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
 - 2026-12-19 12:01 · 658 просм. · Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · l3lP6E-1Bnk
-- 2026-12-19 06:31 · 1048 просм. · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
-- 2026-12-18 16:01 · 968 просм. · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
+- 2026-12-19 06:31 · 1050 просм. · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
+- 2026-12-18 16:01 · 970 просм. · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
 - 2026-12-18 12:01 · 198 просм. · Mummy ke chhupe hue kurkure 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · ThL3RsuaD-s
 - 2026-12-18 06:31 · 1549 просм. · Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iPhSl_3mde4
 - 2026-12-17 16:01 · 1300 просм. · Dadi ka YouTube channel 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · mJW_jNADXyQ
-- 2026-12-17 12:01 · 445 просм. · Didi ki shaadi ka photographer 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · QxM7XyJmOMs
-- 2026-12-17 06:31 · 2115 просм. · Papa ka restaurant bill 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · T70VFwhGhSQ
 
-## Вкладка Shorts (видно всем) — 40 шт. на первой странице
+## Вкладка Shorts (видно всем) — 42 шт. на первой странице
+- ? · Asked Papa for coaching fees 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · CL2JE1iDCig
+- ? · Friend asked for money again 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · tzjz7ZUU3sw
 - ? · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
 - ? · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
 - ? · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
@@ -49,5 +51,3 @@
 - ? · Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts · g4ae0GRo2jM
 - ? · Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts · sI6tQ960iGw
 - ? · Didi ki 3000 wali lipstick 😳 | Family WhatsApp Chat #shorts · sObDTDILKZE
-- ? · Chachi: «Salary kitni hai?» 😂 | Family WhatsApp Chat #shorts · 0t34n--_Bb8
-- ? · Nani: «Halka sa khana banaungi» 😂 | Family WhatsApp Chat #shorts · RNAejLJtAXQ
