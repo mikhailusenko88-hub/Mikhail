@@ -19,3 +19,4 @@
 | 2026-12-21 | 2 | №19 | kg_ayal_shef | https://youtube.com/shorts/W8CFIEE-Bo0 | public |
 | 2026-12-21 | 3 | №20 | kg_ini_kitep | https://youtube.com/shorts/PhKVbWZY0IU | public |
 | 2026-12-22 | 1 | №21 | kg_apa_wb | https://youtube.com/shorts/VxNxsqTkCNc | public |
+| 2026-12-22 | 2 | №22 | kg_ata_kar | https://youtube.com/shorts/muoGkZOwr3Q | public |
