@@ -40,3 +40,4 @@
 | 2026-12-21 | 3 | №40 | hi_y_notes | https://youtube.com/shorts/8JjWr9ryrQo | public |
 | 2026-12-22 | 1 | №41 | hi_y_udhaar | https://youtube.com/shorts/tzjz7ZUU3sw | public |
 | 2026-12-22 | 2 | №42 | hi_y_fees | https://youtube.com/shorts/CL2JE1iDCig | public |
+| 2026-12-22 | 3 | №43 | hi_y_late | https://youtube.com/shorts/rOT6CyR5A-Y | public |
