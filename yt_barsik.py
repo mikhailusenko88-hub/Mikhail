@@ -45,7 +45,8 @@ def chist(lang, t):
     ep = parts[-1] if CHIST_EP.match(parts[-1]) else None
     if br not in parts and l != "hi":
         return None                                          # чужой вид (без бренда) — не трогаем
-    new = " | ".join([parts[0], br] + ([ep] if ep else []))
+    has = any(k in parts[0] for k in ("Barsik", "バルシク", "بارسيك", "बार्सिक", "बारसिक"))   # имя уже в начале (сборники) — бренд не повторять
+    new = " | ".join([parts[0]] + ([] if has else [br]) + ([ep] if ep else []))
     return new if len(new) <= 100 else None
 
 
