@@ -4,3 +4,4 @@
 | 2026-12-21 | 2 | №4 | tj_zan_dushanbe | https://youtube.com/shorts/5Lh1oD6EFt8 | public |
 | 2026-12-21 | 3 | №5 | tj_ocha_svet | https://youtube.com/shorts/8Y57962mYFM | public |
 | 2026-12-22 | 1 | №6 | tj_bibi_video | https://youtube.com/shorts/h6U35vjcw0U | public |
+| 2026-12-22 | 2 | №7 | tj_dada_navigator | https://youtube.com/shorts/anhFiWkomtY | public |
