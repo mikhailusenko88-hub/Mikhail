@@ -1,0 +1,77 @@
+{
+"78": {
+"id": "MIVHjyisCwI",
+"jobs": [
+{
+"lang": "French",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/865cd80c15bc8ff2f407ef2d34d4e45c98b2a7e2/78/dub_fr.mp3",
+"aname": "Barsik-78-fr.mp3"
+},
+{
+"lang": "Hindi",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/81d0dc7d433c9e5f2971c57f3650a65e8255bbc6/78/dub_hi.mp3",
+"aname": "Barsik-78-hi.mp3"
+}
+]
+},
+"79": {
+"id": "RF4XGsOkiLs",
+"jobs": [
+{
+"lang": "Turkish",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/e3658cb52f6c36859cd8f119fe865fb2a1aa2d8c/79b/dub_tr.mp3",
+"aname": "Barsik-79-tr.mp3"
+},
+{
+"lang": "Arabic",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/c670c6b33d2cf9905a69a95581c4a9293f936629/79b/dub_ar.mp3",
+"aname": "Barsik-79-ar.mp3"
+}
+]
+},
+"80": {
+"id": "e8On3RQvU0c",
+"jobs": [
+{
+"lang": "Portuguese",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/a737629806083668581f6c1847f0145f88555634/80b/dub_pt.mp3",
+"aname": "Barsik-80-pt.mp3"
+},
+{
+"lang": "French",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/67c6fb6f904e6bd28b3af04a31b434ba089c0142/80b/dub_fr.mp3",
+"aname": "Barsik-80-fr.mp3"
+},
+{
+"lang": "Hindi",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/ea8afcc1c1cff9786cea04b682141840f5fb415b/80b/dub_hi.mp3",
+"aname": "Barsik-80-hi.mp3"
+}
+]
+},
+"81": {
+"id": "-DxILtSxLSI",
+"jobs": [
+{
+"lang": "French",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/b9638d3d31880454e1c56790e6ddeb7bcae607dd/81/dub_fr.mp3",
+"aname": "Barsik-81-fr.mp3"
+},
+{
+"lang": "Japanese",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/680fef441a4c4cd2b1b4d73e66aab0a09bef44a0/81/dub_ja.mp3",
+"aname": "Barsik-81-ja.mp3"
+},
+{
+"lang": "Hindi",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/94e4fbf97c61c6950070679aee7011d5124d2f1f/81/dub_hi.mp3",
+"aname": "Barsik-81-hi.mp3"
+},
+{
+"lang": "Turkish",
+"audio": "https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/f031c49a836b1881ca23615c6cd00506444469d9/81/dub_tr.mp3",
+"aname": "Barsik-81-tr.mp3"
+}
+]
+}
+}
