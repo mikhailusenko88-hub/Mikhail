@@ -28,6 +28,26 @@ BASE_TAGS = ["Кот Барсик", "мультики", "мультики для
              "мультик про кота", "развивающие мультики", "для малышей"]
 SECRET = "BARSIK_YT"
 
+# 22.12.2026 (Михаил: «всё это дело исправляй как нужно… даже у тех, которые уже сделаны»): названия на языках без цепочек
+# детских запросов («Cartoon for Kids», «Billi wala cartoon | Hindi Cartoon | …» — в правилах YouTube для детского контента это
+# keyword stuffing). Вид: «<загадка> | <бренд> | <эпизод N>»; сборники — «<начало> | <бренд>». Русское (основное) название не трогаем.
+CHIST_BRAND = {"en": "Barsik the Cat", "es": "Barsik el Gato", "pt": "Barsik o Gato", "de": "Barsik der Kater", "fr": "Barsik le Chat",
+               "ar": "القط بارسيك", "ja": "ねこのバルシク", "tr": "Kedi Barsik", "id": "Kucing Barsik", "hi": "बिल्ली बार्सिक"}
+CHIST_EP = re.compile(r"^(Episode|Episodio|Episódio|Folge|Épisode|Bölüm|एपिसोड|الحلقة)\s*\d+$|^第\d+話$")
+
+
+def chist(lang, t):
+    """Название на языке → чистый вид; None — не трогать (не наш вид названия)."""
+    l = (lang or "").split("-")[0].lower(); br = CHIST_BRAND.get(l)
+    if not br or not t or " | " not in t:
+        return None
+    parts = [x.strip() for x in t.split(" | ")]
+    ep = parts[-1] if CHIST_EP.match(parts[-1]) else None
+    if br not in parts and l != "hi":
+        return None                                          # чужой вид (без бренда) — не трогаем
+    new = " | ".join([parts[0], br] + ([ep] if ep else []))
+    return new if len(new) <= 100 else None
+
 
 WS = r"[\s\u200b-\u200f\ufeff\u00a0]+"
 
@@ -502,10 +522,11 @@ class YT:
         bad += [f"перевод {l}" for l in want if b.get("localizations", {}).get(l) != want[l]]
         return bs.get("title") == sub(sn["title"]) and not bad, f"«{bs.get('title')}»; языков {len(b.get('localizations', {}))}" + (f"; НЕ СОШЛОСЬ: {bad}" if bad else "")
 
-    def set_loc_titles(self, vid, new):
-        """Названия на языках невышедшего ролика (без номера серии → с номером). Описания и остальные языки — как были."""
+    def set_loc_titles(self, vid, new, vyshli=False):
+        """Названия на языках невышедшего ролика (без номера серии → с номером). Описания и остальные языки — как были.
+        vyshli=True (22.12.2026, чистка названий по слову Михаила) — и у вышедших: меняются только названия на языках."""
         g = requests.get(f"{API}/videos", params={"part": "snippet,status,localizations", "id": vid}, headers=self.h(), timeout=30).json().get("items", [])
-        if not g or g[0]["status"].get("privacyStatus") != "private" or not g[0]["status"].get("publishAt"):
+        if not g or (not vyshli and (g[0]["status"].get("privacyStatus") != "private" or not g[0]["status"].get("publishAt"))):
             return False, "ролик не найден или уже вышел — не трогаю"
         loc = g[0].get("localizations", {})
         miss = [l for l in new if l not in loc]
@@ -523,6 +544,18 @@ class YT:
     def drop_item(self, it):
         r = requests.delete(f"{API}/playlistItems", params={"id": it["item"]}, headers=self.h(), timeout=30)
         return r.status_code == 204
+
+    def all_ids(self):
+        """id всех роликов канала (плейлист загрузок постранично)."""
+        up = self.channel()["contentDetails"]["relatedPlaylists"]["uploads"]; ids, tok = [], None
+        for _ in range(20):
+            p = {"part": "contentDetails", "playlistId": up, "maxResults": 50}
+            if tok: p["pageToken"] = tok
+            r = requests.get(f"{API}/playlistItems", params=p, headers=self.h(), timeout=30)
+            if r.status_code != 200: break
+            j = r.json(); ids += [i["contentDetails"]["videoId"] for i in j.get("items", [])]; tok = j.get("nextPageToken")
+            if not tok: break
+        return ids
 
     def titles_all(self, ids):
         """Названия на всех языках: {id: {"title", "loc": {язык: название}}}."""

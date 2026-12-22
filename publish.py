@@ -216,7 +216,7 @@ def short(yt, a, rel, num, it, body_when, last, pe):
 def main():
     a = request_line()
     mode = a[0] if a else ""
-    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera", "loctitle", "renum", "opisnomer"):
+    if mode not in ("check", "draft", "plan", "short", "cancel", "stats", "lang", "retime", "thumb", "kanal", "sbornik", "delete", "delshort", "list", "title", "nomera", "loctitle", "renum", "opisnomer", "chistka"):
         return finish([f"НЕ ПОНЯЛ строку publish.txt: {' '.join(a)}"])
     if mode in ("draft", "plan", "short"):
         rel, num = a[1], a[2]
@@ -291,6 +291,20 @@ def main():
     if mode == "opisnomer":                                    # 16.12.2026: старый номер в описаниях перенумерованных (youtube/renum-2026-12-16.json); без --ispravit — только посмотреть
         res = [(x, *yt.desc_number(x["id"], x["old"], x["new"], "--ispravit" not in a)) for x in json.load(open(f"{OUT}/renum-2026-12-16.json", encoding="utf-8"))]
         return finish([f"НОМЕРА В ОПИСАНИЯХ: {sum(1 for r in res if r[1])} из {len(res)} в порядке"] + [f"{'✅' if ok else '❌'} {x['old']} → {x['new']} https://youtu.be/{x['id']}: {msg}" for x, ok, msg in res])
+    if mode == "chistka":                                      # 22.12.2026 (Михаил: «исправляй как нужно… даже у тех, которые уже сделаны»): названия на языках без цепочек запросов; chistka --dry — только список (youtube/chistka.json)
+        dry = "--dry" in a
+        names = yt.titles_all(yt.all_ids())
+        plan = {v: {l: n for l, t in x["loc"].items() if (n := Y.chist(l, t)) and n != t} for v, x in names.items()}
+        plan = {v: c for v, c in plan.items() if c}
+        os.makedirs(OUT, exist_ok=True)
+        json.dump({v: {"title": names[v]["title"], "loc": {l: [names[v]["loc"][l], n] for l, n in c.items()}} for v, c in plan.items()},
+                  open(f"{OUT}/chistka.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        nn = sum(len(c) for c in plan.values())
+        if dry:
+            ex = [f"{names[v]['title'][:40]} | {l}: {names[v]['loc'][l]} → {n}" for v, c in list(plan.items())[:3] for l, n in list(c.items())[:3]]
+            return finish([f"ЧИСТКА НАЗВАНИЙ (проба): роликов {len(plan)} из {len(names)}, названий на языках {nn} — youtube/chistka.json"] + ex)
+        res = [(v, *yt.set_loc_titles(v, c, vyshli=True)) for v, c in plan.items()]
+        return finish([f"ЧИСТКА НАЗВАНИЙ: роликов {sum(1 for r in res if r[1])} из {len(res)}, названий {nn}"] + [f"{'✅' if ok else '❌'} https://youtu.be/{v}: {msg}" for v, ok, msg in res])
     if mode == "loctitle":                                     # 16.12.2026: названия на языках из youtube/loc_title.json {id: {язык: название}} — у 59 и 60 на es, pt, fr, hi не было номера
         res = [(v, *yt.set_loc_titles(v, t)) for v, t in json.load(open(f"{OUT}/loc_title.json", encoding="utf-8")).items()]
         return finish([f"НАЗВАНИЯ НА ЯЗЫКАХ: {sum(1 for r in res if r[1])} из {len(res)}"] + [f"{'✅' if ok else '❌'} https://youtu.be/{v}: {msg}" for v, ok, msg in res])
