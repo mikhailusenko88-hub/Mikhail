@@ -1,18 +1,22 @@
 # Bizim Aile Grubu  (@bizimailegrubu)
-Проверено: 2026-12-22 14:12 UTC
+Проверено: 2026-12-22 23:13 UTC
 
 - Страница канала: HTTP 200; ID: UCCovjC-H0G_Lt8P6rGYQEEA
 
-## Последние открытые ролики (RSS, точные просмотры) — 7 шт.
-- 2026-12-22 09:21 · 1058 просм. · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
-- 2026-12-21 17:21 · 1883 просм. · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
-- 2026-12-21 14:21 · 2030 просм. · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
-- 2026-12-21 09:26 · 1787 просм. · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
-- 2026-12-20 17:21 · 348 просм. · Kayınvalidem: «Pilavı nasıl yapıyorsun?» 🙈 Gelin ve Kayınvalide #shorts · wm7dSttpXFo
-- 2026-12-20 14:21 · 2233 просм. · Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts · Xl0C0duIB7s
-- 2026-12-20 12:36 · 3884 просм. · Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts · AljfTNznbuk
+## Последние открытые ролики (RSS, точные просмотры) — 9 шт.
+- 2026-12-22 17:21 · 1355 просм. · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
+- 2026-12-22 14:21 · 1194 просм. · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
+- 2026-12-22 09:21 · 1421 просм. · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
+- 2026-12-21 17:21 · 3151 просм. · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
+- 2026-12-21 14:21 · 2419 просм. · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
+- 2026-12-21 09:26 · 1840 просм. · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
+- 2026-12-20 17:21 · 369 просм. · Kayınvalidem: «Pilavı nasıl yapıyorsun?» 🙈 Gelin ve Kayınvalide #shorts · wm7dSttpXFo
+- 2026-12-20 14:21 · 2278 просм. · Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts · Xl0C0duIB7s
+- 2026-12-20 12:36 · 3904 просм. · Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts · AljfTNznbuk
 
-## Вкладка Shorts (видно всем) — 7 шт. на первой странице
+## Вкладка Shorts (видно всем) — 9 шт. на первой странице
+- ? · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
+- ? · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
 - ? · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
 - ? · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
 - ? · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
