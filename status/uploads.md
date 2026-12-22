@@ -6,3 +6,4 @@
 | 2026-12-21 | 3 | №6 | tr_anne_fasulye | https://youtube.com/shorts/1avac0XoJNg | public |
 | 2026-12-22 | 1 | №7 | tr_abla_bulusma | https://youtube.com/shorts/ApDbp7lTwg4 | public |
 | 2026-12-22 | 2 | №8 | tr_baba_yapayzeka | https://youtube.com/shorts/7dDdODEQLIQ | public |
+| 2026-12-22 | 3 | №9 | tr_kayinvalide_ziyaret | https://youtube.com/shorts/q7gBt3XTHek | public |

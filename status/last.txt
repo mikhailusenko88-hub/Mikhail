@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 2: переписка №8 tr_baba_yapayzeka https://youtube.com/shorts/7dDdODEQLIQ, за 31 с
+ВЫЛОЖЕНО 2026-12-22 слот 3: переписка №9 tr_kayinvalide_ziyaret https://youtube.com/shorts/q7gBt3XTHek, за 36 с
 
 {
- "title": "Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts",
- "description": "Babam ile mesajlaşma 🙂\n\n— Emre, yapay zekâya bir soru sordum\n— Ne sordun baba?\n— «Oğlum neden babasını aramıyor?» diye\n— ...\n— Cevap: «Belki meşguldür, siz arayın» dedi\n— Arıyorum, aç 🙂\n— 📞 Cevapsız arama\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
+ "description": "Kayınvalidem ile mesajlaşma 🙂\n\n— Zeynep, cumartesi size geliyorum 🙂\n— Hoş gelirsiniz anne 🙂\n— Bir gece kalırım\n— Tabii\n— Belki iki\n— Olur...\n— Emre'nin dedesi de geliyor, o bir hafta kalır\n— Anne, bizim ev 1+1 😅\n— Sığarız kızım. Eskiden 8 kişi bir odada kalırdık 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:20:45 режим publish, событие workflow_dispatch
-17:20:45 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:20:49   переписка tr_baba_yapayzeka: 7 сообщений, ролик 20.7 с
-17:21:13 переписка №8 tr_baba_yapayzeka отрендерена за 28 с (1.4 МБ)
-17:21:15 YouTube: https://youtube.com/shorts/7dDdODEQLIQ
-17:21:16 в плейлисте
-17:21:16 статус: public uploaded
+20:20:45 режим publish, событие workflow_dispatch
+20:20:45 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:49   переписка tr_kayinvalide_ziyaret: 9 сообщений, ролик 24.0 с
+20:21:18 переписка №9 tr_kayinvalide_ziyaret отрендерена за 33 с (2.0 МБ)
+20:21:20 YouTube: https://youtube.com/shorts/q7gBt3XTHek
+20:21:21 в плейлисте
+20:21:21 статус: public uploaded

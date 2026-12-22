@@ -7,7 +7,8 @@
   "tr_es_ekmek",
   "tr_anne_fasulye",
   "tr_abla_bulusma",
-  "tr_baba_yapayzeka"
+  "tr_baba_yapayzeka",
+  "tr_kayinvalide_ziyaret"
  ],
  "history": [
   {
@@ -89,6 +90,16 @@
    "title": "Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-22 17:21 МСК"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 3,
+   "key": "tr_kayinvalide_ziyaret",
+   "no": 9,
+   "link": "https://youtube.com/shorts/q7gBt3XTHek",
+   "title": "Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
+   "pl": true,
+   "at": "2026-12-22 20:21 МСК"
   }
  ]
 }
