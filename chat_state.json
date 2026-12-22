@@ -44,7 +44,8 @@
   "fails_02",
   "fails_03",
   "fails_04",
-  "fails_05"
+  "fails_05",
+  "fails_06"
  ],
  "history": [
   {
@@ -361,6 +362,13 @@
    "key": "fails_05",
    "link": "https://youtube.com/shorts/fuVmyqJbGcc",
    "at": "2026-12-22 04:27"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": 2,
+   "key": "fails_06",
+   "link": "https://youtube.com/shorts/h4f-Q7yr6Jw",
+   "at": "2026-12-22 13:51"
   }
  ]
 }
