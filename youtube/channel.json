@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "306",
- "videos": "126",
+ "subs": "312",
+ "videos": "128",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -16,6 +16,30 @@
  ],
  "last": [
   {
+   "id": "kghUjy08-ew",
+   "title": "🤧 АПЧХИ?! Кто щекочет в носу | Кот Барсик | Новая серия 72",
+   "published": "2026-12-23T06:30:02Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M49S",
+   "views": 1,
+   "likes": 0
+  },
+  {
+   "id": "8CPU1U8Kv4M",
+   "title": "🍯 ЛАПКА ПРИЛИПЛА?! Топа и липкий-липкий мёд | Кот Барсик | Новая серия 71",
+   "published": "2026-12-23T00:00:23Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M45S",
+   "views": 584,
+   "likes": 0
+  },
+  {
    "id": "Efb9Iq4Qv5U",
    "title": "🥱 ХОЧЕТСЯ ЗЕВАТЬ?! Зевота прыгает от одного к другому | Кот Барсик | Новая серия 70",
    "published": "2026-12-22T06:30:15Z",
@@ -24,7 +48,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M42S",
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   {
@@ -36,7 +60,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M42S",
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   {
@@ -96,7 +120,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 14,
+   "views": 25,
    "likes": 0
   },
   {
@@ -132,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M38S",
-   "views": 2725,
+   "views": 2730,
    "likes": 4
   },
   {
@@ -180,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT31S",
-   "views": 53,
+   "views": 61,
    "likes": 0
   },
   {
@@ -216,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT8M35S",
-   "views": 2468,
+   "views": 2473,
    "likes": 9
   },
   {
@@ -229,30 +253,6 @@
    "category": "1",
    "dur": "PT9M9S",
    "views": 3,
-   "likes": 0
-  },
-  {
-   "id": "3lOcJZ3BhFg",
-   "title": "🧀 КТО ПРОГРЫЗ СЫР?! Барсик ищет три улики | Кот Барсик | Новая серия 77",
-   "published": "2026-12-17T16:31:53Z",
-   "privacy": "private",
-   "publishAt": "2026-12-27T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT10M19S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "JznrPwMVEO0",
-   "title": "⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76",
-   "published": "2026-12-17T15:09:12Z",
-   "privacy": "private",
-   "publishAt": "2026-12-26T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT10M44S",
-   "views": 0,
    "likes": 0
   }
  ]
