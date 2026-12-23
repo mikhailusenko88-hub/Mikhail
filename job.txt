@@ -1,4 +1,2 @@
-# 2026-12-24 01:40 МСК — новые форматы: домино-картинка, маятниковая волна, плинко (пробы + физика)
-dm1 py=trend.py mode=domino end=360 bake=1 frames=1,60,120,180,240,300,360 res=540x960 samples=16
-pw1 py=trend.py mode=pendulum end=450 frames=1,90,180,270,450 res=540x960 samples=24
-gb1 py=trend.py mode=galton end=420 bake=1 frames=1,40,100,200,300,420 res=540x960 samples=16
+# 2026-12-24 01:55 МСК — новый формат «perfect fit»: фигуры падают в свои гнёзда (проба)
+ff1 py=trend.py mode=fit end=330 frames=1,30,60,120,200,330 res=540x960 samples=24

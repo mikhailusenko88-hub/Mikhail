@@ -370,7 +370,157 @@ def scene_galton():
     STATE["gz"], STATE["ztop"], STATE["gx"] = gz, ztop, gx
 
 
-{"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton}[MODE]()
+# ---------------------------------------------------------------- «perfect fit»: фигуры падают точно в свои гнёзда
+def shape_poly(kind, n=64):
+    t = np.linspace(0, 2 * np.pi, n, endpoint=False)
+    if kind == "circle":
+        P = np.c_[np.cos(t), np.sin(t)]
+    elif kind == "oval":
+        P = np.c_[0.72 * np.cos(t), np.sin(t)]
+    elif kind in ("triangle", "square", "pentagon", "hexagon", "octagon", "diamond"):
+        k = {"triangle": 3, "square": 4, "pentagon": 5, "hexagon": 6, "octagon": 8, "diamond": 4}[kind]
+        a = np.arange(k) * 2 * np.pi / k + np.pi / 2 + (np.pi / 4 if kind == "square" else 0) + (np.pi / 8 if kind == "octagon" else 0)
+        P = np.c_[np.cos(a), np.sin(a)]
+        if kind == "diamond":
+            P[:, 0] *= 0.68
+        if kind == "square":
+            P *= 1.2
+        if kind == "triangle":
+            P[:, 1] -= 0.18
+            P *= 1.12
+    elif kind == "star":
+        a = np.arange(10) * np.pi / 5 + np.pi / 2
+        r = np.where(np.arange(10) % 2 == 0, 1.0, 0.45)
+        P = np.c_[r * np.cos(a), r * np.sin(a)]
+    elif kind == "heart":
+        x = 16 * np.sin(t) ** 3
+        y = 13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t)
+        P = np.c_[x, y + 2.5] / 16.5
+        P = P[::-1]
+    elif kind == "cross":
+        w = 0.34
+        P = np.array([[w, -1], [w, -w], [1, -w], [1, w], [w, w], [w, 1], [-w, 1], [-w, w], [-1, w], [-1, -w], [-w, -w], [-w, -1]])[::-1] * 0.95
+    elif kind == "semicircle":
+        a = np.linspace(0, np.pi, n // 2)
+        P = np.c_[np.cos(a), np.sin(a) - 0.42] * 1.1
+    else:
+        raise ValueError(kind)
+    # против часовой стрелки
+    area = 0.5 * np.sum(P[:, 0] * np.roll(P[:, 1], -1) - np.roll(P[:, 0], -1) * P[:, 1])
+    return P if area > 0 else P[::-1]
+
+
+def prism(name, P, z0, z1, mats=None):
+    bm = bmesh.new()
+    bot = [bm.verts.new((x, y, z0)) for x, y in P]
+    top = [bm.verts.new((x, y, z1)) for x, y in P]
+    bm.faces.new(bot[::-1])
+    bm.faces.new(top)
+    n = len(P)
+    for i in range(n):
+        bm.faces.new((bot[i], bot[(i + 1) % n], top[(i + 1) % n], top[i]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for m in mats or []:
+        me.materials.append(m)
+    o = bpy.data.objects.new(name, me)
+    sc.collection.objects.link(o)
+    return o
+
+
+def ease_out(x):
+    return 1 - (1 - x) ** 3
+
+
+def scene_fit():
+    kinds = A.get("shapes", "star,heart,circle,triangle,hexagon,square,cross,diamond,pentagon,oval,octagon,semicircle").split(",")
+    nc = int(A.get("fcols", "3"))
+    nr = (len(kinds) + nc - 1) // nc
+    gx, gy = float(A.get("fgx", "0.60")), float(A.get("fgy", "0.66"))
+    rad = float(A.get("frad", "0.23"))
+    bt, depth = 0.14, 0.10
+    bw, bh = nc * gx + 0.22, nr * gy + 0.22
+    world(hexcol(A.get("top", "#e6eef7")), hexcol(A.get("bot", "#f4f1ec")), float(A.get("wstr", "0.7")))
+    m_board = mat("board", hexcol(A.get("board", "#f3ece1")), rough=0.5)
+    floor = box("floor", (40, 40, 0.05), (0, 0, -0.025), [mat("floor", hexcol(A.get("floor", "#c9dcef")), rough=0.6)])
+    board = box("board", (bw, bh, bt), (0, 0, bt / 2), [m_board])
+    order = [int(v) for v in A.get("order", "4,9,1,6,11,3,8,0,10,5,2,7").split(",")][:len(kinds)]
+    cells = []
+    for i, k in enumerate(kinds):
+        r, c = divmod(i, nc)
+        cells.append(((c - (nc - 1) / 2) * gx, ((nr - 1) / 2 - r) * gy))
+    # гнёзда: один резец из всех призм, булево вычитание
+    bmc = bmesh.new()
+    for (cx_, cy_), k in zip(cells, kinds):
+        P = shape_poly(k) * rad * 1.0 + np.array([cx_, cy_])
+        bot = [bmc.verts.new((x, y, bt - depth)) for x, y in P]
+        top = [bmc.verts.new((x, y, bt + 0.2)) for x, y in P]
+        bmc.faces.new(bot[::-1]); bmc.faces.new(top)
+        n = len(P)
+        for i in range(n):
+            bmc.faces.new((bot[i], bot[(i + 1) % n], top[(i + 1) % n], top[i]))
+    mec = bpy.data.meshes.new("cutter"); bmc.to_mesh(mec); bmc.free()
+    cutter = bpy.data.objects.new("cutter", mec); sc.collection.objects.link(cutter)
+    cutter.hide_render = True; cutter.display_type = "WIRE"
+    bo = board.modifiers.new("holes", "BOOLEAN"); bo.operation = "DIFFERENCE"; bo.object = cutter; bo.solver = "EXACT"
+    bv = board.modifiers.new("bev", "BEVEL"); bv.width = 0.008; bv.segments = 3; bv.limit_method = "ANGLE"
+    import colorsys
+    fps = 30
+    t0 = float(A.get("t0", "0.6"))
+    gap0, gap1 = float(A.get("gap0", "0.85")), float(A.get("gap1", "0.42"))
+    td, th = 0.30, 0.28                       # падение и «прицеливание» над гнездом
+    land = []
+    tcur = t0 + th + td
+    for j in range(len(order)):
+        land.append(tcur)
+        g = gap0 + (gap1 - gap0) * j / max(1, len(order) - 2)
+        if j == len(order) - 2:
+            g = float(A.get("lastgap", "1.25"))          # последняя фигура: пауза и долгий поворот — интрига
+        tcur += g
+    hue0 = float(A.get("hue0", "0.0"))
+    for j, idx in enumerate(order):
+        k, (cx_, cy_) = kinds[idx], cells[idx]
+        col = colorsys.hsv_to_rgb((hue0 + j / len(order)) % 1.0, float(A.get("sat", "0.78")), 1.0)
+        col = tuple(((v + 0.055) / 1.055) ** 2.4 for v in col) + (1.0,)
+        mp = mat(f"piece{j}", col, rough=0.22, coat=0.6)
+        P = shape_poly(k) * rad * float(A.get("fitk", "0.965"))
+        o = prism(f"p_{k}", P, -depth / 2, depth / 2, [mp])
+        b2 = o.modifiers.new("bev", "BEVEL"); b2.width = 0.012; b2.segments = 4; b2.limit_method = "ANGLE"
+        zf = bt - depth / 2                                    # верх фигуры вровень с доской
+        tl = land[j]
+        last = j == len(order) - 1
+        thj = th * (3.2 if last else 1.0)
+        rot0 = math.radians((140 if last else 28) * (1 if j % 2 else -1))
+        hz = float(A.get("hover", "0.75"))
+        for f in range(1, END + 1):
+            t = (f - 1) / fps
+            ts_, tdrop = tl - td - thj, tl - td
+            if t < ts_ - 0.12:
+                sca, z, rz = 0.0, zf + hz, rot0
+            elif t < ts_:
+                sca, z, rz = ease_out((t - ts_ + 0.12) / 0.12), zf + hz, rot0
+            elif t < tdrop:
+                u = (t - ts_) / thj
+                sca, z, rz = 1.0, zf + hz, rot0 * (1 - ease_out(u))
+            elif t < tl:
+                u = (t - tdrop) / td
+                sca, z, rz = 1.0, zf + hz * (1 - u * u), 0.0
+            else:
+                sca, z, rz = 1.0, zf, 0.0
+            o.location = (cx_, cy_, z)
+            o.rotation_euler = (0, 0, rz)
+            o.scale = (sca, sca, sca)
+            o.keyframe_insert("location", frame=f)
+            o.keyframe_insert("rotation_euler", index=2, frame=f)
+            o.keyframe_insert("scale", frame=f)
+        EVENTS.append([round(tl * fps + 1, 2), "land", j, k, int(last)])
+    area_light((-1.4, -1.6, 3.2), (0, 0, 0), 2.2, float(A.get("kpow", "420")))
+    area_light((1.8, 0.6, 2.6), (0, 0, 0), 3.0, float(A.get("fpow", "160")), (0.9, 0.95, 1.0))
+    camera((0, float(A.get("camy", "-1.55")), float(A.get("camz", "4.3"))), (0, float(A.get("tgy", "0.02")), 0), float(A.get("lens", "36")))
+
+
+{"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton, "fit": scene_fit}[MODE]()
 
 
 def track_events(f):
