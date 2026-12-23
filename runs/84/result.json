@@ -6,7 +6,7 @@
   "series": "Кот Барсик",
   "episode": 84,
   "title": "Почему коты любят коробки?!",
-  "scenes": 5,
+  "scenes": 6,
   "errors": [],
   "unknownWords": [],
   "unknownObjects": [],
@@ -22,14 +22,14 @@
  "video": {
   "name": "Кот Барсик - 84. Почему коты любят коробки!",
   "path": "video/Кот Барсик - 84. Почему коты любят коробки!.mp4",
-  "frames": 9037,
-  "sec": 1311,
+  "frames": 9130,
+  "sec": 1293,
   "ok": true,
   "err": ""
  },
  "card": {
   "status": "built",
-  "dur": 361.4519090909091,
+  "dur": 365.17054545454545,
   "video": "video/Кот Барсик - 84. Почему коты любят коробки!.mp4",
   "voiceFb": 0,
   "made": {
@@ -38,16 +38,16 @@
    "intro": "after",
    "open": "new",
    "q": "hq",
-   "at": 74.1,
+   "at": 18.5,
    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
   },
   "perf": {
    "r": 9,
-   "e": 132,
+   "e": 129,
    "b": 3,
    "w": 1,
-   "n": 9030,
-   "at": 9030,
+   "n": 9130,
+   "at": 9130,
    "pipe": true
   }
  },
@@ -56,18 +56,18 @@
   "ttsFail": 0,
   "voice": 113,
   "voiceFail": 0,
-  "voiceSec": 59,
-  "ttsSec": 2,
-  "frames": 9714,
+  "voiceSec": 50,
+  "ttsSec": 1,
+  "frames": 9745,
   "dialogs": [],
   "errors": [],
   "stages": [],
-  "lufs_in": -24.4,
+  "lufs_in": -24.6,
   "lufs_out": -15.2,
-  "gain_db": 10.1
+  "gain_db": 10.4
  },
  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
- "total_sec": 2525,
+ "total_sec": 2505,
  "mode": "как в кино",
  "res": 1080,
  "fps": 25
