@@ -1954,7 +1954,7 @@ try:
     import subprocess as _sp
     print(_sp.run([sys.executable, os.path.join(HERE, "mebel", "mebel.py")], capture_output=True, text=True, check=True).stdout.strip())
     if re.search(r"^OPEN = True", open(os.path.join(HERE, "mebel", "mebel.py"), encoding="utf-8").read(), re.M):
-        for _s in ("", "kuhni/", "shkafy/", "garderobnye/", "tv-zony/"): urls.append(("%s/mebel/%s" % (BASE, _s), "weekly", "0.8"))
+        for _s in [""] + [_d + "/" for _d in sorted(os.listdir(os.path.join(SITE, "mebel"))) if os.path.isdir(os.path.join(SITE, "mebel", _d))]: urls.append(("%s/mebel/%s" % (BASE, _s), "weekly", "0.8"))
 except Exception as _e:
     print("мебель: не собралось, остаётся прошлая версия —", _e)
 # ---------- sitemap.xml — в самом конце, когда все страницы уже записаны (и с подключением MAX) ----------

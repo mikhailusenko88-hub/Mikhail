@@ -5,6 +5,7 @@
  "mat": {"ldsp": 0.85, "film": 1.0, "enamel": 1.55},
  "wbody": 18500, "wdoor": 14000, "wkupe": 14500, "wtop": 3500, "wmat": {"ldsp": 0.75, "film": 1.25, "enamel": 1.95},
  "cbody": 25000, "inner": 2200, "rod": 900, "shelf": 700,
+ "wcb": 12000,
  "tvb": 19000, "tvp": 24000, "tvs": 8000,
  "work": 12000, "spread": 0.18
 }

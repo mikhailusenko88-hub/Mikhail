@@ -7,7 +7,7 @@ const fmt = n => Math.round(n).toLocaleString("ru-RU"), cm = v => String(Math.ro
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const isOwn = v => /^#[0-9a-f]{6}$/i.test(v), cname = (v, set) => isOwn(v) ? "свой цвет " + (st.ral ? st.ral + " (" + v + ")" : v) : ((set || N.COL)[v] || {}).n || v;
 const NUM = new Set(["l", "b", "hc", "d", "tall", "tvs", "slw", "fr", "col", "dw", "mir", "shelf"]);
-const NAMES = { kitchen: "Кухня", wardrobe: "Шкаф", closet: "Гардеробная", tv: "ТВ-зона" };
+const NAMES = { kitchen: "Кухня", wardrobe: "Шкаф", closet: "Гардеробная", tv: "ТВ-зона", wc: "Шкаф в туалет" };
 const saved = {}; let st, B, V, showDims = true, sel = null, wasOpen = false;
 
 /* ---------- состояние ↔ ссылка ---------- */
@@ -38,6 +38,9 @@ function panel() {
     h += box("Размеры", seg("place", "Где стоит", [["niche", "В нише"], ["free", "У стены"]]) + range("l", st.place === "niche" ? "Ширина ниши" : "Ширина") + range("hc", "Высота") + range("d", "Глубина"));
     h += box("Двери", seg("door", "Как открываются", [["swing", "Распашные"], ["kupe", "Купе"], ["none", "Без дверей"]]) + (st.door !== "none" ? matSeg() + colors("c1", "Цвет дверей", N.COL, 1) + hnd() : ""));
     h += box("Внутри", secs() + colors("c2", "Цвет корпуса", N.COL, 1) + `<p class="mb-n">Наполнение можно менять и на картинке: нажмите на секцию.</p>`);
+  } else if (t === "wc") {
+    h += box("Размеры", range("l", "Ширина туалета") + range("hc", "Высота потолка") + range("d", "Глубина шкафа") + `<p class="mb-n">Шкаф встаёт над инсталляцией, от её верха до потолка. Глубины 20–25 см хватает для бумаги, бытовой химии и счётчиков.</p>`);
+    h += box("Двери", matSeg() + colors("c1", "Цвет", N.COL, 1) + hnd());
   } else if (t === "closet") {
     h += box("Размеры", seg("form", "Форма", [["line", "Вдоль стены"], ["corner", "Угловая"]]) + range("l", "Длина стены") + (st.form === "corner" ? range("b", "Вторая стена") : "") + range("hc", "Высота потолка") + range("d", "Глубина полок") + tog("mir", "Отразить зеркально"));
     h += box("Наполнение", secs() + `<p class="mb-n">Нажмите на секцию на картинке, чтобы поменять её.</p>`); h += box("Цвет", colors("c2", "Корпус и полки", N.COL, 1) + colors("c1", "Ящики", N.COL, 1) + hnd());
@@ -52,7 +55,7 @@ function panel() {
 /* ---------- сцена ---------- */
 let fitT = 0;
 const bbox = () => { const c = st.form === "corner" && (st.t === "kitchen" || st.t === "closet"); return [0, 0, 0, B.W, B.info.h, c ? B.B : st.t === "kitchen" ? 620 : 600]; };
-function home() { const c = !!B.B, a = V.cv.width / V.cv.height, s = st.mir ? -1 : 1; const v = { az: (c ? .72 : st.t === "wardrobe" ? .16 : a < 1.1 ? .28 : .36) * s, el: c ? .15 : .09 }; let bb = bbox(); const f = V.fit(bb, a < 1.25 ? .90 : .82, Object.assign(v, { my: .92 })); f.tgt[1] += f.dist * .022; return f; }
+function home() { const c = !!B.B, a = V.cv.width / V.cv.height, s = st.mir ? -1 : 1; const v = { az: (c ? .72 : st.t === "wardrobe" || st.t === "wc" ? .16 : a < 1.1 ? .28 : .36) * s, el: c ? .15 : .09 }; let bb = bbox(); const f = V.fit(bb, a < 1.25 ? .90 : .82, Object.assign(v, { my: .92 })); f.tgt[1] += f.dist * .022; return f; }
 function bounds() { V.keyx = B.B ? (st.mir ? -.5 : .5) : -.62; const z = (B.B || 700); V.bounds = { c: [B.W / 2, B.info.h * .5, z * .5], r: Math.hypot(B.W / 2 + 520, B.info.h / 2 + 260, z * .5 + 250) }; V.azLim = B.B ? (st.mir ? [-1.45, .12] : [-.12, 1.45]) : [-1.1, 1.1]; }
 function rebuild(refit) {
   B = N.build(st, P); for (const k of ["l", "b", "hc", "d", "slw"]) if (k in st) st[k] = B.s[k]; close();
@@ -71,7 +74,7 @@ const world = (run, x, y, z) => { const r = B.scene.runs[run || 0]; let X = r.si
 function overlay() {
   const o = $("mbOver"); if (!showDims || !V.M) { o.innerHTML = ""; return; } const w = o.clientWidth, h = o.clientHeight, pr = p => { const q = V.project(p); return [q[0] * w, q[1] * h, q[2]]; }; let s = "";
   const line = (a, b, t) => { const p = pr(a), q = pr(b), dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1, nx = -dy / l * 5, ny = dx / l * 5, mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2; const x = Math.max(24, Math.min(w - 24, mx)), y = Math.max(12, Math.min(h - 12, my)); s += `<path d="M${p[0]} ${p[1]}L${q[0]} ${q[1]}M${p[0] - nx} ${p[1] - ny}l${nx * 2} ${ny * 2}M${q[0] - nx} ${q[1] - ny}l${nx * 2} ${ny * 2}"/><rect x="${x - 21}" y="${y - 10}" width="42" height="20" rx="4"/><text x="${x}" y="${y + 4.5}">${cm(t)}</text>`; };
-  const vx = st.mir ? 0 : B.W, off = st.mir ? -70 : 70; for (const d of B.dims) { if (d.v) { if (d.in) continue; line([vx + off, 0, 120], [vx + off, d.t, 120], d.t); } else line(world(d.run, ...d.a), world(d.run, ...d.b), d.t); }
+  const vx = st.mir ? 0 : B.W, off = st.mir ? -70 : 70; for (const d of B.dims) { if (d.v) { if (d.in) continue; line([vx + off, d.y || 0, 120], [vx + off, (d.y || 0) + d.t, 120], d.t); } else line(world(d.run, ...d.a), world(d.run, ...d.b), d.t); }
   for (const m of B.mods) { const p = pr(world(m.run, m.x + (m.kind === "corner" ? m.w - 190 : m.w / 2), m.lvl === "base" ? m.y + m.h * (m.kind === "tv" ? .5 : .30) : m.lvl === "up" ? m.y + m.h * .72 : m.y + m.h * .62, m.d)); s += `<g class="c${sel === m.code ? " on" : ""}"><rect x="${p[0] - 13}" y="${p[1] - 9}" width="26" height="18" rx="9"/><text x="${p[0]}" y="${p[1] + 4}">${m.code}</text></g>`; }
   o.innerHTML = s;
 }
@@ -87,9 +90,9 @@ function setFill(i, k) { const cur = B.mods.filter(m => m.lvl === "sec").sort((a
 /* ---------- описание проекта ---------- */
 function summary(short) {
   const s = st, q = []; const dim = B.B ? `${cm(B.W)} × ${cm(B.B)} см` : `${cm(B.W)} см`; q.push(`${B.info.title}, ${dim}, высота ${cm(B.info.h)} см`); if (short) return q[0];
-  if (s.t === "wardrobe" || s.t === "closet") q.push("глубина " + cm(s.d) + " см"); if (s.t !== "closet" && s.door !== "none") q.push("фасады " + N.MAT[s.mat].n);
-  if (s.t === "kitchen") { q.push("низ — " + cname(s.c1)); if (s.up !== "none") q.push("верх — " + cname(s.c2)); q.push("столешница — " + N.TOP[s.top].n + ", высота " + cm(B.info.hw) + " см"); q.push("потолок " + cm(s.hc) + " см"); } else if (s.t === "tv") q.push("фасады — " + cname(s.c1), "полка и крышка — " + cname(s.c2), `телевизор ${s.tvs}″`, `рейки ${s.slat} — ${B.info.slats} шт`); else q.push((s.t === "closet" ? "ящики — " : "двери — ") + cname(s.c1), "корпус — " + cname(s.c2));
-  q.push("ручки — " + N.HND[s.hnd].n.toLowerCase()); q.push("модули: " + B.mods.map(m => `${m.code} ${m.name.toLowerCase()} ${cm(m.w)}`).join(", ")); return q.join("; ");
+  if (s.t === "wardrobe" || s.t === "closet" || s.t === "wc") q.push("глубина " + cm(s.d) + " см"); if (s.t !== "closet" && s.door !== "none") q.push("фасады " + N.MAT[s.mat].n);
+  if (s.t === "kitchen") { q.push("низ — " + cname(s.c1)); if (s.up !== "none") q.push("верх — " + cname(s.c2)); q.push("столешница — " + N.TOP[s.top].n + ", высота " + cm(B.info.hw) + " см"); q.push("потолок " + cm(s.hc) + " см"); } else if (s.t === "tv") q.push("фасады — " + cname(s.c1), "полка и крышка — " + cname(s.c2), `телевизор ${s.tvs}″`, `рейки ${s.slat} — ${B.info.slats} шт`); else q.push((s.t === "closet" ? "ящики — " : "двери — ") + cname(s.c1), s.t === "wc" ? "" : "корпус — " + cname(s.c2));
+  q.push("ручки — " + N.HND[s.hnd].n.toLowerCase()); q.push("модули: " + B.mods.map(m => `${m.code} ${m.name.toLowerCase()} ${cm(m.w)}`).join(", ")); return q.filter(Boolean).join("; ");
 }
 
 /* ---------- картинка, ссылка, примерка ---------- */
@@ -111,7 +114,9 @@ pn.addEventListener("input", e => { const t = e.target; if (t.dataset.r) { const
 pn.addEventListener("change", e => { const t = e.target; if (t.dataset.c) { st[t.dataset.c] = t.checked ? 1 : 0; upd("fly"); } else if (t.dataset.n) { const k = t.dataset.n, [a, b] = N.LIM[st.t][k]; st[k] = Math.max(a, Math.min(b, Math.round(+t.value) * 10 || st[k])); if (k === "l" || k === "b") fixFill(); upd("fly"); } else if (t.dataset.r) { fixFill(); upd(false); } else if (t.dataset.own) upd(false); else if (t.dataset.sec) setFill(+t.dataset.sec, t.value); });
 const fixFill = () => {};
 document.querySelectorAll("[data-type]").forEach(b => b.addEventListener("click", () => setType(b.dataset.type)));
-function setType(t, s) { if (st) saved[st.t] = st; st = s || saved[t] || Object.assign({}, N.DEF[t]); wasOpen = false; const ob = $("mbOpen"); ob.setAttribute("aria-pressed", "false"); ob.querySelector("span").textContent = "Открыть"; document.querySelectorAll("[data-type]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.type === st.t))); upd(true); }
+const inView = e => { const p = e && e.parentElement; if (p) p.scrollLeft += e.getBoundingClientRect().left - p.getBoundingClientRect().left - (p.clientWidth - e.offsetWidth) / 2; };   // текущий пункт прокручиваемой строки всегда на экране
+inView(document.querySelector(".mb-nav [aria-current]"));
+function setType(t, s) { inView(document.querySelector("[data-type=" + t + "]")); if (st) saved[st.t] = st; st = s || saved[t] || Object.assign({}, N.DEF[t]); wasOpen = false; const ob = $("mbOpen"); ob.setAttribute("aria-pressed", "false"); ob.querySelector("span").textContent = "Открыть"; document.querySelectorAll("[data-type]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.type === st.t))); upd(true); }
 $("mbCard").addEventListener("click", e => { if (e.target.closest(".x")) { close(); overlay(); return; } const b = e.target.closest("[data-fill]"); if (b) { const i = +b.dataset.at; setFill(i, b.dataset.fill); const m = B.mods.find(q => q.sec === i); if (m) card(m); } });
 $("mbOpen").onclick = toggleAll; $("mbDims").onclick = () => { showDims = !showDims; $("mbDims").setAttribute("aria-pressed", showDims); overlay(); };
 $("mbEve").onclick = () => { V.evening = V.evening ? 0 : 1; $("mbEve").setAttribute("aria-pressed", !!V.evening); $("mbEve").querySelector("span").textContent = V.evening ? "День" : "Вечер"; $("mbStage").classList.toggle("eve", !!V.evening); V.dirty(); };
@@ -121,7 +126,7 @@ addEventListener("hashchange", () => { const s = /^#m&/.test(location.hash) && d
 
 /* ---------- запуск: сначала готовая картинка, потом живое 3D ---------- */
 const fromHash = /^#m&/.test(location.hash) ? dec(location.hash.slice(2)) : null; let mem = null; try { const m = localStorage.getItem("nd_mebel"); if (m) mem = dec(m); } catch (e) {}
-const start = fromHash || (mem && (MB.hub || mem.t === MB.type) ? mem : null) || clean(Object.assign({}, N.DEF[MB.type || "kitchen"]));
+const start = fromHash || (MB.start ? dec(MB.start) : null) || (mem && (MB.hub || mem.t === MB.type) ? mem : null) || clean(Object.assign({}, N.DEF[MB.type || "kitchen"]));
 const ov = $("mbOver"); setType(start.t, start);
 function boot() { try { V = new window.NDView($("mbCv"), { maxAcc: matchMedia("(pointer: coarse)").matches ? 28 : 40, onLost: () => { $("mbStage").classList.remove("live"); } }); } catch (e) { $("mbStage").classList.add("no3d"); $("mbHint").textContent = "Ваш браузер не показывает 3D, но цена и заявка работают"; return; }
   V.oncam = overlay; V.onpick = (u, v) => { $("mbHint").hidden = true; pick(u, v); }; V.onfit = () => { if (!B || !V.sc) return; const h = home(); V.base = h.dist; if (!V.touched) Object.assign(V, h); }; V.ontouch = () => { $("mbHint").hidden = true; }; const S0 = V.frame.bind(V); let first = true; V.frame = function () { S0(); if (first) { first = false; $("mbStage").classList.add("live"); setTimeout(() => { $("mbHint").hidden = true; }, 6000); } }; rebuild(true); window.NDMebel = { V, get st() { return st; }, get B() { return B; }, setType, dec, enc }; if (fromHash) $("konstruktor").scrollIntoView(); }

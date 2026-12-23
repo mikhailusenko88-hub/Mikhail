@@ -11,8 +11,8 @@
 #konstruktor{scroll-margin-top:64px}
 .mb-app{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:26px;align-items:start}
 .mb-left{position:sticky;top:76px}
-.mb-types{display:flex;gap:4px;margin-bottom:10px;background:var(--sunk);padding:4px;border-radius:8px}
-.mb-types button{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;font-weight:500;padding:9px 4px;border-radius:6px;cursor:pointer;white-space:nowrap}
+.mb-types{display:flex;overflow-x:auto;scrollbar-width:none;gap:4px;margin-bottom:10px;background:var(--sunk);padding:4px;border-radius:8px}
+.mb-types button{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;font-weight:500;padding:9px 10px;border-radius:6px;cursor:pointer;white-space:nowrap}
 .mb-types button[aria-pressed=true]{background:var(--paper);box-shadow:0 1px 3px rgba(38,41,46,.16);font-weight:600}
 .mb-stage{position:relative;overflow:hidden;border-radius:8px;background:#DAD6CE;height:min(66vh,620px);min-height:420px}
 .mb-stage>img,.mb-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -75,7 +75,8 @@
 .mb-tools{padding:8px 16px 0}.mb-tools button{padding:7px 11px}#mbHint{left:10px;bottom:8px;font-size:12.5px}.mb-card{margin:8px 16px 0;padding:9px 40px 9px 12px;font-size:14px}.mb-card .mb-seg{flex-wrap:nowrap;overflow-x:auto;margin:7px -40px 0 -12px;padding:2px 12px 3px;scrollbar-width:none}.mb-card .mb-seg button{white-space:nowrap;flex:none}
 .mb-ex{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.mb-how{grid-template-columns:1fr 1fr}.mb-rules{columns:1}.mb-form{grid-template-columns:1fr;gap:10px}
 .mb-on .mb-bar{display:flex}body.mb-on .ndc-btn{display:none!important}
-.mb-top p{font-size:16px}.mb-types button{font-size:14px;padding:10px 2px}
+.mb-top p{font-size:16px}.mb-types button{font-size:14px;padding:10px 11px;flex:1 0 auto}
 .mb-tab{font-size:15px}.mb-tab th,.mb-tab td{padding-right:10px}}
 @media (max-width:480px){.mb-how{grid-template-columns:1fr}.mb-ex b{font-size:15px}.mb-ex span{font-size:13.5px}}
 @media (prefers-reduced-motion:reduce){.mb-stage canvas,#mbOver{transition:none}}
+.mb-more{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.mb-more a{display:block;border:1px solid var(--line);border-radius:6px;padding:10px 14px;color:var(--ink);text-decoration:none;font-size:15px}.mb-more a:hover{border-color:var(--ink)}

@@ -26,11 +26,12 @@ const DEF = {
   kitchen: { t: "kitchen", form: "line", l: 3200, b: 2400, hc: 2700, up: "ceil", tall: 1700, fr: 1, col: 0, dw: 1, mat: "film", c1: "sage", c2: "milk", top: "oak", apron: "top", hnd: "gola", mir: 0 },
   wardrobe: { t: "wardrobe", l: 2000, hc: 2600, d: 600, door: "swing", place: "niche", mat: "film", c1: "milk", c2: "oak", hnd: "black", fill: "", mir: 0 },
   closet: { t: "closet", form: "corner", l: 2400, b: 1900, hc: 2600, d: 500, mat: "ldsp", c2: "oak", c1: "oak", hnd: "black", fill: "", mir: 0 },
+  wc: { t: "wc", l: 900, hc: 2600, d: 250, mat: "film", c1: "white", c2: "white", hnd: "gola", mir: 0 },
   tv: { t: "tv", l: 3600, hc: 2700, tvs: 65, pen: "one", slat: "3-7", slw: 1700, shelf: 1, mat: "film", c1: "cash", c2: "oak", hnd: "gola", mir: 0 }
 };
 const LIM = {
   kitchen: { l: [1500, 6000], b: [1700, 4000], hc: [2400, 3300] }, wardrobe: { l: [600, 5000], hc: [1800, 3200], d: [350, 700] },
-  closet: { l: [1200, 5000], b: [1300, 4000], hc: [1800, 3200], d: [350, 650] }, tv: { l: [2200, 6000], hc: [2300, 3300], slw: [580, 3000] }
+  closet: { l: [1200, 5000], b: [1300, 4000], hc: [1800, 3200], d: [350, 650] }, wc: { l: [600, 1800], hc: [2100, 3200], d: [150, 400] }, tv: { l: [2200, 6000], hc: [2300, 3300], slw: [580, 3000] }
 };
 
 function build(s0, P) {
@@ -182,7 +183,9 @@ function build(s0, P) {
   function section(x, w, y, h, d, kind, cm, q, o = {}) {   // наполнение секции; внутренний размер
     const X = x + T, iw = w - 2 * T, z = o.z || 4, dd = d - z - (o.in || 22), top = y + h; const sh = (yy, dq = dd) => add(X, yy, z, iw, T, dq, cm); const dec = !o.bare;
     const draw = (yy, n, hh = 190) => { const inn = o.open ? 0 : 60; for (let i = 0; i < n; i++) { nextSeed(); const g = G({ k: "z", a: 330 }); q.g.push(g); const fm = front(o.open ? s.c1 : s.c2 in COL || own(s.c2) ? s.c2 : "white", 0); const fx = X + (o.open ? 2 : 22), fw = iw - (o.open ? 4 : 44); add(fx, yy + i * hh + 2, z + dd - inn - F, fw, hh - 4, F, fm, { g, b: 1.2 }); drawerBox(fx + 12, yy + i * hh + 16, z + 20, fw - 24, hh - 50, dd - inn - F - 22, g); const hc = s.hnd === "gola" ? m.dark : m.hnd; add(fx + fw / 2 - 70, yy + i * hh + hh / 2, z + dd - inn, 140, 9, 16, hc, { g, b: 2 }); pay("Ящики", R.inner || 0); } sh(yy + n * hh); if (!o.open) { add(X, yy, z + 20, 20, n * hh, dd - 80, cm); add(X + iw - 20, yy, z + 20, 20, n * hh, dd - 80, cm); } };
-    const rod = (yy, len) => { rodY(X, yy, z + dd / 2, iw, 12.5, m.rod, "x"); pay("Наполнение", R.rod || 0); if (dec) clothes(X, yy, z + dd / 2, iw, Math.min(len, 1150)); };
+    const rod = (yy, len) => { pay("Наполнение", R.rod || 0); if (dd < 455) {   // мелкий шкаф: плечики поперёк не входят — выдвижная штанга от стены к двери
+        rodY(X + iw / 2, yy, z + 20, dd - 40, 10, m.rod, "z"); if (dec) { const cw = Math.min(430, iw - 40), L = Math.min(len, 1150); let q = z + 40, i = 0; while (q < z + dd - 50) { const c = CLO[(seed * 3 + i * 7) % CLO.length], cm = M("cl" + c, { c, r: .95, t: 5 }), th = 18 + i * 13 % 12, l = L * (.74 + .26 * ((i * 37 % 10) / 10)); add(X + iw / 2 - cw / 2, yy - 62 - l, q, cw, l, th, cm, { b: 7 }); add(X + iw / 2 - cw * .36, yy - 72, q + 2, cw * .72, 26, th - 4, cm, { b: 6 }); add(X + iw / 2 - 1.5, yy - 52, q + th / 2 - 1.5, 3, 52, 3, m.rod); q += th + 16; i++; } nextSeed(); } return; }
+      rodY(X, yy, z + dd / 2, iw, 12.5, m.rod, "x"); if (dec) clothes(X, yy, z + dd / 2, iw, Math.min(len, 1150)); };
     const shelves = (a, b, step = 330) => { const n = Math.max(1, Math.round((b - a) / step)); for (let i = 1; i < n; i++) { sh(a + (b - a) * i / n); } for (let i = 0; i < n; i++) if (dec) { const yy = a + (b - a) * i / n + (i ? T : 0); (i + seed) % 3 === 0 ? boxes(X, yy, z + 40, iw) : stack(X, yy, z + 60, iw); } pay("Наполнение", (R.shelf || 0) * (n - 1)); };
     const y0 = y + T, hi = Math.min(top - 60, 1900); const upShelf = () => { if (top - T - hi > 200) { sh(hi + 60); if (dec && top - hi > 330) boxes(X, hi + 60 + T, z + 60, iw); } };
     if (kind === "rod") { draw(y0, 2); upShelf(); rod(hi, hi - y0 - 420); }
@@ -224,6 +227,16 @@ function build(s0, P) {
     dims.push({ t: W, a: [0, 0, D + 150], b: [W, 0, D + 150] }, { t: H, v: 1, x: W }); room(W, 0, {}); return { h: H, title: "ТВ-зона", slats: cntB, slatArt: s.slat };
   }
 
+  /* ================= ШКАФ НАД ИНСТАЛЛЯЦИЕЙ ================= */
+  function wc() {
+    const D = s.d, ih = 1150, id = 150, H = s.hc - 20, h = H - ih, n = Math.max(1, Math.ceil(W / 900)), tile = M("tile", { c: "#E4E1DA", r: .25, t: 4, k: 300 }), cer = m.white; add(0, 0, 0, W, ih, id, tile, { off: 0 }); add(0, ih, 0, W, h + 20, 6, tile, { off: 0 });
+    let x = 0; for (let i = 0; i < n; i++) { const w = i === n - 1 ? W - x : r10(W / n), q = mod("С" + (i + 1), "Шкаф с полками", x, ih + 6, 0, w, h - 6, D, { kind: "wc", lvl: "up" }), y = ih + 6, hh = h - 6; carcass(x, y, 6, w, hh, D - F - 6, m.body, { skin: front(s.c1) }); const ns = Math.max(1, Math.round(hh / 340) - 1), wd = w - GAP, X = x + GAP / 2, zz = D - F;
+      for (let k = 0; k <= ns; k++) { const yy = y + hh * k / (ns + 1) + (k ? 0 : T - T); if (k) add(x + T, yy, 10, w - 2 * T, T, D - F - 30, m.body); const y1 = yy + T, zc = 6 + (D - F) * .5, rr = Math.min(50, D * .22); if (k % 2) for (let j = 0; j < Math.floor((w - 80) / 125); j++) for (let u = 0; u < 1 + (j + i) % 2; u++) turn(x + 90 + j * 125, y1 + u * 98, zc, [[18, 0], [rr, 0], [rr, 95], [18, 95]], m.white, { n: 18 }); else for (let j = 0; j < Math.floor((w - 80) / 95); j++) turn(x + 75 + j * 95, y1, zc, [[0, 0], [30, 0], [30, 150 + j * 37 % 50], [12, 185 + j * 37 % 50], [12, 215 + j * 37 % 50], [0, 215 + j * 37 % 50]], [m.cer, m.leaf, M("btl", { c: "#7E93A6", r: .4 })][(j + k) % 3], { n: 14 }); }
+      const up = { up: true }; if (w > 500) { leaf(X, y, zz, wd / 2 - 1.5, hh - 3, s.c1, "L", q, up); leaf(X + wd / 2 + 1.5, y, zz, wd / 2 - 1.5, hh - 3, s.c1, "R", q, up); } else leaf(X, y, zz, wd, hh - 3, s.c1, "L", q, up); x += w; }
+    const cx = W / 2; add(cx - 122, 930, id, 244, 164, 8, m.steel, { b: 3 }); for (const [a, b] of [[-104, 124], [28, 76]]) add(cx + a, 948, id + 8, b, 128, 3, M("btn", { c: "#DADBDB", r: .3, me: 1 }), { b: 2 });
+    turn(cx, 70, id + 350, [[0, 0], [70, 0], [120, 90], [168, 240], [180, 330], [172, 336], [0, 336]], cer, { n: 36 }); add(cx - 176, 250, id, 352, 156, 352, cer, { b: 10 }); add(cx - 110, 110, id, 220, 150, 330, cer, { b: 30 }); turn(cx, 408, id + 350, [[0, 0], [184, 0], [186, 12], [182, 30], [0, 34]], cer, { n: 36 }); add(cx - 184, 408, id + 60, 368, 31, 292, cer, { b: 9 });
+    pay("Шкаф", (R.wcb || 0) * W / 1000 * (h / 1400) * (.8 + .2 * D / 250) * (R.wmat && R.wmat[s.mat] || 1)); dims.push({ t: W, a: [0, 0, id + 620], b: [W, 0, id + 620] }, { t: h, v: 1, x: W, y: ih }); room(W, 0, { niche: 560, h: H + 20 }); return { h: H + 20, title: "Шкаф над инсталляцией" };
+  }
   /* комната */
   function room(L, B, o) { run = 0; const h = o.h || s.hc, ex = 3600, zf = Math.max(7000, B + 4500), left = B ? 0 : -ex, bz = o.niche || 0; const w = m.wall; const hc = Math.max(h, bz ? h + 200 : 0); parts.push({ x: left - 80, y: hc, z: -60, w: L + ex - left + 80, h: 40, d: zf + 60, m: m.ceil, g: -1, run: 0, off: 0, ns: 1 });
     parts.push({ x: left - (B ? 60 : 0), y: -30, z: -60, w: L + ex - left + (B ? 60 : 0), h: 30, d: zf + 60, m: m.floor, g: -1, run: 0, off: 0, floor: 1 });
@@ -231,13 +244,14 @@ function build(s0, P) {
     else { add(left, 0, -60, L + ex - left, h, 60, w); if (B) { parts.push({ x: -60, y: 0, z: -60, w: 60, h, d: zf + 60, m: w, g: -1, run: 0, off: 0 }); add(-0, 0, B + 30, 14, 70, zf - B - 30, m.base, { b: 3 }); } else add(left, 0, 0, -left - 25, 70, 14, m.base, { b: 3 }); add(L + 25, 0, 0, ex - 25, 70, 14, m.base, { b: 3 }); }
     parts.forEach(p => { if (p.floor) p.run = 0; }); }
 
-  const info = { kitchen, wardrobe, closet, tv }[s.t]();
+  const info = { kitchen, wardrobe, closet, tv, wc }[s.t]();
   /* верх мелочи: помечаем всё, что не мебель (для примерки в комнате) */
   parts.forEach(p => { if ([m.wall, m.floor, m.base, m.ceil].includes(p.m)) p.room = 1; });
   let fixed = 0, sum = 0; const lines = []; for (const k in cost) if (cost[k] > 0) { const f = /^Рейки/.test(k); lines.push([k, Math.round(cost[k] / 500) * 500, f]); if (f) { fixed += cost[k]; lines[lines.length - 1][1] = cost[k]; } else sum += cost[k]; }
   sum += sum > 0 ? (R.work || 0) : 0; if (R.work) lines.push(["Доставка и установка", R.work]);
   const rd = v => Math.round(v / 10000) * 10000, sp = R.spread || .18;
-  return { s, scene: { parts, groups, mats, leds, runs, mirror: s.mir ? W : null }, mods, dims, notes, info, W, B: (s.t === "kitchen" || s.t === "closet") && s.form === "corner" ? s.b : 0, price: { lo: rd(sum * (1 - sp) + fixed), hi: rd(sum * (1 + sp) + fixed), lines } };
+  const lo = rd(sum * (1 - sp) + fixed), hi = Math.max(lo + 10000, rd(sum * (1 + sp) + fixed));
+  return { s, scene: { parts, groups, mats, leds, runs, mirror: s.mir ? W : null }, mods, dims, notes, info, W, B: (s.t === "kitchen" || s.t === "closet") && s.form === "corner" ? s.b : 0, price: { lo, hi, lines } };
 }
 const api = { build, COL, TOP, HND, MAT, SLAT, FILL, DEF, LIM };
 if (typeof window !== "undefined") window.NDModel = api; if (typeof module !== "undefined") module.exports = api;
