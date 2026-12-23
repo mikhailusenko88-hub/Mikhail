@@ -375,6 +375,7 @@ def scene_galton():
            (0, 0, float(A.get("tgz", str((ztop + 0.9) / 2)))), float(A.get("lens", "50")))
     STATE["ball_v"] = {}
     STATE["gz"], STATE["ztop"], STATE["gx"] = gz, ztop, gx
+    STATE["zpeg0"] = zpeg0
 
 
 # ---------------------------------------------------------------- «perfect fit»: фигуры падают точно в свои гнёзда
@@ -728,7 +729,8 @@ for f in range(1, last + 1):
         bpy.ops.render.render(write_still=True)
         print("кадр", f, flush=True)
 if ANIM is None:
-    json.dump({"mode": MODE, "end": END, "last": last, "events": EVENTS}, open(os.path.join(OUT, "events.json"), "w"))
+    json.dump({"mode": MODE, "end": END, "last": last, "events": EVENTS,
+               "meta": {k: v for k, v in STATE.items() if isinstance(v, (int, float))}}, open(os.path.join(OUT, "events.json"), "w"))
 if BAKE:
     np.savez_compressed(os.path.join(OUT, "anim.npz"), pos=np.array(bpos, np.float32), rot=np.array(brot, np.float32))
 print("событий", len(EVENTS), "до кадра", last, flush=True)

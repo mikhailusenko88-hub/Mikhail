@@ -66,7 +66,8 @@ elif MODE == "pendulum":
         semi = PENTA[n % 5] + 12 * (n // 5)
         put(tone(note(semi, 196.0), 1.6, 0.16, decay=3.2, harm=((1, 1.0), (2, 0.18), (4, 0.05))), tf(fr))
 elif MODE == "galton":
-    hits = sorted(E, key=lambda e: e[0])
+    zmin = float(KW.get("zmin", ev.get("meta", {}).get("zpeg0", 0.95) - 0.06))
+    hits = sorted((e for e in E if e[4] > zmin), key=lambda e: e[0])
     cnt = {}
     for fr, kind, k, x, z in hits:
         key = int(fr)
