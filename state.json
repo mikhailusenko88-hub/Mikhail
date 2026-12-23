@@ -2573,6 +2573,16 @@
    "link": "https://youtube.com/shorts/iHtbm2FV2Yw",
    "title": "«Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 4,
+   "league": "chat",
+   "no": 65,
+   "final": false,
+   "link": "https://youtube.com/shorts/UhC8xVbsPJo",
+   "title": "«Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3868,7 +3878,8 @@
   "uz_kelin_bozor",
   "uz_qaynona_rang",
   "uz_xotin_ovqat",
-  "uz_dada_pitsa"
+  "uz_dada_pitsa",
+  "uz_qoshni_mastava"
  ],
  "long_done": [
   "toy_1"

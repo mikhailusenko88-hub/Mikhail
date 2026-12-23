@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 3: переписка №64 uz_dada_pitsa https://youtube.com/shorts/iHtbm2FV2Yw, за 35 с
+ВЫЛОЖЕНО 2026-12-23 слот 4: переписка №65 uz_qoshni_mastava https://youtube.com/shorts/UhC8xVbsPJo, за 46 с
 
 {
- "title": "«Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Onang mehmonga ketdi. Bugun ovqatni men qilaman 🙂\n— Nima qilasiz, dada?\n— Osh\n— Guruch qayerda?\n— Oshxonada\n— Bu yerda 3 xil qop bor. Qaysi biri guruch? 🤔\n— Dada, pitsaga buyurtma beraylikmi? 😅\n— Ha. Faqat onangga aytma 🙂\n\nПереписка (перевод):\n— Мама уехала в гости. Сегодня готовлю я 🙂\n— Что будете готовить, пап?\n— Плов\n— Где рис?\n— На кухне\n— Тут 3 разных мешка. Какой из них рис? 🤔\n— Пап, может, закажем пиццу? 😅\n— Да. Только маме не говори 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts",
+ "description": "Qoʻshni bilan yozishma 🙂\n\n— Qoʻshni, mastava pishirdim, bir kosa chiqardim 🙂\n— Rahmat, opa! Juda mazali\n— Kosamni qachon qaytarasiz?\n— Hozir yuvib beraman\n— Boʻsh qaytarmang-a, odat shunaqa 👀\n— Ichiga nima solay?\n— Nima pishirgan boʻlsangiz 🙂\n— Men faqat makaron qaynatdim 😅\n— Mayli, makaron ham ovqat 😂\n\nПереписка (перевод):\n— Соседка, сварила маставу, вынесла вам пиалу 🙂\n— Спасибо, опа! Очень вкусно\n— Когда пиалу вернёте?\n— Сейчас помою и отдам\n— Только пустой не возвращайте, обычай такой 👀\n— А что положить?\n— Что приготовили 🙂\n— Я только макароны сварила 😅\n— Ладно, макароны тоже еда 😆\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-19:36:11 режим publish, событие workflow_dispatch
-19:36:12 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:19 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-19:36:22   переписка uz_dada_pitsa: 8 сообщений, ролик 20.2 с
-19:36:43 переписка uz_dada_pitsa отрендерена за 24 с
-19:36:43 переписка №64: uz_dada_pitsa (chat/uz_dada_pitsa.mp4, 1.9 МБ)
-19:36:45 YouTube: https://youtube.com/shorts/iHtbm2FV2Yw
-19:36:46 в плейлисте
-19:36:46 статус: public uploaded
+09:35:38 режим publish, событие workflow_dispatch
+09:35:39 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:49 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+09:35:52   переписка uz_qoshni_mastava: 9 сообщений, ролик 24.0 с
+09:36:22 переписка uz_qoshni_mastava отрендерена за 33 с
+09:36:22 переписка №65: uz_qoshni_mastava (chat/uz_qoshni_mastava.mp4, 4.0 МБ)
+09:36:23 YouTube: https://youtube.com/shorts/UhC8xVbsPJo
+09:36:24 в плейлисте
+09:36:24 статус: public uploaded
