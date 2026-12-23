@@ -52,6 +52,16 @@ function panel() {
   $("mbPanel").innerHTML = h;
 }
 
+/* что входит в примерную цену: только то, что считает model.js */
+function incl(s) {
+  const end = "фурнитура, доставка и установка";
+  if (s.t === "kitchen") return ["шкафы с фасадами, столешница" + (s.apron === "wall" ? ", " : " и фартук, ") + end, "техника, мойка и смеситель, подсветка"];
+  if (s.t === "wardrobe") return ["корпус, " + (s.door === "none" ? "" : "двери, ") + "полки, штанги и ящики, " + end, "подсветка"];
+  if (s.t === "closet") return ["корпус, полки, штанги и ящики, " + end, "подсветка"];
+  if (s.t === "wc") return ["корпус с полками, дверцы, " + end, "инсталляция, сантехника и плитка"];
+  return ["тумба, " + (s.pen === "none" ? "" : s.pen === "two" ? "пеналы, " : "пенал, ") + (B.mods.some(m => m.kind === "shelf") ? "полка, " : "") + "рейки за телевизором, доставка и установка", "телевизор, подсветка и электрика"];
+}
+
 /* ---------- сцена ---------- */
 let fitT = 0;
 const bbox = () => { const c = st.form === "corner" && (st.t === "kitchen" || st.t === "closet"); return [0, 0, 0, B.W, B.info.h, c ? B.B : st.t === "kitchen" ? 620 : 600]; };
@@ -61,7 +71,7 @@ function rebuild(refit) {
   B = N.build(st, P); for (const k of ["l", "b", "hc", "d", "slw"]) if (k in st) st[k] = B.s[k]; close();
   if (V) { V.setScene(B.scene); bounds(); if (wasOpen) { V.groups.forEach(g => { g.t = g.to = 1; }); V.upload(1, V.dyn); } if (refit !== false) { const h = home(); V.base = h.dist; if (refit === "fly") V.flyTo(h, 500); else Object.assign(V, h); } V.dirty(true); overlay(); }
   $("mbLo").textContent = fmt(B.price.lo / 1000); $("mbHi").textContent = fmt(B.price.hi / 1000); $("bLo").textContent = fmt(B.price.lo / 1000); $("bHi").textContent = fmt(B.price.hi / 1000);
-  $("mbTech").hidden = st.t !== "kitchen" && st.t !== "tv"; $("mbTech").textContent = st.t === "tv" ? ", без телевизора" : ", без техники";
+  const inc = incl(st); $("mbIn").textContent = inc[0]; $("mbOut").textContent = inc[1];
   $("mbNote").textContent = B.notes.join(". "); $("mbNote").hidden = !B.notes.length; $("mbSum").textContent = summary(1);
   if (booted) try { localStorage.setItem("nd_mebel", enc(st)); localStorage.setItem("nd_mebel_p", location.pathname); } catch (e) {}   // помним только то, что человек сам менял
 }
@@ -124,6 +134,41 @@ $("mbShare").onclick = share; $("mbPic").onclick = savePic; if (arOk) { $("mbAr"
 document.addEventListener("click", e => { const a = e.target.closest("a[data-m]"); if (!a) return; e.preventDefault(); const s = dec(a.dataset.m); if (s) { setType(s.t, s); $("konstruktor").scrollIntoView({ behavior: "smooth" }); } });
 addEventListener("hashchange", () => { const s = /^#m&/.test(location.hash) && dec(location.hash.slice(2)); if (s) setType(s.t, s); });
 
+/* ---------- вопросник: 3–4 вопроса → готовый пример с ценой, без телефона ---------- */
+const QZ = {
+  size: { kitchen: ["Какой длины стена?", [["До 2,4 м", 2200], ["2,4–3 м", 2700], ["3–3,6 м", 3300], ["Больше 3,6 м", 4000]]], wardrobe: ["Какой ширины место под шкаф?", [["До 1,5 м", 1300], ["1,5–2 м", 1800], ["2–2,5 м", 2300], ["Больше 2,5 м", 2900]]], closet: ["Какой длины стена?", [["До 2 м", 1800], ["2–2,5 м", 2300], ["2,5–3 м", 2800], ["Больше 3 м", 3400]]], tv: ["Какой длины стена?", [["До 3 м", 2700], ["3–4 м", 3600], ["Больше 4 м", 4500]]], wc: ["Какой ширины короб инсталляции?", [["До 80 см", 750], ["80–100 см", 900], ["Больше 100 см", 1200]]] },
+  look: [["Светлый", ["milk", "white"], { kitchen: { c1: "milk", c2: "white", top: "oak" }, wardrobe: { c1: "milk", c2: "oak" }, closet: { c1: "white", c2: "white" }, tv: { c1: "cash", c2: "oak", slat: "3-7" }, wc: { c1: "white" } }], ["Тёмный", ["graph", "oakl"], { kitchen: { c1: "graph", c2: "oakl", top: "marble" }, wardrobe: { c1: "graph", c2: "oakl" }, closet: { c1: "walnut", c2: "walnut" }, tv: { c1: "graph", c2: "walnut", slat: "5-10" }, wc: { c1: "graph" } }], ["Под дерево", ["oak", "oakl"], { kitchen: { c1: "oak", c2: "white", top: "marble" }, wardrobe: { c1: "oak", c2: "oakl" }, closet: { c1: "oak", c2: "oak" }, tv: { c1: "oak", c2: "oak", slat: "3-7" }, wc: { c1: "oak" } }], ["Цветной", ["sage", "navy"], { kitchen: { c1: "sage", c2: "milk", top: "oak" }, wardrobe: { c1: "sage", c2: "oakl" }, closet: { c1: "sage", c2: "sage" }, tv: { c1: "sage", c2: "oak", slat: "3-7" }, wc: { c1: "sage" } }]],
+  mat: [["ldsp", "Подешевле", "ЛДСП: прочно и недорого"], ["film", "Мягкий матовый вид", "МДФ в плёнке"], ["enamel", "Любой цвет RAL и NCS", "МДФ в эмали, дороже"]]
+};
+const qd = $("qz"), QA = {}; let qi = 0, quizNote = null;
+const qList = () => { const t = qBase().t; return (MB.quiz.length > 1 ? ["what"] : []).concat(["size", "look"], t === "closet" ? [] : ["mat"]); };
+const qBase = () => Object.assign(dec(MB.quiz[Math.max(0, QA.what == null ? 0 : QA.what)][2]));
+function qState(mat) { const s = qBase(), t = s.t, z = QZ.size[t][1][QA.size], c = QZ.look[QA.look]; if (z) s.l = z[1]; if (c) Object.assign(s, c[2][t]); if (t !== "closet") s.mat = mat || (QA.mat >= 0 ? QZ.mat[QA.mat][0] : "film"); return s; }
+const qPrice = s => { const p = N.build(s, P).price; return `${fmt(p.lo / 1000)}–${fmt(p.hi / 1000)} тыс. ₽`; };
+function qShow() {
+  const L = qList(), k = L[qi], t = qBase().t; let q, h;
+  const b = (i, inner, cls) => `<button type="button" data-a="${i}" class="${cls || ""}" aria-pressed="${QA[k] === i}">${inner}</button>`, dn = b(-1, "Пока не знаю", "dn");
+  if (k === "what") { q = MB.hub ? "Что нужно сделать?" : "Какой вариант ближе?"; h = `<div class="q-pics">${MB.quiz.map((o, i) => b(i, `<img src="${MB.root}img/mebel/${o[1]}" width="1200" height="900" alt=""><b>${o[0]}</b>`)).join("")}</div>${MB.hub ? "" : dn}`; }
+  else if (k === "size") { q = t === "kitchen" && qBase().form === "corner" ? "Какой длины стена с мойкой?" : QZ.size[t][0]; h = `<div class="q-list">${QZ.size[t][1].map((o, i) => b(i, o[0])).join("")}${dn}</div>`; }
+  else if (k === "look") { q = "Какой цвет ближе?"; h = `<div class="q-list">${QZ.look.map((o, i) => b(i, `<i style="${bg(N.COL[o[1][0]])}"></i><i style="${bg(N.COL[o[1][1]])}"></i>${o[0]}`, "qc")).join("")}${dn}</div>`; }
+  else { q = "Какие фасады?"; h = `<p class="q-n">Цена примерная, для ваших размеров.</p><div class="q-list">${QZ.mat.map((o, i) => b(i, `<span><b>${o[1]}</b><small>${o[2]}</small></span><em>${qPrice(qState(o[0]))}</em>`, "mt")).join("")}${dn}</div>`; }
+  qDraw(`Вопрос ${qi + 1} из ${L.length}`, q, h, qi > 0);
+}
+function qDraw(top, q, h, back) { qd.innerHTML = `<div class="q-top">${back ? `<button type="button" data-q="back">Назад</button>` : ""}<span>${top}</span><button type="button" data-q="x" class="x" aria-label="Закрыть">×</button></div><div class="q-body"><h2 tabindex="-1">${q}</h2>${h}</div>`; qd.scrollTop = 0; qd.querySelector("h2").focus({ preventScroll: true }); }
+function qDone() {
+  const s = clean(qState()), L = qList(), t = s.t, word = { what: () => MB.quiz[QA.what][0], size: () => QZ.size[t][1][QA.size][0], look: () => QZ.look[QA.look][0].toLowerCase(), mat: () => QZ.mat[QA.mat][2].split(":")[0].split(",")[0] }, nm = { what: "вариант", size: "размер", look: "цвет", mat: "фасады" };
+  quizNote = [t, L.map(k => nm[k] + " — " + (QA[k] >= 0 ? word[k]() : "не знает")).join(", ")]; const was = booted; booted = true; setType(t, s); booted = was;
+  let img = ""; if (V && $("mbStage").classList.contains("live")) try { V.vis = true; V.dirty(); V.still(Math.min(16, V.maxAcc)); img = V.cv.toDataURL("image/jpeg", .9); } catch (e) {}
+  if (!img) img = MB.root + "img/mebel/" + MB.quiz[Math.max(0, QA.what || 0)][1]; const inc = incl(st);
+  qDraw("Готово", "Вот что получилось", `<img class="q-img" src="${img}" alt="${esc(summary(1))}"><p class="q-pr"><b>Примерно ${fmt(B.price.lo / 1000)}–${fmt(B.price.hi / 1000)} тыс. ₽</b>${esc(summary(1))}. Точную цену назовём после замера.</p><p class="q-n">Входит: ${inc[0]}. Не входит: ${inc[1]}.</p><div class="q-act"><button type="button" class="btn" data-q="lead">Оставить заявку</button><button type="button" class="btn ghost" data-q="d3">Открыть в 3D и поменять</button></div>`, true); qi = L.length;
+}
+const qClose = () => { qd.close(); };
+if (qd.showModal && MB.quiz) {
+  $("qOpen").onclick = () => { for (const k in QA) delete QA[k]; qi = 0; qd.showModal(); document.documentElement.classList.add("q-on"); qShow(); };
+  qd.addEventListener("close", () => { document.documentElement.classList.remove("q-on"); qd.innerHTML = ""; });
+  qd.addEventListener("click", e => { if (e.target === qd) return qClose(); const b = e.target.closest("button"); if (!b) return; const a = b.dataset.q; if (a === "x") return qClose(); if (a === "back") { qi--; return qShow(); } if (a === "lead" || a === "d3") { qClose(); $(a === "lead" ? "zayavka" : "konstruktor").scrollIntoView({ behavior: "smooth" }); if (a === "lead") $("mContact").focus({ preventScroll: true }); return; } if (b.dataset.a == null) return; QA[qList()[qi]] = +b.dataset.a; qi++; qi < qList().length ? qShow() : qDone(); });
+} else $("qOpen").hidden = true;
+
 /* ---------- запуск: сначала готовая картинка, потом живое 3D ---------- */
 const fromHash = /^#m&/.test(location.hash) ? dec(location.hash.slice(2)) : null; let mem = null, here = false; try { const m = localStorage.getItem("nd_mebel"); if (m) mem = dec(m); here = localStorage.getItem("nd_mebel_p") === location.pathname; } catch (e) {}
 const start = fromHash || (mem && here ? mem : null) || (MB.start ? dec(MB.start) : null) || (mem && (MB.hub || mem.t === MB.type) ? mem : null) || clean(Object.assign({}, N.DEF[MB.type || "kitchen"]));
@@ -135,9 +180,11 @@ const go = () => (window.requestIdleCallback || (f => setTimeout(f, 60)))(boot, 
 new IntersectionObserver(e => document.body.classList.toggle("mb-on", e[0].isIntersecting), { rootMargin: "-30% 0px -20% 0px" }).observe($("konstruktor"));
 
 /* ---------- заявка ---------- */
+let via = "call"; const VIA = { call: ["Позвонить", "Позвоним"], max: ["Написать в MAX", "Напишем в MAX"], tg: ["Написать в Telegram", "Напишем в Telegram"] };
+$("mVia").addEventListener("click", e => { const b = e.target.closest("[data-via]"); if (!b) return; via = b.dataset.via; $("mVia").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); });
 const F = $("mForm"); F.addEventListener("submit", async e => {
-  e.preventDefault(); const err = $("mErr"), name = $("mName").value.trim(), contact = $("mContact").value.trim(); err.hidden = true; const bad = !name ? "Напишите, как к вам обращаться" : contact.replace(/\D/g, "").length < 10 && !/@/.test(contact) ? "Укажите телефон или почту, чтобы мы могли ответить" : !$("mAgree").checked ? "Нужно согласие на обработку данных" : ""; if (bad) { err.textContent = bad; err.hidden = false; return; }
-  const btn = $("mSend"), withP = $("mWith").checked, msg = ["МЕБЕЛЬ НА ЗАКАЗ.", $("mMaster").checked ? "Контакты мастеру: МОЖНО передать, клиент дал согласие (редакция 2026-12-23)." : "Контакты мастеру: НЕЛЬЗЯ, пока клиент не ответит «да» (галочку не поставил).", $("mMsg").value.trim(), withP ? "Проект: " + summary() + "." : "", withP ? `Клиент видел примерную цену: ${fmt(B.price.lo / 1000)}–${fmt(B.price.hi / 1000)} тыс. ₽ (на сайте написано, что точная — после замера).` : "", withP ? "Открыть в 3D: " + link() : ""].filter(Boolean).join("\n").slice(0, 1990); btn.disabled = true; btn.textContent = "Отправляем…"; let ok = false;
-  if (ON_SITE) try { const c = new AbortController(), t = setTimeout(() => c.abort(), 12000); const r = await fetch(LEAD_API, { method: "POST", mode: "cors", credentials: "omit", signal: c.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, contact, email: "", who: "private", message: msg, calc: "", total: 0, consent: true, consentAt: new Date().toISOString(), consentVersion: "2026-11-23", intent: "lead", website: $("mHp").value, max: window.NDMax ? NDMax.lead() : undefined }) }); clearTimeout(t); ok = r.ok && (await r.json()).ok; } catch (x) { ok = false; }
-  btn.disabled = false; btn.textContent = "Отправить заявку"; const d = $("mDone"); d.hidden = false; if (ok) { F.hidden = true; d.innerHTML = "<b>Заявка принята.</b> Напишем или позвоним в рабочее время, уточним детали и договоримся о замере. После него будет точная цена. Проект сохранён в вашей ссылке, к нему можно вернуться."; } else { d.innerHTML = 'Заявка не отправилась. Напишите на <a href="mailto:info@nashdekor.ru?subject=' + encodeURIComponent("Мебель на заказ") + "&body=" + encodeURIComponent(msg) + '">info@nashdekor.ru</a>: проект уже вставлен в письмо.'; } });
+  e.preventDefault(); const err = $("mErr"), name = $("mName").value.trim(), contact = $("mContact").value.trim(); err.hidden = true; const bad = contact.replace(/\D/g, "").length < 10 && !/@/.test(contact) ? "Укажите телефон, чтобы мы могли ответить" : !$("mAgree").checked ? "Нужно согласие на обработку данных" : ""; if (bad) { err.textContent = bad; err.hidden = false; return; }
+  const btn = $("mSend"), withP = $("mWith").checked, msg = ["МЕБЕЛЬ НА ЗАКАЗ.", "Как ответить: " + VIA[via][0].toLowerCase().replace("max", "MAX").replace("telegram", "Telegram") + ".", $("mMaster").checked ? "Контакты мастеру: МОЖНО передать, клиент дал согласие (редакция 2026-12-23)." : "Контакты мастеру: НЕЛЬЗЯ, пока клиент не ответит «да» (галочку не поставил).", $("mMsg").value.trim(), quizNote && quizNote[0] === st.t ? "Подбор по вопросам: " + quizNote[1] + "." : "", withP ? "Проект: " + summary() + "." : "", withP ? `Клиент видел примерную цену: ${fmt(B.price.lo / 1000)}–${fmt(B.price.hi / 1000)} тыс. ₽ (на сайте написано, что точная — после замера).` : "", withP ? "Открыть в 3D: " + link() : ""].filter(Boolean).join("\n").slice(0, 1990); btn.disabled = true; btn.textContent = "Отправляем…"; let ok = false;
+  if (ON_SITE) try { const c = new AbortController(), t = setTimeout(() => c.abort(), 12000); const r = await fetch(LEAD_API, { method: "POST", mode: "cors", credentials: "omit", signal: c.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: name || "Без имени", contact, email: "", who: "private", message: msg, calc: "", total: 0, consent: true, consentAt: new Date().toISOString(), consentVersion: "2026-11-23", intent: "lead", website: $("mHp").value, max: window.NDMax ? NDMax.lead() : undefined }) }); clearTimeout(t); ok = r.ok && (await r.json()).ok; } catch (x) { ok = false; }
+  btn.disabled = false; btn.textContent = "Отправить заявку"; const d = $("mDone"); d.hidden = false; if (ok) { F.hidden = true; d.innerHTML = "<b>Заявка принята.</b> " + VIA[via][1] + " в рабочее время, уточним детали и договоримся о замере. После него будет точная цена. Проект сохранён в вашей ссылке, к нему можно вернуться."; } else { d.innerHTML = 'Заявка не отправилась. Напишите на <a href="mailto:info@nashdekor.ru?subject=' + encodeURIComponent("Мебель на заказ") + "&body=" + encodeURIComponent(msg) + '">info@nashdekor.ru</a>: проект уже вставлен в письмо.'; } });
 })();
