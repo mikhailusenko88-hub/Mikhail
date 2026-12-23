@@ -157,6 +157,12 @@ def chat_run(now, req, mode, t0):
         if not os.environ.get("FLAGBALL_YT", "").strip():
             write_status(f"ЖДУ ВХОД: нет секрета FLAGBALL_YT (переписка {d} слот {slot} пропущена)")
             return
+    # H71 (23.12.2026, Михаил «давай»): тест формата Harry — один ролик в день (en_split.PLAN: день → слот),
+    # iMessage сверху, наши шарики снизу. В тесте на GitHub — «split: yes» в request.txt.
+    import en_split
+    if ((en_split.due(d, slot) or (req.get("split") or "").lower() in ("yes", "да", "1"))
+            and any(k not in cs["done"] for k in en_split.ORDER)):
+        mod = en_split
     key = next((k for k in mod.ORDER if k not in cs["done"]), None)
     if not key:
         write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — кончились и подборки (en_fails_bank.py), "
@@ -181,7 +187,8 @@ def chat_run(now, req, mode, t0):
     link = f"https://youtube.com/shorts/{vid}"
     cs["done"].append(key)
     cs["history"].append({"date": d.isoformat(), "slot": slot, "key": key, "link": link,
-                          "at": f"{dt.datetime.now(MSK):%Y-%m-%d %H:%M}"})
+                          "at": f"{dt.datetime.now(MSK):%Y-%m-%d %H:%M}",
+                          "fmt": mod.__name__})
     cs["history"] = cs["history"][-500:]
     json.dump(cs, open("chat_state.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     warn = "" if st.get("privacyStatus") == "public" else "  ⚠️ НЕ ОТКРЫТ"
