@@ -1,3 +1,10 @@
+# IndexNow — 2026-12-23 08:58 UTC, коммит c694b4b
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (0) из 29 изменённых файлов; без изменений по сути (только ?v=): 27
+- отправлять нечего (изменились не страницы)
+
+---
+
 # IndexNow — 2026-12-22 09:31 UTC, коммит 6d0f50d
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 4 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -428,32 +435,6 @@
   https://nashdekor.ru/stati/montazh-stenovyh-panelej/
   https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
   https://nashdekor.ru/stati/stena-za-televizorom-rejki/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-08 07:30 UTC, коммит f60f0b0
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (132) из 138 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/
-  https://nashdekor.ru/catalog/karnizy/
-  https://nashdekor.ru/catalog/moldingi/
-  https://nashdekor.ru/catalog/paneli-pod-derevo/
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/catalog/ugolki/
-  https://nashdekor.ru/dostavka/
-  https://nashdekor.ru/korzina/
-  https://nashdekor.ru/oplata/
-  https://nashdekor.ru/p/2-10/
-  https://nashdekor.ru/p/2-11/
-  … и ещё 117
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
