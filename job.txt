@@ -1,5 +1,4 @@
-# 2026-12-24 02:45 МСК — fit (ff2), ball sort (ss1), плинко: частые гвоздики и тонкая струя (gb3), маятники — шире кадр (pw4)
-ff2 py=trend.py mode=fit end=330 vt=Standard ev=-0.6 frames=1,60,200,330 res=540x960 samples=24
-ss1 py=trend.py mode=sort end=330 vt=Standard frames=1,60,150,250,330 res=540x960 samples=32
-gb3 py=trend.py mode=galton end=480 bake=1 frames=1,90,180,270,380,480 res=540x960 samples=16
-pw4 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 camx=-0.8 camy=-0.6 camz=1.55 tgx=0.5 tgz=0.42 lens=24
+# 2026-12-24 03:00 МСК — домино: подбор яркости (у dm2 рыжий ушёл в жёлтый)
+dme1 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 vt=Standard ev=-1.0
+dme2 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 vt=Standard ev=-1.5
+dme3 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 look=Punchy ev=-0.4
