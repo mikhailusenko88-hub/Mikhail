@@ -451,6 +451,17 @@
    "pl": true,
    "theme": "",
    "at": "2026-12-23 15:01 МСК"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 3,
+   "key": "hi_y_kuchnahi",
+   "no": 46,
+   "link": "https://youtube.com/shorts/52vVBF1hnFc",
+   "title": "Ladkiyon ka «kuch nahi hua» kisi ko samajh aaya? 🤔 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-23 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -498,6 +509,7 @@
   "hi_y_fees",
   "hi_y_late",
   "hi_y_project",
-  "hi_y_dp"
+  "hi_y_dp",
+  "hi_y_kuchnahi"
  ]
 }
