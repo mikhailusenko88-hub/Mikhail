@@ -2583,6 +2583,16 @@
    "link": "https://youtube.com/shorts/UhC8xVbsPJo",
    "title": "«Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 1,
+   "league": "chat",
+   "no": 66,
+   "final": false,
+   "link": "https://youtube.com/shorts/OGFFFiGZj-g",
+   "title": "«Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3879,7 +3889,8 @@
   "uz_qaynona_rang",
   "uz_xotin_ovqat",
   "uz_dada_pitsa",
-  "uz_qoshni_mastava"
+  "uz_qoshni_mastava",
+  "uz_dost_sartarosh"
  ],
  "long_done": [
   "toy_1"
