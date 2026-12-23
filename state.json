@@ -9,7 +9,8 @@
   "tr_abla_bulusma",
   "tr_baba_yapayzeka",
   "tr_kayinvalide_ziyaret",
-  "tr_anne_sinav"
+  "tr_anne_sinav",
+  "tr_grup_derbi"
  ],
  "history": [
   {
@@ -111,6 +112,16 @@
    "title": "Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-23 12:21 МСК"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 2,
+   "key": "tr_grup_derbi",
+   "no": 11,
+   "link": "https://youtube.com/shorts/G1GxZbuHc6o",
+   "title": "Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts",
+   "pl": true,
+   "at": "2026-12-23 17:21 МСК"
   }
  ]
 }

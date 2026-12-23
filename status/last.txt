@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-23 слот 1: переписка №10 tr_anne_sinav https://youtube.com/shorts/MFVgyw9sNlc, за 30 с
+ВЫЛОЖЕНО 2026-12-23 слот 2: переписка №11 tr_grup_derbi https://youtube.com/shorts/G1GxZbuHc6o, за 35 с
 
 {
- "title": "Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts",
- "description": "Annem ile mesajlaşma 🙂\n\n— Can, sınav sonucu açıklandı mı?\n— Açıklandı anne\n— Kaç?\n— Teyzemin oğlundan 5 puan fazla 😍\n— Aferin! Kaç peki?\n— 20 😅\n— Teyzene söyleme. Ben de söylemem 🙂\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts",
+ "description": "Aile Grubu 🙂\n\nBabam: Bu akşam Galatasaray kazanır, iddiaya var mısın?\nEmre: Fener kazanır baba\nBabam: Kaybeden bulaşık yıkar\nEmre: Anlaştık\nAnnem: Bulaşıklar sizi bekliyor, ikinizi de 🙂\nBabam: Neden ikimiz?\nAnnem: Maç berabere bitti 🙂\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:38 режим publish, событие workflow_dispatch
-12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:41   переписка tr_anne_sinav: 7 сообщений, ролик 18.5 с
-12:21:05 переписка №10 tr_anne_sinav отрендерена за 27 с (2.4 МБ)
-12:21:07 YouTube: https://youtube.com/shorts/MFVgyw9sNlc
-12:21:09 в плейлисте
-12:21:09 статус: public uploaded
+17:20:41 режим publish, событие workflow_dispatch
+17:20:41 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:45   переписка tr_grup_derbi: 7 сообщений, ролик 21.3 с
+17:21:12 переписка №11 tr_grup_derbi отрендерена за 31 с (5.2 МБ)
+17:21:15 YouTube: https://youtube.com/shorts/G1GxZbuHc6o
+17:21:16 в плейлисте
+17:21:16 статус: public uploaded
