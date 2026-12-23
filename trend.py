@@ -447,8 +447,8 @@ def scene_fit():
     bt, depth = 0.14, 0.10
     bw, bh = nc * gx + 0.22, nr * gy + 0.22
     world(hexcol(A.get("top", "#e6eef7")), hexcol(A.get("bot", "#f4f1ec")), float(A.get("wstr", "0.7")))
-    m_board = mat("board", hexcol(A.get("board", "#f3ece1")), rough=0.5)
-    floor = box("floor", (40, 40, 0.05), (0, 0, -0.025), [mat("floor", hexcol(A.get("floor", "#c9dcef")), rough=0.6)])
+    m_board = mat("board", hexcol(A.get("board", "#d9b58c")), rough=0.45, coat=0.25)
+    floor = box("floor", (40, 40, 0.05), (0, 0, -0.025), [mat("floor", hexcol(A.get("floor", "#9fc3e6")), rough=0.6)])
     board = box("board", (bw, bh, bt), (0, 0, bt / 2), [m_board])
     order = [int(v) for v in A.get("order", "4,9,1,6,11,3,8,0,10,5,2,7").split(",")][:len(kinds)]
     cells = []
@@ -486,7 +486,7 @@ def scene_fit():
     hue0 = float(A.get("hue0", "0.0"))
     for j, idx in enumerate(order):
         k, (cx_, cy_) = kinds[idx], cells[idx]
-        col = colorsys.hsv_to_rgb((hue0 + j / len(order)) % 1.0, float(A.get("sat", "0.78")), 1.0)
+        col = colorsys.hsv_to_rgb((hue0 + j / len(order)) % 1.0, float(A.get("sat", "0.85")), 0.95)
         col = tuple(((v + 0.055) / 1.055) ** 2.4 for v in col) + (1.0,)
         mp = mat(f"piece{j}", col, rough=0.22, coat=0.6)
         P = shape_poly(k) * rad * float(A.get("fitk", "0.965"))
@@ -522,7 +522,7 @@ def scene_fit():
         EVENTS.append([round(tl * fps + 1, 2), "land", j, k, int(last)])
     area_light((-1.4, -1.6, 3.2), (0, 0, 0), 2.2, float(A.get("kpow", "420")))
     area_light((1.8, 0.6, 2.6), (0, 0, 0), 3.0, float(A.get("fpow", "160")), (0.9, 0.95, 1.0))
-    camera((0, float(A.get("camy", "-1.55")), float(A.get("camz", "4.3"))), (0, float(A.get("tgy", "0.02")), 0), float(A.get("lens", "36")))
+    camera((0, float(A.get("camy", "-1.4")), float(A.get("camz", "4.6"))), (0, float(A.get("tgy", "0.0")), 0), float(A.get("lens", "28")))
 
 
 {"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton, "fit": scene_fit}[MODE]()

@@ -1,6 +1,6 @@
-# 2026-12-24 02:10 МСК — домино: картинка вверх ногами исправлена, волна быстрее, цвета ярче; fit; плинко; маятники
+# 2026-12-24 02:20 МСК — домино dm2; fit темнее, доска под дерево (ff2); плинко gb2; маятники pw2 pw3
 dm2 py=trend.py mode=domino end=420 bake=1 ts=0.75 dw=0.093 vt=Standard frames=1,60,120,200,280,340,420 res=540x960 samples=16
-ff1 py=trend.py mode=fit end=330 frames=1,30,60,120,200,330 res=540x960 samples=24
+ff2 py=trend.py mode=fit end=330 vt=Standard ev=-0.6 frames=1,60,200,330 res=540x960 samples=24
 gb2 py=trend.py mode=galton end=420 bake=1 frames=1,60,120,200,300,420 res=540x960 samples=16
 pw2 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 camx=-0.5 camy=-0.35 camz=1.5 tgx=0.55 tgz=0.55 lens=26
 pw3 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 camx=-0.45 camy=-0.6 camz=1.0 tgx=0.6 tgz=0.62 lens=28
