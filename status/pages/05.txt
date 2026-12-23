@@ -1,0 +1,22 @@
+URL: https://crm.nashdekor.ru/rescue/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Wed, 23 Dec 2026 08:52:46 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 2124
+Connection: close
+Cache-Control: no-store
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
+
+Аварийная панель · вход 
+ 🛟 Аварийная панель
+ Работает отдельно от CRM. Пароль — CRM → Ещё → Сервер → «показать пароль» (или в «Паролях» iPhone).
+ Пароль панели 
+ Войти
+
+ССЫЛКИ:

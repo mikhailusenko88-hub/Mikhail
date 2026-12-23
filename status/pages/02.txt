@@ -1,129 +1,29 @@
-URL: https://samplelibrary.ru/residents
+URL: https://crm.nashdekor.ru/login
 КОД: 200
 ЗАГОЛОВКИ:
-Server: ddos-guard
+Server: nginx
+Date: Wed, 23 Dec 2026 08:52:43 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1421
 Connection: close
-Set-Cookie: __ddg8_=9dqhnKDt5GPalh79; Domain=.samplelibrary.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:18 GMT
-Set-Cookie: __ddg10_=1798005318; Domain=.samplelibrary.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:18 GMT
-Set-Cookie: __ddg9_=134.33.84.114; Domain=.samplelibrary.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:18 GMT
-Set-Cookie: __ddg1_=tj4rUMDEQXq14MDY4aoa; Domain=.samplelibrary.ru; HttpOnly; Path=/; Expires=Thu, 23-Dec-2027 05:55:18 GMT
-date: Wed, 23 Dec 2026 05:55:18 GMT
-content-type: text/html; charset=UTF-8
-last-modified: Thu, 03 Dec 2026 15:36:47 GMT
-etag: W/"1fd13-661bc87074925-gzip"
-x-frame-options: SAMEORIGIN
-x-ws-id: 2
-x-host: samplelibrary.ru
-x-tilda-server: 26
-x-tilda-imprint: 85e880d6-7a0e-4191-a792-4ae701b489b3
-Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'
+Cache-Control: no-store
+Vary: Cookie
+Set-Cookie: crm=eyJjc3JmIjoiUWI1bUVoSHQtZVRjMWpDbTRRclBHQzNIQ0hCWjV4WXkifQ.ayuL2w.AXjPYLh9Se_e21ekWqFDrUKAMfw; Secure; HttpOnly; Path=/; SameSite=Lax
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
 
-Резиденты 
-О библиотеке
-Получить консультацию
-Материалы и резиденты
-Расписание
-Школа материалов
-Контакты
- +7-499-130-40-25 
- Восточная улица д.4 к.1 стр.10 
- Бронь стола 
-О библиотеке
-Получить консультацию
-Материалы и резиденты
-Расписание
-Школа материалов
-Контакты
- Для дизайнеров 
- Для частных клиентов 
- Для поставщиков 
- О библиотеке 
- Материалы и резиденты 
- Школа материалов 
- Получить консультацию 
- Контакты 
- Собери свою идеальную команду для проектирования и ремонта
- Резиденты библиотеки
- Добавить бренд 
- BUY NOW Load more 
- Новости библиотеки
- Подпишитесь на наши новости, чтобы быть в курсе новых поступлений материалов, а также анонсов лекций и мастер-классов
- Подписаться 
- Обязательное поле
- Пожалуйста укажите корректный e-mail
- Ошибка, проверьте корректность заполнения
- Проверьте корректность заполнения
- Данные успешно отправлены. Спасибо!
- Хотите, чтобы ваша компания стала резидентом библиотеки материалов "Практика"?
- Стать резидентом 
- О библиотеке
- для дизайнеров интерьера 
- для частных клиентов 
- для поставщиков и производителей 
- Услуги
- Материалы и резиденты 
- Расписание мероприятий 
- Бронирование рабочего места 
- Филиалы
- Москва
- Санкт-Петербург
- Самара
- Калининград
- Алматы
- Подписка на новости
- Обязательное поле
- Пожалуйста укажите корректный e-mail
- Ошибка, проверьте корректность заполнения
- Проверьте корректность заполнения
- Please enter letter, number or punctuation symbols.
- Данные успешно отправлены. Спасибо!
- Я соглашаюсь на обработку персональных данных 
- © Все права защищены 2026
-ООО "Библиотека материалов "Практика"
-ИНН 9709073929 ОГРН 1217700392117
- Политика конфиденциальности 
- Сделано с любовью к дизайну!
- На сайте samplelibrary.ru могут содержаться упоминания и ссылки на Facebook и Instagram — ресурсы, принадлежащие компании Meta, деятельность которой запрещена в РФ.
+Вход · Наш декор 
+ Наш декор CRM 
+ Логин 
+ Пароль 
+ Войти
 
 ССЫЛКИ:
-/
-/contact
-/for-clients
-/for-designer
-/for-residents-landing
-/partner
-/residents
-/schedule
-/school
-https://fonts.googleapis.com/css2?family=Montserrat&family=Oswald:wght@700&display=swap
-https://instragram.com/samplelibrary.ru
-https://n568933.yclients.com
-https://n568933.yclients.com/
-https://ru.pinterest.com/samplelibrary_ru/
-https://samplelibrary.ru/conf
-https://samplelibrary.ru/for-clients
-https://samplelibrary.ru/for-designer
-https://samplelibrary.ru/for-residents-landing
-https://samplelibrary.ru/partner
-https://samplelibrary.ru/residents
-https://samplelibrary.ru/schedule
-https://static.tildacdn.com
-https://static.tildacdn.com/css/tilda-animation-2.0.min.css
-https://static.tildacdn.com/css/tilda-catalog-1.1.min.css
-https://static.tildacdn.com/css/tilda-catalog-filters-1.0.min.css
-https://static.tildacdn.com/css/tilda-forms-1.0.min.css
-https://static.tildacdn.com/css/tilda-grid-3.0.min.css
-https://static.tildacdn.com/css/tilda-popup-1.1.min.css
-https://static.tildacdn.com/css/tilda-slds-1.4.min.css
-https://static.tildacdn.com/css/tilda-zoom-2.0.min.css
-https://static.tildacdn.com/tila3736-6665-4965-b835-303839613336/new_logo_2.png
-https://static.tildacdn.com/tila3935-6665-4264-a661-313464653135/new_logo_2.png
-https://static.tildacdn.com/tila6633-6563-4564-a337-653835616236/new_logo_2.png
-https://static.tildacdn.com/ws/project3834078/tilda-blocks-page23022060.min.css?t=1796312206
-https://t.me/joinchat/qkKcmh6YrBllZjE6
-https://vk.com/samplelibrary1
-https://wa.me/74991304025
-https://ws.tildacdn.com
-https://www.youtube.com/@sample_library
-https://yandex.ru/maps/-/CTr6vJIq
-tel:+7-499-130-40-25
+/manifest.webmanifest
+/static/apple-touch-icon.png
+/static/crm.css?v=26
+/static/icon.svg

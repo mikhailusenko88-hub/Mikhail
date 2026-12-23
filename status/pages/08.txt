@@ -1,0 +1,30 @@
+URL: https://mail.nashdekor.ru/
+КОД: 200
+ЗАГОЛОВКИ:
+Server: nginx
+Date: Wed, 23 Dec 2026 08:52:50 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: roundcube_sessid=8416uiph208l302su6smukkd0q; path=/; secure; HttpOnly
+Expires: Wed, 23 Dec 2026 08:52:50 GMT
+Last-Modified: Wed, 23 Dec 2026 08:52:50 GMT
+Cache-Control: private, no-cache, no-store, must-revalidate, post-check=0, pre-check=0
+Pragma: no-cache
+X-Frame-Options: sameorigin
+Content-Language: ru
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+
+Почта «Наш декор» :: Добро пожаловать в Почта «Наш декор»! 
+ Почта «Наш декор» Войти
+ Имя пользователя 
+ Пароль 
+ Войти 
+ Почта «Наш декор»
+
+ССЫЛКИ:
+plugins/jqueryui/themes/elastic/jquery-ui.min.css?s=1750329934
+skins/elastic/deps/bootstrap.min.css?s=1749045970
+skins/elastic/images/favicon.ico?s=1705743765
+skins/elastic/styles/styles.min.css?s=1750329934

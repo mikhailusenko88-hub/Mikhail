@@ -1,142 +1,29 @@
-URL: https://samplelibraryspb.ru/
+URL: https://crm.nashdekor.ru/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: ddos-guard
+Server: nginx
+Date: Wed, 23 Dec 2026 08:52:42 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1423
 Connection: close
-Set-Cookie: __ddg8_=5La7XmPbBLTZsNQx; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
-Set-Cookie: __ddg10_=1798005317; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
-Set-Cookie: __ddg9_=134.33.84.114; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
-Set-Cookie: __ddg1_=r9YAoqJF06gp2AYHnbDY; Domain=.samplelibraryspb.ru; HttpOnly; Path=/; Expires=Thu, 23-Dec-2027 05:55:17 GMT
-date: Wed, 23 Dec 2026 05:55:17 GMT
-content-type: text/html; charset=UTF-8
-last-modified: Sun, 13 Dec 2026 11:01:41 GMT
-etag: W/"1fff6-66281d99deabd-gzip"
-x-frame-options: SAMEORIGIN
-x-host: samplelibraryspb.ru
-x-tilda-server: 30
-x-tilda-imprint: 1b71db65-a558-41ed-9ba7-b2ffba767dc3
-Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: same-origin
+Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'
+Cache-Control: no-store
+Vary: Cookie
+Set-Cookie: crm=eyJjc3JmIjoiN005dEpObG5sTXp5dUtDYV92WnJmMjJUcjR2WXZ2Z04ifQ.ayuL2g.oOsiP1yJXXtLWW3gm8K2umUYHrg; Secure; HttpOnly; Path=/; SameSite=Lax
+Strict-Transport-Security: max-age=15552000
+X-Robots-Tag: noindex, nofollow
 
-Библиотека материалов «Практика» в Санкт-Петербурге 
-О библиотеке
-Материалы и резиденты
-Расписание
-Коворкинг
-Контакты
- г. Санкт-Петербург, ул. Савушкина д.17
-8-965-042-64-45
- Бронь стола 
-О библиотеке
-Материалы и резиденты
-Расписание
-Коворкинг
-Контакты
- Для дизайнеров 
- Для поставщиков 
- Для частных клиентов 
- О библиотеке 
- Материалы и резиденты 
- Контакты 
-Практика
-библиотека материалов
-Санкт-Петербург
-Уникальное пространство для подбора отделочных материалов для интерьера в удобном формате
- СТАТЬ РЕЗИДЕНТОМ 
- О библиотеке
- Библиотека создана дизайнерами для дизайнеров, как новый формат работы над проектами
- Находите материалы из образцов действующих коллекций в библиотеке: полы, плитка, обои, фурнитура, сантехника, краски, камень, ткани, фасады, металл и т.д.
- 1.
- Смеситель
- Мебельные ручки
- Плитка керамическая
- Краски
- Обои PapierPeint
- Подбирайте материалы, прикладывайте их друг к другу, собирайте мудборды своего будущего интерьера в удобный органайзер
- 2.
- Получите на почту спецификацию всех подобранных материалов с указанием бренда, артикула и контактами поставщика
- 3.
- Наведите на плюс
- Хотите, чтобы ваша компания стала резидентом библиотеки материалов Практика в Санкт-Петербурге?
- Стать резидентом 
- Основатели Практики в Санкт-Петербурге
- Профессиональные дизайнеры интерьера, 8 лет создаем проекты с помощью материал бордов и согласовываем реальные образцы с клиентами. Уверены, что интерьер начинается не с картинки, а с материала от реальных поставщиков!
-Анна Выборнова
-Училась в International Design School на отделении "Дизайн интерьера жилых и общественных пространств" и в школе MASTERS на курсе "Современное искусство".
-Со-основатель студии дизайна интерьера «POLYANA»
-Ольга Непочатова
-Окончила International Design School на отделении "Дизайн интерьера жилых и общественных пространств". Повышала квалификацию в московской школе дизайна "Детали". Училась у преподавателей из Лондона, Москвы и Петербурга.
-Со-основатель студии дизайна интерьера «POLYANA»
-FAQ
- Что предлагает библиотека материалов для работы? 
- Мы предлагаем новый формат работы с дизайн-проектами:
-1. найти и подобрать все материалы в библиотеке, без утомительных поездок и хождения по десятку салонов
-2. сложить интерьер на одном столе и увидеть как материалы сочетаются между собой
-3. получить спецификацию на все материалы с указанием поставщика после посещения
- Какое время работы библиотеки? 
- Мы открыты каждый день с 10:00 до 20:00.
-Бронирование столов обязательно.
- Скоро открытие
- hello@samplelibraryspb.ru
-г. Санкт-Петербург, улица Савушкина д.17
-(от метро Черная речка 8 минут пешком)
- О библиотеке
- для дизайнеров интерьера 
- для поставщиков и производителей 
- Услуги
- Материалы и резиденты 
- Расписание мероприятий 
- Филиалы
- Москва
- Санкт-Петербург
- Самара
- Калининград
- Алматы
- Подписка на новости
- Required field
- Please correct e-mail address
- Name Wrong. Correct please
- Please correct phone number
- Please enter letter, number or punctuation symbols.
- Данные успешно отправлены. Спасибо!
- Я соглашаюсь на обработку персональных данных 
- © Все права защищены 2026
-ООО "Библиотека материалов "Практика"
-ИНН 7814867074 ОГРН 1267800067600
- Политика конфиденциальности 
- Сделано с любовью к дизайну!
- На сайте samplelibrary.ru могут содержаться упоминания и ссылки на Facebook и Instagram — ресурсы, принадлежащие компании Meta, деятельность которой запрещена в РФ.
- Made on 
- Tilda
+Вход · Наш декор 
+ Наш декор CRM 
+ Логин 
+ Пароль 
+ Войти
 
 ССЫЛКИ:
-/
-/contact
-/for-designers
-/for-residents
-/for_private_client
-/residents
-/schedule
-https://m.vk.ru/samplelibrary_spb
-https://n2880875.yclients.ru
-https://samplelibraryspb.ru
-https://samplelibraryspb.ru/conf
-https://samplelibraryspb.ru/for-designers
-https://samplelibraryspb.ru/for-residents
-https://samplelibraryspb.ru/residents
-https://samplelibraryspb.ru/schedule
-https://static.tildacdn.com
-https://static.tildacdn.com/css/fonts-tildasans.css
-https://static.tildacdn.com/css/tilda-animation-2.0.min.css
-https://static.tildacdn.com/css/tilda-forms-1.0.min.css
-https://static.tildacdn.com/css/tilda-grid-3.0.min.css
-https://static.tildacdn.com/tila3637-3030-4263-a566-323861333139/web-app-manifest-512.png
-https://static.tildacdn.com/tila6430-6431-4536-a334-313762653436/favicon.svg
-https://static.tildacdn.com/tila6566-3037-4465-b532-643936666234/favicon.ico
-https://static.tildacdn.com/tila6663-3530-4136-b162-343262666531/apple-touch-icon.png
-https://static.tildacdn.com/ws/project41085509/tilda-blocks-page256297109.min.css?t=1797159701
-https://t.me/samplelibrary_spb
-https://tilda.cc/
-https://vk.ru/samplelibrary_spb
-https://ws.tildacdn.com
-https://www.instagram.com/samplelibrary.spb?jplx=ZW55aDA5NGU2eGM0
-work_in_coworking
+/manifest.webmanifest
+/static/apple-touch-icon.png
+/static/crm.css?v=26
+/static/icon.svg
