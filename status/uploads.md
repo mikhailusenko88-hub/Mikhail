@@ -23,3 +23,4 @@
 | 2026-12-22 | 3 | №23 | kg_kaynene_shorpo | https://youtube.com/shorts/cVsDZdxUX70 | public |
 | 2026-12-23 | 1 | №24 | kg_group_cheyrek | https://youtube.com/shorts/ePmPnzCoFk8 | public |
 | 2026-12-23 | 2 | №25 | kg_apa_baypak | https://youtube.com/shorts/vDzOrLqfGuk | public |
+| 2026-12-23 | 3 | №26 | kg_chapa_turmush | https://youtube.com/shorts/q1TjxbAeWQU | public |
