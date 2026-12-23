@@ -39,7 +39,7 @@ function panel() {
     h += box("Двери", seg("door", "Как открываются", [["swing", "Распашные"], ["kupe", "Купе"], ["none", "Без дверей"]]) + (st.door !== "none" ? matSeg() + colors("c1", "Цвет дверей", N.COL, 1) + hnd() : ""));
     h += box("Внутри", secs() + colors("c2", "Цвет корпуса", N.COL, 1) + `<p class="mb-n">Наполнение можно менять и на картинке: нажмите на секцию.</p>`);
   } else if (t === "wc") {
-    h += box("Размеры", range("l", "Ширина туалета") + range("hc", "Высота потолка") + range("d", "Глубина короба") + `<p class="mb-n">Измерьте короб инсталляции от стены. Шкаф встаёт над ним до потолка, дверцы идут вровень с коробом.</p>`);
+    h += box("Размеры", range("l", "Ширина короба") + range("hc", "Высота потолка") + range("d", "Глубина короба") + `<p class="mb-n">Измерьте короб инсталляции от стены. Шкаф встаёт над ним до потолка, дверцы идут вровень с коробом.</p>`);
     h += box("Двери", matSeg() + colors("c1", "Цвет", N.COL, 1) + hnd());
   } else if (t === "closet") {
     h += box("Размеры", seg("form", "Форма", [["line", "Вдоль стены"], ["corner", "Угловая"]]) + range("l", "Длина стены") + (st.form === "corner" ? range("b", "Вторая стена") : "") + range("hc", "Высота потолка") + range("d", "Глубина полок") + tog("mir", "Отразить зеркально"));
@@ -55,8 +55,8 @@ function panel() {
 /* ---------- сцена ---------- */
 let fitT = 0;
 const bbox = () => { const c = st.form === "corner" && (st.t === "kitchen" || st.t === "closet"); return [0, 0, 0, B.W, B.info.h, c ? B.B : st.t === "kitchen" ? 620 : 600]; };
-function home() { const c = !!B.B, a = V.cv.width / V.cv.height, s = st.mir ? -1 : 1; const v = { az: (c ? .72 : st.t === "wardrobe" || st.t === "wc" ? .16 : a < 1.1 ? .28 : .36) * s, el: c ? .15 : .09 }; let bb = bbox(); const f = V.fit(bb, a < 1.25 ? .90 : .82, Object.assign(v, { my: .92 })); f.tgt[1] += f.dist * .022; return f; }
-function bounds() { V.keyx = B.B ? (st.mir ? -.5 : .5) : -.62; const z = (B.B || 700); V.bounds = { c: [B.W / 2, B.info.h * .5, z * .5], r: Math.hypot(B.W / 2 + 520, B.info.h / 2 + 260, z * .5 + 250) }; V.azLim = B.B ? (st.mir ? [-1.45, .12] : [-.12, 1.45]) : [-1.1, 1.1]; }
+function home() { const c = !!B.B, a = V.cv.width / V.cv.height, s = st.mir ? -1 : 1; const v = { az: (c ? .72 : st.t === "wc" ? .4 : st.t === "wardrobe" ? .16 : a < 1.1 ? .28 : .36) * s, el: c ? .15 : .09 }; let bb = bbox(); const f = V.fit(bb, a < 1.25 ? .90 : .82, Object.assign(v, { my: .92 })); f.tgt[1] += f.dist * .022; return f; }
+function bounds() { V.keyx = B.B ? (st.mir ? -.5 : .5) : st.t === "wc" ? .5 : -.62; const z = (B.B || 700); V.bounds = { c: [B.W / 2, B.info.h * .5, z * .5], r: Math.hypot(B.W / 2 + 520, B.info.h / 2 + 260, z * .5 + 250) }; V.azLim = B.B ? (st.mir ? [-1.45, .12] : [-.12, 1.45]) : st.t === "wc" ? [-.05, 1.2] : [-1.1, 1.1]; }
 function rebuild(refit) {
   B = N.build(st, P); for (const k of ["l", "b", "hc", "d", "slw"]) if (k in st) st[k] = B.s[k]; close();
   if (V) { V.setScene(B.scene); bounds(); if (wasOpen) { V.groups.forEach(g => { g.t = g.to = 1; }); V.upload(1, V.dyn); } if (refit !== false) { const h = home(); V.base = h.dist; if (refit === "fly") V.flyTo(h, 500); else Object.assign(V, h); } V.dirty(true); overlay(); }

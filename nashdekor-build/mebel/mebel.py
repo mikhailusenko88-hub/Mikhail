@@ -6,6 +6,8 @@ import json, os, re, html, shutil, subprocess, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); BUILD = os.path.dirname(HERE); SITE = os.path.join(os.path.dirname(BUILD), "0f7s1eez"); BASE = "https://nashdekor.ru"
 OPEN = True
 VER = datetime.datetime.now().strftime("%Y%m%d%H%M")
+def pic(c):   # адрес картинки меняется вместе с ней — старая не остаётся в памяти телефона
+    import hashlib; f = os.path.join(SITE, "img", "mebel", c + ".webp"); return "%s.webp?v=%s" % (c, hashlib.md5(open(f, "rb").read()).hexdigest()[:8] if os.path.isfile(f) else VER)
 esc = lambda s: html.escape(str(s), quote=True)
 fmt = lambda n: "{:,}".format(int(n)).replace(",", " ")
 rate = json.load(open(os.path.join(HERE, "mebel-ceny.json"), encoding="utf-8"))
@@ -32,7 +34,7 @@ EX = [
  ("u-belaya", "t=kitchen&form=corner&l=2700&b=2100&c1=white&c2=white&top=oak&hnd=gold&up=h7", "Небольшая угловая кухня, белая"),
  ("u-sinyaya", "t=kitchen&form=corner&l=3400&b=2300&c1=navy&c2=oakl&top=white&mir=1&col=1", "Угловая кухня с колонной, синий и дуб"),
  ("w-belyy", "t=wc", "Шкаф над инсталляцией, белый"),
- ("w-dub", "t=wc&l=1300&c1=oak", "Шкаф на всю ширину туалета, под дуб"),
+ ("w-dub", "t=wc&l=1300&c1=oak", "Шкаф над инсталляцией, 130 см, под дуб"),
  ("t-dub", "t=tv", "ТВ-зона с рейками под дуб"),
  ("t-oreh", "t=tv&slat=5-10&c1=graph&c2=walnut&pen=two&l=4200", "ТВ-зона с двумя пеналами, орех"),
 ]
@@ -82,7 +84,7 @@ PAGES = [
   "h1": "ТВ-зоны на заказ в Санкт-Петербурге: мебель и рейки вместе", "lead": "Мебель и реечные панели за телевизором подбираются вместе, по цвету и размеру. Включите вечерний свет и посмотрите, как работает подсветка.",
   "title": "ТВ-зона на заказ в СПб — мебель и рейки в одном проекте | Наш декор", "desc": "ТВ-зона на заказ в Санкт-Петербурге: подвесная тумба, пеналы, полка и реечные панели под дерево. Соберите стену под телевизор в 3D и оцените примерную стоимость."},
  {"slug": "shkafy-v-tualet", "menu": "Шкафы в туалет", "type": "wc", "ex": ["w-belyy", "w-dub"], "rows": ["wc"],
-  "h1": "Шкафы в туалет над инсталляцией на заказ в Санкт-Петербурге", "lead": "Встаёт вровень с коробом инсталляции и занимает пустое место до потолка. Внутри бумага, бытовая химия, фильтры и счётчики.",
+  "h1": "Шкафы в туалет над инсталляцией на заказ в Санкт-Петербурге", "lead": "Встаёт вровень с коробом инсталляции: ничего не выпирает, а место до потолка идёт в дело. Внутри бумага, бытовая химия, фильтры и счётчики.",
   "title": "Шкаф в туалет над инсталляцией на заказ в СПб | Наш декор", "desc": "Шкаф над инсталляцией в туалет на заказ в Санкт-Петербурге: на всю ширину и до потолка. Введите размеры, выберите цвет, посмотрите в 3D и оцените стоимость.",
   "faq": [("Сколько стоит шкаф над инсталляцией?", "@wc"), ("Какая нужна глубина?", "Такая же, как у короба инсталляции, обычно 15–25 см. Тогда дверцы идут вровень с коробом и ничего не выпирает, а рулоны, бутылки и счётчики помещаются."), ("Останется ли доступ к трубам и счётчикам?", "Да, если предусмотреть его сразу: полки делают съёмными или с вырезом, а заднюю стенку в этом месте не ставят. Напишите в заявке, где у вас краны и счётчики."), ("Не испортится ли от влажности?", "В туалете без душа воды мало. Важнее закрыть все торцы кромкой. Для совмещённого санузла скажите об этом заранее, материал подберут под влажность.")]},
  {"slug": "konstruktor-kuhni", "menu": "Конструктор кухни", "type": "kitchen", "ex": ["k-grafit", "k-shalfey", "k-studiya", "u-sinyaya"], "start": "t=kitchen", "rows": ["kitchen", "corner"],
@@ -127,7 +129,7 @@ def page(p):
     t = p["type"]; exs = [next(e for e in EX if e[0] == c) for c in p["ex"]]; start = p.get("start") or exs[0][1]; first = next(e for e in EX if e[1] == start)
     types = "".join('<button type="button" data-type="%s" aria-pressed="%s">%s</button>' % (k, str(k == t).lower(), n) for k, n in (("kitchen", "Кухня"), ("wardrobe", "Шкаф"), ("closet", "Гардеробная"), ("tv", "ТВ-зона"), ("wc", "В туалет")))
     app = ('<section id="konstruktor" aria-label="Конструктор мебели"><div class="mb-app" id="mbApp"><div class="mb-left"><div class="mb-types" role="group" aria-label="Что собираем">%s</div>'
-      '<div class="mb-stick"><div class="mb-stage" id="mbStage"><img src="%simg/mebel/%s.webp" width="1200" height="900" alt="%s — 3D-визуализация" fetchpriority="high"><canvas id="mbCv" aria-label="3D-модель мебели. Поворачивайте пальцем или мышью"></canvas><svg id="mbOver" aria-hidden="true"></svg>'
+      '<div class="mb-stick"><div class="mb-stage" id="mbStage"><img src="%simg/mebel/%s" width="1200" height="900" alt="%s — 3D-визуализация" fetchpriority="high"><canvas id="mbCv" aria-label="3D-модель мебели. Поворачивайте пальцем или мышью"></canvas><svg id="mbOver" aria-hidden="true"></svg>'
       '<div id="mbHint">Поворачивайте, нажмите на шкаф, чтобы открыть</div></div>'
       '<div class="mb-tools"><button type="button" id="mbOpen" aria-pressed="false">%s<span>Открыть</span></button><button type="button" id="mbEve" aria-pressed="false">%s<span>Вечер</span></button><button type="button" id="mbDims" aria-pressed="true">%s<span>Размеры</span></button><button type="button" id="mbAr" hidden>%s<span>В комнате</span></button></div>'
       '<div class="mb-card" id="mbCard" aria-live="polite" hidden></div></div>'
@@ -135,10 +137,10 @@ def page(p):
       '<div class="mb-act"><a class="btn" href="#zayavka">Оставить заявку</a><button type="button" class="btn ghost" id="mbShare">Поделиться проектом</button><button type="button" class="btn ghost" id="mbPic">Сохранить картинку</button></div>'
       '<details class="mb-det"><summary>Что влияет на цену</summary><p>Больше всего материал фасадов, количество ящиков, фурнитура и столешница. После замера добавляются особенности комнаты: неровные стены, трубы, короба. Показанная сумма взята по ценам Санкт-Петербурга, %s, и не является публичной офертой.</p></details></div></div>'
       '<div id="mbPanel" aria-label="Настройки"></div></div></section>'
-      '<div class="mb-bar"><div><b>≈ <span id="bLo">—</span>–<span id="bHi">—</span> тыс. ₽</b><small>точная цена после замера</small></div><a class="btn" href="#zayavka">Заявка</a></div><div id="mbToast" role="status" hidden></div>') % (types, root, first[0], esc(first[2]), I["open"], I["eve"], I["dim"], I["ar"], rate["date"])
+      '<div class="mb-bar"><div><b>≈ <span id="bLo">—</span>–<span id="bHi">—</span> тыс. ₽</b><small>точная цена после замера</small></div><a class="btn" href="#zayavka">Заявка</a></div><div id="mbToast" role="status" hidden></div>') % (types, root, pic(first[0]), esc(first[2]), I["open"], I["eve"], I["dim"], I["ar"], rate["date"])
     def size(d): return ("%s × %s см" % (d["w"] // 10, d["b"] // 10)) if d["b"] else "%s см" % (d["w"] // 10)
     exh = ('<section class="mb-sec"><h2>Готовые проекты</h2><p>Нажмите на любой: он откроется в конструкторе, и его можно переделать под себя. Это 3D-визуализации.</p><div class="mb-ex">%s</div></section>' %
-      "".join('<a href="%s#m&amp;%s" data-m="%s"><img src="%simg/mebel/%s.webp" width="1200" height="900" loading="lazy" alt="%s — 3D-визуализация"><b>%s</b><span>%s, %s</span></a>' % (url, esc(q), esc(q), root, c, esc(n), esc(n), size(MD[q]), rng(MD[q])) for c, q, n in exs))
+      "".join('<a href="%s#m&amp;%s" data-m="%s"><img src="%simg/mebel/%s" width="1200" height="900" loading="lazy" alt="%s — 3D-визуализация"><b>%s</b><span>%s, %s</span></a>' % (url, esc(q), esc(q), root, pic(c), esc(n), esc(n), size(MD[q]), rng(MD[q])) for c, q, n in exs))
     ROWN = rows = [("kitchen", "Прямая кухня, 3 м"), ("corner", "Угловая кухня, 2,8 × 2,2 м"), ("wardrobe", "Встроенный шкаф, 2 м"), ("tv", "ТВ-зона с рейками, 3,6 м"), ("kupe", "Шкаф-купе в нишу, 2 м"), ("hall", "Прихожая глубиной 40 см, 1,6 м"), ("vstr", "Встроенный шкаф, 2,4 м, потолок 2,7"), ("wc", "Шкаф над инсталляцией, 0,9 м")]
     want = ["kitchen", "corner", "wardrobe", "kupe", "hall", "tv", "wc"] if p.get("hub") else p.get("rows") or [t] + (["corner"] if t == "kitchen" else []) + (["kupe"] if t == "wardrobe" else [])
     rows = [r for w in want for r in rows if r[0] == w]

@@ -61,8 +61,9 @@ void main(){
   if(ty==1){ int ax=int(mq.x+.5); float g=ax==0?aL.x:ax==1?aL.y:aL.z; float c=ax==0?aL.y+aL.z:ax==1?aL.x+aL.z:aL.x+aL.y; al=wood(al,g,c,k); rough+=.06*n2(vec2(g*.02,c*.5)); }
   else if(ty==2) al=stone(al,vec2(aL.x+aL.y*.35,aL.z+aL.y),k);
   else if(ty==3) al=floorT(vP.zx);
-  else if(ty==4){ vec2 q=vec2(aL.x,aL.y)/vec2(k,k*.5); q.x+=.5*mod(floor(q.y),2.); vec2 f=abs(fract(q)-.5)*vec2(k,k*.5); float e=max(smoothstep(k*.5-2.2,k*.5-1.,f.x),smoothstep(k*.25-2.2,k*.25-1.,f.y)); al=mix(al*(.96+.05*h1(floor(q))),al*.80,e); rough=mix(rough,.8,e); }
+  else if(ty==4){ vec2 q=vec2(aL.x+aL.z,aL.y)/vec2(k,k*.5); q.x+=.5*mod(floor(q.y),2.); vec2 f=abs(fract(q)-.5)*vec2(k,k*.5); float e=max(smoothstep(k*.5-2.2,k*.5-1.,f.x),smoothstep(k*.25-2.2,k*.25-1.,f.y)); al=mix(al*(.96+.05*h1(floor(q))),al*.80,e); rough=mix(rough,.8,e); }
   else if(ty==5){ al*=.94+.10*fb(aL.xy*.004+aL.zz*.004); float w=n2(aL.xy*1.2+aL.z); al*=.95+.06*w; }
+  else if(ty==7){ vec2 q=vP.xz/600.; vec2 f=abs(fract(q)-.5)*600.; float e=smoothstep(297.6,299.,max(f.x,f.y)); al=stone(al*(.97+.05*h1(floor(q))),vP.xz+h1(floor(q))*3000.,.55)*(1.-.28*e); rough=mix(rough,.8,e); }
   if(ty==6){ o=vec4(mc.rgb*mq.y,1.); return; }
   vec3 F0=mix(vec3(.04),al,metal); vec3 dif=al*(1.-metal);
   float a=rough*rough,a2=a*a; float NV=max(dot(N,V),.02);
@@ -122,13 +123,15 @@ function boxTris(p, out){
       q([X[i],y0,j?z1:z0],[X[i],y1,j?z1:z0],[i?x1:x0,y1,Z[j]],[i?x1:x0,y0,Z[j]],[a*s,0,c*s]);
       q([x0,Y[i],j?z1:z0],[x1,Y[i],j?z1:z0],[x1,i?y1:y0,Z[j]],[x0,i?y1:y0,Z[j]],[0,a*s,c*s]); } }
 }
-function lathe(p, out){   // тело вращения: prof [[r,y],…], центр x,z, низ y; ax:'y'|'x'|'z' — ось
-  const n=p.n||20, pr=p.prof;
-  const pt=(r,h,a)=>{ const u=r*Math.cos(a),v=r*Math.sin(a); return p.ax==="x"?[p.x+h,p.y+u,p.z+v]:p.ax==="z"?[p.x+u,p.y+v,p.z+h]:[p.x+u,p.y+h,p.z+v]; };
-  const nn=(r,h,a)=>{ const u=r*Math.cos(a),v=r*Math.sin(a); return nrm(p.ax==="x"?[h,u,v]:p.ax==="z"?[u,v,h]:[u,h,v]); };
-  for (let i=0;i<pr.length-1;i++){ const [r0,h0]=pr[i],[r1,h1]=pr[i+1], nr=h1-h0, nh=r0-r1;
-    for (let j=0;j<n;j++){ const a=j/n*6.28318,b=(j+1)/n*6.28318; const A=pt(r0,h0,a),B=pt(r0,h0,b),C=pt(r1,h1,b),D=pt(r1,h1,a),Na=nn(nr,nh,a),Nb=nn(nr,nh,b);
-      out.push([A,Na],[B,Nb],[C,Nb],[A,Na],[C,Nb],[D,Na]); } }
+function lathe(p, out){   // тело вращения: prof [[r,y],…], центр x,z, низ y; ax:'y'|'x'|'z' — ось; sq — сплюснуть по второй оси, se < 1 — квадратнее, sm — сгладить профиль
+  const n=p.n||20, pr=p.prof, sq=p.sq||1, se=p.se||1, pw=(t,e)=>Math.sign(t)*Math.pow(Math.abs(t),e), C=a=>pw(Math.cos(a),se), S=a=>pw(Math.sin(a),se), Cn=a=>pw(Math.cos(a),2-se), Sn=a=>pw(Math.sin(a),2-se)/sq;
+  const pt=(r,h,a)=>{ const u=r*C(a),v=r*S(a)*sq; return p.ax==="x"?[p.x+h,p.y+u,p.z+v]:p.ax==="z"?[p.x+u,p.y+v,p.z+h]:[p.x+u,p.y+h,p.z+v]; };
+  const nn=(r,h,a)=>{ const u=r*Cn(a),v=r*Sn(a); return nrm(p.ax==="x"?[h,u,v]:p.ax==="z"?[u,v,h]:[u,h,v]); };
+  const sg=[]; for (let i=0;i<pr.length-1;i++){ const a=pr[i+1][1]-pr[i][1],b=pr[i][0]-pr[i+1][0],l=Math.hypot(a,b)||1; sg.push([a/l,b/l]); }
+  const vn=i=>{ const a=sg[Math.max(0,i-1)],b=sg[Math.min(sg.length-1,i)]; return a[0]*b[0]+a[1]*b[1]<.35?null:[a[0]+b[0],a[1]+b[1]]; };   // острые кромки не сглаживаем
+  for (let i=0;i<pr.length-1;i++){ const [r0,h0]=pr[i],[r1,h1]=pr[i+1], n0=p.sm&&vn(i)||sg[i], n1=p.sm&&vn(i+1)||sg[i];
+    for (let j=0;j<n;j++){ const a=j/n*6.28318,b=(j+1)/n*6.28318; const A=pt(r0,h0,a),B=pt(r0,h0,b),Q=pt(r1,h1,b),D=pt(r1,h1,a),Na=nn(n0[0],n0[1],a),Nb=nn(n0[0],n0[1],b),Nc=nn(n1[0],n1[1],b),Nd=nn(n1[0],n1[1],a);
+      out.push([A,Na],[B,Nb],[Q,Nc],[A,Na],[Q,Nc],[D,Nd]); } }
 }
 
 class View {

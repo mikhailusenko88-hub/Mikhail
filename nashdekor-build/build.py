@@ -336,12 +336,13 @@ def head(t, desc, canon, og_img, extra_ld, root):
 # «Мебель на заказ» (23.12.2026, Михаил: «открывай его»): переключатель под шапкой, ссылка в подвале, блок на главной, ссылки с похожих страниц.
 # Выключить всё сразу: OPEN = False в mebel/mebel.py и пересобрать.
 MEBEL_OPEN = bool(re.search(r"^OPEN = True", open(os.path.join(HERE, "mebel", "mebel.py"), encoding="utf-8").read(), re.M))
+def mebel_pic(c): return "%s.webp?v=%s" % (c, hashlib.md5(open(os.path.join(SITE, "img", "mebel", c + ".webp"), "rb").read()).hexdigest()[:8])
 def mebel_switch(root):
     return ('<div class="mb-sw"><nav class="wrap" aria-label="Разделы магазина"><a href="%s" aria-current="true">Панели и плинтусы</a><a href="%smebel/">Мебель на заказ</a></nav></div>' % (root or "./", root)) if MEBEL_OPEN else ""
 def mebel_more(root, pic, alt, h, text, links):
     if not MEBEL_OPEN: return ""
-    return ('<section class="tvsec mb-more2"><h2>%s</h2><a href="%smebel/%s/"><img src="%simg/mebel/%s.webp" width="1200" height="900" alt="%s — 3D-визуализация" loading="lazy"></a><div><p>%s</p><p>%s</p></div></section>' % (
-        esc(h), root, links[0][0], root, pic, esc(alt), esc(text), " ".join('<a class="btn%s" href="%smebel/%s/">%s</a>' % ("" if i == 0 else " ghost", root, s, esc(n)) for i, (s, n) in enumerate(links))))
+    return ('<section class="tvsec mb-more2"><h2>%s</h2><a href="%smebel/%s/"><img src="%simg/mebel/%s" width="1200" height="900" alt="%s — 3D-визуализация" loading="lazy"></a><div><p>%s</p><p>%s</p></div></section>' % (
+        esc(h), root, links[0][0], root, mebel_pic(pic), esc(alt), esc(text), " ".join('<a class="btn%s" href="%smebel/%s/">%s</a>' % ("" if i == 0 else " ghost", root, s, esc(n)) for i, (s, n) in enumerate(links))))
 def header(root):
     return ('<header class="top"><div class="wrap bar"><a class="logo" href="%s" aria-label="Наш декор — на главную"><svg viewBox="0 0 724 120" width="169" height="28" aria-hidden="true" focusable="false"><use href="%sassets/logo.svg#logo"/></svg></a>'
             '<nav class="links"><a href="%scatalog/stenovye-paneli/">Стеновые панели</a><a href="%scatalog/plintusy/">Плинтусы</a><a href="%s#calc">Расчёт стены</a><a href="%sstati/">Статьи</a><a href="%sdostavka/">Доставка</a></nav>'
@@ -1866,7 +1867,7 @@ def home_sync():
                  ("prihozhie", "p-uzkaya", "Прихожие", "глубина от 35 см"), ("tv-zony", "t-dub", "ТВ-зоны", "мебель вместе с рейками"))
         mb = ('<section id="mebel"><div class="wrap"><div class="head"><div><h2>Мебель на заказ в Санкт-Петербурге</h2><p>Введите размеры, и кухня или шкаф соберётся в 3D: меняйте цвета, открывайте двери, смотрите примерную стоимость. Точная цена будет после замера.</p></div></div>'
               '<div class="mbh">%s</div><p class="more"><a class="btn" href="mebel/">Собрать свою мебель</a></p></div></section>' % "".join(
-                  '<a href="mebel/%s/"><img src="img/mebel/%s.webp" width="1200" height="900" alt="%s на заказ — 3D-визуализация" loading="lazy"><b>%s</b><span>%s</span></a>' % (s, p, n, n, d) for s, p, n, d in cards))
+                  '<a href="mebel/%s/"><img src="img/mebel/%s" width="1200" height="900" alt="%s на заказ — 3D-визуализация" loading="lazy"><b>%s</b><span>%s</span></a>' % (s, mebel_pic(p), n, n, d) for s, p, n, d in cards))
     h = re.sub(r"<!--ed:mebel-->.*?<!--/ed:mebel-->", lambda _: "<!--ed:mebel-->%s<!--/ed:mebel-->" % mb, h, flags=re.S)
     if h != h0: open(path, "w", encoding="utf-8").write(h)
 home_sync()
