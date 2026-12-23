@@ -8,7 +8,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const isOwn = v => /^#[0-9a-f]{6}$/i.test(v), cname = (v, set) => isOwn(v) ? "свой цвет " + (st.ral ? st.ral + " (" + v + ")" : v) : ((set || N.COL)[v] || {}).n || v;
 const NUM = new Set(["l", "b", "hc", "d", "tall", "tvs", "slw", "fr", "col", "dw", "mir", "shelf"]);
 const NAMES = { kitchen: "Кухня", wardrobe: "Шкаф", closet: "Гардеробная", tv: "ТВ-зона", wc: "Шкаф над инсталляцией" };
-const saved = {}; let st, B, V, showDims = true, sel = null, wasOpen = false;
+const saved = {}; let booted = false, st, B, V, showDims = true, sel = null, wasOpen = false;
 
 /* ---------- состояние ↔ ссылка ---------- */
 function enc(s) { const d = N.DEF[s.t], q = ["t=" + s.t]; for (const k in s) if (k !== "t" && String(s[k]) !== String(d[k]) && s[k] !== "" && s[k] != null) q.push(k + "=" + encodeURIComponent(String(s[k]).replace(/^#/, "~"))); return q.join("&"); }
@@ -63,7 +63,7 @@ function rebuild(refit) {
   $("mbLo").textContent = fmt(B.price.lo / 1000); $("mbHi").textContent = fmt(B.price.hi / 1000); $("bLo").textContent = fmt(B.price.lo / 1000); $("bHi").textContent = fmt(B.price.hi / 1000);
   $("mbTech").hidden = st.t !== "kitchen" && st.t !== "tv"; $("mbTech").textContent = st.t === "tv" ? ", без телевизора" : ", без техники";
   $("mbNote").textContent = B.notes.join(". "); $("mbNote").hidden = !B.notes.length; $("mbSum").textContent = summary(1);
-  try { localStorage.setItem("nd_mebel", enc(st)); } catch (e) {}
+  if (booted) try { localStorage.setItem("nd_mebel", enc(st)); localStorage.setItem("nd_mebel_p", location.pathname); } catch (e) {}   // помним только то, что человек сам менял
 }
 function upd(refit) { rebuild(refit); panel(); }
 const openIdx = m => m ? m.g : null;
@@ -75,7 +75,7 @@ function overlay() {
   const o = $("mbOver"); if (!showDims || !V.M) { o.innerHTML = ""; return; } const w = o.clientWidth, h = o.clientHeight, pr = p => { const q = V.project(p); return [q[0] * w, q[1] * h, q[2]]; }; let s = "";
   const line = (a, b, t) => { const p = pr(a), q = pr(b), dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1, nx = -dy / l * 5, ny = dx / l * 5, mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2; const x = Math.max(24, Math.min(w - 24, mx)), y = Math.max(12, Math.min(h - 12, my)); s += `<path d="M${p[0]} ${p[1]}L${q[0]} ${q[1]}M${p[0] - nx} ${p[1] - ny}l${nx * 2} ${ny * 2}M${q[0] - nx} ${q[1] - ny}l${nx * 2} ${ny * 2}"/><rect x="${x - 21}" y="${y - 10}" width="42" height="20" rx="4"/><text x="${x}" y="${y + 4.5}">${cm(t)}</text>`; };
   const vx = st.mir ? 0 : B.W, off = st.mir ? -70 : 70; for (const d of B.dims) { if (d.v) { if (d.in) continue; line([vx + off, d.y || 0, 120], [vx + off, (d.y || 0) + d.t, 120], d.t); } else line(world(d.run, ...d.a), world(d.run, ...d.b), d.t); }
-  for (const m of B.mods) { const p = pr(world(m.run, m.x + (m.kind === "corner" ? m.w - 190 : m.w / 2), m.lvl === "base" ? m.y + m.h * (m.kind === "tv" ? .5 : .30) : m.lvl === "up" ? m.y + m.h * .72 : m.y + m.h * .62, m.d)); s += `<g class="c${sel === m.code ? " on" : ""}"><rect x="${p[0] - 13}" y="${p[1] - 9}" width="26" height="18" rx="9"/><text x="${p[0]}" y="${p[1] + 4}">${m.code}</text></g>`; }
+  const put = []; for (const m of B.mods) { const p = pr(world(m.run, m.x + (m.kind === "corner" ? m.w - 190 : m.w / 2), m.lvl === "base" ? m.y + m.h * (m.kind === "tv" ? .5 : .30) : m.lvl === "up" ? m.y + m.h * .72 : m.y + m.h * .62, m.d)); for (let k = 0; k < 4; k++) { const c = put.find(c => Math.abs(c[0] - p[0]) < 27 && Math.abs(c[1] - p[1]) < 19); if (!c) break; p[1] = c[1] + 20; } put.push(p); s += `<g class="c${sel === m.code ? " on" : ""}"><rect x="${p[0] - 13}" y="${p[1] - 9}" width="26" height="18" rx="9"/><text x="${p[0]}" y="${p[1] + 4}">${m.code}</text></g>`; }
   o.innerHTML = s;
 }
 function pick(u, v) { const r = V.ray(u, v); let best = null, bt = 1e9; for (const m of B.mods) { const a = world(m.run, m.x, m.y, m.z), b = world(m.run, m.x + m.w, m.y + m.h, m.z + m.d); let t0 = 0, t1 = 1e9; for (let i = 0; i < 3; i++) { const lo = Math.min(a[i], b[i]), hi = Math.max(a[i], b[i]); let p = (lo - r.o[i]) / r.d[i], q = (hi - r.o[i]) / r.d[i]; if (p > q) [p, q] = [q, p]; t0 = Math.max(t0, p); t1 = Math.min(t1, q); } if (t0 <= t1 && t0 < bt) { bt = t0; best = m; } } if (best) card(best); else close(); }
@@ -125,11 +125,11 @@ document.addEventListener("click", e => { const a = e.target.closest("a[data-m]"
 addEventListener("hashchange", () => { const s = /^#m&/.test(location.hash) && dec(location.hash.slice(2)); if (s) setType(s.t, s); });
 
 /* ---------- запуск: сначала готовая картинка, потом живое 3D ---------- */
-const fromHash = /^#m&/.test(location.hash) ? dec(location.hash.slice(2)) : null; let mem = null; try { const m = localStorage.getItem("nd_mebel"); if (m) mem = dec(m); } catch (e) {}
-const start = fromHash || (MB.start ? dec(MB.start) : null) || (mem && (MB.hub || mem.t === MB.type) ? mem : null) || clean(Object.assign({}, N.DEF[MB.type || "kitchen"]));
+const fromHash = /^#m&/.test(location.hash) ? dec(location.hash.slice(2)) : null; let mem = null, here = false; try { const m = localStorage.getItem("nd_mebel"); if (m) mem = dec(m); here = localStorage.getItem("nd_mebel_p") === location.pathname; } catch (e) {}
+const start = fromHash || (mem && here ? mem : null) || (MB.start ? dec(MB.start) : null) || (mem && (MB.hub || mem.t === MB.type) ? mem : null) || clean(Object.assign({}, N.DEF[MB.type || "kitchen"]));
 const ov = $("mbOver"); setType(start.t, start);
 function boot() { try { V = new window.NDView($("mbCv"), { maxAcc: matchMedia("(pointer: coarse)").matches ? 28 : 40, onLost: () => { $("mbStage").classList.remove("live"); } }); } catch (e) { $("mbStage").classList.add("no3d"); $("mbHint").textContent = "Ваш браузер не показывает 3D, но цена и заявка работают"; return; }
-  V.oncam = overlay; V.onpick = (u, v) => { $("mbHint").hidden = true; pick(u, v); }; V.onfit = () => { if (!B || !V.sc) return; const h = home(); V.base = h.dist; if (!V.touched) Object.assign(V, h); }; V.ontouch = () => { $("mbHint").hidden = true; }; const S0 = V.frame.bind(V); let first = true; V.frame = function () { S0(); if (first) { first = false; $("mbStage").classList.add("live"); setTimeout(() => { $("mbHint").hidden = true; }, 6000); } }; rebuild(true); window.NDMebel = { V, get st() { return st; }, get B() { return B; }, setType, dec, enc }; if (fromHash) $("konstruktor").scrollIntoView(); }
+  V.oncam = overlay; V.onpick = (u, v) => { $("mbHint").hidden = true; pick(u, v); }; V.onfit = () => { if (!B || !V.sc) return; const h = home(); V.base = h.dist; if (!V.touched) Object.assign(V, h); }; V.ontouch = () => { $("mbHint").hidden = true; }; const S0 = V.frame.bind(V); let first = true; V.frame = function () { S0(); if (first) { first = false; $("mbStage").classList.add("live"); setTimeout(() => { $("mbHint").hidden = true; }, 6000); } }; rebuild(true); booted = true; window.NDMebel = { V, get st() { return st; }, get B() { return B; }, setType, dec, enc }; if (fromHash) $("konstruktor").scrollIntoView(); }
 const go = () => (window.requestIdleCallback || (f => setTimeout(f, 60)))(boot, { timeout: 900 }); if (document.readyState === "complete") go(); else addEventListener("load", go);
 /* нижняя полоса с ценой — пока виден конструктор */
 new IntersectionObserver(e => document.body.classList.toggle("mb-on", e[0].isIntersecting), { rootMargin: "-30% 0px -20% 0px" }).observe($("konstruktor"));
