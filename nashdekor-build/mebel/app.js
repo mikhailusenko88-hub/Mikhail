@@ -158,9 +158,9 @@ function qDraw(top, q, h, back) { qd.innerHTML = `<div class="q-top">${back ? `<
 function qDone() {
   const s = clean(qState()), L = qList(), t = s.t, word = { what: () => MB.quiz[QA.what][0], size: () => QZ.size[t][1][QA.size][0], look: () => QZ.look[QA.look][0].toLowerCase(), mat: () => QZ.mat[QA.mat][2].split(":")[0].split(",")[0] }, nm = { what: "вариант", size: "размер", look: "цвет", mat: "фасады" };
   quizNote = [t, L.map(k => nm[k] + " — " + (QA[k] >= 0 ? word[k]() : "не знает")).join(", ")]; const was = booted; booted = true; setType(t, s); booted = was;
-  let img = ""; if (V && $("mbStage").classList.contains("live")) try { V.vis = true; V.dirty(); V.still(Math.min(16, V.maxAcc)); img = V.cv.toDataURL("image/jpeg", .9); } catch (e) {}
-  if (!img) img = MB.root + "img/mebel/" + MB.quiz[Math.max(0, QA.what || 0)][1]; const inc = incl(st);
-  qDraw("Готово", "Вот что получилось", `<img class="q-img" src="${img}" alt="${esc(summary(1))}"><p class="q-pr"><b>Примерно ${fmt(B.price.lo / 1000)}–${fmt(B.price.hi / 1000)} тыс. ₽</b>${esc(summary(1))}. Точную цену назовём после замера.</p><p class="q-n">Входит: ${inc[0]}. Не входит: ${inc[1]}.</p><div class="q-act"><button type="button" class="btn" data-q="lead">Оставить заявку</button><button type="button" class="btn ghost" data-q="d3">Открыть в 3D и поменять</button></div>`, true); qi = L.length;
+  let img = ""; if (V && V.sc) try { V.vis = true; V.dirty(); V.still(Math.min(16, V.maxAcc)); img = V.cv.toDataURL("image/jpeg", .9); } catch (e) {}
+  const own3d = !!img; if (!img) img = MB.root + "img/mebel/" + MB.quiz[Math.max(0, QA.what || 0)][1]; const inc = incl(st);
+  qDraw("Готово", "Вот что получилось", `<img class="q-img" src="${img}" alt="${esc(summary(1))}"><p class="q-pr"><b>Примерно ${fmt(B.price.lo / 1000)}–${fmt(B.price.hi / 1000)} тыс. ₽</b>${esc(summary(1))}. Точную цену назовём после замера.</p>${own3d ? "" : `<p class="q-n">На картинке похожий пример: цвет и размер могут отличаться от ваших.</p>`}<p class="q-n">Входит: ${inc[0]}. Не входит: ${inc[1]}.</p><div class="q-act"><button type="button" class="btn" data-q="lead">Оставить заявку</button><button type="button" class="btn ghost" data-q="d3">Открыть в 3D и поменять</button></div>`, true); qi = L.length;
 }
 const qClose = () => { qd.close(); };
 if (qd.showModal && MB.quiz) {
