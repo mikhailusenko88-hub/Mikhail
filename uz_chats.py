@@ -251,7 +251,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
     os.chdir(q)
     try:
         import render_fun
-        k = ORDER.index(key) if key in ORDER else 0
+        k = ORDER.index(key) if key in ORDER else (1000 + SERIES_KEYS.index(key) if key in SERIES_KEYS else 0)
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
         v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0], "mark": mark_for(key)})
@@ -273,6 +273,14 @@ def in_window(key, d):
 def queue(d=None):
     """Очередь в порядке ORDER; с датой — только переписки, чьё окно (WIN) включает этот день."""
     return [{"key": k, "file": f"chat/{k}.mp4", **meta(k)} for k in ORDER if in_window(k, d)]
+
+
+# 23.12.2026: сериалы (uz_chat_bank.SERIES) — только в слот uz_run.SERIES_SLOT, по части в день; в ORDER их нет.
+SERIES_KEYS = list(getattr(bank, "SERIES_KEYS", []))
+
+
+def series_queue():
+    return [{"key": k, "file": f"chat/{k}.mp4", **meta(k)} for k in SERIES_KEYS]
 
 
 if __name__ == "__main__":

@@ -411,12 +411,34 @@ def run_mass(d, slot, theme, mode, yt, state, t0):
                  json.dumps(meta, ensure_ascii=False, indent=1))
 
 
-def next_chat(state, d=None):
+# 23.12.2026 (Михаил: «одну, самую слабую… под одну в день, чтобы продолжалась на следующий»): слот 2 (16:35 Ташкента) —
+# сериалы, часть в день (uz_chat_bank.SERIES). Слот 2 за 14–21.12 самый слабый. Сериалы кончились — обычная очередь.
+# Откат: SERIES_FROM = None.
+SERIES_SLOT = 2
+SERIES_FROM = dt.date(2026, 12, 24)
+
+
+def next_chat(state, d=None, slot=None):
     """Следующая переписка из банка (uz_chats.ORDER), ещё не выложенная; с датой — с учётом окон праздничных
-    (uz_chat_bank.WIN); кончились — None."""
+    (uz_chat_bank.WIN); кончились — None. В слот SERIES_SLOT — следующая часть сериала."""
     import uz_chats
     done = set(state.get("chat_done", []))
+    if SERIES_FROM and slot == SERIES_SLOT and d and d >= SERIES_FROM:
+        c = next((c for c in uz_chats.series_queue() if c["key"] not in done), None)
+        if c:
+            return c
     return next((c for c in uz_chats.queue(d) if c["key"] not in done), None)
+
+
+def prev_part_link(state, key):
+    """Ссылка на прошлую часть сериала (по uz_chat_bank: prev=…) — из истории выкладки."""
+    import uz_chat_bank as bank
+    pk = bank.CHATS.get(key, {}).get("prev")
+    done = state.get("chat_done", [])
+    if not pk or pk not in done:
+        return None
+    no = done.index(pk) + 1
+    return next((h.get("link") for h in state.get("history", []) if h.get("league") == "chat" and h.get("no") == no), None)
 
 
 def run_chat(d, slot, c, mode, yt, state, t0):
@@ -429,6 +451,9 @@ def run_chat(d, slot, c, mode, yt, state, t0):
         uz_chats.render_one(c["key"], c["file"], log=log)
         log(f"переписка {c['key']} отрендерена за {time.time() - tr:.0f} с")
     log(f"переписка №{no}: {c['key']} ({c['file']}, {Path(c['file']).stat().st_size / 1e6:.1f} МБ)")
+    plink = prev_part_link(state, c["key"])
+    if plink:                                   # сериал: ссылка на прошлую часть первой строкой описания
+        meta["description"] = f"Oldingi qism · Предыдущая часть: {plink}\n\n" + meta["description"]
     if mode != "publish":
         write_status(f"ТЕСТ ОК: переписка №{no} {c['key']} готова (не выложена)", json.dumps(meta, ensure_ascii=False, indent=1))
         return
@@ -644,7 +669,7 @@ def main():
     chat_all = CHAT_ALL_FROM is not None and d >= CHAT_ALL_FROM and req["league"] == "auto"
     if req["league"] == "chat" or chat_all or (MASS_ON and req["league"] == "auto" and slot == CHAT_SLOT
                                                and CHAT_FROM <= d <= CHAT_UNTIL):
-        c = next_chat(state, d)
+        c = next_chat(state, d, slot)
         if c:
             run_chat(d, slot, c, mode, yt, state, t0)
             return

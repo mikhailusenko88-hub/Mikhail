@@ -3459,3 +3459,259 @@ chat("uz_guruh_surat", "Oila guruhi", "O", "guruh", "Oila guruhi: «Soat 7 da su
 
 ORDER += ['uz_oyi_dubay_qor', 'uz_xotin_kiyim', 'uz_buvi_xotira', 'uz_qaynona_non', 'uz_dost_futbol_qor', 'uz_boshliq_korporativ', 'uz_opa_ot', 'uz_qoshni_qor', 'uz_taksi_qor', 'uz_guruh_non', 'uz_dada_yangilik', 'uz_qaynona_gilam', 'uz_boshliq_masofaviy', 'uz_oyi_uy_vazifa', 'uz_xotin_qorbobo', 'uz_dost_yugurish', 'uz_qoshni_mashina', 'uz_bobo_radio', 'uz_ukam_oshxona', 'uz_guruh_surat']
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER[-20:])
+
+
+# ───────────── 23.12.2026: сериалы — слот 16:35 Ташкента (Михаил: «одну, самую слабую… под одну в день, чтобы
+# продолжалась на следующий… когда на 2, когда на 3»; «прям сильные истории, которые цепляют… юмор оставь»).
+# Слот 2 (16:35) за 14–21.12 самый слабый: медиана ≈46 тыс., один ролик больше 100 тыс. (у остальных по три).
+# Часть 1…N-1 кончается на интересном месте и призывом «Davomi ertaga — obuna boʻling»; последняя — «Ertaga — yangi hikoya».
+# Бот (uz_run.next_chat) в слот SERIES_SLOT берёт следующую часть из SERIES, в описание части 2+ кладёт ссылку на прошлую.
+DAVOMI = ("Davomi ertaga — obuna boʻling, oʻtkazib yubormang!", "Продолжение завтра — подпишитесь, чтобы не пропустить!")
+OXIRI = ("Ertaga — yangi hikoya! Obuna boʻling", "Завтра — новая история! Подписывайтесь")
+
+# 1. Тёща с кошкой (3 части) — Жасур и жена
+chat("uz_s_mushuk_1", "Xotinim", "X", "xotin", "Xotinim: «Oyim 2 kunga keladilar» 1-qism 🙈 Yozishma · Переписка с женой", """
+< Jasur, oyim ertaga keladilar. 2 kunga
+> Yaxshi, kutib olamiz :smile:
+< Faqat… 3 ta chamadon bilan :sweat:
+> 2 kunga 3 ta chamadon?
+< Bittasida sovg'alar, bittasida idishlar
+> Uchinchisida-chi?
+< Mushuk :eyes:
+> Qanaqa mushuk?!
+< Oyim mushuksiz uxlay olmaydilar :love:
+> Bizda-ku 30 kilolik it bor… :sweat:
+""", """
+— Джасур, мама завтра приезжает. На 2 дня
+— Хорошо, встретим 🙂
+— Только… с 3 чемоданами 😅
+— На 2 дня 3 чемодана?
+— В одном подарки, в другом посуда
+— А в третьем?
+— Кошка 👀
+— Какая кошка?!
+— Мама без кошки не может спать 😍
+— У нас же пёс на 30 килограммов… 😅
+""", hero="jasur", theme="mint", ask=DAVOMI)
+
+chat("uz_s_mushuk_2", "Xotinim", "X", "xotin", "Xotinim: «Tezroq uyga kel!» 2-qism 😂 Yozishma · Переписка с женой", """
+< Jasur, tezroq uyga kel!
+> Nima bo'ldi?
+< Mushuk itni oshxonadan haydab chiqardi :eyes:
+> Itimiz 30 kilo-ku!
+< Mushuk 3 kilo. Lekin xarakteri oyimnikiga o'xshaydi :sweat:
+> Hozir it qayerda?
+< Sening ko'rpangda yotibdi, qo'rqib ketgan
+> Men qayerda yotaman?
+< Oyim aytdilar: «Jasur divanda yotsin, u yosh» :smile:
+> Oyingiz necha kunga keldilar edi? :think:
+< Ikki kunga… Lekin chamadonlarni ochib bo'ldilar :sweat:
+""", """
+— Джасур, быстрее домой!
+— Что случилось?
+— Кошка выгнала собаку с кухни 👀
+— Наш пёс же 30 кило!
+— Кошка — 3 кило. Но характер как у мамы 😅
+— А пёс сейчас где?
+— Лежит на твоём одеяле, напуганный
+— А я где буду спать?
+— Мама сказала: «Пусть Джасур спит на диване, он молодой» 🙂
+— А мама на сколько дней приехала? 🤔
+— На два дня… Но чемоданы она уже распаковала 😅
+""", hero="jasur", theme="mint", ask=DAVOMI, prev="uz_s_mushuk_1")
+
+chat("uz_s_mushuk_3", "Xotinim", "X", "xotin", "Xotinim: «Oyim ketyaptilar» 3-qism 😅 Yozishma · Переписка с женой", """
+< Jasur, xursand bo'l! Oyim bugun ketyaptilar :love:
+> Bir haftadan keyin-a :sweat:
+< 2 kun dedilar, 7 kun bo'ldi xolos
+> Mushuk ham ketyaptimi?
+< Yo'q, mushuk qoladi :eyes:
+> Nega?!
+< Mushuk bilan it do'st bo'lib qolishibdi. Ajratib bo'lmaydi :love:
+> Mayli. Men ham divandan ko'rpamga qaytsam bo'ladimi?
+< U yerda endi ikkalasi yotishadi :rofl:
+""", """
+— Джасур, радуйся! Мама сегодня уезжает 😍
+— Через неделю-то 😅
+— Сказала 2 дня, а прошло всего 7
+— А кошка тоже уезжает?
+— Нет, кошка остаётся 👀
+— Почему?!
+— Кошка с собакой подружились. Их не разлучить 😍
+— Ладно. А мне с дивана можно вернуться на своё одеяло?
+— Там теперь спят они оба 🤣
+""", hero="jasur", theme="mint", ask=OXIRI, prev="uz_s_mushuk_2")
+
+# 2. Соседский Wi-Fi (2 части) — из комментария зрителя 23.12 («пользуются нашим Wi-Fi и не платят»)
+chat("uz_s_wifi_1", "Qo'shni opa", "Q", "qoshni", "Qo'shni opa: «Wi-Fi parolingizni bering» 1-qism 😅 Yozishma · Переписка с соседкой", """
+< Salom, Jasur! Wi-Fi parolingizni bir oyga berib turasizmi? O'zimiznikini o'rnatguncha
+> Mayli, opa. Parol: jasur2026
+< Rahmat, ukajon! :love:
+> Opa, bir oy o'tdi. O'zingiznikini o'rnatdingizmi?
+< Ha, o'rnatdik! :smile:
+> Zo'r! Unda parolni almashtiraman
+< Yo'q-yo'q! Biz kuchaytirgich o'rnatdik. Internet baribir sizniki :sweat:
+< Aytgancha, tezligi pasayib qoldi. Bir qarab qo'ying :eyes:
+> Mayli, opa. Men ham bir narsa o'rnataman… :think:
+""", """
+— Привет, Джасур! Дадите пароль от Wi-Fi на месяц? Пока свой не поставим
+— Хорошо, опа. Пароль: jasur2026
+— Спасибо, братишка! 😍
+— Опа, прошёл месяц. Свой поставили?
+— Да, поставили! 🙂
+— Отлично! Тогда меняю пароль
+— Нет-нет! Мы поставили усилитель. Интернет всё равно ваш 😅
+— Кстати, скорость упала. Гляньте 👀
+— Хорошо, опа. Я тоже кое-что поставлю… 🤔
+""", hero="jasur", theme="light", ask=DAVOMI, jumps={3: (43200, "Bir oydan keyin")})
+
+chat("uz_s_wifi_2", "Qo'shni opa", "Q", "qoshni", "Qo'shni opa: «Wi-Fi nomi nega o'zgardi?» 2-qism 😂 Yozishma · Переписка с соседкой", """
+< Jasur, Wi-Fi'ingizning nomi o'zgaribdi :eyes:
+> Ha, opa. O'qidingizmi?
+< «Qo'shni opa, oyiga 50 ming» :angry:
+> Parol ham yangi :smile:
+< Voy, Jasur! Biz qo'shnimiz-ku!
+> Shuning uchun 50 ming. Boshqalarga 100 ming :smile:
+< Pul o'rniga har juma osh olib chiqsam-chi? :think:
+> Yangi parol: oshjuma :love:
+""", """
+— Джасур, у вашего Wi-Fi поменялось название 👀
+— Да, опа. Прочитали?
+— «Соседка, 50 тысяч в месяц» 😠
+— И пароль новый 🙂
+— Ой, Джасур! Мы же соседи!
+— Поэтому 50 тысяч. Остальным — 100 тысяч 🙂
+— А если вместо денег по пятницам носить плов? 🤔
+— Новый пароль: oshjuma 😍
+""", hero="jasur", theme="light", ask=OXIRI, prev="uz_s_wifi_1")
+
+# 3. Сватовство (3 части) — Сардор, мама, Нилуфар
+chat("uz_s_sovchi_1", "Oyijon", "O", "oyi", "Oyijon: «Bugun sovchilikka boramiz» 1-qism 🙈 Yozishma · Переписка с мамой", """
+< Sardor, kechqurun uyda bo'l. Sovchilikka boramiz
+> Kimga?
+< Senga-da! :smile:
+> Oyi, men hali tayyor emasman :sweat:
+< Sen tayyor bo'lmasang ham, biz tayyormiz. Non ham olib qo'ydim
+> Qiz kim o'zi?
+< Qo'shni mahalladan. Ismi Nilufar
+> Qaysi Nilufar? :eyes:
+< Nega birdan qiziqib qolding? :think:
+> Oyi… kecha internetda bitta Nilufar bilan tanishgan edim :sweat:
+< Hozir uning onasi menga yozdi… :eyes:
+""", """
+— Сардор, вечером будь дома. Идём сватать
+— Кого?
+— Тебя, конечно! 🙂
+— Мам, я ещё не готов 😅
+— Ты не готов, а мы готовы. Даже лепёшки купила
+— А кто девушка?
+— Из соседней махалли. Зовут Нилуфар
+— Какая Нилуфар? 👀
+— Чего это ты вдруг заинтересовался? 🤔
+— Мам… я вчера в интернете познакомился с одной Нилуфар 😅
+— Мне сейчас её мама написала… 👀
+""", hero="sardor", theme="ornament", ask=DAVOMI)
+
+chat("uz_s_sovchi_2", "Oyijon", "O", "oyi", "Oyijon: «Qizning onasi savol berdi» 2-qism 😅 Yozishma · Переписка с мамой", """
+< Nilufarning onasi so'radi: «Yigit nima ish qiladi?»
+> Dasturchi deb ayting
+< Aytdim. «Bu nima degani?» dedi
+> Kompyuterda ishlaydi deng
+< Aytdim. «Kun bo'yi o'yin o'ynaydimi?» dedi :sweat:
+> Oyi!
+< Dadang «Ha, kechasi ham» dedi :rofl:
+> Dadam ham o'sha yerdami?!
+< Ha. Hozir «Osh qachon bo'ladi?» deb so'rayapti :eyes:
+> Nilufar nima dedi?
+< Nilufar senga o'zi yozmoqchi :love:
+""", """
+— Мама Нилуфар спросила: «Чем парень занимается?»
+— Скажите: программист
+— Сказала. «Это что значит?» — говорит
+— Скажите, работает на компьютере
+— Сказала. «Весь день в игры играет?» — говорит 😅
+— Мама!
+— А папа твой сказал: «Да, и ночью тоже» 🤣
+— Папа тоже там?!
+— Да. Сейчас спрашивает: «А плов когда будет?» 👀
+— А что Нилуфар сказала?
+— Нилуфар хочет сама тебе написать 😍
+""", hero="sardor", theme="ornament", ask=DAVOMI, prev="uz_s_sovchi_1")
+
+chat("uz_s_sovchi_3", "Nilufar", "N", "sevgi", "Nilufar: «Kun bo'yi o'yin o'ynaysizmi?» 3-qism 😂 Yozishma · Переписка с Нилуфар", """
+< Salom, Sardor. Oyim aytdi, siz kun bo'yi o'yin o'ynarkansiz :eyes:
+> Salom! Yo'q, men dasturchiman. Ishlayman :sweat:
+< Dadangiz «kechasi ham» dedi-ku
+> Dadam o'zi o'ynaydi. Men faqat yutaman :smile:
+< :laugh: Mayli. Bitta savol: osh qila olasizmi?
+> Yo'q…
+< Yaxshi. Men ham qila olmayman :love:
+> Unda kim qiladi?
+< Ikkala onamiz :rofl:
+""", """
+— Привет, Сардор. Мама сказала, вы весь день в игры играете 👀
+— Привет! Нет, я программист. Работаю 😅
+— Ваш папа же сказал «и ночью тоже»
+— Папа сам играет. Я только выигрываю 🙂
+— 😆 Ладно. Один вопрос: плов готовить умеете?
+— Нет…
+— Хорошо. Я тоже не умею 😍
+— А кто тогда будет готовить?
+— Обе наши мамы 🤣
+""", hero="sardor", theme="ornament", ask=OXIRI, prev="uz_s_sovchi_2")
+
+# 4. Папин новый телефон (2 части) — семейный чат, новогодний подарок
+chat("uz_s_tel_1", "Oila guruhi", "O", "guruh", "Oila guruhi: «Dadam yangi telefon oldi» 1-qism 😂 Yozishma · Семейный чат", """
+<Dadam> Hammaga salom! Yangi yil sovg'asi — yangi telefon oldim :ok:
+<Oyim> Tabriklaymiz! Faqat ovozli xabar yubormang, yozing
+<Dadam> Yaxshi
+<Dadam> [voice 0:47]
+<Oyim> :sweat:
+<Akam> Dada, kamerangiz yonib turibdi
+<Dadam> Qayerda?
+<Singlim> Dada, siz jonli efirdasiz :eyes:
+<Dadam> Efir nima?
+> Dada, sizni hozir 300 kishi ko'ryapti :sweat:
+""", """
+Папа: — Всем привет! Подарок на Новый год — купил новый телефон 👌
+Мама: — Поздравляем! Только голосовые не отправляйте, пишите
+Папа: — Хорошо
+Папа: — [голосовое 0:47]
+Мама: — 😅
+Брат: — Пап, у вас камера горит
+Папа: — Где?
+Сестрёнка: — Пап, вы в прямом эфире 👀
+Папа: — Что такое эфир?
+Я: — Пап, вас сейчас смотрят 300 человек 😅
+""", hero="sardor", theme="night", ask=DAVOMI, latin=True)   # latin: «[voice 0:47]» не переводить в кириллицу
+
+chat("uz_s_tel_2", "Oila guruhi", "O", "guruh", "Oila guruhi: «Dadam mashhur bo'ldi» 2-qism 😂 Yozishma · Семейный чат", """
+<Singlim> Dadamning videosini 50 ming kishi ko'ribdi! :eyes:
+<Oyim> Qaysi video?
+<Akam> Kechagi jonli efir. Dadam 1 soat telefonga «Alo? Alo?» degan :rofl:
+<Dadam> Men sizlarga qo'ng'iroq qilgan edim-ku
+> Dada, sizga 2 ming kishi obuna bo'libdi :laugh:
+<Dadam> Ularga nima deyman?
+<Oyim> Hech narsa demang!
+<Dadam> Kech. Bugun soat 8 da yana efir :smile:
+<Oyim> Nima haqida?!
+<Dadam> «Alo, alo — 2-qism» :rofl:
+""", """
+Сестрёнка: — Папино видео посмотрели 50 тысяч человек! 👀
+Мама: — Какое видео?
+Брат: — Вчерашний эфир. Папа час говорил в телефон «Алло? Алло?» 🤣
+Папа: — Я же вам звонил
+Я: — Пап, на вас подписались 2 тысячи человек 😆
+Папа: — Что мне им сказать?
+Мама: — Ничего не говорите!
+Папа: — Поздно. Сегодня в 8 снова эфир 🙂
+Мама: — О чём?!
+Папа: — «Алло, алло — 2-я часть» 🤣
+""", hero="sardor", theme="night", ask=OXIRI, prev="uz_s_tel_1")
+
+SERIES = [["uz_s_mushuk_1", "uz_s_mushuk_2", "uz_s_mushuk_3"], ["uz_s_wifi_1", "uz_s_wifi_2"],
+          ["uz_s_sovchi_1", "uz_s_sovchi_2", "uz_s_sovchi_3"], ["uz_s_tel_1", "uz_s_tel_2"]]
+SERIES_KEYS = [k for s in SERIES for k in s]
+assert all(k in CHATS for k in SERIES_KEYS) and not set(SERIES_KEYS) & set(ORDER)
+for _s in SERIES:
+    assert all(len(CHATS[k]["msgs"]) == len(CHATS[k]["ru"]) for k in _s), _s
