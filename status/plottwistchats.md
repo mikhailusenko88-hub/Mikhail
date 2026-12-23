@@ -1,30 +1,27 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-23 06:09 UTC
+Проверено: 2026-12-23 13:56 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
-- RSS: попыток 2, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 30 шт., HTTP 200
-- 2 нед. назад · ? ·  · Brazil vs Indonesia vs Mexico 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #17 · LnX0UVPeMAo
-- 3 нед. назад · ? ·  · GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race · nyzNyN9CITY
-- 3 нед. назад · ? ·  · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
-- 1 мес. назад · ? ·  · Germany vs Korea vs Pakistan 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #43 · N2O-k9tb6sU
-- 1 мес. назад · ? ·  · USA vs Indonesia vs Germany 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #23 · EVCXBjTSO-k
-- 1 мес. назад · ? ·  · MEGA TRACK 🔥 Russia vs Türkiye vs Poland… 7 of 24 Lose a Life | Country Marble Race #22 · 0OizaWNrguU
-- 1 мес. назад · ? ·  · India vs Saudi Arabia vs Guatemala… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #21 · z25qiEHcZEo
-- 1 мес. назад · ? ·  · France vs Pakistan vs Italy ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #20 · OHjscgPCoE0
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Mexico vs UK vs Nigeria | Country Marble Survival #19 · Irmkldu-qyI
-- 1 мес. назад · ? ·  · Vietnam vs Spain vs Argentina… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #18 · D2uhvl_bFqg
-- 1 мес. назад · ? ·  · Brazil vs Ukraine vs Myanmar ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #17 · 4Gd_lxP6x0U
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Thailand vs Poland vs Malaysia | Country Marble Survival #16 · y48he5TuhAA
-- 1 мес. назад · ? ·  · Indonesia vs Türkiye vs Saudi Arabia… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #15 · gLHFY4oVj9s
-- 1 мес. назад · ? ·  · Thailand vs Korea vs Algeria ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #14 · wBim2xVGDhw
-- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ India vs Spain vs Colombia | Country Marble Survival #13 · xs-nnApDH_U
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-23 10:51 · 208 просм. · “On my wallet. She's always in there” 💀😂 | Funniest Texting Fails #shorts · PWWdRm7yFQw
+- 2026-12-23 01:27 · 200 просм. · “It's having a better week than me” 💀😂 | Funniest Texting Fails #shorts · ZkT364PMKg8
+- 2026-12-22 21:37 · 302 просм. · “All 400. Took me all night” 💀😂 | Funniest Texting Fails #shorts · mSCUWHihhnA
+- 2026-12-22 10:52 · 2106 просм. · “Then why did your mom just open it?” 💀😂 | Funniest Texting Fails #shorts · h4f-Q7yr6Jw
+- 2026-12-22 01:27 · 1517 просм. · “It was a test. You failed” 💀😂 | Funniest Texting Fails #shorts · fuVmyqJbGcc
+- 2026-12-21 21:23 · 1235 просм. · “It's a gym now. Bring a mat” 💀😂 | Funniest Texting Fails #shorts · WnXK-SFCUuw
+- 2026-12-21 10:52 · 1001 просм. · “Sea air. Doctor's orders” 💀😂 | Funniest Texting Fails #shorts · rhXIiP9ZTFI
+- 2026-12-21 01:27 · 1039 просм. · “Then who's been giving me snacks?” 💀😂 | Funniest Texting Fails #shorts · zyNTWnn_Nkw
+- 2026-12-20 21:22 · 2848 просм. · “Sorry, wrong son” 💀😂 | Funniest Texting Fails #shorts · 7AS4cMJFH6w
+- 2026-12-20 10:59 · 1142 просм. · 'I ate all my veggies' — the dog snitched 😂 #shorts · 1jvFb8YrsAs
+- 2026-12-20 01:26 · 1009 просм. · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
+- 2026-12-19 21:21 · 1005 просм. · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
+- 2026-12-19 10:51 · 1187 просм. · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
+- 2026-12-19 01:26 · 20 просм. · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw
+- 2026-12-18 21:21 · 1124 просм. · I sent Mom a screenshot of her own message 💀 #shorts · EkCyJrC26TE
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · “On my wallet. She's always in there” 💀😂 | Funniest Texting Fails #shorts · PWWdRm7yFQw
 - ? · “It's having a better week than me” 💀😂 | Funniest Texting Fails #shorts · ZkT364PMKg8
 - ? · “All 400. Took me all night” 💀😂 | Funniest Texting Fails #shorts · mSCUWHihhnA
 - ? · “Then why did your mom just open it?” 💀😂 | Funniest Texting Fails #shorts · h4f-Q7yr6Jw
@@ -54,4 +51,3 @@
 - ? · Neighbor fed my cat for a week… plot twist 😳 #shorts · 04do0vmz4L4
 - ? · Mom called me 4 times… for THIS 😳 #shorts · NdWbHfTXX48
 - ? · Ugly sweater party… she picked my BEST sweater 💀 #shorts · Ja1q_gLPK3g
-- ? · My son sold homework answers… even the teacher bought 💀 #shorts · M_gwq3y7q5s
