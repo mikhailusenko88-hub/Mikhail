@@ -8,7 +8,8 @@
   "tr_anne_fasulye",
   "tr_abla_bulusma",
   "tr_baba_yapayzeka",
-  "tr_kayinvalide_ziyaret"
+  "tr_kayinvalide_ziyaret",
+  "tr_anne_sinav"
  ],
  "history": [
   {
@@ -100,6 +101,16 @@
    "title": "Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
    "pl": true,
    "at": "2026-12-22 20:21 МСК"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 1,
+   "key": "tr_anne_sinav",
+   "no": 10,
+   "link": "https://youtube.com/shorts/MFVgyw9sNlc",
+   "title": "Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-23 12:21 МСК"
   }
  ]
 }

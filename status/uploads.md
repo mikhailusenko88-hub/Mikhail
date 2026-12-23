@@ -7,3 +7,4 @@
 | 2026-12-22 | 1 | №7 | tr_abla_bulusma | https://youtube.com/shorts/ApDbp7lTwg4 | public |
 | 2026-12-22 | 2 | №8 | tr_baba_yapayzeka | https://youtube.com/shorts/7dDdODEQLIQ | public |
 | 2026-12-22 | 3 | №9 | tr_kayinvalide_ziyaret | https://youtube.com/shorts/q7gBt3XTHek | public |
+| 2026-12-23 | 1 | №10 | tr_anne_sinav | https://youtube.com/shorts/MFVgyw9sNlc | public |

@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-22 слот 3: переписка №9 tr_kayinvalide_ziyaret https://youtube.com/shorts/q7gBt3XTHek, за 36 с
+ВЫЛОЖЕНО 2026-12-23 слот 1: переписка №10 tr_anne_sinav https://youtube.com/shorts/MFVgyw9sNlc, за 30 с
 
 {
- "title": "Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
- "description": "Kayınvalidem ile mesajlaşma 🙂\n\n— Zeynep, cumartesi size geliyorum 🙂\n— Hoş gelirsiniz anne 🙂\n— Bir gece kalırım\n— Tabii\n— Belki iki\n— Olur...\n— Emre'nin dedesi de geliyor, o bir hafta kalır\n— Anne, bizim ev 1+1 😅\n— Sığarız kızım. Eskiden 8 kişi bir odada kalırdık 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts",
+ "description": "Annem ile mesajlaşma 🙂\n\n— Can, sınav sonucu açıklandı mı?\n— Açıklandı anne\n— Kaç?\n— Teyzemin oğlundan 5 puan fazla 😍\n— Aferin! Kaç peki?\n— 20 😅\n— Teyzene söyleme. Ben de söylemem 🙂\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:45 режим publish, событие workflow_dispatch
-20:20:45 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:49   переписка tr_kayinvalide_ziyaret: 9 сообщений, ролик 24.0 с
-20:21:18 переписка №9 tr_kayinvalide_ziyaret отрендерена за 33 с (2.0 МБ)
-20:21:20 YouTube: https://youtube.com/shorts/q7gBt3XTHek
-20:21:21 в плейлисте
-20:21:21 статус: public uploaded
+12:20:38 режим publish, событие workflow_dispatch
+12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:41   переписка tr_anne_sinav: 7 сообщений, ролик 18.5 с
+12:21:05 переписка №10 tr_anne_sinav отрендерена за 27 с (2.4 МБ)
+12:21:07 YouTube: https://youtube.com/shorts/MFVgyw9sNlc
+12:21:09 в плейлисте
+12:21:09 статус: public uploaded
