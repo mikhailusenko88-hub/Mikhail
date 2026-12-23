@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-23 слот 2: переписка №67 uz_qaynona_3kun https://youtube.com/shorts/6AyCdrHPXXo, за 58 с
+ВЫЛОЖЕНО 2026-12-23 слот 3: переписка №68 uz_kuyov_televizor https://youtube.com/shorts/vpRgrggeK-M, за 57 с
 
 {
- "title": "Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nQaynonam bilan yozishma 🙂\n\n— Kuyov bola, Yangi yilda qaysi kuni kelasizlar?\n— 1-yanvarda, oyijon\n— Yaxshi. 31-da ham kelinglar\n— Ikkalasida ham?\n— 2-sida ham 🙂\n— Oyijon, bu 3 kun-ku 👀\n— Uzoqdan kelasizlar, charchab qolasizlar-da 🙂\n\nПереписка (перевод):\n— Зятёк, в какой день на Новый год приедете?\n— 1 января, мама\n— Хорошо. И 31-го приезжайте\n— И туда, и туда?\n— И 2-го тоже 🙂\n— Мама, это же 3 дня 👀\n— Вы же издалека, устанете 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts",
+ "description": "Qaynonam bilan yozishma 🙂\n\n— Kuyov bola, televizor ishlamayapti\n— Rozetkaga ulanganmi, oyijon?\n— Ha\n— Pultda batareya bormi?\n— Bor\n— Voy, kechirasiz, pultni teskari ushlab turgan ekanman 😅\n— Rahmat, kuyov bola! Siz boʻlmasangiz nima qilardim ❤️\n\nПереписка (перевод):\n— Зятёк, телевизор не работает\n— В розетку включён, мама?\n— Да\n— В пульте батарейки есть?\n— Есть\n— Ой, простите, я пульт вверх ногами держала 😅\n— Спасибо, зятёк! Что бы я без вас делала ❤️\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:32 режим publish, событие workflow_dispatch
-16:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:06 комментарии: роликов просмотрено: 15, комментариев: 140
-16:36:07 комментариев новых: 38, просьб: 0
-16:36:09   переписка uz_qaynona_3kun: 7 сообщений, ролик 18.4 с
-16:36:26 переписка uz_qaynona_3kun отрендерена за 19 с
-16:36:26 переписка №67: uz_qaynona_3kun (chat/uz_qaynona_3kun.mp4, 1.4 МБ)
-16:36:28 YouTube: https://youtube.com/shorts/6AyCdrHPXXo
-16:36:30 в плейлисте
-16:36:30 статус: public uploaded
+19:35:33 режим publish, событие workflow_dispatch
+19:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:10 комментарии: роликов просмотрено: 15, комментариев: 121
+19:36:10 комментариев новых: 11, просьб: 0
+19:36:13   переписка uz_kuyov_televizor: 7 сообщений, ролик 19.0 с
+19:36:27 переписка uz_kuyov_televizor отрендерена за 17 с
+19:36:27 переписка №68: uz_kuyov_televizor (chat/uz_kuyov_televizor.mp4, 1.7 МБ)
+19:36:29 YouTube: https://youtube.com/shorts/vpRgrggeK-M
+19:36:30 в плейлисте
+19:36:30 статус: public uploaded

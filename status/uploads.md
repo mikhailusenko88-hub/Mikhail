@@ -158,3 +158,4 @@
 | 2026-12-23 | 4 | chat №65 | uz_qoshni_mastava | https://youtube.com/shorts/UhC8xVbsPJo | public |
 | 2026-12-23 | 1 | chat №66 | uz_dost_sartarosh | https://youtube.com/shorts/OGFFFiGZj-g | public |
 | 2026-12-23 | 2 | chat №67 | uz_qaynona_3kun | https://youtube.com/shorts/6AyCdrHPXXo | public |
+| 2026-12-23 | 3 | chat №68 | uz_kuyov_televizor | https://youtube.com/shorts/vpRgrggeK-M | public |
