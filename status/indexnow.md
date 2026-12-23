@@ -1,3 +1,10 @@
+# IndexNow — 2026-12-23 10:14 UTC, коммит 9b7f575
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (0) из 35 изменённых файлов; без изменений по сути (только ?v=): 0
+- отправлять нечего (изменились не страницы)
+
+---
+
 # IndexNow — 2026-12-23 09:34 UTC, коммит 4d7b7d5
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (17) из 21 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -427,17 +434,5 @@
   … и ещё 93
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-08 09:17 UTC, коммит e6dbebf
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (2) из 162 изменённых файлов; без изменений по сути (только ?v=): 130
-  https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/stati/stena-za-televizorom-rejki/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
 }
