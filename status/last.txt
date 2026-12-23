@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-23 слот 1: переписка №66 uz_dost_sartarosh https://youtube.com/shorts/OGFFFiGZj-g, за 108 с
+ВЫЛОЖЕНО 2026-12-23 слот 2: переписка №67 uz_qaynona_3kun https://youtube.com/shorts/6AyCdrHPXXo, за 58 с
 
 {
- "title": "«Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nDoʻstim bilan yozishma 🙂\n\n— Sartaroshga borib, «ozgina olib tashla» dedim\n— Xoʻsh?\n— 📷\n— Ozgina qolibdi-ku 🤣\n— Toʻyga 2 kun qoldi 😅\n— Doʻppi kiyasan 🙂\n\nПереписка (перевод):\n— Пошёл к парикмахеру, сказал «сними немного»\n— И?\n— 📷\n— Немного и осталось 🤣\n— До свадьбы 2 дня 😅\n— Наденешь тюбетейку 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nQaynonam bilan yozishma 🙂\n\n— Kuyov bola, Yangi yilda qaysi kuni kelasizlar?\n— 1-yanvarda, oyijon\n— Yaxshi. 31-da ham kelinglar\n— Ikkalasida ham?\n— 2-sida ham 🙂\n— Oyijon, bu 3 kun-ku 👀\n— Uzoqdan kelasizlar, charchab qolasizlar-da 🙂\n\nПереписка (перевод):\n— Зятёк, в какой день на Новый год приедете?\n— 1 января, мама\n— Хорошо. И 31-го приезжайте\n— И туда, и туда?\n— И 2-го тоже 🙂\n— Мама, это же 3 дня 👀\n— Вы же издалека, устанете 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:36:00 режим publish, событие workflow_dispatch
-13:36:01 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:37:26 комментарии: 5 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-13:37:30   переписка uz_dost_sartarosh: 6 сообщений, ролик 13.7 с
-13:37:45 переписка uz_dost_sartarosh отрендерена за 19 с
-13:37:45 переписка №66: uz_dost_sartarosh (chat/uz_dost_sartarosh.mp4, 2.6 МБ)
-13:37:47 YouTube: https://youtube.com/shorts/OGFFFiGZj-g
-13:37:48 в плейлисте
-13:37:48 статус: public uploaded
+16:35:32 режим publish, событие workflow_dispatch
+16:35:32 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:06 комментарии: роликов просмотрено: 15, комментариев: 140
+16:36:07 комментариев новых: 38, просьб: 0
+16:36:09   переписка uz_qaynona_3kun: 7 сообщений, ролик 18.4 с
+16:36:26 переписка uz_qaynona_3kun отрендерена за 19 с
+16:36:26 переписка №67: uz_qaynona_3kun (chat/uz_qaynona_3kun.mp4, 1.4 МБ)
+16:36:28 YouTube: https://youtube.com/shorts/6AyCdrHPXXo
+16:36:30 в плейлисте
+16:36:30 статус: public uploaded

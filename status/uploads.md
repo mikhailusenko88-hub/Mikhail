@@ -157,3 +157,4 @@
 | 2026-12-22 | 3 | chat №64 | uz_dada_pitsa | https://youtube.com/shorts/iHtbm2FV2Yw | public |
 | 2026-12-23 | 4 | chat №65 | uz_qoshni_mastava | https://youtube.com/shorts/UhC8xVbsPJo | public |
 | 2026-12-23 | 1 | chat №66 | uz_dost_sartarosh | https://youtube.com/shorts/OGFFFiGZj-g | public |
+| 2026-12-23 | 2 | chat №67 | uz_qaynona_3kun | https://youtube.com/shorts/6AyCdrHPXXo | public |
