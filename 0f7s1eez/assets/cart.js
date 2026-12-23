@@ -446,8 +446,22 @@ async function initShip(){
 }
 window.NDShip = { text: a => shipLast && (!a || shipLast.a === a || shipLast.mode === "cart") ? shipLast.text : "" };
 
+/* Переключатель «Панели и плинтусы | Мебель на заказ» (23.12.2026, Михаил: «вернёшься в это — мебельный раздел исчезает»).
+   Пока раздел /mebel/ открыт только по прямой ссылке, строку видит лишь тот, кто в нём уже был (метку nd_mebel ставит mebel/app.js).
+   Когда раздел откроем всем — вписать строку в HTML (build.py), тогда этот код сам ничего не добавит. */
+function mebelSwitch(){
+  let was = null; try { was = localStorage.getItem("nd_mebel"); } catch (e) {}
+  const top = document.querySelector("header.top"); if (!was || !top || document.querySelector(".mb-sw")) return;
+  const c = document.createElement("style");
+  c.textContent = ".mb-sw{display:flex;border-bottom:1px solid var(--line,#d9dce3);background:var(--paper,#fff)}.mb-sw .wrap{display:flex;gap:22px;width:100%}.mb-sw a{padding:11px 0 9px;font-size:15px;line-height:1.5;color:var(--muted,#5b6067);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}.mb-sw a[aria-current]{color:var(--ink,#26292e);font-weight:600;border-bottom-color:var(--ink,#26292e)}";
+  document.head.appendChild(c);
+  const d = document.createElement("div"); d.className = "mb-sw";
+  d.innerHTML = '<nav class="wrap" aria-label="Разделы магазина"><a href="/" aria-current="true">Панели и плинтусы</a><a href="/mebel/">Мебель на заказ</a></nav>';
+  top.after(d);
+}
+
 function start(){
-  paint(); syncAll();
+  mebelSwitch(); paint(); syncAll();
   if (box) { render(); initForm(); prices(); }
   initShip();
 }
