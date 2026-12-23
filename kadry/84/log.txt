@@ -1,0 +1,7 @@
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:04] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:06] страница: Failed to load resource: the server responded with a status of 404 (Not Found)
+[00:06] страница готова; видеокарта: ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)
+[00:06] серия принята: {"ok":true,"series":"Кот Барсик","episode":84,"title":"Почему коты любят коробки?!","scenes":6,"errors":[],"unknownWords":[],"unknownObjects":[],"unknownNames":[],"probe":["Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}","Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}","Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}","Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}","Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"]}
+[00:35] ИТОГ кадры {"ok":true,"list":["k_00_ob.jpg","k_00_4.jpg","k_00_8.jpg","k_00_13.jpg","k_00_19.jpg","k_01_ob.jpg","k_01_8.jpg","k_01_19.jpg","k_01_30.jpg","k_01_44.jpg","k_02_ob.jpg","k_02_10.jpg","k_02_22.jpg","k_02_35.jpg","k_02_51.jpg"]}
