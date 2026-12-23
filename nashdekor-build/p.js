@@ -65,8 +65,45 @@ async function loadCatalog(){
 }
 const stockText = q => q > 0 ? `В наличии: ${fmt(q)} шт` : "Под заказ, 3–4 недели";
 
+/* ---------- заявка → CRM: общее для страниц товаров и для разделов, статей, доставки ---------- */
+const LEAD_API = "https://crm.nashdekor.ru/api/lead";
+const WHO = {"Дизайнер": "designer", "Компания, объект": "company", "Ремонтная бригада": "company"};
+const SHOP = P.shop || {};
+const MSG = () => [SHOP.max && `<a href="${SHOP.max}?start=site" target="_blank" rel="noopener" data-max>MAX</a>`, SHOP.telegram && `<a href="${SHOP.telegram}?start=site" target="_blank" rel="noopener" data-tg>Telegram</a>`].filter(Boolean).join(" или ") || "чат на сайте";   // ?start=site — в статистике бота видно, что пришли с сайта (17.11)   // боты «Наш декор» (Telegram с 17.11); личный Telegram убран
+/* Форма внизу разделов, статей, доставки и оплаты (без товара). До 23.12.2026 её никто не обрабатывал: в режиме списка скрипт
+   заканчивался раньше обработчика, страница перезагружалась, заявка терялась. */
+function listForm(){
+  const f = $("leadForm"); if (!f) return;
+  const page = location.pathname, key = page.split("/").filter(Boolean).pop() || "page", h1 = document.querySelector("h1");
+  f.addEventListener("focusin", () => hit("form", key));
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const name = $("lName").value.trim(), contact = $("lContact").value.trim(), err = $("lErr"), btn = $("lSend"), done = $("lDone");
+    if (!name || !contact) { err.textContent = "Укажите имя и телефон или ник в мессенджере — по ним мы ответим."; err.hidden = false; return; }
+    if (!$("lAgree").checked) { err.textContent = "Отметьте согласие на обработку персональных данных."; err.hidden = false; return; }
+    err.hidden = true;
+    const lead = { name, contact, email: $("lEmail") ? $("lEmail").value.trim() : "", who: $("lWho") ? $("lWho").value : "",
+      message: [$("lMsg").value.trim(), window.NDShip ? NDShip.text() : "", "Со страницы: " + (h1 ? h1.textContent.trim().slice(0, 120) + " " : "") + page].filter(Boolean).join("\n"),
+      calc: "", total: 0, consentAt: new Date().toISOString(), consentVersion: "2026-11-23", intent: "lead" };
+    btn.disabled = true; btn.textContent = "Отправляем…";
+    let saved = false; try { saved = await sendLead(lead); } catch (x) { saved = false; }
+    btn.disabled = false; btn.textContent = "Отправить заявку"; done.hidden = false;
+    if (saved) {
+      done.innerHTML = `<div class="ok" role="status"><b id="lThanks"></b>Мы ответим в рабочее время.<p>Свяжемся с вами:<br><span id="lTo" style="white-space:nowrap;font-weight:600"></span></p><p>Если в номере ошибка — отправьте ещё раз или напишите нам в ${MSG()}.</p></div>`;
+      $("lThanks").textContent = `Спасибо, ${name}! Заявка отправлена. `; $("lTo").textContent = contact; f.reset();
+      done.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      hit("lead", key); hitSend();
+    } else {
+      done.innerHTML = `<div class="stack" style="gap:8px"><div class="err">Форма сейчас не отправляется. Скопируйте текст заявки и пришлите его в ${MSG()}.</div><pre class="copy" id="lText"></pre><button class="btn sm" type="button" id="lCopy">Копировать заявку</button></div>`;
+      $("lText").textContent = `Заявка: ${name}, ${contact}${lead.email ? ", " + lead.email : ""}\n${lead.message}`; $("lCopy").onclick = ev => copy($("lText").textContent, ev.currentTarget);
+      hit("leadfail", key);
+    }
+  });
+}
+
 /* ================= режим списка (страница раздела) ================= */
 if (P.list) {
+  listForm();
   loadCatalog().then(items => {
     if (!items) return;
     document.querySelectorAll("[data-p]").forEach(el => {
@@ -470,7 +507,6 @@ $("qBox").addEventListener("click", () => { qty = Math.max(X.b, Math.ceil(qty / 
 $("qty").addEventListener("input", () => { qty = Math.min(9999, Math.max(1, parseInt($("qty").value) || 1)); renderQty(); });
 
 /* ---------- заявка или заказ на этот товар → CRM ---------- */
-const LEAD_API = "https://crm.nashdekor.ru/api/lead";
 let mode = "lead";                                   // lead — узнать цену/срок; buy — оформить заказ; call — перезвоните
 const BTN = { lead: "Отправить заявку", buy: "Отправить заказ", call: "Заказать звонок" };
 function setMode(m){
@@ -493,9 +529,6 @@ function shipUI(){ const d = document.querySelector('input[name="ship"]:checked'
 if ($("oMode")) { $("oMode").setAttribute("role", "group"); document.querySelectorAll("#oMode [data-m]").forEach(b => { b.removeAttribute("role"); b.removeAttribute("aria-selected"); b.setAttribute("aria-pressed", b.classList.contains("on")); }); }
 document.querySelectorAll("#oMode [data-m]").forEach(b => b.addEventListener("click", () => { setMode(b.dataset.m); hit("item", X.a, "ask"); }));
 document.querySelectorAll('input[name="ship"]').forEach(r => r.addEventListener("change", shipUI));
-const WHO = {"Дизайнер": "designer", "Компания, объект": "company", "Ремонтная бригада": "company"};
-const SHOP = P.shop || {};
-const MSG = () => [SHOP.max && `<a href="${SHOP.max}?start=site" target="_blank" rel="noopener" data-max>MAX</a>`, SHOP.telegram && `<a href="${SHOP.telegram}?start=site" target="_blank" rel="noopener" data-tg>Telegram</a>`].filter(Boolean).join(" или ") || "чат на сайте";   // ?start=site — в статистике бота видно, что пришли с сайта (17.11)   // боты «Наш декор» (Telegram с 17.11); личный Telegram убран
 function orderText(){
   const sum = qty * price();
   const w = wall.used && wall.pcs === qty && wall.W && wall.H ? `\nСтена ${wall.W}×${wall.H} см${wall.open ? ", проёмы " + wall.open + " м²" : ""}${wall.reserve ? ", запас 10%" : ""}` : "";
