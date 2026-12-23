@@ -42,3 +42,4 @@
 | 2026-12-22 | 2 | №42 | hi_y_fees | https://youtube.com/shorts/CL2JE1iDCig | public |
 | 2026-12-22 | 3 | №43 | hi_y_late | https://youtube.com/shorts/rOT6CyR5A-Y | public |
 | 2026-12-23 | 1 | №44 | hi_y_project | https://youtube.com/shorts/01ViGyEEqaU | public |
+| 2026-12-23 | 2 | №45 | hi_y_dp | https://youtube.com/shorts/aVROsTdOX4w | public |
