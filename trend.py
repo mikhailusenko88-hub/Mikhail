@@ -1,0 +1,431 @@
+"""trend.py — новые форматы Beautiful Shorts (24.12.2026): mode=domino | pendulum | galton.
+Запуск в GitHub Actions как ornament.py: blender -b -P trend.py -- name=<имя> mode=… [frames=1,100 | range=a-b] res=WxH samples=N
+Физика считается каждый раз с 1-го кадра (детерминированно), поэтому чистовым частям не нужен anim.npz.
+Каждый прогон пишет out/<имя>/events.json — события для звука (падения костяшек, удары о гвоздики, проходы маятников).
+"""
+import colorsys
+import json
+import math
+import os
+import sys
+
+import bpy
+import bmesh
+import numpy as np
+from mathutils import Matrix, Vector
+
+argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+A = dict(a.split("=", 1) for a in argv if "=" in a)
+NAME = A.get("name", "test")
+OUT = os.path.join("out", NAME)
+os.makedirs(OUT, exist_ok=True)
+MODE = A.get("mode", "domino")
+W, H = [int(v) for v in A.get("res", "540x960").split("x")]
+END = int(A.get("end", "300"))
+if "range" in A:
+    a_, b_ = [int(v) for v in A["range"].split("-")]
+    FR = list(range(a_, b_ + 1))
+else:
+    FR = [int(v) for v in A.get("frames", "1").split(",")]
+RNG = np.random.default_rng(int(A.get("seed", "7")))
+
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+sc.render.engine = "CYCLES"
+sc.cycles.device = "CPU"
+sc.cycles.samples = int(A.get("samples", "24"))
+sc.cycles.use_denoising = True
+try:
+    sc.cycles.denoiser = "OPENIMAGEDENOISE"
+except Exception:
+    pass
+sc.cycles.max_bounces = 6
+sc.render.resolution_x, sc.render.resolution_y = W, H
+sc.render.resolution_percentage = 100
+sc.render.fps = 30
+sc.frame_start, sc.frame_end = 1, END
+sc.render.image_settings.file_format = "JPEG"
+sc.render.image_settings.quality = 92
+try:
+    sc.view_settings.view_transform = "AgX"
+    sc.view_settings.look = "AgX - Medium High Contrast"
+except Exception:
+    pass
+sc.view_settings.exposure = float(A.get("ev", "0"))
+
+
+def hexcol(h):
+    h = h.lstrip("#")
+    c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    return tuple(((v + 0.055) / 1.055) ** 2.4 if v > 0.04045 else v / 12.92 for v in c) + (1.0,)
+
+
+def mat(name, col, rough=0.4, metal=0.0, coat=0.0, emit=None, es=0.0, trans=0.0, ior=1.45):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = col
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    b.inputs["Coat Weight"].default_value = coat
+    b.inputs["Transmission Weight"].default_value = trans
+    b.inputs["IOR"].default_value = ior
+    if emit is not None:
+        b.inputs["Emission Color"].default_value = emit
+        b.inputs["Emission Strength"].default_value = es
+    return m
+
+
+def world(top, bottom, strength=1.0):
+    w = bpy.data.worlds.new("w")
+    sc.world = w
+    w.use_nodes = True
+    nt = w.node_tree
+    bg = nt.nodes["Background"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    nt.links.new(sep.outputs["Z"], mr.inputs[0])
+    mr.inputs[1].default_value, mr.inputs[2].default_value = 0.45, 0.75
+    nt.links.new(mr.outputs[0], ramp.inputs[0])
+    ramp.color_ramp.elements[0].color = bottom
+    ramp.color_ramp.elements[1].color = top
+    nt.links.new(ramp.outputs[0], bg.inputs["Color"])
+    bg.inputs["Strength"].default_value = strength
+
+
+def area_light(loc, target, size, power, col=(1, 1, 1)):
+    ld = bpy.data.lights.new("area", "AREA")
+    ld.size = size
+    ld.energy = power
+    ld.color = col
+    o = bpy.data.objects.new("area", ld)
+    sc.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    return o
+
+
+def camera(loc, target, lens, ortho=0.0):
+    cd = bpy.data.cameras.new("cam")
+    cd.lens = lens
+    if ortho:
+        cd.type = "ORTHO"
+        cd.ortho_scale = ortho
+    cd.clip_end = 500
+    cd.sensor_fit = "VERTICAL"
+    cd.sensor_height = 24
+    o = bpy.data.objects.new("cam", cd)
+    sc.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    sc.camera = o
+    return o
+
+
+def box(name, size, loc, mats=None, matidx=None):
+    bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    for v in bm.verts:
+        v.co.x *= size[0]
+        v.co.y *= size[1]
+        v.co.z *= size[2]
+    if matidx is not None:
+        for f in bm.faces:
+            f.material_index = matidx(f.normal)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for m in mats or []:
+        me.materials.append(m)
+    o = bpy.data.objects.new(name, me)
+    sc.collection.objects.link(o)
+    o.location = loc
+    return o
+
+
+def rb_world(ts=1.0, steps=10, iters=20):
+    bpy.ops.rigidbody.world_add()
+    rw = sc.rigidbody_world
+    rw.time_scale = ts
+    rw.substeps_per_frame = steps
+    rw.solver_iterations = iters
+    rw.point_cache.frame_start, rw.point_cache.frame_end = 1, END
+    return rw
+
+
+def add_rb(o, kind="ACTIVE", shape="BOX", mass=0.1, fric=0.5, rest=0.1, damp=(0.04, 0.1), margin=0.001, kin=False):
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.rigidbody.object_add(type=kind)
+    rb = o.rigid_body
+    rb.collision_shape = shape
+    rb.mass = mass
+    rb.friction = fric
+    rb.restitution = rest
+    rb.linear_damping, rb.angular_damping = damp
+    rb.use_margin = True
+    rb.collision_margin = margin
+    rb.kinematic = kin
+    o.select_set(False)
+    return rb
+
+
+EVENTS = []
+TRACK = []        # (obj, kind, extra) — что смотреть покадрово для событий
+STATE = {}
+
+
+# ---------------------------------------------------------------- домино: волна открывает картинку
+def pic_domino(C, R):
+    """Пиксель-картинка из файла (рисуется заранее локально: tools/dom_*.json — idx R×C и цвета)."""
+    d = json.load(open(A.get("pic", f"tools/dom_cat_{C}x{R}.json")))
+    idx = np.array(d["idx"], int)
+    assert idx.shape == (R, C), idx.shape
+    return idx, d["cols"]
+
+
+def scene_domino():
+    C, R = int(A.get("cols", "24")), int(A.get("rows", "42"))
+    K5 = float(A.get("k", "5"))                         # масштаб: крупнее — волна идёт медленнее и физика устойчивее
+    dw, dt, dh = [K5 * float(A.get(a_, d_)) for a_, d_ in (("dw", "0.085"), ("dt", "0.018"), ("dh", "0.17"))]
+    sx, sy = K5 * float(A.get("sx", "0.10")), K5 * float(A.get("sy", "0.105"))
+    idx, cols = pic_domino(C, R)
+    world(hexcol(A.get("top", "#dce9f5")), hexcol(A.get("bot", "#f3f6fa")), float(A.get("wstr", "0.5")))
+    m_white = mat("dom_white", hexcol(A.get("dwhite", "#f7f4ee")), rough=0.35, coat=0.6)
+    m_pix = [mat(f"pix{k}", hexcol(c), rough=0.3, coat=0.8) for k, c in enumerate(cols)]
+    meshes = {}
+    floor = box("floor", (20 * K5, 20 * K5, 0.05 * K5), (0, 0, -0.025 * K5), [mat("floor", hexcol(A.get("floor", "#1e2638")), rough=0.55)])
+    rb_world(float(A.get("ts", "0.5")), int(A.get("steps", "20")), int(A.get("iters", "30")))
+    add_rb(floor, "PASSIVE", "BOX", fric=0.8, margin=0.002 * K5)
+    L = R * sy
+    for r in range(R):
+        for c in range(C):
+            k = int(idx[r, c])
+            x = (c - (C - 1) / 2) * sx                  # вид сверху: +x вправо, +y вверх кадра
+            y = L / 2 - r * sy                          # верхняя строка картинки — вверху кадра
+            o = box(f"d{r}_{c}", (dw, dt, dh), (x, y, dh / 2 + 0.0005),
+                    [m_white, m_pix[k]], lambda n: 1 if n.y > 0.5 else 0)
+            add_rb(o, "ACTIVE", "BOX", mass=0.08, fric=float(A.get("fric", "0.6")), rest=0.0, damp=(0.02, 0.05), margin=0.0008 * K5)
+            TRACK.append((o, "dom", (r, c)))
+    pusher = box("pusher", (C * sx + 0.2 * K5, 0.04 * K5, 0.06 * K5), (0, L / 2 + 0.06 * K5, dh * 0.85), [m_white])
+    pusher.hide_render = True
+    add_rb(pusher, "ACTIVE", "BOX", mass=1, kin=True)
+    f0 = int(A.get("push", "12"))
+    for f_, y_ in ((1, L / 2 + 0.06 * K5), (f0, L / 2 + 0.06 * K5), (f0 + 6, L / 2 - 0.03 * K5), (f0 + 40, L / 2 - 0.03 * K5)):
+        pusher.location.y = y_
+        pusher.keyframe_insert("location", index=1, frame=f_)
+    area_light((-2.5 * K5, 1.5 * K5, 3.0 * K5), (0, 0, 0), 2.5 * K5, float(A.get("kpow", "700")) * K5 * K5)
+    area_light((2.5 * K5, -1.0 * K5, 4.0 * K5), (0, 0, 0), 5.0 * K5, float(A.get("fpow", "250")) * K5 * K5)
+    # вид строго сверху, ортографический: стоящие костяшки видны только торцом, цветная грань — лишь после падения
+    camera((0, 0.001, 30 * K5), (0, 0, 0), 50, ortho=float(A.get("oscale", str(L * 1.06 + 0.4 * K5))))
+    STATE["dom_fallen"] = set()
+
+
+# ---------------------------------------------------------------- маятниковая волна
+def scene_pendulum():
+    N = int(A.get("n", "15"))
+    G = float(A.get("cycle", "15"))                     # через G секунд все снова в одну линию
+    k0 = int(A.get("k0", "12"))
+    amp = math.radians(float(A.get("amp", "24")))
+    Z0 = float(A.get("z0", "0.9"))
+    sp = float(A.get("sp", "0.075"))
+    world(hexcol(A.get("top", "#1c2a44")), hexcol(A.get("bot", "#3a5378")), float(A.get("wstr", "0.6")))
+    m_bar = mat("bar", hexcol("#c9a46a"), rough=0.25, metal=1.0)
+    m_str = mat("str", hexcol("#e8e8e8"), rough=0.4)
+    floor = box("floor", (10, 10, 0.02), (0, 0, -0.01), [mat("floor", hexcol(A.get("floor", "#2b3d5c")), rough=0.5, coat=0.3)])
+    length = (N - 1) * sp
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.012, depth=length + 0.16, location=(length / 2, 0, Z0), rotation=(0, math.pi / 2, 0))
+    bpy.context.active_object.data.materials.append(m_bar)
+    for sx_ in (-0.08, length + 0.08):                  # стойки
+        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.01, depth=Z0, location=(sx_, 0, Z0 / 2))
+        bpy.context.active_object.data.materials.append(m_bar)
+    STATE["pend"] = []
+    for n in range(N):
+        T = G / (k0 + n)
+        Ln = 9.81 * (T / (2 * math.pi)) ** 2
+        hue = n / N
+        rgb = colorsys.hsv_to_rgb(hue * 0.85, 0.75, 1.0)
+        col = tuple(((v + 0.055) / 1.055) ** 2.4 for v in rgb) + (1.0,)
+        mb = mat(f"ball{n}", col, rough=0.08, coat=1.0, emit=col, es=float(A.get("bglow", "0.6")))
+        piv = bpy.data.objects.new(f"piv{n}", None)
+        sc.collection.objects.link(piv)
+        piv.location = (n * sp, 0, Z0)
+        bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.0012, depth=Ln, location=(0, 0, 0))
+        s_ = bpy.context.active_object
+        s_.data.materials.append(m_str)
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=float(A.get("br", "0.028")), location=(0, 0, 0))
+        b_ = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        b_.data.materials.append(mb)
+        s_.parent = piv
+        s_.location = (0, 0, -Ln / 2)
+        b_.parent = piv
+        b_.location = (0, 0, -Ln)
+        for f in range(1, END + 1):
+            t = (f - 1) / 30.0
+            piv.rotation_euler = (amp * math.cos(2 * math.pi * t / T), 0, 0)
+            piv.keyframe_insert("rotation_euler", index=0, frame=f)
+        STATE["pend"].append((n, T, Ln))
+        m_ = 0                                             # проходы через центр — ноты
+        while True:
+            tc = T / 4 + m_ * T / 2
+            if tc * 30 + 1 > END:
+                break
+            EVENTS.append([round(tc * 30 + 1, 2), "pass", n])
+            m_ += 1
+    area_light((-0.6, -1.0, 1.8), (length / 2, 0, 0.5), 2.0, float(A.get("kpow", "120")))
+    area_light((length + 0.8, -0.4, 1.2), (length / 2, 0, 0.5), 1.5, float(A.get("fpow", "60")), (0.8, 0.85, 1.0))
+    camera((float(A.get("camx", "-0.55")), float(A.get("camy", "-0.75")), float(A.get("camz", "1.25"))),
+           (float(A.get("tgx", "0.55")), 0, float(A.get("tgz", "0.45"))), float(A.get("lens", "28")))
+
+
+# ---------------------------------------------------------------- плинко (доска Гальтона)
+def scene_galton():
+    br = float(A.get("br", "0.02"))
+    pr = float(A.get("pr", "0.011"))
+    gx, gz = float(A.get("gx", "0.11")), float(A.get("gz", "0.095"))
+    rows = int(A.get("prow", "12"))
+    nb = int(A.get("balls", "240"))
+    world(hexcol(A.get("top", "#cfe3f7")), hexcol(A.get("bot", "#f6f8fb")), float(A.get("wstr", "1.0")))
+    m_board = mat("board", hexcol(A.get("board", "#fbfaf7")), rough=0.5)
+    m_peg = mat("peg", hexcol("#d8b25a"), rough=0.18, metal=1.0)
+    m_div = mat("div", hexcol("#b9cfe6"), rough=0.1, coat=1.0)
+    rb_world(float(A.get("ts", "0.8")), int(A.get("steps", "25")), int(A.get("iters", "25")))
+    zpeg0 = float(A.get("zpeg0", "0.95"))                 # нижний ряд гвоздиков
+    ztop = zpeg0 + (rows - 1) * gz
+    wid = (rows + 1) * gx
+    back = box("back", (wid + 0.16, 0.02, ztop + 0.9), (0, br + 0.012, (ztop + 0.9) / 2), [m_board])
+    add_rb(back, "PASSIVE", "BOX", fric=0.1, rest=0.2)
+    front = box("front", (wid + 0.16, 0.02, ztop + 0.9), (0, -br - 0.012, (ztop + 0.9) / 2), [m_board])
+    front.hide_render = True
+    add_rb(front, "PASSIVE", "BOX", fric=0.1, rest=0.2)
+    floor = box("floor", (wid + 0.2, 0.12, 0.04), (0, 0, -0.02), [m_div])
+    add_rb(floor, "PASSIVE", "BOX", fric=0.4, rest=0.1)
+    for sx_ in (-1, 1):
+        wl = box(f"wall{sx_}", (0.03, 0.1, ztop + 0.9), (sx_ * (wid / 2 + 0.015), 0, (ztop + 0.9) / 2), [m_div])
+        add_rb(wl, "PASSIVE", "BOX", fric=0.1, rest=0.2)
+    for r in range(rows):                                # гвоздики треугольником: верхний ряд узкий
+        z = ztop - r * gz
+        n = r + 3
+        for j in range(n):
+            x = (j - (n - 1) / 2) * gx
+            bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=pr, depth=2 * br + 0.022, location=(x, 0, z), rotation=(math.pi / 2, 0, 0))
+            p = bpy.context.active_object
+            p.data.materials.append(m_peg)
+            add_rb(p, "PASSIVE", "CYLINDER", fric=0.1, rest=float(A.get("prest", "0.45")))
+    nbins = rows + 1
+    zb_top = zpeg0 - gz * 0.6
+    for j in range(nbins + 1):                           # перегородки корзин
+        x = (j - nbins / 2) * gx
+        d_ = box(f"div{j}", (0.008, 2 * br + 0.02, zb_top), (x, 0, zb_top / 2), [m_div])
+        add_rb(d_, "PASSIVE", "BOX", fric=0.1, rest=0.1)
+    zf = ztop + 0.12                                      # воронка над верхним рядом
+    for sx_ in (-1, 1):
+        L_ = 0.75
+        ang = math.radians(32)
+        cx_ = sx_ * (4.0 * br + L_ / 2 * math.cos(ang))
+        cz_ = zf + L_ / 2 * math.sin(ang)
+        fw = box(f"fun{sx_}", (L_, 2 * br + 0.02, 0.016), (cx_, 0, cz_), [m_div])
+        fw.rotation_euler = (0, -sx_ * ang, 0)
+        add_rb(fw, "PASSIVE", "BOX", fric=0.05, rest=0.1)
+    gate = box("gate", (0.24, 2 * br + 0.02, 0.016), (0, 0, zf - 0.01), [m_div])
+    add_rb(gate, "ACTIVE", "BOX", mass=1, kin=True)
+    fg = int(A.get("gate", "18"))
+    for f_, x_ in ((1, 0.0), (fg, 0.0), (fg + 6, 0.4)):
+        gate.location.x = x_
+        gate.keyframe_insert("location", index=0, frame=f_)
+    import colorsys
+    cols = []
+    for k in range(8):
+        rgb = colorsys.hsv_to_rgb(k / 8, 0.78, 1.0)
+        c = tuple(((v + 0.055) / 1.055) ** 2.4 for v in rgb) + (1.0,)
+        cols.append(mat(f"ball{k}", c, rough=0.12, coat=1.0))
+    k = 0
+    zz = zf + 0.03
+    while k < nb:                                        # шары лежат в воронке слоями (цвет по слою)
+        z_rel = zz - zf
+        half = 4.0 * br + z_rel / math.tan(math.radians(32)) - br * 1.3
+        nrow = max(1, int(2 * half / (2.05 * br)))
+        for j in range(nrow):
+            if k >= nb:
+                break
+            x = (j - (nrow - 1) / 2) * 2.05 * br + RNG.uniform(-0.002, 0.002)
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zz))
+            b_ = bpy.context.active_object
+            bpy.ops.object.shade_smooth()
+            layer = int((zz - zf) / (2.05 * br))
+            b_.data.materials.append(cols[(layer // 2) % 8])
+            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=0.1, rest=float(A.get("brest", "0.35")), damp=(0.05, 0.1), margin=0.0005)
+            TRACK.append((b_, "ball", k))
+            k += 1
+        zz += 2.05 * br
+    area_light((-0.8, -2.0, ztop + 0.6), (0, 0, ztop / 2), 3.0, float(A.get("kpow", "500")))
+    area_light((1.2, -1.5, 0.4), (0, 0, ztop / 2), 3.0, float(A.get("fpow", "200")))
+    camera((0, -float(A.get("camd", "6.5")), float(A.get("camz", str((ztop + 0.9) / 2)))),
+           (0, 0, float(A.get("tgz", str((ztop + 0.9) / 2)))), float(A.get("lens", "50")))
+    STATE["ball_v"] = {}
+    STATE["gz"], STATE["ztop"], STATE["gx"] = gz, ztop, gx
+
+
+{"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton}[MODE]()
+
+
+def track_events(f):
+    if MODE == "domino":
+        for o, kind, rc in TRACK:
+            if rc in STATE["dom_fallen"]:
+                continue
+            z = o.matrix_world.to_3x3() @ Vector((0, 0, 1))
+            if z.z < math.cos(math.radians(25)):
+                STATE["dom_fallen"].add(rc)
+                EVENTS.append([f, "fall", rc[0], rc[1]])
+    elif MODE == "galton":
+        for o, kind, k in TRACK:
+            p = o.matrix_world.translation.copy()
+            pv = STATE["ball_v"].get(k)
+            if pv is not None:
+                p0, v0 = pv
+                v = p - p0
+                gfr = Vector((0, 0, -9.81 * (sc.rigidbody_world.time_scale / 30.0) ** 2))
+                if v0 is not None and (v - v0 - gfr).length > float(A.get("hitdv", "0.005")):
+                    EVENTS.append([f, "hit", k, round(p.x, 3), round(p.z, 3)])
+                STATE["ball_v"][k] = (p, v)
+            else:
+                STATE["ball_v"][k] = (p, None)
+
+
+last = max(FR)
+ANIM = None
+if "anim" in A and TRACK:                                # чистовая часть: движение из готовой физики, без пересчёта
+    _d = np.load(A["anim"])
+    ANIM = (_d["pos"], _d["rot"])
+    sc.rigidbody_world.enabled = False
+BAKE = A.get("bake", "0") == "1" and TRACK
+bpos, brot = [], []
+for f in range(1, last + 1):
+    if ANIM is not None and f not in FR:
+        continue
+    sc.frame_set(f)
+    if ANIM is not None:
+        from mathutils import Quaternion
+        P_, Q_ = ANIM[0][f - 1], ANIM[1][f - 1]
+        for j, (o, kind, extra) in enumerate(TRACK):
+            o.matrix_world = Matrix.LocRotScale(Vector(P_[j]), Quaternion(Q_[j]), Vector((1, 1, 1)))
+        bpy.context.view_layer.update()
+    else:
+        track_events(f)
+    if BAKE:
+        bpos.append([tuple(o.matrix_world.to_translation()) for o, _, _ in TRACK])
+        brot.append([tuple(o.matrix_world.to_quaternion()) for o, _, _ in TRACK])
+    if f in FR:
+        sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
+        bpy.ops.render.render(write_still=True)
+        print("кадр", f, flush=True)
+if ANIM is None:
+    json.dump({"mode": MODE, "end": END, "last": last, "events": EVENTS}, open(os.path.join(OUT, "events.json"), "w"))
+if BAKE:
+    np.savez_compressed(os.path.join(OUT, "anim.npz"), pos=np.array(bpos, np.float32), rot=np.array(brot, np.float32))
+print("событий", len(EVENTS), "до кадра", last, flush=True)
