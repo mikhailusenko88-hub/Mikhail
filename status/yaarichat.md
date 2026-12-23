@@ -1,24 +1,13 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-22 23:13 UTC
+Проверено: 2026-12-23 06:09 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
+- RSS: попыток 2, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-22 16:01 · 28 просм. · 1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · rOT6CyR5A-Y
-- 2026-12-22 12:01 · 260 просм. · Asked Papa for coaching fees 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · CL2JE1iDCig
-- 2026-12-22 06:31 · 989 просм. · Friend asked for money again 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · tzjz7ZUU3sw
-- 2026-12-21 16:02 · 934 просм. · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
-- 2026-12-21 12:07 · 1147 просм. · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
-- 2026-12-21 06:31 · 1673 просм. · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
-- 2026-12-20 16:01 · 828 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
-- 2026-12-20 12:01 · 285 просм. · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
-- 2026-12-20 06:31 · 1517 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
-- 2026-12-19 16:01 · 1022 просм. · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
-- 2026-12-19 12:01 · 658 просм. · Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · l3lP6E-1Bnk
-- 2026-12-19 06:31 · 1073 просм. · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
-- 2026-12-18 16:01 · 970 просм. · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
-- 2026-12-18 12:01 · 198 просм. · Mummy ke chhupe hue kurkure 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · ThL3RsuaD-s
-- 2026-12-18 06:31 · 1549 просм. · Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iPhSl_3mde4
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 43 шт. на первой странице
 - ? · 1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · rOT6CyR5A-Y
