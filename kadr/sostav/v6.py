@@ -1226,6 +1226,20 @@ elif N == '83':   # 22.12.2026 «у вещи» (Рождество два раз
              dict(name='Пик', im=spr('Пик', 'right_laugh_0_9'), cx=float(os.environ.get('V6_PX', .15)), bottom=.98, h=.44, dx=.03, dy=.04, minh=.85, rot=-3)]
     order = ['OBJ', 'Пик', 'Рон']; rim = (255, 226, 190); rk = .55
     SPX = (HX, HB - HH * .95)
+elif N == '84':   # 23.12.2026 «один крупно» (Кот любит коробки, 03.01): тёплая вечерняя комната в оранжево-розовом свете, справа большая открытая картонная коробка — из неё выглядывает Барсик крупно и смеётся (клапаны в стороны, сияние); слева Рон смеётся и показывает на него; свиток слева в 2 строки — коробка не под свитком
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 84', os.environ.get('V6_LINES', 'КОТ ЛЮБИТ|КОРОБКИ?!').split('|'), float(os.environ.get('V6_MW', .46)), int(os.environ.get('V6_BASE', 104)), 'left'
+    snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('room_evening', 'room_day') if has(k)), zoom=(0.40, 0.40, 1.22), sky=False, sun=None, blur=3.2)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, BH, 3): t = y / BH; d.rectangle([0, y, BW, y + 3], fill=grad([(10, 70, 150), (20, 120, 170), (70, 60, 180)], t) + (int(float(os.environ.get('V6_FA', 200)) * (1 - .45 * t) ** .8),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    BXc = float(os.environ.get('V6_BX', .70))
+    glow(cv, BXc, .55, .46, col=(255, 210, 120), a=170, soft=46); glow(cv, BXc, .50, .24, col=(255, 246, 215), a=170, soft=32)
+    obj = A.layer()
+    items = [dict(name='Барсик', im=barsik(), cx=BXc, bottom=float(os.environ.get('V6_TB', 1.04)), h=float(os.environ.get('V6_TH', .80)), dx=.02, dy=.02, minh=.90, rot=-3, ff=.5),
+             dict(name='Рон', im=spr('Рон', os.environ.get('V6_RS', 'right_point_0_9')), cx=float(os.environ.get('V6_RX', .25)), bottom=float(os.environ.get('V6_RB', .78)), h=float(os.environ.get('V6_RH', .58)), dx=.04, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 226, 190); rk = .55
+    SPX = (BXc + .12, .50)
 elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зимняя ночь, большая луна (51), посередине огромный снежок (52) и морковка (50) в тёплом сиянии, фонарик; Барсик крупно справа смеётся, Филя слева; надпись в одну строку. Запуск: python3 v6.py sb50-52 el/sb50 out/sb50-52.jpg
     SER, LINES, MW, BASE, WHERE = os.environ.get('V6_PILL', '25 МИНУТ'), ['3 СЕРИИ ПОДРЯД!'], float(os.environ.get('V6_MW', .80)), 110, 'wide'; wide_banner()
     cv = yarko.bright_scene(el, 'winter_night', zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.4)
@@ -1280,6 +1294,15 @@ if N in ('65', '65b'):   # золотой ключик заводной игру
         dk.arc(box, a0, a1, fill=(255, 255, 255, 255), width=int(KS * .14)); dk.arc(box, a0 + 4, a1 - 4, fill=(255, 140, 60, 255) if i == 0 else (255, 205, 70, 255), width=int(KS * .07))
     sh = Image.new('RGBA', K.size, (0, 0, 0, 0)); sh.paste((60, 30, 10, 120), (int(6 * S), int(8 * S)), K.split()[3].filter(ImageFilter.GaussianBlur(6 * S)))
     obj.alpha_composite(sh); obj.alpha_composite(K); SPX = (KX + sgn * .04, KY - .10)
+if N == '84':   # коробка вокруг Барсика: задний клапан и тёмная внутренность — под Барсиком (в слой вещей)
+    r = R['Барсик']; bb = r['im'].getbbox(); sc_ = r['h'] * BH / (bb[3] - bb[1]); wf = (bb[2] - bb[0]) * sc_ / BW
+    TOP = r['bottom'] - r['h'] * float(os.environ.get('V6_KT', .34))   # верх передней стенки — по шарфику
+    X0, X1 = r['cx'] - wf * float(os.environ.get('V6_KL', .78)), r['cx'] + wf * float(os.environ.get('V6_KR', .70)); DX, DY = .045, .055   # передняя стенка; сдвиг задней кромки (вид чуть справа сверху)
+    KB = dict(X0=X0, X1=X1, TOP=TOP, DX=DX, DY=DY); P_ = lambda pts: [(BW * x, BH * y) for x, y in pts]
+    B = A.layer(); d = ImageDraw.Draw(B); ol = (104, 58, 22, 255); w_ = int(5 * S)
+    d.polygon(P_([(X0 + DX, TOP - DY), (X1 + DX, TOP - DY), (X1 + DX - .02, TOP - DY - .17), (X0 + DX + .03, TOP - DY - .16)]), fill=(226, 168, 98, 255), outline=ol, width=w_)   # задний клапан стоит
+    d.polygon(P_([(X0, TOP), (X0 + DX, TOP - DY), (X1 + DX, TOP - DY), (X1, TOP)]), fill=(96, 56, 24, 255), outline=ol, width=w_)   # внутри темно
+    obj.alpha_composite(B); SPX = (X1 + .06, TOP - .22)
 if snow: yarko.flurries(cv, n=26)
 for k in order:
     if k == 'OBJ': cv.alpha_composite(obj); sostav.sparkle(cv, SPX[0], SPX[1], .2, n=9, seed=5)
@@ -1476,6 +1499,24 @@ if N in ('80', '80b'):   # синий шарик сам прилип к шёрс
         molniya(BW * MZ[k], BH * MZ[k + 1], BH * MZ[k + 2], MZ[k + 3])
     for (u, v, q) in (((.705, .30, 6), (.62, .50, 5), (.20, .62, 6), (.60, .05, 5), (.64, .66, 4)) if not ALT else ((.66, .30, 6), (.56, .50, 5), (.47, .12, 5), (.70, .06, 5), (.62, .62, 4))):   # звёздочки — мимо лиц
         zvezda(BW * u, BH * v, S * q)
+if N == '84':   # передняя стенка, бок и клапаны — поверх Барсика: он сидит в коробке
+    X0, X1, TOP, DX, DY = (KB[k] for k in ('X0', 'X1', 'TOP', 'DX', 'DY')); P_ = lambda pts: [(BW * x, BH * y) for x, y in pts]
+    ol = (104, 58, 22, 255); w_ = int(5 * S); rq = random.Random(84)
+    def panel(pts, c0, c1):   # грань: градиент сверху вниз, картонные крапинки, тёмный край
+        M = A.layer(); ImageDraw.Draw(M).polygon(P_(pts), fill=(255, 255, 255, 255)); m = M.split()[3]
+        G = A.layer(); g = ImageDraw.Draw(G); ys = [q[1] for q in pts]; xs = [q[0] for q in pts]; y0, y1 = min(ys), max(ys)
+        for y in range(int(BH * y0), int(BH * y1) + 3, 3): t = min(1, max(0, (y / BH - y0) / max(1e-6, y1 - y0))); g.rectangle([0, y, BW, y + 3], fill=grad([c0, c1], t) + (255,))
+        cm = tuple(int(c * .84) for c in grad([c0, c1], .5)) + (110,)
+        for i in range(700): x, y = rq.uniform(min(xs), max(xs)), rq.uniform(y0, y1); rr = S * rq.uniform(1.2, 2.8); g.ellipse([BW * x - rr, BH * y - rr, BW * x + rr, BH * y + rr], fill=cm)
+        F = A.layer(); F.paste(G, (0, 0), m); cv.alpha_composite(F); ImageDraw.Draw(cv).line(P_(pts + pts[:1]), fill=ol, width=w_, joint='curve')
+    sh = A.layer(); ImageDraw.Draw(sh).rectangle([BW * X0, BH * (TOP - .035), BW * X1, BH * TOP], fill=(70, 30, 5, 100)); cv.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9 * S)))   # тень от кромки на шарфике
+    panel([(X1, TOP), (X1 + DX, TOP - DY), (X1 + DX, 1.06), (X1, 1.06)], (196, 128, 64), (150, 92, 40))   # правый бок
+    panel([(X0, TOP), (X1, TOP), (X1, 1.06), (X0, 1.06)], (240, 178, 100), (204, 138, 68))   # передняя стенка
+    panel([(X0, TOP), (X0 + DX, TOP - DY), (X0 - .05, TOP - DY - .14), (X0 - .10, TOP - .09)], (244, 192, 122), (224, 162, 94))   # левый клапан — наружу
+    panel([(X1, TOP), (X1 + DX, TOP - DY), (X1 + DX + .13, TOP - DY - .10), (X1 + .12, TOP - .03)], (230, 170, 100), (208, 148, 82))   # правый клапан — наружу
+    panel([(X0 - .01, TOP), (X1 + .01, TOP), (X1 + .035, TOP + .10), (X0 - .035, TOP + .10)], (250, 202, 134), (230, 172, 104))   # передний клапан — откинут вниз
+    mx = (X0 + X1) / 2; T = A.layer(); ImageDraw.Draw(T).polygon(P_([(mx - .026, TOP), (mx + .026, TOP), (mx + .03, 1.06), (mx - .03, 1.06)]), fill=(252, 230, 182, 190)); cv.alpha_composite(T)   # скотч
+    sostav.sparkle(cv, X1 + .05, TOP - .24, .14, n=7, seed=84)
 vignette(cv, .10)
 from PIL import ImageEnhance as IE
 _r = IE.Color(IE.Contrast(cv.convert('RGB')).enhance(1.10)).enhance(1.12); cv.paste(_r.convert('RGBA'))
