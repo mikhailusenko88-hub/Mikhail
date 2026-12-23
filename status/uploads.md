@@ -6,3 +6,4 @@
 | 2026-12-22 | 1 | №6 | tj_bibi_video | https://youtube.com/shorts/h6U35vjcw0U | public |
 | 2026-12-22 | 2 | №7 | tj_dada_navigator | https://youtube.com/shorts/anhFiWkomtY | public |
 | 2026-12-22 | 3 | №8 | tj_hamsoya_deg | https://youtube.com/shorts/GiNZBEDzFSY | public |
+| 2026-12-23 | 1 | №9 | tj_zan_farbeh | https://youtube.com/shorts/lhsirUfi5B8 | public |
