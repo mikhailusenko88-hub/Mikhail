@@ -1,4 +1,4 @@
-# 2026-12-24 03:50 МСК — фигуры в гнёзда: чистовые fff01–fff30 (кадры 10–309); проба sort светлее (ss3); маятники сверху, тонкая перекладина (pw7)
+# 2026-12-24 03:50 МСК — фигуры в гнёзда: чистовые fff01–fff30 (кадры 10–309); проба sort светлее (ss3); маятники сверху, тонкая перекладина (pw7); плинко с подачей по одному (gb5)
 fff01 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 samples=24 res=1080x1920 range=10-19
 fff02 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 samples=24 res=1080x1920 range=20-29
 fff03 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 samples=24 res=1080x1920 range=30-39
@@ -31,3 +31,4 @@ fff29 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 samples=24 res=1080x1920 
 fff30 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 samples=24 res=1080x1920 range=300-309
 ss3 py=trend.py mode=sort end=420 vt=Standard frames=1,200,400 res=540x960 samples=32
 pw7 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 ctop=45 cdist=2.0 lens=38 barr=0.006 br=0.032
+gb5 py=trend.py mode=galton end=480 bake=1 frames=1,60,150,250,360,480 res=540x960 samples=16

@@ -336,52 +336,46 @@ def scene_galton():
         x = (j - nbins / 2) * gx
         d_ = box(f"div{j}", (0.008, 2 * br + 0.02, zb_top), (x, 0, zb_top / 2), [m_div])
         add_rb(d_, "PASSIVE", "BOX", fric=0.1, rest=0.1)
-    zf = ztop + 0.12                                      # воронка над верхним рядом
-    for sx_ in (-1, 1):
-        ang = math.radians(float(A.get("fang", "40")))
-        L_ = float(A.get("flen", "0")) or (wid / 2 - float(A.get("fexit", "4.2")) * br) / math.cos(ang)
-        cx_ = sx_ * (float(A.get("fexit", "4.2")) * br + L_ / 2 * math.cos(ang))
-        cz_ = zf + L_ / 2 * math.sin(ang)
-        fw = box(f"fun{sx_}", (L_, 2 * br + 0.02, 0.016), (cx_, 0, cz_), [m_div])
-        fw.rotation_euler = (0, -sx_ * ang, 0)
-        add_rb(fw, "PASSIVE", "BOX", fric=0.05, rest=0.1)
-    gate = box("gate", (0.24, 2 * br + 0.02, 0.016), (0, 0, zf - 0.01), [m_div])
-    add_rb(gate, "ACTIVE", "BOX", mass=1, kin=True)
-    fg = int(A.get("gate", "18"))
-    for f_, x_ in ((1, 0.0), (fg, 0.0), (fg + 6, 0.4)):
-        gate.location.x = x_
-        gate.keyframe_insert("location", index=0, frame=f_)
     import colorsys
     cols = []
     for k in range(8):
         rgb = colorsys.hsv_to_rgb(k / 8, 0.78, 1.0)
         c = tuple(((v + 0.055) / 1.055) ** 2.4 for v in rgb) + (1.0,)
         cols.append(mat(f"ball{k}", c, rough=0.12, coat=1.0))
-    k = 0
-    zz = zf + 0.03
-    while k < nb:                                        # шары лежат в воронке слоями (цвет по слою)
-        z_rel = zz - zf
-        half = float(A.get("fexit", "4.2")) * br + z_rel / math.tan(math.radians(float(A.get("fang", "40")))) - br * 1.3
-        half = min(half, wid / 2 - br * 1.2)
-        nrow = max(1, int(2 * half / (2.05 * br)))
-        for j in range(nrow):
-            if k >= nb:
-                break
-            x = (j - (nrow - 1) / 2) * 2.05 * br + RNG.uniform(-0.002, 0.002)
-            bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zz))
-            b_ = bpy.context.active_object
-            bpy.ops.object.shade_smooth()
-            layer = int((zz - zf) / (2.05 * br))
-            b_.data.materials.append(cols[(layer // 2) % 8])
-            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.05")),
-                   damp=(float(A.get("bdamp", "0.3")), 0.1), margin=0.0005)
-            TRACK.append((b_, "ball", k))
-            k += 1
-        zz += 2.05 * br
+    # подача по одному: «конвейер» — шарики (анимированные) спускаются цепочкой сверху над центром
+    # и на своём кадре становятся настоящими (динамика). Ни воронки, ни заторов, разброс — только от гвоздиков.
+    zs = ztop + float(A.get("spawn", "0.16"))
+    rate = float(A.get("rate", "1.4"))                    # кадров между шариками
+    f0 = int(A.get("feed0", "6"))
+    spc = float(A.get("spc", "0.06"))                     # расстояние между шариками в цепочке
+    vz = spc / rate                                       # скорость спуска цепочки, м/кадр
+    for k in range(nb):
+        fr_k = int(round(f0 + k * rate))
+        x = RNG.uniform(-0.25, 0.25) * br
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zs + (fr_k - 1) * vz))
+        b_ = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        b_.data.materials.append(cols[(k * 8 // nb) % 8])           # цвет по очереди: в корзинах ляжет радугой слоями
+        add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.05")),
+               damp=(float(A.get("bdamp", "0.3")), 0.1), margin=0.0005)
+        rb_ = b_.rigid_body
+        b_.location = (x, 0, zs + (fr_k - 1) * vz)
+        b_.keyframe_insert("location", frame=1)
+        b_.location = (x, 0, zs)
+        b_.keyframe_insert("location", frame=fr_k)
+        for fc in b_.animation_data.action.fcurves:
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
+        rb_.kinematic = True
+        rb_.keyframe_insert("kinematic", frame=1)
+        rb_.keyframe_insert("kinematic", frame=fr_k - 1 if fr_k > 1 else 1)
+        rb_.kinematic = False
+        rb_.keyframe_insert("kinematic", frame=fr_k)
+        TRACK.append((b_, "ball", k))
     area_light((-0.8, -2.0, ztop + 0.6), (0, 0, ztop / 2), 3.0, float(A.get("kpow", "260")))
     area_light((1.2, -1.5, 0.4), (0, 0, ztop / 2), 3.0, float(A.get("fpow", "90")))
-    camera((0, -float(A.get("camd", "6.5")), float(A.get("camz", str((ztop + 0.9) / 2)))),
-           (0, 0, float(A.get("tgz", str((ztop + 0.9) / 2)))), float(A.get("lens", "50")))
+    camera((0, -float(A.get("camd", "6.5")), float(A.get("camz", str((ztop + 0.5) / 2)))),
+           (0, 0, float(A.get("tgz", str((ztop + 0.5) / 2)))), float(A.get("lens", "50")))
     STATE["ball_v"] = {}
     STATE["gz"], STATE["ztop"], STATE["gx"] = gz, ztop, gx
     STATE["zpeg0"] = zpeg0
