@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 09:56"><shop><name>Наш декор</name><company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/></currencies><categories>
+<yml_catalog date="2026-12-23 11:29"><shop><name>Наш декор</name><company>Наш декор</company><url>https://nashdekor.ru</url><currencies><currency id="RUR" rate="1"/></currencies><categories>
 <category id="1">Стеновые панели</category>
 <category id="11" parentId="1">Реечные панели под покраску</category>
 <category id="12" parentId="1">Реечные панели под дерево и бетон</category>
