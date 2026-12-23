@@ -1,6 +1,31 @@
-# 2026-12-24 03:15 МСК — sort: тонкое стекло без линзы (ss2); fit темнее (ff3); плинко: шире горло, без застреваний у стенок (gb4); маятники сверху «змейкой» (pw5, pw6)
-ss2 py=trend.py mode=sort end=420 vt=Standard frames=1,120,250,400 res=540x960 samples=32
-ff3 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 frames=1,200,330 res=540x960 samples=24
-gb4 py=trend.py mode=galton end=480 bake=1 frames=1,90,180,270,380,480 res=540x960 samples=16
-pw5 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 ctop=25 cdist=1.9 lens=40
-pw6 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 ctop=45 cdist=1.8 lens=38
+# 2026-12-24 03:30 МСК — домино-кот: чистовые dmf01–dmf30 (кадры 8–307, яркость как dme2)
+dmf01 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=8-17
+dmf02 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=18-27
+dmf03 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=28-37
+dmf04 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=38-47
+dmf05 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=48-57
+dmf06 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=58-67
+dmf07 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=68-77
+dmf08 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=78-87
+dmf09 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=88-97
+dmf10 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=98-107
+dmf11 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=108-117
+dmf12 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=118-127
+dmf13 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=128-137
+dmf14 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=138-147
+dmf15 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=148-157
+dmf16 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=158-167
+dmf17 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=168-177
+dmf18 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=178-187
+dmf19 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=188-197
+dmf20 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=198-207
+dmf21 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=208-217
+dmf22 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=218-227
+dmf23 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=228-237
+dmf24 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=238-247
+dmf25 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=248-257
+dmf26 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=258-267
+dmf27 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=268-277
+dmf28 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=278-287
+dmf29 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=288-297
+dmf30 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz vt=Standard ev=-1.5 samples=24 res=1080x1920 range=298-307
