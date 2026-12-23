@@ -56,7 +56,13 @@ if REV:
 subprocess.run(args, check=True)
 
 # 4. видео + звук, −14 LUFS
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-i", f"{TMP}/seq/s_%05d.jpg", "-vf", SC709, *V709,
+VF = SC709
+if KW.get("text"):                                   # крупная надпись сверху в начале (text=…, tend=сек)
+    FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    txt = KW["text"].replace(":", "\\:").replace("'", "\u2019")
+    VF = (f"drawtext=fontfile={FONT}:text='{txt}':fontsize={KW.get('fs', '84')}:fontcolor=white:borderw=7:bordercolor=black@0.85:"
+          f"x=(w-text_w)/2:y={KW.get('ty', '250')}:enable='lt(t,{KW.get('tend', '2.5')})'," + SC709)
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-i", f"{TMP}/seq/s_%05d.jpg", "-vf", VF, *V709,
                 "-c:v", "libx264", "-preset", "slow", "-crf", "16", f"{TMP}/v.mp4"], check=True)
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{TMP}/a.wav", "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json",
                     "-f", "null", "-"], capture_output=True, text=True).stderr
