@@ -58,6 +58,7 @@ function rebuild(refit) {
   B = N.build(st, P); for (const k of ["l", "b", "hc", "d", "slw"]) if (k in st) st[k] = B.s[k]; close();
   if (V) { V.setScene(B.scene); bounds(); if (wasOpen) { V.groups.forEach(g => { g.t = g.to = 1; }); V.upload(1, V.dyn); } if (refit !== false) { const h = home(); V.base = h.dist; if (refit === "fly") V.flyTo(h, 500); else Object.assign(V, h); } V.dirty(true); overlay(); }
   $("mbLo").textContent = fmt(B.price.lo / 1000); $("mbHi").textContent = fmt(B.price.hi / 1000); $("bLo").textContent = fmt(B.price.lo / 1000); $("bHi").textContent = fmt(B.price.hi / 1000);
+  $("mbTech").hidden = st.t !== "kitchen" && st.t !== "tv"; $("mbTech").textContent = st.t === "tv" ? ", без телевизора" : ", без техники";
   $("mbNote").textContent = B.notes.join(". "); $("mbNote").hidden = !B.notes.length; $("mbSum").textContent = summary(1);
   try { localStorage.setItem("nd_mebel", enc(st)); } catch (e) {}
 }
@@ -78,6 +79,7 @@ function pick(u, v) { const r = V.ray(u, v); let best = null, bt = 1e9; for (con
 function card(m) {
   const again = sel === m.code; sel = m.code; if (m.g.length) V.open(m.g, again ? undefined : true); overlay(); const c = $("mbCard"); c.hidden = false;
   c.innerHTML = `<div><b>${m.code}</b> ${esc(m.name)} <span>${cm(m.w)} × ${cm(m.h)} × ${cm(m.d)} см</span></div>${m.lvl === "sec" ? `<div class="mb-seg">${Object.entries(N.FILL).map(([k, n]) => `<button type="button" data-fill="${k}" data-at="${m.sec}" aria-pressed="${m.kind === k}">${n}</button>`).join("")}</div>` : ""}<button type="button" class="x" aria-label="Закрыть">×</button>`;
+  const on = c.querySelector("[aria-pressed=true]"); if (on) on.parentElement.scrollLeft = on.offsetLeft - 60;   // выбранное наполнение сразу видно
 }
 function close() { sel = null; const c = $("mbCard"); if (c) c.hidden = true; }
 function setFill(i, k) { const cur = B.mods.filter(m => m.lvl === "sec").sort((a, b) => a.sec - b.sec).map(m => m.kind); cur[i] = k; st.fill = cur.join("."); upd(false); }
