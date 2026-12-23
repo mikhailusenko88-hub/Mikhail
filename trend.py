@@ -47,10 +47,14 @@ sc.frame_start, sc.frame_end = 1, END
 sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 92
 try:
-    sc.view_settings.view_transform = "AgX"
-    sc.view_settings.look = "AgX - Medium High Contrast"
-except Exception:
-    pass
+    if A.get("vt", "AgX") == "Standard":
+        sc.view_settings.view_transform = "Standard"
+        sc.view_settings.look = "Medium High Contrast"
+    else:
+        sc.view_settings.view_transform = "AgX"
+        sc.view_settings.look = "AgX - " + A.get("look", "Medium High Contrast").replace("_", " ")
+except Exception as e_:
+    print("view transform:", e_)
 sc.view_settings.exposure = float(A.get("ev", "0"))
 
 
@@ -220,7 +224,8 @@ def scene_domino():
     area_light((-2.5 * K5, 1.5 * K5, 3.0 * K5), (0, 0, 0), 2.5 * K5, float(A.get("kpow", "700")) * K5 * K5)
     area_light((2.5 * K5, -1.0 * K5, 4.0 * K5), (0, 0, 0), 5.0 * K5, float(A.get("fpow", "250")) * K5 * K5)
     # вид строго сверху, ортографический: стоящие костяшки видны только торцом, цветная грань — лишь после падения
-    camera((0, 0.001, 30 * K5), (0, 0, 0), 50, ortho=float(A.get("oscale", str(L * 1.06 + 0.4 * K5))))
+    cam = camera((0, 0, 30 * K5), (0, 0, -1), 50, ortho=float(A.get("oscale", str(L * 1.06 + 0.4 * K5))))
+    cam.rotation_euler = (0, 0, 0)                     # строго вниз, +y — верх кадра
     STATE["dom_fallen"] = set()
 
 
