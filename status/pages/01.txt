@@ -1,167 +1,142 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://samplelibraryspb.ru/
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Wed, 23 Dec 2026 05:51:04 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 87742
+Server: ddos-guard
 Connection: close
-Set-Cookie: stel_ssid=d65090bb8bf55c3d53_13166576414135159057; expires=Thu, 24 Dec 2026 05:51:04 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+Set-Cookie: __ddg8_=5La7XmPbBLTZsNQx; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
+Set-Cookie: __ddg10_=1798005317; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
+Set-Cookie: __ddg9_=134.33.84.114; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 23-Dec-2026 06:15:17 GMT
+Set-Cookie: __ddg1_=r9YAoqJF06gp2AYHnbDY; Domain=.samplelibraryspb.ru; HttpOnly; Path=/; Expires=Thu, 23-Dec-2027 05:55:17 GMT
+date: Wed, 23 Dec 2026 05:55:17 GMT
+content-type: text/html; charset=UTF-8
+last-modified: Sun, 13 Dec 2026 11:01:41 GMT
+etag: W/"1fff6-66281d99deabd-gzip"
+x-frame-options: SAMEORIGIN
+x-host: samplelibraryspb.ru
+x-tilda-server: 30
+x-tilda-imprint: 1b71db65-a558-41ed-9ba7-b2ffba767dc3
+Transfer-Encoding: chunked
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 80 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- Светлое дерево 3-15 
-Светлый натуральный декор для скандинавских и светлых интерьеров: стена за телевизором, у изголовья кровати, в прихожей.
-• 120×12×3000 мм
-• рейки под дерево на чёрной основе — красить не нужно
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 9 views 09:00 
- 3-15 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Монтаж стеновых панелей своими руками 
-Реечные панели клеятся на стену за один день: подготовить стену, отрезать по высоте, приклеить первую панель строго по уровню — дальше всё идёт быстро.
-В статье: с чего начать, как резать панели и что делать с углами.
-На фото — 3D-визуализация.
- 8 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 7 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Молдинги на стене 
-Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
-В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
- 7 views 09:00 
- Читать статью 
- Все молдинги 
- Наш декор — стеновые панели и молдинги 
- 4 views 16:00 
- Наш декор — стеновые панели и молдинги 
- Как отрезать угол потолочного плинтуса 
-Самое трудное в потолочном плинтусе — углы. Как отрезать внутренний и внешний угол под 45° в стусле и как разметить угол без стусла, если стены не под 90°.
- 5 views 16:00 
- Читать статью 
- Потолочные плинтусы 
- Наш декор — стеновые панели и молдинги 
- Дюрополимер — что это 
-Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
-В статье — что это за материал на самом деле и чего от него ждать.
-На фото — 3D-визуализация.
- 5 views 17:00 
- Читать статью 
- Наш декор — стеновые панели и молдинги 
- Рейки на стену: где и какой профиль 
-Рейки работают почти в любом интерьере — от скандинавского до классики. Панель 3 м клеится на стену за несколько минут, без столярной работы.
-В статье: где использовать, какой профиль выбрать и как посчитать количество.
-На фото — 3D-визуализация.
- 5 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 4 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Панель «волна» A910 
-Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
-• 180×12×3000 мм — одна панель от пола до потолка, без стыков
-• белая, красится в любой цвет
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 4 views 09:00 
- A910 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Как покрасить плинтус и панели 
-Плинтусы, молдинги и реечные панели под покраску приходят белыми, с заводским грунтом. Покрасить в цвет стены — и плинтус «растворяется», контрастом — и он становится акцентом.
-В статье: какая краска подходит, сколько слоёв и когда красить — до монтажа или после.
-На фото — плинтус A703 в цвет стены, 3D-визуализация.
- 4 views 09:00 
- Читать статью 
- Плинтусы Панели под покраску 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Как выбрать потолочный плинтус 
-В типовой квартире с потолком 2,5–2,7 м хватает узкого или среднего профиля, широкий раскрывается от 2,8 м. С натяжным потолком плинтус клеят только к стене. Считать просто: периметр комнаты : 2 + 10 % на углы.
-В статье: размер, цвет, натяжной потолок, подсветка и порядок работ.
- 2 views 09:00 
- Читать статью 
- Потолочный плинтус
+Библиотека материалов «Практика» в Санкт-Петербурге 
+О библиотеке
+Материалы и резиденты
+Расписание
+Коворкинг
+Контакты
+ г. Санкт-Петербург, ул. Савушкина д.17
+8-965-042-64-45
+ Бронь стола 
+О библиотеке
+Материалы и резиденты
+Расписание
+Коворкинг
+Контакты
+ Для дизайнеров 
+ Для поставщиков 
+ Для частных клиентов 
+ О библиотеке 
+ Материалы и резиденты 
+ Контакты 
+Практика
+библиотека материалов
+Санкт-Петербург
+Уникальное пространство для подбора отделочных материалов для интерьера в удобном формате
+ СТАТЬ РЕЗИДЕНТОМ 
+ О библиотеке
+ Библиотека создана дизайнерами для дизайнеров, как новый формат работы над проектами
+ Находите материалы из образцов действующих коллекций в библиотеке: полы, плитка, обои, фурнитура, сантехника, краски, камень, ткани, фасады, металл и т.д.
+ 1.
+ Смеситель
+ Мебельные ручки
+ Плитка керамическая
+ Краски
+ Обои PapierPeint
+ Подбирайте материалы, прикладывайте их друг к другу, собирайте мудборды своего будущего интерьера в удобный органайзер
+ 2.
+ Получите на почту спецификацию всех подобранных материалов с указанием бренда, артикула и контактами поставщика
+ 3.
+ Наведите на плюс
+ Хотите, чтобы ваша компания стала резидентом библиотеки материалов Практика в Санкт-Петербурге?
+ Стать резидентом 
+ Основатели Практики в Санкт-Петербурге
+ Профессиональные дизайнеры интерьера, 8 лет создаем проекты с помощью материал бордов и согласовываем реальные образцы с клиентами. Уверены, что интерьер начинается не с картинки, а с материала от реальных поставщиков!
+Анна Выборнова
+Училась в International Design School на отделении "Дизайн интерьера жилых и общественных пространств" и в школе MASTERS на курсе "Современное искусство".
+Со-основатель студии дизайна интерьера «POLYANA»
+Ольга Непочатова
+Окончила International Design School на отделении "Дизайн интерьера жилых и общественных пространств". Повышала квалификацию в московской школе дизайна "Детали". Училась у преподавателей из Лондона, Москвы и Петербурга.
+Со-основатель студии дизайна интерьера «POLYANA»
+FAQ
+ Что предлагает библиотека материалов для работы? 
+ Мы предлагаем новый формат работы с дизайн-проектами:
+1. найти и подобрать все материалы в библиотеке, без утомительных поездок и хождения по десятку салонов
+2. сложить интерьер на одном столе и увидеть как материалы сочетаются между собой
+3. получить спецификацию на все материалы с указанием поставщика после посещения
+ Какое время работы библиотеки? 
+ Мы открыты каждый день с 10:00 до 20:00.
+Бронирование столов обязательно.
+ Скоро открытие
+ hello@samplelibraryspb.ru
+г. Санкт-Петербург, улица Савушкина д.17
+(от метро Черная речка 8 минут пешком)
+ О библиотеке
+ для дизайнеров интерьера 
+ для поставщиков и производителей 
+ Услуги
+ Материалы и резиденты 
+ Расписание мероприятий 
+ Филиалы
+ Москва
+ Санкт-Петербург
+ Самара
+ Калининград
+ Алматы
+ Подписка на новости
+ Required field
+ Please correct e-mail address
+ Name Wrong. Correct please
+ Please correct phone number
+ Please enter letter, number or punctuation symbols.
+ Данные успешно отправлены. Спасибо!
+ Я соглашаюсь на обработку персональных данных 
+ © Все права защищены 2026
+ООО "Библиотека материалов "Практика"
+ИНН 7814867074 ОГРН 1267800067600
+ Политика конфиденциальности 
+ Сделано с любовью к дизайну!
+ На сайте samplelibrary.ru могут содержаться упоминания и ссылки на Facebook и Instagram — ресурсы, принадлежащие компании Meta, деятельность которой запрещена в РФ.
+ Made on 
+ Tilda
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=d65090bb8bf55c3d53_13166576414135159057
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=109
-/s/nashdekorspb?before=89
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/moldingi/
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/catalog/reechnye-paneli/
-https://nashdekor.ru/p/3-15/
-https://nashdekor.ru/p/a910/
-https://nashdekor.ru/stati/duropolimer-chto-eto/
-https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/100
-https://t.me/nashdekorspb/101
-https://t.me/nashdekorspb/101?single
-https://t.me/nashdekorspb/102?single
-https://t.me/nashdekorspb/103?single
-https://t.me/nashdekorspb/104
-https://t.me/nashdekorspb/105
-https://t.me/nashdekorspb/106
-https://t.me/nashdekorspb/106?single
-https://t.me/nashdekorspb/107?single
-https://t.me/nashdekorspb/108
-https://t.me/nashdekorspb/89
-https://t.me/nashdekorspb/90
-https://t.me/nashdekorspb/91
-https://t.me/nashdekorspb/91?single
-https://t.me/nashdekorspb/92?single
-https://t.me/nashdekorspb/93?single
-https://t.me/nashdekorspb/94
-https://t.me/nashdekorspb/95
-https://t.me/nashdekorspb/95?single
-https://t.me/nashdekorspb/96?single
-https://t.me/nashdekorspb/97?single
-https://t.me/nashdekorspb/98
-https://t.me/nashdekorspb/99
+/
+/contact
+/for-designers
+/for-residents
+/for_private_client
+/residents
+/schedule
+https://m.vk.ru/samplelibrary_spb
+https://n2880875.yclients.ru
+https://samplelibraryspb.ru
+https://samplelibraryspb.ru/conf
+https://samplelibraryspb.ru/for-designers
+https://samplelibraryspb.ru/for-residents
+https://samplelibraryspb.ru/residents
+https://samplelibraryspb.ru/schedule
+https://static.tildacdn.com
+https://static.tildacdn.com/css/fonts-tildasans.css
+https://static.tildacdn.com/css/tilda-animation-2.0.min.css
+https://static.tildacdn.com/css/tilda-forms-1.0.min.css
+https://static.tildacdn.com/css/tilda-grid-3.0.min.css
+https://static.tildacdn.com/tila3637-3030-4263-a566-323861333139/web-app-manifest-512.png
+https://static.tildacdn.com/tila6430-6431-4536-a334-313762653436/favicon.svg
+https://static.tildacdn.com/tila6566-3037-4465-b532-643936666234/favicon.ico
+https://static.tildacdn.com/tila6663-3530-4136-b162-343262666531/apple-touch-icon.png
+https://static.tildacdn.com/ws/project41085509/tilda-blocks-page256297109.min.css?t=1797159701
+https://t.me/samplelibrary_spb
+https://tilda.cc/
+https://vk.ru/samplelibrary_spb
+https://ws.tildacdn.com
+https://www.instagram.com/samplelibrary.spb?jplx=ZW55aDA5NGU2eGM0
+work_in_coworking
