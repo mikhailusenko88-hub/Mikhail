@@ -242,7 +242,7 @@ def scene_pendulum():
     m_str = mat("str", hexcol("#e8e8e8"), rough=0.4)
     floor = box("floor", (10, 10, 0.02), (0, 0, -0.01), [mat("floor", hexcol(A.get("floor", "#1f2d47")), rough=0.85)])
     length = (N - 1) * sp
-    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.012, depth=length + 0.16, location=(length / 2, 0, Z0), rotation=(0, math.pi / 2, 0))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=float(A.get("barr", "0.012")), depth=length + 0.16, location=(length / 2, 0, Z0), rotation=(0, math.pi / 2, 0))
     bpy.context.active_object.data.materials.append(m_bar)
     for sx_ in (-0.08, length + 0.08):                  # стойки
         bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.01, depth=Z0, location=(sx_, 0, Z0 / 2))
@@ -583,7 +583,7 @@ def scene_sort():
     ht = rt + (2 * CAP - 1) * rb + rb * 1.5
     gx, gz = float(A.get("sgx", "0.165")), float(A.get("sgz", "0.52"))
     nrow = (NT + per - 1) // per
-    world(hexcol(A.get("top", "#2b2350")), hexcol(A.get("bot", "#4a3a7a")), float(A.get("wstr", "0.55")))
+    world(hexcol(A.get("top", "#6a54b8")), hexcol(A.get("bot", "#b08ae0")), float(A.get("wstr", "0.9")))
     m_glass = bpy.data.materials.new("glass")            # тонкое стекло без преломления: прозрачность + блик по Френелю
     m_glass.use_nodes = True
     nt_ = m_glass.node_tree
@@ -593,7 +593,7 @@ def scene_sort():
     gl_ = nt_.nodes.new("ShaderNodeBsdfGlossy")
     gl_.inputs["Roughness"].default_value = 0.03
     fr_ = nt_.nodes.new("ShaderNodeLayerWeight")
-    fr_.inputs["Blend"].default_value = float(A.get("gblend", "0.18"))
+    fr_.inputs["Blend"].default_value = float(A.get("gblend", "0.08"))
     mx_ = nt_.nodes.new("ShaderNodeMixShader")
     nt_.links.new(fr_.outputs["Fresnel"], mx_.inputs[0])
     nt_.links.new(tr_.outputs[0], mx_.inputs[1])
