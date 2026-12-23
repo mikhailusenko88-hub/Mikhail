@@ -13,6 +13,7 @@ import json
 import math
 import random
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -267,6 +268,16 @@ THEMES = {
                    tick=(83, 189, 235), hdr=(31, 44, 52, 255), hdr_line=(31, 44, 52), name=(233, 237, 239),
                    status=(134, 150, 160), typing_col=(0, 168, 132), back=(233, 237, 239), mark=(105, 105, 110),
                    ask=(255, 255, 255), hook=(255, 255, 255), dots=140),
+    # H71 (23.12.2026, Plot Twist Texts, Михаил «давай»): как у Harry (@Harrytxt, 4 млн) — тёмный iMessage
+    # (синие пузыри, без времени и галочек, шапка с аватаром по центру) в верхней половине; низ кадра — под
+    # «залипательное» видео (накладывается отдельно, см. flagball/en_split.py). Раскладку задают frame_top,
+    # area_bot, hook_y, hook_size в задании ролика.
+    "imsg": dict(bg=(0, 0, 0), paper=0.0, pattern=None, frame=True, panel=(0, 0, 0), panel_pat=None, radius=40,
+                 ios=True, no_stamp=True, me=(10, 132, 255), them=(38, 38, 41), me_txt=(255, 255, 255),
+                 them_txt=(255, 255, 255), time=(142, 142, 147), me_time=(142, 142, 147), tick=(142, 142, 147),
+                 hdr=(28, 28, 30, 255), hdr_line=(48, 48, 50), name=(255, 255, 255), status=(142, 142, 147),
+                 typing_col=(142, 142, 147), back=(10, 132, 255), mark=(120, 120, 126), ask=(255, 255, 255),
+                 hook=(255, 255, 255), dots=150),
 }
 
 
@@ -333,11 +344,12 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), t
     name_h = 48 if name else 0
     if name:
         tw = max(tw, f_name.getlength(name))
-    time_w = f_time.getlength(stamp) + (34 if side == "me" else 0)
+    no_st = bool(th.get("no_stamp"))         # H71: iMessage — без времени и галочек в пузыре
+    time_w = 0 if no_st else f_time.getlength(stamp) + (34 if side == "me" else 0)
     last_w = lines[-1][1]
-    extra_line = last_w + time_w + 18 > BUB_MAX - 56
-    bw = int(max(tw, (last_w + time_w + 18) if not extra_line else tw, time_w) + 56)
-    bh = int(lh * len(lines) + 34 + (30 if extra_line else 0)) + name_h
+    extra_line = (not no_st) and last_w + time_w + 18 > BUB_MAX - 56
+    bw = int(max(tw, (last_w + time_w + 18) if not extra_line else tw, time_w) + 56) if not no_st else int(tw + 56)
+    bh = int(lh * len(lines) + (22 if no_st else 34) + (30 if extra_line else 0)) + name_h
     img = Image.new("RGBA", (bw + 30, bh + 30), (0, 0, 0, 0))
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
     rad = th.get("radius", 34)
@@ -354,7 +366,9 @@ def bubble(text, side, fnt, f_time, stamp, name=None, name_col=(60, 120, 170), t
     if name:
         d.text((15 + 28, 15 + 12), name, font=f_name, fill=tuple(name_col) + (255,))
     for i, (toks, _) in enumerate(lines):
-        draw_runs(img, (15 + 28, 15 + 14 + name_h + i * lh), toks, fnt, (th["me_txt"] if side == "me" else th["them_txt"]) + (255,))
+        draw_runs(img, (15 + 28, 15 + (8 if no_st else 14) + name_h + i * lh), toks, fnt, (th["me_txt"] if side == "me" else th["them_txt"]) + (255,))
+    if no_st:
+        return img
     tx = 15 + bw - 24 - time_w
     ty = 15 + bh - 40
     d.text((tx, ty), stamp, font=f_time, fill=(th["me_time"] if side == "me" else th["time"]) + (255,))
@@ -483,8 +497,35 @@ def typing_bubble(phase, th=None):
     return img
 
 
+def ios_header(c, th):
+    """H71: шапка iMessage — синяя «назад» слева, аватар по центру, имя под ним, камера справа. Рисуется в 3×."""
+    S = 3
+    img = Image.new("RGBA", (W * S, 170 * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W * S, 170 * S], fill=th["hdr"])
+    d.line([(0, 168 * S), (W * S, 168 * S)], fill=th["hdr_line"] + (255,), width=2 * S)
+    b = th["back"] + (255,)
+    d.line([(64 * S, 62 * S), (40 * S, 86 * S), (64 * S, 110 * S)], fill=b, width=7 * S, joint="curve")
+    cx, cy, r = W / 2 * S, 66 * S, 44 * S
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=tuple(c["color"]) + (255,))
+    fa = qc.font(F_SANS_B, 44 * S)
+    tw = fa.getlength(c["avatar"])
+    asc, dsc = fa.getmetrics()
+    d.text((cx - tw / 2, cy - (asc + dsc) / 2 + 2 * S), c["avatar"], font=fa, fill=(255, 255, 255, 255))
+    fn = qc.font(F_SANS, 32 * S)
+    nm = c["who"] + "  ›"
+    d.text((cx - fn.getlength(nm) / 2, 120 * S), nm, font=fn, fill=th["name"] + (255,))
+    x0, y0 = (W - 118) * S, 66 * S              # камера FaceTime
+    d.rounded_rectangle([x0, y0 - 17 * S, x0 + 44 * S, y0 + 17 * S], radius=8 * S, outline=b, width=5 * S)
+    d.polygon([(x0 + 47 * S, y0 - 4 * S), (x0 + 66 * S, y0 - 15 * S), (x0 + 66 * S, y0 + 15 * S),
+               (x0 + 47 * S, y0 + 4 * S)], fill=b)
+    return img.resize((W, 170), Image.LANCZOS)
+
+
 def chat_header(c, status, online="в сети", th=None):
     th = th or THEMES["paper"]
+    if th.get("ios"):
+        return ios_header(c, th)
     img = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 170], fill=th["hdr"])
@@ -659,24 +700,38 @@ def render_chat(v, out_path, log=print):
     t_end = t + 0.6
     total = float(min(34.0, t_end + 2.6))
     log(f"  переписка {v['chat']}: {len(bubs)} сообщений, ролик {total:.1f} с")
+    AREA_BOT = int(v.get("area_bot", globals()["AREA_BOT"]))     # H71: низ окна чата (ниже — своё видео)
     base = chat_bg(th, v["seed"])           # фон по теме («paper» — как было: бумага поверх BG)
+    bgv = v.get("bg_video")                 # H71: под чатом — своё «залипательное» видео на весь кадр
+    if bgv:
+        base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gr = np.zeros((H, W, 4), np.uint8)
+        hg = int(v.get("hook_shade", 330))  # затемнение сверху — под крючок
+        gr[:hg, :, 3] = 255                 # сплошное чёрное до шапки чата, ниже — короткий переход
+        gr[hg:hg + 40, :, 3] = np.linspace(255, 0, 40)[:, None].astype(np.uint8)
+        base.alpha_composite(Image.fromarray(gr, "RGBA"))
+        bg_p = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{float(v.get('bg_ss', 0)):.2f}",
+                                 "-i", str(bgv), "-vf", f"scale={W}:{H},fps={FPS}", "-f", "rawvideo",
+                                 "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     top = AREA_TOP
     frame = bool(th.get("frame"))
     if frame:                               # H70: чёрная рамка, крючок по центру верхней части, окно чата ниже
-        panel_bg = chat_bg(dict(th, bg=th["panel"], pattern="doodles", pat_col=th["panel_pat"]), v["seed"])
-        mark(base, 120, v.get("mark"), th["mark"] + (255,))
+        panel_bg = chat_bg(dict(th, bg=th["panel"], pattern="doodles" if th.get("panel_pat") else None,
+                                pat_col=th.get("panel_pat")), v["seed"])
+        mark(base, int(v.get("mark_y", 120)), v.get("mark"), th["mark"] + (255,))
         if v.get("hook"):
-            f_hook = qc.font(F_SANS_B, 84)
+            hs = int(v.get("hook_size", 84))
+            f_hook = qc.font(F_SANS_B, hs)
             lines = wrap_runs(v["hook"], f_hook, 980)
             if len(lines) > 2:
-                f_hook = qc.font(F_SANS_B, 70)
+                f_hook = qc.font(F_SANS_B, 70 if hs == 84 else int(hs * 0.83))
                 lines = wrap_runs(v["hook"], f_hook, 980)[:3]
             lh = int(f_hook.size * 1.2)
-            hy = int(335 - len(lines) * lh / 2)
+            hy = int(v.get("hook_y", 335) - len(lines) * lh / 2)
             for toks, w_ in lines:
                 draw_runs(base, (int((W - w_) / 2), hy), toks, f_hook, tuple(th["hook"]) + (255,))
                 hy += lh
-        top = 520 + 205
+        top = int(v.get("frame_top", 520 + 205))
     elif v.get("hook"):                     # H67: крючок крупно над шапкой, чат сдвигается ниже
         mark(base, 34, v.get("mark"), th["mark"] + (255,))
         f_hook = qc.font(F_SANS_B, 76)
@@ -702,7 +757,11 @@ def render_chat(v, out_path, log=print):
     area_h = AREA_BOT - top
     for i in range(int(total * FPS)):
         tt = i / FPS
-        img = base.copy()
+        if bgv:
+            img = Image.frombytes("RGB", (W, H), bg_p.stdout.read(W * H * 3)).convert("RGBA")
+            img.alpha_composite(base)
+        else:
+            img = base.copy()
         # что уже видно и сколько прокрутить
         vis = [b for b in bubs if tt >= b["t"]]
         typing = next((b for b in bubs if b.get("typing") and b["typing"][0] <= tt < b["typing"][1]), None)
@@ -749,8 +808,15 @@ def render_chat(v, out_path, log=print):
             a = ask.copy()
             a.putalpha(a.getchannel("A").point(lambda p, k=k: int(p * k)))
             ay = int(min(AREA_BOT + 28, pb + 40)) if frame else AREA_BOT + 28
+            if bgv:                         # H71: на видео — вопрос на тёмной плашке
+                pill = Image.new("RGBA", (a.size[0] + 60, a.size[1] + 30), (0, 0, 0, 0))
+                ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.size[0] - 1, pill.size[1] - 1],
+                                                       radius=pill.size[1] // 2, fill=(0, 0, 0, int(190 * k)))
+                img.alpha_composite(pill, (int((W - pill.size[0]) / 2), ay - 15))
             img.alpha_composite(a, (int((W - a.size[0]) / 2), ay))
         writer.add(img.convert("RGB"))
+    if bgv:
+        bg_p.kill()
     music = orchestra_mod.make_music(v["music"], total, v["seed"] + 100, [0.3])
     writer.close(mixdown(music, events, total), peak=0.7)
     return total
