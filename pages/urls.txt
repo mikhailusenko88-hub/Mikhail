@@ -1,8 +1,10 @@
-https://crm.nashdekor.ru/
-https://crm.nashdekor.ru/login
-https://crm.nashdekor.ru/api/catalog
-https://crm.nashdekor.ru/api/ship
-https://crm.nashdekor.ru/rescue/
-https://nashdekor.ru/
+https://nashdekor.ru/assets/p.js?v=202612231210
 https://nashdekor.ru/catalog/plintusy/
-https://mail.nashdekor.ru/
+https://crm.nashdekor.ru/login?n=1
+https://crm.nashdekor.ru/api/catalog?n=1
+https://crm.nashdekor.ru/login?n=2
+https://crm.nashdekor.ru/api/catalog?n=2
+https://crm.nashdekor.ru/login?n=3
+https://crm.nashdekor.ru/api/catalog?n=3
+https://crm.nashdekor.ru/login?n=4
+https://crm.nashdekor.ru/api/catalog?n=4
