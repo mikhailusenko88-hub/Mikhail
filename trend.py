@@ -525,7 +525,153 @@ def scene_fit():
     camera((0, float(A.get("camy", "-1.4")), float(A.get("camz", "4.6"))), (0, float(A.get("tgy", "0.0")), 0), float(A.get("lens", "28")))
 
 
-{"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton, "fit": scene_fit}[MODE]()
+# ---------------------------------------------------------------- «ball sort»: шарики сами раскладываются по пробиркам
+def tube_mesh(name, r, h, thick, mats):
+    """пробирка: полусферическое дно + цилиндр, открыта сверху; стекло — solidify по центру поверхности"""
+    seg = 40
+    prof = []
+    for k in range(1, 9):
+        a = -math.pi / 2 + k * (math.pi / 2) / 8
+        prof.append((r * math.cos(a), r + r * math.sin(a)))
+    prof.append((r, h))
+    bm = bmesh.new()
+    pole = bm.verts.new((0, 0, 0))
+    rings = [[bm.verts.new((pr * math.cos(2 * math.pi * i / seg), pr * math.sin(2 * math.pi * i / seg), pz)) for i in range(seg)]
+             for pr, pz in prof]
+    for i in range(seg):
+        bm.faces.new((pole, rings[0][(i + 1) % seg], rings[0][i]))
+    for a_, b_ in zip(rings[:-1], rings[1:]):
+        for i in range(seg):
+            j = (i + 1) % seg
+            bm.faces.new((a_[i], a_[j], b_[j], b_[i]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for m in mats:
+        me.materials.append(m)
+    o = bpy.data.objects.new(name, me)
+    sc.collection.objects.link(o)
+    so = o.modifiers.new("solid", "SOLIDIFY")
+    so.thickness = thick
+    so.offset = 0.0
+    for pg in me.polygons:
+        pg.use_smooth = True
+    return o
+
+
+def scene_sort():
+    d = json.load(open(A.get("puzzle", "tools/sort_6_8.json")))
+    CAP = d["cap"]
+    start = [list(t) for t in d["start"]]
+    moves = d["moves"]
+    NT = len(start)
+    per = int(A.get("perrow", "4"))
+    rb = float(A.get("rb", "0.034"))
+    rt = rb * 1.16
+    ht = rt + (2 * CAP - 1) * rb + rb * 1.5
+    gx, gz = float(A.get("sgx", "0.165")), float(A.get("sgz", "0.52"))
+    nrow = (NT + per - 1) // per
+    world(hexcol(A.get("top", "#2b2350")), hexcol(A.get("bot", "#4a3a7a")), float(A.get("wstr", "0.55")))
+    m_glass = bpy.data.materials.new("glass")
+    m_glass.use_nodes = True
+    bg_ = m_glass.node_tree.nodes["Principled BSDF"]
+    bg_.inputs["Transmission Weight"].default_value = 1.0
+    bg_.inputs["Roughness"].default_value = 0.02
+    bg_.inputs["IOR"].default_value = 1.45
+    bg_.inputs["Base Color"].default_value = (0.95, 0.97, 1.0, 1)
+    m_shelf = mat("shelf", hexcol(A.get("shelf", "#c89a6a")), rough=0.4, coat=0.3)
+    COLS = A.get("bcols", "#ff3b3b,#ff9f1c,#ffe14d,#3ddc57,#2f8cff,#b45cff,#ff6fc8,#33e0d0").split(",")
+    m_ball = [mat(f"b{k}", hexcol(c), rough=0.12, coat=1.0, emit=hexcol(c), es=0.0) for k, c in enumerate(COLS)]
+    pos = []
+    for t in range(NT):
+        r_, c_ = divmod(t, per)
+        n_in = min(per, NT - r_ * per)
+        x = (c_ - (n_in - 1) / 2) * gx
+        z = ((nrow - 1) / 2 - r_) * gz
+        pos.append((x, z))
+        tb = tube_mesh(f"tube{t}", rt, ht, 0.004, [m_glass])
+        tb.location = (x, 0, z)
+    for r_ in range(nrow):
+        z = ((nrow - 1) / 2 - r_) * gz
+        box(f"shelf{r_}", (per * gx + 0.06, 0.12, 0.025), (0, 0.0, z - 0.0125 - 0.002), [m_shelf])
+    fps = 30
+
+    def slot(t, k):
+        return Vector((pos[t][0], 0, pos[t][1] + rb + 0.004 + k * 2 * rb))
+    # шарики: объект на каждый, движение по ходам
+    balls = []
+    tubes = [[] for _ in range(NT)]
+    for t, col in enumerate(start):
+        for k, c in enumerate(col):
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=40, ring_count=20, radius=rb, location=tuple(slot(t, k)))
+            o = bpy.context.active_object
+            bpy.ops.object.shade_smooth()
+            o.data.materials.append(m_ball[c])
+            balls.append({"o": o, "c": c, "keys": [(1, slot(t, k))]})
+            tubes[t].append(len(balls) - 1)
+    t0 = float(A.get("t0", "0.7"))
+    d0, d1 = float(A.get("mv0", "0.62")), float(A.get("mv1", "0.30"))
+    tcur = t0
+    ups = ht + rb * 1.8
+    done_tubes = set()
+    for mi, (a, b) in enumerate(moves):
+        D = d0 + (d1 - d0) * min(1.0, mi / max(1, len(moves) * 0.6))
+        bi = tubes[a].pop()
+        k_to = len(tubes[b])
+        tubes[b].append(bi)
+        p0 = slot(a, len(tubes[a]))
+        p3 = slot(b, k_to)
+        p1 = Vector((p0.x, 0, pos[a][1] + ups))
+        p2 = Vector((p3.x, 0, pos[b][1] + ups))
+        if abs(pos[a][1] - pos[b][1]) > 1e-6:                    # между рядами — подъём выше верхнего
+            top = max(pos[a][1], pos[b][1]) + ups
+            p1.z = p2.z = top
+        ta, tb_, tc, td_ = tcur, tcur + 0.30 * D, tcur + 0.62 * D, tcur + D
+        balls[bi]["keys"] += [(ta * fps + 1, p0), (tb_ * fps + 1, p1), (tc * fps + 1, p2), (td_ * fps + 1, p3)]
+        EVENTS.append([round(td_ * fps + 1, 2), "drop", mi, balls[bi]["c"], k_to])
+        if len(tubes[b]) == CAP and len({balls[i]["c"] for i in tubes[b]}) == 1 and b not in done_tubes:
+            done_tubes.add(b)
+            EVENTS.append([round(td_ * fps + 1, 2), "done", b, balls[bi]["c"], len(done_tubes)])
+            for i in tubes[b]:
+                balls[i].setdefault("glow", []).append(td_)
+        tcur = td_ + float(A.get("pause", "0.04"))
+    EVENTS.append([round(tcur * fps + 1, 2), "solved", 0, 0, 0])
+    STATE["sort_end"] = tcur
+    for bdat in balls:
+        o = bdat["o"]
+        ks = bdat["keys"]
+        for f in range(1, END + 1):
+            # кусочно: подъём и спуск — с плавностью, перенос — плавно
+            p = ks[0][1]
+            for (fa, pa), (fb, pb) in zip(ks[:-1], ks[1:]):
+                if f >= fb:
+                    p = pb
+                elif f > fa:
+                    u = (f - fa) / (fb - fa)
+                    u = u * u * (3 - 2 * u)
+                    p = pa.lerp(pb, u)
+                    break
+                else:
+                    break
+            o.location = p
+            o.keyframe_insert("location", frame=f)
+    for k, m in enumerate(m_ball):                      # вспышка собранной пробирки: свечение этого цвета
+        node = m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+        tg = sorted({g for bd in balls if bd["c"] == k for g in bd.get("glow", [])})
+        node.default_value = 0.0
+        node.keyframe_insert("default_value", frame=1)
+        for g in tg:
+            f0 = g * fps + 1
+            for df, v in ((0, 0.0), (2, 2.5), (14, 0.0)):
+                node.default_value = v
+                node.keyframe_insert("default_value", frame=f0 + df)
+    area_light((-0.6, -1.2, 1.2), (0, 0, 0.1), 1.2, float(A.get("kpow", "90")))
+    area_light((0.8, -0.8, 0.6), (0, 0, 0.1), 1.6, float(A.get("fpow", "40")), (0.85, 0.9, 1.0))
+    area_light((0, 0.8, 0.8), (0, 0, 0.2), 1.5, float(A.get("bpow", "60")))
+    camera((0, float(A.get("camy", "-2.2")), float(A.get("camz", "0.5"))), (0, 0, float(A.get("tgz", "0.2"))), float(A.get("lens", "42")))
+
+
+{"domino": scene_domino, "pendulum": scene_pendulum, "galton": scene_galton, "fit": scene_fit, "sort": scene_sort}[MODE]()
 
 
 def track_events(f):
