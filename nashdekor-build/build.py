@@ -1948,6 +1948,15 @@ for _dir, _subs, _files in os.walk(SITE):
         if _h2 != _h:
             open(_p, "w", encoding="utf-8").write(_h2)
 print("мини-приложение MAX: подключение на %d страницах" % _max_n)
+# ---------- «Мебель на заказ» /mebel/ (23.12.2026): собирает nashdekor-build/mebel/mebel.py; ошибка там не мешает остальному сайту.
+# Пока в mebel.py OPEN = False — раздел по прямой ссылке, noindex, в sitemap и меню его нет.
+try:
+    import subprocess as _sp
+    print(_sp.run([sys.executable, os.path.join(HERE, "mebel", "mebel.py")], capture_output=True, text=True, check=True).stdout.strip())
+    if re.search(r"^OPEN = True", open(os.path.join(HERE, "mebel", "mebel.py"), encoding="utf-8").read(), re.M):
+        for _s in ("", "kuhni/", "shkafy/", "garderobnye/", "tv-zony/"): urls.append(("%s/mebel/%s" % (BASE, _s), "weekly", "0.8"))
+except Exception as _e:
+    print("мебель: не собралось, остаётся прошлая версия —", _e)
 # ---------- sitemap.xml — в самом конце, когда все страницы уже записаны (и с подключением MAX) ----------
 # lastmod — настоящая дата изменения страницы (25.11.2026; раньше всем ставилась дата сборки). Google учитывает lastmod, только
 # если он «consistently and verifiably accurate». Хэш страницы без ?v=… (как у IndexNow: «без изменений по сути») хранится

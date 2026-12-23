@@ -80,6 +80,8 @@ else:
         if a is not None and b is not None and VER.sub("", a) == VER.sub("", b):
             same += 1  # поменялась только версия файлов (?v=...), сама страница та же
             continue
+        if b is not None and re.search(r'<meta name="robots" content="noindex', b):
+            continue  # страница закрыта от поиска (черновик раздела) — не отправляем
         real.append(f)
     urls = sorted({file_to_url(f) for f in real})
     say(f"- режим: изменённые страницы ({len(urls)}) из {len(files)} изменённых файлов; без изменений по сути (только ?v=): {same}")
