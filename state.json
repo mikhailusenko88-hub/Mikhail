@@ -429,6 +429,17 @@
    "title": "1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
    "pl": true,
    "at": "2026-12-22 19:01 МСК"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": 1,
+   "key": "hi_y_project",
+   "no": 44,
+   "link": "https://youtube.com/shorts/01ViGyEEqaU",
+   "title": "Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-23 09:31 МСК"
   }
  ],
  "chat_done": [
@@ -474,6 +485,7 @@
   "hi_y_notes",
   "hi_y_udhaar",
   "hi_y_fees",
-  "hi_y_late"
+  "hi_y_late",
+  "hi_y_project"
  ]
 }

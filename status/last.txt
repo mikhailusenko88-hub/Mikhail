@@ -1,4 +1,4 @@
-ТЕСТ ОК: переписка №44 hi_y_project собрана (не выложена)
+ВЫЛОЖЕНО 2026-12-23 слот 1: переписка №44 hi_y_project https://youtube.com/shorts/01ViGyEEqaU, за 31 с
 
 {
  "title": "Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
@@ -22,6 +22,10 @@
 }
 
 --- журнал (время Индии) ---
-02:02:45 режим test, событие push
-02:02:47   переписка hi_y_project: 6 сообщений, ролик 17.1 с
-02:03:06 переписка №44 hi_y_project отрендерена за 22 с (1.7 МБ)
+12:00:46 режим publish, событие workflow_dispatch
+12:00:46 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:49   переписка hi_y_project: 6 сообщений, ролик 17.1 с
+12:01:13 переписка №44 hi_y_project отрендерена за 27 с (1.7 МБ)
+12:01:16 YouTube: https://youtube.com/shorts/01ViGyEEqaU
+12:01:16 в плейлисте
+12:01:17 статус: public uploaded
