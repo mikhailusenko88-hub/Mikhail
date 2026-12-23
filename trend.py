@@ -289,10 +289,10 @@ def scene_galton():
     gx, gz = float(A.get("gx", "0.11")), float(A.get("gz", "0.095"))
     rows = int(A.get("prow", "12"))
     nb = int(A.get("balls", "240"))
-    world(hexcol(A.get("top", "#cfe3f7")), hexcol(A.get("bot", "#f6f8fb")), float(A.get("wstr", "1.0")))
-    m_board = mat("board", hexcol(A.get("board", "#fbfaf7")), rough=0.5)
-    m_peg = mat("peg", hexcol("#d8b25a"), rough=0.18, metal=1.0)
-    m_div = mat("div", hexcol("#b9cfe6"), rough=0.1, coat=1.0)
+    world(hexcol(A.get("top", "#1b2740")), hexcol(A.get("bot", "#2a3b5c")), float(A.get("wstr", "0.5")))
+    m_board = mat("board", hexcol(A.get("board", "#1d2b47")), rough=0.45, coat=0.3)
+    m_peg = mat("peg", hexcol("#e0b65a"), rough=0.15, metal=1.0)
+    m_div = mat("div", hexcol(A.get("divc", "#dfe8f5")), rough=0.15, coat=1.0)
     rb_world(float(A.get("ts", "0.8")), int(A.get("steps", "25")), int(A.get("iters", "25")))
     zpeg0 = float(A.get("zpeg0", "0.95"))                 # нижний ряд гвоздиков
     ztop = zpeg0 + (rows - 1) * gz
@@ -315,7 +315,7 @@ def scene_galton():
             bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=pr, depth=2 * br + 0.022, location=(x, 0, z), rotation=(math.pi / 2, 0, 0))
             p = bpy.context.active_object
             p.data.materials.append(m_peg)
-            add_rb(p, "PASSIVE", "CYLINDER", fric=0.1, rest=float(A.get("prest", "0.45")))
+            add_rb(p, "PASSIVE", "CYLINDER", fric=0.1, rest=float(A.get("prest", "0.15")))
     nbins = rows + 1
     zb_top = zpeg0 - gz * 0.6
     for j in range(nbins + 1):                           # перегородки корзин
@@ -358,12 +358,12 @@ def scene_galton():
             bpy.ops.object.shade_smooth()
             layer = int((zz - zf) / (2.05 * br))
             b_.data.materials.append(cols[(layer // 2) % 8])
-            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=0.1, rest=float(A.get("brest", "0.35")), damp=(0.05, 0.1), margin=0.0005)
+            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=0.1, rest=float(A.get("brest", "0.15")), damp=(0.08, 0.1), margin=0.0005)
             TRACK.append((b_, "ball", k))
             k += 1
         zz += 2.05 * br
-    area_light((-0.8, -2.0, ztop + 0.6), (0, 0, ztop / 2), 3.0, float(A.get("kpow", "500")))
-    area_light((1.2, -1.5, 0.4), (0, 0, ztop / 2), 3.0, float(A.get("fpow", "200")))
+    area_light((-0.8, -2.0, ztop + 0.6), (0, 0, ztop / 2), 3.0, float(A.get("kpow", "260")))
+    area_light((1.2, -1.5, 0.4), (0, 0, ztop / 2), 3.0, float(A.get("fpow", "90")))
     camera((0, -float(A.get("camd", "6.5")), float(A.get("camz", str((ztop + 0.9) / 2)))),
            (0, 0, float(A.get("tgz", str((ztop + 0.9) / 2)))), float(A.get("lens", "50")))
     STATE["ball_v"] = {}

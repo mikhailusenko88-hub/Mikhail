@@ -1,2 +1,5 @@
-# 2026-12-24 01:55 МСК — новый формат «perfect fit»: фигуры падают в свои гнёзда (проба)
+# 2026-12-24 02:05 МСК — fit проба; плинко темнее и с мягкими отскоками; маятники — два ракурса
 ff1 py=trend.py mode=fit end=330 frames=1,30,60,120,200,330 res=540x960 samples=24
+gb2 py=trend.py mode=galton end=420 bake=1 frames=1,60,120,200,300,420 res=540x960 samples=16
+pw2 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 camx=-0.5 camy=-0.35 camz=1.5 tgx=0.55 tgz=0.55 lens=26
+pw3 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 camx=-0.45 camy=-0.6 camz=1.0 tgx=0.6 tgz=0.62 lens=28
