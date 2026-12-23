@@ -333,17 +333,27 @@ def head(t, desc, canon, og_img, extra_ld, root):
             '<style>%s</style><link rel="stylesheet" href="%sassets/p.css?v=%s"><link rel="stylesheet" href="%sassets/brand.css?v=%s"><meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#26292E" media="(prefers-color-scheme: dark)"><link rel="preload" href="%sassets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="%sassets/fonts/inter-600.woff" as="font" type="font/woff" crossorigin></head><body>' % (
                 esc(t), esc(desc), canon, root, root, root, "product" if "/p/" in canon else "website", esc(t), esc(desc), canon, og_img, extra_ld, RESET_CSS, root, VER, root, VER, root, root))   # 14.12.2026: + inter-600 (заголовки) — без него H1 перестраивался после загрузки шрифта и сдвигал фото
 
+# «Мебель на заказ» (23.12.2026, Михаил: «открывай его»): переключатель под шапкой, ссылка в подвале, блок на главной, ссылки с похожих страниц.
+# Выключить всё сразу: OPEN = False в mebel/mebel.py и пересобрать.
+MEBEL_OPEN = bool(re.search(r"^OPEN = True", open(os.path.join(HERE, "mebel", "mebel.py"), encoding="utf-8").read(), re.M))
+def mebel_switch(root):
+    return ('<div class="mb-sw"><nav class="wrap" aria-label="Разделы магазина"><a href="%s" aria-current="true">Панели и плинтусы</a><a href="%smebel/">Мебель на заказ</a></nav></div>' % (root or "./", root)) if MEBEL_OPEN else ""
+def mebel_more(root, pic, alt, h, text, links):
+    if not MEBEL_OPEN: return ""
+    return ('<section class="tvsec mb-more2"><h2>%s</h2><a href="%smebel/%s/"><img src="%simg/mebel/%s.webp" width="1200" height="900" alt="%s — 3D-визуализация" loading="lazy"></a><div><p>%s</p><p>%s</p></div></section>' % (
+        esc(h), root, links[0][0], root, pic, esc(alt), esc(text), " ".join('<a class="btn%s" href="%smebel/%s/">%s</a>' % ("" if i == 0 else " ghost", root, s, esc(n)) for i, (s, n) in enumerate(links))))
 def header(root):
     return ('<header class="top"><div class="wrap bar"><a class="logo" href="%s" aria-label="Наш декор — на главную"><svg viewBox="0 0 724 120" width="169" height="28" aria-hidden="true" focusable="false"><use href="%sassets/logo.svg#logo"/></svg></a>'
             '<nav class="links"><a href="%scatalog/stenovye-paneli/">Стеновые панели</a><a href="%scatalog/plintusy/">Плинтусы</a><a href="%s#calc">Расчёт стены</a><a href="%sstati/">Статьи</a><a href="%sdostavka/">Доставка</a></nav>'
             '<a class="cartlink" href="%skorzina/" aria-label="Корзина"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="t">Корзина</span><span class="cartn" hidden>0</span></a>'
-            '<a class="btn sm" href="#order">Заказать</a></div></header>' % (root, root, root, root, root, root, root, root))
+            '<a class="btn sm" href="#order">Заказать</a></div></header>' % (root, root, root, root, root, root, root, root)) + mebel_switch(root)
 
 def footer(root):
     cats = "".join('<a href="%scatalog/%s/" style="color:inherit">%s</a>' % (root, s, esc(menu)) for _, s, menu, _, _, _, _ in CATS)
     cats += '<a href="%scatalog/tv-zona/" style="color:inherit">ТВ-зона с рейками</a>' % root   # 08.12.2026
     cats += '<a href="%scatalog/prihozhaya/" style="color:inherit">Панели в прихожую</a>' % root   # 19.12.2026
     cats += '<a href="%scatalog/spalnya/" style="color:inherit">Панели в спальню</a>' % root   # 22.12.2026
+    if MEBEL_OPEN: cats += '<a href="%smebel/" style="color:inherit">Мебель на заказ</a>' % root   # 23.12.2026
     avito = (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit">Мы на Авито</a>' % esc(SHOP["avito"])) if SHOP.get("avito") else ""
     avito += (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit" data-channel>Канал в MAX</a>' % esc(SHOP["channel"])) if SHOP.get("channel") else ""
     avito += (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit" data-tgchannel>Канал в Telegram</a>' % esc(SHOP["tgchannel"])) if SHOP.get("tgchannel") else ""
@@ -1159,7 +1169,7 @@ def tv_page():
     og = (BASE + "/img/int/tv1/%s.jpg" % slug(hero["a"])) if int_shot("tv1", slug(hero["a"])) else BASE + "/og.jpg"
     body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
-            sections_nav("tv", ROOT) + top_html + schemes + decors + white + extras + mont + faq_html + '</div>' +
+            sections_nav("tv", ROOT) + top_html + schemes + decors + white + extras + mont + mebel_more(ROOT, "t-dub", "ТВ-зона с тумбой, пеналами и рейками под дуб", "ТВ-зона вместе с мебелью", "К рейкам можно заказать тумбу и пеналы по размеру стены. Соберите всё вместе в 3D и посмотрите примерную стоимость.", (("tv-zony", "Собрать ТВ-зону"),)) + faq_html + '</div>' +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(t, desc, url, og, ld, ROOT) + body
@@ -1323,7 +1333,7 @@ def hall_page():
     og = (BASE + "/img/int/hall/%s.jpg" % slug(d["a"])) if int_shot("hall", slug(d["a"])) else BASE + "/og.jpg"
     body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
-            sections_nav("hall", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + faq_html + '</div>' +
+            sections_nav("hall", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + mebel_more(ROOT, "p-uzkaya", "Узкая прихожая глубиной 40 см с открытыми дверями", "Шкаф и прихожая по размеру коридора", "К стене с панелями можно заказать шкаф: глубина от 35 см, место для одежды и обуви. Соберите его в 3D и посмотрите примерную стоимость.", (("prihozhie", "Собрать прихожую"), ("shkafy-kupe", "Шкафы-купе"))) + faq_html + '</div>' +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(t, desc, url, og, ld, ROOT) + body
@@ -1490,7 +1500,7 @@ def bed_page():
     og = (BASE + "/img/int/bed1/%s.jpg" % slug(d["a"])) if int_shot("bed1", slug(d["a"])) else BASE + "/og.jpg"
     body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
-            sections_nav("bed", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + faq_html + '</div>' +
+            sections_nav("bed", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + mebel_more(ROOT, "s-nisha", "Встроенный шкаф в нишу, открытые двери", "Шкаф или гардеробная в спальню", "Шкаф от стены до стены или гардеробная по вашим размерам. Соберите в 3D, разложите вещи по секциям и посмотрите примерную стоимость.", (("vstroennye-shkafy", "Собрать шкаф"), ("garderobnye", "Гардеробные"))) + faq_html + '</div>' +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(t, desc, url, og, ld, ROOT) + body
@@ -1849,6 +1859,15 @@ def home_sync():
         block = ('<section id="otzyvy"><div class="wrap"><div class="head"><div><h2>Отзывы и наши работы</h2><p>Стены наших покупателей — фото и отзывы.</p></div></div>'
                  '<div class="revlist">%s</div><p class="more"><a class="btn ghost" href="otzyvy/">Все отзывы</a></p></div></section>' % "".join(review_html(r, "") for r in REVIEWS[-6:][::-1]))
     h = re.sub(r"<!--ed:reviews-->.*?<!--/ed:reviews-->", lambda _: "<!--ed:reviews-->%s<!--/ed:reviews-->" % block, h, flags=re.S)
+    h = re.sub(r"<!--ed:mebelsw-->.*?<!--/ed:mebelsw-->", lambda _: "<!--ed:mebelsw-->%s<!--/ed:mebelsw-->" % mebel_switch(""), h, flags=re.S)
+    mb = ""
+    if MEBEL_OPEN:   # 23.12.2026
+        cards = (("kuhni", "k-shalfey", "Кухни", "прямые и угловые, до потолка"), ("vstroennye-shkafy", "s-nisha", "Встроенные шкафы", "в нишу, распашные и купе"),
+                 ("prihozhie", "p-uzkaya", "Прихожие", "глубина от 35 см"), ("tv-zony", "t-dub", "ТВ-зоны", "мебель вместе с рейками"))
+        mb = ('<section id="mebel"><div class="wrap"><div class="head"><div><h2>Мебель на заказ в Санкт-Петербурге</h2><p>Введите размеры, и кухня или шкаф соберётся в 3D: меняйте цвета, открывайте двери, смотрите примерную стоимость. Точная цена будет после замера.</p></div></div>'
+              '<div class="mbh">%s</div><p class="more"><a class="btn" href="mebel/">Собрать свою мебель</a></p></div></section>' % "".join(
+                  '<a href="mebel/%s/"><img src="img/mebel/%s.webp" width="1200" height="900" alt="%s на заказ — 3D-визуализация" loading="lazy"><b>%s</b><span>%s</span></a>' % (s, p, n, n, d) for s, p, n, d in cards))
+    h = re.sub(r"<!--ed:mebel-->.*?<!--/ed:mebel-->", lambda _: "<!--ed:mebel-->%s<!--/ed:mebel-->" % mb, h, flags=re.S)
     if h != h0: open(path, "w", encoding="utf-8").write(h)
 home_sync()
 
@@ -1949,11 +1968,11 @@ for _dir, _subs, _files in os.walk(SITE):
             open(_p, "w", encoding="utf-8").write(_h2)
 print("мини-приложение MAX: подключение на %d страницах" % _max_n)
 # ---------- «Мебель на заказ» /mebel/ (23.12.2026): собирает nashdekor-build/mebel/mebel.py; ошибка там не мешает остальному сайту.
-# Пока в mebel.py OPEN = False — раздел по прямой ссылке, noindex, в sitemap и меню его нет.
+# OPEN = True в mebel.py (с 23.12.2026) — раздел в меню, sitemap и поиске; False — по прямой ссылке и noindex.
 try:
     import subprocess as _sp
     print(_sp.run([sys.executable, os.path.join(HERE, "mebel", "mebel.py")], capture_output=True, text=True, check=True).stdout.strip())
-    if re.search(r"^OPEN = True", open(os.path.join(HERE, "mebel", "mebel.py"), encoding="utf-8").read(), re.M):
+    if MEBEL_OPEN:
         for _s in [""] + [_d + "/" for _d in sorted(os.listdir(os.path.join(SITE, "mebel"))) if os.path.isdir(os.path.join(SITE, "mebel", _d))]: urls.append(("%s/mebel/%s" % (BASE, _s), "weekly", "0.8"))
 except Exception as _e:
     print("мебель: не собралось, остаётся прошлая версия —", _e)
