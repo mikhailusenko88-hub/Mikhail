@@ -26,7 +26,7 @@ const DEF = {
   kitchen: { t: "kitchen", form: "line", l: 3200, b: 2400, hc: 2700, up: "ceil", tall: 1700, fr: 1, col: 0, dw: 1, mat: "film", c1: "sage", c2: "milk", top: "oak", apron: "top", hnd: "gola", mir: 0 },
   wardrobe: { t: "wardrobe", l: 2000, hc: 2600, d: 600, door: "swing", place: "niche", mat: "film", c1: "milk", c2: "oak", hnd: "black", fill: "", mir: 0 },
   closet: { t: "closet", form: "corner", l: 2400, b: 1900, hc: 2600, d: 500, mat: "ldsp", c2: "oak", c1: "oak", hnd: "black", fill: "", mir: 0 },
-  wc: { t: "wc", l: 900, hc: 2600, d: 250, mat: "film", c1: "white", c2: "white", hnd: "gola", mir: 0 },
+  wc: { t: "wc", l: 900, hc: 2600, d: 200, mat: "film", c1: "white", c2: "white", hnd: "gola", mir: 0 },
   tv: { t: "tv", l: 3600, hc: 2700, tvs: 65, pen: "one", slat: "3-7", slw: 1700, shelf: 1, mat: "film", c1: "cash", c2: "oak", hnd: "gola", mir: 0 }
 };
 const LIM = {
@@ -229,13 +229,14 @@ function build(s0, P) {
 
   /* ================= ШКАФ НАД ИНСТАЛЛЯЦИЕЙ ================= */
   function wc() {
-    const D = s.d, ih = 1150, id = 150, H = s.hc - 20, h = H - ih, n = Math.max(1, Math.ceil(W / 900)), tile = M("tile", { c: "#E4E1DA", r: .25, t: 4, k: 300 }), cer = m.white; add(0, 0, 0, W, ih, id, tile, { off: 0 }); add(0, ih, 0, W, h + 20, 6, tile, { off: 0 });
+    const D = s.d, ih = 1150, id = D,   /* фасад шкафа вровень с коробом инсталляции (Михаил 23.12) */
+       H = s.hc - 20, h = H - ih, n = Math.max(1, Math.ceil(W / 900)), tile = M("tile", { c: "#E4E1DA", r: .25, t: 4, k: 300 }), cer = m.white; add(0, 0, 0, W, ih, id, tile, { off: 0 }); add(0, ih, 0, W, h + 20, 6, tile, { off: 0 });
     let x = 0; for (let i = 0; i < n; i++) { const w = i === n - 1 ? W - x : r10(W / n), q = mod("С" + (i + 1), "Шкаф с полками", x, ih + 6, 0, w, h - 6, D, { kind: "wc", lvl: "up" }), y = ih + 6, hh = h - 6; carcass(x, y, 6, w, hh, D - F - 6, m.body, { skin: front(s.c1) }); const ns = Math.max(1, Math.round(hh / 340) - 1), wd = w - GAP, X = x + GAP / 2, zz = D - F;
       for (let k = 0; k <= ns; k++) { const yy = y + hh * k / (ns + 1) + (k ? 0 : T - T); if (k) add(x + T, yy, 10, w - 2 * T, T, D - F - 30, m.body); const y1 = yy + T, zc = 6 + (D - F) * .5, rr = Math.min(50, D * .22); if (k % 2) for (let j = 0; j < Math.floor((w - 80) / 125); j++) for (let u = 0; u < 1 + (j + i) % 2; u++) turn(x + 90 + j * 125, y1 + u * 98, zc, [[18, 0], [rr, 0], [rr, 95], [18, 95]], m.white, { n: 18 }); else for (let j = 0; j < Math.floor((w - 80) / 95); j++) turn(x + 75 + j * 95, y1, zc, [[0, 0], [30, 0], [30, 150 + j * 37 % 50], [12, 185 + j * 37 % 50], [12, 215 + j * 37 % 50], [0, 215 + j * 37 % 50]], [m.cer, m.leaf, M("btl", { c: "#7E93A6", r: .4 })][(j + k) % 3], { n: 14 }); }
       const up = { up: true }; if (w > 500) { leaf(X, y, zz, wd / 2 - 1.5, hh - 3, s.c1, "L", q, up); leaf(X + wd / 2 + 1.5, y, zz, wd / 2 - 1.5, hh - 3, s.c1, "R", q, up); } else leaf(X, y, zz, wd, hh - 3, s.c1, "L", q, up); x += w; }
     const cx = W / 2; add(cx - 122, 930, id, 244, 164, 8, m.steel, { b: 3 }); for (const [a, b] of [[-104, 124], [28, 76]]) add(cx + a, 948, id + 8, b, 128, 3, M("btn", { c: "#DADBDB", r: .3, me: 1 }), { b: 2 });
     turn(cx, 70, id + 350, [[0, 0], [70, 0], [120, 90], [168, 240], [180, 330], [172, 336], [0, 336]], cer, { n: 36 }); add(cx - 176, 250, id, 352, 156, 352, cer, { b: 10 }); add(cx - 110, 110, id, 220, 150, 330, cer, { b: 30 }); turn(cx, 408, id + 350, [[0, 0], [184, 0], [186, 12], [182, 30], [0, 34]], cer, { n: 36 }); add(cx - 184, 408, id + 60, 368, 31, 292, cer, { b: 9 });
-    pay("Шкаф", (R.wcb || 0) * W / 1000 * (h / 1400) * (.8 + .2 * D / 250) * (R.wmat && R.wmat[s.mat] || 1)); dims.push({ t: W, a: [0, 0, id + 620], b: [W, 0, id + 620] }, { t: h, v: 1, x: W, y: ih }); room(W, 0, { niche: 560, h: H + 20 }); return { h: H + 20, title: "Шкаф над инсталляцией" };
+    pay("Шкаф", (R.wcb || 0) * W / 1000 * (h / 1400) * (.8 + .2 * D / 250) * (R.wmat && R.wmat[s.mat] || 1)); dims.push({ t: W, a: [0, 0, id + 620], b: [W, 0, id + 620] }, { t: h, v: 1, x: W, y: ih }); room(W, 0, { niche: D + 430, h: H + 20 }); return { h: H + 20, title: "Шкаф над инсталляцией" };
   }
   /* комната */
   function room(L, B, o) { run = 0; const h = o.h || s.hc, ex = 3600, zf = Math.max(7000, B + 4500), left = B ? 0 : -ex, bz = o.niche || 0; const w = m.wall; const hc = Math.max(h, bz ? h + 200 : 0); parts.push({ x: left - 80, y: hc, z: -60, w: L + ex - left + 80, h: 40, d: zf + 60, m: m.ceil, g: -1, run: 0, off: 0, ns: 1 });
