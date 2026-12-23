@@ -240,7 +240,7 @@ def scene_pendulum():
     world(hexcol(A.get("top", "#1c2a44")), hexcol(A.get("bot", "#3a5378")), float(A.get("wstr", "0.6")))
     m_bar = mat("bar", hexcol("#c9a46a"), rough=0.25, metal=1.0)
     m_str = mat("str", hexcol("#e8e8e8"), rough=0.4)
-    floor = box("floor", (10, 10, 0.02), (0, 0, -0.01), [mat("floor", hexcol(A.get("floor", "#2b3d5c")), rough=0.5, coat=0.3)])
+    floor = box("floor", (10, 10, 0.02), (0, 0, -0.01), [mat("floor", hexcol(A.get("floor", "#1f2d47")), rough=0.85)])
     length = (N - 1) * sp
     bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.012, depth=length + 0.16, location=(length / 2, 0, Z0), rotation=(0, math.pi / 2, 0))
     bpy.context.active_object.data.materials.append(m_bar)
@@ -290,16 +290,16 @@ def scene_pendulum():
 # ---------------------------------------------------------------- плинко (доска Гальтона)
 def scene_galton():
     br = float(A.get("br", "0.02"))
-    pr = float(A.get("pr", "0.011"))
-    gx, gz = float(A.get("gx", "0.11")), float(A.get("gz", "0.095"))
+    pr = float(A.get("pr", "0.016"))
+    gx, gz = float(A.get("gx", "0.085")), float(A.get("gz", "0.085"))
     rows = int(A.get("prow", "12"))
-    nb = int(A.get("balls", "240"))
+    nb = int(A.get("balls", "220"))
     world(hexcol(A.get("top", "#1b2740")), hexcol(A.get("bot", "#2a3b5c")), float(A.get("wstr", "0.5")))
     m_board = mat("board", hexcol(A.get("board", "#1d2b47")), rough=0.45, coat=0.3)
     m_peg = mat("peg", hexcol("#e0b65a"), rough=0.15, metal=1.0)
     m_div = mat("div", hexcol(A.get("divc", "#dfe8f5")), rough=0.15, coat=1.0)
     rb_world(float(A.get("ts", "0.8")), int(A.get("steps", "25")), int(A.get("iters", "25")))
-    zpeg0 = float(A.get("zpeg0", "0.95"))                 # нижний ряд гвоздиков
+    zpeg0 = float(A.get("zpeg0", "1.15"))                 # нижний ряд гвоздиков
     ztop = zpeg0 + (rows - 1) * gz
     wid = (rows + 1) * gx
     back = box("back", (wid + 0.16, 0.02, ztop + 0.9), (0, br + 0.012, (ztop + 0.9) / 2), [m_board])
@@ -320,7 +320,7 @@ def scene_galton():
             bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=pr, depth=2 * br + 0.022, location=(x, 0, z), rotation=(math.pi / 2, 0, 0))
             p = bpy.context.active_object
             p.data.materials.append(m_peg)
-            add_rb(p, "PASSIVE", "CYLINDER", fric=0.1, rest=float(A.get("prest", "0.15")))
+            add_rb(p, "PASSIVE", "CYLINDER", fric=0.05, rest=float(A.get("prest", "0.05")))
     nbins = rows + 1
     zb_top = zpeg0 - gz * 0.6
     for j in range(nbins + 1):                           # перегородки корзин
@@ -329,9 +329,9 @@ def scene_galton():
         add_rb(d_, "PASSIVE", "BOX", fric=0.1, rest=0.1)
     zf = ztop + 0.12                                      # воронка над верхним рядом
     for sx_ in (-1, 1):
-        L_ = 0.75
-        ang = math.radians(32)
-        cx_ = sx_ * (4.0 * br + L_ / 2 * math.cos(ang))
+        L_ = float(A.get("flen", "1.0"))
+        ang = math.radians(float(A.get("fang", "40")))
+        cx_ = sx_ * (float(A.get("fexit", "2.3")) * br + L_ / 2 * math.cos(ang))
         cz_ = zf + L_ / 2 * math.sin(ang)
         fw = box(f"fun{sx_}", (L_, 2 * br + 0.02, 0.016), (cx_, 0, cz_), [m_div])
         fw.rotation_euler = (0, -sx_ * ang, 0)
@@ -352,7 +352,8 @@ def scene_galton():
     zz = zf + 0.03
     while k < nb:                                        # шары лежат в воронке слоями (цвет по слою)
         z_rel = zz - zf
-        half = 4.0 * br + z_rel / math.tan(math.radians(32)) - br * 1.3
+        half = float(A.get("fexit", "2.3")) * br + z_rel / math.tan(math.radians(float(A.get("fang", "40")))) - br * 1.3
+        half = min(half, wid / 2 - br * 1.2)
         nrow = max(1, int(2 * half / (2.05 * br)))
         for j in range(nrow):
             if k >= nb:
@@ -363,7 +364,8 @@ def scene_galton():
             bpy.ops.object.shade_smooth()
             layer = int((zz - zf) / (2.05 * br))
             b_.data.materials.append(cols[(layer // 2) % 8])
-            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=0.1, rest=float(A.get("brest", "0.15")), damp=(0.08, 0.1), margin=0.0005)
+            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.05")),
+                   damp=(float(A.get("bdamp", "0.3")), 0.1), margin=0.0005)
             TRACK.append((b_, "ball", k))
             k += 1
         zz += 2.05 * br
