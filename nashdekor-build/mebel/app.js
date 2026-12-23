@@ -7,7 +7,7 @@ const fmt = n => Math.round(n).toLocaleString("ru-RU"), cm = v => String(Math.ro
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const isOwn = v => /^#[0-9a-f]{6}$/i.test(v), cname = (v, set) => isOwn(v) ? "свой цвет " + (st.ral ? st.ral + " (" + v + ")" : v) : ((set || N.COL)[v] || {}).n || v;
 const NUM = new Set(["l", "b", "hc", "d", "tall", "tvs", "slw", "fr", "col", "dw", "mir", "shelf"]);
-const NAMES = { kitchen: "Кухня", wardrobe: "Шкаф", closet: "Гардеробная", tv: "ТВ-зона", wc: "Шкаф в туалет" };
+const NAMES = { kitchen: "Кухня", wardrobe: "Шкаф", closet: "Гардеробная", tv: "ТВ-зона", wc: "Шкаф над инсталляцией" };
 const saved = {}; let st, B, V, showDims = true, sel = null, wasOpen = false;
 
 /* ---------- состояние ↔ ссылка ---------- */
