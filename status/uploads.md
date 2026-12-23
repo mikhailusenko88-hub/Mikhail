@@ -21,3 +21,4 @@
 | 2026-12-22 | 1 | №21 | kg_apa_wb | https://youtube.com/shorts/VxNxsqTkCNc | public |
 | 2026-12-22 | 2 | №22 | kg_ata_kar | https://youtube.com/shorts/muoGkZOwr3Q | public |
 | 2026-12-22 | 3 | №23 | kg_kaynene_shorpo | https://youtube.com/shorts/cVsDZdxUX70 | public |
+| 2026-12-23 | 1 | №24 | kg_group_cheyrek | https://youtube.com/shorts/ePmPnzCoFk8 | public |
