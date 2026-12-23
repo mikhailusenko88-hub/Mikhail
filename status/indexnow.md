@@ -1,3 +1,25 @@
+# IndexNow — 2026-12-23 13:59 UTC, коммит 5077ea8
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (12) из 16 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/mebel/
+  https://nashdekor.ru/mebel/garderobnye/
+  https://nashdekor.ru/mebel/konstruktor-kuhni/
+  https://nashdekor.ru/mebel/konstruktor-shkafa/
+  https://nashdekor.ru/mebel/kuhni/
+  https://nashdekor.ru/mebel/prihozhie/
+  https://nashdekor.ru/mebel/shkafy-kupe/
+  https://nashdekor.ru/mebel/shkafy-v-tualet/
+  https://nashdekor.ru/mebel/shkafy/
+  https://nashdekor.ru/mebel/tv-zony/
+  https://nashdekor.ru/mebel/uglovye-kuhni/
+  https://nashdekor.ru/mebel/vstroennye-shkafy/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-23 12:55 UTC, коммит 6970f47
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (12) из 34 изменённых файлов; без изменений по сути (только ?v=): 4
@@ -478,32 +500,6 @@
   https://nashdekor.ru/p/3-15/
   https://nashdekor.ru/p/3-3/
   … и ещё 92
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-14 09:50 UTC, коммит 6ecf81e
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (132) из 136 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/catalog/karnizy/
-  https://nashdekor.ru/catalog/moldingi/
-  https://nashdekor.ru/catalog/paneli-pod-derevo/
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/catalog/ugolki/
-  https://nashdekor.ru/dostavka/
-  https://nashdekor.ru/korzina/
-  https://nashdekor.ru/oplata/
-  https://nashdekor.ru/p/2-10/
-  https://nashdekor.ru/p/2-11/
-  https://nashdekor.ru/p/2-12/
-  … и ещё 117
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
