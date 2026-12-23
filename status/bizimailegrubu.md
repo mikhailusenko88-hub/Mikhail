@@ -1,21 +1,25 @@
 # Bizim Aile Grubu  (@bizimailegrubu)
-Проверено: 2026-12-23 13:56 UTC
+Проверено: 2026-12-23 23:05 UTC
 
 - Страница канала: HTTP 200; ID: UCCovjC-H0G_Lt8P6rGYQEEA
 
-## Последние открытые ролики (RSS, точные просмотры) — 10 шт.
-- 2026-12-23 09:21 · 1155 просм. · Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts · MFVgyw9sNlc
-- 2026-12-22 17:21 · 3017 просм. · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
-- 2026-12-22 14:21 · 1347 просм. · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
-- 2026-12-22 09:21 · 1501 просм. · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
-- 2026-12-21 17:21 · 3237 просм. · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
-- 2026-12-21 14:21 · 2454 просм. · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
-- 2026-12-21 09:26 · 1856 просм. · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
-- 2026-12-20 17:21 · 370 просм. · Kayınvalidem: «Pilavı nasıl yapıyorsun?» 🙈 Gelin ve Kayınvalide #shorts · wm7dSttpXFo
-- 2026-12-20 14:21 · 2295 просм. · Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts · Xl0C0duIB7s
-- 2026-12-20 12:36 · 3914 просм. · Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts · AljfTNznbuk
+## Последние открытые ролики (RSS, точные просмотры) — 12 шт.
+- 2026-12-23 17:21 · 30 просм. · Babaannem: «Instagram'da çok tatlı bir kız var» 😳 Babaannemle Mesajlaşma #shorts · tk81KN02GiY
+- 2026-12-23 14:21 · 1118 просм. · Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts · G1GxZbuHc6o
+- 2026-12-23 09:21 · 1690 просм. · Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts · MFVgyw9sNlc
+- 2026-12-22 17:21 · 8915 просм. · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
+- 2026-12-22 14:21 · 1981 просм. · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
+- 2026-12-22 09:21 · 1521 просм. · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
+- 2026-12-21 17:21 · 3557 просм. · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
+- 2026-12-21 14:21 · 2494 просм. · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
+- 2026-12-21 09:26 · 1869 просм. · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
+- 2026-12-20 17:21 · 376 просм. · Kayınvalidem: «Pilavı nasıl yapıyorsun?» 🙈 Gelin ve Kayınvalide #shorts · wm7dSttpXFo
+- 2026-12-20 14:21 · 2316 просм. · Babam: «Kombiyi kim 25'e açtı?!» 😂 Babamla Mesajlaşma #shorts · Xl0C0duIB7s
+- 2026-12-20 12:36 · 3932 просм. · Annem: «Yemek yedin mi?» 😂 Annemle Mesajlaşma #shorts · AljfTNznbuk
 
-## Вкладка Shorts (видно всем) — 10 шт. на первой странице
+## Вкладка Shorts (видно всем) — 12 шт. на первой странице
+- ? · Babaannem: «Instagram'da çok tatlı bir kız var» 😳 Babaannemle Mesajlaşma #shorts · tk81KN02GiY
+- ? · Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts · G1GxZbuHc6o
 - ? · Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts · MFVgyw9sNlc
 - ? · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
 - ? · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
