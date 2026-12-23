@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-23 09:34 UTC, коммит 4d7b7d5
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (17) из 21 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/karnizy/
+  https://nashdekor.ru/p/a172/
+  https://nashdekor.ru/p/a38/
+  https://nashdekor.ru/p/a504/
+  https://nashdekor.ru/stati/
+  https://nashdekor.ru/stati/duropolimer-chto-eto/
+  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+  https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
+  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
+  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
+  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
+  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
+  https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+  … и ещё 2
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-23 08:58 UTC, коммит c694b4b
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 29 изменённых файлов; без изменений по сути (только ?v=): 27
@@ -410,30 +436,6 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (2) из 162 изменённых файлов; без изменений по сути (только ?v=): 130
   https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/stati/stena-za-televizorom-rejki/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-08 08:22 UTC, коммит 8af9326
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (14) из 194 изменённых файлов; без изменений по сути (только ?v=): 118
-  https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/stati/
-  https://nashdekor.ru/stati/duropolimer-chto-eto/
-  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
-  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-  https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
-  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
-  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
-  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-  https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-  https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
   https://nashdekor.ru/stati/stena-za-televizorom-rejki/
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
