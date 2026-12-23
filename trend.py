@@ -283,8 +283,15 @@ def scene_pendulum():
             m_ += 1
     area_light((-0.6, -1.0, 1.8), (length / 2, 0, 0.5), 2.0, float(A.get("kpow", "120")))
     area_light((length + 0.8, -0.4, 1.2), (length / 2, 0, 0.5), 1.5, float(A.get("fpow", "60")), (0.8, 0.85, 1.0))
-    camera((float(A.get("camx", "-0.55")), float(A.get("camy", "-0.75")), float(A.get("camz", "1.25"))),
-           (float(A.get("tgx", "0.55")), 0, float(A.get("tgz", "0.45"))), float(A.get("lens", "28")))
+    if "ctop" in A:                                       # сверху вдоль перекладины: «змейка», перекладина — вертикально в кадре
+        t_ = math.radians(float(A["ctop"]))
+        D_ = float(A.get("cdist", "1.9"))
+        zc = float(A.get("tgz", "0.62"))
+        cam = camera((length / 2 - D_ * math.sin(t_), 0, zc + D_ * math.cos(t_)), (length / 2, 0, zc), float(A.get("lens", "40")))
+        cam.rotation_euler = (t_, 0, -math.pi / 2)
+    else:
+        camera((float(A.get("camx", "-0.55")), float(A.get("camy", "-0.75")), float(A.get("camz", "1.25"))),
+               (float(A.get("tgx", "0.55")), 0, float(A.get("tgz", "0.45"))), float(A.get("lens", "28")))
 
 
 # ---------------------------------------------------------------- плинко (доска Гальтона)
@@ -317,6 +324,8 @@ def scene_galton():
         n = r + 3
         for j in range(n):
             x = (j - (n - 1) / 2) * gx
+            if abs(x) > wid / 2 - (2 * br + pr + 0.006):         # у стенки шарик застревал между гвоздиком и стенкой
+                continue
             bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=pr, depth=2 * br + 0.022, location=(x, 0, z), rotation=(math.pi / 2, 0, 0))
             p = bpy.context.active_object
             p.data.materials.append(m_peg)
@@ -329,9 +338,9 @@ def scene_galton():
         add_rb(d_, "PASSIVE", "BOX", fric=0.1, rest=0.1)
     zf = ztop + 0.12                                      # воронка над верхним рядом
     for sx_ in (-1, 1):
-        L_ = float(A.get("flen", "1.0"))
         ang = math.radians(float(A.get("fang", "40")))
-        cx_ = sx_ * (float(A.get("fexit", "2.3")) * br + L_ / 2 * math.cos(ang))
+        L_ = float(A.get("flen", "0")) or (wid / 2 - float(A.get("fexit", "4.2")) * br) / math.cos(ang)
+        cx_ = sx_ * (float(A.get("fexit", "4.2")) * br + L_ / 2 * math.cos(ang))
         cz_ = zf + L_ / 2 * math.sin(ang)
         fw = box(f"fun{sx_}", (L_, 2 * br + 0.02, 0.016), (cx_, 0, cz_), [m_div])
         fw.rotation_euler = (0, -sx_ * ang, 0)
@@ -352,7 +361,7 @@ def scene_galton():
     zz = zf + 0.03
     while k < nb:                                        # шары лежат в воронке слоями (цвет по слою)
         z_rel = zz - zf
-        half = float(A.get("fexit", "2.3")) * br + z_rel / math.tan(math.radians(float(A.get("fang", "40")))) - br * 1.3
+        half = float(A.get("fexit", "4.2")) * br + z_rel / math.tan(math.radians(float(A.get("fang", "40")))) - br * 1.3
         half = min(half, wid / 2 - br * 1.2)
         nrow = max(1, int(2 * half / (2.05 * br)))
         for j in range(nrow):
@@ -450,8 +459,8 @@ def scene_fit():
     bt, depth = 0.14, 0.10
     bw, bh = nc * gx + 0.22, nr * gy + 0.22
     world(hexcol(A.get("top", "#e6eef7")), hexcol(A.get("bot", "#f4f1ec")), float(A.get("wstr", "0.7")))
-    m_board = mat("board", hexcol(A.get("board", "#d9b58c")), rough=0.45, coat=0.25)
-    floor = box("floor", (40, 40, 0.05), (0, 0, -0.025), [mat("floor", hexcol(A.get("floor", "#9fc3e6")), rough=0.6)])
+    m_board = mat("board", hexcol(A.get("board", "#c08a58")), rough=0.45, coat=0.25)
+    floor = box("floor", (40, 40, 0.05), (0, 0, -0.025), [mat("floor", hexcol(A.get("floor", "#6f97c4")), rough=0.6)])
     board = box("board", (bw, bh, bt), (0, 0, bt / 2), [m_board])
     order = [int(v) for v in A.get("order", "4,9,1,6,11,3,8,0,10,5,2,7").split(",")][:len(kinds)]
     cells = []
@@ -575,13 +584,21 @@ def scene_sort():
     gx, gz = float(A.get("sgx", "0.165")), float(A.get("sgz", "0.52"))
     nrow = (NT + per - 1) // per
     world(hexcol(A.get("top", "#2b2350")), hexcol(A.get("bot", "#4a3a7a")), float(A.get("wstr", "0.55")))
-    m_glass = bpy.data.materials.new("glass")
+    m_glass = bpy.data.materials.new("glass")            # тонкое стекло без преломления: прозрачность + блик по Френелю
     m_glass.use_nodes = True
-    bg_ = m_glass.node_tree.nodes["Principled BSDF"]
-    bg_.inputs["Transmission Weight"].default_value = 1.0
-    bg_.inputs["Roughness"].default_value = 0.02
-    bg_.inputs["IOR"].default_value = 1.45
-    bg_.inputs["Base Color"].default_value = (0.95, 0.97, 1.0, 1)
+    nt_ = m_glass.node_tree
+    nt_.nodes.remove(nt_.nodes["Principled BSDF"])
+    tr_ = nt_.nodes.new("ShaderNodeBsdfTransparent")
+    tr_.inputs["Color"].default_value = (0.93, 0.96, 1.0, 1)
+    gl_ = nt_.nodes.new("ShaderNodeBsdfGlossy")
+    gl_.inputs["Roughness"].default_value = 0.03
+    fr_ = nt_.nodes.new("ShaderNodeLayerWeight")
+    fr_.inputs["Blend"].default_value = float(A.get("gblend", "0.18"))
+    mx_ = nt_.nodes.new("ShaderNodeMixShader")
+    nt_.links.new(fr_.outputs["Fresnel"], mx_.inputs[0])
+    nt_.links.new(tr_.outputs[0], mx_.inputs[1])
+    nt_.links.new(gl_.outputs[0], mx_.inputs[2])
+    nt_.links.new(mx_.outputs[0], nt_.nodes["Material Output"].inputs["Surface"])
     m_shelf = mat("shelf", hexcol(A.get("shelf", "#c89a6a")), rough=0.4, coat=0.3)
     COLS = A.get("bcols", "#ff3b3b,#ff9f1c,#ffe14d,#3ddc57,#2f8cff,#b45cff,#ff6fc8,#33e0d0").split(",")
     m_ball = [mat(f"b{k}", hexcol(c), rough=0.12, coat=1.0, emit=hexcol(c), es=0.0) for k, c in enumerate(COLS)]

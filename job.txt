@@ -1,4 +1,6 @@
-# 2026-12-24 03:00 МСК — домино: подбор яркости (у dm2 рыжий ушёл в жёлтый)
-dme1 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 vt=Standard ev=-1.0
-dme2 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 vt=Standard ev=-1.5
-dme3 py=trend.py mode=domino end=420 ts=0.75 dw=0.093 anim=out/dm2/anim.npz frames=150,290 res=540x960 samples=16 look=Punchy ev=-0.4
+# 2026-12-24 03:15 МСК — sort: тонкое стекло без линзы (ss2); fit темнее (ff3); плинко: шире горло, без застреваний у стенок (gb4); маятники сверху «змейкой» (pw5, pw6)
+ss2 py=trend.py mode=sort end=420 vt=Standard frames=1,120,250,400 res=540x960 samples=32
+ff3 py=trend.py mode=fit end=330 vt=Standard ev=-0.9 frames=1,200,330 res=540x960 samples=24
+gb4 py=trend.py mode=galton end=480 bake=1 frames=1,90,180,270,380,480 res=540x960 samples=16
+pw5 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 ctop=25 cdist=1.9 lens=40
+pw6 py=trend.py mode=pendulum end=450 frames=1,120,240 res=540x960 samples=24 ctop=45 cdist=1.8 lens=38
