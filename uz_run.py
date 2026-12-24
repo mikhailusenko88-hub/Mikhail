@@ -441,6 +441,25 @@ def prev_part_link(state, key):
     return next((h.get("link") for h in state.get("history", []) if h.get("league") == "chat" and h.get("no") == no), None)
 
 
+def series_playlists(yt, state):
+    """Каждая вышедшая часть сериала — в плейлист своего сериала, по порядку (uz_chat_bank.SERIES_NAMES)."""
+    import uz_chat_bank as bank
+    done = state.get("chat_done", [])
+    links = {h.get("no"): h.get("link") for h in state.get("history", []) if h.get("league") == "chat"}
+    added = state.setdefault("series_pl", [])
+    for name, keys in zip(getattr(bank, "SERIES_NAMES", []), getattr(bank, "SERIES", [])):
+        for k in keys:
+            if k not in done:
+                break
+            link = links.get(done.index(k) + 1)
+            if not link or k in added:
+                continue
+            res = yt.to_playlist(link.rsplit("/", 1)[-1], name)
+            log(f"сериал «{name}»: {k} — {res}")
+            if res == "в плейлисте":
+                added.append(k)
+
+
 def run_chat(d, slot, c, mode, yt, state, t0):
     """H58: готовый ролик-переписка на узбекском — выложить в слот."""
     meta = {"title": c["title"], "description": c["description"], "tags": c["tags"]}
@@ -468,6 +487,10 @@ def run_chat(d, slot, c, mode, yt, state, t0):
     state.setdefault("history", []).append({"date": d.isoformat(), "slot": slot, "league": "chat", "no": no,
                                             "final": False, "link": link, "title": c["title"], "pl": pl == "в плейлисте"})
     state["history"] = state["history"][-500:]
+    try:                                        # сериалы — в свои плейлисты (и догнать уже вышедшие части)
+        series_playlists(yt, state)
+    except Exception as e:
+        log("плейлист сериала не обновился:", e)
     Path("state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
     with open("status/uploads.md", "a", encoding="utf-8") as f:
         f.write(f"| {d} | {slot} | chat №{no} | {c['key']} | {link} | {st.get('privacyStatus')} |\n")

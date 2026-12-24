@@ -3712,6 +3712,11 @@ chat("uz_s_tel_2", "Oila guruhi", "O", "guruh", "Oila guruhi: «Dadam mashhur bo
 SERIES = [["uz_s_mushuk_1", "uz_s_mushuk_2", "uz_s_mushuk_3"], ["uz_s_wifi_1", "uz_s_wifi_2"],
           ["uz_s_sovchi_1", "uz_s_sovchi_2", "uz_s_sovchi_3"], ["uz_s_tel_1", "uz_s_tel_2"]]
 SERIES_KEYS = [k for s in SERIES for k in s]
+# 24.12.2026 (Михаил: «сериалы в отдельный лист, чтобы люди быстрее первую серию нашли»): плейлист на каждый сериал,
+# части добавляются по порядку (uz_run.series_playlists)
+SERIES_NAMES = ["Qaynona va mushuk · Serial", "Qoʻshnining Wi-Fi'i · Serial", "Sovchilik · Serial",
+                "Dadamning yangi telefoni · Serial"]
+assert len(SERIES_NAMES) == len(SERIES)
 assert all(k in CHATS for k in SERIES_KEYS) and not set(SERIES_KEYS) & set(ORDER)
 for _s in SERIES:
     assert all(len(CHATS[k]["msgs"]) == len(CHATS[k]["ru"]) for k in _s), _s
