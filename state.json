@@ -11,7 +11,8 @@
   "tr_kayinvalide_ziyaret",
   "tr_anne_sinav",
   "tr_grup_derbi",
-  "tr_babaanne_instagram"
+  "tr_babaanne_instagram",
+  "tr_es_ruya"
  ],
  "history": [
   {
@@ -133,6 +134,16 @@
    "title": "Babaannem: «Instagram'da çok tatlı bir kız var» 😳 Babaannemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-23 20:21 МСК"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 1,
+   "key": "tr_es_ruya",
+   "no": 13,
+   "link": "https://youtube.com/shorts/3a86LL2CFYk",
+   "title": "Zeynep: «Seninle konuşmuyorum» 😠 Eşimle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-24 12:21 МСК"
   }
  ]
 }
