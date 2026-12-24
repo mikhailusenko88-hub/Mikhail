@@ -69,15 +69,20 @@ iflash = nA_show                                       # первый кадр B
 print(f"кадров {NF} ({T:.2f} с): A {nA_show}, B назад {EB - FREL + 1}, B вперёд {FWD}; вспышка на {iflash / FPS:.2f} с")
 
 # ---------------------------------------------------------------- видео: вспышка «полночь» — в белое и из белого
-sd = os.path.join(tmp, "seq")
-os.makedirs(sd)
+sda, sdb = os.path.join(tmp, "seqA"), os.path.join(tmp, "seqB")      # до вспышки и после — отдельными входами (fade in белит всё до своего начала)
+os.makedirs(sda)
+os.makedirs(sdb)
 for i, (w, f) in enumerate(seq):
-    os.symlink((FA if w == "A" else FB)[f], os.path.join(sd, f"{i:05d}.jpg"))
+    if i < iflash:
+        os.symlink(FA[f] if w == "A" else FB[f], os.path.join(sda, f"{i:05d}.jpg"))
+    else:
+        os.symlink(FA[f] if w == "A" else FB[f], os.path.join(sdb, f"{i - iflash:05d}.jpg"))
 tf = iflash / FPS
-flash = f"fade=t=out:st={tf - 0.17:.3f}:d=0.15:color=white,fade=t=in:st={tf:.3f}:d=0.30:color=white"
+fc = (f"[0]fade=t=out:st={tf - 0.17:.3f}:d=0.15:color=white[a];[1]fade=t=in:st=0:d=0.30:color=white[b];[a][b]concat=n=2:v=1:a=0,"
+      "scale=out_color_matrix=bt709:out_range=tv:flags=bicubic+accurate_rnd+full_chroma_int,format=yuv420p")
 vid = os.path.join(tmp, "v.mp4")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(sd, "%05d.jpg"),
-                "-vf", flash + ",scale=out_color_matrix=bt709:out_range=tv:flags=bicubic+accurate_rnd+full_chroma_int,format=yuv420p",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(sda, "%05d.jpg"),
+                "-framerate", str(FPS), "-i", os.path.join(sdb, "%05d.jpg"), "-filter_complex", fc,
                 "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
                 "-c:v", "libx264", "-preset", "slow", "-crf", "17", vid], check=True)
 
