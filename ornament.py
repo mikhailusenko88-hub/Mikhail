@@ -2038,7 +2038,7 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((max(1, f0 - 1), 0), (f0 + 2, 14), (f0 + 4, -6), (f0 + 6, 0)):
                 piv.rotation_euler = (0, tilt + math.radians(a_ * (-1 if q == 0 else 1)), 0)
                 piv.keyframe_insert("rotation_euler", frame=f_)
-    if SANTA and FACE in ("gift", "cake", "star"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
+    if SANTA and FACE in ("gift", "cake", "star", "sun"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
         lf = SEQ_FIMP[-1]
         BX = float(A.get("px", "0"))
         BY = YF - 0.02
@@ -2126,6 +2126,37 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((1, 0.0), (lf + 3, 0.0), (lf + 6, 0.35), (lf + 50, 0.0)):
                 al.default_value = a_
                 al.keyframe_insert("default_value", frame=f_)
+        if FACE == "sun":                            # лучи вокруг полудиска солнца (висят, когда шары упали); медленно вращаются, на последней ноте вспыхивают и вытягиваются
+            m_ray = pmat("sray", **{"Base Color": (1.0, 0.72, 0.25, 1), "Metallic": 1.0, "Roughness": 0.2,
+                                    "Emission Color": (1.0, 0.70, 0.25, 1), "Emission Strength": 0.6})
+            c0 = Vector((BX, BY + 0.01, ROWZ[0]))
+            rpiv = bpy.data.objects.new("ray_piv", None)
+            sc.collection.objects.link(rpiv)
+            rpiv.location = c0
+            r_in = float(A.get("rayin", "0.48"))
+            nr_ = int(A.get("nrays", "11"))
+            for k_ in range(nr_):
+                a_ = math.radians(8 + k_ * (164 / (nr_ - 1)))
+                ln = 0.13 if k_ % 2 == 0 else 0.09
+                d_ = Vector((math.cos(a_), 0, math.sin(a_)))
+                bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.016, radius2=0.002, depth=ln, location=d_ * (r_in + ln / 2))
+                ry = bpy.context.active_object
+                bpy.ops.object.shade_smooth()
+                ry.rotation_mode = "QUATERNION"
+                ry.rotation_quaternion = Vector((0, 0, 1)).rotation_difference(d_)
+                ry.scale = (1.0, 0.45, 1.0)
+                ry.data.materials.append(m_ray)
+                ry.parent = rpiv
+            for f_, a_ in ((1, 0), (lf, 9), (lf + 60, 13)):
+                rpiv.rotation_euler = (0, math.radians(-a_), 0)
+                rpiv.keyframe_insert("rotation_euler", frame=f_)
+            for f_, s_ in ((1, 1.0), (lf, 1.0), (lf + 5, 1.18), (lf + 14, 1.08)):
+                rpiv.scale = (s_, s_, s_)
+                rpiv.keyframe_insert("scale", frame=f_)
+            em = m_ray.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+            for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 4, 6.0), (lf + 16, 1.5)):
+                em.default_value = v_
+                em.keyframe_insert("default_value", frame=f_)
         font = None
         try:                                         # красивый шрифт (OFL) — с GitHub Google Fonts; нет сети — встроенный
             import urllib.request
