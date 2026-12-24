@@ -41,8 +41,10 @@ sc.render.engine = "CYCLES"
 sc.cycles.device = "CPU"
 sc.cycles.samples = int(A.get("samples", 32))
 sc.cycles.use_denoising = True
-sc.cycles.max_bounces = 12
-sc.cycles.transmission_bounces = 12
+sc.cycles.use_adaptive_sampling = True
+sc.cycles.adaptive_threshold = float(A.get("noise", "0.03"))
+sc.cycles.max_bounces = 10
+sc.cycles.transmission_bounces = 8
 sc.cycles.glossy_bounces = 6
 sc.cycles.caustics_reflective = False
 sc.cycles.caustics_refractive = False
@@ -58,7 +60,7 @@ try:
     sc.view_settings.look = A.get("look", "AgX - Punchy")
 except Exception:
     pass
-sc.view_settings.exposure = float(A.get("ev", "0"))
+sc.view_settings.exposure = float(A.get("ev", "-0.3"))
 
 
 def principled(name, rgb, rough=0.1, trans=0.0, ior=1.45, coat=0.0, metal=0.0):
@@ -287,7 +289,8 @@ w.use_nodes = True
 w.node_tree.nodes["Background"].inputs["Color"].default_value = (*[float(v) for v in A.get("bg", "0.05,0.035,0.025").split(",")], 1)
 w.node_tree.nodes["Background"].inputs["Strength"].default_value = float(A.get("wl", "1.0"))
 XL = (len(FRUITS) - 1) * GAP
-m_wood, b_wood = principled("wood", (0.55, 0.33, 0.16), rough=0.38, coat=0.25)
+m_wood, b_wood = principled("wood", (0.55, 0.33, 0.16), rough=0.62, coat=0.0)
+b_wood.inputs["Specular IOR Level"].default_value = 0.25
 g = NB(m_wood)
 tc, X, Y, Z = g.objxyz()
 mp = g.N.new("ShaderNodeMapping")
@@ -431,15 +434,23 @@ bpy.context.view_layer.objects.active = blade
 bpy.ops.object.join()
 knife = blade
 off = float(A.get("kx", "0.008"))
-knife.location = (KNIFE[0][1] + off, KNIFE[0][2], KNIFE[0][3])
+HIGH = float(A.get("khigh", "0.17"))                       # между разрезами нож уходит за верх кадра
+knife.location = (KNIFE[0][1] + off, KNIFE[0][2] - 0.0009, HIGH)
 knife.keyframe_insert("location", frame=1)
+EASE = {}
+prev_end = 1.0
 for (hf, x, y, top) in KNIFE:
-    for f, z in ((hf - 6, top), (hf - 2.5, top * 0.55), (hf, 0.0005), (hf + 1.5, 0.0005), (hf + 5, top)):
+    t0 = max(prev_end + 1.0, hf - float(A.get("kdown", "3.5")))
+    for f, z, ip in ((t0, HIGH, ("QUAD", "EASE_IN")), (hf, 0.0005, ("LINEAR", "AUTO")), (hf + 1.5, 0.0005, ("QUAD", "EASE_OUT"))):
         knife.location = (x + off, y - 0.0009, z)
         knife.keyframe_insert("location", frame=f)
+        EASE[round(f, 3)] = ip
+    prev_end = hf + 1.5
 for fc in knife.animation_data.action.fcurves:
     for kp in fc.keyframe_points:
-        kp.interpolation = "SINE"
+        ip = EASE.get(round(kp.co[0], 3), ("LINEAR", "AUTO"))
+        kp.interpolation = ip[0]
+        kp.easing = ip[1]
 
 
 # ---------------- свет ----------------
@@ -464,7 +475,7 @@ for L in (key, rim, top, kick):                                  # свет ед
 
 # ---------------- камера: плавно едет вдоль ряда ----------------
 cd = bpy.data.cameras.new("cam")
-cd.lens = float(A.get("lens", "24"))
+cd.lens = float(A.get("lens", "26"))
 cd.sensor_fit = "VERTICAL"
 cd.sensor_height = 24
 cd.dof.use_dof = True
@@ -472,7 +483,7 @@ cd.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CY, CZ = float(A.get("camy", "-0.225")), float(A.get("camz", "0.14"))
+CY, CZ = float(A.get("camy", "-0.20")), float(A.get("camz", "0.17"))
 TY, TZ = float(A.get("ty", "-0.035")), float(A.get("tz", "0.03"))
 keys = [(1, 0.0)]
 for fi in range(len(FRUITS)):                      # стоим у фрукта, пока режем; между тактами — быстрый перевод (с размытием)
