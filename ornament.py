@@ -2059,6 +2059,73 @@ if SNOW or SANTA:                                # украшения без ф�
                 em = m_bow.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
                 em.default_value = v_
                 em.keyframe_insert("default_value", frame=f_)
+        if FACE == "cake":                           # свечи над тортом (висят, когда шары упали); на последней ноте гаснут, идёт дымок
+            m_cw = pmat("cwax", **{"Base Color": (0.95, 0.93, 0.88, 1), "Roughness": 0.35, "Subsurface Weight": 0.3})
+            m_cr = pmat("cwaxr", **{"Base Color": (0.75, 0.03, 0.08, 1), "Roughness": 0.35})
+            m_wk = pmat("wick", **{"Base Color": (0.02, 0.02, 0.02, 1), "Roughness": 0.8})
+            m_fl = pmat("flame", **{"Base Color": (1.0, 0.6, 0.2, 1), "Emission Color": (1.0, 0.55, 0.15, 1), "Emission Strength": 18.0,
+                                    "Transmission Weight": 0.0})
+            m_sm = pmat("smoke", **{"Base Color": (0.75, 0.75, 0.78, 1), "Roughness": 1.0, "Alpha": 0.0})
+            try:
+                m_sm.blend_method = "BLEND"
+            except Exception:
+                pass
+            ncan = int(A.get("ncandle", "3"))
+            ztop_ = ROWZ[-1] + ORN_R * 0.95
+            ch_ = float(A.get("candleh", "0.10"))
+            rc2 = np.random.default_rng(3)
+            for ci in range(ncan):
+                cx_ = BX + (ci - (ncan - 1) / 2) * float(A.get("candledx", "0.105"))
+                nseg = 6
+                for sg in range(nseg):                # полоски: белый/красный
+                    bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.0085, depth=ch_ / nseg,
+                                                        location=(cx_, BY, ztop_ + ch_ / nseg * (sg + 0.5)))
+                    cs = bpy.context.active_object
+                    bpy.ops.object.shade_smooth()
+                    cs.data.materials.append(m_cr if sg % 2 else m_cw)
+                bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.0012, depth=0.012, location=(cx_, BY, ztop_ + ch_ + 0.006))
+                bpy.context.active_object.data.materials.append(m_wk)
+                fpiv = bpy.data.objects.new(f"flame_piv{ci}", None)
+                sc.collection.objects.link(fpiv)
+                fpiv.location = (cx_, BY, ztop_ + ch_ + 0.008)
+                fl = ball((0, 0, 0.014), 0.0085, m_fl, 20)
+                fl.scale = (1.0, 1.0, 2.1)
+                fl.parent = fpiv
+                pl = bpy.data.lights.new(f"cl{ci}", "POINT")
+                pl.energy = 0.6
+                pl.color = (1.0, 0.62, 0.3)
+                pl.shadow_soft_size = 0.01
+                plo = bpy.data.objects.new(f"cl{ci}", pl)
+                sc.collection.objects.link(plo)
+                plo.parent = fpiv
+                plo.location = (0, -0.01, 0.02)
+                for f_ in range(1, lf, 3):            # живое пламя: чуть дрожит
+                    a_ = 1.0 + rc2.uniform(-0.12, 0.12)
+                    fpiv.scale = (a_, a_, 1.0 + rc2.uniform(-0.15, 0.15))
+                    fpiv.rotation_euler = (0, math.radians(rc2.uniform(-6, 6)), 0)
+                    fpiv.keyframe_insert("scale", frame=f_)
+                    fpiv.keyframe_insert("rotation_euler", frame=f_)
+                for f_, s_, r_ in ((lf, 1.0, 0), (lf + 2, 0.55, -35), (lf + 4, 0.001, -60)):
+                    fpiv.scale = (s_, s_, s_)
+                    fpiv.rotation_euler = (0, math.radians(r_), 0)
+                    fpiv.keyframe_insert("scale", frame=f_)
+                    fpiv.keyframe_insert("rotation_euler", frame=f_)
+                for f_, e_ in ((1, 0.6), (lf, 0.6), (lf + 4, 0.0)):
+                    pl.energy = e_
+                    pl.keyframe_insert("energy", frame=f_)
+                for k_ in range(5):                    # дымок: серые клубы поднимаются, растут и тают
+                    sm = ball((cx_ + rc2.uniform(-0.004, 0.004), BY, ztop_ + ch_ + 0.02), 0.008, m_sm, 16)
+                    d0 = lf + 3 + k_ * 3
+                    for f_, z_, s_ in ((1, 0, 0.001), (d0, 0, 0.001), (d0 + 1, 0.0, 1.0), (d0 + 40, 0.16 + 0.02 * k_, 3.2)):
+                        sm.location.z = ztop_ + ch_ + 0.02 + z_
+                        sm.location.x = cx_ + (0.015 * math.sin(k_ + z_ * 40) if z_ else 0)
+                        sm.scale = (s_, s_, s_)
+                        sm.keyframe_insert("location", frame=f_)
+                        sm.keyframe_insert("scale", frame=f_)
+            al = m_sm.node_tree.nodes["Principled BSDF"].inputs["Alpha"]
+            for f_, a_ in ((1, 0.0), (lf + 3, 0.0), (lf + 6, 0.35), (lf + 50, 0.0)):
+                al.default_value = a_
+                al.keyframe_insert("default_value", frame=f_)
         font = None
         try:                                         # красивый шрифт (OFL) — с GitHub Google Fonts; нет сети — встроенный
             import urllib.request
