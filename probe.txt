@@ -1,2 +1,6 @@
-# 2026-12-24 14:50 МСК — проверка: фрукты, каждый кадр отдельным процессом
-frt1 py=fruit.py res=540x960 samples=8 range=22-25
+# 2026-12-24 15:05 МСК — фрукты: докадровка упавших частей покадровым режимом
+frf03r py=fruit.py res=1080x1920 samples=20 range=24-30
+frf06r py=fruit.py res=1080x1920 samples=20 range=52-60
+frf08r py=fruit.py res=1080x1920 samples=20 range=72-80
+frf11r py=fruit.py res=1080x1920 samples=20 range=103-110
+frf18r py=fruit.py res=1080x1920 samples=20 range=172-180
