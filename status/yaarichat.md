@@ -1,15 +1,28 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-24 06:15 UTC
+Проверено: 2026-12-24 14:02 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
-- RSS: попыток 6, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-24 12:01 · 548 просм. · Hostel wale hi samjhenge 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · sWPwjlLgGEk
+- 2026-12-24 06:31 · 1172 просм. · Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Cfh4YW4YCsA
+- 2026-12-23 16:01 · 1496 просм. · Ladkiyon ka «kuch nahi hua» kisi ko samajh aaya? 🤔 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 52vVBF1hnFc
+- 2026-12-23 12:01 · 1879 просм. · Asked bestie about my new DP 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · aVROsTdOX4w
+- 2026-12-23 06:31 · 1151 просм. · Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 01ViGyEEqaU
+- 2026-12-22 16:01 · 160 просм. · 1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · rOT6CyR5A-Y
+- 2026-12-22 12:01 · 455 просм. · Asked Papa for coaching fees 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · CL2JE1iDCig
+- 2026-12-22 06:31 · 1669 просм. · Friend asked for money again 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · tzjz7ZUU3sw
+- 2026-12-21 16:02 · 1010 просм. · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
+- 2026-12-21 12:07 · 1248 просм. · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
+- 2026-12-21 06:31 · 1683 просм. · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
+- 2026-12-20 16:01 · 850 просм. · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
+- 2026-12-20 12:01 · 285 просм. · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
+- 2026-12-20 06:31 · 1551 просм. · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
+- 2026-12-19 16:01 · 1020 просм. · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
 
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
-
-## Вкладка Shorts (видно всем) — 46 шт. на первой странице
+## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Hostel wale hi samjhenge 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · sWPwjlLgGEk
+- ? · Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Cfh4YW4YCsA
 - ? · Ladkiyon ka «kuch nahi hua» kisi ko samajh aaya? 🤔 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 52vVBF1hnFc
 - ? · Asked bestie about my new DP 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · aVROsTdOX4w
 - ? · Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 01ViGyEEqaU
@@ -38,5 +51,3 @@
 - ? · Dadi ki video call 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · v8Iy761b6K8
 - ? · Family group mein shaadi ka card 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · KUpbXS4mnag
 - ? · Saas: «Remote kahan hai?» 😂 | Desi Family Chat #shorts · VvEAZeKVSIQ
-- ? · Mummy: «Hostel ka khana kaisa hai?» ❤️ | Desi Family Chat #shorts · wWAgmWljFoQ
-- ? · Papa ko match nahi dekhne diya 😂 | Desi Family Chat #shorts · ZbpAj-nrERM
