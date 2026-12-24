@@ -350,16 +350,19 @@ def scene_galton():
     rate = float(A.get("rate", "1.4"))                    # кадров между шариками
     f0 = int(A.get("feed0", "6"))
     spc = float(A.get("spc", "0.06"))                     # расстояние между шариками в цепочке
-    vz = spc / rate                                       # скорость спуска цепочки, м/кадр
+    vz = spc / (rate * int(A.get("lanes", "3")))           # скорость спуска цепочки (в своей дорожке), м/кадр
     for k in range(nb):
         fr_k = int(round(f0 + k * rate))
-        x = RNG.uniform(-0.25, 0.25) * br
+        # три дорожки по очереди: отпущенный шарик успевает отлететь, пока следующий в его дорожке не спустился
+        # (иначе анимированный сосед сверху бил его вбок — шарики летели к стенкам)
+        nl = int(A.get("lanes", "3"))
+        x = (k % nl - (nl - 1) / 2) * float(A.get("lanedx", "0.046")) + RNG.uniform(-0.08, 0.08) * br
         bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zs + (fr_k - 1) * vz))
         b_ = bpy.context.active_object
         bpy.ops.object.shade_smooth()
         b_.data.materials.append(cols[(k * 8 // nb) % 8])           # цвет по очереди: в корзинах ляжет радугой слоями
         add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.0")),
-               damp=(float(A.get("bdamp", "0.8")), 0.3), margin=0.0005)
+               damp=(float(A.get("bdamp", "0.5")), 0.3), margin=0.0005)
         rb_ = b_.rigid_body
         b_.location = (x, 0, zs + (fr_k - 1) * vz)
         b_.keyframe_insert("location", frame=1)
