@@ -1,0 +1,64 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/pwf19/f_0271.jpg'
+Time: 00:49.15 (Saving: 00:00.26)
+
+кадр 271
+Saved: 'out/pwf19/f_0272.jpg'
+Time: 00:47.54 (Saving: 00:00.20)
+
+кадр 272
+Saved: 'out/pwf19/f_0273.jpg'
+Time: 00:47.03 (Saving: 00:00.19)
+
+кадр 273
+Saved: 'out/pwf19/f_0274.jpg'
+Time: 00:47.38 (Saving: 00:00.19)
+
+кадр 274
+Saved: 'out/pwf19/f_0275.jpg'
+Time: 00:47.73 (Saving: 00:00.19)
+
+кадр 275
+Saved: 'out/pwf19/f_0276.jpg'
+Time: 00:47.55 (Saving: 00:00.19)
+
+кадр 276
+Saved: 'out/pwf19/f_0277.jpg'
+Time: 00:46.97 (Saving: 00:00.19)
+
+кадр 277
+Saved: 'out/pwf19/f_0278.jpg'
+Time: 00:47.25 (Saving: 00:00.19)
+
+кадр 278
+Saved: 'out/pwf19/f_0279.jpg'
+Time: 00:46.64 (Saving: 00:00.19)
+
+кадр 279
+Saved: 'out/pwf19/f_0280.jpg'
+Time: 00:46.87 (Saving: 00:00.19)
+
+кадр 280
+Saved: 'out/pwf19/f_0281.jpg'
+Time: 00:46.82 (Saving: 00:00.19)
+
+кадр 281
+Saved: 'out/pwf19/f_0282.jpg'
+Time: 00:46.55 (Saving: 00:00.19)
+
+кадр 282
+Saved: 'out/pwf19/f_0283.jpg'
+Time: 00:46.49 (Saving: 00:00.19)
+
+кадр 283
+Saved: 'out/pwf19/f_0284.jpg'
+Time: 00:47.09 (Saving: 00:00.19)
+
+кадр 284
+Saved: 'out/pwf19/f_0285.jpg'
+Time: 00:47.08 (Saving: 00:00.19)
+
+кадр 285
+событий 570 до кадра 285
+
+Blender quit
