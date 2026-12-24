@@ -1,4 +1,4 @@
-# 2026-12-25 05:05 МСК — чистовые: marble Für Elise (mme), десерты под Twinkle (dsf, 720×1280), marble Happy Birthday (mmh), Ode to Joy (mmo), Auld Lang Syne золото (mma)
+# 2026-12-25 05:20 МСК — чистовые: marble Für Elise (mme), perfect fit петли (fft плитки, ffg подарки, ffc торт), десерты (dsf), marble Happy Birthday (mmh), Ode to Joy (mmo), Auld Lang Syne (mma)
 mme01 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=1-20
 mme02 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=21-40
 mme03 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=41-60
@@ -32,6 +32,42 @@ mme30 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=581-600
 mme31 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=601-620
 mme32 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=621-640
 mme33 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=641-641
+fft01 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=1-20
+fft02 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=21-40
+fft03 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=41-60
+fft04 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=61-80
+fft05 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=81-100
+fft06 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=101-120
+fft07 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=121-140
+fft08 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=141-160
+fft09 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=161-180
+fft10 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=181-200
+fft11 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=201-220
+fft12 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 range=221-240
+ffg01 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=1-20
+ffg02 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=21-40
+ffg03 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=41-60
+ffg04 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=61-80
+ffg05 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=81-100
+ffg06 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=101-120
+ffg07 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=121-140
+ffg08 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=141-160
+ffg09 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=161-180
+ffg10 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=181-200
+ffg11 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=201-220
+ffg12 py=fit2.py mode=gifts res=900x1600 samples=12 noise=0.05 range=221-240
+ffc01 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=1-20
+ffc02 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=21-40
+ffc03 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=41-60
+ffc04 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=61-80
+ffc05 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=81-100
+ffc06 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=101-120
+ffc07 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=121-140
+ffc08 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=141-160
+ffc09 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=161-180
+ffc10 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=181-200
+ffc11 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=201-220
+ffc12 py=fit2.py mode=cake res=900x1600 samples=12 noise=0.05 range=221-240
 dsf01 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=1-20
 dsf02 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=21-40
 dsf03 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=41-60
