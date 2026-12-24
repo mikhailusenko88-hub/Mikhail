@@ -155,6 +155,17 @@ SPEC = {  # r — полуоси (x вбок, y к камере — длинна
                        core=None, rind=(0.12, 0.50, 0.08), pith=(0.92, 1.0, 0.80), rr=0.86, stripes=1),
     "grapefruit": dict(r=(0.048, 0.048, 0.045), skin=(1.0, 0.55, 0.20), kind="seg", n=12, c1=(1.0, 0.25, 0.25), c2=(1.0, 0.85, 0.75),
                        rind=(1.0, 0.55, 0.22), pith=(1.0, 0.92, 0.82), rr=0.87, bump=1),
+    "swissroll": dict(r=(0.040, 0.055, 0.040), shape="cyl", skin=(0.35, 0.16, 0.06), kind="spiral", nt=3.0, cw=0.32,
+                      c1=(0.55, 0.28, 0.10), c2=(1.0, 0.97, 0.90), rind=(0.25, 0.10, 0.04), rr=0.94),
+    "rainbowcake": dict(r=(0.042, 0.055, 0.040), shape="box", skin=(1.0, 0.95, 0.97), kind="layers", c1=(1.0, 0.2, 0.2), c2=(1.0, 0.98, 0.95),
+                        bands=[(0.55, 0.20, 0.85), (0.15, 0.45, 1.0), (0.20, 0.80, 0.30), (1.0, 0.85, 0.10), (1.0, 0.50, 0.05), (1.0, 0.15, 0.20)],
+                        rind=(1.0, 0.96, 0.98), rr=0.90),
+    "battenberg": dict(r=(0.038, 0.055, 0.038), shape="box", skin=(1.0, 0.88, 0.55), kind="checker", c1=(1.0, 0.55, 0.65), c3=(1.0, 0.85, 0.35),
+                       c2=(0.95, 0.55, 0.15), rind=(1.0, 0.90, 0.62), rr=0.88),
+    "strawroll": dict(r=(0.040, 0.055, 0.040), shape="cyl", skin=(1.0, 0.92, 0.94), kind="spiral", nt=2.6, cw=0.36,
+                      c1=(1.0, 0.45, 0.55), c2=(1.0, 0.98, 0.96), rind=(1.0, 0.85, 0.90), rr=0.94),
+    "maki": dict(r=(0.040, 0.055, 0.040), shape="cyl", skin=(0.05, 0.12, 0.06), kind="maki", c1=(1.0, 0.45, 0.20), c2=(0.98, 0.98, 0.96),
+                 c3=(0.40, 0.75, 0.20), c4=(0.80, 0.95, 0.60), rind=(0.03, 0.10, 0.05), rr=0.90),
     "dragonfruit": dict(r=(0.038, 0.050, 0.038), skin=(1.0, 0.05, 0.45), kind="speck", c1=(1.0, 0.98, 0.96), c2=(0.01, 0.01, 0.01),
                         rind=(0.95, 0.10, 0.50), rr=0.92),
 }
@@ -196,9 +207,12 @@ def inner_mat(fn, sp):
     tc, X, Y, Z = g.objxyz()
     rx, ry, rz = sp["r"]
     R = (rx + rz) / 2
-    yy = g.m("DIVIDE", Y, ry)
-    s = g.m("MAXIMUM", g.m("SUBTRACT", 1.0, g.m("MULTIPLY", yy, yy)), 0.03)
-    rsec = g.m("MULTIPLY", g.m("SQRT", s), R)
+    if sp.get("shape", "ell") == "ell":
+        yy = g.m("DIVIDE", Y, ry)
+        s = g.m("MAXIMUM", g.m("SUBTRACT", 1.0, g.m("MULTIPLY", yy, yy)), 0.03)
+        rsec = g.m("MULTIPLY", g.m("SQRT", s), R)
+    else:
+        rsec = R
     rad = g.m("SQRT", g.m("ADD", g.m("MULTIPLY", X, X), g.m("MULTIPLY", Z, Z)))
     rho = g.m("DIVIDE", rad, rsec)
     ang = g.m("ARCTAN2", Z, X)
@@ -227,10 +241,37 @@ def inner_mat(fn, sp):
         vo.inputs["Scale"].default_value = 220
         g.L.new(tc.outputs["Object"], vo.inputs["Vector"])
         col = g.mix(g.m("LESS_THAN", vo.outputs["Distance"], 0.16), col, sp["c2"])
+    elif kind == "spiral":                 # рулет: спираль крема в бисквите
+        sv = g.m("SUBTRACT", g.m("MULTIPLY", rho, float(sp.get("nt", 3.2))), g.m("DIVIDE", ang, 2 * math.pi))
+        fr = g.m("FRACT", sv)
+        col = g.mix(g.m("LESS_THAN", fr, float(sp.get("cw", 0.30))), col, sp["c2"])
+    elif kind == "layers":                 # торт слоями по высоте (z)
+        nl = len(sp["bands"])
+        zn = g.m("DIVIDE", g.m("ADD", g.m("DIVIDE", Z, rz), 1.0), 2.0)        # 0 внизу … 1 вверху
+        bi = g.m("FLOOR", g.m("MULTIPLY", zn, float(nl)))
+        col = sp["bands"][0]
+        for i in range(1, nl):
+            col = g.mix(g.m("GREATER_THAN", bi, i - 0.5), col, sp["bands"][i])
+        fr = g.m("FRACT", g.m("MULTIPLY", zn, float(nl)))
+        col = g.mix(g.m("MULTIPLY", g.m("LESS_THAN", fr, 0.10), g.m("GREATER_THAN", zn, 0.12)), col, sp["c2"])
+    elif kind == "checker":                # «Баттенберг»: шахматка 2×2 и прослойки джема
+        qx = g.m("GREATER_THAN", X, 0.0)
+        qz = g.m("GREATER_THAN", Z, 0.0)
+        q = g.m("ABSOLUTE", g.m("SUBTRACT", qx, qz))
+        col = g.mix(q, sp["c1"], sp["c3"])
+        jam = g.m("MAXIMUM", g.m("LESS_THAN", g.m("ABSOLUTE", X), 0.05 * rx), g.m("LESS_THAN", g.m("ABSOLUTE", Z), 0.05 * rz))
+        col = g.mix(jam, col, sp["c2"])
+    elif kind == "maki":                   # ролл: нори, рис, начинка секторами
+        sect = g.m("FLOOR", g.m("MULTIPLY", g.m("DIVIDE", g.m("ADD", ang, math.pi), 2 * math.pi), 3.0))
+        fill = g.mix(g.m("GREATER_THAN", sect, 0.5), sp["c1"], sp["c3"])
+        fill = g.mix(g.m("GREATER_THAN", sect, 1.5), fill, sp["c4"])
+        col = g.mix(g.m("LESS_THAN", rho, 0.45), sp["c2"], fill)
     else:                                  # клубника: светлая сердцевина и белые лучи
         col = g.mix(g.m("LESS_THAN", rho, sp["cr"]), col, sp["c2"])
         rays = g.m("MULTIPLY", g.m("LESS_THAN", g.m("ABSOLUTE", g.m("SINE", g.m("MULTIPLY", ang, 4.0))), 0.10), g.m("LESS_THAN", rho, 0.85))
         col = g.mix(g.m("MULTIPLY", rays, 0.7), col, sp["c2"])
+    if sp.get("shape") == "box":
+        rho = g.m("MAXIMUM", g.m("DIVIDE", g.m("ABSOLUTE", X), rx), g.m("DIVIDE", g.m("ABSOLUTE", Z), rz))
     if sp.get("pith"):
         col = g.mix(g.band(rho, sp["rr"] - 0.07, sp["rr"]), col, sp["pith"])
     col = g.mix(g.m("GREATER_THAN", rho, sp["rr"]), col, sp["rind"])
@@ -243,10 +284,17 @@ def inner_mat(fn, sp):
 def fruit(fn, x0):
     sp = SPEC[fn]
     rx, ry, rz = sp["r"]
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=72, ring_count=36, radius=1.0, location=(0, 0, 0))
+    shape = sp.get("shape", "ell")
+    if shape == "cyl":                                       # рулет: цилиндр вдоль y
+        bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=1.0, depth=2.0, location=(0, 0, 0))
+    elif shape == "box":                                     # торт-брусок
+        bpy.ops.mesh.primitive_cube_add(size=2.0, location=(0, 0, 0))
+    else:
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=72, ring_count=36, radius=1.0, location=(0, 0, 0))
     base = bpy.context.active_object
-    base.rotation_euler = (math.radians(90), 0, 0)         # полюса — по оси y (к камере)
-    bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
+    if shape != "box":
+        base.rotation_euler = (math.radians(90), 0, 0)     # полюса (ось) — по y, к камере
+        bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
     for v in base.data.vertices:
         x, y, z = v.co
         k = 1.0
@@ -281,8 +329,14 @@ def fruit(fn, x0):
         bm.free()
         me.materials.append(sk)
         me.materials.append(si)
+        shp = sp.get("shape", "ell")
         for p in me.polygons:
-            p.use_smooth = p.material_index == 0
+            if shp == "box":
+                p.use_smooth = False
+            elif shp == "cyl":
+                p.use_smooth = p.material_index == 0 and abs(p.normal.y) < 0.5
+            else:
+                p.use_smooth = p.material_index == 0
         o = bpy.data.objects.new(f"{fn}{k}", me)
         sc.collection.objects.link(o)
         pv = bpy.data.objects.new(f"{fn}_pv{k}", None)      # шарнир: передний нижний край ломтика

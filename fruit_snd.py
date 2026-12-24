@@ -16,7 +16,9 @@ EV = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]
 FPS = 30
 NF = EV["end"]
-DUR = float(sys.argv[3]) if len(sys.argv) > 3 else NF / FPS
+MELF = next((a for a in sys.argv[3:] if a.endswith(".json")), None)
+DARGS = [a for a in sys.argv[3:] if not a.endswith(".json")]
+DUR = float(DARGS[0]) if DARGS else NF / FPS
 BEAT = 60 / EV["bpm"]
 rng = np.random.default_rng(89)
 n = int((DUR + 0.05) * SR)
@@ -25,6 +27,12 @@ R = np.zeros(n)
 # соль минор: ostinato B♭ A B♭ G (такты 1–4), выше D C D B♭ (5–6), ещё выше F E♭ F D (7–8)
 MOT = [(70, 69, 70, 67)] * 4 + [(74, 72, 74, 70)] * 2 + [(77, 75, 77, 74)] * 2
 BASS = [43, 41, 39, 38]
+FINAL = (43, 55, 67, 70, 74, 79)
+if MELF:                                                # своя мелодия: ноты по разрезам, бас по фруктам, финальный аккорд
+    MJ = json.load(open(MELF))
+    MOT = [tuple(MJ["notes"][i:i + EV["ncut"]]) for i in range(0, len(MJ["notes"]), EV["ncut"])]
+    BASS = MJ.get("bass", BASS)
+    FINAL = tuple(MJ.get("final", FINAL))
 
 
 def hz(m):
@@ -93,18 +101,18 @@ ev = EV["events"]
 for j, (hf, fn, k, land) in enumerate(ev):
     bar, kk = divmod(j, EV["ncut"])
     t = hf / FPS
-    note = MOT[bar % len(MOT)][kk % 4]
+    note = MOT[bar % len(MOT)][kk % len(MOT[bar % len(MOT)])]
     pan = ((kk / 3) - 0.5) * 0.5
     put(glass(note, 0.42 if kk == 0 else 0.36), t, pan)
     put(glass(note + 12, 0.07, 1.0), t + 0.004, -pan)      # лёгкий блеск октавой выше
     put(crunch(0.10), t - 0.010, pan * 0.5)
     put(tink(0.05), land / FPS, -pan)
     if kk == 0:
-        put(bass(BASS[bar % 4], 0.30), t)
-        put(bass(BASS[bar % 4] + 12, 0.10), t + 0.003)
+        put(bass(BASS[bar % len(BASS)], 0.30), t)
+        put(bass(BASS[bar % len(BASS)] + 12, 0.10), t + 0.003)
 # финал: аккорд соль минор на сильную долю следующего такта
 t_end = (ev[-1][0] / FPS) + BEAT * 1.0
-for m, v in ((43, 0.30), (55, 0.16), (67, 0.26), (70, 0.22), (74, 0.20), (79, 0.14)):
+for m, v in zip(FINAL, (0.30, 0.16, 0.26, 0.22, 0.20, 0.14)):
     put(glass(m, v, 3.0) if m > 50 else bass(m, v, 3.0), t_end + (0.012 if m > 60 else 0), 0.0)
 # зал: короткий мягкий хвост
 tt = np.arange(int(1.4 * SR)) / SR
