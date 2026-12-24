@@ -245,6 +245,8 @@ def scene_pendulum():
     bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=float(A.get("barr", "0.012")), depth=length + 0.16, location=(length / 2, 0, Z0), rotation=(0, math.pi / 2, 0))
     bpy.context.active_object.data.materials.append(m_bar)
     for sx_ in (-0.08, length + 0.08):                  # стойки
+        if sx_ < 0 and A.get("nearstand", "1") == "0":   # при виде сверху ближняя стойка — тёмная полоса внизу кадра
+            continue
         bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.01, depth=Z0, location=(sx_, 0, Z0 / 2))
         bpy.context.active_object.data.materials.append(m_bar)
     STATE["pend"] = []
@@ -329,7 +331,7 @@ def scene_galton():
             bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=pr, depth=2 * br + 0.022, location=(x, 0, z), rotation=(math.pi / 2, 0, 0))
             p = bpy.context.active_object
             p.data.materials.append(m_peg)
-            add_rb(p, "PASSIVE", "CYLINDER", fric=0.05, rest=float(A.get("prest", "0.05")))
+            add_rb(p, "PASSIVE", "CYLINDER", fric=float(A.get("pfric", "0.3")), rest=float(A.get("prest", "0.0")))
     nbins = rows + 1
     zb_top = zpeg0 - gz * 0.6
     for j in range(nbins + 1):                           # перегородки корзин
@@ -344,7 +346,7 @@ def scene_galton():
         cols.append(mat(f"ball{k}", c, rough=0.12, coat=1.0))
     # подача по одному: «конвейер» — шарики (анимированные) спускаются цепочкой сверху над центром
     # и на своём кадре становятся настоящими (динамика). Ни воронки, ни заторов, разброс — только от гвоздиков.
-    zs = ztop + float(A.get("spawn", "0.16"))
+    zs = ztop + float(A.get("spawn", "0.10"))
     rate = float(A.get("rate", "1.4"))                    # кадров между шариками
     f0 = int(A.get("feed0", "6"))
     spc = float(A.get("spc", "0.06"))                     # расстояние между шариками в цепочке
@@ -356,8 +358,8 @@ def scene_galton():
         b_ = bpy.context.active_object
         bpy.ops.object.shade_smooth()
         b_.data.materials.append(cols[(k * 8 // nb) % 8])           # цвет по очереди: в корзинах ляжет радугой слоями
-        add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.05")),
-               damp=(float(A.get("bdamp", "0.3")), 0.1), margin=0.0005)
+        add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.0")),
+               damp=(float(A.get("bdamp", "0.8")), 0.3), margin=0.0005)
         rb_ = b_.rigid_body
         b_.location = (x, 0, zs + (fr_k - 1) * vz)
         b_.keyframe_insert("location", frame=1)
