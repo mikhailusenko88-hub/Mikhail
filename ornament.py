@@ -2163,8 +2163,8 @@ if SNOW or SANTA:                                # украшения без ф�
         if FACE == "moon":                           # звёзды позади месяца (за плоскостью шаров — падающие шары проходят перед ними): мерцают, на последней ноте вспыхивают
             s_ = float(A.get("psp", "0.105"))
             zc_m = (ROWZ[0] + ROWZ[-1]) / 2
-            st_ = [(2.0, 0.6, 0.34), (3.0, -0.7, 0.24), (1.3, -1.6, 0.19), (3.4, 1.8, 0.18), (-3.8, 3.1, 0.17), (3.5, -2.8, 0.16),
-                   (-4.0, -3.0, 0.14), (0.8, 4.4, 0.14), (2.5, 3.6, 0.15), (-1.2, 4.7, 0.11), (-2.3, -4.5, 0.12), (1.6, -4.2, 0.13)]
+            st_ = [(1.8, 0.6, 0.34), (2.9, -0.8, 0.24), (1.2, -1.8, 0.19), (3.1, 2.0, 0.18), (-5.0, 3.4, 0.17), (3.2, -2.9, 0.16),
+                   (-5.2, -3.0, 0.14), (1.0, 4.9, 0.14), (2.5, 3.6, 0.15), (-2.0, 5.4, 0.11), (-2.8, -5.2, 0.12), (1.8, -4.5, 0.13)]
             ry_ = float(A.get("stary", "0.10"))
             rs_ = np.random.default_rng(int(A.get("starseed", "90")))
             for i_, (dx_, dz_, r_) in enumerate(st_):
@@ -2195,7 +2195,7 @@ if SNOW or SANTA:                                # украшения без ф�
                 em = ms.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
                 ph_, sp_ = rs_.uniform(0, 6.28), rs_.uniform(0.12, 0.22)
                 for f_ in range(1, int(lf), 6):
-                    em.default_value = 1.6 + 1.3 * math.sin(ph_ + f_ * sp_)
+                    em.default_value = 2.6 + 1.6 * math.sin(ph_ + f_ * sp_)
                     em.keyframe_insert("default_value", frame=f_)
                 for f_, v_ in ((lf, 2.0), (lf + 3, 9.0), (lf + 16, 3.0), (FR_END, 3.0)):
                     em.default_value = v_
@@ -2254,7 +2254,7 @@ if SNOW or SANTA:                                # украшения без ф�
         gsz = float(A.get("gsize", "0.17"))
         tpiv = bpy.data.objects.new("gtxt_piv", None)
         sc.collection.objects.link(tpiv)
-        tpiv.location = (BX, BY, zc)
+        tpiv.location = (float(A.get("gtx", str(BX))), BY, zc)
         for i_, line in enumerate(lines):
             cu = bpy.data.curves.new(f"gt{i_}", "FONT")
             cu.body = line
