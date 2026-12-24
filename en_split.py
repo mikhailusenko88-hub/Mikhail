@@ -9,6 +9,7 @@
 """
 import datetime as dt
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -33,7 +34,11 @@ STORIES = {
     "en_p_sick_day": ("Bro Was Too Sick For School… Until Mom Said THIS 😂",
                       "I told Mom I'm too sick for school…"),
 }
-ORDER = list(STORIES)
+# 24.12.2026 вечером (Михаил: «делай с американским, как ты сделал — один хорошо досмотрят, остальные нет»):
+# первый ролик нового вида пересматривают, подборки — нет → новый вид на все три слота,
+# по порядку: STORIES, потом остальные истории en_chat_bank (название из банка + «| Funniest Texting Fails»).
+ORDER = list(STORIES) + [k for k in bank.ORDER if k not in STORIES]
+FULL_FROM = dt.date(2026, 12, 24)
 
 # день → слот (1 — ~04:30, 2 — ~14:00, 3 — ~00:30 МСК); слот меняется, чтобы не сравнивать время выхода
 PLAN = {dt.date(2026, 12, 24): 1, dt.date(2026, 12, 25): 2, dt.date(2026, 12, 26): 3,
@@ -47,12 +52,32 @@ LAYOUT = dict(hook_y=150, hook_size=56, hook_shade=268, mark_y=26, frame_top=470
 
 
 def due(d, slot):
-    return PLAN.get(d) == slot
+    return d >= FULL_FROM or PLAN.get(d) == slot
+
+
+def _title(key):
+    if key in STORIES:
+        return STORIES[key][0]
+    return bank.CHATS[key]["title"].replace("#shorts", "").strip()
+
+
+def _hook(key):
+    if key in STORIES:
+        return STORIES[key][1]
+    c = bank.CHATS[key]
+    if c.get("hook"):
+        return c["hook"]
+    t = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\"“”]", "", _title(key))
+    t = re.sub(r"(^|\s)'|'(?=\s|$|[,.?!:])", r"\1", t).strip()
+    m = re.match(r"(.+?)(…|—| - |\?)", t)
+    if not m:
+        return t
+    return m.group(1).strip() + ("?" if m.group(2) == "?" else "…")
 
 
 def meta(key):
     c = bank.CHATS[key]
-    title = f"{STORIES[key][0]} | Funniest Texting Fails"
+    title = f"{_title(key)} | Funniest Texting Fails"
     body = "\n".join(("Me: " if m[0] == "me" else f"{c['who']}: ") + en_chats._plain(m[1]) for m in c["msgs"])
     desc = (f"{title}\n\n{body}\n\nSaw that coming? Tell us in the comments 👇\n"
             "New texting fails every day — subscribe!\n\n" + HASH)
@@ -71,7 +96,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
         v = dict(chat=key, chat_data=bank.CHATS[key], seed=7700 + k, music=en_chats.MUSIC[k % len(en_chats.MUSIC)],
-                 theme="imsg", fast=True, hook=STORIES[key][1], mark="TEXTING FAILS", font_size=60,
+                 theme="imsg", fast=True, hook=_hook(key), mark="TEXTING FAILS", font_size=60,
                  online="", typing="", ask=ASK, labels=en_chats.UI["labels"],
                  bg_video=str(BG), bg_ss=(k * 5.3) % 30, **LAYOUT)
         return render_fun.render_chat(v, str(dest), log)
