@@ -88,22 +88,22 @@ def mat(name, rgb, rough=0.2, trans=0.0, coat=0.0, metal=0.0, emit=0.0, ior=1.45
     return m, b
 
 
-def marble(name, base, vein, scale=6.0, rough=0.3):
+def marble(name, base, vein, scale=6.0, rough=0.3, w=0.045):
     m, b = mat(name, base, rough=rough, coat=0.12)
     nt = m.node_tree
-    tc = nt.nodes.new("ShaderNodeTexCoord")
+    tc = nt.nodes.new("ShaderNodeNewGeometry")
     nz = nt.nodes.new("ShaderNodeTexNoise")
     nz.inputs["Scale"].default_value = scale
     nz.inputs["Detail"].default_value = 8
     nz.inputs["Distortion"].default_value = 4.0
     rp = nt.nodes.new("ShaderNodeValToRGB")
-    rp.color_ramp.elements[0].position = 0.455
+    rp.color_ramp.elements[0].position = 0.5 - w
     rp.color_ramp.elements[0].color = (*base, 1)
     e = rp.color_ramp.elements.new(0.5)
     e.color = (*vein, 1)
-    rp.color_ramp.elements[1].position = 0.545
+    rp.color_ramp.elements[1].position = 0.5 + w
     rp.color_ramp.elements[1].color = (*base, 1)
-    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    nt.links.new(tc.outputs["Position"], nz.inputs["Vector"])
     nt.links.new(nz.outputs["Fac"], rp.inputs[0])
     nt.links.new(rp.outputs[0], b.inputs["Base Color"])
     return m
@@ -112,7 +112,7 @@ def marble(name, base, vein, scale=6.0, rough=0.3):
 def wood(name):
     m, b = mat(name, (0.3, 0.16, 0.07), rough=0.5, coat=0.08)
     nt = m.node_tree
-    tc = nt.nodes.new("ShaderNodeTexCoord")
+    tc = nt.nodes.new("ShaderNodeNewGeometry")
     mp = nt.nodes.new("ShaderNodeMapping")
     mp.inputs["Scale"].default_value = (6.0, 1.0, 6.0)
     wv = nt.nodes.new("ShaderNodeTexWave")
@@ -123,7 +123,7 @@ def wood(name):
     cr = nt.nodes.new("ShaderNodeValToRGB")
     cr.color_ramp.elements[0].color = (0.06, 0.03, 0.012, 1)
     cr.color_ramp.elements[1].color = (0.20, 0.10, 0.045, 1)
-    nt.links.new(tc.outputs["Object"], mp.inputs[0])
+    nt.links.new(tc.outputs["Position"], mp.inputs[0])
     nt.links.new(mp.outputs[0], wv.inputs[0])
     nt.links.new(wv.outputs["Fac"], cr.inputs[0])
     nt.links.new(cr.outputs[0], b.inputs["Base Color"])
@@ -164,10 +164,10 @@ KS = range(-3, 5)                           # дыры от −3 до 4 (−: з
 
 # ---------------- пол ----------------
 if MODE == "tiles":
-    m_floor = marble("floor", (0.85, 0.82, 0.78), (0.30, 0.27, 0.24), scale=2.2)
-    m_pit = mat("pit", (0.02, 0.02, 0.025), rough=0.6)[0]
+    m_floor = marble("floor", (0.11, 0.11, 0.12), (0.30, 0.30, 0.32), scale=2.5, rough=0.35, w=0.03)   # тёмный камень — радуга ярче
+    m_pit = mat("pit", (0.005, 0.005, 0.006), rough=0.8)[0]
 elif MODE == "gifts":
-    m_floor = marble("floor", (0.03, 0.13, 0.08), (0.85, 0.65, 0.25), scale=4.0, rough=0.15)   # тёмно-зелёный мрамор с золотыми жилками
+    m_floor = marble("floor", (0.02, 0.09, 0.05), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)   # тёмно-зелёный мрамор с тонкими золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
@@ -210,7 +210,7 @@ def piece_mat(i):
         return mats[i]
     c = PAL[i % len(PAL)]
     if MODE == "tiles":
-        m = mat(f"glass{i}", c, rough=0.04, trans=0.55, coat=1.0, ior=1.5, emit=0.08)[0]
+        m = mat(f"glass{i}", c, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=0.25)[0]
     elif MODE == "gifts":
         m = mat(f"paper{i}", c, rough=0.35, coat=0.4)[0]
     else:
