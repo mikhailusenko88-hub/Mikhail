@@ -484,6 +484,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-24 15:01 МСК"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 3,
+   "key": "hi_pz_pyaas",
+   "no": 49,
+   "link": "https://youtube.com/shorts/efB2dBrskWY",
+   "title": "Paani peete hi mar jaati hai — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat | दिमागी पहेली #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-24 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -534,6 +545,7 @@
   "hi_y_dp",
   "hi_y_kuchnahi",
   "hi_y_pass",
-  "hi_y_mess"
+  "hi_y_mess",
+  "hi_pz_pyaas"
  ]
 }

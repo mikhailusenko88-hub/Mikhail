@@ -46,3 +46,4 @@
 | 2026-12-23 | 3 | №46 | hi_y_kuchnahi | https://youtube.com/shorts/52vVBF1hnFc | public |
 | 2026-12-24 | 1 | №47 | hi_y_pass | https://youtube.com/shorts/Cfh4YW4YCsA | public |
 | 2026-12-24 | 2 | №48 | hi_y_mess | https://youtube.com/shorts/sWPwjlLgGEk | public |
+| 2026-12-24 | 3 | №49 | hi_pz_pyaas | https://youtube.com/shorts/efB2dBrskWY | public |
