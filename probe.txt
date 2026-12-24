@@ -1,4 +1,5 @@
-# 2026-12-25 04:35 МСК — H91 perfect fit v5: пол по мировым координатам (без швов), тёмный камень под радугу, тонкие золотые жилки
+# 2026-12-25 04:35 МСК — H91 perfect fit v5: пол по мировым координатам (без швов), тёмный камень под радугу, тонкие золотые жилки; marble золото — mmp4
 pft5 py=fit2.py mode=tiles frames=120,200 res=540x960 samples=12 noise=0.05
 pfg5 py=fit2.py mode=gifts frames=120,200 res=540x960 samples=12 noise=0.05
 pfc5 py=fit2.py mode=cake frames=120,200 res=540x960 samples=12 noise=0.05
+mmp4 py=marble.py mel=tools/mm_als.json theme=gold frames=300 res=540x960 samples=12
