@@ -1710,6 +1710,8 @@ const SFX = {
   sparkle: (ac, o, t) => { for (let i = 0; i < 6; i++) tone(ac, o, t + i * .07, 1500 + i * 300, 1500 + i * 300, .3, .08); },
   magic: (ac, o, t) => { for (let i = 0; i < 10; i++) tone(ac, o, t + i * .05, 800 + i * 180, 900 + i * 180, .4, .06, 'triangle'); },
   splash: (ac, o, t) => noiseHit(ac, o, t, .6, .4, 'lowpass', 1800),
+  // тиканье часов (24.12.2026, серия 85): «тик-так-тик-так» — четыре сухих щелчка через 0,5 с, «тик» выше «так»
+  tick: (ac, o, t) => { for (let i = 0; i < 4; i++) { const f = i % 2 ? 1700 : 2400; tone(ac, o, t + i * .5, f, f * .9, .025, .22, 'square'); noiseHit(ac, o, t + i * .5, .02, .12, 'bandpass', 3500, 1.5); } },
   knock: (ac, o, t) => { for (let i = 0; i < 3; i++) { tone(ac, o, t + i * .18, 220, 120, .08, .5); noiseHit(ac, o, t + i * .18, .05, .2, 'lowpass', 900); } },
   bell: (ac, o, t) => { for (let i = 0; i < 2; i++) for (const [f, v] of [[880, .15], [1760, .06]]) tone(ac, o, t + i * .4, f, f, 1, v); },
   step: (ac, o, t) => noiseHit(ac, o, t, .05, .12, 'lowpass', 700),
