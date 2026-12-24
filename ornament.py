@@ -2038,6 +2038,99 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((max(1, f0 - 1), 0), (f0 + 2, 14), (f0 + 4, -6), (f0 + 6, 0)):
                 piv.rotation_euler = (0, tilt + math.radians(a_ * (-1 if q == 0 else 1)), 0)
                 piv.keyframe_insert("rotation_euler", frame=f_)
+    if SANTA and FACE in ("gift", "cake", "star"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
+        lf = SEQ_FIMP[-1]
+        BX = float(A.get("px", "0"))
+        BY = YF - 0.02
+        zc = float(A.get("gtz", str((ROWZ[0] + ROWZ[-1]) / 2)))
+        if FACE == "gift":                           # бант из двух петель и хвосты ленты (без физики, висят над коробкой)
+            m_bow = pmat("gbow", **{"Base Color": (0.95, 0.64, 0.20, 1), "Metallic": 1.0, "Roughness": 0.2,
+                                    "Emission Color": (1.0, 0.75, 0.3, 1), "Emission Strength": 0.0})
+            zt = ROWZ[-1] + ORN_R * 0.9
+            for sx in (-1, 1):
+                bpy.ops.mesh.primitive_torus_add(major_radius=0.05, minor_radius=0.013, location=(BX + sx * 0.052, BY, zt + 0.035),
+                                                 rotation=(math.pi / 2, math.radians(sx * 28), 0))
+                lp = bpy.context.active_object
+                bpy.ops.object.shade_smooth()
+                lp.scale = (1.0, 0.62, 1.0)
+                lp.data.materials.append(m_bow)
+            ball((BX, BY, zt + 0.012), 0.022, m_bow, 24)
+            for f_, v_ in ((1, 0.0), (lf, 0.0), (lf + 3, 4.0), (lf + 14, 0.5)):
+                em = m_bow.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+                em.default_value = v_
+                em.keyframe_insert("default_value", frame=f_)
+        font = None
+        try:                                         # красивый шрифт (OFL) — с GitHub Google Fonts; нет сети — встроенный
+            import urllib.request
+            fp_ = "/tmp/orn_font.ttf"
+            if not os.path.exists(fp_):
+                urllib.request.urlretrieve(A.get("fonturl", "https://github.com/google/fonts/raw/main/ofl/lobster/Lobster-Regular.ttf"), fp_)
+            font = bpy.data.fonts.load(fp_)
+        except Exception as e_:
+            print("шрифт:", e_)
+        m_txt = pmat("gtxt", **{"Base Color": (1.0, 0.72, 0.26, 1), "Metallic": 1.0, "Roughness": 0.16, "Coat Weight": 0.5,
+                                "Emission Color": (1.0, 0.70, 0.28, 1), "Emission Strength": 0.0})
+        lines = A.get("gtext", "Merry|Christmas").replace("_", " ").split("|")
+        gsz = float(A.get("gsize", "0.17"))
+        tpiv = bpy.data.objects.new("gtxt_piv", None)
+        sc.collection.objects.link(tpiv)
+        tpiv.location = (BX, BY, zc)
+        for i_, line in enumerate(lines):
+            cu = bpy.data.curves.new(f"gt{i_}", "FONT")
+            cu.body = line
+            cu.align_x = "CENTER"
+            cu.align_y = "CENTER"
+            if font:
+                cu.font = font
+            cu.size = gsz
+            cu.extrude = gsz * 0.07
+            cu.bevel_depth = gsz * 0.022
+            cu.bevel_resolution = 3
+            o_ = bpy.data.objects.new(f"gt{i_}", cu)
+            sc.collection.objects.link(o_)
+            o_.data.materials.append(m_txt)
+            o_.parent = tpiv
+            o_.rotation_euler = (math.pi / 2, 0, 0)
+            o_.location = (0, 0, ((len(lines) - 1) / 2 - i_) * gsz * 1.05)
+        for f_, sc_ in ((1, 0.001), (lf + 1, 0.001), (lf + 7, 1.14), (lf + 11, 0.95), (lf + 15, 1.0)):
+            tpiv.scale = (sc_, sc_, sc_)
+            tpiv.keyframe_insert("scale", frame=f_)
+        for f_, a_ in ((lf + 1, -14), (lf + 9, 5), (lf + 16, -2), (lf + 24, 0)):
+            tpiv.rotation_euler = (0, 0, math.radians(a_))
+            tpiv.keyframe_insert("rotation_euler", frame=f_)
+        em = m_txt.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+        for f_, v_ in ((1, 0.0), (lf + 1, 0.0), (lf + 6, float(A.get("tglow", "3.0"))), (lf + 16, 0.7), (lf + 60, 0.7)):
+            em.default_value = v_
+            em.keyframe_insert("default_value", frame=f_)
+        # конфетти: плоские кусочки разлетаются из центра, кружатся и падают
+        rc_ = np.random.default_rng(int(A.get("cseed", "7")))
+        ccols = [(0.95, 0.10, 0.15), (1.0, 0.75, 0.15), (0.15, 0.75, 0.30), (0.15, 0.45, 1.0), (1.0, 0.45, 0.75), (1.0, 1.0, 1.0)]
+        cm = [pmat(f"conf{k}", **{"Base Color": c_ + (1,), "Metallic": 0.6, "Roughness": 0.25, "Emission Color": c_ + (1,),
+                                  "Emission Strength": 0.25}) for k, c_ in enumerate(ccols)]
+        nconf = int(A.get("nconf", "90"))
+        g_ = 1.6                                      # «замедленная» тяжесть конфетти, м/с²
+        for k in range(nconf):
+            bpy.ops.mesh.primitive_plane_add(size=0.022, location=(BX, BY - 0.01, zc))
+            cf = bpy.context.active_object
+            cf.scale = (1.0, 0.55, 1.0)
+            cf.data.materials.append(cm[k % len(cm)])
+            ang = rc_.uniform(0, 2 * math.pi)
+            sp = rc_.uniform(0.35, 1.0)
+            vx, vz = math.cos(ang) * sp, math.sin(ang) * sp * 0.8 + 0.45
+            vy = rc_.uniform(-0.35, 0.05)
+            spin = rc_.uniform(-14, 14, 3)
+            f0 = lf + 2 + int(rc_.integers(0, 3))
+            cf.scale = (0.001, 0.001, 0.001)
+            cf.keyframe_insert("scale", frame=1)
+            cf.keyframe_insert("scale", frame=f0 - 1)
+            cf.scale = (1.0, 0.55, 1.0)
+            for df in range(0, 70, 2):
+                t_ = df / 30.0
+                cf.location = (BX + vx * t_, BY - 0.01 + vy * t_, zc + vz * t_ - 0.5 * g_ * t_ * t_)
+                cf.rotation_euler = tuple(spin * t_ + rc_.uniform(0, 0.01, 3))
+                cf.keyframe_insert("location", frame=f0 + df)
+                cf.keyframe_insert("rotation_euler", frame=f0 + df)
+                cf.keyframe_insert("scale", frame=f0 + df)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
