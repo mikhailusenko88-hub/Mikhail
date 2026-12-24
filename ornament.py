@@ -2038,8 +2038,11 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((max(1, f0 - 1), 0), (f0 + 2, 14), (f0 + 4, -6), (f0 + 6, 0)):
                 piv.rotation_euler = (0, tilt + math.radians(a_ * (-1 if q == 0 else 1)), 0)
                 piv.keyframe_insert("rotation_euler", frame=f_)
-    if SANTA and FACE in ("gift", "cake", "star", "sun"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
+    if SANTA and FACE in ("gift", "cake", "star", "sun", "nye"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
         lf = SEQ_FIMP[-1]
+        if "gtf0" in A:                              # надпись не после последней ноты, а в свой кадр (минус 1: ниже везде lf + 1)
+            lf = int(A["gtf0"]) - 1
+        GT_HIDE = int(A.get("gthide", "0"))          # >0 — к этому кадру надпись и конфетти исчезают
         BX = float(A.get("px", "0"))
         BY = YF - 0.02
         zc = float(A.get("gtz", str((ROWZ[0] + ROWZ[-1]) / 2)))
@@ -2163,6 +2166,38 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 4, 6.0), (lf + 16, 1.5)):
                 em.default_value = v_
                 em.keyframe_insert("default_value", frame=f_)
+        if FACE == "nye":                            # салют позади цифр: вспышки из светящихся искр разлетаются, падают и гаснут
+            rf_ = np.random.default_rng(int(A.get("fwseed", "27")))
+            fcols = [(1.0, 0.75, 0.25), (1.0, 0.25, 0.3), (0.35, 0.6, 1.0), (0.4, 1.0, 0.5), (1.0, 0.5, 0.9), (1.0, 1.0, 1.0)]
+            fws = [int(v) for v in A.get("fwframes", "6,11,17,24,31,38").split(",")]
+            for bi, fb in enumerate(fws):
+                c_ = fcols[bi % len(fcols)]
+                mfw = pmat(f"fw{bi}", **{"Base Color": c_ + (1,), "Emission Color": c_ + (1,), "Emission Strength": 0.0})
+                em_ = mfw.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+                for f_, v_ in ((1, 0.0), (fb - 1, 0.0), (fb, 40.0), (fb + 8, 18.0), (fb + 22, 0.0)):
+                    em_.default_value = v_
+                    em_.keyframe_insert("default_value", frame=f_)
+                cx_ = BX + rf_.uniform(-0.55, 0.55)
+                cz_ = zc + rf_.uniform(0.1, 0.9)
+                cy_ = 0.9 + rf_.uniform(0, 0.4)
+                for k_ in range(int(A.get("fwn", "70"))):
+                    th_ = rf_.uniform(0, 2 * math.pi)
+                    ph_ = math.acos(rf_.uniform(-1, 1))
+                    sp_ = rf_.uniform(0.6, 0.85) * float(A.get("fwsp", "0.55"))
+                    d_ = Vector((math.sin(ph_) * math.cos(th_), math.sin(ph_) * math.sin(th_) * 0.4, math.cos(ph_)))
+                    sk = ball((cx_, cy_, cz_), 0.006, mfw, 8)
+                    sk.visible_shadow = False
+                    for f_ in range(fb - 1, fb + 24, 2):
+                        t_ = max(0, f_ - fb) / 30.0
+                        p_ = Vector((cx_, cy_, cz_)) + d_ * sp_ * (1 - math.exp(-t_ * 3.0)) / 3.0 * 3.0 - Vector((0, 0, 0.35 * t_ * t_))
+                        sk.location = p_
+                        s_ = 0.001 if f_ < fb else max(0.001, 1.0 - t_ * 1.2)
+                        sk.scale = (s_, s_, s_)
+                        sk.keyframe_insert("location", frame=f_)
+                        sk.keyframe_insert("scale", frame=f_)
+                    sk.scale = (0.001, 0.001, 0.001)
+                    sk.keyframe_insert("scale", frame=1)
+                    sk.keyframe_insert("scale", frame=fb - 2)
         font = None
         try:                                         # красивый шрифт (OFL) — с GitHub Google Fonts; нет сети — встроенный
             import urllib.request
@@ -2196,7 +2231,10 @@ if SNOW or SANTA:                                # украшения без ф�
             o_.parent = tpiv
             o_.rotation_euler = (math.pi / 2, 0, 0)
             o_.location = (0, 0, ((len(lines) - 1) / 2 - i_) * gsz * 1.05)
-        for f_, sc_ in ((1, 0.001), (lf + 1, 0.001), (lf + 7, 1.14), (lf + 11, 0.95), (lf + 15, 1.0)):
+        _tk = [(1, 0.001), (lf + 1, 0.001), (lf + 7, 1.14), (lf + 11, 0.95), (lf + 15, 1.0)]
+        if GT_HIDE:
+            _tk += [(GT_HIDE - 3, 1.0), (GT_HIDE, 0.001)]
+        for f_, sc_ in _tk:
             tpiv.scale = (sc_, sc_, sc_)
             tpiv.keyframe_insert("scale", frame=f_)
         for f_, a_ in ((lf + 1, -14), (lf + 9, 5), (lf + 16, -2), (lf + 24, 0)):
@@ -2229,12 +2267,17 @@ if SNOW or SANTA:                                # украшения без ф�
             cf.keyframe_insert("scale", frame=f0 - 1)
             cf.scale = (1.0, 0.55, 1.0)
             for df in range(0, 70, 2):
+                if GT_HIDE and f0 + df >= GT_HIDE - 1:
+                    break
                 t_ = df / 30.0
                 cf.location = (BX + vx * t_, BY - 0.01 + vy * t_, zc + vz * t_ - 0.5 * g_ * t_ * t_)
                 cf.rotation_euler = tuple(spin * t_ + rc_.uniform(0, 0.01, 3))
                 cf.keyframe_insert("location", frame=f0 + df)
                 cf.keyframe_insert("rotation_euler", frame=f0 + df)
                 cf.keyframe_insert("scale", frame=f0 + df)
+            if GT_HIDE:
+                cf.scale = (0.001, 0.001, 0.001)
+                cf.keyframe_insert("scale", frame=GT_HIDE)
     if SANTA and FACE == "santa":                # глаза, красный нос, белые усы — висят перед шарами; на «hey!» правый глаз подмигивает
         m_nose = pmat("nose", **{"Base Color": (0.75, 0.02, 0.03, 1), "Metallic": 0.2, "Roughness": 0.15, "Coat Weight": 1.0, "Coat Roughness": 0.02})
         m_fur = pmat("fur", **{"Base Color": (0.92, 0.92, 0.94, 1), "Roughness": 0.95, "Specular IOR Level": 0.15, "Sheen Weight": 1.0, "Sheen Roughness": 0.5})   # матовый мех усов, без пластикового блика
