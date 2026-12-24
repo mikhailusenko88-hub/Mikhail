@@ -1,0 +1,463 @@
+"""Стеклянные фрукты режут ножом по нотам (Beautiful Shorts, H89).
+8 фруктов в ряд на доске, камера плавно едет вдоль. Длинная ось фрукта — к камере (−y). На каждую ноту нож опускается
+в плоскости y=const и отрезает ломтик спереди; ломтик падает к камере срезом вверх и ложится «веером» на предыдущий.
+После 4 разрезов остаётся половинка фрукта — её срез смотрит прямо в камеру. Сзади — тёплое боке гирлянды.
+Без физики. blender -b -P fruit.py -- name=N [frames=…|range=S-E] [res=1080x1920] [samples=32]
+"""
+import json
+import math
+import random
+import sys
+from pathlib import Path
+
+import bmesh
+import bpy
+import numpy as np
+from mathutils import Vector
+
+A = dict(a.split("=", 1) for a in sys.argv[sys.argv.index("--") + 1:] if "=" in a)
+NAME = A.get("name", "fruit")
+W, H = map(int, A.get("res", "540x960").split("x"))
+FPS = 30
+OUT = Path("out") / NAME
+OUT.mkdir(parents=True, exist_ok=True)
+FRUITS = A.get("fruits", "orange,kiwi,lemon,strawberry,lime,watermelon,grapefruit,dragonfruit").split(",")
+NCUT = int(A.get("ncut", "4"))
+BPM = float(A.get("bpm", "150"))
+BAR = float(A.get("bar", "3"))                                  # долей в такте (вальс 3/4)
+INBAR = [float(v) for v in A.get("inbar", "0,1,1.5,2").split(",")]
+BEATS = [i * BAR + d for i in range(len(FRUITS)) for d in INBAR[:NCUT]]
+F0 = float(A.get("f0", "24"))
+CUT = [F0 + b * 60 / BPM * FPS for b in BEATS]
+NF = int(A.get("end", str(int(CUT[-1] + 54))))
+GAP = float(A.get("gap", "0.20"))
+GLOW = float(A.get("glow", "0.25"))
+rng = random.Random(int(A.get("seed", "89")))
+
+sc = bpy.context.scene
+for o in list(bpy.data.objects):
+    bpy.data.objects.remove(o, do_unlink=True)
+sc.render.engine = "CYCLES"
+sc.cycles.device = "CPU"
+sc.cycles.samples = int(A.get("samples", 32))
+sc.cycles.use_denoising = True
+sc.cycles.max_bounces = 12
+sc.cycles.transmission_bounces = 12
+sc.cycles.glossy_bounces = 6
+sc.cycles.caustics_reflective = False
+sc.cycles.caustics_refractive = False
+sc.cycles.blur_glossy = 1.0
+sc.render.resolution_x, sc.render.resolution_y = W, H
+sc.render.resolution_percentage = 100
+sc.render.fps = FPS
+sc.frame_start, sc.frame_end = 1, NF
+sc.render.image_settings.file_format = "JPEG"
+sc.render.image_settings.quality = 94
+sc.view_settings.view_transform = A.get("vt", "AgX")
+try:
+    sc.view_settings.look = A.get("look", "AgX - Punchy")
+except Exception:
+    pass
+sc.view_settings.exposure = float(A.get("ev", "0"))
+
+
+def principled(name, rgb, rough=0.1, trans=0.0, ior=1.45, coat=0.0, metal=0.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*rgb, 1)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Transmission Weight"].default_value = trans
+    b.inputs["IOR"].default_value = ior
+    b.inputs["Coat Weight"].default_value = coat
+    b.inputs["Metallic"].default_value = metal
+    return m, b
+
+
+class NB:
+    """короткие узлы шейдера"""
+    def __init__(self, m):
+        self.nt = m.node_tree
+        self.N, self.L = self.nt.nodes, self.nt.links
+
+    def _in(self, sock, v):
+        if isinstance(v, (int, float)):
+            sock.default_value = v
+        elif isinstance(v, tuple):
+            sock.default_value = (*v, 1) if len(v) == 3 else v
+        else:
+            self.L.new(v, sock)
+
+    def m(self, op, a, b=None):
+        n = self.N.new("ShaderNodeMath")
+        n.operation = op
+        self._in(n.inputs[0], a)
+        if b is not None:
+            self._in(n.inputs[1], b)
+        return n.outputs[0]
+
+    def mix(self, fac, a, b):
+        n = self.N.new("ShaderNodeMix")
+        n.data_type = "RGBA"
+        n.clamp_factor = True
+        self._in(n.inputs[0], fac)
+        self._in(n.inputs[6], a)
+        self._in(n.inputs[7], b)
+        return n.outputs[2]
+
+    def band(self, x, lo, hi):            # 1 если lo < x < hi
+        return self.m("MULTIPLY", self.m("GREATER_THAN", x, lo), self.m("LESS_THAN", x, hi))
+
+    def objxyz(self):
+        tc = self.N.new("ShaderNodeTexCoord")
+        sep = self.N.new("ShaderNodeSeparateXYZ")
+        self.L.new(tc.outputs["Object"], sep.inputs[0])
+        return tc, sep.outputs[0], sep.outputs[1], sep.outputs[2]
+
+
+SPEC = {  # r — полуоси (x вбок, y к камере — длинная, z вверх); кожура; срез
+    "orange": dict(r=(0.043, 0.044, 0.041), skin=(1.0, 0.36, 0.01), kind="seg", n=10, c1=(1.0, 0.45, 0.03), c2=(1.0, 0.85, 0.55),
+                   rind=(1.0, 0.40, 0.02), pith=(1.0, 0.92, 0.75), rr=0.86, bump=1),
+    "kiwi": dict(r=(0.034, 0.047, 0.032), skin=(0.36, 0.22, 0.09), kind="seed", k=26, r0=0.42, w=0.07, c1=(0.40, 0.85, 0.06), c2=(0.015, 0.01, 0.005),
+                 core=(0.92, 0.98, 0.70), cr=0.20, rind=(0.30, 0.55, 0.05), rr=0.93),
+    "lemon": dict(r=(0.034, 0.050, 0.034), skin=(1.0, 0.80, 0.02), kind="seg", n=9, c1=(1.0, 0.88, 0.15), c2=(1.0, 0.98, 0.80),
+                  rind=(1.0, 0.85, 0.05), pith=(1.0, 1.0, 0.88), rr=0.86, bump=1, tips=1),
+    "strawberry": dict(r=(0.036, 0.044, 0.036), skin=(0.95, 0.02, 0.05), kind="core", c1=(0.95, 0.10, 0.14), c2=(1.0, 0.80, 0.80),
+                       cr=0.38, rind=(0.85, 0.02, 0.05), rr=0.90, taper=1, dots=1),
+    "lime": dict(r=(0.036, 0.040, 0.035), skin=(0.10, 0.55, 0.04), kind="seg", n=9, c1=(0.45, 0.85, 0.10), c2=(0.90, 1.0, 0.75),
+                 rind=(0.10, 0.50, 0.03), pith=(0.92, 1.0, 0.82), rr=0.88, bump=1),
+    "watermelon": dict(r=(0.050, 0.052, 0.048), skin=(0.04, 0.34, 0.05), kind="seed", k=7, r0=0.55, w=0.09, c1=(1.0, 0.07, 0.13), c2=(0.02, 0.01, 0.01),
+                       core=None, rind=(0.12, 0.50, 0.08), pith=(0.92, 1.0, 0.80), rr=0.86, stripes=1),
+    "grapefruit": dict(r=(0.048, 0.048, 0.045), skin=(1.0, 0.55, 0.20), kind="seg", n=12, c1=(1.0, 0.25, 0.25), c2=(1.0, 0.85, 0.75),
+                       rind=(1.0, 0.55, 0.22), pith=(1.0, 0.92, 0.82), rr=0.87, bump=1),
+    "dragonfruit": dict(r=(0.038, 0.050, 0.038), skin=(1.0, 0.05, 0.45), kind="speck", c1=(1.0, 0.98, 0.96), c2=(0.01, 0.01, 0.01),
+                        rind=(0.95, 0.10, 0.50), rr=0.92),
+}
+
+
+def skin_mat(fn, sp):
+    m, b = principled(f"{fn}_skin", sp["skin"], rough=float(A.get("srough", "0.05")), trans=float(A.get("strans", "0.9")), ior=1.45, coat=1.0)
+    g = NB(m)
+    tc, X, Y, Z = g.objxyz()
+    col = sp["skin"]
+    if sp.get("stripes"):                 # арбуз: тёмные полосы вдоль оси
+        ang = g.m("ARCTAN2", Z, X)
+        s = g.m("SINE", g.m("MULTIPLY", ang, 9.0))
+        col = g.mix(g.m("GREATER_THAN", s, 0.25), sp["skin"], (0.01, 0.12, 0.02))
+    if sp.get("dots"):                    # клубника: жёлтые семечки (вороной)
+        vo = g.N.new("ShaderNodeTexVoronoi")
+        vo.inputs["Scale"].default_value = 140
+        g.L.new(tc.outputs["Object"], vo.inputs["Vector"])
+        col = g.mix(g.m("LESS_THAN", vo.outputs["Distance"], 0.13), col, (1.0, 0.85, 0.15))
+    if not isinstance(col, tuple):
+        g.L.new(col, b.inputs["Base Color"])
+    if sp.get("bump"):                    # цитрус: пупырышки кожуры
+        nz = g.N.new("ShaderNodeTexNoise")
+        nz.inputs["Scale"].default_value = 900
+        g.L.new(tc.outputs["Object"], nz.inputs["Vector"])
+        bp = g.N.new("ShaderNodeBump")
+        bp.inputs["Strength"].default_value = 0.25
+        bp.inputs["Distance"].default_value = 0.0004
+        g.L.new(nz.outputs["Fac"], bp.inputs["Height"])
+        g.L.new(bp.outputs["Normal"], b.inputs["Normal"])
+        g.L.new(bp.outputs["Normal"], b.inputs["Coat Normal"])
+    return m
+
+
+def inner_mat(fn, sp):
+    """срез: узор в плоскости x–z, по ρ (доля радиуса сечения) и углу"""
+    m, b = principled(f"{fn}_in", sp["c1"], rough=float(A.get("irough", "0.18")), trans=float(A.get("itrans", "0.75")), ior=1.40, coat=0.8)
+    g = NB(m)
+    tc, X, Y, Z = g.objxyz()
+    rx, ry, rz = sp["r"]
+    R = (rx + rz) / 2
+    yy = g.m("DIVIDE", Y, ry)
+    s = g.m("MAXIMUM", g.m("SUBTRACT", 1.0, g.m("MULTIPLY", yy, yy)), 0.03)
+    rsec = g.m("MULTIPLY", g.m("SQRT", s), R)
+    rad = g.m("SQRT", g.m("ADD", g.m("MULTIPLY", X, X), g.m("MULTIPLY", Z, Z)))
+    rho = g.m("DIVIDE", rad, rsec)
+    ang = g.m("ARCTAN2", Z, X)
+    nz = g.N.new("ShaderNodeTexNoise")    # «сочные» пузырьки мякоти: лёгкая неровность цвета
+    nz.inputs["Scale"].default_value = 260
+    nz.inputs["Detail"].default_value = 2
+    g.L.new(tc.outputs["Object"], nz.inputs["Vector"])
+    c1d = tuple(v * 0.78 for v in sp["c1"])
+    col = g.mix(g.m("MULTIPLY", g.m("SUBTRACT", nz.outputs["Fac"], 0.35), 2.2), sp["c1"], c1d)
+    kind = sp["kind"]
+    if kind == "seg":
+        n = sp["n"]
+        mem = g.m("LESS_THAN", g.m("ABSOLUTE", g.m("SINE", g.m("MULTIPLY", ang, n / 2))), 0.075)
+        mem = g.m("MAXIMUM", mem, g.m("LESS_THAN", rho, 0.12))
+        col = g.mix(mem, col, sp["c2"])
+    elif kind == "seed":
+        ring = g.m("LESS_THAN", g.m("ABSOLUTE", g.m("SUBTRACT", rho, sp["r0"])), sp["w"])
+        dots = g.m("GREATER_THAN", g.m("SINE", g.m("MULTIPLY", ang, float(sp["k"]))), 0.55)
+        col = g.mix(g.m("MULTIPLY", ring, dots), col, sp["c2"])
+        if sp.get("core"):
+            col = g.mix(g.m("LESS_THAN", rho, sp["cr"]), col, sp["core"])
+            rays = g.m("MULTIPLY", g.m("LESS_THAN", g.m("ABSOLUTE", g.m("SINE", g.m("MULTIPLY", ang, 13.0))), 0.18), g.band(rho, sp["cr"], sp["r0"] - sp["w"]))
+            col = g.mix(g.m("MULTIPLY", rays, 0.55), col, sp["core"])
+    elif kind == "speck":
+        vo = g.N.new("ShaderNodeTexVoronoi")
+        vo.inputs["Scale"].default_value = 420
+        g.L.new(tc.outputs["Object"], vo.inputs["Vector"])
+        col = g.mix(g.m("LESS_THAN", vo.outputs["Distance"], 0.16), col, sp["c2"])
+    else:                                  # клубника: светлая сердцевина и белые лучи
+        col = g.mix(g.m("LESS_THAN", rho, sp["cr"]), col, sp["c2"])
+        rays = g.m("MULTIPLY", g.m("LESS_THAN", g.m("ABSOLUTE", g.m("SINE", g.m("MULTIPLY", ang, 4.0))), 0.10), g.m("LESS_THAN", rho, 0.85))
+        col = g.mix(g.m("MULTIPLY", rays, 0.7), col, sp["c2"])
+    if sp.get("pith"):
+        col = g.mix(g.band(rho, sp["rr"] - 0.07, sp["rr"]), col, sp["pith"])
+    col = g.mix(g.m("GREATER_THAN", rho, sp["rr"]), col, sp["rind"])
+    g.L.new(col, b.inputs["Base Color"])
+    g.L.new(col, b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = GLOW
+    return m
+
+
+def fruit(fn, x0):
+    sp = SPEC[fn]
+    rx, ry, rz = sp["r"]
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=72, ring_count=36, radius=1.0, location=(0, 0, 0))
+    base = bpy.context.active_object
+    base.rotation_euler = (math.radians(90), 0, 0)         # полюса — по оси y (к камере)
+    bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
+    for v in base.data.vertices:
+        x, y, z = v.co
+        k = 1.0
+        if sp.get("taper"):                                  # клубника: носик к камере
+            t = (y + 1) / 2
+            k = 0.42 + 0.58 * t ** 0.6
+        if sp.get("tips"):                                   # лимон: острые кончики
+            k *= 1 - 0.30 * abs(y) ** 6
+        v.co = (x * rx * k, y * ry, z * rz * k)
+    sk, si = skin_mat(fn, sp), inner_mat(fn, sp)
+    planes = list(np.linspace(-ry * float(A.get("y0", "0.70")), ry * float(A.get("y1", "0.06")), NCUT))
+    bounds = [-ry * 1.02] + planes + [ry * 1.02]
+    zc = rz * 0.985
+    pieces = []
+    for k in range(NCUT + 1):
+        a, b_ = bounds[k], bounds[k + 1]
+        bm = bmesh.new()
+        bm.from_mesh(base.data)
+        for f in bm.faces:
+            f.material_index = 0
+        for (co, no) in (((0, a, 0), (0, -1, 0)), ((0, b_, 0), (0, 1, 0))):
+            if abs(co[1]) >= ry:
+                continue
+            geo = bm.verts[:] + bm.edges[:] + bm.faces[:]
+            res = bmesh.ops.bisect_plane(bm, geom=geo, plane_co=co, plane_no=no, clear_outer=True)
+            edges = [e for e in res["geom_cut"] if isinstance(e, bmesh.types.BMEdge)]
+            if edges:
+                for f in bmesh.ops.holes_fill(bm, edges=edges, sides=0)["faces"]:
+                    f.material_index = 1
+        me = bpy.data.meshes.new(f"{fn}{k}")
+        bm.to_mesh(me)
+        bm.free()
+        me.materials.append(sk)
+        me.materials.append(si)
+        for p in me.polygons:
+            p.use_smooth = p.material_index == 0
+        o = bpy.data.objects.new(f"{fn}{k}", me)
+        sc.collection.objects.link(o)
+        pv = bpy.data.objects.new(f"{fn}_pv{k}", None)      # шарнир: передний нижний край ломтика
+        sc.collection.objects.link(pv)
+        pv.location = (x0, a, 0)
+        o.parent = pv
+        o.location = (0, -a, zc)
+        pieces.append((pv, o, a, b_))
+    if fn == "strawberry":                                   # зелёные листики сзади
+        lm = principled("leaf", (0.05, 0.45, 0.05), rough=0.3, trans=0.6)[0]
+        for i in range(6):
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=8, radius=1.0)
+            lf = bpy.context.active_object
+            ang = i / 6 * 2 * math.pi
+            lf.scale = (0.006, 0.004, 0.018)
+            lf.location = (x0 + 0.012 * math.cos(ang), ry * 0.98, zc + 0.012 * math.sin(ang))
+            lf.rotation_euler = (math.radians(70), ang, 0)
+            lf.data.materials.append(lm)
+    bpy.data.objects.remove(base, do_unlink=True)
+    return pieces, planes, zc
+
+
+# ---------------- сцена ----------------
+w = bpy.data.worlds.new("w")
+sc.world = w
+w.use_nodes = True
+w.node_tree.nodes["Background"].inputs["Color"].default_value = (*[float(v) for v in A.get("bg", "0.05,0.035,0.025").split(",")], 1)
+w.node_tree.nodes["Background"].inputs["Strength"].default_value = float(A.get("wl", "1.0"))
+XL = (len(FRUITS) - 1) * GAP
+m_wood, b_wood = principled("wood", (0.55, 0.33, 0.16), rough=0.38, coat=0.25)
+g = NB(m_wood)
+tc, X, Y, Z = g.objxyz()
+mp = g.N.new("ShaderNodeMapping")
+mp.inputs["Scale"].default_value = (1.0, 22.0, 22.0)
+wv = g.N.new("ShaderNodeTexWave")
+wv.wave_type = "BANDS"
+wv.inputs["Scale"].default_value = 3.0
+wv.inputs["Distortion"].default_value = 7.0
+wv.inputs["Detail"].default_value = 3.0
+cr = g.N.new("ShaderNodeValToRGB")
+cr.color_ramp.elements[0].color = (0.30, 0.16, 0.07, 1)
+cr.color_ramp.elements[1].color = (0.58, 0.35, 0.17, 1)
+g.L.new(tc.outputs["Object"], mp.inputs[0])
+g.L.new(mp.outputs[0], wv.inputs[0])
+g.L.new(wv.outputs["Fac"], cr.inputs[0])
+g.L.new(cr.outputs[0], b_wood.inputs["Base Color"])
+bpy.ops.mesh.primitive_cube_add(size=1, location=(XL / 2, -0.03, -0.011))
+board = bpy.context.active_object
+board.scale = (XL + 0.7, 0.36, 0.022)
+board.data.materials.append(m_wood)
+bv = board.modifiers.new("bev", "BEVEL")
+bv.width = 0.006
+bv.segments = 3
+bpy.ops.mesh.primitive_plane_add(size=30, location=(XL / 2, 0, -0.0221))
+tab = bpy.context.active_object
+tab.data.materials.append(principled("table", tuple(float(v) for v in A.get("tablec", "0.08,0.06,0.05").split(",")), rough=0.5)[0])
+# боке гирлянды: светящиеся шарики далеко сзади
+NB_ = int(A.get("nbokeh", "90"))
+if NB_:
+    bcols = [(1.0, 0.62, 0.22), (1.0, 0.80, 0.45), (1.0, 0.25, 0.12), (0.35, 1.0, 0.35), (1.0, 0.70, 0.30)]
+    mats = []
+    for i, c in enumerate(bcols):
+        mm = bpy.data.materials.new(f"bk{i}")
+        mm.use_nodes = True
+        nt = mm.node_tree
+        for n in list(nt.nodes):
+            nt.nodes.remove(n)
+        em = nt.nodes.new("ShaderNodeEmission")
+        em.inputs["Color"].default_value = (*c, 1)
+        em.inputs["Strength"].default_value = float(A.get("bkpow", "14"))
+        out = nt.nodes.new("ShaderNodeOutputMaterial")
+        nt.links.new(em.outputs[0], out.inputs[0])
+        mats.append(mm)
+    for i in range(NB_):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=float(A.get("bkr", "0.012")),
+                                             location=(rng.uniform(-0.6, XL + 0.6), rng.uniform(1.0, 2.6), rng.uniform(0.02, 0.45)))
+        bpy.context.active_object.data.materials.append(mats[i % len(mats)])
+
+# ---------------- фрукты, нарезка ----------------
+EVENTS = []
+ci = 0
+KNIFE = []                      # (кадр, x, y_плоскости, верх)
+for fi, fn in enumerate(FRUITS):
+    sp = SPEC[fn]
+    x0 = fi * GAP
+    pieces, planes, zc = fruit(fn, x0)
+    rz = sp["r"][2]
+    prev_th = 0
+    for k in range(NCUT):
+        pv, o, a, b_ = pieces[k]
+        hf = CUT[ci]
+        ci += 1
+        th = b_ - a if k else (b_ + sp["r"][1])
+        lean = math.degrees(min(0.5, prev_th * 1.1 / (2 * zc))) if k else 0.0
+        fin = 90 - lean
+        pv.rotation_mode = "XYZ"
+        for f, ang in ((1, 0), (hf, 0), (hf + 2, 3), (hf + 5, 30), (hf + 7, fin * 0.78), (hf + 8.5, fin), (hf + 10.5, fin - 6), (hf + 12.5, fin)):
+            pv.rotation_euler = (math.radians(ang), 0, 0)
+            pv.keyframe_insert("rotation_euler", frame=f)
+        if k:                                   # ломтик чуть отъезжает от ножа вперёд, пока падает
+            for f, dy in ((1, 0), (hf, 0), (hf + 3, -0.002)):
+                pv.location = (x0, a + dy, 0)
+                pv.keyframe_insert("location", frame=f)
+        EVENTS.append([round(hf, 2), fn, k, round(hf + 8.5, 2)])
+        KNIFE.append((hf, x0, planes[k], 2 * rz + 0.06))
+        prev_th = th
+
+# нож: лезвие вдоль x, ручка справа приподнята
+m_steel = principled("steel", (0.90, 0.91, 0.93), rough=0.10, metal=1.0)[0]
+m_hand = principled("handle", (0.06, 0.04, 0.03), rough=0.35, coat=0.6)[0]
+bpy.ops.mesh.primitive_cube_add(size=1)
+blade = bpy.context.active_object
+blade.scale = (0.15, 0.0016, 0.055)
+blade.location = (0.0, 0, 0.0275)
+bpy.ops.object.transform_apply(location=True, rotation=False, scale=True)
+blade.data.materials.append(m_steel)
+bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.011, depth=0.085, location=(0.115, 0, 0.042), rotation=(0, math.radians(90 - 8), 0))
+hnd = bpy.context.active_object
+hnd.data.materials.append(m_hand)
+bpy.ops.object.select_all(action="DESELECT")
+blade.select_set(True)
+hnd.select_set(True)
+bpy.context.view_layer.objects.active = blade
+bpy.ops.object.join()
+knife = blade
+bv = knife.modifiers.new("bev", "BEVEL")
+bv.width = 0.0006
+bv.segments = 2
+off = float(A.get("kx", "-0.018"))
+knife.location = (KNIFE[0][1] + off, KNIFE[0][2], KNIFE[0][3])
+knife.keyframe_insert("location", frame=1)
+for (hf, x, y, top) in KNIFE:
+    for f, z in ((hf - 6, top), (hf - 2.5, top * 0.55), (hf, 0.0005), (hf + 1.5, 0.0005), (hf + 5, top)):
+        knife.location = (x + off, y - 0.0009, z)
+        knife.keyframe_insert("location", frame=f)
+for fc in knife.animation_data.action.fcurves:
+    for kp in fc.keyframe_points:
+        kp.interpolation = "SINE"
+
+
+# ---------------- свет ----------------
+def area(name, loc, target, size, power, color=(1, 1, 1)):
+    d = bpy.data.lights.new(name, "AREA")
+    d.size = size
+    d.energy = power
+    d.color = color
+    o = bpy.data.objects.new(name, d)
+    sc.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    return o
+
+
+key = area("key", (-0.35, -0.55, 0.55), (0, 0, 0.03), 0.6, float(A.get("kpow", "55")), (1.0, 0.95, 0.88))
+rim = area("rim", (0.25, 0.45, 0.22), (0, 0, 0.04), 0.5, float(A.get("rpow", "70")), (1.0, 0.85, 0.65))
+top = area("top", (0.0, -0.05, 0.6), (0, 0, 0.0), 0.8, float(A.get("tpow", "25")))
+for L in (key, rim, top):                                  # свет едет вместе с камерой
+    L["dx"] = L.location.x
+
+# ---------------- камера: плавно едет вдоль ряда ----------------
+cd = bpy.data.cameras.new("cam")
+cd.lens = float(A.get("lens", "28"))
+cd.sensor_fit = "VERTICAL"
+cd.sensor_height = 24
+cd.dof.use_dof = True
+cd.dof.aperture_fstop = float(A.get("fstop", "5.6"))
+cam = bpy.data.objects.new("cam", cd)
+sc.collection.objects.link(cam)
+sc.camera = cam
+CY, CZ = float(A.get("camy", "-0.36")), float(A.get("camz", "0.17"))
+TY, TZ = float(A.get("ty", "-0.04")), float(A.get("tz", "0.035"))
+keys = [(1, 0.0)]
+for fi in range(len(FRUITS)):                      # стоим у фрукта, пока режем; между тактами — быстрый перевод (с размытием)
+    keys.append((CUT[fi * NCUT] - 1, fi * GAP))
+    keys.append((CUT[fi * NCUT + NCUT - 1] + 1, fi * GAP + float(A.get("drift", "0.008"))))
+keys.append((NF, keys[-1][1] + 0.006))
+for f, x in keys:
+    cam.location = (x, CY, CZ)
+    tgt = Vector((x, TY, TZ))
+    cam.rotation_euler = (tgt - cam.location).to_track_quat("-Z", "Y").to_euler()
+    cd.dof.focus_distance = (tgt - cam.location).length
+    cam.keyframe_insert("location", frame=f)
+    cam.keyframe_insert("rotation_euler", frame=f)
+    for L in (key, rim, top):
+        L.location.x = x + L["dx"]
+        L.keyframe_insert("location", frame=f)
+sc.render.use_motion_blur = A.get("mblur", "1") == "1"
+sc.render.motion_blur_shutter = 0.5
+cd.dof.keyframe_insert("focus_distance", frame=1)
+
+# ---------------- рендер ----------------
+if "range" in A:
+    s0, e0 = map(int, A["range"].split("-"))
+    frames = list(range(s0, min(e0, NF) + 1))
+else:
+    frames = [int(x) for x in A.get("frames", "1").split(",")]
+json.dump({"cut": CUT, "events": EVENTS, "end": NF, "bpm": BPM, "beats": BEATS, "fruits": FRUITS, "ncut": NCUT},
+          open(OUT / "events.json", "w"))
+for f in frames:
+    sc.frame_set(f)
+    sc.render.filepath = str(OUT / f"f_{f:04d}.jpg")
+    bpy.ops.render.render(write_still=True)
+    print("кадр", f, flush=True)
