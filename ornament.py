@@ -2055,12 +2055,6 @@ if SNOW or SANTA:                                # украшения без ф�
                 lp = ball((BX + sx * bdx, BY, zt + 0.035), 0.05, m_bow, 32)
                 lp.scale = (1.45, 0.45, 0.78)
                 lp.rotation_euler = (0, math.radians(sx * -22), 0)
-                bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.026, radius2=0.004, depth=0.15,
-                                                location=(BX + sx * 0.06, BY - 0.004, zt - 0.05), rotation=(0, math.radians(sx * -28), 0))
-                tl = bpy.context.active_object
-                bpy.ops.object.shade_smooth()
-                tl.scale = (1.0, 0.35, 1.0)
-                tl.data.materials.append(m_bow)
             if A.get("bowknot", "1") == "1":
                 ball((BX, BY - 0.004, zt + 0.02), 0.026, m_bow, 24)
             for f_, v_ in ((1, 0.0), (lf, 0.0), (lf + 3, 4.0), (lf + 14, 0.5)):
