@@ -2,7 +2,7 @@
  "spec": "search-month:интересные факты природа",
  "url": "https://www.youtube.com/results?search_query=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BD%D1%8B%D0%B5%20%D1%84%D0%B0%D0%BA%D1%82%D1%8B%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-23 06:09 UTC",
+ "checked": "2026-12-24 06:15 UTC",
  "header": "",
  "items": [
   {
@@ -30,21 +30,60 @@
    ]
   },
   {
-   "id": "sMlFxHA_2T8",
+   "id": "0Sug-5oSGnE",
    "kind": "short",
-   "title": "Как киты плетут сеть из воздуха?",
+   "title": "Кто заселил остров змеями? Кеймада-Гранди, Бразилия",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Тайная жизнь природы",
-   "handle": "@tainayajiznprirodi",
+   "channel": "Странная география",
+   "handle": "@strannaya_geografiya",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
+  },
+  {
+   "id": "SAycDEWAE8Q",
+   "kind": "short",
+   "title": "Зачем гавайцы строили каменные круги прямо в океане?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дикая жизнь  - интересное о животных тут",
+   "handle": "@Dikayajizn",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "SYUg0slXjcI",
+   "kind": "short",
+   "title": "Природа умеет удивлять! 🌍 Озеро Ньос.#WowFact #ИнтересныеФакты #ОзероНьос #Природа",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "WOW_FACT 🤯",
+   "handle": "@wow_fact07",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#wowfact",
+    "#интересныефакты",
+    "#озероньос",
+    "#природа"
+   ]
   },
   {
    "id": "5bVv-x7mfNo",
@@ -64,69 +103,111 @@
    "tags": []
   },
   {
-   "id": "LGpyowECmmE",
+   "id": "Gtil4Kzhwck",
    "kind": "short",
-   "title": "🐅 Почему тигры НЕ ЗЕЛЁНЫЕ?! Природа оказалась хитрее, чем вы думаете! 🤯🌿",
+   "title": "Вода до +20 °C в Антарктиде? Как нашли лес под морским дном #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "ASTRA 6",
-   "handle": "@GptShowHOW",
+   "channel": "За пределами времени ",
+   "handle": "@ZPVFilms",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts"
+   ]
   },
   {
-   "id": "ezmC5kvgtrQ",
+   "id": "xT_E2ypQbGM",
    "kind": "short",
-   "title": "8 невероятных чудес природы, которые светятся в темноте! ✨🌊",
+   "title": "5 ЖИВОТНЫХ С САМЫМИ ТРАГИЧНЫМИ СУДЬБАМИ! 😱💔 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Univers@l  f@cts ",
-   "handle": "@Universlfcts",
+   "channel": "ДИКАЯ ПРИРОДА",
+   "handle": "@ДИКАЯПРИРОДА-м5в",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts"
+   ]
   },
   {
-   "id": "FkzrgTv--4Q",
+   "id": "te3i8611NoI",
    "kind": "short",
-   "title": "МЕСТО НА ЗЕМЛЕ, ГДЕ ПРИРОДА НАРУШАЕТ ВСЕ ЗАКОНЫ! 😱🌍",
+   "title": "Черви пролежали во льду 46 000 лет и ожили #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Мир удивительных фактов",
-   "handle": "@Мирудивительныхфактов4",
+   "channel": "Лазейки природы",
+   "handle": "@DikayaVselennaya",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts"
+   ]
   },
   {
-   "id": "_6fIgTdNq5E",
+   "id": "sfYoiPCpbeE",
    "kind": "short",
-   "title": "Как вулкан построил плотину из собственной лавы?",
+   "title": "Как огромный лист виктории держится на воде? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Истории природы",
-   "handle": "@Историиприроды-щ7э",
+   "channel": "mirfaktovvideo",
+   "handle": "@mirfaktovvideo",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "ZDHdR-EF294",
+   "kind": "short",
+   "title": "Его пасть быстрее, чем вы моргаете 😳 #shorts #природа",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дикофакт",
+   "handle": "@Dicofakt",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#природа"
+   ]
+  },
+  {
+   "id": "6Pk37EX-6DI",
+   "kind": "short",
+   "title": "Червь ожил через 46 000 лет во льду",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Удивительные растения / животные / насекомые",
+   "handle": "@удивительные_растения",
+   "channel_id": "",
+   "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": []
@@ -143,24 +224,6 @@
    "handle": "@Следамидикойжизни",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "0Sug-5oSGnE",
-   "kind": "short",
-   "title": "Кто заселил остров змеями? Кеймада-Гранди, Бразилия",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Странная география",
-   "handle": "@strannaya_geografiya",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
@@ -182,6 +245,25 @@
    "tags": []
   },
   {
+   "id": "7CIEJYH6Ng8",
+   "kind": "short",
+   "title": "Как омар догнал кальмара? 🦞 #океан #природа",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Тайны природы",
+   "handle": "@Maks-Redman",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#океан",
+    "#природа"
+   ]
+  },
+  {
    "id": "jYkPGIdqwY8",
    "kind": "short",
    "title": "Почему эта птица словно каменная? #shorts",
@@ -197,150 +279,6 @@
    "per_day": null,
    "tags": [
     "#shorts"
-   ]
-  },
-  {
-   "id": "TJwUgt9ytUg",
-   "kind": "short",
-   "title": "Почему глаза северного оленя меняют цвет #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "mirfaktovvideo",
-   "handle": "@mirfaktovvideo",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "te3i8611NoI",
-   "kind": "short",
-   "title": "Черви пролежали во льду 46 000 лет и ожили #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Лазейки природы",
-   "handle": "@DikayaVselennaya",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "hSSSL_Kj_J4",
-   "kind": "short",
-   "title": "Где мамонты пережили своих материковых сородичей на тысячи лет?",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Красота России",
-   "handle": "@КрасотаРоссии-щ4ж",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "cdKDWXSiZHw",
-   "kind": "short",
-   "title": "Атолл Клиппертон, Тихий океан — риф, где гибнут корабли",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Опасные и невозможные места Земли",
-   "handle": "@ОпасныеиневозможныеместаЗемли",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "7CIEJYH6Ng8",
-   "kind": "short",
-   "title": "Как омар догнал кальмара? 🦞 #океан #природа",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#океан",
-    "#природа"
-   ]
-  },
-  {
-   "id": "DhtF41mgYC4",
-   "kind": "short",
-   "title": "🌎 5 природных чудес, которые выглядят нереально!",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "NnXQW5-Phwo",
-   "kind": "short",
-   "title": "Колибри  #факты #наука  #природа #земля #шортс",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#земля",
-    "#наука",
-    "#природа",
-    "#факты",
-    "#шортс"
-   ]
-  },
-  {
-   "id": "bUc93UwnkH4",
-   "kind": "short",
-   "title": "🐦😱 Самка птицы-носорога запирает себя в дереве на несколько месяцев! Почему? 😍🐦#ПтицаНосорог #Калао",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#калао",
-    "#птицаносорог"
    ]
   },
   {
@@ -360,29 +298,9 @@
    "tags": []
   },
   {
-   "id": "CtcayHeVfws",
+   "id": "CSDvhsD88zE",
    "kind": "short",
-   "title": "Когда лава встречается с океаном 🌋 #наука #природа #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#наука",
-    "#природа"
-   ]
-  },
-  {
-   "id": "DVId-h5611A",
-   "kind": "short",
-   "title": "20 самых необычных природных мест в мире**BY ALITECHSHORT",
+   "title": "Земля потеряла больше 80% видов. И всё из-за вулканов в Сибири 🌋",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -396,9 +314,9 @@
    "tags": []
   },
   {
-   "id": "bwDOSA28dGA",
+   "id": "hSSSL_Kj_J4",
    "kind": "short",
-   "title": "Один снимок остановил страну на 17 лет",
+   "title": "Где мамонты пережили своих материковых сородичей на тысячи лет?",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -412,9 +330,25 @@
    "tags": []
   },
   {
-   "id": "h-4NkhrZskY",
+   "id": "ApE-HbKjyQY",
    "kind": "short",
-   "title": "Сможет ли он удержаться? 🐒😱 Погоня за едой на грани жизни и смерти #shorts #animals #survival",
+   "title": "Кто кормит рыб в Баренцевом море, оставаясь невидимым?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "kOy_V2zUNm8",
+   "kind": "short",
+   "title": "5 удивительных деревьев #деревья#дерево#факты#рекомендации",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -426,15 +360,82 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#animals",
-    "#shorts",
-    "#survival"
+    "#дерево",
+    "#деревья",
+    "#рекомендации",
+    "#факты"
    ]
   },
   {
-   "id": "m28eeD-7A90",
+   "id": "TJwUgt9ytUg",
    "kind": "short",
-   "title": "Часть белого пляжа сделала эта рыба. Каким образом? #Shorts",
+   "title": "Почему глаза северного оленя меняют цвет #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "xoxYzIeZxKg",
+   "kind": "short",
+   "title": "5 озёр Земли с НЕВЕРОЯТНЫМИ цветами! Природа без фотошопа 🌈",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "ZouSJmpcnrY",
+   "kind": "short",
+   "title": "Радужные горы Китая — невероятное чудо природы! 🌈",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "J9d4MOWwiO8",
+   "kind": "short",
+   "title": "ОЗЕРО, В КОТОРОМ УТОНУЛ ЦЕЛЫЙ ЛЕС! 😱",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "FNaMt3pOFL8",
+   "kind": "short",
+   "title": "Смотри справа от дерева. Через секунды здесь пройдёт сель #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",

@@ -2,8 +2,8 @@
  "spec": "hashtag:факты",
  "url": "https://www.youtube.com/hashtag/%D1%84%D0%B0%D0%BA%D1%82%D1%8B/shorts",
  "status": 200,
- "checked": "2026-12-23 06:09 UTC",
- "header": "818 тыс. видео • 116 тыс. каналов",
+ "checked": "2026-12-24 06:15 UTC",
+ "header": "820 тыс. видео • 116 тыс. каналов",
  "items": [
   {
    "id": "b9HuJu9yOkI",
@@ -48,26 +48,9 @@
    ]
   },
   {
-   "id": "2yiIWPQtfmo",
+   "id": "B6TUgj8XkcY",
    "kind": "short",
-   "title": "Они оставили свет включённым ради шестилетнего ребёнка 💔😢",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Star Toons",
-   "handle": "@StarToons-q7y",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "QXPC3KfW_i8",
-   "kind": "short",
-   "title": "😱 ВОТ ПОЧЕМУ ВАШ МОЗГ ПОХОЖ НА ЖЕЛЕ 🧠 #наука #интересно #факты, 1",
+   "title": "🥥 КОКОС, КОТОРЫЙ НЕВОЗМОЖНО ОТКРЫТЬ 😳 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -103,9 +86,9 @@
    "tags": []
   },
   {
-   "id": "kikGnshBxrI",
+   "id": "24L5Xx-nSA0",
    "kind": "short",
-   "title": "🦠 ЧТО ЕСЛИ ВО ВРЕМЯ ОПЕРАЦИИ ХИРУРГ ВЫПУСТИТ ГАЗЫ 😳 #наука #интересно #факты",
+   "title": "🚛 ЭТОТ ГРУЗОВИК ВАС НЕ СМОЖЕТ РАЗДАВИТЬ 😱 #наука #интересно #факты, 2",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -124,9 +107,9 @@
    ]
   },
   {
-   "id": "4drmF1WuAs8",
+   "id": "2MARyfV7RXY",
    "kind": "short",
-   "title": "😱 ЭТО КРОШЕЧНОЕ СУЩЕСТВО ИСЧЕЗАЕТ ЗА ДОЛЮ СЕКУНДЫ 🦗 #наука #интересно #факты, 1",
+   "title": "🐋 ВОТ НАСКОЛЬКО КРЕПКИЕ У ВАС ВОЛОСЫ 💪 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -145,135 +128,9 @@
    ]
   },
   {
-   "id": "CgDlYo-fDvU",
+   "id": "WQ8OUE7JynU",
    "kind": "short",
-   "title": "🦷 ЧТО ПРОИЗОЙДЁТ, ЕСЛИ ПРОГЛОТИТЬ СВОЙ ЗУБ? 😳 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дантес",
-   "handle": "@dantestube1",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "xF7tPs2-Am8",
-   "kind": "short",
-   "title": "⚙️ ВОТ ПОЧЕМУ ЭТОТ ЛИФТ СЧИТАЮТ САМЫМ ОПАСНЫМ 😨 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дантес",
-   "handle": "@dantestube1",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "qag_BIgBen8",
-   "kind": "short",
-   "title": "☠️ ПОЧЕМУ РАЗБИТЫЙ ГРАДУСНИК ОПАСЕН ДЛЯ САМОЛЁТА ✈️ #наука #интересно #факты, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дантес",
-   "handle": "@dantestube1",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "03x-drwo5fM",
-   "kind": "short",
-   "title": "😱 ВОТ ПОЧЕМУ НЕЛЬЗЯ УПОТРЕБЛЯТЬ ГЛИНУ 🦠 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дантес",
-   "handle": "@dantestube1",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "nuBK1WCFFcY",
-   "kind": "short",
-   "title": "Шокирующая правда: как клещи прокусывают кожу слона 😱 #животные #наука #shorts, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "кофе?",
-   "handle": "@кофе-г2к",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#животные",
-    "#наука"
-   ]
-  },
-  {
-   "id": "H_aqqV6s45w",
-   "kind": "short",
-   "title": "НИКОГДА НЕ ТРОГАЙТЕ ЭТУ ГУСЕНИЦУ 🐛 #наука #интересно #факты, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дантес",
-   "handle": "@dantestube1",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "Y8JbcbHNpHM",
-   "kind": "short",
-   "title": "😱 МОЖЕТ ЛИ МЁРТВЫЙ ЧЕЛОВЕК РАЗБЛОКИРОВАТЬ ТЕЛЕФОН ⚡ #наука #интересно #факты",
+   "title": "🩹 ЭТОТ ПЛАСТЫРЬ ЗАМЕНЯЕТ ХИРУРГИЧЕСКИЕ ШВЫ 😱 #наука #интересно #факты, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -313,9 +170,186 @@
    ]
   },
   {
-   "id": "Ub7VDBpb6D8",
+   "id": "xF7tPs2-Am8",
    "kind": "short",
-   "title": "😱 КАК УМНАЯ КАПА СПАСАЕТ ЖИЗНЬ РЕГБИСТАМ 🏉 #наука #интересно #факты",
+   "title": "⚙️ ВОТ ПОЧЕМУ ЭТОТ ЛИФТ СЧИТАЮТ САМЫМ ОПАСНЫМ 😨 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "2yiIWPQtfmo",
+   "kind": "short",
+   "title": "Они оставили свет включённым ради шестилетнего ребёнка 💔😢",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Star Toons",
+   "handle": "@StarToons-q7y",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "DIEKdpf9wJs",
+   "kind": "short",
+   "title": "Секретный Шахматный Фигура Шпиона 😱♟️",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Star Toons",
+   "handle": "@StarToons-q7y",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "CgDlYo-fDvU",
+   "kind": "short",
+   "title": "🦷 ЧТО ПРОИЗОЙДЁТ, ЕСЛИ ПРОГЛОТИТЬ СВОЙ ЗУБ? 😳 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "fPxtpfj_Czk",
+   "kind": "short",
+   "title": "😳 ВОТ ЧТО БУДЕТ С ТВОИМ ТЕЛОМ, ЕСЛИ ТЫ БУДЕШЬ ГОРБАТИТЬСЯ 😱 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "EAhUsADP-RY",
+   "kind": "short",
+   "title": "✏️ КАК КАРАНДАШ МОЖЕТ ПРЕВРАТИТЬ БУМАГУ В ЗЕРКАЛО 🤯 #наука #интересно #факты, 2",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "nuBK1WCFFcY",
+   "kind": "short",
+   "title": "Шокирующая правда: как клещи прокусывают кожу слона 😱 #животные #наука #shorts, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "кофе?",
+   "handle": "@кофе-г2к",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#животные",
+    "#наука"
+   ]
+  },
+  {
+   "id": "QXPC3KfW_i8",
+   "kind": "short",
+   "title": "😱 ВОТ ПОЧЕМУ ВАШ МОЗГ ПОХОЖ НА ЖЕЛЕ 🧠 #наука #интересно #факты, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "4VDG8pKGeUo",
+   "kind": "short",
+   "title": "Секрет защитного тега, который портит одежду 😱 #bts, 8",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#bts"
+   ]
+  },
+  {
+   "id": "LPMts9jNTQc",
+   "kind": "short",
+   "title": "👁️ ВОТ ПОЧЕМУ ОДИН РАСШИРЕННЫЙ ЗРАЧОК ОПАСЕН 😱 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -353,9 +387,9 @@
    ]
   },
   {
-   "id": "WQ8OUE7JynU",
+   "id": "kikGnshBxrI",
    "kind": "short",
-   "title": "🩹 ЭТОТ ПЛАСТЫРЬ ЗАМЕНЯЕТ ХИРУРГИЧЕСКИЕ ШВЫ 😱 #наука #интересно #факты, 1",
+   "title": "🦠 ЧТО ЕСЛИ ВО ВРЕМЯ ОПЕРАЦИИ ХИРУРГ ВЫПУСТИТ ГАЗЫ 😳 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -373,9 +407,9 @@
    ]
   },
   {
-   "id": "BcUESSHX_ZM",
+   "id": "Ub7VDBpb6D8",
    "kind": "short",
-   "title": "🐕 КАК ДОБЕРМАНОВ ПРЕВРАЩАЛИ В СЛУЖЕБНЫХ СОБАК 😳 #наука #интересно #факты, 1",
+   "title": "😱 КАК УМНАЯ КАПА СПАСАЕТ ЖИЗНЬ РЕГБИСТАМ 🏉 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -393,49 +427,9 @@
    ]
   },
   {
-   "id": "rAZsvY-sTOE",
+   "id": "brwCP4h48w8",
    "kind": "short",
-   "title": "😱 ОНА ОТРАСТИЛА РЕСНИЦЫ ДЛИННЕЕ СВОИХ ВОЛОС 👁️ #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "LPMts9jNTQc",
-   "kind": "short",
-   "title": "👁️ ВОТ ПОЧЕМУ ОДИН РАСШИРЕННЫЙ ЗРАЧОК ОПАСЕН 😱 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "k-7nj3mtpVo",
-   "kind": "short",
-   "title": "Она попыталась отравить соперницу во время шахматного турнира! 😱",
+   "title": "Снег, Который Твёрже Бетона 🧱, 5",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -449,9 +443,9 @@
    "tags": []
   },
   {
-   "id": "hmtR-ug_YsU",
+   "id": "H_aqqV6s45w",
    "kind": "short",
-   "title": "⚠️ НИКОГДА НЕ ЕШЬТЕ ЭТО СТРАННОЕ СУЩЕСТВО 🦠 #наука #интересно #факты",
+   "title": "НИКОГДА НЕ ТРОГАЙТЕ ЭТУ ГУСЕНИЦУ 🐛 #наука #интересно #факты, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -469,9 +463,9 @@
    ]
   },
   {
-   "id": "B6TUgj8XkcY",
+   "id": "qBH1hEzO_hI",
    "kind": "short",
-   "title": "🥥 КОКОС, КОТОРЫЙ НЕВОЗМОЖНО ОТКРЫТЬ 😳 #наука #интересно #факты",
+   "title": "❤️ ЧТО БУДЕТ, ЕСЛИ ПЕРЕСАДИТЬ СЕБЕ СЕРДЦЕ КОЛИБРИ 🐦 #наука #интересно #факты, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -489,47 +483,9 @@
    ]
   },
   {
-   "id": "fPxtpfj_Czk",
+   "id": "mh9nJqSfP7Q",
    "kind": "short",
-   "title": "😳 ВОТ ЧТО БУДЕТ С ТВОИМ ТЕЛОМ, ЕСЛИ ТЫ БУДЕШЬ ГОРБАТИТЬСЯ 😱 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "4VDG8pKGeUo",
-   "kind": "short",
-   "title": "Секрет защитного тега, который портит одежду 😱 #bts, 8",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#bts"
-   ]
-  },
-  {
-   "id": "dmXnh_p8fsw",
-   "kind": "short",
-   "title": "Ему пришлось принять сложное решение 😨, 6",
+   "title": "Как умер «маленький шейх» Дубая? 😱 Тайна его смерти, 4",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -543,9 +499,9 @@
    "tags": []
   },
   {
-   "id": "2v1xDpKVmnM",
+   "id": "dsobgMT0JbA",
    "kind": "short",
-   "title": "🕷️ ВОТ КАК НА САМОМ ДЕЛЕ СОЗДАЛИ ЧЕЛОВЕКА-ПАУКА 😱 #наука #интересно #факты, 1",
+   "title": "Музыкант чуть не сломался ради фанатов 🖐️ #преданность #история #shorts, 6",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -557,15 +513,15 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
+    "#shorts",
+    "#история",
+    "#преданность"
    ]
   },
   {
-   "id": "3rjjaW0ND6I",
+   "id": "oSEDcd_Z7Hw",
    "kind": "short",
-   "title": "😱 ВОТ КАК ВАША РУКА МОЖЕТ НАПАСТЬ НА ВАС 😨 #наука #интересно #факты",
+   "title": "Странный эксперимент с трекером, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -576,11 +532,7 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
+   "tags": []
   },
   {
    "id": "qHJBVYN2Sww",
@@ -603,41 +555,9 @@
    ]
   },
   {
-   "id": "w7Iu68FCIoU",
+   "id": "03x-drwo5fM",
    "kind": "short",
-   "title": "Как каскадёры обманывают наши глаза? 😱 Эти падения выглядят РЕАЛЬНО!",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "brwCP4h48w8",
-   "kind": "short",
-   "title": "Снег, Который Твёрже Бетона 🧱, 5",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "2M2cuITxp00",
-   "kind": "short",
-   "title": "😱 ПОЧЕМУ СВЕЖЕЕ МЯСО НАЧИНАЕТ ДЁРГАТЬСЯ ПОСЛЕ РАЗРЕЗА 🥩 #наука #интересно #факты, 2",
+   "title": "😱 ВОТ ПОЧЕМУ НЕЛЬЗЯ УПОТРЕБЛЯТЬ ГЛИНУ 🦠 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -655,9 +575,25 @@
    ]
   },
   {
-   "id": "osFcNElzu5o",
+   "id": "gk5MQrl4x3Y",
    "kind": "short",
-   "title": "🐐 ЧТО ЕСЛИ БЫ У ВАС БЫЛИ КОЗЬИ ГЛАЗА 👀 #наука #интересно #факты, 1",
+   "title": "Почему шейхи так сильно любят своих дочерей? 😳 | Дубай, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "7WSq8KjdSMw",
+   "kind": "short",
+   "title": "🧱 МОЖНО ЛИ СПАСТИСЬ ОТ ГРАНАТЫ ЗА СТЕНОЙ ИЗ LEGO 💥 #наука #интересно #факты, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -675,9 +611,49 @@
    ]
   },
   {
-   "id": "4MOmCg_kPt4",
+   "id": "qag_BIgBen8",
    "kind": "short",
-   "title": "ЭТОТ ЖУК БУДТО УМЕЕТ ТЕЛЕПОРТИРОВАТЬСЯ 😳 #наука #интересно #факты",
+   "title": "☠️ ПОЧЕМУ РАЗБИТЫЙ ГРАДУСНИК ОПАСЕН ДЛЯ САМОЛЁТА ✈️ #наука #интересно #факты, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "4drmF1WuAs8",
+   "kind": "short",
+   "title": "😱 ЭТО КРОШЕЧНОЕ СУЩЕСТВО ИСЧЕЗАЕТ ЗА ДОЛЮ СЕКУНДЫ 🦗 #наука #интересно #факты, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "TRkiktga2Kw",
+   "kind": "short",
+   "title": "😮 В ЧЁМ ОПАСНОСТЬ СЛИШКОМ ДЛИННОГО ЯЗЫЧКА? ✂️ #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -710,6 +686,26 @@
    "per_day": null,
    "tags": [
     "#facts"
+   ]
+  },
+  {
+   "id": "f90eV1CF7EY",
+   "kind": "short",
+   "title": "🐍 ЭТА ЗМЕЯ МОЖЕТ ЖИТЬ ПРЯМО ПОД ВАШИМ ДОМОМ 😨 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
    ]
   }
  ]

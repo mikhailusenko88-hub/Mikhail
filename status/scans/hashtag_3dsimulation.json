@@ -2,7 +2,7 @@
  "spec": "hashtag:3dsimulation",
  "url": "https://www.youtube.com/hashtag/3dsimulation/shorts",
  "status": 200,
- "checked": "2026-12-23 06:09 UTC",
+ "checked": "2026-12-24 06:15 UTC",
  "header": "13 тыс. видео • 4,3 тыс. каналов",
  "items": [
   {
@@ -44,9 +44,9 @@
    "tags": []
   },
   {
-   "id": "-vNkD44Yl3Y",
+   "id": "PTX7-5QnLmw",
    "kind": "short",
-   "title": "0% vs 100% Softness: Menger Sponge shaped Jelly Cubes Soft Body Physics",
+   "title": "0% vs 100% Softness : Satisfying Star Shape Soft Body Physics",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -59,6 +59,27 @@
    "age_h": null,
    "per_day": null,
    "tags": []
+  },
+  {
+   "id": "MmbiutFEETE",
+   "kind": "short",
+   "title": "Trimming from 1 to 1 million underarm hairs #3dsimulation #3danimation #blender3d, 6",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Orange 3D",
+   "handle": "@Orange_3D",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
+    "#3dsimulation",
+    "#blender3d"
+   ]
   },
   {
    "id": "2EZQHFSIsos",
@@ -78,78 +99,6 @@
    "tags": []
   },
   {
-   "id": "aTmf1-7SbTA",
-   "kind": "short",
-   "title": "0% vs 100% Softness: Satisfying Cylinder Soft Body Physics in Spiral Glass Tube",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "BKS Simulation",
-   "handle": "@bks_simulation",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "P8SmR49Ck8A",
-   "kind": "short",
-   "title": "¿Qué pasa REALMENTE cuando te arrancas una cana? 😱🔬",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Comportamiento Humano",
-   "handle": "@Vixorrrr",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "PTX7-5QnLmw",
-   "kind": "short",
-   "title": "0% vs 100% Softness : Satisfying Star Shape Soft Body Physics",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "BKS Simulation",
-   "handle": "@bks_simulation",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "JAgbqyqZG2g",
-   "kind": "short",
-   "title": "Metallic Cloth Takes Over an Orange Ball 😍 | Satisfying 3D Simulation #satisfying #3danimation #3d",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "MORPHIK 3D",
-   "handle": "@Morphik3d",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#3d",
-    "#3danimation",
-    "#satisfying"
-   ]
-  },
-  {
    "id": "AqBMUNEJwkA",
    "kind": "short",
    "title": "0% vs 100% Softness: Metal Cylinder x Marble Torus",
@@ -167,9 +116,30 @@
    "tags": []
   },
   {
-   "id": "IjZFu33Wh20",
+   "id": "huFWiwhoj6M",
    "kind": "short",
-   "title": "¿Qué pasa REALMENTE cuando te tragas un pelo? 😱🔬",
+   "title": "Trim underarm hair with clipper #3dsimulation #3danimation #blender3d",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Orange 3D",
+   "handle": "@Orange_3D",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
+    "#3dsimulation",
+    "#blender3d"
+   ]
+  },
+  {
+   "id": "P8SmR49Ck8A",
+   "kind": "short",
+   "title": "¿Qué pasa REALMENTE cuando te arrancas una cana? 😱🔬",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -201,30 +171,48 @@
    "tags": []
   },
   {
-   "id": "huFWiwhoj6M",
+   "id": "GwfXCywTJbw",
    "kind": "short",
-   "title": "Trim underarm hair with clipper #3dsimulation #3danimation #blender3d",
+   "title": "Chocolate at Different Viscosity Levels 🍫",
+   "views": 201166,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "BlendRealm 3D",
+   "handle": "@BlendRealm3D",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-22T12:47:32+00:00",
+   "channel_subs": null,
+   "age_h": 41.47430037972222,
+   "per_day": 116409,
+   "tags": []
+  },
+  {
+   "id": "JAgbqyqZG2g",
+   "kind": "short",
+   "title": "Metallic Cloth Takes Over an Orange Ball 😍 | Satisfying 3D Simulation #satisfying #3danimation #3d",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Orange 3D",
-   "handle": "@Orange_3D",
+   "channel": "MORPHIK 3D",
+   "handle": "@Morphik3d",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
+    "#3d",
     "#3danimation",
-    "#3dsimulation",
-    "#blender3d"
+    "#satisfying"
    ]
   },
   {
-   "id": "VoEheHJEFQ4",
+   "id": "aTmf1-7SbTA",
    "kind": "short",
-   "title": "0% vs 100% Soft: Cylinder Soft Body Physics | Curved Pipe #satisfying",
+   "title": "0% vs 100% Softness: Satisfying Cylinder Soft Body Physics in Spiral Glass Tube",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -236,14 +224,12 @@
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#satisfying"
-   ]
+   "tags": []
   },
   {
-   "id": "plfOShNcZbo",
+   "id": "IjZFu33Wh20",
    "kind": "short",
-   "title": "¿Sabías cómo se forma REALMENTE un grano? 😱🔬",
+   "title": "¿Qué pasa REALMENTE cuando te tragas un pelo? 😱🔬",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -258,15 +244,15 @@
    "tags": []
   },
   {
-   "id": "nV8RKCD-Xl8",
+   "id": "k-T6yRjxRU4",
    "kind": "short",
-   "title": "Will it stop before the edge?",
+   "title": "0% vs 100% Softness: Red Capsules x Marble Platforms",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Siju Clips",
-   "handle": "@SijuClips",
+   "channel": "SIMSKY BOSSKY",
+   "handle": "@SIMSKY_BOSSKY",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -282,18 +268,19 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "BKS Simulation",
+   "handle": "@bks_simulation",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
   },
   {
-   "id": "k-T6yRjxRU4",
+   "id": "nV8RKCD-Xl8",
    "kind": "short",
-   "title": "0% vs 100% Softness: Red Capsules x Marble Platforms",
+   "title": "Will it stop before the edge?",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -307,9 +294,25 @@
    "tags": []
   },
   {
-   "id": "MmbiutFEETE",
+   "id": "-vNkD44Yl3Y",
    "kind": "short",
-   "title": "Trimming from 1 to 1 million underarm hairs #3dsimulation #3danimation #blender3d, 6",
+   "title": "0% vs 100% Softness: Menger Sponge shaped Jelly Cubes Soft Body Physics",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "VoEheHJEFQ4",
+   "kind": "short",
+   "title": "0% vs 100% Soft: Cylinder Soft Body Physics | Curved Pipe #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -321,26 +324,8 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#3danimation",
-    "#3dsimulation",
-    "#blender3d"
+    "#satisfying"
    ]
-  },
-  {
-   "id": "bwkf_-bmRIM",
-   "kind": "short",
-   "title": "0% vs 100% Sofntess: Blue Metaball x Red Cylinder",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
   },
   {
    "id": "WjzoQSpKBLk",
@@ -359,9 +344,25 @@
    "tags": []
   },
   {
-   "id": "1dI8pAiPf9A",
+   "id": "plfOShNcZbo",
    "kind": "short",
-   "title": "0% vs 100% Softness: Red Sphere x Honey Slabs",
+   "title": "¿Sabías cómo se forma REALMENTE un grano? 😱🔬",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "lfRPbTacAl4",
+   "kind": "short",
+   "title": "How Many Steel Balls Does It Take to Smash a Watermelon? 🍉",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -394,6 +395,24 @@
    "id": "bqaOZIxHl3Q",
    "kind": "short",
    "title": "Caramel vs Hydraulic Press  🍯 | 5 Viscosity Levels Simulated!",
+   "views": 21316,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-12T12:00:38+00:00",
+   "channel_subs": null,
+   "age_h": 282.2559670463889,
+   "per_day": 1812,
+   "tags": []
+  },
+  {
+   "id": "KOMs2ehFz-Q",
+   "kind": "short",
+   "title": "3 → 1,000 Knife Cuts vs Orange 🍊",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -425,43 +444,9 @@
    ]
   },
   {
-   "id": "BH4HpyQEKFA",
+   "id": "1dI8pAiPf9A",
    "kind": "short",
-   "title": "Honey on Toast: 0.1% to 100%Viscosity 🍞🤯",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "O6tMTkRW_k8",
-   "kind": "short",
-   "title": "0% vs 100% Soft: Cylinder Soft Body Physics | Y-Shaped Slide #satisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying"
-   ]
-  },
-  {
-   "id": "kCd-jgc6u-I",
-   "kind": "short",
-   "title": "0% vs 100% Softness: Can Oval Rings Fit a Round Post?, 5",
+   "title": "0% vs 100% Softness: Red Sphere x Honey Slabs",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -495,27 +480,9 @@
    ]
   },
   {
-   "id": "-BAtR3K_RVU",
+   "id": "D5W4xPEA53M",
    "kind": "short",
-   "title": "Extreme Road Obstacles & Crash Test Simulation | 3D Gameplay #likes, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#likes"
-   ]
-  },
-  {
-   "id": "eV179Qq6Jkc",
-   "kind": "short",
-   "title": "Satisfying 3D Metal Pipe Simulation! ✨ Wait Till the End! #shorts, 7",
+   "title": "Water Balloon vs 1 to 1,024 Spikes 💧 Which One Survives? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -531,9 +498,27 @@
    ]
   },
   {
-   "id": "uIDHeLg1d3s",
+   "id": "eMaIT7jwFgE",
    "kind": "short",
-   "title": "0% vs 100% Softness: Metal Stick x Torus, 2",
+   "title": "Metallic Cloth Simulation Over a Red Balls 😍 | Satisfying 3D Physics Simulation #blender",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#blender"
+   ]
+  },
+  {
+   "id": "tpGV-PpT90k",
+   "kind": "short",
+   "title": "¿Qué pasa si se te clava una astilla y NO te la sacas? 😱🪵",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -547,9 +532,41 @@
    "tags": []
   },
   {
-   "id": "_Xma90DJ7XQ",
+   "id": "bwkf_-bmRIM",
    "kind": "short",
-   "title": "0% vs 100% Softness: Cylinder Soft Body Physics | Slide to the Target",
+   "title": "0% vs 100% Sofntess: Blue Metaball x Red Cylinder",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "MMq77JuqLw0",
+   "kind": "short",
+   "title": "🤔 What Is Your Favourite Noodles Brand ?￼ 🍜 Soft body Simulation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "kCd-jgc6u-I",
+   "kind": "short",
+   "title": "0% vs 100% Softness: Can Oval Rings Fit a Round Post?, 5",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -566,7 +583,7 @@
    "id": "CQdrAwG2e54",
    "kind": "short",
    "title": "🍫 Caramel vs Bread : 0.01% to 100% Viscosity 😱",
-   "views": null,
+   "views": 17777,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -574,15 +591,17 @@
    "handle": "",
    "channel_id": "",
    "snippet": "",
-   "age_h": null,
-   "per_day": null,
+   "published": "2026-12-14T13:31:03+00:00",
+   "channel_subs": null,
+   "age_h": 232.74902260194446,
+   "per_day": 1833,
    "tags": []
   },
   {
-   "id": "hOTiTUWd_Fo",
+   "id": "BH4HpyQEKFA",
    "kind": "short",
-   "title": "0% vs 100% Softness: Green and Red Jelly Shapes x Marble Staircase",
-   "views": null,
+   "title": "Honey on Toast: 0.1% to 100%Viscosity 🍞🤯",
+   "views": 126795,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -590,14 +609,16 @@
    "handle": "",
    "channel_id": "",
    "snippet": "",
-   "age_h": null,
-   "per_day": null,
+   "published": "2026-12-08T10:50:12+00:00",
+   "channel_subs": null,
+   "age_h": 379.42985593527777,
+   "per_day": 8020,
    "tags": []
   },
   {
-   "id": "Bpa6KSc32As",
+   "id": "O6tMTkRW_k8",
    "kind": "short",
-   "title": "One-Cut Whole Orange into Micro-Cubes | MicronSim, 1",
+   "title": "0% vs 100% Soft: Cylinder Soft Body Physics | Y-Shaped Slide #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -608,23 +629,9 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "KOMs2ehFz-Q",
-   "kind": "short",
-   "title": "3 → 1,000 Knife Cuts vs Orange 🍊",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
+   "tags": [
+    "#satisfying"
+   ]
   }
  ]
 }

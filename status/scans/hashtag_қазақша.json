@@ -2,9 +2,29 @@
  "spec": "hashtag:қазақша",
  "url": "https://www.youtube.com/hashtag/%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B%D1%88%D0%B0/shorts",
  "status": 200,
- "checked": "2026-12-23 06:09 UTC",
- "header": "86 тыс. видео • 14 тыс. каналов",
+ "checked": "2026-12-24 06:15 UTC",
+ "header": "87 тыс. видео • 14 тыс. каналов",
  "items": [
+  {
+   "id": "i5f44qde938",
+   "kind": "short",
+   "title": "Mercedes W124 пе, Toyota Camry ме? Біреуін таңда 😳☝️🔥 #рек #rek",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "alauhub",
+   "handle": "@alauhub",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#rek",
+    "#рек"
+   ]
+  },
   {
    "id": "ccCKvMuOCPA",
    "kind": "short",
@@ -34,6 +54,49 @@
    ]
   },
   {
+   "id": "duOEMHEG8M8",
+   "kind": "short",
+   "title": "Санжар Ташкенбай⚡️🇰🇿🥊 #бокс #қазақша  #рекомендации #rek",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "ҚАЗАҚША ВАЙНДАР",
+   "handle": "@МаратСабитұлы",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#rek",
+    "#бокс",
+    "#рекомендации",
+    "#қазақша"
+   ]
+  },
+  {
+   "id": "6EN82BOxixg",
+   "kind": "short",
+   "title": "🔥Әр Елдің өз Мемдері!😱| Қазақша Эдит! #қазақша #рек #эдит",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Kanatkz",
+   "handle": "@Kanatqz",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#рек",
+    "#эдит",
+    "#қазақша"
+   ]
+  },
+  {
    "id": "Uk88hNcNEYA",
    "kind": "short",
    "title": "Усатиктің видеолар құстар көріп жатыр 🤣 #roblox #қазақша",
@@ -51,6 +114,28 @@
    "tags": [
     "#roblox",
     "#қазақша"
+   ]
+  },
+  {
+   "id": "Bbxt8T3fnI8",
+   "kind": "short",
+   "title": "#баран #қазақша #қошқар #тренды",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Alisher Ataba ",
+   "handle": "@atabaaa",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#баран",
+    "#тренды",
+    "#қазақша",
+    "#қошқар"
    ]
   },
   {
@@ -80,29 +165,32 @@
    ]
   },
   {
-   "id": "i5f44qde938",
+   "id": "VZv7HPQBfRo",
    "kind": "short",
-   "title": "Mercedes W124 пе, Toyota Camry ме? Біреуін таңда 😳☝️🔥 #рек #rek",
+   "title": "😭Ютубттан Жоғалған Қазақ ЮТУБЕРЛЕР!🇰🇿| #эдит #қазақша #грустно #рек #казакша",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "alauhub",
-   "handle": "@alauhub",
+   "channel": "Kanatkz",
+   "handle": "@Kanatqz",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#rek",
-    "#рек"
+    "#грустно",
+    "#казакша",
+    "#рек",
+    "#эдит",
+    "#қазақша"
    ]
   },
   {
-   "id": "Bbxt8T3fnI8",
+   "id": "unipAOp-bH0",
    "kind": "short",
-   "title": "#баран #қазақша #қошқар #тренды",
+   "title": "#метро #қазақша #тренды #баран, 3",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -116,30 +204,8 @@
    "per_day": null,
    "tags": [
     "#баран",
+    "#метро",
     "#тренды",
-    "#қазақша",
-    "#қошқар"
-   ]
-  },
-  {
-   "id": "duOEMHEG8M8",
-   "kind": "short",
-   "title": "Санжар Ташкенбай⚡️🇰🇿🥊 #бокс #қазақша  #рекомендации #rek",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ҚАЗАҚША ВАЙНДАР",
-   "handle": "@МаратСабитұлы",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#rek",
-    "#бокс",
-    "#рекомендации",
     "#қазақша"
    ]
   },
@@ -161,6 +227,26 @@
    "tags": []
   },
   {
+   "id": "wb05Gsg8xQs",
+   "kind": "short",
+   "title": "Toyota Camry 40 ма, Lexus LX570 пе? 😳☝️🔥 #рек #rek",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "alauhub",
+   "handle": "@alauhub",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#rek",
+    "#рек"
+   ]
+  },
+  {
    "id": "5-EXpUdSze0",
    "kind": "short",
    "title": "Майнкрафт қазақша | Әке, бұл менікі ғой! 🍜😂 #майнкрафтқазақша #крафтбек #лағман",
@@ -172,55 +258,12 @@
    "handle": "@Kraftbetter",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
     "#крафтбек",
     "#лағман",
     "#майнкрафтқазақша"
-   ]
-  },
-  {
-   "id": "6EN82BOxixg",
-   "kind": "short",
-   "title": "🔥Әр Елдің өз Мемдері!😱| Қазақша Эдит! #қазақша #рек #эдит",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Kanatkz",
-   "handle": "@Kanatqz",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#рек",
-    "#эдит",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "VZv7HPQBfRo",
-   "kind": "short",
-   "title": "😭Ютубттан Жоғалған Қазақ ЮТУБЕРЛЕР!🇰🇿| #эдит #қазақша #грустно #рек #казакша",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Kanatkz",
-   "handle": "@Kanatqz",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#грустно",
-    "#казакша",
-    "#рек",
-    "#эдит",
-    "#қазақша"
    ]
   },
   {
@@ -252,88 +295,45 @@
    ]
   },
   {
-   "id": "CU1wnhRIyc8",
+   "id": "vCtq8jgd-Do",
    "kind": "short",
-   "title": "TWITCH:MELLSTROY #мем #қазақша, 4",
+   "title": "😂 Сиыр да телефонға кіріп кетіпті ғой! 📱🐄",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "mellstrooy қазақша",
-   "handle": "@mellstrooy_offlice",
+   "channel": "    AI Magic",
+   "handle": "@AIMagic-i1e",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "ffaVA_8syfQ",
+   "kind": "short",
+   "title": "Майнкрафт қазақша | Біздің көлік анау ғой! 🚗😂 #майнкрафтқазақша #крафтбек #қар",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Damiko balapan",
+   "handle": "@Kraftbetter",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#мем",
-    "#қазақша"
+    "#крафтбек",
+    "#майнкрафтқазақша",
+    "#қар"
    ]
   },
   {
-   "id": "7MpQnJe7kd0",
+   "id": "LOPRoBRjRqs",
    "kind": "short",
-   "title": "Миллионға телефон алған тарақан 😂 Ей, дубара! #shorts #қазақша, 4",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "TARAQAN\n\n",
-   "handle": "@taraqankz2026",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "zqovNfEEJUo",
-   "kind": "short",
-   "title": "TWITCH:MELLSTROY #рек #қазақша, 2",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "mellstrooy қазақша",
-   "handle": "@mellstrooy_offlice",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#рек",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "unipAOp-bH0",
-   "kind": "short",
-   "title": "#метро #қазақша #тренды #баран, 3",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Alisher Ataba ",
-   "handle": "@atabaaa",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#баран",
-    "#метро",
-    "#тренды",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "tAmP_tjdoOo",
-   "kind": "short",
-   "title": "Мама мен телефон 📱😂 #shorts",
+   "title": "Құрдастар арасында болып тұрады енлі 😀",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -344,9 +344,7 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
+   "tags": []
   },
   {
    "id": "HQlQi4w4Wsk",
@@ -368,9 +366,190 @@
    ]
   },
   {
-   "id": "wb05Gsg8xQs",
+   "id": "7MpQnJe7kd0",
    "kind": "short",
-   "title": "Toyota Camry 40 ма, Lexus LX570 пе? 😳☝️🔥 #рек #rek",
+   "title": "Миллионға телефон алған тарақан 😂 Ей, дубара! #shorts #қазақша, 5",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#қазақша"
+   ]
+  },
+  {
+   "id": "CjZuCG7T5pI",
+   "kind": "short",
+   "title": "61 мың деді, 613 мың шықты! 😂",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "tAmP_tjdoOo",
+   "kind": "short",
+   "title": "Мама мен телефон 📱😂 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "-xvuQM6Goos",
+   "kind": "short",
+   "title": "Жерді тесіп, ішіне секірсең не болады? #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "kswMRQVWj1Q",
+   "kind": "short",
+   "title": "Майнкрафт қазақша | Әке, бұл сенің шалбарың ғой! 👖😂 #майнкрафтқазақша #крафтбек #қыс, 4",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#крафтбек",
+    "#майнкрафтқазақша",
+    "#қыс"
+   ]
+  },
+  {
+   "id": "RzwIMMV3eYg",
+   "kind": "short",
+   "title": "3 күн ұйықтамай Roblox ойнаған тарақан 😂 ЕЙ, ДУБАРА! #roblox #қазақша #shorts #bloxtales",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#bloxtales",
+    "#roblox",
+    "#shorts",
+    "#қазақша"
+   ]
+  },
+  {
+   "id": "vMfjqYCDN8Q",
+   "kind": "short",
+   "title": "Мұны ас үйде істеме! 🍳, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "f3tz54G0q5k",
+   "kind": "short",
+   "title": "Қасқыр кездессе не істейсің? 🐺 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "hhOjWjVGvGg",
+   "kind": "short",
+   "title": "Жиза ма😂",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "SgZtqUHZ1zc",
+   "kind": "short",
+   "title": "Көйлек сату оңай деп кім айтты? 🤣 #shorts #weddingdress#",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#weddingdress"
+   ]
+  },
+  {
+   "id": "3BRB7UZhjN8",
+   "kind": "short",
+   "title": "😂😂😂 #рекомендации #rek #рекомендации #қазақша, 2",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -383,7 +562,8 @@
    "per_day": null,
    "tags": [
     "#rek",
-    "#рек"
+    "#рекомендации",
+    "#қазақша"
    ]
   },
   {
@@ -407,9 +587,9 @@
    ]
   },
   {
-   "id": "ffaVA_8syfQ",
+   "id": "rb_GDZMX7UM",
    "kind": "short",
-   "title": "Майнкрафт қазақша | Біздің көлік анау ғой! 🚗😂 #майнкрафтқазақша #крафтбек #қар",
+   "title": "🔥105 #edit , Ruslan Қазақша Эдит! Дінмұхаммед!🇰🇿| #қазақша #эдит #105 #руслан #рек",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -421,9 +601,77 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#крафтбек",
-    "#майнкрафтқазақша",
-    "#қар"
+    "#105",
+    "#edit",
+    "#рек",
+    "#руслан",
+    "#эдит",
+    "#қазақша"
+   ]
+  },
+  {
+   "id": "wyj3-LVSTYo",
+   "kind": "short",
+   "title": "🇰🇷🇰🇿🇪🇸 Gut Genug Deutsch Қазақша Español 한국어 Kiswahili #viral #trending #song #music",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#music",
+    "#song",
+    "#trending",
+    "#viral"
+   ]
+  },
+  {
+   "id": "lJACHkH0fOw",
+   "kind": "short",
+   "title": "🔥105, Маха,Айбарыс Эдит Қазақша!🇰🇿| Эдит! #қазақша #маха #эдит #105 #казакша",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#105",
+    "#казакша",
+    "#маха",
+    "#эдит",
+    "#қазақша"
+   ]
+  },
+  {
+   "id": "B1DRf4rUofA",
+   "kind": "short",
+   "title": "Екінші рет бекер бастым ғой… 😭#shorts  #қазақша #animation #қазақшасөйлейміз #қазақшафильм, 3",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#animation",
+    "#shorts",
+    "#қазақша",
+    "#қазақшасөйлейміз",
+    "#қазақшафильм"
    ]
   },
   {
@@ -468,9 +716,9 @@
    ]
   },
   {
-   "id": "hhOjWjVGvGg",
+   "id": "AQgVv1qfy-A",
    "kind": "short",
-   "title": "Жиза ма😂",
+   "title": "Соғым time",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -482,261 +730,6 @@
    "age_h": null,
    "per_day": null,
    "tags": []
-  },
-  {
-   "id": "LOPRoBRjRqs",
-   "kind": "short",
-   "title": "Құрдастар арасында болып тұрады енлі 😀",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "wyj3-LVSTYo",
-   "kind": "short",
-   "title": "🇰🇷🇰🇿🇪🇸 Gut Genug Deutsch Қазақша Español 한국어 Kiswahili #viral #trending #song #music",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#music",
-    "#song",
-    "#trending",
-    "#viral"
-   ]
-  },
-  {
-   "id": "SgZtqUHZ1zc",
-   "kind": "short",
-   "title": "Көйлек сату оңай деп кім айтты? 🤣 #shorts #weddingdress#",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#weddingdress"
-   ]
-  },
-  {
-   "id": "vMfjqYCDN8Q",
-   "kind": "short",
-   "title": "Мұны ас үйде істеме! 🍳, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "3BRB7UZhjN8",
-   "kind": "short",
-   "title": "😂😂😂 #рекомендации #rek #рекомендации #қазақша, 2",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#rek",
-    "#рекомендации",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "DHbdVLBHmc4",
-   "kind": "short",
-   "title": "Әкесінің қызы #youtubeshorts #funny #gaming #gameplay #games #game #ойын #қазақша #қазақстан #игры",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#funny",
-    "#game",
-    "#gameplay",
-    "#games",
-    "#gaming",
-    "#youtubeshorts",
-    "#игры",
-    "#ойын",
-    "#қазақстан",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "RzwIMMV3eYg",
-   "kind": "short",
-   "title": "3 күн ұйықтамай Roblox ойнаған тарақан 😂 ЕЙ, ДУБАРА! #roblox #қазақша #shorts #bloxtales",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#bloxtales",
-    "#roblox",
-    "#shorts",
-    "#қазақша"
-   ]
-  },
-  {
-   "id": "ursO_CfA190",
-   "kind": "short",
-   "title": "Lada Granta не BMW M3? Ақылды таңда 😳☝️🔥 #рек #fyp",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#fyp",
-    "#рек"
-   ]
-  },
-  {
-   "id": "L6wPt8wm3E8",
-   "kind": "short",
-   "title": "Папаң қызы VS Мамаң қызы 😂 Тарақандар трендте! 🔥 #roblox #қазақшафильм #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#roblox",
-    "#shorts",
-    "#қазақшафильм"
-   ]
-  },
-  {
-   "id": "bvEiPrUHKgg",
-   "kind": "short",
-   "title": "Майнкрафт қазақша | Әке, шалбарың қайда? 🐰😂 #майнкрафтқазақша #крафтбек #жұмыс, 4",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#жұмыс",
-    "#крафтбек",
-    "#майнкрафтқазақша"
-   ]
-  },
-  {
-   "id": "-xvuQM6Goos",
-   "kind": "short",
-   "title": "Жерді тесіп, ішіне секірсең не болады? #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "CjZuCG7T5pI",
-   "kind": "short",
-   "title": "61 мың деді, 613 мың шықты! 😂",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "C4uL7fs3CO4",
-   "kind": "short",
-   "title": "Ауыл да болған оқиға #shorts #қазақша #ai #әзіл #kz, 2",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#ai",
-    "#kz",
-    "#shorts",
-    "#қазақша",
-    "#әзіл"
-   ]
   }
  ]
 }

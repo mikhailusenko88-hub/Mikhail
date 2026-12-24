@@ -1,26 +1,17 @@
 # Oila chati  (@oilachati)
-Проверено: 2026-12-23 23:05 UTC
+Проверено: 2026-12-24 06:15 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
+- RSS: попыток 6, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-23 14:36 · 7085 просм. · «Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts · vpRgrggeK-M
-- 2026-12-23 11:36 · 27873 просм. · Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts · 6AyCdrHPXXo
-- 2026-12-23 08:38 · 11448 просм. · «Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts · OGFFFiGZj-g
-- 2026-12-23 04:36 · 330808 просм. · «Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts · UhC8xVbsPJo
-- 2026-12-22 14:37 · 34437 просм. · «Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts · iHtbm2FV2Yw
-- 2026-12-22 11:54 · 18011 просм. · Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой #shorts · WMWM-QfmSY0
-- 2026-12-22 08:37 · 6299 просм. · «Oshxona qanday rangda boʻlsin?» 😅 · Qaynonam bilan yozishma #shorts · FOQYmFQrE_4
-- 2026-12-22 04:36 · 60037 просм. · Qaynonam yozdi: «Qayerdasan?» 😅 #shorts · E5ihTJ9AVag
-- 2026-12-21 15:17 · 20980 просм. · Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts · 5SENbVQpTNg
-- 2026-12-21 11:37 · 10614 просм. · «Telefonimni topolmayapman» — Oyijon 😆 Переписка с мамой #shorts · 7AlYcpYgdrQ
-- 2026-12-21 09:32 · 107684 просм. · Oyijon: «Paypogʻingni ikkita kiy» ❤️ Yozishma · Переписка с мамой #shorts · 1mi3ks5WAXY
-- 2026-12-21 04:36 · 23121 просм. · Oyijon: «Dori — dori, shoʻrva — davo» ❤️ Yozishma · Переписка с мамой #shorts · MxbgC9mxCio
-- 2026-12-20 14:36 · 180410 просм. · Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts · OEIBpc9yriU
-- 2026-12-20 11:36 · 32112 просм. · Oyijon: «Yangi yilga kelasanmi?» 😁 Переписка с мамой #shorts · EyZ2l0GPNUs
-- 2026-12-20 08:36 · 233537 просм. · «Seni olib kelmasin» 🙈 · Qaynonam bilan yozishma #shorts · LssTOWhzVrQ
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 1 шт., HTTP 200
+- 11 дн. назад · ? ·  · Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati · dfYnAhvILqU
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой #shorts · DMQccGY-X50
 - ? · «Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts · vpRgrggeK-M
 - ? · Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts · 6AyCdrHPXXo
 - ? · «Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts · OGFFFiGZj-g
@@ -50,4 +41,3 @@
 - ? · «Endi lotinchada yozaman» 🤣 · Buvijon bilan yozishma #shorts · SoL5s6Jdp7M
 - ? · Buvijon yozdi: «Tandirda somsa yopdim!» 😆 #shorts · 65FSgdk8Az8
 - ? · «Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts · V4wWFbPpzj8
-- ? · Oila guruhida: «Bayramni qayerda nishonlaymiz?» 😁 #shorts · _Px9K2YN0Lk
