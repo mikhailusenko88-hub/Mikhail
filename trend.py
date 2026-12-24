@@ -297,6 +297,73 @@ def scene_pendulum():
 
 
 # ---------------------------------------------------------------- плинко (доска Гальтона)
+def galton_kin(nb, br, pr, gx, gz, rows, ztop, wid, cols):
+    """Плинко без физики: у каждого шарика случайный путь «влево/вправо» на каждом ряду гвоздиков,
+    прыжки по параболе, в корзине — в стопку. Распределение — честное биномиальное (колокол)."""
+    fps = 30.0
+    rate = float(A.get("rate", "1.6"))
+    f0 = float(A.get("feed0", "4"))
+    Trow = float(A.get("trow", "0.12"))                   # время прыжка между рядами, с
+    gk = float(A.get("geff", "14"))                       # «тяжесть» прыжков
+    zc = lambda r: ztop - r * gz + pr + br                # центр шарика, лежащего на гвоздике ряда r
+    zs = ztop + float(A.get("kspawn", "0.8"))          # выше верхнего края кадра
+    nbins = rows + 1
+    stack = {}
+    Fn = END
+    pos = np.zeros((Fn, nb, 3), np.float32)
+    rot = np.zeros((Fn, nb, 4), np.float32)
+    rot[..., 0] = 1
+    rngk = np.random.default_rng(int(A.get("kseed", "11")))
+    for k in range(nb):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(0, 0, zs + 5))
+        b_ = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        b_.data.materials.append(cols[(k * 8 // nb) % 8])
+        TRACK.append((b_, "ball", k))
+        # узлы пути: (время, x, z, vz0 для участка до следующего узла)
+        t0 = (f0 + k * rate - 1) / fps
+        x = 0.0
+        jit = rngk.uniform(-0.12, 0.12) * pr
+        pts = [(t0, x + jit, zs)]
+        t1 = t0 + math.sqrt(2 * (zs - zc(0)) / gk)          # падение на верхний гвоздик
+        pts.append((t1, x + jit, zc(0)))
+        t = t1
+        for r in range(rows):
+            x += gx / 2 * (1 if rngk.random() < 0.5 else -1)
+            jit = rngk.uniform(-0.12, 0.12) * pr
+            if r < rows - 1:
+                t += Trow * rngk.uniform(0.9, 1.1)
+                pts.append((t, x + jit, zc(r + 1)))
+        # в корзину: x — центр корзины, стопка по 2 в ряд
+        b = int(round(x / gx))
+        n = stack.get(b, 0)
+        stack[b] = n + 1
+        xs = b * gx + (-1 if n % 2 == 0 else 1) * float(A.get("zig", "0.0185")) + rngk.uniform(-0.001, 0.001)
+        zb = br + 0.001 + n * float(A.get("zdz", "0.0202"))      # «ёлочкой» в два столбика: соседи не пересекаются
+        tl = t + math.sqrt(2 * max(0.01, pts[-1][2] - zb) / gk) + 0.03
+        pts.append((tl, xs, zb))
+        EVENTS.append([round(tl * fps + 1, 2), "bin", k, round(xs, 3), round(zb, 3)])
+        for (ta, xa, za), (tb, xb, zb_) in zip(pts[1:-1], pts[2:]):
+            EVENTS.append([round(ta * fps + 1, 2), "hit", k, round(xa, 3), round(za, 3)])
+        # покадрово
+        for fi in range(Fn):
+            tt = fi / fps
+            if tt < pts[0][0]:
+                pos[fi, k] = (pts[0][1], 0, zs + 5)               # ещё не выпущен — далеко вверху, вне кадра
+                continue
+            if tt >= pts[-1][0]:
+                pos[fi, k] = (pts[-1][1], 0, pts[-1][2])
+                continue
+            for (ta, xa, za), (tb, xb, zb_) in zip(pts[:-1], pts[1:]):
+                if ta <= tt < tb:
+                    T_ = tb - ta
+                    u = tt - ta
+                    vz0 = (zb_ - za + 0.5 * gk * T_ * T_) / T_
+                    pos[fi, k] = (xa + (xb - xa) * u / T_, 0, za + vz0 * u - 0.5 * gk * u * u)
+                    break
+    STATE["kinanim"] = (pos, rot)
+
+
 def scene_galton():
     br = float(A.get("br", "0.02"))
     pr = float(A.get("pr", "0.016"))
@@ -344,39 +411,42 @@ def scene_galton():
         rgb = colorsys.hsv_to_rgb(k / 8, 0.78, 1.0)
         c = tuple(((v + 0.055) / 1.055) ** 2.4 for v in rgb) + (1.0,)
         cols.append(mat(f"ball{k}", c, rough=0.12, coat=1.0))
-    # подача по одному: «конвейер» — шарики (анимированные) спускаются цепочкой сверху над центром
-    # и на своём кадре становятся настоящими (динамика). Ни воронки, ни заторов, разброс — только от гвоздиков.
-    zs = ztop + float(A.get("spawn", "0.10"))
-    rate = float(A.get("rate", "1.4"))                    # кадров между шариками
-    f0 = int(A.get("feed0", "6"))
-    spc = float(A.get("spc", "0.06"))                     # расстояние между шариками в цепочке
-    vz = spc / (rate * int(A.get("lanes", "3")))           # скорость спуска цепочки (в своей дорожке), м/кадр
-    for k in range(nb):
-        fr_k = int(round(f0 + k * rate))
-        # три дорожки по очереди: отпущенный шарик успевает отлететь, пока следующий в его дорожке не спустился
-        # (иначе анимированный сосед сверху бил его вбок — шарики летели к стенкам)
-        nl = int(A.get("lanes", "3"))
-        x = (k % nl - (nl - 1) / 2) * float(A.get("lanedx", "0.046")) + RNG.uniform(-0.08, 0.08) * br
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zs + (fr_k - 1) * vz))
-        b_ = bpy.context.active_object
-        bpy.ops.object.shade_smooth()
-        b_.data.materials.append(cols[(k * 8 // nb) % 8])           # цвет по очереди: в корзинах ляжет радугой слоями
-        add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.0")),
-               damp=(float(A.get("bdamp", "0.5")), 0.3), margin=0.0005)
-        rb_ = b_.rigid_body
-        b_.location = (x, 0, zs + (fr_k - 1) * vz)
-        b_.keyframe_insert("location", frame=1)
-        b_.location = (x, 0, zs)
-        b_.keyframe_insert("location", frame=fr_k)
-        for fc in b_.animation_data.action.fcurves:
-            for kp in fc.keyframe_points:
-                kp.interpolation = "LINEAR"
-        rb_.kinematic = True
-        rb_.keyframe_insert("kinematic", frame=1)
-        rb_.keyframe_insert("kinematic", frame=fr_k - 1 if fr_k > 1 else 1)
-        rb_.kinematic = False
-        rb_.keyframe_insert("kinematic", frame=fr_k)
-        TRACK.append((b_, "ball", k))
+    if A.get("kin", "1") == "1":
+        galton_kin(nb, br, pr, gx, gz, rows, ztop, wid, cols)
+    else:
+        # подача по одному: «конвейер» — шарики (анимированные) спускаются цепочкой сверху над центром
+        # и на своём кадре становятся настоящими (динамика). Ни воронки, ни заторов, разброс — только от гвоздиков.
+        zs = ztop + float(A.get("spawn", "0.10"))
+        rate = float(A.get("rate", "1.4"))                    # кадров между шариками
+        f0 = int(A.get("feed0", "6"))
+        spc = float(A.get("spc", "0.06"))                     # расстояние между шариками в цепочке
+        vz = spc / (rate * int(A.get("lanes", "3")))           # скорость спуска цепочки (в своей дорожке), м/кадр
+        for k in range(nb):
+            fr_k = int(round(f0 + k * rate))
+            # три дорожки по очереди: отпущенный шарик успевает отлететь, пока следующий в его дорожке не спустился
+            # (иначе анимированный сосед сверху бил его вбок — шарики летели к стенкам)
+            nl = int(A.get("lanes", "3"))
+            x = (k % nl - (nl - 1) / 2) * float(A.get("lanedx", "0.046")) + RNG.uniform(-0.08, 0.08) * br
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=br, location=(x, 0, zs + (fr_k - 1) * vz))
+            b_ = bpy.context.active_object
+            bpy.ops.object.shade_smooth()
+            b_.data.materials.append(cols[(k * 8 // nb) % 8])           # цвет по очереди: в корзинах ляжет радугой слоями
+            add_rb(b_, "ACTIVE", "SPHERE", mass=0.02, fric=float(A.get("bfric", "0.02")), rest=float(A.get("brest", "0.0")),
+                   damp=(float(A.get("bdamp", "0.5")), 0.3), margin=0.0005)
+            rb_ = b_.rigid_body
+            b_.location = (x, 0, zs + (fr_k - 1) * vz)
+            b_.keyframe_insert("location", frame=1)
+            b_.location = (x, 0, zs)
+            b_.keyframe_insert("location", frame=fr_k)
+            for fc in b_.animation_data.action.fcurves:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "LINEAR"
+            rb_.kinematic = True
+            rb_.keyframe_insert("kinematic", frame=1)
+            rb_.keyframe_insert("kinematic", frame=fr_k - 1 if fr_k > 1 else 1)
+            rb_.kinematic = False
+            rb_.keyframe_insert("kinematic", frame=fr_k)
+            TRACK.append((b_, "ball", k))
     area_light((-0.8, -2.0, ztop + 0.6), (0, 0, ztop / 2), 3.0, float(A.get("kpow", "260")))
     area_light((1.2, -1.5, 0.4), (0, 0, ztop / 2), 3.0, float(A.get("fpow", "90")))
     camera((0, -float(A.get("camd", "6.5")), float(A.get("camz", str((ztop + 0.5) / 2)))),
@@ -719,7 +789,11 @@ def track_events(f):
 
 last = max(FR)
 ANIM = None
-if "anim" in A and TRACK:                                # чистовая часть: движение из готовой физики, без пересчёта
+if "kinanim" in STATE:                                   # движение посчитано заранее (без физики)
+    ANIM = STATE.pop("kinanim")
+    if sc.rigidbody_world:
+        sc.rigidbody_world.enabled = False
+elif "anim" in A and TRACK:                              # чистовая часть: движение из готовой физики, без пересчёта
     _d = np.load(A["anim"])
     ANIM = (_d["pos"], _d["rot"])
     sc.rigidbody_world.enabled = False
@@ -744,7 +818,7 @@ for f in range(1, last + 1):
         sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
         bpy.ops.render.render(write_still=True)
         print("кадр", f, flush=True)
-if ANIM is None:
+if ANIM is None or MODE == "galton":
     json.dump({"mode": MODE, "end": END, "last": last, "events": EVENTS,
                "meta": {k: v for k, v in STATE.items() if isinstance(v, (int, float))}}, open(os.path.join(OUT, "events.json"), "w"))
 if BAKE:

@@ -1,2 +1,29 @@
-# 2026-12-24 03:35 МСК — плинко: подача тремя дорожками, отпущенный шарик больше не сбивается соседом сверху (gb7)
-gb7 py=trend.py mode=galton end=480 bake=1 frames=1,120,250,360,480 res=540x960 samples=16
+# 2026-12-24 04:50 МСК — плинко без физики: честный колокол (путь шарика влево/вправо на каждом ряду); проба gb8 и чистовые gbf01–27 (1–405)
+gb8 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 frames=1,60,150,300,400 res=540x960 samples=16
+gbf01 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=1-15
+gbf02 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=16-30
+gbf03 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=31-45
+gbf04 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=46-60
+gbf05 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=61-75
+gbf06 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=76-90
+gbf07 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=91-105
+gbf08 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=106-120
+gbf09 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=121-135
+gbf10 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=136-150
+gbf11 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=151-165
+gbf12 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=166-180
+gbf13 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=181-195
+gbf14 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=196-210
+gbf15 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=211-225
+gbf16 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=226-240
+gbf17 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=241-255
+gbf18 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=256-270
+gbf19 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=271-285
+gbf20 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=286-300
+gbf21 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=301-315
+gbf22 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=316-330
+gbf23 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=331-345
+gbf24 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=346-360
+gbf25 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=361-375
+gbf26 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=376-390
+gbf27 py=trend.py mode=galton kin=1 balls=190 kseed=27 end=400 samples=24 res=1080x1920 range=391-400
