@@ -1,0 +1,6 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/frf06/f_0051.jpg'
+Time: 02:51.71 (Saving: 00:00.45)
+
+кадр 51
+Writing: /tmp/blender.crash.txt
