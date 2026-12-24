@@ -2046,9 +2046,10 @@ if SNOW or SANTA:                                # украшения без ф�
         if FACE == "gift":                           # бант из двух петель и хвосты ленты (без физики, висят над коробкой)
             m_bow = pmat("gbow", **{"Base Color": (0.95, 0.64, 0.20, 1), "Metallic": 1.0, "Roughness": 0.2,
                                     "Emission Color": (1.0, 0.75, 0.3, 1), "Emission Strength": 0.0})
-            zt = ROWZ[-1] + ORN_R * 1.0
+            zt = ROWZ[-1] + ORN_R * float(A.get("bowz", "1.0"))
+            bdx = float(A.get("bowdx", "0.062"))
             for sx in (-1, 1):                       # петли банта: сплюснутые кольца, наклонены наружу
-                bpy.ops.mesh.primitive_torus_add(major_radius=0.06, minor_radius=0.016, location=(BX + sx * 0.062, BY, zt + 0.045),
+                bpy.ops.mesh.primitive_torus_add(major_radius=0.06, minor_radius=0.016, location=(BX + sx * bdx, BY, zt + 0.045),
                                                  rotation=(math.pi / 2, math.radians(sx * 38), 0))
                 lp = bpy.context.active_object
                 bpy.ops.object.shade_smooth()
@@ -2063,7 +2064,8 @@ if SNOW or SANTA:                                # украшения без ф�
                 bv_.width = 0.003
                 bv_.segments = 2
                 tl.data.materials.append(m_bow)
-            ball((BX, BY - 0.004, zt + 0.02), 0.026, m_bow, 24)
+            if A.get("bowknot", "1") == "1":
+                ball((BX, BY - 0.004, zt + 0.02), 0.026, m_bow, 24)
             for f_, v_ in ((1, 0.0), (lf, 0.0), (lf + 3, 4.0), (lf + 14, 0.5)):
                 em = m_bow.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
                 em.default_value = v_
@@ -2074,7 +2076,7 @@ if SNOW or SANTA:                                # украшения без ф�
             m_wk = pmat("wick", **{"Base Color": (0.02, 0.02, 0.02, 1), "Roughness": 0.8})
             m_fl = pmat("flame", **{"Base Color": (1.0, 0.6, 0.2, 1), "Emission Color": (1.0, 0.55, 0.15, 1), "Emission Strength": 18.0,
                                     "Transmission Weight": 0.0})
-            m_sm = pmat("smoke", **{"Base Color": (0.75, 0.75, 0.78, 1), "Roughness": 1.0, "Alpha": 0.0})
+            m_sm = pmat("smoke", **{"Base Color": (0.55, 0.55, 0.6, 1), "Roughness": 1.0, "Alpha": 0.0})
             try:
                 m_sm.blend_method = "BLEND"
             except Exception:
@@ -2125,27 +2127,28 @@ if SNOW or SANTA:                                # украшения без ф�
                 for k_ in range(5):                    # дымок: серые клубы поднимаются, растут и тают
                     sm = ball((cx_ + rc2.uniform(-0.004, 0.004), BY, ztop_ + ch_ + 0.02), 0.008, m_sm, 16)
                     d0 = lf + 3 + k_ * 3
-                    for f_, z_, s_ in ((1, 0, 0.001), (d0, 0, 0.001), (d0 + 1, 0.0, 1.0), (d0 + 40, 0.16 + 0.02 * k_, 3.2)):
+                    for f_, z_, s_ in ((1, 0, 0.001), (d0, 0, 0.001), (d0 + 1, 0.0, 0.6), (d0 + 40, 0.16 + 0.02 * k_, 2.0)):
                         sm.location.z = ztop_ + ch_ + 0.02 + z_
                         sm.location.x = cx_ + (0.015 * math.sin(k_ + z_ * 40) if z_ else 0)
                         sm.scale = (s_, s_, s_)
                         sm.keyframe_insert("location", frame=f_)
                         sm.keyframe_insert("scale", frame=f_)
             al = m_sm.node_tree.nodes["Principled BSDF"].inputs["Alpha"]
-            for f_, a_ in ((1, 0.0), (lf + 3, 0.0), (lf + 6, 0.35), (lf + 50, 0.0)):
+            for f_, a_ in ((1, 0.0), (lf + 3, 0.0), (lf + 6, 0.14), (lf + 45, 0.0)):
                 al.default_value = a_
                 al.keyframe_insert("default_value", frame=f_)
         if FACE == "sun":                            # лучи вокруг полудиска солнца (висят, когда шары упали); медленно вращаются, на последней ноте вспыхивают и вытягиваются
             m_ray = pmat("sray", **{"Base Color": (1.0, 0.72, 0.25, 1), "Metallic": 1.0, "Roughness": 0.2,
                                     "Emission Color": (1.0, 0.70, 0.25, 1), "Emission Strength": 0.6})
-            c0 = Vector((BX, BY + 0.01, ROWZ[0]))
+            full_ = A.get("rayfull", "1") == "1"         # лучи по кругу (солнце-диск) или веером над горизонтом
+            c0 = Vector((BX, BY + 0.01, zc if full_ else ROWZ[0]))
             rpiv = bpy.data.objects.new("ray_piv", None)
             sc.collection.objects.link(rpiv)
             rpiv.location = c0
-            r_in = float(A.get("rayin", "0.48"))
-            nr_ = int(A.get("nrays", "11"))
+            r_in = float(A.get("rayin", "0.42"))
+            nr_ = int(A.get("nrays", "12"))
             for k_ in range(nr_):
-                a_ = math.radians(8 + k_ * (164 / (nr_ - 1)))
+                a_ = math.radians(k_ * 360 / nr_ + 15) if full_ else math.radians(8 + k_ * (164 / (nr_ - 1)))
                 ln = 0.13 if k_ % 2 == 0 else 0.09
                 d_ = Vector((math.cos(a_), 0, math.sin(a_)))
                 bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.016, radius2=0.002, depth=ln, location=d_ * (r_in + ln / 2))
