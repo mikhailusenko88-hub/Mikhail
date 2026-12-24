@@ -1,0 +1,43 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/frf28/f_0271.jpg'
+Time: 01:08.13 (Saving: 00:00.33)
+
+кадр 271
+Saved: 'out/frf28/f_0272.jpg'
+Time: 01:19.43 (Saving: 00:00.25)
+
+кадр 272
+Saved: 'out/frf28/f_0273.jpg'
+Time: 01:25.90 (Saving: 00:00.25)
+
+кадр 273
+Saved: 'out/frf28/f_0274.jpg'
+Time: 01:25.95 (Saving: 00:00.25)
+
+кадр 274
+Saved: 'out/frf28/f_0275.jpg'
+Time: 01:30.29 (Saving: 00:00.26)
+
+кадр 275
+Saved: 'out/frf28/f_0276.jpg'
+Time: 01:27.55 (Saving: 00:00.26)
+
+кадр 276
+Saved: 'out/frf28/f_0277.jpg'
+Time: 01:27.45 (Saving: 00:00.26)
+
+кадр 277
+Saved: 'out/frf28/f_0278.jpg'
+Time: 01:26.31 (Saving: 00:00.26)
+
+кадр 278
+Saved: 'out/frf28/f_0279.jpg'
+Time: 01:24.89 (Saving: 00:00.26)
+
+кадр 279
+Saved: 'out/frf28/f_0280.jpg'
+Time: 01:29.02 (Saving: 00:00.26)
+
+кадр 280
+
+Blender quit
