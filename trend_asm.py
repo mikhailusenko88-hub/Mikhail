@@ -64,6 +64,10 @@ if KW.get("text"):                                   # крупная надпи
           f"x=(w-text_w)/2:y={KW.get('ty', '250')}:enable='lt(t,{KW.get('tend', '2.5')})'," + SC709)
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-i", f"{TMP}/seq/s_%05d.jpg", "-vf", VF, *V709,
                 "-c:v", "libx264", "-preset", "slow", "-crf", "16", f"{TMP}/v.mp4"], check=True)
+# редкие удары (мало событий) упираются в пик: сначала мягкий компрессор, потом громкость
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{TMP}/a.wav", "-af",
+                "acompressor=threshold=-24dB:ratio=3:attack=3:release=120:makeup=1", f"{TMP}/a2.wav"], check=True)
+os.replace(f"{TMP}/a2.wav", f"{TMP}/a.wav")
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{TMP}/a.wav", "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json",
                     "-f", "null", "-"], capture_output=True, text=True).stderr
 j = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
