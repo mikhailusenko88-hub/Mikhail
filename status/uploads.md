@@ -26,3 +26,4 @@
 | 2026-12-23 | 3 | №26 | kg_chapa_turmush | https://youtube.com/shorts/q1TjxbAeWQU | public |
 | 2026-12-24 | 1 | №27 | kg_ata_mbank | https://youtube.com/shorts/t0l-p2Yp0bw | public |
 | 2026-12-24 | 2 | №28 | kg_ayal_koynok | https://youtube.com/shorts/ENelB8M_ihA | public |
+| 2026-12-24 | 3 | №29 | kg_bayke_game | https://youtube.com/shorts/cmU08ykwEW4 | public |
