@@ -15,7 +15,7 @@ from urllib.parse import quote   # артикул в ссылке ?panel= — «
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from shapes import SHAPE, USE   # форма профиля словами (16.12.2026)
+from shapes import SHAPE, USE, USE_MOLD   # форма профиля словами (16.12.2026); «Куда ставят» у молдингов — 24.12.2026
 SITE = os.path.join(os.path.dirname(HERE), "0f7s1eez")
 BASE = "https://nashdekor.ru"
 TODAY = datetime.date.today().isoformat()
@@ -354,6 +354,7 @@ def footer(root):
     cats += '<a href="%scatalog/tv-zona/" style="color:inherit">ТВ-зона с рейками</a>' % root   # 08.12.2026
     cats += '<a href="%scatalog/prihozhaya/" style="color:inherit">Панели в прихожую</a>' % root   # 19.12.2026
     cats += '<a href="%scatalog/spalnya/" style="color:inherit">Панели в спальню</a>' % root   # 22.12.2026
+    cats += '<a href="%scatalog/gostinaya/" style="color:inherit">Панели в гостиную</a>' % root   # 24.12.2026
     if MEBEL_OPEN: cats += '<a href="%smebel/" style="color:inherit">Мебель на заказ</a>' % root   # 23.12.2026
     avito = (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit">Мы на Авито</a>' % esc(SHOP["avito"])) if SHOP.get("avito") else ""
     avito += (' · <a href="%s" target="_blank" rel="noopener" style="color:inherit" data-channel>Канал в MAX</a>' % esc(SHOP["channel"])) if SHOP.get("channel") else ""
@@ -371,7 +372,8 @@ def sections_nav(cur_code, root):
         '<a href="%scatalog/%s/"%s>%s</a>' % (root, s, ' aria-current="page"' if code == cur_code else "", esc(menu)) for code, s, menu, _, _, _, _ in CATS) + (
         '<a href="%scatalog/tv-zona/"%s>ТВ-зона</a>' % (root, ' aria-current="page"' if cur_code == "tv" else "") +
         '<a href="%scatalog/prihozhaya/"%s>Прихожая</a>' % (root, ' aria-current="page"' if cur_code == "hall" else "") +
-        '<a href="%scatalog/spalnya/"%s>Спальня</a>' % (root, ' aria-current="page"' if cur_code == "bed" else "")) + "</nav>"   # 19.12.2026, спальня — 22.12.2026
+        '<a href="%scatalog/spalnya/"%s>Спальня</a>' % (root, ' aria-current="page"' if cur_code == "bed" else "") +
+        '<a href="%scatalog/gostinaya/"%s>Гостиная</a>' % (root, ' aria-current="page"' if cur_code == "living" else "")) + "</nav>"   # 19.12.2026, спальня — 22.12.2026, гостиная — 24.12.2026
 
 def crumbs(items):
     return '<nav class="crumbs" aria-label="Вы здесь">' + "".join('<span>%s</span>' % ('<a href="%s">%s</a>' % (h, esc(t)) if h else esc(t)) for t, h in items) + "</nav>"
@@ -489,7 +491,11 @@ def about(x):
     elif c == "mold":
         extra = " Сзади — канал под кабель." if "канал" in x["d"] else ""
         extra += " Универсальный профиль: подходит как молдинг, плинтус или наличник." if "наличник" in x["d"] else ""
-        out.append("<p>%s — настенный декоративный молдинг ARTDEC из дюрополимера под покраску, %s.%s%s Из него собирают рамки и панно на стенах, закрывают стык обоев и покраски, делят стену на зоны.</p>" % (esc(a), dims(x), shape_txt(x), extra))
+        if a in USE_MOLD:   # 24.12.2026: своё «Куда ставят» вместо общей фразы (shapes.py, USE_MOLD)
+            out.append("<p>%s — настенный декоративный молдинг ARTDEC из дюрополимера под покраску, %s.%s%s</p>" % (esc(a), dims(x), shape_txt(x), extra))
+            out.append("<p><b>Куда ставят:</b> %s</p>" % esc(USE_MOLD[a]))
+        else:
+            out.append("<p>%s — настенный декоративный молдинг ARTDEC из дюрополимера под покраску, %s.%s%s Из него собирают рамки и панно на стенах, закрывают стык обоев и покраски, делят стену на зоны.</p>" % (esc(a), dims(x), shape_txt(x), extra))
         out.append(diff_html(x))
         out.append("<p>Молдинг поставляется белым и красится вместе со стеной или в контрастный цвет. Монтаж на клей (жидкие гвозди), углы запиливаются под 45°. Для рамки считайте периметр плюс запас на подрезку.</p>")
     elif c == "plinth":
@@ -647,7 +653,8 @@ def int_gallery(x, root):
     what = "%s %s (%s)" % (KIND[x["c"]], x["a"], x["d"].split(",")[0])
     tvl = ('<p class="note" style="margin-top:8px">Все декоры за телевизором и цены готовых схем — <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; '
            'для прихожей и коридора — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>; '
-           'за изголовьем кровати — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>.</p>' % (root, root, root)) if x["c"] in ("panel", "color") else ""   # 19.12.2026, спальня — 22.12.2026
+           'за изголовьем кровати — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>; '
+           'за диваном в гостиной — <a href="%scatalog/gostinaya/" style="color:var(--ink)">панели в гостиную</a>.</p>' % (root, root, root, root)) if x["c"] in ("panel", "color") else ""   # 19.12.2026, спальня — 22.12.2026, гостиная — 24.12.2026
     return ('<div class="gal int"><h2>В интерьере</h2><p class="note">3D-визуализация: так %s смотрится на стене целиком.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div>%s</div>' % (
         esc(x["a"]), "".join('<a href="%simg/int/%s/%s.jpg" target="_blank" rel="noopener">%s</a>' % (root, sc, s, int_img(sc, s, "%s %s — 3D-визуализация" % (what, w), root))
                              for sc, w in shots), tvl))
@@ -668,7 +675,7 @@ def section_int(code, root):
         cells.append('<a href="%sp/%s/">%s</a>' % (root, s, int_img(sc, s, alt, root, sizes="(max-width: 860px) 50vw, 540px")))   # в разделе сетка шире, чем на карточке
     if not cells: return ""
     return ('<div class="gal int"><h2>В интерьере</h2><p class="note">3D-визуализация: панели из этого раздела на стене целиком. '
-            'Нажмите на картинку — откроется карточка с ценой. Стена за телевизором — все декоры и цены схем: <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; прихожая и коридор — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>; спальня — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (root, root, root, "".join(cells)))
+            'Нажмите на картинку — откроется карточка с ценой. Стена за телевизором — все декоры и цены схем: <a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>; прихожая и коридор — <a href="%scatalog/prihozhaya/" style="color:var(--ink)">панели в прихожую</a>; спальня — <a href="%scatalog/spalnya/" style="color:var(--ink)">панели в спальню</a>; гостиная — <a href="%scatalog/gostinaya/" style="color:var(--ink)">панели в гостиную</a>.</p><div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (root, root, root, root, "".join(cells)))
 
 def product_page(x):
     a, c = x["a"], x["c"]
@@ -1010,7 +1017,7 @@ def wall_hub_blocks():
             'держит бытовые удары, не впитывает воду и не разбухает, моется влажной тряпкой. Белые панели поставляются с грунтом под покраску и красятся любой краской для стен; '
             'панели под дерево и под бетон идут с готовым декором на чёрной основе. Режутся ножовкой с мелким зубом или лобзиком.</p></section>'
             '<section><h2>Где ставят стеновые панели</h2><ul>'
-            '<li><b>ТВ-зона и стена за диваном</b> — объёмный рельеф, кабель ТВ прячется в молдинге с кабель-каналом A35/2.</li>'
+            '<li><b>ТВ-зона и стена за диваном</b> — объёмный рельеф, кабель ТВ прячется в молдинге с кабель-каналом A35/2. Фото, варианты и цены — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a> и <a href="%scatalog/gostinaya/">панели в гостиную</a>.</li>'
             '<li><b>Спальня</b> — полоса за изголовьем кровати или вся стена, панели под дерево или окрашенные в цвет стен. Фото, варианты и цены — <a href="%scatalog/spalnya/">панели в спальню</a>.</li>'
             '<li><b>Прихожая и коридор</b> — твёрдая поверхность не боится сумок, колёс и обуви; низ закрывают плинтусом в тот же цвет. Фото, варианты и цены — <a href="%scatalog/prihozhaya/">панели в прихожую</a>.</li>'
             '<li><b>Кухня</b> — обеденная зона и стена у стола; вплотную к плите не ставят.</li>'
@@ -1020,7 +1027,7 @@ def wall_hub_blocks():
             'Расчёт стены целиком — с плинтусом, потолочным плинтусом и уголками — на <a href="%s#calc">главной странице</a>.</p></section>'
             '<section><h2>Доставка и самовывоз</h2><p>%sСамовывоз со склада в Санкт-Петербурге — бесплатно. Доставка по Петербургу 1–2 дня, по Ленобласти 1–3 дня после оплаты, по тарифу перевозчика — ПЭК, грузовое такси или для небольших заказов курьер СДЭК, что выгоднее и удобнее вам; '
             'в другие города — транспортной компанией, доставку получатель оплачивает перевозчику по его тарифу. Панели 3 м едут в машине с кузовом от 3 м. Продаём поштучно и коробками; цены без НДС, компаниям и ИП — по счёту с закрывающими документами.</p></section>'
-            '</div>') % (ROOT, ROOT, ROOT, "Сейчас панели под заказ: поставка 3–4 недели, дальше — срок доставки. " if under else "")
+            '</div>') % (ROOT, ROOT, ROOT, ROOT, ROOT, "Сейчас панели под заказ: поставка 3–4 недели, дальше — срок доставки. " if under else "")
 
 # ---------- ТВ-зона с рейками: /catalog/tv-zona/ (08.12.2026, идея Михаила: «рейки сами готовы… приклеил… красить не нужно») ----------
 # Вордстат 08.12 (СПб и ЛО, месяц; claude/artdec-tv-zona.md): «панели под телевизор» 176, «панели за телевизором» 98, «тв зона с рейками» 71,
@@ -1153,7 +1160,7 @@ def tv_page():
             '<li>Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей; следующая панель заходит в замок предыдущей.</li>'
             '<li>Кронштейн телевизора — в стену сквозь панель, дюбели длиннее на толщину панели.</li></ol>'
             '<p>Подробно, с разметкой и углами — <a href="%sstati/montazh-stenovyh-panelej/">монтаж стеновых панелей своими руками</a>; идеи для других стен — '
-            '<a href="%sstati/rejki-na-stenu-v-interere/">рейки на стену в интерьере</a>.</p></section>' % (ROOT, ROOT))
+            '<a href="%sstati/rejki-na-stenu-v-interere/">рейки на стену в интерьере</a>; стена за диваном — <a href="%scatalog/gostinaya/">панели в гостиную</a>.</p></section>' % (ROOT, ROOT, ROOT))
     faq = tv_faq()
     faq_html = '<section class="faq"><h2>Вопросы и ответы</h2>%s</section>' % "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a_)) for q, a_ in faq)
     ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -1315,7 +1322,8 @@ def hall_page():
             '<li>Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей; следующая панель заходит в замок предыдущей.</li>'
             '<li>Внешние углы и верхний срез — уголком, низ — плинтусом; вешалку и зеркало — в стену сквозь панель.</li></ol>'
             '<p>Подробно, с разметкой и углами — <a href="%sstati/montazh-stenovyh-panelej/">монтаж реечных панелей своими руками</a>; как покрасить белые — '
-            '<a href="%sstati/kak-pokrasit-plintus-i-paneli/">как покрасить плинтус и панели</a>; стена за телевизором — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>.</p></section>' % (ROOT, ROOT, ROOT))
+            '<a href="%sstati/kak-pokrasit-plintus-i-paneli/">как покрасить плинтус и панели</a>; стена за телевизором — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>, '
+            'стена за диваном — <a href="%scatalog/gostinaya/">панели в гостиную</a>.</p></section>' % (ROOT, ROOT, ROOT, ROOT))
     faq = hall_faq()
     faq_html = '<section class="faq"><h2>Вопросы и ответы</h2>%s</section>' % "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a_)) for q, a_ in faq)
     ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -1482,7 +1490,8 @@ def bed_page():
             '<li>Торцы полосы — уголком, низ — плинтусом; бра и полку — в стену сквозь панель.</li></ol>'
             '<p>Подробно, с разметкой и углами — <a href="%sstati/montazh-stenovyh-panelej/">монтаж реечных панелей своими руками</a>; как покрасить белые — '
             '<a href="%sstati/kak-pokrasit-plintus-i-paneli/">как покрасить плинтус и панели</a>; подсветка — <a href="%sstati/kak-sdelat-podsvetku-plintusom/">как сделать подсветку плинтусом</a>; '
-            'стена за телевизором — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>, прихожая — <a href="%scatalog/prihozhaya/">панели в прихожую</a>.</p></section>' % (ROOT, ROOT, ROOT, ROOT, ROOT))
+            'стена за телевизором — <a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>, прихожая — <a href="%scatalog/prihozhaya/">панели в прихожую</a>, '
+            'стена за диваном — <a href="%scatalog/gostinaya/">панели в гостиную</a>.</p></section>' % (ROOT, ROOT, ROOT, ROOT, ROOT, ROOT))
     faq = bed_faq()
     faq_html = '<section class="faq"><h2>Вопросы и ответы</h2>%s</section>' % "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a_)) for q, a_ in faq)
     ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -1502,6 +1511,185 @@ def bed_page():
     body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
             '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
             sections_nav("bed", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + mebel_more(ROOT, "s-nisha", "Встроенный шкаф в нишу, открытые двери", "Шкаф или гардеробная в спальню", "Шкаф от стены до стены или гардеробная по вашим размерам. Соберите в 3D, разложите вещи по секциям и посмотрите примерную стоимость.", (("vstroennye-shkafy", "Собрать шкаф"), ("garderobnye", "Гардеробные"))) + faq_html + '</div>' +
+            lead_form(None) + "</main>" + footer(ROOT) +
+            '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
+    return head(t, desc, url, og, ld, ROOT) + body
+
+# ---------- Панели в гостиную: /catalog/gostinaya/ (24.12.2026, по образцу «Прихожей» и «Спальни») ----------
+# Вордстат 19.11–18.12 (СПб и ЛО, месяц): «панели в гостиную» 194, «декоративные панели в гостиную» 56, «панели на стену в гостиную» 54,
+# «стеновые панели в гостиную» 52, «панели в интерьере гостиной» 35, «реечные панели в гостиную» 15; «мягкие» — всего 5, то есть спрос почти целиком наш.
+# «тв панели в гостиную» (27) — на ТВ-зону, ссылка в тексте. Картинки — готовые рендеры img/int: sofa (вся стена), sofa1 (полоса за диваном),
+# sofa2 (две полосы по бокам, посередине гладкая стена с полкой), sofad (крупно); новых не считаем.
+LIV_SLUG = "gostinaya"
+LIV_MENU = "Гостиная"
+LIV_HERO = "3-7"       # схемы и цены — на ходовом «дубе натуральном», как на ТВ-зоне, в прихожей и спальне
+LIV_WHITE = "A910"     # белая для цены — та же, что в прихожей, спальне и в таблице «Сколько стоит стена»
+LIV_STRIP = 2.6        # полоса за диваном: диван 2,2 м и по 20 см с каждой стороны
+LIV_SIDE = 0.6         # две полосы по бокам дивана, по 0,6 м
+LIV_WALL = 4.0         # вся стена гостиной
+# Пары «сцена + панель» не повторяют «В интерьере» разделов (a905, 3-15, a910 — sofa), статью о рейках (3-7 — sofa) и первые картинки «Спальни» (5-10, 3-15, a905, 2-9)
+LIV_TOP = (("sofa", "3-9"), ("sofa1", "5-6"), ("sofa", "a916"), ("sofa2", "3-12"), ("sofa1", "2-10"), ("sofa", "gs2"))
+# белая полоса на белой стене почти не видна — полосы на «дубе натуральном», вся стена — белая A916 (рельеф виден и в белом)
+LIV_SCHEMES = (("sofa1", LIV_HERO, "Полоса за диваном", (LIV_STRIP,),
+                "Полоса от пола до потолка чуть шире дивана — стена за ним становится главной в комнате, а остальные стены остаются гладкими. Самый частый вариант."),
+               ("sofa2", LIV_HERO, "Две полосы по бокам", (LIV_SIDE, LIV_SIDE),
+                "Две полосы по краям дивана, посередине — гладкая стена под полку, картину или зеркало. Хорошо, если над диваном что-то будет висеть."),
+               ("sofa", "A916", "Вся стена", (LIV_WALL,),
+                "Стена за диваном целиком в рейках, от угла до угла. В белом под покраску рельеф читается светотенью и не утяжеляет комнату."))
+LIV_EXTRA = ("A116", "A503", "A11-80", "A35/2")
+
+def liv_count(widths, x):
+    """Панели на одну или несколько полос: каждая полоса — как на ТВ-зоне (tv_count, с запасом на подрезку)."""
+    return sum(tv_count(w_, x) for w_ in widths)
+
+def liv_faq():
+    d = by_art(LIV_HERO); w = by_art(LIV_WHITE); rd, rw = d["r"], w["r"]
+    white = [x for x in CAT if x["c"] == "panel"]
+    ns, ws = liv_count((LIV_STRIP,), d), liv_count((LIV_STRIP,), w)
+    n2, w2 = liv_count((LIV_SIDE, LIV_SIDE), d), liv_count((LIV_SIDE, LIV_SIDE), w)
+    nw, ww = liv_count((LIV_WALL,), d), liv_count((LIV_WALL,), w)
+    thin = min(x["t"] for x in white); thick = max(x["t"] for x in white)
+    under = not any(in_stock(x["a"]) for x in CAT if x["c"] in ("panel", "color"))
+    return [
+        ("Сколько стоят стеновые панели для гостиной?",
+         "Панель под дерево или под бетон 120 мм × 3 м — %s ₽, белая под покраску — %s. С запасом 10 %%: полоса за диваном шириной 2,6 м (диван 2,2 м и по 20 см с боков) — "
+         "%s под дерево (≈ %s ₽) или %s %s (≈ %s ₽); две полосы по 0,6 м — %s под дерево (≈ %s ₽) или %s белых (≈ %s ₽); вся стена 4 м — %s под дерево (≈ %s ₽) "
+         "или %s белых (≈ %s ₽). Клей и доставка — отдельно." % (
+             fmt(rd), rng([x["r"] for x in white if x.get("r")], "₽"), pan(ns), fmt(ns * rd), "%d белых" % ws, esc(w["a"]), fmt(ws * rw),
+             pan(n2), fmt(n2 * rd), w2, fmt(w2 * rw), pan(nw), fmt(nw * rd), ww, fmt(ww * rw))),
+        ("Где купить панели в гостиную в Санкт-Петербурге?",
+         "В интернет-магазине «Наш декор» на этом сайте — панели под дерево и бетон по %s ₽ за штуку, белые под покраску — от %s ₽; полоса за диваном 2,6 м — около %s ₽. "
+         "Самовывоз со склада в Санкт-Петербурге бесплатно, доставка по СПб и Ленобласти, в другие города — транспортной компанией. "
+         "Положите панели в корзину или напишите в чат — посчитаем вашу гостиную." % (fmt(rd), fmt(min(x["r"] for x in white if x.get("r"))), fmt(ns * rd))),
+        ("Какие панели лучше для гостиной?",
+         "Под дерево — если хочется тёплую стену без покраски: светлый дуб и бежевое дерево — к светлой мебели и в небольшую комнату, орех и тёмное дерево — для акцентной стены в просторной гостиной, "
+         "«бетон серый» — к лофту и графитовой мебели. Белые под покраску — если стена должна быть в цвет комнаты или на тон темнее. Крупный рисунок (серия 2, A920, GS 2) хорошо смотрится "
+         "на большой стене, мелкий частый (серия 5, A915, A910) — как спокойная фактура. Дюрополимер — ударопрочный полистирол: не впитывает воду и моется влажной тряпкой."),
+        ("Полоса за диваном, две полосы или вся стена?",
+         "Полоса шириной с диван плюс 15–30 см с каждой стороны — самый частый вариант: стена за диваном становится акцентом, остальные остаются гладкими. "
+         "Две полосы по бокам — когда над диваном будет полка, картина или зеркало. Вся стена — если диван стоит посередине длинной стены и хочется, чтобы стена читалась целиком."),
+        ("Можно ли сделать в гостиной и стену за диваном, и ТВ-зону?",
+         "Да. Если телевизор на противоположной стене, рейки за диваном и за телевизором берут одного декора или одной серии — комната выглядит цельной. "
+         "Схемы за телевизором с ценой — на странице «ТВ-зона с рейками»: по ширине экрана, по ширине тумбы, две полосы по бокам."),
+        ("Можно ли сделать подсветку стены за диваном?",
+         "Да. Сверху — потолочный плинтус A503 с нишей под LED-ленту: свет ложится на потолок и подчёркивает рельеф; снизу — напольный плинтус A11-80 с пазом под ленту. "
+         "Плинтусы белые, под покраску. Светодиодную ленту и блок питания мы не продаём — их берут в магазине электрики."),
+        ("Как повесить полку, картину или телевизор на стену с панелями?",
+         "Крепёж — в стену сквозь панель: дюбели и саморезы берут длиннее на толщину панели (белые — %d–%d мм, под дерево — 12 мм, у серии 2 — 17 мм). "
+         "Полку и кронштейн на саму панель не вешают. Места под крепёж и розетки удобно наметить до монтажа." % (thin, thick)),
+        ("Делают ли рейки гостиную тише?",
+         "Немного: рельеф рассеивает отражённый звук, поэтому в гостиной с голыми стенами меньше эха. Но это не акустические панели на войлоке и не звукоизоляция — шум соседей они не убирают."),
+        ("Чем красить белые панели в гостиной?",
+         "Любой краской для стен на водной основе — акриловой, латексной, водно-дисперсионной; в гостиной обычно берут матовую или моющуюся. Панели идут уже с грунтом: под светлые цвета хватает двух тонких слоёв."),
+        ("На что клеить панели?",
+         "Только на голую, ровную, загрунтованную стену: если там обои, на этом участке их снимают. Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей."),
+        ("Сколько ждать заказ?",
+         ("Сейчас панели под заказ, срок 3–4 недели. " if under else "") + "Доставка по Санкт-Петербургу и Ленобласти, самовывоз со склада в СПб — бесплатно."),
+    ]
+
+def liv_page():
+    url = "%s/catalog/%s/" % (BASE, LIV_SLUG)
+    dec = [x for x in CAT if x["c"] == "color"]; white = [x for x in CAT if x["c"] == "panel"]
+    d = by_art(LIV_HERO); w = by_art(LIV_WHITE); rd = d["r"]
+    wmin = min(x["r"] for x in white if x.get("r"))
+    crumb_items = [("Главная", ROOT), ("Стеновые панели", ROOT + "catalog/stenovye-paneli/"), (LIV_MENU, "")]
+    h1 = "Стеновые панели в гостиную: стена за диваном — реечные под дерево и под покраску"
+    intro = ("Реечные панели для стены за диваном: полоса шириной с диван, две полосы по бокам или вся стена. Длина 3 м — от пола до потолка без стыков, рельеф делает стену выше и читается светотенью от окна и торшера. "
+             "%d декоров под дерево и бетон (панель 120 мм — %s ₽, красить не нужно) и %d белых профилей под покраску (от %s ₽). "
+             "Ниже — как это выглядит, варианты с ценой, все панели в гостиной и ответы на вопросы." % (len(dec), fmt(rd), len(white), fmt(wmin)))
+    t = "Панели в гостиную — стеновые реечные за диван, фото и цены | Наш декор"
+    desc = ("Стеновые панели для гостиной: %d декоров под дерево и бетон и %d белых под покраску. Полоса за диваном 2,6 м — от %s ₽, вся стена 4 м — от %s ₽. "
+            "Фото, расчёт, доставка по СПб и ЛО." % (len(dec), len(white), fmt(liv_count((LIV_STRIP,), d) * rd), fmt(liv_count((LIV_WALL,), d) * rd)))
+    where = {"sofa": "на стене за диваном в гостиной", "sofa1": "полосой за диваном в гостиной", "sofa2": "двумя полосами по бокам дивана", "sofad": "в гостиной, крупный план"}
+    def nm(x): return tv_decor(x) if x["c"] == "color" else x["d"].split(",")[0]
+    def alt(x, sc, extra=""): return "%s %s (%s) %s%s — 3D-визуализация" % (KIND[x["c"]], x["a"], nm(x), where[sc], extra)
+    # 1. как выглядит
+    top = []
+    for sc, s in LIV_TOP:
+        x = next((y for y in CAT if slug(y["a"]) == s), None)
+        if x and int_shot(sc, s) and len(top) < 4:
+            top.append('<a href="%sp/%s/">%s</a>' % (ROOT, s, int_img(sc, s, alt(x, sc), ROOT, sizes="(max-width: 860px) 50vw, 540px")))
+    top_html = ('<div class="gal int"><h2>Как это выглядит</h2><p class="note">3D-визуализация: панели в гостиной — вся стена, полоса за диваном и две полосы по бокам. Нажмите на картинку — откроется панель с ценой. '
+                'Другие комнаты — в статье <a href="%sstati/rejki-na-stenu-v-interere/" style="color:var(--ink)">«Рейки на стену в интерьере»</a>.</p>'
+                '<div class="galgrid" style="grid-template-columns:repeat(2,1fr)">%s</div></div>' % (ROOT, "".join(top))) if top else ""
+    # 2. варианты с ценой: на картинке — своя панель, цена — и для неё, и для другого вида
+    cells = []
+    for sc, s0, name, wds, text in LIV_SCHEMES:
+        x = by_art(s0); s = slug(x["a"])
+        if not int_shot(sc, s): continue
+        other = w if x["c"] == "color" else d
+        n1, n2 = liv_count(wds, x), liv_count(wds, other)
+        size = (" + ".join(("%g" % v).replace(".", ",") for v in wds)) + " м по ширине, от пола до потолка"
+        cells.append('<figure><a href="%sp/%s/">%s</a><figcaption><b>%s</b> · %s<br>%s<br><b>%s — ≈ %s · %s ₽</b><br>%s — ≈ %s · %s ₽ '
+                     '<span class="note">(с запасом 10 %%)</span></figcaption></figure>' % (
+                         ROOT, s, int_img(sc, s, alt(x, sc, " — " + name.lower()), ROOT, sizes="(max-width: 860px) 100vw, 360px"), esc(name), size, esc(text),
+                         plink(x), pan(n1), fmt(n1 * x["r"]), plink(other), pan(n2), fmt(n2 * other["r"])))
+    schemes = ('<section class="tvsec"><h2>Варианты для гостиной и цена</h2><p class="note">Все декоры под дерево и бетон стоят одинаково — %s ₽ за панель 120 мм × 3 м; '
+               'белые под покраску — %s. Одна панель на всю высоту при потолке до 3 м. Полоса посчитана на диван 2,2 м и по 20 см с каждой стороны; '
+               'другая ширина, окно или дверь на стене — точный расчёт кнопкой «На мою стену» у панели. Стена за телевизором — '
+               '<a href="%scatalog/tv-zona/" style="color:var(--ink)">ТВ-зона с рейками</a>.</p><div class="tvs">%s</div>'
+               '<p><a class="btn" href="%s?panel=%s#calc">Посчитать свою стену</a></p></section>' % (
+                   fmt(rd), rng([x["r"] for x in white if x.get("r")], "₽"), ROOT, "".join(cells), ROOT, esc(quote(d["a"])))) if cells else ""
+    # 3. все декоры и белые — крупный план в гостиной
+    def tiles(xs):
+        return "".join('<figure><a href="%sp/%s/">%s</a><figcaption><b>%s</b> %s<br><a href="%sp/%s/">Цена</a> · <a href="%s?panel=%s#calc">На мою стену</a></figcaption></figure>' % (
+            ROOT, slug(x["a"]), int_img("sofad", slug(x["a"]), alt(x, "sofad"), ROOT, sizes="(max-width: 860px) 50vw, 260px"), esc(x["a"]), esc(nm(x)),
+            ROOT, slug(x["a"]), ROOT, esc(quote(x["a"]))) for x in xs)
+    groups = []
+    for ser in ("3", "5", "2"):
+        g = [x for x in dec if series(x) == ser and int_shot("sofad", slug(x["a"]))]
+        if g: groups.append('<h3>Серия %s — %s, толщина %d мм</h3><div class="tvd">%s</div>' % (ser, TV_SER[ser], g[0]["t"], tiles(g)))
+    decors = ('<section class="tvsec"><h2>Панели под дерево и бетон — %d декоров</h2><p class="note">Крупный план в гостиной, рядом с диваном и торшером. Готовый декор на чёрной основе — после монтажа стена готова. '
+              'Серии отличаются числом реек на панели 120 мм; декоры одной серии одинаковы по размеру и цене. Все декоры с фото — '
+              '<a href="%scatalog/paneli-pod-derevo/" style="color:var(--ink)">панели под дерево</a>.</p>%s</section>' % (len(dec), ROOT, "".join(groups))) if groups else ""
+    wg = [x for x in white if int_shot("sofad", slug(x["a"]))]
+    whites = ('<section class="tvsec"><h2>Белые панели под покраску — %d профилей</h2><p class="note">Белые, с грунтом: красят любой краской для стен в цвет гостиной, на тон темнее или в контраст. '
+              'Каждый профиль можно посмотреть в нужном цвете RAL/NCS на странице панели. Все профили — '
+              '<a href="%scatalog/reechnye-paneli/" style="color:var(--ink)">реечные панели под покраску</a>.</p><div class="tvd">%s</div></section>' % (len(white), ROOT, tiles(wg))) if wg else ""
+    # 4. как выбрать
+    tips = ('<section class="tvsec"><h2>Как выбрать панели для гостиной</h2><ul>'
+            '<li><b>Без покраски</b> — панели под дерево и бетон: декор готовый, после монтажа стена готова. Светлое дерево поддерживает светлый диван и пол, орех и тёмные декоры дают глубину на большой стене.</li>'
+            '<li><b>В цвет стены</b> — белые под покраску: рельеф остаётся, цвет любой — в тон стен, на тон темнее или под обивку дивана; стыки шпаклюют и красят вместе со стеной.</li>'
+            '<li><b>Ширина полосы</b> — диван плюс 15–30 см с каждой стороны; полосу размечают от середины дивана, симметрично. Если рядом торшер или столик — полосу удобно довести до их края.</li>'
+            '<li><b>Рисунок</b> — крупный (серия 2, <a href="%sp/a920/">A920</a>, <a href="%sp/gs2/">GS 2</a>) — на большую стену, которую видно от входа; мелкий частый (серия 5, <a href="%sp/a915/">A915</a>, <a href="%sp/a910/">A910</a>) — спокойный фон в небольшой комнате.</li>'
+            '<li><b>Вместе с ТВ-зоной</b> — если телевизор на соседней или противоположной стене, рейки за диваном и за телевизором берут одного декора: '
+            '<a href="%scatalog/tv-zona/">ТВ-зона с рейками</a>.</li></ul></section>' % (ROOT, ROOT, ROOT, ROOT, ROOT))
+    # 5. что ещё понадобится
+    extra = [by_art(a) for a in LIV_EXTRA if by_art(a)]
+    extras = ('<section class="tvsec"><h2>Что ещё понадобится</h2><p>Уголок — на боковые торцы полосы и на внешние углы. '
+              'Для подсветки — потолочный плинтус A503 с нишей под LED-ленту и напольный A11-80 с пазом под ленту; оба белые, под покраску. '
+              'Провод к торшеру или телевизору по стене — в молдинг с каналом под кабель A35/2, его красят в цвет стены. '
+              'Подробнее — <a href="%scatalog/ugolki/">уголки</a>, <a href="%scatalog/plintus-s-podsvetkoy/">плинтус с подсветкой</a> и <a href="%scatalog/moldingi/">молдинги</a>.</p>'
+              '<div class="grid">%s</div></section>' % (ROOT, ROOT, ROOT, "".join(card(x, ROOT) for x in extra))) if extra else ""
+    # 6. монтаж
+    mont = ('<section class="tvsec"><h2>Как сделать за выходные</h2><ol>'
+            '<li>Стена — голая, ровная, загрунтованная; обои на участке под панелями снимают. Розетки и провода — до монтажа.</li>'
+            '<li>Отметьте середину дивана и от неё — края полосы симметрично; первую панель ставьте по уровню.</li>'
+            '<li>Отрежьте панели по высоте ножовкой с мелким зубом или лобзиком.</li>'
+            '<li>Клей — монтажный на водной основе или MS-полимерный, примерно туба на 5 панелей; следующая панель заходит в замок предыдущей.</li>'
+            '<li>Торцы полосы — уголком, низ — плинтусом; полку, картину и кронштейн — в стену сквозь панель.</li></ol>'
+            '<p>Подробно, с разметкой и углами — <a href="%sstati/montazh-stenovyh-panelej/">монтаж реечных панелей своими руками</a>; как покрасить белые — '
+            '<a href="%sstati/kak-pokrasit-plintus-i-paneli/">как покрасить плинтус и панели</a>; подсветка — <a href="%sstati/kak-sdelat-podsvetku-plintusom/">как сделать подсветку плинтусом</a>; '
+            'спальня — <a href="%scatalog/spalnya/">панели в спальню</a>, прихожая — <a href="%scatalog/prihozhaya/">панели в прихожую</a>.</p></section>' % (ROOT, ROOT, ROOT, ROOT, ROOT))
+    faq = liv_faq()
+    faq_html = '<section class="faq"><h2>Вопросы и ответы</h2>%s</section>' % "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a_)) for q, a_ in faq)
+    ld = '<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q, a_ in faq]}, ensure_ascii=False)
+    items = dec + white
+    ld += '<script type="application/ld+json">%s</script>' % json.dumps({
+        "@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": url, "description": intro,
+        "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": "%s/p/%s/" % (BASE, slug(x["a"])), "name": x["n"]} for i, x in enumerate(items)]}}, ensure_ascii=False)
+    ld += '<script type="application/ld+json">%s</script>' % json.dumps(crumbs_ld(crumb_items, lambda h: BASE + "/" if h == ROOT else (BASE + "/catalog/stenovye-paneli/" if "stenovye" in h else url)), ensure_ascii=False)
+    css = ('<style>.tvsec{margin-top:26px}.tvsec h3{font-size:16px;margin:18px 0 8px}.tvs,.tvd{display:grid;gap:14px;grid-template-columns:1fr}'
+           '.tvd{grid-template-columns:repeat(2,1fr);gap:12px}.tvs figure,.tvd figure{margin:0}.tvs img,.tvd img{width:100%;height:auto;display:block;border-radius:10px}'
+           '.tvs figcaption,.tvd figcaption{font-size:14px;line-height:1.4;margin-top:6px}.tvd figcaption a,.tvs figcaption a{color:var(--ink)}.tvsec ol,.tvsec ul{padding-left:20px;line-height:1.5}'
+           '.tvsec li{margin:6px 0}.tvsec li a{color:var(--ink)}.tvsec p{max-width:75ch;line-height:1.5}'
+           '@media(min-width:860px){.tvs{grid-template-columns:repeat(3,1fr)}.tvd{grid-template-columns:repeat(4,1fr)}}</style>')
+    og = (BASE + "/img/int/sofa1/%s.jpg" % slug(d["a"])) if int_shot("sofa1", slug(d["a"])) else BASE + "/og.jpg"
+    body = (header(ROOT) + css + '<main><div class="wrap">' + crumbs(crumb_items) +
+            '<div class="head" style="margin-top:6px"><div><h1 style="font-size:clamp(24px,4.2vw,38px)">%s</h1><p class="catintro">%s</p></div></div>' % (esc(h1), esc(intro)) +
+            sections_nav("living", ROOT) + top_html + schemes + decors + whites + tips + extras + mont + mebel_more(ROOT, "t-oreh", "ТВ-зона с двумя пеналами и полкой, рейки под орех", "Мебель в гостиную", "Тумбу под телевизор, пеналы и полки можно заказать по размеру стены. Соберите их в 3D вместе с рейками и посмотрите примерную стоимость.", (("tv-zony", "Собрать ТВ-зону"), ("shkafy", "Шкафы"))) + faq_html + '</div>' +
             lead_form(None) + "</main>" + footer(ROOT) +
             '<script>window.P=%s</script><script src="%sassets/p.js?v=%s"></script></body></html>' % (json.dumps({"root": ROOT, "list": True, "shop": {"telegram": SHOP["telegram"], "max": SHOP.get("max", "")}}, ensure_ascii=False), ROOT, VER))
     return head(t, desc, url, og, ld, ROOT) + body
@@ -1813,6 +2001,9 @@ urls.insert(1, ("%s/catalog/%s/" % (BASE, HALL_SLUG), "weekly", "0.8"))
 d = os.path.join(cdir, BED_SLUG); os.makedirs(d)   # Панели в спальню (22.12.2026)
 open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(bed_page())
 urls.insert(2, ("%s/catalog/%s/" % (BASE, BED_SLUG), "weekly", "0.8"))
+d = os.path.join(cdir, LIV_SLUG); os.makedirs(d)   # Панели в гостиную (24.12.2026)
+open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(liv_page())
+urls.insert(3, ("%s/catalog/%s/" % (BASE, LIV_SLUG), "weekly", "0.8"))
 os.makedirs(ddir, exist_ok=True)
 open(os.path.join(ddir, "index.html"), "w", encoding="utf-8").write(delivery_page())
 urls.append(("%s/dostavka/" % BASE, "monthly", "0.6"))
@@ -1853,6 +2044,7 @@ def home_sync():
     nav += ' <a href="catalog/tv-zona/">ТВ-зона с рейками</a>'   # 08.12.2026
     nav += ' <a href="catalog/prihozhaya/">Панели в прихожую</a>'   # 19.12.2026
     nav += ' <a href="catalog/spalnya/">Панели в спальню</a>'   # 22.12.2026
+    nav += ' <a href="catalog/gostinaya/">Панели в гостиную</a>'   # 24.12.2026
     if REVIEWS: nav += ' <a href="otzyvy/">Отзывы и наши работы</a>'
     h = re.sub(r"<!--ed:navx-->.*?<!--/ed:navx-->", lambda _: "<!--ed:navx-->%s<!--/ed:navx-->" % nav, h, flags=re.S)
     block = ""
@@ -1985,9 +2177,10 @@ LASTMOD_FILE = os.path.join(HERE, "lastmod.json")
 try: LASTMOD = json.load(open(LASTMOD_FILE, encoding="utf-8"))
 except (OSError, ValueError): LASTMOD = {}
 _VERQ = re.compile(r"[?&]v=[0-9A-Za-z]+")
+_VERJ = re.compile(r'"v": ?"\d{12}"')   # 24.12.2026: версия сборки в window.MB на страницах мебели — без неё каждая сборка ставила мебели сегодняшнюю дату
 def lastmod(u):
     p = u[len(BASE) + 1:]
-    try: h = hashlib.sha1(_VERQ.sub("", open(os.path.join(SITE, p + "index.html" if p == "" or p.endswith("/") else p), encoding="utf-8").read()).encode("utf-8")).hexdigest()
+    try: h = hashlib.sha1(_VERJ.sub("", _VERQ.sub("", open(os.path.join(SITE, p + "index.html" if p == "" or p.endswith("/") else p), encoding="utf-8").read())).encode("utf-8")).hexdigest()
     except OSError: return TODAY
     if LASTMOD.get(u, [None])[0] != h: LASTMOD[u] = [h, TODAY]
     return LASTMOD[u][1]
