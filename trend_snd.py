@@ -76,6 +76,10 @@ elif MODE == "galton":
             continue
         semi = PENTA[int((x + 1.0) * 7) % 5] + 12 * (int((x + 1.0) * 7) // 5)
         put(tone(note(semi, 523.25), 0.18, 0.05, decay=26, harm=((1, 1.0), (2.76, 0.25))), tf(fr) + rng.uniform(0, 0.03))
+    for e in E:
+        if e[1] == "bin":
+            put(tone(180.0 + 40 * rng.random(), 0.12, 0.10, decay=40, harm=((1, 1.0), (1.6, 0.3))), tf(e[0]))
+            put(click(0.06, f=1500, dur=0.02, decay=160), tf(e[0]))
 elif MODE == "fit":
     scale = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 26]
     for fr, kind, j, shape, last in E:
