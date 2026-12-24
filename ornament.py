@@ -2048,21 +2048,15 @@ if SNOW or SANTA:                                # украшения без ф�
                                     "Emission Color": (1.0, 0.75, 0.3, 1), "Emission Strength": 0.0})
             zt = ROWZ[-1] + ORN_R * float(A.get("bowz", "1.0"))
             bdx = float(A.get("bowdx", "0.062"))
-            for sx in (-1, 1):                       # петли банта: сплюснутые кольца, наклонены наружу
-                bpy.ops.mesh.primitive_torus_add(major_radius=0.06, minor_radius=0.016, location=(BX + sx * bdx, BY, zt + 0.045),
-                                                 rotation=(math.pi / 2, math.radians(sx * 38), 0))
-                lp = bpy.context.active_object
-                bpy.ops.object.shade_smooth()
-                lp.scale = (1.0, 1.0, 0.5)
-                lp.data.materials.append(m_bow)
-                # хвосты ленты: свисают от узла вниз-в стороны
-                bpy.ops.mesh.primitive_cube_add(size=1, location=(BX + sx * 0.05, BY - 0.005, zt - 0.02),
-                                                rotation=(0, math.radians(sx * -30), 0))
+            for sx in (-1, 1):                       # петли банта: сплюснутые «капли», наклонены наружу (как у банта колокола)
+                lp = ball((BX + sx * bdx, BY, zt + 0.035), 0.05, m_bow, 32)
+                lp.scale = (1.45, 0.45, 0.78)
+                lp.rotation_euler = (0, math.radians(sx * -22), 0)
+                bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.026, radius2=0.004, depth=0.15,
+                                                location=(BX + sx * 0.06, BY - 0.004, zt - 0.05), rotation=(0, math.radians(sx * -28), 0))
                 tl = bpy.context.active_object
-                tl.scale = (0.032, 0.006, 0.11)
-                bv_ = tl.modifiers.new("bev", "BEVEL")
-                bv_.width = 0.003
-                bv_.segments = 2
+                bpy.ops.object.shade_smooth()
+                tl.scale = (1.0, 0.35, 1.0)
                 tl.data.materials.append(m_bow)
             if A.get("bowknot", "1") == "1":
                 ball((BX, BY - 0.004, zt + 0.02), 0.026, m_bow, 24)
