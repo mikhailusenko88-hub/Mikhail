@@ -87,6 +87,21 @@ elif MODE == "fit":
                 put(tone(note(s_, 261.63), 2.6, 0.10, decay=1.8), t + 0.03)
         else:
             put(tone(note(scale[j % len(scale)], 392.0), 0.7, 0.12, decay=5.5), t + 0.01)
+elif MODE == "sort":
+    for e in E:
+        fr, kind = e[0], e[1]
+        t = tf(fr)
+        if kind == "drop":
+            c, k_to = e[3], e[4]
+            semi = PENTA[c % 5] + 12 * (c // 5) + 2 * (3 - k_to)          # цвет — нота, ниже в пробирке — чуть выше звук
+            put(tone(note(semi, 523.25), 0.5, 0.10, decay=9, harm=((1, 1.0), (2.76, 0.35), (5.4, 0.1))), t)   # стеклянный «дзынь»
+            put(click(0.12, f=3200, dur=0.02, decay=200), t)
+        elif kind == "done":
+            for i, s_ in enumerate((0, 4, 7, 12)):
+                put(tone(note(s_ + 2 * (e[4] - 1), 523.25), 0.9, 0.07, decay=4), t + 0.05 + 0.05 * i)
+        elif kind == "solved":
+            for s_ in (0, 4, 7, 12, 16, 19, 24):
+                put(tone(note(s_, 261.63), 2.8, 0.10, decay=1.6), t + 0.05)
 if "rev" in KW:                                    # обратный ход: мягкий «вжух» на всю длину
     a, b = [float(v) for v in KW["rev"].split("-")]
     t0, t1 = tf(a), tf(b)
