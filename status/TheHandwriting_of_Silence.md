@@ -1,26 +1,27 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-24 14:02 UTC
+Проверено: 2026-12-24 23:00 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-23 17:00 · 264 просм. · Всё успеть… а жить когда? | Leave Energy for Living #Shorts · k2M-_YF3Rhg
+- 2026-12-24 15:00 · 220 просм. · Когда день проходит тихо… · NckFDo4ywng
+- 2026-12-23 17:00 · 262 просм. · Всё успеть… а жить когда? | Leave Energy for Living #Shorts · k2M-_YF3Rhg
 - 2026-12-22 17:00 · 244 просм. · С кем можно не притворяться | People You Can Be Yourself With #Shorts · 7W0AEHMJcn4
-- 2026-12-21 17:00 · 146 просм. · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
+- 2026-12-21 17:00 · 145 просм. · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
 - 2026-12-20 17:00 · 1 просм. · У друга уборка… но он онлайн 😂 | Busy Cleaning #Shorts · UfdN2CkaXjM
 - 2026-12-19 17:00 · 0 просм. · Удалил доставку ради экономии 😂 | Saving Money #Shorts · t-Mt5pVC6f0
 - 2026-12-18 17:00 · 925 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
 - 2026-12-17 15:00 · 66 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - 2026-12-16 15:00 · 28 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
-- 2026-12-15 15:00 · 31 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
+- 2026-12-15 15:00 · 33 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
 - 2026-12-14 15:00 · 669 просм. · Никто не предупреждал, что взрослая жизнь такая! 😂 | Adulting #Shorts · oO65LWm6Ndc
 - 2026-12-13 15:00 · 110 просм. · Телефон умнее меня… и это уже пугает! 😂 | Digital Life Problems #Shorts · dDddEiOLdXs
 - 2026-12-12 15:00 · 6 просм. · Я просто кивнул… а ты уже всё решил? 😂 | Everyday Conversations #Shorts · nE2qcxH7U-M
 - 2026-12-11 15:00 · 60 просм. · Генеральная уборка пошла не по плану 😂 | Deep Cleaning #Shorts · On0-wTrMe8o
 - 2026-12-10 15:00 · 164 просм. · Ещё 15 минут! 😂 | Just 15 More Minutes #Shorts · ZsXU9GCpop0
-- 2026-12-09 15:00 · 930 просм. · Голосовое на 4 минуты 😂 | A 4-Minute Voice Message #Shorts · 5LDrNEiJYMM
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Когда день проходит тихо… · NckFDo4ywng
 - ? · Всё успеть… а жить когда? | Leave Energy for Living #Shorts · k2M-_YF3Rhg
 - ? · С кем можно не притворяться | People You Can Be Yourself With #Shorts · 7W0AEHMJcn4
 - ? · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
@@ -50,4 +51,3 @@
 - ? · Когда будущее манит, а прошлое не отпускает… 🥹 | Between Past & Future #Shorts · -MpYDyFQwWM
 - ? · Свободен, но не настолько! 😂 Когда друзья просят помочь #Shorts · BhRZ_rJut0A
 - ? · Повысили! 😂 Теперь делаю вид, что всё под контролем #Shorts · BsCnVGhvtBA
-- ? · Режим «Не беспокоить»… по жизни 😂 | Смешная переписка #Shorts · 0wD1Dm9mzSI
