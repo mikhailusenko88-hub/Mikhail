@@ -13,7 +13,8 @@
   "tr_grup_derbi",
   "tr_babaanne_instagram",
   "tr_es_ruya",
-  "tr_baba_harclik"
+  "tr_baba_harclik",
+  "tr_kayinvalide_dizi"
  ],
  "history": [
   {
@@ -155,6 +156,16 @@
    "title": "Babam: «Daha ayın 5'i!» 😅 Babamla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-24 17:28 МСК"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 3,
+   "key": "tr_kayinvalide_dizi",
+   "no": 15,
+   "link": "https://youtube.com/shorts/7xNG-JREx7g",
+   "title": "Kayınvalidem: «Beni hiç aramıyorsunuz» 🙈 Gelin ve Kayınvalide #shorts",
+   "pl": true,
+   "at": "2026-12-24 20:21 МСК"
   }
  ]
 }
