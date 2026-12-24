@@ -1,6 +1,5 @@
 # Снятые страницы
 
-- 01 200 https://dzen.ru/help/ru/requirements/spam.html (5813 симв.)
-- 02 200 https://dzen.ru/help/ru/requirements/rules.html (3854 симв.)
-- 03 200 https://dzen.ru/about/brands (9502 симв.)
-- 04 200 https://dzen.ru/help/ru/channel/article (8503 симв.)
+- 01 200 https://m.vk.ru/@vkvideoauthors-tips-about-video (5863 симв.)
+- 02 200 https://m.vk.ru/@vkvideonews-kak-publikovat-video-v-vk-video (5113 симв.)
+- 03 200 https://m.vk.ru/press/ai-video-segmentation (1870 симв.)

@@ -1,117 +1,105 @@
-URL: https://dzen.ru/help/ru/requirements/spam.html
+URL: https://m.vk.ru/@vkvideoauthors-tips-about-video
 КОД: 200
 ЗАГОЛОВКИ:
-Accept-Ranges: bytes
-Content-Encoding: identity,aws-chunked
-Content-Length: 66980
-Content-Type: text/html
-ETag: "2caf9200287593624491e6c5cc45ca91"
-Last-Modified: Wed, 23 Dec 2026 15:07:04 GMT
-x-amz-id-2: Ny5hcGkuczMua2M7MTc5ODA5MTYyNzM4MQ==
-x-amz-request-id: 3ae7d9d7583c5b0c
-x-amz-storage-class: UNKNOWN
-x-amz-version-id: 838bd780-fee2-11f1-86cd-29693ba532d9
-x-envoy-upstream-service-time: 18
-date: Thu, 24 Dec 2026 05:53:47 GMT
-server: envoy-lb7-prod
-connection: close
+Server: kittenx
+Date: Thu, 24 Dec 2026 05:55:55 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 582813
+Connection: close
+Cache-Control: no-store
+Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r0.mradx.ru https://r.mradx.net https://r.mradx.ru https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mradx.ru https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.mradx.ru https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://r.mradx.ru https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://r.mradx.ru https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
+Document-Policy: include-js-call-stacks-in-crash-reports
+Link: <https://api.vk.ru/>; rel=dns-prefetch
+Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
+Link: <https://r3.mail.ru/>; rel=dns-prefetch
+Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
+Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
+Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
+Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
+Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
+Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
+Set-Cookie: remixstid=639257074_einFEWzqSbbDdh6NvP7sUFtoIu5h0z3G0C7Z67iIFwD; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:55 GMT; Secure; SameSite=None
+Set-Cookie: remixstlid=9100622850075167177_Yr1M7RVjdtx9T0qRtzQuIKgAgphKOo2ceEAW5DhdfJD; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:55 GMT; Secure; SameSite=None
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixlang=0; expires=Wed, 29 Dec 2027 13:34:32 GMT; path=/; domain=.vk.ru
+Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
+Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixff=0; expires=Sun, 03 Jan 2027 05:55:55 GMT; path=/; domain=.vk.ru; secure
+Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Thu, 23 Dec 2027 23:31:37 GMT; path=/; domain=.vk.ru; secure
+X-Frame-Options: sameorigin
+X-Frontend-Release: 263032
+X-Powered-By: KPHP/7.4.128045
+X-Runtime-Kind: kphp
+X-Xss-Protection: 1; report=/xss_reports
+Strict-Transport-Security: max-age=15768000
+X-Frontend: front845310
+Access-Control-Expose-Headers: X-Frontend
+X-Trace-Id: 3KIXyygzwg9QYDOMboM7ETYDL2HJ6w
+Server-Timing: tid;desc="3KIXyygzwg9QYDOMboM7ETYDL2HJ6w",front;dur=319.755
 
-Спам 
- О Дзене 
- Юридические документы 
- Поддержка в почте 
- Поддержка в чате 
- Справка Дзена 
- Термины и определения 
- Модели показа контента 
- Требования Дзена 
- Служба поддержки 
- Сообщить о нарушении в Дзене 
- Авторам 
- Пользователям 
- Прогнозы 
- Дзен для медиа 
- Партнёрам Новостей в Дзене 
- Продвижение в Дзене 
- Спам 
- В этой статье :
- Ссылочный и поисковый спам 
- Автоматически сгенерированный контент 
- Контентный спам 
- Манипуляция чужим именем, брендом или организацией 
- Спам частичным контентом 
- Справка Дзена 
- Требования Дзена 
- Спам 
- Спам 
- Ссылочный и поисковый спам 
- Автоматически сгенерированный контент 
- Контентный спам 
- Манипуляция чужим именем, брендом или организацией 
- Спам частичным контентом 
- Спам в публикациях Дзена не представляет ценности для пользователей, а в некоторых случаях может им даже навредить. Мы выделяем следующие виды спама:
- ссылочный и поисковый спам ;
- автоматически сгенерированный контент ;
- контентный спам ;
- спам частичным контентом ;
- манипуляция чужим именем, брендом или организацией .
- Все виды спама являются серьёзным нарушением и запрещены в Дзене. Публикации каналов со спамом показываются подписчикам . Каналы и сайты с большим количеством спама недоступны на платформе.
- Ссылочный и поисковый спам Ссылочный и поисковый спам
- Поисковый спам — это публикации с оптимизаторскими текстами и SEO-ссылками, бесполезными для пользователей.
- Ссылочный спам — это ссылки, которые могут навредить пользователям. Публикации с таким спамом:
- ведут на посторонние ресурсы и не относятся к содержимому публикации;
- запугивают пользователя или манипулируют его вниманием, например обещают огромные скидки, которые вот-вот закончатся;
- ведут не на официальный сайт, а на сомнительную страницу, единственная цель которой — побудить пользователя что-то сделать, например купить товар, отправить свои данные кому-либо, срочно что-то посмотреть.
- Публикации с поисковым и ссылочным спамом показываются только подписчикам. Однако материалы со ссылками на подозрительные или запрещённые сайты могут быть заблокированы.
- Не все ссылки в публикациях Дзена запрещены: авторы могут размещать внешние ссылки на партнёрские или рекламные материалы. Важно, чтобы рекламный посыл не составлял единственную ценность публикации. Подробнее о создании и оформлении таких публикаций можно прочитать в разделе о нативной рекламе .
- Автоматически сгенерированный контент Автоматически сгенерированный контент
- В Дзене запрещён контент, который полностью или почти полностью создан автоматически, без участия автора. Как правило, он не несёт смысловой нагрузки для аудитории. К нему относятся:
- автоматические переводы с других языков без редактуры;
- автоматически сгенерированные тексты;
- автоматически сгенерированная озвучка видео и звуковые дорожки;
- повторяющиеся слова и фразы, не связанные друг с другом и не имеющие смысла;
- замена русских букв латинскими или иными, схожими по написанию.
- Контентный спам Контентный спам
- Контентный спам — это материалы, которые напоминают уникальный контент только внешне, но на самом деле не сообщают пользователю никакой новой или полезной информации и оставляют впечатление публикаций, созданных по шаблону. Это публикации, которые содержат сюжетные конструкции, повторяющиеся от одного материала к другому. Они часто эксплуатируют ситуации эмоционального напряжения: радость, умиление, ненависть, агрессию, недоумение, любопытство и так далее.
- Также некоторые авторы Дзена намеренно вводят пользователей в заблуждение и публикуют материалы, которые могут их обмануть. В Дзене запрещены информационные мистификации и публикации, основанные на недостоверных фактах.
- Контентный спам — это не обязательно тексты. Такие публикации могут содержать большие объёмы однотипных изображений, к примеру, статьи о жизни знаменитостей или фотоподборки с изображениями животных.
- Публикации с контентным спамом показываются только подписчикам канала.
- Манипуляция чужим именем, брендом или организацией Манипуляция чужим именем, брендом или организацией
- Дзен стремится поддерживать безопасную и прозрачную среду для всех пользователей. Нам важно, чтобы каналы не вводили пользователей в заблуждение, используя ложную информацию о том, что они связаны с официальными органами власти, учреждениями или брендами. В Дзене запрещён контент, который:
- имитирует или воспроизводит стилистику, логотипы и брендинг официальных органов власти, государственных учреждений или известных брендов, даже если они не заявляют о своём статусе как официальные;
- вводит пользователей в заблуждение, создавая впечатление, что он размещён официальными источниками или имеет их поддержку;
- содержит попытки выдать себя за третье лицо.
- Мы не хотим рекомендовать такие материалы в общей ленте, поэтому показываем их только подписчикам.
- Если нарушение серьёзное, Дзен может заблокировать публикацию или даже весь канал — они не будут видны никому, даже по прямой ссылке.
- Спам частичным контентом Спам частичным контентом
- Это спам публикациями с неполным содержанием или ограниченным доступом. Чтобы ознакомиться с такой публикацией до конца, пользователь должен перейти по ссылке на сторонние сайт, площадку и так далее. Иногда в таких публикациях встречается требование зарегистрироваться на другом портале или заплатить, чтобы дочитать статью или досмотреть видео.
- Каждая публикация должна быть полноценной и самостоятельной. Допустимо ссылаться на первоисточники, дополнительные справочные материалы, публикации других каналов. Главное условие — пользователь не должен покидать материал, чтобы дочитать его.
- Публикации с частичным контентом показываются только подписчикам , которые сознательно хотят видеть подобное в своей ленте.
- Написать в службу поддержки 
- Пользователи, которые подписываются на каналы, чтобы следить за их обновлениями в разделе Подписки
+Рекомендации для авторов VK Видео | ВКонтакте 
+ VK Видео для авторов 
+ Рекомендации для авторов VK Видео 
+ VK Видео для авторов · 8 апр 2022
+ Заполните информацию о ролике и следите за его оформлением 
+ Подберите название. Хороший заголовок должен дать понять, о чём пойдёт речь, но оставить интригу, чтобы хотелось узнать детали. Попробуйте использовать слова, по которым Вы сами бы искали свой ролик, — ведь именно от названия зависит, найдёт ли потенциальный зритель Ваше видео в поиске по каталогу. Стремитесь к лаконичности — длинная фраза может не отобразиться полностью. Также мы советуем не писать заголовок только заглавными буквами — это скорее оттолкнёт зрителей, чем привлечёт их внимание.
+ Сделайте интересное описание. Выберите несколько любопытных моментов и расскажите о них. Если зритель заинтересуется, то как минимум включит запись, а в лучшем случае — досмотрит видео до конца.
+ Также Вы можете добавить в описание ссылки на полезные материалы. Однако не злоупотребляйте внешними ресурсами — пользователи ВКонтакте не очень любят, когда им нужно переходить куда-то вовне.
+ Добавьте яркую обложку. Она может много рассказать пользователю о Вашем видео: например, какого оно качества и что в нём будет происходить. Вы можете выбрать обложку из нескольких автоматически созданных вариантов или загрузить собственное изображение в формате 16×9.
+ Если у Вас нет функции добавления собственной обложки, не волнуйтесь — это нормально для новых профилей или сообществ. Просто напишите в Поддержку ВКонтакте , расскажите о своём творчестве и попросите подключить эту возможность. Если всё в порядке, Вам помогут.
+ Помните, что изображения для обложек роликов не должны нарушать правила ВКонтакте, вводить пользователей в заблуждение или использоваться в рекламных целях.
+ Распределяйте выпуски по альбомам. Получатся тематические плейлисты — зрителям будет проще найти интересующий их видеоролик.
+ Создавайте оригинальные видео 
+ Публикуйте материалы, которые придумали, сняли и смонтировали именно Вы. Мы поощряем авторов, которые упорно трудятся над созданием и продвижением собственного творчества — такие работы получают высокий приоритет и чаще попадают в рекомендации. Также советуем не встраивать материалы с других ресурсов, а размещать их напрямую ВКонтакте — только такие видео смогут попасть в рекомендации каталога. Кроме того, они зачастую воспроизводятся автоматически, а значит, обращают на себя больше внимания пользователей и собирают больше просмотров.
+ Что касается материалов других авторов, то мы не рекомендуем перезаливать их. Копии собирают гораздо меньше просмотров, чем оригинальные видео, а ещё могут стать причиной жалоб правообладателей. Поэтому, если Вы хотите поделиться каким-либо роликом, найдите первоисточник ВКонтакте и прикрепите его к своей публикации. Обратите внимание, что размещение материалов других авторов без их разрешения и каких-либо существенных изменений может повредить распространению Ваших видео.
+ Следите за качеством 
+ Нечёткие кадры с пикселями и дефектами вряд ли понравятся зрителям, поэтому размещайте видео в разрешении не менее 720p, а лучше 1080p или 4К. Учитывайте, что максимальный размер загружаемого ролика — 256 гигабайт, а обработка файла высокого качества может занять некоторое время.
+ Помните, что качество — это не только про технические характеристики. Видео не должно быть похоже на слайд-шоу: с большим количеством фотографий и эффектов в стиле Power Point. Снимайте и монтируйте так, чтобы сюжет ролика быстро развивался, а видеоряд был динамичным, без скучных статичных кадров.
+ Заинтересовывайте одним видеорядом 
+ Видео, загруженные напрямую в VK, зачастую начинают проигрываться автоматически и без звука. Помните об этом при монтаже — и с первых же секунд старайтесь заинтересовать зрителей одним только видеорядом. Используйте субтитры, надписи и анимации, чтобы пользователь уловил суть ролика даже в тишине и захотел посмотреть его со звуком в полноэкранном режиме.
+ Завоёвывайте лояльность зрителей 
+ Старайтесь размещать ролики регулярно — тогда зрители будут ждать их и возвращаться. Чтобы поклонники не пропустили свежие выпуски, предложите им включить уведомления о Ваших новых записях.
+ Чтобы подписчиков и просмотров становилось больше, размещайте в VK эксклюзивные материалы и рассказывайте об этом на других ресурсах. Тогда зрителям будет понятно, почему им стоит следить за Вашим творчеством ещё и ВКонтакте.
+ Предлагайте зрителям оставлять комментарии и не забывайте отвечать на них — живое общение оценит не только поклонник, но и случайный посетитель. Следите за чистотой обсуждений — многочисленные оскорбления, спам и реклама могут оттолкнуть комментаторов. Но не стоит удалять все негативные отзывы: во-первых, подписчики это быстро заметят и точно не одобрят, во-вторых, критика может стать источником идей и вывести Ваше творчество на новый уровень.
+ Требования к видео 
+ Поддерживаются видеоролики разрешением до 4К размером до 256 гигабайт в следующих форматах: AVI, MP4, 3GP, MPEG, MOV, FLV, F4V, WMV, MKV, WEBM, VOB, RM, RMVB, M4V, MPG, OGV, TS, M2TS, MTS.
+ Рекомендуемый битрейт для видеороликов: 
+ Тип
+ Битрейт (24, 25, 30 кадров/секунду)
+ Битрейт (48, 50, 60 кадров/секунду)
+ 2160p (4К)
+ 35–45 Мбит/с 
+ 53–68 Мбит/с 
+ 1440p (2К) 
+ 16 Мбит/c
+ 24 Мбит/c
+ 1080p
+ 8 Мбит/c
+ 12 Мбит/c
+ 720p
+ 5 Мбит/c
+ 7,5 Мбит/c
+ 480p
+ 2,5 Мбит/c
+ 4 Мбит/c
+ 360p
+ 1 Мбит/c
+ 1,5 Мбит/c
+ Видеоролики должны соответствовать правилам ВКонтакте . В частности, не нарушать чьих-либо авторских прав, не содержать порнографических изображений несовершеннолетних, а также сцен жестокости или насилия.
+ Следуйте рекомендациям — и Ваши зрители будут получать ещё больше удовольствия от просмотра роликов. А обновлённая видеоплатформа поможет Вашим работам быстрее набирать популярность и находить преданных поклонников.
+ 130857 просмотров · 1586 поделились
+ 130857 просмотров
 
 ССЫЛКИ:
-../../
-./_resources/support-widget.css
-_assets/style/custom.css
-_bundle/app.css
-_bundle/vendor.css
-https://dzen.ru/
-https://dzen.ru/about
-https://dzen.ru/help/ru/troubleshooting/feedback.html
-https://dzen.ru/legal/ru/
-https://max.ru/support_dzen_bot
-ru/abuse/list.html
-ru/adv/adv.html
-ru/channel/index.html
-ru/glossary.html
-ru/index.html
-ru/models.html
-ru/monetization/native-ads.html
-ru/news/partners.html
-ru/predictions/index.html
-ru/requirements/rules.html
-ru/requirements/spam.html
-ru/troubleshooting/feedback.html
-ru/users/index.html
-ru/website/website-owners.html
+/@vkvideonews-create-stream-desktop-eng
+/@vkvideonews-monetizaciya-video-vkontakte-chto-nuzhno-znat
+/images/icons/favicons/fav_logo.ico?10
+/images/icons/pwa/apple/default.png?15
+/images/icons/pwa/favicon_32.png?12
+/manifest.webmanifest?ver=228
+/vkvideoauthors
+android-app://com.vkontakte.android/vkontakte/m.vk.com/@vkvideoauthors-tips-about-video
+https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
+https://vk.ru/@vkvideoauthors-tips-about-video
+https://vk.ru/support?act=new_partners
+https://vk.ru/terms
