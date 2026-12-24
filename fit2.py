@@ -69,7 +69,7 @@ try:
     sc.view_settings.look = A.get("look", "AgX - Punchy")
 except Exception:
     pass
-sc.view_settings.exposure = float(A.get("ev", "0"))
+sc.view_settings.exposure = float(A.get("ev", "-0.6"))
 
 
 def mat(name, rgb, rough=0.2, trans=0.0, coat=0.0, metal=0.0, emit=0.0, ior=1.45):
@@ -109,6 +109,27 @@ def marble(name, base, vein, scale=6.0, rough=0.12):
     return m
 
 
+def wood(name):
+    m, b = mat(name, (0.3, 0.16, 0.07), rough=0.45, coat=0.3)
+    nt = m.node_tree
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (20.0, 1.5, 20.0)
+    wv = nt.nodes.new("ShaderNodeTexWave")
+    wv.wave_type = "BANDS"
+    wv.inputs["Scale"].default_value = 3.0
+    wv.inputs["Distortion"].default_value = 7.0
+    wv.inputs["Detail"].default_value = 3.0
+    cr = nt.nodes.new("ShaderNodeValToRGB")
+    cr.color_ramp.elements[0].color = (0.06, 0.03, 0.012, 1)
+    cr.color_ramp.elements[1].color = (0.20, 0.10, 0.045, 1)
+    nt.links.new(tc.outputs["Object"], mp.inputs[0])
+    nt.links.new(mp.outputs[0], wv.inputs[0])
+    nt.links.new(wv.outputs["Fac"], cr.inputs[0])
+    nt.links.new(cr.outputs[0], b.inputs["Base Color"])
+    return m
+
+
 def box(name, size, loc, m, bevel=0.002, segs=3):
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
     o = bpy.context.active_object
@@ -136,21 +157,21 @@ elif MODE == "gifts":
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
-P = float(A.get("pitch", str(HD + 0.15)))   # шаг дыр по y = путь камеры за круг
+P = float(A.get("pitch", str(HD + 0.26)))   # шаг дыр по y = путь камеры за круг
 GAP = 0.0015                                # щель между кусочками
 WF = 0.9
 KS = range(-3, 5)                           # дыры от −3 до 4 (−: закрыты, 0: закрывается, +: пустые)
 
 # ---------------- пол ----------------
 if MODE == "tiles":
-    m_floor = marble("floor", (0.93, 0.92, 0.90), (0.35, 0.34, 0.33), scale=5.0)
+    m_floor = marble("floor", (0.90, 0.89, 0.87), (0.22, 0.21, 0.21), scale=5.0)
     m_pit = mat("pit", (0.02, 0.02, 0.025), rough=0.6)[0]
 elif MODE == "gifts":
-    m_floor = marble("floor", (0.12, 0.30, 0.20), (0.75, 0.62, 0.30), scale=4.0, rough=0.18)   # тёмно-зелёный мрамор с золотыми жилками
+    m_floor = marble("floor", (0.03, 0.13, 0.08), (0.85, 0.65, 0.25), scale=4.0, rough=0.15)   # тёмно-зелёный мрамор с золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
 else:
-    m_floor = marble("floor", (0.97, 0.86, 0.88), (0.80, 0.55, 0.62), scale=4.0)              # розовый мрамор
-    m_pit = mat("pit", (0.75, 0.75, 0.78), rough=0.25, metal=1.0)[0]                          # противень — металл
+    m_floor = wood("floor")                                                                    # стол тёмного ореха
+    m_pit = mat("pit", (0.25, 0.25, 0.27), rough=0.35, metal=1.0)[0]                          # противень — тёмный металл
 TH = 0.08                                    # толщина пола
 yl, yh = KS[0] * P - P / 2, KS[-1] * P + P / 2
 segs = []
@@ -189,7 +210,7 @@ def piece_mat(i):
         return mats[i]
     c = PAL[i % len(PAL)]
     if MODE == "tiles":
-        m = mat(f"glass{i}", c, rough=0.04, trans=0.85, coat=1.0, ior=1.5)[0]
+        m = mat(f"glass{i}", c, rough=0.04, trans=0.55, coat=1.0, ior=1.5, emit=0.08)[0]
     elif MODE == "gifts":
         m = mat(f"paper{i}", c, rough=0.35, coat=0.4)[0]
     else:
@@ -230,6 +251,9 @@ m_cream = mat("cream", (0.98, 0.96, 0.92), rough=0.35, coat=0.5)[0]
 m_berry = mat("berry", (0.85, 0.03, 0.06), rough=0.15, coat=1.0)[0]
 m_choc = mat("choc", (0.18, 0.08, 0.03), rough=0.25, coat=0.8)[0]
 m_mint = mat("mint", (0.35, 0.85, 0.55), rough=0.2, coat=0.8)[0]
+TOPS = [mat("ganache", (0.10, 0.04, 0.015), rough=0.12, coat=1.0)[0], mat("pinkcr", (0.95, 0.45, 0.60), rough=0.3, coat=0.6)[0],
+        mat("matcha", (0.45, 0.70, 0.25), rough=0.35, coat=0.4)[0], m_cream, mat("caramel", (0.80, 0.45, 0.12), rough=0.15, coat=1.0)[0],
+        mat("berrycr", (0.55, 0.12, 0.40), rough=0.3, coat=0.6)[0]]
 
 
 def make_piece(k, i, ix, iy):
@@ -256,7 +280,7 @@ def make_piece(k, i, ix, iy):
             bpy.ops.object.shade_smooth()
             kids.append(lp)
     else:                                     # торт: крем сверху и ягода/завиток
-        top = box(f"t{k}_{i}", (sx, sy, 0.006), (x, y, 0.0005), m_cream, bevel=0.0025, segs=4)
+        top = box(f"t{k}_{i}", (sx, sy, 0.006), (x, y, 0.0005), TOPS[i % len(TOPS)], bevel=0.0025, segs=4)
         bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=0.011, location=(x, y, 0.012))
         be = bpy.context.active_object
         be.data.materials.append([m_berry, m_choc, m_mint][i % 3])
@@ -294,14 +318,17 @@ for k in KS:
             if k >= 1:
                 o.location = (x, y, 0.6)      # над кадром — не видно
                 continue
-            h0 = 0.45 + 0.04 * (i % 3)
+            h0 = float(A.get("h0", "0.26")) + 0.02 * (i % 3)
             rz0 = math.radians(rng.uniform(-25, 25))
             o.rotation_mode = "XYZ"
             o.location = (x, y, h0)
             o.rotation_euler = (math.radians(rng.uniform(-10, 10)), math.radians(rng.uniform(-10, 10)), rz0)
             o.keyframe_insert("location", frame=1)
             o.keyframe_insert("rotation_euler", frame=1)
-            fall = 12
+            fall = 9
+            o.scale = (0.001, 0.001, 0.001)
+            o.keyframe_insert("scale", frame=1)
+            o.keyframe_insert("scale", frame=tl - fall - 1)
             for f, zz, rot, sxy, sz in ((tl - fall, h0, 1.0, 1.0, 1.0), (tl, zf, 0.0, 1.0, 1.0), (tl + 2, zf - 0.002, 0.0, 1.06, 0.88),
                                          (tl + 5, zf + 0.001, 0.0, 0.98, 1.03), (tl + 8, zf, 0.0, 1.0, 1.0)):
                 o.location = (x, y, zz)
@@ -338,8 +365,8 @@ sc.world = w
 w.use_nodes = True
 w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.03, 0.03, 0.035, 1)
 w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
-LIGHTS = [area("key", (-0.5, -0.4, 0.9), (0, 0, 0), 0.8, float(A.get("kpow", "60")), (1.0, 0.96, 0.9)),
-          area("fill", (0.6, -0.2, 0.6), (0, 0, 0), 1.0, float(A.get("fpow", "25")), (0.9, 0.95, 1.0)),
+LIGHTS = [area("key", (-0.7, -0.2, 0.55), (0, 0, 0), 0.5, float(A.get("kpow", "70")), (1.0, 0.94, 0.86)),
+          area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
 cd_ = bpy.data.cameras.new("cam")
 cd_.lens = float(A.get("lens", "26"))
@@ -350,8 +377,8 @@ cd_.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd_)
 sc.collection.objects.link(cam)
 sc.camera = cam
-PITCH = math.radians(float(A.get("pitch_deg", "52")))
-DIST = float(A.get("dist", "0.75"))
+PITCH = math.radians(float(A.get("pitch_deg", "55")))
+DIST = float(A.get("dist", "0.48"))
 TY0 = float(A.get("ty0", "0.03"))
 for f, yy in ((1, TY0), (T + 1, TY0 + P)):
     tgt = Vector((0, yy, 0))
