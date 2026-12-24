@@ -214,7 +214,8 @@
    "season": "2026-W47",
    "new_pending": [
     "Kogon",
-    "Yangiyoʻl"
+    "Yangiyoʻl",
+    "Qoʻngʻirot"
    ],
    "final_season": "2026-W46",
    "champions": [
@@ -309,7 +310,8 @@
    ],
    "extra": [
     "Kogon",
-    "Yangiyoʻl"
+    "Yangiyoʻl",
+    "Qoʻngʻirot"
    ]
   },
   "cars": {
@@ -2643,6 +2645,16 @@
    "link": "https://youtube.com/shorts/_4X-g0GgvH0",
    "title": "Xotinim: «Oyim 2 kunga keladilar» 1-qism 😁 Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 3,
+   "league": "chat",
+   "no": 72,
+   "final": false,
+   "link": "https://youtube.com/shorts/oUaO3I0uDfw",
+   "title": "«Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3272,7 +3284,12 @@
   "Ugy1gH34h4cO5E3O0n14AaABAg",
   "UgzyZpIAEAuDxH57QMR4AaABAg",
   "UgwvAMpL0PMEaX5jQWV4AaABAg",
-  "UgxxfpNHJtfPrt2zlT14AaABAg"
+  "UgxxfpNHJtfPrt2zlT14AaABAg",
+  "UgySCrvv07qGADnt0bJ4AaABAg",
+  "UgwWZaBQ00EnvkTfCh14AaABAg",
+  "UgwbJka_SLih3jgj8Mx4AaABAg",
+  "Ugw0f5SIXLcJzGZnFNR4AaABAg",
+  "UgwsJTAhNnaj7ReEgRZ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4025,7 +4042,8 @@
   "uz_kuyov_televizor",
   "uz_buvi_caps",
   "uz_xotin_taom",
-  "uz_s_mushuk_1"
+  "uz_s_mushuk_1",
+  "uz_uka_ps"
  ],
  "long_done": [
   "toy_1"
@@ -4048,5 +4066,8 @@
    "title": "Eng kulgili oilaviy yozishmalar — TOP 9 😂 | Oila chati",
    "at": "2026-12-12 16:00"
   }
+ ],
+ "series_pl": [
+  "uz_s_mushuk_1"
  ]
 }

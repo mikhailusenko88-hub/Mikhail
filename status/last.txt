@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-24 слот 2: переписка №71 uz_s_mushuk_1 https://youtube.com/shorts/_4X-g0GgvH0, за 57 с
+ВЫЛОЖЕНО 2026-12-24 слот 3: переписка №72 uz_uka_ps https://youtube.com/shorts/oUaO3I0uDfw, за 60 с
 
 {
- "title": "Xotinim: «Oyim 2 kunga keladilar» 1-qism 😁 Переписка с женой #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, oyim ertaga keladilar. 2 kunga\n— Yaxshi, kutib olamiz 🙂\n— Faqat… 3 ta chamadon bilan 😅\n— 2 kunga 3 ta chamadon?\n— Bittasida sovgʻalar, bittasida idishlar\n— Uchinchisida-chi?\n— Mushuk 👀\n— Qanaqa mushuk?!\n— Oyim mushuksiz uxlay olmaydilar 😍\n— Bizda-ku 30 kilolik it bor… 😅\n\nПереписка (перевод):\n— Джасур, мама завтра приезжает. На 2 дня\n— Хорошо, встретим 🙂\n— Только… с 3 чемоданами 😅\n— На 2 дня 3 чемодана?\n— В одном подарки, в другом посуда\n— А в третьем?\n— Кошка 👀\n— Какая кошка?!\n— Мама без кошки не может спать 😍\n— У нас же пёс на 30 килограммов… 😅\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nUkam bilan yozishma 🙂\n\n— Aka, Yangi yilga menga PlayStation olib berasizmi?\n— Baholaring qanday?\n— …\n— Yangi yildan keyin yaxshi boʻladi 🙂\n— Unda PlayStation ham Yangi yildan keyin 🙂\n\nПереписка (перевод):\n— Брат, купишь мне на Новый год PlayStation?\n— Как оценки?\n— …\n— После Нового года станут хорошими 🙂\n— Тогда и PlayStation после Нового года 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,15 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:34 режим publish, событие workflow_dispatch
-16:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:06 комментарии: роликов просмотрено: 15, комментариев: 129
-16:36:06 комментариев новых: 4, просьб: 0
-16:36:08   переписка uz_s_mushuk_1: 10 сообщений, ролик 24.7 с
-16:36:28 переписка uz_s_mushuk_1 отрендерена за 22 с
-16:36:28 переписка №71: uz_s_mushuk_1 (chat/uz_s_mushuk_1.mp4, 2.5 МБ)
-16:36:30 YouTube: https://youtube.com/shorts/_4X-g0GgvH0
-16:36:31 в плейлисте
-16:36:31 статус: public uploaded
+19:40:41 режим publish, событие workflow_dispatch
+19:40:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:41:18 комментарии: роликов просмотрено: 15, комментариев: 114
+19:41:18 из комментария добавлен: Qoʻngʻirot (cities)
+19:41:18 комментариев новых: 5, просьб: 1
+19:41:20   переписка uz_uka_ps: 5 сообщений, ролик 14.6 с
+19:41:35 переписка uz_uka_ps отрендерена за 17 с
+19:41:35 переписка №72: uz_uka_ps (chat/uz_uka_ps.mp4, 2.6 МБ)
+19:41:38 YouTube: https://youtube.com/shorts/oUaO3I0uDfw
+19:41:39 в плейлисте
+19:41:39 статус: public uploaded
+19:41:41 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_1 — в плейлисте

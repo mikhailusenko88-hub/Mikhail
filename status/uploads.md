@@ -162,3 +162,4 @@
 | 2026-12-24 | 4 | chat №69 | uz_buvi_caps | https://youtube.com/shorts/DMQccGY-X50 | public |
 | 2026-12-24 | 1 | chat №70 | uz_xotin_taom | https://youtube.com/shorts/8Gy9rdVgLR4 | public |
 | 2026-12-24 | 2 | chat №71 | uz_s_mushuk_1 | https://youtube.com/shorts/_4X-g0GgvH0 | public |
+| 2026-12-24 | 3 | chat №72 | uz_uka_ps | https://youtube.com/shorts/oUaO3I0uDfw | public |

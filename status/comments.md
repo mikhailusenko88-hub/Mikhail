@@ -1,5 +1,6 @@
 | когда | гонка | что | итог | комментарий |
 |---|---|---|---|---|
+| 12-24 19:41 | cities | Qoʻngʻirot | ДОБАВЛЕН | Yozmoqda deydi ku oshanda javobsiz qongiroq deyabdi😂 |
 | 12-24 09:36 | cities | Kogon | уже есть | Farosat yetme qoganmi |
 | 12-17 09:36 | cities | Yangiyoʻl | ДОБАВЛЕН | Афсуски ота онасиникида янги йил кутишни орзу килиб, кайнона |
 | 12-14 13:36 | cities | Kogon | ДОБАВЛЕН | Xotini manga oʻxsharkanda koʻchaga quloq qoʻyib qoʻygan😂 |
