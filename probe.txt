@@ -1,5 +1,5 @@
-# 2026-12-25 03:35 МСК — perfect fit v3 (pft3, pfg3, pfc3) + десерты v2: рулеты (шоколадный, радужный, клубничный, леденец), сочнее цвет — dsp2
-pft3 py=fit2.py mode=tiles frames=1,100,200,240 res=540x960 samples=16
-pfg3 py=fit2.py mode=gifts frames=1,100,200,240 res=540x960 samples=16
-pfc3 py=fit2.py mode=cake frames=1,100,200,240 res=540x960 samples=16
-dsp2 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.4 glow=0.35 frames=125,260,390,520 res=540x960 samples=16
+# 2026-12-25 04:05 МСК — H91 perfect fit v4: камера стоит, пока дыра закрывается, и переезжает в конце круга; десерты dsp3 (повтор: Blender упал)
+pft4 py=fit2.py mode=tiles frames=1,120,200,225,240 res=540x960 samples=16
+pfg4 py=fit2.py mode=gifts frames=1,120,200,225,240 res=540x960 samples=16
+pfc4 py=fit2.py mode=cake frames=1,120,200,225,240 res=540x960 samples=16
+dsp3 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.4 glow=0.35 frames=125,260,390,520 res=540x960 samples=16

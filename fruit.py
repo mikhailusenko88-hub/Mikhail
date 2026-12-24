@@ -34,15 +34,18 @@ GAP = float(A.get("gap", "0.20"))
 GLOW = float(A.get("glow", "0.25"))
 rng = random.Random(int(A.get("seed", "89")))
 
-if "range" in A and A.get("one") != "1":
+if ("range" in A or "frames" in A) and A.get("one") != "1":
     # каждый кадр — в своём процессе Blender: на GitHub Blender 4.2 иногда падает (segfault) после нескольких кадров подряд
     import os
     import subprocess
-    s0, e0 = map(int, A["range"].split("-"))
-    e0 = min(e0, NF)
-    base = [a for a in sys.argv[sys.argv.index("--") + 1:] if not a.startswith("range=")]
+    if "range" in A:
+        s0, e0 = map(int, A["range"].split("-"))
+        FL = list(range(s0, min(e0, NF) + 1))
+    else:
+        FL = [int(v) for v in A["frames"].split(",")]
+    base = [a for a in sys.argv[sys.argv.index("--") + 1:] if not a.startswith(("range=", "frames="))]
     bad = []
-    for f in range(s0, e0 + 1):
+    for f in FL:
         dst = OUT / f"f_{f:04d}.jpg"
         for attempt in range(3):
             if dst.exists():

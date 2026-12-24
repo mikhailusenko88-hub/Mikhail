@@ -97,11 +97,11 @@ def marble(name, base, vein, scale=6.0, rough=0.3):
     nz.inputs["Detail"].default_value = 8
     nz.inputs["Distortion"].default_value = 4.0
     rp = nt.nodes.new("ShaderNodeValToRGB")
-    rp.color_ramp.elements[0].position = 0.47
+    rp.color_ramp.elements[0].position = 0.455
     rp.color_ramp.elements[0].color = (*base, 1)
     e = rp.color_ramp.elements.new(0.5)
     e.color = (*vein, 1)
-    rp.color_ramp.elements[1].position = 0.53
+    rp.color_ramp.elements[1].position = 0.545
     rp.color_ramp.elements[1].color = (*base, 1)
     nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
     nt.links.new(nz.outputs["Fac"], rp.inputs[0])
@@ -114,12 +114,12 @@ def wood(name):
     nt = m.node_tree
     tc = nt.nodes.new("ShaderNodeTexCoord")
     mp = nt.nodes.new("ShaderNodeMapping")
-    mp.inputs["Scale"].default_value = (20.0, 1.5, 20.0)
+    mp.inputs["Scale"].default_value = (6.0, 1.0, 6.0)
     wv = nt.nodes.new("ShaderNodeTexWave")
     wv.wave_type = "BANDS"
     wv.inputs["Scale"].default_value = 3.0
-    wv.inputs["Distortion"].default_value = 7.0
-    wv.inputs["Detail"].default_value = 3.0
+    wv.inputs["Distortion"].default_value = 10.0
+    wv.inputs["Detail"].default_value = 4.0
     cr = nt.nodes.new("ShaderNodeValToRGB")
     cr.color_ramp.elements[0].color = (0.06, 0.03, 0.012, 1)
     cr.color_ramp.elements[1].color = (0.20, 0.10, 0.045, 1)
@@ -164,7 +164,7 @@ KS = range(-3, 5)                           # дыры от −3 до 4 (−: з
 
 # ---------------- пол ----------------
 if MODE == "tiles":
-    m_floor = marble("floor", (0.86, 0.85, 0.83), (0.18, 0.17, 0.17), scale=3.0)
+    m_floor = marble("floor", (0.85, 0.82, 0.78), (0.30, 0.27, 0.24), scale=2.2)
     m_pit = mat("pit", (0.02, 0.02, 0.025), rough=0.6)[0]
 elif MODE == "gifts":
     m_floor = marble("floor", (0.03, 0.13, 0.08), (0.85, 0.65, 0.25), scale=4.0, rough=0.15)   # тёмно-зелёный мрамор с золотыми жилками
@@ -377,10 +377,11 @@ cd_.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd_)
 sc.collection.objects.link(cam)
 sc.camera = cam
-PITCH = math.radians(float(A.get("pitch_deg", "66")))
-DIST = float(A.get("dist", "0.72"))
+PITCH = math.radians(float(A.get("pitch_deg", "62")))
+DIST = float(A.get("dist", "0.85"))
 TY0 = float(A.get("ty0", "0.03"))
-for f, yy in ((1, TY0), (T + 1, TY0 + P)):
+GL = int(A.get("glide", "42"))                     # камера стоит, пока дыра закрывается, и плавно переезжает к следующей в конце круга
+for f, yy in ((1, TY0), (T + 1 - GL, TY0), (T + 1, TY0 + P)):
     tgt = Vector((0, yy, 0))
     cam.location = tgt + Vector((0, -DIST * math.cos(PITCH), DIST * math.sin(PITCH)))
     cam.rotation_euler = (tgt - cam.location).to_track_quat("-Z", "Y").to_euler()
@@ -395,7 +396,8 @@ for f, yy in ((1, TY0), (T + 1, TY0 + P)):
 for ob in [cam] + LIGHTS:
     for fc in ob.animation_data.action.fcurves:
         for kp in fc.keyframe_points:
-            kp.interpolation = "LINEAR"
+            kp.interpolation = "SINE" if abs(kp.co[0] - (T + 1 - GL)) < 0.5 else "LINEAR"
+            kp.easing = "EASE_IN_OUT"
 
 json.dump({"events": EVENTS, "loop": T, "mode": MODE, "n": N}, open(OUT / "events.json", "w"))
 if "range" in A:
