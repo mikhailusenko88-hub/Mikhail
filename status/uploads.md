@@ -44,3 +44,4 @@
 | 2026-12-23 | 1 | №44 | hi_y_project | https://youtube.com/shorts/01ViGyEEqaU | public |
 | 2026-12-23 | 2 | №45 | hi_y_dp | https://youtube.com/shorts/aVROsTdOX4w | public |
 | 2026-12-23 | 3 | №46 | hi_y_kuchnahi | https://youtube.com/shorts/52vVBF1hnFc | public |
+| 2026-12-24 | 1 | №47 | hi_y_pass | https://youtube.com/shorts/Cfh4YW4YCsA | public |

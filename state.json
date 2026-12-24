@@ -462,6 +462,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-23 19:01 МСК"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 1,
+   "key": "hi_y_pass",
+   "no": 47,
+   "link": "https://youtube.com/shorts/Cfh4YW4YCsA",
+   "title": "Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "",
+   "at": "2026-12-24 09:31 МСК"
   }
  ],
  "chat_done": [
@@ -510,6 +521,7 @@
   "hi_y_late",
   "hi_y_project",
   "hi_y_dp",
-  "hi_y_kuchnahi"
+  "hi_y_kuchnahi",
+  "hi_y_pass"
  ]
 }
