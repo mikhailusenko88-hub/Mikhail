@@ -34,6 +34,29 @@ GAP = float(A.get("gap", "0.20"))
 GLOW = float(A.get("glow", "0.25"))
 rng = random.Random(int(A.get("seed", "89")))
 
+if "range" in A and A.get("one") != "1":
+    # каждый кадр — в своём процессе Blender: на GitHub Blender 4.2 иногда падает (segfault) после нескольких кадров подряд
+    import os
+    import subprocess
+    s0, e0 = map(int, A["range"].split("-"))
+    e0 = min(e0, NF)
+    base = [a for a in sys.argv[sys.argv.index("--") + 1:] if not a.startswith("range=")]
+    bad = []
+    for f in range(s0, e0 + 1):
+        dst = OUT / f"f_{f:04d}.jpg"
+        for attempt in range(3):
+            if dst.exists():
+                break
+            r = subprocess.run([bpy.app.binary_path, "-b", "--factory-startup", "--python-exit-code", "1", "-P", os.path.abspath(__file__),
+                                "--", *base, f"frames={f}", "one=1"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            tail = [ln for ln in r.stdout.splitlines() if ln.startswith(("Time:", "кадр", "Error", "Traceback")) or "Segmentation" in ln]
+            print(f"кадр {f} попытка {attempt + 1} код {r.returncode}", *tail[-3:], sep="\n  ", flush=True)
+        if not dst.exists():
+            bad.append(f)
+    print("не вышли кадры:", bad if bad else "нет", flush=True)
+    sys.stdout.flush()
+    os._exit(1 if bad else 0)
+
 sc = bpy.context.scene
 for o in list(bpy.data.objects):
     bpy.data.objects.remove(o, do_unlink=True)
