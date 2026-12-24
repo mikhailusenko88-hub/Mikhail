@@ -301,8 +301,8 @@ wv.inputs["Scale"].default_value = 3.0
 wv.inputs["Distortion"].default_value = 7.0
 wv.inputs["Detail"].default_value = 3.0
 cr = g.N.new("ShaderNodeValToRGB")
-cr.color_ramp.elements[0].color = (0.10, 0.05, 0.022, 1)
-cr.color_ramp.elements[1].color = (0.26, 0.14, 0.06, 1)
+cr.color_ramp.elements[0].color = (0.045, 0.022, 0.010, 1)
+cr.color_ramp.elements[1].color = (0.13, 0.066, 0.028, 1)
 g.L.new(tc.outputs["Object"], mp.inputs[0])
 g.L.new(mp.outputs[0], wv.inputs[0])
 g.L.new(wv.outputs["Fac"], cr.inputs[0])
@@ -316,7 +316,7 @@ bv.width = 0.006
 bv.segments = 3
 bpy.ops.mesh.primitive_plane_add(size=30, location=(XL / 2, 0, -0.0221))
 tab = bpy.context.active_object
-tab.data.materials.append(principled("table", tuple(float(v) for v in A.get("tablec", "0.08,0.06,0.05").split(",")), rough=0.5)[0])
+tab.data.materials.append(principled("table", tuple(float(v) for v in A.get("tablec", "0.03,0.022,0.018").split(",")), rough=0.5)[0])
 # боке гирлянды: светящиеся шарики далеко сзади
 NB_ = int(A.get("nbokeh", "90"))
 if NB_:
@@ -446,6 +446,9 @@ for (hf, x, y, top) in KNIFE:
         knife.keyframe_insert("location", frame=f)
         EASE[round(f, 3)] = ip
     prev_end = hf + 1.5
+knife.location = (KNIFE[-1][1] + off, KNIFE[-1][2] - 0.0009, HIGH)      # после последнего разреза нож уходит вверх
+knife.keyframe_insert("location", frame=prev_end + 6)
+EASE[round(prev_end, 3)] = ("QUAD", "EASE_OUT")
 for fc in knife.animation_data.action.fcurves:
     for kp in fc.keyframe_points:
         ip = EASE.get(round(kp.co[0], 3), ("LINEAR", "AUTO"))
@@ -467,7 +470,7 @@ def area(name, loc, target, size, power, color=(1, 1, 1)):
 
 
 key = area("key", (-0.30, -0.40, 0.45), (0, 0, 0.03), 0.30, float(A.get("kpow", "30")), (1.0, 0.95, 0.88))
-rim = area("rim", (0.18, 0.40, 0.12), (0, 0, 0.04), 0.35, float(A.get("rpow", "90")), (1.0, 0.85, 0.65))
+rim = area("rim", (0.15, 0.35, 0.30), (0, 0, 0.04), 0.35, float(A.get("rpow", "70")), (1.0, 0.85, 0.65))
 kick = area("kick", (0.35, -0.10, 0.20), (0, 0, 0.04), 0.25, float(A.get("kkpow", "20")), (0.85, 0.92, 1.0))
 top = area("top", (0.0, -0.05, 0.6), (0, 0, 0.0), 0.8, float(A.get("tpow", "8")))
 for L in (key, rim, top, kick):                                  # свет едет вместе с камерой
