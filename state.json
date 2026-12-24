@@ -12,7 +12,8 @@
   "tr_anne_sinav",
   "tr_grup_derbi",
   "tr_babaanne_instagram",
-  "tr_es_ruya"
+  "tr_es_ruya",
+  "tr_baba_harclik"
  ],
  "history": [
   {
@@ -144,6 +145,16 @@
    "title": "Zeynep: «Seninle konuşmuyorum» 😠 Eşimle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-24 12:21 МСК"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": 2,
+   "key": "tr_baba_harclik",
+   "no": 14,
+   "link": "https://youtube.com/shorts/0KtDAC9wXds",
+   "title": "Babam: «Daha ayın 5'i!» 😅 Babamla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-24 17:28 МСК"
   }
  ]
 }

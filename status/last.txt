@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-24 слот 1: переписка №13 tr_es_ruya https://youtube.com/shorts/3a86LL2CFYk, за 32 с
+ВЫЛОЖЕНО 2026-12-24 слот 2: переписка №14 tr_baba_harclik https://youtube.com/shorts/0KtDAC9wXds, за 25 с
 
 {
- "title": "Zeynep: «Seninle konuşmuyorum» 😠 Eşimle Mesajlaşma #shorts",
- "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, seninle konuşmuyorum 😠\n— Ne yaptım?\n— Rüyamda başka bir kızla yemek yiyordun\n— Aşkım, o bir rüya!\n— Rüyamda bile beni çağırmadın 😠\n— Bu akşam nereye istersen oraya gidelim 😍\n— Rüyadaki restorana 🙂\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam: «Daha ayın 5'i!» 😅 Babamla Mesajlaşma #shorts",
+ "description": "Babam ile mesajlaşma 🙂\n\n— Baba, harçlığım bitti 😅\n— Daha ayın 5'i!\n— Ben senin yaşındayken 50 lirayla bir ay geçirirdim\n— Baba, o zaman ekmek 25 kuruştu\n— ...\n— Haklısın. 100 lira yolladım 🙂\n— Baba, 100 lira 4 simit 😅\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:37 режим publish, событие workflow_dispatch
-12:20:37 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:41   переписка tr_es_ruya: 7 сообщений, ролик 21.1 с
-12:21:02 переписка №13 tr_es_ruya отрендерена за 25 с (1.7 МБ)
-12:21:04 YouTube: https://youtube.com/shorts/3a86LL2CFYk
-12:21:08 в плейлисте
-12:21:08 статус: public uploaded
+17:28:22 режим publish, событие workflow_dispatch
+17:28:22 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:28:25   переписка tr_baba_harclik: 7 сообщений, ролик 19.9 с
+17:28:45 переписка №14 tr_baba_harclik отрендерена за 22 с (1.6 МБ)
+17:28:46 YouTube: https://youtube.com/shorts/0KtDAC9wXds
+17:28:47 в плейлисте
+17:28:47 статус: public uploaded
