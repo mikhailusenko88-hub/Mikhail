@@ -31,7 +31,7 @@ HIT = [F0 + b * 60 / BPM * FPS for b in BEATS]            # кадр касан�
 NF = int(A.get("end", str(int(HIT[-1] + 60))))
 NB = 5
 COLS = [(0.85, 0.02, 0.04), (1.0, 0.32, 0.0), (1.0, 0.78, 0.02), (0.10, 0.70, 0.08), (0.03, 0.25, 0.95)]
-DXX, DY = float(A.get("dx", "0.034")), float(A.get("dy", "0.085"))   # мишки по диагонали: дальний — выше в кадре (портрет)
+DXX, DY = float(A.get("dx", "0.092")), float(A.get("dy", "0.0"))     # мишки в ряд (dy>0 — по диагонали)
 
 
 def bpos(i):
@@ -53,12 +53,12 @@ sc.render.fps = FPS
 sc.frame_start, sc.frame_end = 1, NF
 sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 94
-sc.view_settings.view_transform = "AgX"
+sc.view_settings.view_transform = "Standard"
 try:
-    sc.view_settings.look = "AgX - Medium High Contrast"
+    sc.view_settings.look = "Medium High Contrast"
 except Exception:
     pass
-sc.view_settings.exposure = float(A.get("ev", "-0.6"))
+sc.view_settings.exposure = float(A.get("ev", "-1.2"))
 
 
 def mat(name, rgb, rough=0.3, metal=0.0, trans=0.0, coat=0.0, sss=0.0, emit=0.0):
@@ -96,7 +96,15 @@ floor.collision.thickness_outer = 0.002
 # задник-циклорама: плавный изгиб пола вверх за мишками
 bpy.ops.mesh.primitive_plane_add(size=6, location=(0, 0.9, 1.5), rotation=(math.radians(90), 0, 0))
 bk = bpy.context.active_object
-bk.data.materials.append(mat("back", tuple(float(v) for v in A.get("backc", "0.98,0.72,0.82").split(",")), rough=0.6))
+bk.data.materials.append(mat("back", tuple(float(v) for v in A.get("backc", "0.55,0.30,0.45").split(",")), rough=0.6))
+
+
+rngb = np.random.default_rng(4)
+for k in range(46):                                      # мягкие огоньки далеко позади — боке
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=0.012, location=(rngb.uniform(-0.6, 0.6), rngb.uniform(0.7, 0.85), rngb.uniform(0.1, 1.1)))
+    bl = bpy.context.active_object
+    bl.data.materials.append(mat(f"bk{k}", [(1.0, 0.85, 0.5), (1.0, 0.5, 0.7), (0.6, 0.8, 1.0)][k % 3], emit=12.0))
+    bl.visible_shadow = False
 
 
 # ---------------- мишка: метаболы → сетка → ткань с давлением ----------------
@@ -149,10 +157,13 @@ BEARS = []
 for i in range(NB):
     o, vol = bear_mesh(f"bear{i}")
     o.location = (*bpos(i), 0.0015)
-    o.data.materials.append(mat(f"gum{i}", COLS[i], rough=0.12, trans=float(A.get("trans", "0.35")), coat=0.8,
-                                sss=float(A.get("sss", "0.6"))))
+    o.data.materials.append(mat(f"gum{i}", COLS[i], rough=0.10, trans=float(A.get("trans", "0.25")), coat=1.0,
+                                sss=float(A.get("sss", "0.5"))))
+    vg = o.vertex_groups.new(name="pin")                   # ножки прикреплены к столу: после пресса мишка не падает
+    vg.add([v.index for v in o.data.vertices if v.co.z < BH * float(A.get("pinh", "0.06"))], 1.0, "REPLACE")
     md = o.modifiers.new("cloth", "CLOTH")
     s = md.settings
+    s.vertex_group_mass = "pin"
     s.quality = int(A.get("cq", "10"))
     s.mass = float(A.get("vm", "0.002"))
     s.air_damping = 0.5
@@ -191,14 +202,14 @@ SQ = float(A.get("squash", "0.42"))                         # до какой в
 PRESS = []
 for i in range(NB):
     x, y = bpos(i)
-    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.034, depth=0.016, location=(x, y - 0.002, PZ_UP + 0.008))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.040, depth=0.014, location=(x, y - 0.002, PZ_UP + 0.008))
     pad = bpy.context.active_object
     bpy.ops.object.shade_smooth()
     pad.data.materials.append(padm)
     bv = pad.modifiers.new("bev", "BEVEL")
     bv.width = 0.003
     bv.segments = 3
-    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.008, depth=1.0, location=(x, y - 0.002, PZ_UP + 0.016 + 0.5))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.006, depth=1.0, location=(x, y - 0.002, PZ_UP + 0.016 + 0.5))
     rod = bpy.context.active_object
     bpy.ops.object.shade_smooth()
     rod.data.materials.append(chrome)
@@ -245,7 +256,7 @@ area("key", (-0.5, -0.7, 0.9), (0, 0, 0.06), 0.6, float(A.get("kpow", "60")), (1
 area("rim", (0.4, 0.6, 0.5), (0, 0, 0.08), 0.5, float(A.get("rpow", "45")), (0.9, 0.95, 1.0))
 area("top", (0.0, -0.1, 1.2), (0, 0, 0.0), 0.8, float(A.get("tpow", "35")))
 cd = bpy.data.cameras.new("cam")
-cd.lens = float(A.get("lens", "48"))
+cd.lens = float(A.get("lens", "42"))
 cd.sensor_fit = "VERTICAL"
 cd.sensor_height = 24
 cd.dof.use_dof = True
@@ -253,8 +264,8 @@ cd.dof.aperture_fstop = float(A.get("fstop", "5.6"))
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-cam.location = (float(A.get("camx", "-0.10")), -float(A.get("camd", "0.80")), float(A.get("camz", "0.42")))
-tgt = Vector((0, 0.03, float(A.get("tgz", "0.08"))))
+cam.location = (float(A.get("camx", "0.0")), -float(A.get("camd", "1.25")), float(A.get("camz", "0.36")))
+tgt = Vector((0, 0.0, float(A.get("tgz", "0.17"))))
 cam.rotation_euler = (tgt - cam.location).to_track_quat("-Z", "Y").to_euler()
 cd.dof.focus_distance = (tgt - cam.location).length
 
