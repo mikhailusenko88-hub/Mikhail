@@ -1,0 +1,64 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/ssf22/f_0330.jpg'
+Time: 00:59.90 (Saving: 00:00.15)
+
+кадр 330
+Saved: 'out/ssf22/f_0331.jpg'
+Time: 00:58.66 (Saving: 00:00.13)
+
+кадр 331
+Saved: 'out/ssf22/f_0332.jpg'
+Time: 00:58.66 (Saving: 00:00.14)
+
+кадр 332
+Saved: 'out/ssf22/f_0333.jpg'
+Time: 00:58.64 (Saving: 00:00.13)
+
+кадр 333
+Saved: 'out/ssf22/f_0334.jpg'
+Time: 00:58.68 (Saving: 00:00.14)
+
+кадр 334
+Saved: 'out/ssf22/f_0335.jpg'
+Time: 00:58.68 (Saving: 00:00.14)
+
+кадр 335
+Saved: 'out/ssf22/f_0336.jpg'
+Time: 00:58.70 (Saving: 00:00.14)
+
+кадр 336
+Saved: 'out/ssf22/f_0337.jpg'
+Time: 00:58.58 (Saving: 00:00.13)
+
+кадр 337
+Saved: 'out/ssf22/f_0338.jpg'
+Time: 00:58.65 (Saving: 00:00.13)
+
+кадр 338
+Saved: 'out/ssf22/f_0339.jpg'
+Time: 00:58.72 (Saving: 00:00.14)
+
+кадр 339
+Saved: 'out/ssf22/f_0340.jpg'
+Time: 00:58.55 (Saving: 00:00.14)
+
+кадр 340
+Saved: 'out/ssf22/f_0341.jpg'
+Time: 00:58.59 (Saving: 00:00.14)
+
+кадр 341
+Saved: 'out/ssf22/f_0342.jpg'
+Time: 01:02.34 (Saving: 00:00.14)
+
+кадр 342
+Saved: 'out/ssf22/f_0343.jpg'
+Time: 01:02.46 (Saving: 00:00.14)
+
+кадр 343
+Saved: 'out/ssf22/f_0344.jpg'
+Time: 01:02.43 (Saving: 00:00.14)
+
+кадр 344
+событий 35 до кадра 344
+
+Blender quit
