@@ -164,6 +164,12 @@ SPEC = {  # r — полуоси (x вбок, y к камере — длинна
                        c2=(0.95, 0.55, 0.15), rind=(1.0, 0.90, 0.62), rr=0.88),
     "strawroll": dict(r=(0.040, 0.055, 0.040), shape="cyl", skin=(1.0, 0.92, 0.94), kind="spiral", nt=2.6, cw=0.36,
                       c1=(1.0, 0.45, 0.55), c2=(1.0, 0.98, 0.96), rind=(1.0, 0.85, 0.90), rr=0.94),
+    "rainbowroll": dict(r=(0.041, 0.055, 0.041), shape="cyl", skin=(1.0, 0.97, 0.97), kind="rings",
+                        bands=[(1.0, 0.12, 0.15), (1.0, 0.45, 0.05), (1.0, 0.85, 0.08), (0.20, 0.80, 0.25), (0.10, 0.50, 1.0), (0.55, 0.20, 0.90)],
+                        c1=(1.0, 0.2, 0.2), c2=(1.0, 1.0, 0.98), rind=(1.0, 0.97, 0.97), rr=0.97),
+    "candyswirl": dict(r=(0.041, 0.055, 0.041), shape="cyl", skin=(1.0, 0.95, 0.97), kind="swirl", tw=0.7,
+                       bands=[(1.0, 0.15, 0.35), (1.0, 0.95, 0.95), (0.10, 0.70, 0.95), (1.0, 0.95, 0.95), (1.0, 0.80, 0.10), (1.0, 0.95, 0.95)],
+                       c1=(1.0, 0.2, 0.3), c2=(1.0, 1.0, 1.0), rind=(1.0, 0.93, 0.95), rr=0.96),
     "maki": dict(r=(0.040, 0.055, 0.040), shape="cyl", skin=(0.05, 0.12, 0.06), kind="maki", c1=(1.0, 0.45, 0.20), c2=(0.98, 0.98, 0.96),
                  c3=(0.40, 0.75, 0.20), c4=(0.80, 0.95, 0.60), rind=(0.03, 0.10, 0.05), rr=0.90),
     "dragonfruit": dict(r=(0.038, 0.050, 0.038), skin=(1.0, 0.05, 0.45), kind="speck", c1=(1.0, 0.98, 0.96), c2=(0.01, 0.01, 0.01),
@@ -254,6 +260,22 @@ def inner_mat(fn, sp):
             col = g.mix(g.m("GREATER_THAN", bi, i - 0.5), col, sp["bands"][i])
         fr = g.m("FRACT", g.m("MULTIPLY", zn, float(nl)))
         col = g.mix(g.m("MULTIPLY", g.m("LESS_THAN", fr, 0.10), g.m("GREATER_THAN", zn, 0.12)), col, sp["c2"])
+    elif kind == "rings":                  # радужный рулет: кольца по радиусу (снаружи → внутрь)
+        nb = len(sp["bands"])
+        bi = g.m("FLOOR", g.m("MULTIPLY", g.m("MINIMUM", rho, 0.999), float(nb)))
+        col = sp["bands"][0]
+        for i in range(1, nb):
+            col = g.mix(g.m("GREATER_THAN", bi, i - 0.5), col, sp["bands"][i])
+        fr = g.m("FRACT", g.m("MULTIPLY", rho, float(nb)))
+        col = g.mix(g.m("LESS_THAN", fr, 0.07), col, sp["c2"])
+    elif kind == "swirl":                  # леденец-вертушка: цветные лопасти, закрученные к центру
+        nb = len(sp["bands"])
+        sv = g.m("ADD", g.m("DIVIDE", g.m("ADD", ang, math.pi), 2 * math.pi), g.m("MULTIPLY", rho, float(sp.get("tw", 0.6))))
+        bi = g.m("FLOOR", g.m("MULTIPLY", g.m("FRACT", sv), float(nb)))
+        col = sp["bands"][0]
+        for i in range(1, nb):
+            col = g.mix(g.m("GREATER_THAN", bi, i - 0.5), col, sp["bands"][i])
+        col = g.mix(g.m("LESS_THAN", rho, 0.10), col, sp["c2"])
     elif kind == "checker":                # «Баттенберг»: шахматка 2×2 и прослойки джема
         qx = g.m("GREATER_THAN", X, 0.0)
         qz = g.m("GREATER_THAN", Z, 0.0)
