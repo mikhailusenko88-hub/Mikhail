@@ -1,4 +1,3 @@
-# 2026-12-25 01:20 МСК — H91 perfect fit: пробы трёх петель (плитки, подарки, торт)
-pft1 py=fit2.py mode=tiles frames=1,60,120,200,240 res=540x960 samples=16
-pfg1 py=fit2.py mode=gifts frames=1,60,120,200,240 res=540x960 samples=16
-pfc1 py=fit2.py mode=cake frames=1,60,120,200,240 res=540x960 samples=16
+# 2026-12-25 01:45 МСК — H92 marble music: проба Für Elise (mmp1) и Auld Lang Syne золотом (mmp2)
+mmp1 py=marble.py mel=tools/mm_elise.json frames=1,200,450,600,630 res=540x960 samples=16
+mmp2 py=marble.py mel=tools/mm_als.json theme=gold frames=1,300,560 res=540x960 samples=16
