@@ -1,0 +1,64 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/pwf30/f_0436.jpg'
+Time: 01:07.43 (Saving: 00:00.35)
+
+кадр 436
+Saved: 'out/pwf30/f_0437.jpg'
+Time: 01:05.45 (Saving: 00:00.26)
+
+кадр 437
+Saved: 'out/pwf30/f_0438.jpg'
+Time: 01:05.32 (Saving: 00:00.25)
+
+кадр 438
+Saved: 'out/pwf30/f_0439.jpg'
+Time: 01:04.60 (Saving: 00:00.25)
+
+кадр 439
+Saved: 'out/pwf30/f_0440.jpg'
+Time: 01:04.36 (Saving: 00:00.25)
+
+кадр 440
+Saved: 'out/pwf30/f_0441.jpg'
+Time: 01:04.18 (Saving: 00:00.25)
+
+кадр 441
+Saved: 'out/pwf30/f_0442.jpg'
+Time: 01:04.26 (Saving: 00:00.25)
+
+кадр 442
+Saved: 'out/pwf30/f_0443.jpg'
+Time: 01:04.92 (Saving: 00:00.25)
+
+кадр 443
+Saved: 'out/pwf30/f_0444.jpg'
+Time: 01:05.09 (Saving: 00:00.25)
+
+кадр 444
+Saved: 'out/pwf30/f_0445.jpg'
+Time: 01:05.08 (Saving: 00:00.25)
+
+кадр 445
+Saved: 'out/pwf30/f_0446.jpg'
+Time: 01:04.42 (Saving: 00:00.25)
+
+кадр 446
+Saved: 'out/pwf30/f_0447.jpg'
+Time: 01:04.65 (Saving: 00:00.25)
+
+кадр 447
+Saved: 'out/pwf30/f_0448.jpg'
+Time: 01:05.02 (Saving: 00:00.25)
+
+кадр 448
+Saved: 'out/pwf30/f_0449.jpg'
+Time: 01:05.34 (Saving: 00:00.25)
+
+кадр 449
+Saved: 'out/pwf30/f_0450.jpg'
+Time: 01:04.60 (Saving: 00:00.25)
+
+кадр 450
+событий 570 до кадра 450
+
+Blender quit
