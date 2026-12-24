@@ -2038,7 +2038,7 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, a_ in ((max(1, f0 - 1), 0), (f0 + 2, 14), (f0 + 4, -6), (f0 + 6, 0)):
                 piv.rotation_euler = (0, tilt + math.radians(a_ * (-1 if q == 0 else 1)), 0)
                 piv.keyframe_insert("rotation_euler", frame=f_)
-    if SANTA and FACE in ("gift", "cake", "star", "sun", "nye"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
+    if SANTA and FACE in ("gift", "cake", "star", "sun", "nye", "moon"):   # «что внутри?»: после последней ноты из обломков всплывает золотая надпись и летит конфетти (поздравление для статуса)
         lf = SEQ_FIMP[-1]
         if "gtf0" in A:                              # надпись не после последней ноты, а в свой кадр (минус 1: ниже везде lf + 1)
             lf = int(A["gtf0"]) - 1
@@ -2160,6 +2160,53 @@ if SNOW or SANTA:                                # украшения без ф�
             for f_, v_ in ((1, 0.6), (lf, 0.6), (lf + 4, 6.0), (lf + 16, 1.5)):
                 em.default_value = v_
                 em.keyframe_insert("default_value", frame=f_)
+        if FACE == "moon":                           # звёзды позади месяца (за плоскостью шаров — падающие шары проходят перед ними): мерцают, на последней ноте вспыхивают
+            s_ = float(A.get("psp", "0.105"))
+            zc_m = (ROWZ[0] + ROWZ[-1]) / 2
+            st_ = [(2.0, 0.6, 0.34), (3.0, -0.7, 0.24), (1.3, -1.6, 0.19), (3.4, 1.8, 0.18), (-3.8, 3.1, 0.17), (3.5, -2.8, 0.16),
+                   (-4.0, -3.0, 0.14), (0.8, 4.4, 0.14), (2.5, 3.6, 0.15), (-1.2, 4.7, 0.11), (-2.3, -4.5, 0.12), (1.6, -4.2, 0.13)]
+            ry_ = float(A.get("stary", "0.10"))
+            rs_ = np.random.default_rng(int(A.get("starseed", "90")))
+            for i_, (dx_, dz_, r_) in enumerate(st_):
+                R_ = r_ * s_
+                th_ = R_ * 0.22
+                vs, fs = [], []
+                for side in (-1, 1):
+                    vs.append((0, side * th_ / 2, 0))
+                    for k_ in range(10):
+                        a_ = math.radians(90 + k_ * 36)
+                        rr = R_ if k_ % 2 == 0 else R_ * 0.44
+                        vs.append((rr * math.cos(a_), side * th_ / 2 * (0.25 if k_ % 2 == 0 else 1.0), rr * math.sin(a_)))
+                for k_ in range(10):
+                    a0, a1 = 1 + k_, 1 + (k_ + 1) % 10
+                    fs.append((0, a1, a0))
+                    fs.append((11, 11 + a0, 11 + a1))
+                    fs.append((a0, a1, 11 + a1, 11 + a0))
+                me_ = bpy.data.meshes.new(f"star{i_}")
+                me_.from_pydata(vs, [], fs)
+                me_.update()
+                so = bpy.data.objects.new(f"star{i_}", me_)
+                sc.collection.objects.link(so)
+                so.location = (BX + dx_ * s_, BY + ry_, zc_m + dz_ * s_)
+                c_ = (1.0, 0.80, 0.38) if i_ % 3 else (1.0, 0.92, 0.70)
+                ms = pmat(f"starm{i_}", **{"Base Color": c_ + (1,), "Metallic": 1.0, "Roughness": 0.22,
+                                          "Emission Color": c_ + (1,), "Emission Strength": 1.5})
+                so.data.materials.append(ms)
+                em = ms.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+                ph_, sp_ = rs_.uniform(0, 6.28), rs_.uniform(0.12, 0.22)
+                for f_ in range(1, int(lf), 6):
+                    em.default_value = 1.6 + 1.3 * math.sin(ph_ + f_ * sp_)
+                    em.keyframe_insert("default_value", frame=f_)
+                for f_, v_ in ((lf, 2.0), (lf + 3, 9.0), (lf + 16, 3.0), (FR_END, 3.0)):
+                    em.default_value = v_
+                    em.keyframe_insert("default_value", frame=f_)
+                so.rotation_mode = "XYZ"
+                for f_, a_ in ((1, rs_.uniform(-12, 12)), (FR_END, rs_.uniform(-30, 30))):
+                    so.rotation_euler = (0, math.radians(a_), 0)
+                    so.keyframe_insert("rotation_euler", frame=f_)
+                for f_, k_ in ((1, 1.0), (lf, 1.0), (lf + 4, 1.35), (lf + 14, 1.15)):
+                    so.scale = (k_, k_, k_)
+                    so.keyframe_insert("scale", frame=f_)
         if FACE == "nye":                            # салют позади цифр: вспышки из светящихся искр разлетаются, падают и гаснут
             rf_ = np.random.default_rng(int(A.get("fwseed", "27")))
             fcols = [(1.0, 0.75, 0.25), (1.0, 0.25, 0.3), (0.35, 0.6, 1.0), (0.4, 1.0, 0.5), (1.0, 0.5, 0.9), (1.0, 1.0, 1.0)]
