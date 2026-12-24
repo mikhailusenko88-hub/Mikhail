@@ -199,7 +199,7 @@ def inner_mat(fn, sp):
             col = g.mix(g.m("MULTIPLY", rays, 0.55), col, sp["core"])
     elif kind == "speck":
         vo = g.N.new("ShaderNodeTexVoronoi")
-        vo.inputs["Scale"].default_value = 420
+        vo.inputs["Scale"].default_value = 220
         g.L.new(tc.outputs["Object"], vo.inputs["Vector"])
         col = g.mix(g.m("LESS_THAN", vo.outputs["Distance"], 0.16), col, sp["c2"])
     else:                                  # клубника: светлая сердцевина и белые лучи
@@ -298,8 +298,8 @@ wv.inputs["Scale"].default_value = 3.0
 wv.inputs["Distortion"].default_value = 7.0
 wv.inputs["Detail"].default_value = 3.0
 cr = g.N.new("ShaderNodeValToRGB")
-cr.color_ramp.elements[0].color = (0.30, 0.16, 0.07, 1)
-cr.color_ramp.elements[1].color = (0.58, 0.35, 0.17, 1)
+cr.color_ramp.elements[0].color = (0.10, 0.05, 0.022, 1)
+cr.color_ramp.elements[1].color = (0.26, 0.14, 0.06, 1)
 g.L.new(tc.outputs["Object"], mp.inputs[0])
 g.L.new(mp.outputs[0], wv.inputs[0])
 g.L.new(wv.outputs["Fac"], cr.inputs[0])
@@ -332,8 +332,8 @@ if NB_:
         nt.links.new(em.outputs[0], out.inputs[0])
         mats.append(mm)
     for i in range(NB_):
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=float(A.get("bkr", "0.012")),
-                                             location=(rng.uniform(-0.6, XL + 0.6), rng.uniform(1.0, 2.6), rng.uniform(0.02, 0.45)))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=float(A.get("bkr", "0.02")),
+                                             location=(rng.uniform(-0.6, XL + 0.6), rng.uniform(1.0, 2.6), rng.uniform(0.05, 0.9)))
         bpy.context.active_object.data.materials.append(mats[i % len(mats)])
 
 # ---------------- фрукты, нарезка ----------------
@@ -362,31 +362,75 @@ for fi, fn in enumerate(FRUITS):
                 pv.location = (x0, a + dy, 0)
                 pv.keyframe_insert("location", frame=f)
         EVENTS.append([round(hf, 2), fn, k, round(hf + 8.5, 2)])
-        KNIFE.append((hf, x0, planes[k], 2 * rz + 0.06))
+        KNIFE.append((hf, x0, planes[k], 2 * rz + float(A.get("klift", "0.03"))))
         prev_th = th
 
-# нож: лезвие вдоль x, ручка справа приподнята
-m_steel = principled("steel", (0.90, 0.91, 0.93), rough=0.10, metal=1.0)[0]
-m_hand = principled("handle", (0.06, 0.04, 0.03), rough=0.35, coat=0.6)[0]
-bpy.ops.mesh.primitive_cube_add(size=1)
-blade = bpy.context.active_object
-blade.scale = (0.15, 0.0016, 0.055)
-blade.location = (0.0, 0, 0.0275)
-bpy.ops.object.transform_apply(location=True, rotation=False, scale=True)
-blade.data.materials.append(m_steel)
-bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.011, depth=0.085, location=(0.115, 0, 0.042), rotation=(0, math.radians(90 - 8), 0))
+# нож: настоящий профиль — прямой обух, лезвие с изгибом к острию, клин в сечении; ручка тёмного дерева с заклёпками
+m_steel = principled("steel", (0.92, 0.93, 0.95), rough=float(A.get("krough", "0.14")), metal=1.0)[0]
+m_hand = principled("handle", (0.10, 0.05, 0.025), rough=0.35, coat=0.8)[0]
+KH, KT = float(A.get("kh", "0.036")), 0.0022
+NU, NV = 48, 8
+bm = bmesh.new()
+grid = {}
+for iu in range(NU + 1):
+    u = iu / NU
+    x = 0.07 - 0.165 * u
+    ztop = KH if u < 0.58 else KH * (1 - 0.86 * ((u - 0.58) / 0.42) ** 2)
+    zbot = 0.0 if u < 0.52 else KH * 0.14 * ((u - 0.52) / 0.48) ** 1.6
+    for iv in range(NV + 1):
+        v = iv / NV
+        z = zbot + (ztop - zbot) * v
+        ht = KT / 2 * (0.03 + 0.97 * v ** 0.7) * (1 - 0.7 * max(0, u - 0.8) / 0.2)
+        for sd in (-1, 1):
+            grid[(iu, iv, sd)] = bm.verts.new((x, sd * ht, z))
+for iu in range(NU):
+    for iv in range(NV):
+        for sd in (-1, 1):
+            q = [grid[(iu, iv, sd)], grid[(iu + 1, iv, sd)], grid[(iu + 1, iv + 1, sd)], grid[(iu, iv + 1, sd)]]
+            bm.faces.new(q if sd > 0 else q[::-1])
+    for iv in (0, NV):                         # кромка и обух
+        q = [grid[(iu, iv, -1)], grid[(iu + 1, iv, -1)], grid[(iu + 1, iv, 1)], grid[(iu, iv, 1)]]
+        bm.faces.new(q if iv == NV else q[::-1])
+for iu in (0, NU):                             # пятка и остриё
+    for iv in range(NV):
+        q = [grid[(iu, iv, -1)], grid[(iu, iv + 1, -1)], grid[(iu, iv + 1, 1)], grid[(iu, iv, 1)]]
+        bm.faces.new(q if iu == 0 else q[::-1])
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+me = bpy.data.meshes.new("blade")
+bm.to_mesh(me)
+bm.free()
+for p in me.polygons:
+    p.use_smooth = True
+me.materials.append(m_steel)
+blade = bpy.data.objects.new("blade", me)
+sc.collection.objects.link(blade)
+parts = [blade]
+bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.0095, depth=0.10, location=(0.122, 0, KH * 0.62), rotation=(0, math.radians(90 - 5), 0))
 hnd = bpy.context.active_object
+hnd.scale = (1.35, 0.85, 1.0)
 hnd.data.materials.append(m_hand)
+parts.append(hnd)
+bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.0105, depth=0.008, location=(0.072, 0, KH * 0.62), rotation=(0, math.radians(90), 0))
+bol = bpy.context.active_object
+bol.scale = (1.3, 0.9, 1.0)
+bol.data.materials.append(m_steel)
+parts.append(bol)
+for rx_ in (0.10, 0.125, 0.15):                # заклёпки
+    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.0022, depth=0.0175, location=(rx_, 0, KH * 0.62 + (rx_ - 0.122) * 0.087), rotation=(math.radians(90), 0, 0))
+    rv = bpy.context.active_object
+    rv.data.materials.append(m_steel)
+    parts.append(rv)
+for p in parts:
+    if p.type == "MESH" and p.data.polygons and p is not blade:
+        for pl in p.data.polygons:
+            pl.use_smooth = True
 bpy.ops.object.select_all(action="DESELECT")
-blade.select_set(True)
-hnd.select_set(True)
+for p in parts:
+    p.select_set(True)
 bpy.context.view_layer.objects.active = blade
 bpy.ops.object.join()
 knife = blade
-bv = knife.modifiers.new("bev", "BEVEL")
-bv.width = 0.0006
-bv.segments = 2
-off = float(A.get("kx", "-0.018"))
+off = float(A.get("kx", "0.008"))
 knife.location = (KNIFE[0][1] + off, KNIFE[0][2], KNIFE[0][3])
 knife.keyframe_insert("location", frame=1)
 for (hf, x, y, top) in KNIFE:
@@ -411,24 +455,25 @@ def area(name, loc, target, size, power, color=(1, 1, 1)):
     return o
 
 
-key = area("key", (-0.35, -0.55, 0.55), (0, 0, 0.03), 0.6, float(A.get("kpow", "55")), (1.0, 0.95, 0.88))
-rim = area("rim", (0.25, 0.45, 0.22), (0, 0, 0.04), 0.5, float(A.get("rpow", "70")), (1.0, 0.85, 0.65))
-top = area("top", (0.0, -0.05, 0.6), (0, 0, 0.0), 0.8, float(A.get("tpow", "25")))
-for L in (key, rim, top):                                  # свет едет вместе с камерой
+key = area("key", (-0.30, -0.40, 0.45), (0, 0, 0.03), 0.30, float(A.get("kpow", "30")), (1.0, 0.95, 0.88))
+rim = area("rim", (0.18, 0.40, 0.12), (0, 0, 0.04), 0.35, float(A.get("rpow", "90")), (1.0, 0.85, 0.65))
+kick = area("kick", (0.35, -0.10, 0.20), (0, 0, 0.04), 0.25, float(A.get("kkpow", "20")), (0.85, 0.92, 1.0))
+top = area("top", (0.0, -0.05, 0.6), (0, 0, 0.0), 0.8, float(A.get("tpow", "8")))
+for L in (key, rim, top, kick):                                  # свет едет вместе с камерой
     L["dx"] = L.location.x
 
 # ---------------- камера: плавно едет вдоль ряда ----------------
 cd = bpy.data.cameras.new("cam")
-cd.lens = float(A.get("lens", "28"))
+cd.lens = float(A.get("lens", "24"))
 cd.sensor_fit = "VERTICAL"
 cd.sensor_height = 24
 cd.dof.use_dof = True
-cd.dof.aperture_fstop = float(A.get("fstop", "5.6"))
+cd.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-CY, CZ = float(A.get("camy", "-0.36")), float(A.get("camz", "0.17"))
-TY, TZ = float(A.get("ty", "-0.04")), float(A.get("tz", "0.035"))
+CY, CZ = float(A.get("camy", "-0.225")), float(A.get("camz", "0.14"))
+TY, TZ = float(A.get("ty", "-0.035")), float(A.get("tz", "0.03"))
 keys = [(1, 0.0)]
 for fi in range(len(FRUITS)):                      # стоим у фрукта, пока режем; между тактами — быстрый перевод (с размытием)
     keys.append((CUT[fi * NCUT] - 1, fi * GAP))
@@ -441,7 +486,7 @@ for f, x in keys:
     cd.dof.focus_distance = (tgt - cam.location).length
     cam.keyframe_insert("location", frame=f)
     cam.keyframe_insert("rotation_euler", frame=f)
-    for L in (key, rim, top):
+    for L in (key, rim, top, kick):
         L.location.x = x + L["dx"]
         L.keyframe_insert("location", frame=f)
 sc.render.use_motion_blur = A.get("mblur", "1") == "1"
