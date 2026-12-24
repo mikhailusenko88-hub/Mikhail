@@ -59,6 +59,14 @@ WA_TEST = {
 for _k, (_hook, _title) in WA_TEST.items():
     if _k in CHATS:
         CHATS[_k].update(theme="wadark", hook=_hook, title=_title, pace=0.85)
+# H72 (24.12.2026, Михаил «делай сейчас всё»): `wadark` — всем роликам (тест H70: досматривают лучше прежнего вида)
+for _c in CHATS.values():
+    _c.setdefault("theme", "wadark")
+    _c.setdefault("pace", 0.85)
+HASH_PZ = "#paheli #hindipaheli #riddles #funnychat #whatsappchat #comedy #hindi #shorts"
+TAGS_PZ = ["paheli", "hindi paheli", "paheliyan", "riddles in hindi", "funny whatsapp chat", "whatsapp chat story",
+           "dimag wali paheli", "only 1% pass", "hindi riddles", "funny chat"]
+DEV_PZ = " | दिमागी पहेली"
 EMO = {":smile:": "🙂", ":eyes:": "👀", ":love:": "😍", ":sweat:": "😅", ":heart:": "❤️", ":rofl:": "🤣",
        ":photo:": "📷", ":angry:": "😠", ":think:": "🤔", ":pray:": "🙏", ":cake:": "🎂", ":tree:": "🌲",
        ":money:": "💰", ":ok:": "👌", ":laugh:": "😂"}
@@ -87,7 +95,12 @@ def meta(key):
         body = "\n".join((f"{m[2]}: " if len(m) > 2 else "Main: ") + _plain(m[1]) for m in c["msgs"])
     else:
         body = "\n".join(("Main: " if m[0] == "me" else f"{c['who']}: ") + _plain(m[1]) for m in c["msgs"])
-    if key.startswith("hi_y_"):
+    if c.get("ans"):                        # H72: пахели — правильный ответ внизу описания
+        desc = (f"{c['title']}\nदिमाग वाली पहेली 🧠 जवाब कमेंट में लिखो!\n\n{body}\n\n"
+                "Jawab comment mein likho 👇 Sirf 1% sahi batate hain 🧠\n\n\n\n"
+                f"Sahi jawab: {c['ans']}\n\nRoz nayi paheli — subscribe karo! 🔔\n\n" + HASH_PZ)
+        return {"title": title_of(c, dev=DEV_PZ), "description": desc, "tags": TAGS_PZ, "category": "23"}
+    if key.startswith("hi_y_") or c.get("line") == "fun":
         desc = (f"{c['title']}\n{DEV_LINE_Y}\n\n{body}\n\n"
                 "Apne us dost ko tag karo 😂 Comment karo 👇\nRoz nayi chat — subscribe karo! 🔔\n\n" + HASH_Y)
         return {"title": title_of(c, young=True), "description": desc, "tags": TAGS_Y, "category": "23"}
@@ -96,10 +109,10 @@ def meta(key):
     return {"title": title_of(c), "description": desc, "tags": TAGS, "category": "23"}
 
 
-def title_of(c, young=False):
+def title_of(c, young=False, dev=None):
     """Название + строка на деванагари (если влезает в 100 знаков) + #shorts."""
     low = c["title"].lower()
-    dev = DEV_Y if young else next((v for k, v in DEV.items() if k in low), " | देसी फैमिली चैट")
+    dev = dev or (DEV_Y if young else next((v for k, v in DEV.items() if k in low), " | देसी फैमिली चैट"))
     t = c["title"] + dev + " #shorts"
     return t if len(t) <= 100 else (c["title"] + " #shorts")[:100]
 

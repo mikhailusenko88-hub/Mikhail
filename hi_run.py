@@ -141,10 +141,21 @@ def login():
     raise SystemExit("код истёк")
 
 
-def next_chat(state):
+def next_chat(state, d=None, slot=0):
+    """Праздничные — в свой день (и на следующий, если не успели); потом H72: линия слота
+    (1 — семья, 2 — подколы, 3 — пахели); кончилась — общая очередь ORDER."""
     import hi_chats
+    import hi_chat_bank as bank
     done = set(state.get("chat_done", []))
-    return next((k for k in hi_chats.ORDER if k not in done), None)
+    if d:
+        for k, ds in sorted(bank.SEASON.items(), key=lambda kv: kv[1]):
+            day = dt.date.fromisoformat(ds)
+            if k not in done and k in hi_chats.CHATS and day <= d <= day + dt.timedelta(days=1):
+                return k
+    for k in getattr(bank, "H72_LINES", {}).get(slot, []):
+        if k not in done:
+            return k
+    return next((k for k in hi_chats.ORDER if k not in done and k not in bank.SEASON), None)
 
 
 def run_chat(d, slot, key, mode, yt, state, t0):
@@ -224,7 +235,7 @@ def main():
     if req["slot"] != "auto":
         slot = int(req["slot"])
 
-    key = req.get("key") or next_chat(state)
+    key = req.get("key") or next_chat(state, d, slot)
     if not key:
         write_status(f"НУЖНЫ ПЕРЕПИСКИ: {d} слот {slot} пропущен — в hi_chat_bank.py кончились новые")
         return
