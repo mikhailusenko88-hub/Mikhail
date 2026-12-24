@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-24 слот 1: переписка №70 uz_xotin_taom https://youtube.com/shorts/8Gy9rdVgLR4, за 52 с
+ВЫЛОЖЕНО 2026-12-24 слот 2: переписка №71 uz_s_mushuk_1 https://youtube.com/shorts/_4X-g0GgvH0, за 57 с
 
 {
- "title": "Xotinim: «Yangi taom pishirdim!» 😂 Yozishma · Переписка с женой #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Bugun yangi taom pishirdim! 😍\n— Zoʻr! Qanaqa taom?\n— Nomini bilmayman, internetda koʻrdim\n— Mazasi qanday?\n— Mushuk ham yemadi 😅\n— Kelayotganda non va kolbasa olib keling\n\nПереписка (перевод):\n— Сегодня приготовила новое блюдо! 😍\n— Отлично! Какое?\n— Не знаю названия, в интернете увидела\n— А на вкус как?\n— Даже кошка не стала есть 😅\n— По дороге купи хлеба и колбасы\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Oyim 2 kunga keladilar» 1-qism 😁 Переписка с женой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, oyim ertaga keladilar. 2 kunga\n— Yaxshi, kutib olamiz 🙂\n— Faqat… 3 ta chamadon bilan 😅\n— 2 kunga 3 ta chamadon?\n— Bittasida sovgʻalar, bittasida idishlar\n— Uchinchisida-chi?\n— Mushuk 👀\n— Qanaqa mushuk?!\n— Oyim mushuksiz uxlay olmaydilar 😍\n— Bizda-ku 30 kilolik it bor… 😅\n\nПереписка (перевод):\n— Джасур, мама завтра приезжает. На 2 дня\n— Хорошо, встретим 🙂\n— Только… с 3 чемоданами 😅\n— На 2 дня 3 чемодана?\n— В одном подарки, в другом посуда\n— А в третьем?\n— Кошка 👀\n— Какая кошка?!\n— Мама без кошки не может спать 😍\n— У нас же пёс на 30 килограммов… 😅\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-13:45:55 режим publish, событие workflow_dispatch
-13:45:55 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:46:29 комментарии: роликов просмотрено: 15, комментариев: 130
-13:46:29 комментариев новых: 12, просьб: 0
-13:46:31   переписка uz_xotin_taom: 6 сообщений, ролик 16.7 с
-13:46:45 переписка uz_xotin_taom отрендерена за 16 с
-13:46:45 переписка №70: uz_xotin_taom (chat/uz_xotin_taom.mp4, 2.1 МБ)
-13:46:46 YouTube: https://youtube.com/shorts/8Gy9rdVgLR4
-13:46:47 в плейлисте
-13:46:47 статус: public uploaded
+16:35:34 режим publish, событие workflow_dispatch
+16:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:06 комментарии: роликов просмотрено: 15, комментариев: 129
+16:36:06 комментариев новых: 4, просьб: 0
+16:36:08   переписка uz_s_mushuk_1: 10 сообщений, ролик 24.7 с
+16:36:28 переписка uz_s_mushuk_1 отрендерена за 22 с
+16:36:28 переписка №71: uz_s_mushuk_1 (chat/uz_s_mushuk_1.mp4, 2.5 МБ)
+16:36:30 YouTube: https://youtube.com/shorts/_4X-g0GgvH0
+16:36:31 в плейлисте
+16:36:31 статус: public uploaded
