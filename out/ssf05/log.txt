@@ -1,0 +1,64 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/ssf05/f_0075.jpg'
+Time: 00:48.63 (Saving: 00:00.15)
+
+кадр 75
+Saved: 'out/ssf05/f_0076.jpg'
+Time: 00:46.13 (Saving: 00:00.12)
+
+кадр 76
+Saved: 'out/ssf05/f_0077.jpg'
+Time: 00:46.74 (Saving: 00:00.13)
+
+кадр 77
+Saved: 'out/ssf05/f_0078.jpg'
+Time: 00:46.13 (Saving: 00:00.13)
+
+кадр 78
+Saved: 'out/ssf05/f_0079.jpg'
+Time: 00:46.52 (Saving: 00:00.13)
+
+кадр 79
+Saved: 'out/ssf05/f_0080.jpg'
+Time: 00:46.85 (Saving: 00:00.13)
+
+кадр 80
+Saved: 'out/ssf05/f_0081.jpg'
+Time: 00:46.31 (Saving: 00:00.13)
+
+кадр 81
+Saved: 'out/ssf05/f_0082.jpg'
+Time: 00:46.83 (Saving: 00:00.13)
+
+кадр 82
+Saved: 'out/ssf05/f_0083.jpg'
+Time: 00:46.89 (Saving: 00:00.13)
+
+кадр 83
+Saved: 'out/ssf05/f_0084.jpg'
+Time: 00:46.69 (Saving: 00:00.13)
+
+кадр 84
+Saved: 'out/ssf05/f_0085.jpg'
+Time: 00:46.47 (Saving: 00:00.13)
+
+кадр 85
+Saved: 'out/ssf05/f_0086.jpg'
+Time: 00:47.02 (Saving: 00:00.13)
+
+кадр 86
+Saved: 'out/ssf05/f_0087.jpg'
+Time: 00:47.42 (Saving: 00:00.13)
+
+кадр 87
+Saved: 'out/ssf05/f_0088.jpg'
+Time: 00:47.14 (Saving: 00:00.13)
+
+кадр 88
+Saved: 'out/ssf05/f_0089.jpg'
+Time: 00:46.98 (Saving: 00:00.13)
+
+кадр 89
+событий 35 до кадра 89
+
+Blender quit
