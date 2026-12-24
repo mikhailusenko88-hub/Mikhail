@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-23 слот 3: переписка №68 uz_kuyov_televizor https://youtube.com/shorts/vpRgrggeK-M, за 57 с
+ВЫЛОЖЕНО 2026-12-24 слот 4: переписка №69 uz_buvi_caps https://youtube.com/shorts/DMQccGY-X50, за 58 с
 
 {
- "title": "«Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts",
- "description": "Qaynonam bilan yozishma 🙂\n\n— Kuyov bola, televizor ishlamayapti\n— Rozetkaga ulanganmi, oyijon?\n— Ha\n— Pultda batareya bormi?\n— Bor\n— Voy, kechirasiz, pultni teskari ushlab turgan ekanman 😅\n— Rahmat, kuyov bola! Siz boʻlmasangiz nima qilardim ❤️\n\nПереписка (перевод):\n— Зятёк, телевизор не работает\n— В розетку включён, мама?\n— Да\n— В пульте батарейки есть?\n— Есть\n— Ой, простите, я пульт вверх ногами держала 😅\n— Спасибо, зятёк! Что бы я без вас делала ❤️\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— NABIRAM, ASSALOMU ALAYKUM\n— Buvi, nega baqiryapsiz? 😅\n— BAQIRMAYAPMAN. KOʻZOYNAGIMSIZ HARFLAR KICHKINA\n— Unda koʻzoynakni taqing 🙂\n— KOʻZOYNAGIMNI TOPOLMAYAPMAN\n— Buvi, koʻzoynak boshingizda 🤣\n\nПереписка (перевод):\n— ВНУЧЕК, ЗДРАВСТВУЙ\n— Бабуль, почему вы кричите? 😅\n— НЕ КРИЧУ. БЕЗ ОЧКОВ БУКВЫ МАЛЕНЬКИЕ\n— Тогда наденьте очки 🙂\n— НЕ МОГУ НАЙТИ ОЧКИ\n— Бабуль, очки у вас на голове 🤣\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:33 режим publish, событие workflow_dispatch
-19:35:34 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:10 комментарии: роликов просмотрено: 15, комментариев: 121
-19:36:10 комментариев новых: 11, просьб: 0
-19:36:13   переписка uz_kuyov_televizor: 7 сообщений, ролик 19.0 с
-19:36:27 переписка uz_kuyov_televizor отрендерена за 17 с
-19:36:27 переписка №68: uz_kuyov_televizor (chat/uz_kuyov_televizor.mp4, 1.7 МБ)
-19:36:29 YouTube: https://youtube.com/shorts/vpRgrggeK-M
-19:36:30 в плейлисте
-19:36:30 статус: public uploaded
+09:35:33 режим publish, событие workflow_dispatch
+09:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:09 комментарии: роликов просмотрено: 15, комментариев: 132
+09:36:10 комментариев новых: 15, просьб: 1
+09:36:12   переписка uz_buvi_caps: 6 сообщений, ролик 17.1 с
+09:36:28 переписка uz_buvi_caps отрендерена за 18 с
+09:36:28 переписка №69: uz_buvi_caps (chat/uz_buvi_caps.mp4, 1.6 МБ)
+09:36:30 YouTube: https://youtube.com/shorts/DMQccGY-X50
+09:36:30 в плейлисте
+09:36:30 статус: public uploaded
