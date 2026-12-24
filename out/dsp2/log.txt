@@ -1,0 +1,2 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Writing: /tmp/blender.crash.txt
