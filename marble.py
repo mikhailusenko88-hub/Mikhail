@@ -297,7 +297,7 @@ cam = bpy.data.objects.new("cam", cdd)
 sc.collection.objects.link(cam)
 sc.camera = cam
 PITCH = math.radians(float(A.get("pitch", "68")))
-DIST = float(A.get("dist", "1.5"))
+DIST = float(A.get("dist", "1.6"))
 TZ = float(A.get("tz", "-0.03"))
 SPIN = math.radians(float(A.get("spin", "-18")))       # камера медленно облетает диск
 for f in (1, NF):

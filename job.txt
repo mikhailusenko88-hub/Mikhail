@@ -1,13 +1,62 @@
-# 2026-12-25 00:50 МСК — Новый год на языках: «2027» кадры 1–60 с надписью Selamat Tahun Baru (nyi) и Feliz Ano Novo (nyp)
-nyi01 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=1-10
-nyi02 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=11-20
-nyi03 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=21-30
-nyi04 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=31-40
-nyi05 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=41-50
-nyi06 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Selamat_Tahun_Baru gsize=0.085 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=51-60
-nyp01 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=1-10
-nyp02 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=11-20
-nyp03 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=21-30
-nyp04 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=31-40
-nyp05 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=41-50
-nyp06 py=ornament.py seq=1 santa=1 balls=0 R=0.05 light=soft ev=-1.3 rim=0.25 spread=4 brest=0.5 h0=0.047 ts=0.45 bpm=130 brad=1.6 tz=0.86 cy0=-3.6 cy1=-3.4 cz0=1.45 cz1=1.45 lens=74 fstop=8 brk=off thr=0.0005 capm=0.012 burst=8 lz=0.25 bg=light lp=0.55 cycfix=1 snowfall=160 psp=0.105 pgap=0.012 pg=gold:plain;gold:swirl ps=silver:plain;silver:swirl fcol=0.015,0.02,0.07 wcol=0.04,0.05,0.14 sz0=0.30 fimp0=75 beats=0,0,0,1,1,1,2,2,2,2.5,2.5,2.5,4,4,4,5,5,5,6,6,6,6.5,6.5,6.5,8,8,8,9,9,9,10,10,10,10.5,10.5,10.5,12,12,12,13,13 end=300 face=nye gtext=Feliz_Ano_Novo gsize=0.105 gtf0=6 gthide=56 nconf=120 prows=GGG...G,G.....G,GGG...G,..G...G,GGG.GGG,.......,GGG.GGG,G...G.G,GGG.G.G,..G.G.G,GGG.GGG seed=89 gtz=0.92 nsh=48 anim=out/nyb/anim.npz samples=32 res=1080x1920 range=51-60
+# 2026-12-25 03:25 МСК — H92 marble music чистовые: Für Elise (mme, 641 кадр) и Ode to Joy (mmo, 551 кадр), 900×1600, по кадру на процесс
+mme01 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=1-20
+mme02 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=21-40
+mme03 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=41-60
+mme04 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=61-80
+mme05 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=81-100
+mme06 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=101-120
+mme07 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=121-140
+mme08 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=141-160
+mme09 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=161-180
+mme10 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=181-200
+mme11 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=201-220
+mme12 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=221-240
+mme13 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=241-260
+mme14 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=261-280
+mme15 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=281-300
+mme16 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=301-320
+mme17 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=321-340
+mme18 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=341-360
+mme19 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=361-380
+mme20 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=381-400
+mme21 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=401-420
+mme22 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=421-440
+mme23 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=441-460
+mme24 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=461-480
+mme25 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=481-500
+mme26 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=501-520
+mme27 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=521-540
+mme28 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=541-560
+mme29 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=561-580
+mme30 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=581-600
+mme31 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=601-620
+mme32 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=621-640
+mme33 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=641-641
+mmo01 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=1-20
+mmo02 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=21-40
+mmo03 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=41-60
+mmo04 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=61-80
+mmo05 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=81-100
+mmo06 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=101-120
+mmo07 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=121-140
+mmo08 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=141-160
+mmo09 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=161-180
+mmo10 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=181-200
+mmo11 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=201-220
+mmo12 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=221-240
+mmo13 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=241-260
+mmo14 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=261-280
+mmo15 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=281-300
+mmo16 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=301-320
+mmo17 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=321-340
+mmo18 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=341-360
+mmo19 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=361-380
+mmo20 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=381-400
+mmo21 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=401-420
+mmo22 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=421-440
+mmo23 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=441-460
+mmo24 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=461-480
+mmo25 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=481-500
+mmo26 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=501-520
+mmo27 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=521-540
+mmo28 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=541-551
