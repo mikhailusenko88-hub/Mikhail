@@ -88,8 +88,8 @@ def mat(name, rgb, rough=0.2, trans=0.0, coat=0.0, metal=0.0, emit=0.0, ior=1.45
     return m, b
 
 
-def marble(name, base, vein, scale=6.0, rough=0.12):
-    m, b = mat(name, base, rough=rough, coat=0.6)
+def marble(name, base, vein, scale=6.0, rough=0.3):
+    m, b = mat(name, base, rough=rough, coat=0.12)
     nt = m.node_tree
     tc = nt.nodes.new("ShaderNodeTexCoord")
     nz = nt.nodes.new("ShaderNodeTexNoise")
@@ -110,7 +110,7 @@ def marble(name, base, vein, scale=6.0, rough=0.12):
 
 
 def wood(name):
-    m, b = mat(name, (0.3, 0.16, 0.07), rough=0.45, coat=0.3)
+    m, b = mat(name, (0.3, 0.16, 0.07), rough=0.5, coat=0.08)
     nt = m.node_tree
     tc = nt.nodes.new("ShaderNodeTexCoord")
     mp = nt.nodes.new("ShaderNodeMapping")
@@ -157,21 +157,21 @@ elif MODE == "gifts":
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
-P = float(A.get("pitch", str(HD + 0.26)))   # шаг дыр по y = путь камеры за круг
+P = float(A.get("pitch", str(HD + 0.36)))   # шаг дыр по y = путь камеры за круг
 GAP = 0.0015                                # щель между кусочками
 WF = 0.9
 KS = range(-3, 5)                           # дыры от −3 до 4 (−: закрыты, 0: закрывается, +: пустые)
 
 # ---------------- пол ----------------
 if MODE == "tiles":
-    m_floor = marble("floor", (0.90, 0.89, 0.87), (0.22, 0.21, 0.21), scale=5.0)
+    m_floor = marble("floor", (0.86, 0.85, 0.83), (0.18, 0.17, 0.17), scale=3.0)
     m_pit = mat("pit", (0.02, 0.02, 0.025), rough=0.6)[0]
 elif MODE == "gifts":
     m_floor = marble("floor", (0.03, 0.13, 0.08), (0.85, 0.65, 0.25), scale=4.0, rough=0.15)   # тёмно-зелёный мрамор с золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
-    m_pit = mat("pit", (0.25, 0.25, 0.27), rough=0.35, metal=1.0)[0]                          # противень — тёмный металл
+    m_pit = mat("pit", (0.05, 0.05, 0.055), rough=0.6)[0]                                       # противень — тёмный
 TH = 0.08                                    # толщина пола
 yl, yh = KS[0] * P - P / 2, KS[-1] * P + P / 2
 segs = []
@@ -365,11 +365,11 @@ sc.world = w
 w.use_nodes = True
 w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.03, 0.03, 0.035, 1)
 w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
-LIGHTS = [area("key", (-0.7, -0.2, 0.55), (0, 0, 0), 0.5, float(A.get("kpow", "70")), (1.0, 0.94, 0.86)),
+LIGHTS = [area("key", (-0.8, -0.5, 1.0), (0, 0, 0), 1.4, float(A.get("kpow", "110")), (1.0, 0.95, 0.88)),
           area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
 cd_ = bpy.data.cameras.new("cam")
-cd_.lens = float(A.get("lens", "26"))
+cd_.lens = float(A.get("lens", "30"))
 cd_.sensor_fit = "VERTICAL"
 cd_.sensor_height = 24
 cd_.dof.use_dof = True
@@ -377,8 +377,8 @@ cd_.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd_)
 sc.collection.objects.link(cam)
 sc.camera = cam
-PITCH = math.radians(float(A.get("pitch_deg", "55")))
-DIST = float(A.get("dist", "0.48"))
+PITCH = math.radians(float(A.get("pitch_deg", "66")))
+DIST = float(A.get("dist", "0.72"))
 TY0 = float(A.get("ty0", "0.03"))
 for f, yy in ((1, TY0), (T + 1, TY0 + P)):
     tgt = Vector((0, yy, 0))

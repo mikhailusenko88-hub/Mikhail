@@ -1,3 +1,4 @@
-# 2026-12-25 02:55 МСК — H92 marble v2 (mmp3) + H93 стеклянные десерты под Twinkle Twinkle: проба dsp1
-mmp3 py=marble.py mel=tools/mm_elise.json frames=1,300,630 res=900x1600 samples=12
-dsp1 py=fruit.py fruits=swissroll,rainbowcake,battenberg,strawroll ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 frames=20,60,125,260,390,520 res=540x960 samples=16
+# 2026-12-25 03:10 МСК — H91 perfect fit v3: камера выше и дальше (вся дыра в кадре), матовый пол, мягкий свет
+pft3 py=fit2.py mode=tiles frames=1,100,200,240 res=540x960 samples=16
+pfg3 py=fit2.py mode=gifts frames=1,100,200,240 res=540x960 samples=16
+pfc3 py=fit2.py mode=cake frames=1,100,200,240 res=540x960 samples=16
