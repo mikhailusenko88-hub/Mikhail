@@ -97,12 +97,11 @@ def marble(name, base, vein, scale=6.0, rough=0.3, w=0.045):
     nz.inputs["Detail"].default_value = 8
     nz.inputs["Distortion"].default_value = 4.0
     rp = nt.nodes.new("ShaderNodeValToRGB")
-    rp.color_ramp.elements[0].position = 0.5 - w
-    rp.color_ramp.elements[0].color = (*base, 1)
-    e = rp.color_ramp.elements.new(0.5)
-    e.color = (*vein, 1)
-    rp.color_ramp.elements[1].position = 0.5 + w
-    rp.color_ramp.elements[1].color = (*base, 1)
+    els = rp.color_ramp.elements
+    els[0].position, els[0].color = 0.5 - w, (*base, 1)
+    els[1].position, els[1].color = 0.5 + w, (*base, 1)
+    mid = els.new(0.5)
+    mid.color = (*vein, 1)
     nt.links.new(tc.outputs["Position"], nz.inputs["Vector"])
     nt.links.new(nz.outputs["Fac"], rp.inputs[0])
     nt.links.new(rp.outputs[0], b.inputs["Base Color"])

@@ -1,4 +1,4 @@
-# 2026-12-25 03:25 МСК — H92 marble music чистовые: Für Elise (mme, 641 кадр) и Ode to Joy (mmo, 551 кадр), 900×1600, по кадру на процесс
+# 2026-12-25 05:05 МСК — чистовые: marble Für Elise (mme), десерты под Twinkle (dsf, 720×1280), marble Happy Birthday (mmh), Ode to Joy (mmo), Auld Lang Syne золото (mma)
 mme01 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=1-20
 mme02 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=21-40
 mme03 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=41-60
@@ -32,6 +32,60 @@ mme30 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=581-600
 mme31 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=601-620
 mme32 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=621-640
 mme33 py=marble.py mel=tools/mm_elise.json res=900x1600 samples=12 range=641-641
+dsf01 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=1-20
+dsf02 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=21-40
+dsf03 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=41-60
+dsf04 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=61-80
+dsf05 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=81-100
+dsf06 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=101-120
+dsf07 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=121-140
+dsf08 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=141-160
+dsf09 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=161-180
+dsf10 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=181-200
+dsf11 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=201-220
+dsf12 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=221-240
+dsf13 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=241-260
+dsf14 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=261-280
+dsf15 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=281-300
+dsf16 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=301-320
+dsf17 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=321-340
+dsf18 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=341-360
+dsf19 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=361-380
+dsf20 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=381-400
+dsf21 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=401-420
+dsf22 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=421-440
+dsf23 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=441-460
+dsf24 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=461-480
+dsf25 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=481-500
+dsf26 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=501-520
+dsf27 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=521-540
+dsf28 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=541-560
+dsf29 py=fruit.py fruits=swissroll,rainbowroll,strawroll,candyswirl ncut=7 bar=8 inbar=0,1,2,3,4,5,6 bpm=110 y0=0.75 y1=0.15 itrans=0.25 glow=0.45 res=720x1280 samples=10 noise=0.05 tb=6 mb=6 range=561-568
+mmh01 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=1-20
+mmh02 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=21-40
+mmh03 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=41-60
+mmh04 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=61-80
+mmh05 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=81-100
+mmh06 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=101-120
+mmh07 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=121-140
+mmh08 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=141-160
+mmh09 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=161-180
+mmh10 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=181-200
+mmh11 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=201-220
+mmh12 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=221-240
+mmh13 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=241-260
+mmh14 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=261-280
+mmh15 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=281-300
+mmh16 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=301-320
+mmh17 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=321-340
+mmh18 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=341-360
+mmh19 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=361-380
+mmh20 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=381-400
+mmh21 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=401-420
+mmh22 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=421-440
+mmh23 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=441-460
+mmh24 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=461-480
+mmh25 py=marble.py mel=tools/mm_hb.json res=900x1600 samples=12 range=481-497
 mmo01 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=1-20
 mmo02 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=21-40
 mmo03 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=41-60
@@ -60,3 +114,32 @@ mmo25 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=481-500
 mmo26 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=501-520
 mmo27 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=521-540
 mmo28 py=marble.py mel=tools/mm_ode.json res=900x1600 samples=12 range=541-551
+mma01 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=1-20
+mma02 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=21-40
+mma03 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=41-60
+mma04 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=61-80
+mma05 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=81-100
+mma06 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=101-120
+mma07 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=121-140
+mma08 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=141-160
+mma09 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=161-180
+mma10 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=181-200
+mma11 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=201-220
+mma12 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=221-240
+mma13 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=241-260
+mma14 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=261-280
+mma15 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=281-300
+mma16 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=301-320
+mma17 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=321-340
+mma18 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=341-360
+mma19 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=361-380
+mma20 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=381-400
+mma21 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=401-420
+mma22 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=421-440
+mma23 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=441-460
+mma24 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=461-480
+mma25 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=481-500
+mma26 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=501-520
+mma27 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=521-540
+mma28 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=541-560
+mma29 py=marble.py mel=tools/mm_als.json theme=gold res=900x1600 samples=12 range=561-580
