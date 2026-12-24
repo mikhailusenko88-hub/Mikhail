@@ -7,3 +7,8 @@
 - `clip.py`, `ritm.py` — как собраны.
 
 Прямая ссылка: https://raw.githubusercontent.com/mikhailusenko88-hub/Mikhail/nashdekor-media/klipy/k1-tv.mp4
+
+## 24.12.2026 — ролик-шпаргалка «Угол потолочного плинтуса» (47 с, схемы по статье /stati/kak-otrezat-ugol-potolochnogo-plintusa/)
+- `video/ugol-potolochnogo-plintusa-1920x1080.mp4` — для VK Видео группы, Дзена и вставки в статью; `video/ugol-potolochnogo-plintusa-1080x1920.mp4` — для Клипов и Ритма; `video/ugol-oblozhka-1920x1080.jpg` — обложка.
+- `ugol.py` — как собран (PIL + ffmpeg, свой звук, без озвучки): `python3 ugol.py <папка с logo.png> full`, кадры для проверки — `stills <секунды…>`.
+
