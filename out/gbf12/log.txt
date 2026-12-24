@@ -1,0 +1,64 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/gbf12/f_0166.jpg'
+Time: 01:15.34 (Saving: 00:00.34)
+
+кадр 166
+Saved: 'out/gbf12/f_0167.jpg'
+Time: 01:14.21 (Saving: 00:00.23)
+
+кадр 167
+Saved: 'out/gbf12/f_0168.jpg'
+Time: 01:13.80 (Saving: 00:00.23)
+
+кадр 168
+Saved: 'out/gbf12/f_0169.jpg'
+Time: 01:14.15 (Saving: 00:00.23)
+
+кадр 169
+Saved: 'out/gbf12/f_0170.jpg'
+Time: 01:14.45 (Saving: 00:00.23)
+
+кадр 170
+Saved: 'out/gbf12/f_0171.jpg'
+Time: 01:14.64 (Saving: 00:00.23)
+
+кадр 171
+Saved: 'out/gbf12/f_0172.jpg'
+Time: 01:14.18 (Saving: 00:00.24)
+
+кадр 172
+Saved: 'out/gbf12/f_0173.jpg'
+Time: 01:14.35 (Saving: 00:00.23)
+
+кадр 173
+Saved: 'out/gbf12/f_0174.jpg'
+Time: 01:14.32 (Saving: 00:00.23)
+
+кадр 174
+Saved: 'out/gbf12/f_0175.jpg'
+Time: 01:13.82 (Saving: 00:00.24)
+
+кадр 175
+Saved: 'out/gbf12/f_0176.jpg'
+Time: 01:14.16 (Saving: 00:00.23)
+
+кадр 176
+Saved: 'out/gbf12/f_0177.jpg'
+Time: 01:14.27 (Saving: 00:00.23)
+
+кадр 177
+Saved: 'out/gbf12/f_0178.jpg'
+Time: 01:14.46 (Saving: 00:00.23)
+
+кадр 178
+Saved: 'out/gbf12/f_0179.jpg'
+Time: 01:14.00 (Saving: 00:00.23)
+
+кадр 179
+Saved: 'out/gbf12/f_0180.jpg'
+Time: 01:14.47 (Saving: 00:00.23)
+
+кадр 180
+событий 2470 до кадра 180
+
+Blender quit
