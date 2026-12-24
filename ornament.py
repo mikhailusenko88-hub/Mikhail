@@ -2046,15 +2046,24 @@ if SNOW or SANTA:                                # украшения без ф�
         if FACE == "gift":                           # бант из двух петель и хвосты ленты (без физики, висят над коробкой)
             m_bow = pmat("gbow", **{"Base Color": (0.95, 0.64, 0.20, 1), "Metallic": 1.0, "Roughness": 0.2,
                                     "Emission Color": (1.0, 0.75, 0.3, 1), "Emission Strength": 0.0})
-            zt = ROWZ[-1] + ORN_R * 0.9
-            for sx in (-1, 1):
-                bpy.ops.mesh.primitive_torus_add(major_radius=0.05, minor_radius=0.013, location=(BX + sx * 0.052, BY, zt + 0.035),
-                                                 rotation=(math.pi / 2, math.radians(sx * 28), 0))
+            zt = ROWZ[-1] + ORN_R * 1.0
+            for sx in (-1, 1):                       # петли банта: сплюснутые кольца, наклонены наружу
+                bpy.ops.mesh.primitive_torus_add(major_radius=0.06, minor_radius=0.016, location=(BX + sx * 0.062, BY, zt + 0.045),
+                                                 rotation=(math.pi / 2, math.radians(sx * 38), 0))
                 lp = bpy.context.active_object
                 bpy.ops.object.shade_smooth()
-                lp.scale = (1.0, 0.62, 1.0)
+                lp.scale = (1.0, 1.0, 0.5)
                 lp.data.materials.append(m_bow)
-            ball((BX, BY, zt + 0.012), 0.022, m_bow, 24)
+                # хвосты ленты: свисают от узла вниз-в стороны
+                bpy.ops.mesh.primitive_cube_add(size=1, location=(BX + sx * 0.05, BY - 0.005, zt - 0.02),
+                                                rotation=(0, math.radians(sx * -30), 0))
+                tl = bpy.context.active_object
+                tl.scale = (0.032, 0.006, 0.11)
+                bv_ = tl.modifiers.new("bev", "BEVEL")
+                bv_.width = 0.003
+                bv_.segments = 2
+                tl.data.materials.append(m_bow)
+            ball((BX, BY - 0.004, zt + 0.02), 0.026, m_bow, 24)
             for f_, v_ in ((1, 0.0), (lf, 0.0), (lf + 3, 4.0), (lf + 14, 0.5)):
                 em = m_bow.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
                 em.default_value = v_
