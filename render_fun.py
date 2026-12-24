@@ -670,7 +670,8 @@ def render_chat(v, out_path, log=print):
         prev = c["msgs"][k - 1] if k else None
         same = k > 0 and prev[0] == side and (len(prev) > 2 and prev[2]) == (len(m) > 2 and m[2])
         y += 8 if same else 26
-        bubs.append(dict(img=im, x=x, y=y, side=side, chars=(22 if sp.group(1) == "photo" else 12) if sp else len(TOK.sub("", text)), who=who))
+        bubs.append(dict(img=im, x=x, y=y, side=side, chars=(22 if sp.group(1) == "photo" else 12) if sp else len(TOK.sub("", text)), who=who,
+                         kind=sp.group(1) if sp else None))
         y += im.size[1] - 30
     # расписание
     t, events = (0.0 if fast else 0.6), []
@@ -688,7 +689,11 @@ def render_chat(v, out_path, log=print):
             continue
         first = False
         pace = float(v.get("pace", 1.0))
-        if b["side"] == "them":
+        if b["side"] == "them" and b.get("kind"):
+            # 24.12.2026 (зритель Oila: «пишет „печатает…“, а потом пропущенный звонок»): перед звонком, голосовым,
+            # фото, стикером и удалённым «печатает…» не показываем — короткая пауза
+            t += 0.4 * pace
+        elif b["side"] == "them":
             dur = min(1.3, max(0.55, 0.3 + 0.025 * b["chars"])) * pace
             b["typing"] = (t, t + (min(dur, 0.8) if fast else dur))
             t = b["typing"][1]
