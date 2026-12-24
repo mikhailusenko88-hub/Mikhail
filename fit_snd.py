@@ -1,0 +1,109 @@
+"""Звук петли perfect fit (H91): каждый кусочек садится — щелчок/стук + нота восходящей гаммы; у плиток — тихое «шшш» скольжения.
+Звук бесшовный: считаются два круга подряд, берётся второй (хвосты последних нот переходят в начало).
+python3 fit_snd.py out/<проба>/events.json out.wav"""
+import json
+import math
+import sys
+import wave
+
+import numpy as np
+from scipy.signal import butter, sosfiltfilt, fftconvolve
+
+SR = 44100
+EV = json.load(open(sys.argv[1]))
+OUT = sys.argv[2]
+FPS = 30
+T = EV["loop"] / FPS
+MODE = EV["mode"]
+rng = np.random.default_rng(91)
+n = int(2 * T * SR) + SR
+L = np.zeros(n)
+R = np.zeros(n)
+SCALE = [72, 74, 76, 79, 81, 84, 86, 88]               # до мажор пентатоника вверх
+
+
+def hz(m):
+    return 440.0 * 2 ** ((m - 69) / 12)
+
+
+def att(t, ms):
+    return 0.5 - 0.5 * np.cos(np.pi * np.clip(t / (ms / 1000), 0, 1))
+
+
+def put(sig, at, pan=0.0):
+    i = int(at * SR)
+    if i < 0 or i >= n:
+        return
+    m = min(len(sig), n - i)
+    gl, gr = math.cos((pan + 1) * math.pi / 4), math.sin((pan + 1) * math.pi / 4)
+    L[i:i + m] += sig[:m] * gl * 1.41
+    R[i:i + m] += sig[:m] * gr * 1.41
+
+
+def note(m, vel, ring=1.3, kind="glass"):
+    f = hz(m)
+    t = np.arange(int(ring * SR)) / SR
+    if kind == "glass":                                 # стеклянный звон
+        s = np.sin(2 * np.pi * f * t) * np.exp(-t * 3.0) + 0.25 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 10)
+    elif kind == "marimba":                             # деревянная маримба
+        s = np.sin(2 * np.pi * f * t) * np.exp(-t * 6.0) + 0.3 * np.sin(2 * np.pi * 4.0 * f * t) * np.exp(-t * 25)
+    else:                                               # шкатулка
+        s = np.sin(2 * np.pi * f * t) * np.exp(-t * 2.2) + 0.2 * np.sin(2 * np.pi * 5.4 * f * t) * np.exp(-t * 14)
+    return vel * s * att(t, 2) * np.clip((ring - t) / 0.25, 0, 1)
+
+
+def click(vel, f0=2800, dur=0.03):
+    """щелчок «встал на место»: две короткие затухающие синусоиды, без шума"""
+    t = np.arange(int(dur * SR)) / SR
+    s = np.sin(2 * np.pi * f0 * t) * np.exp(-t * 180) + 0.6 * np.sin(2 * np.pi * f0 * 1.7 * t + 1) * np.exp(-t * 260)
+    return vel * s * att(t, 0.5)
+
+
+def thud(vel, f0=110, dur=0.18):
+    t = np.arange(int(dur * SR)) / SR
+    fr = f0 * (1 + 0.6 * np.exp(-t * 40))
+    s = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-t * 22)
+    return vel * s * att(t, 1)
+
+
+SOS_SL = butter(2, [500, 2200], btype="band", fs=SR, output="sos")
+
+
+def slide(vel, dur):
+    m = int(dur * SR)
+    s = sosfiltfilt(SOS_SL, rng.normal(0, 1, m))
+    env = np.sin(np.linspace(0, np.pi, m)) ** 1.5
+    return vel * s / (np.abs(s).max() + 1e-9) * env
+
+
+for rep in (0, 1):
+    for tl, i in EV["events"]:
+        t = rep * T + tl / FPS
+        pan = 0.35 * (1 if i % 2 else -1) if MODE == "tiles" else 0.25 * ((i % 2) * 2 - 1)
+        m = SCALE[i % len(SCALE)]
+        if MODE == "tiles":
+            put(slide(0.035, 0.4), t - 0.42, pan)
+            put(click(0.30), t, pan)
+            put(note(m, 0.30, kind="glass"), t + 0.004, pan * 0.5)
+        elif MODE == "gifts":
+            put(thud(0.45, 95), t, pan)
+            put(click(0.10, 1800), t + 0.002, pan)
+            put(note(m, 0.28, kind="box"), t + 0.01, pan * 0.5)
+        else:
+            put(thud(0.35, 140, 0.12), t, pan)
+            put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)
+st = np.stack([L, R], 1)
+tt = np.arange(int(1.0 * SR)) / SR                     # короткий зал
+ir = rng.normal(0, 1, len(tt)) * np.exp(-tt * 7)
+ir = sosfiltfilt(butter(2, 5000, fs=SR, output="sos"), ir)
+ir /= np.sqrt(np.sum(ir ** 2)) * 6
+for c in range(2):
+    st[:, c] = st[:, c] + 0.5 * fftconvolve(st[:, c], ir)[:n]
+seg = st[int(T * SR):int(2 * T * SR)]
+seg *= 0.7 / (np.abs(seg).max() + 1e-9)
+with wave.open(OUT, "wb") as wf:
+    wf.setnchannels(2)
+    wf.setsampwidth(2)
+    wf.setframerate(SR)
+    wf.writeframes((seg * 32767).astype(np.int16).tobytes())
+print("ок", OUT, round(T, 2), "с")

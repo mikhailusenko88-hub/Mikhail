@@ -57,7 +57,7 @@ TH_E = 2 * math.pi * TURNS
 B = (R0 - R_END) / TH_E
 LEN = R0 * TH_E - B * TH_E ** 2 / 2
 V = LEN / (T_END - 0.0)                                # шарики стартуют с края в кадре 1
-RM = float(A.get("rm", "0.015"))
+RM = float(A.get("rm", "0.017"))
 HOLE = float(A.get("hole", "0.042"))
 
 
@@ -88,8 +88,8 @@ sc.cycles.samples = int(A.get("samples", 16))
 sc.cycles.use_adaptive_sampling = True
 sc.cycles.adaptive_threshold = float(A.get("noise", "0.03"))
 sc.cycles.use_denoising = True
-sc.cycles.max_bounces = 8
-sc.cycles.transmission_bounces = 8
+sc.cycles.max_bounces = 6
+sc.cycles.transmission_bounces = 6
 sc.cycles.caustics_reflective = False
 sc.cycles.caustics_refractive = False
 sc.render.resolution_x, sc.render.resolution_y = W, H
@@ -129,10 +129,10 @@ def hsv(h, s=0.85, v=1.0):
 THEME = A.get("theme", "rainbow")
 if THEME == "gold":                                    # новогодняя: золото и шампанское
     COLS = [hsv(0.09 + 0.035 * (i % 3), 0.55 + 0.1 * (i % 2), 1.0) for i in range(K)]
-    DISK_COL, RING_COL = (0.02, 0.018, 0.03), (1.0, 0.75, 0.30)
+    DISK_COL, RING_COL = (0.006, 0.005, 0.008), (1.0, 0.75, 0.30)
 else:
     COLS = [hsv(i / K * 0.85) for i in range(K)]
-    DISK_COL, RING_COL = (0.012, 0.012, 0.02), (0.9, 0.9, 1.0)
+    DISK_COL, RING_COL = (0.004, 0.004, 0.007), (0.9, 0.9, 1.0)
 
 # ---------------- диск с лункой ----------------
 RD = R0 + 0.06
@@ -149,7 +149,7 @@ bv = disk.modifiers.new("bev", "BEVEL")
 bv.width = 0.004
 bv.segments = 4
 bv.limit_method = "ANGLE"
-m_disk, b_disk = mat("disk", DISK_COL, rough=0.06, coat=1.0)
+m_disk, b_disk = mat("disk", DISK_COL, rough=0.04, coat=1.0)
 disk.data.materials.append(m_disk)
 try:
     bpy.ops.object.shade_smooth_by_angle(angle=0.6)
@@ -167,7 +167,7 @@ rim = bpy.context.active_object
 rim.data.materials.append(mat("rim", RING_COL, rough=0.15, metal=1.0, emit=0.15)[0])
 bpy.ops.object.shade_smooth()
 bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 0, -0.031))
-bpy.context.active_object.data.materials.append(mat("floor", (0.01, 0.01, 0.012), rough=0.5)[0])
+bpy.context.active_object.data.materials.append(mat("floor", (0.003, 0.003, 0.004), rough=0.6)[0])
 
 # ---------------- дорожки ----------------
 for k in range(K):
@@ -184,7 +184,7 @@ for k in range(K):
         sp.points[i].co = (p.x, p.y, 0.0005, 1)
     ob = bpy.data.objects.new(f"trk{k}", cu)
     sc.collection.objects.link(ob)
-    ob.data.materials.append(mat(f"trkm{k}", COLS[k], rough=0.3, emit=float(A.get("trk_emit", "0.35")))[0])
+    ob.data.materials.append(mat(f"trkm{k}", COLS[k], rough=0.3, emit=float(A.get("trk_emit", "0.9")))[0])
 
 # ---------------- клавиши ----------------
 KEYS = []
@@ -194,20 +194,21 @@ for j, (t, m) in enumerate(NOTES):
     p, r, a = pos(k, th)
     tg = tangent(k, th)
     oct_ = (m - 60) / 12.0
-    ln = float(A.get("klen", "0.034")) * (1.15 - 0.2 * oct_)        # ниже нота — длиннее клавиша
+    ln = float(A.get("klen", "0.030")) * (1.15 - 0.2 * oct_)        # ниже нота — длиннее клавиша
     bpy.ops.mesh.primitive_cube_add(size=1, location=(p.x, p.y, 0.003))
     key = bpy.context.active_object
-    key.scale = (ln, 0.011, 0.006)
+    key.scale = (ln, 0.012, 0.006)
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     kb = key.modifiers.new("bev", "BEVEL")
     kb.width = 0.0018
     kb.segments = 3
     key.rotation_euler = (0, 0, math.atan2(tg.y, tg.x) + math.pi / 2)
-    mk, bk = mat(f"key{j}", COLS[k], rough=0.05, trans=0.7, coat=1.0, emit=0.25)
+    mk, bk = mat(f"key{j}", COLS[k], rough=0.08, coat=1.0, emit=float(A.get("key_idle", "1.0")))
     key.data.materials.append(mk)
     em = bk.inputs["Emission Strength"]
     f0 = t * FPS + 1
-    for f, v in ((1, 0.25), (f0 - 1, 0.25), (f0, 9.0), (f0 + 6, 2.5), (f0 + 24, 0.6)):
+    KI = float(A.get("key_idle", "1.0"))
+    for f, v in ((1, KI), (f0 - 1, KI), (f0, 14.0), (f0 + 6, 4.0), (f0 + 24, KI * 1.6)):
         em.default_value = v
         em.keyframe_insert("default_value", frame=f)
     for f, z in ((1, 0.003), (f0 - 1, 0.003), (f0 + 1, 0.0008), (f0 + 5, 0.003)):
@@ -227,7 +228,7 @@ for k in range(K):
     core = bpy.context.active_object
     core.scale = (1.0, 0.28, 1.0)                     # «кошачий глаз» внутри — видно, что шарик катится
     bpy.ops.object.shade_smooth()
-    core.data.materials.append(mat(f"core{k}", COLS[k], rough=0.3, emit=float(A.get("core_emit", "1.2")))[0])
+    core.data.materials.append(mat(f"core{k}", COLS[k], rough=0.3, emit=float(A.get("core_emit", "2.5")))[0])
     core.parent = mb
     mb.rotation_mode = "QUATERNION"
     q = Quaternion()
@@ -282,11 +283,10 @@ def area(name, loc, target, size, power, color=(1, 1, 1)):
 w = bpy.data.worlds.new("w")
 sc.world = w
 w.use_nodes = True
-w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.02, 0.02, 0.03, 1)
+w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.004, 0.004, 0.006, 1)
 w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
-area("key", (-0.6, -0.8, 1.2), (0, 0, 0), 1.0, float(A.get("kpow", "60")))
-area("rim", (0.5, 0.9, 0.7), (0, 0, 0), 1.2, float(A.get("rpow", "40")), (0.8, 0.85, 1.0))
-area("top", (0.0, 0.0, 1.5), (0, 0, 0), 1.5, float(A.get("tpow", "25")))
+area("key", (-1.2, -0.6, 0.5), (0, 0, 0), 0.6, float(A.get("kpow", "25")))
+area("rim", (0.9, 1.0, 0.35), (0, 0, 0), 0.6, float(A.get("rpow", "30")), (0.8, 0.85, 1.0))
 cdd = bpy.data.cameras.new("cam")
 cdd.lens = float(A.get("lens", "24"))
 cdd.sensor_fit = "VERTICAL"
@@ -296,8 +296,8 @@ cdd.dof.aperture_fstop = float(A.get("fstop", "11"))
 cam = bpy.data.objects.new("cam", cdd)
 sc.collection.objects.link(cam)
 sc.camera = cam
-PITCH = math.radians(float(A.get("pitch", "72")))
-DIST = float(A.get("dist", "1.62"))
+PITCH = math.radians(float(A.get("pitch", "68")))
+DIST = float(A.get("dist", "1.5"))
 TZ = float(A.get("tz", "-0.03"))
 SPIN = math.radians(float(A.get("spin", "-18")))       # камера медленно облетает диск
 for f in (1, NF):

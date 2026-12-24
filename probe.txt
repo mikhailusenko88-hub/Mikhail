@@ -1,4 +1,2 @@
-# 2026-12-25 02:05 МСК — H91 perfect fit v2: камера ближе (одна дыра в кадре), темнее, ярче плитки; торт на тёмном орехе
-pft2 py=fit2.py mode=tiles frames=1,100,200,240 res=540x960 samples=16
-pfg2 py=fit2.py mode=gifts frames=1,100,200,240 res=540x960 samples=16
-pfc2 py=fit2.py mode=cake frames=1,100,200,240 res=540x960 samples=16
+# 2026-12-25 02:30 МСК — H92 marble music v2: чёрный диск, неон, шарики крупнее; проба 900×1600 (время кадра)
+mmp3 py=marble.py mel=tools/mm_elise.json frames=1,300,630 res=900x1600 samples=12
