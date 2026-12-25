@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-25 слот 2: переписка №17 tr_grup_test https://youtube.com/shorts/5wH2IsEYPyU, за 25 с
+ВЫЛОЖЕНО 2026-12-25 слот 3: переписка №18 tr_babaanne_sarma https://youtube.com/shorts/Pmfjm82mH3Y, за 37 с
 
 {
- "title": "Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts",
- "description": "Aile Grubu 🙂\n\nBabam: Test\nBabam: Test\nBabam: Test test\nAblam: Baba, yeni telefon mu? 🙂\nBabam: Evet. Mesajlar gidiyor mu?\nAnnem: Gidiyor. Ama yanımda oturuyorsun, neden yazıyorsun? 😅\nBabam: Test ediyorum 😂\n\nKim güldü? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts",
+ "description": "Babaannem ile mesajlaşma 🙂\n\n— Can, sarma yaptım, gel\n— Babaanne sınav haftası, gelemem\n— 200 tane sarma\n— Babaanne, çalışmam lazım 😅\n— Sarma beyne de iyi gelir\n— Hangi bilim insanı söylemiş?\n— Ben söyledim. 50 yıldır sarma yapıyorum 😠\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:21:03 режим publish, событие workflow_dispatch
-17:21:03 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:21:07   переписка tr_grup_test: 7 сообщений, ролик 19.1 с
-17:21:25 переписка №17 tr_grup_test отрендерена за 22 с (1.6 МБ)
-17:21:27 YouTube: https://youtube.com/shorts/5wH2IsEYPyU
-17:21:28 в плейлисте
-17:21:28 статус: public uploaded
+20:20:34 режим publish, событие workflow_dispatch
+20:20:35 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:38   переписка tr_babaanne_sarma: 7 сообщений, ролик 21.0 с
+20:21:08 переписка №18 tr_babaanne_sarma отрендерена за 33 с (1.9 МБ)
+20:21:10 YouTube: https://youtube.com/shorts/Pmfjm82mH3Y
+20:21:11 в плейлисте
+20:21:11 статус: public uploaded

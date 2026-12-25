@@ -15,3 +15,4 @@
 | 2026-12-24 | 3 | №15 | tr_kayinvalide_dizi | https://youtube.com/shorts/7xNG-JREx7g | public |
 | 2026-12-25 | 1 | №16 | tr_dede_fal | https://youtube.com/shorts/2VWRy7yJ_VA | public |
 | 2026-12-25 | 2 | №17 | tr_grup_test | https://youtube.com/shorts/5wH2IsEYPyU | public |
+| 2026-12-25 | 3 | №18 | tr_babaanne_sarma | https://youtube.com/shorts/Pmfjm82mH3Y | public |

@@ -16,7 +16,8 @@
   "tr_baba_harclik",
   "tr_kayinvalide_dizi",
   "tr_dede_fal",
-  "tr_grup_test"
+  "tr_grup_test",
+  "tr_babaanne_sarma"
  ],
  "history": [
   {
@@ -188,6 +189,16 @@
    "title": "Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts",
    "pl": true,
    "at": "2026-12-25 17:21 МСК"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 3,
+   "key": "tr_babaanne_sarma",
+   "no": 18,
+   "link": "https://youtube.com/shorts/Pmfjm82mH3Y",
+   "title": "Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-25 20:21 МСК"
   }
  ]
 }
