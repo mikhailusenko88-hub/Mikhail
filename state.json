@@ -2665,6 +2665,16 @@
    "link": "https://youtube.com/shorts/v0zh3duRkVM",
    "title": "Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 1,
+   "league": "chat",
+   "no": 74,
+   "final": false,
+   "link": "https://youtube.com/shorts/sraH3CSCvW0",
+   "title": "Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3313,7 +3323,13 @@
   "UgxNkxK-v4i5PfoH2iV4AaABAg",
   "Ugyhq8qDGUrboGm_5T14AaABAg",
   "UgwOVqbXZrp_H19P4Y94AaABAg",
-  "Ugy8SLOwYMGMRzzEezN4AaABAg"
+  "Ugy8SLOwYMGMRzzEezN4AaABAg",
+  "UgzArJobelIQZEculmR4AaABAg",
+  "UgxJaPsY4AkEpUURSqR4AaABAg",
+  "UgwRnTxbZlbnADEU6K14AaABAg",
+  "UgxJpNPYF7tlVPFipqB4AaABAg",
+  "Ugxch72YJ4R8lKu6TJZ4AaABAg",
+  "UgylRro1Y6pZT7aAAVR4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4068,7 +4084,8 @@
   "uz_xotin_taom",
   "uz_s_mushuk_1",
   "uz_uka_ps",
-  "uz_guruh_gul"
+  "uz_guruh_gul",
+  "uz_dost_lagmon"
  ],
  "long_done": [
   "toy_1"

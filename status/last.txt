@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-25 слот 4: переписка №73 uz_guruh_gul https://youtube.com/shorts/v0zh3duRkVM, за 62 с
+ВЫЛОЖЕНО 2026-12-25 слот 1: переписка №74 uz_dost_lagmon https://youtube.com/shorts/sraH3CSCvW0, за 53 с
 
 {
- "title": "Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts",
- "description": "Oila guruhi 🙂\n\nDadam: 📷\nDadam: 📷\nDadam: 📷\nAkam: Dada, bitta rasm yetardi 😅\nDadam: Qaysi biri chiroyli? Tanlanglar\nOyim: Hammasi bir xil-ku\nDadam: Yoʻq. Uchinchisida ari bor 🙂\n\nПереписка (перевод):\nПапа: — 📷\nПапа: — 📷\nПапа: — 📷\nБрат: — Пап, хватило бы одной фотки 😅\nПапа: — Какая красивее? Выбирайте\nМама: — Они же все одинаковые\nПапа: — Нет. На третьей есть пчела 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nDoʻstim bilan yozishma 🙂\n\n— Tushlikka lagʻmonga boramizmi?\n— Boramiz. Qovurma lagʻmonmi, suyuqmi?\n— Albatta qovurma\n— Yoʻq, suyuq lagʻmon zoʻr\n— Unda alohida-alohida boramiz 😠\n— Doʻstlik lagʻmongacha ekan-da 😅\n— Mayli, kel. Men qovurma, sen suyuq. Hisobni sen toʻlaysan 🙂\n\nПереписка (перевод):\n— На обед на лагман пойдём?\n— Пойдём. Жареный лагман или с бульоном?\n— Конечно, жареный\n— Нет, лагман с бульоном лучше\n— Тогда пойдём по отдельности 😠\n— Значит, дружба до лагмана 😅\n— Ладно, приходи. Я жареный, ты с бульоном. Счёт платишь ты 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:31 режим publish, событие workflow_dispatch
-09:35:31 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:11 комментарии: роликов просмотрено: 15, комментариев: 123
-09:36:11 комментариев новых: 14, просьб: 0
-09:36:13   переписка uz_guruh_gul: 7 сообщений, ролик 17.1 с
-09:36:30 переписка uz_guruh_gul отрендерена за 19 с
-09:36:30 переписка №73: uz_guruh_gul (chat/uz_guruh_gul.mp4, 1.5 МБ)
-09:36:32 YouTube: https://youtube.com/shorts/v0zh3duRkVM
-09:36:32 в плейлисте
-09:36:33 статус: public uploaded
+13:35:33 режим publish, событие workflow_dispatch
+13:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:00 комментарии: роликов просмотрено: 15, комментариев: 102
+13:36:00 комментариев новых: 6, просьб: 0
+13:36:03   переписка uz_dost_lagmon: 7 сообщений, ролик 20.0 с
+13:36:23 переписка uz_dost_lagmon отрендерена за 24 с
+13:36:23 переписка №74: uz_dost_lagmon (chat/uz_dost_lagmon.mp4, 2.1 МБ)
+13:36:25 YouTube: https://youtube.com/shorts/sraH3CSCvW0
+13:36:26 в плейлисте
+13:36:26 статус: public uploaded
