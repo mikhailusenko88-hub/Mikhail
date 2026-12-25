@@ -1,62 +1,161 @@
-URL: https://m.vk.ru/press/ai-video-segmentation
+URL: https://t.me/s/pressfeed
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Thu, 24 Dec 2026 05:55:59 GMT
+Server: nginx/1.30.7
+Date: Fri, 25 Dec 2026 05:51:29 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 718296
+Content-Length: 88132
 Connection: close
-Cache-Control: no-store
-Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r0.mradx.ru https://r.mradx.net https://r.mradx.ru https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mradx.ru https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.mradx.ru https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://r.mradx.ru https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://r.mradx.ru https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
-Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=550736318_4QuP2zbjwpZyNwY9yciCUaZiELeIKUpdDZGFymVVyZL; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:59 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9050801779201391050_3zmyVOsi8VQdDj8I2XXYGrFktm23zfzxQJjX9Hgrgqw; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:59 GMT; Secure; SameSite=None
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Sun, 19 Dec 2027 09:23:59 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Sun, 03 Jan 2027 05:55:59 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Fri, 17 Dec 2027 16:10:05 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
-X-Frontend-Release: 263032
-X-Powered-By: KPHP/7.4.128045
-X-Runtime-Kind: kphp
-X-Xss-Protection: 1; report=/xss_reports
-Strict-Transport-Security: max-age=15768000
-X-Frontend: front918400
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: ZaHsWKC6zEUJP_hjp1dfcFQKYPlVAw
-Server-Timing: tid;desc="ZaHsWKC6zEUJP_hjp1dfcFQKYPlVAw",front;dur=125.139
+Set-Cookie: stel_ssid=dc9ca28e62e34cf8f1_3727033960427796089; expires=Sat, 26 Dec 2026 05:51:28 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-VK Видео запустил AI-разметку на эпизоды для длинных роликов | Блог ВКонтакте | ВКонтакте 
- Новости для прессы 
- VK Видео запустил AI-разметку на эпизоды для длинных роликов 
- ВКонтакте · 11 авг в 10:12
- VK Видео выпустил новую функцию «Умная разметка на эпизоды» – AI-инструмент, который помогает авторам платформы автоматически оформлять структуру эпизодов в длинных видео. 
- При загрузке нового видео или редактировании уже опубликованного ролика автор может воспользоваться новой функцией «Умная разметка» в разделе «Описание». AI-инструмент автоматически анализирует содержание видео, определяет его логические части и предлагает готовую структуру эпизодов с тайм-кодами и названиями глав. Остаётся лишь проверить результат, при необходимости скорректировать формулировки или тайминги и в пару кликов добавить разметку в описание ролика. Теперь авторам больше не нужно вручную искать переходы между темами и прописывать тайм-коды – большую часть работы выполняет алгоритм.
- Помимо этого «Умная разметка на эпизоды» способствует и росту вовлечённости: как правило, разделённые на эпизоды видео смотрят дольше и пользователи чаще возвращаются к таким роликам, быстрее переходят к нужным фрагментам и реже прекращают просмотр. Особенно это актуально для образовательного, разговорного и обзорного контента, где понятная структура напрямую влияет на удержание аудитории.
- «Умная разметка на эпизоды» доступна в desktop-версии VK Видео при загрузке и редактуре роликов от имени канала платформы. Воспользоваться AI-разметкой можно для видео продолжительностью более 10 минут и опубликованных не ранее шести месяцев назад. Авторам VK Видео также доступен инструмент для ручного создания эпизодов: на одном экране можно просматривать ролик, добавлять тайм-коды и названия глав, а затем переносить готовую разметку в описание видео.
- Пресс-служба ВКонтакте
-press@vk.ru
- 440
+Pressfeed – Telegram 
+ Pressfeed 
+ @pressfeed 
+ 9.73K subscribers 
+ 4.16K photos 
+ 166 videos 
+ 7 files 
+ 4.96K links 
+ Pressfeed — о маркетинге, пиаре и о том, как продвигаться без бюджета.
+Сайт https://clck.ru/3SXLgY 
+Журнал https://clck.ru/3SXLe3 
+По вопросам рекламы: @valleryfertser 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Pressfeed 
+ 9.73K subscribers
+ Pressfeed 
+ А вы доставали журналистов? Проверьте, возможно из-за этого вам не отвечают редакции...
+Собрали шесть примеров того, как НЕ стоит питчиться к журналистам. Листайте карточки и признавайтесь, сколько профессиональных грешков за собой узнали.
+ ❤️ — я чист(-а) перед редакциями 
+ 😁 — было дело, с кем не бывает
+ 😁 6 ❤ 2 
+ 321 views 07:33 
+ Pressfeed 
+ Please open Telegram to view this post
+ VIEW IN TELEGRAM 
+ ❤ 9 ❤‍🔥 2 👍 2 🔥 2 
+ 358 views 10:00 
+ Pressfeed 
+ Регистрируйтесь на бесплатный вебинар и узнайте, как бороться за внимание клиентов в 2027 году 💙 
+Нейронки генерят тысячу единиц контента в минуту. Контент-заводы пашут день и ночь, а вот внимания аудитории больше не стало. И как вообще выстраивать продвижение, когда даже сообщения, которые ты написал сам, кажутся «джипитишными»?. 
+Зовём вас обсудить это 24 декабря на бесплатном вебе вместе с Юлией Загитовой, основателем коммуникационного агентства Breaking Trends, и Татьяной Кузнецовой, руководителем Академии Pressfeed:
+ 🔷 как привлекать внимание аудитории, которая устала от контента;
+ 🔷 почему авторский взгляд и личный опыт становятся конкурентным преимуществом брендов;
+ 🔷 как выстраивать доверие и работать с сообществами, а не гнаться за разовыми охватами;
+ 🔷 какие навыки будут востребованы у пиарщиков и маркетологов в 2027 году.
+А за регистрацию подарим инструкцию «Как приручить ИИ-выдачу» и возможность получить бесплатный персональный пиар-аудит.
+ Когда: 24 декабря в 14:00 по мск
+ Где: онлайн по ссылке — регистрируйтесь на трансляцию
+ 🔥 7 ❤ 2 👍 2 
+ 272 views 10:01 
+ Pressfeed 
+ Весь год работали над медиапроектом? Хвастайтесь не только руководству — подавайте кейс на Workspace Digital Awards 🏆 
+Напоминаем, что Pressfeed — партнёр независимой диджитал-премии WDA. В этом сезоне проекты будут оценивать более 500 экспертов индустрии, среди которых основатель Pressfeed Константин Бочарский, главный редактор Pressfeed.Журнала Елена Локтионова, СМО Екатерина Горина и контент-директор Валерия Ферцер.
+ В нашей совместной категории «Медиа» три номинации:
+ 🔷 Лучшее бренд-медиа или корпоративный блог.
+ 🔷 Лучший видеоканал.
+ 🔷 Лучший канал в Telegram или MAX.
+Жюри оценивает не только масштаб проекта и его показатели, но и оригинальность решений, качество реализации и упаковку кейса. Так что соревноваться с крупными брендами вполне могут и небольшие команды. 
+Приём заявок продлится до 26 марта 2027 года, а льготная стоимость — до 30 декабря этого года. Посмотреть номинации и подать заявку — по ссылке 💙 
+ ❤ 6 🔥 3 ❤‍🔥 2 👍 1 
+ 331 views 12:01 
+ Pressfeed 
+ 38 Telegram-каналов, которые стоит читать в 2027 году. Внутри — бесплатные курсы, книги и гайды 💙 
+Под конец года решили пополнить наши журнальные полки. Обновили читальню Pressfeed — добавили новые классные каналы, с которыми идём в 2027 год.
+Все новенькие тоже пришли не с пустыми руками: внутри журналов вас ждут книги, курсы, гайды и другие полезные материалы. Можно запастись чтивом на каникулы и заодно обновить свою ленту подписок на 2027 год.
+А если ваш канал ещё не оказался на наших полках — приходите знакомиться в комментарии. Будем рады пополнить нашу «библиотеку» 📚 
+ 😍 8 ❤ 5 🔥 4 👍 2 
+ 393 views 08:04 
+ Pressfeed 
+ Какой совет вы бы дали коллегам на 2027 год?
+Профессиональный или не очень — неважно. Предновогодний режим потихоньку вступает в силу, работается уже непродуктивно, поэтому давайте немного порефлексируем. 
+Представьте, что у вас есть возможность отправить себе в начало года одно сообщение. Что бы вы написали? Делитесь в комментариях. Вдруг ваш совет — то, что кому-то из коллег нужно услышать перед началом нового года 💙 
+ А эсэмэмщик пока начнёт: не забрасывайте странные идеи только потому, что «как будто ту мач». Часто контент, придуманный за пять минут по приколу, приносит больше пользы, чем проекты, которые вы неделю обсуждали на созвонах. 
+ ❤ 6 👍 2 🔥 1 🤔 1 
+ 309 views 12:04 
+ Pressfeed 
+ Проверьте свои публикации в СМИ: возможно, половина из них не работает на ваш бизнес 🥲 
+Вы получили публикацию в Forbes и закрыли кипиай, показываете руководству охваты публикаций. А что показывают поисковики и нейросети? И в общем — что дальше: находят ли эту статью ваши потенциальные клиенты? Видят ли её поисковики? Используют ли нейронки в своих ответах?
+Вместе с Дмитрием Бычковым , основателем диджитал-агентства Redbee, собрали 7 бесплатных способов проверить, как ваши публикации работают на бизнес даже спустя полгода после выхода.
+Листайте карточки, открывайте свои публикации и проверяйте на практике. Надеемся, не разочаруетесь после проверки 😁 
+ ❤ 6 🔥 6 👍 2 
+ 349 views 07:18 
+ Pressfeed 
+ This media is not supported in your browser
+ VIEW IN TELEGRAM 
+ 0:44 
+ 165 views 09:55 
+ ❤ 1 
+ Pressfeed 
+ Через час начинаем разбирать, как продвигать бренды в 2027 году, когда контента с нейронками становится всё больше, а внимания аудитории — меньше.
+Поговорим о том, почему разовые охваты теряют ценность, как выстраивать доверие в эпоху ИИ, на какие каналы продвижения делать ставку и какие скиллы прокачивать пиарщикам и маркетологам в новом году. Вещают основатель коммуникационного агентства Breaking Trends Юлия Загитова и руководитель Академии Pressfeed Татьяна Кузнецова.
+ Подключайтесь ровно в 14:00 по мск по этой ссылке 💙 
+ ❤‍🔥 3 ❤ 2 
+ 206 views 10:00 
+ Pressfeed 
+ Please open Telegram to view this post
+ VIEW IN TELEGRAM 
+ 🔥 5 ❤ 3 
+ 201 views 12:04
 
 ССЫЛКИ:
-/blog
-/images/icons/favicons/fav_logo.ico?10
-/images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-/press
-/vk
-android-app://com.vkontakte.android/vkontakte/m.vk.com/press/ai-video-segmentation
-https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/press/ai-video-segmentation
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=dc9ca28e62e34cf8f1_3727033960427796089
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/pressfeed
+/s/pressfeed?before=8569
+/s/pressfeed?before=8593
+https://clck.ru/3SXLe3
+https://clck.ru/3SXLgY
+https://edu.pressfeed.ru/pl/webinar/show?id=3356561&amp;amp;utm_source=telegram&amp;amp;utm_medium=organic&amp;amp;utm_campaign=post221226
+https://edu.pressfeed.ru/pressfeed_practice_241226?utm_source=telegram&amp;amp;utm_medium=organic&amp;amp;utm_campaign=post221226
+https://pressfeed.ru/tg-channels?v=2
+https://t.me/dnevnikgordy
+https://t.me/pressfeed
+https://t.me/pressfeed/8569
+https://t.me/pressfeed/8569?single
+https://t.me/pressfeed/8570?single
+https://t.me/pressfeed/8571?single
+https://t.me/pressfeed/8572?single
+https://t.me/pressfeed/8573?single
+https://t.me/pressfeed/8574?single
+https://t.me/pressfeed/8575
+https://t.me/pressfeed/8576
+https://t.me/pressfeed/8577
+https://t.me/pressfeed/8578
+https://t.me/pressfeed/8579
+https://t.me/pressfeed/8580
+https://t.me/pressfeed/8580?single
+https://t.me/pressfeed/8581?single
+https://t.me/pressfeed/8582?single
+https://t.me/pressfeed/8583?single
+https://t.me/pressfeed/8584?single
+https://t.me/pressfeed/8585?single
+https://t.me/pressfeed/8586?single
+https://t.me/pressfeed/8587?single
+https://t.me/pressfeed/8588?single
+https://t.me/pressfeed/8589?single
+https://t.me/pressfeed/8590
+https://t.me/pressfeed/8591
+https://t.me/pressfeed/8592
+https://t.me/valleryfertser
+https://workspace.ru/awards/?utm_campaign=wda2027&amp;amp;utm_medium=email&amp;amp;utm_source=pressfeed

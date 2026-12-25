@@ -1,112 +1,64 @@
-URL: https://m.vk.ru/@vkvideonews-kak-publikovat-video-v-vk-video
+URL: https://reviews.yandex.ru/shop/nashdekor.ru
 КОД: 200
 ЗАГОЛОВКИ:
-Server: kittenx
-Date: Thu, 24 Dec 2026 05:55:57 GMT
+Transfer-Encoding: chunked
+Content-Security-Policy: child-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;connect-src 'self' blob: wss://*.yandex.net wss://yandex.net wss://*.yandex.ru wss://yandex.ru wss://*.ya.ru wss://ya.ru yandexmetrica.com:* mc.admetrica.ru mc.yandex.md clck.ru an.yandex.ru jstracer.yandex.ru amc.yandex.ru strm.yandex.ru *.strm.yandex.ru *.strm.yandex.net verify.yandex.ru *.verify.yandex.ru *.cdn.yandex.net network-lc.ru icmp0.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;default-src 'self' blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;img-src * data: blob:;script-src 'self' 'unsafe-inline' 'unsafe-eval' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru 'nonce-RpAIcJjnwzIfoU7tSaltUg==' mc.yandex.com;style-src blob: 'self' 'unsafe-inline' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;frame-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;media-src 'self' data: blob: *.s3.dzeninfra.ru strm.yandex.ru *.strm.yandex.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;font-src 'self' data: blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;base-uri none;worker-src blob: data: 'self' api-maps.yandex.ru *.api-maps.yandex.ru yastatic.net;object-src none;manifest-src 'self';frame-ancestors yandex.ru *.yandex.ru sandbox.toloka.yandex.com sandbox.iframe-toloka.com iframe-toloka.com yang.yandex-team.ru iframe-yang.yandex;report-uri https://csp.yandex.net/csp?from=reviews%3Adesktop&project=reef&reqid=1798177887506089-184409510266881457-w73cz5avdddth424-BAL&yandexuid=6725304321798177887&yandex_login=;
+Expires: Fri, 25 Dec 2026 05:56:27 GMT
+Cache-Control: no-cache,no-store,max-age=0,must-revalidate,no-transform
+Set-Cookie: _yasc=MYxRBh9e1M4TdalIY3uU09qCORVguRKrm987YMfY3sBb9YhAukLzcV0DSbGs3gi1fsE=; domain=.yandex.ru; path=/; expires=Mon, 22 Dec 2036 05:51:27 GMT; SameSite=None; Secure
+Set-Cookie: pi=yfAxhGfg+c811CZ7OiUmaaIU6l3xi2qMxC68tF+wWoeEPIYdO7Qq8gFzDkfI7AMrc16VIm8rIjpGKnhFJvAokzAZ1Ig=; Expires=Sun, 24-Dec-2028 05:51:27 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=cG6JAJrTaEoC7lyY0QOSigOFwx91YL68mGZYuM2ZahZ8pcj+1uMz60cH7sGRuMVAy9Gbf+upml48Di0PIolm6Uvp+44=; Expires=Sun, 24-Dec-2028 05:51:27 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=6725304321798177887; Expires=Sun, 24-Dec-2028 05:51:27 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=9665046921798177887; Path=/; Domain=.yandex.ru; Expires=Sat, 25 Dec 2027 05:51:27 GMT; Secure; HttpOnly; Partitioned
 Content-Type: text/html; charset=utf-8
-Content-Length: 616243
-Connection: close
-Cache-Control: no-store
-Content-Security-Policy: default-src 'none'; base-uri 'self'; object-src 'self'; connect-src 'self' data: vkcalls: blob: https://api-payments.fntchcl.ru https://api.fintech.vk.ru https://api.ft.vk.ru https://*.vk.com https://vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://*.vkvideo.ru wss://eh.vk.com wss://eh.vk.ru wss://*.cs7777.vk.com wss://*.cs7777.vk.ru wss://videowebrtc.okcdn.ru wss://videowebrtc.okcdn.ru:23433 wss://*.okcdn.ru https://*.okcdn.ru:23432 https://*.okcdn.ru:23456 https://*.calls-test.oneme.ru https://*.calls-test.oneme.ru:23432 wss://*.calls-test.oneme.ru wss://*.calls-test.oneme.ru:23432 wss://pubsub.live.vkvideo.ru wss://ovsu.mycdn.me wss://mc.yandex.com wss://mc.yandex.ru https://videowebrtc.okcdn.ru:23432 https://ad.mail.ru https://vc.go.mail.ru https://akashi.vk-portal.net https://api.ok.ru https://events.maps.vk.com https://events.maps.vk.ru https://privacy-cs.mail.ru https://r0.mail.ru https://st.mycdn.me https://tiles.maps.vk.com https://tiles.maps.vk.ru https://*.ms.vk.com https://*.ms.vk.ru https://*.mycdn.me https://*.okcdn.ru https://*.userapi.com https://*.vkuseraudio.net https://*.vkuseraudio.ru https://stacks.vk-portal.net https://r0.mradx.net https://r0.mradx.ru https://r.mradx.net https://r.mradx.ru https://sdk-api.apptracer.ru https://stats.vk-portal.net https://tns-counter.ru https://top-fwz1.mail.ru https://api.cloud.vkplay.ru https://rv.mail.ru https://rs.mail.ru https://ad.mail.ru https://yandex.ru https://an.yandex.ru https://mc.yandex.ru https://amc.yandex.ru https://mc.yandex.com https://yastatic.net https://api.vkvideo.ru https://vkvideo.ru https://browser.translate.yandex.net https://analytics.google.com https://*.emgsound.ru https://*.hostingradio.ru https://*.vkuser.net https://*.vkuserphoto.ru https://top-fwz1.mail.ru https://log.strm.yandex.ru https://*.strm.yandex.net https://vst.videolink.host https://wcm.weborama-tech.ru https://ad.adriver.ru https://bs.serving-sys.ru https://hls.newradio.ru https://hls.studio21.ru https://*.radio-holding.ru https://pixel.adlooxtracking.ru https://whitei.net https://gstatic.com/generate_204 https://connectivitycheck.gstatic.com/generate_204 https://captive.apple.com https://edge.microsoft.com/captiveportal/generate_204 https://cloudflareok.com https://detectportal.firefox.com/canonical.html https://video-ai-assistant.one-infra.ru https://vst.dfn-network.pro https://*.odkl.ru https://object2-ac.vk-apps.com https://*.ms.dzen.ru https://*.cdn-vk.ru https://bugtracker-staging.spec.vkteam.ru https://bugtracker.spec.vkteam.ru; img-src 'self' blob: data: https://*.vk.com https://*.assetcache.ru https://*.vk.ru https://vk.ru https://vk.com https://ok.ru https://*.ok.ru https://*.vkuserphoto.ru https://tiles.maps.vk.com https://tiles.maps.vk.ru https://vk-callback.go.mail.ru https://i.mycdn.me https://st.mycdn.me https://*.mail.ru https://*.mradx.net https://*.mradx.ru https://*.mds.yandex.net https://wcm.weborama-tech.ru https://www.tns-counter.ru https://top-fwz1.mail.ru https://*.userapi.com https://yandex.ru https://amc.yandex.ru https://mc.yandex.ru https://mc.yandex.com https://favicon.yandex.net https://eye.targetads.io https://ad.adriver.ru https://ev.adriver.ru https://*.ms.vk.com https://*.ms.vk.ru https://core-renderer-tiles.maps.yandex.net https://*.api-maps.yandex.ru https://yastatic.net https://pixel.adlooxtracking.ru https://bs.serving-sys.ru https://vkplay.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.culture.ru https://fonts.gstatic.com https://i.vimeocdn.com https://i.ytimg.com https://sb.scorecardresearch.com https://zonkpro.ru https://pp.vk.me https://assets.yclients.com https://avatars.dzeninfra.ru https://bs.serving-sys.ru https://static-maps.yandex.ru https://static.tapclap.com https://*.amgradio.ru https://*.cdn-vk.ru https://iv.okcdn.ru https://vst.dfn-network.pro https://*.admon.pro https://*.telecid.ru https://*.tns-counter.ru https://*.traceon.ru https://object2-ac.vk-apps.com; font-src 'self' data: blob: https://vk.com https://vk.ru https://*.vk.com https://*.mradx.net https://*.mradx.ru https://*.gstatic.com https://yastatic.net https://*.assetcache.ru https://*.vk.ru https://vkvideo.ru https://*.vkvideo.ru https://cdn.megabonus.com https://rsms.me; media-src * blob: data:; manifest-src 'self' https://m.vk.com https://m.vkvideo.ru https://m.vk.ru; worker-src 'self' blob: https://vk.com https://vk.ru https://st.vk.ru; frame-src * vkcalls: blob:; form-action 'self' about: https://activebot.ru https://senler.ru https://smmbox.com https://cloud.mail.ru https://pu.vk.com https://pu.vk.ru https://vk.com https://vu.vk.com https://vu.vk.ru https://m.vk.com https://vk.ru https://m.vk.ru https://co.vkpay.io https://co.vkpay.ru https://cpg.money.mail.ru https://oauth.vk.ru https://login.assetcache.ru https://login.assetcache.ru/ https://login.vk.ru https://login.vk.ru/; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://mail.ru https://*.mail.ru https://r.mradx.net https://r.mradx.ru https://s.ytimg.com https://yandex.ru https://*.yandex.ru https://*.google-analytics.com https://maps.googleapis.com https://translate.googleapis.com https://google.com https://*.vkpartner.ru https://*.moatads.com https://*.adlooxtracking.ru https://*.serving-sys.ru https://*.weborama-tech.ru https://cdn.ampproject.org https://*.vk-cdn.net https://yastatic.net https://analytics.tiktok.com https://*.vkvideo.ru https://*.cdn-vk.ru; style-src 'self' 'unsafe-inline' https://vk.com https://*.vk.com https://vk.ru https://*.assetcache.ru https://*.vk.ru https://static.vk.me https://r.mradx.net https://r.mradx.ru https://*.googleapis.com https://*.vkvideo.ru https://yastatic.net; upgrade-insecure-requests; report-uri https://vk.com/csp https://vk.ru/csp; report-to csp-endpoint;
-Document-Policy: include-js-call-stacks-in-crash-reports
-Link: <https://api.vk.ru/>; rel=dns-prefetch
-Link: <https://top-fwz1.mail.ru/>; rel=dns-prefetch
-Link: <https://r3.mail.ru/>; rel=dns-prefetch
-Link: <https://www.tns-counter.ru/>; rel=dns-prefetch
-Link: <https://stats.vk-portal.net/>; rel=dns-prefetch
-Link: <https://sb.scorecardresearch.com/>; rel=dns-prefetch
-Link: <https://st1-85.vk.ru/>; rel=dns-prefetch
-Report-To: {"group":"csp-endpoint","max_age":604800,"endpoints":[{"url":"https:\/\/m.vk.ru\/csp"}]}
-Reporting-Endpoints: default="https://m.vk.ru/browser_reports?dest=default_reports", csp-endpoint="https://m.vk.ru/csp"
-Set-Cookie: remixstid=663534535_jcWzjSzMb3iwa4G06H4zWfwlfJtfhgOG5j9H9QNZPcL; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:57 GMT; Secure; SameSite=None
-Set-Cookie: remixstlid=9081764026637635324_j502H0qgLuopVNOYaHNjAo3bA5iSceTGhv2owfdwisH; Path=/; Domain=vk.ru; Expires=Fri, 24 Dec 2027 05:55:57 GMT; Secure; SameSite=None
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixlang=0; expires=Sat, 25 Dec 2027 09:23:07 GMT; path=/; domain=.vk.ru
-Set-Cookie: remixir=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure; HttpOnly
-Set-Cookie: remixQUIC=DELETED; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixff=0; expires=Sun, 03 Jan 2027 05:55:57 GMT; path=/; domain=.vk.ru; secure
-Set-Cookie: remixua=54%7C630%7C320%7C2329995100; expires=Sun, 19 Dec 2027 23:45:27 GMT; path=/; domain=.vk.ru; secure
-X-Frame-Options: sameorigin
-X-Frontend-Release: 263032
-X-Powered-By: KPHP/7.4.128045
-X-Runtime-Kind: kphp
-X-Xss-Protection: 1; report=/xss_reports
-Strict-Transport-Security: max-age=15768000
-X-Frontend: front925000
-Access-Control-Expose-Headers: X-Frontend
-X-Trace-Id: Kd-0X-Cfe45rOv9h4HdYmPleTIiG2g
-Server-Timing: tid;desc="Kd-0X-Cfe45rOv9h4HdYmPleTIiG2g",front;dur=189.292
+X-Req-Id: 1798177887506089-184409510266881457-w73cz5avdddth424-BAL
+X-Yandex-Req-Id: 1798177887506089-184409510266881457-w73cz5avdddth424-BAL
+Connection: Close
 
-Как публиковать видео в VK Видео | ВКонтакте 
- VK Видео для авторов 
- Как публиковать видео в VK Видео 
- VK Видео для авторов · 17 дек 2024
- Решили стать автором VK Видео и уже создали своё сообщество ВКонтакте ? Отлично: осталось выложить первый ролик!
- Как загрузить видео, настроить приватность и запланировать отложенный постинг — на эти и другие вопросы отвечаем в статье.
- Какие есть требования к видео 
- Прежде чем опубликовать видео, убедитесь, что оно соответствует правилам ВКонтакте и техническим требованиям VK Видео. На платформе поддерживаются ролики разрешением до 4К и размером до 256 Гб в форматах: AVI, MP4, 3GP, MPEG, MOV, FLV, F4V, WMV, MKV, WEBM, VOB, RM, RMVB, M4V, MPG, OGV, TS, M2TS, MTS.
- Вот несколько советов, чтобы ваш контент увидело как можно больше зрителей:
- Следите за качеством картинки и звука. Нечёткие кадры с дефектами и плохим аудиосопровождением вряд ли понравятся аудитории, поэтому такие ролики не попадают в рекомендации VK Видео. Старайтесь размещать видео в разрешении не менее 720p , а лучше 1080p или 4К. Учитывайте, что обработка файлов высокого качества может занять некоторое время, но это того стоит!
- Обращайте внимание на хронометраж видео. Алгоритмы VK Видео продвигают ролики длиной от 3 минут , но главное — это, конечно, содержание. Старайтесь удерживать внимание зрителя на протяжении всего видео. Чем дольше люди смотрят ваш ролик, тем выше шансы, что он окажется в рекомендациях.
- Привлекайте зрителей ярким и интересным видеорядом с первых секунд. Избегайте формата слайд-шоу. Снимайте и монтируйте так, чтобы ролик был живым и динамичным, без скучных статичных кадров.
- Как опубликовать видео 
- С компьютера 
- Зайдите на сайт vkvideo.ru или откройте раздел «Видео» ВКонтакте . 
- В правом верхнем углу нажмите «+» , затем — «Добавить видео» .
- 1 из 2
- Выберите из списка своё сообщество VK Видео . 
- Это особенно важный шаг для авторов VK Видео. Если вы не выберете своё сообщество, видео опубликуется на вашей личной странице ВКонтакте, а не в VK Видео. Прикрепите видеофайл — его можно загрузить с компьютера или добавить по ссылке с другого сайта.
- 1 из 2
- Добавьте название и описание ролика, задайте настройки . Здесь же можно загрузить обложку видео.
- Важно: загрузить обложку можно только с компьютера . Советуем сделать её яркой и эффектной, но не перегружать деталями, ведь именно по обложке пользователи будут находить и запоминать вас. Оригинальный дизайн поможет выделиться среди остальных, привлечь внимание к видео и увеличить количество просмотров. Чтобы обложка выглядела привлекательно на всех устройствах, загрузите изображение в высоком разрешении.
- Рекомендуемое разрешение обложки: 2268 x 378
- Формат: JPG, PNG
- На данном этапе вы также можете сделать несколько клипов из своего видео и сразу же привязать их к ролику — это поможет его продвижению. Нажмите «Опубликовать» .
- В мобильном приложении ВКонтакте 
- Откройте раздел «Видео» в своём сообществе и нажмите «Добавить видео» .
- Выберите видео для загрузки.
- Добавьте название и описание ролика, задайте настройки .
- Нажмите «Опубликовать видео» .
- В отдельном мобильном приложении VK Видео 
- Чтобы воспользоваться этим способом, убедитесь, что вы предоставили приложению полный доступ к вашей медиатеке на устройстве.
- В правом верхнем углу нажмите «+» , затем — «Загрузить видео» . 
- Выберите видео для загрузки.
- Добавьте название и описание ролика, задайте настройки .
- Нажмите «Опубликовать видео» .
- Как запланировать отложенную публикацию видео 
- Если вы хотите, чтобы видео вышло позже, используйте отложенную публикацию — эта функция доступна только в версии ВКонтакте для компьютера.
- Для этого при загрузке видео во вкладке «Публикация» выберите дату и время, когда ролик должен быть опубликован. Затем нажмите «Запланировать публикацию» .
- Как настроить приватность видео 
- При загрузке видео во вкладке «Публикация» выберите, кто может смотреть и комментировать ваш ролик: 
- Все пользователи
- Подписчики сообщества
- Редакторы и администраторы
- У кого есть ссылка
- Доны сообщества — если у вас подключён VK Donut 
- Настройки приватности можно изменить и после публикации видео — для этого нажмите «Редактировать» у конкретного ролика и выберите, кто может его смотреть и комментировать.
- Мы рекомендуем предоставить доступ к видео всем пользователям , если ваша цель — привлечение новой аудитории и монетизация контента. Исключение можно сделать для тех роликов, которые предназначены только для ваших донов . Как встроить видео на сайт 
- Опубликованные видео можно добавить на свой сайт — функция доступна только в версии ВКонтакте для компьютера.
- Откройте опубликованное видео.
- Нажмите на «…» под видео и выберите пункт «Экспортировать» .
- Задайте настройки для ролика, затем скопируйте содержимое поля «Код для вставки» .
- Добавьте скопированный фрагмент в код в системе управления сайтом.
- Наша команда постоянно работает над улучшением приложения VK Видео и расширением возможностей для авторов. Не забывайте регулярно обновляться, чтобы не пропустить новые фичи, и обязательно следите за нашим сообществом !
- 6468 просмотров · 16 поделились
- 6468 просмотров
+Наш декор — отзывы 
+ Найти 
+ Войти 
+ Поиск Алиса AI Отзывы Отзывы Картинки Видео Карты Товары Финансы Квартиры Переводчик 
+ Все 
+ Наш декор
+ Стеновые панели 
+ Перейти на сайт
+ nashdekor.ru 
+ Больше отзывов про Наш декор
+ Олимпия 
+ Сообщить об ошибке 
+ Настройки 
+ ya.ru 
+ О компании Коммерческие предложения Вакансии Лицензия на использование Политика конфиденциальности Правила рекомендаций 
+ Яндекс Яндекс Яндекс {"0_7oih0":{"state":{"headerProps":{"form":{"action":"/ugcpub/object/shop/nashdekor.ru","searchLabel":"Найти","clearLabel":"Очистить","logo":{"href":"//ya.ru","size":44}},"actions":{"favorites":{"ariaLabel":"Избранное","targetServiceUrl":"https://ya.ru/favs?from=desktop_header&lr=29364"}},"user":{"loggedIn":false,"ariaLabel":"Меню","plus":false,"birthdayHat":false,"child":false,"dialogProps":{"host":"yandex.ru","lang":"ru","project":"reviews","queryParams":{"exp_flags":"skin","preset":"oceania","utm_source":"reviews-app"},"retpath":"https%3A%2F%2Freviews.yandex.ru%2Fugcpub%2Fobject%2Fshop%2Fnashdekor.ru%3Flr%3D29364%26pers_suggest%3D0%26text%3Dsite%253Anashdekor.ru%26ncrnd%3D67719","tld":"ru","platform":"desktop"},"loginUrl":"https://passport.yandex.ru/auth?retpath=%2F&origin=serp_desktop_auth_new","loginText":"Войти"},"navigation":{"tabs":[{"id":"search","label":"Поиск","url":"//yandex.ru/search","params":{"text":"[$query]","site":"[$site]","source":"tabbar"}},{"id":"alice_chat","label":"Алиса AI","url":"//yandex.ru/alice","params":{"reqid":"1798177887506089-184409510266881457-w73cz5avdddth424-BAL","utm_source":"yandex","utm_campaign":"serp_alicetab_chat","utm_medium":"interface","alice_deeplink":"[$aliceDeeplink]","source_query":"[$query]","theme":"serp"},"target":"_self","viewTransition":true},{"id":"reviews","label":"Отзывы","url":"/shop/nashdekor.ru","params":{"from":"tabbar"},"target":"_self"},{"id":"images","label":"Картинки","url":"//yandex.ru/images/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","nomisspell":"[$nomisspell]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"video","label":"Видео","url":"//yandex.ru/video/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"maps","label":"Карты","url":"//yandex.ru/maps","params":{"text":"[$query]","source":"serp_navig"}},{"id":"products","label":"Товары","url":"//yandex.ru/search","params":{"text":"[$query]","noreask":"[$noreask]","products_mode":"1","from":"tabbar"}},{"id":"finance","label":"Финансы","url":"//yandex.ru/finance","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"realty","label":"Квартиры","url":"//yandex.ru/realty/search","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"translate","label":"Переводчик","url":"//translate.yandex.ru","params":{"text":"[$query]","from":"tabbar"}},{"id":"all","label":"Все","url":"//yandex.ru/all","params":{"text":"[$query]","from":"tabbar"}}],"alwaysVisibleTabs":11},"context":{"query":"nashdekor.ru","reqid":"1798177887506089-184409510266881457-w73cz5avdddth424-BAL","lr":"29364","aliceDeeplink":"{\"text\":\"site:nashdekor.ru\"}","selectedTabId":"reviews","counters":{"type":"b","data":{"$header":"0_7oihz000","logo":"0_7oihz001","advanced-search":"0_7oihz002","login":"0_7oihz004","usermenu":"0_7oihz005","more-button":"0_7oihz006","cbir":"0_7oihz007","clear":"0_7oihz008","submit":"0_7oihz009","alice":"0_7oihz00a","favorites":"0_7oihz00b","ecom-orders":"0_7oihz00c","weather-informer":"0_7oihz00d","$navigation":"0_7oihz00e","item":"0_7oihz00z","tab-search":"0_7oihz00g","tab-alice_chat":"0_7oihz00i","tab-reviews":"0_7oihz00k","tab-images":"0_7oihz00m","tab-video":"0_7oihz00o","tab-maps":"0_7oihz00q","tab-products":"0_7oihz00s","tab-finance":"0_7oihz00u","tab-realty":"0_7oihz00w","tab-translate":"0_7oihz00y","tab-all":"0_7oihz010"}}},"loggedIn":false,"mix":{"outerContainer":[]},"suggestUrl":"/ugcpub/suggest?strict=true&source=common&srv=reviews_ru_desktop&platform=desktop&min_reviews_count=1&remove_punctuation=true","suggestPlaceholder":"Найти отзывы на товары и магазины","initialRender":true},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_7oihw01-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"header"}}}}},"type":"reviews/page","subtype":"header","rootContext":{}},"0_7oih1":{"state":{"mainProps":{"title":"Наш декор","subtitle":"Стеновые панели","logoUrl":"https://favicon.yandex.net/favicon/v2/nashdekor.ru?size=120&stub=1","logoAlt":"Наш декор","rating":0,"reviewsCount":0,"ratingCount":0,"shareData":{"url":"https://reviews.yandex.ru/ugcpub/object/shop/nashdekor.ru?lr=29364&pers_suggest=0&text=site%3Anashdekor.ru&utm_source=share_button"},"url":"nashdekor.ru"},"searchData":{},"ugcData":{"reviews":{"count":0,"totalCount":0,"items":[]},"status":"finish","csrfToken":"null","hasMore":false,"ranking":"","aspectId":"","aspectKey":"","searchQuery":"","searchAspectId":"","searchAspectTag":"","searchUtmSource":"","isNps":false,"hideReactions":true,"longAspectsName":false,"fetchedReviewsCount":0,"showAuthorLevel":false,"hasNewDesign":false,"hasRatingTen":false,"unfilteredReviewsCount":0,"myReview":{"object":{"id":""},"author":{"name":"Анонимный пользователь","avatarId":"0/0-0","hasPublicProfile":false,"linkTheme":"normal","scoreQuestion":""},"photos":[],"text":"","fullText":"","textTranslations":{}},"zeroSuggestForSearch":{"items":[]},"ratingStats":[0,0,0,0,0],"usedRatingStats":[0,0,0,0,0],"historicalRatingTrend":"NO_NEW_RATINGS_LONG_TIME","isTrusted":false,"statusAgeDays":0,"hiddenReviewsPercent":0,"answeredReviewsCategory":"rarely"},"isLoggedIn":false,"ugcRequestParams":{"limit":5,"initLimit":5,"appId":"vertical-object","hideReactions":true,"disableFetchOnFirstRender":true,"objectId":"/site/bmFzaGRla29yLnJ1","otype":"Site","requestParams":{"isSiteShop":1}},"isRichPreSearchEnabled":true,"rsyData":{"bluelinkText":"Наш декор Стеновые панели","src":"https://yandex.ru/ads/system/context.js","blockIds":{"betweenReviewEvenDesktop":"R-I-10486202-4","betweenReviewOddDesktop":"R-I-10486202-3","betweenReviewTouch":"R-I-10486871-3","endlessTapeTouch":"R-I-10486871-5","inHeaderDesktop":"R-I-10486202-1","mainTouch":"R-I-10486871-6","rightDesktop":"R-I-10486202-2"}},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_7oihw02-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"site"}}}}},"type":"reviews/page","subtype":"site","rootContext":{}},"2_7oih2":{"state":{"linksGroups":[{"type":"geo","links":[{"label":"Олимпия","title":"Олимпия","url":"//yandex.ru/tune/geo","logNode":{"name":"region"},"target":"_self","a11yLabel":"Ваш регион Олимпия","needRetpath":true}]},{"type":"feedback","links":[{"label":"Сообщить об ошибке","logNode":{"name":"feedback","attrs":{"behaviour":{"type":"dynamic"}}}}]},{"type":"settings","links":[{"label":"Настройки","url":"//yandex.ru/tune/common","logNode":{"name":"settings"},"target":"_self","needRetpath":true}]},{"type":"morda","links":[{"label":"ya.ru","url":"//ya.ru/?from=reviews_vertical_footer","logNode":{"name":"morda"},"target":"_self"}]},{"type":"company","links":[{"label":"О компании","url":"https://company.yandex.ru","logNode":{"name":"about"},"target":"_blank"},{"label":"Коммерческие предложения","url":"/search/direct?text=site%3Anashdekor.ru&filters_docs=direct_cm","logNode":{"name":"commercial"},"target":"_blank"},{"label":"Вакансии","url":"//yandex.ru/jobs","logNode":{"name":"vacancy"},"target":"_blank"},{"label":"Лицензия на использование","url":"//yandex.ru/legal/termsofuse/","logNode":{"name":"license"},"target":"_blank"},{"label":"Политика конфиденциальности","url":"//yandex.ru/legal/confidential/","logNode":{"name":"confidential"},"target":"_blank"},{"label":"Правила рекомендаций","url":"//yandex.ru/legal/recommendations/#index__search","logNode":{"name":"recommendations"},"target":"_blank"}],"a11yHidden":true}],"reportFeedbackProps":{"feature":"Вертикаль отзывов","title":"Сообщить об ошибке","checkBoxLabels":[]},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_7oihw03-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"footer"}}}}},"type":"reviews/page","subtype":"footer","rootContext":{}},"2_7oih3":{"state":{"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_7oihw05-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"mini-suggest-load"}}}}},"type":"mini-suggest-load","rootContext":{}},"2_7oih4":{"state":{"statusCode":"200","path":"ugcpub/object/shop/nashdekor.ru","ugcStat":{"reviewsCount":0,"itemsCount":0},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_7oihw06-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"logger"}}}}},"type":"reviews/page","subtype":"logger","rootContext":{}}}
 
 ССЫЛКИ:
-/@vkvideonews-kak-sozdat-soobschestvo-vkontakte-i-stat-avtorom-vk-video
-/@vkvideonews-pleilisty-v-vk-video-zachem-oni-nuzhny-i-kak-ih-sozdat
-/away.php?to=https%3A%2F%2Fvkvideo.ru
-/images/icons/favicons/fav_logo.ico?10
-/images/icons/pwa/apple/default.png?15
-/images/icons/pwa/favicon_32.png?12
-/manifest.webmanifest?ver=228
-/vkvideoauthors
-android-app://com.vkontakte.android/vkontakte/m.vk.com/@vkvideonews-kak-publikovat-video-v-vk-video
-https://st1-85.vk.ru/css/fonts/VKSansDisplayDemiBoldFaux.v100.woff2
-https://vk.ru/@vkvideonews-kak-publikovat-video-v-vk-video
-https://vk.ru/@vkvideonews-kak-sozdat-soobschestvo-vkontakte-i-stat-avtorom-vk-video
-https://vk.ru/donuts
-https://vk.ru/terms
-https://vk.ru/vkvideonews
+//translate.yandex.ru?text=nashdekor.ru&amp;from=tabbar
+//ya.ru
+//ya.ru/?from=reviews_vertical_footer
+//yandex.ru/alice?reqid=1798177887506089-184409510266881457-w73cz5avdddth424-BAL&amp;utm_source=yandex&amp;utm_campaign=serp_alicetab_chat&amp;utm_medium=interface&amp;alice_deeplink=%7B%22text%22%3A%22site%3Anashdekor.ru%22%7D&amp;source_query=nashdekor.ru&amp;theme=serp
+//yandex.ru/all?text=nashdekor.ru&amp;from=tabbar
+//yandex.ru/finance?text=nashdekor.ru&amp;lr=29364&amp;from=tabbar
+//yandex.ru/images/search?text=nashdekor.ru&amp;parent-reqid=1798177887506089-184409510266881457-w73cz5avdddth424-BAL&amp;from=tabbar
+//yandex.ru/jobs
+//yandex.ru/legal/confidential/
+//yandex.ru/legal/termsofuse/
+//yandex.ru/maps?text=nashdekor.ru&amp;source=serp_navig
+//yandex.ru/realty/search?text=nashdekor.ru&amp;lr=29364&amp;from=tabbar
+//yandex.ru/search?text=nashdekor.ru&amp;products_mode=1&amp;from=tabbar
+//yandex.ru/search?text=nashdekor.ru&amp;source=tabbar
+//yandex.ru/tune/common
+//yandex.ru/tune/geo
+//yandex.ru/video/search?text=nashdekor.ru&amp;parent-reqid=1798177887506089-184409510266881457-w73cz5avdddth424-BAL&amp;from=tabbar
+//yastatic.net/s3/home/fonts/ys/4/text-bold.woff2
+//yastatic.net/s3/home/fonts/ys/4/text-medium.woff2
+//yastatic.net/s3/home/fonts/ys/4/text-regular.woff2
+//yastatic.net/s3/reefstatic/_/v2/static/media/AppFavicon-Icon_size64_ru.53b1bf2f.png
+/search/direct?text=site%3Anashdekor.ru&amp;filters_docs=direct_cm
+/shop/nashdekor.ru?from=tabbar
+https://company.yandex.ru
+https://nashdekor.ru
+https://passport.yandex.ru/auth?retpath=%2F&amp;origin=serp_desktop_auth_new
+https://reviews.yandex.ru/shop/nashdekor.ru
+https://ya.ru/favs?from=desktop_header&amp;lr=29364
+https://yandex.ru/search/?text=Наш декор+отзывы&amp;utm_source=reviews

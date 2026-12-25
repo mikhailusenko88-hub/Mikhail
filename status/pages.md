@@ -1,5 +1,5 @@
 # Снятые страницы
 
-- 01 200 https://m.vk.ru/@vkvideoauthors-tips-about-video (5863 симв.)
-- 02 200 https://m.vk.ru/@vkvideonews-kak-publikovat-video-v-vk-video (5113 симв.)
-- 03 200 https://m.vk.ru/press/ai-video-segmentation (1870 симв.)
+- 01 200 https://t.me/s/nashdekorspb (3759 симв.)
+- 02 200 https://reviews.yandex.ru/shop/nashdekor.ru (8776 симв.)
+- 03 200 https://t.me/s/pressfeed (5727 симв.)
