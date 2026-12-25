@@ -15,7 +15,8 @@
   "tr_es_ruya",
   "tr_baba_harclik",
   "tr_kayinvalide_dizi",
-  "tr_dede_fal"
+  "tr_dede_fal",
+  "tr_grup_test"
  ],
  "history": [
   {
@@ -177,6 +178,16 @@
    "title": "Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-25 12:21 МСК"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 2,
+   "key": "tr_grup_test",
+   "no": 17,
+   "link": "https://youtube.com/shorts/5wH2IsEYPyU",
+   "title": "Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts",
+   "pl": true,
+   "at": "2026-12-25 17:21 МСК"
   }
  ]
 }
