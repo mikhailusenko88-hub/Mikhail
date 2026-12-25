@@ -28,3 +28,4 @@
 | 2026-12-24 | 2 | №28 | kg_ayal_koynok | https://youtube.com/shorts/ENelB8M_ihA | public |
 | 2026-12-24 | 3 | №29 | kg_bayke_game | https://youtube.com/shorts/cmU08ykwEW4 | public |
 | 2026-12-25 | 1 | №30 | kg_kaynata_nomer | https://youtube.com/shorts/a-0g3MTTSmo | public |
+| 2026-12-25 | 2 | №31 | kg_apa_onlayn | https://youtube.com/shorts/E2EGLwLJsTQ | public |
