@@ -1,3 +1,14 @@
+# IndexNow — 2026-12-25 09:29 UTC, коммит 4048838
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (1) из 5 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/ugolki/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-24 09:40 UTC, коммит 8b5de60
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 3 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -470,29 +481,3 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 137 изменённых файлов; без изменений по сути (только ?v=): 132
 - отправлять нечего (изменились не страницы)
-
----
-
-# IndexNow — 2026-12-17 09:29 UTC, коммит 2de361b
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (21) из 27 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/p/a201-2/
-  https://nashdekor.ru/p/a201/
-  https://nashdekor.ru/p/a902/
-  https://nashdekor.ru/p/a903/
-  https://nashdekor.ru/p/a904/
-  https://nashdekor.ru/p/a905/
-  https://nashdekor.ru/p/a906/
-  https://nashdekor.ru/p/a907/
-  https://nashdekor.ru/p/a908/
-  https://nashdekor.ru/p/a910/
-  https://nashdekor.ru/p/a912/
-  https://nashdekor.ru/p/a913/
-  https://nashdekor.ru/p/a915/
-  … и ещё 6
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
