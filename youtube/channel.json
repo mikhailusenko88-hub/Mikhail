@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "319",
- "videos": "131",
+ "subs": "320",
+ "videos": "132",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -15,6 +15,18 @@
   }
  ],
  "last": [
+  {
+   "id": "ZR-J8SbLfck",
+   "title": "🫖 КТО СВИСТИТ НА КУХНЕ?! Барсик и друзья ловят свистуна | Кот Барсик | Новая серия 75",
+   "published": "2026-12-25T06:30:00Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M56S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "mS4wwU3s_M8",
    "title": "🎄 НОС ОГРОМНЫЙ?! Кто живёт в ёлочном шарике | Кот Барсик | Новая серия 74",
@@ -48,7 +60,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 2,
+   "views": 13,
    "likes": 0
   },
   {
@@ -96,8 +108,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M45S",
-   "views": 1989,
-   "likes": 4
+   "views": 2281,
+   "likes": 5
   },
   {
    "id": "Efb9Iq4Qv5U",
@@ -180,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 37,
+   "views": 42,
    "likes": 0
   },
   {
@@ -204,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M35S",
-   "views": 8,
+   "views": 9,
    "likes": 0
   },
   {
@@ -216,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M38S",
-   "views": 2736,
+   "views": 2738,
    "likes": 4
   },
   {
@@ -240,19 +252,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT24M36S",
-   "views": 7,
-   "likes": 1
-  },
-  {
-   "id": "UvkxKKit2s4",
-   "title": "🪣 ВЕДРО ОТВЕЧАЕТ?! Где живёт эхо | Кот Барсик | Новая серия 63",
-   "published": "2026-12-19T00:00:32Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M24S",
-   "views": 6,
+   "views": 8,
    "likes": 1
   }
  ]
