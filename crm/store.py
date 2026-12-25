@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import contextlib
 import json
+import math
 import os
 import re
 import sqlite3
@@ -387,12 +388,63 @@ def split_contact(contact: str) -> tuple[str, str, str]:
     return phone, email, messenger
 
 
-# 18.12.2026: заявки с почтой из случайных букв (zvqkxjtbpfwr@mail.ru) и чужим номером. Заявку не блокируем —
-# только предупреждаем в пуше и карточке. Подобрано на ~400 настоящих адресах, именах и фамилиях (латиницей):
-# ложных срабатываний нет (Мкртчян, Щербакова, Пржевальский — проходят), случайные 12 букв ловит примерно в 7 из 10.
+# 18.12.2026: заявки с почтой из случайных букв (бот: 12 случайных латинских букв @mail.ru, имя и номер каждый раз
+# другие). Заявку не блокируем — только предупреждаем в пуше и карточке.
+# 25.12.2026: первая проверка пропустила seegkufaaxmm@mail.ru (гласных много) — добавлена «правдоподобность» пар букв.
+# Таблица пар — из ~1 600 русских имён, фамилий, слов и городов в пяти транслитах (zh/kh/ts, j, ia/iu, x, tch) и частых
+# английских слов. Проверено: имя+фамилия и слово+слово слитно (4 000 пар, 3 000 троек) — ложных нет; Мкртчян,
+# Щербакова, Пржевальский, dizajnbjuro, solovjova — проходят; случайные 12 букв ловит примерно 9 из 10.
 JUNK_VOWELS = set("aeiouy")
 JUNK_DIGRAPHS = ("shch", "sch", "sh", "ch", "zh", "kh", "ts", "th", "ph", "ck", "gh")
 JUNK_KEYBOARD = ("qwert", "werty", "asdfg", "sdfgh", "zxcvb", "xcvbn", "yuiop", "ghjkl", "qazwsx", "1qaz2wsx")
+JUNK_PAIRS_TXT = """
+a: a11 b31 c16 d28 e9 f7 g12 h9 i33 j22 k42 l96 m20 n180 p7 r147 s64 t59 u8 v55 x6 y36 z24
+b: a22 d2 e42 g1 i26 j4 l7 n1 o26 r16 u21 y7 z2
+c: a8 c1 e23 h122 i4 k4 l1 o13 r4 t5 v4 y6
+d: a41 d3 e33 g1 i34 j1 k8 m10 o49 r22 s1 u5 v5 w1 z1
+e: a12 b15 c9 d21 e15 f5 g12 h2 i12 j14 k28 l97 m32 n105 o7 p6 r126 s48 t58 v150 w2 x3 y25 z10
+f: a8 e13 f2 i17 j2 l2 o8 r8 t2 u1 y3
+g: a34 d5 e44 h2 i10 k1 l8 n4 o43 r33 u7 y1
+h: a61 c3 d3 e75 g4 i44 j7 k26 l3 m2 n16 o45 r3 s4 t5 u12 y9
+i: a89 b9 c24 d15 e22 f4 g24 h10 i54 j33 k67 l61 m32 n116 o7 p14 r25 s60 t44 u11 v21 x8 y75 z10
+j: a73 b1 c2 d4 e9 i3 k5 l1 n5 o33 t1 u15 y1
+k: a93 e15 h35 i44 j1 k5 l3 n6 o125 r28 s23 t13 u24 v6 y4
+l: a97 c3 d9 e83 f2 g5 i125 j19 k10 l17 m2 n21 o48 p1 s13 t15 u19 v2 y38 z3
+m: a84 b4 e43 i58 j4 k6 l4 m2 n6 o44 p1 s2 u8 y7
+n: a120 b3 c10 d23 e34 f2 g11 i126 j5 k15 n23 o90 s12 t36 u3 y32 z1
+o: a2 b17 c9 d24 e10 f18 g18 h3 i13 j12 k38 l99 m28 n71 o6 p9 r107 s50 t30 u14 v288 w4 x3 y10 z18
+p: a23 c3 e33 h6 i6 j3 k1 l3 n1 o37 p4 r32 s1 t2 u1 y4
+q: u2
+r: a84 b13 c3 d7 e48 f1 g23 h3 i118 j11 k22 l7 m7 n17 o131 p2 s11 t24 u20 v8 x3 y35 z4
+s: a44 c12 e82 h62 i54 j6 k62 l32 m5 n19 o42 p8 q1 s10 t86 u10 v8 w1 y12
+t: a52 b2 c52 d1 e51 h20 i48 j5 k11 l8 n4 o65 p1 r35 s20 t8 u17 v7 y21 z15
+u: a5 b11 c6 d27 e3 f1 g6 h5 i2 k24 l30 m19 n13 p7 r30 s24 t13 x3 z8
+v: a58 c5 e59 g10 i39 j4 k1 l18 n5 o23 r3 s24 t9 y13
+w: a2 e5 h5 i3 n1 o8
+x: a10 e1 g1 i4 m1 n1 o8 p1 r1 u1
+y: a87 b2 c1 d2 e45 i16 j16 k7 l6 m1 n10 o33 p1 s12 t5 u14 y16
+z: a41 d5 e19 h36 i11 k1 l2 m1 n12 o11 v7 y2
+"""
+
+
+def _junk_pairs() -> tuple[dict[str, int], dict[str, int]]:
+    pairs: dict[str, int] = {}
+    for line in JUNK_PAIRS_TXT.strip().splitlines():
+        a, rest = line.split(":", 1)
+        for item in rest.split():
+            pairs[a.strip() + item[0]] = int(item[1:])
+    rows = {a: sum(v for k, v in pairs.items() if k[0] == a) for a in "abcdefghijklmnopqrstuvwxyz"}
+    return pairs, rows
+
+
+JUNK_PAIRS, JUNK_ROWS = _junk_pairs()
+
+
+def _pairs_score(run: str) -> float:
+    """Насколько непривычны пары букв (средняя «неожиданность», одну самую странную пару прощаем — стык двух слов)."""
+    v = sorted((-math.log((JUNK_PAIRS.get(a + b, 0) + 0.5) / (JUNK_ROWS.get(a, 0) + 13)) for a, b in zip(run, run[1:])),
+               reverse=True)[1:]
+    return sum(v) / len(v) if v else 0.0
 
 
 def _junk_score(run: str) -> int:
@@ -400,24 +452,31 @@ def _junk_score(run: str) -> int:
     s = run
     for dg in JUNK_DIGRAPHS:
         s = s.replace(dg, "C")
+    s = s.replace("j", "a")                     # j в транслите почти гласная: bjuro, solovjov, dizajn
     cluster = max((len(m) for m in re.findall(r"[^aeiouy]+", s)), default=0)
     rare = sum(1 for a, b in zip(run, run[1:])
-               if a not in JUNK_VOWELS and b not in JUNK_VOWELS and (a in "qxj" or b in "qxj")) + len(re.findall(r"q(?!u)", run))
+               if a not in JUNK_VOWELS and b not in JUNK_VOWELS and (a in "qx" or b in "qx")) + len(re.findall(r"q(?!u)", run))
     sc = 2 if ratio < 0.22 else 1 if ratio < 0.30 else 0
     sc += 2 if cluster >= 5 else 1 if cluster == 4 else 0
     sc += 2 if rare >= 2 else 1 if rare == 1 else 0
-    sc += 1 if sum(ch in "qxjwz" for ch in run) >= 3 else 0
+    sc += 1 if sum(ch in "qxwz" for ch in run) >= 3 else 0
     return sc
 
 
 def junk_email(email: str) -> bool:
-    """Почта похожа на набор случайных букв или клавиш: zvqkxjtbpfwr@…, qwerty123@… — так пишут боты и те, кто не хочет давать почту."""
+    """Почта похожа на набор случайных букв или клавиш: bjsoqzqfxejq@…, qwerty123@… — так пишут боты и те, кто не хочет давать почту."""
     local = (email or "").strip().split("@")[0].lower()
     if not local:
         return False
     if any(k in local for k in JUNK_KEYBOARD):
         return True
-    return any(len(run) >= 7 and _junk_score(run) >= 4 for run in re.findall(r"[a-z]+", local))
+    for run in re.findall(r"[a-z]+", local):
+        if len(run) < 7:
+            continue
+        o, b = _junk_score(run), _pairs_score(run)
+        if (o >= 4 and b >= 2.8) or (b >= 3.5 and o >= 1) or b >= 4.2:
+            return True
+    return False
 
 
 def norm_phone(p: str) -> str:

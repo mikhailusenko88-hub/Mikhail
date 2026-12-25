@@ -983,11 +983,14 @@ class TestLeadWarnings(Base):
 
     def test_junk_email(self) -> None:
         from store import junk_email
-        for bad in ("zvqkxjtbpfwr@mail.ru", "qwerty123@ya.ru", "sdfgsdfgsd@gmail.com", "xkzqvbtrw@bk.ru"):
+        for bad in ("zvqkxjtbpfwr@mail.ru", "qwerty123@ya.ru", "sdfgsdfgsd@gmail.com", "xkzqvbtrw@bk.ru",
+                    "kiwiyoacptfn@mail.ru", "eaejjdjeuaap@mail.ru"):    # 25.12: случайные с большим числом гласных
             self.assertTrue(junk_email(bad), bad)
         for ok in ("ivanov.petr@mail.ru", "shcherbakova@yandex.ru", "mkrtchyan.a@gmail.com", "przhevalsky@ya.ru",
                    "info@studio.ru", "k.smirnova88@mail.ru", "zhanibekov@mail.kz", "djamshid.uz@gmail.com",
-                   "kudryavtseva@bk.ru", "vsevolod77@inbox.ru", "", "a@b.ru"):
+                   "kudryavtseva@bk.ru", "vsevolod77@inbox.ru", "dizajnbjuro@mail.ru", "solovjova.anna@mail.ru",
+                   "zvezdochka@mail.ru", "lisichka.design@mail.ru", "interiorstudio@gmail.com", "spbdecor@yandex.ru",
+                   "mkrtchjanroman@mail.ru", "sunny.lucky@mail.ru", "", "a@b.ru"):
             self.assertFalse(junk_email(ok), ok)
 
     def test_repeat_number_other_name_and_junk_email(self) -> None:
