@@ -25,7 +25,7 @@ STORIES = {
                     "I promised Mom I'd be home by 11…"),
     "en_p_sneakers": ("Bro Said A Friend Gave Him $200 Sneakers… The Friend Was Visa 💀😂",
                       "Mom saw my new sneakers…"),
-    "en_p_test_95": ("Bro Got 95 On His Test… Then Mom Flipped The Photo 💀😂",
+    "en_p_test_95": ("Bro Got 98 On His Test… Then Mom Flipped The Photo 💀😂",
                      "I got my test back…"),
     "en_dad_venmo": ("Dad Sent Bro $50 For Lunch… Or Did He? 💀😂",
                      "Dad sent me money for lunch…"),

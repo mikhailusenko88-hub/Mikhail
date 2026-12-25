@@ -1282,11 +1282,11 @@ chat("en_p_sneakers", "Mom", "M", "mom", "'A friend gave me these sneakers' — 
 < That's MY Visa
 """, hook="Mom saw my new sneakers…")
 
-chat("en_p_test_95", "Mom", "M", "mom", "'I got 95 on my test!' — Mom turned the photo 💀", """
-> Got 95 on my test!!
+chat("en_p_test_95", "Mom", "M", "mom", "'I got 98 on my test!' — Mom turned the photo 💀", """
+> Got 98 on my test!!
 < Amazing! Send a photo
 < Honey, it's upside down
-< It's 56
+< It's 86
 """, hook="I got my test back…")
 
 chat("en_p_sick_day", "Mom", "M", "mom", "'Too sick for school' — until Mom said THIS 😂", """
