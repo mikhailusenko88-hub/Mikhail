@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-25 слот 1: переписка №74 uz_dost_lagmon https://youtube.com/shorts/sraH3CSCvW0, за 53 с
+ВЫЛОЖЕНО 2026-12-25 слот 2: переписка №75 uz_s_mushuk_2 https://youtube.com/shorts/F7ghnyMbRSE, за 66 с
 
 {
- "title": "Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nDoʻstim bilan yozishma 🙂\n\n— Tushlikka lagʻmonga boramizmi?\n— Boramiz. Qovurma lagʻmonmi, suyuqmi?\n— Albatta qovurma\n— Yoʻq, suyuq lagʻmon zoʻr\n— Unda alohida-alohida boramiz 😠\n— Doʻstlik lagʻmongacha ekan-da 😅\n— Mayli, kel. Men qovurma, sen suyuq. Hisobni sen toʻlaysan 🙂\n\nПереписка (перевод):\n— На обед на лагман пойдём?\n— Пойдём. Жареный лагман или с бульоном?\n— Конечно, жареный\n— Нет, лагман с бульоном лучше\n— Тогда пойдём по отдельности 😠\n— Значит, дружба до лагмана 😅\n— Ладно, приходи. Я жареный, ты с бульоном. Счёт платишь ты 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts",
+ "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/_4X-g0GgvH0\n\nQahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, tezroq uyga kel!\n— Nima boʻldi?\n— Mushuk itni oshxonadan haydab chiqardi 👀\n— Itimiz 30 kilo-ku!\n— Mushuk 3 kilo. Lekin xarakteri oyimnikiga oʻxshaydi 😅\n— Hozir it qayerda?\n— Sening koʻrpangda yotibdi, qoʻrqib ketgan\n— Men qayerda yotaman?\n— Oyim aytdilar: «Jasur divanda yotsin, u yosh» 🙂\n— Oyingiz necha kunga keldilar edi? 🤔\n— Ikki kunga… Lekin chamadonlarni ochib boʻldilar 😅\n\nПереписка (перевод):\n— Джасур, быстрее домой!\n— Что случилось?\n— Кошка выгнала собаку с кухни 👀\n— Наш пёс же 30 кило!\n— Кошка — 3 кило. Но характер как у мамы 😅\n— А пёс сейчас где?\n— Лежит на твоём одеяле, напуганный\n— А я где буду спать?\n— Мама сказала: «Пусть Джасур спит на диване, он молодой» 🙂\n— А мама на сколько дней приехала? 🤔\n— На два дня… Но чемоданы она уже распаковала 😅\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:33 режим publish, событие workflow_dispatch
-13:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:00 комментарии: роликов просмотрено: 15, комментариев: 102
-13:36:00 комментариев новых: 6, просьб: 0
-13:36:03   переписка uz_dost_lagmon: 7 сообщений, ролик 20.0 с
-13:36:23 переписка uz_dost_lagmon отрендерена за 24 с
-13:36:23 переписка №74: uz_dost_lagmon (chat/uz_dost_lagmon.mp4, 2.1 МБ)
-13:36:25 YouTube: https://youtube.com/shorts/sraH3CSCvW0
-13:36:26 в плейлисте
-13:36:26 статус: public uploaded
+16:35:41 режим publish, событие workflow_dispatch
+16:35:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:05 комментарии: роликов просмотрено: 15, комментариев: 96
+16:36:05 комментариев новых: 4, просьб: 0
+16:36:08   переписка uz_s_mushuk_2: 11 сообщений, ролик 30.5 с
+16:36:43 переписка uz_s_mushuk_2 отрендерена за 38 с
+16:36:43 переписка №75: uz_s_mushuk_2 (chat/uz_s_mushuk_2.mp4, 3.2 МБ)
+16:36:45 YouTube: https://youtube.com/shorts/F7ghnyMbRSE
+16:36:45 в плейлисте
+16:36:46 статус: public uploaded
+16:36:47 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_2 — в плейлисте

@@ -165,3 +165,4 @@
 | 2026-12-24 | 3 | chat №72 | uz_uka_ps | https://youtube.com/shorts/oUaO3I0uDfw | public |
 | 2026-12-25 | 4 | chat №73 | uz_guruh_gul | https://youtube.com/shorts/v0zh3duRkVM | public |
 | 2026-12-25 | 1 | chat №74 | uz_dost_lagmon | https://youtube.com/shorts/sraH3CSCvW0 | public |
+| 2026-12-25 | 2 | chat №75 | uz_s_mushuk_2 | https://youtube.com/shorts/F7ghnyMbRSE | public |

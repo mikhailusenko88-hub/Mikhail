@@ -2675,6 +2675,16 @@
    "link": "https://youtube.com/shorts/sraH3CSCvW0",
    "title": "Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 2,
+   "league": "chat",
+   "no": 75,
+   "final": false,
+   "link": "https://youtube.com/shorts/F7ghnyMbRSE",
+   "title": "«Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3329,7 +3339,11 @@
   "UgwRnTxbZlbnADEU6K14AaABAg",
   "UgxJpNPYF7tlVPFipqB4AaABAg",
   "Ugxch72YJ4R8lKu6TJZ4AaABAg",
-  "UgylRro1Y6pZT7aAAVR4AaABAg"
+  "UgylRro1Y6pZT7aAAVR4AaABAg",
+  "UgwvbfPEmasdayvXIPd4AaABAg",
+  "Ugw7U7HXaRq1ImaB3GN4AaABAg",
+  "Ugx-6ja2DshfNE3KrcZ4AaABAg",
+  "Ugzb7MUKEK6V5-tfGuZ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4085,7 +4099,8 @@
   "uz_s_mushuk_1",
   "uz_uka_ps",
   "uz_guruh_gul",
-  "uz_dost_lagmon"
+  "uz_dost_lagmon",
+  "uz_s_mushuk_2"
  ],
  "long_done": [
   "toy_1"
@@ -4110,6 +4125,7 @@
   }
  ],
  "series_pl": [
-  "uz_s_mushuk_1"
+  "uz_s_mushuk_1",
+  "uz_s_mushuk_2"
  ]
 }
