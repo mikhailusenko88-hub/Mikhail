@@ -13,3 +13,4 @@
 | 2026-12-24 | 1 | №13 | tr_es_ruya | https://youtube.com/shorts/3a86LL2CFYk | public |
 | 2026-12-24 | 2 | №14 | tr_baba_harclik | https://youtube.com/shorts/0KtDAC9wXds | public |
 | 2026-12-24 | 3 | №15 | tr_kayinvalide_dizi | https://youtube.com/shorts/7xNG-JREx7g | public |
+| 2026-12-25 | 1 | №16 | tr_dede_fal | https://youtube.com/shorts/2VWRy7yJ_VA | public |

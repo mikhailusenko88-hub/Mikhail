@@ -14,7 +14,8 @@
   "tr_babaanne_instagram",
   "tr_es_ruya",
   "tr_baba_harclik",
-  "tr_kayinvalide_dizi"
+  "tr_kayinvalide_dizi",
+  "tr_dede_fal"
  ],
  "history": [
   {
@@ -166,6 +167,16 @@
    "title": "Kayınvalidem: «Beni hiç aramıyorsunuz» 🙈 Gelin ve Kayınvalide #shorts",
    "pl": true,
    "at": "2026-12-24 20:21 МСК"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 1,
+   "key": "tr_dede_fal",
+   "no": 16,
+   "link": "https://youtube.com/shorts/2VWRy7yJ_VA",
+   "title": "Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-25 12:21 МСК"
   }
  ]
 }

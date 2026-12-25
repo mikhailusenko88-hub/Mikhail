@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-24 слот 3: переписка №15 tr_kayinvalide_dizi https://youtube.com/shorts/7xNG-JREx7g, за 28 с
+ВЫЛОЖЕНО 2026-12-25 слот 1: переписка №16 tr_dede_fal https://youtube.com/shorts/2VWRy7yJ_VA, за 24 с
 
 {
- "title": "Kayınvalidem: «Beni hiç aramıyorsunuz» 🙈 Gelin ve Kayınvalide #shorts",
- "description": "Kayınvalidem ile mesajlaşma 🙂\n\n— Zeynep, beni hiç aramıyorsunuz\n— Anne, dün 2 saat konuştuk ya\n— Dün dündü 😅\n— Tamam, akşam ararız\n— Akşam olmaz, dizim var\n— Dizi bitince?\n— Bitince yenisi başlıyor 🙂\n— O zaman siz bizi arayın anne 😍\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts",
+ "description": "Dedem ile mesajlaşma 🙂\n\n— Can, babaannen fal baktı\n— Ne çıktı dede?\n— Yakında para gelecekmiş 💰\n— Süper!\n— Senin cebinden çıkacakmış. Harçlık ver 🙂\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:21:00 режим publish, событие workflow_dispatch
-20:21:01 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:21:04   переписка tr_kayinvalide_dizi: 8 сообщений, ролик 20.9 с
-20:21:26 переписка №15 tr_kayinvalide_dizi отрендерена за 25 с (2.7 МБ)
-20:21:28 YouTube: https://youtube.com/shorts/7xNG-JREx7g
-20:21:29 в плейлисте
-20:21:29 статус: public uploaded
+12:20:42 режим publish, событие workflow_dispatch
+12:20:43 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:46   переписка tr_dede_fal: 5 сообщений, ролик 15.3 с
+12:21:03 переписка №16 tr_dede_fal отрендерена за 20 с (2.8 МБ)
+12:21:05 YouTube: https://youtube.com/shorts/2VWRy7yJ_VA
+12:21:06 в плейлисте
+12:21:06 статус: public uploaded
