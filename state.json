@@ -506,6 +506,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-25 09:30 МСК"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 2,
+   "key": "hi_p_english",
+   "no": 51,
+   "link": "https://youtube.com/shorts/Ce00pGv6zc8",
+   "title": "Iski English ka koi jawab nahi 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-25 15:01 МСК"
   }
  ],
  "chat_done": [
@@ -558,6 +569,7 @@
   "hi_y_pass",
   "hi_y_mess",
   "hi_pz_pyaas",
-  "hi_xmas_dadi"
+  "hi_xmas_dadi",
+  "hi_p_english"
  ]
 }

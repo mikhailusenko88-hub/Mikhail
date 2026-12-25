@@ -48,3 +48,4 @@
 | 2026-12-24 | 2 | №48 | hi_y_mess | https://youtube.com/shorts/sWPwjlLgGEk | public |
 | 2026-12-24 | 3 | №49 | hi_pz_pyaas | https://youtube.com/shorts/efB2dBrskWY | public |
 | 2026-12-25 | 1 | №50 | hi_xmas_dadi | https://youtube.com/shorts/hImQBp-9qmQ | public |
+| 2026-12-25 | 2 | №51 | hi_p_english | https://youtube.com/shorts/Ce00pGv6zc8 | public |
