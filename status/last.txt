@@ -1,28 +1,30 @@
-ВЫЛОЖЕНО 2026-12-24 слот 3: переписка №49 hi_pz_pyaas https://youtube.com/shorts/efB2dBrskWY, за 36 с
+ВЫЛОЖЕНО 2026-12-25 слот 1: переписка №50 hi_xmas_dadi https://youtube.com/shorts/hImQBp-9qmQ, за 22 с
 
 {
- "title": "Paani peete hi mar jaati hai — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat | दिमागी पहेली #shorts",
- "description": "Paani peete hi mar jaati hai — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat\nदिमाग वाली पहेली 🧠 जवाब कमेंट में लिखो!\n\nPapa: Paheli: aisi kaunsi cheez hai jo paani peete hi mar jaati hai? 🤔\nBhaiya: Machhli?\nPapa: Machhli toh paani mein hi rehti hai 🤣\nDidi: Mera phone. Kal paani mein gira tha 😅\nMain: Papa ka diet plan 😂\nPapa: Sab galat!\nMummy: Main bataun?\nPapa: Nahi! Pehle comment wale batayenge 👀\n\nJawab comment mein likho 👇 Sirf 1% sahi batate hain 🧠\n\n\n\nSahi jawab: Pyaas (thirst) 💧\n\nRoz nayi paheli — subscribe karo! 🔔\n\n#paheli #hindipaheli #riddles #funnychat #whatsappchat #comedy #hindi #shorts",
+ "title": "Dadi: «Santa mujhe gift kyun nahi deta?» 🎄 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Dadi: «Santa mujhe gift kyun nahi deta?» 🎄 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nDadi: Beta, ye Santa kaun hai?\nMain: Christmas pe gift deta hai dadi 🌲\nDadi: Mujhe kyun nahi diya?\nMain: …\nDadi: Main 75 saal se acchi hoon 😠\nMain: Kal subah takiye ke neeche dekhna 😍\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
-  "paheli",
-  "hindi paheli",
-  "paheliyan",
-  "riddles in hindi",
   "funny whatsapp chat",
   "whatsapp chat story",
-  "dimag wali paheli",
-  "only 1% pass",
-  "hindi riddles",
-  "funny chat"
+  "family chat",
+  "mummy chat",
+  "saas bahu",
+  "hindi comedy",
+  "desi family",
+  "indian mom",
+  "family group chat",
+  "hinglish",
+  "chat story",
+  "shorts"
  ],
  "category": "23"
 }
 
 --- журнал (время Индии) ---
-21:30:37 режим publish, событие workflow_dispatch
-21:30:38 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:40   переписка hi_pz_pyaas: 8 сообщений, ролик 19.5 с
-21:31:11 переписка №49 hi_pz_pyaas отрендерена за 33 с (2.2 МБ)
-21:31:12 YouTube: https://youtube.com/shorts/efB2dBrskWY
-21:31:14 в плейлисте
-21:31:14 статус: public uploaded
+12:00:34 режим publish, событие workflow_dispatch
+12:00:34 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:36   переписка hi_xmas_dadi: 6 сообщений, ролик 14.4 с
+12:00:53 переписка №50 hi_xmas_dadi отрендерена за 19 с (1.2 МБ)
+12:00:55 YouTube: https://youtube.com/shorts/hImQBp-9qmQ
+12:00:56 в плейлисте
+12:00:56 статус: public uploaded
