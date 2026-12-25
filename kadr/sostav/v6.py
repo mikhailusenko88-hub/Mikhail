@@ -1279,6 +1279,24 @@ elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зим�
     items = [dict(name='Барсик', im=barsik(), cx=.815, bottom=1.05, h=.90, dx=.03, dy=.03, minh=.88, rot=-2, ff=.5),
              dict(name='Филя', im=spr('Филя', 'right_cheer_0_9'), cx=.155, bottom=1.02, h=.74, dx=.02, dy=.04, minh=.86, rot=2)]
     order = ['OBJ', 'Филя', 'Барсик']; SPX = (.49, .40); rim = (214, 230, 255); rk = .6
+elif N == 'sb-rn':   # 25.12.2026 сборник «Рождество и Новый год с Барсиком» (вс 27.12 06:00): вечерняя комната под сине-сиреневым светом, слева большая наряженная ёлка, в центре подарок и ёлочный шар в золотом сиянии, Барсик крупно справа смеётся, Рон слева у ёлки ликует; надпись в одну строку во всю ширину, плашка «5 СЕРИЙ». Запуск: python3 v6.py sb-rn el/83 out/sb-rn.jpg (шар — v_bauble из el/74)
+    SER, LINES, MW, BASE, WHERE = os.environ.get('V6_PILL', '5 СЕРИЙ'), os.environ.get('V6_LINES', 'РОЖДЕСТВО И НОВЫЙ ГОД!').split('|'), float(os.environ.get('V6_MW', .90)), int(os.environ.get('V6_BASE', 112)), 'wide'
+    wide_banner(); snow = False
+    cv = yarko.bright_scene(el, next(k for k in ('room_evening', 'room_day') if has(k)), zoom=(0.50, 0.36, 1.26), sky=False, sun=None, blur=3.0)
+    L = A.layer(); d = ImageDraw.Draw(L)
+    for y in range(0, int(BH * .95), 3): t = y / (BH * .95); d.rectangle([0, y, BW, y + 3], fill=grad([(26, 30, 150), (70, 50, 200), (150, 80, 210)], t) + (int(float(os.environ.get('V6_FA', 215)) * (1 - t) ** .75),))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(10 * S)))
+    HX, HB, HH = float(os.environ.get('V6_HX', .50)), float(os.environ.get('V6_HB', .76)), float(os.environ.get('V6_HH', .36))
+    obj = A.layer(); elka(obj, float(os.environ.get('V6_EX', .19)), .86, float(os.environ.get('V6_EH', .74)), seed=27)
+    glow(obj, HX, HB - HH * .45, .46, col=(255, 200, 90), a=175, soft=46); glow(obj, HX, HB - HH * .45, .26, col=(255, 246, 210), a=190, soft=32)
+    GIFT = next(os.path.join(el, f) for f in ('v_gift_GLAVNOE.png', 'v_gift.png') if os.path.exists(os.path.join(el, f)))
+    BAU = next(os.path.join(d_, f) for d_ in (el, os.path.join(os.path.dirname(el.rstrip('/')), '74')) for f in ('v_bauble_GLAVNOE.png', 'v_bauble.png') if os.path.exists(os.path.join(d_, f)))
+    paste_h(obj, GIFT, HH, HX - float(os.environ.get('V6_GX', .045)), HB, rot=-7, bri=1.12, sat=1.32)
+    paste_h(obj, BAU, HH * float(os.environ.get('V6_BK', .66)), HX + float(os.environ.get('V6_BX', .10)), HB - .01, rot=8, bri=1.10, sat=1.30)
+    items = [dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .82)), bottom=float(os.environ.get('V6_TB', 1.05)), h=float(os.environ.get('V6_TH', .88)), dx=.03, dy=.03, minh=.86, rot=-2, ff=.5),
+             dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .17)), bottom=1.02, h=float(os.environ.get('V6_RH', .62)), dx=.03, dy=.04, minh=.85, rot=3)]
+    order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 226, 190); rk = .55
+    SPX = (HX, HB - HH * .95)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
