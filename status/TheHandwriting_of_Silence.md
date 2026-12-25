@@ -1,17 +1,17 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-25 13:57 UTC
+Проверено: 2026-12-25 23:00 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-24 15:00 · 351 просм. · Когда день проходит тихо… · NckFDo4ywng
+- 2026-12-24 15:00 · 371 просм. · Когда день проходит тихо… · NckFDo4ywng
 - 2026-12-23 17:00 · 262 просм. · Всё успеть… а жить когда? | Leave Energy for Living #Shorts · k2M-_YF3Rhg
 - 2026-12-22 17:00 · 244 просм. · С кем можно не притворяться | People You Can Be Yourself With #Shorts · 7W0AEHMJcn4
 - 2026-12-21 17:00 · 146 просм. · Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Someday #Shorts · y1QnAGRD8sM
 - 2026-12-20 17:00 · 1 просм. · У друга уборка… но он онлайн 😂 | Busy Cleaning #Shorts · UfdN2CkaXjM
 - 2026-12-19 17:00 · 0 просм. · Удалил доставку ради экономии 😂 | Saving Money #Shorts · t-Mt5pVC6f0
-- 2026-12-18 17:00 · 925 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
-- 2026-12-17 15:00 · 66 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
+- 2026-12-18 17:00 · 926 просм. · Друг уже «почти вышел» 😂 | Almost Ready #Shorts · 5JbmJlAWpv8
+- 2026-12-17 15:00 · 67 просм. · У каждого есть такой друг 😂 | That One Friend #Shorts · V2QSjHfTpyk
 - 2026-12-16 15:00 · 28 просм. · А что, если всё проще? | Keep It Simple #Shorts · DpwkEXcf_c8
 - 2026-12-15 15:00 · 33 просм. · Боишься? Это ещё не значит, что не сможешь | Fear & Courage #Shorts · GNKMHdHvHxA
 - 2026-12-14 15:00 · 669 просм. · Никто не предупреждал, что взрослая жизнь такая! 😂 | Adulting #Shorts · oO65LWm6Ndc
