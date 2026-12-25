@@ -1,0 +1,31 @@
+URL: https://yandex.ru/search/?text=site%3Anashdekor.ru%2Fmebel&lr=2
+КОД: 200
+ЗАГОЛОВКИ:
+Content-Type: text/html
+X-Yandex-EU-Request: 0
+X-Content-Type-Options: nosniff
+Set-Cookie: _yasc=/EFdypBXRBFfG1p3iqfxseKg9H+BuqixSnPYGlIlRoYML17isvdbcFzB4R0cQqyL9B4nltEFptUV; domain=.yandex.ru; path=/; expires=Mon, 22 Dec 2036 06:39:07 GMT; SameSite=None; Secure
+Set-Cookie: pi=FQ2ZC/SGfKurNFnpO65v8F+q0nYzZouee+baNO5Sn8Oe9iD8VpPbPi0jQ4BncCaXdeSkqd0rstBeR6A0aYsxQz57TfE=; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=/tuMALEZn/yp9Ks+fETCEIcCKsFBhNAQBeoAYF2ZnniNLHSKwS4B+0E3Jx57Bhkzj/mfDX/G9nTIkugCeTP7kd8VODc=; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=6120430801798180747; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=8589050061798180747; Path=/; Domain=.yandex.ru; Expires=Sat, 25 Dec 2027 06:39:07 GMT; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YIufuNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 29 Jan 2028 06:39:07 GMT
+Access-Control-Allow-Origin: yastatic.net
+Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Connection: Close
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+X-Yandex-Req-Id: 1798180747506495-18159614918612043080-ibuwwbdvifkmpubx-BAL
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+X-Yandex-Captcha: captcha
+Content-Length: 42512
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+
+Верификация 
+ Проверка браузера перед переходом на yandex.ru
+ Подождите несколько секунд - после проверки сайт откроется автоматически
+ Если у вас возникли проблемы, пожалуйста, воспользуйтесь формой обратной связи 
+ 9993402751565579171 : 1798180747
+
+ССЫЛКИ:
+/tmgrdfrend.fp.js
+https://www.enable-javascript.com/
