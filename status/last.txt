@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-24 слот 3: переписка №72 uz_uka_ps https://youtube.com/shorts/oUaO3I0uDfw, за 60 с
+ВЫЛОЖЕНО 2026-12-25 слот 4: переписка №73 uz_guruh_gul https://youtube.com/shorts/v0zh3duRkVM, за 62 с
 
 {
- "title": "«Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nUkam bilan yozishma 🙂\n\n— Aka, Yangi yilga menga PlayStation olib berasizmi?\n— Baholaring qanday?\n— …\n— Yangi yildan keyin yaxshi boʻladi 🙂\n— Unda PlayStation ham Yangi yildan keyin 🙂\n\nПереписка (перевод):\n— Брат, купишь мне на Новый год PlayStation?\n— Как оценки?\n— …\n— После Нового года станут хорошими 🙂\n— Тогда и PlayStation после Нового года 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts",
+ "description": "Oila guruhi 🙂\n\nDadam: 📷\nDadam: 📷\nDadam: 📷\nAkam: Dada, bitta rasm yetardi 😅\nDadam: Qaysi biri chiroyli? Tanlanglar\nOyim: Hammasi bir xil-ku\nDadam: Yoʻq. Uchinchisida ari bor 🙂\n\nПереписка (перевод):\nПапа: — 📷\nПапа: — 📷\nПапа: — 📷\nБрат: — Пап, хватило бы одной фотки 😅\nПапа: — Какая красивее? Выбирайте\nМама: — Они же все одинаковые\nПапа: — Нет. На третьей есть пчела 🙂\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,15 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:40:41 режим publish, событие workflow_dispatch
-19:40:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:41:18 комментарии: роликов просмотрено: 15, комментариев: 114
-19:41:18 из комментария добавлен: Qoʻngʻirot (cities)
-19:41:18 комментариев новых: 5, просьб: 1
-19:41:20   переписка uz_uka_ps: 5 сообщений, ролик 14.6 с
-19:41:35 переписка uz_uka_ps отрендерена за 17 с
-19:41:35 переписка №72: uz_uka_ps (chat/uz_uka_ps.mp4, 2.6 МБ)
-19:41:38 YouTube: https://youtube.com/shorts/oUaO3I0uDfw
-19:41:39 в плейлисте
-19:41:39 статус: public uploaded
-19:41:41 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_1 — в плейлисте
+09:35:31 режим publish, событие workflow_dispatch
+09:35:31 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:11 комментарии: роликов просмотрено: 15, комментариев: 123
+09:36:11 комментариев новых: 14, просьб: 0
+09:36:13   переписка uz_guruh_gul: 7 сообщений, ролик 17.1 с
+09:36:30 переписка uz_guruh_gul отрендерена за 19 с
+09:36:30 переписка №73: uz_guruh_gul (chat/uz_guruh_gul.mp4, 1.5 МБ)
+09:36:32 YouTube: https://youtube.com/shorts/v0zh3duRkVM
+09:36:32 в плейлисте
+09:36:33 статус: public uploaded

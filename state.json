@@ -2655,6 +2655,16 @@
    "link": "https://youtube.com/shorts/oUaO3I0uDfw",
    "title": "«Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": 4,
+   "league": "chat",
+   "no": 73,
+   "final": false,
+   "link": "https://youtube.com/shorts/v0zh3duRkVM",
+   "title": "Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3289,7 +3299,21 @@
   "UgwWZaBQ00EnvkTfCh14AaABAg",
   "UgwbJka_SLih3jgj8Mx4AaABAg",
   "Ugw0f5SIXLcJzGZnFNR4AaABAg",
-  "UgwsJTAhNnaj7ReEgRZ4AaABAg"
+  "UgwsJTAhNnaj7ReEgRZ4AaABAg",
+  "UgyThNL12NwwTFBoXH14AaABAg",
+  "UgzTJWtP7APoW2bjCYx4AaABAg",
+  "UgxnQDFqWII0CQ40zud4AaABAg",
+  "Ugx-W41NGRQwp3QDWXB4AaABAg",
+  "Ugy9ad1WGwNPJQB6q114AaABAg",
+  "UgxQ-2Ls7Gm2xBQxONZ4AaABAg",
+  "UgwIzZXSU28esL6KQlh4AaABAg",
+  "UgwZgSmNAJ63iJtx2HZ4AaABAg",
+  "UgzLBl7wqkzgM-76SNZ4AaABAg",
+  "UgyLHm0xM1tCYWpSEZJ4AaABAg",
+  "UgxNkxK-v4i5PfoH2iV4AaABAg",
+  "Ugyhq8qDGUrboGm_5T14AaABAg",
+  "UgwOVqbXZrp_H19P4Y94AaABAg",
+  "Ugy8SLOwYMGMRzzEezN4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4043,7 +4067,8 @@
   "uz_buvi_caps",
   "uz_xotin_taom",
   "uz_s_mushuk_1",
-  "uz_uka_ps"
+  "uz_uka_ps",
+  "uz_guruh_gul"
  ],
  "long_done": [
   "toy_1"
