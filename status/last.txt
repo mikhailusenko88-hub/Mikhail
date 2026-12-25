@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-25 слот 2: переписка №75 uz_s_mushuk_2 https://youtube.com/shorts/F7ghnyMbRSE, за 66 с
+ВЫЛОЖЕНО 2026-12-25 слот 3: переписка №76 uz_kelin_dasturxon https://youtube.com/shorts/ffIc7krXxYU, за 50 с
 
 {
- "title": "«Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts",
- "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/_4X-g0GgvH0\n\nQahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, tezroq uyga kel!\n— Nima boʻldi?\n— Mushuk itni oshxonadan haydab chiqardi 👀\n— Itimiz 30 kilo-ku!\n— Mushuk 3 kilo. Lekin xarakteri oyimnikiga oʻxshaydi 😅\n— Hozir it qayerda?\n— Sening koʻrpangda yotibdi, qoʻrqib ketgan\n— Men qayerda yotaman?\n— Oyim aytdilar: «Jasur divanda yotsin, u yosh» 🙂\n— Oyingiz necha kunga keldilar edi? 🤔\n— Ikki kunga… Lekin chamadonlarni ochib boʻldilar 😅\n\nПереписка (перевод):\n— Джасур, быстрее домой!\n— Что случилось?\n— Кошка выгнала собаку с кухни 👀\n— Наш пёс же 30 кило!\n— Кошка — 3 кило. Но характер как у мамы 😅\n— А пёс сейчас где?\n— Лежит на твоём одеяле, напуганный\n— А я где буду спать?\n— Мама сказала: «Пусть Джасур спит на диване, он молодой» 🙂\n— А мама на сколько дней приехала? 🤔\n— На два дня… Но чемоданы она уже распаковала 😅\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, mehmonlarga nima tayyorlading?\n— Osh, somsa, manti, chuchvara, salat, tort\n— Yaxshi. Yana?\n— Yana?! 👀\n— Dasturxon toʻla boʻlsin, mehmonlar uyalmasin 🙂\n— Oyijon, stolda joy qolmadi\n— Unda yana bitta stol qoʻyamiz 🙂\n\nПереписка (перевод):\n— Мадинаджон, что приготовила для гостей?\n— Плов, самсу, манты, чучвару, салат, торт\n— Хорошо. А ещё?\n— Ещё?! 👀\n— Дастархан должен быть полным, чтобы гостям не было неловко 🙂\n— Мама, на столе места не осталось\n— Тогда поставим ещё один стол 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:41 режим publish, событие workflow_dispatch
-16:35:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:05 комментарии: роликов просмотрено: 15, комментариев: 96
-16:36:05 комментариев новых: 4, просьб: 0
-16:36:08   переписка uz_s_mushuk_2: 11 сообщений, ролик 30.5 с
-16:36:43 переписка uz_s_mushuk_2 отрендерена за 38 с
-16:36:43 переписка №75: uz_s_mushuk_2 (chat/uz_s_mushuk_2.mp4, 3.2 МБ)
-16:36:45 YouTube: https://youtube.com/shorts/F7ghnyMbRSE
-16:36:45 в плейлисте
-16:36:46 статус: public uploaded
-16:36:47 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_2 — в плейлисте
+19:35:43 режим publish, событие workflow_dispatch
+19:35:43 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:08 комментарии: роликов просмотрено: 15, комментариев: 89
+19:36:08 комментариев новых: 4, просьб: 0
+19:36:11   переписка uz_kelin_dasturxon: 7 сообщений, ролик 19.7 с
+19:36:31 переписка uz_kelin_dasturxon отрендерена за 23 с
+19:36:31 переписка №76: uz_kelin_dasturxon (chat/uz_kelin_dasturxon.mp4, 1.8 МБ)
+19:36:32 YouTube: https://youtube.com/shorts/ffIc7krXxYU
+19:36:33 в плейлисте
+19:36:33 статус: public uploaded
