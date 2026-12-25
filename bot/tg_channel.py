@@ -15,6 +15,7 @@
 
 Тексты и кнопки берутся из channel_posts.json / channel_queue.json (как для MAX) и переделываются под Telegram:
 ссылки на бота MAX → t.me/nashdekor_bot, «в MAX» → «в Telegram», utm_source=max → tg.
+Пост очереди с "tg": false в Telegram не выходит (только MAX): с 01.01.2027 реклама в Telegram запрещена — туда только полезные посты.
 Связь с Telegram — как у бота: через TELEGRAM_PROXY (туннель через Казахстан), в базу ничего не пишет.
 """
 from __future__ import annotations
@@ -300,6 +301,10 @@ class TgChannel:
         due = sorted((p for p in self.cfg.get("posts") or [] if p.get("approved") and p.get("id") and p["id"] not in done
                       and post_time(p) and post_time(p) <= now), key=post_time)
         for post in due:
+            if post.get("tg") is False:                      # с 01.01.2027 товарные посты — только MAX (реклама в Telegram запрещена)
+                done[post["id"]] = "только MAX"
+                save_state(self.state_file, st)
+                continue
             if now - post_time(post) > LATE:
                 done[post["id"]] = "пропущен"
                 save_state(self.state_file, st)
@@ -351,7 +356,8 @@ async def amain(o: argparse.Namespace) -> int:
             if o.list:
                 done = load_state(o.state).get(key, {})
                 for p in sorted(cfg.get("posts") or [], key=lambda p: str(p.get("at") or "")):
-                    mark = "вышел" if p.get("id") in done else ("ждёт времени" if p.get("approved") else "ждёт «да»")
+                    mark = ("только MAX" if p.get("tg") is False else "вышел" if p.get("id") in done
+                            else "ждёт времени" if p.get("approved") else "ждёт «да»")
                     print(f"  {p.get('at', '—')}  {mark:13}  {p.get('id', '—')}")
             else:
                 await ch.queue(chat)
