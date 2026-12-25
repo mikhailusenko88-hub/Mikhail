@@ -69,6 +69,7 @@ if full:
     say(f"- режим: все адреса из sitemap.xml ({len(urls)})")
 else:
     VER = re.compile(r"[?&]v=[0-9A-Za-z]+")
+    VERJ = re.compile(r'"v": ?"\d{12}"')  # 25.12.2026: версия сборки в window.MB на страницах мебели (как _VERJ в build.py) — иначе мебель «менялась» на каждой выкладке
     def blob(rev, path):
         r = subprocess.run(["git", "show", f"{rev}:{path}"], capture_output=True)
         return r.stdout.decode("utf-8", "replace") if r.returncode == 0 else None
@@ -77,7 +78,7 @@ else:
         if not f.startswith(SITE_DIR) or not file_to_url(f):
             continue
         a, b = blob(os.environ.get("BEFORE", ""), f), blob(os.environ.get("AFTER", "HEAD"), f)
-        if a is not None and b is not None and VER.sub("", a) == VER.sub("", b):
+        if a is not None and b is not None and VERJ.sub("", VER.sub("", a)) == VERJ.sub("", VER.sub("", b)):
             same += 1  # поменялась только версия файлов (?v=...), сама страница та же
             continue
         if b is not None and re.search(r'<meta name="robots" content="noindex', b):
