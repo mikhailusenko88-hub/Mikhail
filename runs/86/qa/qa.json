@@ -1,0 +1,246 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Барсик и Рон"
+ ],
+ "file": {
+  "mb": 237.4,
+  "dur": 361.75,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 361.25,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 361,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 194.2
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 4.5,
+  "peak_db": -0.5,
+  "silences": []
+ },
+ "words_second_pass": 0,
+ "words": {
+  "pct": 97.4,
+  "lines": 89,
+  "by_hero": {
+   "Рон": 96.8,
+   "Барсик": 97.5,
+   "Пик": 96.7,
+   "Топа": 97.5,
+   "Филя": 100.0
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 222.0,
+   "range_st": 5.1,
+   "hnr": 13.3,
+   "jitter": 2.2,
+   "shimmer": 9.3,
+   "F1": 456.0,
+   "F2": 2091.0,
+   "F3": 3220.0,
+   "bright": -13.8,
+   "air": -15.8,
+   "cog": 585.0,
+   "rate": 4.9,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.5
+  },
+  "Пик": {
+   "f0": 359.0,
+   "range_st": 7.5,
+   "hnr": 13.3,
+   "jitter": 1.8,
+   "shimmer": 7.8,
+   "F1": 672.0,
+   "F2": 2024.0,
+   "F3": 3236.0,
+   "bright": -14.7,
+   "air": -18.3,
+   "cog": 954.0,
+   "rate": 5.5,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.7
+  },
+  "Рон": {
+   "f0": 235.0,
+   "range_st": 8.2,
+   "hnr": 12.6,
+   "jitter": 2.5,
+   "shimmer": 8.7,
+   "F1": 443.0,
+   "F2": 1960.0,
+   "F3": 3492.0,
+   "bright": -12.4,
+   "air": -13.3,
+   "cog": 827.0,
+   "rate": 4.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.8
+  },
+  "Топа": {
+   "f0": 155.0,
+   "range_st": 5.7,
+   "hnr": 11.2,
+   "jitter": 2.6,
+   "shimmer": 10.3,
+   "F1": 442.0,
+   "F2": 2135.0,
+   "F3": 3292.0,
+   "bright": -14.6,
+   "air": -22.8,
+   "cog": 587.0,
+   "rate": 4.3,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 97.5
+  },
+  "Филя": {
+   "f0": 289.0,
+   "range_st": 5.3,
+   "hnr": 14.9,
+   "jitter": 1.8,
+   "shimmer": 8.3,
+   "F1": 511.0,
+   "F2": 2047.0,
+   "F3": 3235.0,
+   "bright": -15.0,
+   "air": -20.7,
+   "cog": 693.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 100.0
+  }
+ },
+ "voices_close": [
+  [
+   "Барсик",
+   "Рон",
+   1.0
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 40,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 151,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Барсик": 0.7,
+   "Топа": 0.7,
+   "Рон": 0.7
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 2275,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 361.25609090909086,
+   "video": "video/Кот Барсик - 86. Чьи следы на снегу!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "dfbb2e3",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 37.3,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 7,
+    "e": 128,
+    "b": 3,
+    "w": 1,
+    "n": 9030,
+    "at": 9030,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 0,
+   "ttsFail": 0,
+   "voice": 99,
+   "voiceFail": 0,
+   "voiceSec": 60,
+   "ttsSec": 0,
+   "frames": 9632,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -19.7,
+   "lufs_out": -15.2,
+   "gain_db": 5.3
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 86,
+   "title": "Чьи следы на снегу?!",
+   "scenes": 6,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
