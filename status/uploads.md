@@ -14,3 +14,4 @@
 | 2026-12-24 | 3 | №14 | tj_ocha_kelin | https://youtube.com/shorts/3jNef0rGY-8 | public |
 | 2026-12-25 | 1 | №15 | tj_aka_dekan | https://youtube.com/shorts/n-o8l53GLt8 | public |
 | 2026-12-25 | 2 | №16 | tj_hushdoman_tiktok | https://youtube.com/shorts/q44rTlDhTiQ | public |
+| 2026-12-25 | 3 | №17 | tj_ocha_bozor | https://youtube.com/shorts/lKNpxmyl1Os | public |
