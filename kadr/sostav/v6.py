@@ -1256,6 +1256,41 @@ elif N == '85':   # 24.12.2026 «двое» (Часы тикают, 04.01): ве
              dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .82)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .86)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 226, 190); rk = .55
     SPX = (HX, HB - HH * .95)
+elif N == '86':   # 25.12.2026 «находка» (Чьи следы на снегу, 05.01): розово-золотое зимнее утро, по снегу из левого нижнего угла к середине — цепочка следов-крестиков парами (три пальчика вперёд, один назад), в конце в тёплом сиянии сидит воробей Чирик, рядом — отпечатки крылышек; Пик с лупой слева разглядывает след, Барсик крупно справа смеётся; надпись во всю ширину
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 86', os.environ.get('V6_LINES', 'ЧЬИ СЛЕДЫ НА СНЕГУ?!').split('|'), float(os.environ.get('V6_MW', .86)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_day', 'winter_evening') if has(k)), zoom=(0.50, 0.36, 1.26), sky=False, sun=None, blur=2.8)
+    sky(cv, [(60, 70, 190), (150, 90, 200), (250, 140, 150), (255, 200, 150)], h0=.58, a0=250)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — тёплый сиреневый, не белое на белом
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(176, 120, 200, int(70 + 50 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    CX, CB, CH = float(os.environ.get('V6_CX', .52)), float(os.environ.get('V6_CB', .70)), float(os.environ.get('V6_CH', .40))
+    glow(cv, CX, CB - CH * .45, .36, col=(255, 206, 130), a=210); glow(cv, CX, CB - CH * .45, .18, col=(255, 240, 205), a=170)
+    T = A.layer(); dt = ImageDraw.Draw(T)   # следы-крестики парами: от левого нижнего угла к Чирику, ближние крупнее
+    P0, P1 = (.10, .86), (CX - .10, CB - .02); n = int(os.environ.get('V6_NT', 6))
+    def kres(x, y, k, ang):
+        Lk = BH * .060 * k; w = max(3, int(BH * .016 * k)); ca, sa = math.cos(ang), math.sin(ang)
+        for (a, ln) in ((-.78, .95), (0, 1.1), (.78, .95), (math.pi, .62)):
+            dx, dy = math.cos(a) * ln * Lk, math.sin(a) * ln * Lk * .80; ex, ey = dx * ca - dy * sa, dx * sa + dy * ca
+            for (col, ww) in (((120, 96, 190, 235), w + int(4 * S)), ((70, 52, 140, 255), w)):
+                dt.line([(BW * x, BH * y), (BW * x + ex, BH * y + ey)], fill=col, width=ww)
+    ang = math.atan2((P1[1] - P0[1]) * BH, (P1[0] - P0[0]) * BW)
+    for i in range(n):
+        u = i / (n - 1); x, y = P0[0] + (P1[0] - P0[0]) * u, P0[1] + (P1[1] - P0[1]) * u; k = 1.25 - .55 * u
+        ox, oy = -math.sin(ang) * .036 * k, math.cos(ang) * .036 * k * 1.6
+        kres(x + ox, y + oy, k, ang); kres(x - ox, y - oy, k, ang)
+    for sg in (-1, 1):   # отпечатки крылышек — веер полосок по бокам от последней пары
+        for j in range(5):
+            a = ang + sg * (1.25 + j * .16); r0, r1 = BH * .05, BH * .12
+            dt.line([(BW * P1[0] + math.cos(a) * r0, BH * P1[1] + math.sin(a) * r0 * .5), (BW * P1[0] + math.cos(a) * r1, BH * P1[1] + math.sin(a) * r1 * .5)], fill=(132, 104, 196, 150), width=int(BH * .008))
+    cv.alpha_composite(T)
+    obj = A.layer()
+    def chirik():
+        return yarko.defringe(yarko.pop(sprite(os.path.join(el, 'g6_Чирик_smeh.png'), tk=0), bri=1.06, sat=1.18, con=1.08))
+    items = [dict(name='Чирик', im=chirik(), cx=CX, bottom=CB, h=CH, dx=.02, dy=.01, minh=.92, rot=2, ff=.5),
+             dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .83)), bottom=float(os.environ.get('V6_TB', 1.05)), h=float(os.environ.get('V6_TH', .86)), dx=.03, dy=.03, minh=.86, rot=-2, ff=.5),
+             dict(name='Пик', im=spr('Пик', 'right_lupa_0_9'), cx=float(os.environ.get('V6_PX', .13)), bottom=float(os.environ.get('V6_PB', .80)), h=float(os.environ.get('V6_PH', .50)), dx=.03, dy=.03, minh=.85, rot=-3)]
+    order = ['OBJ', 'Пик', 'Чирик', 'Барсик']; rim = (255, 214, 160); rk = .5; SPX = (CX, CB - CH * 1.05)
 elif N == 'sb50-52':   # сборник 50–52 (сб 19.12): синяя зимняя ночь, большая луна (51), посередине огромный снежок (52) и морковка (50) в тёплом сиянии, фонарик; Барсик крупно справа смеётся, Филя слева; надпись в одну строку. Запуск: python3 v6.py sb50-52 el/sb50 out/sb50-52.jpg
     SER, LINES, MW, BASE, WHERE = os.environ.get('V6_PILL', '25 МИНУТ'), ['3 СЕРИИ ПОДРЯД!'], float(os.environ.get('V6_MW', .80)), 110, 'wide'; wide_banner()
     cv = yarko.bright_scene(el, 'winter_night', zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.4)
