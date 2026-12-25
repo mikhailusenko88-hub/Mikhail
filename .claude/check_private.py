@@ -25,7 +25,7 @@ PATTERNS = [
     ("метрика %", re.compile(METRIC + r"[^.;\n]{0,40}?" + NUM_PCT, re.I)),
     ("% метрика", re.compile(NUM_PCT + r"[^.;\n]{0,25}?" + METRIC, re.I)),
     ("показы N", re.compile(r"\d[\d\s]*(?:[,.]\d+)?\s?(?:тыс\.\s)?показ\w*", re.I)),
-    ("показы N", re.compile(r"показ\w*\s(?:за\s\S+\s)?—?\s?\d", re.I)),
+    ("показы N", re.compile(r"показ\w*\s(?:за\s\S+\s)?—?\s?\d(?![DdДд]\b)", re.I)),  # «не показывает 3D» — не метрика (25.12)
     ("удержание", re.compile(r"0:(?:03|07|10|15|20|30|45)\s?[—-]\s?\d+\s?%")),
     ("секрет", re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_\w{20,}|AIza[0-9A-Za-z_-]{20,}|sk-[A-Za-z0-9]{20,}"
                           r"|-----BEGIN [A-Z ]*PRIVATE KEY|(?:vless|vmess|ss|vpn|trojan)://\S{10,}"
