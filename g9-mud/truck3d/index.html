@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Mud Haul — грузовик в 3D</title>
+<meta name="claude:search" content="Трёхмерный лесовоз 6×6 из игры про бездорожье стоит на грязной лесной дороге в тайге на закате. Его можно крутить пальцем и приближать, менять цвет, количество налипшей грязи, включать фары и газовать, чтобы из-под колёс летела грязь. Похоже на витрину машины в гоночной или симуляторной игре.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#1d1a17;color:#fff;font:15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#t{position:fixed;left:14px;top:12px;font-weight:800;font-size:17px;letter-spacing:.3px;text-shadow:0 1px 6px rgba(0,0,0,.55);pointer-events:none}
+#t small{display:block;font-weight:500;font-size:13px;opacity:.85}
+#ui{position:fixed;left:0;right:0;bottom:10px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 10px;pointer-events:none}
+#ui button{pointer-events:auto;min-height:44px;min-width:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(20,16,12,.62);color:#fff;font:600 15px system-ui,sans-serif;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#ui button:focus-visible{outline:2px solid #ffca28}
+#ui button.on{background:#e8892f;color:#1d1209}
+#gas{background:#2e7d32!important}
+#gas.on{background:#66bb6a!important;color:#0d2410!important}
+#load{position:fixed;inset:0;display:grid;place-items:center;font-weight:700;font-size:18px;background:#1d1a17;transition:opacity .6s}
+</style>
+<div id="t">Mud Haul — грузовик в 3D<small>проба: крути пальцем, щипок — ближе</small></div>
+<div id="ui">
+  <button id="mud" class="on">Грязь: много</button>
+  <button id="col">Цвет</button>
+  <button id="lit">Фары</button>
+  <button id="gas">Газ ▶</button>
+</div>
+<div id="load">Собираю грузовик…</div>
+<script src="../../vendor/three.min.js"></script>
+<script src="truck.js"></script>
+</body>
+</html>
