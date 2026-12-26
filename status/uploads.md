@@ -170,3 +170,4 @@
 | 2026-12-26 | 4 | chat №77 | uz_dada_archa | https://youtube.com/shorts/epEegAz_0jA | public |
 | 2026-12-26 | 1 | chat №78 | uz_kelin_guruh | https://youtube.com/shorts/mMk2rvHTcew | public |
 | 2026-12-26 | 2 | chat №79 | uz_s_mushuk_3 | https://youtube.com/shorts/kGqtDA1lkno | public |
+| 2026-12-26 | 3 | chat №80 | uz_oyi_dieta | https://youtube.com/shorts/uqICtVvqfNw | public |

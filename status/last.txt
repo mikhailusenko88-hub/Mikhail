@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 2: переписка №79 uz_s_mushuk_3 https://youtube.com/shorts/kGqtDA1lkno, за 51 с
+ВЫЛОЖЕНО 2026-12-26 слот 3: переписка №80 uz_oyi_dieta https://youtube.com/shorts/uqICtVvqfNw, за 151 с
 
 {
- "title": "Xotinim: «Oyim ketyaptilar» 3-qism 😅 Yozishma · Переписка с женой #shorts",
- "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/F7ghnyMbRSE\n\nQahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, xursand boʻl! Oyim bugun ketyaptilar 😍\n— Bir haftadan keyin-a 😅\n— 2 kun dedilar, 7 kun boʻldi xolos\n— Mushuk ham ketyaptimi?\n— Yoʻq, mushuk qoladi 👀\n— Nega?!\n— Mushuk bilan it doʻst boʻlib qolishibdi. Ajratib boʻlmaydi 😍\n— Mayli. Men ham divandan koʻrpamga qaytsam boʻladimi?\n— U yerda endi ikkalasi yotishadi 🤣\n\nПереписка (перевод):\n— Джасур, радуйся! Мама сегодня уезжает 😍\n— Через неделю-то 😅\n— Сказала 2 дня, а прошло всего 7\n— А кошка тоже уезжает?\n— Нет, кошка остаётся 👀\n— Почему?!\n— Кошка с собакой подружились. Их не разлучить 😍\n— Ладно. А мне с дивана можно вернуться на своё одеяло?\n— Там теперь спят они оба 🤣\n\nErtaga — yangi hikoya! Obuna boʻling 👇 · Завтра — новая история! Подписывайтесь 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon: «Soat 5:50 da osh tayyor» 😁 Переписка с мамой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Ozib ketibsan, bolam. Ovqat yeyapsanmi?\n— Oyi, men dietadaman\n— Nima?!\n— Kechqurun soat 6 dan keyin ovqat yemayman\n— Unda osh soat 5:50 da tayyor boʻladi 🙂\n\nПереписка (перевод):\n— Похудел ты, сынок. Ешь вообще?\n— Мам, я на диете\n— Что?!\n— После 6 вечера не ем\n— Тогда плов будет готов в 5:50 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:35 режим publish, событие workflow_dispatch
-16:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:35:58 комментарии: роликов просмотрено: 15, комментариев: 87
-16:35:58 комментариев новых: 3, просьб: 0
-16:36:01   переписка uz_s_mushuk_3: 9 сообщений, ролик 25.0 с
-16:36:22 переписка uz_s_mushuk_3 отрендерена за 23 с
-16:36:22 переписка №79: uz_s_mushuk_3 (chat/uz_s_mushuk_3.mp4, 2.5 МБ)
-16:36:23 YouTube: https://youtube.com/shorts/kGqtDA1lkno
-16:36:24 в плейлисте
-16:36:24 статус: public uploaded
-16:36:25 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_3 — в плейлисте
+19:35:50 режим publish, событие workflow_dispatch
+19:35:51 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:38:00 комментарии: роликов просмотрено: 15, комментариев: 0
+19:38:04   переписка uz_oyi_dieta: 5 сообщений, ролик 14.7 с
+19:38:18 переписка uz_oyi_dieta отрендерена за 17 с
+19:38:18 переписка №80: uz_oyi_dieta (chat/uz_oyi_dieta.mp4, 1.0 МБ)
+19:38:20 YouTube: https://youtube.com/shorts/uqICtVvqfNw
+19:38:21 в плейлисте
+19:38:21 статус: public uploaded
