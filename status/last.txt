@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-25 слот 3: переписка №76 uz_kelin_dasturxon https://youtube.com/shorts/ffIc7krXxYU, за 50 с
+ВЫЛОЖЕНО 2026-12-26 слот 4: переписка №77 uz_dada_archa https://youtube.com/shorts/epEegAz_0jA, за 45 с
 
 {
- "title": "Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, mehmonlarga nima tayyorlading?\n— Osh, somsa, manti, chuchvara, salat, tort\n— Yaxshi. Yana?\n— Yana?! 👀\n— Dasturxon toʻla boʻlsin, mehmonlar uyalmasin 🙂\n— Oyijon, stolda joy qolmadi\n— Unda yana bitta stol qoʻyamiz 🙂\n\nПереписка (перевод):\n— Мадинаджон, что приготовила для гостей?\n— Плов, самсу, манты, чучвару, салат, торт\n— Хорошо. А ещё?\n— Ещё?! 👀\n— Дастархан должен быть полным, чтобы гостям не было неловко 🙂\n— Мама, на столе места не осталось\n— Тогда поставим ещё один стол 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Yangi yilga archa oldim 🙂\n— 📷\n— Dada, bu juda kichkina-ku 👀\n— Narxi katta edi 😅\n\nПереписка (перевод):\n— Купил ёлку к Новому году 🙂\n— 📷\n— Пап, она же совсем маленькая 👀\n— Зато цена была большая 😅\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:43 режим publish, событие workflow_dispatch
-19:35:43 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:08 комментарии: роликов просмотрено: 15, комментариев: 89
-19:36:08 комментариев новых: 4, просьб: 0
-19:36:11   переписка uz_kelin_dasturxon: 7 сообщений, ролик 19.7 с
-19:36:31 переписка uz_kelin_dasturxon отрендерена за 23 с
-19:36:31 переписка №76: uz_kelin_dasturxon (chat/uz_kelin_dasturxon.mp4, 1.8 МБ)
-19:36:32 YouTube: https://youtube.com/shorts/ffIc7krXxYU
-19:36:33 в плейлисте
-19:36:33 статус: public uploaded
+09:35:46 режим publish, событие workflow_dispatch
+09:35:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:11 комментарии: роликов просмотрено: 15, комментариев: 92
+09:36:11 комментариев новых: 16, просьб: 0
+09:36:14   переписка uz_dada_archa: 4 сообщений, ролик 10.2 с
+09:36:27 переписка uz_dada_archa отрендерена за 16 с
+09:36:27 переписка №77: uz_dada_archa (chat/uz_dada_archa.mp4, 1.3 МБ)
+09:36:29 YouTube: https://youtube.com/shorts/epEegAz_0jA
+09:36:30 в плейлисте
+09:36:30 статус: public uploaded
