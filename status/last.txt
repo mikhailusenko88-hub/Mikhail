@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 1: переписка №78 uz_kelin_guruh https://youtube.com/shorts/mMk2rvHTcew, за 51 с
+ВЫЛОЖЕНО 2026-12-26 слот 2: переписка №79 uz_s_mushuk_3 https://youtube.com/shorts/kGqtDA1lkno, за 51 с
 
 {
- "title": "Qaynonam meni «Kelinlar» guruhiga qoʻshdi 😂 Yozishma · Свекровь и невестка #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, seni «Kelinlar» guruhiga qoʻshdim\n— Rahmat, oyijon. Bu qanaqa guruh?\n— Har kuni kelinlar nima pishirganini rasmga olib tashlaydi\n— 👀\n— Bugun sening navbating 🙂\n— Hamma kutyapti 🙂\n\nПереписка (перевод):\n— Мадинаджон, добавила тебя в группу «Невестки»\n— Спасибо, мама. Что за группа?\n— Каждый день невестки выкладывают фото того, что приготовили\n— 👀\n— Сегодня твоя очередь 🙂\n— Все ждут 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «Oyim ketyaptilar» 3-qism 😅 Yozishma · Переписка с женой #shorts",
+ "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/F7ghnyMbRSE\n\nQahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Jasur, xursand boʻl! Oyim bugun ketyaptilar 😍\n— Bir haftadan keyin-a 😅\n— 2 kun dedilar, 7 kun boʻldi xolos\n— Mushuk ham ketyaptimi?\n— Yoʻq, mushuk qoladi 👀\n— Nega?!\n— Mushuk bilan it doʻst boʻlib qolishibdi. Ajratib boʻlmaydi 😍\n— Mayli. Men ham divandan koʻrpamga qaytsam boʻladimi?\n— U yerda endi ikkalasi yotishadi 🤣\n\nПереписка (перевод):\n— Джасур, радуйся! Мама сегодня уезжает 😍\n— Через неделю-то 😅\n— Сказала 2 дня, а прошло всего 7\n— А кошка тоже уезжает?\n— Нет, кошка остаётся 👀\n— Почему?!\n— Кошка с собакой подружились. Их не разлучить 😍\n— Ладно. А мне с дивана можно вернуться на своё одеяло?\n— Там теперь спят они оба 🤣\n\nErtaga — yangi hikoya! Obuna boʻling 👇 · Завтра — новая история! Подписывайтесь 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:59 режим publish, событие workflow_dispatch
-13:35:59 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:21 комментарии: роликов просмотрено: 15, комментариев: 90
-13:36:22 комментариев новых: 4, просьб: 0
-13:36:25   переписка uz_kelin_guruh: 6 сообщений, ролик 16.9 с
-13:36:46 переписка uz_kelin_guruh отрендерена за 25 с
-13:36:46 переписка №78: uz_kelin_guruh (chat/uz_kelin_guruh.mp4, 4.2 МБ)
-13:36:48 YouTube: https://youtube.com/shorts/mMk2rvHTcew
-13:36:49 в плейлисте
-13:36:49 статус: public uploaded
+16:35:35 режим publish, событие workflow_dispatch
+16:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:58 комментарии: роликов просмотрено: 15, комментариев: 87
+16:35:58 комментариев новых: 3, просьб: 0
+16:36:01   переписка uz_s_mushuk_3: 9 сообщений, ролик 25.0 с
+16:36:22 переписка uz_s_mushuk_3 отрендерена за 23 с
+16:36:22 переписка №79: uz_s_mushuk_3 (chat/uz_s_mushuk_3.mp4, 2.5 МБ)
+16:36:23 YouTube: https://youtube.com/shorts/kGqtDA1lkno
+16:36:24 в плейлисте
+16:36:24 статус: public uploaded
+16:36:25 сериал «Qaynona va mushuk · Serial»: uz_s_mushuk_3 — в плейлисте
