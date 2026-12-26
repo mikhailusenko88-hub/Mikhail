@@ -1,26 +1,28 @@
 # Oila chati  (@oilachati)
-Проверено: 2026-12-25 23:00 UTC
+Проверено: 2026-12-26 06:22 UTC
 
 - Страница канала: HTTP 200; ID: UC93S31Qkgoz4cFgKBzz-mLA
+- RSS: попыток 4, последний ответ HTTP 200
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-25 14:36 · 5032 просм. · Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts · ffIc7krXxYU
-- 2026-12-25 11:37 · 21525 просм. · «Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts · F7ghnyMbRSE
-- 2026-12-25 08:36 · 3549 просм. · Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts · sraH3CSCvW0
-- 2026-12-25 04:36 · 15880 просм. · Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts · v0zh3duRkVM
-- 2026-12-24 14:42 · 17064 просм. · «Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts · oUaO3I0uDfw
-- 2026-12-24 11:37 · 44728 просм. · Xotinim: «Oyim 2 kunga keladilar» 1-qism 😁 Переписка с женой #shorts · _4X-g0GgvH0
-- 2026-12-24 08:47 · 16348 просм. · Xotinim: «Yangi taom pishirdim!» 😂 Yozishma · Переписка с женой #shorts · 8Gy9rdVgLR4
-- 2026-12-24 04:36 · 18280 просм. · Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой #shorts · DMQccGY-X50
-- 2026-12-23 14:36 · 17960 просм. · «Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts · vpRgrggeK-M
-- 2026-12-23 11:36 · 54785 просм. · Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts · 6AyCdrHPXXo
-- 2026-12-23 08:38 · 19660 просм. · «Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts · OGFFFiGZj-g
-- 2026-12-23 04:36 · 718839 просм. · «Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts · UhC8xVbsPJo
-- 2026-12-22 14:37 · 45689 просм. · «Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts · iHtbm2FV2Yw
-- 2026-12-22 11:54 · 19675 просм. · Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой #shorts · WMWM-QfmSY0
-- 2026-12-22 08:37 · 8284 просм. · «Oshxona qanday rangda boʻlsin?» 😅 · Qaynonam bilan yozishma #shorts · FOQYmFQrE_4
+- 2026-12-26 04:36 · 1010 просм. · Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts · epEegAz_0jA
+- 2026-12-25 14:36 · 5982 просм. · Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts · ffIc7krXxYU
+- 2026-12-25 11:37 · 25116 просм. · «Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts · F7ghnyMbRSE
+- 2026-12-25 08:36 · 3755 просм. · Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts · sraH3CSCvW0
+- 2026-12-25 04:36 · 16247 просм. · Oila guruhida: «Qaysi gul chiroyli?» 🤣 #shorts · v0zh3duRkVM
+- 2026-12-24 14:42 · 17164 просм. · «Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts · oUaO3I0uDfw
+- 2026-12-24 11:37 · 45055 просм. · Xotinim: «Oyim 2 kunga keladilar» 1-qism 😁 Переписка с женой #shorts · _4X-g0GgvH0
+- 2026-12-24 08:47 · 16454 просм. · Xotinim: «Yangi taom pishirdim!» 😂 Yozishma · Переписка с женой #shorts · 8Gy9rdVgLR4
+- 2026-12-24 04:36 · 18632 просм. · Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой #shorts · DMQccGY-X50
+- 2026-12-23 14:36 · 17985 просм. · «Televizor ishlamayapti» — Qaynonam 😁 Тёща и зять #shorts · vpRgrggeK-M
+- 2026-12-23 11:36 · 55366 просм. · Qaynonam yozdi: «Qaysi kuni kelasizlar?» 🤣 #shorts · 6AyCdrHPXXo
+- 2026-12-23 08:38 · 19757 просм. · «Ozgina olib tashla dedim» 😆 · Doʻstim bilan yozishma #shorts · OGFFFiGZj-g
+- 2026-12-23 04:36 · 727969 просм. · «Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts · UhC8xVbsPJo
+- 2026-12-22 14:37 · 46626 просм. · «Bugun ovqatni men qilaman» 🙈 · Dadam bilan yozishma #shorts · iHtbm2FV2Yw
+- 2026-12-22 11:54 · 19786 просм. · Xotinim: «Kechki ovqatga nima qilay?» 😂 Yozishma · Переписка с женой #shorts · WMWM-QfmSY0
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts · epEegAz_0jA
 - ? · Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts · ffIc7krXxYU
 - ? · «Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts · F7ghnyMbRSE
 - ? · Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts · sraH3CSCvW0
@@ -50,4 +52,3 @@
 - ? · Qaynim: «Faqat 5 kishi» 🙈 Невестка и деверь #shorts · Anos3zSfWA0
 - ? · «Shanba kuni qozon kabob qilamiz» — Dadam 🙈 Переписка с папой #shorts · UNyAJamrH-M
 - ? · «Hozir yetib boraman!» — Oyijon 😅 Переписка с мамой #shorts · KVLWF-oXXck
-- ? · Ukam yozdi: «Uy vazifasi uchun» 😆 #shorts · Kyw6BFGPXOk

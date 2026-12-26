@@ -2,34 +2,33 @@
  "spec": "search:ball escape rings satisfying",
  "url": "https://www.youtube.com/results?search_query=ball%20escape%20rings%20satisfying",
  "status": 200,
- "checked": "2026-12-25 06:15 UTC",
+ "checked": "2026-12-26 06:03 UTC",
  "header": "",
  "items": [
   {
-   "id": "vzfu1Zyuspo",
+   "id": "o-I3_uk_Oao",
    "kind": "short",
-   "title": "Can the Ball Escape All 3010 Rings? 😳 #satisfying #shorts",
-   "views": 53221,
+   "title": "Can the Ball Escape All 1814 Rings? 😳 #satisfying #shorts",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Ring Escape Lab",
-   "handle": "@RingEscapeLabs",
+   "channel": "Ringbreak",
+   "handle": "@RingbreakSim",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-16T20:00:29+00:00",
    "channel_subs": null,
-   "age_h": 202.24278266944444,
-   "per_day": 6315,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#satisfying",
     "#shorts"
    ]
   },
   {
-   "id": "wOZTt3bE06g",
+   "id": "4t8h1yqqX7Y",
    "kind": "short",
-   "title": "Can the ball escape all 1983 rings? 🎧 Canon in D #satisfying",
+   "title": "Can the ball escape all 1996 rings? 🎧 Ode to Joy #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -43,6 +42,48 @@
    "per_day": null,
    "tags": [
     "#satisfying"
+   ]
+  },
+  {
+   "id": "Jjc91idvogQ",
+   "kind": "short",
+   "title": "Can 1 Ball Escape 3,000 Rings? (Wait for the Drop) #satisfying #simulation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Kerplanet Lab",
+   "handle": "@kerplanet",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#satisfying",
+    "#simulation"
+   ]
+  },
+  {
+   "id": "4b-jkfZXiY4",
+   "kind": "short",
+   "title": "Can A Bouncing Ball Break 1,100 Heart Rings? ❤️ #satisfying #simulation #bouncingball #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Will It Escape?",
+   "handle": "@WillItEscape-x5k",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#bouncingball",
+    "#satisfying",
+    "#shorts",
+    "#simulation"
    ]
   },
   {
@@ -70,52 +111,11 @@
    ]
   },
   {
-   "id": "r8NQDhatPp8",
-   "kind": "short",
-   "title": "Can the Ball Escape All 1991 Rings? 😳 #satisfying #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Ringbreak",
-   "handle": "@RingbreakSim",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "iYUA2M1FC64",
-   "kind": "short",
-   "title": "Can the ball escape or not #simulation #viral #satisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Satisfying Shapes",
-   "handle": "@Satisfying_Shape5",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#simulation",
-    "#viral"
-   ]
-  },
-  {
    "id": "QbPM7uP0sbM",
    "kind": "video",
    "title": "Will the bouncing ball escape 500000 rings? #asmr #adhd #satisfying #ball #bounce #bouncingball",
-   "views": 199397,
-   "views_txt": "199 397 просмотров",
+   "views": 199442,
+   "views_txt": "199 442 просмотра",
    "age": "1 г. назад",
    "length": "2:28",
    "channel": "bouncyball",
@@ -135,24 +135,22 @@
    ]
   },
   {
-   "id": "3jyY3eoNPzo",
+   "id": "wwVQE0p42zQ",
    "kind": "short",
-   "title": "Can the ball escape all 13 rings? 🤯 #satisfying #shorts",
-   "views": null,
+   "title": "Can 1 Ball Escape 7 Rotating Rings?",
+   "views": 568,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "[Mc]Lovin24",
-   "handle": "@mclovin2413",
+   "channel": "Last Effort Labs",
+   "handle": "@LastEffortLabs",
    "channel_id": "",
    "snippet": "",
+   "published": "2026-12-26T05:09:59+00:00",
    "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#shorts"
-   ]
+   "age_h": 1.0,
+   "per_day": 13632,
+   "tags": []
   },
   {
    "id": "EnWfltMyDpY",
@@ -180,7 +178,7 @@
    "id": "exCVa_yMEt0",
    "kind": "short",
    "title": "Can the Ball Escape All 2330 Rings? 😳 #satisfying #shorts",
-   "views": 37808,
+   "views": 38222,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -190,36 +188,30 @@
    "snippet": "",
    "published": "2026-12-19T23:00:32+00:00",
    "channel_subs": null,
-   "age_h": 127.2419493361111,
-   "per_day": 7131,
+   "age_h": 151.04199742416668,
+   "per_day": 6073,
    "tags": [
     "#satisfying",
     "#shorts"
    ]
   },
   {
-   "id": "qar_fUx3eVU",
+   "id": "wOZTt3bE06g",
    "kind": "short",
-   "title": "Will the ball escape 5,000,000 rings? 👀 #shorts #asmr #adhd #satisfying #ball #bounce #bouncin",
+   "title": "Can the ball escape all 1983 rings? 🎧 Canon in D #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Battle Ball Arena",
-   "handle": "@BattleBallArenaShorts",
+   "channel": "Balls Pulse",
+   "handle": "@ballspulse",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#adhd",
-    "#asmr",
-    "#ball",
-    "#bounce",
-    "#bouncin",
-    "#satisfying",
-    "#shorts"
+    "#satisfying"
    ]
   },
   {
@@ -243,15 +235,15 @@
    ]
   },
   {
-   "id": "f1eiJFVBAD4",
+   "id": "Sgm93i31LjQ",
    "kind": "short",
-   "title": "Will the ball escape all 10 rings? #shorts",
+   "title": "Can This Ball Escape 2500 Neon Rings? ⚡ JVKE #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Bounce Lab Sims",
-   "handle": "@TheBounceLabYT",
+   "channel": "Rhythmfell03",
+   "handle": "@Rhytmfell03",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -261,18 +253,35 @@
    ]
   },
   {
-   "id": "4t8h1yqqX7Y",
+   "id": "tN9E1496MrU",
    "kind": "short",
-   "title": "Can the ball escape all 1996 rings? 🎧 Ode to Joy #satisfying",
+   "title": "Can The Ball Escape 2000 Rings? ❄️ #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Balls Pulse",
-   "handle": "@ballspulse",
+   "channel": "Neon Escape",
+   "handle": "@NeonEscapeBall",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "Bc_hYIwwIV0",
+   "kind": "short",
+   "title": "Can the ball escape all 10 rings? 😮 #satisfying",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Gen 60",
+   "handle": "@Gen60-f4z",
+   "channel_id": "",
+   "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -280,17 +289,18 @@
    ]
   },
   {
-   "id": "aqUS2ZdD9ZY",
+   "id": "r8NQDhatPp8",
    "kind": "short",
-   "title": "Can the Ball Escape All 1,449 Rings? 😳 #satisfying #shorts",
+   "title": "Can the Ball Escape All 1991 Rings? 😳 #satisfying #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Escape Lab",
-   "handle": "@escapelabsim",
+   "channel": "Ringbreak",
+   "handle": "@RingbreakSim",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -299,31 +309,9 @@
    ]
   },
   {
-   "id": "xvi76vO3Du8",
+   "id": "AbP37ZKdcvM",
    "kind": "short",
-   "title": "Wait For 0! | Amour Plastique 3,000 Rings Escape #shorts #AmourPlastique #WaitFor0 #Satisfying #ball",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Inside Bharat",
-   "handle": "@IN-side_Bharat",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#amourplastique",
-    "#ball",
-    "#satisfying",
-    "#shorts",
-    "#waitfor0"
-   ]
-  },
-  {
-   "id": "oG_9FDMpLWU",
-   "kind": "short",
-   "title": "Can the Ball Escape 6,000,000 Rings? 👀 #asmr #satisfying #relaxing",
+   "title": "Can this ball escape 12 spinning rings? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -335,9 +323,67 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#asmr",
-    "#relaxing",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "ljZnA8pfmNY",
+   "kind": "short",
+   "title": "Can the ball escape all 2412 rings? 🎧 Jingle Bells #satisfying #christmas",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#christmas",
     "#satisfying"
+   ]
+  },
+  {
+   "id": "fIvY_ICE52k",
+   "kind": "short",
+   "title": "Can the ball escape 5000 rings? 😱  #shorts #musica #satisfying",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#musica",
+    "#satisfying",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "vzfu1Zyuspo",
+   "kind": "short",
+   "title": "Can the Ball Escape All 3010 Rings? 😳 #satisfying #shorts",
+   "views": 53510,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-16T20:00:29+00:00",
+   "channel_subs": null,
+   "age_h": 226.0428307575,
+   "per_day": 5681,
+   "tags": [
+    "#satisfying",
+    "#shorts"
    ]
   },
   {
@@ -364,9 +410,9 @@
    ]
   },
   {
-   "id": "0iEk0bgh_hk",
+   "id": "ZzZ5p9gnjEI",
    "kind": "short",
-   "title": "Can the ball escape 7 spinning rings? #games #gaming #simulator #ring #escape",
+   "title": "1 Ball vs 1,000 Rings 🌀 Can It Escape?",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -377,18 +423,12 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#escape",
-    "#games",
-    "#gaming",
-    "#ring",
-    "#simulator"
-   ]
+   "tags": []
   },
   {
-   "id": "Sgm93i31LjQ",
+   "id": "ENhvO6ad-Rg",
    "kind": "short",
-   "title": "Can This Ball Escape 2500 Neon Rings? ⚡ JVKE #shorts",
+   "title": "Can This Ball Escape 15 Spinning Rings? Guess the Time! #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -404,9 +444,9 @@
    ]
   },
   {
-   "id": "us8yMacyOKg",
+   "id": "wxL-VA71Veo",
    "kind": "short",
-   "title": "Satisfying Ball Escape - 1,588 Rings, Every Bounce on Beat",
+   "title": "Will the ball escape all 13 rings? #satisfying #simulation #physics",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -417,7 +457,29 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#physics",
+    "#satisfying",
+    "#simulation"
+   ]
+  },
+  {
+   "id": "yYmWr-YhfHU",
+   "kind": "short",
+   "title": "Can this ball ESCAPE all 6 rings? 😳🎵 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
   },
   {
    "id": "IZ-S0txd_QE",
@@ -441,27 +503,9 @@
    ]
   },
   {
-   "id": "Bc_hYIwwIV0",
+   "id": "axhHl5tzR5k",
    "kind": "short",
-   "title": "Can the ball escape all 10 rings? 😮 #satisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying"
-   ]
-  },
-  {
-   "id": "o-I3_uk_Oao",
-   "kind": "short",
-   "title": "Can the Ball Escape All 1814 Rings? 😳 #satisfying #shorts",
+   "title": "Can the Ball Escape All 1822 Rings? 😳 #satisfying #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -475,68 +519,6 @@
    "tags": [
     "#satisfying",
     "#shorts"
-   ]
-  },
-  {
-   "id": "iQu5x0qifgk",
-   "kind": "short",
-   "title": "Can the ball escape all 12 rings? #satisfying #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "3tjhAVg6ahs",
-   "kind": "short",
-   "title": "Can the ball escape?#asmr #satisfying #satisfyingvideo",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#asmr",
-    "#satisfying",
-    "#satisfyingvideo"
-   ]
-  },
-  {
-   "id": "KyCLt8MtuVc",
-   "kind": "short",
-   "title": "Will the ball escape 20 million rings? #asmr #adhd #satisfying #ball #bounce #bouncingball",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#adhd",
-    "#asmr",
-    "#ball",
-    "#bounce",
-    "#bouncingball",
-    "#satisfying"
    ]
   }
  ]

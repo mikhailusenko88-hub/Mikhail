@@ -9,38 +9,50 @@
  "images": {
   "avatar": "https://yt3.googleusercontent.com/L8xXMNoXW4n519dd6Vel39TNfAjwOz9gDVZrfEcACxK2oqPWCyxkZIM-DKzkmN3xGCKQ5iuJBJU=s900-c-k-c0x00ffffff-no-rj"
  },
- "checked": "2026-12-25 06:15 UTC",
+ "checked": "2026-12-26 06:03 UTC",
  "shorts_status": 200,
  "shorts": [
+  {
+   "id": "2dykQIkPT90",
+   "title": "Hungry Monsters eat every ball they chew comes back #simulation #asmr #satisfying #oddlysatisfying",
+   "views": "",
+   "a11y": "Воспроизвести короткое видео \"Hungry Monsters eat every ball they chew comes back #simulation #asmr #satisfying #oddlysatisfying, 1,2 тысячи просмотров\""
+  },
+  {
+   "id": "bChZzZdSTEk",
+   "title": "One Kiwi — every cut makes two #simulation",
+   "views": "",
+   "a11y": "Воспроизвести короткое видео \"One Kiwi — every cut makes two #simulation, 1,2 тысячи просмотров\""
+  },
   {
    "id": "Jv4m3-vGEeU",
    "title": "Chaos Saw — will any glass survive? #physics #simulation #asmr",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Chaos Saw — will any glass survive? #physics #simulation #asmr, 1,3 тысячи просмотров\""
+   "a11y": "Воспроизвести короткое видео \"Chaos Saw — will any glass survive? #physics #simulation #asmr, 1,4 тысячи просмотров\""
   },
   {
    "id": "8yTp7bkE2V0",
    "title": "Diamond vs Saw — a perfect gem meets a chaos pendulum #asmr #satisfying #oddlysatisfying",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Diamond vs Saw — a perfect gem meets a chaos pendulum #asmr #satisfying #oddlysatisfying, 924 просмотра\""
+   "a11y": "Воспроизвести короткое видео \"Diamond vs Saw — a perfect gem meets a chaos pendulum #asmr #satisfying #oddlysatisfying, 982 просмотра\""
   },
   {
    "id": "OuRtdqWEb8g",
    "title": "Кольцо с шипами — только один проскочит через шипы #физика #симуляция #asmr",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Кольцо с шипами — только один проскочит через шипы #физика #симуляция #asmr, 835 просмотров\""
+   "a11y": "Воспроизвести короткое видео \"Кольцо с шипами — только один проскочит через шипы #физика #симуляция #asmr, 1 тысяча просмотров\""
   },
   {
    "id": "bb6NrdjZUSc",
    "title": "satisfying simulation with ball hit circle",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"satisfying simulation with ball hit circle, 2,7 тысячи просмотров\""
+   "a11y": "Воспроизвести короткое видео \"satisfying simulation with ball hit circle, 2,8 тысячи просмотров\""
   },
   {
    "id": "fxBbXe3wMEY",
    "title": "Rubik's cube Become the Floor | Satisfying 3D Loop ASMR #satisfying #table",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Rubik's cube Become the Floor | Satisfying 3D Loop ASMR #satisfying #table, 157 тысяч просмотров\""
+   "a11y": "Воспроизвести короткое видео \"Rubik's cube Become the Floor | Satisfying 3D Loop ASMR #satisfying #table, 158 тысяч просмотров\""
   },
   {
    "id": "Qo7Ngwx_9bA",
@@ -287,21 +299,115 @@
    "title": "Satisfying Infinite Diamond layers Dropping Perfect Loop & Table Drop Infinite like dice roll #asmr",
    "views": "",
    "a11y": "Воспроизвести короткое видео \"Satisfying Infinite Diamond layers Dropping Perfect Loop & Table Drop Infinite like dice roll #asmr, 28 тысяч просмотров\""
-  },
-  {
-   "id": "7-fqpqAJp3o",
-   "title": "Infinite Diamond  Layers and Satisfying Triangle Layers ✨🔷🔺 #geometric",
-   "views": "",
-   "a11y": "Воспроизвести короткое видео \"Infinite Diamond  Layers and Satisfying Triangle Layers ✨🔷🔺 #geometric, 44 тысячи просмотров\""
-  },
-  {
-   "id": "wsBwEzHg-ok",
-   "title": "Big Triangle Layers and Dice Asmr Layer🔺✨ #3danimation #infiniteloop",
-   "views": "",
-   "a11y": "Воспроизвести короткое видео \"Big Triangle Layers and Dice Asmr Layer🔺✨ #3danimation #infiniteloop, 5,4 тысячи просмотров\""
   }
  ],
- "rss_status": 503,
- "rss": [],
+ "rss_status": 200,
+ "rss": [
+  {
+   "id": "2dykQIkPT90",
+   "published": "2026-12-26T01:00:22+00:00",
+   "title": "Hungry Monsters eat every ball they chew comes back #simulation #asmr #satisfying #oddlysatisfying",
+   "views": 1214,
+   "desc": "Sound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "bChZzZdSTEk",
+   "published": "2026-12-25T08:40:10+00:00",
+   "title": "One Kiwi — every cut makes two #simulation",
+   "views": 1292,
+   "desc": "Sound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "wEIhejn7rxU",
+   "published": "2026-12-25T07:10:47+00:00",
+   "title": "Will One Kiwi — every cut makes two fruits? | 8 Satisfying Physics Simulations",
+   "views": 64,
+   "desc": "Will One Kiwi — every cut makes two? 8 satisfying physics simulations where every hit plays the next note of a classical melody.\n\nSound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "Jv4m3-vGEeU",
+   "published": "2026-12-25T00:00:21+00:00",
+   "title": "Chaos Saw — will any glass survive? #physics #simulation #asmr",
+   "views": 1482,
+   "desc": "Chaos Saw — will any glass survive?\n\nSound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "8yTp7bkE2V0",
+   "published": "2026-12-24T20:45:15+00:00",
+   "title": "Diamond vs Saw — a perfect gem meets a chaos pendulum #asmr #satisfying #oddlysatisfying",
+   "views": 982,
+   "desc": "Sound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "OuRtdqWEb8g",
+   "published": "2026-12-24T16:31:08+00:00",
+   "title": "Thorn Ring — only one gets past the thorns #physics #simulation #asmr",
+   "views": 1085,
+   "desc": "Sound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #physics #simulation #asmr"
+  },
+  {
+   "id": "BIIU3HKRGLk",
+   "published": "2026-12-24T15:50:50+00:00",
+   "title": "Will Any Gradient Glass Survive the Chaos Saw? | 8 Satisfying Physics Simulations",
+   "views": 212,
+   "desc": "Will Any Gradient Glass Survive the Chaos Saw? 8 satisfying physics simulations where every hit plays the next note of a classical melody.\nHow much glass do you think survived? Tell me in the comments 👇\n\nSound on. No talking, no sudden noises. Calm 4K/60fps visuals for relaxing, focus or falling asleep.\n\nAll simulations are original, made in my own physics engine.\n\n#oddlysatisfying #physicssimulation #satisfying #compilation"
+  },
+  {
+   "id": "W4qZbOUl95I",
+   "published": "2026-12-22T13:30:38+00:00",
+   "title": "5 Unsatisfying Animations That Will Drive You Crazy with programing",
+   "views": 103,
+   "desc": "5 satisfying simulations in one video! 🌈 Watch until the end to see if they can do it:\n\n🌈 Rainbow border vs a tiny square\n🔴 A spinning laser vs 150+ colorful balls\n🔺 Growing triangles that fill the whole border\n⚪ One ball vs 788 rainbow squares (every hit plays a note, every blast goes BOOM 💥)\n\nAll simulations are made with Python programing\n\n👍 Like if you enjoyed it\n🔔 Subscribe for more satisfying simulations\n💬 Comment which simulation was your favorite and what I should make next!\n\n#satisfying #simulation #oddlysatisfying #rainbow #physics #asmr #relaxing #python"
+  },
+  {
+   "id": "jQb6FpOi1Do",
+   "published": "2026-12-21T06:56:45+00:00",
+   "title": "4 Minutes of Oddly Satisfying Balls Multiplying (Rainbow Physics ASMR)",
+   "views": 133,
+   "desc": "Every ball that crosses the rotating hole DOUBLES. Golden balls TRIPLE!\nBut there's a catch: the hole keeps shrinking, and an inner gate ring spins\nthe opposite way, so the balls have to find the gap first.\n\n🎵 Every doubling plays a note, and every milestone ends with a boom.\nBest with headphones.\n\n🛠 Made in Python: pymunk (physics), pycairo (graphics), numpy (sound), ffmpeg.\nRendered in 4K, 30 fps.\n\n👍 Like if you enjoyed it, and comment your guess: how long until it fills?\n🔔 Subscribe for more satisfying simulations!\n\n#satisfying #physicssimulation #asmr #python #relaxing"
+  },
+  {
+   "id": "BNLpMsS3Q7I",
+   "published": "2026-12-20T01:00:18+00:00",
+   "title": "They Double Every Time They Touch 💥 Satisfying Physics Simulation",
+   "views": 73,
+   "desc": "Watch circles, fish, ants and gears DOUBLE every time they hit something… until the outer ring can't take it anymore and BLASTS! 💥\n\n3 satisfying physics simulations in one video:\n\n⏱ Chapters\n0:00 Part 1 - One circle splits and splits until the arena is full → BOOM\n0:35 Part 2 - Fish double at the rotating hole, they can't escape the circle\n2:06 Part 3 - Ants & gears double on the green center circle → outer circle blast\n\n🎧 Every bounce plays a musical note, every double has a deep boom, and the final blast shakes everything. Best with headphones!\n\n🔔 Subscribe for more satisfying simulations, new videos every week.\n👍 Like the video if you enjoyed the blast.\n💬 Comment: which part was your favorite, 1, 2 or 3?\n\n#satisfying #simulation #physics #asmr #oddlysatisfying"
+  },
+  {
+   "id": "bb6NrdjZUSc",
+   "published": "2026-12-20T00:00:27+00:00",
+   "title": "satisfying simulation with ball hit circle",
+   "views": 2805,
+   "desc": "Every bounce plays a musical note, every double has a deep boom, and the final blast shakes everything. Best with headphones!\n\n🔔 Subscribe for more satisfying simulations, new videos every week.\n👍 Like the video if you enjoyed the blast.\n💬 Comment: which part was your favorite, 1, 2 or 3?\n\n#satisfying #simulation #physics #asmr #oddlysatisfying"
+  },
+  {
+   "id": "-TuAVumz12w",
+   "published": "2026-12-19T05:58:44+00:00",
+   "title": "So Satisfying: 12 Physics Simulations",
+   "views": 306,
+   "desc": "12 different physics simulations, 20 seconds each, all in one relaxing 4-minute video. Ball pits, a pendulum wave, Plinko, chaos pendulums, waves and fireworks. Turn the sound on, every hit makes a note. 🎵\n\nWhich one was your favorite? Tell me the number in the comments! 👇\n\n⏱ Chapters\n0:00 Filling the box (ball pit)\n0:20 Every bounce makes a new ball\n0:40 Pendulum wave\n1:00 Plinko: the bell curve appears\n1:20 Three bodies, five universes\n1:40 Harmonograph\n2:00 The circle keeps shrinking\n2:20 Twisting tunnel\n2:40 Every bounce makes it bigger\n3:00 Wave interference\n3:20 Chaos: 90 double pendulums\n3:40 Fireworks finale\n\nMade with Python (pymunk, pycairo, numpy). Every simulation is generated by code, nothing is filmed.\n\nSubscribe for more satisfying simulations every week 🔔\n\n#satisfying #physics #oddlysatisfying #simulation #asmr"
+  },
+  {
+   "id": "f31fwSjmFIg",
+   "published": "2026-12-13T08:57:28+00:00",
+   "title": "Cute Cat Making Morning Breakfast 🐱🍳 Toast & Coffee ASMR Animation | Satisfying Mukbang #cat",
+   "views": 150,
+   "desc": "Good Morning! 🐱☀️\n\nWatch this adorable little cat making a delicious morning breakfast! 🍞🍳 From preparing a tasty fried egg and crispy toast to making a warm cup of coffee, this cute cat is ready for the perfect breakfast!\n\nEnjoy this relaxing and satisfying 2D ASMR animation with cute cat moments, delicious food preparation, and cozy morning vibes. ❤️\n\n🐱 Cute Cat Animation\n🍳 Morning Breakfast Cooking\n🍞 Toast Making Animation\n☕ Coffee ASMR\n😋 Satisfying Mukbang Animation\n🎨 Funny & Relaxing 2D Animation\n\nIf you love cute cats, food animations, cooking videos, and satisfying ASMR content, don't forget to LIKE, COMMENT & SUBSCRIBE!\n\n❤️ Thanks for watching!\n\n#cat #catanimation #cuteCat #catasmr #asmr #breakfast #morningbreakfast #toast #toastmaking #foodanimation #cookinganimation #mukbang #mukbanganimation #2danimation #cuteanimation #satisfying #satisfyinganimation #catcooking #coffeeasmr #eggtoast #animation #cartoon #foodasmr #shorts #youtubeshorts"
+  },
+  {
+   "id": "fxBbXe3wMEY",
+   "published": "2026-11-28T01:00:16+00:00",
+   "title": "Rubik's cube Become the Floor | Satisfying 3D Loop ASMR #satisfying #table",
+   "views": 158002,
+   "desc": "Become the Floor | Satisfying 3D Loop ASMR and dice roll ASMR #satisfying #like\n\n\nPlease don't copy or re-upload my animations. Be creative and unique. Become a unique creator. ❤️\n\nThanks for watching!\nDon't forget to Like | Share | Subscribe!\n\n#roblox #looping #Blender  BlenderAnimation #BlenderLoopAnimation #SatisfyingAnimation #3DAnimation #Blender3D #PhysicsAnimation #SatisfyingLoops #LoopAnimation #InfiniteLoop #3DShorts #BlenderShorts #Satisfying3D #CartoonAnimation #Shorts #table #wood #chair"
+  },
+  {
+   "id": "Qo7Ngwx_9bA",
+   "published": "2026-11-27T01:00:30+00:00",
+   "title": "keyboard Number cube become the Floor | Satisfying 3D Loop ASMR #satisfying #numbers",
+   "views": 30761,
+   "desc": "Number dice Become the Floor | Satisfying 3D Loop ASMR and dice roll ASMR #satisfying #like\n\n\nPlease don't copy or re-upload my animations. Be creative and unique. Become a unique creator. ❤️\n\nThanks for watching!\nDon't forget to Like | Share | Subscribe!\n\n#roblox #looping #Blender  BlenderAnimation #BlenderLoopAnimation #SatisfyingAnimation #3DAnimation #Blender3D #PhysicsAnimation #SatisfyingLoops #LoopAnimation #InfiniteLoop #3DShorts #BlenderShorts #Satisfying3D #CartoonAnimation #Shorts #table #wood #chair"
+  }
+ ],
  "rss_tries": 1
 }
