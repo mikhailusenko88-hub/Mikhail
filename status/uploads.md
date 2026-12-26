@@ -168,3 +168,4 @@
 | 2026-12-25 | 2 | chat №75 | uz_s_mushuk_2 | https://youtube.com/shorts/F7ghnyMbRSE | public |
 | 2026-12-25 | 3 | chat №76 | uz_kelin_dasturxon | https://youtube.com/shorts/ffIc7krXxYU | public |
 | 2026-12-26 | 4 | chat №77 | uz_dada_archa | https://youtube.com/shorts/epEegAz_0jA | public |
+| 2026-12-26 | 1 | chat №78 | uz_kelin_guruh | https://youtube.com/shorts/mMk2rvHTcew | public |

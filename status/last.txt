@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 4: переписка №77 uz_dada_archa https://youtube.com/shorts/epEegAz_0jA, за 45 с
+ВЫЛОЖЕНО 2026-12-26 слот 1: переписка №78 uz_kelin_guruh https://youtube.com/shorts/mMk2rvHTcew, за 51 с
 
 {
- "title": "Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Yangi yilga archa oldim 🙂\n— 📷\n— Dada, bu juda kichkina-ku 👀\n— Narxi katta edi 😅\n\nПереписка (перевод):\n— Купил ёлку к Новому году 🙂\n— 📷\n— Пап, она же совсем маленькая 👀\n— Зато цена была большая 😅\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qaynonam meni «Kelinlar» guruhiga qoʻshdi 😂 Yozishma · Свекровь и невестка #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Madinajon, seni «Kelinlar» guruhiga qoʻshdim\n— Rahmat, oyijon. Bu qanaqa guruh?\n— Har kuni kelinlar nima pishirganini rasmga olib tashlaydi\n— 👀\n— Bugun sening navbating 🙂\n— Hamma kutyapti 🙂\n\nПереписка (перевод):\n— Мадинаджон, добавила тебя в группу «Невестки»\n— Спасибо, мама. Что за группа?\n— Каждый день невестки выкладывают фото того, что приготовили\n— 👀\n— Сегодня твоя очередь 🙂\n— Все ждут 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:46 режим publish, событие workflow_dispatch
-09:35:46 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:11 комментарии: роликов просмотрено: 15, комментариев: 92
-09:36:11 комментариев новых: 16, просьб: 0
-09:36:14   переписка uz_dada_archa: 4 сообщений, ролик 10.2 с
-09:36:27 переписка uz_dada_archa отрендерена за 16 с
-09:36:27 переписка №77: uz_dada_archa (chat/uz_dada_archa.mp4, 1.3 МБ)
-09:36:29 YouTube: https://youtube.com/shorts/epEegAz_0jA
-09:36:30 в плейлисте
-09:36:30 статус: public uploaded
+13:35:59 режим publish, событие workflow_dispatch
+13:35:59 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:21 комментарии: роликов просмотрено: 15, комментариев: 90
+13:36:22 комментариев новых: 4, просьб: 0
+13:36:25   переписка uz_kelin_guruh: 6 сообщений, ролик 16.9 с
+13:36:46 переписка uz_kelin_guruh отрендерена за 25 с
+13:36:46 переписка №78: uz_kelin_guruh (chat/uz_kelin_guruh.mp4, 4.2 МБ)
+13:36:48 YouTube: https://youtube.com/shorts/mMk2rvHTcew
+13:36:49 в плейлисте
+13:36:49 статус: public uploaded

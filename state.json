@@ -2705,6 +2705,16 @@
    "link": "https://youtube.com/shorts/epEegAz_0jA",
    "title": "Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 1,
+   "league": "chat",
+   "no": 78,
+   "final": false,
+   "link": "https://youtube.com/shorts/mMk2rvHTcew",
+   "title": "Qaynonam meni «Kelinlar» guruhiga qoʻshdi 😂 Yozishma · Свекровь и невестка #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3383,7 +3393,11 @@
   "UgwLjM8q5y5LaSFtW0R4AaABAg",
   "UgzZ7t_eKji6spc-cmF4AaABAg",
   "UgxXGjHEOEdOAk5HQ-94AaABAg",
-  "Ugwd2_I2Wy8KTMIlvut4AaABAg"
+  "Ugwd2_I2Wy8KTMIlvut4AaABAg",
+  "Ugyy3s-UI3hnP6X5Ej14AaABAg",
+  "UgyZfa1lt9V3aBNC99B4AaABAg",
+  "UgzVq1djesRZqNpZ0ZN4AaABAg",
+  "UgzFfSCyKrqV8i67W-14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4142,7 +4156,8 @@
   "uz_dost_lagmon",
   "uz_s_mushuk_2",
   "uz_kelin_dasturxon",
-  "uz_dada_archa"
+  "uz_dada_archa",
+  "uz_kelin_guruh"
  ],
  "long_done": [
   "toy_1"
