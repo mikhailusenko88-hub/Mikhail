@@ -550,6 +550,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-26 15:01 МСК"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 3,
+   "key": "hi_pz_28din",
+   "no": 55,
+   "link": "https://youtube.com/shorts/yGX27DXmnQg",
+   "title": "Kaunse mahine mein 28 din hote hain? 99% galat bolte hain 🤔 | Paheli Chat | दिमागी पहेली #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-26 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -606,6 +617,7 @@
   "hi_p_english",
   "hi_pz_17bhed",
   "hi_f_saas_remote",
-  "hi_p_haal"
+  "hi_p_haal",
+  "hi_pz_28din"
  ]
 }

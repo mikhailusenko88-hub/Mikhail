@@ -52,3 +52,4 @@
 | 2026-12-25 | 3 | №52 | hi_pz_17bhed | https://youtube.com/shorts/sdQGUQrj2H0 | public |
 | 2026-12-26 | 1 | №53 | hi_f_saas_remote | https://youtube.com/shorts/s44VCd9j3l0 | public |
 | 2026-12-26 | 2 | №54 | hi_p_haal | https://youtube.com/shorts/Tl6qMt42t14 | public |
+| 2026-12-26 | 3 | №55 | hi_pz_28din | https://youtube.com/shorts/yGX27DXmnQg | public |
