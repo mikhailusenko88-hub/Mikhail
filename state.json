@@ -17,7 +17,8 @@
   "tr_kayinvalide_dizi",
   "tr_dede_fal",
   "tr_grup_test",
-  "tr_babaanne_sarma"
+  "tr_babaanne_sarma",
+  "tr_es_anahtar"
  ],
  "history": [
   {
@@ -199,6 +200,16 @@
    "title": "Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-25 20:21 МСК"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 1,
+   "key": "tr_es_anahtar",
+   "no": 19,
+   "link": "https://youtube.com/shorts/P0iws0Fl2PA",
+   "title": "Zeynep: «Annen anahtar istedi» 😠 Eşimle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-26 12:20 МСК"
   }
  ]
 }
