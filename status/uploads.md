@@ -17,3 +17,4 @@
 | 2026-12-25 | 3 | №17 | tj_ocha_bozor | https://youtube.com/shorts/lKNpxmyl1Os | public |
 | 2026-12-26 | 1 | №18 | tj_bobo_voice | https://youtube.com/shorts/Tu6oVs5-XVo | public |
 | 2026-12-26 | 2 | №19 | tj_zan_pubg | https://youtube.com/shorts/SCZ1iXIKjP8 | public |
+| 2026-12-26 | 3 | №20 | tj_dust_telefon | https://youtube.com/shorts/CPzLOAtmfss | public |
