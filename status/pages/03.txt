@@ -1,31 +1,455 @@
-URL: https://www.google.com/search?q=site%3Anashdekor.ru%2Fmebel&hl=ru
+URL: https://pn.ru/club
 КОД: 200
 ЗАГОЛОВКИ:
-Content-Type: text/html; charset=UTF-8
-Strict-Transport-Security: max-age=31536000
-Content-Security-Policy: object-src 'none';base-uri 'self';script-src 'nonce-xGlDM9G2drmnIXeDOvRHQA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/sf
-Accept-CH: Sec-CH-Prefers-Color-Scheme
-X-Content-Type-Options: nosniff
-P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
-Date: Fri, 25 Dec 2026 06:39:06 GMT
-Server: gws
-X-XSS-Protection: 0
-X-Frame-Options: SAMEORIGIN
-Expires: Fri, 25 Dec 2026 06:39:06 GMT
-Cache-Control: private
-Set-Cookie: __Secure-STRP=ABNhA6hZ3QJH-Zk5xXFX_KA6ebGFiDLSdnwjL2sMiDldAYKWKRXQIDHOWpnF6GBrynlJ2gnLzAgLk2U6GBFRuC0dH2hYsUpPWA; expires=Fri, 25-Dec-2026 06:44:06 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=strict
-Set-Cookie: SEARCH_SAMESITE=CgQIzKIB; expires=Wed, 23-Jun-2027 06:39:06 GMT; path=/; domain=.google.com; SameSite=strict
-Set-Cookie: AEC=Aaa9EJouBq7mImyVNaIePeLQPsbFppmk7_Ss-KJu11bB5ermb9_6-2x9-w; expires=Wed, 23-Jun-2027 06:39:06 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
-Set-Cookie: NID=CvgBCAESqgEBktb8TytJDLU06Z7drndF_GHuA6fVfk-XAUpcbAKh49sLZ7xALVnhXO7L1lVZ3gFBaaHS6N7C07s8vXfGDgqBW487qfRzQ_esSIWasOALcx2-lhAlT6r49jaUnDCegsuT3ZNxp927dP7TDDAGui5rkPCyQGl41PzWcLwo0t4Iq-_47UVzcU2F05st0msmutrHu5h7G2JoG0RF7udrouNH3PIefu1dNOItGCgBMkUBRtaOH5nG0VSsZvVgoncG6_bm_lzOs98ZAy1NQVaIUXn6XL_Jwzd24Q_Qp_NneT9EIvuT8e353SEEY5IGFzrs-YBQnAg; expires=Sat, 26-Jun-2027 06:39:06 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
-Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
-Accept-Ranges: none
-Vary: Accept-Encoding
+Content-Type: text/html;charset=utf-8
+Content-Length: 479586
 Connection: close
-Transfer-Encoding: chunked
+Date: Sat, 26 Dec 2026 05:55:13 GMT
+set-cookie: pn.device.type=desktop; Path=/
+set-cookie: cityId=0; Path=/
+x-powered-by: Nuxt
 
-Google Search Если у вас возникли проблемы с доступом к Google Поиску, нажмите здесь или отправьте отзыв .
+Клуб привилегий «Петербургская Недвижимость»: Скидки и преимущества для участников 
+ +7 (812) 33-55555 
+ Санкт-Петербург 
+ Новостройки 
+ Вторичная 
+ Аренда 
+ Коммерческая 
+ Загородная 
+ Ипотека 
+ Акции 
+ Сервисы 
+ О компании 
+ Контакты 
+ Квартиры 
+ Жилые комплексы Квартиры 
+ Комфорт-класс 
+ Комфорт+ 
+ Высокий комфорт 
+ Бизнес-класс 
+ Элитные ЖК 
+ Универ Сити
+ от 6.1 млн ₽
+ Аристократ
+ от 13.4 млн ₽
+ Прайм Приморский
+ от 9.1 млн ₽
+ Сенат
+ от 10.2 млн ₽
+ Все проекты
+ Проекты на карте
+ Квартиры Комнаты 
+ Студии 
+ 1-комнатные 
+ 2-комнатные 
+ 3-комнатные 
+ 4-комнатные 
+ Вся вторичная недвижимость 
+ Аренда квартиры 
+ Все квартиры
+ Покупка помещения в новостройке 
+ Покупка вторичного помещения 
+ Все участки под застройку 
+ Аренда помещения в новостройке 
+ Аренда вторичного помещения 
+ Аристократ
+ от 13.4 млн ₽
+ Прайм Приморский
+ от 9.1 млн ₽
+ Svetlana Park
+ от 14.5 млн ₽
+ Универ Сити
+ от 6.1 млн ₽
+ Все проекты
+ Проекты на карте
+ Все земельные участки 
+ Дома, коттеджи, таунхаусы 
+ Дача 
+ Земельные участки 
+ Все предложения
+ Стандартная ипотека 
+ Семейная ипотека 
+ Военная ипотека 
+ IT-ипотека 
+ Арктическая ипотека 
+ Субсидии 
+ Материнский капитал 
+ Ипотека
+ Покупка недвижимости 
+ Продажа недвижимости 
+ Аренда жилья 
+ Меблировка 
+ ПН-комбо 
+ Центр переуступок 
+ Клуб привилегий 
+ Вознаграждение за рекомендацию 
+ Региональным клиентам 
+ Онлайн-покупка квартиры и апартаментов 
+ Оценка недвижимости 
+ Консалтинг 
+ Все сервисы
+ Новости 
+ Блог 
+ Отзывы 
+ Тендеры 
+ О компании
+ Клуб привилегий
+ Программа лояльности для клиентов «Петербургской Недвижимости»
+ Получить консультацию 
+ Своя карта для каждой сделки
+ Покупайте и продавайте больше всей семьей, получайте скидки и расширяйте свои возможности
+ А
+ Привилегии для тех, кто купил или продал недвижимость через партнерское агентство
+ Покупка или продажа квартиры или апартамента или коммерческого помещения в новостройке или на вторичном рынке в «Петербургской Недвижимости»
+ Для повышения статуса необходимо в течение 5 лет провести через «Петербургскую Недвижимость» 
+ Чтобы сохранить статус, совершите повторную покупку или продажу до истечения 5 лет с момента последней сделки. Если в течение 5 лет сделки не совершаются, статус аннулируется
+ S
+ Особые условия для клиентов, которые совершили сделку на первичном или вторичном рынке напрямую у нас
+ Покупка или продажа квартиры или апартамента или коммерческого помещения в новостройке или на вторичном рынке в «Петербургской Недвижимости».
+ Для повышения статуса необходимо в течение 5 лет провести через «Петербургскую Недвижимость» сделки на общую сумму от 30 млн рублей или совершить за этот период не менее 6 сделок на любую сумму.
+ Чтобы сохранить статус, совершите повторную покупку или продажу до истечения 5 лет с момента последней сделки. Если в течение 5 лет сделки не совершаются, статус аннулируется.
+ VIP-карта
+ Максимальные скидки и расширенный набор сервисов для тех, кто совершил с нами напрямую сделки на сумму от 30 млн рублей
+ Покупка или продажа квартиры или апартамента или коммерческого помещения в новостройке или на вторичном рынке в «Петербургской Недвижимости» и выполнение одного из условий:
+ Покупка или продажа квартиры или апартаментов на сумму от 30 млн рублей за последние 5 лет
+ Покупка или продажа коммерческих объектов на сумму от 50 млн рублей за последние 5 лет
+ Совершение не менее 6 сделок за последние 5 лет на любую сумму
+ Если следующая сделка будет совершена с участием стороннего агентства, статус понижается до ПН-Базовый.
+ Сравнить статусы 
+ Доступно на всех уровнях
+ 20 тысяч рублей за рекомендацию
+ Советуйте наш сервис родным и друзьям и получайте бонус
+ Меблировка квартиры
+ Готовая квартира с мебелью и техникой от 21 дня
+ Скидка 1 % на повторную покупку в жилых комплексах Setl Group
+ Ваша выгода при покупке квартир, апартаментов и коммерческих помещений
+ Сравните возможности клуба привилегий
+ Базовый
+ Престиж
+ Премиум
+ Скидки
+ Скидка 1% на повторную покупку объектов Setl Group
+ Скидка 1% на встречную покупку в объектах Setl Group
+ Скидка 2% на покупку при продаже
+ Скидки на комиссию при продаже переуступки
+ 0,5% 
+ 0,5% 
+ Юридические услуги
+ Расчет доходности инвестиций
+ Юридическое сопровождение сделки
+ Заполнение налоговой декларации о доходах
+ Оформление налогового вычета
+ Услуги перехода с рассрочки на ипотеку
+ от 50 000 ₽ 
+ от 30 000 ₽ 
+ от 30 000 ₽ 
+ Услуги по рефинансированию
+ от 50 000 ₽ 
+ от 30 000 ₽ 
+ от 30 000 ₽ 
+ Бронирование и сохранение стоимости
+ Приоритетное бронирование квартир и паркингов на старте продаж
+ Первоочередное бронирование квартир и паркингов на старте продаж
+ Дополнительно
+ Меблировка квартиры от 300 000 ₽ в срок от 21 дня
+ Предложения и скидки от партнеров
+ Управление коммерческой недвижимостью
+ Подбор портфеля с высокодоходными инвестициями
+ При покупке в новостройке
+ 20 000 ₽ за рекомендацию друга
+ Приоритетное обслуживание у нотариуса и в банках
+ Персональный менеджер премиального обслуживания
+ Регистрация права собственности
+ Скидка до 50% на страхование
+ Специальные скидки от партнеров
+ Setl Suomi — Скидка для клиентов «Петербургской Недвижимости» на проживание в коттеджах
+ Лазурит — Дополнительная скидка 5%
+ Грузовичкоф — Скидка 17%
+ Керама Марацци — 10% на все товары производства KERAMA MARAZZI
+ Lex — Скидка 5000 рублей
+ SWG — Скидка 12%
+ Сестрорецкая клиника — Скидка на услуги клиники «Сестрорецкая»
+ Clader — Скидка на корпусную мебель и двери-купе
+ PROSTOR — 1 месяц аренды в подарок
+ Обойкин — Скидка 10 % на весь ассортимент
+ Вопросы и ответы 
+ Что такое Клуб привилегий «Петербургской Недвижимости»?
+ Это программа лояльности, которая открывает нашим клиентам доступ к дополнительным сервисам, скидкам и специальным предложениям от наших партнеров.
+ Как стать участником Клуба привилегий?
+ Участие в программе подтверждает именная виртуальная карта постоянного покупателя. Необходимо совершить сделку с недвижимостью в новостройке или на вторичном рынке через нашу компанию или агентство-партнера. В зависимости от суммы и формата сделки вы получите одну из карт: A, S, VIP. 
+ Какие преимущества предоставляются участникам Клуба привилегий? 
+ Участники Клуба привилегий получают преимущества в зависимости от статуса. Всем участникам предоставляются: 
+ Скидка 1% на повторную покупку объектов Setl Group 
+ 20 000 рублей за рекомендацию 
+ Специальные предложения и скидки от партнеров 
+ Преимущества каждого статуса и персональные предложения от партнеров отображаются в разделе сайта – Клуб привилегий. 
+ Кто может воспользоваться скидкой на недвижимость по карте?
+ Мы снизим стоимость на объекты Setl Group при повторной покупке для владельцев карт, а также их близких родственников: родителей, супруга/супруги, детей, братьев, сестер. Для этого необходимо подтвердить степень родства документами.
+ Сколько действует карта постоянного покупателя?
+ Карты типов A и S действуют 5 лет с момента последней сделки. Карта VIP работает 2 года после последней сделки. Если за это время вы не купите или не продадите недвижимость, тип карты изменится на S и будет действовать еще 3 года.
+ В приложении быстрее и удобнее
+ Наведите камеру на QR-код, чтобы скачать приложение 
+ Google Play App Store RuStore 
+ Установить 
+ Жилые комплексы
+ 17 Линия 
+ 17/33 Петровский Остров 
+ 8-9я Советская 
+ AVANT 
+ Amber Club 
+ Посмотреть всё 
+ Класс недвижимости
+ Комфорт 
+ Бизнес 
+ Бизнес-лайт 
+ Комфорт + 
+ Высокий комфорт 
+ Посмотреть всё 
+ Районы
+ Адмиралтейский 
+ Василеостровский 
+ Всеволожский 
+ Выборгский 
+ Выборгский 
+ Посмотреть всё 
+ Метро
+ Академическая 
+ Балтийская 
+ Беговая 
+ Бухарестская 
+ Василеостровская 
+ Посмотреть всё 
+ Стоимость
+ Новостройки до 3 млн 
+ Новостройки до 3,5 млн 
+ Новостройки до 4 млн 
+ Новостройки до 5 млн 
+ Недорогие квартиры 
+ Часто ищут
+ Рядом с метро 
+ Квартиры в рассрочку 
+ Квартиры по переуступке 
+ Входит в строительный холдинг Setl Group в домах застройщика и выступает эксклюзивным продавцом квартир 
+ ©2026, ООО «ЦРП «Петербургская Недвижимость». Все права защищены 
+ Новости 
+ Журнал ПН 
+ Клуб привилегий 
+ Вопросы и ответы 
+ +7 (800) 100-39-94 
+ Защита персональных данных 
+ Правовая информация 
+ Поиск
+ Избранное
+ Сервисы
+ Меню
 
 ССЫЛКИ:
-/httpservice/retry/enablejs?sei=ig8ua_WiDtnHkPIP8cDx-A8
-/search?q=site:nashdekor.ru/mebel&amp;sca_esv=22d6fef246ed399e&amp;hl=ru&amp;sxsrf=AKL5yDgBbNS4G-6ZnGkhDFZQtBV0II8_Rw:1798180746241&amp;emsg=SG_REL&amp;sei=ig8ua_WiDtnHkPIP8cDx-A8
-https://support.google.com/websearch
+/
+//old.pn.ru/getapp
+/_nuxt/-zdUmVFT.js
+/_nuxt/2NgTfyku.js
+/_nuxt/4eqgq7Dv.js
+/_nuxt/4wJdfvcJ.js
+/_nuxt/7-28pu0-.js
+/_nuxt/9k0uiN9S.js
+/_nuxt/B-38EPoI.js
+/_nuxt/B0D-6vsK.js
+/_nuxt/BH9Go-El.js
+/_nuxt/BJMAivDj.js
+/_nuxt/BN56XL9E.js
+/_nuxt/BOdWUABw.js
+/_nuxt/BPHLf88Q.js
+/_nuxt/BQ6SLSnx.js
+/_nuxt/BRQtcElj.js
+/_nuxt/BYmwTe7o.js
+/_nuxt/BgKs5nWp.js
+/_nuxt/Byos70UP.js
+/_nuxt/BzX-kjrl.js
+/_nuxt/C-I6kBi_.js
+/_nuxt/C2TH2m_T.js
+/_nuxt/C3XBr_x5.js
+/_nuxt/C6m3ERo9.js
+/_nuxt/CCAIW4Sj.js
+/_nuxt/CD_RjKB0.js
+/_nuxt/CDpvGfFW.js
+/_nuxt/CJWxfWs8.js
+/_nuxt/CMoFSrHV.js
+/_nuxt/CNCkZNgD.js
+/_nuxt/CNsViuOh.js
+/_nuxt/CNvTZVNx.js
+/_nuxt/CPq_eXZX.js
+/_nuxt/CQ1llkam.js
+/_nuxt/CR08VXEG.js
+/_nuxt/CVmUBhfm.js
+/_nuxt/CWjo1Bsr.js
+/_nuxt/CXImBbCW.js
+/_nuxt/CYBGwf5T.js
+/_nuxt/CardSkeleton.DJ9GlR89.css
+/_nuxt/CecEjykv.js
+/_nuxt/CfEWpU3B.js
+/_nuxt/CwgNpLaN.js
+/_nuxt/D2tZA6P0.js
+/_nuxt/D6999I7_.js
+/_nuxt/D6eaSoDg.js
+/_nuxt/D9hN_qc9.js
+/_nuxt/DCW7RLpB.js
+/_nuxt/DICb_FM2.js
+/_nuxt/DKKzC2Qo.js
+/_nuxt/DKSMZ3dh.js
+/_nuxt/DKpmAvuo.js
+/_nuxt/DL0bnUh_.js
+/_nuxt/DN8aGrdl.js
+/_nuxt/DZwwRM-c.js
+/_nuxt/D_snd2hU.js
+/_nuxt/DdfY1bzs.js
+/_nuxt/DgjNf3I0.js
+/_nuxt/DkkV57NW.js
+/_nuxt/DltHtty0.js
+/_nuxt/DouR97A4.js
+/_nuxt/Dt1K8KFq.js
+/_nuxt/DxVQCmtG.js
+/_nuxt/DymnjRK6.js
+/_nuxt/FPIpOug6.js
+/_nuxt/GKnnWrxT.js
+/_nuxt/HRHraOqR.js
+/_nuxt/Nci3vArz.js
+/_nuxt/StyledHtml.CdAVCwEc.css
+/_nuxt/Subway.CrQWjKbT.css
+/_nuxt/Tag.sd18eT_o.css
+/_nuxt/TypicalCard.B7vS2AqL.css
+/_nuxt/Z9ihZHhb.js
+/_nuxt/cQRRQIke.js
+/_nuxt/cbCRw3Sa.js
+/_nuxt/illl3T0W.js
+/_nuxt/kmopeq8L.js
+/_nuxt/ksoo0sUX.js
+/_nuxt/pg6AefmJ.js
+/_nuxt/swZ-A916.js
+/_nuxt/sywXNlH2.js
+/_nuxt/vAo2kAQW.js
+/_nuxt/vaToCjD9.js
+/_nuxt/yD4w3cBS.js
+/_nuxt/ykK2peM5.js
+/_nuxt/zCWud7UT.js
+/buildings
+/buildings/aristokrat
+/buildings/map
+/buildings/praim-primorskii
+/buildings/search/business
+/buildings/search/comfort
+/buildings/search/comfort-plus
+/buildings/search/elite
+/buildings/search/high-comfort
+/buildings/search/params/assignment/flats
+/buildings/search/params/distance_afoot5
+/buildings/search/params/district_admiralteisky
+/buildings/search/params/district_oblast-vsevolozhskii
+/buildings/search/params/district_oblast-vyborgskii
+/buildings/search/params/district_vasileostrovsky
+/buildings/search/params/district_viborgsky
+/buildings/search/params/installment
+/buildings/search/params/metro_akademicheskaya
+/buildings/search/params/metro_baltiiskaya
+/buildings/search/params/metro_begovaya
+/buildings/search/params/metro_buharestskaya
+/buildings/search/params/metro_vasileostrovskaya
+/buildings/search/params/object_1733-petrovskii-ostrov
+/buildings/search/params/object_8-9ya-sovetskaya
+/buildings/search/params/object_amber-club
+/buildings/search/params/object_avant
+/buildings/search/params/object_zhk-17-liniya
+/buildings/search/params/price-to_3000000
+/buildings/search/params/price-to_3500000
+/buildings/search/params/price-to_4000000
+/buildings/search/params/price-to_4000000/flats
+/buildings/search/params/price-to_5000000
+/buildings/search/params/property-class_business
+/buildings/search/params/property-class_business-lite
+/buildings/search/params/property-class_comfort
+/buildings/search/params/property-class_comfort-plus
+/buildings/search/params/property-class_high-comfort
+/buildings/senat
+/buildings/svetlana-park
+/buildings/univer-city
+/clients/furniture
+/club
+/commercial
+/commercial/map
+/commercial/rent
+/company
+/company/feedback
+/company/journal
+/company/news
+/comparison
+/contacts
+/faq
+/favorites
+/howtobuy/assignment
+/howtobuy/booking
+/icons/pn/apple-touch-icon-114x114.png
+/icons/pn/apple-touch-icon-120x120.png
+/icons/pn/apple-touch-icon-144x144.png
+/icons/pn/apple-touch-icon-152x152.png
+/icons/pn/apple-touch-icon-180x180.png
+/icons/pn/apple-touch-icon-512x512.png
+/icons/pn/apple-touch-icon-57x57.png
+/icons/pn/apple-touch-icon-60x60.png
+/icons/pn/apple-touch-icon-72x72.png
+/icons/pn/apple-touch-icon-76x76.png
+/icons/pn/apple-touch-icon-precomposed.png
+/icons/pn/apple-touch-icon.png
+/icons/pn/browserconfig.xml
+/icons/pn/favicon-16x16.png
+/icons/pn/favicon-194x194.png
+/icons/pn/favicon-32x32.png
+/icons/pn/favicon.ico
+/icons/pn/safari-pinned-tab.svg
+/icons/pn/site.webmanifest
+/land-commercial
+/mortgage
+/mortgage/arctic
+/mortgage/military
+/mortgage/new/family
+/mortgage/new/ipoteka-s-materinskim-kapitalom
+/mortgage/new/it
+/mortgage/new/zhilischnyi-sertifikat
+/mortgage/standart
+/pn-kombo
+/podbor-kvartir
+/pravovaya-informaciya
+/recommend
+/region/forClients
+/rent
+/rent-commercial
+/rentinfo
+/secondary
+/secondary-commercial
+/secondary/flats
+/secondary/search/params/rooms_1
+/secondary/search/params/rooms_2
+/secondary/search/params/rooms_3
+/secondary/search/params/rooms_4
+/secondary/search/params/rooms_studio
+/secondaryInfo
+/services
+/special
+/suburban
+/suburban/houses
+/suburban/land
+/suburban/search/params/building-type_4
+/suburban/search/params/building-type_8
+/zashchita-personalnyh-dannyh
+https://consult.pn.ru/
+https://etp.praktis.ru/purchases?sectionOrg=79
+https://max.ru/Spb3355555
+https://pn.ru/club
+https://redirect.appmetrica.yandex.com/serve/27069346576638023
+https://redirect.appmetrica.yandex.com/serve/675587691743583173
+https://setlgroup.ru
+https://setlpn.ru/
+https://telegram.me/+_juqjDeVRnQ1ZTIy
+https://vk.ru/spbrealty?_smt=spbrealty_ru
+https://www.rustore.ru/catalog/app/su.art.spbrealty
+tel:+78001003994
+tel:+78123355555

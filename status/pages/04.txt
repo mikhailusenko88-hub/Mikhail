@@ -1,31 +1,224 @@
-URL: https://yandex.ru/search/?text=site%3Anashdekor.ru%2Fmebel&lr=2
-КОД: 200
+URL: https://pn.ru/club/detail/23
+КОД: 404
 ЗАГОЛОВКИ:
-Content-Type: text/html
-X-Yandex-EU-Request: 0
-X-Content-Type-Options: nosniff
-Set-Cookie: _yasc=/EFdypBXRBFfG1p3iqfxseKg9H+BuqixSnPYGlIlRoYML17isvdbcFzB4R0cQqyL9B4nltEFptUV; domain=.yandex.ru; path=/; expires=Mon, 22 Dec 2036 06:39:07 GMT; SameSite=None; Secure
-Set-Cookie: pi=FQ2ZC/SGfKurNFnpO65v8F+q0nYzZouee+baNO5Sn8Oe9iD8VpPbPi0jQ4BncCaXdeSkqd0rstBeR6A0aYsxQz57TfE=; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=/tuMALEZn/yp9Ks+fETCEIcCKsFBhNAQBeoAYF2ZnniNLHSKwS4B+0E3Jx57Bhkzj/mfDX/G9nTIkugCeTP7kd8VODc=; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=6120430801798180747; Expires=Sun, 24-Dec-2028 06:39:07 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=8589050061798180747; Path=/; Domain=.yandex.ru; Expires=Sat, 25 Dec 2027 06:39:07 GMT; Secure; HttpOnly; Partitioned
-Set-Cookie: bh=YIufuNkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 29 Jan 2028 06:39:07 GMT
-Access-Control-Allow-Origin: yastatic.net
-Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
-Connection: Close
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-X-Yandex-Req-Id: 1798180747506495-18159614918612043080-ibuwwbdvifkmpubx-BAL
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-X-Yandex-Captcha: captcha
-Content-Length: 42512
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Content-Type: text/html;charset=utf-8
+Content-Length: 353316
+Connection: close
+Date: Sat, 26 Dec 2026 05:55:14 GMT
+set-cookie: pn.device.type=desktop; Path=/
+set-cookie: cityId=0; Path=/
+set-cookie: pn.device.type=desktop; Path=/
+set-cookie: cityId=0; Path=/
+x-content-type-options: nosniff
+x-frame-options: DENY
+referrer-policy: no-referrer
+cache-control: no-cache
+x-powered-by: Nuxt
 
-Верификация 
- Проверка браузера перед переходом на yandex.ru
- Подождите несколько секунд - после проверки сайт откроется автоматически
- Если у вас возникли проблемы, пожалуйста, воспользуйтесь формой обратной связи 
- 9993402751565579171 : 1798180747
+Ошибка 
+ +7 (812) 33-55555 
+ Санкт-Петербург 
+ Новостройки 
+ Вторичная 
+ Аренда 
+ Коммерческая 
+ Загородная 
+ Ипотека 
+ Акции 
+ Сервисы 
+ О компании 
+ Контакты 
+ Квартиры 
+ Жилые комплексы Квартиры 
+ Комфорт-класс 
+ Комфорт+ 
+ Высокий комфорт 
+ Бизнес-класс 
+ Элитные ЖК 
+ Универ Сити
+ от 6.1 млн ₽
+ Аристократ
+ от 13.4 млн ₽
+ Прайм Приморский
+ от 9.1 млн ₽
+ Сенат
+ от 10.2 млн ₽
+ Все проекты
+ Проекты на карте
+ Квартиры Комнаты 
+ Студии 
+ 1-комнатные 
+ 2-комнатные 
+ 3-комнатные 
+ 4-комнатные 
+ Вся вторичная недвижимость 
+ Аренда квартиры 
+ Все квартиры
+ Покупка помещения в новостройке 
+ Покупка вторичного помещения 
+ Все участки под застройку 
+ Аренда помещения в новостройке 
+ Аренда вторичного помещения 
+ Аристократ
+ от 13.4 млн ₽
+ Прайм Приморский
+ от 9.1 млн ₽
+ Svetlana Park
+ от 14.5 млн ₽
+ Универ Сити
+ от 6.1 млн ₽
+ Все проекты
+ Проекты на карте
+ Все земельные участки 
+ Дома, коттеджи, таунхаусы 
+ Дача 
+ Земельные участки 
+ Все предложения
+ Стандартная ипотека 
+ Семейная ипотека 
+ Военная ипотека 
+ IT-ипотека 
+ Арктическая ипотека 
+ Субсидии 
+ Материнский капитал 
+ Ипотека
+ Покупка недвижимости 
+ Продажа недвижимости 
+ Аренда жилья 
+ Меблировка 
+ ПН-комбо 
+ Центр переуступок 
+ Клуб привилегий 
+ Вознаграждение за рекомендацию 
+ Региональным клиентам 
+ Онлайн-покупка квартиры и апартаментов 
+ Оценка недвижимости 
+ Консалтинг 
+ Все сервисы
+ Новости 
+ Блог 
+ Отзывы 
+ Тендеры 
+ О компании
+ 404
+ Server Error
+ На главную 
+ В приложении быстрее и удобнее
+ <path d="M99.805,32.031H100V0H0v32.031h0.195C0.065,33.073,0,33.854,0,34.375v31.25c0,9.505,3.353,17.611,10.059,24.316
+ C16.765,96.646,24.87,100,34.375,100h31.25c9.505,0,17.611-3.354,24
 
 ССЫЛКИ:
-/tmgrdfrend.fp.js
-https://www.enable-javascript.com/
+/
+/_nuxt/4eqgq7Dv.js
+/_nuxt/7-28pu0-.js
+/_nuxt/B-38EPoI.js
+/_nuxt/BH9Go-El.js
+/_nuxt/BPHLf88Q.js
+/_nuxt/BQ6SLSnx.js
+/_nuxt/BRQtcElj.js
+/_nuxt/BYmwTe7o.js
+/_nuxt/BzX-kjrl.js
+/_nuxt/C-I6kBi_.js
+/_nuxt/CCAIW4Sj.js
+/_nuxt/CD_RjKB0.js
+/_nuxt/CDpvGfFW.js
+/_nuxt/CJWxfWs8.js
+/_nuxt/CNCkZNgD.js
+/_nuxt/CNvTZVNx.js
+/_nuxt/CPq_eXZX.js
+/_nuxt/CQ1llkam.js
+/_nuxt/CWjo1Bsr.js
+/_nuxt/CXImBbCW.js
+/_nuxt/D2tZA6P0.js
+/_nuxt/D6eaSoDg.js
+/_nuxt/D9hN_qc9.js
+/_nuxt/DCW7RLpB.js
+/_nuxt/DICb_FM2.js
+/_nuxt/DKpmAvuo.js
+/_nuxt/DL0bnUh_.js
+/_nuxt/DN8aGrdl.js
+/_nuxt/DZwwRM-c.js
+/_nuxt/D_snd2hU.js
+/_nuxt/DdfY1bzs.js
+/_nuxt/DkkV57NW.js
+/_nuxt/DltHtty0.js
+/_nuxt/DouR97A4.js
+/_nuxt/DxVQCmtG.js
+/_nuxt/GKnnWrxT.js
+/_nuxt/HRHraOqR.js
+/_nuxt/Subway.CrQWjKbT.css
+/_nuxt/Tag.sd18eT_o.css
+/_nuxt/Z9ihZHhb.js
+/_nuxt/cbCRw3Sa.js
+/_nuxt/illl3T0W.js
+/_nuxt/ksoo0sUX.js
+/_nuxt/swZ-A916.js
+/_nuxt/vAo2kAQW.js
+/_nuxt/vaToCjD9.js
+/_nuxt/ykK2peM5.js
+/buildings
+/buildings/aristokrat
+/buildings/map
+/buildings/praim-primorskii
+/buildings/search/business
+/buildings/search/comfort
+/buildings/search/comfort-plus
+/buildings/search/elite
+/buildings/search/high-comfort
+/buildings/senat
+/buildings/svetlana-park
+/buildings/univer-city
+/clients/furniture
+/club
+/commercial
+/commercial/map
+/commercial/rent
+/company
+/company/feedback
+/company/journal
+/company/news
+/comparison
+/contacts
+/favorites
+/howtobuy/assignment
+/howtobuy/booking
+/land-commercial
+/mortgage
+/mortgage/arctic
+/mortgage/military
+/mortgage/new/family
+/mortgage/new/ipoteka-s-materinskim-kapitalom
+/mortgage/new/it
+/mortgage/new/zhilischnyi-sertifikat
+/mortgage/standart
+/pn-kombo
+/podbor-kvartir
+/recommend
+/region/forClients
+/rent
+/rent-commercial
+/rentinfo
+/secondary
+/secondary-commercial
+/secondary/flats
+/secondary/search/params/rooms_1
+/secondary/search/params/rooms_2
+/secondary/search/params/rooms_3
+/secondary/search/params/rooms_4
+/secondary/search/params/rooms_studio
+/secondaryInfo
+/services
+/special
+/suburban
+/suburban/houses
+/suburban/land
+/suburban/search/params/building-type_4
+/suburban/search/params/building-type_8
+https://consult.pn.ru/
+https://etp.praktis.ru/purchases?sectionOrg=79
+https://max.ru/Spb3355555
+https://pn.ru/club/detail/23
+https://setlpn.ru/
+https://telegram.me/+_juqjDeVRnQ1ZTIy
+https://vk.ru/spbrealty?_smt=spbrealty_ru
+tel:+78123355555
