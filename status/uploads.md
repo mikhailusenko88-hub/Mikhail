@@ -17,3 +17,4 @@
 | 2026-12-25 | 2 | №17 | tr_grup_test | https://youtube.com/shorts/5wH2IsEYPyU | public |
 | 2026-12-25 | 3 | №18 | tr_babaanne_sarma | https://youtube.com/shorts/Pmfjm82mH3Y | public |
 | 2026-12-26 | 1 | №19 | tr_es_anahtar | https://youtube.com/shorts/P0iws0Fl2PA | public |
+| 2026-12-26 | 2 | №20 | tr_baba_isik | https://youtube.com/shorts/0jJrUojFGkA | public |

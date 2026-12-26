@@ -18,7 +18,8 @@
   "tr_dede_fal",
   "tr_grup_test",
   "tr_babaanne_sarma",
-  "tr_es_anahtar"
+  "tr_es_anahtar",
+  "tr_baba_isik"
  ],
  "history": [
   {
@@ -210,6 +211,16 @@
    "title": "Zeynep: «Annen anahtar istedi» 😠 Eşimle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-26 12:20 МСК"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 2,
+   "key": "tr_baba_isik",
+   "no": 20,
+   "link": "https://youtube.com/shorts/0jJrUojFGkA",
+   "title": "Babam: «Odadan çıkarken ışığı kapat» 😂 Babamla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-26 17:21 МСК"
   }
  ]
 }

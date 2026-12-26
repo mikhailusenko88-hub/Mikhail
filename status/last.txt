@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 1: переписка №19 tr_es_anahtar https://youtube.com/shorts/P0iws0Fl2PA, за 26 с
+ВЫЛОЖЕНО 2026-12-26 слот 2: переписка №20 tr_baba_isik https://youtube.com/shorts/0jJrUojFGkA, за 32 с
 
 {
- "title": "Zeynep: «Annen anahtar istedi» 😠 Eşimle Mesajlaşma #shorts",
- "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, annen evimizin anahtarını istedi 😠\n— Acil durum için aşkım\n— Hangi acil durum?\n— Mesela... yemek getirmek 🙂\n— Dün getirdi. Biz yokken. Buzdolabını da düzenledi 😠\n— Dolmalar güzel miydi bari? 😅\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam: «Odadan çıkarken ışığı kapat» 😂 Babamla Mesajlaşma #shorts",
+ "description": "Babam ile mesajlaşma 🙂\n\n— Can, odandan çıkarken ışığı kapat\n— Kapattım baba\n— Kapatmamışsın, elektrik faturası 2 bin lira\n— Baba, 3 gündür yurttayım 😅\n— O zaman ışığı kim açık bıraktı?\n— ...\n— Tamam, garajdaki benim. Annene söyleme 😅\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:31 режим publish, событие workflow_dispatch
-12:20:31 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:33   переписка tr_es_anahtar: 6 сообщений, ролик 19.4 с
-12:20:53 переписка №19 tr_es_anahtar отрендерена за 22 с (1.6 МБ)
-12:20:55 YouTube: https://youtube.com/shorts/P0iws0Fl2PA
-12:20:57 в плейлисте
-12:20:57 статус: public uploaded
+17:20:34 режим publish, событие workflow_dispatch
+17:20:34 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:37   переписка tr_baba_isik: 7 сообщений, ролик 22.6 с
+17:21:03 переписка №20 tr_baba_isik отрендерена за 29 с (2.8 МБ)
+17:21:04 YouTube: https://youtube.com/shorts/0jJrUojFGkA
+17:21:05 в плейлисте
+17:21:06 статус: public uploaded
