@@ -3,7 +3,7 @@
 set -e; cd "$(dirname "$0")/.."
 D=dist/mud-pg Z=zips/mud-haul-playgama.zip
 rm -rf $D; mkdir -p $D zips
-cp g8-hook3d/physics.js g8-hook3d/r3d.js g9-mud/mud2d.js g9-mud/i18n.js g9-mud/view2d.js g9-mud/boot-pg.js vendor/three.min.js $D/
+cp g8-hook3d/physics.js g8-hook3d/r3d.js g9-mud/mud2d.js g9-mud/i18n.js g9-mud/look.js g9-mud/view2d.js g9-mud/boot-pg.js vendor/three.min.js $D/
 mkdir -p $D/snd && cp g9-mud/snd/*.mp3 g9-mud/snd/CREDITS.txt $D/snd/
 sed 's/Promise.all(\[e\]).finally(/Promise.allSettled([e]).finally(/' vendor/playgama-bridge.js > $D/playgama-bridge.js
 grep -q 'Promise.allSettled(\[e\]).finally(' $D/playgama-bridge.js || { echo 'мост не пропатчен'; exit 1; }

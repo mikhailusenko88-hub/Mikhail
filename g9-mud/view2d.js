@@ -2,7 +2,7 @@
 /* Грязь, вид сбоку — рисование и управление, версия 2. Мир рисует объёмный вид Hook Truck (r3d.js); здесь — гараж-конструктор, свой грузовик
    (каждая деталь видна), живая грязь (колея остаётся), вода с вешками, указатели, брызги и дым, кнопки. Правая рука — газ и назад, левая — остальное. */
 (function () {
-  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '6.15';
+  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '7.0';
   const cv = document.getElementById('c'), ctx = cv.getContext('2d'), glc = document.getElementById('gl');
   // языки: русский и английский здесь, ещё восемь — в i18n.js (es, pt, tr, de, fr, it, pl, id); чего нет в переводе — берётся из английского
   const TX = { ru: {
@@ -106,6 +106,16 @@
   const PAINTS = [['#ff5a36', '#c63b1f'], ['#fbc02d', '#c49000'], ['#43a047', '#2e7d32'], ['#1e88e5', '#1565c0'], ['#eceff1', '#b0bec5'], ['#7c8b3a', '#5a6628']];
   const SOILC = { mud: '#4a2f1c', sand: '#d9b25c', clay: '#8e3f1f', peat: '#1f1812', scree: '#8f8f86' };
   let W = 0, H2 = 0, DPR = 1;
+  let gq = 1; const PF = { n: 0, sum: 0, base: 0, prev: 1, test: false, lock: false }; // слабый телефон: объёмная картинка ступенями мельче (1 → 0,75 → 0,5), кнопки и надписи остаются чёткими
+  function perfTick(raw, live) { // как в Hook Truck: 90 кадров в заезде медленнее ~44 в секунду — понижаем; не помогло — возвращаем чёткость и больше не трогаем
+    if (PF.lock || !live || raw <= 0 || raw > 0.1) return;
+    PF.sum += raw; if (++PF.n < 90) return;
+    const avg = PF.sum / PF.n; PF.n = 0; PF.sum = 0;
+    if (PF.test) { PF.test = false; if (avg > PF.base * 0.88) { gq = PF.prev; PF.lock = true; } return; }
+    if (avg <= 0.0225) return;
+    if (DPR * gq <= 1.01) { PF.lock = true; return; }
+    PF.base = avg; PF.prev = gq; gq = Math.max(1 / DPR, gq - 0.25); PF.test = true;
+  }
   function resize() { DPR = Math.min(2, window.devicePixelRatio || 1); W = innerWidth; H2 = innerHeight; cv.width = W * DPR; cv.height = H2 * DPR; }
   addEventListener('resize', resize); resize();
   const use3d = !!(R3 && R3.init(glc));
@@ -183,7 +193,7 @@
     if (!(ms > 0)) return; PS.ft.push(ms); PS.act += ms; if (PS.act < 30000) return;
     const a = PS.ft.sort((x, y) => x - y), n = a.length, q = (k) => a[Math.min(n - 1, Math.floor(k * n))], over = (lim) => { let c = 0; for (let i = n - 1; i >= 0 && a[i] > lim; i--) c++; return c; }, r1 = (v) => Math.round(v * 10) / 10;
     pgEv('performance_sample', { target_fps: 60, window_ms: Math.round(now - PS.t0), active_ms: Math.round(PS.act), frame_count: n, fps_avg: r1((1000 * n) / PS.act), fps_p10: r1(1000 / q(0.9)), frame_time_p50_ms: r1(q(0.5)), frame_time_p95_ms: r1(q(0.95)), frame_time_p99_ms: r1(q(0.99)), frame_time_max_ms: r1(a[n - 1]),
-      frames_over_50ms: over(50), frames_over_100ms: over(100), frames_over_250ms: over(250), frames_over_500ms: over(500), frames_over_1000ms: over(1000), build_version: VER, quality: 1, dpr: DPR, step_id: cur >= 0 ? stepOf(cur).step_id : '' });
+      frames_over_50ms: over(50), frames_over_100ms: over(100), frames_over_250ms: over(250), frames_over_500ms: over(500), frames_over_1000ms: over(1000), build_version: VER, quality: gq, dpr: DPR, step_id: cur >= 0 ? stepOf(cur).step_id : '' });
     PS.t0 = now; PS.act = 0; PS.ft = [];
   }
   const fmt = (v, d = 1) => (LANG !== 'en' ? v.toFixed(d).replace('.', ',') : v.toFixed(d)); // десятичная запятая везде, кроме английского
@@ -317,6 +327,9 @@
   let truckM = null, trailerM = null, barM = null, wheelsM = [], axM = [], paint = [], flagM = null, cloudsM = [], sunM = null, murkM = null, splat = [], puddles = [], mist = [], foam = [], trackI = null, trackN = 0, tyreMud = 0, trackX = 0, truckKey = 0, lastDirt = -1, mudM = [], lastRut = -1, canM = [], waterTop = [], blobs = [], drops = [], smoke = [], dustP = [], pAcc = 0, stackL = [0, 0];
   if (use3d) {
     const A = R3.api, lam = (h, o) => A.lam(h, o);
+    const LK = window.MudLook, TX3 = LK ? LK.textures(A.T, A.renderer ? A.renderer.capabilities.getMaxAnisotropy() : 1) : null; // текстуры земли, грязи и воды — рисуются кодом один раз
+    if (TX3) { R3.groundMesh = (geo, T3) => LK.splitGround(T3, geo, TX3, { grass: 230, dirt: 156, side: 270 }); R3.decoMat = (geo, T3) => LK.decoMat(T3, geo, TX3); R3.spruce = true; const hl = A.scene.children.find((o) => o.isHemisphereLight); if (hl) { hl.color.copy(A.C('#eaf4ff')); hl.groundColor.copy(A.C('#7d6a45')); hl.intensity = 0.74; } if (A.sun) { A.sun.color.copy(A.C('#ffe7c2')); A.sun.intensity = 1.02; } } // тёплое солнце после дождя, снизу подсвечивает бурая земля
+    const wetM = (o) => new A.T.MeshPhongMaterial(Object.assign({ specular: A.C('#2b2b2b'), shininess: 26 }, TX3 ? { envMap: TX3.env, reflectivity: 0.3, combine: A.T.MixOperation } : {}, o)); // мокрое: блик и отражение неба
     const mk = (geo, mat, x, y, z, par, sh = true) => { const m = new A.T.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = sh; par.add(m); return m; };
     // много мелких деталей одного цвета склеиваем в один объект: грузовик и придорожные мелочи рисуются за десяток вызовов, а не за сотни
     function bucket(T3) {
@@ -422,7 +435,7 @@
       const T3 = q.T, L = S.L, lvlG = q.lvlG, box = q.box, cyl = q.cyl, ROAD = q.ROAD, ZF = q.ZF, ZB = q.ZB;
       waterTop = [];
       for (const w of L.water) { // брод: вода поперёк всей сцены, у дороги — мерная вешка с полосами по полметра
-        const h = w.depth + 16, m = new T3.Mesh(new T3.BoxGeometry(w.x1 - w.x0, h, ZF - ZB), new T3.MeshLambertMaterial({ color: q.C('#4fc3f7'), transparent: true, opacity: 0.58, depthWrite: false }));
+        const h = w.depth + 16, wSide = new T3.MeshLambertMaterial({ color: q.C(TX3 ? '#3a93b3' : '#4fc3f7'), transparent: true, opacity: TX3 ? 0.6 : 0.58, depthWrite: false }), wTop = TX3 ? wetM({ color: q.C('#3a93b3'), transparent: true, opacity: 0.6, depthWrite: false, normalMap: TX3.water, normalScale: new T3.Vector2(0.5, 0.5), specular: q.C('#8fa4ad'), shininess: 60, reflectivity: 0.35 }) : wSide, m = new T3.Mesh(new T3.BoxGeometry(w.x1 - w.x0, h, ZF - ZB), [wSide, wSide, wTop, wSide, wSide, wSide]); // рябь только сверху, срез воды — ровный
         m.position.set((w.x0 + w.x1) / 2, -w.y - h / 2, (ZF + ZB) / 2); m.renderOrder = 3; lvlG.add(m); waterTop.push({ m, y: m.position.y });
         const px = (w.x0 + w.x1) / 2, by = -(w.y + w.depth), n = Math.ceil((w.depth + 60) / 27);
         for (let k = 0; k < n; k++) box(9, 27, 9, lam(k & 1 ? '#fafafa' : '#e53935'), px, by + 13.5 + k * 27, -ROAD - 14, lvlG);
@@ -440,13 +453,23 @@
       for (const s of L.signs) sign(q, s);
       // живая грязь: лента от твёрдого дна до поверхности; поверхность опускается там, где прошли колёса
       mudM = L.mud.map((z, zi) => {
-        const n = z.rut.length, pos = new Float32Array(n * 12), col = new Float32Array(n * 12), nor = new Float32Array(n * 12), idx = [];
-        for (let i = 0; i < n; i++) { nor[i * 12 + 1] = nor[i * 12 + 4] = 1; nor[i * 12 + 8] = nor[i * 12 + 11] = 1; if (i < n - 1) { const a = i * 4, b = a + 4; idx.push(a, b + 1, a + 1, a, b, b + 1, a + 2, a + 3, b + 3, a + 2, b + 3, b + 2); } }
-        const g = new T3.BufferGeometry(); g.setAttribute('position', new T3.BufferAttribute(pos, 3)); g.setAttribute('color', new T3.BufferAttribute(col, 3)); g.setAttribute('normal', new T3.BufferAttribute(nor, 3)); g.setIndex(idx);
-        const m = new T3.Mesh(g, new T3.MeshLambertMaterial({ vertexColors: true, side: T3.DoubleSide })); m.receiveShadow = true; m.frustumCulled = false; lvlG.add(m);
-        return { zi, n, pos, col, g, zf: ZF + 2, zb: -ROAD - 8 }; // чуть ближе передней стенки земли, чтобы они не мерцали друг сквозь друга
+        const n = z.rut.length, pos = new Float32Array(n * 12), col = new Float32Array(n * 12), nor = new Float32Array(n * 12), uv = new Float32Array(n * 8), it = [], ifr = [];
+        for (let i = 0; i < n; i++) { nor[i * 12 + 1] = nor[i * 12 + 4] = 1; nor[i * 12 + 8] = nor[i * 12 + 11] = 1; if (i < n - 1) { const a = i * 4, b = a + 4; it.push(a, b + 1, a + 1, a, b, b + 1); ifr.push(a + 2, a + 3, b + 3, a + 2, b + 3, b + 2); } }
+        const g = new T3.BufferGeometry(); g.setAttribute('position', new T3.BufferAttribute(pos, 3)); g.setAttribute('color', new T3.BufferAttribute(col, 3)); g.setAttribute('normal', new T3.BufferAttribute(nor, 3)); g.setAttribute('uv', new T3.BufferAttribute(uv, 2)); g.setIndex(it.concat(ifr)); g.addGroup(0, it.length, 0); g.addGroup(it.length, ifr.length, 1);
+        const top = TX3 ? wetM({ vertexColors: true, side: T3.DoubleSide, map: TX3.mud, bumpMap: TX3.mudBump, bumpScale: 2.6, specularMap: TX3.mudWet, reflectivity: 0.14, specular: A.C('#4a4038'), shininess: 34 }) : new T3.MeshLambertMaterial({ vertexColors: true, side: T3.DoubleSide });
+        if (TX3) top.color.setScalar(1.18);
+        const cut = new T3.MeshLambertMaterial({ vertexColors: true, side: T3.DoubleSide, map: TX3 ? TX3.mud : null }); if (TX3) cut.color.setScalar(1.12);
+        const m = new T3.Mesh(g, [top, cut]); m.receiveShadow = true; m.frustumCulled = false; lvlG.add(m);
+        return { zi, n, pos, col, uv, g, zf: ZF + 2, zb: -ROAD - 8 }; // чуть ближе передней стенки земли, чтобы они не мерцали друг сквозь друга
       });
       lastRut = -1;
+      if (TX3) { // комья по краям грязи — у обочины и за дорогой, туда колёса не достают
+        const lg = new T3.IcosahedronGeometry(1, 1), dm = new T3.Object3D(); let ls = 99;
+        const lr = () => ((ls = (ls * 16807) % 2147483647) / 2147483647);
+        for (const z of L.mud) { if (z.t === 'sand' || z.t === 'scree') continue; const pa = PAL[z.t] || PAL.mud, cnt = Math.max(3, Math.round((z.x1 - z.x0) / 16)), im = new T3.InstancedMesh(lg, wetM({ color: new T3.Color(pa[0][0] * 1.2, pa[0][1] * 1.2, pa[0][2] * 1.2), map: TX3.mud, bumpMap: TX3.mudBump, bumpScale: 1.5, specular: A.C('#5a5048'), shininess: 48, reflectivity: 0.03 }), cnt);
+          for (let i = 0; i < cnt; i++) { const x = z.x0 + 12 + lr() * (z.x1 - z.x0 - 24), front = lr() < 0.6, zz = front ? ROAD + 8 + lr() * (ZF - ROAD - 12) : -ROAD - 10 - lr() * 26, sc = 5 + lr() * lr() * 13; dm.position.set(x, -S.groundAt(x) + sc * 0.15, zz); dm.scale.set(sc * (1.2 + lr() * 1.2), sc * (0.45 + lr() * 0.35), sc * (0.9 + lr() * 0.7)); dm.rotation.set(0, lr() * 6.28, (lr() - 0.5) * 0.4); dm.updateMatrix(); im.setMatrixAt(i, dm.matrix); }
+          im.receiveShadow = true; im.castShadow = true; lvlG.add(im); }
+      }
       // тайга живёт: столбы с проводами, камыши у бродов, пеньки, штабеля, столбики, лужи после дождя, туман в низинах
       const BK = bucket(T3); let sd = 4242; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
       const xA = L.polys[0][0][0] + 200, xB = L.fin + 700, inW = (x, p) => L.water.some((w) => x > w.x0 - p && x < w.x1 + p), firm = (x) => !inW(x, 90) && !L.mud.some((z) => x > z.x0 - 70 && x < z.x1 + 70), flatAt = (x) => Math.abs(S.groundAt(x + 45) - S.groundAt(x - 45)) < 12;
@@ -484,14 +507,14 @@
       // вода: светлая плёнка по поверхности и полоски пены, которые сносит течением
       foam = []; const foamM = new T3.MeshBasicMaterial({ color: q.C('#ffffff'), transparent: true, opacity: 0.7 });
       for (const w of L.water) {
-        const sh = new T3.Mesh(new T3.PlaneGeometry(w.x1 - w.x0 - 6, ZF + ROAD + 300), new T3.MeshBasicMaterial({ color: q.C('#e1f5fe'), transparent: true, opacity: 0.22, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.set((w.x0 + w.x1) / 2, -w.y + 1.2, (ZF - ROAD - 300) / 2); sh.renderOrder = 4; lvlG.add(sh); waterTop.push({ m: sh, y: sh.position.y });
+        const sh = new T3.Mesh(new T3.PlaneGeometry(w.x1 - w.x0 - 6, ZF + ROAD + 300), TX3 ? wetM({ color: q.C('#cfe9f2'), transparent: true, opacity: 0.34, depthWrite: false, normalMap: TX3.water, normalScale: new T3.Vector2(0.7, 0.7), specular: q.C('#ffffff'), shininess: 90, reflectivity: 0.55 }) : new T3.MeshBasicMaterial({ color: q.C('#e1f5fe'), transparent: true, opacity: 0.22, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.set((w.x0 + w.x1) / 2, -w.y + 1.2, (ZF - ROAD - 300) / 2); sh.renderOrder = 4; lvlG.add(sh); waterTop.push({ m: sh, y: sh.position.y });
         for (let k = 0; k < 5; k++) { const f = new T3.Mesh(new T3.BoxGeometry(34 + rnd() * 50, 1, 4), foamM); f.position.set(w.x0 + 90 + rnd() * (w.x1 - w.x0 - 180), -w.y + 2, ZF - 6 - k * 34); f.renderOrder = 5; lvlG.add(f); foam.push({ m: f, w, v: 12 + rnd() * 18 }); }
       }
       const sc = A.scene;
       if (!murkM) { const mg = new T3.CircleGeometry(90, 14); mg.rotateX(-Math.PI / 2); murkM = new T3.Mesh(mg, new T3.MeshBasicMaterial({ color: q.C('#6d4c33'), transparent: true, opacity: 0.42, depthWrite: false })); murkM.renderOrder = 6; murkM.visible = false; sc.add(murkM); }
       if (!trackI) { const tg = new T3.PlaneGeometry(26, 24); tg.rotateX(-Math.PI / 2); trackI = new T3.InstancedMesh(tg, new T3.MeshBasicMaterial({ color: q.C('#3b2616'), transparent: true, opacity: 0.6, depthWrite: false }), 80); trackI.count = 0; trackI.frustumCulled = false; trackI.renderOrder = 2; sc.add(trackI); }
       if (!blobs.length) {
-        for (let i = 0; i < 30; i++) { const m = new T3.Mesh(new T3.IcosahedronGeometry(1, 0), lam('#4a2f1c')); m.visible = false; sc.add(m); blobs.push({ m, life: 0, v: [0, 0, 0], r: 1 }); }
+        for (let i = 0; i < 44; i++) { const m = new T3.Mesh(new T3.IcosahedronGeometry(1, i & 1), TX3 ? wetM({ color: q.C('#4a2f1c'), shininess: 40, reflectivity: 0.22 }) : lam('#4a2f1c')); m.visible = false; sc.add(m); blobs.push({ m, life: 0, v: [0, 0, 0], r: 1 }); } // комья мокрые — блестят
         for (let i = 0; i < 18; i++) { const m = new T3.Mesh(new T3.IcosahedronGeometry(1, 0), new T3.MeshBasicMaterial({ color: q.C('#e1f5fe'), transparent: true, opacity: 0.8 })); m.visible = false; sc.add(m); drops.push({ m, life: 0, v: [0, 0, 0], r: 1 }); }
         for (let i = 0; i < 12; i++) { const m = new T3.Mesh(new T3.IcosahedronGeometry(1, 1), new T3.MeshBasicMaterial({ color: q.C('#78909c'), transparent: true, opacity: 0.5, depthWrite: false })); m.visible = false; sc.add(m); smoke.push({ m, life: 0, v: [0, 0, 0], r: 1 }); }
         for (let i = 0; i < 16; i++) { const m = new T3.Mesh(new T3.IcosahedronGeometry(1, 1), new T3.MeshBasicMaterial({ color: q.C('#ecd9a6'), transparent: true, opacity: 0.5, depthWrite: false })); m.visible = false; sc.add(m); dustP.push({ m, life: 0, v: [0, 0, 0], r: 1 }); }
@@ -516,7 +539,7 @@
       return out;
     }
     // цвета грунтов до освещения: нетронутый и продавленный; в глубокой колее (кроме песка) стоит вода
-    const PAL = { mud: [[0.125, 0.06, 0.028], [0.04, 0.02, 0.01]], sand: [[0.62, 0.41, 0.15], [0.4, 0.25, 0.09]], clay: [[0.37, 0.11, 0.045], [0.19, 0.055, 0.022]], peat: [[0.05, 0.038, 0.024], [0.016, 0.012, 0.008]], scree: [[0.36, 0.36, 0.33], [0.24, 0.24, 0.22]] }, WATER = [0.11, 0.21, 0.3];
+    const PAL = { mud: [[0.11, 0.046, 0.019], [0.036, 0.016, 0.007]], sand: [[0.62, 0.41, 0.15], [0.4, 0.25, 0.09]], clay: [[0.37, 0.11, 0.045], [0.19, 0.055, 0.022]], peat: [[0.05, 0.038, 0.024], [0.016, 0.012, 0.008]], scree: [[0.36, 0.36, 0.33], [0.24, 0.24, 0.22]] }, WATER = [0.11, 0.21, 0.3];
     function updMud() {
       const L = S.L;
       for (const q of mudM) {
@@ -524,10 +547,11 @@
         for (let i = 0; i < q.n; i++) {
           const x = Math.min(z.x0 + 30 * i, z.x1), r = S.rutAt(x), yT = -(S.groundAt(x) + r), yB = -S.bedAt(x) - 3, k = clamp(r / (0.5 * z.d), 0, 1), o = i * 12, sh = z.wet ? 0.75 : 1;
           P3[o] = P3[o + 3] = P3[o + 6] = P3[o + 9] = x; P3[o + 1] = P3[o + 4] = P3[o + 7] = yT; P3[o + 10] = Math.min(yB, yT - 2); P3[o + 2] = P3[o + 8] = P3[o + 11] = q.zf; P3[o + 5] = q.zb;
+          const U = q.uv, u8 = i * 8, ux = x / 190; U[u8] = U[u8 + 2] = U[u8 + 4] = U[u8 + 6] = ux; U[u8 + 1] = q.zf / 190; U[u8 + 3] = q.zb / 190; U[u8 + 5] = yT / 190; U[u8 + 7] = P3[o + 10] / 190; // верх — по ширине дороги, срез — по высоте
           const pa = PAL[z.t] || PAL.mud, wt = z.t === 'sand' || z.t === 'scree' || z.wet ? 0 : clamp((S.dugAt(x) - 8) / 16, 0, 0.8);
           for (let c = 0; c < 3; c++) { let top = (pa[0][c] + (pa[1][c] - pa[0][c]) * k) * sh; const fc = top * 0.55; top += (WATER[c] - top) * wt; Cc[o + c] = top * 1.15; Cc[o + 3 + c] = top * 0.8; Cc[o + 6 + c] = fc; Cc[o + 9 + c] = pa[1][c] * 0.7 * sh; } // продавленное место темнее и мокрее
         }
-        q.g.attributes.position.needsUpdate = true; q.g.attributes.color.needsUpdate = true;
+        q.g.attributes.position.needsUpdate = true; q.g.attributes.color.needsUpdate = true; q.g.attributes.uv.needsUpdate = true;
       }
     }
     const emit = (pool, x, y, z, v, r, life) => { const p = pool[(pool.i = ((pool.i | 0) + 1) % pool.length)]; p.life = p.L = life; p.r = r; p.v = v; p.m.position.set(x, y, z); p.m.visible = true; return p; };
@@ -565,12 +589,13 @@
       const wzt = S.waterAt(tr.x - 40); murkM.visible = !!wzt && S.wade > 0.1 && S.dirt > 0.08; if (murkM.visible) { const k = 0.6 + S.dirt; murkM.position.set(tr.x - 70, -wzt.y + 1.6, 10); murkM.scale.set(k * 1.7, 1, k); } // грязный грузовик мутит воду — и отмывается
       S.L.cans.forEach((cn, i) => { if (canM[i]) { canM[i].visible = !cn.got; canM[i].rotation.y = realT * 2; } });
       for (const wt of waterTop) wt.m.position.y = wt.y + Math.sin(realT * 1.7 + wt.y) * 1.2;
+      if (TX3) { TX3.water.offset.x = (realT * 0.035) % 1; TX3.water.offset.y = Math.sin(realT * 0.4) * 0.04; } // рябь бежит по течению
       // брызги грязи, воды и дым из трубы
       pAcc += dt; const play = mode === 'play' && S.state === 'play';
       if (play && pAcc > 0.03) {
         pAcc = 0;
         S.wheels.forEach((w, i) => {
-          if (S.slip[i] > 110 && S.sunk[i] > 3 && Math.random() < 0.6) emit(blobs, w.x - 10, -w.y - WR * 0.4, (Math.random() < 0.5 ? -50 : 50) + (Math.random() - 0.5) * 20, [-110 - Math.random() * 240, 150 + Math.random() * 280, (Math.random() - 0.5) * 150], 4 + Math.random() * 6, 0.7).m.material.color.copy(A.C(SOILC[S.soil] || SOILC.mud));
+          if (S.slip[i] > 110 && S.sunk[i] > 3) for (let k = Math.random() < 0.6 ? (TX3 ? 2 : 1) : 0; k > 0; k--) emit(blobs, w.x - 10, -w.y - WR * 0.4, (Math.random() < 0.5 ? -50 : 50) + (Math.random() - 0.5) * 20, [-110 - Math.random() * 260 - Math.min(160, S.slip[i] * 0.25), 150 + Math.random() * 300, (Math.random() - 0.5) * 150], 3 + Math.random() * (k > 1 ? 4 : 8), 0.75).m.material.color.copy(A.C(SOILC[S.soil] || SOILC.mud)); // буксует — летят комья, мелкие и крупные
           if ((S.soil === 'sand' || S.soil === 'scree') && S.sunk[i] > 2 && Math.abs(w.vx) > 80 && Math.random() < 0.5) emit(dustP, w.x - 24, -w.y - WR + 8, (Math.random() - 0.5) * 110, [-50 - Math.random() * 90 - w.vx * 0.12, 30 + Math.random() * 50, (Math.random() - 0.5) * 60], 10 + Math.random() * 9, 1.1); // пыль из-под колёс на песке
           const wz = S.waterAt(w.x); if (wz && w.y + WR > wz.y + 4 && Math.abs(w.vx) > 50 && Math.random() < 0.5) emit(drops, w.x + (Math.random() - 0.5) * WR, -wz.y, (Math.random() < 0.5 ? -50 : 50), [-w.vx * 0.3 + (Math.random() - 0.5) * 120, 120 + Math.random() * 200, (Math.random() - 0.5) * 160], 3 + Math.random() * 5, 0.55);
         });
@@ -986,11 +1011,11 @@
   // ---------- кадр ----------
   function frame(now) { try { frame1(now); } catch (e) { if (!frame.err) { frame.err = 1; try { console.error(e); } catch (q) { /* */ } } } requestAnimationFrame(frame); }
   function frame1(now) {
-    const dt = Math.min(0.05, (now - last) / 1000); last = now; realT += dt;
+    const raw = (now - last) / 1000, dt = Math.min(0.05, raw); last = now; realT += dt;
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.clearRect(0, 0, W, H2);
     let inp = { gas: false, brake: false, winch: false, awd: sw.awd, lock: sw.lock, low: sw.low, soft: sw.soft };
     const idle = mode === 'garage' || mode === 'menu';
-    const pgHold = PG.ad || PG.paused || !!PG.pend; perfSample(now, dt * 1000, mode === 'play' && S.state === 'play' && !paused && !pgHold && !document.hidden);
+    const pgHold = PG.ad || PG.paused || !!PG.pend; perfSample(now, dt * 1000, mode === 'play' && S.state === 'play' && !paused && !pgHold && !document.hidden); perfTick(raw, mode === 'play' && S.state === 'play' && !paused && !pgHold && !document.hidden && (!navigator.webdriver || dbg.adapt));
     if (!dbg.freeze && !document.hidden && !pgHold && !(paused && mode === 'play')) {
       if (mode === 'play') inp = input();
       acc += dt; let n = 0; if (hold && mode === 'play') acc = 0; while (acc >= P.DT && n < 8) { S.step(idle ? {} : inp); acc -= P.DT; n++; }
@@ -1011,7 +1036,7 @@
     const tr = S.truck, port = !land();
     if (idle) {
       const g = mode === 'menu' ? drawMenu() : drawGarage(), tl = S.cfg.tr ? S.cfg.tr.len : 0, zg = Math.min(g.zw / (S.cfg.len + tl + 190), g.zh / 330); camX = tr.x - tl / 2; camY = tr.y;
-      if (use3d) R3.draw(SV, { camX, camY, Z: zg, W, H: H2, DPR, t: realT, lvl: lvlKey, duo: false, shake: 0, gas: false, gasOn: false, theme: 2, g: { tilt: 0.14, yaw: 0.42, px: g.px, py: g.py } });
+      if (use3d) R3.draw(SV, { camX, camY, Z: zg, W, H: H2, DPR: DPR * gq, t: realT, lvl: lvlKey, duo: false, shake: 0, gas: false, gasOn: false, theme: 2, g: { tilt: 0.14, yaw: 0.42, px: g.px, py: g.py } });
       rotTick(); return;
     }
     // камера: ближе, когда ползёшь в грязи; дальше на скорости
@@ -1019,11 +1044,11 @@
     camX += (tr.x + (dbg.dx != null ? dbg.dx : port ? 110 : 240) - camX) * Math.min(1, dt * 4); camY += (tr.y - 70 - camY) * Math.min(1, dt * 3);
     // земля под колёсами встаёт чуть выше кнопок — на любом экране грузовик виден целиком
     layout(); const yb = Math.min(...buttons.filter((q) => q.y > H2 / 2).map((q) => q.y)), oy = clamp((yb - 30 - (S.cfg.hW + S.WR) * Z) / H2 - 0.5 - (70 * Z) / H2, -0.2, 0.3);
-    if (use3d) R3.draw(SV, { camX, camY, Z, W, H: H2, DPR, t: realT, lvl: lvlKey, duo: false, shake: 0, gas: inp.gas && !S.inMud && !S.wade, gasOn: inp.gas && S.fuel > 0, oy: dbg.oy != null ? dbg.oy : oy, theme: 2 });
+    if (use3d) R3.draw(SV, { camX, camY, Z, W, H: H2, DPR: DPR * gq, t: realT, lvl: lvlKey, duo: false, shake: 0, gas: inp.gas && !S.inMud && !S.wade, gasOn: inp.gas && S.fuel > 0, oy: dbg.oy != null ? dbg.oy : oy, theme: 2 });
     if (dbg.clean) buttons = []; else if (mode === 'win' && S.wonT > 0.9) { if (career && res) drawWinC(); else drawWin(); } else if (S.state === 'dead' && S.deadT > 0.9) drawFail(); else if (paused) drawPause(); else drawHud(inp);
     rotTick();
     if (adMsg && realT - adMsg.t < 3.2 && mode !== 'play') bubble(adMsg.s, 8, 'rgba(183,28,28,0.94)', W / 2, Math.min(W - 40, 560), H2 < 330 ? 13 : 0); // ролик не пришёл — сказать сверху
   }
-  window.__mud = { hintText: () => { const h = hint(); return h ? h[0] : ''; }, snd: () => ({ loaded: Object.keys(SND).sort(), ac: AC ? AC.state : null, gain: out ? +out.gain.value.toFixed(2) : null, eng: eng ? +eng.g.gain.value.toFixed(2) : null, rate: eng ? +eng.s.playbackRate.value.toFixed(2) : null, mus: mus ? +mus.g.gain.value.toFixed(2) : null }), get S() { return S; }, sw, keys, dbg, get mode() { return mode; }, get buttons() { return buttons; }, get build() { return BD(); }, get save() { return save; }, get career() { return career; }, get res() { return res; }, get paused() { return paused; }, press, setPart, start, toGarage, toMenu, flip, get note() { return shownNote; }, gainNote, get coach() { return coach; }, get asst() { return asst; }, get hold() { return hold; }, pg: PG, get sel() { return sel; }, get cur() { return cur; }, get adv() { return mode === 'menu' && sel >= 0 ? advice() : null; }, get fail() { return mode === 'play' && S && S.state === 'dead' ? failTip() : ''; }, get spinT() { return spinT; }, get hintNow() { return mode === 'play' && S ? (hint() || [''])[0] : ''; } };
+  window.__mud = { get gq() { return gq; }, pf: PF, hintText: () => { const h = hint(); return h ? h[0] : ''; }, snd: () => ({ loaded: Object.keys(SND).sort(), ac: AC ? AC.state : null, gain: out ? +out.gain.value.toFixed(2) : null, eng: eng ? +eng.g.gain.value.toFixed(2) : null, rate: eng ? +eng.s.playbackRate.value.toFixed(2) : null, mus: mus ? +mus.g.gain.value.toFixed(2) : null }), get S() { return S; }, sw, keys, dbg, get mode() { return mode; }, get buttons() { return buttons; }, get build() { return BD(); }, get save() { return save; }, get career() { return career; }, get res() { return res; }, get paused() { return paused; }, press, setPart, start, toGarage, toMenu, flip, get note() { return shownNote; }, gainNote, get coach() { return coach; }, get asst() { return asst; }, get hold() { return hold; }, pg: PG, get sel() { return sel; }, get cur() { return cur; }, get adv() { return mode === 'menu' && sel >= 0 ? advice() : null; }, get fail() { return mode === 'play' && S && S.state === 'dead' ? failTip() : ''; }, get spinT() { return spinT; }, get hintNow() { return mode === 'play' && S ? (hint() || [''])[0] : ''; } };
   requestAnimationFrame(frame);
 })();

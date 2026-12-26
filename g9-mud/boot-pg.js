@@ -2,7 +2,7 @@
 /* Загрузчик сборки для площадок (Playgama): сначала мост — initialize, язык игрока и облачное сохранение, — и только потом файлы игры.
    Так требует Playgama: игра не грузится раньше моста, язык — только от площадки, прогресс — только через её облако. */
 (function () {
-  const FILES = ['physics.js', 'mud2d.js', 'i18n.js', 'three.min.js', 'r3d.js', 'view2d.js'];
+  const FILES = ['physics.js', 'mud2d.js', 'i18n.js', 'three.min.js', 'r3d.js', 'look.js', 'view2d.js'];
   const boot = (window.PG_BOOT = { ok: false, save: null, lang: 'en' });
   let started = false;
   const go = () => { if (started) return; started = true; let i = 0; const next = () => { if (i >= FILES.length) return; const s = document.createElement('script'); s.src = FILES[i++]; s.async = false; s.onload = next; s.onerror = next; document.body.appendChild(s); }; next(); };
