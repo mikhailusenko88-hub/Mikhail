@@ -1,0 +1,8 @@
+шрифт: /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/pfd4/f_0190.jpg'
+Time: 00:18.02 (Saving: 00:00.23)
+
+кадр 190
+
+Blender quit
