@@ -1,5 +1,5 @@
-# 2026-12-26 21:50 МСК — новогодние петли perfect fit: ёлочные шары в коробку (orn), золотые «20/27» в прорези (digits)
-pfo1 py=fit2.py mode=orn frames=50,124,190 res=540x960 samples=12 noise=0.05
-pfo2 py=fit2.py mode=orn frames=124 res=540x960 samples=12 noise=0.05 dist=0.74 pitch_deg=58 rpow=50
-pfd1 py=fit2.py mode=digits frames=58,120,190 res=540x960 samples=12 noise=0.05
-pfd2 py=fit2.py mode=digits frames=120 res=540x960 samples=12 noise=0.05 rpow=30 dist=0.8
+# 2026-12-26 22:35 МСК — пробы v2: пол с плоским затенением (без «гор» в отражениях), золото без пересвета, шары ближе
+pfo3 py=fit2.py mode=orn frames=124,190 res=540x960 samples=12 noise=0.05
+pfo4 py=fit2.py mode=orn frames=124 res=540x960 samples=12 noise=0.05 rpow=10
+pfd3 py=fit2.py mode=digits frames=58,190 res=540x960 samples=12 noise=0.05 rpow=8
+pfd4 py=fit2.py mode=digits frames=190 res=540x960 samples=12 noise=0.05 rpow=14 grough=0.24

@@ -131,7 +131,10 @@ def wood(name):
     return m
 
 
-def box(name, size, loc, m, bevel=0.002, segs=3):
+FLAT = MODE in ("orn", "digits")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
+
+
+def box(name, size, loc, m, bevel=0.002, segs=3, smooth=True):
     bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
     o = bpy.context.active_object
     o.name = name
@@ -144,7 +147,7 @@ def box(name, size, loc, m, bevel=0.002, segs=3):
         bv.limit_method = "NONE"
     o.data.materials.append(m)
     for p in o.data.polygons:
-        p.use_smooth = True
+        p.use_smooth = smooth
     return o
 
 
@@ -177,10 +180,10 @@ elif MODE == "gifts":
     m_floor = marble("floor", (0.02, 0.09, 0.05), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)   # тёмно-зелёный мрамор с тонкими золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
 elif MODE == "orn":
-    m_floor = marble("floor", (0.012, 0.022, 0.065), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)  # тёмно-синий мрамор с золотом
+    m_floor = marble("floor", (0.012, 0.022, 0.065), (0.70, 0.52, 0.20), scale=2.5, rough=0.3, w=0.008)  # тёмно-синий мрамор с золотом
     m_pit = mat("pit", (0.72, 0.58, 0.40), rough=0.6)[0]                                       # шампань-атлас внутри коробки
 elif MODE == "digits":
-    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.85, 0.65, 0.28), scale=2.5, rough=0.25, w=0.010)  # чёрный мрамор с золотом
+    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.75, 0.58, 0.25), scale=2.2, rough=0.3, w=0.006)  # чёрный мрамор с золотом
     m_pit = mat("pit", (0.40, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат в прорезях
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
@@ -196,9 +199,9 @@ for k in KS:                                 # пол собирается по�
     segs.append((yc - HD / 2, yc + HD / 2, -WF / 2, -HW / 2))             # слева от дыры
     segs.append((yc - HD / 2, yc + HD / 2, HW / 2, WF / 2))               # справа
 for i, (y0, y1, x0, x1) in enumerate(segs):
-    box(f"fl{i}", (x1 - x0, y1 - y0, TH), ((x0 + x1) / 2, (y0 + y1) / 2, -TH / 2), m_floor, bevel=0)
+    box(f"fl{i}", (x1 - x0, y1 - y0, TH), ((x0 + x1) / 2, (y0 + y1) / 2, -TH / 2), m_floor, bevel=0, smooth=not FLAT)
 for k in KS:                                 # дно дыры
-    box(f"pit{k}", (HW, HD, 0.004), (0, k * P, -DEP - 0.002), m_pit, bevel=0)
+    box(f"pit{k}", (HW, HD, 0.004), (0, k * P, -DEP - 0.002), m_pit, bevel=0, smooth=not FLAT)
 
 # ---------------- цифры: меши из текста ----------------
 FONT = None
@@ -259,7 +262,7 @@ if MODE == "digits":
     CHARS = {(0, 1): "2", (1, 1): "0", (0, 0): "2", (1, 0): "7"}
     for k in KS:                              # полоса с прорезями: брусок минус четыре цифры
         yc = k * P
-        reg = box(f"reg{k}", (WF, HD, TH), (0, yc, -TH / 2), m_floor, bevel=0)
+        reg = box(f"reg{k}", (WF, HD, TH), (0, yc, -TH / 2), m_floor, bevel=0, smooth=False)
         for (ix, iy), ch in CHARS.items():
             x = -HW / 2 + (HW / NX) * (ix + 0.5)
             y = yc - HD / 2 + (HD / NY) * (iy + 0.5)
@@ -328,7 +331,7 @@ def piece_mat(i):
     elif MODE == "orn":
         m = orn_mat(i)
     elif MODE == "digits":
-        m = mat(f"goldd{i}", c, rough=0.13, metal=1.0, coat=0.3)[0]
+        m = mat(f"goldd{i}", c, rough=float(A.get("grough", "0.18")), metal=1.0, coat=0.3)[0]
     elif MODE == "gifts":
         m = mat(f"paper{i}", c, rough=0.35, coat=0.4)[0]
     else:
@@ -621,7 +624,7 @@ w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
 LIGHTS = [area("key", (-0.8, -0.5, 1.0), (0, 0, 0), 1.4, float(A.get("kpow", "110")), (1.0, 0.95, 0.88)),
           area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
-RPOW = float(A.get("rpow", {"digits": "60", "orn": "30"}.get(MODE, "0")))
+RPOW = float(A.get("rpow", {"digits": "10", "orn": "20"}.get(MODE, "0")))
 if RPOW > 0:                                  # софтбокс по зеркальному направлению от камеры — золото и глянец шаров светятся
     LIGHTS.append(area("soft", (0.0, 0.55, 0.95), (0, 0, 0), float(A.get("rsize", "1.0")), RPOW, (1.0, 0.97, 0.92)))
 cd_ = bpy.data.cameras.new("cam")
@@ -633,8 +636,8 @@ cd_.dof.aperture_fstop = float(A.get("fstop", "8"))
 cam = bpy.data.objects.new("cam", cd_)
 sc.collection.objects.link(cam)
 sc.camera = cam
-PITCH = math.radians(float(A.get("pitch_deg", "62")))
-DIST = float(A.get("dist", "0.85"))
+PITCH = math.radians(float(A.get("pitch_deg", "60" if MODE == "orn" else "62")))
+DIST = float(A.get("dist", "0.76" if MODE == "orn" else "0.85"))
 TY0 = float(A.get("ty0", "0.03"))
 GL = int(A.get("glide", "42"))                     # камера стоит, пока дыра закрывается, и плавно переезжает к следующей в конце круга
 for f, yy in ((1, TY0), (T + 1 - GL, TY0), (T + 1, TY0 + P)):
