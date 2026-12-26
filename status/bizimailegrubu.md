@@ -1,27 +1,27 @@
 # Bizim Aile Grubu  (@bizimailegrubu)
-Проверено: 2026-12-26 06:17 UTC
+Проверено: 2026-12-26 13:17 UTC
 
 - Страница канала: HTTP 200; ID: UCCovjC-H0G_Lt8P6rGYQEEA
-- RSS: попыток 2, последний ответ HTTP 200
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-25 17:21 · 1179 просм. · Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts · Pmfjm82mH3Y
-- 2026-12-25 14:21 · 1983 просм. · Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts · 5wH2IsEYPyU
-- 2026-12-25 09:21 · 1412 просм. · Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts · 2VWRy7yJ_VA
-- 2026-12-24 17:21 · 2803 просм. · Kayınvalidem: «Beni hiç aramıyorsunuz» 🙈 Gelin ve Kayınvalide #shorts · 7xNG-JREx7g
-- 2026-12-24 14:29 · 4391 просм. · Babam: «Daha ayın 5'i!» 😅 Babamla Mesajlaşma #shorts · 0KtDAC9wXds
-- 2026-12-24 09:21 · 2290 просм. · Zeynep: «Seninle konuşmuyorum» 😠 Eşimle Mesajlaşma #shorts · 3a86LL2CFYk
+- 2026-12-26 09:21 · 976 просм. · Zeynep: «Annen anahtar istedi» 😠 Eşimle Mesajlaşma #shorts · P0iws0Fl2PA
+- 2026-12-25 17:21 · 1207 просм. · Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts · Pmfjm82mH3Y
+- 2026-12-25 14:21 · 2663 просм. · Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts · 5wH2IsEYPyU
+- 2026-12-25 09:21 · 1450 просм. · Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts · 2VWRy7yJ_VA
+- 2026-12-24 17:21 · 2827 просм. · Kayınvalidem: «Beni hiç aramıyorsunuz» 🙈 Gelin ve Kayınvalide #shorts · 7xNG-JREx7g
+- 2026-12-24 14:29 · 4463 просм. · Babam: «Daha ayın 5'i!» 😅 Babamla Mesajlaşma #shorts · 0KtDAC9wXds
+- 2026-12-24 09:21 · 2298 просм. · Zeynep: «Seninle konuşmuyorum» 😠 Eşimle Mesajlaşma #shorts · 3a86LL2CFYk
 - 2026-12-23 17:21 · 46 просм. · Babaannem: «Instagram'da çok tatlı bir kız var» 😳 Babaannemle Mesajlaşma #shorts · tk81KN02GiY
-- 2026-12-23 14:21 · 1209 просм. · Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts · G1GxZbuHc6o
-- 2026-12-23 09:21 · 2330 просм. · Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts · MFVgyw9sNlc
-- 2026-12-22 17:21 · 11505 просм. · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
-- 2026-12-22 14:21 · 2249 просм. · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
+- 2026-12-23 14:21 · 1214 просм. · Aile grubu: «Bu akşam derbi var» 😂 Aile Grubu Mesajları #shorts · G1GxZbuHc6o
+- 2026-12-23 09:21 · 2397 просм. · Annem: «Sınav sonucu açıklandı mı?» 😅 Annemle Mesajlaşma #shorts · MFVgyw9sNlc
+- 2026-12-22 17:21 · 11517 просм. · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
+- 2026-12-22 14:21 · 2251 просм. · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
 - 2026-12-22 09:21 · 1561 просм. · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
 - 2026-12-21 17:21 · 4232 просм. · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
 - 2026-12-21 14:21 · 2716 просм. · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
-- 2026-12-21 09:26 · 1952 просм. · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
 
-## Вкладка Shorts (видно всем) — 18 шт. на первой странице
+## Вкладка Shorts (видно всем) — 19 шт. на первой странице
+- ? · Zeynep: «Annen anahtar istedi» 😠 Eşimle Mesajlaşma #shorts · P0iws0Fl2PA
 - ? · Babaannem: «Sarma yaptım, gel» 😂 Babaannemle Mesajlaşma #shorts · Pmfjm82mH3Y
 - ? · Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts · 5wH2IsEYPyU
 - ? · Dedem: «Babaannen fal baktı» 😂 Dedemle Mesajlaşma #shorts · 2VWRy7yJ_VA
