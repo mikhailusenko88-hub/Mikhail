@@ -1,28 +1,30 @@
-ВЫЛОЖЕНО 2026-12-25 слот 3: переписка №52 hi_pz_17bhed https://youtube.com/shorts/sdQGUQrj2H0, за 29 с
+ВЫЛОЖЕНО 2026-12-26 слот 1: переписка №53 hi_f_saas_remote https://youtube.com/shorts/s44VCd9j3l0, за 21 с
 
 {
- "title": "17 bhed, 9 ko chhod kar sab mar gayi — kitni bachi? 🧠 Sirf 1% sahi | Paheli Chat #shorts",
- "description": "17 bhed, 9 ko chhod kar sab mar gayi — kitni bachi? 🧠 Sirf 1% sahi | Paheli Chat\nदिमाग वाली पहेली 🧠 जवाब कमेंट में लिखो!\n\nChachu: Sawal: kisan ke paas 17 bhed thi. 9 ko chhod kar sab mar gayi. Kitni bachi?\nBhaiya: 8 👌\nDidi: 17 minus 9 = 8. Easy\nChotu: Ek bhi nahi, kisan ne bech di 😂\nChachu: Sab galat 🤣\nMain: Chachu, hint do\nChachu: Sawal dhyan se padho 👀\n\nJawab comment mein likho 👇 Sirf 1% sahi batate hain 🧠\n\n\n\nSahi jawab: 9 — «9 ko chhod kar sab mar gayi», yaani 9 zinda hain 🐑\n\nRoz nayi paheli — subscribe karo! 🔔\n\n#paheli #hindipaheli #riddles #funnychat #whatsappchat #comedy #hindi #shorts",
+ "title": "Saasu Maa ko gift mein kya chahiye? 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Saasu Maa ko gift mein kya chahiye? 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy ji: Bahu, serial mein bahu ne saas ko gift diya\nMain: Mummy ji, aapko kya chahiye?\nMummy ji: Kuch nahi chahiye\nMain: Phir bhi bataiye 🙂\nMummy ji: Bas remote\nMain: Remote?\nMummy ji: Haan. 8 baje ke baad TV mera 👌\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
-  "paheli",
-  "hindi paheli",
-  "paheliyan",
-  "riddles in hindi",
   "funny whatsapp chat",
   "whatsapp chat story",
-  "dimag wali paheli",
-  "only 1% pass",
-  "hindi riddles",
-  "funny chat"
+  "family chat",
+  "mummy chat",
+  "saas bahu",
+  "hindi comedy",
+  "desi family",
+  "indian mom",
+  "family group chat",
+  "hinglish",
+  "chat story",
+  "shorts"
  ],
  "category": "23"
 }
 
 --- журнал (время Индии) ---
-21:30:35 режим publish, событие workflow_dispatch
-21:30:36 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:38   переписка hi_pz_17bhed: 7 сообщений, ролик 16.1 с
-21:31:01 переписка №52 hi_pz_17bhed отрендерена за 26 с (1.6 МБ)
-21:31:03 YouTube: https://youtube.com/shorts/sdQGUQrj2H0
-21:31:04 в плейлисте
-21:31:04 статус: public uploaded
+12:00:32 режим publish, событие workflow_dispatch
+12:00:32 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:35   переписка hi_f_saas_remote: 7 сообщений, ролик 15.6 с
+12:00:49 переписка №53 hi_f_saas_remote отрендерена за 17 с (1.3 МБ)
+12:00:51 YouTube: https://youtube.com/shorts/s44VCd9j3l0
+12:00:53 в плейлисте
+12:00:53 статус: public uploaded
