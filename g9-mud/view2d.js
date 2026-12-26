@@ -2,7 +2,7 @@
 /* Грязь, вид сбоку — рисование и управление, версия 2. Мир рисует объёмный вид Hook Truck (r3d.js); здесь — гараж-конструктор, свой грузовик
    (каждая деталь видна), живая грязь (колея остаётся), вода с вешками, указатели, брызги и дым, кнопки. Правая рука — газ и назад, левая — остальное. */
 (function () {
-  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '7.0';
+  const P = window.TPhys, M = window.MudSide, R3 = window.Hook3D, PX = M.PX, VER = '7.1';
   const cv = document.getElementById('c'), ctx = cv.getContext('2d'), glc = document.getElementById('gl');
   // языки: русский и английский здесь, ещё восемь — в i18n.js (es, pt, tr, de, fr, it, pl, id); чего нет в переводе — берётся из английского
   const TX = { ru: {
@@ -344,10 +344,14 @@
       for (const g of gs) { pos.set(g.attributes.position.array, o); nor.set(g.attributes.normal.array, o); o += g.attributes.position.count * 3; g.dispose(); }
       const out = new T3.BufferGeometry(); out.setAttribute('position', new T3.BufferAttribute(pos, 3)); out.setAttribute('normal', new T3.BufferAttribute(nor, 3)); return out;
     }
+    const RIG = TX3 && window.MudRig, RU = { uMud: { value: 0 }, uG: { value: -80 }, uPX: { value: PX } }; // новый грузовик с настоящими материалами; без него — прежний
+    if (RIG) A.scene.environment = RIG.env(A.T, A.renderer, ['#2f8fe6', '#8fd2fb', '#fff0cc']);
+    if (RIG) { A.renderer.toneMapping = A.T.ACESFilmicToneMapping; A.renderer.toneMappingExposure = window.__toneTest || 1.15; } // мягкий «киношный» цвет, как в пробе 3D
     function buildTruck() {
-      const T3 = A.T, sc = A.scene, c = S.cfg, b = c.b, WR = c.WR, old = [truckM, trailerM, ...wheelsM, ...axM.map((q) => q.G)];
+      const T3 = A.T, sc = A.scene, c = S.cfg, b = c.b, WR = c.WR, old = [truckM, trailerM, barM, ...wheelsM, ...axM.map((q) => q.G)];
       for (const o of old) if (o) { sc.remove(o); o.traverse((q) => { if (q.geometry) q.geometry.dispose(); }); }
       paint = []; lastDirt = -1; truckKey = buildKey;
+      if (RIG) { barM = null; const r = RIG.build({ T: T3, C: A.C, c, b, S, sc, PAINTS, U: RU, mk, stackL }); truckM = r.truckM; trailerM = r.trailerM; barM = r.barM; wheelsM = r.wheelsM; axM = r.axM; flagM = r.flagM; splat = []; return; }
       const pm = (h) => { const m = lam(h); paint.push({ m, base: m.color.clone() }); return m; };
       const [pa, pb] = PAINTS[b.paint] || PAINTS[0], red = pm(pa), dark = pm(pb), hubM = b.ctis ? pm('#ffca28') : null, fr = pm('#455a64'), blk = pm('#263238'), grey = pm('#90a4ae'), woodA = pm('#8d6e63'), woodB = pm('#795548'), fur = lam('#e8892f'), capM = lam('#ffb300');
       const gl = new T3.MeshLambertMaterial({ color: A.C('#b3e5fc'), transparent: true, opacity: 0.32 }), lamp = new T3.MeshBasicMaterial({ color: A.C('#fff59d') });
@@ -490,7 +494,7 @@
       for (let x = Math.ceil(xA / 540) * 540; x < xB; x += 540) if (firm(x)) { const gy = -S.groundAt(x); BK.put(new T3.BoxGeometry(7, 26, 7), postM, x, gy + 13, ROAD + 24); BK.put(new T3.BoxGeometry(7.2, 7, 7.2), capM, x, gy + 29, ROAD + 24); }
       for (let x = xA + 700; x < xB; x += 2300 + rnd() * 900) if (firm(x) && flatAt(x)) { const gy = -S.groundAt(x); [[0, 0], [23, 0], [46, 0], [11.5, 20], [34.5, 20], [23, 40]].forEach(([dx, dy], i) => { BK.put(new T3.CylinderGeometry(11, 11, 130, 8), i & 1 ? stumpM : logB, x + dx, gy + 11 + dy, -ROAD - 90, Math.PI / 2); BK.put(new T3.CylinderGeometry(8.5, 8.5, 1.5, 8), topM, x + dx, gy + 11 + dy, -ROAD - 24.5, Math.PI / 2); }); }
       // облака над дорогой (плывут двумя стаями) и тёплое солнце в дымке
-      const cloudM = new T3.MeshLambertMaterial({ color: q.C('#ffffff'), emissive: q.C('#9fb6c4'), fog: false });
+      const cloudM = new T3.MeshLambertMaterial({ color: q.C('#ffffff'), emissive: q.C(TX3 ? '#c9d6df' : '#9fb6c4'), fog: false });
       cloudsM = [0, 1].map((gi) => { for (let x = xA - 1500 + gi * 500; x < xB + 2500; x += 1000 + rnd() * 700) { const gy = -S.bedAt(clamp(x, xA, xB)) + 640 + rnd() * 520, z = -1500 - rnd() * 2600, sc = 1.6 + rnd() * 1.6; for (const [dx, dy, r] of [[0, 0, 60], [62, -8, 46], [-58, -10, 42], [22, 26, 44], [-24, 22, 36]]) { const g = new T3.IcosahedronGeometry(r * sc, 1); g.scale(1.25, 0.8, 1); BK.put(g, cloudM, x + dx * sc, gy + dy * sc, z); } } const m = BK.flush(lvlG)[0]; m.castShadow = false; m.frustumCulled = false; return { m, v: 9 + gi * 7 }; });
       { const cs = document.createElement('canvas'); cs.width = cs.height = 128; const g = cs.getContext('2d'), gr = g.createRadialGradient(64, 64, 4, 64, 64, 64); gr.addColorStop(0, 'rgba(255,250,225,1)'); gr.addColorStop(0.18, 'rgba(255,244,200,0.75)'); gr.addColorStop(0.5, 'rgba(255,236,170,0.22)'); gr.addColorStop(1, 'rgba(255,236,170,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
         sunM = new T3.Mesh(new T3.PlaneGeometry(2600, 2600), new T3.MeshBasicMaterial({ map: new T3.CanvasTexture(cs), transparent: true, depthWrite: false, fog: false, blending: T3.AdditiveBlending })); sunM.renderOrder = 0; sunM.frustumCulled = false; lvlG.add(sunM); }
@@ -524,7 +528,7 @@
     // груз — настоящие тела: лежит поперёк кузова, катается и вылетает. Один вид груза — два-три объекта на все штуки сразу
     const cargoI = {};
     function cargoMeshes(kind) {
-      const T3 = A.T, r = M.CARGO[kind].r, out = [], add = (geos, col) => { const m = new T3.InstancedMesh(merge(T3, geos), lam(col), 48); m.count = 0; m.frustumCulled = false; m.castShadow = true; A.scene.add(m); out.push(m); };
+      const T3 = A.T, r = M.CARGO[kind].r, out = [], add = (geos, col) => { const m = new T3.InstancedMesh(merge(T3, geos), RIG ? RIG.cargoMat(T3, A.C, kind, out.length) : lam(col), 48); m.count = 0; m.frustumCulled = false; m.castShadow = true; A.scene.add(m); out.push(m); };
       const cyl = (rad, len, seg, z = 0) => { const g = new T3.CylinderGeometry(rad, rad, len, seg); g.rotateX(Math.PI / 2); g.translate(0, 0, z); return g; }, disc = (rad, x, y, z, seg = 10) => { const g = new T3.CircleGeometry(rad, seg); g.translate(x, y, z); return g; };
       if (kind === 'melon') {
         add([new T3.SphereGeometry(r, 14, 10)], '#43a047');
@@ -569,6 +573,7 @@
       const kd = S.logs.length ? S.kind : ''; if (kd && !cargoI[kd]) cargoI[kd] = cargoMeshes(kd);
       for (const k in cargoI) for (const m of cargoI[k]) m.count = k === kd ? Math.min(26, S.logs.length) : 0;
       if (kd) { S.logs.forEach((q, i) => { if (i > 25) return; dum.position.set(q.b.x, -q.b.y, 0); dum.rotation.set(0, 0, -q.b.a); dum.scale.set(1, 1, 1); dum.updateMatrix(); for (const m of cargoI[kd]) m.setMatrixAt(i, dum.matrix); }); for (const m of cargoI[kd]) m.instanceMatrix.needsUpdate = true; }
+      RU.uMud.value += (S.dirt - RU.uMud.value) * Math.min(1, dt * 3); // грязь на новом грузовике — по высоте, плавно
       if (Math.abs(S.dirt - lastDirt) > 0.02) { lastDirt = S.dirt; const mc = A.C('#5b3d27'); for (const q of paint) q.m.color.copy(q.base).lerp(mc, S.dirt * 0.72); } // грязь налипает, вода смывает
       splat.forEach((m, i) => { m.visible = S.dirt > 0.18 + i * 0.26; });
       if (flagM) flagM.rotation.y = Math.sin(realT * 9) * 0.45 - clamp(tr.vx / 900, -0.6, 0.6);

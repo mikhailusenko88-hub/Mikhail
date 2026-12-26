@@ -259,7 +259,7 @@
       const round = rnd() < (P.round === undefined ? 0.42 : P.round), tc = P.tree[round ? 0 : 1], g1 = C(tc[0]), g2 = C(tc[1]), j = 0.9 + rnd() * 0.2;
       addGeo(A, GEO('trunk', () => new T.CylinderGeometry(7, 9, 50, 6)), x, y + 25 * s, z, s, s, s, C(P.tree[2]));
       if (round) { const ico = GEO('ico1', () => new T.IcosahedronGeometry(40, 1)); addGeoG(A, ico, x, y + 82 * s, z, s * j, s, s * j, g1, 0.62, 1.12); addGeoG(A, ico, x + 24 * s, y + 64 * s, z + 14 * s, s * 0.62, s * 0.62, s * 0.62, g2, 0.6, 1.1); }
-      else { const cone = GEO('cone9', () => new T.ConeGeometry(46, 64, 9)); for (let k = 0; k < 4; k++) { const f = 1 - 0.21 * k, c = k < 2 ? g1 : g2; addGeoG(A, cone, x, y + (66 + k * 34) * s, z, s * f * j, s * (0.9 + 0.05 * k), s * f * j, c, 0.55 + 0.05 * k, 1.05 + 0.04 * k); } }
+      else { const cone = GEO('cone10j', () => { const g = new T.ConeGeometry(46, 64, 10, 1); const p = g.attributes.position; for (let i = 0; i < p.count; i++) if (p.getY(i) < -31 && (Math.round(Math.atan2(p.getZ(i), p.getX(i)) / (Math.PI / 5)) & 1)) { p.setX(i, p.getX(i) * 0.78); p.setZ(i, p.getZ(i) * 0.78); } g.computeVertexNormals(); return g; }); for (let k = 0; k < 4; k++) { const f = 1 - 0.21 * k, c = k < 2 ? g1 : g2; addGeoG(A, cone, x, y + (66 + k * 34) * s, z, s * f * j, s * (0.9 + 0.05 * k), s * f * j, c, 0.55 + 0.05 * k, 1.05 + 0.04 * k); } }
       return;
     }
     const round = rnd() < (P.round === undefined ? 0.42 : P.round), tc = P.tree[round ? 0 : 1], g1 = C(tc[0]), g2 = C(tc[1]);
