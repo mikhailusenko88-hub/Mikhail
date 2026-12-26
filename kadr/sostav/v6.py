@@ -1164,7 +1164,7 @@ elif N in ('80', '80b'):   # 19.12.2026 «двое»: солнечная ком�
                  dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .80)), bottom=float(os.environ.get('V6_RB', 1.00)), h=float(os.environ.get('V6_RH', .78)), dx=.04, dy=.04, minh=.86, rot=4, ff=.5)]
         order = ['OBJ', 'Рон', 'Барсик']
     rim = (255, 226, 180); rk = .55; SPX = (.62, .20) if not ALT else (.56, .22)
-elif N in ('74n', '87'):   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
+elif N == '74n':   # 16.12.2026: новогодняя стала серией 74 (номера — по порядку выхода), раньше была 64   # «один крупно» (Новый год): синяя новогодняя ночь, салют, слева огромные часы в золотом сиянии, Барсик крупно справа смеётся, позади наряженная ёлка, Топа маленький слева
     # на языках: python3 yazyki.py 64 64c
     SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 74', os.environ.get('V6_LINES', 'ГДЕ НОВЫЙ ГОД РАНЬШЕ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
     wide_banner(); snow = True
@@ -1332,6 +1332,39 @@ elif N == 'sb-rn':   # 25.12.2026 сборник «Рождество и Нов�
              dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .17)), bottom=1.02, h=float(os.environ.get('V6_RH', .62)), dx=.03, dy=.04, minh=.85, rot=3)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 226, 190); rk = .55
     SPX = (HX, HB - HH * .95)
+elif N == '87':   # 26.12.2026 «двое» (Первая звезда, 06.01): зимний вечер, небо густо-синее → фиолетовое → розово-золотой закат; вверху по центру одна большая первая звезда в тёплом сиянии с лучами, рядом крошечные бледные; Рон крупно слева ликует, Барсик крупно справа смеётся, между ними внизу тёплый фонарик; надпись во всю ширину. Запуск: python3 v6.py 87 el/87 out/87.jpg
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 87', os.environ.get('V6_LINES', 'ПЕРВАЯ ЗВЕЗДА?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_evening', 'winter_day') if has(k)), zoom=(0.62, 0.36, 1.34), sky=False, sun=None, blur=2.8)
+    sky(cv, [(12, 16, 84), (34, 34, 138), (92, 48, 166), (196, 84, 160), (255, 150, 120), (255, 200, 110)], h0=.62, a0=255)
+    L = A.layer(); d = ImageDraw.Draw(L)   # вверху — ещё гуще: ёлки и дымка не спорят со звездой
+    for y in range(0, int(BH * .55), 3): t = y / (BH * .55); d.rectangle([0, y, BW, y + 3], fill=(14, 16, 82, int(170 * (1 - t) ** 1.3)))
+    cv.alpha_composite(L)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — сиреневый, не белое на белом
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(112, 88, 200, int(75 + 65 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    SX, SY, SH = float(os.environ.get('V6_SX', .50)), float(os.environ.get('V6_SY', .27)), float(os.environ.get('V6_SH', .30))
+    L = A.layer(); d = ImageDraw.Draw(L); rnd = random.Random(87)   # крошечные бледные звёздочки
+    for (x, y) in ((.29, .10), (.37, .30), (.335, .46), (.64, .09), (.69, .25), (.62, .44), (.24, .04), (.73, .05)):
+        r = S * rnd.uniform(2.2, 3.8); d.ellipse([x * BW - r, y * BH - r, x * BW + r, y * BH + r], fill=(235, 236, 255, rnd.randint(150, 215)))
+    cv.alpha_composite(L)
+    glow(cv, SX, SY, .32, col=(255, 176, 110), a=105, soft=50); glow(cv, SX, SY, .21, col=(255, 224, 135), a=225, soft=32); glow(cv, SX, SY, .14, col=(255, 250, 220), a=255, soft=20)
+    L = A.layer(); d = ImageDraw.Draw(L); px, py = SX * BW, SY * BH   # 8 лучей: 4 длинных и 4 коротких
+    for k in range(8):
+        a_ = math.pi * k / 4; ln = BH * ((.27 if k == 6 else .22 if k == 2 else .26) if k % 2 == 0 else .18); w = BH * (.022 if k % 2 == 0 else .015)
+        d.polygon([(px + math.cos(a_) * ln, py + math.sin(a_) * ln), (px - math.sin(a_) * w, py + math.cos(a_) * w), (px + math.sin(a_) * w, py - math.cos(a_) * w)], fill=(255, 244, 190, 250))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(5 * S))); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(1 * S)))
+    L = A.layer(); ImageDraw.Draw(L).ellipse([BW * .455, BH * .725, BW * .545, BH * .765], fill=(60, 30, 110, 150)); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(5 * S)))   # тень под фонарём
+    obj = A.layer()
+    paste_h(obj, os.path.join(el, 'v_star_GLAVNOE.png'), SH, SX, SY + SH * .52, rot=0, bri=1.30, sat=1.15)
+    LX, LY = .50, .745; glow(cv, LX, LY - .09, .17, col=(255, 180, 80), a=225)
+    paste_h(obj, os.path.join(el, 'v_lantern.png'), .22, LX, LY, rot=3, bri=1.25, sat=1.25)
+    G = A.layer(); d = ImageDraw.Draw(G)
+    for (rr, a) in ((.04, 90), (.026, 160), (.013, 240)): d.ellipse([(LX - rr * .6) * BW, (LY - .075 - rr) * BH, (LX + rr * .6) * BW, (LY - .075 + rr) * BH], fill=(255, 220, 130, a))
+    obj.alpha_composite(G.filter(ImageFilter.GaussianBlur(6 * S)))
+    items = [dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .19)), bottom=1.04, h=float(os.environ.get('V6_RH', .86)), dx=.04, dy=.03, minh=.86, rot=3),
+             dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .82)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .88)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
+    order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 206, 160); rk = .55; SPX = (SX, SY)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
