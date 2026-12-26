@@ -1,0 +1,250 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Барсик и Рон"
+ ],
+ "file": {
+  "mb": 455.0,
+  "dur": 577.74,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 577.24,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg",
+   "list_04.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 577,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 150.2
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 3.2,
+  "peak_db": -1.1,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.2,
+  "lines": 145,
+  "by_hero": {
+   "Рон": 95.3,
+   "Барсик": 98.5,
+   "Пик": 96.1,
+   "Филя": 99.1,
+   "Топа": 98.8
+  },
+  "worst": []
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 218.0,
+   "range_st": 4.6,
+   "hnr": 14.2,
+   "jitter": 2.2,
+   "shimmer": 8.3,
+   "F1": 445.0,
+   "F2": 2092.0,
+   "F3": 3229.0,
+   "bright": -14.7,
+   "air": -16.5,
+   "cog": 626.0,
+   "rate": 5.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.5
+  },
+  "Пик": {
+   "f0": 349.0,
+   "range_st": 8.5,
+   "hnr": 13.1,
+   "jitter": 1.9,
+   "shimmer": 8.5,
+   "F1": 642.0,
+   "F2": 2039.0,
+   "F3": 3416.0,
+   "bright": -15.8,
+   "air": -19.6,
+   "cog": 880.0,
+   "rate": 5.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 96.1
+  },
+  "Рон": {
+   "f0": 237.0,
+   "range_st": 7.8,
+   "hnr": 12.5,
+   "jitter": 2.0,
+   "shimmer": 8.0,
+   "F1": 470.0,
+   "F2": 1960.0,
+   "F3": 3629.0,
+   "bright": -11.4,
+   "air": -12.9,
+   "cog": 1120.0,
+   "rate": 4.5,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 95.3
+  },
+  "Топа": {
+   "f0": 156.0,
+   "range_st": 5.4,
+   "hnr": 11.3,
+   "jitter": 2.9,
+   "shimmer": 9.7,
+   "F1": 446.0,
+   "F2": 2064.0,
+   "F3": 3377.0,
+   "bright": -15.5,
+   "air": -21.2,
+   "cog": 565.0,
+   "rate": 3.9,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 3.8,
+   "why": [
+    "немного шумный тембр",
+    "дрожит высота"
+   ],
+   "clear_pct": 98.8
+  },
+  "Филя": {
+   "f0": 301.0,
+   "range_st": 6.0,
+   "hnr": 14.3,
+   "jitter": 1.6,
+   "shimmer": 7.7,
+   "F1": 519.0,
+   "F2": 2097.0,
+   "F3": 3354.0,
+   "bright": -14.1,
+   "air": -19.4,
+   "cog": 737.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 99.1
+  }
+ },
+ "voices_close": [
+  [
+   "Барсик",
+   "Рон",
+   1.4
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 62,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 235,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Барсик": 4.2,
+   "Рон": 2.8,
+   "Филя": 2.1,
+   "Пик": 1.4,
+   "Топа": 2.1
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4863,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 577.2409090909091,
+   "video": "video/Кот Барсик - 87. Первая звезда!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "dfbb2e3",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 18.6,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 10,
+    "e": 136,
+    "b": 4,
+    "w": 1,
+    "n": 14430,
+    "at": 14430,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 2,
+   "ttsFail": 0,
+   "voice": 160,
+   "voiceFail": 0,
+   "voiceSec": 105,
+   "ttsSec": 1,
+   "frames": 15119,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.2,
+   "lufs_out": -15.2,
+   "gain_db": 9.7
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 87,
+   "title": "Первая звезда?!",
+   "scenes": 7,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
