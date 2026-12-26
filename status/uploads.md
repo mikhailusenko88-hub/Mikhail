@@ -32,3 +32,4 @@
 | 2026-12-25 | 3 | №32 | kg_group_kudalar | https://youtube.com/shorts/icGua8NJdOI | public |
 | 2026-12-26 | 1 | №33 | kg_apa_manty | https://youtube.com/shorts/-fID9ryOcD8 | public |
 | 2026-12-26 | 2 | №34 | kg_kuyo_balyk | https://youtube.com/shorts/NQ-5SOGpnE8 | public |
+| 2026-12-26 | 3 | №35 | kg_eje_baldar | https://youtube.com/shorts/JcO-gC4ZdGU | public |
