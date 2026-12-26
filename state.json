@@ -19,7 +19,8 @@
   "tr_grup_test",
   "tr_babaanne_sarma",
   "tr_es_anahtar",
-  "tr_baba_isik"
+  "tr_baba_isik",
+  "tr_kayinvalide_kedi"
  ],
  "history": [
   {
@@ -221,6 +222,16 @@
    "title": "Babam: «Odadan çıkarken ışığı kapat» 😂 Babamla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-26 17:21 МСК"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 3,
+   "key": "tr_kayinvalide_kedi",
+   "no": 21,
+   "link": "https://youtube.com/shorts/SyYczqfoO5E",
+   "title": "Kayınvalidem: «Komşunun gelini bebek bekliyormuş» 🙈 Gelin ve Kayınvalide #shorts",
+   "pl": true,
+   "at": "2026-12-26 20:22 МСК"
   }
  ]
 }
