@@ -15,3 +15,4 @@
 | 2026-12-25 | 1 | №15 | tj_aka_dekan | https://youtube.com/shorts/n-o8l53GLt8 | public |
 | 2026-12-25 | 2 | №16 | tj_hushdoman_tiktok | https://youtube.com/shorts/q44rTlDhTiQ | public |
 | 2026-12-25 | 3 | №17 | tj_ocha_bozor | https://youtube.com/shorts/lKNpxmyl1Os | public |
+| 2026-12-26 | 1 | №18 | tj_bobo_voice | https://youtube.com/shorts/Tu6oVs5-XVo | public |
