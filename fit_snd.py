@@ -97,6 +97,13 @@ for rep in (0, 1):
             put(note(m, 0.30, ring=1.6, kind="glass"), t + 0.004, pan * 0.5)
             put(click(0.05, 4200, 0.015), t + 8 / FPS, pan)
             put(note(m + 12, 0.05, ring=0.6, kind="glass"), t + 8 / FPS, pan * 0.5)
+            if i == EV["n"] - 1:                        # коробка полная — тихий аккорд и искорки на время переезда камеры
+                for dm, v in ((0, 0.10), (4, 0.08), (7, 0.08), (12, 0.06)):
+                    put(note(72 + dm, v, ring=2.0, kind="glass"), t + 0.30 + dm * 0.004, 0.0)
+                srng = np.random.default_rng(88)
+                for j in range(7):
+                    put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.03, 0.06)), ring=1.0, kind="glass"),
+                        t + 0.6 + j * 0.24 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
         elif MODE == "digits":                          # золотая цифра встала в прорезь: короткий «вжик» вращения, металлический щелчок, нота
             put(slide(0.03, 0.45), t - 0.48, pan)
             put(thud(0.30, 120, 0.12), t, pan)
@@ -105,6 +112,10 @@ for rep in (0, 1):
             if i == EV["n"] - 1:                        # последняя цифра — аккорд
                 for dm, v in ((0, 0.16), (4, 0.13), (7, 0.13), (12, 0.10)):
                     put(note(60 + dm + 12, v, ring=2.2, kind="glass"), t + 0.06 + dm * 0.004, 0.0)
+                srng = np.random.default_rng(2027)          # искорки после аккорда (одинаковые в обоих кругах)
+                for j in range(9):
+                    put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.035, 0.07)), ring=1.0, kind="glass"),
+                        t + 0.45 + j * 0.22 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
         else:
             put(thud(0.35, 140, 0.12), t, pan)
             put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)

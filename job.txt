@@ -1,13 +1,25 @@
-# 2026-12-26 22:55 МСК — чистовые: золотые цифры «20/27» perfect fit (ffd01–12), 900×1600, 12 сэмплов
-ffd01 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=1-20
-ffd02 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=21-40
-ffd03 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=41-60
-ffd04 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=61-80
-ffd05 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=81-100
-ffd06 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=101-120
-ffd07 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=121-140
-ffd08 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=141-160
-ffd09 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=161-180
-ffd10 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=181-200
-ffd11 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=201-220
-ffd12 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 range=221-240
+# 2026-12-26 22:50 МСК — чистовые: ёлочные шары в коробку (ffo01–12) и золотые «20/27» (ffe01–12; ffd отменены — блок поднят выше и дальше от кнопок Shorts), 900×1600, 12 сэмплов
+ffo01 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=1-20
+ffo02 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=21-40
+ffo03 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=41-60
+ffo04 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=61-80
+ffo05 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=81-100
+ffo06 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=101-120
+ffo07 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=121-140
+ffo08 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=141-160
+ffo09 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=161-180
+ffo10 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=181-200
+ffo11 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=201-220
+ffo12 py=fit2.py mode=orn res=900x1600 samples=12 noise=0.05 rpow=8 bpow=15 ty0=-0.04 range=221-240
+ffe01 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=1-20
+ffe02 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=21-40
+ffe03 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=41-60
+ffe04 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=61-80
+ffe05 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=81-100
+ffe06 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=101-120
+ffe07 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=121-140
+ffe08 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=141-160
+ffe09 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=161-180
+ffe10 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=181-200
+ffe11 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=201-220
+ffe12 py=fit2.py mode=digits res=900x1600 samples=12 noise=0.05 rpow=3 grough=0.25 kpow=150 ty0=-0.05 dist=0.92 range=221-240
