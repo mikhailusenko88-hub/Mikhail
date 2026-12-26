@@ -1,20 +1,68 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "320",
- "videos": "132",
+ "subs": "324",
+ "videos": "134",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 83
+   "n": 84
   },
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 84
+   "n": 86
   }
  ],
  "last": [
+  {
+   "id": "JznrPwMVEO0",
+   "title": "⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76",
+   "published": "2026-12-26T00:00:25Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M44S",
+   "views": 477,
+   "likes": 1
+  },
+  {
+   "id": "fTfo6L1BLtM",
+   "title": "Кто свистит на кухне?! 🐱 Кот Барсик | 75 серия #shorts",
+   "published": "2026-12-25T15:00:33Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT32S",
+   "views": 14,
+   "likes": 2
+  },
+  {
+   "id": "UJd7_5d-pVg",
+   "title": "👣 ЧЬИ СЛЕДЫ НА СНЕГУ?! Кто скачет крестиками | Кот Барсик | Новая серия 86",
+   "published": "2026-12-25T14:04:04Z",
+   "privacy": "private",
+   "publishAt": "2027-01-05T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT6M2S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "RMzT1Xqzp6k",
+   "title": "⏰ ЧАСЫ ТИКАЮТ?! Кто живёт внутри часов | Кот Барсик | Новая серия 85",
+   "published": "2026-12-25T14:03:01Z",
+   "privacy": "private",
+   "publishAt": "2027-01-04T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT6M",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "ZR-J8SbLfck",
    "title": "🫖 КТО СВИСТИТ НА КУХНЕ?! Барсик и друзья ловят свистуна | Кот Барсик | Новая серия 75",
@@ -24,8 +72,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
-   "views": 0,
-   "likes": 0
+   "views": 1408,
+   "likes": 4
   },
   {
    "id": "mS4wwU3s_M8",
@@ -36,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT11M2S",
-   "views": 0,
+   "views": 1,
    "likes": 0
   },
   {
@@ -60,8 +108,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 13,
-   "likes": 0
+   "views": 23,
+   "likes": 1
   },
   {
    "id": "lwgBgCXvWqE",
@@ -96,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M49S",
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   {
@@ -108,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M45S",
-   "views": 2281,
+   "views": 2368,
    "likes": 5
   },
   {
@@ -120,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M42S",
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   {
@@ -168,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M52S",
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   {
@@ -180,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M9S",
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   {
@@ -192,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 42,
+   "views": 54,
    "likes": 0
   },
   {
@@ -206,54 +254,6 @@
    "dur": "PT8M27S",
    "views": 0,
    "likes": 0
-  },
-  {
-   "id": "2Dn0zuJgnbc",
-   "title": "🍞 ЖИВОТ БУРЧИТ?! Кто урчит в животе | Кот Барсик | Новая серия 66",
-   "published": "2026-12-20T06:30:02Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M35S",
-   "views": 9,
-   "likes": 0
-  },
-  {
-   "id": "u6Urgp57uI8",
-   "title": "🐱 БАРСИК ЗАВОДНОЙ?! Как мурлычут кошки | Кот Барсик | Новая серия 65",
-   "published": "2026-12-20T00:01:00Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M38S",
-   "views": 2738,
-   "likes": 4
-  },
-  {
-   "id": "SlZLejJc4P4",
-   "title": "🍦 СНЕЖНОЕ МОРОЖЕНОЕ?! Можно ли есть снег | Кот Барсик | Новая серия 64",
-   "published": "2026-12-19T06:30:30Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M16S",
-   "views": 4,
-   "likes": 0
-  },
-  {
-   "id": "CyxnYeujQpk",
-   "title": "🐱 КОТ БАРСИК — 3 серии подряд! Зайчик-невидимка, луна и рассыпчатый снежок | Мультики для детей",
-   "published": "2026-12-19T03:00:08Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT24M36S",
-   "views": 8,
-   "likes": 1
   }
  ]
 }
