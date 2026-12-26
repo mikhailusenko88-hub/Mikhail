@@ -55,7 +55,8 @@
   "en_p_sneakers",
   "en_p_test_95",
   "en_dad_venmo",
-  "en_p_emma"
+  "en_p_emma",
+  "en_p_sick_day"
  ],
  "history": [
   {
@@ -455,6 +456,14 @@
    "key": "en_p_emma",
    "link": "https://youtube.com/shorts/fGmnA0BehvQ",
    "at": "2026-12-26 00:21",
+   "fmt": "en_split"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 1,
+   "key": "en_p_sick_day",
+   "link": "https://youtube.com/shorts/4ZvaRmHMpSc",
+   "at": "2026-12-26 04:14",
    "fmt": "en_split"
   }
  ]
