@@ -30,7 +30,11 @@ for n, u in enumerate(urls, 1):
         code = r.status
         hdrs = ''.join(f'{k}: {v}\n' for k, v in r.headers.items())
     except urllib.error.HTTPError as e:
-        b, code = e.read(200000).decode('utf-8', 'replace'), e.code
+        try:   # тело ответа с ошибкой тоже может зависнуть (26.12: тайм-аут чтения ронял весь прогон)
+            b = e.read(200000).decode('utf-8', 'replace')
+        except Exception as e2:
+            b = f'тело ответа не прочитано: {e2}'
+        code = e.code
         hdrs = ''.join(f'{k}: {v}\n' for k, v in e.headers.items())
     except Exception as e:
         b, code, hdrs = '', f'ошибка: {e}', ''
