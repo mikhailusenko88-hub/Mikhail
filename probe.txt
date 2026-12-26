@@ -1,4 +1,5 @@
-# 2026-12-25 05:10 МСК — H91 perfect fit v6: мрамор с тонкими жилками (исправлен градиент в белое)
-pft6 py=fit2.py mode=tiles frames=120 res=540x960 samples=12 noise=0.05
-pfg6 py=fit2.py mode=gifts frames=120 res=540x960 samples=12 noise=0.05
-pfc6 py=fit2.py mode=cake frames=120 res=540x960 samples=12 noise=0.05
+# 2026-12-26 21:50 МСК — новогодние петли perfect fit: ёлочные шары в коробку (orn), золотые «20/27» в прорези (digits)
+pfo1 py=fit2.py mode=orn frames=50,124,190 res=540x960 samples=12 noise=0.05
+pfo2 py=fit2.py mode=orn frames=124 res=540x960 samples=12 noise=0.05 dist=0.74 pitch_deg=58 rpow=50
+pfd1 py=fit2.py mode=digits frames=58,120,190 res=540x960 samples=12 noise=0.05
+pfd2 py=fit2.py mode=digits frames=120 res=540x960 samples=12 noise=0.05 rpow=30 dist=0.8

@@ -3,7 +3,9 @@
 дыры позади уже закрыты, впереди ещё пустые — последний кадр стыкуется с первым.
 mode=tiles  — 8 стеклянных плиток въезжают с боков и падают в паз;
 mode=gifts  — 6 коробок-подарков падают сверху в гнёзда;
-mode=cake   — 6 кусочков торта падают сверху в противень.
+mode=cake   — 6 кусочков торта падают сверху в противень;
+mode=orn    — 8 стеклянных ёлочных шаров падают в коробку с золотыми перегородками (26.12, к Новому году);
+mode=digits — золотые цифры «20 / 27» падают с поворотом в прорези той же формы в чёрном мраморе (26.12).
 blender -b -P fit2.py -- name=N mode=tiles [frames=…|range=S-E] [res=1080x1920] [samples=16]
 """
 import json
@@ -153,6 +155,12 @@ if MODE == "tiles":
 elif MODE == "gifts":
     HW, HD, DEP = 0.17, 0.25, 0.06
     NX, NY = 2, 3
+elif MODE == "orn":                         # ячейка = диаметр шара
+    HW, HD, DEP = 0.17, 0.34, 0.045
+    NX, NY = 2, 4
+elif MODE == "digits":                      # блок 2×2 цифры
+    HW, HD, DEP = 0.30, 0.40, 0.03
+    NX, NY = 2, 2
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
@@ -168,6 +176,12 @@ if MODE == "tiles":
 elif MODE == "gifts":
     m_floor = marble("floor", (0.02, 0.09, 0.05), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)   # тёмно-зелёный мрамор с тонкими золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
+elif MODE == "orn":
+    m_floor = marble("floor", (0.012, 0.022, 0.065), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)  # тёмно-синий мрамор с золотом
+    m_pit = mat("pit", (0.72, 0.58, 0.40), rough=0.6)[0]                                       # шампань-атлас внутри коробки
+elif MODE == "digits":
+    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.85, 0.65, 0.28), scale=2.5, rough=0.25, w=0.010)  # чёрный мрамор с золотом
+    m_pit = mat("pit", (0.40, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат в прорезях
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
     m_pit = mat("pit", (0.05, 0.05, 0.055), rough=0.6)[0]                                       # противень — тёмный
@@ -177,12 +191,100 @@ segs = []
 for k in KS:                                 # пол собирается полосами вокруг дыр (без булевых операций)
     yc = k * P
     segs.append((yc + HD / 2, yc + P - HD / 2, -WF / 2, WF / 2))          # между дырами — во всю ширину
+    if MODE == "digits":
+        continue                              # у цифр полоса с прорезями — отдельно, булевой разностью
     segs.append((yc - HD / 2, yc + HD / 2, -WF / 2, -HW / 2))             # слева от дыры
     segs.append((yc - HD / 2, yc + HD / 2, HW / 2, WF / 2))               # справа
 for i, (y0, y1, x0, x1) in enumerate(segs):
     box(f"fl{i}", (x1 - x0, y1 - y0, TH), ((x0 + x1) / 2, (y0 + y1) / 2, -TH / 2), m_floor, bevel=0)
 for k in KS:                                 # дно дыры
     box(f"pit{k}", (HW, HD, 0.004), (0, k * P, -DEP - 0.002), m_pit, bevel=0)
+
+# ---------------- цифры: меши из текста ----------------
+FONT = None
+DIG = {}
+if MODE == "digits":
+    for fp in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+               "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf"):
+        if os.path.exists(fp):
+            FONT = bpy.data.fonts.load(fp)
+            break
+    print("шрифт:", FONT.filepath if FONT else "встроенный", flush=True)
+
+    def text_mesh(ch, size, extrude, offset=0.0, bevel=0.0):
+        cu = bpy.data.curves.new("txt", "FONT")
+        cu.body = ch
+        if FONT:
+            cu.font = FONT
+        cu.size = size
+        cu.extrude = extrude
+        cu.offset = offset
+        cu.bevel_depth = bevel
+        cu.bevel_resolution = 2
+        cu.resolution_u = 16
+        try:
+            cu.fill_mode = "BOTH"
+        except Exception:
+            pass
+        ob = bpy.data.objects.new("txt", cu)
+        sc.collection.objects.link(ob)
+        dg = bpy.context.evaluated_depsgraph_get()
+        me = bpy.data.meshes.new_from_object(ob.evaluated_get(dg))
+        bpy.data.objects.remove(ob, do_unlink=True)
+        return me
+
+    def bbox(me):
+        xs = [v.co.x for v in me.vertices]
+        ys = [v.co.y for v in me.vertices]
+        return min(xs), max(xs), min(ys), max(ys)
+
+    DH = float(A.get("dh", "0.16"))           # высота цифры
+    _r = text_mesh("0", 1.0, 0.0)
+    x0_, x1_, y0_, y1_ = bbox(_r)
+    FS = DH / (y1_ - y0_)
+    BEV = 0.0012
+    for ch in "027":
+        ref = text_mesh(ch, FS, 0.0)
+        a0, a1, b0, b1 = bbox(ref)
+        cx_, cy_ = (a0 + a1) / 2, (b0 + b1) / 2
+        piece = text_mesh(ch, FS, DEP / 2 - BEV, offset=-BEV, bevel=BEV)
+        cut = text_mesh(ch, FS, 0.05, offset=0.0012)
+        for me in (piece, cut):
+            for v in me.vertices:
+                v.co.x -= cx_
+                v.co.y -= cy_
+        for pg in piece.polygons:
+            pg.use_smooth = False
+        DIG[ch] = (piece, cut)
+    CHARS = {(0, 1): "2", (1, 1): "0", (0, 0): "2", (1, 0): "7"}
+    for k in KS:                              # полоса с прорезями: брусок минус четыре цифры
+        yc = k * P
+        reg = box(f"reg{k}", (WF, HD, TH), (0, yc, -TH / 2), m_floor, bevel=0)
+        for (ix, iy), ch in CHARS.items():
+            x = -HW / 2 + (HW / NX) * (ix + 0.5)
+            y = yc - HD / 2 + (HD / NY) * (iy + 0.5)
+            co = bpy.data.objects.new(f"cut{k}_{ix}{iy}", DIG[ch][1])
+            sc.collection.objects.link(co)
+            co.location = (x, y, 0.0)
+            co.hide_render = True
+            co.display_type = "WIRE"
+            md = reg.modifiers.new(f"b{ix}{iy}", "BOOLEAN")
+            md.operation = "DIFFERENCE"
+            md.solver = "EXACT"
+            md.object = co
+
+# ---------------- коробка для шаров: золотые перегородки ----------------
+if MODE == "orn":
+    m_wall = mat("wall", (1.0, 0.75, 0.30), rough=0.25, metal=1.0)[0]
+    WT = 0.003
+    for k in KS:
+        yc = k * P
+        for j in range(1, NX):                # вдоль y
+            x = -HW / 2 + HW / NX * j
+            box(f"wy{k}_{j}", (WT, HD, DEP - 0.006), (x, yc, -DEP / 2 - 0.003), m_wall, bevel=0.0008, segs=2)
+        for j in range(1, NY):                # вдоль x
+            y = yc - HD / 2 + HD / NY * j
+            box(f"wx{k}_{j}", (HW, WT, DEP - 0.006), (0, y, -DEP / 2 - 0.003), m_wall, bevel=0.0008, segs=2)
 bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0, -TH - 0.001))
 bpy.context.active_object.data.materials.append(mat("under", (0.02, 0.02, 0.02), rough=0.9)[0])
 
@@ -193,14 +295,27 @@ for iy in reversed(range(NY)):
     for ix in range(NX):
         cells.append((ix, iy))
 N = len(cells)
-t_first, t_step = float(A.get("t0", "0.75")), float(A.get("step", str(6.4 / N)))
+t_first, t_step = float(A.get("t0", "0.75")), float(A.get("step", {"orn": "0.72", "digits": "1.35"}.get(MODE, str(6.4 / N))))
 TIMES = [round((t_first + i * t_step) * FPS) for i in range(N)]    # кадр «посадки» каждого кусочка
 PAL = {
     "tiles": [(0.95, 0.15, 0.20), (1.0, 0.45, 0.05), (1.0, 0.80, 0.10), (0.25, 0.80, 0.25),
               (0.10, 0.70, 0.75), (0.15, 0.35, 0.95), (0.50, 0.20, 0.90), (0.95, 0.30, 0.65)],
     "gifts": [(0.80, 0.04, 0.06), (0.95, 0.70, 0.20), (0.06, 0.40, 0.18), (0.12, 0.25, 0.70), (0.95, 0.95, 0.95), (0.60, 0.08, 0.35)],
     "cake": [(0.40, 0.20, 0.08), (0.95, 0.75, 0.80), (0.98, 0.95, 0.85), (0.55, 0.85, 0.55), (0.95, 0.85, 0.40), (0.60, 0.35, 0.65)],
+    "orn": [(0.62, 0.012, 0.02)] * 8,
+    "digits": [(1.0, 0.74, 0.32)] * 4,
 }[MODE]
+# ёлочные шары: (основа, металл основы, узор, металл узора, рисунок) — как LOOKS в ornament.py
+ORN_LOOKS = [
+    ((0.62, 0.012, 0.02), 0.55, (1.0, 0.68, 0.18), 0.85, "bands"),     # красный с золотыми поясками
+    ((0.80, 0.42, 0.05), 0.70, (0.60, 0.008, 0.03), 0.30, "swirl"),    # золото с рубиновой спиралью
+    ((0.008, 0.26, 0.07), 0.60, (1.0, 0.68, 0.18), 0.60, "equator"),   # изумруд с золотым поясом
+    ((0.010, 0.040, 0.42), 0.60, (0.92, 0.93, 0.96), 1.0, "swirl"),    # сапфир с серебром
+    ((0.92, 0.42, 0.40), 0.35, (0.95, 0.93, 0.90), 0.0, "bands"),      # розовое золото с белым
+    ((0.80, 0.80, 0.83), 0.25, (1.0, 0.68, 0.18), 0.85, "equator"),    # жемчуг с золотом
+    ((0.22, 0.03, 0.55), 0.55, (1.0, 0.68, 0.18), 0.85, "swirl"),      # фиолетовый с золотом
+    ((0.30, 0.55, 0.92), 0.60, (0.95, 0.95, 0.97), 0.0, "bands"),      # морозно-голубой с белым
+]
 mats = {}
 
 
@@ -210,11 +325,79 @@ def piece_mat(i):
     c = PAL[i % len(PAL)]
     if MODE == "tiles":
         m = mat(f"glass{i}", c, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=0.25)[0]
+    elif MODE == "orn":
+        m = orn_mat(i)
+    elif MODE == "digits":
+        m = mat(f"goldd{i}", c, rough=0.13, metal=1.0, coat=0.3)[0]
     elif MODE == "gifts":
         m = mat(f"paper{i}", c, rough=0.35, coat=0.4)[0]
     else:
         m = cake_mat(i, c)
     mats[i] = m
+    return m
+
+
+def orn_mat(i):
+    """глянцевый шар + узор по направлению точки на сфере (Object-координаты — узор едет вместе с шаром)"""
+    base, bm, pat, pm, kind = ORN_LOOKS[i % len(ORN_LOOKS)]
+    m = bpy.data.materials.new(f"orn{i}")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.remove(nt.nodes["Principled BSDF"])
+    out = nt.nodes["Material Output"]
+
+    def bsdf(rgb, metal):
+        b = nt.nodes.new("ShaderNodeBsdfPrincipled")
+        b.inputs["Base Color"].default_value = (*rgb, 1)
+        b.inputs["Metallic"].default_value = metal
+        b.inputs["Roughness"].default_value = 0.12 if metal < 0.9 else 0.16
+        b.inputs["Coat Weight"].default_value = 1.0
+        b.inputs["Coat Roughness"].default_value = 0.03
+        return b
+
+    def mth(op, a, b=None):
+        n = nt.nodes.new("ShaderNodeMath")
+        n.operation = op
+        for j, x in enumerate((a, b)):
+            if x is None:
+                continue
+            if isinstance(x, (int, float)):
+                n.inputs[j].default_value = x
+            else:
+                nt.links.new(x, n.inputs[j])
+        return n.outputs[0]
+
+    def smooth(x, lo, hi):
+        n = nt.nodes.new("ShaderNodeMapRange")
+        n.interpolation_type = "SMOOTHSTEP"
+        nt.links.new(x, n.inputs["Value"])
+        n.inputs["From Min"].default_value = lo
+        n.inputs["From Max"].default_value = hi
+        return n.outputs["Result"]
+
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nv = nt.nodes.new("ShaderNodeVectorMath")
+    nv.operation = "NORMALIZE"
+    nt.links.new(tc.outputs["Object"], nv.inputs[0])
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(nv.outputs["Vector"], sp.inputs[0])
+    X, Y, Z = sp.outputs["X"], sp.outputs["Y"], sp.outputs["Z"]
+    if kind == "swirl":
+        ang = mth("ARCTAN2", Y, X)
+        v = mth("SINE", mth("ADD", mth("MULTIPLY", ang, 6.0), mth("MULTIPLY", Z, 5.5)))
+        mk = smooth(v, 0.55, 0.68)
+    elif kind == "bands":
+        v = mth("ABSOLUTE", mth("SINE", mth("MULTIPLY", Z, 7.0)))
+        mk = smooth(v, 0.84, 0.90)
+    else:                                     # equator: широкий пояс + две тонкие линии
+        az = mth("ABSOLUTE", Z)
+        mk = mth("MAXIMUM", mth("SUBTRACT", 1.0, smooth(az, 0.20, 0.23)),
+                 mth("SUBTRACT", 1.0, smooth(mth("ABSOLUTE", mth("SUBTRACT", az, 0.34)), 0.02, 0.035)))
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(mk, mx.inputs[0])
+    nt.links.new(bsdf(base, bm).outputs[0], mx.inputs[1])
+    nt.links.new(bsdf(pat, pm).outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
     return m
 
 
@@ -265,6 +448,34 @@ def make_piece(k, i, ix, iy):
     if MODE == "tiles":
         o = box(f"p{k}_{i}", (sx, sy, DEP), (x, y, zf), m, bevel=0.0015)
         return o, (x, y, zf)
+    if MODE == "digits":
+        ch = CHARS[(ix, iy)]
+        o = bpy.data.objects.new(f"p{k}_{i}", DIG[ch][0])
+        sc.collection.objects.link(o)
+        if not o.data.materials:
+            o.data.materials.append(m)
+        o.location = (x, y, zf)
+        return o, (x, y, zf)
+    if MODE == "orn":                         # шар во всю ячейку + колпачок с петелькой
+        r = min(cw, cd) / 2 - 0.0035
+        zf = -DEP + r
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=64, ring_count=32, radius=r, location=(x, y, zf))
+        o = bpy.context.active_object
+        o.name = f"p{k}_{i}"
+        bpy.ops.object.shade_smooth()
+        o.data.materials.append(m)
+        bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=r * 0.33, depth=r * 0.42, location=(x, y, zf + r * 0.98))
+        cap = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        cap.data.materials.append(m_gold)
+        bpy.ops.mesh.primitive_torus_add(major_radius=r * 0.16, minor_radius=r * 0.035, location=(x, y, zf + r * 1.32),
+                                         rotation=(math.radians(90), 0, 0))
+        lp = bpy.context.active_object
+        lp.data.materials.append(m_gold)
+        for c in (cap, lp):
+            c.parent = o
+            c.matrix_parent_inverse = o.matrix_world.inverted()
+        return o, (x, y, zf)
     o = box(f"p{k}_{i}", (sx, sy, DEP), (x, y, zf), m, bevel=0.003 if MODE == "gifts" else 0.004)
     if MODE == "gifts":                       # лента крестом и бант
         r1 = box(f"r{k}_{i}a", (sx + 0.001, 0.012, DEP + 0.001), (x, y, zf), m_gold, bevel=0.001)
@@ -313,6 +524,49 @@ for k in KS:
             for f, xx, zz in keys:
                 o.location = (xx, y, zz)
                 o.keyframe_insert("location", frame=f)
+        elif MODE in ("orn", "digits"):
+            if k >= 1:
+                o.location = (x, y, 0.6)      # над кадром — не видно
+                continue
+            h0 = float(A.get("h0", "0.5")) + 0.02 * (i % 3)     # входит из-за верхнего края кадра
+            fall = int(A.get("fall", "12" if MODE == "orn" else "16"))
+            if MODE == "orn":
+                r0 = (math.radians(rng.uniform(-35, 35)), math.radians(rng.uniform(-35, 35)), math.radians(rng.uniform(-60, 60)))
+                bounce = ((tl, zf), (tl + 4, zf + 0.012), (tl + 8, zf), (tl + 11, zf + 0.003), (tl + 14, zf))
+            else:                             # цифра крутится в воздухе и встаёт точно по прорези
+                sgn = 1 if i % 2 == 0 else -1
+                r0 = (math.radians(rng.uniform(-12, 12)), math.radians(rng.uniform(-12, 12)), sgn * math.radians(rng.uniform(100, 190)))
+                bounce = ((tl, zf), (tl + 3, zf + 0.005), (tl + 6, zf), (tl + 8, zf + 0.0012), (tl + 10, zf))
+            o.rotation_mode = "XYZ"
+            o.scale = (0.001, 0.001, 0.001)
+            o.location = (x, y, h0)
+            o.rotation_euler = r0
+            for f in (1, tl - fall - 1):
+                o.keyframe_insert("scale", frame=f)
+                o.keyframe_insert("location", frame=f)
+                o.keyframe_insert("rotation_euler", frame=f)
+            o.scale = (1, 1, 1)
+            o.keyframe_insert("scale", frame=tl - fall)
+            o.location = (x, y, h0)
+            o.keyframe_insert("location", frame=tl - fall)
+            o.keyframe_insert("rotation_euler", frame=tl - fall)
+            o.rotation_euler = (0, 0, 0)
+            o.keyframe_insert("rotation_euler", frame=tl - (4 if MODE == "digits" else 2))   # выровнена ещё над прорезью
+            for f, zz in bounce:
+                o.location = (x, y, zz)
+                o.keyframe_insert("location", frame=f)
+            for fc in o.animation_data.action.fcurves:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "LINEAR" if fc.data_path == "scale" else "BEZIER"
+                    if fc.data_path == "location" and fc.array_index == 2 and abs(kp.co[0] - (tl - fall)) < 0.5:
+                        kp.interpolation = "QUAD"
+                        kp.easing = "EASE_IN"
+                    if fc.data_path == "location" and fc.array_index == 2 and abs(kp.co[0] - tl) < 0.5:
+                        kp.interpolation = "QUAD"
+                        kp.easing = "EASE_OUT"
+                    if fc.data_path == "rotation_euler" and abs(kp.co[0] - (tl - fall)) < 0.5:
+                        kp.interpolation = "SINE"
+                        kp.easing = "EASE_OUT"
         else:
             if k >= 1:
                 o.location = (x, y, 0.6)      # над кадром — не видно
@@ -367,6 +621,9 @@ w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
 LIGHTS = [area("key", (-0.8, -0.5, 1.0), (0, 0, 0), 1.4, float(A.get("kpow", "110")), (1.0, 0.95, 0.88)),
           area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
+RPOW = float(A.get("rpow", {"digits": "60", "orn": "30"}.get(MODE, "0")))
+if RPOW > 0:                                  # софтбокс по зеркальному направлению от камеры — золото и глянец шаров светятся
+    LIGHTS.append(area("soft", (0.0, 0.55, 0.95), (0, 0, 0), float(A.get("rsize", "1.0")), RPOW, (1.0, 0.97, 0.92)))
 cd_ = bpy.data.cameras.new("cam")
 cd_.lens = float(A.get("lens", "30"))
 cd_.sensor_fit = "VERTICAL"

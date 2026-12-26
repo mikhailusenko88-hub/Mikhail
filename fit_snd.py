@@ -20,6 +20,8 @@ n = int(2 * T * SR) + SR
 L = np.zeros(n)
 R = np.zeros(n)
 SCALE = [72, 74, 76, 79, 81, 84, 86, 88]               # до мажор пентатоника вверх
+if MODE == "digits":
+    SCALE = [67, 72, 76, 79]                           # соль — до — ми — соль: «фанфара» к последней цифре
 
 
 def hz(m):
@@ -89,6 +91,20 @@ for rep in (0, 1):
             put(thud(0.45, 95), t, pan)
             put(click(0.10, 1800), t + 0.002, pan)
             put(note(m, 0.28, kind="box"), t + 0.01, pan * 0.5)
+        elif MODE == "orn":                             # стеклянный шар сел в ячейку: «тук» о бархат, звон, тихий второй звон на отскоке
+            put(thud(0.22, 160, 0.10), t, pan)
+            put(click(0.16, 3600, 0.02), t + 0.001, pan)
+            put(note(m, 0.30, ring=1.6, kind="glass"), t + 0.004, pan * 0.5)
+            put(click(0.05, 4200, 0.015), t + 8 / FPS, pan)
+            put(note(m + 12, 0.05, ring=0.6, kind="glass"), t + 8 / FPS, pan * 0.5)
+        elif MODE == "digits":                          # золотая цифра встала в прорезь: короткий «вжик» вращения, металлический щелчок, нота
+            put(slide(0.03, 0.45), t - 0.48, pan)
+            put(thud(0.30, 120, 0.12), t, pan)
+            put(click(0.22, 2400, 0.03), t + 0.002, pan)
+            put(note(m, 0.32, ring=1.6, kind="box"), t + 0.01, pan * 0.5)
+            if i == EV["n"] - 1:                        # последняя цифра — аккорд
+                for dm, v in ((0, 0.16), (4, 0.13), (7, 0.13), (12, 0.10)):
+                    put(note(60 + dm + 12, v, ring=2.2, kind="glass"), t + 0.06 + dm * 0.004, 0.0)
         else:
             put(thud(0.35, 140, 0.12), t, pan)
             put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)
