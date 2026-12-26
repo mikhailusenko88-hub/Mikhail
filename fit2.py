@@ -90,8 +90,8 @@ def mat(name, rgb, rough=0.2, trans=0.0, coat=0.0, metal=0.0, emit=0.0, ior=1.45
     return m, b
 
 
-def marble(name, base, vein, scale=6.0, rough=0.3, w=0.045):
-    m, b = mat(name, base, rough=rough, coat=0.12)
+def marble(name, base, vein, scale=6.0, rough=0.3, w=0.045, coat=0.12):
+    m, b = mat(name, base, rough=rough, coat=coat)
     nt = m.node_tree
     tc = nt.nodes.new("ShaderNodeNewGeometry")
     nz = nt.nodes.new("ShaderNodeTexNoise")
@@ -180,10 +180,12 @@ elif MODE == "gifts":
     m_floor = marble("floor", (0.02, 0.09, 0.05), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)   # тёмно-зелёный мрамор с тонкими золотыми жилками
     m_pit = mat("pit", (0.35, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат внутри
 elif MODE == "orn":
-    m_floor = marble("floor", (0.012, 0.022, 0.065), (0.70, 0.52, 0.20), scale=2.5, rough=0.3, w=0.008)  # тёмно-синий мрамор с золотом
+    m_floor = marble("floor", (0.012, 0.022, 0.065), (0.70, 0.52, 0.20), scale=2.5, rough=float(A.get("frough", "0.45")), w=0.008,
+                     coat=float(A.get("fcoat", "0")))  # тёмно-синий мрамор с золотом
     m_pit = mat("pit", (0.72, 0.58, 0.40), rough=0.6)[0]                                       # шампань-атлас внутри коробки
 elif MODE == "digits":
-    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.75, 0.58, 0.25), scale=2.2, rough=0.3, w=0.006)  # чёрный мрамор с золотом
+    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.75, 0.58, 0.25), scale=2.2, rough=float(A.get("frough", "0.4")), w=0.006,
+                     coat=float(A.get("fcoat", "0")))  # чёрный мрамор с золотом
     m_pit = mat("pit", (0.40, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат в прорезях
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
@@ -306,7 +308,7 @@ PAL = {
     "gifts": [(0.80, 0.04, 0.06), (0.95, 0.70, 0.20), (0.06, 0.40, 0.18), (0.12, 0.25, 0.70), (0.95, 0.95, 0.95), (0.60, 0.08, 0.35)],
     "cake": [(0.40, 0.20, 0.08), (0.95, 0.75, 0.80), (0.98, 0.95, 0.85), (0.55, 0.85, 0.55), (0.95, 0.85, 0.40), (0.60, 0.35, 0.65)],
     "orn": [(0.62, 0.012, 0.02)] * 8,
-    "digits": [(1.0, 0.74, 0.32)] * 4,
+    "digits": [tuple(float(v) for v in A.get("gcol", "0.92,0.58,0.16").split(","))] * 4,
 }[MODE]
 # ёлочные шары: (основа, металл основы, узор, металл узора, рисунок) — как LOOKS в ornament.py
 ORN_LOOKS = [
@@ -624,7 +626,7 @@ w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
 LIGHTS = [area("key", (-0.8, -0.5, 1.0), (0, 0, 0), 1.4, float(A.get("kpow", "110")), (1.0, 0.95, 0.88)),
           area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
-RPOW = float(A.get("rpow", {"digits": "10", "orn": "20"}.get(MODE, "0")))
+RPOW = float(A.get("rpow", {"digits": "4", "orn": "20"}.get(MODE, "0")))
 if RPOW > 0:                                  # софтбокс по зеркальному направлению от камеры — золото и глянец шаров светятся
     LIGHTS.append(area("soft", (0.0, 0.55, 0.95), (0, 0, 0), float(A.get("rsize", "1.0")), RPOW, (1.0, 0.97, 0.92)))
 cd_ = bpy.data.cameras.new("cam")

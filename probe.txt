@@ -1,5 +1,5 @@
-# 2026-12-26 22:35 МСК — пробы v2: пол с плоским затенением (без «гор» в отражениях), золото без пересвета, шары ближе
-pfo3 py=fit2.py mode=orn frames=124,190 res=540x960 samples=12 noise=0.05
-pfo4 py=fit2.py mode=orn frames=124 res=540x960 samples=12 noise=0.05 rpow=10
-pfd3 py=fit2.py mode=digits frames=58,190 res=540x960 samples=12 noise=0.05 rpow=8
-pfd4 py=fit2.py mode=digits frames=190 res=540x960 samples=12 noise=0.05 rpow=14 grough=0.24
+# 2026-12-26 22:50 МСК — пробы v3: пол матовый (без серой дымки), золото насыщеннее и без пересвета
+pfo5 py=fit2.py mode=orn frames=124,190 res=540x960 samples=12 noise=0.05
+pfo6 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=35 fcoat=0.05 frough=0.35
+pfd5 py=fit2.py mode=digits frames=58,190 res=540x960 samples=12 noise=0.05
+pfd6 py=fit2.py mode=digits frames=190 res=540x960 samples=12 noise=0.05 rpow=2 grough=0.25 kpow=150
