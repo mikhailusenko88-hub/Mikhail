@@ -121,6 +121,23 @@ def mark_for(key):
     return f"OILA CHATI  ·  {CAST[h][0].upper()}" if h in CAST else UI["mark"]
 
 
+def series_label(key):
+    """26.12.2026 (Михаил: зритель не понял 2-ю часть — «нужно в ролике обозначить часть 1, 2»): у сериала вверху
+    ролика название сериала (как плейлист) и крупно номер части; у частей 2+ — что прошлые части есть на канале."""
+    for i, s in enumerate(getattr(bank, "SERIES", [])):
+        if key in s:
+            n, k = len(s), s.index(key) + 1
+            names = getattr(bank, "SERIES_NAMES", [])
+            name = (names[i] if i < len(names) else "Serial").upper()
+            if k == 1:
+                hook = "1-qism · davomi ertaga"
+            else:
+                hook = f"{k}-qism" + (" (oxirgi)" if k == n else "") + \
+                       (" · avvalgi qism kanalda" if k == 2 else " · avvalgi qismlar kanalda")
+            return {"mark": name, "hook": hook}
+    return {}
+
+
 def with_kiril(key):
     """chat_data для рендера: сообщения старших — кириллицей."""
     c = CHATS[key]
@@ -255,6 +272,7 @@ def render_one(key, dest, quotes_dir=None, log=print):
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
         v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0], "mark": mark_for(key)})
+        v.update(series_label(key))
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
