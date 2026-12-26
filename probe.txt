@@ -1,5 +1,3 @@
-# 2026-12-26 22:50 МСК — пробы v3: пол матовый (без серой дымки), золото насыщеннее и без пересвета
-pfo5 py=fit2.py mode=orn frames=124,190 res=540x960 samples=12 noise=0.05
-pfo6 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=35 fcoat=0.05 frough=0.35
-pfd5 py=fit2.py mode=digits frames=58,190 res=540x960 samples=12 noise=0.05
-pfd6 py=fit2.py mode=digits frames=190 res=540x960 samples=12 noise=0.05 rpow=2 grough=0.25 kpow=150
+# 2026-12-26 22:55 МСК — шары v4: тёмно-синий пол без дымки (слабее софтбокс и задний свет)
+pfo7 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=8 bpow=15
+pfo8 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=5 bpow=20 kpow=90 frough=0.55
