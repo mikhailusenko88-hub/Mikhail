@@ -56,7 +56,8 @@
   "en_p_test_95",
   "en_dad_venmo",
   "en_p_emma",
-  "en_p_sick_day"
+  "en_p_sick_day",
+  "en_job_ny"
  ],
  "history": [
   {
@@ -464,6 +465,14 @@
    "key": "en_p_sick_day",
    "link": "https://youtube.com/shorts/4ZvaRmHMpSc",
    "at": "2026-12-26 04:14",
+   "fmt": "en_split"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": 2,
+   "key": "en_job_ny",
+   "link": "https://youtube.com/shorts/OWZlprNBoHg",
+   "at": "2026-12-26 13:51",
    "fmt": "en_split"
   }
  ]
