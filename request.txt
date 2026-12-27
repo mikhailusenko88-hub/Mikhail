@@ -1,7 +1,8 @@
-# 2026-12-27 09:40 МСК утренний обход Beautiful Shorts (повтор: прошлый прогон не сохранился — конфликт с автосбором)
-@Beautiful_shorts-s6u
-scan:search-month:perfect fit satisfying
-scan:search-month:satisfying loop 3d
-scan:search-month:happy new year 2027 satisfying
-scan:search-month:oddly satisfying 3d @ID
-scan:hashtag:satisfying
+# 2026-12-27 12:40 МСК Oila: кто ещё в нише узбекских переписок (сравнить с 06.12)
+@oilachati
+scan:search:yozishma shorts @UZ
+scan:search:yozishmalar @UZ
+scan:search:kulgili yozishmalar @UZ
+scan:search-month:yozishma @UZ
+scan:search-month:qaynona yozishma @UZ
+scan:search-views:yozishma shorts @UZ
