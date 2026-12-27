@@ -10,14 +10,14 @@
   "avatar": "https://yt3.googleusercontent.com/3SkKQKzbtqBO-oV1lqFtoaDen4tgg8hlao1TVZcMdY9LUtqppGJBftTFyKYp3H1P5pTekG9tog=s900-c-k-c0x00ffffff-no-rj",
   "banner": "https://yt3.googleusercontent.com/6_IYCMEMtoe0Q__Y2_zj7OKcLMKAO9UGQ8aCjGFh5-3XlnsPQBUApKWlK2iCM9InaG-mlW-rq7A=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
  },
- "checked": "2026-12-27 05:53 UTC",
+ "checked": "2026-12-27 06:29 UTC",
  "shorts_status": 200,
  "shorts": [
   {
    "id": "4fdZDW5xDgg",
    "title": "8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts, 36 тысяч просмотров\""
+   "a11y": "Воспроизвести короткое видео \"8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts, 37 тысяч просмотров\""
   },
   {
    "id": "Xqjw0CEvk2s",
@@ -239,7 +239,7 @@
    "id": "5vVhZ-Aus_A",
    "title": "Every bounce = +1 ball 🐻 Can they fill the bear? 🔊 #satisfying #physics #simulation",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Every bounce = +1 ball 🐻 Can they fill the bear? 🔊 #satisfying #physics #simulation, 5,6 тысячи просмотров\""
+   "a11y": "Воспроизвести короткое видео \"Every bounce = +1 ball 🐻 Can they fill the bear? 🔊 #satisfying #physics #simulation, 5,7 тысячи просмотров\""
   },
   {
    "id": "7h5ICq0Civ8",
@@ -304,50 +304,7 @@
  ],
  "rss_status": 503,
  "rss": [],
- "rss_tries": 8,
+ "rss_tries": 5,
  "videos_status": 200,
- "videos": [
-  {
-   "id": "x8It0M2pmyE",
-   "title": "Adriatic sea, Montenegro in November",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  },
-  {
-   "id": "w9I_XUoY1Eg",
-   "title": "Cave in Montenegro",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  },
-  {
-   "id": "v-8XCPhGEGQ",
-   "title": "Adriatic sea in November",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  },
-  {
-   "id": "8AqVgTrLp0o",
-   "title": "Tesla taxi",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  },
-  {
-   "id": "fRw7-hBIWO8",
-   "title": "halloween shop",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  },
-  {
-   "id": "vedKr4Y5jZg",
-   "title": "Halloween artchallenge",
-   "views": "",
-   "ago": "3 г. назад",
-   "length": ""
-  }
- ]
+ "videos": []
 }

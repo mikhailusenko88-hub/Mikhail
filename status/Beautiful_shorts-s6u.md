@@ -1,19 +1,13 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-27 05:53 UTC
+Проверено: 2026-12-27 06:29 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
-- RSS: попыток 8, последний ответ HTTP 503
+- RSS: попыток 5, последний ответ HTTP 503
 
 ## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
 - (пусто или лента недоступна, HTTP 503)
 
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 6 шт., HTTP 200
-- 3 г. назад · ? ·  · Adriatic sea, Montenegro in November · x8It0M2pmyE
-- 3 г. назад · ? ·  · Cave in Montenegro · w9I_XUoY1Eg
-- 3 г. назад · ? ·  · Adriatic sea in November · v-8XCPhGEGQ
-- 3 г. назад · ? ·  · Tesla taxi · 8AqVgTrLp0o
-- 3 г. назад · ? ·  · halloween shop · fRw7-hBIWO8
-- 3 г. назад · ? ·  · Halloween artchallenge · vedKr4Y5jZg
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
