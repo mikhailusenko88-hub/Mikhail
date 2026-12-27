@@ -1,4 +1,4 @@
-# 2026-12-27 10:05 МСК — бокалы v2: ножка и подставка видны (ось выше бархата, ножка толще), тёмный бордо против синего, камера ближе
-pfl4 py=fit2.py mode=flutes frames=1,140,175,196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.11,0.004,0.012
-pfl5 py=fit2.py mode=flutes frames=140,196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.015,0.022,0.09
-pfl6 py=fit2.py mode=flutes frames=196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.11,0.004,0.012 fz=-0.002 rpow=12
+# 2026-12-27 10:00 МСК — плитки-2: неоновые стеклянные плитки на почти чёрном камне (fit2.py mode=tiles, temit, glow)
+pnt1 py=fit2.py mode=tiles frames=60,150,200 res=540x960 samples=12 noise=0.05 temit=1.5 fbase=0.015,0.015,0.02 fvein=0.10,0.10,0.12 glow=1
+pnt2 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 temit=3 ev=-1.0 fbase=0.015,0.015,0.02 fvein=0.10,0.10,0.12 glow=1 gthr=1.0
+pnt3 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 temit=1.0 fbase=0.03,0.03,0.035 fvein=0.16,0.16,0.18

@@ -178,7 +178,9 @@ KS = range(-3, 5)                           # дыры от −3 до 4 (−: з
 
 # ---------------- пол ----------------
 if MODE == "tiles":
-    m_floor = marble("floor", (0.11, 0.11, 0.12), (0.30, 0.30, 0.32), scale=2.5, rough=0.35, w=0.03)   # тёмный камень — радуга ярче
+    fb = tuple(float(v) for v in A.get("fbase", "0.11,0.11,0.12").split(","))
+    fv = tuple(float(v) for v in A.get("fvein", "0.30,0.30,0.32").split(","))
+    m_floor = marble("floor", fb, fv, scale=2.5, rough=float(A.get("frough", "0.35")), w=0.03)   # тёмный камень — радуга ярче
     m_pit = mat("pit", (0.005, 0.005, 0.006), rough=0.8)[0]
 elif MODE == "gifts":
     m_floor = marble("floor", (0.02, 0.09, 0.05), (0.80, 0.60, 0.22), scale=3.0, rough=0.3, w=0.012)   # тёмно-зелёный мрамор с тонкими золотыми жилками
@@ -432,7 +434,7 @@ def piece_mat(i):
         return mats[i]
     c = PAL[i % len(PAL)]
     if MODE == "tiles":
-        m = mat(f"glass{i}", c, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=0.25)[0]
+        m = mat(f"glass{i}", c, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=float(A.get("temit", "0.25")))[0]
     elif MODE == "orn":
         m = orn_mat(i)
     elif MODE == "digits":
@@ -789,6 +791,21 @@ for ob in [cam] + LIGHTS:
             kp.interpolation = "SINE" if abs(kp.co[0] - (T + 1 - GL)) < 0.5 else "LINEAR"
             kp.easing = "EASE_IN_OUT"
 
+if A.get("glow") == "1":                      # неоновое свечение: Fog Glow в композиторе (ореол вокруг ярких плиток)
+    sc.use_nodes = True
+    nt_ = sc.node_tree
+    for nd in list(nt_.nodes):
+        nt_.nodes.remove(nd)
+    rl = nt_.nodes.new("CompositorNodeRLayers")
+    gl = nt_.nodes.new("CompositorNodeGlare")
+    gl.glare_type = "FOG_GLOW"
+    gl.quality = "HIGH"
+    gl.threshold = float(A.get("gthr", "0.8"))
+    gl.size = int(A.get("gsize", "7"))
+    co_ = nt_.nodes.new("CompositorNodeComposite")
+    nt_.links.new(rl.outputs["Image"], gl.inputs["Image"])
+    nt_.links.new(gl.outputs["Image"], co_.inputs["Image"])
+    sc.render.use_compositing = True
 json.dump({"events": EVENTS, "loop": T, "mode": MODE, "n": N}, open(OUT / "events.json", "w"))
 if "range" in A:
     s0, e0 = map(int, A["range"].split("-"))
