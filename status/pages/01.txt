@@ -2,11 +2,11 @@ URL: https://t.me/s/nashdekorspb
 КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx/1.30.7
-Date: Sat, 26 Dec 2026 05:55:10 GMT
+Date: Sun, 27 Dec 2026 05:50:49 GMT
 Content-Type: text/html; charset=utf-8
-Content-Length: 87619
+Content-Length: 86981
 Connection: close
-Set-Cookie: stel_ssid=87912b733fef5c47ac_14272574698358417136; expires=Sun, 27 Dec 2026 05:55:10 GMT; path=/; samesite=None; secure; HttpOnly
+Set-Cookie: stel_ssid=47861d9a373ead0e40_8209421223405424333; expires=Mon, 28 Dec 2026 05:50:48 GMT; path=/; samesite=None; secure; HttpOnly
 Pragma: no-cache
 Cache-control: no-store
 X-Frame-Options: SAMEORIGIN
@@ -16,7 +16,7 @@ Strict-Transport-Security: max-age=35768000
  Наш декор — стеновые панели и молдинги 
  @nashdekorspb 
  4 subscribers 
- 82 photos 
+ 84 photos 
  1 link 
  Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
  Download Telegram
@@ -27,15 +27,6 @@ Strict-Transport-Security: max-age=35768000
  Join
  Наш декор — стеновые панели и молдинги 
  4 subscribers
- Наш декор — стеновые панели и молдинги 
- 7 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Молдинги на стене 
-Самый недорогой способ сделать гладкую стену «архитектурной»: панно, деление стены на пояса, обрамление дверей и зеркал.
-В статье — правила разметки и размеров, которые работают в обычных квартирах. Все молдинги белые, под покраску.
- 7 views 09:00 
- Читать статью 
- Все молдинги 
  Наш декор — стеновые панели и молдинги 
  4 views 16:00 
  Наш декор — стеновые панели и молдинги 
@@ -96,7 +87,16 @@ Strict-Transport-Security: max-age=35768000
 В статье: стусло, разметка без стусла, порядок монтажа и как закрыть стык.
  2 views 09:00 
  Читать статью 
- Все плинтусы
+ Все плинтусы 
+ Наш декор — стеновые панели и молдинги 
+ 1 view 09:00 
+ Наш декор — стеновые панели и молдинги 
+ Плинтус с подсветкой 
+Светодиодная лента в плинтусе даёт мягкий свет без люстры: под потолком — «парящий» потолок, вдоль пола — ночная подсветка коридора и спальни. Между плинтусом и потолком оставляют зазор 5–10 см, а ленту прячут так, чтобы её не было видно снизу.
+В статье: какой плинтус выбрать, какую ленту взять и где спрятать блок питания.
+ 1 view 09:00 
+ Читать статью 
+ Плинтус с подсветкой
 
 ССЫЛКИ:
 //core.telegram.org/
@@ -105,7 +105,7 @@ Strict-Transport-Security: max-age=35768000
 //telegram.org/css/font-roboto.css?1
 //telegram.org/css/telegram-web.css?39
 //telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=87912b733fef5c47ac_14272574698358417136
+//telegram.org/dl?tme=47861d9a373ead0e40_8209421223405424333
 //telegram.org/faq
 //telegram.org/img/apple-touch-icon.png
 //telegram.org/img/favicon-16x16.png
@@ -113,20 +113,20 @@ Strict-Transport-Security: max-age=35768000
 //telegram.org/img/favicon.ico
 //telegram.org/img/website_icon.svg?4
 /s/nashdekorspb
-/s/nashdekorspb?before=112
-/s/nashdekorspb?before=91
+/s/nashdekorspb?before=115
+/s/nashdekorspb?before=95
 http://nashdekor.ru/
 https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/moldingi/
+https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
 https://nashdekor.ru/catalog/plintusy/
 https://nashdekor.ru/catalog/reechnye-paneli/
 https://nashdekor.ru/p/a910/
 https://nashdekor.ru/stati/duropolimer-chto-eto/
 https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
 https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
+https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
 https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
 https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
 https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
 https://t.me/nashdekor_bot
 https://t.me/nashdekor_bot?start=ch
@@ -146,11 +146,10 @@ https://t.me/nashdekorspb/109
 https://t.me/nashdekorspb/109?single
 https://t.me/nashdekorspb/110?single
 https://t.me/nashdekorspb/111
-https://t.me/nashdekorspb/91
-https://t.me/nashdekorspb/91?single
-https://t.me/nashdekorspb/92?single
-https://t.me/nashdekorspb/93?single
-https://t.me/nashdekorspb/94
+https://t.me/nashdekorspb/112
+https://t.me/nashdekorspb/112?single
+https://t.me/nashdekorspb/113?single
+https://t.me/nashdekorspb/114
 https://t.me/nashdekorspb/95
 https://t.me/nashdekorspb/95?single
 https://t.me/nashdekorspb/96?single
