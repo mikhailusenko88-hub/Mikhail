@@ -22,6 +22,8 @@ R = np.zeros(n)
 SCALE = [72, 74, 76, 79, 81, 84, 86, 88]               # до мажор пентатоника вверх
 if MODE == "digits":
     SCALE = [67, 72, 76, 79]                           # соль — до — ми — соль: «фанфара» к последней цифре
+if MODE == "flutes":
+    SCALE = [76, 79, 81, 84, 86, 88]                   # бокалы: звон повыше, пентатоника вверх
 
 
 def hz(m):
@@ -69,6 +71,41 @@ def thud(vel, f0=110, dur=0.18):
 
 
 SOS_SL = butter(2, [500, 2200], btype="band", fs=SR, output="sos")
+SOS_POP = butter(2, [250, 1800], btype="band", fs=SR, output="sos")
+SOS_FZ = butter(2, 5000, btype="high", fs=SR, output="sos")
+
+
+def crystal(m, vel, ring=1.8):
+    """хрустальный бокал: основной тон с медленными биениями + неровные верхние призвуки"""
+    f = hz(m)
+    t = np.arange(int(ring * SR)) / SR
+    s = (np.sin(2 * np.pi * f * t) + 0.8 * np.sin(2 * np.pi * f * 1.0035 * t)) * np.exp(-t * 2.4) * 0.55
+    s += 0.22 * np.sin(2 * np.pi * 2.32 * f * t) * np.exp(-t * 7) + 0.10 * np.sin(2 * np.pi * 4.15 * f * t) * np.exp(-t * 16)
+    return vel * s * att(t, 1.5) * np.clip((ring - t) / 0.3, 0, 1)
+
+
+def pop(vel):
+    """хлопок пробки: короткий шумовой удар + низкий «пом» с падающей высотой"""
+    dur = 0.12
+    t = np.arange(int(dur * SR)) / SR
+    nz = sosfiltfilt(SOS_POP, np.random.default_rng(7).normal(0, 1, len(t)))
+    nz = nz / (np.abs(nz).max() + 1e-9) * np.exp(-t * 90)
+    fr = 520 * np.exp(-t * 18) + 160
+    tone = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-t * 35)
+    return vel * (0.7 * nz + 0.6 * tone) * att(t, 0.4)
+
+
+def fizz(vel, dur):
+    """шипение пузырьков: редкие тихие щелчки сверху, затухают"""
+    m = int(dur * SR)
+    g = np.random.default_rng(11)
+    s = np.zeros(m)
+    for _ in range(int(dur * 260)):
+        j = int(g.uniform(0, 1) ** 1.6 * (m - 200))
+        s[j:j + 60] += g.uniform(0.3, 1.0) * np.exp(-np.arange(60) / 9.0) * g.choice([-1, 1])
+    s = sosfiltfilt(SOS_FZ, s)
+    env = np.exp(-np.arange(m) / SR * 2.2) * att(np.arange(m) / SR, 30)
+    return vel * s / (np.abs(s).max() + 1e-9) * env
 
 
 def slide(vel, dur):
@@ -116,6 +153,15 @@ for rep in (0, 1):
                 for j in range(9):
                     put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.035, 0.07)), ring=1.0, kind="glass"),
                         t + 0.45 + j * 0.22 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
+        elif MODE == "flutes":                          # бокал лёг в бархат: мягкий «тук», хрустальный звон с биениями
+            put(thud(0.18, 150, 0.09), t, pan)
+            put(click(0.10, 3800, 0.015), t + 0.001, pan)
+            put(crystal(m, 0.30), t + 0.004, pan * 0.5)
+            if i == EV["n"] - 1:                        # футляр полон: хлопок пробки, шипение и аккорд на переезде камеры
+                put(pop(0.55), t + 0.32, 0.15)
+                put(fizz(0.05, 1.6), t + 0.36, 0.0)
+                for dm, v in ((0, 0.09), (4, 0.07), (7, 0.07), (12, 0.06)):
+                    put(crystal(72 + dm, v, ring=2.0), t + 0.42 + dm * 0.004, 0.0)
         else:
             put(thud(0.35, 140, 0.12), t, pan)
             put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)

@@ -1,4 +1,4 @@
-# 2026-12-27 09:50 МСК — новый вид петли: 6 бокалов для шампанского ложатся в бархатный футляр (fit2.py mode=flutes)
-pfl1 py=fit2.py mode=flutes frames=1,140,175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03
-pfl2 py=fit2.py mode=flutes frames=175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03 rpow=14 bpow=60
-pfl3 py=fit2.py mode=flutes frames=175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03 vcol=0.02,0.03,0.12 dist=0.80
+# 2026-12-27 10:05 МСК — бокалы v2: ножка и подставка видны (ось выше бархата, ножка толще), тёмный бордо против синего, камера ближе
+pfl4 py=fit2.py mode=flutes frames=1,140,175,196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.11,0.004,0.012
+pfl5 py=fit2.py mode=flutes frames=140,196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.015,0.022,0.09
+pfl6 py=fit2.py mode=flutes frames=196 res=540x960 samples=12 noise=0.05 ty0=-0.05 dist=0.78 vcol=0.11,0.004,0.012 fz=-0.002 rpow=12
