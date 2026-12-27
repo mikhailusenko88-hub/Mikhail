@@ -583,6 +583,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-27 15:01 МСК"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 3,
+   "key": "hi_sw_sawal",
+   "no": 58,
+   "link": "https://youtube.com/shorts/6Li9tLyp_GU",
+   "title": "Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-27 19:11 МСК"
   }
  ],
  "chat_done": [
@@ -642,6 +653,7 @@
   "hi_p_haal",
   "hi_pz_28din",
   "hi_f_salary_cart",
-  "hi_p_business"
+  "hi_p_business",
+  "hi_sw_sawal"
  ]
 }
