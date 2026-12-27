@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 3: переписка №80 uz_oyi_dieta https://youtube.com/shorts/uqICtVvqfNw, за 151 с
+ВЫЛОЖЕНО 2026-12-27 слот 4: переписка №81 uz_xotin_shkaf https://youtube.com/shorts/V1HBdrwEL6Y, за 53 с
 
 {
- "title": "Oyijon: «Soat 5:50 da osh tayyor» 😁 Переписка с мамой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Ozib ketibsan, bolam. Ovqat yeyapsanmi?\n— Oyi, men dietadaman\n— Nima?!\n— Kechqurun soat 6 dan keyin ovqat yemayman\n— Unda osh soat 5:50 da tayyor boʻladi 🙂\n\nПереписка (перевод):\n— Похудел ты, сынок. Ешь вообще?\n— Мам, я на диете\n— Что?!\n— После 6 вечера не ем\n— Тогда плов будет готов в 5:50 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim yozdi: «Shkafni surib qoʻying» 😁 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Shkafni deraza yoniga surib qoʻying\n— Surdim 👌\n— Yoʻq, eski joyi chiroyli ekan\n— Qaytardim 😅\n— Endi divanni koʻramiz 🙂\n— Ertaga ishim koʻp 😅\n— Ertaga dam olish kuni 🙂\n\nПереписка (перевод):\n— Передвинь шкаф к окну\n— Передвинул 👌\n— Нет, на старом месте было красивее\n— Вернул 😅\n— Теперь посмотрим диван 🙂\n— Завтра у меня много работы 😅\n— Завтра выходной 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:50 режим publish, событие workflow_dispatch
-19:35:51 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:38:00 комментарии: роликов просмотрено: 15, комментариев: 0
-19:38:04   переписка uz_oyi_dieta: 5 сообщений, ролик 14.7 с
-19:38:18 переписка uz_oyi_dieta отрендерена за 17 с
-19:38:18 переписка №80: uz_oyi_dieta (chat/uz_oyi_dieta.mp4, 1.0 МБ)
-19:38:20 YouTube: https://youtube.com/shorts/uqICtVvqfNw
-19:38:21 в плейлисте
-19:38:21 статус: public uploaded
+09:35:37 режим publish, событие workflow_dispatch
+09:35:38 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:36:00 комментарии: роликов просмотрено: 15, комментариев: 65
+09:36:01 комментариев новых: 21, просьб: 0
+09:36:04   переписка uz_xotin_shkaf: 7 сообщений, ролик 17.0 с
+09:36:28 переписка uz_xotin_shkaf отрендерена за 27 с
+09:36:28 переписка №81: uz_xotin_shkaf (chat/uz_xotin_shkaf.mp4, 1.3 МБ)
+09:36:29 YouTube: https://youtube.com/shorts/V1HBdrwEL6Y
+09:36:30 в плейлисте
+09:36:30 статус: public uploaded
