@@ -1,0 +1,11 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Saved: 'out/pnt3/f_0150.jpg'
+Time: 00:14.59 (Saving: 00:00.15)
+
+кадр 150
+Saved: 'out/pnt3/f_0200.jpg'
+Time: 00:13.17 (Saving: 00:00.07)
+
+кадр 200
+
+Blender quit
