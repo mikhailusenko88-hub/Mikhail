@@ -1,8 +1,4 @@
-# 2026-12-27 12:40 МСК Oila: кто ещё в нише узбекских переписок (сравнить с 06.12)
-@oilachati
-scan:search:yozishma shorts @UZ
-scan:search:yozishmalar @UZ
-scan:search:kulgili yozishmalar @UZ
-scan:search-month:yozishma @UZ
-scan:search-month:qaynona yozishma @UZ
-scan:search-views:yozishma shorts @UZ
+# 2026-12-27 21:17 МСК Beautiful Shorts: вечерняя проверка ролика дня
+@Beautiful_shorts-s6u
+scan:search-month:infinite loop satisfying 3d
+scan:search-month:2027 satisfying
