@@ -1,8 +1,7 @@
 # TheHandwriting_of_Silence  (@TheHandwriting_of_Silence)
-Проверено: 2026-12-27 06:02 UTC
+Проверено: 2026-12-27 13:28 UTC
 
 - Страница канала: HTTP 200; ID: UCkt1JJZzMwZRW7ojZzOyswg
-- RSS: попыток 2, последний ответ HTTP 200
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
 - 2026-12-24 15:00 · 407 просм. · Когда день проходит тихо… · NckFDo4ywng
