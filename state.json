@@ -2745,6 +2745,16 @@
    "link": "https://youtube.com/shorts/V1HBdrwEL6Y",
    "title": "Xotinim yozdi: «Shkafni surib qoʻying» 😁 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 1,
+   "league": "chat",
+   "no": 82,
+   "final": false,
+   "link": "https://youtube.com/shorts/uNQl7IGLQcI",
+   "title": "Boshligʻim yozdi: «Hammaga sovgʻa bor» 🙈 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3451,7 +3461,10 @@
   "UgyQ2RQ9gdQl9zxe9sx4AaABAg",
   "UgyKiMOXAVFPrO90IlF4AaABAg",
   "UgwKRYHzeN7dBWK7tbN4AaABAg",
-  "UgzXswgDEpdj6hsI5FZ4AaABAg"
+  "UgzXswgDEpdj6hsI5FZ4AaABAg",
+  "UgymH2KwczfATT9izpl4AaABAg",
+  "UgzoRHkW08kqwLI53oV4AaABAg",
+  "UgwObUw1ydr-phY6joB4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4214,7 +4227,8 @@
   "uz_kelin_guruh",
   "uz_s_mushuk_3",
   "uz_oyi_dieta",
-  "uz_xotin_shkaf"
+  "uz_xotin_shkaf",
+  "uz_boshliq_sovga"
  ],
  "long_done": [
   "toy_1"

@@ -172,3 +172,4 @@
 | 2026-12-26 | 2 | chat №79 | uz_s_mushuk_3 | https://youtube.com/shorts/kGqtDA1lkno | public |
 | 2026-12-26 | 3 | chat №80 | uz_oyi_dieta | https://youtube.com/shorts/uqICtVvqfNw | public |
 | 2026-12-27 | 4 | chat №81 | uz_xotin_shkaf | https://youtube.com/shorts/V1HBdrwEL6Y | public |
+| 2026-12-27 | 1 | chat №82 | uz_boshliq_sovga | https://youtube.com/shorts/uNQl7IGLQcI | public |

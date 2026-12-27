@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-27 слот 4: переписка №81 uz_xotin_shkaf https://youtube.com/shorts/V1HBdrwEL6Y, за 53 с
+ВЫЛОЖЕНО 2026-12-27 слот 1: переписка №82 uz_boshliq_sovga https://youtube.com/shorts/uNQl7IGLQcI, за 43 с
 
 {
- "title": "Xotinim yozdi: «Shkafni surib qoʻying» 😁 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Shkafni deraza yoniga surib qoʻying\n— Surdim 👌\n— Yoʻq, eski joyi chiroyli ekan\n— Qaytardim 😅\n— Endi divanni koʻramiz 🙂\n— Ertaga ishim koʻp 😅\n— Ertaga dam olish kuni 🙂\n\nПереписка (перевод):\n— Передвинь шкаф к окну\n— Передвинул 👌\n— Нет, на старом месте было красивее\n— Вернул 😅\n— Теперь посмотрим диван 🙂\n— Завтра у меня много работы 😅\n— Завтра выходной 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Boshligʻim yozdi: «Hammaga sovgʻa bor» 🙈 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nBoshligʻim bilan yozishma 🙂\n\n— Hammangizni Yangi yil bilan tabriklayman! 🌲\n— Rahmat, sizni ham!\n— Hammaga sovgʻa bor 🙂\n— Qanaqa sovgʻa? 😍\n— 2-yanvarda ishga chiqasizlar 🙂\n\nПереписка (перевод):\n— Поздравляю всех с Новым годом! 🌲\n— Спасибо, и вас!\n— Всем есть подарок 🙂\n— Какой подарок? 😍\n— 2 января выходите на работу 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:37 режим publish, событие workflow_dispatch
-09:35:38 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:00 комментарии: роликов просмотрено: 15, комментариев: 65
-09:36:01 комментариев новых: 21, просьб: 0
-09:36:04   переписка uz_xotin_shkaf: 7 сообщений, ролик 17.0 с
-09:36:28 переписка uz_xotin_shkaf отрендерена за 27 с
-09:36:28 переписка №81: uz_xotin_shkaf (chat/uz_xotin_shkaf.mp4, 1.3 МБ)
-09:36:29 YouTube: https://youtube.com/shorts/V1HBdrwEL6Y
-09:36:30 в плейлисте
-09:36:30 статус: public uploaded
+13:35:37 режим publish, событие workflow_dispatch
+13:35:38 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:35:58 комментарии: роликов просмотрено: 15, комментариев: 59
+13:35:58 комментариев новых: 3, просьб: 0
+13:36:01   переписка uz_boshliq_sovga: 5 сообщений, ролик 13.9 с
+13:36:17 переписка uz_boshliq_sovga отрендерена за 19 с
+13:36:17 переписка №82: uz_boshliq_sovga (chat/uz_boshliq_sovga.mp4, 1.0 МБ)
+13:36:19 YouTube: https://youtube.com/shorts/uNQl7IGLQcI
+13:36:20 в плейлисте
+13:36:20 статус: public uploaded
