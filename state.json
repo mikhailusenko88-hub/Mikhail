@@ -2765,6 +2765,16 @@
    "link": "https://youtube.com/shorts/_sy_gedL4ig",
    "title": "Qoʻshni opa yozdi: «Wi-Fi parolingizni bering» 1-qism 🙈 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 3,
+   "league": "chat",
+   "no": 84,
+   "final": false,
+   "link": "https://youtube.com/shorts/3lmGGsQjtS8",
+   "title": "Ukam yozdi: «Aka, ozgina qarz berib turing» 😆 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3482,7 +3492,11 @@
   "UgwSyW7HTn2AaKVz7Dt4AaABAg",
   "UgxfrxobEYD0QLA3JUB4AaABAg",
   "Ugw3HAy49_M1_W4sdMV4AaABAg",
-  "Ugz5rUuarHNluLnNt-54AaABAg"
+  "Ugz5rUuarHNluLnNt-54AaABAg",
+  "UgxaoCRJm8SNZ6fJwzd4AaABAg",
+  "UgySGIhbwLcGaul53OZ4AaABAg",
+  "UgyvSQWcsS9kFhSZZS14AaABAg",
+  "UgxzY3iCTZIwImm1sQJ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4247,7 +4261,8 @@
   "uz_oyi_dieta",
   "uz_xotin_shkaf",
   "uz_boshliq_sovga",
-  "uz_s_wifi_1"
+  "uz_s_wifi_1",
+  "uz_aka_qarz"
  ],
  "long_done": [
   "toy_1"
@@ -4274,6 +4289,7 @@
  "series_pl": [
   "uz_s_mushuk_1",
   "uz_s_mushuk_2",
-  "uz_s_mushuk_3"
+  "uz_s_mushuk_3",
+  "uz_s_wifi_1"
  ]
 }
