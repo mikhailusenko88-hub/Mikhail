@@ -3749,14 +3749,17 @@ chat("uz_s_dadam_2", "Oila guruhi", "O", "guruh", "Oila guruhi: «Dadam biznes o
 Мама: Папа открыл бизнес 🤣
 """, hero="sardor", theme="mint", ask=OXIRI, prev="uz_s_dadam_1")
 
+# 27.12.2026 (Михаил «да»): «Qoʻshnining kosasi» — продолжение самого сильного ролика канала («Kosamni boʻsh
+# qaytarmang!») — сразу после «Wi-Fi», пока зрители его помнят; остальные сериалы сдвинуты на его место.
 SERIES = [["uz_s_mushuk_1", "uz_s_mushuk_2", "uz_s_mushuk_3"], ["uz_s_wifi_1", "uz_s_wifi_2"],
+          ["uz_s_kosa_1", "uz_s_kosa_2", "uz_s_kosa_3"],
           ["uz_s_sovchi_1", "uz_s_sovchi_2", "uz_s_sovchi_3"], ["uz_s_tel_1", "uz_s_tel_2"],
-          ["uz_s_kosa_1", "uz_s_kosa_2", "uz_s_kosa_3"], ["uz_s_dadam_1", "uz_s_dadam_2"]]
+          ["uz_s_dadam_1", "uz_s_dadam_2"]]
 SERIES_KEYS = [k for s in SERIES for k in s]
 # 24.12.2026 (Михаил: «сериалы в отдельный лист, чтобы люди быстрее первую серию нашли»): плейлист на каждый сериал,
 # части добавляются по порядку (uz_run.series_playlists)
-SERIES_NAMES = ["Qaynona va mushuk · Serial", "Qoʻshnining Wi-Fi'i · Serial", "Sovchilik · Serial",
-                "Dadamning yangi telefoni · Serial", "Qoʻshnining kosasi · Serial", "Dadam va mahalla guruhi · Serial"]
+SERIES_NAMES = ["Qaynona va mushuk · Serial", "Qoʻshnining Wi-Fi'i · Serial", "Qoʻshnining kosasi · Serial",
+                "Sovchilik · Serial", "Dadamning yangi telefoni · Serial", "Dadam va mahalla guruhi · Serial"]
 assert len(SERIES_NAMES) == len(SERIES)
 assert all(k in CHATS for k in SERIES_KEYS) and not set(SERIES_KEYS) & set(ORDER)
 for _s in SERIES:
