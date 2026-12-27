@@ -10,6 +10,7 @@
 import datetime as dt
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -18,6 +19,16 @@ import en_chats
 
 BASE = Path(__file__).resolve().parent
 BG = BASE / "brand" / "bg_balls.mp4"
+# 27.12.2026 (Михаил: «внизу каждый раз разные бери, а то люди одно и то же смотрят»): под чатом была одна склейка
+# на 32 с (коробки, кот, мишка) — каждый ролик лишь начинался с другого места, вёдра и банки повторялись. Теперь набор
+# из 21 нашего 3D-ролика Beautiful Shorts (ветка ptt-bg: bg/*.mp4 + list.txt; плинко, домино, маятники, сортировка,
+# плитки, подарки, стеклянные фрукты, шарики в коробке, кот, мишка…). Ролик k начинается с клипа (k·BG_STEP) % N и подклеивает
+# следующие, пока не наберётся BG_MIN с. Начало сдвигается на BG_STEP клипов от ролика к ролику (N=21 и шаг 5 —
+# взаимно простые: за 21 ролик каждый клип побудет первым), чтобы хвост одного ролика не был началом следующего;
+# повтор начала — через N роликов (≈7 дней при 3 в день). Ветку не достали — старая склейка BG (выкладка не срывается).
+BG_BRANCH = "ptt-bg"
+BG_MIN = 24.0
+BG_STEP = 5
 
 # ключ истории: (название без «| Funniest Texting Fails», крючок над чатом)
 STORIES = {
@@ -84,6 +95,39 @@ def meta(key):
     return {"title": (title + " #shorts")[:100], "description": desc, "tags": TAGS, "category": "23"}
 
 
+def ensure_bg(dest="/tmp/ptt-bg"):
+    d = Path(dest)
+    if not (d / "list.txt").exists():
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", BG_BRANCH, "--single-branch", en_chats.REPO, str(d)],
+                       check=True, stdin=subprocess.DEVNULL)
+    return d
+
+
+def bg_for(k, log=print):
+    """Фон под чатом для ролика k: (путь к видео, с какой секунды начать)."""
+    try:
+        d = ensure_bg()
+        clips = []
+        for line in (d / "list.txt").read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                name, dur = line.split()
+                clips.append((d / "bg" / name, float(dur)))
+        pick, tot, i = [], 0.0, (k * BG_STEP) % len(clips)
+        while tot < BG_MIN and len(pick) < len(clips):
+            pick.append(clips[i][0])
+            tot += clips[i][1]
+            i = (i + 1) % len(clips)
+        lst, out = Path(f"/tmp/ptt_bg_{k}.txt"), Path(f"/tmp/ptt_bg_{k}.mp4")
+        lst.write_text("".join(f"file '{p}'\n" for p in pick), encoding="utf-8")
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
+                        "-c", "copy", str(out)], check=True)
+        log(f"  фон: {', '.join(p.stem for p in pick)} ({tot:.0f} с)")
+        return out, 0.0
+    except Exception as e:
+        log(f"  фон: набор {BG_BRANCH} недоступен ({e}) — старая склейка")
+        return BG, (k * 5.3) % 30
+
+
 def render_one(key, dest, quotes_dir=None, log=print):
     q = Path(quotes_dir or en_chats.ensure_quotes()).resolve()
     dest = Path(dest).resolve()
@@ -95,10 +139,11 @@ def render_one(key, dest, quotes_dir=None, log=print):
     try:
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
+        bgp, bgss = bg_for(k, log)
         v = dict(chat=key, chat_data=bank.CHATS[key], seed=7700 + k, music=en_chats.MUSIC[k % len(en_chats.MUSIC)],
                  theme="imsg", fast=True, hook=_hook(key), mark="TEXTING FAILS", font_size=60,
                  online="", typing="", ask=ASK, labels=en_chats.UI["labels"],
-                 bg_video=str(BG), bg_ss=(k * 5.3) % 30, **LAYOUT)
+                 bg_video=str(bgp), bg_ss=bgss, **LAYOUT)
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
