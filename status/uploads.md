@@ -35,3 +35,4 @@
 | 2026-12-26 | 3 | №35 | kg_eje_baldar | https://youtube.com/shorts/JcO-gC4ZdGU | public |
 | 2026-12-27 | 1 | №36 | kg_dos_karyz | https://youtube.com/shorts/_ETIM2wmVHw | public |
 | 2026-12-27 | 2 | №37 | kg_apa_serial | https://youtube.com/shorts/-IgIxE44ZCA | public |
+| 2026-12-27 | 3 | №38 | kg_chata_tan | https://youtube.com/shorts/1nO6evy9p18 | public |
