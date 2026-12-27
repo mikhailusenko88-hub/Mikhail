@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-27 слот 2: переписка №23 tr_arkadas_referans https://youtube.com/shorts/Pp0T_3pJ6aw, за 19 с
+ВЫЛОЖЕНО 2026-12-27 слот 3: переписка №24 tr_baba_sesli https://youtube.com/shorts/8WiEZOQT5n8, за 28 с
 
 {
- "title": "Kanka: «Seni referans verdim» 😂 Arkadaşla Mesajlaşma #shorts",
- "description": "Kanka ile mesajlaşma 🙂\n\n— Kanka, iş görüşmesinde seni referans verdim\n— Tamam 🙂\n— Aradılar mı?\n— Aradılar, uzun uzun konuştuk\n— Ne dedin?\n— Merak etme. İşi bana verdiler 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam: 12 dakikalık sesli mesaj 😂 Babamla Mesajlaşma #shorts",
+ "description": "Babam ile mesajlaşma 🙂\n\n— 🎤 Sesli mesaj 12:47\n— Baba, 12 dakika?! Kısaca yazar mısın?\n— Kısaca: ben askerdeyken...\n— Baba 😅\n— Tamam. Pazar günü bize gel, mangal var 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:20:29 режим publish, событие workflow_dispatch
-17:20:29 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:20:32   переписка tr_arkadas_referans: 6 сообщений, ролик 16.4 с
-17:20:44 переписка №23 tr_arkadas_referans отрендерена за 15 с (1.1 МБ)
-17:20:46 YouTube: https://youtube.com/shorts/Pp0T_3pJ6aw
-17:20:47 в плейлисте
-17:20:48 статус: public uploaded
+20:20:32 режим publish, событие workflow_dispatch
+20:20:33 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:36   переписка tr_baba_sesli: 5 сообщений, ролик 15.5 с
+20:20:54 переписка №24 tr_baba_sesli отрендерена за 22 с (1.1 МБ)
+20:20:58 YouTube: https://youtube.com/shorts/8WiEZOQT5n8
+20:21:00 в плейлисте
+20:21:00 статус: public uploaded

@@ -21,3 +21,4 @@
 | 2026-12-26 | 3 | №21 | tr_kayinvalide_kedi | https://youtube.com/shorts/SyYczqfoO5E | public |
 | 2026-12-27 | 1 | №22 | tr_anne_staj | https://youtube.com/shorts/ZyDV1-5vyYg | public |
 | 2026-12-27 | 2 | №23 | tr_arkadas_referans | https://youtube.com/shorts/Pp0T_3pJ6aw | public |
+| 2026-12-27 | 3 | №24 | tr_baba_sesli | https://youtube.com/shorts/8WiEZOQT5n8 | public |
