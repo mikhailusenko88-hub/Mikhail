@@ -6,6 +6,7 @@ mode=gifts  — 6 коробок-подарков падают сверху в �
 mode=cake   — 6 кусочков торта падают сверху в противень;
 mode=orn    — 8 стеклянных ёлочных шаров падают в коробку с золотыми перегородками (26.12, к Новому году);
 mode=digits — золотые цифры «20 / 27» падают с поворотом в прорези той же формы в чёрном мраморе (26.12).
+mode=flutes — 6 бокалов для шампанского (цветной хрусталь, золотой ободок) ложатся в бархатный футляр по форме (27.12).
 blender -b -P fit2.py -- name=N mode=tiles [frames=…|range=S-E] [res=1080x1920] [samples=16]
 """
 import json
@@ -131,7 +132,7 @@ def wood(name):
     return m
 
 
-FLAT = MODE in ("orn", "digits")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
+FLAT = MODE in ("orn", "digits", "flutes")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
 
 
 def box(name, size, loc, m, bevel=0.002, segs=3, smooth=True):
@@ -164,6 +165,9 @@ elif MODE == "orn":                         # ячейка = диаметр ша
 elif MODE == "digits":                      # блок 2×2 цифры
     HW, HD, DEP = 0.30, 0.40, 0.03
     NX, NY = 2, 2
+elif MODE == "flutes":                      # футляр: 6 бокалов лёжа поперёк кадра, ножкой то влево, то вправо
+    HW, HD, DEP = float(A.get("fw", "0.25")), float(A.get("fd", "0.384")), 0.03
+    NX, NY = 1, 6
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
@@ -187,6 +191,17 @@ elif MODE == "digits":
     m_floor = marble("floor", (0.010, 0.010, 0.012), (0.75, 0.58, 0.25), scale=2.2, rough=float(A.get("frough", "0.4")), w=0.006,
                      coat=float(A.get("fcoat", "0")))  # чёрный мрамор с золотом
     m_pit = mat("pit", (0.40, 0.02, 0.04), rough=0.8)[0]                                       # красный бархат в прорезях
+elif MODE == "flutes":
+    m_floor = marble("floor", (0.010, 0.010, 0.012), (0.75, 0.58, 0.25), scale=2.2, rough=float(A.get("frough", "0.4")), w=0.006,
+                     coat=float(A.get("fcoat", "0")))  # чёрный мрамор с золотом
+    vc = tuple(float(v) for v in A.get("vcol", "0.30,0.012,0.03").split(","))
+    m_pit = mat("velvet", vc, rough=0.9)[0]                                                    # бархат футляра (бордо)
+    bs = m_pit.node_tree.nodes["Principled BSDF"]
+    try:
+        bs.inputs["Sheen Weight"].default_value = 0.8                                          # бархатный отлив по краям
+        bs.inputs["Sheen Tint"].default_value = (1.0, 0.55, 0.55, 1)
+    except Exception:
+        pass
 else:
     m_floor = wood("floor")                                                                    # стол тёмного ореха
     m_pit = mat("pit", (0.05, 0.05, 0.055), rough=0.6)[0]                                       # противень — тёмный
@@ -198,12 +213,99 @@ for k in KS:                                 # пол собирается по�
     segs.append((yc + HD / 2, yc + P - HD / 2, -WF / 2, WF / 2))          # между дырами — во всю ширину
     if MODE == "digits":
         continue                              # у цифр полоса с прорезями — отдельно, булевой разностью
+    if MODE == "flutes":                      # по бокам футляра — мрамор с отступом под золотую рамку
+        segs.append((yc - HD / 2, yc + HD / 2, -WF / 2, -HW / 2))
+        segs.append((yc - HD / 2, yc + HD / 2, HW / 2, WF / 2))
+        continue
     segs.append((yc - HD / 2, yc + HD / 2, -WF / 2, -HW / 2))             # слева от дыры
     segs.append((yc - HD / 2, yc + HD / 2, HW / 2, WF / 2))               # справа
 for i, (y0, y1, x0, x1) in enumerate(segs):
     box(f"fl{i}", (x1 - x0, y1 - y0, TH), ((x0 + x1) / 2, (y0 + y1) / 2, -TH / 2), m_floor, bevel=0, smooth=not FLAT)
 for k in KS:                                 # дно дыры
+    if MODE == "flutes":
+        continue                              # у футляра дна нет: бархатный брусок с ложементами (ниже)
     box(f"pit{k}", (HW, HD, 0.004), (0, k * P, -DEP - 0.002), m_pit, bevel=0, smooth=not FLAT)
+
+# ---------------- бокалы для шампанского: тело вращения ----------------
+FL = {}
+if MODE == "flutes":
+    FLEN = float(A.get("flen", "0.205"))      # длина бокала (ножка + чаша)
+    # профиль (r, u) снаружи от дна ножки к ободку и обратно по внутренней стенке чаши; u — доля длины
+    OUTER = [(0.0, 0.0), (0.118, 0.0), (0.118, 0.010), (0.100, 0.016), (0.040, 0.030), (0.017, 0.055), (0.016, 0.420),
+             (0.022, 0.445), (0.040, 0.470), (0.066, 0.520), (0.088, 0.600), (0.100, 0.700), (0.104, 0.800),
+             (0.102, 0.900), (0.098, 1.0)]
+    INNER = [(0.092, 1.0), (0.096, 0.900), (0.098, 0.800), (0.094, 0.700), (0.082, 0.605), (0.060, 0.535),
+             (0.034, 0.492), (0.0, 0.482)]
+    RMAX = 0.118 * FLEN
+
+    def lathe(prof, sign, grow=0.0, seg=56):
+        """тело вращения вдоль x (sign — куда смотрит чаша), центр — середина длины"""
+        verts, faces, rings = [], [], []
+        for r, u in prof:
+            x = sign * (u - 0.5) * FLEN * (1 + grow * 0.25)
+            rr = r * FLEN * (1 + grow) + (grow * 0.02 if r > 0 else 0.0)
+            if rr <= 1e-9:
+                verts.append((x, 0.0, 0.0))
+                rings.append([len(verts) - 1])
+            else:
+                ring = []
+                for j in range(seg):
+                    a = 2 * math.pi * j / seg
+                    verts.append((x, rr * math.cos(a), rr * math.sin(a)))
+                    ring.append(len(verts) - 1)
+                rings.append(ring)
+        for ra, rb in zip(rings, rings[1:]):
+            if len(ra) == 1 and len(rb) == 1:
+                continue
+            if len(ra) == 1:
+                for j in range(seg):
+                    faces.append((ra[0], rb[(j + 1) % seg], rb[j]))
+            elif len(rb) == 1:
+                for j in range(seg):
+                    faces.append((ra[j], ra[(j + 1) % seg], rb[0]))
+            else:
+                for j in range(seg):
+                    faces.append((ra[j], ra[(j + 1) % seg], rb[(j + 1) % seg], rb[j]))
+        if sign < 0:
+            faces = [tuple(reversed(f)) for f in faces]
+        me = bpy.data.meshes.new("flute")
+        me.from_pydata(verts, [], faces)
+        me.update()
+        me.validate()
+        import bmesh
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+        bm.to_mesh(me)
+        bm.free()
+        for pg in me.polygons:
+            pg.use_smooth = True
+        return me
+
+    SOLID = OUTER + [(0.0, 1.0)]              # для ложемента — сплошной силуэт с запасом
+    for sgn in (1, -1):
+        FL[sgn] = (lathe(OUTER + INNER, sgn), lathe(SOLID, sgn, grow=float(A.get("grow", "0.06"))))
+    FZ = float(A.get("fz", "-0.006"))         # ось бокала: чуть ниже пола — бокал утоплен в бархат больше чем наполовину
+    m_frame = mat("frame", (1.0, 0.75, 0.30), rough=0.22, metal=1.0)[0]
+    FWID = 0.006
+    for k in KS:                              # бархатный брусок футляра с ложементами по форме бокалов + золотая рамка
+        yc = k * P
+        reg = box(f"case{k}", (HW, HD, TH), (0, yc, -TH / 2), m_pit, bevel=0, smooth=False)
+        for iy in range(NY):
+            sgn = 1 if iy % 2 == 0 else -1
+            y = yc - HD / 2 + (HD / NY) * (iy + 0.5)
+            co = bpy.data.objects.new(f"cut{k}_{iy}", FL[sgn][1])
+            sc.collection.objects.link(co)
+            co.location = (0.0, y, FZ)
+            co.hide_render = True
+            co.display_type = "WIRE"
+            md = reg.modifiers.new(f"b{iy}", "BOOLEAN")
+            md.operation = "DIFFERENCE"
+            md.solver = "EXACT"
+            md.object = co
+        for (sx_, sy_, x_, y_) in ((HW + 2 * FWID, FWID, 0, yc - HD / 2 - FWID / 2), (HW + 2 * FWID, FWID, 0, yc + HD / 2 + FWID / 2),
+                                   (FWID, HD, -HW / 2 - FWID / 2, yc), (FWID, HD, HW / 2 + FWID / 2, yc)):
+            box(f"fr{k}_{x_:.2f}_{y_:.2f}", (sx_, sy_, 0.004), (x_, y_, 0.0005), m_frame, bevel=0.0012, segs=2)
 
 # ---------------- цифры: меши из текста ----------------
 FONT = None
@@ -309,6 +411,7 @@ PAL = {
     "cake": [(0.40, 0.20, 0.08), (0.95, 0.75, 0.80), (0.98, 0.95, 0.85), (0.55, 0.85, 0.55), (0.95, 0.85, 0.40), (0.60, 0.35, 0.65)],
     "orn": [(0.62, 0.012, 0.02)] * 8,
     "digits": [tuple(float(v) for v in A.get("gcol", "0.92,0.58,0.16").split(","))] * 4,
+    "flutes": [(1.0, 0.72, 0.30), (1.0, 0.45, 0.58), (0.35, 0.92, 0.55), (0.40, 0.60, 1.0), (0.75, 0.45, 1.0), (0.96, 0.96, 0.98)],
 }[MODE]
 # ёлочные шары: (основа, металл основы, узор, металл узора, рисунок) — как LOOKS в ornament.py
 ORN_LOOKS = [
@@ -334,6 +437,8 @@ def piece_mat(i):
         m = orn_mat(i)
     elif MODE == "digits":
         m = mat(f"goldd{i}", c, rough=float(A.get("grough", "0.18")), metal=1.0, coat=0.3)[0]
+    elif MODE == "flutes":
+        m = mat(f"crystal{i}", c, rough=0.0, trans=1.0, ior=1.5)[0]
     elif MODE == "gifts":
         m = mat(f"paper{i}", c, rough=0.35, coat=0.4)[0]
     else:
@@ -453,6 +558,24 @@ def make_piece(k, i, ix, iy):
     if MODE == "tiles":
         o = box(f"p{k}_{i}", (sx, sy, DEP), (x, y, zf), m, bevel=0.0015)
         return o, (x, y, zf)
+    if MODE == "flutes":                      # бокал + золотой ободок
+        sgn = 1 if iy % 2 == 0 else -1
+        zf = FZ
+        o = bpy.data.objects.new(f"p{k}_{i}", FL[sgn][0])
+        sc.collection.objects.link(o)
+        o.data = FL[sgn][0].copy()
+        o.data.materials.append(m)
+        o.location = (x, y, zf)
+        rx = sgn * 0.5 * FLEN
+        rr = 0.095 * FLEN
+        bpy.ops.mesh.primitive_torus_add(major_radius=rr, minor_radius=0.0011, major_segments=56, minor_segments=8,
+                                         location=(x + rx, y, zf), rotation=(0, math.radians(90), 0))
+        rim = bpy.context.active_object
+        bpy.ops.object.shade_smooth()
+        rim.data.materials.append(m_gold)
+        rim.parent = o
+        rim.matrix_parent_inverse = o.matrix_world.inverted()
+        return o, (x, y, zf)
     if MODE == "digits":
         ch = CHARS[(ix, iy)]
         o = bpy.data.objects.new(f"p{k}_{i}", DIG[ch][0])
@@ -529,15 +652,21 @@ for k in KS:
             for f, xx, zz in keys:
                 o.location = (xx, y, zz)
                 o.keyframe_insert("location", frame=f)
-        elif MODE in ("orn", "digits"):
+        elif MODE in ("orn", "digits", "flutes"):
             if k >= 1:
                 o.location = (x, y, 0.6)      # над кадром — не видно
                 continue
             h0 = float(A.get("h0", "0.5")) + 0.02 * (i % 3)     # входит из-за верхнего края кадра
             fall = int(A.get("fall", "12" if MODE == "orn" else "16"))
+            if MODE == "flutes":
+                h0 = float(A.get("h0", "0.42")) + 0.02 * (i % 3)
             if MODE == "orn":
                 r0 = (math.radians(rng.uniform(-35, 35)), math.radians(rng.uniform(-35, 35)), math.radians(rng.uniform(-60, 60)))
                 bounce = ((tl, zf), (tl + 4, zf + 0.012), (tl + 8, zf), (tl + 11, zf + 0.003), (tl + 14, zf))
+            elif MODE == "flutes":            # бокал плывёт вниз, разворачиваясь, и мягко ложится в бархат
+                sgn = 1 if i % 2 == 0 else -1
+                r0 = (math.radians(rng.uniform(-40, 40)), math.radians(rng.uniform(-15, 15)), sgn * math.radians(rng.uniform(60, 110)))
+                bounce = ((tl, zf), (tl + 3, zf + 0.004), (tl + 6, zf), (tl + 8, zf + 0.001), (tl + 10, zf))
             else:                             # цифра крутится в воздухе и встаёт точно по прорези
                 sgn = 1 if i % 2 == 0 else -1
                 r0 = (math.radians(rng.uniform(-12, 12)), math.radians(rng.uniform(-12, 12)), sgn * math.radians(rng.uniform(100, 190)))
@@ -556,7 +685,7 @@ for k in KS:
             o.keyframe_insert("location", frame=tl - fall)
             o.keyframe_insert("rotation_euler", frame=tl - fall)
             o.rotation_euler = (0, 0, 0)
-            o.keyframe_insert("rotation_euler", frame=tl - (4 if MODE == "digits" else 2))   # выровнена ещё над прорезью
+            o.keyframe_insert("rotation_euler", frame=tl - (4 if MODE in ("digits", "flutes") else 2))   # выровнена ещё над прорезью
             for f, zz in bounce:
                 o.location = (x, y, zz)
                 o.keyframe_insert("location", frame=f)
@@ -626,7 +755,7 @@ w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
 LIGHTS = [area("key", (-0.8, -0.5, 1.0), (0, 0, 0), 1.4, float(A.get("kpow", "110")), (1.0, 0.95, 0.88)),
           area("fill", (0.6, -0.3, 0.7), (0, 0, 0), 1.0, float(A.get("fpow", "12")), (0.9, 0.95, 1.0)),
           area("back", (0.0, 0.9, 0.5), (0, 0, 0), 1.2, float(A.get("bpow", "40")))]
-RPOW = float(A.get("rpow", {"digits": "4", "orn": "20"}.get(MODE, "0")))
+RPOW = float(A.get("rpow", {"digits": "4", "orn": "20", "flutes": "6"}.get(MODE, "0")))
 if RPOW > 0:                                  # софтбокс по зеркальному направлению от камеры — золото и глянец шаров светятся
     LIGHTS.append(area("soft", (0.0, 0.55, 0.95), (0, 0, 0), float(A.get("rsize", "1.0")), RPOW, (1.0, 0.97, 0.92)))
 cd_ = bpy.data.cameras.new("cam")

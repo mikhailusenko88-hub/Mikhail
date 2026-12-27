@@ -1,3 +1,4 @@
-# 2026-12-26 22:55 МСК — шары v4: тёмно-синий пол без дымки (слабее софтбокс и задний свет)
-pfo7 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=8 bpow=15
-pfo8 py=fit2.py mode=orn frames=190 res=540x960 samples=12 noise=0.05 rpow=5 bpow=20 kpow=90 frough=0.55
+# 2026-12-27 09:50 МСК — новый вид петли: 6 бокалов для шампанского ложатся в бархатный футляр (fit2.py mode=flutes)
+pfl1 py=fit2.py mode=flutes frames=1,140,175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03
+pfl2 py=fit2.py mode=flutes frames=175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03 rpow=14 bpow=60
+pfl3 py=fit2.py mode=flutes frames=175,196 res=540x960 samples=12 noise=0.05 ty0=-0.03 vcol=0.02,0.03,0.12 dist=0.80
