@@ -1,13 +1,13 @@
-# 2026-12-27 10:15 МСК — чистовые: 6 бокалов для шампанского в бархатный футляр (fit2.py mode=flutes), 900×1600, 12 сэмплов
-ffl01 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=1-20
-ffl02 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=21-40
-ffl03 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=41-60
-ffl04 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=61-80
-ffl05 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=81-100
-ffl06 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=101-120
-ffl07 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=121-140
-ffl08 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=141-160
-ffl09 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=161-180
-ffl10 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=181-200
-ffl11 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=201-220
-ffl12 py=fit2.py mode=flutes res=900x1600 samples=12 noise=0.05 ty0=-0.07 dist=0.84 vcol=0.11,0.004,0.012 range=221-240
+# 2026-12-27 10:20 МСК — чистовые: плитки-2 — те же 8 стеклянных плиток, сочная радуга на тёмном камне (vt=Standard), 900×1600, 12 сэмплов
+fnt01 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=1-20
+fnt02 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=21-40
+fnt03 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=41-60
+fnt04 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=61-80
+fnt05 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=81-100
+fnt06 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=101-120
+fnt07 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=121-140
+fnt08 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=141-160
+fnt09 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=161-180
+fnt10 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=181-200
+fnt11 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=201-220
+fnt12 py=fit2.py mode=tiles res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=221-240
