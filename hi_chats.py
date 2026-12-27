@@ -30,6 +30,8 @@ HASH_Y = "#funnychat #whatsappchat #hindichat #dosti #crush #comedy #hindi #shor
 TAGS_Y = ["funny whatsapp chat", "funny chat", "hindi chat", "whatsapp chat story", "dosti", "best friend",
           "crush", "college life", "hostel life", "exam", "hinglish", "hindi comedy", "shorts"]
 DEV_Y = " | मज़ेदार चैट"
+HASH_SW = "#funnychat #whatsappchat #hindichat #funnyquestions #dosti #comedy #hindi #shorts"
+TAGS_SW = TAGS_Y[:-1] + ["funny questions", "funny answers", "aisa sawal kabhi suna hai", "shorts"]
 DEV_LINE_Y = "दोस्ती, प्यार और पढ़ाई की मज़ेदार चैट 😂 रोज़ नई चैट — सब्सक्राइब करें!"
 # 15.12.2026 (Михаил: «чтобы Индию контент цеплял, а не другие страны»): почти половина просмотров шла не из Индии.
 # Язык ролика YouTube узнаёт по названию, описанию и субтитрам — хинглиш латиницей похож на английский, поэтому
@@ -100,6 +102,11 @@ def meta(key):
                 "Jawab comment mein likho 👇 Sirf 1% sahi batate hain 🧠\n\n\n\n"
                 f"Sahi jawab: {c['ans']}\n\nRoz nayi paheli — subscribe karo! 🔔\n\n" + HASH_PZ)
         return {"title": title_of(c, dev=DEV_PZ), "description": desc, "tags": TAGS_PZ, "category": "23"}
+    if c.get("line") == "sw":               # 27.12: цепочка «глупый вопрос — глупый ответ»
+        desc = (f"{c['title']}\n{DEV_LINE_Y}\n\n{body}\n\n"
+                "Kaunsa jawab sabse best laga? Comment karo 👇\nAise dost ko tag karo 😂\n"
+                "Roz nayi chat — subscribe karo! 🔔\n\n" + HASH_SW)
+        return {"title": title_of(c, young=True), "description": desc, "tags": TAGS_SW, "category": "23"}
     if key.startswith("hi_y_") or c.get("line") == "fun":
         desc = (f"{c['title']}\n{DEV_LINE_Y}\n\n{body}\n\n"
                 "Apne us dost ko tag karo 😂 Comment karo 👇\nRoz nayi chat — subscribe karo! 🔔\n\n" + HASH_Y)

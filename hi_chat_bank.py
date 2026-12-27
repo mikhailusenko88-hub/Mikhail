@@ -3582,9 +3582,135 @@ fam("hi_f_saas_bahu_tv", "Family Group", "F", "group", "Ghar mein TV kiska? :rof
 <Papa> Tum padhai karo :ok:
 """)
 
+# ───────── 27.12.2026 (Михаил «делай»): линия «sw» — цепочка «глупый вопрос — ещё глупее ответ» ─────────
+# Разбор канала: каждый ролик быстро останавливается, лайков и комментариев почти нет;
+# у лидеров ниши самый сильный ролик — цепочка вопросов с дурацкими ответами («Aisa Sawal Kabhi Suna Hai?»).
+# Неделю ставим её в слот 3 (22:00 IST) вместо пахели; пахели остаются в очереди за ней. В конце — призыв
+# выбрать лучший ответ в комментариях.
+SW_ASK = "Kaunsa jawab sabse best laga? Comment karo"   # эмодзи в этой строке рендер не рисует
+NAMES.update({"Aman": (60, 110, 180), "Rahul": (200, 120, 60), "Neha": (190, 80, 110), "Sid": (70, 150, 80),
+              "Sir": (120, 120, 140), "Bunty": (200, 120, 60)})
+
+
+def sw(key, who, avatar, color, hook, title, msgs):
+    chat(key, who, avatar, color, title, msgs, hook=hook, ask=SW_ASK, line="sw")
+
+
+sw("hi_sw_sawal", "Homies", "H", "group", "Aisa sawal kabhi suna hai? :think:",
+   "Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat", """
+<Aman> Sawal: koi 10 din bina soye kaise reh sakta hai?
+<Rahul> Exam ke time :sweat:
+<Aman> Raat ko so jaayega na :rofl:
+<Neha> Meri baari: aisi kya cheez hai jo sirf badhti hai, kabhi ghatti nahi?
+<Rahul> Mera wajan
+<Neha> Umar, pagal :laugh:
+<Sid> Last: kis mahine mein log sabse kam bolte hain?
+<Rahul> Jis mahine result aata hai
+<Sid> February. Sabse chhota hai :smile:
+<Rahul> Tum log sawal nahi, beizzati pooch rahe ho :rofl:
+""")
+
+sw("hi_sw_haathi", "Bunty", "B", "frnd", "99% log 3rd sawal pe fail :think:",
+   "Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat", """
+> Bunty, haathi ko fridge mein kaise daaloge?
+< Fridge kholo, haathi daalo, band karo :ok:
+> Aur giraffe ko?
+< Fridge kholo, haathi nikalo, giraffe daalo :smile:
+> Jungle mein sher ki meeting hai. Kaun nahi aaya?
+< Giraffe. Fridge mein band hai :rofl:
+> Nadi mein magarmach hain. Paar kaise karoge?
+< Tair ke. Saare magarmach meeting mein hain :laugh:
+> Bhai tu toh genius nikla :eyes:
+""")
+
+sw("hi_sw_business", "Bunty", "B", "frnd", "Bunty ka billionaire idea :money:",
+   "Bunty ka Billionaire Business Idea 💡😂 | Funny WhatsApp Chat", """
+< Bhai, mere paas business idea hai :money:
+> Bol
+< Garmi mein baraf bechunga
+> Aur sardi mein?
+< Fridge mein rakh dunga, agli garmi tak :ok:
+> Doosra idea?
+< Chhatri ki dukaan. Baarish nahi hui toh "dhoop wali" bolke bechunga
+> Teesra?
+< Coaching kholunga: "Business kaise karein"
+> Tera koi business chala hai?
+< Nahi. Isliye toh coaching kholunga :rofl:
+""")
+
+sw("hi_sw_teacher", "Class 10-B", "C", "teacher", "Bunty ke jawab sun ke Sir pagal :rofl:",
+   "Paani ka formula? Bunty: H I J K L M N O 😂 | Funny WhatsApp Chat", """
+<Sir> Bunty, paani ka formula batao
+<Bunty> H I J K L M N O
+<Sir> Ye kya hai?
+<Bunty> Aapne hi kaha tha "H to O" :smile:
+<Sir> 1 kele ke 3 tukde, 2 kele ke 6. Toh 5 kele ke?
+<Bunty> Fruit chaat, sir :laugh:
+<Sir> Kal school kyun nahi aaye?
+<Bunty> Aapne kaha tha "kal aana". Main aaj aa gaya :ok:
+<Sir> Class se bahar jao!
+<Bunty> Group se kaise jaun sir? Admin toh aap ho :rofl:
+""")
+
+sw("hi_sw_mummy", "Mummy", "M", "mom", "Mummy ne 1 doodh manga… :eyes:",
+   "Mummy ne 1 doodh manga… beta 6 le aaya 😂 | Funny WhatsApp Chat", """
+< Beta, ek doodh ka packet lana. Ande mil jaayein toh 6 le aana
+> Le aaya mummy :ok:
+< 6 doodh ke packet?? :angry:
+> Ande mil gaye the na :smile:
+< Achha, bartan dho de
+> Dho diye
+< Plate pe toh masala laga hai
+> Aapne dhone ko kaha tha, saaf karne ko nahi :rofl:
+< Ruk, tere Papa ko bolti hoon :angry:
+> Papa ne hi sikhaya hai :eyes:
+""")
+
+sw("hi_sw_interview", "HR", "H", "teacher", "Interview mein aise jawab :eyes:",
+   "Interview mein aise jawab 💀 Salary 15 hazaar | Funny WhatsApp Chat", """
+< Apni ek kamzori batao
+> Main bahut sach bolta hoon
+< Ye kamzori nahi hai
+> Mujhe farak nahi padta aap kya sochte ho :smile:
+< 5 saal baad khud ko kahan dekhte ho?
+> Aapki kursi pe :ok:
+< Salary kitni chahiye?
+> Aap kitna doge?
+< 15 hazaar
+> Theek hai. Kaam bhi 15 hazaar jitna hi karunga :rofl:
+""")
+
+sw("hi_sw_seedha", "Rahul", "R", "frnd", "Dost se seedha jawab mile toh batana :laugh:",
+   "Dost se ek bhi seedha jawab nahi milta 😂 | Funny WhatsApp Chat", """
+> Kahan hai?
+< Duniya mein
+> Arre kis jagah?
+< Apni jagah pe :smile:
+> Kya kar raha hai?
+< Saans le raha hoon
+> Khana khaya?
+< Haan, muh se :ok:
+> Kal exam hai, yaad hai?
+< Ab yaad dila diya… neend udd gayi :sweat:
+""")
+
+sw("hi_sw_chotu", "Chotu", "C", "kid", "Chhote bhai ke sawal :think:",
+   "Chhote bhai ke sawal, Didi ka dimag kharab 🤯 | Funny WhatsApp Chat", """
+< Didi, machhli paani mein kyun rehti hai?
+> Wahi uska ghar hai
+< Toh usse pyaas lagti hai? :think:
+> Pata nahi
+< Sab "good night" bolte hain. Raat good kab hoti hai?
+> So ja Chotu
+< Last: main padhke bada aadmi bana, toh chhota kaun rahega? :think:
+> So ja, warna Mummy ko bolti hoon :angry:
+< Toh mera jawab? :eyes:
+""")
+
 H72_LINES = {1: [k for k in CHATS if CHATS[k].get("line") == "fam"],
              2: [k for k in CHATS if CHATS[k].get("line") == "fun" and k != "hi_p_ny_shayari"],   # шаяри — 31.12
-             3: [k for k in CHATS if CHATS[k].get("line") == "pz"]}
+             3: [k for k in CHATS if CHATS[k].get("line") == "sw"]          # 27.12: сначала цепочки,
+                + [k for k in CHATS if CHATS[k].get("line") == "pz"]}         # потом пахели
 
 
 YOUNG = ["hi_y_bhaiya", "hi_y_goa", "hi_y_syllabus", "hi_y_notes", "hi_y_udhaar", "hi_y_fees", "hi_y_late",
