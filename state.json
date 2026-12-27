@@ -21,7 +21,8 @@
   "tr_es_anahtar",
   "tr_baba_isik",
   "tr_kayinvalide_kedi",
-  "tr_anne_staj"
+  "tr_anne_staj",
+  "tr_arkadas_referans"
  ],
  "history": [
   {
@@ -243,6 +244,16 @@
    "title": "Annem: «Ben de geliyorum» 😅 Annemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-27 12:21 МСК"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 2,
+   "key": "tr_arkadas_referans",
+   "no": 23,
+   "link": "https://youtube.com/shorts/Pp0T_3pJ6aw",
+   "title": "Kanka: «Seni referans verdim» 😂 Arkadaşla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-27 17:20 МСК"
   }
  ]
 }
