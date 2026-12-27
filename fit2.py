@@ -67,7 +67,7 @@ sc.render.fps = FPS
 sc.frame_start, sc.frame_end = 1, T
 sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 94
-sc.view_settings.view_transform = "AgX"
+sc.view_settings.view_transform = A.get("vt", "AgX")
 try:
     sc.view_settings.look = A.get("look", "AgX - Punchy")
 except Exception:

@@ -1,4 +1,3 @@
-# 2026-12-27 10:00 МСК — плитки-2: неоновые стеклянные плитки на почти чёрном камне (fit2.py mode=tiles, temit, glow)
-pnt1 py=fit2.py mode=tiles frames=60,150,200 res=540x960 samples=12 noise=0.05 temit=1.5 fbase=0.015,0.015,0.02 fvein=0.10,0.10,0.12 glow=1
-pnt2 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 temit=3 ev=-1.0 fbase=0.015,0.015,0.02 fvein=0.10,0.10,0.12 glow=1 gthr=1.0
-pnt3 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 temit=1.0 fbase=0.03,0.03,0.035 fvein=0.16,0.16,0.18
+# 2026-12-27 10:10 МСК — плитки-2 v2: настоящий неон — Standard вместо AgX (AgX выбеливал свечение в пастель), свет тише
+pnt4 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 vt=Standard look=None ev=-1.2 temit=2 kpow=40 bpow=15 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 glow=1 gthr=0.9
+pnt5 py=fit2.py mode=tiles frames=150,200 res=540x960 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10
