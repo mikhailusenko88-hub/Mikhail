@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-26 слот 3: переписка №21 tr_kayinvalide_kedi https://youtube.com/shorts/SyYczqfoO5E, за 26 с
+ВЫЛОЖЕНО 2026-12-27 слот 1: переписка №22 tr_anne_staj https://youtube.com/shorts/ZyDV1-5vyYg, за 32 с
 
 {
- "title": "Kayınvalidem: «Komşunun gelini bebek bekliyormuş» 🙈 Gelin ve Kayınvalide #shorts",
- "description": "Kayınvalidem ile mesajlaşma 🙂\n\n— Zeynep kızım, komşunun gelini bebek bekliyormuş 😍\n— Ne güzel anne 🙂\n— Ayşe teyzenin gelini de\n— Çok güzel...\n— Bizim evde de bebek sesi duymak isterim 🙂\n— Anne, size bir kedi yavrusu aldık. Yarın getiriyoruz 🙂\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Annem: «Ben de geliyorum» 😅 Annemle Mesajlaşma #shorts",
+ "description": "Annem ile mesajlaşma 🙂\n\n— Can, yarın iş görüşmen var mı?\n— Evet anne, staj görüşmesi\n— Ben de geliyorum\n— Anne, olmaz 😅\n— Neden? Seni ben daha güzel anlatırım\n— Anne, görüşme online\n— Kameranın arkasında dururum 🙂\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:21:48 режим publish, событие workflow_dispatch
-20:21:48 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:21:50   переписка tr_kayinvalide_kedi: 6 сообщений, ролик 19.7 с
-20:22:12 переписка №21 tr_kayinvalide_kedi отрендерена за 24 с (4.2 МБ)
-20:22:13 YouTube: https://youtube.com/shorts/SyYczqfoO5E
-20:22:14 в плейлисте
-20:22:14 статус: public uploaded
+12:20:39 режим publish, событие workflow_dispatch
+12:20:40 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:43   переписка tr_anne_staj: 7 сообщений, ролик 20.4 с
+12:21:08 переписка №22 tr_anne_staj отрендерена за 29 с (1.5 МБ)
+12:21:10 YouTube: https://youtube.com/shorts/ZyDV1-5vyYg
+12:21:11 в плейлисте
+12:21:11 статус: public uploaded
