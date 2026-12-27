@@ -1,29 +1,38 @@
 # Скан: search:yozishmalar @UZ
-Проверено: 2026-12-06 18:14 UTC · HTTP 200 · найдено 21
+Проверено: 2026-12-27 12:32 UTC · HTTP 200 · найдено 35
 Ссылка: https://www.youtube.com/results?search_query=yozishmalar&gl=UZ
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | 1000 | ? | ? | К И З И Л К Е Т М О Н ТВ (@kizilketmon, 2750) | ? | Yozishmalar ❤️🧸 |
-| 2 | 5100 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | ? | 1-qism. Tôliq video kanalda. #yozishmalar #abbosochilovyozishmalar #yozishmalihikoyalar |
-| 3 | 701 | ? | ? | ИПУ 1/4🏛️ (@студенка_ипу, 24100) | ? | 🫠🫠🫠#shorts#love#lovestory#yozishmalar |
-| 4 | 296 | ? | ? | Yozishmalar (@yozishmalar1, ?) | ? | Когда у нее тяжелый характер 😤 |
-| 5 | 157 | ? | ? | YASINA DADASINIQIZI (@YasinaDadasiniqizi, 325) | ? | #shortvideo #yozishmalar #bonamur #munisa #sevishganlar_suxbati #smslar #trend #kulgu |
-| 6 | 7181 | 913 дн | 7 | YOZISHMALAR (@YozishmalarN1, 193) | 7:48 | LA'NATLANGAN ANNABELL 2- QISM ( DAXSHATNING OSHKOR BO'LISHI ) |
-| 7 | 187176 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 6:31 | SEVGANIM O'Z AKAMGA YOR BO'LDI ( 1- qism ) |
-| 8 | 223807 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 8:03 | XIYONAT 2 .QIZ BARCHASIGA ROZI BÔLDI |
-| 9 | 247 | ? | ? | Ilyos Kamalov (@Ilyos_Kamolov, 8710) | ? | Sizlarga yozsam yozishmalar sir saqlanadimi? |
-| 10 | 109 | 1081 дн | ? | Yasina Qizcha (@YasinaQizcha, 1) | ? | #trend #yozishmalar |
-| 11 | 376 | ? | ? | Yozishmalar (@yozishmalar1, ?) | ? | 17 сентября 2026 г. |
-| 12 | 608 | ? | ? | Nodirbek  (@USMONOV--NODIRBEK, ?) | ? | #youtube #shortvideo #kament #yozishmalar |
-| 13 | 642 | ? | ? | Sharipooff (@sharipooff, ?) | ? | Instagramda fake yozishmalar yasash #smartphone #stitchtricks #marketing #website #technol |
-| 14 | 203033 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 9:19 | ESHIGIM ORTIDA NOMALUM SHAXS 😱 |
-| 15 | 1006752 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 24:40 | DUGONAM YO'QOLIB QOLDI,TASHLANDIQ KULBADA ESA UNI...😱 |
-| 16 | 176750 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 10:34 | JIN👹 QIZNI SEVIB QOLDI.UNDAN KEYIN... |
-| 17 | 167295 | ? | ? | Abdunosir_blogger 😎 (@Abdunosir_blogger, ?) | 1:11 | Sevishganlar suhbati ( Sevgi 😍💋❤ ) |
-| 18 | 16408 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 8:16 | Murda o'g'risi 😱 (1-QISM) |
-| 19 | 76918 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 18:26 | MANYAK ISKANJASIDA QOLGAN QIZ😱 (TO'LIQ HOLDA) |
-| 20 | 65787 | ? | ? | ABBOS OCHILOV (@abbosochilov, 75200) | 7:58 | MAKTABDA VAFOT ETGAN DIREKTOR RUHI TAQIB QILDI 😱 |
-| 21 | 185506 | ? | ? | Abdunosir_blogger 😎 (@Abdunosir_blogger, ?) | 7:35 | Sevishganlar suhbati ( bir vaqtda 2 ta qiz bilan❤ / [xiyonat💔] ) |
+| 1 | 8179 | 934 дн | 8 | YOZISHMALAR (@YozishmalarN1, ?) | 7:48 | LA'NATLANGAN ANNABELL 2- QISM ( DAXSHATNING OSHKOR BO'LISHI ) |
+| 2 | 9137 | 25 ч | 8800 | Oila chati (@oilachati, ?) | ? | Xotinim: «Oyim ketyaptilar» 3-qism 😅 Yozishma · Переписка с женой #shorts |
+| 3 | 2673 | 4 ч | 16352 | Oila chati (@oilachati, ?) | ? | Boshligʻim yozdi: «Hammaga sovgʻa bor» 🙈 #shorts |
+| 4 | 41068 | 49 ч | 20150 | Oila chati (@oilachati, ?) | ? | «Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts |
+| 5 | 13 | 18 дн | ? | ЧатМем (@чатмем, ?) | ? | Бро ✊🏻 #yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shor |
+| 6 | ? | ? | ? | К И З И Л К Е Т М О Н ТВ (@kizilketmon, ?) | ? | Yozishmalar ❤️🧸 |
+| 7 | 16680 | ? | ? | ABBOS OCHILOV (@abbosochilov, ?) | 8:16 | Murda o'g'risi 😱 (1-QISM) |
+| 8 | 1008149 | ? | ? | ABBOS OCHILOV (@abbosochilov, ?) | 24:40 | DUGONAM YO'QOLIB QOLDI,TASHLANDIQ KULBADA ESA UNI...😱 |
+| 9 | 188386 | ? | ? | ABBOS OCHILOV (@abbosochilov, ?) | 6:31 | SEVGANIM O'Z AKAMGA YOR BO'LDI ( 1- qism ) |
+| 10 | 17956 | 70 ч | 6171 | Oila chati (@oilachati, ?) | ? | «Yangi yilga PlayStation» 😁 · Ukam bilan yozishma #shorts |
+| 11 | 9623 | 22 ч | 10551 | Oila chati (@oilachati, ?) | ? | Oyijon: «Soat 5:50 da osh tayyor» 😁 Переписка с мамой #shorts |
+| 12 | 3466 | 32 ч | 2605 | Oila chati (@oilachati, ?) | ? | Dadam: «Archa oldim» 😂 Yozishma · Переписка с папой #shorts |
+| 13 | 7769 | 46 ч | 4060 | Oila chati (@oilachati, ?) | ? | Qaynonam: «Yana nima bor?» 😆 Свекровь и невестка #shorts |
+| 14 | ? | ? | ? | Oila chati (@oilachati, ?) | ? | «Nevaramning rasmini yubor» 😅 · Qaynonam bilan yozishma #shorts |
+| 15 | ? | ? | ? | Oila chati (@oilachati, ?) | ? | «Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts |
+| 16 | 1994 | 8 ч | 6041 | ? (@?, ?) | ? | Xotinim yozdi: «Shkafni surib qoʻying» 😁 #shorts |
+| 17 | 5107 | 52 ч | 2360 | ? (@?, ?) | ? | Doʻstim: «Qovurma lagʻmonmi, suyuqmi?» 😂 Yozishma · Переписка с другом #shorts |
+| 18 | ? | ? | ? | ? (@?, ?) | ? | Qaynonam: «Hammasini yedim» ❤️ Yozishma · Свекровь и невестка #shorts |
+| 19 | ? | ? | ? | ? (@?, ?) | ? | Qaynonam: «Osh qanday boʻldi?» 😂 Yozishma · Свекровь и невестка #shorts |
+| 20 | ? | ? | ? | ? (@?, ?) | ? | Xotinim: «Oyim bir haftaga keladilar» 😂 Yozishma · Переписка с женой #shorts |
+| 21 | ? | ? | ? | ? (@?, ?) | ? | Xotinim: «50% chegirma!» 😂 Yozishma · Переписка с женой #shorts |
+| 22 | ? | ? | ? | ? (@?, ?) | ? | Xotinim: «Parol nima?» 🙈 Переписка с женой #shorts |
+| 23 | ? | ? | ? | ? (@?, ?) | ? | «Necha baho olding?» 🤣 · Dadam bilan yozishma #shorts |
+| 24 | ? | ? | ? | ? (@?, ?) | ? | Oila guruhi: dadam adashib yozdi 😂 Yozishma · Семейный чат #shorts |
+| 25 | 22373 | 3 дн | 6718 | ? (@?, ?) | ? | Buvijon: «NEGA BAQIRYAPSAN?» 😂 Yozishma · Переписка с бабушкой #shorts |
+| 26 | ? | ? | ? | ? (@?, ?) | ? | Qaynonamdan somsaning sirini soʻradim 😂 Yozishma · Свекровь и невестка #shorts |
+| 27 | ? | ? | ? | ? (@?, ?) | ? | «2 kilo ozdim!» 😆 · Xotinim bilan yozishma #shorts |
+| 28 | ? | ? | ? | ? (@?, ?) | ? | Sevgilim yozdi: «Kim bilan yozishyapsan?» 🤣 #shorts |
+| 29 | ? | ? | ? | ? (@?, ?) | ? | «Kichkina toʻy, atigi 800 kishi» 😂 Yozishma · Переписка с другом #shorts |
+| 30 | 66379 | 387 дн | 171 | ABBOS OCHILOV (@abbosochilov, ?) | 7:58 | MAKTABDA VAFOT ETGAN DIREKTOR RUHI TAQIB QILDI 😱 |
 
-Хэштеги у первых 30: #yozishmalar ×5, #shortvideo ×2, #trend ×2, #abbosochilovyozishmalar ×1, #yozishmalihikoyalar ×1, #love ×1, #lovestory ×1, #shorts ×1, #bonamur ×1, #kulgu ×1, #munisa ×1, #sevishganlar_suxbati ×1, #smslar ×1, #kament ×1, #youtube ×1, #marketing ×1, #smartphone ×1, #stitchtricks ×1, #technology ×1, #website ×1
+Хэштеги у первых 30: #shorts ×24, #hazil ×1, #kulgu ×1, #oila ×1, #ozbekiston ×1, #uzbekistan ×1, #yozishma ×1, #yozishmalar ×1, #переписка ×1
