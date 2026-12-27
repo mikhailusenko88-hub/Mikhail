@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-27 слот 1: переписка №82 uz_boshliq_sovga https://youtube.com/shorts/uNQl7IGLQcI, за 43 с
+ВЫЛОЖЕНО 2026-12-27 слот 2: переписка №83 uz_s_wifi_1 https://youtube.com/shorts/_sy_gedL4ig, за 47 с
 
 {
- "title": "Boshligʻim yozdi: «Hammaga sovgʻa bor» 🙈 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nBoshligʻim bilan yozishma 🙂\n\n— Hammangizni Yangi yil bilan tabriklayman! 🌲\n— Rahmat, sizni ham!\n— Hammaga sovgʻa bor 🙂\n— Qanaqa sovgʻa? 😍\n— 2-yanvarda ishga chiqasizlar 🙂\n\nПереписка (перевод):\n— Поздравляю всех с Новым годом! 🌲\n— Спасибо, и вас!\n— Всем есть подарок 🙂\n— Какой подарок? 😍\n— 2 января выходите на работу 🙂\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qoʻshni opa yozdi: «Wi-Fi parolingizni bering» 1-qism 🙈 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nQoʻshni opa bilan yozishma 🙂\n\n— Jasur, Wi-Fi parolingizni bir oyga bering. Oʻzimiznikini oʻrnatguncha\n— Mayli, opa: jasur2026\n— Opa, bir oy oʻtdi. Oʻzingiznikini oʻrnatdingizmi?\n— Ha! Kuchaytirgich oʻrnatdik 🙂\n— Endi sizning internet 3-qavatda ham ushlayapti 😍\n— …Mayli, opa. Men ham bir narsa oʻrnataman 🤔\n\nПереписка (перевод):\n— Жасур, дай пароль от Wi-Fi на месяц. Пока свой не проведём\n— Хорошо, апа: jasur2026\n— Апа, месяц прошёл. Провели свой?\n— Да! Поставили усилитель 🙂\n— Теперь ваш интернет ловит даже на 3-м этаже 😍\n— …Ладно, апа. Я тоже кое-что поставлю 🤔\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,22 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:37 режим publish, событие workflow_dispatch
-13:35:38 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:35:58 комментарии: роликов просмотрено: 15, комментариев: 59
-13:35:58 комментариев новых: 3, просьб: 0
-13:36:01   переписка uz_boshliq_sovga: 5 сообщений, ролик 13.9 с
-13:36:17 переписка uz_boshliq_sovga отрендерена за 19 с
-13:36:17 переписка №82: uz_boshliq_sovga (chat/uz_boshliq_sovga.mp4, 1.0 МБ)
-13:36:19 YouTube: https://youtube.com/shorts/uNQl7IGLQcI
-13:36:20 в плейлисте
-13:36:20 статус: public uploaded
+16:25:10 режим publish, событие schedule
+16:25:10 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:25:28 комментарии: роликов просмотрено: 15, комментариев: 64
+16:25:28 комментариев новых: 8, просьб: 0
+16:25:32   переписка uz_s_wifi_1: 7 сообщений, ролик 20.0 с
+16:25:52 переписка uz_s_wifi_1 отрендерена за 24 с
+16:25:52 переписка №83: uz_s_wifi_1 (chat/uz_s_wifi_1.mp4, 2.1 МБ)
+16:25:54 YouTube: https://youtube.com/shorts/_sy_gedL4ig
+16:25:55 в плейлисте
+16:25:55 статус: public uploaded
+16:25:57 сериал «Qoʻshnining Wi-Fi'i · Serial»: uz_s_wifi_1 — плейлист: 409 {
+  "error": {
+    "code": 409,
+    "message": "Requested entity already exists",
+    "errors": [
+      {
+        "message": "Requested entity already exists",
+        "domain": "global",
+        "rea

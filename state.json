@@ -2755,6 +2755,16 @@
    "link": "https://youtube.com/shorts/uNQl7IGLQcI",
    "title": "Boshligʻim yozdi: «Hammaga sovgʻa bor» 🙈 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-27",
+   "slot": 2,
+   "league": "chat",
+   "no": 83,
+   "final": false,
+   "link": "https://youtube.com/shorts/_sy_gedL4ig",
+   "title": "Qoʻshni opa yozdi: «Wi-Fi parolingizni bering» 1-qism 🙈 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3464,7 +3474,15 @@
   "UgzXswgDEpdj6hsI5FZ4AaABAg",
   "UgymH2KwczfATT9izpl4AaABAg",
   "UgzoRHkW08kqwLI53oV4AaABAg",
-  "UgwObUw1ydr-phY6joB4AaABAg"
+  "UgwObUw1ydr-phY6joB4AaABAg",
+  "UgyVec-uxpGLtLjkipV4AaABAg",
+  "UgyDFF3_hb8KneODvjZ4AaABAg",
+  "Ugxo4mLfO7hD2oSpaK94AaABAg",
+  "UgwpOP9_-95TM8niQPR4AaABAg",
+  "UgwSyW7HTn2AaKVz7Dt4AaABAg",
+  "UgxfrxobEYD0QLA3JUB4AaABAg",
+  "Ugw3HAy49_M1_W4sdMV4AaABAg",
+  "Ugz5rUuarHNluLnNt-54AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4228,7 +4246,8 @@
   "uz_s_mushuk_3",
   "uz_oyi_dieta",
   "uz_xotin_shkaf",
-  "uz_boshliq_sovga"
+  "uz_boshliq_sovga",
+  "uz_s_wifi_1"
  ],
  "long_done": [
   "toy_1"
