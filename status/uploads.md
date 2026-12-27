@@ -34,3 +34,4 @@
 | 2026-12-26 | 2 | №34 | kg_kuyo_balyk | https://youtube.com/shorts/NQ-5SOGpnE8 | public |
 | 2026-12-26 | 3 | №35 | kg_eje_baldar | https://youtube.com/shorts/JcO-gC4ZdGU | public |
 | 2026-12-27 | 1 | №36 | kg_dos_karyz | https://youtube.com/shorts/_ETIM2wmVHw | public |
+| 2026-12-27 | 2 | №37 | kg_apa_serial | https://youtube.com/shorts/-IgIxE44ZCA | public |
