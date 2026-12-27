@@ -1540,3 +1540,260 @@ chat("tr_es_yemek_deneme", "Zeynep", "Z", "es", "Zeynep: «Yeni tarif denedim» 
 
 ORDER += ['tr_anne_cay', 'tr_baba_fatura', 'tr_kayinvalide_tuz', 'tr_babaanne_whatsapp_durum', 'tr_es_kargo', 'tr_anne_simit', 'tr_grup_yilbasi_kim', 'tr_baba_galatasaray', 'tr_dede_bayram_harclik', 'tr_arkadas_mac', 'tr_anne_zam', 'tr_babaanne_dizi_oyuncu', 'tr_es_spor', 'tr_komsu_gurultu', 'tr_baba_tamir', 'tr_anne_kiz_bul', 'tr_kayinvalide_tarif', 'tr_es_yildonumu', 'tr_abla_cocuk', 'tr_taksi_yol', 'tr_babaanne_alarm', 'tr_arkadas_borc', 'tr_anne_kazak_buyuk', 'tr_abla_davet', 'tr_baba_yazi', 'tr_grup_teyze', 'tr_dede_selfie', 'tr_kayinvalide_dolma', 'tr_anne_bulasik', 'tr_baba_bardak', 'tr_kayinvalide_cay', 'tr_babaanne_kolonya', 'tr_baba_ugurlu_mont', 'tr_anne_nazar', 'tr_es_kayinpeder', 'tr_arkadas_halay', 'tr_komsu_manti', 'tr_dede_gazete', 'tr_baba_otopark', 'tr_anne_saklama_kabi', 'tr_es_maas', 'tr_abla_kedi_isim', 'tr_kayinvalide_perde', 'tr_baba_tavla', 'tr_es_kedi_koltuk', 'tr_babaanne_bir_bir', 'tr_baba_harclik_simit', 'tr_kayinvalide_zayif', 'tr_anne_iade', 'tr_es_tatil', 'tr_dede_kahvehane', 'tr_komsu_wifi_isim', 'tr_anne_nokta', 'tr_arkadas_kahve', 'tr_grup_ev_isleri', 'tr_es_yemek_deneme']
 assert sorted(ORDER) == sorted(CHATS), set(CHATS) ^ set(ORDER)
+
+
+# ───────── 27.12.2026 (Михаил «делай»): групповые истории по образцу лидера ниши ─────────
+# Разбор «Yazıyor...» (@YaziyorMesaj, 27.12): его хиты — не цитата, а событие в группе от первого лица с 😳
+# («тётя захватила семейную группу», «мама раскрыла моего парня в группе»): в группе 4–6 родственников, каждые
+# несколько секунд новый поворот, в конце неожиданная развязка; 11–13 сообщений, ~50 с, тёмный WhatsApp.
+# У нас — короткие диалоги «Babam: «цитата»», досматривают хуже. Эти 9 — свои сюжеты в его построении,
+# по 2 в день (13:00 и 21:00) с 28.12; новогодние старые — на своих днях; остальные — за ними.
+NAMES.update({"Can": (60, 140, 140), "Dedem": (150, 120, 80), "Babaannem": (200, 150, 90), "Halam": (170, 90, 170),
+              "Zeynep": (196, 110, 160), "Burak": (110, 130, 60), "Yönetici": (90, 90, 160), "Daire 2": (60, 140, 140),
+              "Daire 5": (200, 120, 60), "Daire 7": (190, 80, 110)})
+
+
+def grp(key, title, msgs, ru, who="Aile Grubu", color="group"):
+    chat(key, who, "A", color, title, msgs, ru, hook=title, pace=0.9)
+
+
+grp("tr_g_acil", "Annem aile grubuna «ACİL» yazdı, herkes eve koştu 😳", """
+<Annem> ACİL!!! Herkes hemen eve gelsin
+<Ablam> Ne oldu anne?? Toplantıdan çıktım :sweat:
+<Emre> Taksiye bindim, 10 dakikaya oradayım
+<Babam> Ben de dükkânı kapattım, geliyorum
+<Can> Anne korkutma, sınavdan koşarak çıktım
+<Dedem> Ben merdivendeyim, nefes nefese :sweat:
+<Annem> Geldiniz mi? Güzel
+<Annem> Wi-Fi şifresi neydi? :think:
+<Ablam> ANNE :angry:
+<Babam> Şifre benim doğum günüm
+<Annem> Senin doğum günün ne zamandı? :eyes:
+""", """
+Мама: СРОЧНО!!! Все немедленно домой
+Сестра: Что случилось, мам?? Ушла с совещания 😅
+Эмре: Сел в такси, через 10 минут буду
+Папа: Я тоже закрыл лавку, еду
+Джан: Мам, не пугай, выбежал с экзамена
+Дед: Я на лестнице, задыхаюсь 😅
+Мама: Пришли? Отлично
+Мама: Какой пароль от Wi-Fi? 🤔
+Сестра: МАМА 😠
+Папа: Пароль — мой день рождения
+Мама: А когда у тебя день рождения? 👀
+""")
+
+grp("tr_g_baklava", "Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳", """
+<Babaannem> Dolaptaki baklavayı kim yedi? 24 taneydi, 3 kaldı :angry:
+<Babam> Ben değilim. Can'a sorun
+<Can> Ben diyetteyim babaanne! Dün Emre abim geldi
+<Emre> Ben sadece 2 tane yedim :sweat:
+<Ablam> Ben 1… belki 3
+<Annem> Ben sayarak yedim, 4 tane
+<Babaannem> 2+3+4 = 9. Gerisi nerede? :think:
+<Dedem> Bana bakmayın
+<Dedem> Ben sadece tadına baktım :smile:
+<Babaannem> Kaç kere?
+<Dedem> 12 :eyes:
+""", """
+Бабушка: Кто съел пахлаву из холодильника? Было 24, осталось 3 😠
+Папа: Не я. Спросите Джана
+Джан: Я на диете, бабушка! Вчера Эмре приходил
+Эмре: Я съел всего 2 😅
+Сестра: Я 1… может, 3
+Мама: Я ела по счёту, 4
+Бабушка: 2+3+4 = 9. Где остальные? 🤔
+Дед: На меня не смотрите
+Дед: Я только попробовал 🙂
+Бабушка: Сколько раз?
+Дед: 12 👀
+""")
+
+grp("tr_g_konum", "Babam «mesaideyim» dedi, konumu stadyumu gösterdi 😳", """
+<Annem> Neredesin? Akşama misafir geliyor
+<Babam> Mesaideyim, işler çok yoğun
+<Annem> Konum at o zaman
+<Babam> Konum: Ali Sami Yen Stadyumu
+<Can> Baba orası stadyum :rofl:
+<Babam> Yanlışlıkla eski konum gitti
+<Ablam> Baba şu an maçı açtım
+<Ablam> Kamerada sensin. Sarı-kırmızı atkıyla :eyes:
+<Babam> Benzetmişsindir
+<Annem> O atkıyı ben ördüm :angry:
+<Babam> Gol oldu, sonra konuşuruz :laugh:
+""", """
+Мама: Ты где? Вечером гости придут
+Папа: На работе, дел очень много
+Мама: Тогда скинь геолокацию
+Папа: Геолокация: стадион «Али Сами Йен»
+Джан: Пап, это стадион 🤣
+Папа: Случайно ушла старая геолокация
+Сестра: Пап, я как раз включила матч
+Сестра: На камере ты. В жёлто-красном шарфе 👀
+Папа: Обозналась
+Мама: Этот шарф я вязала 😠
+Папа: Гол забили, потом поговорим 😂
+""")
+
+grp("tr_g_dede_arama", "Dedem sabah 6'da aile grubunu görüntülü aradı 😳", """
+<Dedem> [call]
+<Dedem> [call]
+<Ablam> Dede saat 06:12 :sweat:
+<Dedem> Sabah oldu, kalkın. Çay demledim
+<Can> Dede herkes uyuyor…
+<Dedem> [call]
+<Babam> Baba yanlışlıkla görüntülü arıyorsun
+<Dedem> Bilerek arıyorum. Ekranda bir kedi var, nereden geldi? :think:
+<Emre> Dede o filtre
+<Emre> Kedi sensin :rofl:
+<Dedem> Güzel olmuş. Böyle kalsın :ok:
+""", """
+Дед: [звонок]
+Дед: [звонок]
+Сестра: Дед, 06:12 😅
+Дед: Утро, вставайте. Я заварил чай
+Джан: Дед, все спят…
+Дед: [звонок]
+Папа: Пап, ты случайно звонишь по видео
+Дед: Специально звоню. На экране какая-то кошка, откуда она? 🤔
+Эмре: Дед, это фильтр
+Эмре: Кошка — это ты 🤣
+Дед: Красиво. Пусть так и остаётся 👌
+""")
+
+grp("tr_g_nisan", "Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳", """
+<Ablam> Tanıştırayım :love:
+<Ablam> [photo]
+<Annem> Kim bu?? Kaç yaşında? Ne iş yapıyor?
+<Babaannem> Boyu kaç? Ailesi nereli?
+<Babam> Galatasaraylı mı? :think:
+<Halam> Düğün ne zaman? Ben şimdiden elbise bakıyorum :love:
+<Can> Abla adı ne?
+<Ablam> Durun! Bu şirketteki yeni müdürüm
+<Ablam> Ekibe atacaktım, yanlış gruba gitti :sweat:
+<Babam> Müdür mü? Maaşı ne kadar? :money:
+<Halam> Elbiseyi aldım ama :angry:
+""", """
+Сестра: Познакомьтесь 😍
+Сестра: [фото]
+Мама: Кто это?? Сколько лет? Кем работает?
+Бабушка: Какой рост? Откуда семья?
+Папа: За «Галатасарай» болеет? 🤔
+Тётя: Когда свадьба? Я уже платье смотрю 😍
+Джан: Сестра, как его зовут?
+Сестра: Стойте! Это мой новый начальник на работе
+Сестра: Хотела скинуть команде, ушло не в ту группу 😅
+Папа: Начальник? Какая у него зарплата? 💰
+Тётя: А платье я уже купила 😠
+""")
+
+grp("tr_g_halam_maas", "Halam aile grubunda herkesin maaşını sordu 😳", """
+<Halam> Çocuklar, herkes maaşını yazsın bakayım
+<Emre> Hala neden? :sweat:
+<Halam> Sorma, yaz
+<Ablam> Hala ayıp ama…
+<Can> Ben öğrenciyim, maaşım yok :smile:
+<Halam> Yılbaşı harçlığını maaşa göre dağıtacağım. Az kazanana çok
+<Emre> Hala ben geçen hafta işten çıktım :sweat:
+<Ablam> Ben de 3 aydır maaş alamıyorum
+<Babam> Benim emekli maaşım 5 lira
+<Halam> Tamam, o zaman harçlık Can'a :ok:
+<Can> Teşekkürler hala :love:
+""", """
+Тётя: Дети, пусть каждый напишет зарплату
+Эмре: Тётя, зачем? 😅
+Тётя: Не спрашивай, пиши
+Сестра: Тётя, неудобно же…
+Джан: Я студент, зарплаты нет 🙂
+Тётя: Новогодние деньги раздам по зарплате. Кто меньше зарабатывает — тому больше
+Эмре: Тётя, я на прошлой неделе уволился 😅
+Сестра: А мне 3 месяца зарплату не платят
+Папа: Моя пенсия — 5 лир
+Тётя: Ладно, тогда деньги Джану 👌
+Джан: Спасибо, тётя 😍
+""")
+
+grp("tr_g_liste", "Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳", """
+<Annem> Yılbaşı listesi: herkes ne getireceğini yazsın
+<Ablam> Ben pasta :cake:
+<Can> Ben… müzik :smile:
+<Babam> Ben kendimi getiriyorum
+<Annem> Emre?
+<Emre> Zeynep sarma yapar, 3 tepsi. Bir de börek :ok:
+<Zeynep> Ben buradayım Emre :angry:
+<Emre> Aşkım grupta olduğunu bilmiyordum :sweat:
+<Annem> Zeynep kızım sen yorulma, sarmayı Emre yapsın
+<Babaannem> Emre sarma yapınca haber verin, videoya çekeceğim :laugh:
+""", """
+Мама: Новогодний список: пусть каждый напишет, что принесёт
+Сестра: Я торт 🎂
+Джан: Я… музыку 🙂
+Папа: Я приношу себя
+Мама: Эмре?
+Эмре: Зейнеп сделает сарму, 3 противня. И ещё бёрек 👌
+Зейнеп: Я здесь, Эмре 😠
+Эмре: Дорогая, я не знал, что ты в группе 😅
+Мама: Зейнеп, дочка, не утруждайся, сарму пусть делает Эмре
+Бабушка: Когда Эмре будет делать сарму — скажите, сниму на видео 😂
+""")
+
+grp("tr_g_davetiye", "Kuzenim aile grubuna düğün davetiyesi attı 😳", """
+<Burak> [photo]
+<Burak> Hepinizi bekliyoruz :love:
+<Annem> Burak?? Evleniyor musun? Neden bize söylemedin?
+<Ablam> Kız kim?? Fotoğraf at!
+<Babaannem> Ben daha kızı görmedim, ne düğünü? :angry:
+<Babam> Salon nerede? Kaç kişilik?
+<Burak> Durun! Davetiye benim değil
+<Burak> Annemle babamın. 35. yıllarında yeniden düğün yapıyorlar :love:
+<Annem> Ayy ne güzel :love:
+<Babaannem> Dedene söyleyin, biz de 60. yılda yapıyoruz :laugh:
+<Dedem> Ben duymadım :eyes:
+""", """
+Бурак: [фото]
+Бурак: Ждём всех 😍
+Мама: Бурак?? Ты женишься? Почему нам не сказал?
+Сестра: Кто невеста?? Скинь фото!
+Бабушка: Я ещё девушку не видела, какая свадьба? 😠
+Папа: Где зал? На сколько человек?
+Бурак: Стойте! Приглашение не моё
+Бурак: Мамы с папой. На 35-летие они снова играют свадьбу 😍
+Мама: Ой, как красиво 😍
+Бабушка: Скажите деду — мы на 60-летие тоже сыграем 😂
+Дед: Я не слышал 👀
+""")
+
+grp("tr_g_apartman", "Apartman grubunda «Çöpü kapıya kim bırakıyor?» kavgası 😳", """
+<Yönetici> Arkadaşlar, biri her gece çöpü kapının önüne bırakıyor :angry:
+<Daire 5> Biz değiliz, biz çöpü sabah atıyoruz
+<Daire 2> Kedi koyuyordur belki :think:
+<Daire 7> Kedi poşeti bağlıyor mu?
+<Annem> Bizim kat tertemiz, her sabah bakıyorum
+<Yönetici> Kamera kaydına baktım. Saat 23:40
+<Daire 5> Kim kim??
+<Yönetici> Mavi terlikli biri…
+<Daire 7> Yönetici bey, sizin terlikler mavi :eyes:
+<Yönetici> Toplantı yarına ertelendi :sweat:
+""", """
+Управдом: Друзья, кто-то каждую ночь оставляет мусор у двери 😠
+Кв. 5: Это не мы, мы выносим мусор утром
+Кв. 2: Может, кошка 🤔
+Кв. 7: Кошка завязывает пакет?
+Мама: На нашем этаже чистота, я каждое утро проверяю
+Управдом: Посмотрел запись с камеры. 23:40
+Кв. 5: Кто, кто??
+Управдом: Кто-то в синих тапках…
+Кв. 7: Господин управдом, у вас тапки синие 👀
+Управдом: Собрание переносится на завтра 😅
+""", who="Apartman Grubu", color="komsu")
+
+# Очередь с 28.12 (после «tr_baba_sesli» 27.12 в 21:00): 13:00 и 21:00 — новые, 18:00 — старые;
+# новогодние «hindi», «piyango», «Yılbaşı kimde?», «Dedem: Yeni yılın…» (31.12 в 21:00) — на своих днях.
+_PLAN = ["tr_g_acil", "tr_komsu_araba", "tr_g_baklava",                        # 28.12
+         "tr_g_konum", "tr_anne_hindi", "tr_g_dede_arama",                      # 29.12
+         "tr_g_nisan", "tr_grup_piyango", "tr_g_halam_maas",                    # 30.12
+         "tr_g_liste", "tr_grup_yilbasi_kim", "tr_dede_yilbasi",                # 31.12
+         "tr_g_davetiye", "tr_es_derbi", "tr_g_apartman"]                       # 01.01
+_i = ORDER.index("tr_komsu_araba")
+ORDER = ORDER[:_i] + _PLAN + [k for k in ORDER[_i:] if k not in _PLAN]
+assert sorted(ORDER) == sorted(CHATS), set(CHATS) ^ set(ORDER)

@@ -19,6 +19,21 @@ UI = {"mark": "BİZİM AİLE GRUBU", "online": "çevrimiçi", "typing": "yazıyo
       "labels": {"call": "Cevapsız arama", "deleted": "Bu mesaj silindi"}}
 # 5 оформлений по кругу (render_fun.THEMES) — чтобы ролики не были однотипными
 THEMES = ["paper", "night", "light", "mint", "ornament"]
+DARK = "wadark"
+HOOK_EMO = {"😂": ":laugh:", "🤣": ":rofl:", "😅": ":sweat:", "🙂": ":smile:", "👀": ":eyes:", "😠": ":angry:",
+            "🤔": ":think:", "😳": ":eyes:", "🎄": ":tree:", "😍": ":love:"}
+
+
+def hook_of(c):
+    """Крючок над чатом: у новых — их название; у старых — название до первого эмодзи (без «…ile Mesajlaşma»)."""
+    h = c.get("hook") or c["title"]
+    m = re.search(r"[\U0001F000-\U0001FAFF\u2600-\u27BF]", h)
+    if m and not c.get("hook"):
+        h = h[:m.end()]
+    for e, tok in HOOK_EMO.items():
+        h = h.replace(e, tok)
+    h = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]", "", h)
+    return re.sub(r"\s+", " ", h).strip()
 MUSIC = ["cozy_clarinet", "orch_lullaby", "dream_maj7"]
 # призыв в конце ролика и в описании — по-разному от ролика к ролику (урок Oila chati 13.12: не один шаблон)
 ASKS = [("Kendinizi tanıdınız mı? Yorumlara yazın", "Узнали себя? Пишите в комментариях"),
@@ -97,9 +112,15 @@ def render_one(key, dest, quotes_dir=None, log=print):
     try:
         import render_fun
         k = ORDER.index(key) if key in ORDER else 0
-        th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
+        # 27.12.2026: всем роликам тёмный WhatsApp и крупный крючок сверху (как у лидера ниши «Yazıyor...»
+        # и как на Yaari Chat, где тёмный вид досматривают лучше); прежние 5 оформлений — THEMES, откат — DARK = None.
+        th = CHATS[key].get("theme") or DARK or THEMES[k % len(THEMES)]
         ui = {**UI, "ask": ask_for(key)[0]}
         v = dict(chat=key, chat_data=CHATS[key], seed=9500 + k, music=MUSIC[k % len(MUSIC)], theme=th, **ui)
+        if DARK:
+            v["hook"] = hook_of(CHATS[key])
+        if CHATS[key].get("pace"):
+            v["pace"] = CHATS[key]["pace"]
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
