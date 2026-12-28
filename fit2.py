@@ -405,7 +405,8 @@ bpy.context.active_object.data.materials.append(mat("under", (0.02, 0.02, 0.02),
 # ---------------- кусочки ----------------
 cw, cd = HW / NX, HD / NY
 cells = []                                   # (ix, iy) в порядке заполнения: от дальнего края к ближнему
-for iy in reversed(range(NY)):
+DROLL = A.get("droll", "y")                  # кости: y — катятся снизу кадра вверх (ближний ряд первым), x — с боков
+for iy in (range(NY) if MODE == "dice" and DROLL == "y" else reversed(range(NY))):
     for ix in range(NX):
         cells.append((ix, iy))
 N = len(cells)
@@ -733,47 +734,53 @@ for k in KS:
             for f, xx, zz in keys:
                 o.location = (xx, y, zz)
                 o.keyframe_insert("location", frame=f)
-        elif MODE == "dice":                  # кость катится с боку по камню (рёбро за ребром) и падает в своё гнездо
-            dr = 1 if ix == 0 else -1         # левая колонка — слева направо, правая — справа налево
-            NF = int(A.get("nroll", "4"))     # перекатов по полу до края гнезда
+        elif MODE == "dice":                  # кость катится по камню (ребро за ребром) и падает в своё гнездо
             RF = int(A.get("rf", "5"))        # кадров на перекат
             DROP = int(A.get("drop", "4"))
             zr = DS / 2                       # центр кости, лежащей на полу
-            x0 = x - dr * DS * (NF + 1)
-            qf = q_top(i % 6 + 1)            # сверху: 1, 2, 3 … 6 по порядку заполнения
-            NR = NF + 1
-            q0 = qy(-dr * 90 * NR) @ qf
+            qf = q_top(i % 6 + 1)            # сверху 1, 2, 3 … 6 — по порядку посадки
+            if DROLL == "y":                  # снизу кадра вверх, по уже заполненным гнёздам ряда ближе
+                NR = int(A.get("nroll", "4")) + iy
+                ax0, axe = y - DS * NR, y
+                qr = lambda deg: Quaternion((1.0, 0.0, 0.0), math.radians(-deg))
+            else:                             # с боков: левая колонка слева направо, правая — справа налево
+                dr = 1 if ix == 0 else -1
+                NR = int(A.get("nroll", "4")) + 1
+                ax0, axe = x - dr * DS * NR, x
+                qr = lambda deg, dr=dr: qy(dr * deg)
+            sg = 1 if axe > ax0 else -1
+            q0 = qr(-90 * NR) @ qf
             te = tl - DROP                    # кость над гнездом
-            ts = te - RF                      # начало переката через край
-            starts = [ts - (NF - j) * RF for j in range(NF)] + [ts]
+            starts = [te - (NR - j) * RF for j in range(NR)]
 
             def pose(f):
                 if f <= starts[0]:
-                    return (x0, zr), q0
+                    return ax0, zr, q0
                 for j, s0_ in enumerate(starts):
                     if s0_ < f <= s0_ + RF:
                         u = (f - s0_) / RF
                         ph = math.radians(90 * (0.3 * u + 0.7 * u * u))
-                        xa = x0 + dr * DS * j
-                        px_ = xa + dr * DS / 2
-                        cx_ = px_ + dr * (-DS / 2 * math.cos(ph) + DS / 2 * math.sin(ph))
-                        cz_ = DS / 2 * math.sin(ph) + DS / 2 * math.cos(ph)
-                        return (cx_, cz_), qy(dr * math.degrees(ph)) @ (qy(dr * 90 * j) @ q0)
+                        pv = ax0 + sg * DS * j + sg * DS / 2
+                        return (pv + sg * (-DS / 2 * math.cos(ph) + DS / 2 * math.sin(ph)),
+                                DS / 2 * (math.sin(ph) + math.cos(ph)), qr(math.degrees(ph)) @ (qr(90 * j) @ q0))
                 if f <= tl:
                     u = (f - te) / DROP
-                    return (x, zr - DS * u * u), qf
-                bz = {2: 0.0025, 3: 0.0018, 4: 0.0, 6: 0.0007}.get(f - tl, 0.0)
-                return (x, zf + bz), qf
+                    return axe, zr - DS * u * u, qf
+                return axe, zf + {2: 0.0025, 3: 0.0018, 4: 0.0, 6: 0.0007}.get(f - tl, 0.0), qf
 
-            if k >= 1:                        # ждут за краем кадра, как кости дыры 0 в кадре 1
-                (px0, pz0), qq = pose(1)
-                o.location = (px0, y, pz0)
-                o.rotation_quaternion = qq
+            def place(f):
+                a_, z_, q_ = pose(f)
+                o.location = (x, a_, z_) if DROLL == "y" else (a_, y, z_)
+                o.rotation_quaternion = q_
+
+            if k >= 1:                        # следующие гнёзда: кости ещё за кадром (в кадре 241 они там же, где кости дыры 0 в кадре 1)
+                place(1)
+                o.hide_render = True
+                for ch_ in o.children:
+                    ch_.hide_render = True
                 continue
             for f in range(1, T + 1):
-                (pxf, pzf), qq = pose(f)
-                o.location = (pxf, y, pzf)
-                o.rotation_quaternion = qq
+                place(f)
                 o.keyframe_insert("location", frame=f)
                 o.keyframe_insert("rotation_quaternion", frame=f)
             for fc in o.animation_data.action.fcurves:
