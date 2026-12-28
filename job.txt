@@ -1,13 +1,25 @@
-# 2026-12-28 10:05 МСК — чистовые: кости (идея 5) — 6 радужных костей катятся снизу вверх в гнёзда, сверху 1…6, петля 8 с, 900×1600
-fdc01 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=1-20
-fdc02 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=21-40
-fdc03 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=41-60
-fdc04 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=61-80
-fdc05 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=81-100
-fdc06 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=101-120
-fdc07 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=121-140
-fdc08 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=141-160
-fdc09 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=161-180
-fdc10 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=181-200
-fdc11 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=201-220
-fdc12 py=fit2.py mode=dice droll=y res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=221-240
+# 2026-12-28 10:25 МСК — бесшовный камень (per=1): плитки-2 (на сегодня, первыми) и кости — кадр 241 = кадр 1, под крючок «Spot the loop?»
+fts01 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=1-20
+fts02 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=21-40
+fts03 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=41-60
+fts04 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=61-80
+fts05 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=81-100
+fts06 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=101-120
+fts07 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=121-140
+fts08 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=141-160
+fts09 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=161-180
+fts10 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=181-200
+fts11 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=201-220
+fts12 py=fit2.py mode=tiles per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=221-240
+fds01 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=1-20
+fds02 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=21-40
+fds03 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=41-60
+fds04 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=61-80
+fds05 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=81-100
+fds06 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=101-120
+fds07 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=121-140
+fds08 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=141-160
+fds09 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=161-180
+fds10 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=181-200
+fds11 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=201-220
+fds12 py=fit2.py mode=dice droll=y per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72 range=221-240
