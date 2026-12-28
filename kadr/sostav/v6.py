@@ -1365,6 +1365,41 @@ elif N == '87':   # 26.12.2026 «двое» (Первая звезда, 06.01): 
     items = [dict(name='Рон', im=spr('Рон', 'right_cheer_0_9'), cx=float(os.environ.get('V6_RX', .19)), bottom=1.04, h=float(os.environ.get('V6_RH', .86)), dx=.04, dy=.03, minh=.86, rot=3),
              dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .82)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .88)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 206, 160); rk = .55; SPX = (SX, SY)
+elif N == '88':   # 28.12.2026 «у вещи — шествие» (С Рождеством, 07.01): розово-золотой зимний вечер; слева большая рождественская звезда на палочке в тёплом сиянии — её несёт Топа; посередине Рон ликует, справа Барсик крупно смеётся; между ними колокольчик звенит; надпись во всю ширину. Запуск: python3 v6.py 88 el/88 out/88.jpg
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 88', os.environ.get('V6_LINES', 'С РОЖДЕСТВОМ!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_evening', 'winter_day') if has(k)), zoom=(0.55, 0.36, 1.30), sky=False, sun=None, blur=2.8)
+    sky(cv, [(46, 30, 128), (118, 58, 176), (214, 96, 170), (255, 156, 120), (255, 206, 128)], h0=.62, a0=255)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — розово-сиреневый, не белое на белом
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(168, 92, 186, int(60 + 60 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    SX, SY, SH = float(os.environ.get('V6_SX', .335)), float(os.environ.get('V6_SY', .30)), float(os.environ.get('V6_SH', .27))
+    glow(cv, SX, SY, .30, col=(255, 170, 110), a=110, soft=48); glow(cv, SX, SY, .19, col=(255, 222, 135), a=225, soft=30); glow(cv, SX, SY, .12, col=(255, 250, 220), a=255, soft=18)
+    obj = A.layer(); d = ImageDraw.Draw(obj)   # палочка: от звезды вниз к лапам Топы
+    x0, y0, x1, y1 = SX * BW, (SY + SH * .30) * BH, (SX + .035) * BW, .86 * BH; w = BH * .020
+    d.line([(x0, y0), (x1, y1)], fill=(92, 50, 22, 255), width=int(w + 6 * S)); d.line([(x0, y0), (x1, y1)], fill=(196, 120, 56, 255), width=int(w)); d.line([(x0 - w * .2, y0), (x1 - w * .2, y1)], fill=(236, 178, 104, 255), width=int(w * .3))
+    for (u, c) in ((.10, (230, 40, 60)), (.16, (40, 170, 80))):   # ленточки под звездой
+        yy = y0 + (y1 - y0) * u; xx = x0 + (x1 - x0) * u
+        d.polygon([(xx, yy), (xx - BH * .07, yy + BH * .03), (xx - BH * .05, yy + BH * .07)], fill=c + (255,)); d.polygon([(xx, yy), (xx + BH * .07, yy + BH * .035), (xx + BH * .045, yy + BH * .075)], fill=c + (255,))
+    paste_h(obj, os.path.join(el, 'v_star.png'), SH, SX, SY + SH * .52, rot=-4, bri=1.30, sat=1.15)
+    L = A.layer(); dl = ImageDraw.Draw(L); px, py = SX * BW, SY * BH   # лучи звезды
+    for k in range(8):
+        a_ = math.pi * k / 4 + .2; ln = BH * (.24 if k % 2 == 0 else .16); ww = BH * (.020 if k % 2 == 0 else .013)
+        dl.polygon([(px + math.cos(a_) * ln, py + math.sin(a_) * ln), (px - math.sin(a_) * ww, py + math.cos(a_) * ww), (px + math.sin(a_) * ww, py - math.cos(a_) * ww)], fill=(255, 244, 190, 235))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(5 * S))); cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(1 * S)))
+    BX, BB, BHh = float(os.environ.get('V6_BX', .715)), float(os.environ.get('V6_BB', .50)), float(os.environ.get('V6_BHH', .15))
+    glow(cv, BX, BB - BHh * .5, .12, col=(255, 210, 110), a=170, soft=30)
+    paste_h(obj, os.path.join(el, 'v_bell.png'), BHh, BX, BB, rot=-18, bri=1.25, sat=1.25)
+    G = A.layer(); dg = ImageDraw.Draw(G)   # дуги «дзинь» вокруг колокольчика
+    for i, rr in enumerate((.11, .145)):
+        for a0_ in (200, 290):
+            box = [BX * BW - BH * rr, (BB - BHh * .55) * BH - BH * rr, BX * BW + BH * rr, (BB - BHh * .55) * BH + BH * rr]
+            dg.arc(box, a0_, a0_ + 50, fill=(255, 255, 255, 255), width=int(BH * .012)); dg.arc(box, a0_ + 4, a0_ + 46, fill=(255, 200, 70, 255) if i == 0 else (255, 140, 60, 255), width=int(BH * .006))
+    obj.alpha_composite(G)
+    items = [dict(name='Топа', im=spr('Топа', 'right_cheer_0_9'), cx=float(os.environ.get('V6_PX', .31)), bottom=1.02, h=float(os.environ.get('V6_PH', .58)), dx=.03, dy=.03, minh=.86, rot=-2),
+             dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .57)), bottom=1.04, h=float(os.environ.get('V6_RH', .72)), dx=.04, dy=.03, minh=.86, rot=3),
+             dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .84)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .88)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
+    order = ['OBJ', 'Топа', 'Рон', 'Барсик']; rim = (255, 212, 170); rk = .55; SPX = (SX, SY)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
