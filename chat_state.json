@@ -62,7 +62,8 @@
   "en_party",
   "en_p_bake_sale",
   "en_airport",
-  "en_p_math"
+  "en_p_math",
+  "en_mom_battery"
  ],
  "history": [
   {
@@ -518,6 +519,14 @@
    "key": "en_p_math",
    "link": "https://youtube.com/shorts/IGTnDD1lcQg",
    "at": "2026-12-28 04:10",
+   "fmt": "en_split"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 2,
+   "key": "en_mom_battery",
+   "link": "https://youtube.com/shorts/yqXPcev2DuE",
+   "at": "2026-12-28 13:51",
    "fmt": "en_split"
   }
  ]
