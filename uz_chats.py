@@ -121,6 +121,9 @@ def mark_for(key):
     return f"OILA CHATI  ·  {CAST[h][0].upper()}" if h in CAST else UI["mark"]
 
 
+SERIES_LABEL_ON = False   # 28.12.2026: надпись части в кадре выключена (см. render_one)
+
+
 def series_label(key):
     """26.12.2026 (Михаил: зритель не понял 2-ю часть — «нужно в ролике обозначить часть 1, 2»): у сериала вверху
     ролика название сериала (как плейлист) и крупно номер части; у частей 2+ — что прошлые части есть на канале."""
@@ -272,7 +275,12 @@ def render_one(key, dest, quotes_dir=None, log=print):
         # 08.12.2026: оформление по кругу (5 видов, подряд не повторяется), чтобы канал не выглядел шаблонным
         th = CHATS[key].get("theme") or THEMES[k % len(THEMES)]
         v = dict(chat=key, chat_data=with_kiril(key), seed=9100 + k, music=MUSIC[k % len(MUSIC)], theme=th, **{**UI, "ask": ask_for(key)[0], "mark": mark_for(key)})
-        v.update(series_label(key))
+        # 28.12.2026 (Михаил «делай»): надпись части вверху кадра («1-qism · davomi ertaga» и т. п.) убрана —
+        # обе части «Wi-Fi» с ней YouTube почти не показывал, а обычные ролики тех же дней шли как всегда.
+        # Номер части остаётся в названии, ссылка на прошлую — в описании, «Davomi ertaga» — в конце ролика.
+        # Откат — вернуть строку: v.update(series_label(key))
+        if SERIES_LABEL_ON:
+            v.update(series_label(key))
         return render_fun.render_chat(v, str(dest), log)
     finally:
         os.chdir(cwd)
