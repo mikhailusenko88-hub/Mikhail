@@ -24,3 +24,4 @@
 | 2026-12-27 | 3 | №24 | tr_baba_sesli | https://youtube.com/shorts/8WiEZOQT5n8 | public |
 | 2026-12-28 | 1 | №25 | tr_g_acil | https://youtube.com/shorts/_uABN1VAux0 | public |
 | 2026-12-28 | 2 | №26 | tr_komsu_araba | https://youtube.com/shorts/YjD93OvzOW4 | public |
+| 2026-12-28 | 3 | №27 | tr_g_baklava | https://youtube.com/shorts/I1EZf_yLHwc | public |

@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-28 слот 2: переписка №26 tr_komsu_araba https://youtube.com/shorts/YjD93OvzOW4, за 34 с
+ВЫЛОЖЕНО 2026-12-28 слот 3: переписка №27 tr_g_baklava https://youtube.com/shorts/I1EZf_yLHwc, за 43 с
 
 {
- "title": "Komşu: «Yine benim yerime park etmişsiniz» 😠 Komşuyla Mesajlaşma #shorts",
- "description": "Komşu ile mesajlaşma 🙂\n\n— Komşu, arabanızı yine benim yerime park etmişsiniz 😠\n— Bizim araba garajda ama?\n— Beyaz Doğan sizin değil mi?\n— Hayır, bizimki gri\n— ...\n— Doğru, beyaz Doğan benim. Yeni aldım, unuttum 😅\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nBabaannem: Dolaptaki baklavayı kim yedi? 24 taneydi, 3 kaldı 😠\nBabam: Ben değilim. Can'a sorun\nCan: Ben diyetteyim babaanne! Dün Emre abim geldi\nEmre: Ben sadece 2 tane yedim 😅\nAblam: Ben 1… belki 3\nAnnem: Ben sayarak yedim, 4 tane\nBabaannem: 2+3+4 = 9. Gerisi nerede? 🤔\nDedem: Bana bakmayın\nDedem: Ben sadece tadına baktım 🙂\nBabaannem: Kaç kere?\nDedem: 12 👀\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:20:39 режим publish, событие workflow_dispatch
-17:20:40 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:20:43   переписка tr_komsu_araba: 6 сообщений, ролик 19.4 с
-17:21:10 переписка №26 tr_komsu_araba отрендерена за 30 с (1.7 МБ)
-17:21:12 YouTube: https://youtube.com/shorts/YjD93OvzOW4
-17:21:13 в плейлисте
-17:21:13 статус: public uploaded
+20:21:12 режим publish, событие workflow_dispatch
+20:21:13 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:21:16   переписка tr_g_baklava: 11 сообщений, ролик 28.7 с
+20:21:52 переписка №27 tr_g_baklava отрендерена за 40 с (3.1 МБ)
+20:21:54 YouTube: https://youtube.com/shorts/I1EZf_yLHwc
+20:21:55 в плейлисте
+20:21:55 статус: public uploaded

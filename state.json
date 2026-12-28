@@ -25,7 +25,8 @@
   "tr_arkadas_referans",
   "tr_baba_sesli",
   "tr_g_acil",
-  "tr_komsu_araba"
+  "tr_komsu_araba",
+  "tr_g_baklava"
  ],
  "history": [
   {
@@ -287,6 +288,16 @@
    "title": "Komşu: «Yine benim yerime park etmişsiniz» 😠 Komşuyla Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-28 17:21 МСК"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 3,
+   "key": "tr_g_baklava",
+   "no": 27,
+   "link": "https://youtube.com/shorts/I1EZf_yLHwc",
+   "title": "Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-28 20:21 МСК"
   }
  ]
 }
