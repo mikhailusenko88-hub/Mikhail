@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-27 слот 3: переписка №24 tr_baba_sesli https://youtube.com/shorts/8WiEZOQT5n8, за 28 с
+ВЫЛОЖЕНО 2026-12-28 слот 1: переписка №25 tr_g_acil https://youtube.com/shorts/_uABN1VAux0, за 52 с
 
 {
- "title": "Babam: 12 dakikalık sesli mesaj 😂 Babamla Mesajlaşma #shorts",
- "description": "Babam ile mesajlaşma 🙂\n\n— 🎤 Sesli mesaj 12:47\n— Baba, 12 dakika?! Kısaca yazar mısın?\n— Kısaca: ben askerdeyken...\n— Baba 😅\n— Tamam. Pazar günü bize gel, mangal var 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Annem aile grubuna «ACİL» yazdı, herkes eve koştu 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nAnnem: ACİL!!! Herkes hemen eve gelsin\nAblam: Ne oldu anne?? Toplantıdan çıktım 😅\nEmre: Taksiye bindim, 10 dakikaya oradayım\nBabam: Ben de dükkânı kapattım, geliyorum\nCan: Anne korkutma, sınavdan koşarak çıktım\nDedem: Ben merdivendeyim, nefes nefese 😅\nAnnem: Geldiniz mi? Güzel\nAnnem: Wi-Fi şifresi neydi? 🤔\nAblam: ANNE 😠\nBabam: Şifre benim doğum günüm\nAnnem: Senin doğum günün ne zamandı? 👀\n\nKim güldü? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:32 режим publish, событие workflow_dispatch
-20:20:33 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:36   переписка tr_baba_sesli: 5 сообщений, ролик 15.5 с
-20:20:54 переписка №24 tr_baba_sesli отрендерена за 22 с (1.1 МБ)
-20:20:58 YouTube: https://youtube.com/shorts/8WiEZOQT5n8
-20:21:00 в плейлисте
-20:21:00 статус: public uploaded
+12:20:38 режим publish, событие workflow_dispatch
+12:20:38 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:41   переписка tr_g_acil: 11 сообщений, ролик 32.3 с
+12:21:27 переписка №25 tr_g_acil отрендерена за 49 с (3.1 МБ)
+12:21:29 YouTube: https://youtube.com/shorts/_uABN1VAux0
+12:21:30 в плейлисте
+12:21:30 статус: public uploaded
