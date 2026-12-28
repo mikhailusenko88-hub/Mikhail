@@ -1,12 +1,12 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "331",
- "videos": "137",
+ "subs": "333",
+ "videos": "139",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 85
+   "n": 86
   },
   {
    "id": "PLSaY8-Tx3Vwg",
@@ -16,6 +16,30 @@
  ],
  "last": [
   {
+   "id": "MIVHjyisCwI",
+   "title": "🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78",
+   "published": "2026-12-28T06:30:07Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M11S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "SPOpo5HKT1c",
+   "title": "Кто прогрыз сыр?! 🐱 Кот Барсик | 77 серия #shorts",
+   "published": "2026-12-27T13:30:30Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT36S",
+   "views": 5,
+   "likes": 0
+  },
+  {
    "id": "NlYgKG75IAw",
    "title": "🎄 РОЖДЕСТВО И НОВЫЙ ГОД С БАРСИКОМ! 5 серий подряд: подарки, ёлочный шар | Мультики для детей",
    "published": "2026-12-27T03:00:39Z",
@@ -24,8 +48,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT47M31S",
-   "views": 0,
-   "likes": 0
+   "views": 429,
+   "likes": 1
   },
   {
    "id": "3lOcJZ3BhFg",
@@ -36,7 +60,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M19S",
-   "views": 398,
+   "views": 495,
    "likes": 0
   },
   {
@@ -48,7 +72,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 3,
+   "views": 7,
    "likes": 0
   },
   {
@@ -72,7 +96,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 2965,
+   "views": 2960,
    "likes": 1
   },
   {
@@ -84,7 +108,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 60,
+   "views": 69,
    "likes": 3
   },
   {
@@ -120,7 +144,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
-   "views": 2030,
+   "views": 2045,
    "likes": 4
   },
   {
@@ -132,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT11M2S",
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   {
@@ -144,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M32S",
-   "views": 0,
+   "views": 1,
    "likes": 0
   },
   {
@@ -156,7 +180,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 37,
+   "views": 43,
    "likes": 1
   },
   {
@@ -192,7 +216,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M49S",
-   "views": 6,
+   "views": 7,
    "likes": 0
   },
   {
@@ -204,7 +228,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M45S",
-   "views": 2391,
+   "views": 2400,
    "likes": 5
   },
   {
@@ -216,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M42S",
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   {
@@ -228,31 +252,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M42S",
-   "views": 6,
-   "likes": 0
-  },
-  {
-   "id": "26lfndHN7v4",
-   "title": "🎆 С НОВЫМ ГОДОМ! Как встречают Новый год в разных странах | Кот Барсик | Новая серия 82",
-   "published": "2026-12-21T16:34:18Z",
-   "privacy": "private",
-   "publishAt": "2027-01-01T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M56S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "e8On3RQvU0c",
-   "title": "⚡ ШЁРСТКА ДЫБОМ?! Секрет искорки и шарика | Кот Барсик | Новая серия 80",
-   "published": "2026-12-21T16:33:20Z",
-   "privacy": "private",
-   "publishAt": "2026-12-30T06:30:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT10M44S",
-   "views": 0,
+   "views": 7,
    "likes": 0
   }
  ]
