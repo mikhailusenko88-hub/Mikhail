@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-28 слот 1: переписка №25 tr_g_acil https://youtube.com/shorts/_uABN1VAux0, за 52 с
+ВЫЛОЖЕНО 2026-12-28 слот 2: переписка №26 tr_komsu_araba https://youtube.com/shorts/YjD93OvzOW4, за 34 с
 
 {
- "title": "Annem aile grubuna «ACİL» yazdı, herkes eve koştu 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nAnnem: ACİL!!! Herkes hemen eve gelsin\nAblam: Ne oldu anne?? Toplantıdan çıktım 😅\nEmre: Taksiye bindim, 10 dakikaya oradayım\nBabam: Ben de dükkânı kapattım, geliyorum\nCan: Anne korkutma, sınavdan koşarak çıktım\nDedem: Ben merdivendeyim, nefes nefese 😅\nAnnem: Geldiniz mi? Güzel\nAnnem: Wi-Fi şifresi neydi? 🤔\nAblam: ANNE 😠\nBabam: Şifre benim doğum günüm\nAnnem: Senin doğum günün ne zamandı? 👀\n\nKim güldü? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Komşu: «Yine benim yerime park etmişsiniz» 😠 Komşuyla Mesajlaşma #shorts",
+ "description": "Komşu ile mesajlaşma 🙂\n\n— Komşu, arabanızı yine benim yerime park etmişsiniz 😠\n— Bizim araba garajda ama?\n— Beyaz Doğan sizin değil mi?\n— Hayır, bizimki gri\n— ...\n— Doğru, beyaz Doğan benim. Yeni aldım, unuttum 😅\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:38 режим publish, событие workflow_dispatch
-12:20:38 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:41   переписка tr_g_acil: 11 сообщений, ролик 32.3 с
-12:21:27 переписка №25 tr_g_acil отрендерена за 49 с (3.1 МБ)
-12:21:29 YouTube: https://youtube.com/shorts/_uABN1VAux0
-12:21:30 в плейлисте
-12:21:30 статус: public uploaded
+17:20:39 режим publish, событие workflow_dispatch
+17:20:40 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:43   переписка tr_komsu_araba: 6 сообщений, ролик 19.4 с
+17:21:10 переписка №26 tr_komsu_araba отрендерена за 30 с (1.7 МБ)
+17:21:12 YouTube: https://youtube.com/shorts/YjD93OvzOW4
+17:21:13 в плейлисте
+17:21:13 статус: public uploaded

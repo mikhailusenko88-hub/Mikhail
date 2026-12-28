@@ -24,7 +24,8 @@
   "tr_anne_staj",
   "tr_arkadas_referans",
   "tr_baba_sesli",
-  "tr_g_acil"
+  "tr_g_acil",
+  "tr_komsu_araba"
  ],
  "history": [
   {
@@ -276,6 +277,16 @@
    "title": "Annem aile grubuna «ACİL» yazdı, herkes eve koştu 😳 #shorts",
    "pl": true,
    "at": "2026-12-28 12:21 МСК"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 2,
+   "key": "tr_komsu_araba",
+   "no": 26,
+   "link": "https://youtube.com/shorts/YjD93OvzOW4",
+   "title": "Komşu: «Yine benim yerime park etmişsiniz» 😠 Komşuyla Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-28 17:21 МСК"
   }
  ]
 }
