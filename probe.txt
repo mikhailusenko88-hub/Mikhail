@@ -1,3 +1,4 @@
-# 2026-12-28 10:20 МСК — бесшовный камень per=1 (мрамор периодичен по y с шагом P): кадр 241 должен совпасть с кадром 1
-pps1 py=fit2.py mode=tiles per=1 frames=1,241,150 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10
-pps2 py=fit2.py mode=dice droll=y per=1 frames=1,241,200 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72
+# 2026-12-28 21:45 МСК — mode=bricks: игрушечные кирпичики 1×1 с шипом падают, отскакивают дважды и щёлкают в дыру «20/27»; бесшовный камень per=1. Кадры: пусто / половина / полная надпись
+pbr1 py=fit2.py mode=bricks per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,196 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.88 ty0=-0.05
+pbr2 py=fit2.py mode=bricks per=1 bmat=glass temit=1.2 frames=1,110,196 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.88 ty0=-0.05
+pbr3 py=fit2.py mode=bricks per=1 bmat=plastic temit=0.12 rpow=6 frames=1,110,196 res=540x960 samples=10 noise=0.05 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.88 ty0=-0.05

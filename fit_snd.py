@@ -26,6 +26,8 @@ if MODE == "flutes":
     SCALE = [76, 79, 81, 84, 86, 88]                   # бокалы: звон повыше, пентатоника вверх
 if MODE == "dice":
     SCALE = [72, 74, 76, 79, 81, 84]                   # кости: до мажор пентатоника вверх, 1…6
+if MODE == "bricks":
+    SCALE = [72, 74, 76, 79, 81, 84, 86, 88]           # кирпичики: шкатулка, пентатоника вверх по кругу
 
 
 def hz(m):
@@ -181,6 +183,21 @@ for rep in (0, 1):
                 for j in range(6):
                     put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.03, 0.06)), ring=1.0, kind="glass"),
                         t + 0.6 + j * 0.22 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
+        elif MODE == "bricks":                          # пластиковый кирпичик: «ток» о дно, отскок потише, щелчок «встал на место» + нота шкатулки
+            b1, b2 = EV.get("b", [8, 5])
+            put(click(0.09, 2100, 0.018), t, pan)
+            put(thud(0.07, 220, 0.05), t, pan)
+            put(click(0.045, 2400, 0.014), t + b1 / FPS, pan)
+            put(click(0.22, 3300, 0.022), t + (b1 + b2) / FPS, pan)
+            put(note(m, 0.15, ring=0.9, kind="box"), t + (b1 + b2) / FPS + 0.003, pan * 0.5)
+            if i == EV["n"] - 1:                        # надпись собрана — аккорд и искорки на переезде камеры
+                ta = t + (b1 + b2) / FPS
+                for dm, v in ((0, 0.12), (4, 0.10), (7, 0.10), (12, 0.08)):
+                    put(note(72 + dm, v, ring=2.0, kind="glass"), ta + 0.10 + dm * 0.004, 0.0)
+                srng = np.random.default_rng(2027)
+                for j in range(6):
+                    put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.03, 0.06)), ring=1.0, kind="glass"),
+                        ta + 0.4 + j * 0.2 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
         else:
             put(thud(0.35, 140, 0.12), t, pan)
             put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)

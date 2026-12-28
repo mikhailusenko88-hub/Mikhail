@@ -8,6 +8,7 @@ mode=orn    — 8 стеклянных ёлочных шаров падают в
 mode=digits — золотые цифры «20 / 27» падают с поворотом в прорези той же формы в чёрном мраморе (26.12).
 mode=flutes — 6 бокалов для шампанского (цветной хрусталь, золотой ободок) ложатся в бархатный футляр по форме (27.12).
 mode=dice   — 6 радужных стеклянных кубиков-костей перекатываются по камню с боков и падают в гнёзда; сверху 1…6 (28.12).
+mode=bricks — игрушечные кирпичики 1×1 с шипом падают сверху, отскакивают дважды и щёлкают в дыру-надпись «20/27» (пиксельный шрифт 3×5) (28.12).
 blender -b -P fit2.py -- name=N mode=tiles [frames=…|range=S-E] [res=1080x1920] [samples=16]
 """
 import json
@@ -155,7 +156,7 @@ def wood(name):
     return m
 
 
-FLAT = MODE in ("orn", "digits", "flutes", "dice")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
+FLAT = MODE in ("orn", "digits", "flutes", "dice", "bricks")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
 
 
 def box(name, size, loc, m, bevel=0.002, segs=3, smooth=True):
@@ -195,6 +196,24 @@ elif MODE == "dice":                        # кость = ячейка, уто�
     DS = float(A.get("ds", "0.075"))
     NX, NY = 2, 3
     HW, HD, DEP = NX * DS, NY * DS, DS
+elif MODE == "bricks":                      # кирпичик 1×1 = клетка; дыра — надпись пиксельным шрифтом 3×5, строки через запятую («20,27» — «20» над «27»)
+    CS = float(A.get("cs", "0.03"))
+    F35 = {"0": ("###", "#.#", "#.#", "#.#", "###"), "1": (".#.", "##.", ".#.", ".#.", "###"), "2": ("###", "..#", "###", "#..", "###"),
+           "3": ("###", "..#", ".##", "..#", "###"), "4": ("#.#", "#.#", "###", "..#", "..#"), "5": ("###", "#..", "###", "..#", "###"),
+           "6": ("###", "#..", "###", "#.#", "###"), "7": ("###", "..#", "..#", ".#.", ".#."), "8": ("###", "#.#", "###", "#.#", "###"),
+           "9": ("###", "#.#", "###", "..#", "###")}
+    GROWS = []
+    for ln in A.get("text", "20,27").split(","):
+        r5 = [".".join(F35[ch][rr] for ch in ln) for rr in range(5)]
+        if GROWS:
+            GROWS.append("")
+        GROWS.extend(r5)
+    NX = max(len(r) for r in GROWS)
+    GROWS = [r.ljust(NX, ".") for r in GROWS]
+    NY = len(GROWS)
+    BH = CS * float(A.get("bh", "1.15"))      # высота тела кирпичика = глубина дыры (шип торчит над полом)
+    HW, HD, DEP = NX * CS, NY * CS, BH
+    BCELLS = {(ix, NY - 1 - r) for r, row in enumerate(GROWS) for ix, ch in enumerate(row) if ch == "#"}
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
@@ -204,7 +223,7 @@ WF = 0.9
 KS = range(-3, 5)                           # дыры от −3 до 4 (−: закрыты, 0: закрывается, +: пустые)
 
 # ---------------- пол ----------------
-if MODE in ("tiles", "dice"):
+if MODE in ("tiles", "dice", "bricks"):
     fb = tuple(float(v) for v in A.get("fbase", "0.11,0.11,0.12").split(","))
     fv = tuple(float(v) for v in A.get("fvein", "0.30,0.30,0.32").split(","))
     m_floor = marble("floor", fb, fv, scale=2.5, rough=float(A.get("frough", "0.35")), w=0.03)   # тёмный камень — радуга ярче
@@ -240,6 +259,21 @@ segs = []
 for k in KS:                                 # пол собирается полосами вокруг дыр (без булевых операций)
     yc = k * P
     segs.append((yc + HD / 2, yc + P - HD / 2, -WF / 2, WF / 2))          # между дырами — во всю ширину
+    if MODE == "bricks":                      # по бокам блока — полосы; внутри блока пол — клетки без кирпичика (полосами по рядам)
+        segs.append((yc - HD / 2, yc + HD / 2, -WF / 2, -HW / 2))
+        segs.append((yc - HD / 2, yc + HD / 2, HW / 2, WF / 2))
+        for iy in range(NY):
+            ix = 0
+            while ix < NX:
+                if (ix, iy) in BCELLS:
+                    ix += 1
+                    continue
+                j = ix
+                while j < NX and (j, iy) not in BCELLS:
+                    j += 1
+                segs.append((yc - HD / 2 + iy * CS, yc - HD / 2 + (iy + 1) * CS, -HW / 2 + ix * CS, -HW / 2 + j * CS))
+                ix = j
+        continue
     if MODE == "digits":
         continue                              # у цифр полоса с прорезями — отдельно, булевой разностью
     if MODE == "flutes":                      # по бокам футляра — мрамор с отступом под золотую рамку
@@ -424,16 +458,73 @@ if MODE == "orn":
 bpy.ops.mesh.primitive_plane_add(size=40, location=(0, 0, -TH - 0.001))
 bpy.context.active_object.data.materials.append(mat("under", (0.02, 0.02, 0.02), rough=0.9)[0])
 
+# ---------------- кирпичик: тело с фаской + шип сверху, одна сетка на все ----------------
+BR = {}
+if MODE == "bricks":
+    _bs = CS - GAP
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, 0))
+    _c = bpy.context.active_object
+    _c.scale = (_bs, _bs, BH - GAP)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    _bv = _c.modifiers.new("bev", "BEVEL")
+    _bv.width = _bs * float(A.get("bbev", "0.08"))
+    _bv.segments = 3
+    _bv.limit_method = "NONE"
+    try:
+        _bv.harden_normals = True
+    except Exception:
+        pass
+    bpy.ops.object.shade_smooth()
+    bpy.ops.object.modifier_apply(modifier="bev")
+    SH = _bs * float(A.get("sh", "0.20"))     # высота шипа
+    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=_bs * float(A.get("sr", "0.31")), depth=SH,
+                                        location=(0, 0, (BH - GAP) / 2 + SH / 2 - 0.0003))
+    _s = bpy.context.active_object
+    _sv = _s.modifiers.new("bev", "BEVEL")
+    _sv.width = SH * 0.3
+    _sv.segments = 3
+    _sv.limit_method = "ANGLE"
+    try:
+        _sv.harden_normals = True
+    except Exception:
+        pass
+    bpy.ops.object.shade_smooth()
+    bpy.ops.object.modifier_apply(modifier="bev")
+    bpy.ops.object.select_all(action="DESELECT")
+    _c.select_set(True)
+    _s.select_set(True)
+    bpy.context.view_layer.objects.active = _c
+    bpy.ops.object.join()
+    BR["mesh"] = _c.data
+    BR["mesh"].materials.append(mat("tmp_brick", (1, 1, 1))[0])
+    bpy.data.objects.remove(_c, do_unlink=True)
+    BRM = {}
+    _rows = sorted({c_[1] for c_ in BCELLS}, reverse=True)     # ряды сверху (дальний край) вниз — радуга от красного к фиолетовому
+
+    def brick_mat(iy):
+        if iy in BRM:
+            return BRM[iy]
+        import colorsys
+        h_ = float(A.get("hue1", "0.80")) * _rows.index(iy) / max(1, len(_rows) - 1)
+        c_ = tuple(v ** 2.2 for v in colorsys.hsv_to_rgb(h_, float(A.get("bsat", "0.88")), 1.0))
+        if A.get("bmat", "plastic") == "glass":
+            m_ = mat(f"bglass{iy}", c_, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=float(A.get("temit", "0.25")))[0]
+        else:                                 # глянцевый пластик игрушки
+            m_ = mat(f"bplast{iy}", c_, rough=float(A.get("brough", "0.16")), coat=0.5, emit=float(A.get("temit", "0.25")))[0]
+        BRM[iy] = m_
+        return m_
+
 # ---------------- кусочки ----------------
 cw, cd = HW / NX, HD / NY
 cells = []                                   # (ix, iy) в порядке заполнения: от дальнего края к ближнему
 DROLL = A.get("droll", "y")                  # кости: y — катятся снизу кадра вверх (ближний ряд первым), x — с боков
 for iy in (range(NY) if MODE == "dice" and DROLL == "y" else reversed(range(NY))):
     for ix in range(NX):
-        cells.append((ix, iy))
+        if MODE != "bricks" or (ix, iy) in BCELLS:
+            cells.append((ix, iy))
 N = len(cells)
-t_first = float(A.get("t0", "1.1" if MODE == "dice" else "0.75"))
-t_step = float(A.get("step", {"orn": "0.72", "digits": "1.35", "dice": "1.03"}.get(MODE, str(6.4 / N))))
+t_first = float(A.get("t0", {"dice": "1.1", "bricks": "0.55"}.get(MODE, "0.75")))
+t_step = float(A.get("step", {"orn": "0.72", "digits": "1.35", "dice": "1.03", "bricks": "0.138"}.get(MODE, str(6.4 / N))))
 TIMES = [round((t_first + i * t_step) * FPS) for i in range(N)]    # кадр «посадки» каждого кусочка
 PAL = {
     "tiles": [(0.95, 0.15, 0.20), (1.0, 0.45, 0.05), (1.0, 0.80, 0.10), (0.25, 0.80, 0.25),
@@ -442,6 +533,7 @@ PAL = {
     "cake": [(0.40, 0.20, 0.08), (0.95, 0.75, 0.80), (0.98, 0.95, 0.85), (0.55, 0.85, 0.55), (0.95, 0.85, 0.40), (0.60, 0.35, 0.65)],
     "orn": [(0.62, 0.012, 0.02)] * 8,
     "digits": [tuple(float(v) for v in A.get("gcol", "0.92,0.58,0.16").split(","))] * 4,
+    "bricks": [(1, 1, 1)],
     "dice": [(0.95, 0.10, 0.15), (1.0, 0.42, 0.03), (1.0, 0.80, 0.08), (0.15, 0.80, 0.25), (0.10, 0.40, 0.98), (0.55, 0.15, 0.95)],
     "flutes": [(1.0, 0.72, 0.30), (1.0, 0.45, 0.58), (0.35, 0.92, 0.55), (0.40, 0.60, 1.0), (0.75, 0.45, 1.0), (0.96, 0.96, 0.98)],
 }[MODE]
@@ -649,6 +741,14 @@ def make_piece(k, i, ix, iy):
     if MODE == "tiles":
         o = box(f"p{k}_{i}", (sx, sy, DEP), (x, y, zf), m, bevel=0.0015)
         return o, (x, y, zf)
+    if MODE == "bricks":                      # кирпичик: тело утоплено вровень с полом, шип торчит
+        o = bpy.data.objects.new(f"p{k}_{i}", BR["mesh"])
+        sc.collection.objects.link(o)
+        o.material_slots[0].link = "OBJECT"
+        o.material_slots[0].material = brick_mat(iy)
+        zf = -DEP + BH / 2
+        o.location = (x, y, zf)
+        return o, (x, y, zf)
     if MODE == "dice":                        # стеклянная кость + белые точки (дочерний объект)
         o = bpy.data.objects.new(f"p{k}_{i}", DICE["body"])
         sc.collection.objects.link(o)
@@ -809,6 +909,48 @@ for k in KS:
                 for kp in fc.keyframe_points:
                     kp.interpolation = "LINEAR"
             ROLLS.extend([[s0_ + RF, i] for s0_ in starts[:-1]])
+        elif MODE == "bricks":                # падает сверху, крутясь, отскакивает дважды и щёлкает на место
+            o.rotation_mode = "XYZ"
+            if k >= 1:                        # следующие дыры: кирпичики над кадром (в кадре 241 — как у дыры 0 в кадре 1)
+                o.location = (x, y, 0.9)
+                o.hide_render = True
+                continue
+            FALL, B1, B2 = int(A.get("fall", "14")), int(A.get("b1", "8")), int(A.get("b2", "5"))
+            _pt = math.radians(float(A.get("pitch_deg", "62")))
+            _dist = float(A.get("dist", "0.85"))
+            _yc = float(A.get("ty0", "0.03")) - _dist * math.cos(_pt)
+            _top = _pt - math.atan(12.0 / float(A.get("lens", "30")))     # верхний край кадра: угол под горизонтом
+            h0 = _dist * math.sin(_pt) - (y - _yc) * math.tan(_top) + float(A.get("hpad", "0.06"))   # входит из-за верхнего края
+            hb1, hb2 = BH * float(A.get("hb1", "0.55")), BH * float(A.get("hb2", "0.16"))
+            r0 = (rng.uniform(-28, 28), rng.uniform(-28, 28), rng.choice([-1, 1]) * rng.uniform(90, 200))
+            ts = tl - FALL
+
+            def bpose(f):
+                if f < ts:
+                    return h0, 1.0, 0.001
+                if f <= tl:
+                    u = (f - ts) / FALL
+                    ra = max(0.0, 1.0 - u / 0.85)
+                    return h0 + (zf - h0) * u * u, ra * ra * (3 - 2 * ra), 1.0
+                if f <= tl + B1:
+                    s_ = (f - tl) / B1
+                    return zf + hb1 * 4 * s_ * (1 - s_), 0.0, 1.0
+                if f <= tl + B1 + B2:
+                    s_ = (f - tl - B1) / B2
+                    return zf + hb2 * 4 * s_ * (1 - s_), 0.0, 1.0
+                return zf, 0.0, 1.0
+
+            for f in sorted({1, max(1, ts - 1), T} | set(range(max(1, ts), min(T, tl + B1 + B2 + 1) + 1))):   # ключи только там, где движется
+                zz, ra, s_ = bpose(f)
+                o.location = (x, y, zz)
+                o.rotation_euler = tuple(math.radians(v) * ra for v in r0)
+                o.scale = (s_, s_, s_)
+                o.keyframe_insert("location", frame=f)
+                o.keyframe_insert("rotation_euler", frame=f)
+                o.keyframe_insert("scale", frame=f)
+            for fc in o.animation_data.action.fcurves:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "LINEAR"
         elif MODE in ("orn", "digits", "flutes"):
             if k >= 1:
                 o.location = (x, y, 0.6)      # над кадром — не видно
@@ -961,7 +1103,8 @@ if A.get("glow") == "1":                      # неоновое свечени�
     nt_.links.new(rl.outputs["Image"], gl.inputs["Image"])
     nt_.links.new(gl.outputs["Image"], co_.inputs["Image"])
     sc.render.use_compositing = True
-json.dump({"events": EVENTS, "rolls": ROLLS, "loop": T, "mode": MODE, "n": N}, open(OUT / "events.json", "w"))
+json.dump({"events": EVENTS, "rolls": ROLLS, "loop": T, "mode": MODE, "n": N,
+           "b": [int(A.get("b1", "8")), int(A.get("b2", "5"))]}, open(OUT / "events.json", "w"))
 if "range" in A:
     s0, e0 = map(int, A["range"].split("-"))
     frames = list(range(s0, min(e0, T) + 1))
