@@ -1,12 +1,12 @@
 # Дубляж 81 → id
 
-Реплик 124, озвучено 124, понято в среднем 89.1%; плохо понятых 23: [11, 15, 21, 34, 39, 43, 46, 59, 61, 87, 106, 117, 125, 126, 127, 128, 129, 139, 151, 160, 162, 163, 164]; ускорено больше ×1,15: [161, 162]; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 116.7 мин.
+Реплик 124, озвучено 124, понято в среднем 89.9%; плохо понятых 21: [11, 15, 21, 34, 39, 43, 46, 61, 87, 106, 117, 125, 126, 127, 128, 129, 139, 151, 160, 163, 165]; ускорено больше ×1,15: []; вылезли за окно: []. Сведение совпало с русским на 0.999. Громкость -15.2 LUFS. 116.7 мин.
 
-Дублей на реплику: 3; естественность выбранных (UTMOS): 3.32. Подъём вопросов +3.0 пт: [10, 31, 38, 42, 44, 51, 53, 55, 62, 80, 96, 114, 130, 139, 142, 153, 160, 179].
+Дублей на реплику: 3; естественность выбранных (UTMOS): 3.3. Подъём вопросов +3.0 пт: [10, 31, 38, 42, 44, 51, 53, 55, 62, 80, 96, 114, 130, 139, 142, 153, 160, 179].
 
-Уверенность распознавателя, что это id (акцент — ниже; родной голос ≈ 0,9): **0.91**; по героям {'Барсик': 0.99, 'Пик': 0.84, 'Рон': 0.9, 'Топа': 0.94, 'Филя': 0.92}; родной образец героя (natref): ['Барсик', 'Пик', 'Рон', 'Топа', 'Филя'].
+Уверенность распознавателя, что это id (акцент — ниже; родной голос ≈ 0,9): **0.91**; по героям {'Барсик': 0.99, 'Пик': 0.86, 'Рон': 0.86, 'Топа': 0.96, 'Филя': 0.92}; родной образец героя (natref): ['Барсик', 'Пик', 'Рон', 'Топа', 'Филя'].
 
-Темп: по-русски 4.7 слог/с, здесь 5.0 слог/с; реплика длиннее русской в 1.04 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [11, 63, 95, 125, 128, 161, 162, 163, 164, 165].
+Темп: по-русски 4.7 слог/с, здесь 5.0 слог/с; реплика длиннее русской в 1.04 раза (медиана). Пришлось ускорять голос больше ×1,25 (перевод длинноват — сократить): [11, 59, 63, 95, 125, 128, 164].
 
 | № | Герой | Русский | Перевод | Понято | Лишних | Скорость голоса | Растяжка | Сек (рус) | Услышано |
 |---|---|---|---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 | 56 | Пик | Верно, Филя! Чем дальше на восток, тем раньше полночь. И тем раньше Новый год. | Betul, Filya! Makin ke timur, makin cepat tengah malam. Makin cepat Tahun Baru. | 92.3 | 0 | 1.086 | 1.05 | 4.63 (4.4) | Betul, makin ke timur, makin cepat tengah malam, makin cepat tahun baru. |
 | 57 | Пик | Поэтому в разных городах разное время. У каждого города своё время на часах. | Makanya beda kota, beda waktu. Tiap kota punya jamnya sendiri. | 100.0 | 0 | 0.8 | 1.07 | 4.52 (4.3) | Makanya beda kota, beda waktu, tiap kota punya jamnya sendiri. |
 | 58 | Топа | Как у бабушки! У неё на часах всегда на два часа больше! | Seperti nenek! Jamnya selalu dua jam lebih dulu! | 100.0 | 0 | 0.828 | 1.0 | 3.65 (3.83) | Seperti nenek, jamnya selalu dua jam lebih dulu. |
-| 59 | Филя | Ура! Я угадал! | Horé! Tebakanku betul! | 33.3 | 2 | 1.22 | 1.0 | 1.74 (1.14) | Hor, terpakanku betul. |
+| 59 | Филя | Ура! Я угадал! | Asyik! Tebakanku betul! | 100.0 | 0 | 1.449 | 1.0 | 1.52 (1.14) | Asyik, tebakanku betul. |
 | 60 | Топа | А где Новый год встречают самыми первыми? | Di mana Tahun Baru dirayakan paling awal? | 85.7 | 1 | 1.0 | 1.0 | 2.62 (2.4) | di mana tahun baru dirayakan baling awal, |
 | 61 | Пик | На маленьких островах в далёком океане. А в нашей стране первые — Камчатка и Чукотка. | Di pulau-pulau kecil di samudra yang jauh. Di Rusia, yang pertama Kamchatka dan Chukotka. | 86.7 | 2 | 1.187 | 1.0 | 4.79 (4.89) | di pulau-pulau kecil di samudera yang jauh. Di Rusia, yang pertama Kamchatka dan Jokokka. |
 | 62 | Рон | А там уже́ Новый год, а у нас ещё обед? | Di sana sudah Tahun Baru, di sini masih makan siang? | 100.0 | 0 | 1.0 | 1.14 | 2.65 (2.43) | Di sana sudah tahun baru, di sini masih makan siang? |
@@ -73,7 +73,7 @@
 | 93 | Пик | А теперь моя загадка! Кто приходит к нам раз в году, ночью, под бой часов? | Teka-tekiku! Siapa datang setahun sekali, malam-malam, saat jam berbunyi? | 90.9 | 1 | 1.051 | 1.05 | 4.2 (3.98) | Dekat tekiku, siapa datang setahun sekali malam-malam saat jam berbunyi? |
 | 94 | Рон | Я знаю! Новый год! | Aku tahu! Tahun Baru! | 100.0 | 0 | 1.0 | 1.0 | 1.75 (1.79) | Aku tahu tahun baru? |
 | 95 | Пик | Верно, Рон! Угадал! | Betul, Ron! Pas sekali! | 100.0 | 0 | 1.45 | 1.0 | 1.45 (1.39) | Betul, Ron. Pas sekali. |
-| 96 | Рон | Ура! Я угадал! Можно мне за это пирог? | Horé! Tebakanku betul! Boléh dapat kué? | 83.3 | 1 | 1.0 | 1.0 | 2.9 (3.11) | Whore, tebakanku betul. Boleh dapat kue? |
+| 96 | Рон | Ура! Я угадал! Можно мне за это пирог? | Asyik! Tebakanku betul! Boléh dapat kué? | 83.3 | 1 | 0.9 | 1.0 | 3.26 (3.11) | Asik, tebakanku betul, boleh dapat kue. |
 | 102 | Барсик | Давайте украсим ёлочку! До Нового года осталось совсем чуть-чуть. | Ayo hias pohonnya! Tahun Baru tinggal sebentar lagi. | 100.0 | 0 | 1.0 | 1.0 | 3.36 (3.78) | Ayo hias pohonnya, tahun baru tinggal sebentar lagi. |
 | 103 | Филя | Смотри́те! Маленькая ёлочка с огоньками! | Lihat! Pohon kecil dengan lampu! | 100.0 | 0 | 0.828 | 1.0 | 2.79 (2.73) | Lihat, pohon kecil dengan lampu. |
 | 104 | Барсик | А вот часы. Когда стрелки встанут на двенадцать, наступит Новый год. | Ini jamnya. Kalau jarumnya di angka dua belas, Tahun Baru datang. | 81.8 | 1 | 1.0 | 1.04 | 4.14 (3.92) | Ini jamnya, kalau jarumnya di angka 12 tahun baru datang. |
@@ -110,13 +110,13 @@
 | 151 | Барсик | Где раньше вечер — на Камчатке или у нас? | Soré lebih dulu di mana, Kamchatka atau sini? | 87.5 | 3 | 1.185 | 1.0 | 2.51 (2.5) | Sore lebih dulu di mana? Kam cat ke atau sini? |
 | 152 | Пик | На Камчатке! Там солнышко раньше садится! | Di Kamchatka! Mataharinya terbenam lebih dulu! | 83.3 | 1 | 1.181 | 1.06 | 2.47 (2.24) | Di Kamchatka, mataharinya terpenam lebih dulu. |
 | 153 | Барсик | Что раньше — обед или ужин? | Mana dulu, makan siang atau malam? | 100.0 | 0 | 1.143 | 1.0 | 2.11 (1.9) | Mana dulu? Makan siang atau malam? |
-| 154 | Рон | Обед! А пото́м ещё ужин! Ура! | Makan siang! Lalu makan malam! Horé! | 83.3 | 1 | 0.92 | 1.0 | 2.69 (2.68) | Makan siang, lalu makan malam, whore. |
+| 154 | Рон | Обед! А пото́м ещё ужин! Ура! | Makan siang! Lalu makan malam! Asyik! | 83.3 | 1 | 1.0 | 1.0 | 2.9 (2.68) | Makan siang, lalu makan malam. Asik. |
 | 160 | Барсик | А что наступает, когда стрелки на двенадцати? | Kalau jarum di angka dua belas, apa yang datang? | 77.8 | 1 | 1.0 | 1.01 | 2.83 (2.58) | Kalau jarum di angka 12, apa yang datang? |
-| 161 | Филя | Новый год! Ура! | Tahun Baru! Horé! | 100.0 | 1 | 1.294 | 1.16 | 1.72 (1.07) | Tahun baru, Hore! Hore! |
-| 162 | Барсик | Новый год! Ура! | Tahun Baru! Horé! | 66.7 | 2 | 1.298 | 1.2 | 1.71 (1.33) | Tahun baru, horror, horror. |
-| 163 | Топа | Новый год! Ура! | Tahun Baru! Horé! | 66.7 | 1 | 1.45 | 1.0 | 0.95 (1.09) | Tahun baru hara. |
-| 164 | Пик | Новый год! Ура! | Tahun Baru! Horé! | 66.7 | 1 | 1.45 | 1.0 | 1.06 (0.91) | Tahun baru khora |
-| 165 | Рон | Новый год! Ура! | Tahun Baru! Horé! | 100.0 | 1 | 1.45 | 1.03 | 1.71 (1.49) | Tahun baru, hore, hore. |
+| 161 | Филя | Новый год! Ура! | Tahun Baru! Asyik! | 100.0 | 0 | 1.241 | 1.0 | 1.43 (1.07) | Tahun baru. Asyik. |
+| 162 | Барсик | Новый год! Ура! | Tahun Baru! Asyik! | 100.0 | 0 | 1.23 | 1.0 | 1.34 (1.33) | Tahun baru asyik. |
+| 163 | Топа | Новый год! Ура! | Tahun Baru! Asyik! | 66.7 | 1 | 1.242 | 1.0 | 1.04 (1.09) | tahun baru. Asi. |
+| 164 | Пик | Новый год! Ура! | Tahun Baru! Asyik! | 100.0 | 0 | 1.263 | 1.0 | 1.32 (0.91) | Tahun baru. Asyik. |
+| 165 | Рон | Новый год! Ура! | Tahun Baru! Asyik! | 66.7 | 1 | 0.92 | 1.02 | 1.72 (1.49) | Tahun baru, asik! |
 | 166 | Рон | А теперь бегом во двор! Там снег идёт! | Ayo lari ke halaman! Salju turun! | 100.0 | 0 | 0.846 | 1.0 | 3.26 (2.61) | ayo lari ke halaman, salju turun. |
 | 167 | Топа | Какой снег! Пушистый, прямо новогодний! | Wah, saljunya! Lembut, pas untuk Tahun Baru! | 100.0 | 0 | 1.0 | 1.05 | 3.05 (2.83) | Wah, saljunya lembut pas untuk tahun baru. |
 | 168 | Пик | Давайте вспомним, что мы узнали. | Ayo ingat apa yang kita pelajari. | 100.0 | 0 | 1.124 | 1.05 | 1.91 (1.68) | Ayo ingat apa yang kita pelajari. |
