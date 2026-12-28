@@ -2775,6 +2775,16 @@
    "link": "https://youtube.com/shorts/3lmGGsQjtS8",
    "title": "Ukam yozdi: «Aka, ozgina qarz berib turing» 😆 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 4,
+   "league": "chat",
+   "no": 85,
+   "final": false,
+   "link": "https://youtube.com/shorts/GMnBQDU6djk",
+   "title": "Xotinim yozdi: «Kechki ovqatga dimlama qildim» 😆 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3496,7 +3506,12 @@
   "UgxaoCRJm8SNZ6fJwzd4AaABAg",
   "UgySGIhbwLcGaul53OZ4AaABAg",
   "UgyvSQWcsS9kFhSZZS14AaABAg",
-  "UgxzY3iCTZIwImm1sQJ4AaABAg"
+  "UgxzY3iCTZIwImm1sQJ4AaABAg",
+  "Ugxba7uYMqOvNgeg-rl4AaABAg",
+  "UgwwQKwIj5BZmUehuv94AaABAg",
+  "UgwtFN89t_2xc3VRcpp4AaABAg",
+  "UgzZB1C2nUo3_uWKK9R4AaABAg",
+  "Ugzs6Bmn6o2oAUbVkKJ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4262,7 +4277,8 @@
   "uz_xotin_shkaf",
   "uz_boshliq_sovga",
   "uz_s_wifi_1",
-  "uz_aka_qarz"
+  "uz_aka_qarz",
+  "uz_xotin_dimlama"
  ],
  "long_done": [
   "toy_1"

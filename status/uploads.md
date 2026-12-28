@@ -175,3 +175,4 @@
 | 2026-12-27 | 1 | chat №82 | uz_boshliq_sovga | https://youtube.com/shorts/uNQl7IGLQcI | public |
 | 2026-12-27 | 2 | chat №83 | uz_s_wifi_1 | https://youtube.com/shorts/_sy_gedL4ig | public |
 | 2026-12-27 | 3 | chat №84 | uz_aka_qarz | https://youtube.com/shorts/3lmGGsQjtS8 | public |
+| 2026-12-28 | 4 | chat №85 | uz_xotin_dimlama | https://youtube.com/shorts/GMnBQDU6djk | public |

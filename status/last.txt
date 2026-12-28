@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-27 слот 3: переписка №84 uz_aka_qarz https://youtube.com/shorts/3lmGGsQjtS8, за 47 с
+ВЫЛОЖЕНО 2026-12-28 слот 4: переписка №85 uz_xotin_dimlama https://youtube.com/shorts/GMnBQDU6djk, за 58 с
 
 {
- "title": "Ukam yozdi: «Aka, ozgina qarz berib turing» 😆 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nUkam bilan yozishma 🙂\n\n— Aka, 100 ming qarz berib turing\n— Nimaga?\n— Qizni kafega olib boraman 😍\n— Oʻtgan oy ham shunday deding\n— Oʻsha qiz bilan uylanmoqchiman-da 🙂\n— Demak, toʻyingga ham men pul beraman 😅\n\nПереписка (перевод):\n— Брат, одолжи 100 тысяч\n— Зачем?\n— Девушку в кафе поведу 😍\n— В прошлом месяце ты то же самое говорил\n— Так я на ней жениться хочу 🙂\n— Значит, на свадьбу тоже я деньги дам 😅\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim yozdi: «Kechki ovqatga dimlama qildim» 😆 #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Kechki ovqatga dimlama qildim\n— Zoʻr! Nima solding?\n— Goʻsht, kartoshka, karam, sabzi, bulgʻor qalampiri, pomidor...\n— Hammasi bormidi?\n— Muzlatgichda nima boʻlsa, hammasi 🙂\n— Unda kechagi pitsa ham ichidami? 👀\n— Yangi retsept 😂\n\nПереписка (перевод):\n— На ужин сделала димламу\n— Класс! Что положила?\n— Мясо, картошку, капусту, морковь, болгарский перец, помидоры...\n— Всё было?\n— Всё, что было в холодильнике 🙂\n— Тогда и вчерашняя пицца внутри? 👀\n— Новый рецепт 😆\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:56 режим publish, событие workflow_dispatch
-19:35:56 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:16 комментарии: роликов просмотрено: 15, комментариев: 65
-19:36:16 комментариев новых: 4, просьб: 0
-19:36:20   переписка uz_aka_qarz: 6 сообщений, ролик 16.7 с
-19:36:40 переписка uz_aka_qarz отрендерена за 24 с
-19:36:40 переписка №84: uz_aka_qarz (chat/uz_aka_qarz.mp4, 2.3 МБ)
-19:36:42 YouTube: https://youtube.com/shorts/3lmGGsQjtS8
-19:36:43 в плейлисте
-19:36:43 статус: public uploaded
-19:36:44 сериал «Qoʻshnining Wi-Fi'i · Serial»: uz_s_wifi_1 — в плейлисте
+09:35:37 режим publish, событие workflow_dispatch
+09:35:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:59 комментарии: роликов просмотрено: 15, комментариев: 64
+09:35:59 комментариев новых: 5, просьб: 1
+09:36:04   переписка uz_xotin_dimlama: 7 сообщений, ролик 19.1 с
+09:36:32 переписка uz_xotin_dimlama отрендерена за 33 с
+09:36:32 переписка №85: uz_xotin_dimlama (chat/uz_xotin_dimlama.mp4, 5.2 МБ)
+09:36:34 YouTube: https://youtube.com/shorts/GMnBQDU6djk
+09:36:35 в плейлисте
+09:36:35 статус: public uploaded
