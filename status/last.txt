@@ -1,34 +1,30 @@
-ВЫЛОЖЕНО 2026-12-27 слот 3: переписка №58 hi_sw_sawal https://youtube.com/shorts/6Li9tLyp_GU, за 42 с
+ВЫЛОЖЕНО 2026-12-28 слот 1: переписка №59 hi_f_mummy_sweater https://youtube.com/shorts/Ea2epgXlDVY, за 21 с
 
 {
- "title": "Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
- "description": "Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat\nदोस्ती, प्यार और पढ़ाई की मज़ेदार चैट 😂 रोज़ नई चैट — सब्सक्राइब करें!\n\nAman: Sawal: koi 10 din bina soye kaise reh sakta hai?\nRahul: Exam ke time 😅\nAman: Raat ko so jaayega na 🤣\nNeha: Meri baari: aisi kya cheez hai jo sirf badhti hai, kabhi ghatti nahi?\nRahul: Mera wajan\nNeha: Umar, pagal 😂\nSid: Last: kis mahine mein log sabse kam bolte hain?\nRahul: Jis mahine result aata hai\nSid: February. Sabse chhota hai 🙂\nRahul: Tum log sawal nahi, beizzati pooch rahe ho 🤣\n\nKaunsa jawab sabse best laga? Comment karo 👇\nAise dost ko tag karo 😂\nRoz nayi chat — subscribe karo! 🔔\n\n#funnychat #whatsappchat #hindichat #funnyquestions #dosti #comedy #hindi #shorts",
+ "title": "Jab Mummy ko thand lagti hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Jab Mummy ko thand lagti hai 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy: Beta, sweater pehna?\nMain: Mummy, 25 degree hai\nMummy: Toh?\nMain: Garmi hai mummy\nMummy: Mujhe thand lag rahi hai\nMummy: Tum sweater pehno 👌\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
-  "funny chat",
-  "hindi chat",
   "whatsapp chat story",
-  "dosti",
-  "best friend",
-  "crush",
-  "college life",
-  "hostel life",
-  "exam",
-  "hinglish",
+  "family chat",
+  "mummy chat",
+  "saas bahu",
   "hindi comedy",
-  "funny questions",
-  "funny answers",
-  "aisa sawal kabhi suna hai",
+  "desi family",
+  "indian mom",
+  "family group chat",
+  "hinglish",
+  "chat story",
   "shorts"
  ],
  "category": "23"
 }
 
 --- журнал (время Индии) ---
-21:41:16 режим publish, событие workflow_dispatch
-21:41:17 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-21:41:20   переписка hi_sw_sawal: 10 сообщений, ролик 25.9 с
-21:41:56 переписка №58 hi_sw_sawal отрендерена за 39 с (2.9 МБ)
-21:41:57 YouTube: https://youtube.com/shorts/6Li9tLyp_GU
-21:41:58 в плейлисте
-21:41:59 статус: public uploaded
+12:01:03 режим publish, событие workflow_dispatch
+12:01:03 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+12:01:06   переписка hi_f_mummy_sweater: 6 сообщений, ролик 12.8 с
+12:01:21 переписка №59 hi_f_mummy_sweater отрендерена за 18 с (1.1 МБ)
+12:01:23 YouTube: https://youtube.com/shorts/Ea2epgXlDVY
+12:01:24 в плейлисте
+12:01:24 статус: public uploaded

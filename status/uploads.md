@@ -56,3 +56,4 @@
 | 2026-12-27 | 1 | №56 | hi_f_salary_cart | https://youtube.com/shorts/jdCFCIV5ag4 | public |
 | 2026-12-27 | 2 | №57 | hi_p_business | https://youtube.com/shorts/3j-ODhtrQUw | public |
 | 2026-12-27 | 3 | №58 | hi_sw_sawal | https://youtube.com/shorts/6Li9tLyp_GU | public |
+| 2026-12-28 | 1 | №59 | hi_f_mummy_sweater | https://youtube.com/shorts/Ea2epgXlDVY | public |
