@@ -1,4 +1,3 @@
 # Снятые страницы
 
-- 01 200 https://t.me/s/nashdekorspb (3860 симв.)
-- 02 200 https://reviews.yandex.ru/shop/nashdekor.ru (8780 симв.)
+- 01 200 https://law.2gis.ru/reference-information (13986 симв.)
