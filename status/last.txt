@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-28 слот 4: переписка №85 uz_xotin_dimlama https://youtube.com/shorts/GMnBQDU6djk, за 58 с
+ВЫЛОЖЕНО 2026-12-28 слот 1: переписка №86 uz_xotin_dostlar https://youtube.com/shorts/-Axsjudk-DE, за 40 с
 
 {
- "title": "Xotinim yozdi: «Kechki ovqatga dimlama qildim» 😆 #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Kechki ovqatga dimlama qildim\n— Zoʻr! Nima solding?\n— Goʻsht, kartoshka, karam, sabzi, bulgʻor qalampiri, pomidor...\n— Hammasi bormidi?\n— Muzlatgichda nima boʻlsa, hammasi 🙂\n— Unda kechagi pitsa ham ichidami? 👀\n— Yangi retsept 😂\n\nПереписка (перевод):\n— На ужин сделала димламу\n— Класс! Что положила?\n— Мясо, картошку, капусту, морковь, болгарский перец, помидоры...\n— Всё было?\n— Всё, что было в холодильнике 🙂\n— Тогда и вчерашняя пицца внутри? 👀\n— Новый рецепт 😆\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Mehmonlar keladi, uyni yigʻishtiring» — Xotinim 😆 Переписка с женой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— 1 soatdan keyin mehmonlar keladi\n— Xoʻp\n— Uyni yigʻishtiring, idishlarni yuving, gilamni changyutgichlang\n— Mehmonlar kim?\n— Sizning oʻrtoqlaringiz 🙂\n— Unda ular kelmasin 😅\n\nПереписка (перевод):\n— Через час придут гости\n— Хорошо\n— Убери дом, помой посуду, пропылесось ковёр\n— А гости кто?\n— Твои друзья 🙂\n— Тогда пусть не приходят 😅\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:37 режим publish, событие workflow_dispatch
-09:35:37 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:59 комментарии: роликов просмотрено: 15, комментариев: 64
-09:35:59 комментариев новых: 5, просьб: 1
-09:36:04   переписка uz_xotin_dimlama: 7 сообщений, ролик 19.1 с
-09:36:32 переписка uz_xotin_dimlama отрендерена за 33 с
-09:36:32 переписка №85: uz_xotin_dimlama (chat/uz_xotin_dimlama.mp4, 5.2 МБ)
-09:36:34 YouTube: https://youtube.com/shorts/GMnBQDU6djk
-09:36:35 в плейлисте
-09:36:35 статус: public uploaded
+13:35:42 режим publish, событие workflow_dispatch
+13:35:43 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:03 комментарии: роликов просмотрено: 15, комментариев: 63
+13:36:06   переписка uz_xotin_dostlar: 6 сообщений, ролик 15.4 с
+13:36:19 переписка uz_xotin_dostlar отрендерена за 16 с
+13:36:19 переписка №86: uz_xotin_dostlar (chat/uz_xotin_dostlar.mp4, 1.0 МБ)
+13:36:22 YouTube: https://youtube.com/shorts/-Axsjudk-DE
+13:36:22 в плейлисте
+13:36:23 статус: public uploaded
