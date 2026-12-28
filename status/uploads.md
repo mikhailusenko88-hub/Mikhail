@@ -58,3 +58,4 @@
 | 2026-12-27 | 3 | №58 | hi_sw_sawal | https://youtube.com/shorts/6Li9tLyp_GU | public |
 | 2026-12-28 | 1 | №59 | hi_f_mummy_sweater | https://youtube.com/shorts/Ea2epgXlDVY | public |
 | 2026-12-28 | 2 | №60 | hi_p_homework | https://youtube.com/shorts/H9ClFDBp-HY | public |
+| 2026-12-28 | 3 | №61 | hi_sw_haathi | https://youtube.com/shorts/8O4lLgQeuFo | public |

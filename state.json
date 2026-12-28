@@ -616,6 +616,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-28 15:01 МСК"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 3,
+   "key": "hi_sw_haathi",
+   "no": 61,
+   "link": "https://youtube.com/shorts/8O4lLgQeuFo",
+   "title": "Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-28 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -678,6 +689,7 @@
   "hi_p_business",
   "hi_sw_sawal",
   "hi_f_mummy_sweater",
-  "hi_p_homework"
+  "hi_p_homework",
+  "hi_sw_haathi"
  ]
 }
