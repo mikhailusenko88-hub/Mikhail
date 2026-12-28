@@ -2795,6 +2795,16 @@
    "link": "https://youtube.com/shorts/-Axsjudk-DE",
    "title": "«Mehmonlar keladi, uyni yigʻishtiring» — Xotinim 😆 Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-28",
+   "slot": 2,
+   "league": "chat",
+   "no": 87,
+   "final": false,
+   "link": "https://youtube.com/shorts/Oiw24C30lMc",
+   "title": "«Wi-Fi nomi nega oʻzgardi?» 2-qism — Qoʻshni opa 😆 Переписка с соседкой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -4289,7 +4299,8 @@
   "uz_s_wifi_1",
   "uz_aka_qarz",
   "uz_xotin_dimlama",
-  "uz_xotin_dostlar"
+  "uz_xotin_dostlar",
+  "uz_s_wifi_2"
  ],
  "long_done": [
   "toy_1"
@@ -4317,6 +4328,7 @@
   "uz_s_mushuk_1",
   "uz_s_mushuk_2",
   "uz_s_mushuk_3",
-  "uz_s_wifi_1"
+  "uz_s_wifi_1",
+  "uz_s_wifi_2"
  ]
 }
