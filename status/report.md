@@ -1,4 +1,4 @@
-# Сводка аналитики · 28.12.2026 10:26 МСК
+# Сводка аналитики · 29.12.2026 01:37 МСК
 
 Считано по history/*.csv. Просмотры через 24/48 ч — по снимкам (чем чаще снимки, тем точнее).
 
@@ -6,49 +6,49 @@
 
 | канал | подписчики | за сутки | за 7 дн | роликов за 7 дн | медиана 24 ч (7 дн / прошлые 7) | медиана 48 ч | застряли <100 за 48 ч |
 |---|---|---|---|---|---|---|---|
-| TheHandwriting_of_Silence (цитаты) | 44 | ? | ? | 4 | 254 / 24 🔺 | 146 | 5 из 11 |
-| LivingLinesTV (цитаты) | 116 | ? | ? | 27 | 1784 / 1499 | 1722 | 1 из 48 |
-| bilesin_be_kz (kz-гонки) | 59 | ? | ? | 21 | 1881 / 1981 | 2281 | 13 из 37 |
-| pochemu_tak_fakty (факты) | 98 | ? | ? | 21 | 818 / 1171 🔻 | 1161 | 2 из 36 |
-| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 11 | 7888 / 99627 🔻 | 53352 | 0 из 19 |
-| plottwistchats (en-переписки) | 43 | ? | ? | 20 | 1193 / 839 🔺 | 1034 | 2 из 36 |
-| oilachati (uz-переписки) | 903 | ? | ? | 27 | 15683 / 32026 🔻 | 32409 | 0 из 48 |
-| yaarichat (hi-переписки) | ? | ? | ? | 20 | 1120 / 787 🔺 | 1117 | 2 из 31 |
-| cartoon_friend3 (мультики) | 256 | ? | ? | 14 | 4 / 13 🔻 | 14 | 21 из 30 |
-| chatioilavi (чаты-tj) | ? | ? | ? | 20 | 1638 / 19 🔺 | 1259 | 8 из 18 |
-| bizimailegrubu (чаты-tr) | ? | ? | ? | 21 | 1767 / 1979 | 2240 | 1 из 18 |
+| TheHandwriting_of_Silence (цитаты) | 44 | ? | ? | 3 | 263 / 24 🔺 | 103 | 5 из 10 |
+| LivingLinesTV (цитаты) | 116 | ? | ? | 28 | 1803 / 1496 | 1768 | 1 из 48 |
+| bilesin_be_kz (kz-гонки) | 59 | ? | ? | 21 | 1881 / 2116 | 2438 | 12 из 36 |
+| pochemu_tak_fakty (факты) | 98 | ? | ? | 21 | 889 / 1156 | 1173 | 2 из 36 |
+| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 10 | 7386 / 66226 🔻 | 48020 | 0 из 19 |
+| plottwistchats (en-переписки) | 43 | ? | ? | 21 | 1034 / 839 | 1020 | 2 из 36 |
+| oilachati (uz-переписки) | 903 | ? | ? | 28 | 14917 / 35097 🔻 | 31630 | 0 из 48 |
+| yaarichat (hi-переписки) | ? | ? | ? | 21 | 1149 / 912 | 1054 | 2 из 33 |
+| cartoon_friend3 (мультики) | 256 | ? | ? | 15 | 7 / 20 🔻 | 14 | 21 из 30 |
+| chatioilavi (чаты-tj) | ? | ? | ? | 21 | 1220 / 36 🔺 | 1279 | 8 из 20 |
+| bizimailegrubu (чаты-tr) | ? | ? | ? | 21 | 1468 / 2007 | 2233 | 1 из 21 |
 
-**TheHandwriting_of_Silence** — выкладки по дням: 21.12: 1, 22.12: 1, 23.12: 1, 24.12: 1; часы (МСК): 18ч×1, 20ч×3
+**TheHandwriting_of_Silence** — выкладки по дням: 22.12: 1, 23.12: 1, 24.12: 1; часы (МСК): 18ч×1, 20ч×2
   - лучший: 407 — Когда день проходит тихо… (NckFDo4ywng)
-  - худший: 148 — Особый случай - это когда? А если особый случай — сегодня? | Don’t Wait for Some (y1QnAGRD8sM)
-**LivingLinesTV** — выкладки по дням: 21.12: 3, 22.12: 4, 23.12: 4, 24.12: 4, 25.12: 4, 26.12: 4, 27.12: 4; часы (МСК): 09ч×6, 11ч×7, 14ч×7, 19ч×7
+  - худший: 246 — С кем можно не притворяться | People You Can Be Yourself With #Shorts (7W0AEHMJcn4)
+**LivingLinesTV** — выкладки по дням: 22.12: 4, 23.12: 4, 24.12: 4, 25.12: 4, 26.12: 4, 27.12: 4, 28.12: 4; часы (МСК): 09ч×7, 11ч×7, 14ч×7, 19ч×7
   - лучший: 38644 — Соседка попросила соль 😂 #shorts (Y4tSA-TSQl0)
   - худший: 963 — 5 МЫСЛЕЙ О СИЛЕ ДУХА ✨ Теннисон, Ницше, Гёте #shorts (xyDalISisJ8)
-**bilesin_be_kz** — выкладки по дням: 21.12: 2, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 1; часы (МСК): 06ч×7, 11ч×7, 17ч×7
-  - лучший: 18278 — Муж: «Купил 10 упаковок порошка» 😂 Переписка с мужем #shorts (z7nOD-LQPh0)
+**bilesin_be_kz** — выкладки по дням: 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3; часы (МСК): 06ч×7, 11ч×7, 17ч×7
+  - лучший: 18807 — Муж: «Купил 10 упаковок порошка» 😂 Переписка с мужем #shorts (z7nOD-LQPh0)
   - худший: 18 — Покупатель: «Отдадите бесплатно?» 😂 Переписка с покупателем #shorts (Vuh4ZjrX0eA)
-**pochemu_tak_fakty** — выкладки по дням: 21.12: 3, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3; часы (МСК): 11ч×7, 15ч×7, 19ч×7
-  - лучший: 4363 — Самая высокая гора Солнечной системы рядом с Эверестом 😱 #shorts (0DWll-mQKeU)
+**pochemu_tak_fakty** — выкладки по дням: 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3; часы (МСК): 11ч×7, 15ч×7, 19ч×7
+  - лучший: 4852 — Самая высокая гора Солнечной системы рядом с Эверестом 😱 #shorts (0DWll-mQKeU)
   - худший: 8 — Вот почему нельзя трогать лису, которая идёт к людям #shorts (jlBXiTRU1oI)
-**Beautiful_shorts-s6u** — выкладки по дням: 21.12: 2, 22.12: 1, 23.12: 2, 24.12: 2, 25.12: 2, 26.12: 1, 27.12: 1; часы (МСК): 13ч×1, 14ч×1, 15ч×1, 16ч×2, 17ч×1, 20ч×2, 21ч×2, 22ч×1
-  - лучший: 72178 — Every Note of Jingle Bells Decorates This Christmas Tree… Wait for the Lights 🎄✨ (ckjZ4csSaPU)
-  - худший: 790 — These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shor (Xqjw0CEvk2s)
-**plottwistchats** — выкладки по дням: 21.12: 1, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 1; часы (МСК): 00ч×7, 03ч×1, 04ч×5, 13ч×7
-  - лучший: 9487 — Bro Got 95 On His Test… Then Mom Flipped The Photo 💀😂 | Funniest Texting Fails # (VDFdDqLqFm8)
-  - худший: 5 — Bro Was Too Sick For School… Until Mom Said THIS 😂 | Funniest Texting Fails #sho (4ZvaRmHMpSc)
-**oilachati** — выкладки по дням: 21.12: 3, 22.12: 4, 23.12: 4, 24.12: 4, 25.12: 4, 26.12: 4, 27.12: 4; часы (МСК): 07ч×6, 11ч×6, 12ч×1, 14ч×7, 17ч×6, 18ч×1
+**Beautiful_shorts-s6u** — выкладки по дням: 22.12: 1, 23.12: 2, 24.12: 2, 25.12: 2, 26.12: 1, 27.12: 1, 28.12: 1; часы (МСК): 12ч×1, 13ч×1, 14ч×1, 15ч×1, 16ч×1, 17ч×1, 20ч×2, 21ч×1, 22ч×1
+  - лучший: 43459 — 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts (4fdZDW5xDgg)
+  - худший: 924 — These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shor (Xqjw0CEvk2s)
+**plottwistchats** — выкладки по дням: 22.12: 2, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 1; часы (МСК): 00ч×7, 03ч×1, 04ч×6, 13ч×7
+  - лучший: 10018 — Bro Got 95 On His Test… Then Mom Flipped The Photo 💀😂 | Funniest Texting Fails # (VDFdDqLqFm8)
+  - худший: 10 — Bro Was Too Sick For School… Until Mom Said THIS 😂 | Funniest Texting Fails #sho (4ZvaRmHMpSc)
+**oilachati** — выкладки по дням: 22.12: 4, 23.12: 4, 24.12: 4, 25.12: 4, 26.12: 4, 27.12: 4, 28.12: 4; часы (МСК): 07ч×7, 11ч×7, 14ч×7, 17ч×7
   - лучший: 764618 — «Kosamni boʻsh qaytarmang!» 😁 · Qoʻshni bilan yozishma #shorts (UhC8xVbsPJo)
-  - худший: 3647 — Xotinim yozdi: «Shkafni surib qoʻying» 😁 #shorts (V1HBdrwEL6Y)
-**yaarichat** — выкладки по дням: 21.12: 2, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3; часы (МСК): 09ч×6, 15ч×7, 19ч×7
-  - лучший: 4263 — Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts (Cfh4YW4YCsA)
-  - худший: 206 — 1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts (rOT6CyR5A-Y)
-**cartoon_friend3** — выкладки по дням: 22.12: 2, 23.12: 3, 24.12: 2, 25.12: 2, 26.12: 2, 27.12: 3; часы (МСК): 03ч×5, 06ч×1, 09ч×4, 16ч×3, 18ч×1
-  - лучший: 2957 — ⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76 (JznrPwMVEO0)
-  - худший: 0 — 🎄 С РОЖДЕСТВОМ! Кто приносит подарки в разных странах | Кот Барсик | Новая серия (fusKIzW-kJ8)
-**chatioilavi** — выкладки по дням: 21.12: 2, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3; часы (МСК): 10ч×6, 14ч×7, 17ч×7
-  - лучший: 40573 — Очаҷон: «Аз бозор харида биёр» 😂 Чат бо модар #shorts (lKNpxmyl1Os)
-  - худший: 32 — Апаҷон: «Бачаҳоро нигоҳ кун» 😅 Чат бо апа #shorts (4W4ac2HRk9I)
-**bizimailegrubu** — выкладки по дням: 21.12: 3, 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3; часы (МСК): 12ч×7, 17ч×7, 20ч×7
+  - худший: 187 — Qoʻshni opa yozdi: «Wi-Fi parolingizni bering» 1-qism 🙈 #shorts (_sy_gedL4ig)
+**yaarichat** — выкладки по дням: 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3; часы (МСК): 09ч×7, 15ч×7, 19ч×7
+  - лучший: 4336 — Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts (Cfh4YW4YCsA)
+  - худший: 20 — Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट  (6Li9tLyp_GU)
+**cartoon_friend3** — выкладки по дням: 22.12: 2, 23.12: 3, 24.12: 2, 25.12: 2, 26.12: 2, 27.12: 3, 28.12: 1; часы (МСК): 03ч×5, 06ч×1, 09ч×5, 16ч×3, 18ч×1
+  - лучший: 2968 — ⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76 (JznrPwMVEO0)
+  - худший: 1 — 🎄 С РОЖДЕСТВОМ! Кто приносит подарки в разных странах | Кот Барсик | Новая серия (fusKIzW-kJ8)
+**chatioilavi** — выкладки по дням: 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3; часы (МСК): 10ч×7, 14ч×7, 17ч×7
+  - лучший: 47641 — Очаҷон: «Аз бозор харида биёр» 😂 Чат бо модар #shorts (lKNpxmyl1Os)
+  - худший: 24 — Очаҷон: «Имтиҳон чӣ шуд?» 😅 Чат бо модар #shorts (N7M1Xrgsd_k)
+**bizimailegrubu** — выкладки по дням: 22.12: 3, 23.12: 3, 24.12: 3, 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3; часы (МСК): 12ч×7, 17ч×7, 20ч×7
   - лучший: 12276 — Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts (q7gBt3XTHek)
   - худший: 51 — Babaannem: «Instagram'da çok tatlı bir kız var» 😳 Babaannemle Mesajlaşma #shorts (tk81KN02GiY)
 
@@ -56,18 +56,18 @@
 
 | канал | ниша | подписчики | роликов за 7 дн | медиана просмотров (возраст 2–7 дн) |
 |---|---|---|---|---|
-| INSTARDING | цитаты | 2380000 | 2 | 12329 |
+| INSTARDING | цитаты | 2380000 | 1 | 11238 |
 | vybirisebya | цитаты | 8320 | 0 | ? |
 | zdoroviedushi | цитаты | 3150 | 0 | ? |
-| FutureNow-SA | цитаты | 33500 | 30 | 2182 |
-| stopdumai | цитаты | 104 | 2 | 1155 |
+| FutureNow-SA | цитаты | 33500 | 26 | 2113 |
+| stopdumai | цитаты | 104 | 1 | 1238 |
 | mikan2d | шарики | 3140000 | 0 | ? |
 | Chinawalk88 | шарики | 248000 | 0 | ? |
 | TismTickle | шарики | 20 | 0 | ? |
 | ballssimulator | шарики | 770 | 0 | ? |
 | SatisfyingPhysicsSimulation | шарики | 13900 | 0 | ? |
 | getitstudy | шарики | 17 | 0 | ? |
-| ASMRBallSimulations | шарики | 3000 | 7 | 21301 |
+| ASMRBallSimulations | шарики | 3000 | 6 | 29715 |
 | MudrostBytiya | цитаты | 26900 | 0 | ? |
 | neochevidno_tv | факты | 5350 | 0 | ? |
 | moreballs | гонки | 206000 | 0 | ? |
@@ -87,7 +87,7 @@
 | ribo06 | факты | 16400 | 0 | ? |
 | MarbleRunREAL | гонки | 145000 | 0 | ? |
 | bezumni_factz | факты | 184000 | 0 | ? |
-| КассетаАнекдотов | цитаты | 48900 | 5 | 18895 |
+| КассетаАнекдотов | цитаты | 48900 | 3 | 18895 |
 | RileyMarbles | гонки | 317000 | 1 | 432 |
 | TheBlender3D | 3d-asmr | 3300 | 0 | ? |
 | alfamind5 | цитаты | 12900 | 0 | ? |
@@ -114,10 +114,14 @@
 
 | в сутки | скан | канал (подписчики) | просм. | возраст | название |
 |---|---|---|---|---|---|
+| 4761489 | search-month:perfect loop satisfying christmas | For Some Reason Satisfying (?) | 4761489 | 1.0 дн | Satisfying Christmas Ep 7: Toy Brick Christmas Tree Perfect Loop 🎄 Spo |
 | 2643657 | search:переписка shorts @TJ | tokparty (?) | 4545840 | 1.7 дн | 😱 ТАЙНА МУЖСКИХ разговоров раскрыта благодаря её любопытству 😂 #shorts |
 | 2533776 | search-month:oddly satisfying asmr | Yashfa's ASMR World (?) | 105574 | 0.0 дн | LIVE: Digging Out Golden Coins from Pink Slime! 🩷🪙❄️ / Cozy ASMR Live |
 | 2263671 | search-month:funny texts from parents shorts @US | Harry (?) | 4036709 | 1.8 дн | Bro Said "I Know" When He Mentioned His Mom 💀😂/ Funniest Texting Fails |
+| 1568655 | search-month:perfect loop satisfying christmas | For Some Reason Satisfying (?) | 1568655 | 1.0 дн | Satisfying Christmas Ep 8: Bricks Bounce Twice Then Click Perfect Loop |
+| 1402108 | search-month:perfect loop satisfying christmas | For Some Reason Satisfying (?) | 4206325 | 3.0 дн | Satisfying Christmas Ep 5 Perfect Loop 🎄 Smaller or deeper? #satisfyin |
 | 1394010 | search-views:balls drawing picture | hoopgoblin (?) | 6970050 | 5.0 дн | The art of FOULING. #basketball #basketballmemes |
+| 1198057 | search-month:perfect loop satisfying christmas | InVisibleWorld by David Baldo (?) | 1198057 | 1.0 дн | Jingle Bells on an Infinite Marimba 🎄 Perfect Loop #shorts |
 | 1004228 | search-month:only geniuses can solve shorts @US | BaitzLore (?) | 3605894 | 3.6 дн | Only Geniuses Get These |
 | 888965 | search-month:padhai chat funny shorts @IN | Prime Video India (?) | 7111726 | 8.0 дн | Almost An Interview 🎬 ft. Panchayat / Ravi Gupta, Jitendra Kumar, Aash |
 | 559321 | search:marble art shorts | SolidCast Epoxy (1880) | 628651 | 1.1 дн | Stunning Teal Blue 3D Flowers & Marble Wall Art 😍✨ #shorts #epoxy #vir |
@@ -130,10 +134,6 @@
 | 256767 | search:kelin qaynona @UZ | Позитивчик (?) | 1526911 | 5.9 дн | Келинни янгаси экан. #shorts #shortvideo #short #tuy #келин #кайнона |
 | 223251 | search-month:christmas satisfying 3d | GRM3D  (?) | 893007 | 4.0 дн | 3D Printed Desktop Christmas Tree🎄 |
 | 210290 | search-month:whatsapp chat story hindi @IN | Bixu (?) | 420580 | 2.0 дн | KOHRA CHHALAVA Urban Horror Legend STORY😱 |
-| 196114 | search-month:balls fill silhouette picture | Jaxks (?) | 392228 | 2.0 дн | Y'all cannot be serious… |
-| 187369 | hashtag:qiziqarli | 𝘖𝘔𝘖𝘕𝘟𝘖𝘕 (89300) | 1110095 | 5.9 дн | DARKNET 10 QISM ❗ Gambit Va Kloun #qiziqarli #omonxon #rek #video #uzb |
-| 186854 | search-month:satisfying 3d simulation asmr @US | TheBlender3D (2830) | 341888 | 1.8 дн | Satisfying 3D Dice Physics Loop Shots #asmr #blender |
-| 175334 | search:Cartoon Friend 3 | Horror Shorts Party (?) | 175334 | 1.0 дн | 3 РЕАЛЬНЫЕ СТРАШНЫЕ ИСТОРИИ ПРО ЧАРЛИ-ЧАРЛИ (АНИМАЦИЯ) |
 
 ## Хэштеги у топа выдачи (по запросам)
 
@@ -166,6 +166,7 @@
 - satisfying 3d simulation asmr @SE: #asmr×13, #satisfying×9, #simulation×7, #3d×7, #blender×3, #3danimation×2, #physics×2, #blender3d×2, #simulator×1, #oddlysatisfying×1
 - satisfying 3d simulation asmr @US: #asmr×13, #satisfying×7, #3d×5, #3danimation×4, #simulation×3, #animation×3, #physics×3, #blender×2, #oddlysatisfying×2, #3dsimulation×1
 - ене келін әзіл @KZ: #келін×13, #ене×11, #әзіл×7, #отбасы×6, #енеменкелін×4, #қазақстан×3, #әзілдер×3, #врек×2, #rek×2, #пранк×2
+- 2027 satisfying loop: #satisfying×12, #2027×6, #oddlysatisfying×5, #loop×3, #engine×3, #new×3, #3danimation×2, #asmr×2, #2danimation×2, #animation×2
 - kulor asmr @SE: #asmr×12, #satisfying×5, #satisfyingvideo×4, #asmrcommunity×4, #fyp×4, #asmrsounds×3, #asmrsound×3, #christmas×3, #navidad×3, #xyzbca×3
 - marbles asmr satisfying: #marblerun×12, #asmr×10, #marblerace×5, #marblesrace×5, #satisfying×5, #marblesofig×4, #marbleasmr×4, #satisfyingmarble×3, #spiralmarble×3, #oddlysatisfying×2
 - satisfying glass asmr: #asmr×12, #satisfying×4, #nature×3, #oddlysatisfying×2, #blender×2, #grass×2, #lawntransformation×1, #lawn×1, #lawncare×1, #stihl×1
@@ -181,13 +182,17 @@
 - balls drawing picture: #art×10, #drawing×8, #искусство×4, #diy×3, #coloring×2, #ball×2, #dragonball×2, #craft×2, #tonniartandcraft×2, #draw×1
 - christmas ornament shatter: #satisfying×10, #asmr×2, #oddlysatisfying×1, #relaxing×1, #youtubeshorts×1, #christmas×1
 - infinite loop satisfying 3d: #satisfying×10, #loop×3, #blender×2, #simulation×2, #oddlysatisfying×2, #3d×1, #asmr×1, #3dloop×1, #shots×1, #3danimation×1
+- perfect loop satisfying christmas: #satisfying×10, #3danimation×4, #christmas×1, #igorx56gd×1, #perfectloop×1, #roblox×1, #shortsyoutube×1, #asmr×1
 - satisfying loop 3d: #satisfying×10, #3danimation×5, #oddlysatisfying×5, #loop×4, #3d×2, #roblox×2, #animation×1, #asmr×1, #3dart×1, #simulation×1
+- spot the loop satisfying: #satisfying×10, #3danimation×3, #oddlysatisfying×3, #loop×1, #perfectloop×1, #9×1
+- toy brick perfect loop satisfying: #satisfying×10, #loop×2, #3danimation×2, #simulation×2, #asmr×2, #lego×1, #metal×1, #relaxing×1, #oddlysatisfying×1
 - saas bahu chat shorts @IN: #comedy×10, #funny×9, #saasbahu×8, #ytshorts×7, #trending×4, #shortsfeed×3, #funnyshorts×3, #fun×2, #share×2, #yt×2
 - چت با مامان shorts @AF: #مادر×10, #مامان×8, #فان×6, #طنز×5, #خنده×4, #شورت×3, #عشق×3, #زندگی×3, #love×2, #momlife×2
 - satisfyingsounds: #asmr×9, #viral×5, #satisfying×3, #beatbox×3, #tiktok×3, #asmrsoap×3, #satisfyingsounds×3, #soap×2, #asmrsounds×2, #soaps×2
 - ailə qrupu yazışma shorts @AZ: #komedi×9, #whatsapp×7, #komik×6, #mizah×4, #mesaj×3, #saka×3, #komikmesajlar×3, #automobile×2, #grup×2, #1×2
 - balls fill the shape: #satisfying×8, #simulation×4, #oddlysatisfying×2, #physics×1, #viral×1, #physic×1, #asmr×1, #shapes×1, #relaxing×1
 - christmas satisfying 3d: #asmr×8, #satisfying×7, #christmas×3, #3dprinting×3, #3d×2, #tetris×2, #fyp×1, #3danimation×1, #loop×1
+- dice loop satisfying: #satisfying×8, #asmr×5, #14×1, #loop×1
 - reverse satisfying rebuild: #satisfying×8, #asmr×5, #oddlysatisfying×3, #restoration×3, #beforeandafter×2, #258×1, #rustremoval×1, #diy×1, #rustling×1, #short×1
 - переписка shorts: #переписка×8, #переписки×4, #шутки×3, #истории×2, #чат×2, #мем×2, #юмор×2, #авито×1, #тг×1, #щп×1
 - marble race uzbekistan: #marblerace×7, #marblesrace×6, #uzbekistan×5, #games×4, #worldcup2026×3, #marblerun×2, #football×2, #england×2, #worldcup×2, #portugal×1
