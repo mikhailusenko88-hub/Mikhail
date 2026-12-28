@@ -178,3 +178,4 @@
 | 2026-12-28 | 4 | chat №85 | uz_xotin_dimlama | https://youtube.com/shorts/GMnBQDU6djk | public |
 | 2026-12-28 | 1 | chat №86 | uz_xotin_dostlar | https://youtube.com/shorts/-Axsjudk-DE | public |
 | 2026-12-28 | 2 | chat №87 | uz_s_wifi_2 | https://youtube.com/shorts/Oiw24C30lMc | public |
+| 2026-12-28 | 3 | chat №88 | uz_dost_kompaniya | https://youtube.com/shorts/RABrZX-qZ5s | public |
