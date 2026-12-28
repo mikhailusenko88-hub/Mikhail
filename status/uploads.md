@@ -22,3 +22,4 @@
 | 2026-12-27 | 2 | №22 | tj_dada_1000 | https://youtube.com/shorts/HouHos9gPOo | public |
 | 2026-12-27 | 3 | №23 | tj_ocha_imtihon | https://youtube.com/shorts/N7M1Xrgsd_k | public |
 | 2026-12-28 | 1 | №24 | tj_hushdoman_surat | https://youtube.com/shorts/3q2QY4iRhbY | public |
+| 2026-12-28 | 2 | №25 | tj_bibi_sticker | https://youtube.com/shorts/18wX1ITbLN0 | public |
