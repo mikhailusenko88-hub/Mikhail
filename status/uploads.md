@@ -38,3 +38,4 @@
 | 2026-12-27 | 3 | №38 | kg_chata_tan | https://youtube.com/shorts/1nO6evy9p18 | public |
 | 2026-12-28 | 1 | №39 | kg_ayal_tost | https://youtube.com/shorts/ZoJWwbRixPM | public |
 | 2026-12-28 | 2 | №40 | kg_group_olivie | https://youtube.com/shorts/WQ3o5lkFtUs | public |
+| 2026-12-28 | 3 | №41 | kg_apa_janyjyl | https://youtube.com/shorts/vQ0An77Y1SY | public |
