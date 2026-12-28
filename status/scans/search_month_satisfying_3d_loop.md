@@ -1,34 +1,36 @@
 # Скан: search-month:satisfying 3d loop
-Проверено: 2026-12-26 06:03 UTC · HTTP 200 · найдено 26
+Проверено: 2026-12-28 06:41 UTC · HTTP 200 · найдено 28
 Ссылка: https://www.youtube.com/results?search_query=satisfying%203d%20loop&sp=EgIIBA%3D%3D
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | ? | ? | ? | Zack Animation  (@animazacky, ?) | ? | Mind Relaxing Illusion Ball #satisfying #roblox |
-| 2 | 1375 | 22 ч | 1481 | Anim8 3D (@Anim83Dlk, ?) | ? | This Marble Run Never Stops 🤯 Perfect Loop / anim8 3D #shorts |
-| 3 | ? | ? | ? | NISA 3D Motion (@NISA3DMotion, ?) | ? | Endless Wood Cubes 🪵 Satisfying Infinite Loop / Blender 3D #Shorts |
-| 4 | ? | ? | ? | LoopCraft 3D (@SAKARAYT01, ?) | ? | Infinite Titanium iPhone 17 Pro Pinwheel Lock! Satisfying 3D ASMR Loop #shorts  #asmr #iph |
-| 5 | ? | ? | ? | Zack Animation  (@animazacky, ?) | ? | This 3D loop is oddly satisfying #satisfying #roblox |
-| 6 | 42 | ? | ? | Animated Background Loops (@travelreisetippsdeutsch3366, ?) | 1:00 | Ceramic Tile Wave – Oddly Satisfying 3D Loop & Aesthetic Screensaver / 4K 60fps Loop / Fre |
-| 7 | ? | ? | ? | NoFinalFrame Studio (@NoFinalFrame3d, ?) | ? | Realistic Loop #satisfying #asmr #loop #3danimation #oddlysatisfying #animation #3d |
-| 8 | ? | ? | ? | Zack Animation  (@animazacky, ?) | ? | Scariest ball satisfying 3D loop 😱🌀 #satisfying #roblox |
-| 9 | ? | ? | ? | 3D Hub Prime (@3DHubPrime, ?) | ? | The Most Satisfying Neon Ball Loop 😱 #3danimation #roblox |
-| 10 | 17054 | 33 ч | 12574 | LoopTivo (@LoopTivo, ?) | ? | Ultra-Crisp 3D Kinetic Ball & Swinging Gold Ring Perfect Loop #shorts #loop |
-| 11 | ? | ? | ? | 3D Cubes Rhythm (@3DCubesRhythm, ?) | ? | Four Glowing Wells And A Sea Of Cubes 🌊✨ / Satisfying 3D Loop #asmr |
-| 12 | ? | ? | ? | LoopTiles 3D (@LoopTiles3D, ?) | ? | This 3D Color-Shifting Grid Never Ends 🌀🟥 |
-| 13 | ? | ? | ? | Spiral Lab (@SpiralLabTv, ?) | ? | Flying Through a Rainbow Tunnel That Never Ends 🌈🌀 / Satisfying 3D Loop #oddlysatisfying |
-| 14 | ? | ? | ? | LOOPZY 3D (@LOOPZY3D-s4j, ?) | ? | A Rainbow Wave of Cubes Takes Over the Floor! 🌈🧊 / Perfect Loop #Shorts |
-| 15 | ? | ? | ? | WOODEN 3D LOOPS (@wooden3dloops, ?) | ? | Can You Spot Where It Restarts? 🔁#satisfying |
-| 16 | ? | ? | ? | ? (@?, ?) | ? | Glass Marble Color in an Endless Loop! #oddlysatisfying #3dloop #satisfying |
-| 17 | ? | ? | ? | ? (@?, ?) | ? | Rippling Bead Wave 😌 Satisfying 3D Loop / Smooth Render |
-| 18 | ? | ? | ? | ? (@?, ?) | ? | Mesmerizing Magic Wand Loop Never Ends! #oddlysatisfying #3dloop #satisfying |
-| 19 | ? | ? | ? | ? (@?, ?) | ? | Oddly Satisfying Bricks… Watch It Loop Forever 🧱✨ #satisfying |
-| 20 | ? | ? | ? | ? (@?, ?) | ? | The Ring That Always Closes / Satisfying 3D Loop |
-| 21 | ? | ? | ? | ? (@?, ?) | ? | Water Blaster Cross in an Endless Loop! #oddlysatisfying #3dloop #satisfying |
-| 22 | ? | ? | ? | ? (@?, ?) | ? | Satisfying 3D Color-Morphing Cube Loop 🟨🌀 #3danimation #satisfying #oddlysatisfying |
-| 23 | ? | ? | ? | ? (@?, ?) | ? | Floor After Floor Breaks Away 🌪️✨ / Satisfying 3D Loop #asmr |
-| 24 | ? | ? | ? | ? (@?, ?) | ? | Smooth 3D Rubik Cube Floating Plus Hole Loop #relaxing #rubik #plastic |
-| 25 | ? | ? | ? | ? (@?, ?) | ? | This Dice Loop Never Ends 🎲 #satisfying #loop #blender |
-| 26 | ? | ? | ? | ? (@?, ?) | ? | Satisfying Domino Spiral Infinite Loop |
+| 1 | ? | ? | ? | RIRI 3D (@riri3d, ?) | ? | Satisfying Endless Pink Dice Loop😍 |
+| 2 | ? | ? | ? | LOOPZY 3D (@LOOPZY3D-s4j, ?) | ? | This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysatisfying #bl |
+| 3 | ? | ? | ? | Zack Animation  (@animazacky, ?) | ? | This 3D Loop Is Oddly Relaxing 🏐🌀 |
+| 4 | ? | ? | ? | TheShorts3D (@TheShorts3D_0, ?) | ? | Relaxing Ball Waffle Infinite loop #blender #3danimation #asmr |
+| 5 | ? | ? | ? | LoopCraft 3D (@SAKARAYT01, ?) | ? | Infinite iPhone 17 Pro Fractal Flip Loop! Satisfying 3D Titanium ASMR #shorts  #asmr #3d |
+| 6 | 52 | ? | ? | Animated Background Loops (@travelreisetippsdeutsch3366, ?) | 1:00 | Ceramic Tile Wave – Oddly Satisfying 3D Loop & Aesthetic Screensaver / 4K 60fps Loop / Fre |
+| 7 | 6 | ? | ? | Animated Background Loops (@travelreisetippsdeutsch3366, ?) | 1:00 | Jelly Cars – Oddly Satisfying 3D Loop & 4K Screensaver / 4K 60fps Seamless Loop / Free (CC |
+| 8 | 18 | 6 дн | 3 | Funiverse Motion (@FuniverseMotion, ?) | 5:00 | Satisfying 3D Rendered Plush Furry Tetris Physics Loop / Tactile ASMR |
+| 9 | ? | ? | ? | RIRI 3D (@riri3d, ?) | ? | Satisfying Endless Dice Loop |
+| 10 | ? | ? | ? | LOOPZY 3D (@LOOPZY3D-s4j, ?) | ? | Can You Spot Where The Loop Restarts? 🎲👀 #3danimation #satisfying |
+| 11 | ? | ? | ? | LoopThreeD (@LoopThreeD, ?) | ? | Don't Blink or You'll Miss This Satisfying Loop 🔴 |
+| 12 | ? | ? | ? | Monstrio3D (@Monstrio3D, ?) | ? | Satisfying Christmas Loop You Can't Stop Watching 🎅 #satisfying #3danimation #loop |
+| 13 | ? | ? | ? | LOOPZY 3D (@LOOPZY3D-s4j, ?) | ? | They Smash… Then Magically Fix Themselves 🤯🎄 |
+| 14 | ? | ? | ? | Spiral Lab (@SpiralLabTv, ?) | ? | The Most Satisfying Click in Physics 🔴🟡🟢🔵 / Satisfying 3D Loop #oddlysatisfying |
+| 15 | ? | ? | ? | Kumatai_3DCG (@Kumatai_3DCG, ?) | ? | Satisfying Loop: Infinity Loop of Gold ♾️ |
+| 16 | ? | ? | ? | ? (@?, ?) | ? | The Most Satisfying 3D Loop Ever 🩷 |
+| 17 | ? | ? | ? | ? (@?, ?) | ? | Can You Stop Watching This? 🎲 Infinite Dice Loop #satisfying #asmr |
+| 18 | ? | ? | ? | ? (@?, ?) | ? | 56 Slides Later, the Picture Fixes Itself 🧩 / Satisfying 3D Loop #oddlysatisfying |
+| 19 | ? | ? | ? | ? (@?, ?) | ? | Satisfying 3D Color-Morphing Cube Loop 🟨🌀 #3danimation #satisfying #oddlysatisfying |
+| 20 | ? | ? | ? | ? (@?, ?) | ? | Oddly Satisfying 3D Isometric Cube Fracture Loop 🤩 |
+| 21 | ? | ? | ? | ? (@?, ?) | ? | Satisfying Ball Physics Loop / 3D Simulation |
+| 22 | ? | ? | ? | ? (@?, ?) | ? | 24 Marbles, One Endless Loop / Satisfying 3D |
+| 23 | ? | ? | ? | ? (@?, ?) | ? | Wait... Does This Spinning Gold Vortex EVER Close?! 🤯✨ / Oddly Satisfying 3D |
+| 24 | ? | ? | ? | ? (@?, ?) | ? | Giant Teal Dot Cubes Pop Into The Coral Hole 🩵🧡 / ASMR 3D Loop #satisfying #asmr #3d |
+| 25 | ? | ? | ? | ? (@?, ?) | ? | Down Comes A Whole Floor Of Smiling Cubes 😊🧊 / Satisfying 3D Loop #asmr |
+| 26 | ? | ? | ? | ? (@?, ?) | ? | Can You Find Where It Loops? 🌊 Satisfying 3D Wave |
+| 27 | ? | ? | ? | ? (@?, ?) | ? | These Gears Are Hypnotic ⚙️ / Satisfying Blender Loop #shorts |
+| 28 | ? | ? | ? | ? (@?, ?) | ? | Every ring changes its shape 🌀 Fluffy 3D loop #animation #relaxing #kineticsand |
 
-Хэштеги у первых 30: #satisfying ×11, #oddlysatisfying ×6, #shorts ×5, #roblox ×4, #asmr ×4, #3danimation ×3, #loop ×3, #3dloop ×3, #3d ×2, #iphone ×1, #animation ×1, #plastic ×1, #relaxing ×1, #rubik ×1, #blender ×1
+Хэштеги у первых 30: #satisfying ×6, #3danimation ×5, #asmr ×5, #oddlysatisfying ×4, #blender ×2, #loop ×2, #3d ×2, #shorts ×2, #blender3d ×1, #animation ×1, #kineticsand ×1, #relaxing ×1

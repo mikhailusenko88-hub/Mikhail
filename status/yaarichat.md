@@ -1,26 +1,16 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-27 22:22 UTC
+Проверено: 2026-12-28 06:41 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
+- RSS: попыток 6, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-27 16:12 · 37 просм. · Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 6Li9tLyp_GU
-- 2026-12-27 12:01 · 988 просм. · Zero investment wala business idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 3j-ODhtrQUw
-- 2026-12-27 06:31 · 1226 просм. · Salary aayi aur gayi — kahan? 😅 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · jdCFCIV5ag4
-- 2026-12-26 16:01 · 599 просм. · Kaunse mahine mein 28 din hote hain? 99% galat bolte hain 🤔 | Paheli Chat | दिमागी पहेली #shorts · yGX27DXmnQg
-- 2026-12-26 12:01 · 1578 просм. · Bhai se haal-chaal puchna bhi galti hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Tl6qMt42t14
-- 2026-12-26 06:31 · 999 просм. · Saasu Maa ko gift mein kya chahiye? 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · s44VCd9j3l0
-- 2026-12-25 16:01 · 1099 просм. · 17 bhed, 9 ko chhod kar sab mar gayi — kitni bachi? 🧠 Sirf 1% sahi | Paheli Chat #shorts · sdQGUQrj2H0
-- 2026-12-25 12:01 · 2217 просм. · Iski English ka koi jawab nahi 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Ce00pGv6zc8
-- 2026-12-25 06:31 · 2273 просм. · Dadi: «Santa mujhe gift kyun nahi deta?» 🎄 | Desi Family Chat | देसी फैमिली चैट #shorts · hImQBp-9qmQ
-- 2026-12-24 16:01 · 1620 просм. · Paani peete hi mar jaati hai — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat | दिमागी पहेली #shorts · efB2dBrskWY
-- 2026-12-24 12:01 · 1221 просм. · Hostel wale hi samjhenge 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · sWPwjlLgGEk
-- 2026-12-24 06:31 · 4263 просм. · Passed by 1 mark 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Cfh4YW4YCsA
-- 2026-12-23 16:01 · 2043 просм. · Ladkiyon ka «kuch nahi hua» kisi ko samajh aaya? 🤔 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 52vVBF1hnFc
-- 2026-12-23 12:01 · 3195 просм. · Asked bestie about my new DP 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · aVROsTdOX4w
-- 2026-12-23 06:31 · 1368 просм. · Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 01ViGyEEqaU
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Jab Mummy ko thand lagti hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · Ea2epgXlDVY
 - ? · Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 6Li9tLyp_GU
 - ? · Zero investment wala business idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 3j-ODhtrQUw
 - ? · Salary aayi aur gayi — kahan? 😅 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · jdCFCIV5ag4
@@ -50,4 +40,3 @@
 - ? · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ
 - ? · Dadi ne bolkar message type kiya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · U3VRTu5Y1po
 - ? · Mummy ke chhupe hue kurkure 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · ThL3RsuaD-s
-- ? · Saasu Maa ka kangan kho gaya 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iPhSl_3mde4

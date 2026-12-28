@@ -1,28 +1,28 @@
 # Скан: search-month:christmas ornament shatter
-Проверено: 2026-12-26 06:03 UTC · HTTP 200 · найдено 20
+Проверено: 2026-12-28 06:41 UTC · HTTP 200 · найдено 20
 Ссылка: https://www.youtube.com/results?search_query=christmas%20ornament%20shatter&sp=EgIIBA%3D%3D
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | 218688 | ? | ? | Mido Explained (@MidoExplained, ?) | 16:02 | How Millions of Christmas Ornaments Are Made From Glass Inside Massive Factory |
-| 2 | ? | ? | ? | Lucky Tales (@LuckyTalesShorts, ?) | 14:50 | The Glassblower Who Bet the Shattered Ornaments Would Shine by Christmas Eve |
-| 3 | 9486 | 48 ч | 4743 | History's Hidden Hour (@Historyshiddenhour, ?) | 39:49 | 27 BANNED 1960s Christmas Toys No Store Would DARE Sell Today |
-| 4 | 30871 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Obsidian & Amber Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
-| 5 | 50799 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Ruby & Ivory Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
-| 6 | 29202 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Lavender & Copper Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
-| 7 | 19945 | ? | ? | Hushfile (@Hushfile1, ?) | 0:15 | Christmas Ornaments Shatter One by One, Then Un-Shatter |
-| 8 | 39 | ? | ? | Peaceful Places (@PeacefulPlaces2026, ?) | 0:11 | 🎄 Shattering Glass Ornaments ASMR |
-| 9 | 1475 | ? | ? | Mnahd (@Hangai771, ?) | 0:11 | 💎 Satisfying Macro ASMR: Shattering Glass Ornaments |
-| 10 | 2171 | ? | ? | Holly Brown (@HollyBrown-v7t, ?) | 0:11 | 🎄 Shattering Ornaments for Ultimate ASMR Satisfaction |
-| 11 | 26996 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Plum & Peach Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
-| 12 | 44203 | ? | ? | Beautiful_shorts (@Beautiful_shorts-s6u, ?) | 0:17 | 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfyin |
-| 13 | 34409 | 30 дн | 1146 | Fizz Arcade (@FizzArcade, ?) | 0:11 | Purple vs Gold Christmas Ornaments Shatter Side by Side 🎄🤯 #satisfying #shorts |
-| 14 | 9 | ? | ? | Magic Made for Minis Reviews! (@MagicMadeforMinis, ?) | 2:04 | Mom Tested / Are these actually shatter proof: LANGXUN 20pc Christmas Ball Ornaments |
-| 15 | 40415 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:10 | Amethyst & Aqua Christmas Ornaments Shatter and Rebuild #satisfying #shorts |
-| 16 | 92396 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Fuchsia & Mint Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
-| 17 | 1046 | ? | ? | Impactfool (@Impactfool, ?) | 0:20 | Can One Ball Shatter All 10 Christmas Ornaments? |
-| 18 | 144344 | ? | ? | Beautiful_shorts (@Beautiful_shorts-s6u, ?) | 0:16 | Christmas Tree of 26 Glass Ornaments Shatters to Jingle Bells… Then Rebuilds 🎄 #satisfying |
-| 19 | 1257 | 9 дн | 139 | Satisfaction Painted in Code (@SatisfactionPaintedInCode, ?) | 0:09 | Shattering a Christmas Ornament in Slow Motion |
-| 20 | 39455 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:10 | Aurora & SpiralChristmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
+| 1 | 1209 | 48 ч | 604 | Impactfool (@Impactfool, ?) | 0:20 | Can One Ball Shatter All 10 Christmas Ornaments? |
+| 2 | 25037 | 10 дн | 2503 | cartoon3D (@cartoon3D-v6o, ?) | 0:07 | Ruby, Blue, Pink & Green Christmas Ornaments Shatter 🎄💥 |
+| 3 | ? | 48 ч | ? | Lucky Tales (@LuckyTalesShorts, ?) | 14:50 | The Glassblower Who Bet the Shattered Ornaments Would Shine by Christmas Eve |
+| 4 | 19954 | ? | ? | Hushfile (@Hushfile1, ?) | 0:15 | Christmas Ornaments Shatter One by One, Then Un-Shatter |
+| 5 | 7061 | ? | ? | editviberr (@editviberrr, ?) | 0:22 | Christmas Tree Ornaments Shatter… and Play Jingle Bells 🎄 (Perfect Loop) #shorts |
+| 6 | 670 | 4 дн | 167 | Tashmin Huq (@tashminhuq6940, ?) | 0:11 | ✨ Watching Christmas Ornaments Shatter in Slow Motion |
+| 7 | 40916 | 11 дн | 3719 |  Marble Music by Shaysik (@marlbemusic, ?) | 0:13 | Santa of 19 Glass Ornaments Shatters to Last Christmas… Then Rewinds 🎅 #satisfying #shorts |
+| 8 | 1268 | 5 дн | 253 | kinetic.loops1337 (@kinetic.loops1337, ?) | 0:25 | Shatter 56 Frosty Ornament Shells to Free the Christmas Star! 🎄❄️ |
+| 9 | 4696 | 6 дн | 782 | Fizz Arcade (@FizzArcade, ?) | 0:09 | Purple & Gold Christmas Ornaments Shatter Three at a Time 🎄🤯 #satisfying #shorts |
+| 10 | 19187 | 6 дн | 3197 |  Marble Music by Shaysik (@marlbemusic, ?) | 0:15 | Christmas Tree of 34 Glass Ornaments Shatters to Jingle Bell Rock… Then Rebuilds #satisfyi |
+| 11 | 41150 | 30 дн | 1371 | Pixel & Physics (@PixelPhysics1, ?) | 0:10 | Fuchsia & Gold Christmas Ornaments Shatter and Rebuild #satisfying #shorts |
+| 12 | 39195 | 12 дн | 3266 | Fizz Arcade (@FizzArcade, ?) | 0:09 | Christmas Ornaments Shatter Three at a Time 🎄🤯 #satisfying #shorts |
+| 13 | 74 | ? | ? | Doraen  (@Doraentircks, ?) | 0:51 | Why Heavy Christmas Ornaments Fall & Shatter at 2 AM! 🎄💥 (Physics Fix) #Shorts |
+| 14 | 44404 | ? | ? | Beautiful_shorts (@Beautiful_shorts-s6u, ?) | 0:17 | 30 Christmas Ornaments Shatter to We Wish You a Merry Christmas… Then Rebuild 🎄 #satisfyin |
+| 15 | 12 | ? | ? | Blahhblahh (@Blahhblahh-l8m, ?) | 0:11 | ❄️ Christmas Ornament Shatter ASMR #satisfying #relaxing #youtubeshorts #oddlysatisfying   |
+| 16 | 11977 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Jade & Gold Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
+| 17 | 50829 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Ruby & Ivory Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
+| 18 | 3 | 11 дн | ? | CriticallyFlawed (@joybhowmik2543, ?) | 0:11 | ❄️ Shattering A Frozen Christmas Ornament ASMR #asmr #christmas |
+| 19 | 1257 | 11 дн | 114 | Satisfaction Painted in Code (@SatisfactionPaintedInCode, ?) | 0:09 | Shattering a Christmas Ornament in Slow Motion |
+| 20 | 30881 | ? | ? | Pixel & Physics (@PixelPhysics1, ?) | 0:13 | Obsidian & Amber Christmas Ornaments Shatter… Then Rebuild #satisfying #shorts |
 
-Хэштеги у первых 30: #satisfying ×10, #shorts ×10
+Хэштеги у первых 30: #shorts ×11, #satisfying ×10, #asmr ×2, #oddlysatisfying ×1, #relaxing ×1, #youtubeshorts ×1, #christmas ×1
