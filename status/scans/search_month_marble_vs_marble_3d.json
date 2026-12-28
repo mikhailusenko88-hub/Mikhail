@@ -2,9 +2,26 @@
  "spec": "search-month:marble vs marble 3d",
  "url": "https://www.youtube.com/results?search_query=marble%20vs%20marble%203d&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-28 06:41 UTC",
+ "checked": "2026-12-28 07:04 UTC",
  "header": "",
  "items": [
+  {
+   "id": "kd7Xujotb4g",
+   "kind": "video",
+   "title": "* Best Marble Races of the YEAR! Highlights of the 2026 marble racing season.",
+   "views": 53704,
+   "views_txt": "53 704 просмотра",
+   "age": "2 дн. назад",
+   "length": "41:42",
+   "channel": "MoreBalls",
+   "handle": "@moreballs",
+   "channel_id": "UCIj4R1r9BoKpBDkgR8sXSng",
+   "snippet": "One race per track, this is the big, best of the year compilation! The selection is a little subjective. A lot subjective. These are my ...",
+   "channel_subs": null,
+   "age_h": 48,
+   "per_day": 26852,
+   "tags": []
+  },
   {
    "id": "CHR5JdlprLg",
    "kind": "short",
@@ -46,23 +63,6 @@
    "tags": []
   },
   {
-   "id": "c363d5JqRMU",
-   "kind": "short",
-   "title": "3D Printing Marble Decor 🐚",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "SUVIDI",
-   "handle": "@Suvidi_3d",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "atB5Llp0x08",
    "kind": "short",
    "title": "Which Marble Sounds the Best? Wood, Glass, Steel, Rubber or Gold 🎵",
@@ -80,78 +80,6 @@
    "tags": []
   },
   {
-   "id": "YNPGZG13-Xw",
-   "kind": "short",
-   "title": "MARBLE BLOCK vs PLASMA JET: a cube goes in #satisfying #cgi #blender",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Layer Duel",
-   "handle": "@layerduel",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#blender",
-    "#cgi",
-    "#satisfying"
-   ]
-  },
-  {
-   "id": "kd7Xujotb4g",
-   "kind": "video",
-   "title": "* Best Marble Races of the YEAR! Highlights of the 2026 marble racing season.",
-   "views": 53598,
-   "views_txt": "53 598 просмотров",
-   "age": "2 дн. назад",
-   "length": "41:42",
-   "channel": "MoreBalls",
-   "handle": "@moreballs",
-   "channel_id": "UCIj4R1r9BoKpBDkgR8sXSng",
-   "snippet": "One race per track, this is the big, best of the year compilation! The selection is a little subjective. A lot subjective. These are my ...",
-   "channel_subs": null,
-   "age_h": 48,
-   "per_day": 26799,
-   "tags": []
-  },
-  {
-   "id": "oAhGXF7_gRs",
-   "kind": "video",
-   "title": "PLANTS vs. ZOMBIES - 195 Countries Marble Run Race | 3D ANIMATION",
-   "views": 59471,
-   "views_txt": "59 471 просмотр",
-   "age": "10 дн. назад",
-   "length": "15:49",
-   "channel": "The Marble Ballet",
-   "handle": "@themarbleballet5",
-   "channel_id": "UCMHq2R_XsGbb4WeASuuLEQw",
-   "snippet": "195 countries enter the world of Plants vs. Zombies in an epic marble elimination competition! Across 5 challenging games, ...",
-   "channel_subs": null,
-   "age_h": 240,
-   "per_day": 5947,
-   "tags": []
-  },
-  {
-   "id": "ZOfU2T64TmA",
-   "kind": "video",
-   "title": "Can 10,000 Marbles Stop a Giant Ball? | 19 Satisfying Physics Simulations",
-   "views": 3437,
-   "views_txt": "3 437 просмотров",
-   "age": "22 ч назад",
-   "length": "15:01",
-   "channel": "Jelly Render 3D | 3D animations",
-   "handle": "@JellyRender3D",
-   "channel_id": "UCJ-8eZP4gH9dDl12Gs0VQdw",
-   "snippet": "Can 10000 marbles stop a giant ball before it crosses the checkered line? Watch 19 satisfying physics simulations and make your ...",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "8eQlY2MiJxI",
    "kind": "short",
    "title": "100 Marbles in 20 Seconds? | 3D Physics Simulation",
@@ -163,6 +91,7 @@
    "handle": "@Impulse_3D_VK",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
@@ -179,6 +108,7 @@
    "handle": "@SHAZIGAMERZ2.0",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -188,6 +118,94 @@
     "#oddlysatisfying",
     "#satisfying",
     "#shorts"
+   ]
+  },
+  {
+   "id": "oAhGXF7_gRs",
+   "kind": "video",
+   "title": "PLANTS vs. ZOMBIES - 195 Countries Marble Run Race | 3D ANIMATION",
+   "views": 59500,
+   "views_txt": "59 500 просмотров",
+   "age": "10 дн. назад",
+   "length": "15:49",
+   "channel": "The Marble Ballet",
+   "handle": "@themarbleballet5",
+   "channel_id": "UCMHq2R_XsGbb4WeASuuLEQw",
+   "snippet": "195 countries enter the world of Plants vs. Zombies in an epic marble elimination competition! Across 5 challenging games, ...",
+   "channel_subs": null,
+   "age_h": 240,
+   "per_day": 5950,
+   "tags": []
+  },
+  {
+   "id": "ZOfU2T64TmA",
+   "kind": "video",
+   "title": "Can 10,000 Marbles Stop a Giant Ball? | 19 Satisfying Physics Simulations",
+   "views": 3580,
+   "views_txt": "3 580 просмотров",
+   "age": "23 ч назад",
+   "length": "15:01",
+   "channel": "Jelly Render 3D | 3D animations",
+   "handle": "@JellyRender3D",
+   "channel_id": "UCJ-8eZP4gH9dDl12Gs0VQdw",
+   "snippet": "Can 10000 marbles stop a giant ball before it crosses the checkered line? Watch 19 satisfying physics simulations and make your ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "rpesMtcS34M",
+   "kind": "video",
+   "title": "I made a Marble Timer",
+   "views": 226226,
+   "views_txt": "226 226 просмотров",
+   "age": "7 дн. назад",
+   "length": "15:43",
+   "channel": "Ivan Miranda",
+   "handle": "@ivanmirandawastaken",
+   "channel_id": "",
+   "snippet": "Check out PCBWay here: https://www.pcbway.com/?from=Ivan for a trusted one-stop solution to 3D Printing Services, CNC ...",
+   "age_h": 168,
+   "per_day": 32318,
+   "tags": []
+  },
+  {
+   "id": "VDAP7WyCmdM",
+   "kind": "short",
+   "title": "3D Marble Race — 12 Glass Marbles, One Pastel Spiral Tower (100% Real Physics, No AI) #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Paw & Physics",
+   "handle": "@PawandPhysics",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "YNPGZG13-Xw",
+   "kind": "short",
+   "title": "MARBLE BLOCK vs PLASMA JET: a cube goes in #satisfying #cgi #blender",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Layer Duel",
+   "handle": "@layerduel",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#blender",
+    "#cgi",
+    "#satisfying"
    ]
   },
   {
@@ -223,20 +241,23 @@
    "tags": []
   },
   {
-   "id": "VDAP7WyCmdM",
+   "id": "ZXrSeJHfhFU",
    "kind": "short",
-   "title": "3D Marble Race — 12 Glass Marbles, One Pastel Spiral Tower (100% Real Physics, No AI) #shorts",
+   "title": "Random Marbles Keep Making This Shape 🤯 #marble #satisfying #maths #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Paw & Physics",
-   "handle": "@PawandPhysics",
+   "channel": "Blend BN 3D",
+   "handle": "@blendbn3d",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
+    "#marble",
+    "#maths",
+    "#satisfying",
     "#shorts"
    ]
   },
@@ -265,8 +286,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "GoggleGiggles",
-   "handle": "@gogglegiggles",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -378,9 +399,9 @@
    "tags": []
   },
   {
-   "id": "ZXrSeJHfhFU",
+   "id": "aprAe1w3ujk",
    "kind": "short",
-   "title": "Random Marbles Keep Making This Shape 🤯 #marble #satisfying #maths #shorts",
+   "title": "Three Arms, Two Marbles, One Way Out",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -391,12 +412,7 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#marble",
-    "#maths",
-    "#satisfying",
-    "#shorts"
-   ]
+   "tags": []
   },
   {
    "id": "E3AaWdFtL_c",
@@ -509,8 +525,8 @@
    "id": "JuXXQdVu79Y",
    "kind": "video",
    "title": "All 32 NFL Teams - Marble Race 3D",
-   "views": 3538,
-   "views_txt": "3 538 просмотров",
+   "views": 3581,
+   "views_txt": "3 581 просмотр",
    "age": "6 дн. назад",
    "length": "8:01",
    "channel": "Marble Race 3D",
@@ -518,23 +534,7 @@
    "channel_id": "UC_9nxBt0uWFqB-NATelCEIQ",
    "snippet": "This is my new Marble Race NFL Football Teams! In this Marble Race, all 32 NFL teams compete across four regions - East, North ...",
    "age_h": 144,
-   "per_day": 589,
-   "tags": []
-  },
-  {
-   "id": "rpesMtcS34M",
-   "kind": "video",
-   "title": "I made a Marble Timer",
-   "views": 226197,
-   "views_txt": "226 197 просмотров",
-   "age": "7 дн. назад",
-   "length": "15:43",
-   "channel": "Ivan Miranda и ещё 2",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "Check out PCBWay here: https://www.pcbway.com/?from=Ivan for a trusted one-stop solution to 3D Printing Services, CNC ...",
-   "age_h": 168,
-   "per_day": 32313,
+   "per_day": 596,
    "tags": []
   }
  ]

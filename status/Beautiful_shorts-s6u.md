@@ -1,5 +1,5 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-28 06:41 UTC
+Проверено: 2026-12-28 07:04 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
 - RSS: попыток 6, последний ответ HTTP 503

@@ -2,15 +2,15 @@
  "spec": "search-views:marble art what picture will appear",
  "url": "https://www.youtube.com/results?search_query=marble%20art%20what%20picture%20will%20appear&sp=CAM%3D",
  "status": 200,
- "checked": "2026-12-28 06:41 UTC",
+ "checked": "2026-12-28 07:04 UTC",
  "header": "",
  "items": [
   {
    "id": "09bpw3UAfYk",
    "kind": "video",
    "title": "Marble Art - What picture will appear? - Unity",
-   "views": 6457509,
-   "views_txt": "6 457 509 просмотров",
+   "views": 6457538,
+   "views_txt": "6 457 538 просмотров",
    "age": "4 г. назад",
    "length": "8:43",
    "channel": "MIKAN",
@@ -26,8 +26,8 @@
    "id": "w1ks0Vy98KI",
    "kind": "video",
    "title": "Every Pixel in This Picture Is a Real Marble",
-   "views": 4472991,
-   "views_txt": "4 472 991 просмотр",
+   "views": 4473085,
+   "views_txt": "4 473 085 просмотров",
    "age": "2 г. назад",
    "length": "16:59",
    "channel": "Engineezy",
@@ -88,23 +88,6 @@
    "channel_subs": null,
    "age_h": 720,
    "per_day": 36,
-   "tags": []
-  },
-  {
-   "id": "IkyorFpwfHc",
-   "kind": "video",
-   "title": "They Look Random. They're Not. | Satisfying Marble Art to Relax To",
-   "views": 3,
-   "views_txt": "3 просмотра",
-   "age": "2 нед. назад",
-   "length": "5:46",
-   "channel": "Satisfying Marbles",
-   "handle": "@SatisfyingMarblesTV",
-   "channel_id": "UCc6ZUHgSsEIwPrlVt0SBNkQ",
-   "snippet": "Thousands of marbles fall, bounce and slowly settle into a picture. A real physics simulation with original music. Put it on while you ...",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
    "tags": []
   }
  ]

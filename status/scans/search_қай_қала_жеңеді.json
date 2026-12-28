@@ -2,28 +2,9 @@
  "spec": "search:қай қала жеңеді",
  "url": "https://www.youtube.com/results?search_query=%D2%9B%D0%B0%D0%B9%20%D2%9B%D0%B0%D0%BB%D0%B0%20%D0%B6%D0%B5%D2%A3%D0%B5%D0%B4%D1%96",
  "status": 200,
- "checked": "2026-12-28 06:41 UTC",
+ "checked": "2026-12-28 07:04 UTC",
  "header": "",
  "items": [
-  {
-   "id": "Xa_veXL5PTc",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №15 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Чат с продавцом",
-   "handle": "@chat_s_prodavcom",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
   {
    "id": "byZDsvyqHgM",
    "kind": "short",
@@ -44,28 +25,9 @@
    ]
   },
   {
-   "id": "kglKqAr-7t0",
+   "id": "d1fuf-yOpcs",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №11 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Чат с продавцом",
-   "handle": "@chat_s_prodavcom",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "4UfUjoFOwb0",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №5 #shorts",
+   "title": "Қай қала жеңеді? 🏁 Жарыс №1 | Какой город победит? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -97,6 +59,44 @@
    "age_h": null,
    "per_day": null,
    "tags": []
+  },
+  {
+   "id": "Xa_veXL5PTc",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №15 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Чат с продавцом",
+   "handle": "@chat_s_prodavcom",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "XUnw1q0g-80",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №20 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Чат с продавцом",
+   "handle": "@chat_s_prodavcom",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
   },
   {
    "id": "4q8QRKJFi4M",
@@ -133,9 +133,129 @@
    "tags": []
   },
   {
-   "id": "d1fuf-yOpcs",
+   "id": "q81pD7Ugxho",
    "kind": "short",
-   "title": "Қай қала жеңеді? 🏁 Жарыс №1 | Какой город победит? #shorts",
+   "title": "Қай Қала🎼🚀💚",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Nursultan Nazirbaev",
+   "handle": "@NursultanNazirbaev",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "4UfUjoFOwb0",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №5 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Чат с продавцом",
+   "handle": "@chat_s_prodavcom",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "-7SZXt2gsaA",
+   "kind": "short",
+   "title": "ҚАЙ ҚАЛА? #2026 #рек  #trendingshorts #trending #food #beshbarmak #kazakhstan #dance #dancevideo #my",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Қуандық Ұлбосын ",
+   "handle": "@Kuandyk.Ulbosyn",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#2026",
+    "#beshbarmak",
+    "#dance",
+    "#dancevideo",
+    "#food",
+    "#kazakhstan",
+    "#my",
+    "#trending",
+    "#trendingshorts",
+    "#рек"
+   ]
+  },
+  {
+   "id": "kglKqAr-7t0",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №11 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Чат с продавцом",
+   "handle": "@chat_s_prodavcom",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "yAQsC6f1F8k",
+   "kind": "short",
+   "title": "Қай қала?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "EREKE",
+   "handle": "@EREKE._",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "fwHDj1mGxpg",
+   "kind": "short",
+   "title": "#NursultanNazirbaev #ҚайҚала?🎼💥😍✌️",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Nursultan Nazirbaev",
+   "handle": "@NursultanNazirbaev",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#nursultannazirbaev",
+    "#қайқала"
+   ]
+  },
+  {
+   "id": "k8aG0FvOetc",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №4 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -186,132 +306,6 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Чат с продавцом",
-   "handle": "@chat_s_prodavcom",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "-7SZXt2gsaA",
-   "kind": "short",
-   "title": "ҚАЙ ҚАЛА? #2026 #рек  #trendingshorts #trending #food #beshbarmak #kazakhstan #dance #dancevideo #my",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Қуандық Ұлбосын ",
-   "handle": "@Kuandyk.Ulbosyn",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#2026",
-    "#beshbarmak",
-    "#dance",
-    "#dancevideo",
-    "#food",
-    "#kazakhstan",
-    "#my",
-    "#trending",
-    "#trendingshorts",
-    "#рек"
-   ]
-  },
-  {
-   "id": "yAQsC6f1F8k",
-   "kind": "short",
-   "title": "Қай қала?",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "EREKE",
-   "handle": "@EREKE._",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "bjKsVijtu4A",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №14 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Чат с продавцом",
-   "handle": "@chat_s_prodavcom",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "fwHDj1mGxpg",
-   "kind": "short",
-   "title": "#NursultanNazirbaev #ҚайҚала?🎼💥😍✌️",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Nursultan Nazirbaev",
-   "handle": "@NursultanNazirbaev",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#nursultannazirbaev",
-    "#қайқала"
-   ]
-  },
-  {
-   "id": "UhkwnU_pSBE",
-   "kind": "short",
-   "title": "Нурсултан Назирбаев /Қай қала #shorts #hit #музыка #2024 #music",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ХИТ ӘНДЕР",
-   "handle": "@BerikA-v8g",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#2024",
-    "#hit",
-    "#music",
-    "#shorts",
-    "#музыка"
-   ]
-  },
-  {
-   "id": "XUnw1q0g-80",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №20 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
    "channel": "",
    "handle": "",
    "channel_id": "",
@@ -343,40 +337,6 @@
    ]
   },
   {
-   "id": "jFlDauYjOsM",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏆 Апта финалы · Финал недели #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "q81pD7Ugxho",
-   "kind": "short",
-   "title": "Қай Қала🎼🚀💚",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "aFKNU7fgEQw",
    "kind": "short",
    "title": "Қай қала жеңеді? Какой город победит? 🏆 Апта финалы · Финал недели #shorts",
@@ -395,45 +355,9 @@
    ]
   },
   {
-   "id": "OzpFhsHuE7w",
+   "id": "bjKsVijtu4A",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №8 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "k8aG0FvOetc",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №4 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "mmqU1Vwnnus",
-   "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №10 #shorts",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №14 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -467,6 +391,42 @@
    ]
   },
   {
+   "id": "jFlDauYjOsM",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏆 Апта финалы · Финал недели #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "mmqU1Vwnnus",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №10 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "BzF_6X1Zs3s",
    "kind": "short",
    "title": "Қай қала жеңеді? Какой город победит? 🏁 №6 #shorts",
@@ -485,9 +445,45 @@
    ]
   },
   {
-   "id": "9n_7vJ4weqo",
+   "id": "taoQUwyXllw",
    "kind": "short",
-   "title": "Қай қала жеңеді? Какой город победит? 🏁 №19 #shorts",
+   "title": "Талдықорған, Семей, Тараз… Қай қала жеңеді? Какой город победит? 🏁 №28 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "OzpFhsHuE7w",
+   "kind": "short",
+   "title": "Қай қала жеңеді? Какой город победит? 🏁 №8 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "BQGjLDI6Fuk",
+   "kind": "short",
+   "title": "Қай қала жеңеді? 🏁 Жарыс №2 | Какой город победит? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",

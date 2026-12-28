@@ -2,7 +2,7 @@
  "spec": "search-month:can multiplying balls fill",
  "url": "https://www.youtube.com/results?search_query=can%20multiplying%20balls%20fill&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-28 06:41 UTC",
+ "checked": "2026-12-28 07:04 UTC",
  "header": "",
  "items": [
   {
@@ -25,42 +25,6 @@
    ]
   },
   {
-   "id": "pfzSlqcgyV4",
-   "kind": "short",
-   "title": "Can Multiplying Balls Fill a Heart? ❤️ #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Tycoon Tapes",
-   "handle": "@tycoontapesmedia",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "soTTmYl0VJU",
-   "kind": "short",
-   "title": "Can One Ball Multiply and Fill the Spiral?",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Neon Physics ",
-   "handle": "@jjaa6072",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "x8KRkR3XcIA",
    "kind": "short",
    "title": "Will the Ball Multiply? 1 Ball, 5 Tokens, 1 Circle to Fill 🤯 #simulation #satisfying #shorts",
@@ -80,6 +44,23 @@
     "#shorts",
     "#simulation"
    ]
+  },
+  {
+   "id": "soTTmYl0VJU",
+   "kind": "short",
+   "title": "Can One Ball Multiply and Fill the Spiral?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Neon Physics ",
+   "handle": "@jjaa6072",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "sozO-Mhsu7Q",
@@ -122,10 +103,10 @@
    ]
   },
   {
-   "id": "krzNApcAyak",
+   "id": "CzN0lC8f1W0",
    "kind": "short",
-   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #relaxing #simulation",
-   "views": null,
+   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #simulation",
+   "views": 1919,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -133,36 +114,76 @@
    "handle": "@ASMRBallSimulations",
    "channel_id": "",
    "snippet": "",
+   "published": "2026-12-27T15:30:07+00:00",
    "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
+   "age_h": 15.574386384444445,
+   "per_day": 2957,
    "tags": [
     "#asmr",
     "#bouncingball",
     "#physics",
-    "#relaxing",
     "#satisfyingvideos",
     "#simulation"
    ]
   },
   {
-   "id": "z5dgndRkrc8",
+   "id": "BGwL3-r7sqY",
    "kind": "short",
-   "title": "Multiplying balls inside a 🔥 (Wait for the mosaic wave!) #shorts  #satisfying  #simulation",
+   "title": "Growing ball simulation: watch one ball multiply until the circle is full 💯",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "MindTrick Studio",
-   "handle": "@BrainGlitch-n8b",
+   "channel": "PolyCadence",
+   "handle": "@PolyCadence",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "811PZ8Arq9g",
+   "kind": "short",
+   "title": "How many balls before it bursts? 💥 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Ball Multiply",
+   "handle": "@ball.multiply",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#satisfying",
-    "#shorts",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "krzNApcAyak",
+   "kind": "short",
+   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #relaxing #simulation",
+   "views": 29715,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "ASMR Ball Simulations",
+   "handle": "@ASMRBallSimulations",
+   "channel_id": "",
+   "snippet": "",
+   "published": "2026-12-26T15:42:58+00:00",
+   "channel_subs": null,
+   "age_h": 39.360219717777774,
+   "per_day": 18118,
+   "tags": [
+    "#asmr",
+    "#bouncingball",
+    "#physics",
+    "#relaxing",
+    "#satisfyingvideos",
     "#simulation"
    ]
   },
@@ -183,25 +204,22 @@
    "tags": []
   },
   {
-   "id": "CzN0lC8f1W0",
+   "id": "z5dgndRkrc8",
    "kind": "short",
-   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #simulation",
+   "title": "Multiplying balls inside a 🔥 (Wait for the mosaic wave!) #shorts  #satisfying  #simulation",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "ASMR Ball Simulations",
-   "handle": "@ASMRBallSimulations",
+   "channel": "MindTrick Studio",
+   "handle": "@BrainGlitch-n8b",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#asmr",
-    "#bouncingball",
-    "#physics",
-    "#satisfyingvideos",
+    "#satisfying",
+    "#shorts",
     "#simulation"
    ]
   },
@@ -217,58 +235,7 @@
    "handle": "@ball.multiply",
    "channel_id": "",
    "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "BGwL3-r7sqY",
-   "kind": "short",
-   "title": "Growing ball simulation: watch one ball multiply until the circle is full 💯",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "PolyCadence",
-   "handle": "@PolyCadence",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "tSTqB8i4wXM",
-   "kind": "short",
-   "title": "How many balls before the jar bursts? 🫙 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Ball Multiply",
-   "handle": "@ball.multiply",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "MXgWTm1RJNI",
-   "kind": "short",
-   "title": "Ball Multiply DAY 3 🌀 2x Faster Spin — Can It Still Reach 500? #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Fun With Physics",
-   "handle": "@funwithphysics-y2z",
-   "channel_id": "",
-   "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -301,8 +268,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "John",
+   "handle": "@John-video100",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -316,9 +283,27 @@
    ]
   },
   {
-   "id": "2I9hbL9bgeA",
+   "id": "MXgWTm1RJNI",
    "kind": "short",
-   "title": "Multiply #25: The Balls Keep Growing Bigger. Can They Still Reach 1,500? 🤯",
+   "title": "Ball Multiply DAY 3 🌀 2x Faster Spin — Can It Still Reach 500? #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Fun With Physics",
+   "handle": "@funwithphysics-y2z",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "cOjzxyAG4Kg",
+   "kind": "short",
+   "title": "What Happens When Balls Get Crushed? 😱 | Satisfying Ball Multiplication #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -330,13 +315,13 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#25"
+    "#shorts"
    ]
   },
   {
-   "id": "cOjzxyAG4Kg",
+   "id": "tSTqB8i4wXM",
    "kind": "short",
-   "title": "What Happens When Balls Get Crushed? 😱 | Satisfying Ball Multiplication #Shorts",
+   "title": "How many balls before the jar bursts? 🫙 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -443,9 +428,9 @@
    ]
   },
   {
-   "id": "8mccwmHpo5M",
+   "id": "X5-8QtumJ8c",
    "kind": "short",
-   "title": "Balls Multiply 4x Every Squeeze! #shorts",
+   "title": "Ball Multiply DAY 2 🤯 +2 Balls Per Bounce — Can It Reach 1000? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -458,6 +443,24 @@
    "per_day": null,
    "tags": [
     "#shorts"
+   ]
+  },
+  {
+   "id": "2I9hbL9bgeA",
+   "kind": "short",
+   "title": "Multiply #25: The Balls Keep Growing Bigger. Can They Still Reach 1,500? 🤯",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#25"
    ]
   },
   {

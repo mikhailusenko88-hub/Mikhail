@@ -2,7 +2,7 @@
  "spec": "hashtag:цитаты",
  "url": "https://www.youtube.com/hashtag/%D1%86%D0%B8%D1%82%D0%B0%D1%82%D1%8B/shorts",
  "status": 200,
- "checked": "2026-12-28 06:41 UTC",
+ "checked": "2026-12-28 07:04 UTC",
  "header": "784 тыс. видео • 70 тыс. каналов",
  "items": [
   {
@@ -73,100 +73,9 @@
    ]
   },
   {
-   "id": "dhW7BeCpMhg",
-   "kind": "short",
-   "title": "نم مستودعاً الله نفسك، فمن كان فيمعية الله لا يضره شيء. #تصاميم#عبارات حالات #لايك #متابعهاكسبلاور",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Pathan wajid Ali ",
-   "handle": "@PathanwajidAli",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#تصاميم",
-    "#عبارات",
-    "#لايك",
-    "#متابعهاكسبلاور"
-   ]
-  },
-  {
-   "id": "kY9vCU5GV24",
-   "kind": "short",
-   "title": "#психология #отношения #любовь #семья #топ #популярное #тикток #лайк #интервью #жизнь #факты #флора#",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Флора.🧿 🪬",
-   "handle": "@florinashuval",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#жизнь",
-    "#интервью",
-    "#лайк",
-    "#любовь",
-    "#отношения",
-    "#популярное",
-    "#психология",
-    "#семья",
-    "#тикток",
-    "#топ",
-    "#факты",
-    "#флора"
-   ]
-  },
-  {
-   "id": "oIsKWgztjYk",
-   "kind": "short",
-   "title": "Лучший антидепрессант для мужика на природе 😂 #юмор #природа #сало #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Сергей",
-   "handle": "@dushevhy_yumor",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#природа",
-    "#сало",
-    "#юмор"
-   ]
-  },
-  {
    "id": "NSvWUFNFVGE",
    "kind": "short",
    "title": "✨ | Совет бабушки",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ИИ Театр ",
-   "handle": "@ИИ-Театр",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "C9-dbvlArZ4",
-   "kind": "short",
-   "title": "Железная логика государства 😥",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -211,26 +120,72 @@
    ]
   },
   {
-   "id": "VycixJZ_aC4",
+   "id": "kY9vCU5GV24",
    "kind": "short",
-   "title": "#dc #viral #quotes #moto #fyp",
+   "title": "#психология #отношения #любовь #семья #топ #популярное #тикток #лайк #интервью #жизнь #факты #флора#",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "skrab_films",
-   "handle": "@skrab_films",
+   "channel": "Флора.🧿 🪬",
+   "handle": "@florinashuval",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#dc",
-    "#fyp",
-    "#moto",
-    "#quotes",
-    "#viral"
+    "#жизнь",
+    "#интервью",
+    "#лайк",
+    "#любовь",
+    "#отношения",
+    "#популярное",
+    "#психология",
+    "#семья",
+    "#тикток",
+    "#топ",
+    "#факты",
+    "#флора"
+   ]
+  },
+  {
+   "id": "C9-dbvlArZ4",
+   "kind": "short",
+   "title": "Железная логика государства 😥",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "ИИ Театр ",
+   "handle": "@ИИ-Театр",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "dhW7BeCpMhg",
+   "kind": "short",
+   "title": "نم مستودعاً الله نفسك، فمن كان فيمعية الله لا يضره شيء. #تصاميم#عبارات حالات #لايك #متابعهاكسبلاور",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Pathan wajid Ali ",
+   "handle": "@PathanwajidAli",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#تصاميم",
+    "#عبارات",
+    "#لايك",
+    "#متابعهاكسبلاور"
    ]
   },
   {
@@ -245,6 +200,7 @@
    "handle": "@YumorLife",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -253,22 +209,25 @@
    ]
   },
   {
-   "id": "_xWJyx7qrfo",
+   "id": "oIsKWgztjYk",
    "kind": "short",
-   "title": "Наказание за измену #юзз #сериал",
+   "title": "Лучший антидепрессант для мужика на природе 😂 #юмор #природа #сало #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Нарезки Русских Сериалов",
-   "handle": "@RussianSerialShorts",
+   "channel": "Сергей",
+   "handle": "@dushevhy_yumor",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#сериал",
-    "#юзз"
+    "#shorts",
+    "#природа",
+    "#сало",
+    "#юмор"
    ]
   },
   {
@@ -283,11 +242,34 @@
    "handle": "@YumorLife",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
     "#funny",
     "#юмор"
+   ]
+  },
+  {
+   "id": "VycixJZ_aC4",
+   "kind": "short",
+   "title": "#dc #viral #quotes #moto #fyp",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "skrab_films",
+   "handle": "@skrab_films",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#dc",
+    "#fyp",
+    "#moto",
+    "#quotes",
+    "#viral"
    ]
   },
   {
@@ -312,6 +294,59 @@
    ]
   },
   {
+   "id": "jNJ7WhXVmYs",
+   "kind": "short",
+   "title": "Забирай Академию Королей в BIO 🥷🏻🇷🇺 #academy #цитаты #видео #мотивация #сириус #цитата",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Academyk",
+   "handle": "@AcademyKings37",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#academy",
+    "#видео",
+    "#мотивация",
+    "#сириус",
+    "#цитата",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "9eC2hVIcmak",
+   "kind": "short",
+   "title": "#психология #отношения #любовь #семья #топ #популярное #тикток #лайк #интервью #жизнь #факты #флора#",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Флора.🧿 🪬",
+   "handle": "@florinashuval",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#жизнь",
+    "#интервью",
+    "#лайк",
+    "#любовь",
+    "#отношения",
+    "#популярное",
+    "#психология",
+    "#семья",
+    "#тикток",
+    "#топ",
+    "#факты",
+    "#флора"
+   ]
+  },
+  {
    "id": "7iSXw9Oi4DQ",
    "kind": "short",
    "title": "Мистер глина 😄👍#happywolf #фразы #цитаты #shorts #tiktok #shortsvideo #хеппивульф #юмор #игры",
@@ -319,8 +354,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "UkrGameTactics",
-   "handle": "@UkrGameTactics",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -338,9 +373,9 @@
    ]
   },
   {
-   "id": "rvW7YV-7ib8",
+   "id": "_xWJyx7qrfo",
    "kind": "short",
-   "title": "#цитаты#quotes#life#жизнь #мудрыеслова #мысли ‎#цитатыпрожизнь #lifelessons‎ #мотивация",
+   "title": "Наказание за измену #юзз #сериал",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -352,15 +387,8 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#life",
-    "#lifelessons",
-    "#quotes",
-    "#жизнь",
-    "#мотивация",
-    "#мудрыеслова",
-    "#мысли",
-    "#цитаты",
-    "#цитатыпрожизнь"
+    "#сериал",
+    "#юзз"
    ]
   },
   {
@@ -384,125 +412,9 @@
    ]
   },
   {
-   "id": "Xkl66w1_bT0",
-   "kind": "short",
-   "title": "Умная птица #shorts #юмор #смех #пранк #прикол #приколы #смехдослез #вирусное #цитаты #мем #анекдоты, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#анекдоты",
-    "#вирусное",
-    "#мем",
-    "#пранк",
-    "#прикол",
-    "#приколы",
-    "#смех",
-    "#смехдослез",
-    "#цитаты",
-    "#юмор"
-   ]
-  },
-  {
    "id": "wzCe1ztvUR4",
    "kind": "short",
    "title": "Как Накопить На Машину, 4",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "NU2ghDUS-zA",
-   "kind": "short",
-   "title": "#кино #цитаты #movie #movieclips #edits #эдит #анимация #animationmeme #рек #топ #шортс  #врек #реки, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#animationmeme",
-    "#edits",
-    "#movie",
-    "#movieclips",
-    "#анимация",
-    "#врек",
-    "#кино",
-    "#рек",
-    "#реки",
-    "#топ",
-    "#цитаты",
-    "#шортс",
-    "#эдит"
-   ]
-  },
-  {
-   "id": "5sAc939ZcEA",
-   "kind": "short",
-   "title": "Man who help the car that can't pass the road #kindness #quotes",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#kindness",
-    "#quotes"
-   ]
-  },
-  {
-   "id": "jNJ7WhXVmYs",
-   "kind": "short",
-   "title": "Забирай Академию Королей в BIO 🥷🏻🇷🇺 #academy #цитаты #видео #мотивация #сириус #цитата",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#academy",
-    "#видео",
-    "#мотивация",
-    "#сириус",
-    "#цитата",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "cxEQzSajprE",
-   "kind": "short",
-   "title": "— похоже на то, раз все говорят что они не его дети (видео сделано не для хейта и т.д )",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -535,9 +447,9 @@
    ]
   },
   {
-   "id": "9eC2hVIcmak",
+   "id": "Xkl66w1_bT0",
    "kind": "short",
-   "title": "#психология #отношения #любовь #семья #топ #популярное #тикток #лайк #интервью #жизнь #факты #флора#",
+   "title": "Умная птица #shorts #юмор #смех #пранк #прикол #приколы #смехдослез #вирусное #цитаты #мем #анекдоты, 1",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -549,24 +461,93 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#жизнь",
-    "#интервью",
-    "#лайк",
-    "#любовь",
-    "#отношения",
-    "#популярное",
-    "#психология",
-    "#семья",
-    "#тикток",
-    "#топ",
-    "#факты",
-    "#флора"
+    "#shorts",
+    "#анекдоты",
+    "#вирусное",
+    "#мем",
+    "#пранк",
+    "#прикол",
+    "#приколы",
+    "#смех",
+    "#смехдослез",
+    "#цитаты",
+    "#юмор"
    ]
   },
   {
-   "id": "J0Wz0OWPaII",
+   "id": "rvW7YV-7ib8",
    "kind": "short",
-   "title": "LOVE ME QUOTES 😭🥀PT. 4",
+   "title": "#цитаты#quotes#life#жизнь #мудрыеслова #мысли ‎#цитатыпрожизнь #lifelessons‎ #мотивация",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#life",
+    "#lifelessons",
+    "#quotes",
+    "#жизнь",
+    "#мотивация",
+    "#мудрыеслова",
+    "#мысли",
+    "#цитаты",
+    "#цитатыпрожизнь"
+   ]
+  },
+  {
+   "id": "nhPu61MelPc",
+   "kind": "short",
+   "title": "Забирай Академию Королей в BIO 🥷🏻⚔️ #видео #цитаты #academy #мотивация #сириус #цитата #дуэт #люди",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#academy",
+    "#видео",
+    "#дуэт",
+    "#люди",
+    "#мотивация",
+    "#сириус",
+    "#цитата",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "5sAc939ZcEA",
+   "kind": "short",
+   "title": "Man who help the car that can't pass the road #kindness #quotes",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#kindness",
+    "#quotes"
+   ]
+  },
+  {
+   "id": "cxEQzSajprE",
+   "kind": "short",
+   "title": "— похоже на то, раз все говорят что они не его дети (видео сделано не для хейта и т.д )",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -580,30 +561,9 @@
    "tags": []
   },
   {
-   "id": "rZpHD8iyxdE",
+   "id": "7p2LyU4GWyw",
    "kind": "short",
-   "title": "#жиза #цитаты # #любовь #реки",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#жиза",
-    "#любовь",
-    "#реки",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "7elNSA3gC8A",
-   "kind": "short",
-   "title": "База от Джейсона Стетхема #джейсонстэтхэм #рекомендации #джейсонстетхем #цитаты",
+   "title": "База от Джейсона Стетхема #джейсонстэтхэм #цитаты #рекомендации #джейсонстетхем",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -622,9 +582,9 @@
    ]
   },
   {
-   "id": "bE13cG0TY4c",
+   "id": "75bDF3JDRDU",
    "kind": "short",
-   "title": "Джейсон Стетхем.  Куда вам? #мемы #стетхем #цитаты",
+   "title": "На стройке😂#юмор #funny, 3",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -636,9 +596,8 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#мемы",
-    "#стетхем",
-    "#цитаты"
+    "#funny",
+    "#юмор"
    ]
   },
   {
@@ -671,9 +630,9 @@
    ]
   },
   {
-   "id": "75bDF3JDRDU",
+   "id": "rZpHD8iyxdE",
    "kind": "short",
-   "title": "На стройке😂#юмор #funny, 3",
+   "title": "#жиза #цитаты # #любовь #реки",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -685,8 +644,10 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#funny",
-    "#юмор"
+    "#жиза",
+    "#любовь",
+    "#реки",
+    "#цитаты"
    ]
   },
   {
@@ -706,9 +667,9 @@
    "tags": []
   },
   {
-   "id": "n-v5zn1q5qY",
+   "id": "jzZKS64cQqE",
    "kind": "short",
-   "title": "#психология #отношения #любовь #семья #топ #популярное #тикток #лайк #интервью #жизнь #факты #флора#",
+   "title": "Горькая правда Жириновского #Жириновский #Цитаты #Россия #Мудрость #Мысли",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -720,49 +681,114 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#жизнь",
-    "#интервью",
-    "#лайк",
-    "#любовь",
-    "#отношения",
-    "#популярное",
-    "#психология",
-    "#семья",
-    "#тикток",
-    "#топ",
-    "#факты",
-    "#флора"
-   ]
-  },
-  {
-   "id": "nhPu61MelPc",
-   "kind": "short",
-   "title": "Забирай Академию Королей в BIO 🥷🏻⚔️ #видео #цитаты #academy #мотивация #сириус #цитата #дуэт #люди",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#academy",
-    "#видео",
-    "#дуэт",
-    "#люди",
-    "#мотивация",
-    "#сириус",
-    "#цитата",
+    "#жириновский",
+    "#мудрость",
+    "#мысли",
+    "#россия",
     "#цитаты"
    ]
   },
   {
-   "id": "8ktjKkxZYAU",
+   "id": "NU2ghDUS-zA",
    "kind": "short",
-   "title": "Устроился на АвтоВаз😂#юмор #funny",
+   "title": "#кино #цитаты #movie #movieclips #edits #эдит #анимация #animationmeme #рек #топ #шортс  #врек #реки, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#animationmeme",
+    "#edits",
+    "#movie",
+    "#movieclips",
+    "#анимация",
+    "#врек",
+    "#кино",
+    "#рек",
+    "#реки",
+    "#топ",
+    "#цитаты",
+    "#шортс",
+    "#эдит"
+   ]
+  },
+  {
+   "id": "inOEPjbPiwY",
+   "kind": "short",
+   "title": "не хочу я растаять…😭💔#shorts #bts #taehyung #sadedit #kpop #цитаты #жиза #грусть #рекомендации",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#bts",
+    "#kpop",
+    "#sadedit",
+    "#shorts",
+    "#taehyung",
+    "#грусть",
+    "#жиза",
+    "#рекомендации",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "bE13cG0TY4c",
+   "kind": "short",
+   "title": "Джейсон Стетхем.  Куда вам? #мемы #стетхем #цитаты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#мемы",
+    "#стетхем",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "7elNSA3gC8A",
+   "kind": "short",
+   "title": "База от Джейсона Стетхема #джейсонстэтхэм #рекомендации #джейсонстетхем #цитаты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#джейсонстетхем",
+    "#джейсонстэтхэм",
+    "#рекомендации",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "hG-GafLQNfc",
+   "kind": "short",
+   "title": "Рамазан купил грузовик на барахолке😂#юмор #funny, 4",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -777,22 +803,6 @@
     "#funny",
     "#юмор"
    ]
-  },
-  {
-   "id": "6b_21SIXSLQ",
-   "kind": "short",
-   "title": "Твоя голова взорв...тся от этого видео!",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
   }
  ]
 }
