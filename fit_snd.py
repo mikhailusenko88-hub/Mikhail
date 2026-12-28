@@ -24,6 +24,8 @@ if MODE == "digits":
     SCALE = [67, 72, 76, 79]                           # соль — до — ми — соль: «фанфара» к последней цифре
 if MODE == "flutes":
     SCALE = [76, 79, 81, 84, 86, 88]                   # бокалы: звон повыше, пентатоника вверх
+if MODE == "dice":
+    SCALE = [72, 74, 76, 79, 81, 84]                   # кости: до мажор пентатоника вверх, 1…6
 
 
 def hz(m):
@@ -116,6 +118,11 @@ def slide(vel, dur):
 
 
 for rep in (0, 1):
+    for tr, i in EV.get("rolls", []):                   # кость перекатилась на ребро: тихий стеклянный «ток» о камень
+        t = rep * T + tr / FPS
+        pan = 0.45 * (-1 if i % 2 == 0 else 1)
+        put(click(0.06, 3300 + 150 * (i % 3), 0.012), t, pan)
+        put(thud(0.07, 230, 0.05), t, pan)
     for tl, i in EV["events"]:
         t = rep * T + tl / FPS
         pan = 0.35 * (1 if i % 2 else -1) if MODE == "tiles" else 0.25 * ((i % 2) * 2 - 1)
@@ -162,6 +169,18 @@ for rep in (0, 1):
                 put(fizz(0.05, 1.6), t + 0.36, 0.0)
                 for dm, v in ((0, 0.09), (4, 0.07), (7, 0.07), (12, 0.06)):
                     put(crystal(72 + dm, v, ring=2.0), t + 0.42 + dm * 0.004, 0.0)
+        elif MODE == "dice":                            # кость упала в гнездо: «клак» о дно, стеклянная нота
+            put(thud(0.26, 130, 0.11), t, pan)
+            put(click(0.18, 2900, 0.02), t + 0.001, pan)
+            put(note(m, 0.30, ring=1.5, kind="glass"), t + 0.004, pan * 0.5)
+            put(click(0.04, 3800, 0.012), t + 3 / FPS, pan)
+            if i == EV["n"] - 1:                        # все шесть на месте — аккорд и искорки на переезде камеры
+                for dm, v in ((0, 0.10), (4, 0.08), (7, 0.08), (12, 0.06)):
+                    put(note(72 + dm, v, ring=2.0, kind="glass"), t + 0.30 + dm * 0.004, 0.0)
+                srng = np.random.default_rng(66)
+                for j in range(6):
+                    put(note(int(srng.choice([84, 86, 88, 91, 93, 96])), float(srng.uniform(0.03, 0.06)), ring=1.0, kind="glass"),
+                        t + 0.6 + j * 0.22 + float(srng.uniform(-0.04, 0.04)), float(srng.uniform(-0.6, 0.6)))
         else:
             put(thud(0.35, 140, 0.12), t, pan)
             put(note(m - 12, 0.30, kind="marimba"), t + 0.006, pan * 0.5)

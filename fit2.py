@@ -7,6 +7,7 @@ mode=cake   — 6 кусочков торта падают сверху в пр�
 mode=orn    — 8 стеклянных ёлочных шаров падают в коробку с золотыми перегородками (26.12, к Новому году);
 mode=digits — золотые цифры «20 / 27» падают с поворотом в прорези той же формы в чёрном мраморе (26.12).
 mode=flutes — 6 бокалов для шампанского (цветной хрусталь, золотой ободок) ложатся в бархатный футляр по форме (27.12).
+mode=dice   — 6 радужных стеклянных кубиков-костей перекатываются по камню с боков и падают в гнёзда; сверху 1…6 (28.12).
 blender -b -P fit2.py -- name=N mode=tiles [frames=…|range=S-E] [res=1080x1920] [samples=16]
 """
 import json
@@ -132,7 +133,7 @@ def wood(name):
     return m
 
 
-FLAT = MODE in ("orn", "digits", "flutes")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
+FLAT = MODE in ("orn", "digits", "flutes", "dice")             # пол — плоское затенение: гладкое на кубе гнёт нормали у краёв (швы и «горы» в отражениях)
 
 
 def box(name, size, loc, m, bevel=0.002, segs=3, smooth=True):
@@ -168,6 +169,10 @@ elif MODE == "digits":                      # блок 2×2 цифры
 elif MODE == "flutes":                      # футляр: 6 бокалов лёжа поперёк кадра, ножкой то влево, то вправо
     HW, HD, DEP = float(A.get("fw", "0.25")), float(A.get("fd", "0.384")), 0.03
     NX, NY = 1, 6
+elif MODE == "dice":                        # кость = ячейка, утоплена целиком (верх вровень с полом)
+    DS = float(A.get("ds", "0.075"))
+    NX, NY = 2, 3
+    HW, HD, DEP = NX * DS, NY * DS, DS
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
@@ -177,7 +182,7 @@ WF = 0.9
 KS = range(-3, 5)                           # дыры от −3 до 4 (−: закрыты, 0: закрывается, +: пустые)
 
 # ---------------- пол ----------------
-if MODE == "tiles":
+if MODE in ("tiles", "dice"):
     fb = tuple(float(v) for v in A.get("fbase", "0.11,0.11,0.12").split(","))
     fv = tuple(float(v) for v in A.get("fvein", "0.30,0.30,0.32").split(","))
     m_floor = marble("floor", fb, fv, scale=2.5, rough=float(A.get("frough", "0.35")), w=0.03)   # тёмный камень — радуга ярче
@@ -404,7 +409,8 @@ for iy in reversed(range(NY)):
     for ix in range(NX):
         cells.append((ix, iy))
 N = len(cells)
-t_first, t_step = float(A.get("t0", "0.75")), float(A.get("step", {"orn": "0.72", "digits": "1.35"}.get(MODE, str(6.4 / N))))
+t_first = float(A.get("t0", "1.1" if MODE == "dice" else "0.75"))
+t_step = float(A.get("step", {"orn": "0.72", "digits": "1.35", "dice": "1.03"}.get(MODE, str(6.4 / N))))
 TIMES = [round((t_first + i * t_step) * FPS) for i in range(N)]    # кадр «посадки» каждого кусочка
 PAL = {
     "tiles": [(0.95, 0.15, 0.20), (1.0, 0.45, 0.05), (1.0, 0.80, 0.10), (0.25, 0.80, 0.25),
@@ -413,6 +419,7 @@ PAL = {
     "cake": [(0.40, 0.20, 0.08), (0.95, 0.75, 0.80), (0.98, 0.95, 0.85), (0.55, 0.85, 0.55), (0.95, 0.85, 0.40), (0.60, 0.35, 0.65)],
     "orn": [(0.62, 0.012, 0.02)] * 8,
     "digits": [tuple(float(v) for v in A.get("gcol", "0.92,0.58,0.16").split(","))] * 4,
+    "dice": [(0.95, 0.10, 0.15), (1.0, 0.42, 0.03), (1.0, 0.80, 0.08), (0.15, 0.80, 0.25), (0.10, 0.40, 0.98), (0.55, 0.15, 0.95)],
     "flutes": [(1.0, 0.72, 0.30), (1.0, 0.45, 0.58), (0.35, 0.92, 0.55), (0.40, 0.60, 1.0), (0.75, 0.45, 1.0), (0.96, 0.96, 0.98)],
 }[MODE]
 # ёлочные шары: (основа, металл основы, узор, металл узора, рисунок) — как LOOKS в ornament.py
@@ -433,7 +440,7 @@ def piece_mat(i):
     if i in mats:
         return mats[i]
     c = PAL[i % len(PAL)]
-    if MODE == "tiles":
+    if MODE in ("tiles", "dice"):
         m = mat(f"glass{i}", c, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=float(A.get("temit", "0.25")))[0]
     elif MODE == "orn":
         m = orn_mat(i)
@@ -550,6 +557,65 @@ TOPS = [mat("ganache", (0.10, 0.04, 0.015), rough=0.12, coat=1.0)[0], mat("pinkc
         mat("berrycr", (0.55, 0.12, 0.40), rough=0.3, coat=0.6)[0]]
 
 
+# ---------------- кости: одно тело со скруглёнными рёбрами + один меш точек на все кости ----------------
+DICE = {}
+if MODE == "dice":
+    import bmesh
+    from mathutils import Matrix, Quaternion
+    _s = DS - GAP
+    bpy.ops.mesh.primitive_cube_add(size=_s, location=(0, 0, 0))
+    _c = bpy.context.active_object
+    _bv = _c.modifiers.new("bev", "BEVEL")
+    _bv.width = _s * float(A.get("dbev", "0.14"))
+    _bv.segments = 5
+    _bv.limit_method = "NONE"
+    try:
+        _bv.harden_normals = True             # плоские грани остаются плоскими, скругления — гладкие
+    except Exception:
+        pass
+    bpy.ops.object.shade_smooth()
+    bpy.ops.object.modifier_apply(modifier="bev")
+    DICE["body"] = _c.data
+    bpy.data.objects.remove(_c, do_unlink=True)
+    # грани: значение → (нормаль, ось u, ось v); противоположные дают 7
+    FACES = {1: ((0, 0, 1), (1, 0, 0), (0, 1, 0)), 6: ((0, 0, -1), (1, 0, 0), (0, -1, 0)),
+             2: ((1, 0, 0), (0, 1, 0), (0, 0, 1)), 5: ((-1, 0, 0), (0, -1, 0), (0, 0, 1)),
+             3: ((0, 1, 0), (-1, 0, 0), (0, 0, 1)), 4: ((0, -1, 0), (1, 0, 0), (0, 0, 1))}
+    q_ = _s * 0.27
+    PIPS = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (-1, 1), (1, -1), (1, 1)],
+            5: [(-1, -1), (-1, 1), (1, -1), (1, 1), (0, 0)], 6: [(-1, -1), (-1, 0), (-1, 1), (1, -1), (1, 0), (1, 1)]}
+    bm = bmesh.new()
+    pr, pd = _s * float(A.get("pipr", "0.085")), 0.002
+    for v, (nrm, ua, va) in FACES.items():
+        n_, u_, w_ = Vector(nrm), Vector(ua), Vector(va)
+        for a_, b_ in PIPS[v]:
+            pos = n_ * (_s / 2 - pd / 2 + 0.0006) + u_ * (a_ * q_) + w_ * (b_ * q_)
+            M = Matrix.Translation(pos) @ n_.to_track_quat("Z", "Y").to_matrix().to_4x4()
+            bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=24, radius1=pr, radius2=pr, depth=pd, matrix=M)
+    _pm = bpy.data.meshes.new("pips")
+    bm.to_mesh(_pm)
+    bm.free()
+    for pg in _pm.polygons:
+        pg.use_smooth = True
+    m_pip = mat("pip", (0.95, 0.95, 0.93), rough=0.3, coat=0.5, emit=float(A.get("pemit", "0.3")))[0]
+    _pm.materials.append(m_pip)
+    DICE["pips"] = _pm
+    _pb = mat("tmp_body", (1, 1, 1))[0]
+    DICE["body"].materials.append(_pb)
+
+    def qy(deg):
+        return Quaternion((0.0, 1.0, 0.0), math.radians(deg))
+
+    def q_top(v):
+        """поворот, который ставит грань v наверх"""
+        n_ = Vector(FACES[v][0])
+        if v == 6:
+            return Quaternion((1.0, 0.0, 0.0), math.pi)
+        if v == 1:
+            return Quaternion()
+        return n_.rotation_difference(Vector((0, 0, 1)))
+
+
 def make_piece(k, i, ix, iy):
     """кусочек i для дыры k; возвращает корневой объект (дети — лента, бант, ягода) и его конечное положение"""
     x = -HW / 2 + cw * (ix + 0.5)
@@ -559,6 +625,18 @@ def make_piece(k, i, ix, iy):
     zf = -DEP / 2
     if MODE == "tiles":
         o = box(f"p{k}_{i}", (sx, sy, DEP), (x, y, zf), m, bevel=0.0015)
+        return o, (x, y, zf)
+    if MODE == "dice":                        # стеклянная кость + белые точки (дочерний объект)
+        o = bpy.data.objects.new(f"p{k}_{i}", DICE["body"])
+        sc.collection.objects.link(o)
+        o.material_slots[0].link = "OBJECT"
+        o.material_slots[0].material = m
+        pp = bpy.data.objects.new(f"pp{k}_{i}", DICE["pips"])
+        sc.collection.objects.link(pp)
+        pp.parent = o
+        o.rotation_mode = "QUATERNION"
+        o.rotation_quaternion = q_top(i % 6 + 1)   # закрытые гнёзда: та же цифра сверху, что ляжет в кадре
+        o.location = (x, y, zf)
         return o, (x, y, zf)
     if MODE == "flutes":                      # бокал + золотой ободок
         sgn = 1 if iy % 2 == 0 else -1
@@ -633,6 +711,7 @@ def make_piece(k, i, ix, iy):
 
 
 EVENTS = []
+ROLLS = []                                   # удары перекатов (кости) — для звука
 for k in KS:
     for i, (ix, iy) in enumerate(cells):
         o, (x, y, zf) = make_piece(k, i, ix, iy)
@@ -654,6 +733,53 @@ for k in KS:
             for f, xx, zz in keys:
                 o.location = (xx, y, zz)
                 o.keyframe_insert("location", frame=f)
+        elif MODE == "dice":                  # кость катится с боку по камню (рёбро за ребром) и падает в своё гнездо
+            dr = 1 if ix == 0 else -1         # левая колонка — слева направо, правая — справа налево
+            NF = int(A.get("nroll", "4"))     # перекатов по полу до края гнезда
+            RF = int(A.get("rf", "5"))        # кадров на перекат
+            DROP = int(A.get("drop", "4"))
+            zr = DS / 2                       # центр кости, лежащей на полу
+            x0 = x - dr * DS * (NF + 1)
+            qf = q_top(i % 6 + 1)            # сверху: 1, 2, 3 … 6 по порядку заполнения
+            NR = NF + 1
+            q0 = qy(-dr * 90 * NR) @ qf
+            te = tl - DROP                    # кость над гнездом
+            ts = te - RF                      # начало переката через край
+            starts = [ts - (NF - j) * RF for j in range(NF)] + [ts]
+
+            def pose(f):
+                if f <= starts[0]:
+                    return (x0, zr), q0
+                for j, s0_ in enumerate(starts):
+                    if s0_ < f <= s0_ + RF:
+                        u = (f - s0_) / RF
+                        ph = math.radians(90 * (0.3 * u + 0.7 * u * u))
+                        xa = x0 + dr * DS * j
+                        px_ = xa + dr * DS / 2
+                        cx_ = px_ + dr * (-DS / 2 * math.cos(ph) + DS / 2 * math.sin(ph))
+                        cz_ = DS / 2 * math.sin(ph) + DS / 2 * math.cos(ph)
+                        return (cx_, cz_), qy(dr * math.degrees(ph)) @ (qy(dr * 90 * j) @ q0)
+                if f <= tl:
+                    u = (f - te) / DROP
+                    return (x, zr - DS * u * u), qf
+                bz = {2: 0.0025, 3: 0.0018, 4: 0.0, 6: 0.0007}.get(f - tl, 0.0)
+                return (x, zf + bz), qf
+
+            if k >= 1:                        # ждут за краем кадра, как кости дыры 0 в кадре 1
+                (px0, pz0), qq = pose(1)
+                o.location = (px0, y, pz0)
+                o.rotation_quaternion = qq
+                continue
+            for f in range(1, T + 1):
+                (pxf, pzf), qq = pose(f)
+                o.location = (pxf, y, pzf)
+                o.rotation_quaternion = qq
+                o.keyframe_insert("location", frame=f)
+                o.keyframe_insert("rotation_quaternion", frame=f)
+            for fc in o.animation_data.action.fcurves:
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "LINEAR"
+            ROLLS.extend([[s0_ + RF, i] for s0_ in starts[:-1]])
         elif MODE in ("orn", "digits", "flutes"):
             if k >= 1:
                 o.location = (x, y, 0.6)      # над кадром — не видно
@@ -806,7 +932,7 @@ if A.get("glow") == "1":                      # неоновое свечени�
     nt_.links.new(rl.outputs["Image"], gl.inputs["Image"])
     nt_.links.new(gl.outputs["Image"], co_.inputs["Image"])
     sc.render.use_compositing = True
-json.dump({"events": EVENTS, "loop": T, "mode": MODE, "n": N}, open(OUT / "events.json", "w"))
+json.dump({"events": EVENTS, "rolls": ROLLS, "loop": T, "mode": MODE, "n": N}, open(OUT / "events.json", "w"))
 if "range" in A:
     s0, e0 = map(int, A["range"].split("-"))
     frames = list(range(s0, min(e0, T) + 1))
