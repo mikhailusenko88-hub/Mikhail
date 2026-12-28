@@ -1,3 +1,3 @@
-# 2026-12-28 09:55 МСК — кости v2: катятся снизу кадра вверх по уже заполненным гнёздам, ближний ряд первым; камера ближе
-pdc3 py=fit2.py mode=dice droll=y frames=20,140,200,230 res=540x960 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72
-pdc4 py=fit2.py mode=dice droll=y frames=20,140,200,230 res=540x960 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.9 pemit=0.5 kpow=50 bpow=20 fbase=0.006,0.006,0.008 fvein=0.05,0.05,0.06 frough=0.5 dist=0.72
+# 2026-12-28 10:20 МСК — бесшовный камень per=1 (мрамор периодичен по y с шагом P): кадр 241 должен совпасть с кадром 1
+pps1 py=fit2.py mode=tiles per=1 frames=1,241,150 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10
+pps2 py=fit2.py mode=dice droll=y per=1 frames=1,241,200 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=1.2 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 dist=0.72

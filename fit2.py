@@ -106,7 +106,29 @@ def marble(name, base, vein, scale=6.0, rough=0.3, w=0.045, coat=0.12):
     els[1].position, els[1].color = 0.5 + w, (*base, 1)
     mid = els.new(0.5)
     mid.color = (*vein, 1)
-    nt.links.new(tc.outputs["Position"], nz.inputs["Vector"])
+    if A.get("per") == "1":                   # мрамор периодичен по y с шагом P: (x, y, z) → (x, R·cos θ, R·sin θ + z), θ = 2πy/P —
+        sp_ = nt.nodes.new("ShaderNodeSeparateXYZ")   # на стыке петли (кадр 240 → 1) жилки больше не перескакивают
+        nt.links.new(tc.outputs["Position"], sp_.inputs[0])
+        R_ = P / (2 * math.pi)
+
+        def mth(op, a, b):
+            n_ = nt.nodes.new("ShaderNodeMath")
+            n_.operation = op
+            for j_, v_ in enumerate((a, b)):
+                if isinstance(v_, (int, float)):
+                    n_.inputs[j_].default_value = v_
+                else:
+                    nt.links.new(v_, n_.inputs[j_])
+            return n_.outputs[0]
+
+        th = mth("MULTIPLY", sp_.outputs["Y"], 2 * math.pi / P)
+        cb = nt.nodes.new("ShaderNodeCombineXYZ")
+        nt.links.new(sp_.outputs["X"], cb.inputs["X"])
+        nt.links.new(mth("MULTIPLY", mth("COSINE", th, 0.0), R_), cb.inputs["Y"])
+        nt.links.new(mth("ADD", mth("MULTIPLY", mth("SINE", th, 0.0), R_), sp_.outputs["Z"]), cb.inputs["Z"])
+        nt.links.new(cb.outputs["Vector"], nz.inputs["Vector"])
+    else:
+        nt.links.new(tc.outputs["Position"], nz.inputs["Vector"])
     nt.links.new(nz.outputs["Fac"], rp.inputs[0])
     nt.links.new(rp.outputs[0], b.inputs["Base Color"])
     return m
