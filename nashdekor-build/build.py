@@ -531,6 +531,19 @@ def plink(y): return '<a href="%sp/%s/" style="color:var(--ink)">%s</a>' % (ROOT
 def plinth_near(x, k):
     pl = [y for y in CAT if y["c"] == "plinth" and y["a"] != x["a"]]
     return sorted(pl, key=lambda y: (abs(y["w"] - x["w"]), abs(y["t"] - x["t"]), y["w"], y["t"]))[:k]
+def plinth_rel(x, k):   # блок «Ещё в разделе» у плинтусов
+    top = plinth_near(x, k)
+    # 28.12.2026: соседи по размеру — всегда в блоке. Раньше A153 (95 мм) не попадал ни в одну карточку: у 100-мм плинтусов
+    # ближе свои 100-мм, у 80-мм — свои 80-мм; на него вела только ссылка из раздела. Теперь у каждого плинтуса
+    # есть ссылки хотя бы с одной-двух соседних карточек (ближайший ниже и ближайший выше по высоте). Соседи — только с фото
+    # (у A80L и A100L фото пока нет — пустая карточка в блоке ни к чему).
+    srt = sorted([y for y in CAT if y["c"] == "plinth" and (PHOTO.get(y["a"]) or y["a"] == x["a"])], key=lambda y: (y["w"], y["t"], y["a"]))
+    i = [y["a"] for y in srt].index(x["a"])
+    nb = [srt[j] for j in (i - 1, i + 1) if 0 <= j < len(srt)]
+    for y in [y for y in nb if y not in top]:
+        del top[max(j for j, z in enumerate(top) if z not in nb)]
+        top.append(y)
+    return top
 def color_same_decor(x):
     # 16.12.2026: номер декора = плёнка во всех сериях (ответ поставщика 18.11) — одного названия мало: 2-4 и 5-6 оба «дуб светлый», а плёнки разные
     return [y for y in CAT if y["c"] == "color" and y["a"] != x["a"] and decor_name(y) == decor_name(x) and decor_no(y) == decor_no(x)]
@@ -806,7 +819,7 @@ def product_page(x):
     if is_wood:   # 10.12.2026: сначала тот же декор в других сериях, потом другие серии, потом своя
         sd = color_same_decor(x)
         rel = (sd + [y for y in rel if y not in sd and series(y) != series(x)] + [y for y in rel if y not in sd and series(y) == series(x)])[:6]
-    elif c == "plinth": rel = plinth_near(x, 6)   # 10.12.2026: ближайшие по размеру (раньше у всех плинтусов — одни и те же первые 6)
+    elif c == "plinth": rel = plinth_rel(x, 6)   # 10.12.2026: ближайшие по размеру (раньше у всех плинтусов — одни и те же первые 6)
     elif c in ("mold", "panel"):   # 14.12.2026: следующие 6 по кругу — раньше у всех одни и те же первые 6, и 10 молдингов были только в разделе
         same = [y for y in CAT if y["c"] == c]
         i = [y["a"] for y in same].index(a)
