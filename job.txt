@@ -1,25 +1,13 @@
-# 2026-12-29 11:45 МСК — матрёшка из кирпичиков (как проба pns3): кирпичик → звезда → снежинка → подарок → часы → 2027, 16 с, 480 кадров
-fns01 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=1-20
-fns02 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=21-40
-fns03 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=41-60
-fns04 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=61-80
-fns05 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=81-100
-fns06 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=101-120
-fns07 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=121-140
-fns08 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=141-160
-fns09 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=161-180
-fns10 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=181-200
-fns11 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=201-220
-fns12 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=221-240
-fns13 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=241-260
-fns14 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=261-280
-fns15 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=281-300
-fns16 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=301-320
-fns17 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=321-340
-fns18 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=341-360
-fns19 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=361-380
-fns20 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=381-400
-fns21 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=401-420
-fns22 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=421-440
-fns23 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=441-460
-fns24 py=nest.py art=tools/nest_ny.json res=900x1600 samples=10 noise=0.05 tilt=12 range=461-480
+# 2026-12-29 11:45 МСК — кирпичики-кот (как проба pct1, глаза 2×2, без «вторых глаз» на мордочке): 83 кирпичика, рыжий кот, петля 8 с
+fct01 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=1-20
+fct02 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=21-40
+fct03 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=41-60
+fct04 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=61-80
+fct05 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=81-100
+fct06 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=101-120
+fct07 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=121-140
+fct08 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=141-160
+fct09 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=161-180
+fct10 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=181-200
+fct11 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=201-220
+fct12 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=221-240
