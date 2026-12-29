@@ -26,3 +26,4 @@
 | 2026-12-28 | 3 | №26 | tj_zan_surpriz | https://youtube.com/shorts/CqFS2eO-dzo | public |
 | 2026-12-29 | 1 | №27 | tj_ocha_shapka | https://youtube.com/shorts/dFry8ieeO5I | public |
 | 2026-12-29 | 2 | №28 | tj_ocha_archa | https://youtube.com/shorts/fqyJlrD6DmU | public |
+| 2026-12-29 | 3 | №29 | tj_ocha_soli_nav | https://youtube.com/shorts/CDjV9-HFzD4 | public |

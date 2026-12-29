@@ -27,7 +27,8 @@
   "tj_bibi_sticker",
   "tj_zan_surpriz",
   "tj_ocha_shapka",
-  "tj_ocha_archa"
+  "tj_ocha_archa",
+  "tj_ocha_soli_nav"
  ],
  "history": [
   {
@@ -309,6 +310,16 @@
    "title": "Очаҷон: «Арча харидам, 3 метр» 🎄 Чат бо модар #shorts",
    "pl": true,
    "at": "2026-12-29 14:21 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 3,
+   "key": "tj_ocha_soli_nav",
+   "no": 29,
+   "link": "https://youtube.com/shorts/CDjV9-HFzD4",
+   "title": "Очаҷон: «Соли навро дар хона?» 🎄 Чат бо модар #shorts",
+   "pl": true,
+   "at": "2026-12-29 17:21 МСК"
   }
  ]
 }
