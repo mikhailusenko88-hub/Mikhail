@@ -1,125 +1,100 @@
-URL: https://yandex.ru/support/merchants/ru/llms.txt
+URL: https://yandex.ru/support/merchants/ru/recommendations.md
 КОД: 200
 ЗАГОЛОВКИ:
+Connection: Close
+X-Yandex-Req-Id: 1798523779636013-5490183286490978421-qpksgoi4hmqjib3l-BAL
 cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-X-Yandex-Req-Id: 1798523664008468-9482696808730648576-rxldaxexbkdboy2z-BAL
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Content-Disposition: inline;filename=f.txt
+date: Tue, 29 Dec 2026 05:56:19 GMT
+X-Frame-Options: DENY
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-date: Tue, 29 Dec 2026 05:54:24 GMT
-Content-Type: text/plain;charset=utf-8
-Content-Length: 9768
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-x-content-audience: human
-surrogate-control: no-store
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-x-trace-id: f3c84e2d52886462946cd471eb47793d
-Connection: Close
-X-Frame-Options: DENY
-set-cookie: _yasc=a/Jc6eBNb9R0p3/qhmxYJZ2zEJP4LzKfcHccygpUI4/0qKUG6xZ7ZgdeEE/cKOg48HmZ; Path=/; Domain=.yandex.ru; Expires=Fri, 26 Dec 2036 05:54:24 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:54:24 GMT
-set-cookie: is_gdpr_b=CPKCNxDYrwM=; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:54:24 GMT
-set-cookie: _yasc=rxDFpeQ8CndfK0ynl/OfoBSpxi2KvUSf7X4vtduJgliToo+AzWhhJocqRGsPcALNfak=; domain=.yandex.ru; path=/; expires=Fri, 26 Dec 2036 05:54:24 GMT; SameSite=None; Secure
-set-cookie: pi=qRXuQkRr2Lt8QovXHcGIgHHkqzNdOUhv6DqiXErY2fxbPtp+yaKGq1wHNJbFR0xqKZhK991EPlucRvB7wkpeVweEC3o=; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=x+U1RKRsO5OD5NQZmZ9I5VNEQDrtDWwoZ8Ck02DPuYEe2sH+5NShroUsnRqvx7nAxSgpC5vD4TKkrohBBdU+B2csK/k=; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=5306485761798523664; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=4915706501798523664; Path=/; Domain=.yandex.ru; Expires=Wed, 29 Dec 2027 05:54:24 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YJCWzdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 02 Feb 2028 05:54:24 GMT
 x-xss-protection: 1; mode=block
+surrogate-control: no-store
+Content-Type: text/markdown;charset=utf-8
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+set-cookie: _yasc=Nl11u6dhSSOod7ovqCoDRmFXk18631HRdd0l6XM+8zJbplpzchqnimtCZG/5/L93UzU=; Path=/; Domain=.yandex.ru; Expires=Fri, 26 Dec 2036 05:56:19 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:56:19 GMT
+set-cookie: is_gdpr_b=CPKCNxDYrwM=; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:56:19 GMT
+set-cookie: _yasc=RaFXTStqYla2NWkRbCdibgJ9VGMO/OSb28z27q4aeQSfKzq8EwCPOdrzGskDdjyol+gl; domain=.yandex.ru; path=/; expires=Fri, 26 Dec 2036 05:56:19 GMT; SameSite=None; Secure
+set-cookie: pi=a4v4vvtKDNK29PcZxd4Rh5AbrcgmivAvYqvVrjQsnghbIdmoshi6wa5PewnCYEdceN2RHGlMCwMjiunoBA7Or2xouSU=; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=hFR1fimBHwnoQjns7K/xZc/XV9Px9KLX3ZNjp2XrLlnpLU9wewb3DGqpvfzNk1Mz1mN8zpqza95OPNFRXeawch4j/L8=; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=6909784211798523779; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=3450328311798523779; Path=/; Domain=.yandex.ru; Expires=Wed, 29 Dec 2027 05:56:19 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YIOXzdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 02 Feb 2028 05:56:19 GMT
+x-trace-id: 7b8b406a18f021b9bc12081354d81c5d
+x-robots-tag: noindex, nofollow
+Content-Length: 8711
+link: <https://yandex.ru/support/merchants/ru/recommendations>; rel="canonical"
+link: <https://yandex.ru/support/merchants/docs-api/public/v1/overview?project=common%2Fsupport-merchants&lang=ru&installation=external>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
 Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
 x-content-type-options: nosniff
 
-# Яндекс Товары Справка
-> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
-## Documentation
-- [Яндекс Товары](https://yandex.ru/support/merchants/ru/index.md)
-- [Что такое Яндекс Товары](https://yandex.ru/support/merchants/ru/about.md)
-- [Кнопка «Купить»](https://yandex.ru/support/merchants/ru/buy-button.md)
-- [Подключить кнопку на сайте](https://yandex.ru/support/merchants/ru/buy-button-site.md)
-- [Подключить универсальный чекаут продавцам без сайта](https://yandex.ru/support/merchants/ru/buy-button-seller-without-a-website.md)
-- [Товары с кнопкой Купить](https://yandex.ru/support/merchants/ru/checkout-analytics.md)
-- [На каких местах могут показываться товары в Поиске Яндекса](https://yandex.ru/support/merchants/ru/display.md)
-- [Рекомендации β](https://yandex.ru/support/merchants/ru/recommendations.md)
-- [Требования к интернет-магазинам](https://yandex.ru/support/merchants/ru/requirement.md)
-- [Как проверяются товары](https://yandex.ru/support/merchants/ru/quick-check.md)
-- [Как зарегистрироваться](https://yandex.ru/support/merchants/ru/connect/registration.md)
-- [Как подтвердить права на сайт](https://yandex.ru/support/merchants/ru/connect/right.md)
-- [Как добавить товары](https://yandex.ru/support/merchants/ru/product-add.md)
-- [Товарные фиды](https://yandex.ru/support/merchants/ru/connect/about-feed.md)
-- [Сформировать товарный фид](https://yandex.ru/support/merchants/ru/connect/form-feed.md)
-- [Подготовить информацию об ассортименте](https://yandex.ru/support/merchants/ru/connect/assortiment.md)
-- [Элементы, входящие в shop](https://yandex.ru/support/merchants/ru/elements/shop.md)
-- [categories](https://yandex.ru/support/merchants/ru/elements/categories.md)
-- [currencies](https://yandex.ru/support/merchants/ru/elements/currencies.md)
-- [delivery](https://yandex.ru/support/merchants/ru/elements/delivery.md)
-- [delivery-options](https://yandex.ru/support/merchants/ru/elements/delivery-options.md)
-- [name (shop)](https://yandex.ru/support/merchants/ru/elements/shop-name.md)
-- [Информация о товарах (offers, offer)](https://yandex.ru/support/merchants/ru/offer-general.md)
-- [Элементы внутри offer в упрощенном типе](https://yandex.ru/support/merchants/ru/offers.md)
-- [Все элементы, входящие в offer в произвольном типе](https://yandex.ru/support/merchants/ru/export/vendor-model.md)
-- [Атрибуты элемента offer](https://yandex.ru/support/merchants/ru/elements/attributes-offer.md)
-- [adult](https://yandex.ru/support/merchants/ru/elements/adult.md)
-- [delivery-options](https://yandex.ru/support/merchants/ru/elements/delivery-options.md)
-- [description](https://yandex.ru/support/merchants/ru/elements/description.md)
-- [name (offer)](https://yandex.ru/support/merchants/ru/elements/name.md)
-- [pickup](https://yandex.ru/support/merchants/ru/elements/pickup.md)
-- [pickup-options](https://yandex.ru/support/merchants/ru/elements/pickup-options.md)
-- [Цена при условии β](https://yandex.ru/support/merchants/ru/elements/price-pay-by.md)
-- [vendor, model, typePrefix](https://yandex.ru/support/merchants/ru/elements/vendor-name-model.md)
-- [Отображение товаров в объединенной карточке](https://yandex.ru/support/merchants/ru/card-rang-rules.md)
-- [Как добавить товар в объединенную карточку](https://yandex.ru/support/merchants/ru/card-add-product.md)
-- [Как поднять товар в карточке](https://yandex.ru/support/merchants/ru/card-raise.md)
-- [Рекомендации по формированию товарного фида](https://yandex.ru/support/merchants/ru/tips.md)
-- [Как передавать фиды для поддоменов](https://yandex.ru/support/merchants/ru/subdomain.md)
-- [Особенности фида Яндекс Товаров](https://yandex.ru/support/merchants/ru/features.md)
-- [Добавить фид в Яндекс Товары](https://yandex.ru/support/merchants/ru/connect/feed-load.md)
-- [Как передаются оферы с сайта](https://yandex.ru/support/merchants/ru/website-offers.md)
-- [Семантическая разметка страниц с товарами](https://yandex.ru/support/merchants/ru/microdata.md)
-- [Семантическая разметка страниц с каталогами](https://yandex.ru/support/merchants/ru/catalogs.md)
-- [Проверка микроразметки онлайн](https://yandex.ru/support/merchants/ru/microdata-online.md)
-- [Отчет по товарам с сайта](https://yandex.ru/support/merchants/ru/website-offers-report.md)
-- [Работа с ошибками](https://yandex.ru/support/merchants/ru/mistakes.md)
-- [Название магазина](https://yandex.ru/support/merchants/ru/merchant-name.md)
-- [Значок магазина](https://yandex.ru/support/merchants/ru/market-icon.md)
-- [Доставка](https://yandex.ru/support/merchants/ru/shop-delivery.md)
-- [Оплата](https://yandex.ru/support/merchants/ru/shop-payment.md)
-- [Официальный магазин бренда](https://yandex.ru/support/merchants/ru/market-official-icon.md)
-- [Интеграция персонализированного кешбэка](https://yandex.ru/support/merchants/ru/personal-cashback-integration.md)
-- [Интеграция персональных скидок](https://yandex.ru/support/merchants/ru/personal-discounts-integration.md)
-- [Персональные скидки от Алисы](https://yandex.ru/support/merchants/ru/discount-alice.md)
-- [Использование данных](https://yandex.ru/support/merchants/ru/additionals.md)
-- [Распродажи в Поиске](https://yandex.ru/support/merchants/ru/sales.md)
-- [Как удалить магазин](https://yandex.ru/support/merchants/ru/shop-delete.md)
-- [Видимость в Поиске](https://yandex.ru/support/merchants/ru/stat/search-stats.md)
-- [Средние показатели по рынку β](https://yandex.ru/support/merchants/ru/stat/market-averages.md)
-- [Аналитика](https://yandex.ru/support/merchants/ru/stat/analytics.md)
-- [Анализ цен β](https://yandex.ru/support/merchants/ru/stat/price-analytics.md)
-- [Отчеты](https://yandex.ru/support/merchants/ru/stat/reports.md)
-- [Рейтинг и отзывы](https://yandex.ru/support/merchants/ru/rating.md)
-- [Аналитика рейтинга и отзывов](https://yandex.ru/support/merchants/ru/stat/rating-analytics.md)
-- [Работа с отзывами](https://yandex.ru/support/merchants/ru/reviews.md)
-- [Тональность отзывов](https://yandex.ru/support/merchants/ru/stat/ton-review.md)
-- [Статус «Надёжный бизнес»](https://yandex.ru/support/merchants/ru/reliable-business.md)
-- [Настройка счетчика Яндекс Метрики](https://yandex.ru/support/merchants/ru/stat/settings.md)
-- [Настройка уведомлений в Telegram](https://yandex.ru/support/merchants/ru/settings/tg-notifications.md)
-- [API-ключи маркетплейсов](https://yandex.ru/support/merchants/ru/settings/marketplace-api-keys.md)
-- [Видеоинструкции](https://yandex.ru/support/merchants/ru/video-instructions.md)
-- [Получение OAuth-токена](https://yandex.ru/support/merchants/ru/api-feeds/oauth.md)
-- [Ошибки авторизации](https://yandex.ru/support/merchants/ru/api-feeds/errors.md)
-- [Общий пример работы с фидами](https://yandex.ru/support/merchants/ru/api-feeds/feeds.md)
-- [Список фидов](https://yandex.ru/support/merchants/ru/api-feeds/feeds-list.md)
-- [Асинхронное добавление одного фида](https://yandex.ru/support/merchants/ru/api-feeds/async-add.md)
-- [Получение статуса асинхронной загрузки](https://yandex.ru/support/merchants/ru/api-feeds/async-status.md)
-- [Асинхронное batch-добавление](https://yandex.ru/support/merchants/ru/api-feeds/add-feeds.md)
-- [Получение статуса асинхронного batch-добавления](https://yandex.ru/support/merchants/ru/api-feeds/batch-status.md)
-- [Удаление нескольких фидов](https://yandex.ru/support/merchants/ru/api-feeds/batch-delete.md)
-- [Регионы для загрузки фидов](https://yandex.ru/support/merchants/ru/api-feeds/region.md)
-- [Изменение регионов фида](https://yandex.ru/support/merchants/ru/api-feeds/change-region.md)
-- [API индекса цен](https://yandex.ru/support/merchants/ru/api-marketplaces/index.md)
-- [Список минимальных цен](https://yandex.ru/support/merchants/ru/api-marketplaces/offers-list.md)
-- [Уведомления с напоминанием о заказе](https://yandex.ru/support/merchants/ru/reminder-push.md)
-- [Решение проблем](https://yandex.ru/support/merchants/ru/troubleshooting.md)
 ---
-For more comprehensive documentation, see [llms-full.txt](https://yandex.ru/support/merchants/ru/llms-full.txt)
+metadata:
+ - name: generator
+ content: Diplodoc Platform v5.74.1
+ - property: title
+ content: Рекомендации
+ - property: description
+ content: В Справке Яндекс Товаров описано, как в личном кабинете посмотреть сводные данные по состоянию интернет-магазина и товарных предложений на поверхностях Поиска, а также советы по эффективной работе в кабинете.
+ - property: og:image
+ content: https://avatars.mds.yandex.net/get-lpc/1635340/efb10d62-32d0-4863-a8e0-8cc059de4713/orig
+alternate:
+ - https://yandex.ru/support/merchants/ru/recommendations.md
+ - href: https://yandex.ru/support/merchants/ru/recommendations.md
+ type: text/markdown
+ title: Markdown version
+ - href: https://yandex.ru/support/merchants/ru/llms.txt?revision=r22913052
+ rel: describedby
+---
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/support/merchants/docs-api/public/v1/overview?project=common%2Fsupport-merchants&lang=ru&installation=external).
+> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/support/merchants/ru/llms.txt?revision=r22913052
+# Рекомендации ^β^
+{% note alert "" %}
+Функция работает в тестовом режиме и может быть доступна не всем пользователям.
+{% endnote %}
+На странице **Рекомендации** в [личном кабинете](https://merchants.yandex.ru/welcome) Яндекс Товаров отображаются сводные данные по состоянию интернет-магазина и товарных предложений на поверхностях Поиска.
+На этой странице новые пользователи Яндекс Товаров, которые только начинают работать в кабинете, могут:
+* познакомиться с инструментами и возможностями личного кабинета;
+* посмотреть рекомендации, как эффективно начать работу с представлением своих товаров в Поиске.
+Пользователи, которые уже работают в кабинете, могут:
+* проанализировать, как товары их магазина представлены в Поиске, — за счет сводных данных по показам и кликам по всем [местам показа](https://yandex.ru/support/merchants/ru/display.md);
+* быстро исправить ошибки, из-за которых могут снижаться показы и клики в Поиске, — за счет уведомлений о критичных сбоях;
+* узнать о важных для магазина событиях (например, о появлении новых отзывов);
+* познакомиться с новыми возможностями и посмотреть советы по эффективной работе с кабинетом.
+{% note warning "" %}
+Выполнение рекомендаций не гарантирует рост показов или кликов на какое-либо значение. На представление в Поиске влияет множество факторов. Следование советам может повысить для ваших товаров вероятность показаться в Поиске и получить клики.
+{% endnote %}
+Страница **Рекомендации** условно разделена на две части — рекомендации и аналитику.
+![recommendations](_image/new-new-recommendations.png =800x){.border-yes}
+## Рекомендации {#recom}
+В левой части страницы обычно отображается блок с индивидуальными рекомендациями для конкретного интернет-магазина.
+Рекомендации и советы отличаются по цветам — в зависимости от важности их выполнения:
+* ![red](_assets/red.svg) красный — критичные ошибки, которые влияют на представление товаров в Поиске. Например, блокировка фида. Такие рекомендации отображаются в верхней части страницы;
+* ![orange](_assets/orange.svg) оранжевый — ошибки, которые могут повлиять на отображение товаров, или советы по эффективной работе в кабинете. Например, рекомендации исправить некритичные ошибки в фидах или проверить новые отзывы и ответить на них;
+* ![blue](_assets/blue.svg) синий — рекомендации по дополнительным настройкам. Значком ![blue-new](_assets/blue-new.svg) отмечены сообщения о новых инструментах и возможностях, которых раньше не было в кабинете.
+Для каждой рекомендации указано, на какой аспект может положительно повлиять ее выполнение:
+* **Показы** — выполнение рекомендаций может повысить показы товаров интернет-магазина;
+* **Клики** — выполнение рекомендаций может повысить клики на товары интернет-магазина;
+* **Кабинет** — выполнение рекомендаций может сделать работу в кабинете более эффективной.
+Для одной рекомендации может быть указано несколько аспектов.
+Рекомендации исчезнут со страницы:
+* автоматически, когда вы выполните их. Например, заполните способы доставки в разделе **Магазин**;
+* через некоторое время, когда данные о ваших действиях обновятся. Например, при ответе на новые отзывы. Для подобных рекомендаций будет отображаться дата, когда совет появился на странице.
+Если рекомендация не подходит для вашего магазина, вы можете скрыть ее из списка, нажав соответствующую кнопку (например, **Больше не показывать**, **Скрыть** и т.п.).
+## Сводная аналитика {#stat}
+В правой части страницы отображаются:
+* сводные данные по показам и кликам — по всем регионам и по всем местам показа в Поиске;
+* количество показанных уникальных страниц в виде графика.
+Статистика выводится за неделю — последние 7 дней из данных, которые доступны на странице [**Видимость в Поиске**](https://yandex.ru/support/merchants/ru/stat/search-stats.md).
+Вы можете сравнить показатели с предыдущей неделей — включите опцию **Сравнить с прошлым периодом**.
+Чтобы перейти к подробной аналитике, нажмите **Видимость в Поиске**.
+ Написать в службу поддержки
 
 ССЫЛКИ:
+../troubleshooting.html
