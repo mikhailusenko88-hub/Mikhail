@@ -1,0 +1,263 @@
+{
+ "ok": true,
+ "notes": [
+  "голоса почти не различаются: Рон и Филя"
+ ],
+ "file": {
+  "mb": 371.6,
+  "dur": 538.29,
+  "video": "h264",
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": "aac",
+  "hz": 44100,
+  "ch": "mono",
+  "plan_dur": 537.79,
+  "dur_ok": true
+ },
+ "sheets": {
+  "step": 6,
+  "files": [
+   "list_01.jpg",
+   "list_02.jpg",
+   "list_03.jpg"
+  ]
+ },
+ "frames": {
+  "checked": 538,
+  "dark_sec": [],
+  "still_from_sec": [],
+  "mean_brightness": 165.7
+ },
+ "kadry": 24,
+ "audio": {
+  "lufs": -15.2,
+  "lra": 3.4,
+  "peak_db": -1.0,
+  "silences": []
+ },
+ "words_second_pass": 1,
+ "words": {
+  "pct": 97.6,
+  "lines": 142,
+  "by_hero": {
+   "Рон": 98.1,
+   "Пик": 95.7,
+   "Топа": 99.3,
+   "Филя": 98.9,
+   "Барсик": 97.5
+  },
+  "worst": [
+   {
+    "t": 268.757,
+    "name": "Пик",
+    "text": "Вот наш фонарик. Посветим сначала на сосульку!",
+    "ok": 1,
+    "n": 7,
+    "miss": [
+     "наш",
+     "фонарик",
+     "посветим",
+     "сначала",
+     "на",
+     "сосульку"
+    ],
+    "heard": "вот"
+   }
+  ]
+ },
+ "voices": {
+  "Барсик": {
+   "f0": 225.0,
+   "range_st": 5.4,
+   "hnr": 13.4,
+   "jitter": 2.2,
+   "shimmer": 8.6,
+   "F1": 469.0,
+   "F2": 1989.0,
+   "F3": 3199.0,
+   "bright": -13.5,
+   "air": -14.6,
+   "cog": 645.0,
+   "rate": 4.7,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "подросток/женский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 97.5
+  },
+  "Пик": {
+   "f0": 360.0,
+   "range_st": 8.2,
+   "hnr": 13.9,
+   "jitter": 1.7,
+   "shimmer": 8.6,
+   "F1": 629.0,
+   "F2": 1994.0,
+   "F3": 3142.0,
+   "bright": -14.9,
+   "air": -17.9,
+   "cog": 976.0,
+   "rate": 5.0,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "мультяшно-детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 95.7
+  },
+  "Рон": {
+   "f0": 283.0,
+   "range_st": 7.6,
+   "hnr": 13.1,
+   "jitter": 2.0,
+   "shimmer": 8.1,
+   "F1": 495.0,
+   "F2": 1979.0,
+   "F3": 3629.0,
+   "bright": -12.9,
+   "air": -13.0,
+   "cog": 973.0,
+   "rate": 4.9,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.1
+  },
+  "Топа": {
+   "f0": 161.0,
+   "range_st": 5.1,
+   "hnr": 12.1,
+   "jitter": 2.4,
+   "shimmer": 9.9,
+   "F1": 481.0,
+   "F2": 1972.0,
+   "F3": 3391.0,
+   "bright": -16.7,
+   "air": -23.6,
+   "cog": 557.0,
+   "rate": 4.0,
+   "voiced": 0.5,
+   "n": 5,
+   "age": "взрослый",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 99.3
+  },
+  "Филя": {
+   "f0": 297.0,
+   "range_st": 5.4,
+   "hnr": 15.1,
+   "jitter": 1.9,
+   "shimmer": 8.6,
+   "F1": 520.0,
+   "F2": 2045.0,
+   "F3": 3285.0,
+   "bright": -14.9,
+   "air": -21.1,
+   "cog": 705.0,
+   "rate": 4.4,
+   "voiced": 0.6,
+   "n": 5,
+   "age": "детский",
+   "pleasant": 5.0,
+   "why": [],
+   "clear_pct": 98.9
+  }
+ },
+ "voices_close": [
+  [
+   "Рон",
+   "Филя",
+   0.8
+  ]
+ ],
+ "vnutri": [],
+ "kraj": {
+  "shots": 61,
+  "bad": 0,
+  "bad_sec": 0,
+  "tot_sec": 232,
+  "list": []
+ },
+ "glaza": {
+  "tot": {
+   "Барсик": 4.9,
+   "Рон": 4.2,
+   "Топа": 6.3,
+   "Пик": 2.8,
+   "Филя": 3.5
+  },
+  "son": {},
+  "long": []
+ },
+ "lezhit": [],
+ "build": {
+  "ok": true,
+  "err": null,
+  "total_sec": 4622,
+  "mode": "как в кино",
+  "gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
+  "card": {
+   "status": "built",
+   "dur": 537.7862727272727,
+   "video": "video/Кот Барсик - 89. Снег белый!.mp4",
+   "voiceFb": 0,
+   "made": {
+    "app": "студия",
+    "ver": "dfbb2e3",
+    "intro": "after",
+    "open": "new",
+    "q": "hq",
+    "at": 21.4,
+    "text": "заставка: после завязки · начало: новое · качество: как в кино · 1920×1080 25 к/с"
+   },
+   "perf": {
+    "r": 9,
+    "e": 132,
+    "b": 3,
+    "w": 1,
+    "n": 13440,
+    "at": 13440,
+    "pipe": true
+   }
+  },
+  "stat": {
+   "tts": 3,
+   "ttsFail": 0,
+   "voice": 162,
+   "voiceFail": 0,
+   "voiceSec": 94,
+   "ttsSec": 1,
+   "frames": 14045,
+   "dialogs": [],
+   "errors": [],
+   "stages": [],
+   "lufs_in": -24.3,
+   "lufs_out": -15.2,
+   "gain_db": 9.9
+  },
+  "start": {
+   "ok": true,
+   "series": "Кот Барсик",
+   "episode": 89,
+   "title": "Снег белый?!",
+   "scenes": 8,
+   "errors": [],
+   "unknownWords": [],
+   "unknownObjects": [],
+   "unknownNames": [],
+   "probe": [
+    "Филя: {\"speaker\":\"ru_alfia\",\"F\":1.2,\"P\":1.4,\"R\":1.1,\"laugh\":\"F16\",\"vow\":\"и\"}",
+    "Топа: {\"speaker\":\"ru_miyau\",\"R\":1.15,\"F\":1.12,\"P\":1.4,\"laugh\":\"B5\"}",
+    "Рон: {\"speaker\":\"svoy_ron\",\"F\":1.1,\"P\":1.1,\"R\":1.7,\"T\":1.12,\"vend\":1.7,\"gap\":0.25,\"qrise\":3,\"laugh\":\"F16\"}",
+    "Барсик: {\"speaker\":\"svoy_barsik\",\"F\":1.09,\"P\":1.1,\"R\":0.9,\"T\":1.12,\"gap\":0.3,\"qrise\":3}",
+    "Пик: {\"speaker\":\"svoy_pik\",\"F\":1.38,\"P\":1.7,\"R\":1.2,\"T\":1.33,\"qrise\":3}"
+   ]
+  }
+ }
+}
