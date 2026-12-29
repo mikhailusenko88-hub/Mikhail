@@ -1,3 +1,3 @@
-# 2026-12-28 21:55 МСК — bricks: камера ближе (кирпичики крупнее на телефоне), жилки камня темнее; пластик как pbr1
-pbr4 py=fit2.py mode=bricks per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,196 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.66 ty0=-0.06
-pbr5 py=fit2.py mode=bricks per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,196 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.74 ty0=-0.05
+# 2026-12-29 09:45 МСК — кирпичики-сердце: shape=heart (46 кирпичиков, радуга по рядам), шаг 0.125, шаг дыр pitch=HD+0.15; две дистанции камеры
+php1 py=fit2.py mode=bricks shape=heart step=0.125 pitch=0.39 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,120,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.66 ty0=-0.06
+php2 py=fit2.py mode=bricks shape=heart step=0.125 pitch=0.39 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,120,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.76 ty0=-0.05
