@@ -1400,6 +1400,82 @@ elif N == '88':   # 28.12.2026 «у вещи — шествие» (С Рожде
              dict(name='Рон', im=spr('Рон', 'left_cheer_0_9'), cx=float(os.environ.get('V6_RX', .57)), bottom=1.04, h=float(os.environ.get('V6_RH', .72)), dx=.04, dy=.03, minh=.86, rot=3),
              dict(name='Барсик', im=barsik(), cx=float(os.environ.get('V6_TX', .84)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .88)), dx=.04, dy=.03, minh=.86, rot=-2, ff=.5)]
     order = ['OBJ', 'Топа', 'Рон', 'Барсик']; rim = (255, 212, 170); rk = .55; SPX = (SX, SY)
+elif N == '89':   # 29.12.2026 «находка» (Снег белый?!, 08.01): розово-золотое зимнее утро; с заснеженного карниза свисает огромная прозрачная сосулька в золотом сиянии (сквозь неё виден фон), рядом сияющий снежок из крошечных льдинок; Рон крупно справа удивлён и тянется к ним, Барсик слева смеётся; надпись во всю ширину. Запуск: python3 v6.py 89 el/89 out/89.jpg
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 89', os.environ.get('V6_LINES', 'СНЕГ БЕЛЫЙ?!').split('|'), float(os.environ.get('V6_MW', .80)), int(os.environ.get('V6_BASE', 122)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_day', 'winter_evening') if has(k)), zoom=(0.50, 0.36, 1.28), sky=False, sun=None, blur=2.6)
+    sky(cv, [(34, 46, 160), (84, 84, 200), (176, 110, 196), (255, 150, 140), (255, 206, 120)], h0=.62, a0=255)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — сиренево-голубой, не белое на белом
+    for y in range(int(BH * .50), BH, 3): t = (y - BH * .50) / (BH * .50); d.rectangle([0, y, BW, y + 3], fill=(120, 96, 200, int(85 + 70 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    IX, IY0, IY1, IW = float(os.environ.get('V6_IX', .435)), -.02, float(os.environ.get('V6_IY', .745)), float(os.environ.get('V6_IW', .094))   # ось, верх, кончик, полуширина сосульки
+    KX, KY, KH = float(os.environ.get('V6_KX', .605)), float(os.environ.get('V6_KY', .735)), float(os.environ.get('V6_KH', .35))   # снежок: центр, низ, высота
+    glow(cv, IX, .34, .36, col=(255, 190, 80), a=200, soft=48); glow(cv, IX, .34, .20, col=(255, 236, 160), a=215, soft=30)
+    glow(cv, KX, KY - KH * .5, .27, col=(150, 205, 255), a=215, soft=36); glow(cv, KX, KY - KH * .5, .19, col=(255, 255, 250), a=240, soft=24)
+    obj = A.layer()
+    def side(sg):   # край сосульки: наплывы и сужение к кончику
+        pts = []
+        for i in range(121):
+            u = i / 120; y = IY0 + (IY1 - IY0) * u
+            w = IW * (1 - u) ** .78 * (1 + .13 * math.sin(u * 27 + sg * 1.3) * (1 - u * .5)) + .0045
+            x = IX + .012 * math.sin(u * 4.2) + sg * w; pts.append((BW * x, BH * y))
+        return pts
+    ice = side(-1) + side(1)[::-1]
+    M = Image.new('L', (BW, BH), 0); ImageDraw.Draw(M).polygon(ice, fill=255)
+    # сквозь лёд виден фон — сдвинутый и увеличенный (преломление), чуть голубой
+    bg_ = cv.convert('RGB'); ref = bg_.resize((int(BW * 1.22), int(BH * 1.08)), Image.LANCZOS).crop((int(BW * .16), int(BH * .05), int(BW * .16) + BW, int(BH * .05) + BH))
+    ref = ImageEnhance.Brightness(ref).enhance(1.28); ref = Image.blend(ref, Image.new('RGB', ref.size, (170, 235, 255)), .22)
+    body = ref.convert('RGBA'); body.putalpha(M); obj.alpha_composite(body)
+    def inside(layer, blur):   # слой только внутри льда
+        layer = layer.filter(ImageFilter.GaussianBlur(blur * S)); layer.putalpha(ImageChops.multiply(layer.split()[3], M)); obj.alpha_composite(layer)
+    L = A.layer(); ImageDraw.Draw(L).line(side(-1), fill=(40, 130, 232, 225), width=int(26 * S), joint='curve'); inside(L, 8)   # толща у краёв — гуще
+    L = A.layer(); ImageDraw.Draw(L).line(side(1), fill=(70, 160, 245, 225), width=int(30 * S), joint='curve'); inside(L, 9)
+    def stripe(k, u0, u1, w, col, sg=-1):
+        e = side(sg); c = side(-sg); pts = []
+        for i in range(int(u0 * 120), int(u1 * 120)): pts.append((e[i][0] + (c[i][0] - e[i][0]) * k, e[i][1]))
+        L = A.layer(); ImageDraw.Draw(L).line(pts, fill=col, width=int(w * S), joint='curve'); inside(L, 1.5)
+    stripe(.22, .08, .62, 17, (255, 255, 255, 245)); stripe(.20, .66, .80, 9, (255, 255, 255, 235)); stripe(.40, .12, .40, 5, (255, 255, 255, 215)); stripe(.16, .10, .55, 8, (255, 232, 150, 220), sg=1)
+    d = ImageDraw.Draw(obj); d.line(ice + [ice[0]], fill=(22, 46, 130, 255), width=int(6 * S), joint='curve')
+    d.line(side(-1)[8:112], fill=(230, 250, 255, 255), width=int(2.5 * S), joint='curve')
+    # заснеженный карниз, с него свисают сосульки
+    for (x, y1, w) in ((IX - .115, .185, .020), (IX + .112, .225, .022), (IX + .150, .135, .014)):
+        p = [(BW * (x - w), BH * .03), (BW * (x + w), BH * .03), (BW * (x + .002), BH * y1)]
+        d.polygon(p, fill=(185, 232, 255, 225)); d.line(p + [p[0]], fill=(36, 70, 160, 255), width=int(3.5 * S), joint='curve'); d.line([(BW * (x - w * .4), BH * .05), (BW * (x - w * .05), BH * (y1 * .72))], fill=(255, 255, 255, 250), width=int(4 * S))
+    for (col, ex, y0_, y1_) in (((74, 34, 30, 255), 6, .0, .122), ((150, 84, 52, 255), 0, .0, .122), ((204, 130, 80, 255), 0, .094, .106)):   # деревянный край крыши — иначе снег читается как облако
+        d.rounded_rectangle([BW * (IX - .190) - ex * S, BH * y0_ - ex * S, BW * (IX + .190) + ex * S, BH * y1_ + ex * S], radius=int(14 * S), fill=col)
+    C = [(IX - .165 + .033 * i, .028 + .018 * math.sin(i * 2.1), .050 + .016 * math.sin(i * 1.7 + 1) + (.008 if 3 <= i <= 7 else 0)) for i in range(11)]
+    for (col, ex, dy) in (((66, 66, 160, 255), 6 * S, 0), ((196, 206, 250, 255), 0, 0), ((255, 255, 255, 255), -9 * S, -.010)):
+        for (x, y, r) in C: rr = r * BH + ex; d.ellipse([x * BW - rr, (y + dy) * BH - rr, x * BW + rr, (y + dy) * BH + rr], fill=col)
+    # снежок: белоснежный, с голубой тенью и крошечными льдинками
+    S_ = A.layer(); paste_h(S_, os.path.join(el, 'v_snowball.png'), KH, KX, KY, bri=1.10, sat=1.0, con=1.0)
+    sm = S_.split()[3]; rr = KH * BH / 2; cx_, cy_ = KX * BW, KY * BH - rr
+    d.ellipse([cx_ - rr - 5 * S, cy_ - rr - 5 * S, cx_ + rr + 5 * S, cy_ + rr + 5 * S], fill=(74, 88, 186, 255)); obj.alpha_composite(S_)
+    L = A.layer(); dl = ImageDraw.Draw(L); dl.ellipse([cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr], fill=(120, 150, 240, 190)); dl.ellipse([cx_ - rr * 1.18, cy_ - rr * 1.30, cx_ + rr * .84, cy_ + rr * .68], fill=(0, 0, 0, 0))
+    L = L.filter(ImageFilter.GaussianBlur(14 * S)); L.putalpha(ImageChops.multiply(L.split()[3], sm)); obj.alpha_composite(L)
+    d = ImageDraw.Draw(obj)
+    R_ = A.layer(); dr = ImageDraw.Draw(R_)   # снежок сияет: лучи во все стороны — свет отскакивает
+    for k in range(14):
+        a_ = math.tau * k / 14 + .1; r0, r1 = rr * 1.10, rr * (1.62 if k % 2 == 0 else 1.38); w = rr * .07
+        p0 = (cx_ + math.cos(a_) * r0, cy_ + math.sin(a_) * r0); p1 = (cx_ + math.cos(a_) * r1, cy_ + math.sin(a_) * r1)
+        dr.polygon([(p0[0] - math.sin(a_) * w, p0[1] + math.cos(a_) * w), p1, (p0[0] + math.sin(a_) * w, p0[1] - math.cos(a_) * w)], fill=(255, 250, 205, 255))
+    cv.alpha_composite(R_.filter(ImageFilter.GaussianBlur(4 * S))); cv.alpha_composite(R_.filter(ImageFilter.GaussianBlur(1 * S)))
+    def lyd(x, y, r, col, w):   # шестилучевая льдинка
+        for k in range(3):
+            a_ = math.pi * k / 3 + .25; d.line([(x - math.cos(a_) * r, y - math.sin(a_) * r), (x + math.cos(a_) * r, y + math.sin(a_) * r)], fill=col, width=int(w * S))
+    for (u, v, q) in ((-.30, -.38, .17), (.24, -.12, .14), (-.40, .18, .12), (.02, .30, .18), (.48, .28, .11), (.22, -.55, .10), (-.05, -.10, .09)):
+        lyd(cx_ + u * rr, cy_ + v * rr, q * rr, (92, 160, 245, 255), 5); lyd(cx_ + u * rr, cy_ + v * rr, q * rr * .55, (255, 255, 255, 255), 2.5)
+    def zv(x, y, s, col):   # радужная искорка
+        px, py = x * BW, y * BH; s *= BH; P = [(px + (s if k % 2 == 0 else s * .22) * math.sin(math.pi * k / 4), py - (s if k % 2 == 0 else s * .22) * math.cos(math.pi * k / 4)) for k in range(8)]
+        G_ = A.layer(); ImageDraw.Draw(G_).ellipse([px - s, py - s, px + s, py + s], fill=col + (170,)); obj.alpha_composite(G_.filter(ImageFilter.GaussianBlur(8 * S)))
+        dd = ImageDraw.Draw(obj); dd.polygon(P, fill=col + (255,)); dd.ellipse([px - s * .17, py - s * .17, px + s * .17, py + s * .17], fill=(255, 255, 255, 255))
+    for (x, y, s, c) in ((IX - .078, .21, .040, (255, 110, 120)), (IX + .082, .30, .050, (255, 225, 80)), (IX - .062, .43, .032, (110, 240, 150)), (IX + .052, .53, .030, (110, 210, 255)), (IX - .030, .66, .026, (230, 140, 255)),
+                         (KX - .075, KY - KH * .98, .038, (255, 255, 235)), (KX + .085, KY - KH * .86, .030, (255, 225, 80)), (KX + .012, KY - KH * 1.20, .024, (255, 255, 255))): zv(x, y, s, c)
+    def ron():   # удивлённый Рон из элементов серии (тянется лапой влево)
+        im = yarko.defringe(yarko.pop(sprite(os.path.join(el, 'g2_Рон_udiv.png'), tk=0), bri=1.07, sat=1.20, con=1.08), 2)
+        return im.transpose(Image.FLIP_LEFT_RIGHT)
+    items = [dict(name='Рон', im=ron(), cx=float(os.environ.get('V6_RX', .825)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .90)), dx=.04, dy=.03, minh=.90, rot=3),
+             dict(name='Барсик', im=barsik(flip=True), cx=float(os.environ.get('V6_TX', .175)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .83)), dx=.04, dy=.04, minh=.90, rot=2, ff=.5)]
+    order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 214, 170); rk = .55; SPX = (KX + .03, KY - KH * .8)
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
