@@ -60,3 +60,4 @@
 | 2026-12-28 | 2 | №60 | hi_p_homework | https://youtube.com/shorts/H9ClFDBp-HY | public |
 | 2026-12-28 | 3 | №61 | hi_sw_haathi | https://youtube.com/shorts/8O4lLgQeuFo | public |
 | 2026-12-29 | 1 | №62 | hi_f_shopping | https://youtube.com/shorts/hrcTB2ky76I | public |
+| 2026-12-29 | 2 | №63 | hi_p_wifi_padhai | https://youtube.com/shorts/uwP5sgXQVIs | public |
