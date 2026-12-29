@@ -1,26 +1,31 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-28 22:34 UTC
+Проверено: 2026-12-29 06:14 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
+- RSS: попыток 5, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-28 21:14 · 569 просм. · Mom found my sister's hair on the floor 😳 | Funniest Texting Fails #shorts · NILe7cflWGc
-- 2026-12-28 10:51 · 312 просм. · Mom texted: "If my phone dies, don't panic" 😅 | Funniest Texting Fails #shorts · yqXPcev2DuE
-- 2026-12-28 01:10 · 803 просм. · 'I was in math all day' — math was cancelled 💀 | Funniest Texting Fails #shorts · IGTnDD1lcQg
-- 2026-12-27 21:21 · 223 просм. · Mom picked me up from the airport… a day early 😂 | Funniest Texting Fails #shorts · PNcO9OKdeoA
-- 2026-12-27 10:51 · 781 просм. · Who ate the bake sale cookies? Mom has footage 😂 | Funniest Texting Fails #shorts · qlDNRxyKR9w
-- 2026-12-27 00:53 · 912 просм. · "Can I go to a party Friday?" Mom found out WHERE 😳 | Funniest Texting Fails #shorts · rB3aTWgAbos
-- 2026-12-26 21:21 · 2548 просм. · 'Already sleeping' — Mom: sleeping people don't type 💀 | Funniest Texting Fails #shorts · J3dC5abVhYk
-- 2026-12-26 10:51 · 1970 просм. · I got a job in New York… Dad did the math 💀 | Funniest Texting Fails #shorts · OWZlprNBoHg
-- 2026-12-26 01:15 · 10 просм. · Bro Was Too Sick For School… Until Mom Said THIS 😂 | Funniest Texting Fails #shorts · 4ZvaRmHMpSc
-- 2026-12-25 21:21 · 3197 просм. · Bro Was “Studying At Emma's”… Then Emma Posted A Photo 💀😂 | Funniest Texting Fails #shorts · fGmnA0BehvQ
-- 2026-12-25 10:51 · 2678 просм. · Dad Sent Bro $50 For Lunch… Or Did He? 💀😂 | Funniest Texting Fails #shorts · I1l39kjCKZo
-- 2026-12-25 01:23 · 10018 просм. · Bro Got 95 On His Test… Then Mom Flipped The Photo 💀😂 | Funniest Texting Fails #shorts · VDFdDqLqFm8
-- 2026-12-24 21:21 · 1330 просм. · Bro Said A Friend Gave Him $200 Sneakers… The Friend Was Visa 💀😂 | Funniest Texting Fails #shorts · eiGss5RPFLQ
-- 2026-12-24 10:51 · 296 просм. · “That wasn't a no” 💀😂 | Funniest Texting Fails #shorts · 80BGYOo6xUY
-- 2026-12-24 01:26 · 3389 просм. · Bro Said He Was At The Door… Mom Was Standing At It 💀😂 | Funniest Texting Fails #shorts · qUHocx9PEbI
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 30 шт., HTTP 200
+- 3 нед. назад · ? ·  · Brazil vs Indonesia vs Mexico 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #17 · LnX0UVPeMAo
+- 4 нед. назад · ? ·  · GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race · nyzNyN9CITY
+- 4 нед. назад · ? ·  · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
+- 1 мес. назад · ? ·  · Germany vs Korea vs Pakistan 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #43 · N2O-k9tb6sU
+- 1 мес. назад · ? ·  · USA vs Indonesia vs Germany 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #23 · EVCXBjTSO-k
+- 1 мес. назад · ? ·  · MEGA TRACK 🔥 Russia vs Türkiye vs Poland… 7 of 24 Lose a Life | Country Marble Race #22 · 0OizaWNrguU
+- 1 мес. назад · ? ·  · India vs Saudi Arabia vs Guatemala… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #21 · z25qiEHcZEo
+- 1 мес. назад · ? ·  · France vs Pakistan vs Italy ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #20 · OHjscgPCoE0
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Mexico vs UK vs Nigeria | Country Marble Survival #19 · Irmkldu-qyI
+- 1 мес. назад · ? ·  · Vietnam vs Spain vs Argentina… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #18 · D2uhvl_bFqg
+- 1 мес. назад · ? ·  · Brazil vs Ukraine vs Myanmar ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #17 · 4Gd_lxP6x0U
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Thailand vs Poland vs Malaysia | Country Marble Survival #16 · y48he5TuhAA
+- 1 мес. назад · ? ·  · Indonesia vs Türkiye vs Saudi Arabia… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #15 · gLHFY4oVj9s
+- 1 мес. назад · ? ·  · Thailand vs Korea vs Algeria ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #14 · wBim2xVGDhw
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ India vs Spain vs Colombia | Country Marble Survival #13 · xs-nnApDH_U
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Grandpa tried to FaceTime me… now he's famous 😂 | Funniest Texting Fails #shorts · HImh9KvgecM
 - ? · Mom found my sister's hair on the floor 😳 | Funniest Texting Fails #shorts · NILe7cflWGc
 - ? · Mom texted: "If my phone dies, don't panic" 😅 | Funniest Texting Fails #shorts · yqXPcev2DuE
 - ? · 'I was in math all day' — math was cancelled 💀 | Funniest Texting Fails #shorts · IGTnDD1lcQg
@@ -50,4 +55,3 @@
 - ? · 'I'm in bed, Mom' — the doorbell camera disagreed 😳 #shorts · m27u-71dwW4
 - ? · Borrowed Dad's car for '10 minutes'… 340 miles 💀 #shorts · nGDbmQqQj6U
 - ? · My son found the best calculator 😂 #shorts · o_KtDHkmv7Q
-- ? · 'Studying for finals' — Dad checked my Xbox 💀 #shorts · Z81l8eZpebw

@@ -1,24 +1,24 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-28 22:34 UTC
+Проверено: 2026-12-29 06:14 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-28 09:07 · 38276 просм. · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM
-- 2026-12-27 12:21 · 14396 просм. · 8 Glass Ornaments Drop Into the Box… Perfect Fit Every Time 🎄 #satisfying #shorts · a4iNMuTxU4k
-- 2026-12-26 14:47 · 43459 просм. · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
-- 2026-12-25 18:35 · 924 просм. · These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shorts · Xqjw0CEvk2s
-- 2026-12-25 11:26 · 31679 просм. · 6 Christmas Gifts Drop In… Perfect Fit Every Time 🎁 #satisfying #shorts · tpi4CIMsYwQ
-- 2026-12-24 19:37 · 11115 просм. · What's Inside This Glass Gift? 🎁 Wait for the Last Note… #merrychristmas #shorts · uOXAz_7U6OI
-- 2026-12-24 13:18 · 8450 просм. · Cutting Glass Fruit to Carol of the Bells 🔔🍊 Which One Sounds Best? #asmr #shorts · 6x8hJTrUQzo
+- 2026-12-28 09:07 · 40707 просм. · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM
+- 2026-12-27 12:21 · 15128 просм. · 8 Glass Ornaments Drop Into the Box… Perfect Fit Every Time 🎄 #satisfying #shorts · a4iNMuTxU4k
+- 2026-12-26 14:47 · 43544 просм. · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
+- 2026-12-25 18:35 · 935 просм. · These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shorts · Xqjw0CEvk2s
+- 2026-12-25 11:26 · 31714 просм. · 6 Christmas Gifts Drop In… Perfect Fit Every Time 🎁 #satisfying #shorts · tpi4CIMsYwQ
+- 2026-12-24 19:37 · 11139 просм. · What's Inside This Glass Gift? 🎁 Wait for the Last Note… #merrychristmas #shorts · uOXAz_7U6OI
+- 2026-12-24 13:18 · 8451 просм. · Cutting Glass Fruit to Carol of the Bells 🔔🍊 Which One Sounds Best? #asmr #shorts · 6x8hJTrUQzo
 - 2026-12-23 17:56 · 11893 просм. · Which Sound Is the Most Satisfying? 1, 2, 3 or 4? 🔊 #shorts · VFF36gBeGfQ
-- 2026-12-23 10:15 · 9973 просм. · Guess Who These Broken Ornaments Rebuild Into… Wait for the Last Note! 🤔 #shorts · p1TqDp4XQhg
+- 2026-12-23 10:15 · 9972 просм. · Guess Who These Broken Ornaments Rebuild Into… Wait for the Last Note! 🤔 #shorts · p1TqDp4XQhg
 - 2026-12-22 17:42 · 13687 просм. · Every Note of Jingle Bells Rebuilds This Puppy in Reindeer Antlers… 🐶🦌 #shorts · l8GPhwplCmA
-- 2026-12-21 18:45 · 72409 просм. · Every Note of Jingle Bells Decorates This Christmas Tree… Wait for the Lights 🎄✨ #shorts · ckjZ4csSaPU
-- 2026-12-21 13:02 · 51613 просм. · Every Note of Jingle Bells Breaks a Piece of This Polar Bear… Watch His Scarf on HEY! 🐻‍❄️ #shorts · mgFmkf752as
-- 2026-12-20 17:28 · 66985 просм. · Every Note of Jingle Bells Rebuilds This Ginger Cat in a Santa Hat… 🐱🎅 #shorts · rM0hmaXpFb8
-- 2026-12-19 23:07 · 51000 просм. · Every Note of Carol of the Bells Breaks a Piece of This Golden Bell… 🔔 #shorts · RZTca6DZWM8
-- 2026-12-19 08:17 · 197243 просм. · Every Note of Jingle Bells Breaks a Piece of Santa… Wait for HO-HO-HO 🎅 #shorts · TKHFRu41_6s
+- 2026-12-21 18:45 · 72454 просм. · Every Note of Jingle Bells Decorates This Christmas Tree… Wait for the Lights 🎄✨ #shorts · ckjZ4csSaPU
+- 2026-12-21 13:02 · 51739 просм. · Every Note of Jingle Bells Breaks a Piece of This Polar Bear… Watch His Scarf on HEY! 🐻‍❄️ #shorts · mgFmkf752as
+- 2026-12-20 17:28 · 67019 просм. · Every Note of Jingle Bells Rebuilds This Ginger Cat in a Santa Hat… 🐱🎅 #shorts · rM0hmaXpFb8
+- 2026-12-19 23:07 · 51025 просм. · Every Note of Carol of the Bells Breaks a Piece of This Golden Bell… 🔔 #shorts · RZTca6DZWM8
+- 2026-12-19 08:17 · 197318 просм. · Every Note of Jingle Bells Breaks a Piece of Santa… Wait for HO-HO-HO 🎅 #shorts · TKHFRu41_6s
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM

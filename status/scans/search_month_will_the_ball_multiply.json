@@ -2,68 +2,42 @@
  "spec": "search-month:will the ball multiply",
  "url": "https://www.youtube.com/results?search_query=will%20the%20ball%20multiply&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-28 07:04 UTC",
+ "checked": "2026-12-29 06:14 UTC",
  "header": "",
  "items": [
   {
    "id": "CzN0lC8f1W0",
    "kind": "short",
    "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #simulation",
-   "views": 1919,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ASMR Ball Simulations",
-   "handle": "@ASMRBallSimulations",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-27T15:30:07+00:00",
-   "channel_subs": null,
-   "age_h": 15.574386384444445,
-   "per_day": 2957,
-   "tags": [
-    "#asmr",
-    "#bouncingball",
-    "#physics",
-    "#satisfyingvideos",
-    "#simulation"
-   ]
-  },
-  {
-   "id": "q9skRpkjgN4",
-   "kind": "short",
-   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #relaxing #simulation",
-   "views": 52175,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ASMR Ball Simulations",
-   "handle": "@ASMRBallSimulations",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-25T16:24:54+00:00",
-   "channel_subs": null,
-   "age_h": 62.661330828888886,
-   "per_day": 19983,
-   "tags": [
-    "#asmr",
-    "#bouncingball",
-    "#physics",
-    "#relaxing",
-    "#satisfyingvideos",
-    "#simulation"
-   ]
-  },
-  {
-   "id": "8aFJtJddl50",
-   "kind": "short",
-   "title": "Will The Ball Multiply? 💀",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Youtube Short Videos",
-   "handle": "@Ytshortvideos-d9y",
+   "channel": "ASMR Ball Simulations",
+   "handle": "@ASMRBallSimulations",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#asmr",
+    "#bouncingball",
+    "#physics",
+    "#satisfyingvideos",
+    "#simulation"
+   ]
+  },
+  {
+   "id": "GKyWIGqdTSU",
+   "kind": "short",
+   "title": "Every Bounce Makes 2 More Balls… Will the Triangle Fill Up? 🔺⚪",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Infinite Labs",
+   "handle": "@infinitelabss",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -72,44 +46,61 @@
    "tags": []
   },
   {
-   "id": "x8KRkR3XcIA",
+   "id": "811PZ8Arq9g",
    "kind": "short",
-   "title": "Will the Ball Multiply? 1 Ball, 5 Tokens, 1 Circle to Fill 🤯 #simulation #satisfying #shorts",
-   "views": null,
+   "title": "How many balls before it bursts? 💥 #shorts",
+   "views": 1221,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "GravityPop",
-   "handle": "@GravityPop-y9f",
+   "channel": "Ball Multiply",
+   "handle": "@ball.multiply",
    "channel_id": "",
    "snippet": "",
+   "published": "2026-12-28T06:58:56+00:00",
    "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#shorts",
-    "#simulation"
-   ]
-  },
-  {
-   "id": "PGD8HcHa4t4",
-   "kind": "short",
-   "title": "Ball Multiply DAY 1 🤯 Every Bounce = +1 Ball — Can It Reach 500? #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Fun With Physics",
-   "handle": "@funwithphysics-y2z",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
+   "age_h": 23.259619064444447,
+   "per_day": 1259,
    "tags": [
     "#shorts"
    ]
+  },
+  {
+   "id": "8TI59n7pShk",
+   "kind": "short",
+   "title": "Every bounce = 2 balls. Wait for the 🍉 #satisfying #oddlysatisfying",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Ball Multiply",
+   "handle": "@ballmultiplyhq",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#oddlysatisfying",
+    "#satisfying"
+   ]
+  },
+  {
+   "id": "QsZ7smle-aM",
+   "kind": "short",
+   "title": "Can one ball become 1,000? | Multiplying balls simulation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Stoic Sage",
+   "handle": "@StoiccSage",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "kY-sSQL_IC8",
@@ -129,22 +120,75 @@
    "tags": []
   },
   {
-   "id": "2I9hbL9bgeA",
+   "id": "Wmvr3sLRdHs",
    "kind": "short",
-   "title": "Multiply #25: The Balls Keep Growing Bigger. Can They Still Reach 1,500? 🤯",
+   "title": "Every Bounce DOUBLES the Balls: 1 → 256 😳 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "The Bounce Lab",
-   "handle": "@Thebouncelab-jh",
+   "channel": "Sim Loop",
+   "handle": "@simloopsims",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#25"
+    "#shorts"
+   ]
+  },
+  {
+   "id": "pTP_H51XB_M",
+   "kind": "short",
+   "title": "Multiply or add? Pick a lane! | Satisfying",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Bounce Lab Simulations",
+   "handle": "@BounceLabSimss",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "8mM6nLiAq4Y",
+   "kind": "short",
+   "title": "1 Ball Keeps Multiplying… Will They All Fit? 🤯 #Shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "SpinSplitRepeat",
+   "handle": "@SpinSplitRepeat",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "PGD8HcHa4t4",
+   "kind": "short",
+   "title": "Ball Multiply DAY 1 🤯 Every Bounce = +1 Ball — Can It Reach 500? #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Fun With Physics",
+   "handle": "@funwithphysics-y2z",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
    ]
   },
   {
@@ -159,35 +203,9 @@
    "handle": "@jjaa6072",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
-  },
-  {
-   "id": "krzNApcAyak",
-   "kind": "short",
-   "title": "Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #relaxing #simulation",
-   "views": 29715,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ASMR Ball Simulations",
-   "handle": "@ASMRBallSimulations",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-26T15:42:58+00:00",
-   "channel_subs": null,
-   "age_h": 39.360219717777774,
-   "per_day": 18118,
-   "tags": [
-    "#asmr",
-    "#bouncingball",
-    "#physics",
-    "#relaxing",
-    "#satisfyingvideos",
-    "#simulation"
-   ]
   },
   {
    "id": "MXgWTm1RJNI",
@@ -201,7 +219,6 @@
    "handle": "@funwithphysics-y2z",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -209,38 +226,113 @@
    ]
   },
   {
-   "id": "W9g4euozAP8",
+   "id": "C1E9skMDLZY",
    "kind": "short",
-   "title": "Wrecking Balls vs 1 Ball 😳 Will the Octagon Hold?",
+   "title": "Can One Ball Become 10,000?",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Multiplying Ball Physics",
-   "handle": "@MultiplyingBallPhysics",
+   "channel": "LoopNova",
+   "handle": "@loopnova_official-y8f",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": []
   },
   {
-   "id": "kNYYTX_q9wQ",
+   "id": "pBNRfdwnkew",
    "kind": "short",
-   "title": "The balls MULTIPLY and GROW every bounce 😳 #satisfying #shorts",
+   "title": "1 Ball That Multiplies x7 vs 17 Quintillion Balls 🤯 Who Wins? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Intermark ",
-   "handle": "@Intermark000",
+   "channel": "Neon Clash Lab",
+   "handle": "@NeonClashLabs",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "8mccwmHpo5M",
+   "kind": "short",
+   "title": "Balls Multiply 4x Every Squeeze! #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Bouncy Ball 106",
+   "handle": "@bouncyball106",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "4l353LWmHgY",
+   "kind": "short",
+   "title": "Every bounce adds a new ball 🤯 #satisfying #multiply #simulation #physics #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#multiply",
+    "#physics",
+    "#satisfying",
+    "#shorts",
+    "#simulation"
+   ]
+  },
+  {
+   "id": "jNUzp38GiH8",
+   "kind": "short",
+   "title": "Every bounce multiplies – ×8 or ×9? 🔥 #satisfying #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
     "#satisfying",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "R9x1eK32Y7Y",
+   "kind": "short",
+   "title": "What Happens When 1 Ball Multiplies Into 64? 🤯 #Shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
     "#shorts"
    ]
   },
@@ -252,8 +344,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Nantarrio",
-   "handle": "@Nantarrio",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -263,115 +355,9 @@
    ]
   },
   {
-   "id": "c6MrRL_yGg8",
+   "id": "6845t9eu_es",
    "kind": "short",
-   "title": "The Balls Keep Multiplying. When Will the Ring Burst?",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Simtumble",
-   "handle": "@simtumble",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "LbYJeSUJieY",
-   "kind": "short",
-   "title": "Balls Keep Multiplying Until the Circle is FULL 🤯 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "SatisfyPlayz",
-   "handle": "@SatisfyPlayz1",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "X5-8QtumJ8c",
-   "kind": "short",
-   "title": "Ball Multiply DAY 2 🤯 +2 Balls Per Bounce — Can It Reach 1000? #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "3avHQqV0_0s",
-   "kind": "short",
-   "title": "x2 Multiply vs 289 Balls — Who Reaches the Bottom First? Part 2 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "tSTqB8i4wXM",
-   "kind": "short",
-   "title": "How many balls before the jar bursts? 🫙 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "cOjzxyAG4Kg",
-   "kind": "short",
-   "title": "What Happens When Balls Get Crushed? 😱 | Satisfying Ball Multiplication #Shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "zmZlHPBvN7U",
-   "kind": "short",
-   "title": "Every Time This Ball Escapes, It Multiplies! 😳",
+   "title": "One Ball Multiplies Into Thousands Before It Bursts 🤯",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -385,9 +371,9 @@
    "tags": []
   },
   {
-   "id": "vpO0Z7I91-I",
+   "id": "9d39kTDAy60",
    "kind": "short",
-   "title": "1 Ball That Multiplies x7 vs 16 Quintillion Balls 🤯 Who Wins? #shorts",
+   "title": "1 Ball DOUBLES Every Wave! 1 → 1,024 Neon Swarm! #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -403,9 +389,9 @@
    ]
   },
   {
-   "id": "JbQgqiaj0WY",
+   "id": "eA-vEIJBfc8",
    "kind": "short",
-   "title": "This triangle multiplies everything",
+   "title": "A ball that never loses its bounce",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -417,44 +403,6 @@
    "age_h": null,
    "per_day": null,
    "tags": []
-  },
-  {
-   "id": "EfWjDskhP_s",
-   "kind": "short",
-   "title": "1 Ball Multiplies! A: 64 or B: 128? #shorts #satisfying #physics",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#physics",
-    "#satisfying",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "42N2azb-u58",
-   "kind": "short",
-   "title": "Every gate multiplies the balls... 🤯 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
   },
   {
    "id": "B-Uiyw_A_AY",
@@ -475,9 +423,45 @@
    ]
   },
   {
-   "id": "aDh0a1Vez4E",
+   "id": "OdOEEQJVljw",
    "kind": "short",
-   "title": "Every time the ball bounces, it multiplies 🛑 #shorts",
+   "title": "1 Ball Multiplies! A: 64 or B: 128? #shorts #satisfying #physics",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#physics",
+    "#satisfying",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "fNC3ibIDKwU",
+   "kind": "short",
+   "title": "Doubling or adding 20: which color wins?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "6M3eLQd6zFA",
+   "kind": "short",
+   "title": "ADD, MULTIPLY OR SQUARE? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
