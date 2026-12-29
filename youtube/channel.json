@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "333",
- "videos": "139",
+ "subs": "332",
+ "videos": "140",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -15,6 +15,18 @@
   }
  ],
  "last": [
+  {
+   "id": "RF4XGsOkiLs",
+   "title": "🌲 ЁЛКА НЕ МЁРЗНЕТ?! Секрет зелёных иголок | Кот Барсик | Новая серия 79",
+   "published": "2026-12-29T06:30:25Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M52S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "MIVHjyisCwI",
    "title": "🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78",
@@ -36,7 +48,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT36S",
-   "views": 5,
+   "views": 14,
    "likes": 0
   },
   {
@@ -48,7 +60,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT47M31S",
-   "views": 429,
+   "views": 433,
    "likes": 1
   },
   {
@@ -60,7 +72,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M19S",
-   "views": 495,
+   "views": 497,
    "likes": 0
   },
   {
@@ -72,7 +84,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 7,
+   "views": 15,
    "likes": 0
   },
   {
@@ -96,7 +108,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 2960,
+   "views": 2968,
    "likes": 1
   },
   {
@@ -108,7 +120,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 69,
+   "views": 81,
    "likes": 3
   },
   {
@@ -144,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
-   "views": 2045,
+   "views": 2053,
    "likes": 4
   },
   {
@@ -180,7 +192,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 43,
+   "views": 52,
    "likes": 1
   },
   {
@@ -228,7 +240,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M45S",
-   "views": 2400,
+   "views": 2407,
    "likes": 5
   },
   {
@@ -241,18 +253,6 @@
    "category": "1",
    "dur": "PT9M42S",
    "views": 4,
-   "likes": 0
-  },
-  {
-   "id": "sQNFAm9eJdc",
-   "title": "🎈 ШАРИК УБЕГАЕТ?! Что прячется внутри шарика | Кот Барсик | Новая серия 69",
-   "published": "2026-12-22T00:00:36Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M42S",
-   "views": 7,
    "likes": 0
   }
  ]
