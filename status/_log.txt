@@ -1,45 +1,6 @@
-2026-12-29 18:17 UTC
-200 https://www.youtube.com/@3DForgeCG
-200 avatar 3DForgeCG
-200 https://www.youtube.com/@3DForgeCG/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-200 https://www.youtube.com/watch?v=ypCJ2YwBjHk&hl=ru
-200 player WEB ypCJ2YwBjHk
-ERR player ANDROID ypCJ2YwBjHk HTTP Error 400: Bad Request
-200 thumb ypCJ2YwBjHk/maxresdefault.jpg 97922 B
-200 thumb ypCJ2YwBjHk/sddefault.jpg 43219 B
-200 thumb ypCJ2YwBjHk/oar2.jpg 133476 B
-200 thumb ypCJ2YwBjHk/hqdefault.jpg 13498 B
-200 thumb ypCJ2YwBjHk/hq1.jpg 9656 B
-200 thumb ypCJ2YwBjHk/hq2.jpg 10921 B
-200 thumb ypCJ2YwBjHk/hq3.jpg 13498 B
-200 https://www.youtube.com/watch?v=V5x_XK_CjJ0&hl=ru
-200 player WEB V5x_XK_CjJ0
-ERR player ANDROID V5x_XK_CjJ0 HTTP Error 400: Bad Request
-200 thumb V5x_XK_CjJ0/maxresdefault.jpg 90554 B
-200 thumb V5x_XK_CjJ0/sddefault.jpg 42202 B
-200 thumb V5x_XK_CjJ0/oar2.jpg 159940 B
-200 thumb V5x_XK_CjJ0/hqdefault.jpg 14112 B
-200 thumb V5x_XK_CjJ0/hq1.jpg 13296 B
-200 thumb V5x_XK_CjJ0/hq2.jpg 14529 B
-200 thumb V5x_XK_CjJ0/hq3.jpg 14112 B
-200 https://www.youtube.com/watch?v=mCDI0OmEHvg&hl=ru
-200 player WEB mCDI0OmEHvg
-ERR player ANDROID mCDI0OmEHvg HTTP Error 400: Bad Request
-200 thumb mCDI0OmEHvg/maxresdefault.jpg 103339 B
-200 thumb mCDI0OmEHvg/sddefault.jpg 49196 B
-200 thumb mCDI0OmEHvg/oar2.jpg 167857 B
-200 thumb mCDI0OmEHvg/hqdefault.jpg 16305 B
-200 thumb mCDI0OmEHvg/hq1.jpg 16305 B
-200 thumb mCDI0OmEHvg/hq2.jpg 16571 B
-200 thumb mCDI0OmEHvg/hq3.jpg 15546 B
-200 https://www.youtube.com/watch?v=KNUp3tPxsuc&hl=ru
-200 player WEB KNUp3tPxsuc
-ERR player ANDROID KNUp3tPxsuc HTTP Error 400: Bad Request
-200 thumb KNUp3tPxsuc/maxresdefault.jpg 95683 B
-200 thumb KNUp3tPxsuc/sddefault.jpg 52014 B
-200 thumb KNUp3tPxsuc/oar2.jpg 154569 B
-200 thumb KNUp3tPxsuc/hqdefault.jpg 13859 B
-200 thumb KNUp3tPxsuc/hq1.jpg 13553 B
-200 thumb KNUp3tPxsuc/hq2.jpg 13859 B
-200 thumb KNUp3tPxsuc/hq3.jpg 14325 B
+2026-12-29 19:12 UTC
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw

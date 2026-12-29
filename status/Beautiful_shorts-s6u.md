@@ -1,24 +1,24 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-29 18:14 UTC
+Проверено: 2026-12-29 19:12 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
 
 ## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-29 08:11 · 3944 просм. · 46 Rainbow Toy Bricks Click Into a Heart… Can You Spot the Loop? 💖 #satisfying #shorts · E77Yo_5Dz4k
-- 2026-12-28 09:07 · 42317 просм. · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM
-- 2026-12-27 12:21 · 16124 просм. · 8 Glass Ornaments Drop Into the Box… Perfect Fit Every Time 🎄 #satisfying #shorts · a4iNMuTxU4k
-- 2026-12-26 14:47 · 43637 просм. · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
-- 2026-12-25 18:35 · 959 просм. · These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shorts · Xqjw0CEvk2s
-- 2026-12-25 11:26 · 31798 просм. · 6 Christmas Gifts Drop In… Perfect Fit Every Time 🎁 #satisfying #shorts · tpi4CIMsYwQ
-- 2026-12-24 19:37 · 11198 просм. · What's Inside This Glass Gift? 🎁 Wait for the Last Note… #merrychristmas #shorts · uOXAz_7U6OI
-- 2026-12-24 13:18 · 8485 просм. · Cutting Glass Fruit to Carol of the Bells 🔔🍊 Which One Sounds Best? #asmr #shorts · 6x8hJTrUQzo
+- 2026-12-29 08:11 · 4110 просм. · 46 Rainbow Toy Bricks Click Into a Heart… Can You Spot the Loop? 💖 #satisfying #shorts · E77Yo_5Dz4k
+- 2026-12-28 09:07 · 42409 просм. · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM
+- 2026-12-27 12:21 · 16164 просм. · 8 Glass Ornaments Drop Into the Box… Perfect Fit Every Time 🎄 #satisfying #shorts · a4iNMuTxU4k
+- 2026-12-26 14:47 · 43631 просм. · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
+- 2026-12-25 18:35 · 962 просм. · These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shorts · Xqjw0CEvk2s
+- 2026-12-25 11:26 · 31818 просм. · 6 Christmas Gifts Drop In… Perfect Fit Every Time 🎁 #satisfying #shorts · tpi4CIMsYwQ
+- 2026-12-24 19:37 · 11202 просм. · What's Inside This Glass Gift? 🎁 Wait for the Last Note… #merrychristmas #shorts · uOXAz_7U6OI
+- 2026-12-24 13:18 · 8500 просм. · Cutting Glass Fruit to Carol of the Bells 🔔🍊 Which One Sounds Best? #asmr #shorts · 6x8hJTrUQzo
 - 2026-12-23 17:56 · 11918 просм. · Which Sound Is the Most Satisfying? 1, 2, 3 or 4? 🔊 #shorts · VFF36gBeGfQ
-- 2026-12-23 10:15 · 10024 просм. · Guess Who These Broken Ornaments Rebuild Into… Wait for the Last Note! 🤔 #shorts · p1TqDp4XQhg
-- 2026-12-22 17:42 · 13709 просм. · Every Note of Jingle Bells Rebuilds This Puppy in Reindeer Antlers… 🐶🦌 #shorts · l8GPhwplCmA
-- 2026-12-21 18:45 · 72544 просм. · Every Note of Jingle Bells Decorates This Christmas Tree… Wait for the Lights 🎄✨ #shorts · ckjZ4csSaPU
-- 2026-12-21 13:02 · 51948 просм. · Every Note of Jingle Bells Breaks a Piece of This Polar Bear… Watch His Scarf on HEY! 🐻‍❄️ #shorts · mgFmkf752as
-- 2026-12-20 17:28 · 67095 просм. · Every Note of Jingle Bells Rebuilds This Ginger Cat in a Santa Hat… 🐱🎅 #shorts · rM0hmaXpFb8
-- 2026-12-19 23:07 · 51080 просм. · Every Note of Carol of the Bells Breaks a Piece of This Golden Bell… 🔔 #shorts · RZTca6DZWM8
+- 2026-12-23 10:15 · 10026 просм. · Guess Who These Broken Ornaments Rebuild Into… Wait for the Last Note! 🤔 #shorts · p1TqDp4XQhg
+- 2026-12-22 17:42 · 13721 просм. · Every Note of Jingle Bells Rebuilds This Puppy in Reindeer Antlers… 🐶🦌 #shorts · l8GPhwplCmA
+- 2026-12-21 18:45 · 72557 просм. · Every Note of Jingle Bells Decorates This Christmas Tree… Wait for the Lights 🎄✨ #shorts · ckjZ4csSaPU
+- 2026-12-21 13:02 · 52012 просм. · Every Note of Jingle Bells Breaks a Piece of This Polar Bear… Watch His Scarf on HEY! 🐻‍❄️ #shorts · mgFmkf752as
+- 2026-12-20 17:28 · 67099 просм. · Every Note of Jingle Bells Rebuilds This Ginger Cat in a Santa Hat… 🐱🎅 #shorts · rM0hmaXpFb8
+- 2026-12-19 23:07 · 51088 просм. · Every Note of Carol of the Bells Breaks a Piece of This Golden Bell… 🔔 #shorts · RZTca6DZWM8
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · 46 Rainbow Toy Bricks Click Into a Heart… Can You Spot the Loop? 💖 #satisfying #shorts · E77Yo_5Dz4k
