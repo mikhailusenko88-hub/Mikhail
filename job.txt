@@ -1,13 +1,12 @@
-# 2026-12-29 11:45 МСК — кирпичики-кот (как проба pct1, глаза 2×2, без «вторых глаз» на мордочке): 83 кирпичика, рыжий кот, петля 8 с
-fct01 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=1-20
-fct02 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=21-40
-fct03 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=41-60
-fct04 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=61-80
-fct05 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=81-100
-fct06 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=101-120
-fct07 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=121-140
-fct08 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=141-160
-fct09 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=161-180
-fct10 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=181-200
-fct11 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=201-220
-fct12 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06 range=221-240
+# 2026-12-29 22:55 МСК — радужные кольца вокруг бездны (void.py, между пробами pve1 и pve2 по свету): 80 мелких кирпичиков кольцами заполняют дыру, нырок в 9 раз, петля 6,8 с (204 кадра)
+fvd01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=1-20
+fvd02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=21-40
+fvd03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=41-60
+fvd04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=61-80
+fvd05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=81-100
+fvd06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=101-120
+fvd07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=121-140
+fvd08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=141-160
+fvd09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=161-180
+fvd10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=181-200
+fvd11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=201-204
