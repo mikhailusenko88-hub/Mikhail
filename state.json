@@ -25,7 +25,8 @@
   "tj_ocha_imtihon",
   "tj_hushdoman_surat",
   "tj_bibi_sticker",
-  "tj_zan_surpriz"
+  "tj_zan_surpriz",
+  "tj_ocha_shapka"
  ],
  "history": [
   {
@@ -287,6 +288,16 @@
    "title": "Занакам: «Як чизи хурд харидам» 😅 Чат бо зан #shorts",
    "pl": true,
    "at": "2026-12-28 17:20 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 1,
+   "key": "tj_ocha_shapka",
+   "no": 27,
+   "link": "https://youtube.com/shorts/dFry8ieeO5I",
+   "title": "Очаҷон: «Шапка пӯшидӣ?» 😂 Чат бо модар #shorts",
+   "pl": true,
+   "at": "2026-12-29 10:21 МСК"
   }
  ]
 }
