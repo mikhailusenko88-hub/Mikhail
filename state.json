@@ -2845,6 +2845,16 @@
    "link": "https://youtube.com/shorts/mn0ubWN61n8",
    "title": "Qoʻshni opa yozdi: «Osh qildim, bir kosa chiqardim» 1-qism 🤣 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 3,
+   "league": "chat",
+   "no": 92,
+   "final": false,
+   "link": "https://youtube.com/shorts/Jr6Xde4Xqlc",
+   "title": "Xotinim yozdi: «Qanday chiqibman?» 😁 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3593,7 +3603,8 @@
   "Ugzko_2JxXPubFC09mZ4AaABAg",
   "UgxEx4hjo_e0JMPNEh94AaABAg",
   "Ugx-bdmwaJPB07-aB2V4AaABAg",
-  "Ugwse5XZT2CJObuNuxV4AaABAg"
+  "Ugwse5XZT2CJObuNuxV4AaABAg",
+  "Ugww_LaSUL_ACFLTL3R4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4366,7 +4377,8 @@
   "uz_dost_kompaniya",
   "uz_kelin_romol",
   "uz_boshliq_kech",
-  "uz_s_kosa_1"
+  "uz_s_kosa_1",
+  "uz_xotin_rasm"
  ],
  "long_done": [
   "toy_1"
@@ -4395,6 +4407,7 @@
   "uz_s_mushuk_2",
   "uz_s_mushuk_3",
   "uz_s_wifi_1",
-  "uz_s_wifi_2"
+  "uz_s_wifi_2",
+  "uz_s_kosa_1"
  ]
 }

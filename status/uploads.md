@@ -182,3 +182,4 @@
 | 2026-12-29 | 4 | chat №89 | uz_kelin_romol | https://youtube.com/shorts/cYvNKhIIJ0M | public |
 | 2026-12-29 | 1 | chat №90 | uz_boshliq_kech | https://youtube.com/shorts/baaOHDr6E60 | public |
 | 2026-12-29 | 2 | chat №91 | uz_s_kosa_1 | https://youtube.com/shorts/mn0ubWN61n8 | public |
+| 2026-12-29 | 3 | chat №92 | uz_xotin_rasm | https://youtube.com/shorts/Jr6Xde4Xqlc | public |
