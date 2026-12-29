@@ -85,7 +85,7 @@ try:
     sc.view_settings.look = A.get("look", "None")
 except Exception:
     pass
-sc.view_settings.exposure = float(A.get("ev", "-0.4"))
+sc.view_settings.exposure = float(A.get("ev", "0.0"))
 
 # ---------------- материалы ----------------
 MATS = {}
@@ -101,7 +101,7 @@ def pmat(ch):
     b.inputs["Base Color"].default_value = (*rgb, 1)
     b.inputs["Roughness"].default_value = float(A.get("brough", "0.22"))
     b.inputs["Coat Weight"].default_value = float(A.get("coat", "0.5"))
-    em = float(A.get("temit", "0.15")) * (0.25 if ch in ".kR" else 1.0)
+    em = float(A.get("temit", "0.25")) * (0.25 if ch in ".kR" else 1.0)
     b.inputs["Emission Color"].default_value = (*rgb, 1)
     b.inputs["Emission Strength"].default_value = em
     MATS[ch] = m
@@ -143,11 +143,13 @@ _c.select_set(True)
 _s.select_set(True)
 bpy.context.view_layer.objects.active = _c
 bpy.ops.object.join()
+bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)   # начало — середина низа: тело 0…HB, шип над ним
 BRICK = _c.data
 BRICK.materials.append(pmat("."))
 bpy.data.objects.remove(_c, do_unlink=True)
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -0.5))   # подложка под картинкой внутри клетки родителя (верх в z=0)
 _p = bpy.context.active_object
+bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)   # подложка: z −1…0
 PAD = _p.data
 PAD.materials.append(pmat("."))
 bpy.data.objects.remove(_p, do_unlink=True)
@@ -236,7 +238,7 @@ def sun(name, rot_deg, energy, angle, color=(1, 1, 1)):
     return o
 
 
-sun("key", (float(A.get("kx", "28")), float(A.get("ky", "-18")), 0), float(A.get("kpow", "3.2")), 12, (1.0, 0.96, 0.9))
+sun("key", (float(A.get("kx", "28")), float(A.get("ky", "-18")), 0), float(A.get("kpow", "5.0")), 12, (1.0, 0.96, 0.9))
 sun("fill", (-20, 25, 0), float(A.get("fpow", "0.8")), 30, (0.85, 0.9, 1.0))
 w = bpy.data.worlds.new("w")
 sc.world = w
@@ -253,7 +255,7 @@ ramp.color_ramp.elements[0].color = (0.02, 0.02, 0.03, 1)
 ramp.color_ramp.elements[1].position = 1.0
 ramp.color_ramp.elements[1].color = (0.75, 0.78, 0.85, 1)
 nt.links.new(ramp.outputs["Color"], bg.inputs["Color"])
-bg.inputs["Strength"].default_value = float(A.get("sky", "0.9"))
+bg.inputs["Strength"].default_value = float(A.get("sky", "1.2"))
 
 print(f"кадр {F}: отъезд {j}, u={u:.3f}, объектов {NOBJ[0]}, ширина кадра {v:.3f}", flush=True)
 sc.render.filepath = str(OUT / f"f_{F:04d}.jpg")

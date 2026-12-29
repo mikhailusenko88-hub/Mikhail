@@ -1,3 +1,3 @@
-# 2026-12-29 11:00 МСК — матрёшка из кирпичиков nest.py (кирпичик → звезда → снежинка → подарок → часы → 2027): наклон камеры 12° и 22°
-pns1 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,298,343,478 res=540x960 samples=10 tilt=12
-pns2 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,298,343,478 res=540x960 samples=10 tilt=22
+# 2026-12-29 11:35 МСК — nest.py: исправлено начало сетки кирпичика и подложки (подложка закрывала картинку), свет ярче; наклон 12° и 22°
+pns3 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,343,478 res=540x960 samples=10 tilt=12
+pns4 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,343,478 res=540x960 samples=10 tilt=22
