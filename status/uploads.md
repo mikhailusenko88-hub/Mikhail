@@ -41,3 +41,4 @@
 | 2026-12-28 | 3 | №41 | kg_apa_janyjyl | https://youtube.com/shorts/vQ0An77Y1SY | public |
 | 2026-12-29 | 1 | №42 | kg_ata_balaty | https://youtube.com/shorts/b6WXwD-J8Pw | public |
 | 2026-12-29 | 2 | №43 | kg_apa_salut | https://youtube.com/shorts/qenVnhHuHmM | public |
+| 2026-12-29 | 3 | №44 | kg_group_ayaz | https://youtube.com/shorts/i8JS5VDsnck | public |
