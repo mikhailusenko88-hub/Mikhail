@@ -1,0 +1,34 @@
+URL: https://yandex.ru/support/merchants/docs-api/public/v1/search?project=common%2Fsupport-merchants&lang=ru&query=%D0%BF%D0%BE%D0%B4%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7
+КОД: 200
+ЗАГОЛОВКИ:
+X-Yandex-Req-Id: 1798523664768587-113913192064678196-rsr2lfq4izmbrviv-BAL
+Connection: Close
+Set-Cookie: documents_lang=ru; Max-Age=864000; Expires=Fri, 08 Jan 2027 05:54:24 GMT; Path=/support
+Set-Cookie: _yasc=187Mq8LEClgTQXrZ4ViMiZASxtHGEAt6upcA5MCjlg9NAFdPRkB++KvaFH96AtwYrvFv; Path=/; Domain=.yandex.ru; Expires=Fri, 26 Dec 2036 05:54:24 GMT; Secure
+Set-Cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:54:24 GMT
+Set-Cookie: is_gdpr_b=CPKCNxDYrwM=; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:54:24 GMT
+Set-Cookie: _yasc=WNoxYB0wjmiQyxqIEIH44FXlriPk7E+bK/2SLO8XatDtVuLa6XJiFTP0YrJ41YCq2fA=; domain=.yandex.ru; path=/; expires=Fri, 26 Dec 2036 05:54:24 GMT; SameSite=None; Secure
+Set-Cookie: pi=8p8t9jfbxumq5prLbphk1VuORmiMR7zexNM/NE1OTZRhLZQWMgn+XpXd2B1BREOGEKnQ0RpQzHzd6fxWrWQcnPJ3AQs=; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+Set-Cookie: i=5cHj9dSC2PMapnbV0WI2SCwP9RJNbGgVM8nB9q+wF/8+eDg0WhD1/4dDyxplexEvA7B3nWhHnFTpgB+iTKAqa7z8+kM=; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+Set-Cookie: yandexuid=4646781961798523664; Expires=Thu, 28-Dec-2028 05:54:24 GMT; Domain=.yandex.ru; Path=/; Secure
+Set-Cookie: yashr=7920511061798523664; Path=/; Domain=.yandex.ru; Expires=Wed, 29 Dec 2027 05:54:24 GMT; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YJCWzdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 02 Feb 2028 05:54:24 GMT
+surrogate-control: no-store
+date: Tue, 29 Dec 2026 05:54:24 GMT
+x-trace-id: ff4f24d2e100f91368bc86907c83e600
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+Content-Length: 3821
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+cache-control: private, no-store
+X-Frame-Options: DENY
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Content-Type: application/json;charset=utf-8
+
+{"requestId":"41197c22-14ba-4f01-868b-7564b5916d38","project":"common/support-merchants","lang":"ru","version":null,"results":[{"title":"Заказ не был подтвержден в течение 24 часов","snippet":"В течение 24 часов после оформления заказа интернет-магазин должен обработать заказ и подтвердить его вручную или автоматически:\nпроверить наличие товара и зарезервировать его на складе или у поставщика","url":"https://yandex.ru/support/merchants/ru/troubleshooting/confirm","readUrl":"https://yandex.ru/support/merchants/docs-api/public/v1/read?path=troubleshooting%2Fconfirm&project=common%2Fsupport-merchants&lang=ru&searchRequestId=41197c22-14ba-4f01-868b-7564b5916d38"},{"title":"Уведомления с напоминанием о заказе","snippet":"напоминаний о незавершенных заказах работает в тестовом режиме. Чтобы присоединиться к эксперименту, отправьте заявку.\nПользователи, которые добавили товар в корзину, но не оформили заказ, могут получать пуш-уведомления","url":"https://yandex.ru/support/merchants/ru/reminder-push","readUrl":"https://yandex.ru/support/merchants/docs-api/public/v1/read?path=reminder-push&project=common%2Fsupport-merchants&lang=ru&searchRequestId=41197c22-14ba-4f01-868b-7564b5916d38"},{"title":"Кнопка «Купить»","snippet":"помощью интернет-магазин сможет получать заказы и все необходимые данные для их быстрого оформления напрямую в систему обработки заказов. Сценарий оформления заказа зависит от способа подключения: Яндекс KITᵝ","url":"https://yandex.ru/support/merchants/ru/buy-button","readUrl":"https://yandex.ru/support/merchants/docs-api/public/v1/read?path=buy-button&project=common%2Fsupport-merchants&lang=ru&searchRequestId=41197c22-14ba-4f01-868b-7564b5916d38"},{"title":"Требования к интернет-магазинам - Как попасть в Поиск","snippet":"качества.\nСотрудники службы пробуют оформить заказы в интернет-магазин через сайт или по телефону.\nПроверка заказа по телефону.\nСотрудник службы делает заказ по телефону, указанному на сайте интернет-магазина","url":"https://yandex.ru/support/merchants/ru/requirement","readUrl":"https://yandex.ru/support/merchants/docs-api/public/v1/read?path=requirement&project=common%2Fsupport-merchants&lang=ru&searchRequestId=41197c22-14ba-4f01-868b-7564b5916d38"},{"title":"Как обрабатывать ошибки - Как добавить товары","snippet":"основного сайта или его поддомена.\nЗаказ на сайте магазина не был подтвержден в течение 24 часов.\nВ течение 24 часов после оформления заказа интернет-магазин должен обработать заказ и подтвердить его вручную или","url":"https://yandex.ru/support/merchants/ru/mistakes","readUrl":"https://yandex.ru/support/merchants/docs-api/public/v1/read?path=mistakes&project=common%2Fsupport-merchants&lang=ru&searchRequestId=41197c22-14ba-4f01-868b-7564b5916d38"}],"nextPage":2,"truncated":true}
+
+ССЫЛКИ:
