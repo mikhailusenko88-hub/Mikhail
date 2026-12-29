@@ -1,3 +1,3 @@
-# 2026-12-29 11:35 МСК — nest.py: исправлено начало сетки кирпичика и подложки (подложка закрывала картинку), свет ярче; наклон 12° и 22°
-pns3 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,343,478 res=540x960 samples=10 tilt=12
-pns4 py=nest.py art=tools/nest_ny.json frames=1,37,118,163,343,478 res=540x960 samples=10 tilt=22
+# 2026-12-29 11:25 МСК — кирпичики-кот: shape=cat (83 кирпичика, цвет по букве — рыжий кот), шаг 0.067, pitch=HD+0.15; две дистанции
+pct1 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06
+pct2 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.88 ty0=-0.05

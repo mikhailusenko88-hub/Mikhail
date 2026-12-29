@@ -189,7 +189,7 @@ for rep in (0, 1):
             put(thud(0.07, 220, 0.05), t, pan)
             put(click(0.045, 2400, 0.014), t + b1 / FPS, pan)
             put(click(0.22, 3300, 0.022), t + (b1 + b2) / FPS, pan)
-            put(note(m, 0.15, ring=0.9, kind="box"), t + (b1 + b2) / FPS + 0.003, pan * 0.5)
+            put(note(m, 0.15 if EV["n"] <= 60 else 0.08, ring=0.9, kind="box"), t + (b1 + b2) / FPS + 0.003, pan * 0.5)   # много кирпичиков — ноты тише
             if i == EV["n"] - 1:                        # надпись собрана — аккорд и искорки на переезде камеры
                 ta = t + (b1 + b2) / FPS
                 for dm, v in ((0, 0.12), (4, 0.10), (7, 0.10), (12, 0.08)):

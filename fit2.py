@@ -9,7 +9,7 @@ mode=digits — золотые цифры «20 / 27» падают с повор
 mode=flutes — 6 бокалов для шампанского (цветной хрусталь, золотой ободок) ложатся в бархатный футляр по форме (27.12).
 mode=dice   — 6 радужных стеклянных кубиков-костей перекатываются по камню с боков и падают в гнёзда; сверху 1…6 (28.12).
 mode=bricks — игрушечные кирпичики 1×1 с шипом падают сверху, отскакивают дважды и щёлкают в дыру-надпись «20/27» (пиксельный шрифт 3×5) (28.12);
-  shape=heart|star — дыра-картинка вместо надписи (29.12).
+  shape=heart|star|cat — дыра-картинка вместо надписи (29.12; cat — рыжий кот, цвет по букве).
 blender -b -P fit2.py -- name=N mode=tiles [frames=…|range=S-E] [res=1080x1920] [samples=16]
 """
 import json
@@ -206,7 +206,11 @@ elif MODE == "bricks":                      # кирпичик 1×1 = клетк
     SHAPES = {                               # shape= — дыра-картинка вместо надписи (29.12)
         "heart": (".##...##.", "####.####", "#########", "#########", ".#######.", "..#####..", "...###...", "....#...."),
         "star": ("....#....", "...###...", "#########", ".#######.", "..#####..", "..##.##..", ".##...##."),
+        "cat": ("o.........o", "oo.......oo", "opo.....opo", "oppoOoOoppo", "oooooOooooo", "oogkoooogko",
+                "ooooooooooo", "ooowwpwwooo", ".oowkwkwoo.", "..ooooooo.."),   # рыжий кот: буквы — цвета CPAL, # — радуга
     }
+    CPAL = {"o": (1.0, 0.55, 0.10), "O": (0.78, 0.28, 0.02), "w": (1.0, 1.0, 1.0), "k": (0.06, 0.06, 0.07),
+            "p": (1.0, 0.55, 0.70), "g": (0.35, 0.88, 0.25), "y": (1.0, 0.85, 0.15)}
     GROWS = []
     if A.get("shape") in SHAPES:
         GROWS = list(SHAPES[A["shape"]])
@@ -220,7 +224,8 @@ elif MODE == "bricks":                      # кирпичик 1×1 = клетк
     NY = len(GROWS)
     BH = CS * float(A.get("bh", "1.15"))      # высота тела кирпичика = глубина дыры (шип торчит над полом)
     HW, HD, DEP = NX * CS, NY * CS, BH
-    BCELLS = {(ix, NY - 1 - r) for r, row in enumerate(GROWS) for ix, ch in enumerate(row) if ch == "#"}
+    CELLCH = {(ix, NY - 1 - r): ch for r, row in enumerate(GROWS) for ix, ch in enumerate(row) if ch != "."}
+    BCELLS = set(CELLCH)
 else:                                       # cake
     HW, HD, DEP = 0.17, 0.25, 0.045
     NX, NY = 2, 3
@@ -508,17 +513,21 @@ if MODE == "bricks":
     BRM = {}
     _rows = sorted({c_[1] for c_ in BCELLS}, reverse=True)     # ряды сверху (дальний край) вниз — радуга от красного к фиолетовому
 
-    def brick_mat(iy):
-        if iy in BRM:
-            return BRM[iy]
+    def brick_mat(iy, ix=None):
+        ch_ = CELLCH.get((ix, iy), "#")
+        key = iy if ch_ == "#" else ch_
+        if key in BRM:
+            return BRM[key]
         import colorsys
         h_ = float(A.get("hue1", "0.80")) * _rows.index(iy) / max(1, len(_rows) - 1)
         c_ = tuple(v ** 2.2 for v in colorsys.hsv_to_rgb(h_, float(A.get("bsat", "0.88")), 1.0))
+        if ch_ != "#":                        # картинка: цвет по букве
+            c_ = tuple(v ** 2.2 for v in CPAL[ch_])
         if A.get("bmat", "plastic") == "glass":
             m_ = mat(f"bglass{iy}", c_, rough=0.04, trans=0.5, coat=1.0, ior=1.5, emit=float(A.get("temit", "0.25")))[0]
         else:                                 # глянцевый пластик игрушки
             m_ = mat(f"bplast{iy}", c_, rough=float(A.get("brough", "0.16")), coat=0.5, emit=float(A.get("temit", "0.25")))[0]
-        BRM[iy] = m_
+        BRM[key] = m_
         return m_
 
 # ---------------- кусочки ----------------
@@ -752,7 +761,7 @@ def make_piece(k, i, ix, iy):
         o = bpy.data.objects.new(f"p{k}_{i}", BR["mesh"])
         sc.collection.objects.link(o)
         o.material_slots[0].link = "OBJECT"
-        o.material_slots[0].material = brick_mat(iy)
+        o.material_slots[0].material = brick_mat(iy, ix)
         zf = -DEP + BH / 2
         o.location = (x, y, zf)
         return o, (x, y, zf)
