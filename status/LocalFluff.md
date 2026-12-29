@@ -1,13 +1,24 @@
 # Local Fluff  (@LocalFluff)
-Проверено: 2026-12-29 06:44 UTC
+Проверено: 2026-12-29 18:14 UTC
 
 - Страница канала: HTTP 200; ID: UCcdaPiG7ZCsu9g0Xus6GjCA
-- RSS: попыток 6, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-29 04:00 · 506 просм. · 7 Blows Up 6 Into 5,000 Pieces 💥😱 #shorts #satisfying #asmr #jelly #2027 · zJ1gjxDlJDQ
+- 2026-12-28 14:18 · 1909 просм. · Will This Ball Ever Repeat? 🎱 The Shot That Hides Infinity ♾️ #satisfying #explained #maths · YzfKe23ESj0
+- 2026-12-27 23:48 · 1903 просм. · This Cube Has ZERO Volume 🤯 But Infinite Surface ♾️ #satisfying #asmr #maths #gold · mRab7zodc1Y
+- 2026-12-27 18:51 · 6071 просм. · How Many Parts Are Inside 1 Cube? 🧩 Count Them… 🤯 #satisfying #asmr #ocd · jsqpeOTmf6s
+- 2026-12-27 02:32 · 192799 просм. · 1 Tile Becomes 281 Trillion 🤯🎆 #shorts #satisfying #asmr #oddlysatisfying #newyear #2027 · TZI8v-HPnmk
+- 2026-12-26 23:01 · 4405 просм. · Can Circles Draw 2027? 🤯 It Takes Exactly 2,027 of Them ✨ #newyear #2027 #asmr #satisfying · iYSaF_45lSQ
+- 2026-12-26 00:16 · 6199 просм. · Will They Sync Up Again? 🤯 1,600 Balls, One Perfect Moment #satisfying #asmr #waves · 5-oQFe5lA_w
+- 2026-12-25 04:51 · 243396 просм. · 1 Tile Becomes 1 Trillion 🤯🎆 #shorts #satisfying #asmr #newyear2027 #mathart #loop · sWv46BZy-3A
+- 2026-12-24 19:17 · 2038 просм. · Send This to Someone You Love Before Christmas 🎄💌 #shorts #oddlysatisfying · OOETCqi4fms
+- 2026-12-24 04:25 · 2338 просм. · You Are The Dot Inside A Sound 🍩🌀 #shorts #asmr #satisfying #mathart #trippy #loop #sound · 5v2CioTUSFc
+- 2026-12-21 16:33 · 3664 просм. · 177,147 Triangles Fold Back Into ONE 🔺 Slow, Soft & Satisfying #asmr #satisfying · abSLQGBMyqY
+- 2026-12-21 06:12 · 4927 просм. · Zoomed in 10³⁴ times and found it again 🔴 #shorts #fractal #satisfying #maths #art · c60T2B0wAf4
+- 2026-12-20 18:17 · 17427 просм. · What π actually looks like 👀🌀 #pi #math #satisfying #adhd #ocd #art · DmTqKfh0-aw
+- 2026-12-19 15:13 · 46522 просм. · How Big Can a Cube Get? 🧊 1 OCTILLION Stickers… Now Solve It 🤯 #asmr #shorts #satisfying · UIshq6kD91Y
+- 2026-12-19 05:25 · 2220 просм. · Can You Reverse the Spin With Your Mind? 🍩🤯 #shorts #illusion #satisfying · MQcOm7BRIN0
 
 ## Вкладка Shorts (видно всем) — 34 шт. на первой странице
 - ? · 7 Blows Up 6 Into 5,000 Pieces 💥😱 #shorts #satisfying #asmr #jelly #2027 · zJ1gjxDlJDQ
