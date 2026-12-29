@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-28 слот 3: переписка №27 tr_g_baklava https://youtube.com/shorts/I1EZf_yLHwc, за 43 с
+ВЫЛОЖЕНО 2026-12-29 слот 1: переписка №28 tr_g_konum https://youtube.com/shorts/DQZOsOdvH38, за 46 с
 
 {
- "title": "Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nBabaannem: Dolaptaki baklavayı kim yedi? 24 taneydi, 3 kaldı 😠\nBabam: Ben değilim. Can'a sorun\nCan: Ben diyetteyim babaanne! Dün Emre abim geldi\nEmre: Ben sadece 2 tane yedim 😅\nAblam: Ben 1… belki 3\nAnnem: Ben sayarak yedim, 4 tane\nBabaannem: 2+3+4 = 9. Gerisi nerede? 🤔\nDedem: Bana bakmayın\nDedem: Ben sadece tadına baktım 🙂\nBabaannem: Kaç kere?\nDedem: 12 👀\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Babam «mesaideyim» dedi, konumu stadyumu gösterdi 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nAnnem: Neredesin? Akşama misafir geliyor\nBabam: Mesaideyim, işler çok yoğun\nAnnem: Konum at o zaman\nBabam: Konum: Ali Sami Yen Stadyumu\nCan: Baba orası stadyum 🤣\nBabam: Yanlışlıkla eski konum gitti\nAblam: Baba şu an maçı açtım\nAblam: Kamerada sensin. Sarı-kırmızı atkıyla 👀\nBabam: Benzetmişsindir\nAnnem: O atkıyı ben ördüm 😠\nBabam: Gol oldu, sonra konuşuruz 😂\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:21:12 режим publish, событие workflow_dispatch
-20:21:13 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:21:16   переписка tr_g_baklava: 11 сообщений, ролик 28.7 с
-20:21:52 переписка №27 tr_g_baklava отрендерена за 40 с (3.1 МБ)
-20:21:54 YouTube: https://youtube.com/shorts/I1EZf_yLHwc
-20:21:55 в плейлисте
-20:21:55 статус: public uploaded
+12:20:37 режим publish, событие workflow_dispatch
+12:20:38 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:40   переписка tr_g_konum: 11 сообщений, ролик 29.9 с
+12:21:21 переписка №28 tr_g_konum отрендерена за 43 с (3.1 МБ)
+12:21:22 YouTube: https://youtube.com/shorts/DQZOsOdvH38
+12:21:23 в плейлисте
+12:21:23 статус: public uploaded

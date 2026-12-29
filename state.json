@@ -26,7 +26,8 @@
   "tr_baba_sesli",
   "tr_g_acil",
   "tr_komsu_araba",
-  "tr_g_baklava"
+  "tr_g_baklava",
+  "tr_g_konum"
  ],
  "history": [
   {
@@ -298,6 +299,16 @@
    "title": "Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳 #shorts",
    "pl": true,
    "at": "2026-12-28 20:21 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 1,
+   "key": "tr_g_konum",
+   "no": 28,
+   "link": "https://youtube.com/shorts/DQZOsOdvH38",
+   "title": "Babam «mesaideyim» dedi, konumu stadyumu gösterdi 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-29 12:21 МСК"
   }
  ]
 }
