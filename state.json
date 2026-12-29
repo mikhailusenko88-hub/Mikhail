@@ -27,7 +27,8 @@
   "tr_g_acil",
   "tr_komsu_araba",
   "tr_g_baklava",
-  "tr_g_konum"
+  "tr_g_konum",
+  "tr_anne_hindi"
  ],
  "history": [
   {
@@ -309,6 +310,16 @@
    "title": "Babam «mesaideyim» dedi, konumu stadyumu gösterdi 😳 #shorts",
    "pl": true,
    "at": "2026-12-29 12:21 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 2,
+   "key": "tr_anne_hindi",
+   "no": 29,
+   "link": "https://youtube.com/shorts/QjlBRJAAlBA",
+   "title": "Annem: «Yılbaşında hindi yapalım mı?» 🎄 Annemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-29 17:21 МСК"
   }
  ]
 }
