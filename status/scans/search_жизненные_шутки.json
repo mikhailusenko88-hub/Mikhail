@@ -2,14 +2,14 @@
  "spec": "search:жизненные шутки",
  "url": "https://www.youtube.com/results?search_query=%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%88%D1%83%D1%82%D0%BA%D0%B8",
  "status": 200,
- "checked": "2026-12-29 06:14 UTC",
+ "checked": "2026-12-29 07:17 UTC",
  "header": "",
  "items": [
   {
    "id": "We2P9T6MtGM",
    "kind": "short",
    "title": "Муж потребовал развод, но не тут-то было! 😂 #развод #семья #приколы #анекдот #юмор #короткиеанекдоты",
-   "views": 35179,
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -17,10 +17,9 @@
    "handle": "@КассетаАнекдотов",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-28T17:00:20+00:00",
    "channel_subs": null,
-   "age_h": 13.236285731111112,
-   "per_day": 63786,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#анекдот",
     "#короткиеанекдоты",
@@ -34,7 +33,7 @@
    "id": "gRW-E-qXXR4",
    "kind": "short",
    "title": "Свекровь сама согласилась! 😂 #свекровь #невестка #алкоголь #приколы #анекдот #юмор #короткиеанекдоты",
-   "views": 45688,
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -42,10 +41,9 @@
    "handle": "@КассетаАнекдотов",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-28T07:00:12+00:00",
    "channel_subs": null,
-   "age_h": 23.238507953333336,
-   "per_day": 47185,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#алкоголь",
     "#анекдот",
@@ -53,27 +51,6 @@
     "#невестка",
     "#приколы",
     "#свекровь",
-    "#юмор"
-   ]
-  },
-  {
-   "id": "mqb5j1YG4sI",
-   "kind": "short",
-   "title": "«Невесте 35, но выглядит на 25!» — «Старая и хитрая!» 😂 Одесский анекдот #shorts #приколы #юмор",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Смех до Слёз Shorts",
-   "handle": "@Smekh_do_Sloz_Shorts",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#приколы",
     "#юмор"
    ]
   },
@@ -101,26 +78,45 @@
    ]
   },
   {
-   "id": "8gTNX2GVC-0",
+   "id": "mqb5j1YG4sI",
    "kind": "short",
-   "title": "Ушёл в отпуск красиво 😁#юмор #анекдоты #комедия #jokes #smile",
+   "title": "«Невесте 35, но выглядит на 25!» — «Старая и хитрая!» 😂 Одесский анекдот #shorts #приколы #юмор",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "ОСТРЯК",
-   "handle": "@1Seriy2Beliy",
+   "channel": "Смех до Слёз Shorts",
+   "handle": "@Smekh_do_Sloz_Shorts",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#jokes",
-    "#smile",
-    "#анекдоты",
-    "#комедия",
+    "#shorts",
+    "#приколы",
     "#юмор"
+   ]
+  },
+  {
+   "id": "k26wn5kYKpM",
+   "kind": "short",
+   "title": "Зачем нужны семечки на Новый год? 😂 #shorts #приколы #нг",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Анекдот в кадре",
+   "handle": "@Анекдотвкадре",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#нг",
+    "#приколы"
    ]
   },
   {
@@ -144,8 +140,8 @@
    "id": "Ca6JOssbGtU",
    "kind": "video",
    "title": "500 ОДЕССКИХ МУДРОСТЕЙ! ТОП коротких анекдотов, фраз и цитат (Мега-сборник для хорошего настроения)",
-   "views": 375528,
-   "views_txt": "375 528 просмотров",
+   "views": 375547,
+   "views_txt": "375 547 просмотров",
    "age": "1 г. назад",
    "length": "1:44:39",
    "channel": "Анекдот по поводу",
@@ -195,27 +191,6 @@
    ]
   },
   {
-   "id": "k26wn5kYKpM",
-   "kind": "short",
-   "title": "Зачем нужны семечки на Новый год? 😂 #shorts #приколы #нг",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Анекдот в кадре",
-   "handle": "@Анекдотвкадре",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#нг",
-    "#приколы"
-   ]
-  },
-  {
    "id": "W4td1kjuAR0",
    "kind": "short",
    "title": "😂 Бизнесмен в отпуске! ЛОЛ Анекдоты.",
@@ -232,9 +207,9 @@
    "tags": []
   },
   {
-   "id": "4AYbkr9FDjw",
+   "id": "iv4yq09HfJU",
    "kind": "short",
-   "title": "«Что вы даже не спросите, как дела?» — «Но вы же потом не заткнётесь!» 😂 Одесский анекдот #shorts",
+   "title": "Анекдоты: Давид Моисеевич, там же одна соя!— Всё нормально, это я для гостей! 😂 #shorts #юмор",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -247,32 +222,53 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#shorts"
+    "#shorts",
+    "#юмор"
    ]
   },
   {
-   "id": "stdUaM4k0BI",
+   "id": "Fcy-vuvzEUY",
    "kind": "short",
-   "title": "Когда жена слишком заботливая! 😂 #жена #муж #машина  #приколы #анекдот #юмор #короткиеанекдоты",
-   "views": 25666,
+   "title": "Билет в баню на одно лицо 😂 #shorts #юмор #анекдот(51 символ)",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Кассета Анекдотов",
-   "handle": "@КассетаАнекдотов",
+   "channel": "10 Second Comedy",
+   "handle": "@10SecondComedyTV",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-24T07:00:40+00:00",
    "channel_subs": null,
-   "age_h": 119.23073017555556,
-   "per_day": 5166,
+   "age_h": null,
+   "per_day": null,
    "tags": [
+    "#shorts",
     "#анекдот",
-    "#жена",
-    "#короткиеанекдоты",
-    "#машина",
-    "#муж",
-    "#приколы",
+    "#юмор"
+   ]
+  },
+  {
+   "id": "XG6GB3xHiOc",
+   "kind": "short",
+   "title": "долго живут? #анекдот #сатира #automobile #смехпродлеваетжизнь #юмор #шуточное #отношения #нашиком",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "ИИ-ШУТКИ ",
+   "handle": "@Лёляугар",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#automobile",
+    "#анекдот",
+    "#нашиком",
+    "#отношения",
+    "#сатира",
+    "#смехпродлеваетжизнь",
+    "#шуточное",
     "#юмор"
    ]
   },
@@ -303,29 +299,33 @@
    ]
   },
   {
-   "id": "PBKuFOlAlrw",
+   "id": "k5ZWN5Xd9y4",
    "kind": "short",
-   "title": "КУПИТЕ РОЗЫ НА РАДОСТЯХ, ЧТО ТАКАЯ СПОКОЙНАЯ ЖИЗНЬ! Смешное видео и смех до слёз 😂 #shorts #приколы",
+   "title": "Кто виноват Конечно, учительница! 😂 #школа #учитель  #приколы #анекдот #юмор #короткиеанекдоты",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "СМЕХ ДО СЛЁЗ",
-   "handle": "@СМЕХ_ДО_СЛЁЗ_1",
+   "channel": "Кассета Анекдотов",
+   "handle": "@КассетаАнекдотов",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#shorts",
-    "#приколы"
+    "#анекдот",
+    "#короткиеанекдоты",
+    "#приколы",
+    "#учитель",
+    "#школа",
+    "#юмор"
    ]
   },
   {
-   "id": "zRGXclcBV_I",
+   "id": "PBKuFOlAlrw",
    "kind": "short",
-   "title": "Такси за 30 рублей в минус 30",
+   "title": "КУПИТЕ РОЗЫ НА РАДОСТЯХ, ЧТО ТАКАЯ СПОКОЙНАЯ ЖИЗНЬ! Смешное видео и смех до слёз 😂 #shorts #приколы",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -336,7 +336,28 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts",
+    "#приколы"
+   ]
+  },
+  {
+   "id": "4AYbkr9FDjw",
+   "kind": "short",
+   "title": "«Что вы даже не спросите, как дела?» — «Но вы же потом не заткнётесь!» 😂 Одесский анекдот #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
   },
   {
    "id": "Xhu9U62-k-A",
@@ -388,53 +409,6 @@
    ]
   },
   {
-   "id": "k5ZWN5Xd9y4",
-   "kind": "short",
-   "title": "Кто виноват Конечно, учительница! 😂 #школа #учитель  #приколы #анекдот #юмор #короткиеанекдоты",
-   "views": 32487,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-27T07:00:07+00:00",
-   "channel_subs": null,
-   "age_h": 47.23989684222222,
-   "per_day": 16504,
-   "tags": [
-    "#анекдот",
-    "#короткиеанекдоты",
-    "#приколы",
-    "#учитель",
-    "#школа",
-    "#юмор"
-   ]
-  },
-  {
-   "id": "zFMp-7MmuxU",
-   "kind": "short",
-   "title": "Ну и мешочек нам достался! Анекдоты с хитринкой 😂 #юмор #анекдоты #прикол #смешно #ЮморХарьков",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#анекдоты",
-    "#прикол",
-    "#смешно",
-    "#юмор",
-    "#юморхарьков"
-   ]
-  },
-  {
    "id": "CizgwiOv8JI",
    "kind": "short",
    "title": "3 жизненных анекдота за минуту, которые поднимут настроение 😂✨ #shorts #анекдот",
@@ -451,6 +425,46 @@
    "tags": [
     "#shorts",
     "#анекдот"
+   ]
+  },
+  {
+   "id": "c3d0u7VhcyI",
+   "kind": "short",
+   "title": "Милиционер не ожидал такого ответа 😂 #юмор #анекдот #шутка #прикол #смех",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#анекдот",
+    "#прикол",
+    "#смех",
+    "#шутка",
+    "#юмор"
+   ]
+  },
+  {
+   "id": "zf669Ujlp3A",
+   "kind": "short",
+   "title": "Смешной анекдот про больницу и гробовщика. #анекдотдня",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#анекдотдня"
    ]
   },
   {
@@ -475,6 +489,22 @@
    ]
   },
   {
+   "id": "Cg1MFgh_Pck",
+   "kind": "short",
+   "title": "Три жизненные шутки с неожиданной правдой.",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
    "id": "MuEyCweVAWM",
    "kind": "short",
    "title": "«Когда несёшь две курицы-гриль»: самый жизненный мем 😂 #мем #сатира #комедия #юмор #шуточное",
@@ -497,9 +527,9 @@
    ]
   },
   {
-   "id": "iv4yq09HfJU",
+   "id": "stdUaM4k0BI",
    "kind": "short",
-   "title": "Анекдоты: Давид Моисеевич, там же одна соя!— Всё нормально, это я для гостей! 😂 #shorts #юмор",
+   "title": "Когда жена слишком заботливая! 😂 #жена #муж #машина  #приколы #анекдот #юмор #короткиеанекдоты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -511,61 +541,12 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#shorts",
-    "#юмор"
-   ]
-  },
-  {
-   "id": "zf669Ujlp3A",
-   "kind": "short",
-   "title": "Смешной анекдот про больницу и гробовщика. #анекдотдня",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#анекдотдня"
-   ]
-  },
-  {
-   "id": "Cg1MFgh_Pck",
-   "kind": "short",
-   "title": "Три жизненные шутки с неожиданной правдой.",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "6wdRoWjjyUQ",
-   "kind": "short",
-   "title": "Смешное видео про мужей и жену #юмор #скетч #смешноевидео ￼",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#скетч",
-    "#смешноевидео",
+    "#анекдот",
+    "#жена",
+    "#короткиеанекдоты",
+    "#машина",
+    "#муж",
+    "#приколы",
     "#юмор"
    ]
   },
@@ -593,6 +574,22 @@
     "#шортс",
     "#юмор"
    ]
+  },
+  {
+   "id": "pbc2S4htaGE",
+   "kind": "short",
+   "title": "О чём стоит спросить подругу до поездки в отпуск",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "lxINRqQdJm4",

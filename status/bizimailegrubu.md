@@ -1,5 +1,5 @@
 # Bizim Aile Grubu  (@bizimailegrubu)
-Проверено: 2026-12-29 06:14 UTC
+Проверено: 2026-12-29 07:17 UTC
 
 - Страница канала: HTTP 200; ID: UCCovjC-H0G_Lt8P6rGYQEEA
 - RSS: попыток 5, последний ответ HTTP 503

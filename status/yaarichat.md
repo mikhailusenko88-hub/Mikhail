@@ -1,5 +1,5 @@
-# yaarichat  (@yaarichat)
-Проверено: 2026-12-29 06:14 UTC
+# Yaari Chat  (@yaarichat)
+Проверено: 2026-12-29 07:17 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
 - RSS: попыток 5, последний ответ HTTP 503
@@ -10,6 +10,7 @@
 ## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · hrcTB2ky76I
 - ? · Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8O4lLgQeuFo
 - ? · Homework na karne ka sabse solid bahana 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · H9ClFDBp-HY
 - ? · Jab Mummy ko thand lagti hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · Ea2epgXlDVY
@@ -39,4 +40,3 @@
 - ? · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
 - ? · Dadi ne meri bachpan ki photo DP lagayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · CfO3K-3LSIo
 - ? · Dadi aur Smart TV 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · l3lP6E-1Bnk
-- ? · Dadi ne sabzi wale ko QR se pay kiya 😳 | Desi Family Chat | देसी फैमिली चैट #shorts · iNOGYcsj5kQ

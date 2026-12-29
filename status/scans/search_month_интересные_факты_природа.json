@@ -2,7 +2,7 @@
  "spec": "search-month:интересные факты природа",
  "url": "https://www.youtube.com/results?search_query=%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BD%D1%8B%D0%B5%20%D1%84%D0%B0%D0%BA%D1%82%D1%8B%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-29 06:14 UTC",
+ "checked": "2026-12-29 07:17 UTC",
  "header": "",
  "items": [
   {
@@ -49,28 +49,6 @@
    ]
   },
   {
-   "id": "xUwoO3jIjos",
-   "kind": "short",
-   "title": "Как крошечные водоросли построили скалы #ИнтересныеФакты #ФактыДляСна #Природа #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Дремозавр",
-   "handle": "@Дремозавр",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#интересныефакты",
-    "#природа",
-    "#фактыдлясна"
-   ]
-  },
-  {
    "id": "ImM0aEOC3EA",
    "kind": "short",
    "title": "😳 10 природных явлений Китая, которые выглядят как спецэффекты #факты #хочуфакты",
@@ -91,40 +69,6 @@
    ]
   },
   {
-   "id": "3F5_0ER0fyU",
-   "kind": "short",
-   "title": "Зачем рыбка целую неделю рисует узор, который сотрёт море?",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Тайная жизнь природы",
-   "handle": "@tainayajiznprirodi",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "N8NvAh4Lxu4",
-   "kind": "short",
-   "title": "Интересные факты о природе: пробковый дуб, янтарь, мимоза, морской конёк, цунами, клубника и ленивец",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "KvizoClick",
-   "handle": "@kvizoclick",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "RT2EHsaj6Uc",
    "kind": "short",
    "title": "Почему один берег кратера кажется двумя разными горами?",
@@ -134,6 +78,23 @@
    "length": "",
    "channel": "Истории природы",
    "handle": "@Историиприроды-щ7э",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "3F5_0ER0fyU",
+   "kind": "short",
+   "title": "Зачем рыбка целую неделю рисует узор, который сотрёт море?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Тайная жизнь природы",
+   "handle": "@tainayajiznprirodi",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -159,20 +120,23 @@
    "tags": []
   },
   {
-   "id": "CtXkeUEF-fg",
+   "id": "MZlVf-THYdo",
    "kind": "short",
-   "title": "Зачем морской выдре кармашки? 🦦",
+   "title": "Почему лёд помогает рыбам пережить зиму? 🐟❄️ #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Атлас Природы",
-   "handle": "@BioTea_Pod",
+   "channel": "Почему? Как?",
+   "handle": "@pochemutak.minute",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
-   "tags": []
+   "tags": [
+    "#shorts"
+   ]
   },
   {
    "id": "wKEytvkW1Mc",
@@ -186,6 +150,7 @@
    "handle": "@Zukhbaia_YouTube",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -195,24 +160,6 @@
     "#интересныефакты",
     "#природа",
     "#факты"
-   ]
-  },
-  {
-   "id": "MZlVf-THYdo",
-   "kind": "short",
-   "title": "Почему лёд помогает рыбам пережить зиму? 🐟❄️ #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Почему? Как?",
-   "handle": "@pochemutak.minute",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
    ]
   },
   {
@@ -241,6 +188,22 @@
    "length": "",
    "channel": "ЕСТЬ О ЧЁМ",
    "handle": "@estochem_media.mp4",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "AtIHYsKqGMs",
+   "kind": "short",
+   "title": "Как осьминог пробует мир на вкус? 🐙",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Атлас Природы",
+   "handle": "@BioTea_Pod",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -282,22 +245,6 @@
    ]
   },
   {
-   "id": "AtIHYsKqGMs",
-   "kind": "short",
-   "title": "Как осьминог пробует мир на вкус? 🐙",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "VYmZGcDb4fU",
    "kind": "short",
    "title": "Почему у косули зимой исчезают рога? #shorts",
@@ -305,8 +252,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "mirfaktovvideo",
+   "handle": "@mirfaktovvideo",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -316,15 +263,15 @@
    ]
   },
   {
-   "id": "Qvd0Azu9bFg",
+   "id": "8W72RJJjdKg",
    "kind": "short",
-   "title": "Ледник Бирдмора — выжить почти невозможно ❄",
+   "title": "Шельфовый ледник Росса — выжить почти невозможно ❄",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "Опасные и невозможные места Земли",
+   "handle": "@ОпасныеиневозможныеместаЗемли",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -349,30 +296,6 @@
     "#интересныеместа",
     "#необычныеместа",
     "#природа"
-   ]
-  },
-  {
-   "id": "pmCxC7RsRbQ",
-   "kind": "short",
-   "title": "Дикая красота природы 🦁 #львица #животные #природа #интересныефакты #невероятно #юмор #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#животные",
-    "#интересныефакты",
-    "#львица",
-    "#невероятно",
-    "#природа",
-    "#юмор"
    ]
   },
   {
@@ -447,6 +370,42 @@
    "tags": []
   },
   {
+   "id": "vnfdujJ_kzU",
+   "kind": "short",
+   "title": "Деревьев больше, чем звёзд в галактике 🌲 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "-McpKXswfNc",
+   "kind": "short",
+   "title": "Что горит у горихвостки? #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "Mi87aW5YVfY",
    "kind": "short",
    "title": "Путешествие полярной крачки #Shorts",
@@ -463,6 +422,38 @@
    "tags": [
     "#shorts"
    ]
+  },
+  {
+   "id": "28MCvQhpOLs",
+   "kind": "short",
+   "title": "Как Селенга добавляет сушу Байкалу?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "tEzxGtTZIn8",
+   "kind": "short",
+   "title": "10 Самых Удивительных Природных Чудес Планеты! 🌍😱",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   }
  ]
 }

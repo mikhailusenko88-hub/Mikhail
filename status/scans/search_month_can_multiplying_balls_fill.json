@@ -2,9 +2,26 @@
  "spec": "search-month:can multiplying balls fill",
  "url": "https://www.youtube.com/results?search_query=can%20multiplying%20balls%20fill&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-29 06:14 UTC",
+ "checked": "2026-12-29 07:17 UTC",
  "header": "",
  "items": [
+  {
+   "id": "Fx-4Lo8tOAs",
+   "kind": "video",
+   "title": "Multiplying Balls Fill Every Shape | 10 Min Oddly Satisfying",
+   "views": 161,
+   "views_txt": "161 просмотр",
+   "age": "2 нед. назад",
+   "length": "10:53",
+   "channel": "How It's Built",
+   "handle": "@HowItsBuilt-f9y",
+   "channel_id": "UCqmBYQmEhLjc1Jkk4FYsy8w",
+   "snippet": "1 ball. Every wall hit splits it in 2. Watch 13 shapes fill up with multiplying balls, 3 at a time, for almost 11 minutes of oddly satisfying ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
   {
    "id": "GKyWIGqdTSU",
    "kind": "short",
@@ -23,30 +40,10 @@
    "tags": []
   },
   {
-   "id": "811PZ8Arq9g",
-   "kind": "short",
-   "title": "How many balls before it bursts? 💥 #shorts",
-   "views": 1221,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Ball Multiply",
-   "handle": "@ball.multiply",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-28T06:58:56+00:00",
-   "channel_subs": null,
-   "age_h": 23.259619064444447,
-   "per_day": 1259,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
    "id": "soTTmYl0VJU",
    "kind": "short",
    "title": "Can One Ball Multiply and Fill the Spiral?",
-   "views": 23,
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -54,50 +51,10 @@
    "handle": "@jjaa6072",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-27T16:00:17+00:00",
    "channel_subs": null,
-   "age_h": 38.23711906444445,
-   "per_day": 14,
+   "age_h": null,
+   "per_day": null,
    "tags": []
-  },
-  {
-   "id": "sozO-Mhsu7Q",
-   "kind": "short",
-   "title": "1 bounce = 2 balls. Can they fill the 🎄? #satisfying #simulation",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Ball Multiply",
-   "handle": "@ballmultiplyhq",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
-    "#simulation"
-   ]
-  },
-  {
-   "id": "TxtNQQKzO14",
-   "kind": "short",
-   "title": "1 Ball Multiplies Into ~150 Balls! 😱 #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ViralLoop",
-   "handle": "@ViralLoop-l3k",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
   },
   {
    "id": "QsZ7smle-aM",
@@ -117,15 +74,15 @@
    "tags": []
   },
   {
-   "id": "VSHX_SeKVyU",
+   "id": "TxtNQQKzO14",
    "kind": "short",
-   "title": "Every Collision Spawns a New Ball 😱 2 → 237 Balls #shorts",
+   "title": "1 Ball Multiplies Into ~150 Balls! 😱 #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Ball Multiply ASMR",
-   "handle": "@ballmultiplyasmr",
+   "channel": "ViralLoop",
+   "handle": "@ViralLoop-l3k",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -159,6 +116,63 @@
    ]
   },
   {
+   "id": "BgPG0hdgt4Y",
+   "kind": "short",
+   "title": "1 Ball Multiplies to 89! 😱 #satisfying #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "SatisfyLoop",
+   "handle": "@AllauddinKhan-w6e",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#satisfying",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "811PZ8Arq9g",
+   "kind": "short",
+   "title": "How many balls before it bursts? 💥 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Ball Multiply",
+   "handle": "@ball.multiply",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "VSHX_SeKVyU",
+   "kind": "short",
+   "title": "Every Collision Spawns a New Ball 😱 2 → 237 Balls #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Ball Multiply ASMR",
+   "handle": "@ballmultiplyasmr",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "8mM6nLiAq4Y",
    "kind": "short",
    "title": "1 Ball Keeps Multiplying… Will They All Fit? 🤯 #Shorts",
@@ -168,6 +182,24 @@
    "length": "",
    "channel": "SpinSplitRepeat",
    "handle": "@SpinSplitRepeat",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "NpJnKHs3qbQ",
+   "kind": "short",
+   "title": "Multiply or Delete? Can the Balls Reach 100? #Shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "OrbitFlux Lab",
+   "handle": "@OrbitFlux_Lab",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -255,8 +287,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Pawployees",
-   "handle": "@pawployees",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -273,8 +305,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Bouncy Ball 106",
-   "handle": "@bouncyball106",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -304,9 +336,9 @@
    ]
   },
   {
-   "id": "MXgWTm1RJNI",
+   "id": "X5-8QtumJ8c",
    "kind": "short",
-   "title": "Ball Multiply DAY 3 🌀 2x Faster Spin — Can It Still Reach 500? #shorts",
+   "title": "Ball Multiply DAY 2 🤯 +2 Balls Per Bounce — Can It Reach 1000? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -444,24 +476,6 @@
    "tags": [
     "#math",
     "#satisfying"
-   ]
-  },
-  {
-   "id": "X5-8QtumJ8c",
-   "kind": "short",
-   "title": "Ball Multiply DAY 2 🤯 +2 Balls Per Bounce — Can It Reach 1000? #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
    ]
   }
  ]

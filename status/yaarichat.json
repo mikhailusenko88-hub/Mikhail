@@ -2,14 +2,23 @@
  "handle": "yaarichat",
  "page_status": 200,
  "channel_id": "UCCRN6OoNQydbry0DY2JHLiw",
- "title": null,
- "description": "",
+ "title": "Yaari Chat",
+ "description": "Yaari Chat 😂 — dosti, pyaar aur padhai ki sabse funny WhatsApp chats!\n\nBestie ki roasting, crush ko propose, exam se pehle ki raat, hostel ki masti — sab ek chat mein.\n\n📱 Roz 3 nayi chats — 12:30 PM, ",
  "header": [],
  "alerts": [],
- "images": {},
- "checked": "2026-12-29 06:14 UTC",
+ "images": {
+  "avatar": "https://yt3.googleusercontent.com/clCCz2Y9SezP2xlQf0cXZyxQczZiVy3Yrkwty4D_OC-8jliW5beVVVjRE8p4rY-4wp6y8wUfIw=s900-c-k-c0x00ffffff-no-rj",
+  "banner": "https://yt3.googleusercontent.com/8Oje9AiAqvZsVGAvSFhJvm29yij6eF325A7OazsnP9pFlxfYNxTr3GnaoEIac1hLeRnJ0oJ9tq0=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
+ },
+ "checked": "2026-12-29 07:17 UTC",
  "shorts_status": 200,
  "shorts": [
+  {
+   "id": "hrcTB2ky76I",
+   "title": "Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts",
+   "views": "",
+   "a11y": "Воспроизвести короткое видео \"Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts, 4 просмотра\""
+  },
   {
    "id": "8O4lLgQeuFo",
    "title": "Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
@@ -291,12 +300,6 @@
    "title": "Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts",
    "views": "",
    "a11y": "Воспроизвести короткое видео \"Saasu Maa: «Daal mein namak zyada tha» 😂 | Desi Family Chat #shorts, 1,1 тысячи просмотров\""
-  },
-  {
-   "id": "sI6tQ960iGw",
-   "title": "Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts",
-   "views": "",
-   "a11y": "Воспроизвести короткое видео \"Papa ne UPI se 5000 bhej diye 😳 | Family WhatsApp Chat #shorts, 1,2 тысячи просмотров\""
   }
  ],
  "rss_status": 503,
