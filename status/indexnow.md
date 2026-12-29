@@ -1,3 +1,15 @@
+# IndexNow — 2026-12-29 09:33 UTC, коммит 7c55b8a
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (2) из 6 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/stati/
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-28 09:55 UTC, коммит e4dcc64
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (12) из 16 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -489,10 +501,3 @@
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
 }
-
----
-
-# IndexNow — 2026-12-17 09:40 UTC, коммит 3586f29
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (0) из 135 изменённых файлов; без изменений по сути (только ?v=): 132
-- отправлять нечего (изменились не страницы)
