@@ -1,0 +1,118 @@
+{
+ "build": "89",
+ "lang": "tr",
+ "tag": "_f1",
+ "lenk": 1.15,
+ "tkey": "tr",
+ "src": {
+  "engine": "canora",
+  "voice": "elif"
+ },
+ "fit": 0.9994,
+ "gain_music": 0.2236,
+ "gain_voice": 0.5863,
+ "lufs": -15.2,
+ "dur": 538.29,
+ "lines": 3,
+ "done": 3,
+ "clear_avg": 50.0,
+ "low": [
+  25,
+  167
+ ],
+ "stretched": [],
+ "over": [],
+ "minutes": 8.2,
+ "syl_ru": 4.7,
+ "syl": 2.5,
+ "len_ratio": 1.16,
+ "fast": [
+  25,
+  167
+ ],
+ "rows": [
+  {
+   "i": 25,
+   "name": "Филя",
+   "t": 83.647,
+   "ru": "Ой! Мой хвостик на месте?",
+   "text": "Ay! Kuyruğum?",
+   "lid": 0.974,
+   "src": "canora:elif",
+   "heard": "Ayet, kuyruğum et.",
+   "clear": 50.0,
+   "extra": 2,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.09,
+   "over": 0.01,
+   "sec": 1.66,
+   "window": 1.65,
+   "ru_sec": 1.43,
+   "syl_ru": 4.9,
+   "syl": 2.4
+  },
+  {
+   "i": 167,
+   "name": "Филя",
+   "t": 502.654,
+   "ru": "И что?",
+   "text": "Yani?",
+   "lid": 0.0,
+   "src": "canora:elif",
+   "heard": "Yana",
+   "clear": 0.0,
+   "extra": 1,
+   "shift": 0.0,
+   "speed": 1.45,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 0.81,
+   "window": 0.83,
+   "ru_sec": 0.61,
+   "syl_ru": 3.3,
+   "syl": 2.5
+  },
+  {
+   "i": 178,
+   "name": "Филя",
+   "t": 523.19,
+   "ru": "Правда! Зачем коту усы?",
+   "text": "Bıyık ne işe yarar?",
+   "takes": [
+    3.69,
+    3.81
+   ],
+   "lid": 0.997,
+   "src": "canora:elif",
+   "mos": 3.81,
+   "heard": "Bıyık ne işe yarar?",
+   "clear": 100.0,
+   "extra": 0,
+   "shift": 0.0,
+   "speed": 1.117,
+   "tempo": 1.0,
+   "over": 0.0,
+   "sec": 1.77,
+   "window": 1.92,
+   "ru_sec": 1.7,
+   "syl_ru": 4.7,
+   "syl": 3.4
+  }
+ ],
+ "mos_avg": 3.81,
+ "takes": 2,
+ "qrise": 0.0,
+ "q_rise": [],
+ "lid_avg": 0.66,
+ "lid_by_hero": {
+  "Филя": 0.66
+ },
+ "natref": [
+  "Барсик",
+  "Пик",
+  "Рон",
+  "Топа",
+  "Филя"
+ ]
+}
