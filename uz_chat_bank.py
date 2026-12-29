@@ -3764,3 +3764,15 @@ assert len(SERIES_NAMES) == len(SERIES)
 assert all(k in CHATS for k in SERIES_KEYS) and not set(SERIES_KEYS) & set(ORDER)
 for _s in SERIES:
     assert all(len(CHATS[k]["msgs"]) == len(CHATS[k]["ru"]) for k in _s), _s
+
+# 29.12.2026 (Михаил: «новогодние темы 30–31 погонять — интересно, как у них зайдут»): по две новогодние в день
+# 30 и 31.12 — утро (09:35) и вечер (19:35), днём (13:35) обычная; 01.01 утром — «Buvijon: Yangi yil bilan!»,
+# 02.01 утром — «Oyijon: Ovqat qoldi, olib ket». Без этого очередь успевала только по одной в день, а «Soat 12 da
+# hamma uyda bo'lsin» (окно 30–31.12) пропускалась. Откат — удалить этот блок.
+_NY_SEQ = ["uz_xotin_rasm", "uz_guruh_menyu", "uz_qoshni_parma", "uz_xotin_olivye", "uz_guruh_31",
+           "uz_buvi_halim", "uz_dada_salyut", "uz_buvi_tabrik", "uz_dada_futbol", "uz_guruh_internet", "uz_oyi_qoldi"]
+_pos = min(ORDER.index(_k) for _k in _NY_SEQ)
+for _k in _NY_SEQ:
+    ORDER.remove(_k)
+ORDER[_pos:_pos] = _NY_SEQ
+assert len(ORDER) == len(set(ORDER))
