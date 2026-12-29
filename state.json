@@ -419,6 +419,16 @@
    "title": "Атам: «Былтыркы балаты кайда?» 😂 Жазышуу · Переписка с папой #shorts",
    "pl": true,
    "at": "2026-12-29 09:22 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 2,
+   "key": "kg_apa_salut",
+   "no": 43,
+   "link": "https://youtube.com/shorts/qenVnhHuHmM",
+   "title": "Апам: «Салютту ким алды?» 😂 Жазышуу · Переписка с мамой #shorts",
+   "pl": true,
+   "at": "2026-12-29 13:23 МСК"
   }
  ],
  "chat_done": [
@@ -463,6 +473,7 @@
   "kg_ayal_tost",
   "kg_group_olivie",
   "kg_apa_janyjyl",
-  "kg_ata_balaty"
+  "kg_ata_balaty",
+  "kg_apa_salut"
  ]
 }
