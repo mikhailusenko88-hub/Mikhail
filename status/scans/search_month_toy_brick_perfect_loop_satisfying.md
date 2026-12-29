@@ -1,28 +1,28 @@
 # Скан: search-month:toy brick perfect loop satisfying
-Проверено: 2026-12-28 18:14 UTC · HTTP 200 · найдено 20
+Проверено: 2026-12-29 06:40 UTC · HTTP 200 · найдено 20
 Ссылка: https://www.youtube.com/results?search_query=toy%20brick%20perfect%20loop%20satisfying&sp=EgIIBA%3D%3D
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | 48824 | 6 дн | 8137 | Slabloop (@Slabloop, ?) | 0:06 | Toy Bricks Fill the Hole… Watch It Twice 🧱 #satisfying #loop #shorts |
-| 2 | 2748 | 6 ч | 11225 | Soft Click (@SoftClickTV, ?) | 0:07 | Toy Bricks Shrink Into A Hole That Never Ends 🧱 (Perfect Loop) |
-| 3 | 24559 | ? | ? | cartoon3D (@cartoon3D-v6o, ?) | 0:07 | Tiny Toy Bricks Fill The Missing Brick Forever 🧱 |
-| 4 | 50804 | ? | ? | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | 120 Toy Bricks Perfect Loop 🧱 How deep does it go? / Dice Spiral Ep 15 #satisfying #3danim |
-| 5 | 3348 | 10 дн | 334 | 3D Physics Loop (@3DPhysicsLoop, ?) | 0:07 | So Satisfying Toy Bricks Out of the Hole ASMR Fit Loop #relaxing #lego #metal |
-| 6 | 4216546 | 4 дн | 1054136 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Christmas Ep 5 Perfect Loop 🎄 Smaller or deeper? #satisfying |
-| 7 | 62570 | 9 дн | 6952 | LoopTivo (@LoopTivo, ?) | 0:07 | Satisfying Infinite 3D Brick Loop 🔁 #shorts #Satisfying #Simulation |
-| 8 | 69323 | 13 дн | 5332 | foozymon (@foozymon, ?) | 0:07 | 80 Tiny Christmas Toy Bricks, 1 Empty Square… It Never Ends ♾️🎄 |
-| 9 | 1904 | 3 дн | 634 | Cubetown (@cubetownrules, ?) | 0:07 | Endless Christmas Toy Bricks 🎄 Every Tiny Brick Finds Its Spot... Forever Satisfying Loop |
-| 10 | 27758 | ? | ? | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:07 | Toy Bricks Perfect Loop 🧱 Will the last one fit? / Puzzle Ep 5 #satisfying #3danimation |
-| 11 | 856 | 1 ч | 20544 | cremeyasmr  (@cremeyasmr, ?) | 0:09 | Infinite brick loop 🍓 80 clicks, one gap left #satisfying #asmr |
-| 12 | 6806852 | ? | ? | Oddlume (@oddlumelab, ?) | 0:09 | 120 Bricks This Time, Still One Gap Left 🧱 / Satisfying 3D Loop #oddlysatisfying |
-| 13 | 44640 | 8 дн | 5580 | LoopTivo (@LoopTivo, ?) | 0:09 | Satisfying Infinite 3D Brick Loop 🔁 #shorts #Satisfying #Simulation |
-| 14 | 45491 | 5 дн | 9098 | Perfect Drop (@PerfectDropLoops, ?) | 0:07 | Padauk Blocks Slide Clockwise in a Perfect Loop 🪵 |
-| 15 | 52884 | 11 дн | 4807 | Pixel & Physics (@PixelPhysics1, ?) | 0:07 | Building the perfect brick pattern #shorts #satisfying #asmr |
-| 16 | 15964 | 5 дн | 3192 | Ballistic Lab (@ballisticlab-j3p, ?) | 0:19 | 24 tiny bricks, one perfect click 🧱 #satisfying #loop #shorts |
-| 17 | 48821 | 7 дн | 6974 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Glass Brick Fill Ep 2: 80 Pink Glass Bricks Perfect Loop 🧱 Smaller or deeper? # |
-| 18 | 44981 | 12 дн | 3748 | Snugloop (@Snugloop3D, ?) | 0:07 | Sky Blue & Yellow Toy Bricks Fill The Hole 🧱🔵 |
-| 19 | 26983 | 6 дн | 4497 | Squishlo (@Squishlo3D, ?) | 0:09 | This Brick Staircase Never Ends 🧱🌀 |
-| 20 | 1074 | 11 дн | 97 | Xylophone beat (@Xylophonebeat, ?) | 0:07 | Toy Bricks Perfect Fit 🧱 Satisfying Swirl Loop |
+| 1 | 1621651 | 48 ч | 810825 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Christmas Ep 8: 80 Bouncing Toy Bricks Perfect Loop 🎄 Spot the loop? #satisfyin |
+| 2 | 113572 | ? | ? | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Christmas Ep 9: Endless Toy Brick Zoom Perfect Loop 🎄 Spot the loop? #satisfyin |
+| 3 | 4815925 | 48 ч | 2407962 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Christmas Ep 7: Toy Brick Christmas Tree Perfect Loop 🎄 Spot the loop? #satisfy |
+| 4 | 48832 | 6 дн | 8138 | Slabloop (@Slabloop, ?) | 0:06 | Toy Bricks Fill the Hole… Watch It Twice 🧱 #satisfying #loop #shorts |
+| 5 | 16146 | ? | ? | Soft Click (@SoftClickTV, ?) | 0:07 | Toy Bricks Shrink Into A Hole That Never Ends 🧱 (Perfect Loop) |
+| 6 | 4222614 | 4 дн | 1055653 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | Satisfying Christmas Ep 5: 120 Christmas Toy Bricks Perfect Loop 🎄 Will it fill up? #satis |
+| 7 | 24569 | ? | ? | cartoon3D (@cartoon3D-v6o, ?) | 0:07 | Tiny Toy Bricks Fill The Missing Brick Forever 🧱 |
+| 8 | 32387 | 3 дн | 10795 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | 81 Toy Bricks Perfect Loop 🧱 Does the last gap close? / Brick81 Fill Ep 1 #satisfying #3da |
+| 9 | 88863 | 3 дн | 29621 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:08 | Satisfying Black Hole Bricks Ep 1: 80 Bricks Click In Perfect Loop 🔊 Spot the loop? #satis |
+| 10 | 3348 | 11 дн | 304 | 3D Physics Loop (@3DPhysicsLoop, ?) | 0:07 | So Satisfying Toy Bricks Out of the Hole ASMR Fit Loop #relaxing #lego #metal |
+| 11 | 50863 | ? | ? | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | 120 Toy Bricks Perfect Loop 🧱 How deep does it go? / Dice Spiral Ep 15 #satisfying #3danim |
+| 12 | 62597 | 9 дн | 6955 | LoopTivo (@LoopTivo, ?) | 0:07 | Satisfying Infinite 3D Brick Loop 🔁 #shorts #Satisfying #Simulation |
+| 13 | 19673443 | ? | ? | Tiny Physics (@tinyphysicsloops, ?) | 0:07 | The LEGO That Never Ends 🧱 |
+| 14 | 1916 | 4 дн | 479 | Cubetown (@cubetownrules, ?) | 0:07 | Endless Christmas Toy Bricks 🎄 Every Tiny Brick Finds Its Spot... Forever Satisfying Loop |
+| 15 | 69325 | ? | ? | foozymon (@foozymon, ?) | 0:07 | 80 Tiny Christmas Toy Bricks, 1 Empty Square… It Never Ends ♾️🎄 |
+| 16 | 47649 | 6 дн | 7941 | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:09 | 80 Toy Bricks Spiral Into One Hole 🔊 #satisfying #3danimation #asmr |
+| 17 | 27522 | 24 ч | 27522 | Daniel Satisfying (@Danielsatisfying, ?) | 0:10 | Every Brick Fits Perfectly… Forever 🧱 |
+| 18 | 27831 | ? | ? | For Some Reason Satisfying (@forsomereasonsatisfying, ?) | 0:07 | Toy Bricks Perfect Loop 🧱 Will the last one fit? / Puzzle Ep 5 #satisfying #3danimation |
+| 19 | 1074 | 11 дн | 97 | Xylophone beat (@Xylophonebeat, ?) | 0:07 | Toy Bricks Perfect Fit 🧱 Satisfying Swirl Loop |
+| 20 | 6829520 | ? | ? | Oddlume (@oddlumelab, ?) | 0:09 | 120 Bricks This Time, Still One Gap Left 🧱 / Satisfying 3D Loop #oddlysatisfying |
 
-Хэштеги у первых 30: #satisfying ×10, #shorts ×5, #loop ×2, #3danimation ×2, #simulation ×2, #asmr ×2, #lego ×1, #metal ×1, #relaxing ×1, #oddlysatisfying ×1
+Хэштеги у первых 30: #satisfying ×11, #3danimation ×4, #shorts ×2, #loop ×1, #lego ×1, #metal ×1, #relaxing ×1, #simulation ×1, #asmr ×1, #oddlysatisfying ×1
