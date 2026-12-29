@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-29 слот 4: переписка №89 uz_kelin_romol https://youtube.com/shorts/cYvNKhIIJ0M, за 43 с
+ВЫЛОЖЕНО 2026-12-29 слот 1: переписка №90 uz_boshliq_kech https://youtube.com/shorts/baaOHDr6E60, за 41 с
 
 {
- "title": "Qaynonamga roʻmol oldim ❤️ Yozishma · Свекровь и невестка #shorts",
- "description": "Qahramon: Madina · Герой: Мадина\n\nQaynonam bilan yozishma 🙂\n\n— Oyijon, sizga roʻmol oldim ❤️\n— Rahmat, qizim! Qanaqa rangda?\n— Qizil\n— Voy, men qizilni yoqtirmayman…\n— Lekin sen olganing uchun har kuni oʻrayman ❤️\n\nПереписка (перевод):\n— Мама, купила вам платок ❤️\n— Спасибо, доченька! Какого цвета?\n— Красного\n— Ой, я не люблю красный…\n— Но раз ты купила, буду носить каждый день ❤️\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Bitta kichik iltimos» — Boshligʻim 🤣 Переписка с начальником #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nBoshligʻim bilan yozishma 🙂\n\n— Uxlamadingmi?\n— Yoʻq hali\n— Bitta kichik iltimos bor 🙂\n— Eshitaman\n— Ertaga ertalabgacha hisobot\n— Necha bet?\n— 50 bet 🙂\n— Endi umuman uxlamayman 😅\n\nПереписка (перевод):\n— Не спишь?\n— Ещё нет\n— Есть одна маленькая просьба 🙂\n— Слушаю\n— Отчёт к утру\n— Сколько страниц?\n— 50 страниц 🙂\n— Теперь вообще не усну 😅\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:55 режим publish, событие workflow_dispatch
-09:35:56 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:36:14 комментарии: роликов просмотрено: 15, комментариев: 68
-09:36:14 комментариев новых: 1, просьб: 0
-09:36:17   переписка uz_kelin_romol: 5 сообщений, ролик 15.1 с
-09:36:36 переписка uz_kelin_romol отрендерена за 22 с
-09:36:36 переписка №89: uz_kelin_romol (chat/uz_kelin_romol.mp4, 1.0 МБ)
-09:36:37 YouTube: https://youtube.com/shorts/cYvNKhIIJ0M
-09:36:38 в плейлисте
-09:36:39 статус: public uploaded
+13:41:42 режим publish, событие workflow_dispatch
+13:41:43 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:42:00 комментарии: роликов просмотрено: 15, комментариев: 68
+13:42:00 комментариев новых: 3, просьб: 0
+13:42:03   переписка uz_boshliq_kech: 8 сообщений, ролик 16.5 с
+13:42:21 переписка uz_boshliq_kech отрендерена за 21 с
+13:42:21 переписка №90: uz_boshliq_kech (chat/uz_boshliq_kech.mp4, 2.1 МБ)
+13:42:22 YouTube: https://youtube.com/shorts/baaOHDr6E60
+13:42:23 в плейлисте
+13:42:23 статус: public uploaded

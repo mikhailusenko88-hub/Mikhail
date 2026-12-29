@@ -180,3 +180,4 @@
 | 2026-12-28 | 2 | chat №87 | uz_s_wifi_2 | https://youtube.com/shorts/Oiw24C30lMc | public |
 | 2026-12-28 | 3 | chat №88 | uz_dost_kompaniya | https://youtube.com/shorts/RABrZX-qZ5s | public |
 | 2026-12-29 | 4 | chat №89 | uz_kelin_romol | https://youtube.com/shorts/cYvNKhIIJ0M | public |
+| 2026-12-29 | 1 | chat №90 | uz_boshliq_kech | https://youtube.com/shorts/baaOHDr6E60 | public |
