@@ -2835,6 +2835,16 @@
    "link": "https://youtube.com/shorts/baaOHDr6E60",
    "title": "«Bitta kichik iltimos» — Boshligʻim 🤣 Переписка с начальником #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 2,
+   "league": "chat",
+   "no": 91,
+   "final": false,
+   "link": "https://youtube.com/shorts/mn0ubWN61n8",
+   "title": "Qoʻshni opa yozdi: «Osh qildim, bir kosa chiqardim» 1-qism 🤣 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3581,7 +3591,9 @@
   "UgxYFKfbuCZrfXjoOCN4AaABAg",
   "UgylBwrNF50LRWmCA3d4AaABAg",
   "Ugzko_2JxXPubFC09mZ4AaABAg",
-  "UgxEx4hjo_e0JMPNEh94AaABAg"
+  "UgxEx4hjo_e0JMPNEh94AaABAg",
+  "Ugx-bdmwaJPB07-aB2V4AaABAg",
+  "Ugwse5XZT2CJObuNuxV4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4353,7 +4365,8 @@
   "uz_s_wifi_2",
   "uz_dost_kompaniya",
   "uz_kelin_romol",
-  "uz_boshliq_kech"
+  "uz_boshliq_kech",
+  "uz_s_kosa_1"
  ],
  "long_done": [
   "toy_1"

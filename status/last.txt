@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-29 слот 1: переписка №90 uz_boshliq_kech https://youtube.com/shorts/baaOHDr6E60, за 41 с
+ВЫЛОЖЕНО 2026-12-29 слот 2: переписка №91 uz_s_kosa_1 https://youtube.com/shorts/mn0ubWN61n8, за 50 с
 
 {
- "title": "«Bitta kichik iltimos» — Boshligʻim 🤣 Переписка с начальником #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nBoshligʻim bilan yozishma 🙂\n\n— Uxlamadingmi?\n— Yoʻq hali\n— Bitta kichik iltimos bor 🙂\n— Eshitaman\n— Ertaga ertalabgacha hisobot\n— Necha bet?\n— 50 bet 🙂\n— Endi umuman uxlamayman 😅\n\nПереписка (перевод):\n— Не спишь?\n— Ещё нет\n— Есть одна маленькая просьба 🙂\n— Слушаю\n— Отчёт к утру\n— Сколько страниц?\n— 50 страниц 🙂\n— Теперь вообще не усну 😅\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Qoʻshni opa yozdi: «Osh qildim, bir kosa chiqardim» 1-qism 🤣 #shorts",
+ "description": "Qahramon: Madina · Герой: Мадина\n\nQoʻshni opa bilan yozishma 🙂\n\n— Madina, osh qildim, bir kosa chiqardim 😍\n— Rahmat, opa! Kosangizni ertaga qaytaraman\n— Shoshilmang. Faqat boʻsh qaytarmang 🙂\n— Opa, kosangizga chuchvara solib chiqdim 😍\n— Voy, rahmat! Endi men qarzdor boʻldim 😅\n— Ertaga somsa bilan qaytaraman 👀\n— Opa… bu kosa bizdan chiqmay qoladi-ku 🤣\n\nПереписка (перевод):\n— Мадина, сделала плов, вынесла вам миску 😍\n— Спасибо, апа! Миску завтра верну\n— Не спешите. Только пустой не возвращайте 🙂\n— Апа, положила в вашу миску чучвару 😍\n— Ой, спасибо! Теперь я в долгу 😅\n— Завтра верну с самсой 👀\n— Апа… так эта миска от нас никогда не уйдёт 🤣\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,22 @@
 }
 
 --- журнал (время Ташкента) ---
-13:41:42 режим publish, событие workflow_dispatch
-13:41:43 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:42:00 комментарии: роликов просмотрено: 15, комментариев: 68
-13:42:00 комментариев новых: 3, просьб: 0
-13:42:03   переписка uz_boshliq_kech: 8 сообщений, ролик 16.5 с
-13:42:21 переписка uz_boshliq_kech отрендерена за 21 с
-13:42:21 переписка №90: uz_boshliq_kech (chat/uz_boshliq_kech.mp4, 2.1 МБ)
-13:42:22 YouTube: https://youtube.com/shorts/baaOHDr6E60
-13:42:23 в плейлисте
-13:42:23 статус: public uploaded
+16:35:45 режим publish, событие workflow_dispatch
+16:35:45 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:36:02 комментарии: роликов просмотрено: 15, комментариев: 67
+16:36:02 комментариев новых: 2, просьб: 0
+16:36:05   переписка uz_s_kosa_1: 8 сообщений, ролик 23.5 с
+16:36:31 переписка uz_s_kosa_1 отрендерена за 29 с
+16:36:31 переписка №91: uz_s_kosa_1 (chat/uz_s_kosa_1.mp4, 6.0 МБ)
+16:36:33 YouTube: https://youtube.com/shorts/mn0ubWN61n8
+16:36:34 в плейлисте
+16:36:34 статус: public uploaded
+16:36:35 сериал «Qoʻshnining kosasi · Serial»: uz_s_kosa_1 — плейлист: 409 {
+  "error": {
+    "code": 409,
+    "message": "Requested entity already exists",
+    "errors": [
+      {
+        "message": "Requested entity already exists",
+        "domain": "global",
+        "rea
