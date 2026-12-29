@@ -627,6 +627,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-28 19:01 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 1,
+   "key": "hi_f_shopping",
+   "no": 62,
+   "link": "https://youtube.com/shorts/hrcTB2ky76I",
+   "title": "Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-29 09:31 МСК"
   }
  ],
  "chat_done": [
@@ -690,6 +701,7 @@
   "hi_sw_sawal",
   "hi_f_mummy_sweater",
   "hi_p_homework",
-  "hi_sw_haathi"
+  "hi_sw_haathi",
+  "hi_f_shopping"
  ]
 }
