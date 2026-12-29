@@ -1430,6 +1430,12 @@ elif N == '89':   # 29.12.2026 «находка» (Снег белый?!, 08.01)
         layer = layer.filter(ImageFilter.GaussianBlur(blur * S)); layer.putalpha(ImageChops.multiply(layer.split()[3], M)); obj.alpha_composite(layer)
     L = A.layer(); ImageDraw.Draw(L).line(side(-1), fill=(40, 130, 232, 225), width=int(26 * S), joint='curve'); inside(L, 8)   # толща у краёв — гуще
     L = A.layer(); ImageDraw.Draw(L).line(side(1), fill=(70, 160, 245, 225), width=int(30 * S), joint='curve'); inside(L, 9)
+    eL, eR = side(-1), side(1); ys_ = np.array([q[1] for q in eL]); yy, xx = np.mgrid[0:BH, 0:BW]
+    xl = np.interp(yy[:, 0], ys_, [q[0] for q in eL])[:, None]; xr = np.interp(yy[:, 0], ys_, [q[0] for q in eR])[:, None]; q_ = np.clip((xx - xl) / np.maximum(1, xr - xl), 0, 1)
+    def grad_(col, al):
+        g = np.zeros((BH, BW, 4), np.uint8); g[..., :3] = col; g[..., 3] = (np.clip(al, 0, 1) * 255).astype(np.uint8); g = Image.fromarray(g, 'RGBA'); g.putalpha(ImageChops.multiply(g.split()[3], M)); obj.alpha_composite(g)
+    grad_((24, 84, 196), np.clip((q_ - .48) / .46, 0, 1) ** 1.2 * .80)   # тень вдоль правого края
+    grad_((245, 253, 255), np.exp(-((q_ - .17) / .11) ** 2) * .85)   # широкий блик вдоль левого
     def stripe(k, u0, u1, w, col, sg=-1):
         e = side(sg); c = side(-sg); pts = []
         for i in range(int(u0 * 120), int(u1 * 120)): pts.append((e[i][0] + (c[i][0] - e[i][0]) * k, e[i][1]))
@@ -1446,24 +1452,29 @@ elif N == '89':   # 29.12.2026 «находка» (Снег белый?!, 08.01)
     C = [(IX - .165 + .033 * i, .028 + .018 * math.sin(i * 2.1), .050 + .016 * math.sin(i * 1.7 + 1) + (.008 if 3 <= i <= 7 else 0)) for i in range(11)]
     for (col, ex, dy) in (((66, 66, 160, 255), 6 * S, 0), ((196, 206, 250, 255), 0, 0), ((255, 255, 255, 255), -9 * S, -.010)):
         for (x, y, r) in C: rr = r * BH + ex; d.ellipse([x * BW - rr, (y + dy) * BH - rr, x * BW + rr, (y + dy) * BH + rr], fill=col)
-    # снежок: белоснежный, с голубой тенью и крошечными льдинками
-    S_ = A.layer(); paste_h(S_, os.path.join(el, 'v_snowball.png'), KH, KX, KY, bri=1.10, sat=1.0, con=1.0)
-    sm = S_.split()[3]; rr = KH * BH / 2; cx_, cy_ = KX * BW, KY * BH - rr
-    d.ellipse([cx_ - rr - 5 * S, cy_ - rr - 5 * S, cx_ + rr + 5 * S, cy_ + rr + 5 * S], fill=(74, 88, 186, 255)); obj.alpha_composite(S_)
-    L = A.layer(); dl = ImageDraw.Draw(L); dl.ellipse([cx_ - rr, cy_ - rr, cx_ + rr, cy_ + rr], fill=(120, 150, 240, 190)); dl.ellipse([cx_ - rr * 1.18, cy_ - rr * 1.30, cx_ + rr * .84, cy_ + rr * .68], fill=(0, 0, 0, 0))
-    L = L.filter(ImageFilter.GaussianBlur(14 * S)); L.putalpha(ImageChops.multiply(L.split()[3], sm)); obj.alpha_composite(L)
-    d = ImageDraw.Draw(obj)
+    # снежок: настоящий 3D-снежок движка (16:29 — без плоского круга и узоров): объём светом, голубая тень снизу
+    S_ = A.layer(); paste_h(S_, os.path.join(el, 'v_snowball.png'), KH, KX, KY, bri=1.06, sat=1.15, con=1.10)
+    sm = S_.split()[3]; bx0, by0, bx1, by1 = sm.getbbox(); rr = (by1 - by0) / 2; cx_, cy_ = (bx0 + bx1) / 2, (by0 + by1) / 2
+    a_ = np.asarray(S_).astype(np.float32); yy, xx = np.mgrid[0:BH, 0:BW]; u = (xx - cx_) / rr; v = (yy - cy_) / rr
+    nz = np.sqrt(np.clip(1 - u * u - v * v, 0, 1)); lit = np.clip(-.42 * u - .58 * v + .70 * nz, 0, 1)
+    k = np.clip((.92 - lit) / .80, 0, 1)[..., None]   # 0 — на свету, 1 — в тени
+    a_[..., :3] = a_[..., :3] * (1 - k) + a_[..., :3] * np.array([.58, .72, .97], np.float32) * k
+    hl = (np.clip(-.40 * u - .55 * v + .73 * nz, 0, 1) ** 9)[..., None]; a_[..., :3] += (255 - a_[..., :3]) * hl * .85
+    rs = np.random.RandomState(89); bump = np.zeros((BH, BW), np.float32)   # снежная крупка: мелкие бугорки со светом слева сверху, рыхлый край
+    for sig, amp in ((3.0, 1.0), (8.0, 1.0)):
+        n_ = ndimage.gaussian_filter(rs.rand(BH, BW).astype(np.float32), sig * S); em = n_ - np.roll(n_, (int(sig * S), int(sig * S)), (0, 1)); bump += amp * em / (em.std() + 1e-6)
+    a_[..., :3] += (bump * 7.0)[..., None]
+    dx_ = ndimage.gaussian_filter(rs.rand(BH, BW).astype(np.float32), 4 * S) - .5; dy_ = ndimage.gaussian_filter(rs.rand(BH, BW).astype(np.float32), 4 * S) - .5
+    amp = 4.5 * S; co = [np.clip(yy + dy_ / (dy_.std() + 1e-6) * amp * .6, 0, BH - 1), np.clip(xx + dx_ / (dx_.std() + 1e-6) * amp * .6, 0, BW - 1)]
+    a_ = np.dstack([ndimage.map_coordinates(a_[..., c_], co, order=1) for c_ in range(4)])
+    S_ = Image.fromarray(np.clip(a_, 0, 255).astype(np.uint8), 'RGBA')
     R_ = A.layer(); dr = ImageDraw.Draw(R_)   # снежок сияет: лучи во все стороны — свет отскакивает
     for k in range(14):
         a_ = math.tau * k / 14 + .1; r0, r1 = rr * 1.10, rr * (1.62 if k % 2 == 0 else 1.38); w = rr * .07
         p0 = (cx_ + math.cos(a_) * r0, cy_ + math.sin(a_) * r0); p1 = (cx_ + math.cos(a_) * r1, cy_ + math.sin(a_) * r1)
         dr.polygon([(p0[0] - math.sin(a_) * w, p0[1] + math.cos(a_) * w), p1, (p0[0] + math.sin(a_) * w, p0[1] - math.cos(a_) * w)], fill=(255, 250, 205, 255))
     cv.alpha_composite(R_.filter(ImageFilter.GaussianBlur(4 * S))); cv.alpha_composite(R_.filter(ImageFilter.GaussianBlur(1 * S)))
-    def lyd(x, y, r, col, w):   # шестилучевая льдинка
-        for k in range(3):
-            a_ = math.pi * k / 3 + .25; d.line([(x - math.cos(a_) * r, y - math.sin(a_) * r), (x + math.cos(a_) * r, y + math.sin(a_) * r)], fill=col, width=int(w * S))
-    for (u, v, q) in ((-.30, -.38, .17), (.24, -.12, .14), (-.40, .18, .12), (.02, .30, .18), (.48, .28, .11), (.22, -.55, .10), (-.05, -.10, .09)):
-        lyd(cx_ + u * rr, cy_ + v * rr, q * rr, (92, 160, 245, 255), 5); lyd(cx_ + u * rr, cy_ + v * rr, q * rr * .55, (255, 255, 255, 255), 2.5)
+    obj.alpha_composite(S_); d = ImageDraw.Draw(obj)
     def zv(x, y, s, col):   # радужная искорка
         px, py = x * BW, y * BH; s *= BH; P = [(px + (s if k % 2 == 0 else s * .22) * math.sin(math.pi * k / 4), py - (s if k % 2 == 0 else s * .22) * math.cos(math.pi * k / 4)) for k in range(8)]
         G_ = A.layer(); ImageDraw.Draw(G_).ellipse([px - s, py - s, px + s, py + s], fill=col + (170,)); obj.alpha_composite(G_.filter(ImageFilter.GaussianBlur(8 * S)))
