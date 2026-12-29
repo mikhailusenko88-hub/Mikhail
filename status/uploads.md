@@ -27,3 +27,4 @@
 | 2026-12-28 | 3 | №27 | tr_g_baklava | https://youtube.com/shorts/I1EZf_yLHwc | public |
 | 2026-12-29 | 1 | №28 | tr_g_konum | https://youtube.com/shorts/DQZOsOdvH38 | public |
 | 2026-12-29 | 2 | №29 | tr_anne_hindi | https://youtube.com/shorts/QjlBRJAAlBA | public |
+| 2026-12-29 | 3 | №30 | tr_g_dede_arama | https://youtube.com/shorts/HzNa5Xsta5I | public |

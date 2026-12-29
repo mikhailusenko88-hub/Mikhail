@@ -28,7 +28,8 @@
   "tr_komsu_araba",
   "tr_g_baklava",
   "tr_g_konum",
-  "tr_anne_hindi"
+  "tr_anne_hindi",
+  "tr_g_dede_arama"
  ],
  "history": [
   {
@@ -320,6 +321,16 @@
    "title": "Annem: «Yılbaşında hindi yapalım mı?» 🎄 Annemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-29 17:21 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 3,
+   "key": "tr_g_dede_arama",
+   "no": 30,
+   "link": "https://youtube.com/shorts/HzNa5Xsta5I",
+   "title": "Dedem sabah 6'da aile grubunu görüntülü aradı 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-29 20:21 МСК"
   }
  ]
 }

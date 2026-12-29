@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-29 слот 2: переписка №29 tr_anne_hindi https://youtube.com/shorts/QjlBRJAAlBA, за 27 с
+ВЫЛОЖЕНО 2026-12-29 слот 3: переписка №30 tr_g_dede_arama https://youtube.com/shorts/HzNa5Xsta5I, за 32 с
 
 {
- "title": "Annem: «Yılbaşında hindi yapalım mı?» 🎄 Annemle Mesajlaşma #shorts",
- "description": "Annem ile mesajlaşma 🙂\n\n— Can, yılbaşında hindi yapalım mı?\n— Anne, hindi çok pahalı 😅\n— Haklısın\n— Tavuk alırım, «küçük hindi» derim 🙂\n— Babam anlar\n— Babana gözlüğünü takmamasını söyleriz 🙂\n\nSizin evde de böyle mi? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Dedem sabah 6'da aile grubunu görüntülü aradı 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nDedem: 📞 Cevapsız arama\nDedem: 📞 Cevapsız arama\nAblam: Dede saat 06:12 😅\nDedem: Sabah oldu, kalkın. Çay demledim\nCan: Dede herkes uyuyor…\nDedem: 📞 Cevapsız arama\nBabam: Baba yanlışlıkla görüntülü arıyorsun\nDedem: Bilerek arıyorum. Ekranda bir kedi var, nereden geldi? 🤔\nEmre: Dede o filtre\nEmre: Kedi sensin 🤣\nDedem: Güzel olmuş. Böyle kalsın 👌\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:20:51 режим publish, событие workflow_dispatch
-17:20:51 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:20:55   переписка tr_anne_hindi: 6 сообщений, ролик 18.7 с
-17:21:16 переписка №29 tr_anne_hindi отрендерена за 24 с (1.6 МБ)
-17:21:17 YouTube: https://youtube.com/shorts/QjlBRJAAlBA
-17:21:18 в плейлисте
-17:21:18 статус: public uploaded
+20:20:37 режим publish, событие workflow_dispatch
+20:20:37 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:40   переписка tr_g_dede_arama: 11 сообщений, ролик 26.8 с
+20:21:07 переписка №30 tr_g_dede_arama отрендерена за 29 с (2.8 МБ)
+20:21:08 YouTube: https://youtube.com/shorts/HzNa5Xsta5I
+20:21:09 в плейлисте
+20:21:09 статус: public uploaded
