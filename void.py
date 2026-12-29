@@ -1,0 +1,316 @@
+"""Радужные кольца вокруг бездны (Beautiful Shorts, 29.12.2026). Пол — игрушечные кирпичики 1×1 с шипом, посередине — чёрная дыра
+размером в одну клетку. Мелкие кирпичики (клетка 1/N, N = 2R+1) падают сверху волной по кругу и кольцами R…1 заполняют дыру; в центре
+остаётся дыра 1/N, камера ныряет в неё (в N раз) — последний кадр переходит в первый, петля бесшовная.
+Цвет кирпичика — оттенок по углу вокруг дыры (радужный круг, сверху красный, по часовой — к фиолетовому), одинаковый на всех уровнях.
+Сцена строится заново на каждый кадр (как nest.py): родитель (клетка N), пол (1), мелкие (1/N). Свет — солнце и небо: от масштаба
+не зависят. Повод: Loop Verse «4 Rings Around the Void» (2,2 млн за 2,5 дня, скан 29.12).
+blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=12] [R=4] [fw=2.6] [tilt=38] [az=45] [lens=35]"""
+import colorsys
+import json
+import math
+import os
+import random
+import subprocess
+import sys
+from pathlib import Path
+
+import bpy
+from bpy_extras.object_utils import world_to_camera_view
+from mathutils import Vector
+
+A = dict(a.split("=", 1) for a in sys.argv[sys.argv.index("--") + 1:] if "=" in a)
+NAME = A.get("name", "void")
+W, H = map(int, A.get("res", "540x960").split("x"))
+FPS = 30
+R = int(A.get("R", "4"))                       # колец мелких кирпичиков
+N = 2 * R + 1                                  # во столько раз мельче следующий уровень и во столько раз приближает камера
+RP = int(A.get("RP", "2"))                     # колец родителя (клетка N) вокруг пола
+RINGS = [float(v) for v in A.get("rings", "1.0,0.85,0.7,0.5").split(",")]   # длительность волны колец R, R−1, …, 1 (с)
+RINGS += [RINGS[-1]] * (R - len(RINGS))
+GAPR = float(A.get("gapr", "0.1"))             # пауза между кольцами
+T0 = float(A.get("t0", "0.5"))                 # первая посадка
+FALL, B1, B2 = int(A.get("fall", "14")), int(A.get("b1", "7")), int(A.get("b2", "4"))
+ZPRE = float(A.get("zpre", "0.3"))             # зум начинается через столько после последней посадки
+ZOOM = float(A.get("zoom", "2.6"))
+HOLD = float(A.get("hold", "0.1"))
+AZ = math.radians(float(A.get("az", "45")))   # 45 — клетки ромбами
+TILT = math.radians(float(A.get("tilt", "38")))   # от вертикали
+FW = float(A.get("fw", "2.6"))                 # ширина кадра на дыре в клетках пола (в начале)
+TY = float(A.get("ty", "0.0"))                 # сдвиг точки взгляда к дальнему краю (доля ширины кадра): дыра ниже/выше центра
+ALT = A.get("alt", "1") == "1"                 # кольца по очереди: по часовой / против
+OUT = Path("out") / NAME
+OUT.mkdir(parents=True, exist_ok=True)
+
+UP = Vector((math.sin(AZ), math.cos(AZ), 0))   # куда смотрит камера по горизонтали = верх кадра
+RT = Vector((math.cos(AZ), -math.sin(AZ), 0))  # вправо по кадру
+UPANG = math.atan2(UP.y, UP.x)
+
+
+def ring_cells(k):
+    return [(i, j) for i in range(-k, k + 1) for j in range(-k, k + 1) if max(abs(i), abs(j)) == k]
+
+
+def scr_key(c):
+    """угол клетки от верха кадра по часовой (0…2π)"""
+    p = Vector((c[0], c[1], 0))
+    a = math.atan2(p.dot(UP), p.dot(RT))       # от «вправо» против часовой
+    return (math.pi / 2 - a) % (2 * math.pi)
+
+
+# ---------------- расписание: кольцо R первым, волна по кругу от верха кадра ----------------
+LAND = {}                                      # (i, j) → время посадки, с
+RING_END = []
+t = T0
+for n_, k in enumerate(range(R, 0, -1)):
+    cells = sorted(ring_cells(k), key=scr_key)
+    if ALT and n_ % 2 == 1:
+        cells = [cells[0]] + cells[1:][::-1]
+    d = RINGS[n_]
+    for m, c in enumerate(cells):
+        LAND[c] = t + d * m / len(cells)
+    RING_END.append(t + d * (len(cells) - 1) / len(cells))
+    t += d + GAPR
+ZS = max(LAND.values()) + ZPRE
+ZE = ZS + ZOOM
+T = int(round((ZE + HOLD) * FPS))
+
+
+def hue_of(c):
+    return ((UPANG - math.atan2(c[1], c[0])) / (2 * math.pi)) % 1.0
+
+
+json.dump({"fps": FPS, "loop": T, "R": R, "N": N, "b": [B1, B2], "zs": ZS, "ze": ZE, "ring_end": RING_END,
+           "land": sorted([[LAND[c], max(abs(c[0]), abs(c[1])), hue_of(c)] for c in LAND])},
+          open(OUT / "events.json", "w"))
+MULTI = "range" in A or "," in A.get("frames", "1")
+if MULTI and A.get("one") != "1":              # каждый кадр — своим процессом (сцена своя на каждый кадр)
+    if "range" in A:
+        s0, e0 = map(int, A["range"].split("-"))
+        FR = list(range(s0, min(e0, T) + 1))
+    else:
+        FR = [min(int(v), T) for v in A["frames"].split(",")]
+    base = [a for a in sys.argv[sys.argv.index("--") + 1:] if not a.startswith(("range=", "frames="))]
+    bad = []
+    for f in FR:
+        dst = OUT / f"f_{f:04d}.jpg"
+        for attempt in range(3):
+            if dst.exists():
+                break
+            r = subprocess.run([bpy.app.binary_path, "-b", "--factory-startup", "--python-exit-code", "1", "-P", os.path.abspath(__file__),
+                                "--", *base, f"frames={f}", "one=1"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            print(f"кадр {f} попытка {attempt + 1} код {r.returncode}", flush=True)
+            if r.returncode != 0:
+                print(r.stdout[-1500:], flush=True)
+        if not dst.exists():
+            bad.append(f)
+    print("кадров", T, "не вышли:", bad or "нет", flush=True)
+    os._exit(1 if bad else 0)
+
+sc = bpy.context.scene
+for o in list(bpy.data.objects):
+    bpy.data.objects.remove(o, do_unlink=True)
+sc.render.engine = "CYCLES"
+sc.cycles.device = "CPU"
+sc.cycles.samples = int(A.get("samples", 12))
+sc.cycles.use_adaptive_sampling = True
+sc.cycles.adaptive_threshold = float(A.get("noise", "0.05"))
+sc.cycles.use_denoising = True
+sc.cycles.max_bounces = 6
+sc.render.resolution_x, sc.render.resolution_y = W, H
+sc.render.resolution_percentage = 100
+sc.render.image_settings.file_format = "JPEG"
+sc.render.image_settings.quality = 94
+sc.view_settings.view_transform = A.get("vt", "Standard")
+try:
+    sc.view_settings.look = A.get("look", "None")
+except Exception:
+    pass
+sc.view_settings.exposure = float(A.get("ev", "0.0"))
+
+# ---------------- материалы: оттенок по углу, кольца через одно чуть темнее ----------------
+MATS = {}
+SAT, VAL, RINGV = float(A.get("sat", "0.80")), float(A.get("val", "0.95")), float(A.get("ringv", "0.10"))
+HBINS = 72
+
+
+def cmat(c):
+    k = max(abs(c[0]), abs(c[1]))
+    hb = int(round(hue_of(c) * HBINS)) % HBINS
+    key = (hb, k % 2)
+    if key in MATS:
+        return MATS[key]
+    rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
+    rgb = tuple(v ** 2.2 for v in rgb)
+    m = bpy.data.materials.new(f"h{hb}_{k % 2}")
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*rgb, 1)
+    b.inputs["Roughness"].default_value = float(A.get("brough", "0.22"))
+    b.inputs["Coat Weight"].default_value = float(A.get("coat", "0.5"))
+    b.inputs["Emission Color"].default_value = (*rgb, 1)
+    b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.25"))
+    MATS[key] = m
+    return m
+
+
+# ---------------- кирпичик 1×1 с шипом (начало — середина низа, верх тела в z = HB) ----------------
+GAP = float(A.get("gap", "0.05"))
+HB = float(A.get("hb", "0.5"))
+bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, HB / 2))
+_c = bpy.context.active_object
+_c.scale = (1 - GAP, 1 - GAP, HB)
+bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+_bv = _c.modifiers.new("bev", "BEVEL")
+_bv.width = float(A.get("bbev", "0.07"))
+_bv.segments = 3
+_bv.limit_method = "NONE"
+try:
+    _bv.harden_normals = True
+except Exception:
+    pass
+bpy.ops.object.shade_smooth()
+bpy.ops.object.modifier_apply(modifier="bev")
+SH = float(A.get("sh", "0.17"))
+bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=float(A.get("sr", "0.30")), depth=SH, location=(0, 0, HB + SH / 2 - 0.002))
+_s = bpy.context.active_object
+_sv = _s.modifiers.new("bev", "BEVEL")
+_sv.width = SH * 0.3
+_sv.segments = 3
+_sv.limit_method = "ANGLE"
+try:
+    _sv.harden_normals = True
+except Exception:
+    pass
+bpy.ops.object.shade_smooth()
+bpy.ops.object.modifier_apply(modifier="bev")
+bpy.ops.object.select_all(action="DESELECT")
+_c.select_set(True)
+_s.select_set(True)
+bpy.context.view_layer.objects.active = _c
+bpy.ops.object.join()
+bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
+BRICK = _c.data
+BRICK.materials.append(cmat((1, 0)))
+bpy.data.objects.remove(_c, do_unlink=True)
+NOBJ = [0]
+
+
+def brick(c, s, dz=0.0, rot=(0, 0, 0)):
+    """кирпичик клетки c уровня с клеткой s: верх тела в z = 0 (+dz)"""
+    NOBJ[0] += 1
+    o = bpy.data.objects.new(f"b{NOBJ[0]}", BRICK)
+    sc.collection.objects.link(o)
+    o.rotation_mode = "XYZ"
+    o.location = (c[0] * s, c[1] * s, -HB * s + dz)
+    o.rotation_euler = rot
+    o.scale = (s, s, s)
+    o.material_slots[0].link = "OBJECT"
+    o.material_slots[0].material = cmat(c)
+    return o
+
+
+F = int(A.get("frames", "1").split(",")[0])
+tf = (F - 1) / FPS
+
+# ---------------- камера ----------------
+cd_ = bpy.data.cameras.new("cam")
+cd_.sensor_fit = "VERTICAL"
+cd_.sensor_height = 24
+cd_.lens = float(A.get("lens", "35"))
+HFOV = 2 * math.atan(12 * W / H / cd_.lens)
+D0 = FW / 2 / math.tan(HFOV / 2)
+cam = bpy.data.objects.new("cam", cd_)
+sc.collection.objects.link(cam)
+sc.camera = cam
+
+
+def place_cam(zz):
+    k = N ** (-zz)                              # всё приближение — масштаб вокруг центра дыры
+    D = D0 * k
+    tgt = UP * (TY * FW * k)
+    cam.location = tgt - UP * (D * math.sin(TILT)) + Vector((0, 0, D * math.cos(TILT)))
+    cam.rotation_euler = (tgt - cam.location).to_track_quat("-Z", "Y").to_euler()
+    cd_.clip_start = D * 0.01
+    cd_.clip_end = D * 60
+    bpy.context.view_layer.update()
+
+
+# ---------------- мелкие кирпичики: падают из-за верхнего края, крутясь, два отскока, щелчок ----------------
+place_cam(0.0)                                 # камера заполнения — стоит на месте
+s1 = 1.0 / N
+camz = cam.location.z
+fall_list = []
+for c, tl_s in LAND.items():
+    tl = tl_s * FPS + 1
+    ts = tl - FALL
+    if F < ts:
+        continue
+    x, y = c[0] * s1, c[1] * s1
+    if F <= tl:
+        h0 = 0.0
+        while h0 < camz * 0.8:                  # входит из-за верхнего края кадра (нижний край кирпичика)
+            h0 += 0.02
+            if world_to_camera_view(sc, cam, Vector((x, y, h0 - HB * s1))).y > 1.04:
+                break
+        rng = random.Random(hash(c) & 0xffff)
+        r0 = (rng.uniform(-28, 28), rng.uniform(-28, 28), rng.choice([-1, 1]) * rng.uniform(90, 200))
+        u = (F - ts) / FALL
+        ra = max(0.0, 1.0 - u / 0.85)
+        ra = ra * ra * (3 - 2 * ra)
+        brick(c, s1, h0 * (1 - u * u), tuple(math.radians(v) * ra for v in r0))
+    elif F <= tl + B1:
+        q = (F - tl) / B1
+        brick(c, s1, float(A.get("hb1", "0.6")) * s1 * 4 * q * (1 - q))
+    elif F <= tl + B1 + B2:
+        q = (F - tl - B1) / B2
+        brick(c, s1, float(A.get("hb2", "0.18")) * s1 * 4 * q * (1 - q))
+    else:
+        brick(c, s1)
+# пол (клетка 1) и родитель (клетка N)
+for k in range(1, R + 1):
+    for c in ring_cells(k):
+        brick(c, 1.0)
+for k in range(1, RP + 1):
+    for c in ring_cells(k):
+        brick(c, float(N))
+
+tau = min(1.0, max(0.0, (tf - ZS) / ZOOM))
+zz = 0.5 - 0.5 * math.cos(math.pi * tau)
+place_cam(zz)
+
+
+# ---------------- свет: солнце + небо (от масштаба не зависят) ----------------
+def sun(name, rot_deg, energy, angle, color=(1, 1, 1)):
+    d = bpy.data.lights.new(name, "SUN")
+    d.energy = energy
+    d.angle = math.radians(angle)
+    d.color = color
+    o = bpy.data.objects.new(name, d)
+    sc.collection.objects.link(o)
+    o.rotation_euler = tuple(math.radians(a) for a in rot_deg)
+    return o
+
+
+sun("key", (float(A.get("kx", "28")), float(A.get("ky", "-18")), 0), float(A.get("kpow", "5.0")), 12, (1.0, 0.96, 0.9))
+sun("fill", (-20, 25, 0), float(A.get("fpow", "0.8")), 30, (0.85, 0.9, 1.0))
+w = bpy.data.worlds.new("w")
+sc.world = w
+w.use_nodes = True
+nt = w.node_tree
+bg = nt.nodes["Background"]
+tc = nt.nodes.new("ShaderNodeTexCoord")
+sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+ramp = nt.nodes.new("ShaderNodeValToRGB")
+nt.links.new(tc.outputs["Generated"], sep.inputs["Vector"])
+nt.links.new(sep.outputs["Z"], ramp.inputs["Fac"])
+ramp.color_ramp.elements[0].position = 0.45
+ramp.color_ramp.elements[0].color = (0.0, 0.0, 0.0, 1)       # снизу — бездна
+ramp.color_ramp.elements[1].position = 1.0
+ramp.color_ramp.elements[1].color = (0.75, 0.78, 0.85, 1)
+nt.links.new(ramp.outputs["Color"], bg.inputs["Color"])
+bg.inputs["Strength"].default_value = float(A.get("sky", "1.2"))
+
+print(f"кадр {F}/{T}: t={tf:.2f} зум {zz:.3f}, объектов {NOBJ[0]}, D0={D0:.2f}", flush=True)
+sc.render.filepath = str(OUT / f"f_{F:04d}.jpg")
+bpy.ops.render.render(write_still=True)
+print("кадр", F, flush=True)

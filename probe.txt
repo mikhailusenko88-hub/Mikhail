@@ -1,3 +1,4 @@
-# 2026-12-29 11:25 МСК — кирпичики-кот: shape=cat (83 кирпичика, цвет по букве — рыжий кот), шаг 0.067, pitch=HD+0.15; две дистанции
-pct1 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.80 ty0=-0.06
-pct2 py=fit2.py mode=bricks shape=cat step=0.067 pitch=0.45 per=1 bmat=plastic temit=0.3 rpow=6 frames=1,110,205 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.05,0.05,0.06 dist=0.88 ty0=-0.05
+# 2026-12-29 22:20 МСК — радужные кольца вокруг бездны (void.py): мелкие кирпичики кольцами заполняют дыру, камера ныряет в оставшуюся дыру в 9 раз; ромб / квадрат / ниже и шире
+pvd1 py=void.py frames=1,30,100,122,165,204 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45
+pvd2 py=void.py frames=1,30,100,122,165,204 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=0
+pvd3 py=void.py frames=1,30,100,122,165,204 res=540x960 samples=10 noise=0.05 tilt=30 fw=3.4 az=45 lens=30
