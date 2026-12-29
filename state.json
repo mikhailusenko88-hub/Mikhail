@@ -26,7 +26,8 @@
   "tj_hushdoman_surat",
   "tj_bibi_sticker",
   "tj_zan_surpriz",
-  "tj_ocha_shapka"
+  "tj_ocha_shapka",
+  "tj_ocha_archa"
  ],
  "history": [
   {
@@ -298,6 +299,16 @@
    "title": "Очаҷон: «Шапка пӯшидӣ?» 😂 Чат бо модар #shorts",
    "pl": true,
    "at": "2026-12-29 10:21 МСК"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": 2,
+   "key": "tj_ocha_archa",
+   "no": 28,
+   "link": "https://youtube.com/shorts/fqyJlrD6DmU",
+   "title": "Очаҷон: «Арча харидам, 3 метр» 🎄 Чат бо модар #shorts",
+   "pl": true,
+   "at": "2026-12-29 14:21 МСК"
   }
  ]
 }
