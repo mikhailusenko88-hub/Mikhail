@@ -1,31 +1,6 @@
-2026-12-30 18:17 UTC
-200 https://www.youtube.com/watch?v=dZb3hHeyq5s&hl=ru
-200 player WEB dZb3hHeyq5s
-ERR player ANDROID dZb3hHeyq5s HTTP Error 400: Bad Request
-200 thumb dZb3hHeyq5s/maxresdefault.jpg 143090 B
-200 thumb dZb3hHeyq5s/sddefault.jpg 71141 B
-200 thumb dZb3hHeyq5s/oar2.jpg 244552 B
-200 thumb dZb3hHeyq5s/hqdefault.jpg 16496 B
-200 thumb dZb3hHeyq5s/hq1.jpg 14099 B
-200 thumb dZb3hHeyq5s/hq2.jpg 16496 B
-200 thumb dZb3hHeyq5s/hq3.jpg 16584 B
-200 https://www.youtube.com/watch?v=0QrmMnaFZ24&hl=ru
-200 player WEB 0QrmMnaFZ24
-ERR player ANDROID 0QrmMnaFZ24 HTTP Error 400: Bad Request
-200 thumb 0QrmMnaFZ24/maxresdefault.jpg 140598 B
-200 thumb 0QrmMnaFZ24/sddefault.jpg 69169 B
-200 thumb 0QrmMnaFZ24/oar2.jpg 246237 B
-200 thumb 0QrmMnaFZ24/hqdefault.jpg 15745 B
-200 thumb 0QrmMnaFZ24/hq1.jpg 13945 B
-200 thumb 0QrmMnaFZ24/hq2.jpg 15745 B
-200 thumb 0QrmMnaFZ24/hq3.jpg 19537 B
-200 https://www.youtube.com/watch?v=wy5c1kj-PVc&hl=ru
-200 player WEB wy5c1kj-PVc
-ERR player ANDROID wy5c1kj-PVc HTTP Error 400: Bad Request
-200 thumb wy5c1kj-PVc/maxresdefault.jpg 169260 B
-200 thumb wy5c1kj-PVc/sddefault.jpg 77719 B
-200 thumb wy5c1kj-PVc/oar2.jpg 278391 B
-200 thumb wy5c1kj-PVc/hqdefault.jpg 13917 B
-200 thumb wy5c1kj-PVc/hq1.jpg 14433 B
-200 thumb wy5c1kj-PVc/hq2.jpg 13917 B
-200 thumb wy5c1kj-PVc/hq3.jpg 14771 B
+2026-12-30 18:49 UTC
+200 https://www.youtube.com/@Beautiful_shorts-s6u
+200 avatar Beautiful_shorts-s6u
+200 banner Beautiful_shorts-s6u
+200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
