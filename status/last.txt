@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-29 слот 3: переписка №30 tr_g_dede_arama https://youtube.com/shorts/HzNa5Xsta5I, за 32 с
+ВЫЛОЖЕНО 2026-12-30 слот 1: переписка №31 tr_g_nisan https://youtube.com/shorts/iDKOPRZQGWM, за 47 с
 
 {
- "title": "Dedem sabah 6'da aile grubunu görüntülü aradı 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nDedem: 📞 Cevapsız arama\nDedem: 📞 Cevapsız arama\nAblam: Dede saat 06:12 😅\nDedem: Sabah oldu, kalkın. Çay demledim\nCan: Dede herkes uyuyor…\nDedem: 📞 Cevapsız arama\nBabam: Baba yanlışlıkla görüntülü arıyorsun\nDedem: Bilerek arıyorum. Ekranda bir kedi var, nereden geldi? 🤔\nEmre: Dede o filtre\nEmre: Kedi sensin 🤣\nDedem: Güzel olmuş. Böyle kalsın 👌\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nAblam: Tanıştırayım 😍\nAblam: 📷 Fotoğraf\nAnnem: Kim bu?? Kaç yaşında? Ne iş yapıyor?\nBabaannem: Boyu kaç? Ailesi nereli?\nBabam: Galatasaraylı mı? 🤔\nHalam: Düğün ne zaman? Ben şimdiden elbise bakıyorum 😍\nCan: Abla adı ne?\nAblam: Durun! Bu şirketteki yeni müdürüm\nAblam: Ekibe atacaktım, yanlış gruba gitti 😅\nBabam: Müdür mü? Maaşı ne kadar? 💰\nHalam: Elbiseyi aldım ama 😠\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:37 режим publish, событие workflow_dispatch
-20:20:37 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:40   переписка tr_g_dede_arama: 11 сообщений, ролик 26.8 с
-20:21:07 переписка №30 tr_g_dede_arama отрендерена за 29 с (2.8 МБ)
-20:21:08 YouTube: https://youtube.com/shorts/HzNa5Xsta5I
-20:21:09 в плейлисте
-20:21:09 статус: public uploaded
+12:20:39 режим publish, событие workflow_dispatch
+12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:42   переписка tr_g_nisan: 11 сообщений, ролик 30.2 с
+12:21:23 переписка №31 tr_g_nisan отрендерена за 44 с (3.0 МБ)
+12:21:25 YouTube: https://youtube.com/shorts/iDKOPRZQGWM
+12:21:25 в плейлисте
+12:21:26 статус: public uploaded

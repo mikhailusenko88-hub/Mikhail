@@ -29,7 +29,8 @@
   "tr_g_baklava",
   "tr_g_konum",
   "tr_anne_hindi",
-  "tr_g_dede_arama"
+  "tr_g_dede_arama",
+  "tr_g_nisan"
  ],
  "history": [
   {
@@ -331,6 +332,16 @@
    "title": "Dedem sabah 6'da aile grubunu görüntülü aradı 😳 #shorts",
    "pl": true,
    "at": "2026-12-29 20:21 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "key": "tr_g_nisan",
+   "no": 31,
+   "link": "https://youtube.com/shorts/iDKOPRZQGWM",
+   "title": "Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-30 12:21 МСК"
   }
  ]
 }
