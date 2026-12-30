@@ -2855,6 +2855,16 @@
    "link": "https://youtube.com/shorts/Jr6Xde4Xqlc",
    "title": "Xotinim yozdi: «Qanday chiqibman?» 😁 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 4,
+   "league": "chat",
+   "no": 93,
+   "final": false,
+   "link": "https://youtube.com/shorts/wAWUhKiaXvg",
+   "title": "Oila guruhi: «Yangi yilda nima pishiramiz?» 😂 Yozishma · Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -4378,7 +4388,8 @@
   "uz_kelin_romol",
   "uz_boshliq_kech",
   "uz_s_kosa_1",
-  "uz_xotin_rasm"
+  "uz_xotin_rasm",
+  "uz_guruh_menyu"
  ],
  "long_done": [
   "toy_1"
