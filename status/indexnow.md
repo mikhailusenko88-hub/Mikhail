@@ -1,3 +1,14 @@
+# IndexNow — 2026-12-30 09:31 UTC, коммит 99e3b48
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (1) из 4 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/mebel/shkafy-v-tualet/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-29 09:33 UTC, коммит 7c55b8a
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (2) из 6 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -486,17 +497,6 @@
   https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
   https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
   https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-18 09:30 UTC, коммит 631f89b
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (1) из 5 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/catalog/moldingi/
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
   "success":true
