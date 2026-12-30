@@ -1,15 +1,28 @@
 # Loop Verse   (@LoopVerse-Aj)
-Проверено: 2026-12-30 07:16 UTC
+Проверено: 2026-12-30 18:14 UTC
 
 - Страница канала: HTTP 200; ID: UCuME3S4ZImvI62ypBlMj5gA
-- RSS: попыток 5, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-30 12:00 · 249026 просм. · Metallic Silver & Gold Bricks Around the Void — Can You Catch the Loop? 🪙🩶 #shorts · dZb3hHeyq5s
+- 2026-12-30 07:30 · 42227 просм. · Tiny Pastel Bricks Around Giant Pink Studs — Spot the Loop? 🩷💜 #shorts · KJRx0JQHD3w
+- 2026-12-30 02:30 · 1139461 просм. · Mini Bricks Drop Near the Void — Can You Catch the Loop? 🧱🖤 #shorts · 0QrmMnaFZ24
+- 2026-12-29 12:00 · 31753 просм. · Soft Lobes Drift Across a Pink Grid — Can You Catch the Loop? 🩷🩵 #shorts · UETC-uyEDpU
+- 2026-12-29 07:30 · 46863 просм. · Fuzzy Ball Presses Through the Bricks — Spot the Loop Cut? 🧶🧱 #shorts · uMES6lDkrxY
+- 2026-12-29 02:30 · 66419 просм. · Fuzzy Ball Meets Chunky Bricks — Can You Catch the Loop? 🧶🧱 #shorts · KNUp3tPxsuc
+- 2026-12-28 12:00 · 47235 просм. · Giant Studs Bounce Around the Void — Can You Catch the Loop? 🟠🩵🖤 #shorts · qBATDXAJM4U
+- 2026-12-28 07:30 · 8961 просм. · Gold Sprocket Spins Down the Track — Can You Catch the Loop? ⚙️🟡🖤 #shorts · VB6SC3J1ljA
+- 2026-12-28 02:30 · 120780 просм. · Happy New Year 2027 in Bricks — Can You Catch the Loop? 🧱🎉 #shorts · l-E655iCDkA
+- 2026-12-27 12:00 · 77855 просм. · Mint & Tangerine Bricks Snap Around the Void — Catch the Loop? ⬜🩵🧡 #shorts · V5x_XK_CjJ0
+- 2026-12-27 07:30 · 2251522 просм. · 4 Rings Around the Void — Did You Catch Where It Resets? ⬜💙🖤 #shorts · ypCJ2YwBjHk
+- 2026-12-27 02:30 · 50711 просм. · Glass Cubes Snap Around a Black Hole — Can You Catch the Loop? 🧊💙🖤 #shorts · YORq6djsdns
+- 2026-12-26 12:00 · 48315 просм. · White, Pink & Mint Bricks Around a Black Hole — Spot the Loop? 🩷🩵 #shorts · 5KfwzsiEPXI
+- 2026-12-26 07:30 · 77351 просм. · Coral & Yellow Bricks Close Around the Void — Can You Spot the Loop?🩷💛 #shorts · McJGXOy8RLI
+- 2026-12-26 02:30 · 446428 просм. · Bricks Spin & Click Around a Black Hole — Can You Catch the Loop? 🧱🖤 #shorts · RXeOe5iWlIs
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Metallic Silver & Gold Bricks Around the Void — Can You Catch the Loop? 🪙🩶 #shorts · dZb3hHeyq5s
+- ? · Tiny Pastel Bricks Around Giant Pink Studs — Spot the Loop? 🩷💜 #shorts · KJRx0JQHD3w
 - ? · Mini Bricks Drop Near the Void — Can You Catch the Loop? 🧱🖤 #shorts · 0QrmMnaFZ24
 - ? · Soft Lobes Drift Across a Pink Grid — Can You Catch the Loop? 🩷🩵 #shorts · UETC-uyEDpU
 - ? · Fuzzy Ball Presses Through the Bricks — Spot the Loop Cut? 🧶🧱 #shorts · uMES6lDkrxY
@@ -38,5 +51,3 @@
 - ? · Wait... Is the Black Square Shrinking or Falling? 🔴🟡 | Satisfying 3D Loop #oddlysatisfying · DtaEo-g03c4
 - ? · The Tile Inside the Tile 🖤🔮 | Satisfying 3D Loop #oddlysatisfying · Loe0alHWcCI
 - ? · The Grid Inside the Grid 👀♾️ | Satisfying 3D Clay Loop #oddlysatisfying · DhUm9N3jCz0
-- ? · When Does a Triangle Become a Wheel? 🔺➡️⚪ | Satisfying 3D Sound Loop #math #physics · N-rizRZMVC8
-- ? · Falling Through Concentric Pink Tofu Layers 👀✨ | Satisfying 3D Loop #oddlysatisfying · I3YtWjoIdps

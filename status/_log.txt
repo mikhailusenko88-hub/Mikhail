@@ -1,151 +1,54 @@
-2026-12-30 07:16 UTC
+2026-12-30 18:14 UTC
 200 https://www.youtube.com/@Beautiful_shorts-s6u
 200 avatar Beautiful_shorts-s6u
 200 banner Beautiful_shorts-s6u
 200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?playlist_id=UU6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-200 https://www.youtube.com/@Beautiful_shorts-s6u/videos
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
 200 https://www.youtube.com/@LoopVerse-Aj
 200 avatar LoopVerse-Aj
 200 banner LoopVerse-Aj
 200 https://www.youtube.com/@LoopVerse-Aj/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?playlist_id=UUuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-200 https://www.youtube.com/@LoopVerse-Aj/videos
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
 200 https://www.youtube.com/@forsomereasonsatisfying
 200 avatar forsomereasonsatisfying
 200 banner forsomereasonsatisfying
 200 https://www.youtube.com/@forsomereasonsatisfying/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?playlist_id=UU3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-200 https://www.youtube.com/@forsomereasonsatisfying/videos
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
 200 https://www.youtube.com/@satisfyingshortly
 200 avatar satisfyingshortly
 200 banner satisfyingshortly
 200 https://www.youtube.com/@satisfyingshortly/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-200 https://www.youtube.com/@satisfyingshortly/videos
-200 https://www.youtube.com/@LocalFluff
-200 avatar LocalFluff
-200 banner LocalFluff
-200 https://www.youtube.com/@LocalFluff/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdaPiG7ZCsu9g0Xus6GjCA
-200 https://www.youtube.com/@LocalFluff/videos
-200 https://www.youtube.com/@3DForgeCG
-200 avatar 3DForgeCG
-200 https://www.youtube.com/@3DForgeCG/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-200 https://www.youtube.com/@3DForgeCG/videos
-200 https://www.youtube.com/@INERTIA-k6j
-200 avatar INERTIA-k6j
-200 banner INERTIA-k6j
-200 https://www.youtube.com/@INERTIA-k6j/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC34WyTs5CDxa1NED2PckvYA
-200 https://www.youtube.com/@INERTIA-k6j/videos
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
 200 https://www.youtube.com/results?search_query=void%20loop%20satisfying&sp=EgIIBA%3D%3D
-200 https://www.youtube.com/@LoopVerse-Aj
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
+ERR oembed TPElP5D9_9g HTTP Error 401: Unauthorized
 200 https://www.youtube.com/@ShoponAhmed-b4f
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCmHdFjRYVW90_K831VscH7A
-200 https://www.youtube.com/@BlokLoop3D
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCfy97irLYEtIMBO0wt8stGw
-200 https://www.youtube.com/@GridlyLoops
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC7IewDe9DCOn_AxglkvnMZA
-200 https://www.youtube.com/@loopozia
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC1I9zMAIawYqHL2sIaTpjuw
-200 https://www.youtube.com/@TheLorevyn
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCS-aZbVdUpnUeAe5VcGYa8Q
-200 https://www.youtube.com/@VEXORAQ-w4m
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC1VUMOKg-FXwStC4iwI3sjg
-200 https://www.youtube.com/@pureloopz
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCvE3fs-Eq48NyqyuLv8_U8A
-200 https://www.youtube.com/results?search_query=happy%20new%20year%202027%20satisfying&sp=EgIIBA%3D%3D
-200 https://www.youtube.com/@chamelirahman
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCKN-R6WMVvyB9aho_qsWZaQ
-200 https://www.youtube.com/@LuckyDotASMR
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCJQbjacmZ5TbUmTxJFEMVhQ
-200 https://www.youtube.com/@thediyhaven29
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC4nEPvqS7AjSb_WQgbJU0-A
-200 https://www.youtube.com/@Stoneclayasmr
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCjDE4vdvrXtWZrGEFXvbsJA
-200 https://www.youtube.com/@RangolibyjyotiRathod
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCoUoslMsOYT1U7qkUg2iBiw
-200 https://www.youtube.com/@YousunArtGallery
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCB9xNXW9LECJ8tmBm2Z_7Lw
-200 https://www.youtube.com/@ArchersHappyPlace
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UClZad94w5l5ssekoAgS1V_Q
-200 https://www.youtube.com/@JayrajArtStudio
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UClOqVRnDigFQ22WM_Hod22A
-200 https://www.youtube.com/results?search_query=satisfying%203d%20loop&sp=EgIIBA%3D%3D
-200 https://www.youtube.com/@Digital3DPixel
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCJMGuDb2ZKhsIEwTCt7s-vw
-200 https://www.youtube.com/@LOOPZY3D-s4j
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCZLYJHe2nVuTn0FSNzXMCRw
-200 https://www.youtube.com/@riri3d
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCXY7hy-FypxBu2p2uEWhWeQ
-200 https://www.youtube.com/@Satisfying3DCubes
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCtPcRktasa2L4OFmz7oyv5g
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCmHdFjRYVW90_K831VscH7A
+200 https://www.youtube.com/@LoopVerse-Aj
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
 200 https://www.youtube.com/@loopforge3dloops
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC2kEz05zVyibTGINyoitJoA
-200 https://www.youtube.com/@travelreisetippsdeutsch3366
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCYUGxQQHgHc-e9PnSIPfunw
-200 https://www.youtube.com/@animazacky
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC-OAmJIWM5ztDWQ7uvJ-XTg
-200 https://www.youtube.com/@SAKARAYT01
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC5m0bQ36OtG5-hG_10XE6sA
-200 https://www.youtube.com/hashtag/satisfying/shorts
-200 https://www.youtube.com/@NovaMind101
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCaialC614wyytO6pGbwUAyQ
-200 https://www.youtube.com/@MarynaAksenov
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCfGAa7X3gpPCNxwfG2di66A
-200 https://www.youtube.com/@furkitoons
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCieAEZJOqdY7BDxDBvYoung
-200 https://www.youtube.com/@CADCOMPANY-23
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCx52EZrPHER03BbNbYwoTdg
-200 https://www.youtube.com/@jessandpyke
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC7RrmPzs3EDE-3pYHM2J9Bw
-200 https://www.youtube.com/@AlienInventory
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCleK0-AeoikhP0wx4QuMW4w
-200 https://www.youtube.com/@CL_Animationz
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCLbFbEBHb3j8rrUJbFHgi5w
-200 https://www.youtube.com/@Sweetspark07
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UClkLDiRQ7YojmHyN9DG01yA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdaPiG7ZCsu9g0Xus6GjCA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC34WyTs5CDxa1NED2PckvYA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdaPiG7ZCsu9g0Xus6GjCA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC34WyTs5CDxa1NED2PckvYA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdaPiG7ZCsu9g0Xus6GjCA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC34WyTs5CDxa1NED2PckvYA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcdaPiG7ZCsu9g0Xus6GjCA
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCd75YI-fNiVQwPZWGuguu_A
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC34WyTs5CDxa1NED2PckvYA
-RSS Beautiful_shorts-s6u: не ответил за 5 попыток — данные только с вкладок
-RSS LoopVerse-Aj: не ответил за 5 попыток — данные только с вкладок
-RSS forsomereasonsatisfying: не ответил за 5 попыток — данные только с вкладок
-RSS satisfyingshortly: не ответил за 5 попыток — данные только с вкладок
-RSS LocalFluff: не ответил за 5 попыток — данные только с вкладок
-RSS 3DForgeCG: не ответил за 5 попыток — данные только с вкладок
-RSS INERTIA-k6j: не ответил за 5 попыток — данные только с вкладок
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC2kEz05zVyibTGINyoitJoA
+200 https://www.youtube.com/@loopozia
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC1I9zMAIawYqHL2sIaTpjuw
+200 https://www.youtube.com/@PlayLabs12
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC7dswIiCYy5vJSUqjoYBH5g
+200 https://www.youtube.com/@BlokLoop3D
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCfy97irLYEtIMBO0wt8stGw
+200 https://www.youtube.com/@pureloopz
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCvE3fs-Eq48NyqyuLv8_U8A
+200 https://www.youtube.com/@LoopNectar
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCl7uU9PWw3pV37i-D2qWrBQ
+200 https://www.youtube.com/results?search_query=new%20year%202027%20loop&sp=EgIIBA%3D%3D
+200 https://www.youtube.com/@celebrationbanners123
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCnDyYLP8NiSXQifOwZqWK1g
+200 https://www.youtube.com/@RelaxationScreensaver12Hours
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC8c6uwTmO_0M8xRorysJpdQ
+200 https://www.youtube.com/@CrazzzystuffShorts
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCgAHJWllUbZzTfP-bQKiKFA
+200 https://www.youtube.com/@MoonLoftMusic
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC7J_TPUqpWY3VQN482Qg3Sw
+200 https://www.youtube.com/@loopfallsim
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCz4O2f0N6osM_uXa1gE7H6A
+200 https://www.youtube.com/@Microlor
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCpUo9SAMwcz4XsiHCk-WxJQ
+200 https://www.youtube.com/@theambiencelounge
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UCqQM-8ho-srX6TWRUf58ESA
