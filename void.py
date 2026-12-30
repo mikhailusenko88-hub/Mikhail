@@ -4,7 +4,9 @@
 Цвет кирпичика — оттенок по углу вокруг дыры (радужный круг, сверху красный, по часовой — к фиолетовому), одинаковый на всех уровнях.
 Сцена строится заново на каждый кадр (как nest.py): родитель (клетка N), пол (1), мелкие (1/N). Свет — солнце и небо: от масштаба
 не зависят. Повод: Loop Verse «4 Rings Around the Void» (2,2 млн за 2,5 дня, скан 29.12).
-blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=12] [R=4] [fw=2.6] [tilt=38] [az=45] [lens=35]"""
+blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=12] [R=4] [fw=2.6] [tilt=38] [az=45] [lens=35]
+30.12: вид «стеклянные плитки» (как плитки final56/68, наш лучший): bmat=glass (полупрозрачное стекло со свечением temit), stud=0 (без шипа —
+плоская плитка), glow=1 (ореол Fog Glow в композиторе, gthr/gsize)."""
 import colorsys
 import json
 import math
@@ -116,6 +118,9 @@ sc.cycles.use_adaptive_sampling = True
 sc.cycles.adaptive_threshold = float(A.get("noise", "0.05"))
 sc.cycles.use_denoising = True
 sc.cycles.max_bounces = 6
+sc.cycles.transmission_bounces = 8
+sc.cycles.caustics_reflective = False
+sc.cycles.caustics_refractive = False
 sc.render.resolution_x, sc.render.resolution_y = W, H
 sc.render.resolution_percentage = 100
 sc.render.image_settings.file_format = "JPEG"
@@ -131,6 +136,7 @@ sc.view_settings.exposure = float(A.get("ev", "0.0"))
 MATS = {}
 SAT, VAL, RINGV = float(A.get("sat", "0.80")), float(A.get("val", "0.95")), float(A.get("ringv", "0.10"))
 HBINS = 72
+GLASS = A.get("bmat", "plastic") == "glass"
 
 
 def cmat(c):
@@ -145,8 +151,11 @@ def cmat(c):
     m.use_nodes = True
     b = m.node_tree.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (*rgb, 1)
-    b.inputs["Roughness"].default_value = float(A.get("brough", "0.22"))
-    b.inputs["Coat Weight"].default_value = float(A.get("coat", "0.5"))
+    b.inputs["Roughness"].default_value = float(A.get("brough", "0.04" if GLASS else "0.22"))
+    b.inputs["Coat Weight"].default_value = float(A.get("coat", "1.0" if GLASS else "0.5"))
+    if GLASS:
+        b.inputs["Transmission Weight"].default_value = float(A.get("trans", "0.5"))
+        b.inputs["IOR"].default_value = 1.5
     b.inputs["Emission Color"].default_value = (*rgb, 1)
     b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.25"))
     MATS[key] = m
@@ -171,6 +180,7 @@ except Exception:
 bpy.ops.object.shade_smooth()
 bpy.ops.object.modifier_apply(modifier="bev")
 SH = float(A.get("sh", "0.17"))
+STUD = A.get("stud", "1") == "1"
 bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=float(A.get("sr", "0.30")), depth=SH, location=(0, 0, HB + SH / 2 - 0.002))
 _s = bpy.context.active_object
 _sv = _s.modifiers.new("bev", "BEVEL")
@@ -184,10 +194,15 @@ except Exception:
 bpy.ops.object.shade_smooth()
 bpy.ops.object.modifier_apply(modifier="bev")
 bpy.ops.object.select_all(action="DESELECT")
-_c.select_set(True)
-_s.select_set(True)
-bpy.context.view_layer.objects.active = _c
-bpy.ops.object.join()
+if STUD:
+    _c.select_set(True)
+    _s.select_set(True)
+    bpy.context.view_layer.objects.active = _c
+    bpy.ops.object.join()
+else:
+    bpy.data.objects.remove(_s, do_unlink=True)
+    bpy.context.view_layer.objects.active = _c
+    _c.select_set(True)
 bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
 BRICK = _c.data
 BRICK.materials.append(cmat((1, 0)))
@@ -309,6 +324,22 @@ ramp.color_ramp.elements[1].position = 1.0
 ramp.color_ramp.elements[1].color = (0.75, 0.78, 0.85, 1)
 nt.links.new(ramp.outputs["Color"], bg.inputs["Color"])
 bg.inputs["Strength"].default_value = float(A.get("sky", "1.2"))
+
+if A.get("glow") == "1":                      # неоновое свечение: Fog Glow в композиторе (как плитки fit2.py)
+    sc.use_nodes = True
+    nt_ = sc.node_tree
+    for nd in list(nt_.nodes):
+        nt_.nodes.remove(nd)
+    rl = nt_.nodes.new("CompositorNodeRLayers")
+    gl = nt_.nodes.new("CompositorNodeGlare")
+    gl.glare_type = "FOG_GLOW"
+    gl.quality = "HIGH"
+    gl.threshold = float(A.get("gthr", "0.8"))
+    gl.size = int(A.get("gsize", "7"))
+    co_ = nt_.nodes.new("CompositorNodeComposite")
+    nt_.links.new(rl.outputs["Image"], gl.inputs["Image"])
+    nt_.links.new(gl.outputs["Image"], co_.inputs["Image"])
+    sc.render.use_compositing = True
 
 print(f"кадр {F}/{T}: t={tf:.2f} зум {zz:.3f}, объектов {NOBJ[0]}, D0={D0:.2f}", flush=True)
 sc.render.filepath = str(OUT / f"f_{F:04d}.jpg")

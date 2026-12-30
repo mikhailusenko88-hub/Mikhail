@@ -1,3 +1,4 @@
-# 2026-12-29 22:45 МСК — бездна (void.py, как pvd1): свет потише — цвета глубже, меньше выбеленных бликов
-pve1 py=void.py frames=1,122 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.5 temit=0.15
-pve2 py=void.py frames=1,122 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.9 temit=0.1 sat=0.85
+# 2026-12-30 09:45 МСК — бездна в виде «стеклянные плитки» (void.py bmat=glass, как плитки final56/68): плоские плитки без шипа / то же с ореолом / стеклянные кирпичики с шипом
+pgv1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.0 sat=0.9 sky=0.6
+pgv2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.0 sat=0.9 sky=0.6 glow=1
+pgv3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=1 temit=0.6 ev=-0.9 sat=0.9 sky=0.6
