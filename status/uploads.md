@@ -185,3 +185,4 @@
 | 2026-12-29 | 3 | chat №92 | uz_xotin_rasm | https://youtube.com/shorts/Jr6Xde4Xqlc | public |
 | 2026-12-30 | 4 | chat №93 | uz_guruh_menyu | https://youtube.com/shorts/wAWUhKiaXvg | public |
 | 2026-12-30 | 1 | chat №94 | uz_qoshni_parma | https://youtube.com/shorts/BTotBu7dLA4 | public |
+| 2026-12-30 | 2 | chat №95 | uz_s_kosa_2 | https://youtube.com/shorts/Y01jxwSNnSY | public |

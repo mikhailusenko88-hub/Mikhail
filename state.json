@@ -2875,6 +2875,16 @@
    "link": "https://youtube.com/shorts/BTotBu7dLA4",
    "title": "«Ertaga ozgina shovqin boʻladi» 😆 · Qoʻshni bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 2,
+   "league": "chat",
+   "no": 95,
+   "final": false,
+   "link": "https://youtube.com/shorts/Y01jxwSNnSY",
+   "title": "Qoʻshni opa yozdi: «Endi bu obroʻ masalasi» 2-qism 😅 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -4405,7 +4415,8 @@
   "uz_s_kosa_1",
   "uz_xotin_rasm",
   "uz_guruh_menyu",
-  "uz_qoshni_parma"
+  "uz_qoshni_parma",
+  "uz_s_kosa_2"
  ],
  "long_done": [
   "toy_1"
@@ -4435,6 +4446,7 @@
   "uz_s_mushuk_3",
   "uz_s_wifi_1",
   "uz_s_wifi_2",
-  "uz_s_kosa_1"
+  "uz_s_kosa_1",
+  "uz_s_kosa_2"
  ]
 }
