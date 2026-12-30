@@ -6,7 +6,10 @@
 не зависят. Повод: Loop Verse «4 Rings Around the Void» (2,2 млн за 2,5 дня, скан 29.12).
 blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=12] [R=4] [fw=2.6] [tilt=38] [az=45] [lens=35]
 30.12: вид «стеклянные плитки» (как плитки final56/68, наш лучший): bmat=glass (полупрозрачное стекло со свечением temit), stud=0 (без шипа —
-плоская плитка), glow=1 (ореол Fog Glow в композиторе, gthr/gsize)."""
+плоская плитка), glow=1 (ореол Fog Glow в композиторе, gthr/gsize).
+30.12 вечер: bmat=metal (металлик, metal=, brough=), pal=gs (шахматка золото/серебро) | jewel (золото + рубин, бирюза, аметист, изумруд
+по кольцам) | rainbow, stud=4 (четыре шипа — плитка 2×2, sr=0.16). Повод: Loop Verse «Mini Bricks Drop Near the Void» (1,1 млн за 16 ч) и
+«Metallic Silver & Gold Bricks Around the Void» (249 тыс. за 6 ч), скан 30.12."""
 import colorsys
 import json
 import math
@@ -137,27 +140,45 @@ MATS = {}
 SAT, VAL, RINGV = float(A.get("sat", "0.80")), float(A.get("val", "0.95")), float(A.get("ringv", "0.10"))
 HBINS = 72
 GLASS = A.get("bmat", "plastic") == "glass"
+METAL = A.get("bmat", "plastic") == "metal"     # 30.12 вечер: металлик (золото, серебро, цветной металл)
+PAL = A.get("pal", "rainbow")                   # rainbow — радужный круг; gs — шахматка золото/серебро; jewel — золото + цвет кольца
+# линейные цвета металлов (F0) и «драгоценных» металликов
+GOLD, SILVER = (1.0, 0.71, 0.29), (0.93, 0.93, 0.95)
+JEWEL = [(0.55, 0.015, 0.04), (0.02, 0.32, 0.36), (0.20, 0.03, 0.42), (0.02, 0.33, 0.10)]   # рубин, бирюза, аметист, изумруд
+
+
+def pal_of(c):
+    """цвет клетки (зависит только от клетки — одинаков на всех уровнях, петля бесшовная) → (ключ, rgb линейный)"""
+    k = max(abs(c[0]), abs(c[1]))
+    if PAL == "gs":
+        q = (c[0] + c[1]) % 2
+        return ("gs", q), (GOLD if q == 0 else SILVER)
+    if PAL == "jewel":
+        if (c[0] + c[1]) % 2 == 0:
+            return ("j", "g"), GOLD
+        return ("j", (k - 1) % len(JEWEL)), JEWEL[(k - 1) % len(JEWEL)]
+    hb = int(round(hue_of(c) * HBINS)) % HBINS
+    rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
+    return (hb, k % 2), tuple(v ** 2.2 for v in rgb)
 
 
 def cmat(c):
-    k = max(abs(c[0]), abs(c[1]))
-    hb = int(round(hue_of(c) * HBINS)) % HBINS
-    key = (hb, k % 2)
+    key, rgb = pal_of(c)
     if key in MATS:
         return MATS[key]
-    rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
-    rgb = tuple(v ** 2.2 for v in rgb)
-    m = bpy.data.materials.new(f"h{hb}_{k % 2}")
+    m = bpy.data.materials.new(f"m{len(MATS)}")
     m.use_nodes = True
     b = m.node_tree.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (*rgb, 1)
-    b.inputs["Roughness"].default_value = float(A.get("brough", "0.04" if GLASS else "0.22"))
+    b.inputs["Roughness"].default_value = float(A.get("brough", "0.04" if GLASS else ("0.28" if METAL else "0.22")))
     b.inputs["Coat Weight"].default_value = float(A.get("coat", "1.0" if GLASS else "0.5"))
     if GLASS:
         b.inputs["Transmission Weight"].default_value = float(A.get("trans", "0.5"))
         b.inputs["IOR"].default_value = 1.5
+    if METAL:
+        b.inputs["Metallic"].default_value = float(A.get("metal", "1.0"))
     b.inputs["Emission Color"].default_value = (*rgb, 1)
-    b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.25"))
+    b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.0" if METAL else "0.25"))
     MATS[key] = m
     return m
 
@@ -180,27 +201,34 @@ except Exception:
 bpy.ops.object.shade_smooth()
 bpy.ops.object.modifier_apply(modifier="bev")
 SH = float(A.get("sh", "0.17"))
-STUD = A.get("stud", "1") == "1"
-bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=float(A.get("sr", "0.30")), depth=SH, location=(0, 0, HB + SH / 2 - 0.002))
-_s = bpy.context.active_object
-_sv = _s.modifiers.new("bev", "BEVEL")
-_sv.width = SH * 0.3
-_sv.segments = 3
-_sv.limit_method = "ANGLE"
-try:
-    _sv.harden_normals = True
-except Exception:
-    pass
-bpy.ops.object.shade_smooth()
-bpy.ops.object.modifier_apply(modifier="bev")
+STUD = A.get("stud", "1")                      # 0 — без шипа, 1 — один шип посередине, 4 — четыре шипа (плитка 2×2, как Loop Verse)
+SR = float(A.get("sr", "0.30" if STUD != "4" else "0.16"))
+SPOS = [(0, 0)] if STUD != "4" else [(dx, dy) for dx in (-0.25, 0.25) for dy in (-0.25, 0.25)]
+studs = []
+for dx, dy in SPOS:
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=SR, depth=SH, location=(dx, dy, HB + SH / 2 - 0.002))
+    _s = bpy.context.active_object
+    _sv = _s.modifiers.new("bev", "BEVEL")
+    _sv.width = SH * 0.3
+    _sv.segments = 3
+    _sv.limit_method = "ANGLE"
+    try:
+        _sv.harden_normals = True
+    except Exception:
+        pass
+    bpy.ops.object.shade_smooth()
+    bpy.ops.object.modifier_apply(modifier="bev")
+    studs.append(_s)
 bpy.ops.object.select_all(action="DESELECT")
-if STUD:
+if STUD != "0":
     _c.select_set(True)
-    _s.select_set(True)
+    for _s in studs:
+        _s.select_set(True)
     bpy.context.view_layer.objects.active = _c
     bpy.ops.object.join()
 else:
-    bpy.data.objects.remove(_s, do_unlink=True)
+    for _s in studs:
+        bpy.data.objects.remove(_s, do_unlink=True)
     bpy.context.view_layer.objects.active = _c
     _c.select_set(True)
 bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)

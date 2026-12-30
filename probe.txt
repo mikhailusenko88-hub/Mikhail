@@ -1,4 +1,4 @@
-# 2026-12-30 09:45 МСК — бездна в виде «стеклянные плитки» (void.py bmat=glass, как плитки final56/68): плоские плитки без шипа / то же с ореолом / стеклянные кирпичики с шипом
-pgv1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.0 sat=0.9 sky=0.6
-pgv2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.0 sat=0.9 sky=0.6 glow=1
-pgv3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=1 temit=0.6 ev=-0.9 sat=0.9 sky=0.6
+# 2026-12-30 21:45 МСК — бездна из металлических плиток 2×2 с четырьмя шипами (void.py bmat=metal stud=4): шахматка золото/серебро / золото + драгоценные цвета по кольцам / радуга-металлик
+pgm1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gs stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.5 sky=1.0
+pgm2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.5 sky=1.0
+pgm3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=rainbow stud=4 hb=0.3 sh=0.1 gap=0.05 sat=0.85 ev=-0.5 sky=1.0
