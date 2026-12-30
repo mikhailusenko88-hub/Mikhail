@@ -30,7 +30,8 @@
   "tr_g_konum",
   "tr_anne_hindi",
   "tr_g_dede_arama",
-  "tr_g_nisan"
+  "tr_g_nisan",
+  "tr_grup_piyango"
  ],
  "history": [
   {
@@ -342,6 +343,16 @@
    "title": "Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts",
    "pl": true,
    "at": "2026-12-30 12:21 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 2,
+   "key": "tr_grup_piyango",
+   "no": 32,
+   "link": "https://youtube.com/shorts/ED55PYPvw_Q",
+   "title": "Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts",
+   "pl": true,
+   "at": "2026-12-30 17:21 МСК"
   }
  ]
 }

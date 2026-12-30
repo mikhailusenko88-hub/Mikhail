@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 1: переписка №31 tr_g_nisan https://youtube.com/shorts/iDKOPRZQGWM, за 47 с
+ВЫЛОЖЕНО 2026-12-30 слот 2: переписка №32 tr_grup_piyango https://youtube.com/shorts/ED55PYPvw_Q, за 25 с
 
 {
- "title": "Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nAblam: Tanıştırayım 😍\nAblam: 📷 Fotoğraf\nAnnem: Kim bu?? Kaç yaşında? Ne iş yapıyor?\nBabaannem: Boyu kaç? Ailesi nereli?\nBabam: Galatasaraylı mı? 🤔\nHalam: Düğün ne zaman? Ben şimdiden elbise bakıyorum 😍\nCan: Abla adı ne?\nAblam: Durun! Bu şirketteki yeni müdürüm\nAblam: Ekibe atacaktım, yanlış gruba gitti 😅\nBabam: Müdür mü? Maaşı ne kadar? 💰\nHalam: Elbiseyi aldım ama 😠\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts",
+ "description": "Aile Grubu 🙂\n\nAnnem: Yılbaşı için piyango bileti aldım 😍\nBabam: Çıkarsa ne yapacağız?\nAblam: Ben araba alırım\nEmre: Ben ev\nBen: Ben okulu bırakırım 🙂\nAnnem: Bilet çeyrek. Çıkarsa herkese birer simit 🙂\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:20:39 режим publish, событие workflow_dispatch
-12:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:20:42   переписка tr_g_nisan: 11 сообщений, ролик 30.2 с
-12:21:23 переписка №31 tr_g_nisan отрендерена за 44 с (3.0 МБ)
-12:21:25 YouTube: https://youtube.com/shorts/iDKOPRZQGWM
-12:21:25 в плейлисте
-12:21:26 статус: public uploaded
+17:21:10 режим publish, событие workflow_dispatch
+17:21:10 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:21:13   переписка tr_grup_piyango: 6 сообщений, ролик 18.6 с
+17:21:32 переписка №32 tr_grup_piyango отрендерена за 22 с (1.6 МБ)
+17:21:34 YouTube: https://youtube.com/shorts/ED55PYPvw_Q
+17:21:35 в плейлисте
+17:21:35 статус: public uploaded

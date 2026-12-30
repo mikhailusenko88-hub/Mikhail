@@ -29,3 +29,4 @@
 | 2026-12-29 | 2 | №29 | tr_anne_hindi | https://youtube.com/shorts/QjlBRJAAlBA | public |
 | 2026-12-29 | 3 | №30 | tr_g_dede_arama | https://youtube.com/shorts/HzNa5Xsta5I | public |
 | 2026-12-30 | 1 | №31 | tr_g_nisan | https://youtube.com/shorts/iDKOPRZQGWM | public |
+| 2026-12-30 | 2 | №32 | tr_grup_piyango | https://youtube.com/shorts/ED55PYPvw_Q | public |
