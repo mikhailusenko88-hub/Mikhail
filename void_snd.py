@@ -2,7 +2,7 @@
 кольцо звучит как глиссандо арфы, каждое следующее кольцо выше), на отскоке — тише; на каждом собранном кольце — стеклянный аккорд
 (до — ля минор — фа — соль), на нырке камеры — «вжух» и искорки вверх, в конце нырка — большой аккорд до мажор и мягкий низкий удар.
 Звук кольцевой: всё, что звучит после конца петли (хвосты, зал), складывается в её начало — склейка не слышна.
-python3 void_snd.py out/<часть>/events.json out.wav"""
+python3 void_snd.py out/<часть>/events.json out.wav [glass]   (glass — стеклянные плитки: нота каждой плитки — стеклянный звон, «ток» звонче)"""
 import json
 import math
 import sys
@@ -14,6 +14,7 @@ from scipy.signal import butter, sosfiltfilt, fftconvolve
 SR = 44100
 EV = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]
+KIND = sys.argv[3] if len(sys.argv) > 3 else "box"
 FPS, T, R = EV["fps"], EV["loop"], EV["R"]
 B1 = EV["b"][0]
 TT = T / FPS
@@ -66,10 +67,11 @@ def thud(vel, f0=70, dur=0.6):
 # ---- кирпичики ----
 for t, k, hue in EV["land"]:
     pan = 0.55 * math.sin(2 * math.pi * hue)
-    put(click(0.11, 2500 + 700 * hue + 120 * (R - k)), t, pan)
+    put(click(0.11, (3400 if KIND == "glass" else 2500) + 700 * hue + 120 * (R - k)), t, pan)
     put(click(0.04, 3300 + 500 * hue), t + B1 / FPS, pan)
     deg = int(hue * 7.999) + 2 * (R - k)             # кольцо — глиссандо вверх по кругу, следующее кольцо выше
-    put(note(PENT[min(deg + 5, len(PENT) - 1)], 0.07, ring=0.45), t + 0.004, pan * 0.7)
+    put(note(PENT[min(deg + 5, len(PENT) - 1)], 0.07, ring=0.6 if KIND == "glass" else 0.45, kind=KIND),
+        t + 0.004, pan * 0.7)
 # ---- собранные кольца: до — ля минор — фа — соль ----
 CH = [(60, 64, 67, 72), (57, 60, 64, 69), (53, 57, 60, 65), (55, 59, 62, 67)]
 for r_, te in enumerate(EV["ring_end"]):
