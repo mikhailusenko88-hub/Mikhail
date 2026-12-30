@@ -62,6 +62,10 @@ window.openLang=async function(lang){
     for(let k=0;k<12 && !(it=find());k++) await sleep(500); }
   if(!it) return 'нет языка в списке'; it.click(); await sleep(2500); return 'new';
 }
+// 30.12.2026: на свежезагруженном ролике (ещё processing) и при скрытой панели кнопка Update включается не сразу после загрузки обложки/дорожки —
+// ранний клик (или клик по выключенной) молча теряет обложку и дорожку, хотя в журнале «аудио+». Ждать, пока Update включится (до 60 с).
+// После пачки — всегда полная перезагрузка страницы и сверка rows(): у каждого языка «Published»/«Processing» в Audio и картинка в Thumbnail.
+window.waitUpd=async(lang,ms)=>{for(let t=0;t<ms;t+=1000){const d=vis().find(x=>x.innerText.trim().startsWith(lang)); const u=d&&btnIn(d,/^Update$/); if(u && u.getAttribute('aria-disabled')!=='true') return u; await sleep(1000);} return null;};
 window.job=async function(j){
   const how=await openLang(j.lang); let log=[j.lang+':'+how];
   let dlg=vis().find(d=>d.innerText.trim().startsWith(j.lang)); if(!dlg) return log.concat('нет окна').join(' ');
@@ -75,8 +79,7 @@ window.job=async function(j){
     if(ab && j.cover){ ab.click(); await sleep(1500); const b=await getBlob(j.cover); const inp=[...document.querySelectorAll('#file-loader')].pop();   // 27.11: после перехода по SPA старый #file-loader остаётся — обложка «загружалась» в него и не вставала
       if(b && inp){ const dt=new DataTransfer(); dt.items.add(new File([b],j.cname,{type:'image/jpeg'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await sleep(4000); log.push('обл+'+b.size);} else log.push('обл?'); }
     else log.push(j.cover?'обл=есть':'обл нет файла');
-    dlg=vis().find(d=>d.innerText.trim().startsWith(j.lang));
-    const up=btnIn(dlg,/^Update$/); if(up && up.getAttribute('aria-disabled')!=='true'){ up.click(); await sleep(3500); log.push('Update'); } else log.push('Update выкл');
+    const up=await waitUpd(j.lang,60000); if(up){ up.click(); await sleep(3500); log.push('Update'); } else log.push('Update не включился');
   }
   if(j.audio){
     if(!vis().find(d=>d.innerText.trim().startsWith(j.lang))){ await openLang(j.lang); }
@@ -87,7 +90,7 @@ window.job=async function(j){
     else { ab.click(); await sleep(2000); const b=await getBlob(j.audio); const inp=[...document.querySelectorAll('#audio-file-loader')].pop();   // после перехода по SPA старый input остаётся — нужен последний
       if(!b||!inp) log.push('аудио?'); else { const dt=new DataTransfer(); dt.items.add(new File([b],j.aname,{type:'audio/mpeg'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await sleep(4000);
         const ad=vis().find(d=>/Add audio track/.test(d.innerText)); if(ad && ad.innerText.includes(j.aname)){ btnIn(ad,/^Publish$/).click(); await sleep(5000); log.push('аудио+'+b.size);} else log.push('аудио не встало'); }
-      dlg=vis().find(d=>d.innerText.trim().startsWith(j.lang)); const up=dlg&&btnIn(dlg,/^Update$/); if(up){ up.click(); await sleep(3500); log.push('Update'); } }
+      const up=await waitUpd(j.lang,60000); if(up){ up.click(); await sleep(3500); log.push('Update'); } else log.push('Update не включился'); }
   }
   for(const d of vis()){ const c=d.querySelector('#close-button, [aria-label=Close]'); if(c && c.getClientRects().length){ c.click(); await sleep(800);} }
   return log.join(' ');
