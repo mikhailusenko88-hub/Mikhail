@@ -660,6 +660,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-29 19:01 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "key": "hi_f_mausi_chai",
+   "no": 65,
+   "link": "https://youtube.com/shorts/iWdRgX219V8",
+   "title": "Mausi: «Bas chai pe aa jao» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-30 09:31 МСК"
   }
  ],
  "chat_done": [
@@ -726,6 +737,7 @@
   "hi_sw_haathi",
   "hi_f_shopping",
   "hi_p_wifi_padhai",
-  "hi_sw_business"
+  "hi_sw_business",
+  "hi_f_mausi_chai"
  ]
 }
