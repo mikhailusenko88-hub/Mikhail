@@ -44,3 +44,4 @@
 | 2026-12-29 | 3 | №44 | kg_group_ayaz | https://youtube.com/shorts/i8JS5VDsnck | public |
 | 2026-12-30 | 1 | №45 | kg_kaynene_kazy | https://youtube.com/shorts/AjLs-_Epn_w | public |
 | 2026-12-30 | 2 | №46 | kg_ata_tilek | https://youtube.com/shorts/6sq_Pk8nFRQ | public |
+| 2026-12-30 | 3 | №47 | kg_dos_31 | https://youtube.com/shorts/KlkbcqYFnF8 | public |
