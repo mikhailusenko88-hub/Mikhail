@@ -1,100 +1,206 @@
-URL: https://yandex.ru/support/merchants/ru/recommendations.md
+URL: https://forumrd.ru/
 КОД: 200
 ЗАГОЛОВКИ:
-Connection: Close
-X-Yandex-Req-Id: 1798523779636013-5490183286490978421-qpksgoi4hmqjib3l-BAL
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-Content-Disposition: inline;filename=f.txt
-date: Tue, 29 Dec 2026 05:56:19 GMT
-X-Frame-Options: DENY
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Vary: Origin
-Vary: Access-Control-Request-Method
-Vary: Access-Control-Request-Headers
-x-xss-protection: 1; mode=block
-surrogate-control: no-store
-Content-Type: text/markdown;charset=utf-8
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-set-cookie: _yasc=Nl11u6dhSSOod7ovqCoDRmFXk18631HRdd0l6XM+8zJbplpzchqnimtCZG/5/L93UzU=; Path=/; Domain=.yandex.ru; Expires=Fri, 26 Dec 2036 05:56:19 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:56:19 GMT
-set-cookie: is_gdpr_b=CPKCNxDYrwM=; Path=/; Domain=.yandex.ru; Expires=Thu, 28 Dec 2028 05:56:19 GMT
-set-cookie: _yasc=RaFXTStqYla2NWkRbCdibgJ9VGMO/OSb28z27q4aeQSfKzq8EwCPOdrzGskDdjyol+gl; domain=.yandex.ru; path=/; expires=Fri, 26 Dec 2036 05:56:19 GMT; SameSite=None; Secure
-set-cookie: pi=a4v4vvtKDNK29PcZxd4Rh5AbrcgmivAvYqvVrjQsnghbIdmoshi6wa5PewnCYEdceN2RHGlMCwMjiunoBA7Or2xouSU=; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=hFR1fimBHwnoQjns7K/xZc/XV9Px9KLX3ZNjp2XrLlnpLU9wewb3DGqpvfzNk1Mz1mN8zpqza95OPNFRXeawch4j/L8=; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=6909784211798523779; Expires=Thu, 28-Dec-2028 05:56:19 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=3450328311798523779; Path=/; Domain=.yandex.ru; Expires=Wed, 29 Dec 2027 05:56:19 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YIOXzdkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Wed, 02 Feb 2028 05:56:19 GMT
-x-trace-id: 7b8b406a18f021b9bc12081354d81c5d
-x-robots-tag: noindex, nofollow
-Content-Length: 8711
-link: <https://yandex.ru/support/merchants/ru/recommendations>; rel="canonical"
-link: <https://yandex.ru/support/merchants/docs-api/public/v1/overview?project=common%2Fsupport-merchants&lang=ru&installation=external>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-x-content-type-options: nosniff
+Server: ddos-guard
+Connection: close
+Set-Cookie: __ddg8_=GFeZeAD5jsWDAcVf; Domain=.forumrd.ru; Path=/; Expires=Wed, 30-Dec-2026 06:13:12 GMT
+Set-Cookie: __ddg10_=1798609992; Domain=.forumrd.ru; Path=/; Expires=Wed, 30-Dec-2026 06:13:12 GMT
+Set-Cookie: __ddg9_=20.246.62.196; Domain=.forumrd.ru; Path=/; Expires=Wed, 30-Dec-2026 06:13:12 GMT
+Set-Cookie: __ddg1_=FucFDV64Nv7T7YNDn0G1; Domain=.forumrd.ru; HttpOnly; Path=/; Expires=Thu, 30-Dec-2027 05:53:12 GMT
+date: Wed, 30 Dec 2026 05:53:12 GMT
+content-type: text/html; charset=UTF-8
+last-modified: Wed, 25 Nov 2026 08:27:50 GMT
+etag: W/"9c67e-661159a3db185-gzip"
+x-frame-options: SAMEORIGIN
+x-ws-id: 3
+x-host: forumrd.ru
+x-tilda-server: 31
+x-tilda-imprint: c3f46038-e217-44b6-91eb-fcc5a964eb5b
+Transfer-Encoding: chunked
 
----
-metadata:
- - name: generator
- content: Diplodoc Platform v5.74.1
- - property: title
- content: Рекомендации
- - property: description
- content: В Справке Яндекс Товаров описано, как в личном кабинете посмотреть сводные данные по состоянию интернет-магазина и товарных предложений на поверхностях Поиска, а также советы по эффективной работе в кабинете.
- - property: og:image
- content: https://avatars.mds.yandex.net/get-lpc/1635340/efb10d62-32d0-4863-a8e0-8cc059de4713/orig
-alternate:
- - https://yandex.ru/support/merchants/ru/recommendations.md
- - href: https://yandex.ru/support/merchants/ru/recommendations.md
- type: text/markdown
- title: Markdown version
- - href: https://yandex.ru/support/merchants/ru/llms.txt?revision=r22913052
- rel: describedby
----
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/support/merchants/docs-api/public/v1/overview?project=common%2Fsupport-merchants&lang=ru&installation=external).
-> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/support/merchants/ru/llms.txt?revision=r22913052
-# Рекомендации ^β^
-{% note alert "" %}
-Функция работает в тестовом режиме и может быть доступна не всем пользователям.
-{% endnote %}
-На странице **Рекомендации** в [личном кабинете](https://merchants.yandex.ru/welcome) Яндекс Товаров отображаются сводные данные по состоянию интернет-магазина и товарных предложений на поверхностях Поиска.
-На этой странице новые пользователи Яндекс Товаров, которые только начинают работать в кабинете, могут:
-* познакомиться с инструментами и возможностями личного кабинета;
-* посмотреть рекомендации, как эффективно начать работу с представлением своих товаров в Поиске.
-Пользователи, которые уже работают в кабинете, могут:
-* проанализировать, как товары их магазина представлены в Поиске, — за счет сводных данных по показам и кликам по всем [местам показа](https://yandex.ru/support/merchants/ru/display.md);
-* быстро исправить ошибки, из-за которых могут снижаться показы и клики в Поиске, — за счет уведомлений о критичных сбоях;
-* узнать о важных для магазина событиях (например, о появлении новых отзывов);
-* познакомиться с новыми возможностями и посмотреть советы по эффективной работе с кабинетом.
-{% note warning "" %}
-Выполнение рекомендаций не гарантирует рост показов или кликов на какое-либо значение. На представление в Поиске влияет множество факторов. Следование советам может повысить для ваших товаров вероятность показаться в Поиске и получить клики.
-{% endnote %}
-Страница **Рекомендации** условно разделена на две части — рекомендации и аналитику.
-![recommendations](_image/new-new-recommendations.png =800x){.border-yes}
-## Рекомендации {#recom}
-В левой части страницы обычно отображается блок с индивидуальными рекомендациями для конкретного интернет-магазина.
-Рекомендации и советы отличаются по цветам — в зависимости от важности их выполнения:
-* ![red](_assets/red.svg) красный — критичные ошибки, которые влияют на представление товаров в Поиске. Например, блокировка фида. Такие рекомендации отображаются в верхней части страницы;
-* ![orange](_assets/orange.svg) оранжевый — ошибки, которые могут повлиять на отображение товаров, или советы по эффективной работе в кабинете. Например, рекомендации исправить некритичные ошибки в фидах или проверить новые отзывы и ответить на них;
-* ![blue](_assets/blue.svg) синий — рекомендации по дополнительным настройкам. Значком ![blue-new](_assets/blue-new.svg) отмечены сообщения о новых инструментах и возможностях, которых раньше не было в кабинете.
-Для каждой рекомендации указано, на какой аспект может положительно повлиять ее выполнение:
-* **Показы** — выполнение рекомендаций может повысить показы товаров интернет-магазина;
-* **Клики** — выполнение рекомендаций может повысить клики на товары интернет-магазина;
-* **Кабинет** — выполнение рекомендаций может сделать работу в кабинете более эффективной.
-Для одной рекомендации может быть указано несколько аспектов.
-Рекомендации исчезнут со страницы:
-* автоматически, когда вы выполните их. Например, заполните способы доставки в разделе **Магазин**;
-* через некоторое время, когда данные о ваших действиях обновятся. Например, при ответе на новые отзывы. Для подобных рекомендаций будет отображаться дата, когда совет появился на странице.
-Если рекомендация не подходит для вашего магазина, вы можете скрыть ее из списка, нажав соответствующую кнопку (например, **Больше не показывать**, **Скрыть** и т.п.).
-## Сводная аналитика {#stat}
-В правой части страницы отображаются:
-* сводные данные по показам и кликам — по всем регионам и по всем местам показа в Поиске;
-* количество показанных уникальных страниц в виде графика.
-Статистика выводится за неделю — последние 7 дней из данных, которые доступны на странице [**Видимость в Поиске**](https://yandex.ru/support/merchants/ru/stat/search-stats.md).
-Вы можете сравнить показатели с предыдущей неделей — включите опцию **Сравнить с прошлым периодом**.
-Чтобы перейти к подробной аналитике, нажмите **Видимость в Поиске**.
- Написать в службу поддержки
+XXIII форум "Дизайнеры и Архитекторы" Мы используем cookie-файлы. Для улучшения работы сайта, повышения удобства пользователей и анализа трафика мы используем cookie-файлы. Вы можете изменить настройки или ознакомиться с условиями в нашей Политике конфиденциальности . Продолжая использовать сайт, вы соглашаетесь с использованием cookie
+ Принять 
+ Главная 
+ Что вас ждет 
+ Контакты 
+ Регистрация 
+ XXIII ФОРУМ
+ ДИЗАЙНЕРЫ И 
+ АРХИТЕКТОРЫ
+ 25 ноября 2026 года
+ г. Москва
+ зарегистрироваться → 
+ стать партнером → 
+ Улица Ленинская Слобода, 26 ст 11
+LOFT HALL | Loft №2
+ Выставка «Русский дом» представляет
+1 000 профессиональных посетителей • 21 спикера • 8 экспертов в гостиной наставников
+ ЧТ О ВАС ЖД Е Т
+ Забудьте про скучные лекции!
+ Форум «Дизайнеры и архитекторы» — встреча с настоящими профессионалами, которые своими руками создают будущее дизайна. Спикеры раскроют секреты успеха и поделятся опытом
+Вы узнаете о свежих тенденциях, услышите кейсы, которые произвели фурор на рынке, и получите практические рекомендации для работы
+Яркие выступления, интерактивные дискуссии и возможность задать вопрос тем, кто уже добился высот в своей области
+ Конгрессная зона
+ Сердце мероприятия: выступления экспертов, последние тренды и кейсы, живые дискуссии и вопросы спикерам
+ стенды компаний
+ Лучшие представители индустрии показывают продукты, услуги и новые решения. Можно пообщаться с представителями и увидеть реальные работы
+ Лаундж-зона
+ Уютное место, чтобы передохнуть между выступлениями, насладиться тишиной или пообщаться с коллегами
+ Гостиная наставников
+ Нетворкинг и личные разборы за столами: капсулы «Русский дом», бизнес-разбор, авторские контентные карты. Запись по заявке
+ Ведущие
+ спикеры
+ Алексей
+Волков
+ Юлия
+Бортневская
+ Полина Афонская
+ Наталья Преображенская
+ Анастасия Муравьева
+ Оксана 
+Кашенко
+ Светлана Шерварли
+ Екатерина Тихая-Тищенко
+ Марина Курганова
+ Анна Сахарова 
+ Виктория Малышева
+ Гала 
+Есакова
+ Евгения Крюкова
+ Елена Николаева
+ Анна Симонова
+ Андрей 
+Радаев
+ Евгений 
+Коблов
+ Алексей 
+Бочков
+ Евгения 
+Крюкова
+ Марина 
+Пенние
+ Иван 
+Ходырев
+ скачать программу 
+ гостиная наставников
+ стол 1
+ 11:30-13:45
+ стол 1
+ 14:00-16:45
+ стол 2
+ 14:00-16:45
+ стол 3
+ 14:00-16:45
+ Самопрезентация - короткий путь к объектам твоей мечты
+ Архетипы в анализе профиля дизайнера
+ Чек-листы:
+1. Бюджет реализации ремонта
+2. Грамотные планировки
+ Новый подход к созданию концепт-борда вашего интерьера
+ Алёна Денисова
+ Социальные сети для развития бизнеса
+ Наталья Малахова
+ Бизнес-разбор от Полины Афонской
+ Роспись медведей красками OTTINGER
+ Полина Афонская
+ Татьяна Вахрушева
+ Елена Воскобойникова
+ Ольга Борисова
+ стол 2
+ 11:30-13:45
+ стол 3
+ 11:30-13:45
+ выбрать → 
+ выбрать → 
+ выбрать → 
+ выбрать → 
+ выбрать → 
+ выбрать → 
+ выбрать → 
+ стол 4
+ 11:30-13:45
+ XXIII ФОРУМ ДИЗАЙНЕРЫ И АРХИТЕКТОРЫ В ЦИФРАХ
+ 1 000 
+ 21 
+ профессиональных посетителей
+ 8
+ экспертов в гостиной наставников
+ зарегистрироваться → 
+ стать партнером → 
+ 4 
+ зоны наставников
+ спикера
+ 600+
+ компаний
+ Как это было
+XXII форум "Дизайнеры и Архитекторы"
+XXI форум "Дизайнеры и Архитекторы"
+XX форум "Дизайнеры и Архитекторы"
+XIX форум "Дизайнеры и Архитекторы"
+ Фотоотчет с XIX форума “Дизайнеры и архитекторы” 
+ Фотоотчет с XVIII форума “Дизайнеры и архитекторы” 
+ Фотоотчет с XX форума “Дизайнеры и архитекторы” 
+ Фотоотчет с XXI форума “Дизайнеры и архитекторы” 
+ Фотоотчет с XXII форума “Дизайнеры и архитекторы” 
+ МЕСТО ПРОВЕДЕНИЯ XXIII ФОРУМА
+ДИЗАЙНЕРЫ И АРХИТЕКТОРЫ
+ ул. Ленинская Слобода, 26, стр. 11
+ LOFT HALL | Loft №2 
+ГЕНЕРАЛЬНЫЕ ПАРТНЕРЫ
+УЧАСТНИКИ
+информационные партнеры
+ КОНТАКТЫ
+ Политика конфиденциальности 
+ Политика обработки персональных данных 
+ Стать партнером форума
+ Связь с организаторами
+ +7 915 365-00-10 
+ Ирина Болотина
+ PR-отдел
+ Яна Ануфриева
+ +7 913 783-57-73 
+ anna.gurina@rdmoscow.ru 
+ Анна Гурина
 
 ССЫЛКИ:
-../troubleshooting.html
+TEL:+7 915 365-00-10
+http://forumrd.ru
+http://forumrd.ru/
+http://forumrd.ru/19_forum
+http://forumrd.ru/20_forum
+http://forumrd.ru/21_forum
+http://forumrd.ru/xxii_forum
+https://arline.ru/?ysclid=mjife52hgv53773783
+https://dreviz.ru/?ysclid=m8iwmm6pg6323715544
+https://drive.google.com/file/d/1Q_uqIeVdH_Ro_521ZRwixIReU7iFoRYF/view?usp=sharing
+https://drive.google.com/file/d/1ZrsKTYnOXfV6QTiup3YkI9zo0N6yJ0x0/view?usp=sharing
+https://drive.google.com/file/d/1koRMe_ETcJeOouMP1j5_WDsI-Kp9FLeM/view?usp=drive_link
+https://drive.google.com/file/d/1nGx--Q6d5yGiNGXNj5EoyY3lmEpLlhb_/view?usp=sharing
+https://hihomemagazine.taplink.ws/
+https://houses.ru/?ysclid=mseukgy4xh577104354
+https://merglass.ru/
+https://ottinger-lab.ru/
+https://shop-wasserkraft.ru/?ychyd=7433855212505268223&amp;roistat=direct3_search_1894864118085306024_---autotargeting&amp;roistat_referrer=none&amp;roistat_pos=premium_1&amp;etext=2202.Dwp-8Wf04P7b2pPmKogb-TcMMMMPmM2pLX0CgAHLeD5ocXJ3ZGlxZWxnenRyc21s.8ac3f3ec66d9f91ed80fbe91ac9529da1920d290&amp;yclid=17928587150789181439&amp;ybaip=1
+https://static.tildacdn.com
+https://static.tildacdn.com/css/tilda-animation-2.0.min.css
+https://static.tildacdn.com/css/tilda-cards-1.0.min.css
+https://static.tildacdn.com/css/tilda-grid-3.0.min.css
+https://static.tildacdn.com/css/tilda-menu-burger-1.0.min.css
+https://static.tildacdn.com/css/tilda-menu-widgeticons-1.0.min.css
+https://static.tildacdn.com/css/tilda-menusub-1.1.min.css
+https://static.tildacdn.com/css/tilda-slds-1.4.min.css
+https://static.tildacdn.com/css/tilda-zero-gallery-1.0.min.css
+https://static.tildacdn.com/tild6166-3934-4235-a363-626264393066/2025-03-20_11-35-11.png
+https://static.tildacdn.com/ws/project12574901/tilda-blocks-page131402556.min.css?t=1795595269
+https://tatlin.ru/
+https://unifloors.ru/
+https://vk.com/album-129811701_309453633
+https://vk.com/album-129811701_310768852
+https://vk.com/album-226126085_310510896
+https://vk.ru/album-226126085_311094802
+https://ws.tildacdn.com
+https://www.bastion-s.ru/
+https://www.fullhouse-mebel.ru/
+https://www.ogogo.center/
+mailto:anna.gurina@rdmoscow.ru
+tel:+7 913 783-57-73
