@@ -1,12 +1,12 @@
-# 2026-12-29 22:55 МСК — радужные кольца вокруг бездны (void.py, между пробами pve1 и pve2 по свету): 80 мелких кирпичиков кольцами заполняют дыру, нырок в 9 раз, петля 6,8 с (204 кадра)
-fvd01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=1-20
-fvd02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=21-40
-fvd03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=41-60
-fvd04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=61-80
-fvd05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=81-100
-fvd06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=101-120
-fvd07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=121-140
-fvd08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=141-160
-fvd09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=161-180
-fvd10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=181-200
-fvd11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 ev=-0.7 temit=0.12 sat=0.85 range=201-204
+# 2026-12-30 09:55 МСК — бездна из стеклянных плиток (void.py bmat=glass stud=0, как проба pgv1, ev −1.1): 80 светящихся плиток кольцами заполняют дыру, нырок в 9 раз, петля 6,8 с
+fgv01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=1-20
+fgv02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=21-40
+fgv03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=41-60
+fgv04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=61-80
+fgv05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=81-100
+fgv06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=101-120
+fgv07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=121-140
+fgv08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=141-160
+fgv09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=161-180
+fgv10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=181-200
+fgv11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=glass stud=0 hb=0.3 gap=0.06 temit=1.0 ev=-1.1 sat=0.9 sky=0.6 range=201-204
