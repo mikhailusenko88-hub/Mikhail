@@ -2865,6 +2865,16 @@
    "link": "https://youtube.com/shorts/wAWUhKiaXvg",
    "title": "Oila guruhi: «Yangi yilda nima pishiramiz?» 😂 Yozishma · Семейный чат #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "league": "chat",
+   "no": 94,
+   "final": false,
+   "link": "https://youtube.com/shorts/BTotBu7dLA4",
+   "title": "«Ertaga ozgina shovqin boʻladi» 😆 · Qoʻshni bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3614,7 +3624,12 @@
   "UgxEx4hjo_e0JMPNEh94AaABAg",
   "Ugx-bdmwaJPB07-aB2V4AaABAg",
   "Ugwse5XZT2CJObuNuxV4AaABAg",
-  "Ugww_LaSUL_ACFLTL3R4AaABAg"
+  "Ugww_LaSUL_ACFLTL3R4AaABAg",
+  "UgyXhruc2TojxIxNy314AaABAg",
+  "Ugz7-mMERJwCgGDG1H54AaABAg",
+  "Ugz1hTfIjdWZ0RLIoHJ4AaABAg",
+  "Ugwtc7W7VxCzxYZZ-SR4AaABAg",
+  "Ugwxa6zN_SrK4Nn8TIN4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4389,7 +4404,8 @@
   "uz_boshliq_kech",
   "uz_s_kosa_1",
   "uz_xotin_rasm",
-  "uz_guruh_menyu"
+  "uz_guruh_menyu",
+  "uz_qoshni_parma"
  ],
  "long_done": [
   "toy_1"

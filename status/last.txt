@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 4: переписка №93 uz_guruh_menyu https://youtube.com/shorts/wAWUhKiaXvg, за 133 с
+ВЫЛОЖЕНО 2026-12-30 слот 1: переписка №94 uz_qoshni_parma https://youtube.com/shorts/BTotBu7dLA4, за 49 с
 
 {
- "title": "Oila guruhi: «Yangi yilda nima pishiramiz?» 😂 Yozishma · Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nOyim: Yangi yilda nima pishiramiz?\nDadam: Osh\nAkam: Shashlik\nSinglim: Pitsa 😍\nOyim: Yaxshi. Osh, shashlik va pitsa. Kim pishiradi?\nOyim: …\nOyim: Hammangiz jim boʻlib qoldingiz 🙂\n\nПереписка (перевод):\nМама: — Что приготовим на Новый год?\nПапа: — Плов\nБрат: — Шашлык\nСестрёнка: — Пиццу 😍\nМама: — Хорошо. Плов, шашлык и пицца. Кто готовит?\nМама: — …\nМама: — Что-то вы все замолчали 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Ertaga ozgina shovqin boʻladi» 😆 · Qoʻshni bilan yozishma #shorts",
+ "description": "Qoʻshni aka bilan yozishma 🙂\n\n— Assalomu alaykum. Ertaga ozgina shovqin boʻladi\n— Qachon?\n— Ertalab soat 7 da. Ozgina parma\n— Ertaga yakshanba-ku 👀\n— Ish kunlari men ishdaman-da 🙂\n— Unda biz ham chiqib yordam beramiz, tezroq tugaydi 😅\n\nПереписка (перевод):\n— Здравствуйте. Завтра будет немного шумно\n— Во сколько?\n— В 7 утра. Немного дрель\n— Завтра же воскресенье 👀\n— В будни я на работе 🙂\n— Тогда мы выйдем помочь — быстрее закончим 😅\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:36:04 режим publish, событие workflow_dispatch
-09:36:04 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:37:54 комментарии: роликов просмотрено: 15, комментариев: 0
-09:37:56   переписка uz_guruh_menyu: 7 сообщений, ролик 17.0 с
-09:38:15 переписка uz_guruh_menyu отрендерена за 21 с
-09:38:15 переписка №93: uz_guruh_menyu (chat/uz_guruh_menyu.mp4, 1.5 МБ)
-09:38:16 YouTube: https://youtube.com/shorts/wAWUhKiaXvg
-09:38:17 в плейлисте
-09:38:17 статус: public uploaded
+13:35:38 режим publish, событие workflow_dispatch
+13:35:38 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:35:59 комментарии: роликов просмотрено: 15, комментариев: 67
+13:35:59 комментариев новых: 5, просьб: 0
+13:36:03   переписка uz_qoshni_parma: 6 сообщений, ролик 17.1 с
+13:36:24 переписка uz_qoshni_parma отрендерена за 25 с
+13:36:24 переписка №94: uz_qoshni_parma (chat/uz_qoshni_parma.mp4, 1.5 МБ)
+13:36:26 YouTube: https://youtube.com/shorts/BTotBu7dLA4
+13:36:27 в плейлисте
+13:36:27 статус: public uploaded
