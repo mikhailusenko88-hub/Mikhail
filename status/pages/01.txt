@@ -1,110 +1,244 @@
-URL: https://samplelibraryspb.ru/residents
+URL: https://t.me/s/clubcomplect
 КОД: 200
 ЗАГОЛОВКИ:
-Server: ddos-guard
+Server: nginx/1.30.7
+Date: Wed, 30 Dec 2026 05:57:41 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 113510
 Connection: close
-Set-Cookie: __ddg8_=4pbxvaZMuK4vmjiC; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 30-Dec-2026 06:15:31 GMT
-Set-Cookie: __ddg10_=1798610131; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 30-Dec-2026 06:15:31 GMT
-Set-Cookie: __ddg9_=74.249.39.235; Domain=.samplelibraryspb.ru; Path=/; Expires=Wed, 30-Dec-2026 06:15:31 GMT
-Set-Cookie: __ddg1_=DAs8Pwy8LNYmpabFDzif; Domain=.samplelibraryspb.ru; HttpOnly; Path=/; Expires=Thu, 30-Dec-2027 05:55:31 GMT
-date: Wed, 30 Dec 2026 05:55:32 GMT
-content-type: text/html; charset=UTF-8
-last-modified: Tue, 22 Dec 2026 15:36:45 GMT
-etag: W/"187e2-6633abde86683-gzip"
-x-frame-options: SAMEORIGIN
-x-host: samplelibraryspb.ru
-x-tilda-server: 28
-x-tilda-imprint: 28caace8-a919-47f4-b474-a5ef79bae099
-Transfer-Encoding: chunked
+Set-Cookie: stel_ssid=3fce1537c713f43632_5945665513046082682; expires=Thu, 31 Dec 2026 05:57:41 GMT; path=/; samesite=None; secure; HttpOnly
+Pragma: no-cache
+Cache-control: no-store
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=35768000
 
-Материалы и резиденты библиотеки «Практика» в СПб 
-О библиотеке
-Материалы и резиденты
-Расписание
-Коворкинг
-Контакты
- г. Санкт-Петербург, ул. Савушкина д.17
-8-965-042-64-45
- Бронь стола 
-О библиотеке
-Материалы и резиденты
-Расписание
-Коворкинг
-Контакты
- Для дизайнеров 
- Для поставщиков 
- Для частных клиентов 
- О библиотеке 
- Материалы и резиденты 
- Контакты 
- Собери свою идеальную команду для проектирования и ремонта
- Резиденты библиотеки
- Добавить бренд 
- BUY NOW Load more 
- Хотите, чтобы ваша компания стала резидентом библиотеки материалов Практика в Санкт-Петербурге?
- Стать резидентом 
- О библиотеке
- для дизайнеров интерьера 
- для поставщиков и производителей 
- Услуги
- Материалы и резиденты 
- Расписание мероприятий 
- Филиалы
- Москва
- Санкт-Петербург
- Самара
- Калининград
- Алматы
- Подписка на новости
- Required field
- Please correct e-mail address
- Name Wrong. Correct please
- Please correct phone number
- Please enter letter, number or punctuation symbols.
- Данные успешно отправлены. Спасибо!
- Я соглашаюсь на обработку персональных данных 
- © Все права защищены 2026
-ООО "Библиотека материалов "Практика"
-ИНН 7814867074 ОГРН 1267800067600
- Политика конфиденциальности 
- Сделано с любовью к дизайну!
- На сайте samplelibrary.ru могут содержаться упоминания и ссылки на Facebook и Instagram — ресурсы, принадлежащие компании Meta, деятельность которой запрещена в РФ.
- Made on 
- Tilda
+Club Complect дизайнерам – Telegram 
+ Club Complect дизайнерам 
+ @clubcomplect 
+ 7.16K subscribers 
+ 1.83K photos 
+ 190 videos 
+ 87 files 
+ 1.6K links 
+ Download Telegram
+ About 
+ Blog 
+ Apps 
+ Platform 
+ Join
+ Club Complect дизайнерам 
+ 7.16K subscribers
+ Club Complect дизайнерам 
+ Всем доброе утро! 
+Готовы фото с нашей ДизЕлки 12 декабря. 
+Было очень познавательно, интеллектуально, весело и много интересных брендов. 
+Все фото можно скачать здесь :
+ https://disk.yandex.ru/d/k3A1ZSpovdLijQ 
+ 462 views 05:59 
+ Club Complect дизайнерам 
+ 510 views 05:59 
+ Club Complect дизайнерам 
+ Все наши постоянные участники и подписчики уже знают, что у нас на сайте можно скачать постоянно обновляемое издание Каталога избранных поставщиков. И посмотреть, кого мы особенно рекомендуем, кто является "первым среди равных".
+С развёрнутой красочной информацией о каждой компании и контактами - очень удобно! 
+На следующий год есть несколько мест в изданиях каталога, поставщики, пишите, обсудим ваше участие! @club_complect в тг или макс +79100892112
+ 636 views 08:53 
+ Club Complect дизайнерам 
+ Каталог поставщиков_НОЯБРЬ (2).pdf
+ 4.6 MB
+ 636 views 08:53 
+ Club Complect дизайнерам 
+ А что лежит у вас под новогодней Елкой? 
+У нас - готовый календарь мероприятий на весь следующий год и подарки для наших поставщиков-партнеров - 30% скидки на любой пакет (действует до 30 декабря 2026 г) 
+14 марта - День Новосела Москва (Невский Холл) 
+18 апреля - День дизайнера Нижний Новгород (отель Маринс)
+5 июня - День дизайнера Москва (Москва-Сити, башня ОКО) 
+27 июня - День дизайнера Белые ночи Питер (отель Вавельберг) 
+25 июля - ДИЗЭЙР Москва (Парк Горького
+3 октября - День) дизайнера Сочи (Гранд отель Карат) 
+21 ноября - День новосела Питер (Отель Эмеральд) 
+19 декабря - Диз. Елка Москва (Невский Холл) 
+Заявки на стенды @club_complect или в макс +79100892112, Вероника Минаева)
+ ❤ 1 👍 1 🔥 1 
+ 423 views 09:37 
+ Club Complect дизайнерам 
+ Добрый день, у нас в Клубе сейчас стартует новая программа по поиску клиентов - Матрица лидов. 
+Заметили, что все больше дизайнеров ищут новых поставщиков - прежние ушли с рынка, или ими недовольны, или хотят лучших условий. 
+Поэтому предлагаем поставщикам следующее:
+1. Вы входите в программу Матрицы дизайн-лидов - подбора "теплых контактов ", дизайнеров, которые по нашему списку выбрали именно вас для знакомства. Кроме дизайнеров, возможно знакомство с конечными заказчиками. Основной критерий - выбор конкретно вашей компании и готовность знакомства Си вами. Первичный взнос - 20000 р. 
+2. В течение месяца мы должны предоставить вам не менее 20 дизайнеров, выбравших знакомство именно с вами и помочь назначить встречу - на вашей территории, онлайн или в другой удобной дизайнеру локации. 
+3. Лид считается переданным только после совершившегося контакта. 
+Для входа в программу нужно, помимо оплаты, предоставить краткое и ёмкое описание вас, прямой контакт ответственного за проведение встречи и предпочтительную локацию встречи. 
+Количество поставщиков в программе на первые два месяца - не более 20, по разным направлениям. Поэтому торопитесь занять места! 
+Интересно?
+ ❤ 1 
+ 340 views 10:28 
+ Club Complect дизайнерам 
+ МАТРИЦА ДИЗАЙН-ЛИДОВ - наше новое (хорошо забытое старое) направление работы, которое активно будет развиваться в 2027 году) 
+Дизайнеры стали намного чаще искать новых поставщиков из-за турбулентности рынка - прежние поставщики уходят, не выполняют обязательств, срывают сроки. 
+Вместе с тем и поставщикам и дизайнерам подчас сложно коммуницировать - масса информации в мессенджерах, нехватка времени, взаимные недопонимания. 
+Мы постараемся стать внешней CRM-системой, загрузить поставщиков и дизайнеров в общую матрицу лидов. 
+У дизайнеров будет возможность выбрать из поставщиков Клуба сразу всех, кого не хватает, не дожидаясь мероприятий - мы организуем общение в телемосте, встречу в удобном месте, визит в салон и т.д. А главное - будем отслеживать судьбу каждого лида, пока он из тёплого не превратится в горячий и не станет исполненным заказом. 
+С удовольствием расскажем всем поставщикам о принципах работы в Матрице ДИЗАЙН-ЛИДОВ. Пишите @club_complect или в макс +79100892112.
+ 394 views 10:52 
+ Club Complect дизайнерам 
+ Forwarded from Русский Дом | Интерьерная выставка регионов 
+ 🎄 НОВОГОДНИЕ ПОДАРКИ ОТ WASSERKRAFT И «РУССКОГО ДОМА» 
+Интерьерная выставка «Русский Дом» и бренд WasserKRAFT приглашают принять участие в праздничном розыгрыше! 
+ WasserKRAFT – немецкий бренд сантехники с 22-летней историей. В ассортименте более 5 000 позиций – всё для того, чтобы оформить ванную комнату в рамках одного надёжного бренда. 
+ Что вас ждёт? 
+ 🌟 Сертификат WasserKRAFT на 30 000 ₽ – сантехника и аксессуары для вашей ванной комнаты
+ 🌟 Интерьерный аромадиффузор – приятный аромат и атмосфера уюта в доме
+ 🌟 Аксессуары WasserKRAFT – новая коллекция Nethe с выразительной фактурой травертина
+ Как принять участие? 
+1. Подпишитесь на @wasserkraft_rus и @rdmoscownew 
+2. Нажмите кнопку «Участвовать»
+3. Ожидайте результатов!
+ 🌟 Сроки розыгрыша: 21–27 декабря. 28 декабря мы объявим имена трёх победителей. 
+Пусть новый год принесёт ещё больше красивых интерьеров, вдохновляющих проектов и приятных открытий. 
+ Желаем удачи! 🌟 
+ Please open Telegram to view this post
+ VIEW IN TELEGRAM 
+ ❤ 4 🔥 2 🥰 1 
+ 363 views 13:09 
+ Участвовать (4) 
+ Club Complect дизайнерам 
+ Друзья и коллеги, наступает первый в череде праздников - Рождество по старому летоисчислению и католическому календарю, и сочельник уже настраивает на праздничный лад. 
+Предлагаем всем, особенно тем, у кого год был тяжёлый, нервный и напряженный, на секунду остановиться, посмотреть назад и ответить себе на три вопроса:
+- Каким было самое ваше большое достижение в уходящем году? 
+- Какое впечатление, событие или ощущение было самым приятным и запомнилось? 
+- Какие новые знания или опыт вы открыли для себя? 
+И вы поймете, что вы - настоящие молодцы и сделали потрясающе много! 
+И настроение ваше улучшится))) 
+Клубкомплект, www.clubcomplect.ru 
+ 🥰 4 💯 1 
+ 410 views edited 09:01 
+ Club Complect дизайнерам 
+ Forwarded from ДИЗАЙН ИНТЕРЬЕРА Luxe-Design.RU 
+ 0:15 
+ This media is not supported in your browser
+ VIEW IN TELEGRAM 
+ 🎁 Дизайнеры и Поставщики! 
+Для вас новогодняя акция от
+ Luxe-design.RU на годовое сотрудничество. КЕЙСЫ 2027 отправим вам прямо сейчас. 
+Пишите → @luxedesign_ru 
+◈ ДИЗАЙНЕРАМ: Vip и Top статусы на 
+ Luxe-design.RU с доступом к базе заявок на 1 год + публикации в Instagram , Telegram , ВКонтаете и 🎄 Поздраление заказчиков 
+◈ ПОСТАВЩИКАМ: размещение в каталоге партнеров дизайнеров на 1 год, участие в программе лояльности Premium + публикации в соцсетях
+ ❄️ ❄️ ❄️ 
+ Следующий год будет горячим! Успейте забронировать кейсы на самых выгодных условиях! 
+ ❤ 2 🥰 1 
+ 492 views 11:01 
+ Club Complect дизайнерам 
+ Club Complect дизайнерам pinned a video
+ 11:01 
+ Club Complect дизайнерам 
+ Уважаемые коллеги-дизайнеры, наши партнеры Floor.ru поздравляют с наступающими праздниками и приглашают в следующем году обратить внимание на их роскошные новинки! 
+Американский орех - всегда в моде и один из самых востребованных финишей, в первую очередь для напольных покрытий.
+ 👏 2 ❤ 1 
+ 303 views 06:05 
+ Club Complect дизайнерам 
+ Forwarded from Ксения 
+ Анатомия интерьера. Одна комната, четыре взгляда 
+Что важно согласовать ещё на этапе проектирования, чтобы избежать ошибок, переделок и дополнительных расходов при реализации интерьера?
+20 января в коворкинге «Модульер» состоится профессиональная встреча для архитекторов и дизайнеров интерьеров.
+На примере одной кухни-гостиной разберём, как решения разных специалистов влияют друг на друга и что необходимо предусмотреть до передачи проекта подрядчикам.
+В программе:
+• «Окна от Природы» и Artdecor: согласование оконных конструкций, отделки и узлов примыкания.
+• Натуральный камень: особенности выбора мрамора для пола и столешниц.
+• Освещение: зонирование пространства и проектирование световых сценариев.
+• «Мебельлайф»: особенности проектирования встроенной мебели и её интеграции в интерьер.
+Вы сможете задать вопросы экспертам и обсудить сложные технические решения в своих текущих проектах.
+ 📅 20 января 2027 года, 18:00–20:00
+ 📍 Санкт-Петербург, Курляндская, 49, коворкинг «Модульер»
+Участие бесплатное. Подробности по ссылке 
+ 196 views 13:27 
+ Club Complect дизайнерам 
+ Друзья, рады передать поздравление всем дизайнерам от нашего нового партнера - EGOS Мебель! 
+____
+Дорогие партнёры!
+ 🎄 Поздравляем с наступающим Новым годом! Благодарим за доверие, сотрудничество и совместные проекты!
+Пусть новый год принесёт ещё больше ярких идей, успешных реализаций и новых возможностей!
+EGOS — мебель на заказ точно по проекту 💯 
+• Собственное производство
+• Широкий выбор премиальных материалов
+• Индивидуальный подход к каждому проекту.
+ ☝🏻 это всё и многое другое для Вас и ваших заказчиков!
+ВНИМАНИЕ: весь Январь держим цены 2026 года и дарим подарок каждому, кто успеет обсудить проект и оформить договор до 1-го Февраля 🎁 
+Открыты к новым партнёрствам и красивым совместным проектам!
+С теплом, команда EGOS 🥂 
+ 👏 1 
+ 204 views 14:39 
+ Club Complect дизайнерам 
+ Друзья, рады передать вам новогоднее поздравление от нашего постоянного партнера, компании Neo-stone! 
+Обратите внимание, какие потрясающие цены на натуральный камень они предлагают дизайнерам) 
+Никаких сомнений, куда обращаться за решениями из натурального камня в наступающем году!
+ 4 views 05:55
 
 ССЫЛКИ:
-/
-/contact
-/for-designers
-/for-residents
-/for_private_client
-/residents
-/schedule
-https://m.vk.ru/samplelibrary_spb
-https://n2880875.yclients.ru
-https://samplelibraryspb.ru/conf
-https://samplelibraryspb.ru/for-designers
-https://samplelibraryspb.ru/for-residents
-https://samplelibraryspb.ru/residents
-https://samplelibraryspb.ru/schedule
-https://static.tildacdn.com
-https://static.tildacdn.com/css/fonts-tildasans.css
-https://static.tildacdn.com/css/tilda-animation-2.0.min.css
-https://static.tildacdn.com/css/tilda-catalog-1.1.min.css
-https://static.tildacdn.com/css/tilda-catalog-filters-1.0.min.css
-https://static.tildacdn.com/css/tilda-forms-1.0.min.css
-https://static.tildacdn.com/css/tilda-grid-3.0.min.css
-https://static.tildacdn.com/css/tilda-popup-1.1.min.css
-https://static.tildacdn.com/css/tilda-slds-1.4.min.css
-https://static.tildacdn.com/css/tilda-zoom-2.0.min.css
-https://static.tildacdn.com/tila3637-3030-4263-a566-323861333139/web-app-manifest-512.png
-https://static.tildacdn.com/tila6430-6431-4536-a334-313762653436/favicon.svg
-https://static.tildacdn.com/tila6566-3037-4465-b532-643936666234/favicon.ico
-https://static.tildacdn.com/tila6663-3530-4136-b162-343262666531/apple-touch-icon.png
-https://static.tildacdn.com/ws/project41085509/tilda-blocks-page256839409.min.css?t=1797953805
-https://t.me/samplelibrary_spb
-https://tilda.cc/
-https://vk.ru/samplelibrary_spb
-https://ws.tildacdn.com
-https://www.instagram.com/samplelibrary.spb?jplx=ZW55aDA5NGU2eGM0
-work_in_coworking
+//core.telegram.org/
+//telegram.org/apps
+//telegram.org/blog
+//telegram.org/css/font-roboto.css?1
+//telegram.org/css/telegram-web.css?39
+//telegram.org/css/widget-frame.css?75
+//telegram.org/dl?tme=3fce1537c713f43632_5945665513046082682
+//telegram.org/faq
+//telegram.org/img/apple-touch-icon.png
+//telegram.org/img/favicon-16x16.png
+//telegram.org/img/favicon-32x32.png
+//telegram.org/img/favicon.ico
+//telegram.org/img/website_icon.svg?4
+/s/clubcomplect
+/s/clubcomplect?before=3421
+/s/clubcomplect?before=3450
+http://Floor.ru/
+http://Luxe-design.RU/
+http://www.clubcomplect.ru/
+https://disk.yandex.ru/d/k3A1ZSpovdLijQ
+https://luxe-design.ru/companys
+https://luxe-design.ru/premium
+https://modulier.timepad.ru/event/4382108/?utm_refcode=73852ad8d06286cef9a0449fc4a58d62ebbe967d
+https://t.me/bestrandom?start=lot_join_nc10142239p3e45d0ec349c2df7a9077b03cf27cc6e_csf9h9no
+https://t.me/club_complect
+https://t.me/clubcomplect
+https://t.me/clubcomplect/3421
+https://t.me/clubcomplect/3421?single
+https://t.me/clubcomplect/3422?single
+https://t.me/clubcomplect/3423?single
+https://t.me/clubcomplect/3424?single
+https://t.me/clubcomplect/3425?single
+https://t.me/clubcomplect/3426?single
+https://t.me/clubcomplect/3427?single
+https://t.me/clubcomplect/3428?single
+https://t.me/clubcomplect/3429?single
+https://t.me/clubcomplect/3430?single
+https://t.me/clubcomplect/3431
+https://t.me/clubcomplect/3431?single
+https://t.me/clubcomplect/3432?single
+https://t.me/clubcomplect/3433?single
+https://t.me/clubcomplect/3434?single
+https://t.me/clubcomplect/3435
+https://t.me/clubcomplect/3436
+https://t.me/clubcomplect/3438
+https://t.me/clubcomplect/3439
+https://t.me/clubcomplect/3440
+https://t.me/clubcomplect/3442
+https://t.me/clubcomplect/3443
+https://t.me/clubcomplect/3444
+https://t.me/clubcomplect/3445
+https://t.me/clubcomplect/3446
+https://t.me/clubcomplect/3447
+https://t.me/clubcomplect/3448
+https://t.me/clubcomplect/3449
+https://t.me/clubcomplect/3449?single
+https://t.me/clubcomplect/3450?single
+https://t.me/clubcomplect/3451?single
+https://t.me/luxe_design_ru
+https://t.me/luxe_design_ru/14963
+https://t.me/luxe_designers/715
+https://t.me/luxedesign_ru
+https://t.me/rdmoscownew
+https://t.me/rdmoscownew/8331
+https://t.me/wasserkraft_rus
+https://vk.com/luxe1design
+https://www.instagram.com/luxe_design.ru/
