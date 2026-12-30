@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 2: переписка №95 uz_s_kosa_2 https://youtube.com/shorts/Y01jxwSNnSY, за 35 с
+ВЫЛОЖЕНО 2026-12-30 слот 3: переписка №96 uz_xotin_olivye https://youtube.com/shorts/nuwUdyZmMUU, за 45 с
 
 {
- "title": "Qoʻshni opa yozdi: «Endi bu obroʻ masalasi» 2-qism 😅 #shorts",
- "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/mn0ubWN61n8\n\nQahramon: Madina · Герой: Мадина\n\nQoʻshni opa bilan yozishma 🙂\n\n— Madina, kosangizni somsa bilan qaytardim 😍\n— Rahmat! Ichiga manti solib yubordim 🙂\n— Manti uchun endi palov qilishim kerak 😅\n— Opa, biz shunchaki kosani qaytaryapmiz-ku\n— Endi bu kosa emas, obroʻ masalasi 😠\n— Jasur ham qoʻshilsin: qozon kabob qilsin! 👀\n\nПереписка (перевод):\n— Мадина, вернула вашу миску с самсой 😍\n— Спасибо! Положила вам туда манты 🙂\n— За манты мне теперь придётся плов варить 😅\n— Апа, мы же просто миску возвращаем\n— Это уже не миска, это дело чести 😠\n— Пусть и Жасур подключится: сделает казан-кабоб! 👀\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Xotinim: «5 kilo kartoshka oling» 🤣 Переписка с женой #shorts",
+ "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Olivye uchun 5 kilo kartoshka oling\n— 5 kilo?! 👀\n— Mehmonlar koʻp keladi\n— Qancha mehmon?\n— Sizning qarindoshlaringiz 🙂\n— Unda 10 kilo olaman 😅\n\nПереписка (перевод):\n— Купи 5 кило картошки для оливье\n— 5 кило?! 👀\n— Гостей много придёт\n— Сколько гостей?\n— Твои родственники 🙂\n— Тогда возьму 10 кило 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:36:04 режим publish, событие workflow_dispatch
-16:36:04 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:36:11 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-16:36:14   переписка uz_s_kosa_2: 6 сообщений, ролик 20.7 с
-16:36:35 переписка uz_s_kosa_2 отрендерена за 24 с
-16:36:35 переписка №95: uz_s_kosa_2 (chat/uz_s_kosa_2.mp4, 4.6 МБ)
-16:36:37 YouTube: https://youtube.com/shorts/Y01jxwSNnSY
-16:36:38 в плейлисте
-16:36:38 статус: public uploaded
-16:36:39 сериал «Qoʻshnining kosasi · Serial»: uz_s_kosa_2 — в плейлисте
+19:35:40 режим publish, событие workflow_dispatch
+19:35:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:01 комментарии: роликов просмотрено: 15, комментариев: 51
+19:36:01 комментариев новых: 4, просьб: 0
+19:36:04   переписка uz_xotin_olivye: 6 сообщений, ролик 14.8 с
+19:36:23 переписка uz_xotin_olivye отрендерена за 22 с
+19:36:23 переписка №96: uz_xotin_olivye (chat/uz_xotin_olivye.mp4, 1.0 МБ)
+19:36:25 YouTube: https://youtube.com/shorts/nuwUdyZmMUU
+19:36:26 в плейлисте
+19:36:26 статус: public uploaded

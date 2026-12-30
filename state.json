@@ -2885,6 +2885,16 @@
    "link": "https://youtube.com/shorts/Y01jxwSNnSY",
    "title": "Qoʻshni opa yozdi: «Endi bu obroʻ masalasi» 2-qism 😅 #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 3,
+   "league": "chat",
+   "no": 96,
+   "final": false,
+   "link": "https://youtube.com/shorts/nuwUdyZmMUU",
+   "title": "Xotinim: «5 kilo kartoshka oling» 🤣 Переписка с женой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3639,7 +3649,11 @@
   "Ugz7-mMERJwCgGDG1H54AaABAg",
   "Ugz1hTfIjdWZ0RLIoHJ4AaABAg",
   "Ugwtc7W7VxCzxYZZ-SR4AaABAg",
-  "Ugwxa6zN_SrK4Nn8TIN4AaABAg"
+  "Ugwxa6zN_SrK4Nn8TIN4AaABAg",
+  "Ugy2izO6GRca2BNN2Tp4AaABAg",
+  "UgzxU9GNoQAFFc4NMJp4AaABAg",
+  "Ugxk1TGA4smyEjLzZu14AaABAg",
+  "UgzmvlM5p48TxOHp7Tp4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4416,7 +4430,8 @@
   "uz_xotin_rasm",
   "uz_guruh_menyu",
   "uz_qoshni_parma",
-  "uz_s_kosa_2"
+  "uz_s_kosa_2",
+  "uz_xotin_olivye"
  ],
  "long_done": [
   "toy_1"
