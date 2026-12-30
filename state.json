@@ -671,6 +671,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-30 09:31 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 2,
+   "key": "hi_p_photogenic",
+   "no": 66,
+   "link": "https://youtube.com/shorts/yXml37E5ceI",
+   "title": "Behen ki tareef pe bharosa mat karna 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-30 15:01 МСК"
   }
  ],
  "chat_done": [
@@ -738,6 +749,7 @@
   "hi_f_shopping",
   "hi_p_wifi_padhai",
   "hi_sw_business",
-  "hi_f_mausi_chai"
+  "hi_f_mausi_chai",
+  "hi_p_photogenic"
  ]
 }
