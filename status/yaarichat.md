@@ -1,15 +1,28 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-30 06:40 UTC
+Проверено: 2026-12-30 19:38 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
-- RSS: попыток 6, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-30 16:01 · 790 просм. · Paani ka formula? Bunty: H I J K L M N O 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · PLLDRg992io
+- 2026-12-30 12:01 · 1055 просм. · Behen ki tareef pe bharosa mat karna 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · yXml37E5ceI
+- 2026-12-30 06:31 · 1153 просм. · Mausi: «Bas chai pe aa jao» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iWdRgX219V8
+- 2026-12-29 16:02 · 943 просм. · Bunty ka Billionaire Business Idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · XxRS6o679FM
+- 2026-12-29 12:01 · 1186 просм. · Exam ki taiyari ka naya tareeka 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · uwP5sgXQVIs
+- 2026-12-29 06:31 · 1879 просм. · Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · hrcTB2ky76I
+- 2026-12-28 16:01 · 1374 просм. · Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8O4lLgQeuFo
+- 2026-12-28 12:01 · 1898 просм. · Homework na karne ka sabse solid bahana 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · H9ClFDBp-HY
+- 2026-12-28 06:31 · 1079 просм. · Jab Mummy ko thand lagti hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · Ea2epgXlDVY
+- 2026-12-27 16:12 · 25 просм. · Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 6Li9tLyp_GU
+- 2026-12-27 12:01 · 1557 просм. · Zero investment wala business idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 3j-ODhtrQUw
+- 2026-12-27 06:31 · 1311 просм. · Salary aayi aur gayi — kahan? 😅 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · jdCFCIV5ag4
+- 2026-12-26 16:01 · 797 просм. · Kaunse mahine mein 28 din hote hain? 99% galat bolte hain 🤔 | Paheli Chat | दिमागी पहेली #shorts · yGX27DXmnQg
+- 2026-12-26 12:01 · 1973 просм. · Bhai se haal-chaal puchna bhi galti hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · Tl6qMt42t14
+- 2026-12-26 06:31 · 1082 просм. · Saasu Maa ko gift mein kya chahiye? 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · s44VCd9j3l0
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Paani ka formula? Bunty: H I J K L M N O 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · PLLDRg992io
+- ? · Behen ki tareef pe bharosa mat karna 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · yXml37E5ceI
 - ? · Mausi: «Bas chai pe aa jao» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iWdRgX219V8
 - ? · Bunty ka Billionaire Business Idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · XxRS6o679FM
 - ? · Exam ki taiyari ka naya tareeka 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · uwP5sgXQVIs
@@ -38,5 +51,3 @@
 - ? · I confessed… she asked for my notes 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8JjWr9ryrQo
 - ? · Night before exam 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · eMvjzWyFuOI
 - ? · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
-- ? · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
-- ? · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
