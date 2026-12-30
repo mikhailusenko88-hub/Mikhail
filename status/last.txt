@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 2: переписка №32 tr_grup_piyango https://youtube.com/shorts/ED55PYPvw_Q, за 25 с
+ВЫЛОЖЕНО 2026-12-30 слот 3: переписка №33 tr_g_halam_maas https://youtube.com/shorts/axeBQyWSHzU, за 40 с
 
 {
- "title": "Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts",
- "description": "Aile Grubu 🙂\n\nAnnem: Yılbaşı için piyango bileti aldım 😍\nBabam: Çıkarsa ne yapacağız?\nAblam: Ben araba alırım\nEmre: Ben ev\nBen: Ben okulu bırakırım 🙂\nAnnem: Bilet çeyrek. Çıkarsa herkese birer simit 🙂\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Halam aile grubunda herkesin maaşını sordu 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nHalam: Çocuklar, herkes maaşını yazsın bakayım\nEmre: Hala neden? 😅\nHalam: Sorma, yaz\nAblam: Hala ayıp ama…\nCan: Ben öğrenciyim, maaşım yok 🙂\nHalam: Yılbaşı harçlığını maaşa göre dağıtacağım. Az kazanana çok\nEmre: Hala ben geçen hafta işten çıktım 😅\nAblam: Ben de 3 aydır maaş alamıyorum\nBabam: Benim emekli maaşım 5 lira\nHalam: Tamam, o zaman harçlık Can'a 👌\nCan: Teşekkürler hala 😍\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:21:10 режим publish, событие workflow_dispatch
-17:21:10 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:21:13   переписка tr_grup_piyango: 6 сообщений, ролик 18.6 с
-17:21:32 переписка №32 tr_grup_piyango отрендерена за 22 с (1.6 МБ)
-17:21:34 YouTube: https://youtube.com/shorts/ED55PYPvw_Q
-17:21:35 в плейлисте
-17:21:35 статус: public uploaded
+20:20:25 режим publish, событие schedule
+20:20:25 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:27   переписка tr_g_halam_maas: 11 сообщений, ролик 30.6 с
+20:21:01 переписка №33 tr_g_halam_maas отрендерена за 36 с (3.0 МБ)
+20:21:03 YouTube: https://youtube.com/shorts/axeBQyWSHzU
+20:21:04 в плейлисте
+20:21:04 статус: public uploaded

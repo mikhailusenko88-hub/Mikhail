@@ -31,7 +31,8 @@
   "tr_anne_hindi",
   "tr_g_dede_arama",
   "tr_g_nisan",
-  "tr_grup_piyango"
+  "tr_grup_piyango",
+  "tr_g_halam_maas"
  ],
  "history": [
   {
@@ -353,6 +354,16 @@
    "title": "Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts",
    "pl": true,
    "at": "2026-12-30 17:21 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 3,
+   "key": "tr_g_halam_maas",
+   "no": 33,
+   "link": "https://youtube.com/shorts/axeBQyWSHzU",
+   "title": "Halam aile grubunda herkesin maaşını sordu 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-30 20:21 МСК"
   }
  ]
 }
