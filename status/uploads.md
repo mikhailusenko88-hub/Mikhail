@@ -64,3 +64,4 @@
 | 2026-12-29 | 3 | №64 | hi_sw_business | https://youtube.com/shorts/XxRS6o679FM | public |
 | 2026-12-30 | 1 | №65 | hi_f_mausi_chai | https://youtube.com/shorts/iWdRgX219V8 | public |
 | 2026-12-30 | 2 | №66 | hi_p_photogenic | https://youtube.com/shorts/yXml37E5ceI | public |
+| 2026-12-30 | 3 | №67 | hi_sw_teacher | https://youtube.com/shorts/PLLDRg992io | public |

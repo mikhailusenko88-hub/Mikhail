@@ -682,6 +682,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-30 15:01 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 3,
+   "key": "hi_sw_teacher",
+   "no": 67,
+   "link": "https://youtube.com/shorts/PLLDRg992io",
+   "title": "Paani ka formula? Bunty: H I J K L M N O 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-30 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -750,6 +761,7 @@
   "hi_p_wifi_padhai",
   "hi_sw_business",
   "hi_f_mausi_chai",
-  "hi_p_photogenic"
+  "hi_p_photogenic",
+  "hi_sw_teacher"
  ]
 }
