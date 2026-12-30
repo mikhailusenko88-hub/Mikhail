@@ -30,7 +30,8 @@
   "tj_ocha_archa",
   "tj_ocha_soli_nav",
   "tj_group_gol",
-  "tj_hushdoman_furudgoh"
+  "tj_hushdoman_furudgoh",
+  "tj_taxi"
  ],
  "history": [
   {
@@ -342,6 +343,16 @@
    "title": "Хушдоман: «Пагоҳ меоям, як ҳафта» 🙈 Келин ва хушдоман · Свекровь и невестка #shorts",
    "pl": true,
    "at": "2026-12-30 14:21 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 3,
+   "key": "tj_taxi",
+   "no": 32,
+   "link": "https://youtube.com/shorts/rKSjzj654QE",
+   "title": "Таксӣ: «Дар назди хонаатон» 😠 Чат бо таксист #shorts",
+   "pl": true,
+   "at": "2026-12-30 17:20 МСК"
   }
  ]
 }
