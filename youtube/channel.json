@@ -1,12 +1,12 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
  "subs": "332",
- "videos": "140",
+ "videos": "141",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
    "title": "Кот Барсик 🐱 | Смешные моменты и Shorts",
-   "n": 86
+   "n": 79
   },
   {
    "id": "PLSaY8-Tx3Vwg",
@@ -16,6 +16,18 @@
  ],
  "last": [
   {
+   "id": "e8On3RQvU0c",
+   "title": "⚡ ШЁРСТКА ДЫБОМ?! Секрет искорки и шарика | Кот Барсик | Новая серия 80",
+   "published": "2026-12-30T06:30:15Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT10M44S",
+   "views": 0,
+   "likes": 0
+  },
+  {
    "id": "RF4XGsOkiLs",
    "title": "🌲 ЁЛКА НЕ МЁРЗНЕТ?! Секрет зелёных иголок | Кот Барсик | Новая серия 79",
    "published": "2026-12-29T06:30:25Z",
@@ -24,7 +36,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M52S",
-   "views": 1,
+   "views": 2,
    "likes": 0
   },
   {
@@ -48,7 +60,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT36S",
-   "views": 23,
+   "views": 26,
    "likes": 0
   },
   {
@@ -84,7 +96,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 23,
+   "views": 26,
    "likes": 0
   },
   {
@@ -108,7 +120,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 2968,
+   "views": 2974,
    "likes": 1
   },
   {
@@ -120,7 +132,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 108,
+   "views": 120,
    "likes": 3
   },
   {
@@ -156,7 +168,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
-   "views": 2063,
+   "views": 2068,
    "likes": 4
   },
   {
@@ -192,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 64,
+   "views": 68,
    "likes": 2
   },
   {
@@ -240,20 +252,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT9M45S",
-   "views": 2413,
+   "views": 2414,
    "likes": 5
-  },
-  {
-   "id": "Efb9Iq4Qv5U",
-   "title": "🥱 ХОЧЕТСЯ ЗЕВАТЬ?! Зевота прыгает от одного к другому | Кот Барсик | Новая серия 70",
-   "published": "2026-12-22T06:30:15Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M42S",
-   "views": 5,
-   "likes": 0
   }
  ]
 }
