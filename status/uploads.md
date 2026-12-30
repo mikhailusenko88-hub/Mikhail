@@ -27,3 +27,4 @@
 | 2026-12-29 | 1 | №27 | tj_ocha_shapka | https://youtube.com/shorts/dFry8ieeO5I | public |
 | 2026-12-29 | 2 | №28 | tj_ocha_archa | https://youtube.com/shorts/fqyJlrD6DmU | public |
 | 2026-12-29 | 3 | №29 | tj_ocha_soli_nav | https://youtube.com/shorts/CDjV9-HFzD4 | public |
+| 2026-12-30 | 1 | №30 | tj_group_gol | https://youtube.com/shorts/9Kkken5BIiQ | public |

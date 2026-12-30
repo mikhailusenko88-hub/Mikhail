@@ -28,7 +28,8 @@
   "tj_zan_surpriz",
   "tj_ocha_shapka",
   "tj_ocha_archa",
-  "tj_ocha_soli_nav"
+  "tj_ocha_soli_nav",
+  "tj_group_gol"
  ],
  "history": [
   {
@@ -320,6 +321,16 @@
    "title": "Очаҷон: «Соли навро дар хона?» 🎄 Чат бо модар #shorts",
    "pl": true,
    "at": "2026-12-29 17:21 МСК"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": 1,
+   "key": "tj_group_gol",
+   "no": 30,
+   "link": "https://youtube.com/shorts/9Kkken5BIiQ",
+   "title": "Чати оила: «ГООЛ!!!» нисфи шаб 😂 Оилавӣ чат · Семейный чат #shorts",
+   "pl": true,
+   "at": "2026-12-30 10:20 МСК"
   }
  ]
 }
