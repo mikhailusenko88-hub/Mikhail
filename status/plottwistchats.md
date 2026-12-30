@@ -1,13 +1,28 @@
 # Plot Twist Texts  (@plottwistchats)
-Проверено: 2026-12-30 06:14 UTC
+Проверено: 2026-12-30 06:40 UTC
 
 - Страница канала: HTTP 200; ID: UCUKgRxWtL1kPWr9hdfL8qQw
-- RSS: попыток 4, последний ответ HTTP 503
+- RSS: попыток 6, последний ответ HTTP 503
 
 ## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
 - (пусто или лента недоступна, HTTP 503)
 
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 30 шт., HTTP 200
+- 3 нед. назад · ? ·  · Brazil vs Indonesia vs Mexico 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #17 · LnX0UVPeMAo
+- 4 нед. назад · ? ·  · GRAND FINAL 🏆 Germany vs Philippines vs Egypt… Which Country Wins Season 2? Marble Race · nyzNyN9CITY
+- 1 мес. назад · ? ·  · MEGA TRACK 🔥 Philippines vs Egypt vs Iran… 8 of 24 Lose a Life | Country Marble Race #64 · rx32kjXE-vQ
+- 1 мес. назад · ? ·  · Germany vs Korea vs Pakistan 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #43 · N2O-k9tb6sU
+- 1 мес. назад · ? ·  · USA vs Indonesia vs Germany 🔥 SUNDAY MEGA TRACK – Who Loses a Life? | Marble Race #23 · EVCXBjTSO-k
+- 1 мес. назад · ? ·  · MEGA TRACK 🔥 Russia vs Türkiye vs Poland… 7 of 24 Lose a Life | Country Marble Race #22 · 0OizaWNrguU
+- 1 мес. назад · ? ·  · India vs Saudi Arabia vs Guatemala… Who Survives? 💔 8 of 24 Lose a Life | Marble Race #21 · z25qiEHcZEo
+- 1 мес. назад · ? ·  · France vs Pakistan vs Italy ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #20 · OHjscgPCoE0
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Mexico vs UK vs Nigeria | Country Marble Survival #19 · Irmkldu-qyI
+- 1 мес. назад · ? ·  · Vietnam vs Spain vs Argentina… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #18 · D2uhvl_bFqg
+- 1 мес. назад · ? ·  · Brazil vs Ukraine vs Myanmar ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #17 · 4Gd_lxP6x0U
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ Thailand vs Poland vs Malaysia | Country Marble Survival #16 · y48he5TuhAA
+- 1 мес. назад · ? ·  · Indonesia vs Türkiye vs Saudi Arabia… Who Survives? 💔 7 of 24 Lose a Life | Marble Race #15 · gLHFY4oVj9s
+- 1 мес. назад · ? ·  · Thailand vs Korea vs Algeria ❤️ 3 Lives – Who Loses a Life? | Country Marble Race #14 · wBim2xVGDhw
+- 1 мес. назад · ? ·  · 24 Countries, 3 Lives ❤️ India vs Spain vs Colombia | Country Marble Survival #13 · xs-nnApDH_U
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · Sent it to the wrong chat… Mom read it 💀 | Funniest Texting Fails #shorts · Xyodt9yKbpA

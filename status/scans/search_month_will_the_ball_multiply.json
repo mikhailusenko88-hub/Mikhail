@@ -2,7 +2,7 @@
  "spec": "search-month:will the ball multiply",
  "url": "https://www.youtube.com/results?search_query=will%20the%20ball%20multiply&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-30 06:14 UTC",
+ "checked": "2026-12-30 06:40 UTC",
  "header": "",
  "items": [
   {
@@ -53,28 +53,6 @@
    ]
   },
   {
-   "id": "WyY9lgxLkQY",
-   "kind": "short",
-   "title": "Will The Ball Can Multiply? 🔴🔴 #bouncingball #simulation #satisfying #oddlysatisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Boundary Balls TV",
-   "handle": "@BoundaryBallsTV",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#bouncingball",
-    "#oddlysatisfying",
-    "#satisfying",
-    "#simulation"
-   ]
-  },
-  {
    "id": "GKyWIGqdTSU",
    "kind": "short",
    "title": "Every Bounce Makes 2 More Balls… Will the Triangle Fill Up? 🔺⚪",
@@ -110,6 +88,40 @@
     "#satisfying",
     "#simulation"
    ]
+  },
+  {
+   "id": "W_ud9Jt8Lb4",
+   "kind": "short",
+   "title": "What Happens When One Ball Keeps Multiplying?",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "BallLab_official",
+   "handle": "@BallLab_official489",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "kY-sSQL_IC8",
+   "kind": "video",
+   "title": "Will the Ball Multiply? 9 Satisfying Ball Simulations | Relaxing Sounds",
+   "views": 46,
+   "views_txt": "46 просмотров",
+   "age": "2 нед. назад",
+   "length": "8:41",
+   "channel": "AESTHETIC Avatar World",
+   "handle": "@AESTHETICAvatarWorld210",
+   "channel_id": "UCCdQb_Tj8eron6tk7_i8j1A",
+   "snippet": "Welcome back to AESTHETIC Avatar World! Part 5 is 9 satisfying \"Will the ball…?\" simulations in one video: spirals, a heart that ...",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "a-U2z4SCnnc",
@@ -169,23 +181,6 @@
    ]
   },
   {
-   "id": "3qDpvntdWMI",
-   "kind": "short",
-   "title": "1 ball ×3 vs 7 balls +1 | Satisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Bounce Lab Simulations",
-   "handle": "@BounceLabSimss",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
    "id": "7QLfhlLiqTQ",
    "kind": "short",
    "title": "Watch One Ball Multiply Until the Circle Bursts 🤯",
@@ -202,15 +197,15 @@
    "tags": []
   },
   {
-   "id": "QsZ7smle-aM",
+   "id": "3qDpvntdWMI",
    "kind": "short",
-   "title": "Can one ball become 1,000? | Multiplying balls simulation",
+   "title": "1 ball ×3 vs 7 balls +1 | Satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Stoic Sage",
-   "handle": "@StoiccSage",
+   "channel": "Bounce Lab Simulations",
+   "handle": "@BounceLabSimss",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -234,24 +229,6 @@
    "tags": []
   },
   {
-   "id": "0_56XtZ40MU",
-   "kind": "short",
-   "title": "Balls multiply until 1,000 🟡 Satisfying ball game #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Bounce Theory HQ",
-   "handle": "@bounce.theoryhq",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
    "id": "yWjw_VRkjFI",
    "kind": "short",
    "title": "Multiply Fill! Can the Balls Fill the Box? #shorts #satisfying #simulation",
@@ -272,6 +249,24 @@
    ]
   },
   {
+   "id": "0_56XtZ40MU",
+   "kind": "short",
+   "title": "Balls multiply until 1,000 🟡 Satisfying ball game #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Bounce Theory HQ",
+   "handle": "@bounce.theoryhq",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "ej4kvQHpSNM",
    "kind": "short",
    "title": "×3 vs ×2: Multiplying Balls #shorts",
@@ -288,6 +283,22 @@
    "tags": [
     "#shorts"
    ]
+  },
+  {
+   "id": "QsZ7smle-aM",
+   "kind": "short",
+   "title": "Can one ball become 1,000? | Multiplying balls simulation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "8mM6nLiAq4Y",
@@ -360,6 +371,24 @@
    "tags": []
   },
   {
+   "id": "iQadtJZedyM",
+   "kind": "short",
+   "title": "Every Time the Ball Crosses, It Multiplies! 🤯 #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "PGD8HcHa4t4",
    "kind": "short",
    "title": "Ball Multiply DAY 1 🤯 Every Bounce = +1 Ball — Can It Reach 500? #shorts",
@@ -381,24 +410,6 @@
    "id": "WObEkQMMLok",
    "kind": "short",
    "title": "LASER DEFLECT! 20,069 Bounces Destroy The OMEGA CORE! #Shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "QSHhs7LO3BA",
-   "kind": "short",
-   "title": "210 Billion Balls vs 1 Ball That Multiplies x4 — Can the Giant Hold On? #shorts",
    "views": null,
    "views_txt": "",
    "age": "",

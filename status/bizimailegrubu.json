@@ -10,7 +10,7 @@
   "avatar": "https://yt3.googleusercontent.com/Z6Rd_zPYEJv_DjNEha_mTOXkcl7AaeComL2ye3mGQG_tJSRF6D6plfhTZOzimoRqZI48VoUf3g=s900-c-k-c0x00ffffff-no-rj",
   "banner": "https://yt3.googleusercontent.com/14eyCgt3IIPFDE_rtcfK4xueqa9UdSBaONYxa5NojDn2H2XjcSv9rWazi6aqfbdXR3kt0Rgw=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
  },
- "checked": "2026-12-30 06:14 UTC",
+ "checked": "2026-12-30 06:40 UTC",
  "shorts_status": 200,
  "shorts": [
   {
@@ -196,7 +196,7 @@
  ],
  "rss_status": 503,
  "rss": [],
- "rss_tries": 4,
+ "rss_tries": 6,
  "videos_status": 200,
  "videos": []
 }

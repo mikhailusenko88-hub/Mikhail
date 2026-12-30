@@ -2,55 +2,9 @@
  "spec": "search:цитаты shorts",
  "url": "https://www.youtube.com/results?search_query=%D1%86%D0%B8%D1%82%D0%B0%D1%82%D1%8B%20shorts",
  "status": 200,
- "checked": "2026-12-30 06:14 UTC",
+ "checked": "2026-12-30 06:40 UTC",
  "header": "",
  "items": [
-  {
-   "id": "PEg2YVc2RCE",
-   "kind": "short",
-   "title": "Слова, которые не теряют актуальности: #Shorts #Мир #Цитаты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Denys Stoianov",
-   "handle": "@denysstoianov7353",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#мир",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "kddExHB5T4s",
-   "kind": "short",
-   "title": "#shorts #motivation #quotes #цитаты #мудрость #психология #жизнь",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Лучшие мотивации",
-   "handle": "@Motivated96",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#motivation",
-    "#quotes",
-    "#shorts",
-    "#жизнь",
-    "#мудрость",
-    "#психология",
-    "#цитаты"
-   ]
-  },
   {
    "id": "o_XTOS5lnQY",
    "kind": "short",
@@ -102,6 +56,58 @@
    ]
   },
   {
+   "id": "wWaywW-AOkY",
+   "kind": "short",
+   "title": "🔥❤️💯 #томхарди #tomhardy #motivation #motivational #мотивация #мудрость #цитаты #цитата #шортс",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Cat🐈‍⬛Meow ",
+   "handle": "@CatMeow66669",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#motivational",
+    "#tomhardy",
+    "#мотивация",
+    "#мудрость",
+    "#томхарди",
+    "#цитата",
+    "#цитаты",
+    "#шортс"
+   ]
+  },
+  {
+   "id": "kddExHB5T4s",
+   "kind": "short",
+   "title": "#shorts #motivation #quotes #цитаты #мудрость #психология #жизнь",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Лучшие мотивации",
+   "handle": "@Motivated96",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#quotes",
+    "#shorts",
+    "#жизнь",
+    "#мудрость",
+    "#психология",
+    "#цитаты"
+   ]
+  },
+  {
    "id": "Fk5ztVsrxfM",
    "kind": "short",
    "title": "#смыслжизни #цитатыосмысле #shorts #цитаты",
@@ -121,6 +127,32 @@
     "#смыслжизни",
     "#цитаты",
     "#цитатыосмысле"
+   ]
+  },
+  {
+   "id": "FTaPA2EKFvk",
+   "kind": "short",
+   "title": "НЕ РАЗРУШАЙ СЕБЯ #жизнь #мудрость #мотивация #цитаты #психология #рекомендации #рек #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Book of Life",
+   "handle": "@bookoflife13",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#жизнь",
+    "#мотивация",
+    "#мудрость",
+    "#психология",
+    "#рек",
+    "#рекомендации",
+    "#цитаты"
    ]
   },
   {
@@ -145,6 +177,59 @@
     "#жизнь",
     "#мудрость",
     "#психология",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "BQdKj6PD48E",
+   "kind": "short",
+   "title": "С НОВЫМ ГОДОМ 2027 #жизнь #мудрость #мотивация #цитаты #психология #рекомендации #рек #shorts #2027",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Book of Life",
+   "handle": "@bookoflife13",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#2027",
+    "#shorts",
+    "#жизнь",
+    "#мотивация",
+    "#мудрость",
+    "#психология",
+    "#рек",
+    "#рекомендации",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "WRrivO-sNis",
+   "kind": "short",
+   "title": "С ВОЗРАСТОМ МЕНЯЕМСЯ #жизнь #мудрость #мотивация #цитаты #психология #рекомендации #рек #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Book of Life",
+   "handle": "@bookoflife13",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#жизнь",
+    "#мотивация",
+    "#мудрость",
+    "#психология",
+    "#рек",
+    "#рекомендации",
     "#цитаты"
    ]
   },
@@ -176,109 +261,6 @@
    ]
   },
   {
-   "id": "I6tjorsPMns",
-   "kind": "short",
-   "title": "Истина #цитаты #цитатыпрожизнь #цитатыосмысле #цитата #шортс #топ #shorts #shortvideo #top #зима",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Путь к новой жизни ",
-   "handle": "@Ivan-newlifee",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#shortvideo",
-    "#top",
-    "#зима",
-    "#топ",
-    "#цитата",
-    "#цитаты",
-    "#цитатыосмысле",
-    "#цитатыпрожизнь",
-    "#шортс"
-   ]
-  },
-  {
-   "id": "FTaPA2EKFvk",
-   "kind": "short",
-   "title": "НЕ РАЗРУШАЙ СЕБЯ #жизнь #мудрость #мотивация #цитаты #психология #рекомендации #рек #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Book of Life",
-   "handle": "@bookoflife13",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#жизнь",
-    "#мотивация",
-    "#мудрость",
-    "#психология",
-    "#рек",
-    "#рекомендации",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "jIZkoFSquOE",
-   "kind": "short",
-   "title": "Тут есть над чем подумать #shorts #цитаты #мудрость #афоризмы #философия #АртурШопенгауэр",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Aforizmic",
-   "handle": "@AforizmiC",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#артуршопенгауэр",
-    "#афоризмы",
-    "#мудрость",
-    "#философия",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "wWaywW-AOkY",
-   "kind": "short",
-   "title": "🔥❤️💯 #томхарди #tomhardy #motivation #motivational #мотивация #мудрость #цитаты #цитата #шортс",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Cat🐈‍⬛Meow ",
-   "handle": "@CatMeow66669",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#motivation",
-    "#motivational",
-    "#tomhardy",
-    "#мотивация",
-    "#мудрость",
-    "#томхарди",
-    "#цитата",
-    "#цитаты",
-    "#шортс"
-   ]
-  },
-  {
    "id": "Oh8ZEBqLOL8",
    "kind": "short",
    "title": "Отрывок из фильма: \"Легенда\". \"Чтобы достичь величия приходится...\" Сильные слова.  #shorts",
@@ -290,6 +272,7 @@
    "handle": "@startaction1819",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -311,28 +294,6 @@
    "age_h": null,
    "per_day": null,
    "tags": []
-  },
-  {
-   "id": "_MO9uwpX9pk",
-   "kind": "short",
-   "title": "#shorts #цитаты #мудрость #рекомендации #врек",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "KATERINA ROUGENOIR.",
-   "handle": "@miu_miu_444",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#врек",
-    "#мудрость",
-    "#рекомендации",
-    "#цитаты"
-   ]
   },
   {
    "id": "mMWAJWdPL_c",
@@ -357,46 +318,47 @@
    ]
   },
   {
-   "id": "ekr6yV0O9gk",
+   "id": "_MO9uwpX9pk",
    "kind": "short",
-   "title": "Жизнь не дает вам людей, которых... #высказывания #мудрыеслова #цитаты #shorts",
+   "title": "#shorts #цитаты #мудрость #рекомендации #врек",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "KATERINA ROUGENOIR.",
+   "handle": "@miu_miu_444",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
     "#shorts",
-    "#высказывания",
-    "#мудрыеслова",
+    "#врек",
+    "#мудрость",
+    "#рекомендации",
     "#цитаты"
    ]
   },
   {
-   "id": "TH4lXklpUMs",
+   "id": "iRx-ufYuhK8",
    "kind": "short",
-   "title": "#смыслжизни #цитатыосмысле #цитаты #shorts #мотивация",
+   "title": "#shorts #цитаты #мудрость #рекомендации #врек",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "KATERINA ROUGENOIR.",
+   "handle": "@miu_miu_444",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
     "#shorts",
-    "#мотивация",
-    "#смыслжизни",
-    "#цитаты",
-    "#цитатыосмысле"
+    "#врек",
+    "#мудрость",
+    "#рекомендации",
+    "#цитаты"
    ]
   },
   {
@@ -421,9 +383,9 @@
    ]
   },
   {
-   "id": "z5s-t7ULATg",
+   "id": "ekr6yV0O9gk",
    "kind": "short",
-   "title": "Мудрые слова. #цитатыпрожизнь #мудрыеслова #мудрость #цитаты #шортс #shorts #психология",
+   "title": "Жизнь не дает вам людей, которых... #высказывания #мудрыеслова #цитаты #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -436,12 +398,9 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#мудрость",
+    "#высказывания",
     "#мудрыеслова",
-    "#психология",
-    "#цитаты",
-    "#цитатыпрожизнь",
-    "#шортс"
+    "#цитаты"
    ]
   },
   {
@@ -470,9 +429,9 @@
    ]
   },
   {
-   "id": "iDibGzvzc4U",
+   "id": "UFlLRFRT25s",
    "kind": "short",
-   "title": "Пустой сосуд звенит громче полного | 6 рубаи о тишине #shorts #рекомендации #герамудростьцарицы",
+   "title": "Гнилой человек. #психология #жизнь #отношения #shorts #общение #мудрость",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -485,14 +444,44 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#герамудростьцарицы",
-    "#рекомендации"
+    "#жизнь",
+    "#мудрость",
+    "#общение",
+    "#отношения",
+    "#психология"
    ]
   },
   {
-   "id": "rffyQlzPoEg",
+   "id": "EtzdvJoHWsc",
    "kind": "short",
-   "title": "Лучше вовремя но можно и позже #цитатыпрожизнь #shortvideo #цитаты #мотивация #shorts",
+   "title": "#viral #motivation #аллоху #субханаллах #мотивация #цитаты #shorts #цитатыосмысле #sad #пословицы",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#sad",
+    "#shorts",
+    "#viral",
+    "#аллоху",
+    "#мотивация",
+    "#пословицы",
+    "#субханаллах",
+    "#цитаты",
+    "#цитатыосмысле"
+   ]
+  },
+  {
+   "id": "PEg2YVc2RCE",
+   "kind": "short",
+   "title": "Слова, которые не теряют актуальности: #Shorts #Мир #Цитаты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -505,10 +494,8 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#shortvideo",
-    "#мотивация",
-    "#цитаты",
-    "#цитатыпрожизнь"
+    "#мир",
+    "#цитаты"
    ]
   },
   {
@@ -561,27 +548,6 @@
    ]
   },
   {
-   "id": "hLMRGXAO8WU",
-   "kind": "short",
-   "title": "Джейсон Стетхем. Денежные отношения и экономика #shorts  #стетхем #цитаты #мем",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#мем",
-    "#стетхем",
-    "#цитаты"
-   ]
-  },
-  {
    "id": "tZTo7WPrXAE",
    "kind": "short",
    "title": "Не переживай, твоё времяпридёт! #мотивация #успех #вера #shorts#жизнь #viral #motivation #цитаты",
@@ -607,9 +573,9 @@
    ]
   },
   {
-   "id": "0BrT3_hJknA",
+   "id": "hLMRGXAO8WU",
    "kind": "short",
-   "title": "#shorts #motivation #quotes #цитаты #мудрость #психология #жизнь",
+   "title": "Джейсон Стетхем. Денежные отношения и экономика #shorts  #стетхем #цитаты #мем",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -621,12 +587,9 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#motivation",
-    "#quotes",
     "#shorts",
-    "#жизнь",
-    "#мудрость",
-    "#психология",
+    "#мем",
+    "#стетхем",
     "#цитаты"
    ]
   },
@@ -657,9 +620,33 @@
    ]
   },
   {
-   "id": "DgKlZFLde1A",
+   "id": "0BrT3_hJknA",
    "kind": "short",
-   "title": "#смыслжизни #цитатыосмысле #цитаты #мотивация #дисциплина #shorts",
+   "title": "#shorts #motivation #quotes #цитаты #мудрость #психология #жизнь",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#quotes",
+    "#shorts",
+    "#жизнь",
+    "#мудрость",
+    "#психология",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "iDibGzvzc4U",
+   "kind": "short",
+   "title": "Пустой сосуд звенит громче полного | 6 рубаи о тишине #shorts #рекомендации #герамудростьцарицы",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -672,9 +659,57 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#дисциплина",
+    "#герамудростьцарицы",
+    "#рекомендации"
+   ]
+  },
+  {
+   "id": "Q6qlCsP94Uc",
+   "kind": "short",
+   "title": "Сохрани в себе...#природа#мудрость#мотивация#motivation#цитаты#жизнь#shorts#рекомендации #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#shorts",
+    "#жизнь",
     "#мотивация",
-    "#смыслжизни",
+    "#мудрость",
+    "#природа",
+    "#рекомендации",
+    "#цитаты"
+   ]
+  },
+  {
+   "id": "3bGR6clh8xM",
+   "kind": "short",
+   "title": "#viral #motivation #субханаллах #мотивация #аллоху #цитатыосмысле #цитаты #shorts   #shortvideo",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#motivation",
+    "#shorts",
+    "#shortvideo",
+    "#viral",
+    "#аллоху",
+    "#мотивация",
+    "#субханаллах",
     "#цитаты",
     "#цитатыосмысле"
    ]
@@ -716,24 +751,6 @@
    "tags": [
     "#мудрость",
     "#цитаты"
-   ]
-  },
-  {
-   "id": "1ayJpeQMXiQ",
-   "kind": "short",
-   "title": "Золотые цитаты Катрины!? | #Shorts | MineShield 4 | MoDDyChat",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
    ]
   },
   {
@@ -788,6 +805,24 @@
    ]
   },
   {
+   "id": "1ayJpeQMXiQ",
+   "kind": "short",
+   "title": "Золотые цитаты Катрины!? | #Shorts | MineShield 4 | MoDDyChat",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "2dpO3dGk8Gc",
    "kind": "short",
    "title": "#shorts #цитаты #мудрость #рекомендации #врек",
@@ -810,9 +845,9 @@
    ]
   },
   {
-   "id": "XZt6uq_tbG4",
+   "id": "bEkasBKl53Q",
    "kind": "short",
-   "title": "Угадываю цитаты: уровень «хлебушек» 😂 #shorts #юмор #игры #головоломка #загадка",
+   "title": "#МИЛИТАРИДВИЖ #Экипаж404 #404 #Shorts #рекомендации",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -824,38 +859,17 @@
    "age_h": null,
    "per_day": null,
    "tags": [
+    "#404",
     "#shorts",
-    "#головоломка",
-    "#загадка",
-    "#игры",
-    "#юмор"
+    "#милитаридвиж",
+    "#рекомендации",
+    "#экипаж404"
    ]
   },
   {
-   "id": "yjzX-aS4b-s",
+   "id": "mN-5mr6b-UY",
    "kind": "short",
-   "title": "Одиночество помогает найти себя 🌙 #цитаты #жизнь #мудрость #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#жизнь",
-    "#мудрость",
-    "#цитаты"
-   ]
-  },
-  {
-   "id": "qgzf0km6QP4",
-   "kind": "short",
-   "title": "#shorts #motivation #цитаты #quotes #мудрость ##психология #жизнь",
+   "title": "#shorts #motivation #quotes #цитаты ##мотивация #мудрость #психология #жизнь",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -871,15 +885,16 @@
     "#quotes",
     "#shorts",
     "#жизнь",
+    "#мотивация",
     "#мудрость",
     "#психология",
     "#цитаты"
    ]
   },
   {
-   "id": "INa2JJ6pSQ4",
+   "id": "rffyQlzPoEg",
    "kind": "short",
-   "title": "#видео  #shorts #жизненныеистории #цитаты",
+   "title": "Лучше вовремя но можно и позже #цитатыпрожизнь #shortvideo #цитаты #мотивация #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -892,9 +907,10 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#видео",
-    "#жизненныеистории",
-    "#цитаты"
+    "#shortvideo",
+    "#мотивация",
+    "#цитаты",
+    "#цитатыпрожизнь"
    ]
   }
  ]

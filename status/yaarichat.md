@@ -1,8 +1,8 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-30 06:14 UTC
+Проверено: 2026-12-30 06:40 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
-- RSS: попыток 4, последний ответ HTTP 503
+- RSS: попыток 6, последний ответ HTTP 503
 
 ## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
 - (пусто или лента недоступна, HTTP 503)
@@ -10,6 +10,7 @@
 ## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Mausi: «Bas chai pe aa jao» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iWdRgX219V8
 - ? · Bunty ka Billionaire Business Idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · XxRS6o679FM
 - ? · Exam ki taiyari ka naya tareeka 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · uwP5sgXQVIs
 - ? · Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · hrcTB2ky76I
@@ -39,4 +40,3 @@
 - ? · Goa plan with friends 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · ZEOVjCVsCbY
 - ? · My crush bhaiya-zoned me 😭 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · n5NSWBIbOfc
 - ? · Saas ki reel viral ho gayi 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · C65cgx_l-eg
-- ? · Dadi: «Main sabzi lene ja rahi hoon» 😳 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · B70Ccd5ckyw
