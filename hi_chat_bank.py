@@ -3784,3 +3784,890 @@ def _order():
 
 ORDER = _order()
 assert len(ORDER) == len(set(ORDER)) == len(CHATS)
+
+# ───────── 31.12.2026 (Михаил: «пополни на 30 дней»; разбор: лучше всех — молодёжь и друзья: «Passed by 1 mark»,
+# «новая DP», «English», «kuch nahi hua»; в семье — пати-патни, мама, тётя, свекровь; Dadi проваливается).
+# +30 fam, +30 fun, +15 sw, +15 pz. Кто пишет — понятно с первой реплики; время суток — по тексту.
+fam("hi_f2_mummy_maths", "Mummy", "M", "mom", "Mummy ka maths alag hi level ka hai :laugh:",
+    "Mummy ka maths alag hi level ka hai 😂 | Desi Family Chat", """
+< Beta 10 roti bana di hain
+> Mummy main 4 hi khaunga
+< Theek hai, 4 tum, baaki 6 bhi tum :smile:
+> Ye kaunsa maths hai?
+< Mummy wala :love:
+""")
+
+fam("hi_f2_papa_ac", "Papa", "P", "dad", "Papa aur AC ka 24 degree :angry:",
+    "Papa aur AC ka 24 degree 🥵 | Desi Family Chat", """
+< AC kisne 18 pe kiya?
+> Pata nahi Papa
+< Bill aayega toh pata chal jayega :angry:
+> Main toh room mein bhi nahi tha
+< Remote tumhare takiye ke neeche kya kar raha hai? :eyes:
+""")
+
+fam("hi_f2_biwi_5min", "Biwi", "B", "wife", "Biwi ka '5 minute mein ready' :sweat:",
+    "Biwi: «Bas 5 minute mein ready» 😅 | Desi Pati Patni Chat", """
+> Kitni der? Shaadi 8 baje hai
+< Bas 5 minute
+> Ek ghanta ho gaya :sweat:
+< Haan toh 5 minute ho gaye, ab dupatta choose kar rahi hoon
+> Dulha-dulhan chale gaye honeymoon pe :rofl:
+""")
+
+fam("hi_f2_mausi_shaadi", "Mausi", "M", "aunt", "Mausi ka pehla sawal hamesha yahi :laugh:",
+    "Mausi: «Shaadi kab kar rahe ho?» 😂 | Desi Family Chat", """
+< Beta kaise ho?
+> Badhiya Mausi
+< Job lag gayi?
+> Haan
+< Toh shaadi kab?
+> Mausi, job kal hi lagi hai :sweat:
+< Toh rishta aaj hi dekhte hain :love:
+""")
+
+fam("hi_f2_saas_recipe", "Mummy ji", "M", "saas", "Saasu Maa ne recipe bheji :eyes:",
+    "Saasu Maa ki 'secret recipe' 😂 | Desi Family Chat", """
+< Bahu, mere wale rajma ki recipe bhej rahi hoon
+> Thank you Mummy ji :love:
+< Rajma, pyaaz, tamatar, masala
+> Kitna masala?
+< Andaaze se
+> Kitna andaaza?
+< Jitna mera hota hai :smile:
+""")
+
+fam("hi_f2_bhaiya_bike", "Bhaiya", "B", "bro", "Bhaiya ki bike kisne li? :angry:",
+    "Bhaiya ki bike kisne li? 🏍️ | Desi Family Chat", """
+< Meri bike kahan hai?
+> Mujhe kya pata
+< Petrol khatam hai aur seat pe tera helmet hai :angry:
+> Helmet ne li hogi bike
+""")
+
+fam("hi_f2_mummy_online", "Mummy", "M", "mom", "Mummy ne raat 2 baje online dekh liya :eyes:",
+    "Mummy ne raat 2 baje online dekh liya 👀 | Desi Family Chat", """
+< Kal raat 2 baje online kyun the?
+> Padhai kar raha tha Mummy
+< Kaunsi padhai mein reels aati hain? :eyes:
+> Science ki
+< Toh aaj phone science teacher ke paas rahega :angry:
+""")
+
+fam("hi_f2_pati_shopping", "Pati", "P", "husb", "Pati ka 'sirf ek cheez lena hai' :sweat:",
+    "Pati: «Sirf ek cheez leni hai» 😂 | Desi Pati Patni Chat", """
+< Mall mein ho?
+> Haan, bas ek cheez leni hai
+< 3 ghante ho gaye
+> Ek cheez dhoondh rahi hoon
+< Kaunsi?
+> Yaad nahi aa rahi :sweat:
+""")
+
+fam("hi_f2_papa_wifi", "Papa", "P", "dad", "Papa ne Wi-Fi ka password badal diya :rofl:",
+    "Papa ne Wi-Fi password badal diya 😂 | Desi Family Chat", """
+< Wi-Fi ka password badal diya hai
+> Kyun Papa?
+< Naya password hai: "pehle room saaf karo"
+> Spaces ke saath?
+< Pehle room saaf karo :rofl:
+""")
+
+fam("hi_f2_mummy_tiffin", "Mummy", "M", "mom", "Tiffin wapas khaali aaya… par kaise? :think:",
+    "Tiffin wapas khaali aaya 🤔 | Desi Family Chat", """
+< Tiffin poora khaya?
+> Haan Mummy, ek ek daana
+< Toh Golu ki mummy kyun bol rahi hai Golu ne do tiffin khaye? :eyes:
+> Wo… sharing is caring :love:
+""")
+
+fam("hi_f2_chachi_result", "Chachi", "C", "aunt", "Chachi ko result sabse pehle chahiye :laugh:",
+    "Chachi ko result sabse pehle chahiye 😂 | Desi Family Chat", """
+< Beta result aaya?
+> Haan Chachi
+< Kitne percent?
+> 85
+< Sharma ji ke bete ke 92 aaye :smile:
+> Sharma ji ka beta mere saath hi tuition jaata hai
+< Toh tumne kya kiya tuition mein? :eyes:
+""")
+
+fam("hi_f2_biwi_tareef", "Biwi", "B", "wife", "Biwi ne nayi saree mein photo bheji :eyes:",
+    "Biwi: «Main kaisi lag rahi hoon?» 😅 | Desi Pati Patni Chat", """
+< Nayi saree mein photo bheji hai, kaisi lag rahi hoon?
+> Achhi
+< Bas achhi? :angry:
+> Bahut achhi
+< Pehle kyun nahi bola?
+> Network slow tha :sweat:
+""")
+
+fam("hi_f2_papa_cricket", "Papa", "P", "dad", "Papa ka cricket aur Mummy ka serial :rofl:",
+    "Papa ka cricket vs Mummy ka serial 📺 | Desi Family Chat", """
+< Beta TV ka remote kahan hai?
+> Mummy ke paas
+< Match ka last over hai!
+> Serial ka bhi last scene hai
+< Mera match 3 saal baad aata hai kya? :angry:
+> Unka serial 3 saal se chal raha hai :rofl:
+""")
+
+fam("hi_f2_mummy_jacket", "Mummy", "M", "mom", "Mummy ki jacket wali chinta :love:",
+    "Mummy aur jacket wali chinta 🧥 | Desi Family Chat", """
+< Jacket pehni?
+> Haan Mummy
+< Topi?
+> Haan
+< Muffler?
+> Mummy main Goa mein hoon :sweat:
+< Goa mein thand nahi lagti kya? :love:
+""")
+
+fam("hi_f2_saas_tv", "Mummy ji", "M", "saas", "Saasu Maa aur naya smart TV :laugh:",
+    "Saasu Maa aur naya smart TV 😂 | Desi Family Chat", """
+< Bahu ye TV mujhse baat kar raha hai
+> Mummy ji, wo voice remote hai
+< Maine bas 'purane gaane' bola, isne 50 gaane chala diye :eyes:
+> Toh sun lijiye :smile:
+""")
+
+fam("hi_f2_bhai_chocolate", "Chhota Bhai", "C", "bro", "Chhote bhai ne meri chocolate kha li :angry:",
+    "Chhote bhai ne meri chocolate kha li 🍫 | Desi Family Chat", """
+> Fridge mein meri chocolate thi, kisne khayi?
+< Mujhe nahi pata
+> Tere munh pe chocolate lagi hai :angry:
+< Wo toh lipstick hai
+> Tu 8 saal ka hai :rofl:
+""")
+
+fam("hi_f2_pati_cooking", "Pati", "P", "husb", "Pati ne pehli baar khana banaya :sweat:",
+    "Pati ne pehli baar khana banaya 🍳 | Desi Pati Patni Chat", """
+< Aaj dinner main banaunga :love:
+> Sach mein? Kya bana rahe ho?
+< Pulao
+> Waah!
+< Thodi der baad: order kar lo, rice ne gas pe protest kar diya :sweat:
+""")
+
+fam("hi_f2_mummy_insta", "Mummy", "M", "mom", "Mummy ne Instagram pe comment kar diya :eyes:",
+    "Mummy ne mere post pe comment kar diya 😳 | Desi Family Chat", """
+< Beta tumhari photo pe comment kiya hai
+> Mummy kya likha?
+< "Khana time pe khaya karo, patle ho gaye ho"
+> Sab dost dekh rahe hain :sweat:
+< Toh dost bhi khana khaya karein :love:
+""")
+
+fam("hi_f2_papa_petrol", "Papa", "P", "dad", "Papa ki car le gaye… petrol ka meter dekha :rofl:",
+    "Papa ki car le gaye… aur petrol? ⛽ | Desi Family Chat", """
+< Car kal tum le gaye the?
+> Haan, bas market tak
+< Market 5 km hai. Petrol 50 km ka gaya :eyes:
+> Market door shift ho gaya hoga
+""")
+
+fam("hi_f2_didi_makeup", "Didi", "D", "sister", "Didi ka makeup kisne use kiya? :angry:",
+    "Didi ka makeup kisne use kiya? 💄 | Desi Family Chat", """
+< Meri lipstick toot kaise gayi?
+> Pata nahi Didi
+< Pinky ke chehre pe meri lipstick hai
+> Pinky ne khud lagayi
+< Pinky 3 saal ki hai :angry:
+""")
+
+fam("hi_f2_biwi_kuchnahi", "Biwi", "B", "wife", "Biwi: 'Mujhe kuch nahi chahiye' :think:",
+    "Biwi: «Mujhe kuch nahi chahiye» 🤔 | Desi Pati Patni Chat", """
+> Anniversary pe kya chahiye?
+< Kuch nahi
+> Pakka?
+< Haan
+> Theek hai
+< "Theek hai" matlab? Tum sach mein kuch nahi loge? :angry:
+""")
+
+fam("hi_f2_mummy_kapde", "Mummy", "M", "mom", "Mummy ne kapde fold karne ko bola :sweat:",
+    "Mummy ne kapde fold karne ko bola 👕 | Desi Family Chat", """
+< Kapde fold kiye?
+> Haan, almari mein rakh diye
+< Almari khol ke dekhu?
+> Nahi nahi Mummy, kholna mat
+< Kyun?
+> Sab gir jayenge :sweat:
+""")
+
+fam("hi_f2_papa_sms", "Papa", "P", "dad", "Papa ko bank ka SMS aaya :eyes:",
+    "Papa ko bank ka SMS aaya 😳 | Desi Family Chat", """
+< 2000 rupay kahan gaye?
+> Kaunse?
+< Mere account se. Message aaya hai: "Gaming store"
+> Wo… educational game tha Papa
+< Kaunsi class mein PUBG padhate hain? :angry:
+""")
+
+fam("hi_f2_saas_aloo", "Mummy ji", "M", "saas", "Saasu Maa: 'Namak thoda kam tha' :laugh:",
+    "Saasu Maa: «Namak thoda kam tha» 😅 | Desi Family Chat", """
+< Bahu, aloo ki sabzi achhi thi
+> Thank you Mummy ji :love:
+< Bas namak thoda kam tha
+< Aur mirchi thodi zyada
+< Aur aloo thode kachche
+> Toh achhi kya thi?
+< Tumhari koshish :smile:
+""")
+
+fam("hi_f2_bhaiya_exam", "Bhaiya", "B", "bro", "Bhaiya ne exam ki tips di :rofl:",
+    "Bhaiya ki exam tips 📚 | Desi Family Chat", """
+> Bhaiya kal exam hai, koi tip?
+< Raat bhar mat padhna
+> Achha
+< Subah 4 baje utho
+> Phir?
+< Phir sochna raat bhar kyun nahi padha :rofl:
+""")
+
+fam("hi_f2_mummy_guest", "Mummy", "M", "mom", "Mehmaan aa rahe hain — Mummy ka emergency message :sweat:",
+    "Mummy: «Mehmaan aa rahe hain!» 🏃 | Desi Family Chat", """
+< Jaldi ghar aao, mehmaan aa rahe hain!
+> Kaun?
+< Verma Aunty
+> Kab?
+< 10 minute mein. Aur aate hue doodh, samose, mithai aur ek naya parda le aana :sweat:
+""")
+
+fam("hi_f2_pati_cricket_match", "Pati", "P", "husb", "Pati office mein 'meeting' mein hain :eyes:",
+    "Pati: «Meeting mein hoon» 👀 | Desi Pati Patni Chat", """
+> Call kyun nahi utha rahe?
+< Meeting mein hoon
+> Kaunsi meeting?
+< Bahut important
+> Peeche se "SIXER!" kyun aa raha hai? :eyes:
+""")
+
+fam("hi_f2_mummy_bday", "Mummy", "M", "mom", "Mummy ka birthday aur papa ka gift :laugh:",
+    "Papa ne Mummy ko birthday pe kya diya? 🎁 | Desi Family Chat", """
+> Mummy Papa ne birthday pe kya diya?
+< Pressure cooker
+> Papa!!
+< Wo bole: tumhe kitchen mein madad chahiye thi :angry:
+> Aapne kya kaha?
+< Main kal unke birthday pe jhaadu dungi — ghar saaf karne mein madad ke liye :smile:
+""")
+
+fam("hi_f2_nana_video", "Nanaji", "N", "grandpa", "Nanaji ka pehla video call :rofl:",
+    "Nanaji ka pehla video call 📱 | Desi Family Chat", """
+< Beta kaise ho? Dikh rahe ho?
+> Nanaji mujhe sirf aapki chhat dikh rahi hai
+< Ab?
+> Ab aapka kaan
+< Ab?
+> Ab Nani aapko phone ulta pakadna sikha rahi hain :rofl:
+""")
+
+fam("hi_f2_biwi_gym", "Biwi", "B", "wife", "Biwi ne gym join kiya :laugh:",
+    "Biwi ne gym join kiya 💪 | Desi Pati Patni Chat", """
+< Aaj se gym shuru!
+> Waah
+< Ek ghanta kiya
+> Kya kiya?
+< Trainer se baat ki, photo khinchi, smoothie pi :love:
+> Workout?
+< Kal se :smile:
+""")
+
+fun("hi_p2_attendance", "Rahul", "R", "frnd", "Attendance ke liye proxy maangna :sweat:",
+    "Bhai proxy laga de please 😭 | Funny WhatsApp Chat", """
+< Bhai aaj proxy laga dena
+> Theek hai
+< Roll number 23 hai
+> Sir ne aaj sabka naam leke dekha
+< Phir?
+> Tera naam liya toh main bhi khada hua aur tu bhi khada tha… peeche ki bench pe :rofl:
+""")
+
+fun("hi_p2_maggi_fund", "Hostel Group", "H", "group", "Hostel ka 10 rupay ka contribution :money:",
+    "Hostel mein 10 rupay ka contribution 😂 | Funny WhatsApp Chat", """
+<Aman> Sab 10-10 rupay do, raat ko party hai
+<Rohit> Kis cheez ki?
+<Aman> Chai aur biscuit ki
+<Neha> 10 rupay mein party?
+<Aman> Haan, biscuit mere paas pehle se hain :smile:
+""")
+
+fun("hi_p2_crush_seen", "Sid", "S", "frnd", "Crush ne seen karke chhod diya :sweat:",
+    "Crush ne seen karke chhod diya 💀 | Funny WhatsApp Chat", """
+> Bhai maine usko "hi" bheja
+< Phir?
+> Seen kar liya
+< Reply?
+> Nahi. 3 ghante ho gaye
+< Bhai shayad wo abhi tak soch rahi hai "hi" ka matlab :rofl:
+""")
+
+fun("hi_p2_borrow_charger", "Aman", "A", "frnd", "Dost ne charger 'thodi der' ke liye liya :angry:",
+    "Dost ne charger thodi der ke liye liya 🔌 | Funny WhatsApp Chat", """
+> Bhai mera charger wapas de
+< Kaunsa charger?
+> Jo tune "5 minute" ke liye liya tha
+< Kab?
+> Pichhle saal Holi pe :angry:
+""")
+
+fun("hi_p2_selfie", "Neha", "N", "frnd", "Group selfie mein sirf ek ka chehra achha :angry:",
+    "Group selfie mein sirf uska chehra achha aaya 😤 | Funny WhatsApp Chat", """
+< Kal ki group photo daal di Insta pe :love:
+> Meri aankhein band hain usme :angry:
+< Par main achhi lag rahi hoon :smile:
+> Aur Rahul aadha cut gaya hai
+< Wo toh pehle se aadha hai :rofl:
+""")
+
+fun("hi_p2_trip_plan", "College Group", "C", "group", "Trip plan ka sach :rofl:",
+    "Har trip plan ka asli sach 😂 | Funny WhatsApp Chat", """
+<Rohit> Is weekend Manali chalein?
+<Aman> Haan pakka!
+<Neha> Main bhi!
+<Rohit> Toh 2000-2000 bhejo
+<Rohit> Hello?
+<Rohit> Sab online hain, reply koi nahi :sweat:
+""")
+
+fun("hi_p2_exam_tomorrow", "Rahul", "R", "frnd", "Exam se ek raat pehle :sweat:",
+    "Exam se ek raat pehle ka haal 💀 | Funny WhatsApp Chat", """
+< Bhai kitna padha?
+> Syllabus dekh liya
+< Bas?
+> Haan, aur dekh ke dar gaya :sweat:
+< Main toh abhi tak book dhoondh raha hoon :rofl:
+""")
+
+fun("hi_p2_gym_bro", "Vicky", "V", "frnd", "Dost ka gym ka pehla din :laugh:",
+    "Dost ka gym mein pehla din 💪 | Funny WhatsApp Chat", """
+< Bhai aaj gym gaya!
+> Kya kiya?
+< Sabse pehle selfie
+> Phir?
+< Phir protein shake
+> Workout?
+< Bhai pehle din itna hi hota hai :smile:
+""")
+
+fun("hi_p2_late_reply", "Aman", "A", "frnd", "Dost ka 'abhi aaya' :eyes:",
+    "Dost: «Bas 2 minute mein aaya» 👀 | Funny WhatsApp Chat", """
+> Kahan hai? Movie shuru hone wali hai
+< Bas 2 minute
+> Interval ho gaya :angry:
+< Bas nikal raha hoon
+> Nikal raha hai?? Tu abhi ghar pe hai? :angry:
+""")
+
+fun("hi_p2_new_shoes", "Sid", "S", "frnd", "Dost ne naye joote dikhaye :rofl:",
+    "Dost ke naye joote — original ya? 👟 | Funny WhatsApp Chat", """
+< Naye joote liye bhai, original hain
+> Kitne ke?
+< 500 ke
+> 500 mein original?? :eyes:
+< Haan, original 500 wale :smile:
+""")
+
+fun("hi_p2_salary", "Rohit", "R", "frnd", "Pehli salary ka plan :money:",
+    "Pehli salary aayi aur… 💸 | Funny WhatsApp Chat", """
+< Bhai pehli salary aa gayi :money:
+> Party kab?
+< Pehle EMI, phone ka bill, rent, udhaar
+> Phir?
+< Phir agle mahine ka intezaar :sweat:
+""")
+
+fun("hi_p2_class_group", "Class Group", "C", "group", "Class group mein galti se voice note :sweat:",
+    "Class group mein galti se gaana bhej diya 😳 | Funny WhatsApp Chat", """
+<Ma'am> Kal assignment submit karna hai
+<Aman> [voice: 0:45]
+<Rohit> Bhai tune gaana gaa ke bheja hai :rofl:
+<Aman> Delete kaise karte hain??
+<Ma'am> Achha gaate ho. Assignment bhi gaa ke submit karna :smile:
+""")
+
+fun("hi_p2_lift", "Neha", "N", "frnd", "Dost ne 'lift' maangi :laugh:",
+    "Dost ne lift maangi 🛵 | Funny WhatsApp Chat", """
+< Bhai college tak lift de dega?
+> Haan, kahan hai tu?
+< Tere ghar ke neeche
+> Main toh college pahunch gaya :sweat:
+< Toh wapas aa ja, abhi 10 minute hain :smile:
+""")
+
+fun("hi_p2_birthday_wish", "Rahul", "R", "frnd", "Dost ka birthday wish 12 baje :rofl:",
+    "Raat 12 baje ka birthday wish 🎂 | Funny WhatsApp Chat", """
+< Happy birthday bhai!!! :cake:
+> Thanks bhai :love:
+< Party kab?
+> Bhai mera birthday kal tha :sweat:
+< Toh advance mein agle saal ka :smile:
+""")
+
+fun("hi_p2_cheat_sheet", "Vicky", "V", "frnd", "Exam mein dost ka 'help' :eyes:",
+    "Exam hall mein dost ki help 😂 | Funny WhatsApp Chat", """
+> Bhai exam mein tune answer dikhaya tha
+< Haan
+> Mere bhi same answers aaye hain
+< Toh?
+> Sir bol rahe hain naam bhi same likha hai :rofl:
+""")
+
+fun("hi_p2_diet", "Neha", "N", "frnd", "Dost ki diet ka pehla din :laugh:",
+    "Dost ki diet — Day 1 🥗 | Funny WhatsApp Chat", """
+< Aaj se diet shuru!
+> Lunch mein kya khaya?
+< Salad
+> Aur?
+< Salad ke saath 2 samose, taaki salad akela feel na kare :smile:
+""")
+
+fun("hi_p2_room_rent", "Roommate", "R", "bro", "Roommate ka rent wala bahana :sweat:",
+    "Roommate aur rent ka bahana 🏠 | Funny WhatsApp Chat", """
+> Bhai rent kal dena hai
+< Haan bhai, salary aate hi
+> Kab aayegi?
+< Pehle job lagegi, phir :sweat:
+""")
+
+fun("hi_p2_online_class", "Aman", "A", "frnd", "Online class mein camera on :rofl:",
+    "Online class mein camera on reh gaya 💀 | Funny WhatsApp Chat", """
+< Bhai class mein tera camera on tha
+> Toh?
+< Tu so raha tha
+> Sir ne kuch bola?
+< Sir ne sabko bola "isko mat uthana, sapne mein padh raha hai" :rofl:
+""")
+
+fun("hi_p2_ex_number", "Sid", "S", "frnd", "Dost ne ex ka number delete kiya… sort of :eyes:",
+    "Dost ne ex ka number delete kar diya… 👀 | Funny WhatsApp Chat", """
+< Bhai maine uska number delete kar diya :sweat:
+> Shabash!
+< Par number yaad hai
+> Toh?
+< Toh "Mat karna call" naam se save kar liya :rofl:
+""")
+
+fun("hi_p2_cricket_team", "Gully Team", "G", "group", "Gully cricket ke rules :laugh:",
+    "Gully cricket ke rules 🏏 | Funny WhatsApp Chat", """
+<Rohit> Shaam ko match?
+<Aman> Haan, par bat mera hai toh pehli batting meri
+<Vicky> Ball meri hai toh main out nahi hounga
+<Neha> Aur main umpire, kyunki ghar mera hai :smile:
+<Rohit> Toh khelega kaun? :rofl:
+""")
+
+fun("hi_p2_assignment", "Rahul", "R", "frnd", "Assignment copy karne ka shortcut :sweat:",
+    "Assignment copy karne ka shortcut 📝 | Funny WhatsApp Chat", """
+< Bhai assignment bhej de
+> Bhej diya, thoda change kar lena
+< Kar diya
+> Kya change kiya?
+< Apna naam :smile:
+> Mera naam toh upar bhi tha :sweat:
+""")
+
+fun("hi_p2_free_food", "College Group", "C", "group", "Free khana sunte hi :rofl:",
+    "Free khana sunte hi pura group online 😂 | Funny WhatsApp Chat", """
+<Neha> Kal seminar hai, attendance zaroori
+<Neha> Hello?
+<Neha> Waise lunch free hai
+<Aman> Main aa raha hoon!
+<Rohit> Main bhi!
+<Vicky> Kaunsa seminar? Kaunsa topic? Kitne baje khana? :smile:
+""")
+
+fun("hi_p2_bike_ride", "Vicky", "V", "frnd", "Dost ki nayi bike ka pehla ride :laugh:",
+    "Dost ki nayi bike 🏍️ | Funny WhatsApp Chat", """
+< Nayi bike le li bhai :love:
+> Ride kab?
+< Abhi aa raha hoon tere ghar
+> Itni der kyun lagi?
+< Bike start karna YouTube se seekh raha tha :sweat:
+""")
+
+fun("hi_p2_seen_zone", "Neha", "N", "frnd", "Best friend ne reply nahi kiya :angry:",
+    "Best friend ka 'busy tha' 😤 | Funny WhatsApp Chat", """
+> Kal reply kyun nahi kiya?
+< Busy thi yaar
+> Busy thi aur 14 stories daali? :angry:
+< Wo bhi busy hokar daali thi :smile:
+""")
+
+fun("hi_p2_teacher_call", "Rohit", "R", "frnd", "Sir ne ghar pe phone kar diya :sweat:",
+    "Sir ne ghar pe phone kar diya 💀 | Funny WhatsApp Chat", """
+< Bhai sir ne aaj ghar pe call kiya
+> Kya bola?
+< "Aapka beta class mein bahut active hai"
+> Achhi baat hai na
+< Bhai unhone "active" mein jokes bhi gin liye :sweat:
+""")
+
+fun("hi_p2_friend_cooking", "Roommate", "R", "bro", "Roommate ne chai banayi :rofl:",
+    "Roommate ne pehli baar chai banayi ☕ | Funny WhatsApp Chat", """
+< Bhai chai bana di :love:
+> Waah!
+< Bas cheeni ki jagah namak daal diya
+> Toh?
+< Toh ab ye "namkeen chai" hai, naya flavour :smile:
+""")
+
+fun("hi_p2_marks_mummy", "Aman", "A", "frnd", "Marks ghar pe kaise bataun? :sweat:",
+    "Marks ghar pe kaise bataun? 😭 | Funny WhatsApp Chat", """
+< Bhai 40 aaye hain, ghar pe kya bolu?
+> Bol de out of 50
+< Out of 100 hai
+> Bol de class mein sabse "unique" aaye :rofl:
+""")
+
+fun("hi_p2_splitting_bill", "College Group", "C", "group", "Bill split karte waqt dosti ka test :money:",
+    "Bill split karte waqt asli dost pata chalte hain 💸 | Funny WhatsApp Chat", """
+<Rohit> Bill 1200 aaya, 4 log, 300-300
+<Aman> Maine sirf cold drink pi thi
+<Vicky> Maine sirf fries khaye
+<Neha> Maine sirf photo khinchi :smile:
+<Rohit> Toh pizza kisne khaya? :angry:
+""")
+
+sw("hi_sw2_kyun", "Bunty", "B", "frnd", "Bunty ke jawab sunke dimaag ghoom jayega :think:",
+   "Bunty ke jawab sunke dimaag ghoom jayega 🤯 | Funny WhatsApp Chat", """
+> Bunty, train late kyun hoti hai?
+< Kyunki wo hamesha peeche se aati hai :smile:
+> Machhar sirf raat ko kyun kaatte hain?
+< Din mein unki class hoti hai :rofl:
+> Aur school Monday ko kyun khulta hai?
+< Taaki Sunday ko achha lage :love:
+""")
+
+sw("hi_sw2_doctor", "Bunty", "B", "frnd", "Bunty doctor bana toh :rofl:",
+   "Agar Bunty doctor ban jaye 🩺😂 | Funny WhatsApp Chat", """
+> Bunty, sar dard ho toh kya karein?
+< Sar mat lagao kahin :smile:
+> Neend nahi aati toh?
+< Exam ki book khol lo, 2 minute mein so jaoge :rofl:
+> Aur pet dard?
+< Mummy ko mat batana ki bahar ka khaya :sweat:
+""")
+
+sw("hi_sw2_teacher", "Class Group", "C", "group", "Sir ke sawal, class ke jawab :laugh:",
+   "Sir ke sawal, class ke jawab 😂 Last wala best | Funny WhatsApp Chat", """
+<Sir> Batao, sabse bada ocean kaunsa hai?
+<Bunty> WhatsApp ka class group, sir :smile:
+<Sir> Hum saans kyun lete hain?
+<Pinky> Kyunki chhodne ke baad wapas chahiye hoti hai :rofl:
+<Sir> Light ki speed kya hai?
+<Bunty> Bill bharne se pehle ki :sweat:
+""")
+
+sw("hi_sw2_job", "Bunty", "B", "frnd", "Bunty ka job interview :eyes:",
+   "Bunty ka job interview 💼😂 | Funny WhatsApp Chat", """
+> Bunty, interview mein kya pucha?
+< Aapki sabse badi kamzori?
+> Tune kya kaha?
+< Imaandari
+> Ye kamzori kaise hai?
+< Unhone bhi yahi pucha. Maine kaha: mujhe parwah nahi aap kya sochte ho :rofl:
+""")
+
+sw("hi_sw2_maths", "Bunty", "B", "frnd", "Bunty ka maths :think:",
+   "Bunty ka maths — 99% log fail 🤯 | Funny WhatsApp Chat", """
+> Bunty, 5 aam the, 3 kha liye, kitne bache?
+< 5
+> Kaise?
+< Baaki 2 aur jo pet mein hain 3 — sab mere hain :smile:
+> 10 log 10 din mein deewar banate hain, 20 log?
+< 0 din. Deewar pehle se bani hai :rofl:
+""")
+
+sw("hi_sw2_aliens", "Homies", "H", "group", "Agar aliens aa gaye toh :rofl:",
+   "Agar aliens aa gaye toh group kya karega? 👽😂 | Funny WhatsApp Chat", """
+<Aman> Agar kal aliens aa gaye toh?
+<Bunty> Unse pehla sawal: Wi-Fi password kya hai?
+<Neha> Main unke saath selfie lungi :love:
+<Rohit> Main unhe Sharma ji ke bete se milaunga, wo sab jaanta hai :rofl:
+<Bunty> Aur Mummy unse puchegi: khana khaya? :smile:
+""")
+
+sw("hi_sw2_animals", "Bunty", "B", "frnd", "Janwaron pe Bunty ka gyaan :laugh:",
+   "Bunty ka janwaron pe gyaan 🐘😂 | Funny WhatsApp Chat", """
+> Bunty, giraffe ki gardan lambi kyun hoti hai?
+< Kyunki uska sir upar hai :smile:
+> Machhli kyun nahi bolti?
+< Paani mein phone nahi chalta :rofl:
+> Aur ullu raat ko kyun jaagta hai?
+< Uske bhi exam hain :sweat:
+""")
+
+sw("hi_sw2_future", "Bunty", "B", "frnd", "Bunty 2050 mein :think:",
+   "2050 mein duniya kaisi hogi? Bunty ka jawab 😂 | Funny WhatsApp Chat", """
+> Bunty, 2050 mein kya hoga?
+< Robot hamara homework karenge
+> Aur hum?
+< Hum robot ka homework check karenge :smile:
+> Aur gaadi?
+< Udegi. Phir bhi traffic hoga :rofl:
+""")
+
+sw("hi_sw2_cricket", "Homies", "H", "group", "Cricket pe group ke gyaani :laugh:",
+   "Cricket pe group ke gyaani 🏏😂 | Funny WhatsApp Chat", """
+<Rohit> Sawal: cricket mein sabse mushkil kya hai?
+<Bunty> Mummy se 5 minute aur maangna :sweat:
+<Aman> Ball padosi ke ghar se lana :rofl:
+<Neha> Batting dene wale ko out bolna :smile:
+<Bunty> Aur jiska bat hai, use out karna :angry:
+""")
+
+sw("hi_sw2_superpower", "Homies", "H", "group", "Ek superpower milegi toh :think:",
+   "Ek superpower milegi toh kya loge? 🦸 Last wala best | Funny WhatsApp Chat", """
+<Aman> Ek superpower milegi toh kya loge?
+<Neha> Udna, traffic se bachne ke liye
+<Rohit> Ghayab hona, exam se bachne ke liye :smile:
+<Bunty> Mummy ka "abhi aati hoon" samajhna — kitne minute ka hota hai :rofl:
+""")
+
+sw("hi_sw2_geography", "Bunty", "B", "frnd", "Bunty ka geography :rofl:",
+   "Bunty ka geography 🌍😂 | Funny WhatsApp Chat", """
+> Bunty, sooraj kahan se nikalta hai?
+< Purab se
+> Aur doobta kahan hai?
+< Jahan main subah uthta hoon, wahan kabhi nahi dekha :sweat:
+> Sabse thandi jagah?
+< Mummy ka fridge, jahan meri ice cream hoti hai :smile:
+""")
+
+sw("hi_sw2_shaadi", "Bunty", "B", "frnd", "Shaadi pe Bunty ke sawal :eyes:",
+   "Shaadi mein khana pehle ya photo? Bunty ka jawab 😂 | Funny WhatsApp Chat", """
+> Bunty, shaadi mein sabse pehle kya karte hain?
+< Khane ka counter dhoondhte hain :smile:
+> Phir?
+< Mithai wala counter
+> Dulha-dulhan se milte nahi?
+< Wo photo mein dikh jaate hain :rofl:
+""")
+
+sw("hi_sw2_history", "Class Group", "C", "group", "History class ke jawab :rofl:",
+   "History class mein Bunty ke jawab 📜😂 | Funny WhatsApp Chat", """
+<Ma'am> Taj Mahal kisne banwaya?
+<Bunty> Mistriyon ne, ma'am :smile:
+<Ma'am> Pehla insaan chaand pe kab gaya?
+<Bunty> Jab main paida bhi nahi hua tha, isliye mujhe nahi pata :sweat:
+<Ma'am> Bunty, kal se pehli bench pe baithna :angry:
+""")
+
+sw("hi_sw2_phone", "Bunty", "B", "frnd", "Phone ke bina Bunty :sweat:",
+   "Phone ke bina ek din? Bunty ka jawab 📵😂 | Funny WhatsApp Chat", """
+> Bunty, ek din phone ke bina reh sakta hai?
+< Haan
+> Sach mein?
+< Haan, raat bhar charge pe lagake so jaata hoon :smile:
+> Wo toh raat hai
+< Raat bhi toh din ka hissa hai :rofl:
+""")
+
+sw("hi_sw2_weather", "Bunty", "B", "frnd", "Mausam pe Bunty ka gyaan :laugh:",
+   "Mausam pe Bunty ka gyaan 🌧️😂 | Funny WhatsApp Chat", """
+> Bunty, baarish kyun hoti hai?
+< Kyunki badal ko bhi kabhi rona aata hai :sweat:
+> Aur thand mein dhoop achhi kyun lagti hai?
+< Kyunki wo free hai :smile:
+> Aur garmi mein?
+< Bijli ka bill dekh ke :rofl:
+""")
+
+pz("hi_pz2_ghadi", "Family Group", "F", "group", "Haath hain par kuch pakad nahi sakti",
+   "Haath hain par kuch pakad nahi sakti? Sirf 1% bata payenge :think:",
+   "Haath hain par kuch pakad nahi sakti — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: haath hain par kuch pakad nahi sakti, chehra hai par muskura nahi sakti :think:
+<Bhaiya> Mera boss
+<Didi> Gudiya?
+<Papa> Gudiya muskura sakti hai :rofl:
+> Papa ka diet plan :laugh:
+<Papa> Sab galat! Comment wale batayenge :eyes:
+""", "Ghadi (clock) 🕰️")
+
+pz("hi_pz2_ande", "Family Group", "F", "group", "Todne se pehle use karna padta hai",
+   "Aisi cheez jo use karne se pehle todni padti hai? :think:",
+   "Use karne se pehle todna padta hai — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: aisi kaunsi cheez hai jise use karne se pehle todna padta hai? :think:
+<Chhotu> Mera gullak :money:
+<Mummy> Gullak toh baad mein todte ho :angry:
+<Didi> Rishte?
+<Papa> Galat! Comment mein batao :eyes:
+""", "Anda (egg) 🥚")
+
+pz("hi_pz2_naam", "Family Group", "F", "group", "Tumhari hai par doosre zyada use karte hain",
+   "Cheez tumhari hai par doosre zyada use karte hain? :think:",
+   "Tumhari cheez, par doosre zyada use karte hain — kya? 🤔 | Paheli Chat", """
+<Papa> Paheli: cheez tumhari hai, par doosre log use zyada use karte hain :think:
+<Bhaiya> Mera charger :angry:
+<Didi> Meri lipstick
+<Mummy> Mera phone, sab game khelte hain :sweat:
+<Papa> Sab galat! Comment wale batayenge :eyes:
+""", "Tumhara naam (your name) 📛")
+
+pz("hi_pz2_sadak", "Family Group", "F", "group", "Chalti hai par pair nahi",
+   "Shehar se shehar jaati hai par hilti nahi? :think:",
+   "Ek shehar se doosre shehar jaati hai par hilti nahi 🤔 Sirf 1% | Paheli Chat", """
+<Papa> Paheli: ek shehar se doosre shehar tak jaati hai, par apni jagah se hilti nahi :think:
+<Chhotu> Train!
+<Papa> Train toh hilti hai :rofl:
+<Didi> Bus?
+<Bhaiya> Mera WhatsApp forward
+<Papa> Sab galat! Comment mein batao :eyes:
+""", "Sadak (road) 🛣️")
+
+pz("hi_pz2_chhaya", "Family Group", "F", "group", "Din mein saath, raat mein gayab",
+   "Din bhar saath chalti hai, raat ko gayab? :think:",
+   "Din bhar saath, raat ko gayab — kaun? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: din bhar tumhare saath chalti hai, raat hote hi gayab ho jaati hai :think:
+<Bhaiya> Meri girlfriend :sweat:
+<Mummy> Tumhari koi girlfriend nahi :angry:
+<Didi> Neend?
+<Papa> Galat! Comment wale batayenge :eyes:
+""", "Parchhai (shadow) 🌑")
+
+pz("hi_pz2_sui", "Family Group", "F", "group", "Ek aankh hai par dekh nahi sakti",
+   "Ek aankh hai par dekh nahi sakti? :think:",
+   "Ek aankh hai par dekh nahi sakti — kya hai? 🤔 Sirf 1% | Paheli Chat", """
+<Papa> Paheli: ek aankh hai, par kuch dekh nahi sakti :think:
+<Chhotu> Samudri daaku!
+<Papa> Wo dekh sakta hai :rofl:
+<Didi> Camera?
+<Mummy> Main jaanti hoon, roz use karti hoon :smile:
+<Papa> Mummy chup! Comment wale batayenge :eyes:
+""", "Sui (needle) 🪡")
+
+pz("hi_pz2_tauliya", "Family Group", "F", "group", "Jitna sukhati hai utni geeli",
+   "Jitna sukhati hai, utna khud geela hota hai? :think:",
+   "Jitna sukhata hai utna geela — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: jitna doosron ko sukhata hai, utna khud geela hota jaata hai :think:
+<Bhaiya> Sooraj?
+<Papa> Sooraj kab geela hua :rofl:
+<Didi> Hair dryer?
+<Papa> Galat! Comment mein batao :eyes:
+""", "Tauliya (towel) 🧺")
+
+pz("hi_pz2_seedhi", "Family Group", "F", "group", "Upar neeche jaati hai par hilti nahi",
+   "Upar-neeche jaati hai par apni jagah se hilti nahi? :think:",
+   "Upar-neeche jaati hai par hilti nahi 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: upar bhi jaati hai, neeche bhi, par apni jagah se hilti nahi :think:
+<Chhotu> Lift!
+<Papa> Lift toh hilti hai :rofl:
+<Didi> Petrol ke daam :sweat:
+<Papa> Haha, par galat! Comment wale batayenge :eyes:
+""", "Seedhi (stairs) 🪜")
+
+pz("hi_pz2_bhavishya", "Family Group", "F", "group", "Hamesha aage, kabhi aata nahi",
+   "Hamesha aane wala, par kabhi aata nahi? :think:",
+   "Hamesha aane wala par kabhi aata nahi — kya? 🤔 | Paheli Chat", """
+<Papa> Paheli: hamesha aane wala hai, par kabhi aata nahi :think:
+<Bhaiya> Meri salary increment :sweat:
+<Didi> Bhaiya ki shaadi :rofl:
+<Bhaiya> Didi!! :angry:
+<Papa> Dono galat! Comment mein batao :eyes:
+""", "Kal (tomorrow) 📅")
+
+pz("hi_pz2_dant", "Family Group", "F", "group", "32 sipahi, ek laal raani",
+   "32 sipahi ek laal raani ke saath? :think:",
+   "32 sipahi aur ek laal raani — kya hai? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: 32 safed sipahi aur beech mein ek laal raani :think:
+<Chhotu> Chess!
+<Papa> Chess mein 32 safed nahi hote :rofl:
+<Didi> Cricket team?
+<Mummy> Mujhe pata hai, roz brush karti hoon :smile:
+<Papa> Mummy! Comment wale batayenge :eyes:
+""", "Daant aur jeebh (teeth and tongue) 🦷")
+
+pz("hi_pz2_baadal", "Family Group", "F", "group", "Bina pankh udta hai, bina aankh rota hai",
+   "Bina pankh udta hai, bina aankh rota hai? :think:",
+   "Bina pankh udta, bina aankh rota — kya? 🤔 Sirf 1% | Paheli Chat", """
+<Papa> Paheli: bina pankh ke udta hai, bina aankh ke rota hai :think:
+<Bhaiya> Mera result :sweat:
+<Didi> Patang?
+<Papa> Patang roti nahi :rofl:
+<Papa> Galat! Comment wale batayenge :eyes:
+""", "Baadal (cloud) ☁️")
+
+pz("hi_pz2_raaz", "Family Group", "F", "group", "Batate hi khatam ho jaata hai",
+   "Aisi cheez jo batate hi khatam ho jaati hai? :think:",
+   "Batate hi khatam ho jaata hai — kya? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: aisi cheez jo kisi ko batate hi khatam ho jaati hai :think:
+<Chhotu> Chocolate, agar Didi ko batao :angry:
+<Didi> Haha sahi bola
+<Mummy> Bhaiya ki pocket money?
+<Papa> Galat! Comment mein batao :eyes:
+""", "Raaz (secret) 🤫")
+
+pz("hi_pz2_moombatti", "Family Group", "F", "group", "Jitni lambi, utni jaldi nahi; jalte hi chhoti",
+   "Jalte hi chhoti hoti jaati hai? :think:",
+   "Jalte hi chhoti hoti jaati hai — kya hai? 🤔 Sirf 1% | Paheli Chat", """
+<Papa> Paheli: jab tak jalti hai, roshni deti hai aur chhoti hoti jaati hai :think:
+<Bhaiya> Meri salary :sweat:
+<Didi> Bulb?
+<Papa> Bulb chhota nahi hota :rofl:
+<Papa> Galat! Comment wale batayenge :eyes:
+""", "Mombatti (candle) 🕯️")
+
+pz("hi_pz2_chaabi", "Family Group", "F", "group", "Taala kholti hai par khud nahi khulti",
+   "Bahut saare darwaaze kholti hai, par khud ek bhi nahi? :think:",
+   "Darwaaze kholti hai par khud nahi khulti 🤔 Sirf 1% | Paheli Chat", """
+<Papa> Paheli: bahut saare darwaaze khol deti hai, par khud ek kamra bhi nahi rakhti :think:
+<Chhotu> Watchman!
+<Papa> Watchman ka kamra hota hai :rofl:
+<Didi> Password?
+<Papa> Galat! Comment mein batao :eyes:
+""", "Chaabi (key) 🔑")
+
+pz("hi_pz2_umar", "Family Group", "F", "group", "Badhti hai par kabhi ghatti nahi",
+   "Hamesha badhti hai, kabhi ghatti nahi? :think:",
+   "Hamesha badhti, kabhi ghatti nahi — kya? 🤔 Sirf 1% bata payenge | Paheli Chat", """
+<Papa> Paheli: hamesha badhti hai, kabhi ghatti nahi :think:
+<Bhaiya> Mehngaai :money:
+<Mummy> Papa ka pet :rofl:
+<Papa> Arre! Dono galat :angry:
+<Papa> Comment wale batayenge :eyes:
+""", "Umar (age) 🎂")
+
+fun("hi_p2_wrong_group", "Family Group", "F", "group", "Galti se family group mein bhej diya :sweat:",
+    "Plan galti se family group mein bhej diya 💀 | Funny WhatsApp Chat", """
+> Bhai aaj 10 baje nikalte hain, ghar pe bolunga library ja raha hoon :smile:
+<Mummy> Library raat 10 baje khulti hai?
+<Papa> Hum bhi chalenge library :eyes:
+<Didi> Main popcorn laungi :rofl:
+> Wo… galat group tha
+""")
+
+fun("hi_p2_haircut", "Sid", "S", "frnd", "Nayi haircut pe dost ka review :rofl:",
+    "Nayi haircut pe dost ka review 💇 | Funny WhatsApp Chat", """
+< Bhai nayi haircut karwayi :love:
+> Kitne ki?
+< 500 ki
+> Aur baal kitne bache?
+< Thode se :sweat:
+> Bhai 500 mein toh pura sir saaf ho jaata, discount ke saath :rofl:
+""")
+
+# время по сюжету (зрители замечают несовпадение часов в чате)
+CHATS["hi_p2_birthday_wish"]["at"] = (0, 1)
+CHATS["hi_f2_biwi_5min"].update(at=(19, 2), jumps={2: 58})
+CHATS["hi_f2_pati_shopping"].update(at=(15, 10), jumps={2: 170})
+CHATS["hi_p2_late_reply"].update(at=(18, 20), jumps={2: 70})
+CHATS["hi_p2_trip_plan"]["jumps"] = {4: 25}
+CHATS["hi_p2_wrong_group"]["at"] = (19, 40)
+
+_NEW_3112 = [k for k in CHATS if k.startswith(("hi_f2_", "hi_p2_", "hi_sw2_", "hi_pz2_"))]
+_sw_old = [k for k in CHATS if CHATS[k].get("line") == "sw" and k not in _NEW_3112]
+_sw_new = [k for k in _NEW_3112 if CHATS[k].get("line") == "sw"]
+_pz_all = [k for k in CHATS if CHATS[k].get("line") == "pz"]          # старые пахели, потом новые
+_mix3 = []
+while _sw_new or _pz_all:                                               # цепочка, пахели, цепочка…
+    if _sw_new:
+        _mix3.append(_sw_new.pop(0))
+    if _pz_all:
+        _mix3.append(_pz_all.pop(0))
+H72_LINES = {1: [k for k in CHATS if CHATS[k].get("line") == "fam"],
+             2: [k for k in CHATS if CHATS[k].get("line") == "fun" and k != "hi_p_ny_shayari"],
+             3: _sw_old + _mix3}
+ORDER = ORDER + [k for k in _NEW_3112 if k not in ORDER]
+assert len(ORDER) == len(set(ORDER)) == len(CHATS), "очередь 31.12"
