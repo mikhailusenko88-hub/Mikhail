@@ -1,4 +1,4 @@
-# 2026-12-31 09:45 МСК — бездна в светлой пастели (void.py pal=pastel stud=4, пластик): молочно-белый + розовый, голубой, мятный, сливочный по кольцам; три вида света
-ppa1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.1 gap=0.05 temit=0.05 ev=-0.3 sky=1.2
-ppa2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.1 gap=0.05 temit=0.05 vt=AgX ev=0.3 sky=1.2
-ppa3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0.05 ev=-0.6 sky=1.0 kpow=6
+# 2026-12-31 09:50 МСК — пастельная бездна, круг 2: белый под Standard выбеливался (ppa1/ppa3), AgX — серая дымка (ppa2) → белый темнее (pwhite), без свечения, ниже экспозиция
+ppb1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.8 sky=1.0
+ppb2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.6 sky=0.7 kpow=6
+ppb3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.80 ev=-1.0 sky=1.0
