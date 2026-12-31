@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 1: переписка №98 uz_buvi_halim https://youtube.com/shorts/66JzeBlwFik, за 48 с
+ВЫЛОЖЕНО 2026-12-31 слот 2: переписка №99 uz_s_kosa_3 https://youtube.com/shorts/qU1bUZiX97E, за 41 с
 
 {
- "title": "Buvijon: «Halim shoshilishni yoqtirmaydi» 🙈 Переписка с бабушкой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Kecha tun boʻyi halim qaynatdim\n— Buvi, nega tun boʻyi?\n— Halim shoshilishni yoqtirmaydi\n— Men ham 🙂 Ertalab kelaman\n— Ertalab soat 7 da kel. Keyin qolmaydi\n— Kimga ketadi?\n— Butun mahallaga 😂\n\nПереписка (перевод):\n— Вчера всю ночь варила халим\n— Бабуль, почему всю ночь?\n— Халим не любит спешки\n— Я тоже 🙂 Утром приду\n— Приходи утром в 7. Потом не останется\n— А кому уйдёт?\n— Всей махалле 😆\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Qozonni chiqaring» 3-qism — Qoʻshni opa 😆 Переписка с соседкой #shorts",
+ "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/Y01jxwSNnSY\n\nQahramon: Madina · Герой: Мадина\n\nQoʻshni opa bilan yozishma 🙂\n\n— Opa, Jasur qozon kabob qildi. Kosaga sigʻmadi 😅\n— Unda qozonni chiqaring 🙂\n— Qozonni qaytarasizmi?\n— Albatta! Boʻsh emas 😍\n— Ichida nima boʻladi?\n— Butun mahalla. Ertaga hammamiz sizlarnikida osh yeymiz 🤣\n\nПереписка (перевод):\n— Апа, Жасур сделал казан-кабоб. В миску не влез 😅\n— Тогда выносите казан 🙂\n— А казан вернёте?\n— Конечно! И не пустым 😍\n— А что в нём будет?\n— Вся махалля. Завтра все едим плов у вас 🤣\n\nErtaga — yangi hikoya! Obuna boʻling 👇 · Завтра — новая история! Подписывайтесь 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-13:35:42 режим publish, событие workflow_dispatch
-13:35:42 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:35:59 комментарии: роликов просмотрено: 15, комментариев: 44
-13:35:59 комментариев новых: 2, просьб: 0
-13:36:02   переписка uz_buvi_halim: 7 сообщений, ролик 18.1 с
-13:36:27 переписка uz_buvi_halim отрендерена за 27 с
-13:36:27 переписка №98: uz_buvi_halim (chat/uz_buvi_halim.mp4, 4.6 МБ)
-13:36:28 YouTube: https://youtube.com/shorts/66JzeBlwFik
-13:36:29 в плейлисте
-13:36:30 статус: public uploaded
+16:35:27 режим publish, событие workflow_dispatch
+16:35:27 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:46 комментарии: роликов просмотрено: 15, комментариев: 45
+16:35:46 комментариев новых: 2, просьб: 1
+16:35:50   переписка uz_s_kosa_3: 6 сообщений, ролик 17.5 с
+16:36:04 переписка uz_s_kosa_3 отрендерена за 18 с
+16:36:04 переписка №99: uz_s_kosa_3 (chat/uz_s_kosa_3.mp4, 4.1 МБ)
+16:36:07 YouTube: https://youtube.com/shorts/qU1bUZiX97E
+16:36:07 в плейлисте
+16:36:08 статус: public uploaded
+16:36:08 сериал «Qoʻshnining kosasi · Serial»: uz_s_kosa_3 — в плейлисте
