@@ -1,0 +1,143 @@
+diff --git a/bot/tests/test_tg_channel.py b/bot/tests/test_tg_channel.py
+index 2f3d6c9..3d884b8 100644
+--- a/bot/tests/test_tg_channel.py
++++ b/bot/tests/test_tg_channel.py
+@@ -181,3 +181,61 @@ def test_parse_ids():
+     for bad in ("", "0-3", "1-200"):
+         with pytest.raises(ValueError):
+             tc.parse_ids(bad)
++
++
++def test_dzen_mode_link_and_album_caption():
++    """"tg_dzen": true — ссылка на сайт текстом и альбом одним сообщением с подписью (для «Синхробота Дзена»)."""
++    q = load("channel_queue.json")
++    off = dict(q)
++    on = dict(q, tg_dzen=True)
++    for post in q["posts"]:
++        assert tc.plan(post, off) == tc.plan(post, {k: v for k, v in q.items() if k != "tg_dzen"})  # без флага — как раньше
++        steps = tc.plan(post, on)
++        link = tc.site_link(post)
++        body = [s[2] if s[0] in ("photo", "album") else s[1] for s in steps if s[0] in ("text", "photo") or len(s) > 2]
++        assert body, post["id"]
++        if link:
++            assert tc.MORE + link in body[-1] or link in tc.adapt(post["text"]), post["id"]
++            assert "max.ru" not in link and link.startswith(tc.SITE)
++        for s in steps:
++            if s[0] == "album" and len(s) > 2:
++                assert len(steps) == 1 and 2 <= len(s[1]) <= 10 and tc.plain_len(s[2]) <= tc.CAPTION_MAX
++            if s[0] == "photo":
++                assert tc.plain_len(s[2]) <= tc.CAPTION_MAX
++    post = {"id": "x", "text": "<b>Заголовок</b>\n\nТекст.", "images": ["a.jpg", "b.jpg"],
++            "buttons": [[{"text": "Бот", "url": tc.MAX_BOT_URL}], [{"text": "Статья", "url": "https://nashdekor.ru/stati/x/"}]]}
++    cfg = {"img": "https://nashdekor.ru/img/max/", "tg_dzen": True}
++    steps = tc.plan(post, cfg)
++    assert [s[0] for s in steps] == ["album"] and steps[0][2].endswith("Подробнее: https://nashdekor.ru/stati/x/")
++    long_post = dict(post, text="Слово " * 300)
++    assert [s[0] for s in tc.plan(long_post, cfg)] == ["album", "text"]  # подпись не влезает — как раньше
++    assert tc.plan(long_post, cfg)[1][1].endswith("Подробнее: https://nashdekor.ru/stati/x/")
++
++
++def test_dzen_album_caption_send(tmp_path):
++    """Альбом с подписью уходит одним send_media_group, подпись — у первой картинки; повтор не дублирует."""
++    aiogram = pytest.importorskip("aiogram")
++    calls = []
++
++    class M:
++        def __init__(self, i):
++            self.message_id = i
++
++    class FakeBot:
++        async def send_media_group(self, chat, media):
++            calls.append([getattr(m, "caption", None) for m in media])
++            return [M(10 + i) for i in range(len(media))]
++
++    cfg = {"img": "https://nashdekor.ru/img/max/", "tg_dzen": True, "posts": []}
++    post = {"id": "x", "text": "Текст.", "images": ["a.jpg", "b.jpg"],
++            "buttons": [[{"text": "Статья", "url": "https://nashdekor.ru/stati/x/"}]]}
++    ch = tc.TgChannel(FakeBot(), cfg, str(tmp_path / "st.json"), out=lambda *a: None)
++
++    async def media(u, upload):
++        return u
++    ch._media = media
++    tc.PAUSE = 0
++    done = {}
++    main = asyncio.run(ch.send("@c", post, done))
++    assert main == "a:10" and calls == [["Текст.\n\nПодробнее: https://nashdekor.ru/stati/x/", None]]
++    assert asyncio.run(ch.send("@c", post, done)) == "a:10" and len(calls) == 1
+diff --git a/bot/tg_channel.py b/bot/tg_channel.py
+index 6cab8ba..01fc4f7 100644
+--- a/bot/tg_channel.py
++++ b/bot/tg_channel.py
+@@ -16,6 +16,10 @@
+ Тексты и кнопки берутся из channel_posts.json / channel_queue.json (как для MAX) и переделываются под Telegram:
+ ссылки на бота MAX → t.me/nashdekor_bot, «в MAX» → «в Telegram», utm_source=max → tg.
+ Пост очереди с "tg": false в Telegram не выходит (только MAX): с 01.01.2027 реклама в Telegram запрещена — туда только полезные посты.
++"tg_dzen": true в channel_queue.json (31.12.2026) — посты удобны «Синхроботу Дзена» (zen_sync_bot переносит посты канала в Дзен,
++а оттуда статьи сами идут в ленты Одноклассников): ссылка на сайт дописывается в текст строкой «Подробнее: …» (кнопки
++в Дзен не переносятся), а пост с 2+ картинками выходит одним альбомом с подписью (иначе в Дзене — картинки и текст отдельно).
++Без флага всё как раньше.
+ Связь с Telegram — как у бота: через TELEGRAM_PROXY (туннель через Казахстан), в базу ничего не пишет.
+ """
+ from __future__ import annotations
+@@ -41,6 +45,8 @@ TG_CHATS_KEY = "tg_chats"          # пишет tg.py, когда бота до
+ TG_BOT_URL = "https://t.me/nashdekor_bot"
+ MAX_BOT_URL = "https://max.ru/id470331302505_bot"
+ CAPTION_MAX = 1024                 # подпись к фото в Telegram
++SITE = "https://nashdekor.ru"
++MORE = "Подробнее: "               # строка-ссылка для Дзена ("tg_dzen": true)
+ DESCRIPTION_MAX = 255              # описание канала в Telegram
+ PAUSE = 3.2                        # Telegram: в канал не больше ~20 сообщений в минуту, альбом из 10 фото — это 10 сообщений
+ REPLACE = [(MAX_BOT_URL, TG_BOT_URL), ("utm_source=max", "utm_source=tg"), (" в MAX", " в Telegram")]
+@@ -68,11 +74,28 @@ def buttons(post: dict[str, Any]) -> list[list[tuple[str, str]]]:
+     return [[(adapt(b["text"]), bot_from_channel(adapt(b["url"]))) for b in row] for row in post.get("buttons") or [] if row]
+ 
+ 
++def site_link(post: dict[str, Any]) -> str:
++    """Первая кнопка поста, ведущая на сайт (для строки «Подробнее: …»); "" — такой нет."""
++    for row in post.get("buttons") or []:
++        for b in row or []:
++            url = adapt(b.get("url") or "")
++            if url.startswith(SITE):
++                return url
++    return ""
++
++
+ def plan(post: dict[str, Any], cfg: dict[str, Any]) -> list[tuple]:
+     """Как пост выйдет в Telegram: ("album", [картинки]) / ("photo", картинка, текст, кнопки) / ("text", текст, кнопки).
+-    Альбом в Telegram без кнопок и с подписью до 1024 знаков — поэтому после альбома идёт текст с кнопками."""
++    Альбом в Telegram без кнопок и с подписью до 1024 знаков — поэтому после альбома идёт текст с кнопками.
++    С "tg_dzen": true — строка «Подробнее: ссылка» в тексте и ("album", [картинки], подпись), если подпись влезает."""
+     text, kb = adapt(post["text"]), buttons(post)
+     imgs = [img_url(cfg, n) for n in post.get("images") or []][:10]
++    if cfg.get("tg_dzen"):
++        link = site_link(post)
++        if link and link not in text:
++            text = f"{text}\n\n{MORE}{link}"
++        if len(imgs) >= 2 and plain_len(text) <= CAPTION_MAX:
++            return [("album", imgs, text)]
+     if len(imgs) >= 2:
+         return [("album", imgs), ("text", text, kb)]
+     if len(imgs) == 1 and plain_len(text) <= CAPTION_MAX:
+@@ -240,14 +263,21 @@ class TgChannel:
+         for i, step in enumerate(plan(post, self.cfg)):
+             mark = f"{post.get('id')}#{i}"
+             if done.get(mark):
+-                main = done[mark] if step[0] != "album" else main
++                if step[0] != "album":
++                    main = done[mark]
++                elif len(step) > 2 and step[2]:                  # альбом с подписью — главное сообщение его первая картинка
++                    main = done[mark].split(",")[0]
+                 continue
+             for upload in (False, True):          # сначала Telegram забирает картинки по ссылке, не вышло — загружаем
+                 try:
+                     if step[0] == "album":
+                         media = [InputMediaPhoto(media=await self._media(u, upload)) for u in step[1]]
++                        if len(step) > 2 and step[2]:            # "tg_dzen": подпись под альбомом (видна у первой картинки)
++                            media[0] = InputMediaPhoto(media=media[0].media, caption=step[2])
+                         ms = await self._retry(self.bot.send_media_group, chat, media)
+                         done[mark] = "a:" + ",".join(str(m.message_id) for m in ms or [])
++                        if len(step) > 2 and step[2] and ms:
++                            main = f"a:{ms[0].message_id}"
+                     elif step[0] == "photo":
+                         m = await self._retry(self.bot.send_photo, chat, await self._media(step[1], upload),
+                                               caption=step[2], reply_markup=self._kb(step[3]))
