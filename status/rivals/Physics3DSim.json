@@ -9,9 +9,15 @@
  "images": {
   "avatar": "https://yt3.googleusercontent.com/1m7RRT-YkB-0QaQojdDKlTkzKcTw7Qnx2i1MYBXZR1f0xXUY6NjwYToJZeqg8fgcwjIMZFdDpQ=s900-c-k-c0x00ffffff-no-rj"
  },
- "checked": "2026-12-30 06:40 UTC",
+ "checked": "2026-12-31 06:36 UTC",
  "shorts_status": 200,
  "shorts": [
+  {
+   "id": "s5rM4WFEEFg",
+   "title": "Bear vs Igloo: Bike, Car, Snow Plough, Helicopter | Ice Physics Simulation",
+   "views": "",
+   "a11y": "Воспроизвести короткое видео \"Bear vs Igloo: Bike, Car, Snow Plough, Helicopter | Ice Physics Simulation, 1,3 тысячи просмотров\""
+  },
   {
    "id": "4R4atqcC-hg",
    "title": "Marble Run vs Cube Walls – Heavier Ball Every Run / Physics Simulation",
@@ -76,7 +82,7 @@
    "id": "mxZ4scWkRU0",
    "title": "Roche Limit: A Moon of 33,168 Cubes / Physics Simulation #satisfyingsounds #asmr #blenderanimation",
    "views": "",
-   "a11y": "Воспроизвести короткое видео \"Roche Limit: A Moon of 33,168 Cubes / Physics Simulation #satisfyingsounds #asmr #blenderanimation, 1,9 тысячи просмотров\""
+   "a11y": "Воспроизвести короткое видео \"Roche Limit: A Moon of 33,168 Cubes / Physics Simulation #satisfyingsounds #asmr #blenderanimation, 2 тысячи просмотров\""
   },
   {
    "id": "3-lTraePOig",
@@ -293,12 +299,6 @@
    "title": "How Heavy Does a Wrecking Ball Need to Be? (1 t → 500 t)",
    "views": "",
    "a11y": "Воспроизвести короткое видео \"How Heavy Does a Wrecking Ball Need to Be? (1 t → 500 t), 3,2 тысячи просмотров\""
-  },
-  {
-   "id": "9lY1khQzzjs",
-   "title": "Each Domino Is 1.5x Bigger… Can a 1 cm Domino Knock Down a Tower?",
-   "views": "",
-   "a11y": "Воспроизвести короткое видео \"Each Domino Is 1.5x Bigger… Can a 1 cm Domino Knock Down a Tower?, 2,5 тысячи просмотров\""
   }
  ],
  "rss_status": 503,
