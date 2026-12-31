@@ -32,7 +32,8 @@
   "tj_group_gol",
   "tj_hushdoman_furudgoh",
   "tj_taxi",
-  "tj_ocha_dada"
+  "tj_ocha_dada",
+  "tj_dada_storis"
  ],
  "history": [
   {
@@ -364,6 +365,16 @@
    "title": "Очаҷон: «Ба падарат гӯй…» 😅 Чат бо модар #shorts",
    "pl": true,
    "at": "2026-12-31 10:21 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 2,
+   "key": "tj_dada_storis",
+   "no": 34,
+   "link": "https://youtube.com/shorts/0ovFREPyI-U",
+   "title": "Дадаҷон: «Сторис чист?» 😂 Чат бо падар #shorts",
+   "pl": true,
+   "at": "2026-12-31 14:20 МСК"
   }
  ]
 }
