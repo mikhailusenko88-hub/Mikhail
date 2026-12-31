@@ -715,6 +715,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-31 15:00 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 3,
+   "key": "hi_ny_resolution",
+   "no": 70,
+   "link": "https://youtube.com/shorts/ksrlpG2is-o",
+   "title": "Naye saal ka resolution 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-31 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -786,6 +797,7 @@
   "hi_p_photogenic",
   "hi_sw_teacher",
   "hi_p_ny_shayari",
-  "hi_y_ny_party"
+  "hi_y_ny_party",
+  "hi_ny_resolution"
  ]
 }
