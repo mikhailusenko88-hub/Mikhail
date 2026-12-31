@@ -1,4 +1,5 @@
-# 2026-12-31 09:50 МСК — пастельная бездна, круг 2: белый под Standard выбеливался (ppa1/ppa3), AgX — серая дымка (ppa2) → белый темнее (pwhite), без свечения, ниже экспозиция
-ppb1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.8 sky=1.0
-ppb2 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.6 sky=0.7 kpow=6
-ppb3 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.80 ev=-1.0 sky=1.0
+# 2026-12-31 21:40 МСК — вечерний заход: бездна в тёмном металле (pal=gc — gunmetal + малиновый, pal=gg — золото + gunmetal) и плитки-3 из самоцветов (tpal=jewel — через одну золото, tpal=gem — только самоцветы)
+pgc1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0
+pgg1 py=void.py frames=1,122,185 res=540x960 samples=10 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0
+ptj1 py=fit2.py mode=tiles tpal=jewel per=1 frames=1,100,200 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10
+ptj2 py=fit2.py mode=tiles tpal=gem per=1 frames=1,100,200 res=540x960 samples=10 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.6 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10

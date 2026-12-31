@@ -11,7 +11,9 @@ blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=1
 по кольцам) | rainbow, stud=4 (четыре шипа — плитка 2×2, sr=0.16). Повод: Loop Verse «Mini Bricks Drop Near the Void» (1,1 млн за 16 ч) и
 «Metallic Silver & Gold Bricks Around the Void» (249 тыс. за 6 ч), скан 30.12.
 31.12: pal=pastel — светлая пастель (молочно-белый + розовый, голубой, мятный, сливочный по кольцам), пластик. Повод: самая быстрая бездна
-Loop Verse «4 Rings Around the Void» (2,2 млн) — светлая пастель, а наши кирпичики на тёмном (сердце, матрёшка) слабые."""
+Loop Verse «4 Rings Around the Void» (2,2 млн) — светлая пастель, а наши кирпичики на тёмном (сердце, матрёшка) слабые.
+31.12 вечер: pal=gc — тёмный металл + малиновый (Loop Verse «Gunmetal & Crimson Bricks Around the Void»), pal=gg — золото + тёмный металл;
+цвета gunc=, crimc= (линейные)."""
 import colorsys
 import json
 import math
@@ -150,6 +152,7 @@ JEWEL = [(0.55, 0.015, 0.04), (0.02, 0.32, 0.36), (0.20, 0.03, 0.42), (0.02, 0.3
 # 31.12: pal=pastel — шахматка: молочно-белый + пастель кольца (розовый, голубой, мятный, сливочно-жёлтый), sRGB → линейный
 _pw = float(A.get("pwhite", "0.95"))           # яркость «белого» (sRGB): 0.95 под Standard выбеливается — 0.80–0.86
 PWHITE = tuple(v ** 2.2 for v in (_pw, _pw, _pw * 0.98))
+GUNMETAL, CRIMSON = tuple(float(v) for v in A.get("gunc", "0.16,0.17,0.19").split(",")), tuple(float(v) for v in A.get("crimc", "0.55,0.015,0.035").split(","))
 PASTEL = [tuple(v ** 2.2 for v in rgb) for rgb in ((0.96, 0.56, 0.64), (0.55, 0.70, 0.96), (0.52, 0.88, 0.80), (0.97, 0.86, 0.50))]
 
 
@@ -163,6 +166,9 @@ def pal_of(c):
         if (c[0] + c[1]) % 2 == 0:
             return ("j", "g"), GOLD
         return ("j", (k - 1) % len(JEWEL)), JEWEL[(k - 1) % len(JEWEL)]
+    if PAL in ("gc", "gg"):                     # 31.12 вечер: gc — шахматка тёмный металл (gunmetal) + малиновый металлик; gg — золото + gunmetal
+        q = (c[0] + c[1]) % 2
+        return (PAL, q), ((GUNMETAL if q == 0 else CRIMSON) if PAL == "gc" else (GOLD if q == 0 else GUNMETAL))
     if PAL == "pastel":
         if (c[0] + c[1]) % 2 == 0:
             return ("p", "w"), PWHITE
