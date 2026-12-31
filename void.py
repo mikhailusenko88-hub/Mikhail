@@ -9,7 +9,9 @@ blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=1
 плоская плитка), glow=1 (ореол Fog Glow в композиторе, gthr/gsize).
 30.12 вечер: bmat=metal (металлик, metal=, brough=), pal=gs (шахматка золото/серебро) | jewel (золото + рубин, бирюза, аметист, изумруд
 по кольцам) | rainbow, stud=4 (четыре шипа — плитка 2×2, sr=0.16). Повод: Loop Verse «Mini Bricks Drop Near the Void» (1,1 млн за 16 ч) и
-«Metallic Silver & Gold Bricks Around the Void» (249 тыс. за 6 ч), скан 30.12."""
+«Metallic Silver & Gold Bricks Around the Void» (249 тыс. за 6 ч), скан 30.12.
+31.12: pal=pastel — светлая пастель (молочно-белый + розовый, голубой, мятный, сливочный по кольцам), пластик. Повод: самая быстрая бездна
+Loop Verse «4 Rings Around the Void» (2,2 млн) — светлая пастель, а наши кирпичики на тёмном (сердце, матрёшка) слабые."""
 import colorsys
 import json
 import math
@@ -145,6 +147,9 @@ PAL = A.get("pal", "rainbow")                   # rainbow — радужный �
 # линейные цвета металлов (F0) и «драгоценных» металликов
 GOLD, SILVER = (1.0, 0.71, 0.29), (0.93, 0.93, 0.95)
 JEWEL = [(0.55, 0.015, 0.04), (0.02, 0.32, 0.36), (0.20, 0.03, 0.42), (0.02, 0.33, 0.10)]   # рубин, бирюза, аметист, изумруд
+# 31.12: pal=pastel — шахматка: молочно-белый + пастель кольца (розовый, голубой, мятный, сливочно-жёлтый), sRGB → линейный
+PWHITE = tuple(v ** 2.2 for v in (0.95, 0.95, 0.93))
+PASTEL = [tuple(v ** 2.2 for v in rgb) for rgb in ((0.96, 0.56, 0.64), (0.55, 0.70, 0.96), (0.52, 0.88, 0.80), (0.97, 0.86, 0.50))]
 
 
 def pal_of(c):
@@ -157,6 +162,10 @@ def pal_of(c):
         if (c[0] + c[1]) % 2 == 0:
             return ("j", "g"), GOLD
         return ("j", (k - 1) % len(JEWEL)), JEWEL[(k - 1) % len(JEWEL)]
+    if PAL == "pastel":
+        if (c[0] + c[1]) % 2 == 0:
+            return ("p", "w"), PWHITE
+        return ("p", (k - 1) % len(PASTEL)), PASTEL[(k - 1) % len(PASTEL)]
     hb = int(round(hue_of(c) * HBINS)) % HBINS
     rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
     return (hb, k % 2), tuple(v ** 2.2 for v in rgb)
