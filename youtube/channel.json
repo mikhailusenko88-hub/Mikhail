@@ -1,7 +1,7 @@
 {
  "channel": "Кот Барсик | Мультфильмы для детей",
- "subs": "332",
- "videos": "141",
+ "subs": "335",
+ "videos": "142",
  "playlists": [
   {
    "id": "PLKIEWQEeV1UA",
@@ -11,10 +11,46 @@
   {
    "id": "PLSaY8-Tx3Vwg",
    "title": "Кот Барсик 🐱 | Все серии подряд | Мультики для детей",
-   "n": 87
+   "n": 89
   }
  ],
  "last": [
+  {
+   "id": "-DxILtSxLSI",
+   "title": "🎄 ГДЕ НОВЫЙ ГОД РАНЬШЕ?! Новый год идёт по Земле | Кот Барсик | Новая серия 81",
+   "published": "2026-12-31T00:00:11Z",
+   "privacy": "public",
+   "publishAt": null,
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M27S",
+   "views": 144,
+   "likes": 1
+  },
+  {
+   "id": "X8lT6N5Czzo",
+   "title": "❄️ СНЕГ БЕЛЫЙ?! А сосулька прозрачная | Кот Барсик | Новая серия 89",
+   "published": "2026-12-30T16:32:59Z",
+   "privacy": "private",
+   "publishAt": "2027-01-08T06:30:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT8M59S",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "U41u7I9xGL0",
+   "title": "🎄 С РОЖДЕСТВОМ! Идём колядовать со звездой | Кот Барсик | Новая серия 88",
+   "published": "2026-12-30T16:31:51Z",
+   "privacy": "private",
+   "publishAt": "2027-01-07T00:00:00Z",
+   "kids": true,
+   "category": "1",
+   "dur": "PT9M53S",
+   "views": 0,
+   "likes": 0
+  },
   {
    "id": "e8On3RQvU0c",
    "title": "⚡ ШЁРСТКА ДЫБОМ?! Секрет искорки и шарика | Кот Барсик | Новая серия 80",
@@ -24,8 +60,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 0,
-   "likes": 0
+   "views": 3,
+   "likes": 1
   },
   {
    "id": "RF4XGsOkiLs",
@@ -60,8 +96,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT36S",
-   "views": 26,
-   "likes": 0
+   "views": 40,
+   "likes": 1
   },
   {
    "id": "NlYgKG75IAw",
@@ -96,7 +132,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT34S",
-   "views": 26,
+   "views": 32,
    "likes": 0
   },
   {
@@ -120,7 +156,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M44S",
-   "views": 2974,
+   "views": 3000,
    "likes": 1
   },
   {
@@ -132,8 +168,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT32S",
-   "views": 120,
-   "likes": 3
+   "views": 137,
+   "likes": 4
   },
   {
    "id": "UJd7_5d-pVg",
@@ -168,7 +204,7 @@
    "kids": true,
    "category": "1",
    "dur": "PT10M56S",
-   "views": 2068,
+   "views": 2075,
    "likes": 4
   },
   {
@@ -204,8 +240,8 @@
    "kids": true,
    "category": "1",
    "dur": "PT33S",
-   "views": 68,
-   "likes": 2
+   "views": 76,
+   "likes": 3
   },
   {
    "id": "lwgBgCXvWqE",
@@ -218,42 +254,6 @@
    "dur": "PT6M6S",
    "views": 0,
    "likes": 0
-  },
-  {
-   "id": "rMe8M9hcmDo",
-   "title": "🎄 РОЖДЕСТВО ДВА РАЗА?! Секрет двух календарей | Кот Барсик | Новая серия 83",
-   "published": "2026-12-23T12:48:25Z",
-   "privacy": "private",
-   "publishAt": "2027-01-02T00:00:00Z",
-   "kids": true,
-   "category": "1",
-   "dur": "PT8M59S",
-   "views": 0,
-   "likes": 0
-  },
-  {
-   "id": "kghUjy08-ew",
-   "title": "🤧 АПЧХИ?! Кто щекочет в носу | Кот Барсик | Новая серия 72",
-   "published": "2026-12-23T06:30:02Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M49S",
-   "views": 7,
-   "likes": 0
-  },
-  {
-   "id": "8CPU1U8Kv4M",
-   "title": "🍯 ЛАПКА ПРИЛИПЛА?! Топа и липкий-липкий мёд | Кот Барсик | Новая серия 71",
-   "published": "2026-12-23T00:00:23Z",
-   "privacy": "public",
-   "publishAt": null,
-   "kids": true,
-   "category": "1",
-   "dur": "PT9M45S",
-   "views": 2414,
-   "likes": 5
   }
  ]
 }
