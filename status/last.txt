@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 2: переписка №99 uz_s_kosa_3 https://youtube.com/shorts/qU1bUZiX97E, за 41 с
+ВЫЛОЖЕНО 2026-12-31 слот 3: переписка №100 uz_dada_salyut https://youtube.com/shorts/GH8SPnKm0LY, за 52 с
 
 {
- "title": "«Qozonni chiqaring» 3-qism — Qoʻshni opa 😆 Переписка с соседкой #shorts",
- "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/Y01jxwSNnSY\n\nQahramon: Madina · Герой: Мадина\n\nQoʻshni opa bilan yozishma 🙂\n\n— Opa, Jasur qozon kabob qildi. Kosaga sigʻmadi 😅\n— Unda qozonni chiqaring 🙂\n— Qozonni qaytarasizmi?\n— Albatta! Boʻsh emas 😍\n— Ichida nima boʻladi?\n— Butun mahalla. Ertaga hammamiz sizlarnikida osh yeymiz 🤣\n\nПереписка (перевод):\n— Апа, Жасур сделал казан-кабоб. В миску не влез 😅\n— Тогда выносите казан 🙂\n— А казан вернёте?\n— Конечно! И не пустым 😍\n— А что в нём будет?\n— Вся махалля. Завтра все едим плов у вас 🤣\n\nErtaga — yangi hikoya! Obuna boʻling 👇 · Завтра — новая история! Подписывайтесь 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Ozgina salyut oldim» 🙈 · Dadam bilan yozishma #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Yangi yilga ozgina salyut oldim 🙂\n— Qancha?\n— 📷\n— Dada, bu butun doʻkon-ku 👀\n— Qoʻshnilar ham koʻrib qolsin 🙂\n\nПереписка (перевод):\n— Купил на Новый год немного салюта 🙂\n— Сколько?\n— 📷\n— Пап, это же целый магазин 👀\n— Пусть и соседи посмотрят 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,14 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:27 режим publish, событие workflow_dispatch
-16:35:27 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:35:46 комментарии: роликов просмотрено: 15, комментариев: 45
-16:35:46 комментариев новых: 2, просьб: 1
-16:35:50   переписка uz_s_kosa_3: 6 сообщений, ролик 17.5 с
-16:36:04 переписка uz_s_kosa_3 отрендерена за 18 с
-16:36:04 переписка №99: uz_s_kosa_3 (chat/uz_s_kosa_3.mp4, 4.1 МБ)
-16:36:07 YouTube: https://youtube.com/shorts/qU1bUZiX97E
-16:36:07 в плейлисте
-16:36:08 статус: public uploaded
-16:36:08 сериал «Qoʻshnining kosasi · Serial»: uz_s_kosa_3 — в плейлисте
+19:35:35 режим publish, событие workflow_dispatch
+19:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:36:07 комментарии: роликов просмотрено: 15, комментариев: 42
+19:36:07 комментариев новых: 1, просьб: 0
+19:36:10   переписка uz_dada_salyut: 5 сообщений, ролик 12.5 с
+19:36:25 переписка uz_dada_salyut отрендерена за 18 с
+19:36:25 переписка №100: uz_dada_salyut (chat/uz_dada_salyut.mp4, 0.8 МБ)
+19:36:26 YouTube: https://youtube.com/shorts/GH8SPnKm0LY
+19:36:27 в плейлисте
+19:36:27 статус: public uploaded

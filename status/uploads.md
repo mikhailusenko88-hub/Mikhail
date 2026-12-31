@@ -190,3 +190,4 @@
 | 2026-12-31 | 4 | chat №97 | uz_guruh_31 | https://youtube.com/shorts/b9t6NueddKU | public |
 | 2026-12-31 | 1 | chat №98 | uz_buvi_halim | https://youtube.com/shorts/66JzeBlwFik | public |
 | 2026-12-31 | 2 | chat №99 | uz_s_kosa_3 | https://youtube.com/shorts/qU1bUZiX97E | public |
+| 2026-12-31 | 3 | chat №100 | uz_dada_salyut | https://youtube.com/shorts/GH8SPnKm0LY | public |
