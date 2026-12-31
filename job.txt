@@ -1,12 +1,12 @@
-# 2026-12-30 21:35 МСК — бездна из металлических плиток 2×2 (void.py bmat=metal pal=jewel stud=4, как проба pgm2, ev −0.7): золото + рубин, бирюза, аметист, изумруд по кольцам, нырок в 9 раз, петля 6,8 с
-fgm01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=1-20
-fgm02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=21-40
-fgm03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=41-60
-fgm04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=61-80
-fgm05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=81-100
-fgm06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=101-120
-fgm07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=121-140
-fgm08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=141-160
-fgm09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=161-180
-fgm10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=181-200
-fgm11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=jewel stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=201-204
+# 2026-12-31 10:05 МСК — бездна в светлой пастели (void.py pal=pastel stud=4, как проба ppb1, ev −0.75): молочно-белый + розовый, голубой, мятный, сливочный по кольцам, нырок в 9 раз, петля 6,8 с
+fpa01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=1-20
+fpa02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=21-40
+fpa03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=41-60
+fpa04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=61-80
+fpa05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=81-100
+fpa06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=101-120
+fpa07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=121-140
+fpa08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=141-160
+fpa09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=161-180
+fpa10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=181-200
+fpa11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=201-220
