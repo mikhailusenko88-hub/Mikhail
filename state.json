@@ -704,6 +704,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2026-12-31 09:35 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 2,
+   "key": "hi_y_ny_party",
+   "no": 69,
+   "link": "https://youtube.com/shorts/HnU2M7G-dPo",
+   "title": "New Year party plan 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2026-12-31 15:00 МСК"
   }
  ],
  "chat_done": [
@@ -774,6 +785,7 @@
   "hi_f_mausi_chai",
   "hi_p_photogenic",
   "hi_sw_teacher",
-  "hi_p_ny_shayari"
+  "hi_p_ny_shayari",
+  "hi_y_ny_party"
  ]
 }
