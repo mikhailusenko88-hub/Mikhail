@@ -1,160 +1,109 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://dzen.ru/help/ru/website/site-to-channel.html
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Thu, 31 Dec 2026 05:51:23 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 87734
-Connection: close
-Set-Cookie: stel_ssid=7bab65e87f451b344f_6258107141197812133; expires=Fri, 01 Jan 2027 05:51:23 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+Accept-Ranges: bytes
+Content-Encoding: identity,aws-chunked
+Content-Length: 56331
+Content-Type: text/html
+ETag: "77c09831cf0e223dfe01e6da7a621aea"
+Last-Modified: Wed, 23 Dec 2026 15:07:05 GMT
+x-amz-id-2: My5hcGkuczMuc2M7MTc5ODY5NjQ3Mzc0OA==
+x-amz-request-id: 96ed314cb4fd392
+x-amz-storage-class: UNKNOWN
+x-amz-version-id: 842383a0-fee2-11f1-bcbd-8f9da6e076f3
+x-envoy-upstream-service-time: 15
+date: Thu, 31 Dec 2026 05:54:33 GMT
+server: envoy-lb7-prod
+connection: close
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 87 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- Дюрополимер — что это 
-Так в магазинах и у мастеров называют ударопрочный полистирол. Из него сделаны наши плинтусы, молдинги и панели: влагостойкий, под покраску.
-В статье — что это за материал на самом деле и чего от него ждать.
-На фото — 3D-визуализация.
- 5 views 17:00 
- Читать статью 
- Наш декор — стеновые панели и молдинги 
- Рейки на стену: где и какой профиль 
-Рейки работают почти в любом интерьере — от скандинавского до классики. Панель 3 м клеится на стену за несколько минут, без столярной работы.
-В статье: где использовать, какой профиль выбрать и как посчитать количество.
-На фото — 3D-визуализация.
- 5 views 09:00 
- Читать статью 
- Посчитать панели на стену 
- Наш декор — стеновые панели и молдинги 
- 4 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Панель «волна» A910 
-Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
-• 180×12×3000 мм — одна панель от пола до потолка, без стыков
-• белая, красится в любой цвет
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 4 views 09:00 
- A910 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Как покрасить плинтус и панели 
-Плинтусы, молдинги и реечные панели под покраску приходят белыми, с заводским грунтом. Покрасить в цвет стены — и плинтус «растворяется», контрастом — и он становится акцентом.
-В статье: какая краска подходит, сколько слоёв и когда красить — до монтажа или после.
-На фото — плинтус A703 в цвет стены, 3D-визуализация.
- 4 views 09:00 
- Читать статью 
- Плинтусы Панели под покраску 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Как выбрать потолочный плинтус 
-В типовой квартире с потолком 2,5–2,7 м хватает узкого или среднего профиля, широкий раскрывается от 2,8 м. С натяжным потолком плинтус клеят только к стене. Считать просто: периметр комнаты : 2 + 10 % на углы.
-В статье: размер, цвет, натяжной потолок, подсветка и порядок работ.
- 3 views 09:00 
- Читать статью 
- Потолочный плинтус 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Как сделать угол напольного плинтуса 
-Щель в углу видна прямо от двери. Внутренний угол режут под 45° так, чтобы длинной осталась тыльная сторона, внешний — наоборот. Если стены сходятся не под 90°, угол размечают по месту: двумя линиями на полу.
-В статье: стусло, разметка без стусла, порядок монтажа и как закрыть стык.
- 3 views 09:00 
- Читать статью 
- Все плинтусы 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Плинтус с подсветкой 
-Светодиодная лента в плинтусе даёт мягкий свет без люстры: под потолком — «парящий» потолок, вдоль пола — ночная подсветка коридора и спальни. Между плинтусом и потолком оставляют зазор 5–10 см, а ленту прячут так, чтобы её не было видно снизу.
-В статье: какой плинтус выбрать, какую ленту взять и где спрятать блок питания.
- 3 views 09:00 
- Читать статью 
- Плинтус с подсветкой 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Отделка от застройщика есть — а стена скучная 
-Переделывать ремонт не нужно — хватит одной стены. Рейки за телевизором прячут провода и вытягивают комнату вверх, полоса реек за кроватью заменяет изголовье, рамки из молдингов делают гладкую стену «архитектурной».
-Одно правило для реек: их клеят на голую, чистую, загрунтованную стену — если там обои, на этом участке их снимают. Запас — 10 %.
-На фото — 3D-визуализация.
- 2 views 09:00 
- Рейки в интерьере — идеи 
- Примерить на свою стену Молдинги на стене
+Объединение сайта и канала 
+ О Дзене 
+ Юридические документы 
+ Поддержка в почте 
+ Поддержка в чате 
+ Справка Дзена 
+ Термины и определения 
+ Модели показа контента 
+ Требования Дзена 
+ Служба поддержки 
+ Сообщить о нарушении в Дзене 
+ Авторам 
+ Пользователям 
+ Прогнозы 
+ Дзен для медиа 
+ Требования к сайтам 
+ Объединение сайта и канала 
+ Разметка и подключение ленты RSS 
+ Статистика в реальном времени 
+ Партнёрам Новостей в Дзене 
+ Продвижение в Дзене 
+ Объединение сайта и канала 
+ В этой статье :
+ Объедините канал и сайт 
+ Повторная заявка 
+ Дзен для медиа 
+ Объединение сайта и канала 
+ Объединение сайта и канала 
+ Объедините канал и сайт 
+ Повторная заявка 
+ Внимание
+ В Дзен нельзя добавить сайт с IDN-доменом .
+ Чтобы отправлять публикации со своего сайта, нужно завести канал и набрать 10 подписчиков. Сайт должен соответствовать нашим требованиям .
+ Объедините канал и сайт Объедините канал и сайт
+ Чтобы привязать сайт к каналу:
+ Откройте Студию .
+ В меню слева нажмите Настройки . Откроется панель настроек.
+ В левом нижнем углу нажмите Свой сайт . Добавьте нужный домен и подтвердите права на управление сайтом через HTML-файл или Метатег.
+ Чтобы добавить RSS-ленту, нажмите Настроить трансляцию материалов сайта в Дзен .
+ Отправьте ленту на проверку — статус подключения можно отслеживать в разделе Свой сайт .
+ Примечание
+ Один сайт вы можете привязать к нескольким каналам. При этом к каждому каналу подключается своя RSS-лента. Домен RSS-ленты должен совпадать с доменом подключённого сайта.
+ Повторная заявка Повторная заявка
+ Внимание
+ Дзен оставляет за собой право отклонить заявку без объяснения причин.
+ Если RSS-лента не прошла проверку, мы сообщим об этом в Студии:
+ Откройте Студию .
+ В меню слева нажмите Настройки .
+ В левом нижнем углу нажмите Свой сайт .
+ В зависимости от причины отказа вы увидите одно из уведомлений:
+ RSS недоступна или содержит технические ошибки. Убедитесь, что RSS соответствует нашим техническим требованиям . 
+ Если вы видите такое сообщение, вы можете исправить недочёты и отправить RSS-ленту на повторную проверку в любое время .
+ Содержимое RSS-ленты не соответствует требованиям Дзена к контенту . Исправьте содержимое и добавьте RSS на проверку снова. 
+ Если вы видите это сообщение, можно устранить нарушения и подать заявку повторно через 6 месяцев .
+ Примечание
+ Если вам отказали в подключении RSS-ленты, вы можете вести канал вручную, на статус канала проверки ленты не влияют.
+ Доменное имя, которое содержит символы национальных алфавитов (например, почта.рф).
+ Написать в службу поддержки 
+ Предыдущая
+ Требования к сайтам
+ Следующая
+ Разметка и подключение ленты RSS
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=7bab65e87f451b344f_6258107141197812133
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=119
-/s/nashdekorspb?before=99
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/catalog/reechnye-paneli/
-https://nashdekor.ru/p/a910/
-https://nashdekor.ru/stati/duropolimer-chto-eto/
-https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
-https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
-https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/100
-https://t.me/nashdekorspb/101
-https://t.me/nashdekorspb/101?single
-https://t.me/nashdekorspb/102?single
-https://t.me/nashdekorspb/103?single
-https://t.me/nashdekorspb/104
-https://t.me/nashdekorspb/105
-https://t.me/nashdekorspb/106
-https://t.me/nashdekorspb/106?single
-https://t.me/nashdekorspb/107?single
-https://t.me/nashdekorspb/108
-https://t.me/nashdekorspb/109
-https://t.me/nashdekorspb/109?single
-https://t.me/nashdekorspb/110?single
-https://t.me/nashdekorspb/111
-https://t.me/nashdekorspb/112
-https://t.me/nashdekorspb/112?single
-https://t.me/nashdekorspb/113?single
-https://t.me/nashdekorspb/114
-https://t.me/nashdekorspb/115
-https://t.me/nashdekorspb/115?single
-https://t.me/nashdekorspb/116?single
-https://t.me/nashdekorspb/117?single
-https://t.me/nashdekorspb/118
-https://t.me/nashdekorspb/99
+../../
+./_resources/support-widget.css
+_assets/style/custom.css
+_bundle/app.css
+_bundle/vendor.css
+https://dzen.ru/
+https://dzen.ru/about
+https://dzen.ru/help/ru/troubleshooting/feedback.html
+https://dzen.ru/legal/ru/
+https://dzen.ru/media/zen/login
+https://max.ru/support_dzen_bot
+ru/abuse/list.html
+ru/adv/adv.html
+ru/channel/index.html
+ru/glossary.html
+ru/index.html
+ru/models.html
+ru/news/partners.html
+ru/predictions/index.html
+ru/requirements/rules.html
+ru/statistics/online.html
+ru/troubleshooting/feedback.html
+ru/users/index.html
+ru/website/rss-modify.html
+ru/website/site-to-channel.html
+ru/website/website-owners.html
+ru/website/website-requirements.html

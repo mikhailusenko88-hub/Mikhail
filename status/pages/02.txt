@@ -1,64 +1,283 @@
-URL: https://reviews.yandex.ru/shop/nashdekor.ru
+URL: https://dzen.ru/help/ru/channel/channel-management.html
 КОД: 200
 ЗАГОЛОВКИ:
-Transfer-Encoding: chunked
-Content-Security-Policy: child-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;connect-src 'self' blob: wss://*.yandex.net wss://yandex.net wss://*.yandex.ru wss://yandex.ru wss://*.ya.ru wss://ya.ru yandexmetrica.com:* mc.admetrica.ru mc.yandex.md clck.ru an.yandex.ru jstracer.yandex.ru amc.yandex.ru strm.yandex.ru *.strm.yandex.ru *.strm.yandex.net verify.yandex.ru *.verify.yandex.ru *.cdn.yandex.net network-lc.ru icmp0.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;default-src 'self' blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;img-src * data: blob:;script-src 'self' 'unsafe-inline' 'unsafe-eval' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru 'nonce-mbrOcBYGSEaRv6ooF/FjDw==' mc.yandex.com;style-src blob: 'self' 'unsafe-inline' yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;frame-src 'self' data: blob: yabrowser: yandexadexchange.net *.yandexadexchange.net *.kinopoisk.ru www.youtube.com video.khl.ru www.video.khl.ru api-video.khl.ru www.api-video.khl.ru 1tv.ru www.1tv.ru stream.1tv.ru www.stream.1tv.ru player.vgtrk.com www.player.vgtrk.com my.ntv.ru www.my.ntv.ru www.ntv.ru otr.webcaster.pro www.otr.webcaster.pro news.sportbox.ru yabs.yandex.ru paymentcard.yamoney.ru widget.bookform.ru *.turbopages.org *.turbo.site mc.yandex.md yoomoney.ru sandbox.yamatryoshka.net sandbox-test.yamatryoshka.net yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru mc.yandex.com;media-src 'self' data: blob: *.s3.dzeninfra.ru strm.yandex.ru *.strm.yandex.ru yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;font-src 'self' data: blob: yandex.ru *.yandex.ru yastat.net yastatic.net *.yastatic.net yandex.net *.yandex.net ya.ru *.ya.ru;base-uri none;worker-src blob: data: 'self' api-maps.yandex.ru *.api-maps.yandex.ru yastatic.net;object-src none;manifest-src 'self';frame-ancestors yandex.ru *.yandex.ru sandbox.toloka.yandex.com sandbox.iframe-toloka.com iframe-toloka.com yang.yandex-team.ru iframe-yang.yandex;report-uri https://csp.yandex.net/csp?from=reviews%3Adesktop&project=reef&reqid=1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL&yandexuid=1154143321798696284&yandex_login=;
-Connection: Close
-Cache-Control: no-cache,no-store,max-age=0,must-revalidate,no-transform
-Content-Type: text/html; charset=utf-8
-Expires: Thu, 31 Dec 2026 05:56:24 GMT
-X-Yandex-Req-Id: 1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL
-Set-Cookie: _yasc=CbQXakQkIKwr9lX5KuISYGPJKJAF6yV5Nu39wKUBcy9knRApv4irBcfwWivijbDc7OU=; domain=.yandex.ru; path=/; expires=Sun, 28 Dec 2036 05:51:24 GMT; SameSite=None; Secure
-Set-Cookie: pi=0KnT6NWReEbe/9RNE4Q4J4N44/sAkFFY/bUd1vNHw51nZAqTqSOo2pDdFea4Ne7DmW1HzUn1ZATgOvrIdbpr0Gy9/e4=; Expires=Sat, 30-Dec-2028 05:51:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-Set-Cookie: i=2HZ6qPUiRCIezscYiAF0l1Q4KTLK1iqyWFUkD3VoOSq9dKzfYPPwwPMLQvlxT0CpEAaubg6eKM18i8W8nx5MqG6GKrE=; Expires=Sat, 30-Dec-2028 05:51:24 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-Set-Cookie: yandexuid=1154143321798696284; Expires=Sat, 30-Dec-2028 05:51:24 GMT; Domain=.yandex.ru; Path=/; Secure
-Set-Cookie: yashr=2000649801798696284; Path=/; Domain=.yandex.ru; Expires=Fri, 31 Dec 2027 05:51:24 GMT; Secure; HttpOnly; Partitioned
-X-Req-Id: 1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL
+Accept-Ranges: bytes
+Content-Encoding: identity,aws-chunked
+Content-Length: 122060
+Content-Type: text/html
+ETag: "ce2402e03aa402739cf6017ee8b4ead0"
+Last-Modified: Wed, 23 Dec 2026 15:07:03 GMT
+x-amz-id-2: Ni5hcGkuczMuc2M7MTc5ODY5NjQ3NDM1Mw==
+x-amz-request-id: de08d8dccbc60367
+x-amz-storage-class: UNKNOWN
+x-amz-version-id: 82a5e450-fee2-11f1-825a-6fd5d34b0640
+x-envoy-upstream-service-time: 19
+date: Thu, 31 Dec 2026 05:54:34 GMT
+server: envoy-lb7-prod
+connection: close
 
-Наш декор — отзывы 
- Найти 
- Войти 
- Поиск Алиса AI Отзывы Отзывы Картинки Видео Карты Товары Финансы Квартиры Переводчик 
- Все 
- Наш декор
- Стеновые панели 
- Перейти на сайт
- nashdekor.ru 
- Больше отзывов про Наш декор
- Олимпия 
- Сообщить об ошибке 
- Настройки 
- ya.ru 
- О компании Коммерческие предложения Вакансии Лицензия на использование Политика конфиденциальности Правила рекомендаций 
- Яндекс Яндекс Яндекс {"0_kh0f0":{"state":{"headerProps":{"form":{"action":"/ugcpub/object/shop/nashdekor.ru","searchLabel":"Найти","clearLabel":"Очистить","logo":{"href":"//ya.ru","size":44}},"actions":{"favorites":{"ariaLabel":"Избранное","targetServiceUrl":"https://ya.ru/favs?from=desktop_header&lr=29364"}},"user":{"loggedIn":false,"ariaLabel":"Меню","plus":false,"birthdayHat":false,"child":false,"dialogProps":{"host":"yandex.ru","lang":"ru","project":"reviews","queryParams":{"exp_flags":"skin","preset":"oceania","utm_source":"reviews-app"},"retpath":"https%3A%2F%2Freviews.yandex.ru%2Fugcpub%2Fobject%2Fshop%2Fnashdekor.ru%3Flr%3D29364%26pers_suggest%3D0%26text%3Dsite%253Anashdekor.ru%26ncrnd%3D25741","tld":"ru","platform":"desktop"},"loginUrl":"https://passport.yandex.ru/auth?retpath=%2F&origin=serp_desktop_auth_new","loginText":"Войти"},"navigation":{"tabs":[{"id":"search","label":"Поиск","url":"//yandex.ru/search","params":{"text":"[$query]","site":"[$site]","source":"tabbar"}},{"id":"alice_chat","label":"Алиса AI","url":"//yandex.ru/alice","params":{"reqid":"1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL","utm_source":"yandex","utm_campaign":"serp_alicetab_chat","utm_medium":"interface","alice_deeplink":"[$aliceDeeplink]","source_query":"[$query]","theme":"serp"},"target":"_self","viewTransition":true},{"id":"reviews","label":"Отзывы","url":"/shop/nashdekor.ru","params":{"from":"tabbar"},"target":"_self"},{"id":"images","label":"Картинки","url":"//yandex.ru/images/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","nomisspell":"[$nomisspell]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"video","label":"Видео","url":"//yandex.ru/video/search","params":{"text":"[$query]","site":"[$site]","noreask":"[$noreask]","parent-reqid":"[$reqid]","from":"tabbar"}},{"id":"maps","label":"Карты","url":"//yandex.ru/maps","params":{"text":"[$query]","source":"serp_navig"}},{"id":"products","label":"Товары","url":"//yandex.ru/search","params":{"text":"[$query]","noreask":"[$noreask]","products_mode":"1","from":"tabbar"}},{"id":"finance","label":"Финансы","url":"//yandex.ru/finance","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"realty","label":"Квартиры","url":"//yandex.ru/realty/search","params":{"text":"[$query]","lr":"[$lr]","from":"tabbar"}},{"id":"translate","label":"Переводчик","url":"//translate.yandex.ru","params":{"text":"[$query]","from":"tabbar"}},{"id":"all","label":"Все","url":"//yandex.ru/all","params":{"text":"[$query]","from":"tabbar"}}],"alwaysVisibleTabs":11},"context":{"query":"nashdekor.ru","reqid":"1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL","lr":"29364","aliceDeeplink":"{\"text\":\"site:nashdekor.ru\"}","selectedTabId":"reviews","counters":{"type":"b","data":{"$header":"0_kh0fz000","logo":"0_kh0fz001","advanced-search":"0_kh0fz002","login":"0_kh0fz004","usermenu":"0_kh0fz005","more-button":"0_kh0fz006","cbir":"0_kh0fz007","clear":"0_kh0fz008","submit":"0_kh0fz009","alice":"0_kh0fz00a","favorites":"0_kh0fz00b","ecom-orders":"0_kh0fz00c","weather-informer":"0_kh0fz00d","$navigation":"0_kh0fz00e","item":"0_kh0fz00z","tab-search":"0_kh0fz00g","tab-alice_chat":"0_kh0fz00i","tab-reviews":"0_kh0fz00k","tab-images":"0_kh0fz00m","tab-video":"0_kh0fz00o","tab-maps":"0_kh0fz00q","tab-products":"0_kh0fz00s","tab-finance":"0_kh0fz00u","tab-realty":"0_kh0fz00w","tab-translate":"0_kh0fz00y","tab-all":"0_kh0fz010"}}},"loggedIn":false,"mix":{"outerContainer":[]},"suggestUrl":"/ugcpub/suggest?strict=true&source=common&srv=reviews_ru_desktop&platform=desktop&min_reviews_count=1&remove_punctuation=true","suggestPlaceholder":"Найти отзывы на товары и магазины","initialRender":true},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_kh0fw01-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"header"}}}}},"type":"reviews/page","subtype":"header","rootContext":{}},"0_kh0f1":{"state":{"mainProps":{"title":"Наш декор","subtitle":"Стеновые панели","logoUrl":"https://favicon.yandex.net/favicon/v2/nashdekor.ru?size=120&stub=1","logoAlt":"Наш декор","rating":0,"reviewsCount":0,"ratingCount":0,"shareData":{"url":"https://reviews.yandex.ru/ugcpub/object/shop/nashdekor.ru?lr=29364&pers_suggest=0&text=site%3Anashdekor.ru&utm_source=share_button"},"url":"nashdekor.ru"},"searchData":{},"ugcData":{"reviews":{"count":0,"totalCount":0,"items":[]},"status":"finish","csrfToken":"null","hasMore":false,"ranking":"","aspectId":"","aspectKey":"","searchQuery":"","searchAspectId":"","searchAspectTag":"","searchUtmSource":"","isNps":false,"hideReactions":true,"longAspectsName":false,"fetchedReviewsCount":0,"showAuthorLevel":false,"hasNewDesign":false,"hasRatingTen":false,"unfilteredReviewsCount":0,"myReview":{"object":{"id":""},"author":{"name":"Анонимный пользователь","avatarId":"0/0-0","hasPublicProfile":false,"linkTheme":"normal","scoreQuestion":""},"photos":[],"text":"","fullText":"","textTranslations":{}},"zeroSuggestForSearch":{"items":[]},"ratingStats":[0,0,0,0,0],"usedRatingStats":[0,0,0,0,0],"historicalRatingTrend":"NO_NEW_RATINGS_LONG_TIME","isTrusted":false,"statusAgeDays":0,"hiddenReviewsPercent":0,"answeredReviewsCategory":"rarely"},"isLoggedIn":false,"ugcRequestParams":{"limit":5,"initLimit":5,"appId":"vertical-object","hideReactions":true,"disableFetchOnFirstRender":true,"objectId":"/site/bmFzaGRla29yLnJ1","otype":"Site","requestParams":{"isSiteShop":1}},"isRichPreSearchEnabled":true,"rsyData":{"bluelinkText":"Наш декор Стеновые панели","src":"https://yandex.ru/ads/system/context.js","blockIds":{"betweenReviewEvenDesktop":"R-I-10486202-4","betweenReviewOddDesktop":"R-I-10486202-3","betweenReviewTouch":"R-I-10486871-3","endlessTapeTouch":"R-I-10486871-5","inHeaderDesktop":"R-I-10486202-1","mainTouch":"R-I-10486871-6","rightDesktop":"R-I-10486202-2"}},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"0_kh0fw02-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"site"}}}}},"type":"reviews/page","subtype":"site","rootContext":{}},"2_kh0f2":{"state":{"linksGroups":[{"type":"geo","links":[{"label":"Олимпия","title":"Олимпия","url":"//yandex.ru/tune/geo","logNode":{"name":"region"},"target":"_self","a11yLabel":"Ваш регион Олимпия","needRetpath":true}]},{"type":"feedback","links":[{"label":"Сообщить об ошибке","logNode":{"name":"feedback","attrs":{"behaviour":{"type":"dynamic"}}}}]},{"type":"settings","links":[{"label":"Настройки","url":"//yandex.ru/tune/common","logNode":{"name":"settings"},"target":"_self","needRetpath":true}]},{"type":"morda","links":[{"label":"ya.ru","url":"//ya.ru/?from=reviews_vertical_footer","logNode":{"name":"morda"},"target":"_self"}]},{"type":"company","links":[{"label":"О компании","url":"https://company.yandex.ru","logNode":{"name":"about"},"target":"_blank"},{"label":"Коммерческие предложения","url":"/search/direct?text=site%3Anashdekor.ru&filters_docs=direct_cm","logNode":{"name":"commercial"},"target":"_blank"},{"label":"Вакансии","url":"//yandex.ru/jobs","logNode":{"name":"vacancy"},"target":"_blank"},{"label":"Лицензия на использование","url":"//yandex.ru/legal/termsofuse/","logNode":{"name":"license"},"target":"_blank"},{"label":"Политика конфиденциальности","url":"//yandex.ru/legal/confidential/","logNode":{"name":"confidential"},"target":"_blank"},{"label":"Правила рекомендаций","url":"//yandex.ru/legal/recommendations/#index__search","logNode":{"name":"recommendations"},"target":"_blank"}],"a11yHidden":true}],"reportFeedbackProps":{"feature":"Вертикаль отзывов","title":"Сообщить об ошибке","checkBoxLabels":[]},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_kh0fw03-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"footer"}}}}},"type":"reviews/page","subtype":"footer","rootContext":{}},"2_kh0f3":{"state":{"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_kh0fw05-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"mini-suggest-load"}}}}},"type":"mini-suggest-load","rootContext":{}},"2_kh0f4":{"state":{"statusCode":"200","path":"ugcpub/object/shop/nashdekor.ru","ugcStat":{"reviewsCount":0,"itemsCount":0},"baobab":{"parentNode":{"context":{"genInfo":{"prefix":"2_kh0fw06-0-1"},"ui":"desktop","service":"reviews","fast":{"name":"reviews/page","subtype":"logger"}}}}},"type":"reviews/page","subtype":"logger","rootContext":{}}}
+Создание и настройка 
+ О Дзене 
+ Юридические документы 
+ Поддержка в почте 
+ Поддержка в чате 
+ Справка Дзена 
+ Термины и определения 
+ Модели показа контента 
+ Требования Дзена 
+ Служба поддержки 
+ Сообщить о нарушении в Дзене 
+ Авторам 
+ Создание и настройка канала 
+ Дизайн канала 
+ Короткий адрес 
+ Совместный доступ к каналу 
+ РКН — регистрация и маркировка канала 
+ Удаление канала 
+ Подключение веб-аналитики 
+ Подтверждение контактных данных 
+ Инструменты для ведения канала 
+ Создание контента 
+ Приложение Дзена 
+ Статистика 
+ Верификация канала 
+ Комментарии 
+ Заработок в Дзене 
+ Награды для авторов 
+ Пользователям 
+ Прогнозы 
+ Дзен для медиа 
+ Партнёрам Новостей в Дзене 
+ Продвижение в Дзене 
+ Создание и настройка 
+ В этой статье :
+ Требования к каналу 
+ Настройка канала 
+ О канале 
+ Дополнительно 
+ Лента 
+ Уведомления 
+ Контакты 
+ Видеоплеер 
+ Доступы 
+ Чёрный список 
+ Кросспостинг из Дзена 
+ Кросспостинг в Дзен 
+ Управление аккаунтом 
+ Веб-аналитика 
+ Свой сайт 
+ Создать второй канал в Дзене 
+ Авторам 
+ Создание и настройка канала 
+ Создание и настройка 
+ Требования к каналу 
+ Настройка канала О канале 
+ Дополнительно 
+ Лента 
+ Уведомления 
+ Контакты 
+ Видеоплеер 
+ Доступы 
+ Чёрный список 
+ Кросспостинг из Дзена 
+ Кросспостинг в Дзен 
+ Управление аккаунтом 
+ Веб-аналитика 
+ Свой сайт 
+ Создать второй канал в Дзене 
+ Чтобы стать автором Дзена, вам нужно создать канал:
+ Откройте платформу и авторизуйтесь с помощью VK ID или Яндекс ID .
+ Нажмите на значок профиля или вашу аватарку в правом верхнем углу экрана и выберите раздел Студия . Откроется окно создания канала.
+ Загрузите аватарку канала.
+ Заполните поля Название канала и Описание .
+ Нажмите Далее .
+ Теперь вы можете настроить канал или сразу перейти к созданию публикаций .
+ Перед созданием первой публикации может потребоваться подтверждение контакных данных .
+ Требования к каналу Требования к каналу
+ Оформление канала, как и его содержание, должно соответствовать требованиям Дзена.
+ Название и описание канала не должны содержать нечитаемые символы, программный код, ссылки на сомнительные источники, нецензурную лексику, оскорбительные выражения, язык вражды и т. д.
+ На аватарке нельзя размещать шокирующие или откровенные изображения.
+ Название и аватарка канала не должны принадлежать другой компании, бренду или автору.
+ Если вы работаете в медиа или отвечаете за корпоративный блог — в поле Почта укажите официальный электронный адрес вашего СМИ, редакции или бренда.
+ Настройка канала Настройка канала
+ Нажмите на значок на панели вашего канала или откройте Студию и слева в меню нажмите Настройки .
+ О канале О канале
+ Обложка Внимание
+ Установка обложек доступна, если у канала не менее 500 подписчиков.
+ Для загрузки подойдет картинка:
+ в формате JPG, BMP или PNG;
+ не более 10 Мб.
+ Обложка по-разному отображается на десктопе и в мобильных устройствах, поэтому мы рекомендуем подготовить две версии.
+ Для компьютеров:
+ с разрешением не менее 1500 × 250 пикселей;
+ с соотношением сторон 6:1.
+ Для телефонов:
+ с разрешением не менее 960 × 540 пикселей;
+ с соотношением сторон 16:9.
+ Чтобы загрузить обложку, нажмите на напротив нужного варианта и выберите картинку на вашем устройстве.
+ Аватарка Для загрузки подойдет картинка:
+ в формате PNG, JPG, BMP или WebP;
+ не более 10 Мб;
+ с разрешением не менее 300 × 300 пикселей;
+ без анимации;
+ с непрозрачным фоном, иначе фон будет подобран автоматически и внешний вид аватарки может исказиться;
+ без мелких надписей, которые станут нечитаемыми.
+ Название Название издания, компании, имя автора или произвольное название по вашему выбору. Максимальное количество символов в заголовке — 140.
+ Описание Коротко (не более 300 знаков с пробелами) расскажите о своём канале так, чтобы люди захотели на вас подписаться.
+ Адрес канала Используйте адрес по умолчанию или замените его на более короткий и понятный.
+ Дополнительно Дополнительно
+ Внимание
+ Информация с этой вкладки будет в публичном доступе на странице канала.
+ Ссылка Добавьте ссылку на ваш сайт или блог.
+ Телефон и Почта На вкладке Дополнительно можно добавить публичные номер телефона и адрес электронной почты.
+ Соцсети Ваши профили в социальных сетях. Поддерживаются ссылки на:
+ Telegram
+ YouTube
+ ВКонтакте
+ Twitter
+ ЖЖ
+ Одноклассники
+ Pinterest
+ Rutube
+ Likee
+ Yappy
+ Яндекс Музыка
+ Apple Podcasts
+ Apple Music
+ SoundCloud
+ Кинопоиск
+ Behance
+ Medium
+ Twitch
+ Bilibili
+ Youku
+ Boosty
+ Sponsr
+ Instagram 1 
+ Facebook 1 
+ Вы можете добавить не больше 5 ссылок.
+ Лента Лента
+ Скрытые каналы 
+ Список каналов, которые вы заблокировали. Нажмите, чтобы просмотреть или отредактировать его. 
+ Уведомления Уведомления
+ Публикации 
+ Отметьте те действия пользователей с публикациями, о которых вы бы хотели получать уведомления. 
+ Комментарии 
+ Отметьте те действия пользователей с комментариями, о которых вы бы хотели получать уведомления. 
+ Контакты Контакты
+ Вы можете добавлять новые или редактировать контакты в личных кабинетах VK ID или Яндекс ID — в зависимости от способа авторизации.
+ Телефон 
+ Номер мобильного телефона. Понадобится, чтобы восстановить доступ к каналу. Не беспокойтесь за свою конфиденциальность — пользователи его не увидят. 
+ Почта 
+ Адрес электронной почты. На него будут приходить письма от службы поддержки и уведомления о событиях в Дзене. Подтвердите адрес, чтобы восстановить доступ к каналу, если вы забудете пароль. 
+ Я согласен получать рассылку Дзена 
+ Отметьте, если вы хотите получать наши новости и обучающие письма. 
+ Видеоплеер Видеоплеер
+ Задайте настройки для видео в этом браузере на текущем устройстве.
+ Автопереключение на следующее видео 
+ Отметьте, если вы хотите, чтобы после окончания видео следующее запускалось автоматически. 
+ Автопроигрывание 
+ Отметьте, если вы хотите, чтобы видео в плеере запускалось автоматически. 
+ Субтитры 
+ Отметьте, если вы хотите, чтобы субтитры автоматически включались везде, где они доступны. 
+ Качество 
+ Выберите качество видео по умолчанию. 
+ Скорость 
+ Выберите скорость проигрывания видео по умолчанию. 
+ Доступы Доступы
+ Канал в Дзене можно вести совместно с другими пользователями — для этого владелец канала должен предоставить им доступ. Вы можете предоставить, изменить и отозвать доступ другим пользователям. Подробнее — в этом разделе Справки.
+ Чёрный список Чёрный список
+ Список пользователей, которые не могут оставлять комментарии на вашем канале. Вы сами решаете, кого заблокировать. Подробнее — в этом разделе Справки.
+ Кросспостинг из Дзена Кросспостинг из Дзена
+ Экспорт статей в Одноклассники 
+ Если вы публикуете статьи, они отображаются не только в ленте Дзена, но и в ленте Одноклассников — от имени автоматически созданной группы. Чтобы получить доступ к её администрированию, нажмите кнопку Управлять группой . 
+ Если права были выданы ранее, их владелец будет указан в строке Админ группы .
+ Экспорт статей в MAX 
+ Кросспостинг в MAX помогает автоматически копировать статьи из канала в Дзене в ваш канал в MAX. Функция доступна всем авторам Дзена. 
+ Кросспостинг в Дзен Кросспостинг в Дзен
+ Telegram 
+ Канал в Дзене можно привязать к своему телеграм-каналу: для этого есть специальный бот. Получите код доступа и вставьте его в диалог с ботом в Телеграме. Подробнее — в этом разделе Справки. 
+ VK Видео Live 
+ Если вы проводите стримы на платформе VK Видео Live, то можете настроить автоматическую публикацию записей стримов на своём канале в Дзене. 
+ Управление аккаунтом Управление аккаунтом
+ В разделе вы можете удалить свой канал и аккаунт в Дзене . После удаления аккаунта завести новый вы сможете только через 30 дней.
+ Веб-аналитика Веб-аналитика
+ Вы можете выбрать инструменты веб-аналитики, чтобы лучше понимать и оценивать поведение посетителей и подписчиков вашего канала. К каналу можно привязать только один счётчик от каждого сервиса. Подробнее — в этом разделе Справки.
+ Свой сайт Свой сайт
+ Вы можете привязать свой сайт к каналу , а также настроить автоматическую передачу материалов с сайта в Дзен через RSS-ленту .
+ Чтобы вернуться в Студию, нажмите на любое место за пределами панели настроек или на значок в правом верхнем углу.
+ Создать второй канал в Дзене Создать второй канал в Дзене
+ Примечание
+ К каждому аккаунту VK ID или Яндекс ID может быть привязан один канал в Дзене.
+ Если вы хотите создать второй канал в Дзене, вам нужно сменить аккаунт и авторизоваться с помощью другого VK ID или Яндекс ID:
+ Откройте сайт Дзена .
+ Нажмите на значок профиля / вашу аватарку в правом верхнем углу страницы.
+ Выберите пункт Сменить аккаунт .
+ Выберите одну из двух кнопок:
+ Войти через VK ID ;
+ Войти через Яндекс ID .
+ Чтобы управлять двумя каналами с одного аккаунта, вы можете настроить совместный доступ к каналу .
+ Если вы хотите начать вести новый канал, не заводя новый аккаунт в Яндекс ID или VK ID, вы можете:
+ Удалить канал в Дзене . Вся информация о канале и все ваши публикации и комментарии будут удалены.
+ Снова авторизоваться в Дзене и создать новый канал.
+ Если у вас остались вопросы по работе с каналом или возникли проблемы — напишите нам.
+ Полезные ссылки Полезные ссылки
+ Работа в Студии Дзена 
+ Монетизация в Дзене 
+ Написать в службу поддержки 
+ Соцсеть принадлежит компании Meta, признанной экстремистской и запрещённой на территории России.
+ Предыдущая
+ Авторам
+ Следующая
+ Дизайн канала
 
 ССЫЛКИ:
-//translate.yandex.ru?text=nashdekor.ru&amp;from=tabbar
-//ya.ru
-//ya.ru/?from=reviews_vertical_footer
-//yandex.ru/alice?reqid=1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL&amp;utm_source=yandex&amp;utm_campaign=serp_alicetab_chat&amp;utm_medium=interface&amp;alice_deeplink=%7B%22text%22%3A%22site%3Anashdekor.ru%22%7D&amp;source_query=nashdekor.ru&amp;theme=serp
-//yandex.ru/all?text=nashdekor.ru&amp;from=tabbar
-//yandex.ru/finance?text=nashdekor.ru&amp;lr=29364&amp;from=tabbar
-//yandex.ru/images/search?text=nashdekor.ru&amp;parent-reqid=1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL&amp;from=tabbar
-//yandex.ru/jobs
-//yandex.ru/legal/confidential/
-//yandex.ru/legal/termsofuse/
-//yandex.ru/maps?text=nashdekor.ru&amp;source=serp_navig
-//yandex.ru/realty/search?text=nashdekor.ru&amp;lr=29364&amp;from=tabbar
-//yandex.ru/search?text=nashdekor.ru&amp;products_mode=1&amp;from=tabbar
-//yandex.ru/search?text=nashdekor.ru&amp;source=tabbar
-//yandex.ru/tune/common
-//yandex.ru/tune/geo
-//yandex.ru/video/search?text=nashdekor.ru&amp;parent-reqid=1798696284830495-15899406320016535311-jekil6tx5rmqw2a5-BAL&amp;from=tabbar
-//yastatic.net/s3/home/fonts/ys/4/text-bold.woff2
-//yastatic.net/s3/home/fonts/ys/4/text-medium.woff2
-//yastatic.net/s3/home/fonts/ys/4/text-regular.woff2
-//yastatic.net/s3/reefstatic/_/v2/static/media/AppFavicon-Icon_size64_ru.53b1bf2f.png
-/search/direct?text=site%3Anashdekor.ru&amp;filters_docs=direct_cm
-/shop/nashdekor.ru?from=tabbar
-https://company.yandex.ru
-https://nashdekor.ru
-https://passport.yandex.ru/auth?retpath=%2F&amp;origin=serp_desktop_auth_new
-https://reviews.yandex.ru/shop/nashdekor.ru
-https://ya.ru/favs?from=desktop_header&amp;lr=29364
-https://yandex.ru/search/?text=Наш декор+отзывы&amp;utm_source=reviews
+../../
+./_resources/support-widget.css
+_assets/cut-extension.css
+_assets/style/custom.css
+_bundle/app.css
+_bundle/vendor.css
+https://dzen.ru/
+https://dzen.ru/about
+https://dzen.ru/help/ru/troubleshooting/feedback.html
+https://dzen.ru/legal/ru/
+https://dzen.ru/media/zen/login
+https://m.dzen.ru/media/zen/login
+https://max.ru/support_dzen_bot
+ru/abuse/list.html
+ru/adv/adv.html
+ru/channel/access.html
+ru/channel/awards.html
+ru/channel/channel-management-tools.html
+ru/channel/channel-management.html
+ru/channel/confirm.html
+ru/channel/cross-platform.html
+ru/channel/editor.html
+ru/channel/how-to-delete-channel.html
+ru/channel/index.html
+ru/channel/max.html
+ru/channel/new-design.html
+ru/channel/ok.html
+ru/channel/rkn.html
+ru/channel/short-url.html
+ru/channel/vk-video-live.html
+ru/channel/web-analytics.html
+ru/glossary.html
+ru/index.html
+ru/mobile/editor.html
+ru/models.html
+ru/monetization/conditions.html
+ru/monetization/money.html
+ru/news/partners.html
+ru/predictions/index.html
+ru/requirements/rules.html
+ru/social/author-comments.html
+ru/statistics/statistics.html
+ru/troubleshooting/feedback.html
+ru/users/index.html
+ru/users/registration/ways.html
+ru/verification.html
+ru/website/rss-modify.html
+ru/website/site-to-channel.html
+ru/website/website-owners.html
