@@ -1,5 +1,5 @@
 # Local Fluff  (@LocalFluff)
-Проверено: 2026-12-30 07:16 UTC
+Проверено: 2026-12-31 06:15 UTC
 
 - Страница канала: HTTP 200; ID: UCcdaPiG7ZCsu9g0Xus6GjCA
 - RSS: попыток 5, последний ответ HTTP 503
@@ -9,7 +9,8 @@
 
 ## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
-## Вкладка Shorts (видно всем) — 35 шт. на первой странице
+## Вкладка Shorts (видно всем) — 36 шт. на первой странице
+- ? · Can You Solve a φ × π × e Rubik's Cube? 🤯 Watch It Click Into Place 🔊 #satisfying #asmr #shorts · igpMzcPDYvE
 - ? · How Many Bounces To Fill The Circle? 🤯🌈 #shorts #satisfying #asmr #oddlysatisfying #circle · KDxGI7wSbcg
 - ? · 7 Blows Up 6 Into 5,000 Pieces 💥😱 #shorts #satisfying #asmr #jelly #2027 · zJ1gjxDlJDQ
 - ? · Will This Ball Ever Repeat? 🎱 The Shot That Hides Infinity ♾️ #satisfying #explained #maths · YzfKe23ESj0
@@ -39,4 +40,3 @@
 - ? · 1 ball. No motor. 97 km/h. 🎢 #physics #rollercoaster #satisfying · SAxxPGm51c8
 - ? · Random dots made a FERN?! 🎲🌿 #fractal #oddlysatisfying #asmr #3danimation · yF4PDgujscA
 - ? · Solving a 1000x1000 Rubik's Cube… 👀 #rubikscube #asmr # #satisfying · 8uOa8m3X2-4
-- ? · Only 1 in 10 finds the tree 🎄 #christmaschallenge #puzzle #eyetest #canyoufindit #shorts · 3xPNJ-98lFM

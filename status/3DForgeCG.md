@@ -1,5 +1,5 @@
 # 3D Forge  (@3DForgeCG)
-Проверено: 2026-12-30 07:16 UTC
+Проверено: 2026-12-31 06:15 UTC
 
 - Страница канала: HTTP 200; ID: UCd75YI-fNiVQwPZWGuguu_A
 - RSS: попыток 5, последний ответ HTTP 503
@@ -10,6 +10,8 @@
 ## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · LEGO Rudolph Has a Secret…🦌 #shorts #creativeblender · LRtYVwIxORc
+- ? · How to Build a Pixelated LEGO Santa🎅 #LEGO #ASMR #Holiday #creativeblender · jC_J39tE2CI
 - ? · 2,000 Minecraft Swords vs. Gravity… Wait for the Reverse! ⚔️ #shorts  #creativeblender · tfSZvPA8YMs
 - ? · 2027 Has No Ending… 🔁✨ #NewYear2027 #shorts · mCDI0OmEHvg
 - ? · Minecraft Blocks Are Changing Forever! 💎 #minecraft #shorts · SOqTPuA42TY
@@ -38,5 +40,3 @@
 - ? · ⚔️ Which spiral wins the race? 🏁 #satisfying #simulation #shorts · bkArlnfS8N4
 - ? · Is this the most satisfying loop ever? ♾️ #shorts #blender · t3GoClkTZqA
 - ? · Satisfying Infinite Dice Loop ♾️🎲 | Perfect Fit ASMR #shorts · gLDs5mRkam8
-- ? · 21,000 Dice in a Perfect Satisfying Loop ♾️🎲 #shorts · n3FD5_91Wv0
-- ? · The most satisfying hexagon tunnel ever made ⬡✨ #blender #oddlysatisfying · ZKinZCcWWgI

@@ -2,14 +2,14 @@
  "spec": "search-month:void loop satisfying",
  "url": "https://www.youtube.com/results?search_query=void%20loop%20satisfying&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-30 18:14 UTC",
+ "checked": "2026-12-31 06:15 UTC",
  "header": "",
  "items": [
   {
    "id": "4tO_QPH33MM",
    "kind": "short",
    "title": "Recursive Wooden Dice Void | Oddly Satisfying 3D Loop",
-   "views": 24,
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -17,17 +17,16 @@
    "handle": "@ShoponAhmed-b4f",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-29T11:00:17+00:00",
    "channel_subs": null,
-   "age_h": 31.242030647777774,
-   "per_day": 18,
+   "age_h": null,
+   "per_day": null,
    "tags": []
   },
   {
    "id": "qBATDXAJM4U",
    "kind": "short",
    "title": "Giant Studs Bounce Around the Void — Can You Catch the Loop? 🟠🩵🖤 #shorts",
-   "views": 47235,
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -35,102 +34,100 @@
    "handle": "@LoopVerse-Aj",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-28T12:00:00+00:00",
    "channel_subs": null,
-   "age_h": 54.24675287,
-   "per_day": 20897,
+   "age_h": null,
+   "per_day": null,
    "tags": [
     "#shorts"
    ]
   },
   {
-   "id": "K0USa4ewizs",
+   "id": "srz8HzTCD4I",
    "kind": "short",
-   "title": "From Dark Emerald to Lime, 1 Hole Stays Open 💚 | Infinite 3D Loop #satisfying",
-   "views": 24649,
+   "title": "Infinite cube layers, where does it start? #satisfying #loop",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Loopforge",
-   "handle": "@loopforge3dloops",
+   "channel": "Marble Melody Lab",
+   "handle": "@MarbleMelodyLab3D",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-29T21:00:17+00:00",
    "channel_subs": null,
-   "age_h": 21.242030647777774,
-   "per_day": 27849,
+   "age_h": null,
+   "per_day": null,
    "tags": [
+    "#loop",
     "#satisfying"
    ]
   },
   {
-   "id": "0QrmMnaFZ24",
+   "id": "1OWffWtLQxU",
    "kind": "short",
-   "title": "Mini Bricks Drop Near the Void — Can You Catch the Loop? 🧱🖤 #shorts",
-   "views": 1139461,
+   "title": "Endless Terrazzo Tables Infinite Zoom Loop 🧩🧡✨ #satisfying #3danimation",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Loop Verse ",
-   "handle": "@LoopVerse-Aj",
+   "channel": "Loophole",
+   "handle": "@Loophole-n9o",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-30T02:30:05+00:00",
    "channel_subs": null,
-   "age_h": 15.745363981111112,
-   "per_day": 1736832,
+   "age_h": null,
+   "per_day": null,
    "tags": [
-    "#shorts"
+    "#3danimation",
+    "#satisfying"
    ]
   },
   {
-   "id": "H-Xt6daPm7g",
+   "id": "tTDeHq22bJ8",
    "kind": "short",
-   "title": "Satisfying Spiral Slide Perfect Loop 🌀🔁 #shorts #satisfying #loop",
-   "views": 1084,
+   "title": "Where Is the 81st Block? 👀 | Satisfying 3D Loop #3danimation #oddlysatisfying #perfectloop",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Loopoz",
-   "handle": "@loopozia",
+   "channel": "Loopaluma",
+   "handle": "@Loopaluma",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-29T11:24:35+00:00",
    "channel_subs": null,
-   "age_h": 30.837030647777777,
-   "per_day": 843,
+   "age_h": null,
+   "per_day": null,
    "tags": [
+    "#3danimation",
+    "#oddlysatisfying",
+    "#perfectloop"
+   ]
+  },
+  {
+   "id": "g6mbX2RVPdg",
+   "kind": "short",
+   "title": "Glass Infinity Loop Never Ends ♾️ #satisfying #3danimation #loop",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Gridly Loops Daily",
+   "handle": "@GridlyLoops",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
     "#loop",
-    "#satisfying",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "wy5c1kj-PVc",
-   "kind": "short",
-   "title": "This never ends... 🟦 How many loops did you watch? #satisfying #shorts",
-   "views": 92505,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Play Labs",
-   "handle": "@PlayLabs12",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-30T02:10:26+00:00",
-   "channel_subs": null,
-   "age_h": 16.072863981111112,
-   "per_day": 138128,
-   "tags": [
-    "#satisfying",
-    "#shorts"
+    "#satisfying"
    ]
   },
   {
    "id": "b91I83Y46uA",
    "kind": "short",
    "title": "Can You Find Where It Restarts? 🌀 #shorts",
-   "views": 46356,
+   "views": 46636,
    "views_txt": "",
    "age": "",
    "length": "",
@@ -140,33 +137,28 @@
    "snippet": "",
    "published": "2026-12-29T12:50:39+00:00",
    "channel_subs": null,
-   "age_h": 29.402586203333332,
-   "per_day": 37838,
+   "age_h": 41.40639759055556,
+   "per_day": 27031,
    "tags": [
     "#shorts"
    ]
   },
   {
-   "id": "qz3WIICWrH0",
+   "id": "0QrmMnaFZ24",
    "kind": "short",
-   "title": "wait for the seamless reset...🤯 #shorts #oddlysatisfying #satisfyingvideo #3dloop #satisfying",
-   "views": 6216,
+   "title": "Mini Bricks Drop Near the Void — Can You Catch the Loop? 🧱🖤 #shorts",
+   "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "pureloopz",
-   "handle": "@pureloopz",
+   "channel": "Loop Verse ",
+   "handle": "@LoopVerse-Aj",
    "channel_id": "",
    "snippet": "",
-   "published": "2026-12-29T20:00:17+00:00",
    "channel_subs": null,
-   "age_h": 22.242030647777774,
-   "per_day": 6707,
+   "age_h": null,
+   "per_day": null,
    "tags": [
-    "#3dloop",
-    "#oddlysatisfying",
-    "#satisfying",
-    "#satisfyingvideo",
     "#shorts"
    ]
   },
@@ -187,120 +179,121 @@
    "tags": []
   },
   {
-   "id": "iahrWz1GnvA",
+   "id": "qz3WIICWrH0",
    "kind": "short",
-   "title": "What Does a Bouncing Square Sound Like? | Satisfying 3D Loop",
-   "views": 1304,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Loop Nectar",
-   "handle": "@LoopNectar",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-30T13:00:04+00:00",
-   "channel_subs": null,
-   "age_h": 5.2456417588888895,
-   "per_day": 5966,
-   "tags": []
-  },
-  {
-   "id": "CSM3V5tz6tQ",
-   "kind": "short",
-   "title": "Which cube feels the best? 🧊 #satisfying #perfectloop",
+   "title": "wait for the seamless reset...🤯 #shorts #oddlysatisfying #satisfyingvideo #3dloop #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Sprinkle Loop",
-   "handle": "@SprinkleLoop",
+   "channel": "pureloopz",
+   "handle": "@pureloopz",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3dloop",
+    "#oddlysatisfying",
+    "#satisfying",
+    "#satisfyingvideo",
+    "#shorts"
+   ]
+  },
+  {
+   "id": "qS_tusnYnQI",
+   "kind": "short",
+   "title": "Is this the most satisfying loop? 💎 #shorts #satisfying",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "JustSatisfying",
+   "handle": "@Satisfyra-yt",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#perfectloop",
-    "#satisfying"
+    "#satisfying",
+    "#shorts"
    ]
   },
   {
-   "id": "g6mbX2RVPdg",
+   "id": "BItxiLHQchg",
    "kind": "short",
-   "title": "Glass Infinity Loop Never Ends ♾️ #satisfying #3danimation #loop",
+   "title": "Oddly Satisfying Caledonite Crystal Portal — Which Ring Spins Fastest? | ASMR #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Gridly Loops Daily",
-   "handle": "@GridlyLoops",
+   "channel": "Impossible Loop Lab",
+   "handle": "@impossible_loop_lab",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "0ldah1XkA34",
+   "kind": "short",
+   "title": "Вы можете определить, где начинается зацикливание? 👀 #шорты #приятно #зацикливание",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "CurioShift",
+   "handle": "@CurioShiftStudio",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#зацикливание",
+    "#приятно",
+    "#шорты"
+   ]
+  },
+  {
+   "id": "pAb1bn1aSJY",
+   "kind": "short",
+   "title": "Is This Black Hole Getting DEEPER? 😵🖤 | Satisfying Infinite Loop #viral  #3danimation #loopvibes",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Loop Vibes",
+   "handle": "@LoopVibes-x5e",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
    "tags": [
     "#3danimation",
-    "#loop",
-    "#satisfying"
+    "#loopvibes",
+    "#viral"
    ]
   },
   {
-   "id": "UTu0Wrh8_1I",
+   "id": "stVV6yevgY4",
    "kind": "short",
-   "title": "Can You Catch Where This Neon Floor Starts Over? 💡 | Satisfying 3D Loop #oddlysatisfying",
+   "title": "Satisfying Brick Loop 🔴🔵 Zoom Into the Hole | Infinite Animation #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Pocket Chasm",
-   "handle": "@pocketchasm",
+   "channel": "Timer Zone",
+   "handle": "@Timer-Zone1",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#oddlysatisfying"
-   ]
-  },
-  {
-   "id": "dZb3hHeyq5s",
-   "kind": "short",
-   "title": "Metallic Silver & Gold Bricks Around the Void — Can You Catch the Loop? 🪙🩶 #shorts",
-   "views": 249026,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Loop Verse ",
-   "handle": "@LoopVerse-Aj",
-   "channel_id": "",
-   "snippet": "",
-   "published": "2026-12-30T12:00:10+00:00",
-   "channel_subs": null,
-   "age_h": 6.243975092222223,
-   "per_day": 957182,
    "tags": [
     "#shorts"
-   ]
-  },
-  {
-   "id": "lElvlmwsCCM",
-   "kind": "short",
-   "title": "Would you enter this dimension? 😵‍💫 #oddlysatisfying #satisfying #fractal #trippy #hypnotic",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Satisloop",
-   "handle": "@Satislooooop",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#fractal",
-    "#hypnotic",
-    "#oddlysatisfying",
-    "#satisfying",
-    "#trippy"
    ]
   },
   {
@@ -324,6 +317,46 @@
    ]
   },
   {
+   "id": "lElvlmwsCCM",
+   "kind": "short",
+   "title": "Would you enter this dimension? 😵‍💫 #oddlysatisfying #satisfying #fractal #trippy #hypnotic",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#fractal",
+    "#hypnotic",
+    "#oddlysatisfying",
+    "#satisfying",
+    "#trippy"
+   ]
+  },
+  {
+   "id": "vRJSOJ0Vf84",
+   "kind": "short",
+   "title": "Where Does This Loop Restart? 🧱 Satisfying Bricks #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
    "id": "XrqIf0SqEvE",
    "kind": "short",
    "title": "These Tiny Bricks Create the MOST Satisfying Infinite Loop 🤯",
@@ -340,9 +373,9 @@
    "tags": []
   },
   {
-   "id": "1OWffWtLQxU",
+   "id": "YJP05HVzzX4",
    "kind": "short",
-   "title": "Endless Terrazzo Tables Infinite Zoom Loop 🧩🧡✨ #satisfying #3danimation",
+   "title": "Blue, Purple, Pink… and the Hole Is Still There 💜 | Infinite 3D Loop #satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -354,33 +387,13 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#3danimation",
     "#satisfying"
    ]
   },
   {
-   "id": "jzuFo8p5cU0",
+   "id": "y_jAZ3Hr0Ho",
    "kind": "short",
-   "title": "Infinite Cube Layers 🧊✨ #loop #dice",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#dice",
-    "#loop"
-   ]
-  },
-  {
-   "id": "vRJSOJ0Vf84",
-   "kind": "short",
-   "title": "Where Does This Loop Restart? 🧱 Satisfying Bricks #shorts",
+   "title": "Can You Spot Where the Loop Ends? ♾️ #Shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -415,42 +428,6 @@
    ]
   },
   {
-   "id": "eK0EtbyJjxM",
-   "kind": "short",
-   "title": "Oddly Satisfying Sphene Tourbillon — Which Ring Hides the Seam? | ASMR #Shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
-   "id": "y_jAZ3Hr0Ho",
-   "kind": "short",
-   "title": "Can You Spot Where the Loop Ends? ♾️ #Shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
-  },
-  {
    "id": "HvI2s7HpoZk",
    "kind": "short",
    "title": "This Neon Ball Machine Never Stops 💜 # #oddlysatisfying #3danimation #loopx #asmrsounds #neon",
@@ -473,9 +450,9 @@
    ]
   },
   {
-   "id": "-d1G4vRyB9A",
+   "id": "ZSGzF6BJkIs",
    "kind": "short",
-   "title": "The Most Satisfying Loop You’ll See Today 🌈 #satisfying #loop #asmr",
+   "title": "This Loop Never Ends And You Can't Find The Cut 🔁 #satisfying #perfectloop #simulation #asmr",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -488,8 +465,31 @@
    "per_day": null,
    "tags": [
     "#asmr",
-    "#loop",
-    "#satisfying"
+    "#perfectloop",
+    "#satisfying",
+    "#simulation"
+   ]
+  },
+  {
+   "id": "VKFFuXhkPR4",
+   "kind": "short",
+   "title": "Watch till the end… can you spot the loop? 🔄✨#InfiniteLoop #Visuals #Satisfying #3DArt #Shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3dart",
+    "#infiniteloop",
+    "#satisfying",
+    "#shorts",
+    "#visuals"
    ]
   }
  ]
