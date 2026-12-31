@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 3: переписка №96 uz_xotin_olivye https://youtube.com/shorts/nuwUdyZmMUU, за 45 с
+ВЫЛОЖЕНО 2026-12-31 слот 4: переписка №97 uz_guruh_31 https://youtube.com/shorts/b9t6NueddKU, за 44 с
 
 {
- "title": "Xotinim: «5 kilo kartoshka oling» 🤣 Переписка с женой #shorts",
- "description": "Qahramon: Jasur · Герой: Жасур\n\nXotinim bilan yozishma 🙂\n\n— Olivye uchun 5 kilo kartoshka oling\n— 5 kilo?! 👀\n— Mehmonlar koʻp keladi\n— Qancha mehmon?\n— Sizning qarindoshlaringiz 🙂\n— Unda 10 kilo olaman 😅\n\nПереписка (перевод):\n— Купи 5 кило картошки для оливье\n— 5 кило?! 👀\n— Гостей много придёт\n— Сколько гостей?\n— Твои родственники 🙂\n— Тогда возьму 10 кило 😅\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Soat 12 da hamma uyda boʻlsin» — Oila guruhi 🤣 Семейный чат #shorts",
+ "description": "Oila guruhi 🙂\n\nOyim: Soat 12 da hamma uyda boʻlsin!\nAkam: Men 12:05 da kelaman\nOyim: Nimaga?\nAkam: Soat 12 gacha taksi ikki baravar qimmat 😅\nDadam: Men olib ketaman\nAkam: Dada, mashinada benzin yoʻq\nDadam: Unda piyoda kel 🙂\n\nПереписка (перевод):\nМама: — В 12 все должны быть дома!\nБрат: — Я приду в 12:05\nМама: — Почему?\nБрат: — До 12 такси в два раза дороже 😅\nПапа: — Я тебя заберу\nБрат: — Пап, в машине нет бензина\nПапа: — Тогда приходи пешком 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:40 режим publish, событие workflow_dispatch
-19:35:41 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:01 комментарии: роликов просмотрено: 15, комментариев: 51
-19:36:01 комментариев новых: 4, просьб: 0
-19:36:04   переписка uz_xotin_olivye: 6 сообщений, ролик 14.8 с
-19:36:23 переписка uz_xotin_olivye отрендерена за 22 с
-19:36:23 переписка №96: uz_xotin_olivye (chat/uz_xotin_olivye.mp4, 1.0 МБ)
-19:36:25 YouTube: https://youtube.com/shorts/nuwUdyZmMUU
-19:36:26 в плейлисте
-19:36:26 статус: public uploaded
+09:35:33 режим publish, событие workflow_dispatch
+09:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:50 комментарии: роликов просмотрено: 15, комментариев: 47
+09:35:50 комментариев новых: 6, просьб: 0
+09:35:53   переписка uz_guruh_31: 7 сообщений, ролик 18.9 с
+09:36:14 переписка uz_guruh_31 отрендерена за 24 с
+09:36:14 переписка №97: uz_guruh_31 (chat/uz_guruh_31.mp4, 3.0 МБ)
+09:36:15 YouTube: https://youtube.com/shorts/b9t6NueddKU
+09:36:16 в плейлисте
+09:36:16 статус: public uploaded

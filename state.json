@@ -2895,6 +2895,16 @@
    "link": "https://youtube.com/shorts/nuwUdyZmMUU",
    "title": "Xotinim: «5 kilo kartoshka oling» 🤣 Переписка с женой #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 4,
+   "league": "chat",
+   "no": 97,
+   "final": false,
+   "link": "https://youtube.com/shorts/b9t6NueddKU",
+   "title": "«Soat 12 da hamma uyda boʻlsin» — Oila guruhi 🤣 Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3653,7 +3663,13 @@
   "Ugy2izO6GRca2BNN2Tp4AaABAg",
   "UgzxU9GNoQAFFc4NMJp4AaABAg",
   "Ugxk1TGA4smyEjLzZu14AaABAg",
-  "UgzmvlM5p48TxOHp7Tp4AaABAg"
+  "UgzmvlM5p48TxOHp7Tp4AaABAg",
+  "UgxTUeuMUiAZxkMrORF4AaABAg",
+  "UgyxlkUG6IHzyW2eRsV4AaABAg",
+  "UgzPGWrZWrET_HPYkMV4AaABAg",
+  "UgzrTYSZIQLKkggbxEh4AaABAg",
+  "UgyfgKiyGbF-EQwp6dB4AaABAg",
+  "UgwkR_QFXLO0ls7gcXt4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4431,7 +4447,8 @@
   "uz_guruh_menyu",
   "uz_qoshni_parma",
   "uz_s_kosa_2",
-  "uz_xotin_olivye"
+  "uz_xotin_olivye",
+  "uz_guruh_31"
  ],
  "long_done": [
   "toy_1"
