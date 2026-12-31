@@ -31,7 +31,8 @@
   "tj_ocha_soli_nav",
   "tj_group_gol",
   "tj_hushdoman_furudgoh",
-  "tj_taxi"
+  "tj_taxi",
+  "tj_ocha_dada"
  ],
  "history": [
   {
@@ -353,6 +354,16 @@
    "title": "Таксӣ: «Дар назди хонаатон» 😠 Чат бо таксист #shorts",
    "pl": true,
    "at": "2026-12-30 17:20 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 1,
+   "key": "tj_ocha_dada",
+   "no": 33,
+   "link": "https://youtube.com/shorts/Qb4GGRn1GP8",
+   "title": "Очаҷон: «Ба падарат гӯй…» 😅 Чат бо модар #shorts",
+   "pl": true,
+   "at": "2026-12-31 10:21 МСК"
   }
  ]
 }
