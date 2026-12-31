@@ -47,3 +47,4 @@
 | 2026-12-30 | 3 | №47 | kg_dos_31 | https://youtube.com/shorts/KlkbcqYFnF8 | public |
 | 2026-12-31 | 1 | №48 | kg_chapa_podarok | https://youtube.com/shorts/eA_HHe0FWyQ | public |
 | 2026-12-31 | 2 | №49 | kg_ayal_kurtka | https://youtube.com/shorts/YEU6CLnmczM | public |
+| 2026-12-31 | 3 | №50 | kg_ini_oyun | https://youtube.com/shorts/KuuRSoMwNto | public |

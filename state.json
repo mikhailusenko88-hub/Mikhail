@@ -489,6 +489,16 @@
    "title": "Аялым: «Куртканы кийдиңби?» 😅 Жазышуу · Переписка с женой #shorts",
    "pl": true,
    "at": "2026-12-31 13:21 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 3,
+   "key": "kg_ini_oyun",
+   "no": 50,
+   "link": "https://youtube.com/shorts/KuuRSoMwNto",
+   "title": "Иним: «Байке, ноутбукуңду бересиңби?» 😂 Жазышуу · Переписка с братом #shorts",
+   "pl": true,
+   "at": "2026-12-31 16:21 МСК"
   }
  ],
  "chat_done": [
@@ -540,6 +550,7 @@
   "kg_ata_tilek",
   "kg_dos_31",
   "kg_chapa_podarok",
-  "kg_ayal_kurtka"
+  "kg_ayal_kurtka",
+  "kg_ini_oyun"
  ]
 }
