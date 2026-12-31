@@ -32,7 +32,8 @@
   "tr_g_dede_arama",
   "tr_g_nisan",
   "tr_grup_piyango",
-  "tr_g_halam_maas"
+  "tr_g_halam_maas",
+  "tr_g_liste"
  ],
  "history": [
   {
@@ -364,6 +365,16 @@
    "title": "Halam aile grubunda herkesin maaşını sordu 😳 #shorts",
    "pl": true,
    "at": "2026-12-30 20:21 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 1,
+   "key": "tr_g_liste",
+   "no": 34,
+   "link": "https://youtube.com/shorts/j5UcYqGRVU4",
+   "title": "Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳 #shorts",
+   "pl": true,
+   "at": "2026-12-31 12:21 МСК"
   }
  ]
 }

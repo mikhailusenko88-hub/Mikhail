@@ -31,3 +31,4 @@
 | 2026-12-30 | 1 | №31 | tr_g_nisan | https://youtube.com/shorts/iDKOPRZQGWM | public |
 | 2026-12-30 | 2 | №32 | tr_grup_piyango | https://youtube.com/shorts/ED55PYPvw_Q | public |
 | 2026-12-30 | 3 | №33 | tr_g_halam_maas | https://youtube.com/shorts/axeBQyWSHzU | public |
+| 2026-12-31 | 1 | №34 | tr_g_liste | https://youtube.com/shorts/j5UcYqGRVU4 | public |

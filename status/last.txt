@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-30 слот 3: переписка №33 tr_g_halam_maas https://youtube.com/shorts/axeBQyWSHzU, за 40 с
+ВЫЛОЖЕНО 2026-12-31 слот 1: переписка №34 tr_g_liste https://youtube.com/shorts/j5UcYqGRVU4, за 41 с
 
 {
- "title": "Halam aile grubunda herkesin maaşını sordu 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nHalam: Çocuklar, herkes maaşını yazsın bakayım\nEmre: Hala neden? 😅\nHalam: Sorma, yaz\nAblam: Hala ayıp ama…\nCan: Ben öğrenciyim, maaşım yok 🙂\nHalam: Yılbaşı harçlığını maaşa göre dağıtacağım. Az kazanana çok\nEmre: Hala ben geçen hafta işten çıktım 😅\nAblam: Ben de 3 aydır maaş alamıyorum\nBabam: Benim emekli maaşım 5 lira\nHalam: Tamam, o zaman harçlık Can'a 👌\nCan: Teşekkürler hala 😍\n\nKim güldü? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nAnnem: Yılbaşı listesi: herkes ne getireceğini yazsın\nAblam: Ben pasta 🎂\nCan: Ben… müzik 🙂\nBabam: Ben kendimi getiriyorum\nAnnem: Emre?\nEmre: Zeynep sarma yapar, 3 tepsi. Bir de börek 👌\nZeynep: Ben buradayım Emre 😠\nEmre: Aşkım grupta olduğunu bilmiyordum 😅\nAnnem: Zeynep kızım sen yorulma, sarmayı Emre yapsın\nBabaannem: Emre sarma yapınca haber verin, videoya çekeceğim 😂\n\nKimi hatırladınız? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:25 режим publish, событие schedule
-20:20:25 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:27   переписка tr_g_halam_maas: 11 сообщений, ролик 30.6 с
-20:21:01 переписка №33 tr_g_halam_maas отрендерена за 36 с (3.0 МБ)
-20:21:03 YouTube: https://youtube.com/shorts/axeBQyWSHzU
-20:21:04 в плейлисте
-20:21:04 статус: public uploaded
+12:20:35 режим publish, событие workflow_dispatch
+12:20:35 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:39   переписка tr_g_liste: 10 сообщений, ролик 29.2 с
+12:21:13 переписка №34 tr_g_liste отрендерена за 38 с (3.0 МБ)
+12:21:14 YouTube: https://youtube.com/shorts/j5UcYqGRVU4
+12:21:15 в плейлисте
+12:21:16 статус: public uploaded
