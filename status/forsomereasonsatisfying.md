@@ -1,17 +1,28 @@
 # For Some Reason Satisfying  (@forsomereasonsatisfying)
-Проверено: 2026-12-31 06:15 UTC
+Проверено: 2026-12-31 18:14 UTC
 
 - Страница канала: HTTP 200; ID: UC3wi2Dc-LXIn8d_4x13U9lw
-- RSS: попыток 5, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
-
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 2 шт., HTTP 200
-- 10 дн. назад · ? ·  · Satisfying Puzzle Cube Collisions 2: 4 to 3,000 Cubes 🧩 Relaxing Towers, Blocks and Spirals · zlAmzUFhlTo
-- 13 дн. назад · ? ·  · Satisfying Puzzle Cube Collisions: 1 to 2,000 Cubes 🧩 Relaxing 10 Minutes Before Sleep · ghTj51XirR8
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-31 15:00 · 240 просм. · Satisfying Candy Cubes Ep 1: Never Stop Fitting Perfect Loop 🍬 Which one is tastiest? #satisfying · q6phhuX_YR4
+- 2026-12-31 09:00 · 341 просм. · Satisfying Black Hole Bricks Ep 4: 80 Bricks, 80 Clicks Perfect Loop 🧱 Spot the gap? #satisfying · UsXnFFM0dM0
+- 2026-12-30 22:00 · 50824 просм. · Satisfying Black Hole Bricks Ep 3: Bricks Fill the Void Perfect Loop 🧱 Spot the loop? #satisfying · dJF6hRlRoBM
+- 2026-12-30 16:00 · 19119 просм. · Satisfying Christmas Ep 10: Tree Puzzle Perfect Loop 🎄 Does the star fit? #satisfying #3danimation · gRz3A8dWHM4
+- 2026-12-30 09:00 · 896 просм. · 120 Tables Perfect Loop 🪑 How deep does it go? | Table Fill Ep 1 #satisfying #3danimation · 5xOE53i-yTM
+- 2026-12-29 23:53 · 1351 просм. · Satisfying Domino Dice Ep 19: Orange iPhone Wave Road Perfect Loop 🧡 Where does it end? #satisfying · DwAAFDvlkcY
+- 2026-12-29 22:00 · 687 просм. · Satisfying Dice Shatter Ep 12: Chrome Eggs Smash Perfect Loop 🥚 Which egg broke best? #satisfying · igUuZSsWrgs
+- 2026-12-29 17:11 · 13615 просм. · Satisfying Domino Dice Ep 18: Orange iPhone Stairs Perfect Loop 📱 Where does it end? #satisfying · C2WoCA76yvU
+- 2026-12-29 15:00 · 1365 просм. · Satisfying Dice Creatures Ep 9: New Year Party Hats Perfect Loop 🎉 Who pops out? #satisfying · b4B4sbM3Hmo
+- 2026-12-29 09:00 · 26317 просм. · Satisfying Black Hole Bricks Ep 2: Bricks Bounce Twice Perfect Loop 🧱 Spot the loop? #satisfying · T2J9zJkG1gU
+- 2026-12-28 23:00 · 53998 просм. · Satisfying Domino Dice Ep 17: 10 Rainbow Giants Perfect Loop 🌈 Where does it end? #satisfying · oef6s1lLkXE
+- 2026-12-28 16:00 · 42888 просм. · Satisfying Egg Friends Ep 1: Giant Egg Cracks Open Perfect Loop 🥚 What's inside? #satisfying · bt6szEBR1-Y
+- 2026-12-28 09:00 · 114155 просм. · Satisfying Christmas Ep 9: Endless Toy Brick Zoom Perfect Loop 🎄 Spot the loop? #satisfying · EpTPDAVudeg
+- 2026-12-27 23:00 · 55862 просм. · Satisfying Lipsticks Ep 1: 10,800 Lipsticks Vanish Perfect Loop 💄 Where did they go? #satisfying · mO_UPkYqxjQ
+- 2026-12-27 15:00 · 69972 просм. · Satisfying Tiny To Giant Ep 1: Orange Phone Domino Effect 📱 How big is the last one? #satisfying · RmuqH-P5Xck
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Satisfying Candy Cubes Ep 1: Never Stop Fitting Perfect Loop 🍬 Which one is tastiest? #satisfying · q6phhuX_YR4
+- ? · Satisfying Black Hole Bricks Ep 4: 80 Bricks, 80 Clicks Perfect Loop 🧱 Spot the gap? #satisfying · UsXnFFM0dM0
 - ? · Satisfying Black Hole Bricks Ep 3: Bricks Fill the Void Perfect Loop 🧱 Spot the loop? #satisfying · dJF6hRlRoBM
 - ? · Satisfying Christmas Ep 10: Tree Puzzle Perfect Loop 🎄 Does the star fit? #satisfying #3danimation · gRz3A8dWHM4
 - ? · 120 Tables Perfect Loop 🪑 How deep does it go? | Table Fill Ep 1 #satisfying #3danimation · 5xOE53i-yTM
@@ -40,5 +51,3 @@
 - ? · Hexagon Perfect Loop ⬢ How deep does it go? | Hex Layers Ep 1 #satisfying #3danimation · xaqqOnaYROg
 - ? · 360 Glass Dice Perfect Loop 🎲 How deep does it go? | Dice Spiral Ep 19 #satisfying #3danimation · khFjHTtWdyQ
 - ? · Satisfying Glass Brick Fill Ep 1: 80 Green Glass Bricks Perfect Loop 🧱 Will it fill up? #satisfying · 4PiQOu3D05I
-- ? · Satisfying Card Dominoes Ep 2: From 3 Cards to 100 🃏 Does every row make it? #satisfying #dominoes · -9hpH2weMiw
-- ? · Glass Dice Perfect Loop 🎲 Will it fit? | Dice Trench Ep 1 #satisfying #3danimation · LTXHqnT6gP4
