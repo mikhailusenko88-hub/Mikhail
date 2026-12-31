@@ -1341,7 +1341,7 @@ chat("en_q_library", "Mom", "M", "mom", "'I'm at the library' — the library cl
 chat("en_q_homework_done", "Dad", "D", "dad", "'Homework's done' — Dad checked the school portal 😂", """
 > Dad can I play now? Homework's done
 < All of it?
-> Every single page :sunglasses:
+> Every single page :smile:
 < The portal says you have 3 missing assignments
 < Since Monday
 """, hook="I told Dad my homework was done…")
@@ -1388,7 +1388,7 @@ chat("en_q_grandma_money", "Grandma", "G", "grandma", "Grandma sent $20 for my b
 <Grandma> Did you get my card, sweetie? $20 inside :heart:
 > Yes! Thank you Grandma!!
 <Grandma> Spend it on books
-> Of course :innocent:
+> Of course :smile:
 <Grandma> Your mother says you bought a game. I'm in the family group, dear
 """, hook="Grandma sent me $20 for books…")
 
@@ -1401,7 +1401,7 @@ chat("en_q_fever", "Mom", "M", "mom", "'I have a fever' — the thermometer was 
 
 chat("en_q_curfew_11", "Dad", "D", "dad", "'Home at 11 like you said' — the doorbell camera disagrees 💀", """
 < What time did you get home last night?
-> 11 like you said :innocent:
+> 11 like you said :smile:
 < The doorbell camera says 1:47
 > The camera is in a different time zone
 """, hook="Dad asked what time I got home…")
@@ -1503,7 +1503,7 @@ chat("en_q_birthday_cake", "Mom", "M", "mom", "'I didn't touch the birthday cake
 
 chat("en_q_wifi_off", "Mom", "M", "mom", "Mom turned off the Wi-Fi… and caught me in 1 second 😂", """
 < Are you sleeping?
-> Yes goodnight Mom :sleeping:
+> Yes goodnight Mom :heart:
 < I just turned off the Wi-Fi
 < And you texted me "MOM THE WIFI IS DOWN"
 """, hook="Mom asked if I was sleeping…")
@@ -1801,7 +1801,7 @@ chat("en_q_missed_call", "Dad", "D", "dad", "'I called you back!' — Dad checke
 
 chat("en_q_science_project", "Mom", "M", "mom", "'I built my science project myself' — the teacher knew 💀", """
 < The teacher loved your volcano!
-> I built it myself :sunglasses:
+> I built it myself :smile:
 < She asked why it has a "Made in China" sticker
 """, hook="I told Mom I built my science project…")
 
@@ -1842,7 +1842,7 @@ chat("en_q_permission_slip", "Mom", "M", "mom", "'You signed the trip slip!' —
 """, hook="I thanked Mom for signing my trip slip…")
 
 chat("en_q_burnt_pan", "Dad", "D", "dad", "'I made dinner!' — the smoke alarm had a different story 😂", """
-> Made dinner for everyone! :chef:
+> Made dinner for everyone! :smile:
 < Is that why the neighbor called the fire department?
 > It's a smoky recipe
 """, hook="I made dinner while my parents were out…")
