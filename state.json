@@ -34,7 +34,8 @@
   "tr_grup_piyango",
   "tr_g_halam_maas",
   "tr_g_liste",
-  "tr_grup_yilbasi_kim"
+  "tr_grup_yilbasi_kim",
+  "tr_dede_yilbasi"
  ],
  "history": [
   {
@@ -386,6 +387,16 @@
    "title": "Aile grubu: «Yılbaşı kimde?» 🎄 Aile Grubu Mesajları #shorts",
    "pl": true,
    "at": "2026-12-31 17:21 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 3,
+   "key": "tr_dede_yilbasi",
+   "no": 36,
+   "link": "https://youtube.com/shorts/rvWjOWSoBzI",
+   "title": "Dedem: «Yeni yılın kutlu olsun!» 🎄 Dedemle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2026-12-31 20:21 МСК"
   }
  ]
 }
