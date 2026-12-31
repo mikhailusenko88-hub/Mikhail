@@ -2905,6 +2905,16 @@
    "link": "https://youtube.com/shorts/b9t6NueddKU",
    "title": "«Soat 12 da hamma uyda boʻlsin» — Oila guruhi 🤣 Семейный чат #shorts",
    "pl": true
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 1,
+   "league": "chat",
+   "no": 98,
+   "final": false,
+   "link": "https://youtube.com/shorts/66JzeBlwFik",
+   "title": "Buvijon: «Halim shoshilishni yoqtirmaydi» 🙈 Переписка с бабушкой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3669,7 +3679,9 @@
   "UgzPGWrZWrET_HPYkMV4AaABAg",
   "UgzrTYSZIQLKkggbxEh4AaABAg",
   "UgyfgKiyGbF-EQwp6dB4AaABAg",
-  "UgwkR_QFXLO0ls7gcXt4AaABAg"
+  "UgwkR_QFXLO0ls7gcXt4AaABAg",
+  "UgymvrqO7lUWWfsYD5d4AaABAg",
+  "Ugx6M5-y9l8aGyxGmB14AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4448,7 +4460,8 @@
   "uz_qoshni_parma",
   "uz_s_kosa_2",
   "uz_xotin_olivye",
-  "uz_guruh_31"
+  "uz_guruh_31",
+  "uz_buvi_halim"
  ],
  "long_done": [
   "toy_1"

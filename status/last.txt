@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 4: переписка №97 uz_guruh_31 https://youtube.com/shorts/b9t6NueddKU, за 44 с
+ВЫЛОЖЕНО 2026-12-31 слот 1: переписка №98 uz_buvi_halim https://youtube.com/shorts/66JzeBlwFik, за 48 с
 
 {
- "title": "«Soat 12 da hamma uyda boʻlsin» — Oila guruhi 🤣 Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nOyim: Soat 12 da hamma uyda boʻlsin!\nAkam: Men 12:05 da kelaman\nOyim: Nimaga?\nAkam: Soat 12 gacha taksi ikki baravar qimmat 😅\nDadam: Men olib ketaman\nAkam: Dada, mashinada benzin yoʻq\nDadam: Unda piyoda kel 🙂\n\nПереписка (перевод):\nМама: — В 12 все должны быть дома!\nБрат: — Я приду в 12:05\nМама: — Почему?\nБрат: — До 12 такси в два раза дороже 😅\nПапа: — Я тебя заберу\nБрат: — Пап, в машине нет бензина\nПапа: — Тогда приходи пешком 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Buvijon: «Halim shoshilishni yoqtirmaydi» 🙈 Переписка с бабушкой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Kecha tun boʻyi halim qaynatdim\n— Buvi, nega tun boʻyi?\n— Halim shoshilishni yoqtirmaydi\n— Men ham 🙂 Ertalab kelaman\n— Ertalab soat 7 da kel. Keyin qolmaydi\n— Kimga ketadi?\n— Butun mahallaga 😂\n\nПереписка (перевод):\n— Вчера всю ночь варила халим\n— Бабуль, почему всю ночь?\n— Халим не любит спешки\n— Я тоже 🙂 Утром приду\n— Приходи утром в 7. Потом не останется\n— А кому уйдёт?\n— Всей махалле 😆\n\nKimni eslatdi? Izohlarda yozing 👇 · Кого вам это напомнило? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:33 режим publish, событие workflow_dispatch
-09:35:33 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:50 комментарии: роликов просмотрено: 15, комментариев: 47
-09:35:50 комментариев новых: 6, просьб: 0
-09:35:53   переписка uz_guruh_31: 7 сообщений, ролик 18.9 с
-09:36:14 переписка uz_guruh_31 отрендерена за 24 с
-09:36:14 переписка №97: uz_guruh_31 (chat/uz_guruh_31.mp4, 3.0 МБ)
-09:36:15 YouTube: https://youtube.com/shorts/b9t6NueddKU
-09:36:16 в плейлисте
-09:36:16 статус: public uploaded
+13:35:42 режим publish, событие workflow_dispatch
+13:35:42 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:35:59 комментарии: роликов просмотрено: 15, комментариев: 44
+13:35:59 комментариев новых: 2, просьб: 0
+13:36:02   переписка uz_buvi_halim: 7 сообщений, ролик 18.1 с
+13:36:27 переписка uz_buvi_halim отрендерена за 27 с
+13:36:27 переписка №98: uz_buvi_halim (chat/uz_buvi_halim.mp4, 4.6 МБ)
+13:36:28 YouTube: https://youtube.com/shorts/66JzeBlwFik
+13:36:29 в плейлисте
+13:36:30 статус: public uploaded
