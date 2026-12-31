@@ -1,3 +1,29 @@
+# IndexNow — 2026-12-31 09:31 UTC, коммит e6dad86
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (21) из 26 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/p/a130/
+  https://nashdekor.ru/p/a150/
+  https://nashdekor.ru/p/a156/
+  https://nashdekor.ru/p/a157-2/
+  https://nashdekor.ru/p/a157/
+  https://nashdekor.ru/p/a165/
+  https://nashdekor.ru/p/a301/
+  https://nashdekor.ru/p/a35/
+  https://nashdekor.ru/p/a354/
+  https://nashdekor.ru/p/a400/
+  https://nashdekor.ru/p/a601/
+  https://nashdekor.ru/p/a602/
+  https://nashdekor.ru/p/a605/
+  https://nashdekor.ru/p/a608/
+  https://nashdekor.ru/p/a611-2/
+  … и ещё 6
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-30 09:31 UTC, коммит 99e3b48
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 4 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -484,20 +510,3 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (0) из 2 изменённых файлов; без изменений по сути (только ?v=): 0
 - отправлять нечего (изменились не страницы)
-
----
-
-# IndexNow — 2026-12-18 09:49 UTC, коммит 2500562
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (7) из 11 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
-  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
-  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
-  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
-  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
-  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
