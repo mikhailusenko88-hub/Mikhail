@@ -1327,3 +1327,660 @@ while _old or _new:                       # новая, старая семей�
 ORDER = DONE_1812 + _rest
 assert len(ORDER) == len(set(ORDER)) and all(k in CHATS for k in ORDER), "очередь 18.12"
 assert set(CHATS) == set(ORDER), "история не в очереди: " + ", ".join(sorted(set(CHATS) - set(ORDER)))
+
+# ───────── 31.12.2026 (Михаил: «пополни на 30 дней»; разбор: лучше всех — «ребёнок врёт, родитель ловит одной
+# деталью»: «Bro Got 95» 10K, «Studying at Emma's» 3,4K, «$50 for lunch» 2,7K, «Already sleeping» 2,6K).
+# +90 таких историй, 4–6 сообщений, развязка — одна понятная деталь. Без брендов магазинов, банков и доставки.
+chat("en_q_library", "Mom", "M", "mom", "'I'm at the library' — the library closed 2 hours ago 💀", """
+> Mom I'm at the library, home by 9
+< Which library?
+> The big one downtown
+< It closed at 6. I'm standing in front of it
+""", hook="I told Mom I'm at the library…")
+
+chat("en_q_homework_done", "Dad", "D", "dad", "'Homework's done' — Dad checked the school portal 😂", """
+> Dad can I play now? Homework's done
+< All of it?
+> Every single page :sunglasses:
+< The portal says you have 3 missing assignments
+< Since Monday
+""", hook="I told Dad my homework was done…")
+
+chat("en_q_brushed", "Mom", "M", "mom", "'I brushed my teeth' — the toothbrush was dry 💀", """
+< Did you brush your teeth?
+> Yes, 2 whole minutes :smile:
+< Your toothbrush is dry
+> I brushed… very carefully
+< Go. Now.
+""", hook="Mom asked if I brushed my teeth…")
+
+chat("en_q_bus", "Mom", "M", "mom", "'Missed the bus, can you drive me?' — Mom was ON the bus 😳", """
+> Mom I missed the bus 😭 can you drive me?
+< Which bus?
+> The 7:15
+< I'm on the 7:15. Going to the dentist
+< You're not on it
+""", hook="I told Mom I missed the bus…")
+
+chat("en_q_cookie_jar", "Family Group", "F", "group", "Who ate the last cookies? The jar had a camera 😂", """
+<Mom> Who ate the cookies I baked for the school sale?
+<Bro> Not me
+> I was asleep
+<Mom> I put the baby monitor in the kitchen
+<Mom> You both waved at it
+""", hook="Mom's cookies disappeared overnight…")
+
+chat("en_q_room_clean", "Mom", "M", "mom", "'My room is spotless' — Mom asked about the cups 💀", """
+> Room is clean!! Can I go out?
+< Great. Where did you put the 4 cups from your desk?
+> In the dishwasher
+< I'm standing at the dishwasher. It's empty
+""", hook="I told Mom my room is clean…")
+
+chat("en_q_practice", "Dad", "D", "dad", "'Piano practice: 1 hour' — the neighbors heard nothing 😂", """
+> Practiced piano for 1 hour 🎹
+< Really? Mrs. Parker next door says it was quiet all day
+> I played very softly
+< The piano is unplugged
+""", hook="I told Dad I practiced piano for an hour…")
+
+chat("en_q_grandma_money", "Grandma", "G", "grandma", "Grandma sent $20 for my birthday… Mom saw it first 💀", """
+<Grandma> Did you get my card, sweetie? $20 inside :heart:
+> Yes! Thank you Grandma!!
+<Grandma> Spend it on books
+> Of course :innocent:
+<Grandma> Your mother says you bought a game. I'm in the family group, dear
+""", hook="Grandma sent me $20 for books…")
+
+chat("en_q_fever", "Mom", "M", "mom", "'I have a fever' — the thermometer was in my tea 😂", """
+> Mom I have a fever. 104! Can I stay home?
+< 104??
+> Yeah it's really bad
+< Why is the thermometer wet and smells like lemon tea?
+""", hook="I told Mom I have a fever…")
+
+chat("en_q_curfew_11", "Dad", "D", "dad", "'Home at 11 like you said' — the doorbell camera disagrees 💀", """
+< What time did you get home last night?
+> 11 like you said :innocent:
+< The doorbell camera says 1:47
+> The camera is in a different time zone
+""", hook="Dad asked what time I got home…")
+
+chat("en_q_phone_dead", "Mom", "M", "mom", "'My phone died, that's why I didn't answer' 💀", """
+< Why didn't you answer my 6 calls?
+> My phone died sorry!!
+< You posted a video 5 minutes ago
+> It died right after
+""", hook="Mom called me 6 times…")
+
+chat("en_q_dog_ate", "Dad", "D", "dad", "'The dog ate my homework' — we don't have a dog 😂", """
+> Dad please tell my teacher the dog ate my homework
+< What dog?
+> …the neighbors' dog
+< It's a cat. And it's 19 years old
+""", hook="I asked Dad to back up my excuse…")
+
+chat("en_q_sister_shirt", "Sister", "S", "sister", "'I didn't take your hoodie' — I was wearing it in my story 💀", """
+<Sister> Did you take my grey hoodie?
+> No why would I
+<Sister> You're wearing it in your story
+> That's a different grey hoodie
+<Sister> It has my name on the sleeve
+""", hook="My sister asked about her hoodie…")
+
+chat("en_q_vegetables", "Mom", "M", "mom", "'I ate all my broccoli' — the plant disagreed 😂", """
+> Ate all my broccoli!!
+< Great! Then why is there broccoli in my plant pot?
+> Plants need vegetables too
+""", hook="I told Mom I ate all my broccoli…")
+
+chat("en_q_test_signed", "Mom", "M", "mom", "Teacher texted Mom to thank her for signing my test 😳", """
+<Mom> Your teacher thanked me for signing your test
+> Oh yeah you signed it last night
+<Mom> I was at work last night
+<Mom> And I don't spell my name with a heart
+""", hook="My teacher texted Mom…")
+
+chat("en_q_sleepover_where", "Mom", "M", "mom", "'Sleeping over at Jake's' — Jake's mom texted MY mom 💀", """
+> Mom I'm sleeping over at Jake's
+< Ok have fun
+< Jake's mom just asked if Jake can sleep over at OUR house
+> …
+< Where are you both?
+""", hook="I told Mom I'm sleeping over at Jake's…")
+
+chat("en_q_gaming", "Dad", "D", "dad", "'I only played 30 minutes' — the console has a timer 😂", """
+< How long did you play today?
+> Like 30 minutes max
+< The console says 5 hours 12 minutes
+> That's the console's opinion
+""", hook="Dad asked how long I played…")
+
+chat("en_q_snack_money", "Dad", "D", "dad", "Dad sent $10 for a healthy snack… then the receipt came 💀", """
+> Dad can I have $10 for a healthy snack?
+< Sure. Sent
+> Thanks!!
+< The bank says: candy store, 2 minutes ago
+> Candy is made of sugar. Sugar is a plant
+""", hook="Dad sent me $10 for a healthy snack…")
+
+chat("en_q_haircut", "Mom", "M", "mom", "Little brother 'didn't touch the scissors' 😳", """
+< Who cut your brother's hair?
+> Not me
+< He says you did
+> He's 5, he lies
+< He has half a haircut and you have the scissors in your pocket
+""", hook="Someone cut my little brother's hair…")
+
+chat("en_q_shower", "Mom", "M", "mom", "'I took a shower' — the towel was still folded 💀", """
+< Did you shower?
+> Yep, 15 minutes
+< Your towel is still folded
+> I air dried
+< It's January
+""", hook="Mom asked if I showered…")
+
+chat("en_q_detention", "Dad", "D", "dad", "'Staying late for a school club' — the club was detention 😂", """
+> Dad I'm staying late at school for a club
+< Which club?
+> Uh… the quiet club
+< The school called. Detention ends at 4
+""", hook="I told Dad I'm staying late for a club…")
+
+chat("en_q_car_scratch", "Dad", "D", "dad", "Who scratched Dad's car? The answer was in the driveway 😳", """
+<Dad> Who scratched my car?
+> Not me, I was home all day
+<Dad> Your bike is still stuck to the door
+""", hook="Someone scratched Dad's car…")
+
+chat("en_q_birthday_cake", "Mom", "M", "mom", "'I didn't touch the birthday cake' — the cake had a fingerprint 💀", """
+< Someone ate a corner of the birthday cake
+> Wasn't me
+< It has a tiny hand print in the frosting
+> Could be anyone with tiny hands
+< You have chocolate on your sleeve
+""", hook="A corner of the birthday cake was missing…")
+
+chat("en_q_wifi_off", "Mom", "M", "mom", "Mom turned off the Wi-Fi… and caught me in 1 second 😂", """
+< Are you sleeping?
+> Yes goodnight Mom :sleeping:
+< I just turned off the Wi-Fi
+< And you texted me "MOM THE WIFI IS DOWN"
+""", hook="Mom asked if I was sleeping…")
+
+chat("en_q_grades_hidden", "Dad", "D", "dad", "'Report cards come next week' — Dad got the email today 💀", """
+< When do report cards come out?
+> Next week I think
+< Funny. I got an email with yours today
+> Is there a C in it
+< There are 3
+""", hook="Dad asked about report cards…")
+
+chat("en_q_lunch_money", "Mom", "M", "mom", "'School lunch costs $15 now' — Mom works at the school 😂", """
+> Mom lunch is $15 now
+< Since when?
+> Since today. Inflation
+< I work in the cafeteria. It's $3
+""", hook="I told Mom school lunch costs $15…")
+
+chat("en_q_grandpa_selfie", "Grandpa", "G", "grandpa", "Grandpa tried to send a selfie… he sent 47 😂", """
+<Grandpa> Sending you a photo of me
+<Grandpa> [photo]
+<Grandpa> [photo]
+<Grandpa> [photo]
+> Grandpa you sent 47 photos
+<Grandpa> I was holding the button
+""", hook="Grandpa learned how to take a selfie…")
+
+chat("en_q_fake_sick_game", "Mom", "M", "mom", "Too sick for school… but not for the game 💀", """
+> Mom can't go to school, stomach hurts
+< Ok stay in bed
+< Btw Dad got tickets for the game tonight
+> I feel amazing
+< Then get to school :smile:
+""", hook="I told Mom my stomach hurts…")
+
+chat("en_q_late_movie", "Dad", "D", "dad", "'The movie ended late' — Dad knows how long movies are 😂", """
+> Sorry late! The movie was really long
+< Which movie?
+> The new superhero one
+< It's 2 hours. You've been gone 6
+""", hook="I came home late from the movies…")
+
+chat("en_q_location_school", "Mom", "M", "mom", "'I'm in class' — location says the mall 💀", """
+< Where are you?
+> In math class
+< Your location says the mall
+> We're learning about money
+""", hook="Mom asked where I was…")
+
+chat("en_q_plant_water", "Mom", "M", "mom", "Mom asked me to water her plants for a week 😂", """
+< Did you water my plants while I was away?
+> Every day!
+< They're plastic
+> …they look very healthy
+""", hook="Mom asked if I watered her plants…")
+
+chat("en_q_new_shoes", "Mom", "M", "mom", "'These shoes were on sale' — the box had the price 💀", """
+< How much were the new shoes?
+> $20! Super sale
+< The box says $180
+> The box is lying
+""", hook="Mom asked how much my new shoes were…")
+
+chat("en_q_babysit_bro", "Mom", "M", "mom", "I was supposed to babysit my brother… he texted Mom 😂", """
+< How's your brother?
+> Great! We're reading books
+<Bro> Mom he's on his phone and I'm eating cereal for dinner
+""", hook="Mom left me to babysit my brother…")
+
+chat("en_q_pool_party", "Dad", "D", "dad", "'Studying at Mia's' — then Mia's pool was in the background 💀", """
+> Studying at Mia's, back at 8
+< Video call me
+> Why
+< Just to say hi
+< Why are you wearing goggles?
+""", hook="I told Dad I'm studying at Mia's…")
+
+chat("en_q_grandma_password", "Grandma", "G", "grandma", "Grandma asked for the Wi-Fi password… in the family group 😳", """
+<Grandma> What is the WiFi password
+<Mom> Check the fridge Mom
+<Grandma> It says "Ilovepizza123"
+<Dad> Don't post it in the group!!
+<Grandma> Ok I deleted the fridge
+""", hook="Grandma asked for the Wi-Fi password…")
+
+chat("en_q_chores_money", "Dad", "D", "dad", "Dad paid me for chores… then checked the trash 😂", """
+> Took out the trash, can I have my $5?
+< Sure
+< Wait. The trash is still in the kitchen
+> I took it out… and brought it back
+""", hook="I asked Dad for chore money…")
+
+chat("en_q_teacher_email", "Mom", "M", "mom", "'My teacher loves me' — then Mom read the email 💀", """
+> My teacher said I'm her favorite student
+< Really? She just emailed me
+< "Please talk to your son about talking in class"
+> Favorites get emails
+""", hook="I told Mom my teacher loves me…")
+
+chat("en_q_bedtime_lights", "Mom", "M", "mom", "'Lights off, going to sleep' — the smart bulb app said no 😂", """
+> Goodnight Mom, lights off
+< Your light is on
+> No it's not
+< The app says "Bedroom: ON, 100%"
+""", hook="I told Mom my lights were off…")
+
+chat("en_q_dentist", "Mom", "M", "mom", "'I don't eat candy' — the dentist counted 4 cavities 💀", """
+< Do you eat candy at school?
+> Never
+< The dentist found 4 cavities
+> Maybe from vegetables
+""", hook="Mom asked if I eat candy at school…")
+
+chat("en_q_bro_snitch", "Family Group", "F", "group", "Little brother snitched in the family group 😂", """
+<Mom> Who broke the lamp?
+> The cat
+<Bro> We don't have a cat
+<Bro> He was playing basketball inside
+> Traitor
+""", hook="Someone broke Mom's lamp…")
+
+chat("en_q_fridge_note", "Dad", "D", "dad", "'I didn't eat your leftovers' — Dad left a note inside 💀", """
+< Did you eat my leftover pizza?
+> No
+< I put a note in the box that says "If you read this, you ate my pizza"
+> I didn't read it, I just ate it
+""", hook="Dad's leftover pizza disappeared…")
+
+chat("en_q_skip_practice", "Mom", "M", "mom", "'Soccer practice was great' — the coach texted Mom 😂", """
+> Practice was great!! Scored 2 goals
+< Coach just texted me
+< Practice was canceled because of rain
+> I practiced in the rain alone
+""", hook="I told Mom practice was great…")
+
+chat("en_q_online_class", "Dad", "D", "dad", "'I'm in my online class' — the camera was on 💀", """
+< Are you in your online class?
+> Yes, very focused
+< Your teacher just called me
+< She can see you sleeping on camera
+""", hook="Dad asked if I'm in my online class…")
+
+chat("en_q_new_puppy", "Mom", "M", "mom", "'Can we keep it? It followed me home' 😳", """
+> Mom a puppy followed me home. Can we keep him?
+< Puppies don't follow people 5 miles
+> He's very athletic
+< The shelter just called to confirm your adoption form
+""", hook="I told Mom a puppy followed me home…")
+
+chat("en_q_gift_card", "Grandma", "G", "grandma", "Grandma got a gift card 'from the bank' 😂", """
+<Grandma> The bank texted me. I won $1000!
+> Grandma that's a scam
+<Grandma> They need my card number
+> DON'T send it
+<Grandma> I sent them your father's
+""", hook="Grandma got a text from 'the bank'…")
+
+chat("en_q_mom_reads", "Mom", "M", "mom", "Complained about Mom to my friend… sent it to Mom 💀", """
+> Bro my mom is SO annoying today
+< Your mom is reading this
+> Mom I meant "amazing"
+< I'm still reading
+""", hook="I complained about Mom to my friend…")
+
+chat("en_q_grades_up", "Dad", "D", "dad", "'My grades went up' — Dad asked from what 😂", """
+> Good news: my math grade went up!
+< To what?
+> To a D
+< From?
+> From an F 😎
+""", hook="I told Dad my grade went up…")
+
+chat("en_q_battery", "Mom", "M", "mom", "'I'm at Grandma's' — Grandma was at OUR house 💀", """
+> I'm at Grandma's, back later
+< Say hi to her
+> She says hi :heart:
+< That's weird. She's sitting next to me
+""", hook="I told Mom I'm at Grandma's…")
+
+chat("en_q_snow_day", "Mom", "M", "mom", "'School is closed because of snow' — it was sunny 😂", """
+> School is closed today because of snow!
+< It's 65 degrees and sunny
+> Snow in the mountains
+< We live in Florida
+""", hook="I told Mom school was closed…")
+
+chat("en_q_secret_party", "Dad", "D", "dad", "Parents left for the weekend… the neighbor had questions 💀", """
+< How's the house? Quiet?
+> Super quiet. Reading a book
+< The neighbor sent me a video of 30 people in our yard
+> It's a book club
+""", hook="My parents left for the weekend…")
+
+chat("en_q_cat_blamed", "Mom", "M", "mom", "Blamed the cat for the broken vase… the cat was at the vet 😂", """
+< Who broke the vase?
+> The cat knocked it over
+< The cat has been at the vet since Friday
+> She came back for a minute
+""", hook="Mom's vase was broken…")
+
+chat("en_q_gym", "Dad", "D", "dad", "'Went to the gym for 2 hours' — Dad works at the gym 💀", """
+> Just did 2 hours at the gym 💪
+< Which gym?
+> The one on Main Street
+< I work there. I didn't see you
+""", hook="I told Dad I went to the gym…")
+
+chat("en_q_math_tutor", "Mom", "M", "mom", "'The tutor said I'm a genius' — the tutor texted Mom 😂", """
+> Tutor said I'm a genius
+< He texted me too
+< "Please make sure he brings a pencil next time"
+> Genius doesn't need pencils
+""", hook="I told Mom my tutor said I'm a genius…")
+
+chat("en_q_uncle_joke", "Family Group", "F", "group", "Uncle replied 'LOL' to Grandma's news 😳", """
+<Grandma> I fell down the stairs but I'm ok now
+<Uncle Joe> LOL
+<Mom> JOE
+<Uncle Joe> I thought LOL means lots of love
+""", hook="Grandma shared news in the family group…")
+
+chat("en_q_dog_walked", "Dad", "D", "dad", "'Walked the dog for an hour' — the dog's tracker said 40 steps 💀", """
+> Walked Max for an hour 🐶
+< His collar tracker says 40 steps today
+> He walks very efficiently
+""", hook="I told Dad I walked the dog…")
+
+chat("en_q_sugar_free", "Mom", "M", "mom", "'I'm eating healthy now' — the trash can told the truth 😂", """
+> Mom I'm eating healthy now
+< Then why are there 6 candy wrappers in your trash?
+> Those are from before
+< They're from today. I emptied it this morning
+""", hook="I told Mom I'm eating healthy…")
+
+chat("en_q_two_hours", "Mom", "M", "mom", "'I'll be home in 10 minutes' — 2 hours later 💀", """
+> Home in 10 minutes!
+< Ok
+< It's been 2 hours
+> Traffic
+< You were walking
+""", hook="I told Mom I'd be home in 10 minutes…")
+
+chat("en_q_report_photo", "Dad", "D", "dad", "'I got an A!' — Dad asked which subject 😂", """
+> Report card is great! I got an A!
+< In what?
+> Art
+< And math?
+> Art is the most important subject
+""", hook="I told Dad I got an A…")
+
+chat("en_q_parent_portal", "Mom", "M", "mom", "'I was in school all day' — the portal said absent 💀", """
+< How was school?
+> Long day, so tired
+< The portal says absent
+> The portal is broken
+< It also says you were absent yesterday
+""", hook="Mom asked how school was…")
+
+chat("en_q_secret_tv", "Dad", "D", "dad", "'I didn't watch TV' — the TV was still warm 😂", """
+< Did you watch TV after 10?
+> No, went straight to bed
+< The TV is still warm
+> It's a warm TV
+""", hook="Dad asked if I watched TV…")
+
+chat("en_q_prom_money", "Mom", "M", "mom", "'Prom tickets are $200' — Mom called the school 💀", """
+> Mom prom tickets are $200
+< I'll pay the school directly
+> No it's ok, you can send it to me
+< The school says $40
+""", hook="I told Mom prom tickets cost $200…")
+
+chat("en_q_grandpa_voice", "Grandpa", "G", "grandpa", "Grandpa's voice message was 6 minutes of his pocket 😂", """
+<Grandpa> [voice: 6:12]
+> Grandpa I listened to all of it
+> It was your pocket
+<Grandpa> Did you hear me ask you to visit?
+> I heard keys
+""", hook="Grandpa sent me a voice message…")
+
+chat("en_q_nap", "Mom", "M", "mom", "'I'm awake, cleaning my room' — Mom heard snoring through the door 💀", """
+< Are you cleaning your room?
+> Yes, almost done
+< I'm outside your door
+< I can hear you snoring
+""", hook="Mom asked if I was cleaning my room…")
+
+chat("en_q_missed_call", "Dad", "D", "dad", "'I called you back!' — Dad checked his phone 😂", """
+< I called you 3 times
+> I called you back!
+< No missed calls from you
+> I called you back… in my mind
+""", hook="Dad called me 3 times…")
+
+chat("en_q_science_project", "Mom", "M", "mom", "'I built my science project myself' — the teacher knew 💀", """
+< The teacher loved your volcano!
+> I built it myself :sunglasses:
+< She asked why it has a "Made in China" sticker
+""", hook="I told Mom I built my science project…")
+
+chat("en_q_long_shower", "Dad", "D", "dad", "'5 minute shower' — the water bill came 😂", """
+< How long are your showers?
+> 5 minutes max
+< The water bill doubled
+> Maybe the neighbors use our water
+< We live in a house
+""", hook="Dad asked how long my showers are…")
+
+chat("en_q_grandma_follows", "Grandma", "G", "grandma", "Grandma followed me on social media… and commented 😳", """
+<Grandma> I see you were at a party last night
+> No I was home
+<Grandma> I commented on your photo
+<Grandma> "Nice party sweetie, wear a jacket"
+""", hook="Grandma followed me online…")
+
+chat("en_q_left_on_read", "Mom", "M", "mom", "Left Mom on read… she sent this 💀", """
+< Can you take the chicken out of the freezer?
+< Hello?
+< I can see you read it
+> Sorry was busy
+< You were busy for 3 hours and 12 TikToks?
+""", hook="I left Mom on read…")
+
+chat("en_q_new_phone", "Dad", "D", "dad", "'I didn't crack my phone' — Dad zoomed in 😂", """
+< Why is your screen cracked?
+> It's a screen protector design
+< Then why did glass fall on the table?
+""", hook="Dad noticed my phone screen…")
+
+chat("en_q_permission_slip", "Mom", "M", "mom", "'You signed the trip slip!' — Mom never saw it 💀", """
+> Thanks for signing my trip slip!
+< What trip?
+> The zoo trip. You signed yesterday
+< I was in another city yesterday
+""", hook="I thanked Mom for signing my trip slip…")
+
+chat("en_q_burnt_pan", "Dad", "D", "dad", "'I made dinner!' — the smoke alarm had a different story 😂", """
+> Made dinner for everyone! :chef:
+< Is that why the neighbor called the fire department?
+> It's a smoky recipe
+""", hook="I made dinner while my parents were out…")
+
+chat("en_q_bro_password", "Brother", "B", "bro", "Changed my brother's password… he called Mom 💀", """
+<Bro> Did you change my game password?
+> No
+<Bro> The new password is "MyBrotherIsDumb123"
+> Weird coincidence
+""", hook="My brother's password was changed…")
+
+chat("en_q_late_bus_stop", "Mom", "M", "mom", "'I'm at the bus stop' — Mom drove past it 😂", """
+> I'm at the bus stop, waiting
+< I just drove past the bus stop
+> I'm hiding behind the sign
+< You're in Jake's car
+""", hook="I told Mom I'm at the bus stop…")
+
+chat("en_q_mom_typing", "Mom", "M", "mom", "Mom asked one question… and found out everything 💀", """
+< Who ate the cake I hid?
+> What cake?
+< I didn't say where I hid it
+> …the one in the dryer?
+""", hook="Mom asked who ate her hidden cake…")
+
+chat("en_q_sneak_out", "Dad", "D", "dad", "'I'm in bed, goodnight' — Dad was in my room 😂", """
+> Goodnight Dad, already in bed
+< I'm sitting on your bed right now
+< It's empty
+> I'm in the other bed
+< You have one bed
+""", hook="I texted Dad goodnight…")
+
+chat("en_q_grandma_dance", "Mom", "M", "mom", "Grandma posted a dance video… with my account 😳", """
+< Why is Grandma dancing on your account?
+> WHAT
+< 50k views
+> She knows my password??
+< She says it was on a sticky note
+""", hook="Grandma posted a video on my account…")
+
+chat("en_q_cheap_gift", "Mom", "M", "mom", "'I made this gift myself' — the price tag was still on 💀", """
+> Happy Mother's Day! I made this myself :heart:
+< Thank you sweetie
+< It still has a price tag
+> I made the money myself
+""", hook="I gave Mom a 'handmade' gift…")
+
+chat("en_q_room_door", "Dad", "D", "dad", "'Studying, don't come in' — Dad heard the game 😂", """
+> Studying, please don't come in
+< Ok
+< Why does your studying say "VICTORY ROYALE"?
+""", hook="I told Dad I'm studying…")
+
+chat("en_q_parking_mom", "Mom", "M", "mom", "Borrowed Mom's car… forgot it shares location 💀", """
+> Mom can I take the car to the library?
+< Sure
+< Why is my car at the beach?
+> The library has a beach section
+""", hook="I borrowed Mom's car…")
+
+chat("en_q_chips_bag", "Dad", "D", "dad", "'I didn't finish the chips' — the bag was full of air 😂", """
+< Who finished my chips?
+> There are still chips in the bag
+< It's an empty bag you folded back
+> Technically it's not empty. It has air
+""", hook="Dad's chips were gone…")
+
+chat("en_q_school_play", "Mom", "M", "mom", "'I have the main role!' — Mom came to the show 💀", """
+> Mom I got the main role in the school play!
+< So proud! I'm here, front row
+< Which one are you?
+> The tree on the left
+""", hook="I told Mom I got the main role…")
+
+chat("en_q_dad_pin", "Dad", "D", "dad", "Dad changed the TV PIN… I guessed it in 5 seconds 😂", """
+< I changed the TV PIN
+> Ok
+< Why is the TV on?
+> It's 1234 Dad
+< …it was 1234 before too
+""", hook="Dad changed the TV PIN…")
+
+chat("en_q_group_wrong", "Family Group", "F", "group", "Sent my birthday wishlist to the family group… with prices 😳", """
+> My wishlist: headphones $300, shoes $200, new phone $1000
+<Grandma> Happy birthday sweetie :heart:
+<Grandma> I got you socks
+> Thank you Grandma :heart:
+""", hook="I sent my birthday wishlist to the family group…")
+
+chat("en_q_teacher_neighbor", "Mom", "M", "mom", "'My teacher gives too much homework' — the teacher lives next door 💀", """
+> My teacher gave us 5 hours of homework 😭
+< Mrs. Lee? She's having coffee with me now
+< She says it was one page
+""", hook="I complained about homework…")
+
+chat("en_q_alarm_clock", "Mom", "M", "mom", "'My alarm didn't ring' — Mom heard it for 20 minutes 😂", """
+> Sorry I'm late, my alarm didn't ring
+< It rang for 20 minutes
+< The whole house heard it
+< Except you
+""", hook="I was late because my alarm 'didn't ring'…")
+
+chat("en_q_sister_diary", "Sister", "S", "sister", "'I didn't read your diary' — then I quoted it 💀", """
+<Sister> Did you read my diary?
+> No! Why would I care about you and "J"?
+<Sister> I never wrote his name
+<Sister> Only the letter J
+> …lucky guess
+""", hook="My sister asked if I read her diary…")
+
+chat("en_q_dad_coupon", "Dad", "D", "dad", "Dad's 'free dinner' coupon… expired in 2019 😂", """
+< I'm taking everyone to dinner. I have a coupon!
+> Nice Dad
+< The waiter says it expired in 2019
+> Still a nice coupon
+""", hook="Dad found a coupon for dinner…")
+
+chat("en_q_four_am", "Mom", "M", "mom", "'I went to bed early' — I liked Mom's post at 4 AM 💀", """
+< Did you go to bed early like you promised?
+> Yes, at 10
+< You liked my post at 4:12 AM
+> I was sleepwalking
+""", hook="Mom asked if I went to bed early…")
+
+chat("en_q_math_answers", "Dad", "D", "dad", "'I solved them myself' — all answers had the same typo 😂", """
+< Your teacher says you and Jake have the same mistakes
+> Great minds think alike
+< You both wrote "pie" instead of "pi"
+""", hook="Dad got a call about my math homework…")
+
+chat("en_q_key", "Mom", "M", "mom", "'Someone stole my house key' — it was in the door all day 😂", """
+> Mom someone stole my house key!!
+< It's been in the front door since this morning
+> …so they returned it?
+""", hook="I told Mom someone stole my key…")
+
+NEW_3112 = [k for k in CHATS if k.startswith("en_q_")]
+_fam = [k for k in ORDER if not (k.startswith("en_p_") or k in DONE_1812)]      # старые семейные — в конец
+ORDER = [k for k in ORDER if k not in _fam] + NEW_3112 + _fam
+assert len(ORDER) == len(set(ORDER)) and set(CHATS) == set(ORDER), "очередь 31.12"
