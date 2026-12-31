@@ -1,15 +1,29 @@
 # Bizim Aile Grubu  (@bizimailegrubu)
-Проверено: 2026-12-31 06:36 UTC
+Проверено: 2026-12-31 19:55 UTC
 
 - Страница канала: HTTP 200; ID: UCCovjC-H0G_Lt8P6rGYQEEA
-- RSS: попыток 3, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
-- (пусто или лента недоступна, HTTP 503)
+## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
+- 2026-12-31 17:21 · 834 просм. · Dedem: «Yeni yılın kutlu olsun!» 🎄 Dedemle Mesajlaşma #shorts · rvWjOWSoBzI
+- 2026-12-31 14:21 · 866 просм. · Aile grubu: «Yılbaşı kimde?» 🎄 Aile Grubu Mesajları #shorts · -Lt0cTDm27c
+- 2026-12-31 09:21 · 1028 просм. · Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳 #shorts · j5UcYqGRVU4
+- 2026-12-30 17:21 · 2772 просм. · Halam aile grubunda herkesin maaşını sordu 😳 #shorts · axeBQyWSHzU
+- 2026-12-30 14:21 · 1103 просм. · Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts · ED55PYPvw_Q
+- 2026-12-30 09:21 · 3381 просм. · Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts · iDKOPRZQGWM
+- 2026-12-29 17:21 · 1192 просм. · Dedem sabah 6'da aile grubunu görüntülü aradı 😳 #shorts · HzNa5Xsta5I
+- 2026-12-29 14:21 · 1797 просм. · Annem: «Yılbaşında hindi yapalım mı?» 🎄 Annemle Mesajlaşma #shorts · QjlBRJAAlBA
+- 2026-12-29 09:21 · 1677 просм. · Babam «mesaideyim» dedi, konumu stadyumu gösterdi 😳 #shorts · DQZOsOdvH38
+- 2026-12-28 17:22 · 1431 просм. · Babaannem aile grubunda «Baklavayı kim yedi?» diye sordu 😳 #shorts · I1EZf_yLHwc
+- 2026-12-28 14:21 · 3499 просм. · Komşu: «Yine benim yerime park etmişsiniz» 😠 Komşuyla Mesajlaşma #shorts · YjD93OvzOW4
+- 2026-12-28 09:21 · 1327 просм. · Annem aile grubuna «ACİL» yazdı, herkes eve koştu 😳 #shorts · _uABN1VAux0
+- 2026-12-27 17:21 · 3475 просм. · Babam: 12 dakikalık sesli mesaj 😂 Babamla Mesajlaşma #shorts · 8WiEZOQT5n8
+- 2026-12-27 14:21 · 1502 просм. · Kanka: «Seni referans verdim» 😂 Arkadaşla Mesajlaşma #shorts · Pp0T_3pJ6aw
+- 2026-12-27 09:21 · 1498 просм. · Annem: «Ben de geliyorum» 😅 Annemle Mesajlaşma #shorts · ZyDV1-5vyYg
 
-## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
-
-## Вкладка Shorts (видно всем) — 33 шт. на первой странице
+## Вкладка Shorts (видно всем) — 36 шт. на первой странице
+- ? · Dedem: «Yeni yılın kutlu olsun!» 🎄 Dedemle Mesajlaşma #shorts · rvWjOWSoBzI
+- ? · Aile grubu: «Yılbaşı kimde?» 🎄 Aile Grubu Mesajları #shorts · -Lt0cTDm27c
+- ? · Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳 #shorts · j5UcYqGRVU4
 - ? · Halam aile grubunda herkesin maaşını sordu 😳 #shorts · axeBQyWSHzU
 - ? · Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts · ED55PYPvw_Q
 - ? · Ablam aile grubuna «Tanıştırayım» diye fotoğraf attı 😳 #shorts · iDKOPRZQGWM
@@ -37,6 +51,3 @@
 - ? · Kayınvalidem: «Cumartesi geliyorum» 🙈 Gelin ve Kayınvalide #shorts · q7gBt3XTHek
 - ? · Babam: «Yapay zekâya sordum» 😅 Babamla Mesajlaşma #shorts · 7dDdODEQLIQ
 - ? · Ablam: «10 dakika sonra beni ara» 😅 Ablamla Mesajlaşma #shorts · ApDbp7lTwg4
-- ? · Annem: «Akşam ne yiyelim?» 😂 Annemle Mesajlaşma #shorts · 1avac0XoJNg
-- ? · Zeynep: «Bir ekmek al» 😅 Eşimle Mesajlaşma #shorts · Oecevr8na8E
-- ? · Babaannem: «Telefondaki kadın kim?» 😂 Babaannemle Mesajlaşma #shorts · 9OMafXRUmww
