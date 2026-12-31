@@ -1487,6 +1487,23 @@ elif N == '89':   # 29.12.2026 «находка» (Снег белый?!, 08.01)
     items = [dict(name='Рон', im=ron(), cx=float(os.environ.get('V6_RX', .825)), bottom=float(os.environ.get('V6_RB', 1.06)), h=float(os.environ.get('V6_RH', .90)), dx=.04, dy=.03, minh=.90, rot=3),
              dict(name='Барсик', im=barsik(flip=True), cx=float(os.environ.get('V6_TX', .175)), bottom=float(os.environ.get('V6_TB', 1.06)), h=float(os.environ.get('V6_TH', .83)), dx=.04, dy=.04, minh=.90, rot=2, ff=.5)]
     order = ['OBJ', 'Рон', 'Барсик']; rim = (255, 214, 170); rk = .55; SPX = (KX + .03, KY - KH * .8)
+elif N == '90':   # 31.12.2026 «один крупно» (Волшебные усы?!, 09.01): сиренево-золотой зимний вечер; Барсик крупно справа смеётся, его усы — золотые светящиеся линии с искорками и дугами ветерка (рисуются после героев); Рон поменьше слева удивлён и тянет лапу к усам; надпись во всю ширину. Запуск: python3 v6.py 90 el/90 out/90.jpg
+    SER, LINES, MW, BASE, WHERE = 'СЕРИЯ 90', os.environ.get('V6_LINES', 'ВОЛШЕБНЫЕ УСЫ?!').split('|'), float(os.environ.get('V6_MW', .84)), int(os.environ.get('V6_BASE', 120)), 'wide'
+    wide_banner(); snow = True
+    cv = yarko.bright_scene(el, next(k for k in ('winter_evening', 'winter_day') if has(k)), zoom=(0.52, 0.34, 1.30), sky=False, sun=None, blur=2.8)
+    sky(cv, [(46, 22, 128), (112, 44, 170), (214, 78, 176), (255, 132, 128), (255, 202, 92)], h0=.64, a0=255, stars=26, seed=90)
+    L = A.layer(); d = ImageDraw.Draw(L)   # снег — сиреневый, не белое на белом
+    for y in range(int(BH * .46), BH, 3): t = (y - BH * .46) / (BH * .54); d.rectangle([0, y, BW, y + 3], fill=(124, 72, 188, int(120 + 70 * t)))
+    cv.alpha_composite(L.filter(ImageFilter.GaussianBlur(4 * S)))
+    TX = float(os.environ.get('V6_TX', .655))
+    glow(cv, TX, .42, .40, col=(255, 188, 84), a=190, soft=48); glow(cv, TX, .50, .22, col=(255, 232, 160), a=150, soft=34)
+    glow(cv, .20, .62, .24, col=(255, 170, 110), a=130, soft=40); glow(cv, .93, .60, .18, col=(255, 190, 90), a=150, soft=34)
+    obj = A.layer()
+    def ron():   # удивлённый Рон из элементов серии тянет лапу вправо — к усам
+        return yarko.defringe(yarko.pop(sprite(os.path.join(el, 'g2_Рон_udiv.png'), tk=0), bri=1.05, sat=1.20, con=1.08), 2)
+    items = [dict(name='Барсик', im=barsik(), cx=TX, bottom=float(os.environ.get('V6_TB', 1.103)), h=float(os.environ.get('V6_TH', 1.03)), dx=.01, dy=.01, minh=.97, rot=-2, ff=.5),
+             dict(name='Рон', im=ron(), cx=float(os.environ.get('V6_RX', .245)), bottom=float(os.environ.get('V6_RB', 1.04)), h=float(os.environ.get('V6_RH', .72)), dx=.03, dy=.03, minh=.90, rot=-4)]
+    order = ['Рон', 'Барсик']; rim = (255, 214, 170); rk = .55
 else:
     sys.exit('нет схемы для серии ' + N)
 import random
@@ -1531,6 +1548,44 @@ if snow: yarko.flurries(cv, n=26)
 for k in order:
     if k == 'OBJ': cv.alpha_composite(obj); sostav.sparkle(cv, SPX[0], SPX[1], .2, n=9, seed=5)
     else: draw_hero(cv, R[k], rim=rim, rk=rk, shadow=.30)
+if N == '90':   # волшебные усы: золотые светящиеся линии поверх усов Барсика, искорки на кончиках, дуги ветерка
+    r = R['Барсик']; W0, H0_ = r['im'].size; k_ = BH * r['h'] / H0_; a_ = math.radians(r.get('rot', 0))
+    rh = W0 * k_ * abs(math.sin(a_)) + H0_ * k_ * abs(math.cos(a_)); ox, oy = BW * r['cx'], BH * r['bottom'] - rh / 2
+    def M_(X, Y):   # точка по вырезке лица (×3, от 20 % высоты спрайта) → пиксели кадра
+        dx, dy = (X / 3 - W0 / 2) * k_, (Y / 3 + int(H0_ * .2) - H0_ / 2) * k_
+        return (ox + dx * math.cos(a_) + dy * math.sin(a_), oy - dx * math.sin(a_) + dy * math.cos(a_))
+    W = (((540, 655), (330, 630), (110, 645)), ((505, 668), (300, 662), (60, 697)), ((530, 688), (310, 695), (85, 755)), ((520, 720), (300, 770), (72, 855)),
+         ((745, 665), (950, 665), (1165, 706)), ((810, 688), (1000, 700), (1215, 766)), ((780, 705), (980, 745), (1182, 822)), ((765, 737), (960, 815), (1185, 922)))
+    lines, tips = [], []
+    for n_, (p0, pm, p2) in enumerate(W):
+        c = (2 * pm[0] - (p0[0] + p2[0]) / 2, 2 * pm[1] - (p0[1] + p2[1]) / 2)   # квадратичная кривая через середину уса, чуть длиннее самого уса
+        P = [M_(*[(1 - t) ** 2 * p0[j] + 2 * (1 - t) * t * c[j] + t * t * p2[j] for j in (0, 1)]) for t in [i / 40 * (1.40, 1.22, 1.34, 1.14)[n_ % 4] for i in range(41)]]
+        lines.append(P); tips.append(P[-1])
+    def stroke(P, w0, w1, col, al, blur=0):   # линия, сужающаяся к кончику
+        L = A.layer(); d = ImageDraw.Draw(L); n = len(P)
+        for i in range(n - 1):
+            w = (w0 + (w1 - w0) * i / (n - 1)) * S; d.line([P[i], P[i + 1]], fill=col + (al,), width=max(1, int(w))); x, y = P[i + 1]; d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=col + (al,))
+        if blur: L = L.filter(ImageFilter.GaussianBlur(blur * S))
+        cv.alpha_composite(L)
+    for P in lines: stroke(P, 14, 18, (255, 172, 20), 175, 8)
+    for P in lines: stroke(P, 5.4, 3.4, (214, 120, 0), 230)
+    for P in lines: stroke(P, 4.0, 2.4, (255, 226, 70), 255); stroke(P, 1.6, 1.0, (255, 255, 224), 255)
+    def zv(x, y, s):   # золотая искорка
+        s *= BH; G_ = A.layer(); ImageDraw.Draw(G_).ellipse([x - s, y - s, x + s, y + s], fill=(255, 196, 50, 200)); cv.alpha_composite(G_.filter(ImageFilter.GaussianBlur(7 * S)))
+        P = [(x + (s if k % 2 == 0 else s * .22) * math.sin(math.pi * k / 4), y - (s if k % 2 == 0 else s * .22) * math.cos(math.pi * k / 4)) for k in range(8)]
+        d = ImageDraw.Draw(cv); d.line(P + [P[0]], fill=(226, 128, 0, 255), width=int(2 * S), joint='curve'); d.polygon(P, fill=(255, 232, 80, 255)); d.ellipse([x - s * .2, y - s * .2, x + s * .2, y + s * .2], fill=(255, 255, 255, 255))
+    for i, (x, y) in enumerate(tips): zv(x, y, (.046, .028, .040, .030)[i % 4])
+    def veter(x0, y0, x1, y1, amp, sg):   # лёгкая дуга ветерка: волна от кончиков наружу с завитком на конце (доли кадра)
+        P = [(BW * (x0 + (x1 - x0) * i / 40), BH * (y0 + (y1 - y0) * i / 40 - amp * math.sin(math.pi * i / 40))) for i in range(41)]
+        (xa, ya), (x, y) = P[-4], P[-1]; t = math.atan2(y - ya, x - xa); r2 = BH * .030; turn = -sg
+        qx, qy = x + math.cos(t + turn * math.pi / 2) * r2, y + math.sin(t + turn * math.pi / 2) * r2
+        P += [(qx + math.cos(t - turn * math.pi / 2 + turn * math.radians(10 * i)) * r2 * (1 - i / 55), qy + math.sin(t - turn * math.pi / 2 + turn * math.radians(10 * i)) * r2 * (1 - i / 55)) for i in range(1, 30)]
+        stroke(P, 9, 18, (90, 205, 255), 165, 6); stroke(P, 2.5, 7.5, (228, 250, 255), 250)
+    for sg in (-1, 1):
+        q = tips[:4] if sg < 0 else tips[4:]; mx = sum(p[0] for p in q) / 4 / BW; my = sum(p[1] for p in q) / 4 / BH
+        veter(mx - sg * .012, my - .105, mx + sg * .088, my - .150, .050, sg)
+        veter(mx + sg * .028, my - .006, mx + sg * .125, my - .022, .034, sg)
+        veter(mx - sg * .002, my + .085, mx + sg * .074, my + .070, -.022, sg)
 if N in ('46', '46b'):   # облака пара рисуем после героев: из открытого рта, вбок, растут и светлеют (как «пых» в серии)
     def puff(cv, x, y, r, k=1.0):
         L = A.layer(); d = ImageDraw.Draw(L)
