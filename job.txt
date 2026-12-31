@@ -1,12 +1,24 @@
-# 2026-12-31 10:05 МСК — бездна в светлой пастели (void.py pal=pastel stud=4, как проба ppb1, ev −0.75): молочно-белый + розовый, голубой, мятный, сливочный по кольцам, нырок в 9 раз, петля 6,8 с
-fpa01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=1-20
-fpa02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=21-40
-fpa03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=41-60
-fpa04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=61-80
-fpa05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=81-100
-fpa06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=101-120
-fpa07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=121-140
-fpa08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=141-160
-fpa09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=161-180
-fpa10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=181-200
-fpa11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 pal=pastel stud=4 hb=0.3 sh=0.12 sr=0.18 gap=0.05 temit=0 pwhite=0.86 ev=-0.75 sky=1.0 range=201-220
+# 2026-12-31 21:30 МСК — вечерний заход: бездна gunmetal + малиновый (void.py pal=gc, как проба pgc1) и плитки-3 «золото + самоцветы» (fit2.py tpal=jewel, как проба ptj1)
+fgc01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=1-20
+fgc02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=21-40
+fgc03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=41-60
+fgc04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=61-80
+fgc05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=81-100
+fgc06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=101-120
+fgc07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=121-140
+fgc08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=141-160
+fgc09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=161-180
+fgc10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=181-200
+fgc11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gc stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=201-220
+ftj01 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=1-20
+ftj02 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=21-40
+ftj03 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=41-60
+ftj04 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=61-80
+ftj05 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=81-100
+ftj06 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=101-120
+ftj07 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=121-140
+ftj08 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=141-160
+ftj09 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=161-180
+ftj10 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=181-200
+ftj11 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=201-220
+ftj12 py=fit2.py mode=tiles tpal=jewel per=1 res=900x1600 samples=12 noise=0.05 vt=Standard look=None ev=-1.0 temit=0.5 kpow=50 bpow=20 fbase=0.012,0.012,0.016 fvein=0.08,0.08,0.10 range=221-240
