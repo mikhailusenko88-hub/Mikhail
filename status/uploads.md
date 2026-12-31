@@ -45,3 +45,4 @@
 | 2026-12-30 | 1 | №45 | kg_kaynene_kazy | https://youtube.com/shorts/AjLs-_Epn_w | public |
 | 2026-12-30 | 2 | №46 | kg_ata_tilek | https://youtube.com/shorts/6sq_Pk8nFRQ | public |
 | 2026-12-30 | 3 | №47 | kg_dos_31 | https://youtube.com/shorts/KlkbcqYFnF8 | public |
+| 2026-12-31 | 1 | №48 | kg_chapa_podarok | https://youtube.com/shorts/eA_HHe0FWyQ | public |
