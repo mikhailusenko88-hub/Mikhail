@@ -33,7 +33,8 @@
   "tr_g_nisan",
   "tr_grup_piyango",
   "tr_g_halam_maas",
-  "tr_g_liste"
+  "tr_g_liste",
+  "tr_grup_yilbasi_kim"
  ],
  "history": [
   {
@@ -375,6 +376,16 @@
    "title": "Annem yılbaşı için «kim ne getiriyor» listesi açtı 😳 #shorts",
    "pl": true,
    "at": "2026-12-31 12:21 МСК"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": 2,
+   "key": "tr_grup_yilbasi_kim",
+   "no": 35,
+   "link": "https://youtube.com/shorts/-Lt0cTDm27c",
+   "title": "Aile grubu: «Yılbaşı kimde?» 🎄 Aile Grubu Mesajları #shorts",
+   "pl": true,
+   "at": "2026-12-31 17:21 МСК"
   }
  ]
 }
