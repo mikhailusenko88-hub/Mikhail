@@ -683,6 +683,9 @@ def render_chat(v, out_path, log=print):
         if jp:
             mins, label = (jp, None) if isinstance(jp, (int, float)) else (jp[0], jp[1])
             extra += int(mins)
+            if label and int(mins) >= 1440:   # 31.12.2026 (зритель Oila: «ertasiga ham huddi o'sha vaqtda yozarkan»):
+                cur = (hh * 60 + mm + clock[k] + extra) % 1440           # «на следующий день» — другое время дня,
+                extra += random.Random(f"{v.get('seed')}-day{k}").randint(9 * 60, 21 * 60) - cur   # а не та же минута
             if label:
                 sep = day_pill(label, f_time, th)
                 y += 26
