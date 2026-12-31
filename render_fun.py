@@ -586,6 +586,32 @@ def day_pill(label, f_time, th):
 QMARK = re.compile(r"[?？؟]")
 
 
+# 31.12.2026 (разбор комментариев: KG «Кутмандуу таң!» в 18:16, TR «дед звонит в 6 утра» — на экране 21:41,
+# Oila «18:00 da kim ham uxlirdi»): чат по умолчанию начинается в 18–21 ч; если в тексте утреннее приветствие или
+# «проснулся» — начинаем утром (6–8 ч), если «спокойной ночи», «не спишь?» — в 23 ч. Явное время в банке (at=) главнее.
+TOD_MORNING = re.compile(
+    r"доброе утро|доброго утра|с добрым утром|проснул|xayrli tong|хайрли тонг|turdingmi|турдингми|uygʻon|uyg'on|"
+    r"кутмандуу таң|кутман таң|қайырлы таң|субҳ ба хайр|субҳатон|günaydın|gunaydin|sabah [5-8]|sabahın|"
+    r"good morning|woke up|suprabhat|subah [5-8]", re.I)
+TOD_NIGHT = re.compile(
+    r"спокойной ночи|доброй ночи|не спишь|xayrli tun|хайрли тун|uxlamayapsan|ухламаяпсан|жакшы түн|уктабай|"
+    r"шаб ба хайр|хоб намекунӣ|iyi geceler|uyumuyor musun|good night|still awake|why are you up|so jao|jag rahe", re.I)
+TOD_SIX = re.compile(r"(^|\D)6(\D|$)")
+
+
+def tod_text(c):
+    return " ".join([c.get("title") or ""] + [TOK.sub("", m[1]) for m in c["msgs"]])
+
+
+def time_of_day(c):
+    t = tod_text(c)
+    if TOD_MORNING.search(t):
+        return "morning"
+    if TOD_NIGHT.search(t):
+        return "night"
+    return None
+
+
 def chat_clock(msgs, jumps, seed):
     """21.12.2026 (зритель Oila chati: «каждое сообщение — 1 daqiqa»; Михаил: «чтобы по смыслу: раз вопрос —
     задумались, через 2–5 минут ответили, или в 1 минуту, потом в следующую»). Раньше время шло ровно +1 минута
@@ -637,6 +663,11 @@ def render_chat(v, out_path, log=print):
     fast = bool(v.get("fast"))
     th = theme(v)
     hh, mm = rnd.choice([18, 19, 20, 21]), rnd.randrange(0, 50)
+    tod = time_of_day(c)                 # 31.12.2026: утро/ночь по тексту — зрители: «доброе утро» в 18:16, «в 6 утра» в 21:41
+    if tod == "morning":
+        hh, mm = (6 if TOD_SIX.search(tod_text(c)) else rnd.choice([7, 8])), rnd.randrange(0, 40)
+    elif tod == "night":
+        hh, mm = 23, rnd.randrange(10, 45)
     if c.get("at"):                      # H57: время в чате важно для шутки (родительский чат в 23:15)
         hh, mm = c["at"]
     bubs, y = [], 0
