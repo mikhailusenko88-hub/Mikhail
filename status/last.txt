@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 2: переписка №103 uz_s_sovchi_1 https://youtube.com/shorts/KqDoaP6A9ns, за 35 с
+ВЫЛОЖЕНО 2027-01-01 слот 3: переписка №104 uz_guruh_internet https://youtube.com/shorts/4UQZQHmMOvo, за 42 с
 
 {
- "title": "Oyijon yozdi: «Bugun sovchilikka boramiz» 1-qism 🤣 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, kechqurun uyda boʻl. Sovchilikka boramiz\n— Kimga?\n— Senga-da! Qiz qoʻshni mahalladan, ismi Nilufar\n— Qaysi Nilufar? 👀\n— Nega birdan qiziqib qolding? 🤔\n— Oyi… kecha internetda bir Nilufar bilan tanishgandim 😅\n— Hozir uning onasi menga yozdi… 👀\n\nПереписка (перевод):\n— Сардор, вечером будь дома. Идём свататься\n— К кому?\n— За тебя же! Девушка из соседней махалли, зовут Нилуфар\n— Какая Нилуфар? 👀\n— А что это ты вдруг заинтересовался? 🤔\n— Мам… вчера я в интернете познакомился с одной Нилуфар 😅\n— Сейчас её мама мне написала… 👀\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oila guruhi: «Internet nega sekin?» 😆 Семейный чат #shorts",
+ "description": "Oila guruhi 🙂\n\nAkam: Internet nega sekin?\nUkam: Men emas\nSinglim: Men faqat bitta serial yuklayapman\nMen: Men umuman ishlatmayapman\nBobom: Men YouTube koʻryapman. 4K da 🙂\n\nПереписка (перевод):\nБрат: — Почему интернет медленный?\nМладший брат: — Не я\nСестрёнка: — Я только один сериал качаю\nЯ: — Я вообще не пользуюсь\nДедушка: — Я смотрю YouTube. В 4K 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-16:35:54 режим publish, событие workflow_dispatch
-16:35:54 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-16:35:59 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-16:36:03   переписка uz_s_sovchi_1: 7 сообщений, ролик 20.3 с
-16:36:24 переписка uz_s_sovchi_1 отрендерена за 25 с
-16:36:24 переписка №103: uz_s_sovchi_1 (chat/uz_s_sovchi_1.mp4, 3.1 МБ)
-16:36:26 YouTube: https://youtube.com/shorts/KqDoaP6A9ns
-16:36:27 в плейлисте
-16:36:27 статус: public uploaded
-16:36:28 сериал «Sovchilik · Serial»: uz_s_sovchi_1 — в плейлисте
+19:35:36 режим publish, событие workflow_dispatch
+19:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+19:35:55 комментарии: роликов просмотрено: 15, комментариев: 38
+19:35:55 комментариев новых: 6, просьб: 0
+19:35:58   переписка uz_guruh_internet: 5 сообщений, ролик 13.8 с
+19:36:15 переписка uz_guruh_internet отрендерена за 21 с
+19:36:15 переписка №104: uz_guruh_internet (chat/uz_guruh_internet.mp4, 1.7 МБ)
+19:36:17 YouTube: https://youtube.com/shorts/4UQZQHmMOvo
+19:36:18 в плейлисте
+19:36:18 статус: public uploaded

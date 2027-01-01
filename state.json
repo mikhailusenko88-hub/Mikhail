@@ -2965,6 +2965,16 @@
    "link": "https://youtube.com/shorts/KqDoaP6A9ns",
    "title": "Oyijon yozdi: «Bugun sovchilikka boramiz» 1-qism 🤣 #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 3,
+   "league": "chat",
+   "no": 104,
+   "final": false,
+   "link": "https://youtube.com/shorts/4UQZQHmMOvo",
+   "title": "Oila guruhi: «Internet nega sekin?» 😆 Семейный чат #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3744,7 +3754,13 @@
   "UgwXaljdGx-t6oIpE9V4AaABAg",
   "Ugz9fnfxe91ID3J304N4AaABAg",
   "UgxRgKvSJtBNP17H9RZ4AaABAg",
-  "UgwnmwGY9BK_2ZOZx314AaABAg"
+  "UgwnmwGY9BK_2ZOZx314AaABAg",
+  "UgxGTPtjvtMvC8P-1154AaABAg",
+  "UgzUq4NPUkOo4XfMet94AaABAg",
+  "Ugxl2w3SUGhZeWehGS14AaABAg",
+  "Ugwana9Mbc5MEQnvP2d4AaABAg",
+  "UgzEpl45JrKC_2gtcj14AaABAg",
+  "UgyzhvvUryB0W4sSsQd4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4529,7 +4545,8 @@
   "uz_dada_salyut",
   "uz_buvi_tabrik",
   "uz_dada_futbol",
-  "uz_s_sovchi_1"
+  "uz_s_sovchi_1",
+  "uz_guruh_internet"
  ],
  "long_done": [
   "toy_1"
