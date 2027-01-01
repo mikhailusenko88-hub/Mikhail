@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 3: переписка №70 hi_ny_resolution https://youtube.com/shorts/ksrlpG2is-o, за 28 с
+ВЫЛОЖЕНО 2027-01-01 слот 1: переписка №71 hi_ny_mummy https://youtube.com/shorts/c9qbozgy2Dw, за 29 с
 
 {
- "title": "Naye saal ka resolution 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts",
- "description": "Naye saal ka resolution 😂 | Desi Family Group Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nPapa: Naye saal ka resolution?\nBhaiya: Gym\nDidi: Diet\nChotu: Kam phone\nMummy: Sab likh ke rakhna 🙂\nPapa: Aur tumhara?\nMummy: 15 January ko sabko yaad dilana 🤣\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Mummy: «12 baje video call karna» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Mummy: «12 baje video call karna» 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy: Beta, 12 baje kahan ho?\nMain: Dost ke ghar party\nMummy: Video call karo. 12 baje\nMain: Mummy, sab dekhenge\nMummy: Maa ko Happy New Year bolne mein sharam? 😠\nMain: Theek hai 😍\nMummy: Aur dost ko bolna, uski mummy bhi line pe hain 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-21:30:40 режим publish, событие workflow_dispatch
-21:30:40 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-21:30:43   переписка hi_ny_resolution: 7 сообщений, ролик 14.5 с
-21:31:04 переписка №70 hi_ny_resolution отрендерена за 24 с (1.3 МБ)
-21:31:06 YouTube: https://youtube.com/shorts/ksrlpG2is-o
-21:31:08 в плейлисте
-21:31:08 статус: public uploaded
+12:00:36 режим publish, событие workflow_dispatch
+12:00:36 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+12:00:40   переписка hi_ny_mummy: 7 сообщений, ролик 17.1 с
+12:01:03 переписка №71 hi_ny_mummy отрендерена за 26 с (1.7 МБ)
+12:01:04 YouTube: https://youtube.com/shorts/c9qbozgy2Dw
+12:01:05 в плейлисте
+12:01:05 статус: public uploaded

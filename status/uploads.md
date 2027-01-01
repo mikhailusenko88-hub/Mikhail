@@ -68,3 +68,4 @@
 | 2026-12-31 | 1 | №68 | hi_p_ny_shayari | https://youtube.com/shorts/HJ-fg9F3oEY | public |
 | 2026-12-31 | 2 | №69 | hi_y_ny_party | https://youtube.com/shorts/HnU2M7G-dPo | public |
 | 2026-12-31 | 3 | №70 | hi_ny_resolution | https://youtube.com/shorts/ksrlpG2is-o | public |
+| 2027-01-01 | 1 | №71 | hi_ny_mummy | https://youtube.com/shorts/c9qbozgy2Dw | public |
