@@ -2955,6 +2955,16 @@
    "link": "https://youtube.com/shorts/IRwx_5V5Ta0",
    "title": "«Bugun futbol, erta kel» 🤣 · Dadam bilan yozishma #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "league": "chat",
+   "no": 103,
+   "final": false,
+   "link": "https://youtube.com/shorts/KqDoaP6A9ns",
+   "title": "Oyijon yozdi: «Bugun sovchilikka boramiz» 1-qism 🤣 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -4518,7 +4528,8 @@
   "uz_s_kosa_3",
   "uz_dada_salyut",
   "uz_buvi_tabrik",
-  "uz_dada_futbol"
+  "uz_dada_futbol",
+  "uz_s_sovchi_1"
  ],
  "long_done": [
   "toy_1"
@@ -4550,6 +4561,7 @@
   "uz_s_wifi_2",
   "uz_s_kosa_1",
   "uz_s_kosa_2",
-  "uz_s_kosa_3"
+  "uz_s_kosa_3",
+  "uz_s_sovchi_1"
  ]
 }
