@@ -162,6 +162,17 @@ def po_nomeram(yt, pe, its):
     return moved
 
 
+_CAPS = [("новым годом", "Новым годом"), ("новый год", "Новый год"), ("нового года", "Нового года"), ("рождеством", "Рождеством"),
+         ("рождество", "Рождество"), ("рождества", "Рождества"), ("барсик", "Барсик"), ("рон", "Рон"), ("пик", "Пик"), ("топа", "Топа"), ("филя", "Филя")]
+
+
+def _caps(s):
+    """01.01.2027: «С НОВЫМ ГОДОМ!» после lower() стало «С новым годом!» (Shorts 82) — праздники и имена героев — с большой буквы."""
+    for lo, up in _CAPS:
+        s = re.sub(r"(?<![\wЁё])" + lo + r"(?![\wЁё])", up, s)
+    return s
+
+
 def short_name(it):
     """Название серии для Shorts: из строки сценария «СЕРИЯ: 27. Почему лодка не тонет?», иначе — вопрос из названия ролика.
     12.12.2026 (Михаил: «у нас все мультики почему да почему»): если название ролика по новой схеме — картинка впереди
@@ -171,13 +182,13 @@ def short_name(it):
     if mh and not first.upper().startswith(("ПОЧЕМУ", "КАК ", "КУДА ", "КТО ", "ГДЕ ", "ЗАЧЕМ ")) and "Секрет" not in first:
         hook, rest = mh.group(1).strip(), mh.group(2).strip()
         if hook.isupper():
-            hook = hook[:1] + hook[1:].lower()
+            hook = _caps(hook[:1] + hook[1:].lower())
         return (hook + (" " + rest if rest else "")).strip()
     m = re.search(r"СЕРИЯ:\s*\d+\.\s*(.+)", it.get("scenario") or "")
     if m:
         return m.group(1).strip()
     t = re.sub(r"[^\w\s?!,.«»—-]", "", it["title"].split("|")[0]).strip()
-    return (t[:1] + t[1:].lower()).replace("?!", "?") if t.isupper() else t
+    return _caps(t[:1] + t[1:].lower()).replace("?!", "?") if t.isupper() else t
 
 
 def short(yt, a, rel, num, it, body_when, last, pe):
