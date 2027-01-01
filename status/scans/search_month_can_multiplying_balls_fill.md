@@ -1,33 +1,35 @@
 # Скан: search-month:can multiplying balls fill
-Проверено: 2026-12-31 06:36 UTC · HTTP 200 · найдено 25
+Проверено: 2027-01-01 07:04 UTC · HTTP 200 · найдено 27
 Ссылка: https://www.youtube.com/results?search_query=can%20multiplying%20balls%20fill&sp=EgIIBA%3D%3D
 
 | # | просм. | возраст | в сутки | канал (подписчики) | длит. | название |
 |---|---|---|---|---|---|---|
-| 1 | ? | ? | ? | Bounce Bursty (@BounceBursty, ?) | ? | Multiply Fill! Can the Balls Fill the Box? #shorts #satisfying #simulation |
-| 2 | ? | ? | ? | GRV 3D FUSION (@GRV3DFUSION, ?) | ? | The Ultimate Bouncing Ball Multiplication Challenge! What Happens When the Circle Fills Up |
-| 3 | ? | ? | ? | Ball Multiply (@ballmultiplyhq, ?) | ? | Every bounce = 2 balls. Can they fill the 🍔? #satisfying |
-| 4 | ? | ? | ? | Neon Physics  (@jjaa6072, ?) | ? | Can Doubling Balls Fill the Whole Shape? |
-| 5 | ? | ? | ? | DreamStudios (@DreamStudios-s4q, ?) | ? | Watch 1 Ball Multiply Until It's FULL 😍 #Shorts#satisfying |
-| 6 | ? | ? | ? | Neon Theory (@NeonTheorySim, ?) | ? | Can 1 Ball Multiply Into 100? 🤯 / Multiplication Madness #001 |
-| 7 | ? | ? | ? | Fill or Burst (@fillorburst, ?) | ? | It bites. The balls multiply #satisfying #simulation |
-| 8 | ? | ? | ? | ASMR Ball Simulations (@ASMRBallSimulations, ?) | ? | Will The Ball Multiply #satisfyingvideos #bouncingball #physics #asmr #simulation |
-| 9 | ? | ? | ? | Nantarrio (@Nantarrio, ?) | ? | Ball Multiplication Until the Screen Gives Up 😵 #chaos |
-| 10 | ? | ? | ? | Fun With Physics (@funwithphysics-y2z, ?) | ? | You Asked for +3 Balls 😅 Ball Multiply DAY 4 — Can It Reach 3000? #shorts |
-| 11 | ? | ? | ? | DPSatisfyingBalls (@DPSatisfyingBalls, ?) | ? | Balls Multiply Until the Screen Is Full 🤯 #satisfying #simulation #chainreaction #oddlysat |
-| 12 | ? | ? | ? | Bounce & Merge Lab (@BounceMergeLab, ?) | ? | Balls Multiply Through x2 Gates Until the Box Overflows #shorts #satisfying #physics |
-| 13 | ? | ? | ? | RandomCrap (@randcrap, ?) | ? | Rainbow Balls Multiply Inside a Spiral! 🌈 #oddlysatisfying |
-| 14 | ? | ? | ? | ASMR Ball Simulations (@ASMRBallSimulations, ?) | ? | Will The Ball Multiply #bouncingball #satisfyingvideos #physics #asmr #simulation  #relaxi |
+| 1 | ? | ? | ? | Can It Multiply (@canitmultiply, ?) | ? | Can ONE ball fill the whole circle? 🟢 |
+| 2 | ? | ? | ? | Oddly Physics (@oddlyphysicsvideos, ?) | ? | Can Multiplying Balls Stop a Ferris Wheel? |
+| 3 | ? | ? | ? | Loop Physics (@loopphysics-sims, ?) | ? | Can multiplying balls fill every tight corner of the ❄️? #shorts |
+| 4 | ? | ? | ? | Contentmediamuse (@contentmediamuse, ?) | ? | Multiplying balls |
+| 5 | ? | ? | ? | OverFlowv22 (@OverFlowv22, ?) | ? | PART 2: Balls Multiply Until They Fill the GIANT Christmas Tree 🎄 #shorts |
+| 6 | 33 | ? | ? | Govern Fun (@governfun, ?) | 8:11 | 1 Ball Multiplied Until It Filled the Entire Screen |
+| 7 | 2 | 9 дн | ? | Multiplyingballls (@Multiplyingballls, ?) | 8:09 | The Best Multiplying Balls Mix: 16 Rounds, 16 Different Challenges |
+| 8 | ? | ? | ? | Curiosity Rift (@CuriosityRiftt, ?) | ? | Watch the balls multiply!  #satisfying #oddlysatisfying #simulation |
+| 9 | ? | ? | ? | physics_loop (@physics_loop-x2k, ?) | ? | Multiply the Fun! 🎉 Each Bounce Doubles Balls |
+| 10 | ? | ? | ? | BallClipz (@ballclipzofficial, ?) | ? | Watch them multiply 😳 #shorts |
+| 11 | ? | ? | ? | ASMR Ball Simulations (@ASMRBallSimulations, ?) | ? | Will The Ball Multiply #bouncingball #satisfyingvideos #physics #asmr #simulation  #relaxi |
+| 12 | ? | ? | ? | OddSatisfying (@satisfying-odd, ?) | ? | Triple Press Multiplies 1 Ball Into 4,668 #satisfying #simulation |
+| 13 | ? | ? | ? | GRV 3D FUSION (@GRV3DFUSION, ?) | ? | The Ultimate Bouncing Ball Multiplication Challenge! What Happens When the Circle Fills Up |
+| 14 | ? | ? | ? | Neon Theory (@NeonTheorySim, ?) | ? | Can 1 Ball Multiply Into 100? 🤯 / Multiplication Madness #001 |
 | 15 | ? | ? | ? | DiFuNes (@difurnes, ?) | ? | The Balls Keep Multiplying… Wait for the End 🤯 |
-| 16 | ? | ? | ? | ? (@?, ?) | ? | It keeps multiplying until it's completely full 🤯 #shorts |
-| 17 | ? | ? | ? | ? (@?, ?) | ? | The Balls Keep Multiplying... 💥 |
-| 18 | ? | ? | ? | ? (@?, ?) | ? | 66 Quadrillion Balls vs 1 Ball That Multiplies x7 😱 Can x7 Catch Up? #shorts |
-| 19 | ? | ? | ? | ? (@?, ?) | ? | Multiply or Delete? Can the Balls Reach 100? #Shorts |
-| 20 | ? | ? | ? | ? (@?, ?) | ? | How many balls before it bursts? 💥 #shorts |
-| 21 | ? | ? | ? | ? (@?, ?) | ? | 1 ball becomes 1,000. Watch the 🐶 #satisfying #simulation |
-| 22 | ? | ? | ? | ? (@?, ?) | ? | LASER DEFLECT! 20,069 Bounces Destroy The OMEGA CORE! #Shorts |
-| 23 | ? | ? | ? | ? (@?, ?) | ? | 1 Ball vs 16 Balls! Can Multiplication Win? 🤯 #Shorts |
-| 24 | ? | ? | ? | ? (@?, ?) | ? | Can a Doubling Ball Destroy an Invisible Trillion in Under 17 Seconds? #satisfying #math |
-| 25 | ? | ? | ? | ? (@?, ?) | ? | What Happens If 1 Ball Keeps Doubling? 🤯 |
+| 16 | ? | ? | ? | ? (@?, ?) | ? | You Asked for +3 Balls 😅 Ball Multiply DAY 4 — Can It Reach 3000? #shorts |
+| 17 | ? | ? | ? | ? (@?, ?) | ? | Rainbow Balls Multiply Inside a Spiral! 🌈 #oddlysatisfying |
+| 18 | ? | ? | ? | ? (@?, ?) | ? | This circle was never meant to hold this many balls |
+| 19 | ? | ? | ? | ? (@?, ?) | ? | How Far Can One Ball Multiply? / Satisfying 3D Simulation #shorts |
+| 20 | ? | ? | ? | ? (@?, ?) | ? | Balls Multiply Through x2 Gates Until the Box Overflows #shorts #satisfying #physics |
+| 21 | ? | ? | ? | ? (@?, ?) | ? | One Ball Multiplies by 2 / Run 5 |
+| 22 | ? | ? | ? | ? (@?, ?) | ? | 66 Quadrillion Balls vs 1 Ball That Multiplies x7 😱 Can x7 Catch Up? #shorts |
+| 23 | ? | ? | ? | ? (@?, ?) | ? | What Happens When Balls Multiply? 😱🔵 / Satisfying Physics Simulation #Shorts |
+| 24 | ? | ? | ? | ? (@?, ?) | ? | The Balls Keep Multiplying... 💥 |
+| 25 | ? | ? | ? | ? (@?, ?) | ? | Multiplying balls inside a ⭐ (Wait for the mosaic wave!) #shorts |
+| 26 | ? | ? | ? | ? (@?, ?) | ? | The pistons won't stop multiplying the balls 🔩💥 |
+| 27 | ? | ? | ? | ? (@?, ?) | ? | Spinning gravity ring vs 1 ball 💥 How many before it bursts? #shorts |
 
-Хэштеги у первых 30: #shorts ×10, #satisfying ×8, #simulation ×6, #asmr ×3, #physics ×3, #bouncingball ×2, #satisfyingvideos ×2, #oddlysatisfying ×2, #001 ×1, #chaos ×1, #chainreaction ×1, #relaxing ×1, #math ×1
+Хэштеги у первых 30: #shorts ×10, #satisfying ×3, #simulation ×3, #oddlysatisfying ×2, #asmr ×2, #physics ×2, #bouncingball ×1, #relaxing ×1, #satisfyingvideos ×1, #001 ×1

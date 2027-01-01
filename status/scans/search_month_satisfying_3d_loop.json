@@ -2,9 +2,29 @@
  "spec": "search-month:satisfying 3d loop",
  "url": "https://www.youtube.com/results?search_query=satisfying%203d%20loop&sp=EgIIBA%3D%3D",
  "status": 200,
- "checked": "2026-12-31 06:36 UTC",
+ "checked": "2027-01-01 07:04 UTC",
  "header": "",
  "items": [
+  {
+   "id": "KmBS4lczRLI",
+   "kind": "short",
+   "title": "This Machine Never Stops 🔴 Perfectly Satisfying 3D Loop #Shorts  #3danimation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Oddly Rendered 3D",
+   "handle": "@OddlyRendered-3d",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
+    "#shorts"
+   ]
+  },
   {
    "id": "vHznQNAlG2k",
    "kind": "short",
@@ -30,6 +50,81 @@
    ]
   },
   {
+   "id": "RFvpOWKCM0Q",
+   "kind": "short",
+   "title": "There's A Gift Inside The Tree… Inside The Gift 🎄🎁 #satisfying #loop #asmr  #3danimation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Blokaloop3d",
+   "handle": "@Blokaloop3d",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
+    "#asmr",
+    "#loop",
+    "#satisfying"
+   ]
+  },
+  {
+   "id": "srMD2x8TSt0",
+   "kind": "short",
+   "title": "Don't Blink or You'll Miss This Satisfying Loop 🔴",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "LoopThreeD",
+   "handle": "@LoopThreeD",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "mxqumDiZLt0",
+   "kind": "short",
+   "title": "Hexagon Layers Rippling Out From The Hole ⬡🟢 | Satisfying 3D Loop ASMR",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Loop Shoop",
+   "handle": "@loopshoop6",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "eAeoMa-LXbA",
+   "kind": "short",
+   "title": "Cubes Whirl Down Onto A Meadow 🌿🌀 | Satisfying 3D Loop #asmr",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "3D Cubes Rhythm",
+   "handle": "@3DCubesRhythm",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#asmr"
+   ]
+  },
+  {
    "id": "0LhhTzCmtU4",
    "kind": "short",
    "title": "Infinite Blue Cube Layers Grow In A Wave 💙🌊 | ASMR 3D Loop #satisfying #asmr #3d",
@@ -51,25 +146,77 @@
    ]
   },
   {
-   "id": "tTDeHq22bJ8",
+   "id": "Kgu-H67LF4E",
    "kind": "short",
-   "title": "Where Is the 81st Block? 👀 | Satisfying 3D Loop #3danimation #oddlysatisfying #perfectloop",
+   "title": "Every Egg Hides a Smaller Egg… Forever 🥚 | Satisfying 3D Loop #oddlysatisfying",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Loopaluma",
-   "handle": "@Loopaluma",
+   "channel": "Spiral Lab",
+   "handle": "@SpiralLabTv",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#3danimation",
-    "#oddlysatisfying",
-    "#perfectloop"
+    "#oddlysatisfying"
    ]
+  },
+  {
+   "id": "vHhWbLAg0Ig",
+   "kind": "short",
+   "title": "Candy Tiles Fill the Hole… It Never Ends 🔁 #satisfying #loop #3danimation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Loopbox",
+   "handle": "@aidrama_note",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#3danimation",
+    "#loop",
+    "#satisfying"
+   ]
+  },
+  {
+   "id": "HFRjddV_Wa4",
+   "kind": "short",
+   "title": "Wait for the Light Wave ✨ Satisfying 3D Loop #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Motion Made",
+   "handle": "@MotionMadeAE",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "31EfPRHAV0s",
+   "kind": "short",
+   "title": "Perfect Timing, Perfect Loop 🌙 Satisfying 3D Marble Animation",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Loopstill",
+   "handle": "@loopstill",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
   },
   {
    "id": "ViidPwFGC04",
@@ -83,7 +230,6 @@
    "handle": "@loopy_3D",
    "channel_id": "",
    "snippet": "",
-   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -91,85 +237,15 @@
    ]
   },
   {
-   "id": "p9cUI7z8xl8",
+   "id": "Nsa2ASiMVWs",
    "kind": "short",
-   "title": "Satisfying Neon Dice Infinite Loop",
+   "title": "Perfect Loop for the New Year 🎄 Satisfying 3D Animation",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "RIRI 3D",
-   "handle": "@riri3d",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "VjePJ4fI7PI",
-   "kind": "short",
-   "title": "Jelly Cars – Oddly Satisfying 3D Loop & 4K Screensaver | 4K 60fps Seamless Loop | Free (CC0)",
-   "views": 6,
-   "views_txt": "6 просмотров",
-   "age": "3 нед. назад",
-   "length": "1:00",
-   "channel": "Animated Background Loops",
-   "handle": "@travelreisetippsdeutsch3366",
-   "channel_id": "UCYUGxQQHgHc-e9PnSIPfunw",
-   "snippet": "Jelly Cars: Chunky toy cars of clear jelly in cherry, orange, lemon, lime, sky blue and grape driving in a steady convoy over ...",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "4AVhGx6b8ko",
-   "kind": "video",
-   "title": "Satisfying 3D Rendered Plush Furry Tetris Physics Loop | Tactile ASMR",
-   "views": 26,
-   "views_txt": "26 просмотров",
-   "age": "9 дн. назад",
-   "length": "5:00",
-   "channel": "Funiverse Motion",
-   "handle": "@FuniverseMotion",
-   "channel_id": "UCxOLV7D2mibrz1QQPO3_twg",
-   "snippet": "Watch plush, long-pile furry tetromino blocks gently tumble, align, squish, and interlock into a crisp 5×8 studio frame in this 3D ...",
-   "channel_subs": null,
-   "age_h": 216,
-   "per_day": 2,
-   "tags": []
-  },
-  {
-   "id": "WDc8EHrfoWk",
-   "kind": "short",
-   "title": "Watch The Cubes Zip Together 🤐✨ | Satisfying 3D Loop #asmr",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "3D Cubes Rhythm",
-   "handle": "@3DCubesRhythm",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#asmr"
-   ]
-  },
-  {
-   "id": "03yGu68MxMc",
-   "kind": "short",
-   "title": "Chrome Pins Pop Up From a Gold Plate 😌 Satisfying 3D Loop | Smooth Render",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Smooth Render",
-   "handle": "@SmoothRender",
+   "channel": "Loopstill",
+   "handle": "@loopstill",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -188,6 +264,7 @@
    "handle": "@SpiralLabTv",
    "channel_id": "",
    "snippet": "",
+   "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
@@ -195,70 +272,15 @@
    ]
   },
   {
-   "id": "TEQbNznCH5k",
+   "id": "Z55rQ0cQDA8",
    "kind": "short",
-   "title": "Every Gear Turns Perfectly ⚙️ Satisfying 3D Loop #satisfying #3danimation #shorts",
+   "title": "Golden Pendulum Wave 😌 Satisfying 3D Loop | Smooth Render",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Funny Animator ",
-   "handle": "@3Dfunny-animator",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#3danimation",
-    "#satisfying",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "srMD2x8TSt0",
-   "kind": "short",
-   "title": "Don't Blink or You'll Miss This Satisfying Loop 🔴",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "LoopThreeD",
-   "handle": "@LoopThreeD",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "VGH9f9LlCzU",
-   "kind": "short",
-   "title": "Every Cube Rolls Into Its Own Spot 🎲✨ | Satisfying 3D Loop #asmr",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "3D Cubes Rhythm",
-   "handle": "@3DCubesRhythm",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#asmr"
-   ]
-  },
-  {
-   "id": "j1oW0tcNnwE",
-   "kind": "short",
-   "title": "💎 Crystal Pieces Perfectly Fit | Satisfying 3D Loop",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "FormaLoop 3D",
-   "handle": "@FormaLoop3D",
+   "channel": "Smooth Render",
+   "handle": "@SmoothRender",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -273,8 +295,8 @@
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Brain Candiez",
-   "handle": "@Brain_Candiez",
+   "channel": "",
+   "handle": "",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -286,9 +308,27 @@
    ]
   },
   {
-   "id": "LAfmtVl5Ofs",
+   "id": "mV-J33uB5l0",
    "kind": "short",
-   "title": "Satisfying Tables Loop 🪵 Can You Spot Where It Restarts?",
+   "title": "Every Shape Finds Its Perfect Fit #shorts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts"
+   ]
+  },
+  {
+   "id": "8S1q8MAJPDg",
+   "kind": "short",
+   "title": "The last piece is so satisfying 😌",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -302,9 +342,9 @@
    "tags": []
   },
   {
-   "id": "ge1MuFNTfug",
+   "id": "I_pI0CN-ByE",
    "kind": "short",
-   "title": "Tiles Fill the Hole… Then It Never Ends 🔁 #satisfying #loop #3danimation",
+   "title": "Satisfying 3D Gears meshing Loop (Wait For It) #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -316,15 +356,13 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#3danimation",
-    "#loop",
-    "#satisfying"
+    "#shorts"
    ]
   },
   {
-   "id": "YJP05HVzzX4",
+   "id": "WDc8EHrfoWk",
    "kind": "short",
-   "title": "Blue, Purple, Pink… and the Hole Is Still There 💜 | Infinite 3D Loop #satisfying",
+   "title": "Watch The Cubes Zip Together 🤐✨ | Satisfying 3D Loop #asmr",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -336,13 +374,29 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#satisfying"
+    "#asmr"
    ]
   },
   {
-   "id": "MvymJ6As0Co",
+   "id": "ANKdwmK6108",
    "kind": "short",
-   "title": "Satisfying Loop: Heart Animation in Gold ❤️",
+   "title": "Hypnotic Bead Bloom 🌸⭐🔵 | Satisfying ASMR Loop",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "oHFmDEC5aSM",
+   "kind": "short",
+   "title": "This Seamless Copper & Walnut Pendulum Loop Is So Satisfying",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -377,9 +431,9 @@
    ]
   },
   {
-   "id": "kQ5-uc6ywzM",
+   "id": "6UlnGELRVb0",
    "kind": "short",
-   "title": "Polka dot balls falling 3D loop #satisfying #roblox",
+   "title": "Where Does This Loop End? #shorts #loop #satisfying #puzzle #asmr #3danimation #infinite",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -391,8 +445,13 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#roblox",
-    "#satisfying"
+    "#3danimation",
+    "#asmr",
+    "#infinite",
+    "#loop",
+    "#puzzle",
+    "#satisfying",
+    "#shorts"
    ]
   },
   {
@@ -412,104 +471,6 @@
    "tags": [
     "#asmr",
     "#blender3d",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "SCMBecFB0J8",
-   "kind": "short",
-   "title": "Which shape was the most satisfying? 😌#satisfying #perfectloop #3danimation",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#3danimation",
-    "#perfectloop",
-    "#satisfying"
-   ]
-  },
-  {
-   "id": "tgaRve7p8Gk",
-   "kind": "short",
-   "title": "Wait for the top view... 🤯✨ #shorts #satisfying # #3danimation #oddlysatisfying #asmr #seamlessloop",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#3danimation",
-    "#asmr",
-    "#oddlysatisfying",
-    "#satisfying",
-    "#seamlessloop",
-    "#shorts"
-   ]
-  },
-  {
-   "id": "uhN6H1WZAW0",
-   "kind": "short",
-   "title": "Try To Find The End Of This 3D ASMR Loop ♾️🧱✨",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "sJy_CrqiS4o",
-   "kind": "short",
-   "title": "Удовлетворяющий бесконечный цикл бросков и падений игральных костей #асмр #3данимация #blender",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#3данимация",
-    "#blender",
-    "#асмр"
-   ]
-  },
-  {
-   "id": "qS_tusnYnQI",
-   "kind": "short",
-   "title": "Is this the most satisfying loop? 💎 #shorts #satisfying",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#satisfying",
     "#shorts"
    ]
   }

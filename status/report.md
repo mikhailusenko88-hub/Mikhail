@@ -1,4 +1,4 @@
-# Сводка аналитики · 31.12.2026 22:58 МСК
+# Сводка аналитики · 01.01.2027 10:28 МСК
 
 Считано по history/*.csv. Просмотры через 24/48 ч — по снимкам (чем чаще снимки, тем точнее).
 
@@ -7,21 +7,21 @@
 | канал | подписчики | за сутки | за 7 дн | роликов за 7 дн | медиана 24 ч (7 дн / прошлые 7) | медиана 48 ч | застряли <100 за 48 ч |
 |---|---|---|---|---|---|---|---|
 | TheHandwriting_of_Silence (цитаты) | 44 | ? | ? | 0 | ? / 245 | 244 | 2 из 7 |
-| LivingLinesTV (цитаты) | 116 | ? | ? | 28 | 1377 / 1549 | 1803 | 0 из 48 |
-| bilesin_be_kz (kz-гонки) | 59 | ? | ? | 15 | 1991 / 2026 | 2501 | 11 из 36 |
+| LivingLinesTV (цитаты) | 116 | ? | ? | 27 | 1402 / 1498 | 1822 | 0 из 48 |
+| bilesin_be_kz (kz-гонки) | 59 | ? | ? | 14 | 1940 / 2116 | 2505 | 11 из 35 |
 | pochemu_tak_fakty (факты) | 98 | ? | ? | 21 | 1114 / 927 | 1065 | 2 из 36 |
-| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 11 | 14485 / 45254 🔻 | 23355 | 0 из 18 |
-| plottwistchats (en-переписки) | 43 | ? | ? | 21 | 667 / 957 🔻 | 1020 | 2 из 36 |
-| oilachati (uz-переписки) | 903 | ? | ? | 28 | 6959 / 25267 🔻 | 18137 | 0 из 48 |
-| yaarichat (hi-переписки) | ? | ? | ? | 21 | 1181 / 1033 | 1194 | 1 из 36 |
-| cartoon_friend3 (мультики) | 256 | ? | ? | 12 | 17 / 3 🔺 | 7 | 20 из 27 |
-| chatioilavi (чаты-tj) | ? | ? | ? | 21 | 58 / 1220 🔻 | 1210 | 13 из 29 |
+| Beautiful_shorts-s6u (шарики) | 1250 | ? | ? | 11 | 14485 / 45254 🔻 | 23355 | 0 из 19 |
+| plottwistchats (en-переписки) | 43 | ? | ? | 19 | 542 / 1012 🔻 | 1035 | 2 из 36 |
+| oilachati (uz-переписки) | 903 | ? | ? | 27 | 6462 / 23286 🔻 | 18127 | 0 из 48 |
+| yaarichat (hi-переписки) | ? | ? | ? | 20 | 1158 / 1033 | 1189 | 1 из 36 |
+| cartoon_friend3 (мультики) | 256 | ? | ? | 11 | 8 / 3 🔺 | 7 | 20 из 26 |
+| chatioilavi (чаты-tj) | ? | ? | ? | 20 | 71 / 1181 🔻 | 1210 | 13 из 30 |
 | bizimailegrubu (чаты-tr) | ? | ? | ? | 21 | 1444 / 1979 | 1804 | 1 из 30 |
 
-**LivingLinesTV** — выкладки по дням: 25.12: 4, 26.12: 4, 27.12: 4, 28.12: 4, 29.12: 4, 30.12: 4, 31.12: 4; часы (МСК): 09ч×7, 11ч×7, 14ч×7, 19ч×7
+**LivingLinesTV** — выкладки по дням: 25.12: 3, 26.12: 4, 27.12: 4, 28.12: 4, 29.12: 4, 30.12: 4, 31.12: 4; часы (МСК): 09ч×6, 11ч×7, 14ч×7, 19ч×7
   - лучший: 27825 — Муж купил мандарины 😂 #shorts (NGcoGaautF0)
   - худший: 154 — Сестра выбирает платье 😂 #shorts (qHyekx3EBTA)
-**bilesin_be_kz** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3; часы (МСК): 06ч×5, 11ч×5, 17ч×5
+**bilesin_be_kz** — выкладки по дням: 25.12: 2, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3; часы (МСК): 06ч×4, 11ч×5, 17ч×5
   - лучший: 8256 — Курьер: «Не могу найти ваш дом» 😂 Переписка с курьером #shorts (88ZtLcTzgAI)
   - худший: 3 — Курьер: «5 кг мандаринов и торт» 😂 Переписка с курьером #shorts (VDTQQ_ZPbys)
 **pochemu_tak_fakty** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 11ч×7, 15ч×7, 19ч×7
@@ -30,21 +30,21 @@
 **Beautiful_shorts-s6u** — выкладки по дням: 25.12: 2, 26.12: 1, 27.12: 1, 28.12: 1, 29.12: 2, 30.12: 2, 31.12: 2; часы (МСК): 10ч×1, 11ч×1, 12ч×2, 14ч×1, 15ч×1, 17ч×1, 19ч×1, 21ч×1, 22ч×2
   - лучший: 43878 — 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts (4fdZDW5xDgg)
   - худший: 1025 — These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shor (Xqjw0CEvk2s)
-**plottwistchats** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 00ч×7, 03ч×1, 04ч×6, 13ч×7
-  - лучший: 10199 — Bro Got 95 On His Test… Then Mom Flipped The Photo 💀😂 | Funniest Texting Fails # (VDFdDqLqFm8)
+**plottwistchats** — выкладки по дням: 25.12: 1, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 00ч×6, 03ч×1, 04ч×5, 13ч×7
+  - лучший: 3350 — Bro Was “Studying At Emma's”… Then Emma Posted A Photo 💀😂 | Funniest Texting Fai (fGmnA0BehvQ)
   - худший: 11 — Bro Was Too Sick For School… Until Mom Said THIS 😂 | Funniest Texting Fails #sho (4ZvaRmHMpSc)
-**oilachati** — выкладки по дням: 25.12: 4, 26.12: 4, 27.12: 4, 28.12: 4, 29.12: 4, 30.12: 4, 31.12: 4; часы (МСК): 07ч×7, 11ч×7, 14ч×7, 17ч×7
+**oilachati** — выкладки по дням: 25.12: 3, 26.12: 4, 27.12: 4, 28.12: 4, 29.12: 4, 30.12: 4, 31.12: 4; часы (МСК): 07ч×6, 11ч×7, 14ч×7, 17ч×7
   - лучший: 50663 — «Tezroq uyga kel!» 2-qism 😆 · Xotinim bilan yozishma #shorts (F7ghnyMbRSE)
   - худший: 275 — Qoʻshni opa yozdi: «Wi-Fi parolingizni bering» 1-qism 🙈 #shorts (_sy_gedL4ig)
-**yaarichat** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 09ч×7, 15ч×7, 19ч×7
-  - лучший: 2301 — Dadi: «Santa mujhe gift kyun nahi deta?» 🎄 | Desi Family Chat | देसी फैमिली चैट  (hImQBp-9qmQ)
+**yaarichat** — выкладки по дням: 25.12: 2, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 09ч×6, 15ч×7, 19ч×7
+  - лучший: 2279 — Iski English ka koi jawab nahi 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts (Ce00pGv6zc8)
   - худший: 26 — Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट  (6Li9tLyp_GU)
-**cartoon_friend3** — выкладки по дням: 25.12: 2, 26.12: 2, 27.12: 3, 28.12: 1, 29.12: 1, 30.12: 1, 31.12: 2; часы (МСК): 03ч×3, 06ч×1, 09ч×4, 16ч×3, 18ч×1
+**cartoon_friend3** — выкладки по дням: 25.12: 1, 26.12: 2, 27.12: 3, 28.12: 1, 29.12: 1, 30.12: 1, 31.12: 2; часы (МСК): 03ч×3, 06ч×1, 09ч×3, 16ч×3, 18ч×1
   - лучший: 3029 — ⛄ СНЕГОВИК В ШАРФЕ?! Кто растает первым | Кот Барсик | Новая серия 76 (JznrPwMVEO0)
   - худший: 1 — 🍪 ИКОТА НАПАЛА?! Кто прячется в животе у Рона | Кот Барсик | Новая серия 78 (MIVHjyisCwI)
-**chatioilavi** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 10ч×7, 14ч×7, 17ч×7
+**chatioilavi** — выкладки по дням: 25.12: 2, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 10ч×6, 14ч×7, 17ч×7
   - лучший: 76794 — Хушдоман: «Пагоҳ меоям, як ҳафта» 🙈 Келин ва хушдоман · Свекровь и невестка #sho (51PzC8ZUZNg)
-  - худший: 66 — Очаҷон: «Имтиҳон чӣ шуд?» 😅 Чат бо модар #shorts (N7M1Xrgsd_k)
+  - худший: 44 — Очаҷон: «Ба падарат гӯй…» 😅 Чат бо модар #shorts (Qb4GGRn1GP8)
 **bizimailegrubu** — выкладки по дням: 25.12: 3, 26.12: 3, 27.12: 3, 28.12: 3, 29.12: 3, 30.12: 3, 31.12: 3; часы (МСК): 12ч×7, 17ч×7, 20ч×7
   - лучший: 4225 — Aile grubu: babamın yeni telefonu 😂 Aile Grubu Mesajları #shorts (5wH2IsEYPyU)
   - худший: 1103 — Aile grubu: «Yılbaşı bileti aldım» 🎄 Aile Grubu Mesajları #shorts (ED55PYPvw_Q)
@@ -56,7 +56,7 @@
 | INSTARDING | цитаты | 2380000 | 5 | 15794 |
 | vybirisebya | цитаты | 8320 | 0 | ? |
 | zdoroviedushi | цитаты | 3150 | 0 | ? |
-| FutureNow-SA | цитаты | 33500 | 2 | 282 |
+| FutureNow-SA | цитаты | 33500 | 0 | ? |
 | stopdumai | цитаты | 104 | 3 | 984 |
 | mikan2d | шарики | 3140000 | 0 | ? |
 | Chinawalk88 | шарики | 248000 | 0 | ? |
@@ -77,16 +77,16 @@
 | mstrkspace | цитаты | 6690 | 0 | ? |
 | Faktovik_1 | факты | 88300 | 0 | ? |
 | TeremokKids | мультики | 2990000 | 0 | ? |
-| psyofrel | цитаты | 2740 | 7 | 206 |
+| psyofrel | цитаты | 2740 | 5 | 253 |
 | Zenzirz | 3d-asmr | 662 | 0 | ? |
 | FactBoom_X | факты | 38300 | 0 | ? |
 | MarkoV6752 | цитаты | 1990 | 0 | ? |
 | ribo06 | факты | 16400 | 0 | ? |
 | MarbleRunREAL | гонки | 145000 | 0 | ? |
 | bezumni_factz | факты | 184000 | 0 | ? |
-| КассетаАнекдотов | цитаты | 48900 | 12 | 27612 |
+| КассетаАнекдотов | цитаты | 48900 | 11 | 27926 |
 | RileyMarbles | гонки | 317000 | 2 | 1015 |
-| TheBlender3D | 3d-asmr | 3300 | 3 | 1761 |
+| TheBlender3D | 3d-asmr | 3300 | 2 | 21789 |
 | alfamind5 | цитаты | 12900 | 0 | ? |
 | satisfix3d | 3d-asmr | 7250 | 4 | 2026 |
 | AsmrLabs3D | 3d-asmr | 29 | 0 | ? |
@@ -94,7 +94,7 @@
 | Physics3DSim | 3d-asmr | 98 | 0 | ? |
 | Mellometry | 3d-asmr | 14700 | 0 | ? |
 | MotionDelight3D | 3d-asmr | 12200 | 0 | ? |
-| EnbiLoop | 3d-asmr | 1890 | 13 | 1145 |
+| EnbiLoop | 3d-asmr | 1890 | 10 | 1161 |
 | FizzArcade | 3d-asmr | 477 | 0 | ? |
 | Loopcraft-o2b | 3d-asmr | 527 | 0 | ? |
 | PixelPhysics1 | 3d-asmr | 967 | 0 | ? |
@@ -118,10 +118,10 @@
 | 1568655 | search-month:perfect loop satisfying christmas | For Some Reason Satisfying (?) | 1568655 | 1.0 дн | Satisfying Christmas Ep 8: Bricks Bounce Twice Then Click Perfect Loop |
 | 1402108 | search-month:perfect loop satisfying christmas | For Some Reason Satisfying (?) | 4206325 | 3.0 дн | Satisfying Christmas Ep 5 Perfect Loop 🎄 Smaller or deeper? #satisfyin |
 | 1394010 | search-views:balls drawing picture | hoopgoblin (?) | 6970050 | 5.0 дн | The art of FOULING. #basketball #basketballmemes |
-| 1217667 | search-month:void loop satisfying | Loop Verse  (?) | 2016398 | 1.7 дн | Mini Bricks Drop Near the Void — Can You Catch the Loop? 🧱🖤 #shorts |
 | 1198057 | search-month:perfect loop satisfying christmas | InVisibleWorld by David Baldo (?) | 1198057 | 1.0 дн | Jingle Bells on an Infinite Marimba 🎄 Perfect Loop #shorts |
 | 1004228 | search-month:only geniuses can solve shorts @US | BaitzLore (?) | 3605894 | 3.6 дн | Only Geniuses Get These |
 | 888965 | search-month:padhai chat funny shorts @IN | Prime Video India (?) | 7111726 | 8.0 дн | Almost An Interview 🎬 ft. Panchayat / Ravi Gupta, Jitendra Kumar, Aash |
+| 588779 | search-month:мультик про зиму для детей | Маша и Медведь (?) | 588779 | 1.0 дн | Маша и Медведь 🎄 Большой Новогодний Сборник! ☃️🎁 Коллекция лучших сери |
 | 559321 | search:marble art shorts | SolidCast Epoxy (1880) | 628651 | 1.1 дн | Stunning Teal Blue 3D Flowers & Marble Wall Art 😍✨ #shorts #epoxy #vir |
 | 481308 | search:happy new year 2027 shorts | PureWisdom (?) | 1443925 | 3.0 дн | Happy New Year 2027 ❤️  #newyear #2027 |
 | 364327 | search-month:whatsapp chat story hindi @IN | Trakin Tech (?) | 728654 | 2.0 дн | 10 Crazy New WhatsApp Features You Should Try ⚡ December 2026 |
@@ -134,42 +134,47 @@
 
 ## Хэштеги у топа выдачи (по запросам)
 
-- цитаты: #цитаты×35, #мудрость×9, #цитатыосмысле×8, #жизнь×6, #любовь×6, #психология×6, #цитатыпрожизнь×6, #топ×5, #рекомендации×5, #юмор×5
-- цитатыосмысле: #цитатыосмысле×28, #цитатыпрожизнь×15, #любовь×8, #сильныесловасосмыслом×8, #топ×6, #цитаты×6, #мотивация×5, #смыслжизни×4, #жизнь×4, #прикол×3
+- цитаты: #цитаты×30, #цитатыосмысле×8, #мудрость×7, #любовь×6, #топ×6, #цитатыпрожизнь×6, #жизнь×5, #цитата×5, #сильныесловасосмыслом×5, #психология×4
+- цитатыосмысле: #цитатыосмысле×28, #цитатыпрожизнь×11, #цитаты×8, #мотивация×6, #смыслжизни×6, #юмор×4, #сильныесловасосмыслом×4, #успех×4, #прикол×2, #гороскоп×2
 - әзіл: #әзіл×24, #казахстан×9, #юмор×9, #отбасы×6, #қазақшаприкол×5, #қайратәділгерей×4, #семья×3, #қазақстан×3, #pug3d×3, #мопс×3
 - funnytexts: #funnytexts×23, #юмор×16, #chatmemes×14, #chatfam×13, #chatstory×13, #funny×12, #odessatales×10, #funnychat×9, #смех×7, #memes×7
-- цитаты shorts: #цитаты×22, #мудрость×17, #жизнь×12, #психология×10, #мотивация×10, #motivation×7, #quotes×7, #рекомендации×5, #любовь×3, #отношения×3
 - kulgu: #kulgu×21, #uzbekistan×8, #sevgi×7, #uzbekmusic×6, #yangiliklar×5, #xorazm×5, #short×5, #tezkor×4, #uzb×4, #uzbek×4
 - چت خانوادگی خنده دار shorts @IR: #خنده×21, #طنز×17, #فان×12, #خندهدار×7, #شاد×6, #شورت×3, #funny×3, #shortvideo×3, #خنده_دار×3, #بچه×2
 - asmrsounds: #asmrsounds×20, #asmr×16, #satisfying×10, #chocolate×6, #funnyvideo×5, #relaxing×5, #sleep×3, #satisfyingvideo×2, #cleaning×2, #funny×2
 - marblesasmr: #marblesasmr×20, #marblesrun×19, #marbleracing×14, #satisfying×11, #marble×9, #asmr×7, #marblessounds×7, #shortvideo×4, #reverse×2, #marbles×2
-- ball escape rings satisfying: #satisfying×20, #bouncingball×5, #asmr×4, #ball×4, #bounce×4, #adhd×3, #simulation×2, #physics×2, #ballescape×1, #gaming×1
+- цитаты shorts: #цитаты×20, #мудрость×11, #жизнь×10, #мотивация×10, #психология×7, #стетхем×6, #любовь×5, #motivation×5, #отношения×4, #мем×4
+- ball escape rings satisfying: #satisfying×19, #bouncingball×6, #ball×5, #simulation×5, #adhd×4, #asmr×4, #bounce×4, #ballescape×1, #ballescapesimulation×1, #music×1
 - funny whatsapp chat hindi shorts @IN: #funny×19, #comedy×18, #funnychat×3, #conversation×2, #comedyshorts×2, #desicomedy×2, #jokes×2, #prank×2, #trending×2, #whatsappchat×2
 - qiziqarli: #qiziqarli×18, #rek×9, #omonxon×6, #uz×4, #hazil×4, #prikol×3, #прикол×3, #юмор×3, #uzbekiston×3, #uzbekistan×3
 - смешная переписка казахстан @KZ: #юмор×18, #переписка×15, #прикол×10, #казахстан×8, #мем×7, #смех×4, #приколы×4, #шуточное×3, #мемы×3, #тренды×3
 - uzbekistan: #uzbekistan×17, #explore×4, #uzbek×4, #узбекистан×3, #youtubeshorts×2, #prikol×2, #reels×2, #rek×2, #funny×2, #шок×1
 - typing tales hindi chat @IN: #funny×17, #comedy×15, #lovestory×2, #chats×2, #funnyshorts×2, #viral×2, #ytshorts×1, #chatwala×1, #pw×1, #trending×1
 - hazil: #hazil×16, #rek×7, #смех×6, #смешно×6, #смешновидео×6, #смішно×6, #юмор×6, #юмористическийконтент×6, #әзіләлемі×6, #анекдоты×5
-- қазақша: #қазақша×16, #эдит×8, #казакша×5, #рекомендации×4, #рек×4, #roblox×4, #актив×3, #едит×3, #реки×3, #ютубер×3
+- жизненные шутки: #юмор×16, #приколы×8, #анекдот×6, #анекдоты×5, #короткиеанекдоты×4, #жена×3, #муж×3, #смех×3, #прикол×3, #семья×2
 - kartunanak @ID: #sakuraschoolsimulator×15, #kartunanak×9, #sakura×4, #animation×3, #upinipin×2, #cartoon×2, #kartun×2, #sss×2, #fyp×1, #memes×1
 - 2027 satisfying loop: #satisfying×15, #2027×6, #oddlysatisfying×5, #asmr×4, #3danimation×3, #newyear×3, #2danimation×3, #loop×3, #engine×2, #new×2
 - padhai chat funny shorts @IN: #comedy×15, #funny×14, #trending×5, #memes×4, #viral×4, #funnychat×3, #desicomedy×3, #time×2, #reels×2, #jokes×2
-- void loop satisfying: #satisfying×15, #loop×6, #3danimation×6, #oddlysatisfying×3, #perfectloop×3, #asmr×3, #perfectfit×1, #3dloop×1, #satisfyingvideo×1, #loopvibes×1
+- satisfying perfect loop: #satisfying×15, #loop×4, #3danimation×4, #perfectloop×4, #asmr×4, #oddlysatisfying×3, #polyrhythm×1, #infinite×1, #puzzle×1, #2danimation×1
+- void loop satisfying: #satisfying×15, #loop×8, #3danimation×4, #oddlysatisfying×4, #asmr×4, #perfectfit×1, #perfectloop×1, #3dloop×1, #satisfyingvideo×1, #infinite×1
 - ballart: #haaland×14, #ballart×9, #trending×8, #football×5, #animation×5, #viral×5, #fifa×4, #youtubeshorts×4, #ballwalagame×3, #colorball×3
 - satisfying @SE: #satisfying×14, #asmr×6, #experiment×3, #oddlysatisfying×2, #respect×2, #epoxyfloor×2, #footcare×1, #4chair×1, #hairmask×1, #hairtransformation×1
+- satisfying 3d simulation asmr @SE: #asmr×14, #satisfying×10, #simulation×7, #oddlysatisfying×5, #3danimation×4, #3d×4, #blender×2, #physics×1, #simulator×1, #blender3d×1
 - چت خنده دار با مادر @AF: #طنز×14, #خنده×13, #فان×7, #مادر×6, #خنده_دار×4, #comedy×3, #مامان×3, #کمدی×3, #funny×2, #خانواده×2
 - balls fill the shape satisfying: #satisfying×13, #simulation×10, #viral×5, #physics×4, #oddlysatisfying×3, #3danimation×2, #asmr×2, #shortsfeed×1, #youtubeshorts×1, #animation×1
+- satisfying 3d simulation asmr: #asmr×13, #satisfying×10, #simulation×6, #oddlysatisfying×4, #3danimation×4, #3d×4, #blender×2, #physics×1, #simulator×1, #blender3d×1
 - satisfying 3d simulation asmr @US: #asmr×13, #satisfying×7, #3d×5, #3danimation×4, #simulation×3, #animation×3, #physics×3, #blender×2, #oddlysatisfying×2, #3dsimulation×1
 - ене келін әзіл @KZ: #келін×13, #ене×11, #әзіл×7, #отбасы×6, #енеменкелін×4, #қазақстан×3, #әзілдер×3, #врек×2, #rek×2, #пранк×2
-- жизненные шутки: #юмор×13, #анекдот×6, #приколы×6, #короткиеанекдоты×4, #анекдоты×4, #семья×2, #смешно×2, #жена×2, #муж×2, #comedy×2
+- факты: #факты×12, #корея×5, #интересно×4, #наука×4, #facts×3, #viralvideo×1, #bride×1, #wedding×1, #собака×1, #кино×1
+- қазақша: #қазақша×12, #эдит×6, #казакша×4, #рекомендации×3, #roblox×3, #крафтбек×3, #майнкрафтқазақша×3, #rek×2, #игры×2, #тренды×2
 - kulor asmr @SE: #asmr×12, #satisfying×5, #satisfyingvideo×4, #asmrcommunity×4, #fyp×4, #asmrsounds×3, #asmrsound×3, #christmas×3, #navidad×3, #xyzbca×3
 - marbles asmr satisfying: #marblerun×12, #asmr×10, #marblerace×5, #marblesrace×5, #satisfying×5, #marblesofig×4, #marbleasmr×4, #satisfyingmarble×3, #spiralmarble×3, #oddlysatisfying×2
 - satisfying glass asmr: #asmr×12, #satisfying×4, #nature×3, #oddlysatisfying×2, #blender×2, #grass×2, #lawntransformation×1, #lawn×1, #lawncare×1, #stihl×1
 - o'zbekcha shorts: #tiktopuz×12, #uzbekistan×5, #uzbek×4, #tiktok×3, #uzb×3, #rek×3, #byhojiakbar×2, #kulguli×2, #edit×1, #edits×1
-- marblerace: #marblerace×11, #marblerun×10, #asmr×2, #oddlysatisfying×2, #relaxing×2, #satisfying×2, #beggin×1, #cartman×1, #singer×1, #singning×1
+- интересные факты: #факты×12, #интересныефакты×11, #интересно×3, #наука×3, #животные×2, #технологии×2, #истории×2, #рекомендации×2, #история×2, #арбуз×1
+- marblerace: #marblerace×11, #marblerun×11, #marblemusic×3, #satisfying×3, #ytshorts×1, #asmr×1
 - text message story shorts @US: #textingstory×11, #storytime×6, #texting×5, #texts×4, #textstories×4, #funnytexts×2, #minecraftparkour×2, #sadsong×2, #story×2, #lovestory×1
 - toy brick perfect loop satisfying: #satisfying×11, #3danimation×4, #loop×1, #lego×1, #metal×1, #relaxing×1, #simulation×1, #asmr×1, #oddlysatisfying×1
-- мудрые слова о жизни: #цитаты×11, #жизнь×6, #мудрость×5, #саморазвитие×4, #мотивация×4, #цитатыпрожизнь×3, #любовь×3, #мудрыеслова×2, #рек×2, #психология×2
+- мудрые слова о жизни: #цитаты×11, #жизнь×7, #мудрость×5, #мотивация×4, #рекомендации×4, #рек×3, #саморазвитие×3, #мудрыеслова×2, #психология×2, #вдохновение×2
 - переписка мужа и жены: #юмор×11, #переписка×10, #жена×9, #муж×9, #отношения×6, #прикол×4, #смех×4, #семья×3, #смехпродлеваетжизнь×3, #дети×2
 - aile grubu mesajları shorts @TR: #komedi×10, #whatsapp×3, #komik×2, #mizah×2, #automobile×1, #mesaj×1, #pov×1, #saka×1, #2×1, #komikmesajlar×1
 - 2027 satisfying: #satisfying×10, #asmr×9, #2027×6, #oddlysatisfying×5, #newyear×4, #fyp×3, #relaxing×3, #memes×2, #new×2, #viral×2
@@ -177,28 +182,22 @@
 - infinite loop satisfying 3d: #satisfying×10, #loop×3, #blender×2, #simulation×2, #oddlysatisfying×2, #3d×1, #asmr×1, #3dloop×1, #shots×1, #3danimation×1
 - perfect loop satisfying: #satisfying×10, #3danimation×3, #loop×3, #perfectloop×2, #asmr×2, #3×1, #animation×1, #cgi×1, #2danimation×1
 - perfect loop satisfying christmas: #satisfying×10, #3danimation×4, #christmas×1, #igorx56gd×1, #perfectloop×1, #roblox×1, #shortsyoutube×1, #asmr×1
-- satisfying 3d loop: #satisfying×10, #3danimation×8, #asmr×7, #oddlysatisfying×4, #blender×3, #blender3d×2, #perfectloop×2, #3d×1, #loop×1, #roblox×1
 - satisfying loop 3d: #satisfying×10, #3danimation×5, #oddlysatisfying×5, #loop×4, #3d×2, #roblox×2, #animation×1, #asmr×1, #3dart×1, #simulation×1
 - spot the loop satisfying: #satisfying×10, #3danimation×3, #oddlysatisfying×3, #loop×1, #perfectloop×1, #9×1
 - saas bahu chat shorts @IN: #comedy×10, #funny×9, #saasbahu×8, #ytshorts×7, #trending×4, #shortsfeed×3, #funnyshorts×3, #fun×2, #share×2, #yt×2
-- интересные факты: #интересныефакты×10, #факты×7, #наука×3, #short×2, #youtubeshorts×2, #интересно×2, #истории×2, #хочуфакты×2, #вызнал×1, #рекомендации×1
 - چت با مامان shorts @AF: #مادر×10, #مامان×8, #فان×6, #طنز×5, #خنده×4, #شورت×3, #عشق×3, #زندگی×3, #love×2, #momlife×2
-- 3dsimulation: #3danimation×9, #satisfying×9, #3dsimulation×6, #blender3d×5, #asmr×5, #oddlysatisfying×3, #loop×1, #marblerun×1, #3d×1, #khoahoc×1
-- satisfying: #satisfying×9, #asmr×4, #squishy×2, #ice×1, #closeup×1, #experiment×1, #macro×1, #bamboohouse×1, #kindboss×1, #kindness×1
+- satisfying: #satisfying×9, #asmr×3, #alberteinstein×3, #physics×3, #sigmaphysics×3, #slime×2, #squishy×2, #shortsviral×2, #viral×2, #birds×2
 - satisfyingsounds: #asmr×9, #viral×5, #satisfying×3, #beatbox×3, #tiktok×3, #asmrsoap×3, #satisfyingsounds×3, #soap×2, #asmrsounds×2, #soaps×2
 - ailə qrupu yazışma shorts @AZ: #komedi×9, #whatsapp×7, #komik×6, #mizah×4, #mesaj×3, #saka×3, #komikmesajlar×3, #automobile×2, #grup×2, #1×2
-- satisfying 3d simulation asmr: #asmr×9, #satisfying×7, #simulation×3, #blender×3, #3d×3, #3danimation×2, #oddlysatisfying×2, #3dsimulation×1, #softbody×1, #physics×1
-- satisfying 3d simulation asmr @SE: #asmr×9, #satisfying×7, #simulation×3, #blender×3, #3d×3, #3danimation×2, #oddlysatisfying×2, #3dsimulation×1, #softbody×1, #physics×1
+- 3dsimulation: #3danimation×8, #satisfying×6, #asmr×5, #oddlysatisfying×4, #3dsimulation×4, #blender3d×4, #diceworld×1, #carcrash×1, #drivingfails×1, #roadaccident×1
 - balls fill the shape: #satisfying×8, #simulation×4, #oddlysatisfying×2, #physics×1, #viral×1, #physic×1, #asmr×1, #shapes×1, #relaxing×1
-- can multiplying balls fill: #satisfying×8, #simulation×6, #asmr×3, #physics×3, #bouncingball×2, #satisfyingvideos×2, #oddlysatisfying×2, #001×1, #chaos×1, #chainreaction×1
 - dice loop satisfying: #satisfying×8, #asmr×5, #14×1, #loop×1
 - reverse satisfying rebuild: #satisfying×8, #asmr×5, #oddlysatisfying×3, #restoration×3, #beforeandafter×2, #258×1, #rustremoval×1, #diy×1, #rustling×1, #short×1
+- satisfying 3d loop: #asmr×8, #3danimation×7, #satisfying×6, #oddlysatisfying×3, #loop×3, #blender×2, #blender3d×2, #3d×1, #infinite×1, #puzzle×1
 - satisfying loop 2027: #satisfying×8, #2027×3, #asmr×3, #physics×2, #newyear×2, #loop×1, #happynewyear×1, #keneticloops×1, #newyearcountdown×1, #waves×1
 - переписка shorts: #переписка×8, #переписки×4, #шутки×3, #истории×2, #чат×2, #мем×2, #юмор×2, #авито×1, #тг×1, #щп×1
-- факты: #факты×7, #корея×3, #facts×2, #интересно×2, #наука×2, #bride×1, #wedding×1, #viralvideo×1, #стиль×1, #fyp×1
 - marble race uzbekistan: #marblerace×7, #marblesrace×6, #uzbekistan×5, #games×4, #worldcup2026×3, #marblerun×2, #football×2, #england×2, #worldcup×2, #portugal×1
 - mesajlaşma komik shorts @TR: #komik×7, #mizah×5, #komedi×4, #komikmesajlar×4, #dublaj×3, #keşfet×3, #keşfetteyiz×3, #1×2, #memes×2, #whatsappstatus×2
-- christmas ornament shatter: #satisfying×7, #asmr×2, #christmas×1, #oddlysatisfying×1, #relaxing×1, #youtubeshorts×1
 - marble art picture: #viral×7, #art×3, #painting×3, #artist×2, #coloring×2, #colormixing×2, #like×2, #epoxy×1, #arttimelapse×1, #fyp×1
 - new year satisfying 3d: #3dprinting×7, #asmr×5, #christmas×3, #satisfying×3, #fidget×2, #makerworld×2, #2027×1, #animation×1, #new×1, #simulation×1
 - смешная переписка: #мем×7, #переписка×7, #мемы×5, #переписки×5, #приколы×4, #смешно×4, #прикол×4, #юмор×4, #чат×2, #рекомендации×2
@@ -207,25 +206,27 @@
 - happy new year 2027 shorts: #happynewyear×6, #2027×5, #ytshorts×4, #newyear2027×4, #status×3, #viral×3, #newyear×3, #english_quotes×2, #motivation×2, #shortsfeed×2
 - kelin qaynona @UZ: #qaynona×6, #kelin×5, #rek×2, #uzbekistan×2, #love×2, #oila×2, #aihanifa×1, #comedy×1, #komediya×1, #muxabbaturinova×1
 - marble art shorts: #art×6, #viral×4, #satisfying×3, #painting×2, #trending×2, #nailart×2, #marble×2, #ai×1, #viralshorts×1, #wallpainting×1
-- christmas satisfying 3d: #satisfying×6, #asmr×5, #christmas×4, #3danimation×2, #3dprinting×2, #loop×1, #fyp×1, #blender×1, #christmastree×1, #entina3d×1
+- mashina poygasi: #poyga×6, #cobalt×3, #damas×2, #moshina×2, #nexia2×2, #cars×2, #mashinalar×2, #rek×2, #uzbekistan×2, #spark×2
+- christmas ornament shatter: #satisfying×6, #asmr×2, #christmas×1, #oddlysatisfying×1, #relaxing×1, #youtubeshorts×1
 - переписка shorts @TJ: #переписка×6, #прикол×3, #юмор×2, #memes×2, #смешно×2, #общение×1, #жиза×1, #рекомендации×1, #бизнес×1, #мем×1
 - переписка с мамой: #переписка×6, #мама×3, #мемы×2, #юмор×2, #приколы×1, #страх×1, #laaaaaugh×1, #смeeeх×1, #страшно×1, #asmr×1
 - desifamily: #desifamily×5, #comedy×5, #funny×4, #fyp×3, #trending×3, #ytshorts×2, #funnyvideos×2, #indianvlogger×2, #masti×2, #reels×2
-- mashina poygasi: #poyga×5, #mashinalar×4, #damas×3, #uzbekistan×3, #gentra×2, #nexia×2, #cars×1, #rally×1, #moshina×1, #motivation×1
-- will the ball multiply: #satisfying×5, #simulation×4, #bouncingball×3, #asmr×3, #physics×3, #satisfyingvideos×2, #growingball×1, #music×1, #musica×1, #physicssimulation×1
+- christmas satisfying 3d: #asmr×5, #satisfying×5, #3d×2, #tetris×1, #christmas×1, #fyp×1, #3danimation×1, #loop×1, #toys×1, #balls×1
 - oila chati @UZ: #cat×5, #meme×1, #oila×1, #uia×1, #happy×1, #subscribe×1, #ytshorts×1, #humor×1, #chaat×1, #shortsfeed×1
 - what are balls drawing: #art×5, #drawing×5, #sports×2, #ytshorts×2, #easydrawing×2, #ball×1, #howto×1, #viral×1, #football×1, #kids×1
 - yazışma shorts @AZ: #komedi×5, #komik×5, #mizah×4, #keşfet×4, #yazışma×4, #mesaj×2, #whatsapp×2, #sevgili×2, #keşfetbeniöneçıkar×2, #eğlence×2
-- гонка шариков: #marblerace×5, #asmr×4, #marblerun×4, #гонкашариков×3, #marbles×2, #sensory×2, #global×1, #интересныефакты×1, #рек×1, #рекомендации×1
-- мультик про кота: #мультик×5, #аудиодлядетей×2, #kote×1, #kotekitty×1, #трикота×1, #мультикидлядетей×1, #cartoon×1, #анимация×1, #котэ×1, #лбиск×1
-- мультики для малышей: #мультик×5, #animation×1, #царевна×1, #союзмультфильм×1, #школьныйсезон×1, #pinkfong×1, #детскиемультики×1, #мультфильм×1, #аудиодлядетей×1, #мультикидлядетей×1
+- гонка шариков: #asmr×5, #marblerace×5, #marblerun×4, #marbles×2, #sensory×2, #шарики×2, #гонкашариков×2, #английский×1, #игрушки×1, #игры×1
 - қазақша переписка @KZ: #переписка×5, #казахстан×4, #юмор×2, #казакша×2, #отношения×2, #қазақтілі×2, #а4×1, #песня×1, #like×1, #видеоприколы×1
 - chat wa lucu keluarga shorts @ID: #au×4, #fakechat×3, #family×3, #fypシ×3, #keluarga×3, #fyp×3, #chat×3, #foryoupage×2, #lucu×2, #funny×2
 - er xotin hazil @UZ: #erxotin×4, #komediya×3, #rek×3, #hazil×3, #kulgi×2, #uzbekcomedy×2, #yumor×2, #kulgili×2, #прикол×2, #kishlaktales×1
 - kulgili yozishmalar @UZ: #kulgu×4, #kulguli×4, #yozishmalar×3, #rek×3, #uzbekistan×3, #comedy×3, #love×2, #1m×2, #prikol×2, #funny×2
 - happy new year 2027 satisfying: #satisfying×4, #happynewyear2027×2, #newyear2027×1, #смешиваниецветов×1, #удовлетворение×1, #pop×1, #viralshorts×1, #newyear×1, #happynewyear×1, #usa×1
 - infinite marimba perfect loop: #satisfying×4, #asmr×3, #music×1, #sound×1, #3dloop×1, #loop×1, #oddlysatisfying×1
+- marble vs marble 3d: #asmr×4, #3danimation×2, #oddlysatisfying×2, #satisfying×2, #marblerun×1, #loop×1, #plinko×1, #marble×1
+- мультик про кота: #мультик×4, #аудиодлядетей×2, #kote×1, #kotekitty×1, #funny×1, #cartoon×1, #мультикидлядетей×1, #анимация×1, #котэ×1
 - tillfredsställande: #satisfying×3, #trending×1, #youtube×1, #avslappnande×1, #experiment×1, #kopplaav×1, #rolig×1, #tillfredsställande×1, #varmluftsballong×1, #искусство×1
+- can multiplying balls fill: #satisfying×3, #simulation×3, #oddlysatisfying×2, #asmr×2, #physics×2, #bouncingball×1, #relaxing×1, #satisfyingvideos×1, #001×1
+- dice void loop: #animation×3, #satisfying×3, #asmr×3, #3danimation×2, #dice×2, #oddlysatisfying×2, #diceart×1, #satisfyingloop×1, #arduino×1, #loop×1
 - family group chat shorts @US: #comedy×3, #funny×3, #fyp×1, #jokes×1, #memes×1, #reels×1, #short×1, #trending×1, #групповойчат×1, #смешнаяистория×1
 - funny texts @PH: #funny×3, #outofcontext×2, #screenshot×1, #texts×1, #aiprank×1, #cantina×1, #textingprank×1, #humor×1, #memes×1, #slideshow×1
 - funny texts from parents shorts @US: #textingstory×3, #dad×3, #prank×3, #textprank×3, #textstories×2, #funny×2, #aiprank×2, #textstory×1, #fypシ×1, #lumavibes×1
@@ -236,31 +237,33 @@
 - new year 2027 satisfying 3d: #newyear2027×3, #satisfying×2, #asmr×2, #3danimation×1, #oddlysatisfying×1, #trending×1, #viral×1, #ball×1, #graphicdesign×1, #trendingshorts×1
 - only geniuses can solve shorts @US: #iqtest×3, #mathpuzzle×3, #fyp×2, #numberpuzzle×2, #reasoning×2, #brainteaser×2, #education×2, #riddle×2, #riddles×2, #shortsfeed×2
 - whatsapp chat story hindi @IN: #comedy×3, #chats×2, #shortvideos×2, #funny×2, #whatsapp×1, #settings×1, #techurdu×1, #whatsapptips×1
-- интересные факты природа: #природа×3, #факты×2, #наука×1, #невероятно×1, #современем×1, #птицы×1, #интересныеместа×1, #необычныеместа×1, #animaledit×1, #animals×1
-- сказка мультфильм для детей: #мультик×3, #мультфильмы×1, #агниябарто×1, #стихидлядетей×1, #новогоднеевидео×1, #сказкадлядетей×1, #золотаяколлекция×1, #союзмультфильм×1
+- will the ball multiply: #asmr×3, #physics×3, #simulation×3, #satisfying×3, #bouncingball×2, #satisfyingvideos×2, #relaxing×1, #001×1, #90×1, #animatedshorts×1
+- сказка мультфильм для детей: #мультик×3, #мультфильм×1, #мультфильмы×1, #длядетей×1, #сказка×1, #ёжик×1, #агниябарто×1, #стихидлядетей×1, #мультикидлядетей×1, #тайнылукоморья×1
 - қазақша чат әзіл @KZ: #әзіл×3, #казахстан×2, #ауыл×1, #ауылдасветөшкенде×1, #қазақшаәзілдер×1, #балалар×1, #жаңажыл×1, #жиза×1, #мама×1, #прикол×1
 - хушдоман келин чат shorts @TJ: #келин×3, #youtubeshorts×3, #rek×2, #top×2, #uzbekistan×2, #kelin×2, #moda×2, #2025×1, #дуэт×1, #тикток×1
 - Cartoon Friend 3: #happytreefriends×2, #edit×1, #lumpy×1, #animatedseries×1, #cartoon×1, #funny×1, #tvseries×1, #43×1, #58×1, #boyanddragon×1
 - family group chat funny @US: #comedy×2, #foryou×1, #fyp×1, #семья×1, #смешно×1, #сша×1, #familygroupchat×1, #crazy×1, #comedyshorts×1, #groupchat×1
 - funny text messages @ID: #funny×2, #outofcontext×1, #screenshot×1, #texts×1, #aiprank×1, #cantina×1, #textingprank×1
+- kite satisfying 3d: #kite×2, #monokitefighter×2, #asmr×1, #foryou×1, #kites×1, #rainbow×1, #feed×1, #zacdfilms×1, #bertbuildsit×1, #инженерия×1
 - kulgili videolar @UZ: #student×2, #umidvines×2, #zeboraximova×2, #abboskenja×1, #comedy×1, #uzbvine×1, #vine×1
-- marble vs marble 3d: #asmr×2, #satisfying×2, #blender3d×1, #marblerace×1, #marblerun×1, #1×1, #marble×1, #3danimation×1, #loop×1, #oddlysatisfying×1
 - oddly satisfying 3d @ID: #satisfying×2, #3d×1, #3danimation×1, #asmr×1, #physics×1, #asmrvideo×1, #blender×1, #oddlysatisfying×1, #reels×1, #viralreels×1
 - qaynona yozishma @UZ: #qaynona×2, #oila×1, #qaynonakelin×1, #uzbekserial×1, #biznes×1, #kelinci×1, #online×1, #oriflame×1, #rek×1, #oʻzbek×1
-- мультик про зиму для детей: #мультик×2, #песенка×1, #зима×1
+- после 40 нельзя цитаты: #психология×2, #отношения×1, #мудростьизтакси×1, #мужчины×1, #мотивация×1, #мудрость×1, #цитаты×1
 - sharlar poygasi: #balloon×2, #ballons×1, #boomboompop×1, #poppballons×1, #yangi_yil×1, #новыйгод×1, #2×1, #гонкашаров×1, #ктоупадётпоследним×1, #мраморнаягонка×1
+- мультики для малышей: #мультик×2, #animation×1, #царевна×1, #союзмультфильм×1, #школьныйсезон×1, #pinkfong×1
 - қай қала жеңеді: #2025×2, #dance×2, #love×1, #music×1, #nn×1, #rek×1, #wedding×1, #той×1, #қайқала×1, #2026×1
 - محادثة مضحكة مع امي shorts @EG: #ضحك×2, #كوميديا×2, #youtubesho×1, #الامهات×1, #مضحك×1, #مواقف_مضحكة×1, #funny×1, #viral×1, #تحشيش×1, #ترند×1
-- marble race countries: #5×1, #satisfying×1, #simulation×1
 - balls fill silhouette picture: #cricut×1, #cricutfoil×1, #paint×1, #paintfill×1
 - new year 2027 loop: #dj×1, #happy×1, #livemusic×1, #vision×1, #vj×1, #vjloops×1, #satisfying×1, #4kvideo×1, #animated×1, #hd×1
 - oddly satisfying asmr: #asmr×1, #fyp×1, #makeuprepair×1, #oddly×1, #oddlysatisfying×1, #satisfying×1, #unboxing×1
-- one marble vs million: #marblerace×1, #colors×1, #funny×1, #shortvideo×1, #viral×1
+- one marble vs million: #marbles×1, #satisfying×1, #simulation×1, #marblerace×1
 - spot the difference shorts @US: #spotthedifference×1, #braintestsolution×1, #quiz×1, #trending×1, #viral×1
 - tillfredsställande @SE: #tillfredsställande×1
-- после 40 нельзя цитаты: #мудростьизтакси×1, #мужчины×1, #психология×1
+- интересные факты природа: #индонезия×1, #невероятно×1, #современем×1, #animaledit×1, #animals×1, #wildlife×1, #дикаяприрода×1, #животные×1
+- мультик про зиму для детей: #мультик×1, #песенка×1
 - desi family chat shorts @IN: #chotabhai×1, #indian×1, #school×1
 - funny text messages shorts @US: #1×1
+- marbles pouring asmr: #86×1
 - what picture will appear balls: #art×1, #drawing×1, #howto×1, #soccerball×1
 - қазақша әзіл shorts @KZ: #5×1, #ауылбалалары×1, #кино×1, #күлкілі×1, #мультфильм×1, #қазақша×1, #әзіл×1
 - yozishmalar @UZ: #hazil×1, #kulgu×1, #oila×1, #ozbekiston×1, #uzbekistan×1, #yozishma×1, #yozishmalar×1, #переписка×1

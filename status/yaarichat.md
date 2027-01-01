@@ -1,26 +1,16 @@
 # Yaari Chat  (@yaarichat)
-Проверено: 2026-12-31 19:55 UTC
+Проверено: 2027-01-01 07:04 UTC
 
 - Страница канала: HTTP 200; ID: UCCRN6OoNQydbry0DY2JHLiw
+- RSS: попыток 4, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-31 16:01 · 717 просм. · Naye saal ka resolution 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · ksrlpG2is-o
-- 2026-12-31 12:01 · 995 просм. · New Year party plan 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · HnU2M7G-dPo
-- 2026-12-31 06:36 · 1097 просм. · Best friend ki New Year shayari 🤣 Beizzati ho gayi | Funny WhatsApp Chat | मज़ेदार चैट #shorts · HJ-fg9F3oEY
-- 2026-12-30 16:01 · 2135 просм. · Paani ka formula? Bunty: H I J K L M N O 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · PLLDRg992io
-- 2026-12-30 12:01 · 1125 просм. · Behen ki tareef pe bharosa mat karna 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · yXml37E5ceI
-- 2026-12-30 06:31 · 1269 просм. · Mausi: «Bas chai pe aa jao» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · iWdRgX219V8
-- 2026-12-29 16:02 · 1016 просм. · Bunty ka Billionaire Business Idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · XxRS6o679FM
-- 2026-12-29 12:01 · 1206 просм. · Exam ki taiyari ka naya tareeka 🤣 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · uwP5sgXQVIs
-- 2026-12-29 06:31 · 1953 просм. · Biwi: «Sirf dekhne ja rahe hain» 🤣 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · hrcTB2ky76I
-- 2026-12-28 16:01 · 1412 просм. · Haathi fridge mein kaise jaayega? 🤯 99% fail | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 8O4lLgQeuFo
-- 2026-12-28 12:01 · 1918 просм. · Homework na karne ka sabse solid bahana 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · H9ClFDBp-HY
-- 2026-12-28 06:31 · 1085 просм. · Jab Mummy ko thand lagti hai 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · Ea2epgXlDVY
-- 2026-12-27 16:12 · 26 просм. · Aisa Sawal Kabhi Suna Hai? 😂 Last wala best | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 6Li9tLyp_GU
-- 2026-12-27 12:01 · 1649 просм. · Zero investment wala business idea 💡😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 3j-ODhtrQUw
-- 2026-12-27 06:31 · 1314 просм. · Salary aayi aur gayi — kahan? 😅 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts · jdCFCIV5ag4
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
+- ? · Mummy: «12 baje video call karna» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts · c9qbozgy2Dw
 - ? · Naye saal ka resolution 😂 | Desi Family Group Chat | देसी फैमिली ग्रुप चैट #shorts · ksrlpG2is-o
 - ? · New Year party plan 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · HnU2M7G-dPo
 - ? · Best friend ki New Year shayari 🤣 Beizzati ho gayi | Funny WhatsApp Chat | मज़ेदार चैट #shorts · HJ-fg9F3oEY
@@ -50,4 +40,3 @@
 - ? · Har group mein ek aisa banda hota hai 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · 01ViGyEEqaU
 - ? · 1 hour late for date… my excuse 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · rOT6CyR5A-Y
 - ? · Asked Papa for coaching fees 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · CL2JE1iDCig
-- ? · Friend asked for money again 💀 | Funny WhatsApp Chat | मज़ेदार चैट #shorts · tzjz7ZUU3sw
