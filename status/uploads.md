@@ -35,3 +35,4 @@
 | 2026-12-31 | 3 | №35 | tj_group_tuhfa | https://youtube.com/shorts/TqjdgixZrTg | public |
 | 2027-01-01 | 1 | №36 | tj_bibi_soli_nav | https://youtube.com/shorts/atJdjyTaIfM | public |
 | 2027-01-01 | 2 | №37 | tj_zan_ocha | https://youtube.com/shorts/EWuGAIKdoyU | public |
+| 2027-01-01 | 3 | №38 | tj_hamsoya_remont | https://youtube.com/shorts/HSvC7GhzmNA | public |
