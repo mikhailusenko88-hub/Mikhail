@@ -37,7 +37,8 @@
   "tr_grup_yilbasi_kim",
   "tr_dede_yilbasi",
   "tr_g_davetiye",
-  "tr_es_derbi"
+  "tr_es_derbi",
+  "tr_g_apartman"
  ],
  "history": [
   {
@@ -419,6 +420,16 @@
    "title": "Zeynep: «Akşam annemlere gidiyoruz» 😅 Eşimle Mesajlaşma #shorts",
    "pl": true,
    "at": "2027-01-01 17:21 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 3,
+   "key": "tr_g_apartman",
+   "no": 39,
+   "link": "https://youtube.com/shorts/wNfOnOlZ3YI",
+   "title": "Apartman grubunda «Çöpü kapıya kim bırakıyor?» kavgası 😳 #shorts",
+   "pl": true,
+   "at": "2027-01-01 20:21 МСК"
   }
  ]
 }

@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 2: переписка №38 tr_es_derbi https://youtube.com/shorts/VsFsHgoUeB8, за 30 с
+ВЫЛОЖЕНО 2027-01-01 слот 3: переписка №39 tr_g_apartman https://youtube.com/shorts/wNfOnOlZ3YI, за 44 с
 
 {
- "title": "Zeynep: «Akşam annemlere gidiyoruz» 😅 Eşimle Mesajlaşma #shorts",
- "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, akşam annemlere gidiyoruz\n— Bu akşam derbi var aşkım 😅\n— Annem senin için karnıyarık yapıyor\n— ...\n— Saat kaçta?\n— 21:00\n— Maç da 21:00 😅\n— Babam da Fenerli. Televizyon açık olacak 🙂\n— Geliyorum! 😍\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Apartman grubunda «Çöpü kapıya kim bırakıyor?» kavgası 😳 #shorts",
+ "description": "Apartman Grubu 🙂\n\nYönetici: Arkadaşlar, biri her gece çöpü kapının önüne bırakıyor 😠\nDaire 5: Biz değiliz, biz çöpü sabah atıyoruz\nDaire 2: Kedi koyuyordur belki 🤔\nDaire 7: Kedi poşeti bağlıyor mu?\nAnnem: Bizim kat tertemiz, her sabah bakıyorum\nYönetici: Kamera kaydına baktım. Saat 23:40\nDaire 5: Kim kim??\nYönetici: Mavi terlikli biri…\nDaire 7: Yönetici bey, sizin terlikler mavi 👀\nYönetici: Toplantı yarına ertelendi 😅\n\nKimi hatırladınız? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-17:20:42 режим publish, событие workflow_dispatch
-17:20:42 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-17:20:45   переписка tr_es_derbi: 9 сообщений, ролик 22.7 с
-17:21:09 переписка №38 tr_es_derbi отрендерена за 27 с (2.1 МБ)
-17:21:11 YouTube: https://youtube.com/shorts/VsFsHgoUeB8
-17:21:12 в плейлисте
-17:21:12 статус: public uploaded
+20:20:39 режим publish, событие workflow_dispatch
+20:20:40 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+20:20:43   переписка tr_g_apartman: 10 сообщений, ролик 30.2 с
+20:21:20 переписка №39 tr_g_apartman отрендерена за 41 с (2.9 МБ)
+20:21:22 YouTube: https://youtube.com/shorts/wNfOnOlZ3YI
+20:21:24 в плейлисте
+20:21:24 статус: public uploaded
