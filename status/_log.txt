@@ -1,81 +1,55 @@
-2027-01-01 06:14 UTC
-200 https://www.youtube.com/@Beautiful_shorts-s6u
-200 avatar Beautiful_shorts-s6u
-200 banner Beautiful_shorts-s6u
-200 https://www.youtube.com/@Beautiful_shorts-s6u/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?playlist_id=UU6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-200 https://www.youtube.com/@Beautiful_shorts-s6u/videos
-200 https://www.youtube.com/@LoopVerse-Aj
-200 avatar LoopVerse-Aj
-200 banner LoopVerse-Aj
-200 https://www.youtube.com/@LoopVerse-Aj/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-200 https://www.youtube.com/@forsomereasonsatisfying
-200 avatar forsomereasonsatisfying
-200 banner forsomereasonsatisfying
-200 https://www.youtube.com/@forsomereasonsatisfying/shorts
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC3wi2Dc-LXIn8d_4x13U9lw
-200 https://www.youtube.com/@satisfyingshortly
-200 avatar satisfyingshortly
-200 banner satisfyingshortly
-200 https://www.youtube.com/@satisfyingshortly/shorts
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-503 https://www.youtube.com/feeds/videos.xml?playlist_id=UU0Wq-y-Fx1hgnsUJV8VtEvg
-200 https://www.youtube.com/feeds/videos.xml?channel_id=UC0Wq-y-Fx1hgnsUJV8VtEvg
-200 https://www.youtube.com/results?search_query=void%20loop%20satisfying&sp=EgIIBA%3D%3D
-ERR oembed TPElP5D9_9g HTTP Error 401: Unauthorized
-200 https://www.youtube.com/@Zybro3D
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCgdJ6PmX3IZq-CWLp2GU88g
-200 https://www.youtube.com/@MarbleMelodyLab3D
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCy_2SkHbODHh-iIsvX8K4RQ
-200 https://www.youtube.com/@Beautiful_shorts-s6u
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-200 https://www.youtube.com/@LoopVerse-Aj
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuME3S4ZImvI62ypBlMj5gA
-200 https://www.youtube.com/@GearPop_Lab
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCCdeyVzzot47mFYItTLSkxA
-200 https://www.youtube.com/@OddlyOnLoopDaily
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC7dyr1NNRP27xNiS7zIZPFg
-200 https://www.youtube.com/@Loophole-n9o
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC8ufoOXbodgvWJB2XmfFduw
-200 https://www.youtube.com/@Loopaluma
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6uJaz-Y8oiV10uqIgaVi5A
-200 https://www.youtube.com/hashtag/satisfying/shorts
-200 https://www.youtube.com/@MarynaAksenov
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCfGAa7X3gpPCNxwfG2di66A
-200 https://www.youtube.com/@NovaMind101
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCaialC614wyytO6pGbwUAyQ
-200 https://www.youtube.com/@ShivKumari_6
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0QeRhL8pIE1lQJLDn3Hgxw
-200 https://www.youtube.com/@CADCOMPANY-23
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCx52EZrPHER03BbNbYwoTdg
-200 https://www.youtube.com/@furkitoons
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCieAEZJOqdY7BDxDBvYoung
-200 https://www.youtube.com/@CL_Animationz
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCLbFbEBHb3j8rrUJbFHgi5w
-200 https://www.youtube.com/@PaleMemories-l3k
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCJrQTxnGx6s1HKymUNbpTAQ
-200 https://www.youtube.com/@AlienInventory
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCleK0-AeoikhP0wx4QuMW4w
-200 https://www.youtube.com/results?search_query=satisfying%20perfect%20loop&sp=EgIIBA%3D%3D
-200 https://www.youtube.com/@SnugPlop
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC2-jZzrsm8OKukQ3Rkjer9Q
-200 https://www.youtube.com/@loopstill
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCNOnDjstsCvX4oyY4c5xusw
-200 https://www.youtube.com/@beyondx-e9s
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCHCGbPBGTpAhZBJbPajpr6Q
-200 https://www.youtube.com/@WatchLoopool
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCU8lninBb4MfG5l4DgnPbew
-200 https://www.youtube.com/@loopshoop6
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCeFHEy8AvjIghGbpbLQRtNA
-200 https://www.youtube.com/@SatisfyScapeDaily
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCvA99Hbue2ov8txeLxW-yvw
-200 https://www.youtube.com/@SpiralLabTv
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UCx0riqd6l9MfmPvX1XDGmyw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-503 https://www.youtube.com/feeds/videos.xml?channel_id=UC6rsqAcsearK9uRE38bRbmw
-RSS Beautiful_shorts-s6u: не ответил за 5 попыток — данные только с вкладок
+2027-01-01 06:26 UTC
+200 https://www.youtube.com/results?search_query=dice%20void%20loop&sp=EgIIBA%3D%3D
+200 https://www.youtube.com/@LoopTiles3D
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCZAl48uNlFqiyeJ5_BmgSRw
+200 https://www.youtube.com/@tumbloop-c7c
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCJ_jNrRUp93vzJmOBDjcq8g
+200 https://www.youtube.com/@Satisfy_Lab3D
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCwTjeVL_cB5g_C7mtdgr18g
+200 https://www.youtube.com/@MrPinova
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCwvYWIo3kXQ40D748fDqqBA
+200 https://www.youtube.com/@InfiniteFit3D
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCN8UkZ-TUsaXBgUCvVOb0yw
+200 https://www.youtube.com/@withfanwaar
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCFpc_GF6ImzyXBORVJkVo_A
+200 https://www.youtube.com/@UltimateDrumMachine
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UC0XDpvmMaW7radxActhRdXA
+200 https://www.youtube.com/@Endlessplay04
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCHx2Gh4_wWogwaDHBjt0E4g
+200 https://www.youtube.com/results?search_query=kite%20satisfying%203d&sp=EgIIBA%3D%3D
+200 https://www.youtube.com/@FruitSliceASMR-c4r
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UC8iXhlp6Xq8UJWKv8s5dCNg
+200 https://www.youtube.com/@BLUEBIRDKITE
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCSwXNZBkM0evikMRiXbZMVA
+200 https://www.youtube.com/@UttamDangi-w4w
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH_zjI6sA0A4Vv6ieFBEOCg
+200 https://www.youtube.com/@MashUnpacks
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCRbCizdvpYjaq32iK5eM2Cw
+200 https://www.youtube.com/@FormBending3D
+200 https://www.youtube.com/feeds/videos.xml?channel_id=UC10HlYGCF3anf6A2ylJ89kA
+200 https://www.youtube.com/@Bertbuildsit
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UC1h9LYFFhI2Qp3hTObNRAmw
+200 https://www.youtube.com/@venomSawing-Art
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCuIZE8qoXPDNlT_PseY1c6g
+200 https://www.youtube.com/@3deegobal
+503 https://www.youtube.com/feeds/videos.xml?channel_id=UCNqaCwscGao4tF3i2IM7c4g
+429 https://www.youtube.com/watch?v=JMang73s068&hl=ru
+ERR player WEB JMang73s068 HTTP Error 403: Forbidden
+ERR player ANDROID JMang73s068 HTTP Error 403: Forbidden
+200 thumb JMang73s068/maxresdefault.jpg 109490 B
+200 thumb JMang73s068/sddefault.jpg 48400 B
+200 thumb JMang73s068/oar2.jpg 167946 B
+200 thumb JMang73s068/hqdefault.jpg 14656 B
+200 thumb JMang73s068/hq1.jpg 10611 B
+200 thumb JMang73s068/hq2.jpg 11468 B
+200 thumb JMang73s068/hq3.jpg 14656 B
+429 https://www.youtube.com/watch?v=TPElP5D9_9g&hl=ru
+ERR player WEB TPElP5D9_9g HTTP Error 403: Forbidden
+ERR player ANDROID TPElP5D9_9g HTTP Error 403: Forbidden
+200 thumb TPElP5D9_9g/maxresdefault.jpg 126057 B
+200 thumb TPElP5D9_9g/sddefault.jpg 68736 B
+200 thumb TPElP5D9_9g/oar2.jpg 182700 B
+200 thumb TPElP5D9_9g/hqdefault.jpg 15852 B
+200 thumb TPElP5D9_9g/hq1.jpg 13937 B
+200 thumb TPElP5D9_9g/hq2.jpg 15852 B
+200 thumb TPElP5D9_9g/hq3.jpg 13662 B
