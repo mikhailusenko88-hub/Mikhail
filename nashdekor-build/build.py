@@ -638,7 +638,7 @@ ART_FOR = {"panel": ("rejki-na-stenu-v-interere", "montazh-stenovyh-panelej"),
            "led": ("kak-sdelat-podsvetku-plintusom", "kak-vybrat-potolochnyj-plintus", "kak-kleit-plintus-iz-duropolimera"),
            "cornice": ("kak-vybrat-potolochnyj-plintus", "kak-otrezat-ugol-potolochnogo-plintusa"),
            "mold": ("moldingi-na-stene-v-interere", "kak-pokrasit-plintus-i-paneli"),
-           "corner": ("montazh-stenovyh-panelej",)}
+           "corner": ("kak-prikleit-ugolok-na-ugol-steny", "montazh-stenovyh-panelej")}   # 01.01.2027: статья об уголках — первой
 def read_more(code, root):
     by = {a["slug"]: a for a in ARTICLES}
     arts = [by[s] for s in ART_FOR.get(code, ()) if s in by]
