@@ -50,3 +50,4 @@
 | 2026-12-31 | 3 | №50 | kg_ini_oyun | https://youtube.com/shorts/KuuRSoMwNto | public |
 | 2027-01-01 | 1 | №51 | kg_apa_marshrutka | https://youtube.com/shorts/AY6nsh-QW6Y | public |
 | 2027-01-01 | 2 | №52 | kg_kuyo_kar | https://youtube.com/shorts/yi6XISEPKHQ | public |
+| 2027-01-01 | 3 | №53 | kg_eje_selfi | https://youtube.com/shorts/d7n_-T0FW_k | public |
