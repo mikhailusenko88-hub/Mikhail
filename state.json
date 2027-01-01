@@ -499,6 +499,16 @@
    "title": "Иним: «Байке, ноутбукуңду бересиңби?» 😂 Жазышуу · Переписка с братом #shorts",
    "pl": true,
    "at": "2026-12-31 16:21 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 1,
+   "key": "kg_apa_marshrutka",
+   "no": 51,
+   "link": "https://youtube.com/shorts/AY6nsh-QW6Y",
+   "title": "Апам: «Маршруткада отурам» 😂 Жазышуу · Переписка с мамой #shorts",
+   "pl": true,
+   "at": "2027-01-01 09:20 МСК"
   }
  ],
  "chat_done": [
@@ -551,6 +561,7 @@
   "kg_dos_31",
   "kg_chapa_podarok",
   "kg_ayal_kurtka",
-  "kg_ini_oyun"
+  "kg_ini_oyun",
+  "kg_apa_marshrutka"
  ]
 }
