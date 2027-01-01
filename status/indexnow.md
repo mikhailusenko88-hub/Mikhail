@@ -1,3 +1,29 @@
+# IndexNow — 2027-01-01 09:37 UTC, коммит 7cc6044
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (17) из 22 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/catalog/ugolki/
+  https://nashdekor.ru/p/a06/
+  https://nashdekor.ru/p/a116/
+  https://nashdekor.ru/stati/
+  https://nashdekor.ru/stati/duropolimer-chto-eto/
+  https://nashdekor.ru/stati/kak-kleit-plintus-iz-duropolimera/
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+  https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
+  https://nashdekor.ru/stati/kak-prikleit-ugolok-na-ugol-steny/
+  https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
+  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
+  https://nashdekor.ru/stati/kak-vybrat-napolnyj-plintus/
+  https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
+  https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
+  https://nashdekor.ru/stati/montazh-stenovyh-panelej/
+  … и ещё 2
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
+  "success":true
+}
+
+---
+
 # IndexNow — 2026-12-31 09:53 UTC, коммит 928c780
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (2) из 6 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -485,32 +511,6 @@
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (1) из 4 изменённых файлов; без изменений по сути (только ?v=): 0
   https://nashdekor.ru/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-19 09:42 UTC, коммит 4f0bdd0
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (134) из 137 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/
-  https://nashdekor.ru/catalog/karnizy/
-  https://nashdekor.ru/catalog/moldingi/
-  https://nashdekor.ru/catalog/paneli-pod-derevo/
-  https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-  https://nashdekor.ru/catalog/plintusy/
-  https://nashdekor.ru/catalog/prihozhaya/
-  https://nashdekor.ru/catalog/reechnye-paneli/
-  https://nashdekor.ru/catalog/stenovye-paneli/
-  https://nashdekor.ru/catalog/tv-zona/
-  https://nashdekor.ru/catalog/ugolki/
-  https://nashdekor.ru/dostavka/
-  https://nashdekor.ru/korzina/
-  https://nashdekor.ru/oplata/
-  https://nashdekor.ru/p/2-10/
-  … и ещё 119
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
   "success":true
