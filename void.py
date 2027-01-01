@@ -13,7 +13,9 @@ blender -b -P void.py -- name=N [frames=…|range=S-E] [res=900x1600] [samples=1
 31.12: pal=pastel — светлая пастель (молочно-белый + розовый, голубой, мятный, сливочный по кольцам), пластик. Повод: самая быстрая бездна
 Loop Verse «4 Rings Around the Void» (2,2 млн) — светлая пастель, а наши кирпичики на тёмном (сердце, матрёшка) слабые.
 31.12 вечер: pal=gc — тёмный металл + малиновый (Loop Verse «Gunmetal & Crimson Bricks Around the Void»), pal=gg — золото + тёмный металл;
-цвета gunc=, crimc= (линейные)."""
+цвета gunc=, crimc= (линейные).
+1.01.2027: pal=amethyst — белый мрамор с золотой рамкой-инкрустацией (mwhite=, mscale=, fr0=, fr1=) + аметистовое стекло (amc=, amc2=,
+trans=, temit=); плитки мрамора повёрнуты на 90°·n по клетке (рисунок разный, петля бесшовная)."""
 import colorsys
 import json
 import math
@@ -154,6 +156,14 @@ _pw = float(A.get("pwhite", "0.95"))           # яркость «белого»
 PWHITE = tuple(v ** 2.2 for v in (_pw, _pw, _pw * 0.98))
 GUNMETAL, CRIMSON = tuple(float(v) for v in A.get("gunc", "0.16,0.17,0.19").split(",")), tuple(float(v) for v in A.get("crimc", "0.55,0.015,0.035").split(","))
 PASTEL = [tuple(v ** 2.2 for v in rgb) for rgb in ((0.96, 0.56, 0.64), (0.55, 0.70, 0.96), (0.52, 0.88, 0.80), (0.97, 0.86, 0.50))]
+# 1.01.2027: pal=amethyst — шахматка: белый мрамор с тонкой золотой рамкой-инкрустацией + аметистовое стекло (кольца через одно
+# темнее/светлее). Повод: в скане «void loop satisfying» за месяц — «Wait for the Last Amethyst Piece… Can You Spot the Loop? 💎»
+# (аметистовое стекло + белые плитки с золотом), а наши кислотные цвета на телефоне выглядят дёшево (final75).
+_mw = float(A.get("mwhite", "0.84"))          # яркость мрамора (sRGB)
+MWHITE = tuple(v ** 2.2 for v in (_mw, _mw * 0.995, _mw * 0.985))
+MVEIN = tuple(v ** 2.2 for v in (0.52, 0.52, 0.56))
+AMETHYST = [tuple(float(v) for v in A.get("amc", "0.24,0.05,0.55").split(",")),
+            tuple(float(v) for v in A.get("amc2", "0.40,0.18,0.78").split(","))]
 
 
 def pal_of(c):
@@ -173,14 +183,87 @@ def pal_of(c):
         if (c[0] + c[1]) % 2 == 0:
             return ("p", "w"), PWHITE
         return ("p", (k - 1) % len(PASTEL)), PASTEL[(k - 1) % len(PASTEL)]
+    if PAL == "amethyst":
+        if (c[0] + c[1]) % 2 == 0:
+            return ("am", "w"), MWHITE
+        return ("am", k % 2), AMETHYST[k % 2]
     hb = int(round(hue_of(c) * HBINS)) % HBINS
     rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
     return (hb, k % 2), tuple(v ** 2.2 for v in rgb)
 
 
+def _mth(nt, op, a, b=0.0):
+    n = nt.nodes.new("ShaderNodeMath")
+    n.operation = op
+    for j, v in enumerate((a, b)):
+        if isinstance(v, (int, float)):
+            n.inputs[j].default_value = v
+        else:
+            nt.links.new(v, n.inputs[j])
+    return n.outputs[0]
+
+
+def marble_gold_mat(name):
+    """белый мрамор + золотая рамка на верхней грани. Узор — в координатах самой плитки (Object): одинаков на всех уровнях,
+    петля бесшовная; разнообразие — поворот плитки на 90°·n по клетке (brick())."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sp = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Object"], sp.inputs[0])
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = float(A.get("mscale", "2.2"))
+    nz.inputs["Detail"].default_value = 8
+    nz.inputs["Distortion"].default_value = float(A.get("mdist", "3.0"))
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    els = rp.color_ramp.elements
+    w = float(A.get("mvw", "0.025"))
+    els[0].position, els[0].color = 0.5 - w, (*MWHITE, 1)
+    els[1].position, els[1].color = 0.5 + w, (*MWHITE, 1)
+    mid = els.new(0.5)
+    mid.color = (*MVEIN, 1)
+    nt.links.new(nz.outputs["Fac"], rp.inputs[0])
+    ax = _mth(nt, "ABSOLUTE", sp.outputs["X"])
+    ay = _mth(nt, "ABSOLUTE", sp.outputs["Y"])
+    mx = _mth(nt, "MAXIMUM", ax, ay)
+    f0, f1 = float(A.get("fr0", "0.30")), float(A.get("fr1", "0.33"))
+    fr = _mth(nt, "MULTIPLY", _mth(nt, "GREATER_THAN", mx, f0), _mth(nt, "LESS_THAN", mx, f1))
+    fr = _mth(nt, "MULTIPLY", fr, _mth(nt, "GREATER_THAN", sp.outputs["Z"], HB - 0.004))   # только верхняя грань
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    nt.links.new(fr, mix.inputs[0])
+    nt.links.new(rp.outputs["Color"], mix.inputs[6])
+    mix.inputs[7].default_value = (*GOLD, 1)
+    nt.links.new(mix.outputs[2], b.inputs["Base Color"])
+    nt.links.new(fr, b.inputs["Metallic"])
+    nt.links.new(_mth(nt, "ADD", _mth(nt, "MULTIPLY", fr, 0.06), float(A.get("mrough", "0.12"))), b.inputs["Roughness"])
+    b.inputs["Coat Weight"].default_value = float(A.get("mcoat", "0.6"))
+    return m
+
+
+def amethyst_mat(name, rgb):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*rgb, 1)
+    b.inputs["Roughness"].default_value = float(A.get("brough", "0.03"))
+    b.inputs["Coat Weight"].default_value = 1.0
+    b.inputs["Transmission Weight"].default_value = float(A.get("trans", "0.45"))
+    b.inputs["IOR"].default_value = 1.55
+    b.inputs["Emission Color"].default_value = (*rgb, 1)
+    b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.12"))
+    return m
+
+
 def cmat(c):
     key, rgb = pal_of(c)
     if key in MATS:
+        return MATS[key]
+    if PAL == "amethyst":
+        MATS[key] = marble_gold_mat(f"m{len(MATS)}") if key[1] == "w" else amethyst_mat(f"m{len(MATS)}", rgb)
         return MATS[key]
     m = bpy.data.materials.new(f"m{len(MATS)}")
     m.use_nodes = True
@@ -261,6 +344,8 @@ def brick(c, s, dz=0.0, rot=(0, 0, 0)):
     sc.collection.objects.link(o)
     o.rotation_mode = "XYZ"
     o.location = (c[0] * s, c[1] * s, -HB * s + dz)
+    if PAL == "amethyst":                       # плитка симметрична — поворот на 90°·n меняет только рисунок мрамора (по клетке, бесшовно)
+        rot = (rot[0], rot[1], rot[2] + math.pi / 2 * ((3 * c[0] + 5 * c[1]) % 4))
     o.rotation_euler = rot
     o.scale = (s, s, s)
     o.material_slots[0].link = "OBJECT"
