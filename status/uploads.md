@@ -49,3 +49,4 @@
 | 2026-12-31 | 2 | №49 | kg_ayal_kurtka | https://youtube.com/shorts/YEU6CLnmczM | public |
 | 2026-12-31 | 3 | №50 | kg_ini_oyun | https://youtube.com/shorts/KuuRSoMwNto | public |
 | 2027-01-01 | 1 | №51 | kg_apa_marshrutka | https://youtube.com/shorts/AY6nsh-QW6Y | public |
+| 2027-01-01 | 2 | №52 | kg_kuyo_kar | https://youtube.com/shorts/yi6XISEPKHQ | public |
