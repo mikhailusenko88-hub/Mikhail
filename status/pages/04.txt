@@ -1,146 +1,78 @@
-URL: https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
-КОД: 200
+URL: https://www.forumhouse.ru/search/?q=%D0%BC%D0%BE%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3%D0%B8
+КОД: 403
 ЗАГОЛОВКИ:
-Content-Length: 13129
-Content-Type: text/markdown;charset=utf-8
-link: <https://yandex.ru/support/business-priority/ru/reviews/get-and-promote>; rel="canonical"
-link: <https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
-x-content-type-options: nosniff
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-surrogate-control: no-store
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-X-Frame-Options: DENY
-Vary: Origin
-Vary: Access-Control-Request-Method
-Vary: Access-Control-Request-Headers
-x-xss-protection: 1; mode=block
-content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
-Connection: Close
-x-trace-id: 2b239ea8dacc12a67a6a05e1da97da5b
-Content-Disposition: inline;filename=f.txt
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-set-cookie: _yasc=YfZr9gVP1tilcGdntsvHDa8gIUOXY0LWNXf1qECUgM9NbbG1tlGu2WA8YQRGCBkTmzo=; Path=/; Domain=.yandex.ru; Expires=Mon, 29 Dec 2036 05:55:11 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:11 GMT
-set-cookie: is_gdpr_b=CPKCNxCgsAM=; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:11 GMT
-set-cookie: _yasc=wQVsE3SPwS2nq9xO6B/grpZzkfCEyqM8rhhTCl2+7+xG1st9gOnOurW/c44QEyBiFLDU; domain=.yandex.ru; path=/; expires=Mon, 29 Dec 2036 05:55:11 GMT; SameSite=None; Secure
-set-cookie: pi=UYjnOdwEnoQeQMbELEeH9V2VAW3FW25lTWiGoYPjHzKafAWSXVYYHe76zDewMoM+GekmmnS445Kspb5G+89/Wynb5bQ=; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=o7vr6fR5OAlohU1Y70yNhYDdys4hyNpqmLYQxeaUKbzhRev23+pbYBCAsru7/DdYIbV6PPXYVqCte9BT/jqRd1Sbb/w=; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=5861766481798782911; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=5712136691798782911; Path=/; Domain=.yandex.ru; Expires=Sat, 01 Jan 2028 05:55:11 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YL//3NkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 05 Feb 2028 05:55:11 GMT
-X-Yandex-Req-Id: 1798782911312469-12024283527486176648-a3l42wfr4emfyvuw-BAL
-x-robots-tag: noindex, nofollow
-date: Fri, 01 Jan 2027 05:55:12 GMT
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Server: nginx
+Date: Fri, 01 Jan 2027 05:59:32 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Length: 66595
+Connection: close
+X-Powered-By: PHP/5.5.30
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-control: private, max-age=0
+Set-Cookie: xf_tb_authflag=0; expires=Fri, 01-Jan-2027 06:04:32 GMT; Max-Age=300; path=/; secure
+Set-Cookie: xf_session=2d25476011e546de480e371d4da2c715; path=/; secure; httponly
+Last-Modified: Fri, 01 Jan 2027 05:59:32 GMT
+Set-Cookie: uidfh=wKhkE2s3QMQvA1LgR6MZAg==; expires=Mon, 15-Feb-27 05:59:32 GMT; domain=forumhouse.ru; path=/
+Cross-Origin-Opener-Policy: same-origin
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: uidfh=ufFEeGs3QMRmemwkLkAUAg==; expires=Mon, 15-Feb-27 05:59:32 GMT; domain=forumhouse.ru; path=/
 
----
-metadata:
- - name: generator
- content: Diplodoc Platform v5.74.1
-alternate:
- - https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
- - href: https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
- type: text/markdown
- title: Markdown version
- - href: https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
- rel: describedby
-title: Привлечь больше отзывов — Яндекс Бизнес
-description: Способы получить больше отзывов о компании без нарушения правил Яндекс Карт.
----
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external).
-> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
-# Привлечь больше отзывов
- Управлять
-отзывами 
- Ответить
-на отзыв 
- Пожаловаться на отзыв 
- Анализировать отзывы 
- Привлечь больше отзывов 
-{% note alert %}
-Мы не публикуем отзывы, полученные нечестным путем.
-{% endnote %}
-Отзывы на вашу компанию не должны нарушать [правила публикации отзывов](https://yandex.ru/support/reviews/ru/rules#rule). Не допускаются:
-{% list tabs accordion %}
-- Накрутка
- Мы считаем отзыв накрученным, если автор не взаимодействовал с компанией.
- Поэтому не предлагайте деньги в обмен на отзывы и не просите оставить комментарий друзей или знакомых, которые не были в вашей компании.
-- Попытка повлиять на содержание
- Не подсказывайте пользователям, как вас оценивать. Нельзя просить написать про новый вкусный десерт или быструю и удобную доставку.
- Предлагайте направление для отзыва, а не содержание. Например, можно попросить пользователя оценить меню и выделить блюда, которые особенно понравились.
-- Агрессивная мотивация пользователей
- Не просите пользователей показать вам отзыв и не предлагайте скидки за положительные комментарии. 
-{% endlist %}
-## Как привлекать отзывы {#how}
-Используйте наши рекомендации, чтобы регулярно получать отзывы:
-Активно предлагайте оставлять отзывы
-: Прямо просите клиентов поделиться мнением в карточке компании — многие готовы это сделать, если их об этом попросить.
-Напомните о возможности оставить отзыв после визита
-: Деликатно напомните клиенту спустя один-три дня, что вы будете благодарны за отзыв.
-Подготовьте шаблон вопросов
-: Используйте нейтральные формулировки — так клиенту будет проще начать писать отзыв.
-Упростите процесс
-: Дайте клиенту ссылку на профиль компании в Картах или на сайт с виджетом отзывов (подробнее о виджете см. в [Справке Яндекс Карт](https://yandex.ru/support/maps/concept/get-map-reference#concept4)) — так ему не придется искать вашу компанию вручную.
-Сделайте процесс максимально удобным
-: Например, предоставьте в заведении бесплатный Wi‑Fi. Также убедитесь, что в карточке компании в Яндекс Бизнесе заполнены все важные данные: время работы, сайт, телефон — это повысит доверие и поможет клиентам быстрее найти вас.
-Отвечайте на негативные отзывы
-: Так вы покажете, что цените мнение клиентов и готовы работать над ошибками.
-Используйте промоматериалы
-: В Личном кабинете Яндекс Бизнеса можно скачать макеты визиток и QR‑кодов. Распечатайте их и разместите в местах, где клиенты точно заметят и смогут отсканировать.
-Подробнее читайте в статье [Как мотивировать пользователей оставлять отзывы](https://direct.yandex.ru/base/articles/kak-pravilno-motivirovat-klientov-ostavlyat-otzyvy?utm_source=doc&utm_medium=business-priority&utm_campaign=reviews_get-and-promote&utm_content=text).
-## Промоматериалы {#promo}
-Чтобы получать больше отзывов, используйте промоматериалы от Яндекс Бизнеса:
-1. 
- Откройте [Организации](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=transitions&utm_content=text) и выберите компанию.
-2. В левом меню перейдите в раздел **О компании** → **Промоматериалы**.
-3. Выберите:
- - **Макеты для распечатки**
- - **Бейдж с рейтингом организации на сайт**
-### Макеты
-Выберите макет визитки, пирамидки или QR‑код. В QR‑код зашифрована ссылка на профиль вашей организации в Картах и форму для оценок и отзывов в нем.
-Скачайте, распечатайте и используйте промоматериалы в местах продажи товаров и услуг, чтобы собирать больше оценок и отзывов.
-### Бейдж
-![Бейдж с рейтингом организации](../_assets/reviews/get-and-promote/promo-badge.png)
-Бейдж показывает рейтинг компании в реальном времени. Пользователи смогут нажать на него и перейти в профиль организации в Картах, чтобы оставить оценку или отзыв.
-Отзывы, оставленные через бейдж, проходят [модерацию](https://yandex.ru/support/business-priority/ru/reviews/reviews.md#moderation), как и все остальные.
-Размер бейджа неизменный:
-- ширина — 150 пикселей;
-- высота — 50 пикселей.
-Чтобы добавить бейдж на сайт:
-1. Выберите тему: светлую или темную. Картинка с превью обновится в зависимости от выбора.
-2. Нажмите **Скопировать код**.
-3. Встройте код на свой сайт.
- {% note tip %}
- Для установки бейджа на сайт рекомендуем обратиться к администратору или разработчику вашего сайта — они помогут это сделать с учетом особенностей CMS.
- {% endnote %}
- Чат с поддержкой 
- Также вы можете перейти на сервис 
-[![Фавикон Яндекс Бизнес](../_assets/favicon.png){width=38px}](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text) [![Яндекс Бизнес](../_assets/yandex-business.svg)](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-#|
-||
-Правовые документы
-* [Оферта](https://yandex.ru/legal/oferta_geo/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Условия оказания услуги «Рекламная подписка»](https://yandex.ru/legal/advertising_subscription/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-|
-Условия размещения. Приоритетное размещение
-* [Для России](https://yandex.ru/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Для Беларуси](https://yandex.by/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-||
-||
-Полезные ссылки
-* [Добавить компанию](https://yandex.ru/sprav/add?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Стать партнером Яндекс Бизнеса](https://yandex.ru/promo/sprav-partner?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Помощь Яндекс Карт](https://yandex.ru/support/maps/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Пользовательское соглашение сервисов Яндекса](https://yandex.ru/legal/rules/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
-* [Служба поддержки рекламодателей](https://yandex.ru/support/business-priority/ru/troubleshooting/favplacement.md)
-|
-||
-|#
+Ошибка | Форум о строительстве и загородной жизни – FORUMHOUSE 
+ Форум 
+ Вы используете устаревший браузер. Этот и другие сайты могут отображаться в нём некорректно.
+Необходимо обновить браузер или попробовать использовать другой .
+ Форум о строительстве и загородной жизни – FORUMHOUSE - Ошибка
+ Для того, чтобы это сделать, нужно сначала войти на форум.
+ Войти в систему на сервере авторизации 
+ -->
+ Форум 
+ Журнал 
+ Биржа 
+ Академия 
+ Новые сообщения 
+ Лучшие темы 
+ Найти 
+ Отменить 
+ Расширенный поиск 
+ Строительная энциклопедия 
+ О
+ проекте 
+ Манифест 
+ Реклама 
+ Обратная связь 
+ Вакансии 
+ ↑ 
+ FORUMHOUSE™ © 2005 – 2027
+ Профессиональный форум "Дом и Дача" 
+ При полном или частичном использовании материалов дачного форума обязательна активная прямая
+ ссылка
 
 ССЫЛКИ:
-analysis
-complain
-get-and-promote
-respond
-reviews
+/
+//fonts.googleapis.com/css?family=Roboto:400,400italic,500,300italic,300,700italic,700,500italic&amp;subset=latin,cyrillic-ext,latin-ext,cyrillic
+/find/opensearch.xml
+/search/
+css.php?css=BrowserUpdate,fh_am_ads_node_brand,fh_newstyle,fh_newstyle_adaptive&amp;style=13&amp;dir=LTR&amp;d=1796897625
+css.php?css=xenforo,form,public&amp;style=13&amp;dir=LTR&amp;d=1796897625
+extras/contact
+find-new/posts
+forums/-/index.rss
+html/public/css/fh-encheader-styles-common.css?v=2
+http://top.mail.ru/jump?from=1989242
+http://top100.rambler.ru/navi/895091/
+https://ads.betweendigital.com
+https://adv.forumhouse.ru/?utm_source=forumhouse&utm_medium=footer&utm_campaign=adv_word&utm_content=forum
+https://hh.ru/employer/1264210
+https://plus.google.com/+форумхаус
+https://www.forumhouse.ru/
+https://www.forumhouse.ru/academy
+https://www.forumhouse.ru/auth/login?redirect_uri=https%3A%2F%2Fwww.forumhouse.ru%2Fsearch%2F%3Fq%3D%25D0%25BC%25D0%25BE%25D0%25BB%25D0%25B4%25D0%25B8%25D0%25BD%25D0%25B3%25D0%25B8
+https://www.forumhouse.ru/exchange
+https://www.forumhouse.ru/forums
+https://www.forumhouse.ru/journal
+https://www.forumhouse.ru/journal/themes/324-stroitelnaya-enciklopediya-forumhouse
+https://www.forumhouse.ru/pages/about/
+https://www.forumhouse.ru/pages/manifest/
+https://www.forumhouse.ru/styles/fh/logo.og.png
+https://www.google.com/chrome/browser/
+rating/threads
