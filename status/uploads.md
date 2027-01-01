@@ -34,3 +34,4 @@
 | 2026-12-31 | 1 | №34 | tr_g_liste | https://youtube.com/shorts/j5UcYqGRVU4 | public |
 | 2026-12-31 | 2 | №35 | tr_grup_yilbasi_kim | https://youtube.com/shorts/-Lt0cTDm27c | public |
 | 2026-12-31 | 3 | №36 | tr_dede_yilbasi | https://youtube.com/shorts/rvWjOWSoBzI | public |
+| 2027-01-01 | 1 | №37 | tr_g_davetiye | https://youtube.com/shorts/nQ9r6_EsdeE | public |

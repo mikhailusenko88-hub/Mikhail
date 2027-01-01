@@ -35,7 +35,8 @@
   "tr_g_halam_maas",
   "tr_g_liste",
   "tr_grup_yilbasi_kim",
-  "tr_dede_yilbasi"
+  "tr_dede_yilbasi",
+  "tr_g_davetiye"
  ],
  "history": [
   {
@@ -397,6 +398,16 @@
    "title": "Dedem: «Yeni yılın kutlu olsun!» 🎄 Dedemle Mesajlaşma #shorts",
    "pl": true,
    "at": "2026-12-31 20:21 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 1,
+   "key": "tr_g_davetiye",
+   "no": 37,
+   "link": "https://youtube.com/shorts/nQ9r6_EsdeE",
+   "title": "Kuzenim aile grubuna düğün davetiyesi attı 😳 #shorts",
+   "pl": true,
+   "at": "2027-01-01 12:28 МСК"
   }
  ]
 }

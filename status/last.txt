@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 3: переписка №36 tr_dede_yilbasi https://youtube.com/shorts/rvWjOWSoBzI, за 23 с
+ВЫЛОЖЕНО 2027-01-01 слот 1: переписка №37 tr_g_davetiye https://youtube.com/shorts/nQ9r6_EsdeE, за 44 с
 
 {
- "title": "Dedem: «Yeni yılın kutlu olsun!» 🎄 Dedemle Mesajlaşma #shorts",
- "description": "Dedem ile mesajlaşma 🙂\n\n— Can, yeni yılın kutlu olsun! 😍\n— Dede, daha saat 9 🙂\n— Ben 10'da yatıyorum. Benim yeni yılım 10'da başlıyor\n— O zaman senin de yeni yılın kutlu olsun dede!\n— Gece 12'de arama beni 😠\n\nKendinizi tanıdınız mı? Yorumlara yazın 👇\nHer gün yeni mesajlaşma — abone olun! 🔔\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Kuzenim aile grubuna düğün davetiyesi attı 😳 #shorts",
+ "description": "Aile Grubu 🙂\n\nBurak: 📷 Fotoğraf\nBurak: Hepinizi bekliyoruz 😍\nAnnem: Burak?? Evleniyor musun? Neden bize söylemedin?\nAblam: Kız kim?? Fotoğraf at!\nBabaannem: Ben daha kızı görmedim, ne düğünü? 😠\nBabam: Salon nerede? Kaç kişilik?\nBurak: Durun! Davetiye benim değil\nBurak: Annemle babamın. 35. yıllarında yeniden düğün yapıyorlar 😍\nAnnem: Ayy ne güzel 😍\nBabaannem: Dedene söyleyin, biz de 60. yılda yapıyoruz 😂\nDedem: Ben duymadım 👀\n\nKim güldü? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:38 режим publish, событие workflow_dispatch
-20:20:39 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:41   переписка tr_dede_yilbasi: 5 сообщений, ролик 17.6 с
-20:20:58 переписка №36 tr_dede_yilbasi отрендерена за 19 с (1.5 МБ)
-20:21:00 YouTube: https://youtube.com/shorts/rvWjOWSoBzI
-20:21:01 в плейлисте
-20:21:01 статус: public uploaded
+12:27:25 режим publish, событие workflow_dispatch
+12:27:25 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:27:28   переписка tr_g_davetiye: 11 сообщений, ролик 31.7 с
+12:28:06 переписка №37 tr_g_davetiye отрендерена за 41 с (3.2 МБ)
+12:28:08 YouTube: https://youtube.com/shorts/nQ9r6_EsdeE
+12:28:08 в плейлисте
+12:28:09 статус: public uploaded
