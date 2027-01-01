@@ -35,7 +35,8 @@
   "tj_ocha_dada",
   "tj_dada_storis",
   "tj_group_tuhfa",
-  "tj_bibi_soli_nav"
+  "tj_bibi_soli_nav",
+  "tj_zan_ocha"
  ],
  "history": [
   {
@@ -397,6 +398,16 @@
    "title": "Бибиҷон: «Соли нав муборак!» 🎄 Чат бо бибӣ #shorts",
    "pl": true,
    "at": "2027-01-01 10:20 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "key": "tj_zan_ocha",
+   "no": 37,
+   "link": "https://youtube.com/shorts/EWuGAIKdoyU",
+   "title": "Занакам: «Очаат гуфт…» 😅 Чат бо зан #shorts",
+   "pl": true,
+   "at": "2027-01-01 14:21 МСК"
   }
  ]
 }

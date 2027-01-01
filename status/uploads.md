@@ -34,3 +34,4 @@
 | 2026-12-31 | 2 | №34 | tj_dada_storis | https://youtube.com/shorts/0ovFREPyI-U | public |
 | 2026-12-31 | 3 | №35 | tj_group_tuhfa | https://youtube.com/shorts/TqjdgixZrTg | public |
 | 2027-01-01 | 1 | №36 | tj_bibi_soli_nav | https://youtube.com/shorts/atJdjyTaIfM | public |
+| 2027-01-01 | 2 | №37 | tj_zan_ocha | https://youtube.com/shorts/EWuGAIKdoyU | public |
