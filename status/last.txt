@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2026-12-31 слот 3: переписка №100 uz_dada_salyut https://youtube.com/shorts/GH8SPnKm0LY, за 52 с
+ВЫЛОЖЕНО 2027-01-01 слот 4: переписка №101 uz_buvi_tabrik https://youtube.com/shorts/49jNlpIQ9aI, за 41 с
 
 {
- "title": "«Ozgina salyut oldim» 🙈 · Dadam bilan yozishma #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Yangi yilga ozgina salyut oldim 🙂\n— Qancha?\n— 📷\n— Dada, bu butun doʻkon-ku 👀\n— Qoʻshnilar ham koʻrib qolsin 🙂\n\nПереписка (перевод):\n— Купил на Новый год немного салюта 🙂\n— Сколько?\n— 📷\n— Пап, это же целый магазин 👀\n— Пусть и соседи посмотрят 🙂\n\nQaysi joyi koʻproq kuldirdi? Izohlarda yozing 👇 · Какой момент рассмешил больше? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Yangi yil bilan!» — Buvijon 😅 Переписка с бабушкой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, Yangi yil bilan! 🌲\n— Buvijon, bugun 30-dekabr-ku 🙂\n— Bilaman\n— Ertaga internet ishlamay qolsa-chi?\n— Birinchi boʻlib men tabriklashim kerak ❤️\n\nПереписка (перевод):\n— Сардорджон, с Новым годом! 🌲\n— Бабуль, сегодня же 30 декабря 🙂\n— Знаю\n— А вдруг завтра интернет не будет работать?\n— Я должна поздравить первой ❤️\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:35 режим publish, событие workflow_dispatch
-19:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:36:07 комментарии: роликов просмотрено: 15, комментариев: 42
-19:36:07 комментариев новых: 1, просьб: 0
-19:36:10   переписка uz_dada_salyut: 5 сообщений, ролик 12.5 с
-19:36:25 переписка uz_dada_salyut отрендерена за 18 с
-19:36:25 переписка №100: uz_dada_salyut (chat/uz_dada_salyut.mp4, 0.8 МБ)
-19:36:26 YouTube: https://youtube.com/shorts/GH8SPnKm0LY
-19:36:27 в плейлисте
-19:36:27 статус: public uploaded
+09:35:36 режим publish, событие workflow_dispatch
+09:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:54 комментарии: роликов просмотрено: 15, комментариев: 46
+09:35:55 комментариев новых: 7, просьб: 0
+09:35:57   переписка uz_buvi_tabrik: 5 сообщений, ролик 14.7 с
+09:36:14 переписка uz_buvi_tabrik отрендерена за 19 с
+09:36:14 переписка №101: uz_buvi_tabrik (chat/uz_buvi_tabrik.mp4, 1.0 МБ)
+09:36:16 YouTube: https://youtube.com/shorts/49jNlpIQ9aI
+09:36:17 в плейлисте
+09:36:17 статус: public uploaded
