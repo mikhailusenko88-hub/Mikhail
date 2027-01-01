@@ -737,6 +737,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2027-01-01 09:31 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "key": "hi_ny_papa",
+   "no": 72,
+   "link": "https://youtube.com/shorts/PbdKaJgH608",
+   "title": "Papa: «Naya saal hai, naya bill nahi» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2027-01-01 15:00 МСК"
   }
  ],
  "chat_done": [
@@ -810,6 +821,7 @@
   "hi_p_ny_shayari",
   "hi_y_ny_party",
   "hi_ny_resolution",
-  "hi_ny_mummy"
+  "hi_ny_mummy",
+  "hi_ny_papa"
  ]
 }

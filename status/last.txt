@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 1: переписка №71 hi_ny_mummy https://youtube.com/shorts/c9qbozgy2Dw, за 29 с
+ВЫЛОЖЕНО 2027-01-01 слот 2: переписка №72 hi_ny_papa https://youtube.com/shorts/PbdKaJgH608, за 15 с
 
 {
- "title": "Mummy: «12 baje video call karna» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
- "description": "Mummy: «12 baje video call karna» 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nMummy: Beta, 12 baje kahan ho?\nMain: Dost ke ghar party\nMummy: Video call karo. 12 baje\nMain: Mummy, sab dekhenge\nMummy: Maa ko Happy New Year bolne mein sharam? 😠\nMain: Theek hai 😍\nMummy: Aur dost ko bolna, uski mummy bhi line pe hain 🙂\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
+ "title": "Papa: «Naya saal hai, naya bill nahi» 😂 | Desi Family Chat | देसी फैमिली चैट #shorts",
+ "description": "Papa: «Naya saal hai, naya bill nahi» 😂 | Desi Family Chat\nहर घर की फैमिली चैट 😂 रोज़ नई चैट — सब्सक्राइब करें! 🙏\n\nPapa: Happy New Year beta 🙏\nMain: Happy New Year papa 😍\nPapa: Naye saal mein kya naya?\nMain: Naya phone? 🙂\nPapa: Naya saal hai, naya bill nahi 😅\n\nAapke ghar mein bhi aisa hota hai? Comment karo 👇\nRoz nayi family chat — subscribe karo! 🙏\n\n#desifamily #hindicomedy #indianfamily #saasbahu #indianmom #hindi #हिंदी #shorts",
  "tags": [
   "funny whatsapp chat",
   "whatsapp chat story",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Индии) ---
-12:00:36 режим publish, событие workflow_dispatch
-12:00:36 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
-12:00:40   переписка hi_ny_mummy: 7 сообщений, ролик 17.1 с
-12:01:03 переписка №71 hi_ny_mummy отрендерена за 26 с (1.7 МБ)
-12:01:04 YouTube: https://youtube.com/shorts/c9qbozgy2Dw
-12:01:05 в плейлисте
-12:01:05 статус: public uploaded
+17:30:28 режим publish, событие workflow_dispatch
+17:30:28 канал: Yaari Chat @yaarichat (UCCRN6OoNQydbry0DY2JHLiw)
+17:30:30   переписка hi_ny_papa: 5 сообщений, ролик 12.1 с
+17:30:40 переписка №72 hi_ny_papa отрендерена за 12 с (1.1 МБ)
+17:30:42 YouTube: https://youtube.com/shorts/PbdKaJgH608
+17:30:43 в плейлисте
+17:30:43 статус: public uploaded
