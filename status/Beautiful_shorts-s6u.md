@@ -1,24 +1,19 @@
 # Beautiful_shorts  (@Beautiful_shorts-s6u)
-Проверено: 2026-12-31 19:55 UTC
+Проверено: 2027-01-01 06:14 UTC
 
 - Страница канала: HTTP 200; ID: UC6rsqAcsearK9uRE38bRbmw
+- RSS: попыток 5, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-31 16:46 · 2354 просм. · 80 Gold & Jewel Bricks Fill the Void… Can You Spot the Loop? 💎 #satisfying #shorts · SGfdV9W9tNA
-- 2026-12-31 09:52 · 1979 просм. · Goodbye 2026, Hello 2027! 🎆 Glass Ornaments Shatter to Auld Lang Syne #happynewyear #shorts · pnaI0KWnkGI
-- 2026-12-30 19:41 · 17474 просм. · 6 Champagne Glasses Drop Into the Case… Perfect Fit Every Time 🥂 #satisfying #shorts · GqZ2fjYXJyE
-- 2026-12-30 07:28 · 42347 просм. · 80 Rainbow Bricks Fill the Void… Can You Spot the Loop? 🌈 #satisfying #shorts · 7ziGy_Fc5qo
-- 2026-12-29 19:42 · 7275 просм. · 1 Toy Brick Becomes 1 Trillion… Wait for 2027 🤯🎆 #satisfying #shorts · Hp7vgQLULJw
-- 2026-12-29 08:11 · 5826 просм. · 46 Rainbow Toy Bricks Click Into a Heart… Can You Spot the Loop? 💖 #satisfying #shorts · E77Yo_5Dz4k
-- 2026-12-28 09:07 · 42762 просм. · 8 Rainbow Glass Tiles Slide In… Can You Spot the Loop? 🌈 #satisfying #shorts · ZB19bKhMkPM
-- 2026-12-27 12:21 · 17768 просм. · 8 Glass Ornaments Drop Into the Box… Perfect Fit Every Time 🎄 #satisfying #shorts · a4iNMuTxU4k
-- 2026-12-26 14:47 · 43878 просм. · 8 Glass Tiles Slide In… and the Hole Disappears 🌈 #satisfying #shorts · 4fdZDW5xDgg
-- 2026-12-25 18:35 · 1025 просм. · These 7 Glass Marbles Play Für Elise 🎹 Each Marble Is One Note #satisfying #shorts · Xqjw0CEvk2s
-- 2026-12-25 11:26 · 31960 просм. · 6 Christmas Gifts Drop In… Perfect Fit Every Time 🎁 #satisfying #shorts · tpi4CIMsYwQ
-- 2026-12-24 19:37 · 11567 просм. · What's Inside This Glass Gift? 🎁 Wait for the Last Note… #merrychristmas #shorts · uOXAz_7U6OI
-- 2026-12-24 13:18 · 8623 просм. · Cutting Glass Fruit to Carol of the Bells 🔔🍊 Which One Sounds Best? #asmr #shorts · 6x8hJTrUQzo
-- 2026-12-23 17:56 · 12028 просм. · Which Sound Is the Most Satisfying? 1, 2, 3 or 4? 🔊 #shorts · VFF36gBeGfQ
-- 2026-12-23 10:15 · 10138 просм. · Guess Who These Broken Ornaments Rebuild Into… Wait for the Last Note! 🤔 #shorts · p1TqDp4XQhg
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 6 шт., HTTP 200
+- 3 г. назад · ? ·  · Adriatic sea, Montenegro in November · x8It0M2pmyE
+- 3 г. назад · ? ·  · Cave in Montenegro · w9I_XUoY1Eg
+- 3 г. назад · ? ·  · Adriatic sea in November · v-8XCPhGEGQ
+- 3 г. назад · ? ·  · Tesla taxi · 8AqVgTrLp0o
+- 3 г. назад · ? ·  · halloween shop · fRw7-hBIWO8
+- 3 г. назад · ? ·  · Halloween artchallenge · vedKr4Y5jZg
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · 80 Gold & Jewel Bricks Fill the Void… Can You Spot the Loop? 💎 #satisfying #shorts · SGfdV9W9tNA
