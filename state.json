@@ -748,6 +748,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2027-01-01 15:00 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 3,
+   "key": "hi_sw_mummy",
+   "no": 73,
+   "link": "https://youtube.com/shorts/qDsto6WkqYc",
+   "title": "Mummy ne 1 doodh manga… beta 6 le aaya 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2027-01-01 19:01 МСК"
   }
  ],
  "chat_done": [
@@ -822,6 +833,7 @@
   "hi_y_ny_party",
   "hi_ny_resolution",
   "hi_ny_mummy",
-  "hi_ny_papa"
+  "hi_ny_papa",
+  "hi_sw_mummy"
  ]
 }
