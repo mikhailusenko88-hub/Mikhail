@@ -192,3 +192,4 @@
 | 2026-12-31 | 2 | chat №99 | uz_s_kosa_3 | https://youtube.com/shorts/qU1bUZiX97E | public |
 | 2026-12-31 | 3 | chat №100 | uz_dada_salyut | https://youtube.com/shorts/GH8SPnKm0LY | public |
 | 2027-01-01 | 4 | chat №101 | uz_buvi_tabrik | https://youtube.com/shorts/49jNlpIQ9aI | public |
+| 2027-01-01 | 1 | chat №102 | uz_dada_futbol | https://youtube.com/shorts/IRwx_5V5Ta0 | public |

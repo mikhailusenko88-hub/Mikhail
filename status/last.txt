@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 4: переписка №101 uz_buvi_tabrik https://youtube.com/shorts/49jNlpIQ9aI, за 41 с
+ВЫЛОЖЕНО 2027-01-01 слот 1: переписка №102 uz_dada_futbol https://youtube.com/shorts/IRwx_5V5Ta0, за 36 с
 
 {
- "title": "«Yangi yil bilan!» — Buvijon 😅 Переписка с бабушкой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nBuvijon bilan yozishma 🙂\n\n— Sardorjon, Yangi yil bilan! 🌲\n— Buvijon, bugun 30-dekabr-ku 🙂\n— Bilaman\n— Ertaga internet ishlamay qolsa-chi?\n— Birinchi boʻlib men tabriklashim kerak ❤️\n\nПереписка (перевод):\n— Сардорджон, с Новым годом! 🌲\n— Бабуль, сегодня же 30 декабря 🙂\n— Знаю\n— А вдруг завтра интернет не будет работать?\n— Я должна поздравить первой ❤️\n\nOilangizda kim shunaqa? Izohlarda yozing 👇 · Кто у вас в семье такой? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "«Bugun futbol, erta kel» 🤣 · Dadam bilan yozishma #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nDadam bilan yozishma 🙂\n\n— Bugun futbol bor, ertaroq kel\n— Kim oʻynayapti?\n— Paxtakor 🙂\n— Dada, men Bunyodkorga muxlisman\n— Unda televizor yoʻq 🙂\n— Hozirdan Paxtakorga muxlisman 😅\n\nПереписка (перевод):\n— Сегодня футбол, приходи пораньше\n— Кто играет?\n— «Пахтакор» 🙂\n— Пап, я болею за «Бунёдкор»\n— Тогда телевизора нет 🙂\n— С этой минуты болею за «Пахтакор» 😅\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:36 режим publish, событие workflow_dispatch
-09:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:54 комментарии: роликов просмотрено: 15, комментариев: 46
-09:35:55 комментариев новых: 7, просьб: 0
-09:35:57   переписка uz_buvi_tabrik: 5 сообщений, ролик 14.7 с
-09:36:14 переписка uz_buvi_tabrik отрендерена за 19 с
-09:36:14 переписка №101: uz_buvi_tabrik (chat/uz_buvi_tabrik.mp4, 1.0 МБ)
-09:36:16 YouTube: https://youtube.com/shorts/49jNlpIQ9aI
-09:36:17 в плейлисте
-09:36:17 статус: public uploaded
+13:35:57 режим publish, событие workflow_dispatch
+13:35:57 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:13 комментарии: роликов просмотрено: 15, комментариев: 35
+13:36:13 комментариев новых: 3, просьб: 0
+13:36:15   переписка uz_dada_futbol: 6 сообщений, ролик 14.9 с
+13:36:31 переписка uz_dada_futbol отрендерена за 18 с
+13:36:31 переписка №102: uz_dada_futbol (chat/uz_dada_futbol.mp4, 1.1 МБ)
+13:36:32 YouTube: https://youtube.com/shorts/IRwx_5V5Ta0
+13:36:33 в плейлисте
+13:36:33 статус: public uploaded

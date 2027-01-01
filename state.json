@@ -2945,6 +2945,16 @@
    "link": "https://youtube.com/shorts/49jNlpIQ9aI",
    "title": "«Yangi yil bilan!» — Buvijon 😅 Переписка с бабушкой #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 1,
+   "league": "chat",
+   "no": 102,
+   "final": false,
+   "link": "https://youtube.com/shorts/IRwx_5V5Ta0",
+   "title": "«Bugun futbol, erta kel» 🤣 · Dadam bilan yozishma #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3721,7 +3731,10 @@
   "UgwCMKjTx1AGpBGA7kN4AaABAg",
   "Ugy1aRp6U39lmGnD8-B4AaABAg",
   "Ugx0aHM5EHsoWOONgeh4AaABAg",
-  "UgwXaljdGx-t6oIpE9V4AaABAg"
+  "UgwXaljdGx-t6oIpE9V4AaABAg",
+  "Ugz9fnfxe91ID3J304N4AaABAg",
+  "UgxRgKvSJtBNP17H9RZ4AaABAg",
+  "UgwnmwGY9BK_2ZOZx314AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4504,7 +4517,8 @@
   "uz_buvi_halim",
   "uz_s_kosa_3",
   "uz_dada_salyut",
-  "uz_buvi_tabrik"
+  "uz_buvi_tabrik",
+  "uz_dada_futbol"
  ],
  "long_done": [
   "toy_1"
