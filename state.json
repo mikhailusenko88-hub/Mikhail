@@ -36,7 +36,8 @@
   "tr_g_liste",
   "tr_grup_yilbasi_kim",
   "tr_dede_yilbasi",
-  "tr_g_davetiye"
+  "tr_g_davetiye",
+  "tr_es_derbi"
  ],
  "history": [
   {
@@ -408,6 +409,16 @@
    "title": "Kuzenim aile grubuna düğün davetiyesi attı 😳 #shorts",
    "pl": true,
    "at": "2027-01-01 12:28 МСК"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": 2,
+   "key": "tr_es_derbi",
+   "no": 38,
+   "link": "https://youtube.com/shorts/VsFsHgoUeB8",
+   "title": "Zeynep: «Akşam annemlere gidiyoruz» 😅 Eşimle Mesajlaşma #shorts",
+   "pl": true,
+   "at": "2027-01-01 17:21 МСК"
   }
  ]
 }

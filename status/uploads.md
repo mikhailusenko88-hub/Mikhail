@@ -35,3 +35,4 @@
 | 2026-12-31 | 2 | №35 | tr_grup_yilbasi_kim | https://youtube.com/shorts/-Lt0cTDm27c | public |
 | 2026-12-31 | 3 | №36 | tr_dede_yilbasi | https://youtube.com/shorts/rvWjOWSoBzI | public |
 | 2027-01-01 | 1 | №37 | tr_g_davetiye | https://youtube.com/shorts/nQ9r6_EsdeE | public |
+| 2027-01-01 | 2 | №38 | tr_es_derbi | https://youtube.com/shorts/VsFsHgoUeB8 | public |

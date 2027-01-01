@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 1: переписка №37 tr_g_davetiye https://youtube.com/shorts/nQ9r6_EsdeE, за 44 с
+ВЫЛОЖЕНО 2027-01-01 слот 2: переписка №38 tr_es_derbi https://youtube.com/shorts/VsFsHgoUeB8, за 30 с
 
 {
- "title": "Kuzenim aile grubuna düğün davetiyesi attı 😳 #shorts",
- "description": "Aile Grubu 🙂\n\nBurak: 📷 Fotoğraf\nBurak: Hepinizi bekliyoruz 😍\nAnnem: Burak?? Evleniyor musun? Neden bize söylemedin?\nAblam: Kız kim?? Fotoğraf at!\nBabaannem: Ben daha kızı görmedim, ne düğünü? 😠\nBabam: Salon nerede? Kaç kişilik?\nBurak: Durun! Davetiye benim değil\nBurak: Annemle babamın. 35. yıllarında yeniden düğün yapıyorlar 😍\nAnnem: Ayy ne güzel 😍\nBabaannem: Dedene söyleyin, biz de 60. yılda yapıyoruz 😂\nDedem: Ben duymadım 👀\n\nKim güldü? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Zeynep: «Akşam annemlere gidiyoruz» 😅 Eşimle Mesajlaşma #shorts",
+ "description": "Zeynep ile mesajlaşma 🙂\n\n— Emre, akşam annemlere gidiyoruz\n— Bu akşam derbi var aşkım 😅\n— Annem senin için karnıyarık yapıyor\n— ...\n— Saat kaçta?\n— 21:00\n— Maç da 21:00 😅\n— Babam da Fenerli. Televizyon açık olacak 🙂\n— Geliyorum! 😍\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-12:27:25 режим publish, событие workflow_dispatch
-12:27:25 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-12:27:28   переписка tr_g_davetiye: 11 сообщений, ролик 31.7 с
-12:28:06 переписка №37 tr_g_davetiye отрендерена за 41 с (3.2 МБ)
-12:28:08 YouTube: https://youtube.com/shorts/nQ9r6_EsdeE
-12:28:08 в плейлисте
-12:28:09 статус: public uploaded
+17:20:42 режим publish, событие workflow_dispatch
+17:20:42 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+17:20:45   переписка tr_es_derbi: 9 сообщений, ролик 22.7 с
+17:21:09 переписка №38 tr_es_derbi отрендерена за 27 с (2.1 МБ)
+17:21:11 YouTube: https://youtube.com/shorts/VsFsHgoUeB8
+17:21:12 в плейлисте
+17:21:12 статус: public uploaded
