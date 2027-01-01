@@ -1,162 +1,241 @@
-URL: https://t.me/s/nashdekorspb
+URL: https://yandex.ru/support/business-priority/ru/online-company.md
 КОД: 200
 ЗАГОЛОВКИ:
-Server: nginx/1.30.7
-Date: Fri, 01 Jan 2027 05:51:20 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 89137
-Connection: close
-Set-Cookie: stel_ssid=58a5ee0bc1d861e2cf_12785581010105628298; expires=Sat, 02 Jan 2027 05:51:20 GMT; path=/; samesite=None; secure; HttpOnly
-Pragma: no-cache
-Cache-control: no-store
-X-Frame-Options: SAMEORIGIN
-Strict-Transport-Security: max-age=35768000
+link: <https://yandex.ru/support/business-priority/ru/online-company>; rel="canonical"
+link: <https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+Connection: Close
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+surrogate-control: no-store
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
+Content-Length: 28615
+x-trace-id: 224e2cdc1b22769798fbb55be1c8277a
+x-content-type-options: nosniff
+x-robots-tag: noindex, nofollow
+set-cookie: _yasc=t63+8+y4w6dcRybxBbtMn68Jbw0NRbFTuqs8MC8+PTlpJbTDD1rkqnaUXm5c9VP4BbQ=; Path=/; Domain=.yandex.ru; Expires=Mon, 29 Dec 2036 05:55:08 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:08 GMT
+set-cookie: is_gdpr_b=CPKCNxCgsAM=; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:08 GMT
+set-cookie: _yasc=oeEzmpxJC6Ns6rzxTSt5EAdyWXteuDRkhnl/Lpgezj+3udtecQeVf52jUv7ZkPyyKcE=; domain=.yandex.ru; path=/; expires=Mon, 29 Dec 2036 05:55:08 GMT; SameSite=None; Secure
+set-cookie: pi=OLjYffUUwFDpAjcVeKkIwwTZ8R0kUvOofqTdw5A7lKhVKjA3szWF4065TDBrWDZZ/M2hOT7kStus0BGxAeeauPqBmtg=; Expires=Sun, 31-Dec-2028 05:55:08 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=rR0Rd8ZsVcCHRJPNkFAVpnJ66kbCQWapUAVLhSq/eZXpkn3TZXESVzvPOZX5vr9Ixbmqk6HFyMLcwSln4kq2x/NBxpI=; Expires=Sun, 31-Dec-2028 05:55:08 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=9578200321798782908; Expires=Sun, 31-Dec-2028 05:55:08 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=7308004661798782908; Path=/; Domain=.yandex.ru; Expires=Sat, 01 Jan 2028 05:55:08 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YLz/3NkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 05 Feb 2028 05:55:08 GMT
+Content-Disposition: inline;filename=f.txt
+X-Frame-Options: DENY
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
+date: Fri, 01 Jan 2027 05:55:08 GMT
+Content-Type: text/markdown;charset=utf-8
+x-xss-protection: 1; mode=block
+X-Yandex-Req-Id: 1798782908590417-18319986731657820032-pswjqetushk6o4ie-BAL
 
-Наш декор — стеновые панели и молдинги – Telegram 
- Наш декор — стеновые панели и молдинги 
- @nashdekorspb 
- 4 subscribers 
- 90 photos 
- 1 link 
- Стеновые реечные панели под покраску и под дерево, плинтусы и молдинги. СПб и Ленобласть, отправка по России. Каталог и расчёт стены в 3D — nashdekor.ru . Цены, наличие и заказ — в боте @nashdekor_bot 
- Download Telegram
- About 
- Blog 
- Apps 
- Platform 
- Join
- Наш декор — стеновые панели и молдинги 
- 4 subscribers
- Наш декор — стеновые панели и молдинги 
- 4 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Панель «волна» A910 
-Частые полукруглые рейки — стена становится мягкой и объёмной, особенно при боковом свете.
-• 180×12×3000 мм — одна панель от пола до потолка, без стыков
-• белая, красится в любой цвет
-• ударопрочная и влагостойкая
-На фото — 3D-визуализация.
- 4 views 09:00 
- A910 — фото, 3D, цена 
- Примерить на свою стену Заказать в Telegram 
- Наш декор — стеновые панели и молдинги 
- Как покрасить плинтус и панели 
-Плинтусы, молдинги и реечные панели под покраску приходят белыми, с заводским грунтом. Покрасить в цвет стены — и плинтус «растворяется», контрастом — и он становится акцентом.
-В статье: какая краска подходит, сколько слоёв и когда красить — до монтажа или после.
-На фото — плинтус A703 в цвет стены, 3D-визуализация.
- 4 views 09:00 
- Читать статью 
- Плинтусы Панели под покраску 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Как выбрать потолочный плинтус 
-В типовой квартире с потолком 2,5–2,7 м хватает узкого или среднего профиля, широкий раскрывается от 2,8 м. С натяжным потолком плинтус клеят только к стене. Считать просто: периметр комнаты : 2 + 10 % на углы.
-В статье: размер, цвет, натяжной потолок, подсветка и порядок работ.
- 3 views 09:00 
- Читать статью 
- Потолочный плинтус 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Как сделать угол напольного плинтуса 
-Щель в углу видна прямо от двери. Внутренний угол режут под 45° так, чтобы длинной осталась тыльная сторона, внешний — наоборот. Если стены сходятся не под 90°, угол размечают по месту: двумя линиями на полу.
-В статье: стусло, разметка без стусла, порядок монтажа и как закрыть стык.
- 3 views 09:00 
- Читать статью 
- Все плинтусы 
- Наш декор — стеновые панели и молдинги 
- 3 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Плинтус с подсветкой 
-Светодиодная лента в плинтусе даёт мягкий свет без люстры: под потолком — «парящий» потолок, вдоль пола — ночная подсветка коридора и спальни. Между плинтусом и потолком оставляют зазор 5–10 см, а ленту прячут так, чтобы её не было видно снизу.
-В статье: какой плинтус выбрать, какую ленту взять и где спрятать блок питания.
- 3 views 09:00 
- Читать статью 
- Плинтус с подсветкой 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- Отделка от застройщика есть — а стена скучная 
-Переделывать ремонт не нужно — хватит одной стены. Рейки за телевизором прячут провода и вытягивают комнату вверх, полоса реек за кроватью заменяет изголовье, рамки из молдингов делают гладкую стену «архитектурной».
-Одно правило для реек: их клеят на голую, чистую, загрунтованную стену — если там обои, на этом участке их снимают. Запас — 10 %.
-На фото — 3D-визуализация.
- 2 views 09:00 
- Рейки в интерьере — идеи 
- Примерить на свою стену Молдинги на стене 
- Наш декор — стеновые панели и молдинги 
- 2 views 09:00 
- Наш декор — стеновые панели и молдинги 
- ТВ-зона из готовых реек 
-Стена за телевизором — то, на что вся семья смотрит каждый вечер. Рейки делают экран частью интерьера: рельеф обрамляет телевизор, прячет провода и вытягивает стену вверх.
-• 28 декоров под дерево и бетон — красить не нужно
-• 3 м — от пола до потолка, без стыков
-• обычно хватает полосы по ширине экрана: для 55″ — около 1,25 м, это 12 панелей
-На сайте — шесть вариантов раскладки с размерами, все декоры за телевизором, подсветка и провода.
-На фото — 3D-визуализация.
- 2 views 09:00 
- ТВ-зона: декоры и цены 
- 6 вариантов с размерами Рассчитать стену
+---
+metadata:
+ - name: generator
+ content: Diplodoc Platform v5.74.1
+alternate:
+ - https://yandex.ru/support/business-priority/ru/online-company.md
+ - href: https://yandex.ru/support/business-priority/ru/online-company.md
+ type: text/markdown
+ title: Markdown version
+ - href: https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
+ rel: describedby
+title: Особенности для онлайн-компаний — Яндекс Бизнес
+description: 'Как добавить онлайн-компанию в Яндекс Бизнес: возможности и ограничения, управление профилем, отзывами и рейтингом. Как перейти в офлайн-формат.'
+---
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external).
+> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
+# Особенности для онлайн‑компаний
+На этой странице вы узнаете:
+- что такое онлайн-компания и как добавить ее в Яндекс Бизнес;
+- какие возможности и ограничения при этом возникают;
+- как управлять профилем, подтверждать права на компанию;
+- как управлять отзывами, что такое рейтинг;
+- как использовать рекламные возможности;
+- что делать, если у вас появился фактический адрес.
+_Онлайн-компания_ — это бизнес, который работает только через интернет, по телефону или с помощью доставки. У таких компаний нет офиса, куда могут прийти клиенты.
+Если у вас такой бизнес, добавьте его в Яндекс Бизнес как онлайн-компанию. 
+Вы сможете делиться ссылкой на профиль в Яндекс Бизнесе на своем сайте и в соцсетях. Клиенты увидят, в каком регионе вы находитесь или где действует доставка, им будет удобнее делать заказы и узнавать о ваших специальных предложениях.
+## Возможности {#possibilities}
+В профиле онлайн-компании вы можете:
+- разместить публикации;
+- добавить прайс-лист, кнопку действия и акции;
+- загрузить фотографии;
+- [рекламировать компанию](#advertise-an-online-company);
+- изменить территорию оказания услуг, на которой работает компания;
+- ответить на отзывы и пожаловаться на них;
+- скачать промоматериалы в Личном кабинете.
+## Ограничения {#limitations}
+Для профилей онлайн-компаний действуют ограничения:
+- профили доступны посетителям только по прямой ссылке;
+- не публикуются в Яндекс Картах;
+- не отображаются в результатах поиска в Яндекс Картах;
+- не попадают в обогащенный ответ и в результаты Поиска.
+## Добавить компанию {#add-company}
+Если вы еще не добавили свою компанию в Яндекс Бизнес, выполните шаги этой инструкции. Размещение бесплатное.
+Шаг 1. Авторизуйтесь
+: {% note info %}
+ Не используйте личные логины, например от Почты или Диска, чтобы добавить компанию в Яндекс Бизнес. Перенести компанию с логина, на который компания зарегистрирована, на другой — нельзя.
+ {% endnote %}
+ Откройте [Яндекс Бизнес](https://yandex.ru/sprav/add?utm_source=doc&utm_medium=business-priority&utm_campaign=auth&utm_content=text) и войдите с Яндекс ID. Если у вас еще нет логина, зарегистрируйтесь:
+ - [в России](https://passport.yandex.ru/registration?mode=register&utm_source=doc&utm_medium=business-priority&utm_campaign=auth&utm_content=text);
+ - [в Беларуси](https://passport.yandex.by/pwl-yandex/reg/portal?utm_source=doc&utm_medium=business-priority&utm_campaign=auth&utm_content=text).
+Шаг 2. Укажите название и виды деятельности
+: 1. Введите название. 
+ 2. Добавьте основной вид деятельности компании. Для этого начните вводить его и выберите нужный из выпадающего списка. 
+ После добавления компании вы сможете выбрать еще два дополнительных вида деятельности.
+ 3. В разделе **У вас есть офис для клиентов?** нажмите **Нет, у меня онлайн-компания**.
+Шаг 3. Укажите город или регион
+: Онлайн-компаниям в Яндекс Бизнесе не присваивается точный адрес. Выберите город или регион оказания услуг.
+Шаг 4. Укажите телефон и сайт
+: 1. Укажите номер телефона. После регистрации этот номер будет отображаться в профиле компании.
+ 2. Укажите сайт или социальную сеть. Если у вашей компании нет сайта, можно указать ссылку на мессенджеры.
+ 3. Выберите удобный способ, чтобы подтвердить номер — SMS-сообщение или звонок.
+ 4. Дождитесь, пока придет сообщение или позвонит автоматический оператор. Обычно время ожидания не больше 10 минут.
+ 5. Введите проверочный код, чтобы подтвердить номер.
+Подождите, пока заявку проверят. Иногда это занимает до трех дней. Отслеживайте статус в разделе **Заявки** → **На подтверждение**.
+После успешной проверки профиль будет опубликован.
+ Если статус вашей заявки не меняется более двух недель, [обратитесь в службу поддержки](https://yandex.ru/support/business-priority/ru/troubleshooting/feedback-company.md).
+## Подтвердить права на компанию {#verify}
+Управлять профилем компании в Яндекс Бизнесе может пользователь с ролью **Владелец**, **Представитель** или **Представитель (Вебмастер)**. Подробнее читайте в разделе [Роли пользователей](https://yandex.ru/support/business-priority/ru/manage/accesses.md).
+Чтобы подтвердить права на компанию, выполните инструкцию:
+### Шаг 1. Получить код {#find-companies}
+1. Найдите вашу компанию в Яндекс Бизнесе:
+ 1. 
+ Перейдите на страницу [Организации](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=in-business&utm_content=text).
+ 2. 
+ В верхней части страницы в поле **Поиск** введите название компании и нажмите ![Значок лупы](_assets/search.svg). Чтобы уточнить поиск, введите регион.
+ {% cut "Пример" %}
+ ![Скриншот: поиск компании в Личном кабинете](_assets/manage/verify/comp-search-1.png)
+ {% endcut %}
+ 3. 
+ В результатах поиска найдите свою компанию и нажмите **Получить доступ**.
+2. В окне **Подтвердите права на компанию** выберите из списка номер телефона, с помощью которого вы хотите подтвердить права. Это может быть мобильный или городской телефон.
+ Если нужно изменить номер телефона в профиле, это может сделать пользователь с ролью **Владелец** или **Представитель** в Личном кабинете Яндекс Бизнеса.
+3. 
+ Если вы выбрали:
+ - Городской номер — нажмите **Подтвердить звонком**. Если номер телефона с голосовым меню, отметьте **Есть голосовое меню**.
+ - Мобильный номер — выберите способ получения кода (звонок или СМС).
+Вы перейдете в окно **Мы скоро позвоним для подтверждения**.
+Если у вас есть возможность подождать, не закрывайте его.
+Если не хотите ждать — закройте окно и введите код позже (см. [Шаг 2](#set-code)).
+### Шаг 2. Ввести код {#set-code}
+Если вы не закрывали окно **Мы скоро позвоним для подтверждения**:
+1. Дождитесь СМС или звонка оператора, который сообщит код.
+2. Введите код в поле **Код подтверждения**.
+Если после заполнения заявки вы решили не ждать звонка и получили код позже или код у вас уже есть:
+1. На странице **Заявки** перейдите на вкладку [На подтверждение](https://yandex.ru/sprav/requests/confirmation?utm_source=doc&utm_medium=business-priority&utm_campaign=set-code&utm_content=text).
+1. Нажмите **Ввести код**.
+1. Введите полученный код.
+## Данные онлайн‑компании {#filling-features}
+1. 
+ Перейдите в [Личный кабинет](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=add-to-maps&utm_content=text).
+2. 
+ Если в Личном кабинете одна компания, вы попадете сразу в кабинет вашей компании. Если компаний несколько — на странице **Организации** выберите нужную.
+3. В меню слева перейдите в раздел **О компании** → **Данные**. 
+4. Добавьте нужные данные. Подробнее в разделе [Заполнить информацию о компании](https://yandex.ru/support/business-priority/ru/manage/edit.md).
+Все данные проходят проверку. Информация должна соответствовать [требованиям Яндекса](https://yandex.ru/support/business-priority/ru/add-company/info-terms.md).
+## Отзывы и рейтинг {#reviews-and-rating}
+### Отзывы
+Отзывы — это обратная связь от пользователей о вашей компании. Отзывы помогают:
+- другим пользователям — сделать выбор;
+- бизнесу — улучшить сервис.
+Вы можете [управлять отзывами](https://yandex.ru/support/business-priority/ru/reviews/reviews.md) о своей компании.
+### Рейтинг
+_Рейтинг компании_ — это значение от 1 до 5, которое рассчитывается на основе всех [оценок и отзывов](https://yandex.ru/support/business-priority/ru/reviews/reviews.md#reviews) пользователей Яндекса.
+{% note info %}
+Рейтинг носит справочный характер и отражает только мнения пользователей об их опыте взаимодействия с компанией.
+{% endnote %}
+Подробнее о рейтинге см. в разделе [Рейтинг компании](https://yandex.ru/support/business-priority/ru/reviews/rating.md).
+## Рекламировать онлайн-компанию {#advertise-an-online-company}
+### Рекламная подписка
+Для онлайн-компаний доступна [Рекламная подписка](https://yandex.ru/support/business-priority/ru/promotion/order.md). Мы покажем вашу рекламу в Поиске и у партнеров.
+Рекламная подписка для онлайн-компаний в Яндекс Бизнесе позволяет размещать рекламу в результатах поиска, если пользователи делают запросы, связанные с тематикой вашего бизнеса. Такие объявления направляют потенциальных клиентов на конкретные страницы товаров или на сайт с полной информацией о вашей компании.
+Реклама может вести:
+- на сайт;
+- в сообщество Вконтакте;
+- на маркетплейс — товары с маркетплейса будут добавлены в рекламные объявления;
+- в телеграм‑канал.
+{% note alert %}
+Реклама онлайн-компаний не будет видна в [обогащенных ответах](*enriched-response) и не будет отображаться в Яндекс Картах.
+{% endnote %}
+## Статистика {#statistics}
+Онлайн-компании могут видеть [общую статистику](https://yandex.ru/support/business-priority/ru/manage/general-statistics.md) и статистику [по рекламной компании](https://yandex.ru/support/business-priority/ru/manage/ad-statistics.md). Статистика по конкурентам недоступна, так как конкуренты выбираются из компаний, расположенных на карте рядом.
+## Сайт {#website}
+Сайт для онлайн-компании от Яндекс Бизнеса нужен для настройки рекламы и предоставления информации о товарах или услугах.
+Подробнее о сайте см. в разделе [Сайт компании от Яндекс Бизнеса](https://yandex.ru/support/business-priority/ru/create-site.md).
+## Как перейти в офлайн-формат {#add-to-maps}
+Если у вашей компании появился фактический адрес, заполните заявку на добавление компании в Яндекс Карты:
+1. 
+ Перейдите в [Личный кабинет](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=add-to-maps&utm_content=text).
+2. 
+ Если в Личном кабинете одна компания, вы попадете сразу в кабинет вашей компании. Если компаний несколько — на странице **Организации** выберите нужную.
+3. 
+ На главной странице кабинета компании в правой части страницы в списке **Сервисы для ведения бизнеса** нажмите **Карты**. Вы перейдете к форме заявки.
+ {% cut "Скриншот — Сервисы для ведения бизнеса" %}
+ ![Скриншот: «Сервисы для ведения бизнеса»](_assets/add-office.png)
+ {% endcut %}
+4. 
+ Заполните поля:
+ - **Имя** — укажите имя, по которому мы можем к вам обращаться.
+ - **Электронная почта** — укажите почту, на которую мы пришлем вам ответ.
+ - **Видео с компанией** — приложите ссылку на видео, размещенное на [Яндекс Диске](https://disk.yandex.ru?utm_source=doc&utm_medium=business-priority&utm_campaign=add-to-maps&utm_content=text) или другом облачном хранилище. 
+ - **Адрес компании** — укажите полный адрес, по которому находится ваша компания.
+ {% note info %}
+ Требования к видео для подтверждения компании и рекомендации к подготовке см. в разделе [Проверка компании для публикации на Яндекс Картах](https://yandex.ru/support/business-priority/ru/moderation/moderation-address.md).
+ {% endnote %}
+5. 
+ Нажмите **Отправить** — видео уйдет на проверку.
+Проверка может занимать до трех календарных дней. После проверки мы отправим вам ответ на электронную почту.
+## Частые вопросы
+{% cut "Можно получить знак «Информация подтверждена владельцем»?" %}
+Онлайн-компании могут получить знак «Информация подтверждена владельцем» для своего профиля. Подробнее см. в разделе [Получить знак](https://yandex.ru/support/business-priority/ru/manage/verified-owner.md#get).
+{% endcut %}
+{% cut "Можно получить награду «Хорошее место»?" %}
+Онлайн-компании не участвуют в конкурсе «Хорошее место» среди бизнесов с самым высоким рейтингом.
+{% endcut %}
+{% cut "Можно публиковать **Истории**?" %}
+Онлайн-компании не могут публиковать **Истории**.
+{% endcut %}
+{% cut "Как изменить город или регион оказания услуг?" %}
+Чтобы добавить регионы или изменить радиус территории оказания услуг:
+1. 
+ Перейдите в [Личный кабинет](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=add-to-maps&utm_content=text).
+2. 
+ Если в Личном кабинете одна компания, вы попадете сразу в кабинет вашей компании. Если компаний несколько — на странице **Организации** выберите нужную.
+3. В левом меню перейдите в раздел **О компании** → **Данные**.
+4. Перейдите к блоку **Территория оказания услуг**.
+5. Добавьте из списка подходящие регионы или задайте радиус вокруг точки с определенным адресом. Значение радиуса может быть только целым числом и не более 10 000 км.
+6. Внизу страницы нажмите **Сохранить изменения**.
+{% endcut %}
+ Чат с поддержкой 
+ Также вы можете перейти на сервис 
+[![Фавикон Яндекс Бизнес](_assets/favicon.png){width=38px}](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text) [![Яндекс Бизнес](_assets/yandex-business.svg)](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+#|
+||
+Правовые документы
+* [Оферта](https://yandex.ru/legal/oferta_geo/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Условия оказания услуги «Рекламная подписка»](https://yandex.ru/legal/advertising_subscription/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+|
+Условия размещения. Приоритетное размещение
+* [Для России](https://yandex.ru/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Для Беларуси](https://yandex.by/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+||
+||
+Полезные ссылки
+* [Добавить компанию](https://yandex.ru/sprav/add?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Стать партнером Яндекс Бизнеса](https://yandex.ru/promo/sprav-partner?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Помощь Яндекс Карт](https://yandex.ru/support/maps/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Пользовательское соглашение сервисов Яндекса](https://yandex.ru/legal/rules/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Служба поддержки рекламодателей](https://yandex.ru/support/business-priority/ru/troubleshooting/favplacement.md)
+|
+||
+|#
+[*enriched-response]: Элемент поисковой выдачи, который отвечает на ваш вопрос прямо на странице с результатами поиска. Подробнее см. [Обогащенный ответ](https://yandex.ru/support/business-priority/ru/general/displaying.md#enriched).
 
 ССЫЛКИ:
-//core.telegram.org/
-//telegram.org/apps
-//telegram.org/blog
-//telegram.org/css/font-roboto.css?1
-//telegram.org/css/telegram-web.css?39
-//telegram.org/css/widget-frame.css?75
-//telegram.org/dl?tme=58a5ee0bc1d861e2cf_12785581010105628298
-//telegram.org/faq
-//telegram.org/img/apple-touch-icon.png
-//telegram.org/img/favicon-16x16.png
-//telegram.org/img/favicon-32x32.png
-//telegram.org/img/favicon.ico
-//telegram.org/img/website_icon.svg?4
-/s/nashdekorspb
-/s/nashdekorspb?before=101
-/s/nashdekorspb?before=123
-http://nashdekor.ru/
-https://nashdekor.ru/catalog/karnizy/
-https://nashdekor.ru/catalog/plintus-s-podsvetkoy/
-https://nashdekor.ru/catalog/plintusy/
-https://nashdekor.ru/catalog/reechnye-paneli/
-https://nashdekor.ru/catalog/tv-zona/
-https://nashdekor.ru/p/a910/
-https://nashdekor.ru/stati/kak-pokrasit-plintus-i-paneli/
-https://nashdekor.ru/stati/kak-sdelat-podsvetku-plintusom/
-https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
-https://nashdekor.ru/stati/kak-vybrat-potolochnyj-plintus/
-https://nashdekor.ru/stati/moldingi-na-stene-v-interere/
-https://nashdekor.ru/stati/rejki-na-stenu-v-interere/
-https://nashdekor.ru/stati/stena-za-televizorom-rejki/
-https://t.me/nashdekor_bot
-https://t.me/nashdekor_bot?start=ch
-https://t.me/nashdekorspb
-https://t.me/nashdekorspb/101
-https://t.me/nashdekorspb/101?single
-https://t.me/nashdekorspb/102?single
-https://t.me/nashdekorspb/103?single
-https://t.me/nashdekorspb/104
-https://t.me/nashdekorspb/105
-https://t.me/nashdekorspb/106
-https://t.me/nashdekorspb/106?single
-https://t.me/nashdekorspb/107?single
-https://t.me/nashdekorspb/108
-https://t.me/nashdekorspb/109
-https://t.me/nashdekorspb/109?single
-https://t.me/nashdekorspb/110?single
-https://t.me/nashdekorspb/111
-https://t.me/nashdekorspb/112
-https://t.me/nashdekorspb/112?single
-https://t.me/nashdekorspb/113?single
-https://t.me/nashdekorspb/114
-https://t.me/nashdekorspb/115
-https://t.me/nashdekorspb/115?single
-https://t.me/nashdekorspb/116?single
-https://t.me/nashdekorspb/117?single
-https://t.me/nashdekorspb/118
-https://t.me/nashdekorspb/119
-https://t.me/nashdekorspb/119?single
-https://t.me/nashdekorspb/120?single
-https://t.me/nashdekorspb/121?single
-https://t.me/nashdekorspb/122

@@ -1,137 +1,146 @@
-URL: https://yandex.ru/support/business-priority/ru/llms.txt
+URL: https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
 КОД: 200
 ЗАГОЛОВКИ:
-x-trace-id: fccfef35cb613299e205059019f770ca
+Content-Length: 13129
+Content-Type: text/markdown;charset=utf-8
+link: <https://yandex.ru/support/business-priority/ru/reviews/get-and-promote>; rel="canonical"
+link: <https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external>; rel="describedby"; type="text/markdown"; title="Documentation capabilities for agents"
+x-content-type-options: nosniff
+cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
 surrogate-control: no-store
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+X-Frame-Options: DENY
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
-set-cookie: _yasc=B6zMRGfqJ6xlv1yRlCoEClrsza8PS1AKS+ernxuJrrRYlv+LYGl6zYvin5KrORPB8Gsz; Path=/; Domain=.yandex.ru; Expires=Mon, 29 Dec 2036 05:51:23 GMT; Secure
-set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:51:23 GMT
-set-cookie: is_gdpr_b=CPKCNxCgsAM=; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:51:23 GMT
-set-cookie: _yasc=myqakqsHWoLrVm3K9G8yonP0JQi28VKCCuCmJ7Md2q9fr+OOy9jslbGytsSvTAqnApo=; domain=.yandex.ru; path=/; expires=Mon, 29 Dec 2036 05:51:23 GMT; SameSite=None; Secure
-set-cookie: pi=B77QWP5dKOzWu/WF9Qw5A5cNDrejMDBbF1L4YRqFsZQVPLYh66x7sJVM+gauxt6szXweOD1WEZZGfm6BHqxxm4KWJRw=; Expires=Sun, 31-Dec-2028 05:51:23 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
-set-cookie: i=dXplXXFekSjfGs+w8zndJo8043bam98EiDXleZ16waqEky1R6mwNBsgPbsCSRAuIoj0h1C3O+t/S125po1/YXG4fGzY=; Expires=Sun, 31-Dec-2028 05:51:23 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
-set-cookie: yandexuid=9238714691798782683; Expires=Sun, 31-Dec-2028 05:51:23 GMT; Domain=.yandex.ru; Path=/; Secure
-set-cookie: yashr=354255951798782683; Path=/; Domain=.yandex.ru; Expires=Sat, 01 Jan 2028 05:51:23 GMT; Secure; HttpOnly; Partitioned
-set-cookie: bh=YNv93NkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 05 Feb 2028 05:51:23 GMT
-X-Frame-Options: DENY
-Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
-Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
-cache-control: no-store, max-age=0, must-revalidate, proxy-revalidate
-X-Yandex-Req-Id: 1798782683717334-1825163642623871469-an374feckyig3a57-BAL
-Content-Length: 37862
 x-xss-protection: 1; mode=block
-x-content-type-options: nosniff
-x-content-audience: human
-Content-Type: text/plain;charset=utf-8
-date: Fri, 01 Jan 2027 05:51:24 GMT
+content-security-policy: frame-ancestors webvisor.com *.webvisor.com metrika.yandex.ru https://mc.yandex.ru;
 Connection: Close
+x-trace-id: 2b239ea8dacc12a67a6a05e1da97da5b
+Content-Disposition: inline;filename=f.txt
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+set-cookie: _yasc=YfZr9gVP1tilcGdntsvHDa8gIUOXY0LWNXf1qECUgM9NbbG1tlGu2WA8YQRGCBkTmzo=; Path=/; Domain=.yandex.ru; Expires=Mon, 29 Dec 2036 05:55:11 GMT; Secure
+set-cookie: is_gdpr=0; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:11 GMT
+set-cookie: is_gdpr_b=CPKCNxCgsAM=; Path=/; Domain=.yandex.ru; Expires=Sun, 31 Dec 2028 05:55:11 GMT
+set-cookie: _yasc=wQVsE3SPwS2nq9xO6B/grpZzkfCEyqM8rhhTCl2+7+xG1st9gOnOurW/c44QEyBiFLDU; domain=.yandex.ru; path=/; expires=Mon, 29 Dec 2036 05:55:11 GMT; SameSite=None; Secure
+set-cookie: pi=UYjnOdwEnoQeQMbELEeH9V2VAW3FW25lTWiGoYPjHzKafAWSXVYYHe76zDewMoM+GekmmnS445Kspb5G+89/Wynb5bQ=; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly; Partitioned
+set-cookie: i=o7vr6fR5OAlohU1Y70yNhYDdys4hyNpqmLYQxeaUKbzhRev23+pbYBCAsru7/DdYIbV6PPXYVqCte9BT/jqRd1Sbb/w=; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure; HttpOnly
+set-cookie: yandexuid=5861766481798782911; Expires=Sun, 31-Dec-2028 05:55:11 GMT; Domain=.yandex.ru; Path=/; Secure
+set-cookie: yashr=5712136691798782911; Path=/; Domain=.yandex.ru; Expires=Sat, 01 Jan 2028 05:55:11 GMT; Secure; HttpOnly; Partitioned
+set-cookie: bh=YL//3NkGahncytG2Abvxn6sE+taGzAjS0ZmQB5Onm/kI; Path=/; Domain=.yandex.ru; Expires=Sat, 05 Feb 2028 05:55:11 GMT
+X-Yandex-Req-Id: 1798782911312469-12024283527486176648-a3l42wfr4emfyvuw-BAL
+x-robots-tag: noindex, nofollow
+date: Fri, 01 Jan 2027 05:55:12 GMT
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
 
-# Яндекс Бизнес
-> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
-## Documentation
-- [О сервисе — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/index.md): Яндекс Бизнес — сервис для предпринимателей. Добавьте компанию в Яндекс Карты и Поиск: управляйте данными и отзывами, создавайте сети и филиалы. Узнайте, как начать.
-- [Где появится компания — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/general/displaying.md): Где будет показана информация о компании из Яндекс Бизнеса: в Яндекс Поиске, Яндекс Картах и мобильных приложениях. Как выглядит профиль компании и как им поделиться.
-- [Требования к размещению — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/info-terms.md): Требования к материалам о компании в Яндекс Бизнесе: правила оформления названия, адреса, сайтов и социальных сетей, вида деятельности. Как проходит модерация данных.
-- [Правила оформления названия компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/rules-name.md): Правила оформления названия компании в Яндекс Бизнесе: общие требования, основное и короткое название, названия государственных объектов.
-- [Правила оформления адреса компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/rules-address.md): Как правильно оформить адрес и комментарий к адресу компании в Яндекс Бизнесе.
-- [Правила указания сайтов и социальных сетей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/rules-site.md): Правила указания ссылок на сайты и социальные сети компании в Яндекс Бизнесе: количество ссылок, требования к публикации.
-- [Правила выбора вида деятельности — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/rules-rubric.md): Правила указания вида деятельности компании в Яндекс Бизнесе: количество рубрик, особенности некоторых видов деятельности.
-- [Подтвердить компанию — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/moderation/moderation-address.md): Как подтвердить компанию для публикации на Яндекс Картах: снять видео с адресом и вывеской, пройти проверку. Когда Яндекс Бизнес запрашивает подтверждение.
-- [Откуда мы берем данные — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/change-info.md): Источники данных о компаниях в Яндекс Бизнесе: робот Яндекса, внешние партнеры, пользователи Карт, колл-центр и асессоры. Как обновляется информация о компании.
-- [Начало работы — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/add-company/add-org.md): Как добавить компанию в Яндекс Бизнес и Яндекс Карты.
-- [Подтверждение прав на компанию — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/verify.md): Как подтвердить права на управление профилем компании в Яндекс Бизнесе.
-- [Знак «Информация подтверждена владельцем» — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/verified-owner.md): Как в Яндекс Бизнесе получить и сохранять активным знак актуальности профиля компании.
-- [Роли пользователей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/accesses.md): Описание ролей и прав доступа пользователей в интерфейсе Яндекс Бизнеса.
-- [Заполнить информацию о компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/edit.md): Возможности Личного кабинета Яндекс Бизнеса для компаний с фактическим адресом и онлайн-компаний.
-- [Данные компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/data.md): Как войти в Личный кабинет и изменить данные о компании в Яндекс Бизнесе.
-- [Название компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/name.md): Как изменить название и короткое название компании в Яндекс Бизнесе.
-- [Адрес и местоположение компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/address.md): Как в Яндекс Бизнесе изменить фактический адрес компании, территорию оказания услуг онлайн-компании и добавить свой объект на Карты.
-- [Статус компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/status.md): Как изменить рабочий статус компании в Яндекс Бизнесе.
-- [Вид деятельности компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/type.md): Как добавить или изменить вид деятельности компании в Яндекс Бизнесе.
-- [Время работы компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/work-time.md): Как указать режим работы, перерывы и нерабочие дни компании в Яндекс Бизнесе.
-- [Контактные данные компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/contacts.md): Как в Яндекс Бизнесе добавить сайт, социальные сети и электронную почту в профиль компании.
-- [Телефоны компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/phones.md): Как управлять телефонными номерами компании в Яндекс Бизнесе.
-- [Особенности и реквизиты компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/other.md): Какие дополнительные сведения можно указать в профиле компании в Яндекс Бизнесе.
-- [Логотип, фотографии и видеоролики компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/photos.md): Как добавить фото- и видеоматериалы о компании в Яндекс Бизнесе.
-- [Прайс-лист компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/price-list.md): Как заполнить и загрузить прайс-лист с услугами компании в Яндекс Бизнесе.
-- [Прайс-лист от партнера — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/partners-price-list.md): Как в Яндекс Бизнесе загрузить прайс-лист компании через партнерский сервис.
-- [Публикации компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/publications.md): Как управлять новостями и публикациями о компании в Яндекс Бизнесе.
-- [Истории компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/stories.md): Как в Яндекс Бизнесе управлять историями — изображениями с наложенным текстом, чтобы рассказать о новостях и услугах компании.
-- [События компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/events.md): Как в Яндекс Бизнесе управлять анонсами мероприятий компании.
-- [Акции компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/promotion.md): Как управлять информацией о скидках и специальных предложениях компании в Яндекс Бизнесе.
-- [Доставка — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/delivery.md): Как в Яндекс Бизнесе рассказать клиентам компании о доступных способах доставки.
-- [Заявки от пользователей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/form.md): Как настроить форму и собирать заявки от клиентов компании в Яндекс Бизнесе.
-- [Онлайн-запись в профиле компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/booking.md): Как добавить или скрыть кнопку онлайн-записи в профиле компании на Яндекс Картах.
-- [Подключение к API онлайн-записи — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/booking-api-partners.md): Как подключить компанию к сервису онлайн-записи Яндекса через API.
-- [Удаление компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/delete.md): Как удалить данные о компании из Яндекс Бизнеса и Карт.
-- [История изменений в карточке компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/changes.md): Как в интерфейсе Яндекс Бизнеса проверить историю изменений карточки компании, принять или отклонить предлагаемые пользователями правки.
-- [Информация о компании: вопросы и ответы — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/faq.md): Ответы на частые вопросы о заполнении профиля компании в Яндекс Бизнесе.
-- [Сетевые организации, управление филиалами — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/several-branches.md): Объедините несколько компаний в сеть в Яндекс Бизнесе: обновляйте данные филиалов, загружайте общий логотип и прайс-лист.
-- [Создать сеть — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/create-branches.md): Как создать сеть в Яндекс Бизнесе: условия объединения филиалов, требования к названию, виду деятельности и общему сайту. Особенности некоторых видов деятельности.
-- [Как обновлять данные о филиалах сети — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/basic.md): Способы обновления данных о филиалах сети в Яндекс Бизнесе: вручную, через XML-файл или CSV-файл, размещение данных на сайте.
-- [Обновление данных сети вручную — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/branches-manual.md): Как вручную обновлять данные о филиалах сети в Яндекс Бизнесе: добавить или создать филиал, массово редактировать информацию.
-- [Обновление данных сети через XML-файл — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/branches-xml.md): Как обновлять данные о филиалах сети через XML-файл в Яндекс Бизнесе: подготовка файла, технические требования, автоматизация передачи данных.
-- [Обновление данных сети через CSV-файл — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/branches-csv.md): Как обновлять данные о филиалах сети через CSV-файл в Яндекс Бизнесе: подготовка файла, требования к содержанию и технические параметры.
-- [Логотип сети — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/logo.md): Как добавить логотип сети в Яндекс Бизнесе: требования к изображению, публикация во всех карточках филиалов, изменение логотипа.
-- [Прайс-лист сети — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/price.md): Как добавить прайс-лист сети в Яндекс Бизнесе: загрузка вручную или через файл, отображение товаров во всех филиалах сети в регионе.
-- [Обновления сети — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/updates.md): Раздел обновлений сети в Яндекс Бизнесе: отзывы филиалов, проверка данных, изменения в Картах и на сайте. Как отслеживать актуальные изменения.
-- [Подключение подменных номеров для сетей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/spoofed-num.md): Как подключить подмену номера для сети в Яндекс Бизнесе: настройка в Личном кабинете, управление подменными номерами филиалов.
-- [Закрыть филиал или выйти из сети — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/branches/branches-exit.md): Как выйти из сети после окончания договора франшизы или закрыть филиал, который прекратил работу.
-- [Управление отзывами — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/reviews.md): Как устроены отзывы на Яндекс Картах, модерация, виды отзывов и управление ими в Личном кабинете Яндекс Бизнеса.
-- [Ответить на отзыв — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/respond.md): Ответы на отзывы в Личном кабинете Яндекс Бизнеса и советы по работе с репутацией компании.
-- [Пожаловаться на отзыв — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/complain.md): Как подать жалобу на отзыв, нарушающий правила публикации, и кто может это сделать в Личном кабинете Яндекс Бизнеса.
-- [Анализировать отзывы — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/analysis.md): Анализ отзывов о компании, статистика по аспектам и оценка сильных и слабых сторон бизнеса посетителями.
-- [Привлечь больше отзывов — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md): Способы получить больше отзывов о компании без нарушения правил Яндекс Карт.
-- [Рейтинг компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/rating.md): Формирование рейтинга компании в Яндекс Картах, Поиске и Бизнесе, его расположение и факторы оценки.
-- [Награда «Хорошее место» — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/stiker.md): Условия получения награды «Хорошее место» от Яндекс Карт, категории компаний и порядок награждения.
-- [Награда «Особенно Хорошее место» — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/reviews/stiker-good-place.md): Как получить награду «Особенно Хорошее место» за стабильное качество, что она дает и как узнать о ее получении.
-- [Тарифы и варианты размещения — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/paid-features/faq.md): Как выбрать или сменить тариф и вариант размещения в Яндекс Бизнесе.
-- [Реклама и продвижение компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/advertising.md): Запустите рекламу и продвижение в Яндекс Бизнесе: Рекламная подписка, Приоритетное размещение и Брендированное приоритетное размещение. Сравните и выберите подходящий способ привлечь клиентов.
-- [Рекламная подписка — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/order.md): Рекламная подписка Яндекс Бизнеса: автоматический запуск рекламы на нескольких площадках без больших бюджетов. Как работает и какие задачи решает.
-- [Как мы покажем вас в Поиске и на сайтах — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/adv-yan.md): Как Яндекс Бизнес покажет ваши объявления в Поиске и на сайтах: автоматический выбор площадок, объявления от нейросети, предварительный просмотр.
-- [Настроить цели в Яндекс Метрике — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/tags.md): Как подключить счетчик Яндекс Метрики и настроить цели для рекламы в Яндекс Бизнесе: просмотры, клики, отправка форм.
-- [Рекламно-информационные материалы — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/adv-materials.md): Как создавать и редактировать рекламно-информационные материалы в Яндекс Бизнесе: где их увидят пользователи в Поиске, Картах и Навигаторе.
-- [Рекламно-информационные материалы в новом интерфейсе — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/adv-materials-new.md): Как работать с рекламно-информационными материалами в новом интерфейсе Яндекс Бизнеса: акции, заголовок профиля, модерация материалов.
-- [Рекламно-информационные материалы в старом интерфейсе — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/adv-materials-old.md): Как работать с рекламно-информационными материалами в старом интерфейсе Яндекс Бизнеса: заголовок профиля, кнопки действия. Требования к материалам.
-- [Интеграция с Ozon Performance API — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/ozon-api.md): Как настроить интеграцию магазина на Ozon с Яндекс Бизнесом через Ozon Performance API: обмен данными, статистика по рекламе.
-- [Автоматическое добавление товаров и услуг — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add.md): Как автоматически добавить товары и услуги в рекламную кампанию Яндекс Бизнеса: с сайта, маркетплейсов, социальных сетей или через YML-фид.
-- [Автоматическое добавление товаров и услуг с сайта — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-site.md): Как автоматически загрузить товары и услуги с сайта компании в рекламную кампанию Яндекс Бизнеса: требования к страницам товаров.
-- [Автоматическое добавление товаров и услуг с маркетплейсов — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-marketplace.md): Как рекламировать товары и услуги с маркетплейсов в Яндекс Бизнесе: Яндекс Маркет, Ozon, Wildberries. Создание рекламной кампании с товарами маркетплейса.
-- [Автоматическое добавление товаров и услуг из ВКонтакте — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-vk.md): Как рекламировать товары и услуги из ВКонтакте в Яндекс Бизнесе: создание кампании, куда приведет реклама.
-- [Автоматическое добавление постов из Telegram — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-tg.md): Как рекламировать публичные каналы Telegram в Яндекс Бизнесе: создание рекламной кампании, выбор постов для рекламы, подключение бота.
-- [Автоматическое добавление товаров и услуг через YML-фид — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-yml-fid.md): Как подключить YML-фид для автоматического добавления товаров и услуг в рекламную кампанию Яндекс Бизнеса: подготовка и настройка фида.
-- [Автоматическое добавление товаров и услуг из Вебмастера — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-webmaster.md): Как добавить товары и услуги из Вебмастера в рекламную кампанию Яндекс Бизнеса: загрузка YML-фидов, точные данные о товарах.
-- [Частые вопросы об автоматическом добавлении товаров и услуг — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/auto-prod-add-faq.md): Ответы на частые вопросы об автоматическом добавлении товаров и услуг в Яндекс Бизнесе: загрузка с сайта, Ozon, YML-фид. Проблемы с загрузкой.
-- [Приоритетное размещение — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/benefits.md): Приоритетное размещение в Яндекс Бизнесе: продвижение компании в Картах и Навигаторе, зеленая метка и подъем в результатах поиска. Как выделиться среди конкурентов.
-- [Рекламно-информационные материалы для продвижения — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/benefits-materials.md): Как создавать и редактировать рекламно-информационные материалы для продвижения компании в Яндекс Бизнесе: где их увидят пользователи.
-- [Управление и настройка рекламно-информационных материалов — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/benefits-materials-old.md): Как настраивать рекламно-информационные материалы для продвижения в Яндекс Бизнесе: заголовок профиля, кнопки действия.
-- [Брендированное приоритетное размещение — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/brand.md): Брендированное приоритетное размещение в Яндекс Бизнесе: метка с логотипом компании в Картах и Навигаторе. Как повысить узнаваемость бренда.
-- [Виртуальная сеть — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/virtual-network.md): Виртуальная сеть в Яндекс Бизнесе: объединение компаний разных сфер деятельности для запуска продвижения. Какие компании можно объединить.
-- [Размещение в профиле другой компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/adv-in-cards.md): Размещение рекламно-информационных материалов в профиле другой компании в Яндекс Бизнесе. Как выбрать компанию для размещения объявлений.
-- [Правила размещения рекламно-информационных материалов — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/moderation/moderation.md): Требования к рекламно-информационным материалам в Яндекс Бизнесе: логотипы, изображения, тексты объявлений. Как пройти проверку и публикацию.
-- [Как отредактировать кампанию — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/manage-order.md): Как настроить параметры рекламной кампании в Яндекс Бизнесе: рекомендации, управление филиалами, действия при переезде компании или филиала.
-- [Оплатить кампанию — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/payment/invoicing.md): Как оплатить рекламную кампанию в Яндекс Бизнесе: способы оплаты, пополнение счета, данные плательщика. Запуск кампании после оплаты.
-- [Подмена номера — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/promotion/spoofed-phone-number.md): Подмена телефонного номера в Яндекс Бизнесе: отслеживание звонков по рекламной кампании. Как подключить и настроить подменный номер.
-- [Конкуренты — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/competitors.md): Сравните показатели статистики своей компании с конкурентами в Яндекс Бизнесе — место и доля трафика, рейтинг в Картах, наполнение профиля. Как изменить список конкурентов и посмотреть долю трафика.
-- [Статистика по рекламной кампании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/ad-statistics.md): Данные по рекламной кампании — трафик, клики, посещаемость, действия пользователей и звонки. Поддерживается выгрузка отчетов в Excel.
-- [Общая статистика компании — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/general-statistics.md): Общая статистика профиля компании — трафик и клики в Картах, Поиске, Услугах и Кью. Основные показатели, периоды, отчеты и графики, выгрузка статистики в Excel.
-- [Статистика компании: как вас находят — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/manage/statistics.md): Как узнать в Яндекс Бизнесе, в каких сервисах и по каким запросам пользователи находят компанию.
-- [Создать сайт для компании бесплатно — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/create-site.md): Создайте бесплатный адаптивный сайт компании в Яндекс Бизнесе. Сайт автоматически публикуется на основе данных профиля. Настройте отображение контента и адрес сайта.
-- [Особенности для онлайн-компаний — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/online-company.md): Как добавить онлайн-компанию в Яндекс Бизнес: возможности и ограничения, управление профилем, отзывами и рейтингом. Как перейти в офлайн-формат.
-- [Агентствам, работа с субклиентами — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/agency/index.md): Для агентств: создавайте субклиентов, управляйте их бюджетом и рекламными кампаниями. Все инструменты для управления рекламой субклиентов в одном месте.
-- [Правила работы с партнерами для агентств — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/agency/rules.md): Правила работы агентств с Яндекс Бизнесом: прозрачность отношений с клиентами, цены на услуги, использование логотипов Яндекса, доступ к профилю компании.
-- [Роли пользователей для агентств — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/agency/access.md): Роли пользователей в Яндекс Бизнесе для агентств: владелец компании, представитель, субклиент. Какие действия доступны каждой роли.
-- [Запустить рекламу для субклиента — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/agency/manage.md): Как агентству запустить рекламу для субклиента в Яндекс Бизнесе: выбрать тип размещения, площадки и регион показа объявлений.
-- [Служба поддержки — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/troubleshooting/main.md): Служба поддержки Яндекс Бизнеса: напишите в чат, если не нашли ответ в Справке. Поддержка компаний и сетей. Приложите скриншоты для быстрой помощи.
-- [Служба поддержки рекламодателей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/troubleshooting/favplacement.md): Служба поддержки рекламодателей Яндекс Бизнеса: напишите в чат, приложите скриншоты или видео. Поддержка в Telegram, ответы круглосуточно.
-- [Служба поддержки компаний — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/troubleshooting/feedback-company.md): Служба поддержки компаний Яндекс Бизнеса: напишите в чат, если не нашли ответ в Справке. Приложите скриншоты или видео для быстрой помощи.
-- [Служба поддержки сетей — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/troubleshooting/feedback-branches.md): Служба поддержки сетей Яндекс Бизнеса: напишите в чат, если не нашли ответ в Справке. Приложите скриншоты или видео для быстрой помощи.
-- [Глоссарий терминов — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/general/glossary.md): Глоссарий Яндекс Бизнеса: термины и обозначения, которые встречаются в Справке и при использовании сервиса. Поиск по алфавиту — от А до Я.
-- [Специальный режим работы Яндекс Бизнеса — Яндекс Бизнес](https://yandex.ru/support/business-priority/ru/special-mode.md): О режиме ограниченной функциональности. Что доступно и недоступно в Личном кабинете
 ---
-For more comprehensive documentation, see [llms-full.txt](https://yandex.ru/support/business-priority/ru/llms-full.txt)
+metadata:
+ - name: generator
+ content: Diplodoc Platform v5.74.1
+alternate:
+ - https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
+ - href: https://yandex.ru/support/business-priority/ru/reviews/get-and-promote.md
+ type: text/markdown
+ title: Markdown version
+ - href: https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
+ rel: describedby
+title: Привлечь больше отзывов — Яндекс Бизнес
+description: Способы получить больше отзывов о компании без нарушения правил Яндекс Карт.
+---
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/support/business-priority/docs-api/public/v1/overview?project=common%2Fsupport-business-priority-tld-ru&lang=ru&installation=external).
+> **MCP server:** Connect to (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/support/business-priority/ru/llms.txt?revision=r22938156
+# Привлечь больше отзывов
+ Управлять
+отзывами 
+ Ответить
+на отзыв 
+ Пожаловаться на отзыв 
+ Анализировать отзывы 
+ Привлечь больше отзывов 
+{% note alert %}
+Мы не публикуем отзывы, полученные нечестным путем.
+{% endnote %}
+Отзывы на вашу компанию не должны нарушать [правила публикации отзывов](https://yandex.ru/support/reviews/ru/rules#rule). Не допускаются:
+{% list tabs accordion %}
+- Накрутка
+ Мы считаем отзыв накрученным, если автор не взаимодействовал с компанией.
+ Поэтому не предлагайте деньги в обмен на отзывы и не просите оставить комментарий друзей или знакомых, которые не были в вашей компании.
+- Попытка повлиять на содержание
+ Не подсказывайте пользователям, как вас оценивать. Нельзя просить написать про новый вкусный десерт или быструю и удобную доставку.
+ Предлагайте направление для отзыва, а не содержание. Например, можно попросить пользователя оценить меню и выделить блюда, которые особенно понравились.
+- Агрессивная мотивация пользователей
+ Не просите пользователей показать вам отзыв и не предлагайте скидки за положительные комментарии. 
+{% endlist %}
+## Как привлекать отзывы {#how}
+Используйте наши рекомендации, чтобы регулярно получать отзывы:
+Активно предлагайте оставлять отзывы
+: Прямо просите клиентов поделиться мнением в карточке компании — многие готовы это сделать, если их об этом попросить.
+Напомните о возможности оставить отзыв после визита
+: Деликатно напомните клиенту спустя один-три дня, что вы будете благодарны за отзыв.
+Подготовьте шаблон вопросов
+: Используйте нейтральные формулировки — так клиенту будет проще начать писать отзыв.
+Упростите процесс
+: Дайте клиенту ссылку на профиль компании в Картах или на сайт с виджетом отзывов (подробнее о виджете см. в [Справке Яндекс Карт](https://yandex.ru/support/maps/concept/get-map-reference#concept4)) — так ему не придется искать вашу компанию вручную.
+Сделайте процесс максимально удобным
+: Например, предоставьте в заведении бесплатный Wi‑Fi. Также убедитесь, что в карточке компании в Яндекс Бизнесе заполнены все важные данные: время работы, сайт, телефон — это повысит доверие и поможет клиентам быстрее найти вас.
+Отвечайте на негативные отзывы
+: Так вы покажете, что цените мнение клиентов и готовы работать над ошибками.
+Используйте промоматериалы
+: В Личном кабинете Яндекс Бизнеса можно скачать макеты визиток и QR‑кодов. Распечатайте их и разместите в местах, где клиенты точно заметят и смогут отсканировать.
+Подробнее читайте в статье [Как мотивировать пользователей оставлять отзывы](https://direct.yandex.ru/base/articles/kak-pravilno-motivirovat-klientov-ostavlyat-otzyvy?utm_source=doc&utm_medium=business-priority&utm_campaign=reviews_get-and-promote&utm_content=text).
+## Промоматериалы {#promo}
+Чтобы получать больше отзывов, используйте промоматериалы от Яндекс Бизнеса:
+1. 
+ Откройте [Организации](https://yandex.ru/sprav/companies?utm_source=doc&utm_medium=business-priority&utm_campaign=transitions&utm_content=text) и выберите компанию.
+2. В левом меню перейдите в раздел **О компании** → **Промоматериалы**.
+3. Выберите:
+ - **Макеты для распечатки**
+ - **Бейдж с рейтингом организации на сайт**
+### Макеты
+Выберите макет визитки, пирамидки или QR‑код. В QR‑код зашифрована ссылка на профиль вашей организации в Картах и форму для оценок и отзывов в нем.
+Скачайте, распечатайте и используйте промоматериалы в местах продажи товаров и услуг, чтобы собирать больше оценок и отзывов.
+### Бейдж
+![Бейдж с рейтингом организации](../_assets/reviews/get-and-promote/promo-badge.png)
+Бейдж показывает рейтинг компании в реальном времени. Пользователи смогут нажать на него и перейти в профиль организации в Картах, чтобы оставить оценку или отзыв.
+Отзывы, оставленные через бейдж, проходят [модерацию](https://yandex.ru/support/business-priority/ru/reviews/reviews.md#moderation), как и все остальные.
+Размер бейджа неизменный:
+- ширина — 150 пикселей;
+- высота — 50 пикселей.
+Чтобы добавить бейдж на сайт:
+1. Выберите тему: светлую или темную. Картинка с превью обновится в зависимости от выбора.
+2. Нажмите **Скопировать код**.
+3. Встройте код на свой сайт.
+ {% note tip %}
+ Для установки бейджа на сайт рекомендуем обратиться к администратору или разработчику вашего сайта — они помогут это сделать с учетом особенностей CMS.
+ {% endnote %}
+ Чат с поддержкой 
+ Также вы можете перейти на сервис 
+[![Фавикон Яндекс Бизнес](../_assets/favicon.png){width=38px}](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text) [![Яндекс Бизнес](../_assets/yandex-business.svg)](https://yandex.ru/sprav/companies/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+#|
+||
+Правовые документы
+* [Оферта](https://yandex.ru/legal/oferta_geo/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Условия оказания услуги «Рекламная подписка»](https://yandex.ru/legal/advertising_subscription/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+|
+Условия размещения. Приоритетное размещение
+* [Для России](https://yandex.ru/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Для Беларуси](https://yandex.by/legal/directory_conditions/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+||
+||
+Полезные ссылки
+* [Добавить компанию](https://yandex.ru/sprav/add?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Стать партнером Яндекс Бизнеса](https://yandex.ru/promo/sprav-partner?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Помощь Яндекс Карт](https://yandex.ru/support/maps/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Пользовательское соглашение сервисов Яндекса](https://yandex.ru/legal/rules/?utm_source=doc&utm_medium=business-priority&utm_campaign=footer&utm_content=text)
+* [Служба поддержки рекламодателей](https://yandex.ru/support/business-priority/ru/troubleshooting/favplacement.md)
+|
+||
+|#
 
 ССЫЛКИ:
+analysis
+complain
+get-and-promote
+respond
+reviews
