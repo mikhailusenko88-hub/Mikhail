@@ -1,6 +1,50 @@
-Тем «Размеров» в запасе: 4 (≈2 дн. при 2 в день)
-Последний ролик в плане: 2027-01-03
-kamchatka
-kitay
+Тем «Размеров» в запасе: 48 (≈24 дн. при 2 в день)
+Последний ролик в плане: 2027-01-04
 kolesa_mira
 telebashni_evropy
+vysshie_tochki_ca
+moskva_siti
+snezhny_bars
+vosmitysyachniki
+machty
+sem_vershin
+kavkaz
+stalinskie_vysotki
+gory_kazakhstana
+andy
+tokio_seul
+gory_tadzhikistana
+afrika
+london
+gory_kyrgyzstana
+gory_irana
+rakety_stran
+gory_rossii
+sev_amerika
+baku
+zakavkazye
+gindukush
+stambul
+gory_turtsii
+vulkany_ostrova
+telebashni_azii
+gory_evropy
+gory_kitaya
+vulkany_mira
+fudzi
+gimalai
+okeaniya
+antarktida
+vostochnaya_evropa
+altay
+gory_gruzii
+aragats_ararat
+gory_azerbaydzhana
+fanskie
+vosmitysyachniki_2
+karakorum
+vysshie_tochki_sng
+samolet
+dve_ameriki
+sng_vs_gimalai
+yugo_vost_aziya
