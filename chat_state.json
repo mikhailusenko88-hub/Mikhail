@@ -76,7 +76,8 @@
   "en_p_grandma_ipad",
   "en_p_birthday",
   "en_p_cake",
-  "en_q_library"
+  "en_q_library",
+  "en_q_homework_done"
  ],
  "history": [
   {
@@ -644,6 +645,14 @@
    "key": "en_q_library",
    "link": "https://youtube.com/shorts/Cmeh0iZRmmw",
    "at": "2027-01-02 00:20",
+   "fmt": "en_split"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "key": "en_q_homework_done",
+   "link": "https://youtube.com/shorts/nJx-KzdObi4",
+   "at": "2027-01-02 04:26",
    "fmt": "en_split"
   }
  ]
