@@ -37,7 +37,8 @@
   "tj_group_tuhfa",
   "tj_bibi_soli_nav",
   "tj_zan_ocha",
-  "tj_hamsoya_remont"
+  "tj_hamsoya_remont",
+  "tj_apa_hostgor"
  ],
  "history": [
   {
@@ -419,6 +420,16 @@
    "title": "Ҳамсоя: «Ремонт кай тамом?» 😠 Чат бо ҳамсоя #shorts",
    "pl": true,
    "at": "2027-01-01 17:21 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "key": "tj_apa_hostgor",
+   "no": 39,
+   "link": "https://youtube.com/shorts/gvfmDBH4j8U",
+   "title": "Апаҷон: «Ба ин бача нигоҳ кун» 👀 Чат бо апа #shorts",
+   "pl": true,
+   "at": "2027-01-02 10:21 МСК"
   }
  ]
 }

@@ -36,3 +36,4 @@
 | 2027-01-01 | 1 | №36 | tj_bibi_soli_nav | https://youtube.com/shorts/atJdjyTaIfM | public |
 | 2027-01-01 | 2 | №37 | tj_zan_ocha | https://youtube.com/shorts/EWuGAIKdoyU | public |
 | 2027-01-01 | 3 | №38 | tj_hamsoya_remont | https://youtube.com/shorts/HSvC7GhzmNA | public |
+| 2027-01-02 | 1 | №39 | tj_apa_hostgor | https://youtube.com/shorts/gvfmDBH4j8U | public |
