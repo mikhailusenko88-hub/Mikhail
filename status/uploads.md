@@ -37,3 +37,4 @@
 | 2027-01-01 | 1 | №37 | tr_g_davetiye | https://youtube.com/shorts/nQ9r6_EsdeE | public |
 | 2027-01-01 | 2 | №38 | tr_es_derbi | https://youtube.com/shorts/VsFsHgoUeB8 | public |
 | 2027-01-01 | 3 | №39 | tr_g_apartman | https://youtube.com/shorts/wNfOnOlZ3YI | public |
+| 2027-01-02 | 1 | №40 | tr3_kv_hafta | https://youtube.com/shorts/vGjQ94-SeA8 | public |

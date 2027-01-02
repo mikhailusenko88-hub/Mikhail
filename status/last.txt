@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 3: переписка №39 tr_g_apartman https://youtube.com/shorts/wNfOnOlZ3YI, за 44 с
+ВЫЛОЖЕНО 2027-01-02 слот 1: переписка №40 tr3_kv_hafta https://youtube.com/shorts/vGjQ94-SeA8, за 23 с
 
 {
- "title": "Apartman grubunda «Çöpü kapıya kim bırakıyor?» kavgası 😳 #shorts",
- "description": "Apartman Grubu 🙂\n\nYönetici: Arkadaşlar, biri her gece çöpü kapının önüne bırakıyor 😠\nDaire 5: Biz değiliz, biz çöpü sabah atıyoruz\nDaire 2: Kedi koyuyordur belki 🤔\nDaire 7: Kedi poşeti bağlıyor mu?\nAnnem: Bizim kat tertemiz, her sabah bakıyorum\nYönetici: Kamera kaydına baktım. Saat 23:40\nDaire 5: Kim kim??\nYönetici: Mavi terlikli biri…\nDaire 7: Yönetici bey, sizin terlikler mavi 👀\nYönetici: Toplantı yarına ertelendi 😅\n\nKimi hatırladınız? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
+ "title": "Kayınvalidem: «Bir haftalığına geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
+ "description": "Kayınvalidem ile mesajlaşma 🙂\n\n— Kızım, yarın geliyorum, bir hafta kalacağım 🙂\n— Hoş gelirsiniz anneciğim 🙂\n— Emre'ye söyle, beni havalimanından alsın\n— Emre yarın çalışıyormuş 😅\n— Emre'ye söyle, onu 9 ay karnımda taşıdım 😠\n— Emre soruyor: «Saat kaçta?» 😅\n\nAilenizde böyle biri var mı? Yorumlara yazın 👇\nKanala abone olun — yarın yine gülelim! 😄\n\n#komik #mesajlaşma #ailegrubu #whatsapp #komedi #mizah #aile #komikmesajlar #shorts",
  "tags": [
   "komik",
   "mesajlaşma",
@@ -21,10 +21,10 @@
 }
 
 --- журнал (время Турции) ---
-20:20:39 режим publish, событие workflow_dispatch
-20:20:40 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
-20:20:43   переписка tr_g_apartman: 10 сообщений, ролик 30.2 с
-20:21:20 переписка №39 tr_g_apartman отрендерена за 41 с (2.9 МБ)
-20:21:22 YouTube: https://youtube.com/shorts/wNfOnOlZ3YI
-20:21:24 в плейлисте
-20:21:24 статус: public uploaded
+12:20:23 режим publish, событие workflow_dispatch
+12:20:24 канал: Bizim Aile Grubu @bizimailegrubu (UCCovjC-H0G_Lt8P6rGYQEEA)
+12:20:26   переписка tr3_kv_hafta: 6 сообщений, ролик 21.5 с
+12:20:44 переписка №40 tr3_kv_hafta отрендерена за 20 с (1.9 МБ)
+12:20:45 YouTube: https://youtube.com/shorts/vGjQ94-SeA8
+12:20:46 в плейлисте
+12:20:46 статус: public uploaded

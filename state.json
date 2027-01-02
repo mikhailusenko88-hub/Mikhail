@@ -38,7 +38,8 @@
   "tr_dede_yilbasi",
   "tr_g_davetiye",
   "tr_es_derbi",
-  "tr_g_apartman"
+  "tr_g_apartman",
+  "tr3_kv_hafta"
  ],
  "history": [
   {
@@ -430,6 +431,16 @@
    "title": "Apartman grubunda «Çöpü kapıya kim bırakıyor?» kavgası 😳 #shorts",
    "pl": true,
    "at": "2027-01-01 20:21 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "key": "tr3_kv_hafta",
+   "no": 40,
+   "link": "https://youtube.com/shorts/vGjQ94-SeA8",
+   "title": "Kayınvalidem: «Bir haftalığına geliyorum» 🙈 Gelin ve Kayınvalide #shorts",
+   "pl": true,
+   "at": "2027-01-02 12:20 МСК"
   }
  ]
 }
