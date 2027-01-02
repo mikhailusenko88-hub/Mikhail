@@ -51,3 +51,4 @@
 | 2027-01-01 | 1 | №51 | kg_apa_marshrutka | https://youtube.com/shorts/AY6nsh-QW6Y | public |
 | 2027-01-01 | 2 | №52 | kg_kuyo_kar | https://youtube.com/shorts/yi6XISEPKHQ | public |
 | 2027-01-01 | 3 | №53 | kg_eje_selfi | https://youtube.com/shorts/d7n_-T0FW_k | public |
+| 2027-01-02 | 1 | №54 | kg_kongshu_tor | https://youtube.com/shorts/FdV3T-j5Mwg | public |
