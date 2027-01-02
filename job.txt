@@ -1,12 +1,23 @@
-# 2027-01-01 21:35 МСК — вечерний заход: бездна «чёрный металл + золото» (void.py pal=gg, как проба pgg1; остальное как final78)
-fgg01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=1-20
-fgg02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=21-40
-fgg03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=41-60
-fgg04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=61-80
-fgg05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=81-100
-fgg06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=101-120
-fgg07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=121-140
-fgg08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=141-160
-fgg09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=161-180
-fgg10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=181-200
-fgg11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=gg stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=201-220
+# 2027-01-02 10:05 МСК — утренний заход: бездна из 80 флагов (void.py pal=flags az=0, как проба pfz1, свет как pfz2) и бездна «серебро + синий металлик» (pal=sb, как проба psb1)
+ffz01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=1-20
+ffz02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=21-40
+ffz03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=41-60
+ffz04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=61-80
+ffz05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=81-100
+ffz06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=101-120
+ffz07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=121-140
+ffz08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=141-160
+ffz09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=161-180
+ffz10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=181-200
+ffz11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=0 pal=flags stud=0 hb=0.25 gap=0.06 ev=-0.55 sky=1.0 fval=0.9 range=201-220
+fsb01 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=1-20
+fsb02 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=21-40
+fsb03 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=41-60
+fsb04 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=61-80
+fsb05 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=81-100
+fsb06 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=101-120
+fsb07 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=121-140
+fsb08 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=141-160
+fsb09 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=161-180
+fsb10 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=181-200
+fsb11 py=void.py res=900x1600 samples=12 noise=0.05 tilt=38 fw=2.6 az=45 bmat=metal pal=sb stud=4 hb=0.3 sh=0.1 gap=0.05 ev=-0.7 sky=1.0 range=201-220
