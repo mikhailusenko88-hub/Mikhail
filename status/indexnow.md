@@ -1,3 +1,16 @@
+# IndexNow — 2027-01-02 09:31 UTC, коммит 5e77c1c
+- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
+- режим: изменённые страницы (3) из 12 изменённых файлов; без изменений по сути (только ?v=): 0
+  https://nashdekor.ru/stati/kak-otrezat-ugol-potolochnogo-plintusa/
+  https://nashdekor.ru/stati/kak-prikleit-ugolok-na-ugol-steny/
+  https://nashdekor.ru/stati/kak-sdelat-ugol-napolnogo-plintusa/
+- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
+- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
+  "success":true
+}
+
+---
+
 # IndexNow — 2027-01-01 09:37 UTC, коммит 7cc6044
 - ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
 - режим: изменённые страницы (17) из 22 изменённых файлов; без изменений по сути (только ?v=): 0
@@ -502,16 +515,5 @@
   … и ещё 120
 - https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
 - https://yandex.com/indexnow: HTTP 200 — принято, ключ проверен {
-  "success":true
-}
-
----
-
-# IndexNow — 2026-12-21 09:55 UTC, коммит 6a90c26
-- ключ на сайте: https://nashdekor.ru/00822149077422ab29d00b8938ccdbcb.txt → 200, совпадает
-- режим: изменённые страницы (1) из 4 изменённых файлов; без изменений по сути (только ?v=): 0
-  https://nashdekor.ru/
-- https://www.bing.com/indexnow: HTTP 200 — принято, ключ проверен 
-- https://yandex.com/indexnow: HTTP 202 — принято, ключ ещё проверяется {
   "success":true
 }
