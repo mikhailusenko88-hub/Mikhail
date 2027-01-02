@@ -770,6 +770,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2027-01-02 09:31 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "key": "hi_p_savings",
+   "no": 75,
+   "link": "https://youtube.com/shorts/a_T3K4smUcI",
+   "title": "January se savings ka plan 😂 | Funny WhatsApp Chat | मज़ेदार चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2027-01-02 15:01 МСК"
   }
  ],
  "chat_done": [
@@ -846,6 +857,7 @@
   "hi_ny_mummy",
   "hi_ny_papa",
   "hi_sw_mummy",
-  "hi_f_anniversary"
+  "hi_f_anniversary",
+  "hi_p_savings"
  ]
 }
