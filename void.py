@@ -15,7 +15,11 @@ Loop Verse «4 Rings Around the Void» (2,2 млн) — светлая паст�
 31.12 вечер: pal=gc — тёмный металл + малиновый (Loop Verse «Gunmetal & Crimson Bricks Around the Void»), pal=gg — золото + тёмный металл;
 цвета gunc=, crimc= (линейные).
 1.01.2027: pal=amethyst — белый мрамор с золотой рамкой-инкрустацией (mwhite=, mscale=, fr0=, fr1=) + аметистовое стекло (amc=, amc2=,
-trans=, temit=); плитки мрамора повёрнуты на 90°·n по клетке (рисунок разный, петля бесшовная)."""
+trans=, temit=); плитки мрамора повёрнуты на 90°·n по клетке (рисунок разный, петля бесшовная).
+2.01.2027: pal=flags — на каждой плитке флаг страны (атлас tex/flags80.png из tools/flags_atlas.py: 80 флагов, кольцо 1 — главные страны
+канала), флаг — по координатам самой плитки (на боках — цвет края флага), ставить с az=0 (флаги прямо, верх флага — к дальнему краю),
+stud=0. Повод: FSRS «120 Flag Puzzle Cubes Perfect Loop 🌏 Can you find your flag?» (43 тыс. за сутки при 0,3–1,7 тыс. у их остальных
+новых). pal=sb — шахматка серебро + синий металлик (sbc=)."""
 import colorsys
 import json
 import math
@@ -166,6 +170,20 @@ AMETHYST = [tuple(float(v) for v in A.get("amc", "0.24,0.05,0.55").split(",")),
             tuple(float(v) for v in A.get("amc2", "0.40,0.18,0.78").split(","))]
 
 
+SAPPH = tuple(float(v) for v in A.get("sbc", "0.02,0.07,0.42").split(","))   # 2.01: синий металлик для pal=sb
+FLAGS = {}                                      # 2.01: pal=flags — клетка → номер флага в атласе
+if PAL == "flags":
+    _fj = json.load(open(Path(__file__).resolve().parent / "tex" / "flags80.json"))
+    FCOLS, FROWS = _fj["cols"], _fj["rows"]
+    for _k, _codes in enumerate(_fj["rings"], start=1):
+        _cells = sorted([(i, j) for i in range(-_k, _k + 1) for j in range(-_k, _k + 1) if max(abs(i), abs(j)) == _k],
+                        key=lambda c: (math.pi / 2 - math.atan2(c[0] * math.sin(AZ) + c[1] * math.cos(AZ),
+                                                                 c[0] * math.cos(AZ) - c[1] * math.sin(AZ))) % (2 * math.pi))
+        for _c, _code in zip(_cells, _codes):
+            FLAGS[_c] = _fj["codes"].index(_code)
+    FIMG = bpy.data.images.load(str(Path(__file__).resolve().parent / "tex" / "flags80.png"))
+
+
 def pal_of(c):
     """цвет клетки (зависит только от клетки — одинаков на всех уровнях, петля бесшовная) → (ключ, rgb линейный)"""
     k = max(abs(c[0]), abs(c[1]))
@@ -187,6 +205,11 @@ def pal_of(c):
         if (c[0] + c[1]) % 2 == 0:
             return ("am", "w"), MWHITE
         return ("am", k % 2), AMETHYST[k % 2]
+    if PAL == "sb":
+        q = (c[0] + c[1]) % 2
+        return ("sb", q), (SILVER if q == 0 else SAPPH)
+    if PAL == "flags":
+        return ("f", FLAGS.get(c, 0)), (0.5, 0.5, 0.5)
     hb = int(round(hue_of(c) * HBINS)) % HBINS
     rgb = colorsys.hsv_to_rgb(hb / HBINS, SAT, VAL * (1 - RINGV * (k % 2 == 0)))
     return (hb, k % 2), tuple(v ** 2.2 for v in rgb)
@@ -258,9 +281,43 @@ def amethyst_mat(name, rgb):
     return m
 
 
+def flag_mat(name, idx):
+    """флаг из атласа на верхней грани плитки (координаты Object: x, y ∈ ±(1−GAP)/2), на боках — цвет края флага"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    ins = 0.985                                 # отступ от края клетки атласа — без ореола соседнего флага
+    col, row = idx % FCOLS, idx // FCOLS
+    mp.inputs["Scale"].default_value = (ins / (FCOLS * (1 - GAP)), ins / (FROWS * (1 - GAP)), 0)
+    mp.inputs["Location"].default_value = ((col + 0.5) / FCOLS, (FROWS - 1 - row + 0.5) / FROWS, 0)
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    im = nt.nodes.new("ShaderNodeTexImage")
+    im.image = FIMG
+    im.extension = "EXTEND"
+    im.interpolation = "Cubic"
+    nt.links.new(mp.outputs["Vector"], im.inputs["Vector"])
+    hsv = nt.nodes.new("ShaderNodeHueSaturation")
+    hsv.inputs["Saturation"].default_value = float(A.get("fsat", "1.05"))
+    hsv.inputs["Value"].default_value = float(A.get("fval", "0.85"))
+    nt.links.new(im.outputs["Color"], hsv.inputs["Color"])
+    nt.links.new(hsv.outputs["Color"], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = float(A.get("brough", "0.25"))
+    b.inputs["Coat Weight"].default_value = float(A.get("coat", "0.7"))
+    b.inputs["Coat Roughness"].default_value = 0.04
+    nt.links.new(hsv.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = float(A.get("temit", "0.06"))
+    return m
+
+
 def cmat(c):
     key, rgb = pal_of(c)
     if key in MATS:
+        return MATS[key]
+    if PAL == "flags":
+        MATS[key] = flag_mat(f"m{len(MATS)}", key[1])
         return MATS[key]
     if PAL == "amethyst":
         MATS[key] = marble_gold_mat(f"m{len(MATS)}") if key[1] == "w" else amethyst_mat(f"m{len(MATS)}", rgb)
