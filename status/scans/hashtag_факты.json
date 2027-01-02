@@ -2,51 +2,9 @@
  "spec": "hashtag:факты",
  "url": "https://www.youtube.com/hashtag/%D1%84%D0%B0%D0%BA%D1%82%D1%8B/shorts",
  "status": 200,
- "checked": "2027-01-01 07:04 UTC",
- "header": "837 тыс. видео • 119 тыс. каналов",
+ "checked": "2027-01-02 06:35 UTC",
+ "header": "839 тыс. видео • 119 тыс. каналов",
  "items": [
-  {
-   "id": "DDCAiOz9y6s",
-   "kind": "short",
-   "title": "People who got plastic surgery to look like toys #facts #viralvideo #shorts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Connected Mind ",
-   "handle": "@JHF_100",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#facts",
-    "#shorts",
-    "#viralvideo"
-   ]
-  },
-  {
-   "id": "pLLXXtKDMb4",
-   "kind": "short",
-   "title": "Секреты девушек из Южной Кореи 🤔🇰🇷 #shorts #корея #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Fact Orax",
-   "handle": "@FactOrax-t5b",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#корея",
-    "#факты"
-   ]
-  },
   {
    "id": "I2l4iXEbd9Q",
    "kind": "short",
@@ -70,15 +28,15 @@
    ]
   },
   {
-   "id": "mh9nJqSfP7Q",
+   "id": "QgTTktSz9us",
    "kind": "short",
-   "title": "Как умер «маленький шейх» Дубая? 😱 Тайна его смерти, 4",
+   "title": "Мощный поступок 2 💪🏼 | Подарили девушке сумку",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "ДэйФакт",
-   "handle": "@ДэйФакт",
+   "channel": "i11ushenka",
+   "handle": "@i11ush",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -104,57 +62,36 @@
    "tags": []
   },
   {
-   "id": "pkb8iFScfPI",
+   "id": "-F9Ey1OsUGg",
    "kind": "short",
-   "title": "Почему Собаки Любят Палки? 🐶 #факты #собака, 3",
+   "title": "😱 ЕПИСКОП ОТКУСИЛ КУСОЧЕК ОТ СВЯТОЙ МУМИИ 🦴 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Мервин",
-   "handle": "@MerWin19",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#собака",
+    "#интересно",
+    "#наука",
     "#факты"
    ]
   },
   {
-   "id": "MBtkELV5FAs",
+   "id": "mh9nJqSfP7Q",
    "kind": "short",
-   "title": "На что пошла Инна Чурикова ради одной сцены в Морозко...#кино #фильмы #факты #shorts",
+   "title": "Как умер «маленький шейх» Дубая? 😱 Тайна его смерти, 4",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Бамбарбиa кергyдy",
-   "handle": "@Crazymska",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#кино",
-    "#факты",
-    "#фильмы"
-   ]
-  },
-  {
-   "id": "Co8Bbmdr9wc",
-   "kind": "short",
-   "title": "Она просила не делать этого. Но они сделали!, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Fact Fusion",
-   "handle": "@FactFusionST",
+   "channel": "ДэйФакт",
+   "handle": "@ДэйФакт",
    "channel_id": "",
    "snippet": "",
    "channel_subs": null,
@@ -180,65 +117,9 @@
    "tags": []
   },
   {
-   "id": "__ExJYv534A",
+   "id": "DDCAiOz9y6s",
    "kind": "short",
-   "title": "секрета Южной Кореи 🇰🇷😱 #корея #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "Fact Orax",
-   "handle": "@FactOrax-t5b",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#корея",
-    "#факты"
-   ]
-  },
-  {
-   "id": "i7QjuA6E-3I",
-   "kind": "short",
-   "title": "Почему красивые женщины остаются одни 🤔",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "ZIBRA",
-   "handle": "@ZIBRA_TV",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "cn2nUWoswXk",
-   "kind": "short",
-   "title": "😲 В Латвии женщин больше, чем мужчин! 🇱🇻 #Факты #Латвия #Shorts, 3",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "FactBoom",
-   "handle": "@FactBoom_X",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#латвия",
-    "#факты"
-   ]
-  },
-  {
-   "id": "kzmtTwMA7FI",
-   "kind": "short",
-   "title": "Celebrities who completely look different today #facts #shorts #viral #fyp",
+   "title": "People who got plastic surgery to look like toys #facts #viralvideo #shorts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -252,9 +133,126 @@
    "per_day": null,
    "tags": [
     "#facts",
-    "#fyp",
     "#shorts",
-    "#viral"
+    "#viralvideo"
+   ]
+  },
+  {
+   "id": "IeWh6qLDz-k",
+   "kind": "short",
+   "title": "Рыба-хитрец!😱🐟🥰#факты #история  #юмор, 4",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "ХРП",
+   "handle": "@хрп",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#история",
+    "#факты",
+    "#юмор"
+   ]
+  },
+  {
+   "id": "24L5Xx-nSA0",
+   "kind": "short",
+   "title": "🚛 ЭТОТ ГРУЗОВИК ВАС НЕ СМОЖЕТ РАЗДАВИТЬ 😱 #наука #интересно #факты, 2",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Дантес",
+   "handle": "@dantestube1",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "m5bgQcs3dz4",
+   "kind": "short",
+   "title": "Эта ошибка с фонариком может испортить вечер #небесныефонарики #fail, 2",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "кофе?",
+   "handle": "@кофе-г2к",
+   "channel_id": "",
+   "snippet": "",
+   "channel_subs": null,
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#fail",
+    "#небесныефонарики"
+   ]
+  },
+  {
+   "id": "vSWV05D4Lvg",
+   "kind": "short",
+   "title": "Weirdest book ever 😵‍💫",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "pLLXXtKDMb4",
+   "kind": "short",
+   "title": "Секреты девушек из Южной Кореи 🤔🇰🇷 #shorts #корея #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Fact Orax",
+   "handle": "@FactOrax-t5b",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#корея",
+    "#факты"
+   ]
+  },
+  {
+   "id": "q_OzGNRMrWI",
+   "kind": "short",
+   "title": "Никогда не делай это с кореянками 😱 #shorts #корея #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "Fact Orax",
+   "handle": "@FactOrax-t5b",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#shorts",
+    "#корея",
+    "#факты"
    ]
   },
   {
@@ -274,36 +272,15 @@
    "tags": []
   },
   {
-   "id": "sosVEDCr4Wk",
+   "id": "4MrmQbrL970",
    "kind": "short",
-   "title": "3 факта о девушках из Кореи 👀🇰🇷 #факты #корея #стиль, 1",
+   "title": "Вы бы рискнули прокатиться на таком лифте? 😨",
    "views": null,
    "views_txt": "",
    "age": "",
    "length": "",
-   "channel": "Fact Orax",
-   "handle": "@FactOrax-t5b",
-   "channel_id": "",
-   "snippet": "",
-   "channel_subs": null,
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#корея",
-    "#стиль",
-    "#факты"
-   ]
-  },
-  {
-   "id": "02MVfzKLWTw",
-   "kind": "short",
-   "title": "Он 53 года ходил с грифелем в ноге 😳",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
+   "channel": "ШортШокКанал",
+   "handle": "@ШортШокКанал",
    "channel_id": "",
    "snippet": "",
    "age_h": null,
@@ -311,27 +288,9 @@
    "tags": []
   },
   {
-   "id": "XTpUV6Wa9Co",
+   "id": "kqdKFfgosKE",
    "kind": "short",
-   "title": "Почему певцы боятся тепловизоров на сцене 😱||Crazy facts #facts",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#facts"
-   ]
-  },
-  {
-   "id": "np2yq0zvu1Y",
-   "kind": "short",
-   "title": "💪 ЭТОТ ПАРЕНЬ ТРЕНИРУЕТ ТОЛЬКО ОДНУ РУКУ 😳 #наука #интересно #факты",
+   "title": "😱 КАК В ДРЕВНЕМ КИТАЕ НАВЕЧНО ЗАПИРАЛИ ГРОБНИЦЫ ⚰️ #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -346,46 +305,6 @@
     "#интересно",
     "#наука",
     "#факты"
-   ]
-  },
-  {
-   "id": "dsobgMT0JbA",
-   "kind": "short",
-   "title": "Музыкант чуть не сломался ради фанатов 🖐️ #преданность #история #shorts, 6",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#shorts",
-    "#история",
-    "#преданность"
-   ]
-  },
-  {
-   "id": "mtGKvbuF7fc",
-   "kind": "short",
-   "title": "😱 ВОТ КАК СЛУЧАЙНОСТЬ ПРИВЕЛА К ТРАГЕДИИ 💔 #наука #интересно #факти",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факти"
    ]
   },
   {
@@ -409,6 +328,189 @@
    ]
   },
   {
+   "id": "YIyad7Pitic",
+   "kind": "short",
+   "title": "Он застрял внутри водной горки! 😱💦",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "wpVfX74FORA",
+   "kind": "short",
+   "title": "🐻 ВОТ ДЛЯ ЧЕГО НУЖЕН МЕДВЕЖИЙ КАПКАН 😳 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "sosVEDCr4Wk",
+   "kind": "short",
+   "title": "3 факта о девушках из Кореи 👀🇰🇷 #факты #корея #стиль, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#корея",
+    "#стиль",
+    "#факты"
+   ]
+  },
+  {
+   "id": "kzmtTwMA7FI",
+   "kind": "short",
+   "title": "Celebrities who completely look different today #facts #shorts #viral #fyp",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#facts",
+    "#fyp",
+    "#shorts",
+    "#viral"
+   ]
+  },
+  {
+   "id": "YJ3fJynNKQQ",
+   "kind": "short",
+   "title": "Este Biker Lo Tenía Planeado!😏",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "TBE1-g1FlkI",
+   "kind": "short",
+   "title": "Что НА САМОМ ДЕЛЕ хранится в горбе верблюда? 🐪😱",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "8V_XyU2QvRM",
+   "kind": "short",
+   "title": "Стой, не чисти мандарин! Сначала сосчитай",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "1uNheo8quYk",
+   "kind": "short",
+   "title": "🐍 НЕВЕРОЯТНЫЙ ПОБЕГ УГРЯ ИЗ ЖЕЛУДКА РЫБЫ 😱 #наука #интересно #факты, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "B6TUgj8XkcY",
+   "kind": "short",
+   "title": "🥥 КОКОС, КОТОРЫЙ НЕВОЗМОЖНО ОТКРЫТЬ 😳 #наука #интересно #факты",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "sAuPiHATEHM",
+   "kind": "short",
+   "title": "#facts",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#facts"
+   ]
+  },
+  {
    "id": "anEk1rPGNkA",
    "kind": "short",
    "title": "🚨 ВОТ ПОЧЕМУ У РЕГБИСТОВ СВЕТЯТСЯ КАПЫ 😳 #наука #интересно #факты",
@@ -429,61 +531,9 @@
    ]
   },
   {
-   "id": "OQhTOlzwSJY",
+   "id": "cn2nUWoswXk",
    "kind": "short",
-   "title": "ОН ЖИВЁТ УЖЕ 190 ЛЕТ! Вы не поверите, что это за животное 😱",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "Ub7VDBpb6D8",
-   "kind": "short",
-   "title": "😱 КАК УМНАЯ КАПА СПАСАЕТ ЖИЗНЬ РЕГБИСТАМ 🏉 #наука #интересно #факты",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": [
-    "#интересно",
-    "#наука",
-    "#факты"
-   ]
-  },
-  {
-   "id": "4MrmQbrL970",
-   "kind": "short",
-   "title": "Вы бы рискнули прокатиться на таком лифте? 😨",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "q_OzGNRMrWI",
-   "kind": "short",
-   "title": "Никогда не делай это с кореянками 😱 #shorts #корея #факты",
+   "title": "😲 В Латвии женщин больше, чем мужчин! 🇱🇻 #Факты #Латвия #Shorts, 3",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -496,110 +546,14 @@
    "per_day": null,
    "tags": [
     "#shorts",
-    "#корея",
+    "#латвия",
     "#факты"
    ]
   },
   {
-   "id": "mbFZ7WdymWI",
+   "id": "482B-YYJDsw",
    "kind": "short",
-   "title": "Официант добавил кое-что в напиток клиента 😱🥤",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "nOVLg1bqCos",
-   "kind": "short",
-   "title": "🐻 Почему медведи едят только самые жирные части рыбы?, 1",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "vSWV05D4Lvg",
-   "kind": "short",
-   "title": "Weirdest book ever 😵‍💫",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "o0tW07L5sdk",
-   "kind": "short",
-   "title": "😱 Он откашлял листок… но врачи обнаружили внутри лёгкого дерево!🌳",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "wON0Sjsz-Qs",
-   "kind": "short",
-   "title": "Что будет, если снять эти кольца?, 5",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "2yiIWPQtfmo",
-   "kind": "short",
-   "title": "Они оставили свет включённым ради шестилетнего ребёнка 💔😢",
-   "views": null,
-   "views_txt": "",
-   "age": "",
-   "length": "",
-   "channel": "",
-   "handle": "",
-   "channel_id": "",
-   "snippet": "",
-   "age_h": null,
-   "per_day": null,
-   "tags": []
-  },
-  {
-   "id": "Hu7YtXUMjnM",
-   "kind": "short",
-   "title": "Не смогла выбрать щенка! 🐶💛 #shorts #факты #щенки, 5",
+   "title": "🇵🇭 Страна, где 60% детей рождаются вне брака! 😱 #Филиппины #Факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -611,15 +565,14 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#shorts",
     "#факты",
-    "#щенки"
+    "#филиппины"
    ]
   },
   {
-   "id": "bIxYlXY5vPo",
+   "id": "-8agtr1rMFU",
    "kind": "short",
-   "title": "Человек-паук поймал падающий обед после 155 попыток! 😱🕷️#shorts",
+   "title": "Почему фермеры ловят яйца страуса? 😱🥚||dailyfactzone #facts",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -631,13 +584,13 @@
    "age_h": null,
    "per_day": null,
    "tags": [
-    "#shorts"
+    "#facts"
    ]
   },
   {
-   "id": "s-DHU4zGGbk",
+   "id": "0mvP2yL7xb4",
    "kind": "short",
-   "title": "Задала пилоту всего один вопрос ✈️ #shorts, 4",
+   "title": "Мощный поступок 💪🏼 | Подарил деньги кассиру",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -648,14 +601,12 @@
    "snippet": "",
    "age_h": null,
    "per_day": null,
-   "tags": [
-    "#shorts"
-   ]
+   "tags": []
   },
   {
-   "id": "wpVfX74FORA",
+   "id": "AYzCcn9CfXs",
    "kind": "short",
-   "title": "🐻 ВОТ ДЛЯ ЧЕГО НУЖЕН МЕДВЕЖИЙ КАПКАН 😳 #наука #интересно #факты",
+   "title": "🚨 ВОТ ПОЧЕМУ НЕЛЬЗЯ УБЕГАТЬ ОТ ПОЕЗДА В ТУННЕЛЕ 😱 #наука #интересно #факты",
    "views": null,
    "views_txt": "",
    "age": "",
@@ -670,6 +621,60 @@
     "#интересно",
     "#наука",
     "#факты"
+   ]
+  },
+  {
+   "id": "j-eAzD0ETj4",
+   "kind": "short",
+   "title": "💥 ШИНЫ ГРУЗОВИКА, КОТОРЫЕ ВАС НЕ РАЗДАВЯТ 😱 #наука #интересно #факты, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#интересно",
+    "#наука",
+    "#факты"
+   ]
+  },
+  {
+   "id": "qkqS_K8EsQc",
+   "kind": "short",
+   "title": "ЕСЛИ РЕБЁНОК ПИНАЕТ ТВОЁ КРЕСЛО В КИНОТЕАТРЕ",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": []
+  },
+  {
+   "id": "vFAm5e3xHyg",
+   "kind": "short",
+   "title": "Никогда не ешьте кожу тунца 😱||crazyfacts #facts, 1",
+   "views": null,
+   "views_txt": "",
+   "age": "",
+   "length": "",
+   "channel": "",
+   "handle": "",
+   "channel_id": "",
+   "snippet": "",
+   "age_h": null,
+   "per_day": null,
+   "tags": [
+    "#facts"
    ]
   }
  ]
