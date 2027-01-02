@@ -442,7 +442,9 @@ def heard(arr, lang, size="small"):
         from faster_whisper import WhisperModel
         if size not in _wh:
             _wh[size] = WhisperModel(size[3:], device="cpu", compute_type="int8")
-        segs, _ = _wh[size].transcribe(p, language=lang, beam_size=5, vad_filter=False)
+        # 02.01.2027: новый PyAV ломает decode_audio faster-whisper (metadata_errors) — отдаём массив 16 кГц, без av
+        a16 = np.asarray(resample(np.asarray(arr, dtype=np.float32), SR, 16000), dtype=np.float32)
+        segs, _ = _wh[size].transcribe(a16, language=lang, beam_size=5, vad_filter=False)
         return " ".join(s.text.strip() for s in segs).strip()
     import whisper
     if size not in _wh:
