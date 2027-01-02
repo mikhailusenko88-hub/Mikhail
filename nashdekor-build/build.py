@@ -1712,7 +1712,30 @@ def liv_page():
 
 # ---------- статьи ----------
 sys.path.insert(0, HERE)
-from articles import ARTICLES, SVG   # noqa: E402
+from articles import ARTICLES, SVG, SVG_FILE   # noqa: E402
+
+# 02.01.2027: схема статьи — отдельным файлом img/stati/shema-….svg в <img>, а не встроенным <svg>. Яндекс и Google Картинки берут
+# изображения из src у <img>: Google — «Google can find images in src attribute of <img> element», форматы — BMP, GIF, JPEG, PNG, WebP,
+# SVG, AVIF (developers.google.com/search/docs/appearance/google-images); Яндекс индексирует «JPG, PJPG, PNG, GIF, BMP, SVG, PNM, TIFF, WEBP»
+# (yandex.ru/support/webmaster/search-appearance/images). Встроенный <svg> картинкой не считается: в Google Картинках по site:nashdekor.ru
+# 02.01 — фото 62 страниц (карточки, мебель), ни одной статьи. В выдаче Яндекса по «угол потолочного плинтуса схема» и «как сделать угол
+# напольного плинтуса» блок Картинок — третьим. Вид прежний: в файле тот же SVG со своим <style>, подпись — в alt и <title>.
+def svg_fig(key):
+    f = SVG.get(key, "")
+    m = re.match(r'\s*<figure class="scheme">(<svg\b.*?</svg>)(.*)</figure>\s*$', f, re.S)
+    if not m or key not in SVG_FILE: return f
+    svg, rest = m.group(1), m.group(2)
+    label = re.search(r'aria-label="([^"]*)"', svg).group(1)
+    w, h = re.search(r'viewBox="0 0 (\d+) (\d+)"', svg).groups()
+    doc = '<?xml version="1.0" encoding="UTF-8"?>\n' + re.sub(r'<svg\b([^>]*)>', lambda mm: '<svg width="%s" height="%s"%s><title>%s</title>' % (w, h, mm.group(1), label), svg, count=1) + "\n"
+    path = os.path.join(SITE, "img", "stati", SVG_FILE[key])
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+    if old != doc:
+        with open(path, "w", encoding="utf-8") as fh: fh.write(doc)
+    v = hashlib.md5(doc.encode("utf-8")).hexdigest()[:8]
+    return '<figure class="scheme"><img src="%simg/stati/%s?v=%s" alt="%s" width="%s" height="%s" loading="lazy" decoding="async">%s</figure>' % (
+        ROOT, SVG_FILE[key], v, label, w, h, rest)
 
 def text_to_html(t, pics):
     """Текст статьи из CRM → HTML: «## заголовок», «- пункт», пустая строка — новый абзац, [фото 2] — фото на этом месте."""
@@ -1756,7 +1779,7 @@ def fill_article(body):
     body = re.sub(r"\{p:([^}]+)\}", prod, body)
     body = re.sub(r"\{c:([^}]+)\}", catl, body)
     body = re.sub(r"\{img:([^|}]+)\|([^}]+)\}", img, body)
-    body = re.sub(r"\{svg:([^}]+)\}", lambda m: SVG.get(m.group(1), ""), body)
+    body = re.sub(r"\{svg:([^}]+)\}", lambda m: svg_fig(m.group(1)), body)
     def intf(m):   # {int:tv/3-9|подпись} → 3D-интерьер со ссылкой на товар (26.11.2026)
         sc, s_, cap = m.group(1), m.group(2), m.group(3); x = next((y for y in CAT if slug(y["a"]) == s_), None)
         if not int_shot(sc, s_): return ""
@@ -2220,7 +2243,7 @@ def page_imgs(u):
         if not src or src.startswith("data:"): continue
         a = urljoin(u, src)
         path = a.split("?")[0]
-        if not a.startswith(BASE + "/img/") or path.endswith(".svg") or "/img/tex/" in path: continue
+        if not a.startswith(BASE + "/img/") or (path.endswith(".svg") and "/img/stati/shema-" not in path) or "/img/tex/" in path: continue   # схемы статей — в sitemap картинок (02.01.2027)
         if not os.path.isfile(os.path.join(SITE, path[len(BASE) + 1:])): continue   # только настоящие файлы (не шаблоны из JS)
         if a not in out: out.append(a)
     return out[:1000]

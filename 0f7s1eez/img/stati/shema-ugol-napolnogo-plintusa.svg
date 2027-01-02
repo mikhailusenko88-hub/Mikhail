@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="270" viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема: внутренний и внешний угол напольного плинтуса, вид сверху"><title>Схема: внутренний и внешний угол напольного плинтуса, вид сверху</title>
+<style>.w{fill:#D9DEE3;stroke:#A89F91;stroke-width:1.5}.p{fill:#fff;stroke:#26292E;stroke-width:2.5}.cut{stroke:#4F6A82;stroke-width:3;stroke-dasharray:7 5}.t{font:600 15px Inter,system-ui,sans-serif;fill:#26292E}.s{font:13px Inter,system-ui,sans-serif;fill:#585E66}</style>
+<text class="t" x="20" y="26">Внутренний угол</text>
+<path class="w" d="M20 50 H200 V240 H170 V80 H20 Z"/>
+<path class="p" d="M20 80 H170 L135 115 H20 Z"/>
+<path class="p" d="M170 80 V240 H135 V115 Z"/>
+<line class="cut" x1="170" y1="80" x2="135" y2="115"/>
+<text class="s" x="20" y="262">срез 45°, длиннее тыльная сторона</text>
+<text class="t" x="340" y="26">Внешний угол</text>
+<path class="w" d="M360 130 H500 V240 H360 Z"/>
+<path class="p" d="M360 95 H535 L500 130 H360 Z"/>
+<path class="p" d="M535 95 V240 H500 V130 Z"/>
+<line class="cut" x1="500" y1="130" x2="535" y2="95"/>
+<text class="s" x="340" y="262">срез 45°, длиннее лицевая сторона</text>
+</svg>

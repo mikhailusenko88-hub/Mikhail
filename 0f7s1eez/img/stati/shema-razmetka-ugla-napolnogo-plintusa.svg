@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="280" viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема: разметка угла напольного плинтуса по полу без стусла, обычный угол и угол 135°, вид сверху"><title>Схема: разметка угла напольного плинтуса по полу без стусла, обычный угол и угол 135°, вид сверху</title>
+<style>.w{fill:#D9DEE3;stroke:#A89F91;stroke-width:1.5}.p{fill:#fff;stroke:#26292E;stroke-width:2.5}.q{fill:none;stroke:#26292E;stroke-width:1.5;stroke-dasharray:4 4}.ln{stroke:#585E66;stroke-width:1.5;stroke-dasharray:2 4}.cut{stroke:#4F6A82;stroke-width:3;stroke-dasharray:7 5}.dot{fill:#4F6A82}.t{font:600 15px Inter,system-ui,sans-serif;fill:#26292E}.s{font:13px Inter,system-ui,sans-serif;fill:#585E66}.b{font:700 14px Inter,system-ui,sans-serif;fill:#4F6A82}</style>
+<text class="t" x="20" y="24">Угол около 90°</text>
+<path class="w" d="M20 50 H200 V250 H170 V80 H20 Z"/>
+<rect class="q" x="135" y="80" width="35" height="170"/>
+<path class="p" d="M20 80 H170 V115 H20 Z"/>
+<line class="ln" x1="20" y1="115" x2="185" y2="115"/>
+<line class="ln" x1="135" y1="70" x2="135" y2="250"/>
+<line class="cut" x1="135" y1="115" x2="170" y2="80"/>
+<circle class="dot" cx="135" cy="115" r="5"/><circle class="dot" cx="170" cy="80" r="5"/>
+<text class="b" x="114" y="134">A</text><text class="b" x="176" y="74">B</text>
+<text class="t" x="340" y="24">Угол 135° (эркер)</text>
+<path class="w" d="M340 50 H492.4 L620 177.6 V220 L480 80 H340 Z"/>
+<path class="p" d="M340 80 H480 L467.6 110 H340 Z"/>
+<path class="p" d="M480 80 L590 190 L568.8 211.2 L467.6 110 Z"/>
+<line class="ln" x1="340" y1="110" x2="540" y2="110"/>
+<line class="ln" x1="440" y1="82.4" x2="600" y2="242.4"/>
+<line class="cut" x1="467.6" y1="110" x2="480" y2="80"/>
+<circle class="dot" cx="467.6" cy="110" r="5"/><circle class="dot" cx="480" cy="80" r="5"/>
+<text class="b" x="446" y="130">A</text><text class="b" x="486" y="72">B</text>
+<text class="s" x="20" y="272">пунктир — линии по полу вдоль лицевой стороны, A — пересечение, B — угол стены</text>
+</svg>

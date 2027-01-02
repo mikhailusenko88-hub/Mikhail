@@ -909,3 +909,12 @@ SVG = {
 <text class="s" x="20" y="272">пунктир — линии по полу вдоль лицевой стороны, A — пересечение, B — угол стены</text>
 </svg><figcaption>Вид сверху на пол. Серое — стены, белое — плинтус, штриховой контур — второй плинтус до разметки. Срез — от B на тыльной стороне к A на лицевой; при угле 135° он выходит под 22,5°.</figcaption></figure>""",
 }
+
+# 02.01.2027: имя файла схемы — схема выводится картинкой img/stati/<имя> (см. svg_fig в build.py), чтобы попасть в Яндекс и Google Картинки
+SVG_FILE = {
+    "corner": "shema-ugol-potolochnogo-plintusa.svg",
+    "corner-mark": "shema-razmetka-ugla-potolochnogo-plintusa.svg",
+    "corner-floor": "shema-ugol-napolnogo-plintusa.svg",
+    "corner-floor-mark": "shema-razmetka-ugla-napolnogo-plintusa.svg",
+    "ugolok": "shema-dekorativnyj-ugolok-na-ugol-steny.svg",
+}
