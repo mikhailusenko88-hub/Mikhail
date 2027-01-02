@@ -197,3 +197,4 @@
 | 2027-01-01 | 3 | chat №104 | uz_guruh_internet | https://youtube.com/shorts/4UQZQHmMOvo | public |
 | 2027-01-02 | 4 | chat №105 | uz_oyi_qoldi | https://youtube.com/shorts/4GHN52XBAEY | public |
 | 2027-01-02 | 1 | chat №106 | uz_sevgi_tanla | https://youtube.com/shorts/ZSUlz0Ms83I | public |
+| 2027-01-02 | 2 | chat №107 | uz_s_sovchi_2 | https://youtube.com/shorts/bNnDPO_OrEY | public |

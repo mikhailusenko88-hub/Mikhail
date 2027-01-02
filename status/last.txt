@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-02 слот 1: переписка №106 uz_sevgi_tanla https://youtube.com/shorts/ZSUlz0Ms83I, за 30 с
+ВЫЛОЖЕНО 2027-01-02 слот 2: переписка №107 uz_s_sovchi_2 https://youtube.com/shorts/bNnDPO_OrEY, за 43 с
 
 {
- "title": "Sevgilim: «Sen tanla» 😅 Переписка с любимой #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nSevgilim bilan yozishma 🙂\n\n— Qayerda ovqatlanamiz?\n— Sen tanla\n— Yoʻq, sen tanla\n— Lagʻmon?\n— Yoʻq\n— Shashlik?\n— Yoʻq\n— Unda sen tanla 😅\n— Sen tanla dedim-ku! 😠\n\nПереписка (перевод):\n— Где поедим?\n— Выбирай ты\n— Нет, ты выбирай\n— Лагман?\n— Нет\n— Шашлык?\n— Нет\n— Тогда выбирай ты 😅\n— Я же сказала: выбирай ты! 😠\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon: «Qizning onasi savol berdi» 2-qism 😁 Переписка с мамой #shorts",
+ "description": "Oldingi qism · Предыдущая часть: https://youtube.com/shorts/KqDoaP6A9ns\n\nQahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Nilufarning onasi soʻradi: «Yigit nima ish qiladi?»\n— Dasturchi deng\n— Aytdim. «Kun boʻyi oʻyin oʻynaydimi?» dedi 😅\n— Oyi!\n— Dadang «Ha, kechasi ham» dedi 🤣\n— Dadam ham oʻsha yerdami?!\n— Ha. «Osh qachon boʻladi?» deb soʻrayapti 👀\n\nПереписка (перевод):\n— Мама Нилуфар спросила: «Чем занимается жених?»\n— Скажите — программист\n— Сказала. «Это весь день в игры играет?» — спросила 😅\n— Мам!\n— Папа твой сказал: «Да, и ночью тоже» 🤣\n— Папа тоже там?!\n— Да. Спрашивает: «А плов когда будет?» 👀\n\nDavomi ertaga — obuna boʻling, oʻtkazib yubormang! 👇 · Продолжение завтра — подпишитесь, чтобы не пропустить! 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,12 +19,14 @@
 }
 
 --- журнал (время Ташкента) ---
-13:36:05 режим publish, событие workflow_dispatch
-13:36:06 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-13:36:12 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
-13:36:15   переписка uz_sevgi_tanla: 9 сообщений, ролик 16.8 с
-13:36:32 переписка uz_sevgi_tanla отрендерена за 20 с
-13:36:32 переписка №106: uz_sevgi_tanla (chat/uz_sevgi_tanla.mp4, 1.3 МБ)
-13:36:34 YouTube: https://youtube.com/shorts/ZSUlz0Ms83I
-13:36:35 в плейлисте
-13:36:35 статус: public uploaded
+16:35:35 режим publish, событие workflow_dispatch
+16:35:35 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+16:35:55 комментарии: роликов просмотрено: 15, комментариев: 37
+16:35:55 комментариев новых: 4, просьб: 0
+16:35:59   переписка uz_s_sovchi_2: 7 сообщений, ролик 19.9 с
+16:36:14 переписка uz_s_sovchi_2 отрендерена за 19 с
+16:36:14 переписка №107: uz_s_sovchi_2 (chat/uz_s_sovchi_2.mp4, 2.8 МБ)
+16:36:16 YouTube: https://youtube.com/shorts/bNnDPO_OrEY
+16:36:18 в плейлисте
+16:36:18 статус: public uploaded
+16:36:18 сериал «Sovchilik · Serial»: uz_s_sovchi_2 — в плейлисте

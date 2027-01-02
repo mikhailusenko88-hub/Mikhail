@@ -2995,6 +2995,16 @@
    "link": "https://youtube.com/shorts/ZSUlz0Ms83I",
    "title": "Sevgilim: «Sen tanla» 😅 Переписка с любимой #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "league": "chat",
+   "no": 107,
+   "final": false,
+   "link": "https://youtube.com/shorts/bNnDPO_OrEY",
+   "title": "Oyijon: «Qizning onasi savol berdi» 2-qism 😁 Переписка с мамой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3782,7 +3792,11 @@
   "UgzEpl45JrKC_2gtcj14AaABAg",
   "UgyzhvvUryB0W4sSsQd4AaABAg",
   "Ugxyqrdo4RC5sTvbcnl4AaABAg",
-  "UgxhiehKykCNUBOZPAZ4AaABAg"
+  "UgxhiehKykCNUBOZPAZ4AaABAg",
+  "UgwCuQ6Z7YwXOpZRqP94AaABAg",
+  "UgymIBaaCLylCLg8sRZ4AaABAg",
+  "UgxJOQspvDBjB--iRHt4AaABAg",
+  "UgxKeEBbFGjBT29GP9J4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4570,7 +4584,8 @@
   "uz_s_sovchi_1",
   "uz_guruh_internet",
   "uz_oyi_qoldi",
-  "uz_sevgi_tanla"
+  "uz_sevgi_tanla",
+  "uz_s_sovchi_2"
  ],
  "long_done": [
   "toy_1"
@@ -4603,6 +4618,7 @@
   "uz_s_kosa_1",
   "uz_s_kosa_2",
   "uz_s_kosa_3",
-  "uz_s_sovchi_1"
+  "uz_s_sovchi_1",
+  "uz_s_sovchi_2"
  ]
 }
