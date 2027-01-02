@@ -1,78 +1,80 @@
-URL: https://www.forumhouse.ru/search/?q=%D0%BC%D0%BE%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3%D0%B8
-КОД: 403
+URL: https://ekp.spb.ru/partners
+КОД: 200
 ЗАГОЛОВКИ:
 Server: nginx
-Date: Fri, 01 Jan 2027 05:59:32 GMT
-Content-Type: text/html; charset=UTF-8
-Content-Length: 66595
+Date: Sat, 02 Jan 2027 05:54:47 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 41348
 Connection: close
-X-Powered-By: PHP/5.5.30
-Expires: Thu, 19 Nov 1981 08:52:00 GMT
-Cache-control: private, max-age=0
-Set-Cookie: xf_tb_authflag=0; expires=Fri, 01-Jan-2027 06:04:32 GMT; Max-Age=300; path=/; secure
-Set-Cookie: xf_session=2d25476011e546de480e371d4da2c715; path=/; secure; httponly
-Last-Modified: Fri, 01 Jan 2027 05:59:32 GMT
-Set-Cookie: uidfh=wKhkE2s3QMQvA1LgR6MZAg==; expires=Mon, 15-Feb-27 05:59:32 GMT; domain=forumhouse.ru; path=/
-Cross-Origin-Opener-Policy: same-origin
-X-Frame-Options: SAMEORIGIN
-Set-Cookie: uidfh=ufFEeGs3QMRmemwkLkAUAg==; expires=Mon, 15-Feb-27 05:59:32 GMT; domain=forumhouse.ru; path=/
+X-Powered-By: Express
+Set-Cookie: portal_v2_cms.csrf=csrf; Max-Age=31536; Path=/; Expires=Sat, 02 Jan 2027 14:40:23 GMT; HttpOnly; SameSite=Lax
+ETag: W/"a184-4WaDQjzRXzjw1mqHylTKSQMv+dw"
+Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+Pragma: no-cache
+Expires: 0
 
-Ошибка | Форум о строительстве и загородной жизни – FORUMHOUSE 
- Форум 
- Вы используете устаревший браузер. Этот и другие сайты могут отображаться в нём некорректно.
-Необходимо обновить браузер или попробовать использовать другой .
- Форум о строительстве и загородной жизни – FORUMHOUSE - Ошибка
- Для того, чтобы это сделать, нужно сначала войти на форум.
- Войти в систему на сервере авторизации 
- -->
- Форум 
- Журнал 
- Биржа 
- Академия 
- Новые сообщения 
- Лучшие темы 
- Найти 
- Отменить 
- Расширенный поиск 
- Строительная энциклопедия 
- О
- проекте 
- Манифест 
- Реклама 
- Обратная связь 
- Вакансии 
- ↑ 
- FORUMHOUSE™ © 2005 – 2027
- Профессиональный форум "Дом и Дача" 
- При полном или частичном использовании материалов дачного форума обязательна активная прямая
- ссылка
+Партнерам 
+ Главная 
+ Партнерам
+ Партнерам
+ Партнерам
+ Партнерам
+ Приглашаем к сотрудничеству
+ Оператор проекта «Единая карта петербуржца» - Санкт-Петербургское государственное казенное учреждение «Центр информационного сопровождения» (СПб ГКУ «ЦИС») - приглашает торгово-сервисные предприятия Санкт-Петербурга к сотрудничеству в качестве партнеров для участия в программе лояльности «Единая карта петербуржца».
+ Преимущества для партнеров
+ Сокращение расходов на выпуск и выдачу собственных дисконтных и бонусных карт;
+ Оповещение держателей карт о выгодных акциях и предложениях партнеров;
+ Дополнительные каналы привлечения новых клиентов;
+ Дополнительные инструменты удержания постоянных клиентов.
+ Условия участия в программе лояльности не подразумевает финансовых отношений и влияния на дисконтную политику торгово-сервисного предприятия-партнера.
+ Порядок присоединения к проекту
+ 1. Получить проект соглашения и проект регламента информационного взаимодействия от СПб ГКУ "ЦИС"; 
+ 2. Подписать соглашение и регламент с СПб ГКУ «ЦИС»;
+ 3. Получить документацию и описание API для партнеров;
+ 4. Протестировать работу по предоставлению скидки (бонуса) держателю Единой карты петербуржца.
+ Ключевые участники проекта
+ Правительство Санкт-петербурга
+ Комитет по экономической политике и стратегическому планированию Санкт-Петербурга
+ СПб ГКУ «Центр информационного сопровождения»
+ Комитет по транспорту
+ АО «НСПК»
+ БАНК ВТБ (ПАО)
+ ПАО «Банк «Санкт-Петербург»
+ ПАО Сбербанк
+ «Газпромбанк» (Акционерное общество)
+ ПАО «Промсвязьбанк»
+ Контактная информация 
+ Санкт-Петербургское государственное казенное учреждение
+«Центр информационного сопровождения»
+ Отдел взаимодействия с торгово-сервисными предприятиями: 
+ Телефон:
+ +7 (931) 326-44-14
+ Электронная почта: lp@gkucis.ru 
+ Адрес: 197183, Санкт-Петербург, Дибуновская ул., д. 1/14, литера А
+ Время работы:
+ Пн.- Чт. 9:00-18:00
+ Пт. 9:00-17:00
+ Узнайте, где находится ближайший офис Банка-эмитента
+ Перейти 
+ Часто задаваемые вопросы о Единой карте петербуржца
+ Помощь 
+ Программа лояльности “МИР” 
+ Стать участником 
+ Узнайте о возможностях мобильного приложения Единой карты петербуржца 
+ Перейти
 
 ССЫЛКИ:
+
+  
+    /partners
+  
+
 /
-//fonts.googleapis.com/css?family=Roboto:400,400italic,500,300italic,300,700italic,700,500italic&amp;subset=latin,cyrillic-ext,latin-ext,cyrillic
-/find/opensearch.xml
-/search/
-css.php?css=BrowserUpdate,fh_am_ads_node_brand,fh_newstyle,fh_newstyle_adaptive&amp;style=13&amp;dir=LTR&amp;d=1796897625
-css.php?css=xenforo,form,public&amp;style=13&amp;dir=LTR&amp;d=1796897625
-extras/contact
-find-new/posts
-forums/-/index.rss
-html/public/css/fh-encheader-styles-common.css?v=2
-http://top.mail.ru/jump?from=1989242
-http://top100.rambler.ru/navi/895091/
-https://ads.betweendigital.com
-https://adv.forumhouse.ru/?utm_source=forumhouse&utm_medium=footer&utm_campaign=adv_word&utm_content=forum
-https://hh.ru/employer/1264210
-https://plus.google.com/+форумхаус
-https://www.forumhouse.ru/
-https://www.forumhouse.ru/academy
-https://www.forumhouse.ru/auth/login?redirect_uri=https%3A%2F%2Fwww.forumhouse.ru%2Fsearch%2F%3Fq%3D%25D0%25BC%25D0%25BE%25D0%25BB%25D0%25B4%25D0%25B8%25D0%25BD%25D0%25B3%25D0%25B8
-https://www.forumhouse.ru/exchange
-https://www.forumhouse.ru/forums
-https://www.forumhouse.ru/journal
-https://www.forumhouse.ru/journal/themes/324-stroitelnaya-enciklopediya-forumhouse
-https://www.forumhouse.ru/pages/about/
-https://www.forumhouse.ru/pages/manifest/
-https://www.forumhouse.ru/styles/fh/logo.og.png
-https://www.google.com/chrome/browser/
-rating/threads
+/apos-frontend/releases/latest/default/public-bundle.css
+/ekp.png
+/favicon.ico
+/icons/apple-touch-icon-180x180.png
+/mir
+/mobileapp
+/support
+mailto:lp@gkucis.ru

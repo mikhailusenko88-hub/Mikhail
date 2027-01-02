@@ -1,6 +1,8 @@
 # Снятые страницы
 
-- 01 200 https://espb.pro/category/individual (11132 симв.)
-- 02 200 https://espb.pro/category/all?categories=51&page=1 (9394 симв.)
-- 03 200 https://espb.pro/category/all?categories=52&page=1 (9742 симв.)
-- 04 403 https://www.forumhouse.ru/search/?q=%D0%BC%D0%BE%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3%D0%B8 (769 симв.)
+- 01 200 https://t.me/s/nashdekorspb (4077 симв.)
+- 02 200 https://reviews.yandex.ru/shop/nashdekor.ru (8774 симв.)
+- 03 200 https://t.me/s/ekpcard (8456 симв.)
+- 04 200 https://ekp.spb.ru/partners (2152 симв.)
+- 05 200 https://ekp.spb.ru/capabilities/loyalty/ (45 симв.)
+- 06 200 https://ekp.spb.ru/mir (45 симв.)
