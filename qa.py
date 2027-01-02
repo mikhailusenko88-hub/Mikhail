@@ -98,7 +98,9 @@ try:
     if not SP: raise RuntimeError('нет расписания реплик')
     from faster_whisper import WhisperModel
     model = WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8')
-    segs, info = model.transcribe(WAV, language='ru', word_timestamps=True, beam_size=5, condition_on_previous_text=False)
+    import numpy as np, wave  # 02.01.2027: новый PyAV ломает decode_audio faster-whisper (metadata_errors) — отдаём массив 16 кГц, без av
+    _wf = wave.open(WAV, 'rb'); _a16 = np.frombuffer(_wf.readframes(_wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0; _wf.close()
+    segs, info = model.transcribe(_a16, language='ru', word_timestamps=True, beam_size=5, condition_on_previous_text=False)
     words = []; full = []
     for s in segs:
         full.append(f'[{s.start:.1f}] {s.text.strip()}')
