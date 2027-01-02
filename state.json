@@ -38,7 +38,8 @@
   "tj_bibi_soli_nav",
   "tj_zan_ocha",
   "tj_hamsoya_remont",
-  "tj_apa_hostgor"
+  "tj_apa_hostgor",
+  "tj_dust_futbol"
  ],
  "history": [
   {
@@ -430,6 +431,16 @@
    "title": "Апаҷон: «Ба ин бача нигоҳ кун» 👀 Чат бо апа #shorts",
    "pl": true,
    "at": "2027-01-02 10:21 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "key": "tj_dust_futbol",
+   "no": 40,
+   "link": "https://youtube.com/shorts/8lKEBeDmDs8",
+   "title": "Ошно: «Имшаб футбол?» 😅 Чат бо ошно #shorts",
+   "pl": true,
+   "at": "2027-01-02 14:21 МСК"
   }
  ]
 }

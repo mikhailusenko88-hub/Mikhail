@@ -37,3 +37,4 @@
 | 2027-01-01 | 2 | №37 | tj_zan_ocha | https://youtube.com/shorts/EWuGAIKdoyU | public |
 | 2027-01-01 | 3 | №38 | tj_hamsoya_remont | https://youtube.com/shorts/HSvC7GhzmNA | public |
 | 2027-01-02 | 1 | №39 | tj_apa_hostgor | https://youtube.com/shorts/gvfmDBH4j8U | public |
+| 2027-01-02 | 2 | №40 | tj_dust_futbol | https://youtube.com/shorts/8lKEBeDmDs8 | public |
