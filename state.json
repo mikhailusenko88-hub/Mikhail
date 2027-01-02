@@ -2975,6 +2975,16 @@
    "link": "https://youtube.com/shorts/4UQZQHmMOvo",
    "title": "Oila guruhi: «Internet nega sekin?» 😆 Семейный чат #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 4,
+   "league": "chat",
+   "no": 105,
+   "final": false,
+   "link": "https://youtube.com/shorts/4GHN52XBAEY",
+   "title": "Oyijon yozdi: «Ovqat qoldi, olib ket» 🤣 #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -3760,7 +3770,9 @@
   "Ugxl2w3SUGhZeWehGS14AaABAg",
   "Ugwana9Mbc5MEQnvP2d4AaABAg",
   "UgzEpl45JrKC_2gtcj14AaABAg",
-  "UgyzhvvUryB0W4sSsQd4AaABAg"
+  "UgyzhvvUryB0W4sSsQd4AaABAg",
+  "Ugxyqrdo4RC5sTvbcnl4AaABAg",
+  "UgxhiehKykCNUBOZPAZ4AaABAg"
  ],
  "mass": {
   "cars": {
@@ -4546,7 +4558,8 @@
   "uz_buvi_tabrik",
   "uz_dada_futbol",
   "uz_s_sovchi_1",
-  "uz_guruh_internet"
+  "uz_guruh_internet",
+  "uz_oyi_qoldi"
  ],
  "long_done": [
   "toy_1"

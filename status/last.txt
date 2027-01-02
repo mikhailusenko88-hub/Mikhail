@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-01 слот 3: переписка №104 uz_guruh_internet https://youtube.com/shorts/4UQZQHmMOvo, за 42 с
+ВЫЛОЖЕНО 2027-01-02 слот 4: переписка №105 uz_oyi_qoldi https://youtube.com/shorts/4GHN52XBAEY, за 41 с
 
 {
- "title": "Oila guruhi: «Internet nega sekin?» 😆 Семейный чат #shorts",
- "description": "Oila guruhi 🙂\n\nAkam: Internet nega sekin?\nUkam: Men emas\nSinglim: Men faqat bitta serial yuklayapman\nMen: Men umuman ishlatmayapman\nBobom: Men YouTube koʻryapman. 4K da 🙂\n\nПереписка (перевод):\nБрат: — Почему интернет медленный?\nМладший брат: — Не я\nСестрёнка: — Я только один сериал качаю\nЯ: — Я вообще не пользуюсь\nДедушка: — Я смотрю YouTube. В 4K 🙂\n\nSizda ham shunday boʻlganmi? Izohlarda yozing 👇 · У вас тоже так было? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Oyijon yozdi: «Ovqat qoldi, olib ket» 🤣 #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, Yangi yildan osh qoldi. Kelib olib ket\n— Oyi, 3 kundan beri osh yeyapman 😅\n— Somsa, manti, salat ham bor ❤️\n— Sizda doim ovqat ortib qoladi\n— Chunki men doim koʻp qilaman 🙂\n\nПереписка (перевод):\n— Сардор, с Нового года остался плов. Приезжай, забери\n— Мам, я уже 3 дня ем плов 😅\n— Ещё самса, манты и салат есть ❤️\n— У вас всегда еда остаётся\n— Потому что я всегда готовлю много 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,13 @@
 }
 
 --- журнал (время Ташкента) ---
-19:35:36 режим publish, событие workflow_dispatch
-19:35:36 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-19:35:55 комментарии: роликов просмотрено: 15, комментариев: 38
-19:35:55 комментариев новых: 6, просьб: 0
-19:35:58   переписка uz_guruh_internet: 5 сообщений, ролик 13.8 с
-19:36:15 переписка uz_guruh_internet отрендерена за 21 с
-19:36:15 переписка №104: uz_guruh_internet (chat/uz_guruh_internet.mp4, 1.7 МБ)
-19:36:17 YouTube: https://youtube.com/shorts/4UQZQHmMOvo
-19:36:18 в плейлисте
-19:36:18 статус: public uploaded
+09:35:26 режим publish, событие workflow_dispatch
+09:35:26 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+09:35:47 комментарии: роликов просмотрено: 15, комментариев: 39
+09:35:47 комментариев новых: 2, просьб: 0
+09:35:49   переписка uz_oyi_qoldi: 5 сообщений, ролик 15.8 с
+09:36:04 переписка uz_oyi_qoldi отрендерена за 17 с
+09:36:04 переписка №105: uz_oyi_qoldi (chat/uz_oyi_qoldi.mp4, 2.7 МБ)
+09:36:05 YouTube: https://youtube.com/shorts/4GHN52XBAEY
+09:36:06 в плейлисте
+09:36:07 статус: public uploaded
