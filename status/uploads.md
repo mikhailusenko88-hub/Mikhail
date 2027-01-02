@@ -71,3 +71,4 @@
 | 2027-01-01 | 1 | №71 | hi_ny_mummy | https://youtube.com/shorts/c9qbozgy2Dw | public |
 | 2027-01-01 | 2 | №72 | hi_ny_papa | https://youtube.com/shorts/PbdKaJgH608 | public |
 | 2027-01-01 | 3 | №73 | hi_sw_mummy | https://youtube.com/shorts/qDsto6WkqYc | public |
+| 2027-01-02 | 1 | №74 | hi_f_anniversary | https://youtube.com/shorts/RUO4sZ8YeL4 | public |

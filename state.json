@@ -759,6 +759,17 @@
    "pl": true,
    "theme": "wadark",
    "at": "2027-01-01 19:01 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "key": "hi_f_anniversary",
+   "no": 74,
+   "link": "https://youtube.com/shorts/RUO4sZ8YeL4",
+   "title": "Aaj kya date hai? Pati ka jawab 😅 | Desi Pati Patni Chat | देसी पति पत्नी चैट #shorts",
+   "pl": true,
+   "theme": "wadark",
+   "at": "2027-01-02 09:31 МСК"
   }
  ],
  "chat_done": [
@@ -834,6 +845,7 @@
   "hi_ny_resolution",
   "hi_ny_mummy",
   "hi_ny_papa",
-  "hi_sw_mummy"
+  "hi_sw_mummy",
+  "hi_f_anniversary"
  ]
 }
