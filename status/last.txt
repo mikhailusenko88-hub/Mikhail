@@ -1,8 +1,8 @@
-ВЫЛОЖЕНО 2027-01-02 слот 4: переписка №105 uz_oyi_qoldi https://youtube.com/shorts/4GHN52XBAEY, за 41 с
+ВЫЛОЖЕНО 2027-01-02 слот 1: переписка №106 uz_sevgi_tanla https://youtube.com/shorts/ZSUlz0Ms83I, за 30 с
 
 {
- "title": "Oyijon yozdi: «Ovqat qoldi, olib ket» 🤣 #shorts",
- "description": "Qahramon: Sardor · Герой: Сардор\n\nOyijon bilan yozishma 🙂\n\n— Sardor, Yangi yildan osh qoldi. Kelib olib ket\n— Oyi, 3 kundan beri osh yeyapman 😅\n— Somsa, manti, salat ham bor ❤️\n— Sizda doim ovqat ortib qoladi\n— Chunki men doim koʻp qilaman 🙂\n\nПереписка (перевод):\n— Сардор, с Нового года остался плов. Приезжай, забери\n— Мам, я уже 3 дня ем плов 😅\n— Ещё самса, манты и салат есть ❤️\n— У вас всегда еда остаётся\n— Потому что я всегда готовлю много 🙂\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nObuna boʻling — har kuni yangi yozishmalar · Подпишитесь — новые переписки каждый день\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
+ "title": "Sevgilim: «Sen tanla» 😅 Переписка с любимой #shorts",
+ "description": "Qahramon: Sardor · Герой: Сардор\n\nSevgilim bilan yozishma 🙂\n\n— Qayerda ovqatlanamiz?\n— Sen tanla\n— Yoʻq, sen tanla\n— Lagʻmon?\n— Yoʻq\n— Shashlik?\n— Yoʻq\n— Unda sen tanla 😅\n— Sen tanla dedim-ku! 😠\n\nПереписка (перевод):\n— Где поедим?\n— Выбирай ты\n— Нет, ты выбирай\n— Лагман?\n— Нет\n— Шашлык?\n— Нет\n— Тогда выбирай ты 😅\n— Я же сказала: выбирай ты! 😠\n\nOʻzingizni tanidingizmi? Izohlarda yozing 👇 · Узнали себя? Пишите в комментариях 👇\nHar kuni yangi oilaviy yozishmalar — obuna boʻling · Каждый день новые семейные переписки — подписывайтесь\n\n#yozishmalar #yozishma #kulgu #hazil #oila #ozbekiston #uzbekistan #переписка #shorts",
  "tags": [
   "yozishmalar",
   "yozishma",
@@ -19,13 +19,12 @@
 }
 
 --- журнал (время Ташкента) ---
-09:35:26 режим publish, событие workflow_dispatch
-09:35:26 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
-09:35:47 комментарии: роликов просмотрено: 15, комментариев: 39
-09:35:47 комментариев новых: 2, просьб: 0
-09:35:49   переписка uz_oyi_qoldi: 5 сообщений, ролик 15.8 с
-09:36:04 переписка uz_oyi_qoldi отрендерена за 17 с
-09:36:04 переписка №105: uz_oyi_qoldi (chat/uz_oyi_qoldi.mp4, 2.7 МБ)
-09:36:05 YouTube: https://youtube.com/shorts/4GHN52XBAEY
-09:36:06 в плейлисте
-09:36:07 статус: public uploaded
+13:36:05 режим publish, событие workflow_dispatch
+13:36:06 канал: Oila chati @oilachati (UC93S31Qkgoz4cFgKBzz-mLA)
+13:36:12 комментарии: 15 роликов не прочиталось · роликов просмотрено: 15, комментариев: 0
+13:36:15   переписка uz_sevgi_tanla: 9 сообщений, ролик 16.8 с
+13:36:32 переписка uz_sevgi_tanla отрендерена за 20 с
+13:36:32 переписка №106: uz_sevgi_tanla (chat/uz_sevgi_tanla.mp4, 1.3 МБ)
+13:36:34 YouTube: https://youtube.com/shorts/ZSUlz0Ms83I
+13:36:35 в плейлисте
+13:36:35 статус: public uploaded

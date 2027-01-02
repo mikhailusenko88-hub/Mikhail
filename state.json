@@ -2985,6 +2985,16 @@
    "link": "https://youtube.com/shorts/4GHN52XBAEY",
    "title": "Oyijon yozdi: «Ovqat qoldi, olib ket» 🤣 #shorts",
    "pl": true
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 1,
+   "league": "chat",
+   "no": 106,
+   "final": false,
+   "link": "https://youtube.com/shorts/ZSUlz0Ms83I",
+   "title": "Sevgilim: «Sen tanla» 😅 Переписка с любимой #shorts",
+   "pl": true
   }
  ],
  "seen_comments": [
@@ -4559,7 +4569,8 @@
   "uz_dada_futbol",
   "uz_s_sovchi_1",
   "uz_guruh_internet",
-  "uz_oyi_qoldi"
+  "uz_oyi_qoldi",
+  "uz_sevgi_tanla"
  ],
  "long_done": [
   "toy_1"
