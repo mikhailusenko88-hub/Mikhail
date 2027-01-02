@@ -1,24 +1,13 @@
 # SatisfyingShortly  (@satisfyingshortly)
-Проверено: 2027-01-01 18:14 UTC
+Проверено: 2027-01-02 06:14 UTC
 
 - Страница канала: HTTP 200; ID: UC0Wq-y-Fx1hgnsUJV8VtEvg
+- RSS: попыток 5, последний ответ HTTP 503
 
-## Последние открытые ролики (RSS, точные просмотры) — 15 шт.
-- 2026-12-28 16:30 · 21800 просм. · The roller is only halfway done · Soc0HcIpIgU
-- 2026-12-28 14:00 · 22627 просм. · Eight slices cover the black hole one by one · hkyzosg4nKA
-- 2026-12-28 11:30 · 29027 просм. · One red ball is still in the wrong tube · UdQ0qQqy4JE
-- 2026-12-28 08:30 · 18450 просм. · A floor of plus tiles that changes colour in waves · NLb5HQ9gLE0
-- 2026-12-27 16:30 · 51404 просм. · Five seats slip neatly into their cutout · QWR5qS0lcz8
-- 2026-12-27 14:00 · 18346 просм. · Every piranha gets eaten by a bigger piranha · fjQXEVxHpFg
-- 2026-12-27 11:30 · 24358 просм. · 8 keycaps line the pit and one gap is always left · JxO_yek-yE4
-- 2026-12-27 08:30 · 35924 просм. · 648 rubber ducks drain through a violet round-hole grate · 9DFw4MU5mVk
-- 2026-12-26 16:30 · 34675 просм. · Every cube buddy rolls home, violet then yellow · PvYT3zq2ssQ
-- 2026-12-26 14:00 · 33522 просм. · Spiralling down a well of gumdrops with eyes · MEvjAF51t0I
-- 2026-12-26 11:30 · 21973 просм. · Bars of pixel blocks fall out of the sky and close the trench · qGx-F3KBJdc
-- 2026-12-26 08:30 · 23739 просм. · Eight marbles chase each other down a rainbow coil · oQ3Eow2jIMs
-- 2026-12-25 16:30 · 42983 просм. · Three heart blocks glide in and close the slot · Q-NXRp-Sa-Y
-- 2026-12-25 14:00 · 45691 просм. · Passports Flip Into an Endless Journey · RAARW0GN7yY
-- 2026-12-25 11:30 · 16384 просм. · A shape block tumbles off the ledge into its gap · H27OogoyWKc
+## Последние открытые ролики (RSS, точные просмотры) — 0 шт.
+- (пусто или лента недоступна, HTTP 503)
+
+## Вкладка «Видео» (RSS не ответил; просмотры округлены) — 0 шт., HTTP 200
 
 ## Вкладка Shorts (видно всем) — 48 шт. на первой странице
 - ? · The roller is only halfway done · Soc0HcIpIgU
