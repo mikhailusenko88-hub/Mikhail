@@ -539,6 +539,16 @@
    "title": "Коңшу: «Сиздердин торуңуз кайсы?» 😂 Жазышуу · Переписка с соседкой #shorts",
    "pl": true,
    "at": "2027-01-02 09:21 МСК"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": 2,
+   "key": "kg_ata_kino",
+   "no": 55,
+   "link": "https://youtube.com/shorts/eF4b3-qEkcU",
+   "title": "Атам: «Кинону токтот» 😂 Жазышуу · Переписка с папой #shorts",
+   "pl": true,
+   "at": "2027-01-02 13:21 МСК"
   }
  ],
  "chat_done": [
@@ -595,6 +605,7 @@
   "kg_apa_marshrutka",
   "kg_kuyo_kar",
   "kg_eje_selfi",
-  "kg_kongshu_tor"
+  "kg_kongshu_tor",
+  "kg_ata_kino"
  ]
 }

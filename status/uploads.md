@@ -52,3 +52,4 @@
 | 2027-01-01 | 2 | №52 | kg_kuyo_kar | https://youtube.com/shorts/yi6XISEPKHQ | public |
 | 2027-01-01 | 3 | №53 | kg_eje_selfi | https://youtube.com/shorts/d7n_-T0FW_k | public |
 | 2027-01-02 | 1 | №54 | kg_kongshu_tor | https://youtube.com/shorts/FdV3T-j5Mwg | public |
+| 2027-01-02 | 2 | №55 | kg_ata_kino | https://youtube.com/shorts/eF4b3-qEkcU | public |
